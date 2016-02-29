@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412.1"
 title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/122414/de"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/122417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "pdf"
 ---
@@ -16,17 +16,19 @@ Aufnahme- und Immatrikulationsverfahren an der PHZH
 Weisung
 zum Aufnahme- und Immatrikulationsverfahren
 an der Pädagogischen Hochschule Zürich
-(vom 28. Mai 2014)1, 2
+(vom 16. Dezember 2015)1, 2
 Die Hochschulleitung,
 gestützt auf §§ 2 Abs. 2 und 16 Abs. 1 der Verordnung zum Fachhochschulgesetz vom 8. April 20093,
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Diese Weisung regelt Aufnahme- und Immatrikulationsver- Zweck
-fahren für die Regelstudiengänge. Für die übrigen Studiengänge kann
-die Hochschulleitung abweichende Regelungen treffen.
+A. Gemeinsame Bestimmungen
+§ 1. Diese Weisung regelt das Aufnahme- und Immatrikulations- Zweck
+verfahren für die Regelstudiengänge und Quereinsteigende. Für weitere Studiengänge kann die Hochschulleitung abweichende Regelungen treffen.
 § 2. 1 An einer anderen Hochschule immatrikulierte Studierende Gaststudierende
-können für bestimmte Veranstaltungen als Gaststudierende zugelassen werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen. Die Bestimmungen zum Immatrikulationsverfahren finden sinngemäss Anwendung.
+können für bestimmte Veranstaltungen als Gaststudierende zugelassen
+werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen.
+Die Bestimmungen zum Immatrikulationsverfahren finden sinngemäss
+Anwendung.
 2 Gaststudierende sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen.
 § 3. 1 Personen nach vollendetem 17. Altersjahr können als Höre- Hörerinnen und
 rinnen und Hörer ohne Immatrikulation für höchstens sechs Module Hörer
@@ -36,10 +38,7 @@ Immatrikulationsverfahren finden sinngemäss Anwendung.
 3 Von Hörerinnen und Hörern erbrachte Studienleistungen werden
 für eine ordentliche Zulassung nicht als Vorleistung angerechnet.
 
-B. Aufnahmeverfahren
-§ 4. 1 Bewerberinnen und Bewerber ohne genügenden Vorbil- Zulassung
-dungsausweis legen eine Aufnahmeprüfung ab.
-1. 1. 15 - 87
+1. 4. 16 - 92
 
 1
 
@@ -47,13 +46,16 @@ dungsausweis legen eine Aufnahmeprüfung ab.
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
+B. Aufnahmeverfahren für Regelstudiengänge
+Zulassung
+
+§ 4. 1 Bewerberinnen und Bewerber ohne genügenden Vorbildungsausweis legen eine Aufnahmeprüfung ab.
 2 Die Vorbereitung kann im Rahmen von freiwilligen Vorkursen
 der PHZH stattfinden.
 
 Anmeldung
 
-§ 5. 1 Für die Vorkurse und die Aufnahmeprüfung können sich
-Personen anmelden, die über einen der folgenden Vorbildungsausweise
+§ 5. 1 Für die Vorkurse und die Aufnahmeprüfung können sich Personen anmelden, die über einen der folgenden Vorbildungsausweise
 verfügen:
 a. eidgenössisch anerkannte Berufsmaturität,
 b. anerkannte Fachmaturität,
@@ -62,9 +64,8 @@ d. Abschluss einer mindestens dreijährigen anerkannten beruflichen
 Grundbildung und dreijährige Berufserfahrung,
 e. anerkannter Abschluss einer mindestens dreijährigen Handelsmittelschule (nur für Kindergarten- und Primarstufe).
 2 Die Bewerberinnen und Bewerber haben zum Zeitpunkt der Anmeldung für die Vorkurse zu belegen, dass sie sich in einer Ausbildung
-gemäss Absatz 1 befinden oder diese abgeschlossen haben. Bei Eintritt
-in die Vorkurse oder Anmeldung zur Aufnahmeprüfung müssen die
-Abschlussausweise vorliegen.
+gemäss Abs. 1 befinden oder diese abgeschlossen haben. Bei Eintritt in
+die Vorkurse oder Anmeldung zur Aufnahmeprüfung müssen die Abschlussausweise vorliegen.
 
 Prüfungsanforderungen
 
@@ -85,15 +86,15 @@ Sekundarstufe I und für die Studiengänge Primarstufe und Kindergarten-Unterstu
 a. Deutsch,
 b. Mathematik,
 c. Naturwissenschaften (Biologie, Chemie und Physik),
-d. Fremdsprache (Französisch oder Englisch),
-e. Geistes- und Sozialwissenschaften (Geschichte und Geografie),
-f. Musik oder Gestalten oder Sport.
 2
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
+d. Fremdsprache (Französisch oder Englisch),
+e. Geistes- und Sozialwissenschaften (Geschichte und Geografie),
+f. Musik oder Gestalten oder Sport.
 2 Für Kandidatinnen und Kandidaten mit einer Berufsmaturität oder
 einer Fachmaturität für ein anderes Berufsfeld als Pädagogik setzt die
 Aufnahmekommission gestützt auf das Profil der Berufs- oder Fachmaturität fest, in welchen Fächern eine Prüfung abzulegen ist.
@@ -108,7 +109,6 @@ f. Gestalten.
 ein Zertifikat auf Niveau B2 gemäss Europäischem Sprachenportfolio
 (DELF B2, First Certificate of Cambridge) verfügen, entfällt die Prüfung der Fremdsprache.
 5 Die Aufnahmekommission kann im Einzelfall Vorleistungen anerkennen und Prüfungen erlassen.
-
 § 8. 1 In den Fächern Deutsch, Mathematik und Fremdsprache Prüfungsformen
 besteht die Prüfung mindestens aus einer schriftlichen Prüfung.
 2 In den übrigen Fächern findet eine schriftliche oder mündliche
@@ -124,8 +124,7 @@ Als Prüfungsnote gilt das gerundete Mittel der beiden Teilnoten.
 § 10. 1 Die Prüfung ist bestanden, wenn das ungerundete Mittel Bestehen
 der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.
 2 Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
-
-1. 1. 15 - 87
+1. 4. 16 - 92
 
 3
 
@@ -136,9 +135,10 @@ Aufnahme- und Immatrikulationsverfahren an der PHZH
 Nichterscheinen
 und Prüfungsabbruch
 
-§ 11. 1 Die Prüfung im entsprechenden Fach gilt als nicht bestanden, wenn die Kandidatin oder der Kandidat ohne rechtzeitige Angabe unverschuldeter Verhinderungsgründe einem Prüfungstermin
-fernbleibt oder die Prüfung abbricht. Gründe, die sich auf eine bereits
-abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
+§ 11. 1 Die Prüfung im entsprechenden Fach gilt als nicht bestanden, wenn die Kandidatin oder der Kandidat ohne rechtzeitige Angabe
+unverschuldeter Verhinderungsgründe einem Prüfungstermin fernbleibt,
+zu spät erscheint oder die Prüfung abbricht. Gründe, die sich auf eine
+bereits abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
 2 Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
 3 Die Aufnahmekommission entscheidet über die Anerkennung
 des Verhinderungsgrunds.
@@ -166,44 +166,141 @@ der Erwahrung der Prüfungsnoten möglich. Die Frist kann durch die
 Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt
 werden.
 
-C. Immatrikulationsverfahren
-Anmeldung
+C. Aufnahmeverfahren für Quereinsteigende
+Zulassung zum
+Studium
 
-§ 15. 1 Das Immatrikulationsverfahren wird mit der schriftlichen
-Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine sowie
-weitere Einzelheiten fest und veröffentlicht diese auf der Homepage.
-2 Eine verspätete Anmeldung kann nur unter Nachweis wichtiger
-Gründe erfolgen. Im Falle von Krankheit und Unfall ist ein ärztliches
-Zeugnis einzureichen.
-3 Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge
-ist nicht gestattet.
-
+§ 15. 1 Voraussetzungen für die Zulassung zu den Studiengängen
+für Quereinsteigende sind:
+a. vollendetes 30. Altersjahr,
+b. Bachelorabschluss auf Hochschulstufe oder gleichwertige Ausbildung oder für die Kindergartenstufe ein gültiger Zulassungsausweis zum Regelstudiengang,
+c. Berufserfahrung im Umfang von 300 Stellenprozenten in einem
+Zeitraum von maximal sieben Jahren,
+d. erfolgreich abgeschlossenes Aufnahmeverfahren für Quereinsteigende.
 4
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
-§ 16. 1 Für die Anmeldung haben die Bewerberinnen und Bewer- Unterlagen
-ber der Kanzlei neben dem Anmeldeformular folgende Unterlagen
+2 Voraussetzungen für eine Zulassung mit Nachweis einer gleichwertigen Ausbildung zu einem Bachelorabschluss auf Hochschulstufe
+gemäss Abs. 1 lit. b sind:
+a. gymnasiale Maturität, Berufsmaturität oder FMS-Abschluss,
+b. abgeschlossene tertiäre Aus- und Weiterbildungen im Umfang eines
+Bachelorstudiums auf Hochschulstufe,
+c. studienrelevante tertiäre Bildungsleistungen im Umfang von
+60 ECTS-Punkten.
+
+§ 16. 1 Das Aufnahmeverfahren gliedert sich wie folgt:
+Stufen des
+Aufnahmea. Anmeldung und Zulassung zum Auswahlverfahren,
+verfahrens
+b. vorbereitende Aufgaben zum Auswahlverfahren,
+c. Auswahlverfahren.
+2 Die Aufnahmekommission entscheidet aufgrund der eingereichten Anmeldeunterlagen und der Vorbildung über die Zulassung zum
+Auswahlverfahren.
+§ 17. 1 Das Auswahlverfahren bildet den ersten Teil des Berufs- Auswahlverfahren
+eignungsverfahrens und umfasst mindestens:
+a. eine Präsentation,
+b. ein strukturiertes Interview,
+c. eine Fallbearbeitung.
+2 Die Aufgaben können aus schriftlichen und mündlichen Teilen
+bestehen.
+3 Es werden folgende überfachlichen, berufsrelevanten Kompetenzen überprüft:
+a. Kommunikations- und Interaktionsfähigkeit,
+b. Berufsmotivation und Engagement,
+c. Analyse und Strukturierungsfähigkeit,
+d. Reflexionsfähigkeit.
+4 Die Aufnahmekommission regelt die Einzelheiten.
+§ 18. 1 Das Auswahlverfahren gilt als nicht bestanden, wenn die Nichterscheinen
+Bewerberin oder der Bewerber ohne rechtzeitige Angabe unverschul- und Abbruch
+Auswahldeter Verhinderungsgründe dem Auswahlverfahren fernbleibt, zu spät des
+verfahrens
+erscheint oder das Auswahlverfahren abbricht.
+2 Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
+3 Die Aufnahmekommission entscheidet über die Anerkennung des
+Verhinderungsgrunds.
+
+1. 4. 16 - 92
+
+5
+
+414.412.1
+
+Aufnahme- und Immatrikulationsverfahren an der PHZH
+
+Unerlaubte
+Mittel
+
+§ 19. Werden unerlaubte Mittel verwendet, gilt das gesamte Auswahlverfahren als nicht bestanden. Ein allenfalls ausgestellter Ausweis
+wird als ungültig erklärt, eine allfällige Immatrikulation rückgängig
+gemacht.
+
+Beurteilung
+und Zulassungsentscheid
+
+§ 20. 1 Die Leistungen der Bewerberinnen und Bewerber im Auswahlverfahren werden von Expertinnen und Experten kriterienbasiert
+beurteilt.
+2 Die Aufnahmekommission entscheidet aufgrund der Ergebnisse
+im Auswahlverfahren über die Zulassung zum Studium.
+
+Wiederholung
+
+§ 21. 1 Das Auswahlverfahren kann einmal wiederholt werden.
+Die Wiederholung ist frühestens nach Ablauf eines Jahres möglich.
+2 Für die Wiederholung des Auswahlverfahrens muss aus den Anmeldeunterlagen eine Weiterentwicklung in den überfachlichen Kompetenzen hervorgehen. Die Aufnahmekommission entscheidet über
+die Zulassung zur Wiederholung des Auswahlverfahrens.
+3 Wer das Auswahlverfahren beim zweiten Mal nicht besteht, wird
+definitiv nicht zum Studium für Quereinsteigende zugelassen.
+
+Gültigkeitsdauer
+
+§ 22. Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach dem Zulassungsentscheid der Aufnahmekommission möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
+
+D. Immatrikulationsverfahren
+Anmeldung
+
+§ 23. 1 Das Immatrikulationsverfahren wird mit der schriftlichen
+Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine
+sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage.
+2 Eine verspätete Anmeldung kann nur unter Nachweis wichtiger
+Gründe erfolgen. Im Falle von Krankheit und Unfall ist ein ärztliches
+Zeugnis einzureichen.
+3 Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge
+ist nicht gestattet.
+
+Unterlagen
+
+§ 24. 1 Für die Anmeldung haben die Bewerberinnen und Bewerber der Kanzlei neben dem Anmeldeformular folgende Unterlagen
 einzureichen:
 a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen,
+
+6
+
+Aufnahme- und Immatrikulationsverfahren an der PHZH
+
+414.412.1
+
 b. den Zulassungsausweis (im Original oder in einer amtlich beglaubigten Abschrift),
 c. ein Passfoto,
 d. den Nachweis über die Bezahlung der Anmeldegebühr,
 e. einen aktuellen Strafregisterauszug oder eine gleichwertige Urkunde,
 f. ein Arztzeugnis,
-g. eine persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen und die Berufsmotivation,
+g. eine persönliche Standortbestimmung in Bezug auf berufsrelevante
+Kompetenzen und die Berufsmotivation,
 h. weitere im Einzelfall verlangte Unterlagen.
-2 Bewerberinnen und Bewerber, die zuvor an einer anderen Hochschule studierten, haben die Bescheinigung der Exmatrikulation einzureichen und zu bestätigen, dass sie nicht wegen fehlender Eignung
+2 Bewerberinnen und Bewerber für einen Studiengang für Quereinsteigende haben zusätzlich folgende Unterlagen einzureichen:
+a. Nachweis der Berufstätigkeit gemäss § 15 Abs. 1 lit. c,
+b. im Fall einer Anmeldung mit Nachweis einer gleichwertigen Ausbildung gemäss § 15 Abs. 2 ausführliche Unterlagen zu den Ausund Weiterbildungen und den berufsrelevanten Bildungsleistungen.
+3 Bewerberinnen und Bewerber, die zuvor an einer anderen Hochschule studierten, haben die Bescheinigung der Exmatrikulation einzureichen und zu bestätigen, dass sie nicht wegen fehlender Eignung
 oder endgültigen Nichtbestehens von Modulen, Prüfungen oder Praktika ausgeschlossen wurden.
-3 Für die Anmeldung zu Studiengängen mit besonderen Zulassungsvoraussetzungen richten sich die einzureichenden Unterlagen nach den
-Bestimmungen für das jeweilige Angebot.
-4 Für Unterlagen, die nicht in deutscher, französischer, italienischer
+4 Für die Anmeldung zu Studiengängen mit besonderen Zulassungsvoraussetzungen richten sich die weiteren einzureichenden Unterlagen
+nach den Bestimmungen für das jeweilige Angebot.
+5 Für Unterlagen, die nicht in deutscher, französischer, italienischer
 oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte
 Übersetzung in einer der genannten Sprachen beizulegen.
-§ 17. 1 Die Bewerberinnen und Bewerber werden mit der Imma- Immatrikulation
-trikulation zum Studium zugelassen und erlangen die Berechtigung,
+§ 25. 1 Die Bewerberinnen und Bewerber werden mit der Immat- Immatrikulation
+rikulation zum Studium zugelassen und erlangen die Berechtigung,
 Leistungen in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn
 die Zulassungsvoraussetzungen erfüllt sind, der Nachweis ausreichender Deutschkenntnisse erbracht und die Semestergebühr bezahlt ist.
 2 Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestätigen und die Semestergebühr zu bezahlen, solange
@@ -212,9 +309,9 @@ sie Leistungen beziehen.
 ist in der Regel nicht gestattet. Die Prorektorin oder der Prorektor
 Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
 
-1. 1. 15 - 87
+1. 4. 16 - 92
 
-5
+7
 
 414.412.1
 
@@ -223,24 +320,22 @@ Aufnahme- und Immatrikulationsverfahren an der PHZH
 Nachweis der
 Immatrikulation
 
-§ 18. 1 Immatrikulierte Studierende, die Leistungen in Anspruch
+§ 26. 1 Immatrikulierte Studierende, die Leistungen in Anspruch
 nehmen, müssen sich mittels Legitimationskarte (CampusCard) ausweisen.
 2 Wer seine Berechtigung nicht nachweisen kann, wird vom Leistungsbezug ausgeschlossen.
 
-Änderung
-persönlicher
-Daten
+Änderung persönlicher Daten
 
-§ 19. 1 Die Studierenden sind verpflichtet, Änderungen von Namen, Zivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage
-der Legitimationskarte und der entsprechenden amtlichen Dokumente
-persönlich zu melden.
-2 Adressänderungen sind innert zehn Tagen bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt,
+§ 27. 1 Die Studierenden sind verpflichtet, Änderungen von Namen,
+Zivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der
+Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
+2 Adressänderungen sind innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt,
 wenn die Adressänderung nicht fristgerecht angezeigt wurde.
 
 Studienunterbruch und
 Mobilitätsstudium
 
-§ 20. 1 Studierenden, die aus wichtigen Gründen wie Krankheit,
+§ 28. 1 Studierenden, die aus wichtigen Gründen wie Krankheit,
 Schwangerschaft, Militär- oder Zivildienst das Studium unterbrechen
 müssen, kann während maximal zwei Semestern Urlaub gewährt werden. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Abteilungsleitung. Gesuche
 sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als
@@ -252,14 +347,15 @@ weiterhin zu entrichten.
 Streichung der
 Immatrikulation
 
-§ 21. 1 Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen in Anspruch zu nehmen. Eine Streichung aufgrund
+§ 29. 1 Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen in Anspruch zu nehmen. Eine Streichung aufgrund
 Abs. 2 lit. a und c bewirkt den definitiven Ausschluss von sämtlichen
 Aus- und Weiterbildungsangeboten.
-2 Die Streichung der Immatrikulation erfolgt nach einer schriftlichen Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid:
+2 Die Streichung der Immatrikulation erfolgt nach einer schriftlichen
+Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid:
 a. der Rektorin oder des Rektors bei schwerwiegenden oder wiederholten Verstössen gegen die Disziplinarordnung,
 b. der Prorektoratsleitung Ausbildung wegen definitiven Ausschlusses infolge ungenügender Leistungen und ungenügender Eignungsbeurteilung während des Studiums,
 
-6
+8
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
@@ -271,11 +367,11 @@ Immatrikulation.
 
 1
 
-OS 69, 379; Begründung siehe ABl 2014-07-25.
-Inkrafttreten: 1. Januar 2015.
+OS 71, 24; Begründung siehe ABl 2015-12-24.
+Inkrafttreten: 1. März 2016.
 3 LS 414.101.
 2
 
-1. 1. 15 - 87
+1. 4. 16 - 92
 
-7
+9
