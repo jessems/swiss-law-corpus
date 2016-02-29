@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20130101-fr-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20160301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20160301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ formation professionnelle
 412.106.1
 
 (Ordonnance sur l’IFFP)
-du 14 septembre 2005 (Etat le 1er janvier 2013)
+du 14 septembre 2005 (Etat le 1er mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 de la loi fédérale du 13 décembre 2002 sur la formation
@@ -33,15 +33,19 @@ Objet
 
 La présente ordonnance règle les activités, l’organisation et le financement de
 l’Institut fédéral des hautes études en formation professionnelle (institut).
-Art. 2
+Art. 22
 
-Forme juridique
+Institut des hautes études
 
-1 L’institut est un établissement de droit public de la Confédération, doté de la per-
+1 L’institut est un établissement de droit public doté d’une personnalité juridique
 
-sonnalité juridique et ayant son siège à Berne.
-2 Il est autonome dans son organisation et sa gestion; il tient sa propre comptabilité.
-3 L’institut est géré selon les principes de l’économie d’entreprise.
+propre.
+2 Il est autonome dans son organisation, pour autant qu’aucune disposition contraire
+
+ne soit prévue dans la présente ordonnance.
+3 Il tient sa propre comptabilité.
+4 Il est géré selon les principes de l’économie d’entreprise.
+5 Il a son siège à Berne et est inscrit au registre du commerce.
 
 Art. 3
 
@@ -57,6 +61,9 @@ Suisse romande, en Suisse alémanique et en Suisse italienne.
 RO 2005 4607
 1
 RS 412.10
+2
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
 
 1
 
@@ -67,23 +74,9 @@ Formation professionnelle
 
 Coopération
 
-L’institut collabore avec les hautes écoles en Suisse et à l’étranger, avec le Secrétariat d’Etat à la formation, à la recherche et à l’innovation2 ainsi qu’avec d’autres
+L’institut collabore avec les hautes écoles en Suisse et à l’étranger, avec le Secrétariat d’Etat à la formation, à la recherche et à l’innovation3 ainsi qu’avec d’autres
 autorités, institutions et organisations actives dans la formation professionnelle.
-Art. 5
-
-Activités annexes à but lucratif
-
-1 L’institut peut fournir des prestations à des tiers aux conditions du marché pour
-
-autant que ces prestations soient étroitement liées aux tâches qui lui sont confiées et
-qu’elles ne compromettent pas l’exécution de ces dernières.
-2 Il doit organiser sa comptabilité de sorte que les coûts et les recettes de chaque
-
-prestation apparaissent clairement. Les activités annexes à but lucratif ne peuvent
-faire l’objet d’un subventionnement croisé.
-3 Il est soumis, dans le domaine des activités annexes à but lucratif, aux mêmes
-
-prescriptions en matière de droit de la concurrence que les prestataires privés.
+Art. 54
 
 Chapitre 2
 
@@ -97,17 +90,24 @@ Filières d’études sanctionnées par un diplôme
 
 titulaires d’un diplôme d’une haute école ou d’un diplôme obtenu au terme d’une
 formation professionnelle supérieure visée au chap. 3 de la LFPr.
-2 La
+2 Une filière d’études sanctionnée par un diplôme comprend 1800 heures de travail,
 
-filière d’études sanctionnée par un diplôme équivaut à 60 crédits ECTS
-conformément aux directives de Bologne du 4 décembre 20033. Les diplômes donnent à leur titulaire le droit de porter les titres suivants:
+ce qui correspond à 60 crédits selon l’art. 2 des directives de Bologne HES et HEP
+du 28 mai 20155.6
+3 En fonction de la filière d’études, les diplômes donnent à leur titulaire le droit de
+
+porter l’un des titres suivants:
 a.
 
 enseignant de la formation professionnelle diplômé;
 
 b.
 
-enseignant d’école supérieure diplômé.
+enseignant diplômé pour l’enseignement menant à la maturité professionnelle en école professionnelle;
+
+c.
+
+enseignant d’école supérieure diplômé.7
 
 Art. 7
 
@@ -118,352 +118,537 @@ Filière master
 école.
 2 La filière master équivaut à un nombre de crédits ECTS compris entre 90 à 120
 
-selon les directives de Bologne du 4 décembre 20034. Le diplôme donne à son titulaire le droit de porter le titre de «Master of Science en formation professionnelle».
-3 L’institut fait accréditer la filière master.
-
-2
+selon les directives de Bologne du 4 décembre 20038. Le diplôme donne à son titulaire le droit de porter le titre de «Master of Science en formation professionnelle».
+3 …9
 
 3
+
 4
+5
+6
+7
+8
+9
 
 2
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
+Abrogé par le ch. I de l’O du 27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
+RS 414.205.4
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
 RS 414.205.1
-RS 414.205.1
-
-Ordonnance sur l’IFFP
-
-Art. 8
+Abrogé par le ch. I de l’O du 27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
 
 412.106.1
+
+O sur l’IFFP
+
+Art. 8
 
 Autres offres de formation et de formation continue
 
 Le conseil de l’institut règle les autres offres de formation, les offres de formation
 continue ainsi que les dénominations des titres décernés.
-Art. 95
+Art. 910
 
 Règlement relatif aux offres de formation
 
 Le conseil de l’institut établit un règlement régissant les études, le contrôle des
 prestations et les examens.
 
-Chapitre 3
-
-Organisation
-
-Art. 10
-
+Chapitre 311 Organisation
+Section 1
 Organes
-
-1 L’institut6 comprend les organes suivants:
-
+Art. 10
+L’institut comprend les organes suivants:
 a.
 
-le conseil de l’institut;
+le conseil de l’IFFP;
 
 b.
 
-le directeur;
+la direction de l’institut;
 
 c.
 
 l’organe de révision.
 
-2 L’autorité de nomination peut, pour des raisons majeures, révoquer un organe ou
+Section 2
 
-l’un des membres d’un organe.7
-Art. 118
+Conseil de l’IFFP
 
-Conseil de l’institut
+Art. 11
 
-1 Le conseil de l’institut se compose de neuf membres ayant qualité d’experts.
-2 Le Conseil fédéral nomme les membres pour une durée de quatre ans. Les mem-
+Statut, nomination, révocation et conditions contractuelles
 
-bres du conseil de l’institut peuvent être reconduits à deux reprises dans leurs fonctions.
-3 Le Conseil fédéral nomme le président et le vice-président.
-4 Le conseil de l’institut préserve les intérêts de l’IFFP. Ses membres ne participent
+1 Le conseil de l’IFFP est l’organe de direction suprême.
+2 Il se compose de sept à neuf membres ayant qualité d’experts.
+3 Le Conseil fédéral nomme les membres pour une durée maximale de quatre ans.
 
-pas aux décisions qui les concernent directement ou qui concernent une personne
-proche. Si des conflits d’intérêts perdurent, ils renoncent à leurs fonctions.
-5 Le Conseil fédéral fixe, lors de la nomination des membres du conseil, les salaires
+Le mandat des membres est limité à douze ans au total. Il prend fin à l’expiration de
+l’année civile correspondante.
+4 Le Conseil fédéral désigne le président.
+5 Il fixe les honoraires versés aux membres du conseil de l’IFFP et les autres condi-
 
-de base, les indemnités journalières et les autres indemnités.
-6 Le conseil de l’institut est chargé des tâches suivantes:
+tions contractuelles avec leur nomination. Le contrat avec l’IFFP est régi par le droit
+public; les dispositions du code des obligations12 s’appliquent en outre par analogie.
+6 Il peut à tout moment révoquer des membres pour des raisons majeures.
 
-a.
+10
+11
+12
 
-5
-6
-
-7
-8
-
-définir la stratégie de l’institut dans le cadre des directives données par le
-Conseil fédéral;
 RO 2011 1369
-Nouvelle expression selon selon le ch. II 6 de l’O du 21 mai 2008 modifiant le droit
-fédéral à la suite du changement de régime de prévoyance de PUBLICA, en vigueur
-depuis le 1er juil. 2008 (RO 2008 2181).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+RS 220
 
 3
 
 412.106.1
+Art. 11a
 
 Formation professionnelle
 
-b.
+Obligations
 
-représenter l’institut auprès du Département fédéral de l’économie, de la
-formation et de la recherche (DEFR)9 et des autorités fédérales;
+1 Les membres du conseil de l’IFFP exécutent leurs tâches avec toute la diligence
 
-c.
+requise et veillent fidèlement aux intérêts de l’institut.
+2 Ils sont tenus de garder le secret pendant la durée de leur mandat au sein du conseil
 
-définir les objectifs stratégiques, rédiger le rapport annuel sur la réalisation
-de ces objectifs et établir les comptes annuels;
+de l’IFFP et au-delà.
+Art. 11b
 
-d.
+Liens d’intérêts
 
-établir les comptes annuels et le rapport de gestion, et les publier après
-approbation du Conseil fédéral;
+1 Toute personne qui se porte candidate pour être nommée au conseil de l’IFFP doit
 
-e.
+déclarer ses liens d’intérêts au Conseil fédéral.
+2 Les membres du conseil de l’IFFP communiquent sans délai au conseil de l’IFFP
 
-édicter le règlement interne;
+tout changement affectant leurs liens d’intérêts.
+3 Le conseil de l’IFFP prend les mesures nécessaires pour protéger les intérêts de
 
-f.
+l’institut et prévenir les conflits d’intérêts. Il rend compte des communications
+visées à l’al. 2 dans le cadre du rapport de gestion.
+4 Si un lien d’intérêt est incompatible avec la qualité de membre du conseil de
 
-fixer dans un autre règlement l’organisation de l’institut ainsi que la composition et les tâches de la direction de ce dernier;
+l’IFFP et que le membre maintient ses intérêts, le Département fédéral de l’économie, de la formation et de la recherche (DEFR) demande sa révocation.
+Art. 11c
 
-g.
+Tâches
 
-édicter des dispositions d’exécution relatives à la comptabilité sous réserve
-de l’approbation du Conseil fédéral;
-
-h.
-
-nommer le directeur, sous réserve de l’approbation du Conseil fédéral;
-
-i.
-
-nommer, à la requête du directeur, les autres membres de la direction de
-l’institut;
-
-j.
-
-exécuter d’autres tâches conformément aux prescriptions du règlement
-interne.
-
-7 Il est en outre chargé des tâches définies aux art. 9, 15, 16, 18a, 21, 26, 33 et 34.
-
-Art. 12
-
-Directeur
-
-1 Le directeur est subordonné au conseil de l’institut et prend part à ses séances avec
-
-voix consultative.
-1bis Il préserve les intérêts de l’institut. Il ne participe pas aux décisions qui le
-
-concernent directement ou qui concernent une personne proche.10
-2 Le directeur est chargé des tâches suivantes:
-
-a.
-
-organiser et diriger l’institut;
-
-b.
-
-engager le personnel dans les cas où cela n’est pas de la compétence du
-conseil de l’institut.
-
-3 Sont de la compétence du directeur toutes les tâches qui ne sont pas attribuées à un
-
-autre organe.
-Art. 1311
-
-Organe de révision
-
-1 Le Conseil fédéral nomme l’organe de révision. Il peut le révoquer.
-
-9
-
-10
-11
+1 Le conseil de l’IFFP est chargé des tâches suivantes:
 
 4
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
-
-Ordonnance sur l’IFFP
-
-412.106.1
-
-2 L’organe
-
-de révision rend compte du résultat de son contrôle au conseil de
-l’institut et au Conseil fédéral.
-
-3 Le Conseil fédéral peut faire vérifier des faits particuliers par l’organe de révision.
-4 S’appliquent en outre par analogie:
-
 a.
 
-les dispositions du droit de la société anonyme sur le contrôle ordinaire, en
-ce qui concerne les attributions de l’organe de révision et son indépendance;
+il assure la mise en œuvre des objectifs stratégiques du Conseil fédéral et
+dresse annuellement à l’intention de ce dernier un rapport relatif à leur réalisation;
 
 b.
 
-les dispositions du droit de la société anonyme relatives aux sociétés ouvertes au public, en ce qui concerne les exigences imposées à l’organe de révision.
+il édicte le règlement d’organisation et le règlement interne;
 
-Chapitre 4
-Groupes de personnes affiliées à l’institut et activités de ces personnes
+c.
+
+il édicte l’ordonnance sur le personnel de l’IFFP après consultation des partenaires sociaux, ainsi que l’ordonnance sur les émoluments, et les soumet
+au Conseil fédéral pour approbation;
+
+d.
+
+il représente l’institut auprès du DEFR, des cantons et des organisations du
+monde du travail;
+
+e.
+
+il lui revient, le cas échéant, de libérer les membres du conseil de l’IFFP, la
+direction de l’institut, le personnel et les tiers mandatés de l’obligation de
+garder le secret;
+
+f.
+
+il exploite un système d’information du personnel;
+
+g.
+
+il conclut le contrat d’affiliation à la Caisse fédérale de pensions
+(PUBLICA) et le soumet à l’approbation du Conseil fédéral;
+
+h.
+
+il règle la composition, l’élection et l’organisation de l’organe paritaire de la
+caisse de prévoyance;
+
+i.
+
+il est compétent pour conclure, modifier et résilier les rapports de travail
+avec le directeur de l’institut; la conclusion et la résiliation de ces rapports
+de travail requièrent l’approbation du Conseil fédéral;
+
+412.106.1
+
+O sur l’IFFP
+
+j.
+
+il décide, sur proposition du directeur de l’institut, de la conclusion, de la
+modification et de la résiliation des rapports de travail avec les autres
+membres de la direction de l’institut;
+
+k.
+
+il approuve la proposition du directeur de l’institut relative au choix du
+directeur suppléant;
+
+l.
+
+il est compétent pour conclure, modifier et résilier les rapports de travail
+avec les collaborateurs de son secrétariat;
+
+m. il exerce la surveillance sur la direction de l’institut;
+n.
+
+il établit un système de contrôle interne et un système de gestion des risques
+adaptés à l’institut;
+
+o.
+
+il détermine l’utilisation des réserves dans le cadre des directives du Conseil
+fédéral;
+
+p.
+
+il approuve le budget et demande, conformément à l’art. 24, al. 1, dans le
+cadre du message relatif à la formation, la recherche et l’innovation, la contribution financière visée à l’art. 29, al. 1, let. a;
+
+q.
+
+il établit et adopte chaque année un rapport de gestion et en soumet la version définitive à l’approbation du Conseil fédéral; il lui propose simultanément de lui donner décharge et lui soumet une proposition sur l’utilisation
+d’un éventuel bénéfice; il publie le rapport de gestion après son approbation
+par le Conseil fédéral;
+
+r.
+
+il établit et signe avec les partenaires sociaux un plan social éventuel au sens
+de l’art. 31, al. 4, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)13;
+
+s.
+
+il exécute les autres tâches visées aux art. 8, 9, 15b, 16a et 34.
+
+2 Il peut déléguer au directeur de l’institut, dans son règlement d’organisation, les
+
+tâches de la direction de l’institut visées à l’art. 12a, let. c, d, f et g. Il peut en outre
+déléguer au directeur d’autres tâches de la direction de l’institut, dans la mesure où
+cela s’avère nécessaire pour garantir l’intégration de l’institut au sein de l’espace
+suisse des hautes écoles.
+
+Section 3
+
+Direction de l’institut
+
+Art. 12
+
+Statut, composition et présidence
+
+1 La direction de l’institut est l’organe opérationnel.
+2 Elle se compose du directeur de l’institut et des responsables nationaux de secteur.
+3 Le directeur préside la direction de l’institut et dirige l’institut.
+
+13
+
+RS 172.220.1
+
+5
+
+412.106.1
+Art. 12a
+
+Formation professionnelle
+
+Tâches
+
+La direction de l’institut accomplit les tâches suivantes:
+a.
+
+elle dirige les affaires;
+
+b.
+
+elle coordonne les offres et les prestations de l’institut en conformité avec la
+LFPr, la stratégie définie par le Conseil fédéral pour l’institut, ainsi que les
+directives du conseil de l’IFFP;
+
+c.
+
+elle rend les décisions conformément au règlement d’organisation du conseil
+de l’IFFP;
+
+d.
+
+elle élabore les bases de décision du conseil de l’IFFP;
+
+e.
+
+elle présente régulièrement un rapport au conseil de l’IFFP et l’informe
+immédiatement en cas d’événement particulier;
+
+f.
+
+elle représente l’institut vis-à-vis de l’extérieur, sous réserve de la responsabilité du conseil de l’IFFP selon l’art. 11c, al. 1, let. d;
+
+g.
+
+elle décide de la conclusion, de la modification et de la résiliation des rapports de travail avec le personnel de l’institut, sous réserve de la responsabilité du conseil de l’IFFP selon l’art. 11c, al. 1, let. h à k;
+
+h.
+
+elle rencontre les partenaires sociaux au moins une fois par année; elle les
+consulte avant l’adoption de dispositions en matière de politique du personnel;
+
+i.
+
+elle accomplit toutes les tâches que la présente ordonnance n’attribue pas à
+un autre organe.
+
+Section 4
+
+Organe de révision
+
+Art. 13
+1 Le Conseil fédéral nomme l’organe de révision.
+2 Les dispositions du droit des sociétés anonymes relatives à la révision ordinaire
+
+s’appliquent par analogie à l’organe de révision et à la révision.
+3 L’organe de révision vérifie les comptes annuels et les informations contenues
+
+dans le rapport sur l’état de la situation qui concernent la gestion des risques et les
+éventuelles contradictions en matière de reporting sur le personnel.
+4 Il dresse à l’intention du conseil de l’IFFP et du Conseil fédéral un rapport détaillé
+sur le résultat de son examen.
+5 Le Conseil fédéral peut faire vérifier des faits particuliers par l’organe de révision.
+6 Il peut révoquer l’organe de révision.
+
+6
+
+412.106.1
+
+O sur l’IFFP
+
+Chapitre 414 Groupes de personnes affiliées à l’institut
 Section 1
-Dispositions générales
+Terme et organes
 Art. 14
+1 Les groupes de personnes affiliées à l’institut sont:
 
-Groupes de personnes affiliées à l’institut
-
-Par groupes de personnes affiliées à l’institut on entend les groupes de personnes
-suivants:
 a.
 
 les membres de la direction de l’institut;
 
 b.
 
-les enseignants12;
+le personnel scientifique;
 
 c.
 
-les chargés de cours;
+le personnel administratif et le personnel technique;
 
 d.
 
-les collaborateurs scientifiques;
+les étudiants au sens de l’art. 15c, al. 1.
 
-e.
+2 La participation des groupes de personnes affiliées à l’institut s’exerce au sein de
 
-le personnel administratif et le personnel technique;
+l’assemblée du personnel et des conseils régionaux des étudiants.
 
-f.
+Section 2
 
-les étudiants.
+Assemblée du personnel
 
 Art. 15
 
-Assemblée de l’institut
+Election
 
-1 L’assemblée de l’institut comprend un nombre paritaire de représentants de chacun
-
-des groupes de personnes affiliées à l’institut. Chacun de ces groupes élit ses propres
-représentants. On veillera à une représentation équitable des régions linguistiques et
-des sexes.
-2 Le conseil de l’institut consulte l’assemblée de l’institut avant de prendre des déci-
-
-sions d’intérêt général pour ce dernier.
-Art. 16
-
-Rapports de travail et engagements contractuels
-
-1 Les rapports de travail au sein de l’institut sont régis:
+1 L’assemblée du personnel est composée comme suit:
 
 a.
-12
-13
 
-par la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)13;
-Selon l’erratum publié au RO 2006 4867, il a été tenu compte de cette mod. dans tout le
-texte.
-RS 172.220.1
+un représentant de la direction de l’institut;
 
-5
+b.
+
+six représentants du personnel scientifique;
+
+c.
+
+deux représentants du personnel administratif et du personnel technique.
+
+2 Chaque groupe visé à l’al. 1 élit ses représentants.
+3 Les groupes veillent ensemble à une représentation équitable des régions linguis-
+
+tiques, des fonctions et des sexes.
+Art. 15a
+
+Organisation
+
+1 L’assemblée du personnel se réunit en séance plénière au minimum une fois par
+
+an.
+2 Elle instaure une commission du personnel. Celle-ci est composée de cinq repré-
+
+sentants de l’assemblée du personnel selon l’art. 15, al. 1, let b et c. Lors de la composition de la commission du personnel, l’assemblée du personnel veille à une
+représentation équitable des régions linguistiques, des fonctions et des sexes.
+Art. 15b
+
+Droit d’être entendu, compétences et obligations
+
+1 Avant
+
+d’adopter des décisions importantes, la direction de l’institut consulte
+l’assemblée du personnel. Celle-ci peut également être entendue par le conseil de
+l’IFFP lorsque des décisions importantes doivent être prises.
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+
+7
 
 412.106.1
-b.
 
 Formation professionnelle
 
-par les dispositions d’exécution de la LPers, pour autant que la présente
-ordonnance et les dispositions d’exécution supplémentaires visées à l’al. 2
-n’en disposent pas autrement.
+2 La commission du personnel est consultée avant toute décision importante du
 
-2 Si nécessaire, le conseil de l’institut édicte des dispositions d’exécution supplé-
+Conseil de l’IFFP et de la direction de l’institut en matière de politique du personnel.
+Dans les affaires relatives au personnel, la commission du personnel est tenue de
+garantir la protection de la personnalité.
+3 L’assemblée du personnel et la commission du personnel remettent par écrit, dans
 
-mentaires relatives aux rapports de travail, dans le cadre de la LPers et de la présente
-ordonnance, sous réserve de l’approbation du Conseil fédéral.
-3 Le conseil de l’institut est l’autorité compétente au sens de l’art. 2 de l’ordonnance
+un délai de deux mois, leurs prises de position selon les al. 1 et 2.
+4 Elles peuvent remettre à tout moment au conseil de l’IFFP ou à la direction de
 
-du 3 juillet 2001 sur le personnel de la Confédération (OPers)14. Il est également
-compétent pour prendre les décisions relatives à l’évaluation des fonctions et à la
-classification visées aux art. 52 à 54 OPers et pour fixer les indemnités conformément à l’art. 72 OPers.
-4 Les chargés de cours sont engagés sur la base d’un mandat, sous réserve d’un autre
+l’institut des prises de position concernant des processus, des décisions ou des
+questions qui sont importants pour l’institut ou qui relèvent de la politique du personnel.
 
-accord.
+Section 3
+
+Etudiants et conseils des étudiants
+
+Art. 15c
+1 Les étudiants de l’institut sont:
+
+a.
+
+les étudiants de la filière master (M Sc);
+
+b.
+
+les étudiants des filières d’études sanctionnées par un diplôme;
+
+c.
+
+les étudiants des filières d’études sanctionnées par un certificat;
+
+d.
+
+les étudiants des formations complémentaires.
+
+2 Chaque institut régional dispose d’un conseil des étudiants, dans lequel ces der-
+
+niers exercent leurs droits de participation.
+3 Un conseil des étudiants se compose d’au moins un délégué de chaque groupe
+
+d’étudiants visé à l’al. 1 qui est représenté dans l’institut régional concerné. Les
+personnes élues peuvent rester membres du conseil des étudiants pendant deux ans
+au plus après la fin de leurs études.
+4 Chaque groupe d’étudiants élit ses délégués.
+5 Les conseils des étudiants sont consultés par la direction de l’institut pour les
+
+questions qui présentent un intérêt pour eux.
+
+8
+
+412.106.1
+
+O sur l’IFFP
+
+Chapitre 4a
+Rapports de travail, prévoyance professionnelle, droit sur les biens
+immatériels15
+Art. 1616
+
+Loi sur le personnel de la Confédération
+
+1 La direction de l’institut et le reste du personnel sont soumis à la LPers17. L’institut
+
+a qualité d’employeur conformément à l’art. 3, al. 2, LPers.
+2 Le conseil de l’IFFP réglemente dans l’ordonnance sur le personnel notamment le
+
+salaire et les prestations annexes, le temps et le lieu de travail, ainsi que le développement du personnel.
+Art. 16a18
+
+Fonctions et classes de salaire
+
+1 Le conseil de l’IFFP définit les fonctions au sein de l’institut et fixe les classes de
+
+salaire dans le cadre de l’art. 36 de l’ordonnance du 3 juillet 2001 sur le personnel de
+la Confédération (OPers)19.
+2 Il peut déléguer cette compétence à la direction de l’institut pour tous les collaborateurs à l’exception des fonctions et des classes de salaire des membres de la direction et à l’exception de la fonction des professeurs.
+3 La fonction de directeur est affectée à la classe de salaire 33 selon l’art. 36 OPers.
+
 Art. 17
 
 Mobilité du personnel scientifique
 
 L’institut encourage la mobilité du personnel scientifique au moyen d’une politique
 du personnel et d’une politique salariale appropriées.
-Art. 1815
+Art. 1820
 
 Prévoyance professionnelle
 
-Les personnes ayant des rapports de travail avec l’institut sont assurées auprès de la
-Caisse fédérale de pensions PUBLICA conformément à la législation applicable en
-la matière. L’institut est l’employeur au sens de l’art. 32b, al. 2, LPers16.
-Art. 18a17
+1 Le personnel ayant des rapports de travail avec l’institut est assuré auprès de
 
-Organe paritaire de la caisse de prévoyance
+PUBLICA conformément aux dispositions des art. 32a à 32m LPers21.
+2 L’institut a qualité d’employeur au sens de l’art. 32b, al. 2, LPers.
 
-1 Le conseil de l’institut règle la composition, la procédure d’élection et l’organi-
-
-sation de l’organe paritaire de la caisse de prévoyance de l’institut. Dans le cas des
-caisses de prévoyance communes, les employeurs doivent se concerter sur leurs
-réglementations.
-2 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
-
-tes et qualifiées pour l’exercice de leur tâche de gestion. Dans la mesure du possible,
-les sexes et les langues officielles doivent être représentés équitablement.
-3 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
-
-mission de la caisse de PUBLICA.
-
-14
 15
-
 16
 17
+18
+19
+20
+21
 
-6
-
-RS 172.220.111.3
-Nouvelle teneur selon le ch. II 6 de l’O du 21 mai 2008 modifiant le droit fédéral à la
-suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juil. 2008 (RO 2008 2181).
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
 RS 172.220.1
-Introduit par le ch. 4 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
-prévoyance de la Confédération (RO 2007 2235).
+Introduit par ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+RS 172.220.1
 
-Ordonnance sur l’IFFP
-
-Art. 19
+9
 
 412.106.1
+
+Formation professionnelle
+
+Art. 18a22
+Art. 19
 
 Droits sur des biens immatériels
 
@@ -481,187 +666,142 @@ d’auteur sur les autres catégories d’œuvres.
 3 Les personnes qui ont créé des biens immatériels au sens des al. 1 et 2 ont droit à
 
 une participation appropriée au bénéfice éventuel de leur exploitation.
-
-Section 2
-
-Enseignants
-
-Art. 20
-
-Tâches des enseignants
-
-1 Les enseignants ont pour tâche de former des responsables de la formation profes-
-
-sionnelle qualifiés et compétents dans leur domaine.
-2 Ils assurent la promotion de leur domaine de spécialisation par le biais de la
-
-recherche scientifique. Ils répondent de la diffusion et de la publication des résultats
-des recherches entreprises.
-Art. 21
-
-Activités hors de l’institut
-
-1 Les enseignants peuvent, en plus de leurs activités d’enseignement, exercer en leur
-
-nom une activité professionnelle à titre d’experts, à leur compte et sous leur propre
-responsabilité.
-2 Pour exercer les activités visées à l’al. 1, les enseignants doivent, sur demande du
-
-directeur, avoir obtenu l’autorisation du conseil de l’institut où ils enseignent.
-L’autorisation leur est accordée pour autant que leurs activités ne soient pas contraires aux intérêts de l’institut.
-3 Lorsque les enseignants ont recours, dans le cadre d’activités externes rémunérées
-
-visées à l’al. 1, à des ressources de l’institut telles que le personnel, les installations
-informatiques, la bibliothèque ou le secrétariat, ils doivent dédommager l’institut. Le
-conseil de l’institut édicte des prescriptions à ce sujet.
-Art. 22
-
-Engagement des enseignants
-
-1 Peut être nommée enseignant la personne qui a obtenu au minimum une licence ou
-
-un master dans une haute école et qui dispose de compétences dans le domaine de la
-pédagogie professionnelle.
-
-7
-
-412.106.1
-
-Formation professionnelle
-
-2 Peut également être nommée enseignant la personne qui dispose d’une qualifica-
-
-tion particulière, notamment celle qui a enseigné pendant plus de cinq ans dans le
-domaine de la formation professionnelle.
-
-Section 3
-
-Collaborateurs scientifiques
-
-Art. 23
-1 Les collaborateurs scientifiques effectuent des travaux de recherche et de dévelop-
-
-pement pour soutenir les enseignants. Ils participent également à la fourniture de
-prestations générales.
-2 Ils doivent être titulaires d’un diplôme d’une haute école.
+Art. 20 à 2323
 
 Chapitre 5
 
 Sauvegarde des intérêts de la Confédération
 
-Art. 2418
+Art. 2424
 
 Surveillance
 
 1 L’institut est placé sous la surveillance du Conseil fédéral. Il entretient des rela-
 
-tions avec le Conseil fédéral par l’entremise du DEFR.
-2 Le Conseil fédéral exerce sa fonction de surveillance et de contrôle en particulier
+tions avec le Conseil fédéral par l’entremise du DEFR25.
+2 Le Conseil fédéral exerce sa fonction de surveillance notamment par:
 
-par:
+22
+
+23
+24
+25
+
+10
+
 a.
 
-la nomination des membres du conseil de l’institut et de sa présidente ou son
+la nomination et la révocation des membres du conseil de l’IFFP et de son
 président;
 
 b.
 
-l’approbation de la nomination de la directrice ou du directeur;
+l’approbation de la conclusion et de la résiliation des rapports de travail avec
+le directeur de l’institut;
 
 c.
 
-la nomination de l’organe de révision;
+la nomination et la révocation de l’organe de révision;
 
 d.
 
-l’approbation du rapport de gestion et des comptes annuels;
+l’approbation de l’ordonnance sur le personnel, de l’ordonnance sur les émoluments et du contrat d’affiliation à PUBLICA;
 
 e.
 
-la supervision des objectifs stratégiques;
+l’approbation du rapport de gestion et de la décision relative à l’utilisation
+d’un éventuel bénéfice;
 
-f.
-
-la décharge octroyée au conseil de l’institut.
-
-Art. 2519
-
-Objectifs stratégiques
-
-1 Le Conseil fédéral prescrit au conseil de l’institut les objectifs stratégiques que
-
-l’institut doit atteindre en termes de prestations et en tant qu’entreprise, en tenant
-compte des exigences générales de la politique de formation. Les méthodes et les
-critères qui doivent être appliqués pour déterminer si les objectifs ont été atteints
-sont fixés par la même occasion.
-2 La planification et la nature des objectifs stratégiques sont fonction du financement
-
-de la Confédération.
-18
-19
-
-8
-
+Introduit par le ch. 4 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la caisse de
+prévoyance de la Confédération (RO 2007 2235). Abrogé par le ch. I de l’O du
+27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
+Abrogés par le ch. I de l’O du 27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5933).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
-
-Ordonnance sur l’IFFP
-
-Art. 2620
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 412.106.1
 
-Compte rendu
+O sur l’IFFP
 
-1 Le conseil de l’institut soumet au Conseil fédéral, au plus tard six mois après la
+f.
 
-clôture de l’exercice, les documents suivants:
-a.
+l’établissement des objectifs stratégiques et l’examen annuel de leur réalisation;
 
-le rapport intérimaire sur la réalisation des objectifs stratégiques;
+g.
 
-b.
+l’octroi de la décharge au conseil de l’IFFP.26
 
-le rapport de gestion;
+3 Il peut consulter en tout temps tous les documents relatifs à l’activité de l’institut et
 
-c.
+demander des informations à ce sujet.27
+Art. 2528
 
-le rapport de vérification de l’organe de révision;
+Objectifs stratégiques
 
-d.
+1 Le Conseil fédéral fixe les objectifs stratégiques de l’institut pour quatre ans dans
 
-le rapport du Contrôle fédéral des finances, si celui-ci a procédé à un contrôle de l’institut durant l’exercice écoulé.
+le cadre des objectifs et des tâches de l’institut.
+2 Le DEFR consulte l’institut avant de soumettre une proposition au Conseil fédéral.
+3 Le Conseil fédéral détermine la planification et la nature des objectifs stratégiques
+en fonction du plafond de dépenses fixé par la Confédération.
 
-2 Le contenu du rapport de gestion est rédigé en conformité avec les art. 662 à 670
+Art. 2629
 
-du code des obligations (CO)21, celui du rapport de révision en conformité avec
-l’art. 728b CO.
-3 La dernière année de la période administrative et dans la perspective du renouvel-
+Rapport de gestion
 
-lement des objectifs atteints, le conseil de l’institut rédige à l’adresse du Conseil
-fédéral un rapport supplémentaire détaillé sur les objectifs atteints ou non.
-4 Le DEFR porte ces documents et ces rapports à la connaissance de la Commission
+1 Le rapport de gestion se compose des comptes annuels et du rapport sur l’état de la
 
-fédérale de la formation professionnelle. Celle-ci rédige un avis à l’adresse du
-Conseil fédéral.
+situation.
+2 Les comptes annuels (bouclement individuel) se composent du bilan, du compte de
+
+pertes et profits et de l’annexe.
+3 Le rapport sur l’état de la situation contient notamment des informations sur la
+
+gestion des risques et sur le développement du personnel.
+Art. 26a30
+
+Commission fédérale de la formation professionnelle
+
+1 Le DEFR peut porter à la connaissance de la Commission fédérale de la formation
+
+professionnelle les documents en lien avec l’élaboration des objectifs stratégiques de
+l’institut, ainsi que ceux en lien avec la rédaction du rapport de gestion.
+2 La Commission fédérale de la formation professionnelle peut rédiger des avis sur
+ces documents à l’intention du Conseil fédéral.
+
 Art. 27
 
 Données statistiques
 
 L’institut fournit au DEFR ou aux services désignés par ce dernier tous les documents et toutes les données nécessaires à l’exécution de la loi du 9 octobre 1992 sur
-la statistique fédérale22.
-Art. 28
+la statistique fédérale31.
+26
+27
+28
+29
+30
 
-Biens immobiliers
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
 
-1 La Confédération peut mettre à la disposition de l’institut des locaux adaptés à
+11
 
-l’accomplissement de ses tâches.
-2 L’utilisation de biens immobiliers de la Confédération est régie contractuellement
+412.106.1
 
-entre la Confédération et l’institut et couvre les frais afférents.
+Formation professionnelle
+
+Art. 2832
 
 Chapitre 6
 
@@ -673,10 +813,6 @@ Types de financement
 
 1 L’institut finance ses activités tout particulièrement par les divers moyens suivants:
 
-20
-21
-22
-
 a.
 
 la contribution financière de la Confédération;
@@ -684,17 +820,6 @@ la contribution financière de la Confédération;
 b.
 
 les émoluments;
-
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
-RS 220
-RS 431.01
-
-9
-
-412.106.1
-
-Formation professionnelle
 
 c.
 
@@ -726,7 +851,7 @@ Confédération lui accorde des prêts aux taux d’intérêt du marché.
 2 L’institut place les montants excédentaires auprès de la Confédération. Les fonds
 
 qui ne proviennent pas de la subvention fédérale sont rémunérés aux taux d’intérêt
-du marché.23
+du marché.33
 3 Les détails sont réglés par une convention passée entre l’institut et la Confédéra-
 
 tion.
@@ -740,52 +865,49 @@ financière et les résultats financiers de celui-ci.
 2 Elle est régie par les principes généraux de l’importance, de l’intelligibilité, de la
 
 continuité et du produit brut et doit être conforme aux normes de l’établissement des
-comptes énoncées dans la loi du 6 octobre 1989 sur les finances de la Confédération24.
-Art. 3225
+comptes énoncées dans la loi du 6 octobre 1989 sur les finances de la Confédération34.
+31
+32
+33
+34
 
-Bénéfice et réserves
+12
 
-1 Le Conseil fédéral statue annuellement sur l’utilisation d’un éventuel bénéfice dans
-
-le cadre de l’approbation des comptes.
-2 Il peut décider d’affecter le bénéfice aux réserves.
-3 Les réserves servent à compenser les pertes et à financer les projets et les investis-
-
-sements planifiés.
-23
-24
-
-25
-
-10
-
+RS 431.01
+Abrogé par le ch. I de l’O du 27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5933).
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
-ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
-7 oct. 2005 (RS 611.0).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5933).
-
-Ordonnance sur l’IFFP
 
 412.106.1
 
-4 Si, durant la période du crédit cadre, les réserves dépassent ce qu’il est raisonnable
+O sur l’IFFP
 
-d’attendre de l’institut ou si la nécessité d’un financement ou d’investissement
-planifiés n’est plus apparente, il y aura lieu d’en tenir compte lors de la fixation de la
-contribution financière de la Confédération.
+3 L’institut établit la comptabilité d’exploitation de manière à détailler les charges et
+
+les revenus des différentes prestations. Il doit s’abstenir de subventionner une prestation commerciale par une autre.35
+Art. 3236
+
+Bénéfice et réserves
+
+1 L’institut peut constituer des réserves. Il peut affecter aux réserves des ressources
+
+selon l’art. 29, al. 1, let. d.
+2 Les réserves ne peuvent excéder 10 % du budget annuel. Les ressources ne sont
+
+pas incluses.
+3 Les réserves sont utilisées pour compenser des pertes et pour financer des projets et
+
+des investissements prévus.
 Art. 33
 
 Emoluments
 
 1 L’institut perçoit des émoluments pour les prestations qu’il fournit.
-2 Le conseil de l’institut peut dispenser du régime des émoluments les formations et
+2 Le Conseil de l’IFFP peut, dans l’ordonnance sur les émoluments, dispenser du
 
-les formations continues:
+régime des émoluments les formations et les formations continues:37
 a.
 
 qui sont importantes pour le pilotage de la formation professionnelle;
@@ -810,15 +932,56 @@ d’études relatives aux filières mentionnées aux art. 6 et 8.
 
 4 Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur
 
-les émoluments (OGEmol)26 sont applicables.
+les émoluments (OGEmol)38 sont applicables.
+Art. 33a39
+
+Biens-fonds
+
+1 La Confédération loue à l’institut les locaux à Zollikofen utilisés par ce dernier.
+
+35
+36
+37
+38
+39
+
+2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
+7 oct. 2005 (RS 611.0).
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+RS 172.041.1
+Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+
+13
+
+412.106.1
+
+Formation professionnelle
+
+2 Les biens-fonds restent la propriété de la Confédération. Ils sont entretenus par
+
+elle.
+3 La Confédération facture à l’établissement un montant approprié pour la location
+
+du bien-fonds.
+4 La constitution et les modalités de la location sont réglées dans un contrat de droit
+
+public établi entre la Confédération et l’institut.
 
 Chapitre 7
 
 Droit disciplinaire
 
-Art. 34
-1 Les mesures disciplinaires sont:
+Art. 3440
+1 Par mesures disciplinaires à l’encontre des étudiants on entend les mesures sui-
 
+vantes:
 a.
 
 l’avertissement;
@@ -826,42 +989,17 @@ l’avertissement;
 b.
 
 l’avertissement avec menace d’exclusion des manifestations, des cours et
-des examens de l’institut;
+des examens;
 
 c.
 
-l’exclusion des manifestations, des cours et des examens de l’Institut.
+l’exclusion des manifestations, des cours et des examens.
 
-2 Le directeur de l’institut prononce l’avertissement. Le président du conseil de
+2 Les mesures disciplinaires visées à l’al. 1, let. a, sont prononcées par la direction
 
-l’institut prononce l’avertissement avec menace d’exclusion des manifestations, des
-cours et des examens. Le conseil de l’institut prononce l’exclusion des manifestations, des cours et des examens.
-3 La personne concernée a notamment le droit:
-
-26
-
-a.
-
-de consulter les dossiers;
-
-b.
-
-de demander sa comparution et son audition;
-
-c.
-
-de se défendre, seul ou aidée d’une personne la représentant.
-RS 172.041.1
-
-11
-
-412.106.1
-
-Formation professionnelle
-
-4 La décision d’une mesure disciplinaire est notifiée par écrit, dûment motivée, et
-
-mentionne les voies de droit.
+de l’institut, celles visées à la let. b sont prononcées par le président du conseil de
+l’IFFP, et celles visées à la let. c sont prononcées par le conseil de l’IFFP.
+3 La loi fédérale du 20 décembre 1968 sur la procédure administrative41 s’applique.
 
 Chapitre 8
 Section 1
@@ -874,12 +1012,27 @@ Art. 35
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 septembre 1983 concernant l’Institut suisse de pédagogie pour la
-formation professionnelle27 est abrogée.
+formation professionnelle42 est abrogée.
 Art. 36
 
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
+
+40
+41
+42
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016
+(RO 2016 575).
+RS 172.021
+[RO 1983 1251, 1993 879 annexe 3 ch. 6, 1998 1822 art. 24 al. 1 let. b, 2001 979]
+
+412.106.1
+
+O sur l’IFFP
 
 Section 2
 
@@ -921,38 +1074,7 @@ Transfert des rapports de travail
 l’entrée en vigueur de la présente ordonnance. Est réservée la nomination du directeur visée à l’art. 10, al. 2.
 2 Les éventuels déficits de la caisse de pension sont pris en charge par l’institut.
 
-27
-
-12
-
-[RO 1983 1251, 1993 879 annexe 3 ch. 6, 1998 1822 art. 24 al. 1 let. b, 2001 979]
-
-Ordonnance sur l’IFFP
-
-Art. 39
-
-412.106.1
-
-Qualification complémentaire du personnel
-
-1 Le personnel qui ne répond pas aux exigences d’engagement visées à l’art. 22 de la
-
-présente ordonnance doit acquérir les qualifications manquantes dans les cinq
-années consécutives au transfert.
-2 Le conseil de l’institut fixe les modalités de la qualification complémentaire.
-
-Art. 40
-
-Transfert des filières de formation
-
-Quiconque a commencé une filière d’études avant l’entrée en vigueur du chap. 2 de
-la présente ordonnance peut l’achever jusqu’en 2009 selon le droit en vigueur.
-Art. 41
-
-Biens immobiliers
-
-D’ici à 2011, la Confédération met à la disposition de l’institut les biens immobiliers
-actuels à Zollikofen, Lugano et Lausanne.
+Art. 39 à 4143
 
 Section 3
 
@@ -971,7 +1093,11 @@ soient pas compétents.
 2005. Les organes de l’institut sont mandatés et autorisés à effectuer les préparatifs
 liés à la création de l’institut.
 
-13
+43
+
+Abrogés par le ch. I de l’O du 27 janv. 2016, avec effet au 1er mars 2016 (RO 2016 575).
+
+15
 
 412.106.1
 
@@ -982,10 +1108,10 @@ Annexe
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…28
+…44
 
-28
+44
 
-14
+16
 
 Les mod. peuvent être consultées au RO 2005 4607.
