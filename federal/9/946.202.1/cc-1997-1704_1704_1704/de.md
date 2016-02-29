@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20150101-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. Januar 2015)
+vom 25. Juni 1997 (Stand am 1. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -556,7 +556,7 @@ Fassung gemäss Anhang 4 Ziff. 63 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 Fassung gemäss Anhang 4 Ziff. 22 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 SR 311.0
@@ -845,11 +845,15 @@ Anhang 358
 
 14
 
-Der Text der Anhänge 1 und 2 wird weder in der AS noch in der SR publiziert (siehe
-AS 2014 4553). Er kann beim SECO, Ressort Exportkontrollen, Holzikofenweg 36, 3003
-Bern bestellt werden oder unter www.seco.admin.ch >Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte eingesehen werden.
-Der Text des Anhangs 3 wird weder in der AS noch in der SR publiziert (siehe
-AS 2012 1773, 2014 2507). Er kann beim SECO, Ressort Exportkontrollen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch >Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte eingesehen werden.
+Der Text der Anhänge 1 und 2 wird in der AS nicht publiziert (AS 2014 4553, 2016 493).
+Er kann beim SECO, Ressort Exportkontrollen, Holzikofenweg 36, 3003 Bern bestellt
+oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
+Rechtliche Grundlagen und Güterlisten eingesehen werden.
+Der Text des Anhangs 3 wird in der AS nicht publiziert (AS 2012 1773, 2014 2507). Er
+kann beim SECO, Ressort Exportkontrollen, Holzikofenweg 36, 3003 Bern bestellt oder
+unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
+Rechtliche Grundlagen und Güterlisten eingesehen werden.
 
 Güterkontrollverordnung
 
