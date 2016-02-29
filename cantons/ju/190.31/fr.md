@@ -3,386 +3,226 @@ jurisdiction: "JU"
 number: "190.31"
 title: "Décret sur la fusion de communes"
 lang: "fr"
-version: "2011-12-06"
-source: "https://www.lexfind.ch/tolv/45949/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/45951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8584"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-190.31
+Décret sur la fusion de communes
 
-Décret
-sur la fusion de communes
 du 20 octobre 2004
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 112, alinéa 2, de la Constitution cantonale1),
-vu les articles 69a, alinéa 4, et 136, lettre d, de la loi du 9 novembre 1978 sur
-les communes2),
+
+vu l'article 112, alinéa 2, de la Constitution cantonale[^1],
+
+vu les articles 69a, alinéa 4, et 136, lettre d, de la loi du 9 novembre 1978 sur les communes[^2],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Principe
+# SECTION 1 : Dispositions générales
 
-Article premier5)
-communes.
+###### Article premier[^3] Principe
 
-1
+<sup>1</sup> L'Etat conduit une politique incitative de fusion de communes.
 
-L'Etat conduit une politique incitative de fusion de
+<sup>2</sup> Les communes concernées par une fusion doivent être situées dans un contexte géographique régional et représenter en principe entre elles une taille démographique d'au moins 1 000 habitants.
 
-2
+<sup>3</sup> Par fusion de communes, on entend la fusion proprement dite et le rattachement à d'autres communes.
 
-Les communes concernées par une fusion doivent être situées dans un
-contexte géographique régional et représenter en principe entre elles une
-taille démographique d'au moins 1 000 habitants.
-3
+###### Art. 2 Champ d'application
 
-Par fusion de communes, on entend la fusion proprement dite et le
-rattachement à d'autres communes.
-Champ
-d'application
+Par communes, au sens du présent décret, on entend les communes municipales et mixtes.
 
-Art. 2 Par communes, au sens du présent décret, on entend les communes
-municipales et mixtes.
+###### Art. 3 Terminologie
 
-Terminologie
+Les termes du présent décret désignant des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 Les termes du présent décret désignant des personnes s’appliquent
-indifféremment aux femmes et aux hommes.
-SECTION 2 : Les comités intercommunaux
+# SECTION 2 : Les comités intercommunaux
 
-Buts
+###### Art. 4[^3] Buts
 
-Art. 45) Les comités intercommunaux au sens de la présente section sont
-chargés d'étudier la fusion de communes.
+Les comités intercommunaux au sens de la présente section sont chargés d'étudier la fusion de communes.
 
-1
+###### Art. 5 Création, dissolution
 
-190.31
+<sup>1</sup> La création d'un comité intercommunal est proposée par les communes intéressées.
 
-Création,
-dissolution
+<sup>2</sup> Le Service des communes peut prendre les contacts nécessaires pour inciter des communes à créer un comité intercommunal.
 
-Art. 5 1 La création d'un comité intercommunal est proposée par les
-communes intéressées.
-2
+<sup>3</sup> Si la création d'un comité intercommunal fait suite à une demande émanant d'une ou de plusieurs communes, le Service des communes peut prendre contact avec d'autres communes voisines, en vue de définir le périmètre de la région concernée, de la manière la plus rationnelle.
 
-Le Service des communes peut prendre les contacts nécessaires pour
-inciter des communes à créer un comité intercommunal.
+<sup>4</sup> Pour déterminer le périmètre, sont notamment pris en compte la situation géographique des communes, leurs besoins en matière de coopération, leurs souhaits et l'état actuel des collaborations intercommunales.
 
-3
+<sup>5</sup> Le Gouvernement approuve la création d’un comité intercommunal. Il en fixe le périmètre et détermine son statut juridique.
 
-Si la création d'un comité intercommunal fait suite à une demande émanant
-d'une ou de plusieurs communes, le Service des communes peut prendre
-contact avec d'autres communes voisines, en vue de définir le périmètre de la
-région concernée, de la manière la plus rationnelle.
-4
+<sup>6</sup> Il est loisible au Gouvernement de dissoudre un comité intercommunal.
 
-Pour déterminer le périmètre, sont notamment pris en compte la situation
-géographique des communes, leurs besoins en matière de coopération, leurs
-souhaits et l'état actuel des collaborations intercommunales.
+###### Art. 6 Composition et constitution
 
-5
+<sup>1</sup> Le comité intercommunal est composé en principe des maires des communes concernées. D'autres personnes peuvent en outre y être désignées en raison de leurs compétences particulières.
 
-Le Gouvernement approuve la création d’un comité intercommunal. Il en fixe
-le périmètre et détermine son statut juridique.
-6
+<sup>2</sup> Les comités intercommunaux sont renouvelés à chaque nouvelle législature communale.[^4]
 
-Composition et
-constitution
+<sup>3</sup> Le comité intercommunal désigne son président et se constitue lui-même.
 
-Il est loisible au Gouvernement de dissoudre un comité intercommunal.
+###### Art. 7[^3] Assistance technique et administrative
 
-Art. 6 1 Le comité intercommunal est composé en principe des maires des
-communes concernées. D'autres personnes peuvent en outre y être
-désignées en raison de leurs compétences particulières.
-2
+L'Etat met à disposition des comités intercommunaux constitués une assistance technique et administrative.
 
-Les comités intercommunaux sont renouvelés à chaque nouvelle législature
-communale.4)
+###### Art. 8 Financement
 
-3
+Les frais de fonctionnement des comités intercommunaux sont financés à parts égales par l'Etat et les communes intéressées, sur la base d'un budget approuvé au préalable par le Service des communes.
 
-Le comité intercommunal désigne son président et se constitue lui-même.
+###### Art. 9[^3] Tâches
 
-Assistance
-technique et
-administrative
+Le comité intercommunal établit un projet de convention de fusion et lance, sitôt celui-ci terminé, la procédure de consultation puis celle de la fusion. Le comité intercommunal privilégie l'information des autorités communales ainsi que celle des citoyens.
 
-Art. 75) L'Etat met à disposition des comités intercommunaux constitués une
-assistance technique et administrative.
+# SECTION 3 : Fonds d'aide aux fusions
 
-Financement
+###### Art. 10 Institution
 
-Art. 8 Les frais de fonctionnement des comités intercommunaux sont
-financés à parts égales par l'Etat et les communes intéressées, sur la base
-d'un budget approuvé au préalable par le Service des communes.
+<sup>1</sup> Un fonds d'aide aux fusions de communes est institué.
 
-2
+<sup>2</sup> Il est alimenté conformément à la législation sur la péréquation financière directe.
 
-190.31
+<sup>3</sup> Il est géré par le Gouvernement.
 
-Tâches
+###### Art. 11 Subside d'aide aux fusions
 
-Art. 95) Le comité intercommunal établit un projet de convention de fusion et
-lance, sitôt celui-ci terminé, la procédure de consultation puis celle de la
-fusion. Le comité intercommunal privilégie l'information des autorités
-communales ainsi que celle des citoyens.
-SECTION 3 : Fonds d'aide aux fusions
+La commune issue d'une fusion reçoit un subside unique.
 
-Institution
+###### Art. 12 Calcul
 
-Art. 10 1 Un fonds d'aide aux fusions de communes est institué.
-2
+<sup>1</sup> Le subside d'aide aux fusions équivaut, pour chacune des communes qui fusionne, à un montant de 500 francs multiplié par le nombre d'habitants, pondéré par l'inverse de l'indice des ressources.
 
-Il est alimenté conformément à la législation sur la péréquation financière
-directe.
-3
+<sup>2</sup> L'indice des ressources est celui qui est en vigueur au moment déterminant. Le nombre d'habitants est le dernier établi par le Bureau cantonal de la statistique au moment déterminant.
 
-Il est géré par le Gouvernement.
+<sup>3</sup> Lorsque le nombre d'habitants d'une des communes qui fusionne est supérieur à 1 000, le subside pour cette commune se calculera sur une population de 1 000 habitants.
 
-Subside d'aide
-aux fusions
+<sup>4</sup> En cas de fusions successives, les anciennes communes qui ont été prises en considération pour le calcul d'un premier subside ne le sont plus pour le calcul du ou des subsides complémentaires.
 
-Art. 11 La commune issue d'une fusion reçoit un subside unique.
+###### Art. 13 Moment déterminant pour le calcul
 
-Calcul
+<sup>1</sup> Le moment déterminant pour calculer le subside est celui de la signature de la convention de fusion par les exécutifs communaux.
 
-Art. 12 1 Le subside d'aide aux fusions équivaut, pour chacune des
-communes qui fusionne, à un montant de 500 francs multiplié par le nombre
-d'habitants, pondéré par l'inverse de l'indice des ressources.
-2
+<sup>2</sup> Si la fusion intervient sans convention ou si la convention est conclue après les votes communaux selon l'article 74, alinéa 1, lettre c, de la loi sur les communes[^2], le moment déterminant est celui du jour où le premier avis communal favorable a été exprimé, au sens de la disposition précitée.
 
-L'indice des ressources est celui qui est en vigueur au moment déterminant.
-Le nombre d'habitants est le dernier établi par le Bureau cantonal de la
-statistique au moment déterminant.
-3
+# SECTION 4 : Autres mesures propres à faciliter la fusion
 
-Lorsque le nombre d'habitants d'une des communes qui fusionne est
-supérieur à 1 000, le subside pour cette commune se calculera sur une
-population de 1 000 habitants.
-4
+###### Art. 14 Tâches du Service des communes
 
-En cas de fusions successives, les anciennes communes qui ont été prises
-en considération pour le calcul d'un premier subside ne le sont plus pour le
-calcul du ou des subsides complémentaires.
-Moment
-déterminant pour
-le calcul
+<sup>1</sup> Sur mandat du département auquel il est rattaché (dénommé ci-après : "Département"), le Service des communes élabore un rapport sur la nécessité de procéder à une fusion de communes. Il renseigne sur les conséquences d'une fusion éventuelle et sur la procédure à suivre à cet effet.
 
-Art. 13 1 Le moment déterminant pour calculer le subside est celui de la
-signature de la convention de fusion par les exécutifs communaux.
-2
+<sup>2</sup> Le Service des communes collabore à la préparation et à l'organisation de fusions de communes.
 
-Si la fusion intervient sans convention ou si la convention est conclue après
-les votes communaux selon l'article 74, alinéa 1, lettre c, de la loi sur les
-communes2), le moment déterminant est celui du jour où le premier avis
-communal favorable a été exprimé, au sens de la disposition précitée.
+*Collaboration d'autres personnes mandatées*
 
-3
+<sup>3</sup> Le Département peut confier de telles tâches à d'autres personnes.
 
-190.31
+# SECTION 5 : Procédure
 
-SECTION 4 : Autres mesures propres à faciliter la fusion
-Tâches du
-Service des
-communes
+###### Art. 15 Introduction
 
-Art. 14 1 Sur mandat du département auquel il est rattaché (dénommé ciaprès : "Département"), le Service des communes élabore un rapport sur la
-nécessité de procéder à une fusion de communes. Il renseigne sur les
-conséquences d'une fusion éventuelle et sur la procédure à suivre à cet effet.
-2
+Le Gouvernement introduit la procédure de consultation, sur la proposition d'une commune intéressée par une fusion, d'un comité intercommunal ou d'office.
 
-Le Service des communes collabore à la préparation et à l'organisation de
-fusions de communes.
-Collaboration
-d'autres
-personnes
-mandatées
+###### Art. 16 Consultation des intéressés
 
-3
+<sup>1</sup> Le Département soumet les propositions et décisions de l'article 15 aux communes concernées pour qu'elles donnent leur avis selon l'article 74, alinéa 1, lettre c, de la loi sur les communes[^2].
 
-Le Département peut confier de telles tâches à d'autres personnes.
+<sup>2</sup> Les votes communaux sont organisés dans un délai de six mois dès l’introduction de la procédure de consultation et leur résultat est communiqué immédiatement au Département.
 
-SECTION 5 : Procédure
-Introduction
+<sup>3</sup> Les votes sur les conventions de fusions (art. 19) peuvent tenir lieu d'avis communal.
 
-Art. 15 Le Gouvernement introduit la procédure de consultation, sur la
-proposition d'une commune intéressée par une fusion, d'un comité
-intercommunal ou d'office.
+<sup>4</sup> Les ayants droit au vote s'expriment simultanément dans toutes les communes par voie de scrutin pour le vote au sens des alinéas 1 et 3.[^5]
 
-Consultation des
-intéressés
+###### Art. 17 Décision de non-lieu
 
-Art. 16 1 Le Département soumet les propositions et décisions de l'article 15
-aux communes concernées pour qu'elles donnent leur avis selon l'article 74,
-alinéa 1, lettre c, de la loi sur les communes2).
-2
+Si, après réception de l'ensemble des avis communaux, une fusion s'avère inopportune, notamment parce qu'elle devrait concerner un cercle plus large de communes, le Gouvernement décide de ne pas donner d'autre suite à la procédure de consultation et notifie sa décision aux intéressés.
 
-Les votes communaux sont organisés dans un délai de six mois dès
-l’introduction de la procédure de consultation et leur résultat est communiqué
-immédiatement au Département.
+###### Art. 18 Fusion
 
-3
+<sup>1</sup> Si, en revanche, la fusion s'avère opportune, le Gouvernement rend une décision préalable sur le montant du subside d'aide aux fusions et soumet au Parlement un projet d'arrêté (art. 112 de la Constitution cantonale[^1]).
 
-Les votes sur les conventions de fusions (art. 19) peuvent tenir lieu d'avis
-communal.
+<sup>2</sup> Le projet d'arrêté doit comporter les dispositions nécessaires concernant :
 
-4
+-  le statut de sections de communes et de communes bourgeoises sur le territoire de la commune municipale ou mixte, nouvelle ou élargie;
+-  le tracé des limites de la commune et de celles du district;
+-  les compétences permettant d'approuver le dernier compte d'une commune appelée à être supprimée;
+-  la mise à jour des documents cadastraux et la tenue du registre foncier;
+-  les cercles électoraux pour les élections et votations cantonales;[^3]
+-  la date à laquelle la fusion entre en force.
 
-Les ayants droit au vote s'expriment simultanément dans toutes les
-communes par voie de scrutin pour le vote au sens des alinéas 1 et 3.6)
+<sup>3</sup> Si les communes intéressées ont conclu une convention sur leur fusion (art. 19), le Parlement, sur proposition de celles-ci, détermine les dispositions de ladite convention qui ne peuvent pas être modifiées par la seule commune nouvelle ou élargie. Si, par la suite, la situation subit un changement fondamental, la commune nouvelle ou élargie peut, avec l’accord du Gouvernement, modifier ou abroger de telles dispositions conventionnelles au moyen de ses règlements.
 
-Décision de nonlieu
+###### Art. 19 Conventions de fusion
 
-Art. 17 Si, après réception de l'ensemble des avis communaux, une fusion
-s'avère inopportune, notamment parce qu'elle devrait concerner un cercle
-plus large de communes, le Gouvernement décide de ne pas donner d'autre
-suite à la procédure de consultation et notifie sa décision aux intéressés.
+<sup>1</sup> Dans la limite des dispositions légales, les communes concernées peuvent, par convention, avec effet sur la nouvelle commune ou la commune élargie, régler notamment :
 
-4
+-  les limites, le nom et les armoiries de la commune (art. 71 de la loi sur les communes[^2]);
+-  l'organisation, les tâches et les redevances publiques;
+-  le statut du personnel;
+-  l'utilisation de fortunes à destinations déterminées de la commune appelée à être supprimée et celle du subside d'aide aux fusions;
+-  le maintien, à titre exceptionnel, sous forme de section de commune, d'une commune municipale ou mixte qui a disparu (art. 119 de la loi sur les communes[^2]).
 
-190.31
+<sup>2</sup> Pour être valables, les conventions doivent être approuvées par le Gouvernement, puis par les électeurs de chaque commune partie de la convention.[^3]
 
-Fusion
+<sup>3</sup> Les conventions concernant la fusion de communes ont valeur de règlements de la nouvelle commune ou de la commune élargie, pour autant qu'elles ne comportent pas de dispositions de droit civil.
 
-Art. 18 1 Si, en revanche, la fusion s'avère opportune, le Gouvernement rend
-une décision préalable sur le montant du subside d'aide aux fusions et soumet
-au Parlement un projet d'arrêté (art. 112 de la Constitution cantonale1)).
-2
+###### Art. 20 Exécution
 
-Le projet d'arrêté doit comporter les dispositions nécessaires concernant :
-le statut de sections de communes et de communes bourgeoises sur le
-territoire de la commune municipale ou mixte, nouvelle ou élargie;
-le tracé des limites de la commune et de celles du district;
-les compétences permettant d'approuver le dernier compte d'une commune
-appelée à être supprimée;
-la mise à jour des documents cadastraux et la tenue du registre foncier;
-les cercles électoraux pour les élections et votations cantonales;5)
-la date à laquelle la fusion entre en force.
+<sup>1</sup> Avant l'entrée en force de la fusion, les communes concernées :
 
-3
+-  adaptent le droit communal à la situation nouvelle;
+-  procèdent aux élections des autorités de la nouvelle commune pour la période courant jusqu'à la fin de la législature;
+-  mettent en œuvre les dispositions prévues dans l'arrêté du Parlement et, cas échéant, dans la convention de fusion.
 
-Si les communes intéressées ont conclu une convention sur leur fusion (art.
-19), le Parlement, sur proposition de celles-ci, détermine les dispositions de
-ladite convention qui ne peuvent pas être modifiées par la seule commune
-nouvelle ou élargie. Si, par la suite, la situation subit un changement
-fondamental, la commune nouvelle ou élargie peut, avec l’accord du
-Gouvernement, modifier ou abroger de telles dispositions conventionnelles au
-moyen de ses règlements.
-Conventions de
-fusion
+<sup>2</sup> Le Gouvernement prend les mesures qui s'imposent (art. 54 de la loi sur les communes[^2]) si les communes fusionnées ne s'acquittent pas de leurs obligations en temps utile. Au préalable, il consulte les conseils communaux concernés.
 
-Art. 19 1 Dans la limite des dispositions légales, les communes concernées
-peuvent, par convention, avec effet sur la nouvelle commune ou la commune
-élargie, régler notamment :
-les limites, le nom et les armoiries de la commune (art. 71 de la loi sur les
-communes2));
-l'organisation, les tâches et les redevances publiques;
-le statut du personnel;
-l'utilisation de fortunes à destinations déterminées de la commune appelée à
-être supprimée et celle du subside d'aide aux fusions;
-le maintien, à titre exceptionnel, sous forme de section de commune, d'une
-commune municipale ou mixte qui a disparu (art. 119 de la loi sur les
-communes2)).
-2
+###### Art. 21 Versement du subside
 
-Pour être valables, les conventions doivent être approuvées par le
-Gouvernement, puis par les électeurs de chaque commune partie de la
-convention.5)
+Le subside d'aide aux fusions est versé dans les six mois suivant l'entrée en force de la fusion.
 
-5
+###### Art. 22 Transfert de biens
 
-190.31
+<sup>1</sup> Le transfert de biens est régi par les dispositions de l'article 70 de la loi sur les communes[^2].
 
-3
+*Droit de cité*
 
-Les conventions concernant la fusion de communes ont valeur de
-règlements de la nouvelle commune ou de la commune élargie, pour autant
-qu'elles ne comportent pas de dispositions de droit civil.
+<sup>2</sup> Le droit de cité des personnes qui, au moment de la fusion, sont ressortissantes de l'ancienne commune, se compose, de par la loi, du nom de l'ancienne commune d'origine suivi, entre parenthèses, du nom de la nouvelle commune ou de la commune élargie.[^6]
 
-Exécution
+# SECTION 6 : Dispositions transitoire et finales[^6]
 
-Art. 20 1 Avant l'entrée en force de la fusion, les communes concernées :
-adaptent le droit communal à la situation nouvelle;
-procèdent aux élections des autorités de la nouvelle commune pour la
-période courant jusqu'à la fin de la législature;
-mettent en œuvre les dispositions prévues dans l'arrêté du Parlement et, cas
-échéant, dans la convention de fusion.
-2
+###### Art. 23 Surveillance
 
-Le Gouvernement prend les mesures qui s'imposent (art. 54 de la loi sur les
-communes2)) si les communes fusionnées ne s'acquittent pas de leurs
-obligations en temps utile. Au préalable, il consulte les conseils communaux
-concernés.
+Le Département exerce la surveillance sur la fusion de communes.
 
-Versement du
-subside
+###### Art. 23a[^7] Disposition transitoire
 
-Art. 21 Le subside d'aide aux fusions est versé dans les six mois suivant
-l'entrée en force de la fusion.
+<sup>1</sup> Les ressortissants des communes qui ont fusionné depuis le 1er janvier 2009 peuvent, sur demande, être soumis au nouveau droit en matière de droit de cité (art. 22, al. 2).
 
-Transfert de
-biens
+<sup>2</sup> La demande doit intervenir dans un délai de trois ans dès l'entrée en vigueur de la présente modification. La procédure n'est soumise à aucun émolument.
 
-Art. 22 1 Le transfert de biens est régi par les dispositions de l'article 70 de la
-loi sur les communes2).
+<sup>3</sup> Le Service de la population, en tant qu'autorité de surveillance en matière d'état civil, est compétent pour approuver la modification du droit de cité communal.
 
-Droit de cité
+###### Art. 24 Abrogation
 
-2
+Le décret du 6 décembre 1978 sur la fusion de petites communes est abrogé.
 
-Quiconque, au moment de la fusion, est citoyen de l'ancienne commune,
-acquiert, de par la loi, le droit de cité de la nouvelle commune ou de la
-commune élargie.
-SECTION 6 : Dispositions finales
+###### Art. 25 Entrée en vigueur
 
-Surveillance
+Le Gouvernement fixe l'entrée en vigueur[^8] du présent décret.
 
-Art. 23 Le Département exerce la surveillance sur la fusion de communes.
-
-Abrogation
-
-Art. 24 Le décret du 6 décembre 1978 sur la fusion de petites communes est
-abrogé.
-
-6
-
-190.31
-
-Entrée en
-vigueur
-
-Art. 25 Le Gouvernement fixe l'entrée en vigueur3) du présent décret.
 Delémont, le 20 octobre 2004
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre-André Comte
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-3)
-4)
-
-5)
-
-6)
-
-RSJU 101
-RSJU 190.11
-1er janvier 2005
-Nouvelle teneur selon le ch. XV de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
-Nouvelle teneur selon le ch. I du décret du 28 septembre 2011, en vigueur depuis le
-6 décembre 2011
-Introduit par le ch. I du décret du 28 septembre 2011, en vigueur depuis le 6 décembre
-2011
-
-7
-
-190.31
-
-8
+[^1]: RSJU 101
+[^2]: RSJU 190.11
+[^3]: Nouvelle teneur selon le ch. I du décret du 28 septembre 2011, en vigueur depuis le 6 décembre 2011
+[^4]: Nouvelle teneur selon le ch. XV de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+[^5]: Introduit par le ch. I du décret du 28 septembre 2011, en vigueur depuis le 6 décembre 2011
+[^6]: Nouvelle teneur selon le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1er mars 2016
+[^7]: Introduit par le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1er mars 2016
+[^8]: 1er janvier 2005
