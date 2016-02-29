@@ -3,25 +3,23 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/22581/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/22583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
 
 415.0.11
 Règlement
-du 6 juillet 2004
+du 14 mars 2016
 
 relatif au personnel enseignant de la Direction de
-l’instruction publique, de la culture et du sport (RPens)
+l’instruction publique, de la culture et du sport (RPEns)
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l’Etat (LPers) et son
 règlement du 17 décembre 2002 (RPers) ;
-Vu la loi du 23 mai 1985 sur l’école enfantine, l’école primaire et l’école
-du cycle d’orientation (loi scolaire) et son règlement d'exécution du 16
-décembre 1986 ;
+Vu la loi du 9 septembre 2014 sur la scolarité obligatoire ;
 Vu la loi du 11 avril 1991 sur l’enseignement secondaire supérieur et son
 règlement du 27 juin 1995 ;
 Sur la proposition de la Direction de l’instruction publique, de la culture et
@@ -31,35 +29,33 @@ Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-
 Objet
-
 Le présent règlement contient les dispositions particulières et
-complémentaires à la loi sur le personnel de l’Etat et son règlement
-d’exécution, à la loi scolaire et son règlement d’exécution et à la loi sur
-l’enseignement secondaire supérieur et son règlement d’exécution.
+complémentaires à la législation sur le personnel de l’Etat, à la législation
+sur la scolarité obligatoire et à la législation sur l’enseignement secondaire
+supérieur en matière de personnel enseignant.
 Art. 2
-Champ d’application
-1 Ce règlement s’applique au personnel enseignant dépendant de la
-Direction de l’instruction publique, de la culture et du sport (ci-après : la
-Direction) et qui est soumis à la loi sur le personnel de l’Etat.
-2 Les membres du corps enseignant de l’Université, de la Haute Ecole
-pédagogique, de l’Ecole du personnel soignant et de la Haute Ecole de
-travail social ne sont pas soumis à ce règlement.
 
+Champ d’application
+
+1
+
+Ce règlement s’applique au personnel enseignant dépendant de la
+Direction de l’instruction publique, de la culture et du sport (ci-après : la
+Direction) et qui est soumis à la législation sur le personnel de l’Etat.
+2 Les membres du corps professoral de l’Université et de la Haute Ecole
+pédagogique ne sont pas soumis à ce règlement.
+Art. 3
+Personnel enseignant
+Par personnel enseignant, on entend :
 1
 
 Personnel enseignant – R
 
-Art. 3
-
 415.0.11
 
-Personnel enseignant
-
-Par personnel enseignant, on entend :
-a) les enseignants et enseignantes des écoles enfantines, primaires, des
-classes spéciales et du cycle d’orientation ;
+a) les enseignants et enseignantes des écoles primaires et du cycle
+d’orientation ;
 b) les professeur-e-s et les proviseur-e-s des écoles du secondaire du
 deuxième degré.
 Art. 4
@@ -70,130 +66,112 @@ Service des ressources
 
 personnel au sein de la Direction.
 2 La Direction en tant qu’autorité d’engagement du personnel enseignant
-
 peut lui déléguer une partie de ses attributions en matière de gestion du
 personnel.
 Art. 5
 
 Attributions des chef-fe-s de service et délégation de
 compétences
-1 Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1,
-68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu’à un jour, 79 al. 2 et 123
-al. 2 RPers sont exercées :
-a) par l’inspecteur ou l’inspectrice scolaire pour le personnel enseignant
-des écoles enfantines et primaires ;
-b) par la direction de l’établissement scolaire pour le personnel enseignant
-des autres degrés d’enseignement.
+1 Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1
+et 2, 68 al. 1 let. a, 70 al. 1 let. a pour les congés jusqu’à un jour, 79 al. 2 et
+123 al. 2 RPers sont exercées par la direction de l’établissement scolaire
+(ci-après : la direction d’établissement).
 2 Les autres attributions dévolues aux chef-fe-s de service par le règlement
 sur le personnel de l’Etat sont exercées par le ou la chef-fe de service
 concerné-e de la Direction, selon le degré d’enseignement.
-Art. 6
-
-Année administrative
-
-Pour le personnel enseignant, l’année administrative commence le 1er
-septembre et s'achève le 31 août.
 CHAPITRE 2
 Procédure d’engagement
-Art. 7
-
+Art. 6
 Mise au concours
-
-1 La mise au concours relève de l’autorité d’engagement.
+1 La mise au concours relève de la Direction.
 2 Les postes à pourvoir pour une durée inférieure à un an ou pour un taux
-
 d’activité égal ou inférieur à 20 % ne font, en principe, pas l’objet d’une
 mise au concours externe.
-2
-
-415.0.11
-
-Personnel enseignant – R
-3
-
-L’autorité d’engagement peut renoncer à la mise au concours externe
-lorsqu’il est à prévoir que le poste pourra être repourvu par voie interne.
+3 La Direction peut renoncer à la mise au concours externe lorsqu’il est à
+prévoir que le poste pourra être repourvu par voie interne.
 4 La mise au concours est ouverte aussitôt que la vacance est connue, mais
 au plus tôt six mois avant celle-ci.
 5 Elle se fait sous la forme d’une annonce mentionnant notamment le poste
 à pourvoir, les exigences du poste, le lieu et le taux d’activité ainsi que le
 délai d’inscription.
-Art. 8
+
+2
+
+Personnel enseignant – R
+
+Art. 7
+
+415.0.11
 
 Publication
 
-1 La mise au concours est publiée sur Internet et par voie d’annonce dans la
+1 La mise au concours est publiée sur le site Internet de la Direction.
+2 Elle peut être étendue à d’autres sites Internet, à des journaux ou à des
+revues spécialisées.
 
-Feuille officielle.
-2 Elle peut être étendue à d’autres journaux ou à des revues spécialisées.
-
-Art. 9
+Art. 8
 
 Destinataires des offres
 
-1 Les offres de service sont adressées aux commissions scolaires pour les
+1 Les offres de service sont adressées à la direction d’établissement.
+2 La direction d’établissement établit la liste des offres de candidatures à
+l’intention de la Direction.
 
-écoles enfantines et primaires et aux directions des établissements scolaires
-pour les autres degrés d’enseignement.
-2 Les offres de service des maîtres et maîtresses itinérants au sens de
-l’article 36 du présent règlement sont adressées à l’inspecteur ou
-l’inspectrice scolaire pour les écoles enfantines et primaires.
-3 Les destinataires des offres de candidatures en établissent la liste à
-l’intention de l’autorité d’engagement.
-Art. 10
+Art. 9
 
 Cas particuliers
 
-1 Lorsqu’une mise au concours a eu lieu pour un poste déterminé et que,
+1 Lorsqu’une mise au concours a eu lieu pour un poste défini et que, dans
 
-dans un délai de trois mois, un autre poste similaire devient vacant,
-l’autorité d’engagement peut renoncer à procéder à une nouvelle mise au
-concours. Le choix s’opère par conséquent parmi les offres faites lors de la
-mise au concours initiale.
+un délai de trois mois, un autre poste similaire devient vacant, la Direction
+peut renoncer à procéder à une nouvelle mise au concours. Le choix s’opère
+par conséquent parmi les offres faites lors de la mise au concours initiale.
 2 Lorsqu’un poste devient vacant en cours d’année scolaire, il est repourvu
-par un enseignant ou une enseignante remplaçant-e engagé-e pour une
-durée déterminée, mais au maximum jusqu’au dernier jour de classe ; le
-poste est mis au concours pour l’année scolaire suivante.
-Art. 11
-
-Examen des candidatures
-
-1 Les commissions scolaires et les directions des établissements scolaires
-
-procèdent, sans délai, à l’examen des candidatures.
-2 Le choix entre les personnes candidates se fait en considération de leur
-
-formation
-
-scientifique
-
-et
-
-pédagogique,
-
-de
-
-leurs
-
-qualifications
-
+par un enseignant remplaçant ou une enseignante remplaçante engagé-e
+pour une durée déterminée, mais au maximum jusqu’au dernier jour de
+classe ; le poste est mis au concours pour l’année scolaire suivante.
+Art. 10
+Examen des candidatures et engagement
+1 La direction d’établissement procède, sans délai, à l’examen des
+candidatures. Lorsque le cercle scolaire comprend plusieurs établissements,
+les directions d’établissement coordonnent leur choix.
+2 A l’école primaire, selon le souhait des communes, deux personnes au
+maximum représentant les autorités communales peuvent collaborer à
+l’examen des candidatures et participer au choix.
+3 Des adjoints ou adjointes, des enseignants ou enseignantes peuvent être
+invités à participer à des entretiens.
+4 Le choix entre les personnes candidates se fait en considération de leur
+formation scientifique et pédagogique, de leurs qualifications
+professionnelles, de leurs aptitudes et de leurs qualités humaines, selon les
+exigences de la fonction.
+5 Les directions d’établissement de la scolarité obligatoire transmettent à
+l’inspectorat, pour préavis, le dossier choisi, accompagné de la liste des
+candidatures.
+6 Les directions d’établissement du secondaire du deuxième degré
+transmettent au service d’enseignement concerné, pour préavis, le dossier
+choisi, accompagné de la liste des candidatures.
 3
 
 Personnel enseignant – R
 
 415.0.11
 
-professionnelles, de leurs aptitudes et de leurs qualités humaines, selon les
-exigences de la fonction.
-3 Les autorités scolaires désignées par les lois spéciales, le ou la supérieur-e
-immédiat-e et le ou la chef-fe de service collaborent au choix en donnant
-leur préavis à l’autorité d’engagement qui décide.
-4 Les candidats et candidates retenus sont informés par l’autorité
-d’engagement.
-5 Au terme de la procédure d’engagement, les commissions scolaires et les
-directions des établissements scolaires informent, au nom de l’autorité
-d’engagement, les candidats et candidates non retenus et renvoient leur
-dossier de candidature.
+7
+
+Les candidats et candidates retenus sont informés et engagés par la
+Direction. Ils sont subordonnés aux directions d’établissement.
+8 Au terme de la procédure d’engagement, les directions d’établissement,
+au nom de la Direction, informent les candidats et candidates non retenus et
+renvoient leur dossier de candidature.
+9 L’engagement des enseignants et enseignantes pour une période inférieure
+à un an relève des directions d’établissement.
+Art. 11
+
+Cas particulier
+
+Après avoir consulté la direction d’établissement, la Direction peut
+réengager un enseignant ou une enseignante dont le poste a été supprimé
+dans un établissement déterminé.
 Art. 12
 
 Contrat d’engagement
@@ -209,58 +187,48 @@ Art. 13
 
 Conclusion du contrat
 
-1 Le contrat écrit est établi, signé et envoyé par l’autorité d’engagement en
+1
 
-deux exemplaires à la personne engagée. Celle-ci en renvoie un exemplaire
-dûment signé à l’autorité d’engagement.
-2 Le contrat est communiqué aux autorités scolaires désignées par les lois
-spéciales, au ou à la supérieur-e immédiat-e, au Service du personnel et
-d’organisation et à la Caisse de prévoyance du personnel de l’Etat.
+Le contrat écrit est établi, signé et envoyé par la Direction, en deux
+exemplaires, à la personne engagée. Celle-ci en renvoie un exemplaire
+dûment signé à la Direction.
+2 Le contrat est communiqué à la direction d’établissement, au Service du
+personnel et d’organisation et à la Caisse de prévoyance du personnel de
+l’Etat.
 3 En cas de contrat oral, le contrat est conclu dès l’échange des
 consentements.
 4 La personne qui entend renoncer à son engagement doit le signifier par
-écrit à l’autorité d’engagement, dans les cinq jours qui suivent la
-communication de l’engagement. Passé ce délai, elle est considérée comme
-ayant donné son accord à l’autorité d’engagement.
+écrit à la Direction, dans les cinq jours qui suivent la communication de
+l’engagement. Passé ce délai, elle est considérée comme ayant donné son
+accord à la Direction.
 Art. 14
 
 Période probatoire
 
 1 La durée de la période probatoire est de :
 
-–
-–
-–
-–
-
-un mois pour un engagement inférieur à quatre mois ;
-deux mois pour un engagement inférieur à six mois ;
-quatre mois pour un engagement inférieur à douze mois ;
-six mois pour un engagement d’un an ;
+a) un mois pour un engagement inférieur à quatre mois ;
+b) deux mois pour un engagement inférieur à six mois ;
+c) quatre mois pour un engagement inférieur à douze mois ;
 4
 
 415.0.11
 
 Personnel enseignant – R
 
-–
-
-un an pour un engagement de plus d’un an ou de durée indéterminée.
-
+d) six mois pour un engagement d’un an ;
+e) un an pour un engagement de plus d’un an ou de durée indéterminée.
 2 Durant la période probatoire, les rapports de service peuvent être résiliés
-
-librement de part et d’autre, par lettre signature.
+librement de part et d’autre, par lettre recommandée.
 3 Durant les trois premiers mois de la période probatoire, les rapports de
-
 service peuvent être résiliés de part et d’autre une semaine d’avance pour la
 fin d’une semaine. Dès le quatrième mois, le délai de résiliation est d’un
 mois d’avance pour la fin d’un mois.
-4 L’autorité d’engagement peut renoncer, dès l’engagement ou pendant la
-période probatoire, à tout ou partie de celle-ci, lorsque l’enseignant ou
-l’enseignante a déjà exercé antérieurement la fonction concernée. De
-même, l’autorité d’engagement peut imposer une période probatoire à
-l’enseignant ou l’enseignante qui, en cours d’emploi, augmente son taux
-d’activité de manière significative.
+4 La Direction peut renoncer, dès l’engagement, à tout ou partie de la
+période probatoire, lorsque l’enseignant ou l’enseignante a déjà exercé
+antérieurement la fonction concernée. De même, la Direction peut imposer
+une période probatoire à l’enseignant ou à l’enseignante qui, en cours
+d’emploi, augmente son taux d’activité de manière significative.
 Art. 15
 
 Garantie de poste
@@ -268,30 +236,12 @@ Garantie de poste
 1 La garantie de poste est exprimée dans le contrat d’engagement en unités
 
 d’enseignement, en fonction de l’activité à temps complet des diverses
-catégories d’enseignants et enseignantes. Elle revêt cinq formes possibles :
-Catégories
-d’enseignant-e-s
-
+catégories d’enseignants et enseignantes. En application de l’article 22, elle
+revêt cinq formes possibles :
 Unités garanties en fonction du taux d’activité
-6/19
-
-9,5/19
-
-12/19
-
-16/19
-
-19/19
-
-7/21
-
-10,5/21
-
-14/21
-
-18/21
-
-21/21
+Catégories
+d’enseignants
+et enseignantes
 
 7/22
 
@@ -333,44 +283,62 @@ Unités garanties en fonction du taux d’activité
 
 28/28
 
-2
-
-En cas de diminution temporaire du taux d’activité demandée par
+2 Lorsque la décharge pour raison d’âge est due, la garantie est adaptée en
+fonction du nouveau dénominateur.
+3 En cas de diminution temporaire du taux d’activité demandée par
 l’enseignant ou l’enseignante pour une durée ne dépassant pas deux ans, un
-congé partiel non payé est octroyé, et la garantie du poste est conservée.
-CHAPITRE 3
-Mandat professionnel
+congé partiel non payé peut être octroyé et la garantie du poste est
+conservée.
 
 Art. 16
-Définition
-Le mandat professionnel est une approche qualitative et quantitative de
-l’activité professionnelle du corps enseignant dans son ensemble. Il
-comprend le descriptif des champs d’activité et la détermination du temps
-de travail dévolu à chacun de ces champs.
+
+Démission
+
+Les enseignants et enseignantes engagés pour une durée indéterminée
+peuvent démissionner en respectant un délai de résiliation de six mois. La
+démission est présentée pour la fin d’une année scolaire administrative. Elle
 
 5
 
 Personnel enseignant – R
 
+415.0.11
+
+peut être présentée pour un autre terme en cas de justes motifs ou si les
+parties en conviennent.
 Art. 17
 
-415.0.11
+Licenciement ordinaire
+
+Avant de mettre fin aux rapports de service d’un enseignant ou d’une
+enseignante, la Direction prend les mêmes préavis que ceux qui sont
+prescrits pour l’engagement.
+CHAPITRE 3
+Mandat professionnel
+Art. 18
+Définition
+Le mandat professionnel est une approche qualitative et quantitative de
+l’activité professionnelle du corps enseignant dans son ensemble. Il
+comprend le descriptif des champs d’activité et la détermination du temps
+de travail dévolu à chacun de ces champs.
+Art. 19
 
 Descriptif des champs d’activité
 
 Les tâches du corps enseignant s’inscrivent dans quatre champs d’activité :
 a) l’enseignement, qui comprend la préparation et la planification des
 cours, l’enseignement proprement dit, l’évaluation des élèves, la
-correction des travaux ainsi que les formes particulières d’enseignement
-prévues aux articles 31 du règlement du 16 décembre 1986 d'exécution
-de la loi scolaire et 59 du règlement du 27 juin 1995 sur l’enseignement
-secondaire supérieur ;
+correction des travaux ainsi que les activités scolaires telles qu’elles
+sont décrites dans la législation sur la scolarité obligatoire et celle sur le
+secondaire du deuxième degré ;
 b) le suivi pédagogique et éducatif des élèves, qui comprend notamment la
 surveillance, le soutien, l’encadrement et le conseil aux élèves, les
-relations école–famille, la collaboration avec les services auxiliaires ;
+relations école-famille, la collaboration avec les services de logopédie,
+de psychologie et de psychomotricité et avec les professionnel-le-s
+intervenant auprès de l’élève ;
 c) le fonctionnement de l’école, qui comprend la concertation avec les
 collègues, la participation aux réunions, groupes de travail et
-conférences, ainsi qu’aux manifestations de la vie scolaire et aux divers
+conférences ainsi qu’aux manifestations de la vie scolaire et aux divers
 projets de l’établissement, la collaboration avec les autorités scolaires,
 l’exécution de tâches organisationnelles et administratives ;
 d) la formation continue, qui comprend la mise à jour des connaissances
@@ -378,22 +346,6 @@ professionnelles, le développement de compétences personnelles et
 sociales, l’évaluation de ses propres activités, la fréquentation de cours
 de formation, la lecture de la littérature spécialisée, la supervision et
 l’intervision.
-Art. 18
-Détermination du temps de travail
-De façon générale, le temps de travail annuel du corps enseignant est
-équivalent à celui de l’administration cantonale, soit en principe 1900
-heures pour une activité exercée à temps complet ; il est réparti dans chacun
-des champs d’activité selon le degré d’enseignement et les conditions
-cadres de travail comme il suit :
-a) enseignement : 80–85 % ;
-b) suivi des élèves : 5–10 % ;
-c) fonctionnement de l’école : 5–10 % ;
-d) formation continue : 3–5 %.
-Art. 19
-Cahier des charges
-Un cahier des charges propre à chaque degré d’enseignement définit, de
-façon plus concrète et précise, les tâches du personnel enseignant dans les
-quatre champs d’activité.
 
 6
 
@@ -403,28 +355,49 @@ Art. 20
 
 415.0.11
 
+Détermination du temps de travail
+
+De façon générale, le temps de travail annuel du corps enseignant est
+équivalent à celui de l’administration cantonale, soit en principe
+1900 heures pour une activité exercée à temps complet ; il est réparti dans
+chacun des champs d’activité selon le degré d’enseignement et les
+conditions cadres de travail comme il suit :
+a) enseignement :
+80–85 %
+b) suivi des élèves :
+5–10 %
+c) fonctionnement de l’école :
+5–10 %
+d) formation continue :
+3–5 %.
+Art. 21
+
+Cahier des charges
+
+Un cahier des charges propre à chaque degré d’enseignement définit, de
+façon plus concrète et précise, les tâches du personnel enseignant dans les
+quatre champs d’activité.
+Art. 22
+
 Unités d’enseignement hebdomadaire du corps enseignant
 
 Le nombre d’unités d’enseignement hebdomadaire complet est le suivant :
-a) à l’école enfantine :
+a) à l’école primaire et dans les classes spéciales :
 – 28 unités ;
-b) à l’école primaire et dans les classes spéciales :
-– 28 unités ;
-c) au cycle d’orientation :
-– 26 unités pour les enseignants et enseignantes des branches
-générales, les enseignants et enseignantes des classes pratiques et de
-développement, les maîtres et maîtresses d’activités créatrices sur
-textiles et d’économie familiale et les maîtres et maîtresses
-d’instruction religieuse ;
-– 28 unités pour les enseignants et enseignantes des autres branches
-spéciales (éducation physique, activités créatrices manuelles et
-dessin, éducation musicale) ;
-d) au secondaire du deuxième degré :
-– 24 unités pour les enseignants et enseignantes des branches
+b) au cycle d’orientation :
+– 26 unités pour les enseignants et enseignantes des disciplines
+générales, les enseignants et enseignantes d’activités créatrices sur
+textiles et d’économie familiale et les enseignants et enseignantes
+d’enseignement religieux ;
+– 28 unités pour les enseignants et enseignantes des autres disciplines
+spéciales (éducation physique, activités créatrices et manuelles, arts
+visuels et musique) ;
+c) au secondaire du deuxième degré :
+– 24 unités pour les enseignants et enseignantes des disciplines
 générales ;
-– 26 unités pour les enseignants et enseignantes des branches
+– 26 unités pour les enseignants et enseignantes des disciplines
 spéciales (éducation physique, arts visuels et musique).
-Art. 21
+Art. 23
 
 Décharge pour raison d’âge
 
@@ -433,69 +406,53 @@ Décharge pour raison d’âge
 Une décharge pour raison d’âge est accordée aux enseignants et
 enseignantes engagés pour un an et plus à partir du début de l’année
 scolaire qui suit la date où ils ont 50 ans révolus.
-2 Les enseignants et enseignantes engagés à plein temps ont droit à une
-décharge de deux unités hebdomadaires.
-3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
-décharge proportionnelle à leur taux d’activité, prise en compte dans le
-calcul de leur traitement.
-4 Les enseignants et enseignantes qui souhaitent obtenir la décharge dès le
-mois qui suit la date de leur 50e anniversaire peuvent obtenir un congé
-partiel non payé depuis le début de l’année scolaire jusqu’à la fin du mois
-de leur anniversaire.
-
 7
 
 Personnel enseignant – R
 
-Art. 22
-
 415.0.11
 
-Décharge pour maîtrise de classe
+2 Les enseignants et enseignantes engagés à plein temps ont droit à une
 
+décharge de deux unités hebdomadaires.
+3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
+décharge proportionnelle à leur taux d’activité, prise en compte dans le
+calcul de leur traitement.
+Art. 24
+Décharge pour maîtrise de classe
 La maîtrise d’une classe du cycle d’orientation ou du secondaire du
 deuxième degré donne droit à une décharge d’une unité d’enseignement
 hebdomadaire.
-Art. 23
+Art. 25
 
-Temps de présence sur le lieu de travail
-
-1 En plus de l’horaire des élèves, les enseignants et enseignantes seront
-
-présents sur leur lieu de travail quelques minutes avant et après les cours
-pour l’accueil et la surveillance des élèves.
-2 De plus, afin de permettre le bon déroulement des tâches décrites à
-l’article 17 let. c du présent règlement, les enseignants et enseignantes
-seront présents sur leur lieu de travail selon une planification propre à
-chaque cercle scolaire ou chaque établissement scolaire. Dans les écoles
-enfantines et primaires, on choisira prioritairement le mercredi après midi.
-3 Les enseignants et enseignantes engagés à temps partiel ainsi que les
-remplaçants et remplaçantes participent à ces tâches au prorata de leur taux
-d’activité.
-4 Le reste du temps est librement géré par l’enseignant ou l’enseignante.
-Art. 24
-
-Formation continue
-
-1 La formation continue prend les formes suivantes :
-
-a) une partie obligatoire, en principe collective, organisée par l’autorité
-d’engagement ou une institution mandatée par elle ou par le ou la
-supérieur-e immédiat-e ; le corps enseignant y est astreint, quel que soit
-le taux d’activité ;
-b) une partie facultative, choisie individuellement parmi les cours
-proposés par le service de la formation continue de la Haute Ecole
-pédagogique de Fribourg ou une autre institution de formation agréée
-par la Direction ;
-c) une partie librement gérée par l’enseignant ou l’enseignante.
-2 Les enseignants et enseignantes peuvent être autorisés à suivre une
-formation pendant le temps de classe. Une demande doit être adressée au
-moins deux mois avant le début de la formation au service concerné.
-3 L’autorité d’engagement fixe les modalités de fréquentation. Les cours
-obligatoires n’entraînent pas de frais pour les enseignants et enseignantes.
-La prise en charge de ces frais est régie par le règlement du personnel de
-l’Etat. La Direction décide de la participation de l’Etat aux frais des cours
-facultatifs et de leur fréquentation. La participation de l’Etat est fonction du
+Duo pédagogique à l’école primaire
+a) Principes
+1 Une classe peut être conduite par au maximum deux enseignants ou
+enseignantes.
+2 La direction d’établissement est compétente pour définir le taux d’activité
+respectif des deux enseignants ou enseignantes d’un duo pédagogique selon
+les besoins de l’établissement.
+3 Les jours de travail et les disciplines fixées dans le plan d’études sont
+répartis entre les deux enseignants ou enseignantes avec l’approbation de la
+direction d’établissement. Il est tenu compte prioritairement de l’intérêt des
+élèves et de la cohérence de la répartition des unités d’enseignement sur la
+semaine.
+4 L’unité d’action pédagogique doit être assurée. Les deux enseignants ou
+enseignantes doivent s’engager par convention auprès de la direction
+d’établissement à agir selon des conceptions pédagogiques et
+méthodologiques convergentes. Cet engagement porte notamment sur
+l’organisation du travail, la répartition des temps de travail et des
+disciplines, la participation aux activités de l’établissement, l’évaluation
+des élèves, la discipline et les relations avec les parents.
+5 Le cadre de la convention est défini par la Direction. La direction
+d’établissement soumet les conventions à la Direction pour approbation.
+Art. 26
+b) Difficultés
+1 Lorsque des difficultés surviennent dans le duo pédagogique, la direction
+d’établissement tente de les aplanir.
+2 Si les difficultés subsistent, la Direction peut, après avoir pris l’avis de la
+direction d’établissement, décider d’interrompre le duo pédagogique dans
+cette classe.
 
 8
 
@@ -503,66 +460,137 @@ Personnel enseignant – R
 
 415.0.11
 
-degré d’utilité du cours pour l’accomplissement des tâches actuelles ou
-futures des enseignants et enseignantes au service de l’école fribourgeoise.
-CHAPITRE 4
-Heures supplémentaires et complémentaires
-Art. 25
+3 Les deux enseignants ou enseignantes, ou l’un ou l’une des deux, peuvent
 
-Définitions
-
-1
-
-Sont des heures supplémentaires de travail les unités d’enseignement
-supplémentaires accomplies en sus d’un horaire d’enseignement complet.
-2 Sont des heures complémentaires de travail les unités d’enseignement
-complémentaires accomplies en sus d’un horaire d’enseignement inférieur à
-un plein-temps.
-Art. 26
-Principes
-L’enseignant ou l’enseignante ne peut prétendre à des heures
-d’enseignement supplémentaires ou complémentaires.
-2 Les heures supplémentaires ou complémentaires sont des unités
-d’enseignement demandées par le ou la supérieur-e immédiat-e, en accord
-avec l’autorité d’engagement et l’enseignant ou l’enseignante.
-3 Les heures supplémentaires ne peuvent dépasser deux unités
-d’enseignement hebdomadaires et durant une période qui ne peut excéder
-deux ans.
-4 Les heures supplémentaires ne peuvent être attribuées au détriment d’un
-poste fixe à temps partiel.
-1
-
+être licenciés, conformément à la législation sur le personnel de l’Etat.
 Art. 27
 
-Compensation et rémunération de l’heure supplémentaire
+c) Cessation des rapports de service
 
-1
-
-L’heure supplémentaire annuelle est en principe compensée, par
-convention, sur l’année scolaire suivante.
-2 L’heure supplémentaire peut être rémunérée.
-– Dans le cas où l’heure supplémentaire est occasionnelle, la
-rémunération est calculée comme il suit :
-Traitement de base annuel à plein temps de l’enseignant ou de l'enseignante
-Nombre d’unités d’enseignement hebdomadaire à plein temps × 52 semaines
-
-–
-
-Dans le cas où l’heure supplémentaire est annuelle, la rémunération est
-calculée comme il suit :
-Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante × 45 semaines
-Nombre d’unités d’enseignement hebdomadaire à plein temps × 52 semaines
-
+En cas de cessation des rapports de service de l’un des deux enseignants ou
+enseignantes, seul le poste devenu vacant est mis au concours. Dans le cas
+où un nouveau duo pédagogique est formé, les deux enseignants ou
+enseignantes doivent répondre aux conditions de l’article 25.
+Art. 28
+Temps de présence sur le lieu de travail
+1 La direction d’établissement est compétente pour définir la présence des
+enseignants et enseignantes sur le lieu de travail.
+2 En plus de l’horaire des élèves, les enseignants et enseignantes sont
+présents sur leur lieu de travail quelques minutes avant et après les cours
+pour l’accueil et la surveillance des élèves.
+3 Afin de permettre le bon déroulement des tâches décrites à l’article 19
+let. c, les enseignants et enseignantes sont présents sur leur lieu de travail
+selon une planification propre à chaque établissement scolaire, en principe,
+sauf autorisation de la Direction, en dehors du temps scolaire.
+4 Les enseignants et enseignantes engagés à temps partiel ainsi que les
+remplaçants et remplaçantes participent à ces tâches au prorata de leur taux
+d’activité.
+5 Lorsqu’un enseignant ou une enseignante travaille dans plusieurs
+établissements, les directions concernées s’entendent pour régler sa
+participation prioritaire aux réunions.
+6 Le reste du temps est librement géré par l’enseignant ou l’enseignante.
+Art. 29
+Tâches particulières
+1 La direction d’établissement peut attribuer à un enseignant ou une
+enseignante une tâche particulière en rapport avec ses aptitudes et ses
+connaissances, dans la mesure où le fonctionnement de l’établissement le
+justifie.
+2 La Direction détermine les cas dans lesquels une tâche particulière peut
+donner lieu à une décharge d’enseignement ou à une indemnisation.
+Art. 30
+Difficultés dans l’exercice de la fonction
+En cas de difficultés dans l’exercice de la fonction, les enseignants et
+enseignantes de la scolarité obligatoire peuvent bénéficier d’un
+accompagnement de durée limitée. La direction d’établissement peut
+également exiger cet accompagnement.
 9
 
 Personnel enseignant – R
 
+Art. 31
+
 415.0.11
 
+Formation continue
+
+1 La formation continue prend les formes suivantes :
+
+a) une partie obligatoire, en principe collective, organisée par la Direction
+ou une institution mandatée par elle, ou par la direction
+d’établissement ; le corps enseignant y est astreint, quel que soit le taux
+d’activité ;
+b) une partie facultative, choisie individuellement parmi les cours
+proposés par le service de la formation continue de la Haute Ecole
+pédagogique Fribourg ou une autre institution de formation agréée par
+la Direction ;
+c) une partie librement gérée par l’enseignant ou l’enseignante.
+2 Les enseignants et enseignantes peuvent être autorisés à suivre une
+formation pendant le temps de classe. Une demande doit être adressée au
+moins deux mois avant le début de la formation au service d’enseignement
+concerné.
+3 La Direction fixe les modalités de fréquentation. Les cours obligatoires
+n’entraînent pas de frais pour les enseignants et enseignantes. La prise en
+charge de ces frais est régie par le règlement du personnel de l’Etat. La
+Direction décide de la participation de l’Etat aux frais des cours facultatifs
+et de leur fréquentation. La participation de l’Etat est fonction du degré
+d’utilité du cours pour l’accomplissement des tâches actuelles ou futures
+des enseignants et enseignantes au service de l’école fribourgeoise.
+Art. 32
+Charge publique
+Les enseignants et enseignantes de la scolarité obligatoire ne peuvent
+assumer ni la fonction de conseiller ou conseillère communal-e responsable
+des écoles ni celle de conseiller ou conseillère général-e membre de la
+commission scolaire dans leur cercle d’engagement.
+CHAPITRE 4
+Heures supplémentaires et complémentaires
+Art. 33
+Définitions
+1 Sont des heures supplémentaires de travail les unités d’enseignement
+supplémentaires accomplies en sus d’un horaire d’enseignement complet.
+2 Sont des heures complémentaires de travail les unités d’enseignement
+complémentaires accomplies en sus d’un horaire d’enseignement inférieur à
+un plein-temps.
+
+10
+
+Personnel enseignant – R
+
+Art. 34
+
+415.0.11
+
+Principes
+
+1
+
+L’enseignant ou l’enseignante ne peut prétendre à des heures
+d’enseignement supplémentaires ou complémentaires.
+2 Les heures supplémentaires ou complémentaires sont des unités
+d’enseignement demandées par la direction d’établissement, en accord avec
+la Direction et l’enseignant ou l’enseignante.
+3 Les heures supplémentaires ne peuvent dépasser deux unités
+d’enseignement hebdomadaire et durant une période qui ne peut excéder
+deux ans.
+4 Les heures supplémentaires ne peuvent être attribuées au détriment d’un
+poste fixe à temps partiel.
+Art. 35
+Compensation et rémunération de l’heure supplémentaire
+1 L’heure supplémentaire annuelle est en principe compensée, par
+convention, sur l’année scolaire suivante.
+2 L’heure supplémentaire peut être rémunérée.
+a) Dans le cas où l’heure supplémentaire est occasionnelle, la
+rémunération est calculée comme il suit :
+Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
+Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
+
+b) Dans le cas où l’heure supplémentaire est annuelle, la rémunération est
+calculée comme il suit :
+Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante  45 semaines
+Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
 3 Les heures supplémentaires ne sont pas assurées auprès de la Caisse de
 
 prévoyance du personnel de l’Etat.
-Art. 28
+Art. 36
 
 Rémunération de l’heure complémentaire
 
@@ -571,32 +599,32 @@ Rémunération de l’heure complémentaire
 de base, majorée d’un montant correspondant au treizième salaire, aux
 vacances et aux jours chômés, calculée comme il suit :
 Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
-Nombre d’unités d’enseignement hebdomadaire à plein temps × 52 semaines
+Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
 2 Le treizième salaire est égal à 8,33 % de la rémunération de base.
+
 3 Le droit aux vacances s’élève à 15,55 % et les jours chômés, à 2 % de la
 
 rémunération de base.
-Les heures complémentaires sont assurées auprès de la Caisse de
+4 Les heures complémentaires sont assurées auprès de la Caisse de
 prévoyance du personnel de l’Etat.
+11
 
-4
+Personnel enseignant – R
+
+415.0.11
 
 CHAPITRE 5
 Vacances et congés
-Art. 29
-
+Art. 37
 Durée des vacances
-
 1 Le personnel enseignant a droit à sept semaines de vacances au moins,
-
 dont quatre consécutives en été.
 2 Durant la première et/ou la dernière semaine de non-classe de l’été, les
-
 enseignants et enseignantes peuvent être astreints à participer à des cours
-de formation continue ou à des réunions organisés par l’autorité
-d’engagement ainsi que par le ou la supérieur-e immédiat-e.
+de formation continue ou à des réunions organisés par la Direction ou la
+direction d’établissement.
 3 L’article 62 RPers n’est pas applicable.
-Art. 30
+Art. 38
 
 Suspension des vacances
 a) en cas de maladie ou d’accident
@@ -607,170 +635,78 @@ entraînant une hospitalisation de trois semaines au moins.
 3 Dans ces cas, le droit aux vacances de l’enseignant ou de l’enseignante est
 reporté proportionnellement à la durée de son incapacité ; il n’excédera
 toutefois pas quatre semaines. La période des vacances reportées est arrêtée
-par le ou la supérieur-e immédiat-e, en fonction des nécessités de
+par la direction d’établissement, en fonction des nécessités de
 l’enseignement et des désirs de l’enseignant ou de l’enseignante.
-
-10
-
-Personnel enseignant – R
-
-Art. 31
-
-415.0.11
+Art. 39
 
 b) en cas de congé de maternité ou de service militaire et civil
 
 Les vacances de l’enseignant ou de l’enseignante ne sont pas suspendues
 lorsqu’elles coïncident avec le congé de maternité ou le service militaire, le
 service civil ou de protection civile.
-Art. 32
-
+Art. 40
 Congé non payé total ou partiel
-
 1 Un congé non payé d’une durée maximale de deux ans peut être octroyé
-
-par l’autorité d’engagement à l’enseignant ou à l’enseignante.
-Un congé non payé ne constitue pas un droit et peut être refusé en
+par la Direction à l’enseignant ou à l’enseignante.
+2 Un congé non payé ne constitue pas un droit et peut être refusé en
 fonction des nécessités de l’enseignement.
+Art. 41
 
-2
-
-Art. 33
 Réduction du traitement en cas de congé non payé
-Lorsqu’un enseignant ou une enseignante bénéficie d’un congé non payé, il
-y a lieu de réduire proportionnellement son traitement du droit aux
-vacances et des périodes de non-classe. Le traitement est dès lors calculé de
-la manière suivante :
+
+Lorsqu’un enseignant ou une enseignante bénéficie d’un congé non payé, la
+réduction du traitement se calcule comme il suit :
 a) congé de 1 à 20 jours : les unités d’enseignement non accomplies sont
-déduites selon la formule prévue à l’article 28 du présent règlement ;
-b) congé de 21 à 364 jours : le traitement est suspendu durant une période
-correspondant à 9,6 jours par semaine d’enseignement non accomplie ;
-c) congé d’une année et plus : le traitement est suspendu durant toute la
-période du congé.
-Art. 34
-
-Congé de mariage ou d’enregistrement d’un partenariat
-
-Le congé de mariage ou d’enregistrement d’un partenariat ne peut être pris
-que lors de l’événement qui le justifie et les jours qui le précèdent ou le
-suivent.
-Art. 34a
-
-Congé lors de la quinzième année de service
-
-1 Un congé payé est octroyé aux enseignants et enseignantes de l’école
-
-enfantine, de l’école primaire et du cycle d’orientation au terme de leur
-quinzième année de service.
-2 Le congé est de deux semaines (dix jours de classe), selon le taux
-d’activité en vigueur lors de la quinzième année de service.
-3 Le congé peut être pris en une ou deux fois. La date du congé est fixée en
-fonction des besoins de l’école par le ou la supérieur-e immédiat-e, sur la
-proposition de l’enseignant ou de l’enseignante.
-4 En cas de cessation d’activité, les congés échus et non pris sont payés sur
-la base du dernier traitement mensuel, en proportion de celui-ci.
-
-11
-
-Personnel enseignant – R
-
-415.0.11
-
-CHAPITRE 6
-Indemnité de transport
-Art. 35
-Déplacement de service
-1 Le déplacement de service est le déplacement effectué par le personnel
-enseignant, sur ordre du ou de la supérieur-e immédiat-e, pour se rendre à
-un lieu de travail autre que les lieux où il enseigne.
-2 Le déplacement de service donne droit à l’indemnité de transport,
-conformément aux articles 122 à 127 RPers.
-Art. 36
-
-Trajets aux lieux de travail des maîtres et maîtresses itinérants
-des écoles enfantines et primaires
-1 Sont des maîtres et maîtresses itinérants les maîtres et maîtresses de classe
-de développement itinérants ainsi que les maîtres et maîtresses d’appui, les
-remplaçants et remplaçantes engagés à l’année et les maîtres et maîtresses
-d’activités créatrices qui ont plusieurs lieux de travail.
-2 Les maîtres et maîtresses itinérants sont indemnisés pour les trajets qu’ils
-effectuent pour se rendre :
-a) aux lieux de travail situés hors de leur commune de domicile, lorsque la
-commune de domicile est également un lieu de travail ;
-b) aux lieux de travail situés au-delà d’un rayon compris entre la commune
-de domicile et le lieu de travail le plus rapproché de celle-ci lorsque les
-lieux de travail sont tous situés hors de la commune de domicile. Le ou
-la supérieur-e immédiat-e s’assure que l’horaire hebdomadaire des
-maîtres et maîtresses itinérants implique des déplacements organisés de
-manière rationnelle et économique.
-3 L’indemnisation se fait par la prise en compte de la durée des trajets dans
-l’horaire d’enseignement et par le versement d’une indemnité de transport.
-Art. 37
-Prise en compte de la durée des trajets
-La durée des trajets est convertie en unités d’enseignement de la façon
-suivante :
-Nombre de kilomètres effectués en 1 semaine × 0,5
-60 km/h
-
-Art. 38
-
-Montant de l’indemnité
-
-L’indemnité de transport est calculée selon le barème figurant dans l'annexe
-II du règlement du personnel de l’Etat.
-
+déduites selon la formule prévue à l’article 36 ;
 12
 
 Personnel enseignant – R
 
 415.0.11
 
-CHAPITRE 7
-Prise en compte d’une activité antérieure lors de la fixation du
-traitement
-Art. 39
+b) congé de 21 à 364 jours : le traitement est suspendu durant une période
+égale au nombre de jours d’enseignement non accomplis, majoré d’un
+nombre de jours correspondant au droit aux vacances, aux jours chômés
+et aux périodes de non-classe ; le nombre de jours où le traitement est
+suspendu est calculé comme il suit : 1)
+Nombre de jours d’enseignement non accomplis  7  52
+Nombre de jours de classe de l’année scolaire en cours
 
-Prise en compte d’une activité d’enseignement antérieure
-a) dans le canton
-1 Les années d’enseignement dispensées dans une école publique du canton
-préalablement à une cessation des rapports de service sont prises en
-compte, lors de la fixation du nouveau traitement, par l’octroi d’un palier
-pour une année d’enseignement, quel que soit le taux d’activité exercé par
-la personne et pour autant que celle-ci fût titulaire du diplôme requis.
-2 Toutefois, le nouveau traitement ne peut être supérieur à celui des
-personnes restées au service de l’Etat et ayant eu le même parcours
-professionnel.
-3 Pour une période transitoire allant jusqu’au 31 août 2009, lorsque les
-années d’enseignement ont été dispensées avant le 1er janvier 2004, le
-traitement est au moins égal au traitement atteint au moment de la cessation
-d’activité.
-4 A la suite de l’obtention d’un diplôme dans un degré subséquent, le
-traitement de la personne qui change de degré est au moins égal à l’ancien,
-majoré d’un palier.
-Art. 40
+c) congé d’une année et plus : le traitement est suspendu durant toute la
+période du congé.
+1) Entrée en vigueur de l’art. 41 let. b : 1.8.2016 (cf. art. 59).
 
-b) dans un autre canton ou une institution spécialisée
-conventionnée
-Les années d’enseignement dispensées dans une école publique d’un autre
-canton ou dans une institution spécialisée conventionnée sont prises en
-compte aux mêmes conditions que celles qui sont mentionnées à l’article 39
-du présent règlement, à l’exception de l’alinéa 3, pour autant que ces
-années soient attestées par le canton concerné ou par la direction de
-l’institution concernée.
-Art. 41
-c) dans une école privée
-Les années d’enseignement dispensées dans une école privée peuvent être
-prises en compte. L’autorité d’engagement statue sur la base des diplômes
-et d’une attestation de travail de l’école privée précisant le type
-d’enseignement, le degré concerné, le taux d’activité et la durée.
 Art. 42
 
-Prise en compte d’une autre activité antérieure
+Congé de mariage ou d’enregistrement d’un partenariat
 
-1
+Le congé de mariage ou d’enregistrement d’un partenariat ne peut être pris
+que lors de l’événement qui le justifie et les jours qui le précèdent ou le
+suivent.
+Art. 43
 
-L’expérience professionnelle acquise dans des domaines autres que
-l’enseignement à un taux d’activité d’au moins 50 % peut être prise en
+Congé au terme de la quinzième année de service
+
+1 Un congé payé est octroyé aux enseignants et enseignantes de la scolarité
+
+obligatoire au terme de leur quinzième année de service.
+2 Le congé est de deux semaines (dix jours de classe), selon le taux
+d’activité en vigueur lors de la quinzième année de service.
+3 Le congé peut être pris en plusieurs fois. La date du congé est fixée en
+fonction des besoins de l’école par la direction d’établissement, sur la
+proposition de l’enseignant ou de l’enseignante.
+4 En cas de cessation d’activité, les congés non pris sont payés sur la base
+du dernier traitement mensuel, en proportion de celui-ci.
+CHAPITRE 6
+Indemnité de transport
+Art. 44
+Déplacement de service
+1 Le déplacement de service est le déplacement effectué par le personnel
+enseignant, sur ordre de la direction d’établissement, pour se rendre à un
+lieu de travail autre que les lieux où il enseigne. Sont exceptés les
+déplacements au sein d’un même cercle scolaire primaire.
+2 Le déplacement de service donne droit à l’indemnité de transport
+conformément aux articles 122 à 127 RPers.
 
 13
 
@@ -778,6 +714,89 @@ Personnel enseignant – R
 
 415.0.11
 
+Art. 45
+
+Trajets aux lieux de travail du personnel enseignant itinérant
+de l’école primaire
+1 Le personnel enseignant itinérant est indemnisé pour les trajets qu’il
+effectue pour se rendre :
+a) aux lieux de travail situés hors de la commune de domicile, lorsque la
+commune de domicile est également un lieu de travail ;
+b) aux lieux de travail situés au-delà d’un rayon compris entre la commune
+de domicile et le lieu de travail le plus rapproché de celle-ci, lorsque les
+lieux de travail sont tous situés hors de la commune de domicile ; les
+directions d’établissement s’assurent que l’horaire hebdomadaire du
+personnel itinérant implique des déplacements organisés de manière
+rationnelle et économique.
+2 L’indemnisation se fait par la prise en compte de la durée des trajets dans
+l’horaire d’enseignement et par le versement d’une indemnité de transport.
+Art. 46
+Prise en compte de la durée des trajets
+La durée des trajets est convertie en unités d’enseignement de la façon
+suivante :
+Nombre de kilomètres effectués en 1 semaine  0,5
+60 km/h
+
+Art. 47
+
+Montant de l’indemnité
+
+L’indemnité de transport est calculée selon le barème figurant dans
+l’annexe II RPers.
+CHAPITRE 7
+Prise en compte d’une activité antérieure lors de la fixation du
+traitement
+Art. 48
+
+Prise en compte d’une activité d’enseignement antérieure
+a) dans le canton
+1 Les années d’enseignement dispensées dans une école publique du canton
+préalablement à une cessation des rapports de service sont prises en
+compte, lors de la fixation du nouveau traitement, par l’octroi d’un palier
+pour une année d’enseignement, quel que soit le taux d’activité qu’exerçait
+la personne et dans la mesure où celle-ci était titulaire du diplôme requis.
+En l’absence du diplôme requis, un palier est octroyé pour deux années
+d’enseignement.
+
+14
+
+Personnel enseignant – R
+
+415.0.11
+
+2
+
+Toutefois, le nouveau traitement ne peut être supérieur à celui des
+personnes restées au service de l’Etat et ayant eu le même parcours
+professionnel.
+3 A la suite de l’obtention d’un diplôme dans un degré subséquent, le
+traitement de la personne qui change de degré est fixé dans la classe qui
+correspond à la fonction, le palier acquis étant maintenu.
+Art. 49
+
+b) dans un autre canton ou une institution spécialisée
+conventionnée
+Les années d’enseignement dispensées dans une école publique d’un autre
+canton ou dans une école spécialisée conventionnée sont prises en compte
+aux mêmes conditions que celles qui sont mentionnées à l’article 48, dans
+la mesure où ces années sont attestées par le canton concerné ou par la
+direction de l’institution concernée.
+Art. 50
+
+c) dans une école privée
+
+Les années d’enseignement dispensées dans une école privée peuvent être
+prises en compte. La Direction statue sur la base des diplômes et d’une
+attestation de travail de l’école privée précisant le type d’enseignement, le
+degré concerné, le taux d’activité et la durée.
+Art. 51
+
+Prise en compte d’une autre activité antérieure
+
+1
+
+L’expérience professionnelle acquise dans des domaines autres que
+l’enseignement à un taux d’activité d’au moins 50 % peut être prise en
 compte, lors de la fixation du nouveau traitement, par l’octroi d’un à trois
 paliers suivant le type et la durée de l’activité.
 2 Les personnes qui ont interrompu leur activité professionnelle pour
@@ -786,88 +805,15 @@ l’enfant le plus jeune), ou qui ont exercé une activité socio-éducative,
 socio-culturelle ou humanitaire s’inscrivant dans le cadre d’institutions
 publiques ou reconnues d’intérêt public, peuvent obtenir un palier pour
 trois années complètes d’activité, mais au maximum trois paliers.
-Art. 43
+Art. 52
+
 Compléments de formation
-Lors du réengagement, l’autorité d’engagement s’assurera de l’actualité des
-connaissances et des compétences de l’enseignant ou de l’enseignante en
-exigeant de sa part, si nécessaire, une formation complémentaire. Les
+
+Lors d’un réengagement, la direction d’établissement s’assure de l’actualité
+des connaissances et des compétences de l’enseignant ou de l’enseignante
+en exigeant de sa part, si nécessaire, une formation complémentaire. Les
 compléments de formation ainsi que les modalités financières font l’objet
-d’une convention entre l’autorité d’engagement et l’enseignant ou
-l’enseignante.
-CHAPITRE 8
-Traitements du personnel enseignant remplaçant
-Art. 44
-
-Classification des traitements des remplaçants et remplaçantes
-
-Les traitements des remplaçants et remplaçantes sont classés comme il
-suit :
-a) les enseignants et enseignantes déjà sous contrat gardent leur
-classification ;
-b) les enseignants et enseignantes débutants ou jouissant d'une expérience
-de moins de trois ans obtiennent la classe attribuée à la fonction, palier
-0;
-c) les enseignants et enseignantes jouissant d'une expérience de trois ans
-et plus mais moins de six ans obtiennent la classe attribuée à la
-fonction, palier 4 ;
-d) les enseignants et enseignantes jouissant d'une expérience de six ans et
-plus obtiennent la classe attribuée à la fonction, palier 7.
-Art. 45
-
-Remplacements d’une durée inférieure à trois mois
-
-Les remplacements d’une durée inférieure à trois mois sont rémunérés à
-l’unité d’enseignement, selon la formule prévue à l’article 28 du présent
-règlement.
-
-14
-
-Personnel enseignant – R
-
-Art. 46
-
-415.0.11
-
-Remplacements d’une durée égale ou supérieure à trois mois
-
-Les remplacements d’une durée égale ou supérieure à trois mois sont
-rémunérés mensuellement. Pour tenir compte du droit aux vacances et des
-périodes de non-classe, le traitement est versé pendant une période
-correspondant à 9,6 jours par semaine d’enseignement accomplie.
-CHAPITRE 9
-Traitements des personnes qui ne possèdent pas le diplôme requis
-Art. 47
-Personnes en formation
-1 L’autorité d’engagement peut faire appel à des personnes en formation
-pour assurer un enseignement à temps partiel.
-2 L’étudiant ou l’étudiante doit être inscrit-e à l’Université ou dans une
-Haute Ecole pédagogique, et son horaire d’enseignement doit être inférieur
-à un mi-temps.
-3 Le contrat est établi pour une année, avec une possibilité de prolongation
-durant deux ans au plus. Dans ce cas, aucun palier n’est octroyé.
-4 La rémunération est fixée six classes en dessous de la classe attribuée à la
-fonction. Toutefois, si la personne a terminé l’ensemble de la formation
-scientifique requise pour le degré où elle est appelée à enseigner, la
-rémunération est fixée trois classes en dessous de la classe attribuée à la
-fonction.
-Art. 48
-
-Enseignants ou enseignantes titulaires d’un diplôme valable
-pour un autre degré d’enseignement
-1 L’autorité d’engagement peut faire appel à des enseignants ou
-enseignantes titulaires d’un diplôme valable pour un autre degré
-d’enseignement.
-2 Lorsqu’un enseignant ou une enseignante enseigne à un degré subséquent
-à celui qui correspond à son diplôme, sa rémunération est fixée dans la
-même classe et le même palier que le degré pour lequel il ou elle est
-diplômé-e. En revanche, son horaire est celui du nouveau degré.
-3 Lorsqu’un enseignant ou une enseignante enseigne à un degré précédant
-celui qui correspond à son diplôme, sa rémunération est fixée dans la classe
-attribuée à la fonction du nouveau degré, le palier acquis étant maintenu.
-4 Après une formation complémentaire exigée par l’autorité d’engagement,
-l’enseignant ou l’enseignante peut obtenir une autorisation d’enseigner.
-Cette autorisation peut lui conférer les mêmes droits salariaux que ceux du
-personnel enseignant diplômé.
+d’une convention entre la Direction et l’enseignant ou l’enseignante.
 
 15
 
@@ -875,31 +821,111 @@ Personnel enseignant – R
 
 415.0.11
 
-CHAPITRE 10
-Dispositions finales
-Art. 49
-…
+CHAPITRE 8
+Traitements du personnel enseignant remplaçant
+Art. 53
 
-Disposition transitoire
+Classification des traitements des remplaçants et remplaçantes
+pour une durée égale ou supérieure à trois mois
+1 Les traitements des remplaçants et remplaçantes sont classés comme il
+suit :
+a) les enseignants et enseignantes déjà sous contrat gardent leur
+classification ;
+b) pour les enseignants et enseignantes sans contrat, les articles 48, 49 et
+50 s’appliquent.
+2 Les remplacements sont rémunérés mensuellement. Le traitement est
+versé pendant une période égale au nombre de jours d’enseignement
+accomplis, majoré d’un nombre de jours correspondant au droit aux
+vacances et jours chômés et aux périodes de non-classe. Le nombre de jours
+où le traitement est versé est calculé comme il suit : 1)
+Nombre de jours d’enseignement accomplis  7  52
+Nombre de jours de classe de l’année scolaire en cours
+1) Entrée en vigueur de l’art. 53 al. 2 : 1.8.2016 (cf. art. 59).
 
-Art. 50
+Art. 54
 
-Abrogation
+Remplacements d’une durée inférieure à trois mois
 
-Le règlement du 20 août 1991 fixant les prescriptions particulières relatives
-au statut du personnel enseignant dépendant de la Direction de l’instruction
-publique, de la culture et du sport (RSF 415.0.11) est abrogé.
-Art. 51
+1 Pour les remplacements d’une durée inférieure à trois mois, les règles de
 
-Modification
-
-Le règlement du 27 juin 1995 sur l’enseignement secondaire supérieur
-(RESS ; RSF 412.0.11) est modifié comme il suit :
-…
-Art. 52
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er septembre 2004.
+classification applicables sont les suivantes :
+a) les enseignants et enseignantes déjà sous contrat gardent leur
+classification ;
+b) les enseignants et enseignantes débutants ou au bénéfice d’une
+expérience de moins de trois ans obtiennent la classe attribuée à la
+fonction, palier 0 ;
+c) les enseignants et enseignantes au bénéfice d’une expérience de trois
+ans et plus mais de moins de six ans obtiennent la classe attribuée à la
+fonction, palier 4 ;
+d) les enseignants et enseignantes au bénéfice d’une expérience de six ans
+et plus obtiennent la classe attribuée à la fonction, palier 7.
+2 Les remplacements sont rémunérés à l’unité d’enseignement, selon la
+formule prévue à l’article 36.
 
 16
+
+Personnel enseignant – R
+
+415.0.11
+
+CHAPITRE 9
+Conditions d’engagement des personnes qui ne possèdent pas le
+diplôme requis
+Art. 55
+Personnes en formation pédagogique
+1 La Direction peut faire appel à des personnes en formation pédagogique
+pour assurer un enseignement à temps partiel.
+2 La personne doit être inscrite à l’Université ou dans une haute école
+pédagogique, et son horaire d’enseignement doit être inférieur ou égal à un
+mi-temps.
+3 Le contrat est établi pour une année, avec une possibilité de prolongation
+durant trois ans au maximum. Dans ce cas, aucun palier n’est octroyé.
+4 La rémunération est fixée six classes en dessous de la classe attribuée à la
+fonction. Toutefois, si la personne a terminé l’ensemble de la formation
+scientifique requise pour le degré où elle est appelée à enseigner, la
+rémunération est fixée trois classes en dessous de la classe attribuée à la
+fonction.
+Art. 56
+
+Enseignants ou enseignantes titulaires d’un diplôme valable
+pour un autre degré d’enseignement
+1 La Direction peut faire appel à des enseignants ou enseignantes titulaires
+d’un diplôme valable pour un autre degré d’enseignement.
+2 Lorsqu’un enseignant ou une enseignante enseigne à un degré subséquent
+à celui qui correspond à son diplôme, sa rémunération est fixée dans la
+même classe et le même palier que le degré pour lequel il ou elle est
+diplômé-e. En revanche, son horaire est celui du nouveau degré.
+3 Lorsqu’un enseignant ou une enseignante enseigne à un degré précédant
+celui qui correspond à son diplôme, sa rémunération est fixée dans la classe
+attribuée à la fonction du nouveau degré, le palier acquis étant maintenu.
+En revanche, son horaire est celui du nouveau degré.
+4 Après une formation complémentaire exigée par la Direction, l’enseignant
+ou l’enseignante peut obtenir une autorisation d’enseigner. Cette
+autorisation peut lui conférer les mêmes droits salariaux que ceux du
+personnel enseignant diplômé.
+
+17
+
+Personnel enseignant – R
+
+415.0.11
+
+CHAPITRE 10
+Dispositions finales
+Art. 57
+Abrogation
+Le règlement du 6 juillet 2004 relatif au personnel enseignant de la
+Direction de l’instruction publique, de la culture et du sport (RSF 415.0.11)
+est abrogé.
+Art. 58
+Modification
+Le règlement du 17 décembre 2002 du personnel de l’Etat (RSF 122.70.11)
+est modifié comme il suit :
+…
+Art. 59
+Entrée en vigueur
+Le présent règlement entre en vigueur avec effet rétroactif au 1er mars
+2016, à l’exception des articles 41 let. b et 53 al. 2, qui entrent en vigueur
+le 1er août 2016.
+
+18
