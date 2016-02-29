@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412.1"
 title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/414.412.1-087.html"
+version: "2016-03-01"
+source: "https://zh.odat.ch/cc/414.412.1-092.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich
 
-(vom 28. Mai 2014)[^1][^2]
+(vom 16. Dezember 2015)[^1][^2]
 
 Die Hochschulleitung,
 
@@ -20,11 +20,11 @@ gestützt auf §§ 2 Abs. 2 und 16 Abs. 1 der Verordnung zum Fachhochschulgesetz
 
 beschliesst:
 
-# A. Allgemeine Bestimmungen
+# A. Gemeinsame Bestimmungen
 
 ###### § 1 Zweck
 
-Diese Weisung regelt Aufnahme- und Immatrikulationsverfahren für die Regelstudiengänge. Für die übrigen Studiengänge kann die Hochschulleitung abweichende Regelungen treffen.
+Diese Weisung regelt das Aufnahme- und Immatrikulationsverfahren für die Regelstudiengänge und Quereinsteigende. Für weitere Studiengänge kann die Hochschulleitung abweichende Regelungen treffen.
 
 ###### § 2 Gaststudierende
 
@@ -40,7 +40,7 @@ Diese Weisung regelt Aufnahme- und Immatrikulationsverfahren für die Regelstudi
 
 <sup>3</sup> Von Hörerinnen und Hörern erbrachte Studienleistungen werden für eine ordentliche Zulassung nicht als Vorleistung angerechnet.
 
-# B. Aufnahmeverfahren
+# B. Aufnahmeverfahren für Regelstudiengänge
 
 ###### § 4 Zulassung
 
@@ -58,7 +58,7 @@ Diese Weisung regelt Aufnahme- und Immatrikulationsverfahren für die Regelstudi
 - d. Abschluss einer mindestens dreijährigen anerkannten beruflichen Grundbildung und dreijährige Berufserfahrung,
 - e. anerkannter Abschluss einer mindestens dreijährigen Handelsmittelschule (nur für Kindergarten- und Primarstufe).
 
-<sup>2</sup> Die Bewerberinnen und Bewerber haben zum Zeitpunkt der Anmeldung für die Vorkurse zu belegen, dass sie sich in einer Ausbildung gemäss Absatz 1 befinden oder diese abgeschlossen haben. Bei Eintritt in die Vorkurse oder Anmeldung zur Aufnahmeprüfung müssen die Abschlussausweise vorliegen.
+<sup>2</sup> Die Bewerberinnen und Bewerber haben zum Zeitpunkt der Anmeldung für die Vorkurse zu belegen, dass sie sich in einer Ausbildung gemäss Abs. 1 befinden oder diese abgeschlossen haben. Bei Eintritt in die Vorkurse oder Anmeldung zur Aufnahmeprüfung müssen die Abschlussausweise vorliegen.
 
 ###### § 6 Prüfungsanforderungen
 
@@ -120,7 +120,7 @@ Diese Weisung regelt Aufnahme- und Immatrikulationsverfahren für die Regelstudi
 
 ###### § 11 Nichterscheinen und Prüfungsabbruch
 
-<sup>1</sup> Die Prüfung im entsprechenden Fach gilt als nicht bestanden, wenn die Kandidatin oder der Kandidat ohne rechtzeitige Angabe unverschuldeter Verhinderungsgründe einem Prüfungstermin fernbleibt oder die Prüfung abbricht. Gründe, die sich auf eine bereits abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
+<sup>1</sup> Die Prüfung im entsprechenden Fach gilt als nicht bestanden, wenn die Kandidatin oder der Kandidat ohne rechtzeitige Angabe unverschuldeter Verhinderungsgründe einem Prüfungstermin fernbleibt, zu spät erscheint oder die Prüfung abbricht. Gründe, die sich auf eine bereits abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
 
 <sup>2</sup> Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
 
@@ -140,9 +140,85 @@ Werden unerlaubte Mittel verwendet, gilt die gesamte Aufnahmeprüfung als nicht 
 
 Die Zulassung zum Studium ist während zwei Jahren nach der Erwahrung der Prüfungsnoten möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
 
-# C. Immatrikulationsverfahren
+# C. Aufnahmeverfahren für Quereinsteigende
 
-###### § 15 Anmeldung
+###### § 15 Zulassung zum Studium
+
+<sup>1</sup> Voraussetzungen für die Zulassung zu den Studiengängen für Quereinsteigende sind:
+
+- a. vollendetes 30. Altersjahr,
+- b. Bachelorabschluss auf Hochschulstufe oder gleichwertige Ausbildung oder für die Kindergartenstufe ein gültiger Zulassungsausweis zum Regelstudiengang,
+- c. Berufserfahrung im Umfang von 300 Stellenprozenten in einem Zeitraum von maximal sieben Jahren,
+- d. erfolgreich abgeschlossenes Aufnahmeverfahren für Quereinsteigende.
+
+<sup>2</sup> Voraussetzungen für eine Zulassung mit Nachweis einer gleichwertigen Ausbildung zu einem Bachelorabschluss auf Hochschulstufe gemäss Abs. 1 lit. b sind:
+
+- a. gymnasiale Maturität, Berufsmaturität oder FMS-Abschluss,
+- b. abgeschlossene tertiäre Aus- und Weiterbildungen im Umfang eines Bachelorstudiums auf Hochschulstufe,
+- c. studienrelevante tertiäre Bildungsleistungen im Umfang von 60 ECTS-Punkten.
+
+###### § 16 Stufen des Aufnahmeverfahrens
+
+<sup>1</sup> Das Aufnahmeverfahren gliedert sich wie folgt:
+
+- a. Anmeldung und Zulassung zum Auswahlverfahren,
+- b. vorbereitende Aufgaben zum Auswahlverfahren,
+- c. Auswahlverfahren.
+
+<sup>2</sup> Die Aufnahmekommission entscheidet aufgrund der eingereichten Anmeldeunterlagen und der Vorbildung über die Zulassung zum Auswahlverfahren.
+
+###### § 17 Auswahlverfahren
+
+<sup>1</sup> Das Auswahlverfahren bildet den ersten Teil des Berufseignungsverfahrens und umfasst mindestens:
+
+- a. eine Präsentation,
+- b. ein strukturiertes Interview,
+- c. eine Fallbearbeitung.
+
+<sup>2</sup> Die Aufgaben können aus schriftlichen und mündlichen Teilen bestehen.
+
+<sup>3</sup> Es werden folgende überfachlichen, berufsrelevanten Kompetenzen überprüft:
+
+- a. Kommunikations- und Interaktionsfähigkeit,
+- b. Berufsmotivation und Engagement,
+- c. Analyse und Strukturierungsfähigkeit,
+- d. Reflexionsfähigkeit.
+
+<sup>4</sup> Die Aufnahmekommission regelt die Einzelheiten.
+
+###### § 18 Nichterscheinen und Abbruch des Auswahlverfahrens
+
+<sup>1</sup> Das Auswahlverfahren gilt als nicht bestanden, wenn die Bewerberin oder der Bewerber ohne rechtzeitige Angabe unverschuldeter Verhinderungsgründe dem Auswahlverfahren fernbleibt, zu spät erscheint oder das Auswahlverfahren abbricht.
+
+<sup>2</sup> Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
+
+<sup>3</sup> Die Aufnahmekommission entscheidet über die Anerkennung des Verhinderungsgrunds.
+
+###### § 19 Unerlaubte Mittel
+
+Werden unerlaubte Mittel verwendet, gilt das gesamte Auswahlverfahren als nicht bestanden. Ein allenfalls ausgestellter Ausweis wird als ungültig erklärt, eine allfällige Immatrikulation rückgängig gemacht.
+
+###### § 20 Beurteilung und Zulassungsentscheid
+
+<sup>1</sup> Die Leistungen der Bewerberinnen und Bewerber im Auswahlverfahren werden von Expertinnen und Experten kriterienbasiert beurteilt.
+
+<sup>2</sup> Die Aufnahmekommission entscheidet aufgrund der Ergebnisse im Auswahlverfahren über die Zulassung zum Studium.
+
+###### § 21 Wiederholung
+
+<sup>1</sup> Das Auswahlverfahren kann einmal wiederholt werden. Die Wiederholung ist frühestens nach Ablauf eines Jahres möglich.
+
+<sup>2</sup> Für die Wiederholung des Auswahlverfahrens muss aus den Anmeldeunterlagen eine Weiterentwicklung in den überfachlichen Kompetenzen hervorgehen. Die Aufnahmekommission entscheidet über die Zulassung zur Wiederholung des Auswahlverfahrens.
+
+<sup>3</sup> Wer das Auswahlverfahren beim zweiten Mal nicht besteht, wird definitiv nicht zum Studium für Quereinsteigende zugelassen.
+
+###### § 22 Gültigkeitsdauer
+
+Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach dem Zulassungsentscheid der Aufnahmekommission möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
+
+# D. Immatrikulationsverfahren
+
+###### § 23 Anmeldung
 
 <sup>1</sup> Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage.
 
@@ -150,7 +226,7 @@ Die Zulassung zum Studium ist während zwei Jahren nach der Erwahrung der Prüfu
 
 <sup>3</sup> Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge ist nicht gestattet.
 
-###### § 16 Unterlagen
+###### § 24 Unterlagen
 
 <sup>1</sup> Für die Anmeldung haben die Bewerberinnen und Bewerber der Kanzlei neben dem Anmeldeformular folgende Unterlagen einzureichen:
 
@@ -163,13 +239,18 @@ Die Zulassung zum Studium ist während zwei Jahren nach der Erwahrung der Prüfu
 - g. eine persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen und die Berufsmotivation,
 - h. weitere im Einzelfall verlangte Unterlagen.
 
-<sup>2</sup> Bewerberinnen und Bewerber, die zuvor an einer anderen Hochschule studierten, haben die Bescheinigung der Exmatrikulation einzureichen und zu bestätigen, dass sie nicht wegen fehlender Eignung oder endgültigen Nichtbestehens von Modulen, Prüfungen oder Praktika ausgeschlossen wurden.
+<sup>2</sup> Bewerberinnen und Bewerber für einen Studiengang für Quereinsteigende haben zusätzlich folgende Unterlagen einzureichen:
 
-<sup>3</sup> Für die Anmeldung zu Studiengängen mit besonderen Zulassungsvoraussetzungen richten sich die einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
+- a. Nachweis der Berufstätigkeit gemäss § 15 Abs. 1 lit. c,
+- b. im Fall einer Anmeldung mit Nachweis einer gleichwertigen Ausbildung gemäss § 15 Abs. 2 ausführliche Unterlagen zu den Aus- und Weiterbildungen und den berufsrelevanten Bildungsleistungen.
 
-<sup>4</sup> Für Unterlagen, die nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte Übersetzung in einer der genannten Sprachen beizulegen.
+<sup>3</sup> Bewerberinnen und Bewerber, die zuvor an einer anderen Hochschule studierten, haben die Bescheinigung der Exmatrikulation einzureichen und zu bestätigen, dass sie nicht wegen fehlender Eignung oder endgültigen Nichtbestehens von Modulen, Prüfungen oder Praktika ausgeschlossen wurden.
 
-###### § 17 Immatrikulation
+<sup>4</sup> Für die Anmeldung zu Studiengängen mit besonderen Zulassungsvoraussetzungen richten sich die weiteren einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
+
+<sup>5</sup> Für Unterlagen, die nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte Übersetzung in einer der genannten Sprachen beizulegen.
+
+###### § 25 Immatrikulation
 
 <sup>1</sup> Die Bewerberinnen und Bewerber werden mit der Immatrikulation zum Studium zugelassen und erlangen die Berechtigung, Leistungen in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt sind, der Nachweis ausreichender Deutschkenntnisse erbracht und die Semestergebühr bezahlt ist.
 
@@ -177,25 +258,25 @@ Die Zulassung zum Studium ist während zwei Jahren nach der Erwahrung der Prüfu
 
 <sup>3</sup> Die gleichzeitige Immatrikulation an mehr als einer Hochschule ist in der Regel nicht gestattet. Die Prorektorin oder der Prorektor Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
 
-###### § 18 Nachweis der Immatrikulation
+###### § 26 Nachweis der Immatrikulation
 
 <sup>1</sup> Immatrikulierte Studierende, die Leistungen in Anspruch nehmen, müssen sich mittels Legitimationskarte (CampusCard) ausweisen.
 
 <sup>2</sup> Wer seine Berechtigung nicht nachweisen kann, wird vom Leistungsbezug ausgeschlossen.
 
-###### § 19 Änderung persönlicher Daten
+###### § 27 Änderung persönlicher Daten
 
 <sup>1</sup> Die Studierenden sind verpflichtet, Änderungen von Namen, Zivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
 
-<sup>2</sup> Adressänderungen sind innert zehn Tagen bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
+<sup>2</sup> Adressänderungen sind innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
 
-###### § 20 Studienunterbruch und Mobilitätsstudium
+###### § 28 Studienunterbruch und Mobilitätsstudium
 
 <sup>1</sup> Studierenden, die aus wichtigen Gründen wie Krankheit, Schwangerschaft, Militär- oder Zivildienst das Studium unterbrechen müssen, kann während maximal zwei Semestern Urlaub gewährt werden. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Abteilungsleitung. Gesuche sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen.
 
 <sup>2</sup> Während eines Mobilitätsstudiums an einer anderen Hochschule im In- oder Ausland von maximal zwei Semestern bleiben die betreffenden Studierenden immatrikuliert; sie haben die Semestergebühren weiterhin zu entrichten.
 
-###### § 21 Streichung der Immatrikulation
+###### § 29 Streichung der Immatrikulation
 
 <sup>1</sup> Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen in Anspruch zu nehmen. Eine Streichung aufgrund Abs. 2 lit. a und c bewirkt den definitiven Ausschluss von sämtlichen Aus- und Weiterbildungsangeboten.
 
@@ -206,6 +287,6 @@ Die Zulassung zum Studium ist während zwei Jahren nach der Erwahrung der Prüfu
 - c. der Prorektorin oder des Prorektors Ausbildung wegen Nichtbezahlens der Semestergebühr trotz Mahnung,
 - d. der Prorektoratsleitung Ausbildung wegen Studienverzichts trotz Immatrikulation.
 
-[^1]: OS 69, 379; Begründung siehe ABl 2014-07-25.
-[^2]: Inkrafttreten: 1. Januar 2015.
+[^1]: OS 71, 24; Begründung siehe ABl 2015-12-24.
+[^2]: Inkrafttreten: 1. März 2016.
 [^3]: LS 414.101.
