@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160101-it-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2016)
+del 4 aprile 2007 (Stato 1° marzo 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -145,7 +145,7 @@ Nuovo testo giusta il n. 2 dell’all. 7 all’O del 26 ott. 2011 sulle importaz
 in vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2014. Di detta mod. é tenuto conto in tutto il presente testo.
 
 O sulle agevolazioni doganali
@@ -342,7 +342,7 @@ RS 916.01
 Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010
 (RU 2010 3503).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
 dal 1° gen. 2013.
 RS 916.112.231
 
@@ -735,8 +735,8 @@ del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 20
 2015 309), della DGD del 22 gen. 2015 (RU 2015 363), del 27 mar. 2015 (RU 2015 995)
 del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641), del 25 giu. 2015
 (RU 2015 2257), del 19 ago. 2015 (RU 2015 2945), del 24 set. 2015 (RU 2015 3757), del
-23 ott. 2015 (RU 2015 4247), del 20 nov. 2015 (RU 2015 4931) e del 22 dic. 2015, in
-vigore dal 1° gen. 2016 (RU 2016 35).
+23 ott. 2015 (RU 2015 4247), del 20 nov. 2015 (RU 2015 4931) , 22 dic. 2015 (RU 2016
+35) e del 17 feb. 2016, in vigore dal 1° mar. 2016 (RU 2016 595).
 RS 632.10 all.
 
 11
@@ -1591,16 +1591,15 @@ per l’alimentazione
 umana, ma non per la
 sgrassatura parziale
 
-10.—
-
 8.80
 
 10.—
 ––.20
 
 10.—
-12.60
+12. —
 
+10.—
 10.—
 10.—
 26.13
