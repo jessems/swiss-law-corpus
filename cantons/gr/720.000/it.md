@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43332/it"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/43336/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-del 8 giugno 1986 (stato 1 gennaio 2016)
+del 8 giugno 1986 (stato 1 marzo 2016)
 
 accettata dal Popolo l'8 giugno 19861)
 
@@ -1105,10 +1105,9 @@ in proprio e situato in Svizzera, oppure per migliorare i propri fondi agricoli 
 forestali gestiti in proprio e situati in Svizzera.
 2
 Su domanda motivata il termine di due anni può essere adeguatamente esteso. *
-Art. 45
-IV. Soggetto fiscale
-1
-L'alienante è soggetto all'obbligo fiscale.
+3
+Se dopo una dilazione fiscale il bene sostituito acquistato in un altro Cantone viene
+alienato entro cinque anni senza che avvenga un'altra sostituzione di beni, l'utile differito viene tassato a condizione che sia stato possibile realizzarlo. *
 1)
 
 22
@@ -1116,8 +1115,11 @@ L'alienante è soggetto all'obbligo fiscale.
 Art. 21 DELIG; CSC 720.015
 
 720.000
+Art. 45
+IV. Soggetto fiscale
+1
+L'alienante è soggetto all'obbligo fiscale.
 2
-
 La moglie e i figli vengono imposti indipendentemente per i loro utili da sostanza
 immobiliare.
 3
@@ -1158,6 +1160,10 @@ Se il fondo è stato trasferito dalla sostanza commerciale a quella privata, qua
 prezzo d'acquisto viene considerato il valore contabile determinante per il fisco al
 momento del trasferimento più gli utili per i quali si sono pagate le imposte all'atto
 del trasferimento.
+
+23
+
+720.000
 Art. 49
 b) Spese
 1
@@ -1165,11 +1171,7 @@ Sono considerate spese:
 a)
 i costi di urbanizzazione, costruzione, modifiche edilizie e altri miglioramenti
 permanenti che hanno causato un aumento del valore del fondo,
-23
-
-720.000
 b)
-
 i contributi dei proprietari fondiari, quali i contributi di comprensorio per la
 costruzione e la correzione di strade, migliorie fondiarie, arginature di fiumi e
 torrenti nonché ripari antivalangari,
@@ -1225,6 +1227,9 @@ i)
 13 % per ulteriori fr. 9100.–,
 j)
 14 % per ulteriori fr. 9100.–,
+24
+
+720.000
 k)
 15 % per ulteriori fr. 9100.–,
 l)
@@ -1232,9 +1237,6 @@ l)
 m) 17 % per ulteriori fr. 9100.–,
 n)
 18 % per ulteriori fr. 9100.–,
-24
-
-720.000
 o)
 19 % per ulteriori fr. 9100.–,
 p)
@@ -1280,18 +1282,17 @@ all'usufruttuario rispettivamente all'avente diritto di abitazione, se non viene
 un indennizzo periodico. *
 3
 Le quote di partecipazione a investimenti collettivi di capitale con possesso fondiario diretto sono imponibili in funzione della differenza di valore tra il totale degli attivi dell'investimento collettivo di capitale e il suo possesso fondiario diretto. *
+
+25
+
+720.000
 Art. 55
 
 II. Attivi
 1. In genere
 1
 Sono imponibili tutti gli attivi mobili e immobili.
-
-25
-
-720.000
 2
-
 Gli attivi vengono stimati al valore venale, ove non sia stabilito diversamente nelle
 norme che seguono.
 Art. 56
@@ -1339,15 +1340,16 @@ Per cartevalori che costituiscono l'oggetto di regolari transazioni, quale valor
 sulla sostanza. *
 2
 Per titoli, quote di cooperative e altri diritti di partecipazione non negoziati in con tinuazione il valore venale deve essere accertato in base al loro valore intrinseco. *
-3
-Cartevalori e diritti di partecipazione che appartengono alla sostanza commerciale
-del contribuente vengono valutati al valore determinante per l'imposta sul reddito. *
-4
-I diritti di quote delle corporazioni sono esenti da imposta. *
 
 26
 
 720.000
+3
+
+Cartevalori e diritti di partecipazione che appartengono alla sostanza commerciale
+del contribuente vengono valutati al valore determinante per l'imposta sul reddito. *
+4
+I diritti di quote delle corporazioni sono esenti da imposta. *
 Art. 59a *
 b) Stima delle partecipazioni di collaboratore
 1
@@ -1396,12 +1398,14 @@ per tutti gli altri contribuenti: fr. 63 000.–.
 3
 Gli importi esenti da imposta vengono stabiliti in base alle condizioni esistenti alla
 fine del periodo fiscale o dell'assoggettamento. *
-4
-In caso di assoggettamento parziale l'esenzione viene concessa pro rata.
 
 27
 
 720.000
+4
+
+In caso di assoggettamento parziale l'esenzione viene concessa pro rata.
+
 Art. 64
 2. Tassi fiscali *
 1
@@ -1458,7 +1462,6 @@ fiscale.
 2
 Il reddito da attività lucrativa indipendente è determinato in base al risultato
 dell'esercizio commerciale chiuso durante il periodo fiscale.
-
 28
 
 720.000
@@ -2209,7 +2212,10 @@ ai proventi compensativi. *
 Le prestazioni in natura e le mance vengono valutate in base alle aliquote valide
 per l'assicurazione federale vecchiaia e superstiti.
 3
-Nel determinare le tariffe fiscali si tiene conto della situazione familiare (articolo 39), degli importi globali per le spese professionali (articolo 31), dei premi d'assicurazione (articolo 36 lettere d, e ed h), nonché delle deduzioni per gli oneri familiari (articolo 38 lettere d, f). *
+Nel determinare le tariffe fiscali si tiene conto della situazione familiare (art. 39),
+degli importi globali per le spese professionali (art. 31), dei premi d'assicurazione
+(art. 36 lett. d, e ed h), nonché delle deduzioni per gli oneri familiari
+(art. 38 cpv. 1 lett. d). *
 4
 L'imposta per coniugi viventi in costanza di matrimonio ed esercitanti entrambi attività lucrativa viene calcolata in base a una tariffa dei doppi redditi coniugali che
 tiene conto del secondo reddito, il quale aumenta la progressione, degli importi globali e delle deduzioni ai sensi del capoverso 3, nonché della detrazione per doppio
@@ -3141,7 +3147,8 @@ l'autorità di tassazione, l'imposta non incassata verrà riscossa insieme con l
 a titolo di ricupero d'imposta. *
 2
 Quale nuovo dato di fatto vale anche l'inosservanza del termine di divieto ai sensi
-degli articoli 20 e 83. *
+degli articoli 20 e 83 nonché l'alienazione di un fondo dopo una sostituzione di beni
+intercantonale conformemente all'articolo 44. In caso di sostituzione di beni non viene riscosso un interesse di mora. *
 3
 Il ricupero d'imposta non può essere operato, nemmeno nel caso di valutazione insufficiente, se il contribuente ha presentato una dichiarazione completa e precisa del
 reddito, della sostanza, dell'utile netto o del capitale proprio e se l'autorità di tassazione ha accettato la valutazione. *
@@ -3157,16 +3164,16 @@ tempo quale introduzione della procedura di ricupero d'imposta.
 3
 Il diritto di stabilire un ricupero d'imposta si estingue dopo 15 anni dalla fine del
 periodo fiscale a cui esso si riferisce.
+
+62
+
+720.000
 Art. 147
 III. Procedura
 1
 La procedura di ricupero d'imposta viene svolta dall'Amministrazione cantonale
 delle imposte. *
-62
-
-720.000
 2
-
 L'avvio della procedura di ricupero d'imposta è comunicato per iscritto al contribuente, indicandone i motivi. Il contribuente ha il diritto di farsi interrogare e di
 prendere visione degli atti. *
 3
@@ -3204,13 +3211,14 @@ possa presumere che esiste solo poca sostanza.
 2
 L'inventario deve comprendere la sostanza del testatore, quella del coniuge vivente
 in costanza di matrimonio e quella dei figli minorenni soggetti alla sua autorità parentale, secondo l'ammontare esistente il giorno del decesso. *
-3
-L'autorità d'inventario può ordinare un divieto di disporre limitato a 90 giorni,
-come pure l'apposizione dei sigilli.
 
 63
 
 720.000
+3
+
+L'autorità d'inventario può ordinare un divieto di disporre limitato a 90 giorni,
+come pure l'apposizione dei sigilli.
 Art. 149
 II. Obbligo di collaborazione e di attestazione
 1
@@ -3255,14 +3263,13 @@ della decisione di tassazione; la notifica deve essere effettuata al più tardi 
 c)
 le altre imposte e le multe con la notifica del conteggio fiscale provvisorio o
 della decisione di tassazione o di multa; un conteggio provvisorio può avvenire a partire dal momento in cui si è realizzata la fattispecie fiscale.
-2
-Per l'inizio della decorrenza del termine d'iscrizione di due anni delle ipoteche le gali conformemente alla legge d'introduzione al Codice civile svizzero ci si basa sulla notifica della decisione di tassazione.
-
 64
 
 720.000
-3
+2
 
+Per l'inizio della decorrenza del termine d'iscrizione di due anni delle ipoteche le gali conformemente alla legge d'introduzione al Codice civile svizzero ci si basa sulla notifica della decisione di tassazione.
+3
 Le imposte e le multe scadono tuttavia immediatamente:
 a) * se si estingue l'assoggettamento in Svizzera o è dichiarato il fallimento;
 b)
@@ -3309,7 +3316,6 @@ tassazione ai sensi dell'articolo 137. *
 4
 Per i pagamenti dell'imposta sugli utili da sostanza immobiliare avvenuti prima della scadenza del termine di pagamento, fino al momento della fatturazione viene ac creditato un interesse rimunerativo sui pagamenti anticipati. Esso corrisponde
 all'interesse rimunerativo conformemente all'articolo 152. *
-
 1)
 
 Art. 49 DELIG; CSC 720.015
@@ -6847,6 +6853,9 @@ Decisione
 15.02.2016
 15.02.2016
 15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
 
 94
 
@@ -6863,6 +6872,10 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2016
+01.01.2016
+01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -6870,8 +6883,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
+01.03.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -6891,8 +6903,10 @@ Art. 32 cpv. 1, g)
 Art. 36 cpv. 1, o)
 Art. 37 cpv. 1, b)
 Art. 39a
+Art. 44 cpv. 3
 Art. 81 cpv. 1, i)
 Art. 98 cpv. 1, a)
+Art. 99 cpv. 3
 Art. 99a
 Art. 104 cpv. 1
 Art. 105 cpv. 1
@@ -6900,6 +6914,7 @@ Art. 105d cpv. 3
 Art. 105d cpv. 4
 Art. 127 cpv. 3
 Art. 128 cpv. 4
+Art. 145 cpv. 2
 Art. 154a cpv. 2
 Art. 155 cpv. 4, a)
 Art. 165a cpv. 1, c)
@@ -6920,12 +6935,15 @@ introduzione
 modifica
 abrogazione
 introduzione
+introduzione
+modifica
 modifica
 introduzione
 modifica
 modifica
 modifica
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -6939,6 +6957,9 @@ Rimando AGS
 2015-005
 2015-005
 2015-006
+2016-003
+2016-003
+2016-003
 2016-003
 2016-003
 2016-003
@@ -7590,7 +7611,7 @@ Art. 43 cpv. 1, d)
 Art. 44
 Art. 44 cpv. 1
 Art. 44 cpv. 2
-Art. 47 cpv. 2
+Art. 44 cpv. 3
 
 Decisione
 17.10.2006
@@ -7658,7 +7679,7 @@ Decisione
 17.10.2006
 13.06.1999
 17.10.2006
-18.06.2009
+15.02.2016
 
 Entrata in vigore
 01.01.2008
@@ -7726,7 +7747,7 @@ Entrata in vigore
 01.01.2008
 01.01.2001
 01.01.2008
-01.01.2011
+01.03.2016
 
 Cambiamento
 introduzione
@@ -7794,7 +7815,7 @@ abrogazione
 modifica titolo
 modifica
 modifica
-abrogazione
+introduzione
 
 Rimando AGS
 2016-003
@@ -7802,12 +7823,13 @@ Rimando AGS
 2016-003
 2016-003
 2016-003
--
+2016-003
 
 97
 
 720.000
 Elemento
+Art. 47 cpv. 2
 Art. 50 cpv. 2
 Art. 52 cpv. 1
 Art. 52 cpv. 3
@@ -7873,11 +7895,11 @@ Art. 78 cpv. 2
 Art. 78 cpv. 4
 Art. 79 cpv. 1, c)
 Art. 79 cpv. 1, d)
-Art. 79 cpv. 3
 
 98
 
 Decisione
+18.06.2009
 17.10.2006
 17.10.2006
 17.10.2006
@@ -7943,9 +7965,9 @@ Decisione
 18.06.2009
 13.06.1999
 10.03.1996
-10.03.1996
 
 Entrata in vigore
+01.01.2011
 01.01.2008
 01.01.2008
 01.01.2008
@@ -8010,10 +8032,10 @@ Entrata in vigore
 01.01.2007
 01.01.2010
 01.01.2001
-01.01.1997
 01.01.1997
 
 Cambiamento
+abrogazione
 introduzione
 modifica
 modifica
@@ -8079,7 +8101,6 @@ modifica
 introduzione
 modifica
 abrogazione
-introduzione
 
 Rimando AGS
 2014-031
@@ -8088,6 +8109,7 @@ Rimando AGS
 
 720.000
 Elemento
+Art. 79 cpv. 3
 Art. 81
 Art. 81 cpv. 1, a)
 Art. 81 cpv. 1, f)
@@ -8153,9 +8175,9 @@ Art. 97e
 Art. 97f
 Art. 97g
 Art. 97g cpv. 3
-Art. 97h
 
 Decisione
+10.03.1996
 10.03.1996
 13.01.2015
 13.06.1999
@@ -8221,9 +8243,9 @@ Decisione
 17.10.2006
 17.10.2006
 18.11.2014
-31.08.2012
 
 Entrata in vigore
+01.01.1997
 01.01.1997
 01.01.2016
 01.01.2001
@@ -8289,9 +8311,9 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2016
-01.01.2013
 
 Cambiamento
+introduzione
 revisione totale
 modifica
 modifica
@@ -8357,7 +8379,6 @@ introduzione
 introduzione
 introduzione
 abrogazione
-revisione totale
 
 Rimando AGS
 2015-005
@@ -8366,16 +8387,17 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
--
 
 99
 
 720.000
 Elemento
+Art. 97h
 Art. 98 cpv. 1, a)
 Art. 98 cpv. 1, a)
 Art. 98 cpv. 2
 Art. 99 cpv. 1
+Art. 99 cpv. 3
 Art. 99 cpv. 3
 Art. 99 cpv. 4
 Art. 99 cpv. 5
@@ -8436,17 +8458,17 @@ Art. 110 cpv. 5
 Art. 111 cpv. 1
 Art. 112 cpv. 1
 Art. 113 cpv. 3
-Art. 114
-Art. 114a
 
 100
 
 Decisione
+31.08.2012
 17.10.2006
 15.02.2016
 10.03.1996
 31.08.2012
 18.06.2009
+15.02.2016
 18.06.2009
 18.06.2009
 15.02.2016
@@ -8506,15 +8528,15 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
-17.10.2006
-17.10.2006
 
 Entrata in vigore
+01.01.2013
 01.01.2008
 01.01.2016
 01.01.1997
 01.01.2013
 01.01.2010
+01.03.2016
 01.01.2010
 01.01.2010
 01.01.2016
@@ -8574,10 +8596,10 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
 
 Cambiamento
+revisione totale
+modifica
 modifica
 modifica
 modifica
@@ -8642,10 +8664,9 @@ introduzione
 modifica
 modifica
 introduzione
-revisione totale
-introduzione
 
 Rimando AGS
+2016-003
 2016-003
 2016-003
 2016-003
@@ -8656,6 +8677,8 @@ Rimando AGS
 
 720.000
 Elemento
+Art. 114
+Art. 114a
 Art. 115
 Art. 115 cpv. 1
 Art. 115 cpv. 2
@@ -8720,10 +8743,10 @@ Art. 138 cpv. 4
 Art. 139 cpv. 1
 Art. 139 cpv. 2
 Art. 139 cpv. 3
-Art. 139 cpv. 4
-Art. 140 cpv. 1
 
 Decisione
+17.10.2006
+17.10.2006
 17.10.2006
 17.10.2006
 17.10.2006
@@ -8788,10 +8811,10 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
-31.08.2012
-31.08.2006
 
 Entrata in vigore
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -8856,10 +8879,10 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2013
-01.01.2007
 
 Cambiamento
+revisione totale
+introduzione
 modifica titolo
 modifica
 modifica
@@ -8924,8 +8947,6 @@ modifica
 modifica
 modifica
 abrogazione
-abrogazione
-modifica
 
 Rimando AGS
 2015-005
@@ -8939,12 +8960,13 @@ Rimando AGS
 2006, 3319
 2006, 3319
 2006, 3319
-2006, 3319
 
 101
 
 720.000
 Elemento
+Art. 139 cpv. 4
+Art. 140 cpv. 1
 Art. 140 cpv. 2
 Art. 141
 Art. 142
@@ -8952,6 +8974,7 @@ Art. 143
 Art. 144
 Art. 144 cpv. 1
 Art. 145 cpv. 1
+Art. 145 cpv. 2
 Art. 145 cpv. 2
 Art. 145 cpv. 3
 Art. 146 cpv. 1
@@ -9008,13 +9031,12 @@ Art. 165a
 Art. 165a cpv. 1, c)
 Art. 165a cpv. 1, d)
 Art. 165a cpv. 1, f)
-Art. 165a cpv. 1, g)
-Art. 165a cpv. 1, h)
-Art. 166
 
 102
 
 Decisione
+31.08.2012
+31.08.2006
 31.08.2006
 31.08.2006
 31.08.2006
@@ -9023,6 +9045,7 @@ Decisione
 13.06.1999
 13.06.1999
 10.03.1996
+15.02.2016
 13.06.1999
 13.06.1999
 13.06.1999
@@ -9078,11 +9101,10 @@ Decisione
 15.02.2016
 18.11.2014
 19.10.2010
-15.02.2016
-15.02.2016
-17.10.2006
 
 Entrata in vigore
+01.01.2013
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -9091,6 +9113,7 @@ Entrata in vigore
 01.01.2001
 01.01.2001
 01.01.1997
+01.03.2016
 01.01.2001
 01.01.2001
 01.01.2001
@@ -9146,11 +9169,10 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2014
-01.01.2016
-01.01.2016
-01.01.2008
 
 Cambiamento
+abrogazione
+modifica
 modifica
 revisione totale
 revisione totale
@@ -9163,6 +9185,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica
 introduzione
@@ -9214,9 +9237,6 @@ introduzione
 modifica
 modifica
 introduzione
-introduzione
-introduzione
-revisione totale
 
 Rimando AGS
 2006, 3319
@@ -9224,6 +9244,8 @@ Rimando AGS
 2006, 3319
 2006, 3319
 2006, 3319
+2006, 3319
+2016-003
 2015-006
 2006, 3320
 2006, 3320
@@ -9237,12 +9259,13 @@ Rimando AGS
 2006, 3319
 2016-003
 2014-031
-2016-003
-2016-003
 -
 
 720.000
 Elemento
+Art. 165a cpv. 1, g)
+Art. 165a cpv. 1, h)
+Art. 166
 Art. 166 cpv. 4
 Art. 167
 Art. 168
@@ -9306,11 +9329,11 @@ Art. 186 cpv. 1
 Art. 186 cpv. 2
 Art. 186 cpv. 3
 Art. 186 cpv. 4
-Art. 187a
-Art. 187b
-Art. 187b cpv. 3
 
 Decisione
+15.02.2016
+15.02.2016
+17.10.2006
 16.06.2010
 10.03.1996
 10.03.1996
@@ -9374,11 +9397,11 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
-10.03.1996
-13.06.1999
-18.10.2005
 
 Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2008
 01.01.2011
 01.01.1997
 01.01.1997
@@ -9442,11 +9465,11 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.1997
-01.01.2001
-01.01.2006
 
 Cambiamento
+introduzione
+introduzione
+revisione totale
 modifica
 abrogazione
 abrogazione
@@ -9507,14 +9530,13 @@ introduzione
 abrogazione
 modifica titolo
 modifica
-introduzione
-introduzione
-introduzione
 introduzione
 introduzione
 introduzione
 
 Rimando AGS
+2016-003
+2016-003
 2010, 2409
 2014-031
 2010, 2409
@@ -9524,6 +9546,9 @@ Rimando AGS
 
 720.000
 Elemento
+Art. 187a
+Art. 187b
+Art. 187b cpv. 3
 Art. 187c
 Art. 187d
 Art. 187e
@@ -9554,6 +9579,9 @@ Art. 193 cpv. 5
 104
 
 Decisione
+10.03.1996
+13.06.1999
+18.10.2005
 31.08.2012
 11.06.2013
 23.09.2014
@@ -9582,6 +9610,9 @@ Decisione
 17.10.2006
 
 Entrata in vigore
+01.01.1997
+01.01.2001
+01.01.2006
 01.01.2013
 01.12.2013
 01.01.2016
@@ -9610,6 +9641,9 @@ Entrata in vigore
 01.01.2008
 
 Cambiamento
+introduzione
+introduzione
+introduzione
 abrogazione
 introduzione
 introduzione
