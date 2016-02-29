@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.110"
 title: "Regolamento della legge sull’organizzazione e la procedura in materia di protezione del minore e dell’adulto"
 lang: "it"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/122933/it"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/122935/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22136"
 format: "pdf"
 ---
@@ -177,7 +177,7 @@ dall’Ufficio cantonale di statistica.
 3Le spese della misura di protezione, quando anticipate dall’autorità regionale di protezione 17 e
 non recuperate dall’interessato o da chi è tenuto al suo sostentamento, sono a carico del comune
 di domicilio della persona interessata.
-Onere per segretario
+
 7
 
 Art. introdotto dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
@@ -203,8 +203,8 @@ Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.20
 Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
 8
 
+Onere per segretario
 18
-
 Art. 4
 Il grado di occupazione dei segretari determinante per la partecipazione dei comuni del
 circondario dell’ARP è definito come segue:
@@ -296,13 +296,7 @@ competente per:
 a) aiutare e assistere gli utenti nell’ambito dell’applicazione del diritto di protezione del minore e
 dell’adulto;
 b) aiutare l’avente diritto ad ottenere l’esecuzione del contributo di mantenimento (art. 131 CC).
-5. Deliberazioni
-27
-art. 10 legge
-1L’autorità regionale di protezione 28 delibera, di regola, in seduta plenaria. Sono
-Art. 8
-29
-riservati i provvedimenti cautelari urgenti.
+
 18
 
 Art. modificato dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277; precedenti modifiche: BU
@@ -324,29 +318,47 @@ Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
 Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
 26
 Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+
+art. 32 legge competenze per l’adozione di
+misure di protezione d’urgenza sui minorenni
 27
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+1L’ufficio dell’aiuto e della protezione (UAP) adotta le misure di protezione d’urgenza
+Art. 7a
+sui minorenni ai sensi dell’art. 32 della legge.
+2Vige la necessità di adottare misure di protezione d’urgenza quando il minore è senza la custodia
+dei genitori o degli adulti a cui è affidato, in quanto essi sono defunti, ricoverati in una struttura,
+posti in detenzione, o in fuga, oppure qualora la salute o la vita del minorenne si trovi in serio
+pericolo.
+3La segnalazione all’UAP deve essere fatta dalla Polizia, dal servizio di autoambulanza o dal care
+team, nei giorni feriali dalle ore 18 alle ore 7, e nei giorni festivi e nei fine settimana 24 ore su 24.
+L’UAP comunica oralmente agli enti segnalanti la sua decisione.
+4Entro le ore 10 del primo giorno lavorativo l’UAP comunica in forma scritta la sua decisione
+all’autorità regionale di protezione competente, la quale verifica e decide sulla misura nel corso del
+giorno stesso.
+5. Deliberazioni
 28
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-
+art. 10 legge
+1L’autorità regionale di protezione 29 delibera, di regola, in seduta plenaria. Sono
+Art. 8
+30
+riservati i provvedimenti cautelari urgenti.
 2Il presidente può decidere della deliberazione in via di circolazione eccetto per l’adozione, la
-
 revoca o la modifica di misure di protezione.
 3Ove il presidente abbia deciso la deliberazione in via di circolazione, ogni membro può esigere
 che essa avvenga in seduta plenaria.
 6. Informazione
-30
-art. 5 legge
 31
+art. 5 legge
 32
+33
 Art. 9
 Le autorità regionali di protezione e l’autorità di vigilanza hanno accesso alla banca
 dati Movpop dove necessario per l’esercizio delle proprie funzioni.
 Autorità di vigilanza
-33
+34
 
 Camera di protezione
-34
+35
 1La Camera di protezione del Tribunale di appello è l’autorità di vigilanza ai sensi
 Art. 10
 dell’art. 441 CC.
@@ -356,24 +368,54 @@ disciplinari nei loro confronti (art. 51 cpv. 1 e 2 legge);
 b) emana le direttive generali, segnatamente sulla tenuta degli incarti e gli atti da presentare
 nella procedura di reclamo;
 c) esercita altre competenze per il tramite dell’Ispettorato (art. 11).
-35
+36
 
 Ispettorato
-36
+37
 Art. 11
 L’Ispettorato:
 a) consiglia ed assiste le ARP e, ove necessario, impartisce le necessarie direttive puntuali;
 b) ispeziona gli atti e i registri delle misure di protezione presso gli uffici delle ARP;
 c) studia e propone le norme o eventuali modifiche di norme;
-d) vigila ad un’applicazione regolare ed uniforme delle norme in materia di protezione del minore
+
+27
+
+Art. introdotto dal R 17.2.2016; in vigore dal 1.3.2016 - BU 2016, 89.
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+29
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+30
+Cpv. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+31
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+32
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+33
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+34
+Nota marginale modificata dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+35
+Art. modificato dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277; precedenti modifiche: BU
+2006, 412; BU 2009, 538; BU 2012, 618.
+36
+Nota marginale modificata dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+37
+Art. modificato dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277; precedente modifica: BU 2012,
+618.
+28
+
+vigila ad un’applicazione regolare ed uniforme delle norme in materia di protezione del minore
 e dell’adulto, segnala alla Camera di protezione le irregolarità passibili di sanzione e istruisce i
 procedimenti disciplinari (art. 10 cpv. 2 lett. a).
+
+d)
+
 Autorità centrale e esecutiva per rapimenti di minori
 
-37
+38
 
 Competenze
-38
+39
 Art. 11a 1La Camera di protezione:
 a) è l’autorità centrale di cui all’art. 2 cpv. 1 della legge federale sul rapimento internazionale dei
 minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti del 21 dicembre
@@ -385,55 +427,25 @@ dall’Ispettorato. Quest’ultimo organizza il ritorno del minore, se del caso 
 dell’Ufficio delle famiglie e dei minorenni (UFaM), cercando di favorire un ritorno volontario (art. 12
 cpv. 2 LF-RMA).
 Tutori, curatori, assistenti e rappresentanti
-Curatori
-29
-
-39
-
-Cpv. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-31
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-32
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-33
-Nota marginale modificata dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-34
-Art. modificato dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277; precedenti modifiche: BU
-2006, 412; BU 2009, 538; BU 2012, 618.
-35
-Nota marginale modificata dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-36
-Art. modificato dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277; precedente modifica: BU 2012,
-618.
-37
-Titolo introdotto dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-38
-Art. introdotto dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-39
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-30
-
 40
 
+Curatori
 41
-
-1L’autorità regionale di protezione designa il curatore sentito l’interessato.
+1L’autorità regionale di protezione 42 designa il curatore sentito l’interessato.
 Art. 12
 2Riservato il caso d’urgenza, il curatore, prima della designazione, è presentato all’interessato nel
-42
+43
 quadro di un incontro presente un delegato dell’autorità di protezione che informa le parti dei
 reciproci diritti e doveri.
-
 Durata
-43
+44
 Art. 13
 Salvo diversa indicazione, il curatore rimane in carica per due anni e, riservato il caso
 di dimissioni o mancata conferma, il mandato si intende rinnovato di anno in anno.
 Ufficio delle curatele
-44
-art. 4 legge
 45
+art. 4 legge
+46
 1L’Ufficio dell’aiuto e della protezione (UAP) assume il ruolo di Ufficio delle curatele ai
 Art. 14
 sensi dell’art. 4 della legge.
@@ -444,75 +456,62 @@ particolari competenze professionali.
 possono tuttavia contestare la nomina per violazione del principio di sussidiarietà del loro ufficio
 rispetto al curatore privato.
 5Essi sottostanno alle norme generali disciplinanti l’attività dei curatori.
+
+38
+
+Titolo introdotto dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+Art. introdotto dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+40
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+41
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+42
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+43
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+44
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedenti modifiche: BU
+2006, 412; BU 2009, 538.
+45
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
 46
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 410; precedenti modifiche: BU
+2002, 76; BU 2006, 412; BU 2012, 618.
+39
+
+47
 
 Curatori privati
-47
-1Ogni comune mette a disposizione dell’autorità regionale di protezione 48, e aggiorna
+48
+1Ogni comune mette a disposizione dell’autorità regionale di protezione 49, e aggiorna
 Art. 15
 annualmente, un elenco di persone idonee disposte ad assumere mandati di curatore.
 2Il comune sede, unitamente ai comuni del comprensorio, devono garantire all’autorità di
-49
+50
 protezione un adeguato numero di curatori professionisti.
 Remunerazione
 Principio
-50
-art. 49 legge
 51
+art. 49 legge
+52
 1I curatori hanno diritto per le loro prestazioni ad un compenso fissato dall’autorità di
 Art. 16
 nomina nonché al rimborso delle spese.
-2All’assunzione del mandato l’autorità di protezione 52 definisce con il curatore la remunerazione
+2All’assunzione del mandato l’autorità di protezione 53 definisce con il curatore la remunerazione
 oraria e il tempo presumibilmente necessario per l’esecuzione del mandato.
 3La domanda di indennità ed il conteggio delle spese vanno presentati per approvazione
 all’autorità competente con il rendiconto annuale.
 4Il curatore può chiedere il rimborso delle spese o un anticipo sull’indennità già nel corso
 dell’anno.
 Calcolo
-53
-art. 49 legge
-
-40
-
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-42
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-43
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedenti modifiche: BU
-2006, 412; BU 2009, 538.
-44
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-45
-Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 410; precedenti modifiche: BU
-2002, 76; BU 2006, 412; BU 2012, 618.
-46
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-47
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedenti modifiche: BU
-2002, 76; BU 2006, 412.
-48
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-49
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-50
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-51
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedente modifica: BU
-2009, 538.
-52
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-53
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-41
-
 54
-
+art. 49 legge
+55
 1L’indennità è stabilita tenendo conto dell’estensione e della complessità dei compiti
 Art. 17
 conferiti.
 2È riconosciuta un’indennità compresa fra i fr. 40.– e i fr. 80.– l’ora.
-3Il curatore è tenuto ad informare tempestivamente l’autorità di protezione 55 qualora l’impegno
+3Il curatore è tenuto ad informare tempestivamente l’autorità di protezione 56 qualora l’impegno
 supera il tempo lavoro concordato all’assunzione del mandato.
 4Per le trasferte con autoveicoli viene riconosciuta un’indennità di fr. 0.60/km; per le altre il costo
 del biglietto di seconda classe dei mezzi di trasporto pubblici e, ove indicato dal criterio di
@@ -526,27 +525,59 @@ economica del pupillo lo giustifica.
 
 Amministrazione delle misure di tutela
 Piano d’intervento
-56
+57
 1L’adozione di qualsiasi provvedimento di protezione presuppone un piano d’intervento
 Art. 19
-57
+58
 deciso dall’autorità regionale di protezione . La decisione di istituzione della misura definisce il
 problema, gli obiettivi perseguiti, i mezzi impiegati, le responsabilità, le scadenze per la
 valutazione dei risultati e per l’eventuale ridefinizione del piano.
 2Dove necessario può essere designato un capoprogetto.
-3L’autorità regionale di protezione 58 riceve alle scadenze convenute i rapporti di valutazione e
+
+47
+
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedenti modifiche: BU
+2002, 76; BU 2006, 412.
+49
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+50
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+51
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+52
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedente modifica: BU
+2009, 538.
+53
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+54
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+55
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedente modifica: BU
+2009, 538.
+56
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+57
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+58
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+48
+
+3L’autorità regionale di protezione 59 riceve alle scadenze convenute i rapporti di valutazione e
+
 verifica l’adeguatezza delle misure adottate.
 Inventario
-59
+60
 art. 405 cpv. 2 CC
-1La compilazione dell’inventario incombe al curatore e al delegato dell’autorità
+1
 Art. 20
-60 61
+La compilazione dell’inventario incombe al curatore e al delegato dell’autorità
+61 62
 regionale di protezione.
-2L’inventario va presentato prima possibile; l’autorità regionale di protezione 62 deve approvarlo
+2L’inventario va presentato prima possibile; l’autorità regionale di protezione63 deve approvarlo
 entro sessanta giorni dall’entrata in vigore della misura.
-3Se richiesto dalle circostanze l’autorità regionale di protezione 63 o il curatore ordinano subito
-64
+3Se richiesto dalle circostanze l’autorità regionale di protezione 64 o il curatore ordinano subito
+65
 misure cautelari a salvaguardia del patrimonio.
 4Ove non risultasse possibile presentare ed approvare l’inventario completo nel termine massimo
 di sessanta giorni, sarà inoltrato un rapporto provvisorio indicante i beni ed i valori conosciuti con
@@ -559,83 +590,86 @@ ciò va evidenziato; beni di scarso valore sono registrati pro memoria.
 immobiliari, oneri o altri diritti vanno adeguatamente segnalati.
 
 Inventario pubblico
-65
-art. 405 cpv. 3 CC
-
-54
-
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618; precedente modifica: BU
-2009, 538.
-55
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-56
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-57
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-58
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-59
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-60
-Cpv. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-61
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-62
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-63
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-64
-Cpv. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-65
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-
 66
-
+art. 405 cpv. 3 CC
 67
-
-1Ad istanza del curatore, l’autorità regionale di protezione può, se le circostanze lo
+68
+1
 Art. 22
+Ad istanza del curatore, l’autorità regionale di protezione può, se le circostanze lo
 consigliano, ordinare l’allestimento dell’inventario pubblico.
 2L’incarico di allestire l’inventario pubblico è affidato ad un notaio che provvede alla pubblicazione
 delle gride.
 3Se l’iscrizione ad inventario di un determinato elemento dell’attivo o del passivo appare dubbia o
 è contestata, il notaio ne fa menzione.
 4Terminate le operazioni d’inventario, il notaio lo chiude trasmettendolo al curatore e all’autorità
-68
+69
 regionale di protezione.
-5Il curatore e l’autorità regionale di protezione 69 rimangono competenti per l’adozione di eventuali
+5Il curatore e l’autorità regionale di protezione 70 rimangono competenti per l’adozione di eventuali
 misure di salvaguardia del patrimonio.
-
 Art. 23
 
-70
+71
 
 …
 
 Rendiconti
-71
-art. 410 e 411 CC
 72
-1
-Art. 24
-Ogni anno, entro la fine del mese di febbraio, il curatore deve presentare all’autorità
+art. 410 e 411 CC
 73
+1Ogni anno, entro la fine del mese di febbraio, il curatore deve presentare all’autorità
+Art. 24
+74
 regionale di protezione il rapporto morale e/o il rendiconto finanziario. Per giustificati motivi
 l’autorità regionale di protezione può accordare una proroga.
 2Il curatore deve sottoporre i rapporti al curatelato che ha compiuto i sedici anni per esame e
 firma. Ove ciò non fosse possibile ne darà motivazione.
-3L’autorità regionale di protezione 74 approva i rendiconti entro il 30 giugno.
+3L’autorità regionale di protezione 75 approva i rendiconti entro il 30 giugno.
+59
+
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+61
+Cpv. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+62
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+63
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+64
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+65
+Cpv. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+66
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+67
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+68
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+69
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+70
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+71
+Art. abrogato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+72
+Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+73
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+74
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+60
+
 Verifica dei conti
-75
-art. 7 cpv. 3 legge
 76
+art. 7 cpv. 3 legge
+77
 Art. 25
 Della verifica dei conti deve essere incaricata una persona interna alla segreteria o un
 ausiliario esterno aventi le necessarie competenze. La responsabilità dell’approvazione dei conti
-77
+78
 compete all’autorità regionale di protezione.
 Sanzioni
-78
+79
 
 Art. 26-27 …
 
@@ -648,56 +682,37 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 esecutivi del Cantone Ticino ed entra in vigore il 1. gennaio 2001.
 
 Pubblicato nel BU 2000, 367.
-79
+80
 
 Norma transitoria
 1La remunerazione dei curatori per l’attività svolta fino al 31 dicembre 2012 è calcolata sulla base
 della normativa previgente.
-66
-
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-68
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-69
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-70
-Art. abrogato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-71
-Nota marginale modificata dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-72
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-73
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-74
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-75
-Nota marginale introdotta dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-76
-Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-77
-Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-78
-Art. abrogati dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
-79
-Norma transitoria introdotta dal R 19.2.2013; in vigore dal 1.1.2013 - BU 2013, 109.
-67
-
-2Per i mandati pendenti al 1° gennaio 2013 l’autorità di protezione 80 ha tempo fino al 31 dicembre
-
+2Per i mandati pendenti al 1° gennaio 2013 l’autorità di protezione 81 ha tempo fino al 31 dicembre
 2013 per definire con il curatore una remunerazione oraria secondo gli art. 16 e 17.
-3Fintanto che l’autorità regionale di protezione 81 non avrà definito con il curatore una diversa
+3Fintanto che l’autorità regionale di protezione 82 non avrà definito con il curatore una diversa
 indennità, sono riconosciuti fr. 40.– all’ora.
-82
+83
 
 Norma transitoria
 I presidenti in carica al 1° gennaio 2013 possono essere confermati senza la procedura di
 concorso.
 
-80
+75
 
 Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+Nota marginale introdotta dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+77
+Art. modificato dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+78
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+79
+Art. abrogati dal R 19.12.2012; in vigore dal 1.1.2013 - BU 2012, 618.
+80
+Norma transitoria introdotta dal R 19.2.2013; in vigore dal 1.1.2013 - BU 2013, 109.
+81
 Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
 82
+Denominazione modificata in «ARP» dal R dell’11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
+83
 Norma transitoria introdotta dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 277.
-81
+76
