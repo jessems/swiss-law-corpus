@@ -4,8 +4,8 @@ sr: "631.035"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/255"
 title: "Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20140101-de-pdf-a.pdf"
+version: "2016-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/255/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-255-20160301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Verordnung
 
 631.035
 
-vom 4. April 2007 (Stand am 1. Januar 2014)
+vom 4. April 2007 (Stand am 1. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 89 Absätze 2 und 3 des Zollgesetzes vom 18. März 20051 (ZG),
 verordnet:
+
 Art. 1
 
 Grundsatz
@@ -88,7 +89,7 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 631.035
 
-Gebühren der Zollverwaltung
+Gebühren der Zollverwaltung. V
 
 Anhang5
 (Art. 1 Abs. 2)
@@ -115,8 +116,8 @@ Eine Gebühr wird erhoben für:
 – Amtshandlungen ausserhalb des Amtsplatzes
 – Begleitungen, Überwachungen und Kontrollen
 – das Erstellen oder Nachführen von Kontrollen, die der
-anmeldepflichtigen Person obliegen, von dieser aber nicht
-oder nicht ordnungsgemäss ausgeführt worden sind
+anmeldepflichtigen Person obliegen, von dieser aber
+nicht oder nicht ordnungsgemäss ausgeführt worden sind
 – Korrekturen und Annullationen (inkl. mit e-dec-ImportSystem und Neuem Computerisiertem Transit-System
 NCTS)
 – chemisch-technische Untersuchungen
@@ -158,8 +159,9 @@ Fr. 13.50
 
 Bereinigt gemäss Ziff. III 1 der V vom 30. Jan. 2008 (AS 2008 583), Ziff. I der V vom
 21. Mai 2008 (AS 2008 2627), Ziff. III der V vom 8. April 2009 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (AS 2009 1569), Anhang Ziff. 2
-der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen (AS 2012 3477)
-und Anhang Ziff. 3 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+der V vom 23. Mai 2012 über das Ausstellen von Ursprungsnachweisen (AS 2012 3477),
+Anhang Ziff. 3 der V vom 23. Okt. 2013 (AS 2013 4479) und Anhang Ziff. 2 der V vom
+27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
 
 3
 
@@ -249,7 +251,7 @@ je Veranlagung
 
 631.035
 
-Gebühren der Zollverwaltung
+Gebühren der Zollverwaltung. V
 
 Ziffer
 
@@ -443,7 +445,7 @@ je Verlängerung
 
 631.035
 
-Gebühren der Zollverwaltung
+Gebühren der Zollverwaltung. V
 
 Ziffer
 
@@ -617,7 +619,7 @@ Rohstoffen > Ökologische und soziale Nachweise kostenlos abgerufen werden.
 
 631.035
 
-Gebühren der Zollverwaltung
+Gebühren der Zollverwaltung. V
 
 Ziffer
 
@@ -695,8 +697,8 @@ wegen:
 – ordnungsgemässem Abschluss von nationalen Transitdokumenten oder von Zollanmeldungen im Verfahren
 der vorübergehenden Verwendung
 – Ablösung von Zollanmeldungen im Verfahren der
-vorübergehenden Verwendung mit Formular 15.30, 15.40
-oder 15.52
+vorübergehenden Verwendung mit Formular 15.30,
+15.40 oder 15.52
 – zollfreier Zulassung von Motorfahrzeugen für Invalide
 bei Verbuchungen oder Verrechnungen:
 von Abgaben, die im nationalen Transitverfahren oder im
@@ -790,7 +792,7 @@ SR 641.61
 
 631.035
 
-Gebühren der Zollverwaltung
+Gebühren der Zollverwaltung. V
 
 Ziffer
 
@@ -955,11 +957,13 @@ die Ausstellung von Duplikaten
 
 11
 
-Leistungsabhängige und Pauschale Schwerverkehrsabgabe (LSVA bzw. PSVA)
+Leistungsabhängige und pauschale Schwerverkehrsabgabe (LSVA bzw. PSVA)
 Eine Gebühr wird erhoben für:
 das Ausstellen:
 – (sofortig) von Zahlungsnachweisen (LSVA-Quittung,
 LSVA-Ausweis) bei der Ausfahrt aus der Schweiz
+– von Duplikaten von Dokumenten im Zusammenhang
+mit der Erhebung der LSVA oder der PSVA
 
 10.3
 
@@ -968,6 +972,8 @@ LSVA-Ausweis) bei der Ausfahrt aus der Schweiz
 
 11.1
 11.11
+11.111
+11.112
 
 15
 16
@@ -1010,80 +1016,96 @@ je Duplikat
 
 Fr. 10.–
 je Nachweis
+Fr. 20.–
+je Dokument
 
 631.035
 
-Gebühren der Zollverwaltung
+Gebühren der Zollverwaltung. V
 
 Ziffer
 
+Gebühr
+
+11.113
+
+– von zusätzlichen Chipkarten oder deren Ersatz
+
+11.114
+
+– von Mahnungen bei Nichteinhaltung der Deklarationsfrist bzw. der Zahlungsfrist
+andere Tätigkeiten im Zusammenhang mit der Erhebung
+der LSVA/PSVA für:
+– die Korrektur von Deklarationen und Veranlagungen
+wegen Versäumnissen der abgabepflichtigen Person
+– Aufwendungen im Zusammenhang mit mehrmals nicht
+frankiert eingereichten Deklarationen, zuzüglich der
+EZV verrechneten Portokosten
+– die Annahme von Generalbürgschaften als Sicherheit
+eines LSVA-Kontos bzw. eines ZAZ-Kontos
+– das Ausstellen der Konformitätsausweise durch die
+Montagestellen
+Rückerstattungen
+
 11.12
+11.121
+11.122
+11.123
+11.124
+11.13
 
+11.14
 11.2
-
-11.3
-11.31
-
-11.32
+11.21
+11.22
+11.23
+11.24
+11.25
+11.26
+11.27
 
 12
 12.1
 12.11
 
-Gebühr
-
-– von Duplikaten von Dokumenten im Zusammenhang
-mit der Erhebung der LSVA und für den Ersatz oder
-das Ausstellen von zusätzlichen Chipkarten
-– von Mahnungen bei Überschreitung der Frist zur Zollanmeldung bzw. bei Nichteinhaltung der Zahlungsfrist
-das Ausstellen:
-– von Duplikaten von Dokumenten im Zusammenhang
-mit der Erhebung der PSVA
-– Mahnungen bei Nichteinhaltung der Zahlungsfrist
-Für andere Tätigkeiten im Zusammenhang mit
-der Erhebung der LSVA/PSVA
-– Annahme von Generalbürgschaften als Sicherheit eines
-LSVA-Kontos bzw. eines ZAZ-Kontos
-– ordentliche Rückerstattungen
-
-Fr. 20.–
-je Dokument bzw.
-je Chipkarte
-Fr. 20.–
-je Mahnung
-Fr. 20.–
-je Dokument
-Fr. 20.–
-je Mahnung
-
-nach Ziff. 6
-nach Ziff. 8.13, unter Berücksichtigung von Ziff.
-8.34
-
+Nacherhebung der PSVA im Linienverkehr: Mehraufwand
+infolge verspätet eingereichter Deklaration
 Keine Gebühr wird erhoben für:
-LSVA:
-– die Annullierung des Abfertigungsterminalbelegs bei der
-Einfahrt
-– die Gewährung von Ausnahmebewilligungen zur
-Benutzung unbesetzter oder teilweise besetzter Zollstellen
-– die Bestätigung von Grenzübertritten für Fahrzeuge mit
-Fahrtenbuch und TAG
-– die Bestätigung der Änderung des Gewichtes LSVA in
-einer kontrollierten Umgebung
-– die erstmalige Abgabe von Chipkarten sowie den Ersatz
-von Chipkarten aus systembedingten, von der EZV festgelegten Gründen
-– Rückerstattungen für Fahrten
-im unbegleiteten kombinierten Verkehr (UKV) bzw. für
-Rohholztransporte
-PSVA:
-– Rückerstattungen für Fahrten im unbegleiteten
-kombinierten Verkehr (UKV) bzw. für Rohholztransporte
-– Rückerstattungen der PSVA für Auslandfahrten.
+die Annullierung des Abfertigungsterminalbelegs
+bei der Einfahrt
+die Gewährung von Ausnahmebewilligungen zur Benutzung
+unbesetzter oder teilweise besetzter Zollstellen
+die Bestätigung von Grenzübertritten für Fahrzeuge
+mit Fahrtenbuch
+die Bestätigung der Änderung des Gewichtes LSVA
+in einer kontrollierten Umgebung
+die erstmalige Abgabe von Chipkarten sowie den Ersatz von
+Chipkarten aus systembedingten, von der EZV festgelegten
+Gründen
+Rückerstattungen für Fahrten im unbegleiteten kombinierten
+Verkehr (UKV) bzw. für Rohholztransporte
+Rückerstattungen der PSVA für Auslandfahrten sowie für
+Fahrzeuge, die für die Armee oder den Zivilschutz gemietet
+werden
 Hilfeleistung der EZV im Bereich des Immaterialgüterrechts (Urheberrechts-, Topographien-, Markenschutz-,
 Design- und Patentgesetz)
 Eine Gebühr wird bei der Antragstellerin oder beim
 Antragsteller auf Hilfeleistung erhoben für:
 die Behandlung von Anträgen auf Hilfeleistung der EZV
+
+Fr. 20.–
+je Chipkarte
+Fr. 20.–
+je Mahnung
+nach Ziff. 1
+nach Ziff. 1
+nach Ziff. 6
+Fr. 20.–
+je Ausweis
+nach Ziff. 8.13,
+unter Berücksichtigung von
+Ziff. 8.34
+nach Ziff. 1
 
 nach Ziffer 1.1,
 mindestens
