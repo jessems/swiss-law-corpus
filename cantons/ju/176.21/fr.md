@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/46967/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/46973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -24,9 +24,8 @@ Principe
 
 Article premier 1 Les organes de l'Etat perçoivent les émoluments fixés dans
 le présent décret.
-2
+2 Les dispositions spéciales, notamment celles mentionnées à l'article 28, sont
 
-Les dispositions spéciales, notamment celles mentionnées à l'article 28, sont
 réservées.
 Terminologie
 
@@ -36,13 +35,9 @@ personnes s'appliquent indifféremment aux femmes et aux hommes.
 Valeur du point
 
 Art. 3 1 Les émoluments du présent décret sont fixés en points.
-2
+2 La valeur initiale du point des émoluments est fixée à 1 franc.
+3 L'indexation au sens de l'article 23a, alinéa 3, de la loi sur les émoluments 1)
 
-La valeur initiale du point des émoluments est fixée à 1 franc.
-
-3
-
-L'indexation au sens de l'article 23a, alinéa 3, de la loi sur les émoluments1)
 est réservée.
 Emoluments
 et débours
@@ -68,12 +63,10 @@ l'article 5, mais au maximum 1 500 points;
 h) pour toutes les opérations ou décisions qui ne sont pas mentionnées dans
 le présent décret ou dans la législation spéciale, les autorités peuvent
 percevoir un émolument de 20 à 1 500 points.
-2
+2 Il peut être dérogé par accord contractuel à l'alinéa 1, lettres a, b, c, g et h.
 
 Emoluments
 fixés à l'heure
-
-Il peut être dérogé par accord contractuel à l'alinéa 1, lettres a, b, c, g et h.
 
 Art. 5 1 Sous réserve de dispositions spéciales ou d'accords contractuels, les
 émoluments dont le montant est déterminé, d'après la législation, en fonction
@@ -90,12 +83,11 @@ intervenante. Toutefois, si plusieurs personnes interviennent, ils peuvent être
 réduits par l'autorité conformément aux principes de la loi sur les émoluments,
 mais au minimum jusqu'à l'émolument correspondant à l'intervention de la
 personne dont la formation est la plus élevée.
-3
+3 Les émoluments de l’alinéa 1 peuvent être
 
-Les émoluments de l’alinéa 1 peuvent être majorés jusqu'à 50 points par
+majorés jusqu'à 50 points par
 heure si l'acte nécessite l'utilisation de matériel particulier.
 CHAPITRE II : Gouvernement et Chancellerie d'Etat
-
 Gouvernement
 
 Art. 6 La Chancellerie d'Etat perçoit pour les décisions du Gouvernement les
@@ -129,9 +121,7 @@ par
 176.21
 2.
 
-3.
-
-24)
+3.24)
 
 Décisions en matière d'adoption
 (une remise partielle ou totale peut être
@@ -1187,10 +1177,10 @@ successoral ou public, réception et
 contrôle des productions, transmission
 du dossier au notaire, lorsque la fortune
 brute est :
-inférieure à 100 000 francs
-de 100 000 à 300 000 francs
-de 300 001 à 500 000 francs
-dès 500 001 francs
+ inférieure à 100 000 francs
+ de 100 000 à 300 000 francs
+ de 300 001 à 500 000 francs
+ dès 500 001 francs
 Service de
 l’économie rurale
 
@@ -1563,7 +1553,6 @@ c) véhicule, par kilomètre
 Attestation
 
 max. 5 000
-
 selon l’article 5
 50
 à
@@ -1599,14 +1588,14 @@ Taxe de base (dans la mesure où les
 véhicules doivent participer à une
 intervention)
 Tarif horaire
-camions équipés en matériel pour
+ camions équipés en matériel pour
 lutter contre les dégâts dus aux
 hydrocarbures, sans chauffeur
-remorques munies du même genre
+ remorques munies du même genre
 d'équipement
-citernes à aspiration et citernes à
+ citernes à aspiration et citernes à
 pression
-véhicules pour le contrôle des
+ véhicules pour le contrôle des
 citernes
 (lorsque les circonstances le
 justifient, ces taux peuvent être
@@ -1703,9 +1692,6 @@ d'une modification de la situation
 12
 
 176.21
-9.7.
-10.
-
 Extinction d’une concession
 
 200
@@ -1749,6 +1735,9 @@ naturel
 à
 
 120 000
+
+9.7.
+10.
 
 Mines
 
@@ -2112,8 +2101,8 @@ commination d'amende
 à
 200
 Décisions ordonnant la mise en
-300
 liquidation et la radiation
+300
 Autres décisions
 50
 à
@@ -2183,8 +2172,6 @@ photographie), par page
 25, mais min. 50 et
 max 250
 
-1.3.
-
 Rédaction d’un rapport de dénonciation
 succinct
 1.4. Intervention en cas d'arrangement lors
@@ -2206,6 +2193,8 @@ de faible valeur, ainsi que de perte d'un
 autre objet
 1.11. Constat technique et fixation des lieux par
 le groupe de l'identité judiciaire
+1.3.
+
 1.12. Rédaction d'un rapport de police ou
 traitement d'une réquisition, par page
 1.13. Extraction de support de données
@@ -2392,16 +2381,15 @@ Taxe annuelle
 Intervention provoquée par une fausse
 alarme
 
-220 dès la 3ème
-fausse alarme
-par année
-
 4.4.
 
 Intervention provoquée par une fausse
 alarme d’un système non raccordé à la
 police
 
+220 dès la 3ème
+fausse alarme
+par année
 220 dès la 1ère
 fausse alarme
 
@@ -2505,8 +2493,8 @@ selon le coût effectif
 
 176.21
 5.16. Photo radar
-Envoi par courrier postal - tirage papier
-Envoi par courrier électronique
+ Envoi par courrier postal - tirage papier
+ Envoi par courrier électronique
 
 20
 10
@@ -3010,9 +2998,9 @@ fixe, par année
 Renouvellement des permis d'exploitation
 7.1. Téléskis et téléphériques destinés au
 transport professionnel de personnes
-catégories 1 à 3, par année
-catégories 4 et au-delà, par année
-supplément pour ascenseurs à va-etvient
+ catégories 1 à 3, par année
+ catégories 4 et au-delà, par année
+ supplément pour ascenseurs à va-etvient
 7.2. Téléphériques, ascenseurs inclinés non
 destinés au transport professionnel de
 personnes, par année
@@ -3142,8 +3130,8 @@ Remise ou échange de plaques
 blanches, vertes, bleues, brunes,
 temporaires, CD, de plaques échues
 pour collection :
-la paire
-la pièce
+ la paire
+ la pièce
 
 60
 45
@@ -3170,8 +3158,8 @@ par voie d'enchères
 Dépôt et reprise de plaques par le
 détenteur, restitution de plaques
 étrangères :
-une plaque
-la paire
+ une plaque
+ la paire
 
 1.16.
 
@@ -3476,19 +3464,19 @@ Catégorie A
 
 Catégorie A limitée en puissance 25KW et 0,16
 KW/kg
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégorie ou sous-catégories A1, B, B1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories A1, B, B1
-levée de la restriction selon l'article 24, alinéa
+ levée de la restriction selon l'article 24, alinéa
 3, OAC
 
 3.1.1.2.
 
 Catégorie A non limitée en puissance
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégorie ou sous-catégories A1, B, B1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories A1, B, B1
 
 3.1.2.
@@ -3500,9 +3488,9 @@ Sous-catégorie A1
 
 Sous-catégorie A1 dès 16 ans
 Sous-catégorie A1 dès 18 ans
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégorie ou sous-catégorie B, B1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégorie B, B1
 
 3.1.3.
@@ -3512,24 +3500,24 @@ Catégories B, BE et sous-catégorie B1
 3.1.3.1.
 
 Sous-catégorie B1
-si le candidat ne possède pas le permis de la
+ si le candidat ne possède pas le permis de la
 catégorie A1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie A1
-autorisation de transporter des personnes à
+ autorisation de transporter des personnes à
 titre professionnel
 Catégorie B
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 sous-catégories A1, B1
-si le candidat possède un permis des souscatégories A1, B1
-autorisation de transporter des personnes à
+ si le candidat possède un permis des souscatégories A1, B1
+ autorisation de transporter des personnes à
 titre professionnel
 Catégorie BE
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégories ou sous-catégories A, A1, B, B1
-si le candidat possède un permis des
+ si le candidat possède un permis des
 catégories ou sous-catégories A, A1, B1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie B
 
 3.1.3.2.
@@ -3569,27 +3557,27 @@ Catégorie C et sous-catégorie C1
 3.1.4.1.
 
 Catégorie C
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégories ou sous-catégories A, A1, B, B1,
 C1, D, D1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories A, A1, B1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie B
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories C1, D, D1
 
 3.1.4.2.
 
 Sous-catégorie C1
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégories ou sous-catégories A, A1, B, B1, D,
 D1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories A, A1, B1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie B
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégorie D, D1
 
 3.1.5.
@@ -3599,27 +3587,27 @@ Catégorie CE et sous-catégorie C1E
 3.1.5.1.
 
 Catégorie CE
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégories ou sous-catégories A, A1, B, B1, C,
 C1, D, D1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories A, A1, B1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie B
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories C1, D, D1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie C
 
 3.1.5.2.
 
 Sous-catégorie C1E
-si le candidat ne possède aucun permis des
+ si le candidat ne possède aucun permis des
 catégories ou sous-catégories A, A1, B, B1,
 C1, D, D1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégories A, A1, B1
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie B
 
 645
@@ -3645,9 +3633,9 @@ catégorie B
 28
 
 176.21
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégorie D, D1
-si le candidat possède le permis de la souscatégorie C1
+ si le candidat possède le permis de la souscatégorie C1
 
 485
 298
@@ -3665,34 +3653,26 @@ Catégorie D
 3.1.6.2.
 
 Catégorie DE
-si le candidat ne possède pas le permis de la
+ si le candidat ne possède pas le permis de la
 catégorie D
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie D
 
 671
-298
-
-Sous-catégorie D1
-si le candidat ne possède aucun permis des
-catégorie ou sous-catégorie C, C1
-
-429
 
 3.1.6.3.
 
 3.1.6.4.
 
+Sous-catégorie D1
+ si le candidat ne possède aucun permis des
+catégorie ou sous-catégorie C, C1
 Sous-catégorie D1E
-si le candidat ne possède aucun des permis
+ si le candidat ne possède aucun des permis
 des catégorie ou sous-catégories C, C1, D1
-si le candidat possède un permis des catégorie
+ si le candidat possède un permis des catégorie
 ou sous-catégorie C, C1
-si le candidat possède le permis de la souscatégorie D1
-
-615
-112
-298
+ si le candidat possède le permis de la souscatégorie D1
 
 3.1.7.
 
@@ -3701,36 +3681,41 @@ Catégories spéciales F, G, M
 3.1.7.1.
 
 Catégorie spéciale F
-si le candidat ne possède pas le permis de la
+ si le candidat ne possède pas le permis de la
 catégorie spéciale G
-si le candidat possède le permis de la
+ si le candidat possède le permis de la
 catégorie spéciale G
-transport professionnel de personnes
-
-298
-310
-
-Catégorie spéciale G
-30 km/h
-annotation du cours G40
-
-141
-74
+ transport professionnel de personnes
 
 3.1.7.2.
 
 3.1.7.3.
 
+Catégorie spéciale G
+ 30 km/h
+ annotation du cours G40
 Catégorie spéciale M
-cyclomoteurs selon l'art. 18,
+ cyclomoteurs selon l'art. 18,
 lettres b et c, OETV
-dérogation de l'âge minimal
+ dérogation de l'âge minimal
 selon l'art. 6, al. 4, lettre b, OAC
-cyclomoteurs légers selon les
+ cyclomoteurs légers selon les
 art. 18, lettre a, OETV, et 5, al.
 2, lettre d, OAC
 
+298
+
+429
+
+615
+112
+298
+
 328
+298
+310
+141
+74
 
 141
 141
@@ -3740,7 +3725,7 @@ art. 18, lettre a, OETV, et 5, al.
 29
 
 176.21
-chaise d'invalide à propulsion
+ chaise d'invalide à propulsion
 électrique selon l'art. 5, al. 2,
 lettre e, OAC
 
@@ -3752,19 +3737,19 @@ Admission complémentaire OACP
 
 3.1.8.1.
 
-si le candidat possède un
+ si le candidat possède un
 permis des catégories ou souscatégories C, C1, D, D1
 
 Répétitions d'examens et courses de contrôle
 a) théoriques
 b) pratiques, y compris pour la suppression
 d'une restriction
-catégories spéciales G, M
-catégories A, B, BE, DE, sous-catégories
+ catégories spéciales G, M
+ catégories A, B, BE, DE, sous-catégories
 A1, C1E, D1E, catégorie spéciale F
-sous-catégories C1, D1
-catégories C, CE
-catégorie D
+ sous-catégories C1, D1
+ catégories C, CE
+ catégorie D
 
 3.3.
 
@@ -3958,9 +3943,9 @@ Procédure d'avertissement
 8.3.
 
 Examen de contrôle, par examen
-examen théorique
-course de contrôle
-nouvel examen de conduite
+ examen théorique
+ course de contrôle
+ nouvel examen de conduite
 
 8.4.
 
@@ -4319,16 +4304,21 @@ b) pour toute décision qu'elle rend, notamment en matière disciplinaire ou sur
 demande de levée du secret professionnel : de 200 à 1 000 points; jusqu'à
 2 000 points dans les cas présentant une importance ou une difficulté
 particulières.
-2
+2 La commission des examens d’avocat perçoit un émolument de 300 points
 
-La commission des examens d’avocat perçoit un émolument de 300 points
-pour les inscriptions à l'examen d'avocat, ainsi qu’aux épreuves d’aptitude et
+lors de l'inscription au tableau des avocats stagiaires (art. 32 de la loi
+concernant la profession d’avocat17)).26)
+2bis La commission des examens d’avocat perçoit un émolument de 400 points
+
+pour l'inscription à l'examen d'avocat, ainsi qu'aux épreuves d'aptitude et
 entretiens de vérification (art. 37 et suivants de la loi concernant la profession
-d’avocat17)).
+d’avocat17)). Le Tribunal cantonal peut, par voie de règlement, prévoir la
+perception partielle de l'émolument lorsque l'examen ne porte que sur une
+partie des épreuves.27)
+Le Tribunal cantonal délivre le brevet d'avocat contre paiement d’un
+émolument de 200 points.26)
 3
 
-Le Tribunal cantonal délivre le brevet d'avocat contre paiement d’un
-émolument de 300 points.
 Emoluments liés
 à la profession
 de notaire
@@ -4336,9 +4326,8 @@ de notaire
 Art. 26 1 Le Tribunal cantonal perçoit un émolument de 100 points
 préalablement au premier examen de notaire et de 200 points préalablement
 au deuxième examen.
-2
+2 Le Gouvernement délivre le brevet au candidat qui a subi les examens avec
 
-Le Gouvernement délivre le brevet au candidat qui a subi les examens avec
 succès, contre paiement d'un émolument de 300 points.
 CHAPITRE V : Dispositions diverses, transitoires et finales
 Renvoi
@@ -4347,26 +4336,27 @@ Art. 27 Les dispositions du décret fixant les émoluments judiciaires relatives
 aux indemnités de témoin et de traducteur et aux honoraires d'expert
 s'appliquent par analogie.
 
+35
+
+176.21
+
 Réserve
 
 Art. 28 Sont réservés les émoluments fixés dans la législation spéciale,
 notamment :
-a)
 les émoluments du registre foncier2);
-b)
 les émoluments en matière de contrôles des habitants3);
-c)23) les émoluments en matière de protection de l'enfant et de l'adulte4);
-35
-
-176.21
-d)
-e)
-f)
-
+les émoluments en matière de protection de l'enfant et de l'adulte4);
 les émoluments judiciaires5);
 les émoluments des notaires6);
 les émoluments en matière de documents cadastraux7).
 
+a)
+b)
+c)23)
+d)
+e)
+f)
 Disposition
 transitoire
 
@@ -4380,9 +4370,8 @@ droit en vigueur
 
 Art. 30 1 Le décret du 4 décembre 1986 fixant les émoluments de
 l'administration cantonale est abrogé.
-2
+2 Les dispositions du droit en vigueur sont abrogées ou modifiées comme il
 
-Les dispositions du droit en vigueur sont abrogées ou modifiées comme il
 suit :
 a) décret du 6 décembre 1978 concernant l'admission au droit de cité
 communal et cantonal et la libération des liens de ce droit de cité8) :
@@ -4403,12 +4392,12 @@ renouvellement et l'annulation des actes d'origine, abrogé;
 e) décret du 6 décembre 1978 sur les communes10) :
 Article 18
 Abrogé.
-f) règlement du 6 décembre 1978 concernant les droits d’examens pour
-l’obtention de brevets d’enseignement, abrogé;
 
 36
 
 176.21
+f) règlement du 6 décembre 1978 concernant les droits d’examens pour
+l’obtention de brevets d’enseignement, abrogé;
 g) décret du 13 décembre 1990 concernant le financement de la formation
 professionnelle11) :
 Article 16
@@ -4437,14 +4426,14 @@ Article 4, alinéa 2
 …9)
 Article 4, alinéa 3
 Abrogé.
-l) décret du 6 décembre 1978 sur les redevances et les émoluments dus
-pour l’utilisation des eaux15) :
-Article 30
-…9)
 
 37
 
 176.21
+l) décret du 6 décembre 1978 sur les redevances et les émoluments dus
+pour l’utilisation des eaux15) :
+Article 30
+…9)
 Articles 31 et 32
 Abrogés.
 m) décret du 6 décembre 1978 concernant les émoluments sur les mines,
@@ -4453,9 +4442,8 @@ Entrée en
 vigueur
 
 Art. 31 1 Le Gouvernement fixe l'entrée en vigueur16) du présent décret.
-2
+2 Il fixe l'entrée en vigueur16) de l'abrogation du décret fixant les taxes perçues
 
-Il fixe l'entrée en vigueur16) de l'abrogation du décret fixant les taxes perçues
 en matière de police des étrangers dès que le droit fédéral règle la matière.
 Delémont, le 24 mars 2010
 
@@ -4468,66 +4456,48 @@ Le secrétaire : Jean-Baptiste Maître
 
 RSJU 176.11
 RSJU 176.331
-3)
-RSJU 176.412
-4)
-RSJU 176.421
-5)
-RSJU 176.51
-6)
-RSJU 189.61
-7)
-RSJU 215.342.6
-8)
-RSJU 141.11
-9)
-Texte inséré dans ledit décret
-10)
-RSJU 190.111
-11)
-RSJU 413.611
-12)
-RSJU 641.511
-13)
-RSJU 643.1
-14)
-RSJU 741.42
-15)
-RSJU 752.461
-16) er
-1 janvier 2011
-17)
-RSJU 188.11
-18)
-RSJU 170.41
+3) RSJU 176.412
+4) RSJU 176.421
+5) RSJU 176.511
+6) RSJU 189.61
+7) RSJU 215.342.6
+8) RSJU 141.11
+9) Texte inséré dans ledit décret
+10) RSJU 190.111
+11) RSJU 413.611
+12) RSJU 641.511
+13) RSJU 643.1
 2)
 
 38
 
 176.21
+14) RSJU 741.42
+15) RSJU 752.461
+16) 1er janvier 2011
+17) RSJU 188.11
+18) RSJU 170.41
+19) Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1 er janvier
 
-19)
-
-Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier
 2012
-20)
-Abrogé par le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier 2012
-21)
-Introduit par l'art. 25 de la loi du 26 octobre 2011 concernant le guichet virtuel sécurisé, en
-vigueur depuis le 1er mai 2012 (RSJU 170.42)
-22)
-Abrogé par le ch. III de la loi du 29 février 2012 portant adaptation du droit cantonal à la
+20) Abrogé par le ch. I du décret du 22 juin 2011, en vigueur depuis le 1 er janvier 2012
+21) Introduit par l'art. 25 de la loi du 26 octobre 2011 concernant le guichet virtuel sécurisé, en
+
+vigueur depuis le 1ermai 2012 (RSJU 170.42)
+22) Abrogé par le ch. III de la loi du 29 février 2012 portant adaptation du droit cantonal à la
+
 modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1er juin 2012
-23)
-Nouvelle teneur selon le ch. VI de la loi du 23 mai 2012 portant modification des actes
+23) Nouvelle teneur selon le ch. VI de la loi du 23 mai 2012 portant modification des actes
+
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
-24)
-Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
-entreprises innovantes, en vigueur depuis le 1er février 2013 (RSJU 901.6)
-25)
-Nouvelle teneur selon le ch. I du décret du 17 décembre 2014, en vigueur depuis le 1er
-février 2015
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
+24) Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
+entreprises innovantes, en vigueur depuis le 1erfévrier 2013 (RSJU 901.6)
+25) Nouvelle teneur selon le ch. I du décret du 17 décembre 2014, en vigueur depuis le
+1er février 2015
+26) Nouvelle teneur selon le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1er mars
+2016
+27) Introduit par le ch. I du décret du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 
 39
 
