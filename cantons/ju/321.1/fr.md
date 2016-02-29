@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/48585/fr"
+version: "2016-03-01"
+source: "https://www.lexfind.ch/tolv/48589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ du Code de procédure pénale suisse (LiCPP)
 du 16 juin 2010
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 445 du Code de procédure pénale suisse du 5 octobre 20071),
+vu l'article 445 du Code de procédure pénale suisse du 5 octobre 2007 1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -24,13 +24,10 @@ Objet
 
 Article premier 1 La présente loi contient les dispositions d'exécution du
 Code de procédure pénale suisse (CPP).
-2
+2 L'organisation, l'administration, le statut et la surveillance des tribunaux et du
 
-L'organisation, l'administration, le statut et la surveillance des tribunaux et du
 Ministère public sont réglés par la loi d'organisation judiciaire2).
-3
-
-Les dispositions d'autres lois cantonales sont réservées.
+3 Les dispositions d'autres lois cantonales sont réservées.
 
 Terminologie
 
@@ -122,7 +119,7 @@ ADN à partir de matériel biologique ayant un rapport avec l'infraction;
 7. ordonner la saisie des données signalétiques (art. 260 CPP);
 8. ordonner une observation jusqu'à un mois (art. 282 CPP);
 9. prononcer l'expulsion immédiate du logement commun en cas de crise
-conformément aux articles 28b, alinéa 4, du Code civil suisse5) et 20a de
+conformément aux articles 28b, alinéa 4, du Code civil suisse 5) et 20a de
 la loi d'introduction du Code civil suisse6).
 Audition de
 témoins
@@ -143,9 +140,8 @@ des recours.
 Le Ministère public signale à la Chambre pénale des recours les
 manquements qu'il constate chez les organes de la police judiciaire et lui
 transmet les dénonciations qui lui sont adressées.
-3
+3 Les fonctionnaires de la police judiciaire sont soumis au pouvoir disciplinaire
 
-Les fonctionnaires de la police judiciaire sont soumis au pouvoir disciplinaire
 du Gouvernement, conformément aux dispositions de la législation sur le
 statut du personnel de l'Etat.
 4
@@ -162,8 +158,21 @@ législation spéciale.
 
 Classement
 
-Art. 13 Les ordonnances de classement décernées par le Ministère public
-sont prises conjointement par le procureur général et un procureur.
+Art. 1319) Les ordonnances de classement et de non-entrée en matière
+décernées par le Ministère public sont prises conjointement par le procureur
+en charge de l'affaire et le procureur général ou, en cas d'empêchement de
+celui-ci, un autre procureur. Le procureur en charge de l'affaire statue seul
+dans les cas suivants :
+a) lorsque l'ordonnance est notifiée à la partie plaignante;
+b) lorsqu'il est démontré que l'événement à l'origine de la procédure n'a pas
+été causé par une intervention humaine tierce;
+c) en cas de décès du prévenu;
+d) lorsque l'infraction ne se poursuit que sur plainte, en l'absence d'une
+plainte valablement déposée ou en cas de retrait de celle-ci.
+
+3
+
+321.1
 
 Compétence
 pour recourir
@@ -174,10 +183,6 @@ b) interjeter appel;
 c) saisir le Tribunal fédéral;
 d) déposer une demande de révision.
 
-3
-
-321.1
-
 Tâches
 particulières
 confiées à des
@@ -185,9 +190,7 @@ collaborateurs
 
 Art. 15 1 Le Ministère public peut confier des tâches particulières à certains
 de ses collaborateurs (art. 142, al. 1, et 311, al. 1, CPP).
-2
-
-Ceux-ci peuvent exécuter, sur délégation des procureurs, notamment :
+2 Ceux-ci peuvent exécuter, sur délégation des procureurs, notamment :
 
 a) des auditions en matière d'entraide judiciaire intercantonale;
 b) des auditions et d'autres actes d'instruction en matière de procédure
@@ -214,19 +217,16 @@ pas en concours avec des infractions d'autre nature.
 
 Les collaborateurs désignés à cet effet peuvent prononcer des amendes
 jusqu'à concurrence du montant fixé pour l'inscription au casier judiciaire.
-3
+3 Ils sont également compétents pour statuer sur les dénonciations découlant
 
-Ils sont également compétents pour statuer sur les dénonciations découlant
 du non-paiement des amendes d'ordre infligées par la police aux usagers de
 la route selon la loi fédérale sur les amendes d'ordre7).
+4 Les collaborateurs désignés peuvent en particulier procéder à l'audition du
 
-4
-
-Les collaborateurs désignés peuvent en particulier procéder à l'audition du
 contrevenant.
-5
+5 Ils
 
-Ils statuent sur la base des rapports de dénonciation et plaintes qui leur
+statuent sur la base des rapports de dénonciation et plaintes qui leur
 parviennent.
 b) Classement et
 traitement des
@@ -234,28 +234,21 @@ oppositions
 
 Art. 17 1 Les ordonnances de classement sont prises conjointement par le
 collaborateur désigné et un procureur.
-2
+2 Les oppositions aux ordonnances pénales sont traitées par un procureur.
+
+4
+
+321.1
 
 c) Transmission
 à un procureur
-
-Les oppositions aux ordonnances pénales sont traitées par un procureur.
 
 Art. 18 1 Si le collaborateur est d'avis que l'infraction dénoncée constitue un
 délit ou si l'amende pouvant entrer en ligne de compte dépasse la limite fixée
 à l'article 16, alinéa 2, il transmet d'office le dossier à un procureur avec une
 brève motivation.
-
-4
-
-321.1
-2
-
-Si celui-ci suit le préavis du collaborateur, il statue lui-même.
-
-3
-
-Dans le cas contraire, il retourne le dossier au collaborateur.
+2 Si celui-ci suit le préavis du collaborateur, il statue lui-même.
+3 Dans le cas contraire, il retourne le dossier au collaborateur.
 
 CHAPITRE III : Tribunaux
 Autorités
@@ -312,7 +305,6 @@ a) le juge pénal et le Tribunal pénal;
 b) le Ministère public et la police;
 c) le juge des mesures de contrainte dans les cas prévus par le Code de
 procédure pénale suisse1).
-
 5
 
 321.1
@@ -331,13 +323,14 @@ sur requête, s'il y a lieu d'en informer une autorité administrative. Il peut
 également le faire d'office.
 2
 
-Une telle information entre en ligne de compte lorsque l'éventuelle infraction
-peut mettre en cause :
-a) la protection de personnes mineures, en particulier des élèves, ou
-d'autres personnes nécessitant assistance;
-b) la protection de biens de police, en particulier la santé et la sécurité
-publiques.
-
+Une telle information entre en ligne de compte lorsque l'éventuelle
+infraction :
+a) peut mettre en cause la protection de personnes mineures, en particulier
+des élèves, ou d'autres personnes nécessitant assistance;
+b) peut mettre en cause la protection de biens de police, en particulier la
+santé et la sécurité publiques;
+c) a été commise dans l'exercice d'une profession soumise à autorisation ou
+placée sous une surveillance disciplinaire.19)
 3
 
 L'information ne peut être transmise qu'aux conditions cumulatives
@@ -347,31 +340,23 @@ b) les faits reprochés sont graves;
 c) la communication apparaît justifiée au vu du rapport entre, d'une part,
 l'importance du bien juridique que tend à protéger l'information et, d'autre
 part, les intérêts de la personne poursuivie.
+4 En outre, la communication en cours de procédure ne peut avoir lieu que si
 
-4
-
-En outre, la communication en cours de procédure ne peut avoir lieu que si
 la prise de mesures urgentes à titre préventif entre en ligne de compte.
+5 Avant de transmettre l'information, le Ministère public ou le tribunal permet à
 
-5
-
-Avant de transmettre l'information, le Ministère public ou le tribunal permet à
 la personne poursuivie d'exercer son droit d'être entendu puis, si celle-ci
 s'oppose à la communication, rend une décision. La décision est sujette à
 recours devant la Cour administrative dans les dix jours. La personne
 poursuivie et l'autorité administrative qui a requis une information ont qualité
 pour recourir.
+6 L'information transmise porte sur l'ouverture d'une procédure pénale et son
 
-6
-
-L'information transmise porte sur l'ouverture d'une procédure pénale et son
 objet, ainsi que sur son prononcé. Selon les circonstances, d'autres éléments
 sont portés à la connaissance de l'autorité dans la mesure où ceux-ci sont
 nécessaires pour prendre des mesures visant à protéger l'intérêt public, en
 particulier des mesures provisoires.
-7
-
-La procédure est réglée par Code de procédure administrative9).
+7 La procédure est réglée par Code de procédure administrative 9).
 
 6
 
@@ -392,9 +377,7 @@ menacées en dehors de la procédure, au terme de celle-ci. Il peut en
 particulier les doter d'une identité d'emprunt au sens de l'article 288, alinéa 1,
 du Code de procédure pénale suisse et leur établir les actes nécessaires à
 cet égard.
-2
-
-Le Gouvernement peut régler les détails par voie d'ordonnance.
+2 Le Gouvernement peut régler les détails par voie d'ordonnance.
 
 Récompense
 (art. 211 CPP)
@@ -414,9 +397,8 @@ Art. 27 1 Sous réserve de l'article 235, alinéas 2, 3 et 4, du Code de
 procédure pénale suisse1), les droits et obligations des prévenus en détention,
 leurs droits de recours ainsi que les mesures disciplinaires sont réglés aux
 articles 40, 42 et suivants et 57.
-2
+2 Le Ministère public tient un état de tous les prévenus en détention provisoire
 
-Le Ministère public tient un état de tous les prévenus en détention provisoire
 et de ceux qui ont commencé à exécuter une peine ou une mesure de
 manière anticipée; un relevé de cet état, avec d'éventuelles observations, est
 remis chaque mois à la Chambre pénale des recours.
@@ -441,12 +423,10 @@ Art. 29 1 Les organes de justice qui, dans l'exercice de leurs fonctions,
 acquièrent connaissance d'une infraction qui se poursuit d'office sont tenus de
 la dénoncer au Ministère public et de lui transmettre tous les renseignements,
 procès-verbaux et actes y relatifs.
-2
+2 La législation spéciale est réservée.
 
 Tarif des frais
 (art. 424 CPP)
-
-La législation spéciale est réservée.
 
 Art. 30 Le tarif des frais est réglé par la législation spéciale.
 
@@ -482,9 +462,10 @@ Article 20a, alinéa 1
 
 321.1
 
-2
+2 La loi sur l'introduction du Code pénal suisse
 
-La loi sur l'introduction du Code pénal suisse du 9 novembre 197811) est
+du 9 novembre 197811) est
+
 modifiée comme il suit :
 Articles 6, 23, 23a, 23b, 23c, 26, 26a, 26b, 27, 27a, 28, 29 et 29a
 Abrogés.
@@ -509,9 +490,8 @@ Titre de la Section 2
 …12)
 Article 5, alinéa 2
 …12)
-5
+5 La loi du 4 décembre 2002 sur la police cantonale 4) est modifiée comme il
 
-La loi du 4 décembre 2002 sur la police cantonale4) est modifiée comme il
 suit :
 Article 13, alinéa 4
 …10)
@@ -531,9 +511,8 @@ Abrogation
 
 Art. 59 1 Le Code de procédure pénale de la République et Canton du Jura
 du 13 décembre 1990 est abrogé.
-2
+2 La loi du 21 juin 1995 portant adhésion de la République et Canton du Jura
 
-La loi du 21 juin 1995 portant adhésion de la République et Canton du Jura
 au concordat sur l'entraide judiciaire et la coopération intercantonale en
 matière pénale est abrogée.
 Référendum
@@ -555,42 +534,28 @@ Le secrétaire : Jean-Baptiste Maître
 
 RS 312.0
 RSJU 181.1
-3)
-RSJU 325.1
-4)
-RSJU 551.1
-5)
-RS 210
-6)
-RSJU 211.1
-7)
-RS 741.03
-8)
-RS 311.0
-9)
-RSJU 175.1
-10)
-Texte inséré dans ladite loi
-11)
-RSJU 311
-12)
-Texte inséré dans ledit décret
-13)
-RSJU 186.1
-14)
-RSJU 831.10
-15)
-1er janvier 2011
-16)
-Nouvelle teneur selon le ch. XIIl de la loi du 23 mai 2012 portant modification des actes
+3) RSJU 325.1
+4) RSJU 551.1
+5) RS 210
+6) RSJU 211.1
+7) RS 741.03
+8) RS 311.0
+9) RSJU 175.1
+10) Texte inséré dans ladite loi
+11) RSJU 311
+12) Texte inséré dans ledit décret
+13) RSJU 186.1
+14) RSJU 831.10
+15) 1er janvier 2011
+16) Nouvelle teneur selon le ch. XIIl de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
-17)
-Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
+17) Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
 mesures, en vigueur depuis le 1er janvier 2014 (RSJU 341.1)
-18)
-Abrogé(s) par l'article 87 de la loi du 2 octobre 2013 sur les établissements de détention,
+18) Abrogé(s) par l'article 87 de la loi du 2 octobre 2013 sur les établissements de détention,
 en vigueur depuis le 1er mai 2014 (RSJU 342.1)
+19) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars
+2016
 2)
 
 10
