@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2016-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160216-it-pdf-a.pdf"
+version: "2016-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 16 febbraio 2016)
+del 2 ottobre 2000 (Stato 2 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -130,7 +130,7 @@ Introdotti dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogati dal n.
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
 (RU 2004 2579).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto
 conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
 (RU 2004 2579).
@@ -192,7 +192,7 @@ Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 12 apr. 2001 (RU
 Nuovo testo giusta il n. I dell’O del 1° mag. 2002, in vigore dal 2 mag. 2002
 (RU 2002 1646).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2015.
 Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° dic. 2001
@@ -293,8 +293,8 @@ finanziarie e al divieto di fornire armamenti
 Non pubblicato nella RU (RU 2013 255 465 691 819 1217 1365 2069 2445 2705 3201
 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417 4687, 2015
 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713 3819 4061 4279 4437 4585
-4815 5301 5875 5943, 2016 53 57 265 e 557).
-È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
+4815 5301 5875 5943, 2016 53 57 265 557 e 661).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi.
 

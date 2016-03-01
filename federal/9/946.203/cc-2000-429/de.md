@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2016-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160216-de-pdf-a.pdf"
+version: "2016-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 16. Februar 2016)
+vom 2. Oktober 2000 (Stand am 2. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -185,7 +185,7 @@ Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 12. April 2001
 (AS 2001 1353).
 Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 2002 1646).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
-der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst.
 Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
 (AS 2004 2579).
@@ -307,9 +307,9 @@ Lieferung von Rüstungsgütern richten
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 465 691 819 1217 1365
 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053
 3265 4417 4687, 2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713
-3819 4061 4279 4437 4585 4815 5301 5875 5943, 2016 53 57 265 557). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/ Embargos.
+3819 4061 4279 4437 4585 4815 5301 5875 5943, 2016 53 57 265 557 661). Der Inhalt
+des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft >
+Sanktionen/ Embargos.
 
 7
 
