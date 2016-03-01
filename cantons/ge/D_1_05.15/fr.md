@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/179886/fr"
+version: "2016-03-02"
+source: "https://www.lexfind.ch/tolv/179887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Buts
 Le présent règlement a pour buts :
-a) de définir le référentiel comptable et les autres règles applicables à l'établissement des états financiers de l'administration cantonale et des entités visées par l'article 2;
+a) de définir le référentiel comptable et les autres règles applicables à l'établissement des états financiers de l'Etat de Genève et des entités visées par l'article 2; (2)
 b) d'édicter la liste des dérogations générales au référentiel comptable applicable;
 c) de définir les éléments particuliers qui doivent figurer dans les notes annexes aux états financiers;
 d) de délimiter le périmètre de consolidation des états financiers.
@@ -34,13 +34,12 @@ Art. 2 (1) Champ d'application
 Matériel
 
 1 Les entités tenues d'établir leurs états financiers selon le référentiel comptable défini par le présent règlement sont :
-a) l'administration cantonale;
-b) le Grand Conseil, le pouvoir judiciaire et la Cour des comptes;
-c) les autres entités soumises aux normes IPSAS de par la loi ou par décision du Conseil d'Etat;
-d) les entités qui ont opté volontairement pour l'application des normes IPSAS.
+a) l'Etat de Genève, comprenant l'administration cantonale, le Grand Conseil, le pouvoir judiciaire et la Cour des comptes (ci-après : l'Etat); (2)
+b) les autres entités soumises aux normes IPSAS de par la loi ou par décision du Conseil d'Etat; (2)
+c) les entités qui ont opté volontairement pour l'application des normes IPSAS. (2)
 Temporel
 
-2 Le présent règlement est applicable aux opérations de bouclement des comptes portant sur les états financiers 2014.
+2 Le présent règlement est applicable aux opérations de bouclement des comptes portant sur les états financiers 2015. (2)
 
 Chapitre II Normes comptables applicables
 Art. 3 Référentiel comptable principal
@@ -63,7 +62,7 @@ Section 1 Normes IPSAS et dérogations
 Art. 6 Normes IPSAS
 Normes applicables
 
-1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2014, à savoir les normes IPSAS 1 à 14 et 16 à 32.
+1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2015, à savoir les normes IPSAS 1 à 14 et 16 à 32. (2)
 Normes non applicables par anticipation
 
 2 Les normes IPSAS 33, 34, 35, 36, 37 et 38 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par
@@ -73,36 +72,41 @@ Liste
 3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le régime qui leur est applicable.
 Art. 7 Dérogations aux normes IPSAS
 1 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
-a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi liés aux institutions de prévoyance ne sont pas comptabilisés (IPSAS 25);
+a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi ne sont pas comptabilisés selon la norme IPSAS 25; (2)
 b) une provision est comptabilisée dans la mesure de la capacité financière de l'Etat afin de couvrir le risque que les taux prévus par la lettre c, alinéa 2, des dispositions
 transitoires de la modification du 17 décembre 2010 (Financement des institutions de prévoyance de corporations de droit public) de la loi fédérale sur la prévoyance
 professionnelle vieillesse, survivants et invalidité, du 25 juin 1982, ne soient pas atteints (IPSAS 19); (1)
 c) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20); (1)
 d) le montant qui doit être rétrocédé annuellement à la République française en application de l'Accord entre le Conseil fédéral suisse, agissant au nom de la République et
 canton de Genève, et le Gouvernement de la République française sur la compensation financière relative aux frontaliers travaillant à Genève, du 29 janvier 1973, est
-comptabilisé en déduction des produits de l'impôt perçu à la source sur le revenu de l'activité lucrative dépendante (IPSAS 1 et 23).(1)
+comptabilisé en déduction des produits de l'impôt perçu à la source sur le revenu de l'activité lucrative dépendante (IPSAS 1 et 23);(1)
+e) les mises à disposition de moyens à titre gratuit ou à des conditions préférentielles ne sont pas comptabilisées dans les états financiers (IPSAS 23 et 29); (2)
+f) les moins-values réalisées lors d'aliénations d'immeubles au titre d'apports en nature effectués par l'Etat dans le cadre de projets d'investissement d'utilité publique régis par
+une loi sont amorties sur la durée appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(2)
 2 Si une entité choisit de ne pas appliquer les dérogations ci-dessus, elle doit alors faire une application intégrale des normes IPSAS.
-3 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
+Art. 7A (2) Information financière liée aux dérogations
+L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
 a) l'incidence de la dérogation à la norme IPSAS 25 en se basant sur les données produites par les caisses de pension (taux de couverture, capitaux de prévoyance, découvert).
 Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se
 fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
-b) le montant de la déduction mentionnée à l'alinéa 1, lettre d. (1)
+b) le montant de la déduction mentionnée à l'article 7, alinéa 1, lettre d;
+c) l'incidence de la dérogation aux normes IPSAS 23 et 29, évaluée selon les modalités définies à l'article 8, alinéa 2. Les autres entités sont également tenues de mentionner
+l'incidence de cette dérogation dans leurs états financiers;
+d) l'incidence de la dérogation à la norme IPSAS 17, selon les moins‑values non comptabilisées l'année en cours.
 
 Section 2 Dispositions particulières
-Art. 8 Mises à disposition de moyens à des tiers
-1 Les moyens mis à disposition gratuitement ou à des conditions préférentielles sont les suivants :
-a) les subventions non monétaires, sous forme de :
-1° locaux ou terrains,
-2° prestations de services, notamment en matière de technologie de l’information, de tâches administratives et de mise à disposition de personnel;
-b) les moyens financiers, notamment sous forme de prêts ou de capitaux de dotation.
-2 Les coûts induits par les moyens mis à disposition des tiers ne sont pas comptabilisés dans l'état de la performance financière des entités entrant dans le champ d'application du
-présent règlement. Ils font toutefois l'objet d'une évaluation à la juste valeur et figurent à titre informatif à l'annexe aux états financiers de ces entités selon les modalités suivantes :
+Art. 8 (2) Mise à disposition de moyens
+1 Les moyens mis à disposition à titre gratuit ou à des conditions préférentielles peuvent consister en :
+a) locaux ou terrains;
+b) prestations de services, notamment en matière de technologies de l'information, de tâches administratives ou de mise à disposition de personnel;
+c) moyens financiers, notamment sous forme de prêts ou de capitaux de dotation.
+
+2 Les avantages représentés par les moyens mis à disposition sont évalués selon les modalités suivantes :
 a) les mises à disposition de locaux et de terrains sont évaluées selon le loyer non facturé;
 b) les prestations de services sont évaluées selon le coût non facturé;
-c) les mises à disposition de moyens financiers sont évaluées selon la somme d’argent mobilisée à des conditions différentes du marché.
+c) les mises à disposition de moyens financiers sont évaluées selon la somme d’argent mobilisée à des conditions différentes de celles du marché.
 Art. 9 Bâtiments mis à disposition
 1 Les Hôpitaux universitaires de Genève et l'Université de Genève ne comptabilisent pas à l'actif de leur bilan les bâtiments mis à disposition par l'Etat.
-
 2 L'Etat comptabilise à l'actif de son bilan, en immobilisations corporelles, les bâtiments mis à disposition des Hôpitaux universitaires de Genève et de l'Université de Genève.
 Art. 10 Part cantonale au bénéfice de la Banque nationale suisse
 La part cantonale au bénéfice de la Banque nationale suisse (ci-après : la banque) est comptabilisée dans les revenus de l’Etat l'année où les comptes annuels sur la base desquels
@@ -117,6 +121,9 @@ L'Etat doit uniquement identifier et comptabiliser selon la norme IPSAS 3 les co
 Art. 13A(1) Liquidités en monnaies étrangères en dépôt, saisies ou confisquées
 Les liquidités en monnaies étrangères détenues par l'Etat à raison d'un dépôt à la caisse des consignations de l'Etat ainsi que d'une saisie ou confiscation opérée dans le cadre d'une
 procédure judiciaire sont présentées en placements financiers (« autres actifs financiers »).
+Art. 13B(2) Restitution de résultats par les entités au bénéfice de contrats de prestations
+L'Etat comptabilise les créances afférentes aux restitutions de résultats dues en application des contrats de prestations uniquement l'année de l'échéance desdits contrats. La présente
+disposition ne s'applique qu'aux contrats de prestation dont l'échéance est postérieure à 2015.
 
 Chapitre IV Périmètre de consolidation
 Art. 14 Critères de consolidation
@@ -172,79 +179,48 @@ Tableau des entités consolidées
 N°
 
 Entités consolidées
+Etablissements de droit public
 
 Méthode de consolidation
 
-Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 Intégration globale
-
 2 Hôpitaux universitaires de Genève (HUG)
-
 Intégration globale
-
 3 Aéroport international de Genève (AIG)
-
 Intégration globale
-
 4 Transports publics genevois (TPG)
-
 Intégration globale
-
 5 Université de Genève (UNIGE)
-
 Intégration globale
-
 6 Hospice général (HG)
-
 Intégration globale
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 Intégration globale
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 Intégration globale
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 Intégration globale
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) Intégration globale
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+Intégration globale
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 Intégration globale
-
 12 Fondation HBM Emma Kammacher
-
 Intégration globale
-
 13 Fondation HBM Jean Dutoit
-
 Intégration globale
-
 14 Fondation HBM Emile Dupont
-
 Intégration globale
-
 15 Fondation René et Kate Block
-
 Intégration globale
-
 Fondation de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
-
 Mise en équivalence
-
 Société anonyme
 17 Palexpo SA
-
 Intégration globale
-
 B. Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
 La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 14, al.
 1, lettre b).
@@ -256,136 +232,74 @@ Statut au 01.02.2015 (1)
 Libellé
 
 1 Présentation des états financiers
-
 Publiée, en vigueur
-
 2 Tableau des flux de trésorerie
-
 Publiée, en vigueur
-
 3 Méthodes comptables, changements d'estimations comptables et erreurs
-
 Publiée, en vigueur
-
 4 Effets des variations des cours des monnaies étrangères
-
 Publiée, en vigueur
-
 5 Coûts d'emprunts
-
 Publiée, en vigueur
-
 6 Etats financiers consolidés et individuels
-
 Publiée, en vigueur
-
 7 Participations dans des entités associées
-
 Publiée, en vigueur
-
 8 Participations dans des coentreprises
-
 Publiée, en vigueur
-
 9 Produit des opérations avec contrepartie directe
-
 Publiée, en vigueur
-
 10 Information financière dans les économies hyperinflationnistes
-
 Publiée, en vigueur
-
 11 Contrats de construction
-
 Publiée, en vigueur
-
 12 Stocks
-
 Publiée, en vigueur
-
 13 Contrats de location
-
 Publiée, en vigueur
-
 14 Evénements postérieurs à la date de reporting
-
 Publiée, en vigueur
-
 15 –
-
 –
-
 16 Immeubles de placement
-
 Publiée, en vigueur
-
 17 Immobilisations corporelles
-
 Publiée, en vigueur
-
 18 Information sectorielle
-
 Publiée, en vigueur
-
 19 Provisions, passifs éventuels et actifs éventuels
-
 Publiée, en vigueur
-
 20 Information relative aux parties liées
-
 Publiée, en vigueur
-
 21 Dépréciation d'actifs non générateurs de trésorerie
-
+Publiée, en vigueur
+22 Présentation d'informations financières sur le secteur des administrations publiques
 Publiée, en vigueur
 
-22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
-
 Publiée, en vigueur
-
 24 Présentation de l'information budgétaire dans les états financiers
-
 Publiée, en vigueur
-
 25 Avantages au personnel
-
 Publiée, en vigueur
-
 26 Dépréciation d'actifs générateurs de trésorerie
-
 Publiée, en vigueur
-
 27 Agriculture
-
 Publiée, en vigueur
-
 28 Instruments financiers : présentation
-
 Publiée, en vigueur
-
 29 Instruments financiers : comptabilisation et évaluation
-
 Publiée, en vigueur
-
 30 Instruments financiers : information à fournir
-
 Publiée, en vigueur
-
 31 Immobilisations incorporelles
-
 Publiée, en vigueur
-
 32 Accords de concession de services : concédant
-
 Publiée, en vigueur
-
 33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
-
-Publiée, non en vigueur (non applicable par anticipation) (1)
-
 34 Etats financiers individuels
 
+Publiée, non en vigueur (non applicable par anticipation) (1)
 Publiée, non en vigueur (non applicable par anticipation) (1)
 
 35 Etats financiers consolidés
@@ -393,11 +307,9 @@ Publiée, non en vigueur (non applicable par anticipation) (1)
 Publiée, non en vigueur (non applicable par anticipation) (1)
 
 36 Participations dans les sociétés associées et les entreprises conjointes
-
-Publiée, non en vigueur (non applicable par anticipation) (1)
-
 37 Accords conjoints
 
+Publiée, non en vigueur (non applicable par anticipation) (1)
 Publiée, non en vigueur (non applicable par anticipation) (1)
 
 38 Informations à fournir sur les participations dans d’autres entités
@@ -413,74 +325,47 @@ Référentiel comptable
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 IFRS
-
 2 Hôpitaux universitaires de Genève (HUG)
-
 IPSAS*
-
 3 Aéroport international de Genève (AIG)
-
 IFRS
-
 4 Transports publics genevois (TPG)
-
 IPSAS*
-
 5 Université de Genève (UNIGE)
-
 IPSAS*
-
 6 Hospice général (HG)
-
 IPSAS*
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 IPSAS*
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 IPSAS*
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 IFRS
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+IPSAS*
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 IPSAS*
-
 12 Fondation HBM Emma Kammacher
-
 IPSAS*
-
 13 Fondation HBM Jean Dutoit
-
 IPSAS*
-
 14 Fondation HBM Emile Dupont
-
 IPSAS*
-
 15 Fondation René et Kate Block
-
 IPSAS*
-
 Fondations de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
-
 IPSAS
-
-Société anonyme
+Sociétés anonymes(2)
 17 Palexpo SA
+IPSAS*
+18 Ports Francs et Entrepôts de Genève SA
 IPSAS* : IPSAS à l’exception des dérogations édictées par le Conseil d’Etat
 
-IPSAS*
+IFRS pour les PME (2)
 
 RSG
 
@@ -502,6 +387,13 @@ Entrée en vigueur
 
 01.04.2015
 
+24.02.2016
+
+02.03.2016
+
 Modifications :
 1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A, annexe II (ch. 33, 34, 35, 36. 37, 38);
 n.t. : 2, 6/2, 7/3b, annexe II (intitulé, barre de titre)
+2. n. : 7/1e, 7/1f, 7A, 13B, annexe III (ch. 18);
+n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
+a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
