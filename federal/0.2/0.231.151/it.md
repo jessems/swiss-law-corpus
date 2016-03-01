@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Trattato OMPI del 20 dicembre 1996 sul diritto d'autore (WCT) (con dich.)"
 short: "WCT"
 lang: "it"
-version: "2014-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20140402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20140402-it-pdf-a.pdf"
+version: "2016-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20160302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20160302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,21 +21,22 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 2 aprile 2014)
+(Stato 2 marzo 2016)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
 autori sulle loro opere letterarie e artistiche;
 riconoscendo la necessità di istituire nuove norme internazionali e chiarire l’interpretazione di talune norme esistenti, per risolvere in maniera adeguata le questioni
-attinenti ai recenti sviluppi economici, sociali, culturali e tecnologici,
+attinenti ai recenti sviluppi economici, sociali, culturali e tecnologici;
 riconoscendo quanto profondamente incidano sulla creazione e sull’utilizzazione
 delle opere letterarie e artistiche lo sviluppo e la convergenza delle tecnologie
-dell’informazione e della comunicazione,
+dell’informazione e della comunicazione;
 sottolineando l’importanza capitale che riveste la protezione del diritto d’autore in
-quanto incentivo alla creazione artistica e letteraria,
+quanto incentivo alla creazione artistica e letteraria;
 riconoscendo la necessità di un equilibrio fra i diritti degli autori e un superiore
 pubblico interesse, in particolare in materia di istruzione, ricerca e accesso all’informazione, quale si desume dalla Convenzione di Berna,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Rapporto con la Convenzione di Berna
@@ -49,8 +50,7 @@ incombono alle Parti contraenti in forza della Convenzione di Berna per la prote
 
 RU 2008 2503; FF 2006 3135
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. a del DF del 5 ott. 2008 (RU 2008 2497).
 3
@@ -100,9 +100,8 @@ Diritto di distribuzione
 1. Gli autori di opere letterarie e artistiche hanno il diritto esclusivo di autorizzare la
 messa a disposizione del pubblico delle loro opere originali o di copie delle stesse,
 mediante vendita o altra cessione dei diritti di proprietà.
-2. Nessuna disposizione del presente trattato pregiudica la facoltà delle Parti contraenti di determinare le eventuali condizioni in cui ha luogo l’esaurimento del diritto
-di cui al paragrafo 1 dopo la prima vendita o altra cessione dei diritti di proprietà
-dell’opera originale o di una copia della stessa con il consenso dell’autore.
+2. Nessuna disposizione del presente trattato pregiudica la facoltà delle Parti contraenti di determinare le eventuali condizioni in cui ha luogo l’esaurimento del
+diritto di cui al paragrafo 1 dopo la prima vendita o altra cessione dei diritti di proprietà dell’opera originale o di una copia della stessa con il consenso dell’autore.
 Art. 7
 
 Diritto di noleggio
@@ -119,7 +118,7 @@ ii.
 
 opere cinematografiche;
 
-Tratt. OMPI sul diritto d’autore
+Diritto d’autore. Tratt. OMPI
 
 0.231.151
 
@@ -230,7 +229,7 @@ impedire violazioni e mezzi che costituiscano un deterrente contro ulteriori vio
 
 4
 
-Tratt. OMPI sul diritto d’autore
+Diritto d’autore. Tratt. OMPI
 
 Art. 15
 1. a.
@@ -358,7 +357,7 @@ notifica indirizzata al direttore generale dell’OMPI. La denuncia avrà effett
 mesi dopo la data di ricevimento della notifica stessa.
 6
 
-Tratt. OMPI sul diritto d’autore
+Diritto d’autore. Tratt. OMPI
 
 Art. 24
 
@@ -425,7 +424,7 @@ distribuzione e del diritto di noleggio ai sensi degli articoli in questione, si
 
 RS 0.632.20, All. 1C
 
-Tratt. OMPI sul diritto d’autore
+Diritto d’autore. Tratt. OMPI
 
 0.231.151
 
@@ -461,7 +460,7 @@ trattato.
 
 Diritto d’autore
 
-Campo d’applicazione il 2 aprile 20145
+Campo d’applicazione il 2 marzo 20165
 Stati partecipanti
 
 Ratifica
@@ -470,6 +469,7 @@ Dichiarazione di
 successione (S)
 
 Albania
+Algeria
 Argentina
 Armenia
 Australia
@@ -483,6 +483,8 @@ Bosnia ed Erzegovina
 Botswana
 Bulgaria
 Burkina Faso
+Burundi
+Canada
 Ceca, Repubblica
 Cile
 Cinaa
@@ -504,11 +506,9 @@ Francia
 Gabon
 Georgia
 Germania
-Ghana
-Giamaica
-Giappone
 
 6 maggio
+31 ottobre
 19 novembre
 6 dicembre
 26 aprile
@@ -522,6 +522,8 @@ Giappone
 27 ottobre
 29 marzo
 19 luglio
+12 gennaio
+13 maggio
 10 ottobre
 11 aprile
 9 marzo
@@ -543,9 +545,6 @@ Giappone
 6 dicembre
 4 luglio
 14 dicembre
-18 agosto
-12 marzo
-6 giugno
 
 5
 
@@ -554,6 +553,7 @@ Giappone
 Entrata in vigore
 
 2005 A
+2013 A
 1999
 2004 A
 2007 A
@@ -567,6 +567,8 @@ Entrata in vigore
 2004 A
 2001 A
 1999
+2016 A
+2014
 2001 A
 2001
 2007 A
@@ -588,11 +590,9 @@ Entrata in vigore
 2001 A
 2001 A
 2009
-2006
-2002 A
-2000 A
 
 6 agosto
+31 gennaio
 6 marzo
 6 marzo
 26 luglio
@@ -606,6 +606,8 @@ Entrata in vigore
 27 gennaio
 6 marzo
 6 marzo
+12 aprile
+13 agosto
 6 marzo
 6 marzo
 9 giugno
@@ -627,15 +629,13 @@ Entrata in vigore
 6 marzo
 6 marzo
 14 marzo
-18 novembre
-12 giugno
-6 marzo
 
-Modifica e completa quelli in RU 2008 2503, 2009 2499, 2010 1455 e 2014 885.
+RU 2008 2503, 2009 2499, 2010 1455, 2014 885 e 2016 771.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2005
+2014
 2002
 2005
 2007
@@ -649,6 +649,8 @@ DFAE (www.dfae.admin.ch/trattati).
 2005
 2002
 2002
+2016
+2014
 2002
 2002
 2007
@@ -670,13 +672,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2002
 2002
 2010
-2006
-2002
-2002
 
 0.231.151
 
-Tratt. OMPI sul diritto d’autore
+Diritto d’autore. Tratt. OMPI
 
 Stati partecipanti
 
@@ -685,6 +684,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ghana
+Giamaica
+Giappone
 Giordania
 Grecia
 Guatemala
@@ -700,6 +702,8 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
+Malaysia
 Mali
 Malta
 Marocco
@@ -723,12 +727,10 @@ Saint Lucia
 Senegal
 Serbia
 Singapore
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti
-Svezia
 
+18 agosto
+12 marzo
+6 giugno
 27 gennaio
 14 dicembre
 4 novembre
@@ -744,6 +746,8 @@ Svezia
 18 giugno
 14 dicembre
 4 novembre
+24 novembre
+27 settembre
 24 gennaio
 14 dicembre
 20 aprile
@@ -767,14 +771,12 @@ Svezia
 18 febbraio
 13 marzo
 17 gennaio
-14 gennaio
-19 novembre
-14 dicembre
-14 settembre
-14 dicembre
 
 Entrata in vigore
 
+2006
+2002 A
+2000 A
 2004 A
 2009
 2002 A
@@ -790,6 +792,8 @@ Entrata in vigore
 2001 A
 2009
 2003 A
+2014 A
+2012 A
 2002 A
 2009 A
 2011 A
@@ -813,12 +817,10 @@ Entrata in vigore
 2002
 2003 A
 2005 A
-2000
-1999
-2009
-1999
-2009
 
+18 novembre
+12 giugno
+6 marzo
 27 aprile
 14 marzo
 4 febbraio
@@ -834,6 +836,8 @@ Entrata in vigore
 6 marzo
 14 marzo
 4 febbraio
+24 febbraio
+27 dicembre
 24 aprile
 14 marzo
 20 luglio
@@ -857,12 +861,10 @@ Entrata in vigore
 18 maggio
 13 giugno
 17 aprile
-6 marzo
-6 marzo
-14 marzo
-6 marzo
-14 marzo
 
+2006
+2002
+2002
 2004
 2010
 2003
@@ -878,6 +880,8 @@ Entrata in vigore
 2002
 2010
 2004
+2015
+2012
 2002
 2010
 2011
@@ -901,11 +905,6 @@ Entrata in vigore
 2002
 2003
 2005
-2002
-2002
-2010
-2002
-2010
 
 11
 
@@ -920,6 +919,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti
+Svezia
 Svizzera
 Tagikistan
 Togo
@@ -930,6 +934,11 @@ Ungheria
 Unione europea
 Uruguay
 
+14 gennaio
+19 novembre
+14 dicembre
+14 settembre
+14 dicembre
 31 marzo
 5 gennaio
 21 febbraio
@@ -942,12 +951,17 @@ Uruguay
 
 a
 
-Il trattato non s'applica a Macao.
-
 12
+
+Non si applica a Macao.
 
 Entrata in vigore
 
+2000
+1999
+2009
+1999
+2009
 2008
 2009 A
 2003
@@ -958,6 +972,11 @@ Entrata in vigore
 2009
 2009
 
+6 marzo
+6 marzo
+14 marzo
+6 marzo
+14 marzo
 1° luglio
 5 aprile
 21 maggio
@@ -968,6 +987,11 @@ Entrata in vigore
 14 marzo
 5 giugno
 
+2002
+2002
+2010
+2002
+2010
 2008
 2009
 2003

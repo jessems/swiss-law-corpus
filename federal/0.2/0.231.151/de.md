@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2014-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20140402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20140402-de-pdf-a.pdf"
+version: "2016-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20160302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20160302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 2. April 2014)
+(Stand am 2. März 2016)
 
 Die Vertragsparteien,
 in dem Wunsch, den Schutz der Rechte der Urheber an ihren Werken der Literatur
@@ -37,6 +37,7 @@ in Erkenntnis der Notwendigkeit, ein Gleichgewicht zwischen den Rechten der
 Urheber und dem umfassenderen öffentlichen Interesse, insbesondere Bildung,
 Forschung und Zugang zu Informationen, zu wahren, wie dies in der Berner Übereinkunft zum Ausdruck kommt,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Verhältnis zur Berner Übereinkunft
@@ -458,7 +459,7 @@ Vertrag gewährleistet.
 
 Urheberrecht
 
-Geltungsbereich am 2. April 20145
+Geltungsbereich am 2. März 20165
 Vertragsstaaten
 
 Ratifikation
@@ -468,6 +469,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Albanien
+Algerien
 Argentinien
 Armenien
 Aserbaidschan
@@ -480,8 +482,9 @@ Bosnien und Herzegowina
 Botsuana
 Bulgarien
 Burkina Faso
+Burundi
 Chile
-Chinaa
+China a
 Hongkong
 Costa Rica
 Dänemark
@@ -503,9 +506,12 @@ Honduras
 Indonesien
 Irland
 Italien
+Jamaika
 
 6. Mai
 2005 B
+31. Oktober
+2013 B
 19. November 1999
 6. Dezember 2004 B
 11. Januar
@@ -527,6 +533,8 @@ Italien
 2001 B
 19. Juli
 1999
+12. Januar
+2016 B
 11. April
 2001
 9. März
@@ -561,9 +569,13 @@ Italien
 1997
 14. Dezember 2009
 14. Dezember 2009
+12. März
+2002 B
 
 6. August
 2005
+31. Januar
+2014
 6. März
 2002
 6. März
@@ -586,6 +598,8 @@ Italien
 2002
 6. März
 2002
+12. April
+2016
 6. März
 2002
 9. Juni
@@ -631,12 +645,14 @@ Italien
 2010
 14. März
 2010
+12. Juni
+2002
 
 5
 
 10
 
-AS 2008 2503, 2009 2499, 2010 1455 und 2014 885.
+AS 2008 2503, 2009 2499, 2010 1455, 2014 885, 2016 771.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -652,9 +668,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Jamaika
 Japan
 Jordanien
+Kanada
 Kasachstan
 Katar
 Kirgisistan
@@ -665,6 +681,8 @@ Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Madagaskar
+Malaysia
 Mali
 Malta
 Marokko
@@ -695,12 +713,12 @@ Slowenien
 Spanien
 St. Lucia
 
-12. März
-2002 B
 6. Juni
 2000 B
 27. Januar
 2004 B
+13. Mai
+2014
 12. August
 2004
 28. Juli
@@ -718,6 +736,8 @@ St. Lucia
 18. Juni
 2001 B
 14. Dezember 2009
+24. November 2014 B
+27. September 2012 B
 24. Januar
 2002 B
 14. Dezember 2009 B
@@ -763,12 +783,12 @@ St. Lucia
 14. Dezember 2009
 24. November 1999 B
 
-12. Juni
-2002
 6. März
 2002
 27. April
 2004
+13. August
+2014
 12. November 2004
 28. Oktober
 2005
@@ -788,6 +808,9 @@ St. Lucia
 2002
 14. März
 2010
+24. Februar
+2015
+27. Dezember 2012
 24. April
 2002
 14. März
@@ -845,7 +868,6 @@ St. Lucia
 2010
 6. März
 2002
-
 11
 
 0.231.151
@@ -916,8 +938,6 @@ Zypern
 2010
 4. November 2003
 
-a
+a Dieser Vertrag gilt nicht für Macau.
 
 12
-
-Dieser Vertag gilt nicht für Macau.

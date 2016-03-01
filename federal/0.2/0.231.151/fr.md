@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Traité de l'OMPI du 20 décembre 1996 sur le droit d'auteur (WCT) (avec décl.)"
 short: "WCT"
 lang: "fr"
-version: "2014-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20140402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20140402-fr-pdf-a.pdf"
+version: "2016-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20160302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20160302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 2 avril 2014)
+(Etat le 2 mars 2016)
 
 Les Parties contractantes,
 désireuses de développer et d’assurer la protection des droits des auteurs sur leurs
@@ -36,6 +36,7 @@ reconnaissant la nécessité de maintenir un équilibre entre les droits des aut
 l’intérêt public général, notamment en matière d’enseignement, de recherche et
 d’accès à l’information, telle qu’elle ressort de la Convention de Berne,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Rapports avec la Convention de Berne
@@ -48,7 +49,6 @@ autre traité.
 2. Aucune disposition du présent traité n’emporte dérogation aux obligations qu’ont
 les Parties contractantes les unes à l’égard des autres en vertu de la Convention de
 Berne pour la protection des œuvres littéraires et artistiques.
-
 RO 2008 2503; FF 2006 3263
 1
 Art. 1 al. 1 let. a de l’AF du 5 oct. 2007 (RO 2008 2497).
@@ -120,9 +120,9 @@ ii.
 
 d’œuvres cinématographiques, et
 
-0.231.151
+Droit d’auteur. Tr. de l’OMPI
 
-Tr. de l’OMPI
+0.231.151
 
 iii. d’œuvres incorporées dans des phonogrammes telles que définies dans la
 législation nationale des Parties contractantes,
@@ -232,12 +232,12 @@ propres à éviter toute atteinte ultérieure.
 
 4
 
-0.231.151
-
-Tr. de l’OMPI
+Droit d’auteur. Tr. de l’OMPI
 
 Art. 15
 1. a.
+
+0.231.151
 
 Assemblée
 Les Parties contractantes ont une Assemblée.
@@ -253,9 +253,8 @@ Les dépenses de chaque délégation sont supportées par la Partie contractante
 qui l’a désignée. L’Assemblée peut demander à l’Organisation Mondiale de
 la Propriété Intellectuelle (ci-après dénommée «OMPI») d’accorder une
 assistance financière pour faciliter la participation de délégations des Parties
-contractantes qui sont considérées comme des pays en développement
-conformément à la pratique établie de l’Assemblée générale des Nations
-Unies ou qui sont des pays en transition vers une économie de marché.
+contractantes qui sont considérées comme des pays en développement conformément à la pratique établie de l’Assemblée générale des Nations Unies
+ou qui sont des pays en transition vers une économie de marché.
 
 2. a.
 
@@ -366,11 +365,11 @@ Toute Partie contractante peut dénoncer le présent traité par une notificatio
 laquelle le directeur général a reçu la notification.
 6
 
-0.231.151
-
-Tr. de l’OMPI
+Droit d’auteur. Tr. de l’OMPI
 
 Art. 24
+
+0.231.151
 
 Langues du traité
 
@@ -401,38 +400,42 @@ Déclarations communes
 Concernant l’art. 1, al. 4
 Le droit de reproduction énoncé à l’art. 9 de la Convention de Berne et les exceptions dont il peut être assorti s’appliquent pleinement dans l’environnement numérique, en particulier à l’utilisation des œuvres sous forme numérique. Il est entendu
 que le stockage d’une œuvre protégée sous forme numérique sur un support électronique constitue une reproduction au sens de l’art. 9 de la Convention de Berne.
+
 Concernant l’art. 3
 Il est entendu que, aux fins de l’art. 3 du présent traité, l’expression «pays de
 l’Union» qui figure dans les art. 2 à 6 de la Convention de Berne désigne une Partie
 contractante du présent traité, pour ce qui est d’appliquer ces articles de la Convention de Berne à la protection prévue dans le présent traité. Il est aussi entendu que
 l’expression «pays étranger à l’Union» qui figure dans ces articles de la Convention
-de Berne désigne, dans les mêmes circonstances, un pays qui n’est pas Partie
-contractante du présent traité, et que les mots «la présente Convention» qui figurent
-aux art. 2, al. 8, art. 2bis, al. 2, et art. 3, 4 et 5 de la Convention de Berne désignent la
+de Berne désigne, dans les mêmes circonstances, un pays qui n’est pas Partie contractante du présent traité, et que les mots «la présente Convention» qui figurent aux
+art. 2, al. 8, art. 2bis, al. 2, et art. 3, 4 et 5 de la Convention de Berne désignent la
 Convention de Berne et le présent traité. Enfin, il est entendu que dans les art. 3 à 6
 de la convention les mots «ressortissant à l’un des pays de l’Union» désignent,
 lorsque ces articles sont appliqués au présent traité, en ce qui concerne une organisation intergouvernementale qui est Partie contractante du présent traité, un ressortissant d’un des pays qui est membre de cette organisation.
+
 Concernant l’art. 4
 L’étendue de la protection prévue pour les programmes d’ordinateur au titre de
 l’art. 4 du présent traité, compte tenu de l’art. 2, est compatible avec l’art. 2 de la
 Convention de Berne et concorde avec les dispositions pertinentes de l’Accord sur
 les ADPIC3.
+
 Concernant l’art. 5
 L’étendue de la protection prévue pour les compilations de données (bases de données) au titre de l’art. 5 du présent traité, compte tenu de l’art. 2, est compatible avec
 l’art. 2 de la Convention de Berne et concorde avec les dispositions pertinentes de
 l’Accord sur les ADPIC.
-Concernant les art. 6 et 7
-Aux fins de ces articles, les expressions «exemplaires» et «original et exemplaires»,
-dans le contexte du droit de distribution et du droit de location prévus par ces articles, désignent exclusivement les exemplaires fixés qui peuvent être mis en circulation en tant qu’objets tangibles.
+
 3
 
 8
 
 RS 0.632.20, Annexe 1C
 
-Tr. de l’OMPI
+Droit d’auteur. Tr. de l’OMPI
 
 0.231.151
+
+Concernant les art. 6 et 7
+Aux fins de ces articles, les expressions «exemplaires» et «original et exemplaires»,
+dans le contexte du droit de distribution et du droit de location prévus par ces articles, désignent exclusivement les exemplaires fixés qui peuvent être mis en circulation en tant qu’objets tangibles.
 
 Concernant l’art. 7
 Il est entendu que l’obligation prévue à l’art. 7, al. 1 ne consiste pas à exiger d’une
@@ -440,11 +443,13 @@ Partie contractante qu’elle prévoie un droit exclusif de location commerciale
 les auteurs qui, en vertu de la législation de cette Partie contractante, ne jouissent pas
 de droits sur les phonogrammes. Il est entendu que cette obligation est compatible
 avec l’art. 14, al. 4 de l’Accord sur les ADPIC.
+
 Concernant l’art. 8
 Il est entendu que la simple fourniture d’installations destinées à permettre ou à
 réaliser une communication ne constitue pas une communication au public au sens
 du présent traité ou de la Convention de Berne. Il est entendu en outre que rien, dans
 l’art. 8, n’interdit à une Partie contractante d’appliquer l’art. 11bis, al. 2.
+
 Concernant l’art. 10
 Il est entendu que les dispositions de l’art. 10 permettent aux Parties contractantes de
 maintenir et d’étendre de manière adéquate dans l’environnement numérique les
@@ -453,6 +458,7 @@ concevoir de nouvelles exceptions et limitations qui soient appropriées dans
 l’environnement des réseaux numériques.
 Il est aussi entendu que l’art. 10, al. 2 ne réduit ni n’étend le champ d’application des
 limitations et exceptions permises par la Convention de Berne.
+
 Concernant l’art. 12
 Il est entendu que l’expression «atteinte à un droit prévu par le présent traité ou la
 Convention de Berne» vise aussi bien les droits exclusifs que les droits à rémunération.
@@ -468,7 +474,7 @@ jouissance des droits reconnus par le présent traité.
 
 Droit d’auteur
 
-Champ d’application le 2 avril 20144
+Champ d’application le 2 mars 20164
 Etats parties
 
 Ratification
@@ -477,6 +483,7 @@ Déclaration de
 succession (S)
 
 Albanie
+Algérie
 Allemagne
 Argentine
 Arménie
@@ -491,8 +498,10 @@ Bosnie et Herzégovine
 Botswana
 Bulgarie
 Burkina Faso
+Burundi
+Canada
 Chili
-Chinea
+Chine a
 Hong Kong
 Chypre
 Colombie
@@ -511,11 +520,9 @@ France
 Gabon
 Géorgie
 Ghana
-Grèce
-Guatemala
-Guinée
 
 6 mai
+31 octobre
 14 décembre
 19 novembre
 6 décembre
@@ -530,6 +537,8 @@ Guinée
 27 octobre
 29 mars
 19 juillet
+12 janvier
+13 mai
 11 avril
 9 mars
 23 septembre
@@ -550,9 +559,6 @@ Guinée
 6 décembre
 4 juillet
 18 août
-14 décembre
-4 novembre
-25 février
 
 4
 
@@ -561,6 +567,7 @@ Guinée
 Entrée en vigueur
 
 2005 A
+2013 A
 2009
 1999
 2004 A
@@ -575,6 +582,8 @@ Entrée en vigueur
 2004 A
 2001 A
 1999
+2016 A
+2014
 2001
 2007 A
 2008
@@ -595,11 +604,9 @@ Entrée en vigueur
 2001 A
 2001 A
 2006
-2009
-2002 A
-2002 A
 
 6 août
+31 janvier
 14 mars
 6 mars
 6 mars
@@ -614,6 +621,8 @@ Entrée en vigueur
 27 janvier
 6 mars
 6 mars
+12 avril
+13 août
 6 mars
 9 juin
 1er octobre
@@ -634,11 +643,9 @@ Entrée en vigueur
 6 mars
 6 mars
 18 novembre
-14 mars
-4 février
-25 mai
 
 2005
+2014
 2010
 2002
 2005
@@ -653,6 +660,8 @@ Entrée en vigueur
 2005
 2002
 2002
+2016
+2014
 2002
 2007
 2008
@@ -673,17 +682,14 @@ Entrée en vigueur
 2002
 2002
 2006
-2010
-2003
-2002
 
-RO 2008 2503, 2009 2499, 2010 1455, 2014 885.
+RO 2008 2503, 2009 2499, 2010 1455, 2014 885, 2016 771.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.231.151
 
-Tr. de l’OMPI
+Droit d’auteur. Tr. de l’OMPI
 
 Etats parties
 
@@ -692,6 +698,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Grèce
+Guatemala
+Guinée
 Honduras
 Hongrie
 Indonésie
@@ -707,6 +716,8 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
+Malaisie
 Mali
 Malte
 Maroc
@@ -730,12 +741,10 @@ Roumanie
 Royaume-Uni
 Russie
 Sainte-Lucie
-Sénégal
-Serbie
-Singapour
-Slovaquie
-Slovénie
 
+14 décembre
+4 novembre
+25 février
 20 février
 27 novembre
 5 juin
@@ -751,6 +760,8 @@ Slovénie
 18 juin
 14 décembre
 4 novembre
+24 novembre
+27 septembre
 24 janvier
 14 décembre
 20 avril
@@ -774,14 +785,12 @@ Slovénie
 14 décembre
 5 novembre
 24 novembre
-18 février
-13 mars
-17 janvier
-14 janvier
-19 novembre
 
 Entrée en vigueur
 
+2009
+2002 A
+2002 A
 2002 A
 1998
 1997
@@ -797,6 +806,8 @@ Entrée en vigueur
 2001 A
 2009
 2003 A
+2014 A
+2012 A
 2002 A
 2009 A
 2011 A
@@ -820,12 +831,10 @@ Entrée en vigueur
 2009
 2008 A
 1999 A
-2002
-2003 A
-2005 A
-2000
-1999
 
+14 mars
+4 février
+25 mai
 20 mai
 6 mars
 6 mars
@@ -841,6 +850,8 @@ Entrée en vigueur
 6 mars
 14 mars
 4 février
+24 février
+27 décembre
 24 avril
 14 mars
 20 juillet
@@ -864,12 +875,10 @@ Entrée en vigueur
 14 mars
 5 février
 6 mars
-18 mai
-13 juin
-17 avril
-6 mars
-6 mars
 
+2010
+2003
+2002
 2002
 2002
 2002
@@ -885,6 +894,8 @@ Entrée en vigueur
 2002
 2010
 2004
+2015
+2012
 2002
 2010
 2011
@@ -908,11 +919,6 @@ Entrée en vigueur
 2010
 2009
 2002
-2002
-2003
-2005
-2002
-2002
 
 11
 
@@ -927,6 +933,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sénégal
+Serbie
+Singapour
+Slovaquie
+Slovénie
 Suède
 Suisse
 Tadjikistan
@@ -937,6 +948,11 @@ Ukraine
 Union européenne
 Uruguay
 
+18 février
+13 mars
+17 janvier
+14 janvier
+19 novembre
 14 décembre
 31 mars
 5 janvier
@@ -955,6 +971,11 @@ Le traité ne s’applique pas à Macao.
 
 Entrée en vigueur
 
+2002
+2003 A
+2005 A
+2000
+1999
 2009
 2008
 2009 A
@@ -965,6 +986,11 @@ Entrée en vigueur
 2009
 2009
 
+18 mai
+13 juin
+17 avril
+6 mars
+6 mars
 14 mars
 1er juillet
 5 avril
@@ -975,6 +1001,11 @@ Entrée en vigueur
 14 mars
 5 juin
 
+2002
+2003
+2005
+2002
+2002
 2010
 2008
 2009
