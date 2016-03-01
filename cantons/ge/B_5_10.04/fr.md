@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/173810/fr"
+version: "2016-03-02"
+source: "https://www.lexfind.ch/tolv/173812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’étud
 vu le règlement concernant la reconnaissance des diplômes d’enseignement pour les écoles de maturité, du 4 juin 1998;
 vu la loi sur l'instruction publique, du 17 septembre 2015 (ci-après : la loi sur l’instruction publique), en particulier ses articles 122 à 147; (42)
 vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers (21), du 21 décembre
-1973 (ci-après : la loi sur le traitement);
-vu le règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire, du 30 août 2000,
+1973 (ci-après : la loi sur le traitement),
 arrête :
 
 Titre I Dispositions générales
@@ -75,16 +74,15 @@ Chapitre II Conditions générales de travail
 Art. 1B (20) Autorité compétente
 1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (18) (ci-après : département) est l'autorité compétente pour la catégorie
 des fonctionnaires sous sa responsabilité.
-2 La directrice ou le directeur de l'établissement scolaire de rattachement est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L'engagement et
-l'augmentation du taux d'activité peuvent être soumis à l'accord du secrétaire général ou de la secrétaire générale par la conseillère ou le conseiller d'Etat chargé du département.
+2 La direction générale concernée est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L'engagement et l'augmentation du taux d'activité peuvent
+être soumis à l'accord de la secrétaire générale ou du secrétaire général par la conseillère ou le conseiller d'Etat chargé du département.(43)
 3 Demeurent réservées :
 a) les compétences spécifiques prévues par le règlement;
 b) la décision de retrait du droit d'enseigner pour une durée limitée, conformément à l'article 12B de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du
 18 février 1993, de la compétence du Conseil d'Etat dans les cas où celui-ci prononce la révocation, et de celle de la conseillère ou du conseiller d'Etat chargé du département
 dans les autres cas.
-4 L'autorité compétente agit d'entente avec le service des ressources humaines de la direction générale compétente. En cas de divergences entre l'autorité de décision et le service des
-ressources humaines de la direction générale compétente, ou entre la conseillère ou le conseiller d'Etat chargé du département et l'office du personnel de l'Etat, l'autorité supérieure
-tranche.(37)
+4 L'autorité compétente agit d'entente avec la direction des ressources humaines du département. En cas de divergences entre l'autorité de décision et la direction des ressources
+humaines du département, ou entre la conseillère ou le conseiller d'Etat chargé du département et l'office du personnel de l'Etat, l'autorité supérieure tranche. (43)
 Art. 2 Organisation du travail
 1 L'organisation de l’enseignement doit être conçue de telle sorte qu’elle assure des conditions de travail satisfaisantes aux membres du corps enseignant et leur permette de faire
 valoir leur personnalité, leurs aptitudes professionnelles et leurs facultés d’initiative. Des mesures en vue de l'intégration de personnes handicapées font l'objet d'une attention
@@ -98,11 +96,11 @@ Art. 5 Etat de santé
 2 Les membres du corps enseignant sont soumis, avant leur engagement, à un examen médical pratiqué sous la responsabilité du médecin-conseil de l’Etat. Ils peuvent en tout temps,
 après leur engagement, être soumis à un examen semblable.(37)
 3 Le médecin-conseil remet à l’intéressé, au département, à la directrice ou au directeur intéressé ainsi qu’à la caisse de prévoyance, une attestation d’aptitude, d’aptitude sous
-
 conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.(37)
 4 Les maladies professionnelles de caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire. (37)
-Art. 5A (37) Condition d'engagement
-Les membres du corps enseignant doivent apporter la preuve de leur bonne réputation et fournir un extrait de casier judiciaire avant tout engagement.
+
+Art. 5A (43) Conditions de réputation et extrait des casiers judiciaires
+Les membres du corps enseignant doivent apporter la preuve de leur bonne réputation et fournir un extrait des casiers judiciaires avant tout engagement.
 Art. 6 (32) Cahiers des charges
 1 Les activités et responsabilités des membres du corps enseignant sont décrites dans des cahiers des charges.
 2 Ces cahiers des charges sont négociés paritairement dans le cadre de la commission définie au titre XI, articles 160 à 164.
@@ -117,8 +115,8 @@ Art. 7A (32) Durée du travail et horaire réglementaire des maîtresses et maî
 1 Le temps de travail en présence des élèves est de 24 heures hebdomadaires pleines, pour un temps plein, durant les 38,5 semaines d'enseignement. Les heures de présence pour
 les postes à temps partiel sont proportionnelles à celles des postes à temps complet. Les temps d'accueil, les périodes d'enseignement et la surveillance des récréations sont compris
 dans ces 24 heures hebdomadaires.
-2 Le personnel enseignant ayant statut de fonctionnaire ou de maîtresse et maître stabilisé dans l'enseignement primaire peut bénéficier, dès l'âge de 57 ans, d'une décharge
-correspondant à une demi-journée de travail tous les 15 jours.
+2 Le personnel enseignant ayant statut de fonctionnaire dans l'enseignement primaire peut bénéficier, dès l'âge de 57 ans, d'une décharge correspondant à une demi-journée de travail
+tous les 15 jours.(43)
 3 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître.
 4 Les modalités de cette décharge sont fixées d'entente avec la direction de l'enseignement primaire, en tenant compte des nécessités de l'enseignement.
 Art. 7B (32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement secondaire I et II
@@ -136,18 +134,19 @@ c) de 12,5 périodes à 14,5 périodes – poste à 63% du temps plein;
 d) de 9,5 périodes à 11,5 périodes – poste à 50% du temps plein. (b)
 5 La moyenne de carrière, calculée dès le premier engagement d'un poste, correspond aux moyennes suivantes pour les maîtresses et maîtres jusqu'à 60 ans :
 a) de 22 périodes pour le poste complet;
-b) de 17,5 périodes pour le poste à 80% du temps plein;
+b) de 17,50 périodes pour le poste à 80% du temps plein;
 c) de 14 périodes pour le poste à 63% du temps plein;
-d) de 11 périodes pour le poste à 50% du temps plein.
+d) de 11 périodes pour le poste à 50% du temps plein. (43)
 6 La moyenne de carrière, calculée dès le premier engagement d'un poste et jusqu'à l'âge légal de la retraite, correspond aux moyennes suivantes pour les maîtresses et maîtres dès
 l'âge de 60 ans :
 a) de 21 périodes pour le poste complet;
 b) de 16,5 périodes pour le poste à 80% du temps plein;
 c) de 13,5 périodes pour le poste à 63% du temps plein;
 d) de 10,5 périodes pour le poste à 50% du temps plein. (b)
-7 Les postes sont calculés aux 10 es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée comme suit :
+7 Les postes sont calculés aux 100 es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée comme suit :
 a) la fourchette d'un poste à temps partiel peut être dépassée d'une demi‑période au maximum; au-delà de cette limite, le taux d'activité est augmenté;
-b) la fourchette d'un poste à temps complet peut être dépassée d'une période au maximum; le dépassement est résorbé l'année suivante.
+b) la fourchette d'un poste à temps complet peut être dépassée d'une période au maximum; le dépassement est résorbé l'année suivante, sauf exception au-dessous de la
+moyenne du poste.(43)
 8 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à temps complet est de 34 périodes. La gestion du poste s'effectue comme
 celle de maîtresse ou maître d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34.
 9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue aux alinéas 5 et 6, est égale à zéro au minimum tous les 5 ans et au moment du départ à la
@@ -159,8 +158,7 @@ Les heures de présence pour les postes à temps partiel sont proportionnelles �
 des récréations sont compris dans ces 24 heures hebdomadaires.
 2 Etant donné les spécificités de l'enseignement spécialisé dans les centres médico-pédagogiques, la durée de travail est définie en référence à l'alinéa 1 par une directive négociée
 entre les organisations représentatives du personnel et le département.
-3 Le personnel enseignant ayant statut de fonctionnaire ou de maîtresse et maître stabilisé peut bénéficier, dès l'âge de 57 ans, d'une décharge correspondant à une demi-journée de
-travail tous les 15 jours.
+3 Le personnel enseignant ayant statut de fonctionnaire peut bénéficier, dès l'âge de 57 ans, d'une décharge correspondant à une demi-journée de travail tous les 15 jours. (43)
 4 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître.
 5 Les modalités de cette décharge sont fixées d'entente avec la direction générale de l'office médico-pédagogique, en tenant compte des nécessités de l'enseignement spécialisé.
 Art. 8 (32)
@@ -182,8 +180,8 @@ traitement, après entente entre les départements, les institutions intéressé
 entraînés pour l’école par ces travaux.
 Art. 11 Personnel enseignant à temps partiel
 Les membres du corps enseignant occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs
-
 de service.
+
 Art. 12(35) Exercice d’un mandat électif
 1 Les membres du corps enseignant ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
@@ -265,9 +263,9 @@ Art. 21A Utilisation du téléphone et des ressources informatiques (19)
 communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(19)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
-
 décence.
 3 Toute propagande politique ou religieuse est interdite.
+
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
@@ -285,7 +283,7 @@ Art. 24 Obligation de garder le secret
 loi sur l’information du public, l’accès aux documents et la protection des données personnelles(21), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. L'obligation de
 garder le secret subsiste après la cessation des rapports de service.
 2 Les membres du corps enseignant qui sont cités à comparaître dans un procès civil, pénal ou administratif pour être entendus comme témoins sur les constatations qu’ils ont pu faire
-en raison de leurs fonctions ou au cours de leur service, doivent donner sans retard connaissance de la citation à la conseillère ou au conseiller d’Etat chargé du département, en
+en raison de leurs fonctions ou au cours de leur service doivent donner sans retard connaissance de la citation à la conseillère ou au conseiller d’Etat chargé du département, en
 demandant l’autorisation de témoigner.
 
 Chapitre IV Vacances
@@ -468,9 +466,9 @@ Art. 36 Compensation – créance
 L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel enseignant que dans la mesure où le traitement est saisissable; toutefois, les créances
 dérivant d’un dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 37 Service obligatoire
-
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoire, le membre du personnel enseignant de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
+
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l'école de recrue ou le service civil de remplacement.
 3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
 subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
@@ -483,7 +481,7 @@ Art. 39 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel enseignant contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur
 l’assurance-accidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel enseignant.
-3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981 et, le cas échéant, par le règlement concernant les prestations complémentaires
+3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
 aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
 Chapitre IX Entretien de service, interdiction de mettre fin aux rapports de service, proposition de
@@ -509,20 +507,19 @@ Art. 40B(7) Proposition de réintégration faite par l'autorité de recours
 1 Lorsque l'autorité de recours retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, elle peut proposer à l'autorité compétente
 la réintégration.
 2 En cas de décision négative de l'autorité compétente, l'autorité de recours fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier
-traitement brut, à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois.
+traitement brut, à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois.(43)
 3 L'autorité compétente ne peut refuser la réintégration lorsque l'autorité de recours a constaté l'absence de violation des devoirs de service ou de fonction.
 Art. 41 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 
 Titre II Dispositions relatives aux fonctionnaires
-Chapitre I Définition, nomination, le cas échéant stabilisation, affectation
-Art. 42(11) Fonctionnaire
-Est un fonctionnaire une maîtresse ou un maître qui est au bénéfice d'une nomination, ou, le cas échéant, d'une stabilisation de la conseillère ou du conseiller d'Etat chargé du
-département.
-Art. 43(11) Autorité de nomination, le cas échéant de stabilisation
-La nomination, le cas échéant, la stabilisation, sont du ressort de la conseillère ou du conseiller d'Etat chargé du département qui agit d'entente avec l'office du personnel de l'Etat.
-Art. 44(37) Nature de l’engagement
-La nomination, le cas échéant la stabilisation, sont des actes administratifs soumis à l’accord de l’intéressé.
+Chapitre I(43) Définition, nomination, affectation
+Art. 42(43) Fonctionnaire
+Est un fonctionnaire une maîtresse ou un maître qui est au bénéfice d'une nomination de la conseillère ou du conseiller d'Etat chargé du département.
+Art. 43(43) Autorité de nomination
+La nomination est du ressort de la conseillère ou du conseiller d'Etat chargé du département qui agit d'entente avec l'office du personnel de l'Etat.
+Art. 44(43) Nature de l’engagement
+La nomination est un acte administratif soumis à l’accord de l’intéressée ou l'intéressé.
 Art. 45 Conditions
 Peut être nommée fonctionnaire toute personne qui remplit les conditions suivantes :
 a) avoir satisfait aux dispositions légales et réglementaires relatives à la formation pédagogique des maîtresses et maîtres;
@@ -531,9 +528,9 @@ c) être occupée à 50% au moins de l’horaire normal de travail, sauf dans de
 Art. 46(37) Procédure
 1 En principe, la nomination intervient après 2 années passées au service du département. Dans l'enseignement secondaire, elle intervient de surcroît une année scolaire après
 l'obtention du titre professionnel requis, acquis en emploi.
-2 La conseillère ou le conseiller d'Etat chargé du département adresse, s’il y a lieu, une lettre de nomination, le cas échéant, de stabilisation à l'intéressée ou l’intéressé.
+2 La conseillère ou le conseiller d'Etat chargé du département adresse, s’il y a lieu, une lettre de nomination à l'intéressée ou l’intéressé. (43)
 Art. 47(11) Lettre de nomination
-1 La lettre de nomination, le cas échéant de stabilisation, mentionne notamment :
+1 La lettre de nomination mentionne notamment : (43)
 a) la fonction occupée par le fonctionnaire;
 b) le taux d'activité;
 c) la classe et le traitement initial;
@@ -547,13 +544,13 @@ enseignant ont lieu.
 disposition.
 3 La date de l’entretien est arrêtée au moins 2 semaines à l’avance. A cette occasion, la formule et le guide y relatifs parviennent au collaborateur.
 4 La formule d’entretien est signée par les deux parties. Les divergences éventuelles peuvent y figurer ou faire l’objet d’une note rédigée par l’intéressé.
-
 5 Un recours auprès de l’autorité hiérarchique supérieure est ouvert. Le membre du personnel enseignant peut se faire accompagner d’une personne de son choix.
 Art. 49 Affectation
-1 La lettre de nomination, le cas échéant de stabilisation, ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre
-école ou, le cas échéant, dans un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire non HES) que celui pour lequel il a été nommé ou, le cas échéant, stabilisé.
-En principe, un changement d'affectation ne peut entraîner de diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la
-résiliation des rapports de service pour motif fondé au sens de l'article 141, alinéa 3, de la loi sur l'instruction publique. (42)
+
+1 La lettre de nomination ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre école ou, le cas échéant, dans
+un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire non HES) que celui pour lequel il a été nommé. En principe, un changement d'affectation ne peut entraîner
+de diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens
+de l'article 141, alinéa 3, de la loi sur l'instruction publique. (43)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II Mise au concours des fonctions permanentes
@@ -569,17 +566,12 @@ personnes qui auront connaissance de ces résultats.
 4 Chaque candidat soumis aux tests ou expertises visés à l’alinéa 2 reçoit copie des résultats et des éventuels commentaires ou analyses de ceux-ci.
 5 Les documents et renseignements obtenus sur les candidats en application de l’alinéa 2 sont détruits à la fin de la procédure d’engagement, sauf accord explicite contraire de la
 personne concernée. Une éventuelle conservation ne saurait excéder 1 an pour un candidat non retenu.
-Art. 51 Formation générale dans l'enseignement secondaire (10)
-1 Une commission de 5 membres nommés par le département préavise les titres des candidates et candidats. Elle doit comprendre au moins la directrice ou le directeur, une
-représentante ou un représentant des associations de parents et une représentante ou un représentant de l'association représentative du corps enseignant, désigné par l’association
-professionnelle de l’école concernée.(37)
-2 Les commissaires, à l’exception de la représentante ou du représentant du corps enseignant, se prononcent, en outre, chacun dans son domaine de compétence, sur les aptitudes
-personnelles et pédagogiques de la candidate ou du candidat envisageant une carrière de maîtresse ou maître. La représentante ou le représentant du corps enseignant veille au
-déroulement régulier de la procédure et vérifie que la candidate ou le candidat est titulaire des titres exigés. (37)
-Art. 51A(10) Formation professionnelle dans l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles
-1 Une commission de 5 membres nommés par la direction générale émet un préavis sur les aptitudes professionnelles et pédagogiques de la candidate ou du candidat à la nomination.
-Elle doit comprendre au moins la directrice ou le directeur de l’école, une représentante ou un représentant du corps enseignant désigné par les associations professionnelles
-concernées de l’école et un expert du domaine d’enseignement extérieur aux écoles. La commission comprend si possible au moins une personne du sexe sous-représenté.
+Art. 51(43)
+Art. 51A(10) Nomination des enseignants professionnels (43)
+1 Une commission réunie par la direction du centre de formation professionnelle, d'entente avec la direction générale, émet un préavis sur les aptitudes professionnelles et
+pédagogiques de la candidate ou du candidat à la nomination. Elle doit comprendre au moins la directrice ou le directeur du centre, le cas échéant la directrice ou le directeur de l'école,
+une représentante ou un représentant du corps enseignant désigné par les associations professionnelles concernées de l'école et un expert du domaine d'enseignement extérieur aux
+écoles. La commission comprend si possible au moins une personne du sexe sous-représenté.(43)
 2 La représentante ou le représentant du corps enseignant veille en particulier au déroulement régulier de la procédure et vérifie si la candidate ou le candidat est titulaire des titres
 exigés.
 Art. 51B(17)
@@ -619,10 +611,10 @@ a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec s
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction;
-c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé :
+c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé :
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
-5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
+5° la révocation, notamment en cas de violations incompatibles avec la mission éducative. (43)
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 3 mois pour la fin d'un mois.
 Art. 57(7) Procédure pour sanctions disciplinaires
@@ -640,6 +632,7 @@ visées à l'article 142, alinéa 1, lettre c, de la loi sur l’instruction pub
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
+
 Art. 58(7) Suspension provisoire
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
@@ -664,7 +657,7 @@ La mise à la retraite fait l'objet d'une lettre de la conseillère ou du consei
 Art. 62(7) Suppression d'un poste
 1 En cas de diminution des possibilités d'enseignement dans une discipline, le département prend en charge les frais de recyclage qu'il impose à la maîtresse ou au maître.
 2 Lorsque, pour des motifs de réorganisation ou de restructuration d'un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel
-enseignant nommé ou stabilisé est supprimé, le Conseil d'Etat peut résilier les rapports de service.
+enseignant nommé est supprimé, le Conseil d'Etat peut résilier les rapports de service.(43)
 3 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel enseignant un autre poste correspondant à ses capacités.
 4 Le membre du personnel enseignant est entendu.
 5 En cas de résiliation, le membre du personnel enseignant reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de
@@ -715,7 +708,6 @@ décision sur recours ouvre la voie de recours à la chambre administrative de l
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre III Dispositions relatives aux chargées et chargés d’enseignement
-
 Chapitre I Définition, engagement, affectation
 Art. 66 Chargée et chargé d’enseignement
 Est une chargée ou un chargé d'enseignement la maîtresse ou le maître au bénéfice de tous les titres requis pour l'enseignement et, dans l'enseignement professionnel, de l'expérience
@@ -723,12 +715,10 @@ professionnelle exigée :
 1° qui est en période probatoire en vue d'une nomination;
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
+
 4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
 Art. 67(27) Autorité d’engagement
-1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort :
-a) de la direction générale dans l’enseignement primaire;
-b) de la direction d’établissement scolaire dans l’enseignement secondaire et dans l'enseignement professionnel supérieur;
-c) de la direction générale de l'office médico-pédagogique dans l'enseignement spécialisé.
+1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
 Art. 67A(20) Inscription avant engagement – formation professionnelle
 Lorsqu’une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
@@ -742,13 +732,17 @@ Art. 70 Contrat
 2 La lettre d’engagement mentionne notamment :
 a) la délégation de compétence du département à l’autorité d’engagement; (37)
 b) l’engagement en qualité de chargée ou chargé d'enseignement;
-c) la durée de l’engagement qui correspond, en principe, à une année scolaire ou à une période inférieure dûment précisée;
+c) le fait que l’engagement est de durée indéterminée. Exceptionnellement, le contrat peut être de durée déterminée. Dans ce cas, l’engagement correspond à une période
+dûment précisée, d’une année scolaire au maximum;(43)
 d) l’indication du traitement;
-e) les conditions de renouvellement ou de non-renouvellement de l’engagement;
+e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance, sous réserve de l’article 76;
 f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
+
+(43)
+
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève. (37)
-3 Le renouvellement éventuel de l’engagement n’implique pas la nécessité de confier à la chargée ou au chargé d’enseignement le même nombre de périodes hebdomadaires que
-précédemment.(37)
+3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend prioritairement des besoins de l’administration et n’est pas nécessairement
+identique d’une année scolaire à l’autre.(43)
 Art. 71 Affectation
 La lettre d’engagement de la chargée ou du chargé d’enseignement ne limite pas le droit du département de lui confier une fonction ou un enseignement dans une autre école ou, le
 cas échéant, un autre ordre d’enseignement que celui pour lequel il a été engagé.
@@ -786,34 +780,27 @@ Les faits sont établis conformément à la loi sur la procédure administrative
 été entendu.
 
 Chapitre IV Fin des rapports de service
-Art. 76 Principe
+Art. 76(43) Principe
 Les rapports de service d'une chargée ou d'un chargé d'enseignement ne peuvent prendre fin que dans les cas suivants :
-a) non-renouvellement (art. 77);
-b) résiliation des rapports de service avant la fin de l’année scolaire (art. 78);
-c) invalidité (art. 79).
-Art. 77 Non-renouvellement
-1 Les chargées et chargés d'enseignement sont en principe engagés pour la durée de l’année scolaire ou pour une durée inférieure dûment précisée. (20)
-2 Le non-renouvellement de l’engagement d'une chargée ou d’un chargé d'enseignement n’est cependant possible que dans les cas suivants :
-a) s’il résulte de l’engagement d’une maîtresse ou d’un maître nommé ou si l’activité exercée par l’intéressé est supprimée;
-b) si la chargée ou le chargé d’enseignement cesse de remplir les conditions d’engagement;
-c) si les prestations professionnelles sont jugées insuffisantes. (7)
-3 En cas de non-renouvellement de l'engagement par l'une ou l'autre des parties, l'avis doit en être donné par lettre remise en main propre ou par lettre recommandée, au plus tard le
-
-31 mai pour le début de l'année scolaire suivante.(7)
-4 Dans la mesure où leur engagement a duré, d’une part, plus d’une année scolaire, et d’autre part, a porté sur un poste d’enseignement, les chargées et chargés d’enseignement dont
-les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
-Art. 78(7) Résiliation avant la fin de l’année scolaire
-1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
-a) avec effet immédiat, en particulier :
-1° en cas de violation grave des devoirs de service ou de fonction;
-b) avec préavis de 3 mois pour la fin d'un mois :
-1° en cas d'inaptitude à remplir les exigences du poste,
-2° en cas d'inaptitude à observer les devoirs liés à la fonction,
-3° en cas de disparition durable d'un motif d'engagement.
-Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
+a) résiliation des rapports de service (art. 78);
+b) invalidité (art. 79).
+Art. 77(43)
+Art. 78(43) Résiliation des rapports de service
+1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
+de 3 mois pour la fin d’un mois :
+a) en cas de suppression de l’activité exercée par la chargée ou le chargé d’enseignement;
+b) en cas d’insuffisance de prestations;
+c) en cas d'inaptitude à remplir les exigences du poste;
+d) en cas de disparition durable d'un motif d'engagement.
+2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
+chargée ou le chargé d’enseignement de son obligation de travailler.
+3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
+ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la chargée ou le chargé d’enseignement de son obligation de
+travailler.
+4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
+
 raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la chargée ou le chargé d’enseignement dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
@@ -822,8 +809,8 @@ le ou les médecins traitants de l’intéressé.
 
 Chapitre V Voies de recours
 Art. 80(16) Recours
-1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 75, lettre b, 78 et 79 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès de la chambre administrative de la Cour de justice.(42)
+1 Dans les cas prévus à l’article 144 de la loi sur l’instruction publique et aux articles 75, lettre b, 78, alinéa 3, et 79 du présent règlement, l'intéressée ou l’intéressé a le droit de recourir
+dans les 30 jours auprès de la chambre administrative de la Cour de justice. (43)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -866,8 +853,8 @@ chargé d'un enseignement professionnel ou la maîtresse ou le maître de format
 selon l'article 129, alinéa 8, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la
 législation fédérale sur la formation professionnelle.
 Art. 85(20) Autorité d'engagement
-1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction d'établissement scolaire, selon les directives du
-département. Celles-ci précisent en particulier les conditions d'engagement (titres et taux d'activité) de la maîtresse ou du maître en formation.
+1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction générale de l’enseignement secondaire II, selon les
+directives du département. Celles-ci précisent en particulier les conditions d'engagement (titres et taux d'activité) de la maîtresse ou du maître en formation.(43)
 2 L'engagement n'est possible que pour suppléer à un manque de candidats détenteurs d'une certification reconnue complète.
 Art. 85A(20) Inscription avant engagement
 Lorsqu'une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, est à
@@ -877,22 +864,24 @@ Art. 86 Nature de l'engagement
 Le contrat d'engagement est un contrat de droit public. Les maîtresses et maîtres en formation ont les mêmes droits et les mêmes devoirs que les fonctionnaires.
 Art. 87(37)
 Art. 88 Contrat
-1 Le contrat d'engagement fait l'objet d'une lettre adressée à l'intéressé par la direction de l'établissement scolaire.
+1 Le contrat d'engagement fait l'objet d'une lettre adressée à l'intéressée ou l’intéressé par l’autorité d’engagement. (43)
 2 La lettre d'engagement mentionne notamment :
-
 a) la délégation de compétence du département à l’autorité d’engagement; (37)
 b) l'engagement en qualité de maîtresse ou maître en formation dans l'enseignement professionnel; (20)
-c) la durée de l'engagement qui correspond, en principe, à une année scolaire ou à une période inférieure dûment précisée;
+c) le fait que l’engagement est de durée indéterminée. Exceptionnellement, le contrat peut être de durée déterminée. Dans ce cas, l’engagement correspond à une période
+dûment précisée, d’une année scolaire au maximum;(43)
 d) l'indication du traitement;
-e) les conditions de renouvellement ou de non-renouvellement de l'engagement;
+e) la durée de la période probatoire, qui est, en principe, d’un an après l'obtention du titre professionnel requis, acquis en emploi ou, si le contrat est de durée déterminée, le fait
+qu’il prend fin à son échéance;(43)
 f) la charge de l'enseignement et la répartition des périodes hebdomadaires; (37)
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de l'obtention du titre requis, notamment de tout arrêt, suspension, élimination
 ou échec définitif de la formation;(20)
 h) l’affiliation à la Caisse de prévoyance de l'Etat de Genève. (37)
-3 Le renouvellement éventuel de l'engagement n'implique pas la nécessité de confier à la maîtresse ou au maître en formation dans l'enseignement professionnel le même nombre de
-périodes hebdomadaires que précédemment.(37)
+3 Le nombre de périodes hebdomadaires confiées à la maîtresse ou au maître en formation dépend prioritairement des besoins de l’administration et n’est pas nécessairement
+identique d’une année scolaire à l’autre.(43)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
+
 Art. 89 Traitement
 Le traitement est fixé par la loi sur le traitement.
 Art. 90 Absence pour cause de maladie ou d'accident
@@ -923,33 +912,27 @@ Art. 92A(7) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV Fin des rapports de service
-Art. 93 Principe
-Les rapports de service d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel ne peuvent prendre fin que dans les cas suivants : (20)
-a) suspension, arrêt, ainsi qu'élimination et échec définitif de la formation; (20)
-b) non-renouvellement (art. 94);
-c) résiliation des rapports de service avant la fin de l'année scolaire (art. 95);
-d) invalidité (art. 96).
+Art. 93(43) Principe
+Les rapports de service d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel ne peuvent prendre fin que dans les cas suivants :
+a) suspension, arrêt, ainsi qu'élimination et échec définitif de la formation (art. 93A);
+b) résiliation des rapports de service (art. 95);
+c) invalidité (art. 96).
 Art. 93A(20) Fin des rapports de service en lien avec la fin de la formation
 La suspension, l'arrêt, ainsi que l'élimination et l'échec définitif de la formation entraînent, en principe, la fin immédiate des rapports de service.
-Art. 94(20) Non-renouvellement
-1 Le non-renouvellement de l'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel n'est possible que dans les cas suivants :
-a) si l'activité exercée par la maîtresse ou le maître en formation dans l'enseignement professionnel est supprimée;
-b) si la maîtresse ou le maître en formation dans l'enseignement professionnel cesse de remplir les conditions d'engagement.
-2 En cas de non-renouvellementde l'engagement par l'une ou l'autre des parties, l'avis doit en être donné par lettre remise en main propre ou par lettre recommandée, au plus tard le 31
-mai pour le début de l'année scolaire suivante.
-3 Dans la mesure où leur engagement a duré, d'une part, plus d'une année scolaire et, d'autre part, a porté sur un poste d'enseignement, les maîtresses et maîtres en formation dans
-l'enseignement professionnel dont les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire
-mensuel.
-Art. 95(7) Résiliation avant la fin de l'année scolaire
-1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
-a) avec effet immédiat, en particulier :
-1° en cas de violation grave des devoirs de service ou de fonction;
-b) avec préavis de 3 mois pour la fin d'un mois :
-1° en cas d'inaptitude à remplir les exigences du poste,
-2° en cas d'inaptitude à observer les devoirs liés à la fonction,
-3° en cas de disparition durable d'un motif d'engagement.
-Dans ces cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître en formation.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
+Art. 94(43)
+Art. 95(43) Résiliation des rapports de service
+1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
+de 3 mois pour la fin d’un mois :
+a) en cas de suppression de l’activité exercée par la maîtresse ou le maître en formation dans l’enseignement professionnel;
+b) en cas d’insuffisance de prestations;
+c) en cas d'inaptitude à remplir les exigences du poste;
+d) en cas de disparition durable d'un motif d'engagement.
+2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
+maîtresse ou le maître en formation de son obligation de travailler.
+3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
+ou de fonction. Dans ces cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la maîtresse ou le maître en formation de son obligation de
+travailler.
+4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 96 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une maîtresse ou un maître en formation n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
@@ -960,10 +943,9 @@ les médecins traitants de l'intéressé.
 
 Chapitre V Voies de recours
 Art. 97(16) Recours
-1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 92, lettre b, 95 et 96 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès de la chambre administrative de la Cour de justice.(42)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 92, lettre b, 95, alinéa 3, et 96 du présent règlement, l'intéressée ou l'intéressé a le droit de
+recourir dans les 30 jours auprès de la chambre administrative de la Cour de justice.(43)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
-
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
@@ -978,6 +960,7 @@ Art. 98(20) Conditions
 secondaire à l'Université de Genève, ou dans tout institut de formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département.
 2 Peuvent également être engagées en tant que maîtresses et maîtres stagiaires en responsabilité les personnes inscrites au diplôme de formation continue pour l’enseignement
 secondaire, s’agissant des disciplines concernées par ce diplôme.(37)
+
 Art. 99(20) Autorité d'engagement
 L'engagement des maîtresses et maîtres stagiaires en responsabilité est du ressort des directions générales, d'entente avec les directions d'établissements scolaires.
 Art. 100 (20) Durée
@@ -1041,17 +1024,18 @@ a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec s
 1° le blâme;
 b) prononcée par la conseillère ou le conseiller d'Etat chargé du département :
 2° la réduction du traitement à l'intérieur de la classe de fonction.
-
 Art. 110 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV(20) Fin des rapports de service
 Art. 111 (20) Résiliation des rapports de service
-1 Pendant toute la durée du stage, tant l'autorité d'engagement que les maîtresses et maîtres stagiaires en responsabilité peuvent résilier les rapports de service.
+1 Pendant toute la durée du stage, tant la direction de l’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, que les
+maîtresses et maîtres stagiaires en responsabilité peuvent résilier les rapports de service.(43)
 2 Si le stage a duré moins d'une année, le délai de résiliation est d'un mois pour la fin d'un mois.
 3 Si le contrat a été renouvelé et s'il a duré 1 an ou plus, le délai de résiliation est de 3 mois pour la fin d'un mois.
-4 En cas de violation grave des devoirs de service ou de fonction, l'autorité d'engagement peut résilier avec effet immédiat les rapports de service. (37)
+4 En cas de violation grave des devoirs de service ou de fonction, la direction de l'établissement scolaire, agissant d'entente avec la direction des ressources humaines compétente du
+département, peut résilier avec effet immédiat les rapports de service.(43)
 5 Le contrat est résilié avec effet immédiat en cas de suspension, d'arrêt, ainsi que d'élimination et d'échec définitif de la formation universitaire. (37)
 6 Dans tous les cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître stagiaire en responsabilité. (37)
 
@@ -1071,14 +1055,11 @@ l'enseignement spécialisé
 Chapitre I Définition, engagement
 Art. 113 (27) Suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé
 1 Est suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé la maîtresse ou le maître détenteur d'une maîtrise universitaire, ou d'un titre jugé
-équivalent, mais non des titres requis et qui est engagé, en principe, pour une année scolaire ou une durée inférieure dûment précisée. Le cas échéant, la personne suit une formation
-pédagogique complémentaire en vue d'une stabilisation comme maîtresse ou maître dans l'enseignement primaire ou dans l’enseignement spécialisé.
+équivalent, mais non des titres requis, qui est engagé, en principe, pour une année scolaire ou une durée inférieure dûment précisée et qui suit une formation pédagogique. (43)
 2 Les suppléantes et les suppléants dans l'enseignement primaire ou dans l'enseignement spécialisé ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires et de
 chargées et chargés d'enseignement.
 Art. 114 (27) Autorité d’engagement
-1 L'engagement d'une suppléante ou d'un suppléant est du ressort :
-a) de la direction générale dans l'enseignement primaire;
-b) de la direction générale de l’office médico-pédagogique dans l'enseignement spécialisé.
+1 L'engagement d'une suppléante ou d'un suppléant est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité) et les conditions de formation
 pédagogique élémentaire et d'encadrement de la suppléante ou du suppléant.
 Art. 115 (20) Nature de l’engagement
@@ -1091,11 +1072,10 @@ a) la délégation de compétence du département à l’autorité d’engagemen
 b) l’engagement en qualité de suppléante ou de suppléant;
 c) la durée de l’engagement qui, en principe, correspond à une année scolaire ou à une période inférieure dûment précisée;
 d) l’indication du traitement;
-e) les conditions de renouvellement ou de non-renouvellement de l’engagement;
+e) les conditions de renouvellement et de résiliation des rapports de service; (43)
 f) le taux d'activité; (20)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève. (37)
-3 Le renouvellement éventuel de l’engagement n'implique pas la nécessité de confier à la suppléante ou au suppléant le même nombre de périodes hebdomadaires que
-précédemment.(37)
+3 Le renouvellement éventuel de l’engagement n'implique pas nécessairement un nombre de périodes hebdomadaires identique d’une année scolaire à l’autre. (43)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
 Art. 118 (20) Principe
@@ -1118,7 +1098,6 @@ Art. 120 (20) Responsabilité disciplinaire pour faute
 Art. 121 (20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
-
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
@@ -1128,26 +1107,21 @@ Art. 122 (20) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV Fin des rapports de service
-Art. 123 (20) Non-renouvellement
-1 Le non-renouvellement de l'engagement d'une suppléante ou d'un suppléant n'est possible que dans les cas suivants :
-a) s'il résulte de l'engagement d'un fonctionnaire ou d'une chargée ou d'un chargé d'enseignement, ou si l'activité exercée par la suppléante ou le suppléant est supprimée;
-b) si la suppléante ou le suppléant cesse de remplir les conditions d'engagement et, en particulier, si elle ou il ne poursuit pas régulièrement sa formation pédagogique
-complémentaire au sens de l'article 113;
-c) si les prestations professionnelles sont jugées insuffisantes.
-2 En cas de non-renouvellement de l'engagement par l'une ou l'autre des parties, l'avis doit en être donné par lettre remise en main propre ou par lettre recommandée, au plus tard le
-31 mai pour le début de l'année scolaire suivante.
-3 Dans la mesure où leur engagement a duré, d'une part, plus d'une année scolaire et, d'autre part, a porté sur un poste d'enseignement, les suppléantes et les suppléants dont les
-rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
-Art. 124 (20) Résiliation avant la fin de l’année scolaire
-1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
-a) avec effet immédiat, en particulier :
-1° en cas de violation grave des devoirs de service ou de fonction;
-b) avec préavis de 3 mois pour la fin d'un mois :
-1° en cas d'inaptitude à remplir les exigences du poste,
-2° en cas d'inaptitude à observer les devoirs liés à la fonction,
-3° en cas de disparition durable d'un motif d'engagement.
-Dans ces cas, le département renonce en principe immédiatement aux services de la suppléante ou du suppléant.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
+Art. 123 (43)
+Art. 124 (43) Résiliation des rapports de service
+1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
+de 3 mois pour la fin d’un mois :
+a) en cas de suppression de l’activité exercée par la suppléante ou le suppléant;
+b) lorsqu’une formation pédagogique n’est pas régulièrement suivie;
+c) en cas d’insuffisance de prestations;
+d) en cas d'inaptitude à remplir les exigences du poste;
+
+e) en cas de disparition durable d'un motif d'engagement.
+2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
+suppléante ou le suppléant de son obligation de travailler.
+3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
+ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la suppléante ou le suppléant de son obligation de travailler.
+4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 125 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
@@ -1164,8 +1138,8 @@ médecins traitants de l'intéressé.
 
 Chapitre V Voies de recours
 Art. 127 (20) Recours
-1 Dans les cas prévus aux articles 35, 121, lettre b, 124, alinéa 1, lettre a, et 126, l'intéressé a le droit de recourir dans les 30 jours auprès de la chambre administrative de la Cour de
-justice(23).(20)
+1 Dans les cas prévus aux articles 35, 121, lettre b, 124, alinéa 3, et 126, l'intéressé a le droit de recourir dans les 30 jours auprès de la chambre administrative de la Cour de
+justice.(43)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -1181,8 +1155,8 @@ durée dûment précisée inférieure à une année scolaire ou engagé pour une
 2 Les suppléantes et les suppléants ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires, de chargées et chargés d’enseignement et de maîtresses et maîtres
 stagiaires en responsabilité.
 3 Ils sont encadrés par la direction de l'établissement scolaire. (37)
-Art. 129 (20) Autorité d'engagement
-L’engagement d’une suppléante ou d'un suppléant est du ressort de la direction d'établissement scolaire, selon les directives du département. Celles-ci précisent en particulier les
+Art. 129 (43) Autorité d'engagement
+L’engagement d’une suppléante ou d'un suppléant est du ressort de la direction générale concernée, selon les directives du département. Celles-ci précisent en particulier les
 conditions d’engagement (titres et taux d’activité) de la suppléante ou du suppléant.
 Art. 130 (20) Nature de l'engagement
 Le contrat d’engagement est un contrat de droit public. Les suppléantes et les suppléants ont les mêmes droits et les mêmes devoirs que les fonctionnaires.
@@ -1194,14 +1168,13 @@ a) la délégation de compétence du département à l’autorité d’engagemen
 b) l’engagement en qualité de suppléante ou de suppléant;
 c) la durée de l’engagement qui, en principe correspond à une période dûment précisée inférieure à une année scolaire et exceptionnellement à une année scolaire;
 d) l’indication du traitement;
-e) les conditions d'engagement dans une autre catégorie de personnel enseignant ou de non-renouvellement de l’engagement;
+e) les conditions d'engagement dans une autre catégorie de personnel enseignant et de résiliation de l’engagement; (43)
 f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève. (37)
 3 Le renouvellement ne peut avoir lieu que si l'engagement d'une ou d'un fonctionnaire, d'une chargée ou d'un chargé d'enseignement, ou d'une maîtresse ou d'un maître stagiaire ne se
-
 révèle pas possible.(37)
-4 L’engagement éventuel dans une autre catégorie de personnel enseignant n'implique pas la nécessité de leur confier le même nombre de périodes hebdomadaires que
-précédemment.(37)
+4 L'engagement éventuel dans une autre catégorie de personnel enseignant n’implique pas nécessairement un nombre de périodes hebdomadaires identique d’une année scolaire à
+l’autre.(43)
 
 Chapitre II(20) Traitement, absence pour cause de maladie et accident
 Art. 133 (20) Traitement
@@ -1220,6 +1193,7 @@ Chapitre III(20) Responsabilité disciplinaire et sanctions
 Art. 135 (20) Responsabilité disciplinaire pour faute
 1 Les suppléantes ou suppléants qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le suppléantet sur les poursuites pénales dont elle ou il peut être l'objet.
+
 3 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service ou de fonction et en tout cas 5 ans après la dernière violation.
 Art. 136 (20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
@@ -1232,16 +1206,18 @@ Art. 137 (20) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV(20) Fin des rapports de service
-Art. 138 (20) Résiliation des rapports de service avant la fin de l'année scolaire
-1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
-a) avec effet immédiat, en particulier :
-1° en cas de violation grave des devoirs de service ou de fonction;
-b) avec préavis de 3 mois pour la fin d'un mois :
-1° en cas d'inaptitude à remplir les exigences du poste,
-2° en cas d'inaptitude à observer les devoirs liés à la fonction,
-3° en cas de disparition durable d'un motif d'engagement.
-Dans ces cas, le département renonce en principe immédiatement aux services de la suppléante ou du suppléant.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
+Art. 138 (43) Résiliation des rapports de service
+1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut mettre fin aux rapports de service avec préavis
+de 3 mois pour la fin d’un mois :
+a) en cas de suppression de l’activité exercée par la suppléante ou le suppléant;
+b) en cas d’insuffisance de prestations;
+c) en cas d'inaptitude à remplir les exigences du poste;
+d) en cas de disparition durable d'un motif d'engagement.
+2 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines compétente du département, peut libérer, le cas échéant immédiatement, la
+suppléante ou le suppléant de son obligation de travailler.
+3 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service avec effet immédiat, en particulier en cas de violation grave des devoirs de service
+ou de fonction. Dans ce cas, la conseillère ou le conseiller d’Etat chargé du département libère en principe immédiatement la suppléante ou le suppléant de son obligation de travailler.
+4 La décision est notifiée par lettre motivée après que l'intéressée ou l'intéressé a été entendu.
 Art. 139 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
@@ -1258,8 +1234,8 @@ médecins traitants de l'intéressé.
 
 Chapitre V(20) Voies de recours
 Art. 141 (20) Recours
-1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, 138, alinéa 1, lettre a, et 140 du présent règlement, l'intéressé a le droit de recourir
-dans les 30 jours auprès de la chambre administrative de la Cour de justice. (42)
+1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, 138, alinéa 3, et 140 du présent règlement, l'intéressée ou l'intéressé a le droit de
+recourir dans les 30 jours auprès de la chambre administrative de la Cour de justice.(43)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
@@ -1274,10 +1250,9 @@ Art. 142 (20) Suppléante ou suppléant auxiliaire
 précisée, et qui poursuit régulièrement ses études en vue de l'obtention d'un titre requis.
 2 L'engagement d'une suppléante ou d'un suppléant auxiliaire n'est possible qu'afin de suppléer à un manque circonstanciel d'enseignants titulaires des grades des hautes écoles
 exigés pour l'enseignement.
-Art. 143 (20) Autorité d'engagement
-L'engagement d'une suppléante ou d'un suppléant auxiliaire est du ressort de la direction de l'établissement scolaire, selon les directives du département.
+Art. 143 (43) Autorité d'engagement
+L'engagement d'une suppléante ou d'un suppléant auxiliaire est du ressort de la direction générale concernée, selon les directives du département.
 Art. 144 (20) Nature de l'engagement
-
 1 L'engagement d'une suppléante ou d'un suppléant auxiliaire fait l'objet d'un contrat de droit privé conclu oralement entre l'autorité d'engagement et la suppléante ou le suppléant
 auxiliaire.
 2 Lorsque la suppléance porte sur une période supérieure à 3 mois, le contrat fait l'objet d'une lettre d'engagement adressée par l'autorité d'engagement.
@@ -1306,16 +1281,13 @@ Chapitre IV(20) Voie judiciaire
 Art. 150 (20) Juridiction compétente
 Les litiges éventuels pouvant naître entre une suppléante ou un suppléant auxiliaire et le département sont de la compétence des Tribunaux des prud'hommes.
 
-Titre X(20) Dispositions relatives aux remplaçantes et remplaçants, subsidiairement aux vacataires du
-centre de formation professionnelle santé-social
+Titre X(43) Dispositions relatives aux remplaçantes et remplaçants, subsidiairement aux vacataires des
+centres de formation professionnelle
 Chapitre I Définition, engagement
 Art. 151 (20) Remplaçante ou remplaçant
 Est remplaçante ou remplaçant la personne engagée ponctuellement pour remplacer une maîtresse ou un maître absent pendant moins d’une année scolaire.
 Art. 152 (27) Autorité d’engagement
-1 L’engagement d’une remplaçante ou d’un remplaçant est du ressort :
-a) de la direction générale dans l’enseignement primaire;
-b) de la direction de l’établissement scolaire dans l’enseignement secondaire;
-c) de la direction générale de l'office médico-pédagogique dans l'enseignement spécialisé.
+1 L’engagement d’une remplaçante ou d’un remplaçant est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
 Art. 153 (20) Nature de l’engagement
 1 L’engagement d’une remplaçante ou d’un remplaçant fait l’objet d’un contrat de droit privé conclu oralement entre l’autorité d’engagement et la remplaçante ou le remplaçant.
@@ -1352,7 +1324,6 @@ la prestation fournie ainsi que des qualifications professionnelles requises à 
 3 Pour le surplus, les articles 153, 154, 157 et 158 du présent règlement s’appliquent par analogie. (27)
 
 Titre XI(20) Commission paritaire
-
 Art. 160 (20) Constitution
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
 Art. 161 (20) Compétences
@@ -1376,6 +1347,7 @@ Art. 162 (20) Composition et organisation
 représentants du corps enseignant.
 2 Elle est présidée par la conseillère ou le conseiller d’Etat chargé du département ou à défaut par sa représentante ou son représentant.
 3 La commission s’organise librement. Elle peut, en particulier, créer des sous-commissions, présidées par l’un de ses membres et recourir au service d’autres fonctionnaires en qualité
+
 d’experts.
 4 Le secrétariat de la commission est assuré par le département.
 Art. 163 (20) Décharge
@@ -1411,6 +1383,12 @@ justice dans les cas prévus à l’article 130B de la loi sur l'instruction pub
 l'article 112, alinéas 2 à 6, est applicable. (42)
 Ces conditions sont étendues à l'année scolaire 2011-2012 aux ayants droit qui n'ont pas pu achever leur formation pour une cause de maternité, d'accident, de maladie ou, cas
 échéant, dans le respect des engagements pris par l'autorité scolaire en matière de durée des études avant le 1er septembre 2010. Les cas d'abus sont réservés. (37)
+Modifications du 24 février 2016
+
+3 Les membres du corps enseignant engagés pour l’année scolaire 2015-2016 restent soumis aux dispositions du présent règlement dans sa teneur en vigueur au 31 décembre 2015,
+s’agissant des règles concernant le non-renouvellement et la résiliation des rapports de service, et ce jusqu’à la fin de l’année scolaire 2015-2016.(43)
+4 Les dispositions du présent règlement concernant les collaborateurs nommés s’appliquent aux collaborateurs stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du
+17 septembre 2015.(43)
 
 RSG
 
@@ -1536,3 +1514,8 @@ a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 9
 16.12.2015 19.12.2015
 42. n.t. : 4°cons., 17/4, 40A/3, 49/1, 57/3, 64A/1, 65/1, 80/1, 84, 97/1, 112/1, 141/1, 157/2, 167/2
 20.01.2016 27.01.2016
+43. n. : 167/3, 167/4;
+24.02.2016 02.03.2016
+n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7, 7C/3, 40B/2, chap. I du titre II, 42, 43, 44, 46/2, 47/1 phr. 1, 49/1, 51A (note), 51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e, 70/3, 76, 78, 80/1,
+85/1, 88/1, 88/2c, 88/2e, 88/3, 93, 95, 97/1, 111/1, 111/4, 113/1, 114/1, 117/2e, 117/3, 124, 127/1, 129, 132/2e, 132/4, 138, 141/1, 143, titre X, 152/1;
+a. : 6°cons., 51, 77, 94, 123
