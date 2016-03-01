@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179713/fr"
+version: "2016-03-02"
+source: "https://www.lexfind.ch/tolv/179714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ Art. 2 Police cantonale
 1 La police cantonale est compétente pour :
 a) procéder au contrôle de la prostitution sur le domaine public et des salons et agences d'escorte;
 b) dénoncer au département toutes les infractions à la loi susceptibles de faire l'objet de mesures et sanctions administratives ainsi que d'amendes administratives.
-2 La police cantonale, soit pour elle la brigade des mœurs, est compétente pour :
+2 La police cantonale, soit pour elle la brigade de lutte contre la traite des êtres humains et la prostitution illicite, est compétente pour : (8)
 a) recevoir les personnes qui se prostituent et procéder à leur enregistrement ainsi qu'à leur inscription dans le fichier des personnes qui se prostituent; (5)
 b) recevoir les annonces des personnes qui cessent toute activité liée à la prostitution;
 c) recevoir les personnes responsables de salons et d'agences d'escorte et procéder à leur enregistrement;
@@ -50,22 +50,22 @@ Art. 4 Département de l’emploi, des affaires sociales et de la santé (7)
 1 Le département de l’emploi, des affaires sociales et de la santé (7), soit pour lui la direction générale de la santé ainsi que le médecin cantonal, est compétent pour :
 a) procéder à des contrôles dans les salons et les agences d'escorte;
 b) prendre les mesures sanitaires relevant de sa compétence.
-2 Il informe la brigade des mœurs de ses contrôles et des mesures prises.
-3 Si nécessaire, la brigade des mœurs assiste aux contrôles.
+2 Il informe la brigade de lutte contre la traite des êtres humains et la prostitution illicite de ses contrôles et des mesures prises. (8)
+3 Si nécessaire, la brigade de lutte contre la traite des êtres humains et la prostitution illicite assiste aux contrôles. (8)
 
 Chapitre II Recensement
 Art. 5 Procédure d'annonce
-1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à la brigade des mœurs où elle sera enregistrée après avoir été
-photographiée. (5)
-2 La brigade des mœurs :
+1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à la brigade de lutte contre la traite des êtres humains et la
+prostitution illicite où elle sera enregistrée après avoir été photographiée.(8)
+2 La brigade de lutte contre la traite des êtres humains et la prostitution illicite : (8)
 a) l'informe que ses coordonnées seront transmises d'office à l'administration fiscale cantonale et à l'office cantonal de la population et des migrations (7) et qu'elles peuvent
 également être transmises, sur demande écrite et motivée, à l'Hospice général, à la caisse cantonale genevoise de chômage, à l'office cantonal de l'inspection et des relations du
 travail, ainsi qu'à l’office cantonal des assurances sociales;
 b) lui donne systématiquement des informations circonstanciées et lui remet toute documentation utile concernant les structures d'accueil et de soutien. (5)
 3 La procédure est gratuite.
 Art. 6 Procédure en cas de cessation d'activité
-1 La personne qui cesse toute activité liée à la prostitution est tenue d'en informer par écrit la brigade des mœurs.
-2 En fonction de sa demande, la brigade des mœurs :
+1 La personne qui cesse toute activité liée à la prostitution est tenue d'en informer par écrit la brigade de lutte contre la traite des êtres humains et la prostitution illicite. (8)
+2 En fonction de sa demande, la brigade de lutte contre la traite des êtres humains et la prostitution illicite : (8)
 a) procède à l'inscription de sa fin d'activité dans le fichier relatif à la prostitution;
 b) l'invite à adresser une requête au chef de la police, si elle désire en outre que la mention de l'activité visée soit radiée des dossiers de police, conformément à l'article 3B de la
 loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977.
@@ -82,7 +82,7 @@ véhicules.
 Chapitre IV Prostitution de salon
 Art. 9 Procédure d'annonce
 1 L'annonce de toute personne qui entend exploiter un salon et mettre à disposition de tiers des locaux affectés à l'exercice de la prostitution doit être formulée préalablement et par
-écrit au moyen du formulaire adéquat édicté par la brigade des mœurs.
+écrit au moyen du formulaire adéquat édicté par la brigade de lutte contre la traite des êtres humains et la prostitution illicite.(8)
 2 La personne qui effectue l'annonce doit joindre au formulaire les documents suivants :
 a) une copie d'une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
@@ -91,14 +91,16 @@ d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office 
 e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec indication des montants encaissés pour le loyer, les frais de publicité, les
 fournitures diverses, et toute autre prestation, conformément à l'article 12, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
-3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable du salon répond aux conditions prévues à l'article
-10, lettres c et e, de la loi.
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade des mœurs procède à son inscription au registre des personnes responsables d'un salon.
+3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable
+du salon répond aux conditions prévues à l'article 10, lettres c et e, de la loi. (8)
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son
 
+inscription au registre des personnes responsables d'un salon.(8)
 Art. 10 Communications et informations à l'autorité
-1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade des mœurs tout changement de personnes exerçant la prostitution et toute
-modification des conditions personnelles intervenues depuis l'annonce initiale.
-2 Elle est également tenue d'alerter immédiatement et par écrit la brigade des mœurs si elle constate des infractions dans le cadre des obligations qui lui incombent.
+1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite tout
+changement de personnes exerçant la prostitution et toute modification des conditions personnelles intervenue depuis l'annonce initiale.(8)
+2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres humains et la prostitution illicite si elle constate des infractions dans le cadre
+des obligations qui lui incombent.(8)
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 12, lettre a, de la loi. (5)
 Art. 11 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des salons ou de leurs locaux annexes, et notamment contrôler l'identité
@@ -108,8 +110,8 @@ attributions respectives.
 
 Chapitre V Prostitution d'escorte
 Art. 12 Procédure d'annonce
-1 L'annonce de toute personne qui entend exploiter une agence d'escorte doit être formulée préalablement et par écrit au moyen du formulaire adéquat édicté par la brigade des
-mœurs.
+1 L'annonce de toute personne qui entend exploiter une agence d'escorte doit être formulée préalablement et par écrit au moyen du formulaire adéquat édicté par la brigade de lutte
+contre la traite des êtres humains et la prostitution illicite. (8)
 2 La personne qui effectue l'annonce doit joindre au formulaire les documents suivants :
 a) une copie d’une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats membres de l'Union européenne ou de l'Association européenne de libreéchange, et une copie du permis d'établissement pour les ressortissants d'autres Etats étrangers;
@@ -118,14 +120,15 @@ d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office 
 e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec indication des montants encaissés pour le loyer, les frais de publicité, les
 fournitures diverses, et toute autre prestation, conformément à l'article 19, lettre a, de la loi; (5)
 f) la liste des personnes qui exercent la prostitution par son intermédiaire, avec leur identité complète.
-3 La brigade des mœurs contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable de l'agence d'escorte répond aux conditions prévues
-à l'article 17, lettres c et e, de la loi.
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade des mœurs procède à son inscription au registre des personnes responsables d'une
-agence d'escorte.
+3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête aux fins de s'assurer que la personne responsable
+de l'agence d'escorte répond aux conditions prévues à l'article 17, lettres c et e, de la loi. (8)
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son
+inscription au registre des personnes responsables d'une agence d'escorte.(8)
 Art. 13 Communications et informations à l'autorité
-1 La personne responsable d'une agence d'escorte est tenue de communiquer immédiatement et par écrit à la brigade des mœurs tout changement de personnes exerçant la
-prostitution par son intermédiaire et toute modification des conditions personnelles intervenues depuis l'annonce initiale.
-2 Elle est également tenue d'alerter immédiatement et par écrit la brigade des mœurs si elle constate des infractions dans le cadre des obligations qui lui incombent.
+1 La personne responsable d'une agence d'escorte est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite
+tout changement de personnes exerçant la prostitution par son intermédiaire et toute modification des conditions personnelles intervenue depuis l'annonce initiale. (8)
+2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres humains et la prostitution illicite si elle constate des infractions dans le cadre
+des obligations qui lui incombent.(8)
 3 Elle doit également tenir à disposition de l'autorité une copie des quittances délivrées conformément à l'article 19, lettre a, de la loi. (5)
 Art. 14 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des agences d'escorte, et notamment contrôler l'identité des responsables
@@ -137,10 +140,10 @@ Chapitre VI Collaboration et prévention
 Art. 15 Autorités compétentes et associations
 1 Le département veille à ce que les différentes autorités compétentes collaborent entre elles et avec les associations dont le but est de venir en aide aux personnes qui exercent la
 prostitution.
-2 Il organise une ou deux fois par année, selon les besoins, une réunion pluridisciplinaire sur la prostitution, à laquelle il associe les représentants de ses propres services concernés
-(secrétariat général, brigade des mœurs, office cantonal de la population et des migrations(7) et office cantonal de l'inspection et des relations du travail) (7), les représentants du
-département de l’emploi, des affaires sociales et de la santé(7) (direction générale de la santé, médecin cantonal et direction générale de l'action sociale) (7), ainsi que les représentants
-des associations visées à l'alinéa 1.
+2 Il organise une ou deux fois par année une réunion pluridisciplinaire sur la prostitution, à laquelle il associe les représentants de ses propres services concernés (secrétariat général,
+brigade de lutte contre la traite des êtres humains et la prostitution illicite, office cantonal de la population et des migrations et office cantonal de l'inspection et des relations du travail),
+les représentants du département de l'emploi, des affaires sociales et de la santé (direction générale de la santé, médecin cantonal et direction générale de l'action sociale), ainsi que
+les représentants des associations visées à l'alinéa 1.(8)
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de questions particulières .
 
 Chapitre VII Dispositions finales et transitoires
@@ -179,9 +182,11 @@ Entrée en vigueur
 
 12.03.2014
 15.05.2014
+24.02.2016
 
 19.03.2014
 15.05.2014
+02.03.2016
 
 Modifications :
 1. a. : 9/2e, 12/2e
@@ -192,3 +197,4 @@ Modifications :
 n.t. : 2/2a, 5/1, 5/2
 6. n.t. : 8
 7. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 4 (note), 4/1 phr. 1, 5/2a, 15/2)
+8. n.t. : 2/2 phr. 1, 4/2, 4/3, 5/1, 5/2 phr. 1, 6/1, 6/2 phr. 1, 9/1, 9/3, 9/4, 10/1, 10/2, 12/1, 12/3, 12/4, 13/1, 13/2, 15/2
