@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Verfassung des Kantons Basel-Stadt, vom 23. März 2005"
 lang: "de"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20150311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20150311-de-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Stadt
 
 131.222.1
 
-vom 23. März 2005 (Stand am 11. März 2015)1
+vom 23. März 2005 (Stand am 3. März 2016)1
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen
 menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende
@@ -55,6 +55,16 @@ c.
 Behörden wirken darauf hin, für Vorhaben von regionalem,
 kantons- und länderübergreifendem Interesse in der Agglomeration
 Basel die Unterstützung des Bundes zu erreichen.
+§3
+
+Kantons- und
+länderübergreifende Zusammenarbeit
+
+1 Die Behörden des Kantons Basel-Stadt streben in der Region eine
+
+Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden der Kantone,
+insbesondere des Kantons Basel-Landschaft, der Gemeinden der
+Agglomeration und der Region Oberrhein zusammen.
 
 Angenommen in der Volksabstimmung vom 30. Okt. 2005, in Kraft seit 13. Juli 2006,.
 Gewährleistungsbeschluss vom 28. Sept. 2006 (BBl 2006 5113 8663).
@@ -69,15 +79,6 @@ letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlu
 
 Kantonsverfassungen
 
-§3
-Kantons- und
-länderübergreifende Zusammenarbeit
-
-1 Die Behörden des Kantons Basel-Stadt streben in der Region eine
-
-Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden der Kantone,
-insbesondere des Kantons Basel-Landschaft, der Gemeinden der
-Agglomeration und der Region Oberrhein zusammen.
 2 Die Behörden des Kantons Basel-Stadt sind bestrebt, mit Behörden
 
 des In- und Auslandes in der Agglomeration und Region Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen und den
@@ -125,18 +126,14 @@ II. Grundrechte und Grundrechtsziele
 §7
 Menschenwürde
 
-2
-
 Die Würde des Menschen ist unantastbar und geht allen Grundrechten
 vor. Sie zu achten ist die Verpflichtung aller.
-
-131.222.1
-
-Basel-Stadt
-
 §8
+
 Rechtsgleichheit
 und Diskriminierungsverbot
+
+2
 
 1 Alle Menschen sind vor dem Gesetz gleich.
 2 Niemand
@@ -144,8 +141,13 @@ und Diskriminierungsverbot
 darf diskriminiert werden, namentlich nicht wegen der
 Rasse, des Geschlechts, des Alters, der Sprache, der genetischen
 Merkmale, der ethnischen und sozialen Herkunft, der sozialen Stellung,
-der Lebensform, der sexuellen Orientierung, der religiösen, weltanschaulichen und politischen Überzeugung oder wegen einer Behinderung.
+der Lebensform, der sexuellen Orientierung, der religiösen, weltan-
 
+131.222.1
+
+Basel-Stadt
+
+schaulichen und politischen Überzeugung oder wegen einer Behinderung.
 3 Für Behinderte sind der Zugang zu Bauten und Anlagen sowie die
 
 Inanspruchnahme von Einrichtungen und Leistungen, die für die
@@ -205,14 +207,6 @@ e.
 
 das Recht auf Freiheit und Sicherheit;
 
-SR 101
-
-3
-
-131.222.1
-
-Kantonsverfassungen
-
 f.
 
 das Recht von Kindern und Jugendlichen auf besonderen
@@ -226,6 +220,14 @@ der Kommunikation;
 h.
 
 das Recht auf Ehe und Familie;
+
+SR 101
+
+3
+
+131.222.1
+
+Kantonsverfassungen
 
 i.
 
@@ -306,11 +308,6 @@ SR 101
 Die allgemeinen und gerichtlichen Verfahrensgarantien sowie die
 Rechte bei Freiheitsentzug und im Strafverfahren sind im Rahmen der
 Bundesverfassung3 und der für die Schweiz verbindlichen internationalen Abkommen gewährleistet, namentlich:
-
-131.222.1
-
-Basel-Stadt
-
 a.
 
 der Anspruch auf gleiche und gerechte Behandlung vor Gerichten und Verwaltungsinstanzen innert angemessener Frist;
@@ -322,6 +319,10 @@ der Anspruch auf rechtliches Gehör und das Recht auf Akteneinsicht;
 c.
 
 der Anspruch auf unentgeltliche Rechtspflege;
+
+131.222.1
+
+Basel-Stadt
 
 d.
 
@@ -384,12 +385,6 @@ c.
 
 alle ihren Unterhalt durch Arbeit zu angemessenen Bedingungen bestreiten können und gegen die Folgen von unverschuldeter Arbeitslosigkeit geschützt sind.
 
-5
-
-131.222.1
-
-Kantonsverfassungen
-
 III. Staatsziele und Staatsaufgaben
 § 15
 Leitlinien
@@ -401,6 +396,12 @@ Handelns
 Bedürfnissen und am Wohlergehen der Bevölkerung. Er berücksichtigt
 dabei die Würde, die Persönlichkeit und die Eigenverantwortung des
 einzelnen Menschen.
+5
+
+131.222.1
+
+Kantonsverfassungen
+
 2 Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und auf
 
 eine nachhaltige Entwicklung hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen, wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und ihre
@@ -447,13 +448,6 @@ schulen und Heime fördern und fordern alle Kinder und Jugendlichen
 gemäss ihren Fähigkeiten und Neigungen. Sie fördern die Integration
 aller Kinder und Jugendlichen in die Gesellschaft und vermitteln
 zwischen den Kulturen.
-
-6
-
-131.222.1
-
-Basel-Stadt
-
 § 19
 Schulbesuch
 
@@ -463,6 +457,13 @@ mungen obligatorisch.
 2 Der Besuch staatlicher Kindergärten und Schulen ist unentgeltlich.
 
 Die Lehrmittel werden während der obligatorischen Schulzeit unentgeltlich abgegeben.
+
+6
+
+131.222.1
+
+Basel-Stadt
+
 § 20
 Aufsicht über
 nichtstaatliche
@@ -477,12 +478,12 @@ Fachhochschulen
 
 Der Kanton betreibt eine Universität und Fachhochschulen. Er strebt
 dabei kantonsübergreifende Trägerschaften an.
+§ 22
 
 Berufsbildung
 
 1 Der Staat gewährleistet und unterstützt eine vielfältige berufliche
 
-§ 22
 Ausbildung. Er übt die Aufsicht über das Berufsbildungswesen aus.
 2 Der Staat unterstützt die berufsorientierte Weiterbildung und Um-
 
@@ -519,13 +520,6 @@ Gesundheit
 
 § 26
 2 Er gewährleistet eine allen zugängliche medizinische Versorgung.
-
-7
-
-131.222.1
-
-Kantonsverfassungen
-
 3 Er fördert die Selbsthilfe und die Hilfe und Pflege zu Hause und
 
 unterstützt Familien und Angehörige in dieser Aufgabe.
@@ -534,6 +528,12 @@ unterstützt Familien und Angehörige in dieser Aufgabe.
 
 § 27
 Spitäler
+
+7
+
+131.222.1
+
+Kantonsverfassungen
 
 1 Der
 
@@ -580,13 +580,6 @@ Energie
 1 Der Staat sorgt für eine sichere, der Volkswirtschaft förderliche und
 
 umweltgerechte Energieversorgung.
-
-8
-
-131.222.1
-
-Basel-Stadt
-
 2 Er fördert die Nutzung von erneuerbaren Energien, die Nutzung neuer
 
 Technologien und die dezentrale Energieversorgung sowie den sparsamen und rationellen Energieverbrauch.
@@ -599,6 +592,13 @@ Wasser
 1 Der Staat gewährleistet die Versorgung mit gutem Trinkwasser und
 
 achtet auf eine sparsame Verwendung des Brauchwassers.
+
+8
+
+131.222.1
+
+Basel-Stadt
+
 2 Die Versorgung mit Wasser kann nicht an Unternehmen übertragen
 
 werden, an denen Private gewinnbeteiligt sind.
@@ -644,21 +644,22 @@ Sport
 
 Der Staat fördert die sportliche Betätigung.
 
+Medien
+
+1 Der Staat unterstützt die Unabhängigkeit und Vielfalt der Informa-
+
+§ 37
+tion.
+2 Er fördert den allgemeinen Zugang zu den Medien und Informa-
+
+tionsquellen.
+
 9
 
 131.222.1
 
 Kantonsverfassungen
 
-§ 37
-Medien
-
-1 Der Staat unterstützt die Unabhängigkeit und Vielfalt der Informa-
-
-tion.
-2 Er fördert den allgemeinen Zugang zu den Medien und Informa-
-
-tionsquellen.
 § 38
 Öffentliche
 Sachen und
@@ -704,10 +705,18 @@ Person vertreten wird.4
 Einwohnergemeinden können das Stimm- und Wahlrecht in
 Gemeindeangelegenheiten auf weitere Einwohner und Einwohnerinnen
 ausdehnen.
+§ 41
+
+Inhalt
+
+Stimmberechtigte haben das Recht:
+a.
 
 4
 
 10
+
+an den Abstimmungen teilzunehmen;
 
 Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 22. Juni 2014.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
@@ -715,14 +724,6 @@ Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014
 131.222.1
 
 Basel-Stadt
-
-§ 41
-Inhalt
-
-Stimmberechtigte haben das Recht:
-a.
-
-an den Abstimmungen teilzunehmen;
 
 b.
 
@@ -793,12 +794,6 @@ g.
 
 die baselstädtischen Mitglieder des National- und Ständerates.
 
-11
-
-131.222.1
-
-Kantonsverfassungen
-
 2 Die
 
 Mitglieder der beiden eidgenössischen Räte werden für die
@@ -808,9 +803,15 @@ gleiche Amtsdauer gewählt.
 
 der Wahl des Mitglieds des Ständerates können sich auch
 Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen und
+
+11
+
+131.222.1
+
+Kantonsverfassungen
+
 in eidgenössischen Angelegenheiten im Kanton Basel-Stadt stimmberechtigt sind.5
 § 45
-
 Wahlkreise
 
 1 Für die Wahl des Grossen Rates ist die Stadt Basel in drei Wahlkreise
@@ -854,9 +855,14 @@ Gesetzes- oder Beschlusstext. Unformulierte Initiativen müssen den
 Inhalt und den Zweck des Begehrens umschreiben.
 4 Initiativen sind innert 18 Monaten seit ihrer Publikation einzureichen.
 
+§ 48
+Gültigkeit
+
 5
 
 12
+
+1 Die Staatskanzlei stellt fest, ob eine Initiative zustande gekommen ist.
 
 Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 15. März 2015.
 Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014 9091).
@@ -865,10 +871,6 @@ Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 4, 2014
 
 Basel-Stadt
 
-§ 48
-Gültigkeit
-
-1 Die Staatskanzlei stellt fest, ob eine Initiative zustande gekommen ist.
 2 Initiativen sind ganz oder teilweise ungültig, wenn sie:
 
 a.
@@ -935,16 +937,16 @@ b.
 
 formulierte Initiativen;
 
+c.
+
+unformulierte Initiativen, denen der Grosse Rat nicht zustimmt
+oder denen er einen Gegenvorschlag gegenüberstellt;
+
 13
 
 131.222.1
 
 Kantonsverfassungen
-
-c.
-
-unformulierte Initiativen, denen der Grosse Rat nicht zustimmt
-oder denen er einen Gegenvorschlag gegenüberstellt;
 
 d.
 
@@ -1575,10 +1577,9 @@ e.
 
 entscheidet über Grenzbereinigungen des Kantons- und Stadtgebietes;
 
-f.
+f.7
 
-erteilt unter Vorbehalt der Kompetenz des Regierungsrates das
-Kantonsbürgerrecht;
+…
 
 g.
 
@@ -1633,25 +1634,31 @@ Kommissionen
 
 § 95
 sionen.
-2 Die Kommissionen verfügen zur Erfüllung ihrer Aufgaben über die
 
-vom Gesetz bezeichneten Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugnisse.
+7
+
+Aufgehoben in der Volksabstimmung vom 27. Nov. 2011, mit Wirkung seit 8. März 2015.
+Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
+
 23
 
 131.222.1
 
 Kantonsverfassungen
 
+2 Die Kommissionen verfügen zur Erfüllung ihrer Aufgaben über die
+
+vom Gesetz bezeichneten Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugnisse.
 § 96
 Öffentlichkeit
 
 Die Verhandlungen des Grossen Rates sind öffentlich.
-§ 97
 
 Einberufung
 
 1 Der Grosse Rat wird von seinem Präsidenten oder seiner Präsidentin
 
+§ 97
 einberufen.
 2 Er tagt, so oft es die Geschäfte erfordern.
 3 Ausserordentlich wird er einberufen:
@@ -1854,9 +1861,9 @@ c.
 
 die Wahlen, soweit sie nicht anderen Organen übertragen sind;
 
-d.
+d.8
 
-die Verleihung des Kantonsbürgerrechts an Personen mit Anspruch auf Einbürgerung;
+die Verleihung des Kantonsbürgerrechts
 
 e.
 
@@ -1901,17 +1908,23 @@ Allgemeines
 worfen.
 2 Die Justizverwaltung ist Sache der Gerichte.
 
-§ 113
-Zivilgerichtsbarkeit
+8
 
-Die Zivilgerichtsbarkeit obliegt dem Zivilgericht und dem Appellationsgericht.
+Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 8. März 2015.
+Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
+
 27
 
 131.222.1
 
 Kantonsverfassungen
 
+§ 113
+Zivilgerichtsbarkeit
+
+Die Zivilgerichtsbarkeit obliegt dem Zivilgericht und dem Appellationsgericht.
 § 114
+
 Strafgerichtsbarkeit
 
 1 Die Strafgerichtsbarkeit obliegt dem Strafgericht und dem Appella-
@@ -1940,7 +1953,7 @@ Verfassungsgerichtsbarkeit
 a.
 
 Beschwerden wegen Verletzung von verfassungsmässigen
-Rechten der Bundesverfassung 7 und der Kantonsverfassung,
+Rechten der Bundesverfassung 9 und der Kantonsverfassung,
 soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann;
 
 b.
@@ -1960,7 +1973,7 @@ Streitigkeiten betreffend den Schutz der Autonomie der Gemeinden.
 
 ten werden:
 
-7
+9
 
 28
 
@@ -1984,13 +1997,13 @@ d.
 
 die Dringlicherklärung eines Gesetzes;
 
-e.
-
-Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
-
 131.222.1
 
 Basel-Stadt
+
+e.
+
+Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
 
 § 117
 Organisation,
@@ -2036,12 +2049,6 @@ von Transparenz und Öffentlichkeit.
 4 Vor der Übernahme einer neuen Aufgabe sind ihre wirtschaftlichen
 
 und finanziellen Folgen zu ermitteln.
-§ 120
-Schuldenbremse
-
-1 Der Kanton sorgt dafür, dass seine Verschuldung im Verhältnis zu
-
-seiner wirtschaftlichen Leistungsfähigkeit mittelfristig einen vom
 
 29
 
@@ -2049,6 +2056,12 @@ seiner wirtschaftlichen Leistungsfähigkeit mittelfristig einen vom
 
 Kantonsverfassungen
 
+§ 120
+Schuldenbremse
+
+1 Der Kanton sorgt dafür, dass seine Verschuldung im Verhältnis zu
+
+seiner wirtschaftlichen Leistungsfähigkeit mittelfristig einen vom
 Gesetzgeber zu definierenden Wert nicht überschreitet. Die nachhaltige
 Entwicklung des Finanzhaushaltes ist dabei zu gewährleisten.
 2 Die
@@ -2499,7 +2512,7 @@ Bund
 Bürgergemeinden
 – Aufgaben 64
 – s. Gemeinden
-Bürgerrecht 39, 911f, 1101d
+Bürgerrecht 39, 64, 1101d
 Chancengleichheit 153
 Darlehen 121d
 Datenschutz 111j
@@ -2603,11 +2616,11 @@ Grosser Rat
 – Erwahrung kantonaler Wahlen 911c
 – Amnestie und Begnadigung 911d
 – Grenzbereinigungen 911e
-– Kantonsbürgerrecht 911f
 – Zulässigkeit von Volksinitiative 911g
 – Anerkennung von Religionsgemeinschaften 911h
 – Vorberatung 92
 – Aufträge an Regierungsrat 93
+– Kantonsbürgerrecht 1101d
 
 38
 
@@ -2697,7 +2710,7 @@ Kanton
 – Stellung im Bund 2
 – Kantons- und länderübergreifende Zusammenarbeit 3, 4
 Kantonale Behörden 69 ff.
-Kantonsbürgerrecht 911f, 1101d
+Kantonsbürgerrecht 1101d
 Kinder, Recht auf Schutz 111f
 Kindergärten 18, 192, 20
 Kirchen (s. Religionsgemeinschaften)
@@ -2712,9 +2725,9 @@ Medienfreiheit 111l
 Meinungs- und Willensbildung, Mitwirkung
 bei der 53 ff.
 – bei Vernehmlassungen 53
+– Parteien und Organisationen 54
 
 131.222.1
-– Parteien und Organisationen 54
 – Quartiere 55
 Meinungsfreiheit 111l
 Menschenwürde 7
@@ -2761,14 +2774,13 @@ Rechtsordnung
 – Grundpflichten und Verantwortung 6
 – Grundrechte und Grundrechtsziele 7 ff.
 Rechtspflege, unentgeltliche 12c
+Referendum (= Volksabstimmung)
+– über kantonale Gesetze und Beschlüsse
+– obligatorisches 51
 
 39
 
 131.222.1
-
-Referendum (= Volksabstimmung)
-– über kantonale Gesetze und Beschlüsse
-– obligatorisches 51
 – fakultatives 52
 – ausgeschlossen 522
 – Referendumsbegehren
@@ -2821,14 +2833,14 @@ Anstalten 129
 – Rechtspflege 131
 – privatrechtliche
 – privatrechtliche Anerkennung 911h
+– Rechtsstellung 132
+– kantonale Anerkennung 133
+– Entzug kantonaler Anerkennung 134
 
 40
 
 Kantonsverfassungen
 
-– Rechtsstellung 132
-– kantonale Anerkennung 133
-– Entzug kantonaler Anerkennung 134
 Richterliche Behörden
 – kantonale Gerichte
 – Wahl 441d-f
@@ -2876,12 +2888,12 @@ Strafverfolgung, Verbot doppelter 12h
 Tagesbetreuungseinrichtungen 18
 Treu und Glauben 10
 Übergangsbestimmungen 141 ff.
-
-Basel-Stadt
-
 Umweltschutz 33
 – Wiederverwertung von Abfällen 333
 – Schutz vor Lärm 334
+
+Basel-Stadt
+
 Universität 21
 Unschuldsvermutung 12
 Unvereinbarkeit 71, 146
