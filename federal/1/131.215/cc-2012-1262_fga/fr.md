@@ -4,8 +4,8 @@ sr: "131.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/1262_fga"
 title: "Constitution du canton de Schwyz, du 24 novembre 2010"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/1262_fga/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-1262_fga-20130101-fr-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/1262_fga/20160303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-1262_fga-20160303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Schwyz
-du 24 novembre 2010 (Etat le 1er janvier 2013)2
+du 24 novembre 2010 (Etat le 3 mars 2016)2
 
 Nous, Schwyzoises et Schwyzois,
 conscients de notre responsabilité envers Dieu, l’humanité et la nature,
@@ -52,12 +52,12 @@ visé.
 3 L’Etat et les particuliers doivent agir de manière conforme aux règles de la bonne
 
 foi.
-Acceptée en votation populaire du 15 mai 2011, en vigueur depuis le 1er janv. 2013 (Recueil
-des lois du canton de Schwyz, GS 22-136). Garantie de l’Ass. féd. du 14 mars 2013
+
+Acceptée en votation populaire du 15 mai 2011, en vigueur depuis le 1er janv. 2013
+(Recueil des lois du canton de Schwyz, GS 22-136). Garantie de l’Ass. féd. du 14 mars 2013
 (FF 2013 2339, 2012 7331).
 1
-Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
-présent recueil.
+Texte original allemand.
 2
 Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
 fait différer temporairement de la publication cantonale. La date de l’état est celle du
@@ -622,8 +622,9 @@ Elections
 
 entre les communes proportionnellement à leur population; chaque commune a droit
 à un siège au moins.
-3 ...3
+3 Le Grand Conseil est élu selon le système proportionnel. La loi peut prévoir un
 
+quorum.3
 § 49
 
 Législation
@@ -677,8 +678,8 @@ ainsi qu’à l’établissement du programme législatif.
 
 10
 
-Cette disp. qui prévoyait que «Le Grand Conseil est élu à l’intérieur de chaque circonscription électorale selon le système proportionnel» n’a pas obtenu la garantie fédérale (art.
-1 de l’AF du 14 mars 2013; FF 2013 ...).
+Accepté en votation populaire du 8 mars 2015, en vigueur depuis le 8 mars 2015.
+Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 2, 2015 6959).
 
 131.215
 
@@ -688,9 +689,9 @@ Schwyz
 
 Finances
 
-1 Le Grand Conseil décide du budget et du taux de l’impôt et approuve le compte
+1 Le Grand Conseil décide du budget et de la quotité de l’impôt et approuve le
 
-d’Etat.
+compte d’Etat.
 2 Il décide des nouvelles dépenses sous réserve des droits conférés au peuple.
 3 Il décide seul des nouvelles dépenses uniques inférieures ou égales à 5 millions de
 
@@ -763,7 +764,6 @@ Rôle et élection
 11
 
 131.215
-
 § 57
 
 Constitutions cantonales
@@ -889,9 +889,9 @@ civiles et pénales.
 
 Juridiction de droit administratif
 
-1 Le Tribunal administratif est l’autorité judiciaire suprême du canton pour les affai-
+1 Le Tribunal administratif est l’autorité judiciaire suprême du canton pour les af-
 
-res administratives.
+faires administratives.
 2 Dans le cas de décisions prises dans une procédure administrative, la loi prévoit au
 
 moins un contrôle par une autorité de recours indépendante.
@@ -979,6 +979,7 @@ de la loi.
 2 Chaque commune peut demander une révision de la loi portant sur l’existence de la
 
 commune ou sur une modification de son territoire.
+
 14
 
 131.215
@@ -1144,7 +1145,7 @@ Paroisses
 1 Les paroissiens ayant le droit de vote se prononcent en tout cas sur le choix des
 
 membres de leurs organes, l’adoption des règles de droit importantes, l’établissement
-du budget, le taux de l’impôt et l’approbation des comptes.
+du budget, la quotité de l’impôt et l’approbation des comptes.
 2 Pour s’acquitter des tâches de l’Eglise, les paroisses peuvent prélever des impôts.
 3 La qualité de contribuable et le prélèvement de l’impôt obéissent aux règles de la
 
@@ -1308,13 +1309,13 @@ Grand Conseil 48
 – droits populaires
 – dans les communes dotées dֹ’un parlement 38
 – en matière communale 36ss
-– droits populaires dans les districts
-et les communes dotés d’un parlement 38
+– droits populaires dans les districts et les communes dotés d’un
+parlement 38
 – droit d’initiative 37
 – élections
-– parlements de district et de commune 27
-– au bulletin secret pour le Grand Conseil,
-48
+– parlements de district et de commune
+27
+– au bulletin secret pour le Grand Conseil, 48
 – éligibilité 41
 
 19
@@ -1386,7 +1387,8 @@ Constitutions cantonales
 – éligibilité 41
 – incompatibilité 41
 – juridiction 60
-– contestations de droit administratif 58
+– contestations de droit administratif
+58
 – rédactions
 – de conventions 59
 – d’ordonnances 59
@@ -1433,11 +1435,11 @@ Districts 453, 69, 70, 72, 74
 – responsabilité 461
 – subsidiarité 52
 – surveillance 61
-– surveillance exercée par le Conseil d’Etat
-61
 
 Schwyz
 
+– surveillance exercée par le Conseil d’Etat
+61
 Droit(s)
 – application du droit 63
 – évangélique réformée 82
@@ -1494,10 +1496,9 @@ Droit de cité
 – communal 25
 – perte du droit de cité
 – cantonal 25
-– communal 25
 
 131.215
-
+– communal 25
 Droit de grâce 552
 Durée
 – de fonction des membres du/députés au
@@ -1526,8 +1527,7 @@ Eglise(s) 82 ss
 – tâches 85
 Elections
 – par le Grand Conseil 54
-– autres membres des tribunaux cantonaux
-54
+– autres membres des tribunaux cantonaux 54
 – chancelier d’Etat 54
 – landamman 54
 – président du Grand Conseil54
@@ -1544,7 +1544,8 @@ Elections
 – députés du canton au Conseil national et
 au Conseil des Etats 27
 – membres
-– des autres autorités élues par le peuple 27
+– des autres autorités élues par le
+peuple 27
 – conseils de district 27
 – conseils de commune 27
 – Conseil des Etats 27
@@ -1584,8 +1585,7 @@ supérieures 55
 – droit d’urgence 62
 – durée de fonctions 43
 – élections
-– autres membres des tribunaux cantonaux
-54
+– autres membres des tribunaux cantonaux 54
 – chancelier d’Etat 54
 – landamman 54
 – président des tribunaux cantonaux 54
@@ -1752,6 +1752,8 @@ Publicité
 – des délibérations au Grand Conseil 45
 – des délibérations des tribunaux 45
 – principe de la publicité 78
+Quorum
+– élection du Grand Conseil 48
 Référendum
 – droit de vote 26
 – dans les syndicats de communes 39
@@ -1790,12 +1792,12 @@ Conseil
 – sur les entités de droit public 61
 – Grand Conseil comme autorité de haute
 surveillance 47
-– sur administration de la justice 67
-– sur les autorités judiciaires 67
 
 23
 
 131.215
+– sur administration de la justice 67
+– sur les autorités judiciaires 67
 – sur les Eglises cantonales 83
 – sur les paroisses 83
 Syndicat
@@ -1807,6 +1809,8 @@ Syndicat
 Système de santé 21
 Système majoritaire
 – élection du Conseil d’Etat 56
+Système proportionnel
+– élection du Grand Conseil 48
 Tâches
 – relevant du/de/des
 – Conseil d’Etat 58
@@ -1872,7 +1876,8 @@ communes 39
 – des membres des parlements
 – de commune 27
 – de district 27
-– des membres des tribunaux de district 27
+– des membres des tribunaux de district
+27
 – des membres du Conseil d’Etat 27
 – des membres du Grand Conseil 27
 – des membres des autres autorités élues
