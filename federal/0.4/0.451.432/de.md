@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2015-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150909-de-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 9. September 2015)
+(Stand am 3. März 2016)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
@@ -198,7 +198,10 @@ völkerrechtliche Übereinkünfte, einschliesslich besonderer Übereinkünfte ü
 Zugang und die Aufteilung der Vorteile, zu erarbeiten und durchzuführen, sofern
 diese die Verwirklichung der Ziele des Übereinkommens und dieses Protokolls
 unterstützen und den Zielen nicht zuwiderlaufen.
-
+(3) Dieses Protokoll wird so durchgeführt, dass sich das Protokoll und andere
+internationale Regelungen, die für dieses Protokoll von Belang sind, wechselseitig
+stützen. Nützliche und einschlägige laufende Arbeiten oder Verfahrensweisen auf
+der Grundlage solcher internationalen Regelungen sowie im Rahmen einschlägiger
 4
 
 Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
@@ -206,10 +209,6 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-(3) Dieses Protokoll wird so durchgeführt, dass sich das Protokoll und andere
-internationale Regelungen, die für dieses Protokoll von Belang sind, wechselseitig
-stützen. Nützliche und einschlägige laufende Arbeiten oder Verfahrensweisen auf
-der Grundlage solcher internationalen Regelungen sowie im Rahmen einschlägiger
 internationaler Organisationen sollen gebührende Beachtung finden, sofern sie die
 Verwirklichung der Ziele des Übereinkommens und dieses Protokolls unterstützen
 und den Zielen nicht zuwiderlaufen.
@@ -244,19 +243,19 @@ Massnahmen, wie jeweils angebracht, damit die Vorteile, die sich aus der Nutzung
 von sich auf genetische Ressourcen beziehendem traditionellem Wissen ergeben,
 mit den indigenen und ortsansässigen Gemeinschaften, die Träger dieses Wissens
 sind, ausgewogen und gerecht geteilt werden. Diese Aufteilung erfolgt zu einvernehmlich festgelegten Bedingungen.
-
-5
-
-0.451.432
 Art. 6
-
-Natur- und Heimatschutz
 
 Zugang zu genetischen Ressourcen
 
 (1) In Ausübung der souveränen Rechte in Bezug auf die natürlichen Ressourcen
 und vorbehaltlich der innerstaatlichen Gesetze oder sonstigen Vorschriften über den
-Zugang und die Aufteilung der Vorteile bedarf der Zugang zu genetischen Ressourcen für ihre Nutzung der auf Kenntnis der Sachlage gegründeten vorherigen Zustimmung der Vertragspartei, die diese Ressourcen zur Verfügung gestellt hat, das
+Zugang und die Aufteilung der Vorteile bedarf der Zugang zu genetischen Ressour5
+
+0.451.432
+
+Natur- und Heimatschutz
+
+cen für ihre Nutzung der auf Kenntnis der Sachlage gegründeten vorherigen Zustimmung der Vertragspartei, die diese Ressourcen zur Verfügung gestellt hat, das
 heisst des Ursprungslands dieser Ressourcen oder einer Vertragspartei, welche die
 genetischen Ressourcen in Übereinstimmung mit dem Übereinkommen erworben
 hat, sofern diese Vertragspartei nichts anderes bestimmt hat.
@@ -303,21 +302,18 @@ g)
 klare Regeln und Verfahren, wie einvernehmlich festgelegte Bedingungen
 verlangt und vereinbart werden, einzuführen. Diese Bedingungen werden
 schriftlich abgefasst und können unter anderem Folgendes umfassen:
+i) eine Streitbeilegungsklausel,
+ii) Bedingungen für die Aufteilung der Vorteile, unter anderem auch im
+Hinblick auf Rechte des geistigen Eigentums,
+iii) gegebenenfalls Bedingungen für die spätere Nutzung durch Dritte, und
+vi) gegebenenfalls Bedingungen für Änderungen der Absicht.
 
 Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
 der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
-0.451.432
-
-i)
-ii)
-
-eine Streitbeilegungsklausel,
-Bedingungen für die Aufteilung der Vorteile, unter anderem auch im
-Hinblick auf Rechte des geistigen Eigentums,
-iii) gegebenenfalls Bedingungen für die spätere Nutzung durch Dritte, und
-vi) gegebenenfalls Bedingungen für Änderungen der Absicht.
 Art. 7
+
+0.451.432
 
 Zugang zu sich auf genetische Ressourcen beziehendem
 traditionellem Wissen
@@ -360,13 +356,7 @@ Beitrag zur Erhaltung und nachhaltigen Nutzung
 Die Vertragsparteien ermutigen Nutzer und Bereitsteller, die sich aus der Nutzung
 der genetischen Ressourcen ergebenden Vorteile für die Erhaltung der biologischen
 Vielfalt und die nachhaltige Nutzung ihrer Bestandteile einzusetzen.
-
-7
-
-0.451.432
 Art. 10
-
-Natur- und Heimatschutz
 
 Globaler multilateraler Mechanismus für die Aufteilung der Vorteile
 
@@ -375,6 +365,12 @@ multilateralen Mechanismus für die Aufteilung der Vorteile, um die ausgewogene
 und gerechte Aufteilung der Vorteile aus der Nutzung von genetischen Ressourcen
 und traditionellem Wissen, das sich auf genetische Ressourcen bezieht, die grenzüberschreitend vorkommen oder für die eine auf Kenntnis der Sachlage gegründete
 vorherige Zustimmung nicht erteilt oder erlangt werden kann, zu behandeln. Die
+7
+
+0.451.432
+
+Natur- und Heimatschutz
+
 Vorteile, die von Nutzern von genetischen Ressourcen und sich auf genetische
 Ressourcen beziehendem traditionellem Wissen durch diesen Mechanismus geteilt
 werden, werden verwendet, um die Erhaltung der biologischen Vielfalt und die
@@ -414,11 +410,6 @@ der Frauen in diesen Gemeinschaften, zu unterstützen:
 
 8
 
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
-0.451.432
-
 a)
 
 Gemeinschaftsvereinbarungen in Bezug auf den Zugang zu sich auf genetische Ressourcen beziehendem traditionellem Wissen und die ausgewogene
@@ -430,7 +421,12 @@ Mindestanforderungen für einvernehmlich festgelegte Bedingungen zur Gewährleis
 Nutzung von sich auf genetische Ressourcen beziehendem traditionellem
 Wissen ergebenden Vorteile; und
 
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
 c)
+
+0.451.432
 
 Mustervertragsklauseln für die Aufteilung der sich aus der Nutzung von sich
 auf genetische Ressourcen beziehendem traditionellem Wissen ergebenden
@@ -474,13 +470,6 @@ Verwaltungs- oder politischen Massnahmen für die Gewährung des Zugangs oder
 gegebenenfalls die Ausstellung eines schriftlichen Nachweises darüber, dass die
 Zugangsvoraussetzungen erfüllt sind, sowie für die Erteilung von Auskünften über
 die geltenden Verfahren und Anforderungen für die Erlangung einer auf Kenntnis
-
-9
-
-0.451.432
-
-Natur- und Heimatschutz
-
 der Sachlage gegründeten vorherigen Zustimmung und für die Vereinbarung einvernehmlich festgelegter Bedingungen zuständig.
 (3) Eine Vertragspartei kann eine Stelle benennen, die sowohl die Aufgaben der
 nationalen Anlaufstelle als auch diejenigen der zuständigen nationalen Behörde
@@ -488,6 +477,12 @@ wahrnimmt.
 (4) Jede Vertragspartei teilt dem Sekretariat spätestens zum Zeitpunkt des Inkrafttretens dieses Protokolls für sie die Kontaktdaten ihrer nationalen Anlaufstelle und
 ihrer zuständigen nationalen Behörde(n) mit. Benennt eine Vertragspartei mehr als
 eine zuständige nationale Behörde, so übermittelt sie dem Sekretariat zusammen mit
+9
+
+0.451.432
+
+Natur- und Heimatschutz
+
 ihrer diesbezüglichen Mitteilung einschlägige Angaben über die jeweiligen Zuständigkeiten dieser Behörden. In diesem Fall ist dabei zumindest anzugeben, welche
 Behörde für die beantragten genetischen Ressourcen zuständig ist. Jede Vertragspartei teilt dem Sekretariat unverzüglich jede Änderung der Benennung ihrer nationalen
 Anlaufstelle oder der Kontaktdaten oder der Zuständigkeiten ihrer zuständigen
@@ -508,9 +503,6 @@ Belang sind.
 der Informationsstelle für den Zugang und die Aufteilung der Vorteile alle nach
 diesem Protokoll erforderlichen Informationen sowie die nach den Beschlüssen der
 Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, erforderlichen Informationen zur Verfügung. Die Informationen umfassen
-
-10
-
 a)
 
 Gesetzgebungs-, Verwaltungs- und politische Massnahmen über den Zugang
@@ -526,13 +518,11 @@ Genehmigungen oder gleichwertige Dokumente, die zum Zeitpunkt des Zugangs als Na
 gegründete vorherige Zustimmung zu erteilen, oder als Nachweis für das
 Vorliegen einvernehmlich festgelegter Bedingungen ausgestellt wurden.
 
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
-0.451.432
-
 (3) Zusätzliche Informationen, sofern vorhanden und sofern angebracht, können
 Folgendes umfassen:
+
+10
+
 a)
 
 einschlägige zuständige Behörden der indigenen und ortsansässigen Gemeinschaften sowie weitere Informationen, soweit beschlossen;
@@ -549,6 +539,11 @@ entwickelt wurden; und
 d)
 
 Verhaltensregeln und bewährte Verfahren.
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
+0.451.432
 
 (4) Die näheren Einzelheiten des Betriebs der Informationsstelle für den Zugang
 und die Aufteilung der Vorteile einschliesslich ihrer Tätigkeitsberichte werden von
@@ -579,18 +574,19 @@ auf genetische Ressourcen beziehendem traditionellem Wissen im Einklang mit
 einer auf Kenntnis der Sachlage gegründeten vorherigen Zustimmung oder mit
 Billigung und Beteiligung der indigenen und ortsansässigen Gemeinschaften erfolgt
 ist und dass einvernehmlich festgelegte Bedingungen vereinbart worden sind, wie
-11
-
-0.451.432
-
-Natur- und Heimatschutz
-
 nach den innerstaatlichen Gesetzen oder sonstigen Vorschriften über den Zugang
 und die Aufteilung der Vorteile der anderen Vertragspartei, in deren Hoheitsgebiet
 sich diese indigenen und ortsansässigen Gemeinschaften befinden, vorgeschrieben.
 (2) Die Vertragsparteien ergreifen geeignete, wirksame und angemessene Massnahmen zur Behandlung von Fällen von Nichteinhaltung der nach Absatz 1 angenommenen Massnahmen.
 (3) Die Vertragsparteien arbeiten, soweit möglich und sofern angebracht, in Fällen
 mutmasslicher Verstösse gegen die in Absatz 1 genannten innerstaatlichen Gesetze
+
+11
+
+0.451.432
+
+Natur- und Heimatschutz
+
 oder sonstigen Vorschriften über den Zugang und die Aufteilung der Vorteile zusammen.
 Art. 17
 
@@ -599,8 +595,6 @@ Art. 17
 (1) Zur Unterstützung der Einhaltung ergreift jede Vertragspartei, soweit angebracht, Massnahmen, um die Nutzung der genetischen Ressourcen zu überwachen
 und die Transparenz in Bezug auf ihre Nutzung zu verbessern. Zu diesen Massnahmen gehören:
 a)
-
-12
 
 die Benennung einer oder mehrerer Kontrollstelle(n) wie folgt:
 i) die benannten Kontrollstellen würden einschlägige Informationen gegebenenfalls sammeln oder erhalten, die in Zusammenhang mit einer
@@ -621,11 +615,6 @@ sind. Sie sollen von Belang sein für die Nutzung genetischer Ressourcen oder di
 jedem Stadium der Forschung, Entwicklung, Innovation sowie vor und
 während der Vermarktung;
 
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
-0.451.432
-
 b)
 
 die Ermutigung von Nutzern und Bereitstellern genetischer Ressourcen, in
@@ -639,6 +628,13 @@ und -systeme.
 (2) Eine Genehmigung oder ein gleichwertiges Dokument, die beziehungsweise das
 nach Artikel 6 Absatz 3 Buchstabe e ausgestellt und der Informationsstelle für den
 Zugang und die Aufteilung der Vorteile zur Verfügung gestellt wird, stellt ein international anerkanntes Konformitätszertifikat dar.
+12
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
+0.451.432
+
 (3) Ein international anerkanntes Konformitätszertifikat dient als Nachweis dafür,
 dass der Zugang zu der genetischen Ressource, auf die es sich bezieht, im Einklang
 mit einer auf Kenntnis der Sachlage gegründeten vorherigen Zustimmung erfolgt ist
@@ -696,13 +692,6 @@ und des Artikels 7 ermutigt jede Vertragspartei die Bereitsteller und Nutzer von
 genetischen Ressourcen und/oder von sich auf genetische Ressourcen beziehendem
 traditionellem Wissen, in einvernehmlich festgelegte Bedingungen gegebenenfalls
 Bestimmungen über die Streitbeilegung aufzunehmen, einschliesslich:
-
-13
-
-0.451.432
-
-Natur- und Heimatschutz
-
 a)
 
 der Gerichtsbarkeit, der sie alle Streitbeilegungsverfahren unterwerfen;
@@ -720,6 +709,13 @@ Schiedsverfahren.
 entsprechend den in ihrer jeweiligen Rechtsordnung geltenden gerichtlichen Erfordernissen möglich ist.
 (3) Jede Vertragspartei ergreift, sofern angebracht, wirksame Massnahmen im
 Hinblick auf:
+
+13
+
+0.451.432
+
+Natur- und Heimatschutz
+
 a)
 
 den Zugang zu Gerichten; und
@@ -759,16 +755,11 @@ Bewusstseinsschärfung
 
 Jede Vertragspartei ergreift Massnahmen zur Schärfung des Bewusstseins für die
 Bedeutung von genetischen Ressourcen und sich auf genetische Ressourcen beziehendem traditionellem Wissen und anderen mit dem Zugang und der Aufteilung der
+Vorteile zusammenhängende Fragen. Diese Massnahmen können unter anderem
+Folgendes umfassen:
 
 14
 
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
-0.451.432
-
-Vorteile zusammenhängende Fragen. Diese Massnahmen können unter anderem
-Folgendes umfassen:
 a)
 
 die Förderung dieses Protokolls einschliesslich seines Zieles;
@@ -791,6 +782,11 @@ e)
 
 die Förderung von freiwilligen Verhaltensregeln, Leitlinien und bewährten
 Verfahren und/oder Normen in Absprache mit den indigenen und ortsansässigen Gemeinschaften und einschlägigen Betroffenen;
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
+0.451.432
 
 f)
 
@@ -826,13 +822,6 @@ ortsansässigen Gemeinschaften und einschlägigen Betroffenen einschliesslich Ni
 demjenigen der am wenigsten entwickelten Staaten und der kleinen Inselstaaten,
 sowie der Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen an
 finanziellen Mitteln im Einklang mit den einschlägigen Bestimmungen des Übereinkommens wird im Hinblick auf den Aufbau und Ausbau von Kapazitäten zur Durchführung dieses Protokolls uneingeschränkt Rechnung getragen.
-
-15
-
-0.451.432
-
-Natur- und Heimatschutz
-
 (3) Als Grundlage für geeignete Massnahmen zur Durchführung dieses Protokolls
 sollen Vertragsparteien, die Entwicklungsländer sind, vor allem die am wenigsten
 entwickelten Staaten und die kleinen Inselstaaten, sowie Vertragsparteien mit im
@@ -852,6 +841,12 @@ b)
 
 die Kapazität zur Aushandlung einvernehmlich festgelegter Bedingungen;
 
+15
+
+0.451.432
+
+Natur- und Heimatschutz
+
 c)
 
 die Kapazität zur Ausarbeitung, Durchführung und Durchsetzung innerstaatlicher Gesetzgebungs-, Verwaltungs- oder politischer Massnahmen für den
@@ -864,9 +859,6 @@ steigern.
 
 (5) Zu den Massnahmen nach den Absätzen 1–4 können unter anderem folgende
 gehören:
-
-16
-
 a)
 
 Ausbau der rechtlichen und institutionellen Strukturen;
@@ -908,12 +900,7 @@ i)
 
 besondere Massnahmen zur Stärkung der Kapazität der einschlägigen Betroffenen im Zusammenhang mit dem Zugang und der Aufteilung der Vorteile; und
 
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
 j)
-
-0.451.432
 
 besondere Massnahmen zur Stärkung der Kapazität der indigenen und ortsansässigen Gemeinschaften unter besonderer Berücksichtigung der Stärkung
 der Kapazität der Frauen innerhalb dieser Gemeinschaften im Zusammenhang mit dem Zugang zu genetischen Ressourcen und/oder sich auf genetische Ressourcen beziehendem traditionellem Wissen.
@@ -923,7 +910,15 @@ Aufbau und Ausbau von Kapazitäten auf nationaler, regionaler und internationale
 Ebene sollen an die Informationsstelle für den Zugang und die Aufteilung der Vorteile übermittelt werden, um Synergien und die Koordination beim Aufbau und
 Ausbau von Kapazitäten im Bereich des Zugangs und der Aufteilung der Vorteile zu
 fördern.
+
+16
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
 Art. 23
+
+0.451.432
 
 Weitergabe von Technologie, Zusammenarbeit und Kooperation
 
@@ -952,13 +947,7 @@ Finanzierungsmechanismus und finanzielle Mittel
 tragen die Vertragsparteien dem Artikel 20 des Übereinkommens Rechnung.
 (2) Der Finanzierungsmechanismus des Übereinkommens ist gleichzeitig der Finanzierungsmechanismus für dieses Protokoll.
 (3) In Bezug auf den Aufbau und Ausbau von Kapazitäten nach Artikel 22 dieses
-Protokolls trägt die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, dem Bedarf der Vertragsparteien, die Entwicklungs17
-
-0.451.432
-
-Natur- und Heimatschutz
-
-länder sind, vor allem demjenigen der am wenigsten entwickelten Staaten und der
+Protokolls trägt die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, dem Bedarf der Vertragsparteien, die Entwicklungsländer sind, vor allem demjenigen der am wenigsten entwickelten Staaten und der
 kleinen Inselstaaten, sowie demjenigen der Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen an finanziellen Mitteln sowie kapazitätsbezogenen
 Bedürfnissen und Prioritäten der indigenen und ortsansässigen Gemeinschaften
 einschliesslich der Frauen innerhalb dieser Gemeinschaften Rechnung, indem sie
@@ -967,6 +956,13 @@ dann von der Konferenz der Vertragsparteien erörtert werden.
 (4) Im Zusammenhang mit Absatz 1 tragen die Vertragsparteien auch den Bedürfnissen der Vertragsparteien, die Entwicklungsländer sind, vor allem denjenigen der
 am wenigsten entwickelten Staaten und der kleinen Inselstaaten, sowie denjenigen
 der Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen bei ihren
+
+17
+
+0.451.432
+
+Natur- und Heimatschutz
+
 Bemühungen Rechnung, die Erfordernisse des Aufbaus und Ausbaus von Kapazitäten für die Durchführung dieses Protokolls festzustellen und ihnen zu entsprechen.
 (5) Die in einschlägigen Beschlüssen der Konferenz der Vertragsparteien enthaltenen Leitlinien zum Finanzierungsmechanismus des Übereinkommens einschliesslich
 der vor der Beschlussfassung über dieses Protokoll vereinbarten finden auf diesen
@@ -994,11 +990,6 @@ im Rahmen ihres Auftrags die notwendigen Beschlüsse, um seine wirksame Durchfü
 
 18
 
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
-0.451.432
-
 a)
 
 gibt Empfehlungen in allen Fragen ab, die für die Durchführung dieses Protokolls notwendig sind;
@@ -1017,6 +1008,11 @@ d)
 
 legt die Form und die Zeitabstände für die Übermittlung der nach Artikel 29
 dieses Protokolls zu liefernden Informationen fest und prüft diese Informationen sowie die von Nebenorganen vorgelegten Berichte;
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
+0.451.432
 
 e)
 
@@ -1047,12 +1043,6 @@ Stelle, ob national oder international, ob staatlich oder nichtstaatlich, die in
 die von diesem Protokoll erfasst werden, fachlich befähigt ist und dem Sekretariat
 ihren Wunsch mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien,
 die als Tagung der Vertragsparteien dieses Protokolls dient, als Beobachter vertreten
-19
-
-0.451.432
-
-Natur- und Heimatschutz
-
 zu sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden
 Vertragsparteien widerspricht. Sofern dieser Artikel nichts anderes vorsieht, unterliegen die Zulassung und Teilnahme von Beobachtern der in Absatz 5 genannten
 Geschäftsordnung.
@@ -1062,6 +1052,12 @@ Nebenorgane
 
 (1) Jedes durch das Übereinkommen oder im Rahmen des Übereinkommens eingesetzte Nebenorgan kann Aufgaben für dieses Protokoll wahrnehmen, auch auf Beschluss der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien
 dieses Protokolls dient. In jedem derartigen Beschluss werden die zu übernehmenden Aufgaben festgelegt.
+19
+
+0.451.432
+
+Natur- und Heimatschutz
+
 (2) Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können als Beobachter an den Verhandlungen aller Tagungen solcher
 Nebenorgane teilnehmen. Erfüllt ein Nebenorgan des Übereinkommens Aufgaben
 als Nebenorgan dieses Protokolls, so werden Beschlüsse im Rahmen dieses Protokolls nur von den Vertragsparteien dieses Protokolls gefasst.
@@ -1088,15 +1084,7 @@ Jede Vertragspartei überwacht die Erfüllung ihrer Verpflichtungen aus diesem
 Protokoll und erstattet der Konferenz der Vertragsparteien, die als Tagung der
 Vertragsparteien dieses Protokolls dient, in Zeitabständen und in einer Form, die von
 dieser festzulegen sind, über die Massnahmen, die sie zur Durchführung des Protokolls ergriffen hat, Bericht.
-
-20
-
-Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
-der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
-
 Art. 30
-
-0.451.432
 
 Verfahren und Mechanismen zur Förderung der Einhaltung
 dieses Protokolls
@@ -1107,7 +1095,15 @@ zu fördern und Fälle von Nichteinhaltung zu behandeln. Zu diesen Verfahren und
 Mechanismen gehören auch Bestimmungen, nach denen gegebenenfalls Rat oder
 Hilfe angeboten wird. Sie sind von den in Artikel 27 des Übereinkommens vorgesehenen Streitbeilegungsverfahren und -mechanismen getrennt und berühren diese
 nicht.
+
+20
+
+Zugang zu genetischen Ressourcen und ausgewogene und gerechte Aufteilung
+der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
+
 Art. 31
+
+0.451.432
 
 Bewertung und Überprüfung
 
@@ -1144,12 +1140,7 @@ Art. 34
 Vorbehalte
 
 Vorbehalte zu diesem Protokoll sind nicht zulässig.
-21
-
-0.451.432
 Art. 35
-
-Natur- und Heimatschutz
 
 Rücktritt
 
@@ -1158,7 +1149,13 @@ Zeitpunkt, zu dem dieses Protokoll für sie in Kraft getreten ist, durch eine an
 Verwahrer gerichtete schriftliche Notifikation von dem Protokoll zurücktreten.
 (2) Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang der Notifikation
 beim Verwahrer oder zu einem gegebenenfalls in der Rücktrittsnotifikation genannten späteren Zeitpunkt wirksam.
+
+21
+
+0.451.432
 Art. 36
+
+Natur- und Heimatschutz
 
 Verbindliche Wortlaute
 
@@ -1307,7 +1304,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 9. September 20156
+Geltungsbereich am 3. März 20166
 Vertragsstaaten
 
 Ratifikation
@@ -1328,6 +1325,7 @@ Burundi
 Côte d’Ivoire
 Dänemarka
 Dominikanische Republik
+Dschibuti
 Europäische Union*
 Fidschi
 Gabun
@@ -1354,8 +1352,6 @@ Lesotho
 Liberia
 Madagaskar
 Malawi
-Marshallinseln
-Mauretanien
 6
 
 28. Oktober
@@ -1378,6 +1374,8 @@ Mauretanien
 1. Mai
 2014
 13. November 2014
+1. Oktober
+2015
 16. Mai
 2014
 24. Oktober
@@ -1423,10 +1421,6 @@ Mauretanien
 2014
 26. August
 2014 B
-10. Oktober
-2014 B
-18. August
-2015
 
 12. Oktober
 2014
@@ -1452,6 +1446,7 @@ Mauretanien
 2014
 11. Februar
 2015
+30. Dezember 2015
 12. Oktober
 2014
 12. Oktober
@@ -1498,12 +1493,8 @@ Mauretanien
 12. Oktober
 2014
 24. November 2014
-8. Januar
-2015
-16. November 2015
 
-AS 2014 3141 2015 695 und 3839. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2014 3141 2015 695 3839 und 2016 987. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1519,6 +1510,8 @@ Inkrafttreten
 
 Beitritt (B)
 
+Marshallinseln
+Mauretanien
 Mauritius
 Mexiko
 Mikronesien
@@ -1528,6 +1521,7 @@ Myanmar
 Namibia
 Niger
 Norwegen
+Pakistan
 Panama
 Peru
 Philippinen
@@ -1535,18 +1529,25 @@ Ruanda
 Samoa
 Schweiz
 Seychellen
+Slowakei
 Spanien
 Sudan
 Syrien
 Südafrika
 Tadschikistan
+Togo
 Uganda
 Ungarn
 Uruguay
 Vanuatu
 Vereinigte Arabische Emirate
+Vereinigtes Königreich
 Vietnam
 
+10. Oktober
+2014 B
+18. August
+2015
 17. Dezember 2012 B
 16. Mai
 2012
@@ -1564,6 +1565,7 @@ Vietnam
 2014
 1. Oktober
 2013
+23. November 2015 B
 12. Dezember 2012
 8. Juli
 2014
@@ -1576,6 +1578,7 @@ Vietnam
 2014
 20. April
 2012
+29. Dezember 2015 B
 3. Juni
 2014
 7. Juli
@@ -1584,7 +1587,9 @@ Vietnam
 2013 B
 10. Januar
 2013
-4. September 2013
+12. September 2013
+10. Februar
+2016
 25. Juni
 2014 B
 29. April
@@ -1594,9 +1599,14 @@ Vietnam
 1. Juli
 2014
 12. September 2014 B
+22. Februar
+2016
 23. April
 2014 B
 
+8. Januar
+2015
+16. November 2015
 12. Oktober
 2014
 12. Oktober
@@ -1615,6 +1625,8 @@ Vietnam
 2014
 12. Oktober
 2014
+21. Februar
+2016
 12. Oktober
 2014
 12. Oktober
@@ -1628,6 +1640,8 @@ Vietnam
 2014
 12. Oktober
 2014
+28. März
+2016
 12. Oktober
 2014
 12. Oktober
@@ -1638,6 +1652,8 @@ Vietnam
 2014
 12. Oktober
 2014
+10. Mai
+2016
 12. Oktober
 2014
 12. Oktober
@@ -1647,6 +1663,8 @@ Vietnam
 12. Oktober
 2014
 11. Dezember 2014
+22. Mai
+2016
 12. Oktober
 2014
 

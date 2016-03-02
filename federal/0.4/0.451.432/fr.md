@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2015-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150909/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150909-fr-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 9 septembre 2015)
+(Etat le 3 mars 2016)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -1264,7 +1264,7 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 9 septembre 20155
+Champ d’application le 3 mars 20165
 Etats parties
 
 Ratification
@@ -1286,6 +1286,7 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemarka
+Djibouti
 Egypte
 Emirats arabes unis
 Espagne
@@ -1307,7 +1308,6 @@ Kazakhstan
 Kenya
 Kirghizistan
 Laos
-Lesotho
 
 10 janvier
 29 janvier
@@ -1325,6 +1325,7 @@ Lesotho
 2 septembre
 17 septembre
 1er mai
+1er octobre
 28 octobre
 12 septembre
 3 juin
@@ -1346,7 +1347,6 @@ Lesotho
 7 avril
 15 juin
 26 septembre
-12 novembre
 
 5
 
@@ -1368,6 +1368,7 @@ Entrée en vigueur
 2015 A
 2015 A
 2014
+2015
 2013
 2014 A
 2014
@@ -1389,7 +1390,6 @@ Entrée en vigueur
 2014
 2015 A
 2012 A
-2014 A
 
 12 octobre
 12 octobre
@@ -1407,6 +1407,7 @@ Entrée en vigueur
 1er décembre
 16 décembre
 12 octobre
+30 décembre
 12 octobre
 11 décembre
 12 octobre
@@ -1428,7 +1429,6 @@ Entrée en vigueur
 12 octobre
 13 septembre
 12 octobre
-10 février
 
 2014
 2014
@@ -1446,6 +1446,7 @@ Entrée en vigueur
 2015
 2015
 2014
+2015
 2014
 2014
 2014
@@ -1467,9 +1468,8 @@ Entrée en vigueur
 2014
 2015
 2014
-2015
 
-RO 2014 3141, 2015 695 3839.
+RO 2014 3141, 2015 695 3839, 2016 987.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1484,6 +1484,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lesotho
 Libéria
 Madagascar
 Malawi
@@ -1498,22 +1499,27 @@ Namibie
 Niger
 Norvège
 Ouganda
+Pakistan
 Panama
 Pérou
 Philippines
 République dominicaine
+Royaume-Uni
 Rwanda
 Samoa
 Seychelles
 Soudan
+Slovaquie
 Suisse
 Syrie
 Tadjikistan
+Togo
 Union européenne*
 Uruguay
 Vanuatu
 Vietnam
 
+12 novembre
 17 août
 3 juillet
 26 août
@@ -1528,17 +1534,21 @@ Vietnam
 2 juillet
 1er octobre
 25 juin
+23 novembre
 12 décembre
 8 juillet
 29 septembre
 13 novembre
+22 février
 20 mars
 20 mai
 20 avril
 7 juillet
+29 décembre
 11 juillet
 5 avril
-4 septembre
+12 septembre
+10 février
 16 mai
 14 juillet
 1er juillet
@@ -1546,6 +1556,7 @@ Vietnam
 
 Entrée en vigueur
 
+2014 A
 2015 A
 2014
 2014 A
@@ -1560,22 +1571,27 @@ Entrée en vigueur
 2014
 2013
 2014 A
+2015 A
 2012
 2014
 2015 A
 2014
+2016
 2012
 2014 A
 2012
 2014
+2015 A
 2014
 2013 A
 2013
+2016
 2014
 2014
 2014
 2014 A
 
+10 février
 15 novembre
 12 octobre
 24 novembre
@@ -1590,23 +1606,28 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+21 février
 12 octobre
 12 octobre
 28 décembre
 11 février
+22 mai
 12 octobre
 12 octobre
 12 octobre
 12 octobre
+28 mars
 12 octobre
 12 octobre
 12 octobre
+10 mai
 12 octobre
 12 octobre
 12 octobre
 12 octobre
 
 2015
+2015
 2014
 2014
 2014
@@ -1620,17 +1641,21 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2014
 2014
 2015
 2015
+2016
 2014
 2014
 2014
 2014
+2016
 2014
 2014
 2014
+2016
 2014
 2014
 2014

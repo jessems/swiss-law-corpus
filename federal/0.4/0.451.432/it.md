@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2015-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150909/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150909-it-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20142
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 9 settembre 2015)
+(Stato 3 marzo 2016)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
@@ -461,8 +461,8 @@ del precedente comma 4, tramite il Centro di scambio d’informazioni sull’acc
 la condivisione dei benefici.
 Art. 14
 
-Centro di scambio d’informazioni sull’accesso e la condivisione
-dei benefici e condivisione delle informazioni
+Centro di scambio d’informazioni sull’accesso e la condivisione dei
+benefici e condivisione delle informazioni
 
 1. Nell’ambito del meccanismo di scambi di cui all’articolo 18 paragrafo 3 della
 Convenzione, viene istituito un Centro di scambio d’informazioni sull’accesso e la
@@ -582,14 +582,15 @@ iii) tali informazioni, incluse quelle provenienti da certificati di conformità
 riconosciuti a livello internazionale, laddove disponibili, senza pregiudicare la tutela delle informazioni riservate, dovranno essere fornite alle
 relative autorità nazionali, alla Parte che offre un consenso informato
 preventivo e al Centro di scambio d’informazioni sull’accesso e la condivisione dei benefici, secondo quanto opportuno,
-iv) i punti di controllo devono essere efficaci e dovrebbero avere funzioni
-afferenti all’applicazione di questa lettera a). Essi dovrebbero essere
+
 11
 
 0.451.432
 
 Protezione della natura e del paesaggio
 
+iv) i punti di controllo devono essere efficaci e dovrebbero avere funzioni
+afferenti all’applicazione di questa lettera a). Essi dovrebbero essere
 funzionali all’utilizzazione delle risorse genetiche o alla raccolta delle
 informazioni pertinenti, fra l’altro, a ogni stadio di ricerca, sviluppo, innovazione, precommercializzazione o commercializzazione;
 b)
@@ -655,16 +656,16 @@ Conformità a condizioni reciprocamente concordate
 1. Nell’applicazione dell’articolo 6 comma 3 g) i) e dell’articolo 7, ciascuna delle
 Parti è tenuta a incoraggiare fornitori e utenti delle risorse genetiche e/o delle conoscenze tradizionali associate alle risorse genetiche affinché includano nelle condizioni reciprocamente concordate, laddove appropriato, delle disposizioni per la
 risoluzione delle controversie, tra cui:
-a)
-
 12
-
-le giurisdizioni alle quali verranno indirizzati gli eventuali processi di risoluzione delle controversie;
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 0.451.432
+
+a)
+
+le giurisdizioni alle quali verranno indirizzati gli eventuali processi di risoluzione delle controversie;
 
 b)
 
@@ -710,16 +711,18 @@ Art. 21
 Sensibilizzazione
 
 Ciascuna delle Parti è tenuta ad adottare misure atte a sensibilizzare circa l’importanza delle risorse genetiche e delle conoscenze tradizionali associate alle risorse
-genetiche, e del relativo accesso e condivisione dei benefici. Queste misure possono
-includere, tra l’altro:
-a)
 
-la promozione del presente Protocollo, incluso il suo obiettivo;
 13
 
 0.451.432
 
 Protezione della natura e del paesaggio
+
+genetiche, e del relativo accesso e condivisione dei benefici. Queste misure possono
+includere, tra l’altro:
+a)
+
+la promozione del presente Protocollo, incluso il suo obiettivo;
 
 b)
 
@@ -779,10 +782,6 @@ insulari in sviluppo e le Parti con un’economia di transizione dovrebbero indi
 le loro necessità e priorità nazionali attraverso delle autovalutazioni delle capacità
 nazionali. Nel fare ciò, tali Parti dovrebbero supportare le necessità e le priorità di
 capacità delle comunità indigene e locali e dei relativi soggetti interessati, così come
-individuate da questi ultimi, dando rilievo alle necessità di capacità e alle priorità
-delle donne.
-4. A supporto dell’attuazione del presente Protocollo, la creazione e lo sviluppo di
-competenze potrebbe, tra l’altro, riguardare le seguenti aree chiave:
 14
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
@@ -790,6 +789,10 @@ dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 0.451.432
 
+individuate da questi ultimi, dando rilievo alle necessità di capacità e alle priorità
+delle donne.
+4. A supporto dell’attuazione del presente Protocollo, la creazione e lo sviluppo di
+competenze potrebbe, tra l’altro, riguardare le seguenti aree chiave:
 a)
 
 la capacità di applicare e di conformarsi alle obbligazioni del presente Protocollo;
@@ -859,18 +862,17 @@ e/o alle conoscenze tradizionali associate a tali risorse.
 livello nazionale, regionale e internazionale, assunte conformemente ai precedenti
 commi 1–5, dovrebbero essere trasmesse al Centro di scambio d’informazioni sull’accesso e la condivisione dei benefici, avendo in mente la promozione della sinergia e del coordinamento in relazione alla creazione e allo sviluppo di capacità per
 l’accesso e per la condivisione dei benefici.
+15
+
+0.451.432
 Art. 23
+
+Protezione della natura e del paesaggio
 
 Trasferimento tecnologico, collaborazione e cooperazione
 
 Conformemente agli articoli 15, 16, 18 e 19 della Convenzione, le Parti sono tenute
 a collaborare e a cooperare ai programmi di ricerca e sviluppo tecnico e scientifico,
-15
-
-0.451.432
-
-Protezione della natura e del paesaggio
-
 incluse le attività di ricerca biotecnologica, come mezzo atto a raggiungere l’obiettivo del presente Protocollo. Le Parti si assumono l’impegno di promuovere e incoraggiare l’accesso alla tecnologia e il trasferimento della tecnologia da parte e verso
 i Paesi Parte in sviluppo, in particolare i Paesi meno sviluppati e, fra questi, gli Stati
 insulari in sviluppo e le Parti con un’economia di transizione, al fine di consentire lo
@@ -910,9 +912,6 @@ sviluppo delle capacità ai fini dell’attuazione del presente Protocollo.
 nelle relative decisioni della Conferenza delle Parti, incluse quelle concordate prima
 dell’adozione del presente Protocollo, si dovranno applicare, mutatis mutandis, alle
 disposizioni del presente articolo.
-6. I Paesi Parte sviluppati possono anche fornire finanziamenti e altre risorse mirate
-ad applicare le disposizioni del presente Protocollo tramite l’impiego di canali
-
 16
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
@@ -920,6 +919,8 @@ dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 0.451.432
 
+6. I Paesi Parte sviluppati possono anche fornire finanziamenti e altre risorse mirate
+ad applicare le disposizioni del presente Protocollo tramite l’impiego di canali
 bilaterali, regionali e multilaterali. I Paesi Parte in sviluppo e quelli con un’economia di transizione si potranno avvalere di tali risorse.
 Art. 26
 
@@ -969,15 +970,14 @@ f)
 
 esercitare tutte le altre funzioni che possano essere richieste per l’attuazione
 del presente Protocollo.
-
-5. Il regolamento interno della Conferenza delle Parti e le regole finanziarie della
-Convenzione verranno applicati, mutatis mutandis, al presente Protocollo, con
 17
 
 0.451.432
 
 Protezione della natura e del paesaggio
 
+5. Il regolamento interno della Conferenza delle Parti e le regole finanziarie della
+Convenzione verranno applicati, mutatis mutandis, al presente Protocollo, con
 l’eccezione di quanto possa essere altrimenti deciso con il consenso generale della
 Conferenza delle Parti che funge da riunione delle Parti per il presente Protocollo.
 6. La prima riunione della Conferenza delle Parti che funge da riunione delle Parti
@@ -1013,16 +1013,17 @@ facoltà di partecipare in qualità di osservatori ai lavori di qualsiasi riunio
 organismi sussidiari. Quando un organismo sussidiario della Convenzione funge da
 organismo sussidiario per il presente Protocollo, le decisioni in seno al presente
 Protocollo dovranno essere assunte solamente dalle Parti del Protocollo stesso.
-3. Quando un organismo sussidiario della Convenzione esercita le sue funzioni in
-relazione ad argomenti che riguardano il presente Protocollo, qualsiasi membro del
-Bureau di quell’organismo sussidiario che rappresenti una delle Parti della Conven18
+
+18
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 0.451.432
 
-zione ma, allo stesso tempo, non rappresenti alcuna delle Parti del presente Protocollo, dovrà essere sostituito da un membro che dovrà essere eletto dalle Parti del
+3. Quando un organismo sussidiario della Convenzione esercita le sue funzioni in
+relazione ad argomenti che riguardano il presente Protocollo, qualsiasi membro del
+Bureau di quell’organismo sussidiario che rappresenti una delle Parti della Convenzione ma, allo stesso tempo, non rappresenti alcuna delle Parti del presente Protocollo, dovrà essere sostituito da un membro che dovrà essere eletto dalle Parti del
 presente Protocollo e che dovrà far parte di esse.
 Art. 28
 
@@ -1067,7 +1068,6 @@ presente Protocollo, è tenuta, quattro anni dopo l’entrata in vigore del pres
 Protocollo e successivamente a intervalli stabiliti dalla Conferenza delle Parti che
 funge da riunione tra di esse per l’attuazione del presente Protocollo, a eseguire una
 valutazione dell’efficacia del Protocollo stesso.
-
 19
 
 0.451.432
@@ -1269,7 +1269,7 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 9 settembre 20156
+Campo d’applicazione il 3 marzo 20166
 Stati partecipanti
 
 Ratifica
@@ -1289,7 +1289,7 @@ Congo (Kinshasa)
 Costa d’Avorio
 Croazia
 Cuba
-Danimarcaa
+Danimarca a
 Dominicana, Repubblica
 Egitto
 Emirati Arabi Uniti
@@ -1298,6 +1298,7 @@ Figi
 Filippine
 Gabon
 Gambia
+Gibuti
 Giordania
 Guatemala
 Guinea
@@ -1314,7 +1315,6 @@ Lesotho
 Liberia
 Madagascar
 Malawi
-Marshall, Isole
 
 29 gennaio
 22 gennaio
@@ -1339,6 +1339,7 @@ Marshall, Isole
 29 settembre
 11 novembre
 3 luglio
+1° ottobre
 10 gennaio
 18 giugno
 7 ottobre
@@ -1355,7 +1356,6 @@ Marshall, Isole
 17 agosto
 3 luglio
 26 agosto
-10 ottobre
 
 6
 
@@ -1386,6 +1386,7 @@ Entrata in vigore
 2015 A
 2011
 2014 A
+2015
 2012
 2014
 2014
@@ -1401,7 +1402,6 @@ Entrata in vigore
 2014 A
 2015 A
 2014
-2014 A
 2014 A
 
 12 ottobre
@@ -1427,6 +1427,7 @@ Entrata in vigore
 28 dicembre
 12 ottobre
 12 ottobre
+30 dicembre
 12 ottobre
 12 ottobre
 5 gennaio
@@ -1443,9 +1444,8 @@ Entrata in vigore
 15 novembre
 12 ottobre
 24 novembre
-8 gennaio
 
-Completa quelli in RU 2014 3141, 2015 695 e 3839.
+RU 2014 3141, 2015 695 3839 e 2016 987.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1472,23 +1472,23 @@ DFAE (www.dfae.admin.ch/trattati).
 2015
 2014
 2014
-2014
-2014
-2015
-2014
-2014
-2014
-2014
-2014
-2015
-2014
-2015
-2014
-2015
 2015
 2014
 2014
 2015
+2014
+2014
+2014
+2014
+2014
+2015
+2014
+2015
+2014
+2015
+2015
+2014
+2014
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
@@ -1498,6 +1498,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -1508,17 +1509,21 @@ Myanmar
 Namibia
 Niger
 Norvegia
+Pakistan
 Panama
 Perù
+Regno Unito
 Ruanda
 Samoa
 Seicelle
 Siria
+Slovacchia
 Spagna
 Sudafrica
 Sudan
 Svizzera
 Tagikistan
+Togo
 Uganda
 Ungheria
 Unione europea*
@@ -1526,6 +1531,7 @@ Uruguay
 Vanuatu
 Vietnam
 
+10 ottobre
 18 agosto
 17 dicembre
 16 maggio
@@ -1536,17 +1542,21 @@ Vietnam
 15 maggio
 2 luglio
 1° ottobre
+23 novembre
 12 dicembre
 8 luglio
+22 febbraio
 20 marzo
 20 maggio
 20 aprile
 5 aprile
+29 dicembre
 3 giugno
 10 gennaio
 7 luglio
 11 luglio
-4 settembre
+12 settembre
+10 febbraio
 25 giugno
 29 aprile
 16 maggio
@@ -1558,6 +1568,7 @@ Vietnam
 
 Entrata in vigore
 
+2014 A
 2015
 2012 A
 2012
@@ -1568,17 +1579,21 @@ Entrata in vigore
 2014 A
 2014
 2013
+2015 A
 2012
 2014
+2016
 2012
 2014 A
 2012
 2013 A
+2015 A
 2014
 2013
 2014
 2014
 2013
+2016
 2014 A
 2014
 2014
@@ -1586,6 +1601,7 @@ Entrata in vigore
 2014
 2014 A
 
+8 gennaio
 16 novembre
 12 ottobre
 12 ottobre
@@ -1596,17 +1612,21 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+21 febbraio
+12 ottobre
+12 ottobre
+22 maggio
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+28 marzo
 12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
+10 maggio
 12 ottobre
 12 ottobre
 12 ottobre
@@ -1614,6 +1634,7 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 
+2015
 2015
 2014
 2014
@@ -1624,17 +1645,21 @@ Entrata in vigore
 2014
 2014
 2014
+2016
+2014
+2014
+2016
+2014
+2014
+2014
+2014
+2016
 2014
 2014
 2014
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
+2016
 2014
 2014
 2014
