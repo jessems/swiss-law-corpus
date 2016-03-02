@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Costituzione del Cantone di Basilea Città, del 23 marzo 2005"
 lang: "it"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20150311-it-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Basilea Città
-del 23 marzo 2005 (Stato 11 aprile 2015)2
+del 23 marzo 2005 (Stato 3 marzo 2016)2
 
 Conscio della sua responsabilità verso il creato e consapevole dei limiti del potere
 dell’essere umano, il Popolo del Cantone di Basilea Città si è dato la presente
@@ -100,14 +100,12 @@ interparlamentare
 Il Cantone di Basilea Città persegue una cooperazione intercantonale e
 transfrontaliera tra i parlamenti e promuove a tal fine la creazione di
 istituzioni comuni.
-
-Principi
-dell’attività
-dello Stato
+§5
 
 1 Il diritto è fondamento e limite dell’attività dello Stato.
-
-§5
+Principi
+dell’attività dello
+Stato
 2 L’attività dello Stato dev’essere improntata all’interesse pubblico ed
 
 essere proporzionata.
@@ -344,8 +342,7 @@ il rimedio giuridico del ricorso a tutela dei diritti fondamentali;
 
 f.
 
-i diritti in caso di privazione della libertà e la protezione
-dall’arresto arbitrario;
+i diritti in caso di privazione della libertà e la protezione dall’arresto arbitrario;
 
 g.
 
@@ -357,8 +354,7 @@ il divieto di procedere penalmente due volte contro la stessa
 persona per lo stesso fatto.
 
 § 13
-Limiti
-dei diritti
+Limiti dei diritti
 fondamentali
 
 1 Qualsiasi limitazione dei diritti fondamentali richiede una base le-
@@ -1134,30 +1130,26 @@ re prestiti.
 
 16
 
-131.222.1
-
 Basilea Città
 
-§ 62
+131.222.1
+
 Finanziamento
 dei compiti
 
-1 Il
+1 Il Cantone e i Comuni politici sopperiscono alle spese connesse al-
 
-Cantone e i Comuni politici sopperiscono alle spese connesse
-all’adempimento dei loro compiti per mezzo del gettito fiscale e di
-altri introiti.
-
+§ 62
+l’adempimento dei loro compiti per mezzo del gettito fiscale e di altri
+introiti.
 2 Nel regolare la ripartizione della responsabilità finanziaria tra Canto-
 
 ne e Comuni politici, il Cantone considera il principio secondo cui i
 compiti sono finanziati dall’ente pubblico che li dispone e ne fruisce.
-3 Il
+3 Il Cantone regola il finanziamento in modo da creare incentivi all’i-
 
-Cantone regola il finanziamento in modo da creare incentivi
-all’iniziativa individuale e a un comportamento economicamente
-corretto, e tiene conto dell’importanza che possono avere per il Cantone Comuni di residenza fiscalmente attrattivi.
-
+niziativa individuale e a un comportamento economicamente corretto,
+e tiene conto dell’importanza che possono avere per il Cantone Comuni di residenza fiscalmente attrattivi.
 4 Il Cantone compensa adeguatamente i Comuni per l’adempimento
 
 dei compiti che delega loro.
@@ -1502,10 +1494,11 @@ rali.
 § 90
 Vigilanza
 
-1 Il Gran Consiglio esercita l’alta vigilanza sul Consiglio di Stato,
+1 Il Gran Consiglio esercita l’alta vigilanza sul Consiglio di Stato, sul-
 
-sull’amministrazione, sulle autorità giudiziarie e sugli altri enti incaricati di compiti pubblici, per quanto essi svolgano compiti che
-rientrano nelle incombenze del Cantone.
+l’amministrazione, sulle autorità giudiziarie e sugli altri enti incaricati
+di compiti pubblici, per quanto essi svolgano compiti che rientrano
+nelle incombenze del Cantone.
 2 Esso approva i rendiconti annuali del Consiglio di Stato, dei tribuna-
 
 li, del difensore civico e delle aziende amministrative autonome.
@@ -1546,10 +1539,9 @@ urbano;
 
 Basilea Città
 
-f.
+f.8
 
-conferisce la cittadinanza cantonale, fatta salva la competenza
-del Consiglio di Stato;
+...
 
 g.
 
@@ -1607,7 +1599,12 @@ nei limiti fissati dalla legge.
 Pubblicità dei
 dibattiti
 
+8
+
 I dibattiti del Gran Consiglio sono pubblici.
+
+Abrogata in votazione popolare il 27 nov. 2011, con effetto dal 1° lug. 2012. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
 
 23
 
@@ -1717,8 +1714,7 @@ prefissati;
 
 d.
 
-rappresentando il Cantone e la Città di Basilea all’interno e
-all’esterno.
+rappresentando il Cantone e la Città di Basilea all’interno e all’esterno.
 
 2 In materia di sviluppo sostenibile, il Consiglio di Stato si avvale della
 
@@ -1821,11 +1817,7 @@ procede alle nomine che non siano di competenza di altri organi;
 
 Basilea Città
 
-d.
-
-conferisce la cittadinanza cantonale alle persone che hanno il
-diritto di essere naturalizzate;
-
+d.9 conferisce la cittadinanza;
 e.
 
 presenta al Gran Consiglio un rendiconto annuale su tutti i settori dell’amministrazione cantonale;
@@ -1879,10 +1871,11 @@ nale d’appello.
 2 La legge può istituire altre autorità della giurisdizione penale, segna-
 
 tamente per la giurisdizione penale minorile.
-3 La legge può attribuire competenze in materia di diritto penale ammi-
 
-nistrativo anche alle autorità amministrative cantonali o comunali. È
-fatto salvo il riesame in sede giudiziaria.
+9
+
+Accettata in votazione popolare il 27 nov. 2011, in vigore dal 1° lug. 2012. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
 
 27
 
@@ -1890,6 +1883,10 @@ fatto salvo il riesame in sede giudiziaria.
 
 Costituzioni cantonali
 
+3 La legge può attribuire competenze in materia di diritto penale ammi-
+
+nistrativo anche alle autorità amministrative cantonali o comunali. È
+fatto salvo il riesame in sede giudiziaria.
 § 115
 Giurisdizione
 amministrativa
@@ -1906,7 +1903,7 @@ costituzionale
 a.
 
 i ricorsi per violazione dei diritti costituzionali garantiti dalla
-Costituzione federale8 o dalla Costituzione cantonale, quando
+Costituzione federale10 o dalla Costituzione cantonale, quando
 non vi siano altri rimedi giuridici per farli valere;
 
 b.
@@ -1958,12 +1955,7 @@ prema nelle controversie civili, penali, amministrative e costituzionali.
 
 sciplinate dalla legge. Devono essere garantite l’affidabilità e la celerità dei procedimenti, nonché l’indipendenza dei tribunali in materia
 organizzativa.
-3 Nell’ambito di convenzioni regionali, la legge può affidare determi-
-
-nate competenze giurisdizionali a tribunali regionali.
-4 Il Tribunale d’appello esercita la vigilanza su tutti i tribunali.
-5 I tribunali fanno annualmente rapporto al Gran Consiglio.
-8
+10
 
 28
 
@@ -1972,6 +1964,12 @@ RS 101
 131.222.1
 
 Basilea Città
+
+3 Nell’ambito di convenzioni regionali, la legge può affidare determi-
+
+nate competenze giurisdizionali a tribunali regionali.
+4 Il Tribunale d’appello esercita la vigilanza su tutti i tribunali.
+5 I tribunali fanno annualmente rapporto al Gran Consiglio.
 
 5. Difensore civico
 § 118
@@ -2023,6 +2021,12 @@ b.
 
 i redditi patrimoniali;
 
+29
+
+131.222.1
+
+Costituzioni cantonali
+
 c.
 
 le prestazioni della Confederazione e di terzi;
@@ -2031,18 +2035,12 @@ d.
 
 l’emissione e l’assunzione di prestiti.
 
-29
-
-131.222.1
-
-Costituzioni cantonali
-
+§ 122
 Imposte e altri
 tributi
 
 1 Il Cantone riscuote imposte dirette dalle persone fisiche e dalle per-
 
-§ 122
 sone giuridiche.
 2 La legge determina le imposte riscosse dal Cantone e i tributi che il
 
@@ -2338,8 +2336,7 @@ e pubblicate prima dell’entrata in vigore della presente Costituzione,
 ma che, ai sensi del § 6 IRG, sono state depositate soltanto dopo,
 devono, per la loro riuscita formale, essere provviste di almeno 3000
 firme valide. Il termine per la raccolta delle firme ai sensi del § 47
-capoverso 4 della presente Costituzione comincia a decorrere
-dall’entrata in vigore della presente Costituzione.
+capoverso 4 della presente Costituzione comincia a decorrere dall’entrata in vigore della presente Costituzione.
 2 Per le iniziative depositate ai sensi del § 6 IRG prima dell’entrata in
 
 vigore della presente Costituzione, le disposizioni dell’IRG si applicano conformemente alla Costituzione del 2 dicembre 1889.
@@ -2412,13 +2409,13 @@ Costituzioni cantonali
 
 Indice delle materie
 I numeri indicano gli art. e parti di art. della Costituzione
-Aggregazioni
+Aggreg91azioni
 – garanzia
 – del territorio dei Comuni 58
-– dell'esistenza dei Comuni 58
+– dell’esistenza dei Comuni 58
 Amministrazione 101 ss
 – alta vigilanza del Gran Consiglio
-sull' 90
+sull’ 90
 – amministrazione
 – cantonale 111
 – giudiziaria 112
@@ -2527,7 +2524,7 @@ Basilea Città
 
 – del territorio dei Comuni 58
 – del patrimonio dei Comuni 58
-– dell'esistenza dei Comuni 58
+– dell’esistenza dei Comuni 58
 – gestione di
 – ospedali pubblici 27
 – cliniche pubbliche 27
@@ -2614,8 +2611,8 @@ Chiesa (e) 126 ss
 – uscita dalla 128
 Cittadinanza 39 ss
 – cittadinanza svizzera 42
-– conferiscono della cittadinanza
-– cantonale 91, 110
+– conferimento della
+– cantonale 110
 – comunale 64
 – esercizio del diritto di voto 42
 – promozione del conferimento della
@@ -2681,14 +2678,14 @@ forze a far fronte ai 6
 – Comuni politici 60
 – sanità 26
 – sostegno della Confederazione
-nell'esercizio dei suoi 2
+nell’esercizio dei suoi 2
 – verifica dell’adempimento dei 16
 – vigilanza del Consiglio di Stato 108
 Comune (i) 56 ss
 – aggregazione del 58
 – autonomia comunale 140
 – autonomia del 59 ss
-– garanzia dell'59
+– garanzia dell’59
 – beni pubblici 38
 – circondari elettorali 45
 – collaborazione
@@ -2720,7 +2717,7 @@ comunale 64
 – garanzia
 – del patrimonio 58
 – del territorio del 58
-– dell'esistenza del 58
+– dell’esistenza del 58
 – giudice unico 147
 – giurisdizione
 – costituzionale 116
@@ -2860,7 +2857,7 @@ Costituzione
 – diritti fondamentali 11
 – disposizioni transitorie 141
 – divisione dei poteri 69
-– garanzia dell'autonomia comunale 59
+– garanzia dell’autonomia comunale 59
 – giurisdizione costituzionale 116
 – iniziativa popolare
 – elaborata 47
@@ -2942,7 +2939,7 @@ Consiglio 89
 – procedura elettorale 46
 Garanzia/e
 – dei diritti fondamentali 11
-– dell'autonomia comunale 59
+– dell’autonomia comunale 59
 – procedurali 12
 
 40
@@ -3029,12 +3026,12 @@ Indennità
 – riparazione morale 78
 Iniziativa
 – accertamento formale di riuscita
-dell'48
+dell’48
 – controprogetto 50
 – decisione circa la validità delle 91
 – diritto
 – d’iniziativa nei Comuni 65
-– di lanciare un'41
+– di lanciare un’41
 – giurisdizione costituzionale 116
 – popolare
 – elaborata 47
@@ -3109,7 +3106,11 @@ di Stato 107
 – affinità 72
 – parentela 72
 – indipendenza dei tribunali 112
-– informazione del pubblico sull'attività della autorità 75
+–
+informazione
+del
+pubblico
+sull’attività della autorità 75
 – iniziativa popolare 47, 49
 – limitazione dei diritti fondamentali
 13

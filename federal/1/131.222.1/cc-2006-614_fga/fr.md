@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Constitution du canton de Bâle-Ville, du 23 mars 2005"
 lang: "fr"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20150311-fr-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Bâle-Ville
-du 23 mars 2005 (Etat le 11 mars 2015)2
+du 23 mars 2005 (Etat le 3 mars 2016)2
 
 Conscient de sa responsabilité envers la Création et des limites du pouvoir de l’être
 humain, le peuple du canton de Bâle-Ville se donne la Constitution que voici:
@@ -66,12 +66,12 @@ transfrontalière
 1 Les autorités du canton de Bâle-Ville œuvrent à l’intensification de
 
 la collaboration dans la région. En vue de l’accomplissement de tâches
+communes ou de tâches régionales, elles collaborent avec les autorités
 
 Acceptée en votation populaire du 30 oct. 2005, en vigueur depuis le 13 juil. 2006. Garantie de
 l’Ass. féd. du 28 sept. 2006 (FF 2006 4875 8227).
 1
-Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du
-présent recueil.
+Texte original allemand.
 2
 Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce
 fait différer temporairement de la publication cantonale. La date de l’état est celle du
@@ -83,7 +83,6 @@ dernier AF publié dans la FF.
 
 Constitutions cantonales
 
-communes ou de tâches régionales, elles collaborent avec les autorités
 d’autres cantons, notamment avec celles du canton de Bâle-Campagne, ainsi qu’avec les autorités des communes de l’agglomération et
 de la région du Rhin Supérieur.
 2 Les autorités du canton de Bâle-Ville s’efforcent de conclure des
@@ -1278,14 +1277,15 @@ ciaires à des conditions supplémentaires ou l’étendre à des catégories
 de personnes n’ayant pas le droit de vote dans le canton.
 3 Elle règle l’éligibilité des membres des autres autorités.
 
-§ 71
-Incompatibilités
-
 18
 
 Bâle–Ville
 
 131.222.1
+§ 71
+
+Incompatibilités
+
 1 Les fonctions de membre du Grand Conseil et du Conseil d’Etat, de
 
 chancelier d’Etat, de médiateur, de juge de toutes les autorités judiciaires, de greffier à la Cour d’appel, de procureur et de commissaire
@@ -1478,7 +1478,6 @@ relevant de sa compétence.
 nales importantes soumises à son approbation, il peut conseiller le
 Conseil d’Etat et suivre le travail de ce dernier par l’intermédiaire de
 ses commissions.
-
 § 86
 Planification
 
@@ -1546,17 +1545,17 @@ relèvent de la compétence de l’Etat.
 2 Il approuve les rapports annuels du Conseil d’Etat, des tribunaux, du
 
 médiateur et des services administratifs indépendants.
-
 § 91
 Autres tâches
 
+7
+
 22
+
+RS 101
 
 1 Le Grand Conseil
 
-Bâle–Ville
-
-131.222.1
 a.
 
 exerce les droits de participation conférés aux cantons par la
@@ -1567,6 +1566,9 @@ b.
 tranche en cas de conflit de compétence opposant des autorités
 suprêmes de l’Etat;
 
+Bâle–Ville
+
+131.222.1
 c.
 
 constate le résultat des élections cantonales;
@@ -1579,10 +1581,9 @@ e.
 
 décide des rectifications de frontières cantonales ou municipales;
 
-f.
+f.8
 
-octroie le droit de cité cantonal sous réserve des compétences
-du Conseil d’Etat;
+…
 
 g.
 
@@ -1627,11 +1628,19 @@ travail au Grand Conseil.
 
 Présidence
 
-7
-
 Les députés élisent parmi leurs membres le président du Grand Conseil et son suppléant pour une année.
 
-RS 101
+Commissions
+
+1 Le Grand Conseil constitue des commissions chargées de préparer
+
+§ 95
+ses délibérations.
+
+8
+
+Abrogée en votation populaire du 27 nov. 2011, avec effet au 1er juil. 2012.
+Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
 
 23
 
@@ -1639,12 +1648,6 @@ RS 101
 
 Constitutions cantonales
 
-§ 95
-Commissions
-
-1 Le Grand Conseil constitue des commissions chargées de préparer
-
-ses délibérations.
 2 Pour accomplir leurs tâches, les commissions ont le droit d’obtenir
 
 des renseignements, de consulter des documents et de mener des
@@ -1869,11 +1872,7 @@ c.
 
 les élections, à moins que d’autres organes n’en soient chargés;
 
-d.
-
-l’octroi du droit de cité cantonal aux personnes ayant le droit
-d’être naturalisées;
-
+d.9 l’octroi du droit de cité cantonal;
 e.
 
 la présentation au Grand Conseil d’un rapport annuel portant
@@ -1909,10 +1908,10 @@ Généralités
 1 Les tribunaux sont indépendants et ne sont soumis qu’à la loi.
 2 L’administration de la justice relève des tribunaux.
 
-§ 113
-Juridiction civile
+9
 
-La juridiction civile relève du Tribunal civil et de la Cour d’appel.
+Acceptée en votation populaire du 27 nov. 2011, en vigueur depuis le 1er juil. 2012.
+Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
 
 27
 
@@ -1920,7 +1919,12 @@ La juridiction civile relève du Tribunal civil et de la Cour d’appel.
 
 Constitutions cantonales
 
+§ 113
+Juridiction civile
+
+La juridiction civile relève du Tribunal civil et de la Cour d’appel.
 § 114
+
 Juridiction
 pénale
 
@@ -1950,7 +1954,7 @@ constitutionnelle
 a.
 
 des recours formés pour violation de droits constitutionnels
-garantis par la Constitution fédérale8 ou par la Constitution
+garantis par la Constitution fédérale10 ou par la Constitution
 cantonale, lorsqu’il n’existe pas d’autres voies de droit pour
 les faire valoir;
 
@@ -1970,7 +1974,7 @@ des litiges portant sur la protection de l’autonomie des communes.
 
 2 Ne peuvent pas faire l’objet d’un recours à la Cour constitutionnelle:
 
-8
+10
 
 28
 
@@ -1994,16 +1998,15 @@ d.
 
 l’urgence d’une loi;
 
+Bâle–Ville
+
+131.222.1
 e.
 
 les arrêtés au moyen desquels le Grand Conseil accorde ou retire la reconnaissance de l’Etat à des Eglises ou communautés
 religieuses de droit privé.
 
-Bâle–Ville
-
-131.222.1
 § 117
-
 Organisation,
 procédure et
 surveillance
@@ -2048,6 +2051,13 @@ de la transparence et de la publicité.
 4 Avant d’assumer de nouvelles tâches, l’Etat et les communes en
 
 évaluent les conséquences économiques et financières.
+
+29
+
+131.222.1
+
+Constitutions cantonales
+
 § 120
 Frein à
 l’endettement
@@ -2056,13 +2066,6 @@ l’endettement
 
 financière ne dépasse pas, à moyen terme, la limite fixée par la loi. Il
 garantit la stabilité durable de son budget.
-
-29
-
-131.222.1
-
-Constitutions cantonales
-
 2 Les dépenses annuelles sont fixées compte tenu de la situation finan-
 
 cière et du principe de la continuité dans l’évolution des dépenses.
@@ -2657,7 +2660,7 @@ en cas de procédure judiciaire 12
 des patients 265
 exclusifs de l'Etat 382
 populaires
-– droit de cité, naturalisation 39, 64, 91,
+– droit de cité, naturalisation 39, 64,
 1101d
 – de vote 40–43, 44
 – suisses de l’étranger 443
