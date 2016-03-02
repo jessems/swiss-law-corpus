@@ -4,23 +4,20 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Costituzione del Cantone di Appenzello Interno, del 24 novembre 1872"
 lang: "it"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20150311-it-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20160303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-131.224.2
-
 Traduzione1
+
+131.224.2
 
 Costituzione
 del Cantone di Appenzello Interno
-del 24 novembre 1872 (Stato 11 marzo 2015)2
+del 24 novembre 1872 (Stato 3 marzo 2016)2
 
-Sezione I:
-
-Disposizioni generali
-
+Sezione I: Disposizioni generali
 Art. 1
 1 La presente Costituzione è quella di uno Stato popolare, membro confederale della
 
@@ -29,9 +26,8 @@ l’esercita nella Landsgemeinde.
 2 Il Popolo si dà la propria Costituzione, decide circa l’accettazione o la reiezione
 
 delle leggi e partecipa alle elezioni che competono alla Landsgemeinde.
-3 In tutte le votazioni popolari e consiliari decide la maggioranza assoluta dei votanti.
+3 Il Gran Consiglio emana mediante ordinanza le disposizioni necessarie.3
 
-I Distretti e i Comuni hanno facoltà di sostituire al voto palese nell’Assemblea comunale il voto segreto alle urne. L’introduzione del voto alle urne è decisa a scrutinio segreto. Il Gran Consiglio disciplina in un’ordinanza il voto alle urne.3
 Art. 2
 1 In virtù della Costituzione è riconosciuta per principio piena libertà e sono di per sé
 garantiti i seguenti diritti: uguaglianza dei cittadini, uguaglianza dinanzi alla legge e
@@ -55,9 +51,8 @@ conferimento della garanzia federale pubblicati nel FF. Può divergere temporane
 dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi
 alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
 3
-Originario cpv. 4, modificato ed accettato come cpv. 3 dalla Landsgemeinde del
-24 apr. 1966, in vigore dal 24 apr. 1966. Garanzia dell’AF del 6 ott. 1966 (FF 1966 II 471
-325 ediz. ted. 385 329 ediz. franc.).
+Accettato dalla Landsgemeinde del 28 apr. 2013, in vigore dal 28 apr. 2013. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 6 lett. a, 2015 6231).
 4
 Accettato dalla Landsgemeinde del 30 apr. 2000, in vigore dal 30 apr. 2000. Garanzia
 dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
@@ -205,12 +200,15 @@ Ogni cittadino del Cantone e ogni Svizzero domiciliato nel Cantone è, secondo
 quanto disposto dal diritto federale, obbligato al servizio militare.
 Art. 918
 Le modifiche del sistema fiscale sono di competenza esclusiva della Landsgemeinde.
+Art. 10
+1 ... 19
 
 14
 15
 16
 17
 18
+19
 
 4
 
@@ -224,13 +222,13 @@ Abrogato dalla Landsgemeinde del 30 apr. 1995, con effetto dal 1° gen. 1997. Ga
 dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+Abrogato dalla Landsgemeinde del 30 apr. 1995, con effetto dal 1° gen. 1997. Garanzia
+dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 
 Appenzello Interno
 
 131.224.2
 
-Art. 10
-1 ... 19
 2 Lo Stato ha un ampio diritto di vigilanza sull’attività e la gestione delle autorità nei
 
 diversi settori della vita comunale.20
@@ -260,8 +258,10 @@ spese con adeguati sussidi dello Stato, il quale si premura del perfezionamento 
 sistema scolastico di base.24
 Art. 1325
 Il Gran Consiglio decide circa l’acquisto della cittadinanza cantonale.
+Art. 14
+Le questioni inerenti al domicilio sono trattate ai sensi di quanto disposto dal diritto
+federale.
 
-19
 20
 21
 22
@@ -269,8 +269,6 @@ Il Gran Consiglio decide circa l’acquisto della cittadinanza cantonale.
 24
 25
 
-Abrogato dalla Landsgemeinde del 30 apr. 1995, con effetto dal 1° gen. 1997. Garanzia
-dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 Accettato dalla Landsgemeinde del 30 apr. 1995, in vigore dal 1° gen. 1997. Garanzia
 dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 Abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal 27 apr. 2003. Garanzia
@@ -290,14 +288,7 @@ dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 2, 1993 IV 409).
 
 Costituzioni cantonali
 
-Art. 14
-Le questioni inerenti al domicilio sono trattate ai sensi di quanto disposto dal diritto
-federale.
-
-Sezione II:
-
-Suddivisione del Cantone
-
+Sezione II: Suddivisione del Cantone
 Art. 15
 1 Il Cantone di Appenzello Interno è suddiviso in sei Distretti:
 
@@ -321,8 +312,10 @@ Art. 1626
 
 svizzeri d’ambo i sessi residenti nel Cantone che hanno compiuto i 18 anni e sono
 iscritti nel catalogo elettorale.
-2 Chi è interdetto per infermità o debolezza mentali (art. 369 CC27) è escluso dal
-diritto di voto.
+2 È escluso dal diritto di voto chi a causa di durevole incapacità di discernimento è
+
+sottoposto a curatela generale o è rappresentato da una persona che ha designato con
+mandato precauzionale.27
 3 In materia comunale, gli aventi diritto di voto esercitano i loro diritti nel domicilio
 
 politico.
@@ -332,26 +325,29 @@ Art. 18
 1 Sino all’età di 65 anni compiuti, ogni avente diritto di voto è tenuto ad accettare la
 
 sua elezione al Consiglio di Stato o al Tribunale cantonale o la sua nomina a una
-funzione da parte del Gran Consiglio, del Consiglio di Stato, dell’Assemblea distret-
+funzione da parte del Gran Consiglio, del Consiglio di Stato, dell’Assemblea distrettuale, della parrocchia o del Comune scolastico, ovvero da parte di un tribunale, del
+Consiglio distrettuale, del Consiglio parrocchiale o del Consiglio scolastico.28
+2 Non sottostanno a quest’obbligo anche prima di aver compiuto i 65 anni coloro
+
+che, complessivamente per almeno otto anni, sono stati membri di una delle autorità
 
 26
 27
+28
 
 6
 
 Accettato dalla Landsgemeinde del 26 apr. 1992, in vigore dal 26 apr. 1992. Garanzia
 dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 8, II 163).
-RS 210
+Accettato dalla Landsgemeinde del 26 apr. 2015, in vigore dal 26 apr. 2015. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 6 lett. b, 2015 6231).
+Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 
 Appenzello Interno
 
 131.224.2
 
-tuale, della parrocchia o del Comune scolastico, ovvero da parte di un tribunale, del
-Consiglio distrettuale, del Consiglio parrocchiale o del Consiglio scolastico.28
-2 Non sottostanno a quest’obbligo anche prima di aver compiuto i 65 anni coloro
-
-che, complessivamente per almeno otto anni, sono stati membri di una delle autorità
 menzionate nel capoverso 1. Nessuno può inoltre essere costretto ad assumere tali
 funzioni per più di quattro anni.29
 3 L’autorità di ricorso è il Gran Consiglio.30
@@ -377,17 +373,17 @@ Art. 20
 direttore delle costruzioni («Bauherr») e il direttore della polizia («Landesfähndrich»);
 2.
 
-28
+il Tribunale cantonale, composto di un presidente e di dodici membri, di cui
+un rappresentante per Distretto;
+
+3.33 ...
+
 29
 30
 31
 32
+33
 
-il Tribunale cantonale, composto di un presidente e di dodici membri, di cui
-un rappresentante per Distretto;
-
-Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Garanzia
 dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
@@ -396,6 +392,8 @@ Accettato dalla Landsgemeinde del 29 apr. 2007, in vigore dal 29 apr. 2007. Gara
 dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 6, 2007 6913).
 Accettato dalla Landsgemeinde del 30 apr. 1995, in vigore dal 1° gen. 1997. Garanzia
 dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
+Abrogato dalla Landsgemeinde del 24 apr. 1994, con effetto dal 30 apr. 1995. Garanzia
+dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 
 7
 
@@ -403,7 +401,6 @@ dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 
 Costituzioni cantonali
 
-3.33 ...
 Art. 20bis 34
 Negli anni in cui si svolgono le elezioni per il rinnovo integrale del Consiglio nazionale, la Landsgemeinde ordinaria elegge il deputato del Cantone al Consiglio degli
 Stati.
@@ -431,7 +428,6 @@ Consiglio.
 
 tivamente in caso di controversie.
 
-33
 34
 35
 
@@ -440,8 +436,6 @@ tivamente in caso di controversie.
 
 8
 
-Abrogato dalla Landsgemeinde del 24 apr. 1994, con effetto dal 30 apr. 1995. Garanzia
-dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Originario n. 2. L’originario n. 1 è stato abrogato dalla Landsgemeinde del 25 apr. 1993,
@@ -513,7 +507,7 @@ cantonale, nonché, in casi di secondaria importanza, anche della legislazione f
 2 Esso determina i confini dei Distretti e dei Comuni.43
 3 Decide circa l’adesione a trattati intercantonali, nonché circa la loro modifica o
 
-denuncia.44
+denuncia e può disciplinarne l’esecuzione.44
 4 Decide altresì se in nome del Cantone debba essere lanciata una domanda di refe-
 
 rendum (art. 141 cpv. 1 della Costituzione federale45) o un’iniziativa (art. 160 cpv. 1
@@ -523,13 +517,15 @@ Art. 2847
 2 Esso conferisce la cittadinanza cantonale.
 
 Art. 2948
-1 Il Gran Consiglio vigila sull’andamento degli affari di tutte le autorità.
+1 Il Gran Consiglio vigila sull’andamento degli affari di tutte le autorità. Può discipli-
+
+nare i diritti e i doveri di autorità e impiegati cantonali e stabilire l’organizzazione
+amministrativa del Cantone, compresi gli emolumenti. Emana le disposizioni necessarie per la cassa d’assicurazione cantonale.49
 2 Esso prende atto dei rapporti annuali del Consiglio di Stato e del Tribunale cantonale, nonché di quelli di altre autorità previsti dalla legislazione.
 3 Determina l’entità dell’imposizione fiscale.
 4 Stabilisce il bilancio di previsione degli introiti e delle spese di tutte le ammini-
 
-strazioni e di tutti i tribunali del Cantone per ogni anno amministrativo.49
-5 Esamina e approva annualmente il conto di Stato.50
+strazioni e di tutti i tribunali del Cantone per ogni anno amministrativo.50
 
 42
 43
@@ -547,7 +543,8 @@ Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Gara
 dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 Accettato dalla Landsgemeinde del 29 apr. 2007, in vigore dal 29 apr. 2007. Garanzia
 dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 6, 2007 6913).
-Originario cpv. 2.
+Originario cpv. 2. Accettato dalla Landsgemeinde del 28 apr. 2013, in vigore dal 28 apr.
+2013. Garanzia dell’AF del 3 mar. 2016 (FF 2016 1975 art. 6 lett. a, 2015 6231).
 RS 101
 Originario cpv. 3. Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr.
 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
@@ -555,8 +552,8 @@ Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Gara
 dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Garanzia
 dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
-Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+Accettato dalla Landsgemeinde del 28 apr. 2013, in vigore dal 28 apr. 2013. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 6 lett. a, 2015 6231).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 
@@ -564,7 +561,9 @@ Appenzello Interno
 
 131.224.2
 
-Art. 29bis 51
+5 Esamina e approva annualmente il conto di Stato.51
+
+Art. 29bis 52
 1 Il Gran Consiglio elegge per un anno:
 
 a.
@@ -586,10 +585,11 @@ Art. 30
 1 Il Consiglio di Stato si compone dei membri designati nell’articolo 20 numero 1,
 
 eletti dalla Landsgemeinde; essi non possono appartenere al Gran Consiglio, a un
-Consiglio distrettuale, a un tribunale o a un’autorità locale.52
+Consiglio distrettuale, a un tribunale o a un’autorità locale.53
 2 Il Consiglio di Stato ripartisce gli affari governativi fra i suoi membri.
-3 Esso [il Consiglio di Stato] esegue le leggi e le decisioni della Landsgemeinde,
-nonché le ordinanze e le decisioni del Gran Consiglio.53
+3 Esso esegue le leggi e le decisioni della Landsgemeinde, nonché le ordinanze e le
+
+decisioni del Gran Consiglio.54
 4 Cura le relazioni diplomatiche.
 5 Sbriga tutte le pratiche governative che non siano espressamente affidate a un’altra
 
@@ -597,19 +597,16 @@ autorità prevista dalla Costituzione.
 6 Emana le disposizioni necessarie in materia di domicilio e dimora.
 7 Vigila in particolare sull’ambito ecclesiastico e sull’amministrazione dei beni delle
 
-cooperative d’utenza.54
-8 Provvede affinché sia data celermente risposta ai ricorsi che, conformemente alla
-
-legislazione, gli sono indirizzati in merito all’amministrazione della giustizia e
-all’attività delle autorità locali.55
+cooperative d’utenza.55
 
 51
 52
 53
 54
-
 55
 
+Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Accettato dalla Landsgemeinde del 24 apr. 2005, in vigore dal 24 apr. 2005. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 3, 2609).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
@@ -619,9 +616,6 @@ dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 2 2012 7501).
 Originario cpv. 8. Accettato dalla Landsgemeinde del 30 apr. 1995, in vigore dal 1° gen.
 1997. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101). L’originario
 cpv. 7 è stato abrogato dall’art. 209 n. 1 della L del 30 apr. 1911 d’introduzione del Codice civile svizzero.
-Originario cpv. 9. Accettato dalla Landsgemeinde del 24 apr. 1949, in vigore dal
-24 apr. 1949. Garanzia dell’AF del 29 set. 1949 (FF 1949 II 587 353 ediz. ted. 591
-353 ediz. franc.).
 
 11
 
@@ -629,13 +623,17 @@ Originario cpv. 9. Accettato dalla Landsgemeinde del 24 apr. 1949, in vigore dal
 
 Costituzioni cantonali
 
+8 Provvede affinché sia data celermente risposta ai ricorsi che, conformemente alla
+
+legislazione, gli sono indirizzati in merito all’amministrazione della giustizia e
+all’attività delle autorità locali.56
 9 Conclude accordi programmatici con la Confederazione. Se gli impegni finanziari
 
 connessi a un accordo programmatico superano gli importi previsti dall’articolo 7ter
 della presente Costituzione o se la conclusione di un tale accordo rende necessaria la
 modifica della Costituzione, di una legge o di un’ordinanza, l’accordo dev’essere
 sottoposto rispettivamente al Gran Consiglio e alla Landsgemeinde. In tal caso, il
-Gran Consiglio dev’essere coinvolto nei negoziati.56
+Gran Consiglio dev’essere coinvolto nei negoziati.57
 10 Non possono far parte simultaneamente del Consiglio di Stato o di un tribunale:
 
 –
@@ -650,29 +648,24 @@ i parenti in linea retta o sino al secondo grado in linea collaterale;
 
 –
 
-gli affini in linea retta.57
+gli affini in linea retta.58
 
 11 In casi di una certa importanza, possono essere chiamati a collaborare i presidenti
+o anche i vicepresidenti distrettuali.59
 
-o anche i vicepresidenti distrettuali.58
 Art. 31
 1 Il Consiglio di Stato si riunisce ogni qual volta il landamano reggente o tre altri
 
 consiglieri di Stato lo ritengano necessario.
-2 Per la validità delle decisioni è necessaria la presenza di quattro membri.59
+2 Per la validità delle decisioni è necessaria la presenza di quattro membri.60
 
 c. Landamano
 Art. 32
-1 Il landamano reggente presiede la Landsgemeinde e il Consiglio di Stato.60
+1 Il landamano reggente presiede la Landsgemeinde e il Consiglio di Stato.61
 2 Egli firma gli atti emananti da tali autorità e funge da guardasigilli.
-3 La
-
-Cancelleria dello Stato è direttamente sottoposta ai suoi ordini; egli vigila
-sull’esecuzione delle decisioni del Consiglio di Stato.61
-
-4 In caso d’impedimento, è sostituito dal primo vicelandamano.
 
 56
+
 57
 58
 59
@@ -681,6 +674,9 @@ sull’esecuzione delle decisioni del Consiglio di Stato.61
 
 12
 
+Originario cpv. 9. Accettato dalla Landsgemeinde del 24 apr. 1949, in vigore dal
+24 apr. 1949. Garanzia dell’AF del 29 set. 1949 (FF 1949 II 587 353 ediz. ted. 591
+353 ediz. franc.).
 Accettato dalla Landsgemeinde del 29 apr. 2007, in vigore dal 29 apr. 2007. Garanzia
 dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 6, 2007 6913).
 Accettato dalla Landsgemeinde del 30 apr. 2006, in vigore dal 1° gen. 2007. Garanzia
@@ -691,23 +687,28 @@ Accettato dalla Landsgemeinde del 30 apr. 1995, in vigore dal 1° gen. 1997. Gar
 dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 5, I 1101).
 Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Garanzia
 dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
-Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 
 Appenzello Interno
 
 131.224.2
 
+3 La
+
+Cancelleria dello Stato è direttamente sottoposta ai suoi ordini; egli vigila
+sull’esecuzione delle decisioni del Consiglio di Stato.62
+
+4 In caso d’impedimento, è sostituito dal primo vicelandamano.
+
 2. Autorità distrettuali
-a. Assemblea distrettuale62
-Art. 3363
+a. Assemblea distrettuale63
+Art. 3364
 1 L’Assemblea distrettuale è composta di tutti i residenti nel Distretto che siano
 
-cittadini del Cantone e cittadini svizzeri con diritto di voto secondo l’articolo 16.64
-2 Ha luogo ogni anno una settimana dopo la Landsgemeinde ordinaria.65
+cittadini del Cantone e cittadini svizzeri con diritto di voto secondo l’articolo 16.65
+2 Ha luogo ogni anno una settimana dopo la Landsgemeinde ordinaria.66
 3 Elegge il presidente e il vicepresidente distrettuali, gli altri membri del Consiglio
 
-distrettuale e un membro del tribunale distrettuale.66
+distrettuale e un membro del tribunale distrettuale.67
 4 Negli anni in cui si svolgono le elezioni per il rinnovo integrale del Consiglio na-
 
 zionale, l’Assemblea distrettuale elegge, conformemente all’articolo 22, i membri
@@ -721,11 +722,8 @@ neoeletto subentra per il resto della legislatura.
 7 I Distretti possono fissare a quattro anni al massimo la durata delle funzioni dei
 
 consiglieri distrettuali, dei membri del tribunale distrettuale, dei conciliatori e dei
-loro supplenti.67
-8 ...68
-
-Art. 34
-L’Assemblea distrettuale prende tutte le decisioni di una certa importanza che, conformemente alla presente Costituzione, sono d’interesse comune.
+loro supplenti.68
+8 ...69
 
 62
 63
@@ -734,7 +732,10 @@ L’Assemblea distrettuale prende tutte le decisioni di una certa importanza che
 66
 67
 68
+69
 
+Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Accettato dalla Landsgemeinde del 24 apr. 1994, in vigore dal 30 apr. 1995. Garanzia
@@ -758,23 +759,25 @@ n. 3 195).
 
 Costituzioni cantonali
 
+Art. 34
+L’Assemblea distrettuale prende tutte le decisioni di una certa importanza che, conformemente alla presente Costituzione, sono d’interesse comune.
 Art. 35
 Se, in circondari elettorali differenti, risultano eletti parenti che, ai sensi dell’articolo
 30, non sono eleggibili contemporaneamente, una nuova elezione si svolge nel circondario di rango successivo.
 
 b. Presidente, vicepresidente e consiglieri distrettuali
-Art. 3669
+Art. 3670
 1 Il Consiglio distrettuale si compone di almeno cinque membri.
 2 L’Assemblea distrettuale può precisarne le competenze nell’ambito di un regola-
 
-mento.70
-Art. 3771
+mento.71
+Art. 3772
 Il presidente distrettuale, il suo vice e i consiglieri distrettuali provvedono ad attuare
 le decisioni dell’autorità e a eseguire le decisioni dell’Assemblea distrettuale, nonché
 a esaminare preliminarmente i progetti sottoposti all’Assemblea distrettuale
 dall’autorità medesima o da privati.
 
-Sezione VI72: Autorità giudiziarie
+Sezione VI73: Autorità giudiziarie
 Art. 38
 In ogni Distretto vi è un Ufficio di conciliazione. L’Assemblea distrettuale nomina
 per un biennio il conciliatore e il suo supplente. Non sono eleggibili i membri del
@@ -782,11 +785,7 @@ Consiglio di Stato, i membri dei tribunali e le persone che, a titolo profession
 rappresentano le parti. I particolari circa l’organizzazione e la gestione dell’Ufficio e
 circa le funzioni del conciliatore come organo della giustizia sono specificati nella
 legislazione.
-Art. 3973
-1 Il Tribunale distrettuale funge da tribunale di primo grado per le cause civili e
 
-penali sottoposte alla sua giurisdizione in virtù della legislazione.
-69
 70
 71
 72
@@ -802,17 +801,19 @@ Accettato dalla Landsgemeinde del 27 apr. 2003, in vigore dal 27 apr. 2003. Gara
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Accettato dalla Landsgemeinde del 24 apr. 1949, in vigore dal 24 apr. 1949. Garanzia
 dell’AF del 29 set. 1949 (FF 1949 II 587 353 ediz. ted. 591 353 ediz. franc.).
-Accettato dalla Landsgemeinde del 24 apr. 2005, in vigore dal 24 apr. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 3, 2609).
 
 Appenzello Interno
 
 131.224.2
 
-2 La legislazione disciplina la formazione di sezioni speciali per la trattazione delle
-diverse cause.
+Art. 3974
+1 Il Tribunale distrettuale funge da tribunale di primo grado per le cause civili e
 
-Art. 4074
+penali sottoposte alla sua giurisdizione in virtù della legislazione.
+2 La legislazione disciplina la formazione di sezioni speciali per la trattazione delle
+
+diverse cause.
+Art. 4075
 1 In quanto tribunale civile e penale, il Tribunale cantonale è giurisdizione di appello
 contro le sentenze dei tribunali distrettuali.
 2 In quanto tribunale amministrativo, il Tribunale cantonale è giurisdizione di ricorso
@@ -821,11 +822,11 @@ contro le decisioni delle autorità amministrative del Cantone nel settore del d
 statuale, del diritto amministrativo e del diritto delle assicurazioni sociali.
 3 L’organizzazione del Tribunale cantonale è disciplinata dalla legge.
 
-Art. 41 e 4275
+Art. 41 e 4276
 Art. 43
 1 Se la legislazione non dispone altrimenti, le udienze dei tribunali e la pronuncia
 
-della sentenza sono pubbliche.76
+della sentenza sono pubbliche.77
 2 Il quorum nei tribunali è determinato dalla legislazione.
 3 La legislazione disciplina altresì la tenuta dei processi verbali e il servizio di can-
 
@@ -836,20 +837,16 @@ Art. 44
 giudiziaria ordinaria nel Cantone.
 2 I membri del Consiglio di Stato, del Gran Consiglio e dei Consigli distrettuali non
 
-possono far parte di un tribunale. 77
-Art. 45
-1 L’intera organizzazione della giustizia civile, penale e amministrativa, nonché la
+possono far parte di un tribunale. 78
 
-procedura sono per altro disciplinate dalla legislazione, nei limiti fissati dalla Costituzione. La legislazione può anche stabilire norme completive, sempre che non siano
-contrarie alla Costituzione.
-2 Il giudizio delle cause civili e penali (contravvenzioni) può essere affidato dalla le-
-
-gislazione anche ad autorità o servizi non giudiziari.
 74
 75
 76
 77
+78
 
+Accettato dalla Landsgemeinde del 24 apr. 2005, in vigore dal 24 apr. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 3, 2609).
 Accettato dalla Landsgemeinde del 26 apr. 1998, in vigore dal 26 apr. 1998. Garanzia
 dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 5, 2000 4567).
 Abrogati dalla Landsgemeinde del 26 apr. 1998, con effetto dal 26 apr. 1998. Garanzia
@@ -865,32 +862,37 @@ dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 3, I 804).
 
 Costituzioni cantonali
 
+Art. 45
+1 L’intera organizzazione della giustizia civile, penale e amministrativa, nonché la
+
+procedura sono per altro disciplinate dalla legislazione, nei limiti fissati dalla Costituzione. La legislazione può anche stabilire norme completive, sempre che non siano
+contrarie alla Costituzione.
+2 Il giudizio delle cause civili e penali (contravvenzioni) può essere affidato dalla le-
+
+gislazione anche ad autorità o servizi non giudiziari.
+
 Sezione VII: Autorità locali, ambito ecclesiastico e scolastico
 Art. 46
 1 Le parrocchie e i Comuni scolastici sono composti di persone che hanno capacità di
 
-voto secondo l’articolo 16.78
+voto secondo l’articolo 16.79
 2 Tali persone si riuniscono annualmente in assemblea ordinaria; si riuniscono in
 
-assemblea straordinaria su convocazione del Consiglio parrocchiale o scolastico.79
-3 Esse eleggono il Consiglio parrocchiale e il Consiglio scolastico.80
+assemblea straordinaria su convocazione del Consiglio parrocchiale o scolastico.80
+3 Esse eleggono il Consiglio parrocchiale e il Consiglio scolastico.81
 4 Il Consiglio parrocchiale e il Consiglio scolastico constano di cinque a nove mem-
 
-bri.81
+bri.82
 5 Le parrocchie prendono atto del rapporto annuale sulla gestione finanziaria delle
 
 loro amministrazioni. Decidono, senza intaccare i fondi, circa la copertura delle spese che non possano essere finanziate con gli introiti, nonché circa la realizzazione di
-opere edili di una certa importanza.82
+opere edili di una certa importanza.83
 6 Mediante concordato con un altro Cantone può essere convenuto che gli abitanti
 
 dei due Cantoni che professino la religione cattolica romana o evangelica riformata
 siano riconosciuti da parrocchie dell’altro Cantone come membri a pieno titolo, con
-tutti i pertinenti diritti e doveri. 83
-Art. 47
-Il Consiglio parrocchiale e il Consiglio scolastico dirigono le amministrazioni loro
-subordinate, curando in particolare di promuoverne debitamente le finalità.84
+tutti i pertinenti diritti e doveri. 84
 
-78
 79
 80
 81
@@ -911,19 +913,17 @@ dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
 Originario cpv. 2.
 Originario cpv. 3. Accettato dalla Landsgemeinde del 27 apr. 2008, in vigore dal 27 apr.
 2008. Garanzia dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 2 931).
-Originario cpv. 1. Il tenore dell’originario cpv. 2 è stato abrogato dalla Landsgemeinde del
-25 apr. 2004, con effetto dal 25 apr. 2004. Garanzia dell’AF del 14 mar. 2005 (FF 2005
-2127 art. 1 n. 3, 2004 4981).
-
-131.224.2
 
 Appenzello Interno
 
-Sezione VIII:
+131.224.2
 
-Revisione della Costituzione
+Art. 47
+Il Consiglio parrocchiale e il Consiglio scolastico dirigono le amministrazioni loro
+subordinate, curando in particolare di promuoverne debitamente le finalità.85
 
-Art. 4885
+Sezione VIII: Revisione della Costituzione
+Art. 4886
 1 La presente Costituzione può essere riveduta in ogni tempo, totalmente o parzial-
 
 mente.
@@ -949,28 +949,22 @@ Art. 1
 2 Tutte le leggi e ordinanze e tutti gli altri atti cantonali contenenti norme di diritto di
 
 obbligatorietà generale devono essere pubblicati nelle Raccolte delle leggi. Gli atti
-che non vi figuravano il 1° luglio 1992 sono considerati abrogati.86
-...87
-Art. 288
-1 Le prime elezioni secondo l’articolo 22 capoversi 1 e 2 si svolgeranno nel 2015.
+che non vi figuravano il 1° luglio 1992 sono considerati abrogati.87
 
-Per le elezioni 2011 nonché per le elezioni complementari sino al 2015, i Distretti
 85
+
 86
-
 87
-88
 
+Originario cpv. 1. Il tenore dell’originario cpv. 2 è stato abrogato dalla Landsgemeinde del
+25 apr. 2004, con effetto dal 25 apr. 2004. Garanzia dell’AF del 14 mar. 2005 (FF 2005
+2127 art. 1 n. 3, 2004 4981).
 Accettato dalla Landsgemeinde del 25 apr. 1982, in vigore dal 25 apr. 1982. Garanzia
 dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 3 721).
 Originario cpv. 3. Accettato dalla Landsgemeinde del 25 apr. 1993, in vigore dal 25 apr.
 1993. Garanzia dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 2, 1993 IV 409).
 L’originario cpv. 2 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal
 27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
-L’originario cpv. 4 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal
-27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
-Accettato dalla Landsgemeinde del 1° mag 2011, in vigore dal 1° mag. 2011. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 2, 2012 7501).
 
 17
 
@@ -978,6 +972,11 @@ dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 2, 2012 7501).
 
 Costituzioni cantonali
 
+...88
+Art. 289
+1 Le prime elezioni secondo l’articolo 22 capoversi 1 e 2 si svolgeranno nel 2015.
+
+Per le elezioni 2011 nonché per le elezioni complementari sino al 2015, i Distretti
 hanno diritto a un deputato ogni 300 abitanti e a un ulteriore deputato se il numero di
 abitanti rimanenti eccede 150; è determinante il risultato del censimento federale
 della popolazione 2000.
@@ -986,7 +985,7 @@ della popolazione 2000.
 Consiglio di Stato abroga l’articolo 2 delle disposizioni transitorie dopo
 l’esecuzione del capoverso 1.
 
-Art. 389
+Art. 390
 1 Con l’accettazione della modifica dell’articolo 33, il mandato dei giudici eletti al
 
 tribunale distrettuale ha termine; fa eccezione il membro con la maggiore anzianità
@@ -1000,13 +999,19 @@ legislatura.
 
 capoverso 2.
 
-Disposizione transitoria della modifica del 1° maggio 201190
+Disposizione transitoria della modifica del 1° maggio 201191
 
+88
 89
 90
+91
 
 18
 
+L’originario cpv. 4 è stato abrogato dalla Landsgemeinde del 27 apr. 2003, con effetto dal
+27 apr. 2003. Garanzia dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 3, 2004 4981).
+Accettato dalla Landsgemeinde del 1° mag 2011, in vigore dal 1° mag. 2011. Garanzia
+dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 2, 2012 7501).
 Accettato dalla Landsgemeinde del 29 apr. 2012, in vigore dal 29 apr. 2012. Garanzia
 dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 3 in vigore dal).
 Accettato dalla Landsgemeinde del 1° mag. 2011, in vigore dal 1° mag. 2011. Garanzia
@@ -1029,6 +1034,7 @@ Appenzello
 – cantone di 15
 – capitale del Cantone 15
 – luogo di riunione del Gran Consiglio 23
+Assicurazione cantonale 29
 Associazione
 – diritto di 2
 Autorità
@@ -1050,11 +1056,12 @@ Autorità
 – locali 46 ss
 – autorità di ricorso 18
 – diritto di vigilanza dello Stato 10
-– obbligo d'accettazione dell'elezione 18
+– obbligo d’accettazione dell’elezione 18
 – presentazione di
 – desiderata alle 7
 – rivendicazioni alle 7
 – sede delle 15
+– vigilanza del Gran Consiglio 29
 Bilancio
 – preparazione del 29
 Cantone
@@ -1068,10 +1075,10 @@ degli Stati 20bis
 33
 – espropriazione della 4
 – lancio di domanda di
+
 – referendum 27
 – un’iniziativa 27
 – membri
-
 – dei tribunali 44
 – delle parrocchie 46
 – monopolio sulle lotterie 2
@@ -1101,15 +1108,14 @@ Commissione (i)
 Consiglio 29bis
 Comune (i)
 – comuni scolastici 46
-– decisioni d'interesse 34
+– decisioni d’interesse 34
 – determinazione dei confini dei 27
 – diritto di voto alle Assemblee comunali 16
 – intervento negli affari dei 10
-– modalità di voto 1
-– obbligo d'accettare l'elezione 18
+– obbligo d’accettare l’elezione 18
 – proprietà 4
 – inviolabilità della 4
-– scuola pubblica dell'obbligo 12
+– scuola pubblica dell’obbligo 12
 – vigilanza
 – sull’attività comunale 10
 – sulla gestione comunale 10
@@ -1121,13 +1127,14 @@ Confederazione
 – membro confederale della 1
 Consiglio degli Stati
 – elezione il deputato del Cantone al 20bis
-Consiglio di Stato 30 ss
-– composizione del 20, 30
-– landamano 32
 
 19
 
 131.224.2
+
+Consiglio di Stato 30 ss
+– composizione del 20, 30
+– landamano 32
 – convocazione alla prima riunione della
 nuova legislatura 24
 – deliberazioni del Gran Consiglio 25
@@ -1136,7 +1143,7 @@ nuova legislatura 24
 – esecuzione delle decisioni del 32
 – incompatibilità 38, 44
 – landamano 32
-– obbligo d'accettazione dell'elezione al 18
+– obbligo d’accettazione dell’elezione al 18
 – piena efficacia della decisione sottostante a
 referendum facoltativo 7ter
 – rapporti annuali del 29
@@ -1151,7 +1158,7 @@ Consiglio parrocchie 46
 – direzione delle amministrazioni subordinate
 47
 – elezione del 46
-– obbligo d'accettazione dell'elezione 18
+– obbligo d’accettazione dell’elezione 18
 Costituzione
 – darsi la propria 1
 – riconoscimento della piena libertà e garanzia diritto di
@@ -1182,22 +1189,27 @@ Costituzione
 – decisioni d’interesse comune 34
 – organizzazione e procedura della giustizia
 – amministrativa 45
-– civile 45
-– penale 45
-– revisione della 48 ss
 
 20
 
 Costituzioni cantonali
 
+– civile 45
+– penale 45
+– revisione della 48 ss
 – revisione
 – parziale della 48
 – totale della 48
+Curatela 16
+Discernimento 16
 Diritto (i)
 – ampio diritto di vigilanza
 – sull’attività 10
 – sulla gestione delle autorità 10
 – Assemblea distrettuale 33
+– diritti e doveri di
+– autorità cantonali 29
+– impiegati cantonali 29
 – diritti garantiti dalla Costituzione 2
 – diritto di
 – associazione 2
@@ -1222,12 +1234,12 @@ con
 – iniziativa 7bis
 – rivendicazioni alle autorità 7
 – diritto di proposta del Gran Consiglio 25
-– diritto d'intervento 10
+– diritto d’intervento 10
 – diritto federale 2, 14
 – domicilio 14
 – esercizio del diritto d’iniziativa 7bis
 – monopolio sulle lotterie 2
-– obbligo d'accettare l'elezione 18
+– obbligo d’accettare l’elezione 18
 – referendum facoltativo 7ter
 – riconoscimento quale ente ecclesiastico di
 diritto pubblico 3
@@ -1238,6 +1250,9 @@ Durata
 – conciliatori 33
 – consiglieri distrettuali 33
 – membri dei tribunali distrettuali 33
+
+Appenzello Interno
+
 Eleggibilità
 – non eleggibilità contemporanea in
 – Assemblea distrettuale 35
@@ -1247,9 +1262,6 @@ Elezioni
 – elezione
 – annuale 20
 – da parte del Gran Consiglio 29bis
-
-Appenzello Interno
-
 – del deputato del Cantone al Consiglio
 degli Stati 20bis
 – presidente del Gran Consiglio 24
@@ -1259,18 +1271,20 @@ degli Stati 20bis
 – annuale 20
 – del deputato distrettuale al Gran Consiglio dis. trans. del 1° mag. 2011
 – non eleggibilità contemporanea 35
-– obbligo d'accettazione dell'elezione 18
+– obbligo d’accettazione dell’elezione 18
 – partecipazione del popolo ad 1
+Emolumenti 29
 Espropriazione
-– condizione dell' 4
+– condizione dell’ 4
 – piena indennità in caso di 4
 Gestione finanziaria 46
 Giudice/i
 – garanzia del giudice naturale 6
 Gran Consiglio 22 ss
 – autorità di ricorso 18
+– cassa d'assicurazione cantonale 29
 – Consiglio di Stato 30
-– controprogetto all'iniziativa in forma di
+– controprogetto all’iniziativa in forma di
 progetto elaborato 7bis
 – convocazione alla prima riunione della
 nuova legislatura del Gran Consiglio 24
@@ -1279,6 +1293,7 @@ cantonale 13
 – deliberazioni del 25
 – determinazione dell’ordine del giorno della
 landsgemeinde 26
+– diritti e i doveri di autorità cantonali 29
 – domande di grazia 28
 – elaborazione di un progetto 7bis
 – elaborazione di una nuova Costituzione 48
@@ -1289,38 +1304,43 @@ spettano al Distretto 33
 – degli scrutatori del 29bis
 – del presidente del 29bis
 – vicepresidente del 29bis
+– emolumenti 29
 – esecuzione delle
 – decisioni del 30
+– dei trattati intercantonali 27
 – ordinanze del 30
+
+131.224.2
 – forma delle iniziative 7bis
+– impiegati cantonali, diritti e doveri 29
 – incompatibilità 44
 – iniziativa in forma di proposta generica 7bis
-– obbligo d'accettare l'elezione 18
+– obbligo d’accettare l’elezione 18
 – ordinanze e regolamenti di esecuzione della
 legislazione
 – cantonale 27
 – federale 27
+– organizzazione amministrativa del Cantone
+29
 – procedura per l’esercizio del diritto
 d’iniziativa 7bis
 – progetti di revisione parziale della costituzione 48
 – pubblicità delle sedute del 24
 – referendum
 – facoltativo 7ter
-
-131.224.2
 – obbligatorio 7ter
 – regolamento interno del 24
 – riunione della landsgemeinde straordinaria
 19
 – sessione ordinaria 23
+– trattati intercantonali 27
 – vigilanza sull’andamento degli affari di
 tutte le autorità 29
-– voto alle urne 1
 Indennità
 – piena indennità in caso di espropriazione 4
 Iniziativa
-– contenuto dell' 7bis
-– controprogetto all' 7bis
+– contenuto dell’ 7bis
+– controprogetto all’ 7bis
 – in forma di
 – progetto elaborato 7bis
 – proposta generica 7bis
@@ -1345,6 +1365,18 @@ Landamano 32
 – della landsgemeinde 32
 – riunione del Consiglio di Stato 31
 – sostituzione del 32
+Landsgemeinde
+– autorità legislativa e autorità elettorale 20
+
+21
+
+131.224.2
+– elezioni della 1
+– diritto di voto nella 16 17
+– iniziativa 7bis
+– potere del Popolo 1
+– sistema fiscale, modifiche 9
+– suprema autorità del Cantone 19
 Legge/i
 – abrogazione emanazione modifica abrogazione di 7bis
 – accettazione
@@ -1364,14 +1396,9 @@ Libertà
 – libertà
 – personale 2
 – di commercio 2
-
-21
-
-131.224.2
-
 Nomine
 – nomina del conciliatore 38
-– obbligo d'accettazione dell'elezione 18
+– obbligo d’accettazione dell’elezione 18
 Ordinanza/e
 – altre elezioni da parte del Gran Consiglio
 29bis
@@ -1381,23 +1408,28 @@ mediante ordinanza 24
 – esecuzione delle 30
 – modifica di 30
 – pubblicazioni delle 11
-– voto alle urne 1
 Ordine
 – ordine del giorno della 26
 Organizzazione/i
 – organizzazione
 – del Tribunale cantonale 40
-– dell'Ufficio di conciliazione 38
+– dell’Ufficio di conciliazione 38
 – della giustizia amministrativa 45
 – civile 45
 – penale 45
 Parrocchie 46
-– obbligo d'accettazione dell'elezione 18
+– obbligo d’accettazione dell’elezione 18
 – rapporto annuale sulla gestione finanziaria
 delle loro amministrazioni 46
 Popolo
-– darsi la propria Costituzione 1
+– Costituzione 1
+– Landsgemeinde 1
 – potere dello Stato 1
+
+22
+
+Costituzioni cantonali
+
 Progetti
 – controprogetto 7bis
 – progetti
@@ -1411,7 +1443,7 @@ Proprietà
 – espropriazione della 4
 – inviolabilità della 4
 Pubblicità
-– dell'amministrazione delle finanze dello
+– dell’amministrazione delle finanze dello
 Stato 11
 – pubblicità
 – delle pronuncia della sentenza 43
@@ -1422,17 +1454,12 @@ Referendum
 – decisioni del Gran Consiglio in materia di
 spese 7ter
 – lancio di una domanda di referendum 27
-
-22
-
-Costituzioni cantonali
-
 – referendum
 – facoltativo 7ter
 – obbligatorio 7ter
 Revisione della Costituzione 48 ss
 Scuola (e)
-– competenza dello Stato nell'istruzione
+– competenza dello Stato nell’istruzione
 pubblica 12
 – gratuità della scuola pubblica dell’obbligo
 12
@@ -1442,9 +1469,11 @@ Sede
 Seggi dei Distretti 22
 Sesso
 – diritto di voto
+– esclusione dal 16
 – nella landsgemeinde 16
 – nelle Assemblee comunali 16
 Sistema
+–fiscale 9
 – modifiche del sistema fiscale 9
 – sistema scolastico 12
 Stato
@@ -1453,17 +1482,20 @@ Stato
 – Cancelleria dello 32
 – decisione sottostante a referendum facoltativo 7ter
 – diritto
+
+Appenzello Interno
+
 – di vigilanza
 – sull’attività delle autorità 10
 – sulla gestione delle autorità 10
-– d'intervenire 10
+– d’intervenire 10
 – esame annuale del conto di 29
 – patrimonio corporativo ecclesiastico 5
 – potere dello 1
 – pronunciamento della landsgemeinde 7ter
 – proprietà 4
 – pubblica istruzione 12
-– pubblicazione dell'amministrazione delle
+– pubblicazione dell’amministrazione delle
 finanze dello 11
 – riconoscimento statale di
 – corporazioni 4
@@ -1476,13 +1508,11 @@ finanze dello 11
 Territorio
 – deputato del Distretto al Gran Consiglio
 dis. trans. della mod. del 1° mag. 2011
+Trattati intercantonali 27
 Tribunale (i)
 – bilancio di previsione dei tribunali 29
 – composizione del Tribunale cantonale 20
 – durata del mandato dei membri dei tribunali distrettuali 33
-
-Appenzello Interno
-
 – elezione
 – dei membri del tribunale distrettuale 33
 – del presidente dei tribunali distrettuali
@@ -1491,7 +1521,7 @@ Appenzello Interno
 – incompatibilità
 – dei membri dei 44
 – nel Consiglio di Stato 30
-– obbligo d'accettazione dell'elezione 18
+– obbligo d’accettazione dell’elezione 18
 – pubblicità delle
 – pronunzie della sentenza 43
 – udienze dei tribunali 43
@@ -1500,6 +1530,8 @@ Appenzello Interno
 29
 – tribunale cantonale
 – amministrativo 40
+
+131.224.2
 – giurisdizione di ricorso contro le
 decisioni delle autorità amministrative
 del Cantone 40
@@ -1518,29 +1550,24 @@ Vigilanza
 – diritto di vigilanza
 – sull’attività delle autorità 10
 – sulla gestione delle autorità 10
-
-131.224.2
 – del Gran Consiglio 29
 – sull’
 – ambito ecclesiastico 30
 – amministrazione dei beni delle cooperative d’utenza 30
 – del landamano reggente 32
-Votazioni
-– votazioni
-– popolari 1
-– preliminare 7bis, 48
 Voto
 – assemblea distrettuale 33
 – Comuni 46
+– curatela 16
 – diritto di voto
 – nella landsgemeinde 16
 – nelle Assemblee 16
+– incapacità di discernimento 16
 – elezione dei deputati in Gran Consiglio 22
 – esclusione dal diritto di 16
-– introduzione del voto alle urne 1
 – landsgemeinde straordinarie 21
 – obbligo
-– d'accettazione dell'elezione 18
+– d’accettazione dell’elezione 18
 – di partecipare a tutte le
 – assemblee pubbliche previste dalla
 Costituzione 17
@@ -1550,10 +1577,7 @@ Costituzione 17
 – proposte presentate da persone aventi
 capacità di 26
 – referendum facoltativo 7ter
-– voto
-– consultivo 25
-– palese nell’Assemblea comunale 1
-– segreto alle urne 1
+– voto consultivo 25
 
 23
 
