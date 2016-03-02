@@ -4,8 +4,8 @@ sr: "131.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/1262_fga"
 title: "Verfassung des Kantons Schwyz, vom 24. November 2010"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/1262_fga/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-1262_fga-20130101-de-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/1262_fga/20160303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-1262_fga-20160303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Schwyz
 
 131.215
 
-vom 24. November 2010 (Stand am 1. Januar 2013)1
+vom 24. November 2010 (Stand am 3. März 2016)1
 
 Wir, Schwyzerinnen und Schwyzer,
 in Verantwortung gegenüber Gott, den Mitmenschen und der Natur,
@@ -545,12 +545,6 @@ Wählbarkeit
 kantonalen Angelegenheiten stimm- und wahlberechtigt ist.
 2 Das Gesetz kann weitere Wählbarkeitsvoraussetzungen und Ausnahmen vorsehen.
 
-8
-
-131.215
-
-Schwyz
-
 § 42
 
 Unvereinbarkeit und Ausstand
@@ -558,6 +552,13 @@ Unvereinbarkeit und Ausstand
 1 Die Mitglieder des Kantonsrates, des Regierungsrates und der kantonalen Gerichte
 
 dürfen nur einer dieser Behörden angehören.
+
+8
+
+131.215
+
+Schwyz
+
 2 Das Gesetz regelt weitere Unvereinbarkeiten und den Ausstand.
 
 § 43
@@ -617,6 +618,10 @@ Kantons.
 Wahl
 
 1 Der Kantonsrat wird in geheimer Abstimmung in den Gemeinden gewählt.
+2 Jede Gemeinde bildet einen Wahlkreis. Die Sitze werden unter die Gemeinden im
+
+Verhältnis zu ihrer Wohnbevölkerung verteilt, wobei jede Gemeinde Anspruch auf
+mindestens einen Sitz hat.
 
 9
 
@@ -624,12 +629,9 @@ Wahl
 
 Kantonsverfassung
 
-2 Jede Gemeinde bildet einen Wahlkreis. Die Sitze werden unter die Gemeinden im
+3 Der Kantonsrat wird nach dem Verhältniswahlverfahren (Proporz) gewählt. Das
 
-Verhältnis zu ihrer Wohnbevölkerung verteilt, wobei jede Gemeinde Anspruch auf
-mindestens einen Sitz hat.
-3 ...2
-
+Gesetz kann Mindestquoren vorsehen.2
 § 49
 
 Rechtsetzung
@@ -689,22 +691,21 @@ Finanzen
 
 Rechnung.
 2 Er beschliesst unter Vorbehalt der Rechte des Volkes über neue Ausgaben.
+3 Über neue einmalige Ausgaben bis 5 Millionen Franken und neue jährlich wieder-
+
+kehrende Ausgaben bis 500 000 Franken entscheidet er abschliessend.
 
 2
 
 10
 
-Diese Bestimmung, welche vorsieht, «Der Kantonsrat wird innerhalb der Wahlkreise nach
-dem Grundsatz der Verhältniswahlen bestellt», hat die Gewährleistung des Bundes nicht
-erhalten (Art. 1 des BB vom 14. März 2013 – BBl 2013 2621).
+Angenommen in der Volksabstimmung vom 8. März 2015, in Kraft seit 8. März 2015.
+Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 2, 2015 7615).
 
 131.215
 
 Schwyz
 
-3 Über neue einmalige Ausgaben bis 5 Millionen Franken und neue jährlich wieder-
-
-kehrende Ausgaben bis 500 000 Franken entscheidet er abschliessend.
 § 54
 
 Wahlen
@@ -775,13 +776,7 @@ Stellung und Wahl
 Kollegialitätsprinzip
 
 Der Regierungsrat fasst und vertritt seine Beschlüsse als Kollegialbehörde.
-
-11
-
-131.215
 § 58
-
-Kantonsverfassung
 
 Regierungstätigkeit
 
@@ -790,7 +785,12 @@ a.
 
 legt die wesentlichen Ziele und die Mittel der staatlichen Tätigkeit fest;
 
+11
+
+131.215
 b.
+
+Kantonsverfassung
 
 erstellt eine Tätigkeits- und Finanzplanung sowie ein Gesetzgebungsprogramm;
 
@@ -853,13 +853,7 @@ Kantonale Verwaltung
 
 a.
 
-12
-
 wendet das Recht an;
-
-131.215
-
-Schwyz
 
 b.
 
@@ -870,6 +864,12 @@ c.
 erfüllt weitere Aufgaben, die der Regierungsrat ihr überträgt.
 
 2 Sie arbeitet nach anerkannten Grundsätzen der guten Verwaltungsführung.
+
+12
+
+131.215
+
+Schwyz
 
 D. Rechtspflege
 § 64
@@ -922,19 +922,17 @@ A. Bezirke und Gemeinden
 Allgemeines
 
 1 Der Kanton gliedert sich in Bezirke und Gemeinden.
-
-13
-
-131.215
-
-Kantonsverfassung
-
 2 Die Bezirke und Gemeinden sind selbständige Körperschaften des öffentlichen
 
 Rechts und im Rahmen des übergeordneten Rechts autonom.
 3 Das Gesetz bestimmt ihr Gebiet und ihren Namen.
 
+13
+
+131.215
 § 70
+
+Kantonsverfassung
 
 Bezirke
 
@@ -1038,9 +1036,9 @@ Grundsätze der Steuererhebung
 1 Kanton, Bezirke und Gemeinden erheben die zur Ausübung ihrer Tätigkeit not-
 
 wendigen Steuern.
-2 Bei der Ausgestaltung der Steuern beachten sie das Legalitätsprinzip, die Grund-
+2 Bei der Ausgestaltung der Steuern beachten sie das Legalitätsprinzip, die Grunds-
 
-sätze der Allgemeinheit und Gleichmässigkeit der Besteuerung sowie die wirtschaftliche Leistungsfähigkeit.
+ätze der Allgemeinheit und Gleichmässigkeit der Besteuerung sowie die wirtschaftliche Leistungsfähigkeit.
 3 Die Steuern sind so zu bemessen, dass der Leistungswille und die Wettbewerbs-
 
 fähigkeit erhalten bleiben und die Selbstvorsorge gefördert wird.
@@ -1242,6 +1240,7 @@ Sachregister
 Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
 
 Abstimmung
+– Berechtigung 26
 – geheime in den Gemeinden 48
 s. auch Volksabstimmung
 Alter
@@ -1288,8 +1287,8 @@ Bezirke 453, 69, 70, 72, 74
 – Öffentlichkeit und Information 453
 – Organisation 50b
 – Stellungnahme bei Vernehmlassungen 44
-– unter Aufsicht des Kantons 61
 
+– unter Aufsicht des Kantons 61
 – Volksrechte in Bezirken 36–38
 – Zusammenarbeit und -halt 9, 73
 Bildung 16
@@ -1332,8 +1331,8 @@ Gemeinden 69–74
 – Öffentlichkeit und Information 453
 – Organisation 50b
 – politische Rechte und Wohnsitz 36
-– Stellungnahme bei Vernehmlassungen des
-Kantons 40
+– Stellungnahme bei Vernehmlassungen
+des Kantons 40
 – Stimm- und Wahlrecht 26
 – Subsidiarität 52
 – Volksrechte 38
@@ -1418,6 +1417,7 @@ Landammann 54b
 Majorz 563
 Menschenwürde 2
 – Mensch im Mittelpunkt 2
+Mindestquoren 483
 Mitverantwortung 4
 Nachhaltigkeit 8
 Nationalrat s. Bund
@@ -1440,6 +1440,8 @@ Pflichten
 Politische Rechte s. Rechte
 Politisches Engagement 6
 Polizei 13
+Proporzwahlen
+– betreffend Kantonsrat 483
 Rechte
 – Gewährleistung der Grundrechte 10
 – juristische Personen 501
@@ -1450,12 +1452,12 @@ Rechte
 – in Zweckverbänden 39
 Rechtspflege 64–68
 – Rechtsschutz 12, 88
-Rechtsstaatlichkeit 3
-Referendum 34, 35
-– fakultatives 35
 
 Schwyz
 
+Rechtsstaatlichkeit 3
+Referendum 34, 35
+– fakultatives 35
 – obligatorisches 34
 – Referendumsbegehren
 – gegen kantonale Gesetze und
@@ -1499,18 +1501,19 @@ Steuer, Steuern
 – Mittelbeschaffung Kanton, Bezirke,
 Gemeinden 76
 Stimmrecht 26
-– Stimmberechtigte 27, 28, 322, 351, 37, 392
+– Stimmberechtigte 27, 28, 322, 351, 37,
+392
 – Stimmenzähler 541a
 – Wählbarkeit von Stimmberechtigten 41
 s. auch Initiative, Referendum, Wahlen,
 Wählbarkeit
 Subsidiarität 5
-Umweltschutz 17, 22, 23
-Unvereinbarkeit der Ämter des Kantons-,
-Regierungsrat und Gerichte 42
 
 131.215
 
+Umweltschutz 17, 22, 23
+Unvereinbarkeit der Ämter des Kantons-,
+Regierungsrat und Gerichte 42
 Verantwortung (Präambel)
 – Eigenverantwortung 22, 42
 – bei der sozialen Sicherheit 191
@@ -1522,7 +1525,8 @@ Vereinbarkeit
 Vereine 42
 Verfassung
 – Änderung der Kantonsverfassung 89–92
-– Recht auf Stellungnahme zu einem Entwurf 401
+– Recht auf Stellungnahme zu einem
+Entwurf 401
 – Verfassungsrat, Wahl 104
 – Verfassungsrang 341b, 491c
 s. auch Revision
@@ -1558,18 +1562,21 @@ Wahlen
 – Wahlkreis 482
 s. auch Volksabstimmung
 Wasser 23
-Wirtschaft 18
-– wirtschafliche Leistungsfähigkeit 772
-– wirtschaftliche Versorgung 23
-– Wirtschaftlichkeit des Finanzhaushalts 781
 
 21
 
 131.215
-Wohnen 20
-Zusammenarbeit und Zusammenhalt 9
-Zusammenleben 14
+
+Wirtschaft 18
+– wirtschafliche Leistungsfähigkeit 772
+– wirtschaftliche Versorgung 23
+– Wirtschaftlichkeit des Finanzhaushalts
+781
 
 22
 
 Kantonsverfassung
+
+Wohnen 20
+Zusammenarbeit und Zusammenhalt 9
+Zusammenleben 14

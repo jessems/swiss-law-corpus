@@ -4,8 +4,8 @@ sr: "131.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/1262_fga"
 title: "Costituzione del Cantone di Svitto, del 24 novembre 2010"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/1262_fga/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-1262_fga-20130101-it-pdf-a.pdf"
+version: "2016-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/1262_fga/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-1262_fga-20160303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Svitto
-del 24 novembre 2010 (Stato 1° gennaio 2013)2
+del 24 novembre 2010 (Stato 3 marzo 2016)2
 
 Noi, Svittesi,
 consci della responsabilità dinanzi a Dio, nonché nei confronti del prossimo e
@@ -56,8 +56,7 @@ Accettata nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2013
 delle leggi del Cantone di Svitto, nuova edizione, GS 22-136). Garanzia dell’AF del 14 mar.
 2013 ( FF 2013 2253, 2012 7023).
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
+Dal testo originale tedesco.
 2
 La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
@@ -591,12 +590,14 @@ Elezione
 
 proporzionalmente alla loro popolazione residente, ma ogni Comune ha diritto
 almeno a un seggio.
-3 ...3
+3 Il Gran Consiglio è eletto secondo il sistema proporzionale. La legge può stabilire
+
+quorum minimi.3
 
 3
 
-Questa disp., la quale prevedeva che «Il Gran Consiglio è eletto all’interno del circondario elettorale secondo il sistema proporzionale.» non ha ottenuto la garanzia federale
-(art. 1 del DF del 14 mar. 2013 – FF 2013 2253, 2012 7023).
+Accettato in votazione popolare l’8 mar. 2015, in vigore dal l’8 mar. 2015. Garanzia
+dell’AF del 3 mar. 2016 (FF 2016 1975 art. 2, 2015 6231).
 
 9
 
@@ -1122,11 +1123,9 @@ diritto di voto.
 l’adempimento delle attività ecclesiali le Parrocchie possono riscuotere
 imposte.
 
-3 L’assoggettamento
+3 L’assoggettamento e la riscossione delle imposte sono retti dalla legislazione fi-
 
-e la riscossione delle imposte sono retti dalla legislazione
-
-fiscale cantonale.
+scale cantonale.
 § 88
 
 Tutela giurisdizionale
@@ -1198,9 +1197,9 @@ Amministrazione 56ss
 – accesso alla 45
 – alta vigilanza sull’ 55
 – cantonale 63
-– controllo dell’ 58
+– controllo dell’58
 – della giustizia 64 ss 67
-– direzione dell’ 58
+– direzione dell’58
 Autorità 41 ss
 – astensione 42
 – coesistenza
@@ -1298,12 +1297,13 @@ Compiti
 – responsabilità dei privati incaricati di
 46
 – sussidiarietà 5
-Comune (i) 69 ss, 71
-– acquisto della cittadinanza comunale 25
 
 19
 
 131.215
+
+Comune (i) 69 ss, 71
+– acquisto della cittadinanza comunale 25
 – circondario elettorale per l’elezione del
 Gran Consiglio 48
 – coesione di tutte le parti del Cantone 9
@@ -1356,15 +1356,15 @@ Confederazione
 – collabora del Cantone con la 9
 – risorse finanziare 76
 – Svitto Stato sovrano, membro della 1
-Consiglio degli Stati
-– durata del mandato dei membri del 43
-– eleggibilità al 41
-– elezione dei membri al 27
 
 20
 
 Costituzioni cantonali
 
+Consiglio degli Stati
+– durata del mandato dei membri del 43
+– eleggibilità al 41
+– elezione dei membri al 27
 Consiglio di Stato 56 ss
 – accertamento della riuscita formale
 dell’iniziativa 30
@@ -1415,16 +1415,15 @@ Costituzione
 dalla 10
 – iniziativa
 – in materia cantonale 28
+
+Svitto
+
 – per la revisione totale della 29
 – ordinanze 49
 – procedura di consultazione 40
 – referendum obbligatorio 34
 – revisione
-
-Svitto
-
-– parziale della Costituzione cantonale
-28, 29, 49, 89
+– parziale della Costituzione cantonale 28, 29, 49, 89
 – totale della Costituzione cantonale
 28, 29, 49, 89
 Dignità 2
@@ -1477,13 +1476,14 @@ Diritto (i)
 – referendum facoltativo 35
 – Svitto come Stato di 1, 3
 – vigilanza del Consiglio di Stato 61
+
+131.215
+
 Disposizioni finali 90 ss
 Divisione dei poteri
 – principio della 1
 Durata
 – del mandato dei membri
-
-131.215
 – del
 – Consiglio degli Stati 43
 – Consiglio di Stato 43
@@ -1505,7 +1505,8 @@ Elezioni
 54
 – cancelliere dello Stato 54
 – landamano 54
-– presidente dei Tribunali cantonali 54
+– presidente dei Tribunali cantonali
+54
 – presidente del 54
 – procuratore generale 54
 – scrutatori del 54
@@ -1518,8 +1519,7 @@ Elezioni
 – popolari a
 – deputati svittesi al Consiglio nazionale e al Consiglio degli Stati 27
 – membro di
-– altre autorità sottostanti a elezione
-popolare 27
+– altre autorità sottostanti a elezione popolare 27
 – Consigli distrettuali 27
 – Consiglio di Stato 27
 – Gran Consiglio 27
@@ -1533,6 +1533,10 @@ Gran Consiglio 47 ss
 – sul Governo 55
 – sull’amministrazione 55
 – astensione dei membri del 42
+
+21
+
+131.215
 – attività legislativa del 49
 – composizione del 47
 – conclusione di accordi
@@ -1541,10 +1545,6 @@ Gran Consiglio 47 ss
 – conflitti di competenza tra le autorità
 supreme 55
 – denuncia di accordi
-
-21
-
-131.215
 – intercantonali 59
 – internazionali 59
 – deposito di un’iniziativa del Cantone in
@@ -1553,19 +1553,19 @@ materia federale 55
 – diritto di grazia 55
 – durata del mandato dei membri del 43
 – elezione
+– dei membri del 27
+– del 43, 48
 – altri membri dei Tribunali cantonali
 54
 – cancelliere dello Stato 54
 – landamano 54
-– presidente dei Tribunali cantonali 54
+– presidente dei Tribunali cantonali
+54
 – presidente del 54
 – procuratore generale 54
 – scrutatori del 54
 – vice landamano 54
 – vicepresidente del 54
-– elezione
-– dei membri del 27
-– del 43, 48
 – finanze 53
 – incompatibilità dei membri del 42
 – iniziativa
@@ -1573,9 +1573,9 @@ materia federale 55
 – controprogetto 32
 – forma 29
 – reiezione di 31
-– respingimento dell’ 31, 34
-– trattamento dell’ 31
-– validità dell’ 30
+– respingimento dell’31, 34
+– trattamento dell’31
+– validità dell’30
 – pianificazione 52
 – preparazione degli affari del 58
 – pubblicità dibattiti del 45
@@ -1596,6 +1596,11 @@ Imposta (e)
 – uniformità dell’imposizione 77
 – riscossione da parte delle parrocchie 87
 – risorse finanziare di
+
+22
+
+Costituzioni cantonali
+
 – Cantone 76
 – Comuni 76
 – Distretti 76
@@ -1604,11 +1609,6 @@ Iniziativa
 – in materia comunale 36 ss
 – diritto d’ 37, 38
 – materia cantonale 28 ss
-
-22
-
-Costituzioni cantonali
-
 – accettazione 33
 – controprogetto 32
 – forma 29
@@ -1617,7 +1617,7 @@ Costituzioni cantonali
 – oggetto 28
 – reiezione 33
 – riuscita 30
-– trattazione dell’ 31
+– trattazione dell’31
 – validità 30
 – nei consorzi 39
 – privata 19
@@ -1659,6 +1659,9 @@ Legge (i)
 – modifica di una 28
 – ordinanze 59
 – procedura di consultazione 40
+
+Svitto
+
 – referendum
 – facoltativo 35
 – obbligatorio 34
@@ -1668,9 +1671,6 @@ compiti statali 46
 – territorio di
 – Comuni 69
 – Distretti 69
-
-Svitto
-
 Lingua
 – ufficiale 44
 Maggioritario
@@ -1716,6 +1716,10 @@ Pubblicità
 – dei dibattiti del Gran Consiglio 45
 – delle udienze dei tribunali 45
 – principio della 78
+Quorum minimi 48
+
+131.215
+
 Referendum
 – diritto di voto 26
 – in materia
@@ -1730,8 +1734,6 @@ Responsabilità
 46
 – dello Stato 46
 – individuale 5, 19
-
-131.215
 – personale del singolo 2
 – sicurezza sociale 19
 Revisione della Costituzione cantonale
@@ -1740,6 +1742,7 @@ Sistema
 – sanitario 21
 – maggioritario 56
 – elezione del Consiglio di Stato 56
+– proporzionale 48
 Territorio
 – Comuni 69
 – modifiche del 74
@@ -1773,6 +1776,10 @@ Vigilanza
 – sul funzionamento dei tribunali cantonali 55
 – sul Governo 55
 – sull’amministrazione 55
+
+23
+
+131.215
 – del
 – Consiglio di Stato
 – sui Comuni 61
@@ -1789,14 +1796,15 @@ Votazione (i)
 Voto
 – diritti popolari nei consorzi 39
 – diritto
-
-23
-
-131.215
 – d’iniziativa 37
 – di 26
 – eleggibilità 41
 – elezione dei
+
+24
+
+Costituzioni cantonali
+
 – deputati svittesi al Consiglio
 – degli Stati 27
 – nazionale 27
@@ -1806,11 +1814,6 @@ Voto
 – comunali 27
 – distrettuali 27
 – membri dei Tribunali distrettuali 27
-
-24
-
-Costituzioni cantonali
-
 – membri del Consiglio di Stato 27
 – membri del Gran Consiglio 27
 – membri di altre autorità sottostanti a
