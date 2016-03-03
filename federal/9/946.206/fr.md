@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20130201-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ la République d’Irak1
 
 946.206
 
-du 7 août 1990 (Etat le 1er février 2013)
+du 7 août 1990 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
 internationales (loi sur les embargos)2,3
 arrête:
+
 Art. 14
 
 Interdiction de fournir des biens d’équipement militaires
@@ -99,34 +100,33 @@ appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes
 contrôlées par des personnes visées par la let. b ou gérées par des personnes
 agissant au nom ou selon les instructions de personnes visées par la let. b.11
 
-2 Les personnes physiques, entreprises et corporations visées par l’al. 1 sont men-
+2 Les personnes physiques, entreprises et corporations visées par les mesures pré-
 
-tionnées à l’annexe. Le Département fédéral de l’économie, de la formation et de la
-recherche12 établit l’annexe d’après les données de l’Organisation des Nations
-Unies.13
+vues à l’al. 1 sont mentionnées en annexe.12
 3 Le Secrétariat d’Etat à l’économie (SECO) peut, après avoir consulté les offices
 
 compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des
 transferts de biens en capital gelés et le déblocage de ressources économiques gelées
-afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.14
-Art. 2a15
+afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.13
+Art. 2a14
 
-Déclarations obligatoires16
+Déclarations obligatoires15
 
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut
 
 admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent
-les déclarer sans délai au SECO.17
+les déclarer sans délai au SECO.16
+1bis Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.17
 
 9
 10
 11
 12
+
 13
 14
 15
 16
-17
 
 2
 
@@ -136,10 +136,9 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 
 (RO 2004 2581).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2581).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I de l’O du 12 mai 2004, en vigueur depuis le 13 mai 2004
-(RO 2004 2455).
+Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2581).
 Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003
@@ -149,17 +148,16 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003
 (RO 2003 1887).
 
-Mesures économiques l’Irak
+Mesures économiques envers l’Irak. O
 
 946.206
 
-1bis Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.18
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
-avoirs et des ressources économiques gelés.19
+avoirs et des ressources économiques gelés.18
 3 Les personnes ou les institutions en possession de biens culturels au sens de
-l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.20
 
-Art. 2b21
+l’art. 1a doivent les déclarer sans délai à l’Office fédéral de la culture.19
+Art. 2b20
 
 Définitions
 
@@ -178,16 +176,16 @@ b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
 
-c.22 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
-d.23 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+c.21 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+d.22 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
+17
 18
 19
 20
 21
 22
-23
 
 Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
 (RO 2004 2581).
@@ -205,7 +203,7 @@ Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 200
 3
 
 946.206
-Art. 2c24
+Art. 2c23
 
 Commerce extérieur
 
@@ -214,7 +212,7 @@ Mise en œuvre du gel des ressources économiques
 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires
 pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre
 foncier ou la saisie ou la mise sous scellé des biens de luxe.
-Art. 325
+Art. 324
 
 Prétentions en garantie
 
@@ -224,8 +222,8 @@ l’exécution a été rendue directement ou indirectement impossible en raison 
 a. le gouvernement irakien;
 b. les personnes physiques ou morales en Irak;
 c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
-Art. 426
-Art. 4a27
+Art. 425
+Art. 4a26
 
 Immunité
 
@@ -243,19 +241,19 @@ c.
 
 Le produit de la vente de pétrole et de produits pétroliers au sens de la let. a.
 
-Art. 4b28
-Art. 4c29
+Art. 4b27
+Art. 4c28
 
 Contrôles
 
 1 Le SECO procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+23
 24
 25
 26
 27
 28
-29
 
 4
 
@@ -271,22 +269,22 @@ du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3959).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3959).
 
-Mesures économiques l’Irak
+Mesures économiques envers l’Irak. O
 
 946.206
 
 3 Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de
 
-la culture.30
-Art. 531
+la culture.29
+Art. 530
 
 Dispositions pénales
 
 1 Quiconque aura violé les dispositions des art. 1, 1a, 2 ou 3 sera puni conformément
 
-à l’art. 9 de la loi sur les embargos.32
+à l’art. 9 de la loi sur les embargos.31
 1bis Quiconque aura violé les dispositions de l’art. 2a sera puni conformément à
-l’art. 10 de la loi sur les embargos.33
+l’art. 10 de la loi sur les embargos.32
 2 Le SECO est chargé de la poursuite et du jugement des infractions
 
 au sens des
@@ -294,13 +292,16 @@ art. 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des con
 
 3 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-Art. 5a34
+Art. 5a33
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et corporations visées par des sanctions
 
-Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
-Art. 635
+Les listes relatives à des personnes physiques, entreprises et corporations que le
+Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne
+sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique
+du droit fédéral (RS).
+Art. 634
 Art. 7
 
 Dispositions transitoires et entrée en vigueur
@@ -310,13 +311,13 @@ Dispositions transitoires et entrée en vigueur
 trée en vigueur, n’étaient pas encore menées à terme par une exécution bilatérale.
 2 La présente ordonnance entre en vigueur le 7 août 1990, à 11 heures.
 
+29
 30
 31
 32
 33
-34
 
-35
+34
 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003
 (RO 2003 1887).
@@ -327,7 +328,8 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 
 Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003
 (RO 2003 864).
 Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le
-ch. I 2 de l’O du 19 déc. 2012 modifiant la publication des annexes aux ordonnances relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil
+de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
 Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
 
 5
@@ -336,16 +338,34 @@ Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 200
 
 Commerce extérieur
 
-Annexe36
-(art. 2, al. 2)
+Annexe35
+(art. 2, al. 2, et 5a)
 
-Personnes physiques, entreprises et corporations visées
-par les sanctions financières
+Personnes physiques, entreprises et corporations visées par les
+sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+corporations désignées par le Conseil de sécurité des Nations Unies ou par son
+comité compétent36.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies37.
+
+35
 
 36
 
+37
+
 6
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
+Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions 1518 (Iraq) > Matériaux relatifs à la liste
+de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
