@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2015-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20151014/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20151014-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 14. Oktober 2015)
+vom 19. Januar 2005 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -65,6 +65,8 @@ Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 14. Okt. 2015
 4
 Fassung gemäss Ziff. I der V vom 17. Febr. 2010, in Kraft seit 1. März 2010
 (AS 2010 683).
+
+1
 
 946.231.16
 d.
@@ -183,38 +185,12 @@ vom 14. Okt. 2015, mit Wirkung seit 14. Okt. 2015 (AS 2015 4065).
 
 Aussenhandel
 
-Anhang 119
-(Art. 2 Abs. 1)
-
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Finanzsanktionen richten
+Anhang 1 und 219
 
 19
 
 4
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 1223, 2014 395, 2015 1145). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
-
-Massnahmen gegenüber Liberia. V
-
-946.231.16
-Anhang 220
-(Art. 6 Abs. 1)
-
-Natürliche Personen, gegen die sich das Ein- und
-Durchreiseverbot richtet
-
-20
-
-In der AS nicht veröffentlicht (siehe AS 2013 255 1223 2709 3287 4099 5501, 2014 395
-935, 2015 1145). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
-
-5
-
-946.231.16
-
-6
-
-Aussenhandel
+Aufgehoben durch Ziff. I 6 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, mit Wirkung seit
+4. März 2016 (AS 2016 671).
