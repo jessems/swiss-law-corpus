@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20151001-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 1er octobre 2015)
+du 25 octobre 2006 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1;
@@ -285,7 +285,7 @@ les personnes physiques, entreprises et entités citées à l’annexe 3;
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
@@ -366,14 +366,17 @@ Commerce extérieur
 
 Section 3
 
-Publication et entrée en vigueur20
+Reprise automatique de listes et entrée en vigueur20
 
 Art. 8a21
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
 
-Le texte de l’annexe 3 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 3) sont reprises automatiquement. Les inscriptions figurant à l’annexe 3 ne sont
+publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
+droit fédéral (RS).
 Art. 9
 
 Entrée en vigueur22
@@ -381,15 +384,20 @@ Entrée en vigueur22
 La présente ordonnance entre en vigueur le 26 octobre 2006.
 
 20
+
 21
+
 22
 
 6
 
-Nouvelle teneur selon le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Nouvelle teneur selon le ch. I 9 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
 Introduit par le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 9 de l’O du
+4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
+Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
 Introduit par le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
@@ -563,18 +571,34 @@ Mesures à l’encontre de la République populaire démocratique de Corée. O
 946.231.127.6
 
 Annexe 328
-(art. 3, al. 1 et 5, al. 1)
+(art. 3, al. 1, let. a, 5, al. 1, let. a et b, 5b, let. c, et 8a)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent29.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies30.
 
 28
 
-Non publiée au RO (RO 2013 255 469 953, 2014 2511). Le texte de l’annexe peut être
-commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure >
-Sanctions/Embargos.
+29
+
+30
+
+Nouvelle teneur selon le ch. I 9 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions 1718 (République populaire démocratique de Corée) > Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Thèmes > Politique économique extérieure > Sanctions/Embargos. Une version imprimée
+de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne.
 
 11
 
@@ -582,10 +606,10 @@ Sanctions/Embargos.
 
 Commerce extérieur
 
-Annexe 429
+Annexe 431
 (art. 5, al. 1)
 
-29
+31
 
 12
 
