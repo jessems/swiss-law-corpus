@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik"
 lang: "de"
-version: "2015-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20151222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20151222-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zentralafrikanischen Republik
 
 946.231.123.6
 
-vom 14. März 2014 (Stand am 22. Dezember 2015)
+vom 14. März 2014 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -244,31 +244,45 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten
-Art. 8
-
-Veröffentlichung
-
-Der Inhalt des Anhangs wird weder in der Amtlichen Sammlung des Bundesrechts
-(AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
-
 5
 
 4
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Massnahmen gegenüber der Zentralafrikanischen Republik. V
 
-Art. 9
-
 946.231.123.6
+
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten6
+Art. 87
+
+Automatische Übernahme von Listen der natürlichen Personen,
+Unternehmen und Organisationen, die Gegenstand von Sanktionen
+sind
+
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden
+automatisch übernommen. Die Einträge nach dem Anhang werden weder in der
+Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
+Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. März 2014 in Kraft.
+
+6
+
+7
+
+Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 
 5
 
@@ -276,17 +290,31 @@ Diese Verordnung tritt am 15. März 2014 in Kraft.
 
 Aussenhandel
 
-Anhang6
-(Art. 2 Abs. 1 Bst. a und 4 Abs. 1)
+Anhang8
+(Art. 2 Abs. 1 Bst. a, Art. 4 Abs. 1 und Art. 8)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.9
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.10
+
+8
+
+9
+
+10
 
 6
 
-6
-
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2014 707 1211 4421 4691,
-2015 375 3117 4281 5945). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen >
-Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions
+List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
