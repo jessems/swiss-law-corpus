@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20151001-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 1° ottobre 2015)
+del 25 ottobre 2006 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -50,7 +50,7 @@ RU 2006 4237
 RS 946.231
 2
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili sul
-sito: www.un.org > Peace and Security > Security Council > Documents > Resolutions
+sito: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
 3
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
@@ -288,8 +288,8 @@ Controllo ed esecuzione
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
 Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
@@ -303,14 +303,13 @@ democratica di Corea. O
 2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 5.
-3 Il
+3 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
-controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
+ne.
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti neces-
 
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+sari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
-
 Art. 7
 
 Dichiarazioni obbligatorie
@@ -338,34 +337,41 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore20
+Sezione 3: Recepimento automatico di liste ed entrata in vigore20
 Art. 8a21
 
-Pubblicazione
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
 
-Il contenuto dell’allegato 3 non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
 18
 19
 20
+
 21
 
 Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3119).
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
-Nuovo testo giusta il n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
-degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Nuovo testo giusta il n. I 9 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
+2016 671).
 Introdotto dal n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 9 dell’O
+del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
 
 5
 
 946.231.127.6
-Art. 9
 
 Commercio con l’estero
+
+Consiglio di sicurezza delle Nazioni Unite (allegato 3), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato 3 non è prevista né nella
+Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto
+federale (RS).
+Art. 9
 
 Entrata in vigore22
 
@@ -546,29 +552,40 @@ Nuovo testo giusta il n. II dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 Commercio con l’estero
 
 Allegato 328
-(art. 3 cpv. 1 e 5 cpv. 1)
+(art. 3 cpv. 1 lett. a, 5 cpv. 1 lett. a e b, 5b lett. c e 8a)
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dal le sanzioni finanziarie
+Persone fisiche soggette alle sanzioni finanziarie e al divieto di
+entrata e di transito; imprese e organizzazioni soggette alle
+sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite29.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite30.
 
 28
 
+29
+30
+
 10
 
-Non pubblicato nella RU (RU 2013 255 469 953 e 2014 2511). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Embarghi.
+Nuovo testo giusta il n. I 9 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
+2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 Provvedimenti nei confronti della Repubblica popolare
 democratica di Corea. O
 
 946.231.127.6
 
-Allegato 429
+Allegato 431
 
-29
+31
 
 Abrogato dal n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
 allegati alle ordinanze sugli embarghi, con effetto dal 1° feb. 2013 (RU 2013 255).

@@ -4,18 +4,17 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20151001-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über Massnahmen gegenüber der
-Demokratischen Volksrepublik Korea
+über Massnahmen gegenüber der Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 1. Oktober 2015)
+vom 25. Oktober 2006 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -205,12 +204,16 @@ Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist verboten für:
 
-a.
-
 11
 12
 
+a.
+
 die natürlichen Personen nach Anhang 3;
+
+b.
+
+Personen, die im Namen oder auf Anweisung der natürlichen Personen, Unternehmen und Organisationen nach Anhang 3 handeln;
 
 Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3119).
 Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
@@ -218,14 +221,9 @@ Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 
 3
 
 946.231.127.6
+c.
 
 Aussenhandel
-
-b.
-
-Personen, die im Namen oder auf Anweisung der natürlichen Personen, Unternehmen und Organisationen nach Anhang 3 handeln;
-
-c.
 
 Personen, welche diese Verordnung oder die massgeblichen Resolutionen des
 UNO-Sicherheitsrats verletzen oder Beihilfe zur Umgehung leisten.13
@@ -256,15 +254,6 @@ Verbot der Erfüllung bestimmter Forderungen
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach
 dieser Verordnung verhindert oder beeinträchtigt wurde:
-
-13
-14
-
-15
-16
-
-4
-
 a.
 
 der Regierung der Demokratischen Volksrepublik Korea;
@@ -283,17 +272,6 @@ von natürlichen Personen, Unternehmen und Organisationen, die im Namen
 oder auf Anweisung von unter den Buchstaben a–c erwähnten Personen oder
 Organisationen handeln.
 
-Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
-angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
-Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
-
-Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
-
-946.231.127.6
-
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 6
 
@@ -302,6 +280,27 @@ Kontrolle und Vollzug
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
 2–3a, 5a und 5b.17
+13
+14
+
+15
+16
+17
+
+4
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
+
+946.231.127.6
+
 2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 5.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung
@@ -332,27 +331,33 @@ bestraft.19
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten20
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten20
 Art. 8a21
 
-Veröffentlichung
+Automatische Übernahme von Listen der natürlichen Personen,
+Unternehmen und Organisationen, die Gegenstand von Sanktionen
+sind
 
-Der Inhalt von Anhang 3 wird in der Amtlichen Sammlung des Bundesrechts (AS)
-und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 3), werden
+automatisch übernommen. Die Einträge nach Anhang 3 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des
+Bundesrechts (SR) veröffentlicht.
 
-17
 18
 19
 20
+
 21
 
-Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3119).
 Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
-Fassung gemäss Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
-Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Fassung gemäss Ziff. I 9 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 Eingefügt durch Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
-Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 9 der V vom
+4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der
+Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
 
 5
 
@@ -530,17 +535,49 @@ Fassung gemäss Ziff. II der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 
 Aussenhandel
 
 Anhang 328
-(Art. 3 Abs. 1)
+(Art. 3 Abs. 1 Bst. a, Art. 5 Abs. 1 Bst. a und b, Art. 5b Bst. c und Art. 8a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.29
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.30
 
 28
 
+29
+30
+
 10
 
-Dieser Anhang ist in der AS nicht veröffentlicht (AS 2013 255 469 953, 2014 2511). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
-bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Fassung gemäss Ziff. I 9 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
+
+946.231.127.6
+Anhang 431
+(Art. 5 Abs. 1)
+
+31
+
+Aufgehoben durch Ziff. I 11 der V vom 19 Dez. 2012 über die Änderung der Veröffentlichung der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2013
+(AS 2013 255).
+
+11
+
+946.231.127.6
+
+12
+
+Aussenhandel
