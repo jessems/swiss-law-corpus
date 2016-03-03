@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen"
 lang: "de"
-version: "2015-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150925-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.179.8
 
-vom 5. Dezember 2014 (Stand am 25. September 2015)
+vom 5. Dezember 2014 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -61,9 +61,7 @@ AS 2014 4555
 1
 SR 946.231
 2
-Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im
-Internet unter folgender Adresse abgerufen werden: www.un.org > Peace and Security >
-Security Council > Documents > Resolutions.
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org/fr/sc/documents/resolutions/.
 3
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
 (AS 2015 2031).
@@ -209,7 +207,7 @@ Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegel
 9
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
 (AS 2015 2031).
@@ -240,13 +238,18 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten
-Art. 7
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten12
+Art. 713
 
-Veröffentlichung
+Automatische Übernahme von Listen der natürlichen und
+juristischen Personen, Gruppen und Organisationen, die Gegenstand
+von Sanktionen sind
 
-Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
-und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische
+Personen, Gruppen und Organisationen erlassen oder aktualisiert hat (Anhang),
+werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in
+der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen
+Sammlung des Bundesrechts (SR) veröffentlicht.
 Art. 8
 
 Inkrafttreten
@@ -255,6 +258,9 @@ Diese Verordnung tritt am 5. Dezember 2014 um 18.00 Uhr in Kraft.
 
 10
 11
+12
+
+13
 
 4
 
@@ -262,24 +268,43 @@ Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
 (AS 2015 2031).
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
 (AS 2015 2031).
+Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 
 Massnahmen gegenüber Jemen. V
 
 946.231.179.8
-Anhang12
-(Art. 1 Abs. 1 und 2, 1a Abs. 1 sowie 3 Abs. 1)
+
+Anhang14
+(Art. 1 Abs. 1 Bst. a, 1a Abs. 1 Bst. a, 3 Abs. 1 sowie Art. 7)
 
 Natürliche und juristische Personen, Gruppen und
 Organisationen, gegen die sich die Finanzsanktionen,
 das Ein- und Durchreiseverbot und das Verbot der Lieferung
 von Rüstungsgütern richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.15
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.16
 
-12
+14
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2014 4555,
-2015 1281 2031 3761). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
-Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen >
-Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+15
+16
+
+Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern bestellt werden.
 
 5
 

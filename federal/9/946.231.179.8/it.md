@@ -4,15 +4,15 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen"
 lang: "it"
-version: "2015-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150925-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.179.8
 Ordinanza
 che istituisce provvedimenti nei confronti dello Yemen
-del 5 dicembre 2014 (Stato 25 settembre 2015)
+del 5 dicembre 2014 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -216,8 +216,8 @@ indugio alla SECO.10
 10
 
 La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
 (RU 2015 2031).
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
@@ -242,13 +242,15 @@ Disposizioni penali
 
 SECO; essa può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore
-Art. 7
+Sezione 3: Recepimento automatico di liste ed entrata in vigore12
+Art. 713
 
-Pubblicazione
+Recepimento automatico di liste delle persone fisiche e giuridiche,
+gruppi e organizzazioni soggetti alle sanzioni
 
-Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Le liste delle persone fisiche e giuridiche, gruppi e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella
+Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto
+federale (RS).
 Art. 8
 
 Entrata in vigore
@@ -256,28 +258,51 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 5 dicembre 2014 alle ore 18.00.
 
 11
+12
+
+13
 
 4
 
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
 (RU 2015 2031).
+Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 
 Provvedimenti nei confronti dello Yemen. O
 
 946.231.179.8
-Allegato12
-(art. 1 cpv. 1 e 2, 1a cpv. 1 e 3 cpv. 1)
 
-Persone fisiche e giuridiche, gruppi e organizzazioni soggetti alle
+Allegato14
+(art. 1 cpv. 1 lett. a, 1a cpv. 1 lett. a, 3 cpv. 1 e 7)
+
+Persone fisiche e giuridiche, gruppi e organizzazioni soggette alle
 sanzioni finanziarie, al divieto di entrata e di transito e al divieto
-di fornire materiale d’armamento
+di fornire armamenti
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche,
+gruppi e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal
+comitato competente del Consiglio di sicurezza delle Nazioni Unite15.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite16.
 
-12
+14
 
-L’all. non è pubblicato nella RU (RU 2014 4555, 2015 1281 2031 e 3761). È possibile
-ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
-36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi.
+15
+16
+
+Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 5
 
