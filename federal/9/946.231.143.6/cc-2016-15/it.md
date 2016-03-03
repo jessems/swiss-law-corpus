@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2016-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20160128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20160128-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 28 gennaio 2016)
+dell’11 novembre 2015 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -184,13 +184,13 @@ cui all’allegato 3.
 Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzone
 dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
 Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
-> Peace and Security > Security Council > Documents > Resolutions
+> Peace and Security > Security Council > Documents > Resolutions.
 RS 946.202.1
 Le direttive del Gruppo dei fornitori nucleari sono consultabili in francese e in inglese al
-seguente indirizzo Internet: www.nuclearsuppliersgroup.org
+seguente indirizzo Internet: www.nuclearsuppliersgroup.org.
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in
 francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security >
-Security Council > Documents > Resolutions
+Security Council > Documents > Resolutions.
 
 3
 
@@ -326,10 +326,10 @@ Internet: ww.seco.admin.ch (> Temi > Politica economica esterna > Controlli dell
 Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione
 dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
 Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
-> Peace and Security > Security Council > Documents > Resolutions
+> Peace and Security > Security Council > Documents > Resolutions.
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in
 francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security >
-Security Council > Documents > Resolutions
+Security Council > Documents > Resolutions.
 
 5
 
@@ -494,18 +494,26 @@ all’articolo 10 LEmb.
 
 essa può disporre sequestri o confische.
 
-Sezione 7: Pubblicazione ed entrata in vigore
-Art. 14
+Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni
+finali14
+Art. 1415
+
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
+
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automaticamente.
+Art. 14a16
 
 Pubblicazione
 
-I contenuti degli allegati 5–7 non sono pubblicati né nella Raccolta ufficiale delle
+Le voci secondo gli allegati 5–7 non sono pubblicate né nella Raccolta ufficiale delle
 leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 201114 che istituisce provvedimenti nei confronti della
+L’ordinanza del 19 gennaio 201117 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran è abrogata.
 Art. 16
 
@@ -515,8 +523,23 @@ La presente ordinanza entra in vigore il 17 gennaio 2016 alle ore 12.00.
 
 14
 
+15
+
+16
+
+17
+
 8
 
+Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
+sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 [RU 2011 383, 2012 3869, 2013 255 n. I 1 955 2155 3285 5499, 2014 3055 3365 4697,
 2015 1369 2727 2843]
 
@@ -530,8 +553,8 @@ Beni, tecnologie e software che rientrano nell’ambito
 d’applicazione dei divieti di cui all’articolo 2
 Beni, tecnologie e software
 
-15
-16
+18
+19
 
 1.
 
@@ -540,7 +563,7 @@ completi.
 
 2.
 
-Beni giusta l’allegato 2, 2a parte OBDI15 dal numero di controllo delle
+Beni giusta l’allegato 2, 2a parte OBDI18 dal numero di controllo delle
 esportazioni codice 101–199.
 
 3.
@@ -548,7 +571,7 @@ esportazioni codice 101–199.
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati
 dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-dell’ordinanza del 25 febbraio 199816 concernente il materiale bellico
+dell’ordinanza del 25 febbraio 199819 concernente il materiale bellico
 (OMB).
 
 RS 946.202.1
@@ -568,12 +591,12 @@ d’applicazione dei divieti di cui all’articolo 3
 1. Beni, tecnologie e software
 1.
 
-Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 200417
+Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 200420
 sull’energia nucleare.
 
 2.
 
-Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI18.
+Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI21.
 
 3.
 
@@ -584,11 +607,6 @@ Numero
 dell’UE
 
 Designazione
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
 
 A0. Materiali nucleari, impianti e apparecchiature
 II.A0.001 Lampade a catodo cavo, come segue:
@@ -603,21 +621,19 @@ II.A0.004 Fibre ottiche nell’intervallo di lunghezze d’onda 500 nm–
 650 nm rivestite con strati antiriflesso, nell’intervallo di
 lunghezze d’onda 500 nm–650 nm e con un diametro
 dell’anima superiore a 0,4 mm ma non superiore a 2 mm.
-II.A0.005 Componenti di contenitori di reattori nucleari e
-apparecchiature di collaudo, diversi da quelli specificati
-in 0A001, come segue:
-1. dispositivi di tenuta;
-2. componenti interni;
-3. apparecchiature per sigillare, collaudare e misurare.
-17
-18
+
+20
+21
 
 10
 
 RS 732.11
 RS 946.202.1
 
-0A001
+Numero di
+riferimento
+nell’allegato 2
+OBDI
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -633,6 +649,15 @@ OBDI
 
 Designazione
 
+II.A0.005 Componenti di contenitori di reattori nucleari e
+apparecchiature di collaudo, diversi da quelli specificati
+in 0A001, come segue:
+
+0A001
+
+1. dispositivi di tenuta;
+2. componenti interni;
+3. apparecchiature per sigillare, collaudare e misurare.
 II.A0.006 Sistemi di rilevazione nucleare per la rilevazione,
 l’identificazione o la quantificazione di materiali
 radioattivi e radiazioni di origine nucleare e loro
@@ -676,17 +701,6 @@ Pompe a vuoto rotative di tipo «roots» con una portata
 volumetrica di aspirazione superiore a 200 m3/h.
 Compressori a secco a spirale con tenuta a soffietto e
 pompe a vuoto a secco a spirale con tenuta a soffietto.
-II.A0.012 Camere schermate per la manipolazione, lo stoccaggio e
-il trasporto di sostanze radioattive (celle calde).
-
-0B006
-
-0C001
-II.A0.013 «Uranio naturale» o «uranio impoverito» o torio sotto
-forma di metallo, lega, composto chimico, o concentrato,
-e qualsiasi altra materia contenente una o più delle
-sostanze summenzionate, diverse da quelle specificate
-in 0C001.
 11
 
 946.231.143.6
@@ -698,11 +712,22 @@ Commercio con l’estero
 
 Designazione
 
+II.A0.012 Camere schermate per la manipolazione, lo stoccaggio e
+il trasporto di sostanze radioattive (celle calde).
+
 Numero di
 riferimento
 nell’allegato 2
 OBDI
 
+0B006
+
+0C001
+II.A0.013 «Uranio naturale» o «uranio impoverito» o torio sotto
+forma di metallo, lega, composto chimico, o concentrato,
+e qualsiasi altra materia contenente una o più delle
+sostanze summenzionate, diverse da quelle specificate
+in 0C001.
 II.A0.014 Camere di detonazione aventi la capacità di assorbire
 esplosioni di potenza superiore a 2,5 kg equivalente TNT.
 II.A0.015 «Camere a guanti» (glove boxes) appositamente progettate 0B006
@@ -714,13 +739,16 @@ manipolatori o guanti integrati nell’apparecchiatura.
 II.A0.016 Sistemi di monitoraggio di gas tossico progettati per un
 funzionamento continuo e il rilevamento del solfuro di
 idrogeno e relativi rilevatori appositamente progettati.
+
+0A001
+
 II.A0.017 Rilevatori di fughe di elio.
 
 0A001
-0B001c
-0A001
+
 0B001c
 
+0B001c
 A1. Materiali, prodotti chimici, «microrganismi» e «tossine»
 II.A1.001 Solvente di acido fosforico di bis(2-etilesile) (HDEHP o
 D2HPA) (classificato nel repertorio dei prodotti chimici
@@ -736,11 +764,6 @@ a) copolimeri di fluoruro di vinilidene aventi struttura
 cristallina beta del 75 % o più senza stiramento;
 b) poliimmidi fluorurate, contenenti in peso 10 % o più di
 fluoro combinato;
-c) elastomeri di fosfazene fluorurato, contenenti in peso
-30 % o più di fluoro combinato;
-d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
-e) fluoroelastomeri (es. Viton ®, Tecnoflon ®);
-f) politetrafluoroetilene (PTFE).
 
 12
 
@@ -758,6 +781,11 @@ OBDI
 
 Designazione
 
+c) elastomeri di fosfazene fluorurato, contenenti in peso
+30 % o più di fluoro combinato;
+d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
+e) fluoroelastomeri (es. Viton ®, Tecnoflon ®);
+f) politetrafluoroetilene (PTFE).
 II.A1.004 Attrezzature ad uso personale per la rilevazione di
 radiazioni di origine nucleare, compresi i dosimetri
 personali.
@@ -798,24 +826,8 @@ spessore compreso tra 0,05 e 0,1 mm.
 
 1C003a
 
-13
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
 II.A1.009 «Materiali fibrosi o filamentosi» o materiali
 preimpregnati, come segue:
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
 
 1C010a
 1C010b
@@ -827,6 +839,23 @@ a) «materiali fibrosi o filamentosi» al carbonio o aramidi- 1C210b
 ci aventi una delle caratteristiche seguenti:
 1. «modulo specifico» superiore a 10 × 106 m, o
 2. «carico di rottura specifico» superiore a 17 × 104 m;
+
+13
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 b) «materiali fibrosi o filamentosi» di vetro aventi una
 delle caratteristiche seguenti:
 1. «modulo specifico» superiore a 3.18 × 106 m, o
@@ -843,6 +872,10 @@ filamentosi» definiti in 1C010a, 1C010b, 1C210a e
 II.A1.010 Fibre impregnate di resina o di catrame (preimpregnati),
 fibre rivestite di metallo o di carbonio (preformati) o
 «preformati di fibre di carbonio», come segue:
+
+1C010e
+1C210
+
 a) costituiti dai «materiali fibrosi o filamentosi»
 specificati in II.A1.009;
 b) «materiali fibrosi o filamentosi» al carbonio impregnati
@@ -859,11 +892,12 @@ temperatura di indurimento inferiore alla temperatura
 di transizione vetrosa.
 Nota: questa voce con comprende i «materiali fibrosi o
 filamentosi» definiti alla voce 1C010e.
+II.A1.011 Materiali ceramici compositi rinforzati al carburo di silicio 1C107
+utilizzabili per punte di ogive, veicoli di rientro, alette di
+ogive, utilizzabili nei «missili», diversi da quelli
+specificati in 1C107.
 
 14
-
-1C010e
-1C210
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -879,10 +913,6 @@ OBDI
 
 Designazione
 
-II.A1.011 Materiali ceramici compositi rinforzati al carburo di silicio 1C107
-utilizzabili per punte di ogive, veicoli di rientro, alette di
-ogive, utilizzabili nei «missili», diversi da quelli
-specificati in 1C107.
 II.A1.012 Acciai Maraging, diversi da quelli specificati in 1C116 e 1C216
 1C216, aventi carico di rottura uguale o superiore a 2050
 MPa, a 293 K (20 °C).
@@ -914,6 +944,12 @@ generalmente caratterizzate da alto contenuto di nichelio,
 contenuto molto basso di carbonio e l’uso di elementi
 sostitutivi o precipitati per ottenere un aumento di
 resistenza e di durezza per invecchiamento della lega.
+II.A1.017 Metalli, polveri di metalli e materiali, come segue:
+a) tungsteno e sue leghe, diversi da quelli vietati da
+1C117, sotto forma di particelle uniformemente
+sferiche o atomizzate di diametro uguale o inferiore a
+500 micrometri contenenti il 97 % o più in peso di
+tungsteno;
 
 15
 
@@ -926,12 +962,11 @@ Commercio con l’estero
 
 Designazione
 
-II.A1.017 Metalli, polveri di metalli e materiali, come segue:
-a) tungsteno e sue leghe, diversi da quelli vietati da
-1C117, sotto forma di particelle uniformemente
-sferiche o atomizzate di diametro uguale o inferiore a
-500 micrometri contenenti il 97 % o più in peso di
-tungsteno;
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 b) molibdeno e sue leghe, diversi da quelli vietati da
 1C117, sotto forma di particelle uniformemente
 sferiche o atomizzate di diametro uguale o inferiore a
@@ -961,13 +996,17 @@ di resina termoindurente costituiti da «materiali fibrosi
 o filamentosi» di carbonio;
 c) «filati», «fasci di fibre» o «nastri continui di
 poliacrilonitrile (PAN).
+II.A1.020 Acciai legati in lamiere o piastre, aventi una delle
+caratteristiche seguenti:
+a) acciai legati con una resistenza a trazione pari o
+superiore a 1 200 MPa a 293K (20 °C); o
+b) acciaio inossidabile Duplex stabilizzato con azoto.
+Nota: le leghe sopra richiamate comprendono quelle prima
+o dopo il trattamento termico.
 
 16
 
-Numero di
-riferimento
-nell’allegato 2
-OBDI
+1C116 1C216
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -983,16 +1022,6 @@ OBDI
 
 Designazione
 
-II.A1.020 Acciai legati in lamiere o piastre, aventi una delle
-caratteristiche seguenti:
-
-1C116 1C216
-
-a) acciai legati con una resistenza a trazione pari o
-superiore a 1 200 MPa a 293K (20 °C); o
-b) acciaio inossidabile Duplex stabilizzato con azoto.
-Nota: le leghe sopra richiamate comprendono quelle prima
-o dopo il trattamento termico.
 Nota tecnica: l’«acciaio inossidabile Duplex stabilizzato
 con azoto» ha una microstruttura a due fasi composta da
 grani di acciaio ferritico e austenitico e stabilizzata con
@@ -1023,25 +1052,8 @@ g) etere caprolattone con gruppi terminali ossidrilici
 Nota tecnica: questa voce si riferisce alle sostanze pure e a
 qualsiasi miscela composta per almeno il 50 % da una
 delle sostanze chimiche di cui sopra.
-
-17
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
 II.A1.025 ‹Sostanze lubrificanti› contenenti come ingredienti
 principali uno dei composti o sostanze seguenti:
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
 
 1C006
 
@@ -1055,9 +1067,28 @@ berillio (meno del 2 % in peso).
 
 1C002b
 
+17
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 A2. Lavorazione dei materiali
 II.A2.001 Sistemi di collaudo a vibrazioni, apparecchiature e loro
 componenti, diversi da quelli specificati in 2B116:
+
+2B116
+
 a) sistemi di collaudo a vibrazione che impiegano
 tecniche a retroazione o ad anello chiuso e incorporano
 un controllore numerico, in grado di vibrare un sistema
@@ -1084,10 +1115,18 @@ di collaudo a vibrazione specificati in a.
 Nota tecnica: per ‹tavola vuota› si intende una tavola o
 superficie piatta priva di accessori o di attrezzi di
 fissaggio.
+II.A2.002 Macchine utensili e componenti e dispositivi di controllo 2B201b
+numerico per macchine utensili, come segue:
+2B001c
+a) Macchine utensili di rettifica aventi accuratezza di
+posizionamento con «tutte le compensazioni
+disponibili» uguale o minore (migliore) di 15 μm
+secondo la norma ISO 230/2 (1988) (1) o norme
+nazionali equivalenti su uno qualsiasi degli assi lineari;
+Nota: questa voce non comprende le macchine utensili di
+rettifica definite in 2B201b e 2B001c.
 
 18
-
-2B116
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -1103,16 +1142,6 @@ OBDI
 
 Designazione
 
-II.A2.002 Macchine utensili e componenti e dispositivi di controllo 2B201b
-numerico per macchine utensili, come segue:
-2B001c
-a) Macchine utensili di rettifica aventi accuratezza di
-posizionamento con «tutte le compensazioni
-disponibili» uguale o minore (migliore) di 15 μm
-secondo la norma ISO 230/2 (1988) (1) o norme
-nazionali equivalenti su uno qualsiasi degli assi lineari;
-Nota: questa voce non comprende le macchine utensili di
-rettifica definite in 2B201b e 2B001c.
 b) Componenti e dispositivi di controllo numerico,
 appositamente progettati per le macchine utensili
 specificate in 2B001, 2B201 o in a.
@@ -1137,28 +1166,11 @@ b) teste indicatrici progettate o modificate per essere
 utilizzate con le macchine specificate in a.
 Nota tecnica: le teste indicatrici sono conosciute talvolta
 come strumentazione per il bilanciamento.
-
-19
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
 II.A2.004 Manipolatori a distanza che possono essere usati per
 azioni a distanza nelle operazioni di separazione
 radiochimica o nelle celle calde, diversi da quelli
 specificati in 2B225, aventi una delle caratteristiche
 seguenti:
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
 
 2B225
 
@@ -1179,73 +1191,7 @@ b) forni per trattamento termico in atmosfera controllata.
 Nota: in questa voce non rientrano i forni a tunnel con
 trasporto a rulli o carrelli, i forni a tunnel con nastro
 trasportatore, i forni di tipo a spinta o forni a navetta,
-progettati appositamente per la produzione di vetro,
-ceramica per stoviglie e ceramica strutturale.
-2B230
-II.A2.007 «Trasduttori di pressione», diversi da quelli definiti in
-2B230, in grado di misurare pressioni assolute in qualsiasi
-punto della gamma compresa tra 0 e 200 kPa, e aventi
-entrambe le caratteristiche seguenti:
-a) elementi sensibili alla pressione costituiti di o protetti
-da «materiali resistenti alla corrosione da esafluoruro di
-uranio UF6»; e
-b) aventi una delle caratteristiche seguenti:
-1. fondo scala inferiore a 200 kPa e «accuratezza»
-migliore di ± 1 % (fondo scala); o
-2. fondo scala di 200 kPa o superiore e «accuratezza»
-migliore di 2 kPa.
-
-20
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-Designazione
-
-II.A2.008 Contattori liquido-liquido (miscelatori separatori, colonne 2B350e
-pulsate e contattori centrifughi); e distributori di liquidi,
-distributori di vapore o collettori di liquidi progettati per
-tali apparecchiature, in cui tutte le superfici a diretto
-contatto con la sostanza o le sostanze chimiche trattate
-sono fatte di uno qualunque dei materiali seguenti:
-SI VEDA ANCHE VOCE II.A2.014
-1. acciaio inossidabile.
-Nota: per l’acciaio inossidabile contenente, in peso, più
-del 25 % di nichel e del 20 % di cromo si veda la voce
-II.A2.014.a
-II.A2.009 Attrezzature e componenti industriali, diversi da quelli
-specificati alla voce 2B350d, quali:
-
-2B350d
-
-SI VEDA ANCHE VOCE II.A2.015
-scambiatori di calore o unità di condensazione aventi
-l’area della superficie di trasferimento del calore superiore
-a 0,05 m2 e inferiore a 30 m2 ; tubi, piastre, serpentine o
-blocchi (nuclei) progettati per detti scambiatori di calore o
-unità di condensazione, in cui tutte le superfici a diretto
-contatto con il fluido/i fluidi sono fatte di uno dei materiali
-seguenti:
-1. acciaio inossidabile.
-Nota 1: per l’acciaio inossidabile contenente, in peso, più
-del 25 % di nichel e del 20 % di cromo si veda la voce
-II.A2.015a.
-Nota 2: questa voce non comprende i radiatori per veicoli.
-Nota tecnica: i materiali utilizzati per guarnizioni,
-dispositivi di tenuta e altre applicazioni di funzioni di
-tenuta non determinano le condizioni di controllo degli
-scambiatori di calore.
-
-21
+19
 
 946.231.143.6
 
@@ -1261,6 +1207,69 @@ riferimento
 nell’allegato 2
 OBDI
 
+progettati appositamente per la produzione di vetro,
+ceramica per stoviglie e ceramica strutturale.
+2B230
+II.A2.007 «Trasduttori di pressione», diversi da quelli definiti in
+2B230, in grado di misurare pressioni assolute in qualsiasi
+punto della gamma compresa tra 0 e 200 kPa, e aventi
+entrambe le caratteristiche seguenti:
+a) elementi sensibili alla pressione costituiti di o protetti
+da «materiali resistenti alla corrosione da esafluoruro di
+uranio UF6»; e
+b) aventi una delle caratteristiche seguenti:
+1. fondo scala inferiore a 200 kPa e «accuratezza»
+migliore di ± 1 % (fondo scala); o
+2. fondo scala di 200 kPa o superiore e «accuratezza»
+migliore di 2 kPa.
+II.A2.008 Contattori liquido-liquido (miscelatori separatori, colonne 2B350e
+pulsate e contattori centrifughi); e distributori di liquidi,
+distributori di vapore o collettori di liquidi progettati per
+tali apparecchiature, in cui tutte le superfici a diretto
+contatto con la sostanza o le sostanze chimiche trattate
+sono fatte di uno qualunque dei materiali seguenti:
+SI VEDA ANCHE VOCE II.A2.014
+1. acciaio inossidabile.
+Nota: per l’acciaio inossidabile contenente, in peso, più
+del 25 % di nichel e del 20 % di cromo si veda la voce
+II.A2.014.a
+II.A2.009 Attrezzature e componenti industriali, diversi da quelli
+specificati alla voce 2B350d, quali:
+SI VEDA ANCHE VOCE II.A2.015
+scambiatori di calore o unità di condensazione aventi
+l’area della superficie di trasferimento del calore superiore
+a 0,05 m2 e inferiore a 30 m2 ; tubi, piastre, serpentine o
+blocchi (nuclei) progettati per detti scambiatori di calore o
+unità di condensazione, in cui tutte le superfici a diretto
+contatto con il fluido/i fluidi sono fatte di uno dei materiali
+seguenti:
+1. acciaio inossidabile.
+Nota 1: per l’acciaio inossidabile contenente, in peso, più
+del 25 % di nichel e del 20 % di cromo si veda la voce
+II.A2.015a.
+20
+
+2B350d
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
+Designazione
+
+Nota 2: questa voce non comprende i radiatori per veicoli.
+Nota tecnica: i materiali utilizzati per guarnizioni,
+dispositivi di tenuta e altre applicazioni di funzioni di
+tenuta non determinano le condizioni di controllo degli
+scambiatori di calore.
 II.A2.010 Pompe dotate di tenuta multipla e senza tenuta, diverse da 2B350d
 quelle specificate in 2B350i, adatte per fluidi corrosivi e
 aventi una portata massima specificata dal costruttore
@@ -1284,6 +1293,9 @@ scambiatori di calore.
 II.A2.011 Separatori centrifughi, in grado di effettuare una
 separazione continua senza la propagazione di aerosol e
 costruiti con:
+
+2B352c
+
 1. leghe contenenti in peso più del 25 % di nichelio e
 20 % di cromo;
 2. fluoropolimeri;
@@ -1292,29 +1304,27 @@ rivestiti in vetro);
 4. nichelio o leghe contenenti in peso più del 40 % di
 nichelio;
 5. tantalio o leghe di tantalio;
-6. titanio o leghe di titanio; o
-7. zirconio o leghe di zirconio.
-Nota: questa voce non comprende i separatori centrifughi
-definiti alla voce 2B352c.
 
-22
-
-2B352c
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+21
 
 946.231.143.6
 
 Numero
 dell’UE
 
+Commercio con l’estero
+
+Designazione
+
 Numero di
 riferimento
 nell’allegato 2
 OBDI
 
-Designazione
-
+6. titanio o leghe di titanio; o
+7. zirconio o leghe di zirconio.
+Nota: questa voce non comprende i separatori centrifughi
+definiti alla voce 2B352c.
 II.A2.012 Filtri sinterizzati metallici di nichelio o leghe di nichelio
 contenenti più del 40 % in peso di nichelio.
 
@@ -1352,23 +1362,31 @@ nichelio,
 8. zirconio o leghe di zirconio; o
 b) fatte di acciaio inossidabile e di uno o più materiali
 specificati in II.A2.014a
-Nota tecnica: il ‹carbonio grafite› è una composizione
-formata da carbonio amorfo e grafite, contenente in peso
-almeno l’8 % di grafite.
 
-23
+22
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
 Numero
 dell’UE
 
-Commercio con l’estero
+Numero di
+riferimento
+nell’allegato 2
+OBDI
 
 Designazione
 
+Nota tecnica: il ‹carbonio grafite› è una composizione
+formata da carbonio amorfo e grafite, contenente in peso
+almeno l’8 % di grafite.
 II.A2.015 Attrezzature e componenti industriali, diversi da quelli
 specificati alla voce 2B350d, quali:
+
+2B350d
+
 SI VEDA ANCHE VOCE II.A2.009.
 Scambiatori di calore o unità di condensazione aventi
 l’area della superficie di trasferimento del calore superiore
@@ -1397,30 +1415,6 @@ Nota tecnica: i materiali utilizzati per guarnizioni,
 dispositivi di tenuta e altre applicazioni di funzioni di
 tenuta non determinano le condizioni di controllo degli
 scambiatori di calore.
-
-24
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-2B350d
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-Designazione
-
 II.A2.016 Pompe dotate di tenuta multipla e senza tenuta, diverse da 2B350i
 quelle specificate in 2B350i, adatte per fluidi corrosivi e
 aventi una portata massima specificata dal costruttore
@@ -1428,6 +1422,22 @@ superiore a 0,6 m3 /ora o pompe a vuoto aventi portata
 massima specificata dal costruttore superiore a 5 m3 /ora
 (alla temperatura standard di 273 K (0 °C) e pressioni di
 101 kPa); involucri (corpi delle pompe), rivestimenti degli
+23
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 involucri preformati, giranti, rotori o ugelli a getto della
 pompa progettati per dette pompe, in cui tutte le superfici
 a diretto contatto con la sostanza o le sostanze chimiche
@@ -1446,32 +1456,15 @@ rivestiti in vetro),
 nichelio,
 8. tantalio o leghe di tantalio,
 9. titanio o leghe di titanio,
-10.zirconio o leghe di zirconio,
-11.zirconio o leghe di zirconio, o
-12.leghe di alluminio; o
+10. zirconio o leghe di zirconio,
+11. zirconio o leghe di zirconio, o
+12. leghe di alluminio; o
 b) fatte di acciaio inossidabile e di uno o più materiali
 specificati in II.A2.016a.
 Nota tecnica: i materiali utilizzati per guarnizioni,
 dispositivi di tenuta e altre applicazioni di funzioni di
 tenuta non determinano le condizioni di controllo degli
 scambiatori di calore.
-
-25
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
 II.A2.017 Macchine a scarica elettrica (EDM) per l’asportazione o il 2B001d
 taglio di metalli, ceramiche o materiali «compositi», come
 segue, e i relativi elettrodi appositamente progettati.
@@ -1486,6 +1479,22 @@ calcolatore o con «controllo numerico», o macchine di
 controllo dimensionale, aventi un errore di indicazione
 massimo tridimensionale (volumetrico) tollerato (MPPE)
 in un punto qualunque della gamma di funzionamento
+24
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
+Designazione
+
 della macchina (ossia tra la lunghezza degli assi) uguale o
 minore (migliore) di (3 + L/1 000) μm (L rappresenta la
 lunghezza misurata espressa in millimetri), misurata in
@@ -1512,23 +1521,6 @@ rotanti, capaci di misurare le frequenze nell’intervallo
 II.A2.023 Pompe per vuoto ad anello liquido, e i relativi componenti 2B231
 appositamente progettati.
 2B350i
-
-26
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-Designazione
-
 II.A2.024 Pompe per vuoto rotative, e i relativi componenti
 appositamente progettati.
 Nota 1: II.A2.024 non concerne le pompe per vuoto
@@ -1549,6 +1541,23 @@ a) filtri antiparticolato ad elevata efficienza (HEPA);
 b) filtri dell’aria a bassissima penetrazione (ULPA).
 Nota: II.A2.025 non concerne i filtri dell’aria
 appositamente progettati per le apparecchiature mediche.
+
+25
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 A3. Materiali elettronici
 II.A3.001 Alimentatori in corrente continua ad alta tensione aventi
 le due caratteristiche seguenti:
@@ -1575,22 +1584,6 @@ b) spettrometri di massa con scarica a bagliore (GDMS)
 c) spettrometri di massa a ionizzazione termica (TIMS)
 d) spettrometri di massa a bombardamento di elettroni
 aventi una camera sorgente costruita, placcata o
-27
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
 rivestita con «materiali resistenti alla corrosione da
 esafluoruro di uranio (UF 6 )»;
 e) spettrometri di massa a fascio molecolare aventi una
@@ -1605,6 +1598,23 @@ uranio (UF 6 )»;
 f) spettrometri di massa equipaggiati con una sorgente
 ionica di microfluorurazione progettati per attinidi o
 fluoruri di attinidi.
+
+26
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
+Designazione
+
 II.A3.003 Spettrometri e diffrattometri, progettati per la prova
 orientativa o l’analisi qualitativa della composizione
 elementare di metalli o leghe senza decomposizione
@@ -1632,24 +1642,7 @@ apparecchiature ottiche a infrarossi nella gamma di
 lunghezza d’onda 9 000 nm – 17 000 nm e loro
 componenti, tra cui quelli di tellururo di cadmio (CdTe).
 
-28
-
 6A002
-6A004b
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-Designazione
 
 II.A6.003 Correttori del fronte d’onda da usare con un raggio laser
 di diametro superiore a 4 mm, e loro componenti
@@ -1658,6 +1651,8 @@ sensori per il fronte di fase e «specchi deformabili»,
 compresi gli specchi bimorfi.
 
 6A003
+
+6A004b
 
 Nota: questa voce non comprende gli specchi definiti alle
 voci 6A004a, 6A005e e 6A005f.
@@ -1669,8 +1664,25 @@ pari o superiore a 5 W.
 
 Nota: questa voce non comprende i ‹laser› ad argon
 ionizzato definiti alle voci 0B001g5, 6A005 e 6A205a..
+
+27
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
 II.A6.005 «Laser» a semiconduttore e relativi componenti, come
 segue:
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
 
 6A005b
 
@@ -1698,25 +1710,8 @@ Note:
 comunemente diodi «laser».
 2. Questa voce con comprende i «laser» a semiconduttore
 definiti alle voci 0B001h6 e 6A005b.
-
-29
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
 II.A6.007 «Laser» «accordabili» allo stato solido e loro
 componenti appositamente progettati, come segue:
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
 
 6A005c1
 
@@ -1729,6 +1724,22 @@ II.A6.008 «Laser» (diversi da quelli a vetro) drogati al neodimio, con6A005c2
 lunghezza di onda di uscita superiore a 1000 nm ma non
 superiore a 1100 nm ed energia di uscita superiore a 10 J
 per impulso.
+28
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
+Designazione
+
 Nota: questa voce non comprende i ‹laser› (diversi da
 quelli a vetro) drogati al neodimio definiti alla voce
 6A005c2b.
@@ -1749,23 +1760,6 @@ totale superiore a 50 × 103 Gy (silicio) [5 × 106 rad
 Nota tecnica: il termine Gy (Silicio) si riferisce all’energia
 in Joule per kg assorbita da un campione non schermato di
 silicio esposto a radiazioni ionizzanti.
-
-30
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-Designazione
-
 II.A6.011 Oscillatori e amplificatori laser ad impulsi a coloranti
 accordabili aventi tutte le caratteristiche seguenti:
 
@@ -1790,6 +1784,23 @@ caratteristiche seguenti:
 2. cadenza di ripetizione superiore a 250 Hz;
 3. potenza di uscita media superiore a 100 W ma non
 superiore a 500 W; e
+
+29
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 4. larghezza di impulso inferiore a 200 ns.
 Nota: questa voce non comprende gli amplificatori e
 oscillatori laser ad anidride carbonica ad impulsi definiti
@@ -1810,22 +1821,6 @@ caratteristiche seguenti
 Nota: questa voce non sottopone ad autorizzazione i laser
 industriali a monossido di carbonio di potenza superiore
 (normalmente di 1-5 kW) utilizzati in applicazioni quali il
-31
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
 taglio e la saldatura, poiché questi tipi di laser sono a onda
 continua o pulsati con una larghezza di impulso superiore
 a 200 ns.
@@ -1836,9 +1831,6 @@ accurati).
 Pirani, Penning e i manometri capacitivi.
 II.A6.016 Microscopi e relativi apparecchiature e rilevatori, come
 segue:
-
-6B
-
 a) microscopi elettronici a scansione;
 b) microscopi Auger a scansione;
 c) microscopi elettronici a trasmissione;
@@ -1848,26 +1840,9 @@ f) attrezzature e rilevatori, appositamente progettati per
 essere utilizzati con i microscopi indicati alla voce
 II.A6.013 da a) a e), che applicano una qualsiasi delle
 seguenti tecniche di anali dei materiali:
-1. spettroscopia fotoelettronica a raggi X (XPS),
-2. spettroscopia a dispersione a raggi X (EDX, EDS),
-o
-3. spettroscopia elettronica per analisi chimiche
-(ESCA).
-A7. Materiale avionico e di navigazione
-II.A7.001 Sistemi di navigazione inerziale e loro componenti
-appositamente progettati, come segue:
-I. Sistemi di navigazione inerziale omologati per essere
-utilizzati su «aeromobili civili» dalle autorità
-dell’aviazione civile di uno Stato partecipante all’intesa
-di Wassenaar, e loro componenti appositamente progettati, come segue:
-a) sistemi di navigazione inerziale (cardanici o vincolati) e apparecchiature inerziali progettati per «aeromobili», veicoli terrestri, natanti (di superficie o
-sommergibili) o «veicoli spaziali» per l’assetto, la
-guida o il controllo, aventi una delle caratteristiche
-seguenti, e loro componenti appositamente progettati:
-32
+30
 
-7A003
-7A103
+6B
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -1883,6 +1858,26 @@ OBDI
 
 Designazione
 
+1. spettroscopia fotoelettronica a raggi X (XPS),
+2. spettroscopia a dispersione a raggi X (EDX, EDS),
+o
+3. spettroscopia elettronica per analisi chimiche
+(ESCA).
+A7. Materiale avionico e di navigazione
+II.A7.001 Sistemi di navigazione inerziale e loro componenti
+appositamente progettati, come segue:
+
+7A003
+7A103
+
+I. Sistemi di navigazione inerziale omologati per essere
+utilizzati su «aeromobili civili» dalle autorità
+dell’aviazione civile di uno Stato partecipante all’intesa
+di Wassenaar, e loro componenti appositamente progettati, come segue:
+a) sistemi di navigazione inerziale (cardanici o vincolati) e apparecchiature inerziali progettati per «aeromobili», veicoli terrestri, natanti (di superficie o
+sommergibili) o «veicoli spaziali» per l’assetto, la
+guida o il controllo, aventi una delle caratteristiche
+seguenti, e loro componenti appositamente progettati:
 1. errore di navigazione (solo inerziale) dopo un
 normale allineamento di 0,8 miglia nautiche per
 ora «errore circolare probabile» (CEP) o inferiore (migliore), o
@@ -1902,6 +1897,17 @@ e loro componenti appositamente progettati:
 puntamento azimuth, rotta o nord, uguale o
 inferiore a (migliore di) 6 minuti di arco RMS a
 45 gradi di latitudine, o
+31
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Commercio con l’estero
+
+Designazione
+
 2. progettati per avere un livello di shock non
 operativo di almeno 900 g con durata di almeno
 1 millisecondo.
@@ -1922,22 +1928,6 @@ un intervallo di frequenze comprese tra 1000 e
 2000 Hz
 2. rapporto di rollio e di imbardata uguale o superiore a
 +2,62 radianti/s (150 gradi/s); oppure
-33
-
-946.231.143.6
-
-Numero
-dell’UE
-
-Commercio con l’estero
-
-Designazione
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
 3. conforme alle norme nazionali equivalenti a quelle di
 cui ai precedenti punti 1 o 2.
 Note tecniche:
@@ -1957,29 +1947,13 @@ precisione di puntamento azimuth, rotta o nord uguale
 o inferiore a (migliore di) 6 minuti di arco RMS a
 45 gradi di latitudine, e loro componenti appositamente
 progettati.
-III. Apparecchiature inerziali o altre apparecchiature che
-utilizzano accelerometri specificati in 7A001 o 7A101
-dove tali accelerometri sono appositamente progettati e
-sviluppati come sensori per la misura durante la
-perforazione MWD (Measurement While Drilling)
-nelle operazioni di manutenzione di pozzi con martello.
-II.A7.002 Accelerometri contenenti un trasduttore piezoelettrico in 7A001
-ceramica, con una sensibilità di 1000 mV/g o superiore.
-A9. Materiale aerospaziale e propulsione
-II.A9.001 Bulloni esplosivi.
-II.A9.002 ‹Celle di carico› capaci di misurare la propulsione del
-motore a reazione di capacità superiore a 30 kN.
-Nota tecnica: per ‹celle di carico› si intendono dispositivi
-e trasduttori per la misurazione di forza sia di tensione che
-di compressione.
-Nota: la voce II.A9.002 non concerne le attrezzature, i
-dispositivi o trasduttori, appositamente progettati per la
-misurazione del peso di automezzi, ad esempio le pese a
-ponte.
 
-34
+32
 
-9B117
+Numero di
+riferimento
+nell’allegato 2
+OBDI
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -1995,6 +1969,28 @@ OBDI
 
 Designazione
 
+III. Apparecchiature inerziali o altre apparecchiature che
+utilizzano accelerometri specificati in 7A001 o 7A101
+dove tali accelerometri sono appositamente progettati e
+sviluppati come sensori per la misura durante la
+perforazione MWD (Measurement While Drilling)
+nelle operazioni di manutenzione di pozzi con martello.
+II.A7.002 Accelerometri contenenti un trasduttore piezoelettrico in 7A001
+ceramica, con una sensibilità di 1000 mV/g o superiore.
+A9. Materiale aerospaziale e propulsione
+II.A9.001 Bulloni esplosivi.
+II.A9.002 ‹Celle di carico› capaci di misurare la propulsione del
+motore a reazione di capacità superiore a 30 kN.
+
+9B117
+
+Nota tecnica: per ‹celle di carico› si intendono dispositivi
+e trasduttori per la misurazione di forza sia di tensione che
+di compressione.
+Nota: la voce II.A9.002 non concerne le attrezzature, i
+dispositivi o trasduttori, appositamente progettati per la
+misurazione del peso di automezzi, ad esempio le pese a
+ponte.
 II.A9.003 Le turbine a gas per la produzione di energia elettrica, i
 relativi componenti e attrezzature, come segue:
 
@@ -2022,6 +2018,12 @@ c) Apparecchiature appositamente progettate per lo
 produzione di energia elettrica specificate in
 II.A9.003a.
 
+33
+
+946.231.143.6
+
+Commercio con l’estero
+
 C. Altre tecnologie e software
 Numero
 dell’UE
@@ -2033,25 +2035,24 @@ II.B.001
 Tecnologie necessarie per lo sviluppo, la produzione o
 l’utilizzo dei beni elencati in questo allegato.
 
+34
+
 Numero di
 riferimento
 nell’allegato 2
 OBDI
 
-35
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-
-Commercio con l’estero
-
 Allegato 3
 (art. 4 cpv. 2)
 
 Beni che possono essere utilizzati per la repressione interna
 1
 
-Bombe e bombe a mano non menzionate nell’allegato 1 OMB19 e
-nell’allegato 3 OBDI20.
+Bombe e bombe a mano non menzionate nell’allegato 1 OMB22 e
+nell’allegato 3 OBDI23.
 
 2
 
@@ -2089,19 +2090,19 @@ I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive
 o a fini di sicurezza e di lavoro:
 
-19
-20
+22
+23
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
-36
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+35
 
 946.231.143.6
+
+Commercio con l’estero
 
 4.1 giubbotti antiproiettile con protezione balistica e/o protezione contro gli
 attacchi all’arma bianca;
@@ -2113,8 +2114,8 @@ menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi informati
 
 6
 
-Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3 e
-5 OBDI.
+Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3
+e 5 OBDI.
 
 7
 
@@ -2161,14 +2162,14 @@ elettriche che l’utente porta con sé per autodifesa.
 
 13
 
+36
+
 Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
 portatile per il loro rilascio:
 
-37
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-
-Commercio con l’estero
 
 13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante somministrazione o rilascio di una sostanza chimica paralizzante, non menzionati al numero 1 dell’allegato 5 OBDI.
 Sono esclusi i dispositivi portatili individuali, anche quando contengano
@@ -2185,11 +2186,12 @@ presente elenco.
 Tecnologie specifiche destinate allo sviluppo, alla fabbricazione e
 all’utilizzo degli articoli di cui al presente elenco.
 
-38
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+37
 
 946.231.143.6
+
+Commercio con l’estero
+
 Allegato 4
 (art. 5 cpv. 1)
 
@@ -2245,15 +2247,16 @@ e rete.
 
 –
 
+38
+
 apparecchiature per intercettazione e controllo tattici SMS (Short Message
 System: servizio di messaggi brevi), GSM (Global System for Mobile
 Communications: sistema mondiale di comunicazioni mobili, GPS (Global
 Positioning System: sistema di localizzazione globale via satellite), GPRS
-39
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-
-Commercio con l’estero
 
 (General Package Radio Service: sistema di trasmissione radio a pacchetto),
 UMTS (Universal Mobile Telecommunication System: sistema universale di
@@ -2303,20 +2306,19 @@ contenuto di una chiamata o dei dati della rete.
 Sono esclusi dalle disposizioni dei numeri 1–3:
 a)
 
-40
-
 software che sono progettati per essere installati dall’utilizzatore senza
 ulteriore significativa assistenza da parte del fornitore e che sono generalmente disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei punti di vendita al dettaglio, in uno dei seguenti modi:
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+39
 
+946.231.143.6
 1.
 2.
 3.
 4.
 b)
 
-946.231.143.6
+40
 
 in contanti,
 per corrispondenza,
@@ -2325,20 +2327,50 @@ su ordinazione telefonica; o
 
 software che sono di pubblico dominio.
 
+Commercio con l’estero
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+Allegato 524
+(art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14a)
+
+Persone fisiche soggette alle sanzioni finanziarie e al divieto di
+entrata e di transito; imprese e organizzazioni soggette alle
+sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite25.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite26.
+
+24
+
+25
+26
+
+Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) >
+2231 list.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+
 41
 
 946.231.143.6
 
 Commercio con l’estero
 
-Allegato 521
-(art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b)
+Allegato 627
+(art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di ingresso e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-21
+27
 
 42
 
@@ -2347,39 +2379,25 @@ presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consu
 al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
 Sanzioni/Embarghi.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
 946.231.143.6
 
-Allegato 622
-(art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
-Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
-di ingresso e di transito nonché imprese e organizzazioni
-interessate dalle sanzioni finanziarie
+Allegato 728
+(art. 7 cpv. 1 e 11 lett. b)
 
-22
+Persone fisiche interessate dalle sanzioni finanziarie
 
-Non pubblicato nella RU (RU 2016 59 383). È possibile ordinare il contenuto dell’all.
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
-al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni/Embarghi.
+28
+
+Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
+Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi.
 
 43
 
 946.231.143.6
 
-Commercio con l’estero
-
-Allegato 723
-(art. 7 cpv. 1 e 11 lett. b)
-
-Persone fisiche interessate dalle sanzioni finanziarie
-
-23
-
 44
 
-Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
-Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi.
+Commercio con l’estero
