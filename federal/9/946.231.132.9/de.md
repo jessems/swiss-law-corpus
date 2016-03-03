@@ -4,8 +4,8 @@ sr: "946.231.132.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/79"
 title: "Verordnung vom 3. Februar 2010 über Massnahmen gegenüber Eritrea"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20130201-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.132.9
 
-vom 3. Februar 2010 (Stand am 1. Februar 2013)
+vom 3. Februar 2010 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -60,7 +60,7 @@ AS 2010 559
 SR 946.231
 2
 S/RES/1907 (2009); abrufbar unter folgender Internetadresse der UNO:
-www.un.org/documents/scres.htm
+www.un.org/fr/sc/documents/resolutions/
 
 1
 
@@ -127,7 +127,7 @@ Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jed
 SR 946.202
 SR 514.51
 
-Massnahmen gegenüber Eritrea
+Massnahmen gegenüber Eritrea. V
 
 946.231.132.9
 
@@ -154,10 +154,10 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.
-2 Das Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüs-
+2 Das Staatssekretariat für Migration (SEM)5 kann in Übereinstimmung mit den
 
-sen des zuständigen Komitees des UNO-Sicherheitsrates oder zwecks Teilnahme an
-internationalen Konferenzen Ausnahmen gewähren.
+Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates oder zwecks
+Teilnahme an internationalen Konferenzen Ausnahmen gewähren.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 6
@@ -167,9 +167,7 @@ Kontrolle und Vollzug
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln
 
 1–3.
-2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreise-
-
-verbots nach Artikel 5.
+2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 5.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -187,6 +185,12 @@ nach Artikel 3 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
+5
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+
 3
 
 946.231.132.9
@@ -202,51 +206,71 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten5
-Art. 8a6
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten6
+Art. 8a7
 
-Veröffentlichung
+Automatische Übernahme von Listen der natürlichen Personen,
+Unternehmen und Organisationen, die Gegenstand von Sanktionen
+sind
 
-Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
-und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden
+automatisch übernommen. Die Einträge nach dem Anhang werden weder in der
+Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 Art. 9
 
-Inkrafttreten7
+Inkrafttreten8
 
 Diese Verordnung tritt am 4. Februar 2010 in Kraft.
 
-5
 6
+
 7
+8
 
 4
 
-Fassung gemäss Ziff. I 12 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Fassung gemäss Ziff. I 10 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 Eingefügt durch Ziff. I 12 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 Eingefügt durch Ziff. I 12 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 10 der V
+vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
 
-Massnahmen gegenüber Eritrea
+Massnahmen gegenüber Eritrea. V
 
 946.231.132.9
-Anhang8
-(Art. 1 Abs. 3, 3 Abs. 1 und 5 Abs. 1)
+Anhang9
+(Art. 1 Abs. 3, 3 Abs. 1, 5 Abs. 1 und Art. 8a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen,
-das Ein- und Durchreiseverbot und das Verbot der
-Lieferung von Rüstungsgütern richten, sowie
+das Ein- und Durchreiseverbot und das Verbot der Lieferung
+von Rüstungsgütern richten, sowie
 Unternehmen und Organisationen, gegen die sich die
-Finanzsanktionen und das Verbot der Lieferung
-von Rüstungsgütern richten
+Finanzsanktionen und das Verbot der Lieferung von
+Rüstungsgütern richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.10
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.11
 
-8
+9
 
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+10
+
+11
+
+Fassung gemäss Ziff. I 10 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 5
 
