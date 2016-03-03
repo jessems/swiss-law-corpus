@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan"
 lang: "de"
-version: "2014-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20140606/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20140606-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.18
 
-vom 25. Mai 2005 (Stand am 6. Juni 2014)
+vom 25. Mai 2005 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -59,6 +59,11 @@ d.
 
 für die Lieferung von Schutzkleidung (z.B. kugelsichere Westen) zur persönlichen Verwendung durch Personal der Vereinten Nationen, Medienvertreter und humanitäres Personal;
 
+e.
+
+zur Unterstützung des umfassenden Friedensabkommens von Nairobi vom
+9. Januar 2005.
+
 AS 2005 2223
 1
 SR 946.231
@@ -68,12 +73,8 @@ www.un.org/fr/documents/scres.shtml
 1
 
 946.231.18
-e.
 
 Aussenhandel
-
-zur Unterstützung des umfassenden Friedensabkommens von Nairobi vom
-9. Januar 2005.
 
 4 Vorbehalten
 
@@ -129,29 +130,29 @@ wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 
+d.
+
+Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
+zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
+Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
+
 SR 946.202
 SR 514.51
 
 Massnahmen gegenüber Sudan. V
 
-d.
-
 Art. 4
 
 946.231.18
 
-Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
-zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
-Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.
-2 Das Bundesamt für Migration kann in Übereinstimmung mit den Beschlüssen des
+2 Das Staatssekretariat für Migration5 kann in Übereinstimmung mit den Beschlüs-
 
-zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung schweizerischer
-Interessen Ausnahmen gewähren.
+sen des zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung schweizerischer Interessen Ausnahmen gewähren.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 5
@@ -161,9 +162,9 @@ Kontrolle und Vollzug
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
 
 und 2.
-2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreisever-
+2 Das Staatssekretariat für Migration überwacht den Vollzug des Ein- und Durchrei-
 
-bots nach Artikel 4.
+severbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -190,54 +191,80 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
+5
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+
 3
 
 946.231.18
 
 Aussenhandel
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten5
-Art. 7a6
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten6
+Art. 7a7
 
-Veröffentlichung
+Automatische Übernahme von Listen der natürlichen Personen,
+Unternehmen und Organisationen, die Gegenstand von Sanktionen
+sind
 
-Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
-und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden
+automatisch übernommen. Die Einträge nach dem Anhang werden weder in der
+Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 Art. 8
 
-Inkrafttreten7
+Inkrafttreten8
 
 Diese Verordnung tritt am 26. Mai 2005 in Kraft.
 
-5
 6
+
 7
-
-4
-
-Fassung gemäss Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-
-Massnahmen gegenüber Sudan
-
-946.231.18
-Anhang8
-(Art. 2 Abs. 1 und 4 Abs. 1)
-
-Natürliche Personen, gegen die sich die Finanzsanktionen und
-das Ein- und Durchreiseverbot richten, sowie
-Unternehmen und Organisationen, gegen die sich die
-Finanzsanktionen richten
 
 8
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 1225 3289, 2014 1409). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+4
+
+Fassung gemäss Ziff. I 7 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 7 der V
+vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+
+Massnahmen gegenüber Sudan.V
+
+946.231.18
+Anhang9
+(Art. 2 Abs. 1, Art. 4 Abs. 1 und Art. 7a)
+
+Natürliche Personen, gegen die sich die Finanzsanktionen und
+das Ein- und Durchreiseverbot richten, sowie Unternehmen und
+Organisationen, gegen die sich die Finanzsanktionen richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.10
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.11
+
+9
+
+10
+11
+
+Fassung gemäss Ziff. I 7 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Sudan Sanctions Committee > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 5
 
