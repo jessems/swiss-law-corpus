@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20150311-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 11 marzo 2015)
+del 19 gennaio 2005 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -32,11 +32,9 @@ Divieto di fornire materiale d’armamento e materiale affine
 
 particolare di aeromobili militari e di equipaggiamento militare, a destinazione della Costa
 d’Avorio.
-
 2 È vietata la fornitura alla Costa d’Avorio di assistenza, consulenza o istruzione connesse con
 
 attività militari.
-
 3 La Segreteria di stato dell’economia (SECO)3 può, d’intesa con i competenti uffici del
 
 Dipartimento federale degli affari esteri (DFAE), accordare deroghe ai divieti di cui ai capoversi 1 e 2 per:
@@ -68,10 +66,10 @@ RU 2005 699
 1
 RS 946.231
 2
-www.un.org (Documentation, Maps/Security Council/Resolutions)
+www.un.org (Documentation, Maps/Security Council/Resolutions).
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato tenuto conto in
+dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è stato tenuto conto in
 tutto il presente testo.
 4
 RS 946.202
@@ -88,12 +86,10 @@ Blocco degli averi e delle risorse economiche
 1 Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle
 
 imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
-
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sotto-
 
 stanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e
 risorse economiche.
-
 3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, la
 
 SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori
@@ -148,7 +144,7 @@ interessi svizzeri.
 2
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen 2015.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen 2015.
 Di detta mod. è tenuto conto in tutto il presente testo.
 
 946.231.13
@@ -186,9 +182,9 @@ federale
 delle
 
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al
-
 blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto
 di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
+
 Art. 6
 
 Dichiarazioni obbligatorie
@@ -197,7 +193,6 @@ Dichiarazioni obbligatorie
 
 risorse economiche, presumibilmente rientranti nel campo d’applicazione del blocco di cui
 all’articolo 2 capoverso 1, li dichiarano senza indugio alla SECO.
-
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle
 
 risorse economiche bloccati.
@@ -209,34 +204,41 @@ Disposizioni penali
 
 viola gli articoli 1, 2 o 4 della presente ordinanza è punito conformemente
 all’articolo 9 LEmb.
+
 2 Chiunque viola l’articolo 6 della presente ordinanza è punito conformemente all’articolo 10
+
 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; esso
 
 può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore7
+Sezione 3: Recepimento automatico di liste ed entrata in vigore7
 Art. 7a8
 
-Pubblicazione
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
 
-Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU)
-né nella Raccolta sistematica del diritto federale (RS).
-
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di
+sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle
+Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo
 7
 8
 
-Nuovo testo giusta il n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati
-alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Nuovo testo giusta il n. I 5 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni
+del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
 Introdotto dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle
-ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 5 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore
+dal 4 mar. 2016 (RU 2016 671).
 
 3
 
 946.231.13
-Art. 8
 
 Commercio con l’estero
+
+l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta
+sistematica del diritto federale (RS).
+Art. 8
 
 Entrata in vigore9
 
@@ -252,18 +254,25 @@ Provvedimenti nei confronti della Costa d’Avorio. O
 
 946.231.13
 Allegato10
-(art. 2 cpv. 1 e 4 cpv. 1)
+(art. 2 cpv. 1, 4 cpv. 1 e 7a)
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e
+di transito; imprese e organizzazioni soggette alle sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni
+indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite11.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite12.
 
 10
+11
+12
 
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2013 255, 2014 4693, 2015 805). È possibile
-ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica
-esterna > Sanzioni / Embarghi
+Nuovo testo giusta il n. I 5 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni
+del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs >
+Sanctions > Côte d’Ivoire Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36,
+3003 Berna.
 
 5
 
