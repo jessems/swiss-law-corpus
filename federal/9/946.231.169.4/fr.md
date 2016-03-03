@@ -4,15 +4,15 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie"
 lang: "fr"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20150121-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.4
 Ordonnance
 instituant des mesures à l’encontre de la Somalie
-du 13 mai 2009 (Etat le 21 janvier 2015)
+du 13 mai 2009 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1, en exécution des
@@ -27,8 +27,8 @@ Mesures de coercition
 
 Art. 1
 
-Interdiction de fournir des biens d’équipement militaires
-et du matériel connexe
+Interdiction de fournir des biens d’équipement militaires et du
+matériel connexe
 
 1 La fourniture, la vente et le transit à destination de la Somalie de biens d’équi-
 
@@ -266,7 +266,7 @@ LEmb.
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 22 mai 2013, en vigueur depuis le 23 mai 2013
 (RO 2013 1545).
@@ -283,14 +283,17 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Publication et entrée en vigueur16
+Reprise automatique de listes et entrée en vigueur16
 
 Art. 7a17
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
 
-Le texte de l’annexe 1 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement. Les inscriptions figurant à l’annexe 1 ne sont
+publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
+droit fédéral (RS).
 Art. 8
 
 Entrée en vigueur18
@@ -298,15 +301,18 @@ Entrée en vigueur18
 La présente ordonnance entre en vigueur le 25 mai 2009.
 
 16
+
 17
 
 18
 
-Nouvelle teneur selon le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
+Nouvelle teneur selon le ch. I 14 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
 Introduit par le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I de l’O du 22 mai
-2013, en vigueur depuis le 23 mai 2013 (RO 2013 1545).
+O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 14 de l’O du 4
+mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
+Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
 Introduit par le ch. I 17 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
@@ -317,32 +323,48 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Commerce extérieur
 
 Annexe 119
-(art. 1, al. 3, 2, al. 1, et 4, al. 1)
+(art. 1, al. 3, 2, al. 1, 4, al. 1, et 7a)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent20.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies21.
 
 19
 
+20
+
+21
+
 6
 
-Anciennement annexe. Cette annexe et ses mod. ne sont pas publiées au RO
-(RO 2013 255 1545, 2014 937 3267, 2015 377).
-Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
-
-946.231.169.4
+Nouvelle teneur selon le ch. I 14 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant la Somalie et l’Erythrée >
+Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 Mesures à l’encontre de la Somalie. O
 
-Annexe 220
+946.231.169.4
+Annexe 222
 (art. 1, al. 4, let. e)
 
-Biens auxquels ne s’applique pas la dérogation prévue
-à l’art. 1, al. 4, let. e
+Biens auxquels ne s’applique pas la dérogation prévue à
+l’art. 1, al. 4, let. e
 
-20
+22
 
 1.
 
@@ -380,7 +402,7 @@ Introduite par le ch. II de l’O du 22 mai 2013, en vigueur depuis le 23 mai 20
 
 Commerce extérieur
 
-Annexe 321
+Annexe 323
 (art. 1a)
 
 Biens auxquels s’appliquent les interdictions prévues à l’art. 1a
@@ -395,7 +417,7 @@ Charbon de bois (y compris le charbon de coques ou de noix),
 même aggloméré, à l’exclusion des fusains et du charbon de bois
 conditionné comme médicament, mélangé d’encens ou activé
 
-21
+23
 
 8
 
