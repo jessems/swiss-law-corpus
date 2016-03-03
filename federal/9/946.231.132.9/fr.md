@@ -4,15 +4,15 @@ sr: "946.231.132.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/79"
 title: "Ordonnance du 3 février 2010 instituant des mesures à l'encontre de l'Erythrée"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20130201-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.132.9
 Ordonnance
 instituant des mesures à l’encontre de l’Erythrée
-du 3 février 2010 (Etat le 1er février 2013)
+du 3 février 2010 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -26,8 +26,8 @@ Mesures de coercition
 
 Art. 1
 
-Interdiction de fournir des biens d’équipement militaires
-et du matériel connexe
+Interdiction de fournir des biens d’équipement militaires et du
+matériel connexe
 
 1 La fourniture, la vente, l’exportation et le transit à destination de l’Erythrée de
 
@@ -53,27 +53,27 @@ compétents du Département fédéral des affaires étrangères (DFAE) et en con
 avec les décisions du comité compétent du Conseil de sécurité de l’ONU, autoriser
 des exceptions aux interdictions prévues aux al. 1 et 2 pour du matériel militaire non
 létal destiné exclusivement à un usage humanitaire ou de protection.
+6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
 
+loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
 RO 2010 559
 1
 RS 946.231
 2
 S/RES/1907 (2009); accessibles sur le site de l’ONU à l’adresse:
-www.un.org/french/documents/cs/resolutions.shtml
+www.un.org/fr/sc/documents/resolutions
+3
+RS 946.202
 
 1
 
 946.231.132.9
+Art. 2
 
 Commerce extérieur
 
-6 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
-
-loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
-Art. 2
-
-Interdiction d’acquérir des biens d’équipement militaires et
-des services en provenance d’Erythrée
+Interdiction d’acquérir des biens d’équipement militaires et des
+services en provenance d’Erythrée
 
 1 L’acquisition, l’importation, le transit et le courtage de biens d’équipement mili-
 
@@ -103,7 +103,6 @@ Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-3
 4
 
 2
@@ -127,18 +126,17 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
-RS 946.202
-RS 514.51
-
-Mesures à l’encontre de l’Erythrée
-
-946.231.132.9
-
 c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
+RS 514.51
+
+Mesures à l’encontre de l’Erythrée. O
+
 d.
+
+946.231.132.9
 
 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
@@ -149,9 +147,9 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées en annexe.
-2 L’Office fédéral des migrations (ODM) peut, en conformité avec les décisions du
+2 Le Secrétariat d’Etat aux migrations (SEM)5 peut, en conformité avec les décisions
 
-comité compétent du Conseil de sécurité de l’ONU ou lorsque la personne se
+du comité compétent du Conseil de sécurité de l’ONU ou lorsque la personne se
 déplace pour assister à des conférences internationales, accorder des dérogations.
 
 Section 2
@@ -163,11 +161,11 @@ Art. 6
 Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 à 3.
-2 L’ODM
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 5.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -197,6 +195,11 @@ LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
+5
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 3
 
@@ -206,50 +209,76 @@ Commerce extérieur
 
 Section 3
 
-Publication et entrée en vigueur5
+Reprise automatique de listes et entrée en vigueur6
 
-Art. 8a6
+Art. 8a7
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
 
-Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont
+publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
+droit fédéral (RS).
 Art. 9
 
-Entrée en vigueur7
+Entrée en vigueur8
 
 La présente ordonnance entre en vigueur le 4 février 2010.
 
-5
 6
+
 7
-
-4
-
-Nouvelle teneur selon le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-
-Mesures à l’encontre de l’Erythrée
-
-946.231.132.9
-Annexe8
-(art. 1 al. 3, 3 al. 1 et 5 al. 1)
-
-Personnes physiques visées par les sanctions financières,
-par l’interdiction d’entrée et de transit et par l’interdiction
-de fournir des biens d’équipement militaires, et entreprises et
-entités visées par les sanctions financières et par l’interdiction
-de fournir des biens d’équipement militaires
 
 8
 
-Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+4
+
+Nouvelle teneur selon le ch. I 10 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 10 de l’O du
+4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
+Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 12 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+
+Mesures à l’encontre de l’Erythrée. O
+
+946.231.132.9
+Annexe9
+(art. 1, al. 3, 3, al. 1, 5, al. 1, et 8a)
+
+Personnes physiques visées par les sanctions financières, par
+l’interdiction d’entrée et de transit et par l’interdiction de
+fournir des biens d’équipement militaires, et entreprises et
+entités visées par les sanctions financières et par l’interdiction de
+fournir des biens d’équipement militaires
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent10.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies11.
+
+9
+
+10
+
+11
+
+Nouvelle teneur selon le ch. I 10 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant la Somalie et l’Erythrée >
+Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 5
 
