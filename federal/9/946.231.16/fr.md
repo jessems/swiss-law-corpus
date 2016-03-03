@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2015-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20151014/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20151014-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 14 octobre 2015)
+du 19 janvier 2005 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -198,41 +198,12 @@ effet au 14 oct. 2015 (RO 2015 4065).
 
 Commerce extérieur
 
-Annexe 119
-(art. 2, al. 1)
-
-Personnes physiques, entreprises et entités visées par les
-sanctions financières
+Annexes 1 et 219
 
 19
 
 4
 
-Non publiée au RO (RO 2013 255 1223, 2014 395, 2015 1145). Le texte de l’annexe peut
-être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
-
-946.231.16
-
-Mesures à l’encontre du Libéria. O
-
-Annexe 220
-(art. 6, al. 1)
-
-Personnes physiques visées par l’interdiction d’entrée et
-de transit
-
-20
-
-Non publiée au RO (voir RO 2013 255 1223 2709 3287 4099 5501, 2014 395 935,
-2015 1145). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique
-économique extérieure > Sanctions/Embargos.
-
-5
-
-946.231.16
-
-6
-
-Commerce extérieur
+Abrogées par le ch. I 6 de l’O du 4 mars 2016 sur la reprise automatique des listes des
+sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016
+(RO 2016 671).

@@ -4,15 +4,15 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2015-10-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20151014/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20151014-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 14 ottobre 2015)
+del 19 gennaio 2005 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -63,13 +63,13 @@ RS 946.231
 2
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite possono essere
 consultati online all’indirizzo Internet: www.un.org > Peace and Security > Security
-Council > Documents > Resolutions
+Council > Documents > Resolutions.
 3
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 14 ott. 2015
 (RU 2015 4065).
 4
-Nuovo testo giusta il n. I dell’O del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010
-683).
+Nuovo testo giusta il n. I dell’O del 17 feb. 2010, in vigore dal 1° mar. 2010
+(RU 2010 683).
 
 1
 
@@ -189,40 +189,12 @@ allegati alle ordinanze sugli embarghi (RU 2013 255). Abrogato dal n. I dell’O
 
 Commercio con l’estero
 
-Allegato 119
-(art. 2 cpv. 1)
-
-Persone fisiche, imprese e organizzazioni interessate
-dalle sanzioni finanziarie
+Allegato 1 e 219
 
 19
 
 4
 
-Non pubblicato nella RU (vedi RU 2013 255 1223, 2014 395 e 2015 1145). È possibile
-ordinare il contenuto degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
-
-Provvedimenti nei confronti della Liberia. O
-
-946.231.16
-Allegato 220
-(art. 6 cpv. 1)
-
-Persone fisiche interessate dal divieto di entrata e di transito
-
-20
-
-Non pubblicato nella RU (vedi RU 2013 255 1223 2709 3287 4099 5501, 2014 395 935 e
-2015 1145). È possibile ordinare il contenuto degli all. presso il settore Sanzioni della
-SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
-
-5
-
-946.231.16
-
-6
-
-Commercio con l’estero
+Abrogati dal n. I 6 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
+sanzioni del Consiglio di sicurezza delle Nazioni Unite, con effetto dal 4 mar. 2016
+(RU 2016 671).
