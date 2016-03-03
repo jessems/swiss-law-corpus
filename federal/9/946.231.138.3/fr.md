@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 instituant des mesures à l'encontre de la Guinée-Bissau"
 lang: "fr"
-version: "2013-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130419-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la Guinée-Bissau
 
 946.231.138.3
 
-du 1er juin 2012 (Etat le 19 avril 2013)
+du 1er juin 2012 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -69,6 +69,7 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
+paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres
 
 RO 2012 3251
 1
@@ -83,7 +84,6 @@ Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16
 
 Commerce extérieur
 
-paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres
 de dette, les certificats de titres, les obligations, les titres de créances, les
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
 ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
@@ -112,14 +112,17 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 1 et 2.
-2 L’Office fédéral des migrations (ODM) peut accorder des dérogations en confor-
+2 Le Secrétariat d’Etat aux migrations (SEM)4 peut accorder des dérogations en
 
-mité avec les résolutions du Conseil de sécurité des Nations Unies et avec les décisions du comité compétent du Conseil de sécurité des Nations Unies pour des personnes physiques visées à l’annexe 1.
-3 L’ODM peut, pour des personnes physiques visées à l’annexe 2, accorder des
+conformité avec les résolutions du Conseil de sécurité des Nations Unies et avec les
+décisions du comité compétent du Conseil de sécurité des Nations Unies pour des
+personnes physiques visées à l’annexe 1.
+3 Le SEM peut, pour des personnes physiques visées à l’annexe 2, accorder des
 
 dérogations:
 
 3
+4
 
 2
 
@@ -138,8 +141,11 @@ si la sauvegarde d’intérêts suisses l’exige.
 
 Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juin 2012
 (RO 2012 3589).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 
-Mesures à l’encontre de la Guinée-Bissau
+Mesures à l’encontre de la Guinée-Bissau. O
 
 Section 2
 
@@ -154,11 +160,11 @@ Contrôle et exécution
 1 Le SECO surveille l’exécution du gel des avoirs et des ressources économiques
 
 prévu à l’art. 1.
-2 L’ODM
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 3.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -189,58 +195,88 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-Section 3
-
-Publication et entrée en vigueur4
-
-Art. 6a5
-
-Publication
-
-Le texte des annexes 1 et 2 n’est publié ni au Recueil officiel du droit fédéral (RO)
-ni au Recueil systématique du droit fédéral (RS).
-
-4
-5
-
-Nouvelle teneur selon le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-
 3
 
 946.231.138.3
-Art. 7
 
 Commerce extérieur
 
-Entrée en vigueur6
+Section 3
+Reprise automatique de listes, publication et entrée en vigueur5
+Art. 6a6
+
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
+
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement.
+Art. 6b7
+
+Publication
+
+Les inscriptions figurant aux annexes 1 et 2 ne sont publiées ni au Recueil officiel du
+droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
+Art. 7
+
+Entrée en vigueur8
 
 La présente ordonnance entre en vigueur le 2 juin 2012.
 
+5
+
 6
+
+7
+
+8
 
 4
 
+Nouvelle teneur selon le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 11 de l’O du
+4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
+Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de
+sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016
+(RO 2016 671).
 Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
-Mesures à l’encontre de la Guinée-Bissau
+Mesures à l’encontre de la Guinée-Bissau. O
 
 946.231.138.3
-Annexe 17
-(art. 1, al. 1, et 3, al. 1 et 2)
+Annexe 19
+(art. 1, al. 1, 3, al. 1 et 2, 6a et 6b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent10.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies)11.
 
-7
+9
 
-Non publiée au RO (voir RO 2013 255 1221). Le texte de l’annexe peut être commandé
-au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+10
+
+11
+
+Nouvelle teneur selon le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant la Guinée-Bissau > Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 5
 
@@ -248,17 +284,18 @@ www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Emba
 
 Commerce extérieur
 
-Annexe 28
+Annexe 212
 (art. 1, al. 1, et 3, al. 1 et 3)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-8
+12
 
 6
 
-Non publiée au RO (voir RO 2013 255 1221). Le texte de l’annexe peut être commandé
-au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Cette annexe n’est pas publiée au RO (RO 2013 255 1221). Elle peut être commandée au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos.
