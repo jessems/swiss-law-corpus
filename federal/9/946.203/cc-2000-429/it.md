@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160303-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 3 marzo 2016)
+del 2 ottobre 2000 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -230,10 +230,15 @@ all’articolo 10 della legge sugli embarghi.
 
 Art. 726
 
-Pubblicazione
+Recepimento automatico di liste di persone, gruppi e organizzazioni
+soggetti alle sanzioni
 
-Il contenuto dell’allegato 2 non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Le liste delle persone fisiche e giuridiche, persone, gruppi o organizzazioni, emanate
+o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite (allegato 2), sono recepite
+automaticamente. La pubblicazione delle voci secondo l’Allegato 2 non è prevista
+né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del
+diritto federale (RS).
 Art. 8 a 1027
 Art. 1128
 
@@ -245,6 +250,7 @@ La presente ordinanza entra in vigore il 3 ottobre 2000.
 24
 25
 26
+
 27
 28
 
@@ -254,8 +260,9 @@ Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 20
 Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3955).
-Nuovo testo giusta il n. I 1 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
-degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3955).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3955).
@@ -279,33 +286,46 @@ Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002, con effetto dal 2 mag. 20
 Commercio con l’estero
 
 Allegato 230
-(art. 1, 3 cpv. 1 e 2, art. 4 e 4a)
+(art. 1 cpv. 1 e 3, 3 cpv. 1 e 2, 4a cpv.1 e 7)
 
 Persone fisiche soggette alle sanzioni finanziarie, al divieto di
-entrata e di transito e al divieto di fornire armamenti nonché
-persone giuridiche, gruppi e organizzazioni soggetti alle sanzioni
+entrata e di transito e al divieto di fornire armamenti; persone
+giuridiche, gruppi e organizzazioni soggetti alle sanzioni
 finanziarie e al divieto di fornire armamenti
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche,
+gruppi e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal
+comitato competente del Consiglio di sicurezza delle Nazioni Unite31.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite32.
 
 30
 
+31
+
+32
+
 6
 
-Non pubblicato nella RU (RU 2013 255 465 691 819 1217 1365 2069 2445 2705 3201
-3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417 4687, 2015
-373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713 3819 4061 4279 4437 4585
-4815 5301 5875 5943, 2016 53 57 265 557, 661 e 663).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni/Embarghi.
+Nuovo testo giusta il n. I 1 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > ISIL (Da’esh) & Al-Qaida Sanctions Committee > Sanctions List
+Materials, sowie www.un.org/en/sc > Subsidiary Organs > Sanctions > 1988 Sanctions
+Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all'esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban. O
 
 946.203
 
-Allegato 331
+Allegato 333
 
-31
+33
 
 Introdotto dal n. II cpv. 2 dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal
 n. III cpv. 1 dell’O del 1° mag. 2002, con effetto dal 2 mag. 2002 (RU 2002 1646).

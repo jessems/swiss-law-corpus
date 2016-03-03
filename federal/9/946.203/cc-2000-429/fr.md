@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160303-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 3 mars 2016)
+du 2 octobre 2000 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -234,24 +234,19 @@ art. 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des con
 
 Art. 725
 
-Publication
+Reprise automatique des listes des personnes physiques ou morales,
+groupes et entités visés par les sanctions
 
-Le texte de l’annexe 2 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
+Les listes relatives à des personnes physiques ou morales, groupes et entités que le
+Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 2) sont reprises automatiquement. Les inscriptions figurant à
+l’annexe 2 ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au
 Recueil systématique du droit fédéral (RS).
-Art. 8 à 1026
-Art. 1127
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 3 octobre 2000.
 21
 22
 23
 24
 25
-
-26
-27
 
 4
 
@@ -263,24 +258,28 @@ Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 
 (RO 2002 3955).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
-Nouvelle teneur selon le ch. I 1 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux ordonnances relatives aux embargos, en vigueur depuis le 1er fév. 2013
-(RO 2013 255).
-Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3955).
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3955).
+Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
 
 Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban. O
 
 946.203
 
-Annexe 128
+Art. 8 à 1026
+Art. 1127
 
-28
+Entrée en vigueur
 
-Abrogée par le ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002
-(RO 2002 1646).
+La présente ordonnance entre en vigueur le 3 octobre 2000.
+
+26
+27
+
+Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3955).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3955).
 
 5
 
@@ -288,42 +287,66 @@ Abrogée par le ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002
 
 Commerce extérieur
 
-Annexe 229
-(art. 1, 3, al. 1 et 2, art. 4 et 4a)
+Annexe 128
 
-Personnes physiques visées par les sanctions financières, par
-l’interdiction d’entrée et de transit et par l’interdiction de
-fournir de l’équipement militaire, et personnes morales, groupes
-et entités visés par les sanctions financières et par l’interdiction
-de fournir de l’équipement militaire
-
-29
+28
 
 6
 
-Cette annexe n’est pas publiée au RO (RO 2013 255 465 691 819 1217 1365 2069 2445
-2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417
-4687, 2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713 3819 4061
-4279 4437 4585 4815 5301 5875 5943, 2016 53 57 265 557 661 663). Elle peut être
-commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos
+Abrogée par le ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002
+(RO 2002 1646).
 
 Mesures à l’encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban. O
 
 946.203
 
-Annexe 330
+Annexe 229
+(art. 1, al. 1 et 3, 3, al. 1 et 2, 4a, al. 1, et 7)
+
+Personnes physiques visées par les sanctions financières, par
+l’interdiction d’entrée et de transit et par l’interdiction de
+fournir de l’équipement militaire, et personnes morales, groupes
+et entités visés par les sanctions financières et par l’interdiction
+de fournir de l’équipement militaire
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques ou morales,
+groupes et entités désignés par le Conseil de sécurité des Nations Unies ou par son
+comité compétent30.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies31.
+
+29
 
 30
 
-Introduite par le ch. II al. 2 de l’O du 11 avr. 2001 (RO 2001 1353). Abrogée par le
-ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
+31
+
+Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant l’EIIL (Daesh) et Al-Qaida >
+Matériaux relatifs à la liste de sanctions; www.un.org/fr/sc > Organes subsidiaires >
+Sanctions > Comité des sanctions 1988 > Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible sur Internet:
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Sanctions / Embargos.
+Une version imprimée de la liste peut être commandée auprès du SECO, secteur
+Sanctions, Holzikofenweg 36, 3003 Berne.
 
 7
 
 946.203
 
+Commerce extérieur
+
+Annexe 332
+
+32
+
 8
 
-Commerce extérieur
+Introduite par le ch. II al. 2 de l’O du 11 avr. 2001 (RO 2001 1353). Abrogée par le
+ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
