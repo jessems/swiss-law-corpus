@@ -4,15 +4,15 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire"
 lang: "fr"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20150311-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.13
 Ordonnance
 instituant des mesures à l’encontre de la Côte d’Ivoire
-du 19 janvier 2005 (Etat le 11 mars 2015)
+du 19 janvier 2005 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -29,6 +29,7 @@ Interdiction de fournir des biens d’équipement militaires et
 du matériel connexe
 
 1 La fourniture, la vente ainsi que le transit à destination de la Côte d’Ivoire de biens
+
 d’équipement militaires de toute sorte, en particulier d’aéronefs militaires et d’autres
 matériels militaires, sont interdits.
 2 La fourniture à la Côte d’Ivoire de toute assistance, conseil ou formation se rap-
@@ -60,6 +61,7 @@ pour des fournitures temporairement exportées vers la Côte d’Ivoire à
 l’intention des forces d’un État qui, conformément au droit international, facilite l’évacuation de ses nationaux.
 
 4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
+
 loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
 
 RO 2005 699
@@ -84,8 +86,8 @@ Gel des avoirs et des ressources économiques
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
 sonnes, entreprises et entités citées en annexe sont gelés.
-
 2 Il est interdit de fournir des avoirs aux personnes, entreprises et entités visées par le
+
 gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des
 avoirs ou des ressources économiques.
 3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
@@ -153,7 +155,6 @@ Contrôle et exécution
 2 Le Secrétariat d’Etat aux migrations surveille l’exécution de l’interdiction d’entrée
 
 et de transit selon l’art. 4.
-
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -176,14 +177,11 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément
 
-LEmb.
-
 à l’art. 9
 
-2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
-
 LEmb.
-
+2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
+LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
@@ -191,7 +189,7 @@ ordonner des saisies ou des confiscations.
 5
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 3
@@ -202,14 +200,17 @@ Commerce extérieur
 
 Section 3
 
-Publication et entrée en vigueur6
+Reprise automatique de listes et entrée en vigueur6
 
 Art. 7a7
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
 
-Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont
+publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
+droit fédéral (RS).
 Art. 8
 
 Entrée en vigueur8
@@ -217,34 +218,56 @@ Entrée en vigueur8
 La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 6
+
 7
+
 8
 
 4
 
-Nouvelle teneur selon le ch. I 7 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 7 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
-relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 7 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
-relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Nouvelle teneur selon le ch. I 5 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 7 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 5 de l’O du
+4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
+Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 7 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Mesures à l’encontre de la Côte d’Ivoire
 
 946.231.13
 Annexe9
-(art. 2, al. 1, et 4, al. 1)
+(art. 2, al. 1, 4, al. 1, et 7a)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent10.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies11.
 
 9
 
-Cette annexe et ses mod. ne sont pas publiées au RO (RO 2013 255, 2014 4693,
-2015 805). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique
-économique extérieure > Sanctions/Embargos.
+10
+
+11
+
+Nouvelle teneur selon le ch. I 5 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant la Côte d’Ivoire > Matériaux
+relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 5
 
