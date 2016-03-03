@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2016-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160208-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 8. Februar 2016)
+vom 30. März 2011 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -291,24 +291,35 @@ Massnahmen gegenüber Libyen. V
 
 946.231.149.82
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten8
+3. Abschnitt: Automatische Übernahme von Listen, Veröffentlichung
+und Schlussbestimmungen8
 Art. 9a9
+
+Automatische Übernahme von Listen der natürlichen Personen,
+Unternehmen und Organisationen, die Gegenstand von Sanktionen
+sind
+
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhänge 2 und 4),
+werden automatisch übernommen.
+Art. 9b10
 
 Veröffentlichung
 
-Die Inhalte der Anhänge 2–5 werden in der Amtlichen Sammlung des Bundesrechts
-(AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Die Einträge nach den Anhängen 2–5 werden weder in der Amtlichen Sammlung
+des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts
+(SR) veröffentlicht.
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Februar 201110 über Massnahmen gegen gewisse Personen
+Die Verordnung vom 21. Februar 201111 über Massnahmen gegen gewisse Personen
 aus Libyen wird aufgehoben.
 Art. 11
 
 Übergangsbestimmung
 
-Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 201111 über
+Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 201112 über
 Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des
 EDA eine Meldung erstattet hat, muss dem SECO dieselben Gelder oder wirtschaftlichen Ressourcen nicht nach Artikel 8 dieser Verordnung melden.
 Art. 12
@@ -318,14 +329,23 @@ Inkrafttreten
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
 8
-9
-10
-11
 
-Fassung gemäss Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+9
+
+10
+
+11
+12
+
+Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 Eingefügt durch Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 13 der V
+vom 4. März 2016, in Kraft seit 4. März 2016 (AS 2016 671).
+Eingefügt durch Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 [AS 2011 869 961 1195]
 AS 2011 869
 
@@ -342,7 +362,7 @@ Güter, die zur internen Repression verwendet werden können
 1
 
 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199812 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199713 (GKV) erfasst werden.
+vom 25. Februar 199813 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199714 (GKV) erfasst werden.
 
 2
 
@@ -376,8 +396,8 @@ d.
 e.
 f.
 
-12
 13
+14
 
 6
 
@@ -500,18 +520,29 @@ in dieser Liste aufgeführten Güter.
 Massnahmen gegenüber Libyen. V
 
 946.231.149.82
-Anhang 214
-(Art. 2 Abs. 1)
+Anhang 215
+(Art. 2 Abs. 1 Bst. a und b sowie Art. 9a und 9b)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzsanktionen richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.16
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.17
 
-14
+15
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2707 3203,
-2014 2475, 2015 1533). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
-Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen
-> Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+16
+17
+
+Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 9
 
@@ -519,13 +550,13 @@ Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Theme
 
 Aussenhandel
 
-Anhang 315
+Anhang 318
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzsanktionen richten
 
-15
+18
 
 10
 
@@ -533,21 +564,31 @@ Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 5
 2015 985 2971, 2016 477). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch >
 Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
+946.231.149.82
+
 Massnahmen gegenüber Libyen. V
 
-946.231.149.82
-Anhang 416
-(Art. 4)
+Anhang 419
+(Art. 4 Abs. 1 und 2 sowie Art. 9a und 9b)
 
 Natürliche Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen.20
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.21
 
-16
+19
+20
+21
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2707 3203,
-2014 2475, 2015 1533). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
-Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Themen
-> Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+Fassung gemäss Ziff. I 13 der V vom 4. März 2016, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 11
 
@@ -555,13 +596,13 @@ Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Theme
 
 Aussenhandel
 
-Anhang 517
+Anhang 522
 (Art. 4)
 
 Natürliche Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
 
-17
+22
 
 12
 

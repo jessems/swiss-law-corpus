@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2016-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160208-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 8 febbraio 2016)
+del 30 marzo 2011 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -289,24 +289,33 @@ Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
-Sezione 3: Pubblicazione ed entrata in vigore8
+Sezione 3: Recepimento automatico di liste, pubblicazione e disposizioni
+finali8
 Art. 9a9
+
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
+
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
+Consiglio di sicurezza delle Nazioni Unite (allegati 2 e 4), sono recepite automaticamente.
+Art. 9b10
 
 Pubblicazione
 
-I contenuti degli allegati 2–5 non sono pubblicati né nella Raccolta ufficiale delle
+Le voci secondo gli allegati 2–5 non sono pubblicate né nella Raccolta ufficiale delle
 leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 21 febbraio 201110 che istituisce provvedimenti nei confronti di
+L’ordinanza del 21 febbraio 201111 che istituisce provvedimenti nei confronti di
 talune persone originarie della Libia è abrogata.
 Art. 11
 
 Disposizione transitoria
 
-Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 201111 che
+Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 201112 che
 istituisce provvedimenti nei confronti di talune persone originarie della Libia ha
 inviato una dichiarazione alla Direzione del diritto internazionale pubblico del
 DFAE, non deve dichiarare alla SECO gli stessi averi o le stesse risorse economiche
@@ -318,14 +327,23 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
 8
-9
-10
-11
 
-Nuovo testo giusta il n. I 16 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
-degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+9
+
+10
+
+11
+12
+
+Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 Introdotto dal n. I 16 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 13 dell’O
+del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+Introdotto dal n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
+sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 [RU 2011 869 961 1195]
 RU 2011 869
 
@@ -339,9 +357,9 @@ Allegato 1
 (art. 1 cpv. 2 e 4)
 
 Beni che possono essere utilizzati per la repressione interna
-1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 199812 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza
-del 25 giugno 199713 sul controllo dei beni a duplice impiego (OBDI).
+1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25
+febbraio 199813 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del
+25 giugno 199714 sul controllo dei beni a duplice impiego (OBDI).
 2 I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la
 lotta antincendio:
 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a
@@ -371,8 +389,8 @@ f. 2,4,6 trinitrotoluene (TNT).
 4 I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
 fini di sicurezza e di lavoro:
-12
 13
+14
 
 6
 
@@ -442,18 +460,30 @@ articoli di cui al presente elenco.
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 214
-(art. 2 cpv. 1)
+Allegato 215
+(art. 2 cpv. 1 lett.a e b, 9a e 9b)
 
-Persone fisiche, imprese e organizzazioni interessate dalle
+Persone fisiche, imprese e organizzazioni soggette alle
 sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite16.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite17.
 
-14
+15
 
-Non pubblicato nella RU (RU 2013 255 957 2707 3203, 2014 2475 e 2015 1533).
-È possibile ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
+16
+17
+
+Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in
+formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 9
 
@@ -461,13 +491,13 @@ Non pubblicato nella RU (RU 2013 255 957 2707 3203, 2014 2475 e 2015 1533).
 
 Commercio con l’estero
 
-Allegato 315
+Allegato 318
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni interessate dalle
 sanzioni finanziarie
 
-15
+18
 
 10
 
@@ -479,17 +509,28 @@ Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971 e 2016 47
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 416
-(art. 4)
+Allegato 419
+(art. 4 cpv.1 e 2, 9a e 9b)
 
-Persone fisiche interessate dal divieto di entrata e di transito
+Persone fisiche soggette al divieto di entrata e di transito
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di
+sicurezza delle Nazioni Unite20.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite21.
 
-16
+19
 
-Non pubblicato nella RU (RU 2013 255 957 2707 3203, 2014 2475 e 2015 1533).
-È possibile ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
+20
+21
+
+Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 11
 
@@ -497,12 +538,12 @@ Non pubblicato nella RU (RU 2013 255 957 2707 3203, 2014 2475 e 2015 1533).
 
 Commercio con l’estero
 
-Allegato 517
+Allegato 522
 (art. 4)
 
 Persone fisiche interessante dal divieto di entrata e di transito
 
-17
+22
 
 12
 
