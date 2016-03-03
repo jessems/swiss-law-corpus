@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20150311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20150311-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 11 mars 2015)
+du 22 juin 2005 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -79,9 +79,7 @@ Commerce extérieur
 
 représentants des médias et les agents humanitaires, pour leur usage personnel.4
 3bis La fourniture de biens et services prévue à l’al. 3, let. b et c, doit être notifiée au
-
 Secrétariat d’Etat à l’économie (SECO) au moins 30 jours à l’avance.5
-
 4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens6 et de la
 
 loi fédérale du 13 décembre 1996 sur le matériel de guerre7 sont réservées.
@@ -92,17 +90,15 @@ Gel des avoirs et des ressources économiques
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
 sonnes physiques, entreprises et entités citées à l’annexe sont gelés.
-
 2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
 
 visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-
 3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
+
 Département fédéral des affaires étrangères et du Département fédéral des finances,
 autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en
 capital gelés et le déblocage de ressources économiques gelées afin de protéger des
 intérêts suisses ou de prévenir des cas de rigueur.
-
 Art. 3
 
 Définitions
@@ -158,8 +154,8 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe.
-
 2 Le Secrétariat d’Etat aux migrations8 peut accorder des dérogations en conformité
+
 avec les décisions du comité compétent du Conseil de sécurité des Nations Unies ou
 si la protection d’intérêts suisses l’exige.
 
@@ -201,7 +197,7 @@ avoirs et des ressources économiques gelés.
 9
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 15 juil. 2008
 (RO 2008 3185).
@@ -218,8 +214,8 @@ Dispositions pénales
 1 Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément à l’art. 9
 
 LEmb.
-
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
+
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
@@ -227,14 +223,17 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Publication et entrée en vigueur10
+Reprise automatique de listes et entrée en vigueur10
 
 Art. 7a11
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
 
-Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO) ni au
-Recueil systématique du droit fédéral (RS).
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont
+publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
+droit fédéral (RS).
 Art. 8
 
 Entrée en vigueur12
@@ -242,33 +241,57 @@ Entrée en vigueur12
 La présente ordonnance entre en vigueur le 23 juin 2005.
 
 10
+
 11
+
 12
 
 4
 
-Nouvelle teneur selon le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des
-annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
-relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O
-relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+Nouvelle teneur selon le ch. I 4 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 4 de l’O du
+4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
+Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
+O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Mesures à l’encontre de la République démocratique du Congo. O
 
 946.231.12
+
 Annexe13
-(art. 2, al. 1, et 4, al. 1)
+(art. 2, al. 1, 4, al. 1, et 7a)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent14.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies15.
 
 13
 
-Non publiée au RO (RO 2013 255 467 1367, 2014 2509, 2015 803). Le texte de l’annexe
-peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions /
-Embargos.
+14
+
+15
+
+Nouvelle teneur selon le ch. I 4 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant la République démocratique
+du Congo > Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Thèmes > Politique économique extérieure > Sanctions/Embargos. Une version imprimée
+de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne.
 
 5
 
