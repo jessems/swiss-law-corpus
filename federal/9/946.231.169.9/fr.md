@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordonnance du 12 août 2015 instituant des mesures à l'encontre de la République du Soudan du Sud"
 lang: "fr"
-version: "2015-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20150812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20150812-fr-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20160304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République du Soudan du Sud
 
 946.231.169.9
 
-du 12 août 2015 (Etat le 12 août 2015)
+du 12 août 2015 (Etat le 4 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -266,42 +266,74 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Publication et entrée en vigueur
+Reprise automatique de listes et entrée en vigueur5
 
-Art. 8
+Art. 86
 
-Publication
+Reprise automatique des listes des personnes physiques, entreprises
+et entités visées par les sanctions
 
-Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral (RO), ni au
-Recueil systématique du droit fédéral (RS).
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
+sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont
+5
+
+6
+
+4
+
+Nouvelle teneur selon le ch. I 15 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+Nouvelle teneur selon le ch. I 15 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+
+Mesures à l’encontre de la République du Soudan du Sud. O
+
+946.231.169.9
+
+publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
+droit fédéral (RS).
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 août 2015 à 18 heures.
 
-4
-
-Mesures à l’encontre de la République du Soudan du Sud. O
+5
 
 946.231.169.9
-Annexe5
-(art. 2, al. 1, et 4, al. 1)
+
+Commerce extérieur
+
+Annexe7
+(art. 2, al. 1, let. a, 4, al. 1, et 8)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
+Remarque
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et
+entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
+compétent8.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données
+SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
+par les Nations Unies9.
 
-5
+7
 
-Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur
-Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos.
+8
 
-5
-
-946.231.169.9
+9
 
 6
 
-Commerce extérieur
+Nouvelle teneur selon le ch. I 15 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes
+subsidiaires > Sanctions > Comité des sanctions concernant le Soudan du Sud > Matériaux relatifs à la liste de sanctions.
+La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
+Thèmes > Politique économique extérieure > Sanctions/Embargos. Une version imprimée
+de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne.
