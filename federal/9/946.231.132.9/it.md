@@ -4,15 +4,15 @@ sr: "946.231.132.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/79"
 title: "Ordinanza del 3 febbraio 2010 che istituisce provvedimenti nei confronti dell'Eritrea"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20130201-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/79/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-79-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.132.9
 Ordinanza
 che istituisce provvedimenti nei confronti dell’Eritrea
-del 3 febbraio 2010 (Stato 1° febbraio 2013)
+del 3 febbraio 2010 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -38,10 +38,11 @@ transito, la fabbricazione o l’impiego di materiale d’armamento di cui al ca
 3 I divieti dei capoversi 1 e 2 si applicano anche alle persone fisiche, alle imprese e
 
 alle organizzazioni menzionate nell’allegato.
-4 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti antipro-
+4 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti anti-
 
-iettile e i caschi, destinati ad un uso individuale da parte del personale delle Nazioni
-Unite o della Confederazione, dei rappresentanti dei media e del personale umanitario è esclusa dai divieti di cui ai capoversi 1 e 2.
+proiettile e i caschi, destinati ad un uso individuale da parte del personale delle
+Nazioni Unite o della Confederazione, dei rappresentanti dei media e del personale
+umanitario è esclusa dai divieti di cui ai capoversi 1 e 2.
 5 La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici
 
 del Dipartimento federale degli affari esteri (DFAE) e in conformità delle decisioni
@@ -56,7 +57,7 @@ RU 2010 559
 RS 946.231
 2
 S/RES/1907 (2009); consultabile sul seguente sito Internet dell’ONU:
-www.un.org/documents/scres.htm
+http://www.un.org/fr/sc/documents/resolutions/.
 3
 RS 946.202
 4
@@ -67,7 +68,7 @@ RS 514.51
 946.231.132.9
 Art. 2
 
-Commercio con l'estero
+Commercio con l’estero
 
 Divieto di acquistare materiale d’armamento e di ricorrere a servizi
 provenienti dall’Eritrea
@@ -83,18 +84,15 @@ Art. 3
 
 Blocco degli averi e delle risorse economiche
 
-1
+1 Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone
 
-Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone
 fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
-
 2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
 
 sottostanno al blocco, oppure mettere a loro disposizione in altro modo, direttamente
 o indirettamente, averi e risorse economiche.
-3
+3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
 
-D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
 finanze, nonché previa notificazione al competente Comitato del Consiglio di sicurezza dell’ONU o conformemente alle decisioni di questo Comitato, la SECO può
 eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate.
 Art. 4
@@ -130,7 +128,7 @@ blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
-Provvedimenti nei confronti dell’Eritrea
+Provvedimenti nei confronti dell’Eritrea. O
 
 Art. 5
 
@@ -141,10 +139,10 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe in conformità
+2 La Segreteria di Stato della migrazione (SEM)5 può concedere deroghe in confor-
 
-delle decisioni del competente Comitato del Consiglio di sicurezza dell’ONU oppure
-per consentire la partecipazione a conferenze internazionali.
+mità delle decisioni del competente Comitato del Consiglio di sicurezza dell’ONU
+oppure per consentire la partecipazione a conferenze internazionali.
 
 Sezione 2: Esecuzione e disposizioni penali
 Art. 6
@@ -152,7 +150,7 @@ Art. 6
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1–3.
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 5.
 3 Il
@@ -191,56 +189,83 @@ all’articolo 10 LEmb.
 
 SECO, che può ordinare sequestri o confische.
 
+5
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+
 3
 
 946.231.132.9
 
-Commercio con l'estero
+Commercio con l’estero
 
-Sezione 3: Pubblicazione ed entrata in vigore5
-Art. 8a6
+Sezione 3: Recepimento automatico di liste ed entrata in vigore6
+Art. 8a7
 
-Pubblicazione
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
 
-Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
+Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta
+ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale
+(RS).
 Art. 9
 
-Entrata in vigore7
+Entrata in vigore8
 
 La presente ordinanza entra in vigore il 4 febbraio 2010.
 
-5
 6
+
 7
-
-4
-
-Nuovo testo giusta il n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
-degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotto dal n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotta dal n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-
-Provvedimenti nei confronti dell’Eritrea
-
-946.231.132.9
-Allegato8
-(art. 1 cpv. 3, 3 cpv. 1 e 5 cpv. 1)
-
-Persone fisiche interessate dalle sanzioni finanziarie,
-dal divieto di entrata e di e transito e dal divieto di fornire
-materiale d’armamento nonché imprese e organizzazioni
-interessate dalle sanzioni finanziarie e dal divieto di fornire
-materiale d’armamento
 
 8
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al
-seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
-Sanzioni / Embarghi
+4
+
+Nuovo testo giusta il n. I 10 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+Introdotto dal n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 10 dell’O
+del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+Introdotta dal n. I 12 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+
+Provvedimenti nei confronti dell’Eritrea. O
+
+946.231.132.9
+Allegato9
+(art. 1 cpv. 3, 3 cpv. 1, 5 cpv. 1 e 8a)
+
+Persone fisiche soggette alle sanzioni finanziarie, al divieto di
+entrata e di transito e al divieto di fornire armamenti; imprese e
+organizzazioni soggette alle sanzioni finanziarie e al divieto di
+fornire armamenti
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite10.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite11.
+
+9
+
+10
+
+11
+
+Nuovo testo giusta il n. I 10 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e
+sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 5
 
@@ -248,4 +273,4 @@ Sanzioni / Embarghi
 
 6
 
-Commercio con l'estero
+Commercio con l’estero
