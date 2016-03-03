@@ -4,15 +4,15 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan"
 lang: "de"
-version: "2015-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20150812/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20150812-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.169.9
 Verordnung
 über Massnahmen gegenüber der Republik Südsudan
-vom 12. August 2015 (Stand am 12. August 2015)
+vom 12. August 2015 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -139,16 +139,16 @@ Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen,
 administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung
 sind;
 
+d.
+
+Wahrung schweizerischer Interessen.
+
 SR 946.202
 SR 514.51
 
 Massnahmen gegenüber der Republik Südsudan. V
 
-d.
-
 946.231.169.9
-
-Wahrung schweizerischer Interessen.
 
 4 Das SECO erteilt Bewilligungen nach Absatz 3 nach Rücksprache mit den zustän-
 
@@ -253,42 +253,69 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten
-Art. 8
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten5
+Art. 86
 
-Veröffentlichung
+Automatische Übernahme von Listen der natürlichen Personen,
+Unternehmen und Organisationen, die Gegenstand von Sanktionen
+sind
 
-Der Inhalt des Anhangs wird weder in der Amtlichen Sammlung des Bundesrechts
-(AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
+Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden
+automatisch übernommen. Die Einträge nach dem Anhang werden weder in der
+5
+
+6
+
+4
+
+Fassung gemäss Ziff. I 15 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Fassung gemäss Ziff. I 15 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+
+Massnahmen gegenüber der Republik Südsudan. V
+
+946.231.169.9
+
+Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 12. August 2015 um 18.00 Uhr in Kraft.
 
-4
-
-Massnahmen gegenüber der Republik Südsudan. V
+5
 
 946.231.169.9
-Anhang5
-(Art. 2 Abs. 1 und 4 Abs. 1)
+
+Aussenhandel
+
+Anhang7
+(Art. 2 Abs. 1 Bst. a, 4 Abs. 1 sowie Art. 8)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.8
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.9
 
-5
+7
 
-Dieser Anhang ist in der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
-
-5
-
-946.231.169.9
+8
+9
 
 6
 
-Aussenhandel
+Fassung gemäss Ziff. I 15 der V vom 4. März 2016 über die automatische Übernahme
+von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.

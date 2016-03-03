@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2015-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20150812/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20150812-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-532-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica del Sudan del Sud
 
 946.231.169.9
 
-del 12 agosto 2015 (Stato 12 agosto 2015)
+del 12 agosto 2015 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -253,42 +253,70 @@ Disposizioni penali
 
 SECO; essa può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore
-Art. 8
+4
 
-Pubblicazione
+Provvedimenti nei confronti della Repubblica del Sudan del Sud. O
 
-Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+946.231.169.9
+
+Sezione 3: Recepimento automatico di liste ed entrata in vigore5
+Art. 86
+
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
+
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
+Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta
+ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale
+(RS).
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 12 agosto 2015 alle ore 18.00.
 
-4
-
-Provvedimenti nei confronti della Repubblica del Sudan del Sud. O
-
-946.231.169.9
-Allegato5
-(art. 2 cpv. 1 e 4 cpv. 1)
-
-Persone fisiche soggette alle sanzioni finanziarie e al divieto
-di entrata e di transito, nonché imprese e organizzazioni soggette
-alle sanzioni finanziarie
-
 5
-
-Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore
-Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi.
-
-5
-
-946.231.169.9
 
 6
 
+Nuovo testo giusta il n. I 15 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+Nuovo testo giusta il n. I 15 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+
+5
+
+946.231.169.9
+
 Commercio con l’estero
+
+Allegato7
+(art. 2 cpv. 1 lett. a, 4 cpv. 1 e 8)
+
+Persone fisiche soggette alle sanzioni finanziarie e al divieto di
+entrata e di transito; imprese e organizzazioni soggette alle
+sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite8.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite9.
+
+7
+
+8
+9
+
+6
+
+Nuovo testo giusta il n. I 15 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in
+formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
