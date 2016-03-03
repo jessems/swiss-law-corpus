@@ -4,8 +4,8 @@ sr: "946.231.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/5"
 title: "Verordnung vom 21. Dezember 2005 über Massnahmen gegenüber bestimmten Personen in Zusammenhang mit dem Attentat auf Rafik Hariri"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-5-20130201-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/5/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-5-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über Massnahmen gegenüber bestimmten Personen
 in Zusammenhang mit dem Attentat auf Rafik Hariri
-vom 21. Dezember 2005 (Stand am 1. Februar 2013)
+vom 21. Dezember 2005 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -92,9 +92,9 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.
-2 Das
+2 Das Staatssekretariat für Migration (SEM) 3 kann in Übereinstimmung mit den
 
-Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung
+Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung
 schweizerischer Interessen Ausnahmen gewähren.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
@@ -103,7 +103,7 @@ Art. 4
 Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
-2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
+2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung
 
@@ -121,11 +121,16 @@ nach Artikel 1 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+3
 
 2
 
-Massnahmen gegenüber bestimmten Personen
-in Zusammenhang mit dem Attentat auf Rafik Hariri
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+
+Massnahmen gegenüber bestimmten Personen in
+Zusammenhang mit dem Attentat auf Rafik Hariri. V
 
 Art. 6
 
@@ -139,27 +144,36 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten3
-Art. 6a4
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten4
+Art. 6a5
 
-Veröffentlichung
+Automatische Übernahme von Listen der natürlichen und juristischen
+Personen, die Gegenstand von Sanktionen sind
 
-Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS) und
-der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische
+Personen erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen.
+Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des
+Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR)
+veröffentlicht.
 Art. 7
 
-Inkrafttreten5
+Inkrafttreten6
 
 Diese Verordnung tritt am 10. Januar 2006 in Kraft.
 
-3
 4
+
 5
 
-Fassung gemäss Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
-Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+6
+
+Fassung gemäss Ziff. I 3 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
-Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 3 der V vom
+4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der
+Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
 Eingefügt durch Ziff. I 5 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
 Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
@@ -169,19 +183,32 @@ Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 Aussenhandel
 
-Anhang6
-(Art. 1 Abs. 1 und 3 Abs. 1)
+Anhang7
+(Art. 1 Abs. 1, Art. 3 Abs. 1 und Art. 6a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen
 und das Ein- und Durchreiseverbot richten, sowie
 juristische Personen, gegen die sich die Finanzsanktionen
 richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen und juristischen Personen.8
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.9
 
-6
+7
+
+8
+9
 
 4
 
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+Fassung gemäss Ziff. I 3 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS
+2016 671).
+Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > 1636 Sanctions Committee.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
