@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordinanza del 1° giugno 2012 che istituisce provvedimenti nei confronti della Guinea-Bissau"
 lang: "it"
-version: "2013-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20130419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20130419-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-374-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Guinea-Bissau
 
 946.231.138.3
 
-del 1° giugno 2012 (Stato 19 aprile 2013)
+del 1° giugno 2012 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -64,7 +64,7 @@ Definizioni
 Nella presente ordinanza s’intende per:
 a.
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricono-
+averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbliga-
 
 RU 2012 3251
 1
@@ -77,9 +77,9 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012
 
 946.231.138.3
 
-Commercio con l'estero
+Commercio con l’estero
 
-scimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
+zioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
 accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 b.
 
@@ -106,12 +106,11 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche di cui agli allegati 1 e 2.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe alle persone
+2 La Segreteria di Stato della migrazione (SEM)4 può concedere deroghe alle perso-
 
-fisiche di cui all’allegato 1 in conformità alle risoluzioni del Consiglio di sicurezza
-dell’ONU e alle decisioni del competente Comitato del Consiglio di sicurezza
+ne fisiche di cui all’allegato 1 in conformità alle risoluzioni del Consiglio di sicurezza dell’ONU e alle decisioni del competente Comitato del Consiglio di sicurezza
 dell’ONU.
-3 L’UFM può concedere deroghe alle persone fisiche di cui all’allegato 2:
+3 La SEM può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 a.
 
@@ -133,18 +132,21 @@ Controllo ed esecuzione
 1 La SECO sorveglia l’esecuzione del blocco degli averi e delle risorse economiche
 
 di cui all’articolo 1.
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 3.
-
 3
+4
 
 2
 
 Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 giu. 2012
 (RU 2012 3589).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 
-Provvedimenti nei confronti della Guinea-Bissau
+Provvedimenti nei confronti della Guinea-Bissau. O
 
 946.231.138.3
 
@@ -184,74 +186,104 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri o confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore4
-Art. 6a5
+Sezione 3: Recepimento automatico di liste, pubblicazione ed entrata in
+vigore5
+Art. 6a6
 
-Pubblicazione
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
 
-I contenuti degli allegati 1 e 2 non sono pubblicati né nella Raccolta ufficiale delle
-leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-Art. 7
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
+Consiglio di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente.
 
-Entrata in vigore6
-
-La presente ordinanza entra in vigore il 2 giugno 2012.
-
-4
 5
+
 6
 
-Nuovo testo giusta il n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
-degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Nuovo testo giusta il n. I 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 Introdotto dal n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotta dal n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 11 dell’O
+del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
 
 3
 
 946.231.138.3
+Art. 6b7
 
-Commercio con l'estero
+Commercio con l’estero
 
-Allegato 17
-(art. 1 cpv. 1 e 3 cpv. 1 e 2)
+Pubblicazione
 
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
+Le voci secondo gli allegati 1 e 2 non sono pubblicate né nella Raccolta ufficiale
+delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Art. 7
+
+Entrata in vigore8
+
+La presente ordinanza entra in vigore il 2 giugno 2012.
 
 7
 
-4
-
-Non pubblicato nella RU (vedi RU 2013 255 e 1221). È possibile ordinare il contenuto
-degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
-
-946.231.138.3
-
-Provvedimenti nei confronti della Guinea-Bissau
-
-Allegato 28
-(art. 1 cpv. 1 e 3 cpv. 1 e 3)
-
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
-
 8
 
-Non pubblicato nella RU (vedi RU 2013 255 e 1221). È possibile ordinare il contenuto
-degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+4
+
+Introdotto dal n. I 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
+sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
+2016 671).
+Introdotta dal n. I 14 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+
+Provvedimenti nei confronti della Guinea-Bissau. O
+
+946.231.138.3
+Allegato 19
+(art. 1 cpv. 1, 3 cpv. 1 e 2, 6a e 6b)
+
+Persone fisiche soggette alle sanzioni finanziarie e al divieto di
+entrata e di transito; imprese e organizzazioni soggette alle
+sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite10.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite11.
+
+9
+
+10
+11
+
+Nuovo testo giusta il n. I 11 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > Guinea-Bissau Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 5
 
 946.231.138.3
 
+Commercio con l’estero
+
+Allegato 212
+(art. 1 cpv. 1 e 3 cpv. 1 e 3)
+
+Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
+di entrata e di transito nonché imprese e organizzazioni
+interessate dalle sanzioni finanziarie
+
+12
+
 6
 
-Commercio con l'estero
+Non pubblicato nella RU (RU 2013 255 e 1221). È possibile ordinare il contenuto degli
+all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni /
+Embarghi.
