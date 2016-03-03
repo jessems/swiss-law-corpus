@@ -4,15 +4,15 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2014-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20140606/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20140606-it-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20160304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.18
 Ordinanza
 che istituisce provvedimenti nei confronti del Sudan
-del 25 maggio 2005 (Stato 6 giugno 2014)
+del 25 maggio 2005 (Stato 4 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -65,11 +65,10 @@ RU 2005 2223
 1
 RS 946.231
 2
-www.un.org./fr/documents/scres.shtml
+www.un.org./fr/documents/scres.shtml.
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
-conto in tutto il presente testo.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 
 946.231.18
 
@@ -142,8 +141,7 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato.
-2 L’Ufficio federale della migrazione può concedere deroghe in conformità alle
-
+2 La Segreteria di Stato della migrazione6 può concedere deroghe in conformità alle
 decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite
 oppure per tutelare interessi svizzeri.
 
@@ -153,14 +151,11 @@ Art. 5
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
-2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e
+2 La Segreteria di Stato della migrazione sorveglia l’esecuzione del divieto di entrata
+e di transito di cui all’articolo 4.
+3 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
-di transito di cui all’articolo 4.
-3 Il
-
-controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
-
+ne.
 4 Su ordine della SECO, le autorità competenti adottano i provvedimenti necessari al
 
 blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
@@ -187,55 +182,80 @@ Disposizioni penali
 
 SECO; esso può ordinare sequestri e confische.
 
+6
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+
 3
 
 946.231.18
 
 Commercio con l’estero
 
-Sezione 3: Pubblicazione ed entrata in vigore6
-Art. 7a7
+Sezione 3: Recepimento automatico di liste ed entrata in vigore7
+Art. 7a8
 
-Pubblicazione
+Recepimento automatico di liste delle persone fisiche, imprese e
+organizzazioni soggette alle sanzioni
 
-Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
+Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
+Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta
+ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale
+(RS).
 Art. 8
 
-Entrata in vigore8
+Entrata in vigore9
 
 La presente ordinanza entra in vigore il 26 maggio 2005.
 
-6
 7
+
 8
-
-4
-
-Nuovo testo giusta il n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
-degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotto dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotta dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-
-946.231.18
-
-Provvedimenti nei confronti del Sudan. O
-
-Allegato9
-(art. 2 cpv. 1 e 4 cpv. 1)
-
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
 
 9
 
-Non pubblicato nella RU (vedi RU 2013 255 1225 3289, 2014 1409). È possibile ordinare
-il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Embarghi.
+4
+
+Nuovo testo giusta il n. I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+Introdotto dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 7 dell’O
+del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+Introdotta dal n. I 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+
+Provvedimenti nei confronti del Sudan. O
+
+946.231.18
+Allegato10
+(art. 2 cpv. 1, 4 cpv. 1 e 7a)
+
+Persone fisiche soggette alle sanzioni finanziarie e al divieto di
+entrata e di transito; imprese e organizzazioni soggette alle
+sanzioni finanziarie
+Nota bene
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
+competente del Consiglio di sicurezza delle Nazioni Unite11.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite12.
+
+10
+
+11
+12
+
+Nuovo testo giusta il n. I 7 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
+di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
+La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
+Organs > Sanctions > The Sudan Sanctions Committee > Sanctions List Materials.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 5
 
