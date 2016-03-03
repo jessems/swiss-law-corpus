@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160303-de-pdf-a.pdf"
+version: "2016-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20160304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 3. März 2016)
+vom 2. Oktober 2000 (Stand am 4. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -228,18 +228,19 @@ verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen
 
 Art. 725
 
-Veröffentlichung
+Automatische Übernahme von Listen der Personen, Gruppen und
+Organisationen, die Gegenstand von Sanktionen sind
 
-Der Inhalt von Anhang 2 wird in der Amtlichen Sammlung des Bundesrechts (AS)
-und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
-Art. 8–1026
+Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische
+Personen, Gruppen und Organisationen erlassen oder aktualisiert hat (Anhang 2),
+werden automatisch übernommen. Die Einträge nach Anhang 2 werden weder in der
+Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
 21
 22
 23
 24
 25
-26
 
 4
 
@@ -251,24 +252,27 @@ Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
-Fassung gemäss Ziff. I 1 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2012 (AS 2013 255).
-Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003
-(AS 2002 3955).
+Fassung gemäss Ziff. I 1 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen
 zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban. V
 
-Art. 1127
-
 946.203
+
+Art. 8–1026
+Art. 1127
 
 Inkrafttreten
 
 Diese Verordnung tritt am 3. Oktober 2000 in Kraft.
 
+26
 27
 
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3955).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
 
@@ -293,23 +297,34 @@ zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban. V
 946.203
 
 Anhang 229
-(Art. 1, 3 Abs. 1 und 2, Art. 4 sowie 4a)
+(Art. 1 Abs.1 und 3, Art. 3 Abs. 1 und 2, Art. 4a Abs. 1 sowie Art. 7)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen,
-das Ein- und Durchreiseverbot und das Verbot der
-Lieferung von Rüstungsgütern richten, sowie
-juristische Personen, Gruppen und Organisationen,
-gegen die sich die Finanzsanktionen und das Verbot der
-Lieferung von Rüstungsgütern richten
+das Ein- und Durchreiseverbot und das Verbot der Lieferung
+von Rüstungsgütern richten, sowie juristische Personen,
+Gruppen und Organisationen, gegen die sich die Finanzsanktionen und das Verbot der Lieferung von Rüstungsgütern
+richten
+Anmerkung
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
+bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.30
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.31
 
 29
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 465 691 819 1217 1365
-2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053
-3265 4417 4687, 2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713
-3819 4061 4279 4437 4585 4815 5301 5875 5943, 2016 53 57 265 557 661 663). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
-bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtschaft
-> Sanktionen/ Embargos.
+30
+
+31
+
+Fassung gemäss Ziff. I 1 der V vom 4. März 2016 über die automatische Übernahme von
+Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
+(AS 2016 671).
+Die Liste ist im Internet unter folgenden Adressen abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > ISIL (Da'esh) & Al-Qaida Sanctions Committee > Sanctions
+List Materials, sowie www.un.org/en/sc > Subsidiary Organs > Sanctions > 1988 Sanctions Committee > Sanctions List Materials.
+Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 7
 
@@ -317,9 +332,9 @@ bestellt oder eingesehen werden unter www.seco.admin.ch > Themen > Aussenwirtsch
 
 Aussenhandel
 
-Anhang 330
+Anhang 332
 
-30
+32
 
 8
 
