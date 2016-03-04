@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/173205/fr"
+version: "2016-03-05"
+source: "https://www.lexfind.ch/tolv/173209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -203,12 +203,12 @@ Art. 14A(28) Constitution et buts
 qui ont pour but principal la construction, l’acquisition et l’exploitation d’immeubles et de logements destinés aux personnes à revenus modestes.
 2 La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du
 présent article.(31)
-3 Chaque fondation présente un rapport d’activités annuel au Conseil d’Etat.
+3 Chaque fondation présente un rapport d’activité annuel au Conseil d’Etat.
 Art. 14B(28) Fortune
 1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (35)
 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles.
 3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 98 de la constitution de la République et canton de Genève, du 14
-octobre 2012.(43)
+octobre 2012.(44)
 Art. 14C(28) Ressources
 Les ressources des fondations immobilières sont constituées notamment par :
 a) le produit de l’exploitation de leurs immeubles ou de ceux qui leur sont confiés;
@@ -304,13 +304,19 @@ d) catégorie 4, immeubles d’habitation mixte (HM), comprenant des logements a
 Section 1 Aide au financement
 § 1 Cautionnement
 Art. 17 Taux
-1 Pour les logements des catégories 1, 2 et 4, le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant
-qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert.(25)
+1 Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang
+préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert, dans les cas suivants :
+a) les logements des catégories 1, 2 et 4;
+b) les logements détenus par des coopératives d’habitation remplissant les conditions de l’article 13B, dont les membres représentent au moins deux tiers de l’ensemble des
+titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.(45)
 2 Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 80% de la valeur de l’immeuble.
 3 Cette proportion peut atteindre :
-a) 95% lorsque le propriétaire est une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont les membres représentent au
-moins ⅔ de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;(25)
+a) 95% pour les logements des catégories 1, 2 et 4 détenus par une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont
+les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après
+amortissement;(45)
 b) 100% lorsque l’immeuble est édifié par une corporation de droit public ou par des personnes morales dépendant d’une telle corporation.
+c) 90% pour les logements à loyers libres détenus par une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires
+d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.(45)
 Art. 18 Durée
 La durée des engagements de l’Etat, au titre du cautionnement, ne peut excéder 20 ans. Toutefois, dans le cas d’application de l’article 17, alinéa 3, elle peut être prolongée au
 maximum 10 années supplémentaires.
@@ -326,7 +332,9 @@ Art. 21(25) Prêts en 2 e et 3 e rangs
 prêteurs, accorder des prêts hypothécaires en 2e ou 3 e rang, avec ou sans intérêt, lorsque le propriétaire est :
 a) une corporation ou un établissement de droit public, ou une personne morale dépendant d’une telle institution;
 b) une association ou une fondation ne poursuivant pas de but lucratif;
-c) une société coopérative d’habitation dont les membres représentent au moins 2 /3 de l’ensemble des titulaires d’appartements, dont les fonds propres n’ont pas un rendement
+c) une société coopérative d’habitation dont les membres représentent au moins 2 / de l’ensemble des titulaires d’appartements, dont les fonds propres n’ont pas un rendement
+3
+
 supérieur à 5%, après amortissement, et qui ne distribuent pas de dividende aux coopérateurs.
 2 Ces prêts ne peuvent dépasser 15% ni, ajoutés aux prêts hypothécaires de rang préférable, excéder au total 95% de la valeur de gage de l’immeuble, à dire d’expert. Ils doivent être
 remboursés à partir de la 10e année d’exploitation de l’immeuble, en 15 ans au maximum.
@@ -338,18 +346,29 @@ Section 2 Aide à l’exploitation
 Art. 23(14) Taux des subventions
 1 Le Conseil d’Etat peut verser, à titre de subvention, des annuités dégressives conformément aux modalités suivantes :
 a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette
-annuité est ensuite réduite de 1 /9 tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1 /11, tous les 2 ans,
+annuité est ensuite réduite de 1 / tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1 / , tous les 2 ans,
+9
+
+11
+
 pour disparaître totalement dès la 25e année.
 Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité
-est ensuite réduite de 1 /14 tous les 2 ans pour disparaître totalement dès la 31 e année;
+est ensuite réduite de 1 / tous les 2 ans pour disparaître totalement dès la 31 e année;
+14
+
 b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de
-4 ans. Dès la 5 e année, la subvention est réduite à raison de 1 /11 tous les 2 ans, pour disparaître totalement dès la 25 e année.
+4 ans. Dès la 5 e année, la subvention est réduite à raison de 1 / tous les 2 ans, pour disparaître totalement dès la 25 e année.
+11
+
 Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est
-ensuite réduite de 1 /16 tous les 2 ans pour disparaître totalement dès la 35 e année;
+ensuite réduite de 1 / tous les 2 ans pour disparaître totalement dès la 35 e année;
+16
+
 2 Le Conseil d’Etat peut, avec l’accord du propriétaire, prolonger au-delà des échéances prévues la subvention consentie, en vertu de l’alinéa 1, durant 5 ans, la dégressivité de la
 subvention étant modifiée en conséquence.
 3 Dans la fixation du taux de la subvention, il peut être tenu compte des autres prestations éventuelles de l’Etat, telles que mise à disposition de terrains à des conditions favorables ou
 octroi de prêts à intérêt réduit ou sans intérêt.
+
 Art. 23A(17) Dégressivité des subventions
 Exceptions
 
@@ -357,13 +376,12 @@ Exceptions
 2 Peuvent bénéficier de cette mesure, tous les immeubles de la catégorie 1 HBM, ainsi que ceux de la catégorie 2 HLM exploités en la forme de foyers par des institutions sans but
 lucratif pour le logement des étudiants, apprentis ou jeunes travailleurs et des personnes âgées ou handicapées.
 3 La suppression ou la réduction de la dégressivité des subventions peut être appliquée pendant une durée maximum de 20 ans; (c) le Conseil d’Etat peut ensuite, avec l’accord du
-
 propriétaire, prolonger l’aide de l’Etat par périodes renouvelables de 5 ans au maximum, dans la mesure où les circonstances l’exigent.
 Art. 23B(25) Catégories d’immeubles
 1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30 , pour une
 durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble.
-2 Cette subvention personnalisée s’élève au maximum à 1 800 F la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant
-maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25 e année. Dès la 26 e année, la subvention personnalisée est supprimée.
+2 Cette subvention personnalisée s’élève au maximum à 1 700 F la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant
+maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25 e année. Dès la 26 e année, la subvention personnalisée est supprimée. (43)
 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
@@ -433,23 +451,21 @@ Taux d’effort
 3 Les taux d’effort sont les suivants :
 a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes
 
-20%
+21%
 
 b) pour une occupation supérieure à celle visée à la lettre a
 
-18%
+19%
 
 c) pour une occupation inférieure à celle visée à la lettre a
 
-22%
+23%
 
 d) en cas de sous-occupation au sens de l’article 31C
-
-28%
-
 e) lorsque le barème de sortie est atteint
 
-28%(33)
+29%
+29%(43)
 
 Accès au logement
 
@@ -538,6 +554,7 @@ responsables.(30)
 Art. 35 Sûretés
 1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d’application;
 mention en est faite au registre foncier.
+
 2 Les créances de l'Etat de Genève pour inexécution des restrictions de droit public sont au bénéfice d'une hypothèque légale assimilée à celle prévue à l'article 147, alinéa 1, lettre d,
 chiffre 3, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. Cette hypothèque prend naissance sans inscription dès l'exigibilité
 des créances. Elle suit immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d'application de
@@ -617,6 +634,7 @@ Chapitre IV(25)
 Art. 40(25)
 
 Chapitre V Restriction au droit d’aliéner
+
 Art. 41 Aliénation
 1 L’aliénation des immeubles qui sont propriété(b) de l’Etat, de collectivités publiques ou de fondations de droit public à des personnes morales ou physiques autres que des
 collectivités publiques ou des corporations de droit public est soumise à l’approbation du Grand Conseil.
@@ -701,6 +719,7 @@ c) immeubles soumis à la loi autorisant le Conseil d’Etat à cautionner des p
 d) immeubles soumis à la loi autorisant le Conseil d’Etat à octroyer des exemptions fiscales en vue d’encourager la construction de logements à loyers réduits, du 8 février 1964;
 e) immeubles soumis à la loi concernant l’encouragement à la construction de logements destinés à la classe moyenne, du 26 septembre 1969;
 f) immeubles soumis à la loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
+
 g) immeubles appartenant aux fondations de droit public créées en vertu :
 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919,
 2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923,
@@ -712,7 +731,6 @@ Aide de l’Etat
 
 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
-
 b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
@@ -825,7 +843,9 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 40. n.t. : 35/2, 44/5, 46/1
 41. n.t. : 35/2
 42. n.t. : rectification selon 7C/1, B 2 05 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2)
-43. n.t. : 14B/3
+43. n.t. : 23B/2, 30/3
+44. n.t. : 14B/3
+45. n. : 17/3c; n.t. : 17/1, 17/3a
 
 30.08.2001 27.10.2001
 
@@ -845,4 +865,6 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 28.11.2010 01.01.2011
 11.10.2012 01.01.2013
 15.05.2014 15.05.2014
+05.12.2014 01.04.2015
 23.01.2015 21.03.2015
+18.12.2015 05.03.2016
