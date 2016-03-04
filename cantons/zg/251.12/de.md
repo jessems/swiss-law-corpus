@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/116024/de"
+version: "2016-03-05"
+source: "https://www.lexfind.ch/tolv/116030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Einführungsgesetz zum Bundesgesetz über die
 Harmonisierung der Einwohnerregister und anderer
 amtlicher Personenregister
 (Verordnung zum EG RHG)
-Vom 3. März 2009 (Stand 1. Januar 2016)
+Vom 3. März 2009 (Stand 5. März 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 12 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher
@@ -55,8 +55,9 @@ GS 30, 81
 
 251.12
 g) * die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug
-(KBZ), des Gymnasiums Kantonsschule Zug (KSZ), des Kantonalen
-Gymnasiums Menzingen (kgm), der Berufsschule für Gesundheitsund Krankenpflege Zug (GKP);
+(KBZ), der Kantonsschule Zug (KSZ), der Kantonsschule Menzingen
+(KSM) und der Fachmittelschule (FMS);
+g1) * die Berufsbildungsregister des Amtes für Berufsbildung (AFB);
 h) * das Benutzerregister des Amtes für Informatik und Organisation.
 § 2
 Gemeindliche Register
@@ -241,6 +242,14 @@ Inkrafttreten
 
 01.01.2016
 
+01.03.2016
+
+05.03.2016
+
+01.03.2016
+
+05.03.2016
+
 Element
 Erlass
 § 9 Abs. 1,
@@ -260,6 +269,10 @@ g)
 g)
 § 1 Abs. 1,
 h)
+§ 1 Abs. 1,
+g)
+§ 1 Abs. 1,
+g1)
 
 Änderung
 Erstfassung
@@ -299,6 +312,14 @@ eingefügt
 
 GS 2015/041
 
+geändert
+
+GS 2016/010
+
+eingefügt
+
+GS 2016/010
+
 251.12
 
 Änderungstabelle - Nach Artikel
@@ -307,6 +328,8 @@ Erlass
 § 1 Abs. 1, g)
 § 1 Abs. 1, g)
 § 1 Abs. 1, g)
+§ 1 Abs. 1, g)
+§ 1 Abs. 1, g1)
 § 1 Abs. 1, h)
 § 9 Abs. 1, d)
 § 9 Abs. 1, e)
@@ -320,6 +343,8 @@ Beschluss
 30.04.2013
 24.06.2014
 01.09.2015
+01.03.2016
+01.03.2016
 01.09.2015
 27.11.2012
 27.11.2012
@@ -333,6 +358,8 @@ Inkrafttreten
 04.05.2013
 01.08.2014
 01.01.2016
+05.03.2016
+05.03.2016
 01.01.2016
 01.01.2013
 01.01.2013
@@ -346,6 +373,8 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -359,6 +388,8 @@ GS 30, 81
 GS 2013/016
 GS 2014/031
 GS 2015/041
+GS 2016/010
+GS 2016/010
 GS 2015/041
 GS 31, 687
 GS 31, 687
