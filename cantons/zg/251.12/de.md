@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/1464/show_as_json"
+version: "2016-03-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/1538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung d
 
 (Verordnung zum EG RHG)
 
-Vom 3. März 2009 (Stand 1. Januar 2016)
+Vom 3. März 2009 (Stand 5. März 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,7 +35,8 @@ beschliesst:
 - d) das Einbürgerungsregister;
 - e) der Debitoren- und Kreditorenstamm (Finanz- und Rechungswesen der Finanzdirektion);
 - f) die Register beim Strassenverkehrsamt;
-- g) \* die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug (KBZ), des Gymnasiums Kantonsschule Zug (KSZ), des Kantonalen Gymnasiums Menzingen (kgm), der Berufsschule für Gesundheits- und Krankenpflege Zug (GKP);
+- g) \* die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug (KBZ), der Kantonsschule Zug (KSZ), der Kantonsschule Menzingen (KSM) und der Fachmittelschule (FMS);
+- g1) \* die Berufsbildungsregister des Amtes für Berufsbildung (AFB);
 - h) \* das Benutzerregister des Amtes für Informatik und Organisation.
 
 ###### § 2 Gemeindliche Register
@@ -144,6 +145,8 @@ GS 30, 81
 | 24.06.2014 | 01.08.2014 | § 1 Abs. 1, g) | geändert | GS 2014/031 |
 | 01.09.2015 | 01.01.2016 | § 1 Abs. 1, g) | geändert | GS 2015/041 |
 | 01.09.2015 | 01.01.2016 | § 1 Abs. 1, h) | eingefügt | GS 2015/041 |
+| 01.03.2016 | 05.03.2016 | § 1 Abs. 1, g) | geändert | GS 2016/010 |
+| 01.03.2016 | 05.03.2016 | § 1 Abs. 1, g1) | eingefügt | GS 2016/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -153,6 +156,8 @@ GS 30, 81
 | § 1 Abs. 1, g) | 30.04.2013 | 04.05.2013 | geändert | GS 2013/016 |
 | § 1 Abs. 1, g) | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
 | § 1 Abs. 1, g) | 01.09.2015 | 01.01.2016 | geändert | GS 2015/041 |
+| § 1 Abs. 1, g) | 01.03.2016 | 05.03.2016 | geändert | GS 2016/010 |
+| § 1 Abs. 1, g1) | 01.03.2016 | 05.03.2016 | eingefügt | GS 2016/010 |
 | § 1 Abs. 1, h) | 01.09.2015 | 01.01.2016 | eingefügt | GS 2015/041 |
 | § 9 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 9 Abs. 1, e) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
