@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971"
 lang: "it"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20130808/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20130808-it-pdf-a.pdf"
+version: "2016-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20160308/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20160308-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 18 giugno 19902
 Ratificato dalla Svizzera con strumento depositato il 9 ottobre 1990
 Entrato in vigore per la Svizzera l’8 novembre 1990
 
-(Stato 8 agosto 2013)
+(Stato 8 marzo 2016)
 
 Gli Stati parti al presente protocollo,
 considerando che gli atti illeciti di violenza che pongono a repentaglio o sono di
@@ -41,6 +41,7 @@ Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviaz
 civile, fatta a Montreal il 23 settembre 19713, per far fronte a tali atti illeciti di
 violenza negli aeroporti adibiti all’aviazione civile internazionale,
 hanno convenuto le seguenti disposizioni:
+
 Art. I
 Il presente Protocollo integra la Convenzione per la repressione di atti illeciti contro
 la sicurezza dell’aviazione civile fatta a Montreal il 23 settembre 19714 (in appresso
@@ -49,8 +50,7 @@ ed interpretati tra le Parti al presente Protocollo come un solo ed unico strume
 
 RU 1990 1935; FF 1989 III 375
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1990 1934
 3
@@ -79,8 +79,7 @@ presente Protocollo se contestualmente ratifica la Convenzione, o vi aderisce, i
 conformità con l’articolo 15 di quest’ultima.
 3. Gli strumenti di ratifica saranno depositati presso i governi degli Stati Uniti
 d’America, del Regno Unito di Gran Bretagna e d’Irlanda del Nord e dell’Unione
-delle Repubbliche socialiste sovietiche, o presso l’Organizzazione dell’aviazione
-civile internazionale, designate da detti strumenti come depositari.
+delle Repubbliche socialiste sovietiche, o presso l’Organizzazione dell’aviazione civile internazionale, designate da detti strumenti come depositari.
 Art. VI
 1. Non appena dieci degli Stati firmatari avranno depositato i loro strumenti di
 ratifica del presente Protocollo, esso entrerà in vigore tra gli stessi il trentesimo
@@ -108,13 +107,12 @@ Le mod. possono essere consultate alla RU 1990 1935.
 RS 0.120
 RS 0.748.0
 
-Repressione di atti illeciti contro la sicurezza
-dell’aviazione civile. Prot.
+Repressione di atti illeciti di violenza negli aeroporti adibiti
+all’aviazione civile internazionale. Prot.
 
 0.748.710.31
 
-3. Gli strumenti di adesione saranno depositati presso i depositari e l’adesione
-produrrà i suoi effetti il trentesimo giorno dopo tale deposito.
+3. Gli strumenti di adesione saranno depositati presso i depositari e l’adesione produrrà i suoi effetti il trentesimo giorno dopo tale deposito.
 Art. VIII
 1. Ogni Parte al presente Protocollo può denunciarlo per mezzo di notifica scritta
 indirizzata ai depositari.
@@ -150,7 +148,7 @@ autentici redatti in lingua francese, inglese, spagnola e russa.
 
 Aviazione
 
-Campo d’applicazione l’8 agosto 20138
+Campo d’applicazione l’8 marzo 20168
 Stati partecipanti
 
 Ratifica
@@ -193,6 +191,7 @@ Ceca, Repubblica
 Cile
 Cina*
 Hong Kong
+Macao
 Cipro
 
 29 aprile
@@ -230,6 +229,7 @@ Cipro
 15 agosto
 5 marzo
 18 giugno
+19 settembre
 23 aprile
 
 8
@@ -273,6 +273,7 @@ Entrata in vigore
 1989
 1999
 1997
+2002
 2002 A
 
 29 maggio
@@ -310,6 +311,7 @@ Entrata in vigore
 14 settembre
 4 aprile
 1° luglio
+19 settembre
 23 maggio
 
 2002
@@ -348,16 +350,15 @@ Entrata in vigore
 1999
 1997
 2002
+2002
 
 RU 1990 1935, 1991 2337, 2004 1627, 2005 1613 5003, 2006 2971, 2008 3979, 2010
-3381 e 2013 2727.
+3381, 2013 2727 e 2016 989.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-0.748.710.31
-
-Repressione di atti illeciti contro la sicurezza
-dell’aviazione civile. Prot.
+Repressione di atti illeciti di violenza negli aeroporti adibiti
+all’aviazione civile internazionale. Prot.
 
 Stati partecipanti
 
@@ -368,10 +369,11 @@ successione (S)
 
 Colombia
 Comore
+Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
-Costa d’Avorio
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -411,10 +413,11 @@ Irlanda
 
 14 gennaio
 10 marzo
+27 settembre
 19 luglio
 27 giugno
-13 aprile
 22 aprile
+13 aprile
 12 giugno
 31 ottobre
 23 novembre
@@ -452,14 +455,17 @@ Irlanda
 31 gennaio
 26 luglio
 
+0.748.710.31
+
 Entrata in vigore
 
 2004 A
 2008 A
+2013
 1995
 1990
-2012
 2003
+2012
 1993 S
 2001 A
 1989
@@ -499,10 +505,11 @@ Entrata in vigore
 
 13 febbraio
 9 aprile
+27 ottobre
 18 agosto
 27 luglio
-13 maggio
 22 maggio
+13 maggio
 8 ottobre
 30 novembre
 23 dicembre
@@ -542,10 +549,11 @@ Entrata in vigore
 
 2004
 2008
+2013
 1995
 1990
-2012
 2003
+2012
 1991
 2001
 1989
@@ -582,7 +590,6 @@ Entrata in vigore
 2002
 1990
 1991
-
 5
 
 0.748.710.31
@@ -639,6 +646,7 @@ Nigeria
 Niue
 Norvegia
 Nuova Zelanda
+Oman
 
 9 maggio
 14 aprile
@@ -683,6 +691,7 @@ Nuova Zelanda
 30 settembre
 29 maggio
 2 agosto
+27 novembre
 
 6
 
@@ -731,6 +740,7 @@ Entrata in vigore
 2009 A
 1990
 1999
+1992 A
 
 8 giugno
 14 maggio
@@ -775,6 +785,7 @@ Entrata in vigore
 30 ottobre
 28 giugno
 1° settembre
+27 dicembre
 
 1990
 2005
@@ -819,11 +830,12 @@ Entrata in vigore
 2009
 1990
 1999
+1992
+
+Repressione di atti illeciti di violenza negli aeroporti adibiti
+all’aviazione civile internazionale. Prot.
 
 0.748.710.31
-
-Repressione di atti illeciti contro la sicurezza
-dell’aviazione civile. Prot.
 
 Stati partecipanti
 
@@ -834,7 +846,6 @@ successione (S)
 
 Entrata in vigore
 
-Oman
 Paesi Bassi*
 Aruba*
 Parte caraibica (Bonaire,
@@ -858,6 +869,7 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -876,20 +888,17 @@ Svezia
 Svizzera
 Tagikistan
 Tanzania
+Thailandia
 
-27 novembre
 11 novembre
 12 dicembre
 
-1992 A
 1111
 2005
 
-27 dicembre
 11 novembre
 12 dicembre
 
-1992
 1111
 2005
 
@@ -913,6 +922,7 @@ Tanzania
 11 giugno
 29 novembre
 9 luglio
+20 gennaio
 8 maggio
 21 maggio
 24 marzo
@@ -931,6 +941,7 @@ Tanzania
 9 ottobre
 29 febbraio
 9 marzo
+14 maggio
 
 2010
 2000
@@ -952,6 +963,7 @@ Tanzania
 1990 A
 1991
 1998 A
+2015 A
 2006 A
 2004 A
 2003
@@ -970,6 +982,7 @@ Tanzania
 1990
 1996 A
 2004
+1996 A
 
 10 ottobre
 26 ottobre
@@ -991,6 +1004,7 @@ Tanzania
 11 luglio
 29 dicembre
 8 agosto
+20 febbraio
 7 giugno
 20 giugno
 24 marzo
@@ -1009,6 +1023,7 @@ Tanzania
 8 novembre
 30 giugno
 8 aprile
+13 giugno
 
 2010
 2000
@@ -1030,6 +1045,7 @@ Tanzania
 1990
 1991
 1998
+2015
 2006
 2004
 2003
@@ -1048,7 +1064,7 @@ Tanzania
 1990
 1996
 2004
-
+1996
 7
 
 0.748.710.31
@@ -1062,7 +1078,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Thailandia
 Togo
 Tonga
 Trinidad e Tobago
@@ -1078,7 +1093,6 @@ Vanuatu
 Vietnam
 Yemen
 
-14 maggio
 9 febbraio
 10 dicembre
 3 aprile
@@ -1096,7 +1110,6 @@ Yemen
 
 Entrata in vigore
 
-1996 A
 1990
 2002 A
 2001 A
@@ -1112,7 +1125,6 @@ Entrata in vigore
 1999 A
 2007 A
 
-13 giugno
 11 marzo
 9 gennaio
 3 maggio
@@ -1128,7 +1140,6 @@ Entrata in vigore
 24 settembre
 4 febbraio
 
-1996
 1990
 2003
 2001
@@ -1147,7 +1158,7 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
 consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
+www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 8
