@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protokoll vom 24. Februar 1988 zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des am 23. September 1971 in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20130808/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20130808-de-pdf-a.pdf"
+version: "2016-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20160308/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20160308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1990
 In Kraft getreten für die Schweiz am 8. November 1990
 
-(Stand am 8. August 2013)
+(Stand am 8. März 2016)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass widerrechtliche gewalttätige Handlungen, welche die Sicherheit von Personen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, gefährden oder zu gefährden geeignet sind oder eine Gefahr für den sicheren Betrieb
@@ -39,6 +39,7 @@ in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit der Zivilluftfahrt Bestimmungen anzunehmen, um
 solchen widerrechtlichen gewalttätigen Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, entgegenzutreten –
 haben folgendes vereinbart:
+
 Art. I
 Dieses Protokoll ergänzt das am 23. September 1971 in Montreal beschlossene
 Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
@@ -48,8 +49,7 @@ als eine einzige Übereinkunft angesehen und ausgelegt.
 
 AS 1990 1935; BBl 1989 III 425
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1990 1934
 3
@@ -95,10 +95,11 @@ Die Änderungen können unter AS 1990 1935 konsultiert werden.
 SR 0.120
 SR 0.748.0
 
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt. Prot.
+Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen,
+die der internationalen Zivilluftfahrt dienen. Prot.
 
 0.748.710.31
+AS 2016
 
 Art. VIII
 (1) Jede Vertragspartei dieses Protokolls kann es durch eine an die Depositare
@@ -135,7 +136,7 @@ Geschehen zu Montreal am 24. Februar 1988 in vier Urschriften, jede in vier verb
 
 Luftfahrt
 
-Geltungsbereich am 8. August 20137
+Geltungsbereich am 8. März 20167
 Vertragsstaaten
 
 Ratifikation
@@ -175,13 +176,13 @@ Burkina Faso
 Chile
 China*
 Hongkong
+Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark
 Färöer
 Deutschland
-Dominica
 
 25. Juli
 2000
@@ -240,6 +241,7 @@ Dominica
 1999
 18. Juni
 1997
+19. September 2002
 14. April
 2005 B
 22. April
@@ -250,8 +252,6 @@ Dominica
 27. September 1994
 25. April
 1994
-26. Juli
-2005 B
 
 24. August
 2000
@@ -308,6 +308,7 @@ Dominica
 1999
 1. Juli
 1997
+19. September 2002
 14. Mai
 2005
 22. Mai
@@ -318,21 +319,20 @@ Dominica
 1. Oktober 1994
 25. Mai
 1994
-25. August
-2005
 
 7
 
 4
 
 AS 1990 1939, 1991 2337, 2004 1627, 2005 1613 5003, 2006 2971, 2008 3979, 2010
-3381 und 2013 2727. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (www.eda.admin.ch/vertraege).
+3381, 2013 2727 und 2016 989. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt. Prot.
+Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen,
+die der internationalen Zivilluftfahrt dienen. Prot.
 
 0.748.710.31
+AS 2016
 
 Vertragsstaaten
 
@@ -342,6 +342,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
 Dschibuti
 Ecuador
 El Salvador
@@ -381,11 +382,12 @@ Kenia
 Kirgisistan
 Kolumbien
 Komoren
+Kongo (Brazzaville)
 Korea (Nord)
 Korea (Süd-)
-Kroatien
-Kuba
 
+26. Juli
+2005 B
 11. Juni
 2004 B
 4. März
@@ -458,15 +460,14 @@ Kuba
 2004 B
 10. März
 2008 B
+27. September 2013
 19. Juli
 1995
 27. Juni
 1990
-12. Juni
-1993 N
-31. Oktober
-2001 B
 
+25. August
+2005
 11. Juli
 2004
 3. April
@@ -533,12 +534,12 @@ Kuba
 2004
 9. April
 2008
+27. Oktober
+2013
 18. August
 1995
 27. Juli
 1990
-8. Oktober 1991
-30. November 2001
 5
 
 0.748.710.31
@@ -553,6 +554,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba
 Kuwait
 Laos
 Lesotho
@@ -595,9 +598,11 @@ Niue
 Norwegen
 Oman
 Österreich
-Pakistan
-Palau
 
+12. Juni
+1993 N
+31. Oktober
+2001 B
 8. März
 1989
 7. Oktober
@@ -660,6 +665,8 @@ Palau
 1995
 12. Dezember 2005
 
+8. Oktober 1991
+30. November 2001
 6. August
 1989
 6. November 2002
@@ -727,9 +734,6 @@ Palau
 1990
 27. November 1992 B
 28. Dezember 1989
-26. September 2000
-12. Oktober
-1995 B
 
 10. Oktober 2010
 22. Januar
@@ -742,15 +746,14 @@ Palau
 27. Dezember 1992
 27. Januar
 1990
-26. Oktober 2000
-11. November 1995
 
 6
 
-Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Zivilluftfahrt. Prot.
+Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen,
+die der internationalen Zivilluftfahrt dienen. Prot.
 
 0.748.710.31
+AS 2016
 
 Vertragsstaaten
 
@@ -760,6 +763,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Pakistan
+Palau
 Panama
 Papua-Neuguinea
 Paraguay
@@ -772,6 +777,7 @@ Rumänien
 Russland
 São Tomé und Príncipe
 Samoa
+San Marino
 Saudi-Arabien
 Schweden
 Schweiz
@@ -800,10 +806,10 @@ Tschechische Republik
 Tunesien
 Turkmenistan
 Türkei
-Uganda
-Ukraine
-Ungarn
 
+26. September 2000
+12. Oktober
+1995 B
 10. April
 1996 B
 11. Juli
@@ -825,6 +831,8 @@ Ungarn
 2006 B
 9. Juli
 1998 B
+20. Januar
+2015 B
 21. Februar
 1989
 26. Juli
@@ -875,12 +883,9 @@ Ungarn
 1999 B
 7. Juli
 1989
-17. März
-1994 B
-3. Januar
-1990
-7. September 1988
 
+26. Oktober 2000
+11. November 1995
 10. Mai
 1996
 10. August
@@ -903,6 +908,8 @@ Ungarn
 2006
 8. August
 1998
+20. Februar
+2015
 6. August
 1989
 25. August
@@ -954,12 +961,6 @@ Ungarn
 1999
 6. August
 1989
-16. April
-1994
-2. Februar
-1990
-6. August
-1989
 7
 
 0.748.710.31
@@ -974,6 +975,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uganda
+Ukraine
+Ungarn
 Uruguay
 Usbekistan
 Vanuatu
@@ -985,6 +989,11 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+17. März
+1994 B
+3. Januar
+1990
+7. September 1988
 3. Dezember 1998 B
 7. Februar
 1994 B
@@ -1003,6 +1012,12 @@ Zypern
 23. April
 2002 B
 
+16. April
+1994
+2. Februar
+1990
+6. August
+1989
 2. Januar
 1999
 9. März
@@ -1020,12 +1035,8 @@ Zypern
 23. Mai
 2002
 
-*
+* Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation (www.icao.int) eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 8
-
-Vorbehalte und Erklärungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der
-Internationalen Zivilluftfahrtsorganisation (www.icao.int) eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
