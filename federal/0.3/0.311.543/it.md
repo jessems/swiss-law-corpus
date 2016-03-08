@@ -4,8 +4,8 @@ sr: "0.311.543"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/94"
 title: "Convenzione del 16 maggio 2005 sulla lotta contro la tratta di esseri umani"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-94-20130401-it-pdf-a.pdf"
+version: "2016-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20160309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-94-20160309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 dicembre 20112
 Strumento di ratificata depositato dalla Svizzera il 17 dicembre 2012
 Entrata in vigore per la Svizzera il 1° aprile 2013
 
-(Stato 1° aprile 2013)
+(Stato 9 marzo 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -47,11 +47,11 @@ ricordando le seguenti Raccomandazioni del Consiglio dei Ministri agli Stati mem
 Raccomandazione n. R (97) 13 sull’intimidazione dei testimoni e i diritti alla difesa;
 Raccomandazione n. R (2000) 11 sulla lotta contro la tratta di esseri umani a fini di
 sfruttamento sessuale; Raccomandazione n. R (2001) 16 sulla protezione dei minori
-
+contro lo sfruttamento sessuale; Raccomandazione n. R (2002) 5 sulla protezione
+delle donne contro la violenza;
 RU 2013 475; FF 2011 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2012 6713
 3
@@ -63,8 +63,6 @@ RS 0.101
 
 Repressione di taluni reati
 
-contro lo sfruttamento sessuale; Raccomandazione n. R (2002) 5 sulla protezione
-delle donne contro la violenza;
 ricordando le seguenti raccomandazioni dell’Assemblea parlamentare del Consiglio
 d’Europa: Raccomandazione 1325 (1997) sulla tratta delle donne e sulla prostituzione forzata negli Stati membri del Consiglio d’Europa; Raccomandazione 1450
 (2000) sulla violenza contro le donne; Raccomandazione 1545 (2002) per una campagna contro la tratta delle donne e la prostituzione; Raccomandazione 1610 (2003)
@@ -98,29 +96,29 @@ Oggetto della Convenzione
 
 1 La presente Convenzione ha l’obiettivo di:
 
-a)
-
 4
 5
 
 2
 
+a)
+
 prevenire e combattere la tratta di esseri umani, garantendo la parità tra le
 donne e gli uomini;
-
-RS 0.311.54
-RS 0.311 542
-
-Lotta contro la tratta di esseri umani. Conv.
-
-0.311.543
 
 b)
 
 proteggere i diritti umani delle vittime della tratta, delineare un quadro completo per la protezione e l’assistenza alle vittime e ai testimoni, garantendo la
 parità tra le donne e gli uomini, in modo da assicurare indagini e procedimenti giudiziari efficaci;
 
+RS 0.311.54
+RS 0.311 542
+
+Lotta contro la tratta di esseri umani. Conv.
+
 c)
+
+0.311.543
 
 promuovere la cooperazione internazionale nel campo della lotta alla tratta
 di esseri umani.
@@ -173,15 +171,16 @@ d)
 
 per «minore» s’intende qualsiasi persona di età inferiore ai 18 anni;
 
-3
-
-0.311.543
 e)
-
-Repressione di taluni reati
 
 per «vittima» s’intende qualsiasi persona fisica soggetta alla tratta di esseri
 umani così come definita nel presente articolo.
+
+3
+
+0.311.543
+
+Repressione di taluni reati
 
 Capitolo II
 Prevenzione, cooperazione e altre misure
@@ -233,10 +232,6 @@ b)
 misure finalizzate ad aumentare il livello di consapevolezza della responsabilità e dell’importante ruolo dei media e della società civile per individuare
 la domanda come una delle cause profonde della tratta di esseri umani;
 
-Lotta contro la tratta di esseri umani. Conv.
-
-0.311.543
-
 c)
 
 realizzare campagne d’informazione mirate, coinvolgendo tra gli altri, se
@@ -246,8 +241,13 @@ d)
 
 misure di prevenzione, inclusi programmi educativi destinati ai ragazzi e alle
 ragazze nella loro vita scolastica, che evidenzino l’inaccettabile natura della
-discriminazione basata sul sesso e le disastrose conseguenze che ne derivano, l’importanza della parità tra le donne e gli uomini e della dignità e integrità di ogni essere umano.
+discriminazione basata sul sesso e le disastrose conseguenze che ne deri-
 
+Lotta contro la tratta di esseri umani. Conv.
+
+0.311.543
+
+vano, l’importanza della parità tra le donne e gli uomini e della dignità e integrità di ogni essere umano.
 Art. 7
 
 Misure alle frontiere
@@ -298,15 +298,14 @@ Legittimità e validità dei documenti
 
 Su richiesta di una delle Parti, una Parte verifica, in conformità al proprio diritto
 nazionale ed entro un ragionevole periodo di tempo, la legittimità e la validità dei
+documenti di viaggio o d’identità rilasciati o ritenuti rilasciati a suo nome e che si
+sospetti vengano usati per la tratta di esseri umani.
 
 5
 
 0.311.543
 
 Repressione di taluni reati
-
-documenti di viaggio o d’identità rilasciati o ritenuti rilasciati a suo nome e che si
-sospetti vengano usati per la tratta di esseri umani.
 
 Capitolo III
 Misure di protezione e di promozione dei diritti delle vittime, che
@@ -363,14 +362,15 @@ personali (STE n. 108).
 2 In particolare, ciascuna delle Parti adotta misure al fine di assicurare che l’identità,
 
 o i particolari che consentono l’identificazione, di un minore vittima della tratta, non
+siano resi pubblici attraverso i media od altri mezzi, salvo, in eccezionali circostanze, quando si mira a facilitare il ritrovamento dei membri della famiglia o per
+assicurare in altro modo il benessere e la protezione del minore.
+
 6
 
 Lotta contro la tratta di esseri umani. Conv.
 
 0.311.543
 
-siano resi pubblici attraverso i media od altri mezzi, salvo, in eccezionali circostanze, quando si mira a facilitare il ritrovamento dei membri della famiglia o per
-assicurare in altro modo il benessere e la protezione del minore.
 3 Ciascuna delle Parti prende in considerazione l’adozione, nel rispetto dell’articolo
 
 10 della Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali come interpretato dalla Corte europea per i diritti dell’uomo, di misure
@@ -429,15 +429,15 @@ assicurarsi che l’assistenza a una vittima non sia subordinata alla sua volont
 testimoniare.
 7 Per l’attuazione delle disposizioni previste nel presente articolo, ciascuna delle
 
-Parti si assicura che i servizi siano forniti in modo consensuale ed informato, tenen7
+Parti si assicura che i servizi siano forniti in modo consensuale ed informato, tenendo in debito conto le speciali esigenze delle persone che si trovano in una condizione
+di vulnerabilità ed i diritti dei minori in termini di alloggio, istruzione e cure adeguate.
+
+7
 
 0.311.543
+Art. 13
 
 Repressione di taluni reati
-
-do in debito conto le speciali esigenze delle persone che si trovano in una condizione
-di vulnerabilità ed i diritti dei minori in termini di alloggio, istruzione e cure adeguate.
-Art. 13
 
 Periodo di recupero e di riflessione
 
@@ -492,14 +492,7 @@ del permesso di soggiorno in virtù del paragrafo 1.
 
 che il rilascio del permesso, in conformità alla presente disposizione, avvenga senza
 pregiudizio del diritto di richiedere asilo e di beneficiarne.
-
-8
-
-Lotta contro la tratta di esseri umani. Conv.
-
 Art. 15
-
-0.311.543
 
 Indennizzo e rimedi giuridici
 
@@ -507,6 +500,13 @@ Indennizzo e rimedi giuridici
 
 contatto con le autorità competenti, all’informazione sulle procedure giudiziarie ed
 amministrative pertinenti, in una lingua che possano comprendere.
+
+8
+
+Lotta contro la tratta di esseri umani. Conv.
+
+0.311.543
+
 2 Ciascuna delle Parti stabilisce, nella propria legislazione nazionale, il diritto delle
 vittime all’assistenza di un difensore e all’assistenza legale gratuita alle condizioni
 previste dalle norme nazionali.
@@ -551,17 +551,17 @@ realizzare programmi di rimpatrio, che coinvolgano le competenti istituzioni naz
 ad evitare la rivittimizzazione. Ciascuna delle Parti dovrebbe fare ogni sforzo per
 favorire la reintegrazione delle vittime nella società dello Stato di rientro, inclusa la
 reintegrazione nel sistema scolastico e nel mercato del lavoro, in particolare attraverso l’acquisizione e il miglioramento delle competenze professionali. Riguardo ai
-minori, questi programmi dovrebbero includere il godimento del diritto all’istru9
+minori, questi programmi dovrebbero includere il godimento del diritto all’istruzione e misure per assicurare loro il beneficio di una presa in carico o di un’accoglienza adeguata da parte della loro famiglia o di strutture di accoglienza adatte.
+6 Ciascuna delle Parti prende le misure legislative o le altre misure necessarie per
+
+mettere a disposizione delle vittime, laddove necessario in collaborazione con tutte
+le Parti coinvolte, le informazioni sulle strutture che possano assisterle nel Paese
+9
 
 0.311.543
 
 Repressione di taluni reati
 
-zione e misure per assicurare loro il beneficio di una presa in carico o di un’accoglienza adeguata da parte della loro famiglia o di strutture di accoglienza adatte.
-6 Ciascuna delle Parti prende le misure legislative o le altre misure necessarie per
-
-mettere a disposizione delle vittime, laddove necessario in collaborazione con tutte
-le Parti coinvolte, le informazioni sulle strutture che possano assisterle nel Paese
 dove sono rientrate o rimpatriate, quali i servizi investigativi e giudiziari, le organizzazioni non governative, gli operatori del settore legale capaci di fornire consigli e le
 strutture sociali.
 7 I minori vittime non saranno rimpatriati in uno Stato, se, in base ad una valutazione
@@ -599,9 +599,6 @@ Reati relativi ai documenti di viaggio o d’identità
 Ciascuna delle Parti adotta le misure legislative e le altre misure necessarie, per
 definire reati i seguenti atti, se intenzionalmente commessi allo scopo di rendere
 possibile la tratta di esseri umani:
-
-10
-
 a)
 
 fabbricare un documento di viaggio o d’identità falso;
@@ -615,11 +612,7 @@ c)
 trattenere, sottrarre, alterare, danneggiare o distruggere il documento di
 viaggio o d’identità di un’altra persona.
 
-Lotta contro la tratta di esseri umani. Conv.
-
 Art. 21
-
-0.311.543
 
 Complicità e tentativo di reato
 
@@ -627,6 +620,13 @@ Complicità e tentativo di reato
 
 definire reato qualsiasi forma di complicità, quando la stessa è intenzionale, allo
 scopo di commettere uno dei reati stabiliti in applicazione degli articoli 18 e 20.
+
+10
+
+Lotta contro la tratta di esseri umani. Conv.
+
+0.311.543
+
 2 Ciascuna Parte adotta le misure legislative o le altre necessarie per definire reato
 
 qualsiasi tentativo intenzionale di commettere uno dei reati stabiliti in applicazione
@@ -677,16 +677,17 @@ dell’articolo 18, quando commessi da persone fisiche, pene che prevedano la pr
 
 rendere possibile la confisca o comunque la sottrazione dei mezzi e dei profitti
 derivanti dai reati di cui agli articoli 18 e 20, lettera a o di beni il cui valore corrisponda a tali profitti.
+4 Ciascuna delle Parti adotta le misure legislative o le altre misure necessarie per
+
+rendere possibile la chiusura temporanea o permanente di qualsiasi struttura usata
+per commettere la tratta di esseri umani, senza pregiudizio nei confronti dei diritti
+
 11
 
 0.311.543
 
 Repressione di taluni reati
 
-4 Ciascuna delle Parti adotta le misure legislative o le altre misure necessarie per
-
-rendere possibile la chiusura temporanea o permanente di qualsiasi struttura usata
-per commettere la tratta di esseri umani, senza pregiudizio nei confronti dei diritti
 dei terzi in buona fede, o per interdire, a titolo temporaneo o definitivo, all’autore
 del reato, l’esercizio dell’attività nel corso della quale il reato è stato commesso.
 Art. 24
@@ -745,18 +746,17 @@ tutto o in parte sul proprio territorio.
 una delle Parti, diverso da quello in cui risiedono, possano adire l’autorità giudiziaria competente dello Stato di residenza. L’autorità competente adita, nel caso in cui
 non possa essa stessa esercitare la propria competenza al riguardo, trasmette la
 denuncia senza ritardi all’autorità competente della Parte sul cui territorio è stato
+commesso il reato. Il caso viene trattato secondo le norme di diritto nazionale della
+Parte in cui il reato è stato commesso.
+3 Ciascuna delle Parti assicura, per mezzo di misure legislative o di altro tipo, alle
 
+condizioni previste dalle proprie norme nazionali, ai gruppi, alle fondazioni, alle
 12
 
 Lotta contro la tratta di esseri umani. Conv.
 
 0.311.543
 
-commesso il reato. Il caso viene trattato secondo le norme di diritto nazionale della
-Parte in cui il reato è stato commesso.
-3 Ciascuna delle Parti assicura, per mezzo di misure legislative o di altro tipo, alle
-
-condizioni previste dalle proprie norme nazionali, ai gruppi, alle fondazioni, alle
 associazioni o alle organizzazioni non governative, che hanno lo scopo di lottare
 contro la tratta di esseri umani o di proteggere i diritti della persona umana, la possibilità di assistere e/o di sostenere le vittime che lo consentano nel corso dei procedimenti giudiziari penali che riguardano i reati stabiliti in base all’articolo 18.
 Art. 28
@@ -814,16 +814,17 @@ Autorità specializzate ed organi di coordinamento
 fisiche o giuridiche si specializzino nella lotta contro la tratta di esseri umani e nella
 protezione delle vittime. Tali persone fisiche o giuridiche godono della necessaria
 indipendenza, nel quadro dei principi fondamentali del sistema giuridico della Parte
+interessata, affinché possano essere in grado di svolgere le loro funzioni in maniera
+efficace e libere da qualsiasi indebita pressione. Tali persone fisiche o il personale
+delle persone giuridiche, devono disporre di una formazione e di risorse finanziarie
+adeguate all’esercizio delle funzioni che svolgono.
+
 13
 
 0.311.543
 
 Repressione di taluni reati
 
-interessata, affinché possano essere in grado di svolgere le loro funzioni in maniera
-efficace e libere da qualsiasi indebita pressione. Tali persone fisiche o il personale
-delle persone giuridiche, devono disporre di una formazione e di risorse finanziarie
-adeguate all’esercizio delle funzioni che svolgono.
 2 Ciascuna delle Parti adotta le misure necessarie per assicurare il coordinamento
 
 delle politiche e delle azioni dei servizi della propria amministrazione e degli altri
@@ -862,9 +863,6 @@ Competenza
 
 competenza per qualsiasi reato previsto ai sensi della presente Convenzione, laddove
 il reato venga commesso:
-
-14
-
 a)
 
 sul proprio territorio; o
@@ -881,19 +879,21 @@ Parte; o
 d)
 
 da un proprio cittadino o da una persona apolide che abbia la propria abituale residenza sul suo territorio, se il reato è punibile penalmente nel luogo
-
-Lotta contro la tratta di esseri umani. Conv.
-
-0.311.543
-
 in cui è stato commesso o se, per territorio, il reato non ricade nella competenza di alcuno Stato;
+
 e)
 
 contro un proprio cittadino.
 
 2 Ciascuna delle Parti può, al momento della firma o quando deposita il proprio
 
-strumento di ratifica, di accettazione, di approvazione o di adesione, con una dichiarazione rivolta al Segretario generale del Consiglio d’Europa, precisare che si riserva
+strumento di ratifica, di accettazione, di approvazione o di adesione, con una dichia14
+
+Lotta contro la tratta di esseri umani. Conv.
+
+0.311.543
+
+razione rivolta al Segretario generale del Consiglio d’Europa, precisare che si riserva
 il diritto di non applicare o di applicare solo in casi o in condizioni specifiche, le
 disposizioni relative alla competenza di cui al paragrafo 1 lettere d ed e o di qualsiasi
 parte di dette lettere.
@@ -941,19 +941,18 @@ Misure relative alle persone minacciate o scomparse
 motivi di ritenere che la vita, la libertà o l’integrità fisica di una persona di cui
 all’articolo 28 paragrafo 1, sia in pericolo immediato sul territorio di un’altra Parte,
 la Parte che possiede le informazioni, deve, in questo caso d’urgenza, trasmetterle
-
-15
-
-0.311.543
-
-Repressione di taluni reati
-
 senza indugio all’altra Parte, in modo che essa possa prendere le misure di protezione adeguate.
 2 Le Parti della presente Convenzione possono decidere di rinforzare la loro coope-
 
 razione nella ricerca delle persone scomparse, in particolare dei minori, se le informazioni disponibili inducono a ritenere che siano vittime della tratta di esseri umani.
 A questo scopo, le Parti possono stipulare tra loro accordi bilaterali o multilaterali.
+
+15
+
+0.311.543
 Art. 34
+
+Repressione di taluni reati
 
 Informazioni
 
@@ -996,17 +995,17 @@ Gruppo di esperti sulla lotta contro la tratta di esseri umani
 
 GRETA), è incaricato di vigilare sull’attuazione della presente Convenzione da parte
 delle Parti.
-16
-
-Lotta contro la tratta di esseri umani. Conv.
-
-0.311.543
-
 2 GRETA è composto di almeno 10 e di al massimo 15 membri. La composizione di
 GRETA tiene conto di una partecipazione equilibrata di donne e di uomini, di una
 partecipazione geograficamente equilibrata e di un’esperienza multidisciplinare. I
 membri sono eletti dal Comitato delle Parti con un mandato di quattro anni, rinnovabile una sola volta, tra i cittadini degli Stati Parte della presente Convenzione.
 3 L’elezione dei membri di GRETA si basa sui seguenti principi:
+
+16
+
+Lotta contro la tratta di esseri umani. Conv.
+
+0.311.543
 
 a)
 
@@ -1059,11 +1058,6 @@ determina i mezzi più appropriati per procedere a tale valutazione.
 GRETA può adottare, in particolare, un questionario per ciascun ciclo di valutazione, che può servire come base per valutare l’attuazione, da parte delle Parti, della
 presente Convenzione. Il questionario è indirizzato a tutte le Parti. Le Parti rispondono al questionario, così come a qualsiasi altra richiesta d’informazione da parte di
 GRETA.
-17
-
-0.311.543
-
-Repressione di taluni reati
 
 3 GRETA può richiedere informazioni alla società civile.
 4 GRETA può organizzare in maniera sussidiaria, in cooperazione con le autorità
@@ -1071,6 +1065,13 @@ Repressione di taluni reati
 nazionali e con la «persona di contatto» nominata da queste ultime, e, se necessario,
 con l’assistenza di esperti nazionali indipendenti, visite nei Paesi interessati. Durante
 tali visite, GRETA può essere assistita da specialisti negli specifici settori.
+
+17
+
+0.311.543
+
+Repressione di taluni reati
+
 5 GRETA allestisce una bozza di rapporto contenente l’analisi dell’attuazione delle
 
 disposizioni alle quali si riferisce la procedura di valutazione, così come i suggerimenti e le proposte che riguardano il modo in cui la Parte coinvolta può trattare i
@@ -1094,10 +1095,10 @@ Capitolo VIII
 Relazione con altri strumenti internazionali
 Art. 39
 
-Relazione con il Protocollo addizionale alla Convenzione
-delle Nazioni Unite contro la criminalità transnazionale organizzata
-per prevenire, reprimere e punire la tratta di esseri umani,
-in particolare di donne e bambini.
+Relazione con il Protocollo addizionale alla Convenzione delle
+Nazioni Unite contro la criminalità transnazionale organizzata per
+prevenire, reprimere e punire la tratta di esseri umani, in particolare
+di donne e bambini
 
 La presente Convenzione non inficia i diritti e gli obblighi che derivano dalle disposizioni del Protocollo addizionale alla Convenzione delle Nazioni Unite contro la
 criminalità transnazionale organizzata per prevenire, reprimere e punire la tratta di
@@ -1111,18 +1112,17 @@ Relazione con altri strumenti internazionali
 
 zioni di altri strumenti internazionali di cui le Parti della presente Convenzione sono
 parte o lo saranno e che contengono disposizioni relative alle materie disciplinate
+nella presente Convenzione e che assicurano una protezione ed un’assistenza maggiore alle vittime della tratta.
+2 Le Parti della Convenzione possono concludere tra loro accordi bilaterali o multila-
 
+terali relativi alle questioni disciplinate dalla presente Convenzione, al fine di completare o di rafforzare le sue disposizioni o per facilitare l’applicazione dei principi
+che essa contiene.
 18
 
 Lotta contro la tratta di esseri umani. Conv.
 
 0.311.543
 
-nella presente Convenzione e che assicurano una protezione ed un’assistenza maggiore alle vittime della tratta.
-2 Le Parti della Convenzione possono concludere tra loro accordi bilaterali o multila-
-
-terali relativi alle questioni disciplinate dalla presente Convenzione, al fine di completare o di rafforzare le sue disposizioni o per facilitare l’applicazione dei principi
-che essa contiene.
 3 Le Parti che sono membri dell’Unione europea applicano nelle loro mutue relazioni le disposizioni della Comunità e dell’Unione europea, nella misura in cui
 esistano disposizioni della Comunità e dell’Unione europea che disciplinano il
 relativo specifico oggetto e siano applicabili al caso di specie, senza pregiudizio per
@@ -1160,6 +1160,8 @@ sto dal paragrafo 3, è inoltrato alle Parti, in vista della sua accettazione.
 5 Qualsiasi emendamento, adottato così come previsto dal paragrafo 3, entra in
 
 vigore il primo giorno del mese successivo alla scadenza del periodo di un mese a
+partire dalla data nella quale tutte le Parti hanno informato il Segretario generale
+della loro accettazione.
 
 6
 7
@@ -1172,9 +1174,6 @@ RS 0.142.301
 0.311.543
 
 Repressione di taluni reati
-
-partire dalla data nella quale tutte le Parti hanno informato il Segretario generale
-della loro accettazione.
 
 Capitolo X
 Clausole finali
@@ -1224,6 +1223,11 @@ Ambito territoriale di applicazione
 1 Qualsiasi Stato, o la Comunità europea, può, al momento della firma, o al momen-
 
 to del deposito del proprio strumento di ratifica, accettazione, approvazione o adesione, indicare il territorio o i territori in cui la presente Convenzione è applicata.
+2 Qualsiasi Parte può, in qualsiasi data successiva, con una dichiarazione rivolta al
+
+Segretario generale del Consiglio d’Europa, estendere l’applicazione della presente
+Convenzione a qualsiasi altro territorio indicato nella dichiarazione e di cui esso
+assicura le relazioni internazionali o a nome del quale è autorizzato ad assumere
 8
 
 20
@@ -1234,11 +1238,6 @@ Lotta contro la tratta di esseri umani. Conv.
 
 0.311.543
 
-2 Qualsiasi Parte può, in qualsiasi data successiva, con una dichiarazione rivolta al
-
-Segretario generale del Consiglio d’Europa, estendere l’applicazione della presente
-Convenzione a qualsiasi altro territorio indicato nella dichiarazione e di cui esso
-assicura le relazioni internazionali o a nome del quale è autorizzato ad assumere
 impegni. Rispetto a tale territorio la Convenzione entra in vigore il primo giorno del
 mese successivo alla scadenza di un periodo di tre mesi dalla data di ricezione di tale
 dichiarazione da parte del Segretario generale.
@@ -1300,13 +1299,14 @@ qualsiasi altro atto, notifica o comunicazione relativa alla presente Convenzion
 g)
 
 qualsiasi riserva espressa ai sensi dell’articolo 45.
+
+In fede, i sottoscritti, pienamente a ciò autorizzati, hanno firmato la presente Convenzione.
 21
 
 0.311.543
 
 Repressione di taluni reati
 
-In fede, i sottoscritti, pienamente a ciò autorizzati, hanno firmato la presente Convenzione.
 Fatto a Varsavia, il 16 maggio 2005, in inglese ed in francese, entrambi i testi
 egualmente facenti fede, in un’unica copia che è depositata negli archivi del Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmette copia
 conforme certificata ad ogni Stato membro del Consiglio d’Europa, agli Stati non
@@ -1320,10 +1320,11 @@ Comunità europea e a tutti gli Stati invitati ad aderire alla presente Convenzi
 
 Lotta contro la tratta di esseri umani. Conv.
 
-Campo d’applicazione il 10 gennaio 2013
+Campo d’applicazione il 9 marzo 20169
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
 Andorra
@@ -1331,24 +1332,29 @@ Armenia
 Austria
 Azerbaigian*
 Belgio
+Bielorussia
 Bosnia ed Erzegovina
 Bulgaria
 Cipro
 Croazia
 Danimarca*
+Estonia*
 Finlandia*
 Francia*
 Georgia*
 Germania*
+Grecia
 Irlanda
 Islanda
 Italia
 Lettonia*
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia*
 Malta*
 Moldova*
+Monaco*
 Montenegro
 Norvegia
 Paesi Bassi*
@@ -1359,7 +1365,6 @@ Romania
 San Marino
 Serbia
 Slovacchia
-Slovenia*
 
 6 febbraio
 23 marzo
@@ -1367,24 +1372,29 @@ Slovenia*
 12 ottobre
 23 giugno
 27 aprile
+26 novembre
 11 gennaio
 17 aprile
 24 ottobre
 5 settembre
 19 settembre
+5 febbraio
 30 maggio
 9 febbraio
 14 marzo
 19 dicembre
+11 aprile
 13 luglio
 23 febbraio
 29 novembre
 6 marzo
+27 gennaio
 26 luglio
 9 aprile
 27 maggio
 30 gennaio
 19 maggio
+30 novembre
 30 luglio
 17 gennaio
 22 aprile
@@ -1395,7 +1405,8 @@ Slovenia*
 29 novembre
 14 aprile
 27 marzo
-3 settembre
+
+9
 
 Entrata in vigore
 
@@ -1405,24 +1416,29 @@ Entrata in vigore
 2006
 2010
 2009
+2013 A
 2008
 2007
 2007
 2007
 2007
+2015
 2012
 2008
 2007
 2012
+2014
 2010
 2012
 2010
 2008
+2016
 2012
 2009
 2009
 2008
 2006
+2015
 2008
 2008
 2010
@@ -1433,7 +1449,6 @@ Entrata in vigore
 2010
 2009
 2007
-2009
 
 1° febbraio 2008
 1° luglio
@@ -1445,18 +1460,24 @@ Entrata in vigore
 2010
 1° agosto
 2009
+1° marzo
+2014
 1° maggio
 2008
 1° febbraio 2008
 1° febbraio 2008
 1° febbraio 2008
 1° febbraio 2008
+1° giugno
+2015
 1° settembre 2012
 1° maggio
 2008
 1° febbraio 2008
 1° aprile
 2013
+1° agosto
+2014
 1° novembre 2010
 1° giugno
 2012
@@ -1464,6 +1485,8 @@ Entrata in vigore
 2011
 1° luglio
 2008
+1° maggio
+2016
 1° novembre 2012
 1° agosto
 2009
@@ -1471,6 +1494,8 @@ Entrata in vigore
 1° maggio
 2008
 1° febbraio 2008
+1° marzo
+2016
 1° novembre 2008
 1° maggio
 2008
@@ -1488,7 +1513,10 @@ Entrata in vigore
 1° agosto
 2009
 1° febbraio 2008
-1° gennaio 2010
+
+RU 2013 475 e 2016 1009.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 23
 
@@ -1499,45 +1527,54 @@ Repressione di taluni reati
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Slovenia*
 Spagna*
+Svezia*
+Svizzera*
+Ucraina*
+Ungheria
 
+3 settembre
 2 aprile
 31 maggio
 17 dicembre
 29 novembre
-
-Svezia*
-Svizzera*
-Ucraina
-*
+4 aprile
 
 Entrata in vigore
 
 2009
+2009
 2010
 2012
 2010
+2013
 
+1° gennaio
 1° agosto
 1° settembre
 1° aprile
 1° marzo
+1° agosto
 
+2010
 2009
 2010
 2013
 2011
+2013
 
-Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi in francese e in inglese possono essere consultati sul sito Internet del
-Consiglio d’Europa: http://conventions.coe.int o richiesti alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
-Riserva
-Consegnata nello strumento di ratifica depositato il 17 dicembre 2012:
+Riserva consegnata nello strumento di ratifica depositato il 17 dicembre 2012:
 Conformemente all’articolo 45 della Convenzione, la Svizzera si riserva il diritto di
 non applicare l’articolo 31, paragrafo 1 lettera d, agli apolidi.
 
