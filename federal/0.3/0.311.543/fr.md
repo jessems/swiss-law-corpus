@@ -4,8 +4,8 @@ sr: "0.311.543"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/94"
 title: "Convention du 16 mai 2005 sur la lutte contre la traite des êtres humains"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-94-20130401-fr-pdf-a.pdf"
+version: "2016-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20160309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-94-20160309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 23 décembre 20111
 Instrument de ratification déposé par la Suisse le 17 décembre 2012
 Entrée en vigueur pour la Suisse le 1er avril 2013
 
-(Etat le 1er avril 2013)
+(Etat le 9 mars 2016)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -50,7 +50,6 @@ sexuelle, la pornographie, la prostitution ainsi que la traite d’enfants et de
 adultes; Recommandation no R (97) 13 sur l’intimidation des témoins et les droits de
 la défense; Recommandation no R (2000) 11 sur la lutte contre la traite des êtres
 humains aux fins d’exploitation sexuelle; Recommandation Rec (2001) 16 sur la
-
 RO 2013 475; FF 2011 1
 1
 RO 2012 6713
@@ -72,11 +71,11 @@ Conseil de l’Europe: Recommandation 1325 (1997) relative à la traite des femm
 1611 (2003) trafic d’organes en Europe; Recommandation 1663 (2004) esclavage
 domestique: servitude, personnes au pair et épouses achetées par correspondance;
 gardant à l’esprit la Décision-cadre du Conseil de l’Union européenne du 19 juillet
-2002 relative à la lutte contre la traite des êtres humains; la Décision-cadre du
-Conseil de l’Union européenne du 15 mars 2001 relative au statut des victimes dans
-le cadre des procédures pénales et la Directive du Conseil de l’Union européenne du
-29 avril 2004 relative au titre de séjour délivré aux ressortissants des Pays tiers qui
-sont victimes de la traite des êtres humains ou ont fait l’objet d’une aide à l’immigration clandestine et qui coopèrent avec les autorités compétentes;
+2002 relative à la lutte contre la traite des êtres humains; la Décision-cadre du Conseil de l’Union européenne du 15 mars 2001 relative au statut des victimes dans le
+cadre des procédures pénales et la Directive du Conseil de l’Union européenne du 29
+avril 2004 relative au titre de séjour délivré aux ressortissants des Pays tiers qui sont
+victimes de la traite des êtres humains ou ont fait l’objet d’une aide à l’immigration
+clandestine et qui coopèrent avec les autorités compétentes;
 tenant dûment compte de la Convention des Nations Unies contre la criminalité
 transnationale organisée3 et son Protocole visant à prévenir, réprimer et punir la
 traite des personnes, en particulier des femmes et des enfants4, afin de renforcer la
@@ -89,8 +88,8 @@ en place un mécanisme de suivi spécifique,
 sont convenus de ce qui suit:
 
 Chapitre I
-Objet, champ d’application, principe de non-discrimination et
-définitions
+Objet, champ d’application, principe de non-discrimination
+et définitions
 Art. 1
 
 Objet de la Convention
@@ -115,7 +114,7 @@ concevoir un cadre complet de protection et d’assistance aux victimes et aux
 RS 0.311.54
 RS 0.311 542
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 0.311.543
 
@@ -178,15 +177,15 @@ le terme «enfant» désigne toute personne âgée de moins de dix-huit ans;
 
 e)
 
-le terme «victime» désigne toute personne physique qui est soumise à la traite des êtres humains telle que définie au présent article.
+le terme «victime» désigne toute personne physique qui est soumise à la
+traite des êtres humains telle que définie au présent article.
 3
 
 0.311.543
 
 Répression de certains délits
 
-Chapitre II
-Prévention, coopération et autres mesures
+Chapitre II Prévention, coopération et autres mesures
 Art. 5
 
 Prévention de la traite des êtres humains
@@ -238,14 +237,15 @@ des recherches sur les meilleures pratiques, méthodes et stratégies;
 b)
 
 des mesures visant à faire prendre conscience de la responsabilité et du rôle
-important des médias et de la société civile pour identifier la demande comme une des causes profondes de la traite des êtres humains;
+important des médias et de la société civile pour identifier la demande
+comme une des causes profondes de la traite des êtres humains;
 
 c)
 
 des campagnes d’information ciblées, impliquant, lorsque cela est approprié,
 entre autres, les autorités publiques et les décideurs politiques;
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 d)
 
@@ -318,8 +318,8 @@ voyage ou d’identité délivrés ou censés avoir été délivrés en son nom 
 soupçonne qu’ils sont utilisés pour la traite des êtres humains.
 
 Chapitre III
-Mesures visant à protéger et promouvoir les droits des victimes,
-en garantissant l’égalité entre les femmes et les hommes
+Mesures visant à protéger et promouvoir les droits des victimes, en
+garantissant l’égalité entre les femmes et les hommes
 Art. 10
 
 Identification des victimes
@@ -375,7 +375,7 @@ automatisé des données à caractère personnel (STE no 108).
 les éléments permettant l’identification, d’un enfant victime de la traite ne soient pas
 6
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 0.311.543
 
@@ -507,7 +507,7 @@ disposition, est sans préjudice du droit de chercher l’asile et d’en béné
 
 8
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 Art. 15
 
@@ -590,8 +590,7 @@ promouvoir l’égalité entre les femmes et les hommes et a recours à l’appr
 intégrée de l’égalité dans le développement, la mise en œuvre et l’évaluation de ces
 mesures.
 
-Chapitre IV
-Droit pénal matériel
+Chapitre IV Droit pénal matériel
 Art. 18
 
 Incrimination de la traite des êtres humains
@@ -610,8 +609,8 @@ présente Convention, en sachant que la personne concernée est victime de la tr
 d’êtres humains.
 Art. 20
 
-Incrimination des actes relatifs aux documents de voyage
-ou d’identité
+Incrimination des actes relatifs aux documents de voyage ou
+d’identité
 
 Chaque Partie adopte les mesures législatives et autres nécessaires pour conférer le
 caractère d’infraction pénale, aux actes ci-après lorsqu’ils ont été commis intentionnellement afin de permettre la traite des êtres humains:
@@ -626,7 +625,7 @@ b)
 
 procurer ou de fournir un tel document;
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 c)
 
@@ -645,8 +644,7 @@ art. 18 et 20 de la présente Convention.
 2 Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
 
 pour ériger en infraction pénale, toute tentative intentionnelle de commettre l’une
-des infractions établies en application des art. 18 et 20, par. a, de la présente
-Convention.
+des infractions établies en application des art. 18 et 20, par. a, de la présente Convention.
 Art. 22
 
 Responsabilité des personnes morales
@@ -750,12 +748,11 @@ part à des activités illicites lorsqu’elles y ont été contraintes.
 
 12
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 0.311.543
 
-Chapitre V
-Enquêtes, poursuites et droit procédural
+Chapitre V Enquêtes, poursuites et droit procédural
 Art. 27
 
 Requêtes ex parte et ex officio
@@ -787,8 +784,8 @@ autorités judiciaires
 
 1 Chaque Partie adopte les mesures législatives ou autres nécessaires pour assurer
 
-une protection effective et appropriée face aux représailles ou intimidations possibles, notamment au cours des enquêtes et des poursuites à l’encontre des auteurs ou
-après celles-ci, au profit:
+une protection effective et appropriée face aux représailles ou intimidations possibles, notamment au cours des enquêtes et des poursuites à l’encontre des auteurs
+ou après celles-ci, au profit:
 a)
 
 des victimes;
@@ -816,6 +813,7 @@ l’aide dans l’obtention d’un emploi.
 3 Tout enfant bénéficie de mesures de protection spéciales prenant en compte son
 
 intérêt supérieur.
+
 13
 
 0.311.543
@@ -824,9 +822,8 @@ Répression de certains délits
 
 4 Chaque Partie adopte les mesures législatives ou autres nécessaires pour assurer, si
 
-nécessaire, une protection appropriée face aux représailles ou intimidations possibles, notamment au cours des enquêtes et des poursuites à l’encontre des auteurs ou
-après celles-ci, aux membres des groupes, fondations, associations ou organisations
-non gouvernementales qui exercent une ou plusieurs des activités énoncées à
+nécessaire, une protection appropriée face aux représailles ou intimidations possibles, notamment au cours des enquêtes et des poursuites à l’encontre des auteurs
+ou après celles-ci, aux membres des groupes, fondations, associations ou organisations non gouvernementales qui exercent une ou plusieurs des activités énoncées à
 l’art. 27, par. 3.
 5 Chaque Partie envisage la conclusion d’accords ou d’arrangements avec d’autres
 
@@ -879,7 +876,7 @@ leur droit à des mesures de protection spécifiques.
 
 14
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 Art. 31
 
@@ -980,19 +977,17 @@ Art. 34
 
 Informations
 
-1 La
+1 La Partie requise informe sans délai la Partie requérante du résultat définitif con-
 
-Partie requise informe sans délai la Partie requérante du résultat définitif
-concernant les mesures entreprises au titre du présent chapitre. La Partie requise
-informe également sans délai la Partie requérante de toutes circonstances qui rendent
-impossible l’exécution des mesures sollicitées ou risquent de la retarder considérablement.
-
+cernant les mesures entreprises au titre du présent chapitre. La Partie requise informe
+également sans délai la Partie requérante de toutes circonstances qui rendent impossible l’exécution des mesures sollicitées ou risquent de la retarder considérablement.
 2 Une Partie peut, dans les limites de son droit interne et en l’absence de demande
 
 préalable, communiquer à une autre Partie des informations obtenues dans le cadre
-de ses propres enquêtes lorsqu’elle estime que cela pourrait aider la Partie destinataire à engager ou à mener à bien des enquêtes ou des procédures au sujet d’infractions
-pénales établies conformément à la présente Convention, ou lorsque ces informations pourraient aboutir à une demande de coopération formulée par cette Partie au
-titre du présent chapitre.
+de ses propres enquêtes lorsqu’elle estime que cela pourrait aider la Partie destinataire à engager ou à mener à bien des enquêtes ou des procédures au sujet
+d’infractions pénales établies conformément à la présente Convention, ou lorsque
+ces informations pourraient aboutir à une demande de coopération formulée par cette
+Partie au titre du présent chapitre.
 3 Avant de communiquer de telles informations, la Partie qui les fournit peut deman-
 
 der qu’elles restent confidentielles ou qu’elles ne soient utilisées qu’à certaines
@@ -1007,7 +1002,7 @@ la présente Convention.
 
 16
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 Art. 35
 
@@ -1020,16 +1015,15 @@ et les membres de la société civile, afin d’établir des partenariats strat�
 atteindre les buts de la présente Convention.
 
 Chapitre VII
-Mécanisme de suivi
 Art. 36
 
+Mécanisme de suivi
 Groupe d’experts sur la lutte contre la traite des êtres humains
 
 1 Le
 
 Groupe d’experts sur la lutte contre la traite des êtres humains (ci-après
-dénommé «GRETA») est chargé de veiller à la mise en œuvre de la présente
-Convention par les Parties.
+dénommé «GRETA») est chargé de veiller à la mise en œuvre de la présente Convention par les Parties.
 
 2 Le GRETA est composé de 10 membres au minimum et de 15 membres au maxi-
 
@@ -1075,13 +1069,13 @@ des Parties à la Convention qui ne sont pas membres du Conseil de l’Europe.
 
 Comité des Parties est convoqué par le Secrétaire général du Conseil de
 l’Europe. Sa première réunion doit se tenir dans un délai d’un an suivant l’entrée en
+vigueur de la présente Convention afin d’élire les membres du GRETA. Il se réunira
 17
 
 0.311.543
 
 Répression de certains délits
 
-vigueur de la présente Convention afin d’élire les membres du GRETA. Il se réunira
 par la suite à la demande d’un tiers des Parties, du Président du GRETA ou du
 Secrétaire général.
 3 Le Comité des Parties adopte ses propres règles de procédure.
@@ -1132,18 +1126,17 @@ Convention.
 
 18
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
 0.311.543
 
-Chapitre VIII
-Relation avec d’autres instruments internationaux
+Chapitre VIII Relation avec d’autres instruments internationaux
 Art. 39
 
-Relation avec le Protocole additionnel à la Convention des
-Nations Unies contre la criminalité transnationale organisée visant
-à prévenir, réprimer et punir la traite des personnes, en particulier
-des femmes et des enfants
+Relation avec le Protocole additionnel à la Convention des Nations
+Unies contre la criminalité transnationale organisée visant à
+prévenir, réprimer et punir la traite des personnes, en particulier des
+femmes et des enfants
 
 La présente Convention ne porte pas atteinte aux droits et obligations découlant des
 dispositions du Protocole additionnel à la Convention des Nations Unies contre la
@@ -1192,8 +1185,7 @@ RS 0.142.301
 
 Répression de certains délits
 
-Chapitre IX
-Amendements à la Convention
+Chapitre IX Amendements à la Convention
 Art. 41
 
 Amendements
@@ -1221,8 +1213,7 @@ vigueur le premier jour du mois suivant l’expiration d’une période d’un m
 la date à laquelle toutes les Parties auront informé le Secrétaire Général qu’elles
 l’ont accepté.
 
-Chapitre X
-Clauses finales
+Chapitre X Clauses finales
 Art. 42
 
 Signature et entrée en vigueur
@@ -1245,15 +1236,15 @@ précédent.
 4 Si un Etat visé au par. 1, ou la Communauté européenne, exprime ultérieurement
 son consentement à être lié par la Convention, cette dernière entrera en vigueur, à
 son égard, le premier jour du mois suivant l’expiration d’une période de trois mois
+après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 20
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
+
+Art. 43
 
 0.311.543
-
-après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
-Art. 43
 
 Adhésion à la Convention
 
@@ -1262,8 +1253,7 @@ Adhésion à la Convention
 Conseil de l’Europe pourra, après consultation des Parties à la Convention et en
 avoir obtenu l’assentiment unanime, inviter tout Etat non membre du Conseil de
 l’Europe n’ayant pas participé à l’élaboration de la Convention à adhérer à la présente Convention par une décision prise à la majorité prévue à l’art. 20 d. du Statut
-du Conseil de l’Europe7, et à l’unanimité des voix des représentants des Etats
-contractants ayant le droit de siéger au Comité des Ministres.
+du Conseil de l’Europe7, et à l’unanimité des voix des représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
 2 Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
 suivant l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
@@ -1301,6 +1291,10 @@ Dénonciation
 1 Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
 
 une notification au Secrétaire Général du Conseil de l’Europe.
+2 Cette dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
+
+période de trois mois après la date de réception de la notification par le Secrétaire
+Général.
 
 7
 
@@ -1309,21 +1303,14 @@ RS 0.192.030
 21
 
 0.311.543
+Art. 47
 
 Répression de certains délits
 
-2 Cette dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
-
-période de trois mois après la date de réception de la notification par le Secrétaire
-Général.
-Art. 47
-
 Notification
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, à tout Etat signataire, à tout Etat Partie, à la Communauté
-européenne, à tout Etat ayant été invité à signer la présente Convention conformément à l’art. 42, et à tout Etat invité à adhérer à la Convention, conformément à
-l’art. 43:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat signataire, à tout Etat Partie, à la Communauté européenne, à tout Etat ayant été invité à signer la présente Convention conformément à
+l’art. 42, et à tout Etat invité à adhérer à la Convention, conformément à l’art. 43:
 a)
 
 toute signature;
@@ -1349,8 +1336,7 @@ toute dénonciation faite en vertu des dispositions de l’art. 46;
 
 f)
 
-tout autre acte, notification ou communication ayant trait à la présente
-Convention;
+tout autre acte, notification ou communication ayant trait à la présente Convention;
 
 g)
 
@@ -1369,12 +1355,13 @@ non membres ayant participé à l’élaboration de la présente Convention, à 
 
 0.311.543
 
-Lutte contre la traite des êtres humains
+Lutte contre la traite des êtres humains. Conv.
 
-Champ d’application le 10 janvier 2013
+Champ d’application le 9 mars 20168
 Etats parties
 
 Ratification
+Adhésion (A)
 
 Albanie
 Allemagne*
@@ -1382,6 +1369,7 @@ Andorre
 Arménie
 Autriche
 Azerbaïdjan*
+Bélarus
 Belgique
 Bosnie et Herzégovine
 Bulgarie
@@ -1389,18 +1377,23 @@ Chypre
 Croatie
 Danemark*
 Espagne*
+Estonie*
 Finlande*
 France*
 Géorgie*
+Grèce
+Hongrie
 Irlande
 Islande
 Italie
 Lettonie*
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine*
 Malte*
 Moldova*
+Monaco*
 Monténégro
 Norvège
 Pays-Bas*
@@ -1409,10 +1402,6 @@ Portugal*
 Roumanie
 Royaume-Uni*
 Saint-Marin
-Serbie
-Slovaquie
-Slovénie*
-Suisse*
 
 6 février
 19 décembre
@@ -1420,6 +1409,7 @@ Suisse*
 14 avril
 12 octobre
 23 juin
+26 novembre
 27 avril
 11 janvier
 17 avril
@@ -1427,18 +1417,23 @@ Suisse*
 5 septembre
 19 septembre
 2 avril
+5 février
 30 mai
 9 février
 14 mars
+11 avril
+4 avril
 13 juillet
 23 février
 29 novembre
 6 mars
+27 janvier
 26 juillet
 9 avril
 27 mai
 30 janvier
 19 mai
+30 novembre
 30 juillet
 17 janvier
 22 avril
@@ -1447,10 +1442,8 @@ Suisse*
 21 août
 17 décembre
 29 novembre
-14 avril
-27 mars
-3 septembre
-17 décembre
+
+8
 
 Entrée en vigueur
 
@@ -1460,6 +1453,7 @@ Entrée en vigueur
 2008
 2006
 2010
+2013 A
 2009
 2008
 2007
@@ -1467,18 +1461,23 @@ Entrée en vigueur
 2007
 2007
 2009
+2015
 2012
 2008
 2007
+2014
+2013
 2010
 2012
 2010
 2008
+2016
 2012
 2009
 2009
 2008
 2006
+2015
 2008
 2008
 2010
@@ -1487,79 +1486,90 @@ Entrée en vigueur
 2006
 2008
 2010
-2009
-2007
-2009
-2012
 
 1er février
-2008
 1er avril
-2013
 1er juillet
-2011
 1er août
-2008
 1er février
-2008
-1er octobre 2010
+1er octobre
+1er mars
 1er août
-2009
 1er mai
-2008
 1er février
-2008
 1er février
-2008
 1er février
-2008
 1er février
-2008
 1er août
-2009
-1er septembre 2012
-1er mai
-2008
-1er février
-2008
-1er novembre 2010
 1er juin
+1er septembre
+1er mai
+1er février
+1er août
+1er août
+1er novembre
+1er juin
+1er mars
+1er juillet
+1er mai
+1er novembre
+1er août
+1er septembre
+1er mai
+1er février
+1er mars
+1er novembre
+1er mai
+1er août
+1er mars
+1er juin
+1er février
+1er avril
+1er mars
+
+2008
+2013
+2011
+2008
+2008
+2010
+2014
+2009
+2008
+2008
+2008
+2008
+2008
+2009
+2015
 2012
-1er mars
-2011
-1er juillet
 2008
-1er novembre 2012
-1er août
-2009
-1er septembre 2009
-1er mai
 2008
-1er février
-2008
-1er novembre 2008
-1er mai
-2008
-1er août
-2010
-1er mars
-2009
-1er juin
-2008
-1er février
-2008
-1er avril
-2009
-1er mars
-2011
-1er août
-2009
-1er février
-2008
-1er janvier
-2010
-1er avril
+2014
 2013
+2010
+2012
+2011
+2008
+2016
+2012
+2009
+2009
+2008
+2008
+2016
+2008
+2008
+2010
+2009
+2008
+2008
+2009
+2011
+
+RO 2013 475, 2016 1009.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 23
 
@@ -1570,29 +1580,50 @@ Répression de certains délits
 Etats parties
 
 Ratification
+Adhésion (A)
 
+Serbie
+Slovaquie
+Slovénie*
+Suisse*
 Suède*
-Ukraine
+Ukraine*
 
+14 avril
+27 mars
+3 septembre
+17 décembre
 31 mai
 29 novembre
 
-*
-
 Entrée en vigueur
 
+2009
+2007
+2009
+2012
 2010
 2010
 
-1er septembre 2010
+1er août
+1er février
+1er janvier
+1er avril
+1er septembre
 1er mars
+
+2009
+2008
+2010
+2013
+2010
 2011
 
-Réserves et déclarations
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de
-la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Réserves et déclarations
 Suisse:

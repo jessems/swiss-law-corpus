@@ -4,8 +4,8 @@ sr: "0.311.543"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/94"
 title: "Übereinkommen vom 16. Mai 2005 zur Bekämpfung des Menschenhandels"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-94-20130401-de-pdf-a.pdf"
+version: "2016-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/94/20160309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-94-20160309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Dezember 20112
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Dezember 2012
 In Kraft getreten für die Schweiz am 1. April 2013
 
-(Stand am 1. April 2013)
+(Stand am 9. März 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -92,7 +92,7 @@ sind wie folgt übereingekommen:
 SR 0.311.54
 SR 0.311 542
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -112,8 +112,7 @@ und Frau zu verhüten und zu bekämpfen;
 
 b)
 
-die Menschenrechte der Opfer des Menschenhandels zu schützen, einen
-umfassenden Rahmen für den Schutz und die Unterstützung der Opfer sowie
+die Menschenrechte der Opfer des Menschenhandels zu schützen, einen umfassenden Rahmen für den Schutz und die Unterstützung der Opfer sowie
 der Zeugen beziehungsweise Zeuginnen unter Gewährleistung der Gleichstellung von Mann und Frau auszuarbeiten sowie wirksame Ermittlungen
 und eine wirksame Strafverfolgung sicherzustellen;
 
@@ -161,8 +160,7 @@ tung. Ausbeutung umfasst mindestens die Ausnutzung der Prostitution anderer oder
 oder die Entnahme von Organen;
 b)
 
-ist die Einwilligung eines Opfers des Menschenhandels in die unter Buchstabe a genannte beabsichtigte Ausbeutung unerheblich, wenn eines der
-unter Buchstabe a genannten Mittel angewendet wurde;
+ist die Einwilligung eines Opfers des Menschenhandels in die unter Buchstabe a genannte beabsichtigte Ausbeutung unerheblich, wenn eines der unter Buchstabe a genannten Mittel angewendet wurde;
 
 c)
 
@@ -203,17 +201,15 @@ Informationen durch die zuständigen Stellen über die Bedingungen für eine leg
 Einreise und den legalen Aufenthalt in ihrem Hoheitsgebiet.
 5 Jede Vertragspartei trifft besondere Massnahmen, um die Gefahr zu verringern,
 
-dass Kinder Opfer werden, insbesondere durch Schaffung eines schützenden
-Umfelds für Kinder.
+dass Kinder Opfer werden, insbesondere durch Schaffung eines schützenden Umfelds für Kinder.
 6
 
 4
 
-Berücksichtigung der geschlechtsspezifischen Folgen von Massnahmen in allen
-Bereichen von Politik und Gesellschaft mit dem Ziel der Förderung der Gleichstellung
-von Mann und Frau.
+Berücksichtigung der geschlechtsspezifischen Folgen von Massnahmen in allen Bereichen von Politik und Gesellschaft mit dem Ziel der Förderung der Gleichstellung von
+Mann und Frau.
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -226,8 +222,7 @@ Art. 6
 Massnahmen, um der Nachfrage entgegenzuwirken
 
 Um der Nachfrage entgegenzuwirken, die alle Formen der zum Menschenhandel
-führenden Ausbeutung von Personen, insbesondere von Frauen und Kindern,
-begünstigt, trifft oder verstärkt jede Vertragspartei gesetzgeberische, administrative,
+führenden Ausbeutung von Personen, insbesondere von Frauen und Kindern, begünstigt, trifft oder verstärkt jede Vertragspartei gesetzgeberische, administrative,
 erzieherische, soziale, kulturelle oder sonstige Massnahmen, die Folgendes einschliessen:
 a)
 
@@ -332,7 +327,7 @@ Vertragspartei stellt sicher, dass eine Person nicht aus ihrem Hoheitsgebiet ent
 wird, wenn die zuständigen Behörden konkrete Anhaltspunkte dafür haben, dass sie
 6
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -349,8 +344,7 @@ sind ihm bis zur Feststellung seines Alters besondere Schutzmassnahmen zu gewäh
 tei:
 a)
 
-die Vertretung des Kindes durch einen Vormund, eine Organisation oder
-eine Behörde sicherstellen, die zum Wohle des Kindes handeln;
+die Vertretung des Kindes durch einen Vormund, eine Organisation oder eine Behörde sicherstellen, die zum Wohle des Kindes handeln;
 
 b)
 
@@ -465,7 +459,7 @@ darf keine aufenthaltsbeendende Massnahme gegen sie vollstreckt werden. Diese
 Bestimmung lässt die von den zuständigen Behörden in allen Stadien der entsprechenden innerstaatlichen Verfahren durchgeführten Handlungen, insbesondere im
 Zusammenhang mit den Ermittlungen wegen der Straftat und mit der Strafverfol8
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -583,7 +577,7 @@ nahmen, um den Opfern, gegebenenfalls in Zusammenarbeit mit einer anderen
 betroffenen Vertragspartei, Kontaktinformationen über Einrichtungen und Strukturen zur Verfügung zu stellen, die ihnen in dem Land, in das sie zurückgeführt oder
 repatriiert werden, Unterstützung leisten, etwa Strafverfolgungsbehörden, nichtstaat10
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -632,18 +626,16 @@ die Beschaffung oder Bereitstellung eines solchen Dokuments;
 
 c)
 
-das Einbehalten, Beseitigen, Unterdrücken, Beschädigen oder Zerstören
-eines Reise oder Identitätsdokuments einer anderen Person.
+das Einbehalten, Beseitigen, Unterdrücken, Beschädigen oder Zerstören eines Reise oder Identitätsdokuments einer anderen Person.
 
 Art. 21
 
 Versuch und Beihilfe oder Anstiftung
 
-1 Jede
+1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
 
-Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen
-Massnahmen, um die Beihilfe oder Anstiftung zur Begehung einer nach den Artikeln 18 und 20 umschriebenen Straftat, wenn vorsätzlich begangen, als Straftat zu
-umschreiben.
+nahmen, um die Beihilfe oder Anstiftung zur Begehung einer nach den Artikeln 18
+und 20 umschriebenen Straftat, wenn vorsätzlich begangen, als Straftat zu umschreiben.
 11
 
 0.311.543
@@ -652,8 +644,7 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 
 2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und anderen Mass-
 
-nahmen, um den Versuch der Begehung der nach den Artikeln 18 und 20 Buchstabe a umschriebenen Straftaten, wenn vorsätzlich begangen, als Straftat zu
-umschreiben.
+nahmen, um den Versuch der Begehung der nach den Artikeln 18 und 20 Buchstabe a umschriebenen Straftaten, wenn vorsätzlich begangen, als Straftat zu umschreiben.
 Art. 22
 
 Verantwortlichkeit juristischer Personen
@@ -707,7 +698,7 @@ nahmen, um es ihr zu ermöglichen, die Tatwerkzeuge und Erträge aus nach den
 Artikeln 18 und 20 Buchstabe a umschriebenen Straftaten, oder Vermögensgegenstände, deren Wert demjenigen solcher Erträge entspricht, einzuziehen oder anderweitig dem Besitzer zu entziehen.
 12
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -832,7 +823,7 @@ zur Durchführung dieses Artikels.
 
 14
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 Art. 29
 
@@ -853,9 +844,9 @@ der politischen Konzepte und der Tätigkeiten ihrer Behörden und anderer öffen
 
 Vertragspartei gewährleistet oder verstärkt die Schulung der zuständigen
 öffentlich Bediensteten auf dem Gebiet der Verhütung und der Bekämpfung des
-Menschenhandels, einschliesslich der Schulung auf dem Gebiet der Menschenrechte. Diese Schulung kann auf die jeweilige Stelle abgestimmt sein und konzentriert sich, je nach Erfordernis, auf Methoden zur Verhütung des Menschenhandels,
-zur Strafverfolgung der Menschenhändler beziehungsweise -händlerinnen und zum
-Schutz der Rechte der Opfer, einschliesslich des Schutzes der Opfer vor den Menschenhändlern beziehungsweise -händlerinnen.
+Menschenhandels, einschliesslich der Schulung auf dem Gebiet der Menschenrechte. Diese Schulung kann auf die jeweilige Stelle abgestimmt sein und konzentriert sich, je nach Erfordernis, auf Methoden zur Verhütung des Menschenhandels, zur Strafverfolgung der Menschenhändler beziehungsweise -händlerinnen und
+zum Schutz der Rechte der Opfer, einschliesslich des Schutzes der Opfer vor den
+Menschenhändlern beziehungsweise -händlerinnen.
 
 4 Jede Vertragspartei erwägt die Einsetzung nationaler Berichterstatter beziehungs-
 
@@ -924,10 +915,9 @@ Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass sie sich d
 Recht vorbehält, die in Absatz 1 Buchstaben d und e oder in Teilen davon enthaltenen Vorschriften in Bezug auf die Gerichtsbarkeit nicht oder nur in bestimmten
 Fällen oder unter bestimmten Bedingungen anzuwenden.
 3 Jede Vertragspartei trifft die erforderlichen Massnahmen, um ihre Gerichtsbarkeit
-über die in diesem Übereinkommen bezeichneten Straftaten in den Fällen zu
-begründen, in denen sich eine verdächtige Person in ihrem Hoheitsgebiet befindet
-und sie sie, nachdem ein Auslieferungsersuchen gestellt worden ist, nur deshalb
-nicht an eine andere Vertragspartei ausliefert, weil sie ihre Staatsangehörige ist.
+über die in diesem Übereinkommen bezeichneten Straftaten in den Fällen zu begründen, in denen sich eine verdächtige Person in ihrem Hoheitsgebiet befindet und
+sie sie, nachdem ein Auslieferungsersuchen gestellt worden ist, nur deshalb nicht an
+eine andere Vertragspartei ausliefert, weil sie ihre Staatsangehörige ist.
 4 Wird die Gerichtsbarkeit für eine mutmassliche Straftat, die nach diesem Überein-
 
 kommen umschrieben ist, von mehr als einer Vertragspartei geltend gemacht, so
@@ -952,7 +942,7 @@ wurden, und interne Rechtsvorschriften für folgende Zwecke anwenden:
 
 16
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -1050,9 +1040,7 @@ Staatsangehörigen der Vertragsstaaten dieses Übereinkommens ausgewählt.
 a)
 
 Sie werden aus einem Kreis von Personen von hohem sittlichem Ansehen
-ausgewählt, die über anerkannte Fachkenntnisse auf dem Gebiet der Menschenrechte, der Unterstützung und des Schutzes von Opfern und der
-Bekämpfung des Menschenhandels oder über Berufserfahrung in den von
-diesem Übereinkommen erfassten Bereichen verfügen.
+ausgewählt, die über anerkannte Fachkenntnisse auf dem Gebiet der Menschenrechte, der Unterstützung und des Schutzes von Opfern und der Bekämpfung des Menschenhandels oder über Berufserfahrung in den von diesem Übereinkommen erfassten Bereichen verfügen.
 
 b)
 
@@ -1062,8 +1050,7 @@ Umfang zur Verfügung, der ihnen die wirksame Wahrnehmung ihrer Aufgaben erlaubt
 
 c)
 
-Alle GRETA-Mitglieder müssen unterschiedliche Staatsangehörigkeiten
-besitzen.
+Alle GRETA-Mitglieder müssen unterschiedliche Staatsangehörigkeiten besitzen.
 
 d)
 
@@ -1076,7 +1063,7 @@ festgelegt. GRETA gibt sich eine Geschäftsordnung.
 
 18
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 Art. 37
 
@@ -1184,7 +1171,7 @@ dem humanitären Völkerrecht und dem Völkerrecht auf dem Gebiet der Menschen-
 
 20
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 0.311.543
 
@@ -1247,8 +1234,7 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 3 Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
 
 Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem zehn Unterzeichner,
-darunter mindestens acht Mitgliedstaaten des Europarats, nach Absatz 2 ihre
-Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
+darunter mindestens acht Mitgliedstaaten des Europarats, nach Absatz 2 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 4 Drückt ein in Absatz 1 genannter Staat oder die Europäische Gemeinschaft seine
 oder ihre Zustimmung, durch dieses Übereinkommen gebunden zu sein, später aus,
 so tritt es für ihn oder sie am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach dem Tag der Hinterlegung der Ratifikations-,
@@ -1295,7 +1281,7 @@ Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingan
 
 SR 0.192.030
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 Art. 45
 
@@ -1367,10 +1353,11 @@ Ausarbeitung dieses Übereinkommens beteiligt haben, der Europäischen Gemeinsch
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 10. Januar 201310
+Geltungsbereich am 9. März 201610
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
@@ -1378,24 +1365,29 @@ Albanien
 Andorra
 Armenien
 Aserbaidschan*
+Belarus
 Belgien
 Bosnien und Herzegowina
 Bulgarien
 Deutschland*
 Dänemark*
+Estland*
 Finnland*
 Frankreich*
 Georgien*
+Griechenland
 Irland
 Island
 Italien
 Kroatien
 Lettland*
+Liechtenstein
 Litauen
 Luxemburg
 Malta*
 Mazedonien*
 Moldau*
+Monaco*
 Montenegro
 Niederlande*
 Norwegen
@@ -1409,7 +1401,6 @@ Schweiz*
 Serbien
 Slowakei
 Slowenien*
-Spanien*
 
 6. Februar
 2007
@@ -1419,6 +1410,7 @@ Spanien*
 2008
 23. Juni
 2010
+26. November 2013 B
 27. April
 2009
 11. Januar
@@ -1427,12 +1419,16 @@ Spanien*
 2007
 19. Dezember 2012
 19. September 2007
+5. Februar
+2015
 30. Mai
 2012
 9. Februar
 2008
 14. März
 2007
+11. April
+2014
 13. Juli
 2010
 23. Februar
@@ -1441,6 +1437,8 @@ Spanien*
 5. September 2007
 6. März
 2008
+27. Januar
+2016
 26. Juli
 2012
 9. April
@@ -1451,6 +1449,7 @@ Spanien*
 2009
 19. Mai
 2006
+30. November 2015
 30. Juli
 2008
 22. April
@@ -1473,8 +1472,6 @@ Spanien*
 27. März
 2007
 3. September 2009
-2. April
-2009
 
 1. Februar
 2008
@@ -1484,6 +1481,8 @@ Spanien*
 2008
 1. Oktober
 2010
+1. März
+2014
 1. August
 2009
 1. Mai
@@ -1494,11 +1493,15 @@ Spanien*
 2013
 1. Februar
 2008
+1. Juni
+2015
 1. September 2012
 1. Mai
 2008
 1. Februar
 2008
+1. August
+2014
 1. November 2010
 1. Juni
 2012
@@ -1508,6 +1511,8 @@ Spanien*
 2008
 1. Juli
 2008
+1. Mai
+2016
 1. November 2012
 1. August
 2009
@@ -1516,6 +1521,8 @@ Spanien*
 1. September 2009
 1. Februar
 2008
+1. März
+2016
 1. November 2008
 1. August
 2010
@@ -1540,49 +1547,57 @@ Spanien*
 2008
 1. Januar
 2010
-1. August
-2009
 
 10
 
 24
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2013 475 und 2016 1009. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.543
 
-Bekämpfung des Menschenhandels
+Bekämpfung des Menschenhandels. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
-Ukraine
+Spanien*
+Ukraine*
+Ungarn
 Vereinigtes Königreich*
 Zypern
 
+2. April
+2009
 29. November 2010
+4. April
+2013
 17. Dezember 2008
 24. Oktober
 2007
 
+1. August
 1. März
+1. August
 1. April
 1. Februar
 
-*
-
+2009
 2011
+2013
 2009
 2008
 
-Vorbehalte und Erklärungen
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz
