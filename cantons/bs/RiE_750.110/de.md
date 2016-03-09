@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 750.110"
 title: "Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2010-03-25"
-source: "https://www.lexfind.ch/tolv/21770/de"
+version: "2016-03-10"
+source: "https://www.lexfind.ch/tolv/21773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4966"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ RiE 750.110
 
 Reglement betreffend Strassen- und Kanalisationsbeiträge
 sowie Gebühren für die Ableitung von Abwasser (Strassenund Kanalisationsreglement)
-Vom 17. Februar 2009 (Stand 25. März 2010)
+Vom 17. Februar 2009 (Stand 10. März 2016)
 Der Gemeinderat Riehen
 erlässt, gestützt auf die Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser
 (Strassen- und Kanalisationsordnung) vom 30. Oktober 2008 1), folgendes Reglement:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 a. Zuständigkeit
 
@@ -29,7 +29,7 @@ Die Festsetzung der Beiträge und Gebühren nach diesem Reglement
 erfolgt durch die Gemeindeverwaltung, soweit nicht etwas anderes bestimmt ist.
 1
 
-§ 2.
+§ 2
 
 b. Beitrags- und Gebührenrechnungen
 
@@ -37,7 +37,7 @@ Nach unbenütztem Ablauf der Einsprachefrist haben Beitrags- und
 Gebührenrechnungen die Wirkung von vollstreckbaren Verfügungen.
 1
 
-§ 3.
+§ 3
 
 c. Fälligkeit und Zinsausgleich
 
@@ -46,7 +46,7 @@ Beitrags- und Gebührenrechnungen werden nach Ablauf der Einsprachefrist sofort 
 Der Zinsausgleich richtet sich nach den Ansätzen bei den Gemeindesteuern.
 1
 
-§ 4.
+§ 4
 
 d. Stundung der Beiträge
 
@@ -67,7 +67,7 @@ RiE 750.110
 Riehen: Einwohnergemeinde
 
 II. Strassenbeiträge
-§ 5.
+§ 5
 
 a. Strassenkategorien
 
@@ -90,7 +90,7 @@ Gemeinderats ist den Abtretungs- und Beitragspflichtigen zuzustellen.
 Er kann gemäss den Bestimmungen der Gemeindeordnung angefochten werden.
 1
 
-§ 6.
+§ 6
 
 b. Berechnung der für die Beitragspflicht massgeblichen
 Fläche
@@ -107,7 +107,7 @@ Bei Eckgrundstücken wird die für jede Erschliessungsanlage massgebliche Fläch
 Erschliessungsanlagen aufgeteilt.
 1
 
-§ 7.
+§ 7
 
 c. Beitragsplan
 
@@ -127,7 +127,7 @@ Strassen- und Kanalisationsreglement
 
 RiE 750.110
 
-§ 8.
+§ 8
 Während der Auflagefrist kann gegen den Beitragsplanentwurf bei
 der Gemeindeverwaltung schriftlich und begründet Einsprache erhoben werden.
 2
@@ -138,13 +138,13 @@ Einsprachen gegen den Beitragsplanentwurf hindern die Erstellung
 der Strasse nicht.
 1
 
-§ 9.
+§ 9
 Die Gemeindeverwaltung beschliesst den Beitragsplan und entscheidet gleichzeitig über die eingegangenen Einsprachen.
 2
 Gegen den Entscheid der Gemeindeverwaltung kann nach den Bestimmungen der Gemeindeordnung Rekurs beim Gemeinderat erhoben werden.
 1
 
-§ 10.
+§ 10
 
 d. Beitragsrechnung
 
@@ -159,7 +159,7 @@ Gegen den Entscheid der Gemeindeverwaltung kann nach den Bestimmungen der Gemein
 1
 
 III. Kanalisationsbeiträge
-§ 11.
+§ 11
 Die Gemeindeverwaltung erlässt die Beitragsrechnung
 a)
 für Neubauten jeder Art nach der Durchführung der Endschätzung des Bauwerks durch die Gebäudeversicherung des
@@ -169,13 +169,13 @@ für Um-, Auf- oder Ausbauten nach Durchführung der Schätzungsänderung durch 
 Basel-Stadt.
 2
 Wird ein an die Kanalisation angeschlossenes Gebäude durch einen
-Neubau ersetzt, richtet sich die Berechnung des Kanalisationsbeitrags
-nach den Bestimmungen über Um- oder Ausbauten. 2)
+Neubau ersetzt, so wird bei der Berechnung des Kanalisationsbeitrags
+der Gebäudeversicherungswert des ersetzten Gebäudes vom Gebäudeversicherungswert des Neubaus in Abzug gebracht. 2)
 1
 
 2)
 
-§ 11 Abs. 2 beigefügt durch GB vom 16. 3. 2010 (wirksam seit 25. 3. 2010).
+Fassung vom 29. Februar 2016, wirksam seit 10. März 2016 (KB 09.03.2016)
 
 3
 
@@ -184,7 +184,7 @@ RiE 750.110
 Riehen: Einwohnergemeinde
 
 IV. Abwasserableitungsgebühren
-§ 12.
+§ 12
 
 a. Zuständigkeit
 
@@ -194,7 +194,7 @@ wird an die Industriellen Werke Basel (IWB) delegiert. Die IWB halten sich für 
 Die Gebühr für die Reinigung des Abwassers wird vom Kanton erhoben.
 1
 
-§ 13.
+§ 13
 
 b. Gebührenbemessung
 
@@ -213,7 +213,7 @@ Wer Niederschlagswasser nutzt und anschliessend in die Kanalisation einleitet, m
 bezahlen.
 1
 
-§ 14.
+§ 14
 
 c. Ermittlung der bezogenen Wassermenge
 
@@ -241,7 +241,7 @@ nicht eingeleitete Wassermenge muss mit amtlich zugelassenen Messgeräten nachge
 
 Strassen- und Kanalisationsreglement
 
-§ 15.
+§ 15
 
 RiE 750.110
 
@@ -261,7 +261,7 @@ Die Veranlagung wird den Grundeigentümerinnen und Grundeigentümern zugestellt,
 Baurechtsnehmern.
 1
 
-§ 16.
+§ 16
 
 e. Ermittlung der versiegelten Fläche durch Veranlagung
 aufgrund Deklaration
@@ -285,14 +285,14 @@ c)
 Allmendflächen.
 1
 
-§ 17.
+§ 17
 Ändern sich die Verhältnisse, so hat die Grundeigentümerin oder der
 Grundeigentümer der Gemeindeverwaltung die in die Kanalisation
 entwässerten Flächen zu deklarieren.
 1
 
 V. Gebühren für Kanalisationsbewilligungen
-§ 18.
+§ 18
 
 a. Verfahren
 
@@ -305,7 +305,7 @@ auch die Gebühren angefochten werden.
 5
 
 RiE 750.110
-§ 19.
+§ 19
 
 Riehen: Einwohnergemeinde
 
@@ -323,7 +323,7 @@ Erneuerung von Bewilligungen kann die Gemeindeverwaltung die
 Gebühren ermässigen, sofern der Aufwand wesentlich unter dem festgesetzten Gebührenrahmen liegt.
 1
 
-§ 20.
+§ 20
 
 c. Gebühren für Bewilligungen und Kontrollen
 
@@ -344,7 +344,7 @@ dem effektiven Zeitaufwand berechnet.
 1
 
 VI. Mahn- und Verfügungsgebühren
-§ 21.
+§ 21
 Für die erste Mahnung wird noch keine Mahngebühr erhoben. Ab
 der zweiten Mahnung wird für jede Mahnung eine Gebühr von
 CHF 40 erhoben.
@@ -355,7 +355,7 @@ CHF 80.
 1
 
 VII. Rechtsmittel
-§ 22.
+§ 22
 Soweit nichts anderes bestimmt ist, kann gegen Beitrags- und Gebührenrechnungen Einsprache bei der Gemeindeverwaltung erhoben
 werden. Einsprachen sind schriftlich und begründet innert 30 Tagen
 seit Zustellung der Beitrags- oder Gebührenrechnung der Gemeindeverwaltung einzureichen.
@@ -376,7 +376,7 @@ den Gemeinderat rekurriert werden.
 2
 
 VIII. Schlussbestimmungen 3)
-§ 22a. 4)
+§ 22a 4)
 
 Erschliessungsprogramm für Allmendwege
 
@@ -389,7 +389,7 @@ dieser Allmendwege ein Erschliessungsprogramm fest.
 Das Verzeichnis mit Erschliessungsprogramm kann bei der Gemeindeverwaltung eingesehen werden.
 1
 
-§ 23.
+§ 23
 
 Wirksamkeit 5)
 
