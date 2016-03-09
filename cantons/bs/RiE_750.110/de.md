@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 750.110"
 title: "Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2010-03-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.110/versions/3077/show_as_json"
+version: "2016-03-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20750.110/versions/3737/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für d
 
 (Strassen- und Kanalisationsreglement)
 
-Vom 17. Februar 2009 (Stand 25. März 2010)
+Vom 17. Februar 2009 (Stand 10. März 2016)
 
 Der Gemeinderat Riehen
 
@@ -102,7 +102,7 @@ erlässt, gestützt auf die Ordnung betreffend Strassen- und Kanalisationsbeitr�
 - a) für Neubauten jeder Art nach der Durchführung der Endschätzung des Bauwerks durch die Gebäudeversicherung des Kantons Basel-Stadt;
 - b) für Um-, Auf- oder Ausbauten nach Durchführung der Schätzungsänderung durch die Gebäudeversicherung des Kantons Basel-Stadt.
 
-<sup>2</sup> Wird ein an die Kanalisation angeschlossenes Gebäude durch einen Neubau ersetzt, richtet sich die Berechnung des Kanalisationsbeitrags nach den Bestimmungen über Um- oder Ausbauten. \*
+<sup>2</sup> Wird ein an die Kanalisation angeschlossenes Gebäude durch einen Neubau ersetzt, so wird bei der Berechnung des Kanalisationsbeitrags der Gebäudeversicherungswert des ersetzten Gebäudes vom Gebäudeversicherungswert des Neubaus in Abzug gebracht. \*
 
 # IV. Abwasserableitungsgebühren
 
@@ -234,6 +234,7 @@ KB 25. 02. 2009
 | 16.03.2010 | 25.03.2010 | Titel VIII. | eingefügt | - |
 | 16.03.2010 | 25.03.2010 | § 22a | eingefügt | - |
 | 16.03.2010 | 25.03.2010 | § 23 | Titel geändert | - |
+| 29.02.2016 | 10.03.2016 | § 11 Abs. 2 | geändert | KB 09.03.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +242,7 @@ KB 25. 02. 2009
 |---|---|---|---|---|
 | Erlass | 17.02.2009 | 01.01.2009 | Erstfassung | KB 25. 02. 2009 |
 | § 11 Abs. 2 | 16.03.2010 | 25.03.2010 | eingefügt | - |
+| § 11 Abs. 2 | 29.02.2016 | 10.03.2016 | geändert | KB 09.03.2016 |
 | Titel VIII. | 16.03.2010 | 25.03.2010 | eingefügt | - |
 | § 22a | 16.03.2010 | 25.03.2010 | eingefügt | - |
 | § 23 | 16.03.2010 | 25.03.2010 | Titel geändert | - |
