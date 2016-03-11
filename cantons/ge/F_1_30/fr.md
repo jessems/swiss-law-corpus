@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178602/fr"
+version: "2016-03-12"
+source: "https://www.lexfind.ch/tolv/178603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -47,13 +47,13 @@ Art. 5 Information et protection des données
 1 L’Etat favorise la collecte et la diffusion des connaissances et informations relatives aux violences domestiques.
 2 Il veille à ce que la population soit sensibilisée à la problématique des violences domestiques et informée des ressources mises à disposition des personnes concernées.
 3 Il veille au respect des règles de protection des données par l’ensemble des acteurs.
-Art. 6 Organisation
-1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information.
-2 Ce délégué est rattaché administrativement au département de la sécurité et de l’économie (8).
-3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont
-des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4)
-4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat.
-5 Le délégué développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
+Art. 6 (9) Organisation
+1 Le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques (ci-après : bureau) est chargé de remplir des tâches de coordination,
+d’évaluation et d’information.
+2 Le bureau travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d’Etat et composée de représentants des pouvoirs
+publics, dont des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.
+3 Le bureau et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat.
+4 Le bureau développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
 Art. 7 Mesures d’information par la police
 1 En sus de ses activités de maintien de l’ordre, la police est tenue d’informer toute personne faisant état d’actes de violences domestiques des ressources et moyens d’intervention à sa
 disposition.
@@ -128,12 +128,14 @@ Entrée en vigueur
 03.09.2012
 11.10.2012
 15.05.2014
+18.12.2015
 
 31.08.2010
 01.01.2011
 03.09.2012
 01.01.2013
 15.05.2014
+12.03.2016
 
 Modifications :
 1. n.t. : 8/9, 8/11
@@ -145,3 +147,4 @@ n.t. : 8, 9, 10
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2)
 7. n.t. : 9/5
 8. n.t. : rectification selon 7C/1, B 2 05 (6/2)
+9. n.t. : 6
