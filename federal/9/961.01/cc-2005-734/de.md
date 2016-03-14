@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Bundesgesetz vom 17. Dezember 2004 betreffend die Aufsicht über Versicherungsunternehmen (Versicherungsaufsichtsgesetz, VAG)"
 short: "VAG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20160101-de-pdf-a.pdf"
+version: "2016-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20160315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20160315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 betreffend die Aufsicht über Versicherungsunternehmen
 (Versicherungsaufsichtsgesetz, VAG)
-vom 17. Dezember 2004 (Stand am 1. Januar 2016)
+vom 17. Dezember 2004 (Stand am 15. März 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 82 Absatz 1, 98 Absatz 3, 117 Absatz 1 und 122 Absatz 1
@@ -1908,6 +1908,7 @@ Eröffnung der Verfügung nach Artikel 36 des Bundesgesetzes vom 20. Dezember
 
 66
 67
+
 68
 69
 70
@@ -1918,7 +1919,8 @@ Eröffnung der Verfügung nach Artikel 36 des Bundesgesetzes vom 20. Dezember
 Eingefügt durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetz vom 19. Juni 2015, in
 Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktinfrastrukturgesetz vom 19. Juni 2015,
-mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483). Berichtigung der RedK der
+BVers vom 17. Febr. 2016, veröffentlicht am 15. März 2016 (2016 921).
 SR 832.12
 Eingefügt durch Anhang Ziff. 3 des Krankenversicherungsaufsichtsgesetzes vom
 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 5137; BBl 2012 1941).
