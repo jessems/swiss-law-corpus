@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.611"
 title: "Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70276/de"
+version: "2016-03-15"
+source: "https://www.lexfind.ch/tolv/70277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13878"
 format: "pdf"
 ---
@@ -13,16 +13,10 @@ format: "pdf"
 Ausführungsbestimmungen
 zur Verordnung betreffend die Einführung des
 Kindes- und Erwachsenenschutzrechts
-vom 12. Juni 2012 (Stand 1. Januar 2013)
+vom 12. Juni 2012 (Stand 15. März 2016)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 3 Absatz 3, 23 Absatz 3, 24 Absatz 3, 25 und 29 der
-Verordnung
-betreffend
-die
-Einführung
-des
-Kindesund
-Erwachsenenschutzrechts vom 3. Mai 2012 (EV KESR) 1),
+Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 3. Mai 2012 (EV KESR) 1),
 beschliesst:
 1. Besetzung
 Art. 1
@@ -31,34 +25,26 @@ Einzelzuständigkeit
 
 1
 
-In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des
-Kindesschutzes:
+In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des Kindesschutzes:
 a.
-Antragstellung auf Neuregelung der elterlichen Sorge beim
-Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB2));
+Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB2));
 b.
-Genehmigung von Unterhaltsverträgen sowie Neuregelung der
-elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287
-ZGB);
+Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287 ZGB);
 c.
-Antragstellung zur Anordnung einer Kindesvertretung im
-Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
+Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
 d.
 Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs.
 3 ZGB);
 e.
 Entgegennahme der Zustimmungserklärung von Vater und Mutter
 zur Adoption (Art. 265a Abs. 2 ZGB);
-f.
-Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2 ZGB);
-g.
-Übertragung der elterlichen Sorge an den anderen Elternteil (Art.
-298 Abs. 3 ZGB);
-h.
-Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1
-ZGB);
-1
-2
+f. * Zuteilung der elterlichen Sorge an den anderen Elternteil (Art. 297
+Abs. 2 und 298b Abs. 4 ZGB);
+g. * …
+h. * Feststellung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1
+und 2 ZGB);
+1)
+2)
 
 GDB 211.61
 SR 210
@@ -66,112 +52,92 @@ SR 210
 OGS 2012, 48
 
 211.611
-i.
+h1. * Regelung über die Anrechnung der Erziehungsgutschriften (Art.
+52bis Abs. 3 AHVV3)).
+i. * Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 308 Abs.
+2 ZGB);
 j.
-
-k.
-
-l.
-m.
-n.
-
-o.
-p.
-q.
-r.
-
-Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs.
-1 ZGB);
 Erteilung der Bewilligung zur Aufnahme eines Pflegekindes zum
-Zweck
-der
-späteren
-Adoption
-und
-Ausübung
-der
-Pflegekinderaufsicht (Art. 316 Abs. 1bis ZGB, Art. 2 Abs. 2 AdoV 3));
-Anordnung der Inventaraufnahme sowie der periodischen
-Rechnungsstellung und Berichterstattung über das Kindesvermögen
-(Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
+Zweck der späteren Adoption und Ausübung der Pflegekinderaufsicht (Art. 316 Abs. 1bis ZGB, Art. 2 Abs. 2 AdoV 4));
+k.
+Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art.
+318 Abs. 3 und 322 Abs. 2 ZGB);
+l.
 Entgegennahme des Kindsvermögensinventars nach dem Tod eines
 Elternteils (Art. 318 Abs. 2 ZGB);
-Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2
+m. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2
 ZGB);
+m1. *Entscheide über Zuständigkeitsfragen (Art. 442 und 444 ZGB);
+m2. *Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
+n.
 Anordnung einer Vertretungsbeistandschaft für das ungeborene
 Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis
 ZGB);
+o.
 Mitteilung an die zuständige Einwohnerkontrolle über die Zuteilung
 der elterlichen Sorge und Bevormundung von Kindern;
+p.
 Mitteilung der Ernennung des Beistandes an das Betreibungsamt
 (Art. 68c SchKG);
+q.
 Prüfung der Rechnung und des Berichts (Art. 415 und 425 ZGB);
+q1. * Anordnung von vorsorglichen und superprovisorischen Massnahmen (Art. 445 ZGB);
+r.
 Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen
-Strafgesetzbuches4)).
-
+Strafgesetzbuches5)).
 2
 
-In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des
-Erwachsenenschutzes:
+In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des Erwachsenenschutzes:
 a.
-Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages
-sowie Einweisung der beauftragten Person in ihre Pflichten (Art. 363
+Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages sowie Einweisung der beauftragten Person in ihre Pflichten (Art. 363
 und 364 ZGB);
 b.
 Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der
 ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+
+3)
+4)
+5)
+
+2
+
+SR 831.101
+SR 211.221.36
+SR 311.0
+
+211.611
 c.
-Festlegung der Vertretungsberechtigung bei medizinischen
-Massnahmen (Art. 381 und 382 Abs. 3 ZGB);
+
+Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 und 382 Abs. 3 ZGB);
 d.
-Aufnahme eines Inventars und Anordnung der Aufnahme eines
-öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB);
+Aufnahme eines Inventars und Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB);
 e.
 Prüfung der Rechnung und des Berichts (Art. 415 und 425 ZGB);
 f.
 Übertragung der Zuständigkeit für die Entlassung einer Person an
 die Einrichtung (Art. 428 Abs. 2 ZGB);
-
-3
-4
-
-2
-
-SR 211.221.36
-SR 311.0
-
-211.611
 g.
-
+Mitteilung an das Zivilstandsamt über das Bestehen einer umfassenden Beistandschaft oder eines Vorsorgeauftrages (Art. 449c ZGB);
 h.
-i.
-
-j.
-k.
-l.
-m.
-
-n.
-
-Mitteilung an das Zivilstandsamt über das Bestehen einer
-umfassenden Beistandschaft oder eines Vorsorgeauftrages (Art.
-449c ZGB);
 Vollstreckungsverfügung (Art. 450g ZGB);
-Information über das Bestehen einer Massnahme des
-Erwachsenenschutzes und Gewähren des Akteneinsichtsrechts (Art.
+i.
+Information über das Bestehen einer Massnahme des Erwachsenenschutzes und Gewähren des Akteneinsichtsrechts (Art.
 451 Abs. 2 und 449b ZGB);
+j.
 Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit an
 die Schuldner (Art. 452 Abs. 2 ZGB);
+k.
 Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1
 ZGB);
-Einleitung der Übertragung der bestehenden Massnahme an die
-Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-Mitteilung der Vermögensverwaltung durch einen Beistand oder eine
+k1. * Entscheide über Zuständigkeitsfragen (Art. 442 und 444 ZGB);
+l. * Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
+l1. * Anordnung von vorsorglichen und superprovisorischen Massnahmen (Art. 445 ZGB);
+m. Mitteilung der Vermögensverwaltung durch einen Beistand oder eine
 vorsorgebeauftragte Person an das Betreibungsamt (Art. 68d
-SchKG5));
+SchKG6));
+n.
 Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen
 Strafgesetzbuches).
-
 Art. 2
 
 Erweiterung des Spruchkörpers
@@ -180,6 +146,13 @@ Erweiterung des Spruchkörpers
 
 Das einzelzuständige Mitglied ist in besonderen Fällen berechtigt, die
 Sache dem Kollegium zum Entscheid vorzulegen.
+
+6)
+
+SR 281.1
+3
+
+211.611
 2. Vorfinanzierung
 Art. 3
 
@@ -194,16 +167,7 @@ die Abgeltung für die kantonale Behördenorganisation (Art. 23 EV
 KESR) durch das Finanzdepartement;
 b.
 die Kosten der Massnahmen, die vom Kanton vorfinanziert wurden
-und nicht aus dem Vermögen der betroffenen Person bezahlt
-werden können (Art. 24 EV KESR), durch die Kindes- und
-Erwachsenenschutzbehörde.
-
-5
-
-SR 281.1
-3
-
-211.611
+und nicht aus dem Vermögen der betroffenen Person bezahlt werden können (Art. 24 EV KESR), durch die Kindes- und Erwachsenenschutzbehörde.
 3. Entschädigungen und Spesenersatz
 Art. 4
 
@@ -216,31 +180,28 @@ und den Spesenersatz der Beiständinnen und Beistände in der Regel mit
 der Abnahme des Rechenschaftsberichtes fest.
 2
 
-Die Entschädigung und der Spesenersatz werden dem verwalteten
-Vermögen der betreuten Person belastet oder unterstützungspflichtigen
-Dritten in Rechnung gestellt, soweit dies zumutbar erscheint.
+Die Entschädigung und der Spesenersatz werden dem verwalteten Vermögen der betreuten Person belastet oder unterstützungspflichtigen Dritten in Rechnung gestellt, soweit dies zumutbar erscheint.
 3
 
-Bei Vermögenslosigkeit oder Fehlen von unterstützungspflichtigen
-Dritten werden die Entschädigung und der Spesenersatz von der
-zuständigen Einwohnergemeinde getragen. Als vermögenslos gilt eine
-Person, deren Reinvermögen weniger als Fr. 25 000.– beträgt.
+Bei Vermögenslosigkeit oder Fehlen von unterstützungspflichtigen Dritten werden die Entschädigung und der Spesenersatz von der zuständigen
+Einwohnergemeinde getragen. Als vermögenslos gilt eine Person, deren
+Reinvermögen weniger als Fr. 25 000.– beträgt.
 4
 
-Bei Schlussberichten zufolge Tod der betreuten Person werden die
-Entschädigung und der Spesenersatz dem Nachlassvermögen belastet,
-soweit dieses ausreicht. Die restlichen Kosten trägt die zuständige
+Bei Schlussberichten zufolge Tod der betreuten Person werden die Entschädigung und der Spesenersatz dem Nachlassvermögen belastet, soweit dieses ausreicht. Die restlichen Kosten trägt die zuständige
 Einwohnergemeinde.
 5
 
 Private Mandatsträger können auf eine Entschädigung zu Gunsten des
-Vermögens der betreuten Person verzichten. Der Verzicht ist bei
-Abnahme des Rechenschaftsberichtes ausdrücklich der Kindes- und
-Erwachsenenschutzbehörde mitzuteilen.
+Vermögens der betreuten Person verzichten. Der Verzicht ist bei Abnahme des Rechenschaftsberichtes ausdrücklich der Kindes- und Erwachsenenschutzbehörde mitzuteilen.
 6
 
 Die Kindes- und Erwachsenenbehörde kann in einem Reglement die
 Entschädigung und den Spesenersatz näher regeln.
+
+4
+
+211.611
 Art. 5
 
 Bemessung der Entschädigung
@@ -248,39 +209,22 @@ Bemessung der Entschädigung
 1
 
 Die Entschädigung richtet sich nach dem Umfang und der Komplexität
-der Aufgaben, die den Beiständinnen und Beiständen durch das
-eidgenössische oder kantonale Recht sowie durch die Kindes- und
-Erwachsenenschutzbehörde zugewiesen werden.
+der Aufgaben, die den Beiständinnen und Beiständen durch das eidgenössische oder kantonale Recht sowie durch die Kindes- und Erwachsenenschutzbehörde zugewiesen werden.
 2
 
 Bemühungen, die nicht zu den eigentlichen Aufgaben der Beiständinnen
-oder Beistände gehören, jedoch notwendig sind, können separat
-entschädigt werden.
+oder Beistände gehören, jedoch notwendig sind, können separat entschädigt werden.
 3
 
-Solche Bemühungen sind vorgängig
-Erwachsenenschutzbehörde zu vereinbaren.
-
-4
-
-mit
-
-der
-
-Kindes-
-
-und
-
-211.611
+Solche Bemühungen sind vorgängig mit der Kindes- und Erwachsenenschutzbehörde zu vereinbaren.
 Art. 6
 
 Höhe der Entschädigung und des Spesenersatzes
 
 1
 
-Die Entschädigung der Beiständin oder des Beistandes für die
-Mandatsführung beträgt mindestens Fr. 350.–, jedoch höchstens Fr.
-5 000.– pro Jahr.
+Die Entschädigung der Beiständin oder des Beistandes für die Mandatsführung beträgt mindestens Fr. 350.–, jedoch höchstens Fr. 5 000.– pro
+Jahr.
 2
 
 Ausnahmsweise kann eine höhere Entschädigung festgelegt werden,
@@ -288,15 +232,11 @@ wenn sehr umfangreiche, komplexe oder spezielle Aufgaben übertragen
 wurden.
 3
 
-Fahrspesen werden zusätzlich mit einer jährlichen Pauschale im
-Betrage von Fr. 100.– bis maximal Fr. 300.–, je nach Aufwand,
-abgegolten. Höhere Fahrspesen sind gesamthaft detailliert auszuweisen.
+Fahrspesen werden zusätzlich mit einer jährlichen Pauschale im Betrage von Fr. 100.– bis maximal Fr. 300.–, je nach Aufwand, abgegolten.
+Höhere Fahrspesen sind gesamthaft detailliert auszuweisen.
 4
 
-Für die Barauslagen wie Porti, Telefon usw. kann anstelle einer
-detaillierten Abrechnung eine Jahrespauschale von in der Regel Fr. 200.–
-bezogen werden. Höhere Barauslagen sind gesamthaft detailliert
-auszuweisen.
+Für die Barauslagen wie Porti, Telefon usw. kann anstelle einer detaillierten Abrechnung eine Jahrespauschale von in der Regel Fr. 200.– bezogen werden. Höhere Barauslagen sind gesamthaft detailliert auszuweisen.
 Art. 7
 
 Entschädigung von privaten Fachpersonen
@@ -309,11 +249,13 @@ gemäss Art. 6 dieser Ausführungsbestimmungen.
 2
 
 Sind mit der Mandatsführung Aufgaben verbunden, die spezifische
-Fachkenntnisse voraussetzen und sich nicht mit den Aufgaben der
-Beiständin oder des Beistandes decken, kann die Entschädigung gemäss
+Fachkenntnisse voraussetzen und sich nicht mit den Aufgaben der Beiständin oder des Beistandes decken, kann die Entschädigung gemäss
 detaillierten Honorarnoten nach Ermessen festgesetzt werden. Soweit
-vorhanden sind die unteren Tarife des jeweiligen Berufsverbundes
-heranzuziehen.
+vorhanden sind die unteren Tarife des jeweiligen Berufsverbundes heranzuziehen.
+
+5
+
+211.611
 4. Schluss- und Übergangsbestimmungen
 Art. 8
 
@@ -322,29 +264,13 @@ Art. 8
 1
 
 Die kommunalen Vormundschaftsbehörden übergeben die Akten der
-hängigen Fälle bis spätestens 31. Dezember 2012 der Kindes- und
-Erwachsenenschutzbehörde gemäss deren Anweisungen.
+hängigen Fälle bis spätestens 31. Dezember 2012 der Kindes- und Erwachsenenschutzbehörde gemäss deren Anweisungen.
 2
 
-Die
-Akten
-der
-abgeschlossenen
-Fälle
-behalten
-die
-Vormundschaftsbehörden in den Gemeindearchiven. Die Akten sind
-mindestens
-10 Jahre
-zuhanden
-der
-Kindesund
-Erwachsenenschutzbehörde aufzubewahren. Danach sind die Akten vor
-einer allfälligen Vernichtung dem Staatsarchiv anzubieten; dieses nimmt
-allenfalls Rücksprache mit der Kindes- und Erwachsenenschutzbehörde.
-5
-
-211.611
+Die Akten der abgeschlossenen Fälle behalten die Vormundschaftsbehörden in den Gemeindearchiven. Die Akten sind mindestens 10 Jahre
+zuhanden der Kindes- und Erwachsenenschutzbehörde aufzubewahren.
+Danach sind die Akten vor einer allfälligen Vernichtung dem Staatsarchiv
+anzubieten; dieses nimmt allenfalls Rücksprache mit der Kindes- und Erwachsenenschutzbehörde.
 Art. 9
 
 Entschädigungen und Spesenersatz
@@ -353,23 +279,29 @@ Entschädigungen und Spesenersatz
 
 Wird die Entschädigung und der Spesenersatz der Beiständinnen und
 der Beistände noch von der zuständigen Vormundschaftsbehörde bis
-31. Dezember 2012 festgelegt, wendet sie für die gesamte
-Entschädigungsperiode das betreffende kommunale Gebührenreglement
-an.
+31. Dezember 2012 festgelegt, wendet sie für die gesamte Entschädigungsperiode das betreffende kommunale Gebührenreglement an.
 2
 
 Wird die Entschädigung und der Spesenersatz der Beiständinnen und
-der Beistände von der Kindes- und Erwachsenenschutzbehörde
-festgelegt, wendet sie für die Bemühungen bis 31. Dezember 2012 das
-betreffende kommunale Gebührenreglement an, für die Bemühungen ab
-1. Januar 2013 die vorliegenden Ausführungsbestimmungen.
+der Beistände von der Kindes- und Erwachsenenschutzbehörde festgelegt, wendet sie für die Bemühungen bis 31. Dezember 2012 das betreffende kommunale Gebührenreglement an, für die Bemühungen ab 1. Januar 2013 die vorliegenden Ausführungsbestimmungen.
 Art. 10
 1
 
+7)
+
+6
+
 Aufhebung und Änderung bisherigen Rechts
 
-...6)
+...7)
 
+Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2012, 48 konsultiert werden. Mit diesen Ausführungsbestimmungen werden die Ausführungsbestimmungen zum Bundesgesetz über internationaleKindesentführung und die Haager Übereinkommen zum Schutz von
+Kindern- und Erwachsenen vom 1. Juli 2009 (OGS 2009, 35, OGS 2010, 86 Ziff. 5)
+und Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung vom
+16. Dezember 1980 (OGS 1980, 65, OGS 1986, 21, OGS 2007, 26 und 35, OGS
+2010, 86 Ziff. 12) aufgehoben
+
+211.611
 Art. 11
 
 Inkrafttreten
@@ -382,28 +314,11 @@ Kraft.
 
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2012, 48
+geändert durch:
+- Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016,
+11)
 
-6
-
-6
-
-Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen
-nachgeführt und können unter OGS 2012, 48 konsultiert werden. Mit diesen
-Ausführungsbestimmungen
-werden
-die
-Ausführungsbestimmungen
-zum
-Bundesgesetz
-über
-internationaleKindesentführung
-und
-die
-Haager
-Übereinkommen zum Schutz von Kindern- und Erwachsenen vom 1. Juli 2009
-(OGS 2009, 35, OGS 2010, 86 Ziff. 5) und Ausführungsbestimmungen über die
-fürsorgerische Freiheitsentziehung vom 16. Dezember 1980 (OGS 1980, 65, OGS
-1986, 21, OGS 2007, 26 und 35, OGS 2010, 86 Ziff. 12) aufgehoben
+7
 
 211.611
 
@@ -419,16 +334,96 @@ Element
 Fundstelle
 
 12.06.2012
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 01.01.2013
-
-Erlass
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
 
 Erstfassung
+geändert
+aufgehoben
+geändert
+eingefügt
 
 OGS 2012, 48
+OGS 2016, 11
+OGS 2016, 11
+OGS 2016, 11
+OGS 2016, 11
 
-7
+02.02.2016
+02.02.2016
+
+15.03.2016
+15.03.2016
+
+geändert
+eingefügt
+
+OGS 2016, 11
+OGS 2016, 11
+
+02.02.2016
+
+15.03.2016
+
+eingefügt
+
+OGS 2016, 11
+
+02.02.2016
+
+15.03.2016
+
+eingefügt
+
+OGS 2016, 11
+
+02.02.2016
+
+15.03.2016
+
+eingefügt
+
+OGS 2016, 11
+
+02.02.2016
+02.02.2016
+
+15.03.2016
+15.03.2016
+
+Erlass
+Art. 1 Abs. 1, f.
+Art. 1 Abs. 1, g.
+Art. 1 Abs. 1, h.
+Art. 1 Abs. 1,
+h1.
+Art. 1 Abs. 1, i.
+Art. 1 Abs. 1,
+m1.
+Art. 1 Abs. 1,
+m2.
+Art. 1 Abs. 1,
+q1.
+Art. 1 Abs. 2,
+k1.
+Art. 1 Abs. 2, l.
+Art. 1 Abs. 2, l1.
+
+geändert
+eingefügt
+
+OGS 2016, 11
+OGS 2016, 11
+
+8
 
 211.611
 
@@ -444,13 +439,93 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1, f.
+Art. 1 Abs. 1, g.
+Art. 1 Abs. 1, h.
+Art. 1 Abs. 1,
+h1.
+Art. 1 Abs. 1, i.
+Art. 1 Abs. 1,
+m1.
+Art. 1 Abs. 1,
+m2.
+Art. 1 Abs. 1,
+q1.
+Art. 1 Abs. 2,
+k1.
+Art. 1 Abs. 2, l.
+Art. 1 Abs. 2, l1.
 
 12.06.2012
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 01.01.2013
+15.03.2016
+15.03.2016
+15.03.2016
+15.03.2016
 
 Erstfassung
+geändert
+aufgehoben
+geändert
+eingefügt
 
 OGS 2012, 48
+OGS 2016, 11
+OGS 2016, 11
+OGS 2016, 11
+OGS 2016, 11
 
-8
+02.02.2016
+02.02.2016
+
+15.03.2016
+15.03.2016
+
+geändert
+eingefügt
+
+OGS 2016, 11
+OGS 2016, 11
+
+02.02.2016
+
+15.03.2016
+
+eingefügt
+
+OGS 2016, 11
+
+02.02.2016
+
+15.03.2016
+
+eingefügt
+
+OGS 2016, 11
+
+02.02.2016
+
+15.03.2016
+
+eingefügt
+
+OGS 2016, 11
+
+02.02.2016
+02.02.2016
+
+15.03.2016
+15.03.2016
+
+geändert
+eingefügt
+
+OGS 2016, 11
+OGS 2016, 11
+
+9
