@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Legge federale del 17 dicembre 2004 sulla sorveglianza delle imprese di assicurazione (Legge sulla sorveglianza degli assicuratori, LSA)"
 short: "LSA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20160101-it-pdf-a.pdf"
+version: "2016-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20160315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20160315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla sorveglianza delle imprese di assicurazione
 961.01
 
 (Legge sulla sorveglianza degli assicuratori, LSA)
-del 17 dicembre 2004 (Stato 1° gennaio 2016)
+del 17 dicembre 2004 (Stato 15 marzo 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoverso 1, 98 capoverso 3, 117 capoverso 1 e 122 capoverso 1
@@ -273,8 +273,8 @@ praticare la riassicurazione nel corrispondente ramo assicurativo. Il Consiglio 
 
 4
 
-Nuovo testo giusta il n. 9 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
+Nuovo testo giusta il n. 9 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU
+2014 4073; FF 2013 5901).
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
@@ -1882,8 +1882,8 @@ Contenzioso giudiziario
 
 assicurazione o fra queste e gli assicurati.
 2 e 3 …72
-
 67
+
 68
 69
 70
@@ -1891,7 +1891,8 @@ assicurazione o fra queste e gli assicurati.
 72
 
 Abrogato dal n. 15 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
-effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445). Correzione della Commissione
+di redazione dell’AF pubblicata il 15 mar. 2016 (RU 2016 921).
 RS 832.12
 Introdotto dal n. 3 dell’all. alla LF del 26 set. 2014 sulla vigilanza sull’assicurazione
 malattie, in vigore dal 1° gen. 2016 (RU 2015 5137; FF 2012 1623).

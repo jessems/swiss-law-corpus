@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d'assurance (Loi sur la surveillance des assurances, LSA)"
 short: "LSA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20160101-fr-pdf-a.pdf"
+version: "2016-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20160315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20160315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la surveillance des entreprises d’assurance
 961.01
 
 (Loi sur la surveillance des assurances, LSA)
-du 17 décembre 2004 (Etat le 1er janvier 2016)
+du 17 décembre 2004 (Etat le 15 mars 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 82, al. 1, 98, al. 3, 117, al. 1, et 122, al. 1, de la Constitution1,
@@ -141,9 +141,9 @@ Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juil
 Nouvelle teneur selon le ch. 18 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
-Nouvelle expression selon le ch. 18 de l’annexe à la L du 22 juin 2007 sur la
-surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207
-5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. 18 de l’annexe à la L du 22 juin 2007 sur la surveillance
+des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
 
 L sur la surveillance des assurances
 
@@ -231,9 +231,8 @@ p.
 
 les bilans et les comptes de profits et pertes prévisionnels, pour les trois premiers exercices annuels;
 
-Abrogée par le ch. 9 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), avec effet au
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Abrogée par le ch. 9 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
+(RO 2014 4073; FF 2013 6147).
 
 3
 
@@ -1953,6 +1952,7 @@ administrative69.
 
 64
 65
+
 66
 67
 68
@@ -1961,7 +1961,8 @@ administrative69.
 Introduit par le ch. 15 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
 financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 Abrogé par le ch. 15 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235). Erratum de la
+CdR de l’Ass. féd. du 17 fév. 2016, publiée le 15 mars 2016 (RO 2016 921).
 RS 832.12
 Introduit par le ch. 3 de l’annexe à la L du 26 sept. 2014 sur la surveillance de
 l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
@@ -2045,8 +2046,8 @@ niaire quiconque, intentionnellement:
 
 28
 
-Abrogés par le ch. II 31 de l’annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Abrogés par le ch. II 31 de l’annexe 1 au code de procédure civile du 19 déc. 2008, avec
+effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 Nouvelle teneur selon le ch. 18 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
@@ -2221,8 +2222,8 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [RS 10 286; RO 1978 1836, 1992 2363, 1993 3209, 1995 1227]
 [RS 10 293; RO 1978 1836, 1992 288 2363, 1993 3211, 1995 1227]
 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
-ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe
-ch. 28, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12]
+ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
+2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12]
 [RO 1992 2363, 1993 3247]
 [RO 1993 3221, 2004 1677]
 Les mod. peuvent être consultées au RO 2005 5269.
