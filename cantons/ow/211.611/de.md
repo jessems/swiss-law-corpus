@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.611"
 title: "Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.611/versions/100/show_as_json"
+version: "2016-03-15"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.611/versions/1054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13878"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 12.06.2012 (Stand 01.01.2013)
+vom 12.06.2012 (Stand 15.03.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -32,19 +32,23 @@ beschliesst:
 - c. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
 - d. Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
 - e. Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
-- f. Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2 ZGB);
-- g. Übertragung der elterlichen Sorge an den anderen Elternteil (Art. 298 Abs. 3 ZGB);
-- h. Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 ZGB);
-- i. Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 ZGB);
-- j. Erteilung der Bewilligung zur Aufnahme eines Pflegekindes zum Zweck der späteren Adoption und Ausübung der Pflegekinderaufsicht (Art. 316 Abs. 1bis ZGB, Art. 2 Abs. 2 AdoV[^3]);
+- f. \* Zuteilung der elterlichen Sorge an den anderen Elternteil (Art. 297 Abs. 2 und 298b Abs. 4 ZGB);
+- g. \* …
+- h. \* Feststellung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 und 2 ZGB);
+- h1. \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52bis Abs. 3 AHVV[^3]).
+- i. \* Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 308 Abs. 2 ZGB);
+- j. Erteilung der Bewilligung zur Aufnahme eines Pflegekindes zum Zweck der späteren Adoption und Ausübung der Pflegekinderaufsicht (Art. 316 Abs. 1bis ZGB, Art. 2 Abs. 2 AdoV[^4]);
 - k. Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
 - l. Entgegennahme des Kindsvermögensinventars nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
 - m. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
+- m1. \* Entscheide über Zuständigkeitsfragen (Art. 442 und 444 ZGB);
+- m2. \* Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
 - n. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB);
 - o. Mitteilung an die zuständige Einwohnerkontrolle über die Zuteilung der elterlichen Sorge und Bevormundung von Kindern;
 - p. Mitteilung der Ernennung des Beistandes an das Betreibungsamt (Art. 68c SchKG);
 - q. Prüfung der Rechnung und des Berichts (Art. 415 und 425 ZGB);
-- r. Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches[^4]).
+- q1. \* Anordnung von vorsorglichen und superprovisorischen Massnahmen (Art. 445 ZGB);
+- r. Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches[^5]).
 
 <sup>2</sup> In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des Erwachsenenschutzes:
 
@@ -59,8 +63,10 @@ beschliesst:
 - i. Information über das Bestehen einer Massnahme des Erwachsenenschutzes und Gewähren des Akteneinsichtsrechts (Art. 451 Abs. 2 und 449b ZGB);
 - j. Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit an die Schuldner (Art. 452 Abs. 2 ZGB);
 - k. Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB);
-- l. Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-- m. Mitteilung der Vermögensverwaltung durch einen Beistand oder eine vorsorgebeauftragte Person an das Betreibungsamt (Art. 68d SchKG[^5]);
+- k1. \* Entscheide über Zuständigkeitsfragen (Art. 442 und 444 ZGB);
+- l. \* Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
+- l1. \* Anordnung von vorsorglichen und superprovisorischen Massnahmen (Art. 445 ZGB);
+- m. Mitteilung der Vermögensverwaltung durch einen Beistand oder eine vorsorgebeauftragte Person an das Betreibungsamt (Art. 68d SchKG[^6]);
 - n. Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches).
 
 ###### Art. 2 Erweiterung des Spruchkörpers
@@ -132,7 +138,7 @@ beschliesst:
 
 ###### Art. 10 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> ...[^7]
 
 ###### Art. 11 Inkrafttreten
 
@@ -142,6 +148,10 @@ beschliesst:
 
 Ursprüngliche Fundstelle: OGS 2012, 48
 
+geändert durch:
+
+- Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016, 11)
+
 OGS 2012, 48
 
 # Änderungstabelle - Nach Beschluss
@@ -149,16 +159,39 @@ OGS 2012, 48
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 12.06.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 48 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, f. | geändert | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, g. | aufgehoben | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, h. | geändert | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, h1. | eingefügt | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, i. | geändert | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, m1. | eingefügt | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, m2. | eingefügt | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 1, q1. | eingefügt | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, k1. | eingefügt | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, l. | geändert | OGS 2016, 11 |
+| 02.02.2016 | 15.03.2016 | Art. 1 Abs. 2, l1. | eingefügt | OGS 2016, 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.06.2012 | 01.01.2013 | Erstfassung | OGS 2012, 48 |
+| Art. 1 Abs. 1, f. | 02.02.2016 | 15.03.2016 | geändert | OGS 2016, 11 |
+| Art. 1 Abs. 1, g. | 02.02.2016 | 15.03.2016 | aufgehoben | OGS 2016, 11 |
+| Art. 1 Abs. 1, h. | 02.02.2016 | 15.03.2016 | geändert | OGS 2016, 11 |
+| Art. 1 Abs. 1, h1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 1 Abs. 1, i. | 02.02.2016 | 15.03.2016 | geändert | OGS 2016, 11 |
+| Art. 1 Abs. 1, m1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 1 Abs. 1, m2. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 1 Abs. 1, q1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 1 Abs. 2, k1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
+| Art. 1 Abs. 2, l. | 02.02.2016 | 15.03.2016 | geändert | OGS 2016, 11 |
+| Art. 1 Abs. 2, l1. | 02.02.2016 | 15.03.2016 | eingefügt | OGS 2016, 11 |
 
 [^1]: GDB 211.61
 [^2]: SR 210
-[^3]: SR 211.221.36
-[^4]: SR 311.0
-[^5]: SR 281.1
-[^6]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2012, 48 konsultiert werden. Mit diesen Ausführungsbestimmungen werden die Ausführungsbestimmungen zum Bundesgesetz über internationaleKindesentführung und die Haager Übereinkommen zum Schutz von Kindern- und Erwachsenen vom 1. Juli 2009 (OGS 2009, 35, OGS 2010, 86 Ziff. 5) und Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung vom 16. Dezember 1980 (OGS 1980, 65, OGS 1986, 21, OGS 2007, 26 und 35, OGS 2010, 86 Ziff. 12) aufgehoben
+[^3]: SR 831.101
+[^4]: SR 211.221.36
+[^5]: SR 311.0
+[^6]: SR 281.1
+[^7]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2012, 48 konsultiert werden. Mit diesen Ausführungsbestimmungen werden die Ausführungsbestimmungen zum Bundesgesetz über internationaleKindesentführung und die Haager Übereinkommen zum Schutz von Kindern- und Erwachsenen vom 1. Juli 2009 (OGS 2009, 35, OGS 2010, 86 Ziff. 5) und Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung vom 16. Dezember 1980 (OGS 1980, 65, OGS 1986, 21, OGS 2007, 26 und 35, OGS 2010, 86 Ziff. 12) aufgehoben
