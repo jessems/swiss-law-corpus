@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI)"
 short: "ONI"
 lang: "it"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20160215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20160215-it-pdf-a.pdf"
+version: "2016-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20160315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20160315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione nelle acque svizzere
 747.201.1
 
 (Ordinanza sulla navigazione interna, ONI)1
-dell’8 novembre 1978 (Stato 15 febbraio 2016)
+dell’8 novembre 1978 (Stato 15 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24b capoversi 5 e 6 e l’articolo 56 della legge federale
@@ -114,7 +114,7 @@ Direttiva 2013/53/UE del Parlamento europeo e del Consiglio, del 20 novembre 201
 relativa alle imbarcazioni da diporto e alle moto d’acqua e che abroga la direttiva
 94/25/CE, GU L 354, del 28.12.2013, pag. 90.
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -126,8 +126,7 @@ che è allestito ed equipaggiato in modo che sia possibile abitarvi a bordo
 in modo permanente, che è abitato e che staziona in un luogo da più di
 due mesi consecutivi o che in questo periodo di tempo torna sempre allo
 stesso luogo di stazionamento,
-18.12 il termine «moto d’acqua» indica un natante secondo l’articolo 3 numero 3 della direttiva UE sulle imbarcazioni da diporto; ai sensi della presente ordinanza le moto d’acqua sono considerate imbarcazioni da
-diporto (altri termini con lo stesso significato: acqua-scooter o jet-bike),
+18.12 il termine «moto d’acqua» indica un natante secondo l’articolo 3 numero 3 della direttiva UE sulle imbarcazioni da diporto; ai sensi della presente ordinanza le moto d’acqua sono considerate imbarcazioni da diporto (altri termini con lo stesso significato: acqua-scooter o jet-bike),
 19. il termine «natante da noleggio» indica un natante che il suo proprietario presta a titolo temporaneo e contro rimunerazione a persone terze
 che lo conducono loro stesse,
 20. il termine «imbarcazione da spiaggia» indica un canotto gonfiabile o un
@@ -219,7 +218,7 @@ RS 741.201.3
 Introdotto dal n. I dell’O del 18 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3221).
 Introdotto dal n. I dell’O del 18 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3221).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -332,7 +331,7 @@ Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 20
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 5
 
@@ -467,7 +466,7 @@ essere avvertita senza indugio la polizia.
 
 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 14
 
@@ -606,7 +605,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 Nuova espr. giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261). Di detta mod. é tenuto conto in tutto il presente testo.
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 18a47
 
@@ -617,10 +616,10 @@ Generi di fanali
 1 I fanali d’albero devono emettere una luce bianca visibile dal davanti su un arco
 
 d’orizzonte di 225°, vale a dire di 112° 30’ su ogni lato. I fanali di prua sono equiparati ai fanali d’albero.
-2 I fanali laterali sono costituiti da una luce verde a tribordo e una luce rossa a
+2 I fanali laterali sono costituiti da una luce verde a tribordo e una luce rossa a babor-
 
-babordo. Ciascuno è visibile dal davanti, sul lato corrispondente, su un arco
-d’orizzonte di 112° 30’.
+do. Ciascuno è visibile dal davanti, sul lato corrispondente, su un arco d’orizzonte di
+112° 30’.
 3 Un fanale laterale combinato è un fanale che comprende entrambe le luci dei fanali
 
 laterali.
@@ -660,17 +659,18 @@ o il fanale visibile per tutto l’orizzonte può essere collocato lateralmente 
 natante, qualora non sia possibile collocarlo lungo lo stesso. In questo caso un fanale
 laterale combinato deve essere collocato lungo l’asse del natante o il più vicino
 possibile all’asse lungo il quale è montato il fanale d’albero o il fanale visibile per
-tutto l’orizzonte, collocato lateralmente.
+tutto l’orizzonte, collocato lateralmente.49
 8 Tranne che sulle imbarcazioni sportive e da diporto, il fanale di poppa deve essere
 
 collocato lungo l’asse del natante.
-
 47
 48
+49
 
 Introdotto dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
 del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
+La correzione del 15 mar. 2016 concerne soltanto il testo francese (RU 2016 919).
 
 11
 
@@ -681,7 +681,7 @@ Navigazione
 9 Sulle imbarcazioni sportive e da diporto il fanale di poppa deve essere collocato il
 
 più possibile a poppa.
-Art. 1949
+Art. 1950
 
 Portata e intensità dei fanali
 
@@ -727,12 +727,11 @@ a.
 
 b.
 
-2 miglia nautiche (ca. 3,70 km) per i fanali d’albero, i fanali di poppa e i
-fanali bianchi visibili per tutto l’orizzonte;
+2 miglia nautiche (ca. 3,70 km) per i fanali d’albero, i fanali di poppa e i fanali bianchi visibili per tutto l’orizzonte;
 
 c.
 
-1 miglio nautico per il settore di babordo e di tribordo del fanale d’albero tricolore e 2 miglia nautiche per il settore del fanale di poppa.50
+1 miglio nautico per il settore di babordo e di tribordo del fanale d’albero tricolore e 2 miglia nautiche per il settore del fanale di poppa.51
 
 5 La portata minima dei fanali sulle imbarcazioni sportive e da diporto con lunghezza
 
@@ -750,8 +749,8 @@ b.
 dello scafo uguale o superiore a 20 m è di:
 a.
 
-49
 50
+51
 
 12
 
@@ -761,7 +760,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Introdotto dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
 del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 b.
 
@@ -795,7 +794,7 @@ Segnali a vista non ammessi
 in condizioni diverse da quelle prescritte o ammesse.
 2 Per determinati scopi, l’Ufficio federale dei trasporti (UFT) può autorizzare altri
 
-segnali a vista.51
+segnali a vista.52
 Art. 22
 
 Fanali di soccorso
@@ -815,7 +814,7 @@ Lampade e riflettori
 
 È vietato fare uso di lampade e di riflettori:
 
-51
+52
 
 a.
 
@@ -831,7 +830,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 13
 
 747.201.1
-Art. 2452
+Art. 2453
 
 Navigazione
 
@@ -900,7 +899,7 @@ su imbarcazioni sportive e da diporto la cui lunghezza dello scafo non supera
 7 m e la cui velocità al suolo non supera 7 nodi (ca. 13 km/h), sempreché
 questi dati siano iscritti nella licenza di navigazione.
 
-Art. 2553
+Art. 2554
 
 Natanti senza motore
 
@@ -912,8 +911,8 @@ a remi questo fanale può essere anche a luce lampeggiante (art. 2 cpv. 1 lett. 
 
 portano:
 
-52
 53
+54
 
 14
 
@@ -930,7 +929,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 c.
 
@@ -956,11 +955,11 @@ Battelli in stazionamento
 1 Di notte, i battelli in stazionamento, ad eccezione di quelli che sono ormeggiati a
 
 riva o in un luogo di stazionamento ufficialmente autorizzato, devono portare un
-fanale ordinario a luce bianca, visibile per tutto l’orizzonte54.55
+fanale ordinario a luce bianca, visibile per tutto l’orizzonte55.56
 2 Quando la sicurezza della navigazione lo esige, gli impianti galleggianti devono
 
 essere illuminati in modo tale da poter riconoscere i loro contorni.
-Art. 2756
+Art. 2757
 
 Battelli con precedenza
 
@@ -987,13 +986,13 @@ Protezione contro il moto ondoso
 I natanti destinati a compiti speciali (misurazioni, ricerche idrologiche e azioni di
 salvataggio) che devono essere protetti dal moto ondoso possono portare, previo
 accordo con le autorità competenti:
-a.57 di notte, oltre ai fanali prescritti, un fanale ordinario a luce rossa, visibile per
+a.58 di notte, oltre ai fanali prescritti, un fanale ordinario a luce rossa, visibile per
 tutto l’orizzonte, e un fanale ordinario a luce bianca, visibile per tutto
 l’orizzonte e disposto circa un metro al di sotto del primo;
-54
 55
 56
 57
+58
 
 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
 4351). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -1020,7 +1019,7 @@ Ancoraggi pericolosi
 1 I natanti, quando sono ancorati in maniera di mettere in pericolo la navigazione
 
 devono portare:
-a.58 di notte due fanali ordinari a luce bianca, visibili da ogni lato e disposti l’uno
+a.59 di notte due fanali ordinari a luce bianca, visibili da ogni lato e disposti l’uno
 al di sopra dell’altro a un intervallo di almeno 1 m;
 b.
 
@@ -1028,16 +1027,16 @@ di giorno due bandiere bianche sovrapposte.
 
 2 Qualora la sicurezza della navigazione lo richieda, l’ancora è inoltre segnalata di
 
-notte con fanali ordinari a luce bianca, visibili da ogni lato, di giorno con corpi galleggianti gialli.59
+notte con fanali ordinari a luce bianca, visibili da ogni lato, di giorno con corpi galleggianti gialli.60
 Art. 30
 
-Battelli dell’esercito, della polizia e dei servizi ausiliari60
+Battelli dell’esercito, della polizia e dei servizi ausiliari61
 
 1 I battelli dell’esercito e della polizia possono portare uno o più fanali a luce inter-
 
 mittente blu, visibili da tutti i lati, quando svolgono interventi urgenti. Previa autorizzazione delle autorità competenti, anche i battelli dell’amministrazione delle
 dogane, dei pompieri, dei servizi per la lotta contro l’inquinamento e dei servizi di
-salvataggio possono portare siffatti fanali durante gli interventi urgenti.61
+salvataggio possono portare siffatti fanali durante gli interventi urgenti.62
 2 Se un battello della polizia o dei servizi di sorveglianza di frontiera o di vigilanza
 
 sulla pesca intende entrare in comunicazione con un altro natante, esso deve esporre
@@ -1045,18 +1044,18 @@ la bandiera corrispondente alla lettera «K» del codice internazionale dei segn
 (metà lato asta di colore giallo, l’altra metà blu).
 Art. 31
 
-Imbarcazioni da pesca al lavoro62
+Imbarcazioni da pesca al lavoro63
 
 1 Le imbarcazioni dei pescatori professionisti portano durante la posa e il ritiro delle
 
 reti:
 
-58
 59
 60
 61
 62
 63
+64
 
 16
 
@@ -1066,7 +1065,7 @@ di notte, un fanale ordinario a luce gialla visibile per tutto l’orizzonte;
 
 b.
 
-di giorno, un pallone giallo.63
+di giorno, un pallone giallo.64
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
@@ -1081,7 +1080,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -1095,13 +1094,13 @@ Segnalazione durante le immersioni
 1 Durante le immersioni che si svolgono da riva dev’essere mostrata una tavola con
 
 la lettera «A» del codice internazionale dei segnali (bandiera a due punte, con la
-metà lato asta bianca e l’altra metà blu).64
+metà lato asta bianca e l’altra metà blu).65
 2 In caso di immersioni svolte al largo la tavola di cui al capoverso 1 dovrà essere
 
-issata sull’imbarcazione ed essere ben visibile per tutto l’orizzonte65 i lati.66
+issata sull’imbarcazione ed essere ben visibile per tutto l’orizzonte66 i lati.67
 3 Di notte e in caso di scarsa visibilità la tavola di cui ai capoversi 1 e 2 deve essere
 
-illuminata in modo che sia ben visibile.67
+illuminata in modo che sia ben visibile.68
 
 24 Segnalazioni acustiche dei natanti
 Art. 33
@@ -1111,7 +1110,7 @@ Generalità
 1 I segnali acustici prescritti e quelli ammessi secondo l’allegato 3 devono essere
 
 emessi:
-a.68 dai battelli a motore, eccezione fatta per le imbarcazioni da diporto e per le
+a.69 dai battelli a motore, eccezione fatta per le imbarcazioni da diporto e per le
 imbarcazioni sportive, mediante sorgenti sonore azionate meccanicamente o
 elettricamente;
 b.
@@ -1131,11 +1130,11 @@ tro secondi. Esso può essere sostituito da colpi battuti su un oggetto metallic
 
 tore acustico a due suoni alternati oppure di una sirena. Previa autorizzazione dell’autorità competente, i medesimi apparecchi possono essere utilizzati dai natanti
 
-64
 65
 66
 67
 68
+69
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
@@ -1154,7 +1153,7 @@ Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 Navigazione
 
 dell’amministrazione delle dogane, dei pompieri, dei servizi per la lotta contro
-l’inquinamento e dei servizi di salvataggio durante gli interventi urgenti.69
+l’inquinamento e dei servizi di salvataggio durante gli interventi urgenti.70
 Art. 34
 
 Segnali acustici
@@ -1203,7 +1202,7 @@ Uso di segnali acustici
 1 È vietato emettere segnali acustici diversi da quelli previsti oppure di utilizzarli in
 
 condizioni diverse da quelle prescritte o ammesse.
-2 Per determinati scopi, l’UFT può autorizzare l’uso di altri segnali acustici.70
+2 Per determinati scopi, l’UFT può autorizzare l’uso di altri segnali acustici.71
 
 25 Segnalazione della via navigabile
 Art. 36
@@ -1229,8 +1228,8 @@ tavole A.1.
 natanti sono segnalati mediante boe gialle di forma sferica e da tavole indicanti la
 natura del divieto (A.2, A.3 oppure A.4).
 
-69
 70
+71
 
 18
 
@@ -1239,16 +1238,16 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
 3 Gli specchi d’acqua e i corridoi di lancio aperti al wake surf e allo sci nautico nelle
 
 zone rivierasche, sono segnalati mediante boe gialle di forma sferica e mediante
-tavole E.5 (all. 4 cifra I) collocate sulla riva.71 Le boe dei corridoi di lancio al largo
+tavole E.5 (all. 4 cifra I) collocate sulla riva.72 Le boe dei corridoi di lancio al largo
 hanno un diametro doppio delle altre; la parte superiore della boa sinistra, vista dal
-largo, è dipinta di rosso, quella della boa destra, di verde.72
+largo, è dipinta di rosso, quella della boa destra, di verde.73
 4 I passi navigabili per l’accesso ai porti ed alle foci dei fiumi e dei canali possono
 
 essere segnalati, visti dal largo, a sinistra mediante boe di color rosso di forma cilindrica, a destra mediante boe di color verde di forma conica, oppure ancora mediante
@@ -1258,7 +1257,7 @@ segnali fissi. Di notte, la segnalazione può essere costituita da fari a luce l
 A.12 oppure D.2.
 6 Se lungo la riva sono aperti corridoi di lancio per il kite surf, tali corridoi possono
 
-essere segnalati mediante tavole E.5ter (all. 4 cifra I) collocate sulla riva.73
+essere segnalati mediante tavole E.5ter (all. 4 cifra I) collocate sulla riva.74
 Art. 38
 
 Entrata dei porti e degli imbarcatoi
@@ -1277,15 +1276,15 @@ rossa. In più può essere collocato un faro di direzione a luce gialla.
 quelli menzionati ai capoversi 1 e 2, possono essere segnalati nella stessa maniera.
 4 I fari menzionati ai capoversi 1 e 2 possono essere a luce intermittente o cadenzata
 
-ad eccezione del faro di direzione.74
+ad eccezione del faro di direzione.75
 5 I luoghi in cui la balneazione è vietata (art. 77) possono essere segnalati mediante
-la tavola A.14 (all. 4).75
+la tavola A.14 (all. 4).76
 
-71
 72
 73
 74
 75
+76
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
@@ -1300,19 +1299,19 @@ Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 20
 19
 
 747.201.1
-Art. 3976
+Art. 3977
 
 Navigazione
 
 Segnali di riferimento
 
-1 Di notte o in caso di scarsa visibilità si possono emettere mediante impianto77 fisso
+1 Di notte o in caso di scarsa visibilità si possono emettere mediante impianto78 fisso
 
 i segnali acustici previsti nell’allegato 4 cifra II, oppure accendere i fari a luce intermittente di color giallo.
 2 Se la sicurezza della navigazione lo esige, i ponti, gli ostacoli alla navigazione e gli
 impianti per la navigazione devono essere segnalati dai rispettivi proprietari mediante riflettori radar fissi o galleggianti secondo l’allegato 4 cifra I lettera G.4.
 
-Art. 4078
+Art. 4079
 
 Segnali d’avviso di tempesta
 
@@ -1326,9 +1325,9 @@ presto possibile.
 to) viene emesso in caso di pericolo per l’avvicinarsi di venti con raffiche superiori a
 33 nodi (ca. 60 km/h), senza precisare l’ora.
 
-25a79 Incapacità di condurre80
+25a80 Incapacità di condurre81
 Art. 40a
-1 È considerato in ogni caso incapace di condurre81 per influsso alcolico (ebrietà)
+1 È considerato in ogni caso incapace di condurre82 per influsso alcolico (ebrietà)
 
 chiunque conduca un natante o partecipi alla sua conduzione se:
 a.
@@ -1344,12 +1343,12 @@ ha nell’organismo una quantità di alcol che determina una tale concentrazione
 gato a titolo professionale, partecipi alla sua conduzione o eserciti un servizio nautico a bordo se:
 a.
 
-76
 77
 78
 79
 80
 81
+82
 
 20
 
@@ -1369,7 +1368,7 @@ Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 b.
 
@@ -1427,7 +1426,7 @@ MDMA (metilendiossimetilamfetamina)
 
 per stabilire l’incapacità di condurre di una persona in grado di provare che assume
 una o più di queste sostanze su prescrizione medica.
-25b82 Controllo dellʼidoneità alla guida
+25b83 Controllo dellʼidoneità alla guida
 Art. 40b
 
 Analisi preliminari
@@ -1452,7 +1451,7 @@ non palesa indizi d’incapacità di condurre si rinuncia a ulteriori esami.
 polizia ha rinunciato all’impiego di un apparecchio per l’analisi preliminare, essa
 esegue un’analisi dell’alito.
 
-82
+83
 
 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
 
@@ -1481,11 +1480,11 @@ eventuali indicazioni del fabbricante dell’apparecchio.
 2000 il tasso alcolico dell’alito (mg/l) nel tasso alcolemico (g/kg).
 3 Per quanto concerne gli apparecchi utilizzati per eseguire le analisi dell’alito si
 
-applicano l’ordinanza del 15 febbraio 200683 sugli strumenti di misurazione e le
+applicano l’ordinanza del 15 febbraio 200684 sugli strumenti di misurazione e le
 pertinenti disposizioni di esecuzione del Dipartimento federale di giustizia e polizia.
 4 L’impiego degli apparecchi per l’esecuzione dell’analisi dell’alito è disciplinato
 
-dall’articolo 11 capoverso 3 dell’ordinanza del 28 marzo 200784 sul controllo della
+dall’articolo 11 capoverso 3 dell’ordinanza del 28 marzo 200785 sul controllo della
 circolazione stradale (OCCS).
 5 Per
 
@@ -1522,8 +1521,8 @@ Esame del sangue e delle urine
 
 a.
 
-83
 84
+85
 
 22
 
@@ -1534,7 +1533,7 @@ condotto un natante o ha partecipato alla sua conduzione,
 RS 941.210
 RS 741.013
 
-Navigazione interna. O
+O sulla navigazione interna
 
 2.
 3.
@@ -1607,7 +1606,7 @@ Navigazione
 
 vo del sangue e delle urine o la conferma di tale ordine devono essere accertati in un
 rapporto. I requisiti minimi riguardanti la forma e il contenuto del rapporto sono
-disciplinati per analogia secondo l’articolo 13 capoverso 3 OCCS85.
+disciplinati per analogia secondo l’articolo 13 capoverso 3 OCCS86.
 Art. 40f
 
 Prelievo del sangue e delle urine
@@ -1622,7 +1621,7 @@ un’adeguata sorveglianza sul prelievo effettuato.
 
 vocabili, messo in un imballaggio adatto al trasporto, conservato a bassa temperatura
 e inviato per l’esame, per la via più rapida, a un laboratorio riconosciuto secondo
-l’articolo 14 capoverso 3 OCCS86.
+l’articolo 14 capoverso 3 OCCS87.
 Art. 40g
 
 Esame medico
@@ -1632,7 +1631,7 @@ Esame medico
 esaminare se la persona interessata presenta indizi d’incapacità di condurre dovuti al
 consumo di alcol, stupefacenti o medicamenti, accertabili a livello medico. I requisiti
 minimi riguardanti la forma e il contenuto del rapporto sono disciplinati per analogia
-secondo l’articolo 15 capoverso 1 OCCS87.
+secondo l’articolo 15 capoverso 1 OCCS88.
 2 L’autorità competente può dispensare il medico dall’obbligo di effettuare un’analisi
 
 se la persona interessata non presenta, nel suo comportamento, alcun indizio rivelatore d’incapacità di condurre dovuta a una sostanza diversa dall’alcol.
@@ -1658,12 +1657,12 @@ su prescrizione medica, ma vi sono indizi d’incapacità di condurre.
 e dell’analisi chimico-tossicologica e motiva le proprie conclusioni.
 3 Il riconoscimento della qualità di perito è disciplinato secondo l’articolo 16 capo-
 
-verso 3 OCCS88.
+verso 3 OCCS89.
 
-85
 86
 87
 88
+89
 
 24
 
@@ -1672,7 +1671,7 @@ RS 741.013
 RS 741.013
 RS 741.013
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 40i
 
@@ -1701,7 +1700,7 @@ Procedura
 
 Le ulteriori esigenze concernenti la procedura per accertare l’incapacità di condurre
 nella navigazione a seguito dell’influsso di alcol, stupefacenti e medicamenti sono
-rette dalle disposizioni esecutive dell’OCCS89.
+rette dalle disposizioni esecutive dell’OCCS90.
 Art. 40k
 
 Diplomatici e persone con statuto analogo
@@ -1711,8 +1710,8 @@ un servizio nautico a bordo e che beneficiano di privilegi e immunità diplomati
 consolari non possono essere sottoposte, senza il loro consenso, a esami per
 l’accertamento dell’incapacità di condurre.
 
-25c90 Provvedimenti concernenti il divieto di esercitare un’attività
-nautica e il sequestro la licenza91 di condurre
+25c91 Provvedimenti concernenti il divieto di esercitare un’attività
+nautica e il sequestro la licenza92 di condurre
 Art. 40l
 
 Divieto di esercizio dell’attività nautica
@@ -1720,9 +1719,9 @@ Divieto di esercizio dell’attività nautica
 La polizia dispone il divieto di condurre natanti, di partecipare alla loro conduzione o
 di esercitare un servizio nautico a bordo se la persona controllata:
 
-89
 90
 91
+92
 
 a.
 
@@ -1816,11 +1815,11 @@ pericolo gli altri utenti della via navigabile.
 
 26
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-25d92 Periodo di revoca della licenza
+25d93 Periodo di revoca della licenza
 Art. 40p
 L’autorità amministrativa può stabilire la revoca della licenza di condurre natanti per
 i mesi da aprile a settembre.
@@ -1836,9 +1835,9 @@ ogni momento, ai suoi doveri nei confronti della navigazione. Egli esegue ogni
 manovra tempestivamente e in maniera da non generare confusione nelle proprie
 istruzioni.
 2 I cambiamenti di rotta e di velocità non devono creare pericolo di collisione.
-3 ...93
+3 ...94
 
-Art. 4294
+Art. 4295
 
 Regole speciali
 
@@ -1846,7 +1845,7 @@ I natanti di lunghezza inferiore a 2,50 m (art. 16 cpv. 2 lett. b), le imbarcazi
 spiaggia e altri natanti simili (art. 16 cpv. 2 lett. c) possono navigare esclusivamente
 nella zona rivierasca interna (150 m) o a una distanza massima di 150 m dai natanti
 che li accompagnano.
-Art. 42a95
+Art. 42a96
 
 Comportamento da seguire in caso di avvicinamento di battelli
 con precedenza
@@ -1862,10 +1861,10 @@ intermittente previsto all’articolo 30 capoverso 1 o che emettono i segnali ac
 menzionati all’articolo 33 capoverso 4. Se necessario, essi devono ridurre la loro
 velocità o fermarsi.
 
-92
 93
 94
 95
+96
 
 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
 Abrogato dal n. I dell’O del 15 gen. 2014, con effetto dal 15 feb. 2014 (RU 2014 261).
@@ -1878,7 +1877,7 @@ Introdotto dall’art. 56 n. 2 dell’O del 14 mar. 1994 sulla costruzione di ba
 27
 
 747.201.1
-Art. 4496
+Art. 4497
 
 Navigazione
 
@@ -1941,10 +1940,10 @@ Sorpasso di battelli a motore fra di loro
 
 1 Sempre che non goda di precedenza ai sensi dell’articolo 44, ogni battello a motore
 
-che ne sorpassa un altro si allontana dalla rotta di quest’ultimo.97
+che ne sorpassa un altro si allontana dalla rotta di quest’ultimo.98
 
-96
 97
+98
 
 28
 
@@ -1953,7 +1952,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -1982,7 +1981,7 @@ b.
 quando i battelli ricevono il vento dallo stesso lato, quello che è a sopravvento deve allontanarsi dalla rotta di quello che è a sottovento.
 
 Si considera lato da dove proviene il vento quello che si trova in posizione perpendicolare alla vela maestra convessa.
-Art. 4898
+Art. 4899
 
 Comportamento dei natanti tenuti ad allontanarsi
 
@@ -1994,9 +1993,9 @@ e di imbarcazioni dei pescatori professionisti che portano i segnali previsti
 all’articolo 31 capoverso 1, e una distanza di 200 m almeno se essi incrociano da
 poppavia imbarcazioni dei pescatori professionisti che portano i segnali previsti
 all’articolo 31 capoverso 1.
-2 Le distanze dai battelli con precedenza devono essere scelte in modo da non osta-
+2 Le distanze dai battelli con precedenza devono essere scelte in modo da non ostaco-
 
-colarli e non metterli in pericolo durante la navigazione.
+larli e non metterli in pericolo durante la navigazione.
 3 Per quanto possibile:
 
 a.
@@ -2014,7 +2013,7 @@ professionisti da poppavia.
 4 In caso di pericolo di collisione fanno comunque stato gli articoli 44 a 46 senza
 
 restrizioni.
-98
+99
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
@@ -2053,18 +2052,17 @@ Porti e imbarcatoi o scali
 
 che non si tratti di battelli con precedenza o di natanti in difficoltà. I battelli con
 precedenza o i natanti in difficoltà devono segnalare tempestivamente la loro entrata
-emettendo il segnale acustico «tre suoni prolungati».99
+emettendo il segnale acustico «tre suoni prolungati».100
 2 I natanti non devono ostacolare l’entrata o l’uscita da un porto. È perciò vietata la
 
 sosta in prossimità dell’imboccatura di un porto.
 3 I battelli con precedenza che vogliono approdare a un imbarcatoio o scalo oppure
 
 che si allontanano da questo non devono essere ostacolati. È vietato ormeggiare agli
-imbarcatoi o scali segnalati mediante la tavola A.9 completata dal cartello supplementare: «ad eccezione dei battelli in servizio regolare».100
+imbarcatoi o scali segnalati mediante la tavola A.9 completata dal cartello supplementare: «ad eccezione dei battelli in servizio regolare».101
 4 Le imbarcazioni dei pescatori professionisti sono esonerate dall’obbligo di osserva-
 
-re le disposizioni di cui ai capoversi 2 e 3 durante la posa ed il ritiro delle reti,
-sempreché la circolazione lo consenta e i battelli con precedenza non ne siano ostacolati.101
+re le disposizioni di cui ai capoversi 2 e 3 durante la posa ed il ritiro delle reti, sempreché la circolazione lo consenta e i battelli con precedenza non ne siano ostacolati.102
 Art. 53
 
 Navigazione in prossimità delle rive
@@ -2072,21 +2070,21 @@ Navigazione in prossimità delle rive
 1 Ad eccezione dei battelli in servizio regolare che circolano secondo l’orario ufficia-
 
 le, dei battelli della polizia, dell’Amministrazione delle dogane e delle forze di
-salvataggio, i battelli a motore non possono:102
-99
+salvataggio, i battelli a motore non possono:103
+100
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-100 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
-(RU 2015 4351).
 101 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-102 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
+102 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
+(RU 2015 4351).
+103 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
 
 30
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -2106,7 +2104,7 @@ oltre la zona rivierasca interna fino a 300 m sia dalla riva, sia dalle zone di 
 acquatiche situate davanti la stessa o dalle costruzioni erette nell’acqua.
 2 Il capoverso 1 lettera a non si applica:
 
-a.103 ai natanti a propulsione elettrica, sempreché la loro potenza non superi 2 kW;
+a.104 ai natanti a propulsione elettrica, sempreché la loro potenza non superi 2 kW;
 b.
 
 alle imbarcazioni dei pescatori professionisti al lavoro;
@@ -2114,11 +2112,11 @@ alle imbarcazioni dei pescatori professionisti al lavoro;
 c.
 
 alle imbarcazioni che praticano la pesca alla traina, se l’autorità competente
-ha concesso l’autorizzazione.104
+ha concesso l’autorizzazione.105
 
 3 È vietato navigare nelle zone di vegetazione acquatica (canneti, giuncheti e ninfee).
 
-Di regola, occorre tenere una distanza di almeno 25 m.105
+Di regola, occorre tenere una distanza di almeno 25 m.106
 4 L’autorità competente può limitare la velocità massima a 10 km/h alla sola zona
 
 rivierasca interna, quando:
@@ -2139,16 +2137,16 @@ Pratica dello sci nautico o impiego di altre attrezzature similari
 1 La pratica del wake surf, dello sci nautico, della tavola a vela, del kite surf o
 
 l’impiego di attrezzature gonfiabili rimorchiate o analoghe è autorizzata solamente di
-giorno e con buona visibilità, dalle ore 8 alle ore 21.106
+giorno e con buona visibilità, dalle ore 8 alle ore 21.107
 2 La pratica del wake surf, dello sci nautico o l’impiego di attrezzature analoghe è
 vietata nelle zone rivierasche al di fuori dei corridoi di lancio autorizzati ufficialmente e degli specchi d’acqua segnalati come luogo riservato esclusivamente a tale
-uso.107
+uso.108
 
-103
 104
 105
 106
 107
+108
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
@@ -2167,27 +2165,27 @@ Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 
 Navigazione
 
-2bis ...108
+2bis ...109
 2ter L’autorità competente può limitare la pratica del kite surf nelle zone rivierasche
 
-ai corridoi di lancio autorizzati ufficialmente e segnalati come tali.109
+ai corridoi di lancio autorizzati ufficialmente e segnalati come tali.110
 3 Il conduttore del natante rimorchiatore deve essere accompagnato da una persona
 
 incaricata di servire il cavo di traino dell’attrezzatura e di sorvegliare le persone
-trainate; tale persona deve essere idonea a svolgere questo compito.110
+trainate; tale persona deve essere idonea a svolgere questo compito.111
 4 Il natante rimorchiatore, lo sciatore nautico e le attrezzature rimorchiate devono
 
 mantenere una distanza di almeno 50 m dagli altri natanti e dai bagnanti. Il cavo di
-traino non deve essere elastico e non deve essere trainato a vuoto nell’acqua.111
-5 È vietato il traino simultaneo di più di due sciatori nautici o di attrezzature.112
+traino non deve essere elastico e non deve essere trainato a vuoto nell’acqua.112
+5 È vietato il traino simultaneo di più di due sciatori nautici o di attrezzature.113
 6 È parimenti vietato rimorchiare attrezzature per il volo (aquiloni, paracaduti ascen-
 
 sionali e dispositivi similari).
 7 Le persone che vengono trainate devono poter essere riprese sul natante rimorchia-
 
 tore. In tal caso il numero massimo di persone indicato nella licenza di navigazione
-non deve essere superato.113
-Art. 54a114
+non deve essere superato.114
+Art. 54a115
 
 Impiego di scooter da immersione
 
@@ -2210,7 +2208,7 @@ c.
 
 li impiegano nell’ambito di attività di ricerca.
 
-Art. 55115
+Art. 55116
 
 Navigazione in caso di scarsa visibilità
 
@@ -2218,7 +2216,6 @@ Navigazione in caso di scarsa visibilità
 
 devono adeguare la velocità alle circostanze esistenti. A questo proposito devono
 
-108
 109
 110
 111
@@ -2226,6 +2223,7 @@ devono adeguare la velocità alle circostanze esistenti. A questo proposito devo
 113
 114
 115
+116
 
 32
 
@@ -2243,7 +2241,7 @@ Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 20
 Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -2258,7 +2256,7 @@ porto o avvicinarsi alla riva.
 
 zione deve determinare se sussiste un pericolo di collisione. In tal caso, il conduttore
 deve prendere provvedimenti adeguati per evitare la collisione.
-5 Sui battelli e sui convogli nei quali la distanza tra posto di governo116 e prua supera
+5 Sui battelli e sui convogli nei quali la distanza tra posto di governo117 e prua supera
 
 i 15 m deve essere posta una vedetta a prora. Essa deve essere in grado di vedere o
 sentire il conduttore oppure di comunicare con il conduttore mediante un’adeguata
@@ -2266,7 +2264,7 @@ istallazione.
 6 In caso di navigazione a mezzo radar è possibile rinunciare alla vedetta di cui al
 
 capoverso 5.
-Art. 55a117
+Art. 55a118
 
 Uscita in caso di scarsa visibilità
 
@@ -2276,10 +2274,10 @@ installazioni per l’emissione dei segnali ottici e acustici prescritti.
 2 I natanti che escono in caso di scarsa visibilità adeguando la velocità alle condizio-
 
 ni di visibilità esistenti devono essere equipaggiati con una bussola oppure con un
-apparecchio Satnav o un apparecchio radar.118
+apparecchio Satnav o un apparecchio radar.119
 3 I natanti che navigano a mezzo radar, devono disporre almeno della seguente
 
-attrezzatura119 o per la navigazione:
+attrezzatura120 o per la navigazione:
 a.
 
 indicatore di velocità di virata di cui all’articolo 133 capoverso 1;
@@ -2305,20 +2303,20 @@ possono essere riconosciuti come equivalenti.
 
 qualunque momento in tutta sicurezza. Se necessario, è tenuto a frequentare un
 apposito corso di formazione.
-116
+117
 
 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
 4351).
-117 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
-118 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
+118 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
+119 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-119 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
+120 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
 4351). Di detta mod. é tenuto conto in tutto il presente testo.
 
 33
 
 747.201.1
-Art. 55b120
+Art. 55b121
 
 Navigazione
 
@@ -2327,14 +2325,14 @@ Navigazione a mezzo radar di battelli con precedenza
 I battelli con precedenza la cui lunghezza sul piano di galleggiamento è superiore a
 20 m e che circolano secondo un orario ufficiale, devono essere dotati di
 un’attrezzatura per la navigazione pronta all’uso di cui all’articolo 55a capoverso 3.
-Art. 56121
+Art. 56122
 
 Segnali acustici durante la navigazione in caso di scarsa visibilità
 
 In caso di scarsa visibilità, i battelli con precedenza emettono i segnali acustici «due
 suoni prolungati», gli altri natanti «un suono prolungato». Questi segnali vengono
 ripetuti almeno una volta al minuto.
-Art. 57122
+Art. 57123
 
 Impiego di apparecchi radar
 
@@ -2345,8 +2343,8 @@ all’ausilio di un radarista qualificato.
 2 Il conduttore o il radarista di un natante in navigazione radar deve essere titolare di
 
 un brevetto radar ufficiale o di un’autorizzazione ufficiale per la navigazione a
-mezzo radar.123
-Art. 57a124
+mezzo radar.124
+Art. 57a125
 
 Impiego del radiotelefono sul canale OUC 16
 
@@ -2358,7 +2356,7 @@ telefono pronto a ricevere e trasmettere sul canale OUC 16.
 per il servizio di salvataggio e la sicurezza della navigazione.
 3 Il rilascio della concessione di radiocomunicazione per l’esercizio del radiotelefono
 
-è retto dall’ordinanza del 9 marzo 2007125 sulla gestione delle frequenze e sulle
+è retto dall’ordinanza del 9 marzo 2007126 sulla gestione delle frequenze e sulle
 concessioni di radiocomunicazione.
 Art. 58
 
@@ -2367,12 +2365,12 @@ Natanti in difficoltà
 Per chiedere aiuto, un natante in difficoltà può utilizzare i seguenti mezzi di segnalazione:
 a.
 
-120
 121
 122
 123
 124
 125
+126
 
 34
 
@@ -2389,7 +2387,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
 RS 784.102.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 b.
 
@@ -2422,7 +2420,7 @@ Stazionamento
 1 I luoghi di stazionamento sono scelti in modo da non ostacolare la navigazione. È
 
 vietato stazionare nelle zone di vegetazione acquatica (canneti, giunchi e ninfee). Di
-regola, occorre tenere una distanza di almeno 25 m.126
+regola, occorre tenere una distanza di almeno 25 m.127
 2 I natanti in stazionamento devono essere ancorati o ormeggiati in maniera sicura,
 
 tenuto altresì conto del moto ondoso e del risucchio provocato dai natanti in navigazione. Essi devono poter seguire le variazioni del livello dell’acqua.
@@ -2432,10 +2430,10 @@ segnalati come tali.
 4 All’esterno dei luoghi di stazionamento autorizzati, i natanti possono restare anco-
 
 rati od ormeggiati per più di 24 ore soltanto se una persona si trova a bordo. Questa
-disposizione non è applicabile agli impianti galleggianti.127
+disposizione non è applicabile agli impianti galleggianti.128
 
 27 Disposizioni particolari per fiumi e canali
-Art. 60128
+Art. 60129
 
 Campo d’applicazione
 
@@ -2449,13 +2447,13 @@ Definizione
 Nel presente capitolo, il termine «a monte» significa la direzione verso la sorgente, il
 termine «a valle» quella verso la foce.
 
-126
+127
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-127 Introdotto dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
+128 Introdotto dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
 del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
-128 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+129 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
 35
@@ -2513,19 +2511,19 @@ Passaggio delle chiuse e delle relative rampe d’accesso
 I conduttori devono attenersi alle istruzioni che vengono loro impartite dal personale
 addetto alle chiuse ed alle rampe di passaggio, al fine di garantire la sicurezza della
 navigazione.
-Art. 66129
+Art. 66130
 
 Priorità dei battelli con precedenza
 
 I battelli con precedenza godono sempre di precedenza, e ciò in deroga agli articoli 63 capoversi 3 e 5 nonché 64 capoverso 1.
-129
+130
 
 36
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 67
 
@@ -2539,7 +2537,7 @@ devono tenersi lontani da quelli in discesa o in ascesa.
 2 Dai battelli con precedenza, dai battelli per il trasporto di merci e dai convogli
 
 occorre mantenere una distanza di almeno 200 m quando questi sono in discesa e di
-almeno 100 m quando sono in ascesa.130
+almeno 100 m quando sono in ascesa.131
 Art. 68
 
 Virare
@@ -2584,7 +2582,7 @@ rossa posta sull’altro lato.
 
 Qualora i segnali non possano essere applicati su un natante affondato, a causa della
 sua posizione, essi dovranno essere disposti in un altro modo appropriato.
-130
+131
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
@@ -2596,7 +2594,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Navigazione
 
 28 Disposizioni complementari
-281 Manifestazioni e trasporti sottoposti ad autorizzazione131
+281 Manifestazioni e trasporti sottoposti ad autorizzazione132
 Art. 72
 
 Manifestazioni nautiche
@@ -2606,7 +2604,7 @@ Manifestazioni nautiche
 ginare concentrazioni di natanti o intralciare la navigazione sono soggette ad autorizzazione dell’autorità competente.
 2 L’autorizzazione viene accordata soltanto:
 
-a.132 se la manifestazione non comporta grave pregiudizio per la navigazione, per
+a.133 se la manifestazione non comporta grave pregiudizio per la navigazione, per
 le acque, per la pesca o per l’ambiente, o se tale pregiudizio può essere evitato grazie a oneri e condizioni, e se è garantita la sicurezza dei partecipanti;
 b.
 
@@ -2617,7 +2615,7 @@ se sia stata conclusa la prescritta assicurazione sulla responsabilità civile.
 all’autorizzazione della manifestazione nautica l’autorità
 competente può autorizzare deroghe a certe disposizioni della presente ordinanza, a
 condizione che la sicurezza della navigazione non ne sia compromessa.
-Art. 73133
+Art. 73134
 
 Trasporti speciali
 
@@ -2634,7 +2632,7 @@ Trasporto di persone con battelli per il trasporto di merci
 autorizzazione dell’autorità competente.
 2 L’autorizzazione può essere accordata soltanto qualora:
 
-131
+132
 
 a.
 
@@ -2655,20 +2653,20 @@ sia stata stipulata l’assicurazione sulla responsabilità civile prescritta;
 
 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
 4351). Di detta mod. é tenuto conto in tutto il presente testo.
-132 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
+133 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
-133 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
+134 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 
 38
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-e.134 il conduttore sia titolare della licenza di condurre della categoria B. La licenza deve contenere la sottocategoria necessaria per la condotta del numero di
+e.135 il conduttore sia titolare della licenza di condurre della categoria B. La licenza deve contenere la sottocategoria necessaria per la condotta del numero di
 persone indicato sul battello per il trasporto di merci in questione.
-Art. 75135
+Art. 75136
 
 Trasporto di merci che possono inquinare le acque
 
@@ -2677,7 +2675,7 @@ Trasporto di merci che possono inquinare le acque
 merci che possono inquinare le acque:
 a.
 
-le merci pericolose secondo il RID136; oppure
+le merci pericolose secondo il RID137; oppure
 
 b.
 
@@ -2696,7 +2694,7 @@ b.
 
 chiatte da traghetto: trasporto di veicoli a motore e relativi rimorchi o di altri
 mezzi di trasporto conformemente alle prescrizioni dell’ordinanza del
-29 novembre 2002137 concernente il trasporto di merci pericolose su strada,
+29 novembre 2002138 concernente il trasporto di merci pericolose su strada,
 sulle tratte:
 1. Horgen–Meilen,
 2. Beckenried–Gersau.
@@ -2709,19 +2707,19 @@ si applicano per analogia i capitoli 1.3 e 1.4 RID.
 occorre attenersi alla parte 4 RID relativa all’utilizzazione degli imballaggi e delle
 cisterne.
 
-134
+135
 
 Introdotta dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
 del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
-135 Nuovo testo giusta il n. II 3 dell’all. 3 all’O del 31 ott. 2012 concernente il trasporto di
+136 Nuovo testo giusta il n. II 3 dell’all. 3 all’O del 31 ott. 2012 concernente il trasporto di
 merci pericolose per ferrovia e tramite impianti di trasporto a fune, in vigore dal 1° gen.
 2013 (RU 2012 6541).
-136 Il RID (appendice C alla Conv. del 9 mag. 1980 relativa ai trasporti internazionali ferroviari, COTIF; RS 0.742.403.12) non è pubblicato né nella RU né nella RS. Estratti
+137 Il RID (appendice C alla Conv. del 9 mag. 1980 relativa ai trasporti internazionali ferroviari, COTIF; RS 0.742.403.12) non è pubblicato né nella RU né nella RS. Estratti
 dell’allegato e delle sue modifiche possono essere richiesti all’Ufficio federale delle
 costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali, 3003 Berna,
 oppure direttamente all’Organizzazione intergovernativa per i trasporti internazionali per
 ferrovia (OTIF), www.otif.org
-137 RS 741.621
+138 RS 741.621
 
 39
 
@@ -2734,7 +2732,7 @@ Art. 76
 
 Pesca
 
-1 Le reti da pesca, le nasse e gli altri attrezzi per la pesca:138
+1 Le reti da pesca, le nasse e gli altri attrezzi per la pesca:139
 
 a.
 
@@ -2755,9 +2753,9 @@ degli imbarcatoi di battelli per passeggeri;
 
 b.
 
-nelle strettoie della via navigabile.139
+nelle strettoie della via navigabile.140
 
-Art. 77140
+Art. 77141
 
 Balneazione e immersioni
 
@@ -2771,7 +2769,7 @@ altre entrate di porti, se la navigazione ne risulta pregiudicata.
 carsi o avvicinarsi ad essi.
 3 Le immersioni subacquee sportive sono vietate:
 
-138
+139
 
 a.
 
@@ -2795,18 +2793,18 @@ entro un raggio di 100 m dai luoghi di stazionamento autorizzati ufficialmente d
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-139 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
+140 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-140 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
+141 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
 
 40
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-29141 Notifiche degli organi di polizia
+29142 Notifiche degli organi di polizia
 Art. 77a
 
 Denunce
@@ -2857,7 +2855,7 @@ la superficie velica, calcolata secondo l’allegato 12, supera i 15 m2.
 
 2 Il conduttore di un natante motorizzato deve avere compiuto gli anni 14.
 
-141
+142
 
 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
 
@@ -2868,7 +2866,7 @@ Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 20
 Navigazione
 
 311 Licenza di condurre
-Art. 79142
+Art. 79143
 
 Categorie di permessi
 
@@ -2896,11 +2894,11 @@ natanti di costruzione particolare
 
 1bis Le licenze della categoria B sono suddivise in sottocategorie. Queste sono rette
 
-dalle disposizioni dell’articolo 45 dell’ordinanza del 14 marzo 1994143 sulla costruzione dei battelli e dalle pertinenti disposizioni esecutive del Dipartimento federale
-dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC).144
+dalle disposizioni dell’articolo 45 dell’ordinanza del 14 marzo 1994144 sulla costruzione dei battelli e dalle pertinenti disposizioni esecutive del Dipartimento federale
+dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC).145
 2 Equivalenze da iscrivere nella licenza di condurre:
 
-a.145 la licenza della categoria B, comprese tutte le sottocategorie, è valido per
+a.146 la licenza della categoria B, comprese tutte le sottocategorie, è valido per
 condurre natanti della categoria A. Se la licenza della categoria B autorizza a
 condurre natanti di portata superiore a 60 passeggeri, essa è pure valida per
 condurre natanti della categoria C;
@@ -2912,7 +2910,7 @@ la licenza della categoria C è valido per condurre natanti della categoria A.
 
 di 12 passeggeri conformemente alla licenza di navigazione devono disporre, secondo il tipo di propulsione del natante, di una licenza di condurre della categoria A, D
 oppure E. In casi di dubbio, la categoria della licenza viene stabilita dall’autorità
-competente.146
+competente.147
 4 Il titolare di una licenza delle categorie A, B o C è autorizzato a condurre natanti a
 
 vela motorizzati con una superficie velica di più di 15 m2, nella misura in cui navighi
@@ -2922,11 +2920,11 @@ unicamente a motore.
 motorizzati con una potenza propulsiva di più di 6 kW, nella misura in cui navighi
 unicamente a vela.
 
-142
 143
 144
 145
 146
+147
 
 42
 
@@ -2940,9 +2938,9 @@ Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261).
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Art. 79a147
+Art. 79a148
 
 747.201.1
 
@@ -2951,7 +2949,8 @@ la navigazione a mezzo radar
 
 1 Il brevetto radar ufficiale vale per tutta la Svizzera, comprese le acque di confine,
 
-sempreché non vi siano prescrizioni diverse per i conduttori di battelli nelle convenzioni internazionali o in disposizioni fondate sulle stesse concernenti la navigazione su tali acque.
+sempreché non vi siano prescrizioni diverse per i conduttori di battelli nelle convenzioni internazionali o in disposizioni fondate sulle stesse concernenti la navigazione
+su tali acque.
 2 L’autorizzazione ufficiale per la navigazione a mezzo radar vale solo sulle acque
 
 per le quali il conduttore è stato sottoposto a esame, sempreché non vi siano prescrizioni diverse per i conduttori di battelli nelle convenzioni internazionali o in disposizioni fondate sulle stesse concernenti la navigazione su tali acque.
@@ -2965,7 +2964,7 @@ occhiali, ecc.).
 2 La validità della licenza della categoria A può essere limitata ai battelli a vela con
 
 motore, quella della licenza della categoria E ad un determinato tipo di natante.
-Art. 81148
+Art. 81149
 
 Validità territoriale
 
@@ -2997,15 +2996,15 @@ b.
 
 18 anni per condurre natanti della categoria A;
 
-c.149 20 anni per condurre natanti delle categorie C ed E.
+c.150 20 anni per condurre natanti delle categorie C ed E.
 
-147
+148
 
 Introdotto dal n. I dell’O del 15 gen. 2014 (RU 2014 261). Nuovo testo giusta il n. I dell’O
 del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
-148 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+149 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-149 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
+150 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
 
 43
@@ -3014,19 +3013,19 @@ del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
 Navigazione
 
-1bis L’età minima per ottenere una licenza della categoria B, comprese le sue sottocategorie, è retta dall’articolo 43 dell’ordinanza del 14 marzo 1994150 sulla costruzione
-dei battelli e dalle pertinenti disposizioni d’esecuzione del DATEC151.152
+1bis L’età minima per ottenere una licenza della categoria B, comprese le sue sottocategorie, è retta dall’articolo 43 dell’ordinanza del 14 marzo 1994151 sulla costruzione
+dei battelli e dalle pertinenti disposizioni d’esecuzione del DATEC152.153
 1ter In deroga alle disposizioni del capoverso 1 lettera b, l’età minima per ottenere
 
 una licenza per condurre natanti della categoria A è di 16 anni per i membri della
 famiglia dei pescatori professionisti che cooperano all’esercizio, nonché per gli
 apprendisti in possesso di un contratto valido di tirocinio di pescatore professionista,
-fabbricante153 nautico o manutentore nautico. I permessi possono essere utilizzati
+fabbricante154 nautico o manutentore nautico. I permessi possono essere utilizzati
 solo in relazione all’esercizio dell’attività professionale durante il tempo di lavoro.
-Questa restrizione è menzionata nella licenza dalle autorità che lo rilasciano.154
-2 Il candidato all’ottenimento di una licenza di condurre deve:155
+Questa restrizione è menzionata nella licenza dalle autorità che lo rilasciano.155
+2 Il candidato all’ottenimento di una licenza di condurre deve:156
 
-a.156 essere fisicamente e psichicamente idoneo a condurre un natante, in particolare avere una vista e un udito sufficienti e non presentare, in base al suo
+a.157 essere fisicamente e psichicamente idoneo a condurre un natante, in particolare avere una vista e un udito sufficienti e non presentare, in base al suo
 comportamento precedente, difetti di carattere che facciano presumere la sua
 incapacità ad assumere la responsabilità che gli incombe quale conduttore;
 b.
@@ -3035,7 +3034,7 @@ aver superato l’esame prescritto.
 
 2bis La vista e l’udito sono considerati sufficienti se sono adempiuti i requisiti minimi
 
-seguenti di cui all’allegato 1 dell’ordinanza del 27 ottobre 1976157 sull’ammissione
+seguenti di cui all’allegato 1 dell’ordinanza del 27 ottobre 1976158 sull’ammissione
 alla circolazione:
 a.
 
@@ -3043,16 +3042,15 @@ per la vista: 3° gruppo;
 
 b.
 
-per l’udito: 2° gruppo.158
+per l’udito: 2° gruppo.159
 
 2ter I requisiti riguardanti l’esame della vista e la durata di validità dello stesso sono
-retti dall’articolo 9 capoversi 1 e 3 dell’ordinanza sull’ammissione alla circolazione.159
+retti dall’articolo 9 capoversi 1 e 3 dell’ordinanza sull’ammissione alla circolazione.160
 3 Un certificato medico può essere richiesto nel caso che si dubiti dell’attitudine psi-
 
 chica o fisica del candidato. Un certificato medico è invece obbligatorio per i candidati all’ottenimento di permessi delle categorie B e C, come pure per tutti coloro di
 età superiore a 65 anni.
 
-150
 151
 152
 153
@@ -3062,6 +3060,7 @@ età superiore a 65 anni.
 157
 158
 159
+160
 
 44
 
@@ -3080,25 +3079,25 @@ RS 741.51
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
 4 I titolari di una licenza della categoria B o C devono farsi visitare da un medico di
 
 fiducia ogni cinque anni fino all’età di 50 anni, ogni tre anni da 51 fino a 70 anni e
-ogni due anni dopo quest’età.160
+ogni due anni dopo quest’età.161
 5 I candidati e i titolari di permessi delle categorie B e C devono soddisfare le esi-
 
 genze mediche minime per il gruppo 2 secondo l’allegato 1 dell’ordinanza del
-27 ottobre 1976161 sull’ammissione alla circolazione di persone e veicoli.162
-6 ...163
+27 ottobre 1976162 sull’ammissione alla circolazione di persone e veicoli.163
+6 ...164
 
-Art. 83164
+Art. 83165
 
 Condizioni particolari
 
-1 …165
+1 …166
 2 Il candidato all’ottenimento della licenza della categoria C deve dimostrare di pos-
 
 sedere una pratica di navigazione di 150 giorni. Se è titolare di una licenza della
@@ -3114,8 +3113,8 @@ familiarizza con i compiti di conduttore. Un giorno è computato se il tempo di 
 5 ore.
 4 Ai conduttori di battelli per passeggeri si applicano le disposizioni dell’ordinanza
 
-del 14 marzo 1994166 sulla costruzione dei battelli e le pertinenti disposizioni
-d’esecuzione del DATEC.167
+del 14 marzo 1994167 sulla costruzione dei battelli e le pertinenti disposizioni
+d’esecuzione del DATEC.168
 Art. 84
 
 Rilascio
@@ -3124,9 +3123,8 @@ Rilascio
 
 licenza di condurre dev’essere compilato secondo i modelli riprodotti
 nell’allegato 5. Il DATEC definisce nell’allegato 5 la forma e il contenuto della
-licenza di condurre.168
+licenza di condurre.169
 
-160
 161
 162
 163
@@ -3135,6 +3133,7 @@ licenza di condurre.168
 166
 167
 168
+169
 
 Introdotto dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
 del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
@@ -3164,9 +3163,9 @@ brevetto radar ufficiale o l’autorizzazione ufficiale per la navigazione a mez
 sono rilasciati dall’autorità del Cantone nel quale il candidato ha il suo domicilio o
 soggiorna in modo permanente. Se non è possibile ottenere i permessi, i brevetti o le
 autorizzazioni nel Cantone di domicilio o di dimora, il Cantone del luogo di stazionamento del natante è competente per il rilascio. In mancanza di un tale Cantone, la
-licenza, il brevetto o l’autorizzazione è rilasciato dal Cantone scelto dal candidato.169
+licenza, il brevetto o l’autorizzazione è rilasciato dal Cantone scelto dal candidato.170
 2bis Ogni persona fisica può essere titolare al massimo di una licenza di condurre
-secondo la presente ordinanza.170
+secondo la presente ordinanza.171
 3 Quando il titolare di una licenza di condurre, rilasciata da un’autorità cantonale,
 
 trasferisce il suo domicilio in un altro Cantone, deve sostituire la sua licenza, entro
@@ -3187,7 +3186,7 @@ dall’autorità competente.
 sua eventuale sostituzione presentando alla stessa il documento precedente.
 
 312 Esame
-Art. 86171
+Art. 86172
 
 Generalità
 
@@ -3201,24 +3200,24 @@ l’articolo 84 capoverso 2, l’esame può essere sostenuto in un altro Cantone
 
 della licenza della categoria B, comprese le sottocategorie, sono rette dagli arti-
 
-169
+170
 
 Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261).
-170 Introdotto dal n. I dell’O del 15 gen. 2014 (RU 2014 261). Nuovo testo giusta il n. I dell’O
+171 Introdotto dal n. I dell’O del 15 gen. 2014 (RU 2014 261). Nuovo testo giusta il n. I dell’O
 del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
-171 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+172 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
 46
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-coli 43 e 45 dell’ordinanza del 14 marzo 1994172 sulla costruzione dei battelli e dalle
-pertinenti disposizioni d’esecuzione del DATEC.173
-3bis e 3ter …174
+coli 43 e 45 dell’ordinanza del 14 marzo 1994173 sulla costruzione dei battelli e dalle
+pertinenti disposizioni d’esecuzione del DATEC.174
+3bis e 3ter …175
 4 Devono sostenere soltanto un esame pratico:
 
 a.
@@ -3234,32 +3233,31 @@ c.
 
 i candidati allla licenza di condurre delle categorie A o D, se titolari della licenza della categoria E.
 
-Art. 87175
+Art. 87176
 
-Esame teorico per lʼottenimento della licenza di condurre176
+Esame teorico per lʼottenimento della licenza di condurre177
 
 1 L’esame teorico ha lo scopo di stabilire se il candidato conosce le prescrizioni e le
 
-basi della navigazione.177
+basi della navigazione.178
 2 Un nuovo esame teorico è richiesto se il candidato non supera l’esame pratico entro
 
-i 24 mesi che seguono la riuscita dell’esame teorico.178
+i 24 mesi che seguono la riuscita dell’esame teorico.179
 Art. 88
 
-Esame pratico per lʼottenimento della licenza di condurre179
+Esame pratico per lʼottenimento della licenza di condurre180
 
 1 L’esame pratico ha lo scopo di stabilire se il candidato è capace di condurre un
 
 natante in modo sicuro, conformemente alle regole della circolazione e in circostanze
-particolari.180
+particolari.181
 2 L’esame pratico si svolge su un natante della categoria per la quale il candidato
 
 vuole ottenere la licenza.
 3 L’esame pratico della categoria D può essere sostenuto soltanto se il vento rag-
 
-giunge almeno la forza 2 sulla scala di Beaufort.181
+giunge almeno la forza 2 sulla scala di Beaufort.182
 
-172
 173
 174
 175
@@ -3269,6 +3267,7 @@ giunge almeno la forza 2 sulla scala di Beaufort.181
 179
 180
 181
+182
 
 RS 747.201.7
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
@@ -3297,8 +3296,8 @@ Navigazione
 
 4 L’esame pratico può essere sostenuto soltanto quando quello teorico è stato supe-
 
-rato.182
-Art. 88a183
+rato.183
+Art. 88a184
 
 Ottenimento del brevetto radar ufficiale e dell’autorizzazione
 ufficiale per la navigazione a mezzo radar
@@ -3307,7 +3306,7 @@ ufficiale per la navigazione a mezzo radar
 
 navigazione a mezzo radar deve dimostrare le proprie attitudini sostenendo un esame
 teorico e un esame pratico. L’esame pratico può essere sostenuto soltanto dopo aver
-superato quello teorico.184
+superato quello teorico.185
 2 È ammesso all’esame per l’ottenimento del brevetto radar ufficiale soltanto chi ha
 
 assolto il relativo corso di formazione. I corsi di formazione e gli esami per
@@ -3332,32 +3331,32 @@ Ripetizione dell’esame
 
 re, del brevetto radar ufficiale o dell’autorizzazione ufficiale per la navigazione a
 mezzo radar ha la facoltà di ripeterlo. Qualora si tratti dell’esame teorico, la ripetizione si estende all’intera materia; qualora si tratti di quello pratico, la ripetizione
-può essere limitata alla parte che il candidato non ha superato.185
+può essere limitata alla parte che il candidato non ha superato.186
 2 L’esame pratico può essere ripetuto al più presto dopo un mese. Questa disposi-
 
-zione non si applica agli esami per conduttori di natanti militari.186
+zione non si applica agli esami per conduttori di natanti militari.187
 
-182
 183
 184
+185
 
 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-185 Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
+186 Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261).
-186 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+187 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
 48
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
 313 Documenti internazionali ed esteri
-Art. 90187
+Art. 90188
 
 Rilascio
 
@@ -3368,12 +3367,12 @@ conduttori di imbarcazioni da diporto», compilato conformemente ai modelli 1 o 
 dell’allegato 6. Tale certificato non è valevole come licenza di condurre nelle acque
 svizzere.
 1bis Il campo di validità del certificato internazionale rilasciato in virtù dei permessi
-di condurre di cui al capoverso 1 va limitato alle vie navigabili interne.188
+di condurre di cui al capoverso 1 va limitato alle vie navigabili interne.189
 2 Il certificato internazionale rilasciato in Svizzera è valido fino a quando il titolare
 
 può presentare una licenza di condurre svizzero valida, ma al massimo per dieci anni
 a contare dal rilascio.
-Art. 91189
+Art. 91190
 
 Riconoscimento dei documenti
 
@@ -3396,25 +3395,24 @@ estero, se da uno dei documenti menzionati al capoverso 1 sia desumibile che egl
 autorizzato a condurre tale natante nel suo Paese.
 3 Possono beneficiare dei diritti definiti nei capoversi 1 e 2 i titolari di permessi di
 
-condurre che hanno raggiunto l’età minima secondo l’articolo 82.190
+condurre che hanno raggiunto l’età minima secondo l’articolo 82.191
 4 I certificati internazionali devono essere compilati conformemente al modello 1 o 2
 
 dell’allegato 6.
 5 Le patenti per il Reno valide e rilasciate in Svizzera, di cui al § 6.04 del regolamen-
 
-to del 2 giugno 2010191 concernente il personale della navigazione sul Reno, che
+to del 2 giugno 2010192 concernente il personale della navigazione sul Reno, che
 autorizzano alla conduzione di battelli a motore, sono riconosciute come licenze di
 condurre delle categorie A e C secondo la presente ordinanza come segue:
 a.
 
-187
 188
 189
 190
 191
+192
 
-la grande patente, la piccola patente, la patente sportiva e la patente delle
-autorità sono riconosciute come licenze di condurre della categoria A;
+la grande patente, la piccola patente, la patente sportiva e la patente delle autorità sono riconosciute come licenze di condurre della categoria A;
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
 Introdotto dal n. I dell’O del 18 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3221).
@@ -3432,11 +3430,11 @@ b.
 
 Navigazione
 
-la grande patente è riconosciuta anche come licenza di condurre della categoria C.192
+la grande patente è riconosciuta anche come licenza di condurre della categoria C.193
 
 6 Le patenti per il Reno superiore valide e rilasciate in Svizzera, di cui al regola-
 
-mento del 19 aprile 2002193 concernente il rilascio delle patenti per il Reno superiore, sono riconosciute come licenze di condurre delle categorie A e C secondo la
+mento del 19 aprile 2002194 concernente il rilascio delle patenti per il Reno superiore, sono riconosciute come licenze di condurre delle categorie A e C secondo la
 presente ordinanza come segue:
 a.
 
@@ -3447,9 +3445,9 @@ A;
 b.
 
 la grande patente per il Reno superiore è riconosciuta anche come licenza di
-condurre della categoria C.194
+condurre della categoria C.195
 
-Art. 91a195
+Art. 91a196
 
 Acquisizione della licenza di condurre svizzero
 
@@ -3485,13 +3483,13 @@ licenza internazionale o estera risiedevano nel Paese nel quale è stato sostenu
 l’esame. I permessi rilasciati all’estero a persone residenti in Svizzera possono altresì
 essere riconosciuti qualora il rilascio sia avvenuto durante un soggiorno di almeno 12
 mesi consecutivi nello Stato che li ha emessi.
-6 ...196
+6 ...197
 
-192
 193
 194
 195
 196
+197
 
 50
 
@@ -3501,9 +3499,9 @@ Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 20
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 Abrogato dal n. I dell’O del 15 gen. 2014, con effetto dal 15 feb. 2014 (RU 2014 261).
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Art. 91b197
+Art. 91b198
 
 747.201.1
 
@@ -3530,7 +3528,7 @@ condurre svizzera con l’apposito codice.
 
 32 Natanti
 321 Licenza di navigazione
-Art. 92198
+Art. 92199
 
 Licenza per i natanti che devono essere provvisti di contrassegni
 
@@ -3547,19 +3545,19 @@ a.
 
 l’ammissione ordinaria di natanti;
 
-b.199 l’ammissione di natanti per i quali non vi è stata un’imposizione doganale;
+b.200 l’ammissione di natanti per i quali non vi è stata un’imposizione doganale;
 c.
 
 l’ammissione di natanti di imprese di cantieri navali come pure di quelle che
-commerciano natanti e loro motori (licenza di navigazione collettiva).200
+commerciano natanti e loro motori (licenza di navigazione collettiva).201
 
 2 Le licenze per l’ammissione normale e quelle per l’ammissione di natanti per i
-quali non vi è stata un’imposizione doganale, si suddividono in licenze per:201
-197
+quali non vi è stata un’imposizione doganale, si suddividono in licenze per:202
 198
 199
 200
 201
+202
 
 Introdotto dal n. I dell’O del 15 gen. 2014 (RU 2014 261). Nuovo testo giusta il n. I dell’O
 del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
@@ -3612,14 +3610,14 @@ d’ammissione mediante un formulario ufficiale che un cambiamento del detentore
 necessiti del consenso della società di leasing. L’organismo d’ammissione iscrive
 tale limitazione nella licenza di navigazione e conserva l’originale del modulo o
 un’altra sua forma riproducibile fino a quando l’annotazione rimane nella licenza di
-navigazione.202
+navigazione.203
 Art. 95
 
-Validità territoriale203
+Validità territoriale204
 
 1 La licenza di navigazione è valevole, fatto salvo quanto previsto dall’articolo 94
 
-capoverso 2, su tutte le acque aperte alla navigazione, comprese le acque di confine.204
+capoverso 2, su tutte le acque aperte alla navigazione, comprese le acque di confine.205
 2 Non è tuttavia valevole:
 
 a.
@@ -3631,28 +3629,28 @@ b.
 
 sul Reno, a valle del ponte stradale di Rheinfelden fino al ponte «Mittlere
 Rheinbrücke» a Basilea, per i natanti con un dislocamento uguale o superiore
-a 100 m3 o una lunghezza uguale o superiore a 20 m.205
+a 100 m3 o una lunghezza uguale o superiore a 20 m.206
 
 3 Le licenze per i natanti per i quali non vi è stata un’imposizione doganale sono
 
-valevoli soltanto per la durata dell’autorizzazione doganale.206
+valevoli soltanto per la durata dell’autorizzazione doganale.207
 
-202
 203
+204
 
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-204 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+205 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-205 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
+206 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
-206 Nuovo testo giusta il n. 37 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+207 Nuovo testo giusta il n. 37 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 
 52
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 96
 
@@ -3662,10 +3660,10 @@ Condizioni per il rilascio
 
 1 La licenza di navigazione è rilasciata se:
 
-a.207 il natante è conforme alle prescrizioni sulla costruzione;
-b.208 è stata fornita l’attestazione dell’assicurazione sulla responsabilità civile di
+a.208 il natante è conforme alle prescrizioni sulla costruzione;
+b.209 è stata fornita l’attestazione dell’assicurazione sulla responsabilità civile di
 cui agli articoli 153 e 155;
-c.209 è stata dimostrata l’origine svizzera del natante, lo sdoganamento o l’esonero
+c.210 è stata dimostrata l’origine svizzera del natante, lo sdoganamento o l’esonero
 fiscale;
 d.
 
@@ -3675,18 +3673,18 @@ il natante è stato sottoposto ad un’ispezione.
 
 148j, unitamente all’attestato sulle conclusioni dell’ispezione ufficiale di cui
 all’articolo 100 capoverso 2, costituisce la prova che le prescrizioni in materia di
-costruzione sono soddisfatte.210
+costruzione sono soddisfatte.211
 2 I natanti che per costruzione o per uso sono destinati prevalentemente a scopi di
 abitazione (per esempio, casette o abitazioni galleggianti) ed i veicoli anfibi non sono
 ammessi.
 3 Il DATEC prende le disposizioni necessarie per l’ammissione dei natanti il cui tipo
 
-di costruzione o di propulsione è insolito o nuovo.211
+di costruzione o di propulsione è insolito o nuovo.212
 4 L’Amministrazione federale delle dogane informa le autorità d’ammissione sulle
 
 categorie di natanti per i quali non è necessario ottenere un’autorizzazione o fornire
 la prova dell’imposizione doganale. Nessuna autorizzazione è necessaria per la
-concessione di una licenza di navigazione collettiva.212
+concessione di una licenza di navigazione collettiva.213
 5 Qualora all’organismo d’ammissione sia presentata una licenza di navigazione
 provvista dell’annotazione di cui all’articolo 94 capoverso 3, esso rifiuta:
 
@@ -3700,21 +3698,21 @@ il rilascio di una licenza di navigazione per un nuovo detentore;
 
 c.
 
-la cancellazione dell’annotazione.213
+la cancellazione dell’annotazione.214
 
 6 Il rifiuto di cui al capoverso 5 è nullo qualora vi sia il consenso scritto dell’impresa
 
 di leasing o una sentenza di tribunale passata in giudicato concernente i rapporti di
-proprietà.214
-207
+proprietà.215
 208
 209
 210
 211
 212
-
 213
+
 214
+215
 
 Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998
 (RU 1998 1476).
@@ -3744,8 +3742,8 @@ persona fisica che abbandona il proprio domicilio all’estero e si stabilisce i
 18.44). Deve risultare evidente che si tratta dell’importazione di un natante avvenuta
 nell’ambito del trasferimento del domicilio dall’estero nel territorio doganale svizzero. È necessario che l’immigrante abbia usato personalmente all’estero il natante
 per almeno sei mesi. L’importazione del natante deve avvenire in correlazione cronologica con il trasferimento del domicilio. Il proprietario del natante fornisce la
-prova del rispetto delle presenti disposizioni.215
-Art. 96a216
+prova del rispetto delle presenti disposizioni.216
+Art. 96a217
 
 Licenza di navigazione collettiva
 
@@ -3762,7 +3760,7 @@ sono in grado di provare che una persona che lavora nell’azienda possiede le
 conoscenze ed esperienze professionali necessarie a condurre natanti non
 ispezionati;
 
-c.217 hanno concluso un’assicurazione di responsabilità civile, con copertura minima di 2 milioni di franchi per sinistro, per i danni causati da natanti con licenza di navigazione collettiva alle persone e ai beni.
+c.218 hanno concluso un’assicurazione di responsabilità civile, con copertura minima di 2 milioni di franchi per sinistro, per i danni causati da natanti con licenza di navigazione collettiva alle persone e ai beni.
 2 Sono autorizzati a condurre un natante con licenza di navigazione collettiva:
 
 a.
@@ -3774,13 +3772,13 @@ b.
 i membri della famiglia del titolare o capo dell’azienda, se vivono con lui
 nella stessa economia domestica;
 
-c.218 gli esperti dell’autorità d’ammissione e del servizio d’omologazione.
+c.219 gli esperti dell’autorità d’ammissione e del servizio d’omologazione.
 Devono essere in possesso della necessaria licenza di condurre.
 3 La licenza di navigazione collettiva può essere utilizzata soltanto:
 
-215
 216
 217
+218
 
 a.
 
@@ -3796,16 +3794,16 @@ Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 20
 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998
 (RU 1998 1476).
-218 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
+219 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
 
 54
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-c.219 per altre corse gratuite, se per il natante è stata eseguita un’imposizione doganale.
+c.220 per altre corse gratuite, se per il natante è stata eseguita un’imposizione doganale.
 4 Come un qualsiasi detentore, il titolare della licenza di navigazione collettiva è
 
 responsabile della sicurezza d’esercizio e dell’attrezzatura prescritta del natante.
@@ -3815,7 +3813,7 @@ Rilascio
 
 1 La licenza di navigazione deve essere compilata conformemente al modello 1 o 3
 
-dell’allegato 7.220 Il DATEC definisce la forma e il contenuto della licenza di navigazione nell’allegato 7.221
+dell’allegato 7.221 Il DATEC definisce la forma e il contenuto della licenza di navigazione nell’allegato 7.222
 2 Per quanto non sia di competenza della Confederazione, la licenza di navigazione è
 
 rilasciata dal Cantone nel quale il natante ha il suo luogo di stazionamento. Il luogo
@@ -3832,10 +3830,10 @@ di detentore.
 richiesta, un duplicato designato come tale. Se il documento originale viene ritrovato, il titolare deve restituire spontaneamente il duplicato all’autorità che l’ha rilasciato.
 5 La licenza di navigazione collettiva è rilasciata dal Cantone sede dell’impresa; è
 
-compilata in nome dell’impresa o del suo capo responsabile.222
+compilata in nome dell’impresa o del suo capo responsabile.223
 6 Se un natante ha più detentori, questi devono indicare alle autorità d’ammissione
 
-una persona responsabile che è iscritta nella licenza di navigazione come detentore.223
+una persona responsabile che è iscritta nella licenza di navigazione come detentore.224
 Art. 98
 
 Modifiche ed aggiunte
@@ -3849,11 +3847,11 @@ titolare è tenuto a notificare all’autorità competente, entro un termine di
 15 giorni, ogni fatto che richieda una modifica o un’aggiunta oppure che determini la
 sostituzione presentando il documento precedente.
 
-219
 220
 221
 222
 223
+224
 
 Nuovo testo giusta il n. 37 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
@@ -3871,20 +3869,20 @@ Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 20
 Navigazione
 
 322 Ispezione
-Art. 99224
+Art. 99225
 
 Generalità
 
 1 Di regola, per l’ispezione il natante dev’essere presentato in acqua e a vuoto. Deve
 
-essere pulito e accessibile in tutte le sue parti essenziali.225
+essere pulito e accessibile in tutte le sue parti essenziali.226
 2 Le persone incaricate di presentare il natante sono tenute, durante l’ispezione, a
 
 fornire gratuitamente l’aiuto e il materiale necessari.
 3 Qualora la sicurezza o la protezione dell’ambiente lo esigano, l’autorità competente
 
 può domandare che i compartimenti chiusi siano resi accessibili.
-Art. 100226
+Art. 100227
 
 Ispezione di collaudo ufficiale
 
@@ -3897,11 +3895,11 @@ essere calcolata la superficie velica conformemente all’allegato 12.
 all’allegato 32 si verifica se le disposizioni degli articoli 107 capoverso 1, 108 e
 109a sono rispettate. Le disposizioni degli articoli 18a, 18b, 19, 24 e 25 sono escluse
 dalla verifica del rispetto delle prescrizioni della circolazione secondo l’articolo 107
-capoverso 1.227
+capoverso 1.228
 3 Sono
 
 dispensati dall’ispezione ufficiale individuale tutti i natanti omologati in
-Svizzera.228
+Svizzera.229
 
 4 Per ogni natante giusta il capoverso 3 deve essere redatto il verbale di collaudo
 
@@ -3912,14 +3910,14 @@ tale verbale e dei verbali secondo l’allegato 32 sono conservati dall’autori
 
 tutti i motori di propulsione superiore a 40 kW, per i quali non si dispone di un
 verbale della misurazione del rumore, l’ispezione si limita alle emissioni acustiche ai
-sensi dell’allegato 10.229
+sensi dell’allegato 10.230
 
-224
 225
 226
 227
 228
 229
+230
 
 56
 
@@ -3936,9 +3934,9 @@ Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Art. 100a230
+Art. 100a231
 
 747.201.1
 
@@ -3948,12 +3946,12 @@ Redazione del verbale di collaudo
 
 rilascio della prima licenza di navigazione per imbarcazioni sportive o imbarcazioni
 da diporto secondo l’allegato 33 a persone o imprese, purché siano titolari di una
-licenza di navigazione collettiva e possano garantire il controllo e la verifica ineccepibili dell’imbarcazione sportiva o dell’imbarcazione da diporto.231
+licenza di navigazione collettiva e possano garantire il controllo e la verifica ineccepibili dell’imbarcazione sportiva o dell’imbarcazione da diporto.232
 2 La persona o l’impresa autorizzata deve confermare nel verbale di collaudo di aver
 
 verificato i punti indicati dal programma di collaudo per imbarcazioni sportive o
 imbarcazioni da diporto e che i documenti e i verbali richiesti sono disponibili.
-L’autorità effettua controlli per campionatura. Può ritirare la delega qualora si constatino gravi o ripetute mancanze.232
+L’autorità effettua controlli per campionatura. Può ritirare la delega qualora si constatino gravi o ripetute mancanze.233
 3 Gli impianti e gli equipaggiamenti elettrici sui natanti, esclusi quelli sulle imbarca-
 
 zioni sportive, sono sottoposti al controllo dell’Ispettorato federale degli impianti a
@@ -3970,7 +3968,7 @@ Ispezione periodica
 
 1 I natanti immatricolati sono sottoposti a ispezioni periodiche a intervalli regolari.
 
-La frequenza delle ispezioni è la seguente:233
+La frequenza delle ispezioni è la seguente:234
 a.
 
 sei anni per i natanti non motorizzati;
@@ -3981,21 +3979,21 @@ due anni per i natanti da noleggio;
 
 c.
 
-tre anni per i gommoni, i battelli per il trasporto di merci e altri natanti.234
+tre anni per i gommoni, i battelli per il trasporto di merci e altri natanti.235
 
 2 In casi particolari e per determinati impianti, l’autorità competente può prevedere
 
-altre scadenze.235
+altre scadenze.236
 3 La frequenza delle ispezioni degli impianti a gas liquefatto sui natanti immatricola-
 
 ti, tranne che sui battelli per passeggeri, è disciplinata dalle disposizioni della direttiva di cui all’allegato 17. Ai battelli per passeggeri si applicano le disposizioni
 
-230
 231
 232
 233
 234
 235
+236
 
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
@@ -4016,22 +4014,22 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 Navigazione
 
 d’esecuzione del DATEC relative all’articolo 50 dell’ordinanza del 14 marzo
-1994236 sulla costruzione dei battelli.237
+1994237 sulla costruzione dei battelli.238
 4 La frequenza delle ispezioni degli impianti elettrici sui natanti immatricolati è
 
 disciplinata dalle prescrizioni federali concernenti gli impianti a corrente debole e a
-corrente forte.238
+corrente forte.239
 4bis Gli estintori e gli impianti di estinzione incendi devono essere verificati e la loro
 manutenzione effettuata periodicamente nei termini indicati dal fabbricante. Gli
-intervalli tra i termini non devono superare tre anni.239
+intervalli tra i termini non devono superare tre anni.240
 5 Per le imbarcazioni da diporto e le imbarcazioni sportive l’ispezione periodica ha
 
 luogo in acqua. L’autorità competente ha la facoltà di richiedere che l’ispezione di
-questi natanti si svolga a terra.240
+questi natanti si svolga a terra.241
 6 Per tutti gli altri natanti l’autorità competente stabilisce se l’ispezione periodica si
-svolge a terra o in acqua.241
+svolge a terra o in acqua.242
 
-Art. 102242
+Art. 102243
 
 Ispezione speciale
 
@@ -4053,13 +4051,13 @@ Se sono accertati difetti, l’autorità competente può limitare o vietare l’
 natante, trattenere la licenza di navigazione o far ritirare il natante dalla circolazione
 finché si sia provato che i difetti sono stati eliminati.
 
-236
 237
 238
 239
 240
 241
 242
+243
 
 58
 
@@ -4074,7 +4072,7 @@ Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 20
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -4090,10 +4088,10 @@ restrizione anche ai natanti con luogo di stazionamento all’estero.
 
 blica, di natanti con luogo di stazionamento all’estero è richiesta un’autorizzazione.
 Essa viene accordata dal Cantone sul cui territorio il natante estero viene messo in
-servizio o staziona per la prima volta dopo aver varcato la frontiera.243
+servizio o staziona per la prima volta dopo aver varcato la frontiera.244
 3 L’autorizzazione è valevole a decorrere dalla data del rilascio fino alla fine del
 
-mese seguente su tutte le acque aperte alla navigazione.244 Le restrizioni di carattere
+mese seguente su tutte le acque aperte alla navigazione.245 Le restrizioni di carattere
 genere secondo il diritto cantonale o internazionale restano riservate. L’autorizzazione non può essere rinnovata nel corso di un anno civile.
 4 L’autorità competente può autorizzare delle eccezioni alle disposizioni dei capo-
 
@@ -4110,18 +4108,18 @@ a.
 il natante è costruito ed equipaggiato in modo tale che le prescrizioni sulla
 circolazione possono essere osservate;
 
-b.245 non vi sono da temere inquinamenti delle acque né emissioni nocive rilevanti;
-c.246 il proprietario o il detentore può presentare una licenza di condurre nazionale, un certificato internazionale per pilotare imbarcazioni da diporto o imbarcazioni sportive ai sensi delle disposizioni dell’articolo 91 capoverso 1 lettera b;
-d.247 sono presentati il prescritto attestato dell’assicurazione sulla responsabilità
+b.246 non vi sono da temere inquinamenti delle acque né emissioni nocive rilevanti;
+c.247 il proprietario o il detentore può presentare una licenza di condurre nazionale, un certificato internazionale per pilotare imbarcazioni da diporto o imbarcazioni sportive ai sensi delle disposizioni dell’articolo 91 capoverso 1 lettera b;
+d.248 sono presentati il prescritto attestato dell’assicurazione sulla responsabilità
 civile o una polizza dell’assicurazione di responsabilità civile con ricevuta
 del pagamento del premio annuo, che garantisca la copertura minima richiesta in Svizzera o attesti che il proprietario o detentore ha versato all’autorità
 il premio per un’assicurazione collettiva;
 
-243
 244
 245
 246
 247
+248
 
 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
@@ -4140,8 +4138,8 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 
 Navigazione
 
-e.248 il proprietario o il detentore può provare che ha il suo domicilio all’estero.
-2 L’autorizzazione deve essere compilata secondo il modello 1 dell’allegato 7.249
+e.249 il proprietario o il detentore può provare che ha il suo domicilio all’estero.
+2 L’autorizzazione deve essere compilata secondo il modello 1 dell’allegato 7.250
 
 4 Disposizioni sulla costruzione
 41 Disposizioni comuni
@@ -4171,14 +4169,14 @@ dimostrare le proprietà di materiali nuovi, di cui si ignorano le caratteristic
 3 L’autorità competente può esigere da una società di classificazione riconosciuta la
 
 classificazione di natanti di costruzione particolare (natante su cuscini d’aria, scafo
-ad ala portante, sottomarino ecc.).250
-Art. 107a251
+ad ala portante, sottomarino ecc.).251
+Art. 107a252
 
 Disposizioni non applicabili
 
 1 Gli articoli 110–120, 121 capoversi 1–4 e 122–129 non si applicano alle imbarca-
 
-zioni sportive, ai sensi dell’articolo 2 capoverso 1 lettera a numero 15.252
+zioni sportive, ai sensi dell’articolo 2 capoverso 1 lettera a numero 15.253
 2 L’articolo 125 (Impianto elettricho) non si applica alle imbarcazioni da diporto con
 
 tensioni fino a 24 V.
@@ -4186,16 +4184,16 @@ tensioni fino a 24 V.
 
 sportive o alle imbarcazioni da diporto motorizzate la cui potenza di propulsione non
 supera i 30 kW e ai natanti che devono portare soltanto il fanale a luce bianca visibile per tutto l’orizzonte di cui all’articolo 25 capoverso 1 o all’articolo 25 capoverso
-2 lettera d.253
-4 …254
+2 lettera d.254
+4 …255
 
-248
 249
 250
 251
 252
 253
 254
+255
 
 60
 
@@ -4211,11 +4209,11 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 Abrogato dal n. I dell’O del 2 mag. 2007, con effetto dal 1° dic. 2007 (RU 2007 2275).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-5 e 6 ...255
+5 e 6 ...256
 
 Art. 108
 
@@ -4232,15 +4230,15 @@ parete di recipienti destinati a contenere sostanze pericolose per le acque.
 
 impedire che materie inquinanti possano disperdersi in acqua, a meno che lo stesso
 risultato sia ottenuto mediante altre misure.
-4 …256
+4 …257
 
-Art. 109257
+Art. 109258
 
 Rumore in esercizio
 
 Contro l’eccessivo rumore in esercizio a bordo devono essere adottati adeguati
 provvedimenti.
-Art. 109a258
+Art. 109a259
 
 Rumore in esercizio consentito
 
@@ -4254,7 +4252,7 @@ di un singolo motore è uguale o inferiore a 10 kW il valore limite può essere 
 3 Il livello massimo di pressione sonora di natanti, eccettuate le imbarcazioni sporti-
 
 ve di cui ai capoversi 1 e 2, non deve essere superiore a 72 dB(A).
-Art. 109b259
+Art. 109b260
 
 Prova del rispetto del rumore in esercizio consentito
 
@@ -4267,19 +4265,18 @@ le imbarcazioni sportive di cui all’articolo 109a capoversi 1 e 2;
 
 b.
 
-le imbarcazioni sportive con un solo motore la cui potenza nominale non
-supera 40 kW.
+le imbarcazioni sportive con un solo motore la cui potenza nominale non supera 40 kW.
 
-255
 256
 257
+258
 
 Abrogati dal n. I dell’O del 15 gen. 2014, con effetto dal 15 feb. 2014 (RU 2014 261).
 Abrogato dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (RU 1992 219).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-258 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 259 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
+260 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
 61
 
@@ -4311,10 +4308,10 @@ Carico
 1 Il carico ammissibile viene fissato secondo il genere del natante, tenuto conto della
 
 stabilità, del bordo libero, della galleggiabilità in caso di falla e delle condizioni dei
-posti. Se è stato fissato dal fabbricante, il carico ammissibile non può essere aumentato.260
+posti. Se è stato fissato dal fabbricante, il carico ammissibile non può essere aumentato.261
 2 Il peso di una persona, bagaglio compreso, è fissato in 75 kg.
 
-Art. 111261
+Art. 111262
 
 Marchio di costruzione
 
@@ -4324,24 +4321,24 @@ a.
 
 sullo scafo:
 
-la marca e il tipo o il nome del fabbricante, come pure
-il numero individuale dello scafo;
+la marca e il tipo o il nome del fabbricante, come pure il
+numero individuale dello scafo;
 
-b.262 sul motore:
+b.263 sul motore:
 
-la marca e il tipo o il nome del fabbricante, come pure
-la potenza di propulsione in kW e il numero del motore.
+la marca e il tipo o il nome del fabbricante, come pure la
+potenza di propulsione in kW e il numero del motore.
 
 2 I numeri dello scafo e del motore devono essere indelebili.
 3 Se non è indicata sul motore, la potenza di propulsione deve essere attestata dal
 
-fabbricante o dal suo mandatario263.264
+fabbricante o dal suo mandatario264.265
 
-260
 261
 262
 263
 264
+265
 
 62
 
@@ -4356,7 +4353,7 @@ Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998
 (RU 1998 1476).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 112
 
@@ -4408,7 +4405,7 @@ garantirne la chiusura stagna.
 essere munite di rubinetti di chiusura facilmente accessibili e disposte il più vicino
 possibile alle pareti dello scafo. Questa disposizione non si applica:
 
-265
+266
 
 a.
 
@@ -4417,7 +4414,7 @@ posti di guida a poppa dotati di prosciugamento automatico;
 
 b.
 
-alle tubazioni dell’acqua di raffreddamento dei motori con albero con sistema di trasmissione «Z».265
+alle tubazioni dell’acqua di raffreddamento dei motori con albero con sistema di trasmissione «Z».266
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
@@ -4432,7 +4429,7 @@ Navigazione
 Paratie
 
 Qualora la galleggiabilità in caso di falla sia prescritta e garantita da paratie, le stesse
-devono essere totalmente stagne.266 I passi d’uomo ed i fori per il passaggio dei cavi
+devono essere totalmente stagne.267 I passi d’uomo ed i fori per il passaggio dei cavi
 di comando, degli alberi di trasmissione, di cavi elettrici, ecc. devono essere resi stagni.
 Art. 118
 
@@ -4441,7 +4438,7 @@ Uscite di soccorso
 Nel limite in cui la sicurezza delle persone a bordo lo richieda, si devono prevedere
 dei passaggi di soccorso che garantiscano un’uscita senza ostacoli. Le dimensioni di
 questi passaggi devono essere almeno di 50 x 40 cm.
-Art. 119267
+Art. 119268
 
 Pavimenti e rivestimenti
 
@@ -4462,10 +4459,10 @@ dimensionati per prosciugare l’acqua di sentina. Le pompe devono essere autoas
 2 Sui natanti dotati di paratie stagne si deve poter prosciugare ciascun comparti-
 
 mento. Sono eccettuati i compartimenti di minor importanza come pure i cassoni ad
-aria e gli altri dispositivi analoghi.268
+aria e gli altri dispositivi analoghi.269
 
 414 Impianto delle macchine
-Art. 121269
+Art. 121270
 
 Generalità
 
@@ -4474,22 +4471,22 @@ Generalità
 dizioni normali, la manovrabilità del natante e dei convogli sia garantita. Sono applicabili le seguenti disposizioni supplementari:
 a.
 
-266
+267
 
 i natanti che navigano su fiumi e che non possono virare devono poter fermarsi con la prua a valle;
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-267 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
-(RU 1992 219).
 268 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 269 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
+270 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+(RU 1992 219).
 
 64
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -4501,40 +4498,39 @@ marcia indietro;
 c.
 
 sulle imbarcazioni da diporto telecomandate i motori devono poter essere
-manovrati dal posto di governo270; per i motori la cui potenza propulsiva non
+manovrati dal posto di governo271; per i motori la cui potenza propulsiva non
 supera 6 kW è sufficiente che il posto di governo sia equipaggiato con un dispositivo di arresto.
 
 2 I motori entrobordo non installati in un compartimento delle macchine devono
 
 essere coperti in modo appropriato e ben arieggiati. Per motori a carburante volatile,
 installati sotto coperta o in un cofano chiuso, dev’essere previsto un impianto di
-ventilazione protetto contro le esplosioni.271
-3 ... 272
+ventilazione protetto contro le esplosioni.272
+3 ... 273
 4 I motori a combustione interna usati per la propulsione di natanti come pure i loro
 impianti di scappamento devono essere costruiti e tenuti in modo tale da rispondere
-alle prescrizioni dell’ordinanza del 14 ottobre 2015273 sui requisiti per i motori di
-battelli nelle acque svizzere.274
+alle prescrizioni dell’ordinanza del 14 ottobre 2015274 sui requisiti per i motori di
+battelli nelle acque svizzere.275
 5 I battelli di cui all’articolo 16 capoverso 2 lettere b, c e d nonché i canotti gonfiabili
 
 ed altri simili mezzi di svago e da bagno non possono essere dotati di motore. Questa
 disposizione non si applica agli scooter da immersione con una lunghezza inferiore a
-2,50 m.275
+2,50 m.276
 Art. 122
 
 Tubi di scappamento
 
 I tubi di scappamento non devono permettere fughe di gas. Essi devono essere istallati e, se necessario, isolati o raffreddati in modo da escludere i pericoli d’incendio e
 danni per la salute.
-Art. 123276
+Art. 123277
 
 Installazioni per il carburante
 
 1 L'impianto per il carburante devono essere fabbricate con materiali appropriati.
 2 I serbatoi per carburante devono essere isolati, fissati solidamente e, se necessario,
 
-muniti di paratie frangiflutti. I raccordi di serbatoi di carburante devono essere accessibili.277
+muniti di paratie frangiflutti. I raccordi di serbatoi di carburante devono essere accessibili.278
 
-270
 271
 272
 273
@@ -4542,6 +4538,7 @@ muniti di paratie frangiflutti. I raccordi di serbatoi di carburante devono esse
 275
 276
 277
+278
 
 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
 4351). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -4564,19 +4561,19 @@ Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 19
 
 Navigazione
 
-3 I serbatoi fissi devono essere provvisti di tubazioni d’aerazione.278 Le condotte che
+3 I serbatoi fissi devono essere provvisti di tubazioni d’aerazione.279 Le condotte che
 
 passano attraverso lo scafo devono essere stagne.
-3bis e 3ter 279…
+3bis e 3ter 280…
 3quater Le tubazioni di riempimento e svuotamento degli impianti dei serbatoi devono
 essere costruite e disposte all’interno del natante in modo tale che, durante l’uso
-conforme del battello, non possano verificarsi spandimenti di carburante.280
+conforme del battello, non possano verificarsi spandimenti di carburante.281
 4 Le tubazioni che portano ai motori devono essere ben accessibili e fornite di val-
 
 vole di chiusura o di rubinetti.
 5 I compartimenti e i cassoni nei quali sono depositati serbatoi di carburante devono
 
-poter essere arieggiati in modo efficace.281
+poter essere arieggiati in modo efficace.282
 6 Inoltre, nel caso di impianti per carburanti volatili:
 
 a.
@@ -4604,7 +4601,7 @@ all’esterno del compartimento delle macchine o poter essere azionate
 dall’esterno. Sono ammessi i comandi manuali o per mezzo di un interruttore, come pure quelli automatici o quelli elettromagnetici collegati con il dispositivo di accensione.
 
 7 Deve essere possibile l’impiego di pistole erogatrici dotate di dispositivo per il
-ritorno dei vapori.282
+ritorno dei vapori.283
 
 Art. 124
 
@@ -4613,12 +4610,12 @@ Installazioni ad aria compressa
 Le prescrizioni federali concernenti le installazioni e l’esercizio dei recipienti sotto
 pressione si applicano analogamente alle installazioni ad aria compressa.
 
-278
 279
-
 280
+
 281
 282
+283
 
 66
 
@@ -4632,7 +4629,7 @@ Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 19
 (RU 1998 1476).
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -4689,20 +4686,20 @@ Sul quadro principale di comando una lampada di controllo deve indicare se il ra
 
 Navigazione
 
-416 Impianti di timoneria e di governo283
+416 Impianti di timoneria e di governo284
 Art. 127
 
-Impianti di governo284
+Impianti di governo285
 
 1 Ogni
 
 natante dev’essere fornito di un impianto di governo dal funzionamento
-sicuro e di buona manovrabilità. Questa disposizione non è applicabile alle imbarcazioni, la cui manovra viene effettuata tramite altri battelli.285
+sicuro e di buona manovrabilità. Questa disposizione non è applicabile alle imbarcazioni, la cui manovra viene effettuata tramite altri battelli.286
 
 2 Le deviazioni angolari del timone devono essere limitate nella misura in cui lo
 
 esige la sicurezza d’esercizio.
-Art. 128286
+Art. 128287
 
 Posti di governo
 
@@ -4715,22 +4712,22 @@ d’approdo e di partenza alle banchine.
 prodotto dal natante stesso, ad eccezione delle imbarcazioni sportive e da diporto,
 non deve superare 72 dB (A) all’altezza della testa del timoniere.
 
-417 Impianto a gas liquefatto287
-Art. 129288
+417 Impianto a gas liquefatto288
+Art. 129289
 
 Prescrizioni applicabili
 
 La costruzione, l’esercizio e la manutenzione degli impianti a gas liquido devono
 essere conformi all’allegato 17.
-Art. 130289
+Art. 130290
 
-283
 284
 285
 286
 287
 288
 289
+290
 
 68
 
@@ -4748,7 +4745,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 (RU 1992 219).
 Abrogato dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (RU 1992 219).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -4769,7 +4766,7 @@ Attrezzatura minima
 
 1 I natanti che devono essere provvisti di contrassegni devono essere forniti almeno
 
-degli oggetti d'attrezzatura o menzionati nell’allegato 15.290
+degli oggetti d'attrezzatura o menzionati nell’allegato 15.291
 2 I fanali prescritti negli articoli 24, 25, 27 e 30 devono essere istallati in modo fisso.
 3I
 
@@ -4777,21 +4774,21 @@ segnalatori acustici azionati meccanicamente o elettricamente prescritti
 nell’articolo 33 devono essere collocati in maniera da favorire al massimo la propagazione del suono. A 1 m di distanza dal centro dell’apertura di fuoruscita del suono
 devono produrre un livello massimo di pressione sonora ponderato con frequenza A
 (LpASmax), compreso tra 120 e 130 dB. La misurazione per determinare il LpASmax
-viene effettuata con i tempi di «slow/risposta lenta».291
+viene effettuata con i tempi di «slow/risposta lenta».292
 
 3bis Durante l’emissione dei segnali acustici prescritti, la disposizione dei segnalatori
 acustici di cui al capoverso 3 non deve creare pericoli per l’udito delle persone che si
-trovano a bordo durante l’uso conforme del battello.292
+trovano a bordo durante l’uso conforme del battello.293
 4 Il cordame e i dispositivi dell’ancora devono sopportare una sufficiente forza di
 
-trazione.293
-5 …294
+trazione.294
+5 …295
 
-290
 291
 292
 293
 294
+295
 
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
@@ -4805,7 +4802,7 @@ Abrogato dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (R
 69
 
 747.201.1
-Art. 133295
+Art. 133296
 
 Navigazione
 
@@ -4815,19 +4812,19 @@ apparecchi Satnav
 1 A bordo di natanti che effettuano navigazioni a mezzo radar, gli indicatori di velo-
 
 cità di virata e gli apparecchi radar devono soddisfare i requisiti dell’allegato M del
-regolamento del 18 maggio 1994296 per l’ispezione dei battelli del Reno (omologazione).
+regolamento del 18 maggio 1994297 per l’ispezione dei battelli del Reno (omologazione).
 2 A bordo di natanti che effettuano navigazioni a mezzo radar su acque lacustri si
 
 possono inoltre impiegare apparecchi radar e indicatori di velocità di virata che
 dispongono di un’omologazione CE e di una dichiarazione CE di conformità del
-fabbricante secondo la direttiva 2014/90/UE297, secondo la sua versione applicabile
-nell’UE.298
+fabbricante secondo la direttiva 2014/90/UE298, secondo la sua versione applicabile
+nell’UE.299
 3 Gli apparecchi radar devono essere conformi alle norme legali in materia di tele-
 
 comunicazioni e il loro esercizio deve essere conforme alle medesime.
 4 I requisiti per gli apparecchi Satnav e la loro sistemazione a bordo di natanti in
 
-navigazione radar sono retti dall’allegato 34.299
+navigazione radar sono retti dall’allegato 34.300
 Art. 134
 
 Mezzi di salvataggio
@@ -4836,22 +4833,22 @@ Mezzi di salvataggio
 
 Giubbotti di salvataggio con collo e salvagenti anulari sono considerati mezzi di
 salvataggio individuali. Zattere gonfiabili e imbarcazioni di salvataggio sulle quali le
-persone possono salire sono considerate mezzi di salvataggio collettivi.300
+persone possono salire sono considerate mezzi di salvataggio collettivi.301
 2 I mezzi di salvataggio individuali devono avere una spinta idrostatica di almeno 75
 
-N; sono esclusi quelli su natanti di cui all’articolo 134a.301
-2bis I giubbotti di salvataggio gonfiabili sono riconosciuti se il dispositivo di gonfiamento è azionato automaticamente o a mano.302
+N; sono esclusi quelli su natanti di cui all’articolo 134a.302
+2bis I giubbotti di salvataggio gonfiabili sono riconosciuti se il dispositivo di gonfiamento è azionato automaticamente o a mano.303
 
-295
 296
-
 297
 
 298
+
 299
 300
 301
 302
+303
 
 70
 
@@ -4875,16 +4872,16 @@ Nuovo testo giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 Introdotto dal n. I dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. I dell’O
 del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
 3 Le esigenze per le zattere gonfiabili e le imbarcazioni di salvataggio sulle quali le
 
-persone possono salire sono rette dall’ordinanza del 14 marzo 1994303 sulla costruzione dei battelli e dalle pertinenti disposizioni d’esecuzione del DATEC. I palischermi non sono ammessi come canotti di salvataggio.304
+persone possono salire sono rette dall’ordinanza del 14 marzo 1994304 sulla costruzione dei battelli e dalle pertinenti disposizioni d’esecuzione del DATEC. I palischermi non sono ammessi come canotti di salvataggio.305
 4 Per ogni persona a bordo di un natante deve essere disponibile un mezzo di salva-
 
-taggio individuale o un posto in un mezzo di salvataggio collettivo.305
+taggio individuale o un posto in un mezzo di salvataggio collettivo.306
 4bis La disposizione di cui al capoverso 4 non si applica:
 
 a.
@@ -4896,21 +4893,21 @@ interna o esterna;
 b.
 
 ai battelli per passeggeri. La dotazione e la composizione dei mezzi di salvataggio a bordo dei battelli per passeggeri è retta dalle disposizioni
-dell’ordinanza del 14 marzo 1994306 sulla costruzione dei battelli.307
+dell’ordinanza del 14 marzo 1994307 sulla costruzione dei battelli.308
 
 5 A bordo di imbarcazioni da diporto e di imbarcazioni sportive motorizzate con una
 
 potenza di propulsione superiore a 30 kW come pure di battelli a vela con una superficie velica superiore a 15 m2, oltre ai mezzi di salvataggio menzionati nel capoverso
 4 deve trovarsi un salvagente appropriato che possa essere gettato in acqua e sia
 dotato di una spinta idrostatica di almeno 75 N e di una sagola di lancio di almeno
-10 m.308
+10 m.309
 6 La spinta idrostatica dei giubbotti di salvataggio per ragazzi al di sotto di 12 anni
 
 non è prescritta. Devono tuttavia essere utilizzati giubbotti di salvataggio con collo
-di misura adeguata.309
-7 …310
+di misura adeguata.310
+7 …311
 
-Art. 134a311
+Art. 134a312
 
 Mezzi di salvataggio per attrezzature nautiche idonee alla
 competizione
@@ -4920,7 +4917,6 @@ competizione
 tavole a vela, i natanti da competizione per regate, i caiachi, le canoe, i gommoni, le
 tavole per lo stand-up-paddling idonei alla competizione e altri natanti simili, nonché
 i battelli a vela che non dispongono di un invaso stagno agli spruzzi e alle intemperie
-303
 304
 305
 306
@@ -4929,6 +4925,7 @@ i battelli a vela che non dispongono di un invaso stagno agli spruzzi e alle int
 309
 310
 311
+312
 
 RS 747.201.7
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
@@ -4953,7 +4950,7 @@ dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
 Navigazione
 
 e sufficientemente grande per il trasporto di mezzi di salvataggio ai sensi
-dell’articolo 134.312
+dell’articolo 134.313
 2 A bordo di attrezzature nautiche idonee alla competizione impiegate su fiumi o
 
 laghi al di fuori della zona rivierasca interna o esterna è ammesso recare, al posto dei
@@ -4962,14 +4959,14 @@ galleggiamento.
 3 Sono considerati equipaggiamento individuale di aiuto al galleggiamento i giubbot-
 
 ti di salvataggio che corrispondono alla norma SN EN ISO 12402-5:2006 nella
-versione del novembre 2006313.
+versione del novembre 2006314.
 4 L’equipaggiamento individuale di aiuto al galleggiamento deve corrispondere alla
 
 taglia di chi lo indossa.
 
 42 Disposizioni particolari per le imbarcazioni da diporto
-Art. 135314
-Art. 136315
+Art. 135315
+Art. 136316
 
 Bordo libero
 
@@ -5002,20 +4999,20 @@ nel capoverso 1.
 
 zione dei canotti pneumatici, è ammesso un bordo libero minore quando la stabilità è
 sufficiente.
-312
+313
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-313 La norma può essere consultata o ottenuta presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-314 Abrogato dal n. I dell’O del 9 mar. 2001, con effetto dal 1° mag. 2001 (RU 2001 1089).
-315 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+314 La norma può essere consultata o ottenuta presso l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+315 Abrogato dal n. I dell’O del 9 mar. 2001, con effetto dal 1° mag. 2001 (RU 2001 1089).
+316 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
 72
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Art. 137316
+Art. 137317
 
 747.201.1
 
@@ -5062,7 +5059,7 @@ b.
 3 I natanti giusta il capoverso 1 lettere d ed e devono essere costruiti in modo da
 
 permettere agli spruzzi di defluire liberamente.
-Art. 138317
+Art. 138318
 
 Galleggiabilità
 
@@ -5082,21 +5079,21 @@ c.
 
 i natanti a remi da noleggio;
 
-d.318 i battelli che servono al trasporto professionale di dodici passeggeri al massimo.
+d.319 i battelli che servono al trasporto professionale di dodici passeggeri al massimo.
 2 La spinta idrostatica residua deve essere di almeno 15 kg per persona ammessa.
 
-316
+317
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-317 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+318 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-318 Introdotta dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
+319 Introdotta dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 
 73
 
 747.201.1
-Art. 138a319
+Art. 138a320
 
 Navigazione
 
@@ -5119,20 +5116,20 @@ Impianti di governo
 
 a distanza quando la potenza di propulsione supera i 30 kW oppure se la sicurezza
 d’esercizio del natante lo richiede.
-2 …320
+2 …321
 
-Art. 140a321
+Art. 140a322
 
 Manovrabilità dei natanti a vela
 
 La manovrabilità di un natante a vela è considerata sufficiente se non abbisogna di
 altri mezzi di propulsione oltre alla vela per ritornare al punto di partenza.
-Art. 140b322
-Art. 141323
+Art. 140b323
+Art. 141324
 
 43 Disposizioni particolari per i battelli per il trasporto di merci e gli
 impianti galleggianti
-Art. 142324
+Art. 142325
 Art. 143
 
 Linea d’immersione
@@ -5140,33 +5137,33 @@ Linea d’immersione
 1 I battelli per il trasporto di merci devono portare su ogni lato linee d’immersione
 
 disposte rispettivamente a una distanza dalla prua e dalla poppa di circa un sesto
-della loro lunghezza.325
-319
+della loro lunghezza.326
 320
 321
 322
+323
 
 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 Abrogato dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (RU 1992 219).
 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 Introdotto dal n. I dell’O del 9 mar. 2001 (RU 2001 1089). Abrogato dal n. I dell’O del
 15 gen. 2014, con effetto dal 15 feb. 2014 (RU 2014 261).
-323 Abrogato dal n. I dell’O del 9 mar. 2001, con effetto dal 1° mag. 2001 (RU 2001 1089).
-324 Abrogato dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (RU 1992 219).
-325 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+324 Abrogato dal n. I dell’O del 9 mar. 2001, con effetto dal 1° mag. 2001 (RU 2001 1089).
+325 Abrogato dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (RU 1992 219).
+326 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
 74
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 2 Le linee di immersione devono avere la forma indicata nell’allegato 13. Esse saran-
 
 no pitturate in maniera indelebile di colore chiaro su fondo scuro o di colore scuro su
 sfondo chiaro e trovarsi in modo che il loro bordo inferiore corrisponda all’immersione massima.
-Art. 143a326
+Art. 143a327
 
 Stabilità dei battelli per il trasporto di merci
 
@@ -5234,7 +5231,7 @@ del/i motore/i in m/s;
 momenti di sbandamento, questi vanno parimenti considerati nel calcolo dell’angolo
 di sbandamento.
 
-326
+327
 
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 
@@ -5253,12 +5250,12 @@ Bordo libero
 
 1 Il bordo libero dei battelli per il trasporto di merci viene stabilito secondo la zona di
 
-navigazione nella quale essi circolano.327 Il lago Lemano, il lago di Neuchâtel ed il
+navigazione nella quale essi circolano.328 Il lago Lemano, il lago di Neuchâtel ed il
 lago di Costanza fanno parte della zona 2, tutte le altre superfici d’acqua appartengono alla zona 3 (detta classificazione risulta dalla raccomandazione della commissione economica europea).
 2 Il bordo libero, misurato dalla zona di galleggiamento a pieno carico al punto più
 
 basso del bordo superiore dello scafo, è il seguente:
-a.328 per i battelli con ponte fisso continuo senza insellamento né sovrastruttura
+a.329 per i battelli con ponte fisso continuo senza insellamento né sovrastruttura
 – 30 cm per la zona 2
 – 15 cm per la zona 3;
 b.
@@ -5299,28 +5296,28 @@ a.
 
 b.
 
-45 cm per la zona 3.329
+45 cm per la zona 3.330
 
 6 Il bordo libero può essere opportunamente ridotto se si dimostra con un calcolo di
 
 stabilità che, con un carico sfavorevole dell’impianto galleggiante e con l’applicazione dei momenti di sbandamento come previsto nel capoverso 7, il bordo libero
 restante minimo in posizione di sbandamento non è inferiore a 20 cm. Il calcolo della
 stabilità deve basarsi sui risultati di una prova di sbandamento eseguita sull’impianto
-327
+328
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-328 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+329 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-329 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
+330 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 
 76
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-galleggiante completamente equipaggiato e pronto all’esercizio. Deve essere considerato l’influsso di eventuali superfici di liquidi liberi.330
+galleggiante completamente equipaggiato e pronto all’esercizio. Deve essere considerato l’influsso di eventuali superfici di liquidi liberi.331
 7 Per
 
 i momenti di sbandamento devono valere contemporaneamente almeno le
@@ -5336,11 +5333,11 @@ l’esercizio effettivo;
 
 c.
 
-altre sollecitazioni esterne (p. es. forze centrifughe, corrente trasversale, forze di sollevamento della fune, ecc.).331
+altre sollecitazioni esterne (p. es. forze centrifughe, corrente trasversale, forze di sollevamento della fune, ecc.).332
 
 8 Qualora le condizioni di impiego locali facciano prevedere pressioni più elevate di
 
-vento, l’autorità competente può imporre le maggiorazioni del caso.332
+vento, l’autorità competente può imporre le maggiorazioni del caso.333
 Art. 145
 
 Distanza di sicurezza
@@ -5356,7 +5353,7 @@ essere di almeno:
 
 –
 
-30 cm per la zona 3.333
+30 cm per la zona 3.334
 
 Indipendentemente dalle distanze di sicurezza prescritte, le aperture devono avere
 una soglia di almeno 15 cm di spessore al di sopra della coperta.
@@ -5378,19 +5375,19 @@ tabella riprodotta alla cifra 4 dell’allegato 14.
 3 Le aperture sui ponti di impianti galleggianti, come porte, finestre, oblò muniti di
 
 chiusura resistente e stagna agli spruzzi e alle intemperie, devono avere una paratia
-di almeno 15 cm al di sopra del ponte.334
+di almeno 15 cm al di sopra del ponte.335
 
-330
 331
 332
 333
+334
 
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-334 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
+335 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 
 77
 
@@ -5404,11 +5401,11 @@ Scafo
 1 Il dimensionamento degli elementi che compongono lo scafo di battelli per il tra-
 
 sporto merci e di impianti galleggianti deve corrispondere alle prescrizioni d’una
-società di classificazione riconosciuta.335
+società di classificazione riconosciuta.336
 2 I natanti devono avere almeno una paratia di collisione e due paratie per il compar-
 
 timento delle macchine. Nel caso in cui il compartimento delle macchine si trovi
-nella parte posteriore del natante, la seconda paratia non è richiesta.336
+nella parte posteriore del natante, la seconda paratia non è richiesta.337
 3 La distanza tra la paratia di collisione e l’intersezione del dritto di prua con la linea
 
 di galleggiamento a pieno carico deve essere compresa tra 1/12 e 1/8 della lunghezza
@@ -5418,18 +5415,18 @@ resta a galla in caso di allagamento dei due primi compartimenti. La prova non �
 necessaria se il natante, fino a 1/8 della lunghezza sulla linea di galleggiamento misurato dal punto di intersezione della linea di galleggiamento a pieno carico con il
 dritto di prua, dispone di compartimenti stagni su entrambi i lati, la cui larghezza su
 ogni lato del natante in quel punto corrisponde ad almeno 1/5 della larghezza dello
-scafo al livello della linea di galleggiamento a pieno carico.337
+scafo al livello della linea di galleggiamento a pieno carico.338
 4 La prova della galleggiabilità in caso di allagamento dei primi due compartimenti è
 
 considerata valida se il natante, in tutte le fasi intermedie e ad allagamento ultimato
 non affonda tanto da sommergere la linea di intersezione del ponte e dello scafo. Nel
 calcolo vanno considerati gli sbandamenti provocati da un eventuale allagamento su
-un solo lato.338
+un solo lato.339
 5 La paratia di collisione deve essere stagna e andare da sponda a sponda. Deve
 
 estendersi dal fondo del natante al ponte e non deve avere porte, boccaporti, passi
-d’uomo o altre aperture.339
-Art. 146a340
+d’uomo o altre aperture.340
+Art. 146a341
 
 Ancora, catena dell’ancora
 
@@ -5444,12 +5441,12 @@ di prua del 50 per cento per natanti circolanti su laghi, se il peso previsto pe
 L’autorità competente può richiedere l’allungamento della catena dell’ancora. Non è
 ammessa la somma di più riduzioni di peso grazie all’impiego di ancore ad alta
 tenuta.
-335
 336
 337
 338
 339
 340
+341
 
 78
 
@@ -5462,21 +5459,21 @@ Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 20
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
 3 L’estremità della catena dell’ancora deve essere saldamente fissata allo scafo del
 
 natante.
-Art. 147341
+Art. 147342
 
 Impianti d’esaurimento
 
 1 Ciascun compartimento stagno di battelli per il trasporto di merci o di impianti
 
 galleggianti deve poter essere esaurito. Ciò non vale per i compartimenti stagni
-solitamente chiusi ermeticamente.342
+solitamente chiusi ermeticamente.343
 2 Devono essere in dotazione due pompe di sentina autoaspiranti indipendenti che
 
 non devono essere installate nello stesso locale e di cui almeno una deve essere
@@ -5502,8 +5499,8 @@ B
 è la larghezza del natante o dell’impianto galleggiante all’ordinata in m;
 
 H è la più piccola altezza di costruzione del natante o dell’impianto galleggiante in
-m.343
-Art. 147a344
+m.344
+Art. 147a345
 
 Mezzi di salvataggio
 
@@ -5512,15 +5509,15 @@ mezzo di salvataggio individuale. Inoltre, se l’impianto è stazionato al larg
 persone che lavorano a bordo deve essere a disposizione una barca a remi o a motore
 con un numero sufficiente di posti.
 
-341
+342
 
 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
-342 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
-(RU 2015 4351).
 343 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-344 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
+344 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
+(RU 2015 4351).
+345 Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 
 79
 
@@ -5529,36 +5526,35 @@ Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 Navigazione
 
 44 Disposizioni particolari per i battelli che servono al trasporto
-professionale di persone345
-Art. 148346
+professionale di persone346
+Art. 148347
 1 Per la costruzione e l’attrezzatura dei battelli per passeggeri si applicano le disposi-
 
-zioni dell’ordinanza del 14 marzo 1994347 sulla costruzione dei battelli.348
+zioni dell’ordinanza del 14 marzo 1994348 sulla costruzione dei battelli.349
 2 Per i battelli che servono al trasporto professionale di 12 passeggeri al massimo si
 
 applicano gli articoli 107–114, 124 e 131–140a. Si applicano inoltre i requisiti di cui
 all’articolo 1 capoverso 3 dell’ordinanza del 14 marzo 1994 sulla costruzione dei
-battelli.349
+battelli.350
 3 In deroga al capoverso 2, i battelli adibiti al trasporto a titolo professionale di
 dodici passeggeri al massimo non devono soddisfare le disposizioni dell’articolo 27
 capoversi 1 e 2 dell’ordinanza sulla costruzione dei battelli e dell’articolo 138, sempre che per ogni passeggero ammesso a bordo venga recato un mezzo di salvataggio
 individuale e sia previsto a bordo un posto in un mezzo di salvataggio collettivo in
 cui le persone possano salire. Le esigenze relative al materiale di salvataggio sono
 rette dall’ordinanza del 14 marzo 1994 sulla costruzione dei battelli e dalle pertinenti
-disposizioni d’esecuzione del DATEC.350
+disposizioni d’esecuzione del DATEC.351
 4 I battelli per il trasporto di merci utilizzati principalmente per il trasporto a titolo
 
 professionale di oltre 12 persone e sui quali le merci vengono trasportate solo occasionalmente, devono soddisfare le disposizioni dell’ordinanza del 14 marzo 1994
 sulla costruzione dei battelli e le pertinenti disposizioni d’esecuzione del DATEC.
-Nella licenza di navigazione devono essere indicati quali battelli per passeggeri.351
+Nella licenza di navigazione devono essere indicati quali battelli per passeggeri.352
 5 Le imprese che gestiscono i battelli di cui al capoverso 4 devono disporre di un
 
 piano d’emergenza per garantire che in caso di evento su un battello le persone a
 bordo possano essere messe tempestivamente in sicurezza. Se per attuarlo sono
 necessari servizi d’intervento, il piano d’emergenza deve essere convenuto con tali
-servizi.352
+servizi.353
 
-345
 346
 347
 348
@@ -5566,6 +5562,7 @@ servizi.352
 350
 351
 352
+353
 
 80
 
@@ -5582,11 +5579,11 @@ Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 20
 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-45353 Disposizioni particolari per i gommoni
+45354 Disposizioni particolari per i gommoni
 Art. 148a
 
 Costruzione
@@ -5642,7 +5639,7 @@ Numero di passeggeri ammessi
 cazioni del fabbricante. Esso può superare il numero calcolato secondo l’allegato 18
 cifra 1 lettera c al massimo di un’unità.
 
-353
+354
 
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 
@@ -5656,8 +5653,8 @@ Navigazione
 
 visibile.
 
-46354 Disposizioni particolari per le imbarcazioni sportive
-Art. 148g355
+46355 Disposizioni particolari per le imbarcazioni sportive
+Art. 148g356
 
 Immissione in commercio di imbarcazioni sportive, di imbarcazioni
 sportive parzialmente completate o trasformate e di componenti
@@ -5670,7 +5667,7 @@ immessi in commercio, messi a disposizione sul mercato o messi in servizio solta
 se è stata eseguita una valutazione della conformità secondo l’articolo 148h e gli
 operatori economici o gli importatori privati coinvolti adempiono i propri obblighi
 secondo le disposizioni che li concernono della direttiva UE sulle imbarcazioni da
-diporto356:
+diporto357:
 a.
 
 articolo 4 e l’allegato I ivi menzionato;
@@ -5707,19 +5704,19 @@ essere fornite alle autorità competenti in una lingua ufficiale svizzera o in i
 Per la documentazione in inglese, l’autorità competente può richiedere la traduzione
 parziale o totale in una lingua ufficiale svizzera.
 
-354
 355
+356
 
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-356 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
+357 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
 
 82
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Art. 148h357
+Art. 148h358
 
 747.201.1
 
@@ -5730,28 +5727,28 @@ Valutazione della conformità
 a.
 
 gli articoli 19–24 e gli allegati V–VIII ivi menzionati della direttiva UE sulle
-imbarcazioni da diporto358; e
+imbarcazioni da diporto359; e
 
 b.
 
-l’allegato II della decisione n. 768/2008/CE359 menzionato negli articoli 20–
+l’allegato II della decisione n. 768/2008/CE360 menzionato negli articoli 20–
 24 della direttiva UE sulle imbarcazioni da diporto.
 
 2 Se un organismo di valutazione della conformità è coinvolto nella valutazione della
 
 conformità, occorre apporre il suo numero di identificazione sull’imbarcazione
 sportiva o sul componente.
-Art. 148i360
+Art. 148i361
 
 Laboratori di prova e organismi di valutazione della conformità
 
 1 I laboratori di prova e gli organismi di valutazione della conformità a cui occorre
 
 far ricorso per la valutazione della conformità secondo le prescrizioni pertinenti della
-direttiva UE sulle imbarcazioni da diporto361 devono, per il relativo settore specifico:
+direttiva UE sulle imbarcazioni da diporto362 devono, per il relativo settore specifico:
 a.
 
-essere accreditati ai sensi dell’ordinanza del 17 giugno 1996362 sull’accreditamento e sulla designazione;
+essere accreditati ai sensi dell’ordinanza del 17 giugno 1996363 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -5765,28 +5762,28 @@ essere autorizzati in altro modo dal diritto federale.
 2 Le valutazioni della conformità di organismi notificati giusta l’articolo 26 della
 
 direttiva UE sulle imbarcazioni da diporto vengono riconosciute.
-Art. 148j363
+Art. 148j364
 
 Dichiarazione di conformità
 
 1 Chiunque immette in commercio, mette a disposizione sul mercato o mette in
 
 servizio un’imbarcazione sportiva o un componente, deve presentare una dichiarazione di conformità giusta l’articolo 15 paragrafi 1–4 e l’allegato IV ivi menzionato
-della direttiva UE sulle imbarcazioni da diporto364.
+della direttiva UE sulle imbarcazioni da diporto365.
 2 Chiunque immette in commercio o mette a disposizione sul mercato un’imbarca-
 
 zione sportiva parzialmente completata deve allegare soltanto una dichiarazione
 giusta l’articolo 15 paragrafo 5 e l’allegato III ivi menzionato della direttiva UE sulle
 imbarcazioni da diporto.
-357
 358
 359
-
 360
+
 361
 362
 363
 364
+365
 
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
@@ -5809,18 +5806,17 @@ Navigazione
 
 3 La dichiarazione giusta l’articolo 15 paragrafo 5 e l’allegato III ivi menzionato
 della direttiva UE sulle imbarcazioni da diporto come pure la dichiarazione di conformità giusta l’articolo 15 paragrafi 1–4 e l’allegato ivi menzionato della direttiva
-UE sulle imbarcazioni da diporto devono essere redatte in una lingua ufficiale svizzera o in inglese. Per la documentazione in inglese, l’autorità competente può
-richiedere la traduzione parziale o totale in una lingua ufficiale svizzera.
+UE sulle imbarcazioni da diporto devono essere redatte in una lingua ufficiale svizzera o in inglese. Per la documentazione in inglese, l’autorità competente può richiedere la traduzione parziale o totale in una lingua ufficiale svizzera.
 
-Art. 148k365
+Art. 148k366
 
 Documentazione tecnica
 
-La documentazione tecnica di cui agli articoli 7 paragrafo 2 e 25 nonché all’allegato IX ivi menzionato della direttiva UE sulle imbarcazioni da diporto366 o le informazioni necessarie per la sua valutazione devono essere fornite alle autorità
+La documentazione tecnica di cui agli articoli 7 paragrafo 2 e 25 nonché all’allegato IX ivi menzionato della direttiva UE sulle imbarcazioni da diporto367 o le informazioni necessarie per la sua valutazione devono essere fornite alle autorità
 competenti in una lingua ufficiale svizzera o in inglese. Per la documentazione in
 inglese, l’autorità competente può richiedere la traduzione parziale o totale in una
 lingua ufficiale svizzera.
-Art. 148l367
+Art. 148l368
 
 Vigilanza del mercato
 
@@ -5860,19 +5856,19 @@ dell’importatore privato interessato, una verifica tecnica dell’imbarcazione
 dell’imbarcazione sportiva parzialmente completata, di quella sottoposta a una
 trasformazione rilevante o del componente, se:
 
-365
+366
 
 Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2275). Nuovo testo giusta il n. I
 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
-366 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
-367 Originario art. 148k. Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal
+367 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
+368 Originario art. 148k. Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal
 15 feb. 2016 (RU 2015 4351).
 
 84
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 a.
 
@@ -5891,7 +5887,7 @@ componente non è conforme alle prescrizioni vigenti, sebbene la documentazione 
 
 4 Se dal controllo o dall’ispezione risulta che le prescrizioni della presente ordinanza
 
-sono violate, le autorità competenti dispongono misure secondo l’articolo 10 capoversi 2–5 della legge federale del 12 giugno 2009368 sulla sicurezza dei prodotti.
+sono violate, le autorità competenti dispongono misure secondo l’articolo 10 capoversi 2–5 della legge federale del 12 giugno 2009369 sulla sicurezza dei prodotti.
 5 Prima di ordinare la verifica di cui al capoverso 3 o di disporre le misure di cui al
 
 capoverso 4, le autorità competenti danno l’opportunità di pronunciarsi all’operatore
@@ -5905,11 +5901,11 @@ Generalità
 1 Durante la navigazione i battelli e gli impianti galleggianti devono essere dotati,
 
 oltre che del conduttore, di un equipaggio sufficientemente numeroso e qualificato
-per garantire la sicurezza delle persone a bordo e quella della navigazione.369
+per garantire la sicurezza delle persone a bordo e quella della navigazione.370
 2 I membri dell’equipaggio devono avere un’età di almeno 16 anni. Uno di essi deve
 
 essere capace di sostituire temporaneamente il conduttore e conoscere i comandi
-dell’impianto delle macchine.370
+dell’impianto delle macchine.371
 Art. 150
 
 Battelli per trasporto di merci
@@ -5921,26 +5917,25 @@ rità competente.
 
 a.
 
-b.
-
 sui battelli motorizzati d’una capacità di carico
 – fino a 1000 t
-– oltre 1000 t
-
 1 marinaio,
+– oltre 1000 t
 2 marinai;
+
+b.
 
 per i battelli rimorchiati
 
 1 marinaio;
 
-368
 369
+370
 
 RS 930.11
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-370 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
+371 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 
 85
@@ -5951,8 +5946,7 @@ c.
 
 Navigazione
 
-per i convogli spinti d’una capacità di carico
-complessiva
+per i convogli spinti d’una capacità di carico complessiva
 – fino a 1000 t
 1 marinaio,
 – oltre 1000 t
@@ -6001,11 +5995,11 @@ dell’impresa a terra, il quale è costantemente in servizio durante la navigaz
 
 d.
 
-nel luogo d’arrivo del battello una persona si tiene pronta ad ormeggiare.371
+nel luogo d’arrivo del battello una persona si tiene pronta ad ormeggiare.372
 
 5 Se le circostanze locali lo richiedono, l’autorità competente può imporre ulteriori
 
-oneri.372
+oneri.373
 Art. 151
 
 Impianti galleggianti, battelli rimorchiatori e di spinta
@@ -6014,15 +6008,15 @@ L’effettivo dell’equipaggio degli impianti galleggianti durante la navigazio
 quello dei rimorchiatori e dei battelli da spinta sono fissati in ogni singolo caso
 dall’autorità competente.
 
-371
 372
+373
 
 86
 
 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 152
 
@@ -6039,10 +6033,10 @@ Assicurazione obbligatoria
 
 1 Nessun natante può essere messo in servizio o stazionare in acque aperte alla navi-
 
-gazione pubblica fintanto che non sia stata stipulata un’assicurazione sulla responsabilità civile.373
+gazione pubblica fintanto che non sia stata stipulata un’assicurazione sulla responsabilità civile.374
 2 Sempreché non siano utilizzati a scopo professionale, sono esonerati dall’obbligo
 
-di assicurazione i seguenti natanti:374
+di assicurazione i seguenti natanti:375
 a.
 
 natanti non motorizzati;
@@ -6051,10 +6045,10 @@ b.
 
 gommoni con una lunghezza inferiore a 2,5 m;
 
-c.375 battelli a vela non motorizzati con una superficie velica uguale o inferiore a
-15 m2.376
+c.376 battelli a vela non motorizzati con una superficie velica uguale o inferiore a
+15 m2.377
 2bis Nonostante le deroghe del capoverso 2, i natanti utilizzati come kite surf sono
-sottoposti all’assicurazione obbligatoria di cui al capoverso 1.377
+sottoposti all’assicurazione obbligatoria di cui al capoverso 1.378
 3 La
 
 stipulazione dell’assicurazione sulla responsabilità civile obbligatoria deve
@@ -6066,19 +6060,19 @@ Assicuratore
 
 L’assicurazione sulla responsabilità civile dev’essere stipulata presso un istituto
 d’assicurazione autorizzato dal Consiglio federale ad esercitare questo ramo d’attività. Per i natanti esteri, l’autorità competente può riconoscere un’assicurazione stipulata all’estero, a condizione che la stessa sia conforme alla presente ordinanza.
-Art. 155378
+Art. 155379
 
 Assicurazione minima per non concessionari
 
 1 Per i natanti motorizzati e i natanti a vela con superficie velica superiore a 15 m2, il
 
 cui esercizio non è sottoposto a concessione, l’assicurazione dovrà coprire i diritti
-373
 374
 375
 376
 377
 378
+379
 
 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
@@ -6103,8 +6097,8 @@ sinistro, per l’insieme dei danni alle persone e quelli materiali.
 2 Per i battelli adibiti al trasporto professionale di passeggeri deve essere garantita
 
 una copertura minima per ciascun sinistro di 70 000 franchi per ogni passeggero
-ammesso, per un importo totale minimo di 5 milioni di franchi.379
-3 …380
+ammesso, per un importo totale minimo di 5 milioni di franchi.380
+3 …381
 4 Per i battelli destinati al trasporto di merci per terzi, la copertura minima per cia-
 
 scun sinistro deve essere portata a 5 milioni di franchi.
@@ -6118,11 +6112,11 @@ b.
 
 per i natanti non motorizzati utilizzati a scopo professionale;
 
-c.381 per i battelli a vela utilizzati per il trasporto professionale e non motorizzati
+c.382 per i battelli a vela utilizzati per il trasporto professionale e non motorizzati
 con una superficie velica uguale o inferiore a 15 m2;
 d.
 
-per i kite surf.382
+per i kite surf.383
 
 6 In caso di manifestazioni nautiche si dovrà stipulare un’assicurazione speciale, essa
 
@@ -6130,7 +6124,7 @@ deve coprire la responsabilità degli organizzatori, dei partecipanti e delle pe
 ausiliarie per i danni causati da natanti agli spettatori ed a terzi estranei alla manifestazione, nella misura in cui tale responsabilità non è coperta dall’assicurazione del
 natante che vi prende parte. L’autorità competente che rilascia le autorizzazioni fissa
 l’importo minimo dell’assicurazione in relazione alle circostanze. Gli importi assicurati non possono essere inferiori a quelli previsti per l’assicurazione ordinaria.
-Art. 155a383
+Art. 155a384
 
 Contratti d’assicurazione per concessionari
 
@@ -6150,13 +6144,13 @@ Attestato d’assicurazione
 
 dell’assicurazione devono essere rilasciati conformemente ai modelli riprodotti
 nell’allegato 9. Il DATEC determina nell’allegato 9 la forma e il contenuto dei
-modelli di notifica.384
-379
+modelli di notifica.385
 380
 381
 382
 383
 384
+385
 
 88
 
@@ -6171,7 +6165,7 @@ Introdotto dal n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (R
 Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -6201,7 +6195,7 @@ nuovo attestato d’assicurazione nei casi secondo il capoverso 2 lettere a, b e
 4 Per i casi di cui al capoverso 2, come pure al momento della messa fuori servizio
 
 del natante, la licenza di navigazione deve essere riconsegnata all’autorità che l’ha
-rilasciata.385 La validità dell’assicurazione cessa il giorno successivo a quello della
+rilasciata.386 La validità dell’assicurazione cessa il giorno successivo a quello della
 consegna dei documenti, a meno che non venga presentato un nuovo attestato
 d’assicurazione. L’autorità comunica all’assicuratore la restituzione della licenza di
 navigazione. Essa tiene un elenco delle licenze di navigazione depositate, dal quale
@@ -6209,7 +6203,7 @@ sia desumibile la data a partire dalla quale gli effetti dell’assicurazione so
 5 Il DATEC emana istruzioni in cui disciplina le modalità secondo cui l’autorità
 
 d’ammissione trasmette agli assicuratori, mediante un ufficio di clearing, i dati
-elettronici concernenti la messa in servizio e la messa fuori servizio di natanti, nonché ulteriori notifiche.386
+elettronici concernenti la messa in servizio e la messa fuori servizio di natanti, nonché ulteriori notifiche.387
 
 7 Prestito e noleggio di natanti
 Art. 157
@@ -6222,16 +6216,16 @@ dello stesso da parte di terzi, quando sa o dovrebbe sapere, prestando tutta l�
 che il conduttore non è autorizzato a condurre.
 2 Il prestito di natanti per i quali non vi è stata un’imposizione doganale è ammesso
 
-soltanto con il consenso dell’Amministrazione delle dogane.387
+soltanto con il consenso dell’Amministrazione delle dogane.388
 3 L’esistenza di una cessione a titolo professionale di un natante con conduttore per il
 trasporto di persone o di merci viene valutata per analogia secondo l’articolo 2
 
-385
+386
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-386 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
-387 Nuovo testo giusta il n. 37 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+387 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
+388 Nuovo testo giusta il n. 37 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 
 89
@@ -6240,8 +6234,8 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 
 
 Navigazione
 
-capoverso 1 lettera b della legge del 20 marzo 2009388 sul trasporto di viaggiatori e
-delle relative prescrizioni esecutive.389
+capoverso 1 lettera b della legge del 20 marzo 2009389 sul trasporto di viaggiatori e
+delle relative prescrizioni esecutive.390
 Art. 158
 
 Noleggio
@@ -6259,7 +6253,7 @@ a.
 
 b.
 
-dieci anni compiuti per gli altri natanti.390
+dieci anni compiuti per gli altri natanti.391
 
 3 È vietato dare in noleggio natanti alle persone per le quali si possa presumere che
 
@@ -6291,18 +6285,18 @@ navigazione possono essere costruiti soltanto con il consenso del Cantone sul te
 2 Detti impianti devono essere costruiti, equipaggiati e mantenuti in maniera da poter
 
 soddisfare le esigenze della presente ordinanza e garantire la sicurezza della navigazione.
-388
 389
+390
 
 RS 745.1
 Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2275). Nuovo testo giusta il n. I
 dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
-390 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
+391 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
 90
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -6318,7 +6312,7 @@ impianti fissi in acqua devono trovarsi ad una distanza appropriata dagli imbarc
 dalla rotta dei battelli in servizio regolare.
 
 9 Disposizioni speciali
-Art. 162391
+Art. 162392
 
 Diritti speciali
 
@@ -6336,7 +6330,7 @@ Art. 163
 
 Deroghe
 
-1 L’autorità competente può autorizzare deroghe alle seguenti disposizioni:392
+1 L’autorità competente può autorizzare deroghe alle seguenti disposizioni:393
 
 a.
 
@@ -6358,14 +6352,14 @@ d.
 
 articolo 75, in particolare se mancano altre possibilità di trasporto;
 
-e.393 …
-391
+e.394 …
+392
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
-392 Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998
+393 Nuovo testo giusta il n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998
 (RU 1998 1476).
-393 Abrogata dal n. I dell’O del 2 mag. 2007, con effetto dal 1° dic. 2007 (RU 2007 2275).
+394 Abrogata dal n. I dell’O del 2 mag. 2007, con effetto dal 1° dic. 2007 (RU 2007 2275).
 
 91
 
@@ -6382,18 +6376,18 @@ g.
 articolo 111 capoverso 1 lettera a per i natanti costruiti da non professionisti
 non è richiesta la targa con il numero di costruzione;
 
-h.394 …
+h.395 …
 i.
 
 articolo 139. Una potenza di propulsione più elevata può essere consentita,
 a condizione che si possano eliminare le carenze nel comportamento del natante.
 
-k.395 …
-l.396 articoli 148a–f per gommoni impiegati non a titolo professionale ma esclusivamente per competizioni. Sulla licenza di navigazione va riportato l’uso
+k.396 …
+l.397 articoli 148a–f per gommoni impiegati non a titolo professionale ma esclusivamente per competizioni. Sulla licenza di navigazione va riportato l’uso
 previsto;
-m.397 allegato 15 cifra 7 capoverso 1 primo comma e capoverso 2 primo comma
+m.398 allegato 15 cifra 7 capoverso 1 primo comma e capoverso 2 primo comma
 per percorsi durante competizioni;
-n.398 articolo 77 capoverso 3 lettera e. Essa può opportunamente ridurre il raggio
+n.399 articolo 77 capoverso 3 lettera e. Essa può opportunamente ridurre il raggio
 di 100 m se ciò non pregiudica la sicurezza della navigazione dei battelli in
 servizio regolare.
 2 La commissione peritale per l’esame di tipo può autorizzare deroghe all’articolo
@@ -6404,7 +6398,7 @@ non possono essere convenientemente sistemati.
 4 Le disposizioni speciali relative alla navigazione militare, ai natanti dell’esercito ed
 
 ai loro conduttori restano riservate.
-Art. 164399
+Art. 164400
 
 Controllo da parte dell’Amministrazione federale delle dogane
 
@@ -6416,12 +6410,12 @@ volta.
 
 messi sono esatti e completi.
 
-394
 395
 396
 397
 398
 399
+400
 
 92
 
@@ -6434,7 +6428,7 @@ Introdotta dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 20
 Nuovo testo giusta il n. I dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992
 (RU 1992 219).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -6449,7 +6443,7 @@ Esecuzione
 risce a quest’ultima compiti per i quali non esiste una regolamentazione specifica.
 3 Il DATEC può emanare istruzioni per l’esecuzione della presente ordinanza. Di
 
-regola, consulta dapprima gli esperti e i Cantoni.400
+regola, consulta dapprima gli esperti e i Cantoni.401
 Art. 166
 
 Disposizioni transitorie
@@ -6458,28 +6452,27 @@ Disposizioni transitorie
 
 vano la loro validità; essi devono comunque essere sostituiti entro il 1° aprile 1989
 con una licenza di condurre conformemente all’allegato 5.
-2 …401
-3 …402
+2 …402
+3 …403
 4 Gli articoli 109 capoverso 1 e 121 capoverso 1, modificati il 1° gennaio 1992, si
 
 applicano soltanto ai natanti messi in servizio la prima volta dopo il 1° gennaio 1992.
 A partire dal momento in cui i motori sono sostituiti, questi articoli si applicano ai
-natanti che, il 31 dicembre 1991, erano provvisti di una licenza di navigazione valida.403
+natanti che, il 31 dicembre 1991, erano provvisti di una licenza di navigazione valida.404
 5 L’articolo 144 capoverso 5 si applica soltanto agli impianti galleggianti ordinati
 
-dopo il 1° gennaio 1992.404
-6 …405
-7 …406
+dopo il 1° gennaio 1992.405
+6 …406
+7 …407
 8 Le licenze di navigazione per gommoni, rilasciate prima dell’entrata in vigore della
 
 modifica dell’8 aprile 1998, rimangono valide al massimo per 15 anni dalla data del
 rilascio purché sia garantita la sicurezza di funzionamento del gommone e vengano
-eseguiti i controlli periodici.407
+eseguiti i controlli periodici.408
 9 L’articolo 123 capoversi 3quater e 7 si applica a tutti gli impianti di carburante su
 
 battelli messi in servizio per la prima volta dopo il 1° gennaio 1999. Esso si applica
 
-400
 401
 402
 403
@@ -6487,6 +6480,7 @@ battelli messi in servizio per la prima volta dopo il 1° gennaio 1999. Esso si 
 405
 406
 407
+408
 
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 Abrogata dal n. I dell’O dell’11 set. 1991, con effetto dal 1° gen. 1992 (RU 1992 219).
@@ -6507,44 +6501,44 @@ Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 
 Navigazione
 
 inoltre agli impianti di carburante modificati dopo l’entrata in vigore della modifica
-dell’8 aprile 1998.408
+dell’8 aprile 1998.409
 10 La potenza di propulsione indicata nelle licenze di navigazione rilasciate prima
 
 dell’entrata in vigore della modifica dell’8 aprile 1998 rimane invariata fino alla
-sostituzione del motore o dei motori.409
+sostituzione del motore o dei motori.410
 11 Le licenze di navigazione per imbarcazioni sportive che prima del 1° maggio 2001
 
 sono state rilasciate secondo il diritto anteriore per imbarcazioni da diporto, rimangono valide purché siano soddisfatte le disposizioni dell’articolo 153 concernenti
 l’assicurazione obbligatoria. In seguito a modifiche o ammodernamenti che migliorano notevolmente la sicurezza deve essere rilasciata una nuova licenza. Relativamente alle modifiche e agli ammodernamenti le imbarcazioni sportive sono soggette
-alle disposizioni della sezione 46.410
+alle disposizioni della sezione 46.411
 12 Le imbarcazioni sportive messe in circolazione in Svizzera per la prima volta
 
-antecedentemente al 1° maggio 2001 non devono rispondere ai requisiti della sezione 46, purché non siano riscontrati difetti che potrebbero influire negativamente sull’ambiente e sulla salute degli utenti o di altre persone.411
+antecedentemente al 1° maggio 2001 non devono rispondere ai requisiti della sezione 46, purché non siano riscontrati difetti che potrebbero influire negativamente sull’ambiente e sulla salute degli utenti o di altre persone.412
 13 Le imbarcazioni sportive che il 1° maggio 2001 sono in costruzione presso un
 
 fabbricante con sede in Svizzera sono escluse dalle disposizioni della sezione 46.
 Devono tuttavia essere registrate prima del 1° gennaio 2002 presso l’Associazione
-svizzera dei fabbricante navali412 indicando il fabbricante, il tipo di imbarcazione e il
+svizzera dei fabbricante navali413 indicando il fabbricante, il tipo di imbarcazione e il
 numero di costruzione. Al collaudo deve essere presentato un attestato dell’Associazione dei fabbricante navali che certifichi la registrazione dell’imbarcazione sportiva
-entro i termini.413
+entro i termini.414
 14 I natanti che rientrano nel campo d’applicazione della direttiva CE e per i quali
 
 non sussiste la necessaria dichiarazione di conformità secondo l’articolo 148j, fino al
 1° gennaio 2002 possono essere immatricolati secondo il diritto anteriore come
-imbarcazioni da diporto.414
+imbarcazioni da diporto.415
 15 Le licenze di navigazione di battelli adibiti al trasporto a titolo professionale di
 
 12 passeggeri al massimo rimangono valide fino al 31 dicembre 2007, purché siano
 state svolte le ispezioni periodiche previste senza riscontro di anomalie e siano
 rispettate le disposizioni dell’articolo 153 concernente l’assicurazione obbligatoria.
 Dal 1° gennaio 2008 devono essere rilasciate nuove licenze di navigazione. A tal
-fine, le imbarcazioni dovranno superare un nuovo collaudo. Si applicano le disposizioni dell’articolo 148 capoversi 2 e 3.415
+fine, le imbarcazioni dovranno superare un nuovo collaudo. Si applicano le disposizioni dell’articolo 148 capoversi 2 e 3.416
 
-408
 409
 410
 411
 412
+413
 
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
 Introdotto dal n. I dell’O dell’8 apr. 1998, in vigore dal 15 mag. 1998 (RU 1998 1476).
@@ -6552,14 +6546,14 @@ Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 20
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 Associazione svizzera dei fabbricante navali, Sede commerciale, Casella postale 74,
 8117 Fällanden.
-413 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 414 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
-415 Introdotto dal n. I dell’O del 9 mar. 2001 (RU 2001 1089). Nuovo testo giusta il n. I
+415 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
+416 Introdotto dal n. I dell’O del 9 mar. 2001 (RU 2001 1089). Nuovo testo giusta il n. I
 dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 
 94
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -6569,15 +6563,15 @@ stenti per i quali non vi sia la prova di una sufficiente stabilità ai sensi de
 143a, essa dovrà essere fornita all’autorità competente al più tardi entro il 31 dicembre 2007. L’autorità competente può prescrivere misure volte a migliorare la stabilità. Gli articoli 146 capoversi 2–5, 146a e 147 si applicano ai battelli per il trasporto
 di merci che vengono immatricolati in Svizzera per la prima volta dopo il 1° maggio
 2001. Per quelli esistenti esse si applicano sono nel caso in cui i settori in questione
-siano interessati da modifiche o ristrutturazioni.416
-17 ...417
+siano interessati da modifiche o ristrutturazioni.417
+17 ...418
 18 Attestati e certificati di capacità internazionali rilasciati all’estero fino al momento
 
-dell’entrata in vigore della modifica del 2 maggio 2007418 sono riconosciuti fino alla
+dell’entrata in vigore della modifica del 2 maggio 2007419 sono riconosciuti fino alla
 scadenza della loro validità. Attestati e certificati internazionali di capacità rilasciati
 in Svizzera vengono sostituiti, su richiesta del titolare del certificato alle autorità di
 rilascio, da un «Certificato internazionale per conduttori di imbarcazioni da diporto»,
-sempre che siano adempiute le disposizioni dell’articolo 90.419
+sempre che siano adempiute le disposizioni dell’articolo 90.420
 19 I battelli per il trasporto di merci, per i quali è possibile comprovare che fino
 
 all’entrata in vigore della modifica del 2 maggio 2007 sono stati utilizzati per il
@@ -6585,30 +6579,30 @@ trasporto professionale di persone e sui quali le merci sono state trasportate s
 occasionalmente, possono ancora essere impiegati fino al 31 dicembre 2014 per il
 trasporto professionale di persone, purché siano state svolte le ispezioni periodiche
 previste senza riscontro di anomalie e siano rispettate le disposizioni dell’articolo 153 concernente l’assicurazione obbligatoria. Dal 1° gennaio 2015 si applicano le
-disposizioni dell’articolo 148 capoverso 4.420
+disposizioni dell’articolo 148 capoverso 4.421
 20 Le autorizzazioni accordate secondo l’articolo 74 per il trasporto di persone con
 
 battelli per il trasporto di merci restano valide fino alla loro scadenza, ma al più tardi
 fino al 31 dicembre 2010. È possibile prorogare tale termine soltanto se sono soddisfatte le condizioni dell’articolo 74. In merito alle necessarie categorie di permessi
 per conduttori, in casi eccezionali debitamente motivati l’autorità competente può
 accordare un’ulteriore dilazione del termine oltre il 31 dicembre 2010, ma al più
-tardi fino al 31 dicembre 2011.421
+tardi fino al 31 dicembre 2011.422
 21 Collari di salvataggio, cuscini di salvataggio e scialuppe di salvataggio possono
 
 essere sostituiti solo con mezzi di salvataggio di cui all’articolo 134 capoverso 1.
 Sono da sostituire al più tardi entro il 31 dicembre 2012. In casi particolari questo
 termine, su richiesta, può essere prorogato dalle autorità competenti fino al
-31 dicembre 2017.422
+31 dicembre 2017.423
 22 Le licenze di navigazione di battelli azionati da motori a due tempi ad accensione
 
 comandata e per i quali non vi è un certificato d’omologazione relativo ai gas di
-416
 417
 418
 419
 420
 421
 422
+423
 
 Introdotto dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 Introdotto dal n. I dell’O del 9 mar. 2001 (RU 2001 1089). Abrogato dal n. I dell’O del
@@ -6625,10 +6619,10 @@ Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 20
 
 Navigazione
 
-scarico né una dichiarazione di conformità secondo l’OGMot423, rimangono valide
+scarico né una dichiarazione di conformità secondo l’OGMot424, rimangono valide
 fino al 31 dicembre 2017. Dal 1° gennaio 2018 i battelli azionati da motori a due
 tempi ad accensione comandata possono ancora circolare solo se i motori soddisfano
-alle disposizioni dell’OGMot.424
+alle disposizioni dell’OGMot.425
 23 In
 
 deroga all’articolo 96 capoverso 1 lettera a, e fatte salve le disposizioni
@@ -6647,7 +6641,7 @@ b.
 
 le imbarcazioni sportive costruite dopo il 30 aprile 2001 devono soddisfare le
 disposizioni della sezione 46. In particolare si deve presentare una dichiarazione di conformità valevole e la prova delle ispezioni secondo l’articolo 100
-capoverso 2.425
+capoverso 2.426
 
 24 I permessi di condurre della categoria B rilasciati entro il 30 novembre 2007
 
@@ -6674,12 +6668,12 @@ responsabile. Non è necessario presentare il certificato se la licenza secondo 
 anteriore autorizza la condotta di battelli per passeggeri con più di 300 persone
 (menzione scritta dell’autorità competente). La validità del nuovo documento deve
 essere limitata alle acque per le quali era valido la licenza secondo il diritto anteriore
-(art. 81 cpv. 2).426
+(art. 81 cpv. 2).427
 
-423
 424
 425
 426
+427
 
 96
 
@@ -6688,9 +6682,9 @@ Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 20
 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Art. 166a427
+Art. 166a428
 
 747.201.1
 
@@ -6706,8 +6700,8 @@ memente alle previgenti disposizioni dell’articolo 18a possono essere lasciati
 3 La potenza ammissibile per i natanti determinata sulla base della definizione di cui
 
 all’articolo 2 lettera b numero 2 secondo trattino nella versione del 1° dicembre
-2007428 può essere mantenuta invariata.
-Art. 166b429
+2007429 può essere mantenuta invariata.
+Art. 166b430
 
 Disposizioni transitorie relative alla modifica del 15 gennaio 2014
 
@@ -6743,9 +6737,9 @@ segnalazione.
 
 gente possono continuare a essere utilizzati legalmente senza modifiche.
 
-427
 428
 429
+430
 
 Introdotto dal n. I dell’O del 18 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3221).
 RU 2007 2275
@@ -6760,7 +6754,7 @@ Navigazione
 7 L’equipaggiamento individuale di aiuto al galleggiamento utilizzato conformemen-
 
 te al diritto previgente (SN EN 393:1994) può continuare a essere utilizzato legalmente senza modifiche.
-Art. 166c430
+Art. 166c431
 
 Disposizioni transitorie relative alla modifica del 14 ottobre 2015
 
@@ -6776,7 +6770,7 @@ previgente possono restare in esercizio.
 possono restare in esercizio.
 4 Le dichiarazioni di conformità di imbarcazioni sportive immatricolate che sono
 
-state rilasciate in base alla direttiva 94/25/CE431 rimangono valide finché l’imbarcazione sportiva non viene sottoposta a trasformazioni rilevanti ai sensi dell’articolo 2
+state rilasciate in base alla direttiva 94/25/CE432 rimangono valide finché l’imbarcazione sportiva non viene sottoposta a trasformazioni rilevanti ai sensi dell’articolo 2
 capoverso 1 lettera d numero 5.
 5 Le imbarcazioni sportive che sono state immesse in commercio o messe in servizio
 
@@ -6787,7 +6781,7 @@ adempiano le condizioni per il rilascio della licenza di navigazione di cui
 all’articolo 96.
 6 Gli apparecchi radar e gli indicatori di velocità di virata conformi alla direttiva
 
-96/98/CE432 e già installati a bordo alla data di entrata in vigore delle modifiche del
+96/98/CE433 e già installati a bordo alla data di entrata in vigore delle modifiche del
 14 ottobre 2015, possono continuare a essere utilizzati finché saranno sostituiti.
 7 Gli apparecchi radar e gli indicatori di velocità di virata conformi alla direttiva
 
@@ -6802,19 +6796,19 @@ garantire il loro rispetto.
 gono valide. In caso di modifiche che comportano cambiamenti nella licenza,
 quest’ultima deve essere sostituita con una licenza conforme al diritto vigente.
 
-430
 431
+432
 
 Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 Direttiva 94/25/CE del Parlamento europeo e del Consiglio, del 16 giugno 1994, sul
 ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati
 membri riguardanti le imbarcazioni da diporto, GU L 164 del 30.6.1994, pag. 15; modificata da ultimo dalla direttiva 2003/44/CE, GU L 2014 del 26.8.2003, pag. 18.
-432 Direttiva 96/98/CE del Consiglio, del 20 dicembre 1996, sull’equipaggiamento marittimo,
+433 Direttiva 96/98/CE del Consiglio, del 20 dicembre 1996, sull’equipaggiamento marittimo,
 GU L 46 del 17.2.1997, pag. 25.
 
 98
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Art. 167
 
@@ -6830,13 +6824,13 @@ La presente ordinanza entra in vigore il 1° aprile 1979.
 
 Navigazione
 
-Allegato 1433
+Allegato 1434
 (art. 2 cpv. 2)
 
 Equivalenze terminologiche
 1.
 
-Per interpretare correttamente la direttiva UE sulle imbarcazioni da diporto434 a cui rimanda la presente ordinanza occorre tener conto delle equivalenze seguenti:
+Per interpretare correttamente la direttiva UE sulle imbarcazioni da diporto435 a cui rimanda la presente ordinanza occorre tener conto delle equivalenze seguenti:
 
 Espressione utilizzata nell’UE
 
@@ -6884,19 +6878,19 @@ Procedura di esame per tipo CE/UE
 
 Procedura di esame del tipo
 
-433
+434
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
-434 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
+435 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
 
 100
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Allegato 1a435
+Allegato 1a436
 (art. 16 cpv. 1 e 17 cpv. 3)
 
 Contrassegni dei battelli
@@ -6970,7 +6964,7 @@ M
 
 3. Contrassegni particolari
 
-435
+436
 
 a.
 
@@ -7020,9 +7014,9 @@ striscia
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Allegato 2436
+Allegato 2437
 (art. 18)
 
 Segnali a vista dei natanti
@@ -7055,7 +7049,7 @@ tavole o bandiere e palloni:
 
 tavola o bandiera
 
-436
+437
 
 pallone
 
@@ -7108,7 +7102,7 @@ i fanali secondo il capoverso 1
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 capoversi 2 lettera b e 3 lettera d
 – imbarcazioni dei pescatori professionisti,
@@ -7182,8 +7176,7 @@ fanale ordinario a luce bianca
 Natanti senza motore
 
 Articolo 25 capoverso 1
-– natanti che navigano isolati o in
-convoglio rimorchiato
+– natanti che navigano isolati o in convoglio rimorchiato
 fanale ordinario a luce bianca visibile per
 tutto l’orizzonte
 7
@@ -7192,7 +7185,7 @@ tutto l’orizzonte
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 capoverso 2
 – battelli a vela che navigano a vela
@@ -7209,8 +7202,7 @@ luce rossa
 
 I fanali laterali possono essere collocati nella
 parte anteriore del natante uno accanto
-all’altro o riuniti in un fanale laterale
-combinato.
+all’altro o riuniti in un fanale laterale combinato.
 Fanale di poppa:
 luce bianca
 lettera c
@@ -7270,7 +7262,7 @@ tutto l’orizzont
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 lettera b
 bandiera, di cui la metà superiore è di color
@@ -7323,7 +7315,7 @@ luce blu intermittente
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 capoverso 2
 – battelli della polizia, dei servizi di sorveglianza di frontiera o di vigilanza sulla
@@ -7387,7 +7379,7 @@ agitare una bandiera rossa
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 Natanti in difficoltà
 
@@ -7450,9 +7442,9 @@ bandiera rossa
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Allegato 3437
+Allegato 3438
 (art. 33 cpv. 1)
 
 Segnali acustici dei natanti
@@ -7523,7 +7515,7 @@ un suono prolungato
 
 B. Segnali d’incrocio
 
-437
+438
 
 Aggiornato dal n. II dell’O dell’11 set. 1991 (RU 1992 219) e dal n. II cpv. 3 dell’O del 14
 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
@@ -7606,15 +7598,15 @@ campana
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
-Allegato 4438
+Allegato 4439
 (art. 36 cpv. 1, 37, 38 cpv. 5 e 39)
 
 Segnaletica della via navigabile
 In generale
 
-438
+439
 
 1.
 
@@ -7676,7 +7668,7 @@ Divieto per i battelli a vela
 
 Navigazione
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
@@ -7718,7 +7710,7 @@ Divieto di cagionare moto ondoso o risucchi
 
 Navigazione
 
-Navigazione interna. O
+O sulla navigazione interna
 
 A.12
 
@@ -7774,7 +7766,7 @@ pelo d’acqua)
 
 Navigazione
 
-Navigazione interna. O
+O sulla navigazione interna
 
 C.2
 
@@ -7826,7 +7818,7 @@ Autorizzazione di stazionare
 
 124
 
-Navigazione interna. O
+O sulla navigazione interna
 
 E.3
 
@@ -7877,7 +7869,7 @@ Navigazione
 
 747.201.1
 
-Navigazione interna. O
+O sulla navigazione interna
 
 E.10
 
@@ -7942,32 +7934,17 @@ verniciati in verde o non verniciati
 
 128
 
-o
-
-o
-
-o
-
-o
-
 747.201.1
 
-Navigazione interna. O
-
-largo
+O sulla navigazione interna
 
 Esempio:
 Segnalazione di un basso fondale in
 prossimità della riva
 – lato al largo:
 cilindri
-
-basso fondale
-
 – lato terra:
 coni
-
-terra
 
 Esempio:
 
@@ -7978,27 +7955,19 @@ idrovia
 Segnalazione di un’idrovia in zona di
 bassi fondali
 
+largo
+
+– lato destro visto dal largo:
+coni verdi
+
+G.3
+
 vene
 ndo
 dal
 
 – lato sinistro visto dal largo:
 cilindri rossi
-
-largo
-
-– lato destro visto dal largo:
-coni verdi
-
-basso fondale
-
-129
-
-747.201.1
-
-G.3
-
-Navigazione
 
 N
 
@@ -8010,15 +7979,21 @@ vertici rivolti verso l’alto
 due coni sovrapposti, il
 cono inferiore con il vertice
 rivolto verso l’alto, il cono
-superiore con il vertice
-rivolto verso il basso
+superiore con il vertice rivolto verso il basso
 – nel quadrante sud:
 due coni sovrapposti, i due
 vertici rivolti verso il basso
+– nel quadrante ovest:
+due coni sovrapposti, il
+cono inferiore con il vertice
+rivolto verso l’alto, il cono
+superiore con il vertice rivolto verso il basso
 
-quadrante
+basso fondale
 
 NO
+
+quadrante
 
 NE
 
@@ -8033,9 +8008,9 @@ ostacolo
 quadrante
 ovest
 
-quadrante
-
 SO
+
+quadrante
 
 sud
 
@@ -8046,11 +8021,12 @@ SE
 
 S
 
-– nel quadrante ovest:
-due coni sovrapposti, il
-cono inferiore con il vertice
-rivolto verso l’alto, il cono
-superiore con il vertice rivolto verso il basso
+129
+
+747.201.1
+
+Navigazione
+
 Esempio:
 Base fondale esteso
 I segnali indicano che delle acque
@@ -8062,27 +8038,26 @@ G.4
 
 Segnali supplementari per la navigazione a mezzo radar (se necessario)
 conformemente all’allegato 8 sezione V lettere A e B del regolamento di
-polizia del 1° dicembre 1993439 per la navigazione sul Reno.
-
-439
-
-RS 747.224.111. Questo testo non è pubblicato né nella RU né nella RS. Ne possono
-essere ottenute copie presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
-Il testo (in tedesco e in francese) può anche essere consultato gratuitamente nel sito Internet dell’Ufficio federale dei trasporti all’indirizzo www.bav.admin.ch > Références >
-Conventions internationales > Règlement de police pour la navigation du Rhin.
-
-130
-
-Navigazione interna. O
-
-747.201.1
-
+polizia del 1° dicembre 1993440 per la navigazione sul Reno.
 A. Segnalazione di obiettivi radar
 
 1. Galleggianti gialli con riflettori radar (p. es. sopra o sotto i piloni dei
 ponti)
 
 2. Asta con riflettore radar (sopra o sotto i piloni dei ponti)
+
+440
+
+130
+
+RS 747.224.111. Questo testo non è pubblicato né nella RU né nella RS. Ne possono
+essere ottenute copie presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+Il testo (in tedesco e in francese) può anche essere consultato gratuitamente nel sito Internet dell’Ufficio federale dei trasporti all’indirizzo www.bav.admin.ch > Références >
+Conventions internationales > Règlement de police pour la navigation du Rhin.
+
+O sulla navigazione interna
+
+747.201.1
 
 B. Segnalazione di linee elettriche aeree
 
@@ -8095,26 +8070,21 @@ ancorata a una riva
 (ognuna visualizzata sul radar con due punti accostati che servono a
 identificare la linea elettrica aerea)
 
-131
-
-747.201.1
 H. Segnali d’avviso di tempesta
 
 H.1
 
 Avviso di vento forte
 
-H.2
-
-Avviso di tempesta
-
-132
-
-Navigazione
+131
 
 747.201.1
 
-Navigazione interna. O
+H.2
+
+Navigazione
+
+Avviso di tempesta
 
 II. Segnali acustici
 Segnali di localizzazione
@@ -8144,17 +8114,17 @@ oppure
 oppure
 suono di una sirena
 
+132
+
 «segnali degli impianti fissi in caso di scarsa
 39
 visibilità»
 
-133
+O sulla navigazione interna
 
 747.201.1
 
-Navigazione
-
-Allegato 5440
+Allegato 5441
 (art. 84 cpv. 1)
 
 Licenza di condurre
@@ -8204,11 +8174,13 @@ Per la modifica di permessi o il rilascio di nuovi permessi, dal 1° gennaio
 2003 si applicano le disposizioni del presente allegato. I nuovi permessi possono essere rilasciati conformemente alle disposizioni del presente allegato
 dal 1° marzo 2002.
 
-440
+441
 
 Nuovo testo giusta il n. I dell’O del DATEC del 29 gen. 2002 (RU 2002 545). Aggiornato
 dal n. II cpv. 1 dell’O del 15 gen. 2014 (RU 2014 261) e dal n. II cpv. 3 dell’O del 14 ott.
 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
+
+133
 
 134
 
@@ -8297,20 +8269,16 @@ Permiss da guidar bartgas
 
 Schweizerische Eidgenossenschaft
 Confédération suisse
-Confederazione svizzera
+Confederazione Svizzera
 Confederaziun svizra
 
-Navigazione interna. O
-
 747.201.1
+Navigazione
 
 Licenza di condurre per conduttori di imprese di navigazione
 con concessione federale
 Modello 1
 
-135
-
-136
 2
 
 Bern,
@@ -8380,8 +8348,13 @@ Timbro dell’autorità.
 
 3
 
+O sulla navigazione interna
+
 747.201.1
-Navigazione
+
+135
+
+136
 
 Auflagen
 Obligations
@@ -8468,19 +8441,18 @@ Permiss da guidar bartgas
 
 Schweizerische Eidgenossenschaft
 Confédération suisse
-Confederazione svizzera
+Confederazione Svizzera
 Confederaziun svizra
 
-Navigazione interna. O
-
 747.201.1
+Navigazione
 
 Licenza di condurre cantonale
 Modello 2
 
-137
-
-138
+Photographie
+Photographie
+Fotografia
 
 07
 
@@ -8488,9 +8460,7 @@ Ausstelldatum
 Date d’émission
 Data di rilascio
 
-Photographie
-Photographie
-Fotografia
+10
 
 06
 
@@ -8498,7 +8468,10 @@ Register-Nr.
 N o de registre
 N. di registro
 
-10
+Ausstellbehörde
+08
+Autorité d‘émission
+Autorità di rilascio
 
 05
 
@@ -8506,18 +8479,12 @@ Heimatort
 Lieu d’origine
 Luogo d’origine
 
-Ausstellbehörde
-08
-Autorité d‘émission
-Autorità di rilascio
+V e rfügunge n de r B e hörde ( T e x t s . S e ite 4 )
+Décisions de I'autorité (texte v. page 4)
+Decisioni dell'autorità (testo v. pagina 4)
 
-C
+E
 
-04
-
-Geburtsdatum
-Date de naissance
-Data di nascita
 14
 
 13
@@ -8534,12 +8501,6 @@ faisant pas partie des catégories A à D
 Natanti di costruzione particolare e che non
 rientrano nelle categorie da A a D
 
-V e rfügunge n de r B e hörde ( T e x t s . S e ite 4 )
-Décisions de I'autorité (texte v. page 4)
-Decisioni dell'autorità (testo v. pagina 4)
-
-E
-
 S e ge ls c hiffe
 Bateaux à voile
 Battelli a vela
@@ -8550,6 +8511,14 @@ Bateaux à marchandises motorisés,
 pousseurs et remorqueurs
 Battelli motorizzati per il trasporto di merci,
 spingitori e rimorchiatori
+
+C
+
+04
+
+Geburtsdatum
+Date de naissance
+Data di nascita
 
 D
 
@@ -8592,14 +8561,17 @@ Data dell'esame
 
 16
 
+O sulla navigazione interna
+
 747.201.1
+
+137
+
+747.201.1
+
 Navigazione
 
-747.201.1
-
-Navigazione interna. O
-
-Allegato 6441
+Allegato 6442
 (art. 90 e 91)
 
 Documenti internazionali
@@ -8648,16 +8620,16 @@ di lavoro per il trasporto su vie navigabili
 Commissione economica per l’Europa delle
 Nazioni Unite
 
-441
+442
+
+138
 
 Nuovo testo giusta il n. II cpv. 3 dell’O del 2 mag. 2007 (RU 2007 2275, 2008 3211).
 Aggiornato dal n. II dell’O del 18 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3221).
 
-139
-
 747.201.1
 
-Navigazione
+O sulla navigazione interna
 
 Modello 1, pagine 2 e 3
 Certificato n.
@@ -8689,11 +8661,11 @@ Rilasciato da:
 Autorizzato da:
 *) cancellare ciò che non fa al caso
 
-140
+139
 
 747.201.1
 
-Navigazione interna. O
+Navigazione
 
 Modello 2, recto
 CERTIFICATO INTERNAZIONALE PER CONDUTTORI DI
@@ -8720,21 +8692,21 @@ C
 
 M
 
-S
-
 11.
 12.
 13.
 14.
 15.
 
+140
+
 5.
 
-141
+S
+
+O sulla navigazione interna
 
 747.201.1
-
-Navigazione
 
 Modello 2, verso
 INTERNATIONAL CERTIFICATE FOR OPERATORS OF PLEASURE
@@ -8806,13 +8778,13 @@ Autorizzato da
 
 Obblighi
 
-142
-
-Navigazione interna. O
+141
 
 747.201.1
 
-Allegato 7442
+Navigazione
+
+Allegato 7443
 (art. 97 cpv. 1 e 106 cpv. 2)
 
 Licenze di navigazione
@@ -8863,18 +8835,18 @@ Le licenze di navigazione per natanti di imprese di navigazione con concessione 
 Le licenze di navigazione per natanti non sdoganati e le licenze di navigazione collettive sono compilate conformemente al modello 1; si distinguono
 mediante un’annotazione apposita sulla licenza.
 
-442
+443
 
 Nuovo testo giusta il n. I dell’O del DATEC del 29 gen. 2002 (RU 2002 545). Aggiornato
 dal n. 37 dell’all. 4 all’O del 1° nov. 2006 sulle dogane (RU 2007 1469), dal n. II cpv. 2
 dell’O del 2 mag. 2007 (RU 2007 2275) e dal n. II cpv. 3 dell’O del 14 ott. 2015, in vigore
 dal 15 feb. 2016 (RU 2015 4351).
 
-143
+142
+
+O sulla navigazione interna
 
 747.201.1
-
-Navigazione
 
 3.
 
@@ -8892,9 +8864,11 @@ si applicano le disposizioni del presente allegato. Le nuove licenze possono
 essere rilasciate conformemente alle disposizioni del presente allegato dal
 14 ottobre 2015.
 
-144
+143
 
 4
+
+144
 
 Ausrüstung - Equipement - Attrezzatura
 
@@ -8956,27 +8930,23 @@ Certificat da navigaziun
 
 Schweizerische Eidgenossenschaft
 Confédération suisse
-Confederazione svizzera
+Confederazione Svizzera
 Confederaziun svizra
 
 Emess da:
 
-Navigazione interna. O
-
 747.201.1
+Navigazione
 
 Licenza di navigazione per l’immatricolazione ordinaria di natanti
 soggetti alla vigilanza cantonale, licenza di navigazione collettiva e
 licenza di navigazione per i natanti per i quali non vi è stata
 un’imposizione doganale
-
 Modello 1
 
-145
+12
 
-146
-
-Halter – Détenteur – Detentore
+10
 
 1. Inverkehrsetzung
 1re mise en circulation
@@ -8986,9 +8956,8 @@ Prüfungen
 Expertises
 Perizie
 
-12
-
 13a
+
 13b
 
 Annotazioni cantonali
@@ -9001,10 +8970,6 @@ Kantonale Vermerke
 
 Verfügungen der Behörde
 
-Haftpflichtversicherung 09
-Assurance resp. civile
-Assicurazione resp. civile
-10
 11
 
 Marke und Typ
@@ -9012,24 +8977,13 @@ Marque et type
 Marca e tipo
 
 Geburtsdatum
+07
 Date de naissance
 Data di nascita
 
-Heimatstaat 08
-Pays d’origine
-Paese d‘origine
-
-Art des Schiffes
-17
-Genre du bateau
-Genere di natante
-
-Cognome e nomi
-Domicilio
-
 Segelfläche
 26
-Surface vélique (m 2)
+Surface vélique (m2)
 Superficie velica
 
 Standort
@@ -9044,7 +8998,7 @@ Potenza
 Certificato d’omolog.
 
 Marque & type moteur
-N o du moteur
+No du moteur
 Puissance
 (kW)
 Approbation de type
@@ -9102,21 +9056,34 @@ N. dello scafo
 
 18
 
+Art des Schiffes
+17
+Genre du bateau
+Genere di natante
+
+Cognome e nomi
+Domicilio
+Heimatstaat 08
+Pays d’origine
+Paese d‘origine
+
 16
 
 Stamm-Nummer
-N o matricule
+No matricule
 N. di matricola
-
-14
 
 Nom, prénoms
 Domicile
 
+14
+
+15
+
 Kennzeichen
 Signes distinctifs
 Contrassegni
-Bes. Verwendung 15
+Bes. Verwendung
 Usage spécial
 Uso speciale
 
@@ -9125,7 +9092,11 @@ Uso speciale
 Name, Vornamen
 Wohnsitz
 
-07
+Haftpflichtversicherung 09
+Assurance resp. civile
+Assicurazione resp. civile
+
+Halter – Détenteur – Detentore
 
 01-06
 
@@ -9135,12 +9106,15 @@ Code
 
 Code
 
+O sulla navigazione interna
+
 747.201.1
+
+145
+
+747.201.1
+
 Navigazione
-
-747.201.1
-
-Navigazione interna. O
 
 Modello 3
 
@@ -9196,9 +9170,6 @@ Numero di attrezzi di salvataggio
 Länge über Alles
 Longueur hors tout
 Lunghezza fuori tutto
-Seitenhöhe
-Creux
-Altezza laterale
 
 m
 
@@ -9208,9 +9179,35 @@ Larghezza fuori tutto
 
 m
 
+Breite auf Spant
+Largeur hors membrures
+Larghezza fuori ossatura
+
+m
+
+Seitenhöhe
+Creux
+Altezza laterale
+
+m
+
 Freibord
 Franc-bord
 Francobordo
+
+m
+
+Sicherheitsabstand
+Distance de sécurité
+Distanza di sicurezza
+
+m
+
+m2
+
+Anzahl Motoren
+Nombre de moteurs
+Numero di motori
 
 Baujahr
 Date de construction
@@ -9232,27 +9229,6 @@ Abgas-Typenprüf-Nummer
 Numéro d’homologation concernant les gaz d’échappement
 Numero d’omologazione relativo ai gas di scarico
 
-m
-
-Breite auf Spant
-Largeur hors membrures
-Larghezza fuori ossatura
-
-m
-
-m
-
-Sicherheitsabstand
-Distance de sécurité
-Distanza di sicurezza
-
-m
-
-m2
-
-Anzahl Motoren
-Nombre de moteurs
-Numero di motori
 kW
 
 M
@@ -9263,8 +9239,7 @@ Equipage
 
 Equipaggio
 
-Der Schiffsführer muss einen
-Führerausweis besitzen der Kategorie
+Der Schiffsführer muss einen Führerausweis besitzen der Kategorie
 Le conducteur du bateau doit être
 titulaire d’un permis de conduire de la
 catégorie
@@ -9290,8 +9265,7 @@ zulässige Fahrgastzahl
 Nombre de passagers admis
 Numero di passeggeri autorizzati
 
-Die Ausrüstung muss den Vorschriften der Verordnung über Bau und Betrieb von Schiffen und Anlagen öffentlicher
-Schifffahrtsunternehmen und den auf sie gestützten Ausführungsbestimmungen entsprechen.
+Die Ausrüstung muss den Vorschriften der Verordnung über Bau und Betrieb von Schiffen und Anlagen öffentlicher Schifffahrtsunternehmen und den auf sie gestützten Ausführungsbestimmungen entsprechen.
 L’équipement doit être conforme aux prescriptions de l’ordonnance sur la construction et l’exploitation des bateaux et installations des
 entreprises publiques de navigation, ainsi qu’aux dispositions d’exécution y relatives.
 L’attrezzatura deve essere conforme all’ordinanza concernente la costruzione e l’esercizio dei battelli e delle installazioni delle imprese
@@ -9307,7 +9281,20 @@ Der Chef
 Le chef
 Il capo
 
+146
+
 ______________________________________
+
+747.201.1
+
+O sulla navigazione interna
+
+Allegato 8444
+
+444
+
+Abrogato dal n. II cpv. 1 dell’O del 2 mag. 2007, con effetto dal 1° dic. 2007
+(RU 2007 2275).
 
 147
 
@@ -9315,20 +9302,7 @@ ______________________________________
 
 Navigazione
 
-Allegato 8443
-
-443
-
-148
-
-Abrogato dal n. II cpv. 1 dell’O del 2 mag. 2007, con effetto dal 1° dic. 2007
-(RU 2007 2275).
-
-747.201.1
-
-Navigazione interna. O
-
-Allegato 9444
+Allegato 9445
 (art. 156 cpv. 1)
 
 Documenti d’assicurazione
@@ -9357,15 +9331,10 @@ Marca/Tipo:
 N. dello scafo/HIN o CIN:
 N. di matricola:
 Uso speciale:
-Natante da noleggio Trasporto
-professionale
-di passeggeri
+Natante da noleggio Trasporto professio- Licenza collettiva
+nale di passeggeri
 
-Licenza collettiva
-
-Trasporto
-professionale
-di merci
+Trasporto professionale di merci
 
 Osservazioni:
 Valido dal:
@@ -9388,16 +9357,16 @@ Ritiro definitivo dalla circolazione:
 Data:
 Motivo della modifica:
 
-444
+445
+
+148
 
 Nuovo testo giusta il n. I dell’O del DATEC del 24 ott. 2003 (RU 2003 4211). Aggiornato
 dal n. II cpv. 3 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
-149
+O sulla navigazione interna
 
 747.201.1
-
-Navigazione
 
 Modello 2
 
@@ -9424,13 +9393,13 @@ dell’articolo 36 capoverso 2 LNI (chiaramente evidenziata)
 – Detentore
 – Firma
 
-150
+149
 
 747.201.1
 
-Navigazione interna. O
+Navigazione
 
-Allegato 10445
+Allegato 10446
 (art. 100 cpv. 5 e 109b cpv. 2 e 4)
 
 Misurazione del rumore in esercizio causato dai battelli a motore
@@ -9451,7 +9420,7 @@ regolato in modo che la spinta dell’elica/girante sia parallela alla linea del
 della chiglia con uno scarto entro ± 2. Questa situazione è indicata qui di seguito
 come assetto di livello per tutte le condizioni di prova.
 Nelle misurazioni l’elica/girante deve essere selezionata in modo tale che la velocità
-del motore a pieno regime rientri entro ± 4 per cento della velocità del motore dichiarata all’assetto di livello, conformemente alla norma EN ISO 8665:2006446.
+del motore a pieno regime rientri entro ± 4 per cento della velocità del motore dichiarata all’assetto di livello, conformemente alla norma EN ISO 8665:2006447.
 Nel caso di motori con accensione a scintilla privi di regolatore di velocità, la velocità del motore dichiarata deve essere il punto medio dell’intervallo di velocità a pieno
 regime raccomandato dal fabbricante per la scelta dell’elica.
 Nel caso di motori a regolatori di velocità, la velocità del motore dichiarata deve
@@ -9459,23 +9428,23 @@ essere la velocità a regolazione automatica specificata dal fabbricante. Per le
 passo variabile, il passo deve essere regolato in modo da ottenere la velocità del
 motore dichiarata a pieno regime o il più possibile vicina al pieno regime.
 
-445
+446
 
 Aggiornato dal n. II dell’O dell’11 set. 1991 (RU 1992 219), dell’8 apr. 1998 (RU 1998
 1476) e dal n. II cpv. 3 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351
 5557, 2016 471).
-446 Questa norma può essere consultata o acquistata presso l’Associazione svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+447 Questa norma può essere consultata o acquistata presso l’Associazione svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
-151
+150
+
+O sulla navigazione interna
 
 747.201.1
-
-Navigazione
 
 2. Apparecchi e unità di misura
 Le misurazioni sono eseguite secondo i tempi di «FAST/risposta rapida».
 Agli apparecchi impiegati per la misurazione delle emissioni acustiche si applicano i
-requisiti dell’ordinanza del 15 febbraio 2006447 sugli strumenti di misurazione e le
+requisiti dell’ordinanza del 15 febbraio 2006448 sugli strumenti di misurazione e le
 relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
 3. Luogo delle misurazioni
 
@@ -9495,7 +9464,7 @@ Durante le misurazioni nessuno deve trovarsi tra il battello da esaminare ed il 
 
 Il percorso di prova deve essere segnalato, per esempio, mediante boe. Il punto di
 partenza deve trovarsi a una distanza sufficientemente grande, in modo che sia
-garantito un funzionamento regolare dell’impianto448 di propulsione nel momento in
+garantito un funzionamento regolare dell’impianto449 di propulsione nel momento in
 cui il natante passa davanti al microfono.
 Il microfono è posto da 2 a 6 m sopra la superficie dell’acqua e orientato perpendicolarmente al percorso di prova. L’altezza rispetto alla superficie riflettente solida
 sulla quale è posto deve essere di 1,2 a 1,5 m. Per le misurazioni, la distanza tra il
@@ -9509,36 +9478,36 @@ quello valido.
 Per tener conto dell’imprecisione degli apparecchi, i risultati ottenuti durante le
 misurazioni devono essere abbassati di 1 dB (A).
 
-447
 448
-
-152
+449
 
 RS 941.210
 Nuova espr. giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015
 4351).
 
-Navigazione interna. O
+151
 
 747.201.1
+
+Navigazione
 
 Qualora il risultato superasse il livello massimo ammissibile è eseguita un’altra serie
 di misurazioni, con due passaggi nelle due direzioni. In tal caso è determinante il
 secondo dei risultati più elevati ottenuti.
 
+152
+
+O sulla navigazione interna
+
+747.201.1
+
 153
 
 747.201.1
 
-154
-
 Navigazione
 
-Navigazione interna. O
-
-747.201.1
-
-Allegato 11449
+Allegato 11450
 (art. 139)
 
 Potenza di propulsione ammissibile per le imbarcazioni da
@@ -9585,7 +9554,9 @@ motore entrobordo
 – battelli a dislocamento con motore fuoribordo
 3.
 
-449
+450
+
+154
 
 48
 
@@ -9595,13 +9566,11 @@ alla prima cifra decimale superiore o inferiore.
 Aggiornato dal n. II dell’O dell’11 set. 1991 (RU 1992 219) e dal n. II cpv. 1 dell’O del
 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 
-155
-
 747.201.1
 
-Navigazione
+O sulla navigazione interna
 
-Allegato 12450
+Allegato 12451
 (art. 100)
 
 Calcolo della superficie velica
@@ -9647,9 +9616,7 @@ l 2  h2
 Nella formula:
 12
 
-450
-
-156
+451
 
 indica la lunghezza dell’albero maestro misurata dal tanghero fino a metà
 della marca superiore di misurazione. In caso di mancanza d’una tale marca,
@@ -9659,11 +9626,13 @@ all’albero.
 Aggiornato dal n. II cpv. 1 dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 (RU 2001 1089).
 
-Navigazione interna. O
+155
+
+747.201.1
 
 h2
 
-747.201.1
+Navigazione
 
 indica l’altezza tra il centro della marca inferiore di misurazione ed il centro
 di quella superiore. In mancanza di tali marche, l’altezza è misurata dal tanghero all’anello portaganci della vela maestra issata al massimo; nel caso in
@@ -9678,13 +9647,13 @@ caso.
 
 Gli arrotondamenti prodotti dalle ralinghe non vengono presi in considerazione.
 
-157
+156
+
+O sulla navigazione interna
 
 747.201.1
 
-Navigazione
-
-Allegato 13451
+Allegato 13452
 (art. 143)
 
 Marca di immersione
@@ -9701,24 +9670,24 @@ d. Disposizione che navigano sia in zona 2 sia in zona 3
 e. Disposizione delle marche di immersione per le zone 2 o 3
 
 *) Altezza delle cifre 8 cm
-451
-
-158
+452
 
 Aggiornato dal n. II dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 
+157
+
 747.201.1
 
-Navigazione interna. O
+Navigazione
 
-Allegato 14452
+Allegato 14453
 (art. 144 e 145)
 
 Calcolo del bordo libero dei battelli per il trasporto delle merci
 con insellamento e sovrastrutture
 1.
 
-Il bordo libero dei battelli per il trasporto di merci453 con insellamento e sovrastrutture si calcola secondo la formula:
+Il bordo libero dei battelli per il trasporto di merci454 con insellamento e sovrastrutture si calcola secondo la formula:
 k  se  k 2  se 2
 F  Fo  1  c   1 1
 15
@@ -9760,18 +9729,18 @@ p indica il coefficiente ottenuto in funzione del rapporto x/L, dove x è la
 distanza tra l’estremità del battello ed il punto dove l’insellamento è
 uguale a 0,25 s.
 
-452
+453
 
 Aggiornato dal n. II cpv. 2 dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007
 (RU 2007 2275).
-453 Nuova espr. giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
+454 Nuova espr. giusta il n. I dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261).
 
-159
+158
 
 747.201.1
 
-Navigazione
+O sulla navigazione interna
 
 x/L
 
@@ -9842,13 +9811,13 @@ B
 Qualora
 è inferiore a 0,6 la lunghezza efficace le è uguale a zero.
 
-160
+159
 
 747.201.1
 
-Navigazione interna. O
-
 4.
+
+Navigazione
 
 L’aumento della distanza di sicurezza secondo l’articolo 145 capoverso 2 lettera b, varia in funzione del rapporto tra la larghezza della cala sul ponte (b)
 e la larghezza del battello (B’); essa si ricava dalla tabella seguente:
@@ -9890,21 +9859,21 @@ in zona 3
 Per i valori intermedi b/B, l’aumento si ottiene mediante interpolazione lineare.
 5.
 
-Il calcolo del bordo libero sarà effettuato secondo il modello seguente:454
+Il calcolo del bordo libero sarà effettuato secondo il modello seguente:455
 …
 
-454
+455
+
+160
 
 I moduli contenuti in questo n., pubblicati nella RU 1979 337, non sono più riprodotti
 nella RS.
 
-161
-
 747.201.1
 
-Navigazione
+O sulla navigazione interna
 
-Allegato 15455
+Allegato 15456
 (art. 132 cpv. 1 e 163 cpv. 1 lett. m)
 
 Attrezzatura minima
@@ -9951,9 +9920,7 @@ remi o pagaia, ammesso che il natante possa in tal modo essere mosso o manovrato
 – ancora con gomena o catena
 – cordame
 – attingitoio per l’acqua o secchio*
-455
-
-162
+456
 
 Aggiornato dai n. II dell’O dell’11 set. 1991 (RU 1992 219), dell’8 apr. 1998
 (RU 1998 1476), dal n. II cpv. 1 dell’O del 9 mar. 2001 (RU 2001 1089), dal n. II cpv. 2
@@ -9961,15 +9928,17 @@ dell’O del 2 mag. 2007 (RU 2007 2275), dal n. II delle O del 18 giu. 2008 (RU 
 3221), dal n. II cpv. 1 dell’O del 15 gen. 2014 (RU 2014 261) e dal n. II cpv. 3 dell’O del
 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
-Navigazione interna. O
-
-–
-–
-–
-–
-–
+161
 
 747.201.1
+
+–
+–
+–
+–
+–
+
+Navigazione
 
 gaffa
 remi o pagaia
@@ -10033,11 +10002,11 @@ disposizioni del fabbricante concernenti l’installazione.
 
 – 1 cassetta di pronto soccorso con imballaggio impermeabile (per almeno 5 gommoni)
 
-163
+162
+
+O sulla navigazione interna
 
 747.201.1
-
-Navigazione
 
 – 1 sacco da lanciare con cima galleggiante di almeno 20 m (diametro minimo
 8 mm)
@@ -10064,7 +10033,7 @@ La carta nautica può essere chiesta al Touring Club Svizzero, Rad+Freizeit, cas
 8. Battelli per il trasporto a titolo professionale di dodici passeggeri al massimo
 
 – ancora con gomena o catena ai sensi dell’articolo 38 dell’ordinanza del 14 marzo
-1994456 sulla costruzione dei battelli e delle disposizioni d’esecuzione
+1994457 sulla costruzione dei battelli e delle disposizioni d’esecuzione
 – cordame
 – pompa di sentina ai sensi dell’articolo 31 dell’ordinanza del 14 marzo 1994 sulla
 costruzione dei battelli e delle disposizioni di esecuzione
@@ -10077,31 +10046,31 @@ costruzione dei battelli e delle disposizioni di esecuzione
 – bussola
 – fanale d’emergenza
 
-456
-
-164
+457
 
 RS 747.201.7
 
-Navigazione interna. O
-
-747.201.1
-
-Allegato 16457
-(art. 111)
-
-457
-
-Introdotto dal n. II dell’O dell’11 set. 1991 (RU 1992 219). Abrogato dal n. II cpv. 1
-dell’O dell’8 apr. 1998, con effetto dal 15 mag. 1998 (RU 1998 1476).
-
-165
+163
 
 747.201.1
 
 Navigazione
 
-Allegato 17458
+Allegato 16458
+(art. 111)
+
+458
+
+164
+
+Introdotto dal n. II dell’O dell’11 set. 1991 (RU 1992 219). Abrogato dal n. II cpv. 1
+dell’O dell’8 apr. 1998, con effetto dal 15 mag. 1998 (RU 1998 1476).
+
+O sulla navigazione interna
+
+747.201.1
+
+Allegato 17459
 (art. 129)
 
 Impianti a gas liquido
@@ -10109,28 +10078,28 @@ Impianti a gas liquido
 
 secondo le regole riconosciute della tecnica, illustrate nella direttiva «Gas liquefatti»,
 n. 2388, della Commissione federale di coordinamento per la sicurezza sul lavoro
-(CFSL), edizione luglio 2001459, parte 4 (Uso di gas liquefatti su battelli).
+(CFSL), edizione luglio 2001460, parte 4 (Uso di gas liquefatti su battelli).
 2 Agli impianti a gas liquido a bordo dei battelli per passeggeri si applicano anche le
 
-disposizioni dell’ordinanza del 14 marzo 1994460 sulla costruzione dei battelli,
+disposizioni dell’ordinanza del 14 marzo 1994461 sulla costruzione dei battelli,
 nonché le relative disposizioni esecutive del Dipartimento.
 
-458
+459
 
 Introdotto dal n. II dell’O dell’11 set. 1991 (RU 1992 219). Nuovo testo giusta il n. II
 cpv. 2 del 15 gen. 2014, in vigore dal 15 feb. 2014 (RU 2014 261).
-459 La direttiva può essere consultata gratuitamente sul sito Internet della CFSL:
+460 La direttiva può essere consultata gratuitamente sul sito Internet della CFSL:
 www.ekas.admin.ch > Documentazione > Ordinazioni > Direttive CFSL. Può essere ordinata allo stesso indirizzo Internet o all’indirizzo postale CFSL, Casella postale,
 6002 Lucerna.
-460 RS 747.201.7
+461 RS 747.201.7
 
-166
+165
 
 747.201.1
 
-Navigazione interna. O
+Navigazione
 
-Allegato 18461
+Allegato 18462
 (art. 138a e 148f)
 
 Numero di persone ammesso sulle imbarcazioni da diporto e sui
@@ -10187,19 +10156,19 @@ S
 Nella formula, S è, in m2, la superficie in proiezione all’interno delle camere
 ad aria.
 
-461
+462
+
+166
 
 Introdotto dal n. II dell’O dell’11 set. 1991 (RU 1992 219). Aggiornato dal n. II dell’O
 dell’8 apr. 1998 (RU 1998 1476), dal n. II cpv. 1 dell’O del 9 mar. 2001 (RU 2001 1089) e
 dal n. II cpv. 2 dell’O del 2 mag. 2007, in vigore dal 1° dic. 2007 (RU 2007 2275).
 
-167
-
-747.201.1
+O sulla navigazione interna
 
 c.
 
-Navigazione
+747.201.1
 
 per i gommoni la formula è
 P = (Li × Bi) / 0,45
@@ -10242,13 +10211,13 @@ più vicino al timone dev’essere almeno di 50 cm.
 
 Le imbarcazioni a vela devono offrire uno spazio sufficiente per un azionamento sicuro delle vele e del timone.
 
-168
-
-Navigazione interna. O
+167
 
 747.201.1
 
-Allegato 19462
+Navigazione
+
+Allegato 19463
 (art. 86 cpv. 1)
 
 Programmi d’esame
@@ -10271,7 +10240,7 @@ Leggi e ordinanze
 
 112
 
-Basi elementari della condotta dei battelli463
+Basi elementari della condotta dei battelli464
 – lavori d’equipaggio
 – caratteristiche di manovrabilità dei battelli a motore
 – navigazione nelle acque correnti
@@ -10315,18 +10284,18 @@ Manovre di ancoraggio
 
 227
 
-462
+463
 
 Introdotto dal n. II dell’O dell’11 set. 1991 (RU 1992 219). Aggiornato dal n. II dell’O
 del 2 mag. 2007 (RU 2007 2275), dal n. II cpv. 1 dell’O del 15 gen. 2014 (RU 2014 261) e
 dal n. II cpv. 3 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
-463 Questa materia può essere oggetto dell’esame pratico.
+464 Questa materia può essere oggetto dell’esame pratico.
 
-169
+168
+
+O sulla navigazione interna
 
 747.201.1
-
-Navigazione
 
 23
 
@@ -10355,7 +10324,7 @@ calme
 
 B. Programma d’esame per la licenza di condurre della categoria B
 Il programma d’esame per la licenza di condurre della categoria B è retto
-dall’articolo 43 dell’ordinanza del 14 marzo 1994464 sulla costruzione dei battelli e
+dall’articolo 43 dell’ordinanza del 14 marzo 1994465 sulla costruzione dei battelli e
 dalle pertinenti disposizioni d’esecuzione del DATEC.
 
 C. Programma d’esame per la licenza di condurre della categoria C
@@ -10371,8 +10340,7 @@ Diritto della navigazione
 
 Leggi, ordinanze e regolamenti
 – legge federale sulla navigazione interna
-– ordinanza sulla navigazione nelle acque svizzere (ordinanza sulla
-navigazione interna)
+– ordinanza sulla navigazione nelle acque svizzere (ordinanza sulla navigazione interna)
 – regolamenti e ordinanze per le acque di confine
 
 112
@@ -10404,15 +10372,15 @@ Sicurezza a bordo
 
 Conoscenza delle manovre
 
-464
-
-170
+465
 
 RS 747.201.7
 
-Navigazione interna. O
+169
 
 747.201.1
+
+Navigazione
 
 14
 
@@ -10491,15 +10459,16 @@ Incendio
 Navigazione con barra di emergenza
 – rotta in linea retta
 – accosto da tribordo e da babordo
-171
 
-747.201.1
+170
+
+O sulla navigazione interna
 
 247
 248
 249
 
-Navigazione
+747.201.1
 
 Ancoraggio
 Servizio di rimorchiaggio
@@ -10518,13 +10487,12 @@ Diritto della navigazione
 
 Leggi e ordinanze
 – legge federale sulla navigazione interna
-– ordinanza sulla navigazione nelle acque svizzere (ordinanza sulla
-navigazione interna).
+– ordinanza sulla navigazione nelle acque svizzere (ordinanza sulla navigazione interna).
 – regolamenti e ordinanze per le acque di confine
 
 112
 
-Basi elementari della condotta dei natanti465
+Basi elementari della condotta dei natanti466
 – lavori d’equipaggio
 – tecnica della vela
 
@@ -10582,25 +10550,38 @@ Ricupero dell’uomo in acqua
 225
 226
 
-465
-
-172
+466
 
 Questa materia può essere oggetto dell’esame pratico.
 
-Navigazione interna. O
+171
+
+747.201.1
 
 243
 244
 245
 246
 
-747.201.1
+172
 
 Navigazione su diverse rotte
 Issare e ammainare le vele, a una boa e in corso di rotta
 Manovra con virate con vento di prua e di poppa
 Accosto a una boa o a un pontile e partenza
+
+Navigazione
+
+O sulla navigazione interna
+
+747.201.1
+
+Allegati 20 a 26467
+
+467
+
+Introdotti dal n. II cpv. 2 dell’O del 9 mar. 2001 (RU 2001 1089). Abrogati dal n. II cpv. 4
+dell’O del 14 ott. 2015, con effetto dal 15 feb. 2016 (RU 2015 4351).
 
 173
 
@@ -10608,25 +10589,25 @@ Accosto a una boa o a un pontile e partenza
 
 Navigazione
 
-Allegati 20 a 26466
+Allegato 26a468
 
-466
+468
 
 174
 
-Introdotti dal n. II cpv. 2 dell’O del 9 mar. 2001 (RU 2001 1089). Abrogati dal n. II cpv. 4
-dell’O del 14 ott. 2015, con effetto dal 15 feb. 2016 (RU 2015 4351).
+Introdotto dal n. II cpv. 4 dell’O del 2 mag. 2007 (RU 2007 2275). Abrogato dal n. II cpv.
+4 dell’O del 14 ott. 2015, con effetto dal 15 feb. 2016 (RU 2015 4351).
 
-Navigazione interna. O
+O sulla navigazione interna
 
 747.201.1
 
-Allegato 26a467
+Allegato 27 a 31469
 
-467
+469
 
-Introdotto dal n. II cpv. 4 dell’O del 2 mag. 2007 (RU 2007 2275). Abrogato dal n. II cpv.
-4 dell’O del 14 ott. 2015, con effetto dal 15 feb. 2016 (RU 2015 4351).
+Introdotti dal n. II cpv. 2 dell’O del 9 mar. 2001 (RU 2001 1089). Abrogati dal n. II cpv. 4
+dell’O del 14 ott. 2015, con effetto dal 15 feb. 2016 (RU 2015 4351).
 
 175
 
@@ -10634,27 +10615,14 @@ Introdotto dal n. II cpv. 4 dell’O del 2 mag. 2007 (RU 2007 2275). Abrogato da
 
 Navigazione
 
-Allegato 27 a 31468
-
-468
-
-176
-
-Introdotti dal n. II cpv. 2 dell’O del 9 mar. 2001 (RU 2001 1089). Abrogati dal n. II cpv. 4
-dell’O del 14 ott. 2015, con effetto dal 15 feb. 2016 (RU 2015 4351).
-
-Navigazione interna. O
-
-747.201.1
-
-Allegato 32469
+Allegato 32470
 (art. 100 cpv. 2 e 4)
 
 Programma d’esame per le imbarcazioni sportive
 1.
 
 Oltre alla prova della conformità ai requisiti di sicurezza essenziali di cui
-all’allegato I della direttiva UE sulle imbarcazioni da diporto470, devono essere esaminati i requisiti per le imbarcazioni sportive di cui all’articolo 107
+all’allegato I della direttiva UE sulle imbarcazioni da diporto471, devono essere esaminati i requisiti per le imbarcazioni sportive di cui all’articolo 107
 (Principio) secondo il seguente programma:
 a. Verbale dell’ispezione tecnica
 Il verbale dell’ispezione tecnica comprende l’ispezione degli impianti
@@ -10669,27 +10637,26 @@ rumore in esercizio dei battelli a motore giusta l’articolo 109b e
 l’allegato 10. Alle imbarcazioni sportive si applicano in particolare le
 disposizioni dell’articolo 109b capoversi 1–3. Per le imbarcazioni sportive, per le quali l’osservanza dei valori limite di cui all’articolo 109a
 può essere dimostrata con una dichiarazione di conformità secondo
-l’articolo 148j, non è necessario un verbale della misurazione del
-rumore.
+l’articolo 148j, non è necessario un verbale della misurazione del rumore.
 
 2.
 
 I verbali d’esame devono essere redatti nelle tre lingue ufficiali svizzere; i
 relativi modelli sono disponibili presso l’Associazione dei servizi della navigazione.
 
-469
+470
 
 Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001 (RU 2001 1089). Nuovo testo giusta il n.
 II cpv. 3 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
-470 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
+471 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1 lett. a n. 15.
 
-177
+176
+
+O sulla navigazione interna
 
 747.201.1
 
-Navigazione
-
-Allegato 33471
+Allegato 33472
 (art. 100 cpv. 4)
 
 Verbale di collaudo
@@ -10729,18 +10696,18 @@ navigazione.
 L’ente che mette a disposizione il verbale di collaudo è libero di definirne la
 forma. Il verbale deve tuttavia contenere almeno i dati di cui al capoverso 1.
 
-471
-
-178
+472
 
 Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001 (RU 2001 1089). Nuovo testo giusta il
 n. II cpv. 3 dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016 (RU 2015 4351).
 
+177
+
 747.201.1
 
-Navigazione interna. O
+Navigazione
 
-Allegato 34472
+Allegato 34473
 (art. 133 cpv. 4)
 
 Requisiti degli apparecchi Satnav e della loro istallazione
@@ -10773,8 +10740,6 @@ diagonale minima dello schermo del monitor pari a 14 cm.
 
 2. Istallazione degli apparecchi
 
-472
-
 a.
 
 Il sensore di posizione (ad es. l’antenna di apparecchi Satnav) deve essere
@@ -10790,13 +10755,9 @@ c.
 L’apparecchio Satnav deve essere istallato stabilmente nel posto di governo
 entro il normale campo visivo del conduttore.
 
+473
+
+178
+
 Introdotto dal n. II cpv. 3 dell’O del 15 gen. 2014, in vigore dal 15 feb. 2014
 (RU 2014 261).
-
-179
-
-747.201.1
-
-180
-
-Navigazione
