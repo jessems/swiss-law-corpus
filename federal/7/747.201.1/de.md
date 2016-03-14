@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV)"
 short: "BSV"
 lang: "de"
-version: "2016-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20160215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20160215-de-pdf-a.pdf"
+version: "2016-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20160315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20160315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Gewässern
 747.201.1
 
 (Binnenschifffahrtsverordnung, BSV)1
-vom 8. November 1978 (Stand am 15. Februar 2016)
+vom 8. November 1978 (Stand am 15. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24b Absätze 5 und 6 sowie 56 des Bundesgesetzes
@@ -663,14 +663,14 @@ lich in der Mittellängsebene anzubringen.
 
 umlicht seitlich aus der Mittellängsebene versetzt angebracht werden, sofern das
 Anbringen in der Mittellängsebene nicht möglich ist. In diesem Fall muss ein Kombinations-Seitenlicht in der Mittellängsebene des Schiffes oder so nahe wie möglich
-der Längsebene angebracht werden, in der das seitlich versetzte Topp- oder Rundumlicht montiert ist.
+der Längsebene angebracht werden, in der das seitlich versetzte Topp- oder Rundumlicht montiert ist.44
 8 Auf Schiffen, ausgenommen auf Sportbooten und Vergnügungsschiffen, muss das
 
 Hecklicht in der Mittellängsebene des Schiffes angebracht werden.
 9 Auf Sportbooten und Vergnügungsschiffen ist das Hecklicht so nahe wie möglich
 
 dem Heck anzubringen.
-Art. 1944
+Art. 1945
 
 Sichtweite und Stärke der Lichter
 
@@ -681,9 +681,11 @@ gnügungsschiffen, muss bei dunkler Nacht und bei klarer Luft mindestens betrage
 
 43
 44
+45
 
 Eingefügt durch Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
+Die Berichtigung vom 15. März 2016 betrifft nur den französischen Text (AS 2016 919).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 
@@ -803,7 +805,7 @@ einer Weise zu gebrauchen, für die sie nicht vorgeschrieben oder zugelassen sin
 2 Für
 
 bestimmte Zwecke kann das Bundesamt für Verkehr andere Sichtzeichen
-bewilligen.45
+bewilligen.46
 
 Art. 22
 
@@ -830,7 +832,7 @@ b.
 blenden und dadurch die Schifffahrt oder den Verkehr an Land gefährden
 oder behindern.
 
-Art. 2446
+Art. 2447
 
 Schiffe mit Maschinenantrieb
 
@@ -851,8 +853,8 @@ ein Hecklicht.
 
 2 Für Schiffe von Berufsfischern sind auch zulässig:
 
-45
 46
+47
 
 a.
 
@@ -908,7 +910,7 @@ b.
 
 auf Sportbooten und Vergnügungsschiffen, deren Rumpflänge 7 m und deren Geschwindigkeit über Grund 7 Knoten (ca. 13 km/h) nicht übersteigt, sofern dies im Schiffsausweis eingetragen ist.
 
-Art. 2547
+Art. 2548
 
 Schiffe ohne Maschinenantrieb
 
@@ -948,9 +950,9 @@ Schiffe beim Stillliegen
 
 1 Schiffe, ausgenommen solche, die am Ufer oder an einem behördlich bewilligten
 
-Liegeplatz festgemacht sind, führen beim Stillliegen bei Nacht ein weisses gewöhnliches Rundumlicht.48
-47
+Liegeplatz festgemacht sind, führen beim Stillliegen bei Nacht ein weisses gewöhnliches Rundumlicht.49
 48
+49
 
 14
 
@@ -966,7 +968,7 @@ Binnenschifffahrtsverordnung
 2 Wenn es die Sicherheit der Schifffahrt erfordert, sind schwimmende Geräte so zu
 
 beleuchten, dass ihre Umrisse erkennbar sind.
-Art. 2749
+Art. 2750
 
 Vorrangschiffe
 
@@ -992,7 +994,7 @@ Schutz gegen Wellenschlag
 
 Schiffe, die in besonderem Einsatz (Messungen, Gewässeruntersuchungen und Rettungsaktionen) vor Wellenschlag geschützt werden müssen, dürfen mit Bewilligung
 der zuständigen Behörde führen:
-a.50 bei Nacht zusätzlich zu den vorgeschriebenen Lichtern ein rotes gewöhnliches Rundumlicht und etwa 1 m darunter ein weisses gewöhnliches Rundumlicht;
+a.51 bei Nacht zusätzlich zu den vorgeschriebenen Lichtern ein rotes gewöhnliches Rundumlicht und etwa 1 m darunter ein weisses gewöhnliches Rundumlicht;
 b.
 
 Art. 29
@@ -1004,7 +1006,7 @@ Gefährliche Verankerungen
 
 1 Schiffe, deren Verankerungen die Schifffahrt gefährden können, führen:
 
-a.51 bei Nacht zwei im Abstand von mindestens 1 m übereinander gesetzte
+a.52 bei Nacht zwei im Abstand von mindestens 1 m übereinander gesetzte
 weisse gewöhnliche Rundumlichter;
 b.
 
@@ -1013,12 +1015,12 @@ bei Tag zwei übereinander gesetzte weisse Flaggen.
 2 Wenn es die Sicherheit der Schifffahrt erfordert, sind die einzelnen Verankerungen
 
 bei Nacht mit weissen gewöhnlichen Rundumlichtern, bei Tag mit gelben
-Schwimmkörpern zu kennzeichnen.52
+Schwimmkörpern zu kennzeichnen.53
 
-49
 50
 51
 52
+53
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
@@ -1036,11 +1038,11 @@ Art. 30
 
 Schifffahrt
 
-Schiffe der Armee, der Polizei und von Hilfsdiensten53
+Schiffe der Armee, der Polizei und von Hilfsdiensten54
 
 1 Schiffe der Armee und der Polizei dürfen in dringlichem Einsatz ein oder mehrere
 von allen Seiten sichtbare blaue Blinklichter führen. Mit Bewilligung der zuständigen Behörde dürfen auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr
-und der Rettungsdienste in dringlichem Einsatz solche Lichter führen.54
+und der Rettungsdienste in dringlichem Einsatz solche Lichter führen.55
 2 Will ein Schiff der Polizei, der Grenzwache oder der Fischereiaufsicht mit einem
 
 anderen Schiff Verbindung aufnehmen, so zeigt es die Flagge Buchstabe «K» der
@@ -1048,7 +1050,7 @@ Internationalen Flaggenordnung (Flagge, deren Hälfte am Stock gelb, deren ander
 Hälfte blau ist).
 Art. 31
 
-Fischereischiffe auf Fang55
+Fischereischiffe auf Fang56
 
 1 Schiffe der Berufsfischer führen während des Setzens und Einholens der Netze:
 
@@ -1058,7 +1060,7 @@ bei Nacht ein gelbes gewöhnliches Rundumlicht;
 
 b.
 
-bei Tag einen gelben Ball.56
+bei Tag einen gelben Ball.57
 
 2 Schiffe, die bei Tag mit der Schleppangel fischen, führen einen weissen Ball.
 
@@ -1072,10 +1074,10 @@ Flaggenordnung (Doppelstander, dessen Hälfte am Stock weiss, dessen andere
 Hälfte blau ist) aufzustellen.
 2 Beim Tauchen vom Gewässer aus muss die Tafel nach Absatz 1 am Schiff ange-
 
-bracht und von allen Seiten sichtbar sein.57
+bracht und von allen Seiten sichtbar sein.58
 3 Bei Nacht und unsichtigem Wetter ist die Tafel nach den Absätzen 1 und 2 wirk-
 
-sam anzuleuchten.58
+sam anzuleuchten.59
 
 24 Schallzeichen der Schiffe
 Art. 33
@@ -1085,12 +1087,12 @@ Allgemeines
 1 Die vorgeschriebenen und zugelassenen Schallzeichen nach Anhang 3 sind zu
 
 geben:
-53
 54
 55
 56
 57
 58
+59
 
 16
 
@@ -1111,7 +1113,7 @@ Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 
 Binnenschifffahrtsverordnung
 
-a.59 auf Motorschiffen, ausgenommen auf Vergnügungsschiffen und Sportbooten, mittels mechanisch oder elektrisch betriebenen Schallgeräten;
+a.60 auf Motorschiffen, ausgenommen auf Vergnügungsschiffen und Sportbooten, mittels mechanisch oder elektrisch betriebenen Schallgeräten;
 b.
 
 auf anderen Schiffen mittels einer geeigneten Hupe oder eines geeigneten
@@ -1127,7 +1129,7 @@ Schläge auf Metall ersetzt werden.
 4 Schiffe der Polizei dürfen in dringlichem Einsatz ein wechseltoniges Zweiklang-
 
 horn oder eine Sirene verwenden. Mit Bewilligung der zuständigen Behörde dürfen
-auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr und der Rettungsdienste in dringlichem Einsatz solche Geräte verwenden.60
+auch Schiffe der Zollverwaltung, der Feuerwehr, der Ölwehr und der Rettungsdienste in dringlichem Einsatz solche Geräte verwenden.61
 Art. 34
 
 Schallzeichen
@@ -1178,11 +1180,11 @@ Verbotene Schallzeichen
 einer Weise zu gebrauchen, für die sie nicht vorgeschrieben oder zugelassen sind.
 2 Für bestimmte Zwecke kann das Bundesamt für Verkehr andere Schallzeichen
 
-bewilligen.61
+bewilligen.62
 
-59
 60
 61
+62
 
 Fassung gemäss Ziff. I der V vom 9. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1089).
@@ -1229,7 +1231,7 @@ gekennzeichnet.
 sene Wasserflächen und Startgassen sind mit gelben, kugelförmigen Schwimmkörpern sowie mit am Ufer aufgestellten Tafeln E.5 (Anhang 4 Ziff. I) gekennzeichnet.
 Die seeseitigen Schwimmkörper der Startgassen haben den doppelten Durchmesser
 der übrigen, und der Topp des vom Gewässer aus gesehen linken Schwimmkörpers
-ist rot, derjenige des rechten grün bemalt.62
+ist rot, derjenige des rechten grün bemalt.63
 4 Die
 
 Fahrrinnen von Hafeneinfahrten sowie von Fluss- oder Kanalmündungen
@@ -1243,7 +1245,7 @@ zeichnet sein.
 6 Werden innerhalb der Uferzonen Startgassen für das Fahren mit Drachensegelbret-
 
 tern freigegeben, können diese mit am Ufer aufgestellten Tafeln E.5ter (Anhang 4
-Ziff. I) gekennzeichnet werden.63
+Ziff. I) gekennzeichnet werden.64
 Art. 38
 
 Hafeneinfahrten und Landestellen
@@ -1253,8 +1255,8 @@ Hafeneinfahrten und Landestellen
 Einfahrten in schiffbare Flüsse und Kanäle sind bei Nacht und unsichtigem Wetter
 auf dem vom Gewässer aus gesehen rechten Molenkopf mit einem grünen, auf dem
 linken mit einem roten Licht gekennzeichnet. Zusätzlich kann ein gelbes Ansteuerlicht angebracht sein.
-62
 63
+64
 
 18
 
@@ -1275,11 +1277,11 @@ sichtigem Wetter in der Regel mit einem oder mehreren roten Lichtern gekennzeich
 mit Zustimmung der zuständigen Behörde in gleicher Weise gekennzeichnet werden.
 4 Die in den Absätzen 1 und 2 genannten Lichter, ausgenommen die Ansteuerlichter,
 
-können Blitz- oder Taktlichter sein.64
+können Blitz- oder Taktlichter sein.65
 5 Orte, an denen das Baden verboten ist (Art. 77), können mit der Tafel A.14 (An-
 
-hang 4) gekennzeichnet werden.65
-Art. 3966
+hang 4) gekennzeichnet werden.66
+Art. 3967
 
 Ortungszeichen
 
@@ -1290,7 +1292,7 @@ zeichen nach Anhang 4 Ziffer II oder gelbe Blitzlichter verwendet werden.
 
 dernisse und -anlagen von deren Eigentümern mit ortsfesten oder schwimmenden
 Radarreflektoren nach Anhang 4 Ziffer I Buchstabe G.4 zu signalisieren.
-Art. 4067
+Art. 4068
 
 Sturmwarnzeichen
 
@@ -1305,17 +1307,17 @@ Sie wird möglichst frühzeitig ausgegeben.
 aufleuchtet) macht auf die Gefahr des Aufkommens von Winden mit Böenspitzen
 von über 33 Knoten (ca. 60 km/h) ohne nähere Zeitangabe aufmerksam.
 
-25a68 Fahrunfähigkeit
+25a69 Fahrunfähigkeit
 Art. 40a
 1 Fahrunfähigkeit wegen Alkoholeinwirkung (Angetrunkenheit) gilt in jedem Fall
 
 als erwiesen, wenn eine Person, die ein Schiff führt oder sich an dessen Führung
 beteiligt:
-64
 65
 66
 67
 68
+69
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 1991, in Kraft seit 1. Jan. 1992
 (AS 1992 219).
@@ -1405,7 +1407,7 @@ MDMA (Methylendioxymethylamphetamin)
 
 aufgeführten Substanzen gemäss ärztlicher Verschreibung einnehmen, gilt Fahrunfähigkeit nicht bereits beim Nachweis dieser Substanzen als erwiesen.
 
-25b69 Kontrolle der Fahrfähigkeit
+25b70 Kontrolle der Fahrfähigkeit
 Art. 40b
 
 Vortests
@@ -1418,7 +1420,7 @@ die Auskunft über die Alkoholisierung geben.
 stanz als Alkohol fahrunfähig ist und in diesem Zustand ein Schiff geführt oder sich
 an dessen Führung beteiligt oder einen nautischen Dienst an Bord des Schiffs ausgeübt hat, so kann die Polizei zum Nachweis von Betäubungs- oder Arzneimitteln
 namentlich im Urin, Speichel oder Schweiss Vortests durchführen.
-69
+70
 
 20
 
@@ -1459,11 +1461,11 @@ des Geräteherstellers.
 Alkoholkonzentration (mg/l) mit einem Faktor von 2000 l/kg in den Blutalkoholgehalt (g/kg) umrechnen.
 3 Für die Geräte, mit denen die Atem-Alkoholprobe durchgeführt wird, gelten die
 
-Messmittelverordnung vom 15. Februar 200670 und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
+Messmittelverordnung vom 15. Februar 200671 und die entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
 4 Die Handhabung der Geräte zur Durchführung von Atem-Alkoholproben richtet
 
 sich nach Artikel 11 Absatz 3 der Strassenverkehrskontrollverordnung vom
-28. März 200771 (SKV).
+28. März 200772 (SKV).
 5 Für die Probe sind zwei Messungen erforderlich. Weichen diese um mehr als
 
 0,10 Promille voneinander ab, so sind zwei neue Messungen vorzunehmen. Ergeben
@@ -1486,8 +1488,8 @@ tiefere Wert der beiden Messungen einer Blutalkoholkonzentration von
 7 Für eine Person, die ein gewerbsmässig eingesetztes Schiff führt, an dessen Führung beteiligt ist oder einen nautischen Dienst an Bord des Schiffs ausübt, gilt eine
 Fahrunfähigkeit nach Artikel 40a Absatz 2 als erwiesen, wenn der tiefere Wert der
 beiden Messungen einer Blutalkoholkonzentration von 0,10 Promille und mehr, aber
-70
 71
+72
 
 SR 941.210
 SR 741.013
@@ -1499,7 +1501,7 @@ SR 741.013
 Schifffahrt
 
 weniger als 0,80 entspricht und die betroffene Person diesen Wert unterschriftlich
-anerkennt.72
+anerkennt.73
 Art. 40d
 
 Blut- und Urinuntersuchung
@@ -1543,7 +1545,7 @@ möglich und es bestehen Hinweise auf Fahrunfähigkeit.
 dafür bestehen, dass die betroffene Person wegen einer anderen Substanz als Alkohol fahrunfähig ist und in diesem Zustand ein Schiff geführt, sich an dessen Führung
 beteiligt oder einen nautischen Dienst an Bord des Schiffs ausgeübt hat.
 
-72
+73
 
 22
 
@@ -1585,7 +1587,7 @@ Bst. d in Verbindung mit Abs. 2 und Art. 41a Abs. 1 BSG).
 stellungen der Polizei, die Anerkennung des Ergebnisses der Atem-Alkoholprobe
 sowie der Auftrag zur Blutentnahme und Sicherstellung von Urin oder die Bestätigung des Auftrags sind in einem Protokoll festzuhalten. Die Mindestanforderungen
 an die Form und den Inhalt des Protokolls richten sich sinngemäss nach Artikel 13
-Absatz 3 SKV73.
+Absatz 3 SKV74.
 Art. 40f
 
 Blutentnahme und Sicherstellung von Urin
@@ -1599,7 +1601,7 @@ angemessene Sichtkontrolle über die Probenahme auszuüben.
 3 Das Gefäss mit dem Blut oder dem Urin ist unverwechselbar anzuschreiben, trans-
 
 portsicher zu verpacken, gekühlt aufzubewahren und auf dem schnellsten Weg an
-ein nach Artikel 14 Absatz 3 SKV74 anerkanntes Laboratorium zur Auswertung zu
+ein nach Artikel 14 Absatz 3 SKV75 anerkanntes Laboratorium zur Auswertung zu
 senden.
 Art. 40g
 
@@ -1610,10 +1612,10 @@ Art. 40g
 troffene Person auf die medizinisch feststellbaren Anzeichen von Fahrunfähigkeit
 aufgrund von Alkohol-, Betäubungs- oder Arzneimittelkonsum zu untersuchen. Die
 Mindestanforderungen an die Form und den Inhalt des entsprechenden Protokolls
-richten sich sinngemäss nach Artikel 15 Absatz 1 SKV75.
-73
+richten sich sinngemäss nach Artikel 15 Absatz 1 SKV76.
 74
 75
+76
 
 SR 741.013
 SR 741.013
@@ -1654,7 +1656,7 @@ begründet die daraus gezogenen Schlussfolgerungen.
 
 3 Die Anerkennung von Personen als Sachverständige richtet sich nach Artikel 16
 
-Absatz 3 SKV76.
+Absatz 3 SKV77.
 Art. 40i
 
 Andere Feststellung der Fahrunfähigkeit
@@ -1679,7 +1681,7 @@ Art. 40j
 Verfahren
 
 Die weiteren Anforderungen an das Verfahren zur Feststellung der Fahrunfähigkeit
-im Bereich der Schifffahrt infolge Alkohol-, Betäubungsmittel- oder Arzneimitteleinflusses richten sich nach den Ausführungsbestimmungen zur SKV77.
+im Bereich der Schifffahrt infolge Alkohol-, Betäubungsmittel- oder Arzneimitteleinflusses richten sich nach den Ausführungsbestimmungen zur SKV78.
 Art. 40k
 
 Diplomaten und Personen mit ähnlichem Status
@@ -1688,8 +1690,8 @@ Gegenüber einer Person, die ein Schiff führt, sich an dessen Führung beteilig
 einen nautischen Dienst an Bord des Schiffs ausübt und über diplomatische oder
 konsularische Vorrechte und Immunitäten verfügt, dürfen ohne ihre Zustimmung
 keine Untersuchungen zur Feststellung der Fahrunfähigkeit angeordnet werden.
-76
 77
+78
 
 24
 
@@ -1700,7 +1702,7 @@ Binnenschifffahrtsverordnung
 
 747.201.1
 
-25c78 Massnahmen zur Verhinderung der Ausübung
+25c79 Massnahmen zur Verhinderung der Ausübung
 einer nautischen Tätigkeit und Ausweisabnahme
 Art. 40l
 
@@ -1769,7 +1771,7 @@ Verfahren
 
 nautischen Tätigkeit sind schriftlich zu bestätigen unter Hinweis auf die gesetzliche
 Wirkung dieser Massnahmen.
-78
+79
 
 Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
@@ -1805,7 +1807,7 @@ werden.
 Zustand befindet, der die Führung des Schiffes ohne Gefährdung anderer Benutzer
 des Gewässers ausschliesst.
 
-25d79 Zeitraum des Ausweisentzugs
+25d80 Zeitraum des Ausweisentzugs
 Art. 40p
 Die Administrativbehörde kann den Entzug des Führerausweises für Schiffe auf die
 Monate April bis September festlegen.
@@ -1822,10 +1824,10 @@ rechtzeitig aus.
 2 Kurs- oder Geschwindigkeitsänderungen dürfen nicht zur Gefahr eines Zusammen-
 
 stosses führen.
-3 …80
+3 …81
 
-79
 80
+81
 
 26
 
@@ -1836,7 +1838,7 @@ Aufgehoben durch Ziff. I der V vom 15. Jan. 2014, mit Wirkung seit 15. Febr. 201
 
 Binnenschifffahrtsverordnung
 
-Art. 4281
+Art. 4282
 
 747.201.1
 
@@ -1844,7 +1846,7 @@ Besondere Regeln
 
 Schiffe, die kürzer sind als 2,50 m (Art. 16 Abs. 2 Bst. b), Strandboote und dergleichen (Art. 16 Abs. 2 Bst. c) dürfen nur in der inneren Uferzone (150 m) oder im
 Abstand von höchstens 150 m um sie begleitende Schiffe herum verkehren.
-Art. 42a82
+Art. 42a83
 
 Verhalten beim Nähern von Vorrangschiffen
 
@@ -1855,7 +1857,7 @@ Verhalten gegenüber Schiffen der Überwachungsbehörden
 
 Schiffen, die das blaue Blinklicht nach Artikel 30 Absatz 1 führen oder die Schallzeichen nach Artikel 33 Absatz 4 geben, weichen andere Schiffe aus. Nötigenfalls
 setzen sie ihre Geschwindigkeit herab oder halten an.
-Art. 4483
+Art. 4484
 
 Ausweichpflichtige Schiffe
 
@@ -1900,10 +1902,10 @@ Begegnen von Motorschiffen untereinander
 1 Fahren zwei Motorschiffe, von denen keines nach Artikel 44 ausweichpflichtig ist,
 
 so auf kreuzenden Kursen, dass die Gefahr eines Zusammenstosses nicht auszuschliessen ist, weicht das Schiff aus, welches das andere an Steuerbord hat.
-81
 82
-
 83
+
+84
 
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
@@ -1959,7 +1961,7 @@ b.
 wenn sie den Wind von derselben Seite haben, das luvwärtige Schiff.
 
 Die Luvseite ist diejenige Seite, die dem gesetzten Grosssegel gegenüber liegt.
-Art. 4884
+Art. 4885
 
 Verhalten beim Ausweichen
 
@@ -1975,7 +1977,7 @@ kreuzen.
 weder behindert noch gefährdet werden.
 3 Soweit wie möglich halten:
 
-84
+85
 
 28
 
@@ -2027,7 +2029,7 @@ Häfen und Landestellen
 1 Schiffe, die aus einem Hafen ausfahren, haben gegenüber den einfahrenden Schif-
 
 fen den Vorrang, sofern diese keine Vorrangschiffe oder Schiffe in Not sind. Vorrangschiffe oder Schiffe in Not haben die Einfahrt rechtzeitig durch Abgabe des
-Schallzeichens «drei lange Töne» anzukündigen.85
+Schallzeichens «drei lange Töne» anzukündigen.86
 2 Schiffe, die nicht in den Hafen einfahren wollen, dürfen den für das Ein- oder Aus-
 
 fahren anderer Schiffe erforderlichen Bereich weder befahren noch sich darin aufhalten.
@@ -2035,14 +2037,14 @@ fahren anderer Schiffe erforderlichen Bereich weder befahren noch sich darin auf
 
 behindert werden. Es ist verboten, an Landestellen festzumachen, die mit dem
 Zeichen A.9 bezeichnet und mit der Zusatztafel «Ausgenommen Kursschiffe»
-versehen sind.86
+versehen sind.87
 4 Von den Absätzen 2 und 3 sind Schiffe der Berufsfischer auf Fang ausgenommen,
 
-wenn die Verkehrslage dies gestattet und Vorrangschiffe nicht behindert werden.87
+wenn die Verkehrslage dies gestattet und Vorrangschiffe nicht behindert werden.88
 
-85
 86
 87
+88
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
@@ -2062,7 +2064,7 @@ Fahren in der Uferzone
 
 1 Motorschiffe, ausgenommen Kursschiffe, die nach dem offiziellen Fahrplan ver-
 
-kehren, Schiffe der Polizei, der Zollverwaltung und der Rettungskräfte dürfen:88
+kehren, Schiffe der Polizei, der Zollverwaltung und der Rettungskräfte dürfen:89
 a.
 
 die innere Uferzone nur befahren, um an- oder abzulegen, stillzuliegen oder
@@ -2078,7 +2080,7 @@ von 300 m vom Ufer, von Wasserpflanzenbeständen, die dem Ufer vorgelagert sind
 oder von Einbauten im Gewässer.
 2 Absatz 1 Buchstabe a gilt nicht:
 
-a.89 für Schiffe mit elektrischem Antrieb, sofern dessen Leistung 2 kW nicht
+a.90 für Schiffe mit elektrischem Antrieb, sofern dessen Leistung 2 kW nicht
 übersteigt;
 b.
 
@@ -2087,11 +2089,11 @@ für Schiffe der Berufsfischer auf Fang;
 c.
 
 für Schiffe, die mit der Schleppangel fischen, sofern die Zustimmung der
-zuständigen Behörde vorliegt.90
+zuständigen Behörde vorliegt.91
 
 3 Bestände von Wasserpflanzen wie Schilf, Binsen und Seerosen dürfen nicht befah-
 
-ren werden. In der Regel ist ein Abstand von mindestens 25 m einzuhalten.91
+ren werden. In der Regel ist ein Abstand von mindestens 25 m einzuhalten.92
 4 Die zuständige Behörde kann die Höchstgeschwindigkeit von 10 km/h auf die
 
 innere Uferzone beschränken, wenn:
@@ -2110,13 +2112,13 @@ Fahren mit Wasserski oder ähnlichen Geräten
 1 Das Wakesurfen sowie das Fahren mit Wasserski, Segelbrettern, Drachensegel-
 
 bretter, geschleppten aufblasbaren oder ähnlichen Geräten ist nur bei Tag und klarer
-Sicht gestattet, frühestens ab 08.00 Uhr und spätestens bis 21.00 Uhr.92
+Sicht gestattet, frühestens ab 08.00 Uhr und spätestens bis 21.00 Uhr.93
 
-88
 89
 90
 91
 92
+93
 
 30
 
@@ -2137,32 +2139,32 @@ Binnenschifffahrtsverordnung
 
 2 In Uferzonen ist das Wakesurfen sowie das Fahren mit Wasserski oder ähnlichen
 
-Geräten ausserhalb behördlich bewilligter Startgassen und gekennzeichneter, ausschliesslich diesem Zweck dienender Wasserflächen verboten.93
-2bis …94
+Geräten ausserhalb behördlich bewilligter Startgassen und gekennzeichneter, ausschliesslich diesem Zweck dienender Wasserflächen verboten.94
+2bis …95
 2ter Die zuständigen Behörden können das Fahren mit Drachensegelbrettern inner-
 
-halb der Uferzonen auf behördlich bewilligte und als solche gekennzeichnete Startgassen beschränken.95
+halb der Uferzonen auf behördlich bewilligte und als solche gekennzeichnete Startgassen beschränken.96
 3 Der
 
 Schiffsführer des schleppenden Schiffes muss von einer geeigneten Person
-begleitet sein, die das Schleppseil der Geräte und die gezogenen Personen beobachtet.96
+begleitet sein, die das Schleppseil der Geräte und die gezogenen Personen beobachtet.97
 
 4 Das
 
 schleppende Schiff und der Wasserskifahrer und die geschleppten Geräte
 haben von anderen Schiffen und von Badenden einen Abstand von mindestens 50 m
-zu halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.97
+zu halten. Das Schleppseil darf nicht elastisch sein und nicht leer im Wasser nachgezogen werden.98
 
 5 Das gleichzeitige Schleppen von mehr als zwei Wasserskifahrern oder Geräten ist
 
-verboten.98
+verboten.99
 6 Das Schleppen von Fluggeräten (Flugdrachen, Drachenfallschirmen und ähnlichen
 
 Geräten) ist verboten.
 7 Personen, die gezogen werden, müssen auf dem Zugschiff aufgenommen werden
 
-können. Dabei darf die im Schiffsausweis eingetragene höchstzulässige Personenzahl nicht überschritten werden.99
-Art. 54a100
+können. Dabei darf die im Schiffsausweis eingetragene höchstzulässige Personenzahl nicht überschritten werden.100
+Art. 54a101
 
 Fahren mit Tauchscootern
 
@@ -2176,19 +2178,16 @@ a.
 
 einer Behörde, der Polizei, der Armee oder einem Rettungsdienst angehören;
 
-93
+94
 
 Fassung gemäss Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
-94
+95
 Eingefügt durch Ziff. I der V vom 9. März 2001 (AS 2001 1089). Aufgehoben durch
 Ziff. I. 2 der V vom 15. Jan. 2014, mit Wirkung seit 15. Febr. 2016 (AS 2014 261).
-95
+96
 Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
-96
-Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 2275).
 97
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
@@ -2196,9 +2195,11 @@ Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
 99
-Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 2275).
-100 Eingefügt durch Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
+100 Eingefügt durch Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 2275).
+101 Eingefügt durch Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 
 31
@@ -2215,7 +2216,7 @@ c.
 
 diese im Rahmen von Forschungstätigkeiten einsetzen.
 
-Art. 55101
+Art. 55102
 
 Fahrt bei unsichtigem Wetter
 
@@ -2239,7 +2240,7 @@ Hörweite des Schiffsführers befinden oder durch eine Meldeeinrichtung mit ihm
 verbunden sein.
 6 Bei einer Radarfahrt kann auf den Ausguck nach Absatz 5 verzichtet werden.
 
-Art. 55a102
+Art. 55a103
 
 Ausfahrt bei unsichtigem Wetter
 
@@ -2249,12 +2250,12 @@ Geben der vorgeschriebenen Sicht- und Schallzeichen ausgerüstet sein.
 2 Schiffe, die bei unsichtigem Wetter ausfahren und dabei ihre Geschwindigkeit den
 
 Sichtverhältnissen anpassen, müssen entweder mit einem Kompass oder einem
-Satnav-Gerät oder einem Radargerät ausgerüstet sein.103
+Satnav-Gerät oder einem Radargerät ausgerüstet sein.104
 3 Schiffe, die eine Radarfahrt ausführen, müssen mindestens über folgende Naviga-
 
 tionsausrüstung verfügen:
 
-101
+102
 
 a.
 
@@ -2274,9 +2275,9 @@ Sprechfunkgerät, das den fernmelderechtlichen Vorschriften entspricht; Seefunka
 
 Fassung gemäss Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
-102 Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
+103 Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
-103 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
+104 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 
 32
@@ -2292,20 +2293,20 @@ und den jeweils geforderten Standard nach Artikel 133 erfüllen, können als gle
 
 Funkgerät jederzeit sicher bedienen kann. Erforderlichenfalls hat er die Pflicht, eine
 entsprechende Ausbildung zu besuchen.
-Art. 55b104
+Art. 55b105
 
 Radarfahrt von Vorrangschiffen
 
 Vorrangschiffe, deren Länge in der Konstruktionswasserlinie 20 m übersteigt und
 die nach einem Fahrplan verkehren, müssen mit einer betriebsbereiten Navigationsausrüstung nach Artikel 55a Absatz 3 ausgerüstet sein.
-Art. 56105
+Art. 56106
 
 Schallzeichen während der Fahrt bei unsichtigem Wetter
 
 Bei unsichtigem Wetter geben Vorrangschiffe die Schallzeichen «zwei lange Töne»,
 andere Schiffe «einen langen Ton». Diese Schallzeichen sind mindestens einmal in
 der Minute zu wiederholen.
-Art. 57106
+Art. 57107
 
 Verwendung von Radargeräten
 
@@ -2315,19 +2316,18 @@ der Schiffsführer mit der Bedienung des Gerätes sowie der Auswertung der Radar
 2 Der Schiffsführer oder der Radarbeobachter auf einem Schiff in Radarfahrt muss
 
 Inhaber eines amtlichen Radarpatentes oder einer amtlichen Radarfahrtberechtigung
-sein.107
-Art. 57a108
+sein.108
+Art. 57a109
 
 Verwendung des Sprechfunkgerätes auf UKW-Kanal 16
 
 1 Der Schiffsführer eines Schiffes in Radarfahrt muss das Sprechfunkgerät während
 
 der Fahrt hör- und sprechbereit auf UKW-Kanal 16 geschaltet haben.
-2 Der Schiffsführer oder der Radarbeobachter auf einem Schiff in Radarfahrt muss
+2 Auf UKW-Kanal 16 dürfen nur die für den Seerettungsdienst und die Sicherheit
 
-Inhaber eines amtlichen Radarpatentes oder einer amtlichen Radarfahrtberechtigung
-sein.109
-104
+der Schifffahrt notwendigen Nachrichten gesendet werden.
+
 105
 106
 107
@@ -2344,8 +2344,6 @@ Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 Eingefügt durch Ziff. I der V vom 15. Jan. 2014, in Kraft seit 15. Febr. 2014
 (AS 2014 261).
-Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
-(AS 2015 4351).
 
 33
 
@@ -8020,35 +8018,17 @@ Ausweispapier, Farbe und Format
 
 Schiffsführerausweise sind auf Sicherheitspapier auszustellen, das folgende
 Sicherheitselemente aufweist:
-a.
-
-durchgehendes doppelstufiges Wasserzeichen bestehend aus einer
+a. durchgehendes doppelstufiges Wasserzeichen bestehend aus einer
 Kombination der Buchstaben CH und dem Schweizerkreuz;
-
-b.
-
-Doppelstreifen IRISAFE der Farben grün und lila mit sichtbaren
-Zeichen aus einer Kombination der Buchstaben CH und dem
-Schweizerkreuz;
-
-c.
-
-sichtbare Melierfasern der Farben rot und grün;
-
-d.
-
-unter UV-Licht sichtbare Melierfasern der Farben blau, gelb und rot;
-
-e.
-
-aufgetragene Sicherheitsfarbe der Firma SICPA mit Guilloche.
+b. Doppelstreifen IRISAFE der Farben grün und lila mit sichtbaren Zeichen aus einer Kombination der Buchstaben CH und dem Schweizerkreuz;
+c. sichtbare Melierfasern der Farben rot und grün;
+d. unter UV-Licht sichtbare Melierfasern der Farben blau, gelb und rot;
+e. aufgetragene Sicherheitsfarbe der Firma SICPA mit Guilloche.
 
 1.2
 
 Schiffsführerausweise sind auf blauem Sicherheitspapier
 Nr. 144 860) im Format A5 (21×14,8 cm) auszustellen.
-
-(SICPA-
 
 2.
 
@@ -8081,6 +8061,8 @@ Ausweise nach den Bestimmungen dieses Anhanges können ab dem 1. März
 408
 
 132
+
+(SICPA-
 
 Fassung gemäss Ziff. I der V des UVEK vom 29. Jan. 2002 (AS 2002 545). Bereinigt
 gemäss Ziff. II Abs. 1 der V vom 15. Jan. 2014 (AS 2014 261) und Ziff. II Abs. 3 der V
@@ -8171,7 +8153,7 @@ Permiss da guidar bartgas
 
 Schweizerische Eidgenossenschaft
 Confédération suisse
-Confederazione svizzera
+Confederazione Svizzera
 Confederaziun svizra
 
 Binnenschifffahrtsverordnung
@@ -8342,7 +8324,7 @@ Permiss da guidar bartgas
 
 Schweizerische Eidgenossenschaft
 Confédération suisse
-Confederazione svizzera
+Confederazione Svizzera
 Confederaziun svizra
 
 Binnenschifffahrtsverordnung
@@ -8701,7 +8683,8 @@ Ausweispapier, Farbe und Format
 1.1
 
 Schiffsausweise für Schiffe unter kantonaler Aufsicht sind auf Sicherheitspapier auszustellen, das folgende Sicherheitselemente aufweist:
-a. durchgehendes doppelstufiges Wasserzeichen bestehend aus einer Kombination der Buchstaben CH und dem Schweizerkreuz;
+a. durchgehendes doppelstufiges Wasserzeichen bestehend aus einer
+Kombination der Buchstaben CH und dem Schweizerkreuz;
 b. Doppelstreifen IRISAFE der Farben grün und lila mit sichtbaren Zeichen aus einer Kombination der Buchstaben CH und dem Schweizerkreuz;
 c. sichtbare Melierfasern der Farben rot und grün;
 d. unter UV-Licht sichtbare Melierfasern der Farben blau, gelb und rot;
@@ -8754,7 +8737,6 @@ Ziff. II Abs. 2 der V vom 2. Mai 2007 (AS 2007 2275) und Ziff. II Abs. 3 der V v
 141
 
 747.201.1
-
 3.2
 
 142
@@ -8763,8 +8745,7 @@ Schifffahrt
 
 Für Änderungen bestehender Ausweise und die Ausstellung neuer Ausweise
 gelten ab dem 15. Februar 2016 die Bestimmungen dieses Anhanges. Neue
-Ausweise nach den Bestimmungen dieses Anhanges können ab dem 14.
-Oktober 2015 ausgestellt werden.
+Ausweise nach den Bestimmungen dieses Anhanges können ab dem 14. Oktober 2015 ausgestellt werden.
 
 4
 
@@ -8828,7 +8809,7 @@ Certificat da navigaziun
 
 Schweizerische Eidgenossenschaft
 Confédération suisse
-Confederazione svizzera
+Confederazione Svizzera
 Confederaziun svizra
 
 Emess da:
@@ -8883,24 +8864,13 @@ Marque et type
 Marca e tipo
 
 Geburtsdatum
+07
 Date de naissance
 Data di nascita
 
-Heimatstaat 08
-Pays d’origine
-Paese d‘origine
-
-Art des Schiffes
-17
-Genre du bateau
-Genere di natante
-
-Cognome e nomi
-Domicilio
-
 Segelfläche
 26
-Surface vélique (m 2)
+Surface vélique (m2)
 Superficie velica
 
 Standort
@@ -8915,7 +8885,7 @@ Potenza
 Certificato d’omolog.
 
 Marque & type moteur
-N o du moteur
+No du moteur
 Puissance
 (kW)
 Approbation de type
@@ -8973,21 +8943,34 @@ N. dello scafo
 
 18
 
+Art des Schiffes
+17
+Genre du bateau
+Genere di natante
+
+Cognome e nomi
+Domicilio
+Heimatstaat 08
+Pays d’origine
+Paese d‘origine
+
 16
 
 Stamm-Nummer
-N o matricule
+No matricule
 N. di matricola
-
-14
 
 Nom, prénoms
 Domicile
 
+14
+
+15
+
 Kennzeichen
 Signes distinctifs
 Contrassegni
-Bes. Verwendung 15
+Bes. Verwendung
 Usage spécial
 Uso speciale
 
@@ -8995,8 +8978,6 @@ Uso speciale
 
 Name, Vornamen
 Wohnsitz
-
-07
 
 01-06
 
@@ -9067,49 +9048,6 @@ Numero di attrezzi di salvataggio
 Länge über Alles
 Longueur hors tout
 Lunghezza fuori tutto
-
-m
-
-Breite auf Spant
-Largeur hors membrures
-Larghezza fuori ossatura
-
-m
-
-Freibord
-Franc-bord
-Francobordo
-
-m
-
-Sicherheitsabstand
-Distance de sécurité
-Distanza di sicurezza
-
-m
-
-Baujahr
-Date de construction
-Anno di costruzione
-
-Deckfläche
-Surface des ponts
-Area dei ponti
-
-m2
-
-Anzahl Motoren
-Nombre de moteurs
-Numero di motori
-
-Antriebsart
-Mode de propulsion
-Modo di propulsione
-
-Leistung/Drehzahl
-Puissance/Nombre de tours
-Potenza/Giri
-
 Seitenhöhe
 Creux
 Altezza laterale
@@ -9122,10 +9060,51 @@ Larghezza fuori tutto
 
 m
 
+Freibord
+Franc-bord
+Francobordo
+
+Baujahr
+Date de construction
+Anno di costruzione
+
+Deckfläche
+Surface des ponts
+Area dei ponti
+
+Antriebsart
+Mode de propulsion
+Modo di propulsione
+
+Leistung/Drehzahl
+Puissance/Nombre de tours
+Potenza/Giri
+
 Abgas-Typenprüf-Nummer
 Numéro d’homologation concernant les gaz d’échappement
 Numero d’omologazione relativo ai gas di scarico
 
+m
+
+Breite auf Spant
+Largeur hors membrures
+Larghezza fuori ossatura
+
+m
+
+m
+
+Sicherheitsabstand
+Distance de sécurité
+Distanza di sicurezza
+
+m
+
+m2
+
+Anzahl Motoren
+Nombre de moteurs
+Numero di motori
 kW
 
 M
@@ -9136,8 +9115,7 @@ Equipage
 
 Equipaggio
 
-Der Schiffsführer muss einen
-Führerausweis besitzen der Kategorie
+Der Schiffsführer muss einen Führerausweis besitzen der Kategorie
 Le conducteur du bateau doit être
 titulaire d’un permis de conduire de la
 catégorie
@@ -9163,8 +9141,7 @@ zulässige Fahrgastzahl
 Nombre de passagers admis
 Numero di passeggeri autorizzati
 
-Die Ausrüstung muss den Vorschriften der Verordnung über Bau und Betrieb von Schiffen und Anlagen öffentlicher
-Schifffahrtsunternehmen und den auf sie gestützten Ausführungsbestimmungen entsprechen.
+Die Ausrüstung muss den Vorschriften der Verordnung über Bau und Betrieb von Schiffen und Anlagen öffentlicher Schifffahrtsunternehmen und den auf sie gestützten Ausführungsbestimmungen entsprechen.
 L’équipement doit être conforme aux prescriptions de l’ordonnance sur la construction et l’exploitation des bateaux et installations des
 entreprises publiques de navigation, ainsi qu’aux dispositions d’exécution y relatives.
 L’attrezzatura deve essere conforme all’ordinanza concernente la costruzione e l’esercizio dei battelli e delle installazioni delle imprese
