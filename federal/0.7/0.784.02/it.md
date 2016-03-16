@@ -4,5072 +4,2532 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convenzione dell'Unione internazionale delle telecomunicazioni, del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2012-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20120829/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20120829-it-pdf-a.pdf"
-format: "pdf"
+version: "2016-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20160317/it/xml/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20160317-it-xml-5.xml"
+format: "akn"
 ---
 
 0.784.02
 
-Traduzione1
+[^1]as Traduzione*[^2]*
 
-Convenzione
-dell’Unione internazionale delle telecomunicazioni2
+Convenzione<br>dell’Unione internazionale delle telecomunicazioni**[^3]**
+
 Conclusa a Ginevra il 22 dicembre 1992
-Approvata dall’Assemblea federale il 14 giugno 19943
+
+Approvata dall’Assemblea federale il 14 giugno 1994[^4]
+
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
+
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 29 agosto 2012)
+(Stato 17 marzo 2016)
 
-Capitolo I
-Funzionamento dell’Unione
-Sezione I
-Art. 1
+# Capitolo I: Funzionamento dell’Unione
 
-Conferenza di plenipotenziari
+## Sezione I:
 
-1
+### 1
 
-1. (1) La Conferenza di plenipotenziari si riunisce in conformità con le disposizioni pertinenti dell’articolo 8 della Costituzione dell’Unione internazionale
-delle telecomunicazioni4 (in appresso designata «la Costituzione»).
+### 2
 
-2
+### 3
 
-(2) Qualora ciò sia possibile da un punto di vista pratico, il luogo preciso e le
-date esatte di una Conferenza di plenipotenziari sono fissati dalla precedente
-Conferenza di plenipotenziari; altrimenti tale luogo e tali date sono determinati dal Consiglio con l’accordo della maggioranza dei Membri dell’Unione.
+### 4
 
-3
+### 5
 
-2. (1) Il luogo preciso e le date esatte della prossima Conferenza di plenipotenziari, o uno dei due, possono essere modificati:
-a) in base ad una richiesta di almeno un quarto dei Membri dell’Unione,
-indirizzata individualmente al Segretario generale,
-b) su proposta del Consiglio.
+### 6
 
-4
-5
-6
+###### Art. 1 Conferenza di plenipotenziari
 
-(2) Per queste modifiche è necessario l’accordo della maggioranza dei Membri
-dell’Unione.
-Art. 2
+- 1. (1) La Conferenza di plenipotenziari si riunisce in conformità con le disposizioni pertinenti dell’articolo 8 della Costituzione dell’Unione internazionale delle telecomunicazioni[^5] (in appresso designata «la Costituzione»).
+- (2) Qualora ciò sia possibile da un punto di vista pratico, il luogo preciso e le date esatte di una Conferenza di plenipotenziari sono fissati dalla precedente Conferenza di plenipotenziari; altrimenti tale luogo e tali date sono determinati dal Consiglio con l’accordo della maggioranza dei Membri dell’Unione.
+- 2. (1)
+  Il luogo preciso e le date esatte della prossima Conferenza di plenipotenziari, o uno dei due, possono essere modificati:
+  - a) in base ad una richiesta di almeno un quarto dei Membri dell’Unione, indirizzata individualmente al Segretario generale,
+  - b) su proposta del Consiglio.
+- (2) Per queste modifiche è necessario l’accordo della maggioranza dei Membri dell’Unione.
 
-7
+### 7
 
-Elezioni e questioni connesse
+### 8
+
+### 9
+
+### 10
+
+### 11
+
+### 12
+
+### 13
+
+### 14
+
+### 15
+
+### 16
+
+### 17
+
+### 18
+
+### 19
+
+### 20
+
+### 21
+
+### 22
+
+###### Art. 2 Elezioni e questioni connesse
 
 Il Consiglio
-1. Salvo nel caso di posti vacanti alle condizioni specificate ai numeri 10 a 12 in
-appresso, i Membri dell’Unione eletti al Consiglio svolgono il loro mandato fino alla
-data alla quale viene eletto un nuovo Consiglio. Essi sono rieleggibili.
 
-RU 1996 1284; FF 1994 I 982
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-Emendata dagli Strumenti di emendamento adottati il 18 ott. 2002 (RS 0.784.021), il 24
-nov. 2006 (RS 0.784.022) e il 22 ott. 2010, in vigore dal 29 ago. 2012 (RS 0.783.023).
-3
-RU 1996 1254
-4
-RS 0.784.01
+<sup>1.</sup> Salvo nel caso di posti vacanti alle condizioni specificate ai numeri 10 a 12 in appresso, i Membri dell’Unione eletti al Consiglio svolgono il loro mandato fino alla data alla quale viene eletto un nuovo Consiglio. Essi sono rieleggibili.
 
-1
+- 2. (1) Se, tra due Conferenze di plenipotenziari, un seggio diviene vacante in seno al Consiglio, esso spetta di diritto al Membro dell’Unione che ha ottenuto, durante l’ultimo scrutinio, il numero più elevato di voti tra i Membri che fanno parte della stessa regione e la cui candidatura non è stata accettata.
+- (2) Se, per qualsiasi motivo, un seggio vacante non può essere assegnato in base alla procedura indicata al numero 8 precedente, il Presidente del Consiglio invita gli altri Membri della regione a presentare la loro candidatura entro il termine di un mese a decorrere dalla data d’invito a presentare la candidatura.
+- [tab] Alla fine di questo periodo, il presidente del Consiglio invita i Membri dell’Unione ad eleggere il nuovo Membro. L’elezione ha luogo mediante una scheda segreta per corrispondenza. E richiesta la stessa maggioranza di quella indicata sopra. Il nuovo Membro conserva il suo seggio fino all’elezione del nuovo Consiglio da parte della successiva Conferenza competente di plenipotenziari.
 
-0.784.02
+<sup>3.</sup>
 
-Telecomunicazioni
+Un seggio al Consiglio è considerato come vacante:
 
-8
-
-2. (1) Se, tra due Conferenze di plenipotenziari, un seggio diviene vacante in seno
-al Consiglio, esso spetta di diritto al Membro dell’Unione che ha ottenuto,
-durante l’ultimo scrutinio, il numero più elevato di voti tra i Membri che
-fanno parte della stessa regione e la cui candidatura non è stata accettata.
-
-9
-
-(2) Se, per qualsiasi motivo, un seggio vacante non può essere assegnato in base
-alla procedura indicata al numero 8 precedente, il Presidente del Consiglio
-invita gli altri Membri della regione a presentare la loro candidatura entro il
-termine di un mese a decorrere dalla data d’invito a presentare la candidatura.
-
-10
-11
-
-Alla fine di questo periodo, il presidente del Consiglio invita i Membri dell’Unione
-ad eleggere il nuovo Membro. L’elezione ha luogo mediante una scheda segreta per
-corrispondenza. E richiesta la stessa maggioranza di quella indicata sopra. Il nuovo
-Membro conserva il suo seggio fino all’ele-zione del nuovo Consiglio da parte della
-successiva Conferenza competente di plenipotenziari.
-3. Un seggio al Consiglio è considerato come vacante:
-
-12
-
-13
-
-14
-
-15
-
-16
-
-a)
-
-se un Membro del Consiglio non si è fatto rappresentare a due sessioni ordinarie consecutive del Consiglio;
-
-b)
-
-se un Membro dell’Unione si dimette dalle sue funzioni di Membro del
-Consiglio.
+- a) se un Membro del Consiglio non si è fatto rappresentare a due sessioni ordinarie consecutive del Consiglio;
+- b) se un Membro dell’Unione si dimette dalle sue funzioni di Membro del Consiglio.
 
 Funzionari eletti
-1. Il Segretario generale, il Vice-Segretario generale ed i direttori degli Uffici assumono le loro funzioni alla data stabilita dalla Conferenza di plenipotenziari al
-momento della loro elezione. Di regola, essi rimangono in funzione fino alla data
-stabilita dalla seguente Conferenza di plenipotenziari e sono rieleggibili una sola
-volta.
-2. Se l’incarico di Segretario generale diviene vacante, il Vice-Segretario generale
-succede al Segretario generale nel suo incarico che conserva fino alla data fissata
-dalla Conferenza di plenipotenziari durante la sua riunione successiva. Quando, a
-queste condizioni, il Vice-Segretario generale succede al Segretario generale nel suo
-incarico, si considera che l’incarico di Vice-Segretario generale è divenuto vacante
-alla stessa data e si applicano le disposizioni del numero 15 in appresso.
-3. Se l’incarico di Vice-Segretario generale diviene vacante ad una data anteriore di
-oltre 180 giorni a quella stabilita per l’inizio della successiva Conferenza di plenipotenziari, il Consiglio nomina un successore per la durata del rimanente periodo di
-mandato da svolgere.
-4. Se gli incarichi di Segretario generale e di Vice-Segretario generale divengono
-vacanti contestualmente, il direttore che è stato più a lungo in carica esercita le
-funzioni di Segretario generale per una durata non superiore a 90 giorni. Il Consiglio
-nomina un Segretario generale e, se gli incarichi sono divenuti vacanti oltre 180
-giorni prima della data stabilita per l’inizio della successiva Conferenza di plenipotenziari, esso nomina anche un Vice-Segretario generale. Il funzionario in tal modo
-nominato dal Consiglio rimane in servizio per tutto il periodo ancora da compiere
-del mandato del suo predecessore.
-2
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>1.</sup> Il Segretario generale, il Vice‑Segretario generale ed i direttori degli Uffici assumono le loro funzioni alla data stabilita dalla Conferenza di plenipotenziari al momento della loro elezione. Di regola, essi rimangono in funzione fino alla data stabilita dalla seguente Conferenza di plenipotenziari e sono rieleggibili una sola volta.
 
-17
+<sup>2.</sup> Se l’incarico di Segretario generale diviene vacante, il Vice‑Segretario generale succede al Segretario generale nel suo incarico che conserva fino alla data fissata dalla Conferenza di plenipotenziari durante la sua riunione successiva. Quando, a queste condizioni, il Vice‑Segretario generale succede al Segretario generale nel suo incarico, si considera che l’incarico di Vice‑Segretario generale è divenuto vacante alla stessa data e si applicano le disposizioni del numero 15 in appresso.
 
-18
+<sup>3.</sup> Se l’incarico di Vice‑Segretario generale diviene vacante ad una data anteriore di oltre 180 giorni a quella stabilita per l’inizio della successiva Conferenza di plenipotenziari, il Consiglio nomina un successore per la durata del rimanente periodo di mandato da svolgere.
 
-19
+<sup>4.</sup> Se gli incarichi di Segretario generale e di Vice‑Segretario generale divengono vacanti contestualmente, il direttore che è stato più a lungo in carica esercita le funzioni di Segretario generale per una durata non superiore a 90 giorni. Il Consiglio nomina un Segretario generale e, se gli incarichi sono divenuti vacanti oltre 180 giorni prima della data stabilita per l’inizio della successiva Conferenza di plenipotenziari, esso nomina anche un Vice‑Segretario generale. Il funzionario in tal modo nominato dal Consiglio rimane in servizio per tutto il periodo ancora da compiere del mandato del suo predecessore.
 
-20
+<sup>5.</sup> Se il posto di un direttore diviene improvvisamente vacante, il Segretario generale adotta le misure necessarie affinché le funzioni del direttore siano assicurate in attesa che il Consiglio nomini un nuovo direttore nella sua successiva sessione ordinaria svoltasi dopo la data alla quale l’incarico è divenuto vacante. Il direttore in tal modo designato rimane in funzione fino alla data stabilita dalla successiva Conferenza di plenipotenziari.
 
-21
+<sup>6.</sup> Il Consiglio procede alla designazione di un titolare al posto divenuto vacante di Segretario generale o di Vice‑Segretario generale, con riserva delle disposizioni pertinenti enunciate all’articolo 27 della Costituzione, nella situazione di cui alle disposizioni pertinenti del presente articolo e ciò durante una delle sue sessioni ordinarie se il posto è divenuto vacante entro i 90 giorni che precedono questa sessione oppure durante una sessione convocata dal Presidente nei periodi previsti da tali disposizioni.
 
-22
+<sup>7.</sup> Il periodo di servizio di un funzionario che è stato nominato ad un posto di funzionario eletto in conformità alle condizioni prescritte ai numeri 14 a 18 di cui sopra non impedisce a tale funzionario di presentare la sua candidatura per essere eletto o rieletto a questo incarico.
 
-0.784.02
-
-5. Se il posto di un direttore diviene improvvisamente vacante, il Segretario generale adotta le misure necessarie affinché le funzioni del direttore siano assicurate in
-attesa che il Consiglio nomini un nuovo direttore nella sua successiva sessione
-ordinaria svoltasi dopo la data alla quale l’incarico è divenuto vacante. Il direttore in
-tal modo designato rimane in funzione fino alla data stabilita dalla successiva Conferenza di plenipotenziari.
-6. Il Consiglio procede alla designazione di un titolare al posto divenuto vacante di
-Segretario generale o di Vice-Segretario generale, con riserva delle disposizioni
-pertinenti enunciate all’articolo 27 della Costituzione, nella situazione di cui alle
-disposizioni pertinenti del presente articolo e ciò durante una delle sue sessioni
-ordinarie se il posto è divenuto vacante entro i 90 giorni che precedono questa
-sessione oppure durante una sessione convocata dal Presidente nei periodi previsti
-da tali disposizioni.
-7. Il periodo di servizio di un funzionario che è stato nominato ad un posto di funzionario eletto in conformità alle condizioni prescritte ai numeri 14 a 18 di cui sopra
-non impedisce a tale funzionario di presentare la sua candidatura per essere eletto o
-rieletto a questo incarico.
 Membri del Comitato del Regolamento delle radiocomunicazioni
-1. I membri del Comitato dei Regolamento delle radiocomunicazioni assumono le
-loro funzioni alle date stabilite dalla Conferenza di plenipotenziari al momento della
-loro elezione. Essi rimangono in funzione fino alle date stabilite dalla successiva
-Conferenza di plenipotenziari e sono rieleggibili una volta sola.
-2. Se, nell’intervallo intercorrente tra due Conferenze di plenipotenziari, un membro
-del Comitato dà le dimissioni o è impedito ad esercitare le sue funzioni, il Segretario
-generale, previa consultazione con il direttore dell’Ufficio delle radiocomunicazioni,
-invita i Membri dell’Unione che fanno parte della regione interessata a proporre
-candidati per l’elezione, da parte del Consiglio, nella sua sessione successiva, di un
-sostituto. Tuttavia, se il posto diviene vacante più di 90 giorni prima di una sessione
-del Consiglio o dopo la sessione del Consiglio che precede la successiva Conferenza
-di plenipotenziari, il Membro dell’Unione interessato nomina, il prima possibile ed
-entro 90 giorni, un altro cittadino in qualità di sostituto, che rimarrà in carica, a
-seconda dei casi, fino all’entrata in funzione del nuovo membro eletto dal Consiglio
-o fino all’entrata in funzione dei nuovi membri del Comitato eletti dalla successiva
-Conferenza di plenipotenziari. Il sostituto potrà essere presentato come candidato dal
-Consiglio o dalla Conferenza di plenipotenziari a seconda dei casi.
-3. Si considera che un membro del Comitato del Regolamento delle radiocomunicazioni non è più in grado di esercitare le sue funzioni dopo che è stato a più riprese
-consecutive assente dalle riunioni del Comitato. Il Segretario generale, dopo aver
-consultato il presidente del Comitato, il membro del Comitato ed il Membro
-dell’Unione interessati, dichiara che vi è un incarico vacante al Comitato ed adotta le
-disposizioni previste al numero 21 di cui sopra.
 
-3
+<sup>1.</sup> I membri del Comitato dei Regolamento delle radiocomunicazioni assumono le loro funzioni alle date stabilite dalla Conferenza di plenipotenziari al momento della loro elezione. Essi rimangono in funzione fino alle date stabilite dalla successiva Conferenza di plenipotenziari e sono rieleggibili una volta sola.
 
-0.784.02
+<sup>2.</sup> Se, nell’intervallo intercorrente tra due Conferenze di plenipotenziari, un membro del Comitato dà le dimissioni o è impedito ad esercitare le sue funzioni, il Segretario generale, previa consultazione con il direttore dell’Ufficio delle radiocomunicazioni, invita i Membri dell’Unione che fanno parte della regione interessata a proporre candidati per l’elezione, da parte del Consiglio, nella sua sessione successiva, di un sostituto. Tuttavia, se il posto diviene vacante più di 90 giorni prima di una sessione del Consiglio o dopo la sessione del Consiglio che precede la successiva Conferenza di plenipotenziari, il Membro dell’Unione interessato nomina, il prima possibile ed entro 90 giorni, un altro cittadino in qualità di sostituto, che rimarrà in carica, a seconda dei casi, fino all’entrata in funzione del nuovo membro eletto dal Consiglio o fino all’entrata in funzione dei nuovi membri del Comitato eletti dalla successiva Conferenza di plenipotenziari. Il sostituto potrà essere presentato come candidato dal Consiglio o dalla Conferenza di plenipotenziari a seconda dei casi.
 
-23
+<sup>3.</sup> Si considera che un membro del Comitato del Regolamento delle radiocomunicazioni non è più in grado di esercitare le sue funzioni dopo che è stato a più riprese consecutive assente dalle riunioni del Comitato. Il Segretario generale, dopo aver consultato il presidente del Comitato, il membro del Comitato ed il Membro dell’Unione interessati, dichiara che vi è un incarico vacante al Comitato ed adotta le disposizioni previste al numero 21 di cui sopra.
 
-Telecomunicazioni
+### 23
 
-Art. 3
-Altre Conferenze
-1. Secondo le disposizioni pertinenti della Costituzione, le conferenze mondiali
-dell’Unione in appresso sono di regola convocate nell’intervallo intercorrente tra
-due Conferenze di plenipotenziari:
+### 24
 
-24
+### 25
 
-a)
+### 26
 
-due conferenze mondiali delle radiocomunicazioni;
+### 27
 
-25
+### 28
 
-b)
+### 29
 
-una conferenza mondiale per la normalizzazione delle telecomunicazioni;
+### 30
 
-26
+### 31
 
-c)
+### 32
 
-una conferenza mondiale per lo sviluppo delle telecomunicazioni;
+### 33
 
-27
+### 34
 
-d)
+### 35
 
-28
-29
+### 36
 
-30
-31
-32
+### 37
 
-due assemblee delle radiocomunicazioni abbinate, per luogo e date, alle conferenze mondiali delle radiocomunicazioni;
-2. A titolo eccezionale, nel periodo compreso tra due Conferenze di plenipotenziari:
-–
+### 38
 
-la seconda conferenza mondiale delle radiocomunicazioni e l’assemblea
-delle radiocomunicazioni che vi è abbinata possono essere annullate, oppure
-una delle due può essere annullata anche se l’altra è convocata;
+### 39
 
-–
+### 40
 
-può essere indetta un’addizionale conferenza per la normalizzazione delle
-telecomunicazioni.
-3. Questi provvedimenti sono adottati:
-a)
+### 41
 
-dietro decisione di una Conferenza di plenipotenziari;
+### 42
 
-33
+### 43
 
-b)
+### 44
 
-su raccomandazione della precedente Conferenza mondiale del Settore interessato, sotto riserva di approvazione da parte del Consiglio;
+### 45
 
-34
+### 46
 
-c)
+### 47
 
-a richiesta di almeno un quarto dei Membri dell’Unione, indirizzata individualmente al Segretario generale;
+### 48
 
-35
-36
-37
+### 49
 
-d) dietro proposta del Consiglio.
-4. Una conferenza regionale delle radiocomunicazioni può essere convocata:
-a)
+###### Art. 3 Altre Conferenze
 
-dietro decisione di una Conferenza di plenipotenziari;
+<sup>1.</sup>
 
-38
+Secondo le disposizioni pertinenti della Costituzione, le conferenze mondiali dell’Unione in appresso sono di regola convocate nell’intervallo intercorrente tra due Conferenze di plenipotenziari:
 
-b)
+- a) due conferenze mondiali delle radiocomunicazioni;
+- b) una conferenza mondiale per la normalizzazione delle telecomunicazioni;
+- c) una conferenza mondiale per lo sviluppo delle telecomunicazioni;
+- d) due assemblee delle radiocomunicazioni abbinate, per luogo e date, alle conferenze mondiali delle radiocomunicazioni;
 
-su raccomandazione di una precedente conferenza mondiale o regionale
-delle radiocomunicazioni, con riserva dell’approvazione del Consiglio;
+<sup>2.</sup>
 
-39
+A titolo eccezionale, nel periodo compreso tra due Conferenze di plenipotenziari:
 
-c)
+- – la seconda conferenza mondiale delle radiocomunicazioni e l’assemblea delle radiocomunicazioni che vi è abbinata possono essere annullate, oppure una delle due può essere annullata anche se l’altra è convocata;
+- – può essere indetta un’addizionale conferenza per la normalizzazione delle telecomunicazioni.
 
-su richiesta di almeno un quarto dei Membri dell’Unione che appartengono
-alla regione interessata, indirizzata individualmente al Segretario generale;
+<sup>3.</sup>
 
-d)
+Questi provvedimenti sono adottati:
 
-su proposta del Consiglio.
+- a) dietro decisione di una Conferenza di plenipotenziari;
+- b) su raccomandazione della precedente Conferenza mondiale del Settore interessato, sotto riserva di approvazione da parte del Consiglio;
+- c) a richiesta di almeno un quarto dei Membri dell’Unione, indirizzata individualmente al Segretario generale;
+- d) dietro proposta del Consiglio.
 
-40
-41
+<sup>4.</sup>
 
-5. (1) Il luogo preciso e le date esatte di una conferenza mondiale o regionale o di
-un’assemblea delle radiocomunicazioni possono essere stabiliti da una
-Conferenza di plenipotenziari.
+Una conferenza regionale delle radiocomunicazioni può essere convocata:
 
-42
+- a) dietro decisione di una Conferenza di plenipotenziari;
+- b) su raccomandazione di una precedente conferenza mondiale o regionale delle radiocomunicazioni, con riserva dell’approva-zione del Consiglio;
+- c) su richiesta di almeno un quarto dei Membri dell’Unione che appartengono alla regione interessata, indirizzata individualmente al Segretario generale;
+- d) su proposta del Consiglio.
+- 5. (1) Il luogo preciso e le date esatte di una conferenza mondiale o regionale o di un’assemblea delle radiocomunicazioni possono essere stabiliti da una Conferenza di plenipotenziari.
+- (2) In mancanza di decisioni su questo argomento, il luogo preciso e le date esatte sono determinati dal Consiglio con l’accordo della maggioranza dei Membri dell’Unione, se si tratta di una conferenza mondiale, o di un’assemblea delle radiocomunicazioni e della maggioranza dei Membri dell’Unione appartenente alla regione interessata, se si tratta di una conferenza regionale; in entrambi i casi si applicano le disposizioni del numero 47 in appresso.
+- 6. (1)
+  Il luogo preciso e le date esatte di una conferenza o di un’assemblea possono essere modificati:
+  - a) su richiesta di almeno un quarto dei Membri dell’Unione se si tratta di una conferenza mondiale o di un’assemblea, o di un quarto dei Membri dell’Unione appartenenti alla regione interessata se si tratta di una conferenza regionale. Le richieste sono indirizzate individualmente al Segretario generale che interpella il Consiglio a fini di approvazione;
+  - b) su proposta del Consiglio.
+- (2) Nei casi di cui ai numeri 44 e 45 di cui sopra, le modifiche proposte sono definitivamente adottate solo con l’accordo della maggioranza dei Membri dell’Unione se si tratta di una conferenza mondiale o di un’assemblea, o della maggioranza dei Membri dell’Unione appartenenti alla regione in questione, se si tratta di una conferenza regionale, con riserva delle disposizioni del numero 47 in appresso.
 
-(2) In mancanza di decisioni su questo argomento, il luogo preciso e le date
-esatte sono determinati dal Consiglio con l’accordo della maggioranza dei
-Membri dell’Unione, se si tratta di una conferenza mondiale, o di un’assemblea delle radiocomunicazioni e della maggioranza dei Membri
-dell’Unione appartenente alla regione interessata, se si tratta di una conferenza regionale; in entrambi i casi si applicano le disposizioni del numero 47
-in appresso.
+<sup>7.</sup> Per quanto riguarda le consultazioni di cui ai numeri 42, 46, 118, 123, 138, 302, 304, 305, 307 e 312 della presente Convenzione, i Membri dell’Unione che non hanno risposto entro il termine stabilito dal Consiglio saranno considerati come non aventi partecipato a tali consultazioni e non saranno di conseguenza presi in considerazione nel calcolo della maggioranza. Se il numero delle risposte ricevute non supera la metà del numero dei Membri dell’Unione consultati, si procede ad una nuova consultazione il cui risultato è determinante a prescindere dal numero di voti dati.
 
-4
+- 8. (1) Le conferenze mondiali delle telecomunicazioni internazionali sono convocate su decisione della Conferenza di plenipotenziari.
+- (2) Le disposizioni concernenti la convocazione di una conferenza mondiale delle radiocomunicazioni, l’adozione del suo ordine del giorno e le condizioni di partecipazione si applicano ugualmente, a seconda della convenienza, alle conferenze mondiali delle telecomunicazioni internazionali.
 
-Unione internazionale delle telecomunicazioni – Conv.
+## Sezione 2:
 
-43
-44
+### 50[^6]
 
-45
-46
+### 51
 
-47
+### 52
 
-0.784.02
+### 53
 
-6. (1) Il luogo preciso e le date esatte di una conferenza o di un’assemblea possono
-essere modificati:
-a) su richiesta di almeno un quarto dei Membri dell’Unione se si tratta di
-una conferenza mondiale o di un’assemblea, o di un quarto dei Membri
-dell’Unione appartenenti alla regione interessata se si tratta di una
-conferenza regionale. Le richieste sono indirizzate individualmente al
-Segretario generale che interpella il Consiglio a fini di approvazione;
-b) su proposta del Consiglio.
-(2) Nei casi di cui ai numeri 44 e 45 di cui sopra, le modifiche proposte sono
-definitivamente adottate solo con l’accordo della maggioranza dei Membri
-dell’Unione se si tratta di una conferenza mondiale o di un’assemblea, o della maggioranza dei Membri dell’Unione appartenenti alla regione in questione, se si tratta di una conferenza regionale, con riserva delle disposizioni
-del numero 47 in appresso.
-7. Per quanto riguarda le consultazioni di cui ai numeri 42, 46, 118, 123, 138, 302,
-304, 305, 307 e 312 della presente Convenzione, i Membri dell’Unione che non
-hanno risposto entro il termine stabilito dal Consiglio saranno considerati come non
-aventi partecipato a tali consultazioni e non saranno di conseguenza presi in considerazione nel calcolo della maggioranza. Se il numero delle risposte ricevute non
-supera la metà del numero dei Membri dell’Unione consultati, si procede ad una
-nuova consultazione il cui risultato è determinante a prescindere dal numero di voti
-dati.
+### 54
 
-48
+### 55
 
-8. (1) Le conferenze mondiali delle telecomunicazioni internazionali sono convocate su decisione della Conferenza di plenipotenziari.
+### 56
 
-49
+### 57
 
-(2) Le disposizioni concernenti la convocazione di una conferenza mondiale
-delle radiocomunicazioni, l’adozione del suo ordine del giorno e le condizioni di partecipazione si applicano ugualmente, a seconda della convenienza, alle conferenze mondiali delle telecomunicazioni internazionali.
+### 58
 
-Sezione 2
-Art. 4
+### 59
 
-Il Consiglio
+### 60
 
-505 1. Il Consiglio è composto da quarantatre Membri dell’Unione eletti dalla Conferenza di plenipotenziari.
-51
+### 61
 
-2. (1) Il Consiglio si riunisce una volta l’anno in sessione ordinaria presso la sede
-dell’Unione.
+### 62
 
-52
+### 63
 
-(2) Durante tale sessione può decidere di svolgere eccezionalmente una sessione
-addizionale.
+### 64
 
-5
+### 65
 
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996. Il
-testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+### 66
 
-5
+### 67
 
-0.784.02
+### 68
 
-53
+### 69
 
-54
+### 70
 
-55
+### 71
 
-56
+### 72
 
-57
+### 73
 
-58
-59
-60
+### 74
 
-61
+### 75
 
-62
+### 76
 
-Telecomunicazioni
+### 77
 
-(3) Nell’intervallo tra due sessioni ordinarie, può in linea di massima essere
-convocato presso la sede dell’Unione dal Presidente, a richiesta della maggioranza dei suoi Membri, o per iniziativa del Presidente, alle condizioni
-previste al numero 18 della presente Convenzione.
-3. Il Consiglio adotta decisioni solo quando è in sessione. A titolo eccezionale, il
-Consiglio riunito in sessione può decidere che una particolare questione sia risolta
-per corrispondenza.
-4. All’inizio di ciascuna sessione ordinaria, il Consiglio elegge, tra i rappresentanti
-dei suoi Membri ed in considerazione del principio di una alternanza tra le regioni, il
-suo presidente ed il vice-presidente. Questi rimangono in funzione fino all’apertura
-della successiva sessione ordinaria e non sono rieleggibili. Il vice-presidente sostituisce il presidente in assenza di quest’ultimo.
-5. Per quanto possibile, la persona designata al Consiglio da un Membro di
-quest’ultimo è un funzionario dell’amministrazione delle telecomunicazioni o è
-direttamente responsabile nei confronti di questa amministrazione o a suo nome;
-questa persona deve essere qualificata sulla base della sua esperienza in materia di
-servizi di telecomunicazione.
-6. Sono a carico dell’Unione unicamente le spese di viaggio, di sussistenza e di
-assicurazione sostenute dal rappresentante di ciascun Membro del Consiglio per
-svolgere le sue funzioni alle sessioni del Consiglio.
-7. Il rappresentante di ciascuno dei Membri del Consiglio ha diritto di assistere in
-qualità di osservatore a tutte le riunioni dei Settori dell’Unione.
-8. Il Segretario generale assume le funzioni di Segretario del Consiglio.
-9. Il Segretario generale, il Vice-Segretario generale ed i direttori degli Uffici partecipano a pieno titolo alle deliberazioni del Consiglio, ma non partecipano alle votazioni. Tuttavia, alcune sedute del Consiglio possono essere riservate ai soli rappresentanti dei Membri.
-10. Il Consiglio prende in esame ogni anno il rapporto stabilito dal Segretario generale sulla politica e la pianificazione strategica raccomandate per l’Unione, in conformità con le direttive generali della Conferenza dei plenipotenziari e gli dà il
-seguito che ritiene appropriato.
-11. Il Consiglio procede ad una supervisione, nell’intervallo tra le Conferenze di
-plenipotenziari, sulla gestione e l’amministrazione globale dell’Unione. In particolare il Consiglio:
+### 78
 
-63
+### 79
 
-(1) approva e rivede Io Statuto del personale, il Regolamento finanziario
-dell’Unione e gli altri regolamenti che ritiene necessari secondo la prassi
-corrente dell’Organizzazione delle Nazioni Unite e delle istituzioni specializzate che applicano un regime comune per le retribuzioni, le indennità e le
-pensioni;
+### 80[^7]
 
-6
+### 81
 
-Unione internazionale delle telecomunicazioni – Conv.
+### 82
 
-64
-65
+###### Art. 4 Il Consiglio
 
-66
+<sup>1.</sup> Il Consiglio è composto da quarantatre Membri dell’Unione eletti dalla Conferenza di plenipotenziari.
 
-67
-68
+- 2. (1) Il Consiglio si riunisce una volta l’anno in sessione ordinaria presso la sede dell’Unione.
+- (2) Durante tale sessione può decidere di svolgere eccezionalmente una sessione addizionale.
+- (3) Nell’intervallo tra due sessioni ordinarie, può in linea di massima essere convocato presso la sede dell’Unione dal Presidente, a richiesta della maggioranza dei suoi Membri, o per iniziativa del Presidente, alle condizioni previste al numero 18 della presente Convenzione.
 
-0.784.02
+<sup>3.</sup> Il Consiglio adotta decisioni solo quando è in sessione. A titolo eccezionale, il Consiglio riunito in sessione può decidere che una particolare questione sia risolta per corrispondenza.
 
-(2) adegua se del caso:
-a) le scale retributive di base del personale della categoria professionale e
-di grado superiore, ad esclusione delle retribuzioni relative agli incarichi assegnati mediante elezione, al fine di adattarle alle scale retributive
-di base stabilite dalle Nazioni Unite per le categorie corrispondenti del
-regime comune;
-b) le scale retributive di base delle retribuzioni del personale della categoria dei servizi generali in vista di adattarle alle retribuzioni applicate
-dalle Nazioni Unite e dalle istituzioni specializzate alla sede
-dell’Unione;
-c) le indennità di sede delle categorie professionali e superiori, nonché
-quelle relative agli incarichi assegnati mediante elezione, in conformità
-con le decisioni delle Nazioni Unite valevoli per la sede dell’Unione;
-d) le indennità di cui beneficia tutto il personale dell’Unione, in armonia
-con tutte le modifiche adottate nel regime comune delle Nazioni Unite;
+<sup>4.</sup> All’inizio di ciascuna sessione ordinaria, il Consiglio elegge, tra i rappresentanti dei suoi Membri ed in considerazione del principio di una alternanza tra le regioni, il suo presidente ed il vice‑presidente. Questi rimangono in funzione fino all’apertura della successiva sessione ordinaria e non sono rieleggibili. Il vice‑presidente sostituisce il presidente in assenza di quest’ultimo.
 
-69
+<sup>5.</sup> Per quanto possibile, la persona designata al Consiglio da un Membro di quest’ultimo è un funzionario dell’amministrazione delle telecomunicazioni o è direttamente responsabile nei confronti di questa amministrazione o a suo nome; questa persona deve essere qualificata sulla base della sua esperienza in materia di servizi di telecomunicazione.
 
-(3) adotta le misure necessarie per assicurare una equa ripartizione geografica
-del personale dell’Unione e controlla l’attuazione di queste decisioni;
+<sup>6.</sup> Sono a carico dell’Unione unicamente le spese di viaggio, di sussistenza e di assicurazione sostenute dal rappresentante di ciascun Membro del Consiglio per svolgere le sue funzioni alle sessioni del Consiglio.
 
-70
+<sup>7.</sup> Il rappresentante di ciascuno dei Membri del Consiglio ha diritto di assistere in qualità di osservatore a tutte le riunioni dei Settori dell’Unione.
 
-(4) decide riguardo all’adozione delle proposte di riforme importanti relative
-all’organizzazione del Segretariato generale e degli Uffici dei Settori
-dell’Unione, conformi alla Costituzione ed alla presente Convenzione, che
-sono presentate dal Segretario generale dopo essere state esaminate dal
-Comitato di coordinamento;
+<sup>8.</sup> Il Segretario generale assume le funzioni di Segretario del Consiglio.
 
-71
+<sup>9.</sup> Il Segretario generale, il Vice‑Segretario generale ed i direttori degli Uffici partecipano a pieno titolo alle deliberazioni del Consiglio, ma non partecipano alle votazioni. Tuttavia, alcune sedute del Consiglio possono essere riservate ai soli rappresentanti dei Membri.
 
-(5) esamina e stabilisce piani pluriannuali relativi agli incarichi di lavoro ed al
-personale nonché ai programmi di sviluppo delle risorse umane dell’Unione
-e fornisce orientamenti per quanto concerne il personale dell’Unione, sia che
-si tratti dei livelli o della struttura di tale personale, in considerazione delle
-direttive generali della Conferenza di plenipotenziari e delle disposizioni
-pertinenti dell’articolo 27 della Costituzione;
+<sup>10.</sup> Il Consiglio prende in esame ogni anno il rapporto stabilito dal Segretario generale sulla politica e la pianificazione strategica raccomandate per l’Unione, in conformità con le direttive generali della Conferenza dei plenipotenziari e gli dà il seguito che ritiene appropriato.
 
-72
+<sup>11.</sup>
 
-(6) adegua, se del caso, i contributi dell’Unione e del personale alla Cassa
-comune delle pensioni del personale delle Nazioni Unite in conformità con
-lo Statuto ed il Regolamento di questa Cassa, nonché le indennità di contingenza da erogare ai beneficiari della Cassa di assicurazione del personale
-dell’Unione, in conformità con la prassi di quest’ultima;
+Il Consiglio procede ad una supervisione, nell’intervallo tra le Conferenze di plenipotenziari, sulla gestione e l’amministrazione globale dell’Unione. In particolare il Consiglio:
 
-73
+- (1) approva e rivede Io Statuto del personale, il Regolamento finanziario dell’Unione e gli altri regolamenti che ritiene necessari secondo la prassi corrente dell’Organizzazione delle Nazioni Unite e delle istituzioni specializzate che applicano un regime comune per le retribuzioni, le indennità e le pensioni;
+- (2)
+  adegua se del caso:
+  - a) le scale retributive di base del personale della categoria professionale e di grado superiore, ad esclusione delle retribuzioni relative agli incarichi assegnati mediante elezione, al fine di adattarle alle scale retributive di base stabilite dalle Nazioni Unite per le categorie corrispondenti del regime comune;
+  - b) le scale retributive di base delle retribuzioni del personale della categoria dei servizi generali in vista di adattarle alle retribuzioni applicate dalle Nazioni Unite e dalle istituzioni specializzate alla sede dell’Unione;
+  - c) le indennità di sede delle categorie professionali e superiori, nonché quelle relative agli incarichi assegnati mediante elezione, in conformità con le decisioni delle Nazioni Unite valevoli per la sede dell’Unione;
+  - d) le indennità di cui beneficia tutto il personale dell’Unione, in armonia con tutte le modifiche adottate nel regime comune delle Nazioni Unite;
+- (3) adotta le misure necessarie per assicurare una equa ripartizione geografica del personale dell’Unione e controlla l’attuazione di queste decisioni;
+- (4) decide riguardo all’adozione delle proposte di riforme importanti relative all’organizzazione del Segretariato generale e degli Uffici dei Settori dell’Unione, conformi alla Costituzione ed alla presente Convenzione, che sono presentate dal Segretario generale dopo essere state esaminate dal Comitato di coordinamento;
+- (5) esamina e stabilisce piani pluriannuali relativi agli incarichi di lavoro ed al personale nonché ai programmi di sviluppo delle risorse umane dell’Unione e fornisce orientamenti per quanto concerne il personale dell’Unione, sia che si tratti dei livelli o della struttura di tale personale, in considerazione delle direttive generali della Conferenza di plenipotenziari e delle disposizioni pertinenti dell’articolo 27 della Costituzione;
+- (6) adegua, se del caso, i contributi dell’Unione e del personale alla Cassa comune delle pensioni del personale delle Nazioni Unite in conformità con lo Statuto ed il Regolamento di questa Cassa, nonché le indennità di contingenza da erogare ai beneficiari della Cassa di assicurazione del personale dell’Unione, in conformità con la prassi di quest’ultima;
+- (7) esamina e decide il bilancio preventivo annuale dell’Unione ed esamina lo stato di previsione per il ciclo di due anni in base al bilancio preventivo, in considerazione delle decisioni della Conferenza di plenipotenziari relative al numero 50 della Costituzione e dei limiti stabiliti per le spese di tale Conferenza secondo le disposizioni del numero 51 della Costituzione; effettua tutti i risparmi possibili, pur tenendo presente l’obbligo per l’Unione di ottenere risultati soddisfacenti il più rapidamente possibile. Ciò facendo, il Consiglio tiene conto delle opinioni del Comitato di coordinamento esposte nel rapporto del Segretario generale di cui al numero 86 della presente Convenzione e del rapporto di gestione finanziaria di cui al numero 101 della presente Convenzione;
+- (8) prende tutti i provvedimenti necessari in vista della verifica annuale dei conti dell’Unione stabiliti dal Segretario generale ed approva tali conti, se del caso, per sottoporli alla successiva Conferenza di plenipotenziari;
+- (9) prende i provvedimenti necessari ai fini della convocazione delle conferenze dell’Unione ed impartisce al Segretariato generale ed ai Settori dell’Unione, con l’accordo della maggioranza dei Membri dell’Unione se si tratta di una conferenza mondiale o della maggioranza dei membri dell’Unione appartenenti alla regione interessata se si tratta di una conferenza regionale, direttive appropriate per quanto concerne l’assistenza tecnica e di altra natura alla preparazione ed all’organizzazione delle conferenze;
+- (10) adotta le decisioni necessarie per quanto concerne il numero 28 della presente Convenzione;
+- (11) delibera sull’attuazione delle decisioni adottate dalle conferenze e che hanno ripercussioni finanziarie;
+- (12) entro i limiti stabiliti dalla Costituzione, dalla presente Convenzione e dai Regolamenti amministrativi, adotta ogni altro provvedimento ritenuto necessario per il buon funzionamento dell’Unione;
+- (13) adotta ogni disposizione necessaria, previo accordo della maggioranza dei Membri dell’Unione, per risolvere a titolo provvisorio i casi non previsti nella Costituzione, nella presente Convenzione, nei Regolamenti amministrativi e loro annessi, per risolvere i quali non è possibile attendere la successiva conferenza competente;
+- (14) è incaricato di assicurare il coordinamento con tutte le organizzazioni internazionali di cui agli articoli 49 e 50 della Costituzione. A tal fine esso conclude, a nome dell’Unione, accordi provvisori con le organizzazioni internazionali di cui all’articolo 50 della Costituzione e con le Nazioni Unite in attuazione dell’Accordo tra l’Organizzazione delle Nazioni Unite e l’Unione internazionale delle telecomunicazioni; tali accordi provvisori devono essere sottoposti alla successiva Conferenza di plenipotenziari secondo la disposizione pertinente dell’articolo 8 della Costituzione;
+- (15) invia ai Membri dell’Unione, il prima possibile dopo ciascuna delle sue sessioni, brevi resoconti dei suoi lavori, nonché ogni documento che ritiene utile;
+- (16) sottopone alla Conferenza di plenipotenziari un rapporto sulle attività dell’Unione a far data dall’ultima Conferenza di plenipotenziari nonché le raccomandazioni che ritiene appropriate.
 
-(7) esamina e decide il bilancio preventivo annuale dell’Unione ed esamina lo
-stato di previsione per il ciclo di due anni in base al bilancio preventivo, in
-considerazione delle decisioni della Conferenza di plenipotenziari relative al
-numero 50 della Costituzione e dei limiti stabiliti per le spese di tale Conferenza secondo le disposizioni del numero 51 della Costituzione; effettua tutti
-i risparmi possibili, pur tenendo presente l’obbligo per l’Unione di ottenere
-risultati soddisfacenti il più rapidamente possibile. Ciò facendo, il Consiglio
-tiene conto delle opinioni del Comitato di coordinamento esposte nel rapporto del Segretario generale di cui al numero 86 della presente Convenzione e
-del rapporto di gestione finanziaria di cui al numero 101 della presente Convenzione;
+## Sezione 3:
 
-7
+### 83
 
-0.784.02
+### 84
 
-Telecomunicazioni
+### 85
 
-74
+### 86
 
-(8) prende tutti i provvedimenti necessari in vista della verifica annuale dei conti
-dell’Unione stabiliti dal Segretario generale ed approva tali conti, se del
-caso, per sottoporli alla successiva Conferenza di plenipotenziari;
+### 87
 
-75
+### 88
 
-(9) prende i provvedimenti necessari ai fini della convocazione delle conferenze
-dell’Unione ed impartisce al Segretariato generale ed ai Settori dell’Unione,
-con l’accordo della maggioranza dei Membri dell’Unione se si tratta di una
-conferenza mondiale o della maggioranza dei membri dell’Unione appartenenti alla regione interessata se si tratta di una conferenza regionale, direttive appropriate per quanto concerne l’assistenza tecnica e di altra natura alla
-preparazione ed all’organizzazione delle conferenze;
+### 89
 
-76
+### 90
 
-(10) adotta le decisioni necessarie per quanto concerne il numero 28 della presente Convenzione;
+### 91
 
-77
+### 92
 
-(11) delibera sull’attuazione delle decisioni adottate dalle conferenze e che hanno
-ripercussioni finanziarie;
+### 93
 
-78
+### 94
 
-(12) entro i limiti stabiliti dalla Costituzione, dalla presente Convenzione e dai
-Regolamenti amministrativi, adotta ogni altro provvedimento ritenuto necessario per il buon funzionamento dell’Unione;
+### 95
 
-79
+### 96
 
-(13) adotta ogni disposizione necessaria, previo accordo della maggioranza dei
-Membri dell’Unione, per risolvere a titolo provvisorio i casi non previsti
-nella Costituzione, nella presente Convenzione, nei Regolamenti amministrativi e loro annessi, per risolvere i quali non è possibile attendere la successiva conferenza competente;
+### 97
 
-806
+### 98
 
-(14) è incaricato di assicurare il coordinamento con tutte le organizzazioni internazionali di cui agli articoli 49 e 50 della Costituzione. A tal fine esso conclude, a nome dell’Unione, accordi provvisori con le organizzazioni internazionali di cui all’articolo 50 della Costituzione e con le Nazioni Unite in
-attuazione dell’Accordo tra l’Organizzazione delle Nazioni Unite e l’Unione
-internazionale delle telecomunicazioni; tali accordi provvisori devono essere
-sottoposti alla successiva Conferenza di plenipotenziari secondo la disposizione pertinente dell’articolo 8 della Costituzione;
+### 99
 
-81
+### 100
 
-(15) invia ai Membri dell’Unione, il prima possibile dopo ciascuna delle sue sessioni, brevi resoconti dei suoi lavori, nonché ogni documento che ritiene utile;
+### 101
 
-82
+### 102
 
-(16) sottopone alla Conferenza di plenipotenziari un rapporto sulle attività
-dell’Unione a far data dall’ultima Conferenza di plenipotenziari nonché le
-raccomandazioni che ritiene appropriate.
+### 103
 
-6
+### 104
 
-8
+### 105
 
-Emendato a Kyoto il 14 ottobre 1994; entrato in vigore per la Svizzera il 14 marzo 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+###### Art. 5 Segretariato generale
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>1.</sup>
 
-0.784.02
+Il Segretariato generale:
 
-Sezione 3
-Art. 5
-83
+- a) è responsabile delle gestioni globali delle risorse dell’Unione; può delegare la gestione di una parte di tali risorse al Vice‑Segretario generale nonché ai direttori degli Uffici, previa consultazione, se dei caso, con il Comitato di coordinamento;
+- b) coordina le attività del Segretariato generale e dei Settori dell’Unione tenendo conto delle opinioni del Comitato di coordinamento al fine di garantire l’utilizzazione più efficace ed economica possibile delle risorse dell’Unione;
+- c) dopo aver consultato il Comitato di coordinamento ed in considerazione delle opinioni di quest’ultimo, prepara e sottopone al Consiglio un rapporto annuale sull’andamento dell’ambiente delle telecomunicazioni, contenente raccomandazioni relative alle future politiche e strategie dell’Unione, come stabilito dal numero 61 della presente Convenzione, nonché una valutazione delle loro ripercussioni finanziarie;
+- d) organizza il lavoro del Segretariato generale e nomina il personale di questo Segretariato, in conformità con le direttive impartite dalla Conferenza di plenipotenziari ed i regolamenti stabiliti dal Consiglio;
+- e) adotta i provvedimenti amministrativi relativi agli Uffici dei Settori dell’Unione e nomina il personale di questi Uffici in base alle scelte ed alle proposte dei direttore dell’Ufficio interessato, fermo restando che spetta al Segretario generale la decisione definitiva di nomina o di licenziamento;
+- f) sottopone alla conoscenza del Consiglio ogni decisione adottata dall’Organizzazione delle Nazioni Unite e dalle istituzioni specializzate relativa alle condizioni di servizio, di indennità e di pensioni del regime comune;
+- g) vigila sull’applicazione di ogni regolamento adottato dal Consiglio;
+- h) fornisce pareri legali all’Unione;
+- i) effettua opera di supervisione, ai fini della gestione amministrativa, sul personale dell’Unione, per assicurare l’utilizzazione più efficace possibile di detto personale applicando ad esso le condizioni d’impiego stabilite dal regime comune. Il personale designato ad assistere direttamente i direttori degli Uffici è posto sotto l’autorità amministrativa del Segretario generale e lavora alle dirette dipendenze dei direttori interessati, ma in conformità con le direttive amministrative generali del Consiglio;
+- j) nell’interesse generale dell’Unione ed in consultazione con i direttori degli Uffici interessati, distacca temporaneamente funzionari ad impieghi diversi da quelli per i quali sono stati designati in funzione delle fluttuazioni di lavoro presso la sede dell’Unione;
+- k) adotta, di comune accordo con il direttore dell’Ufficio interessato, le disposizioni amministrative e finanziarie necessarie in vista delle conferenze e delle riunioni di ciascun Settore;
+- l) fornisce i servizi di segretariato appropriati che precedono e seguono le conferenze dell’Unione, in considerazione delle responsabilità di ciascun Settore;
+- m) elabora raccomandazioni per la prima riunione dei capi delegazione di cui al numero 342 della presente Convenzione, sulla base dei risultati di eventuali consultazioni regionali;
+- n) assicura, se del caso in cooperazione con il Governo invitante, il segretariato per le Conferenze dell’Unione e, se del caso, in collaborazione con il direttore interessato, fornisce i servizi necessari per lo svolgimento delle riunioni dell’Unione, facendo appello, nella misura che ritiene necessaria, al personale dell’Unione, secondo il numero 93 di cui sopra. Il Segretario generale può, su richiesta e su base contrattuale, fornire servizi di segretariato per ogni altra riunione sulle telecomunicazioni;
+- o) adotta i provvedimenti necessari per assicurare la pubblicazione e la distribuzione in tempo utile dei documenti di servizio, dei bollettini d’informazione nonché di altri documenti e rapporti informativi elaborati dal Segretariato generale e dai Settori, o che sono stati inviati all’Unione, o la cui pubblicazione è richiesta dalle conferenze o dal Consiglio. Il Consiglio aggiorna l’elenco dei documenti da pubblicare, dopo aver consultato la conferenza pertinente riguardo ai documenti di servizio ed agli altri documenti la cui pubblicazione è richiesta dalle conferenze;
+- p) pubblica periodicamente, sulla base delle informazioni raccolte o che sono state messe a sua disposizione, comprese quelle che può raccogliere presso altre organizzazioni internazionali, un giornale informativo e di documentazione generale sulle telecomunicazioni;
+- q) previa consultazione con il Comitato di coordinamento e dopo aver effettuato tutti i risparmi possibili, elabora e sottopone al Consiglio un progetto di bilancio preventivo biennale che copre le spese dell’Unione entro i limiti stabiliti dalla Conferenza di plenipotenziari. Questo progetto di bilancio si compone di un bilancio preventivo globale che raggruppa i bilanci preventivi dei costi di ciascuno dei tre Settori, stabiliti in conformità con le direttive di bilancio promulgate dal Segretario generale, predisposto in due versioni. Una versione corrisponde ad una crescita zero per l’unità contributiva, l’altra ad una crescita inferiore o uguale ad ogni limite stabilito dalla Conferenza di plenipotenziari dopo eventuali prelievi sul conto di riserva. La risoluzione concernente il bilancio preventivo, dopo approvazione da parte del Consiglio, è trasmessa a titolo informativo a tutti i Membri dell’Unione;
+- r) con l’aiuto del Comitato di coordinamento, elabora un rapporto annuale sulla gestione finanziaria secondo le disposizioni del Regolamento finanziario e lo sottopone al Consiglio. Il rapporto di gestione finanziaria ed il conto riepilogativo sono stabiliti e sottoposti alla successiva Conferenza di plenipotenziari per fini di esame e di approvazione definitiva;
+- s) con l’aiuto del Comitato di coordinamento, istituisce un rapporto annuale sull’attività dell’Unione, trasmesso, previa approvazione del Consiglio, a tutti i Membri;
+- t) compie ogni altra funzione di segretariato dell’Unione;
+- u) compie ogni altra funzione demandata dal Consiglio.
 
-Segretariato generale
+<sup>2.</sup> Il Segretario generale o il Vice‑Segretario generale possono assistere, a titolo consultivo, alle conferenze dell’Unione; il Segretario generale o il suo rappresentante possono partecipare, a titolo consultivo, a tutte le altre riunioni dell’Unione.
 
-1. Il Segretariato generale:
+## Sezione 4:
 
-84
+### 106
 
-a)
+### 107
 
-è responsabile delle gestioni globali delle risorse dell’Unione; può delegare
-la gestione di una parte di tali risorse al Vice-Segretario generale nonché ai
-direttori degli Uffici, previa consultazione, se dei caso, con il Comitato di
-coordinamento;
+### 108
 
-85
+### 109
 
-b)
+### 110
 
-coordina le attività del Segretariato generale e dei Settori dell’Unione tenendo conto delle opinioni del Comitato di coordinamento al fine di garantire
-l’utilizzazione più efficace ed economica possibile delle risorse dell’Unione;
+### 111
 
-86
+###### Art. 6 Comitato di coordinamento
 
-c)
+- 1. (1) Il Comitato di coordinamento assiste e consiglia il Segretario generale su ogni questione menzionata nelle disposizioni pertinenti dell’articolo 26 della Costituzione nonché negli articoli pertinenti della presente Convenzione.
+- (2) Il Comitato è incaricato di assicurare il coordinamento con tutte le organizzazioni internazionali di cui agli articoli 49 e 50 della Costituzione per quanto concerne la rappresentanza dell’Unione alle conferenze di tali organizzazioni.
+- (3) Il Comitato esamina i risultati delle attività dell’Unione ed assiste il Segretario generale nella elaborazione del rapporto di cui al numero 86 della presente Convenzione, che è presentato al Consiglio.
 
-dopo aver consultato il Comitato di coordinamento ed in considerazione
-delle opinioni di quest’ultimo, prepara e sottopone al Consiglio un rapporto
-annuale sull’andamento dell’ambiente delle telecomunicazioni, contenente
-raccomandazioni relative alle future politiche e strategie dell’Unione, come
-stabilito dal numero 61 della presente Convenzione, nonché una valutazione
-delle loro ripercussioni finanziarie;
+<sup>2.</sup> Il Comitato deve sforzarsi di formulare le sue conclusioni mediante accordo unanime. Se non ha l’appoggio della maggioranza del Comitato, il presidente può, in circostanze eccezionali, adottare decisioni sotto la sua responsabilità, qualora ritenga che la soluzione dei problemi in oggetto sia urgente e che non si possa attendere la successiva sessione del Consiglio. In tali circostanze, egli fa rapporto sollecitamente e per iscritto ai Membri del Consiglio su tali problemi, indicando le ragioni che lo hanno indotto a prendere dette decisioni e comunicando loro, al contempo, le opinioni espresse per iscritto dagli altri membri del Comitato. Se i problemi esaminati in tali circostanze non sono urgenti ma sono tuttavia importanti, essi saranno presentati al Consiglio per esame nella sua successiva sessione.
 
-87
+<sup>3.</sup> Il presidente convoca il Comitato almeno una volta al mese; il Comitato può altresì riunirsi, in caso di necessità, su richiesta di due dei suoi membri.
 
-d)
+<sup>4.</sup> Un rapporto sui lavori del Comitato di coordinamento è elaborato e comunicato su richiesta ai Membri del Consiglio.
 
-organizza il lavoro del Segretariato generale e nomina il personale di questo
-Segretariato, in conformità con le direttive impartite dalla Conferenza di
-plenipotenziari ed i regolamenti stabiliti dal Consiglio;
+## Sezione 5: Settore delle radiocomunicazioni
 
-88
+### 112
 
-e)
+### 113
 
-adotta i provvedimenti amministrativi relativi agli Uffici dei Settori
-dell’Unione e nomina il personale di questi Uffici in base alle scelte ed alle
-proposte dei direttore dell’Ufficio interessato, fermo restando che spetta al
-Segretario generale la decisione definitiva di nomina o di licenziamento;
+### 114
 
-89
+### 115
 
-f)
+### 116
 
-sottopone alla conoscenza del Consiglio ogni decisione adottata
-dall’Organizzazione delle Nazioni Unite e dalle istituzioni specializzate relativa alle condizioni di servizio, di indennità e di pensioni del regime comune;
+### 117
 
-90
+### 118[^8]
 
-g)
+### 119
 
-vigila sull’applicazione di ogni regolamento adottato dal Consiglio;
+### 120
 
-91
+### 121
 
-h)
+### 122
 
-fornisce pareri legali all’Unione;
+### 123
 
-92
+### 124
 
-i)
+### 125
 
-effettua opera di supervisione, ai fini della gestione amministrativa, sul personale dell’Unione, per assicurare l’utilizzazione più efficace possibile di
-detto personale applicando ad esso le condizioni d’impiego stabilite dal
-regime comune. Il personale designato ad assistere direttamente i direttori
-degli Uffici è posto sotto l’autorità amministrativa del Segretario generale e
-lavora alle dirette dipendenze dei direttori interessati, ma in conformità con
-le direttive amministrative generali del Consiglio;
+### 126
 
-93
+### 127
 
-j)
+### 128
 
-nell’interesse generale dell’Unione ed in consultazione con i direttori degli
-Uffici interessati, distacca temporaneamente funzionari ad impieghi diversi
-da quelli per i quali sono stati designati in funzione delle fluttuazioni di lavoro presso la sede dell’Unione;
+###### Art. 7 Conferenze mondiali delle radiocomunicazioni
 
-9
+<sup>1.</sup> Secondo il numero 90 della Costituzione, una conferenza mondiale delle radiocomunicazioni può essere convocata per esaminare particolari argomenti di radiocomunicazioni. La conferenza mondiale delle radiocomunicazioni tratta i punti iscritti all’ordine del giorno adottato in conformità con le disposizioni pertinenti del presente articolo.
 
-0.784.02
+- 2. (1)
+  L’ordine del giorno di una conferenza mondiale delle radiocomunicazioni può comportare:
+  - a) la revisione parziale o, a titolo eccezionale, totale del Regolamento delle radiocomunicazioni menzionato all’articolo 4 della Costituzione;
+  - b) ogni altro argomento a carattere mondiale di competenza della conferenza;
+  - c) un punto vertente sulle istruzioni da impartire al Comitato dei Regolamento delle radiocomunicazioni ed all’Ufficio delle radiocomunicazioni inerente alle loro attività ed all’esame di queste ultime;
+  - d) la scelta degli argomenti che l’assemblea delle radiocomunicazioni deve esaminare, nonché quelli che saranno esaminati concernenti le future conferenze di radiocomunicazioni.
+- (2) Il quadro generale dell’ordine del giorno deve essere stabilito con un anticipo di quattro anni, e l’ordine del giorno definitivo è stabilito dal Consiglio di preferenza due anni prima della conferenza, con l’accordo della maggioranza dei Membri dell’Unione, con riserva delle disposizioni del numero 47 della presente Convenzione.
+- (3) Tale ordine del giorno comporta ogni argomento la cui inclusione è stata decisa da una Conferenza di plenipotenziari.
+- 3. (1)
+  Tale ordine del giorno può essere modificato:
+  - a) su richiesta di almeno un quarto dei Membri dell’Unione, tali richieste essendo indirizzate individualmente al Segretario generale che ne informa il Consiglio per approvazione;
+  - b) su proposta del Consiglio.
+- (2) I progetti di modifica dell’ordine del giorno di una conferenza mondiale delle radiocomunicazioni sono adottati in via definitiva solo con l’accordo della maggioranza dei Membri dell’Unione, sotto riserva delle disposizioni del numero 47 della presente Convenzione.
 
-Telecomunicazioni
+<sup>4.</sup>
 
-94
+Inoltre la conferenza:
 
-k)
+- (1) esamina ed approva il rapporto del direttore dell’Ufficio sulle attività del Settore a decorrere dall’ultima conferenza;
+- (2) indirizza al Consiglio raccomandazioni sui punti da iscrivere all’ordine del giorno della futura conferenza, espone le sue opinioni sull’ordine del giorno delle conferenze per un ciclo di almeno quattro anni e valuta le loro ripercussioni finanziarie;
+- (3) include nelle sue decisioni istruzioni o richieste, a seconda dei casi, al Segretario generale ed ai Settori dell’Unione.
 
-adotta, di comune accordo con il direttore dell’Ufficio interessato, le disposizioni amministrative e finanziarie necessarie in vista delle conferenze e
-delle riunioni di ciascun Settore;
+<sup>5.</sup> Il presidente ed i vice‑presidenti dell’assemblea delle radiocomunicazioni della o delle commissione(i) di studio pertinente(i) possono partecipare alla conferenza mondiale delle radiocomunicazioni abbinata.
 
-95
+### 129
 
-l)
+### 130
 
-fornisce i servizi di segretariato appropriati che precedono e seguono le conferenze dell’Unione, in considerazione delle responsabilità di ciascun Settore;
+### 131
 
-96
+### 132
 
-m) elabora raccomandazioni per la prima riunione dei capi delegazione di cui al
-numero 342 della presente Convenzione, sulla base dei risultati di eventuali
-consultazioni regionali;
+### 133
 
-97
+### 134
 
-n)
+### 135
 
-assicura, se del caso in cooperazione con il Governo invitante, il segretariato
-per le Conferenze dell’Unione e, se del caso, in collaborazione con il direttore interessato, fornisce i servizi necessari per lo svolgimento delle riunioni
-dell’Unione, facendo appello, nella misura che ritiene necessaria, al personale dell’Unione, secondo il numero 93 di cui sopra. Il Segretario generale
-può, su richiesta e su base contrattuale, fornire servizi di segretariato per
-ogni altra riunione sulle telecomunicazioni;
+### 136
 
-98
+### 137
 
-o)
+###### Art. 8 Assemblea delle radiocomunicazioni
 
-adotta i provvedimenti necessari per assicurare la pubblicazione e la distribuzione in tempo utile dei documenti di servizio, dei bollettini d’informazione nonché di altri documenti e rapporti informativi elaborati dal Segretariato generale e dai Settori, o che sono stati inviati all’Unione, o la cui
-pubblicazione è richiesta dalle conferenze o dal Consiglio. Il Consiglio
-aggiorna l’elenco dei documenti da pubblicare, dopo aver consultato la
-conferenza pertinente riguardo ai documenti di servizio ed agli altri documenti la cui pubblicazione è richiesta dalle conferenze;
+<sup>1.</sup> L’assemblea delle radiocomunicazioni esamina le raccomandazioni relative alle questioni che ha selezionato secondo le proprie procedure o che le sono state presentate dalla Conferenza di plenipotenziari, da un’altra conferenza, dal Consiglio o dal Comitato del Regolamento delle radiocomunicazioni, e, a seconda dei casi, formula raccomandazioni a tale riguardo.
 
-99
+<sup>2.</sup>
 
-p)
+Per quanto concerne il numero 129 di cui sopra, l’assemblea delle radiocomunicazioni:
 
-pubblica periodicamente, sulla base delle informazioni raccolte o che sono
-state messe a sua disposizione, comprese quelle che può raccogliere presso
-altre organizzazioni internazionali, un giornale informativo e di documentazione generale sulle telecomunicazioni;
+- (1) esamina i rapporti delle commissioni di studio elaborati secondo le disposizioni del numero 157 in appresso ed approva, modifica o respinge i progetti di raccomandazioni contenuti in tali rapporti;
+- (2) tenendo presente la necessità di limitare ad un minimo gli oneri che gravano sull’Unione, approva il programma di lavoro derivante dall’esame dei problemi esistenti e di nuove questioni, valuta il grado di priorità e d’urgenza di tali questioni nonché l’incidenza finanziaria della procedura per esaminarle e stabilisce il termine per la relativa attuazione;
+- (3) decide, in considerazione del programma di lavoro approvato di cui al numero 132 di cui sopra, se sia il caso di mantenere o sciogliere le commissioni di studio o di crearne altre, ed assegna a ciascuna le questioni da esaminare;
+- (4) raggruppa, nella misura del possibile, i problemi che interessano i Paesi in via di sviluppo, per facilitare la partecipazione di questi ultimi al loro studio;
+- (5) esprime pareri sulle questioni di sua competenza, in risposta alle domande formulate da una conferenza mondiale delle radiocomunicazioni.
+- (6) fa rapporto, alla conferenza mondiale delle radiocomunicazioni alla quale è abbinata, sull’avanzamento dei lavori concernenti argomenti che potrebbero essere inclusi nell’ordine del giorno di future conferenze delle radiocomunicazioni.
 
-100
+<sup>3.</sup> L’assemblea delle radiocomunicazioni è presieduta da una persona designata dal governo del Paese dove la riunione si svolge o, qualora tale riunione avvenga nella sede dell’Unione, da una persona eletta dall’assemblea stessa, il presidente è assistito dai vice‑presidenti eletti dall’assemblea.
 
-q)
+### 138
 
-previa consultazione con il Comitato di coordinamento e dopo aver effettuato tutti i risparmi possibili, elabora e sottopone al Consiglio un progetto di
-bilancio preventivo biennale che copre le spese dell’Unione entro i limiti
-stabiliti dalla Conferenza di plenipotenziari. Questo progetto di bilancio si
-compone di un bilancio preventivo globale che raggruppa i bilanci preventivi dei costi di ciascuno dei tre Settori, stabiliti in conformità con le direttive
-di bilancio promulgate dal Segretario generale, predisposto in due versioni.
-Una versione corrisponde ad una crescita zero per l’unità contributiva, l’altra
-ad una crescita inferiore o uguale ad ogni limite stabilito dalla Conferenza di
-plenipotenziari dopo eventuali prelievi sul conto di riserva. La risoluzione
-concernente il bilancio preventivo, dopo approvazione da parte del Consiglio, è trasmessa a titolo informativo a tutti i Membri dell’Unione;
+###### Art. 9 Conferenze regionali delle radiocomunicazioni
 
-10
+L’ordine del giorno di una conferenza regionale delle radiocomunicazioni può vertere solo su particolari argomenti in materia di radiocomunicazione a carattere regionale, comprese le direttive destinate al Comitato del Regolamento delle radiocomunicazioni ed all’Ufficio delle radiocomunicazioni relative alle loro attività che interessano la regione di cui si tratta, a condizione che tali direttive non siano contrarie agli interessi di altre regioni. Possono essere dibattuti solo gli argomenti iscritti all’ordine del giorno. Le disposizioni dei numeri 118 a 123 della presente Convenzione si applicano alle conferenze regionali delle radiocomunicazioni, ma unicamente per quanto concerne i Membri della regione interessata.
 
-Unione internazionale delle telecomunicazioni – Conv.
+### 139
 
-0.784.02
+### 140
 
-101
+### 141
 
-r)
+### 142
 
-con l’aiuto del Comitato di coordinamento, elabora un rapporto annuale sulla
-gestione finanziaria secondo le disposizioni del Regolamento finanziario e lo
-sottopone al Consiglio. Il rapporto di gestione finanziaria ed il conto riepilogativo sono stabiliti e sottoposti alla successiva Conferenza di plenipotenziari per fini di esame e di approvazione definitiva;
+### 143
 
-102
+### 144
 
-s)
+### 145
 
-con l’aiuto del Comitato di coordinamento, istituisce un rapporto annuale
-sull’attività dell’Unione, trasmesso, previa approvazione del Consiglio, a tutti i Membri;
+### 146
 
-103
+### 147
 
-t)
+###### Art. 10 Comitato del Regolamento delle radiocomunicazioni
 
-compie ogni altra funzione di segretariato dell’Unione;
+<sup>1.</sup> Il Comitato è composto da nove membri eletti dalla Conferenza di plenipotenziari.
 
-104
+<sup>2.</sup> Oltre alle funzioni enunciate all’articolo 14 della Costituzione, il Comitato esamina i rapporti del direttore dell’Ufficio delle radiocomunicazioni relativo allo studio, su richiesta di una o più amministrazioni interessate, dei casi di interferenze pregiudizievoli ed elabora le raccomandazioni necessarie.
 
-u)
+<sup>3.</sup> I membri del Comitato hanno l’obbligo di partecipare, a titolo consultivo, alle conferenze delle radiocomunicazioni ed alle assemblee delle radiocomunicazioni. Il presidente ed il vice‑presidente, o i loro rappresentanti designati, hanno l’obbligo di partecipare, a titolo consultivo, alle Conferenze di plenipotenziari. In tutti questi casi, i membri vincolati da tali obblighi non sono autorizzati a partecipare a tali conferenze come membri della loro delegazione nazionale.
 
-compie ogni altra funzione demandata dal Consiglio.
+<sup>4.</sup> Solo le spese di viaggio, di sussistenza e di assicurazione sostenute dai membri del Comitato nell’esercizio delle loro funzioni al servizio dell’Unione sono a carico dell’Unione.
 
-105
+<sup>5.</sup>
 
-2. Il Segretario generale o il Vice-Segretario generale possono assistere, a titolo
-consultivo, alle conferenze dell’Unione; il Segretario generale o il suo rappresentante possono partecipare, a titolo consultivo, a tutte le altre riunioni dell’Unione.
+I metodi di lavoro del Comitato sono i seguenti:
 
-Sezione 4
-Art. 6
+- (1) I membri del Comitato eleggono tra di loro un presidente ed un vicepresidente che esercitano le loro funzioni per una durata di un anno. In seguito, il vice‑presidente succede ogni anno al presidente, ed un nuovo vice-presidente viene eletto. In caso di assenza del presidente e del vice‑presidente, i membri del Comitato eleggono, per la circostanza, un presidente temporaneo scelto tra di loro.
+- (2) Le riunioni del Comitato sono di regola quattro all’anno, in generale presso la sede dell’Unione, e devono esservi presenti almeno i due terzi dei suoi membri. Il lavoro del Comitato può essere svolto con l’aiuto dei moderni mezzi di comunicazione.
+- (3) Il Comitato deve sforzarsi di prendere le sue decisioni all’unanimità. Qualora non vi riesca, una decisione è considerata valida solo se almeno i due terzi dei membri dei Comitato si pronunciano con un voto a suo favore. Ciascun membro dei Comitato dispone di un voto; è vietato il voto per procura.
+- (4) Il Comitato può adottare le disposizioni interne che giudica necessarie, in conformità con le disposizioni della Costituzione, della presente Convenzione e del Regolamento delle radiocomunicazioni. Tali disposizioni sono pubblicate come parte del Regolamento interno.
 
-Comitato di coordinamento
+### 148
 
-106
+### 149
 
-1. (1) Il Comitato di coordinamento assiste e consiglia il Segretario generale su
-ogni questione menzionata nelle disposizioni pertinenti dell’articolo 26 della
-Costituzione nonché negli articoli pertinenti della presente Convenzione.
+### 150
 
-107
+### 151
 
-(2) Il Comitato è incaricato di assicurare il coordinamento con tutte le organizzazioni internazionali di cui agli articoli 49 e 50 della Costituzione per quanto concerne la rappresentanza dell’Unione alle conferenze di tali organizzazioni.
+### 152
 
-108
+### 153
 
-(3) Il Comitato esamina i risultati delle attività dell’Unione ed assiste il Segretario generale nella elaborazione del rapporto di cui al numero 86 della presente Convenzione, che è presentato al Consiglio.
+### 154
 
-109
+### 155
 
-2. Il Comitato deve sforzarsi di formulare le sue conclusioni mediante accordo
-unanime. Se non ha l’appoggio della maggioranza del Comitato, il presidente può, in
-circostanze eccezionali, adottare decisioni sotto la sua responsabilità, qualora ritenga
-che la soluzione dei problemi in oggetto sia urgente e che non si possa attendere la
-successiva sessione del Consiglio. In tali circostanze, egli fa rapporto sollecitamente
-e per iscritto ai Membri del Consiglio su tali problemi, indicando le ragioni che lo
-hanno indotto a prendere dette decisioni e comunicando loro, al contempo, le opinioni espresse per iscritto dagli altri membri del Comitato. Se i problemi esaminati
-in tali circostanze non sono urgenti ma sono tuttavia importanti, essi saranno presentati al Consiglio per esame nella sua successiva sessione.
+### 156
 
-110
+### 157
 
-3. Il presidente convoca il Comitato almeno una volta al mese; il Comitato può
-altresì riunirsi, in caso di necessità, su richiesta di due dei suoi membri.
+### 158
 
-111
+### 159
 
-4. Un rapporto sui lavori del Comitato di coordinamento è elaborato e comunicato
-su richiesta ai Membri del Consiglio.
+### 160
 
-11
+###### Art. 11 Commissioni di studio delle radiocomunicazioni
 
-0.784.02
+<sup>1.</sup> Le commissioni di studio delle radiocomunicazioni sono stabilite da un’assemblea delle radiocomunicazioni.
 
-Telecomunicazioni
+- 2. (1) Le commissioni di studio delle radiocomunicazioni studiano i problemi che sono loro presentati secondo le disposizioni dell’articolo 7 della presente Convenzione ed elaborano progetti di raccomandazioni. Tali progetti di raccomandazioni sono sottoposti per approvazione o all’assemblea delle radiocomunicazioni o, nell’intervallo tra due assemblee, per corrispondenza alle amministrazioni, in conformità con le procedure adottate dall’assemblea. Le raccomandazioni approvate secondo l’una o l’altra di queste modalità hanno lo stesso statuto.
+- (2)
+  Sotto riserva delle disposizioni del numero 158 in appresso, lo studio dei summenzionati problemi verte essenzialmente su:
+  - a) l’utilizzazione dello spettro delle frequenze radioelettriche nelle radiocomunicazioni di Terra e delle radiocomunicazioni spaziali (e quella dell’orbita dei satelliti geostazionari);
+  - b) le caratteristiche e la qualità di funzionamento dei sistemi radioelettrici;
+  - c) il funzionamento delle stazioni di radiocomunicazione;
+  - d) gli aspetti di «radiocomunicazione» delle questioni relative al soccorso ed alla sicurezza.
+- (3) Di regola, tali studi non riguardano questioni di natura economica, ma qualora presuppongano comparazioni tra varie soluzioni tecniche, si potrà tener conto dei fattori economici.
 
-Sezione 5
-Settore delle radiocomunicazioni
-Art. 7
+<sup>3.</sup> Le commissioni di studio delle radiocomunicazioni svolgono inoltre i lavori preparatori relativi alle questioni tecniche, di gestione e di procedura che saranno sottoposte all’esame delle conferenze mondiali e regionali delle radiocomunicazioni ed elaborano rapporti a tale riguardo, secondo il programma di lavoro adottato sull’argomento da un’assemblea delle radiocomunicazioni o in base alle direttive formulate dal Consiglio.
 
-Conferenze mondiali delle radiocomunicazioni
+<sup>4.</sup> Ciascuna commissione di studio elabora, ad intenzione dell’assemblea delle radiocomunicazioni, un rapporto che indica lo stato di avanzamento dei lavori, le raccomandazioni adottate secondo la procedura di consultazione prevista al numero 149 di cui sopra ed i progetti di raccomandazioni nuove o rivedute che l’assemblea deve esaminare.
 
-112
+<sup>5.</sup> In considerazione delle disposizioni del numero 79 della Costituzione, il Settore delle radiocomunicazioni ed il Settore di normalizzazione delle telecomunicazioni rivedono in permanenza gli argomenti enunciati ai numeri 151 a 154 di cui sopra ed al numero 193 della presente Convenzione per quanto riguarda il Settore di normalizzazione delle telecomunicazioni, al fine di stabilire di comune accordo le modifiche da apportare alla ripartizione dei problemi esaminati dai due Settori. 1 Settori lavorano in stretta collaborazione, avvalendosi di procedure che consentono di effettuare tale revisione e di raggiungere l’accordo necessario in tempo utile ed in modo efficace. Se non si riesce ad addivenire ad un accordo, il problema può essere sottoposto per decisione alla Conferenza dei plenipotenziari tramite il Consiglio.
 
-1. Secondo il numero 90 della Costituzione, una conferenza mondiale delle radiocomunicazioni può essere convocata per esaminare particolari argomenti di radiocomunicazioni. La conferenza mondiale delle radiocomunicazioni tratta i punti
-iscritti all’ordine del giorno adottato in conformità con le disposizioni pertinenti del
-presente articolo.
+<sup>6.</sup> Nell’adempiere ai loro compiti, le commissioni di studio delle radiocomunicazioni devono prestare debita attenzione soprattutto allo studio dei problemi ed alla elaborazione delle raccomandazioni direttamente legate alla creazione, allo sviluppo ed al miglioramento delle telecomunicazioni nei Paesi in via di sviluppo a livello regionale ed internazionale. Esse conducono i loro lavori tenendo debitamente conto dell’operato delle organizzazioni nazionali e regionali e delle altre organizzazioni internazionali che trattano di radiocomunicazioni e cooperano con esse, in considerazione della necessità per l’Unione di mantenere una posizione preminente in materia di telecomunicazioni.
 
-113
+<sup>7.</sup> Al fine di agevolare l’esame delle attività dei Settore delle radiocomunicazioni, è opportuno adottare provvedimenti atti ad incoraggiare la cooperazione ed il coordinamento con altre organizzazioni che trattano le radiocomunicazioni, con il Settore di normalizzazione delle telecomunicazioni e con il Settore per lo sviluppo delle telecomunicazioni. L’assemblea delle radiocomunicazioni stabilisce gli obblighi specifici, le condizioni di partecipazione e le regole di applicazione di tali provvedimenti.
 
-2. (1) L’ordine del giorno di una conferenza mondiale delle radiocomunicazioni
-può comportare:
-a) la revisione parziale o, a titolo eccezionale, totale del Regolamento
-delle radiocomunicazioni menzionato all’articolo 4 della Costituzione;
-b) ogni altro argomento a carattere mondiale di competenza della conferenza;
-c) un punto vertente sulle istruzioni da impartire al Comitato dei Regolamento delle radiocomunicazioni ed all’Ufficio delle radiocomunicazioni inerente alle loro attività ed all’esame di queste ultime;
-d) la scelta degli argomenti che l’assemblea delle radiocomunicazioni
-deve esaminare, nonché quelli che saranno esaminati concernenti le
-future conferenze di radiocomunicazioni.
+### 161
 
-114
-115
-116
-117
+### 162
 
-1187
+### 163
 
-(2) Il quadro generale dell’ordine del giorno deve essere stabilito con un anticipo di quattro anni, e l’ordine del giorno definitivo è stabilito dal Consiglio di
-preferenza due anni prima della conferenza, con l’accordo della maggioranza
-dei Membri dell’Unione, con riserva delle disposizioni del numero 47 della
-presente Convenzione.
+### 164
 
-119
+### 165
 
-(3) Tale ordine del giorno comporta ogni argomento la cui inclusione è stata
-decisa da una Conferenza di plenipotenziari.
+### 166
 
-120
-121
+### 167
 
-3. (1) Tale ordine del giorno può essere modificato:
-a) su richiesta di almeno un quarto dei Membri dell’Unione, tali richieste
-essendo indirizzate individualmente al Segretario generale che ne
-informa il Consiglio per approvazione;
-b) su proposta del Consiglio.
+### 168
 
-122
-123
+### 169
 
-124
+### 170
 
-(2) I progetti di modifica dell’ordine del giorno di una conferenza mondiale
-delle radiocomunicazioni sono adottati in via definitiva solo con l’accordo
-della maggioranza dei Membri dell’Unione, sotto riserva delle disposizioni
-del numero 47 della presente Convenzione.
-4. Inoltre la conferenza:
+### 171
 
-125
+### 172
 
-(1) esamina ed approva il rapporto del direttore dell’Ufficio sulle attività del
-Settore a decorrere dall’ultima conferenza;
-7
+### 173
 
-12
+### 174
 
-Emendato a Kyoto il 14 ottobre . 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+### 175
 
-Unione internazionale delle telecomunicazioni – Conv.
+### 176
 
-0.784.02
+### 177
 
-126
+### 178
 
-(2) indirizza al Consiglio raccomandazioni sui punti da iscrivere all’ordine del
-giorno della futura conferenza, espone le sue opinioni sull’ordine del giorno
-delle conferenze per un ciclo di almeno quattro anni e valuta le loro ripercussioni finanziarie;
+### 179
 
-127
+### 180
 
-(3) include nelle sue decisioni istruzioni o richieste, a seconda dei casi, al Segretario generale ed ai Settori dell’Unione.
+### 181
 
-128
+### 182
 
-5. Il presidente ed i vice-presidenti dell’assemblea delle radiocomunicazioni della o
-delle commissione(i) di studio pertinente(i) possono partecipare alla conferenza
-mondiale delle radiocomunicazioni abbinata.
+### 183
 
-129
+###### Art. 12 Ufficio delle radiocomunicazioni
 
-1. L’assemblea delle radiocomunicazioni esamina le raccomandazioni relative alle
-questioni che ha selezionato secondo le proprie procedure o che le sono state presentate dalla Conferenza di plenipotenziari, da un’altra conferenza, dal Consiglio o dal
-Comitato del Regolamento delle radiocomunicazioni, e, a seconda dei casi, formula
-raccomandazioni a tale riguardo.
+<sup>1.</sup> Il direttore dell’Ufficio delle radiocomunicazioni organizza e coordina i lavori del Settore delle radiocomunicazioni. Le funzioni dell’Ufficio sono integrate con quelle specificate nelle disposizioni del Regolamento delle radiocomunicazioni.
 
-130
+<sup>2.</sup> In particolare il direttore,
 
-2. Per quanto concerne il numero 129 di cui sopra, l’assemblea delle radiocomunicazioni:
+- (1)
+  trattandosi di conferenze delle radiocomunicazioni:
+  - a) coordina i lavori preparatori delle commissioni di studio e dell’Ufficio, comunica ai Membri i risultati di tali lavori, raccoglie i loro commenti e sottopone un rapporto di sintesi alla conferenza che può anche includere proposte a carattere regolamentare;
+  - b) partecipa di diritto ma a titolo consultivo alle deliberazioni dell’assemblea delle radiocomunicazioni e delle commissioni di studio delle radiocomunicazioni. Il direttore adotta tutti i provvedimenti necessari per la preparazione delle conferenze di radiocomunicazioni e delle riunioni del Settore delle radiocomunicazioni e consulta il Segretario generale in conformità con le disposizioni del numero 94 della presente Convenzione e, se del caso, gli altri Settori dell’Unione, tenendo debitamente conto delle direttive del Consiglio relative all’attuazione di tale preparazione;
+  - c) fornisce la sua assistenza ai Paesi in via di sviluppo nei lavori preparatori delle conferenze delle radiocomunicazioni;
+- (2) trattandosi del Comitato del Regolamento delle radiocomunicazioni;
+  - a) elabora progetti di regole di procedura e li sottopone per approvazione al Comitato del Regolamento delle radiocomunicazioni; tali progetti e regole di procedura comportano, tra l’altro, metodi di calcolo ed i dati necessari per l’applicazione delle disposizioni del Regolamento delle radiocomunicazioni;
+  - b) comunica a tutti i Membri dell’Unione le regole di procedura del Comitato e raccoglie le osservazioni presentate a tale riguardo dalle amministrazioni;
+  - c) tratta le informazioni comunicate dalle amministrazioni in conformità con le disposizioni pertinenti del Regolamento delle radiocomunicazioni e degli accordi regionali, e le prepara, se del caso, per la pubblicazione sotto forma appropriata;
+  - d) applica le regole procedurali approvate dal Comitato, elabora e pubblica conclusioni in base a tali regole e fornisce al Comitato il riesame di ogni conclusione richiesto da un’amministrazione e che non può essere attuato per via di tali regole di procedura;
+  - e) procede metodicamente, in conformità con le disposizioni pertinenti del Regolamento delle radiocomunicazioni, all’iscrizione ed alla registrazione delle assegnazioni di frequenza e se del caso delle caratteristiche orbitali abbinate e aggiorna lo Schedario di riferimento internazionale delle frequenze; rivede, di comune accordo con l’amministrazione interessata, le iscrizioni contenute in detto Schedario al fine di modificare o di eliminare, a seconda dei casi, le iscrizioni che non riflettono la reale utilizzazione dello spettro delle frequenze;
+  - f) aiuta l’amministrazione o le amministrazioni interessate che ne fanno richiesta a risolvere i casi di interferenze pregiudizievoli e, se necessario, procede a studi e elabora un rapporto da sottoporre per esame al Comitato, nel quale sono formulati progetti di raccomandazioni destinati alle amministrazioni interessate;
+  - g) svolge le funzioni di segretario esecutivo del Comitato;
+- (3) coordina i lavori delle commissioni di studio delle radiocomunicazioni ed è responsabile dell’organizzazione di tali lavori;
+- (4)
+  inoltre il direttore:
+  - a) intraprende studi al fine di fornire pareri ai Membri in vista dell’utilizzazione del massimo numero possibile di canali radioelettrici nelle regioni dello spettro delle frequenze dove possono verificarsi interferenze pregiudizievoli, nonché in vista di un’utilizzazione equa, efficace ed economica dell’orbita dei satelliti geostazionari, in considerazione dei fabbisogni dei Membri che richiedono assistenza, delle esigenze dei Paesi in via di sviluppo e della particolare situazione geografica di alcuni Paesi;
+  - b) ha, con i membri, scambi di dati in forma accessibile mediante lettura automatica e sotto altre forme, elabora e tiene aggiornati i documenti e le banche dati del Settore delle radiocomunicazioni ed adotta, insieme al Segretario generale, ogni misura utile, come necessario, affinché siano pubblicati nelle lingue di lavoro dell’Unione secondo il numero 172 della Costituzione;
+  - c) tiene aggiornate le pratiche necessarie;
+  - d) rende conto, in un rapporto presentato alla conferenza mondiale delle radiocomunicazioni, dell’attività del Settore delle radiocomunicazioni a decorrere dall’ultima conferenza; se non è prevista nessuna conferenza mondiale delle radiocomunicazioni, il rapporto sull’attività del Settore nel biennio successivo all’ultima conferenza sarà presentato al Consiglio ed ai Membri dell’Unione;
+  - e) istituisce un bilancio preventivo dei costi che corrispondono ai fabbisogni del Settore delle radiocomunicazioni e lo trasmette al Segretario generale affinché sia esaminato dal Comitato di coordinamento ed incorporato nel bilancio dell’Unione.
 
-131
+<sup>3.</sup> Il direttore seleziona il personale tecnico e amministrativo dell’Ufficio entro i limiti del bilancio preventivo approvato dal Consiglio. La nomina di tale personale tecnico e amministrativo è decisa dal Segretario generale, di comune accordo con il direttore. La decisione definitiva di nomina o di licenziamento spetta al Segretario generale.
 
-(1) esamina i rapporti delle commissioni di studio elaborati secondo le disposizioni del numero 157 in appresso ed approva, modifica o respinge i progetti
-di raccomandazioni contenuti in tali rapporti;
+<sup>4.</sup> Il direttore fornisce al Settore di sviluppo delle telecomunicazioni il sostegno tecnico necessario nell’ambito delle disposizioni della Costituzione e della presente Convenzione.
 
-132
+## Sezione 6: Settore di normalizzazione delle telecomunicazioni
 
-(2) tenendo presente la necessità di limitare ad un minimo gli oneri che gravano
-sull’Unione, approva il programma di lavoro derivante dall’esame dei problemi esistenti e di nuove questioni, valuta il grado di priorità e d’urgenza di
-tali questioni nonché l’incidenza finanziaria della procedura per esaminarle e
-stabilisce il termine per la relativa attuazione;
+### 184
 
-133
+### 185
 
-(3) decide, in considerazione del programma di lavoro approvato di cui al
-numero 132 di cui sopra, se sia il caso di mantenere o sciogliere le commissioni di studio o di crearne altre, ed assegna a ciascuna le questioni da esaminare;
+### 186
 
-134
+### 187
 
-(4) raggruppa, nella misura del possibile, i problemi che interessano i Paesi in
-via di sviluppo, per facilitare la partecipazione di questi ultimi al loro studio;
+### 188
 
-135
+### 189
 
-(5) esprime pareri sulle questioni di sua competenza, in risposta alle domande
-formulate da una conferenza mondiale delle radiocomunicazioni.
+### 190
 
-136
+### 191
 
-(6) fa rapporto, alla conferenza mondiale delle radiocomunicazioni alla quale è
-abbinata, sull’avanzamento dei lavori concernenti argomenti che potrebbero
-essere inclusi nell’ordine del giorno di future conferenze delle radiocomunicazioni.
+###### Art. 13 Conferenza mondiale per la normalizzazione delle telecomunicazioni
 
-137
+<sup>1.</sup> In conformità con il numero 104 della Costituzione, è indetta una conferenza mondiale per la normalizzazione delle telecomunicazioni in vista di esaminare questioni specifiche nell’ambito della normalizzazione delle telecomunicazioni.
 
-3. L’assemblea delle radiocomunicazioni è presieduta da una persona designata dal
-governo del Paese dove la riunione si svolge o, qualora tale riunione avvenga nella
-sede dell’Unione, da una persona eletta dall’assemblea stessa, il presidente è assistito dai vice-presidenti eletti dall’assemblea.
+<sup>2.</sup> Le questioni da esaminare da parte di una conferenza mondiale per la normalizzazione delle telecomunicazioni, e che sono oggetto di raccomandazioni, sono quelle che la conferenza ha selezionato in conformità al suo regolamento interno oppure quelle che le sono sottoposte dalla Conferenza dei pienipotenziari, da un’altra conferenza o dal Consiglio.
 
-Art. 8
+<sup>3.</sup>
 
-Assemblea delle radiocomunicazioni
+In conformità con le disposizioni del numero 104 della Costituzione, la conferenza:
 
-13
+- a) esamina i rapporti elaborati dalle commissioni di studio in conformità con le disposizioni del numero 194 della presente Convenzione e approva, modifica o respinge progetti di raccomandazioni che contengono tali rapporti;
+- b) data l’esigenza di mantenere al minimo le esigenze per quanto riguarda le risorse dell’Unione, approva il programma di lavoro derivante dall’esame delle questioni esistenti e da nuovi problemi, determina il loro grado di priorità e di urgenza e valuta l’incidenza finanziaria ed il calendario necessario ai fini della loro realizzazione;
+- c) decide, in considerazione del programma di lavoro approvato di cui al numero 188 precedente, se sia il caso di mantenere o di sciogliere le commissioni di studio esistenti o di crearne altre, ed assegna a ciascuna di esse i problemi da esaminare;
+- d) raggruppa, per quanto possibile, le questioni che interessano i Paesi in via di sviluppo al fine di agevolare la partecipazione di questi ultimi all’esame di tali questioni;
+- e) esamina ed approva il rapporto del direttore sulle attività dei Settore a seguito dell’ultima conferenza.
 
-0.784.02
-Art. 9
-138
+### 192
 
-Telecomunicazioni
+### 193
 
-Conferenze regionali delle radiocomunicazioni
+### 194
 
-L’ordine del giorno di una conferenza regionale delle radiocomunicazioni può
-vertere solo su particolari argomenti in materia di radiocomunicazione a carattere
-regionale, comprese le direttive destinate al Comitato del Regolamento delle radiocomunicazioni ed all’Ufficio delle radiocomunicazioni relative alle loro attività che
-interessano la regione di cui si tratta, a condizione che tali direttive non siano contrarie agli interessi di altre regioni. Possono essere dibattuti solo gli argomenti iscritti
-all’ordine del giorno. Le disposizioni dei numeri 118 a 123 della presente Convenzione si applicano alle conferenze regionali delle radiocomunicazioni, ma unicamente per quanto concerne i Membri della regione interessata.
-Art. 10
+### 195
 
-Comitato del Regolamento delle radiocomunicazioni
+### 196
 
-139
+### 197
 
-1. Il Comitato è composto da nove membri eletti dalla Conferenza di plenipotenziari.
+###### Art. 14 Commissioni di studio per la normalizzazione delle <br>telecomunicazioni
 
-140
+- 1. (1) Le commissioni di studio per la normalizzazione delle telecomunicazioni studiano i problemi ed elaborano progetti di raccomandazioni sugli argomenti che sono loro sottoposti in conformità con le disposizioni dell’articolo 13 della presente Convenzione. Tali progetti sono fatti pervenire per approvazione ad una conferenza mondiale per la normalizzazione delle telecomunicazioni o, tramite corriere, nell’intervallo tra due conferenze di questo tipo, alle amministrazioni, secondo la procedura adottata dalla conferenza. Le raccomandazioni approvate secondo l’una o l’altra di queste modalità hanno il medesimo statuto.
+- (2) Fatte salve le disposizioni del numero 195 in appresso, le commissioni di studio esaminano le questioni tecniche, di gestione e di taríffazione e redigono raccomandazioni al riguardo in vista della normalizzazione universale delle telecomunicazioni, in particolare delle raccomandazioni sull’interconnessione dei sistemi radioelettrici nei circuiti di telecomunicazione pubblici e sulla qualità richiesta di tali interconnessioni. I problemi tecnici o di gestione specificamente inerenti alle radiocomunicazioni e che sono enunciate ai numeri 151 a 154 della presente Convenzione dipendono dal Settore delle radiocomunicazioni.
+- (3) Ciascuna commissione di studio elabora, all’indirizzo della conferenza per la normalizzazione delle telecomunicazioni, un rapporto che indica lo stato di avanzamento dei suoi lavori, le raccomandazioni adottate in conformità con la procedura di consultazione di cui al numero 192 di cui sopra ed i progetti di raccomandazioni nuove o rivedute che la conferenza deve esaminare.
 
-2. Oltre alle funzioni enunciate all’articolo 14 della Costituzione, il Comitato esamina i rapporti del direttore dell’Ufficio delle radiocomunicazioni relativo allo
-studio, su richiesta di una o più amministrazioni interessate, dei casi di interferenze
-pregiudizievoli ed elabora le raccomandazioni necessarie.
+<sup>2.</sup> In considerazione delle disposizioni del numero 105 della Costituzione, il Settore di normalizzazione delle telecomunicazioni ed il Settore delle radiocomunicazioni rivedono in permanenza i compiti enunciati al numero 193 ed ai numeri 151 a 154 della presente Convenzione per quanto concerne il Settore delle radiocomunicazioni, in vista di decidere di comune accordo le modifiche da apportare alla ripartizione delle questioni esaminate da entrambi i Settori. Questi Settori lavorano in stretta collaborazione ed adottano procedure che consentono loro di svolgere questa revisione e di concludere tali accordi in tempo utile ed in maniera efficace. Se un accordo non ha potuto essere ottenuto, tale questione potrà essere sottoposta per decisione alla Conferenza di plenipotenziari tramite il Consiglio.
 
-141
+<sup>3.</sup> Nell’adempiere ai loro compiti, le commissioni di studio per la normalizzazione delle telecomunicazioni devono concentrare la loro attenzione sullo studio dei problemi e sull’elaborazione di raccomandazioni direttamente connesse con la creazione, lo sviluppo ed il perfezionamento delle telecomunicazioni nei Paesi in via di sviluppo, a livello regionale ed internazionale. Esse svolgono i loro lavori tenendo debitamente conto del lavoro delle organizzazioni nazionali e regionali e cooperano con esse, in considerazione della necessità per l’Unione di mantenere la sua posizione preminente in materia di normalizzazione mondiale delle telecomunicazioni.
 
-3. I membri del Comitato hanno l’obbligo di partecipare, a titolo consultivo, alle
-conferenze delle radiocomunicazioni ed alle assemblee delle radiocomunicazioni. Il
-presidente ed il vice-presidente, o i loro rappresentanti designati, hanno l’obbligo di
-partecipare, a titolo consultivo, alle Conferenze di plenipotenziari. In tutti questi
-casi, i membri vincolati da tali obblighi non sono autorizzati a partecipare a tali
-conferenze come membri della loro delegazione nazionale.
+<sup>4.</sup> In vista di agevolare l’esame delle attività del Settore di normalizzazione delle telecomunicazioni, è opportuno adottare misure atte a promuovere la cooperazione ed il coordinamento con altre organizzazioni che si occupano di normalizzazione, con il Settore delle radiocomunicazioni e con il Settore di sviluppo delle telecomunicazioni. Una conferenza mondiale per la normalizzazione delle telecomunicazioni stabilisce gli obblighi specifici, le condizioni di partecipazione e le regole di attuazione di questi provvedimenti.
 
-142
+### 198
 
-4. Solo le spese di viaggio, di sussistenza e di assicurazione sostenute dai membri
-del Comitato nell’esercizio delle loro funzioni al servizio dell’Unione sono a carico
-dell’Unione.
+### 199
 
-143
+### 200
 
-5. I metodi di lavoro del Comitato sono i seguenti:
+### 201
 
-144
+### 202
 
-(1) I membri del Comitato eleggono tra di loro un presidente ed un vicepresidente che esercitano le loro funzioni per una durata di un anno. In seguito, il
-vice-presidente succede ogni anno al presidente, ed un nuovo vice-presidente viene eletto. In caso di assenza del presidente e del vice-presidente, i
-membri del Comitato eleggono, per la circostanza, un presidente temporaneo
-scelto tra di loro.
+### 203
 
-145
+### 204
 
-(2) Le riunioni del Comitato sono di regola quattro all’anno, in generale presso
-la sede dell’Unione, e devono esservi presenti almeno i due terzi dei suoi
-membri. Il lavoro del Comitato può essere svolto con l’aiuto dei moderni
-mezzi di comunicazione.
+### 205
 
-146
+### 206
 
-(3) Il Comitato deve sforzarsi di prendere le sue decisioni all’unanimità. Qualora non vi riesca, una decisione è considerata valida solo se almeno i due terzi
-dei membri dei Comitato si pronunciano con un voto a suo favore. Ciascun
-membro dei Comitato dispone di un voto; è vietato il voto per procura.
+### 207
 
-14
+###### Art. 15 Ufficio di normalizzazione delle telecomunicazioni
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>1.</sup> Il Direttore dell’Ufficio di normalizzazione delle telecomunicazioni organizza e coordina i lavori del Settore di normalizzazione delle telecomunicazioni.
 
-147
+<sup>2.</sup>
 
-0.784.02
+In particolare il direttore:
 
-(4) Il Comitato può adottare le disposizioni interne che giudica necessarie, in
-conformità con le disposizioni della Costituzione, della presente Convenzione e del Regolamento delle radiocomunicazioni. Tali disposizioni sono pubblicate come parte del Regolamento interno.
-Art. 11
+- a) aggiorna ogni anno, di concerto con i presidenti delle commissioni di studio per la normalizzazione delle telecomunicazioni, il programma di lavoro approvato dalla Conferenza mondiale per la normalizzazione delle telecomunicazioni;
+- b) partecipa di diritto, ma a titolo consultivo, alle deliberazioni delle Conferenze mondiali per la normalizzazione delle telecomunicazioni e delle commissioni di studio per la normalizzazione delle telecomunicazioni. Il direttore adotta tutti i provvedimenti necessari per la preparazione delle conferenze e delle riunioni del Settore di normalizzazione delle telecomunicazioni consultando il Segretariato generale in conformità con le disposizioni del numero 94 della presente Convenzione e, se necessario, con gli altri Settori dell’Unione, tenendo debitamente conto delle direttive del Consiglio relative all’esecuzione di tale preparazione;
+- c) tratta le informazioni comunicate dalle amministrazioni, in attuazione delle disposizioni pertinenti del Regolamento delle telecomunicazioni internazionali o delle decisioni della conferenza mondiale per la normalizzazione delle telecomunicazioni e le prepara, se del caso, a fini di pubblicazione in forma appropriata;
+- d) scambia, con i membri, dati in forma accessibile mediante lettura automatica e sotto altre forme; elabora e se del caso aggiorna i documenti e le banche dati del Settore di normalizzazione delle telecomunicazioni ed adotta le misure richieste, di comune accordo con il Segretario generale, come necessario, in vista della loro pubblicazione nelle lingue di lavoro dell’Unione, in conformità con il numero 172 della Costituzione;
+- e) rende conto, in un rapporto presentato alla conferenza mondiale per la normalizzazione delle telecomunicazioni, sull’attività del Settore a decorrere dall’ultima conferenza e sottopone al Consiglio, nonché ai Membri dell’Unione, un rapporto sull’attività di questo settore durante il biennio susseguente all’ultima conferenza, a meno che non venga convocata una seconda conferenza;
+- f) elabora un bilancio preventivo basato sui costi corrispondenti alle esigenze del Settore di normalizzazione delle telecomunicazioni e lo trasmette al Segretario generale per esame da parte del Comitato di coordinamento e affinché sia incorporato nel bilancio dell’Unione.
 
-Commissioni di studio delle radiocomunicazioni
+<sup>3.</sup> Il direttore sceglie il personale tecnico e amministrativo dell’Ufficio di normalizzazione delle telecomunicazioni nel quadro del preventivo approvato dal Consiglio. La nomina di questo personale tecnico e amministrativo è decisa dal Segretario generale, d’accordo con il direttore. La decisione definitiva di nomina o di licenziamento spetta al Segretario generale.
 
-148
+<sup>4.</sup> Il direttore fornisce il sostegno tecnico necessario al Settore di sviluppo delle telecomunicazioni nel quadro delle disposizioni della Costituzione e della presente Convenzione.
 
-1. Le commissioni di studio delle radiocomunicazioni sono stabilite da un’assemblea delle radiocomunicazioni.
+## Sezione 7: Settore di sviluppo delle telecomunicazioni
 
-149
+### 208
 
-2. (1) Le commissioni di studio delle radiocomunicazioni studiano i problemi che
-sono loro presentati secondo le disposizioni dell’articolo 7 della presente
-Convenzione ed elaborano progetti di raccomandazioni. Tali progetti di
-raccomandazioni sono sottoposti per approvazione o all’assemblea delle radiocomunicazioni o, nell’intervallo tra due assemblee, per corrispondenza
-alle amministrazioni, in conformità con le procedure adottate
-dall’assemblea. Le raccomandazioni approvate secondo l’una o l’altra di
-queste modalità hanno lo stesso statuto.
+### 209
 
-150
+### 210
 
-(2) Sotto riserva delle disposizioni del numero 158 in appresso, lo studio dei
-summenzionati problemi verte essenzialmente su:
-a) l’utilizzazione dello spettro delle frequenze radioelettriche nelle radiocomunicazioni di Terra e delle radiocomunicazioni spaziali (e quella
-dell’orbita dei satelliti geostazionari);
-b) le caratteristiche e la qualità di funzionamento dei sistemi radioelettrici;
-c) il funzionamento delle stazioni di radiocomunicazione;
-d) gli aspetti di «radiocomunicazione» delle questioni relative al soccorso
-ed alla sicurezza.
+### 211
 
-151
-152
-153
-154
-155
+### 212
 
-(3) Di regola, tali studi non riguardano questioni di natura economica, ma qualora presuppongano comparazioni tra varie soluzioni tecniche, si potrà tener
-conto dei fattori economici.
+### 213
 
-156
+###### Art. 16 Conferenze per lo sviluppo delle telecomunicazioni
 
-3. Le commissioni di studio delle radiocomunicazioni svolgono inoltre i lavori
-preparatori relativi alle questioni tecniche, di gestione e di procedura che saranno
-sottoposte all’esame delle conferenze mondiali e regionali delle radiocomunicazioni
-ed elaborano rapporti a tale riguardo, secondo il programma di lavoro adottato
-sull’argomento da un’assemblea delle radiocomunicazioni o in base alle direttive
-formulate dal Consiglio.
+<sup>1.</sup>
 
-157
+In conformità con le disposizioni del numero 118 della Costituzione, il ruolo delle conferenze per lo sviluppo delle telecomunicazioni è il seguente:
 
-4. Ciascuna commissione di studio elabora, ad intenzione dell’assemblea delle
-radiocomunicazioni, un rapporto che indica lo stato di avanzamento dei lavori, le
-raccomandazioni adottate secondo la procedura di consultazione prevista al numero
-149 di cui sopra ed i progetti di raccomandazioni nuove o rivedute che l’assemblea
-deve esaminare.
+- a) le conferenze mondiali per lo sviluppo delle telecomunicazioni elaborano programmi di lavoro e direttive in vista di definire i problemi e le priorità relative allo sviluppo delle telecomunicazioni e forniscono orientamenti al Settore di sviluppo delle telecomunicazioni per il suo programma di lavoro. A seconda delle esigenze, esse possono costituire commissioni di studio;
+- b) le conferenze regionali per lo sviluppo delle telecomunicazioni possono fornire pareri all’Ufficio di sviluppo delle telecomunicazioni sulle esigenze e le caratteristiche specifiche in materia di telecomunicazione della regione interessata; esse possono inoltre sottoporre raccomandazioni alle conferenze mondiali per lo sviluppo delle telecomunicazioni;
+- c) le conferenze per lo sviluppo delle telecomunicazioni dovrebbero stabilire obiettivi e strategie per lo sviluppo equilibrato delle telecomunicazioni mondiali e regionali, accordando una particolare attenzione all’espansione ed alla modernizzazione delle reti e dei servizi dei Paesi in via di sviluppo nonché alla mobilitazione delle risorse necessarie a tal fine. Esse costituiscono un quadro per l’esame di questioni di politica generale, di organizzazione, di gestione, regolamentari, tecniche, finanziarie e degli aspetti connessicompresa la ricerca di nuove fonti di finanziamento e la loro attuazione;
+- d) le conferenze mondiali e regionali per lo sviluppo delle telecomunicazioni, nei loro rispettivi settori di competenza, esaminano i rapporti loro sottoposti e valutano le attività del Settore; possono inoltre esaminare questioni di sviluppo delle telecomunicazioni relative alle attività degli altri Settori dell’Unione.
 
-158
+<sup>2.</sup> Il progetto di ordine del giorno delle conferenze per lo sviluppo delle telecomunicazioni è elaborato dal direttore dell’Ufficio di sviluppo delle telecomunicazioni; esso è presentato dal Segretario generale all’approvazione del Consiglio con il consenso di una maggioranza dei Membri dell’Unione nel caso di una conferenza mondiale o di una maggioranza dei Membri dell’Unione appartenenti alla regione interessata nel caso di una conferenza regionale, sotto riserva delle disposizioni del numero 47 della presente Convenzione.
 
-5. In considerazione delle disposizioni del numero 79 della Costituzione, il Settore
-delle radiocomunicazioni ed il Settore di normalizzazione delle telecomunicazioni
-rivedono in permanenza gli argomenti enunciati ai numeri 151 a 154 di cui sopra ed
-al numero 193 della presente Convenzione per quanto riguarda il Settore di normalizzazione delle telecomunicazioni, al fine di stabilire di comune accordo le modifi15
+### 214
 
-0.784.02
+### 215
 
-Telecomunicazioni
+###### Art. 17 Commissioni di studio per lo sviluppo delle telecomunicazioni
 
-che da apportare alla ripartizione dei problemi esaminati dai due Settori. 1 Settori
-lavorano in stretta collaborazione, avvalendosi di procedure che consentono di
-effettuare tale revisione e di raggiungere l’accordo necessario in tempo utile ed in
-modo efficace. Se non si riesce ad addivenire ad un accordo, il problema può essere
-sottoposto per decisione alla Conferenza dei plenipotenziari tramite il Consiglio.
-159
+<sup>1.</sup> Le commissioni di studio per lo sviluppo delle telecomunicazioni studiano questioni inerenti specificamente alle telecomunicazioni, comprese le questioni di cui al numero 211 della presente Convenzione, che interessano i Paesi in via di sviluppo. Tali commissioni di studio sono in numero ristretto e sono create per un periodo limitato in considerazione delle risorse disponibili. Esse hanno mandati specifici, trattano di questioni e di problemi che presentano un interesse prioritario per i Paesi in via di sviluppo ed hanno come oggetto le mansioni.
 
-6. Nell’adempiere ai loro compiti, le commissioni di studio delle radiocomunicazioni devono prestare debita attenzione soprattutto allo studio dei problemi ed alla
-elaborazione delle raccomandazioni direttamente legate alla creazione, allo sviluppo
-ed al miglioramento delle telecomunicazioni nei Paesi in via di sviluppo a livello
-regionale ed internazionale. Esse conducono i loro lavori tenendo debitamente conto
-dell’operato delle organizzazioni nazionali e regionali e delle altre organizzazioni
-internazionali che trattano di radiocomunicazioni e cooperano con esse, in considerazione della necessità per l’Unione di mantenere una posizione preminente in
-materia di telecomunicazioni.
+<sup>2.</sup> In considerazione delle disposizioni del numero 119 della Costituzione, il Settore delle radiocomunicazioni, il Settore di normalizzazione delle telecomunicazioni ed il Settore di sviluppo delle telecomunicazioni rivedono in permanenza i problemi allo studio, in vista di raggiungere un accordo sulla ripartizione del lavoro, di armonizzare gli sforzi e di migliorare il coordinamento. Questi Settori adottano procedure adatte per l’effettuazione di tale revisione e per concludere questi accordi in tempo utile ed in maniera efficace.
 
-160
+### 216
 
-7. Al fine di agevolare l’esame delle attività dei Settore delle radiocomunicazioni, è
-opportuno adottare provvedimenti atti ad incoraggiare la cooperazione ed il coordinamento con altre organizzazioni che trattano le radiocomunicazioni, con il Settore
-di normalizzazione delle telecomunicazioni e con il Settore per lo sviluppo delle
-telecomunicazioni. L’assemblea delle radiocomunicazioni stabilisce gli obblighi
-specifici, le condizioni di partecipazione e le regole di applicazione di tali provvedimenti.
-Art. 12
+### 217
 
-Ufficio delle radiocomunicazioni
+### 218
 
-161
+### 219
 
-1. Il direttore dell’Ufficio delle radiocomunicazioni organizza e coordina i lavori del
-Settore delle radiocomunicazioni. Le funzioni dell’Ufficio sono integrate con quelle
-specificate nelle disposizioni del Regolamento delle radiocomunicazioni.
+### 220
 
-162
+### 221
 
-2. In particolare il direttore,
+### 222
 
-163
-164
+### 223
 
-(1) trattandosi di conferenze delle radiocomunicazioni:
-a) coordina i lavori preparatori delle commissioni di studio e dell’Ufficio,
-comunica ai Membri i risultati di tali lavori, raccoglie i loro commenti e
-sottopone un rapporto di sintesi alla conferenza che può anche includere
-proposte a carattere regolamentare;
-b) partecipa di diritto ma a titolo consultivo alle deliberazioni dell’assemblea delle radiocomunicazioni e delle commissioni di studio delle
-radiocomunicazioni. Il direttore adotta tutti i provvedimenti necessari
-per la preparazione delle conferenze di radiocomunicazioni e delle
-riunioni del Settore delle radiocomunicazioni e consulta il Segretario
-generale in conformità con le disposizioni del numero 94 della presente
-Convenzione e, se del caso, gli altri Settori dell’Unione, tenendo debitamente conto delle direttive del Consiglio relative all’attuazione di tale
-preparazione;
-c) fornisce la sua assistenza ai Paesi in via di sviluppo nei lavori preparatori delle conferenze delle radiocomunicazioni;
+### 224
 
-165
+### 225
 
-166
+### 226
 
-16
+### 227
 
-Unione internazionale delle telecomunicazioni – Conv.
+###### Art. 18 Ufficio di sviluppo delle telecomunicazioni e Comitato consultivo per lo sviluppo delle telecomunicazioni
 
-167
-168
+<sup>1.</sup> Il direttore dell’Ufficio di sviluppo delle telecomunicazioni organizza e coordina i lavori del Settore di sviluppo delle telecomunicazioni.
 
-169
-170
+<sup>2.</sup>
 
-171
+In particolare, il direttore:
 
-172
+- a) partecipa di diritto, ma a titolo consultivo, alle deliberazioni delle conferenze per lo sviluppo delle telecomunicazioni e delle commissioni di studio per lo sviluppo delle telecomunicazioni. Il direttore adotta tutti i provvedimenti necessari per la preparazione delle conferenze e delle riunioni del Settore di sviluppo delle telecomunicazioni consultando il Segretariato generale in conformità con le disposizioni del numero 94 della presente Convenzione e, se necessario, gli altri Settori dell’Unione, e tenendo debitamente conto delle direttive del Consiglio relative all’esecuzione di tale preparazione;
+- b) tratta le informazioni comunicate dalle amministrazioni, in attuazione delle risoluzioni e decisioni pertinenti della Conferenza di plenipotenziari e delle conferenze per lo sviluppo delle telecomunicazioni e le prepara, se del caso, per la pubblicazione in forma appropriata;
+- c) scambia, con i membri, dati in forma accessibile mediante lettura automatica e sotto altre forme; elabora e, se del caso, aggiorna i documenti e le banche dati del Settore di sviluppo delle telecomunicazioni ed adotta le misure richieste, di comune accordo con il Segretario generale, se del caso, in vista della loro pubblicazione nelle lingue di lavoro dell’Unione, in conformità con il numero 172 della Costituzione;
+- d) raccoglie e prepara ai fini della pubblicazione, in collaborazione con il Segretariato generale e gli altri settori dell’Unione, le informazioni di natura tecnica o amministrativa che potrebbero essere particolarmente utili ai Paesi in via di sviluppo per aiutarli a migliorare le loro reti di telecomunicazioni. Questi Paesi devono inoltre tenere debitamente conto delle possibilità offerte dai programmi internazionali posti sotto gli auspici dell’Organizzazione delle Nazioni Unite;
+- e) rende conto, in un rapporto presentato alla Conferenza mondiale per lo sviluppo delle telecomunicazioni, dell’attività del Settore a decorrere dall’ultima conferenza e sottopone al Consiglio, nonché ai Membri dell’Unione, un rapporto sull’attività di questo Settore durante il biennio susseguente all’ultima conferenza;
+- f) elabora un bilancio preventivo basato sui costi corrispondenti alle esigenze del Settore di sviluppo delle telecomunicazioni e lo trasmette al Segretario generale affinché sia esaminato dal Comitato di coordinamento e incorporato nel bilancio preventivo dell’Unione.
 
-173
+<sup>3.</sup> Il direttore lavora in collaborazione con gli altri funzionari eletti e si adopera per rafforzare il ruolo di catalizzatore dell’Unione in vista di stimolare lo sviluppo delle telecomunicazioni; egli adotta le disposizioni necessarie, in collaborazione con il direttore dell’Ufficio interessato, in vista di convocare riunioni d’informazione relative alle attività del Settore corrispondente.
 
-174
+<sup>4.</sup> A richiesta dei Membri interessati, il direttore, con la partecipazione dei direttori degli altri Uffici e se del caso del Segretario generale, compie degli studi e dà consigli riguardo alle questioni relative alle loro telecomunicazioni nazionali. Nel caso in cui tale studio implichi la comparazione di più soluzioni tecniche possibili, si potrà tener conto dei fattori economici.
 
-(2)
+<sup>5.</sup> Il direttore sceglie il personale tecnico e amministrativo dell’Ufficio di sviluppo delle telecomunicazioni entro i limiti del bilancio preventivo approvato dal Consiglio. La nomina di questo personale è decisa dal Segretario generale, di comune accordo con il direttore. La decisione definitiva di nomina o di licenziamento spetta al Segretario generale.
 
-0.784.02
+<sup>6.</sup> È istituito un Comitato consultivo per lo sviluppo delle telecomunicazioni ed i suoi membri sono nominati dal direttore dopo consultazione del Segretario generale. Il Comitato è composto da personalità che corrispondono ad una ripartizione ampia ed equa di interessi e di competenze in materia di sviluppo delle telecomunicazioni; esso elegge il suo presidente tra i suoi membri. Il Comitato consiglia il direttore che partecipa alle sue riunioni riguardo alle priorità ed alle strategie da attuare nel quadro delle attività di sviluppo delle telecomunicazioni dell’Unione. In particolare, raccomanda misure volte ad incoraggiare la cooperazione ed il coordinamento con altre organizzazioni che trattano lo sviluppo delle telecomunicazioni.
 
-trattandosi del Comitato del Regolamento delle radiocomunicazioni;
-a) elabora progetti di regole di procedura e li sottopone per approvazione
-al Comitato del Regolamento delle radiocomunicazioni; tali progetti e
-regole di procedura comportano, tra l’altro, metodi di calcolo ed i dati
-necessari per l’applicazione delle disposizioni del Regolamento delle
-radiocomunicazioni;
-b) comunica a tutti i Membri dell’Unione le regole di procedura del Comitato e raccoglie le osservazioni presentate a tale riguardo dalle amministrazioni;
-c) tratta le informazioni comunicate dalle amministrazioni in conformità
-con le disposizioni pertinenti del Regolamento delle radiocomunicazioni e degli accordi regionali, e le prepara, se del caso, per la pubblicazione sotto forma appropriata;
-d) applica le regole procedurali approvate dal Comitato, elabora e pubblica
-conclusioni in base a tali regole e fornisce al Comitato il riesame di
-ogni conclusione richiesto da un’amministrazione e che non può essere
-attuato per via di tali regole di procedura;
-e) procede metodicamente, in conformità con le disposizioni pertinenti del
-Regolamento delle radiocomunicazioni, all’iscrizione ed alla registrazione delle assegnazioni di frequenza e se del caso delle caratteristiche
-orbitali abbinate e aggiorna lo Schedario di riferimento internazionale
-delle frequenze; rivede, di comune accordo con l’amministrazione
-interessata, le iscrizioni contenute in detto Schedario al fine di modificare o di eliminare, a seconda dei casi, le iscrizioni che non riflettono la
-reale utilizzazione dello spettro delle frequenze;
-f) aiuta l’amministrazione o le amministrazioni interessate che ne fanno
-richiesta a risolvere i casi di interferenze pregiudizievoli e, se necessario, procede a studi e elabora un rapporto da sottoporre per esame al
-Comitato, nel quale sono formulati progetti di raccomandazioni destinati alle amministrazioni interessate;
-g) svolge le funzioni di segretario esecutivo del Comitato;
+## Sezione 8: Disposizioni comuni ai tre Settori
 
-175
+### 228
 
-(3) coordina i lavori delle commissioni di studio delle radiocomunicazioni ed è
-responsabile dell’organizzazione di tali lavori;
+### 229
 
-176
-177
+### 230
 
-(4) inoltre il direttore:
-a) intraprende studi al fine di fornire pareri ai Membri in vista dell’utilizzazione del massimo numero possibile di canali radioelettrici nelle
-regioni dello spettro delle frequenze dove possono verificarsi interferenze pregiudizievoli, nonché in vista di un’utilizzazione equa, efficace
-ed economica dell’orbita dei satelliti geostazionari, in considerazione
-dei fabbisogni dei Membri che richiedono assistenza, delle esigenze dei
-Paesi in via di sviluppo e della particolare situazione geografica di
-alcuni Paesi;
+### 231
 
-17
+### 232
 
-0.784.02
+### 233
 
-Telecomunicazioni
+### 234
 
-178
+### 235
 
-b)
+### 236
 
-179
-180
+### 237
 
-c)
-d)
+### 238
 
-181
+### 239[^9]
 
-e)
+### 240
 
-ha, con i membri, scambi di dati in forma accessibile mediante lettura
-automatica e sotto altre forme, elabora e tiene aggiornati i documenti e
-le banche dati del Settore delle radiocomunicazioni ed adotta, insieme
-al Segretario generale, ogni misura utile, come necessario, affinché
-siano pubblicati nelle lingue di lavoro dell’Unione secondo il numero
-172 della Costituzione;
-tiene aggiornate le pratiche necessarie;
-rende conto, in un rapporto presentato alla conferenza mondiale delle
-radiocomunicazioni, dell’attività del Settore delle radiocomunicazioni a
-decorrere dall’ultima conferenza; se non è prevista nessuna conferenza
-mondiale delle radiocomunicazioni, il rapporto sull’attività del Settore
-nel biennio successivo all’ultima conferenza sarà presentato al Consiglio ed ai Membri dell’Unione;
-istituisce un bilancio preventivo dei costi che corrispondono ai fabbisogni del Settore delle radiocomunicazioni e lo trasmette al Segretario
-generale affinché sia esaminato dal Comitato di coordinamento ed
-incorporato nel bilancio dell’Unione.
+### 241
 
-182
+###### Art. 19 Partecipazioni di enti e di organizzazioni diverse dalle amministrazioni alle attività dell’Unione
 
-3. Il direttore seleziona il personale tecnico e amministrativo dell’Ufficio entro i
-limiti del bilancio preventivo approvato dal Consiglio. La nomina di tale personale
-tecnico e amministrativo è decisa dal Segretario generale, di comune accordo con il
-direttore. La decisione definitiva di nomina o di licenziamento spetta al Segretario
-generale.
+<sup>1.</sup>
 
-183
+Il Segretario generale ed i direttori degli Uffici incoraggiano gli enti e le organizzazioni in appresso a partecipare in maniera più ampia alle attività dell’Unione:
 
-4. Il direttore fornisce al Settore di sviluppo delle telecomunicazioni il sostegno
-tecnico necessario nell’ambito delle disposizioni della Costituzione e della presente
-Convenzione.
+- a) gestioni riconosciute, organismi scientifici o industriali ed organismi di finanziamento o di sviluppo approvati dal Membro interessato;
+- b) altri enti che si occupano di questioni di telecomunicazione approvati dal Membro in questione;
+- c) organizzazioni regionali ed altre organizzazioni internazionali di telecomunicazione, di normalizzazione, di finanziamento o di sviluppo.
 
-Sezione 6:
-Settore di normalizzazione delle telecomunicazioni
-Art. 13
-184
+<sup>2.</sup> I direttori degli Uffici lavorano in stretta collaborazione con gli enti e le organizzazioni ammessi a partecipare ai lavori di uno o più Settori dell’Unione.
 
-185
+<sup>3.</sup> Ogni domanda di partecipazione ai lavori di un Settore formulata da un ente citato al numero 229 sopra in conformità con le disposizioni pertinenti della Costituzione e della presente Convenzione e approvata dal Membro interessato è indirizzata da questo Membro al Segretario generale.
 
-186
+<sup>4.</sup> Ogni domanda di un ente di cui al numero 230 di cui sopra presentata dal Membro interessato è trattata secondo una procedura stabilita dal Consiglio. La conformità di una domanda di questo tipo con detta procedura è oggetto di un esame da parte del Consiglio.
 
-Conferenza mondiale per la normalizzazione delle telecomunicazioni
+<sup>5.</sup> Ogni domanda di partecipazione ai lavori di un Settore formulata da un ente o un’organizzazione di cui al numero 231 di cui sopra (ad eccezione delle organizzazioni di cui ai numeri 260 e 261 della presente Convenzione) è trasmessa al Segretario generale e trattata in conformità con le procedure istituite dal Consiglio.
 
-1. In conformità con il numero 104 della Costituzione, è indetta una conferenza
-mondiale per la normalizzazione delle telecomunicazioni in vista di esaminare
-questioni specifiche nell’ambito della normalizzazione delle telecomunicazioni.
-2. Le questioni da esaminare da parte di una conferenza mondiale per la normalizzazione delle telecomunicazioni, e che sono oggetto di raccomandazioni, sono quelle
-che la conferenza ha selezionato in conformità al suo regolamento interno oppure
-quelle che le sono sottoposte dalla Conferenza dei pienipotenziari, da un’altra conferenza o dal Consiglio.
-3. In conformità con le disposizioni del numero 104 della Costituzione, la conferenza:
+<sup>6.</sup> Ogni domanda di partecipazione ai lavori di un Settore formulata da un’organizzazione di cui ai numeri 260 a 262 della presente Convenzione è trasmessa al Segretario generale e l’organizzazione interessata è iscritta sulle liste di cui al numero 237 di cui sopra.
 
-187
+<sup>7.</sup> Il Segretario generale elabora ed aggiorna, per ciascun Settore, liste di tutti gli enti ed organizzazioni di cui ai numeri 229 a 231 nonché ai numeri 260 e 262 della presente Convenzione che sono ammessi a partecipare ai lavori dei Settori. Esso pubblica ciascuna di queste liste ad intervalli appropriati e le sottopone alla conoscenza di tutti i Membri e del direttore dell’Ufficio interessato. Tale direttore informa gli enti ed organizzazioni interessati sul seguito che è stato dato alla loro richiesta.
 
-a)
+<sup>8.</sup> Gli enti ed organizzazioni che figurano sulle liste di cui al numero 237 di cui sopra sono anch’essi denominati «membri» dei Settori dell’Unione; le condizioni della loro partecipazione ai lavori dei Settori sono enunciate nel presente articolo, all’articolo 33 ed in altre disposizioni pertinenti della presente Convenzione. Le disposizioni dell’articolo 3 della Costituzione non sono loro applicabili.
 
-18
+<sup>9.</sup> Una gestione riconosciuta può agire a nome del Membro che l’ha riconosciuta, a condizione che quest’ultimo informi il direttore dell’Ufficio interessato che ha debitamente autorizzato detta gestione.
 
-esamina i rapporti elaborati dalle commissioni di studio in conformità con le
-disposizioni del numero 194 della presente Convenzione e approva, modifica o respinge progetti di raccomandazioni che contengono tali rapporti;
+<sup>10.</sup> Ogni ente o organizzazione ammessi a partecipare ai lavori di un Settore ha diritto di porre fine alla sua partecipazione con una notifica indirizzata al Segretario generale. Anche il Membro interessato può, se del caso, porre fine a tale partecipazione. La cessazione produrrà i suoi effetti allo scadere di un periodo di un anno a partire dal giorno in cui il Segretario generale ha ricevuto la notifica.
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>11.</sup> Il Segretario generale elimina dalla lista degli enti e delle organizzazioni il nominativo di quelli/e che non sono più autorizzati/e a partecipare ai lavori di un Settore, in conformità con i criteri e le procedure definite dal Consiglio.
 
-0.784.02
+### 242
 
-188
+### 243
 
-b)
+### 244
 
-data l’esigenza di mantenere al minimo le esigenze per quanto riguarda le
-risorse dell’Unione, approva il programma di lavoro derivante dall’esame
-delle questioni esistenti e da nuovi problemi, determina il loro grado di priorità e di urgenza e valuta l’incidenza finanziaria ed il calendario necessario
-ai fini della loro realizzazione;
+### 245
 
-189
+### 246
 
-e)
+### 247
 
-decide, in considerazione del programma di lavoro approvato di cui al numero 188 precedente, se sia il caso di mantenere o di sciogliere le commissioni
-di studio esistenti o di crearne altre, ed assegna a ciascuna di esse i problemi
-da esaminare;
+### 248
 
-190
+### 249
 
-d)
+###### Art. 20 Svolgimento dei lavori delle commissioni di studio
 
-raggruppa, per quanto possibile, le questioni che interessano i Paesi in via di
-sviluppo al fine di agevolare la partecipazione di questi ultimi all’esame di
-tali questioni;
+<sup>1.</sup> L’assemblea delle radiocomunicazioni, la conferenza mondiale per la normalizzazione delle telecomunicazioni e la conferenza mondiale per lo sviluppo delle telecomunicazioni nominano un presidente per ciascuna commissione di studio ed in linea di massima un solo vice‑presidente. All’atto della nomina dei presidenti e dei vice‑presidenti, si terrà conto in particolare di criteri di competenza e dell’esigenza di un’equa ripartizione geografica nonché della necessità di favorire una partecipazione più efficace dei Paesi in via di sviluppo.
 
-191
+<sup>2.</sup> Qualora la mole di lavoro delle commissioni di studio lo esiga, l’assemblea o la conferenza nominano i vice‑presidenti nella misura che ritengono necessaria, in linea di massima non più di due in tutto.
 
-e)
+<sup>3.</sup> Se, nell’intervallo tra due assemblee o conferenze del Settore interessato, il presidente di una commissione di studio non è in grado di esercitare le sue funzioni e è stato nominato un solo vice‑presidente, quest’ultimo sostituisce il presidente. Nel caso di una commissione di studio nella quale più vice‑presidenti sono stati nominati, la commissione di studio, nella sua riunione successiva, elegge tra essi il suo nuovo presidente e, se del caso, un nuovo vice‑presidente tra i suoi membri. Allo stesso modo, elegge anche un nuovo vice‑presidente qualora uno dei suoi vice‑presidenti fosse impedito ad esercitare le sue funzioni durante il periodo interessato.
 
-esamina ed approva il rapporto del direttore sulle attività dei Settore a seguito dell’ultima conferenza.
+<sup>4.</sup> I lavori affidati alle commissioni di studio sono, nella misura del possibile, trattati per corrispondenza, grazie ai moderni mezzi di comunicazione.
 
-Art. 14
+<sup>5.</sup> Dopo aver consultato il Segretario generale e previo coordinamento come stabilito nella Costituzione e nella Convenzione, il direttore dell’Ufficio di ciascun Settore, in considerazione delle decisioni della conferenza o dell’assemblea competente, stabilisce il piano generale delle riunioni delle commissioni di studio.
 
-Commissioni di studio per la normalizzazione delle
-telecomunicazioni
+<sup>6.</sup> Le commissioni di studio possono adottare provvedimenti in vista di ottenere, da parte dei Membri, l’approvazione delle raccomandazioni elaborate tra due assemblee o conferenze. Le procedure da applicare per ottenere tale approvazione saranno quelle approvate dall’assemblea o dalla conferenza competente. Le raccomandazioni in tal modo approvate avranno lo stesso statuto di quelle approvate dalla conferenza vera e propria.
 
-192
+<sup>7.</sup> Se necessario, gruppi di lavoro misti possono essere costituiti per l’esame delle questioni che richiedono la partecipazione di esperti di più commissioni di studio.
 
-1. (1) Le commissioni di studio per la normalizzazione delle telecomunicazioni
-studiano i problemi ed elaborano progetti di raccomandazioni sugli argomenti che sono loro sottoposti in conformità con le disposizioni dell’articolo
-13 della presente Convenzione. Tali progetti sono fatti pervenire per approvazione ad una conferenza mondiale per la normalizzazione delle telecomunicazioni o, tramite corriere, nell’intervallo tra due conferenze di questo tipo,
-alle amministrazioni, secondo la procedura adottata dalla conferenza. Le
-raccomandazioni approvate secondo l’una o l’altra di queste modalità hanno
-il medesimo statuto.
+<sup>8.</sup> Il direttore dell’Ufficio interessato invia i rapporti finali delle commissioni di studio compreso un elenco delle raccomandazioni approvate in conformità con il numero 247 di cui sopra alle amministrazioni, organizzazioni ed enti che partecipano ai lavori del Settore. Questi rapporti sono inviati il prima possibile ed in ogni caso abbastanza rapidamente da poter pervenire ai loro destinatari almeno un mese prima della data della successiva conferenza competente.
 
-193
+### 250
 
-(2) Fatte salve le disposizioni del numero 195 in appresso, le commissioni di
-studio esaminano le questioni tecniche, di gestione e di taríffazione e redigono raccomandazioni al riguardo in vista della normalizzazione universale
-delle telecomunicazioni, in particolare delle raccomandazioni sull’interconnessione dei sistemi radioelettrici nei circuiti di telecomunicazione pubblici
-e sulla qualità richiesta di tali interconnessioni. I problemi tecnici o di gestione specificamente inerenti alle radiocomunicazioni e che sono enunciate
-ai numeri 151 a 154 della presente Convenzione dipendono dal Settore delle
-radiocomunicazioni.
+### 251
 
-194
+###### Art. 21 Raccomandazioni indirizzate da una conferenza ad un’altra conferenza
 
-(3) Ciascuna commissione di studio elabora, all’indirizzo della conferenza per la
-normalizzazione delle telecomunicazioni, un rapporto che indica lo stato di
-avanzamento dei suoi lavori, le raccomandazioni adottate in conformità con
-la procedura di consultazione di cui al numero 192 di cui sopra ed i progetti
-di raccomandazioni nuove o rivedute che la conferenza deve esaminare.
+<sup>1.</sup> Ogni conferenza può sottoporre ad un’altra conferenza dell’Unione raccomandazioni di sua competenza.
 
-19
+<sup>2.</sup> Tali raccomandazioni sono indirizzate in tempo utile al Segretario generale in vista di essere raccolte, coordinate e comunicate alle condizioni previste al numero 320 della presente Convenzione.
 
-0.784.02
+### 252
 
-Telecomunicazioni
+### 253
 
-195
+### 254
 
-2. In considerazione delle disposizioni del numero 105 della Costituzione, il Settore
-di normalizzazione delle telecomunicazioni ed il Settore delle radiocomunicazioni
-rivedono in permanenza i compiti enunciati al numero 193 ed ai numeri 151 a 154
-della presente Convenzione per quanto concerne il Settore delle radiocomunicazioni,
-in vista di decidere di comune accordo le modifiche da apportare alla ripartizione
-delle questioni esaminate da entrambi i Settori. Questi Settori lavorano in stretta
-collaborazione ed adottano procedure che consentono loro di svolgere questa revisione e di concludere tali accordi in tempo utile ed in maniera efficace. Se un accordo non ha potuto essere ottenuto, tale questione potrà essere sottoposta per decisione
-alla Conferenza di plenipotenziari tramite il Consiglio.
+###### Art. 22 Relazioni dei Settori tra di loro e con le organizzazioni internazionali
 
-196
+<sup>1.</sup> I direttori degli Uffici possono decidere, dopo aver effettuato le consultazioni appropriate e previo coordinamento come stabilito nella Costituzione, nella Convenzione e nelle decisioni delle conferenze o assemblee competenti, di organizzare riunioni miste di commissioni di studio di due o tre Settori, in vista di effettuare studi e di preparare progetti di raccomandazioni su questioni d’interesse comune. Questi progetti di raccomandazioni sono sottoposti alle conferenze o assemblee competenti dei Settori interessati.
 
-3. Nell’adempiere ai loro compiti, le commissioni di studio per la normalizzazione
-delle telecomunicazioni devono concentrare la loro attenzione sullo studio dei problemi e sull’elaborazione di raccomandazioni direttamente connesse con la creazione, lo sviluppo ed il perfezionamento delle telecomunicazioni nei Paesi in via di
-sviluppo, a livello regionale ed internazionale. Esse svolgono i loro lavori tenendo
-debitamente conto del lavoro delle organizzazioni nazionali e regionali e cooperano
-con esse, in considerazione della necessità per l’Unione di mantenere la sua posizione preminente in materia di normalizzazione mondiale delle telecomunicazioni.
+<sup>2.</sup> Alle conferenze o riunioni di un Settore possono assistere, a titolo consultivo, il Segretario generale, il Vice‑Segretario generale, i direttori degli Uffici degli altri Settori o i loro rappresentanti nonché i membri dei Comitato del Regolamento delle radiocomunicazioni. In caso di necessità, queste conferenze o riunioni possono invitare, a titolo consultivo, rappresentanti del Segretariato generale o di ogni altro Settore che non hanno ritenuto necessario farsi rappresentare.
 
-197
+<sup>3.</sup> Quando un Settore è invitato a partecipare ad una riunione di un’organizzazione internazionale, il suo direttore è autorizzato, in considerazione delle disposizioni del numero 107 della presente Convenzione, ad adottare disposizioni per assicurare la sua rappresentanza a titolo consultivo.
 
-4. In vista di agevolare l’esame delle attività del Settore di normalizzazione delle
-telecomunicazioni, è opportuno adottare misure atte a promuovere la cooperazione
-ed il coordinamento con altre organizzazioni che si occupano di normalizzazione,
-con il Settore delle radiocomunicazioni e con il Settore di sviluppo delle telecomunicazioni. Una conferenza mondiale per la normalizzazione delle telecomunicazioni
-stabilisce gli obblighi specifici, le condizioni di partecipazione e le regole di attuazione di questi provvedimenti.
+# Capitolo II: Disposizioni generali concernenti le conferenze
 
-198
+## 255
 
-1. Il Direttore dell’Ufficio di normalizzazione delle telecomunicazioni organizza e
-coordina i lavori del Settore di normalizzazione delle telecomunicazioni.
+## 256
 
-199
+## 257
 
-2. In particolare il direttore:
+## 258[^10]
 
-Art. 15
+## 259
 
-Ufficio di normalizzazione delle telecomunicazioni
+## 260
 
-200
+## 261
 
-a)
+## 262[^11]
 
-aggiorna ogni anno, di concerto con i presidenti delle commissioni di studio
-per la normalizzazione delle telecomunicazioni, il programma di lavoro
-approvato dalla Conferenza mondiale per la normalizzazione delle telecomunicazioni;
+## 263
 
-201
+## 264
 
-b)
+## 265
 
-partecipa di diritto, ma a titolo consultivo, alle deliberazioni delle Conferenze mondiali per la normalizzazione delle telecomunicazioni e delle commissioni di studio per la normalizzazione delle telecomunicazioni. Il direttore
-adotta tutti i provvedimenti necessari per la preparazione delle conferenze e
-delle riunioni del Settore di normalizzazione delle telecomunicazioni consultando il Segretariato generale in conformità con le disposizioni del numero
-94 della presente Convenzione e, se necessario, con gli altri Settori
-dell’Unione, tenendo debitamente conto delle direttive del Consiglio relative
-all’esecuzione di tale preparazione;
+## 266
 
-20
+## 267
 
-Unione internazionale delle telecomunicazioni – Conv.
+## 268
 
-0.784.02
+## 269[^12]
 
-202
+###### Art. 23 Invito ed ammissione alle Conferenze di plenipotenziari quando vi è un governo invitante
 
-c)
+<sup>1.</sup> Il luogo preciso e le date esatte della Conferenza sono stabiliti in conformità con le disposizioni dell’articolo 1 della presente Convenzione, previa consultazione con il governo invitante.
 
-tratta le informazioni comunicate dalle amministrazioni, in attuazione delle
-disposizioni pertinenti del Regolamento delle telecomunicazioni internazionali o delle decisioni della conferenza mondiale per la normalizzazione delle
-telecomunicazioni e le prepara, se del caso, a fini di pubblicazione in forma
-appropriata;
+- 2. (1) Un anno prima della data di apertura della Conferenza, il governo invitante invia un invito al governo di ciascun Membro dell’Unione.
+- (2) Questi inviti possono essere indirizzati sia direttamente sia tramite un Segretario generale, sia attraverso un altro governo.
 
-203
+<sup>3.</sup>
 
-d)
+Il Segretario generale invita le seguenti organizzazioni ad inviare degli osservatori:
 
-scambia, con i membri, dati in forma accessibile mediante lettura automatica
-e sotto altre forme; elabora e se del caso aggiorna i documenti e le banche
-dati del Settore di normalizzazione delle telecomunicazioni ed adotta le misure richieste, di comune accordo con il Segretario generale, come necessario, in vista della loro pubblicazione nelle lingue di lavoro dell’Unione, in
-conformità con il numero 172 della Costituzione;
+- a) l’Organizzazione delle Nazioni Unite;
+- b) le organizzazioni regionali di telecomunicazione menzionate all’articolo 43 della Costituzione;
+- c) le organizzazioni intergovernative che utilizzano sistemi a satelliti;
+- d) le istituzioni specializzate delle Nazioni Unite nonché l’Agenzia internazionale dell’energia atomica.
+- 4. (1) Le risposte dei Membri devono pervenire al governo invitante almeno un mese prima dell’apertura della Conferenza; esse devono, per quanto possibile, fornire ogni indicazione sulla composizione della delegazione.
+- (2) Queste risposte possono essere indirizzate al governo invitante sia direttamente, sia tramite il Segretario generale, sia tramite un altro governo.
+- (3) Le risposte delle organizzazioni e degli istituti di cui ai numeri 259 a 262 di cui sopra debbono pervenire al Segretario generale un mese prima della data di apertura della Conferenza.
 
-204
+<sup>5.</sup> Il Segretariato generale ed i tre Uffici dell’Unione sono rappresentati alla Conferenza a titolo consultivo.
 
-e)
+<sup>6.</sup>
 
-rende conto, in un rapporto presentato alla conferenza mondiale per la normalizzazione delle telecomunicazioni, sull’attività del Settore a decorrere
-dall’ultima conferenza e sottopone al Consiglio, nonché ai Membri
-dell’Unione, un rapporto sull’attività di questo settore durante il biennio susseguente all’ultima conferenza, a meno che non venga convocata una seconda conferenza;
+Sono ammesse alle Conferenze di plenipotenziari:
 
-205
+- a) le delegazioni;
+- b) gli osservatori delle organizzazioni ed istituzioni invitate in conformità con i numeri 259 a 262 di cui sopra.
 
-f)
+## 270
 
-elabora un bilancio preventivo basato sui costi corrispondenti alle esigenze
-del Settore di normalizzazione delle telecomunicazioni e lo trasmette al
-Segretario generale per esame da parte del Comitato di coordinamento e affinché sia incorporato nel bilancio dell’Unione.
+## 271[^13]
 
-206
+## 272
 
-3. Il direttore sceglie il personale tecnico e amministrativo dell’Ufficio di normalizzazione delle telecomunicazioni nel quadro del preventivo approvato dal Consiglio.
-La nomina di questo personale tecnico e amministrativo è decisa dal Segretario
-generale, d’accordo con il direttore. La decisione definitiva di nomina o di licenziamento spetta al Segretario generale.
+## 273
 
-207
+## 274
 
-4. Il direttore fornisce il sostegno tecnico necessario al Settore di sviluppo delle
-telecomunicazioni nel quadro delle disposizioni della Costituzione e della presente
-Convenzione.
+## 275
 
-Sezione 7:
-Settore di sviluppo delle telecomunicazioni
-Art. 16
-208
-209
+## 276
 
-Conferenze per lo sviluppo delle telecomunicazioni
+## 277
 
-1. In conformità con le disposizioni del numero 118 della Costituzione, il ruolo
-delle conferenze per lo sviluppo delle telecomunicazioni è il seguente:
-a)
+## 278
 
-le conferenze mondiali per lo sviluppo delle telecomunicazioni elaborano
-programmi di lavoro e direttive in vista di definire i problemi e le priorità relative allo sviluppo delle telecomunicazioni e forniscono orientamenti al Settore di sviluppo delle telecomunicazioni per il suo programma di lavoro. A
-seconda delle esigenze, esse possono costituire commissioni di studio;
+## 279
 
-21
+## 280
 
-0.784.02
+## 281
 
-Telecomunicazioni
+## 282
 
-210
+###### Art. 24 Invito ed ammissione alle conferenze delle radiocomunicazioni quando vi è un governo invitante
 
-b)
+<sup>1.</sup> Il luogo preciso e le date esatte della conferenza sono fissati in conformità con le disposizioni dell’articolo 3 della presente Convenzione, previa consultazione del governo invitante.
 
-le conferenze regionali per lo sviluppo delle telecomunicazioni possono fornire pareri all’Ufficio di sviluppo delle telecomunicazioni sulle esigenze e le
-caratteristiche specifiche in materia di telecomunicazione della regione interessata; esse possono inoltre sottoporre raccomandazioni alle conferenze
-mondiali per lo sviluppo delle telecomunicazioni;
+- 2. (1) Le disposizioni dei numeri 256 a 265 della presente Convenzione sono applicabili alle conferenze delle radiocomunicazioni.
+- (2) I Membri dell’Unione devono informare le gestioni riconosciute dell’invito a partecipare ad una conferenza di radiocomunicazioni che è stato loro indirizzato.
+- 3. (1) Il governo invitante, d’accordo con il Consiglio o dietro proposta di quest’ultimo, può indirizzare una notifica alle organizzazioni internazionali diverse da quelle di cui ai numeri 259 a 262 della presente Convenzione che potrebbero desiderare di inviare osservatori a partecipare alla conferenza a titolo consultivo.
+- (2) Le organizzazioni internazionali interessate di cui al numero 273 di cui sopra indirizzano al governo invitante una domanda d’ammissione entro due mesi a decorrere dalla data della notifica.
+- (3) Il governo invitante riunisce le domande e la decisione di ammissione è adottata dalla conferenza stessa.
 
-211
+<sup>4.</sup>
 
-c)
+Sono ammesse alle conferenze delle radiocomunicazioni:
 
-le conferenze per lo sviluppo delle telecomunicazioni dovrebbero stabilire
-obiettivi e strategie per lo sviluppo equilibrato delle telecomunicazioni mondiali e regionali, accordando una particolare attenzione all’espansione ed alla
-modernizzazione delle reti e dei servizi dei Paesi in via di sviluppo nonché
-alla mobilitazione delle risorse necessarie a tal fine. Esse costituiscono un
-quadro per l’esame di questioni di politica generale, di organizzazione, di
-gestione, regolamentari, tecniche, finanziarie e degli aspetti connessi,
-compresa la ricerca di nuove fonti di finanziamento e la loro attuazione;
+- a) le delegazioni;
+- b) gli osservatori delle organizzazioni e delle istituzioni di cui ai numeri 259 a 262 della presente Convenzione;
+- c) gli osservatori delle organizzazioni internazionali ammesse secondo le disposizioni dei numeri 273 a 275 di cui sopra;
+- d) gli osservatori che rappresentano le gestioni riconosciute ammesse a partecipare alle commissioni di studio delle radiocomunicazioni in conformità con le disposizioni dell’articolo 19 della presente Convenzione e debitamente autorizzate dal Membro interessato;
+- e) a titolo consultivo, i funzionari eletti, quando la conferenza tratta di questioni di loro competenza, ed i membri del Comitato del Regolamento delle radiocomunicazioni;
+- f) gli osservatori dei Membri dell’Unione che partecipano, senza diritto di voto, alla conferenza regionale delle radiocomunicazioni di una regione diversa da quelle cui appartengono tali Membri.
 
-212
+## 283
 
-d)
+## 284
 
-le conferenze mondiali e regionali per lo sviluppo delle telecomunicazioni,
-nei loro rispettivi settori di competenza, esaminano i rapporti loro sottoposti
-e valutano le attività del Settore; possono inoltre esaminare questioni di sviluppo delle telecomunicazioni relative alle attività degli altri Settori
-dell’Unione.
+## 285
 
-213
+## 286
 
-2. Il progetto di ordine del giorno delle conferenze per lo sviluppo delle telecomunicazioni è elaborato dal direttore dell’Ufficio di sviluppo delle telecomunicazioni;
-esso è presentato dal Segretario generale all’approvazione del Consiglio con il
-consenso di una maggioranza dei Membri dell’Unione nel caso di una conferenza
-mondiale o di una maggioranza dei Membri dell’Unione appartenenti alla regione
-interessata nel caso di una conferenza regionale, sotto riserva delle disposizioni del
-numero 47 della presente Convenzione.
-Art. 17
+## 287
 
-Commissioni di studio per lo sviluppo delle telecomunicazioni
+## 288
 
-214
+## 289
 
-1. Le commissioni di studio per lo sviluppo delle telecomunicazioni studiano questioni inerenti specificamente alle telecomunicazioni, comprese le questioni di cui al
-numero 211 della presente Convenzione, che interessano i Paesi in via di sviluppo.
-Tali commissioni di studio sono in numero ristretto e sono create per un periodo
-limitato in considerazione delle risorse disponibili. Esse hanno mandati specifici,
-trattano di questioni e di problemi che presentano un interesse prioritario per i Paesi
-in via di sviluppo ed hanno come oggetto le mansioni.
+## 290
 
-215
+## 291
 
-2. In considerazione delle disposizioni del numero 119 della Costituzione, il Settore
-delle radiocomunicazioni, il Settore di normalizzazione delle telecomunicazioni ed il
-Settore di sviluppo delle telecomunicazioni rivedono in permanenza i problemi allo
-studio, in vista di raggiungere un accordo sulla ripartizione del lavoro, di armonizzare gli sforzi e di migliorare il coordinamento. Questi Settori adottano procedure
-adatte per l’effettuazione di tale revisione e per concludere questi accordi in tempo
-utile ed in maniera efficace.
+## 292
 
-22
+## 293
 
-Unione internazionale delle telecomunicazioni – Conv.
+## 294
 
-Art. 18
+## 295
 
-0.784.02
+## 296
 
-Ufficio di sviluppo delle telecomunicazioni e Comitato consultivo
-per lo sviluppo delle telecomunicazioni
+## 297
 
-216
+## 298
 
-1. Il direttore dell’Ufficio di sviluppo delle telecomunicazioni organizza e coordina
-i lavori del Settore di sviluppo delle telecomunicazioni.
+###### Art. 25 Invito ed ammissione alle assemblee delle radiocomunicazioni alle conferenze per la normalizzazione delle telecomunicazioni e alle conferenze per lo sviluppo delle telecomunicazioni quando vi è un governo invitante
 
-217
+<sup>1.</sup> Il luogo preciso e le date esatte della Conferenza sono stabiliti in conformità con le disposizioni dell’articolo 3 della presente Convenzione, previa consultazione con il governo invitante.
 
-2. In particolare, il direttore:
+<sup>2.</sup>
 
-218
+Un anno prima della data di apertura dell’assemblea o della conferenza, il Segretario generale, previa consultazione del direttore dell’Ufficio interessato, invia un invito:
 
-a)
+- a) all’amministrazione di ciascun Membro dell’Unione;
+- b) agli enti ed organizzazioni ammessi a partecipare ai lavori dei Settore interessato secondo le disposizioni dell’articolo 19 della presente Convenzione;
+- c) alle organizzazioni regionali di telecomunicazione menzionate all’articolo 43 della Costituzione;
+- d) alle organizzazioni intergovernative che gestiscono sistemi a satelliti;
+- e) ad ogni altra organizzazione regionale o altra organizzazione internazionale che si occupa di questioni che interessano l’assemblea o la conferenza.
 
-partecipa di diritto, ma a titolo consultivo, alle deliberazioni delle conferenze
-per lo sviluppo delle telecomunicazioni e delle commissioni di studio per lo
-sviluppo delle telecomunicazioni. Il direttore adotta tutti i provvedimenti
-necessari per la preparazione delle conferenze e delle riunioni del Settore di
-sviluppo delle telecomunicazioni consultando il Segretariato generale in
-conformità con le disposizioni del numero 94 della presente Convenzione e,
-se necessario, gli altri Settori dell’Unione, e tenendo debitamente conto delle
-direttive del Consiglio relative all’esecuzione di tale preparazione;
+<sup>3.</sup>
 
-219
+Inoltre, il Segretario generale invita le organizzazioni o istituzioni in appresso ad inviare osservatori:
 
-b)
+- a) all’Organizzazione delle Nazioni Unite;
+- b) alle istituzioni specializzate delle Nazioni Unite ed all’Agenzia internazionale dell’energia atomica.
 
-tratta le informazioni comunicate dalle amministrazioni, in attuazione delle
-risoluzioni e decisioni pertinenti della Conferenza di plenipotenziari e delle
-conferenze per lo sviluppo delle telecomunicazioni e le prepara, se del caso,
-per la pubblicazione in forma appropriata;
+<sup>4.</sup> Le risposte debbono pervenire al Segretario generale almeno un mese prima dell’apertura dell’assemblea o della conferenza; esse debbono, per quanto possibile, fornire indicazioni sulla composizione della delegazione o della rappresentanza.
 
-220
+<sup>5.</sup> Il Segretariato generale ed i funzionari eletti dell’Unione sono rappresentati all’assemblea o alla conferenza a titolo consultivo.
 
-c)
+<sup>6.</sup>
 
-scambia, con i membri, dati in forma accessibile mediante lettura automatica
-e sotto altre forme; elabora e, se del caso, aggiorna i documenti e le banche
-dati del Settore di sviluppo delle telecomunicazioni ed adotta le misure
-richieste, di comune accordo con il Segretario generale, se del caso, in vista
-della loro pubblicazione nelle lingue di lavoro dell’Unione, in conformità
-con il numero 172 della Costituzione;
+Sono ammessi all’assemblea o alla conferenza:
 
-221
+- a) le delegazioni;
+- b) gli osservatori delle organizzazioni e delle istituzioni invitate in conformità con le disposizioni dei numeri 287 a 289, 291 e 292 di cui sopra;
+- c) i rappresentanti degli enti ed organizzazioni di cui al numero 286 di cui sopra.
 
-d)
+## 299
 
-raccoglie e prepara ai fini della pubblicazione, in collaborazione con il
-Segretariato generale e gli altri settori dell’Unione, le informazioni di natura
-tecnica o amministrativa che potrebbero essere particolarmente utili ai Paesi
-in via di sviluppo per aiutarli a migliorare le loro reti di telecomunicazioni.
-Questi Paesi devono inoltre tenere debitamente conto delle possibilità offerte
-dai programmi internazionali posti sotto gli auspici dell’Organizzazione
-delle Nazioni Unite;
+## 300
 
-222
+## 301
 
-e)
+## 302
 
-rende conto, in un rapporto presentato alla Conferenza mondiale per lo
-sviluppo delle telecomunicazioni, dell’attività del Settore a decorrere dall’ultima conferenza e sottopone al Consiglio, nonché ai Membri dell’Unione, un
-rapporto sull’attività di questo Settore durante il biennio susseguente
-all’ultima conferenza;
+## 303
 
-223
+## 304
 
-f)
+## 305
 
-elabora un bilancio preventivo basato sui costi corrispondenti alle esigenze
-del Settore di sviluppo delle telecomunicazioni e lo trasmette al Segretario
-generale affinché sia esaminato dal Comitato di coordinamento e incorporato
-nel bilancio preventivo dell’Unione.
+## 306
 
-224
+## 307
 
-3. Il direttore lavora in collaborazione con gli altri funzionari eletti e si adopera per
-rafforzare il ruolo di catalizzatore dell’Unione in vista di stimolare lo sviluppo delle
-telecomunicazioni; egli adotta le disposizioni necessarie, in collaborazione con il
-direttore dell’Ufficio interessato, in vista di convocare riunioni d’informazione
-relative alle attività del Settore corrispondente.
-23
+## 308
 
-0.784.02
+## 309
 
-Telecomunicazioni
+###### Art. 26 Procedura per la convocazione o l’annullamento di conferenze mondiali o di assemblee di radiocomunicazioni a richiesta dei Membri dell’Unione o su proposta del Consiglio
 
-225
+<sup>1.</sup> Le procedure enunciate nelle disposizioni in appresso si applicano alla convocazione di una seconda conferenza mondiale per la normalizzazione delle telecomunicazioni nell’intervallo compreso tra due Conferenze di plenipotenziari successive ed alla determinazione del luogo preciso e delle date esatte di questa conferenza, o all’annullamento di una seconda conferenza mondiale delle radiocomunicazioni o di una seconda assemblea delle radiocomunicazioni.
 
-4. A richiesta dei Membri interessati, il direttore, con la partecipazione dei direttori
-degli altri Uffici e se del caso del Segretario generale, compie degli studi e dà consigli riguardo alle questioni relative alle loro telecomunicazioni nazionali. Nel caso in
-cui tale studio implichi la comparazione di più soluzioni tecniche possibili, si potrà
-tener conto dei fattori economici.
+- 2. (1) I Membri dell’Unione che desiderano che una seconda conferenza mondiale per la normalizzazione delle telecomunicazioni sia convocata, ne informano il Segretario generale indicando il luogo e le date della conferenza.
+- (2) Il Segretario generale, avendo ricevuto richieste concordanti provenienti da almeno un quarto dei Membri, ne informa immediatamente tutti i Membri con i mezzi di telecomunicazione più appropriati, pregandoli di indicare entro sei settimane se accettano o meno la proposta formulata.
+- (3) Se la maggioranza dei Membri, determinata secondo le disposizioni del numero 47 della presente Convenzione, si pronuncia a favore dell’insieme della proposta, vale a dire accetta sia il luogo sia le date proposte, il Segretario generale ne informa immediatamente tutti i Membri con i mezzi di telecomunicazione più appropriati.
+- (4) Se la proposta accettata mira a riunire la conferenza in un luogo diverso dalla sede dell’Unione, il Segretario generale, in accordo con il governo invitante, adotta le disposizioni necessarie per la convocazione della conferenza.
+- (5) Se l’insieme della proposta (luogo e date) non è accettato dalla maggioranza dei Membri determinata secondo le disposizioni del numero 47 della presente Convenzione, il Segretario generale comunica le risposte ricevute ai Membri dell’Unione, invitandoli a pronunciarsi in maniera definitiva, entro sei settimane dalla data di ricezione, sul punto o sui punti controvertiti.
+- (6) Questi punti sono considerati come adottati quando sono stati approvati dalla maggioranza dei Membri, determinata secondo le disposizioni del numero 47 della presente Convenzione.
+- 3. (1) Ogni Membro dell’Unione che desidera che una seconda conferenza mondiale delle radiocomunicazioni o una seconda assemblea delle radiocomunicazioni sia annullata, ne informa il Segretario generale. Il Segretario generale, nel ricevere richieste concordanti provenienti da almeno un quarto dei Membri, ne informa immediatamente tutti i Membri con i mezzi di telecomunicazione più appropriati pregandoli di indicargli, entro un termine di sei settimane, se accettano o no la proposta formulata.
+- (2) Se la maggioranza dei Membri, determinata secondo le disposizioni del numero 47 della presente Convenzione, si pronuncia a favore della proposta, il Segretario generale ne informa immediatamente tutti i Membri con i mezzi di telecomunicazione più appropriati e la conferenza o l’assemblea sono annullate.
 
-226
+<sup>4.</sup> Le procedure indicate ai numeri 301 a 307 di cui sopra, ad eccezione del numero 306, sono altresì applicabili quando viene presentata dal Consiglio una proposta volta a convocare una seconda conferenza mondiale per la normalizzazione delle telecomunicazioni o ad annullare una seconda assemblea delle radiocomunicazioni.
 
-5. Il direttore sceglie il personale tecnico e amministrativo dell’Ufficio di sviluppo
-delle telecomunicazioni entro i limiti del bilancio preventivo approvato dal Consiglio. La nomina di questo personale è decisa dal Segretario generale, di comune
-accordo con il direttore. La decisione definitiva di nomina o di licenziamento spetta
-al Segretario generale.
+<sup>5.</sup> Ogni Membro dell’Unione che desidera che venga convocata una seconda conferenza mondiale delle telecomunicazioni internazionali presenta una proposta a tal fine alla Conferenza di plenipotenziari; l’ordine del giorno, il luogo preciso e le date esatte di tale conferenza sono determinati in conformità con le disposizioni dell’articolo 3 della presente Convenzione.
 
-227
+## 310
 
-6. È istituito un Comitato consultivo per lo sviluppo delle telecomunicazioni ed i
-suoi membri sono nominati dal direttore dopo consultazione del Segretario generale.
-Il Comitato è composto da personalità che corrispondono ad una ripartizione ampia
-ed equa di interessi e di competenze in materia di sviluppo delle telecomunicazioni;
-esso elegge il suo presidente tra i suoi membri. Il Comitato consiglia il direttore che
-partecipa alle sue riunioni riguardo alle priorità ed alle strategie da attuare nel quadro delle attività di sviluppo delle telecomunicazioni dell’Unione. In particolare,
-raccomanda misure volte ad incoraggiare la cooperazione ed il coordinamento con
-altre organizzazioni che trattano lo sviluppo delle telecomunicazioni.
+###### Art. 27 Procedura per la convocazione di conferenze regionali a richiesta dei Membri dell’Unione o dietro proposta del Consiglio
 
-Sezione 8:
-Disposizioni comuni ai tre Settori
-Art. 19
-228
+Nel caso di conferenze regionali, la procedura descritta ai numeri 300 a 305 della presente Convenzione si applica unicamente ai Membri della regione interessata. Se la convocazione deve essere effettuata per iniziativa dei Membri della regione, è sufficiente che il Segretario generale riceva richieste concordanti provenienti dal quarto dei Membri di detta regione. La procedura descritta ai numeri 301 a 305 della presente Convenzione, inoltre, è applicabile quando la proposta di convocazione di una conferenza regionale è presentata dal Consiglio.
 
-Partecipazioni di enti e di organizzazioni diverse dalle
-amministrazioni alle attività dell’Unione
+## 311
 
-1. Il Segretario generale ed i direttori degli Uffici incoraggiano gli enti e le organizzazioni in appresso a partecipare in maniera più ampia alle attività dell’Unione:
+###### Art. 28 Disposizioni relative alle conferenze che si riuniscono senza governo invitante
 
-229
+Se una conferenza si riunisce senza governo invitante, le disposizioni degli articoli 23, 24 e 25 della presente Convenzione sono applicabili. Il Segretario generale, previa intesa con il Governo della Confederazione Svizzera, adotta i provvedimenti necessari per convocare ed organizzare la conferenza presso la sede dell’Unione.
 
-a)
+## 312
 
-gestioni riconosciute, organismi scientifici o industriali ed organismi di
-finanziamento o di sviluppo approvati dal Membro interessato;
+## 313
 
-230
+## 314
 
-b)
+###### Art. 29 Cambiamenti relativi al luogo o alle date di una conferenza
 
-altri enti che si occupano di questioni di telecomunicazione approvati dal
-Membro in questione;
+<sup>1.</sup> Le disposizioni degli articoli 26 e 27 della presente Convenzione relative alla convocazione di una conferenza si applicano per analogia quando si tratta, a richiesta dei Membri dell’Unione, o su proposta del Consiglio, di modificare il luogo preciso o le date esatte di una conferenza. Tali modifiche possono tuttavia essere effettuate solo se la maggioranza dei Membri interessati, determinata secondo le disposizioni del numero 47 della presente Convenzione, si è pronunciata a favore.
 
-231
+<sup>2.</sup> Ogni Membro che si propone di cambiare il luogo esatto o le date esatte di una conferenza è tenuto ad ottenere il sostegno del numero prescritto di altri Membri.
 
-c)
+<sup>3.</sup> Se del caso, il Segretario generale enuncia nella comunicazione prevista al numero 301 della presente Convenzione le probabili conseguenze finanziarie derivanti dal cambiamento di luogo o di date, ad esempio nel caso in cui siano state iniziate spese per la preparazione della riunione della conferenza nel luogo previsto inizialmente.
 
-organizzazioni regionali ed altre organizzazioni internazionali di telecomunicazione, di normalizzazione, di finanziamento o di sviluppo.
+## 315
 
-232
+## 316
 
-2. I direttori degli Uffici lavorano in stretta collaborazione con gli enti e le organizzazioni ammessi a partecipare ai lavori di uno o più Settori dell’Unione.
+## 317
 
-233
+## 318
 
-3. Ogni domanda di partecipazione ai lavori di un Settore formulata da un ente
-citato al numero 229 sopra in conformità con le disposizioni pertinenti della Costituzione e della presente Convenzione e approvata dal Membro interessato è indirizzata
-da questo Membro al Segretario generale.
+## 319
 
-24
+## 320
 
-Unione internazionale delle telecomunicazioni – Conv.
+## 321
 
-0.784.02
+## 322
 
-234
+## 323
 
-4. Ogni domanda di un ente di cui al numero 230 di cui sopra presentata dal Membro interessato è trattata secondo una procedura stabilita dal Consiglio. La conformità di una domanda di questo tipo con detta procedura è oggetto di un esame da parte
-del Consiglio.
+###### Art. 30 Termini e modalità di presentazione delle proposte e dei rapporti alle conferenze
 
-235
+<sup>1.</sup> Le disposizioni del presente articolo si applicano alle Conferenze di plenipotenziari, alle conferenze mondiali e regionali delle radiocomunicazioni ed alle conferenze mondiali delle telecomunicazioni internazionali.
 
-5. Ogni domanda di partecipazione ai lavori di un Settore formulata da un ente o
-un’organizzazione di cui al numero 231 di cui sopra (ad eccezione delle organizzazioni di cui ai numeri 260 e 261 della presente Convenzione) è trasmessa al Segretario generale e trattata in conformità con le procedure istituite dal Consiglio.
+<sup>2.</sup> Immediatamente dopo l’invio degli inviti, il Segretario generale chiede ai Membri di fargli pervenire, almeno quattro mesi prima della data di apertura della conferenza, le loro proposte per i lavori della conferenza.
 
-236
+<sup>3.</sup> Ogni proposta la cui adozione comporta l’emendamento del testo della Costituzione o della presente Convenzione, o la revisione dei Regolamenti amministrativi, deve contenere riferimenti ai numeri delle parti del testo che necessitano di tale emendamento o revisione. I motivi della proposta devono essere indicati in ciascun caso il più brevemente possibile.
 
-6. Ogni domanda di partecipazione ai lavori di un Settore formulata da un’organizzazione di cui ai numeri 260 a 262 della presente Convenzione è trasmessa al Segretario generale e l’organizzazione interessata è iscritta sulle liste di cui al numero 237
-di cui sopra.
+<sup>4.</sup> Ogni proposta ricevuta da un Membro dell’Unione è annotata dal Segretario generale e la sua origine è indicata mediante un simbolo stabilito dall’Unione per detto Membro. Se una proposta è presentata da più Membri, la proposta, nella misura del possibile, è annotata con il simbolo di ciascun Membro.
 
-237
+<sup>5.</sup> Il Segretario generale comunica le proposte a tutti i Membri mano a mano che le riceve.
 
-7. Il Segretario generale elabora ed aggiorna, per ciascun Settore, liste di tutti gli
-enti ed organizzazioni di cui ai numeri 229 a 231 nonché ai numeri 260 e 262 della
-presente Convenzione che sono ammessi a partecipare ai lavori dei Settori. Esso
-pubblica ciascuna di queste liste ad intervalli appropriati e le sottopone alla conoscenza di tutti i Membri e del direttore dell’Ufficio interessato. Tale direttore informa gli enti ed organizzazioni interessati sul seguito che è stato dato alla loro richiesta.
+<sup>6.</sup> Il Segretario generale riunisce e coordina le proposte dei Membri e le fa pervenire ai Membri mano a mano che le riceve ed in ogni caso almeno due mesi prima della data di apertura della conferenza. I funzionari eletti ed i funzionari dell’Unione, nonché gli osservatori e rappresentanti che possono assistere a conferenze, in conformità con le disposizioni pertinenti della presente Convenzione, non sono abilitati a presentare proposte.
 
-238
+<sup>7.</sup> Der Il Segretario generale riunisce altresì i rapporti ricevuti dai membri, dal Consiglio e dai Settori dell’Unione nonché le raccomandazioni formulate dalle conferenze e le trasmette ai Membri, con ogni rapporto dei Segretario generale almeno quattro mesi prima dell’apertura della conferenza.
 
-8. Gli enti ed organizzazioni che figurano sulle liste di cui al numero 237 di cui
-sopra sono anch’essi denominati «membri» dei Settori dell’Unione; le condizioni
-della loro partecipazione ai lavori dei Settori sono enunciate nel presente articolo,
-all’articolo 33 ed in altre disposizioni pertinenti della presente Convenzione. Le
-disposizioni dell’articolo 3 della Costituzione non sono loro applicabili.
+<sup>8.</sup> Le proposte ricevute dopo la data limite specificata al numero 316 di cui sopra sono comunicate a tutti i Membri dal Segretario generale non appena possibile.
 
-2398 9. Una gestione riconosciuta può agire a nome del Membro che l’ha riconosciuta, a
-condizione che quest’ultimo informi il direttore dell’Ufficio interessato che ha
-debitamente autorizzato detta gestione.
-240
+<sup>9.</sup> Le disposizioni del presente articolo sono applicabili, fatte salve le disposizioni relative alla procedura di emendamento contenute nell’articolo 55 della Costituzione e nell’articolo 42 della presente Convenzione.
 
-10. Ogni ente o organizzazione ammessi a partecipare ai lavori di un Settore ha
-diritto di porre fine alla sua partecipazione con una notifica indirizzata al Segretario
-generale. Anche il Membro interessato può, se del caso, porre fine a tale partecipazione. La cessazione produrrà i suoi effetti allo scadere di un periodo di un anno a
-partire dal giorno in cui il Segretario generale ha ricevuto la notifica.
+## 324
 
-241
+## 325
 
-11. Il Segretario generale elimina dalla lista degli enti e delle organizzazioni il
-nominativo di quelli/e che non sono più autorizzati/e a partecipare ai lavori di un
-Settore, in conformità con i criteri e le procedure definite dal Consiglio.
+## 326
 
-242
+## 327
 
-1. L’assemblea delle radiocomunicazioni, la conferenza mondiale per la normalizzazione delle telecomunicazioni e la conferenza mondiale per lo sviluppo delle
-telecomunicazioni nominano un presidente per ciascuna commissione di studio ed in
+## 328
 
-Art. 20
+## 329
 
-8
+## 330
 
-Svolgimento dei lavori delle commissioni di studio
+## 331
 
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+## 332
 
-25
+## 333
 
-0.784.02
+## 334
 
-Telecomunicazioni
+## 335
 
-linea di massima un solo vice-presidente. All’atto della nomina dei presidenti e dei
-vice-presidenti, si terrà conto in particolare di criteri di competenza e dell’esigenza
-di un’equa ripartizione geografica nonché della necessità di favorire una partecipazione più efficace dei Paesi in via di sviluppo.
-243
+## 336
 
-2. Qualora la mole di lavoro delle commissioni di studio lo esiga, l’assemblea o la
-conferenza nominano i vice-presidenti nella misura che ritengono necessaria, in
-linea di massima non più di due in tutto.
+## 337
 
-244
+## 338
 
-3. Se, nell’intervallo tra due assemblee o conferenze del Settore interessato, il
-presidente di una commissione di studio non è in grado di esercitare le sue funzioni e
-è stato nominato un solo vice-presidente, quest’ultimo sostituisce il presidente. Nel
-caso di una commissione di studio nella quale più vice-presidenti sono stati nominati, la commissione di studio, nella sua riunione successiva, elegge tra essi il suo
-nuovo presidente e, se del caso, un nuovo vice-presidente tra i suoi membri. Allo
-stesso modo, elegge anche un nuovo vice-presidente qualora uno dei suoi
-vice-presidenti fosse impedito ad esercitare le sue funzioni durante il periodo interessato.
+## 339
 
-245
+###### Art. 31 Credenziali per le conferenze
 
-4. 1 lavori affidati alle commissioni di studio sono, nella misura del possibile,
-trattati per corrispondenza, grazie ai moderni mezzi di comunicazione.
+<sup>1.</sup> La delegazione inviata ad una Conferenza di plenipotenziari, ad una conferenza delle radiocomunicazioni o ad una conferenza mondiale delle telecomunicazioni internazionali da parte di un Membro dell’Unione deve essere debitamente accreditata secondo le disposizioni dei numeri 325 a 331 in appresso.
 
-246
+- 2. (1) Le delegazioni alle Conferenze di plenipotenziari sono accreditate da atti firmati dal Capo di Stato, o dal Capo del governo o dal ministro degli Affari esteri.
+- (2) Le delegazioni alle altre conferenze di cui al numero 324 di cui sopra sono accreditate da atti firmati dal Capo dello Stato o dal Capo del governo o dal ministro degli Affari esteri o dal ministro competente per le questioni trattate durante la conferenza.
+- (3) Con riserva di conferma proveniente da una delle autorità di cui ai numeri 325 o 326 di cui sopra, e ricevuta prima della firma degli Atti finali, una delegazione può provvisoriamente essere accreditata dal Capo della missione diplomatica del Membro interessato presso il governo di accoglienza, oppure, se la conferenza ha luogo nella Confederazione Svizzera, dal capo della delegazione permanente del Membro interessato presso l’Ufficio delle Nazioni Unite a Ginevra.
 
-5. Dopo aver consultato il Segretario generale e previo coordinamento come stabilito nella Costituzione e nella Convenzione, il direttore dell’Ufficio di ciascun Settore,
-in considerazione delle decisioni della conferenza o dell’assemblea competente,
-stabilisce il piano generale delle riunioni delle commissioni di studio.
+<sup>3.</sup>
 
-247
+Le credenziali sono accettate se sono firmate da una delle autorità competenti enumerate ai numeri 325 a 327 di cui sopra e se corrispondono ad uno dei seguenti criteri:
 
-6. Le commissioni di studio possono adottare provvedimenti in vista di ottenere, da
-parte dei Membri, l’approvazione delle raccomandazioni elaborate tra due assemblee
-o conferenze. Le procedure da applicare per ottenere tale approvazione saranno
-quelle approvate dall’assemblea o dalla conferenza competente. Le raccomandazioni
-in tal modo approvate avranno lo stesso statuto di quelle approvate dalla conferenza
-vera e propria.
+- – conferire i pieni poteri alla delegazione;
+- – autorizzare la delegazione a rappresentare il suo governo senza restrizioni;
+- – dare alla delegazione o ad alcuni dei suoi membri il diritto di firmare gli Atti finali.
+- 4. (1) Una delegazione le cui credenziali sono riconosciute in regola dalla seduta plenaria è abilitata ad esercitare il diritto di voto del Membro interessato, sotto riserva delle disposizioni dei numeri 169 e 210 della Costituzione ed a firmare gli Atti finali.
+- (2) Una delegazione le cui credenziali non sono riconosciute in regola dalla seduta plenaria non è abilitata ad esercitare il diritto di voto né a firmare gli Atti Finali fino a quando non è stato posto rimedio a questo stato di cose.
 
-248
+<sup>5.</sup> Le credenziali devono essere depositate presso il Segretariato della conferenza non appena possibile. La commissione prevista al numero 361 della presente Convenzione è incaricata di verificarle; essa presenta in seduta plenaria un rapporto sulle sue conclusioni entro il termine stabilito da quest’ultima. In attesa della decisione della seduta plenaria a tale riguardo, ogni delegazione è abilitata a partecipare ai lavori e ad esercitare il diritto di voto del Membro interessato.
 
-7. Se necessario, gruppi di lavoro misti possono essere costituiti per l’esame delle
-questioni che richiedono la partecipazione di esperti di più commissioni di studio.
+<sup>6.</sup> In linea di massima, i Membri dell’Unione devono fare ogni sforzo per inviare alle conferenze dell’Unione le loro delegazioni. Tuttavia, se, per ragioni eccezionali, un Membro non può inviare la sua delegazione, egli può dare alla delegazione di un altro Membro il potere di votare e di firmare a suo nome. Questo trasferimento di poteri deve essere oggetto di un atto firmato da una delle autorità citate nei numeri 325 o 326 di cui sopra.
 
-249
+<sup>7.</sup> Una delegazione che ha diritto di voto può dare mandato ad un’altra delegazione avente diritto di voto di esercitare tale diritto durante una o più sessioni alle quali non le è possibile assistere. In tal caso essa deve informarne il presidente della conferenza in tempo utile e per iscritto.
 
-8. Il direttore dell’Ufficio interessato invia i rapporti finali delle commissioni di
-studio compreso un elenco delle raccomandazioni approvate in conformità con il
-numero 247 di cui sopra alle amministrazioni, organizzazioni ed enti che partecipano ai lavori del Settore. Questi rapporti sono inviati il prima possibile ed in ogni
-caso abbastanza rapidamente da poter pervenire ai loro destinatari almeno un mese
-prima della data della successiva conferenza competente.
-Art. 21
+<sup>8.</sup> Una delegazione non può fare uso di più di un voto per procura.
 
-250
+<sup>9.</sup> Le credenziali e le procure indirizzate inviate a mezzo di un telegramma non sono accettabili. Sono invece accettate le risposte telegrafiche alle richieste di chiarimenti del presidente o del Segretariato della conferenza concernenti le credenziali.
 
-Raccomandazioni indirizzate da una conferenza ad un’altra
-conferenza
+<sup>10.</sup> Un Membro, o ente o organizzazione abilitata che si propone di inviare una delegazione o dei rappresentanti ad una conferenza per la normalizzazione delle telecomunicazioni, ad una conferenza per lo sviluppo delle telecomunicazioni o ad un’assemblea delle radiocomunicazioni informa a tale riguardo il direttore dell’Ufficio del Settore interessato, indicando il nome e la funzione dei membri della delegazione o dei rappresentanti.
 
-1. Ogni conferenza può sottoporre ad un’altra conferenza dell’Unione raccomandazioni di sua competenza.
+# Capitolo III: Regolamento interno
 
-26
+## 340
 
-Unione internazionale delle telecomunicazioni – Conv.
+## 341
 
-251
+## 342
 
-0.784.02
+## 343
 
-2. Tali raccomandazioni sono indirizzate in tempo utile al Segretario generale in
-vista di essere raccolte, coordinate e comunicate alle condizioni previste al numero
-320 della presente Convenzione.
-Art. 22
+## 344
 
-Relazioni dei Settori tra di loro e con le organizzazioni
-internazionali
+## 345
 
-252
+## 346
 
-1. I direttori degli Uffici possono decidere, dopo aver effettuato le consultazioni
-appropriate e previo coordinamento come stabilito nella Costituzione, nella Convenzione e nelle decisioni delle conferenze o assemblee competenti, di organizzare
-riunioni miste di commissioni di studio di due o tre Settori, in vista di effettuare
-studi e di preparare progetti di raccomandazioni su questioni d’interesse comune.
-Questi progetti di raccomandazioni sono sottoposti alle conferenze o assemblee
-competenti dei Settori interessati.
+## 347
 
-253
+## 348
 
-2. Alle conferenze o riunioni di un Settore possono assistere, a titolo consultivo, il
-Segretario generale, il Vice-Segretario generale, i direttori degli Uffici degli altri
-Settori o i loro rappresentanti nonché i membri dei Comitato del Regolamento delle
-radiocomunicazioni. In caso di necessità, queste conferenze o riunioni possono
-invitare, a titolo consultivo, rappresentanti del Segretariato generale o di ogni altro
-Settore che non hanno ritenuto necessario farsi rappresentare.
+## 349
 
-254
+## 350
 
-3. Quando un Settore è invitato a partecipare ad una riunione di un’organizzazione
-internazionale, il suo direttore è autorizzato, in considerazione delle disposizioni del
-numero 107 della presente Convenzione, ad adottare disposizioni per assicurare la
-sua rappresentanza a titolo consultivo.
+## 351
 
-Capitolo II
-Disposizioni generali concernenti le conferenze
-Art. 23
+## 352
 
-Invito ed ammissione alle Conferenze di plenipotenziari quando
-vi è un governo invitante
+## 353
 
-255
+## 354
 
-1. Il luogo preciso e le date esatte della Conferenza sono stabiliti in conformità con
-le disposizioni dell’articolo 1 della presente Convenzione, previa consultazione con
-il governo invitante.
+## 355
 
-256
+## 356
 
-2. (1) Un anno prima della data di apertura della Conferenza, il governo invitante
-invia un invito al governo di ciascun Membro dell’Unione.
+## 357
 
-257
+## 358
 
-(2) Questi inviti possono essere indirizzati sia direttamente sia tramite un Segretario generale, sia attraverso un altro governo.
+## 359
 
-2589 3. Il Segretario generale invita le seguenti organizzazioni ad inviare degli osservatori:
-9
+## 360
 
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+## 361
 
-27
+## 362
 
-0.784.02
+## 363
 
-Telecomunicazioni
+## 364
 
-259
+## 365
 
-a)
+## 366
 
-l’Organizzazione delle Nazioni Unite;
+## 367
 
-260
+## 368
 
-b)
+## 369
 
-le organizzazioni regionali di telecomunicazione menzionate all’articolo 43
-della Costituzione;
+## 370
 
-261
+## 371
 
-c)
+## 372
 
-le organizzazioni intergovernative che utilizzano sistemi a satelliti;
+## 373
 
-26210
+## 374
 
-d)
+## 375
 
-le istituzioni specializzate delle Nazioni Unite nonché l’Agenzia internazionale dell’energia atomica.
+## 376
 
-263
+## 377
 
-4. (1) Le risposte dei Membri devono pervenire al governo invitante almeno un
-mese prima dell’apertura della Conferenza; esse devono, per quanto possibile, fornire ogni indicazione sulla composizione della delegazione.
+## 378
 
-264
+## 379[^14]
 
-(2) Queste risposte possono essere indirizzate al governo invitante sia direttamente, sia tramite il Segretario generale, sia tramite un altro governo.
+## 380
 
-265
+## 381
 
-(3) Le risposte delle organizzazioni e degli istituti di cui ai numeri 259 a 262 di
-cui sopra debbono pervenire al Segretario generale un mese prima della data
-di apertura della Conferenza.
+## 382
 
-266
+## 383
 
-5. Il Segretariato generale ed i tre Uffici dell’Unione sono rappresentati alla Conferenza a titolo consultivo.
+## 384
 
-267
+## 385
 
-6. Sono ammesse alle Conferenze di plenipotenziari:
+## 386
 
-268
+## 387
 
-a)
+## 388
 
-le delegazioni;
+## 389
 
-26911
+## 390
 
-b)
+## 391
 
-gli osservatori delle organizzazioni ed istituzioni invitate in conformità con i
-numeri 259 a 262 di cui sopra.
+## 392
 
-Art. 24
+## 393
 
-Invito ed ammissione alle conferenze delle radiocomunicazioni
-quando vi è un governo invitante
+## 394
 
-270
+## 395
 
-l. Il luogo preciso e le date esatte della conferenza sono fissati in conformità con le
-disposizioni dell’articolo 3 della presente Convenzione, previa consultazione del
-governo invitante.
+## 396
 
-27112 2. (1) Le disposizioni dei numeri 256 a 265 della presente Convenzione sono
-applicabili alle conferenze delle radiocomunicazioni.
-272
+## 397
 
-(2) I Membri dell’Unione devono informare le gestioni riconosciute dell’invito a
-partecipare ad una conferenza di radiocomunicazioni che è stato loro indirizzato.
+## 398
 
-10
+## 399
 
-11
+## 400
 
-12
+## 401
 
-28
+## 402
 
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+## 403
 
-Unione internazionale delle telecomunicazioni – Conv.
+## 404
 
-0.784.02
+## 405
 
-273
+## 406
 
-3. (1) Il governo invitante, d’accordo con il Consiglio o dietro proposta di
-quest’ultimo, può indirizzare una notifica alle organizzazioni internazionali
-diverse da quelle di cui ai numeri 259 a 262 della presente Convenzione che
-potrebbero desiderare di inviare osservatori a partecipare alla conferenza a
-titolo consultivo.
+## 407
 
-274
+## 408
 
-(2) Le organizzazioni internazionali interessate di cui al numero 273 di cui sopra
-indirizzano al governo invitante una domanda d’ammissione entro due mesi
-a decorrere dalla data della notifica.
+## 409
 
-275
+## 410
 
-(3) Il governo invitante riunisce le domande e la decisione di ammissione è
-adottata dalla conferenza stessa.
+## 411
 
-276
+## 412
 
-4. Sono ammesse alle conferenze delle radiocomunicazioni:
+## 413
 
-277
+## 414
 
-a)
+## 415
 
-le delegazioni;
+## 416
 
-278
+## 417
 
-b)
+## 418
 
-gli osservatori delle organizzazioni e delle istituzioni di cui ai numeri 259 a
-262 della presente Convenzione;
+## 419
 
-279
+## 420
 
-c)
+## 421
 
-gli osservatori delle organizzazioni internazionali ammesse secondo le
-disposizioni dei numeri 273 a 275 di cui sopra;
+## 422
 
-280
+## 423
 
-d)
+## 424
 
-gli osservatori che rappresentano le gestioni riconosciute ammesse a partecipare alle commissioni di studio delle radiocomunicazioni in conformità con
-le disposizioni dell’articolo 19 della presente Convenzione e debitamente
-autorizzate dal Membro interessato;
+## 425
 
-281
+## 426
 
-e)
+## 427
 
-a titolo consultivo, i funzionari eletti, quando la conferenza tratta di questioni di loro competenza, ed i membri del Comitato del Regolamento delle
-radiocomunicazioni;
+## 428
 
-282
+## 429
 
-f)
+## 430
 
-gli osservatori dei Membri dell’Unione che partecipano, senza diritto di
-voto, alla conferenza regionale delle radiocomunicazioni di una regione
-diversa da quelle cui appartengono tali Membri.
+## 431
 
-Art. 25
+## 432
 
-Invito ed ammissione alle assemblee delle radiocomunicazioni
-alle conferenze per la normalizzazione delle telecomunicazioni e
-alle conferenze per lo sviluppo delle telecomunicazioni quando
-vi è un governo invitante
+## 433
 
-283
+## 434
 
-1. Il luogo preciso e le date esatte della Conferenza sono stabiliti in conformità con
-le disposizioni dell’articolo 3 della presente Convenzione, previa consultazione con
-il governo invitante.
+## 435
 
-284
+## 436
 
-2. Un anno prima della data di apertura dell’assemblea o della conferenza, il Segretario generale, previa consultazione del direttore dell’Ufficio interessato, invia un
-invito:
+## 437
 
-285
+## 438
 
-a)
+## 439
 
-all’amministrazione di ciascun Membro dell’Unione;
+## 440
 
-286
+## 441
 
-b)
+## 442
 
-agli enti ed organizzazioni ammessi a partecipare ai lavori dei Settore interessato secondo le disposizioni dell’articolo 19 della presente Convenzione;
+## 443
 
-29
+## 444
 
-0.784.02
+## 445
 
-Telecomunicazioni
+## 446
 
-287
+## 447
 
-c)
+## 448
 
-alle organizzazioni regionali di telecomunicazione menzionate all’articolo
-43 della Costituzione;
+## 449
 
-288
+## 450
 
-d)
+## 451
 
-alle organizzazioni intergovernative che gestiscono sistemi a satelliti;
+## 452
 
-289
+## 453
 
-e)
+## 454
 
-ad ogni altra organizzazione regionale o altra organizzazione internazionale
-che si occupa di questioni che interessano l’assemblea o la conferenza.
+## 455
 
-290
+## 456
 
-3. Inoltre, il Segretario generale invita le organizzazioni o istituzioni in appresso ad
-inviare osservatori:
+## 457
 
-291
+## 458
 
-a)
+## 459
 
-all’Organizzazione delle Nazioni Unite;
+## 460
 
-292
+## 461
 
-b)
+## 462
 
-alle istituzioni specializzate delle Nazioni Unite ed all’Agenzia internazionale dell’energia atomica.
+## 463
 
-293
+## 464
 
-4. Le risposte debbono pervenire al Segretario generale almeno un mese prima
-dell’apertura dell’assemblea o della conferenza; esse debbono, per quanto possibile,
-fornire indicazioni sulla composizione della delegazione o della rappresentanza.
+## 465
 
-294
+## 466
 
-5. Il Segretariato generale ed i funzionari eletti dell’Unione sono rappresentati
-all’assemblea o alla conferenza a titolo consultivo.
+## 467
 
-295
+###### Art. 32 Regolamento interno delle conferenze ed altre riunioni
 
-6. Sono ammessi all’assemblea o alla conferenza:
+Il regolamento interno è applicabile senza preclusioni alle disposizioni relative alla procedura di emendamento contenute nell’articolo 55 della Costituzione e nell’articolo 42 della presente Convenzione.
 
-296
-
-a)
-
-le delegazioni;
-
-297
-
-b)
-
-gli osservatori delle organizzazioni e delle istituzioni invitate in conformità
-con le disposizioni dei numeri 287 a 289, 291 e 292 di cui sopra;
-
-298
-
-c)
-
-i rappresentanti degli enti ed organizzazioni di cui al numero 286 di cui
-sopra.
-
-Art. 26
-
-Procedura per la convocazione o l’annullamento di conferenze
-mondiali o di assemblee di radiocomunicazioni a richiesta dei
-Membri dell’Unione o su proposta del Consiglio
-
-299
-
-1. Le procedure enunciate nelle disposizioni in appresso si applicano alla convocazione di una seconda conferenza mondiale per la normalizzazione delle telecomunicazioni nell’intervallo compreso tra due Conferenze di plenipotenziari successive ed
-alla determinazione del luogo preciso e delle date esatte di questa conferenza, o
-all’annullamento di una seconda conferenza mondiale delle radiocomunicazioni o di
-una seconda assemblea delle radiocomunicazioni.
-
-300
-
-2. (1) I Membri dell’Unione che desiderano che una seconda conferenza mondiale
-per la normalizzazione delle telecomunicazioni sia convocata, ne informano
-il Segretario generale indicando il luogo e le date della conferenza.
-
-301
-
-(2) Il Segretario generale, avendo ricevuto richieste concordanti provenienti da
-almeno un quarto dei Membri, ne informa immediatamente tutti i Membri
-con i mezzi di telecomunicazione più appropriati, pregandoli di indicare
-entro sei settimane se accettano o meno la proposta formulata.
-
-30
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-0.784.02
-
-302
-
-(3) Se la maggioranza dei Membri, determinata secondo le disposizioni del
-numero 47 della presente Convenzione, si pronuncia a favore dell’insieme
-della proposta, vale a dire accetta sia il luogo sia le date proposte, il Segretario generale ne informa immediatamente tutti i Membri con i mezzi di telecomunicazione più appropriati.
-
-303
-
-(4) Se la proposta accettata mira a riunire la conferenza in un luogo diverso
-dalla sede dell’Unione, il Segretario generale, in accordo con il governo
-invitante, adotta le disposizioni necessarie per la convocazione della conferenza.
-
-304
-
-(5) Se l’insieme della proposta (luogo e date) non è accettato dalla maggioranza
-dei Membri determinata secondo le disposizioni del numero 47 della presente Convenzione, il Segretario generale comunica le risposte ricevute ai
-Membri dell’Unione, invitandoli a pronunciarsi in maniera definitiva, entro
-sei settimane dalla data di ricezione, sul punto o sui punti controvertiti.
-
-305
-
-(6) Questi punti sono considerati come adottati quando sono stati approvati dalla
-maggioranza dei Membri, determinata secondo le disposizioni del numero
-47 della presente Convenzione.
-
-306
-
-3. (1) Ogni Membro dell’Unione che desidera che una seconda conferenza mondiale delle radiocomunicazioni o una seconda assemblea delle radiocomunicazioni sia annullata, ne informa il Segretario generale. Il Segretario generale, nel ricevere richieste concordanti provenienti da almeno un quarto dei
-Membri, ne informa immediatamente tutti i Membri con i mezzi di telecomunicazione più appropriati pregandoli di indicargli, entro un termine di sei
-settimane, se accettano o no la proposta formulata.
-
-307
-
-(2) Se la maggioranza dei Membri, determinata secondo le disposizioni del
-numero 47 della presente Convenzione, si pronuncia a favore della proposta,
-il Segretario generale ne informa immediatamente tutti i Membri con i mezzi
-di telecomunicazione più appropriati e la conferenza o l’assemblea sono
-annullate.
-
-308
-
-4. Le procedure indicate ai numeri 301 a 307 di cui sopra, ad eccezione del numero
-306, sono altresì applicabili quando viene presentata dal Consiglio una proposta
-volta a convocare una seconda conferenza mondiale per la normalizzazione delle
-telecomunicazioni o ad annullare una seconda assemblea delle radiocomunicazioni.
-
-309
-
-5. Ogni Membro dell’Unione che desidera che venga convocata una seconda conferenza mondiale delle telecomunicazioni internazionali presenta una proposta a tal
-fine alla Conferenza di plenipotenziari; l’ordine del giorno, il luogo preciso e le date
-esatte di tale conferenza sono determinati in conformità con le disposizioni
-dell’articolo 3 della presente Convenzione.
-
-31
-
-0.784.02
-Art. 27
-310
-
-Procedura per la convocazione di conferenze regionali a richiesta
-dei Membri dell’Unione o dietro proposta del Consiglio
-
-Nel caso di conferenze regionali, la procedura descritta ai numeri 300 a 305 della
-presente Convenzione si applica unicamente ai Membri della regione interessata. Se
-la convocazione deve essere effettuata per iniziativa dei Membri della regione, è
-sufficiente che il Segretario generale riceva richieste concordanti provenienti dal
-quarto dei Membri di detta regione. La procedura descritta ai numeri 301 a 305 della
-presente Convenzione, inoltre, è applicabile quando la proposta di convocazione di
-una conferenza regionale è presentata dal Consiglio.
-Art. 28
-
-311
-
-Telecomunicazioni
-
-Disposizioni relative alle conferenze che si riuniscono senza
-governo invitante
-
-Se una conferenza si riunisce senza governo invitante, le disposizioni degli articoli
-23, 24 e 25 della presente Convenzione sono applicabili. Il Segretario generale,
-previa intesa con il Governo della Confederazione Svizzera, adotta i provvedimenti
-necessari per convocare ed organizzare la conferenza presso la sede dell’Unione.
-Art. 29
-
-Cambiamenti relativi al luogo o alle date di una conferenza
-
-312
-
-1. Le disposizioni degli articoli 26 e 27 della presente Convenzione relative alla
-convocazione di una conferenza si applicano per analogia quando si tratta, a richiesta dei Membri dell’Unione, o su proposta del Consiglio, di modificare il luogo
-preciso o le date esatte di una conferenza. Tali modifiche possono tuttavia essere
-effettuate solo se la maggioranza dei Membri interessati, determinata secondo le
-disposizioni del numero 47 della presente Convenzione, si è pronunciata a favore.
-
-313
-
-2. Ogni Membro che si propone di cambiare il luogo esatto o le date esatte di una
-conferenza è tenuto ad ottenere il sostegno del numero prescritto di altri Membri.
-
-314
-
-3. Se del caso, il Segretario generale enuncia nella comunicazione prevista al numero 301 della presente Convenzione le probabili conseguenze finanziarie derivanti dal
-cambiamento di luogo o di date, ad esempio nel caso in cui siano state iniziate spese
-per la preparazione della riunione della conferenza nel luogo previsto inizialmente.
-Art. 30
-
-Termini e modalità di presentazione delle proposte e dei rapporti
-alle conferenze
-
-315
-
-1. Le disposizioni del presente articolo si applicano alle Conferenze di plenipotenziari, alle conferenze mondiali e regionali delle radiocomunicazioni ed alle conferenze mondiali delle telecomunicazioni internazionali.
-
-316
-
-2. Immediatamente dopo l’invio degli inviti, il Segretario generale chiede ai Membri di fargli pervenire, almeno quattro mesi prima della data di apertura della conferenza, le loro proposte per i lavori della conferenza.
-
-32
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-0.784.02
-
-317
-
-3. Ogni proposta la cui adozione comporta l’emendamento del testo della Costituzione o della presente Convenzione, o la revisione dei Regolamenti amministrativi,
-deve contenere riferimenti ai numeri delle parti del testo che necessitano di tale
-emendamento o revisione. I motivi della proposta devono essere indicati in ciascun
-caso il più brevemente possibile.
-
-318
-
-4. Ogni proposta ricevuta da un Membro dell’Unione è annotata dal Segretario
-generale e la sua origine è indicata mediante un simbolo stabilito dall’Unione per
-detto Membro. Se una proposta è presentata da più Membri, la proposta, nella misura del possibile, è annotata con il simbolo di ciascun Membro.
-
-319
-
-5. Il Segretario generale comunica le proposte a tutti i Membri mano a mano che le
-riceve.
-
-320
-
-6. Il Segretario generale riunisce e coordina le proposte dei Membri e le fa pervenire ai Membri mano a mano che le riceve ed in ogni caso almeno due mesi prima
-della data di apertura della conferenza. I funzionari eletti ed i funzionari
-dell’Unione, nonché gli osservatori e rappresentanti che possono assistere a conferenze, in conformità con le disposizioni pertinenti della presente Convenzione, non
-sono abilitati a presentare proposte.
-
-321
-
-7. Il Segretario generale riunisce altresì i rapporti ricevuti dai membri, dal Consiglio
-e dai Settori dell’Unione nonché le raccomandazioni formulate dalle conferenze e le
-trasmette ai Membri, con ogni rapporto dei Segretario generale almeno quattro mesi
-prima dell’apertura della conferenza.
-
-322
-
-8. Le proposte ricevute dopo la data limite specificata al numero 316 di cui sopra
-sono comunicate a tutti i Membri dal Segretario generale non appena possibile.
-
-323
-
-9. Le disposizioni del presente articolo sono applicabili, fatte salve le disposizioni
-relative alla procedura di emendamento contenute nell’articolo 55 della Costituzione
-e nell’articolo 42 della presente Convenzione.
-Art. 31
-
-Credenziali per le conferenze
-
-324
-
-1. La delegazione inviata ad una Conferenza di plenipotenziari, ad una conferenza
-delle radiocomunicazioni o ad una conferenza mondiale delle telecomunicazioni
-internazionali da parte di un Membro dell’Unione deve essere debitamente accreditata secondo le disposizioni dei numeri 325 a 331 in appresso.
-
-325
-
-2. (1) Le delegazioni alle Conferenze di plenipotenziari sono accreditate da atti
-firmati dal Capo di Stato, o dal Capo del governo o dal ministro degli Affari
-esteri.
-
-326
-
-(2) Le delegazioni alle altre conferenze di cui al numero 324 di cui sopra sono
-accreditate da atti firmati dal Capo dello Stato o dal Capo del governo o dal
-ministro degli Affari esteri o dal ministro competente per le questioni trattate
-durante la conferenza.
-
-33
-
-0.784.02
-
-Telecomunicazioni
-
-327
-
-(3) Con riserva di conferma proveniente da una delle autorità di cui ai numeri
-325 o 326 di cui sopra, e ricevuta prima della firma degli Atti finali, una
-delegazione può provvisoriamente essere accreditata dal Capo della missione diplomatica del Membro interessato presso il governo di accoglienza,
-oppure, se la conferenza ha luogo nella Confederazione Svizzera, dal capo
-della delegazione permanente del Membro interessato presso l’Ufficio delle
-Nazioni Unite a Ginevra.
-
-328
-
-3. Le credenziali sono accettate se sono firmate da una delle autorità competenti
-enumerate ai numeri 325 a 327 di cui sopra e se corrispondono ad uno dei seguenti
-criteri:
-
-329
-
-–
-
-conferire i pieni poteri alla delegazione;
-
-330
-
-–
-
-autorizzare la delegazione a rappresentare il suo governo senza restrizioni;
-
-331
-
-–
-
-dare alla delegazione o ad alcuni dei suoi membri il diritto di firmare gli Atti
-finali.
-
-332
-
-4. (1) Una delegazione le cui credenziali sono riconosciute in regola dalla seduta
-plenaria è abilitata ad esercitare il diritto di voto del Membro interessato,
-sotto riserva delle disposizioni dei numeri 169 e 210 della Costituzione ed a
-firmare gli Atti finali.
-
-333
-
-(2) Una delegazione le cui credenziali non sono riconosciute in regola dalla seduta plenaria non è abilitata ad esercitare il diritto di voto né a firmare gli
-Atti Finali fino a quando non è stato posto rimedio a questo stato di cose.
-
-334
-
-5. Le credenziali devono essere depositate presso il Segretariato della conferenza
-non appena possibile. La commissione prevista al numero 361 della presente Convenzione è incaricata di verificarle; essa presenta in seduta plenaria un rapporto sulle
-sue conclusioni entro il termine stabilito da quest’ultima. In attesa della decisione
-della seduta plenaria a tale riguardo, ogni delegazione è abilitata a partecipare ai
-lavori e ad esercitare il diritto di voto del Membro interessato.
-
-335
-
-6. In linea di massima, i Membri dell’Unione devono fare ogni sforzo per inviare
-alle conferenze dell’Unione le loro delegazioni. Tuttavia, se, per ragioni eccezionali,
-un Membro non può inviare la sua delegazione, egli può dare alla delegazione di un
-altro Membro il potere di votare e di firmare a suo nome. Questo trasferimento di
-poteri deve essere oggetto di un atto firmato da una delle autorità citate nei numeri
-325 o 326 di cui sopra.
-
-336
-
-7. Una delegazione che ha diritto di voto può dare mandato ad un’altra delegazione
-avente diritto di voto di esercitare tale diritto durante una o più sessioni alle quali
-non le è possibile assistere. In tal caso essa deve informarne il presidente della
-conferenza in tempo utile e per iscritto.
-
-337
-
-8. Una delegazione non può fare uso di più di un voto per procura.
-
-338
-
-9. Le credenziali e le procure indirizzate inviate a mezzo di un telegramma non
-sono accettabili. Sono invece accettate le risposte telegrafiche alle richieste di chiarimenti del presidente o del Segretariato della conferenza concernenti le credenziali.
-
-34
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-339
-
-0.784.02
-
-10. Un Membro, o ente o organizzazione abilitata che si propone di inviare una
-delegazione o dei rappresentanti ad una conferenza per la normalizzazione delle
-telecomunicazioni, ad una conferenza per lo sviluppo delle telecomunicazioni o ad
-un’assemblea delle radiocomunicazioni informa a tale riguardo il direttore
-dell’Ufficio del Settore interessato, indicando il nome e la funzione dei membri della
-delegazione o dei rappresentanti.
-
-Capitolo III
-Regolamento interno
-Art. 32
-
-Regolamento interno delle conferenze ed altre riunioni
-
-340
-
-Il regolamento interno è applicabile senza preclusioni alle disposizioni relative alla
-procedura di emendamento contenute nell’articolo 55 della Costituzione e nell’articolo 42 della presente Convenzione.
-
-341
+<sup>1.</sup> Ordine dei posti
 
 Alle sedute della conferenza, le delegazioni sono disposte secondo l’ordine alfabetico dei nomi in francese dei Membri rappresentati.
 
-1. Ordine dei posti
+<sup>2.</sup> Inaugurazione della conferenza
 
-2. Inaugurazione della conferenza
-342
+- 1. (1) La seduta inaugurale della conferenza è preceduta da una riunione dei capi delegazione durante la quale è stabilito l’ordine del giorno della prima seduta plenaria e sono presentate proposte concernenti l’organizzazione e la designazione dei presidenti e vice‑presidenti della conferenza e delle sue commissioni, secondo un principio di rotazione, di ripartizione geografica ed in base alla competenza necessaria secondo le disposizioni del numero 346 in appresso.
+- (2) Il presidente della riunione dei capi delegazione è designato in conformità con le disposizioni dei numeri 344 e 345 in appresso.
+- 2. (1) La conferenza è inaugurata da una personalità designata dal governo che invita.
+- (2) Qualora non vi sia un governo invitante, essa è inaugurata dal capo delegazione più anziano.
+- 3. (1) Nella prima seduta plenaria, si procede all’elezione del presidente che in linea di massima è una personalità designata dal governo invitante.
+- (2) Qualora non vi sia un governo invitante, il presidente è selezionato in considerazione della proposta formulata dai capi delegazione durante la riunione di cui al numero 342 di cui sopra.
 
-1. (1) La seduta inaugurale della conferenza è preceduta da una riunione dei capi
-delegazione durante la quale è stabilito l’ordine del giorno della prima seduta plenaria e sono presentate proposte concernenti l’organizzazione e la designazione dei presidenti e vice-presidenti della conferenza e delle sue
-commissioni, secondo un principio di rotazione, di ripartizione geografica ed
-in base alla competenza necessaria secondo le disposizioni del numero 346
-in appresso.
+<sup>4.</sup>
 
-343
+La prima seduta plenaria procede inoltre:
 
-(2) Il presidente della riunione dei capi delegazione è designato in conformità
-con le disposizioni dei numeri 344 e 345 in appresso.
+- a) all’elezione dei vice‑presidenti della conferenza;
+- b) alla costituzione delle commissioni della conferenza ed all’elezione dei rispettivi presidenti e vice‑presidenti;
+- c) alla designazione del Segretariato della Conferenza, secondo il numero 97 della presente Convenzione; il segretariato può essere rafforzato, se del caso, con del personale fornito dall’amministrazione del Governo invitante.
 
-344
+<sup>3.</sup> Prerogative del presidente della conferenza
 
-2. (1) La conferenza è inaugurata da una personalità designata dal governo che
-invita.
+<sup>1.</sup> Oltre all’esercizio di tutte le altre prerogative che gli sono conferite nel presente regolamento, il presidente pronuncia l’apertura e la chiusura di ciascuna seduta plenaria, dirige i dibattiti, vigila sull’applicazione del regolamento interno, dà la parola, mette le questioni ai voti e proclama le decisioni adottate.
 
-345
+<sup>2.</sup> Ha la direzione generale dei lavori della conferenza e vigila sul mantenimento dell’ordine durante le sedute plenarie. Delibera sulle proposte e le mozioni d’ordine ed ha, in particolare, potere di proporre l’aggiornamento o la chiusura del dibattito, di togliere o sospendere una seduta. Può anche decidere di rinviare la convocazione di una seduta plenaria, se lo ritiene necessario.
 
-(2) Qualora non vi sia un governo invitante, essa è inaugurata dal capo delegazione più anziano.
+<sup>3.</sup> Protegge il diritto di tutte le delegazioni di esprimere liberamente e pienamente il loro parere sull’argomento in discussione.
 
-346
+<sup>4.</sup> Vigila affinché i dibattiti siano limitati all’argomento in discussione e può interrompere ogni oratore che si discosti dall’argomento trattato, per ricordargli la necessità di attenersi all’argomento.
 
-3. (1) Nella prima seduta plenaria, si procede all’elezione del presidente che in
-linea di massima è una personalità designata dal governo invitante.
+<sup>4.</sup> Costituzione delle commissioni
 
-347
+<sup>1.</sup> La seduta plenaria può costituire commissioni per esaminare gli argomenti sottoposti alle deliberazioni della conferenza. Queste commissioni possono costituire sotto‑commissioni. Le commissioni e le sotto‑commissioni possono anche costituire gruppi di lavoro.
 
-(2) Qualora non vi sia un governo invitante, il presidente è selezionato in considerazione della proposta formulata dai capi delegazione durante la riunione
-di cui al numero 342 di cui sopra.
+<sup>2.</sup> Sono costituiti, se necessario, sotto‑commissioni e gruppi di lavoro.
 
-348
-349
+<sup>3.</sup> Sotto riserva delle disposizioni previste ai numeri 356 e 357 di cui sopra, saranno costituite le seguenti commissioni:
 
-4. La prima seduta plenaria procede inoltre:
-a)
+#### 4.1  Commissione direttiva
 
-all’elezione dei vice-presidenti della conferenza;
+- a) Questa Commissione è di regola composta dal presidente della conferenza o della riunione, che la presiede, dai vicepresidenti della conferenza e dai presidenti e vice‑presidenti delle commissioni;
+- b) La commissione direttiva coordina tutte le attività inerenti ad un corretto svolgimento dei lavori e stabilisce l’ordine ed il numero delle sedute, evitando, se possibile, ogni simultaneità, data la composizione ristretta di alcune delegazioni.
 
-35
+#### 4.2  Commissione delle credenziali
 
-0.784.02
+La Conferenza di plenipotenziari, una conferenza delle radiocomunicazioni o una conferenza mondiale delle telecomunicazioni internazionali nomina una commissione per le credenziali incaricata di verificare le credenziali delle delegazioni alle sue conferenze. Detta commissione presenta le sue conclusioni in seduta plenaria, entro le scadenze stabilite da quest’ultima.
 
-Telecomunicazioni
+#### 4.3  Commissione di redazione
 
-350
+- a) I testi elaborati per quanto possibile in forma definitiva dalle varie commissioni tenendo conto dei pareri formulati sono presentati alla commissione di redazione, la quale è incaricata di perfezionarne la forma senza alterarne il significato e se del caso di collazionarli con i testi precedenti non emendati.
+- b) Questi testi sono sottoposti dalla commissione di redazione alla seduta plenaria, la quale li approva o li rinvia, ai fini di un nuovo esame, alla commissione competente.
 
-b)
+#### 4.4  Commissione di controllo del bilancio preventivo
 
-alla costituzione delle commissioni della conferenza ed all’elezione dei
-rispettivi presidenti e vice-presidenti;
+- a) All’apertura di ogni conferenza, la seduta plenaria nomina una commissione di controllo del bilancio preventivo incaricata di valutare l’organizzazione ed i mezzi di azione messi a disposizione dei delegati, nonché di esaminare e di approvare i conti delle spese sostenute per tutta la durata della conferenza. Questa commissione include, oltre ai membri delle delegazioni che desiderano parteciparvi, un rappresentante del Segretario generale e del direttore dell’Ufficio interessato è, se vi è un governo invitante, un rappresentante di quest’ultimo.
+- b) Prima dell’esaurimento del bilancio preventivo approvato dal Consiglio per la conferenza, la commissione di controllo presenta alla seduta plenaria, in collaborazione con il segretariato della conferenza, un rendiconto provvisorio delle spese. La seduta plenaria ne tiene conto, al fine di decidere se i <br> progressi compiuti giustificano un prolungamento della conferenza oltre la data alla quale si prevede l’esaurimento del bilancio approvato.
+- c) Alla fine di ciascuna conferenza, la commissione di controllo del bilancio preventivo presenta alla seduta plenaria un rapporto che indica, il più esattamente possibile, l’importo previsto delle spese della conferenza, nonché quelle che possono eventualmente essere comportate dall’attuazione delle decisioni adottate da tale conferenza.
+- d) Dopo aver esaminato ed approvato tale rapporto, la seduta plenaria lo trasmette al Segretario generale con le sue osservazioni, affinché lo presenti al Consiglio nella sua prossima sessione ordinaria.
 
-351
+<sup>5.</sup> Composizione delle commissioni
 
-c)
+#### 5.1 Conferenze di plenipotenziari
 
-alla designazione del Segretariato della Conferenza, secondo il numero 97
-della presente Convenzione; il segretariato può essere rafforzato, se del caso,
-con del personale fornito dall’amministrazione del Governo invitante.
+Le commissioni sono composte da delegati dei Membri e degli osservatori previsti al numero 269 della presente Convenzione, che ne hanno fatto richiesta o che sono stati designati dalla seduta plenaria.
 
-3. Prerogative del presidente della conferenza
-352
+#### 5.2  Conferenze delle radiocomunicazioni e conferenze mondiali delle telecomunicazioni internazionali
 
-1. Oltre all’esercizio di tutte le altre prerogative che gli sono conferite nel presente
-regolamento, il presidente pronuncia l’apertura e la chiusura di ciascuna seduta
-plenaria, dirige i dibattiti, vigila sull’applicazione del regolamento interno, dà la
-parola, mette le questioni ai voti e proclama le decisioni adottate.
+Le commissioni sono composte dai delegati dei Membri, dagli osservatori e dai rappresentanti di cui ai numeri 278, 279 e 280 della presente Convenzione che ne hanno fatto richiesta o che sono stati designati dalla seduta plenaria.
 
-353
+#### 5.3  Assemblee delle radiocomunicazioni, conferenze per la normalizzazione delle telecomunicazioni e conferenze per lo sviluppo delle telecomunicazioni
 
-2. Ha la direzione generale dei lavori della conferenza e vigila sul mantenimento
-dell’ordine durante le sedute plenarie. Delibera sulle proposte e le mozioni d’ordine
-ed ha, in particolare, potere di proporre l’aggiornamento o la chiusura del dibattito,
-di togliere o sospendere una seduta. Può anche decidere di rinviare la convocazione
-di una seduta plenaria, se lo ritiene necessario.
+Oltre ai delegati dei Membri ed agli osservatori di cui ai numeri 259 a 262 della presente Convenzione, possono partecipare alle assemblee delle radiocomunicazioni ed alle commissioni delle conferenze per la normalizzazione delle telecomunicazioni e delle conferenze per lo sviluppo delle telecomunicazioni, i rappresentanti di ogni ente o organizzazione che figurano nella lista appropriata di cui al numero 237 della presente Convenzione.
 
-354
+<sup>6.</sup> Presidenti e vice‑presidenti delle sotto‑commissioni
 
-3. Protegge il diritto di tutte le delegazioni di esprimere liberamente e pienamente il
-loro parere sull’argomento in discussione.
+Il presidente di ciascuna commissione propone a quest’ultima la scelta dei presidenti e dei vice‑presidenti delle sottocommissioni da essa costituite..
 
-355
+<sup>7.</sup> Convocazione alle sedute
 
-4. Vigila affinché i dibattiti siano limitati all’argomento in discussione e può interrompere ogni oratore che si discosti dall’argomento trattato, per ricordargli la necessità di attenersi all’argomento.
+Le sedute plenarie e quelle delle commissioni, sottocommissioni e gruppi di lavoro sono annunciate, sufficientemente in anticipo, sul luogo di riunione della conferenza.
 
-356
+<sup>8.</sup> Proposte presentate prima dell’inizio della conferenza
 
-1. La seduta plenaria può costituire commissioni per esaminare gli argomenti sottoposti alle deliberazioni della conferenza. Queste commissioni possono costituire
-sotto-commissioni. Le commissioni e le sotto-commissioni possono anche costituire
-gruppi di lavoro.
+Le proposte presentate prima dell’inizio della conferenza sono suddivise dalla seduta plenaria tra le commissioni competenti costituite in conformità con le disposizioni della sezione 4 del presente Regolamento interno. Tuttavia, la seduta plenaria può trattare direttamente qualunque proposta.
 
-357
+<sup>9.</sup> Proposte o emendamenti presentati durante la conferenza
 
-2. Sono costituiti, se necessario, sotto-commissioni e gruppi di lavoro.
+<sup>1.</sup> Le proposte o emendamenti presentati dopo l’inizio della Conferenza sono consegnati al presidente della conferenza, al presidente della commissione competente o al segretariato della conferenza a fini di pubblicazione e di distribuzione come documento di conferenza.
 
-358
+<sup>2.</sup> Nessuna proposta o emendamento scritto può essere presentato se non è firmato dal capo della delegazione interessata o dal suo sostituto.
 
-3. Sotto riserva delle disposizioni previste ai numeri 356 e 357 di cui sopra, saranno
-costituite le seguenti commissioni:
+<sup>3.</sup> Il presidente della conferenza, di una commissione, di una sotto‑commissione o di un gruppo di lavoro può presentare in ogni tempo proposte miranti ad accelerare il corso dei dibattiti.
 
-4. Costituzione delle commissioni
+<sup>4.</sup> Ogni proposta o emendamento deve contenere in termini concreti e precisi il testo da esaminare.
 
-4.1 Commissione direttiva
-359
+- 5. (1) Il presidente della conferenza o il presidente della commissione, della sotto‑commissione o del gruppo di lavoro competente decide, per ciascun caso, se una proposta o un emendamento presentato durante la seduta deve essere oggetto di una comunicazione verbale o se deve essere depositato a fini di pubblicazione e di distribuzione alle condizioni previste al numero 374 precedente.
+- (2) In generale, il testo di ogni proposta importante che deve essere oggetto di una votazione deve essere tempestivamente distribuito nelle lingue di lavoro della conferenza, con sufficiente anticipo affinché possa essere esaminato prima della discussione.
+- (3) Inoltre, il presidente della conferenza, che riceve le proposte o emendamenti di cui al numero 374 precedente, li trasmette, a seconda dei casi, alle commissioni competenti o alla seduta plenaria.
 
-a)
+<sup>6.</sup> Ogni persona autorizzata può leggere o domandare che sia letta in seduta plenaria ogni proposta o emendamento da essa presentata durante la conferenza e può esporne i motivi.
 
-Questa Commissione è di regola composta dal presidente della conferenza o
-della riunione, che la presiede, dai vicepresidenti della conferenza e dai
-presidenti e vice-presidenti delle commissioni;
+<sup>10.</sup> Condizioni richieste per ogni esame, decisione o voto concernente una proposta o un emendamento
 
-360
+<sup>1.</sup> Nessuna proposta o emendamento può essere introdotto nel dibattito se non è appoggiato, al momento del suo esame, da almeno un’altra delegazione.
 
-b)
+<sup>2.</sup> Ogni proposta o ogni emendamento debitamente appoggiato deve essere presentato per esame e poi per decisione, se del caso a seguito di una votazione.
 
-La commissione direttiva coordina tutte le attività inerenti ad un corretto
-svolgimento dei lavori e stabilisce l’ordine ed il numero delle sedute, evitando, se possibile, ogni simultaneità, data la composizione ristretta di alcune
-delegazioni.
+<sup>11.</sup> Proposte o emendamenti omessi o rinviati
 
-36
+Se una proposta o un emendamento è stato omesso o se il suo esame è stato differito, spetta alla delegazione sotto i cui auspici tale proposta o emendamento è stato presentato, di vigilare affinché si proceda in seguito al suo esame.
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>12.</sup> Svolgimento dei dibattiti in seduta plenaria
 
-0.784.02
+#### 12.1  Quorum
 
-4.2 Commissione delle credenziali
-361
+Affinché una votazione effettuata durante una seduta plenaria sia valida, devono essere presenti o rappresentate alla seduta oltre la metà delle delegazioni accreditate alla conferenza ed aventi diritto di voto.
 
-La Conferenza di plenipotenziari, una conferenza delle radiocomunicazioni o una
-conferenza mondiale delle telecomunicazioni internazionali nomina una commissione per le credenziali incaricata di verificare le credenziali delle delegazioni alle sue
-conferenze. Detta commissione presenta le sue conclusioni in seduta plenaria, entro
-le scadenze stabilite da quest’ultima.
-4.3 Commissione di redazione
+#### 12.2  Ordine della discussione
 
-362
+<sup>(1)</sup> Le persone che desiderano prendere la parola possono farlo solo dopo aver ottenuto il consenso del presidente. In linea di massima, esse debbono innanzitutto indicare a che titolo esse parlano.
 
-a)
+<sup>(2)</sup> Ogni persona che ha la parola deve esprimersi lentamente e distintamente, separando accuratamente le parole ed accentuando i tempi di pausa necessari affinché tutti possano comprendere bene il suo pensiero.
 
-I testi elaborati per quanto possibile in forma definitiva dalle varie commissioni tenendo conto dei pareri formulati sono presentati alla commissione di
-redazione, la quale è incaricata di perfezionarne la forma senza alterarne il
-significato e se del caso di collazionarli con i testi precedenti non emendati.
+#### 12.3  Mozioni d’ordine e punti d’ordine
 
-363
+<sup>(1)</sup> Durante il dibattito, una delegazione, nel momento che ritiene opportuno, può presentare una mozione d’ordine o sollevare un punto d’ordine, che daranno immediatamente luogo ad una decisione, adottata dal presidente in conformità con il presente regolamento interno. Ogni delegazione può appellarsi contro la decisione del presidente, ma quest’ultima rimane valida nella sua integralità se la maggioranza delle delegazioni presenti e votanti non vi si oppone.
 
-b)
+<sup>(2)</sup> La delegazione che presenta una mozione d’ordine non può, nel suo intervento, trattare riguardo al merito la questione dibattuta.
 
-Questi testi sono sottoposti dalla commissione di redazione alla seduta plenaria, la quale li approva o li rinvia, ai fini di un nuovo esame, alla commissione competente.
+#### 12.4  Ordine di priorità delle mozioni e punti d’ordine
 
-4.4 Commissione di controllo del bilancio preventivo
-364
+L’ordine di priorità da assegnare alle mozioni ed ai punti d’ordine di cui al numero 388 precedente è il seguente:
 
-a)
+- a) ogni punto d’ordine relativo all’applicazione del presente regolamento interno, comprese le procedure di voto;
+- b) sospensione della seduta;
+- c) scioglimento della seduta;
+- d) rinvio del dibattito sull’argomento in discussione;
+- e) chiusura del dibattito sull’argomento in discussione;
+- f) ogni altra mozione o ogni altro punto d’ordine che potrebbe essere presentato e la cui priorità relativa è stabilita dal presidente.
 
-All’apertura di ogni conferenza, la seduta plenaria nomina una commissione
-di controllo del bilancio preventivo incaricata di valutare l’organizzazione ed
-i mezzi di azione messi a disposizione dei delegati, nonché di esaminare e di
-approvare i conti delle spese sostenute per tutta la durata della conferenza.
-Questa commissione include, oltre ai membri delle delegazioni che desiderano parteciparvi, un rappresentante del Segretario generale e del direttore
-dell’Ufficio interessato è, se vi è un governo invitante, un rappresentante di
-quest’ultimo.
+#### 12.5  Mozione di sospensione o di scioglimento della seduta
 
-365
+Durante la discussione di ogni argomento, una delegazione può proporre di sospendere o di togliere la seduta, indicando i motivi della sua proposta. Se tale proposta è appoggiata, la parola viene data a due oratori che si esprimono contro la mozione ed unicamente su questo argomento, dopodichè la mozione è messa ai voti.
 
-b)
+#### 12.6  Mozione di rinvio del dibattito
 
-Prima dell’esaurimento del bilancio preventivo approvato dal Consiglio per
-la conferenza, la commissione di controllo presenta alla seduta plenaria, in
-collaborazione con il segretariato della conferenza, un rendiconto provvisorio delle spese. La seduta plenaria ne tiene conto, al fine di decidere se i
-progressi compiuti giustificano un prolungamento della conferenza oltre la
-data alla quale si prevede l’esaurimento del bilancio approvato.
+Durante la discussione di ogni argomento, una delegazione può proporre il rinvio del dibattito per un periodo determinato. Nel caso in cui la mozione è oggetto di una discussione, vi possono prendere parte solo tre oratori oltre all’autore della mozione, uno a favore della mozione e due contro, dopodichè la mozione è messa ai voti.
 
-366
+#### 12.7  Mozione di chiusura del dibattito
 
-c)
+In qualunque momento, una delegazione può proporre che il dibattito sull’argomento dibattuto sia chiuso. In tal caso, la parola sarà concessa solo a due oratori sfavorevoli alla chiusura, dopodichè tale mozione sarà messa ai voti. Se la mozione è adottata, il presidente chiede immediatamente che si voti sull’argomento che è oggetto del dibattito.
 
-Alla fine di ciascuna conferenza, la commissione di controllo del bilancio
-preventivo presenta alla seduta plenaria un rapporto che indica, il più esattamente possibile, l’importo previsto delle spese della conferenza, nonché
-quelle che possono eventualmente essere comportate dall’attuazione delle
-decisioni adottate da tale conferenza.
+#### 12.8  Limitazione degli interventi
 
-367
+<sup>(1)</sup> La seduta plenaria può, se del caso, limitare la durata ed il numero degli interventi di una stessa delegazione su un determinato argomento.
 
-d)
+<sup>(2)</sup> Tuttavia, sulle questioni di procedura, il presidente limita la durata di ciascun intervento a cinque minuti al massimo.
 
-Dopo aver esaminato ed approvato tale rapporto, la seduta plenaria lo trasmette al Segretario generale con le sue osservazioni, affinché lo presenti al
-Consiglio nella sua prossima sessione ordinaria.
+<sup>(3)</sup> Quando un oratore supera il tempo di parola che gli è stato concesso, il presidente ne informa l’assemblea e chiede all’oratore di concludere rapidamente il suo intervento.
 
-5. Composizione delle commissioni
-5.1 Conferenze di plenipotenziari
-368
+#### 12.9  Chiusura della lista degli oratori
 
-Le commissioni sono composte da delegati dei Membri e degli osservatori previsti al
-numero 269 della presente Convenzione, che ne hanno fatto richiesta o che sono
-stati designati dalla seduta plenaria.
-37
+<sup>(1)</sup> Durante un dibattito, il presidente può dare lettura della lista degli oratori iscritti; egli vi aggiunge il nome delle delegazioni che manifestano il desiderio di prendere la parola e, con il consenso dell’assemblea, può dichiarare che la lista è chiusa. Tuttavia, se lo ritiene opportuno, il presidente può concedere a titolo eccezionale il diritto di rispondere ad ogni intervento precedente, anche dopo la chiusura della lista.
 
-0.784.02
+<sup>(2)</sup> Quando la lista degli oratori è terminata, il presidente pronuncia la chiusura del dibattito sull’argomento in discussione.
 
-Telecomunicazioni
+#### 12.10  Questioni di competenza
 
-5.2 Conferenze delle radiocomunicazioni e conferenze mondiali delle telecomunicazioni internazionali
-369
+Le questioni di competenza che possono sorgere devono essere risolte prima che si voti sul merito dell’argomento in discussione.
 
-Le commissioni sono composte dai delegati dei Membri, dagli osservatori e dai
-rappresentanti di cui ai numeri 278, 279 e 280 della presente Convenzione che ne
-hanno fatto richiesta o che sono stati designati dalla seduta plenaria.
-5.3 Assemblee delle radiocomunicazioni, conferenze per la normalizzazione delle
-telecomunicazioni e conferenze per lo sviluppo delle telecomunicazioni
+#### 12.11  Ritiro e nuova presentazione di una mozione
 
-370
+L’autore di una mozione può ritirarla prima che essa sia messa ai voti. Ogni mozione, emendata o no, che sia in tal modo ritirata, può essere ripresentata oppure ritirata sia dalla delegazione autrice dell’emendamento, sia da ogni altra delegazione.
 
-Oltre ai delegati dei Membri ed agli osservatori di cui ai numeri 259 a 262 della
-presente Convenzione, possono partecipare alle assemblee delle radiocomunicazioni
-ed alle commissioni delle conferenze per la normalizzazione delle telecomunicazioni
-e delle conferenze per lo sviluppo delle telecomunicazioni, i rappresentanti di ogni
-ente o organizzazione che figurano nella lista appropriata di cui al numero 237 della
-presente Convenzione.
+<sup>13.</sup> Diritto di voto
 
-371
+<sup>1.</sup> A tutte le sedute della conferenza, la delegazione di un Membro dell’Unione, debitamente accreditata da quest’ultimo a partecipare alla conferenza, ha diritto ad un voto in conformità con l’articolo 3 della Costituzione.
 
-Il presidente di ciascuna commissione propone a quest’ultima la scelta dei presidenti
-e dei vice-presidenti delle sottocommissioni da essa costituite.
+<sup>2.</sup> La delegazione di un Membro dell’Unione esercita il suo diritto di voto alle condizioni specificate all’articolo 31 della presente Convenzione.
 
-6. Presidenti e vice-presidenti delle sotto-commissioni
+<sup>3.</sup> Se un Membro dell’Unione non è rappresentato da un’amministrazione ad un’assemblea delle radiocomunicazioni, ad una conferenza mondiale per la normalizzazione delle telecomunicazioni o ad una conferenza per lo sviluppo delle telecomunicazioni, i rappresentanti delle gestioni riconosciute dei Membro interessato hanno insieme, ed a prescindere dal loro numero, diritto ad un solo voto, sotto riserva delle disposizioni del numero 239 della presente Convenzione. Le disposizioni dei numeri 335 a 338 della presente Convenzione relative alle procure si applicano alle succitate conferenze.
 
-7. Convocazione alle sedute
-372
+<sup>14.</sup> Votazione
 
-Le sedute plenarie e quelle delle commissioni, sottocommissioni e gruppi di lavoro
-sono annunciate, sufficientemente in anticipo, sul luogo di riunione della conferenza.
-8. Proposte presentate prima dell’inizio della conferenza
+#### 14.1  Definizione di maggioranza
 
-373
+<sup>(1)</sup> La maggioranza è costituita da oltre la metà delle delegazioni presenti e votanti.
 
-Le proposte presentate prima dell’inizio della conferenza sono suddivise dalla seduta
-plenaria tra le commissioni competenti costituite in conformità con le disposizioni
-della sezione 4 del presente Regolamento interno. Tuttavia, la seduta plenaria può
-trattare direttamente qualunque proposta.
-9. Proposte o emendamenti presentati durante la conferenza
+<sup>(2)</sup> Le astensioni non sono prese in considerazione nel calcolo dei voti necessari per rappresentare la maggioranza.
 
-374
+<sup>(3)</sup> In caso di uguaglianza di voti, la proposta o l’emendamento è considerato respinto.
 
-1. Le proposte o emendamenti presentati dopo l’inizio della Conferenza sono consegnati al presidente della conferenza, al presidente della commissione competente o
-al segretariato della conferenza a fini di pubblicazione e di distribuzione come
-documento di conferenza.
+<sup>(4)</sup> Ai fini del presente regolamento si considera come «delegazione presente e votante» ogni delegazione che si pronuncia a favore o a sfavore di una proposta.
 
-375
+#### 14.2  Non‑partecipazione al voto
 
-2. Nessuna proposta o emendamento scritto può essere presentato se non è firmato
-dal capo della delegazione interessata o dal suo sostituto.
+Le delegazioni presenti che non partecipano ad un determinato voto, che dichiarano espressamente di non volervi partecipare, non sono considerate assenti dal punto di vista della determinazione del quorum ai sensi del numero 385 della presente Convenzione, né come essendosi astenute dal punto di vista dell’applicazione delle disposizioni del numero 416 in appresso.
 
-376
+#### 14.3  Maggioranza speciale
 
-3. Il presidente della conferenza, di una commissione, di una sotto-commissione o
-di un gruppo di lavoro può presentare in ogni tempo proposte miranti ad accelerare il
-corso dei dibattiti.
+Per quanto riguarda l’ammissione di nuovi Membri dell’Unione, la maggioranza richiesta è fissata all’articolo 2 della Costituzione.
 
-377
+#### 14.4  Oltre il 50 per cento di astensioni
 
-4. Ogni proposta o emendamento deve contenere in termini concreti e precisi il testo
-da esaminare.
+Quando il numero delle astensioni supera la metà del numero dei voti espressi (a favore, a sfavore, astensioni), l’esame dell’argomento in discussione è rinviato ad una seduta successiva durante la quale le astensioni non saranno più considerate.
 
-38
+#### 14.5  Procedure di voto
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>(1)</sup>
 
-0.784.02
+Le procedure di voto sono le seguenti:
 
-378
+- a) a mano alzata, come regola generale, a meno che non sia richiesta una votazione per chiamata nominale secondo la procedura b) o una votazione a scrutinio segreto secondo la procedura c);
+- b)
+  per chiamata nominale nell’ordine alfabetico francese dei nomi dei Membri presenti ed abilitati a votare:
+  - 1. se almeno due delegazioni, presenti ed abilitate a votare, lo chiedono prima dell’inizio della votazione a meno che non sia stata richiesta una votazione a scrutinio segreto secondo la procedura c), oppure
+  - 2. se da una votazione secondo la procedura a) non emerge chiaramente una maggioranza;
+- c) a scrutinio segreto, se almeno cinque delle delegazioni presenti ed abilitate a votare lo chiedono prima dell’inizio della votazione.
 
-5. (1) Il presidente della conferenza o il presidente della commissione, della sotto-commissione o del gruppo di lavoro competente decide, per ciascun caso,
-se una proposta o un emendamento presentato durante la seduta deve essere
-oggetto di una comunicazione verbale o se deve essere depositato a fini di
-pubblicazione e di distribuzione alle condizioni previste al numero 374
-precedente.
+<sup>(2)</sup> Prima di far procedere alla votazione, il presidente esamina ogni richiesta concernente il modo con cui tale votazione sarà effettuata, poi annuncia ufficialmente la procedura di voto che sarà applicata e l’argomento messo ai voti. Dichiara poi che la votazione è iniziata e, quando quest’ultima è terminata, ne proclama i risultati.
 
-37913
+<sup>(3)</sup> In caso di votazione a scrutinio segreto, il segretariato adotta immediatamente le disposizioni atte ad assicurare il segreto dello scrutinio.
 
-(2) In generale, il testo di ogni proposta importante che deve essere oggetto di
-una votazione deve essere tempestivamente distribuito nelle lingue di lavoro
-della conferenza, con sufficiente anticipo affinché possa essere esaminato
-prima della discussione.
+<sup>(4)</sup> Se è disponibile un sistema elettronico adeguato, e se la conferenza decide in tal modo, la votazione può essere effettuata per mezzo di un sistema elettronico..
 
-380
+#### 14.6  Divieto d’interrompere una votazione quando è iniziata
 
-(3) Inoltre, il presidente della conferenza, che riceve le proposte o emendamenti
-di cui al numero 374 precedente, li trasmette, a seconda dei casi, alle
-commissioni competenti o alla seduta plenaria.
+Quando la votazione è iniziata, nessuna delegazione può interromperla, salvo se si tratta di una mozione d’ordine relativa allo svolgimento della votazione. Tale mozione d’ordine non può includere una proposta che comporti una modifica della votazione in corso o una modifica riguardo al merito della questione messa ai voti. La votazione ha inizio con la dichiarazione del presidente indicante che la votazione è iniziata e termina con la dichiarazione del presidente che proclama i risultati.
 
-381
+#### 14.7  Spiegazione del voto
 
-6. Ogni persona autorizzata può leggere o domandare che sia letta in seduta plenaria
-ogni proposta o emendamento da essa presentata durante la conferenza e può esporne i motivi.
-10. Condizioni richieste per ogni esame, decisione o voto concernente una
-proposta o un emendamento
-
-382
-
-1. Nessuna proposta o emendamento può essere introdotto nel dibattito se non è
-appoggiato, al momento del suo esame, da almeno un’altra delegazione.
-
-383
-
-2. Ogni proposta o ogni emendamento debitamente appoggiato deve essere presentato per esame e poi per decisione, se del caso a seguito di una votazione.
-11. Proposte o emendamenti omessi o rinviati
-
-384
-
-Se una proposta o un emendamento è stato omesso o se il suo esame è stato differito,
-spetta alla delegazione sotto i cui auspici tale proposta o emendamento è stato presentato, di vigilare affinché si proceda in seguito al suo esame.
-12. Svolgimento dei dibattiti in seduta plenaria
-12.1 Quorum
-
-385
-
-Affinché una votazione effettuata durante una seduta plenaria sia valida, devono
-essere presenti o rappresentate alla seduta oltre la metà delle delegazioni accreditate
-alla conferenza ed aventi diritto di voto.
-12.2 Ordine della discussione
-
-386
-
-(1) Le persone che desiderano prendere la parola possono farlo solo dopo aver
-ottenuto il consenso del presidente. In linea di massima, esse debbono innanzitutto
-indicare a che titolo esse parlano.
-
-13
-
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-39
-
-0.784.02
-
-Telecomunicazioni
-
-387
-
-(2) Ogni persona che ha la parola deve esprimersi lentamente e distintamente,
-separando accuratamente le parole ed accentuando i tempi di pausa necessari affinché tutti possano comprendere bene il suo pensiero.
-
-388
-
-(1) Durante il dibattito, una delegazione, nel momento che ritiene opportuno, può
-presentare una mozione d’ordine o sollevare un punto d’ordine, che daranno immediatamente luogo ad una decisione, adottata dal presidente in conformità con il
-presente regolamento interno. Ogni delegazione può appellarsi contro la decisione
-del presidente, ma quest’ultima rimane valida nella sua integralità se la maggioranza
-delle delegazioni presenti e votanti non vi si oppone.
-
-389
-
-(2) La delegazione che presenta una mozione d’ordine non può, nel suo intervento,
-trattare riguardo al merito la questione dibattuta.
-
-390
-
-L’ordine di priorità da assegnare alle mozioni ed ai punti d’ordine di cui al numero
-388 precedente è il seguente:
-
-12.3 Mozioni d’ordine e punti d’ordine
-
-12.4 Ordine di priorità delle mozioni e punti d’ordine
-
-391
-
-a)
-
-ogni punto d’ordine relativo all’applicazione del presente regolamento interno, comprese le procedure di voto;
-
-392
-
-b)
-
-sospensione della seduta;
-
-393
-
-c)
-
-scioglimento della seduta;
-
-394
-
-d)
-
-rinvio del dibattito sull’argomento in discussione;
-
-395
-
-e)
-
-chiusura del dibattito sull’argomento in discussione;
-
-396
-
-f)
-
-ogni altra mozione o ogni altro punto d’ordine che potrebbe essere presentato e la cui priorità relativa è stabilita dal presidente.
-
-12.5 Mozione di sospensione o di scioglimento della seduta
-397
-
-Durante la discussione di ogni argomento, una delegazione può proporre di sospendere o di togliere la seduta, indicando i motivi della sua proposta. Se tale proposta è
-appoggiata, la parola viene data a due oratori che si esprimono contro la mozione ed
-unicamente su questo argomento, dopodichè la mozione è messa ai voti.
-12.6 Mozione di rinvio del dibattito
-
-398
-
-Durante la discussione di ogni argomento, una delegazione può proporre il rinvio del
-dibattito per un periodo determinato. Nel caso in cui la mozione è oggetto di una
-discussione, vi possono prendere parte solo tre oratori oltre all’autore della mozione,
-uno a favore della mozione e due contro, dopodichè la mozione è messa ai voti.
-12.7 Mozione di chiusura del dibattito
-
-399
-
-In qualunque momento, una delegazione può proporre che il dibattito sull’argomento
-dibattuto sia chiuso. In tal caso, la parola sarà concessa solo a due oratori sfavorevoli
-alla chiusura, dopodichè tale mozione sarà messa ai voti. Se la mozione è adottata, il
-presidente chiede immediatamente che si voti sull’argomento che è oggetto del
-dibattito.
-40
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-0.784.02
-
-12.8 Limitazione degli interventi
-400
-
-(1) La seduta plenaria può, se del caso, limitare la durata ed il numero degli interventi di una stessa delegazione su un determinato argomento.
-
-401
-
-(2) Tuttavia, sulle questioni di procedura, il presidente limita la durata di ciascun
-intervento a cinque minuti al massimo.
-
-402
-
-(3) Quando un oratore supera il tempo di parola che gli è stato concesso, il presidente ne informa l’assemblea e chiede all’oratore di concludere rapidamente il suo
-intervento.
-12.9 Chiusura della lista degli oratori
-
-403
-
-(1) Durante un dibattito, il presidente può dare lettura della lista degli oratori iscritti;
-egli vi aggiunge il nome delle delegazioni che manifestano il desiderio di prendere la
-parola e, con il consenso dell’assemblea, può dichiarare che la lista è chiusa. Tuttavia, se lo ritiene opportuno, il presidente può concedere a titolo eccezionale il diritto
-di rispondere ad ogni intervento precedente, anche dopo la chiusura della lista.
-
-404
-
-(2) Quando la lista degli oratori è terminata, il presidente pronuncia la chiusura del
-dibattito sull’argomento in discussione.
-
-405
-
-Le questioni di competenza che possono sorgere devono essere risolte prima che si
-voti sul merito dell’argomento in discussione.
-
-406
-
-L’autore di una mozione può ritirarla prima che essa sia messa ai voti. Ogni mozione, emendata o no, che sia in tal modo ritirata, può essere ripresentata oppure ritirata
-sia dalla delegazione autrice dell’emendamento, sia da ogni altra delegazione.
-
-407
-
-1. A tutte le sedute della conferenza, la delegazione di un Membro dell’Unione,
-debitamente accreditata da quest’ultimo a partecipare alla conferenza, ha diritto ad
-un voto in conformità con l’articolo 3 della Costituzione.
-
-408
-
-2. La delegazione di un Membro dell’Unione esercita il suo diritto di voto alle
-condizioni specificate all’articolo 31 della presente Convenzione.
-
-409
-
-3. Se un Membro dell’Unione non è rappresentato da un’amministrazione ad un’assemblea delle radiocomunicazioni, ad una conferenza mondiale per la normalizzazione delle telecomunicazioni o ad una conferenza per lo sviluppo delle telecomunicazioni, i rappresentanti delle gestioni riconosciute dei Membro interessato hanno
-insieme, ed a prescindere dal loro numero, diritto ad un solo voto, sotto riserva delle
-disposizioni del numero 239 della presente Convenzione. Le disposizioni dei numeri
-335 a 338 della presente Convenzione relative alle procure si applicano alle succitate
-conferenze.
-
-12.10 Questioni di competenza
-
-12.11 Ritiro e nuova presentazione di una mozione
-
-13. Diritto di voto
-
-41
-
-0.784.02
-
-Telecomunicazioni
-
-14. Votazione
-14.1 Definizione di maggioranza
-410
-
-(1) La maggioranza è costituita da oltre la metà delle delegazioni presenti e votanti.
-
-411
-
-(2) Le astensioni non sono prese in considerazione nel calcolo dei voti necessari per
-rappresentare la maggioranza.
-
-412
-
-(3) In caso di uguaglianza di voti, la proposta o l’emendamento è considerato
-respinto.
-
-413
-
-(4) Ai fini del presente regolamento si considera come «delegazione presente e
-votante» ogni delegazione che si pronuncia a favore o a sfavore di una proposta.
-14.2 Non-partecipazione al voto
-
-414
-
-Le delegazioni presenti che non partecipano ad un determinato voto, che dichiarano
-espressamente di non volervi partecipare, non sono considerate assenti dal punto di
-vista della determinazione del quorum ai sensi del numero 385 della presente Convenzione, né come essendosi astenute dal punto di vista dell’applicazione delle
-disposizioni del numero 416 in appresso.
-14.3 Maggioranza speciale
-
-415
-
-Per quanto riguarda l’ammissione di nuovi Membri dell’Unione, la maggioranza
-richiesta è fissata all’articolo 2 della Costituzione.
-14.4 Oltre il 50 per cento di astensioni
-
-416
-
-Quando il numero delle astensioni supera la metà del numero dei voti espressi
-(a favore, a sfavore, astensioni), l’esame dell’argomento in discussione è rinviato ad
-una seduta successiva durante la quale le astensioni non saranno più considerate.
-14.5 Procedure di voto
-
-417
-
-(1) Le procedure di voto sono le seguenti:
-
-418
-
-a)
-
-a mano alzata, come regola generale, a meno che non sia richiesta una votazione per chiamata nominale secondo la procedura b) o una votazione a
-scrutinio segreto secondo la procedura c);
-
-419
-
-b)
-
-per chiamata nominale nell’ordine alfabetico francese dei nomi dei Membri
-presenti ed abilitati a votare:
-1. se almeno due delegazioni, presenti ed abilitate a votare, lo chiedono
-prima dell’inizio della votazione a meno che non sia stata richiesta una
-votazione a scrutinio segreto secondo la procedura c), oppure
-2. se da una votazione secondo la procedura a) non emerge chiaramente
-una maggioranza;
-
-c)
-
-a scrutinio segreto, se almeno cinque delle delegazioni presenti ed abilitate a
-votare lo chiedono prima dell’inizio della votazione.
-
-420
-421
-422
-423
-
-(2) Prima di far procedere alla votazione, il presidente esamina ogni richiesta concernente il modo con cui tale votazione sarà effettuata, poi annuncia ufficialmente la
-procedura di voto che sarà applicata e l’argomento messo ai voti. Dichiara poi che la
-votazione è iniziata e, quando quest’ultima è terminata, ne proclama i risultati.
-42
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-0.784.02
-
-424
-
-(3) In caso di votazione a scrutinio segreto, il segretariato adotta immediatamente le
-disposizioni atte ad assicurare il segreto dello scrutinio.
-
-425
-
-(4) Se è disponibile un sistema elettronico adeguato, e se la conferenza decide in tal
-modo, la votazione può essere effettuata per mezzo di un sistema elettronico.
-14.6 Divieto d’interrompere una votazione quando è iniziata
-
-426
-
-427
-
-Quando la votazione è iniziata, nessuna delegazione può interromperla, salvo se si
-tratta di una mozione d’ordine relativa allo svolgimento della votazione. Tale
-mozione d’ordine non può includere una proposta che comporti una modifica della
-votazione in corso o una modifica riguardo al merito della questione messa ai voti.
-La votazione ha inizio con la dichiarazione del presidente indicante che la votazione
-è iniziata e termina con la dichiarazione del presidente che proclama i risultati.
-14.7 Spiegazione del voto
 Il presidente dà la parola alle delegazioni che desiderano spiegare il loro voto successivamente al voto stesso.
-14.8 Voto di una proposta in parti
 
-428
+#### 14.8  Voto di una proposta in parti
 
-(1) Se l’autore di una proposta lo richiede, oppure se l’assemblea lo ritiene opportuno, o se il presidente, con l’approvazione dell’autore, lo propone, questa proposta è
-suddivisa e le sue svariate parti sono messe ai voti separatamente. Le parti della
-proposta che sono state adottate sono poi messe ai voti come un tutto unico.
+<sup>(1)</sup> Se l’autore di una proposta lo richiede, oppure se l’assemblea lo ritiene opportuno, o se il presidente, con l’approvazione dell’autore, lo propone, questa proposta è suddivisa e le sue svariate parti sono messe ai voti separatamente. Le parti della proposta che sono state adottate sono poi messe ai voti come un tutto unico.
 
-429
+<sup>(2)</sup> Se tutte le parti di una proposta sono respinte, la proposta stessa è considerata respinta.
 
-(2) Se tutte le parti di una proposta sono respinte, la proposta stessa è considerata
-respinta.
-14.9 Ordine di volo delle proposte relative ad una stessa questione
+#### 14.9  Ordine di volo delle proposte relative ad una stessa questione
 
-430
+<sup>(1)</sup> Se la stessa questione è oggetto di varie proposte, queste sono messe ai voti nell’ordine in cui sono state presentate a meno che l’assemblea non decida diversamente.
 
-(1) Se la stessa questione è oggetto di varie proposte, queste sono messe ai voti
-nell’ordine in cui sono state presentate a meno che l’assemblea non decida diversamente.
+<sup>(2)</sup> Dopo ogni voto, l’assemblea decide se sia il caso o meno di mettere ai voti la proposta successiva.
 
-431
+#### 14.10  Emendamenti
 
-(2) Dopo ogni voto, l’assemblea decide se sia il caso o meno di mettere ai voti la
-proposta successiva.
-14.10 Emendamenti
+<sup>(1)</sup> Si considera come emendamento ogni proposta di modifica che comporta unicamente una soppressione, un’aggiunta ad una parte della proposta originale o la revisione di una parte di questa proposta.
 
-432
+<sup>(2)</sup> Ogni emendamento ad una proposta che è accettata dalla delegazione che presenta questa proposta è subito incorporato al testo originale della proposta.
 
-(1) Si considera come emendamento ogni proposta di modifica che comporta unicamente una soppressione, un’aggiunta ad una parte della proposta originale o la
-revisione di una parte di questa proposta.
+<sup>(3)</sup> Nessuna proposta di modifica è considerata come un emendamento se l’assemblea ritiene che è incompatibile con la proposta iniziale.
 
-433
+#### 14.11  Votazioni sugli emendamenti
 
-(2) Ogni emendamento ad una proposta che è accettata dalla delegazione che presenta questa proposta è subito incorporato al testo originale della proposta.
+<sup>(1)</sup> Se una proposta è oggetto di un emendamento, tale emendamento è messo ai voti in primo luogo.
 
-434
+<sup>(2)</sup> Se una proposta è oggetto di più emendamenti, quello che si discosta maggiormente dal testo originale è messo ai voti in primo luogo. Se questo emendamento non raccoglie la maggioranza dei voti, l’emendamento tra quelli che rimangono, e che si discosta maggiormente dal testo originale, è quindi messo ai voti e così via fino a quando uno degli emendamenti non abbia raccolto la maggioranza dei voti; se tutti gli emendamenti proposti sono stati esaminati senza che nessuno di loro abbia raccolto una maggioranza, la proposta originale non emendata viene messa ai voti.
 
-(3) Nessuna proposta di modifica è considerata come un emendamento se l’assemblea ritiene che è incompatibile con la proposta iniziale.
+<sup>(3)</sup> Se uno o più emendamenti è adottato, la proposta così modificata viene in seguito messa ai voti.
 
-435
+#### 14.12  Nuova votazione
 
-(1) Se una proposta è oggetto di un emendamento, tale emendamento è messo ai
-voti in primo luogo.
+<sup>(1)</sup> Trattandosi di commissioni, sotto‑commissioni e di gruppi di lavoro di una conferenza o di una riunione, una proposta, parte di una proposta o un emendamento che sono già stati oggetto di una decisione a seguito di un voto in una delle commissioni o sotto‑commissioni o in uno dei gruppi di lavoro, non possono essere rimesse ai voti nella stessa commissione o sotto‑commissione o nello stesso gruppo di lavoro. Questa disposizione si applica a prescindere dalla procedura di voto prescelta.
 
-14.11 Votazioni sugli emendamenti
+<sup>(2)</sup>
 
-43
+Trattandosi di sedute plenarie, una proposta, parte di una proposta o un emendamento non devono essere rimessi ai voti, a meno che non siano soddisfatte le due condizioni in appresso:
 
-0.784.02
+- a) la maggioranza dei Membri abilitati ne abbia fatto richiesta;
+- b) la domanda di ripetere la votazione venga effettuata almeno un giorno intero dopo la votazione.
 
-Telecomunicazioni
+<sup>15.</sup> Svolgimento dei dibattiti e procedure di voto in commissioni e sotto‑commissioni
 
-436
+<sup>1.</sup> I presidenti delle commissioni e sotto‑commissioni hanno competenze analoghe a quelle conferite al presidente della conferenza dalla sezione 3 del presente Regolamento interno.
 
-(2) Se una proposta è oggetto di più emendamenti, quello che si discosta maggiormente dal testo originale è messo ai voti in primo luogo. Se questo emendamento
-non raccoglie la maggioranza dei voti, l’emendamento tra quelli che rimangono, e
-che si discosta maggiormente dal testo originale, è quindi messo ai voti e così via
-fino a quando uno degli emendamenti non abbia raccolto la maggioranza dei voti; se
-tutti gli emendamenti proposti sono stati esaminati senza che nessuno di loro abbia
-raccolto una maggioranza, la proposta originale non emendata viene messa ai voti.
+<sup>2.</sup> Le disposizioni di cui alla sezione 12 del presente regolamento interno per lo svolgimento dei dibattiti in seduta plenaria sono applicabili ai dibattiti delle commissioni o sotto‑commissioni, salvo in materia di quorum.
 
-437
+<sup>3.</sup> Le disposizioni di cui alla sezione 14 del presente regolamento interno sono applicabili alle votazioni nelle commissioni o sotto‑commissioni.
 
-(3) Se uno o più emendamenti è adottato, la proposta così modificata viene in
-seguito messa ai voti.
+<sup>16.</sup> Riserve
 
-438
+<sup>1.</sup> In linea di massima, le delegazioni che non riescono a far accettare il loro punto di vista alle altre delegazioni devono sforzarsi, nella misura del possibile, di aderire all’opinione della maggioranza.
 
-(1) Trattandosi di commissioni, sotto-commissioni e di gruppi di lavoro di una
-conferenza o di una riunione, una proposta, parte di una proposta o un emendamento
-che sono già stati oggetto di una decisione a seguito di un voto in una delle commissioni o sotto-commissioni o in uno dei gruppi di lavoro, non possono essere rimesse
-ai voti nella stessa commissione o sotto-commissione o nello stesso gruppo di lavoro. Questa disposizione si applica a prescindere dalla procedura di voto prescelta.
+<sup>2.</sup> Tuttavia, qualora sembri ad una delegazione che una decisione è di natura tale da impedire al suo governo di aderire agli emendamenti alla Costituzione o alla presente Convenzione o alla revisione dei Regolamenti amministrativi, questa delegazione può formulare riserve a titolo provvisorio o definitivo nei confronti di tale decisione; tali riserve possono essere formulate da una delegazione a nome di un Membro che non partecipa alla conferenza ma che ha consegnato una procura a detta delegazione per firmare gli Atti finali in conformità con le disposizioni dell’articolo 31 della presente Convenzione.
 
-439
+<sup>17.</sup> Processi verbali delle sedute plenarie
 
-(2) Trattandosi di sedute plenarie, una proposta, parte di una proposta o un emendamento non devono essere rimessi ai voti, a meno che non siano soddisfatte le due
-condizioni in appresso:
+<sup>1.</sup> I processi‑verbali delle sedute plenarie sono stabiliti dal segretariato della conferenza che provvede a distribuirli alle delegazioni il prima possibile ed in ogni caso non oltre 5 giorni lavorativi successivamente ad ogni seduta.
 
-14.12 Nuova votazione
+<sup>2.</sup> Dopo che i processi verbali sono stati distribuiti, le delegazioni possono depositare per iscritto presso il segretariato della conferenza, il più rapidamente possibile, le correzioni che ritengono giustificate, nonché, se del caso, modifiche orali durante la seduta nel corso della quale processi verbali sono approvati.
 
-440
+- 3. (1) In regola generale, i processi verbali contengono solo le proposte e le conclusioni, assieme ai principali argomenti sui quali sono basati, redatte nella maniera più concisa possibile.
+- (2) Tuttavia, ogni delegazione ha diritto di chiedere l’inserimento analitico o in extenso di ogni dichiarazione da essa formulata durante i dibattiti. In questo caso essa deve in linea di massima annunciarlo all’inizio del suo intervento, in vista di agevolare il compito dei relatori. Deve inoltre fornire, essa stessa, il testo al segretariato della conferenza nelle due ore che seguono la fine della seduta.
 
-a)
+<sup>4.</sup> In ogni caso, la facoltà concessa al numero 450 di cui sopra per quanto riguarda l’inserimento delle dichiarazioni deve essere usata con discrezione.
 
-la maggioranza dei Membri abilitati ne abbia fatto richiesta;
+<sup>18.</sup> Resoconti e rapporti delle commissioni e sotto‑commissioni
 
-441
+- 1. (1) I dibattiti delle commissioni e sotto‑commissioni sono riassunti, seduta per seduta, in resoconti stabiliti dal segretariato della conferenza e distribuiti alle delegazioni non oltre 5 giorni lavorativi dopo ciascuna seduta. I resoconti mettono in risalto i punti essenziali del dibattito, le varie opinioni di cui conviene prendere nota, nonché le proposte e conclusioni che emergono dall’insieme.
+- (2) Tuttavia, ogni delegazione ha anche il diritto di avvalersi della facoltà di cui al numero 450 precedente.
+- (3) In ogni caso occorre avvalersi solo con discrezione della facoltà concessa al numero 453 di cui sopra.
 
-b)
+<sup>2.</sup> Le commissioni e sotto‑commissioni possono elaborare i rapporti parziali che ritengono necessari e, qualora le circostanze lo giustifichino, possono, alla fine dei loro lavori, presentare un rapporto finale nel quale riepilogano in forma concisa le proposte e le conclusioni che risultano dagli studi loro affidati.
 
-la domanda di ripetere la votazione venga effettuata almeno un giorno intero
-dopo la votazione.
+<sup>19.</sup> Approvazione dei processi‑verbali, resoconti e rapporti
 
-15. Svolgimento dei dibattiti e procedure di voto in commissioni
-e sotto-commissioni
-442
+- 1. (1) In linea di massima, all’inizio di ciascuna seduta plenaria o di ciascuna seduta di commissione o di sottocommissioni, il presidente chiede se le delegazioni hanno osservazioni da formulare in merito al processo verbale, o, se si tratta di una commissione o sotto‑commissione, al resoconto della seduta precedente. Tali processi verbali o resoconti sono considerati come approvati se nessuna correzione è stata comunicata al segretariato o se nessuna opposizione è manifestata a voce. Nel caso contrario, vengono apportate al processo-verbale o al resoconto le correzioni necessarie.
+- (2) Ogni rapporto parziale o finale deve essere approvato dalla commissione o sotto‑commissione interessata.
+- 2. (1) I processi‑verbali delle ultime sessioni plenarie sono esaminati ed approvati dal presidente.
+- (2) I resoconti delle ultime sedute di una commissione o sotto‑commissione <br> sono esaminati ed approvati dal presidente di questa commissione o sottocommissione.
 
-1. I presidenti delle commissioni e sotto-commissioni hanno competenze analoghe a
-quelle conferite al presidente della conferenza dalla sezione 3 del presente Regolamento interno.
+<sup>20.</sup> Numerazione
 
-443
+<sup>1.</sup> I numeri dei capitoli, articoli e paragrafi dei testi sottoposti a revisione sono conservati fino alla prima lettura in seduta plenaria. I testi aggiunti riportano provvisoriamente il numero dell’ultimo paragrafo precedente del testo primitivo, cui si aggiunge «A», «B» ecc.
 
-2. Le disposizioni di cui alla sezione 12 del presente regolamento interno per lo
-svolgimento dei dibattiti in seduta plenaria sono applicabili ai dibattiti delle commissioni o sotto-commissioni, salvo in materia di quorum.
+<sup>2.</sup> La numerazione definitiva dei capitoli, articoli e paragrafi è di regola affidata alla commissione di redazione dopo la loro approvazione in prima lettura, ma può anche essere affidata al Segretario generale in base ad una decisione adottata in seduta plenaria.
 
-444
+<sup>21.</sup> Approvazione definitiva
 
-3. Le disposizioni di cui alla sezione 14 del presente regolamento interno sono
-applicabili alle votazioni nelle commissioni o sotto-commissioni.
-16. Riserve
+I testi degli Atti finali di una Conferenza di plenipotenziari, di una conferenza delle radiocomunicazioni o di una conferenza mondiale delle telecomunicazioni internazionali sono considerati come definitivi se sono approvati in seconda lettura dalla seduta plenaria.
 
-445
+<sup>22.</sup> Firma
 
-1. In linea di massima, le delegazioni che non riescono a far accettare il loro punto
-di vista alle altre delegazioni devono sforzarsi, nella misura del possibile, di aderire
-all’opinione della maggioranza.
+I testi degli Atti finali approvati dalle conferenze di cui al numero 462 precedente sono sottoposti alla firma dei delegati muniti dei poteri definiti all’articolo 31 della presente Convenzione, secondo l’ordine alfabetico dei nomi dei Membri in francese.
 
-44
+<sup>23.</sup> Rapporti con la stampa ed il pubblico
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>1.</sup> I comunicati ufficiali sui lavori della conferenza possono essere trasmessi alla stampa solo con l’autorizzazione del presidente della conferenza.
 
-0.784.02
+<sup>2.</sup> Nella misura in cui ciò sia possibile in pratica, la stampa ed il pubblico possono assistere alle conferenze in conformità con le direttive approvate alla riunione dei capi delegazione di cui al numero 342 di cui sopra ed alle disposizioni pratiche adottate dal Segretario generale. La presenza della stampa e del pubblico non deve in alcun caso disturbare l’ordinato svolgimento dei lavori di una seduta.
 
-446
+<sup>3.</sup> Le altre riunioni dell’Unione non sono aperte alla stampa ed al pubblico, salvo se i partecipanti alla riunione in questione decidono diversamente.
 
-2. Tuttavia, qualora sembri ad una delegazione che una decisione è di natura tale da
-impedire al suo governo di aderire agli emendamenti alla Costituzione o alla presente Convenzione o alla revisione dei Regolamenti amministrativi, questa delegazione
-può formulare riserve a titolo provvisorio o definitivo nei confronti di tale decisione;
-tali riserve possono essere formulate da una delegazione a nome di un Membro che
-non partecipa alla conferenza ma che ha consegnato una procura a detta delegazione
-per firmare gli Atti finali in conformità con le disposizioni dell’articolo 31 della
-presente Convenzione.
+<sup>24.</sup> Franchigia
 
-447
+Durante la durata della conferenza, i membri delle delegazioni, i rappresentanti dei Membri del Consiglio, i membri del Comitato del Regolamento delle radiocomunicazioni, gli altri funzionari del Segretariato generale e dei Settori dell’Unione che assistono alla conferenza ed il personale del segretariato dell’Unione distaccato presso la conferenza hanno diritto alla franchigia postale, alla franchigia dei telegrammi nonché alla franchigia telefonica e telex nella misura in cui il governo ospite abbia potuto stipulare intese a tale riguardo con gli altri governi e con le gestioni riconosciute interessate.
 
-1. I processi-verbali delle sedute plenarie sono stabiliti dal segretariato della conferenza che provvede a distribuirli alle delegazioni il prima possibile ed in ogni caso
-non oltre 5 giorni lavorativi successivamente ad ogni seduta.
+# Capitolo IV: Altre disposizioni
 
-448
+## 468
 
-2. Dopo che i processi verbali sono stati distribuiti, le delegazioni possono depositare per iscritto presso il segretariato della conferenza, il più rapidamente possibile, le
-correzioni che ritengono giustificate, nonché, se del caso, modifiche orali durante la
-seduta nel corso della quale processi verbali sono approvati.
+## 469
 
-449
+## 470
 
-3. (1) In regola generale, i processi verbali contengono solo le proposte e le
-conclusioni, assieme ai principali argomenti sui quali sono basati, redatte
-nella maniera più concisa possibile.
+## 471
 
-450
+## 472
 
-(2) Tuttavia, ogni delegazione ha diritto di chiedere l’inserimento analitico o in
-extenso di ogni dichiarazione da essa formulata durante i dibattiti. In questo
-caso essa deve in linea di massima annunciarlo all’inizio del suo intervento,
-in vista di agevolare il compito dei relatori. Deve inoltre fornire, essa stessa,
-il testo al segretariato della conferenza nelle due ore che seguono la fine
-della seduta.
+## 473
 
-451
+## 474
 
-4. In ogni caso, la facoltà concessa al numero 450 di cui sopra per quanto riguarda
-l’inserimento delle dichiarazioni deve essere usata con discrezione.
+## 475
 
-17. Processi verbali delle sedute plenarie
+## 476
 
-18. Resoconti e rapporti delle commissioni e sotto-commissioni
-452
+## 477
 
-1. (1) I dibattiti delle commissioni e sotto-commissioni sono riassunti, seduta per
-seduta, in resoconti stabiliti dal segretariato della conferenza e distribuiti alle
-delegazioni non oltre 5 giorni lavorativi dopo ciascuna seduta. I resoconti
-mettono in risalto i punti essenziali del dibattito, le varie opinioni di cui conviene prendere nota, nonché le proposte e conclusioni che emergono
-dall’insieme.
+## 478
 
-453
+## 479
 
-(2) Tuttavia, ogni delegazione ha anche il diritto di avvalersi della facoltà di cui
-al numero 450 precedente.
+## 480
 
-454
+## 481
 
-(3) In ogni caso occorre avvalersi solo con discrezione della facoltà concessa al
-numero 453 di cui sopra.
+## 482
 
-455
+## 483
 
-2. Le commissioni e sotto-commissioni possono elaborare i rapporti parziali che
-ritengono necessari e, qualora le circostanze lo giustifichino, possono, alla fine dei
-loro lavori, presentare un rapporto finale nel quale riepilogano in forma concisa le
-proposte e le conclusioni che risultano dagli studi loro affidati.
-45
+## 484
 
-0.784.02
+## 485
 
-Telecomunicazioni
+## 486
 
-19. Approvazione dei processi-verbali, resoconti e rapporti
-456
+## 487
 
-1. (1) In linea di massima, all’inizio di ciascuna seduta plenaria o di ciascuna
-seduta di commissione o di sottocommissioni, il presidente chiede se le
-delegazioni hanno osservazioni da formulare in merito al processo verbale,
-o, se si tratta di una commissione o sotto-commissione, al resoconto della
-seduta precedente. Tali processi verbali o resoconti sono considerati come
-approvati se nessuna correzione è stata comunicata al segretariato o se nessuna opposizione è manifestata a voce. Nel caso contrario, vengono apportate al processo-verbale o al resoconto le correzioni necessarie.
+###### Art. 33 Finanze
 
-457
+- 1. (1) La scala secondo la quale ciascun Membro sceglie la sua classe di contribuzione, in conformità con le disposizioni pertinenti dell’articolo 28 della Costituzione, è la seguente:
 
-(2) Ogni rapporto parziale o finale deve essere approvato dalla commissione o
-sotto-commissione interessata.
+classe di 40 unità
 
-458
+classe di 35 unità
 
-2. (1) I processi-verbali delle ultime sessioni plenarie sono esaminati ed approvati
-dal presidente.
+classe di 30 unità
 
-459
+classe di 28 unità
 
-(2) I resoconti delle ultime sedute di una commissione o sotto-commissione
-sono esaminati ed approvati dal presidente di questa commissione o sottocommissione.
+classe di 25 unità
 
-460
+classe di 23 unità
 
-1. I numeri dei capitoli, articoli e paragrafi dei testi sottoposti a revisione sono
-conservati fino alla prima lettura in seduta plenaria. I testi aggiunti riportano provvisoriamente il numero dell’ultimo paragrafo precedente del testo primitivo, cui si
-aggiunge «A», «B» ecc.
+classe di 20 unità
 
-461
+classe di 18 unità
 
-2. La numerazione definitiva dei capitoli, articoli e paragrafi è di regola affidata alla
-commissione di redazione dopo la loro approvazione in prima lettura, ma può anche
-essere affidata al Segretario generale in base ad una decisione adottata in seduta
-plenaria.
+classe di 15 unità
 
-20. Numerazione
+classe di 13 unità
 
-21. Approvazione definitiva
-462
+classe di 10 unità
 
-I testi degli Atti finali di una Conferenza di plenipotenziari, di una conferenza delle
-radiocomunicazioni o di una conferenza mondiale delle telecomunicazioni internazionali sono considerati come definitivi se sono approvati in seconda lettura dalla
-seduta plenaria.
+classe di   8 unità
 
-463
+classe di   5 unità
 
-I testi degli Atti finali approvati dalle conferenze di cui al numero 462 precedente
-sono sottoposti alla firma dei delegati muniti dei poteri definiti all’articolo 31 della
-presente Convenzione, secondo l’ordine alfabetico dei nomi dei Membri in francese.
+classe di 4 unità
 
-464
+classe di 3 unità
 
-1. I comunicati ufficiali sui lavori della conferenza possono essere trasmessi alla
-stampa solo con l’autorizzazione del presidente della conferenza.
+classe di 2 unità
 
-22. Firma
+classe di 1½ unità
 
-23. Rapporti con la stampa ed il pubblico
+classe di 1 unità
 
-46
+classe di ½ unità
 
-Unione internazionale delle telecomunicazioni – Conv.
+classe di ¼ unità
 
-0.784.02
+classe di <sup>1</sup>/<sub>8</sub> unità*
 
-465
+classe di <sup>1</sup>/<sub>16</sub> unità*
 
-2. Nella misura in cui ciò sia possibile in pratica, la stampa ed il pubblico possono
-assistere alle conferenze in conformità con le direttive approvate alla riunione dei
-capi delegazione di cui al numero 342 di cui sopra ed alle disposizioni pratiche
-adottate dal Segretario generale. La presenza della stampa e del pubblico non deve
-in alcun caso disturbare l’ordinato svolgimento dei lavori di una seduta.
+- [tab] *  Per i Paesi meno avanzati come recensiti dall’Organizzazione delle Nazioni Unite e da altri Membri determinati dal Consigli.
+- (2) Oltre alle classi di contribuzione menzionate al numero 468 di cui sopra, ogni Membro può scegliere un numero di unità contributive superiore a 40.
+- (3) Il Segretario generale notifica a tutti i Membri dell’Unione la decisione di ciascun Membro per quanto riguarda la classe di contribuzione prescelta.
+- (4) I Membri possono in ogni tempo scegliere una classe di contribuzione superiore a quella che avevano adottato prima.
+- 2. (1) Ogni nuovo Membro paga, per l’anno della sua adesione, un contributo calcolato a decorrere dal primo giorno del mese dell’adesione.
+- (2) In caso di denuncia della Costituzione e della presente Convenzione da parte di un Membro, il contributo va pagato fino all’ultimo giorno del mese in cui la denuncia entra in vigore.
 
-466
+<sup>3.</sup> Le somme dovute maturano interessi a decorrere dall’inizio di ciascun anno finanziario dell’Unione. Questo interesse è stabilito ad un tasso del 3% (3 per cento) annuo per i primi sei mesi ed al tasso dei 6% (6 per cento) annuo a decorrere dall’inizio del settimo mese.
 
-3. Le altre riunioni dell’Unione non sono aperte alla stampa ed al pubblico, salvo se
-i partecipanti alla riunione in questione decidono diversamente.
-24. Franchigia
+<sup>4.</sup> Le seguenti disposizioni si applicano ai contributi delle organizzazioni di cui ai numeri 259 a 262 ed agli enti ammessi a partecipare alle attività dell’Unione secondo le disposizioni dell’articolo 19 della presente Convenzione.
 
-467
+<sup>5.</sup> Le organizzazioni di cui ai numeri 259 a 262 della presente Convenzione e di altre organizzazioni internazionali che partecipano ad una Conferenza di plenipotenziari, ad un Settore dell’Unione o ad una conferenza mondiale delle telecomunicazioni internazionali contribuiscono alle spese di questa conferenza o di questo Settore secondo i numeri 479 a 481 di cui sopra, a seconda dei casi, salvo se sono stati esonerati dal Consiglio con riserva di reciprocità.
 
-Durante la durata della conferenza, i membri delle delegazioni, i rappresentanti dei
-Membri del Consiglio, i membri del Comitato del Regolamento delle radiocomunicazioni, gli altri funzionari del Segretariato generale e dei Settori dell’Unione che
-assistono alla conferenza ed il personale del segretariato dell’Unione distaccato
-presso la conferenza hanno diritto alla franchigia postale, alla franchigia dei telegrammi nonché alla franchigia telefonica e telex nella misura in cui il governo ospite
-abbia potuto stipulare intese a tale riguardo con gli altri governi e con le gestioni
-riconosciute interessate.
+<sup>6.</sup> Ogni ente o organizzazione che figura nelle liste menzionate al numero 237 della presente Convenzione contribuisce alle spese del Settore in conformità con i numeri 479 e 480 in appresso.
 
-Capitolo IV
-Altre disposizioni
-Art. 33
+<sup>7.</sup> Ogni ente od organizzazione che figura nelle liste di cui al numero 237 della presente Convenzione, che partecipa ad una conferenza delle radiocomunicazioni, ad una conferenza mondiale delle telecomunicazioni internazionali o ad una conferenza o ad un’assemblea di un Settore di cui non è membro, contribuisce alle spese di questa conferenza o di quest’assemblea secondo i numeri 479 e 481 in appresso.
 
-Finanze
+<sup>8.</sup> I contributi menzionati ai numeri 476, 477 e 478 sono basati sulla libera scelta di una classe di contribuzione nella scala che figura al numero 468 di cui sopra, ad esclusione delle classi di ¼, di 1/8 e di 1/16 di unità riservate ai Membri dell’Unione (tale esclusione non si applica al Settore di sviluppo delle telecomunicazioni); la classe prescelta è comunicata al Segretario generale; l’ente o l’organizzazione interessato può in qualunque momento scegliere una classe contributiva superiore a quella adottata in precedenza.
 
-468
+<sup>9.</sup> L’importo della contribuzione per unità a carico di ciascun Settore interessato è stabilito ad 1/5 dell’unità contributiva dei Membri dell’Unione. Tali contributi sono considerati come proventi dell’Unione e maturano interessi in conformità con le disposizioni del numero 474 di cui sopra.
 
-1. (1) La scala secondo la quale ciascun Membro sceglie la sua classe di contribuzione, in conformità con le disposizioni pertinenti dell’articolo 28 della Costituzione, è la seguente:
-– classe di 40 unità,
-– classe di 4 unità,
-– classe di 35 unità,
-– classe di 3 unità,
-– classe di 30 unità,
-– classe di 2 unità,
-– classe di 28 unità,
-– classe di 1½ unità,
-– classe di 25 unità,
-– classe di 1 unità,
-– classe di 23 unità,
-– classe di ½ unità,
-– classe di 20 unità,
-– classe di ¼ unità,
-– classe di 18 unità,
-– classe di 1/8 unità*,
-– classe di 15 unità,
-– classe di 1/16 unità*.
-* Per i Paesi meno avanzati come recensiti
-– classe di 13 unità,
-dall’Organizzazione delle Nazioni Unite e da
-– classe di 10 unità,
-altri Membri determinati dal Consiglio.
-– classe di 8 unità,
-– classe di 5 unità,
+<sup>10.</sup> L’importo del contributo per unità alle spese di una conferenza o di un’assemblea è stabilito dividendo l’importo totale del bilancio della conferenza o dell’assemblea in questione per il numero totale di unità versate dai Membri a titolo del loro contributo alle spese dell’Unione. I contributi sono considerati come proventi dell’Unione. Essi maturano interessi a partire dal sessantesimo giorno che segue l’invio delle fatture, ai tassi fissati al numero 474 di cui sopra.
 
-469
+<sup>11.</sup> La riduzione del numero di unità contributive è possibile solo in conformità con i principi enunciati nelle disposizioni pertinenti dell’articolo 28 della Costituzione.
 
-(2) Oltre alle classi di contribuzione menzionate al numero 468 di cui sopra,
-ogni Membro può scegliere un numero di unità contributive superiore a 40.
+<sup>12.</sup> In caso di denuncia della partecipazione ai lavori di un Settore, o qualora sia posta fine a tale partecipazione (vedere il numero 240 della presente Convenzione), il contributo deve essere pagato fino all’ultimo giorno del mese in cui la denuncia entra in vigore, o del mese in cui viene posta fine alla partecipazione.
 
-470
+<sup>13.</sup> Il prezzo di vendita delle pubblicazioni è determinato dal Segretario generale, in base alla preoccupazione di coprire, in linea di massima, le spese di stampa e di distribuzione.
 
-(3) Il Segretario generale notifica a tutti i Membri dell’Unione la decisione di
-ciascun Membro per quanto riguarda la classe di contribuzione prescelta.
+<sup>14.</sup> L’Unione mantiene un fondo di riserva che costituisce un capitale di rotazione tale da consentire di far fronte alle spese essenziali e di mantenere riserve in contanti sufficienti per evitare, nella misura del possibile, di dover ricorrere a prestiti. Il Consiglio stabilisce annualmente l’importo dei fondi di riserva in funzione delle esigenze previste. Alla fine di ciascun esercizio biennale, tutti i crediti iscritti nel bilancio preventivo, che non sono stati spesi o impegnati, sono collocati nel fondo di riserva. Gli altri dettagli relativi a questi fondi di riserva sono descritti nel Regolamento finanziario.
 
-47
+- [tab] 15.  (1)  In accordo con il Comitato di coordinamento, il Segretario generale può accettare contributi volontari in contanti o in natura, con riserva che le condizioni applicabili a tali contributi siano conformi, se del caso, all’oggetto ed ai programmi dell’Unione nonché al Regolamento finanziario, il quale dovrà contenere disposizioni speciali relative all’accettazione ed all’impiego di tali contributi volontari.
+- (2) Il Segretario generale rende conto di tali contributi volontari al Consiglio nel rapporto di gestione finanziaria ed in un documento che indica brevemente l’origine e l’utilizazzione prevista di ciascuno di questi contributi ed il seguito che è stato dato loro.
 
-0.784.02
+## 488
 
-Telecomunicazioni
+## 489
 
-471
+###### Art. 34 Responsabilità finanziarie delle conferenze
 
-(4) I Membri possono in ogni tempo scegliere una classe di contribuzione superiore a quella che avevano adottato prima.
+<sup>1.</sup> Prima di adottare proposte o prima di prendere decisioni aventi incidenze finanziarie, le conferenze dell’Unione tengono conto di tutte le disposizioni di bilancio dell’Unione in vista di assicurare che esse non comportino spese superiori ai crediti che il Consiglio è abilitato ad autorizzare.
 
-472
+<sup>2.</sup> Non è dato seguito ad alcuna decisione di una conferenza che abbia come conseguenza un aumento diretto o indiretto delle spese oltre ai crediti che il Consiglio è abilitato ad autorizzare.
 
-2. (1) Ogni nuovo Membro paga, per l’anno della sua adesione, un contributo
-calcolato a decorrere dal primo giorno del mese dell’adesione.
+## 490
 
-473
+## 491
 
-(2) In caso di denuncia della Costituzione e della presente Convenzione da parte
-di un Membro, il contributo va pagato fino all’ultimo giorno del mese in cui
-la denuncia entra in vigore.
+## 492
 
-474
+## 493
 
-3. Le somme dovute maturano interessi a decorrere dall’inizio di ciascun anno
-finanziario dell’Unione. Questo interesse è stabilito ad un tasso del 3% (3 per cento)
-annuo per i primi sei mesi ed al tasso dei 6% (6 per cento) annuo a decorrere
-dall’inizio del settimo mese.
+## 494
 
-475
+## 495
 
-4. Le seguenti disposizioni si applicano ai contributi delle organizzazioni di cui ai
-numeri 259 a 262 ed agli enti ammessi a partecipare alle attività dell’Unione secondo le disposizioni dell’articolo 19 della presente Convenzione.
+###### Art. 35 Lingue
 
-476
+- 1. (1)
+  Durante le conferenze e le riunioni dell’Unione, possono essere utilizzate lingue diverse da quelle indicate nelle norme pertinenti dell’articolo 29 della Costituzione:
+  - a) qualora venga richiesto al Segretario generale o al direttore dell’Ufficio interessato di prevedere l’utilizzazione orale o scritta di una o più lingue supplementari, con riserva che le spese supplementari sostenute per via di questo fatto siano a carico dei Membri che hanno espresso tale richiesta o che l’hanno appoggiata;
+  - b) se una delegazione prende essa stessa i provvedimenti necessari per assicurare a sue spese la traduzione orale della propria lingua in una delle lingue indicate nella norma pertinente dell’articolo 29 della Costituzione.
+- (2) Nel caso previsto al numero 491 di cui sopra, il Segretario generale o il direttore dell’Ufficio interessato dà seguito a tale richiesta nella misura del possibile, dopo aver ottenuto dai Membri interessati l’assicurazione che le spese sostenute saranno da essi debitamente rimborsate all’Unione.
+- (3) Nel caso previsto al numero 492 di cui sopra, la delegazione interessata può inoltre, se lo desidera, assicurare a sue spese la traduzione orale nella propria lingua da una delle lingue indicate nella norma pertinente dell’articolo 29 della Costituzione.
 
-5.14 Le organizzazioni di cui ai numeri 259 a 262 della presente Convenzione e di
-altre organizzazioni internazionali che partecipano ad una Conferenza di plenipotenziari, ad un Settore dell’Unione o ad una conferenza mondiale delle telecomunicazioni internazionali contribuiscono alle spese di questa conferenza o di questo Settore secondo i numeri 479 a 481 di cui sopra, a seconda dei casi, salvo se sono stati
-esonerati dal Consiglio con riserva di reciprocità.
+<sup>2.</sup> Tutti i documenti in questione nelle norme pertinenti dell’articolo 29 della Costituzione possono essere pubblicati in una lingua diversa da quelle che vi sono specificate, a condizione che i Membri che chiedono tale pubblicazione s’impegnino a prendere a carico la totalità delle spese di traduzione e di pubblicazione sostenute.
 
-477
+# Capitolo V: Disposizioni varie relative alla gestione dei servizi di telecomunicazione
 
-6. Ogni ente o organizzazione che figura nelle liste menzionate al numero 237 della
-presente Convenzione contribuisce alle spese del Settore in conformità con i numeri
-479 e 480 in appresso.
+## 496
 
-478
-
-7. Ogni ente od organizzazione che figura nelle liste di cui al numero 237 della
-presente Convenzione, che partecipa ad una conferenza delle radiocomunicazioni, ad
-una conferenza mondiale delle telecomunicazioni internazionali o ad una conferenza
-o ad un’assemblea di un Settore di cui non è membro, contribuisce alle spese di
-questa conferenza o di quest’assemblea secondo i numeri 479 e 481 in appresso.
-
-479
-
-8. I contributi menzionati ai numeri 476, 477 e 478 sono basati sulla libera scelta di
-una classe di contribuzione nella scala che figura al numero 468 di cui sopra, ad
-esclusione delle classi di ¼, di 1/8 e di 1/16 di unità riservate ai Membri dell’Unione
-(tale esclusione non si applica al Settore di sviluppo delle telecomunicazioni); la
-classe prescelta è comunicata al Segretario generale; l’ente o l’organizzazione interessato può in qualunque momento scegliere una classe contributiva superiore a
-quella adottata in precedenza.
-
-480
-
-9. L’importo della contribuzione per unità a carico di ciascun Settore interessato è
-stabilito ad 1/5 dell’unità contributiva dei Membri dell’Unione. Tali contributi sono
-considerati come proventi dell’Unione e maturano interessi in conformità con le
-disposizioni del numero 474 di cui sopra.
-
-14
-
-48
-
-Numerazione dei par. 6-486 modificata a Kyoto nel 1994. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de
-l’Avenir 44, casella postale, 2501 Bienne.
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-0.784.02
-
-481
-
-10. L’importo del contributo per unità alle spese di una conferenza o di un’assemblea è stabilito dividendo l’importo totale del bilancio della conferenza o dell’assemblea in questione per il numero totale di unità versate dai Membri a titolo del
-loro contributo alle spese dell’Unione. I contributi sono considerati come proventi
-dell’Unione. Essi maturano interessi a partire dal sessantesimo giorno che segue
-l’invio delle fatture, ai tassi fissati al numero 474 di cui sopra.
-
-482
-
-11. La riduzione del numero di unità contributive è possibile solo in conformità con i
-principi enunciati nelle disposizioni pertinenti dell’articolo 28 della Costituzione.
-
-483
-
-12. In caso di denuncia della partecipazione ai lavori di un Settore, o qualora sia
-posta fine a tale partecipazione (vedere il numero 240 della presente Convenzione),
-il contributo deve essere pagato fino all’ultimo giorno del mese in cui la denuncia
-entra in vigore, o del mese in cui viene posta fine alla partecipazione.
-
-484
-
-13. Il prezzo di vendita delle pubblicazioni è determinato dal Segretario generale, in
-base alla preoccupazione di coprire, in linea di massima, le spese di stampa e di
-distribuzione.
-
-485
-
-14. L’Unione mantiene un fondo di riserva che costituisce un capitale di rotazione
-tale da consentire di far fronte alle spese essenziali e di mantenere riserve in contanti
-sufficienti per evitare, nella misura del possibile, di dover ricorrere a prestiti. Il
-Consiglio stabilisce annualmente l’importo dei fondi di riserva in funzione delle
-esigenze previste. Alla fine di ciascun esercizio biennale, tutti i crediti iscritti nel
-bilancio preventivo, che non sono stati spesi o impegnati, sono collocati nel fondo di
-riserva. Gli altri dettagli relativi a questi fondi di riserva sono descritti nel Regolamento finanziario.
-
-486
-
-15. (1) In accordo con il Comitato di coordinamento, il Segretario generale può
-accettare contributi volontari in contanti o in natura, con riserva che le condizioni applicabili a tali contributi siano conformi, se del caso, all’oggetto ed
-ai programmi dell’Unione nonché al Regolamento finanziario, il quale dovrà
-contenere disposizioni speciali relative all’accettazione ed all’impiego di tali
-contributi volontari.
-
-487
-
-(2) Il Segretario generale rende conto di tali contributi volontari al Consiglio nel
-rapporto di gestione finanziaria ed in un documento che indica brevemente
-l’origine e l’utilizazzione prevista di ciascuno di questi contributi ed il seguito che è stato dato loro.
-Art. 34
-
-Responsabilità finanziarie delle conferenze
-
-488
-
-1. Prima di adottare proposte o prima di prendere decisioni aventi incidenze finanziarie, le conferenze dell’Unione tengono conto di tutte le disposizioni di bilancio
-dell’Unione in vista di assicurare che esse non comportino spese superiori ai crediti
-che il Consiglio è abilitato ad autorizzare.
-
-489
-
-2. Non è dato seguito ad alcuna decisione di una conferenza che abbia come conseguenza un aumento diretto o indiretto delle spese oltre ai crediti che il Consiglio è
-abilitato ad autorizzare.
-
-49
-
-0.784.02
-Art. 35
-490
-491
-
-Telecomunicazioni
-
-Lingue
-
-1. (1) Durante le conferenze e le riunioni dell’Unione, possono essere utilizzate
-lingue diverse da quelle indicate nelle norme pertinenti dell’articolo 29 della
-Costituzione:
-a) qualora venga richiesto al Segretario generale o al direttore dell’Ufficio
-interessato di prevedere l’utilizzazione orale o scritta di una o più
-lingue supplementari, con riserva che le spese supplementari sostenute
-per via di questo fatto siano a carico dei Membri che hanno espresso
-tale richiesta o che l’hanno appoggiata;
-
-492
-
-b)
-
-se una delegazione prende essa stessa i provvedimenti necessari per
-assicurare a sue spese la traduzione orale della propria lingua in una
-delle lingue indicate nella norma pertinente dell’articolo 29 della Costituzione.
-
-493
-
-(2) Nel caso previsto al numero 491 di cui sopra, il Segretario generale o il direttore dell’Ufficio interessato dà seguito a tale richiesta nella misura del
-possibile, dopo aver ottenuto dai Membri interessati l’assicurazione che le
-spese sostenute saranno da essi debitamente rimborsate all’Unione.
-
-494
-
-(3) Nel caso previsto al numero 492 di cui sopra, la delegazione interessata può
-inoltre, se lo desidera, assicurare a sue spese la traduzione orale nella propria
-lingua da una delle lingue indicate nella norma pertinente dell’articolo 29
-della Costituzione.
-
-495
-
-2. Tutti i documenti in questione nelle norme pertinenti dell’articolo 29 della Costituzione possono essere pubblicati in una lingua diversa da quelle che vi sono specificate, a condizione che i Membri che chiedono tale pubblicazione s’impegnino a
-prendere a carico la totalità delle spese di traduzione e di pubblicazione sostenute.
-
-Capitolo V
-Disposizioni varie relative alla gestione
-dei servizi di telecomunicazione
-Art. 36
-496
+###### Art. 36 Tasse e franchigia
 
 Le disposizioni relative alle tasse di telecomunicazioni ed i vari casi in cui la franchigia è concessa sono stabiliti nei Regolamenti amministrativi,
-Art. 37
 
-497
+## 497
 
-Tasse e franchigia
+## 498
 
-Elaborazione e pagamento dei conti
+## 499
 
-1. I pagamenti dei conti internazionali sono considerati come transazioni correnti e
-sono effettuati in conformità con gli obblighi internazionali correnti dei Membri
-interessati, quando i loro governi hanno stipulato intese a tale riguardo. In mancanza
-di intese di tal genere o di accordi particolari conclusi alle condizioni previste
-all’articolo 42 della Costituzione, tali pagamenti di conti hanno luogo in conformità
-con le disposizioni dei Regolamenti amministrativi.
+###### Art. 37 Elaborazione e pagamento dei conti
 
-50
+<sup>1.</sup> I pagamenti dei conti internazionali sono considerati come transazioni correnti e sono effettuati in conformità con gli obblighi internazionali correnti dei Membri interessati, quando i loro governi hanno stipulato intese a tale riguardo. In mancanza di intese di tal genere o di accordi particolari conclusi alle condizioni previste all’articolo 42 della Costituzione, tali pagamenti di conti hanno luogo in conformità con le disposizioni dei Regolamenti amministrativi.
 
-Unione internazionale delle telecomunicazioni – Conv.
+<sup>2.</sup> Le amministrazioni dei Membri e le gestioni riconosciute che gestiscono servizi internazionali di telecomunicazione devono mettersi d’accordo sull’importo dei loro debiti e crediti.
 
-0.784.02
+<sup>3.</sup> I conti inerenti ai debiti e crediti di cui al numero 498 di cui sopra sono elaborati in base alle disposizioni dei Regolamenti amministrativi, a meno che intese particolari non siano state stipulate tra le parti interessate.
 
-498
+## 500
 
-2. Le amministrazioni dei Membri e le gestioni riconosciute che gestiscono servizi
-internazionali di telecomunicazione devono mettersi d’accordo sull’importo dei loro
-debiti e crediti.
+###### Art. 38 Unità monetaria
 
-499
+In mancanza di intese particolari concluse tra i Membri, l’unità monetaria utilizzata per la composizione delle tasse di ripartizione per i servizi internazionali di telecomunicazione e per l’elaborazione dei conti internazionali è:
 
-3. I conti inerenti ai debiti e crediti di cui al numero 498 di cui sopra sono elaborati
-in base alle disposizioni dei Regolamenti amministrativi, a meno che intese particolari non siano state stipulate tra le parti interessate.
-Art. 38
+- – sia l’unità monetaria del Fondo monetario internazionale,
+- – sia il franco‑oro,
 
-500
+come definiti nei Regolamenti amministrativi. Le modalità di applicaziane sono stabilite nell’appendice 1 dei Regolamento di telecomunicazioni internazionali.
 
-Unità monetaria
+## 501
 
-In mancanza di intese particolari concluse tra i Membri, l’unità monetaria utilizzata
-per la composizione delle tasse di ripartizione per i servizi internazionali di telecomunicazione e per l’elaborazione dei conti internazionali è:
-–
+## 502
 
-sia l’unità monetaria del Fondo monetario internazionale,
+## 503
 
-–
+###### Art. 39 Intercomunicazione
 
-sia il franco-oro,
+<sup>1.</sup> Le stazioni che assicurano le radiocomunicazioni nel servizio mobile sono tenute, entro i limiti della loro normale destinazione, a scambiarsi reciprocamente le radiocomunicazioni a prescindere dal sistema radioelettrico che esse adottano.
 
-come definiti nei Regolamenti amministrativi. Le modalità di applicaziane sono
-stabilite nell’appendice 1 dei Regolamento di telecomunicazioni internazionali.
-Art. 39
+<sup>2.</sup> Tuttavia, in vista di non intralciare i progressi scientifici, le disposizioni del numero 501 di cui sopra non impediscono l’utilizzo di un sistema radioelettrico inabilitato a comunicare con altri sistemi, a condizione che tale inabilità sia dovuta alla natura specifica di tale sistema e che non sia l’effetto di dispositivi adottati per il solo fine di impedire l’intercomunicazione.
 
-Intercomunicazione
+<sup>3.</sup> Nonostante le disposizioni del numero 501 di cui sopra, una stazione può essere abilitata ad un servizio internazionale ristretto di telecomunicazione, determinato dalle finalità di detto servizio o da altre circostanze indipendenti dal sistema utilizzato.
 
-501
+## 504
 
-1. Le stazioni che assicurano le radiocomunicazioni nel servizio mobile sono tenute,
-entro i limiti della loro normale destinazione, a scambiarsi reciprocamente le radiocomunicazioni a prescindere dal sistema radioelettrico che esse adottano.
+## 505
 
-502
+## 506
 
-2. Tuttavia, in vista di non intralciare i progressi scientifici, le disposizioni del
-numero 501 di cui sopra non impediscono l’utilizzo di un sistema radioelettrico
-inabilitato a comunicare con altri sistemi, a condizione che tale inabilità sia dovuta
-alla natura specifica di tale sistema e che non sia l’effetto di dispositivi adottati per il
-solo fine di impedire l’intercomunicazione.
+###### Art. 40 Linguaggio segreto
 
-503
+<sup>1.</sup> I telegrammi di Stato, nonché i telegrammi di servizio, possono essere redatti in linguaggio segreto in tutte le relazioni.
 
-3. Nonostante le disposizioni del numero 501 di cui sopra, una stazione può essere
-abilitata ad un servizio internazionale ristretto di telecomunicazione, determinato
-dalle finalità di detto servizio o da altre circostanze indipendenti dal sistema utilizzato.
+<sup>2.</sup> Sono ammessi i telegrammi privati in linguaggio segreto tra tutti i Membri, ad eccezione di coloro che abbiano preliminarmente notificato, tramite il Segretario generale, che non ammettono questo linguaggio per tale categoria di corrispondenza.
 
-504
+<sup>3.</sup> I Membri che non autorizzano i telegrammi privati in linguaggio segreto provenienti dal loro territorio o a destinazione di esso devono accettarli in transito, salvo nel caso di sospensione di servizio di cui all’articolo 35 della Costituzione.
 
-1. I telegrammi di Stato, nonché i telegrammi di servizio, possono essere redatti in
-linguaggio segreto in tutte le relazioni.
+# Capitolo VI: Arbitrato ed emendamento
 
-505
+## 507
 
-2. Sono ammessi i telegrammi privati in linguaggio segreto tra tutti i Membri, ad
-eccezione di coloro che abbiano preliminarmente notificato, tramite il Segretario
-generale, che non ammettono questo linguaggio per tale categoria di corrispondenza.
+## 508
 
-506
+## 509
 
-3. I Membri che non autorizzano i telegrammi privati in linguaggio segreto provenienti dal loro territorio o a destinazione di esso devono accettarli in transito, salvo
-nel caso di sospensione di servizio di cui all’articolo 35 della Costituzione.
+## 510
 
-Art. 40
+## 511
 
-Linguaggio segreto
+## 512
 
-51
+## 513
 
-0.784.02
+## 514
 
-Telecomunicazioni
+## 515
 
-Capitolo VI
-Arbitrato ed emendamento
-Art. 41
+## 516
 
-Arbitrato. procedura (vedere l’art. 56 della Costituzione)
+## 517
 
-507
+## 518
 
-1. La parte che desidera un arbitrato inizia la procedura trasmettendo all’altra parte
-una notifica di richiesta di arbitrato.
+###### Art. 41 Arbitrato. procedura (vedere l’art. 56 della Costituzione)
 
-508
+<sup>1.</sup> La parte che desidera un arbitrato inizia la procedura trasmettendo all’altra parte una notifica di richiesta di arbitrato.
 
-2. Le parti decidono di comune accordo se l’arbitrato deve essere affidato a persone,
-ad amministrazioni o a governi. Se, entro un mese a decorrere dal giorno della
-notifica della richiesta di arbitrato, le parti non hanno raggiunto un accordo su questo punto, l’arbitrato è affidato a governi.
+<sup>2.</sup> Le parti decidono di comune accordo se l’arbitrato deve essere affidato a persone, ad amministrazioni o a governi. Se, entro un mese a decorrere dal giorno della notifica della richiesta di arbitrato, le parti non hanno raggiunto un accordo su questo punto, l’arbitrato è affidato a governi.
 
-509
+<sup>3.</sup> Se l’arbitrato è affidato a persone, gli arbitri non devono essere né cittadini di uno Stato parte alla controversia, né avere il loro domicilio in uno di questi Stati o essere al loro servizio.
 
-3. Se l’arbitrato è affidato a persone, gli arbitri non devono essere né cittadini di uno
-Stato parte alla controversia, né avere il loro domicilio in uno di questi Stati o essere
-al loro servizio.
+<sup>4.</sup> Se l’arbitrato è affidato a governi o ad amministrazioni di questi governi, essi devono essere scelti tra i Membri che non sono implicati nella controversia, ma che sono parti all’accordo la cui attuazione ha dato luogo alla controversia.
 
-510
+<sup>5.</sup> Entro un termine di tre mesi a decorrere dalla data di ricevimento della notifica, ciascuna delle due parti in causa nomina un arbitro[^15].
 
-4. Se l’arbitrato è affidato a governi o ad amministrazioni di questi governi, essi
-devono essere scelti tra i Membri che non sono implicati nella controversia, ma che
-sono parti all’accordo la cui attuazione ha dato luogo alla controversia.
+<sup>6.</sup> Se più di due parti sono implicate nella controversia, ciascuno dei due gruppi di parti che hanno interessi comuni nella controversia nomina un arbitro in conformità con la procedura prevista ai numeri 510 e 511 di cui sopra.
 
-511
+<sup>7.</sup> I due arbitri in tal modo designati si mettono d’accordo per nominare un terzo arbitro, che (se i due primi arbitri sono persone e non governi o amministrazioni) deve corrispondere ai requisiti stabiliti al numero 509 di cui sopra e che, inoltre, deve avere una nazionalità diversa da quella degli altri due. In mancanza di accordo tra i due arbitri sulla scelta del terzo arbitro, ciascun arbitro propone un terzo arbitro che non deve avere alcun interesse nella controversia. Il Segretario generale procede in tal caso ad un sorteggio per la nomina del terzo arbitro.
 
-5. Entro un termine di tre mesi a decorrere dalla data di ricevimento della notifica,
-ciascuna delle due parti in causa nomina un arbitro15.
+<sup>8.</sup> Le parti litiganti possono intendersi affinché la loro controversia sia risolta da un arbitro unico designato di comune accordo; ciascuna di esse può anche nominare un arbitro e chiedere al Segretario generale di procedere ad un sorteggio per designare l’arbitro unico.
 
-512
+<sup>9.</sup> L’arbitro o gli arbitri decidono liberamente riguardo al luogo dell’arbitrato e delle regole di procedura da applicare per tale arbitrato.
 
-6. Se più di due parti sono implicate nella controversia, ciascuno dei due gruppi di
-parti che hanno interessi comuni nella controversia nomina un arbitro in conformità
-con la procedura prevista ai numeri 510 e 511 di cui sopra.
+<sup>10.</sup> La decisione dell’arbitro unico è definitiva e vincola le parti alla controversia. Se l’arbitrato è affidato a più arbitri, la decisione intervenuta a maggioranza di voti degli arbitri è definitiva e vincola le parti.
 
-513
+<sup>11.</sup> Ciascuna parte prende a carico le spese che ha sostenuto in occasione dell’istruttoria e della presentazione dell’arbitrato. Le spese di arbitrato, diverse da quelle rappresentate dalle parti stesse, sono ripartite in maniera uguale tra le parti alla controversia.
 
-7. I due arbitri in tal modo designati si mettono d’accordo per nominare un terzo
-arbitro, che (se i due primi arbitri sono persone e non governi o amministrazioni)
-deve corrispondere ai requisiti stabiliti al numero 509 di cui sopra e che, inoltre,
-deve avere una nazionalità diversa da quella degli altri due. In mancanza di accordo
-tra i due arbitri sulla scelta del terzo arbitro, ciascun arbitro propone un terzo arbitro
-che non deve avere alcun interesse nella controversia. Il Segretario generale procede
-in tal caso ad un sorteggio per la nomina del terzo arbitro.
+<sup>12.</sup> L’Unione fornisce tutte le informazioni relative alla controversia di cui l’arbitro o gli arbitri possono avere bisogno. Se le parti alla controversia così decidono, la decisione dell’arbitro o degli arbitri è comunicata al Segretario generale ai fini di un futuro riferimento.
 
-514
+## 519
 
-8. Le parti litiganti possono intendersi affinché la loro controversia sia risolta da un
-arbitro unico designato di comune accordo; ciascuna di esse può anche nominare un
-arbitro e chiedere al Segretario generale di procedere ad un sorteggio per designare
-l’arbitro unico.
-9. L’arbitro o gli arbitri decidono liberamente riguardo al luogo dell’arbitrato e delle
-regole di procedura da applicare per tale arbitrato.
+## 520
 
-515
-516
+## 521
 
-10. La decisione dell’arbitro unico è definitiva e vincola le parti alla controversia.
-Se l’arbitrato è affidato a più arbitri, la decisione intervenuta a maggioranza di voti
-degli arbitri è definitiva e vincola le parti.
+## 522
 
-15
+## 523
 
-52
+## 524
 
-Questo cpv. è stato modificato mediante il prot. facoltativo del 22 dic. 1992, al quale non
-tutti gli stati della convenzione hanno aderito (vedi RS 0.193.271 art. 1).
+## 525
 
-Unione internazionale delle telecomunicazioni – Conv.
+## 526
 
-0.784.02
+## 527
 
-517
+## 528
 
-11. Ciascuna parte prende a carico le spese che ha sostenuto in occasione
-dell’istruttoria e della presentazione dell’arbitrato. Le spese di arbitrato, diverse da
-quelle rappresentate dalle parti stesse, sono ripartite in maniera uguale tra le parti
-alla controversia.
+###### Art. 42 Disposizioni per emendare la presente Convenzione
 
-518
+<sup>1.</sup> Ogni Membro dell’Unione può proporre qualsivoglia emendamento alla presente Convenzione. La proposta, per poter essere trasmessa a tutti i Membri dell’Unione ed essere esaminata da essi in tempo utile, deve pervenire al Segretario generale al più tardi otto mesi prima della data di apertura stabilita per la Conferenza di plenipotenziari. Il Segretario generale trasmette tale proposta a tutti i Membri dell’Unione, il prima possibile e al più tardi sei mesi prima della data di cui sopra.
 
-12. L’Unione fornisce tutte le informazioni relative alla controversia di cui l’arbitro
-o gli arbitri possono avere bisogno. Se le parti alla controversia così decidono, la
-decisione dell’arbitro o degli arbitri è comunicata al Segretario generale ai fini di un
-futuro riferimento.
-Art. 42
+<sup>2.</sup> Ogni proposta di modifica di un emendamento proposto in conformità con il numero 519 di cui sopra può tuttavia essere sottoposta in qualunque momento, da un Membro dell’Unione o dalla sua delegazione, alla Conferenza di plenipotenziari.
 
-Disposizioni per emendare la presente Convenzione
+<sup>3.</sup> Il quorum necessario in ogni seduta plenaria della Conferenza di plenipotenziari per l’esame di qualunque proposta volta ad emendare detta Convenzione o di qualunque modifica di detta proposta è costituito da oltre la metà delle delegazioni accreditate alla Conferenza di plenipotenziari.
 
-519
+<sup>4.</sup> Per essere adottata, ogni proposta di modifica di un emendamento proposto, nonché la proposta di emendamento nella sua integralità, modificata o no, deve essere approvata in seduta plenaria da più della metà delle delegazioni accreditate presso la Conferenza di plenipotenziari ed aventi diritto di voto.
 
-1. Ogni Membro dell’Unione può proporre qualsivoglia emendamento alla presente
-Convenzione. La proposta, per poter essere trasmessa a tutti i Membri dell’Unione
-ed essere esaminata da essi in tempo utile, deve pervenire al Segretario generale al
-più tardi otto mesi prima della data di apertura stabilita per la Conferenza di plenipotenziari. Il Segretario generale trasmette tale proposta a tutti i Membri dell’Unione,
-il prima possibile e al più tardi sei mesi prima della data di cui sopra.
+<sup>5.</sup> Le disposizioni generali concernenti le conferenze ed il regolamento interno delle conferenze ed altre riunioni che figurano nella presente Convenzione si applicano, a meno che i paragrafi precedenti del presente articolo e che sono prevalenti, non dispongano diversamente.
 
-520
+<sup>6.</sup> Tutti gli emendamenti alla presente Convenzione, adottati da una Conferenza di plenipotenziari, entrano in vigore ad una data stabilita dalla Conferenza di plenipotenziari nella loro totalità e sotto forma di uno strumento di emendamento unico, tra i Membri che hanno depositato prima di questa data il loro strumento di ratifica, di accettazione, di approvazione o di adesione alla presente Convenzione ed all’istrumento di emendamento. È esclusa la ratifica, l’accettazione, l’approvazione o l’adesione ad una sola parte di questo strumento di emendamento.
 
-2. Ogni proposta di modifica di un emendamento proposto in conformità con il
-numero 519 di cui sopra può tuttavia essere sottoposta in qualunque momento, da un
-Membro dell’Unione o dalla sua delegazione, alla Conferenza di plenipotenziari.
+<sup>7.</sup> Nonostante il numero 524 di cui sopra, la Conferenza di plenipotenziari può decidere che un emendamento alla presente Convenzione è necessario per la corretta applicazione di un emendamento alla Costituzione. In tal caso, l’emendamento alla presente Convenzione non entra in vigore prima dell’entrata in vigore dell’emendamento alla Costituzione.
 
-521
+<sup>8.</sup> Il Segretario generale notifica a tutti i Membri il deposito di ciascun strumento di ratifica, di accettazione, di approvazione o di adesione.
 
-3. Il quorum necessario in ogni seduta plenaria della Conferenza di plenipotenziari
-per l’esame di qualunque proposta volta ad emendare detta Convenzione o di qualunque modifica di detta proposta è costituito da oltre la metà delle delegazioni
-accreditate alla Conferenza di plenipotenziari.
+<sup>9.</sup> Dopo l’entrata in vigore di ogni strumento di emendamento, la ratifica, l’accettazione, l’approvazione o l’adesione in conformità con gli articoli 52 e 53 della Costituzione si applicano alla Convenzione emendata.
 
-522
+<sup>10.</sup> Dopo l’entrata in vigore dello strumento di emendamento, il Segretario generale lo registra presso il Segretariato dell’Organizzazione delle Nazioni Unite, in conformità con le disposizioni dell’articolo 102 della Carta delle Nazioni Unite. Il numero 241 della Costituzione si applica altresì ad ogni strumento di emendamento.
 
-4. Per essere adottata, ogni proposta di modifica di un emendamento proposto,
-nonché la proposta di emendamento nella sua integralità, modificata o no, deve
-essere approvata in seduta plenaria da più della metà delle delegazioni accreditate
-presso la Conferenza di plenipotenziari ed aventi diritto di voto.
-
-523
-
-5. Le disposizioni generali concernenti le conferenze ed il regolamento interno delle
-conferenze ed altre riunioni che figurano nella presente Convenzione si applicano, a
-meno che i paragrafi precedenti del presente articolo e che sono prevalenti, non
-dispongano diversamente.
-
-524
-
-6. Tutti gli emendamenti alla presente Convenzione, adottati da una Conferenza di
-plenipotenziari, entrano in vigore ad una data stabilita dalla Conferenza di plenipotenziari nella loro totalità e sotto forma di uno strumento di emendamento unico, tra
-i Membri che hanno depositato prima di questa data il loro strumento di ratifica, di
-accettazione, di approvazione o di adesione alla presente Convenzione ed all’istrumento di emendamento. È esclusa la ratifica, l’accettazione, l’approvazione o l’adesione ad una sola parte di questo strumento di emendamento.
-
-525
-
-7. Nonostante il numero 524 di cui sopra, la Conferenza di plenipotenziari può
-decidere che un emendamento alla presente Convenzione è necessario per la corretta
-applicazione di un emendamento alla Costituzione. In tal caso, l’emendamento alla
-presente Convenzione non entra in vigore prima dell’entrata in vigore dell’emendamento alla Costituzione.
-
-53
-
-0.784.02
-
-Telecomunicazioni
-
-526
-
-8. Il Segretario generale notifica a tutti i Membri il deposito di ciascun strumento di
-ratifica, di accettazione, di approvazione o di adesione.
-
-527
-
-9. Dopo l’entrata in vigore di ogni strumento di emendamento, la ratifica, l’accettazione, l’approvazione o l’adesione in conformità con gli articoli 52 e 53 della
-Costituzione si applicano alla Convenzione emendata.
-
-528
-
-10. Dopo l’entrata in vigore dello strumento di emendamento, il Segretario generale
-lo registra presso il Segretariato dell’Organizzazione delle Nazioni Unite, in conformità con le disposizioni dell’articolo 102 della Carta delle Nazioni Unite. Il
-numero 241 della Costituzione si applica altresì ad ogni strumento di emendamento.
-
-54
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-0.784.02
 Annesso
 
-Definizione di alcuni termini utilizzati
-nella presente Convenzione e nei Regolamenti amministrativi
-dell’Unione internazionale delle telecomunicazioni
-Ai Fini dei summenzionati strumenti dell’Unione, i termini in appresso hanno il
-significato loro attribuito dalle definizioni che li accompagnano.
+# Definizione di alcuni termini utilizzati nella presente Convenzione e nei Regolamenti amministrativi dell’Unione internazionale delle telecomunicazioni
+
+Ai Fini dei summenzionati strumenti dell’Unione, i termini in appresso hanno il significato loro attribuito dalle definizioni che li accompagnano.
+
 1001
 
-Esperto: Persona inviata da:
-a)
+Esperto*: Persona inviata da:*
 
-il Governo o l’amministrazione del suo Paese, oppure
-
-b)
-
-un ente o ti un’organizzazione approvati, in conformità alla norma dell’articolo 19 della presente Convenzione, oppure
-
-c)
-
-un’organizzazione internazionale,
+- a) il Governo o l’amministrazione del suo Paese, oppure
+- b) un ente o ti un’organizzazione approvati, in conformità alla norma dell’articolo 19 della presente Convenzione, oppure
+- c) un’organizzazione internazionale,
 
 per partecipare alle mansioni dell’Unione che rientrano nell’ambito della sua competenza professionale.
-100216 Osservatore: Persona inviata da:
-–
 
-l’Organizzazione delle Nazioni Unite, un’istituzione specializzata delle
-Nazioni Unite, l’Agenzia internazionale dell’energia atomica, un’organizzazione regionale di telecomunicazione o un’organizzazione intergovernativa
-che gestisce sistemi a satelliti, per partecipare a titolo consultivo alla Conferenza di plenipotenziari, ad una conferenza o ad una riunione di un Settore;
+1002[^16]
 
-–
+Osservatore*:* *Persona inviata da:*
 
-un’organizzazione internazionale, per partecipare a titolo consultativo ad una
-conferenza o ad una riunione di un Settore;
-
-–
-
-il governo di un Membro dell’Unione, per partecipare senza diritto di voto
-ad una conferenza regionale,
+- – l’Organizzazione delle Nazioni Unite, un’istituzione specializzata delle Nazioni Unite, l’Agenzia internazionale dell’energia atomica, un’organizzazione regionale di telecomunicazione o un’organizzazione intergovernativa che gestisce sistemi a satelliti, per partecipare a titolo consultivo alla Conferenza di plenipotenziari, ad una conferenza o ad una riunione di un Settore;
+- – un’organizzazione internazionale, per partecipare a titolo consultativo ad una conferenza o ad una riunione di un Settore;
+- – il governo di un Membro dell’Unione, per partecipare senza diritto di voto ad una conferenza regionale,
 
 in conformità con le disposizioni pertinenti della presente Convenzione.
+
 1003
 
-Servizio mobile: Servizio di radiocomunicazione tra stazioni mobili e stazioni terrestri, o tra stazioni mobili.
+*Servizio mobile:* Servizio di radiocomunicazione tra stazioni mobili e stazioni terrestri, o tra stazioni mobili.
 
 1004
 
-Organismo scientifico o industriale: ogni organismo, diverso da una istituzione o
-agenzia governativa, che si occupa dello studio di problemi di telecomunicazione e
-della progettazione o della fabbricazione di attrezzature destinate a servizi di telecomunicazioni.
+*Organismo scientifico o industriale:* ogni organismo, diverso da una istituzione o agenzia governativa, che si occupa dello studio di problemi di telecomunicazione e della progettazione o della fabbricazione di attrezzature destinate a servizi di telecomunicazioni.
 
 1005
 
-Radiocomunicazione: Telecomunicazione attraverso onde radioelettriche.
-Nota 1: Le onde radioelettriche sono onde elettromagnetiche la cui frequenza è convenzionalmente inferiore a 3000 GHz e che si propagano nello spazio senza guida artificiale.
-Nota 2: Ai fini delle esigenze dei numeri 149 a 154 della presente Convenzione, il termine
-«radiocomunicazione» include altresì le telecomunicazioni attraverso onde elettromagnetiche
-la cui frequenza è superiore a 3000 GHz e che si propagano nello spazio senza guida artificiale.
+*Radiocomunicazione:* Telecomunicazione attraverso onde radioelettriche.
 
-16
+*Nota 1:* Le onde radioelettriche sono onde elettromagnetiche la cui frequenza è convenzionalmente inferiore a 3000 GHz e che si propagano nello spazio senza guida artificiale.
 
-Emendato a Kyoto il 14 ott. 94; entrato in vigore per la Svizzera il 14 mar. 96.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
-
-55
-
-0.784.02
+*ota 2:* Ai fini delle esigenze dei numeri 149 a 154 della presente Convenzione, il termine «radiocomunicazione» include altresì le telecomunicazioni attraverso onde elettromagnetiche la cui frequenza è superiore a 3000 GHz e che si propagano nello spazio senza guida artificiale.
 
 1006
 
-Telecomunicazioni
-
-Telecomunicazione di servizio: Telecomunicazione relativa alle telecomunicazioni
-pubbliche internazionali, effettuata tra:
-
-56
-
-–
-
-le amministrazioni,
-
-–
-
-le gestioni riconosciute,
-
-–
-
-il presidente del Consiglio, il Segretario generale, il Vice-Segretario generale, i direttori degli Uffici, i membri del Comitato del Regolamento delle
-radiocomunicazioni o altri rappresentanti o funzionari autorizzati
-dell’Unione, compresi quelli incaricati di funzioni ufficiali fuori dalla sede
-dell’Unione.
-
-0.784.02
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-Campo d’applicazione il 29 aprile 201017
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Entrata in vigore
-
-Afghanistan
-Albania
-Algeria*
-Andorra
-Angola
-Arabia Saudita*
-Argentina*
-Armenia
-Australia*
-Austria*
-Azerbaigian
-Bahamas
-Bahrein*
-Bangladesh
-Barbados
-Belarus*
-Belgio*
-Belize
-Benin*
-Bhutan
-Bolivia
-Bosnia e Erzegovina
-Botswana
-Brasile
-Brunei*
-Bulgaria*
-Burkina Faso*
-Burundi*
-Cambogia
-Camerun*
-Canada*
-Capo Verde
-Ceca, Repubblica
-Ciad
-Cile*
-Cina*
-Hong Kong
-Macao
-Cipro*
-Città del Vaticano
-
-5 novembre 2006
-15 ottobre
-1999
-13 agosto
-1996
-24 gennaio
-1994 A
-10 novembre 2006 A
-8 ottobre
-1997
-17 novembre 1997
-29 settembre 1995 A
-29 settembre 1994
-23 ottobre
-1997
-3 agosto
-2000 A
-4 agosto
-1994
-12 luglio
-1996
-28 luglio
-1994 A
-28 luglio
-1998
-15 giugno
-1994
-18 agosto
-1997
-9 novembre 1993 A
-24 aprile
-1997
-16 aprile
-1996
-30 dicembre 1993 A
-2 settembre 1994 A
-12 ottobre
-1998
-19 ottobre
-1998
-20 novembre 1996
-9 settembre 1994
-21 ottobre
-1994
-9 novembre 1998
-14 agosto
-1997 A
-18 aprile
-1995
-21 giugno
-1993
-27 aprile
-1998
-29 agosto
-1994 A
-25 agosto
-1997
-2 settembre 1998
-15 luglio
-1997
-6 giugno
-1997
-3 luglio
-1999
-1° novembre 1995
-3 maggio
-1996
-
-5 novembre 2006
-15 ottobre
-1999
-13 agosto
-1996
-1° luglio
-1994
-10 novembre 2006
-8 ottobre
-1997
-17 novembre 1997
-29 settembre 1995
-29 settembre 1994
-23 ottobre
-1997
-3 agosto
-2000
-4 agosto
-1994
-12 luglio
-1996
-28 luglio
-1994
-28 luglio
-1998
-1° luglio
-1994
-18 agosto
-1997
-1° luglio
-1994
-24 aprile
-1997
-16 aprile
-1996
-1° luglio
-1994
-2 settembre 1994
-12 ottobre
-1998
-19 ottobre
-1998
-20 novembre 1996
-9 settembre 1994
-21 ottobre
-1994
-9 novembre 1998
-14 agosto
-1997
-18 aprile
-1995
-1° luglio
-1994
-27 aprile
-1998
-29 agosto
-1994
-25 agosto
-1997
-2 settembre 1998
-15 luglio
-1997
-1° luglio
-1997
-20 dicembre 1999
-1° novembre 1995
-3 maggio
-1996
-
-17
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-57
-
-0.784.02
-
-Telecomunicazioni
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Colombia*
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)*
-Corea (Sud)*
-Costa Rica
-Côte d’Ivoire*
-Croazia
-Cuba*
-Danimarca*
-Dominica
-Dominicana, Repubblica
-Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti*
-Eritrea
-Estonia*
-Etiopia*
-Figi*
-Filippine*
-Finlandia*
-Francia*
-Gabon*
-Gambia
-Georgia
-Germania*
-Ghana*
-Giamaica
-Giappone*
-Gibuti
-Giordania*
-Grecia*
-Guatemala
-Guinea*
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India*
-Indonesia*
-Iran*
-Iraq
-
-2 aprile
-11 agosto
-9 agosto
-25 marzo
-9 agosto
-5 agosto
-20 agosto
-22 marzo
-3 giugno
-25 novembre
-18 giugno
-28 ottobre
-23 aprile
-1° agosto
-15 maggio
-25 maggio
-2 agosto
-31 gennaio
-23 gennaio
-13 ottobre
-11 ottobre
-23 maggio
-30 maggio
-18 maggio
-28 settembre
-9 febbraio
-20 giugno
-8 ottobre
-16 ottobre
-20 ottobre
-18 gennaio
-10 marzo
-16 ottobre
-25 settembre
-8 maggio
-5 agosto
-21 settembre
-17 luglio
-19 settembre
-22 maggio
-23 giugno
-3 novembre
-16 aprile
-11 luglio
-8 febbraio
-
-58
-
-Entrata in vigore
-
-1997
-1998
-1994 A
-2009 A
-1994
-1994
-2002 A
-1996
-1994
-1996
-1993
-1996 A
-2002 A
-1994 A
-1996
-1998
-1995
-1994 A
-1996
-1994
-1998
-1996
-1996
-1994
-1998
-1998
-1994 A
-1996
-1998
-1998
-1995
-1997
-1995
-1998
-2000 A
-1994
-2002 A
-2002 A
-1994 A
-1995 A
-2000
-1995
-1996
-1996
-2006 A
-
-2 aprile
-11 agosto
-9 agosto
-25 marzo
-9 agosto
-5 agosto
-20 agosto
-22 marzo
-1° luglio
-25 novembre
-1° luglio
-28 ottobre
-23 aprile
-1° agosto
-15 maggio
-25 maggio
-2 agosto
-1° luglio
-23 gennaio
-13 ottobre
-11 ottobre
-23 maggio
-30 maggio
-1° luglio
-28 settembre
-9 febbraio
-1° luglio
-8 ottobre
-16 ottobre
-20 ottobre
-18 gennaio
-10 marzo
-16 ottobre
-25 settembre
-8 maggio
-5 agosto
-21 settembre
-17 luglio
-19 settembre
-22 maggio
-23 giugno
-3 novembre
-16 aprile
-11 luglio
-8 febbraio
-
-1997
-1998
-1994
-2009
-1994
-1994
-2002
-1996
-1994
-1996
-1994
-1996
-2002
-1994
-1996
-1998
-1995
-1994
-1996
-1994
-1998
-1996
-1996
-1994
-1998
-1998
-1994
-1996
-1998
-1998
-1995
-1997
-1995
-1998
-2000
-1994
-2002
-2002
-1994
-1995
-2000
-1995
-1996
-1996
-2006
-
-0.784.02
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Irlanda*
-Islanda*
-Isole Marshall
-Israele*
-Italia*
-Kazakstan
-Kenya*
-Kirghizistan
-Kiribati
-Kuwait*
-Laos
-Lesotho*
-Lettonia*
-Libano*
-Liberia
-Libia
-Liechtenstein*
-Lituania*
-Lussemburgo*
-Macedonia
-Madagascar
-Malawi*
-Malaysia*
-Maldive
-Mali
-Malta*
-Marocco*
-Mauritania*
-Maurizio
-Messico*
-Micronesia
-Moldova
-Monaco*
-Mongolia*
-Montenegro
-Mozambico
-Myanmar*
-Namibia*
-Nepal
-Nicaragua
-Niger*
-Nigeria*
-Norvegia*
-Nuova Zelanda*
-Oman*
-
-16 ottobre
-17 novembre
-22 febbraio
-25 agosto
-3 maggio
-5 settembre
-25 agosto
-29 giugno
-10 gennaio
-6 giugno
-24 gennaio
-22 marzo
-1° giugno
-3 agosto
-8 ottobre
-10 luglio
-2 gennaio
-28 marzo
-5 febbraio
-11 luglio
-3 giugno
-19 ottobre
-11 aprile
-22 agosto
-25 aprile
-30 agosto
-9 maggio
-30 luglio
-6 dicembre
-27 settembre
-7 agosto
-18 febbraio
-5 agosto
-4 giugno
-21 giugno
-19 settembre
-5 ottobre
-4 agosto
-10 novembre
-12 ottobre
-3 settembre
-24 dicembre
-15 luglio
-6 dicembre
-18 maggio
-
-Entrata in vigore
-
-1996
-1997
-1996 A
-1994
-1996
-1994 A
-1994
-1994 A
-2007 A
-1997
-1994 A
-2002
-2001
-1998
-2008
-2007 A
-1995
-2000
-1997
-1994 A
-1996
-1998
-1994
-1994 A
-1995
-1995
-1996
-1998
-1993 A
-1993
-1995 A
-1997
-1997
-1997
-2006 A
-1994 A
-1998
-1994 A
-1997
-1998 A
-1998
-1999
-1994
-1994
-1994
-
-16 ottobre
-17 novembre
-22 febbraio
-25 agosto
-3 maggio
-5 settembre
-25 agosto
-1° luglio
-10 gennaio
-6 giugno
-1° luglio
-22 marzo
-1° giugno
-3 agosto
-8 ottobre
-10 luglio
-2 gennaio
-28 marzo
-5 febbraio
-11 luglio
-3 giugno
-19 ottobre
-1° luglio
-22 agosto
-25 aprile
-30 agosto
-9 maggio
-30 luglio
-1° luglio
-1° luglio
-7 agosto
-18 febbraio
-5 agosto
-4 giugno
-21 giugno
-19 settembre
-5 ottobre
-4 agosto
-10 novembre
-12 ottobre
-3 settembre
-24 dicembre
-15 luglio
-6 dicembre
-1° luglio
-
-1996
-1997
-1996
-1994
-1996
-1994
-1994
-1994
-2007
-1997
-1994
-2002
-2001
-1998
-2008
-2007
-1995
-2000
-1997
-1994
-1996
-1998
-1994
-1994
-1995
-1995
-1996
-1998
-1994
-1994
-1995
-1997
-1997
-1997
-2006
-1994
-1998
-1994
-1997
-1998
-1998
-1999
-1994
-1994
-1994
-59
-
-0.784.02
-
-Telecomunicazioni
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Paesi Bassi*
-Antille olandesi
-Aruba
-Pakistan*
-Panama*
-Papua Nuova Guinea*
-Paraguay
-Perù*
-Polonia
-Portogallo*
-Qatar
-Regno Unito*
-Rep. Centrafricana
-Romania*
-Ruanda
-Russia*
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-San Marino
-São Tomé e Príncipe
-Seicelle
-Senegal*
-Serbia
-Singapore*
-Siria
-Slovacchia
-Slovenia*
-Spagna*
-Sri Lanka*
-Stati Uniti*
-Sudafrica
-Sudan*
-Suriname*
-Svezia*
-Svizzera*
-Swaziland*
-Tagikistan
-Tanzania
-Thailandia*
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-
-13 giugno
-13 giugno
-13 giugno
-4 novembre
-13 luglio
-10 maggio
-26 settembre
-30 settembre
-17 ottobre
-30 novembre
-13 ottobre
-27 giugno
-11 maggio
-29 novembre
-27 giugno
-1° agosto
-15 marzo
-5 settembre
-20 settembre
-29 agosto
-31 agosto
-15 luglio
-17 settembre
-18 novembre
-1° giugno
-2 maggio
-14 dicembre
-1° luglio
-12 dicembre
-15 aprile
-26 luglio
-26 ottobre
-30 giugno
-13 febbraio
-27 ottobre
-15 settembre
-15 settembre
-5 ottobre
-19 luglio
-16 settembre
-3 aprile
-19 settembre
-9 settembre
-20 settembre
-27 ottobre
-
-60
-
-Entrata in vigore
-
-1996
-1996
-1996
-1997
-1998
-1996
-1994 A
-1994 A
-1995
-1995
-1998
-1994
-1995
-1993
-2002 A
-1995
-2006 A
-1997 A
-1994 A
-1994 A
-1994
-1996 A
-1999 A
-1994
-2001 A
-1996
-1993 A
-1994 A
-1994
-1996
-1996
-1997
-1994 A
-1997
-1997
-1994
-1994
-1998
-1994 A
-1998
-1996
-1994 A
-1994 A
-1994 A
-1997
-
-13 giugno
-13 giugno
-13 giugno
-4 novembre
-13 luglio
-10 maggio
-26 settembre
-30 settembre
-17 ottobre
-30 novembre
-13 ottobre
-1° luglio
-11 maggio
-1° luglio
-27 giugno
-1° agosto
-15 marzo
-5 settembre
-20 settembre
-29 agosto
-31 agosto
-15 luglio
-17 settembre
-18 novembre
-1° giugno
-2 maggio
-1° luglio
-1° luglio
-12 dicembre
-15 aprile
-26 luglio
-26 ottobre
-1° luglio
-13 febbraio
-27 ottobre
-15 settembre
-15 settembre
-5 ottobre
-19 luglio
-16 settembre
-3 aprile
-19 settembre
-9 settembre
-20 settembre
-27 ottobre
-
-1996
-1996
-1996
-1997
-1998
-1996
-1994
-1994
-1995
-1995
-1998
-1994
-1995
-1994
-2002
-1995
-2006
-1997
-1994
-1994
-1994
-1996
-1999
-1994
-2001
-1996
-1994
-1994
-1994
-1996
-1996
-1997
-1994
-1997
-1997
-1994
-1994
-1998
-1994
-1998
-1996
-1994
-1994
-1994
-1997
-
-0.784.02
-
-Unione internazionale delle telecomunicazioni – Conv.
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Turchia*
-Turkmenistan
-Tuvalu
-Ucraina*
-Uganda
-Ungheria*
-Uruguay*
-Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam*
-Yemen*
-Zambia*
-Zimbabwe
-
-3 maggio
-27 aprile
-15 agosto
-4 agosto
-27 luglio
-14 novembre
-1° ottobre
-22 settembre
-13 ottobre
-17 settembre
-19 giugno
-5 ottobre
-12 ottobre
-5 dicembre
-
-*
-
-Entrata in vigore
-
-2000
-1994 A
-1996 A
-1994
-1994 A
-1997
-1998
-1994 A
-1998 A
-1996
-1996
-1998
-1998
-1994
-
-3 maggio
-1° luglio
-15 agosto
-4 agosto
-27 luglio
-14 novembre
-1° ottobre
-22 settembre
-13 ottobre
-17 settembre
-19 giugno
-5 ottobre
-12 ottobre
-5 dicembre
-
-2000
-1994
-1996
-1994
-1994
-1997
-1998
-1994
-1998
-1996
-1996
-1998
-1998
-1994
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante degli Atti
-finali della Conferenza. Esse non sono pubblicate nella RU. I testi francese, tedesco e
-inglese possono essere ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-61
-
-0.784.02
-
-62
-
-Telecomunicazioni
+*Telecomunicazione di servizio:* Telecomunicazione relativa alle telecomunicazioni pubbliche internazionali, effettuata tra:
+
+- – le amministrazioni,
+- – le gestioni riconosciute,
+- – il presidente del Consiglio, il Segretario generale, il Vice‑Segretario generale, i direttori degli Uffici, i membri del Comitato del Regolamento delle radiocomunicazioni o altri rappresentanti o funzionari autorizzati dell’Unione, compresi quelli incaricati di funzioni ufficiali fuori dalla sede dell’Unione.
+
+Campo d’applicazione il 17 marzo 2016
+
+| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Afghanistan | 5 novembre | 2006 | 5 novembre | 2006 |
+| Albania | 15 ottobre | 1999 | 15 ottobre | 1999 |
+| Algeria<sup>*</sup> | 13 agosto | 1996 | 13 agosto | 1996 |
+| Andorra | 24 gennaio | 1994 A | 1° luglio | 1994 |
+| Angola | 10 novembre | 2006 A | 10 novembre | 2006 |
+| Arabia Saudita<sup>*</sup> | 8 ottobre | 1997 | 8 ottobre | 1997 |
+| Argentina<sup>*</sup> | 17 novembre | 1997 | 17 novembre | 1997 |
+| Armenia | 29 settembre | 1995 A | 29 settembre | 1995 |
+| Australia<sup>*</sup> | 29 settembre | 1994 | 29 settembre | 1994 |
+| Austria<sup>*</sup> | 23 ottobre | 1997 | 23 ottobre | 1997 |
+| Azerbaigian | 3 agosto | 2000 A | 3 agosto | 2000 |
+| Bahamas | 4 agosto | 1994 | 4 agosto | 1994 |
+| Bahrein<sup>*</sup> | 12 luglio | 1996 | 12 luglio | 1996 |
+| Bangladesh | 28 luglio | 1994 A | 28 luglio | 1994 |
+| Barbados | 28 luglio | 1998 | 28 luglio | 1998 |
+| Belarus<sup>*</sup> | 15 giugno | 1994 | 1° luglio | 1994 |
+| Belgio<sup>*</sup> | 18 agosto | 1997 | 18 agosto | 1997 |
+| Belize | 9 novembre | 1993 A | 1° luglio | 1994 |
+| Benin<sup>*</sup> | 24 aprile | 1997 | 24 aprile | 1997 |
+| Bhutan | 16 aprile | 1996 | 16 aprile | 1996 |
+| Bolivia | 30 dicembre | 1993 A | 1° luglio | 1994 |
+| Bosnia e Erzegovina | 2 settembre | 1994 A | 2 settembre | 1994 |
+| Botswana | 12 ottobre | 1998 | 12 ottobre | 1998 |
+| Brasile | 19 ottobre | 1998 | 19 ottobre | 1998 |
+| Brunei<sup>*</sup> | 20 novembre | 1996 | 20 novembre | 1996 |
+| Bulgaria<sup>*</sup> | 9 settembre | 1994 | 9 settembre | 1994 |
+| Burkina Faso<sup>*</sup> | 21 ottobre | 1994 | 21 ottobre | 1994 |
+| Burundi<sup>*</sup> | 9 novembre | 1998 | 9 novembre | 1998 |
+| Cambogia | 14 agosto | 1997 A | 14 agosto | 1997 |
+| Camerun<sup>*</sup> | 18 aprile | 1995 | 18 aprile | 1995 |
+| Canada<sup>*</sup> | 21 giugno | 1993 | 1° luglio | 1994 |
+| Capo Verde | 27 aprile | 1998 | 27 aprile | 1998 |
+| Ceca, Repubblica | 29 agosto | 1994 A | 29 agosto | 1994 |
+| Ciad | 25 agosto | 1997 | 25 agosto | 1997 |
+| Cile<sup>*</sup> | 2 settembre | 1998 | 2 settembre | 1998 |
+| Cina<sup>*</sup> | 15 luglio | 1997 | 15 luglio | 1997 |
+| Hong Kong | 6 giugno | 1997 | 1° luglio | 1997 |
+| Macao | 3 luglio | 1999 | 20 dicembre | 1999 |
+| Cipro<sup>*</sup> | 1° novembre | 1995 | 1° novembre | 1995 |
+| Città del Vaticano | 3 maggio | 1996 | 3 maggio | 1996 |
+| Colombia<sup>*</sup> | 2 aprile | 1997 | 2 aprile | 1997 |
+| Comore | 11 agosto | 1998 | 11 agosto | 1998 |
+| Congo (Brazzaville) | 9 agosto | 1994 A | 9 agosto | 1994 |
+| Congo (Kinshasa) | 25 marzo | 2009 A | 25 marzo | 2009 |
+| Corea (Nord)<sup>*</sup> | 9 agosto | 1994 | 9 agosto | 1994 |
+| Corea (Sud)<sup>*</sup> | 5 agosto | 1994 | 5 agosto | 1994 |
+| Costa Rica | 20 agosto | 2002 A | 20 agosto | 2002 |
+| Côte d’Ivoire<sup>*</sup> | 22 marzo | 1996 | 22 marzo | 1996 |
+| Croazia | 3 giugno | 1994 | 1° luglio | 1994 |
+| Cuba<sup>*</sup> | 25 novembre | 1996 | 25 novembre | 1996 |
+| Danimarca<sup>*</sup> | 18 giugno | 1993 | 1° luglio | 1994 |
+| Dominica | 28 ottobre | 1996 A | 28 ottobre | 1996 |
+| Dominicana, Repubblica | 23 aprile | 2002 A | 23 aprile | 2002 |
+| Ecuador | 1° agosto | 1994 A | 1° agosto | 1994 |
+| Egitto | 15 maggio | 1996 | 15 maggio | 1996 |
+| El Salvador | 25 maggio | 1998 | 25 maggio | 1998 |
+| Emirati Arabi Uniti<sup>*</sup> | 2 agosto | 1995 | 2 agosto | 1995 |
+| Eritrea | 31 gennaio | 1994 A | 1° luglio | 1994 |
+| Estonia<sup>*</sup> | 23 gennaio | 1996 | 23 gennaio | 1996 |
+| Etiopia<sup>*</sup> | 13 ottobre | 1994 | 13 ottobre | 1994 |
+| Figi<sup>*</sup> | 11 ottobre | 1998 | 11 ottobre | 1998 |
+| Filippine<sup>*</sup> | 23 maggio | 1996 | 23 maggio | 1996 |
+| Finlandia<sup>*</sup> | 30 maggio | 1996 | 30 maggio | 1996 |
+| Francia<sup>*</sup> | 18 maggio | 1994 | 1° luglio | 1994 |
+| Gabon<sup>*</sup> | 28 settembre | 1998 | 28 settembre | 1998 |
+| Gambia | 9 febbraio | 1998 | 9 febbraio | 1998 |
+| Georgia | 20 giugno | 1994 A | 1° luglio | 1994 |
+| Germania<sup>*</sup> | 8 ottobre | 1996 | 8 ottobre | 1996 |
+| Ghana<sup>*</sup> | 16 ottobre | 1998 | 16 ottobre | 1998 |
+| Giamaica | 20 ottobre | 1998 | 20 ottobre | 1998 |
+| Giappone<sup>*</sup> | 18 gennaio | 1995 | 18 gennaio | 1995 |
+| Gibuti | 10 marzo | 1997 | 10 marzo | 1997 |
+| Giordania<sup>*</sup> | 16 ottobre | 1995 | 16 ottobre | 1995 |
+| Grecia<sup>*</sup> | 25 settembre | 1998 | 25 settembre | 1998 |
+| Grenada | 11 ottobre | 2010 | 11 ottobre | 2010 |
+| Guatemala | 8 maggio | 2000 A | 8 maggio | 2000 |
+| Guinea equatoriale | 21 settembre | 2002 A | 21 settembre | 2002 |
+| Guinea<sup>*</sup> | 5 agosto | 1994 | 5 agosto | 1994 |
+| Guinea-Bissau | 17 luglio | 2002 A | 17 luglio | 2002 |
+| Guyana | 19 settembre | 1994 A | 19 settembre | 1994 |
+| Haiti | 22 maggio | 1995 A | 22 maggio | 1995 |
+| Honduras | 23 giugno | 2000 | 23 giugno | 2000 |
+| India<sup>*</sup> | 3 novembre | 1995 | 3 novembre | 1995 |
+| Indonesia<sup>*</sup> | 16 aprile | 1996 | 16 aprile | 1996 |
+| Iran<sup>*</sup> | 11 luglio | 1996 | 11 luglio | 1996 |
+| Iraq | 8 febbraio | 2006 A | 8 febbraio | 2006 |
+| Irlanda<sup>*</sup> | 16 ottobre | 1996 | 16 ottobre | 1996 |
+| Islanda<sup>*</sup> | 17 novembre | 1997 | 17 novembre | 1997 |
+| Isole Marshall | 22 febbraio | 1996 A | 22 febbraio | 1996 |
+| Israele<sup>*</sup> | 25 agosto | 1994 | 25 agosto | 1994 |
+| Italia<sup>*</sup> | 3 maggio | 1996 | 3 maggio | 1996 |
+| Kazakstan | 5 settembre | 1994 A | 5 settembre | 1994 |
+| Kenya<sup>*</sup> | 25 agosto | 1994 | 25 agosto | 1994 |
+| Kirghizistan | 29 giugno | 1994 A | 1° luglio | 1994 |
+| Kiribati | 10 gennaio | 2007 A | 10 gennaio | 2007 |
+| Kuwait<sup>*</sup> | 6 giugno | 1997 | 6 giugno | 1997 |
+| Laos | 24 gennaio | 1994 A | 1° luglio | 1994 |
+| Lesotho<sup>*</sup> | 22 marzo | 2002 | 22 marzo | 2002 |
+| Lettonia<sup>*</sup> | 1° giugno | 2001 | 1° giugno | 2001 |
+| Libano<sup>*</sup> | 3 agosto | 1998 | 3 agosto | 1998 |
+| Liberia | 8 ottobre | 2008 | 8 ottobre | 2008 |
+| Libia | 10 luglio | 2007 A | 10 luglio | 2007 |
+| Liechtenstein<sup>*</sup> | 2 gennaio | 1995 | 2 gennaio | 1995 |
+| Lituania<sup>*</sup> | 28 marzo | 2000 | 28 marzo | 2000 |
+| Lussemburgo<sup>*</sup> | 5 febbraio | 1997 | 5 febbraio | 1997 |
+| Macedonia | 11 luglio | 1994 A | 11 luglio | 1994 |
+| Madagascar | 3 giugno | 1996 | 3 giugno | 1996 |
+| Malawi<sup>*</sup> | 19 ottobre | 1998 | 19 ottobre | 1998 |
+| Malaysia<sup>*</sup> | 11 aprile | 1994 | 1° luglio | 1994 |
+| Maldive | 22 agosto | 1994 A | 22 agosto | 1994 |
+| Mali | 25 aprile | 1995 | 25 aprile | 1995 |
+| Malta<sup>*</sup> | 30 agosto | 1995 | 30 agosto | 1995 |
+| Marocco<sup>*</sup> | 9 maggio | 1996 | 9 maggio | 1996 |
+| Mauritania<sup>*</sup> | 30 luglio | 1998 | 30 luglio | 1998 |
+| Maurizio | 6 dicembre | 1993 A | 1° luglio | 1994 |
+| Messico<sup>*</sup> | 27 settembre | 1993 | 1° luglio | 1994 |
+| Micronesia | 7 agosto | 1995 A | 7 agosto | 1995 |
+| Moldova | 18 febbraio | 1997 | 18 febbraio | 1997 |
+| Monaco<sup>*</sup> | 5 agosto | 1997 | 5 agosto | 1997 |
+| Mongolia<sup>*</sup> | 4 giugno | 1997 | 4 giugno | 1997 |
+| Montenegro | 21 giugno | 2006 A | 21 giugno | 2006 |
+| Mozambico | 19 settembre | 1994 A | 19 settembre | 1994 |
+| Myanmar<sup>*</sup> | 5 ottobre | 1998 | 5 ottobre | 1998 |
+| Namibia<sup>*</sup> | 4 agosto | 1994 A | 4 agosto | 1994 |
+| Nepal | 10 novembre | 1997 | 10 novembre | 1997 |
+| Nicaragua | 12 ottobre | 1998 A | 12 ottobre | 1998 |
+| Niger<sup>*</sup> | 3 settembre | 1998 | 3 settembre | 1998 |
+| Nigeria<sup>*</sup> | 24 dicembre | 1999 | 24 dicembre | 1999 |
+| Norvegia<sup>*</sup> | 15 luglio | 1994 | 15 luglio | 1994 |
+| Nuova Zelanda<sup>*</sup> | 6 dicembre | 1994 | 6 dicembre | 1994 |
+| Oman<sup>*</sup> | 18 maggio | 1994 | 1° luglio | 1994 |
+| Paesi Bassi<sup>*</sup> | 13 giugno | 1996 | 13 giugno | 1996 |
+| Aruba | 13 giugno | 1996 | 13 giugno | 1996 |
+| Curaçao | 13 giugno | 1996 | 13 giugno | 1996 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 13 giugno | 1996 | 13 giugno | 1996 |
+| Sint Maarten | 13 giugno | 1996 | 13 giugno | 1996 |
+| Pakistan<sup>*</sup> | 4 novembre | 1997 | 4 novembre | 1997 |
+| Panama<sup>*</sup> | 13 luglio | 1998 | 13 luglio | 1998 |
+| Papua Nuova Guinea<sup>*</sup> | 10 maggio | 1996 | 10 maggio | 1996 |
+| Paraguay | 26 settembre | 1994 A | 26 settembre | 1994 |
+| Perù<sup>*</sup> | 30 settembre | 1994 A | 30 settembre | 1994 |
+| Polonia | 17 ottobre | 1995 | 17 ottobre | 1995 |
+| Portogallo<sup>*</sup> | 30 novembre | 1995 | 30 novembre | 1995 |
+| Qatar | 13 ottobre | 1998 | 13 ottobre | 1998 |
+| Regno Unito<sup>*</sup> | 27 giugno | 1994 | 1° luglio | 1994 |
+| Rep. Centrafricana | 11 maggio | 1995 | 11 maggio | 1995 |
+| Romania<sup>*</sup> | 29 novembre | 1993 | 1° luglio | 1994 |
+| Ruanda | 27 giugno | 2002 A | 27 giugno | 2002 |
+| Russia<sup>*</sup> | 1° agosto | 1995 | 1° agosto | 1995 |
+| Saint Kitts e Nevis | 15 marzo | 2006 A | 15 marzo | 2006 |
+| Saint Lucia | 5 settembre | 1997 A | 5 settembre | 1997 |
+| Saint Vincent e Grenadine | 20 settembre | 1994 A | 20 settembre | 1994 |
+| Samoa | 29 agosto | 1994 A | 29 agosto | 1994 |
+| San Marino | 31 agosto | 1994 | 31 agosto | 1994 |
+| São Tomé e Príncipe | 15 luglio | 1996 A | 15 luglio | 1996 |
+| Seicelle | 17 settembre | 1999 A | 17 settembre | 1999 |
+| Senegal<sup>*</sup> | 18 novembre | 1994 | 18 novembre | 1994 |
+| Serbia | 1° giugno | 2001 A | 1° giugno | 2001 |
+| Sierra Leone | 26 novembre | 2010 A | 26 novembre | 2010 |
+| Singapore<sup>*</sup> | 2 maggio | 1996 | 2 maggio | 1996 |
+| Siria | 14 dicembre | 1993 A | 1° luglio | 1994 |
+| Slovacchia | 1° luglio | 1994 A | 1° luglio | 1994 |
+| Slovenia<sup>*</sup> | 12 dicembre | 1994 | 12 dicembre | 1994 |
+| Spagna<sup>*</sup> | 15 aprile | 1996 | 15 aprile | 1996 |
+| Sri Lanka<sup>*</sup> | 26 luglio | 1996 | 26 luglio | 1996 |
+| Stati Uniti<sup>*</sup> | 26 ottobre | 1997 | 26 ottobre | 1997 |
+| Sudafrica | 30 giugno | 1994 A | 1° luglio | 1994 |
+| Sudan del Sud | 3 ottobre | 2011 A | 3 ottobre | 2011 |
+| Sudan<sup>*</sup> | 13 febbraio | 1997 | 13 febbraio | 1997 |
+| Suriname<sup>*</sup> | 27 ottobre | 1997 | 27 ottobre | 1997 |
+| Svezia<sup>*</sup> | 15 settembre | 1994 | 15 settembre | 1994 |
+| Svizzera<sup>*</sup> | 15 settembre | 1994 | 15 settembre | 1994 |
+| Swaziland<sup>*</sup> | 5 ottobre | 1998 | 5 ottobre | 1998 |
+| Tagikistan | 19 luglio | 1994 A | 19 luglio | 1994 |
+| Tanzania | 16 settembre | 1998 | 16 settembre | 1998 |
+| Thailandia<sup>*</sup> | 3 aprile | 1996 | 3 aprile | 1996 |
+| Timor Est | 24 agosto | 2010 A | 24 agosto | 2010 |
+| Togo | 19 settembre | 1994 A | 19 settembre | 1994 |
+| Tonga | 9 settembre | 1994 A | 9 settembre | 1994 |
+| Trinidad e Tobago | 20 settembre | 1994 A | 20 settembre | 1994 |
+| Tunisia<sup>*</sup> | 27 ottobre | 1997 | 27 ottobre | 1997 |
+| Turchia<sup>*</sup> | 3 maggio | 2000 | 3 maggio | 2000 |
+| Turkmenistan | 27 aprile | 1994 A | 1° luglio | 1994 |
+| Tuvalu | 15 agosto | 1996 A | 15 agosto | 1996 |
+| Ucraina<sup>*</sup> | 4 agosto | 1994 | 4 agosto | 1994 |
+| Uganda | 27 luglio | 1994 A | 27 luglio | 1994 |
+| Ungheria<sup>*</sup> | 14 novembre | 1997 | 14 novembre | 1997 |
+| Uruguay<sup>*</sup> | 1° ottobre | 1998 | 1° ottobre | 1998 |
+| Uzbekistan | 22 settembre | 1994 A | 22 settembre | 1994 |
+| Vanuatu | 13 ottobre | 1998 A | 13 ottobre | 1998 |
+| Venezuela<sup>*</sup> | 17 settembre | 1996 | 17 settembre | 1996 |
+| Vietnam<sup>*</sup> | 19 giugno | 1996 | 19 giugno | 1996 |
+| Yemen<sup>*</sup> | 5 ottobre | 1998 | 5 ottobre | 1998 |
+| Zambia<sup>*</sup> | 12 ottobre | 1998 | 12 ottobre | 1998 |
+| Zimbabwe | 5 dicembre | 1994 | 5 dicembre | 1994 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. I testi francese, tedesco e inglese possono essere ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+
+[^1]: RU 1996 1284; FF 1994 I 982
+[^2]: Dal testo originale francese.
+[^3]: Vedi comunque le versioni consolidate degli atti modificatori del 18 ott. 2002 (RS 0.784.021) e 24 nov. 2006/22 ott. 2010 (RS 0.784.022) e i relativi campi d’applicazione.
+[^4]: RU 1996 1254
+[^5]: RS 0.784.01
+[^6]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’UIT: www.itu.int > Portail Histoire de l’UIT > Explore the digital collections > Constitution and Convention, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+[^7]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^8]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^9]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne
+[^10]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^11]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^12]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^13]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^14]: Emendato a Kyoto il 14 ott. 1994, entrato in vigore per la Svizzera il 14 mar. 1996. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+[^15]: Questo cpv. è stato modificato mediante il Prot. facoltativo del 22 dic. 1992, al quale non tutti gli stati della convenzione hanno aderito (vedi RS 0.193.271, art. 1).
+[^16]: Emendato a Kyoto il 14 ott. 94, entrato in vigore per la Svizzera il 14 mar. 96. Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
