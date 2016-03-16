@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "230.324"
 title: "Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/83022/de"
+version: "2016-03-17"
+source: "https://www.lexfind.ch/tolv/83029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16812"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Reglement
 über die Anerkennung von Hochschuldiplomen für Lehrkräfte
 der Sekundarstufe I
-vom 26. August 1999 (Stand 1. August 2012)
+vom 26. August 1999 (Stand 17. März 2016)
 
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 gestützt auf die Art. 2, 4 und 6 der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19931 (Diplomvereinbarung) und auf das EDK-Statut vom 3. März 2005,2
@@ -68,8 +68,7 @@ Anhang festgelegten Unterrichtsfächern.*
 1
 
 Die Ausbildung befähigt die Diplomierten insbesondere:
-a) den Unterricht im Rahmen der geltenden Lehrpläne zu planen und unter
-Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten,
+a) den Unterricht im Rahmen der geltenden Lehrpläne zu planen und unter Berücksichtigung interdisziplinärer Gesichtspunkte zu gestalten,
 b) die Schülerinnen und Schüler in ihrer Berufsfindung zu unterstützen und auf
 den Übergang in eine berufliche Ausbildung oder in eine weiterführende
 Schule vorzubereiten,
@@ -114,9 +113,9 @@ a)* Mindestalter 30 Jahre,
 b)* Abschluss einer dreijährigen Ausbildung auf der Sekundarstufe II und
 c)* nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Abschluss der Ausbildung; dieser Umfang kann auf einen Zeitraum von maximal
 7 Jahren verteilt sein.
+Mit dem Aufnahmeverfahren kann eine Berufseignungsprüfung verbunden werden.
 3
 
-Mit dem Aufnahmeverfahren kann eine Berufseignungsprüfung verbunden werden.
 Bewerberinnen und Bewerber für das Studium gemäss Art. 5 Abs. 5 Bst. a (Formation par l'emploi) müssen zusätzlich zu den Voraussetzungen gemäss Art. 5
 Abs. 1 Bst. b (Quereinstieg) ein Berufseignungsverfahren erfolgreich abgeschlossen haben.*
 4
@@ -163,9 +162,7 @@ eine Ausbildung im Sinne von Abs. 5 Bst. a (Formation par l'emploi), absolvieren
 es können dafür jedoch keine nichtformal und/oder informell erworbenen Kompetenzen im Sinne von Abs. 5 Bst. b (Validation des acquis de l'expérience) angerechnet werden.*
 6
 
-Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren kann Richtlinien für die Anerkennung von Lehrbefähigungen für Unterrichtsfächer, die
-zusätzlich zu einem anerkannten Lehrdiplom für die Sekundarstufe I erworben
-werden, erlassen.*
+Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren kann Richtlinien für die Anerkennung von Lehrbefähigungen für Unterrichtsfächer, die zusätzlich zu einem anerkannten Lehrdiplom für die Sekundarstufe I erworben werden, erlassen.*
 7
 
 Art. 6
@@ -240,6 +237,10 @@ Die Praxislehrkräfte verfügen über ein Lehrdiplom für die Sekundarstufe I so
 über eine erfolgreiche mehrjährige Unterrichtstätigkeit auf dieser Stufe.
 1
 
+Die Praxislehrkräfte werden für ihre Aufgabe ausgebildet, in der Regel von den
+Ausbildungsinstitutionen.*
+2
+
 2. Diplom
 Art. 9
 
@@ -268,12 +269,11 @@ Art. 11
 Diplomurkunde
 
 Die Diplomurkunde enthält:*
-a) die Bezeichnung der Hochschule und des Kantons bzw. der Kantone, die das
-Diplom ausstellen oder anerkennen,
+a)* die Bezeichnung der Hochschule, die das Diplom ausstellt,
 b) die Angaben zur Person der oder des Diplomierten,
 c) den Vermerk «Lehrdiplom für die Sekundarstufe I» respektive «Lehrdiplom
 für die Sekundarstufe I und Maturitätsschulen»,
-d) die Fachbereiche, für welche die Unterrichtsberechtigung besteht,
+d)* die Fächer, für welche die Unterrichtsbefähigung besteht,
 e) die Unterschrift der zuständigen Stelle sowie
 f) den Ort und das Datum.
 1
@@ -281,6 +281,9 @@ f) den Ort und das Datum.
 Das anerkannte Diplom trägt zusätzlich den Vermerk: «Das Diplom ist schweizerisch anerkannt (Entscheid der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom ...)».
 2
 
+6
+
+230.324
 Art. 12
 
 Titel
@@ -290,9 +293,6 @@ Die Inhaberin oder der Inhaber eines anerkannten Diploms ist berechtigt, sich al
 Sekundarstufe I und Maturitätsschulen (EDK)» zu bezeichnen.*
 1
 
-6
-
-230.324
 Die Titelbezeichnungen im Rahmen der Bologna-Reform richten sich nach dem
 Titelreglement der EDK.6*
 2
@@ -304,7 +304,8 @@ Art. 13
 
 Anerkennungskommission
 
-Die Begutachtung der Gesuche um Anerkennung und die periodische Überprüfung der Anerkennungsvoraussetzungen ist Aufgabe einer Anerkennungskommission.
+Die Begutachtung der Gesuche um Anerkennung und die periodische Überprüfung der Anerkennungsvoraussetzungen sowie die Behandlung weiterer damit im
+Zusammenhang stehender Fragen betreffend die Lehrerinnen- und Lehrerausbildung für die Sekundarstufe I in der Schweiz ist Aufgabe einer Anerkennungskommission.*
 1
 
 Die Kommission besteht aus höchstens neun Mitgliedern. Die Sprachregionen
@@ -335,6 +336,15 @@ Die Anerkennungskommission prüft das Gesuch und stellt der EDK den Antrag.
 
 Sie kann ergänzende Unterlagen anfordern.
 
+6
+
+Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der
+Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28.
+Oktober 2005.
+
+7
+
+230.324
 Art. 15
 
 Entscheid
@@ -352,15 +362,6 @@ mehr, stellt der Vorstand der EDK dem betreffenden Kanton oder den betreffenden 
 der Hochschule wird darüber orientiert.
 3
 
-6
-
-Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der
-Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28.
-Oktober 2005.
-
-7
-
-230.324
 Art. 15bis
 
 Überprüfung anerkannter Studiengänge
@@ -396,6 +397,10 @@ gemäss Art. 120 des Bundesgerichtsgesetzes und gegebenenfalls die Beschwerde an
 die Rekurskommission der EDK zur Verfügung (Art. 10 Diplomanerkennungsvereinbarung).
 1
 
+8
+
+230.324
+
 VI. Schlussbestimmungen
 
 (6.)
@@ -416,9 +421,6 @@ b) eine Ausbildungsdauer im Vollzeitstudium von mindestens sechs Semestern
 ausweisen.
 1
 
-8
-
-230.324
 Kantonal anerkannte Diplome, die vor der Anerkennung im Sinne dieses Reglementes ausgestellt wurden, jedoch die Anforderungen von Abs. 1 nicht erfüllen,
 werden anerkannt, wenn deren Inhaberinnen oder Inhaber eine fünfjährige Lehrtätigkeit auf der Sekundarstufe I nachweisen.*
 2
@@ -443,21 +445,13 @@ Art. 22*
 
 …
 
-Art. 23
+Art. 23*
 
-Überprüfung der Anerkennungsentscheide
-
-(6.2.)
-
-Studiengänge, deren Diplome der EDK-Vorstand gemäss bisherigem Recht anerkannt hat, sind innert fünf Jahren seit Inkrafttreten der Änderungen vom 28. Oktober 2005 an das neue Recht anzupassen. Die vorgenommenen Anpassungen sind
-bei der Anerkennungskommission zur Überprüfung einzureichen.*
-1
-
-Ergibt die Überprüfung, dass die geänderten Studiengänge dem neuen Recht entsprechen, beantragt die Anerkennungskommission beim Vorstand die Bestätigung
-des Anerkennungsentscheids. Ergibt die Überprüfung, dass die Anpassungen ungenügend sind, wird der Bestätigungsentscheid mit Auflagen verknüpft.*
-2
+…
 
 3. Inkrafttreten
+
+(6.2.)
 
 (6.3.)
 
@@ -508,16 +502,16 @@ Art. 6, Abs. 7
 Art. 6, Abs. 8
 Art. 7, Abs. 1
 Art. 7, Abs. 2
+Art. 8, Abs. 2
 Art. 11, Abs. 1
+Art. 11, Abs. 1, a)
+Art. 11, Abs. 1, d)
 Art. 12, Abs. 1
 Art. 12, Abs. 2
+Art. 13, Abs. 1
 Art. 15bis, Abs. 1
 Art. 15bis, Abs. 2
 Gliederungstitel 4.
-Art. 17
-Art. 18
-Art. 19, Abs. 1
-Art. 19, Abs. 2
 
 10
 
@@ -551,16 +545,16 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 43–122
@@ -592,14 +586,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+---keine Angabe
+------keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-45-6
+---keine Angabe
 keine Angabe
 keine Angabe
 
@@ -633,16 +623,16 @@ Erlassdatum
 21.06.2012
 28.10.2005
 28.10.2005
+17.03.2016
+28.10.2005
+17.03.2016
+17.03.2016
 28.10.2005
 28.10.2005
-28.10.2005
+17.03.2016
 21.06.2012
 21.06.2012
 27.10.2006
-27.10.2006
-30.10.2009
-24.10.2003
-28.10.2005
 
 Vollzugsbeginn
 01.01.2000
@@ -674,40 +664,53 @@ keine Angabe
 01.08.2012
 01.01.2006
 01.01.2006
+17.03.2016
+01.01.2006
+17.03.2016
+17.03.2016
 01.01.2006
 01.01.2006
-01.01.2006
+17.03.2016
 01.08.2012
 01.08.2012
 01.01.2008
-01.01.2008
-30.10.2009
-keine Angabe
-01.01.2006
 
 230.324
 Bestimmung
+Art. 17
+Art. 18
+Art. 19, Abs. 1
+Art. 19, Abs. 2
 Art. 19, Abs. 3
 Art. 20
 Gliederungstitel 6.2.
 Art. 21
 Art. 22
+Art. 23
 Art. 23, Abs. 1
 Art. 23, Abs. 2
 Art. 24, Abs. 2
+Anhang 1
 
 Änderungstyp
-geändert
-aufgehoben
-geändert
-aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+Inhalt geändert
 
 nGS-Fundstelle
 keine Angabe
+45-6
 keine Angabe
 keine Angabe
 keine Angabe
@@ -715,26 +718,42 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+---keine Angabe
+keine Angabe
+keine Angabe
+----
 
 Erlassdatum
+27.10.2006
+30.10.2009
+24.10.2003
+28.10.2005
 28.10.2005
 21.06.2012
 28.10.2005
 21.06.2012
 21.06.2012
+17.03.2016
 28.10.2005
 28.10.2005
 28.10.2005
+17.03.2016
 
 Vollzugsbeginn
+01.01.2008
+30.10.2009
+keine Angabe
+01.01.2006
 01.01.2006
 01.08.2012
 keine Angabe
 01.08.2012
 01.08.2012
+17.03.2016
 01.01.2006
 01.01.2006
 01.01.2006
+17.03.2016
 
 Änderungstyp
 Grunderlass
@@ -761,12 +780,6 @@ aufgehoben
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 43–122
@@ -791,12 +804,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 45-6
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 
@@ -826,12 +833,6 @@ Erlassdatum
 30.10.2009
 28.10.2010
 28.10.2010
-28.10.2010
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
 
 Vollzugsbeginn
 01.01.2000
@@ -858,12 +859,6 @@ keine Angabe
 30.10.2009
 28.10.2010
 28.10.2010
-28.10.2010
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
 
 Bestimmung
 Erlass
@@ -890,57 +885,81 @@ Art. 17
 Art. 18
 Art. 4, Abs. 1
 Art. 5, Abs. 7
+
+11
+
+230.324
+Erlassdatum
+28.10.2010
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+21.06.2012
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+
+12
+
+Vollzugsbeginn
+28.10.2010
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+
+Bestimmung
 Art. 6, Abs. 6
 Art. 4, Abs. 3
 Art. 4, Abs. 3, a)
 Art. 4, Abs. 3, b)
 Art. 4, Abs. 3, c)
 Art. 4, Abs. 4
-
-11
-
-230.324
-Erlassdatum
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-21.06.2012
-
-12
-
-Vollzugsbeginn
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-Bestimmung
 Art. 5, Abs. 1
 Art. 5, Abs. 1, a)
 Art. 5, Abs. 1, b)
@@ -958,8 +977,20 @@ Art. 15bis, Abs. 2
 Art. 20
 Art. 21
 Art. 22
+Art. 8, Abs. 2
+Art. 11, Abs. 1, a)
+Art. 11, Abs. 1, d)
+Art. 13, Abs. 1
+Art. 23
+Anhang 1
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -977,6 +1008,12 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+Inhalt geändert
 
 nGS-Fundstelle
 keine Angabe
@@ -996,33 +1033,73 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+-------------------
 
 230.324
-Anhang
+Anhang1
 Liste der zulässigen Fächer
-– Deutsch
-– Französisch
-– Englisch
-– Italienisch
-– Rätoromanisch
-– Spanisch
-– Latein
-– Mathematik
-– Informatik
-– Biologie
-– Chemie
-– Physik
-– Geschichte
-– Geographie
-– Bildnerisches Gestalten / Zeichnen bzw. Technisches Gestalten
-– Musik
-– Religionslehre / Theologie
-– Sport
-– Hauswirtschaft
-– Werken / Werken textil
-–	Integrationsfach Naturwissenschaften («Naturlehre», «Natur und Technik», «Natur­
-wissenschaften»), bestehend aus Inhalten von maximal drei der oben erwähnten
-Fächer (Biologie, Chemie, Physik)
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Deutsch (Schulsprache oder Fremdsprache/Landessprache)
+Französisch (Schulsprache oder Fremdsprache/Landessprache)
+Englisch
+Italienisch (Schulsprache oder Fremdsprache/Landessprache)
+Rätoromanisch (Schulsprache oder Fremdsprache/Landessprache)
+Spanisch
+Latein
+Griechisch
+Mathematik
+Medien und Informatik
+Biologie
+Chemie
+Physik
+Geschichte
+Geographie
+Bildnerisches Gestalten
+Musik
+Ethik, Religionen, Gemeinschaft (mit Lebenskunde)
+Bewegung und Sport
+Wirtschaft, Arbeit, Haushalt (mit Hauswirtschaft)
+Textiles und Technisches Gestalten
+Textiles Gestalten
+Technisches Gestalten
+Natur und Technik (Physik, Chemie, Biologie)
+Räume, Zeiten, Gesellschaften2 (Geografie, Geschichte)
+
 Diese Liste kann durch die Anerkennungskommission ergänzt werden, wenn eine
-Institution nachweisen kann, dass die fachliche Grundlage für ein gemäss kantona­
-len Lehrplänen unterrichtetes Fach in der Aufzählung fehlt.
+Institution nachweisen kann, dass die fachliche Grundlage für ein gemäss kantonalen
+Lehrplänen unterrichtetes Fach in der Aufzählung fehlt.
+
+1
+Änderung vom 17. März 2016, sofort in Kraft getreten.
+2	Studierbar als Integrationsfach gemäss Art. 6 Abs. 3, das für den Unterricht im entsprechenden Fachbereich des Lehrplans befähigt.
