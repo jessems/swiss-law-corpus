@@ -1,138 +1,182 @@
 ---
 jurisdiction: "TI"
 number: "176.110"
-title: "Regolamento concernente la gestione delle Unità Amministrative Autonome"
+title: "Regolamento concernente la legge sul finanziamento tramite il budget globale e il mandato di prestazione delle unità amministrative autonome"
 lang: "it"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/125496/it"
+version: "2016-03-18"
+source: "https://www.lexfind.ch/tolv/125503/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22479"
 format: "pdf"
 ---
 
-2.5.1.1.5
+176.110
+
 Regolamento
-concernente la gestione delle Unità Amministrative Autonome
-(UAA)
-(del 28 novembre 2006)
+concernente la legge sul finanziamento tramite il budget globale
+e il mandato di prestazione delle unità amministrative autonome
+(RLUAA)
+(del 15 marzo 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati gli art. 6 cpv. 3 e 11 del Decreto legislativo concernente il finanziamento tramite il
-budget globale e il mandato di prestazione delle Unità Amministrative Autonome dell’11 ottobre
-2005,
+vista la legge sul finanziamento tramite il budget globale e il mandato di prestazione delle Unità
+Amministrative Autonome (LUAA) del 12 ottobre 2015,
 decreta:
 Principio
-1Per le Unità Amministrative Autonome (UAA) valgono le disposizioni sulla contabilità
 Art. 1
-sul controllo e sulla gestione finanziaria definite dalla Legge sulla gestione e il controllo finanziario
-dello Stato (Lgf); fanno eccezione le deroghe previste dall’art. 21a.
-2Per quanto non definito dal presente regolamento fa stato la Legge sulla gestione e il controllo
-finanziario dello Stato e del relativo regolamento di applicazione.
-Investimenti
-1La procedura relativa alle spese d’investimento rimane la stessa valida per i servizi
+Per le Unità amministrative autonome (UAA) valgono le disposizioni sulla contabilità sul
+controllo e sulla gestione finanziaria definite dalla legge sulla gestione e sul controllo finanziario
+dello Stato (LGF) del 20 gennaio 1986 con le deroghe previste all’art. 3 della legge sul
+finanziamento tramite il budget globale e il mandato di prestazione delle Unità amministrative
+autonome (LUAA) del 12 ottobre 2015.
+Commissione tecnica
+1La Commissione tecnica è nominata dal Consiglio di Stato ed è composta da 7
 Art. 2
-dell’AC.
-2Le spese d’investimento fino a fr. 100'000.-- sono considerate di gestione corrente e pertanto
-rientrano nel budget globale.
-Personale
+membri: un responsabile e coordinatore, un responsabile della Sezione finanze e un
+rappresentante per ogni dipartimento.
+2La Commissione tecnica ha il compito di valutare l’idoneità alla trasformazione dei servizi in UAA
+fornendo il proprio preavviso al Consiglio di Stato.
+3Durante il periodo di prova delle UAA, la Commissione tecnica e il dipartimento interessato ne
+assicurano il monitoraggio.
+4La Commissione tecnica, in collaborazione con la Sezione delle risorse umane, è tenuta ad
+allestire un reporting annuale all’indirizzo della Commissione della gestione e delle finanze,
+sottoponendolo per preavviso al Gruppo di coordinamento interdipartimentale ristretto.
+Investimenti
 Art. 3
-Il personale supplementare può essere assunto nel contesto di potenziamenti d’attività
-accolti dal Consiglio di Stato in sede di rinnovo del mandato di prestazione; se durante l’esercizio,
-unicamente a tempo determinato nella forma del contratto di incarico (in applicazione dell’art. 15
-LORD) o di personale ausiliario.
-Budget globale
+La procedura relativa alle spese d’investimento rimane la stessa valida per i servizi
+dell’amministrazione cantonale.
+Personale
 Art. 4
-Il fabbisogno del budget globale è definito come differenza tra spese correnti e ricavi
-correnti, fatte salve evenienze eccezionali.
-Riporto del credito sull’anno successivo
-e sorpasso
-1In deroga al principio della specialità temporale, i crediti del budget globale non
+Le assunzioni a tempo determinato sono autorizzate dal dipartimento interessato,
+sentito il preavviso della Sezione delle risorse umane.
+Budget globale
+1Le spese considerate comprendono la totalità delle uscite di conto economico legate
 Art. 5
-utilizzati possono essere riportati all’anno successivo tramite il fondo di capitalizzazione.
-2Sono esclusi dal riporto gli addebiti e accrediti interni.
-3In deroga al principio della specialità quantitativa è possibile utilizzare un credito superiore a
-quello concesso con il preventivo; il sorpasso di credito dev’essere ammortizzato nei due anni
-successivi con dei risparmi sul budget globale.
-Fondo di capitalizzazione
-a) Nozioni
-1Il fondo di capitalizzazione è un conto di bilancio utilizzato in sede di chiusura dei conti
+allo svolgimento dell’attività delle UAA.
+2I ricavi considerati non comprendono le imposte e le tasse non prelevate in virtù del principio di
+causalità ma comprendono eventuali finanziamenti da terzi strettamente legati al volume della
+prestazione offerta.
+Riporto del credito sull’anno successivo e sorpasso
+1In deroga al principio della specialità temporale, i crediti del budget globale non
 Art. 6
-per il riporto di eventuali crediti non spesi (del passivo) o per la copertura di eventuali sorpassi di
-credito (dell’attivo).
-2Le contabilizzazioni a fine anno avvengono addebitando o accreditando il fondo di
-capitalizzazione con contropartita un conto di gestione corrente.
-3Il saldo del fondo di capitalizzazione è pari al massimo al 20% del budget globale definito all’art. 4
-stabilito in sede di preventivo e di definizione del mandato di prestazioni annuale.
-b) Utilizzazione
-1Se il fondo di capitalizzazione ha un saldo negativo (riporto di sorpassi di credito
+utilizzati possono essere riportati all’anno successivo tramite il fondo di capitalizzazione.
+2Sono esclusi di principio dal riporto gli addebiti e accrediti interni.
+3Il riporto massimo annuale ammonta di regola al 5% del budget globale. Se vi sono i motivi, il
+Dipartimento, sentita la Sezione delle finanze, può decidere di derogare al tasso del 5%.
+4Il riporto avviene dopo negoziazione con il Dipartimento e con l’approvazione della Sezione delle
+finanze.
+5Il riporto è di principio consentito se dovuto a fattori endogeni all’attività, all’utilizzo razionale delle
+risorse o a crediti inutilizzati che saranno sicuramente spesi in futuro.
+
+1
+
+176.110
+6Il riporto non è consentito se dovuto in particolare a fattori esogeni all’attività, a una sovrastima
+
+delle spese o a una sottostima dei ricavi.
+7In deroga al principio della specialità quantitativa è possibile utilizzare un credito superiore a
+quello concesso con il preventivo.
+Fondo di capitalizzazione
+a) nozioni
+1Il fondo di capitalizzazione è un conto di bilancio utilizzato in sede di chiusura dei conti
 Art. 7
-superiore al riporto dei crediti), questo diventa un conto all’attivo del bilancio ed è ammortizzato
-con risparmi dell’UAA entro 2 anni (Lgf, art. 21a, lett. d).
-
-1
-
-Se il disavanzo non viene ammortizzato entro due anni, il Consiglio di Stato può proporre la
-revoca dello statuto di UAA.
-2Il fondo di capitalizzazione può essere utilizzato unicamente per l’attività corrente dell’UAA.
-3È esclusa la remunerazione di interessi sul fondo di capitalizzazione.
-Conto prestazioni
+per il riporto di eventuali crediti non spesi o per la copertura di eventuali sorpassi di credito.
+2Le contabilizzazioni a fine anno avvengono addebitando o accreditando il fondo di
+capitalizzazione con contropartita un conto economico.
+b) utilizzazione
 Art. 8
-Le UAA presentano oltre al conto prestazioni il preventivo e il consuntivo ai sensi degli
-art. 31 e 32 Lgf, come gli altri servizi dell’AC.
-Obiettivi e relativi
-1Gli obiettivi che l’UAA intende raggiungere vengono presentati in modo da essere
+Il fondo di capitalizzazione può essere utilizzato nel limite dei compiti definiti nel
+mandato di prestazione.
+Conto prestazioni
+1In sede di preventivo, il conto prestazioni deve fornire almeno le seguenti informazioni:
 Art. 9
-misurabili, raggiungibili, realistici e definiti nel tempo e tali da permettere il controllo e la gestione
-dell’UAA da parte dell’entità predisposta.
-Indicatori
-2Gli obiettivi sono associati a indicatori che permettono il monitoraggio dell’attività nel corso
-dell’anno e la verifica a fine anno.
-Contabilità analitica
-1La contabilità analitica nelle UAA viene implementata ai sensi dell’art. 21 Lgf; viene di
+a) la presentazione delle entrate e delle uscite dell’anno precedente al preventivo;
+b) la presentazione delle entrate e delle uscite preventivate;
+c) la descrizione delle prestazioni fornite dall’UAA, il loro costo, il loro livello quantitativo e
+qualitativo;
+d) gli obiettivi qualitativi e quantitativi che s’intendono raggiungere e i relativi indicatori.
+2In sede di consuntivo, il conto prestazioni deve fornire almeno le seguenti informazioni:
+a) la presentazione delle entrate e delle uscite dell’anno precedente;
+b) la presentazione delle entrate e delle uscite preventivate dell’anno del consuntivo;
+c) la presentazione delle entrate e delle uscite effettive dell’anno del consuntivo;
+d) la descrizione delle prestazioni fornite dall’UAA, il loro costo, il loro livello quantitativo e
+qualitativo;
+e) gli obiettivi raggiunti.
+Gestione finanziaria
+1I dipartimenti sono tenuti a fornire, in sede di preventivo e conformemente all’art. 35
 Art. 10
-conseguenza stabilito il costo completo della prestazione.
-2Per la fornitura di prestazioni ad Unità amministrative dell’AC il prezzo della prestazione
-corrisponde al costo della medesima; per servizi esterni all’AC il prezzo della prestazione
-comprende un margine a favore dell’UAA.
-3Eventuali eccezioni sono definite nel mandato di prestazione.
-Preventivo e piano finanziario
-1La richiesta di budget globale formulata con il preventivo e le richieste annuali di
+cpv. 2 LGF, le proposte di tutte le voci di spesa e di ricavo delle UAA dopo aver effettuato una
+negoziazione preliminare con quest’ultime.
+2I mandati di prestazione sono decisi sulla base dei preventivi presentati dal Consiglio di Stato al
+Gran Consiglio. Eventuali modifiche del preventivo sono oggetto di un aggiornamento del mandato
+di prestazione.
+Gestione UAA
+1I dipartimenti sono responsabili della negoziazione e del monitoraggio dei mandati di
 Art. 11
-credito da inserire a preventivo e piano finanziario sono formulate ai sensi degli art. 21a, 30 e 31
-Lgf.
-2In sede di preventivo le UAA sono responsabili della formulazione delle proposte di tutte le voci di
-spesa e di ricavo del preventivo, segnalandole per competenza ai servizi centrali responsabili.
-3I servizi centrali sono tenuti a verificare che le proposte siano coerenti con la tipologia e il livello di
-attività dell’UAA.
-4Le misure di risparmio che il Consiglio di Stato intende adottare in sede di preventivo si applicano
-alle UAA nella misura in cui sono considerate al momento della sottoscrizione del mandato di
-prestazione annuale. Altre decisioni relative alla modifica dei crediti votati con il preventivo sono
-da considerare come avvenimenti eccezionali.
-Disposizioni sulla contabilità
-1La gestione del piano contabile come pure gli spostamenti dei crediti di preventivo, in
+prestazione.
+2Le UAA sono tenute ad allestire annualmente il Rapporto di attività entro il 28 febbraio di ogni
+anno e a trasmetterlo alla Commissione Tecnica per la redazione del reporting annuale
+all’indirizzo della Commissione della gestione e delle finanze.
+Contabilità analitica
 Art. 12
-deroga al principio della specialità qualitativa, quantitativa e temporale, sono eseguiti centralmente
-dalla Sezione delle finanze su indicazione dell’UAA.
-2I crediti trasferiti da altre unità amministrative modificano il budget globale.
-3In generale non sono ammesse fatturazioni interne tra UAA e servizi dell’AC.
-4La Sezione delle finanze procede alle contabilizzazioni interne nella contabilità finanziaria ai sensi
-dell’art. 19 Lgf.
-5La quantificazione di prestazioni interne, il cui scopo è esclusivamente la calcolazione del costo
-completo delle prestazioni, è eseguita unicamente in contabilità analitica.
-6Le differenze tra il costo finanziario ed il costo completo calcolato in contabilità analitica sono
-riconciliabili.
-Entrata in vigore
+La contabilità analitica nelle UAA viene implementata coerentemente con il livello di
+attività e ai sensi dell’art. 21 LGF.
+Revisione
 Art. 13
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-1
-esecutivi ed entra immediatamente in vigore.
-Esso rimane in vigore fino a decadenza del Decreto legislativo concernente il finanziamento
-tramite il budget globale e il mandato di prestazione delle Unità Amministrative Autonome.
-
-Pubblicato nel BU 2006, 495 e 499.
-1
-
-Entrata in vigore: 1° dicembre 2006 - BU 2006, 495.
-
+Nei primi tre anni dopo la trasformazione, le UAA saranno sottoposte ad una revisione
+annuale, successivamente ad una revisione periodica in funzione dei criteri stabiliti nella
+pianificazione del Controllo cantonale delle finanze.
+Trasformazione in UAA
+1La Commissione tecnica è incaricata di valutare l’idoneità alla trasformazione dei
+Art. 14
+servizi in UAA.
+2Il preavviso della Commissione tecnica inerente la trasformazione in UAA avviene sulla base di
+uno studio di fattibilità allestito da parte dei servizi e tenuto a valutare in particolare:
+a) le caratteristiche generali dell’unità amministrativa;
 2
 
+176.110
+b)
+c)
+
+le esigenze di sviluppo futuro dell’unità e i benefici potenziali legati alla gestione tramite
+mandato di prestazione e budget globale;
+l’impatto della trasformazione dell’unità in rapporto alla struttura del dipartimento competente.
+
+Revoca statuto UAA
+1Il Consiglio di Stato può procedere alla revoca dello statuto di UAA:
+Art. 15
+a) se l’UAA viene meno ai requisiti che hanno permesso la trasformazione;
+b) su proposta dell’UAA qualora non si manifestano i benefici attesi o il mantenimento dello
+statuto risulta sproporzionato rispetto ai benefici conseguiti.
+2Lo statuto di UAA è mantenuto fino a decisione contraria del Consiglio di Stato.
+Valutazione UAA
+1Il monitoraggio nel periodo di prova è assicurato dal Dipartimento e dalla
+Art. 16
+Commissione tecnica.
+2Il reporting annuale all’attenzione della Commissione della gestione e delle finanze viene redatto
+dalla Commissione tecnica, in collaborazione con la Sezione delle risorse umane, che lo
+sottopone per preavviso al Gruppo di coordinamento interdipartimentale ristretto.
+Disposizioni sulla contabilità
+1La gestione del piano contabile come pure gli spostamenti dei crediti di preventivo, in
+Art. 17
+deroga ai principi della specialità qualitativa, quantitativa e temporale sono eseguiti centralmente
+dalla Sezione delle finanze su indicazione dell’UAA.
+2I crediti trasferiti da altre unità amministrative non modificano il budget globale.
+3Non sono ammesse fatturazioni interne tra UAA e servizi dell’amministrazione cantonale.
+4La quantificazione di prestazioni interne, il cui scopo è esclusivamente la calcolazione del costo
+completo delle prestazioni, sono eseguite unicamente in contabilità analitica.
+Abrogazione
+Art. 18
+Il regolamento sulla legge sul finanziamento tramite il budget globale e il mandato di
+prestazione delle Unità amministrative autonome (RLUAA) del 28 novembre 2006 è abrogato.
+Entrata in vigore
+Art. 19
+Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+immediatamente.1
+
+Pubblicato nel BU 2016, 160.
+
+1
+
+Entrata in vigore: 18 marzo 2016 - BU 2016, 160.
 3
