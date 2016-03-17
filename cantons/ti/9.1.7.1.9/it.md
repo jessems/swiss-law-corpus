@@ -1,86 +1,71 @@
 ---
 jurisdiction: "TI"
 number: "9.1.7.1.9"
-title: "Decreto legislativo concernente lo stanziamento di un cred ito quadro di fr. 65’000’000.–, per il periodo 2011-2020, relativo all’attuazione di un a politica energetica integrata attra verso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite reti di teler iscaldamento, nonché attraverso il sostegno e la promozione della formazione , della postformazione e della consulenza nel settore dell’energia"
+title: "Decreto legislativo concernente l’approvazione della seconda tranche di fr. 30’000’000.– del credito quadro complessivo, per il periodo 2011-2020, di fr. 65’000’000.– , in conformità al decreto legislativo del 17 marzo 2011 concernente l’attuazione di una politica energetica integrata attraverso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite reti di teleriscaldamento, nonché attraverso il sostegno e la promozione della formazione, della postformazione e della consulenza nel settore dell’energia"
 lang: "it"
-version: "2011-05-10"
-source: "https://www.lexfind.ch/tolv/129128/it"
+version: "2016-03-18"
+source: "https://www.lexfind.ch/tolv/129131/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22994"
 format: "pdf"
 ---
 
 9.1.7.1.9
 Decreto legislativo
-concernente lo stanziamento di un credito quadro di fr. 65’000’000.–,
-per il periodo 2011-2020, relativo all’attuazione di una politica
-energetica integrata attraverso un programma di incentivi per l’impiego
-parsimonioso e razionale dell’energia (efficienza energetica), la produzione
-e l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di
-energia termica tramite reti di teleriscaldamento, nonché attraverso
-il sostegno e la promozione della formazione, della postformazione
-e della consulenza nel settore dell’energia
-(del 17 marzo 2011)
+concernente l’approvazione della seconda tranche di fr. 30’000’000.–
+del credito quadro complessivo, per il periodo 2011-2020, di fr. 65’000’000.–,
+in conformità al decreto legislativo del 17 marzo 2011 concernente
+l’attuazione di una politica energetica integrata attraverso un programma
+di incentivi per l’impiego parsimonioso e razionale dell’energia (efficienza
+energetica), la produzione e l’utilizzazione di energia da fonti indigene
+rinnovabili e la distribuzione di energia termica tramite reti di
+teleriscaldamento, nonché attraverso il sostegno e la promozione
+della formazione, della postformazione e della consulenza nel
+settore dell’energia
+(del 25 gennaio 2016)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 –
 –
 
-visto il messaggio 21 dicembre 2010 n. 6434 del Consiglio di Stato;
-visto il rapporto 1° marzo 2011 n. 6434 R della Commissione della gestione e delle finanze,
+visto il messaggio 13 maggio 2015 n. 7091 del Consiglio di Stato,
+visto il rapporto 12 gennaio 2016 n. 7091 R della Commissione speciale energia,
 decreta:
 
-1È stanziato un credito quadro di fr. 65’000’000.–, per il periodo 2011-2020, relativo
+1È approvata la seconda tranche di fr. 30’000’000.– per il periodo 2016-2020, del
 Art. 1
-all’attuazione di una politica energetica integrata attraverso un programma di incentivi per
-l’impiego parsimonioso e razionale dell’energia (efficienza energetica), la produzione e
-l’utilizzazione di energia da fonti indigene rinnovabili e la distribuzione di energia termica tramite
-reti di teleriscaldamento, nonché attraverso il sostegno e la promozione della formazione, della
-postformazione e della consulenza nel settore dell’energia.
-2Il credito è diviso in due tranches, la prima di fr. 35’000’000.– per il periodo 2011-2015, la
-seconda di fr. 30’000’000.– per il periodo 2016-2020.
-3La seconda tranche diverrà effettiva solo con un voto confermativo del Gran Consiglio da tenersi
-entro la fine del 2015 nella forma del decreto legislativo sottoposto a referendum facoltativo.
+credito quadro complessivo, per il periodo 2011-2020, di fr. 65’000’000.– in conformità al decreto
+legislativo del 17 marzo 2011 concernente l’attuazione di una politica energetica integrata
+attraverso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia
+(efficienza energetica), la produzione e l’utilizzazione di energia da fonti indigene rinnovabili, l’uso
+di vettori energetici di transizione più puliti e sostenibili per i grandi consumatori ubicati nelle zone
+periferiche e la distribuzione di energia termica tramite reti di teleriscaldamento, nonché attraverso
+il sostegno e la promozione della formazione, della postformazione e della consulenza nel settore
+dell’energia.
+2Le rimanenze della prima tranche approvata con decreto legislativo del 17 marzo 2011 (art. 1)
+sono riportate sul periodo 2016-2020 in modo da raggiungere l’importo complessivo di fr.
+65’000’000.– sul periodo 2011-2020.
 
 Art. 2
-Il Consiglio di Stato ripartirà il credito quadro in crediti d’impegno in funzione delle
+Il Consiglio di Stato ripartisce il credito quadro in crediti d’impegno in funzione delle
 esigenze del programma d’incentivi.
 1Il Consiglio di Stato fissa, mediante decreto esecutivo, i criteri per la determinazione
 Art. 3
 dei sussidi.
-2Per l’attuazione dei compiti di formazione, postformazione e consulenza nel settore dell’energia, il
-Consiglio di Stato può attribuire un mandato di prestazione all’Associazione TicinoEnergia.
+2Per l’attuazione dei compiti di informazione, sensibilizzazione, consulenza, formazione e
+postformazione nel settore dell’energia, il Consiglio di Stato può attribuire un mandato di
+prestazione all’Associazione TicinoEnergia. Essa dovrà fornire un rendiconto tecnico e finanziario
+delle attività al Consiglio di Stato e al Gran Consiglio.
 
 Art. 4
-Con l’adozione del presente decreto legislativo decadono i decreti legislativi 3 giugno
-2009 concernente lo stanziamento di un credito:
-–
-di fr. 3’000’000.– allo scopo di promuovere la realizzazione di edifici secondo lo standard
-Minergie P e ECO e il risanamento di edifici secondo lo standard Minergie e
-–
-di fr. 3’000’000.– per promuovere lo sfruttamento dell’energia solare termica mediante la
-realizzazione di impianti solari termici,
-limitatamente ai crediti che a quel momento non saranno ancora impegnati. Quest’ultimi sono
-integrati nel credito quadro di cui all’art. 1.
-Art. 5
-Il Consiglio di Stato presenterà annualmente un rapporto comprendente il rendiconto
+Il Consiglio di Stato presenta annualmente un rapporto comprendente il rendiconto
 delle misure di promozione intraprese e l’analisi sui risultati ottenuti e la loro efficacia.
-1Il credito è iscritto al conto investimenti del Dipartimento del territorio, Sezione
-Art. 6
-protezione aria, acqua e suolo.
-2I contributi federali saranno accreditati alla corrispondente voce d’entrata.
+1Il credito è iscritto al conto investimenti del Dipartimento del territorio, Sezione per la
+Art. 5
+protezione dell’aria, dell’acqua e del suolo.
+2I contributi federali saranno accreditati alla corrispondente voce d’entrata. 1
+
+Pubblicato nel BU 2016, 152.
 
 1
 
-Art. 7
-Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
-pubblicato nel bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-1
-vigore.
-
-Pubblicato nel BU 2011, 259.
-
-1
-
-Entrata in vigore: 10 maggio 2011 - BU 2011, 259.
-
-2
+Entrata in vigore: 18 marzo 2016 - BU 2016, 152.
