@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-02-17"
-source: "https://www.lexfind.ch/tolv/123932/it"
+version: "2016-03-22"
+source: "https://www.lexfind.ch/tolv/123936/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -516,9 +516,6 @@ TarMed per le prestazioni ambulatoriali dei medici liberi professionisti - 11 no
 2014, 552).
 DE conc. la convenzione sottoscritta tra l’istituto per anziani Centro l’Orizzonte, Lugano e
 tarifsuisse per il pagamento delle spese di trasporto degli ospiti - 17 dicembre 2014 (BU 2015, 20).
-DE conc. il contratto di adesione alla convenzione amministrativa nazionale tra CURAVIVA
-Svizzera e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), sottoscritto dall’Associazione
-dei Comuni in ambito socio-sanitario (ACAS) e HSK - 27 gennaio 2015 (BU 2015, 78).
 DE conc. l’accordo tariffale per l’anno 2012 sottoscritto tra la Ars Medica Clinic, Gravesano e gli
 assicuratori del gruppo CSS (CSS, Intras, Arcosana e Sanagate) - 4 febbraio 2015 (BU 2015, 79).
 DE conc. l’accordo tariffale sottoscritto tra la Ars Medica Clinic, Gravesano e gli assicuratori del
@@ -543,12 +540,12 @@ malattie - 6 maggio 2015 (BU 2015, 305).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 6 maggio 2015 (BU 2015, 305).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
 - 20 maggio 2015 (BU 2015, 375).
-
 DE conc. la convenzione sottoscritta tra la Clinica Luganese, Lugano e tarifsuisse per la
 retribuzione delle prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto
 nel TarMed - 20 maggio 2015 (BU 2015, 376).
 DE conc. le convenzioni sottoscritte tra la Clinica Luganese, Lugano e gli assicuratori malattie - 20
 maggio 2015 (BU 2015, 377).
+
 DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle prestazioni
 ambulatoriali presso istituti ospedalieri privati - 20 maggio 2015 (BU 2015, 378).
 DE conc. gli accordi tariffali sottoscritti tra l’Ente ospedaliero cantonale e gli assicuratori malattie
@@ -576,25 +573,23 @@ DE conc. la convenzione sottoscritta tra le levatrici rappresentate dalla Federa
 levatrici, Sezione Ticino e tarifsuisse - 25 novembre 2015 (BU 2016, 37).
 DE conc. le convenzioni sottoscritte tra il Centro programma screening Ticino e gli assicuratori
 malattie per la remunerazione degli esami di screening mammografico secondo la LAMal - 15
-dicembre 2015
-(BU 2016, 73).
+dicembre 2015 (BU 2016, 73).
 DE conc. la convenzione sottoscritta tra l’Ente ospedaliero cantonale e tarifsuisse per la malattia
 occlusiva arteriosa periferica sintomatica, dallo stadio IIa secondo Fontaine, come previsto dal
 capitolo 11 «riabilitazione» dell’Ordinanza sulle prestazioni dell’assicurazione obbligatoria delle
 cure medico-sanitarie e dalle linee guida della Società svizzera di angiologia - 15 dicembre 2015
 (BU 2016, 74).
-DE conc. le convenzioni sottoscritte tra la Clinica psichiatrica cantonale dell’Organizzazione
-sociopsichiatrica cantonale, Mendrisio e gli assicuratori malattie, per la remunerazione delle
-prestazioni nell’ambito del progetto pilota Home Treatment - 3 febbraio 2016 (BU 2016, 189).
-DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Comunità familiare,
-Lugano e tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per
-
-pazienti dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) - 17 febbraio 2016
-(BU 2016, 190).
-DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ordine dei Medici del Cantone Ticino
-(OMCT) e la Cooperativa di acquisti Helsana-Sanitas-CPT (HSK), per quanto attiene al valore del
-punto TarMed per le prestazioni ambulatoriali dei medici liberi professionisti - del 17 febbraio 2016
-(BU 2016, 191).
+DE conc. il contratto di adesione alla convenzione amministrativa tra CURAVIVA Svizzera e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), sottoscritto tra l’Associazione dei Comuni in
+ambito socio-sanitario (ACAS) e HSK per quanto attiene alle cure acute e transitorie - 22 marzo
+2016 (BU 2016, 221).
+DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle prestazioni
+ambulatoriali presso istituti ospedalieri privati - 22 marzo 2016 ( BU 2016, 222).
+DE conc. la convenzione sottoscrittra tra i fisioterapisti rappresentati da physioswiss, la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e il gruppo CSS Assicurazione - 22 marzo
+2016 (BU 2016, 223).
+DE conc. l’accordo tariffale sottoscritto tra la Clinica Hildebrand, Brissago e tarifsuisse - 22 marzo
+2016 (BU 2016, 224).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
