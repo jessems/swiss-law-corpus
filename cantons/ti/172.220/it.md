@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2016-02-03"
-source: "https://www.lexfind.ch/tolv/123384/it"
+version: "2016-03-22"
+source: "https://www.lexfind.ch/tolv/123388/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -1817,6 +1817,49 @@ concessione degli aiuti finanziari per progetti fino a fr.
 DFE
 
 USE
+
+NO
+
+DL
+
+11.3.1.2
+
+3 cpv. 2
+
+pagamento dei contributi agli ERS
+
+CdS
+
+UAC
+
+NO
+
+DL
+
+11.3.1.2
+
+4
+
+firma dei contratti di mutuo
+
+CdS
+
+UAC
+
+NO
+
+DL
+
+11.3.1.2
+
+4
+
+pagamento acconti e liquidazioni in relazione agli aiuti
+concessi
+
+CdS
+
+UAC
 
 NO
 
@@ -6384,5 +6427,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55.
-L’allegato è aggiornato al 3 febbraio 2016.
+2016, 19; BU 2016, 54-55; BU 2016, 184.
+L’allegato è aggiornato al 22 marzo 2016.
