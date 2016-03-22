@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2016-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160204-fr-pdf-a.pdf"
+version: "2016-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 4 février 2016)
+(Etat le 23 mars 2016)
 
 Les Parties contractantes,
 désireuses de faciliter la circulation routière internationale et d’accroître la sécurité
@@ -373,8 +373,8 @@ ne pourra exiger que les conducteurs de cycles ou de cyclomoteurs en circulation
 internationale soient titulaires d’un permis de conduire; toutefois, les Parties contractantes qui auront, conformément au paragraphe 2 de l’article 54 de la présente
 Convention, fait une déclaration assimilant les cyclomoteurs aux motocycles pourront exiger un permis de conduire des conducteurs de cyclomoteurs en circulation
 internationale.
-5bis10. Les Parties contractantes prendront les mesures nécessaires afin que l’enseignement de la sécurité routière soit dispensé dans les écoles, à tous les niveaux,
-de façon systématique et continue.
+5bis. Les Parties contractantes prendront les mesures nécessaires afin que l’enseignement de la sécurité routière soit dispensé dans les écoles, à tous les niveaux, de façon
+systématique et continue.10
 
 9
 10
@@ -389,16 +389,16 @@ Circulation routière. Conv.
 
 0.741.10
 
-5ter11. Dans tous les cas où des cours de conduite pour apprentis conducteurs sont
+5ter. Dans tous les cas où des cours de conduite pour apprentis conducteurs sont
 dispensés par des établissements professionnels d’enseignement de la conduite, les
-législations nationales doivent fixer des exigences minimales relatives aux antécédents et aux qualifications du personnel chargé de dispenser lesdits cours.
-612. Les Parties contractantes s’engagent à communiquer à toute Partie contractante
+législations nationales doivent fixer des exigences minimales relatives aux antécédents et aux qualifications du personnel chargé de dispenser lesdits cours.11
+6. Les Parties contractantes s’engagent à communiquer à toute Partie contractante
 qui les leur demandera les renseignements propres à établir l’identité de la personne
 au nom de laquelle un véhicule à moteur, ou une remorque attelée à un tel véhicule,
 est immatriculé sur leur territoire lorsque la demande présentée indique que, sur le
 territoire de la Partie contractante demanderesse, le véhicule a été impliqué dans un
 accident ou le conducteur de ce véhicule a commis une infraction grave aux règlements sur la circulation routière pouvant donner lieu à des sanctions importantes ou
-au retrait du permis de conduire.
+au retrait du permis de conduire.12
 7. Les mesures qu’ont prises, ou prendront, les Parties contractantes, soit unilatéralement, soit par voie d’accords bilatéraux ou multilatéraux, pour faciliter la circulation routière internationale par la simplification des formalités de douane, de police
 et de santé et des autres formalités du même genre, ainsi que les mesures prises pour
 faire coïncider les compétences et les heures d’ouverture des bureaux et des postes
@@ -528,20 +528,20 @@ jetant, déposant ou abandonnant sur la route des objets ou matières ou en cré
 quelque autre obstacle sur la route. Les usagers de la route qui n’ont pu ainsi éviter
 de créer un obstacle ou un danger doivent prendre les mesures nécessaires pour le
 faire disparaître le plus tôt possible et, s’ils ne peuvent le faire disparaître immédiatement, pour le signaler aux autres usagers de la route.
-3.18 Les conducteurs doivent faire preuve d’une prudence accrue à l’égard des catégories d’usagers les plus vulnérables tels que les piétons et les cyclistes, et notamment les enfants, les personnes âgées et les handicapés.
-4.19 Les conducteurs doivent veiller à ce que leurs véhicules n’incommodent pas les
-usagers de la route et les riverains, notamment en provoquant du bruit, de la poussière ou de la fumée lorsqu’il est possible d’éviter de le faire.
-5.20 Le port d’une ceinture de sécurité est obligatoire pour les conducteurs et les
+3. Les conducteurs doivent faire preuve d’une prudence accrue à l’égard des catégories d’usagers les plus vulnérables tels que les piétons et les cyclistes, et notamment les enfants, les personnes âgées et les handicapés.18
+4. Les conducteurs doivent veiller à ce que leurs véhicules n’incommodent pas les
+usagers de la route et les riverains, notamment en provoquant du bruit, de la poussière ou de la fumée lorsqu’il est possible d’éviter de le faire.19
+5. Le port d’une ceinture de sécurité est obligatoire pour les conducteurs et les
 passagers des automobiles qui occupent les sièges équipés de ces ceintures, sauf
-dans les cas d’exemption prévus par la législation nationale.
+dans les cas d’exemption prévus par la législation nationale.20
 …21
 17
 18
 19
 20
 
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv. (RS
-0.741.101 annexe ch. 6).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 6).
 Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
 Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
 Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
@@ -567,32 +567,24 @@ nécessaires à la conduite du véhicule; cette disposition ne fait pas obstacle
 5.23 Tout conducteur doit constamment avoir le contrôle de son véhicule ou pouvoir
 guider ses animaux.
 …24
-6.25 Le conducteur d’un véhicule doit éviter toute activité autre que la conduite. La
-législation nationale devrait prescrire des règles sur l’utilisation des téléphones par
-les conducteurs de véhicules. En tout cas, la législation doit interdire l’utilisation par
-le conducteur d’un véhicule à moteur ou d’un cyclomoteur d’un téléphone tenu à la
-main lorsque le véhicule est en mouvement.
-Art. 926
+5bis. Les systèmes embarqués ayant une incidence sur la conduite du véhicule sont
+réputés conformes au par. 5 du présent article et au premier paragraphe de l’art. 13
+s’ils sont conformes aux prescriptions en matière de construction, de montage et
+d’utilisation énoncées dans les instruments juridiques internationaux relatifs aux
+véhicules à roues et aux équipements et pièces susceptibles d’être montés et/ou
+utilisés sur un véhicule à roues.25
+Les systèmes embarqués ayant une incidence sur la conduite d’un véhicule qui ne
+sont pas conformes aux prescriptions en matière de construction, de montage et
+d’utilisation susmentionnées sont réputés conformes au par. 5 du présent article et au
+premier paragraphe de l’art. 13 pour autant qu’ils puissent être neutralisés ou désactivés par le conducteur.26
 
-Troupeaux
-
-Il est recommandé que les législations nationales prévoient que, sauf dérogation accordée pour faciliter les migrations, les troupeaux soient fractionnés en tronçons de
-longueur modérée et séparés les uns des autres par des intervalles suffisamment
-grands pour la commodité de la circulation.
-Art. 10
-
-Place sur la chaussée27
-
-1. Le sens de la circulation doit être le même sur toutes les routes d’un Etat, réserve
-faite, le cas échéant, des routes servant exclusivement ou principalement au transit
-entre deux autres Etats.
 21
 22
 23
 24
 25
+
 26
-27
 
 10
 
@@ -604,18 +596,40 @@ Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 7).
 Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 7).
-Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 8).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 9).
+Les Règlements de l’ONU annexés à l’Accord concernant l’adoption de prescriptions
+techniques uniformes applicables aux véhicules à roues, aux équipements et aux pièces
+susceptibles d’être montés et/ou utilisés sur un véhicule à roues et les conditions de
+reconnaissance réciproque des homologations délivrées conformément à ces prescriptions, fait à Genève, le 20 mars 1958 (RS 0.741.411).
+Les Règlements techniques mondiaux de l’ONU élaborés dans le cadre de l’Accord concernant l’établissement de règlements techniques mondiaux applicables aux véhicules à
+roues, ainsi qu’aux équipements et pièces qui peuvent être montés et/ou utilisés sur les
+véhicules à roues, fait à Genève, le 25 juin 1998.
+Al. introduit par les Am. du 26 mars 2014, en vigueur depuis le 23 mars 2016
+(RO 2016 1019).
 
 Circulation routière. Conv.
 
 0.741.10
 
-…28
+6. Le conducteur d’un véhicule doit éviter toute activité autre que la conduite. La
+législation nationale devrait prescrire des règles sur l’utilisation des téléphones par
+les conducteurs de véhicules. En tout cas, la législation doit interdire l’utilisation par
+le conducteur d’un véhicule à moteur ou d’un cyclomoteur d’un téléphone tenu à la
+main lorsque le véhicule est en mouvement.27
+Art. 928
+
+Troupeaux
+
+Il est recommandé que les législations nationales prévoient que, sauf dérogation accordée pour faciliter les migrations, les troupeaux soient fractionnés en tronçons de
+longueur modérée et séparés les uns des autres par des intervalles suffisamment
+grands pour la commodité de la circulation.
+Art. 10
+
+Place sur la chaussée29
+
+1. Le sens de la circulation doit être le même sur toutes les routes d’un Etat, réserve
+faite, le cas échéant, des routes servant exclusivement ou principalement au transit
+entre deux autres Etats.
+…30
 2. Les animaux circulant sur la chaussée doivent être maintenus, dans toute la mesure possible, près du bord de la chaussée correspondant au sens de la circulation.
 3. Sans préjudice des dispositions contraires du paragraphe 1 de l’article 7, du paragraphe 6 de l’article 11 et des autres dispositions contraires de la présente Convention, tout conducteur de véhicule doit, autant que le lui permettent les circonstances,
 maintenir son véhicule près du bord de la chaussée correspondant au sens de la circulation. Les Parties contractantes ou leurs subdivisions peuvent toutefois prescrire
@@ -632,7 +646,27 @@ b)
 Sur les chaussées où la circulation se fait dans les deux sens et qui comportent trois voies, aucun conducteur ne doit emprunter la voie située au bord de
 la chaussée opposé à celui correspondant au sens de la circulation.
 
-6.29 Sans préjudice des dispositions de l’article 11, si une voie additionnelle est indiquée par des signaux, tout conducteur de véhicule qui se déplace lentement doit
+27
+28
+29
+30
+
+Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 8).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 9).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 9).
+
+11
+
+0.741.10
+
+Circulation routière
+
+6.31 Sans préjudice des dispositions de l’article 11, si une voie additionnelle est indiquée par des signaux, tout conducteur de véhicule qui se déplace lentement doit
 utiliser cette voie.
 Art. 11
 
@@ -652,27 +686,10 @@ circulation, a porté son véhicule ou ses animaux vers ce côté de la chaussé
 en vue soit de tourner de ce côté pour emprunter une autre route ou entrer
 dans une propriété riveraine, soit de s’arrêter de ce côté.
 
-c)30 La législation nationale peut autoriser les cyclistes et les cyclomotoristes à
+c)32 La législation nationale peut autoriser les cyclistes et les cyclomotoristes à
 dépasser les véhicules immobilisés ou les véhicules circulant lentement
 autres que les cycles et les cyclomoteurs du côté correspondant au sens de la
 circulation, à condition qu’il existe un espace suffisant.
-
-28
-29
-30
-
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 9).
-Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
-Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-
-11
-
-0.741.10
-
-Circulation routière
-
 2. Avant de dépasser, tout conducteur doit, sans préjudice des dispositions du paragraphe 1 de l’article 7 et de celles de l’article 14 de la présente Convention, s’assurer:
 a)
 
@@ -683,7 +700,7 @@ b)
 que celui qui le précède sur la même voie n’a pas signalé son intention de
 dépasser un tiers;
 
-c)31 qu’il peut le faire sans mettre en danger ou gêner la circulation en sens inverse en vérifiant notamment que la voie qu’il va emprunter est libre sur une
+c)33 qu’il peut le faire sans mettre en danger ou gêner la circulation en sens inverse en vérifiant notamment que la voie qu’il va emprunter est libre sur une
 distance suffisante et que la vitesse relative des deux véhicules permet d’effectuer le dépassement dans un délai suffisamment court;
 d)
 
@@ -696,6 +713,21 @@ présente Convention.
 dans les virages, à moins qu’il n’existe à ces endroits des voies matérialisées par des
 marques routières longitudinales et que le dépassement ne s’effectue sans sortir de
 celles de ces voies que les marques interdisent à la circulation venant en sens inverse.
+31
+32
+33
+
+12
+
+Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402)
+Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993(RO 1993 3402).
+
+Circulation routière. Conv.
+
+0.741.10
+
 4. Pendant qu’il dépasse, tout conducteur doit s’écarter de l’usager ou des usagers
 de la route dépassés de façon à laisser libre une distance latérale suffisante.
 5. a)
@@ -707,27 +739,12 @@ pour effectuer cette manœuvre et à condition de s’assurer que cela n’appor
 pas de gêne notable à des conducteurs de véhicules plus rapides survenant
 derrière le sien, rester sur la voie qu’il a empruntée pour le premier dépassement.
 
-b)32 Les Parties contractantes ou leurs subdivisions peuvent, toutefois, ne pas
+b)34 Les Parties contractantes ou leurs subdivisions peuvent, toutefois, ne pas
 rendre applicables les dispositions du présent paragraphe aux conducteurs de
 cycles, de cyclomoteurs, de motocycles et de véhicules qui ne sont pas des
 automobiles au sens de la présente Convention, ainsi qu’aux conducteurs
 d’automobiles dont la masse maximale autorisée excède 3500 kg (7700 livres) ou dont la vitesse par construction ne peut excéder 40 km (25 miles) à
 l’heure.
-
-31
-32
-
-12
-
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993
-(RO 1993 3402).
-Non applicable selon la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 10).
-
-Circulation routière. Conv.
-
-0.741.10
-
 6. Lorsque les dispositions du paragraphe 5a du présent article sont applicables et
 que la densité de la circulation est telle que les véhicules, non seulement occupent
 toute la largeur de la chaussée réservée à leur sens de circulation, mais encore ne
@@ -739,7 +756,7 @@ sans préjudice des dispositions du paragraphe 9 du présent article, le fait qu
 les véhicules d’une file circulent plus vite que les véhicules d’une autre file
 n’est pas considéré comme un dépassement au sens du présent article;
 
-b)33 un conducteur ne se trouvant pas sur la voie la plus rapprochée du bord de la
+b)35 un conducteur ne se trouvant pas sur la voie la plus rapprochée du bord de la
 chaussée correspondant au sens de la circulation doit ne changer de file que
 pour se préparer à tourner à droite ou à gauche ou à stationner, réserve faite
 des changements de voie opérés par les conducteurs conformément à la législation nationale qui résulterait de l’application des dispositions du paragraphe 5b du présent article.
@@ -750,7 +767,21 @@ marques longitudinales, de circuler en chevauchant ces marques.
 qui concerne le dépassement aux intersections et aux passages à niveau, aucun
 conducteur de véhicule ne doit dépasser un véhicule autre qu’un cycle à deux roues,
 un cyclomoteur à deux roues ou un motocycle à deux roues sans side-car:
+
+34
+35
+
+Non applicable selon la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 10).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 10).
+
+13
+
+0.741.10
 a)
+
+Circulation routière
 
 immédiatement avant et dans une intersection autre qu’un carrefour à sens
 giratoire, sauf:
@@ -760,29 +791,13 @@ l’intersection,
 iii) dans le cas où la circulation est réglée à l’intersection par un agent de la
 circulation ou par des signaux lumineux de circulation;
 
-b)34 immédiatement avant et sur des passages à niveau non munis de barrières ni
+b)36 immédiatement avant et sur des passages à niveau non munis de barrières ni
 de demi-barrières; les Parties contractantes ou leurs subdivisions pouvant,
 toutefois, permettre ce dépassement aux passages à niveau où la circulation
 routière est réglée par des signaux lumineux de circulation comportant un signal positif qui donne aux véhicules l’autorisation de passer.
 9. Un véhicule ne doit dépasser un autre véhicule s’approchant d’un passage pour
 piétons, délimité par des marques sur la chaussée ou signalé comme tel, ou arrêté à
-l’aplomb de celui-ci, qu’à allure suffisamment réduite pour pouvoir s’arrêter immédiatement35 si un piéton se trouve sur le passage. Aucune disposition du présent paragraphe ne sera interprétée comme empêchant les Parties contractantes ou leurs
-33
-34
-35
-
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 10).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 10).
-Nouveau mot selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-
-13
-
-0.741.10
-
-Circulation routière
-
+l’aplomb de celui-ci, qu’à allure suffisamment réduite pour pouvoir s’arrêter immédiatement37 si un piéton se trouve sur le passage. Aucune disposition du présent paragraphe ne sera interprétée comme empêchant les Parties contractantes ou leurs
 subdivisions d’interdire le dépassement à partir d’une certaine distance d’un passage
 pour piétons ou d’imposer des prescriptions plus strictes au conducteur d’un véhicule qui se propose de dépasser un autre véhicule arrêté à l’aplomb du passage.
 10. Tout conducteur, qui constate qu’un conducteur qui le suit désire le dépasser,
@@ -791,7 +806,7 @@ pas accélérer son allure. Lorsque l’insuffisance de largeur, le profil ou l�
 chaussée ne permettent pas, compte tenu de la densité de la circulation en sens inverse, de dépasser avec facilité et sans danger un véhicule lent, encombrant ou tenu
 de respecter une limite de vitesse, le conducteur de ce dernier véhicule doit ralentir
 et au besoin se ranger dès que possible pour laisser passer les véhicules qui le suivent.
-11.36 a) Les Parties contractantes ou leurs subdivisions peuvent, sur les chaussées à
+11.38 a) Les Parties contractantes ou leurs subdivisions peuvent, sur les chaussées à
 sens unique et sur les chaussées où la circulation se fait dans les deux sens
 lorsqu’au moins deux voies dans les agglomérations et trois voies hors des
 agglomérations sont réservées à la circulation dans le même sens et sont délimitées par des marques longitudinales:
@@ -799,16 +814,33 @@ i) autoriser les véhicules circulant dans une voie à dépasser, du côté corr
 voie;
 ii) rendre non applicables les dispositions du paragraphe 3 de l’article 10
 de la présente Convention;
+36
+37
+38
+
+14
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 10).
+Nouveau terme selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 10).
+
+Circulation routière. Conv.
+
+0.741.10
+
 sous réserve d’édicter des dispositions appropriées restreignant la possibilité
 de changer de voie.
 b)
-
-Art. 12
 
 Dans le cas prévu à l’alinéa a du présent paragraphe, le mode de conduite
 prévu sera réputé ne pas constituer un dépassement au sens de la présente
 Convention; toutefois, les dispositions du paragraphe 9 du présent article
 restent applicables.
+
+Art. 12
+
 Croisement
 
 1. Pour croiser, tout conducteur doit laisser libre une distance latérale suffisante et,
@@ -816,39 +848,42 @@ au besoin, serrer vers le bord de la chaussée correspondant au sens de la circu
 si, ce faisant, sa progression se trouve entravée par un obstacle ou par la présence
 d’autres usagers de la route, il doit ralentir et, au besoin, s’arrêter pour laisser passer
 l’usager ou les usagers venant en sens inverse.
-2.37 Sur les routes de montagne et sur les routes à forte pente qui ont des caractéristiques similaires, où le croisement est impossible ou difficile, il incombe au conducteur du véhicule descendant de ranger son véhicule pour laisser passer tout véhicule
+2.39 Sur les routes de montagne et sur les routes à forte pente qui ont des caractéristiques similaires, où le croisement est impossible ou difficile, il incombe au conducteur du véhicule descendant de ranger son véhicule pour laisser passer tout véhicule
 montant, sauf dans le cas où la façon dont sont disposés le long de la chaussée des
 refuges pour permettre aux véhicules de se ranger est telle que, compte tenu de la
-36
-37
-
-14
-
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 10).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 11).
-
-Circulation routière. Conv.
-
-0.741.10
-
 vitesse et de la position des véhicules, le véhicule montant dispose d’un refuge devant lui et qu’une marche arrière d’un des véhicules serait nécessaire si le véhicule
 montant ne se rangeait pas sur ce refuge. Dans le cas où l’un des deux véhicules qui
 vont se croiser doit faire marche arrière pour permettre le croisement, c’est le conducteur du véhicule descendant qui doit faire cette manoeuvre, sauf si celle-ci est
 manifestement plus facile pour le conducteur du véhicule montant. Les Parties contractantes ou leurs subdivisions peuvent, toutefois, pour certains véhicules ou certaines routes ou sections de routes, prescrire des règles spéciales différentes de celles
 du présent paragraphe.
-Art. 1338
+Art. 1340
 
 Vitesse et distance entre véhicules
 
-1.39 Tout conducteur de véhicule doit rester, en toutes circonstances, maître de son
+1.41 Tout conducteur de véhicule doit rester, en toutes circonstances, maître de son
 véhicule, de façon à pouvoir se conformer aux exigences de la prudence et à être
 constamment en mesure d’effectuer toutes les manœuvres qui lui incombent. Il doit,
 en réglant la vitesse de son véhicule, tenir constamment compte des circonstances,
 notamment de la disposition des lieux, de l’état de la route, de l’état et du chargement de son véhicule, des conditions atmosphériques et de l’intensité de la circulation, de manière à pouvoir arrêter son véhicule dans les limites de son champ de visibilité vers l’avant ainsi que devant tout obstacle prévisible. Il doit ralentir et, au
 besoin, s’arrêter toutes les fois que les circonstances l’exigent, notamment lorsque la
 visibilité n’est pas bonne.
+
+39
+40
+41
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 11).
+Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 12).
+
+15
+
+0.741.10
+
+Circulation routière
+
 2. Les législations nationales doivent fixer des limitations de vitesse maximale pour
 toutes les routes. Les législations nationales doivent aussi déterminer des limitations
 de vitesse applicables à certaines catégories de véhicules présentant un danger spécial en raison notamment de leur poids ou de leur chargement. Elles peuvent prévoir
@@ -861,24 +896,8 @@ l’article 34 ou assimilés comme tels par les législations nationales.
 5. Le conducteur d’un véhicule circulant derrière un autre véhicule doit laisser libre,
 derrière celui-ci, une distance de sécurité suffisante pour pouvoir éviter une collision
 en cas de ralentissement brusque ou d’arrêt subit du véhicule qui le précède.
-6.40 En dehors des agglomérations, en vue de faciliter les dépassements, les conducteurs de véhicules ou d’ensembles de véhicules de plus de 3500 kg (7700 livres) de
+6.42 En dehors des agglomérations, en vue de faciliter les dépassements, les conducteurs de véhicules ou d’ensembles de véhicules de plus de 3500 kg (7700 livres) de
 masse maximale autorisée, ou de plus de 10 m (33 pieds) de longueur hors tout doivent, sauf lorsqu’ils dépassent ou s’apprêtent à dépasser, adapter l’intervalle entre
-38
-39
-40
-
-Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 12).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 12).
-
-15
-
-0.741.10
-
-Circulation routière
-
 leurs véhicules et les véhicules à moteur les précédant de façon que les véhicules les
 dépassant puissent sans danger se rabattre dans l’intervalle laissé devant le véhicule
 dépassé. Cette disposition n’est toutefois applicable ni lorsque la circulation est très
@@ -896,12 +915,27 @@ Art. 14
 
 Prescriptions générales pour les manœuvres
 
-1.41 Tout conducteur qui veut exécuter une manœuvre, telle que sortir d’une file de
+1.43 Tout conducteur qui veut exécuter une manœuvre, telle que sortir d’une file de
 véhicules en stationnement ou y entrer, se déporter à droite ou à gauche sur la chaussée, tourner à gauche ou à droite pour emprunter une autre route ou pour entrer dans
 une propriété riveraine, doit ne commencer à exécuter cette manœuvre qu’après
 s’être assuré qu’il peut le faire sans risquer de constituer un danger pour les autres
 usagers de la route qui le suivent, le précèdent ou vont le croiser, compte tenu de
 leur position, de leur direction et de leur vitesse.
+
+42
+43
+
+16
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 12).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 13).
+
+Circulation routière. Conv.
+
+0.741.10
+
 2. Tout conducteur qui veut effectuer un demi-tour ou une marche arrière doit ne
 commencer à exécuter cette manœuvre qu’après s’être assuré qu’il peut le faire sans
 constituer un danger ou un obstacle pour les autres usagers de la route.
@@ -909,7 +943,7 @@ constituer un danger ou un obstacle pour les autres usagers de la route.
 l’avance au moyen de l’indicateur ou des indicateurs de direction de son véhicule,
 ou, à défaut, en faisant si possible un signe approprié avec le bras. L’indication donnée par le ou les indicateurs de direction doit continuer à être donnée pendant toute
 la durée de la manoeuvre. L’indication doit cesser dès que la manoeuvre est accomplie.
-Art. 1542
+Art. 1544
 
 Prescriptions particulières relatives aux véhicules des services
 réguliers de transport en commun
@@ -920,20 +954,6 @@ paragraphe 1 de l’article 17 de la présente Convention, ralentissent et, au b
 s’arrêtent pour laisser ces véhicules de transport en commun effectuer la manoeuvre
 nécessaire pour se remettre en mouvement au départ des arrêts signalés comme tels.
 Les dispositions ainsi édictées par les Parties contractantes ou leurs subdivisions ne
-41
-42
-
-16
-
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 13).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 14).
-
-Circulation routière. Conv.
-
-0.741.10
-
 modifient en rien l’obligation pour les conducteurs de véhicules de transport en
 commun de prendre, après avoir annoncé au moyen de leurs indicateurs de direction
 leur intention de se remettre en mouvement, les précautions nécessaires pour éviter
@@ -947,18 +967,31 @@ a)
 
 s’il veut quitter la route du côté correspondant au sens de la circulation, serrer le plus possible le bord de la chaussée correspondant à ce sens et exécuter sa manoeuvre dans un espace aussi restreint que possible;
 
-b)43 s’il veut quitter la route de l’autre côté, sous réserve de la possibilité pour les
+b)45 s’il veut quitter la route de l’autre côté, sous réserve de la possibilité pour les
 Parties contractantes ou leurs subdivisions d’édicter des dispositions différentes pour les cycles et les cyclomoteurs leur permettant notamment
 d’effectuer un changement de direction en traversant l’intersection en deux
 phases, serrer le plus possible l’axe médian de la chaussée s’il s’agit d’une
 chaussée à double sens, ou le bord opposé au côté correspondant au sens de
 la circulation s’il s’agit d’une chaussée à sens unique et, s’il veut s’engager
+44
+45
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 14).
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+
+17
+
+0.741.10
+
+Circulation routière
+
 sur une autre route à double sens, exécuter sa manœuvre de manière à aborder la chaussée de cette autre route par le côté correspondant au sens de la
 circulation.
-2.44 Pendant sa manœuvre de changement de direction, le conducteur doit, sans
-préjudice des dispositions de l’art. 21 de la présente Convention en ce qui concerne
-les piétons, laisser passer les usagers de la route sur la chaussée ou sur les autres
-parties de la même route qu’il s’apprête à quitter.
+2. Pendant sa manœuvre de changement de direction, le conducteur doit, sans préjudice des dispositions de l’art. 21 de la présente Convention en ce qui concerne les
+piétons, laisser passer les usagers de la route sur la chaussée ou sur les autres parties
+de la même route qu’il s’apprête à quitter.46
 Art. 17
 
 Ralentissement
@@ -972,20 +1005,7 @@ Il doit en outre, sauf lorsqu’il s’est assuré qu’il n’est suivi par auc
 l’est qu’à une distance très éloignée, indiquer son intention clairement et suffisamment à l’avance en faisant avec le bras un signe approprié; toutefois, cette disposition ne s’applique pas si l’indication de ralentissement est donnée par l’allumage sur
 le véhicule des feux-stop mentionnés au paragraphe 31 de l’annexe 5 de la présente
 Convention.
-43
-44
-
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-
-17
-
-0.741.10
 Art. 18
-
-Circulation routière
 
 Intersections et obligation de céder le passage
 
@@ -993,16 +1013,30 @@ Intersections et obligation de céder le passage
 2. Tout conducteur débouchant d’un sentier ou d’un chemin de terre sur une route
 qui n’est ni un sentier ni un chemin de terre est tenu de céder le passage aux véhicules circulant sur cette route. Aux fins du présent article, les termes «sentier» et
 «chemin de terre» pourront être définis dans les législations nationales.
-3.45 Tout conducteur débouchant d’une propriété riveraine sur une route est tenu de
+3.47 Tout conducteur débouchant d’une propriété riveraine sur une route est tenu de
 céder le passage aux véhicules circulant sur cette route.
 4. Sous réserve des dispositions du paragraphe 7 du présent article:
 a)
+
+46
+47
+
+18
 
 dans les Etats où le sens de la circulation est à droite, aux intersections autres
 que celles qui sont visées au paragraphe 2 du présent article et aux paragraphes 2 et 4 de l’article 25 de la présente Convention, le conducteur d’un
 véhicule est tenu de céder le passage aux véhicules venant sur sa droite;
 
-b)46 les Parties contractantes ou leurs subdivisions sur le territoire desquelles le
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 15).
+
+Circulation routière. Conv.
+
+0.741.10
+
+b)48 les Parties contractantes ou leurs subdivisions sur le territoire desquelles le
 sens de la circulation est à gauche sont libres de fixer comme elles
 l’entendent les règles de priorité aux intersections.
 5. Même si les signaux lumineux lui en donnent l’autorisation, un conducteur ne
@@ -1011,35 +1045,15 @@ qu’il serait vraisemblablement immobilisé dans l’intersection, gênant ou e
 ainsi la circulation transversale.
 6. Tout conducteur engagé dans une intersection où la circulation est réglée par des
 signaux lumineux de circulation peut évacuer l’intersection sans attendre que la circulation soit ouverte dans le sens où il va s’engager, mais à condition de ne pas gêner la circulation des autres usagers de la route qui avancent dans le sens où la circulation est ouverte.
-7 …47 Les conducteurs de véhicules ne se déplaçant pas sur rails ont l’obligation de
+7 …49 Les conducteurs de véhicules ne se déplaçant pas sur rails ont l’obligation de
 céder le passage aux véhicules se déplaçant sur rails.
-…48
+…50
 Art. 19
 
 Passages à niveau
 
 Tout usager de la route doit faire preuve d’une prudence accrue à l’approche et au
 franchissement des passages à niveau. En particulier:
-
-45
-46
-47
-48
-
-18
-
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 15).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 15).
-Mots abrogés par les Am. entrés en vigueur le 3 sept. 1993 (RO 1993 3402).
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 15).
-
-Circulation routière. Conv.
-
-0.741.10
-
 a)
 
 tout conducteur de véhicule doit circuler à une allure modérée;
@@ -1058,18 +1072,37 @@ si un passage à niveau n’est muni ni de barrières, ni de demi-barrières, ni
 signaux lumineux, aucun usager de la route ne doit s’y engager sans s’être
 assuré qu’aucun véhicule sur rails n’approche;
 
-d)49 il est interdit aux conducteurs de s’engager sur un passage à niveau sans
+d)51 il est interdit aux conducteurs de s’engager sur un passage à niveau sans
 S’assurer au préalable qu’il ne sera pas obligé de s’y immobiliser;
-e)50 aucun usager de la route ne doit prolonger indûment le franchissement d’un
+e)52 aucun usager de la route ne doit prolonger indûment le franchissement d’un
 passage à niveau; en cas d’immobilisation forcée d’un véhicule, son conducteur doit s’efforcer de l’amener hors de l’emprise des voies ferrées et, s’il
 ne peut le faire, prendre immédiatement toutes mesures en son pouvoir pour
 que les mécaniciens des véhicules sur rails soient prévenus suffisamment à
 temps de l’existence du danger.
+48
+49
+50
+51
+52
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 15).
+Mots abrogés par les Am. entrés en vigueur le 3 sept. 1993 (RO 1993 3402).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 15).
+Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Anciennement let. d.
+
+19
+
+0.741.10
 Art. 20
+
+Circulation routière
 
 Prescriptions applicables aux piétons
 
-1.51 Les Parties contractantes ou leurs subdivisions pourront ne rendre applicables
+1.53 Les Parties contractantes ou leurs subdivisions pourront ne rendre applicables
 les dispositions du présent article que dans les cas où la circulation de piétons sur la
 chaussée serait dangereuse ou serait gênante pour la circulation des véhicules.
 2. S’il existe, en bordure de la chaussée, des trottoirs ou des accotements praticables
@@ -1085,32 +1118,13 @@ b)
 les groupes de piétons conduits par un moniteur, ou formant un cortège,
 peuvent circuler sur la chaussée.
 
-…52
+…54
 3. S’il n’est pas possible d’utiliser les trottoirs ou les accotements ou en l’absence
 de ceux-ci, les piétons peuvent circuler sur la chaussée; lorsqu’il existe une piste cyclable et lorsque la densité de la circulation le leur permet, ils peuvent circuler sur
 cette piste cyclable, mais sans gêner le passage des cyclistes et des cyclomotoristes.
-
-49
-50
-51
-52
-
-Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Anciennement let. d.
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 16).
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 16).
-
-19
-
-0.741.10
-
-Circulation routière
-
-4.53 Lorsque des piétons circulent sur la chaussée en application des paragraphes 2
+4.55 Lorsque des piétons circulent sur la chaussée en application des paragraphes 2
 et 3 du présent article, ils doivent se tenir le plus près possible du bord de la chaussée.
-5.54 Il est recommandé que les législations nationales prévoient ce qui suit: lorsque
+5.56 Il est recommandé que les législations nationales prévoient ce qui suit: lorsque
 des piétons circulent sur la chaussée, ils doivent se tenir, sauf si cela est de nature à
 compromettre leur sécurité, du côté opposé à celui correspondant au sens de la circulation. Toutefois, les personnes qui poussent à la main un cycle, un cyclomoteur
 ou un motocycle doivent toujours se tenir du côté de la chaussée correspondant au
@@ -1129,31 +1143,17 @@ b)
 
 Pour traverser à un passage pour piétons signalé comme tel ou délimité par
 des marques sur la chaussée:
-i) si le passage est équipé de signaux lumineux pour les piétons, ceux-ci
-doivent obéir aux prescriptions indiquées par ces feux;
-ii) si le passage n’est pas équipé d’une telle signalisation, mais si la circulation des véhicules est réglée par des signaux lumineux de circulation ou par un agent de la circulation, les piétons ne doivent pas
-s’engager sur la chaussée tant que le signal lumineux ou le geste de
-l’agent de la circulation notifie que les véhicules peuvent y passer;
-iii) aux autres passages pour piétons, les piétons ne doivent pas s’engager
-sur la chaussée sans tenir compte de la distance et de la vitesse des véhicules qui s’en approchent.
-
-c)55 Pour traverser en dehors d’un passage pour piétons signalé comme tel ou délimité par des marques sur la chaussée, les piétons ne doivent pas s’engager
-sur la chaussée avant de s’être assurés qu’ils peuvent le faire sans gêner la
-circulation des véhicules.
-d)
-
-Une fois engagés dans la traversée d’une chaussée, les piétons ne doivent
-pas y allonger leur parcours, s’y attarder ou s’y arrêter sans nécessité.
-
-7. Toutefois, les Parties contractantes ou leurs subdivisions peuvent édicter des dispositions plus strictes pour les piétons traversant la chaussée.
 
 53
 54
 55
+56
 
 20
 
 Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 16).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 16).
 Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 16).
@@ -1162,9 +1162,27 @@ Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 
 Circulation routière. Conv.
 
-Art. 2156
-
 0.741.10
+
+i)
+
+si le passage est équipé de signaux lumineux pour les piétons, ceux-ci
+doivent obéir aux prescriptions indiquées par ces feux;
+ii) si le passage n’est pas équipé d’une telle signalisation, mais si la circulation des véhicules est réglée par des signaux lumineux de circulation ou par un agent de la circulation, les piétons ne doivent pas
+s’engager sur la chaussée tant que le signal lumineux ou le geste de
+l’agent de la circulation notifie que les véhicules peuvent y passer;
+iii) aux autres passages pour piétons, les piétons ne doivent pas s’engager
+sur la chaussée sans tenir compte de la distance et de la vitesse des véhicules qui s’en approchent.
+c)57 Pour traverser en dehors d’un passage pour piétons signalé comme tel ou délimité par des marques sur la chaussée, les piétons ne doivent pas s’engager
+sur la chaussée avant de s’être assurés qu’ils peuvent le faire sans gêner la
+circulation des véhicules.
+d)
+
+Une fois engagés dans la traversée d’une chaussée, les piétons ne doivent
+pas y allonger leur parcours, s’y attarder ou s’y arrêter sans nécessité.
+
+7. Toutefois, les Parties contractantes ou leurs subdivisions peuvent édicter des dispositions plus strictes pour les piétons traversant la chaussée.
+Art. 2158
 
 Comportement des conducteurs à l’égard des piétons
 
@@ -1174,6 +1192,10 @@ les piétons.
 l’article 11 et du paragraphe 1 de l’article 13 de la présente Convention, lorsqu’il
 existe sur la chaussée un passage pour piétons signalé comme tel ou délimité par des
 marques sur la chaussée:
+
+57
+58
+
 a)
 
 si la circulation des véhicules est réglée à ce passage par des signaux lumineux de circulation ou par un agent de la circulation, les conducteurs doivent, lorsqu’il leur est interdit de passer, s’arrêter avant de s’engager sur le
@@ -1191,7 +1213,17 @@ doivent s’approcher de ce passage qu’à allure suffisamment modérée pour
 ne pas mettre en danger les piétons qui s’y sont engagés ou qui s’y engagent;
 au besoin, ils doivent s’arrêter pour les laisser passer.
 
-3.57 Aucune disposition du présent article ne sera interprétée comme empêchant les
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 16).
+Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+21
+
+0.741.10
+
+Circulation routière
+
+3.59 Aucune disposition du présent article ne sera interprétée comme empêchant les
 Parties contractantes ou leurs subdivisions:
 –
 
@@ -1210,24 +1242,8 @@ par des marques sur la chaussée.
 la circulation, un véhicule de transport publie à un arrêt signalé comme tel doivent
 réduire leur vitesse et au besoin s’arrêter pour permettre aux voyageurs de monter
 dans ce véhicule ou d’en descendre.
-…58
-
-56
-57
-58
-
-Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 17).
-Pour les par. introduits, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 17).
-
-21
-
-0.741.10
+…60
 Art. 22
-
-Circulation routière
 
 Refuges sur la chaussée
 
@@ -1248,12 +1264,32 @@ Art. 23
 
 Arrêt et stationnement
 
-1.59 En dehors des agglomérations, les véhicules et animaux à l’arrêt ou en stationnement doivent être autant que possible placés hors de la chaussée. Aussi bien dans
+1.61 En dehors des agglomérations, les véhicules et animaux à l’arrêt ou en stationnement doivent être autant que possible placés hors de la chaussée. Aussi bien dans
 les agglomérations qu’en dehors de celles-ci, ils ne doivent pas être placés sur les
 pistes cyclables, les voies cyclables, les voies réservées aux véhicules des services
 réguliers de transport en commun, les pistes pour cavaliers, les chemins pour piétons, les trottoirs ou les accotements aménagés pour la circulation des piétons, sauf
-dans la mesure où la législation nationale applicable le permet.60
+dans la mesure où la législation nationale applicable le permet.62
+
+59
+60
+61
+62
+
+22
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 17).
+Pour les par. introduits, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 17).
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Nouvelle teneur de la phrase selon les Am. du 28 sept. 2004, en vigueur depuis le
+28 mars 2006 (RO 2007 3599).
+
+Circulation routière. Conv.
+
 2. a)
+
+0.741.10
 
 Les animaux et véhicules à l’arrêt ou en stationnement sur la chaussée doivent être placés aussi près que possible du bord de la chaussée. Un conducteur ne doit arrêter son véhicule ou stationner sur une chaussée que du côté
 correspondant pour lui au sens de la circulation; toutefois, cet arrêt ou stationnement est autorisé de l’autre côté lorsqu’il n’est pas possible du côté
@@ -1266,45 +1302,25 @@ cet autre côté, simultanément ou non avec l’arrêt et le stationnement du
 côté correspondant au sens de la circulation;
 iii) autoriser l’arrêt et le stationnement au milieu de la chaussée en des emplacements spécialement indiqués.
 
-b)61 Sauf dispositions contraires de la législation nationale, les véhicules autres
+b)63 Sauf dispositions contraires de la législation nationale, les véhicules autres
 que les cycles à deux roues, les cyclomoteurs à deux roues ou les motocycles
 à deux roues sans side-car ne doivent pas être à l’arrêt ou en stationnement
 en double file sur la chaussée. Les véhicules à l’arrêt ou en stationnement
-
-59
-60
-61
-
-22
-
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Nouvelle teneur de la phrase selon les Am. du 28 sept. 2004, en vigueur depuis le
-28 mars 2006 (RO 2007 3599).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 18).
-
-Circulation routière. Conv.
-
-0.741.10
-
 doivent, sous réserve des cas où la disposition des lieux permet qu’il en soit
 autrement, être rangés parallèlement au bord de la chaussée.
-3. a)62 Tout arrêt et tout stationnement d’un véhicule sont interdits sur la chaussée:
+3. a)64 Tout arrêt et tout stationnement d’un véhicule sont interdits sur la chaussée:
 i) sur les passages pour piétons, sur les passages pour cyclistes et sur les
 passages à niveau;
 ii) sur les voies de tramways ou de trains sur route ou si près de ces voies
 que la circulation de ces tramways ou de ces trains pourrait se trouver
 entravée, ainsi que, sous réserve de la possibilité pour les Parties contractantes ou leurs subdivisions de prévoir des dispositions contraires,
 sur les trottoirs et les pistes cyclables.
-…63
+…65
+b)
 
-62
 63
 64
 65
-66
-
-b)
 
 Tout arrêt et tout stationnement d’un véhicule sont interdits en tout endroit
 où ils constitueraient un danger, en particulier:
@@ -1312,31 +1328,12 @@ i) sous les passages supérieurs et dans les tunnels, sauf éventuellement à
 des emplacements spécialement indiqués;
 ii) sur la chaussée, à proximité des sommets des côtes et dans les virages,
 lorsque la visibilité est insuffisante pour que le dépassement du véhicule puisse se faire en toute sécurité, compte tenu de la vitesse des véhicules sur la section de route en cause;
-iii) sur la chaussée à la hauteur d’une marque longitudinale, lorsque
-l’alinéa b ii) du présent paragraphe ne s’applique pas mais que la largeur de la chaussée entre la marque et le véhicule est inférieure à 3 m.
-(10 pieds) et que la marque est telle que son franchissement est interdit
-aux véhicules qui l’aborderaient du même côté;
-iv)64 aux emplacements tels que le véhicule masquerait un signal routier ou
-un signal lumineux de circulation à la vue des usagers de la route;
-v)65 sur une voie additionnelle signalée pour les véhicules qui se déplacent
-lentement.
 
-c)
-
-Tout stationnement d’un véhicule sur la chaussée est interdit:
-i)66 aux abords des passages à niveau, des intersections et des arrêts d’autobus, de trolleybus ou de véhicules sur rails, sur les distances précisées
-par la législation nationale;
-ii) devant les entrées carrossables des propriétés;
-iii) à tout emplacement où le véhicule en stationnement empêcherait l’accès à un autre véhicule régulièrement stationné ou le dégagement d’un
-tel véhicule;
-
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 18).
 Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 18).
 Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 18).
-Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 18).
 
 23
@@ -1345,12 +1342,29 @@ Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 
 Circulation routière
 
+iii) sur la chaussée à la hauteur d’une marque longitudinale, lorsque
+l’alinéa b ii) du présent paragraphe ne s’applique pas mais que la largeur de la chaussée entre la marque et le véhicule est inférieure à 3 m.
+(10 pieds) et que la marque est telle que son franchissement est interdit
+aux véhicules qui l’aborderaient du même côté;
+iv)66 aux emplacements tels que le véhicule masquerait un signal routier ou
+un signal lumineux de circulation à la vue des usagers de la route;
+v)67 sur une voie additionnelle signalée pour les véhicules qui se déplacent
+lentement.
+c)
+
+Tout stationnement d’un véhicule sur la chaussée est interdit:
+i)68 aux abords des passages à niveau, des intersections et des arrêts d’autobus, de trolleybus ou de véhicules sur rails, sur les distances précisées
+par la législation nationale;
+ii) devant les entrées carrossables des propriétés;
+iii) à tout emplacement où le véhicule en stationnement empêcherait l’accès à un autre véhicule régulièrement stationné ou le dégagement d’un
+tel véhicule;
 iv) sur la chaussée centrale des routes à trois chaussées et, en dehors des
 agglomérations, sur les chaussées des routes indiquées comme prioritaires par une signalisation appropriée.
-v) …67
+v) …69
+
 4. Un conducteur ne doit pas quitter son véhicule ou ses animaux sans avoir pris
 toutes les précautions utiles pour éviter tout accident et, dans le cas d’une automobile, pour éviter qu’elle ne soit utilisée sans autorisation.
-5.68 Il est recommandé que les législations nationales prévoient que tout véhicule à
+5.70 Il est recommandé que les législations nationales prévoient que tout véhicule à
 moteur autre qu’un cyclomoteur à deux roues ou un motocycle à deux roues sans
 side-car, ainsi que toute remorque, attelée ou non, qui est immobilisé sur la chaussée
 hors d’une agglomération, soit signalé à distance, au moyen d’au moins un dispositif
@@ -1366,11 +1380,29 @@ b)
 lorsque le conducteur, dans d’autres cas, a été contraint d’immobiliser son
 véhicule à un endroit où l’arrêt est interdit.
 
-6.69 Rien dans le présent article ne saurait être interprété comme empêchant les
-Parties contractantes ou leurs subdivisions d’introduire d’autres dispositions en
-matière de stationnement et d’arrêt ou d’adopter des dispositions distinctes pour le
-stationnement et l’arrêt des cycles et des cyclomoteurs.
-…70
+6. Rien dans le présent article ne saurait être interprété comme empêchant les Parties contractantes ou leurs subdivisions d’introduire d’autres dispositions en matière
+66
+67
+68
+69
+70
+
+24
+
+Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 18).
+Abrogé par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 18).
+
+Circulation routière. Conv.
+
+0.741.10
+
+de stationnement et d’arrêt ou d’adopter des dispositions distinctes pour le stationnement et l’arrêt des cycles et des cyclomoteurs.71
+…72
 Art. 24
 
 Ouverture des portières
@@ -1381,36 +1413,14 @@ Art. 25
 
 Autoroutes et routes de caractère similaire
 
-1.71 Sur les autoroutes et, si la législation nationale en dispose ainsi, sur les routes
+1.73 Sur les autoroutes et, si la législation nationale en dispose ainsi, sur les routes
 spéciales d’accès aux autoroutes et de sortie des autoroutes:
 a)
 
-67
-68
-69
-70
-71
-
-24
-
 la circulation est interdite aux piétons, aux animaux, aux cycles, aux cyclomoteurs s’ils ne sont pas assimilés à des motocycles, et à tous les véhicules
-
-Abrogé par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 18).
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 18).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 19).
-
-Circulation routière. Conv.
-
-0.741.10
-
 autres que les automobiles et leurs remorque; ainsi qu’aux automobiles ou à
 leurs remorques qui ne seraient pas, par construction, susceptibles d’atteindre en palier une vitesse fixée par la législation nationale;
+
 b)
 
 il est interdit aux conducteurs:
@@ -1420,16 +1430,40 @@ hors de la bande d’urgence et, s’il ne peut le faire, signaler immédiatemen
 temps les autres conducteurs qui s’approchent,
 ii) de faire demi-tour ou marche arrière ou de pénétrer sur la bande de terrain centrale, y compris les raccordements transversaux reliant entre elles les deux chaussées.
 
-…72
-2.73 Les conducteurs débouchant sur une autoroute doivent céder le passage aux
-véhicules qui y circulent. S’il existe une voie d’accélération, ils doivent l’emprunter.
+…74
+2. Les conducteurs débouchant sur une autoroute doivent céder le passage aux
+véhicules qui y circulent. S’il existe une voie d’accélération, ils doivent
+l’emprunter.75
 3. Le conducteur qui quitte l’autoroute doit, suffisamment à temps, emprunter la
 voie de circulation correspondant à la sortie de l’autoroute et s’engager au plus tôt
 sur la voie de décélération si une telle voie existe.
-…74
-4.75 Pour l’application des paragraphes 1, 2 et 3 du présent article, sont assimilées
+
+71
+72
+73
+74
+75
+
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 18).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 19).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 19).
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+25
+
+0.741.10
+
+Circulation routière
+
+…76
+4.77 Pour l’application des paragraphes 1, 2 et 3 du présent article, sont assimilées
 aux autoroutes les autres routes réservées à la circulation automobile dûment signalées comme telles et ne desservant pas les propriétés riveraines.
-Art. 25bis76
+Art. 25bis78
 
 Prescriptions particulières applicables aux tunnels comportant une
 signalisation spéciale
@@ -1445,37 +1479,13 @@ b)
 
 de faire demi-tour;
 
-c)77 ...
+c)79 ...
 2. Même si le tunnel est éclairé, tout conducteur doit allumer ses feux de route ou
 ses feux de croisement.
-72
-73
-74
-75
-76
-77
-
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 19).
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 19).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 19).
-Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
-
-25
-
-0.741.10
-
-Circulation routière
-
-3.78 Le conducteur ne doit mettre son véhicule à l’arrêt ou en stationnement qu’en
-cas d’urgence ou de danger. Pour ce faire, il doit, si possible, utiliser les endroits
-spécialement signalés.
-4.79 En cas d’immobilisation prolongée des véhicules, le conducteur doit arrêter son
-moteur.
+3. Le conducteur ne doit mettre son véhicule à l’arrêt ou en stationnement qu’en cas
+d’urgence ou de danger. Pour ce faire, il doit, si possible, utiliser les endroits spécialement signalés.80
+4. En cas d’immobilisation prolongée des véhicules, le conducteur doit arrêter son
+moteur.81
 Art. 26
 
 Prescriptions particulières applicables aux cortèges et aux infirmes
@@ -1490,7 +1500,30 @@ cyclomotoristes et aux motocyclistes
 
 1. Nonobstant les dispositions du paragraphe 3 de l’article 10 de la présente Convention, les Parties contractantes ou leurs subdivisions peuvent ne pas interdire aux
 cyclistes de circuler à plusieurs de front.
-2.80 Il est interdit aux cyclistes de rouler sans tenir le guidon au moins d’une main,
+76
+77
+78
+79
+80
+81
+
+26
+
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 19).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 19).
+Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
+Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Anciennement par. 3.
+
+Circulation routière. Conv.
+
+0.741.10
+
+2.82 Il est interdit aux cyclistes de rouler sans tenir le guidon au moins d’une main,
 de se faire remorquer par un autre véhicule ou de transporter, traîner ou pousser des
 objets gênants pour la conduite ou dangereux pour les autres usagers de la route. Les
 mêmes dispositions sont applicables aux cyclomotoristes et aux motocyclistes, mais,
@@ -1500,37 +1533,15 @@ donner l’indication de la manœuvre décrite au paragraphe 3 de l’article 14
 leur véhicule; les Parties contractantes ou leurs subdivisions peuvent, toutefois, autoriser des dérogations à cette disposition, notamment autoriser le transport de passagers sur le ou les sièges supplémentaires qui seraient aménagés sur le cycle. Il
 n’est permis aux motocyclistes de transporter des passagers que dans le side-car, s’il
 en existe un, et sur le siège supplémentaire éventuellement aménagé derrière le conducteur.
-4.81 82 Lorsqu’il existe une voie cyclable ou une piste cyclable, les Parties contractantes ou leurs subdivisions peuvent interdire aux cyclistes de circuler sur le reste de
+4.83 Lorsqu’il existe une voie cyclable ou une piste cyclable, les Parties contractantes ou leurs subdivisions peuvent interdire aux cyclistes de circuler sur le reste de
 la chaussée. Dans le même cas, elles peuvent autoriser les cyclomotoristes à circuler
-78
-79
-80
-81
-82
-
-26
-
-Introduit par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Anciennement par. 3.
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 20).
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 20).
-
-Circulation routière. Conv.
-
-0.741.10
-
 sur la voie cyclable ou la piste cyclable et, si elles le jugent opportun, leur interdire
 de circuler sur le reste de la chaussée. La législation nationale doit préciser dans
 quelles conditions d’autres usagers de la route peuvent utiliser la voie cyclable ou la
 piste cyclable ou les traverser, de telle manière que la sécurité des cyclistes soit tout
-le temps assurée.
-…83
-Art. 27bis à 27quater 84
+le temps assurée.84
+…85
+Art. 27bis à 27quater 86
 Art. 28
 
 Avertissements sonores et lumineux
@@ -1547,7 +1558,31 @@ va être dépassé.
 
 L’émission de sons par les avertisseurs sonores ne doit pas se prolonger plus qu’il
 est nécessaire.
-2. Les conducteurs d’automobiles peuvent donner les avertissements lumineux définis au paragraphe 3 de l’article 32 de la présente Convention au lieu des avertissements sonores.85 Ils peuvent également le faire pendant la journée aux fins indiquées
+
+82
+83
+84
+85
+86
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 20).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 20).
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 20).
+Pour les art. 27 bis à 27 quater introduits, voir l’Ac. européen du 1er mai 1971 complétant
+la Conv. (RS 0.741.101 annexe ch. 20bis).
+
+27
+
+0.741.10
+
+Circulation routière
+
+2. Les conducteurs d’automobiles peuvent donner les avertissements lumineux définis au paragraphe 3 de l’article 32 de la présente Convention au lieu des avertissements sonores.87 Ils peuvent également le faire pendant la journée aux fins indiquées
 à l’alinéa b du paragraphe 1 du présent article, si cette façon de faire convient mieux
 en raison des circonstances.
 3. Les Parties contractantes ou leurs subdivisions peuvent autoriser l’emploi
@@ -1560,30 +1595,10 @@ Véhicules sur rails
 1. Lorsqu’une voie ferrée emprunte une chaussée, tout usager de la route doit, à
 l’approche d’un tramway ou d’un autre véhicule sur rails, dégager celle-ci dès que
 possible pour laisser le passage au véhicule sur rails.
-2.86 Les Parties contractantes ou leurs subdivisions peuvent adopter pour la circulation sur route des véhicules se déplaçant sur rails et pour le croisement ou le dépassement de ces véhicules des règles spéciales différentes de celles qui sont définies au
+2.88 Les Parties contractantes ou leurs subdivisions peuvent adopter pour la circulation sur route des véhicules se déplaçant sur rails et pour le croisement ou le dépassement de ces véhicules des règles spéciales différentes de celles qui sont définies au
 présent chapitre. Toutefois, les Parties contractantes ou leurs subdivisions ne peuvent adopter de dispositions contraires à celles du paragraphe 7 de l’article 18 de la
 présente Convention.
-
-83
-84
-85
-86
-
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 20).
-Pour les art. 27 bis à 27 quater introduits, voir l’Ac. européen du 1er mai 1971 complétant
-la Conv. (RS 0.741.101 annexe ch. 20bis).
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 21).
-
-27
-
-0.741.10
-
-Circulation routière
-
-…87
+…89
 Art. 30
 
 Chargement des véhicules
@@ -1592,6 +1607,13 @@ Chargement des véhicules
 de ce véhicule ne doit jamais dépasser la masse maximale autorisée.
 2. Tout chargement d’un véhicule doit être disposé et, au besoin, arrimé de telle
 manière qu’il ne puisse:
+
+87
+88
+89
+
+28
+
 a)
 
 mettre en danger des personnes ou causer des dommages à des propriétés
@@ -1613,22 +1635,26 @@ masquer les feux, y compris les feux-stop et les indicateurs de direction, les
 catadioptres, les numéros d’immatriculation et le signe distinctif de l’Etat
 d’immatriculation dont le véhicule doit être muni aux termes de la présente
 Convention ou de la législation nationale, ou masquer les signes faits avec le
+
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 21).
+Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 21).
+
+Circulation routière. Conv.
+
+0.741.10
+
 bras, conformément aux dispositions du paragraphe 3 de l’article 14 ou à
 celles du paragraphe 2 de l’article 17 de la présente Convention.
-
 3. Tous les accessoires, tels que câbles, chaînes, bâches, servant à arrimer ou à protéger le chargement doivent serrer celui-ci et être fixés solidement. Tous les accessoires servant à protéger le chargement doivent satisfaire aux conditions prévues
 pour le chargement au paragraphe 2 du présent article.
-4.88 Les chargements dépassant du véhicule vers l’avant, vers l’arrière ou sur les
+4.90 Les chargements dépassant du véhicule vers l’avant, vers l’arrière ou sur les
 côtés doivent être signalés de façon bien visible dans tous les cas où leurs contours
 risquent de n’être pas perçus des conducteurs des autres véhicules; la nuit, cette
 signalisation doit être faite à l’avant par un feu blanc et un dispositif réfléchissant
 blanc et à l’arrière par un feu rouge et un dispositif réfléchissant rouge. En particulier, sur les véhicules à moteur,
-
-87
-88
-
-28
-
 a)
 
 les chargements dépassant l’extrémité du véhicule de plus d’un mètre (3
@@ -1642,18 +1668,9 @@ extérieur du feu-position avant du véhicule doivent être signalés la nuit ve
 l’avant et il en est de même, vers l’arrière, de ceux dont l’extrémité latérale
 se trouve à plus de 0,40 m (16 pouces) du bord extérieur du feu-position arrière rouge du véhicule.
 
-Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 21).
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 22).
-
-Circulation routière. Conv.
-
-0.741.10
-
 5. Rien dans le paragraphe 4 du présent article ne saurait être interprété comme empêchant les Parties contractantes ou leurs subdivisions d’interdire, de limiter ou de
 soumettre à autorisation spéciale les dépassements du chargement visés audit paragraphe 4.
-Art. 30bis89
+Art. 30bis91
 
 Transport de passagers
 
@@ -1666,6 +1683,10 @@ Comportement en cas d’accident
 1. Sans préjudice des dispositions des législations nationales en ce qui concerne
 l’obligation de porter secours aux blessés, tout conducteur, ou tout autre usager de la
 route, impliqué dans un accident de la circulation, doit:
+
+90
+91
+
 a)
 
 s’arrêter aussitôt que cela lui est possible sans créer un danger supplémentaire pour la circulation;
@@ -1675,8 +1696,18 @@ b)
 s’efforcer d’assurer la sécurité de la circulation au lieu de l’accident et , si
 une personne a été tuée ou grièvement blessée dans l’accident, d’éviter, dans
 la mesure où cela n’affecte pas la sécurité de la circulation, la modification
-de l’état des lieux et la disparition des traces qui peuvent être utiles pour établir les responsabilités;
 
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 22).
+Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+29
+
+0.741.10
+
+Circulation routière
+
+de l’état des lieux et la disparition des traces qui peuvent être utiles pour établir les responsabilités;
 c)
 
 si d’autres personnes impliquées dans l’accident le lui demandent, leur communiquer son identité;
@@ -1686,32 +1717,16 @@ d)
 si une personne a été blessée ou tuée dans l’accident, avertir la police et rester ou revenir sur le lieu de l’accident jusqu’à l’arrivée de celle-ci, à moins
 qu’il n’ait été autorisé par elle à quitter les lieux ou qu’il ne doive porter secours aux blessés ou être lui-même soigné.
 
-…90
+…92
 2. Les Parties contractantes ou leurs subdivisions peuvent, dans leur législation nationale, s’abstenir d’imposer la prescription prévue à l’alinéa d du paragraphe 1 du
 présent article, lorsqu’aucune blessure grave n’a été causée et qu’aucune des personnes impliquées dans l’accident n’exige que la police soit avertie.
-Art. 3291
+Art. 3293
 
 Règles d’utilisation des feux
 
 1. Entre la tombée de la nuit et le lever du jour, ainsi qu’en toute autre circonstance
 où la visibilité est insuffisante du fait, par exemple, de brouillard, de chute de neige
 ou de forte pluie, les feux ci-après doivent être allumés sur un véhicule en mouvement:
-
-89
-90
-91
-
-Introduit par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 24).
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-
-29
-
-0.741.10
-
-Circulation routière
-
 a)
 
 sur les véhicules à moteur et les cyclomoteurs, les feux-route ou feux-croisement et les feux-position arrière, selon l’équipement prescrit par la présente
@@ -1722,6 +1737,12 @@ b)
 sur les remorques, les feux-position avant si ces feux sont prescrits au paragraphe 30 de l’annexe 5 de la présente Convention et au moins deux feuxposition arrière.
 
 2. Les feux-route doivent être éteints et remplacés par les feux-croisement:
+
+92
+93
+
+30
+
 a)
 
 dans les agglomérations lorsque la route est suffisamment éclairée et en dehors des agglomérations lorsque la chaussée est éclairée de façon continue et
@@ -1737,6 +1758,14 @@ c)
 dans toute autre circonstance où il est nécessaire de ne pas éblouir les autres
 usagers de la route ou les usagers d’une voie d’eau ou d’une voie ferrée qui
 longe la route.
+
+Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 24).
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+Circulation routière. Conv.
+
+0.741.10
 
 3. Toutefois, lorsqu’un véhicule en suit un autre à faible distance, les feux-route
 peuvent être utilisés pour donner un avertissement lumineux dans les conditions prévues au paragraphe 2 de l’article 28 de l’intention de dépasser.
@@ -1758,12 +1787,6 @@ feux-position avant et arrière. En cas de brouillard épais, de chute. de neige
 pluie ou de conditions analogues, les feux-croisement ou les feux-brouillard avant
 peuvent être utilisés. Dans ces conditions, les feux-brouillard arrière peuvent être
 utilisés en complément des feux-position arrière.
-30
-
-Circulation routière. Conv.
-
-0.741.10
-
 9. Par dérogation aux dispositions du paragraphe 8 du présent article, à l’intérieur
 d’une agglomération, les feux-position avant et arrière peuvent être remplacés par
 des feux de stationnement, à condition que:
@@ -1795,6 +1818,12 @@ c)
 lorsqu’il s’agit de cyclomoteurs et de motocycles à deux roues sans side-car
 et non munis de batterie, tout au bord de la chaussée dans une agglomération.
 
+31
+
+0.741.10
+
+Circulation routière
+
 11. La législation nationale peut accorder des dérogations aux dispositions des paragraphes 8 et 9 du présent article pour les véhicules à l’arrêt ou en stationnement à
 l’intérieur d’une agglomération, dans des rues où la circulation est très faible.
 12. Les feux-marche arrière ne peuvent être utilisés que lorsque le véhicule fait
@@ -1825,14 +1854,8 @@ L’utilisation de feux d’avertissement émettant d’autres couleurs peut êt
 par la législation nationale.
 15. En aucun cas, un véhicule ne doit être équipé de feux rouges à l’avant ou de
 feux blancs à l’arrière, sous réserve des dérogations indiquées au paragraphe 61 de
-31
-
-0.741.10
-
-Circulation routière
-
 l’annexe 5. Un véhicule ne doit pas être modifié ni être équipé de feux supplémentaires d’une manière qui risque de contrevenir à la présente disposition.
-Art. 3392
+Art. 3394
 
 Règles d’éclairage applicables aux véhicules qui ne sont pas
 mentionnés dans l’article 32 et à certains usagers de la route
@@ -1842,13 +1865,23 @@ tombée de la nuit et le lever du jour doit avoir au moins un feu blanc ou jaune
 ou qu’un feu à l’arrière, ce feu doit être placé sur l’axe du véhicule ou du côté opposé à celui correspondant au sens de la circulation.
 a)
 
+94
+
+32
+
 Les charrettes à bras, c’est-à-dire les charrettes tirées ou poussées à la main,
 doivent avoir au moins un feu blanc ou jaune sélectif à l’avant, et au moins
 un feu rouge à l’arrière. Ces deux feux peuvent être émis par un dispositif
 unique placé du côté opposé à celui correspondant au sens de la circulation.
+
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+Circulation routière. Conv.
+
+0.741.10
+
 Les feux ne sont pas obligatoires sur les charrettes à bras d’une largeur
 maximale de 1 m.
-
 b)
 
 Les véhicules à traction animale doivent avoir deux feux blancs ou jaune sélectif à l’avant et deux feux rouges à l’arrière. Toutefois, la législation nationale peut autoriser que la signalisation de ces véhicules soit réalisée au
@@ -1877,23 +1910,13 @@ b)
 Les feux visés à l’alinéa a) du présent paragraphe ne sont pas requis dans les
 agglomérations éclairées de façon appropriée.
 
-92
-
-32
-
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-
-Circulation routière. Conv.
-
 Art. 34
-
-0.741.10
 
 Dérogations
 
 1. Dès que l’approche d’un véhicule prioritaire est signalée par les avertisseurs spéciaux, lumineux et sonores de ce véhicule, tout usager de la route doit dégager le
 passage sur la chaussée et, au besoin, s’arrêter.
-2.93 Les législations nationales peuvent prévoir que les conducteurs de véhicules
+2.95 Les législations nationales peuvent prévoir que les conducteurs de véhicules
 prioritaires ne sont pas tenus, quand leur circulation est annoncée par les avertisseurs
 spéciaux du véhicule et sous réserve de ne pas mettre en danger les autres usagers de
 la route, de respecter tout ou partie des dispositions du présent chapitre Il autres que
@@ -1901,6 +1924,17 @@ celles du paragraphe 2 de l’article 6.
 3. Les législations nationales peuvent déterminer dans quelle mesure le personnel
 travaillant à la construction, à la réparation ou à l’entretien de la route, y compris les
 conducteurs des engins employés pour les travaux, n’est pas tenu, sous réserve
+95
+
+Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+(RS 0.741.101 annexe ch. 26).
+
+33
+
+0.741.10
+
+Circulation routière
+
 d’observer toutes précautions utiles, de respecter pendant leur travail les dispositions
 du présent chapitre II.
 4. Pour dépasser ou croiser les engins visés au paragraphe 3 du présent article pendant qu’ils participent aux travaux sur la route, les conducteurs des autres véhicules
@@ -1911,8 +1945,6 @@ Conditions à remplir par les automobiles et les remorques pour être
 admises en circulation internationale
 Art. 35
 1. a)
-
-93
 
 Immatriculation
 Pour bénéficier des dispositions de la présente Convention, tout automobile
@@ -1928,44 +1960,41 @@ est indiquée à l’annexe 2 de la présente Convention;
 – le nom ou la marque de fabrique du constructeur du véhicule;
 – le numéro d’ordre du châssis (numéro de fabrication ou numéro de série
 du constructeur);
-
-Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
-(RS 0.741.101 annexe ch. 26).
-
-33
-
-0.741.10
-
-Circulation routière
-
-–
-
-s’il s’agit d’un véhicule destiné au transport de marchandises, la masse
+– s’il s’agit d’un véhicule destiné au transport de marchandises, la masse
 maximale autorisée;
-s’il s’agit d’un véhicule destiné au transport de marchandises, la masse
-à vide94;
-la période de validité, si elle n’est pas illimitée.
-
-–
-–
-
+– s’il s’agit d’un véhicule destiné au transport de marchandises, la masse
+à vide96;
+– la période de validité, si elle n’est pas illimitée.
 Les indications portées sur le certificat sont soit uniquement en caractères latins ou en cursive dite anglaise, soit répétées de cette façon.
+
 b)
 
 Les Parties contractantes ou leurs subdivisions peuvent, toutefois, décider
 que, sur les certificats délivrés sur leur territoire, l’année de fabrication sera
 indiquée au lieu de la date de la première immatriculation.
 
-c)95 Pour les automobiles des catégories A et B définies aux annexes 6 et 7 de la
+c)97 Pour les automobiles des catégories A et B définies aux annexes 6 et 7 de la
 présente Convention ainsi que, si possible, pour les autres automobiles:
-i) le signe distinctif de l’Etat d’immatriculation défini à l’annexe 3 de ladite Convention doit figurer en tête du certificat;
+96
+
+34
+
+Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+Circulation routière. Conv.
+
+0.741.10
+
+i)
+
+le signe distinctif de l’Etat d’immatriculation défini à l’annexe 3 de ladite Convention doit figurer en tête du certificat;
 ii) les huit indications que, conformément aux dispositions de l’alinéa a)
 du présent paragraphe, tout certificat d’immatriculation doit porter doivent être précédées ou suivies respectivement des lettres A, B, C, D, E,
 F, G et H;
 iii) le titre du certificat inscrit dans la langue ou les langues nationales du
 pays d’immatriculation peut être précédé ou suivi de la mention, en
 français, «certificat d’immatriculation».
-d)96 Pour les remorques (y compris les semi-remorques) qui sont importées temporairement par un mode de transport autre que la route, une photocopie du
+d)98 Pour les remorques (y compris les semi-remorques) qui sont importées temporairement par un mode de transport autre que la route, une photocopie du
 certificat d’immatriculation, certifiée conforme par l’autorité qui a délivré ce
 certificat, doit être considérée comme suffisante.
 2. Par dérogation aux dispositions du paragraphe 1 du présent article, un véhicule
@@ -1979,22 +2008,7 @@ véhicule.
 pourvues créent un service chargé, à l’échelon national ou régional, d’enregistrer les
 automobiles mises en circulation et de centraliser, par véhicule, les renseignements
 portés sur chaque certificat d’immatriculation.
-
-94
-95
-96
-
-34
-
-Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
-
-Circulation routière. Conv.
-
 Art. 36
-
-0.741.10
 
 Numéro d’immatriculation
 
@@ -2005,13 +2019,28 @@ numéro qu’à l’arrière.
 son numéro d’immatriculation. Dans le cas d’une automobile tractant une ou plusieurs remorques, la remorque unique ou la dernière remorque, si elle n’est pas immatriculée, doit porter le numéro d’immatriculation du véhicule tracteur.
 3. La composition et les modalités d’apposition du numéro d’immatriculation visé
 au présent article doivent être conformes aux dispositions de l’annexe 2 de la présente Convention.
+
+97
+98
+
+Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Introduite par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+
+35
+
+0.741.10
 Art. 37
+
+Circulation routière
 
 Signe distinctif de l’Etat d’immatriculation
 
-1.97a) Toute automobile en circulation internationale doit porter à l’arrière, en sus
+1. a)
+
+Toute automobile en circulation internationale doit porter à l’arrière, en sus
 de son numéro d’immatriculation, le signe distinctif de l’Etat où elle est
 immatriculée.
+
 b)
 
 Ce signe peut être porté soit séparément de la plaque d’immatriculation, soit
@@ -2021,47 +2050,55 @@ c)
 
 Lorsque le signe distinctif est incorporé à la plaque d’immatriculation, il doit
 également être reproduit sur la plaque d’immatriculation avant du véhicule
-dès lors que cette dernière est obligatoire.
+dès lors que cette dernière est obligatoire.99
 
 2. Toute remorque attelée à une automobile et devant, en vertu de l’art. 36 de la
 présente Convention, porter à l’arrière un numéro d’immatriculation doit aussi porter
 à l’arrière, soit séparément de la plaque d’immatriculation, soit incorporé à celle-ci,
-le signe distinctif de l’Etat où ce numéro d’immatriculation a été délivré.98 Les
+le signe distinctif de l’Etat où ce numéro d’immatriculation a été délivré.100 Les
 dispositions du présent paragraphe s’appliquent même si la remorque est immatriculée dans un Etat autre que l’Etat d’immatriculation de l’automobile à laquelle
 elle est attelée; si la remorque n’est pas immatriculée, elle doit porter à l’arrière le
 signe distinctif de l’Etat d’immatriculation du véhicule tracteur, sauf lorsqu’elle circule dans cet Etat.
-3.99 La composition et les modalités d’apposition ou d’incorporation du signe
-distinctif sur la plaque d’immatriculation doivent répondre aux conditions définies
-dans les annexes 2 et 3 de la présente Convention.
+3. La composition et les modalités d’apposition ou d’incorporation du signe distinctif sur la plaque d’immatriculation doivent répondre aux conditions définies dans les
+annexes 2 et 3 de la présente Convention.101
 Art. 38
 
 Marques d’identification
 
 Toute automobile et toute remorque en circulation internationale doivent porter les
 marques d’identification définies à l’annexe 4 de la présente Convention.
-97
-98
-99
-
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-
-35
-
-0.741.10
 Art. 39
 
-Circulation routière
+Prescriptions techniques et inspection des véhicules102
 
-Prescriptions techniques et inspection des véhicules100
+1. 1. Toute automobile, toute remorque et tout ensemble de véhicules en circulation internationale doivent satisfaire aux dispositions de l’annexe 5 de la présente
+Convention. Ils doivent, en outre, être en bon état de marche. Lorsque ces véhicules
+sont équipés de systèmes, de pièces ou d’équipements qui sont conformes aux prescriptions techniques de construction, de montage et d’utilisation énoncées dans les
+instruments juridiques internationaux visés au par. 5bis de l’art. 8 de la présente
+Convention, ils sont réputés conformes à l’annexe 5.103
+2. Les législations nationales doivent prescrire un contrôle technique périodique:
+99
+100
+101
+102
+103
 
-1. Toute automobile, toute remorque et tout ensemble de véhicules en circulation
-internationale doivent satisfaire aux dispositions de l’annexe 5 de la présente Convention. Ils doivent, en outre, être en bon état de marche.
-2.101 Les législations nationales doivent prescrire un contrôle technique périodique:
+36
+
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
+Introduit par les Am. du 26 mars 2014, en vigueur depuis le 23 mars 2016
+(RO 2016 1019).
+
+Circulation routière. Conv.
+
+0.741.10
+
 a)
 
 Des automobiles affectées au transport de personnes et comportant, outre le
@@ -2070,41 +2107,40 @@ siège du conducteur, plus de huit places assises;
 b)
 
 Des automobiles affectées au transport de marchandises dont la masse maximale autorisée dépasse 3500 kg ainsi que des remorques conçues pour être
-attelées à de tels véhicules.
+attelées à de tels véhicules.104
 
-3.102 Les législations nationales étendront, autant que possible, les dispositions du
-paragraphe 2 à d’autres catégories de véhicules.
+3. Les législations nationales étendront, autant que possible, les dispositions du
+paragraphe 2 à d’autres catégories de véhicules.105
 Art. 40
 
-Dispositions transitoires103
+Dispositions transitoires106
 
 1. Pendant dix ans à partir de l’entrée en vigueur de la présente Convention conformément au paragraphe 1 de l’article 47, les remorques en circulation internationale
 bénéficieront, quelle que soit leur masse maximale autorisée, des dispositions de la
 présente Convention, même si elles ne sont pas immatriculées.
-2.104 Le certificat d’immatriculation doit être conforme aux prescriptions du paragraphe 1 de l’article 35 dans les cinq ans qui suivent son entrée en vigueur. Les certificats délivrés avant cette échéance sont mutuellement reconnus jusqu’à la date limite
-de validité qui y est indiquée.
+2. Le certificat d’immatriculation doit être conforme aux prescriptions du paragraphe 1 de l’article 35 dans les cinq ans qui suivent son entrée en vigueur. Les certificats délivrés avant cette échéance sont mutuellement reconnus jusqu’à la date limite
+de validité qui y est indiquée.107
 
 Chapitre IV Conducteurs d’automobiles
-Art. 41105
+Art. 41108
 1. a)
 
 Permis de conduire
 
 Tout conducteur d’une automobile doit être titulaire d’un permis de conduire;
 
-b)106 Les Parties contractantes s’engagent à faire en sorte que les permis de conduire ne soient délivrés qu’après vérification par les autorités compétentes
+b)109 Les Parties contractantes s’engagent à faire en sorte que les permis de conduire ne soient délivrés qu’après vérification par les autorités compétentes
 que le conducteur détient les connaissances et capacités requises. Les personnes habilitées à effectuer cette vérification doivent détenir les qualifications appropriées. Le contenu et les modalités des épreuves théorique et pratique sont définis par la législation nationale;
-100
-101
-102
-103
+c)110 La législation nationale doit fixer les conditions pour l’obtention d’un permis de conduire. Notamment, elle doit définir les âges minimaux pour détenir un permis de conduire, les aptitudes médicales à remplir et les conditions
+de réussite aux épreuves théorique et pratique.
+
 104
 105
 106
+107
+108
+109
 
-36
-
-Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 Nouvelle teneur selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
@@ -2112,20 +2148,24 @@ Introduit selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 Mis à jour selon les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
 (RO 2007 3599).
+110 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
 
-Circulation routière. Conv.
+37
 
 0.741.10
 
-c)107 La législation nationale doit fixer les conditions pour l’obtention d’un permis de conduire. Notamment, elle doit définir les âges minimaux pour détenir un permis de conduire, les aptitudes médicales à remplir et les conditions
-de réussite aux épreuves théorique et pratique.
+Circulation routière
+
 d)
 
 Aucune disposition de la présente Convention ne doit être interprétée
 comme interdisant aux Parties contractantes ou à leurs subdivisions d’exiger
 des permis de conduire pour les autres véhicules à moteur et pour les cyclomoteurs.
 
-2. 108a) Les Parties contractantes reconnaîtront:
+2. a)
+
+Les Parties contractantes reconnaîtront:
 i) tout permis national conforme aux dispositions de l’annexe 6 de la présente Convention;
 ii) tout permis international conforme aux dispositions de l’annexe 7 de la
 présente Convention, à condition qu’il soit présenté avec le permis
@@ -2133,7 +2173,8 @@ national correspondant;
 comme valables pour la conduite sur leurs territoires, d’un véhicule qui
 rentre dans les catégories couvertes par les permis, à condition que lesdits
 permis soient en cours de validité et qu’ils aient été délivrés par une autre
-Partie contractante ou une de ses subdivisions ou par une association habilitée à cet effet par cette autre Partie contractante ou par une de ses subdivisions;
+Partie contractante ou une de ses subdivisions ou par une association habilitée à cet effet par cette autre Partie contractante ou par une de ses subdivisions;111
+
 b)
 
 Les permis de conduire délivrés par une Partie contractante doivent être
@@ -2145,32 +2186,19 @@ c)
 Les dispositions du présent paragraphe ne s’appliquent pas aux permis
 d’élève conducteur.
 
-3.109 La législation nationale peut limiter la durée de validité d’un permis de conduire national. La durée de validité d’un permis de conduire international ne pourra
-être supérieure à trois ans à compter de la date de sa délivrance ou excéder la date
-d’expiration de la validité du permis de conduire national, si celle-ci survient auparavant.
-4.110 Nonobstant les dispositions des par. 1 et 2:
+3. La législation nationale peut limiter la durée de validité d’un permis de conduire
+national. La durée de validité d’un permis de conduire international ne pourra être
+supérieure à trois ans à compter de la date de sa délivrance ou excéder la date
+d’expiration de la validité du permis de conduire national, si celle-ci survient auparavant.112
+4. Nonobstant les dispositions des par. 1 et 2:
+
+111
+
 a)
 
 lorsque la validité du permis de conduire est subordonnée, par une mention
 spéciale, au port par l’intéressé de certains appareils ou à certains aménagements du véhicule pour tenir compte de l’invalidité du conducteur, le permis
 ne sera reconnu comme valable que si ces prescriptions sont observées;
-
-107
-
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-108 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-109 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-110 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-
-37
-
-0.741.10
-
-Circulation routière
 
 b)
 
@@ -2181,16 +2209,27 @@ c)
 
 les Parties contractantes peuvent refuser de reconnaître la validité sur leur
 territoire, pour la conduite des automobiles ou des ensembles de véhicules
-des catégories C, D, CE et DE visées aux annexes 6 et 7 de la présente Convention, de tout permis de conduire dont le titulaire n’a pas 21 ans révolus.
+des catégories C, D, CE et DE visées aux annexes 6 et 7 de la présente Con-
 
-5.111 Le permis international ne pourra être délivré qu’au titulaire d’un permis
-national pour la délivrance duquel auront été remplies les conditions minimales
-fixées par la présente Convention. Un permis de conduire international ne sera
-délivré que par la Partie contractante sur le territoire de laquelle le titulaire a sa
-résidence normale et qui a délivré le permis de conduire national ou a reconnu le
-permis de conduire délivré par une autre Partie contractante; il ne sera pas valable
-sur ce territoire.
-6.112 Les dispositions du présent article n’obligent pas les Parties contractantes:
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+112 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+
+38
+
+Circulation routière. Conv.
+
+0.741.10
+
+vention, de tout permis de conduire dont le titulaire n’a pas 21 ans révolus.113
+5. Le permis international ne pourra être délivré qu’au titulaire d’un permis national
+pour la délivrance duquel auront été remplies les conditions minimales fixées par la
+présente Convention. Un permis de conduire international ne sera délivré que par la
+Partie contractante sur le territoire de laquelle le titulaire a sa résidence normale et
+qui a délivré le permis de conduire national ou a reconnu le permis de conduire
+délivré par une autre Partie contractante; il ne sera pas valable sur ce territoire.114
+6. Les dispositions du présent article n’obligent pas les Parties contractantes:
 a)
 
 à reconnaître la validité des permis nationaux qui auraient été délivrés sur le
@@ -2203,9 +2242,9 @@ b)
 à reconnaître la validité des permis nationaux qui auraient été délivrés à des
 conducteurs dont la résidence normale au moment de la délivrance ne se
 trouvait pas sur le territoire dans lequel le permis a été délivré ou dont la
-résidence a été transférée depuis cette délivrance sur un autre territoire.
+résidence a été transférée depuis cette délivrance sur un autre territoire.115
 
-7. ... 113
+7. ... 116
 Art. 42
 
 Suspension de la validité des permis de conduire
@@ -2215,9 +2254,6 @@ qui commet sur leur territoire une infraction susceptible d’entraîner le retr
 permis de conduire en vertu de leur législation, le droit de faire usage sur leur territoire du permis de conduire, national ou international, dont il est titulaire. En pareil
 cas, l’autorité compétente de la Partie contractante ou de celle de ses subdivisions
 qui a retiré le droit de faire usage du permis pourra:
-
-111
-
 a)
 
 se faire remettre le permis et le conserver jusqu’à l’expiration du délai pendant lequel le droit de faire usage du permis est retiré ou jusqu’à ce que le
@@ -2229,24 +2265,27 @@ b)
 aviser du retrait du droit de faire usage du permis l’autorité qui a délivré ou
 au nom de qui a été délivré le permis;
 
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-112 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-113 Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
-
-38
-
-Circulation routière. Conv.
-
-0.741.10
-
 c)
 
 s’il s’agit d’un permis international, porter à l’emplacement prévu à cet effet
 la mention que le permis n’est plus valable sur son territoire;
 
+113
+
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+114 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+115 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+116 Abrogé par les Am. du 28 sept. 2004, avec effet depuis le 28 mars 2006 (RO 2007 3599).
+
+39
+
+0.741.10
 d)
+
+Circulation routière
 
 dans le cas où elle n’a pas fait application de la procédure visée à l’alinéa a
 du présent paragraphe, compléter la communication mentionnée à l’alinéa b
@@ -2258,7 +2297,7 @@ a été délivré, d’aviser l’intéressé de la décision prise à son encon
 Parties contractantes ou à une de leurs subdivisions d’empêcher un conducteur titulaire d’un permis de conduire, national ou international, de conduire s’il est évident
 ou prouvé que son état ne lui permet pas de conduire en sécurité ou si le droit de
 conduire lui a été retiré dans l’Etat où il a sa résidence normale.
-Art. 43114
+Art. 43117
 
 Disposition transitoire
 
@@ -2278,9 +2317,6 @@ Conditions à remplir par les cycles et les cyclomoteurs pour être admis
 en circulation internationale
 Art. 44
 1. Les cycles sans moteur en circulation internationale doivent:
-
-114
-
 a)
 
 avoir un frein efficace;
@@ -2290,21 +2326,24 @@ b)
 être munis d’un timbre susceptible d’être entendu à une distance suffisante et
 ne porter aucun autre avertisseur sonore;
 
-Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
-(RO 2007 3599).
-
-39
-
-0.741.10
 c)
-
-Circulation routière
 
 être munis d’un dispositif réfléchissant rouge vers l’arrière et de dispositifs
 permettant de montrer un feu blanc ou jaune sélectif vers l’avant et un feu
 rouge vers l’arrière.
 
-…115
+…118
+117
+
+40
+
+Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
+(RO 2007 3599).
+
+Circulation routière. Conv.
+
+0.741.10
+
 2. Sur le territoire des Parties contractantes qui n’ont pas, conformément au paragraphe 2 de l’article 54 de la présente Convention, fait une déclaration assimilant les
 cyclomoteurs aux motocycles, les cyclomoteurs en circulation internationale doivent:
 a)
@@ -2320,13 +2359,13 @@ c)
 
 être munis d’un dispositif d’échappement silencieux efficace;
 
-d)116 être munis de dispositifs permettant de montrer un feu blanc ou jaune sélectif à l’avant, ainsi qu’un feu rouge et un dispositif réfléchissant rouge à
+d)119 être munis de dispositifs permettant de montrer un feu blanc ou jaune sélectif à l’avant, ainsi qu’un feu rouge et un dispositif réfléchissant rouge à
 l’arrière;
 e)
 
 porter la marque d’identification définie à l’annexe 4 de la présente Convention.
 
-…117
+…120
 3. Sur le territoire des Parties contractantes qui ont, conformément au paragraphe 2
 de l’article 54 de la présente Convention, fait une déclaration assimilant les cyclomoteurs aux motocycles, les conditions à remplir par les cyclomoteurs pour être admis en circulation internationale sont celles qui sont définies pour les motocycles à
 l’annexe 5 de la présente Convention.
@@ -2336,27 +2375,28 @@ Art. 45
 1. La présente Convention sera ouverte au Siège de l’Organisation des Nations
 Unies à New York jusqu’au 31 décembre 1969 à la signature de tous les Etats Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions
 spécialisées ou de l’Agence internationale de l’énergie atomique ou Parties au Statut
-de la Cour internationale de Justice118, et de tout autre Etat invité par l’Assemblée
+de la Cour internationale de Justice121, et de tout autre Etat invité par l’Assemblée
 générale de l’Organisation des Nations Unies à devenir Partie à ladite Convention.
 2. La présente Convention est sujette à ratification. Les instruments de ratification
 seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
-115
+3. La présente Convention restera ouverte à l’adhésion de tout Etat visé au paragraphe 1 du présent article. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
+
+118
 
 Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 27).
-116 Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
+119 Voir aussi la teneur de l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 27).
-117 Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
+120 Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 27).
-118 RS 0.193.501
+121 RS 0.193.501
 
-40
-
-Circulation routière. Conv.
+41
 
 0.741.10
 
-3. La présente Convention restera ouverte à l’adhésion de tout Etat visé au paragraphe 1 du présent article. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
+Circulation routière
+
 4. Au moment où il signera la présente Convention ou déposera son instrument de
 ratification ou d’adhésion, tout Etat notifiera au Secrétaire général le signe distinctif
 qu’il choisit pour être apposé en circulation internationale sur les véhicules qu’il a
@@ -2385,15 +2425,18 @@ du quinzième instrument de ratification ou d’adhésion, la Convention entrera
 Art. 48
 A son entrée en vigueur, la présente Convention abrogera et remplacera, dans les
 relations entre les Parties contractantes, la Convention internationale relative à la
+circulation automobile122 et la Convention internationale relative à la circulation
+routière signées l’une et l’autre à Paris le 24 avril 1926, la Convention sur la réglementation de la circulation automobile interaméricaine ouverte à la signature à Was122
 
-41
+42
+
+RS 0.741.11
+
+Circulation routière. Conv.
 
 0.741.10
 
-Circulation routière
-
-circulation automobile119 et la Convention internationale relative à la circulation
-routière signées l’une et l’autre à Paris le 24 avril 1926, la Convention sur la réglementation de la circulation automobile interaméricaine ouverte à la signature à Washington le 15 décembre 1943 et la Convention sur la circulation routière ouverte à la
+hington le 15 décembre 1943 et la Convention sur la circulation routière ouverte à la
 signature à Genève le 19 septembre 1949.
 Art. 49
 1. Après une période d’un an à dater de l’entrée en vigueur de la présente Convention, toute Partie contractante pourra proposer un ou plusieurs amendements à la
@@ -2430,20 +2473,17 @@ leur notification.
 3. Si un amendement proposé n’a pas été accepté conformément au paragraphe 2 du
 présent article et si, dans le délai de douze mois spécifié au paragraphe 1 du présent
 article, moins de la moitié du nombre total des Parties contractantes informent le
-119
-
-42
-
-RS 0.741.11
-
-Circulation routière. Conv.
-
-0.741.10
-
 Secrétaire général qu’elles rejettent l’amendement proposé et si un tiers au moins du
 nombre total des Parties contractantes, mais pas moins de dix, l’informent qu’elles
 l’acceptent ou qu’elles désirent qu’une conférence soit réunie pour l’examiner, le
 Secrétaire général convoquera une conférence en vue d’examiner l’amendement
+
+43
+
+0.741.10
+
+Circulation routière
+
 proposé ou toute autre proposition dont il serait saisi en vertu du paragraphe 4 du
 présent article.
 4. Si une conférence est convoquée conformément aux dispositions du paragraphe 3
@@ -2479,23 +2519,22 @@ Toute Partie contractante pourra dénoncer la présente Convention par notificat
 date à laquelle le Secrétaire général en aura reçu notification.
 Art. 51
 La présente Convention cessera d’être en vigueur si le nombre des Parties contractantes est inférieur à cinq pendant une période quelconque de douze mois consécutifs.
-
-43
-
-0.741.10
-
-Circulation routière
-
 Art. 52
 Tout différend entre deux ou plusieurs Parties contractantes touchant l’interprétation
 ou l’application de la présente Convention, que les Parties n’auraient pas pu régler
+44
+
+Circulation routière. Conv.
+
+0.741.10
+
 par voie de négociation ou d’autre manière, pourra être porté, à requête de l’une
 quelconque des Parties contractantes intéressées, devant la Cour internationale de
 Justice pour être tranché par elle.
 Art. 53
 Aucune disposition de la présente Convention ne sera interprétée comme interdisant
 à une Partie contractante de prendre les mesures compatibles avec les dispositions de
-la Charte des Nations Unies120 et limitées aux exigences de la situation qu’elle
+la Charte des Nations Unies123 et limitées aux exigences de la situation qu’elle
 estime nécessaires pour sa sécurité extérieure ou intérieure.
 Art. 54
 1. Tout Etat pourra, au moment où il signera la présente Convention ou déposera
@@ -2516,21 +2555,21 @@ cette date est postérieure à la précédente.
 formulées par écrit et, si elles ont été formulées avant le dépôt de l’instrument de
 ratification ou d’adhésion, qu’elles soient confirmées dans ledit instrument. Le Secrétaire général communiquera lesdites réserves à tous les Etats visés au paragraphe
 1 de l’article 45 de la présente Convention.
-
-120
-
-44
-
-RS 0.120
-
-Circulation routière. Conv.
-
-0.741.10
-
 6. Toute Partie contractante qui aura formulé une réserve ou fait une déclaration en
 vertu des paragraphes 1 ou 4 du présent article pourra, à tout moment, la retirer par
 notification adressée au Secrétaire général.
 7. Toute réserve faite conformément au paragraphe 5 du présent article:
+
+123
+
+RS 0.120
+
+45
+
+0.741.10
+
+Circulation routière
+
 a)
 
 modifie, pour la Partie contractante qui a formulé ladite réserve, les dispositions de la Convention sur lesquelles porte la réserve dans les limites de
@@ -2579,13 +2618,12 @@ l’article 45 de la présente Convention.
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à Vienne, ce huitième jour de novembre mil neuf cent soixante-huit.
 
-45
+46
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
-
-Annexe 1121
+Annexe 1124
 
 Annexes
 Dérogations à l’obligation d’admettre en circulation internationale les
@@ -2641,16 +2679,16 @@ vertu du paragraphe 60 de l’annexe 5 de la Convention.
 5. Les Parties contractantes peuvent ne pas admettre en circulation internationale
 sur leur territoire les cyclomoteurs et les motocycles dont le conducteur et, le cas
 échéant, le passager ne seraient pas munis d’un casque de protection.
-121
-
-46
+124
 
 Mis à jour par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
 (RO 2007 3599).
 
-Circulation routière. Conv.
+47
 
 0.741.10
+
+Circulation routière
 
 6. Les Parties contractantes peuvent subordonner l’admission en circulation internationale sur leur territoire de toute automobile autre qu’un cyclomoteur à deux roues
 ou un motocycle à deux roues sans side-car à la présence à bord de l’automobile
@@ -2660,7 +2698,7 @@ cas d’arrêt sur la chaussée, à annoncer le danger que constitue le véhicul
 leur territoire, des automobiles dont la masse maximale autorisée dépasse 3500 kg
 (7700 livres) au respect des prescriptions spéciales imposées par leur législation nationale pour l’admission sur ces routes ou dans ces régions des véhicules de même
 masse maximale autorisée qu’elles immatriculent.
-7bis …122
+7bis …125
 8. Les Parties contractantes peuvent ne pas admettre en circulation internationale
 sur leur territoire toute automobile munie de feux-croisement à faisceau asymétrique
 lorsque le réglage des faisceaux n’est pas adapté au sens de circulation sur leur territoire.
@@ -2673,18 +2711,17 @@ dispositions de la présente Convention et qui viendrait suppléer un signe dist
 incorporé à la plaque d’immatriculation et non conforme aux dispositions de la
 présente Convention.
 
-122
+125
+
+48
 
 Pour le par. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Conv.
 (RS 0.741.101 annexe ch. 28).
 
-47
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
-
-Annexe 2123
+Annexe 2126
 
 Numéro et plaque d’immatriculation des automobiles et des
 remorques en circulation internationale
@@ -2707,17 +2744,18 @@ complété éventuellement d’un drapeau ou d’un emblème dans les conditions
 distinctif doit être du même matériau que celui utilisé pour le fond de la partie sur
 laquelle est inscrit le numéro d’immatriculation.
 
-123
-
-48
+126
 
 Mis à jour par les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
 (RO 2007 3599).
 
-Circulation routière. Conv.
+49
 
 0.741.10
-Annexe 3124
+
+Circulation routière
+
+Annexe 3127
 
 Signe distinctif des automobiles et des remorques en
 circulation internationale
@@ -2762,7 +2800,9 @@ ii)
 
 c)
 
-124
+127
+
+50
 
 Le signe distinctif de l’Etat d’immatriculation, complété le cas échéant
 par le drapeau ou l’emblème de cet Etat ou l’emblème de l’organisation
@@ -2779,11 +2819,9 @@ l’Etat d’immatriculation doit être placé de manière telle qu’il ne puis
 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
 (RO 2007 3599).
 
-49
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 promettre la lisibilité du signe distinctif et figurer de préférence au-dessus de
 celui-ci.
@@ -2812,11 +2850,12 @@ obligatoire.
 
 4. Les dispositions pertinentes du par. 3 de l’annexe 2 s’appliquent au signe distinctif.
 
-50
-
-Circulation routière. Conv.
+51
 
 0.741.10
+
+Circulation routière
+
 Annexe 4
 
 Marques d’identification des automobiles et des remorques en
@@ -2844,13 +2883,12 @@ telles qu’il soit difficile de les modifier ou de les supprimer. Les lettres e
 compris dans les marques seront soit uniquement en caractères latins ou en cursive
 dite anglaise et en chiffres arabes, soit répétés de cette façon.
 
-51
+52
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
-
-Annexe 5125
+Annexe 5128
 
 Conditions techniques relatives aux automobiles et aux
 remorques
@@ -2896,15 +2934,15 @@ A. Freinage des automobiles autres que les motocycles
 5. Toute automobile autre qu’un motocycle doit être munie de freins pouvant être
 actionnés facilement par le conducteur installé à sa place de conduite. Ces freins devront permettre d’assurer les trois fonctions de freinage ci-après:
 
-125
-
-52
+128
 
 Mis à jour par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402).
 
-Circulation routière. Conv.
+53
 
 0.741.10
+
+Circulation routière
 
 a)
 
@@ -2956,11 +2994,11 @@ entre les différents essieux du véhicule.
 ou totalement, par une source d’énergie autre que l’énergie musculaire du conducteur, la possibilité d’arrêter le véhicule sur une distance raisonnable doit être assurée,
 même en cas de défaillance de la source d’énergie.
 
-53
+54
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 B. Freinage des remorques
 11. Sans préjudice des dispositions du paragraphe 17c de la présente annexe, toute
@@ -2995,9 +3033,6 @@ que leur masse maximale autorisée n’excède pas 1500 kg (3300 livres) et, à 
 C. Freinage des ensembles de véhicules
 17. Outre les dispositions des parties A et B du présent chapitre relatives aux véhicules isolés (automobiles et remorques), les dispositions ci-après s’appliqueront aux
 ensembles de ces véhicules:
-
-54
-
 a)
 
 les dispositifs de freinage montés sur chacun des véhicules composant
@@ -3007,12 +3042,12 @@ b)
 
 l’action du frein de service doit être convenablement répartie et synchronisée
 entre les différents essieux de l’ensemble;
-
-Circulation routière. Conv.
-
-c)
+55
 
 0.741.10
+c)
+
+Circulation routière
 
 la masse maximale autorisée d’une remorque non munie d’un frein de service ne doit pas excéder la moitié de la somme de la masse à vide du véhicule tracteur et du poids du conducteur.
 
@@ -3029,6 +3064,9 @@ Outre les dispositifs prévus à l’alinéa a du présent paragraphe, les motoc
 Chapitre II
 Dispositifs d’éclairage et de signalisation lumineuse des véhicules
 19. Aux fins du présent chapitre, le terme:
+
+56
+
 –
 
 «Feu-route» désigne le feu servant à éclairer la route sur une grande distance
@@ -3068,11 +3106,9 @@ pluie ou de conditions analogues;
 «Feu-marche arrière» désigne le feu servant à éclairer la route à l’arrière de
 ce véhicule et à avertir les autres usagers de la route que le véhicule fait marche arrière ou est sur le point de faire marche arrière;
 
-55
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 –
 
@@ -3131,11 +3167,11 @@ véhicule que les bords extérieurs de la plage éclairante des feux-croisement.
 pair de feux-croisement blancs ou jaune sélectif, capables d’éclairer efficacement la
 route la nuit par temps clair. Une automobile doit être munie d’une installation telle
 que pas plus de deux feux-croisement puissent être allumés simultanément. Les
-56
-
-Circulation routière. Conv.
+57
 
 0.741.10
+
+Circulation routière
 
 feux-croisement doivent être réglés conformément à la définition du paragraphe 19
 de la présente annexe.
@@ -3178,11 +3214,11 @@ sommet est en haut et un côté est horizontal. Aucun feu de signalisation ne do
 placé à l’intérieur du triangle. Ces rétroréflecteurs doivent satisfaire à la condition de
 visibilité fixée au paragraphe 27 ci-dessus. Toutefois, les remorques dont la largeur
 
-57
+58
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 hors tout ne dépasse pas 0,80 m peuvent n’être munies que d’un seul rétroréflecteur
 si elles sont attelées à un motocycle à deux roues sans side-car.
@@ -3223,11 +3259,11 @@ ceux-ci doivent être situés le plus près possible l’un de l’autre.
 36. Sous réserve de la possibilité pour les Parties contractantes qui, conformément
 au paragraphe 2 de l’article 54 de la Convention, auront fait une déclaration assimilant les cyclomoteurs aux motocycles, de dispenser de cette obligation les cyclomoteurs à deux roues avec ou sans side-car, tout motocycle à deux roues avec ou sans
 
-58
-
-Circulation routière. Conv.
+59
 
 0.741.10
+
+Circulation routière
 
 side-car doit être muni d’un feu-stop satisfaisant aux dispositions du paragraphe 31
 ci-dessus.
@@ -3265,11 +3301,11 @@ remorque, ils doivent être rouges.
 42quinquies. Toute automobile et remorque de longueur supérieure à 6 m doivent être
 équipées de rétroréflecteurs latéraux jaune-auto.
 
-59
+60
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 42sexies. Toute automobile et remorque de largeur supérieure à 1,80 m peuvent être
 équipées de feux d’encombrement. Ces feux sont obligatoires si la largeur de l’automobile ou de la remorque dépasse 2,10 m. Si ces feux sont utilisés, ils seront au
@@ -3312,11 +3348,11 @@ strident. Les véhicules prioritaires et les véhicules de service public de tra
 voyageurs peuvent avoir des avertisseurs sonores supplémentaires qui ne sont pas
 soumis à ces exigences.
 
-60
-
-Circulation routière. Conv.
+61
 
 0.741.10
+
+Circulation routière
 
 Essuie-glace
 49. Toute automobile, pourvue d’un pare-brise de dimensions et de forme telles que
@@ -3351,11 +3387,11 @@ Indicateur de vitesse
 pouvant, toutefois, dispenser de cette obligation certaines catégories de motocycles
 et d’autres véhicules légers.
 
-61
+62
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 Dispositif de signalisation à bord des automobiles
 56. Le dispositif visé au paragraphe 5 de l’article 23 et au paragraphe 6 de l’annexe
@@ -3387,9 +3423,6 @@ Dispositions générales
 59. a) Dans toute la mesure possible, les organes mécaniques et les équipements
 des automobiles ne doivent pas comporter des risques d’incendie ou d’explosion; ils ne doivent pas non plus donner lieu à des émissions excessives
 de gaz nocifs, de fumées opaques, d’odeurs ou de bruits.
-
-62
-
 b)
 
 Dans toute la mesure possible, le dispositif d’allumage à haute tension du
@@ -3417,9 +3450,11 @@ e)
 Les véhicules dont la masse maximale autorisée dépasse 3,5 t doivent être
 munis dans toute la mesure possible d’une protection anti-encastrement arrière et latérale.
 
-Circulation routière. Conv.
+63
 
 0.741.10
+
+Circulation routière
 
 Chapitre IV Dérogations
 60. Sur le plan national, les Parties contractantes peuvent déroger dans les cas suivants aux dispositions de la présente annexe:
@@ -3448,6 +3483,9 @@ pour les véhicules adaptés à la conduite par des handicapés.
 
 61. Les Parties contractantes peuvent également déroger aux dispositions de la présente annexe pour les véhicules qu’elles immatriculent et qui peuvent s’engager dans
 la circulation internationale par les dispositions ci-après:
+
+64
+
 a)
 
 en autorisant la couleur jaune-auto pour les feux-position avant des automobiles et des remorques;
@@ -3486,11 +3524,11 @@ et rétroréfléchissantes blanches;
 
 g)
 
-en autorisant l’émission vers l’arrière de lumière blanche ou colorée réfléchie par les chiffres ou lettres ou par le fond des plaques arrière d’immatri63
+en autorisant l’émission vers l’arrière de lumière blanche ou colorée réfléchie par les chiffres ou lettres ou par le fond des plaques arrière d’immatri-
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 culation par des signes distinctifs ou d’autres marques distinctives requises
 par la législation nationale;
@@ -3509,11 +3547,11 @@ présent Accord ou deux ans après cette entrée en vigueur ne seront pas soumis
 dispositions de la présente annexe, à condition qu’elles satisfassent aux dispositions
 de l’annexe 5 de la Convention de 1968 sur la circulation routière ou aux autres dispositions visées au chapitre V de cette annexe.
 
-64
+65
 
 0.741.10
 
-Circulation routière. Conv.
+Circulation routière
 
 Appendice
 
@@ -3586,13 +3624,12 @@ x + 0,940 et y = 0,440.
 Pour la vérification des caractéristiques colorimétriques de ces filtres, il sera employé une source lumineuse à température de couleur de 2854°K (correspondant à
 l’illuminant A de la Commission internationale de l’éclairage [CIE]).
 
-65
+66
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
-
-Annexe 6126
+Annexe 6129
 
 Permis national de conduire
 1. Le permis de conduire national doit se présenter sous la forme d’un document.
@@ -3614,7 +3651,7 @@ Prénom(s) et autres noms;
 
 3.
 
-Date et lieu de naissance127;
+Date et lieu de naissance130;
 
 4a) Date de délivrance;
 4b) Date d’expiration;
@@ -3648,18 +3685,18 @@ Lieu de résidence normale du titulaire;
 10. Date de délivrance pour chaque catégorie (sous-catégorie) de véhicules;
 11. Date d’expiration pour chaque catégorie (sous-catégorie) de véhicules;
 
-126
+129
 
 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
 (RO 2007 3599).
-127 Le lieu de naissance peut être remplacé par d’autres précisions définies par la législation
+130 Le lieu de naissance peut être remplacé par d’autres précisions définies par la législation
 nationale.
 
-66
-
-Circulation routière. Conv.
+67
 
 0.741.10
+
+Circulation routière
 
 13. Informations à des fins administratives en cas de changement du pays de
 résidence normale;
@@ -3710,11 +3747,11 @@ maximale autorisée excède 750 kg.
 9. Au sein des catégories «A», «B», «C», «CE», «D» et «DE», la législation nationale peut établir les sous-catégories de véhicules suivantes pour lesquelles le permis
 de conduire peut être délivré:
 
-67
+68
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 «A1» Motocycles d’une cylindrée ne dépassant pas 125 cm3 et d’une puissance
 n’excédant pas 11 kW (motocycles légers);
@@ -3742,14 +3779,14 @@ caractères devrait également être utilisé.
 11. Pour représenter les catégories (sous-catégories) de véhicules pour lesquelles le
 permis est valable, les pictogrammes du tableau ci-dessous doivent être utilisés.
 
-68
+69
 
 0.741.10
 
-Circulation routière. Conv.
-
 Code de la catégorie /
 Pictogramme
+
+Circulation routière
 
 Code de la sous-catégorie /
 Pictogramme
@@ -3779,13 +3816,12 @@ DE
 
 D1E
 
-69
+70
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
-
-Annexe 7128
+Annexe 7131
 
 Permis international de conduire
 1. Le permis est un livret de format A6 (148 x 105 mm - 5,82 X 4,13 pouces). Sa
@@ -3800,16 +3836,16 @@ caractères latins ou en cursive dite anglaise.
 n’est ni l’anglais, ni l’espagnol, ni le français, ni le russe communiqueront au Secrétaire général de l’Organisation des Nations Unies la traduction dans cette langue du
 texte du modèle no 3 ci-après.
 
-128
-
-70
+131
 
 Mis à jour par les Am. en vigueur depuis le 3 sept. 1993 (RO 1993 3402) et par les Am.
 du 28 sept. 2004, en vigueur depuis le 28 mars 2006 (RO 2007 3599).
 
+71
+
 0.741.10
 
-Circulation routière. Conv.
+Circulation routière
 
 Page modèle no 1
 (Recto du premier feuillet de la couverture)
@@ -3827,7 +3863,7 @@ Valable jusqu’au .............................................................
 Délivré par .............................................................................................
 à ..............................................................................................................
 le ............................................................................................................
-Numéro du permis de conduire national ............................................. 3)
+Numéro du permis de conduire national .............................................. 3)
 
 4)
 
@@ -3839,11 +3875,11 @@ validité du permis national de conduire, si celle-ci survient auparavant.
 3) Signature de l’autorité ou de l’association qui délivre le permis.
 4) Sceau ou cachet de l’autorité ou de l’association qui délivre le permis.
 
-71
+72
 
 0.741.10
 
-Circulation routière
+Circulation routière. Conv.
 
 Page modèle no 2
 (Verso du premier feuillet de la couverture)
@@ -3863,14 +3899,14 @@ contractante si son titulaire y établit sa résidence normale.
 1)
 2)
 
-72
-
 Inscrire ici le nom de la Partie contractante où le titulaire a sa résidence normale.
 Emplacement réservé à une liste facultative des Etats Parties contractantes.
 
+73
+
 0.741.10
 
-Circulation routière. Conv.
+Circulation routière
 
 Modèle 3 (page de gauche)
 INDICATIONS RELATIVES AU CONDUCTEUR
@@ -3927,6 +3963,8 @@ RESTRICTIONS À L’UTILISATION3)
 2)
 3)
 
+74
+
 Le lieu de naissance peut être remplacé par d’autres précisions définies par la législation
 nationale.
 A remplir si demandé par la législation nationale.
@@ -3934,11 +3972,9 @@ Par exemple, «Port de verres correcteurs», «Valable seulement pour la conduit
 véhicule no …», «Sous réserve que ce véhicule soit aménagé pour la conduite par une
 personne amputée d’une jambe».
 
-73
-
 0.741.10
 
-Circulation routière
+Circulation routière. Conv.
 
 Modèle 3 (page de droite)
 
@@ -3995,8 +4031,6 @@ A...…………………………………...…..
 5)
 6)
 
-74
-
 6)
 
 jusqu’au.........……………....
@@ -4014,11 +4048,13 @@ Signature et sceau ou cachet de l’autorité qui a annulé la validité du perm
 territoire. Si tous les emplacements prévus pour les exclusions sur cette page ont déjà été
 utilisés, toutes autres exclusions devraient être inscrites au verso.
 
+75
+
 0.741.10
 
-Circulation routière. Conv.
+Circulation routière
 
-Champ d’application le 4 février 2016129
+Champ d’application le 4 février 2016132
 Etats parties
 
 Ratification
@@ -4104,7 +4140,9 @@ Luxembourg
 20 novembre
 25 novembre
 
-129
+132
+
+76
 
 Entrée en vigueur
 
@@ -4229,11 +4267,9 @@ RO 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-75
-
 0.741.10
 
-Circulation routière
+Circulation routière. Conv.
 
 Etats parties
 
@@ -4313,8 +4349,6 @@ Vietnam*
 12 juillet
 8 avril
 20 août
-
-76
 
 Entrée en vigueur
 
@@ -4426,9 +4460,11 @@ Entrée en vigueur
 1982
 2015
 
+77
+
 0.741.10
 
-Circulation routière. Conv.
+Circulation routière
 
 Etats parties
 
@@ -4462,10 +4498,10 @@ b Pour le Royaume en Europe.
 Réserves et déclarations
 Suisse
 Réserves
-...130
+...133
 Ad article 18, paragraphe 3
 La Suisse applique l’article 18, paragraphe 3, conformément à la version du chiffre
-15 de l’annexe à l’Accord européen du 1er mai 1971131 complétant la Convention sur
+15 de l’annexe à l’Accord européen du 1er mai 1971134 complétant la Convention sur
 la circulation routière.
 Déclarations
 Ad article 3, paragraphe 3
@@ -4479,31 +4515,31 @@ remorques et ensembles de véhicules étrangers dont les poids, totaux ou par es
 ou dont les dimensions excèdent les limites fixées par sa propre législation nationale.
 C’est pourquoi la Suisse considère comme n’étant pas conforme aux principes de la
 territorialité et de la non-discrimination visés par le texte du paragraphe 1 de
-l’annexe 1 toute application de ce paragraphe par une Partie contractante n’admet130
+l’annexe 1 toute application de ce paragraphe par une Partie contractante n’admet133
 
 Le 12 déc. 2005, la Suisse a notifié au Secrétaire général de l’Organisation des Nations
-Unies sa décision de retirer la réserve formulée lors de sa ratification à l’égard de l’art.
-11, par. 1, let. a, avec effet au 28 mars 2006.
-131 RS 0.741.101
+Unies sa décision de retirer la réserve formulée lors de sa ratification à l’égard de
+l’art. 11, par. 1, let. a, avec effet au 28 mars 2006.
+134 RS 0.741.101
 
-77
+78
+
+Circulation routière. Conv.
 
 0.741.10
-
-Circulation routière
 
 tant pas en circulation internationale les automobiles, remorques et ensembles de
 véhicules dont les poids, totaux ou par essieu, ou dont les dimensions n’excèdent pas
 les limites fixées par sa propre législation nationale; dans ce cas, la Suisse se réserve
 le droit de prendre toute mesure utile pour défendre ses intérêts.
 
-78
+79
 
 0.741.10
 
-Circulation routière. Conv.
+Circulation routière
 
-Signe distinctif des véhicules en circulation internationale132
+Signe distinctif des véhicules en circulation internationale135
 (par. 4 de l’art. 45)
 Afrique du Sud
 ZA
@@ -4541,7 +4577,7 @@ Estonie
 EST
 Finlande
 FIN
-France (également applicableF
+France (également applicable F
 aux territoires d’outre-mer)
 Géorgie
 GE
@@ -4572,7 +4608,11 @@ L
 Macédoine
 MK
 
-132
+135
+
+80
+
+RO 2007 3615, 2013 715, 2016 553.
 
 Maroc
 Moldova
@@ -4641,13 +4681,3 @@ RO
 RUS
 RSM
 SN
-
-RO 2007 3615, 2013 715, 2016 553.
-
-79
-
-0.741.10
-
-80
-
-Circulation routière
