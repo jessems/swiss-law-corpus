@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et ses services"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/178790/fr"
+version: "2016-03-23"
+source: "https://www.lexfind.ch/tolv/178791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -31,14 +31,16 @@ a) autorisation de pratiquer une profession de la santé :
 
 900 F
 
-2° autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens, des optométristes et des préparateurs en pharmacie
+2° autre profession, à l'exception des assistants-pharmaciens, des droguistes, des opticiens, des optométristes, des préparateurs en pharmacie et des spécialistes en
+analyses médicales
 
 500 F
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
-100 à 400 F (4)
+100 à
+400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -55,12 +57,12 @@ b) autorisation d'exploiter une institution de santé :
 
 1 650 F(9)
 550 F
-200 à 500 F (1)
+200 à
+500 F (1)
 
 c) procréation médicalement assistée :
-1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou
-de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée
-(ci-après : le règlement)
+1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la
+cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée (ci-après : le règlement)
 
 400 F
 
@@ -74,7 +76,8 @@ de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'applic
 
 d) autorisations diverses en fonction du temps consacré
 
-100 à 1 500 F
+100 à
+1 500 F
 
 e) dépôt de dossiers de patients auprès du médecin cantonal :
 1° dossiers en ordre
@@ -85,8 +88,8 @@ e) dépôt de dossiers de patients auprès du médecin cantonal :
 
 5 000 F
 
-Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et
-contre remboursement selon le tarif postal effectif.(1)
+Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et contre
+remboursement selon le tarif postal effectif.(1)
 f) inspections de tout lieu de pratique :
 par heure d'inspection et par inspecteur
 
@@ -130,10 +133,10 @@ l) émoluments divers :
 1F
 
 3° taxe d'urgence
-4° taxes administratives pour frais de rappel :
 
 30 F
 
+4° taxes administratives pour frais de rappel :
 – 1er rappel
 
 15 F
@@ -169,14 +172,15 @@ a) autorisation de pratiquer une profession de la santé :
 
 900 F
 
-2° assistant-pharmacien, droguiste, opticien, optométriste, préparateur en pharmacie
+2° assistant-pharmacien, droguiste, opticien, optométriste, préparateur en pharmacie, spécialiste en analyses médicales
 
 500 F
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
-100 à 400 F (4)
+100 à
+400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -194,10 +198,10 @@ b) autorisation d'exploiter une institution de santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
 2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
 
-200 à 500 F (1)
+200 à
+500 F (1)
 
-c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin
-2007 :
+c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
 1° délivrance de l'autorisation
 
 300 F
@@ -215,8 +219,8 @@ d) autorisation relative à l'utilisation de fluides frigorigènes dans les inst
 100 F (2)
 
 e) médicaments, sang et produits sanguins :
-1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon
-le règlement sur les produits thérapeutiques du 22 août 2006
+1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
+règlement sur les produits thérapeutiques du 22 août 2006
 2° pour le renouvellement ou la modification de l'autorisation précitée
 
 200 F
@@ -256,11 +260,11 @@ h) spécialités de comptoir :
 i) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1° par heure d'inspection et par inspecteur
 2° par heure de préparation et de rédaction du rapport
+j) inspections diverses :
 
 250 F
 250 F (4)
 
-j) inspections diverses :
 par heure d'inspection et par inspecteur
 
 250 F (2)
@@ -381,7 +385,6 @@ dispense et intervention prévus par la loi sur les chiens, du 18 mars 2011
 9° contrôle, intervention et décision en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacie vétérinaire, de remise de
 médicament vétérinaire, de pratique interdite ou d'hygiène de la production primaire, examen particulier, épidémiosurveillance, frais de dossiers ou autre
 prestation effectuée à la demande de tiers : selon le barème horaire (lettre g)
-
 10° autorisation et décision pour la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un commerce
 zoologique
 
@@ -611,9 +614,11 @@ ses services
 
 22.04.2015
 28.10.2015
+16.03.2016
 
 29.04.2015
 01.01.2016
+23.03.2016
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -637,3 +642,4 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 (intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
 13. n.t. : 3A/1
 14. n. : 1/n
+15. n.t. : 1/a 2°, 2/1a 2°
