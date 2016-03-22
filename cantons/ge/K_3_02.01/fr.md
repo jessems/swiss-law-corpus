@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/178734/fr"
+version: "2016-03-23"
+source: "https://www.lexfind.ch/tolv/178735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -53,6 +53,7 @@ c) les autres professionnels de la santé :
 – podologues,
 – préparateurs en pharmacie,
 – sages-femmes,
+– spécialiste en analyses médicales, (15)
 – techniciens ambulanciers,
 – techniciens en radiologie médicale,
 – thérapeutes en psychomotricité.(10)
@@ -79,7 +80,7 @@ c) un curriculum vitae.
 3 Le professionnel de la santé au bénéfice d'une autorisation de pratiquer à l'étranger doit produire, s'il y a lieu, en plus des documents visés à l'alinéa 1, une attestation de bonne
 conduite délivrée par l'autorité ou l'ordre national de la profession concernée et datant de moins de 3 mois au moment du dépôt de la demande.
 4 La législation en matière de séjour et d'établissement des étrangers est réservée.
-5 En cas de doute sur l'état de santé du requérant, l’autorité compétente peut ordonner une expertise médico-légale aux frais de celui-ci.
+5 En cas de doute sur l'état de santé du requérant, l'autorité compétente peut ordonner une expertise médico-légale. (15)
 Art. 3A (4) Obligation d’annonce
 1 Les ressortissants étrangers qui, en vertu de traités internationaux, ont le droit d’exercer à titre indépendant, sans autorisation, une profession médicale universitaire en Suisse
 pendant 90 jours au plus par année civile doivent s’annoncer auprès de l’autorité compétente. Ils doivent préciser la nature des activités qu’ils entendent exercer, ainsi que leur lieu de
@@ -100,9 +101,9 @@ un service de garde :
 – dentiste;
 – chiropraticien;
 – pharmacien;
+
 – vétérinaire;
 – infirmier;
-
 – sage-femme.(4)
 2 Les modalités d’organisation et d’application des services de garde sont soumises, pour approbation, par les associations professionnelles concernées, à la direction générale de la
 santé.
@@ -110,7 +111,9 @@ santé.
 Art. 6 Formation continue
 1 En application de l’article 86 de la loi, tout professionnel de la santé doit suivre une formation continue en concertation avec son association professionnelle.
 2 Au besoin, la direction générale de la santé peut émettre des directives pour en préciser les modalités.
-Art. 7 (4)
+Art. 7 (15) Règles de bonnes pratiques
+1 Tout professionnel de la santé doit appliquer les règles de bonnes pratiques en vigueur.
+2 Le cas échéant, il doit documenter ses activités.
 
 Chapitre II Locaux, inspection, information
 Art. 8 Locaux et équipements professionnels
@@ -182,7 +185,6 @@ registre de sa profession.
 Chapitre III Pharmaciens
 Art. 22(4) Titre
 Toute personne qui veut exercer la profession de pharmacien à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de pharmacien
-
 ou d'un diplôme reconnu en vertu du droit fédéral.
 Art. 23 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les pharmaciens inscrits ont le droit d’honorer des ordonnances pour des médicaments. Ils ont, de plus, le droit :
@@ -210,11 +212,7 @@ e) de pratiquer l'obstétrique;
 f) de pratiquer la médecine préventive.
 Art. 24C(4) Devoirs
 Les vétérinaires sont tenus de signaler immédiatement au médecin cantonal tout cas de zoonose qu'ils constatent.
-Art. 24D(4) Institutions pour les soins à donner aux animaux
-1 Conformément à l'article 101 de la loi, aucune institution ayant pour objet le traitement des maladies et lésions des animaux ne peut être créée ou exploitée sans l'autorisation du
-département.
-2 L'établissement doit être placé sous la responsabilité d'un vétérinaire inscrit.
-3 Les dispositions figurant dans le règlement sur les institutions de santé, du 22 août 2006, sont applicables par analogie.
+Art. 24D(15)
 
 Chapitre V(4) Chiropraticiens
 Art. 24E (4) Titre
@@ -596,13 +594,21 @@ l’assistance à personne en danger sont réservés.
 2 Les sages-femmes doivent déclarer toute naissance à l’officier de l’état civil, conformément à l’ordonnance fédérale sur l’état civil, du 28 avril 2004, lorsque le détenteur de l’autorité
 parentale ne veut pas accomplir lui-même cette démarche ou en est empêché.
 
+Chapitre XXIA(15) Spécialiste en analyses médicales
+Art. 78A(15) Titre
+1 L'exercice de la profession de spécialiste en analyses médicales pour les domaines de la chimie clinique, de l'immunologie clinique, de la microbiologie médicale et de l'hématologie
+est réservé aux porteurs d'un titre de spécialiste délivré par la Foederatio Analyticorum Medicinalium Helveticorum (FAMH), ou d'un titre jugé équivalent par l'autorité fédérale
+compétente.
+2 L'exercice de la profession de spécialiste en analyses médicales dans les domaines de la pathologie et de la cytologie est réservé aux titulaires du diplôme fédéral de médecin et du
+
+titre de spécialiste en pathologie, ou de titres reconnus équivalents en vertu du droit fédéral.
+
 Chapitre XXII Techniciens ambulanciers
 Art. 79 Titre
 1 L’exercice de la profession de technicien ambulancier est réservé aux titulaires d’un certificat de technicien ambulancier, reconnu par la Conférence des affaires sanitaires et sociales.
 2 Les techniciens ambulanciers doivent également être en possession d’un permis de conduire des véhicules servant au transport professionnel de personnes dont ils joignent une
 copie avec les documents prévus à l’article 3.
 Art. 80 Droits
-
 1 La profession de technicien ambulancier ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin ou d’un ambulancier inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur certificat, les techniciens ambulanciers inscrits ont le droit :
 a) d’assurer la conduite du véhicule d’intervention sanitaire;
@@ -671,6 +677,9 @@ vertu du droit cantonal pour exercer la psychothérapie devront être titulaires
 été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur du présent règlement conservent leur validité.(10)
 6 Une commission, désignée par la direction générale de la santé, évalue les formations en vue de l’octroi du droit de pratiquer en neuropsychologie et en psychologie clinique
 jusqu’aux premières accréditations fédérales des titres postgrades. (10)
+Modification du 16 mars 2016
+
+7 Les spécialistes en analyses médicales visés à l'article 78A ont une année à compter de son entrée en vigueur pour obtenir une autorisation de pratiquer. (15)
 
 RSG
 
@@ -708,6 +717,9 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 12. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 13. a. : 66/4
 14. n.t. : 2/2
+15. n. : 1/c 23 e tiret, 7, chap. XXIA du titre III, 78A, 88/7;
+n.t. : 3/5;
+a. : 24D
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -725,3 +737,4 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 15.05.2014 15.05.2014
 29.10.2014 05.11.2014
 29.04.2015 06.05.2015
+16.03.2016 23.03.2016
