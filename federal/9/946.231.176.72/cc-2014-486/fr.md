@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2015-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20151006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20151006-fr-pdf-a.pdf"
+version: "2016-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20160323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20160323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le contournement
 de sanctions internationales en lien avec
 la situation en Ukraine
-du 27 août 2014 (Etat le 6 octobre 2015)
+du 27 août 2014 (Etat le 23 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -66,9 +66,8 @@ Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
 (RO 2014 4059).
 5
-Le texte des annexes 2 et 3 OCB n’est publié ni au RO ni au RS. Les annexes peuvent
-être consultées sur le site du SECO: www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits industriels > Bases légales et
-listes des biens.
+Les annexes 2 et 3 OCB ne sont pas publiées au RO. Elles peuvent être consultées sur le
+site du SECO: www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à l’exportation > Produits industriels > Bases légales et listes des biens.
 6
 RS 946.202.1
 
@@ -1571,9 +1570,8 @@ mesures financières
 22
 
 Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4059 4701, 2015 809
-1015 3821). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique
-économique extérieure > Sanctions/Embargos.
+1015 3821, 2016 995). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes >
+Politique économique extérieure > Sanctions/Embargos.
 
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
