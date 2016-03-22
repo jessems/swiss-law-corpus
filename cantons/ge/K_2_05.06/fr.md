@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/178755/fr"
+version: "2016-03-23"
+source: "https://www.lexfind.ch/tolv/178756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Art. 2 Demande d’autorisation
 a) un extrait de l’inscription au registre du commerce, si l’exploitant est une personne physique inscrite au registre ou une personne morale;
 b) les plans des locaux et les aménagements envisagés;
 c) les documents spécifiques requis pour chacune des institutions concernées.
-3 Chaque lieu d’exploitation fait l’objet d’une demande et d’une autorisation séparées.
+3 Chaque lieu d'exploitation fait l'objet d'une demande et d'une autorisation séparées, sauf lorsque le présent règlement y déroge expressément. (15)
 Art. 3 Autorisation
 1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui par la direction
 générale de la santé.(14)
@@ -68,9 +68,13 @@ Art. 6 Fermeture
 La fermeture d’une institution pour cessation d’exploitation doit être annoncée à l’autorité compétente.
 
 Chapitre II Exploitation et surveillance
-Art. 7 Assurance de qualité
-Les institutions doivent mettre en place les mesures adéquates pour assurer la qualité de leurs prestations dans le respect des droits des patients. Le cas échéant, des procédures
-doivent être créées et les activités documentées.
+Art. 7 (15) Assurance de qualité
+1 Les institutions de santé doivent mettre en place les mesures adéquates pour assurer la qualité de leurs prestations dans le respect des droits des patients.
+2 Elles doivent posséder un système d'assurance-qualité, articulé notamment autour des points suivants :
+a) les tâches et responsabilités de chaque professionnel de la santé doivent être consignées dans un cahier des charges; le cas échéant, un organigramme doit représenter les
+rapports hiérarchiques;
+b) les activités doivent être décrites dans des procédures et être documentées;
+c) les incidents doivent faire l'objet de rapports écrits et, le cas échéant, donner lieu à des mesures correctives et préventives.
 Art. 8 Personnel et obligation d’informer l’autorité
 1 Tout employeur a l'obligation de vérifier que tout professionnel de la santé qu'il emploie est au bénéfice d'un droit de pratiquer cantonal.
 2 L’engagement ou le départ de tout professionnel de la santé doit être annoncé par écrit et sans délai par son employeur.
@@ -89,9 +93,9 @@ Art. 10(12) Prélèvements et analyses d’échantillons
 3 Lorsque les produits prélevés se révèlent non conformes aux prescriptions, les frais liés aux analyses sont à la charge du contrevenant.
 
 Chapitre III Relations entre patients et professionnels de la santé
+
 Art. 11(11)
 Art. 12 Accompagnement des patients en institutions de santé
-
 1 En application de l'article 38 de la loi, chaque institution de santé où séjournent des patients propose au médecin cantonal une liste d'accompagnants de patients comprenant leur
 prénom, leur nom, leur adresse et leur date de naissance, que le département admet par arrêté.
 2 La cessation d'activité d'un accompagnant de patient, ou tout autre fait pouvant entraîner une modification de son inscription, doit être annoncée par écrit et sans délai au médecin
@@ -130,7 +134,9 @@ Art. 18 Autorisation
 a) est dirigé, sur le plan médical, par un médecin responsable inscrit au registre de sa profession;
 b) dispose, le cas échéant, des attestations de conformité aux normes fédérales délivrées par des organismes accrédités;
 c) dispose, pour les installations qu'il utilise, des autorisations requises pour les installations de radiologie par la loi fédérale sur la radioprotection, du 22 mars 1991.
-2 Une autorisation spécifique doit être établie pour l'exploitation de laboratoires d'analyses médicales, selon l'article 25, alinéa 2, et les pharmacies d'assistance pharmaceutique.
+2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels l'établissement exerce ses activités. Après la délivrance de l'autorisation
+d'exploiter, l'établissement doit annoncer l'ouverture de tout nouveau site à l'autorité compétente.(15)
+3 Une autorisation spécifique doit être établie pour l'exploitation de laboratoires d'analyses médicales, selon l'article 25, alinéa 2, et les pharmacies d'assistance pharmaceutique. (15)
 Art. 19 Médecin responsable
 1 Le médecin responsable doit s'assurer que :
 a) en son absence, son remplaçant est disponible;
@@ -156,8 +162,10 @@ règlement d'application, du 16 mars 2010.
 
 Chapitre III Organisations d’aide et de soins à domicile
 Art. 23 Autorisation d'exploitation
-L'autorisation d'exploiter est délivrée à toute organisation d’aide et de soins à domicile au sens de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, qui dispense les soins
+1 L'autorisation d'exploiter est délivrée à toute organisation d’aide et de soins à domicile au sens de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, qui dispense les soins
 définis à l’article 7 de l’ordonnance fédérale sur les prestations de l’assurance des soins, du 29 septembre 1995.
+2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels l'organisation d'aide et de soins à domicile exerce ses activités. Après la
+délivrance de l'autorisation d'exploiter, l'organisation d'aide et de soins à domicile doit annoncer l'ouverture de tout nouveau site à l'autorité compétente. (15)
 Art. 24 Conditions
 L'autorisation d'exploiter peut être accordée lorsque l'organisation :
 a) a confié la direction effective des soins à un responsable qui est un professionnel de la santé dûment autorisé en vertu de la loi;
@@ -166,17 +174,17 @@ Art. 24A(2) Autre autorisation d'exploitation
 Une autorisation d'exploiter est également délivrée à toute autre institution fournissant des prestations d'aide et/ou de soins à domicile, favorisant le maintien à domicile.
 Art. 24B(2) Conditions
 L'autorisation d'exploiter visée à l'article 24A peut être accordée lorsque l'institution :
+
 a) s'engage à faire appel à un professionnel de la santé dûment autorisé si des soins doivent être prodigués au sein de l'institution;
 b) répond aux critères de qualité définis par le département.
 
 Chapitre IV(12) Laboratoires d'analyses médicales
 Section 1 Autorisation
 Art. 25 Autorisation d'exploiter un laboratoire d'analyses médicales (12)
-
 1 L'autorisation d'exploiter un laboratoire d'analyses médicales prévue à l'article 3 est accordée lorsque celui-ci :
-a) est dirigé par un responsable (chef de laboratoire);
-b) est organisé de telle sorte que chaque domaine d'analyses est placé sous la responsabilité d'un responsable compétent qui assume personnellement et en tout temps une
-surveillance directe des analyses;
+a) est dirigé par un spécialiste en analyses médicales (chef de laboratoire); (15)
+b) est organisé de telle sorte que chaque domaine d'analyses est placé sous la responsabilité d'un spécialiste en analyses médicales compétent qui assume personnellement et
+en tout temps une surveillance directe des analyses (responsable d'analyses);(15)
 c) dispose du personnel qualifié nécessaire;
 d) dispose des locaux et équipements nécessaires à l'exercice de son activité;
 e) est installé conformément aux règles en vigueur et aux exigences de la bonne pratique professionnelle. (12)
@@ -197,17 +205,14 @@ f) le cas échéant, des adresses des centres de prélèvements. (5)
 Art. 26A(5) Autorisation limitée à l'exploitation d'un centre de prélèvements
 1 L'autorisation d'exploiter un centre de prélèvements peut être délivrée à un laboratoire autorisé dans un autre canton.
 2 Le centre doit être placé sous la responsabilité d'une personne au bénéfice du diplôme fédéral de médecin ou d'un titre de spécialiste délivré par la Foederatio Analyticorum
-Medicinalium Helveticorum (FAMH).
+Medicinalium Helveticorum (FAMH), inscrite dans le registre de sa profession.(15)
 3 En plus des documents requis à l'article 2, la demande d'exploiter doit être accompagnée :
 a) d'une copie conforme et actuelle de l'autorisation cantonale d'exploiter un laboratoire d'analyses médicales;
 b) du nom et des titres de la personne assumant la responsabilité du centre de prélèvements.
 
 Section 2 Personnel
 Art. 27 Chef de laboratoire
-1 La fonction de chef de laboratoire est réservée aux personnes qui sont titulaires :
-a) du diplôme fédéral de médecin ou de pharmacien, ou ayant une formation universitaire au sens de l'article 42 de l’ordonnance fédérale sur les prestations de l’assurance des
-soins, du 29 septembre 1995, ou d'un diplôme universitaire jugé équivalent en vertu du droit fédéral;
-b) et d'un titre de spécialiste délivré par la Foederatio Analyticorum Medicinalium Helveticorum (FAMH) ou la Foederatio Medicorum Helveticorum (FMH).
+1 La fonction de chef de laboratoire est réservée aux personnes qui sont titulaires d'un droit de pratiquer en qualité de spécialiste en analyses médicales. (15)
 2 Le chef de laboratoire doit de plus être au bénéfice de 2 ans de pratique en qualité de responsable d'analyses.
 3 Un chef de laboratoire peut être responsable de plusieurs laboratoires, mais au maximum de trois. Dans ce cas, il doit tenir un registre de son temps de présence hebdomadaire et de
 son activité dans chaque laboratoire. En son absence, sa suppléance doit être assurée par un responsable d'analyses dans chaque laboratoire.(5)
@@ -218,7 +223,7 @@ instructions qui leur sont données et du contrôle de leur respect. Il peut exe
 et le patient des analyses confiées en sous-traitance.
 2 Le chef de laboratoire ou, sur délégation, le responsable d'analyses s'assure du respect du secret professionnel par tout le personnel du laboratoire.
 Art. 29 Responsable d'analyses
-1 La fonction de responsable d'analyses est réservée aux personnes qui sont titulaires des titres mentionnés à l'article 27.
+1 La fonction de responsable d'analyses est réservée aux personnes qui sont titulaires d'un droit de pratiquer en qualité de spécialiste en analyses médicales. (15)
 2 Un responsable d'analyses peut exercer son activité dans plusieurs laboratoires, mais au maximum trois. Dans ce cas, il doit tenir un registre de son temps de présence
 hebdomadaire dans chaque laboratoire.(5)
 Art. 30 Compétences du chef de laboratoire et du responsable d'analyses
@@ -251,11 +256,11 @@ du laboratoire et sous la responsabilité du chef de laboratoire.
 Art. 35 Dossiers
 1 Les demandes d'analyses doivent être conservées au moins 1 an, 5 ans pour l'immunohématologie et 10 ans pour la cyto/histopathologie.
 2 Les rapports relatifs aux analyses effectuées doivent être conservés au moins 2 ans et 10 ans lorsque les directives de la Croix-Rouge suisse s'appliquent.
+
 3 Le matériel d'analyses utilisé en cyto/histopathologie doit être conservé au moins 10 ans.
 Art. 36(12)
 
 Section 4(12) Inspections et contrôles
-
 Art. 37 Inspections périodiques
 Le pharmacien cantonal procède à des inspections périodiques des laboratoires, au sens de l'article 9. Il peut requérir les modifications qu'il juge indispensables pour la poursuite de
 l'exploitation en fonction de l'évolution des normes scientifiques admises et des besoins de l'assurance de qualité.
@@ -273,13 +278,15 @@ de destination se situent tous deux sur le territoire du canton de Genève.(8)
 3 Les transports sanitaires urgents sont régis par le présent règlement, par la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents, du 29 octobre 1999, et
 son règlement d'exécution.(8)
 Art. 40 Autorisation d’exploiter un service ou une entreprise d’ambulance
-L'autorisation d'exploiter un service d'ambulances prévue à l'article 3 est délivrée à tout service qui : (8)
+1 L'autorisation d'exploiter un service d'ambulances prévue à l'article 3 est délivrée à tout service qui : (8)
 a) a nommé un médecin responsable au bénéfice d’une autorisation de pratique dans le canton de Genève et d'une formation de médecine d’urgence conformément aux
 directives sur la reconnaissance des services de sauvetage de l’interassociation de sauvetage (ci-après : directives IAS);(8)
 b) dispose du personnel nécessaire à l’exercice de son activité, ayant reçu une formation professionnelle adéquate;
 c) dispose au moins d'une ambulance d’urgence équipée et autorisée à intervenir en tant que telle, conformément à l'article 45; (8)
 d) dispose des locaux et équipements nécessaires à l'exercice de son activité, notamment les moyens de transmission adéquats; (8)
 e) est au bénéfice d’un contrat de collaboration avec la centrale urgences santé 144. (8)
+2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels le service d'ambulances exerce ses activités. Après la délivrance de
+l'autorisation d'exploiter, le service d'ambulances doit annoncer l'ouverture de tout nouveau site à l'autorité compétente.(15)
 
 Section 2 Personnel et types de transports
 Art. 41(8) Médecin responsable
@@ -336,7 +343,6 @@ Art. 47(8) Service de garde
 2 Les modalités de garde concernant les services d'ambulances effectuant les transports sanitaires urgents sont définies par la loi relative à la qualité, la rapidité et l'efficacité des
 transports sanitaires urgents, du 29 octobre 1999.
 Art. 48(8) Dossier du patient
-
 1 Tout service d’ambulances est tenu de remplir pour chaque prise en charge de patient, une fiche d’intervention pré-hospitalière IAS qui constitue le dossier du patient.
 2 Une copie anonymisée de la fiche d’intervention pré-hospitalière IAS doit être systématiquement transmise au médecin cantonal pour l’enregistrement, l'analyse et le contrôle, dans
 un délai maximum d’un mois à partir de la date d’intervention, en vue notamment de l'application de l'article 6 du règlement d'application de la loi relative à la qualité, la rapidité et
@@ -349,8 +355,10 @@ stupéfiants, du 25 mai 2011. Une comptabilité doit être tenue.
 
 Chapitre VI Institutions de lutte contre les dépendances
 Art. 49 Autorisation
-L'autorisation d'exploiter est délivrée à toute organisation de lutte contre les dépendances dont les prestations sont prises en charge par la loi fédérale sur l’assurance-maladie, du 18
+1 L'autorisation d'exploiter est délivrée à toute organisation de lutte contre les dépendances dont les prestations sont prises en charge par la loi fédérale sur l’assurance-maladie, du 18
 mars 1994.
+2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels l'organisation exerce ses activités. Après la délivrance de l'autorisation
+d'exploiter, l'organisation doit annoncer l'ouverture de tout nouveau site à l'autorité compétente.(15)
 Art. 50 Conditions
 Une institution spécialisée dans la lutte contre les dépendances peut être autorisée :
 a) si elle est dirigée par un professionnel de la santé inscrit au registre de sa profession et qui dispose d'une formation spécifique dans ce domaine;
@@ -358,16 +366,20 @@ b) s’il est démontré dans la requête que l’institution projetée diffère
 
 Chapitre VII Institutions de promotion de la santé et de prévention
 Art. 51 Autorisation
-L'autorisation d'exploiter est délivrée à toute organisation de promotion de la santé et de prévention dont les prestations sont prises en charge par la loi fédérale sur l’assurancemaladie, du 18 mars 1994.
+1 L'autorisation d'exploiter est délivrée à toute organisation de promotion de la santé et de prévention dont les prestations sont prises en charge par la loi fédérale sur l’assurancemaladie, du 18 mars 1994.
+2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels l'organisation exerce ses activités. Après la délivrance de l'autorisation
+d'exploiter, l'organisation doit annoncer l'ouverture de tout nouveau site à l'autorité compétente.(15)
 Art. 52 Conditions
 Une institution spécialisée dans la promotion de la santé et de prévention peut être autorisée :
 a) si elle est dirigée par un professionnel de la santé inscrit au registre de sa profession et qui dispose d'une formation spécifique dans ce domaine;
 b) s’il est démontré dans la requête que l’institution projetée diffère dans ses structures et ses activités d’un cabinet.
 
 Chapitre VIII Autres institutions spécialisées
-Art. 53 Autorisation
-L'autorisation d'exploiter est délivrée à toute institution prodiguant des soins dans une seule spécialité, tels que des établissements, organisations ou instituts de chiropratique,
-d’ergothérapie, de logopédie, de médecine dentaire, de physiothérapie.
+Art. 53(15) Autorisation
+1 L'autorisation d'exploiter est délivrée à toute institution prodiguant des soins dans une seule spécialité, tels des établissements, organisations ou instituts de chiropratique,
+d'ergothérapie, de logopédie, de médecine dentaire, de médecine vétérinaire, de physiothérapie.
+2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels l'institution exerce ses activités. Après la délivrance de l'autorisation d'exploiter,
+l'institution doit annoncer l'ouverture de tout nouveau site à l'autorité compétente.
 Art. 54 Conditions
 Une telle institution peut être autorisée :
 a) si elle est dirigée par un professionnel de la santé qui est inscrit dans le registre de la profession de la santé exercée dans l’établissement;
@@ -417,7 +429,6 @@ c) un local pour le stockage des médicaments, d'une superficie d'au moins 25 m 
 d) un local pour l'entreposage des marchandises et du matériel d'au moins 20 m 2 ;
 e) une zone réservée au travail administratif; (5)
 f) des vestiaires, des sanitaires, un deuxième lavabo. (5)
-
 4 Les pharmacies qui entendent procéder à des analyses médicales doivent en outre disposer d'un local pour le prélèvement et d'un local pour les analyses, qui sont munis des
 installations appropriées.
 5 Le pharmacien cantonal fixe par directive le matériel minimum à acquérir pour l'exploitation du laboratoire.
@@ -487,6 +498,7 @@ Art. 72 Antidotes
 Les pharmacies doivent tenir en stock les antidotes selon la liste telle qu'arrêtée par la Conférence suisse des directrices et directeurs cantonaux de la santé.
 Art. 73 Mesures de sécurité particulières
 Les médicaments et les substances particulièrement recherchés à des fins de toxicomanie sont détenus dans des coffres solides, fermés à clé et scellés dans le mur.
+
 Art. 74 Limitation du libre-service
 1 La présentation en libre-service de médicaments dont la dispensation au public est réservée aux pharmacies est interdite.
 2 Certains médicaments de la catégorie de remise D peuvent également faire l'objet d'une interdiction sur décision du pharmacien cantonal.
@@ -500,7 +512,6 @@ d’entrée et la devanture de la pharmacie, ainsi que sur les autres supports c
 ne peut être mentionné qu'avec l'indication de « propriétaire ».(5)
 Art. 77 Conditions spécifiques à l’exécution des analyses médicales
 1 Une autorisation de procéder aux analyses médicales limitée aux analyses des soins de base peut être accordée, contre émolument, à une pharmacie requérante qui :
-
 a) dispose des locaux et des installations prévus à l’article 60, alinéa 4;
 b) compte dans son personnel un professionnel de la santé habilité à effectuer des prélèvements de sang;
 c) peut justifier d’un contrôle de qualité régulier.
@@ -573,6 +584,7 @@ Section 3 Locaux et équipements
 Art. 87 Locaux et équipements
 1 La droguerie doit avoir une entrée sur la voie publique et être clairement séparée de tout autre commerce ou institution de santé. Une pharmacie peut toutefois exploiter un rayon de
 droguerie.
+
 2 Les locaux doivent être bien éclairés, ventilés et rigoureusement propres.
 3 Les drogueries nouvellement créées comprennent au minimum (les locaux mentionnés aux lettres a, b, c et d ayant entre eux une communication directe) :
 a) un local de vente, d'une superficie d'au moins 20 m 2 ;
@@ -588,7 +600,6 @@ Les drogueries doivent être équipées de façon à garantir un stockage adéqu
 température.
 Art. 89 Documentation
 Chaque droguerie doit détenir ou pouvoir se référer instantanément et facilement :
-
 a) aux législations fédérales et cantonales en vigueur dans sa sphère d'activités;
 b) à des documentations scientifiques récentes relatives à son activité, y compris la pharmacopée.
 
@@ -651,6 +662,7 @@ Art. 103 (9) Documentation
 Chaque commerce d'optique doit détenir ou pouvoir se référer instantanément et facilement aux législations fédérales et cantonales en vigueur dans sa sphère d'activités.
 
 Section 4 Exploitation
+
 Art. 104 (9) Dossier patient
 Les responsables doivent tenir pour chaque patient un dossier contenant au minimum les informations relatives à l'exécution de la prescription d'un médecin ophtalmologue et le cas
 échéant aux examens de la vue et à l'adaptation des lentilles de contact.
@@ -734,6 +746,9 @@ a. : section 4 du chap. IV du titre II
 25.06.2014
 14. n.t. : 3/1
 29.04.2015
+15. n. : (d. : 18/2 >> 18/3) 18/2, 23/2, 40/2, 49/2, 51/2;
+16.03.2016
+n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
 
 01.07.2007
 05.07.2007
@@ -754,3 +769,4 @@ Modifications :
 
 02.07.2014
 06.05.2015
+23.03.2016
