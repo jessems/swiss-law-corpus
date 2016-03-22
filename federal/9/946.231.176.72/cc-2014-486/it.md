@@ -4,17 +4,17 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2015-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20151006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20151006-it-pdf-a.pdf"
+version: "2016-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20160323/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20160323-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.176.72
 Ordinanza
-che istituisce provvedimenti per impedire l’aggiramento
-delle sanzioni internazionali in relazione
+che istituisce provvedimenti per impedire
+l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 6 ottobre 2015)
+del 27 agosto 2014 (Stato 23 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -64,9 +64,8 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 20
 Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059).
 5
-Il contenuto degli allegati 2 e 3 OBDI non è pubblicato né nella RU né nella RS. Può
-essere consultato sul sito www.seco.admin.ch > Temi > Politica economica esterna >
-Controlli delle esportazioni > Prodotti industriali > Legge e elenchi dei beni
+Il contenuto degli allegati 2 e 3 OBDI non è pubblicato nella. Può essere consultato sul
+sito www.seco.admin.ch > Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali > Legge e elenchi dei beni.
 6
 RS 946.202.1
 
@@ -302,8 +301,8 @@ strumenti finanziari emessi o negoziati, sullo scopo, sul volume e sul valore de
 transazioni ed eventualmente sui membri del consorzio creditizio.17
 Art. 718
 
-Divieto di finanziamenti, partecipazioni e servizi in Crimea
-e a Sebastopoli
+Divieto di finanziamenti, partecipazioni e servizi in Crimea e a
+Sebastopoli
 
 1 È vietato concedere mutui e crediti a imprese e organizzazioni in Crimea e a Seba-
 
@@ -497,9 +496,9 @@ sostanze bituminose; cere minerali
 
 28
 
-Prodotti chimici inorganici; composti inorganici od organici
-di metalli preziosi, di elementi radioattivi, di metalli delle terre rare
-o di isotopi
+Prodotti chimici inorganici; composti inorganici od organici di
+metalli preziosi, di elementi radioattivi, di metalli delle terre rare o di
+isotopi
 
 29
 
@@ -507,8 +506,8 @@ Prodotti chimici organici
 
 3824
 
-Leganti preparati per forme o anime da fonderia; prodotti chimici
-e preparazioni delle industrie chimiche o delle industrie connesse
+Leganti preparati per forme o anime da fonderia; prodotti chimici e
+preparazioni delle industrie chimiche o delle industrie connesse
 (comprese quelle costituite da miscele di prodotti naturali), non
 nominati né compresi altrove
 
@@ -519,8 +518,8 @@ bituminosi o contenenti, in peso, meno del 70 %
 
 7106
 
-Argento (compreso l’argento dorato e l’argento platinato), greggio
-o semilavorato, o in polvere
+Argento (compreso l’argento dorato e l’argento platinato), greggio o
+semilavorato, o in polvere
 
 7107 00 00
 
@@ -540,15 +539,15 @@ Platino, greggio o semilavorato, o in polvere
 
 7111 00 00
 
-Metalli comuni, argento o oro, placcati o doppiati di platino, greggi
-o semilavorati
+Metalli comuni, argento o oro, placcati o doppiati di platino, greggi o
+semilavorati
 
 7112
 
-Cascami e rottami di metalli preziosi oppure di placcati o doppiati
-di metalli preziosi; altri cascami ed avanzi contenenti metalli preziosi
-o composti di metalli preziosi dei tipi utilizzati principalmente
-per il recupero dei metalli preziosi
+Cascami e rottami di metalli preziosi oppure di placcati o doppiati di
+metalli preziosi; altri cascami ed avanzi contenenti metalli preziosi o
+composti di metalli preziosi dei tipi utilizzati principalmente per il
+recupero dei metalli preziosi
 
 72
 
@@ -605,8 +604,7 @@ Altri metalli comuni; cermet; lavori di queste materie
 
 Utensili intercambiabili per utensileria a mano, meccanica o no, o
 per macchine utensili (per esempio, per imbutire, stampare, punzonare, maschiare, filettare, forare, alesare, scanalare, fresare, tornire,
-avvitare), comprese le filiere per trafilare o estrudere i metalli,
-nonché gli utensili di perforazione o di sondaggio:
+avvitare), comprese le filiere per trafilare o estrudere i metalli, nonché gli utensili di perforazione o di sondaggio:
 8207 13 00
 
 utensili di perforazione o di sondaggio con parte operante di cermet
@@ -651,8 +649,8 @@ Motori a pistone alternativo o rotativo, con accensione a scintilla
 
 8408
 
-Motori a pistone, con accensione per compressione (motori diesel
-o semi-diesel)
+Motori a pistone, con accensione per compressione (motori diesel o
+semi-diesel)
 
 8409
 
@@ -694,8 +692,8 @@ incorporato, anche filtranti
 
 8415
 
-Macchine e apparecchi per il condizionamento dell’aria comprendenti un ventilatore a motore e dei dispositivi atti a modificare
-la temperatura e l’umidità, compresi quelli nei quali la scala igrometrica non è regolabile separatamente
+Macchine e apparecchi per il condizionamento dell’aria comprendenti un ventilatore a motore e dei dispositivi atti a modificare la
+temperatura e l’umidità, compresi quelli nei quali la scala igrometrica non è regolabile separatamente
 
 8416
 
@@ -718,23 +716,23 @@ per il condizionamento dell’aria della voce 8415
 
 8420
 
-Calandre e laminatoi, diversi da quelli per i metalli o per il vetro,
-e cilindri per dette macchine
+Calandre e laminatoi, diversi da quelli per i metalli o per il vetro, e
+cilindri per dette macchine
 
 8421
 
-Centrifughe, compresi gli idroestrattori a centrifuga; apparecchi
-per filtrare o depurare liquidi o gas
+Centrifughe, compresi gli idroestrattori a centrifuga; apparecchi per
+filtrare o depurare liquidi o gas
 
 8422
 
 Lavastoviglie; macchine ed apparecchi per pulire o asciugare le
 bottiglie o altri recipienti; macchine ed apparecchi per riempire,
-chiudere, tappare o etichettare bottiglie, scatole, sacchi o altri contenitori; macchine e apparecchi per incapsulare le bottiglie, i boccali,
-i tubi e gli analoghi contenitori; altre macchine ed apparecchi per
+chiudere, tappare o etichettare bottiglie, scatole, sacchi o altri contenitori; macchine e apparecchi per incapsulare le bottiglie, i boccali, i
+tubi e gli analoghi contenitori; altre macchine ed apparecchi per
 impacchettare o imballare le merci (comprese le macchine e gli
-apparecchi per imballare con pellicola termoretraibile); macchine
-e apparecchi per gassare le bevande
+apparecchi per imballare con pellicola termoretraibile); macchine e
+apparecchi per gassare le bevande
 
 8423
 
@@ -744,8 +742,8 @@ peso di 5 cg o meno; pesi per qualsiasi bilancia
 
 8424
 
-Apparecchi meccanici (anche a mano) per spruzzare, cospargere
-o polverizzare materie liquide o in polvere; estintori, anche carichi;
+Apparecchi meccanici (anche a mano) per spruzzare, cospargere o
+polverizzare materie liquide o in polvere; estintori, anche carichi;
 pistole a spruzzo e apparecchi simili; macchine e apparecchi a getto
 di sabbia, a getto di vapore e simili apparecchi a getto
 
@@ -801,9 +799,9 @@ alle macchine o apparecchi delle voci da 8425 a 8430
 
 8432
 
-Macchine, apparecchi e congegni agricoli, orticoli o silvicoli,
-per la preparazione o la lavorazione del suolo o per la coltivazione;
-rulli per tappeti erbosi o campi sportivi
+Macchine, apparecchi e congegni agricoli, orticoli o silvicoli, per la
+preparazione o la lavorazione del suolo o per la coltivazione; rulli
+per tappeti erbosi o campi sportivi
 
 8435
 
@@ -812,22 +810,22 @@ fabbricazione di vino, sidro, succhi di frutta o bevande simili
 
 8436
 
-Altre macchine e apparecchi per l’agricoltura, l’orticoltura, la silvicoltura, l’avicoltura o l’apicoltura, compresi gli apparecchi per
-la germinazione con dispositivi meccanici o termici e le incubatrici
-e allevatrici per l’avicoltura
+Altre macchine e apparecchi per l’agricoltura, l’orticoltura, la silvicoltura, l’avicoltura o l’apicoltura, compresi gli apparecchi per la
+germinazione con dispositivi meccanici o termici e le incubatrici e
+allevatrici per l’avicoltura
 
 8437
 
 Macchine per pulire, cernere o vagliare cereali o legumi secchi;
-macchine e apparecchi per mulini o per il trattamento dei cereali
-o dei legumi secchi, escluse le macchine e gli apparecchi del tipo
-per fattoria
+macchine e apparecchi per mulini o per il trattamento dei cereali o
+dei legumi secchi, escluse le macchine e gli apparecchi del tipo per
+fattoria
 
 8439
 
 Macchine e apparecchi per la fabbricazione della pasta di materie
-fibrose cellulosiche o per la fabbricazione o la finitura della carta
-o del cartone
+fibrose cellulosiche o per la fabbricazione o la finitura della carta o
+del cartone
 
 8440
 
@@ -962,8 +960,8 @@ centri di tornitura) della voce 8458
 Macchine per sbavare, affilare, molare, rettificare, smerigliare,
 levigare o per altre operazioni di finitura dei metalli o dei cermet,
 operanti a mezzo di mole, abrasivi o prodotti per lucidare, diverse
-dalle macchine per il taglio o la finitura degli ingranaggi della
-voce 8461
+dalle macchine per il taglio o la finitura degli ingranaggi della voce
+8461
 
 8461
 
@@ -1056,8 +1054,8 @@ e apparecchi delle voci da 8469 a 8472
 8474
 
 Macchine e apparecchi per selezionare, vagliare, separare, lavare,
-frantumare, macinare, mescolare o impastare le terre, le pietre,
-i minerali o altre materie minerali solide (comprese le polveri e le
+frantumare, macinare, mescolare o impastare le terre, le pietre, i
+minerali o altre materie minerali solide (comprese le polveri e le
 paste); macchine per agglomerare, formare o modellare i combustibili minerali solidi, le paste ceramiche, il cemento, il gesso o altre
 materie minerali in polvere o in pasta; macchine per modellare le
 forme di sabbia per fonderia
@@ -1066,8 +1064,8 @@ forme di sabbia per fonderia
 
 Macchine per montare lampade, tubi o valvole, elettrici o elettronici
 o lampade per la produzione di lampi di luce, che comportano un
-involucro di vetro; macchine per la fabbricazione o la lavorazione
-a caldo del vetro o dei lavori di vetro
+involucro di vetro; macchine per la fabbricazione o la lavorazione a
+caldo del vetro o dei lavori di vetro
 
 14
 
@@ -1111,13 +1109,12 @@ materie minerali, gomma o materie plastiche
 8481
 
 Oggetti di rubinetteria e organi simili per tubi, caldaie, serbatoi,
-vasche, tini o recipienti simili, compresi i riduttori di pressione
-e le valvole termostatiche
+vasche, tini o recipienti simili, compresi i riduttori di pressione e le
+valvole termostatiche
 
 8482
 
-Cuscinetti a rotolamento, a sfere, a cilindri, a rulli o ad aghi
-(a rullini)
+Cuscinetti a rotolamento, a sfere, a cilindri, a rulli o ad aghi (a rullini)
 
 8483
 
@@ -1129,16 +1126,16 @@ organi di accoppiamento, compresi i giunti di articolazione
 
 8484
 
-Guarnizioni metalloplastiche; serie o assortimenti di guarnizioni
-di composizione diversa, presentati in involucri, buste o imballaggi
+Guarnizioni metalloplastiche; serie o assortimenti di guarnizioni di
+composizione diversa, presentati in involucri, buste o imballaggi
 simili; giunti di tenuta stagna, meccanici
 
 8486
 
 Macchine e apparecchi utilizzati esclusivamente o principalmente
 per la fabbricazione di lingotti, placchette o dispositivi semiconduttori, di circuiti integrati elettronici o di dispositivi di visualizzazione
-a schermo piatto; macchine e apparecchi nominati alla nota 9 C)
-di questo capitolo; parti e accessori
+a schermo piatto; macchine e apparecchi nominati alla nota 9 C) di
+questo capitolo; parti e accessori
 
 8487
 
@@ -1147,8 +1144,8 @@ in questo capitolo, non aventi congiunzioni elettriche, parti isolate
 elettricamente, avvolgimenti, contatti o altre caratteristiche elettriche
 
 dal capitolo 85 Prodotti a carattere riservato del capitolo 85; merci del capitolo 85
-trasportate per posta o pacco postale (extra)/codice ricostituito per
-la diffusione statistica
+trasportate per posta o pacco postale (extra)/codice ricostituito per la
+diffusione statistica
 8501
 
 Motori e generatori, elettrici, esclusi i gruppi elettrogeni
@@ -1206,8 +1203,8 @@ per perdite dielettriche
 
 Macchine e apparecchi per la brasatura o la saldatura (anche in grado
 di tagliare), elettrici (compresi quelli a gas riscaldati elettricamente)
-od operanti con laser o con altri fasci di luce o di fotoni, con ultrasuoni, con fasci di elettroni, per impulsi magnetici o a getto di plasma; macchine ed apparecchi elettrici per spruzzare a caldo metalli
-o cermet
+od operanti con laser o con altri fasci di luce o di fotoni, con ultrasuoni, con fasci di elettroni, per impulsi magnetici o a getto di plasma; macchine ed apparecchi elettrici per spruzzare a caldo metalli o
+cermet
 
 8525
 
@@ -1327,8 +1324,8 @@ Designazione delle merci
 
 Diodi, transistori e simili dispositivi a semiconduttore; dispositivi
 fotosensibili a semiconduttore, comprese le cellule fotovoltaiche
-anche montate in moduli o costituite in pannelli; diodi emettitori
-di luce; cristalli piezoelettrici montati
+anche montate in moduli o costituite in pannelli; diodi emettitori di
+luce; cristalli piezoelettrici montati
 
 8542
 
@@ -1342,10 +1339,9 @@ nominati né compresi altrove in questo capitolo
 8544
 
 Fili, cavi (compresi i cavi coassiali), e altri conduttori isolati per
-l’elettricità (anche laccati o ossidati anodicamente), muniti o no
-di pezzi di congiunzione; cavi di fibre ottiche, costituiti da fibre
-rivestite individualmente, anche dotati di conduttori elettrici
-o muniti di pezzi di congiunzione
+l’elettricità (anche laccati o ossidati anodicamente), muniti o no di
+pezzi di congiunzione; cavi di fibre ottiche, costituiti da fibre rivestite individualmente, anche dotati di conduttori elettrici o muniti di
+pezzi di congiunzione
 
 8545
 
@@ -1362,8 +1358,7 @@ Isolatori per l’elettricità, di qualsiasi materia
 Pezzi isolanti, interamente di materie isolanti o con semplici parti
 metalliche di congiunzione (per esempio, boccole a vite) annegate
 nella massa, per macchine, apparecchi o impianti elettrici, diversi
-dagli isolatori della voce 8546; tubi isolanti e loro raccordi,
-di metalli comuni, isolati internamente
+dagli isolatori della voce 8546; tubi isolanti e loro raccordi, di metalli comuni, isolati internamente
 
 8548
 
@@ -1458,8 +1453,8 @@ Densimetri, areometri, pesaliquidi e strumenti simili a galleggiamento, termomet
 9026
 
 Strumenti e apparecchi di misura o di controllo della portata, del
-livello, della pressione o di altre caratteristiche variabili dei liquidi
-o dei gas (per esempio, misuratori di portata, indicatori di livello,
+livello, della pressione o di altre caratteristiche variabili dei liquidi o
+dei gas (per esempio, misuratori di portata, indicatori di livello,
 manometri, contatori di calore), esclusi gli strumenti e apparecchi
 delle voci 9014, 9015, 9028 o 9032
 
@@ -1472,15 +1467,15 @@ acustiche o fotometriche (compresi gli esposimetri); microtomi
 
 9028
 
-Contatori di gas, di liquidi o di elettricità, compresi i contatori
-per la loro taratura
+Contatori di gas, di liquidi o di elettricità, compresi i contatori per la
+loro taratura
 
 9029
 
 Altri contatori (per esempio, contagiri, contatori di produzione,
 tassametri, totalizzatori del cammino percorso (contachilometri),
-podometri); indicatori di velocità e tachimetri, diversi da quelli
-delle voci 9014 o 9015; stroboscopi
+podometri); indicatori di velocità e tachimetri, diversi da quelli delle
+voci 9014 o 9015; stroboscopi
 
 19
 
@@ -1522,15 +1517,15 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 Allegato 228
 (art. 5)
 
-Banche e altre imprese o organizzazioni soggette a restrizioni
-sui mercati monetari e finanziari
+Banche e altre imprese o organizzazioni soggette a restrizioni sui
+mercati monetari e finanziari
 
 28
 
 L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 2803 4059). È possibile
 ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi
+> Politica economica esterna > Sanzioni / Embarghi.
 
 21
 
@@ -1541,17 +1536,17 @@ Commercio con l’estero
 Allegato 329
 (art. 8)
 
-Persone fisiche, imprese e organizzazioni soggette
-alle misure finanziarie
+Persone fisiche, imprese e organizzazioni soggette alle misure
+finanziarie
 
 29
 
 22
 
-L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 e 3821).
+L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821 e 2016 995).
 È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
@@ -1561,8 +1556,8 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 Allegato 430
 (art. 1)
 
-Imprese e organizzazioni soggette a vincoli relativi a beni
-a duplice impiego e a beni militari speciali
+Imprese e organizzazioni soggette a vincoli relativi a beni a
+duplice impiego e a beni militari speciali
 
 30
 
@@ -1570,7 +1565,7 @@ Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 201
 (RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
 dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
 consultarlo sul sito www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi
+Embarghi.
 
 23
 
