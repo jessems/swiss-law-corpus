@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen)"
 lang: "de"
-version: "2016-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160204-de-pdf-a.pdf"
+version: "2016-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20160323/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20160323-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 4. Februar 2016)
+(Stand am 23. März 2016)
 
 Vorbemerkung
 Die deutsche Übersetzung der nachfolgenden fünf Übereinkommen (französischer
@@ -632,20 +632,20 @@ Allgemeine Regeln
 1. Die Verkehrsteilnehmer müssen jedes Verhalten vermeiden, das eine Gefährdung
 oder Behinderung des Verkehrs mit sich bringen sowie Personen gefährden oder
 öffentliches oder privates Gut beschädigen könnte.
-2.20 Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
+2. Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
 die Strassenverkehrsteilnehmer den Verkehr nicht dadurch behindern oder gefährden
 dürfen, dass sie Gegenstände oder Stoffe auf die Strasse werfen, hinlegen oder dort
 zurücklassen oder irgendein anderes Hindernis auf der Strasse schaffen. Die Verkehrsteilnehmer, denen es nicht möglich war, das Auftreten eines Hindernisses oder
 einer Gefahr zu vermeiden, müssen die notwendigen Massnahmen treffen, um das
 Hindernis oder die Gefahr so schnell wie möglich zu beseitigen oder, sofern dies
-nicht sofort möglich ist, andere Verkehrsteilnehmer davor zu warnen.
-3.21 Die Fahrzeugführer müssen gegenüber den schwächsten Verkehrsteilnehmern,
+nicht sofort möglich ist, andere Verkehrsteilnehmer davor zu warnen.20
+3. Die Fahrzeugführer müssen gegenüber den schwächsten Verkehrsteilnehmern,
 wie z. B. Fussgängern und Radfahrern und insbesondere Kindern, älteren Personen
-und Behinderten, erhöhte Vorsicht walten lassen.
-4.22 Die Fahrzeugführer müssen dafür Sorge tragen, dass ihre Fahrzeuge die Verkehrsteilnehmer und Anlieger, insbesondere durch die Entwicklung von Lärm, Staub
-oder Rauch, nicht unnötig belästigen.
-5.23 Das Anlegen des Sicherheitsgurtes ist für die Fahrzeugführer und die Fahrzeuginsassen auf den mit Gurten ausgerüsteten Sitzen vorgeschrieben, ausgenommen
-sind Fälle, in denen die innerstaatlichen Rechtsvorschriften Ausnahmen zulassen.
+und Behinderten, erhöhte Vorsicht walten lassen.21
+4. Die Fahrzeugführer müssen dafür Sorge tragen, dass ihre Fahrzeuge die Verkehrsteilnehmer und Anlieger, insbesondere durch die Entwicklung von Lärm, Staub oder
+Rauch, nicht unnötig belästigen.22
+5. Das Anlegen des Sicherheitsgurtes ist für die Fahrzeugführer und die Fahrzeuginsassen auf den mit Gurten ausgerüsteten Sitzen vorgeschrieben, ausgenommen sind
+Fälle, in denen die innerstaatlichen Rechtsvorschriften Ausnahmen zulassen.23
 …24
 20
 21
@@ -672,42 +672,32 @@ Führer
 
 1. Jedes Fahrzeug und miteinander verbundene Fahrzeuge müssen, wenn sie in
 Bewegung sind, einen Führer haben.
-2.25 Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
+2. Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
 Zug-, Saum- und Reittiere und, ausser in Gebieten, die an ihrem Zugang besonders
-gekennzeichnet sind, Vieh, einzeln oder in Herden, einen Führer haben müssen.
+gekennzeichnet sind, Vieh, einzeln oder in Herden, einen Führer haben müssen.25
 3. Jeder Führer muss die erforderlichen körperlichen und geistigen Eigenschaften
 haben und körperlich und geistig in der Lage sein zu führen.
 4. Jeder Führer eines Kraftfahrzeugs muss die für die Führung des Fahrzeugs erforderlichen Kenntnisse und Fähigkeiten haben; diese Bestimmung bildet jedoch kein
 Hindernis für den Fahrunterricht nach den innerstaatlichen Rechtsvorschriften.
-5.26 Jeder Führer muss dauernd sein Fahrzeug beherrschen oder seine Tiere führen
-können.
+5. Jeder Führer muss dauernd sein Fahrzeug beherrschen oder seine Tiere führen
+können.26
 …27
-6.28 Der Führer eines Fahrzeugs muss alle anderen Tätigkeiten als das Führen seines
+5bis. Fahrzeugsysteme, die einen Einfluss auf das Führen des Fahrzeugs haben,
+gelten mit Absatz 5 dieses Artikels und mit Absatz 1 des Artikels 13 als konform,
+sofern sie den Vorschriften bezüglich Bauweise, Montage und Benutzung nach
+Massgabe der internationalen Rechtsvorschriften für Kraftfahrzeuge, Ausrüstungsgegenstände und Teile, die in Kraftfahrzeuge eingebaut und/oder dafür verwendet
+werden können, entsprechen;28
+Fahrzeugsysteme, die einen Einfluss auf das Führen eines Fahrzeugs haben und die
+nicht den oben erwähnten Vorschriften bezüglich Bauweise, Montage und Benutzung entsprechen, gelten mit Absatz 5 dieses Artikels und mit Absatz 1 des Artikels 13 als konform, sofern die Fahrzeugsysteme vom Fahrzeugführer übersteuert
+oder desaktiviert werden können.29
+6. Der Führer eines Fahrzeugs muss alle anderen Tätigkeiten als das Führen seines
 Fahrzeugs vermeiden. Die innerstaatlichen Rechtsvorschriften sollten Bestimmungen zur Benutzung von Telefonen durch die Fahrzeugführer vorsehen. In jedem Fall
-müssen sie die Benutzung von Telefonen ohne Freisprecheinrichtung durch Führer
-eines sich in Bewegung befindlichen Motorfahrzeugs oder Motorfahrrads verbieten.
-Art. 929
-
-Herden
-
-Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
-Viehherden zur Erleichterung des Verkehrs in kleinere Gruppen mit genügend grossen Abständen unterteilt werden müssen, sofern nicht Abweichungen zugelassen
-werden, um die Herdenwanderungen zu erleichtern.
-Art. 10
-
-Platz auf der Fahrbahn30
-
-1. Die Verkehrsrichtung muss auf allen Strassen desselben Staates gleich sein, mit
-Ausnahme gegebenenfalls der Strassen, die ausschliesslich oder überwiegend dem
-Durchgangsverkehr zwischen zwei anderen Staaten dienen.
-…31
 25
 26
 27
 28
+
 29
-30
-31
 
 12
 
@@ -717,18 +707,39 @@ Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 7).
 Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 7).
-Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 8).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 9).
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 9).
+Die Regelungen der Vereinten Nationen im Anhang des in Genf am 20. März 1958
+beschlossenen «Übereinkommens über die Annahme einheitlicher technischer
+Vorschriften für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge(n) eingebaut und/oder verwendet werden können, und die Bedingungen für die
+gegenseitige Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt
+wurden» (SR 0.741.411).
+Die im Rahmen des in Genf am 25. Juni 1998 beschlossenen «Übereinkommens über die
+Festlegung globaler technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände
+und Teile, die in Radfahrzeuge(n) eingebaut und/oder verwendet werden können»
+ausgearbeiteten globalen technischen Regelungen der Vereinten Nationen.
+Absatz eingefügt durch die Änd. vom 26. März 2014, in Kraft seit 23. März 2016
+(AS 2016 1019).
 
 Strassenverkehr . Übereink.
 
 0.741.10
 
+müssen sie die Benutzung von Telefonen ohne Freisprecheinrichtung durch Führer
+eines sich in Bewegung befindlichen Motorfahrzeugs oder Motorfahrrads verbieten.30
+Art. 931
+
+Herden
+
+Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
+Viehherden zur Erleichterung des Verkehrs in kleinere Gruppen mit genügend grossen Abständen unterteilt werden müssen, sofern nicht Abweichungen zugelassen
+werden, um die Herdenwanderungen zu erleichtern.
+Art. 10
+
+Platz auf der Fahrbahn32
+
+1. Die Verkehrsrichtung muss auf allen Strassen desselben Staates gleich sein, mit
+Ausnahme gegebenenfalls der Strassen, die ausschliesslich oder überwiegend dem
+Durchgangsverkehr zwischen zwei anderen Staaten dienen.
+…33
 2. Tiere auf der Fahrbahn müssen so nahe wie möglich an dem der Verkehrsrichtung entsprechenden Fahrbahnrand geführt werden.
 3. Unbeschadet der gegenteiligen Bestimmungen in Artikel 7 Absatz 1, Artikel 11
 Absatz 6 und der sonstigen gegenteiligen Bestimmungen dieses Übereinkommens
@@ -749,9 +760,30 @@ Auf Fahrbahnen mit Gegenverkehr und drei Fahrstreifen darf kein Führer
 den Fahrstreifen benutzen, der sich an dem Fahrbahnrand befindet, welcher
 der der Verkehrsrichtung entsprechenden Seite gegenüberliegt.
 
-6.32 Unbeschadet der Bestimmungen in Artikel 11 muss jeder Führer eines langsam
-fahrenden Fahrzeugs in Fällen, in denen ein zusätzlicher Fahrstreifen durch Verkehrszeichen angezeigt wird, diesen Fahrstreifen benutzen.
+6. Unbeschadet der Bestimmungen in Artikel 11 muss jeder Führer eines langsam
+fahrenden Fahrzeugs in Fällen, in denen ein zusätzlicher Fahrstreifen durch Verkehrszeichen angezeigt wird, diesen Fahrstreifen benutzen.34
+
+30
+31
+32
+33
+34
+
+Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 8).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 9).
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 9).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+
+13
+
+0.741.10
 Art. 11
+
+Strassenverkehr
 
 Überholen und Fahren in Reihen
 
@@ -767,17 +799,13 @@ Fahrzeug oder seine Tiere auf diese Seite der Fahrbahn gebracht hat, um auf
 dieser Seite in eine andere Strasse oder in ein Grundstück einzubiegen oder
 um auf dieser Seite zu halten.
 
-c)33 Die innerstaatlichen Rechtsvorschriften können es Radfahrern und Führern
+c)35 Die innerstaatlichen Rechtsvorschriften können es Radfahrern und Führern
 von Motorfahrrädern gestatten, stehende oder sich langsam fortbewegende
 Fahrzeuge auf der der Verkehrsrichtung entsprechenden Seite zu überholen,
 sofern es sich bei den Fahrzeugen nicht um Fahrräder oder Motorfahrräder
 handelt und genug freier Raum vorhanden ist.
 2. Vor dem Überholen muss sich jeder Führer unbeschadet des Artikels 7 Absatz 1
 und des Artikels 14 vergewissern,
-
-32
-33
-
 a)
 
 dass kein ihm folgender Führer zum Überholen angesetzt hat;
@@ -786,16 +814,7 @@ b)
 
 dass derjenige, der auf demselben Fahrstreifen vor ihm ist, nicht seine Absicht angezeigt hat, einen Dritten zu überholen;
 
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-13
-
-0.741.10
-
-Strassenverkehr
-
-c)34 dass er dabei den Gegenverkehr weder gefährdet. noch behindert, insbesondere der von ihm zu benutzende Fahrstreifen auf eine ausreichende Entfernung frei ist und die relative Geschwindigkeit der beiden Fahrzeuge ein
+c)36 dass er dabei den Gegenverkehr weder gefährdet. noch behindert, insbesondere der von ihm zu benutzende Fahrstreifen auf eine ausreichende Entfernung frei ist und die relative Geschwindigkeit der beiden Fahrzeuge ein
 Überholen in einer ausreichend kurzen Zeit gestattet;
 d)
 
@@ -810,13 +829,25 @@ dem die Markierung Gegenverkehr verbietet, nicht verlassen wird.
 4. Während er überholt, muss jeder Führer von dem oder den überholten Verkehrsteilnehmern einen ausreichenden Seitenabstand halten.
 5. a)
 
+35
+36
+
+14
+
 Auf Fahrbahnen, die mindestens zwei dem Verkehr in der von ihm befahrenen Richtung vorbehaltene Fahrstreifen haben, darf ein Führer, der unmittelbar oder kurz nachdem er den nach Artikel 10 Absatz 3 vorgeschriebenen
 Platz wieder hätte einnehmen sollen sich zu erneutem Überholen veranlasst
 sieht, auf dem von ihm für die erste Überholung benutzten Fahrstreifen bleiben, um diese Überholung auszuführen, unter der Bedingung, dass er sich
+
+Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
 vergewissert, dass dies für die Führer von hinter ihm herankommenden
 schnelleren Fahrzeugen keine nennenswerte Behinderung zur Folge hat.
-
-b)35 Die Vertragsparteien oder ihre Teilgebiete brauchen jedoch diesen Absatz
+b)37 Die Vertragsparteien oder ihre Teilgebiete brauchen jedoch diesen Absatz
 nicht anzuwenden auf die Führer von Fahrrädern, Motorfahrrädern, Krafträdern, von Fahrzeugen, die im Sinne dieses Übereinkommens keine Kraftfahrzeuge (Art. 1 Bst. p) sind, sowie auf die Führer von Kraftfahrzeugen
 (Art. 1 Bst. p), deren höchste zulässige Gesamtmasse 3500 kg (7700 Pfund)
 übersteigt oder deren durch die Bauart bestimmte Höchstgeschwindigkeit
@@ -828,24 +859,8 @@ a)
 so gilt, unbeschadet des Absatzes 9, nicht als Überholen im Sinne dieses Artikels, wenn die Fahrzeuge einer Reihe schneller als die einer anderen Reihe
 fahren;
 
-b)36 so darf ein Führer, der sich nicht auf dem Fahrstreifen befindet, der in seiner
+b)38 so darf ein Führer, der sich nicht auf dem Fahrstreifen befindet, der in seiner
 Verkehrsrichtung dem Fahrbahnrand am nächsten liegt, den Fahrstreifen nur
-34
-35
-36
-
-14
-
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 10).
-Gemäss Europäischem Zusatzübereinkommen vom 1. Mai 1971 nicht anwendbar
-(SR 0.741.101 Anhang Ziff. 10).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
 wechseln, um sich auf das Rechts- oder Linksabbiegen vorzubereiten oder
 zu parken, abgesehen von dem Fahrstreifenwechsel, der von den Führern
 entsprechend der innerstaatlichen Rechtsvorschriften durchgeführt wird, die
@@ -863,8 +878,25 @@ Kreuzung hat;
 iii) wo der Verkehr an der Kreuzung durch einen Verkehrspolizisten oder
 durch Verkehrslichtzeichen geregelt wird;
 
-b)37 unmittelbar vor und während des Überquerens von Bahnübergängen ohne
-Schranken oder Halbschranken, wobei die Vertragspartei oder ihre Teilgebiete jedoch dieses Überholen an Bahnübergängen zulassen können, wo der
+b)39 unmittelbar vor und während des Überquerens von Bahnübergängen ohne
+Schranken oder Halbschranken, wobei die Vertragspartei oder ihre Teilge37
+38
+39
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 10).
+Gemäss Europäischem Zusatzübereinkommen vom 1. Mai 1971 nicht anwendbar
+(SR 0.741.101 Anhang Ziff. 10).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 10).
+
+15
+
+0.741.10
+
+Strassenverkehr
+
+biete jedoch dieses Überholen an Bahnübergängen zulassen können, wo der
 Strassenverkehr durch Verkehrslichtzeichen geregelt ist, die ein Zeichen
 enthalten, das den Fahrzeugen die Fahrt freigibt.
 9. Ein Fahrzeug darf ein anderes Fahrzeug, das sich einem durch Markierungen auf
@@ -884,18 +916,7 @@ sperriges oder zur Beachtung einer Geschwindigkeitsgrenze verpflichtetes Fahrzeu
 zu überholen, muss der Führer dieses Fahrzeugs seine Geschwindigkeit vermindern
 und erforderlichenfalls so bald wie möglich zur Seite fahren, um die ihm folgenden
 Fahrzeuge vorbeifahren zu lassen.
-37
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 10).
-
-15
-
-0.741.10
-
-Strassenverkehr
-
-11. 38 a) Die Vertragsparteien oder ihre Teilgebiete können auf Fahrbahnen für eine
+11. 40 a) Die Vertragsparteien oder ihre Teilgebiete können auf Fahrbahnen für eine
 Richtung oder auf Fahrbahnen mit Gegenverkehr, wenn wenigstens zwei
 Fahrstreifen innerhalb von Ortschaften und drei Fahrstreifen ausserhalb von
 Ortschaften dem Verkehr in der gleichen Richtung vorbehalten und von
@@ -907,17 +928,29 @@ unter der Voraussetzung, dass sie Bestimmungen erlassen, welche die
 Möglichkeit des Fahrstreifenwechsels einschränken.
 b)
 
+Art. 12
+
 In dem unter Buchstabe a vorgesehenen Fall stellt das Fahrverhalten kein
 Überholen im Sinne dieses Übereinkommens dar; Absatz 9 bleibt jedoch
 anwendbar.
-
-Art. 12
-
 Ausweichen
 
-1. Beim Ausweichen muss jeder Führer einen ausreichenden Seitenabstand freilassen und, wenn nötig, sich dicht an dem der Verkehrsrichtung entsprechenden Fahrbahnrand halten; wenn dabei seine Weiterfahrt durch ein Hindernis oder durch andere Verkehrsteilnehmer gehemmt wird, muss er langsamer fahren, und, wenn nötig,
+1. Beim Ausweichen muss jeder Führer einen ausreichenden Seitenabstand freilassen und, wenn nötig, sich dicht an dem der Verkehrsrichtung entsprechenden Fahrbahnrand halten; wenn dabei seine Weiterfahrt durch ein Hindernis oder durch an-
+
+40
+
+16
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 10).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
+dere Verkehrsteilnehmer gehemmt wird, muss er langsamer fahren, und, wenn nötig,
 anhalten, um den oder die entgegenkommenden Verkehrsteilnehmer vorbeizulassen.
-2.39 Auf Gebirgsstrassen und auf steilen Strassen mit gleichartigen Merkmalen, wo
+2.41 Auf Gebirgsstrassen und auf steilen Strassen mit gleichartigen Merkmalen, wo
 das Ausweichen unmöglich oder schwierig ist, obliegt es dem Führer des bergabfahrenden Fahrzeugs, sein Fahrzeug zur Seite zu fahren, um jedes bergauffahrende
 Fahrzeug vorbeifahren zu lassen ausser da, wo längs der Fahrbahn Ausweichstellen,
 die es den Fahrzeugen ermöglichen, zur Seite zu fahren, so angeordnet sind, dass
@@ -929,28 +962,12 @@ einander ausweichen wollen, zu diesem Zweck rückwärts fahren muss, muss dies
 der Führer des bergabfahrenden Fahrzeugs tun, es sei denn, dass dies für den bergauffahrenden Führer einfacher ist. Die Vertragsparteien oder ihre Teilgebiete können
 jedoch für bestimmte Fahrzeuge oder bestimmte Strassen oder Strassenabschnitte
 Sonderregeln vorschreiben, die von denen dieses Absatzes abweichen.
-Art. 1340
+Art. 1342
 
 Geschwindigkeit und Abstand zwischen Fahrzeugen
 
-1.41 Jeder Fahrzeugführer muss unter allen Umständen sein Fahrzeug beherrschen,
+1.43 Jeder Fahrzeugführer muss unter allen Umständen sein Fahrzeug beherrschen,
 um den Sorgfaltspflichten genügen zu können und um ständig in der Lage zu sein,
-38
-39
-40
-
-16
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 10).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 11).
-Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
 alle ihm obliegenden Fahrbewegungen auszuführen. Er muss bei der Wahl der
 Geschwindigkeit seines Fahrzeugs ständig die Umstände berücksichtigen, insbesondere die örtlichen Verhältnisse, den Strassenzustand, den Zustand und die Beladung
 seines Fahrzeugs, die Witterungsverhältnisse und die Dichte des Verkehrs, um
@@ -964,19 +981,31 @@ insbesondere auf Grund ihrer Masse oder ihrer Ladung eine besondere Gefahr darst
 von bevorrechtigten Fahrzeugen nach Artikel 34 Absatz 2 oder von in den innerstaatlichen Rechtsvorschriften vorgesehenen vergleichbaren Fahrzeugen.
 4. Ein Führer darf die normale Fahrt der anderen Fahrzeuge nicht dadurch behindern, dass er ohne triftigen Grund mit ungewöhnlich niedriger Geschwindigkeit
 fährt.
+41
+42
+43
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 11).
+Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 12).
+
+17
+
+0.741.10
+
+Strassenverkehr
+
 5. Der Führer eines Fahrzeugs, der hinter einem anderen Fahrzeug fährt, muss einen
 ausreichenden Sicherheitsabstand von diesem wahren, um bei dessen plötzlichem
 Bremsen oder Anhalten einen Zusammenstoss zu vermeiden.
-6.42 Um das Überholen zu erleichtern, müssen ausserhalb von Ortschaften die
+6.44 Um das Überholen zu erleichtern, müssen ausserhalb von Ortschaften die
 Führer von Fahrzeugen oder von miteinander verbundenen Fahrzeugen mit mehr als
 3500 kg (7700 Pfund) höchster zulässiger Gesamtmasse oder mehr als 10 m
 (33 Fuss) Gesamtlänge – ausser wenn sie überholen oder sich anschicken, dies zu
 tun – zwischen ihren Fahrzeugen zu vorausfahrenden Kraftfahrzeugen einen so grossen Abstand halten, dass sich ein überholendes Fahrzeug gefahrlos vor das überholte
 einordnen kann. Dies gilt jedoch nicht, wenn der Verkehr sehr dicht oder das Überholen verboten ist. Ausserdem
-
-41
-42
-
 a)
 
 können die zuständigen Behörden für bestimmte Fahrzeugkolonnen Abweichungen von dieser Bestimmung zulassen oder sie auch auf Strassen, auf
@@ -988,21 +1017,11 @@ b)
 können die Vertragsparteien oder ihre Teilgebiete andere Werte als die in
 diesem Absatz genannten für die betroffenen Fahrzeuge bestimmen.
 
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 12).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 12).
-
-17
-
-0.741.10
 Art. 14
-
-Strassenverkehr
 
 Allgemeine Vorschriften für die Fahrbewegungen
 
-1.43 Jeder Fahrzeugführer, der eine Fahrbewegung ausführen will, wie Herausfahren
+1.45 Jeder Fahrzeugführer, der eine Fahrbewegung ausführen will, wie Herausfahren
 aus einer oder Einfahren in eine Parkreihe, Wechseln nach rechts oder nach links auf
 der Fahrbahn, Abbiegen nach links oder rechts in eine andere Strasse oder in ein
 angrenzendes Grundstück, muss sich zuvor vergewissern, dass er es ohne Gefährdung der anderen Verkehrsteilnehmer tun kann, die hinter ihm oder vor ihm sind
@@ -1014,7 +1033,22 @@ tun kann.
 dem oder den Fahrtrichtungsanzeigern seines Fahrzeugs oder, falls solche nicht
 vorhanden sind, wenn möglich durch ein mit dem Arm gegebenes geeignetes Zeichen anzeigen. Das durch den oder die Fahrtrichtungsanzeiger gegebene Zeichen
 muss während der ganzen Dauer der Fahrbewegung fortgesetzt werden und aufhören, sobald diese beendet ist.
-Art. 1544
+
+44
+45
+
+18
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 12).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 13).
+
+Strassenverkehr . Übereink.
+
+Art. 1546
+
+0.741.10
 
 Sondervorschriften bezüglich der Fahrzeuge des öffentlichen
 Linienverkehrs
@@ -1038,25 +1072,11 @@ Fahrtrichtungsänderung
 Artikels 14,
 a)
 
-43
-44
-
-18
-
 wenn er die Strasse nach der der Verkehrsrichtung entsprechenden Seite verlassen will, sich so nahe wie möglich an den dieser Richtung entsprechenden
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 13).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 14).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
 Fahrbahnrand halten und seine Fahrbewegung in einem kleinstmöglichen
 Raum ausführen;
-b)45 wenn er die Strasse nach der anderen Seite verlassen will, vorbehaltlich der
+
+b)47 wenn er die Strasse nach der anderen Seite verlassen will, vorbehaltlich der
 Möglichkeit für die Vertragsparteien oder ihre Teilgebiete, abweichende
 Bestimmungen für Fahrräder und Motorfahrräder zu erlassen, die diesen insbesondere eine Fahrtrichtungsänderung durch ein Überqueren der Kreuzung
 in zwei Einzelphasen ermöglichen, sich auf Strassen mit Gegenverkehr so
@@ -1064,7 +1084,7 @@ nahe wie möglich an die Mittellinie der Fahrbahn und auf Einbahnstrassen
 an den der Verkehrsrichtung entgegen gesetzten Fahrbahnrand halten; wenn
 er in eine andere Strasse mit Gegenverkehr abbiegen will sich an den der
 Verkehrsrichtung entsprechenden Fahrbahnrand halten.
-2.46 Während der Fahrtrichtungsänderung muss der Führer, unbeschadet des Artikels 21 bezüglich der Fussgänger, die Verkehrsteilnehmer auf der Fahrbahn oder
+2.48 Während der Fahrtrichtungsänderung muss der Führer, unbeschadet des Artikels 21 bezüglich der Fussgänger, die Verkehrsteilnehmer auf der Fahrbahn oder
 anderen Teilen der Strasse, die er verlassen will, vorbeifahren lassen.
 Art. 17
 
@@ -1072,6 +1092,22 @@ Verminderung der Geschwindigkeit
 
 1. Kein Führer darf eine nicht aus Sicherheitsgründen erforderliche plötzliche
 Bremsung vornehmen.
+
+46
+47
+48
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 14).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+19
+
+0.741.10
+
+Strassenverkehr
+
 2. Jeder Führer, der die Geschwindigkeit seines Fahrzeugs wesentlich vermindern
 will, muss, ausser wenn diese Verminderung durch eine drohende Gefahr begründet
 ist, sich zuvor vergewissern, dass er es ohne Gefahr oder ungewöhnliche Behinderung für andere Führer tun kann. Er muss ferner, ausser wenn er sich vergewissert
@@ -1089,23 +1125,8 @@ haben anzuhalten, um die Fahrzeuge durchfahren zu lassen, die Vorfahrt haben.
 Fuss- oder Feldweg ist, muss den auf dieser Strasse verkehrenden Fahrzeugen die
 Vorfahrt gewähren. Für die Zwecke dieses Artikels können die Begriffe «Fussweg»
 oder «Feldweg» in den innerstaatlichen Rechtsvorschriften bestimmt werden.
-3.47 Jeder Fahrzeugführer, der aus einem angrenzenden Grundstück auf eine Strasse
+3.49 Jeder Fahrzeugführer, der aus einem angrenzenden Grundstück auf eine Strasse
 einfährt, muss den auf dieser Strasse fahrenden Fahrzeugen die Vorfahrt gewähren.
-45
-46
-47
-
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 15).
-
-19
-
-0.741.10
-
-Strassenverkehr
-
 4. Vorbehaltlich des Absatzes 7
 a)
 
@@ -1113,7 +1134,7 @@ muss in Staaten mit Rechtsverkehr an anderen Kreuzungen als denen nach
 Absatz 2 und nach Artikel 25 Absätze 2 und 4 der Führer eines Fahrzeuges
 den von rechts kommenden Fahrzeugen die Vorfahrt gewähren;
 
-b)48 steht es den Vertragsparteien oder ihren Teilgebieten, auf deren Gebiet
+b)50 steht es den Vertragsparteien oder ihren Teilgebieten, auf deren Gebiet
 Linksverkehr besteht, frei, die Vorfahrtregeln an Kreuzungen nach Belieben
 festzulegen.
 5. Selbst wenn die Verkehrslichtzeichen ihm dazu die Ermächtigung geben, darf
@@ -1123,8 +1144,23 @@ er wahrscheinlich auf der Kreuzung anhalten müsste und so den Querverkehr behin
 Verkehr in der Richtung freigegeben wird, in die er sich zu begeben wünscht, wenn
 dadurch die Bewegung anderer Verkehrsteilnehmer in Richtung des freigegebenen
 Verkehrs nicht behindert wird.
-7. … 49 Die Führer nicht schienengebundener Fahrzeuge müssen den Schienenfahrzeugen die Vorfahrt gewähren.
-…50
+
+49
+50
+
+20
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 15).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 15).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
+7. … 51 Die Führer nicht schienengebundener Fahrzeuge müssen den Schienenfahrzeugen die Vorfahrt gewähren.
+…52
 Art. 19
 
 Bahnübergänge
@@ -1146,29 +1182,10 @@ c)
 darf, wenn ein Bahnübergang keine Schranken, Halbschranken oder Verkehrslichtzeichen hat, sich kein Verkehrsteilnehmer darauf begeben, ohne
 sich vergewissert zu haben, dass sich kein Schienenfahrzeug nähert;
 
-d)51 ist es den Fahrzeugführern nicht gestattet, sich auf einen Bahnübergang zu
+d)53 ist es den Fahrzeugführern nicht gestattet, sich auf einen Bahnübergang zu
 begeben, ohne sich vorher vergewissert zu haben, dass sie ihr Fahrzeug dort
 nicht anhalten müssten;
-
-48
-49
-50
-51
-
-20
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 15).
-Worte gestrichen durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 15).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
-e)52 darf kein Verkehrsteilnehmer die Überquerung eines Bahnübergangs unangemessen verlängern; bleibt ein Fahrzeug liegen, so muss sich sein Führer
+e)54 darf kein Verkehrsteilnehmer die Überquerung eines Bahnübergangs unangemessen verlängern; bleibt ein Fahrzeug liegen, so muss sich sein Führer
 bemühen, es ausserhalb des Schienenbereichs zu bringen und, wenn er das
 nicht kann, sofort alle in seiner Macht stehenden Massnahmen ergreifen,
 damit die Führer der Schienenfahrzeuge rechtzeitig vor der Gefahr gewarnt
@@ -1177,7 +1194,7 @@ Art. 20
 
 Vorschriften für Fussgänger
 
-1.53 Die Vertragsparteien oder ihre Teilgebiete brauchen diesen Artikel nur in den
+1.55 Die Vertragsparteien oder ihre Teilgebiete brauchen diesen Artikel nur in den
 Fällen für anwendbar zu erklären, wo der Fussgängerverkehr auf der Fahrbahn
 gefährlich oder für den Fahrzeugverkehr hinderlich wäre.
 2. Gibt es an der Seite der Fahrbahn Gehwege oder von Fussgängern begehbare
@@ -1185,51 +1202,47 @@ Seitenstreifen, so müssen Fussgänger diese benutzen. Jedoch, wenn sie die nöt
 Vorsichtsmassnahmen ergreifen,
 a)
 
-dürfen Fussgänger, die sperrige Gegenstände schieben oder tragen, die Fahrbahn benutzen, wenn die Benutzung des Gehweges oder des Seitenstreifens
-andere Fussgänger erheblich behindern würde;
-
-b)
-
-dürfen Fussgängergruppen, die von einer Aufsichtsperson geführt werden
-oder einen Umzug bilden, auf der Fahrbahn gehen.
-
-…54
-3. Wenn es nicht möglich ist, Gehwege oder Seitenstreifen benutzen, oder wenn
-solche fehlen, dürfen die Fussgänger auf der Fahrbahn gehen; wenn ein Radweg
-vorhanden ist und die Verkehrsdichte es ihnen erlaubt, dürfen sie auf dem Radweg
-gehen, aber ohne den Verkehr der Radfahrer und der Führer von Motorfahrrädern zu
-behindern.
-4.55 Wenn Fussgänger entsprechend den Absätzen 2 und 3 die Fahrbahn benutzen,
-müssen sie sich so dicht wie möglich an den Fahrbahnrand halten.
-5.56 Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften folgendes vorzusehen: wenn Fussgänger die Fahrbahn benutzen, müssen sie, ausser wenn dies ihre
-Sicherheit gefährden würde, auf der der Verkehrsrichtung entgegengesetzten Seite
-gehen. Jedoch müssen Personen, die ein Fahrrad, ein Motorfahrrad oder ein Kraftrad
-schieben, sowie Fussgängergruppen, die von einer Aufsichtsperson geführt werden
-oder einen Umzug bilden, sich an die Fahrbahnseite halten, die der Verkehrsrichtung
-entspricht. Ausser wenn sie einen Umzug bilden, müssen die Fahrbahn benutzende
-
+51
 52
 53
 54
 55
-56
 
-Ursprünglich Bst. d.
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 16).
+dürfen Fussgänger, die sperrige Gegenstände schieben oder tragen, die Fahrbahn benutzen, wenn die Benutzung des Gehweges oder des Seitenstreifens
+andere Fussgänger erheblich behindern würde;
+
+Worte gestrichen durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
 Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 16).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 16).
+(SR 0.741.101 Anhang Ziff. 15).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Ursprünglich Bst. d.
 Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 16).
 
 21
 
 0.741.10
+b)
 
 Strassenverkehr
 
+dürfen Fussgängergruppen, die von einer Aufsichtsperson geführt werden
+oder einen Umzug bilden, auf der Fahrbahn gehen.
+
+…56
+3. Wenn es nicht möglich ist, Gehwege oder Seitenstreifen benutzen, oder wenn
+solche fehlen, dürfen die Fussgänger auf der Fahrbahn gehen; wenn ein Radweg
+vorhanden ist und die Verkehrsdichte es ihnen erlaubt, dürfen sie auf dem Radweg
+gehen, aber ohne den Verkehr der Radfahrer und der Führer von Motorfahrrädern zu
+behindern.
+4.57 Wenn Fussgänger entsprechend den Absätzen 2 und 3 die Fahrbahn benutzen,
+müssen sie sich so dicht wie möglich an den Fahrbahnrand halten.
+5.58 Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften folgendes vorzusehen: wenn Fussgänger die Fahrbahn benutzen, müssen sie, ausser wenn dies ihre
+Sicherheit gefährden würde, auf der der Verkehrsrichtung entgegengesetzten Seite
+gehen. Jedoch müssen Personen, die ein Fahrrad, ein Motorfahrrad oder ein Kraftrad
+schieben, sowie Fussgängergruppen, die von einer Aufsichtsperson geführt werden
+oder einen Umzug bilden, sich an die Fahrbahnseite halten, die der Verkehrsrichtung
+entspricht. Ausser wenn sie einen Umzug bilden, müssen die Fahrbahn benutzende
 Fussgänger bei Nacht oder schlechter Sicht sowie am Tage, wenn es die Dichte des
 Fahrzeugverkehrs erfordert, nach Möglichkeit in einer Reihe gehen.
 6. a)
@@ -1254,7 +1267,24 @@ iii) dürfen die Fussgänger an anderen Fussgängerüberwegen die Fahrbahn
 nicht betreten, ohne dabei die Entfernung und die Geschwindigkeit der
 herannahenden Fahrzeuge zu berücksichtigen.
 
-c)57 Um ausserhalb eines als solchen gekennzeichneten oder durch Markierungen
+56
+57
+58
+
+22
+
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 16).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 16).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 16).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
+c)59 Um ausserhalb eines als solchen gekennzeichneten oder durch Markierungen
 auf der Fahrbahn begrenzten Fussgängerüberwegs die Fahrbahn zu überschreiben, dürfen die Fussgänger diese nicht betreten, bevor sie sich vergewissert haben, dass sie es ohne Behinderung des Fahrbahnverkehrs tun
 können.
 d)
@@ -1263,7 +1293,7 @@ Beim Überschreiten der Fahrbahn dürfen die Fussgänger ihren Weg nicht
 unnötig verlängern, sich nicht unnötig dabei aufhalten oder stehen bleiben.
 
 7. Jedoch können die Vertragsparteien oder ihre Teilgebiete strengere Bestimmungen für das Überschreiten der Fahrbahn durch Fussgänger erlassen.
-Art. 2158
+Art. 2160
 
 Verhalten der Führer gegenüber Fussgängern
 
@@ -1273,41 +1303,42 @@ Gefahr gebracht werden könnten.
 auf der Fahrbahn begrenzter Fussgängerüberweg vorhanden ist,
 a)
 
-57
-58
-
-22
-
 müssen die Fahrzeugführer, wenn der Fahrzeugverkehr an diesem Fussgängerüberweg durch Verkehrslichtzeichen oder durch einen Verkehrspolizisten
 geregelt wird und ihnen die Weiterfahrt nicht gestattet wird, vor dem Überweg oder den ihm vorangehenden Quermarkierungen anhalten, und wenn
-ihnen die Weiterfahrt gestattet ist, dürfen sie das Überschreiten der Fuss-
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 16).
-Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
-gänger, die sich auf den Fussgängerüberweg begeben haben, nicht behindern
+ihnen die Weiterfahrt gestattet ist, dürfen sie das Überschreiten der Fussgänger, die sich auf den Fussgängerüberweg begeben haben, nicht behindern
 oder belästigen; beim Abbiegen in eine andere Strasse, an deren Einfahrt
 sich ein Fussgängerüberweg befindet, müssen die Fahrzeugführer langsam
 fahren und nötigenfalls anhalten, um die Fussgänger, die sich auf den Überweg begeben haben oder die im Begriff sind, ihn zu betreten, vorbeizulassen.
+
 b)
 
 wenn der Fahrzeugverkehr an diesem Überweg nicht durch Verkehrslichtzeichen oder einen Verkehrspolizisten geregelt wird, dürfen sich die Führer
 dem Überweg nur mit so mässiger Geschwindigkeit nähern, dass die Fussgänger, die sich auf diesen begeben haben oder begeben, nicht gefährdet
 werden, nötigenfalls müssen sie anhalten, um diese vorbeizulassen.
 
-3.59 Dieser Artikel ist nicht so auszulegen, als hindere er die Vertragsparteien oder
+3.61 Dieser Artikel ist nicht so auszulegen, als hindere er die Vertragsparteien oder
 ihre Teilgebiete
 –
+
+59
+60
+61
 
 den Fahrzeugführern jedes Mal das Anhalten zu gebieten, wenn sich Fussgänger auf einen als solchen gekennzeichneten oder durch Markierungen auf
 der Fahrbahn begrenzten Überweg unter den in Artikel 20 vorgesehenen Bedingungen begeben haben oder begeben, oder
 
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 16).
+Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 17).
+
+23
+
+0.741.10
 –
+
+Strassenverkehr
 
 ihnen zu verbieten, Fussgänger, die die Fahrbahn an einer Kreuzung oder
 dicht an einer Kreuzung überschreiten, auch wenn an dieser Stelle kein
@@ -1316,7 +1347,7 @@ auf der Fahrbahn begrenzt ist, zu behindern oder zu belästigen.
 
 4. Fahrzeugführer, die auf der der Verkehrsrichtung entsprechenden Seite an einer
 als solche gekennzeichneten Haltestelle an einem öffentlichen Verkehrsmittel vorbeifahren wollen, müssen ihre Geschwindigkeit vermindern und nötigenfalls anhalten, um den Fahrgästen das Ein- und Aussteigen zu ermöglichen.
-…60
+…62
 Art. 22
 
 Verkehrsinseln auf der Fahrbahn
@@ -1324,10 +1355,6 @@ Verkehrsinseln auf der Fahrbahn
 Unbeschadet des Artikels 10 darf jeder Führer Verkehrsinseln, Pfosten und andere
 auf seiner Fahrbahn angebrachte Einrichtungen rechts oder links lassen, ausser in
 den folgenden Fällen:
-
-59
-60
-
 a)
 
 wenn die Seite, die zu benutzen ist, durch ein Verkehrszeichen vorgeschrieben ist;
@@ -1337,71 +1364,63 @@ b)
 wenn sich die Insel, der Pfosten oder die Einrichtung auf der Mittellinie einer Fahrbahn für beide Richtungen befindet; der Führer muss dann die Insel,
 den Pfosten oder die Einrichtung auf der der Verkehrsrichtung entgegengesetzten Seite lassen.
 
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 17).
-Siehe für die eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 17).
-
-23
-
-0.741.10
 Art. 23
-
-Strassenverkehr
 
 Halten und Parken
 
-1.61 Ausserhalb von Ortschaften müssen haltende oder parkende Fahrzeuge und
+1.63 Ausserhalb von Ortschaften müssen haltende oder parkende Fahrzeuge und
 stillstehende Tiere, wenn irgendmöglich, ausserhalb der Fahrbahn abgestellt werden.
 Sowohl innerhalb als auch ausserhalb von Ortschaften dürfen sie weder auf Radwegen, Radstreifen oder Fahrstreifen für den öffentlichen Linienverkehr, noch auf
-Reitwegen, Wegen für Fussgänger, Gehwegen oder den für die Fussgänger hergerichteten Seitenstreifen abgestellt werden, es sei denn, die innerstaatlichen Rechtsvorschriften lassen dies zu.62
+Reitwegen, Wegen für Fussgänger, Gehwegen oder den für die Fussgänger hergerichteten Seitenstreifen abgestellt werden, es sei denn, die innerstaatlichen Rechtsvorschriften lassen dies zu.64
 2. a)
 
-Auf der Fahrbahn haltende oder parkende Fahrzeuge und stillstehende Tiere
-müssen möglichst nahe am Fahrbahnrand abgestellt werden. Ein Führer darf
-mit seinem Fahrzeug nur auf der seiner Verkehrsrichtung entsprechenden
-Seite der Fahrbahn halten oder parken; wenn jedoch das Halten oder Parken
-auf der Seite der Verkehrsrichtung wegen dort verlegter Schienen nicht möglich ist, ist es auf der anderen Seite erlaubt. Im Übrigen können die Vertragsparteien oder ihre Teilgebiete:
-i) das Halten und Parken auf der einen oder anderen Seite unter bestimmten Bedingungen erlauben, insbesondere wenn Verkehrszeichen das
-Halten auf der der Verkehrsrichtung entsprechenden Seite verbieten;
-ii) auf Fahrbahnen für nur eine Richtung das Halten und Parken auf der
-anderen Seite erlauben, und zwar auch gleichzeitig mit dem Halten und
-Parken auf der der Verkehrsrichtung entsprechenden Seite;
-iii) das Halten und Parken in der Mitte der Fahrbahn an besonders gekennzeichneten Stellen erlauben.
-
-b)63 Vorbehaltlich gegenteiliger innerstaatlicher Rechtsvorschriften dürfen Fahrzeuge ausser zweirädrigen Fahrrädern, zweirädrigen Motorfahrrädern oder
-zweirädrigen Krafträdern ohne Beiwagen auf der Fahrbahn in doppelter Reihe weder halten noch parken. Haltende oder parkende Fahrzeuge müssen,
-ausser wo die örtlichen Verhältnisse etwas anderes erlauben, parallel zum
-Fahrbahnrand aufgestellt werden.
-3. a)64 Jedes Halten und Parken eines Fahrzeugs auf der Fahrbahn ist verboten
-i) auf Fussgängerüberwegen, auf Radfahrüberwegen und auf Bahnübergängen;
-ii) auf den Schienen von Strassenbahnen oder Eisenbahnen auf der Strasse
-oder so dicht an den Schienen, dass der Verkehr dieser Schienenbahnen
-oder Eisenbahnen behindert werden könnte, sowie, vorbehaltlich der
-Möglichkeit für die Vertragsparteien oder ihre Teilgebiete, gegenteilige
-Bestimmungen zu erlassen, auf Gehwegen und Radwegen;
-
-61
 62
 63
 64
 
 24
 
+Auf der Fahrbahn haltende oder parkende Fahrzeuge und stillstehende Tiere
+müssen möglichst nahe am Fahrbahnrand abgestellt werden. Ein Führer darf
+mit seinem Fahrzeug nur auf der seiner Verkehrsrichtung entsprechenden
+Seite der Fahrbahn halten oder parken; wenn jedoch das Halten oder Parken
+auf der Seite der Verkehrsrichtung wegen dort verlegter Schienen nicht möglich ist, ist es auf der anderen Seite erlaubt. Im Übrigen können die Vertragsparteien oder ihre Teilgebiete:
+
+Siehe für die eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 17).
 Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
 Fassung des Satzes gemäss der am 28. März 2006 in Kraft getretene Änd.
 (AS 2007 3599).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 18).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 18).
 
 Strassenverkehr . Übereink.
 
 0.741.10
 
-…65
+i)
+
+das Halten und Parken auf der einen oder anderen Seite unter bestimmten Bedingungen erlauben, insbesondere wenn Verkehrszeichen das
+Halten auf der der Verkehrsrichtung entsprechenden Seite verbieten;
+ii) auf Fahrbahnen für nur eine Richtung das Halten und Parken auf der
+anderen Seite erlauben, und zwar auch gleichzeitig mit dem Halten und
+Parken auf der der Verkehrsrichtung entsprechenden Seite;
+iii) das Halten und Parken in der Mitte der Fahrbahn an besonders gekennzeichneten Stellen erlauben.
+b)65 Vorbehaltlich gegenteiliger innerstaatlicher Rechtsvorschriften dürfen Fahrzeuge ausser zweirädrigen Fahrrädern, zweirädrigen Motorfahrrädern oder
+zweirädrigen Krafträdern ohne Beiwagen auf der Fahrbahn in doppelter Reihe weder halten noch parken. Haltende oder parkende Fahrzeuge müssen,
+ausser wo die örtlichen Verhältnisse etwas anderes erlauben, parallel zum
+Fahrbahnrand aufgestellt werden.
+3. a)66 Jedes Halten und Parken eines Fahrzeugs auf der Fahrbahn ist verboten
+i) auf Fussgängerüberwegen, auf Radfahrüberwegen und auf Bahnübergängen;
+ii) auf den Schienen von Strassenbahnen oder Eisenbahnen auf der Strasse
+oder so dicht an den Schienen, dass der Verkehr dieser Schienenbahnen
+oder Eisenbahnen behindert werden könnte, sowie, vorbehaltlich der
+Möglichkeit für die Vertragsparteien oder ihre Teilgebiete, gegenteilige
+Bestimmungen zu erlassen, auf Gehwegen und Radwegen;
+…67
 b)
+
+65
+66
+67
 
 Jedes Halten und Parken eines Fahrzeuges ist an allen Stellen verboten, wo
 es eine Gefahr bilden könnte, insbesondere
@@ -1413,39 +1432,13 @@ iii) auf der Fahrbahn in Höhe einer Längsmarkierung, wenn Buchstabe b
 Ziffer ii nicht zutrifft, aber die Fahrbahnbreite zwischen der Markierung
 und dem Fahrzeug weniger als 3 m (10 Fuss) beträgt und wenn es sich
 um eine Markierung handelt, deren Überfahren den aus derselben Richtung kommenden Fahrzeugen verboten ist;
-iv)66 an Stellen, an denen das Fahrzeug den Verkehrsteilnehmern die Sicht
-auf ein Strassenverkehrszeichen oder ein Verkehrslichtzeichen verdecken könnte;
-v)67 auf einem zusätzlichen Fahrstreifen für langsam fahrende Fahrzeuge.
 
-c)
-
-Jedes Parken eines Fahrzeugs auf der Fahrbahn ist verboten:
-i)68 an Bahnübergängen, Kreuzungen, Omnibus-, Oberleitungsomnibusund Schienenfahrzeug-Haltestellen innerhalb der in den innerstaatlichen
-Rechtsvorschriften festgelegten Entfernungen;
-ii) vor Grundstückseinfahrten;
-iii) an jeder Stelle, wo das parkende Fahrzeug den Zugang zu einem anderen ordnungsgemäss parkenden Fahrzeug oder das Herausfahren eines
-solchen Fahrzeugs verhindern würde;
-iv) auf der mittleren Fahrbahn der Strassen mit drei Fahrbahnen und ausserhalb von Ortschaften auf den Fahrbahnen der Strassen, die durch ein
-geeignetes Zeichen als Vorfahrtstrassen gekennzeichnet sind;
-v) … 69
-
-4. Ein Führer darf sein Fahrzeug oder seine Tiere nicht verlassen, ohne alle zweckdienlichen Vorkehrungen getroffen zu haben, um jeden Unfall, und sofern es sich
-um ein Kraftfahrzeug (Art. 1 Bst. p) handelt, dessen unerlaubte Verwendung zu
-verhüten.
-
-65
-66
-67
-68
-69
-
-Siehe für die eingefügte Ziff. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 18).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
 Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 18).
-Aufgehoben durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 18).
+Siehe für die eingefügte Ziff. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 18).
 
 25
 
@@ -1453,7 +1446,25 @@ Aufgehoben durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
 
 Strassenverkehr
 
-5.70 Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
+iv)68 an Stellen, an denen das Fahrzeug den Verkehrsteilnehmern die Sicht
+auf ein Strassenverkehrszeichen oder ein Verkehrslichtzeichen verdecken könnte;
+v)69 auf einem zusätzlichen Fahrstreifen für langsam fahrende Fahrzeuge.
+c)
+
+Jedes Parken eines Fahrzeugs auf der Fahrbahn ist verboten:
+i)70 an Bahnübergängen, Kreuzungen, Omnibus-, Oberleitungsomnibusund Schienenfahrzeug-Haltestellen innerhalb der in den innerstaatlichen
+Rechtsvorschriften festgelegten Entfernungen;
+ii) vor Grundstückseinfahrten;
+iii) an jeder Stelle, wo das parkende Fahrzeug den Zugang zu einem anderen ordnungsgemäss parkenden Fahrzeug oder das Herausfahren eines
+solchen Fahrzeugs verhindern würde;
+iv) auf der mittleren Fahrbahn der Strassen mit drei Fahrbahnen und ausserhalb von Ortschaften auf den Fahrbahnen der Strassen, die durch ein
+geeignetes Zeichen als Vorfahrtstrassen gekennzeichnet sind;
+v) … 71
+
+4. Ein Führer darf sein Fahrzeug oder seine Tiere nicht verlassen, ohne alle zweckdienlichen Vorkehrungen getroffen zu haben, um jeden Unfall, und sofern es sich
+um ein Kraftfahrzeug (Art. 1 Bst. p) handelt, dessen unerlaubte Verwendung zu
+verhüten.
+5.72 Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften vorzusehen, dass
 jedes Kraftfahrzeug ausser einem zweirädrigen Motorfahrrad oder einem zweirädrigen Kraftrad ohne Beiwagen und jeder angekuppelte oder nicht angekuppelte Anhänger, die ausserhalb einer Ortschaft auf der Fahrbahn abgestellt wurden, mittels
 mindestens einer in ausreichender Entfernung vom Fahrzeug an günstigster Stelle
 aufgestellten geeigneten Vorrichtung zu kennzeichnen sind, um herankommende
@@ -1467,10 +1478,32 @@ b)
 wenn ein Führer, in anderen Fällen, gezwungen war, sein Fahrzeug an einer
 Stelle anzuhalten, wo das Halten verboten ist.
 
-6.71 Nichts in diesem Artikel ist so auszulegen, als hindere es die Vertragsparteien
+6.73 Nichts in diesem Artikel ist so auszulegen, als hindere es die Vertragsparteien
 oder ihre Teilgebiete, andere Park- und Haltbestimmungen oder gesonderte Parkund Haltebestimmungen für Fahrräder und Motorfahrräder zu erlassen.
-…72
+…74
+68
+69
+70
+71
+72
+73
+
+26
+
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 18).
+Aufgehoben durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 18).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+Strassenverkehr . Übereink.
+
 Art. 24
+
+0.741.10
 
 Öffnen der Fahrzeugtüren
 
@@ -1481,16 +1514,8 @@ Art. 25
 
 Autobahnen und ähnliche Strassen
 
-1.73 Auf den Autobahnen und, wenn die innerstaatlichen Rechtsvorschriften dies
+1.75 Auf den Autobahnen und, wenn die innerstaatlichen Rechtsvorschriften dies
 bestimmen, auf den besonderen Zu- und Abfahrtsstrassen der Autobahnen:
-
-70
-71
-72
-73
-
-26
-
 a)
 
 ist der Verkehr verboten für Fussgänger, Tiere und Fahrräder, für Motorfahrräder, wenn sie nicht den Krafträdern gleichgestellt sind, und für alle anderen Fahrzeuge, die nicht Kraftfahrzeuge (Art. 1 Bst. p) oder deren Anhänger
@@ -1503,36 +1528,46 @@ b)
 ist es den Führern verboten,
 i) mit ihren Fahrzeugen anderswo als auf den gekennzeichneten Parkplätzen zu halten oder zu parken; der Führer eines liegen gebliebenen Fahrzeugs muss sich bemühen, sein Fahrzeug von der Fahrbahn und auch
 von dem befestigten Seitenstreifen zu entfernen, und, wenn er dies nicht
+tun kann, sofort das Fahrzeug in ausreichender Entfernung zu kennzeichnen, um herankommende Führer rechtzeitig zu warnen;
+ii) zu wenden, rückwärts zu fahren oder den Mittelstreifen einschliesslich
+der die beiden Fahrbahnen verbindenden Überfahrten zu benutzen.
 
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 18).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+…76
+2.77 Bei der Einfahrt in eine Autobahn müssen die Führer den auf der Autobahn
+verkehrenden Fahrzeugen die Vorfahrt gewähren. Wenn ein Beschleunigungsstreifen vorhanden ist, müssen sie diesen benutzen.
+3. Ein Führer, der die Autobahn verlässt, muss rechtzeitig den Fahrstreifen, der der
+Autobahnausfahrt entspricht, benutzen und so bald wie möglich auf den Verzögerungsstreifen fahren, wenn einer vorhanden ist.
+…78
+4.79 Hinsichtlich der Anwendung der Absätze 1, 2 und 3 sind den Autobahnen die
+anderen dem Verkehr mit Kraftfahrzeugen vorbehaltenen Strassen gleichgestellt, die
+74
+75
+76
+77
+78
+79
+
 Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 18).
 Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 19).
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 19).
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 19).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 19).
 
-Strassenverkehr . Übereink.
-
-ii)
+27
 
 0.741.10
 
-tun kann, sofort das Fahrzeug in ausreichender Entfernung zu kennzeichnen, um herankommende Führer rechtzeitig zu warnen;
-zu wenden, rückwärts zu fahren oder den Mittelstreifen einschliesslich
-der die beiden Fahrbahnen verbindenden Überfahrten zu benutzen.
+Strassenverkehr
 
-…74
-2.75 Bei der Einfahrt in eine Autobahn müssen die Führer den auf der Autobahn
-verkehrenden Fahrzeugen die Vorfahrt gewähren. Wenn ein Beschleunigungsstreifen vorhanden ist, müssen sie diesen benutzen.
-3. Ein Führer, der die Autobahn verlässt, muss rechtzeitig den Fahrstreifen, der der
-Autobahnausfahrt entspricht, benutzen und so bald wie möglich auf den Verzögerungsstreifen fahren, wenn einer vorhanden ist.
-…76
-4.77 Hinsichtlich der Anwendung der Absätze 1, 2 und 3 sind den Autobahnen die
-anderen dem Verkehr mit Kraftfahrzeugen vorbehaltenen Strassen gleichgestellt, die
 als solche ordnungsmässig gekennzeichnet sind und zu denen von den angrenzenden
 Grundstücken aus keine Zufahrt besteht.
-Art. 25bis 78
+Art. 25bis 80
 
 Sondervorschriften für Tunnel mit einem besonderen
 Verkehrszeichen
@@ -1549,41 +1584,14 @@ zu wenden;
 
 c)
 
-… 79
+… 81
 
 2. Selbst wenn der Tunnel beleuchtet ist, muss jeder Führer sein Fern- oder Abblendlicht einschalten.
-3.80 Fahrzeugführer dürfen ihr Fahrzeug nur im Notfall oder bei drohender Gefahr
+3.82 Fahrzeugführer dürfen ihr Fahrzeug nur im Notfall oder bei drohender Gefahr
 anhalten oder abstellen. Dabei ist darauf zu achten, dass dies nach Möglichkeit an
 den besonders gekennzeichneten Stellen geschieht.
-4.81 Bleiben die Fahrzeuge länger stehen, muss der Führer den Motor abstellen.
-
-74
-75
-76
-77
-78
-79
-80
-81
-
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 19).
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 19).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 19).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Aufgehoben durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Ursprünglich Abs. 3
-
-27
-
-0.741.10
+4.83 Bleiben die Fahrzeuge länger stehen, muss der Führer den Motor abstellen.
 Art. 26
-
-Strassenverkehr
 
 Sondervorschriften für Umzüge und Körperbehinderte
 
@@ -1600,10 +1608,29 @@ und von Krafträdern
 
 1. Ungeachtet des Artikels 10 Absatz 3 brauchen die Vertragsparteien oder ihre
 Teilgebiete den Radfahrern nicht zu verbieten, zu mehreren nebeneinander zu fahren.
-2.82 Den Radfahrern ist es verboten zu fahren, ohne zumindest mit einer Hand die
+2.84 Den Radfahrern ist es verboten zu fahren, ohne zumindest mit einer Hand die
 Lenkstange zu halten, sich von einem anderen Fahrzeug ziehen zu lassen oder Gegenstände zu befördern, zu ziehen oder zu schieben, die sie beim Fahren behindern
 oder die andere Verkehrsteilnehmer gefährden. Dieselben Bestimmungen gelten für
-die Führer von Motorfahrrädern und von Krafträdern; diese müssen aber die Lenkstange mit beiden Händen halten, ausser um die in Artikel 14 Absatz 3 beschriebene
+die Führer von Motorfahrrädern und von Krafträdern; diese müssen aber die Lenk80
+81
+82
+83
+84
+
+28
+
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Aufgehoben durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Ursprünglich Abs. 3
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 20).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
+stange mit beiden Händen halten, ausser um die in Artikel 14 Absatz 3 beschriebene
 Fahrbewegung anzuzeigen.
 3. Den Radfahrern und den Führern von Motorfahrrädern ist verboten, auf ihrem
 Fahrzeug andere Personen zu befördern; die Vertragsparteien oder ihre Teilgebiete
@@ -1611,34 +1638,14 @@ können jedoch Ausnahmen davon bewilligen, insbesondere die Personenbeförderung
 auf dem oder den an dem Fahrrad angebrachten zusätzlichen Sitzen. Führer von
 Krafträdern dürfen andere Personen nur in einem Beiwagen und auf einem hinter
 dem Führer angebrachten zusätzlichen Sitz befördern.
-4.83 84 Die Vertragsparteien oder ihre Teilgebiete können den Radfahrern verbieten,
+4.85 86 Die Vertragsparteien oder ihre Teilgebiete können den Radfahrern verbieten,
 wenn ein Radstreifen oder ein Radweg vorhanden ist, den übrigen Teil der Fahrbahn
 zu benutzen. Im selben Falle können sie den Führern von Motorfahrrädern erlauben,
 den Radstreifen oder den Radweg zu benutzen und, wenn sie es für zweckmässig
 halten, ihnen verbieten, den übrigen Teil der Fahrbahn zu benutzen. Die innerstaatlichen Rechtsvorschriften sehen vor, unter welchen Umständen andere Verkehrsteilnehmer Radstreifen oder den Radwege benutzen oder queren dürfen, wobei zu
 keiner Zeit die Sicherheit der Radfahrer beeinträchtigt werden darf.
-…85
-
-82
-83
-84
-85
-
-28
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 20).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 20).
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 20).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
-Art. 27bis27quater 86
+…87
+Art. 27bis27quater 88
 Art. 28
 
 Optische und akustische Warnzeichen
@@ -1654,11 +1661,32 @@ um ausserhalb von Ortschaften einem Führer anzuzeigen, dass er überholt
 werden soll.
 
 Akustische Warnzeichen dürfen nicht länger als nötig dauern.
-2. Führer von Kraftfahrzeugen dürfen die in Artikel 32 Absatz 3 bestimmten optischen Warnzeichen geben.87 Sie dürfen das auch bei Tage zu den in Absatz 1 Buchstabe b genannten Zwecken tun, wenn das unter den gegebenen Verhältnissen
+2. Führer von Kraftfahrzeugen dürfen die in Artikel 32 Absatz 3 bestimmten optischen Warnzeichen geben.89 Sie dürfen das auch bei Tage zu den in Absatz 1 Buchstabe b genannten Zwecken tun, wenn das unter den gegebenen Verhältnissen
 zweckmässiger ist.
 3. Die Vertragsparteien oder ihre Teilgebiete können die Abgabe von optischen
 Warnzeichen zu dem in Absatz 1 Buchstabe b genannten Zwecken auch in Ortschaften erlauben.
+
+85
+86
+87
+88
+89
+
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 20).
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 20).
+Siehe für die eingefügten Art. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 20bis).
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+
+29
+
+0.741.10
 Art. 29
+
+Strassenverkehr
 
 Schienenfahrzeuge
 
@@ -1666,11 +1694,11 @@ Schienenfahrzeuge
 bei Annäherung einer Strassenbahn oder eines anderen Schienenfahrzeugs die
 Schienen so bald wie möglich räumen, um dem Schienenfahrzeug die Durchfahrt zu
 ermöglichen.
-2.88 Die Vertragsparteien oder ihre Teilgebiete können von diesem Kapitel abweichende besondere Verkehrsvorschriften für Schienenfahrzeuge auf der Strasse sowie
+2.90 Die Vertragsparteien oder ihre Teilgebiete können von diesem Kapitel abweichende besondere Verkehrsvorschriften für Schienenfahrzeuge auf der Strasse sowie
 darüber erlassen, wie ihnen auszuweichen ist und wie sie zu überholen sind. Die
 Vertragsparteien oder ihre Teilgebiete können jedoch keine Vorschriften erlassen,
 die den in Artikel 18 Absatz 7 enthaltenen zuwiderlaufen.
-…89
+…91
 Art. 30
 
 Ladung der Fahrzeuge
@@ -1680,26 +1708,6 @@ die Gesamtmasse dieses Fahrzeugs niemals die höchste zulässige Gesamtmasse
 überschreiten.
 2. Jede Ladung eines Fahrzeugs muss so verstaut und, wenn nötig, so befestigt sein,
 dass sie
-
-86
-87
-88
-89
-
-Siehe für die eingefügten Art. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 20bis).
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 21).
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 21).
-
-29
-
-0.741.10
-
-Strassenverkehr
-
 a)
 
 Personen nicht gefährden oder öffentliches oder privates Gut nicht beschädigen, insbesondere nicht auf der Strasse schleifen oder auf sie fallen kann;
@@ -1723,8 +1731,25 @@ Artikel 14 Absatz 3 oder Artikel 17 Absatz 2 mit dem Arm gegebenen Zeichen nicht
 befestigen oder zu schützen, müssen ihr dicht anliegen und gut befestigt sein. Alle
 Zubehörteile, die dazu dienen, die Ladung zu schützen, müssen den in Absatz 2 für
 die Ladung vorgesehenen Bedingungen entsprechen.
-4.90 Die nach vorn, nach hinten oder seitlich über das Fahrzeug hinausragenden
+4.92 Die nach vorn, nach hinten oder seitlich über das Fahrzeug hinausragenden
 Ladungen müssen in allen Fällen, wo ihre Umrisse von den Führern anderer Fahrzeuge nicht bemerkt werden könnten, gut sichtbar gekennzeichnet sein; nachts muss
+90
+91
+92
+
+30
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 21).
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 21).
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 22).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
 diese Kennzeichnung vorn durch ein weisses Licht und eine weisse Rückstrahlvorrichtung und hinten durch ein rotes Licht und eine rote Rückstrahlvorrichtung erfolgen. Insbesondere müssen auf Kraftfahrzeugen
 a)
 
@@ -1743,27 +1768,13 @@ vom äussersten Rand der roten Schlussleuchte des Fahrzeugs entfernt ist.
 5. Nichts in Absatz 4 ist so auszulegen, als hindere es die Vertragsparteien oder ihre
 Teilgebiete, das in diesem Absatz erwähnte Hinausragen der Ladung zu verbieten,
 zu beschränken oder einer Sondergenehmigung zu unterwerfen.
-Art. 30bis 91
+Art. 30bis 93
 
 Beförderung von Fahrgästen
 
 Die Zahl der Fahrgäste oder die Art und Weise ihrer Beförderung dürfen weder die
 Führung des Fahrzeugs behindern noch die Sicht des Führers einschränken.
-
-90
-91
-
-30
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 22).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-
-Strassenverkehr . Übereink.
-
 Art. 31
-
-0.741.10
 
 Verhalten bei Unfällen
 
@@ -1793,12 +1804,25 @@ dorthin zurückkehren und die Ankunft der Polizei abwarten, sofern diese
 ihm nicht erlaubt hat, die Unfallstelle zu verlassen oder er dem Verletzten
 Hilfe leisten oder selbst behandelt werden muss.
 
-…92
+…94
+93
+94
+
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Siehe für den eingefügten Bst. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 24).
+
+31
+
+0.741.10
+
+Strassenverkehr
+
 2. Die Vertragsparteien oder ihre Teilgebiete können in ihren innerstaatlichen
 Rechtsvorschriften davon absehen, Absatz 1 Buchstabe d anzuwenden, wenn keine
 schwere Verletzung verursacht wurde und keiner der am Unfall Beteiligten die
 Benachrichtigung der Polizei verlangt.
-Art. 3293
+Art. 3295
 
 Regeln für die Benutzung der Beleuchtungseinrichtungen
 
@@ -1818,24 +1842,12 @@ des Anhangs 5 vorgeschrieben sind, und mindestens zwei Schlussleuchten.
 
 2. Das Fernlicht muss ausgeschaltet und an seiner Stelle das Abblendlicht eingeschaltet werden:
 a)
-92
-93
 
 in Ortschaften, wenn die Strasse ausreichend beleuchtet ist und ausserhalb
 von Ortschaften, wenn die Fahrbahn durchgehend beleuchtet ist und diese
-
-Siehe für den eingefügten Bst. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 24).
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-
-31
-
-0.741.10
-
-Strassenverkehr
-
 Beleuchtung dem Führer deutliche Sicht auf ausreichende Entfernung ermöglicht und den übrigen Verkehrsteilnehmern gestattet, das Fahrzeug auf
 ausreichende Entfernung wahrzunehmen;
+
 b)
 
 wenn ein Führer einem anderen Fahrzeug begegnet, so dass auf ausreichende
@@ -1855,6 +1867,16 @@ des Abblendlichts und die Benutzung der vorderen Nebelscheinwerfer auf engen
 kurvenreichen Strassen zulassen.
 5. Bei Fahrzeugen, die mit nach vorn wirkenden Begrenzungsleuchten ausgerüstet
 sind, müssen diese gleichzeitig mit dem Fernlicht, dem Abblendlicht oder den vorderen Nebelscheinwerfern eingeschaltet werden.
+95
+
+32
+
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
 6. Bei Tag müssen die Führer von Krafträdern mindestens ein Abblendlicht und
 eine rote Schlussleuchte beim Fahren einschalten. Die innerstaatlichen Rechtsvorschriften können die Verwendung des Tagesfahrlichts an Stelle des Abblendlichts
 zulassen.
@@ -1866,9 +1888,6 @@ starkem Regen oder ähnlichen Bedingungen können das Abblendlicht oder die
 Nebelscheinwerfer eingeschaltet werden. Unter diesen Bedingungen können die
 Nebelschlussleuchten zusätzlich zu den Schlussleuchten verwendet werden.
 9. Abweichend von Absatz 8 können an Stelle der vorderen und hinteren Begrenzungsleuchten innerhalb einer Ortschaft Parkleuchten verwendet werden, wenn
-
-32
-
 a)
 
 die Abmessungen des Fahrzeugs 6 m in der Länge und 2 m in der Breite
@@ -1878,11 +1897,7 @@ b)
 
 an das Fahrzeug kein anderes Fahrzeug angehängt ist;
 
-Strassenverkehr . Übereink.
-
 c)
-
-0.741.10
 
 die Parkleuchten an der dem Fahrbahnrand gegenüberliegenden Seite des
 haltenden oder parkenden Fahrzeugs angebracht sind.
@@ -1913,7 +1928,12 @@ wenn ein liegen gebliebenes oder verunfalltes Fahrzeug nicht sofort entfernt
 werden kann, so dass es ein Hindernis für die übrigen Verkehrsteilnehmer
 darstellt;
 
+33
+
+0.741.10
 b)
+
+Strassenverkehr
 
 wenn den übrigen Verkehrsteilnehmern eine unmittelbare drohende Gefahr
 angezeigt werden soll.
@@ -1937,14 +1957,7 @@ Rechtsvorschriften zugelassen werden.
 keinen Fall für die Beleuchtungseinrichtungen eines Fahrzeugs vorne die rote Farbe
 und hinten die weisse Farbe zugelassen werden. Ein Fahrzeug darf nicht so verändert und auch nicht mit zusätzlichen Beleuchtungseinrichtungen versehen werden,
 dass es gegen diese Bestimmung verstossen könnte.
-
-33
-
-0.741.10
-
-Strassenverkehr
-
-Art. 3394
+Art. 3396
 
 Beleuchtungsvorschriften für Fahrzeuge, die in Art. 32 nicht genannt
 sind, sowie für bestimmte Verkehrsteilnehmer
@@ -1953,6 +1966,11 @@ sind, sowie für bestimmte Verkehrsteilnehmer
 hellgelbes Licht und nach hinten ein rotes Licht zeigen. Ist nur ein Licht nach vorn
 oder nur ein Licht nach hinten vorhanden, muss dieses in der Fahrzeuglängsachse
 oder an der der Verkehrsrichtung gegenüberliegenden Seite angebracht sein.
+
+96
+
+34
+
 a)
 
 Handwagen, d. h. Wagen, die von Hand gezogen oder geschoben werden,
@@ -1968,13 +1986,20 @@ Gespannfahrzeuge müssen nach vorn mit zwei weissen oder hellgelben
 Lichtern und nach hinten mit zwei roten Lichtern ausgerüstet sein. Die innerstaatlichen Rechtsvorschriften können jedoch zulassen, dass diese Fahrzeuge nach vorn durch ein einziges weisses oder hellgelbes Licht und nach
 hinten durch ein rotes Licht kenntlich gemacht werden. In beiden Fällen
 muss das Licht an der der Verkehrsrichtung gegenüberliegenden Seite des
-Fahrzeugs angebracht sein. Wenn die vorgesehenen Lichter nicht am Fahrzeug angebracht werden können, können diese von Personen getragen werden, die unmittelbar an der Fahrzeugseite gehen, die der Verkehrsrichtung
+Fahrzeugs angebracht sein. Wenn die vorgesehenen Lichter nicht am Fahrzeug angebracht werden können, können diese von Personen getragen wer-
+
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
+den, die unmittelbar an der Fahrzeugseite gehen, die der Verkehrsrichtung
 gegenüberliegt. Darüber hinaus müssen Gespannfahrzeuge hinten zwei rote
 Rückstrahler haben, die möglichst nah am jeweiligen äusseren Rand des
 Fahrzeugs angebracht sein müssen. Für Gespannfahrzeuge, die höchstens
 1 m breit sind, sind diese Lichter nicht vorgeschrieben. In diesen Fällen
 muss jedoch ein Rückstrahler hinten an der der Verkehrsrichtung gegenüberliegenden Seite oder in der Mitte des Fahrzeugs angebracht sein.
-
 2. a)
 
 Gehen bei Nacht auf der Fahrbahn
@@ -1990,23 +2015,13 @@ b)
 
 Die unter Buchstabe a genannten Lichter sind nicht erforderlich in Ortschaften mit geeigneter Beleuchtung.
 
-94
-
-34
-
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-
-Strassenverkehr . Übereink.
-
 Art. 34
-
-0.741.10
 
 Ausnahmen
 
 1. Sobald das Herannahen eines bevorrechtigten Fahrzeugs durch die besonderen
 optischen und akustischen Warnvorrichtungen angekündigt wird, muss jeder Verkehrsteilnehmer die Durchfahrt auf der Fahrbahn freigeben und notfalls anhalten.
-2.95 Die innerstaatlichen Rechtsvorschriften können vorsehen, dass die Führer von
+2.97 Die innerstaatlichen Rechtsvorschriften können vorsehen, dass die Führer von
 bevorrechtigten Fahrzeugen alle oder einen Teil der Bestimmungen dieses Kapitels 11 ausser denen in Artikel 6 Absatz 2 nicht zu beachten brauchen, wenn sie ihre
 Fahrt mit den besonderen Warnvorrichtungen des Fahrzeugs ankündigen, und unter
 der Voraussetzung, dass sie die anderen Verkehrsteilnehmer nicht gefährden.
@@ -2017,14 +2032,22 @@ Personen einschliesslich der Führer der für die Arbeiten benutzten Maschinen w
 Führer der anderen Fahrzeuge, soweit nötig und unter der Bedingung, dass sie alle
 erforderlichen Vorsichtsmassnahmen ergreifen, die Artikel 11 und 12 nicht zu
 beachten.
+97
+
+Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 26).
+
+35
+
+0.741.10
+
+Strassenverkehr
 
 Kapitel III
 Bedingungen für die Zulassung der Kraftfahrzeuge
 (Artikel 1 Buchstabe p) und Anhänger zum internationalen Verkehr
 Art. 35
 1. a)
-
-95
 
 Zulassung
 Um unter die Vergünstigungen dieses Übereinkommens zu fallen, muss im
@@ -2038,46 +2061,42 @@ wenigstens enthalten:
 – ein Kennzeichen, dessen Zusammensetzung in Anhang 2 angegeben ist;
 – den Tag der ersten Zulassung des Fahrzeugs;
 – den vollständigen Namen und den Wohnsitz desjenigen, für den die Bescheinigung ausgestellt ist;
-
-Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 26).
-
-35
-
-0.741.10
-
-Strassenverkehr
-
-–
-–
-–
-
-den Namen oder die Fabrikmarke des Fahrzeugherstellers;
-die Fahrgestellnummer (Fabrik- oder Seriennummer des Herstellers);
-wenn es sich um ein Fahrzeug zur Güterbeförderung handelt, die höchste zulässige Gesamtmasse;
-wenn es sich um ein Fahrzeug zur Güterbeförderung handelt, die Leermasse; 96
-die Gültigkeitsdauer, wenn diese nicht unbegrenzt ist.
-
-–
-
+– den Namen oder die Fabrikmarke des Fahrzeugherstellers;
+– die Fahrgestellnummer (Fabrik- oder Seriennummer des Herstellers);
+– wenn es sich um ein Fahrzeug zur Güterbeförderung handelt, die höchste zulässige Gesamtmasse;
+wenn es sich um ein Fahrzeug zur Güterbeförderung handelt, die Leermasse; 98
+– die Gültigkeitsdauer, wenn diese nicht unbegrenzt ist.
 Die Eintragungen in dieser Bescheinigung müssen entweder in lateinischen
 Buchstaben oder in der so genannten englischen Kursivschrift vorgenommen
 oder so wiederholt werden.
+
 b)
 
 Die Vertragsparteien oder ihre Teilgebiete können jedoch bestimmen, dass
 auf den in ihrem Hoheitsgebiet ausgestellten Bescheinigungen anstelle des
 Tages der ersten Zulassung das Herstellungsjahr angegeben wird.
 
-c)97 Bei den in den Anhängen 6 und 7 genannten Kraftfahrzeugen der Klasse A
+c)99 Bei den in den Anhängen 6 und 7 genannten Kraftfahrzeugen der Klasse A
 und B sowie, wenn möglich, für die anderen Kraftfahrzeuge:
 i) muss das Unterscheidungszeichen des Zulassungslandes nach Anhang 3
 oben in die Bescheinigung eingetragen sein;
 ii) müssen den acht Eintragungen, die jeder Zulassungsschein nach Buchstabe a enthalten muss, die Buchstaben A, B, C, D, E, F, G und H voran
 oder nachgestellt sein;
+98
+99
+
+36
+
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
 iii) kann der Überschrift der Bescheinigung in der oder den Landessprachen des Zulassungslandes der Vermerk «certificat d’immatriculation»
 in französischer Sprache voran- oder nachgestellt sein.
-d)98 Bei Anhängern (einschliesslich Sattelanhängern), die vorübergehend nicht
+d)100 Bei Anhängern (einschliesslich Sattelanhängern), die vorübergehend nicht
 über den Verkehrsträger Strasse eingeführt werden, ist eine von der Behörde,
 die die Bescheinigung ausgestellt hat, beglaubigte Ablichtung des Zulassungsscheins als ausreichend anzusehen.
 2. Abweichend von Absatz 1 soll ein nicht getrenntes Sattelkraftfahrzeug, während
@@ -2092,21 +2111,7 @@ Nachweis der Berechtigung des Führers zur Benutzung des Fahrzeugs zu verlangen.
 ist, eine Stelle schaffen, die beauftragt ist, auf nationaler oder regionaler Ebene die
 im Verkehr befindlichen Kraftfahrzeuge (Art. 1 Bst. p) zu erfassen und die in jedem
 Zulassungsschein für jedes Fahrzeug enthaltenen Angaben zentral zu sammeln.
-96
-97
-98
-
-36
-
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-
-Strassenverkehr . Übereink.
-
 Art. 36
-
-0.741.10
 
 Kennzeichen
 
@@ -2122,18 +2127,26 @@ Art. 37
 
 Unterscheidungszeichen des Zulassungsstaates
 
-1.99a)
-
-Ausser dem Kennzeichen muss jedes Kraftfahrzeug im internationalen
+1.101a) Ausser dem Kennzeichen muss jedes Kraftfahrzeug im internationalen
 Verkehr hinten, ein Unterscheidungszeichen des Staates führen, in dem es
 zugelassen ist.
-
 b)
+
+100
+101
 
 Dieses Zeichen kann entweder unabhängig vom Kennzeichen angebracht
 oder ein Bestandteil desselben sein.
 
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+37
+
+0.741.10
 c)
+
+Strassenverkehr
 
 Wenn das Unterscheidungszeichen Bestandteil des Kennzeichens ist, muss
 es auch auf dem vorderen Kennzeichen angebracht sein, sofern ein solches
@@ -2143,38 +2156,26 @@ vorgeschrieben ist.
 dieses Übereinkommens an der Rückseite ein Kennzeichen führen muss, hat hinten
 auch das Unterscheidungszeichen des Staates, wo dieses Kennzeichen ausgegeben
 worden ist, zu führen, entweder unabhängig vom Kennzeichen oder als Bestandteil
-desselben.100 Dieser Absatz gilt auch, wenn der Anhänger in einem anderen Staat als
+desselben.102 Dieser Absatz gilt auch, wenn der Anhänger in einem anderen Staat als
 dem Zulassungsstaat des Kraftfahrzeuges (Art. 1 Bst. p), mit dem er verbunden ist,
 zugelassen ist; ist der Anhänger nicht zugelassen, so muss er hinten das Unterscheidungszeichen des Staates führen, in dem das Zugfahrzeug zugelassen ist, ausser
 wenn er in diesem Staat verkehrt.
-3.101 Ausgestaltung und Anbringung des Unterscheidungszeichens bzw. seine Einbeziehung in das Kennzeichen müssen den in Anhang 2 und 3 festgelegten Anforderungen genügen.
+3.103 Ausgestaltung und Anbringung des Unterscheidungszeichens bzw. seine Einbeziehung in das Kennzeichen müssen den in Anhang 2 und 3 festgelegten Anforderungen genügen.
 Art. 38
 
 Erkennungsmerkmale
 
 Jedes Kraftfahrzeug (Art. 1 Bst. p) und jeder Anhänger im internationalen Verkehr
 müssen die Erkennungsmerkmale nach Anhang 4 tragen.
-
-99
-100
-101
-
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-37
-
-0.741.10
 Art. 39
 
-Strassenverkehr
+Technische Vorschriften und Untersuchung der Fahrzeuge104
 
-Technische Vorschriften und Untersuchung der Fahrzeuge102
-
-1. Jedes Kraftfahrzeug (Art. 1 Bst. p), jeder Anhänger und alle miteinander verbundenen Fahrzeuge im internationalen Verkehr müssen dem Anhang 5 entsprechen.
-Sie müssen ferner betriebssicher sein.
-2.103 In den innerstaatlichen Rechtsvorschriften ist eine regelmässige technische
+1.105 Jedes Kraftfahrzeug, jeder Anhänger und alle miteinander verbundenen Fahrzeuge im internationalen Verkehr müssen dem Anhang 5 entsprechen. Sie müssen
+ferner betriebssicher sein. Sind diese Fahrzeuge mit Systemen, Teilen oder Ausrüstungsgegenständen ausgerüstet, die den technischen Vorschriften bezüglich Bauweise, Montage und Benutzung nach Massgabe der in Absatz 5bis von Artikel 8
+dieses Übereinkommens erwähnten internationalen Rechtsvorschriften entsprechen,
+so gelten sie mit dem Anhang 5 als konform.
+2.106 In den innerstaatlichen Rechtsvorschriften ist eine regelmässige technische
 Untersuchung vorzuschreiben für:
 a)
 
@@ -2185,55 +2186,53 @@ b)
 
 Kraftfahrzeuge zur Güterbeförderung, deren zulässiges höchstes Gesamtgewicht 3500 kg übersteigt, sowie für Anhänger, die an diese Fahrzeuge angehängt werden.
 
-3.104 In den innerstaatlichen Rechtsvorschriften sollen die in Absatz 2 genannten
+3.107 In den innerstaatlichen Rechtsvorschriften sollen die in Absatz 2 genannten
 Bestimmungen, soweit möglich, auf andere Fahrzeugklassen ausgedehnt werden.
+102
+103
+104
+105
+106
+107
+
+38
+
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+Fassung gemäss der am 23. März 2016 in Kraft getretene Änd. (AS 2016 1019).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+
+Strassenverkehr . Übereink.
+
 Art. 40
 
-Übergangsbestimmungen105
+0.741.10
+
+Übergangsbestimmungen108
 
 1. Auf die Dauer von zehn Jahren vom Inkrafttreten dieses Übereinkommens nach
 Artikel 47 Absatz 1 an sollen die Anhänger im internationalen Verkehr ohne Rücksicht auf ihre höchste zulässige Gesamtmasse selbst dann unter die Vergünstigungen
 dieses Übereinkommens fallen, wenn sie nicht zugelassen sind.
-2.106 Der Zulassungsschein muss innerhalb der ersten fünf Jahre nach Inkrafttreten
+2.109 Der Zulassungsschein muss innerhalb der ersten fünf Jahre nach Inkrafttreten
 den geänderten Bestimmungen von Artikel 35 Absatz 1 entsprechen. Die vor Ablauf
 dieser Frist ausgestellten Bescheinigungen werden bis zur darin angegebenen Geltungsdauer gegenseitig anerkannt.
 
 Kapitel IV
 Führer von Kraftfahrzeugen (Artikel 1 Buchstabe p)
-Art. 41107
+Art. 41110
 1. a)
 
 Führerscheine
 
 Jeder Führer eines Kraftfahrzeugs muss im Besitz eines Führerscheins sein;
 
-b)108 die Vertragsparteien verpflichten sich, die erforderlichen Massnahmen zu
+b)111 die Vertragsparteien verpflichten sich, die erforderlichen Massnahmen zu
 treffen, dass Führerscheine erst dann ausgestellt werden, wenn die zuständigen Behörden geprüft haben, dass der Führer die geforderten theoretischen
 Kenntnisse und die praktische Befähigung besitzt. Die Personen, die ermächtigt sind, diese Prüfung durchzuführen, müssen über die notwendigen
-Qualifikationen verfügen. Der Inhalt und die Modalitäten betreffend die the102
-103
-104
-105
-106
-107
-108
-
-38
-
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
-Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
-oretische und die praktische Prüfung sind in den innerstaatlichen Rechtsvorschriften festgelegt;
-c)109 die innerstaatlichen Rechtsvorschriften müssen Bedingungen für die Erlangung eines Führerscheins festlegen. Sie müssen insbesondere das Mindestalter zur Erlangung eines Führerscheins, die medizinischen Anforderungen
+Qualifikationen verfügen. Der Inhalt und die Modalitäten betreffend die theoretische und die praktische Prüfung sind in den innerstaatlichen Rechtsvorschriften festgelegt;
+c)112 die innerstaatlichen Rechtsvorschriften müssen Bedingungen für die Erlangung eines Führerscheins festlegen. Sie müssen insbesondere das Mindestalter zur Erlangung eines Führerscheins, die medizinischen Anforderungen
 und die Bedingungen für das Bestehen der theoretischen und praktischen
 Prüfung festlegen.
 d)
@@ -2241,11 +2240,31 @@ d)
 keine Bestimmung dieses Übereinkommens ist so auszulegen, als hindere sie
 die Vertragsparteien oder ihre Teilgebiete, Führerscheine für andere Kraftfahrzeuge und für Motorfahrräder zu verlangen.
 
-2.110 a) Die Vertragsparteien erkennen an:
+2.113 a) Die Vertragsparteien erkennen an:
 i) jeden nationalen Führerschein, der dem Anhang 6;
 ii) jeden internationalen Führerschein, der dem Anhang 7 entspricht, wenn
 er zusammen mit entsprechenden nationale Führerschein vorgelegt
 wird;
+108
+109
+110
+111
+112
+113
+
+Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+Eingefügt durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+39
+
+0.741.10
+
+Strassenverkehr
+
 als gültig, um auf ihrem Gebiet ein Fahrzeug zu führen, das zu den Klassen
 gehört, für die die Führerscheine gelten, vorausgesetzt, dass die Führerscheine noch gültig sind und von einer anderen Vertragspartei oder einem ihrer
 Teilgebiete oder von einem Verband ausgestellt worden sind, der dazu von
@@ -2260,15 +2279,9 @@ c)
 
 Dieser Absatz gilt nicht für Lernführerscheine.
 
-3. 111 Die Gültigkeitsdauer eines nationalen Führerscheins kann durch innerstaatliche Rechtsvorschriften begrenzt werden. Die Gültigkeit eines internationalen Führerscheins endet spätestens drei Jahre nach dem Ausstellungsdatum oder am Tag des
+3. 114 Die Gültigkeitsdauer eines nationalen Führerscheins kann durch innerstaatliche Rechtsvorschriften begrenzt werden. Die Gültigkeit eines internationalen Führerscheins endet spätestens drei Jahre nach dem Ausstellungsdatum oder am Tag des
 Erlöschens der Gültigkeit des nationalen Führerscheins, falls dies früher der Fall ist.
-4.112 Ungeachtet der Absätze 1 und 2:
-
-109
-110
-111
-112
-
+4.115 Ungeachtet der Absätze 1 und 2:
 a)
 
 wenn die Geltung des Führerscheins durch einen besonderen Vermerk davon
@@ -2282,33 +2295,39 @@ können die Vertragsparteien in ihrem Hoheitsgebiet die Anerkennung jedes
 Führerscheins verweigern, dessen Inhaber das 18. Lebensjahr nicht vollendet
 hat;
 
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-39
-
-0.741.10
 c)
-
-Strassenverkehr
 
 können die Vertragsparteien auf ihrem Hoheitsgebiet die Anerkennung von
 Führerscheinen zum Führen von Kraftfahrzeugen oder miteinander verbundenen Fahrzeuge der Klassen C, D, CE und DE nach den Anhängen 6 und 7
 verweigern, wenn der Inhaber dieser Führerscheine das 21. Lebensjahr nicht
 vollendet hat.
 
-5.113 Ein internationaler Führerschein darf nur dem Inhaber eines nationalen Führerscheins ausgestellt werden, für dessen Erwerb die in diesem Übereinkommen bestimmten Mindestanforderungen erfüllt wurden. Ein internationaler Führerschein
+5.116 Ein internationaler Führerschein darf nur dem Inhaber eines nationalen Führerscheins ausgestellt werden, für dessen Erwerb die in diesem Übereinkommen bestimmten Mindestanforderungen erfüllt wurden. Ein internationaler Führerschein
 darf nur von der Vertragspartei ausgestellt werden, auf deren Gebiet der Inhaber
 seinen ordentlichen Wohnsitz hat und die auch den nationalen Führerschein ausgestellt oder einen von einer anderen Vertragspartei ausgestellten Führerschein anerkannt hat; er hat auf diesem Gebiet keine Gültigkeit.
-6.114 Dieser Artikel verpflichtet die Vertragsparteien nicht,
+6.117 Dieser Artikel verpflichtet die Vertragsparteien nicht,
 a)
+
+114
+115
+116
+117
+
+40
 
 nationale Führerscheine anzuerkennen, die im Hoheitsgebiet einer anderen
 Vertragspartei für Personen ausgestellt worden sind, die zum Zeitpunkt dieser Ausstellung ihren ordentlichen Wohnsitz in ihrem Hoheitsgebiet hatten
-oder deren ordentlicher Wohnsitz seit dieser Ausstellung in ihr Hoheitsgebiet verlegt worden ist;
 
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
+oder deren ordentlicher Wohnsitz seit dieser Ausstellung in ihr Hoheitsgebiet verlegt worden ist;
 b)
 
 nationale Führerscheine anzuerkennen, die für Personen ausgestellt worden
@@ -2316,7 +2335,7 @@ sind, die zum Zeitpunkt der Ausstellung ihren ordentlichen Wohnsitz nicht
 im Hoheitsgebiet hatten, in dem der Führerschein ausgestellt wurde oder deren Wohnsitz seit dieser Ausstellung in ein anderes Hoheitsgebiet verlegt
 worden ist.
 
-7. … 115
+7. … 118
 Art. 42
 
 Vorübergehende Aufhebung der Geltung der Führerscheine
@@ -2327,13 +2346,6 @@ Entzug des Führerscheins zur Folge haben kann, das Recht aberkennen, in ihrem
 Hoheitsgebiet seinen nationalen oder internationalen Führerschein zu verwenden. In
 diesem Fall kann die zuständige Behörde der Vertragspartei oder ihres Teilgebiets,
 die das Recht auf Verwendung des Führerscheins aberkannt hat,
-
-113
-114
-115
-
-40
-
 a)
 
 den Führerschein einziehen und ihn bis zum Ablauf der Aberkennungsfrist
@@ -2349,15 +2361,7 @@ c)
 wenn es sich um einen internationalen Führerschein handelt, an der hierzu
 vorgesehenen Stelle vermerken, dass der Führerschein in ihrem Hoheitsgebiet nicht mehr gilt;
 
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-Aufgehoben durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-Strassenverkehr . Übereink.
-
 d)
-
-0.741.10
 
 wenn sie nicht nach Buchstabe a verfahren hat, die unter Buchstabe b angeführte Benachrichtigung dahin ergänzen, dass sie die Behörde, die den Führerschein ausgestellt hat oder in deren Namen er ausgestellt wurde, bittet,
 dem Betroffenen die in Bezug auf ihn getroffene Entscheidung mitzuteilen.
@@ -2370,7 +2374,17 @@ eines nationalen oder internationalen Führerscheins ist, daran zu hindern, ein 
 nicht erlaubt, ein Fahrzeug sicher zu führen oder wenn ihm das Recht, ein Fahrzeug
 zu führen in dem Staat aberkannt wurde, in dem er seinen ordentlichen Wohnsitz
 hat.
-Art. 43116
+
+118
+
+Aufgehoben durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+41
+
+0.741.10
+Art. 43119
+
+Strassenverkehr
 
 Übergangsbestimmungen
 
@@ -2389,9 +2403,6 @@ Bedingungen für die Zulassung der Fahrräder und Motorfahrräder
 zum internationalen Verkehr
 Art. 44
 1. Fahrräder ohne Motor im internationalen Verkehr müssen:
-
-116
-
 a)
 
 eine wirksame Bremse haben;
@@ -2407,15 +2418,7 @@ mit einer roten Rückstrahlvorrichtung nach hinten und mit Vorrichtungen
 versehen sein, die es ermöglichen, ein weisses oder hellgelbes Licht nach
 vorn und ein rotes Licht nach hinten zu zeigen.
 
-Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-41
-
-0.741.10
-
-Strassenverkehr
-
-…117
+…120
 2. Im Hoheitsgebiet der Vertragsparteien, die nicht nach Artikel 54 Absatz 2 eine
 Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen, müssen die Motorfahrräder im internationalen Verkehr:
 a)
@@ -2431,12 +2434,27 @@ c)
 
 mit einem wirksamen Auspuffschalldämpfer versehen sein;
 
-d)118 mit Vorrichtungen versehen sein, die es ermöglichen, ein weisses oder hellgelbes Licht nach vom und ein rotes Licht nach hinten zu zeigen, sowie hinten einen roten Rückstrahler haben;
+d)121 mit Vorrichtungen versehen sein, die es ermöglichen, ein weisses oder hellgelbes Licht nach vom und ein rotes Licht nach hinten zu zeigen, sowie hinten einen roten Rückstrahler haben;
+119
+120
+
+Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 27).
+121 Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 27).
+
+42
+
+Strassenverkehr . Übereink.
+
 e)
+
+0.741.10
 
 das in Anhang 4 bestimmte Erkennungsmerkmal tragen.
 
-…119
+…122
 3. Im Hoheitsgebiet der Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben haben, dass sie die Motorfahrräder den Krafträdern gleichstellen,
 müssen die Motorfahrräder für die Zulassung zum internationalen Verkehr den
 Bestimmungen genügen, die in Anhang 5 für die Krafträder festgelegt sind.
@@ -2445,7 +2463,7 @@ Kapitel Vl
 Schlussbestimmungen
 Art. 45
 1. Dieses Übereinkommen liegt am Sitz der Vereinten Nationen in New York bis
-zum 31. Dezember 1969 allen Mitgliedstaaten der Vereinten Nationen oder Mitgliedern einer ihrer Sonderorganisationen oder der Internationalen AtomenergieOrganisation oder den Partnerstaaten des Statuts des Internationalen Gerichtshofs120
+zum 31. Dezember 1969 allen Mitgliedstaaten der Vereinten Nationen oder Mitgliedern einer ihrer Sonderorganisationen oder der Internationalen AtomenergieOrganisation oder den Partnerstaaten des Statuts des Internationalen Gerichtshofs123
 und jedem anderen Staat, der von der Generalversammlung der Vereinten Nationen
 eingeladen wird, dem Übereinkommen beizutreten, zur Unterzeichnung auf.
 2. Dieses Übereinkommen bedarf der Ratifikation. Die Ratifikationsurkunden sind
@@ -2454,22 +2472,6 @@ beim Generalsekretär der Vereinten Nationen zu hinterlegen.
 zum Beitritt offen. Die Beitrittsurkunden sind beim Generalsekretär zu hinterlegen.
 4. Bei der Unterzeichnung dieses Übereinkommens oder der Hinterlegung seiner
 Ratifikations- oder Beitrittsurkunde notifiziert jeder Staat dem Generalsekretär der
-117
-
-Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 27).
-118 Siehe auch die Fassung des Europäischen Zusatzübereinkommens vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 27).
-119 Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
-(SR 0.741.101 Anhang Ziff. 27).
-120 SR 0.193.501
-
-42
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
 Vereinten Nationen das entsprechend Anhang 3 gewählte Unterscheidungszeichen,
 das die von ihm zugelassenen Fahrzeuge im internationalen Verkehr zu führen
 haben. Durch eine weitere an den Generalsekretär gerichtete Notifikation kann jeder
@@ -2484,6 +2486,18 @@ beim Generalsekretär anwendbar oder am Tage des Inkrafttretens des Übereinkomm
 2. Jeder Staat, der nach Absatz 1 eine Erklärung abgegeben hat, kann jederzeit
 danach durch eine an den Generalsekretär gerichtete Notifikation erklären, dass
 dieses Übereinkommen auf das in der Notifikation genannte Hoheitsgebiet keine
+122
+
+Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
+(SR 0.741.101 Anhang Ziff. 27).
+123 SR 0.193.501
+
+43
+
+0.741.10
+
+Strassenverkehr
+
 Anwendung mehr finden soll, und das Übereinkommen tritt sodann ein Jahr nach
 dem Eingang dieser Notifikation beim Generalsekretär für das betreffende Hoheitsgebiet ausser Kraft.
 3. Jeder Staat, der eine Notifikation nach Absatz 1 abgibt, notifiziert dem Generalsekretär die entsprechend Anhang 3 gewählten Unterscheidungszeichen, welche die
@@ -2494,21 +2508,10 @@ Art. 47
 Monate nach der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 48
 Im Verhältnis unter den Vertragsparteien hebt dieses Übereinkommen bei seinem
-Inkrafttreten das Internationale Abkommen über Kraftfahrzeugverkehr121 und das
+Inkrafttreten das Internationale Abkommen über Kraftfahrzeugverkehr124 und das
 Internationale Abkommen über Strassenverkehr, beide unterzeichnet am 24. April
 1926 in Paris, das am 15. Dezember 1943 in Washington zur Unterzeichnung aufgelegte Abkommen über die Regelung des interamerikanischen Kraftfahrzeugverkehrs
 sowie das am 19. September 1949 in Genf zur Unterzeichnung aufgelegte Abkommen über den Strassenverkehr auf und ersetzt sie.
-
-121
-
-SR 0.741.11
-
-43
-
-0.741.10
-
-Strassenverkehr
-
 Art. 49
 1. Ist dieses Übereinkommen ein Jahr in Kraft gewesen, so kann jede Vertragspartei
 eine oder mehrere Änderungen des Übereinkommens vorschlagen. Der Wortlaut
@@ -2534,13 +2537,23 @@ auch allen anderen in Artikel 45 Absatz 1 bezeichneten Staaten.
 Jeder Änderungsvorschlag, der nach Absatz 1 übermittelt wurde, gilt als
 angenommen, wenn während der vorerwähnten Zwölfmonatsfrist weniger
 als ein Drittel der Vertragsparteien dem Generalsekretär mitteilt, dass sie
+
+124
+
+44
+
+SR 0.741.11
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
 entweder die Änderung ablehnen oder die Einberufung einer Konferenz zur
 Prüfung dieser Änderung wünschen. Der Generalsekretär notifiziert allen
 Vertragsparteien alle Annahmen und Ablehnungen der vorgeschlagenen Änderung und alle Wünsche nach Einberufung einer Konferenz. Wenn die Gesamtzahl der innerhalb der genannten Zwölfmonatsfrist eingegangenen Ablehnungen oder Wünsche nach Einberufung einer Konferenz weniger als ein
 Drittel aller Vertragsparteien beträgt, notifiziert der Generalsekretär allen
 Vertragsparteien, dass die Änderung sechs Monate nach Ablauf der im Absatz 1 festgesetzten Zwölfmonatsfrist für alle Vertragsparteien in Kraft tritt,
 ausgenommen für jene, die binnen der festgesetzten Frist die Änderung abgelehnt oder die Einberufung einer Konferenz zur Prüfung gewünscht haben.
-
 b)
 
 Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist einen Änderungsvorschlag abgelehnt oder die Einberufung einer Konferenz zur Prüfung gewünscht hat, kann jederzeit nach Ablauf dieser Frist dem Generalsekretär notifizieren, dass sie die Änderung annimmt; der Generalsekretär
@@ -2556,12 +2569,6 @@ prüfen, beruft der Generalsekretär eine Konferenz zur Prüfung der vorgeschlag
 Absatz 4 vorgelegt wird.
 4. Wenn nach Absatz 3 eine Konferenz einberufen wird, lädt der Generalsekretär
 alle in Artikel 45 Absatz 1 erwähnten Staaten dazu ein. Er bittet alle zur Konferenz
-44
-
-Strassenverkehr . Übereink.
-
-0.741.10
-
 eingeladenen Staaten, ihm spätestens sechs Monate vor deren Eröffnung alle Vorschläge zu unterbreiten, die sie ausser der vorgeschlagenen Änderung auf der Konferenz geprüft zu sehen wünschen, und übermittelt diese Vorschläge mindestens drei
 Monate vor der Eröffnung der Konferenz allen zur Konferenz eingeladenen Staaten.
 5. a)
@@ -2575,9 +2582,15 @@ tritt für alle Vertragsparteien zwölf Monate nach dem Zeitpunkt dieser Notifiz
 b)
 
 Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren, dass
-sie die Änderung annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der Notifikation beim Generalsekretär oder nach Ablauf der genannten
-Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
+sie die Änderung annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertrags-
 
+45
+
+0.741.10
+
+Strassenverkehr
+
+partei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der Notifikation beim Generalsekretär oder nach Ablauf der genannten Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
 6. Gilt der Änderungsvorschlag nach Absatz 2 als nicht angenommen und sind die
 in Absatz 3 vorgeschriebenen Bedingungen für die Einberufung einer Konferenz
 nicht erfüllt, so gilt der Änderungsvorschlag als abgelehnt.
@@ -2595,15 +2608,7 @@ oder Anwendung dieses Übereinkommens, die die Parteien nicht durch Verhandlunge
 Vertragsparteien dem Internationalen Gerichtshof zur Entscheidung vorgelegt.
 Art. 53
 Dieses Übereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei,
-Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwen-
-
-45
-
-0.741.10
-
-Strassenverkehr
-
-dig erachtet und die mit der Charta der Vereinten Nationen vereinbar und auf die
+Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen vereinbar und auf die
 Erfordernisse der Lage beschränkt sind.
 Art. 54
 1. Jeder Staat kann bei der Unterzeichnung dieses Übereinkommens oder bei der
@@ -2615,6 +2620,13 @@ durch eine an den Generalsekretär gerichtete Notifikation erklären, dass er f�
 Anwendung dieses Übereinkommens die Motorfahrräder den Krafträdern gleichstellt (Art. 1 Bst. n).
 Jeder Staat kann jederzeit danach seine Erklärung durch eine an den Generalsekretär
 gerichtete Notifikation zurückziehen.
+
+46
+
+Strassenverkehr . Übereink.
+
+0.741.10
+
 3. Die Erklärungen nach Absatz 2 werden sechs Monate nach Eingang der Notifikation beim Generalsekretär oder am Tage des Inkrafttretens des Übereinkommens für
 den die Erklärung abgebenden Staat wirksam, wenn dieser Zeitpunkt später ist.
 4. Jede Änderung eines vorher gewählten Unterscheidungszeichens, die nach Artikel 45 Absatz 4 oder Artikel 46 Absatz 3 notifiziert wurde, tritt drei Monate nach
@@ -2641,13 +2653,8 @@ Art. 55
 Ausser den nach den Artikeln 49 und 54 vorgesehenen Erklärungen, Notifikationen
 und Mitteilungen notifiziert der Generalsekretär allen in Artikel 45 Absatz 1 bezeichneten Staaten
 a)
-46
 
 die Unterzeichnungen, Ratifikationen und Beitritte nach Artikel 45;
-
-Strassenverkehr . Übereink.
-
-0.741.10
 
 b)
 
@@ -2674,8 +2681,6 @@ Die Urschrift dieses Übereinkommens, hergestellt in einfacher Ausfertigung in
 chinesischer, englischer, französischer, russischer und spanischer Sprache, wobei
 jeder Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 45 Absatz 1 bezeichneten Staaten
 beglaubigte Abschriften übersendet.
-Zu Urkund dessen haben die von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommens unterschrieben.
-Geschehen zu Wien am heutigen achten Tag des Monats November eintausendneunhundertundachtundsechzig.
 
 47
 
@@ -2683,7 +2688,15 @@ Geschehen zu Wien am heutigen achten Tag des Monats November eintausendneunhunde
 
 Strassenverkehr
 
-Anhang 1122
+Zu Urkund dessen haben die von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommens unterschrieben.
+Geschehen zu Wien am heutigen achten Tag des Monats November eintausendneunhundertundachtundsechzig.
+
+48
+
+Strassenverkehr . Übereink.
+
+0.741.10
+Anhang 1125
 
 Abweichungen von der Verpflichtung zur Zulassung
 von Kraftfahrzeugen (Artikel 1 Buchstabe p) und Anhängern
@@ -2739,15 +2752,15 @@ Sattelkraftfahrzeuge zur Personenbeförderung.
 4. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Kraftfahrzeuge
 (Art. 1 Bst. p) und Anhänger zum internationalen Verkehr zuzulassen, denen nach
 Absatz 60 des Anhangs 5 Ausnahmen zugestanden worden sind.
-122
-
-48
+125
 
 Bereinigt gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
 
-Strassenverkehr . Übereink.
+49
 
 0.741.10
+
+Strassenverkehr
 
 5. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Motorfahrräder und
 Krafträder zum internationalen Verkehr zuzulassen, deren Führer und Beifahrer
@@ -2762,7 +2775,7 @@ deren höchste zulässige Gesamtmasse 3500 kg (7700 Pfund) übersteigt, zum inte
 diese den durch ihre innerstaatlichen Rechtsvorschriften für die Zulassung der von
 ihnen zugelassenen Fahrzeugen der gleichen höchsten zulässigen Gesamtmasse zum
 Verkehr auf diesen Strassen oder in diesen Gegenden bestimmten Sondervorschriften entsprechen.
-7bis. …123
+7bis. …126
 8. Die Vertragsparteien brauchen in ihrem Hoheitsgebiet keine Kraftfahrzeuge
 (Art. 1 Bst. p) zum internationalen Verkehr zuzulassen, die mit Scheinwerfern für
 asymmetrisches Abblendlicht versehen sind, wenn deren Einstellung nicht der
@@ -2771,18 +2784,17 @@ Verkehrsrichtung in ihrem Lande entspricht.
 (Art. 1 Bst. p) oder damit verbundene Anhänger zum internationalen Verkehr zuzulassen, die ein anderes als die nach Artikel 37 vorgeschriebenen Unterscheidungszeichen führen. Hingegen dürfen sie einem Fahrzeug die Zulassung nicht verweigern, das in Übereinstimmung mit diesem Übereinkommen ein vom Kennzeichen
 unabhängiges Unterscheidungszeichen trägt, welches ein in das Kennzeichen einbezogenes Unterscheidungszeichen ersetzt, das nicht im Einklang mit diesem Übereinkommen ist.
 
-123
+126
+
+50
 
 Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 28).
 
-49
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
-
-Anhang 2124
+Anhang 2127
 
 Kennzeichen der Kraftfahrzeuge (Art. 1 Bst. p) und Anhänger
 im internationalen Verkehr
@@ -2810,17 +2822,17 @@ oder das Emblem des Staates entsprechend Anhang 3, angebracht ist, einen rückst
 muss den gleichen Untergrund haben wie der Bereich, in dem das Kennzeichen
 angebracht ist.
 
-124
-
-50
+127
 
 Bereinigt gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
 
+51
+
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
-Anhang 3125
+Anhang 3128
 
 Unterscheidungszeichen der Kraftfahrzeuge (Art. 1 Bst. p)
 und Anhänger im internationalen Verkehr
@@ -2864,7 +2876,9 @@ i)
 
 ii)
 
-125
+128
+
+52
 
 Das Unterscheidungszeichen des Zulassungsstaates muss, gegebenenfalls ergänzt durch die Flagge oder das Emblem des Staates oder das
 Emblem der regionalen Wirtschaftsorganisation, zu der dieser Staat gehört, links oder rechts aussen am hinteren Kennzeichen angebracht
@@ -2876,11 +2890,9 @@ des Schildes angebracht werden.
 
 Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
 
-51
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 c)
 
@@ -2909,11 +2921,12 @@ dieses vorgeschrieben ist.
 4. Für das Unterscheidungszeichen gelten die entsprechenden Bestimmungen in
 Absatz 3 des Anhangs 2.
 
-52
-
-Strassenverkehr . Übereink.
+53
 
 0.741.10
+
+Strassenverkehr
+
 Anhang 4
 
 Erkennungsmerkmale der Kraftfahrzeuge (Art. 1 Bst. p)
@@ -2940,13 +2953,12 @@ angebracht und so gestaltet sein, dass sie nicht leicht entfernt oder geändert 
 können. Die in den Merkmalen enthaltenen Buchstaben und Ziffern müssen entweder in lateinischen Buchstaben oder in der so genannten englischen Kursivschrift
 und in arabischen Ziffern ausgeführt oder so wiederholt werden.
 
-53
+54
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
-
-Anhang 5 126
+Anhang 5 129
 
 Technische Anforderungen an Kraftfahrzeuge und Anhänger
 1. Unbeschadet des Artikels 3 Absatz 2 Buchstabe a und des Artikels 39 Absatz 1
@@ -2988,15 +3000,15 @@ A. Bremsen der Kraftfahrzeuge
 haben, die der Führer von seinem Sitz aus leicht bewältigen kann. Diese Bremsen
 müssen die folgenden drei Bremsfunktionen gewährleisten:
 
-126
-
-54
+129
 
 Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
 
-Strassenverkehr . Übereink.
+55
 
 0.741.10
+
+Strassenverkehr
 
 a)
 
@@ -3046,11 +3058,11 @@ auch bei Ausfall dieser Energiequelle gewährleistet sein.
 B. Bremsen der Anhänger
 11. Unbeschadet des Absatzes 17 Buchstabe c muss jeder Anhänger – ausgenommen leichte Anhänger – Bremsen haben, und zwar
 
-55
+56
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 a)
 
@@ -3084,9 +3096,6 @@ C. Bremsen der miteinander verbundenen Fahrzeuge
 17. Ausser den Bestimmungen der Teile A und B in Bezug auf die Einzelfahrzeuge
 (Kraftfahrzeuge [Art. 1 Bst. p] und Anhänger) gelten für miteinander verbundene
 Fahrzeuge folgende Bestimmungen:
-
-56
-
 a)
 
 die Bremsanlagen jedes dieser miteinander verbundenen Fahrzeuge müssen
@@ -3103,9 +3112,11 @@ c)
 die höchste zulässige Gesamtmasse eines nicht mit einer Betriebsbremse
 ausgerüsteten Anhängers darf die Hälfte der Summe der Leermasse des Zugfahrzeugs und der Masse des Führers nicht übersteigen.
 
-Strassenverkehr . Übereink.
+57
 
 0.741.10
+
+Strassenverkehr
 
 D. Bremsen der Krafträder
 18. a)
@@ -3126,6 +3137,9 @@ eine Absatz 5 Buchstabe b entsprechende Feststellbremse haben.
 Kapitel II
 Beleuchtungs- und lichttechnische Einrichtungen für Fahrzeuge
 19. Im Sinne dieses Kapitels bedeuten:
+
+58
+
 –
 
 «Scheinwerfer für Fernlicht» die Scheinwerfer, die der Beleuchtung der
@@ -3172,11 +3186,10 @@ fahren;
 
 «Blinkleuchten» die Leuchten, die dazu dienen, anderen Verkehrsteilnehmern anzuzeigen, dass der. Führer seine Fahrtrichtung nach rechts oder links
 ändern will;
-57
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 –
 
@@ -3234,11 +3247,11 @@ von 40 km (25 Meilen) in der Stunde überschreiten kann – ausgenommen Krafträ
 Die äusseren Ränder der Lichtaustrittsflächen der Scheinwerfer für Fernlicht dürfen
 in keinem Falle näher der breitesten Stelle des Fahrzeugumrisses liegen als die äusseren Ränder der Lichtaustrittsflächen der Scheinwerfer für Abblendlicht.
 
-58
-
-Strassenverkehr . Übereink.
+59
 
 0.741.10
+
+Strassenverkehr
 
 22. Jedes Kraftfahrzeug, das auf ebener Strasse eine Geschwindigkeit von 10 km
 (6 Meilen) in der Stunde überschreiten kann – ausgenommen Krafträder – muss vorn
@@ -3276,11 +3289,11 @@ Das gilt jedoch nicht für Scheinwerfer für Fern- oder für Abblendlicht, wenn 
 zur Abgabe von optischen Warnzeichen nach Artikel 32 Absatz 3 verwendet werden. Ausserdem muss die elektrische Schaltung so sein, dass die Begrenzungsleuchten des Kraftfahrzeugs immer zusammen mit den Scheinwerfern für Abblendlicht
 oder für Fernlicht oder den Nebelscheinwerfern eingeschaltet sind.
 27. Jedes Kraftfahrzeug – ausgenommen zweirädrige Krafträder ohne Beiwagen –
-muss hinten mindestens zwei rote, nicht dreieckige Rückstrahler haben. Die Rück59
+muss hinten mindestens zwei rote, nicht dreieckige Rückstrahler haben. Die Rück60
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 strahler müssen, wenn sie vom Fernlicht, vom Abblendlicht oder von den Nebelscheinwerfern eines anderen Fahrzeugs getroffen werden, nachts bei klarem Wetter
 für den Führer dieses anderen Fahrzeugs sichtbar sein.
@@ -3323,11 +3336,11 @@ diese so nahe wie möglich beieinander liegen. …
 34. Jedes zweirädrige Kraftrad ohne Beiwagen muss hinten eine Schlussleuchte
 haben, deren Licht den Farb- und Sichtbarkeitsbestimmungen nach Absatz 24 Buchstabe a genügt.
 
-60
-
-Strassenverkehr . Übereink.
+61
 
 0.741.10
+
+Strassenverkehr
 
 35. Jedes zweirädrige Kraftrad ohne Beiwagen muss hinten einen nicht dreieckigen
 Rückstrahler haben, der den Farb- und Sichtbarkeitsbestimmungen nach Absatz 27
@@ -3364,11 +3377,11 @@ können zusammen mit den Begrenzungsleuchten aufblinken.
 des ausgestrahlten Lichts muss den Bestimmungen nach Artikel 32 Absatz 14 genügen.
 42ter. Jedes Kraftfahrzeug, ausgenommen Krafträder, und jeder Anhänger muss eine
 Warnblinkanlage haben.
-61
+62
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 42quater. Die an einem Kraftfahrzeug oder einem Anhänger angebrachten Nebelschlussleuchten müssen rot sein.
 42quinquies. Die Kraftfahrzeuge und Anhänger, deren Länge 6 m übersteigt, müssen
@@ -3407,11 +3420,11 @@ Lenkvorrichtung
 46. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss eine widerstandsfähige Lenkvorrichtung haben, mit der der Führer die Richtung seines Fahrzeugs leicht, schnell und
 sicher ändern kann.
 
-62
-
-Strassenverkehr . Übereink.
+63
 
 0.741.10
+
+Strassenverkehr
 
 Rückspiegel
 47. Jedes Kraftfahrzeug muss einen oder mehrere Rückspiegel haben; Zahl, Grösse
@@ -3451,11 +3464,11 @@ Schalldämpfer
 53. Jeder Verbrennungsmotor zum Antrieb eines Kraftfahrzeugs muss mit einem
 wirksamen Auspuffschalldämpfer versehen sein.
 
-63
+64
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 Reifen
 54. Die Räder der Kraftfahrzeuge und ihrer Anhänger müssen mit Luftreifen versehen sein, die selbst auf nasser Fahrbahn eine gute Bodenhaftung gewährleisten.
@@ -3498,11 +3511,11 @@ b)
 
 Soweit wie möglich dürfen die Hochspannungs-Zündanlagen von Fahrzeugmotoren keine Funkstörungen im Übermass erzeugen.
 
-64
-
-Strassenverkehr . Übereink.
+65
 
 0.741.10
+
+Strassenverkehr
 
 c)
 
@@ -3550,6 +3563,9 @@ Für Fahrzeuge, die so angepasst sind, dass sie von Behinderten geführt werden 
 61. Die Vertragsparteien können ausserdem von den Bestimmungen dieses Anhangs
 für die von ihnen zugelassenen Fahrzeuge und die am internationalen Verkehr
 teilnehmen dürfen, abweichen,
+
+66
+
 a)
 
 indem sie für die Begrenzungsleuchten der Kraftfahrzeuge und Anhänger
@@ -3561,11 +3577,9 @@ hinsichtlich der Position der Beleuchtungseinrichtungen an besonderen
 Fahrzeugen, deren Form die Beachtung dieser Bestimmungen nicht ohne
 Zuhilfenahme von Befestigungsvorrichtungen ermöglicht, die leicht beschädigt oder abgerissen werden können;
 
-65
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
 
 c)
 
@@ -3615,11 +3629,11 @@ Anhänger, die zu diesen Zeitpunkten im Hoheitsgebiet einer Vertragspartei erstm
 im Verkehr verwendet worden sind, unterliegen nicht diesem Anhang, vorausgesetzt, dass sie Anhang 5 des Übereinkommens über den Strassenverkehr von 1968
 oder anderen in Kapitel V dieses Anhangs genannten Bestimmungen entsprechen.
 
-66
+67
 
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
 Anlage
 
@@ -3692,13 +3706,13 @@ und y = 0.440 ist.
 
 Zur Feststellung der Farbmerkmale dieser Filter ist eine Lichtquelle der Farbtemperatur von 2854° K (entsprechend der Normlichtart A der Internationalen Beleuchtungskommission CIE) zu verwenden.
 
-67
+68
 
 0.741.10
 
-Strassenverkehr
+Strassenverkehr . Übereink.
 
-Anhang 6 127
+Anhang 6 130
 
 Nationaler Führerschein
 1. Der nationale Führerschein muss die Form eines amtlichen Dokuments haben.
@@ -3719,7 +3733,7 @@ Vorname(n), andere(r) Name(n);
 
 3.
 
-Geburtsdatum und Geburtsort128;
+Geburtsdatum und Geburtsort131;
 
 4a) Ausstellungsdatum;
 4b) Gültigkeitsdauer;
@@ -3751,18 +3765,18 @@ ordentlicher Wohnsitz des Inhabers;
 10. Ausstellungsdatum für jede Fahrzeugklasse (Unterklasse);
 11. Gültigkeitsdauer für jede Fahrzeugklasse (Unterklasse);
 
-127
-128
-
-68
+130
+131
 
 Fassung gemäss der am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
 Der Geburtsort kann durch andere, nach nationaler Gesetzgebung bestimmte
 Eintragungen ersetzt werden.
 
-Strassenverkehr . Übereink.
+69
 
 0.741.10
+
+Strassenverkehr
 
 13. Angaben zu Verwaltungszwecken, falls der Inhaber seinen ordentlichen
 Wohnsitz in ein anderes Land verlegt;
@@ -3810,11 +3824,11 @@ zulässigen Gesamtmasse der so verbundenen Fahrzeuge 3 500 kg übersteigt;
 innerstaatliche Rechtsvorschriften die folgenden Unterklassen eingerichtet werden,
 für die der Führerschein gelten kann:
 
-69
+70
 
 0.741.10
 
-Strassenverkehr
+Strassenverkehr . Übereink.
 
 «A1» Krafträder mit einem Hubraum von höchstens 125 cm3 und einer Motorleistung von höchstens 11kW (Leichtkrafträder);
 «B1» Dreirädrige und vierrädrige Kraftfahrzeuge;
@@ -3862,11 +3876,11 @@ D
 
 D1
 
-70
+71
 
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
 BE
 CE
@@ -3877,13 +3891,12 @@ DE
 
 D1E
 
-71
+72
+
+Strassenverkehr . Übereink.
 
 0.741.10
-
-Strassenverkehr
-
-Anhang 7 129
+Anhang 7 132
 
 Internationaler Führerschein
 1. Der Führerschein muss ein Heft im Format A6 (148  105 mm – 5,82  4,13
@@ -3902,16 +3915,16 @@ Ausstellung ermächtigen, deren Umschlagblatt in einer Sprache gedruckt ist, die
 weder Englisch noch Französisch, Russisch oder Spanisch ist, teilen dem Generalsekretär der Vereinten Nationen die Übersetzung des Textes des nachstehenden
 Musters 3 in diese Sprache mit.
 
-129
-
-72
+132
 
 Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402) und der
 am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
 
+73
+
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
 Musterseite 1
 (Vorderseite des ersten Umschlagblattes)
@@ -3926,9 +3939,9 @@ Nr. ...............
 Übereinkommen über den Strassenverkehr vom 8. November 1968
 
 Gültig bis ............................................................................................. 2)
-Ausgestellt durch ....................................................................................
-in .............................................................................................................
-am ...........................................................................................................
+Ausgestellt durch ...................................................................................
+in ............................................................................................................
+am ..........................................................................................................
 Nummer des nationalen Führerscheins ............................................... 3)
 
 4)
@@ -3941,11 +3954,11 @@ nationalen Führerscheins, wobei der frühere Zeitpunkt massgebend ist.
 3) Unterschrift des ausstellenden Behörde oder des ausstellenden Verbandes.
 4) Siegel oder Stempel der ausstellenden Behörde oder des ausstellenden Verbandes.
 
-73
+74
 
 0.741.10
 
-Strassenverkehr
+Strassenverkehr . Übereink.
 
 Musterseite 2
 (Rückseite des ersten Umschlagblattes)
@@ -3966,31 +3979,31 @@ Wohnsitz nimmt.
 1)
 2)
 
-74
-
 Hier ist der Name der Vertragspartei einzusetzen, wo der Inhaber seinen ordentlichen
 Wohnsitz hat.
 Feld für etwaige Liste der Vertragsstaaten.
 
+75
+
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
 Muster 3 (linke Seite)
 ANGABEN ZUR PERSON DES FÜHRERS
 Name
-........................................................................................ 1.
+....................................................................................... 1.
 Vorname(n),
 andere(r)
-........................................................................................ 2.
+....................................................................................... 2.
 Name(n)
 Geburtsort1)
-........................................................................................ 3.
-Geburtsdatum ........................................................................................ 4.
+....................................................................................... 3.
+Geburtsdatum ....................................................................................... 4.
 Ordentlicher
 Wohnsitz2)
 
-........................................................................................ 5.
+....................................................................................... 5.
 
 FAHRZEUGKLASSEN UND UNTERKLASSEN, FÜR DIE DER
 FÜHRERSCHEIN GILT, MIT DEN ENTSPRECHENDEN
@@ -4031,16 +4044,16 @@ EINSCHRÄNKENDE AUFLAGEN3)
 2)
 3)
 
+76
+
 Der Geburtsort kann durch andere in den innerstaatlichen Rechtsvorschriften festgelegte
 Eintragungen ersetzt werden.
 Auszufüllen, wenn die innerstaatlichen Rechtsvorschriften dies verlangen
 Z.B. «Muss Brille tragen», «Nur gültig für das Führen von Fahrzeug Nr. …», «Vorbehaltlich der Ausrüstung des Fahrzeugs für das Führen durch einen Beinamputierten».
 
-75
-
 0.741.10
 
-Strassenverkehr
+Strassenverkehr . Übereink.
 
 Muster 3 (Rechte Seite)
 1. ………………………………………………………………………………
@@ -4096,8 +4109,6 @@ bis...…………………………………...…
 5)
 6)
 
-76
-
 6)
 
 bis am.........……………....
@@ -4119,11 +4130,13 @@ ungültig erklärt hat. Falls die auf dieser Seite für die Ungültigkeitserklä
 vorgesehenen Felder nicht ausreichen, können weitere Ungültigkeitserklärungen auf der
 Rückseite eingetragen werden.
 
+77
+
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
-Geltungsbereich am 4. Februar 2016130
+Geltungsbereich am 4. Februar 2016133
 Vertragsstaaten
 
 Ratifikation
@@ -4301,17 +4314,17 @@ Moldau
 26. Mai
 1994
 
-130
+133
+
+78
 
 AS 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-77
-
 0.741.10
 
-Strassenverkehr
+Strassenverkehr . Übereink.
 
 Vertragsstaaten
 
@@ -4487,11 +4500,11 @@ Vietnam*
 20. August
 2015
 
-78
+79
 
 0.741.10
 
-Strassenverkehr . Übereink.
+Strassenverkehr
 
 Vertragsstaaten
 
@@ -4524,11 +4537,11 @@ b Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen der Schweiz
 Vorbehalte
-…131
+…134
 Zu Artikel 18 Absatz 3
 Artikel 18 Absatz 3 wird von der Schweiz in Übereinstimmung mit der Fassung von
 Ziffer 15 des Anhangs zum Europäischen Zusatzübereinkommen vom 1. Mai
-1971132 zu diesem Übereinkommen angewendet.
+1971135 zu diesem Übereinkommen angewendet.
 Erklärungen
 Zu Artikel 3 Absatz 3
 Die Schweiz anerkennt im internationalen Verkehr alle nach Kapitel III der Konvention von den Vertragsparteien ausgestellten Zulassungsscheine, welche die
@@ -4539,25 +4552,13 @@ Hoheitsgebiet nur ausländische Motorfahrzeuge, Anhänger und miteinander verbun
 eigenen nationalen Rechtsvorschriften festgesetzten Grenzen übersteigen, zum
 internationalen Verkehr nicht zulassen. Daher erachtet es die Schweiz als nicht
 vereinbar mit dem im Wortlaut von Anhang 1 Absatz 1 verankerten Territorialitätsund Nichtdiskriminierungs-Grundsatz, wenn eine Vertragspartei Motorfahrzeuge,
-Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten
-131
+134
 
 Die Schweiz hat am 12. Dez. 2005 dem Generalsekretär der Vereinten Nationen
 notifiziert, dass sie den bei der Hinterlegung der Ratifikationsurkunde des Übereink.
 abgegebenen Vorbehalt hinsichtlich Art. 11 Abs. 1 Bst. a zurückziehe, mit Wirkung seit
 28. März 2006 (AS 2006 1881).
-132 SR 0.741.101
-
-79
-
-0.741.10
-
-Strassenverkehr
-
-oder Abmessungen die in ihren eigenen nationalen Rechtsvorschriften festgesetzten
-Grenzen nicht übersteigen, zum internationalen Verkehr nicht zulässt; die Schweiz
-behält sich in einem solchen Fall das Recht vor, die zur Wahrung ihrer Interessen
-notwendigen Massnahmen zu treffen.
+135 SR 0.741.101
 
 80
 
@@ -4565,7 +4566,19 @@ Strassenverkehr . Übereink.
 
 0.741.10
 
-Unterscheidungszeichen der Fahrzeuge im internationalen Verkehr133
+Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten
+oder Abmessungen die in ihren eigenen nationalen Rechtsvorschriften festgesetzten
+Grenzen nicht übersteigen, zum internationalen Verkehr nicht zulässt; die Schweiz
+behält sich in einem solchen Fall das Recht vor, die zur Wahrung ihrer Interessen
+notwendigen Massnahmen zu treffen.
+
+81
+
+0.741.10
+
+Strassenverkehr
+
+Unterscheidungszeichen der Fahrzeuge im internationalen Verkehr136
 (Art. 45 Abs. 4)
 
 Albanien
@@ -4611,7 +4624,11 @@ Pakistan
 Philippinen
 Polen
 Rumänien
-133
+136
+
+82
+
+AS 2007 3599, 2013 715, 2016 553
 
 AL
 AM
@@ -4657,11 +4674,10 @@ RP
 PL
 RO
 
-AS 2007 3599, 2013 715, 2016 553
-
-81
+Strassenverkehr . Übereink.
 
 0.741.10
+
 Russland
 San Marino
 Schweden
@@ -4684,10 +4700,6 @@ Usbekistan
 Vietnam
 Zentralafrikanische Republik
 
-82
-
-Strassenverkehr
-
 RUS
 RSM
 S
@@ -4709,3 +4721,11 @@ ROU
 UZ
 VN
 RCA
+
+83
+
+0.741.10
+
+84
+
+Strassenverkehr
