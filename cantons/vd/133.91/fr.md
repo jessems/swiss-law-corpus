@@ -3,246 +3,184 @@ jurisdiction: "VD"
 number: "133.91"
 title: "CONCORDAT réglant la coopération en matière de police en Suisse romande"
 lang: "fr"
-version: "1989-05-19"
-source: "https://www.lexfind.ch/tolv/122819/fr"
+version: "2016-03-24"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/133.91?id=15f462ca-59e7-43b8-aa25-94c327f7f33b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22121"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 10.10.1988, entrée en vigueur le 19.05.1989 - Etat au 01.04.2004 (en vigueur)
-
 CONCORDAT
+
 réglant la coopération en matière de police en Suisse romande
-(C-pol)
 
-133.91
+(C-Pol)
 
-du 10 octobre 1988
+du 3 avril 2014
 
-Par décret du 1.3.1989 (R 1989, p. 94), le Grand Conseil a autorisé le Conseil d'Etat à adhérer au présent concordat, lequel y a adhéré
-par arrêté du 27.1.1999. Sont également parties au concordat les cantons du Jura (12.4.2000), Lucerne (8.6.1980), Uri (12.7.1995),
-Schwytz (27.2.1980), Unterwald-le-Haut (27.2.1980) et Zoug (27.2.1980).
+LES CANTONS DE FRIBOURG, GENÈVE, JURA, NEUCHÂTEL, VAUD ET VALAIS
 
-Art. 1
-Champ d'application
-1
-Sont parties au concordat les cantons de Suisse romande qui déclarent leur adhésion.
-2
+Vu l'article 48 de la Constitution fédérale du 18 avril 1999,[^1]
 
-D'autres cantons peuvent également adhérer au présent concordat avec le consentement des gouvernements de tous les
-cantons signataires.
-3
+Dans le respect de la Convention relative à la participation des parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (Convention sur la participation des parlements, CoParl), du 5 mars 2010,[^2]
 
-Les cantons signataires peuvent, dans la mesure où leur ordre juridique le permet, faire également appel à des polices
-municipales pour prêter aide à un canton requérant.
-Art. 2
-But
-1
-Le concordat a pour but de régler la coopération en matière de police et l'entraide des cantons signataires:
-a. en cas de catastrophe,
-b. lors de crimes accompagnés de violences tels que actes de terrorisme, de piraterie aérienne, prises d'otages, cas
-graves de brigandage,
-c. en cas de troubles intérieurs ou de risques d'émeutes graves mettant en péril des personnes ou des biens,
-d. lorsqu'il s'agit d'organiser des contrôles communs de police criminelle,
-e. à l'occasion de grandes manifestations,
-f. lors de rencontres importantes, notamment à l'occasion des conférences internationales.
-Art. 3
-Principe
-1
-Une demande d'aide ne peut être faite que lorsque le canton requérant ne peut à lui seul et par ses propres moyens
-maîtriser la situation à laquelle il est confronté.
-Art. 4
-Aide sur le territoire des cantons concordataires
-1
-Le gouvernement cantonal est l'autorité compétente pour requérir ou accorder l'aide concordataire.
-2
+Considérant que la collaboration intercantonale entre autorités de police et de poursuite pénale est fondamentale face aux phénomènes criminels qui dépassent les frontières cantonales,
 
-A moins que ses propres tâches prioritaires ne l'empêchent, la partie requise est tenue de mettre à disposition du canton
-qui en fait la demande les effectifs prévus par l'autorité concordataire.
-3
+Que, notamment, l'échange d'informations et les synergies entre polices romandes sont primordiales à cet égard,
 
-L'aide sur le territoire des cantons concordataires prime toute demande d'assistance présentée par d'autres cantons.
+Conviennent du présent concordat réglant la coopération en matière de police en Suisse romande (ci-après : le concordat)
 
-4
+__________
 
-Lorsqu'un canton est requis simultanément par plusieurs cantons concordataires, l'autorité concordataire décide des
-priorités ou d'une répartition adéquate des effectifs.
-Art. 5
-Avis aux cantons concordataires et aux autorités fédérales
-1
-Le canton qui requiert l'aide doit en informer les autres parties du concordat.
-2
+Toute désignation de personne, de statut, de fonction ou de profession utilisée dans le présent concordat s'applique indifféremment aux hommes et aux femmes
 
-Le Conseil fédéral sera également informé dans les cas mentionnés à l'article 2, lettres a, b et c.
+adoptent
 
-Art. 6
-Commandement
-1
-Le commandant de police du canton où se déroulent les opérations dirige les forces de police de son canton ainsi que
-celles dont il dispose dans le cadre de l'aide concordataire.
-2
+# Chapitre I Dispositions générales
 
-Un chef est désigné par les commandants des polices engagées dans des opérations s'étendant sur plusieurs cantons.
+###### Art. 1 Champ d'application
 
-Art. 7
-Statut juridique des forces de police extérieures au canton
-1
-Les forces de police extérieures au canton ont, au cours des opérations ordonnées, les mêmes attributions et les
-mêmes obligations que la police cantonale du canton requérant. Elles appliquent, dans l'exercice des activités inhérentes à
-leur charge, les prescriptions en vigueur dans le canton où se déroulent les opérations.
+<sup>1</sup> Sont parties au concordat les cantons de Suisse romande qui déclarent leur adhésion.
 
-133.91
-2
+<sup>2</sup> D'autres cantons peuvent également adhérer au présent concordat avec le consentement des gouvernements de tous les cantons partenaires.
 
-C-coopération romande en matière de police
+<sup>3</sup> Les cantons partenaires peuvent, dans la mesure où leur ordre juridique le permet, faire également appel à des polices municipales pour fournir l'entraide concordataire au canton requérant.
 
-En matière disciplinaire, elles sont soumises à la réglementation du canton auquel elles appartiennent.
+###### Art. 2 But
 
-Art. 8
-Responsabilité pour actes illicites
-1
-Lorsque, au cours de leur engagement, des forces de police extérieures au canton où se déroulent les opérations causent à
-celui-ci des dommages de manière illicite, intentionnellement ou par suite d'une négligence grave, le canton d'où elles
-proviennent en répond.
-2
+<sup>1</sup> Le concordat a pour but de garantir et de promouvoir la coopération entre polices pour :
 
-Le canton où se déroulent les opérations répond, conformément à l'ordre juridique qui le régit, des dommages causés à un
-tiers par les forces de police d'autres cantons au cours de leur engagement. Si les dommages ont été causés
-intentionnellement ou par suite d'une négligence grave, le canton où se déroulent les opérations, qui est responsable, peut
-faire valoir ses prétentions à l'égard des cantons d'où proviennent les forces de police en cause.
-3
+- a. l'entraide concordataire ;
+- b. l'échange de données de police judiciaire ;
+- c. la réalisation de synergies opérationnelles, techniques, scientifiques et logistiques ainsi que pour la formation y relative.
 
-Le canton où se déroulent les opérations et le tiers lésé n'ont pas d'action judiciaire directe contre des fonctionnaires de
-police d'autres cantons.
-4
+###### Art. 3 Autorité concordataire
 
-La responsabilité du fonctionnaire de police à l'égard du canton auquel il appartient relève du droit de ce canton.
+<sup>1</sup> Les Directrices et Directeurs compétents en matière de police forment l'autorité concordataire. Celle-ci se constitue elle-même.
 
-5
+<sup>2</sup> Les tâches et les attributions de l'autorité concordataire sont notamment :
 
-Les principes du Code des obligations Arégissant l'exclusion de la responsabilité en cas de faute de la personne lésée
-elle-même, la fixation du dommage, la détermination des dommages-intérêts et le paiement d'une indemnité à titre de
-réparation morale sont applicables par analogie lorsque des dommages sont causés au sens des 1er et 2e alinéas.
-Art. 9
-Responsabilité pour actes licites
-1
-Le canton où se déroulent les opérations répond, si l'ordre juridique qui le régit le prévoit et conformément à celui-ci des
-dommages résultant d'actes licites et causés à un tiers par les forces de police d'autres cantons au cours de leur engagement.
-Art. 10
-Accidents
-1
-Le canton d'où proviennent les forces de police fournit à ses hommes, pour les conséquences d'accidents survenus durant
-leur engagement dans un autre canton, les prestations auxquelles il est tenu en vertu de son propre droit.
-2
+- a. de promouvoir la coopération entre les polices et l'entraide au sens du présent concordat ;
+- b. de donner aux commandements de police les mandats nécessaires ;
+- c. de veiller au respect du présent concordat ;
+- d. d'arrêter le barème des frais causés par l'engagement des corps de police conformément à l'article 13 ;
+- e. d'examiner les litiges relatifs aux frais et aux demandes de dommages-intérêts et de soumettre aux cantons intéressés des propositions de règlement ;
+- f. de prendre connaissance du rapport d'engagement, qui doit lui parvenir au plus tard six mois après la fin de celui-ci.
 
-Le canton où se déroulent les opérations rembourse au canton qui lui a prêté assistance les prestations que celui-ci a dû
-fournir en vertu du 1er alinéa, dans la mesure où elles ne sont pas couvertes par un tiers.
-3
+# Chapitre II Entraide concordataire
 
-Si le canton auquel appartient un fonctionnaire de police victime d'un accident dans le canton où se déroulent les
-opérations doit verser à ce fonctionnaire son traitement pour une période d'incapacité de travail dépassant quatorze jours, le
-canton où le service a été accompli doit rembourser ce montant, dans la mesure où il n'est pas couvert par un tiers.
-Art. 11
-Dispositions d'ordre financier
-1
-Le coût des contrôles communs de police criminelle n'est pas facturé.
-2
+###### Art. 4 Principe
 
-Le coût de l'aide fournie en cas de catastrophe n'est facturé que si des tiers en répondent et dans la mesure où ils en
-répondent.
-3
+<sup>1</sup> Une demande d'entraide concordataire ne peut être faite que lorsque le canton requérant ne peut à lui seul et par ses propres moyens maîtriser la situation à laquelle il est confronté.
 
-Dans les autres cas, le canton où se déroulent les opérations doit rembourser au canton qui a fourni l'aide les frais
-occasionnés par le personnel engagé, les véhicules et le matériel; l'article 354 du Code pénal suisse demeure réservé.
-Art. 12
-Autorité concordataire
-1
-Les chefs des directions ou des départements compétents en matière de police Aforment l'autorité concordataire. Celle-ci
-se constitue elle-même.
-2
+###### Art. 5 Cas d'entraide concordataire
 
-Les tâches et les attributions de l'autorité concordataire sont les suivantes:
-a. elle assume, sur la base du présent concordat, la surveillance de la coopération et de l'entraide en matière de
-police et donne aux commandants de police les instructions nécessaires,
-b. elle encourage et contrôle la planification et la préparation des engagements communs,
-c. elle fixe les contingents de police et les équipements que les cantons signataires doivent mettre à disposition en
-vertu de l'article 4,
-d. elle arrête le barème des frais causés par l'engagement des corps de police (art. 10),
-e. elle examine les litiges relatifs aux frais et aux demandes de dommages-intérêts et soumet aux cantons
-intéressés des propositions de règlement.
+<sup>1</sup> Une demande d'entraide concordataire peut être faite dans les situations suivantes :
 
-Art. 13
-Durée du concordat, dénonciation
-1
-Le présent concordat est conclu pour une durée indéterminée.
-2
+- a. en cas de catastrophe ;
+- b. lors de crimes accompagnés de violence tels qu'actes de terrorisme, de piraterie aérienne, prises d'otages, cas graves de brigandage ;
+- c. en cas de troubles intérieurs ou de risques d'émeutes graves mettant en péril des personnes ou des biens ;
+- d. lorsqu'il s'agit d'organiser des contrôles communs de police judiciaire et des recherches de grande envergure ;
+- e. pour les premières investigations menées lors d'enquêtes de police judiciaire concernant des affaires graves, importantes et/ou complexes ;
+- f. à l'occasion de grandes manifestations ;
+- g. lors de rencontres importantes, notamment à l'occasion de conférences internationales ou de visites d'Etat.
 
-Un canton signataire peut le dénoncer, moyennant un préavis d'un an, pour la fin d'une année. Les autres cantons
-signataires décident s'il y a lieu de le maintenir en vigueur.
+###### Art. 6 Aide sur le territoire des cantons concordataires
 
-Conventions (ordre et sécurité)
+<sup>1</sup> Le gouvernement cantonal est l'autorité compétente pour requérir ou accorder l'entraide concordataire. En situation d'urgence, il peut déléguer cette compétence à la Directrice ou au Directeur cantonal compétent en matière de police.
 
-133.91
+<sup>2</sup> A moins que ses propres tâches prioritaires ne l'en empêchent, la partie requise est tenue de mettre à la disposition du canton qui en fait la demande les effectifs prévus par l'autorité concordataire.
 
-Art. 14
-Entrée en vigueur
-1
-Le concordat entre en vigueur dès que trois cantons au moins y auront adhéré et après approbation par le Conseil fédéral.
-2
+<sup>3</sup> L'entraide concordataire sur le territoire des cantons concordataires prime toute demande d'appui présentée par d'autres cantons.
 
-L'adhésion doit être communiquée aux gouvernements des cantons de Suisse romande.
+<sup>4</sup> Lorsqu'un canton est requis simultanément par plusieurs cantons concordataires, l'autorité concordataire décide des priorités ou d'une répartition adéquate des effectifs.
 
-Approbation par le Conseil fédéral : 27.2.1980.
+###### Art. 7 Avis aux cantons concordataires
 
-Tableau des modifications ( C-pol )
+<sup>1</sup> Le canton qui requiert l'entraide concordataire doit en informer les autres parties du concordat.
 
-133.91
+###### Art. 8 Commandement
 
-en vigueur
-Etat au 01.04.2004
+<sup>1</sup> Le commandant de police du canton où se déroulent les opérations dirige les forces de police de son canton ainsi que celles dont il dispose dans le cadre de l'entraide concordataire.
 
-Concordat réglant la coopération en matière de police en Suisse
-romande (C-pol)
-EMPL :
-22.02.1989 pm 1799
+<sup>2</sup> Un chef est désigné par les commandants des polices engagées dans des opérations s'étendant sur plusieurs cantons.
 
-du 10.10.1988
+###### Art. 9 Statut juridique des forces de police extérieures au canton
 
-(RA/FAO 1989 94)
+<sup>1</sup> Les forces de police extérieures au canton ont, au cours des opérations ordonnées, les mêmes attributions et les mêmes obligations que la police cantonale du canton requérant. Elles appliquent, dans l'exercice des activités inhérentes à leurs charges, les prescriptions en vigueur dans le canton où se déroulent les opérations.
 
-1er débat :
-22.02.1989 pm 1815
+<sup>2</sup> En matière administrative ou disciplinaire, elles sont soumises à la réglementation du canton auquel elles appartiennent.
 
-2ème débat :
-01.03.1989 pm 2125
+###### Art. 10 Responsabilité pour actes illicites
 
-ev le 19.05.1989
+<sup>1</sup> Lorsque, au cours de leur engagement, des forces de police extérieures au canton où se déroulent les opérations causent à celui-ci des dommages de manière illicite, intentionnellement ou par suite d'une négligence grave, le canton d'où elles proviennent en répond.
 
-(RA/FAO 1989 94)
+<sup>2</sup> Le canton où se déroulent les opérations répond, conformément à l'ordre juridique qui le régit, des dommages causés à un tiers par les forces de police d'autres cantons au cours de leur engagement. Si les dommages ont été causés intentionnellement ou par suite d'une négligence grave, le canton où se déroulent les opérations, qui est responsable, peut faire valoir ses prétentions à l'égard des cantons d'où proviennent les forces de police en cause.
 
-Tableau des commentaires (C-pol)
+<sup>3</sup> Le canton où se déroulent les opérations et le tiers lésé n'ont pas d'action judiciaire directe contre des membres de la police d'autres cantons.
 
-133.91
+<sup>4</sup> La responsabilité d'un membre de la police à l'égard du canton auquel il appartient relève du droit de ce canton.
 
-en vigueur
+<sup>5</sup> Les principes du code des obligations[^3] régissant l'exclusion de la responsabilité en cas de faute de la personne lésée elle-même, la fixation du dommage, la détermination des dommages-intérêts et le paiement d'une indemnité à titre de réparation morale sont applicables par analogie lorsque des dommages sont causés au sens des alinéas 1 et 2.
 
-lien vers acte en vigueur
+###### Art. 11 Responsabilité pour actes licites
 
-Concordat réglant la coopération en matière de police en Suisse romande (Cpol)
-du 10.10.1988
+<sup>1</sup> Le canton où se déroulent les opérations répond, si l'ordre juridique qui le régit le prévoit et conformément à celui-ci, des dommages résultant d'actes licites et causés à un tiers par les forces de police d'autres cantons au cours de leur engagement.
 
-Art. 8
+###### Art. 12 Accidents
 
-lien vers article
+<sup>1</sup> Le canton d'où proviennent les forces de police fournit à ses membres, pour les conséquences d'accidents survenus durant leur engagement dans un autre canton, les prestations auxquelles il est tenu en vertu de son propre droit.
 
-Comm. A :
+<sup>2</sup> Le canton où se déroulent les opérations rembourse au canton qui lui a assuré l'entraide concordataire les prestations que celui-ci a dû fournir en vertu de l'alinéa 1, dans la mesure où elles ne sont pas couvertes par un tiers.
 
-Art. 12
+<sup>3</sup> Si le canton auquel appartient un membre de la police victime d'un accident dans le canton où se déroulent les opérations doit verser à l'intéressé son traitement pour une période d'incapacité de travail dépassant 14 jours, le canton où le service a été accompli doit rembourser ce montant, dans la mesure où il n'est pas couvert par un tiers.
 
-Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+###### Art. 13 Dispositions d'ordre financier
 
-lien vers article
+<sup>1</sup> Le coût des contrôles communs de police judiciaire et des recherches de grande envergure n'est pas facturé.
 
-Comm. A :
+<sup>2</sup> Le coût des premières investigations menées lors d'enquêtes de police judiciaire concernant des affaires graves, importantes et/ou complexes est facturé conformément au barème des émoluments.
 
-Actuellement Département du territoire et de l’environnement
+<sup>3</sup> Le coût de l'entraide concordataire fournie en cas de catastrophe n'est facturé que si des tiers en répondent et dans la mesure où ils en répondent.
+
+<sup>4</sup> Dans les autres cas, le canton où se déroulent les opérations doit rembourser au canton qui a fourni l'appui les frais occasionnés par le personnel engagé, les véhicules et le matériel ; l'article 47 du code de procédure pénale suisse[^4] demeure réservé.
+
+<sup>5</sup> Le barème des frais est fixé par l'autorité concordataire.
+
+# Chapitre III Echange de données de police
+
+###### Art. 14 Banques de données communes
+
+<sup>1</sup> Aux fins d'élucider les infractions et d'identifier les auteurs ou des personnes inconnues, vivantes ou décédées ainsi que de rechercher des personnes disparues, les cantons échangent, au moyen de banques de données communes, les informations de police judiciaire concernant notamment les suspects de crimes ou de délits, les crimes et les délits, les traces matérielles, les données dentaires et l'imagerie
+
+<sup>2</sup> L'autorité concordataire définit les procédures, les compétences et les règles d'exploitation des banques de données communes.
+
+# Chapitre IV Synergies opérationnelles, techniques, scientifiques et logistiques
+
+###### Art. 15 Cadre et domaines des synergies
+
+<sup>1</sup> Le concordat constitue le cadre permanent pour l'encouragement et la réalisation de synergies propres à renforcer la lutte contre la criminalité et à assurer une économie des moyens.
+
+<sup>2</sup> Les synergies s'étendent aux domaines opérationnel, technique, scientifique et logistique ainsi qu'à la formation y relative. Leur réalisation ne peut être imposée à un canton partenaire.
+
+# Chapitre V Dispositions finales
+
+###### Art. 16 Durée du concordat, dénonciation
+
+<sup>1</sup> Le présent concordat est conclu pour une durée indéterminée.
+
+<sup>2</sup> Un canton partenaire peut le dénoncer, moyennant un préavis de trois ans, pour la fin d'une année. Les autres cantons partenaires décident s'il y a lieu de le maintenir en vigueur.
+
+###### Art. 17 Entrée en vigueur
+
+<sup>1</sup> Le concordat entre en vigueur dès que trois cantons au moins y auront adhéré.
+
+<sup>2</sup> L'adhésion doit être communiquée aux gouvernements des cantons de Suisse romande par l'intermédiaire du secrétariat de la Conférence latine des chefs des départements de justice et police (CLDJP).
+
+###### Art. 18 Abrogation
+
+<sup>1</sup> Dès l'entrée en vigueur du présent concordat, le concordat du 10 octobre 1988 réglant la coopération en matière de police en Suisse romande est abrogé.
+
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Convention du 05.03.2010 relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (BLV 111.21)
+[^3]: Code des obligations du 30 mars 1911, RS 220
+[^4]: Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
