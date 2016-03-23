@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Traité de Singapour du 27 mars 2006 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2014-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20140326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20140326-fr-pdf-a.pdf"
+version: "2016-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20160324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20160324-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Conclu à Singapour le 27 mars 2006
 Instrument de ratification déposé par la Suisse le 6 juillet 2007
 Entré en vigueur pour la Suisse le 16 mars 2009
 
-(Etat le 26 mars 2014)
+(Etat le 24 mars 2016)
 
 Liste des articles
 Art.
@@ -67,8 +67,8 @@ Marques auxquelles le traité est applicable
 Demande
 Mandataire; élection de domicile
 Date de dépôt
-Un seul enregistrement pour des produits ou des services relevant
-de plusieurs classes
+Un seul enregistrement pour des produits ou des services relevant de
+plusieurs classes
 Division de la demande et de l’enregistrement
 Communications
 Classement des produits ou des services
@@ -180,8 +180,9 @@ vertu de sa législation.
 2) [Genres de marques]
 a)
 
-Le présent Traité est applicable aux marques relatives à des produits (marques de produits) ou à des services (marques de services) ou à la fois à des
-produits et à des services.
+Le présent Traité est applicable aux marques relatives à des produits
+(marques de produits) ou à des services (marques de services) ou à la fois à
+des produits et à des services.
 
 b)
 
@@ -517,8 +518,8 @@ contractante pour le cas où la signature a trait à la renonciation à un enreg
 
 c)
 
-Nonobstant le sous-al. b), une Partie contractante peut exiger que des preuves soient fournies à l’office dans le cas où celui-ci peut raisonnablement
-douter de l’authenticité d’une signature d’une communication sur papier.
+Nonobstant le sous-al. b), une Partie contractante peut exiger que des
+preuves soient fournies à l’office dans le cas où celui-ci peut raisonnablement douter de l’authenticité d’une signature d’une communication sur papier.
 
 4) [Communications déposées sous forme électronique ou par des moyens de
 transmission électroniques] Lorsqu’une Partie contractante autorise le dépôt des
@@ -537,13 +538,13 @@ Art. 9
 Classement des produits ou des services
 
 1) [Indication des produits ou des services] Chaque enregistrement et toute publication effectués par un office au sujet d’une demande ou d’un enregistrement et portant indication de produits ou de services mentionnent ces produits ou ces services
-par leurs noms, groupés selon les classes de la classification de Nice, chaque groupe
 9
 
 0.232.112.11
 
 Propriété industrielle
 
+par leurs noms, groupés selon les classes de la classification de Nice, chaque groupe
 de produits ou de services étant précédé du numéro de la classe de cette classification à laquelle il appartient et étant présenté dans l’ordre des classes de ladite classification.
 2) [Produits ou services de la même classe ou de classes différentes]
 a)
@@ -615,8 +616,7 @@ Changement de titulaire
 1) [Changement de titulaire de l’enregistrement]
 a)
 
-En cas de changement quant à la personne du titulaire, chaque Partie
-contractante accepte que la requête en inscription du changement par l’office
+En cas de changement quant à la personne du titulaire, chaque Partie contractante accepte que la requête en inscription du changement par l’office
 dans son registre des marques soit présentée par le titulaire ou la personne
 qui est devenue propriétaire (ci-après dénommée «nouveau propriétaire»)
 dans une communication indiquant le numéro de l’enregistrement visé et le
@@ -635,15 +635,15 @@ iii) un certificat de cession non certifié conforme, établi conformément aux
 prescriptions du règlement d’exécution quant à la forme et au contenu
 et signé par le titulaire et le nouveau propriétaire;
 iv) un document de cession non certifié conforme, établi conformément
-aux prescriptions du règlement d’exécution quant à la forme et au
-contenu et signé à la fois par le titulaire et le nouveau propriétaire.
+aux prescriptions du règlement d’exécution quant à la forme et au contenu et signé à la fois par le titulaire et le nouveau propriétaire.
 
 c)
 
 Lorsque le changement de titulaire résulte d’une fusion, toute Partie contractante peut exiger que la requête l’indique et qu’elle soit accompagnée d’une
-copie d’un document émanant de l’autorité compétente et apportant la preuve de cette fusion, telle que la copie d’un extrait de registre du commerce, et
-que cette copie soit certifiée conforme à l’original par l’autorité qui a établi
-le document ou par un officier public ou toute autre autorité publique compétente.
+copie d’un document émanant de l’autorité compétente et apportant la
+preuve de cette fusion, telle que la copie d’un extrait de registre du commerce, et que cette copie soit certifiée conforme à l’original par l’autorité qui
+a établi le document ou par un officier public ou toute autre autorité publique
+compétente.
 
 d)
 
@@ -764,8 +764,8 @@ l’erreur et la rectification demandée soient les mêmes pour chaque enregistr
 
 2) [Rectification d’une erreur relative à une demande] L’al. 1) est applicable mutatis
 mutandis lorsque l’erreur concerne une ou plusieurs demandes ou à la fois une ou
-plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant ou de
-son mandataire, la requête doit permettre d’identifier cette demande d’une autre
+plusieurs demandes et un ou plusieurs enregistrements; toutefois, lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du déposant ou
+de son mandataire, la requête doit permettre d’identifier cette demande d’une autre
 manière conformément aux prescriptions du règlement d’exécution.
 3) [Interdiction d’autres conditions] Aucune Partie contractante ne peut exiger que
 soient remplies des conditions autres que celles qui sont énoncées aux al. 1) et 2) et
@@ -802,8 +802,8 @@ est issu l’enregistrement en question ou la date de l’enregistrement en
 question;
 v) si le titulaire a un mandataire, le nom et l’adresse de celui-ci;
 vi) lorsque le titulaire a fait élection de domicile, le domicile élu;
-vii) lorsque la Partie contractante permet que le renouvellement d’un enregistrement soit effectué seulement pour certains des produits ou services inscrits dans le registre des marques et qu’un tel renouvellement est
-demandé, les noms des produits ou services inscrits au registre pour
+vii) lorsque la Partie contractante permet que le renouvellement d’un enregistrement soit effectué seulement pour certains des produits ou services inscrits dans le registre des marques et qu’un tel renouvellement
+est demandé, les noms des produits ou services inscrits au registre pour
 lesquels le renouvellement est demandé ou les noms des produits ou
 services inscrits au registre pour lesquels le renouvellement n’est pas
 demandé, groupés selon les classes de la classification de Nice, chaque
@@ -869,9 +869,8 @@ requête à cet effet est présentée à l’office avant l’expiration du dél
 2) [Mesures de sursis après l’expiration d’un délai] Lorsque le déposant, le titulaire
 ou une autre personne intéressée n’a pas observé un délai («le délai considéré»)
 imparti pour l’accomplissement d’un acte dans une procédure devant l’office d’une
-Partie contractante à l’égard d’une demande ou d’un enregistrement, la Partie
-contractante prévoit une ou plusieurs des mesures de sursis ci-après, conformément
-aux conditions prescrites dans le règlement d’exécution, si une requête à cet effet est
+Partie contractante à l’égard d’une demande ou d’un enregistrement, la Partie contractante prévoit une ou plusieurs des mesures de sursis ci-après, conformément aux
+conditions prescrites dans le règlement d’exécution, si une requête à cet effet est
 présentée à l’office:
 i)
 
@@ -883,15 +882,13 @@ ii)
 la poursuite de la procédure à l’égard de la demande ou de l’enregistrement;
 
 iii) le rétablissement des droits du déposant, du titulaire ou de l’autre personne
-intéressée à l’égard de la demande ou de l’enregistrement, si l’office consta15
+intéressée à l’égard de la demande ou de l’enregistrement, si l’office cons15
 
 0.232.112.11
 
 Propriété industrielle
 
-te que l’inobservation du délai considéré a eu lieu bien que toute la diligence
-requise en l’espèce ait été exercée ou, au choix de la Partie contractante, que
-l’inobservation n’était pas intentionnelle.
+tate que l’inobservation du délai considéré a eu lieu bien que toute la diligence requise en l’espèce ait été exercée ou, au choix de la Partie contractante, que l’inobservation n’était pas intentionnelle.
 3) [Exceptions] Aucune Partie contractante n’est tenue de prévoir l’une quelconque
 des mesures de sursis visées à l’al. 2) dans le cas des exceptions prescrites dans le
 règlement d’exécution.
@@ -910,7 +907,9 @@ Art. 16
 
 Marques de services
 
-Toute Partie contractante enregistre les marques de services et applique à ces marques les dispositions de la Convention de Paris qui concernent les marques de produits.
+Toute Partie contractante enregistre les marques de services et applique à ces
+marques les dispositions de la Convention de Paris qui concernent les marques de
+produits.
 Art. 17
 
 Requête en inscription d’une licence
@@ -932,14 +931,15 @@ d’exécution.
 d’une licence, une taxe soit payée à l’office.
 3) [Requête unique se rapportant à plusieurs enregistrements] Une requête unique
 est suffisante même lorsque la licence se rapporte à plusieurs enregistrements, à
-condition que les numéros de tous les enregistrements soient indiqués dans la requête, que le titulaire et le preneur de licence soient les mêmes pour tous les enregistrements et que la portée de la licence soit indiquée dans la requête, conformément au
-règlement d’exécution, en ce qui concerne tous les enregistrements.
+condition que les numéros de tous les enregistrements soient indiqués dans la requête, que le titulaire et le preneur de licence soient les mêmes pour tous les enregistrements et que la portée de la licence soit indiquée dans la requête, conformément
+au règlement d’exécution, en ce qui concerne tous les enregistrements.
 4) [Interdiction d’autres conditions]
 a)
 
 16
 
-Aucune Partie contractante ne peut exiger que des conditions autres que celles qui sont énoncées aux al. 1) à 3) et à l’art. 8 soient remplies en ce qui
+Aucune Partie contractante ne peut exiger que des conditions autres que
+celles qui sont énoncées aux al. 1) à 3) et à l’art. 8 soient remplies en ce qui
 
 Droit des marques. Tr. de Singapour
 
@@ -953,7 +953,8 @@ ii) la remise du contrat de licence ou d’une traduction de celui-ci;
 iii) l’indication des modalités financières du contrat de licence.
 b)
 
-Le sous-al. a) est sans préjudice des obligations existant en vertu de la législation d’une Partie contractante en ce qui concerne la divulgation d’informations à d’autres fins que l’inscription de la licence au registre des marques.
+Le sous-al. a) est sans préjudice des obligations existant en vertu de la législation d’une Partie contractante en ce qui concerne la divulgation d’informations à d’autres fins que l’inscription de la licence au registre des
+marques.
 
 5) [Preuves] Toute Partie contractante peut exiger que des preuves soient fournies à
 l’office lorsque l’office peut raisonnablement douter de la véracité d’une indication
@@ -1000,9 +1001,10 @@ l’objet de la licence.
 
 Propriété industrielle
 
-3) [Usage d’une marque lorsque la licence n’est pas inscrite] Une Partie contractante ne peut pas exiger l’inscription d’une licence comme condition pour que l’usage
-d’une marque par un preneur de licence soit réputé constituer un usage par le titulaire dans le cadre de procédures relatives à l’acquisition, au maintien en vigueur et à la
-défense des marques.
+3) [Usage d’une marque lorsque la licence n’est pas inscrite] Une Partie contractante ne peut pas exiger l’inscription d’une licence comme condition pour que
+l’usage d’une marque par un preneur de licence soit réputé constituer un usage par le
+titulaire dans le cadre de procédures relatives à l’acquisition, au maintien en vigueur
+et à la défense des marques.
 Art. 20
 
 Indication de la licence
@@ -1038,7 +1040,8 @@ iii) à toutes conditions, questions ou procédures d’ordre administratif.
 
 b)
 
-Le règlement d’exécution contient aussi des formulaires internationaux types.
+Le règlement d’exécution contient aussi des formulaires internationaux
+types.
 
 2) [Modification du règlement d’exécution] Sous réserve de l’al. 3), toute modification du règlement d’exécution requiert les trois quarts des votes exprimés.
 3) [Exigence de l’unanimité]
@@ -1056,8 +1059,7 @@ de supprimer des règles visées au sous-al. a) doit être adoptée à l’unani
 
 c)
 
-Pour déterminer s’il y a unanimité, seuls les votes exprimés sont pris en
-considération. L’abstention n’est pas considérée comme un vote.
+Pour déterminer s’il y a unanimité, seuls les votes exprimés sont pris en considération. L’abstention n’est pas considérée comme un vote.
 
 Droit des marques. Tr. de Singapour
 
@@ -1198,8 +1200,7 @@ Droit des marques. Tr. de Singapour
 
 0.232.112.11
 
-gouvernementales internationales et nationales sur la préparation de ces
-conférences.
+gouvernementales internationales et nationales sur la préparation de ces conférences.
 c)
 
 Le Directeur général et les personnes désignées par le Directeur général
@@ -1285,10 +1286,9 @@ Application du TLT de 1994 et du présent Traité
 1) [Relations entre les Parties contractantes à la fois du présent Traité et du TLT de
 1994] Seul le présent Traité s’applique dans les relations mutuelles entre les Parties
 contractantes à la fois du présent Traité et du TLT de 1994.
-2) [Relations entre les Parties contractantes du présent Traité et les Parties contractantes du TLT de 1994 qui ne sont pas parties au présent Traité] Toute Partie
-contractante à la fois du présent Traité et du TLT de 1994 continue d’appliquer le
-TLT de 1994 dans ses relations avec les Parties contractantes du TLT de 1994 qui ne
-sont pas parties au présent Traité.
+2) [Relations entre les Parties contractantes du présent Traité et les Parties contractantes du TLT de 1994 qui ne sont pas parties au présent Traité] Toute Partie contractante à la fois du présent Traité et du TLT de 1994 continue d’appliquer le TLT
+de 1994 dans ses relations avec les Parties contractantes du TLT de 1994 qui ne sont
+pas parties au présent Traité.
 Art. 28
 
 Entrée en vigueur; date de prise d’effet des ratifications et adhésions
@@ -1358,7 +1358,8 @@ Langues du traité; signature
 1) [Textes originaux; textes officiels]
 a)
 
-Le présent Traité est signé en un seul exemplaire original en langues française, anglaise, arabe, chinoise, espagnole et russe, tous ces textes faisant également foi.
+Le présent Traité est signé en un seul exemplaire original en langues française, anglaise, arabe, chinoise, espagnole et russe, tous ces textes faisant
+également foi.
 23
 
 0.232.112.11
@@ -1408,8 +1409,8 @@ Règle 10
 Expressions abrégées
 Indication du nom et de l’adresse
 Précisions relatives à la demande générales
-Précisions relatives à la constitution d’un mandataire et à l’élection
-de domicile
+Précisions relatives à la constitution d’un mandataire et à l’élection de
+domicile
 Précisions relatives à la date de dépôt
 Précisions relatives aux communications
 Moyens d’identifier une demande en l’absence de son numéro
@@ -1446,12 +1447,12 @@ Requête en inscription de changements de noms ou d’adresses
 Requête en inscription d’un changement de titulaire en ce qui
 concerne des enregistrements de marques ou des demandes
 d’enregistrement de marques
-Certificat de cession en ce qui concerne des enregistrements
-de marques ou des demandes d’enregistrement de marques
+Certificat de cession en ce qui concerne des enregistrements de
+marques ou des demandes d’enregistrement de marques
 Document de cession en ce qui concerne des enregistrements
 de marques ou des demandes d’enregistrement de marques
-Requête en rectification d’erreurs dans des enregistrements
-de marques ou des demandes d’enregistrement de marques
+Requête en rectification d’erreurs dans des enregistrements de
+marques ou des demandes d’enregistrement de marques
 Requête en renouvellement d’un enregistrement
 Requête en inscription d’une licence
 Déclaration de licence
@@ -1464,14 +1465,16 @@ Expressions abrégées
 i)
 
 on entend par «traité» le Traité de Singapour sur le droit des marques;
+
+ii)
+
+le mot «article» renvoie à l’article indiqué du traité;
+
 25
 
 0.232.112.11
-ii)
 
 Propriété industrielle
-
-le mot «article» renvoie à l’article indiqué du traité;
 
 iii) on entend par «licence exclusive» une licence qui n’est concédée qu’à un
 seul preneur de licence et qui interdit au titulaire d’utiliser la marque et de
@@ -1495,7 +1498,8 @@ a)
 Lorsque le nom d’une personne doit être indiqué, toute Partie contractante
 peut exiger,
 i) dans le cas d’une personne physique, que le nom à indiquer soit le nom
-de famille ou le nom principal et le ou les prénoms ou noms secondaires de cette personne ou que le nom à indiquer soit, lorsque cette personne le préfère, le ou les noms utilisés habituellement par elle;
+de famille ou le nom principal et le ou les prénoms ou noms secondaires de cette personne ou que le nom à indiquer soit, lorsque cette
+personne le préfère, le ou les noms utilisés habituellement par elle;
 ii) dans le cas d’une personne morale, que le nom à indiquer soit la dénomination officielle complète de cette personne.
 
 b)
@@ -1506,20 +1510,17 @@ Partie contractante accepte que soit indiqué le nom que ce cabinet d’avocats
 ou ce cabinet de conseils utilise habituellement.
 
 2) [Adresse]
-
-26
-
 a)
 
-Lorsque l’adresse d’une personne doit être indiquée, toute Partie contractante peut exiger que l’adresse soit indiquée de la façon habituellement requise
-pour une distribution postale rapide à l’adresse en question et, en tout cas,
-comprenne toutes les unités administratives pertinentes jusque et y compris
-le numéro de la maison ou du bâtiment, s’il y en a un.
+Lorsque l’adresse d’une personne doit être indiquée, toute Partie contractante peut exiger que l’adresse soit indiquée de la façon habituellement requise pour une distribution postale rapide à l’adresse en question et, en tout
+cas, comprenne toutes les unités administratives pertinentes jusque et y
+compris le numéro de la maison ou du bâtiment, s’il y en a un.
 
 b)
 
 Lorsqu’une communication adressée à l’office d’une Partie contractante est
-faite au nom de plusieurs personnes ayant des adresses différentes, cette Partie contractante peut exiger que la communication indique une adresse unique en tant qu’adresse pour la correspondance.
+faite au nom de plusieurs personnes ayant des adresses différentes, cette Partie contractante peut exiger que la communication indique une adresse
+unique en tant qu’adresse pour la correspondance.
 
 c)
 
@@ -1530,12 +1531,14 @@ d)
 
 Les sous-al. a) et c) sont applicables mutatis mutandis au domicile élu.
 
+3) [Autres moyens d’identification] Toute Partie contractante peut exiger qu’une
+communication adressée à l’office comporte le numéro ou tout autre moyen
+26
+
 Droit des marques. Tr. de Singapour
 
 0.232.112.11
 
-3) [Autres moyens d’identification] Toute Partie contractante peut exiger qu’une
-communication adressée à l’office comporte le numéro ou tout autre moyen
 d’identification, le cas échéant, sous lequel ou par lequel le déposant, le titulaire, le
 mandataire ou toute personne intéressée est enregistré auprès de l’office. Aucune
 Partie contractante ne peut refuser une communication au motif que cette condition
@@ -1566,17 +1569,24 @@ ne contient pas de déclaration indiquant que le déposant souhaite que la
 marque soit enregistrée et publiée dans les caractères standard utilisés
 par l’office de ladite Partie contractante;
 ii) d’une reproduction de la marque en noir et blanc lorsque la demande
-contient une déclaration indiquant que le déposant souhaite que la marque soit enregistrée et publiée dans les caractères standard utilisés par
-l’office de cette Partie contractante.
+contient une déclaration indiquant que le déposant souhaite que la
+marque soit enregistrée et publiée dans les caractères standard utilisés
+par l’office de cette Partie contractante.
 
 b)
 
 Lorsque la demande contient une déclaration indiquant que le déposant souhaite revendiquer la couleur comme élément distinctif de la marque, une
-Partie contractante ne peut pas exiger plus de cinq reproductions de la marque en noir et blanc et cinq reproductions de la marque en couleur.
+Partie contractante ne peut pas exiger plus de cinq reproductions de la
+marque en noir et blanc et cinq reproductions de la marque en couleur.
 
 4) [Marque tridimensionnelle]
+a)
 
 4
+
+Lorsque la demande contient une déclaration indiquant que la marque est
+une marque tridimensionnelle, la reproduction de la marque doit consister en
+une reproduction graphique ou photographique en deux dimensions.
 
 Mise à jour selon la mod. adoptée par l’Assemblée du Tr. de Singapour
 le 29 sept. 2010, en vigueur depuis le 1er nov. 2011 (RO 2014 1365).
@@ -1586,12 +1596,6 @@ le 29 sept. 2010, en vigueur depuis le 1er nov. 2011 (RO 2014 1365).
 0.232.112.11
 
 Propriété industrielle
-
-a)
-
-Lorsque la demande contient une déclaration indiquant que la marque est
-une marque tridimensionnelle, la reproduction de la marque doit consister en
-une reproduction graphique ou photographique en deux dimensions.
 
 b)
 
@@ -1645,14 +1649,15 @@ avec les services soit fournie. L’office peut en outre exiger que la ou les co
 soient indiquées au moyen d’un code de couleurs reconnu choisi par le déposant et
 accepté par l’office.
 (8) [Marque de position] Lorsque la demande contient une déclaration indiquant
-que la marque est une marque de position, la reproduction de la marque doit consis28
+que la marque est une marque de position, la reproduction de la marque doit consister en une seule vue de la marque montrant sa position sur le produit. L’office peut
+exiger que les éléments dont la protection n’est pas revendiquée soient indiqués.
+
+28
 
 Droit des marques. Tr. de Singapour
 
 0.232.112.11
 
-ter en une seule vue de la marque montrant sa position sur le produit. L’office peut
-exiger que les éléments dont la protection n’est pas revendiquée soient indiqués.
 L’office peut également exiger une description expliquant la position de la marque
 par rapport au produit.
 (9) [Marque sonore] Lorsque la demande contient une déclaration indiquant que la
@@ -1662,7 +1667,8 @@ constituant la marque, en un enregistrement analogique ou numérique du son ou e
 toute combinaison de ces éléments.
 10) [Marque autre qu’une marque sonore consistant en un signe non visible] Lorsque la demande contient une déclaration indiquant que la marque autre qu’une
 marque sonore consiste en un signe non visible, une Partie contractante peut exiger
-une ou plusieurs représentations de cette marque, une indication du type de la marque et des précisions sur celle-ci, selon ce que prévoit la législation de la Partie
+une ou plusieurs représentations de cette marque, une indication du type de la
+marque et des précisions sur celle-ci, selon ce que prévoit la législation de la Partie
 contractante.
 11) [Translittération de la marque] Aux fins de l’art. 3.1)a)xiii), lorsque la marque
 se compose, en tout ou en partie, de caractères autres que les caractères utilisés par
@@ -1690,13 +1696,15 @@ indiqué, comme étant son adresse, une adresse sur le territoire de la Partie c
 3) [Délai] Le délai visé à l’art. 4.3)d) est calculé à compter de la date de réception
 de la communication visée dans cet article par l’office de la Partie contractante
 intéressée et n’est pas inférieur à un mois lorsque l’adresse de la personne au nom de
+laquelle cette communication est faite se situe sur le territoire de cette Partie contrac-
+
 29
 
 0.232.112.11
 
 Propriété industrielle
 
-laquelle cette communication est faite se situe sur le territoire de cette Partie contractante et à deux mois lorsque cette adresse se situe hors du territoire de cette Partie
+tante et à deux mois lorsque cette adresse se situe hors du territoire de cette Partie
 contractante.
 Règle 5
 
@@ -1795,8 +1803,7 @@ une agence ou un bureau subsidiaire de cet office,
 
 ii)
 
-un office national agissant pour le compte de l’office de la Partie contractante, lorsque la Partie contractante est une organisation intergouvernementale
-visée à l’art. 26.1)ii),
+un office national agissant pour le compte de l’office de la Partie contractante, lorsque la Partie contractante est une organisation intergouvernementale visée à l’art. 26.1)ii),
 
 iii) un service postal officiel,
 iv) une entreprise d’acheminement du courrier ou un organisme indiqués par la
@@ -1934,18 +1941,20 @@ vii) pour la remise d’une déclaration qui, conformément à la législation d
 Partie contractante, peut fixer une nouvelle date de dépôt pour une demande
 en instance, et
 viii) pour la correction ou l’adjonction d’une revendication de priorité.
-Règle 10
-
-Conditions relatives à la requête en inscription d’une licence
-ou en modification ou radiation de l’inscription d’une licence
-
-1) [Contenu de la requête]
 
 33
 
 0.232.112.11
+Règle 10
 
 Propriété industrielle
+
+Conditions relatives à la requête en inscription d’une licence ou en
+modification ou radiation de l’inscription d’une licence
+
+1) [Contenu de la requête]
+
+34
 
 a)
 
@@ -1965,8 +1974,7 @@ forme juridique de cette personne morale ainsi que l’État et, le cas
 échéant, la division territoriale de cet État, dont la législation a servi de
 cadre à la constitution de ladite personne morale;
 ix) le numéro d’enregistrement de la marque qui fait l’objet de la licence;
-x) les noms des produits ou des services pour lesquels la licence est
-concédée, groupés selon les classes de la classification de Nice, chaque
+x) les noms des produits ou des services pour lesquels la licence est concédée, groupés selon les classes de la classification de Nice, chaque
 groupe de produits ou de services étant précédé du numéro de la classe
 de cette classification à laquelle il appartient et étant présenté dans
 l’ordre des classes de ladite classification;
@@ -1983,24 +1991,19 @@ i) les indications mentionnées aux points i) à ix) du sous-al. a),
 ii) si la modification ou la radiation concerne l’une des indications ou l’un
 des éléments mentionnés au sous-al. a), la nature et la portée de la modification ou radiation dont l’inscription est demandée.
 
+Droit des marques. Tr. de Singapour
+
+0.232.112.11
+
 2) [Documents à l’appui de l’inscription d’une licence]
 a)
-
-34
 
 Une Partie contractante peut exiger que la requête en inscription d’une licence soit accompagnée, au choix du requérant, de l’un des éléments suivants:
 i) un extrait du contrat de licence indiquant les parties et les droits concédés, certifié conforme à l’original par un officier public ou toute autre
 autorité publique compétente, ou
-
-Droit des marques. Tr. de Singapour
-
-ii)
+ii) une déclaration de licence non certifiée conforme, dont le contenu correspond au formulaire de déclaration de licence qui figure dans le présent règlement d’exécution, et signée à la fois par le titulaire et le preneur de licence.
 
 b)
-
-0.232.112.11
-
-une déclaration de licence non certifiée conforme, dont le contenu correspond au formulaire de déclaration de licence qui figure dans le présent règlement d’exécution, et signée à la fois par le titulaire et le preneur de licence.
 
 Toute Partie contractante peut exiger qu’un cotitulaire qui n’est pas partie au
 contrat de licence consente expressément à la licence dans un document signé par lui.
@@ -2033,8 +2036,9 @@ ou
 
 ii)
 
-une déclaration de radiation de licence non certifiée conforme, dont le
-contenu correspond à celui du formulaire de déclaration de radiation de licence prévu dans le présent règlement d’exécution, signée à la fois par le titulaire et le preneur de licence.
+une déclaration de radiation de licence non certifiée conforme, dont le contenu correspond à celui du formulaire de déclaration de radiation de licence
+prévu dans le présent règlement d’exécution, signée à la fois par le titulaire
+et le preneur de licence.
 
 35
 
@@ -2697,8 +2701,8 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 Droit des marques. Tr. de Singapour
 
 0.232.112.11
-
 (Formulaire no 2, page 3)
+
 6.
 
 Signature ou sceau
@@ -3015,7 +3019,8 @@ feuille supplémentaire, séparément pour chaque demande ou
 enregistrement, si le changement concerne la totalité des produits ou
 des services ou uniquement quelques-uns d’entre eux. Pour les
 demandes ou les enregistrements dans lesquels uniquement quelques
-produits ou services sont concernés par le changement, procéder comme pour le point 3.2.
+produits ou services sont concernés par le changement, procéder
+comme pour le point 3.2.
 
 4.
 
@@ -3466,9 +3471,9 @@ Cessionnaire(s)
 
 5.1
 
-Si le cessionnaire est une personne physique,
-a) nom de famille ou nom principal de cette personne:50
-b) prénom(s) ou nom(s) secondaire(s) de cette personne:50
+Si le cessionnaire est une personne physique,50
+a) nom de famille ou nom principal de cette personne:51
+b) prénom(s) ou nom(s) secondaire(s) de cette personne:51
 
 5.2
 
@@ -3479,10 +3484,12 @@ Si le cessionnaire est une personne morale, dénomination officielle complète d
 Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
 trait le présent certificat ou qui sont inscrits en ce qui concerne les enregistrements sur
 lesquels porte ledit certificat.
+Fussnotentext
 Les noms à indiquer sous a) et b) sont soit les noms complets du cessionnaire soit les
 noms utilisés habituellement par celui-ci.
 
 50
+51
 
 58
 
@@ -3583,7 +3590,7 @@ Numéros des enregistrements:
 
 2.2
 
-Numéros des demandes:51
+Numéros des demandes:52
 
 2.3
 
@@ -3608,7 +3615,7 @@ des produits ou des services énumérés dans cette demande ou cet
 enregistrement sont concernés par la cession et indiquer les produits ou
 services qui sont concernés par la cession:
 
-51
+52
 
 60
 
@@ -3643,8 +3650,8 @@ Cédant(s)
 4.1
 
 Si le cédant est une personne physique,
-a) nom de famille ou nom principal de cette personne:52
-b) prénom(s) ou nom(s) secondaire(s) de cette personne:52
+a) nom de famille ou nom principal de cette personne:53
+b) prénom(s) ou nom(s) secondaire(s) de cette personne:53
 
 4.2
 
@@ -3675,14 +3682,14 @@ Cessionnaire(s)
 5.1
 
 Si le cessionnaire est une personne physique,
-a) nom de famille ou nom principal de cette personne:53
-b) prénom(s) ou nom(s) secondaire(s) de cette personne:53
+a) nom de famille ou nom principal de cette personne:54
+b) prénom(s) ou nom(s) secondaire(s) de cette personne:54
 
 5.2
 
 Si le cessionnaire est une personne morale, dénomination officielle complète de cette personne:
 
-52
+53
 
 Les noms à indiquer sous a) et b) sont ceux qui figuraient dans les demandes auxquelles a
 trait le présent document ou qui sont inscrits en ce qui concerne les enregistrements sur
@@ -3690,7 +3697,7 @@ lesquels porte ledit document.
 Les noms à indiquer sous a) et b) sont soit les noms complets du cessionnaire soit les
 noms utilisés habituellement par celui-ci.
 
-53
+54
 
 61
 
@@ -3870,7 +3877,7 @@ dans des enregistrements de marques ou des demandes d’enregistrement de marque
 présentée à l’office de _____________
 Réservé à l’office
 
-Numéro de référence du titulaire ou du déposant:54 ____________________
+Numéro de référence du titulaire ou du déposant:55 ____________________
 Numéro de référence du mandataire:45 ______________________________
 
 1.
@@ -3890,16 +3897,15 @@ Numéros des enregistrements:
 
 2.2
 
-Numéros des demandes:55
+Numéros des demandes:56
 
 2.3
 
  Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
 
-(Formulaire no 7, page 2)
-54
 55
+56
 
 Le numéro de référence attribué par le titulaire ou le déposant ou le numéro de référence
 attribué par le mandataire à la présente requête peuvent être indiqués ici.
@@ -3917,6 +3923,7 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 
 Propriété industrielle
 
+(Formulaire no 7, page 2)
 3.
 
 Titulaire(s) ou déposant(s)
@@ -3924,8 +3931,8 @@ Titulaire(s) ou déposant(s)
 3.1
 
 Si le titulaire ou le déposant est une personne physique,
-a) nom de famille ou nom principal de cette personne:56
-b) prénom(s) ou nom(s) secondaire(s) de cette personne:56
+a) nom de famille ou nom principal de cette personne:57
+b) prénom(s) ou nom(s) secondaire(s) de cette personne:57
 
 3.2
 
@@ -3968,16 +3975,15 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 4.3
 
-Numéro d’ordre du pouvoir:57
+Numéro d’ordre du pouvoir:58
 
 5.
 
 Domicile élu
 
-(Formulaire no 7, page 3)
-56
-
 57
+
+58
 
 66
 
@@ -3990,6 +3996,9 @@ mandataire.
 
 Droit des marques. Tr. de Singapour
 
+0.232.112.11
+(Formulaire no 7, page 3)
+
 6.
 
 Indication des erreurs et des rectifications
@@ -3997,10 +4006,8 @@ Indication des erreurs et des rectifications
 6.1
 
 Eléments à corriger:
-
-0.232.112.11
-
 Eléments après rectification:
+
 6.2
 
  Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
@@ -4067,7 +4074,7 @@ Requête en renouvellement d’un enregistrement
 présentée à l’office de _____________
 Réservé à l’office
 
-Numéro de référence du titulaire:58
+Numéro de référence du titulaire:59
 Numéro de référence du mandataire:49
 
 1.
@@ -4096,7 +4103,7 @@ Titulaire(s)
 3.1
 
 Si le titulaire est une personne physique,
-a) nom de famille ou nom principal de cette personne:59
+a) nom de famille ou nom principal de cette personne:60
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:50
 
 3.2
@@ -4115,8 +4122,8 @@ Numéro(s) de télécopieur:
 
 Adresse électronique:
 
-58
 59
+60
 
 68
 
@@ -4128,8 +4135,8 @@ l’enregistrement sur lequel porte la présente requête.
 Droit des marques. Tr. de Singapour
 
 0.232.112.11
-
 (Formulaire no 8, page 2)
+
 3.4
 
  Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
@@ -4157,7 +4164,7 @@ Numéro(s) de télécopieur:
 Adresse électronique:
 4.3
 
-Numéro d’ordre du pouvoir:60
+Numéro d’ordre du pouvoir:61
 
 5.
 
@@ -4165,7 +4172,7 @@ Domicile élu du titulaire
 
 6.
 
-Produits ou services61
+Produits ou services62
 
 6.1
 
@@ -4175,23 +4182,23 @@ couverts par l’enregistrement.
 6.2
 
  Le renouvellement est demandé uniquement pour les produits ou les
-services ci-après couverts par l’enregistrement:62
+services ci-après couverts par l’enregistrement:63
 
 6.3
 
  Le renouvellement est demandé pour tous les produits ou services
-couverts par l’enregistrement sauf:63
+couverts par l’enregistrement sauf:64
 
 6.4
 
  Cocher cette case si la place prévue ci-dessus est insuffisante et utiliser
 une feuille supplémentaire.
 
-60
 61
 62
-
 63
+
+64
 
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou du mandataire.
@@ -4216,7 +4223,7 @@ Propriété industrielle
 7.
 
 Personne, autre que le titulaire ou le mandataire du titulaire,
-qui dépose la présente requête en renouvellement64
+qui dépose la présente requête en renouvellement65
  Cocher cette case si la présente requête en renouvellement est déposée
 par une personne autre que le titulaire ou le mandataire du titulaire.
 
@@ -4274,7 +4281,7 @@ Date de signature ou d’apposition du sceau:
 
 Signature ou sceau:
 
-64
+65
 
 70
 
@@ -4288,8 +4295,8 @@ le mandataire du titulaire.
 Droit des marques. Tr. de Singapour
 
 0.232.112.11
-
 (Formulaire no 8, page 4, suite)
+
 9.
 
 Taxe
@@ -4323,7 +4330,7 @@ d’enregistrement,
 présentée à l’office de _____________
 Réservé à l’office
 
-Référence du titulaire/déposant ou du preneur de licence:65 ______________
+Référence du titulaire/déposant ou du preneur de licence:66 ______________
 Référence du mandataire du titulaire/déposant: ________________________
 Référence du mandataire du preneur de licence:56 ______________________
 
@@ -4355,12 +4362,12 @@ Titulaire(s)/déposant(s)
 3.1
 
 Si le titulaire/déposant est une personne physique,
-a) nom de famille ou nom principal de cette personne:66
+a) nom de famille ou nom principal de cette personne:67
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:57
 
-65
-
 66
+
+67
 
 72
 
@@ -4386,10 +4393,10 @@ a servi de cadre à la constitution de la personne morale:
 3.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:67
+Numéro(s) de téléphone:68
 (avec l’indicatif de zone)
 
-Numéro(s) de télécopieur:67
+Numéro(s) de télécopieur:68
 (avec l’indicatif de zone)
 
 Adresse électronique:
@@ -4424,16 +4431,16 @@ Numéro d’inscription auprès de l’office, le cas échéant:
 
 4.4
 
-Numéro attribué au pouvoir:68
+Numéro attribué au pouvoir:69
 
 5.
 
-Domicile élu du (des) titulaire(s)/déposant(s)69
-
-67
+Domicile élu du (des) titulaire(s)/déposant(s)70
 
 68
+
 69
+70
 
 Même lorsque l’office choisit de demander ces indications, le titulaire/déposant ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
@@ -4474,7 +4481,7 @@ a servi de cadre à la constitution de la personne morale:
 6.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:70
+Numéro(s) de téléphone:71
 (avec l’indicatif de zone)
 
 Numéro(s) de télécopieur:61
@@ -4520,7 +4527,7 @@ Numéro(s) de télécopieur:61
 
 Adresse électronique:
 
-70
+71
 
 74
 
@@ -4528,9 +4535,9 @@ Même lorsque l’office choisit de demander ces indications, le preneur de lice
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
 comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 
-Droit des marques. Tr. de Singapour
-
 0.232.112.11
+
+Droit des marques. Tr. de Singapour
 
 (Formulaire no 9, page 4)
 7.3
@@ -4539,15 +4546,15 @@ Numéro d’inscription auprès de l’office, le cas échéant:
 
 7.4
 
-Numéro attribué au pouvoir:71
+Numéro attribué au pouvoir:72
 
 8.
 
-Domicile élu du preneur de licence72
+Domicile élu du preneur de licence73
 
 9.
 
-Produits ou services pour lesquels la licence est concédée73
+Produits ou services pour lesquels la licence est concédée74
 
 9.1
 
@@ -4556,9 +4563,8 @@ Produits ou services pour lesquels la licence est concédée73
 
 9.2
 
- Un seul enregistrement ou une seule demande est indiqué à la rubrique 2 et la licence est concédée pour une partie seulement des produits
-ou services énumérés dans cet enregistrement ou cette demande. La
-licence porte sur les produits ou services suivants:
+ Un seul enregistrement ou une seule demande est indiqué à la rubrique 2 et la licence est concédée pour une partie seulement des produits ou services énumérés dans cet enregistrement ou cette demande.
+La licence porte sur les produits ou services suivants:
 
 9.3
 
@@ -4589,10 +4595,10 @@ Type de licence64
  La licence n’est concédée que pour la partie suivante du territoire visé
 par l’enregistrement:
 
-71
 72
-
 73
+
+74
 
 Ne rien indiquer si un numéro n’a pas ou n’a pas encore été attribué au pouvoir ou s’il
 n’est pas encore connu du preneur de licence ou de son mandataire.
@@ -4630,7 +4636,7 @@ du ………… au ……………
 
 12.
 
-Signature ou sceau74
+Signature ou sceau75
 
 12.1
 
@@ -4678,7 +4684,7 @@ Mode de paiement:
 Feuilles supplémentaires
  Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
 
-74
+75
 
 76
 
@@ -4696,7 +4702,7 @@ d’enregistrement,
 présentée à l’office de _____________
 Réservé à l’office
 
-Référence du titulaire/déposant ou du preneur de licence:75_______________
+Référence du titulaire/déposant ou du preneur de licence:76_______________
 Référence du mandataire du titulaire/déposant: ________________________
 Référence du mandataire du preneur de licence:66 ______________________
 
@@ -4727,12 +4733,12 @@ Titulaire(s)/déposant(s)
 3.1
 
 Si le titulaire/déposant est une personne physique,
-a) nom de famille ou nom principal de cette personne:76
+a) nom de famille ou nom principal de cette personne:77
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:67
 
-75
-
 76
+
+77
 
 La référence attribuée par le titulaire/déposant ou le preneur de licence et la référence
 attribuée par tout mandataire de l’un ou de l’autre à la présente requête peuvent être indiquées ici.
@@ -4758,7 +4764,7 @@ a servi de cadre à la constitution de la personne morale:
 3.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:77
+Numéro(s) de téléphone:78
 (avec l’indicatif de zone)
 
 Numéro(s) de télécopieur:
@@ -4808,7 +4814,7 @@ Si le preneur de licence est une personne physique,
 a) nom de famille ou nom principal de cette personne:
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:
 
-77
+78
 
 78
 
@@ -4832,7 +4838,7 @@ a servi de cadre à la constitution de la personne morale:
 5.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:78
+Numéro(s) de téléphone:79
 (avec l’indicatif de zone)
 
 Numéro(s) de télécopieur:69
@@ -4884,11 +4890,11 @@ Numéro d’inscription auprès de l’office, le cas échéant:
 
 6.4
 
-Numéro attribué au pouvoir:79
-
-78
+Numéro attribué au pouvoir:80
 
 79
+
+80
 
 Même lorsque l’office choisit de demander ces indications, le preneur de licence ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
@@ -4905,7 +4911,7 @@ Propriété industrielle
 (Formulaire no 10, page 4)
 7.
 
-Produits ou services pour lesquels la licence est concédée80
+Produits ou services pour lesquels la licence est concédée81
 
 7.1
 
@@ -4966,7 +4972,7 @@ du ………… au …………
 
 10.
 
-Signatures ou sceaux81
+Signatures ou sceaux82
 
 10.1
 
@@ -4977,17 +4983,17 @@ Signature(s) ou sceau(x) du ou des titulaires/déposants:
 Nom du titulaire/déposant ou, si le titulaire/déposant est une personne
 morale, nom de la personne agissant en son nom:
 
-80
 81
+82
 
 80
 
 Cocher les cases appropriées.
 Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 10.1 à 10.4 doivent être fournies sur une feuille supplémentaire.
 
-Droit des marques. Tr. de Singapour
-
 0.232.112.11
+
+Droit des marques. Tr. de Singapour
 
 (Formulaire no 10, page 5)
 10.1.2
@@ -5066,7 +5072,7 @@ d’enregistrement,
 présentée à l’office de _____________
 Réservé à l’office
 
-Référence du titulaire/déposant ou du preneur de licence:82 _______________
+Référence du titulaire/déposant ou du preneur de licence:83 _______________
 Référence du mandataire du titulaire/déposant: ________________________
 Référence du mandataire du preneur de licence:73 ______________________
 
@@ -5098,12 +5104,12 @@ Titulaire(s)/déposant(s)
 3.1
 
 Si le titulaire/déposant est une personne physique,
-a) nom de famille ou nom principal de cette personne:83
+a) nom de famille ou nom principal de cette personne:84
 b) prénom(s) ou nom(s) secondaire(s) de cette personne: 74
 
-82
-
 83
+
+84
 
 82
 
@@ -5129,7 +5135,7 @@ a servi de cadre à la constitution de la personne morale:
 3.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:84
+Numéro(s) de téléphone:85
 
 Numéro(s) de télécopieur:75
 
@@ -5175,7 +5181,7 @@ Si le preneur de licence est une personne physique
 a) nom de famille ou nom principal de cette personne:
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:
 
-84
+85
 
 Même lorsque l’office choisit de demander ces indications, le titulaire/déposant ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
@@ -5199,7 +5205,7 @@ a servi de cadre à la constitution de la personne morale:
 5.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:85
+Numéro(s) de téléphone:86
 
 Numéro(s) de télécopieur:76
 
@@ -5246,11 +5252,11 @@ Numéro d’inscription auprès de l’office, le cas échéant:
 
 6.4
 
-Numéro attribué au pouvoir86
-
-85
+Numéro attribué au pouvoir87
 
 86
+
+87
 
 84
 
@@ -5260,9 +5266,9 @@ comprendre l’indicatif du pays (s’il y a lieu) et l’indicatif de zone.
 Ne rien indiquer si un numéro n’a pas ou n’a pas encore été attribué au pouvoir ou s’il
 n’est pas encore connu du preneur de licence ou du mandataire.
 
-Droit des marques. Tr. de Singapour
-
 0.232.112.11
+
+Droit des marques. Tr. de Singapour
 
 (Formulaire no 11, page 4 )
 7.
@@ -5273,7 +5279,7 @@ supplémentaire.
 
 8.
 
-Type de licence modifiée87
+Type de licence modifiée88
 
 8.1
 
@@ -5311,7 +5317,7 @@ période du ……….… au …………….
 
 10.
 
-Signatures ou sceaux88
+Signatures ou sceaux89
 
 10.1
 
@@ -5347,8 +5353,8 @@ Date de signature ou d’apposition du sceau:
 
 Signature ou sceau:
 
-87
 88
+89
 
 Cocher les cases appropriées.
 Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, toutes les indications demandées aux points 10.1 à 10.4 doivent être fournies sur une feuille supplémentaire.
@@ -5411,7 +5417,7 @@ d’enregistrement,
 présentée à l’office de _____________
 Réservé à l’office
 
-Référence du titulaire/déposant ou du preneur de licence:89 ______________
+Référence du titulaire/déposant ou du preneur de licence:90 ______________
 Référence du mandataire du titulaire/déposant: ________________________
 Référence du mandataire du preneur de licence:80 ______________________
 
@@ -5443,12 +5449,12 @@ Titulaire(s)/déposant(s)
 3.1
 
 Si le titulaire/déposant est une personne physique,
-a) nom de famille ou nom principal de cette personne:90
+a) nom de famille ou nom principal de cette personne:91
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:81
 
-89
-
 90
+
+91
 
 La référence attribuée par le titulaire/déposant ou le preneur de licence et la référence
 attribuée par tout mandataire de l’un ou de l’autre à la présente requête peuvent être indiquées ici.
@@ -5474,7 +5480,7 @@ a servi de cadre à la constitution de la personne morale:
 3.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:91
+Numéro(s) de téléphone:92
 
 Numéro(s) de télécopieur:82
 
@@ -5520,7 +5526,7 @@ Si le preneur de licence est une personne physique,
 a) nom de famille ou nom principal de cette personne:
 b) prénom(s) ou nom(s) secondaire(s) de cette personne:
 
-91
+92
 
 88
 
@@ -5544,7 +5550,7 @@ a servi de cadre à la constitution de la personne morale:
 5.3
 
 Adresse (y compris le code postal et le pays):
-Numéro(s) de téléphone:92
+Numéro(s) de téléphone:93
 
 Numéro(s) de télécopieur:83
 
@@ -5591,11 +5597,11 @@ Numéro d’inscription auprès de l’office, le cas échéant:
 
 6.4
 
-Numéro attribué au pouvoir93
-
-92
+Numéro attribué au pouvoir94
 
 93
+
+94
 
 Même lorsque l’office choisit de demander ces indications, le preneur de licence ou son
 mandataire peut ne pas les donner. Lorsque ces indications sont fournies, elles doivent
@@ -5617,7 +5623,7 @@ La nature et la portée de la radiation sont indiquées sur une feuille supplém
 
 8.
 
-Signatures ou sceaux94
+Signatures ou sceaux95
 
 8.1
 
@@ -5690,7 +5696,7 @@ Signature ou sceau:
 Feuilles supplémentaires
  Cocher cette case si des feuilles supplémentaires sont jointes et indiquer le nombre total de ces feuilles:
 
-94
+95
 
 90
 
@@ -5700,7 +5706,7 @@ Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, t
 
 Droit des marques. Tr. de Singapour
 
-Champ d’application le 26 mars 201495
+Champ d’application le 24 mars 201696
 Etats parties
 
 Ratification
@@ -5711,6 +5717,7 @@ Arménie
 Australie
 Bélarus
 Belgique
+Bénin
 Bulgarie*
 Croatie
 Danemarka
@@ -5718,8 +5725,11 @@ Espagne*
 Estonie
 Etats-Unis
 France
+Iraq
+Irlande
 Islande
 Italie
+Japon
 Kazakhstan
 Kirghizistan
 Lettonie
@@ -5731,6 +5741,8 @@ Mali
 Moldova
 Mongolie
 Nouvelle-Zélande
+Organisation africaine
+de la propriété intellectuelle
 Organisation Benelux de la Propriété Intellectuelle (OBPI)
 Pays-Bas
 Curaçao
@@ -5738,18 +5750,13 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
 Pologne
-Roumanie
-Royaume-Uni
-Russie
-Serbie
-Singapour
-Slovaquie
 
 20 juin
 17 juin
 16 décembre
 13 février
 7 juin
+6 juin
 21 janvier
 13 janvier
 24 juin
@@ -5757,8 +5764,11 @@ Slovaquie
 14 mai
 1er octobre
 28 août
+29 août
+21 décembre
 14 septembre
 21 juin
+11 mars
 5 juin
 12 septembre
 9 septembre
@@ -5776,6 +5786,7 @@ Slovaquie
 2008
 2014 A
 2013
+2012 A
 2008 A
 2011
 2008
@@ -5783,8 +5794,11 @@ Slovaquie
 2009
 2008
 2009
+2014 A
+2015 A
 2012
 2010
+2016 A
 2012 A
 2008
 2008
@@ -5802,6 +5816,7 @@ Slovaquie
 16 mars
 13 mai
 8 janvier
+13 février
 16 mars
 13 avril
 16 mars
@@ -5809,8 +5824,11 @@ Slovaquie
 14 août
 16 mars
 28 novembre
+29 novembre
+21 mars
 14 décembre
 21 septembre
+11 juin
 5 septembre
 16 mars
 16 mars
@@ -5818,7 +5836,7 @@ Slovaquie
 14 août
 8 janvier
 6 octobre
-1er décembre
+13 février
 16 mars
 3 mars
 10 décembre
@@ -5828,6 +5846,7 @@ Slovaquie
 2009
 2014
 2014
+2016
 2009
 2011
 2009
@@ -5835,8 +5854,11 @@ Slovaquie
 2009
 2009
 2009
+2014
+2016
 2012
 2010
+2016
 2012
 2009
 2009
@@ -5844,10 +5866,18 @@ Slovaquie
 2013
 2014
 2010
-2009
+2016
 2009
 2011
 2012
+
+13 novembre
+
+2015 A
+
+13 février
+
+2016
 
 8 octobre
 2 octobre
@@ -5868,48 +5898,24 @@ Slovaquie
 2 octobre
 2 octobre
 2 avril
-25 mars
-21 mars
-18 septembre
-19 août
-26 mars
-16 février
 
 2009
 2009
 2009 A
-2008
-2012
-2009
-2010 A
-2007
-2010 A
 
 2 janvier
 2 janvier
 2 juillet
-16 mars
-21 juin
-18 décembre
-19 novembre
-16 mars
-16 mai
 
 2010
 2010
 2009
-2009
-2012
-2009
-2010
-2009
-2010
 
-95
+96
 
 Entrée en vigueur
 
-RO 2009 887, 2010 81, 2011 2289, 2012 5603, 2014 1365.
+RO 2009 887, 2010 81, 2011 2289, 2012 5603, 2014 1365, 2016 1189.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -5924,21 +5930,27 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Roumanie
+Royaume-Uni
+Russie
+Serbie
+Singapour
+Slovaquie
 Suède
 Suisse
+Tadjikistan
 Ukraine
 
-16 septembre 2011 A
+25 mars
+21 mars
+18 septembre
+19 août
+26 mars
+16 février
+16 septembre
 6 juillet
-2007
+26 septembre
 24 février
-2010
-
-16 décembre
-16 mars
-24 mai
 
 *
 
@@ -5946,13 +5958,43 @@ a
 
 92
 
+Entrée en vigueur
+
+2008
+2012
+2009
+2010 A
+2007
+2010 A
+2011 A
+2007
+2014
+2010
+
+16 mars
+21 juin
+18 décembre
+19 novembre
+16 mars
+16 mai
+16 décembre
+16 mars
+26 décembre
+24 mai
+
+2009
+2012
+2009
+2010
+2009
+2010
 2011
 2009
+2014
 2010
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
-propriété intellectuelle : www.wipo.int/treaties/fr ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+propriété intellectuelle : www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le traité ne s’applique ni aux Iles Féroé ni au Groënland.
