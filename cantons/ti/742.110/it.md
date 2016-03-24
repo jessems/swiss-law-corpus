@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007"
 lang: "it"
-version: "2016-02-26"
-source: "https://www.lexfind.ch/tolv/130222/it"
+version: "2016-03-25"
+source: "https://www.lexfind.ch/tolv/130225/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
@@ -191,7 +191,7 @@ Allegato
 
 14
 
-Conformemente all’articolo 5 del regolamento di applicazione della (LA-LAEl), i gestori di rete ed i
+Conformemente all’articolo 5 del Regolamento di applicazione della (LA-LAEl), i gestori di rete ed i
 relativi comprensori sono i seguenti:
 Gestore di rete
 
@@ -215,7 +215,7 @@ Bedretto
 
 Azienda Elettrica Massagno (AEM) SA
 
-Capriasca, Isone, Massagno, Lugano (solo frazioni
+Capriasca, Isone, Massagno
 
 Art. introdotto dal R 18.12.2013; in vigore dal 1.1.2014 - BU 2013, 587.
 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
@@ -229,12 +229,10 @@ Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; preceden
 13
 Entrata in vigore: 30 novembre 2010; BU 2010, 499.
 14
-Allegato modificato dal R 23.2.2016; in vigore dal 26.2.2016 - BU 2016, 93; precedenti modifiche: BU
-2013, 587; BU 2014, 38; BU 2014, 464.
+Allegato modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 185; precedenti modifiche: BU
+2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93.
 9
 
-di Sonvico [escluse zone di Madonna d’Arla e
-Rosone] e Valcolla [solo zona di Curtina])
 Aziende Industriali Lugano Ail SA
 
 Agno, Alto Malcantone, Aranno, Arogno, Astano,
@@ -242,10 +240,7 @@ Bedano, Bedigliora, Bioggio, Bissone, Breggia,
 Brusino Arsizio, Cademario, Cadempino, Canobbio,
 Caslano, Castel San Pietro, Coldrerio, Collina
 d’Oro, Comano, Croglio, Cureglia, Curio, Grancia,
-Gravesano, Lamone, Lugano (esclusa frazione di
-Sonvico [ad eccezione zone di Madonna d’Arla e
-Rosone) e compresa la frazione di Valcolla [ad
-eccezione zona di Curtina]), Magliaso, Manno,
+Gravesano, Lamone, Lugano, Magliaso, Manno,
 Maroggia, Melano, Melide, Mendrisio (solo frazioni
 di Besazio, Capolago, Meride e Tremona),
 Mezzovico, Miglieglia, Monteceneri, Monteggio,
