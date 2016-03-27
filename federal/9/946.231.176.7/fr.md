@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordonnance du 26 février 2014 instituant des mesures à l'encontre de certaines personnes originaires de l'Ukraine"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150701-fr-pdf-a.pdf"
+version: "2016-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20160328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20160328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de l’Ukraine
-du 26 février 2014 (Etat le 1er juillet 2015)
+du 26 février 2014 (Etat le 28 mars 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -163,8 +163,6 @@ Serhiy Hennadiyovych ARBUZOV, né le 24 mars 1976,
 ancien Premier Ministre
 Mykola (Nikolai) Yanovych AZAROV (né Nikolai Yanovich Pakhlo),
 né le 17 décembre 1947, Premier Ministre jusqu’en janvier 2014
-Raisa Vasylivna BOHATYROVA (BOGATYROVA), née le 6 janvier 1953,
-ancienne Ministre de la santé
 Mykhaylo (Mikhail) Markovych DOBKIN, né le 26 janvier 1970,
 gouverneur de la province de Kharkiv (Kharkov), fondateur du Front ukrainien
 Yuriy IVANYUSHCHENKO, né le 21 février 1959,
@@ -182,21 +180,21 @@ finances
 Volodymyr Vasylovych KOZAK, né le 9 août 1959, ancien Ministre des infrastructures
 Olena Leonidivna LUKASH, née le 12 novembre 1976,
 ancienne Ministre de la justice
+Mykola Volodymyrovych PRYSYAZHNYUK, né le 3 janvier 1960,
+ancien Ministre de la politique agraire et de l’industrie alimentaire
 3
 
 4
 
 Mise à jour selon le ch. I de l’O du DFAE du 7 mars 2014 (RO 2014 635), les ch. I et II
-de l’O du DFAE du 29 déc. 2014 (RO 2015 51) et le ch. I des O du DFAE du 13 mars
-2015 (RO 2015 937) et du 5 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 2029).
+de l’O du DFAE du 29 déc. 2014 (RO 2015 51), le ch. I des O du DFAE du 13 mars 2015
+(RO 2015 937), du 5 juin 2015 (RO 2015 2029) et du 13 mars 2016, en vigueur depuis le
+28 mars 2016 (RO 2016 981).
 
 Mesures à l’encontre de certaines personnes originaires de l’Ukraine. O
 
 946.231.176.7
 
-Mykola Volodymyrovych PRYSYAZHNYUK, né le 3 janvier 1960,
-ancien Ministre de la politique agraire et de l’industrie alimentaire
 Viktor Pavlovych PSHONKA, né le 6 février 1954, ancien Procureur général
 Eduard Anatoliyovych STAVYTSKY, né le 4 octobre 1972,
 ancien Ministre de l’énergie et de l’industrie du charbon

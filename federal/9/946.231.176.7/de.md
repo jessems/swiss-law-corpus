@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150701-de-pdf-a.pdf"
+version: "2016-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20160328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20160328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus der Ukraine
 
 946.231.176.7
 
-vom 26. Februar 2014 (Stand am 1. Juli 2015)
+vom 26. Februar 2014 (Stand am 28. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -147,8 +147,6 @@ Serhiy Hennadiyovych ARBUZOV, geboren am 24. März 1976,
 ehemaliger Premierminister
 Mykola (Nikolai) Yanovych AZAROV (geboren als Nikolai Yanovich Pakhlo),
 geboren am 17. Dezember 1947, Premierminister bis Januar 2014
-Raisa Vasylivna BOHATYROVA (BOGATYROVA),
-geboren am 6. Januar 1953, ehemalige Gesundheitsministerin
 Mykhaylo (Mikhail) Markovych DOBKIN, geboren am 26. Januar 1970,
 Gouverneur der Provinz Kharkiv (Charkow), Gründer der ukrainischen Front
 Yuriy IVANYUSHCHENKO, geboren am 21. Februar 1959,
@@ -165,24 +163,23 @@ Yuriy Volodymyrovych KOLOBOV, geboren am 8. April 1973,
 ehemaliger Finanzminister
 Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
 ehemaliger Minister für Infrastruktur
-
+Olena Leonidivna LUKASH, geboren am 12. November 1976,
+ehemalige Justizministerin
+Mykola Volodymyrovych PRYSYAZHNYUK, geboren am 3. Januar 1960,
+ehemaliger Minister für Agrarpolitik und Nahrungsmittelindustrie
 3
 
 4
 
 Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014 (AS 2014 635), Ziff. I und II
 der V des EDA vom 29. Dez. 2014 (AS 2015 51), Ziff. I der V des EDA vom
-13. März 2015 (AS 2015 937) und vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 2029).
+13. März 2015 (AS 2015 937), vom 5. Juni 2015 (AS 2015 2029) und vom
+13. März 2016, in Kraft seit 28. März 2016 (AS 2016 981).
 
 Massnahmen gegen gewisse Personen aus der Ukraine. V
 
 946.231.176.7
 
-Olena Leonidivna LUKASH, geboren am 12. November 1976,
-ehemalige Justizministerin
-Mykola Volodymyrovych PRYSYAZHNYUK, geboren am 3. Januar 1960,
-ehemaliger Minister für Agrarpolitik und Nahrungsmittelindustrie
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954,
 ehemaliger Generalstaatsanwalt
 Eduard Anatoliyovych STAVYTSKY, geboren am 4. Oktober 1972,

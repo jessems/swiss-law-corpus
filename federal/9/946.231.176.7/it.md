@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150701-it-pdf-a.pdf"
+version: "2016-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20160328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20160328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di talune persone originarie dell’Ucraina
 
 946.231.176.7
 
-del 26 febbraio 2014 (Stato 1° luglio 2015)
+del 26 febbraio 2014 (Stato 28 marzo 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -138,15 +138,13 @@ Commercio con l’estero
 Allegato3
 (art. 1 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano
-i provvedimenti di cui all’articolo 1
+Persone fisiche, imprese e organizzazioni alle quali si applicano i
+provvedimenti di cui all’articolo 1
 I sottostanti nomi sono elencati con l’ortografia inglese. Una diversa ortografia
 (traslitterazione) non influisce sul campo di applicazione della presente ordinanza.
 Serhiy Hennadiyovych ARBUZOV, nato il 24 marzo 1976, ex Primo ministro
 Mykola (Nikolai) Yanovych AZAROV (nato Nikolai Yanovich Pakhlo),
 nato il 17 dicembre 1947, Primo ministro fino a gennaio 2014
-Raisa Vasylivna BOHATYROVA (BOGATYROVA), nata il 6 gennaio 1953,
-ex Ministro della sanità
 Mykhaylo (Mikhail) Markovych DOBKIN, nato il 26 gennaio 1970,
 Governatore della provincia di Kharkiv (Charkow), fondatore del Fronte ucraino
 Yuriy IVANYUSHCHENKO, nato il 21 febbraio 1959,
@@ -166,19 +164,20 @@ ex Ministro delle infrastrutture
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex Ministro di giustizia
 Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
 ex Ministro della politica agraria e dell’industria alimentare
+Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex Procuratore generale
 3
 
 4
 
 Aggiornato dal n. I dell’O del DFAE del 7 mar. 2014 (RU 2014 635), dai n. I e II dell’O
 del DFAE del 29 dic. 2014 (RU 2015 51), dai n. I delle del DFAE del 13 mar. 2015 (RU
-2015 937) e del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 2029).
+2015 937), del 5 giu. 2015 (RU 2015 2029) e del 13 mar. 2016, in vigore dal
+28 mar. 2016 (RU 2016 981).
 
 Provvedimenti nei confronti di talune persone originarie dell’Ucraina. O
 
 946.231.176.7
 
-Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex Procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972,
 ex Ministro dell’energia e dell’industria del carbone
 Oleksandr (Aleksandr) Viktorovych YANUKOVYCH,
