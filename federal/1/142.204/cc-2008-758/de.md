@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2015-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151228-de-pdf-a.pdf"
+version: "2016-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160329/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160329-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 28. Dezember 2015)
+vom 22. Oktober 2008 (Stand am 29. März 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -121,7 +121,7 @@ Ausdruck gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
@@ -250,7 +250,7 @@ ersten Tag der Erwerbstätigkeit der Visumpflicht.
 b.24 Angehörige der in Anhang 3 aufgeführten Staaten und Gebietskörperschaften unterstehen der Visumpflicht, sofern die Erwerbstätigkeit länger als acht
 Tage innerhalb eines Kalenderjahres ausgeübt wird. Üben diese Personen
 eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im
-Reinigungsgewerbe, in Betrieben oder Haushalten, im Überwachungs- und
+Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungs- und
 Sicherheitsdienst oder im Erotikgewerbe aus, so unterstehen sie ab dem ersten Tag der Visumpflicht.
 
 18
@@ -285,7 +285,7 @@ c.25 Britische Bürger, die nicht Staatsangehörige des Vereinigten Königreichs
 Grossbritannien und Nordirland sind (British Nationals Overseas, British
 Overseas Territories Citizens, British Overseas Citizens, British Subjects
 sowie British Protected Persons), unterstehen der Visumpflicht, sofern die
-Erwerbstätigkeit länger als acht Tage innerhalb eines Kalenderjahres ausgeübt wird. Üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe, in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst oder im Erotikgewerbe aus,
+Erwerbstätigkeit länger als acht Tage innerhalb eines Kalenderjahres ausgeübt wird. Üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst oder im Erotikgewerbe aus,
 so unterstehen sie ab dem ersten Tag der Visumpflicht.
 5 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) passt Anhang 3 an,
 
@@ -2143,73 +2143,76 @@ Einreise und Visumerteilung. V
 Anhang 3154
 (Art. 4 Abs. 4 Bst. b)
 
-Staaten und Gebietskörperschaften, deren Angehörige
-ab dem achten Tag der Erwerbstätigkeit oder ab dem ersten Tag
-der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
-im Gastgewerbe, im Reinigungsgewerbe, in Betrieben oder
-Haushalten, im Überwachungs- und Sicherheitsdienst oder
-im Erotikgewerbe der Visumpflicht unterliegen
+Staaten und Gebietskörperschaften, deren Angehörige ab dem
+achten Tag der Erwerbstätigkeit oder ab dem ersten Tag der
+Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
+im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder
+Haushalten, im Überwachungs- und Sicherheitsdienst oder im
+Erotikgewerbe der Visumpflicht unterliegen
 Antigua und Barbuda
 
 Paraguay
 
 Argentinien
 
-Republik Korea
+Peru
 
 Australien
 
-Samoa
+Republik Korea
 
 Bahamas
 
-Seychellen
+Samoa
 
 Barbados
 
-St. Kitts und Nevis
+Seychellen
 
 Brasilien
 
-St. Lucia
+St. Kitts und Nevis
 
 Chile
 
-St. Vincent und die Grenadinen
+St. Lucia
 
 Costa Rica
 
-Timor-Leste
+St. Vincent und die Grenadinen
 
 Dominica
 
-Tonga
+Timor-Leste
 
 El Salvador
 
-Trinidad und Tobago
+Tonga
 
 Grenada
 
-Uruguay
+Trinidad und Tobago
 
 Guatemala
 
-Vanuatu
+Uruguay
 
 Honduras
 
-Venezuela
+Vanuatu
 
 Hongkong
 
-Vereinigte Arabische Emirate
+Venezuela
 
 Israel
 
-Vereinigte Staaten
+Vereinigte Arabische Emirate
 
 Kanada
+
+Vereinigte Staaten
+
 Kolumbien
 Kroatien
 Macau
@@ -2221,7 +2224,7 @@ Panama
 154
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss Ziff. I
-der V des EJPD vom 11. Dez. 2015, in Kraft seit 28. Dez. 2015 (AS 2015 5559).
+der V des EJPD vom 4. März 2016, in Kraft seit 29. März 2016 (AS 2016 923).
 
 33
 

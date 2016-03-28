@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2015-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151228-it-pdf-a.pdf"
+version: "2016-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160329-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 28 dicembre 2015)
+del 22 ottobre 2008 (Stato 29 marzo 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -133,7 +133,7 @@ Nuova espr. giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 2004 4937), con effetto dal 1°
 gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
@@ -2106,57 +2106,60 @@ Paraguay
 
 Bahamas
 
-Repubblica di Corea
+Perù
 
 Barbados
 
-Saint Kitts e Nevis
+Repubblica di Corea
 
 Brasile
 
-Saint Lucia
+Saint Kitts e Nevis
 
 Canada
 
-Saint Vincent e Grenadine
+Saint Lucia
 
 Cile
 
-Samoa
+Saint Vincent e Grenadine
 
 Colombia
 
-Seicelle
+Samoa
 
 Costa Rica
 
-Stati Uniti d’America
+Seicelle
 
 Croazia
 
-Timor-Leste
+Stati Uniti d’America
 
 Dominica
 
-Tonga
+Timor-Leste
 
 El Salvador
 
-Trinidad e Tobago
+Tonga
 
 Emirati Arabi Uniti
 
-Uruguay
+Trinidad e Tobago
 
 Grenada
 
-Vanuatu
+Uruguay
 
 Guatemala
 
-Venezuela
+Vanuatu
 
 Honduras
+
+Venezuela
+
 Hong Kong
 Israele
 Macao
@@ -2169,4 +2172,4 @@ Nicaragua
 30
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. I
-dell’O del DFGP dell’11 dic. 2015, in vigore dal 28 dic. 2015 (RU 2015 5559).
+dell’O del DFGP del 4 mar. 2016, in vigore dal 29 mar. 2016 (RU 2016 923).
