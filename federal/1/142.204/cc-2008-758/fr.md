@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2015-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151228-fr-pdf-a.pdf"
+version: "2016-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20160329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20160329-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 28 décembre 2015)
+du 22 octobre 2008 (Etat le 29 mars 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -137,7 +137,7 @@ Nouvelle expression selon le ch. I de l’O du 14 août 2013, en vigueur depuis 
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17. nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17. nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
@@ -2197,53 +2197,56 @@ Paraguay
 
 Bahamas
 
-République de Corée
+Pérou
 
 Barbade
 
-Sainte-Lucie
+République de Corée
 
 Brésil
 
-Saint-Kitts-et-Nevis
+Sainte-Lucie
 
 Canada
 
-Saint-Vincent-et-les-Grenadines
+Saint-Kitts-et-Nevis
 
 Chili
 
-Samoa
+Saint-Vincent-et-les-Grenadines
 
 Colombie
 
-Seychelles
+Samoa
 
 Costa Rica
 
-Timor-Leste
+Seychelles
 
 Croatie
 
-Tonga
+Timor-Leste
 
 Dominique
 
-Trinité-et-Tobago
+Tonga
 
 El Salvador
 
-Uruguay
+Trinité-et-Tobago
 
 Emirats arabes unis
 
-Vanuatu
+Uruguay
 
 Etats-Unis
 
-Venezuela
+Vanuatu
 
 Grenade
+
+Venezuela
+
 Guatemala
 Honduras
 Hong Kong
@@ -2255,7 +2258,7 @@ Nicaragua
 154
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. I de l’O du DFJP du 11 déc. 2015, en vigueur depuis le 28 déc. 2015 (RO 2015 5559).
+ch. I de l’O du DFJP du 4 mars 2016, en vigueur depuis le 29 mars 2016 (RO 2016 923).
 
 31
 
