@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/173372/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/173373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -172,11 +172,11 @@ Art. 18 Commission paritaire de gestion des fonds (1)
 1 Les fonds visés à l’article 17 sont administrés par une commission de gestion de 10 membres, réunissant à parité des représentants du canton et des communes. (2)
 2 Appartiennent à cette commission :
 a) en qualité de représentants du canton :
-1° le conseiller d'Etat chargé du département (qui la préside),
-2° le directeur général de l'office cantonal de la protection de la population et des affaires militaires, (14)
+1° le directeur général de l’office cantonal de la protection de la population et des affaires militaires (qui la préside),
+2° le commandant d’arrondissement militaire,
 3° le président de la commission cantonale de tir,
-4° un représentant de la direction générale de l’office des bâtiments, (16)
-5° le président de l'Association sportive genevoise de tir; (6)
+4° un représentant de la direction générale de l’office des bâtiments,
+5° un représentant de l’Association sportive genevoise de tir; (17)
 b) en qualité de représentants des communes :
 1° le président de l’Association des communes genevoises (ci-après : l’Association),
 2° le directeur général de l’Association, (8)
@@ -184,8 +184,8 @@ b) en qualité de représentants des communes :
 4° un délégué des communes de la rive gauche,
 5° un délégué des communes de la rive droite, ces deux derniers désignés par le comité de l’Association.
 3 La commission peut en outre s’entourer, chaque fois qu’elle le juge nécessaire, des avis de tous autres organes ou spécialistes compétents.
-
 4 Les membres de la commission sont nommés par le Conseil d’Etat au début de chaque législature. Les mutations intervenant en cours de législature font l’objet d’un arrêté rectificatif
+
 ponctuel.
 5 La commission se réunit selon les besoins.
 6 Ses attributions consistent notamment à :
@@ -255,6 +255,7 @@ Entrée en vigueur
 19.12.2012
 15.05.2014
 28.05.2014
+23.03.2016
 
 18.05.2010
 01.01.2011
@@ -264,6 +265,7 @@ Entrée en vigueur
 01.01.2013
 15.05.2014
 01.06.2014
+30.03.2016
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -285,3 +287,4 @@ a. : 1/3
 14. n.t. : 18/2a 2°
 15. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 16/3a, 18/2a 4°, 19/1, 22/2)
 16. n.t. : 18/2a 4°, 19/1
+17. n.t. : 18/2a
