@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/176723/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/176726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -558,8 +558,8 @@ Chapitre IV Cour des comptes
 Art. 128 Principes
 1 La Cour des comptes assure un contrôle indépendant et autonome de l’administration cantonale, des communes, des institutions de droit public et des organismes privés subventionnés ou dans
 lesquels les pouvoirs publics exercent une influence prépondérante.
-2 Les contrôles opérés par la Cour des comptes relèvent du libre choix de celle-ci et font l’objet de rapports rendus publics, pouvant comporter des recommandations. Ces rapports sont communiqués
-au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
+2 Les contrôles opérés par la Cour des comptes relèvent du libre choix de celle-ci et font l’objet de rapports rendus publics, pouvant comporter des recommandations. Ces rapports sont
+communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
 3 La Cour des comptes exerce son contrôle selon les critères de la légalité des activités, de la régularité des comptes et du bon emploi des fonds publics. Elle a également pour tâche l’évaluation
 des politiques publiques.
 Art. 129 Election
@@ -956,7 +956,7 @@ communiqués au Conseil d’Etat et aux commissions compétentes du Grand Consei
 3 La loi définit les communes et les institutions de droit public qui doivent instituer un tel organe.
 Art. 222 Contrôle externe et révision
 1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
-2 La révision des comptes de l’Etat est assurée par un organe externe et indépendant désigné par le Grand Conseil. Il peut s’agir de la Cour des comptes.
+2 La révision des comptes de l’Etat est assurée par la Cour des comptes. (1)
 Art. 223 Secret de fonction
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
@@ -1035,8 +1035,11 @@ Entrée en vigueur
 01.06.2013
 
 14.10.2012
+28.02.2016
 
 14.10.2012
+30.03.2016
 
 Modification et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
+1. n.t. : 222/2
