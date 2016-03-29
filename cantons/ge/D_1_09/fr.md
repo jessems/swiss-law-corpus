@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 09"
 title: "Loi sur la surveillance de l’Etat"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/180266/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/180268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31959"
 format: "pdf"
 ---
@@ -354,15 +354,15 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 51 Dispositions transitoires
 Inspection cantonale des finances
 
-1 A l’entrée en vigueur de la loi, l’inspection cantonale des finances (ci-après : l’inspection) devient le service d’audit interne.
-2 Le service d’audit interne est chargé de la révision des comptes de l’Etat pour les deux premiers exercices suivant l’entrée en vigueur de la présente loi, à savoir les exercices 2014 et
-2015.
+1 A l’entrée en vigueur de la loi, l’inspection cantonale des finances (ci‑après : l’inspection) devient le service d’audit interne.
+2 Le service d’audit interne est chargé de la révision des comptes de l’Etat pour les 3 premiers exercices suivant l’entrée en vigueur de la présente loi, à savoir les exercices 2014, 2015
+et 2016.(1)
 3 Le directeur de l’inspection en fonction au moment de l’entrée en vigueur de la présente loi conserve ses fonctions au sein du service d’audit interne. En cas de vacance du poste
 durant la période mentionnée à l’alinéa 2, le Conseil d’Etat nomme un nouveau directeur.
 Organe externe de révision
 
-4 La décision de désignation du mandataire extérieur chargé de la révision des comptes de l’Etat est prise au plus tard le 31 décembre 2015 pour une durée de 4 ans, à savoir les
-exercices 2016 à 2019. L’article 20 est ensuite applicable.
+4 La décision de désignation du mandataire extérieur chargé de la révision des comptes de l’Etat est prise au plus tard le 31 décembre 2016 pour une durée de 3 ans, à savoir les
+exercices 2017 à 2019. L’article 20 est ensuite applicable. (1)
 
 RSG
 
@@ -372,10 +372,17 @@ D 1 09
 
 L sur la surveillance de l’Etat
 
-Modification : néant
-
 Date d'adoption
-13.03.2014
 
 Entrée en vigueur
+
+13.03.2014
+
 01.06.2014
+
+29.01.2016
+
+30.03.2016
+
+Modifications :
+1. n.t. : 51/2, 51/4
