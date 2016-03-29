@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2015-08-29"
-source: "https://www.lexfind.ch/tolv/174693/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/174695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -792,8 +792,8 @@ son dossier.(114)
 5 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (114)
 Art. 107A(19) Cas particuliers
 1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114)
-2 Il en va de même de l’élection du préposécantonal àla protection des données et àla transparence, du préposéadjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de
-son suppléant.(112)
+2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur) et
+de son suppléant.(112)
 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux
 suffrages de l’assemblée.(109)
 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
@@ -1020,8 +1020,12 @@ b) soit de charger une commission d’élaborer, sur un objet déterminé :
 4° un rapport.(37)
 Art. 144 (19) Forme de la proposition
 La proposition de motion, signée et accompagnée d’un exposé des motifs, doit être remise au sautier qui l’enregistre, la numérote et la transmet au bureau.
-Art. 145 (47) Inscription à l’ordre du jour
-La proposition de motion est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
+Art. 145 (47) Dépôt de la proposition de motion (115)
+1 La proposition de motion est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
+2 La proposition de motion est renvoyée en commission sans débat. (115)
+3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de motion est renvoyée. (115)
+4 Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la proposition de motion. Sa proposition est mise aux voix sans débat. (115)
+5 S’il s’agit d’une motion de commission, les alinéas 2 à 4 ne sont pas applicables. (115)
 Art. 146 Retrait
 1 Les auteurs d’une proposition de motion peuvent en tout temps la retirer.
 2 La proposition de motion peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député. (19)
@@ -1081,7 +1085,6 @@ Art. 162 (105)
 
 Chapitre XA(102)
 [Art. 162A, 162B] (102)
-
 Art. 162C(55)
 [Art. 162D, 162E] (102)
 
@@ -1157,10 +1160,10 @@ Art. 174 (65) Procédure applicable à un rapport divers
 2 Les décisions spécifiques concernant certains rapports sont réservées.
 
 Chapitre XIV(83)
+
 Art. 175 (83)
 
 Chapitre XV Forme et communication des actes
-
 Art. 176 Originaux
 1 Immédiatement après l’adoption d’un texte par le Grand Conseil, l’original, tel qu’il a été adopté, est signé par le président et le membre désigné par le bureau et scellé du sceau du
 Grand Conseil. (77)
@@ -1234,11 +1237,11 @@ délai de 6 mois.
 précédentes, le renseignant sur l’état de leurs travaux et l’intention des commissions.
 Art. 184 Convocation
 1 La première séance de la commission doit être convoquée par le bureau dans le délai d’un mois à compter de la date de sa constitution. Il peut déroger à cette règle pendant les
+
 vacances d’été.
 2 Le tiers des membres de chaque commission peut en tout temps en demander au bureau la convocation.
 Art. 185 Ouverture de la séance
 La première séance de la commission est ouverte par un membre du bureau du Grand Conseil ou, si aucun n’en fait partie, par le doyen d’âge de la commission.
-
 Art. 186 Bureau de la commission et police de la séance
 1 La commission nomme un président et, s’il y a lieu un vice-président qui forment le bureau. Le bureau du Grand Conseil veille à une représentation équitable des groupes dans les
 bureaux des commissions.(28)
@@ -1317,11 +1320,11 @@ Toute commission peut désigner dans son sein des sous-commissions.
 Art. 192 Auditions et consultations
 1 Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
 2 Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
+
 3 Le Conseil d’Etat peut être représenté aux séances de commission. Toutefois, dans des situations particulières, la commission peut inviter préalablement le Conseil d’Etat à s’abstenir
 de se faire représenter aux séances.(19)
 4 Toute la correspondance des commissions et sous-commissions est faite par le secrétariat général du Grand Conseil. (76)
 5 Lorsqu’une commission désire obtenir un avis de droit, elle en adresse la demande au président du Grand Conseil.
-
 Art. 193 Frais de commissions
 Si une commission ou une délégation de celle-ci doit engager une dépense liée à ses travaux, le président de la commission en adresse la demande au président du Grand Conseil.
 Art. 194 Délais pour rapporter
@@ -1398,11 +1401,11 @@ b) l'approbation des abandons de créances supérieurs à 500 000 F décidés pa
 de valorisation des actifs de la Banque cantonale de Genève.
 
 Section 4A (31) Commission de contrôle de gestion
+
 Art. 201A(31) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de contrôle de gestion composée de 15 membres.
 2 Elle est chargée de manière permanente d’examiner et de surveiller :
 a) la gestion du Conseil d’Etat et l’activité de l’administration centralisée;
-
 b) la gestion et l’activité de l’administration décentralisée, notamment celles des établissements publics et autres fondations de droit public;
 c) la gestion et l’activité des organismes publics ou privés subventionnés par l’Etat ou dépendant de celui-ci;
 d) le respect des conditions de dotation faites par l’Etat.
@@ -1480,11 +1483,11 @@ Art. 206 Compétence de la commission
 a) la peine pécuniaire n’excédant pas 180 jours-amende;
 b) le travail d'intérêt général;
 c) la peine privative de liberté n’excédant pas 6 mois;
+
 d) l'amende n’excédant pas 10 000 F. (66)
 2 Si l’une des peines au sujet desquelles il est recouru ou l’une des peines prononcées simultanément à celle qui fait l’objet du recours n’est pas comprise dans l’alinéa précédent, le
 cas est de la compétence du Grand Conseil.
 Art. 207 Compétence du Grand Conseil
-
 1 Dans tous les cas où la commission ne statue pas souverainement, elle présente à la première séance utile du Grand Conseil un bref rapport comprenant son préavis. (16)
 2 Le Grand Conseil délibère sur chaque préavis. S’il est fait d’autres propositions que celle de la commission, l’assemblée vote d’abord sur la proposition la plus favorable au
 condamné; si celle-ci est rejetée, l’assemblée vote sur la plus favorable des propositions restant en discussion et ainsi de suite.
@@ -1561,6 +1564,7 @@ et pertes et le bilan des Services industriels de Genève. Elle se réunit au mo
 
 Section 14(10) Commission des transports
 Art. 222 (8) Composition et attributions
+
 1 Dès le début de la législature, le Grand Conseil nomme une commission des transports composée de 15 membres. (10)
 2 Cette commission examine les objets que le Grand Conseil lui renvoie touchant plus spécialement le domaine des transports.
 3 Elle est en outre chargée d’examiner les budgets d’exploitation et d’investissement annuels de l’entreprise des Transports publics genevois, ainsi que son rapport annuel de gestion
@@ -1646,10 +1650,10 @@ direction du service de l’application des peines et mesures.
 9 Le procès-verbal est tenu par un membre de la délégation.
 Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil.
+
 2 Les experts sont tenus au secret de fonction.
 3 Les experts font partie d'une liste établie par la commission et agréée par le Conseil d'Etat. (80)
 Art. 229 Demandes écrites
-
 1 Les personnes privées de liberté dans les établissements du canton ou placées hors du canton par une autorité genevoise sont avisées du fait qu’elles peuvent s’adresser en tout
 temps à la commission.(34)
 2 Le secrétariat de la commission accuse réception du courrier adressé à la commission en attendant que cette dernière ait statué et en envoie photocopie à ses membres.
@@ -1729,10 +1733,10 @@ besoin.
 que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la
 commission.
 4 Tant que la commission d’enquête parlementaire n’a pas rendu son rapport final au Grand Conseil, seul son président est en droit de donner des informations sur l’accomplissement
+
 de sa mission; il ne peut s’exprimer que dans les limites tracées par la commission.
 Art. 230G(37) Etablissement des faits
 1 Sauf qu’elle ne constitue pas elle-même une autorité administrative habilitée à rendre des décisions finales sur les faits faisant l’objet de sa mission, une commission d’enquête
-
 parlementaire établit les faits et procède en appliquant par analogie la loi sur la procédure administrative, du 12 septembre 1985.
 2 Elle commence ses travaux par l’audition du Conseil d’Etat.
 3 Sur requête, les autorités et leurs agents sont tenus de transmettre à la commission d’enquête parlementaire les pièces en leur possession et de lui fournir tous renseignements en
@@ -1774,6 +1778,10 @@ Art. 234 (79) Dispositions transitoires(104)
 lancement a été publié avant le 1er juin 2013. (104)
 3 En dérogation aux articles 30 et 186, alinéa 2, de la présente loi, l’élection du bureau, de la présidence du Grand Conseil et des présidences des commissions s’effectue en janvier
 2015, en février 2016 et en mars 2017. La date du changement de la présidence de la commission des finances est réservée. (105)
+Modification du 29 janvier 2016
+
+4 Dès l’entrée en vigueur de la modification du 29 janvier 2016, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de motions
+figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(115)
 
 RSG
 
@@ -2015,6 +2023,8 @@ n.t. : 2/g, 66, 96, 106/2, 121/2, 142, 203/1, 203/4;
 a. : 2/e, 173A, 203/7, 208/2
 114. n. : 106/5, (d. : 107/2-4 >> 107/3-5) 107/2, ( d. : 108/1-2 >> 108/2-3) 108/1;
 n.t. : 106/2, 107A/1, 109/1, 115
+115. n. : 145/2, 145/3, 145/4, 145/5, 234/4;
+n.t. : 145 (note)
 
 14.06.2007 28.08.2007
 
@@ -2068,3 +2078,4 @@ n.t. : 106/2, 107A/1, 109/1, 115
 04.06.2015 29.08.2015
 
 05.06.2015 29.08.2015
+29.01.2016 30.03.2016
