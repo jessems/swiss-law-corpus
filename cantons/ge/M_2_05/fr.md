@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/170356/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/170358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -51,6 +51,9 @@ Chapitre II Production
 Art. 6 Qualité de la production
 1 La production agricole doit se réaliser dans le respect de la santé, de l’environnement, et des espèces animales.
 2 Les filières agroalimentaires fournissent les indications utiles quant au mode de production et à la traçabilité des produits.
+Art. 6A (5)
+La culture de plantes génétiquement modifiées pour les productions agricoles et la détention d’animaux de rentes génétiquement modifiés sont interdites sur le territoire cantonal, dans
+les limites du droit fédéral.
 Art. 7 Matières premières renouvelables
 La culture et l’utilisation locale de matières premières renouvelables issues de l’agriculture genevoise sont encouragées.
 Art. 8 Modes de production
@@ -90,7 +93,6 @@ Le canton favorise les améliorations structurelles et les mesures à caractère
 Section 1 Amélioration des structures
 Art. 18 Crédits d’investissements fédéraux
 Le canton est autorisé à recevoir de la Confédération des fonds destinés à financer des crédits d'investissements au sens de la loi fédérale.
-
 Art. 19 Crédits d’investissements cantonaux
 1 Des prêts ou des subventions destinés à soutenir des investissements peuvent être accordés en vue :
 a) d'améliorer la structure des exploitations agricoles;
@@ -167,12 +169,12 @@ financer les mesures prévues au chapitre IV de la présente loi. Ce fonds peut 
 3 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
 
 Chapitre VIII Procédures
+
 Art. 34 Octroi des prestations
 1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton.
 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
-
 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au
-noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie (4).(1)
+noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie (4).
 Art. 35 Délégation de compétences
 Le canton peut déléguer certaines tâches d’exécution de la présente loi à des organisations professionnelles reconnues.
 
@@ -234,14 +236,17 @@ Entrée en vigueur
 01.07.2010
 04.10.2013
 15.02.2014
+29.01.2016
 
 08.04.2008
 01.01.2011
 01.01.2014
 15.02.2014
+30.03.2016
 
 Modifications :
 1. n. : 34/3
 2. n.t. : 33/1
 3. n.t. : 30/1b
 4. n.t. : rectification selon 7C/1, B 2 05 (34/3)
+5. n. : 6A
