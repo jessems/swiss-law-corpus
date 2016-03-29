@@ -4,13 +4,14 @@ sr: "0.916.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/723_759_747"
 title: "Accordo internazionale del 25 gennaio 1924 che istituisce un Ufficio internazionale delle epizoozie a Parigi (con statuti)"
 lang: "it"
-version: "2005-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/723_759_747/20050105/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-723_759_747-20050105-it-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/723_759_747/20160330/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-723_759_747-20160330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.916.40
 Traduzione1
+
+0.916.40
 
 Accordo internazionale
 che istituisce un Ufficio internazionale delle epizoozie
@@ -20,17 +21,19 @@ Approvato dall’Assemblea federale il 12 febbraio 19262
 Strumento di ratifica depositato dalla Svizzera il 6 luglio 1926
 Entrato in vigore per la Svizzera il 6 luglio 1926
 
-(Stato 26 aprile 2005)
+(Stato 30 marzo 2016)
 
 I Governi della Repubblica Argentina, del Belgio, del Brasile, della Bulgaria,
 della Repubblica Cecoslovacca, della Danimarca, dell’Egitto, della Finlandia,
 della Francia, della Gran Bretagna, della Grecia, del Guatemala, dell’Italia,
 del Lussemburgo, del Marocco, del Messico, del Principato di Monaco,
-dei Paesi Bassi, del Perù, della Polonia, del Portogallo, della Rumenia,
-del Siam, della Spagna, della Svezia, della Svizzera, della Tunisia e dell’Ungheria,
+dei Paesi Bassi, del Perù, della Polonia, del Portogallo, della
+Rumenia,del Siam, della Spagna, della Svezia, della Svizzera, della Tunisia e
+dell’Ungheria,
 avendo reputato utile di organizzare l’Ufficio internazionale delle epizoozie contemplato nei voti espressi dalla Conferenza internazionale per lo studio delle epizoozie,
-del 27 maggio 1921, hanno risolto di concludere a questo scopo un Accordo ed hanno
-stipulato quanto segue:
+del 27 maggio 1921, hanno risolto di concludere a questo scopo un Accordo ed
+hanno stipulato quanto segue:
+
 Art. 1
 Le alte Parti contraenti si impegnano a fondare e a mantenere un Ufficio internazionale delle epizoozie che avrà sede a Parigi.
 Art. 2
@@ -44,17 +47,17 @@ mantenimento dello stesso si sopperisce mediante contributi degli Stati contraen
 fissati secondo le condizioni stabilite negli Statuti organici previsti nell’art. 2.
 
 CS 14 175
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 RU 42 746
+
+1
+2
 
 1
 
 0.916.40
 
-Agricoltura
+Produzione agricola
 
 Art. 4
 Le somme che costituiscono il contributo di ciascuno degli Stati contraenti sono
@@ -82,13 +85,6 @@ Il presente Accordo è conchiuso per un periodo di sette anni. Spirato questo te
 esso continuerà ad essere in vigore per un nuovo periodo di sette anni fra gli Stati che
 non abbiano notificato, un anno prima della scadenza di questo periodo, l’intenzione
 di farne cessare gli effetti per quanto li concerne.
-
-2
-
-Ufficio internazionale delle epizoozie
-
-0.916.40
-
 In fede di che, i sottoscritti, a ciò debitamente autorizzati, hanno firmato, in un solo
 esemplare, il presente Accordo e l’hanno munito dei loro sigilli; questo esemplare
 resterà depositato negli archivi del Governo francese e copie certificate conformi
@@ -96,12 +92,12 @@ saranno consegnate, per via diplomatica, alle Parti contraenti.
 L’esemplare suddetto potrà essere firmato entro il 30 aprile 1924, inclusivamente.
 Fatto a Parigi, il 25 gennaio 1924.
 (Seguono le firme)
+2
 
-3
+Istituzione di un Ufficio internazionale delle epizoozie a Parigi.
+Acc. internazionale
 
 0.916.40
-
-Agricoltura
 
 Allegato
 
@@ -143,16 +139,15 @@ Art. 5
 I Governi mandano all’Ufficio:
 1.
 
-4
-
 per telegrafo – notificazione dei primi casi di peste bovina o di afta epizootica
 accertati in uno Stato o in una regione prima immuni;
 
+3
+
 0.916.40
-
-Ufficio internazionale delle epizoozie
-
 2.
+
+Produzione agricola
 
 a intervalli ordinari – dei bollettini compilati secondo un modello adottato dal
 Comitato, che diano informazioni circa la presenza e l’estensione delle
@@ -161,7 +156,7 @@ Peste bovina
 Afta epizootica
 Pleuropolmonite contagiosa
 Carbonchio ematico
-Vaiuolo ovino..
+Vaiuolo ovino.
 
 Rabbia
 Moccio(morva)
@@ -193,16 +188,18 @@ Il direttore è nominato dal Comitato.
 Il direttore assiste alle sedute del Comitato ed ha voto consultivo.
 La nomina e la revoca degli impiegati di qualsiasi categoria spetta al direttore, che ne
 rende conto al Comitato.
+
+4
+
+Istituzione di un Ufficio internazionale delle epizoozie a Parigi.
+Acc. internazionale
+
+0.916.40
+
 Art. 9
 Le informazioni raccolte dall’Ufficio sono portate a notizia degli Stati partecipanti per
 mezzo d’un bollettino o di comunicazioni speciali mandate loro o d’ufficio o a
 richiesta.
-5
-
-0.916.40
-
-Agricoltura
-
 Le notificazioni relative ai primi casi di peste bovina o di afta epizootica sono trasmesse telegraficamente, il più presto possibile, ai Governi ed ai Servizi sanitari.
 L’Ufficio espone, inoltre, periodicamente i risultati della sua attività in relazioni
 ufficiali che sono comunicate ai Governi partecipanti.
@@ -252,17 +249,17 @@ Art. 12
 Dai proventi annui è prelevata una somma destinata a costituire un fondo di riserva.
 L’importo totale di questa riserva, che non può superare l’ammontare del bilancio
 preventivo annuale, viene collocato in titoli di Stato di primo ordine.
+
+5
+
+0.916.40
+
+Produzione agricola
+
 Art. 13
 Per le spese di viaggio i membri del Comitato ricevono un’indennità, che è pagata coi
 fondi di cui l’Ufficio dispone per il suo funzionamento. Essi ricevono, inoltre, una
 indennità di presenza per ciascuna delle sedute cui assistono.
-
-6
-
-Ufficio internazionale delle epizoozie
-
-0.916.40
-
 Art. 14
 Il Comitato stabilisce la somma da stanziare annualmente nel suo bilancio preventivo
 per contribuire ad assicurare una pensione di riposo al personale dell’Ufficio.
@@ -277,13 +274,14 @@ L’Ufficio, dopo la chiusura d’ogni esercizio annuo, presenterà agli Stati p
 una relazione intorno alla gestione fatta dei fondi.
 (Seguono le firme)
 
-7
+6
 
 0.916.40
 
-Agricoltura
+Istituzione di un Ufficio internazionale delle epizoozie a Parigi.
+Acc. internazionale
 
-Campo d'applicazione il 5 gennaio 2005
+Campo d’applicazione il 30 marzo 20163
 Stati partecipanti
 
 Ratifica
@@ -302,6 +300,7 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahama
 Bahrein
 Bangladesh
 Barbados
@@ -321,17 +320,12 @@ Burundi
 Cambogia
 Camerun
 Canada
+Capo Verde
 Ciad
 Cile
 Cina
 Cina (Taiwan)
 Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
 
 25 luglio
 11 febbraio
@@ -344,6 +338,7 @@ Corea (Sud)
 9 febbraio
 30 giugno
 28 febbraio
+18 agosto
 27 agosto
 15 ottobre
 29 novembre
@@ -363,19 +358,14 @@ Corea (Sud)
 3 aprile
 21 febbraio
 14 aprile
+26 dicembre
 21 settembre
 2 aprile
 18 febbraio
 1° ottobre
 13 novembre
-2 gennaio
-22 dicembre
-20 giugno
-22 marzo
-2 marzo
-21 novembre
 
-8
+3
 
 Entrata in vigore
 
@@ -390,6 +380,7 @@ Entrata in vigore
 1925 A
 1928 A
 1995 A
+2010 A
 1993 A
 1997 A
 1999 A
@@ -409,17 +400,12 @@ Entrata in vigore
 1951 A
 1962 S
 1959 A
+2006 A
 1959 A
 1962 A
 1992 A
 1954 A
 1961 A
-1956 A
-1993 A
-1983 A
-1948 A
-2001 A
-1953 A
 
 25 luglio
 11 febbraio
@@ -432,6 +418,7 @@ Entrata in vigore
 9 febbraio
 30 giugno
 28 febbraio
+18 agosto
 27 agosto
 15 ottobre
 29 novembre
@@ -451,17 +438,12 @@ Entrata in vigore
 3 aprile
 1° gennaio
 14 aprile
+26 dicembre
 21 settembre
 2 aprile
 18 febbraio
 1° ottobre
 13 novembre
-2 gennaio
-22 dicembre
-20 giugno
-22 marzo
-2 marzo
-21 novembre
 
 1960
 1991
@@ -474,6 +456,7 @@ Entrata in vigore
 1925
 1928
 1995
+2010
 1993
 1997
 1999
@@ -493,21 +476,22 @@ Entrata in vigore
 1951
 1960
 1959
+2006
 1959
 1962
 1992
 1954
 1961
-1956
-1993
-1983
-1948
-2001
-1953
+
+RU 1974 994, 1981 1132, 1983 327, 1989 1572, 1992 678, 2005 1865 e 2016 1197.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
+
+7
 
 0.916.40
 
-Ufficio internazionale delle epizoozie
+Produzione agricola
 
 Stati partecipanti
 
@@ -516,12 +500,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -529,6 +520,7 @@ Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
+Figi
 Filippine
 Finlandia
 Francia
@@ -552,20 +544,19 @@ Haiti
 Honduras
 India
 Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Israele
-Italia
-Kazakistan
-Kenya
 
+2 gennaio
+22 dicembre
+20 giugno
+22 marzo
+2 marzo
+21 novembre
 28 giugno
 19 marzo
 13 gennaio
 4 settembre
 21 gennaio
+28 gennaio
 28 gennaio
 8 marzo
 6 gennaio
@@ -574,6 +565,7 @@ Kenya
 12 settembre
 13 gennaio
 2 novembre
+18 maggio
 29 novembre
 12 gennaio
 11 giugno
@@ -597,22 +589,23 @@ Kenya
 12 aprile
 30 maggio
 1° febbraio
-24 febbraio
-16 aprile
-30 maggio
-20 gennaio
-24 gennaio
-23 maggio
-23 aprile
-28 agosto
+
+8
 
 Entrata in vigore
 
+1956 A
+1993 A
+1983 A
+1948 A
+2001 A
+1953 A
 1993 A
 1962 A
 1992 A
 1972 A
 1925
+2003 A
 2003 A
 1963 A
 1927
@@ -621,6 +614,7 @@ Entrata in vigore
 1994 A
 1992 A
 1977 A
+2007 A
 1985 A
 1925
 1926
@@ -644,20 +638,19 @@ Entrata in vigore
 1994 A
 1924 A
 1954 A
-1959 A
-1928 A
-1924 A
-1995 A
-1949 A
-1927
-1993 A
-1964 A
 
+2 gennaio
+22 dicembre
+20 giugno
+22 marzo
+2 marzo
+21 novembre
 28 giugno
 19 marzo
 13 gennaio
 4 settembre
 21 gennaio
+28 gennaio
 28 gennaio
 8 marzo
 6 gennaio
@@ -666,6 +659,7 @@ Entrata in vigore
 12 settembre
 13 gennaio
 2 novembre
+18 maggio
 29 novembre
 12 gennaio
 11 giugno
@@ -689,20 +683,19 @@ Entrata in vigore
 12 aprile
 30 maggio
 1° febbraio
-24 febbraio
-16 aprile
-30 maggio
-20 gennaio
-24 gennaio
-23 maggio
-23 aprile
-28 agosto
 
+1956
+1993
+1983
+1948
+2001
+1953
 1993
 1962
 1992
 1972
 1925
+2003
 2003
 1963
 1927
@@ -711,6 +704,7 @@ Entrata in vigore
 1994
 1992
 1977
+2007
 1985
 1925
 1926
@@ -734,19 +728,11 @@ Entrata in vigore
 1994
 1924
 1954
-1959
-1928
-1924
-1995
-1949
-1927
-1993
-1964
-9
 
 0.916.40
 
-Agricoltura
+Istituzione di un Ufficio internazionale delle epizoozie a Parigi.
+Acc. internazionale
 
 Stati partecipanti
 
@@ -755,28 +741,41 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kazakistan
+Kenya
 Kirghizistan
 Kuwait
 Laos
 Lesotho
 Lettonia
 Libano
+Liberia
 Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
 Mauritania
 Maurizio
 Messico
+Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -785,11 +784,203 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
+
+24 febbraio
+16 aprile
+30 maggio
+20 gennaio
+24 gennaio
+23 maggio
+23 aprile
+28 agosto
+8 luglio
+16 marzo
+6 febbraio
+22 giugno
+29 maggio
+1° ottobre
+30 maggio
+7 aprile
+1° gennaio
+1° gennaio
+24 marzo
+10 settembre
+29 settembre
+30 marzo
+19 marzo
+7 novembre
+25 gennaio
+27 aprile
+6 maggio
+21 agosto
+20 novembre
+7 dicembre
+6 marzo
+24 gennaio
+3 marzo
+4 maggio
+10 agosto
+16 marzo
+24 agosto
+10 dicembre
+12 marzo
+8 febbraio
+7 luglio
+20 giugno
+9 giugno
+
+Entrata in vigore
+
+1959 A
+1928 A
+1924 A
+1995 A
+1949 A
+1927
+1993 A
+1964 A
+1992 A
+1988 A
+1951 A
+1984 A
+1992 A
+1948 A
+2014 A
+1982 A
+2008 A
+1932 A
+1928
+1993 A
+1969 S
+1984 A
+1970 A
+2007 A
+1961 A
+1989 A
+1925
+1959 A
+1985 A
+1949
+2009 A
+1995 A
+1925
+1989 A
+2007 A
+1949 A
+1989 A
+1990 A
+1998 A
+2001 A
+1959 A
+1969 A
+1947 A
+
+24 febbraio
+16 aprile
+30 maggio
+20 gennaio
+24 gennaio
+23 maggio
+23 aprile
+28 agosto
+8 luglio
+16 marzo
+6 febbraio
+22 giugno
+29 maggio
+1° ottobre
+30 maggio
+7 aprile
+1° gennaio
+1° gennaio
+24 marzo
+10 settembre
+26 giugno
+30 marzo
+19 marzo
+7 novembre
+25 gennaio
+27 aprile
+6 maggio
+21 agosto
+20 novembre
+7 dicembre
+6 marzo
+24 gennaio
+3 marzo
+4 maggio
+10 agosto
+16 marzo
+24 agosto
+10 dicembre
+12 marzo
+8 febbraio
+7 luglio
+20 giugno
+9 giugno
+
+1959
+1928
+1924
+1995
+1949
+1927
+1993
+1964
+1992
+1988
+1951
+1984
+1992
+1948
+2014
+1982
+2008
+1932
+1928
+1993
+1960
+1984
+1970
+2007
+1961
+1989
+1925
+1959
+1985
+1949
+2009
+1995
+1925
+1989
+2007
+1949
+1989
+1990
+1998
+2001
+1959
+1969
+1947
+9
+
+0.916.40
+
+Produzione agricola
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
 Nuova Zelanda
 Oman
 Paesi Bassi
 Pakistan
 Panama
+Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
@@ -799,209 +990,15 @@ Regno Unito
 Isole Falkland
 Montserrat
 Rep. Centrafricana
-
-8 luglio
-16 marzo
-6 febbraio
-22 giugno
-29 maggio
-1° ottobre
-7 aprile
-1° gennaio
-24 marzo
-10 settembre
-29 settembre
-30 marzo
-19 marzo
-25 gennaio
-27 aprile
-6 maggio
-21 agosto
-20 novembre
-7 dicembre
-24 gennaio
-3 marzo
-4 maggio
-16 marzo
-24 agosto
-10 dicembre
-12 marzo
-8 febbraio
-7 luglio
-20 giugno
-9 giugno
-19 agosto
-16 aprile
-26 agosto
-21 marzo
-28 dicembre
-12 dicembre
-16 marzo
-18 febbraio
-17 giugno
-6 maggio
-11 luglio
-8 settembre
-16 aprile
-4 agosto
-
-10
-
-Entrata in vigore
-
-1992 A
-1988 A
-1951 A
-1984 A
-1992 A
-1948 A
-1982 A
-1932 A
-1928
-1993 A
-1969 S
-1984 A
-1970 A
-1961 A
-1989 A
-1925
-1959 A
-1985 A
-1949
-1995 A
-1925
-1989 A
-1949 A
-1989 A
-1990 A
-1998 A
-2001 A
-1959 A
-1969 A
-1947 A
-1924 A
-1984 A
-1926
-1949 A
-1977 A
-1967 A
-1998
-1925
-1926
-1994 A
-1925
-1927 A
-1964 A
-1959 A
-
-8 luglio
-16 marzo
-6 febbraio
-22 giugno
-29 maggio
-1° ottobre
-7 aprile
-1° gennaio
-24 marzo
-10 settembre
-26 giugno
-30 marzo
-19 marzo
-25 gennaio
-27 aprile
-6 maggio
-21 agosto
-20 novembre
-7 dicembre
-24 gennaio
-3 marzo
-4 maggio
-16 marzo
-24 agosto
-10 dicembre
-12 marzo
-8 febbraio
-7 luglio
-20 giugno
-9 giugno
-19 agosto
-16 aprile
-26 agosto
-21 marzo
-28 dicembre
-12 dicembre
-16 marzo
-18 febbraio
-17 giugno
-6 maggio
-11 luglio
-8 settembre
-16 aprile
-4 agosto
-
-1992
-1988
-1951
-1984
-1992
-1948
-1982
-1932
-1928
-1993
-1960
-1984
-1970
-1961
-1989
-1925
-1959
-1985
-1949
-1995
-1925
-1989
-1949
-1989
-1990
-1998
-2001
-1959
-1969
-1947
-1924
-1984
-1926
-1949
-1977
-1967
-1998
-1925
-1926
-1994
-1925
-1927
-1964
-1959
-
-0.916.40
-
-Ufficio internazionale delle epizoozie
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
 Repubblica Ceca
 Romania
 Ruanda
 Russia
+San Marino
 São Tomé e Príncipe
+Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1013,6 +1010,7 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -1020,6 +1018,204 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor Est
+
+19 agosto
+16 aprile
+26 agosto
+21 marzo
+28 dicembre
+16 luglio
+12 dicembre
+16 marzo
+18 febbraio
+17 giugno
+6 maggio
+11 luglio
+8 settembre
+16 aprile
+4 agosto
+15 marzo
+16 luglio
+7 maggio
+29 ottobre
+9 aprile
+8 maggio
+20 maggio
+22 febbraio
+21 novembre
+13 aprile
+2 novembre
+24 ottobre
+3 maggio
+30 dicembre
+10 maggio
+11 febbraio
+12 marzo
+29 luglio
+4 novembre
+10 ottobre
+30 maggio
+10 gennaio
+17 settembre
+6 luglio
+23 novembre
+21 settembre
+9 maggio
+6 maggio
+16 novembre
+
+10
+
+Entrata in vigore
+
+1924 A
+1984 A
+1926
+1949 A
+1977 A
+2009 A
+1967 A
+1998
+1925
+1926
+1994 A
+1925
+1927 A
+1964 A
+1959 A
+1993 A
+1927
+2002 A
+1927 A
+2009 A
+2002 A
+2010 A
+1961 A
+2002 A
+1970 A
+1993 A
+1986 A
+1993 A
+1991 A
+1974 A
+1927
+1971 A
+1975 A
+1936 A
+1959 A
+2014 A
+2002 A
+1925
+1926
+1970 A
+1992 A
+1967 A
+1927
+2010 A
+
+19 agosto
+16 aprile
+26 agosto
+21 marzo
+28 dicembre
+16 luglio
+12 dicembre
+16 marzo
+18 febbraio
+17 giugno
+6 maggio
+11 luglio
+8 settembre
+16 aprile
+4 agosto
+15 marzo
+16 luglio
+7 maggio
+29 ottobre
+9 aprile
+8 maggio
+20 maggio
+22 febbraio
+21 novembre
+13 aprile
+2 novembre
+24 ottobre
+3 maggio
+30 dicembre
+10 maggio
+11 febbraio
+12 marzo
+29 luglio
+4 novembre
+10 ottobre
+30 maggio
+10 gennaio
+17 settembre
+6 luglio
+23 novembre
+21 settembre
+9 maggio
+6 maggio
+16 novembre
+
+1924
+1984
+1926
+1949
+1977
+2009
+1967
+1998
+1925
+1926
+1994
+1925
+1927
+1964
+1959
+1993
+1927
+2002
+1927
+2009
+2002
+2010
+1961
+2002
+1970
+1993
+1986
+1993
+1991
+1974
+1927
+1971
+1975
+1936
+1959
+2014
+2002
+1925
+1926
+1970
+1992
+1967
+1927
+2010
+
+0.916.40
+
+Istituzione di un Ufficio internazionale delle epizoozie a Parigi.
+Acc. internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
 Togo
 Trinidad e Tobago
 Tunisia
@@ -1037,31 +1233,6 @@ Yemen
 Zambia
 Zimbabwe
 
-15 marzo
-16 luglio
-7 maggio
-29 ottobre
-8 maggio
-22 febbraio
-21 novembre
-13 aprile
-2 novembre
-24 ottobre
-3 maggio
-30 dicembre
-10 maggio
-11 febbraio
-12 marzo
-29 luglio
-4 novembre
-10 ottobre
-10 gennaio
-17 settembre
-6 luglio
-23 novembre
-21 settembre
-9 maggio
-6 maggio
 12 agosto
 18 maggio
 14 febbraio
@@ -1081,31 +1252,6 @@ Zimbabwe
 
 Entrata in vigore
 
-1993 A
-1927
-2002 A
-1927 A
-2002 A
-1961 A
-2002 A
-1970 A
-1993 A
-1986 A
-1993 A
-1991 A
-1974 A
-1927
-1971 A
-1975 A
-1936 A
-1959 A
-2002 A
-1925
-1926
-1970 A
-1992 A
-1967 A
-1927
 1968 A
 1998 A
 1925
@@ -1123,31 +1269,6 @@ Entrata in vigore
 1970 S
 1961 A
 
-15 marzo
-16 luglio
-7 maggio
-29 ottobre
-8 maggio
-22 febbraio
-21 novembre
-13 aprile
-2 novembre
-24 ottobre
-3 maggio
-30 dicembre
-10 maggio
-11 febbraio
-12 marzo
-29 luglio
-4 novembre
-10 ottobre
-10 gennaio
-17 settembre
-6 luglio
-23 novembre
-21 settembre
-9 maggio
-6 maggio
 12 agosto
 18 maggio
 14 febbraio
@@ -1165,31 +1286,6 @@ Entrata in vigore
 24 ottobre
 11 dicembre
 
-1993
-1927
-2002
-1927
-2002
-1961
-2002
-1970
-1993
-1986
-1993
-1991
-1974
-1927
-1971
-1975
-1936
-1959
-2002
-1925
-1926
-1970
-1992
-1967
-1927
 1968
 1998
 1925
@@ -1213,4 +1309,4 @@ Entrata in vigore
 
 12
 
-Agricoltura
+Produzione agricola
