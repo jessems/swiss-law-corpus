@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2014-05-10"
-source: "https://www.lexfind.ch/tolv/178815/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/178816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -364,43 +364,18 @@ L'autorité indépendante pour autoriser à titre exceptionnel le prélèvement 
 Art. 60 Prélèvement et transplantation – Prélèvement à des fins étrangères à la transplantation
 Le prélèvement d’organes, de tissus ou de cellules sur une personne décédée est autorisé à d’autres fins uniquement avec le consentement exprès du donneur ou de ses proches. Les
 proches ne peuvent s’opposer au prélèvement lorsque la personne décédée y a expressément consenti de son vivant.
-Art. 61 Recherche biomédicale avec des personnes – Principes
-1 Toute recherche biomédicale impliquant des personnes doit être menée conformément aux règles des bonnes pratiques des essais cliniques et épidémiologiques, reconnues au
-niveau national, dont le but est de garantir la protection des sujets de recherche et d’assurer la qualité des résultats.
-2 Une recherche biomédicale impliquant des personnes doit en particulier respecter les conditions suivantes :
-a) l’investigateur responsable est titulaire d’un diplôme fédéral de médecin ou de médecin dentiste ou d’un diplôme équivalent et a l’autorisation de pratiquer la médecine ou la
-médecine dentaire;
-b) les risques prévisibles pour les sujets de recherche ne sont pas disproportionnés par rapport aux bénéfices potentiels de la recherche;
-c) toutes les mesures nécessaires ont été prises pour protéger la santé, le bien-être et les droits des sujets de recherche, le promoteur, l’investigateur et, le cas échéant,
-l’organisme de recherche ayant convenu dans l’intérêt des sujets des modalités visant à prévenir tout dommage dans le cadre de la recherche et veillé en particulier à garantir le
-suivi médical des sujets;
-d) la protection des données relatives aux sujets de recherche est garantie;
-e) les sujets de recherche ont donné leur consentement libre, exprès et éclairé, par écrit ou attesté par écrit, après avoir été informés notamment sur la nature et le but de la
-recherche, l’ensemble des contraintes, des actes et des analyses impliqués, l’existence éventuelle d’autres traitements que ceux qui sont prévus dans la recherche, les risques et
-les inconforts prévisibles, les bénéfices potentiels, leur droit à une compensation en cas de dommages imputables à la recherche, leur droit de retirer leur consentement à tout
-moment sans préjudice pour la poursuite des soins;
-f) la recherche a obtenu l’avis favorable de la ou des commissions d’éthique de la recherche compétentes.
-3 Toute recherche biomédicale qui n’est pas obligatoirement notifiée à une autorité nationale doit l’être à l’autorité cantonale compétente, selon la procédure fixée par le Conseil d’Etat.
-4 Pour le surplus, les dispositions de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000, sont applicables à toute recherche biomédicale.
-Art. 62 Recherche biomédicale avec des personnes – Conflits d’intérêt
-1 Le promoteur, l’investigateur et, le cas échéant, l’organisme de recherche doivent informer la commission d’éthique de la recherche compétente des conflits d’intérêts, de nature
-financière ou autre, qui peuvent influencer le déroulement de la recherche, l’analyse et la publication des résultats, ainsi que les mesures adoptées afin d’en prévenir les effets.
-2 Une recherche ne peut être entreprise que si l’investigateur a un droit d’accès à toutes les données brutes et si sa liberté de publier les résultats obtenus, positifs ou négatifs, est
-garantie.
-3 L’investigateur rend public par tout moyen approprié les résultats de la recherche dans un délai raisonnable.
-Art. 63 Recherche biomédicale avec des personnes – Registre des sujets de recherche
-1 Il est créé un registre des sujets de recherche afin de s'assurer que ceux-ci ne participent pas simultanément à plusieurs recherches impliquant des personnes et respectent le délai
-d'attente entre chaque recherche à laquelle ils participent.
-2 Doit être inscrite dans le registre des sujets de recherche toute personne qui participe à une recherche sans bénéfice direct attendu pour sa santé (volontaire sain).
-3 Le Conseil d’Etat peut étendre le champ d'application du registre à d'autres recherches que celles mentionnées à l'alinéa 2. Il règle en outre le détail de l'organisation, du financement
-et du contrôle du registre des sujets de recherche.
-Art. 64 Recherche biomédicale avec des personnes – Commission d’éthique de la recherche
-1 La commission d’éthique de la recherche compétente procède à l’évaluation éthique des projets de recherche et en vérifie la qualité scientifique. Ce faisant, elle veille à préserver les
-droits, la sécurité et le bien-être des sujets de recherche conformément aux règles reconnues des bonnes pratiques des essais cliniques et épidémiologiques.
-2 La commission d’éthique accorde une attention toute particulière aux recherches impliquant des populations vulnérables ou en situation d’urgence médicale.
-3 Le Conseil d’Etat fixe les exigences que doivent remplir ces commissions, en particulier le détail de leur compétence, leur composition, la procédure de désignation de leurs membres,
-leur mode de fonctionnement, leur financement et la procédure de surveillance dont elles font l’objet.
-4 Le département autorise les commissions d’éthique de la recherche compétentes.
+Art. 61(16) Recherche sur l'être humain – Principes
+Toute recherche sur l'être humain doit être conduite en respect des dispositions de la loi fédérale relative à la recherche sur l'être humain, du 30 septembre 2011, et de ses
+ordonnances, le Conseil d'Etat fixant les modalités d'application de ladite loi.
+Art. 62(16) Recherche sur l'être humain – Commission d'éthique
+1 Une commission cantonale d'éthique de la recherche est instituée (ci-après : la commission d'éthique). Elle est rattachée administrativement au département.
+2 En sa qualité de commission officielle, la commission d’éthique est placée sous la surveillance du Conseil d'Etat.
+Art. 63(16) Recherche sur l'être humain – Composition de la commission d'éthique
+1 La commission d'éthique est composée conformément à l'article 1 de l'ordonnance fédérale d'organisation concernant la loi relative à la recherche sur l'être humain, du 20 septembre
+2013. Elle comprend au maximum 40 membres. Pour le surplus, le Conseil d'Etat fixe sa composition et ses règles de fonctionnement par voie réglementaire.
+2 La commission d'éthique peut constituer en son sein des sous-commissions pour évaluer les protocoles de recherche.
+Art. 64(16) Recherche sur l'être humain – Emoluments
+Le département peut prélever des émoluments pour l'évaluation des dossiers traités par la commission d'éthique.
 Art. 65 Formation des professionnels de la santé
 1 La participation des patients à des activités spécifiques de formation des professionnels de la santé requiert leur consentement ou l’accord de leur représentant légal, la volonté des
 patients devant toujours être respectée.
@@ -415,7 +390,6 @@ Tribunal de protection de l'adulte et de l'enfant.
 Art. 68 Constatation de la mort
 1 La confirmation de l'annonce d'un décès par l'arrondissement de l'état civil ne peut être délivrée que sur la base d'un certificat de décès original établi par un médecin. (12)
 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser
-
 le certificat de décès. Il délivre alors un simple constat de décès et avise les autorités compétentes pour procéder à la levée de corps.
 Art. 69(12) Sort du cadavre et sépulture
 1 Les autorisations d'incinérer, de transporter ou d'exhumer un corps sont délivrées conformément aux dispositions de la loi sur les cimetières, du 20 septembre 1876, et de son
@@ -435,6 +409,7 @@ Art. 71 Champ d’application
 1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact avec leurs patients ou en traitant leurs données médicales et dont l’activité
 doit être contrôlée pour des raisons de santé publique. (15)
 2 Tout soin qui, compte tenu de la formation et de l’expérience requises pour le prodiguer, relève spécifiquement d’une profession soumise à la présente loi ne peut être fourni que par
+
 une personne ayant le droit de pratiquer cette profession.
 3 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur droit de pratique.
 Art. 71A(4) Professions médicales universitaires
@@ -493,7 +468,6 @@ et imminent pour la santé du patient.
 Art. 82 Objection de conscience
 1 Le professionnel de la santé ne peut être tenu de fournir, directement ou indirectement, des soins incompatibles avec ses convictions éthiques ou religieuses.
 2 L’objecteur doit dans tous les cas donner au patient les informations nécessaires afin que ce dernier puisse obtenir, par d’autres professionnels de la santé, les soins qu’il n’est pas
-
 disposé à lui fournir.
 3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes les mesures nécessaires pour écarter le danger , même si elles sont
 contraires à ses convictions éthiques ou religieuses.
@@ -513,6 +487,7 @@ Art. 86 Formation continue
 1 Tout professionnel de la santé doit suivre régulièrement une formation continue.
 2 Le Conseil d’Etat encourage les professionnels de la santé à compléter leur formation.
 3 Le Conseil d’Etat règle les modalités de la formation continue en concertation avec les associations professionnelles concernées dans la mesure où celles-ci ne sont pas réglées par
+
 une disposition fédérale.
 Art. 87 Secret professionnel – Principe
 1 Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel.
@@ -571,7 +546,6 @@ Art. 98 Inscription dans les registres
 3 Les personnes inscrites dans les registres sont tenues d’informer le département de tout fait pouvant entraîner une modification de leur inscription.
 4 Les registres sont publics.
 Art. 99 Devoirs
-
 1 Une personne qui ne pratique pas une profession de la santé et qui recourt à une pratique complémentaire doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du
 patient ou d’un professionnel de la santé. En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la
 santé.
@@ -593,6 +567,7 @@ Art. 100 Définition et champ d’application
 1 Par institution de santé, on entend tout établissement, organisation, institut ou service qui a, parmi ses missions, celle de fournir des soins.
 2 Le Conseil d’Etat détermine les catégories d’institutions de santé. (15)
 3 Les cabinets individuels ou de groupe ne sont pas soumis au présent chapitre.
+
 Art. 101 Autorisation d’exploitation
 1 Afin de protéger la santé des patients et de la population et de garantir des soins appropriés de qualité, la création, l’extension, la transformation et l’exploitation de toute institution de
 santé sont soumises à autorisation.
@@ -654,7 +629,6 @@ Art. 112 Interdiction
 Le département peut interdire la fabrication et/ou la mise sur le marché de médicaments préparés d’après une formule magistrale, officinale ou d’après une formule propre à
 l’établissement titulaire d’une autorisation de fabrication s’ils sont inadaptés ou s’ils présentent un danger pour la santé.
 Art. 113 Prescription de médicaments
-
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
 tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
@@ -673,6 +647,7 @@ Art. 116 Autorisation du commerce de détail
 2 Les institutions de santé remettant des médicaments doivent posséder une autorisation délivrée par le département.
 3 Cette autorisation n’est accordée qu’aux institutions disposant du personnel, des locaux et des équipements tels que fixés par le Conseil d’Etat, les compétences de l’autorité fédérale
 compétente étant réservées.
+
 4 La remise des médicaments rangés par l’Institut suisse des produits thérapeutiques dans la catégorie des médicaments en vente libre n’est pas soumise à autorisation.
 Art. 117 Publicité
 Les dispositions de l’article 89 concernant la publicité s’appliquent par analogie au titulaire d’une autorisation de commerce de détail.
@@ -734,7 +709,6 @@ Art. 126 Mesures administratives
 au droit.(15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
 b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
-
 c) ordonner la fermeture de locaux;
 d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités.
 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité.
@@ -762,6 +736,7 @@ b) le médecin cantonal et le pharmacien cantonal, s’agissant des amendes n’
 Dispositions particulières
 
 5 L’amende peut être prononcée en plus de l’interdiction de pratiquer.
+
 6 Les sanctions administratives peuvent être accompagnées de l’injonction de suivre une formation complémentaire ou de procéder aux aménagements nécessaires pour se mettre en
 conformité avec les conditions de pratique ou d’exploitation.
 7 A titre de mesure provisionnelle, pendant toute procédure disciplinaire, le département ou, sur délégation, le médecin cantonal ou le pharmacien cantonal peuvent limiter l’autorisation
@@ -828,7 +803,6 @@ l) aura, sans droit, proposé à la vente, administré ou remis des produits th�
 m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’Etat en application de l’article 124.
 2 La tentative et la complicité sont punissables. (4)
 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4)
-
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007. (9)
 Art. 135 (6) Voies de droit
 1 Toute décision prise en vertu de la présente loi peut faire l’objet d’un recours dans les 30 jours auprès de la chambre administrative de la Cour de justice. (15)
@@ -848,6 +822,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 138 Dispositions transitoires
 1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci
 dès l'entrée en vigueur de la présente loi.
+
 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux
 médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants
 continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession.
@@ -910,6 +885,10 @@ L sur la santé
 01.02.2014
 10.05.2014
 
+29.01.2016
+
+30.03.2016
+
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
 1. n.t. : 16/1i
@@ -932,3 +911,4 @@ n.t. : 58/1, 58/3
 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B;
 n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 a. : 41
+16. n.t. : 61, 62, 63, 64
