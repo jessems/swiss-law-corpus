@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2014-11-26"
-source: "https://www.lexfind.ch/tolv/175758/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/175759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -301,8 +301,8 @@ derniers au revenu et à la fortune de la société;
 d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil
 fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie.(28)
 2 Un double de l’attestation doit être adressé au contribuable.
-3 Les fonds de placement doivent remettre au département, pour chaque période fiscale, une attestation portant sur les éléments déterminants pour l’imposition des immeubles en
-propriété directe et leur rendement.
+3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur
+tous les éléments déterminants pour l’imposition de ces immeubles.(32)
 4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles
 emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.
 
@@ -746,6 +746,7 @@ n.t. : 12/1g
 31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
 n.t. : 12/1s
+32. n.t. : 34/3
 
 01.01.2007
 30.05.2006
@@ -787,3 +788,5 @@ n.t. : 12/1s
 
 15.02.2014 15.02.2014
 05.06.2014 06.09.2014
+
+29.01.2016 30.03.2016
