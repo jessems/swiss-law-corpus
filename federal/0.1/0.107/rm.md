@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "rm"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-rm-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20160330/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20160330-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -42,7 +42,7 @@ politica u tenor in’autra opiniun, tenor derivanza naziunala u sociala, tenor 
 tenor naschientscha u tenor in auter status,
 renviond al fatg che las Naziuns Unidas han proclamà en la Decleraziun universala
 dals dretgs umans ch’ils uffants hajan in dretg spezial d’assistenza e da sustegn,
-en la persvasiun che la famiglia sco unitad fundamentala da la societad e sco ambient natiral per la creschientscha e per il bainstar da tut ses commembers, en spezial
+
 CULF 1998 2055; Fegl uffizial federal 1994 V 1
 1
 Il text original franzos sa chatta sut il medem numer en l’ediziun franzosa da questa
@@ -58,6 +58,7 @@ CS 0.120
 
 Dretgs umans e libertads fundamentalas
 
+en la persvasiun che la famiglia sco unitad fundamentala da la societad e sco ambient natiral per la creschientscha e per il bainstar da tut ses commembers, en spezial
 dals uffants, stoppia retschaiver la protecziun e l’assistenza ch’ella dovra per pudair
 ademplir cumplainamain sias incumbensas en la societad,
 renconuschend che l’uffant duess crescher si – per pudair sviluppar cumplainamain
@@ -926,9 +927,9 @@ che la notificaziun è entrada tar il secretari general.
 
 20
 
-0.107
-
 Dretgs da l’uffant
+
+0.107
 
 Art. 53
 Il secretari general da las Naziuns Unidas vegn designà sco depositari da questa
@@ -941,6 +942,12 @@ Per confermar quai han ils plenipotenziaris sutsegnads, ch’èn autorisads duid
 da lur regenzas da far quai, suttascrit questa Convenziun.
 Concludida a New York ils 20 da november 1989
 (I suondan las suttascripziuns)
+
+21
+
+0.107
+
+Dretgs umans e libertads fundamentalas
 
 Champ d’applicaziun da la Convenziun ils 21 da matg 20147
 Stadis participants
@@ -969,6 +976,27 @@ Bahamas*
 Bahrain
 Bangladesch*
 Barbados
+Bielorussia
+Belgia* **
+Belize
+Benin
+Butan
+Bolivia
+Bosnia ed Erzegovina
+Botsuana*
+Brasilia
+Brunei*
+Bulgaria
+Burkina Faso
+Burundi
+Chile
+China*
+Hongkong a
+Macao
+Inslas da Cook*
+Costa Rica
+Costa d’Ivur
+Danemarc* **
 
 28 da mars
 1994
@@ -997,97 +1025,6 @@ Barbados
 1990
 9 d’october
 1990
-
-27 d’avrigl
-1994
-2 da settember 1990
-28 da mars
-1992
-16 da matg
-1993
-1. da favrer
-1996
-4 da schaner 1991
-4 da november 1993
-15 da fanadur 1992
-3 da schaner 1991
-23 da fanadur 1993
-12 da settember 1992
-13 da zercladur 1991
-16 da schaner 1991
-22 da mars
-1991
-14 da mars
-1992
-2 da settember 1990
-8 da november 1990
-
-7
-
-CULF 1998 2055, 2004 339, 2007 417, 2010 1619 e 2014 1311. Ina versiun
-actualisada dal champ d’applicaziun sa chatta sin la pagina d’internet dal DFAE
-(http://www.eda.admin.ch/vertraege).
-
-21
-
-0.107
-
-Dretgs umans e libertads fundamentalas
-
-Stadis participants
-
-Ratificaziun
-Participaziun (P)
-Decleraziun da
-successiun (S)
-
-Entrada en vigur
-
-Bielorussia
-Belgia* **
-Belize
-Benin
-Butan
-Bolivia
-Bosnia ed Erzegovina
-Botsuana*
-Brasilia
-Brunei*
-Bulgaria
-Burkina Faso
-Burundi
-Chile
-China*
-Hongkonga
-Macao
-Inslas da Cook*
-Costa Rica
-Costa d’Ivur
-Danemarc* **
-Germania* **
-Dominica
-Republica Dominicana
-Dschibuti*
-Ecuador
-El Salvador
-Eritrea
-Estonia
-Fidschi
-Finlanda**
-Frantscha*
-Gabun
-Gambia
-Georgia
-Ghana
-Grenada
-Grezia
-Guatemala
-Guinea
-Guinea-Bissau
-Gujana
-Haiti
-Sontga Sedia*
-
 1. d’october
 1990
 16 da december 1991
@@ -1121,6 +1058,125 @@ Sontga Sedia*
 4 da favrer
 1991
 19 da fanadur 1991
+
+27 d’avrigl
+1994
+2 da settember 1990
+28 da mars
+1992
+16 da matg
+1993
+1. da favrer
+1996
+4 da schaner 1991
+4 da november 1993
+15 da fanadur 1992
+3 da schaner 1991
+23 da fanadur 1993
+12 da settember 1992
+13 da zercladur 1991
+16 da schaner 1991
+22 da mars
+1991
+14 da mars
+1992
+2 da settember 1990
+8 da november 1990
+31 d’october
+1990
+15 da schaner 1992
+2 da settember 1990
+2 da settember 1990
+2 da settember 1990
+2 da settember 1990
+6 da mars
+1992
+13 d’avrigl
+1995
+24 d’october
+1990
+26 da schaner 1996
+3 da fanadur 1991
+30 da settember 1990
+18 da november 1990
+12 da settember 1990
+1. d’avrigl
+1992
+7 da settember 1994
+20 da december 1999
+6 da fanadur 1997
+20 da settember 1990
+6 da mars
+1991
+18 d’avust
+1991
+
+7
+
+22
+
+CULF 1998 2055, 2004 339, 2007 417, 2010 1619 e 2014 1311. Ina versiun
+actualisada dal champ d’applicaziun sa chatta sin la pagina d’internet dal DFAE
+(http://www.eda.admin.ch/vertraege).
+
+0.107
+
+Dretgs da l’uffant
+
+Stadis participants
+
+Ratificaziun
+Participaziun (P)
+Decleraziun da
+successiun (S)
+
+Entrada en vigur
+
+Germania* **
+Dominica
+Republica Dominicana
+Dschibuti*
+Ecuador
+El Salvador
+Eritrea
+Estonia
+Fidschi
+Finlanda**
+Frantscha*
+Gabun
+Gambia
+Georgia
+Ghana
+Grenada
+Grezia
+Guatemala
+Guinea
+Guinea-Bissau
+Gujana
+Haiti
+Sontga Sedia*
+Honduras
+India*
+Indonesia
+Irac*
+Iran*
+Irlanda**
+Islanda*
+Italia**
+Israel
+Giamaica
+Giapun*
+Jemen
+Jordania*
+Cambodscha
+Camerun
+Canada*
+Cap verd
+Kasachstan
+Katar*
+Kenia
+Kirghisistan
+
 6 da mars
 1992
 13 da mars
@@ -1157,123 +1213,6 @@ Sontga Sedia*
 8 da zercladur 1995
 20 d’avrigl
 1990
-
-31 d’october
-1990
-15 da schaner 1992
-2 da settember 1990
-2 da settember 1990
-2 da settember 1990
-2 da settember 1990
-6 da mars
-1992
-13 d’avrigl
-1995
-24 d’october
-1990
-26 da schaner 1996
-3 da fanadur 1991
-30 da settember 1990
-18 da november 1990
-12 da settember 1990
-1. d’avrigl
-1992
-7 da settember 1994
-20 da december 1999
-6 da fanadur 1997
-20 da settember 1990
-6 da mars
-1991
-18 d’avust
-1991
-5 d’avrigl
-1992
-12 d’avrigl
-1991
-11 da fanadur 1991
-5 da schaner 1991
-2 da settember 1990
-2 da settember 1990
-2 da settember 1994
-20 da november 1991
-12 da settember 1993
-20 da fanadur 1991
-6 da settember 1990
-11 da mars
-1994
-7 da settember 1990
-2 da fanadur 1994
-2 da settember 1990
-5 da december 1990
-10 da zercladur 1993
-2 da settember 1990
-2 da settember 1990
-19 da settember 1990
-13 da favrer
-1991
-8 da fanadur 1995
-2 da settember 1990
-
-22
-
-0.107
-
-Dretgs da l’uffant
-
-Stadis participants
-
-Ratificaziun
-Participaziun (P)
-Decleraziun da
-successiun (S)
-
-Entrada en vigur
-
-Honduras
-India*
-Indonesia
-Irac*
-Iran*
-Irlanda**
-Islanda*
-Italia**
-Israel
-Giamaica
-Giapun*
-Jemen
-Jordania*
-Cambodscha
-Camerun
-Canada*
-Cap verd
-Kasachstan
-Katar*
-Kenia
-Kirghisistan
-Kiribati*
-Columbia*
-Comoras
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (dal Nord)
-Corea (dal Sid)*
-Croazia
-Cuba*
-Kuwait*
-Laos
-Lesotho
-Lettonia
-Libanon
-Liberia
-Libia
-Liechtenstein*
-Lituania
-Luxemburg*
-Madagascar
-Malawi
-Malaisia*
-Maledivas*
-
 10 d’avust
 1990
 11 da december 1992 P
@@ -1306,6 +1245,122 @@ Maledivas*
 30 da fanadur 1990
 7 d’october
 1994 P
+
+5 d’avrigl
+1992
+12 d’avrigl
+1991
+11 da fanadur 1991
+5 da schaner 1991
+2 da settember 1990
+2 da settember 1990
+2 da settember 1994
+20 da november 1991
+12 da settember 1993
+20 da fanadur 1991
+6 da settember 1990
+11 da mars
+1994
+7 da settember 1990
+2 da fanadur 1994
+2 da settember 1990
+5 da december 1990
+10 da zercladur 1993
+2 da settember 1990
+2 da settember 1990
+19 da settember 1990
+13 da favrer
+1991
+8 da fanadur 1995
+2 da settember 1990
+9 da settember 1990
+10 da schaner 1993
+5 d’october
+1990
+15 da fanadur 1994
+12 d’avust
+1994
+28 d’october
+1992
+27 da november 1992
+5 d’october
+1991
+2 da november 1991
+13 da zercladur 1991
+22 da matg
+1994
+31 da matg
+1991
+23 da zercladur 1991
+14 da november 1992
+10 da favrer
+1993
+12 da schaner 1992
+4 da fanadur 1992
+11 da settember 1994
+3 da matg
+1995
+2 da settember 1990
+6 da november 1994
+23
+
+0.107
+
+Dretgs umans e libertads fundamentalas
+
+Stadis participants
+
+Ratificaziun
+Participaziun (P)
+Decleraziun da
+successiun (S)
+
+Entrada en vigur
+
+Kiribati*
+Columbia*
+Comoras
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (dal Nord)
+Corea (dal Sid)*
+Croazia
+Cuba*
+Kuwait*
+Laos
+Lesotho
+Lettonia
+Libanon
+Liberia
+Libia
+Liechtenstein*
+Lituania
+Luxemburg*
+Madagascar
+Malawi
+Malaisia*
+Maledivas*
+Mali*
+Malta
+Maroc*
+Inslas da Marshall
+Mauretania
+Mauritius
+Macedonia
+Mexico
+Micronesia
+Moldavia
+Monaco*
+Mongolia
+Montenegro
+Mosambic
+Myanmar
+Namibia
+Nauru
+Nepal
+Nova Zelanda*
+Nicaragua
+
 11 da december 1995 P
 28 da schaner 1991
 22 da zercladur 1993
@@ -1342,36 +1397,34 @@ Maledivas*
 1995 P
 11 da favrer
 1991
-
-9 da settember 1990
-10 da schaner 1993
+20 da settember 1990
+30 da settember 1990
+21 da zercladur 1993
+4 d’october
+1993
+16 da matg
+1991
+26 da fanadur 1990 P
+2 da december 1993 S
+21 da settember 1990
+5 da matg
+1993 P
+26 da schaner 1993 P
+21 da zercladur 1993 P
+5 da fanadur 1990
+23 d’october
+2006 S
+26 d’avrigl
+1994
+15 da fanadur 1991 P
+30 da settember 1990
+27 da fanadur 1994 P
+14 da settember 1990
+6 d’avrigl
+1993
 5 d’october
 1990
-15 da fanadur 1994
-12 d’avust
-1994
-28 d’october
-1992
-27 da november 1992
-5 d’october
-1991
-2 da november 1991
-13 da zercladur 1991
-22 da matg
-1994
-31 da matg
-1991
-23 da zercladur 1991
-14 da november 1992
-10 da favrer
-1993
-12 da schaner 1992
-4 da fanadur 1992
-11 da settember 1994
-3 da matg
-1995
-2 da settember 1990
-6 da november 1994
+
 10 da schaner 1996
 27 da favrer
 1991
@@ -1408,70 +1461,6 @@ Maledivas*
 1995
 13 da mars
 1991
-23
-
-0.107
-
-Dretgs umans e libertads fundamentalas
-
-Stadis participants
-
-Ratificaziun
-Participaziun (P)
-Decleraziun da
-successiun (S)
-
-Entrada en vigur
-
-Mali*
-Malta
-Maroc*
-Inslas da Marshall
-Mauretania
-Mauritius
-Macedonia
-Mexico
-Micronesia
-Moldavia
-Monaco*
-Mongolia
-Montenegro
-Mosambic
-Myanmar
-Namibia
-Nauru
-Nepal
-Nova Zelanda*
-Nicaragua
-
-20 da settember 1990
-30 da settember 1990
-21 da zercladur 1993
-4 d’october
-1993
-16 da matg
-1991
-26 da fanadur 1990 P
-2 da december 1993 S
-21 da settember 1990
-5 da matg
-1993 P
-26 da schaner 1993 P
-21 da zercladur 1993 P
-5 da fanadur 1990
-23 d’october
-2006 S
-26 d’avrigl
-1994
-15 da fanadur 1991 P
-30 da settember 1990
-27 da fanadur 1994 P
-14 da settember 1990
-6 d’avrigl
-1993
-5 d’october
-1990
-
 20 d’october
 1990
 30 d’october
@@ -1503,6 +1492,21 @@ Nicaragua
 1993
 4 da november 1990
 
+24
+
+0.107
+
+Dretgs da l’uffant
+
+Stadis participants
+
+Ratificaziun
+Participaziun (P)
+Decleraziun da
+successiun (S)
+
+Entrada en vigur
+
 Pajais bass* **
 Aruba*
 Curaçao*
@@ -1526,6 +1530,27 @@ Filippinas
 Pologna*
 Portugal* **
 Ruanda
+Rumenia
+Russia
+Inslas da Salomon
+Sambia
+Samoa*
+San Marino
+São Tomé e Principe
+Arabia Saudita*
+Svezia**
+Svizra*
+Senegal
+Serbia
+Seychellas
+Sierra Leone
+Simbabwe
+Singapur*
+Slovachia* **
+Slovenia*
+Spagna*
+Sri Lanka
+Saint Kitts e Nevis
 
 6 da favrer
 1995
@@ -1562,6 +1587,34 @@ Ruanda
 7 da zercladur 1991
 21 da settember 1990
 24 da schaner 1991
+28 da settember 1990
+16 d’avust
+1990
+10 d’avrigl
+1995 P
+6 da december 1991
+29 da november 1994
+25 da november 1991 P
+14 da matg
+1991 P
+26 da schaner 1996 P
+29 da zercladur 1990
+24 da favrer
+1997
+31 da fanadur 1990
+12 da mars
+2001 S
+7 da settember 1990 P
+18 da zercladur 1990
+11 da settember 1990
+5 d’october
+1995 P
+28 da matg
+1993 S
+6 da fanadur 1992 S
+6 da december 1990
+12 da fanadur 1991
+24 da fanadur 1990
 
 17 da december 1997
 17 da december 1997
@@ -1591,132 +1644,6 @@ Ruanda
 1990
 23 da favrer
 1991
-
-24
-
-0.107
-
-Dretgs da l’uffant
-
-Stadis participants
-
-Ratificaziun
-Participaziun (P)
-Decleraziun da
-successiun (S)
-
-Entrada en vigur
-
-Rumenia
-Russia
-Inslas da Salomon
-Sambia
-Samoa*
-San Marino
-São Tomé e Principe
-Arabia Saudita*
-Svezia**
-Svizra*
-Senegal
-Serbia
-Seychellas
-Sierra Leone
-Simbabwe
-Singapur*
-Slovachia* **
-Slovenia*
-Spagna*
-Sri Lanka
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e las Grenadinas
-Africa dal Sid
-Sudan
-Surinam
-Swaziland*
-Siria*
-Tadschikistan
-Tansania
-Tailanda*
-Timor da l’Ost
-Togo
-Tonga
-Trinidad e Tobago
-Tschad
-Republica Tscheca*
-Tunesia*
-Tirchia*
-Turkmenistan
-Tuvalu
-Uganda
-Ucraina
-Ungaria
-
-28 da settember 1990
-16 d’avust
-1990
-10 d’avrigl
-1995 P
-6 da december 1991
-29 da november 1994
-25 da november 1991 P
-14 da matg
-1991 P
-26 da schaner 1996 P
-29 da zercladur 1990
-24 da favrer
-1997
-31 da fanadur 1990
-12 da mars
-2001 S
-7 da settember 1990 P
-18 da zercladur 1990
-11 da settember 1990
-5 d’october
-1995 P
-28 da matg
-1993 S
-6 da fanadur 1992 S
-6 da december 1990
-12 da fanadur 1991
-24 da fanadur 1990
-16 da zercladur 1993
-26 d’october
-1993
-16 da zercladur 1995
-3 d’avust
-1990
-1. da mars
-1993
-7 da settember 1995
-15 da fanadur 1993
-26 d’october
-1993 P
-10 da zercladur 1991
-27 da mars
-1992 P
-16 d’avrigl
-2003 P
-1. d’avust
-1990
-6 da november 1995 P
-5 da december 1991
-2 d’october
-1990
-22 da favrer
-1993 S
-30 da schaner 1992
-4 d’avrigl
-1995
-20 da settember 1993 P
-22 da settember 1995 P
-17 d’avust
-1990
-28 d’avust
-1991
-7 d’october
-1991
-
 28 d’october
 1990
 15 da settember 1990
@@ -1746,38 +1673,6 @@ Ungaria
 11 d’avust
 1991
 2 da settember 1990
-16 da fanadur 1993
-25 da november 1993
-16 da fanadur 1995
-2 da settember 1990
-31 da mars
-1993
-7 d’october
-1995
-14 d’avust
-1993
-25 da november 1993
-10 da fanadur 1991
-26 d’avrigl
-1992
-16 da matg
-2003
-2 da settember 1990
-6 da december 1995
-4 da schaner 1992
-1. da november1990
-1. da schaner 1993
-29 da favrer
-1992
-4 da matg
-1995
-20 d’october
-1993
-22 d’october
-1995
-16 da settember 1990
-27 da settember 1991
-6 da november 1991
 25
 
 0.107
@@ -1791,6 +1686,65 @@ Participaziun (P)
 Decleraziun da
 successiun (S)
 
+Saint Lucia
+16 da zercladur 1993
+Saint Vincent e las Grenadinas
+26 d’october
+1993
+Africa dal Sid
+16 da zercladur 1995
+Sudan
+3 d’avust
+1990
+Surinam
+1. da mars
+1993
+Swaziland*
+7 da settember 1995
+Siria*
+15 da fanadur 1993
+Tadschikistan
+26 d’october
+1993 P
+Tansania
+10 da zercladur 1991
+Tailanda*
+27 da mars
+1992 P
+Timor da l’Ost
+16 d’avrigl
+2003 P
+Togo
+1. d’avust
+1990
+Tonga
+6 da november 1995 P
+Trinidad e Tobago
+5 da december 1991
+Tschad
+2 d’october
+1990
+Republica Tscheca*
+22 da favrer
+1993 S
+Tunesia*
+30 da schaner 1992
+Tirchia*
+4 d’avrigl
+1995
+Turkmenistan
+20 da settember 1993 P
+Tuvalu
+22 da settember 1995 P
+Uganda
+17 d’avust
+1990
+Ucraina
+28 d’avust
+1991
+Ungaria
+7 d’october
+1991
 Uruguai*
 20 da november 1990
 Usbekistan
@@ -1832,19 +1786,42 @@ Inslas da Turcs e da Caicos*
 Vietnam
 28 da favrer
 1990
-Republica Centralafricana
-23 d’avrigl
-1992
-Cipra
-7 da favrer
-1991
-*
-**
-
 26
 
 Entrada en vigur
 
+16 da fanadur 1993
+25 da november 1993
+16 da fanadur 1995
+2 da settember 1990
+31 da mars
+1993
+7 d’october
+1995
+14 d’avust
+1993
+25 da november 1993
+10 da fanadur 1991
+26 d’avrigl
+1992
+16 da matg
+2003
+2 da settember 1990
+6 da december 1995
+4 da schaner 1992
+1. da november1990
+1. da schaner 1993
+29 da favrer
+1992
+4 da matg
+1995
+20 d’october
+1993
+22 d’october
+1995
+16 da settember 1990
+27 da settember 1991
+6 da november 1991
 20 da december 1990
 29 da fanadur 1994
 6 d’avust
@@ -1867,28 +1844,48 @@ Entrada en vigur
 7 da settember 1994
 7 da settember 1994
 2 da settember 1990
-23 da matg
+
+0.107
+
+Dretgs da l’uffant
+
+Stadis participants
+
+Ratificaziun
+Participaziun (P)
+Decleraziun da
+successiun (S)
+
+Republica Centralafricana
+Cipra
+
+23 d’avrigl
+7 da favrer
+
+Entrada en vigur
+
 1992
-9 da mars
 1991
 
-Resalvas e decleraziuns.
-Objecziuns vesair qua sutvart.
+23 da matg
+9 da mars
+
+1992
+1991
+
+* Resalvas e decleraziuns.
+** Objecziuns vesair qua sutvart.
 Las resalvas, decleraziuns ed objecziuns na vegnan betg publitgadas en la CULF, cun
 excepziun da quellas da la Svizra. Ils texts franzos ed englais pon vegnir consultads sin
 la pagina d’internet da las Naziuns Unidas (http://untreaty.un.org/) u vegnir retratgs
 tar la Direcziun da dretg internaziunal public, Secziun dals contracts internaziunals,
 3003 Berna.
-Fin ils 30 da zercladur 1997 è la Convenziun stada applitgabla a Hongkong sin basa d’ina
-decleraziun d’extensiun da la Gronda Britannia. Dapi il 1. da fanadur 1997 è Hongkong
-ina regiun administrativa speziala (RAS) da la Republica populara da la China. Sin basa
-da la decleraziun chinaisa-britannica dals 19 da december 1984 restan quellas
-convenziuns, ch’eran applitgablas a Hongkong avant la restituziun a la Republica
-populara da la China, applitgablas er en la RAS.
-
-0.107
-
-Dretgs da l’uffant
+a Fin ils 30 da zercladur 1997 è la Convenziun stada applitgabla a Hongkong sin basa d’ina
+decleraziun d’extensiun da la Gronda Britannia. Dapi il 1. da fanadur 1997 è Hongkong ina
+regiun administrativa speziala (RAS) da la Republica populara da la China. Sin basa da la
+decleraziun chinaisa-britannica dals 19 da december 1984 restan quellas convenziuns,
+ch’eran applitgablas a Hongkong avant la restituziun a la Republica populara da la China,
+applitgablas er en la RAS.
 
 Resalvas e decleraziuns
 Svizra8
@@ -1902,11 +1899,38 @@ Resalvada resta la legislaziun svizra che na permetta betg a tut las categorias 
 Artitgel 37 litera c
 La separaziun da giuvenils e da persunas creschidas tar empraschunaments na vegn
 betg garantida senza excepziuns.
+
+8
+9
+10
+
+Art. 1 al. 1 dal COF dals 13 da december 1996 (CULF 1998 2053)
+CULF 2004 3877
+CULF 2007 3839
+
+27
+
+0.107
+
+Dretgs umans e libertads fundamentalas
+
 Artitgel 40
 Resalvada resta la procedura penala svizra per giuvenils che na garantescha ni in
 dretg nuncundiziunà ad in assistent ni la separaziun organisatorica e persunala tranter las autoritads d’inquisiziun e las autoritads da giudicament.
-...11
-...12
+…11
+…12
+
+11
+12
+
+28
+
+CULF 2007 3839
+CULF 2004 339 813
+
+0.107
+
+Dretgs da l’uffant
 
 Champ d’applicaziun da la midada dals 4 da zercladur 201413
 Stadis participants
@@ -1924,68 +1948,6 @@ Bahamas
 Bahrain
 Bangladesch
 Bielorussia
-
-28 da december
-21 da schaner
-17 da schaner
-2 da mars
-15 d’avrigl
-23 d’october
-13 da zercladur
-23 d’avrigl
-23 da settember
-
-8
-9
-10
-11
-12
-13
-
-Entrada en vigur
-
-1998
-1998
-1997
-1999
-1998
-2001
-2000
-1997
-2003
-
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-23 da settember 2003
-
-Art. 1 al. 1 dal COF dals 13 da december 1996 (CULF 1998 2053)
-CULF 2004 3877
-CULF 2007 3839
-CULF 2007 3839
-CULF 2004 339 813
-CULF 2007 4095 e 2014 1417. Ina versiun actualisada dal champ d’applicaziun sa chatta
-sin la pagina d’internet dal DFAE (www.eda.admin.ch/vertraege).
-
-27
-
-0.107
-
-Dretgs umans e libertads fundamentalas
-
-Stadis participants
-
-Ratificaziun
-Decleraziun da
-successiun (S)
-
-Entrada en vigur
-
 Belgia
 Belize
 Butan
@@ -2016,6 +1978,149 @@ Guatemala
 Guinea
 Gujana
 Haiti
+
+28 da december
+21 da schaner
+17 da schaner
+2 da mars
+15 d’avrigl
+23 d’october
+13 da zercladur
+23 d’avrigl
+23 da settember
+29 da zercladur
+15 da december
+17 da mars
+15 da mars
+6 da mars
+26 da favrer
+28 da zercladur
+25 da zercladur
+26 da fanadur
+19 d’avust
+10 da fanadur
+12 da favrer
+25 da settember
+10 da settember
+25 da zercladur
+5 da fanadur
+21 da settember
+25 da favrer
+6 da december
+20 d’avust
+3 da schaner
+20 da zercladur
+11 d’avrigl
+3 da favrer
+20 da matg
+23 da settember
+26 da december
+14 da matg
+15 da settember
+20 da december
+
+13
+
+Entrada en vigur
+
+1998
+1998
+1997
+1999
+1998
+2001
+2000
+1997
+2003
+2004
+2000
+1999
+1999
+2002
+1998
+2000
+1999
+1999
+1997
+2002
+1997
+2001
+1996
+1997
+2001
+2001
+1998
+2000
+1997
+1997
+1997
+2000
+2011
+1999
+1997
+2002
+1999
+1998
+2000
+
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+23 da settember 2003
+29 da zercladur 2004
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+3 da favrer
+2011
+18 da november 2002
+18 da november 2002
+26 da december 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+
+CULF 2007 4095 e 2014 1417. Ina versiun actualisada dal champ d’applicaziun sa chatta
+sin la pagina d’internet dal DFAE (www.eda.admin.ch/vertraege).
+
+29
+
+0.107
+
+Dretgs umans e libertads fundamentalas
+
+Stadis participants
+
+Ratificaziun
+Decleraziun da
+successiun (S)
+
+Entrada en vigur
+
 Sontga Sedia
 Indonesia
 Irac
@@ -2030,134 +2135,6 @@ Jemen
 Jordania
 Cambodscha
 Camerun
-
-29 da zercladur 2004
-15 da december 2000
-17 da mars
-1999
-15 da mars
-1999
-6 da mars
-2002
-26 da favrer
-1998
-28 da zercladur 2000
-25 da zercladur 1999
-26 da fanadur
-1999
-19 d’avust
-1997
-10 da fanadur
-2002
-12 da favrer
-1997
-25 da settember 2001
-10 da settember 1996
-25 da zercladur 1997
-5 da fanadur
-2001
-21 da settember 2001
-25 da favrer
-1998
-6 da december 2000
-20 d’avust
-1997
-3 da schaner
-1997
-20 da zercladur 1997
-11 d’avrigl
-2000
-3 da favrer
-2011
-20 da matg
-1999
-23 da settember 1997
-26 da december 2002
-14 da matg
-1999
-15 da settember 1998
-20 da december 2000
-15 d’avust
-1996
-17 da december 1998
-31 da december 2001
-13 da november 2001
-18 da november 2002
-14 da schaner
-2000
-27 da december 1999
-14 da settember 1999
-6 d’avrigl
-1998
-12 da zercladur 2003
-3 d’avrigl
-1997
-24 da settember 2002
-12 d’avust
-1997
-5 d’october
-2001
-
-29 da zercladur 2004
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-3 da favrer
-2011
-18 da november 2002
-18 da november 2002
-26 da december 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-12 da zercladur 2003
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-
-28
-
-0.107
-
-Dretgs da l’uffant
-
-Stadis participants
-
-Ratificaziun
-Decleraziun da
-successiun (S)
-
-Entrada en vigur
-
 Canada
 Katar
 Kenia
@@ -2188,21 +2165,27 @@ Macedonia
 Mexico
 Moldavia
 Monaco
-Mongolia
-Montenegro
-Mosambic
-Myanmar
-Namibia
-Nova Zelandaa
-Nicaragua
-Pajais bass
-Aruba
-Curaçao
-Territoris caribics (Bonaire,
-Sint Eustatius e Saba)
-Sint Maarten
-Niger
 
+15 d’avust
+1996
+17 da december 1998
+31 da december 2001
+13 da november 2001
+18 da november 2002
+14 da schaner
+2000
+27 da december 1999
+14 da settember 1999
+6 d’avrigl
+1998
+12 da zercladur 2003
+3 d’avrigl
+1997
+24 da settember 2002
+12 d’avust
+1997
+5 d’october
+2001
 17 da settember 1997
 5 da matg
 1999
@@ -2256,20 +2239,21 @@ Niger
 1998
 26 da matg
 1999
-19 da december 1997
-23 d’october
-2006 S
-4 da mars
-1999
-9 da zercladur 2000
-11 da december 2001
-16 da zercladur 2000
-23 da schaner
-2003
-4 da december 1996
-18 da december 2000
-4 da december 1996
 
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+12 da zercladur 2003
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
 18 da november 2002
 18 da november 2002
 12 da favrer
@@ -2302,31 +2286,12 @@ Niger
 18 da november 2002
 18 da november 2002
 18 da november 2002
-18 da november 2002
-3 da zercladur 2006
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-23 da schaner
-2003
-18 da november 2002
-18 da november 2002
-18 da november 2002
 
-4 da december 1996
-4 da december 1996
-24 d’october
-2001
-
-18 da november 2002
-18 da november 2002
-18 da november 2002
-29
+30
 
 0.107
 
-Dretgs umans e libertads fundamentalas
+Dretgs da l’uffant
 
 Stadis participants
 
@@ -2334,8 +2299,20 @@ Ratificaziun
 Decleraziun da
 successiun (S)
 
-Entrada en vigur
-
+Mongolia
+Montenegro
+Mosambic
+Myanmar
+Namibia
+Nova Zelandaa
+Nicaragua
+Pajais bass
+Aruba
+Curaçao
+Territoris caribics (Bonaire,
+Sint Eustatius e Saba)
+Sint Maarten
+Niger
 Norvegia
 Oman
 Austria
@@ -2366,21 +2343,35 @@ Spagna
 Sri Lanka
 Africa dal Sid
 Sudan
-Surinam
-Swaziland
-Siria
-Tailanda
-Togo
-Trinidad e Tobago
-Tschad
-Republica Tscheca
-Tunesia
-Tirchia
-Uganda
-Ucraina
-Uruguai
-Usbekistan
 
+19 da december
+23 d’october
+4 da mars
+9 da zercladur
+11 da december
+16 da zercladur
+23 da schaner
+4 da december
+18 da december
+4 da december
+
+Entrada en vigur
+
+1997
+2006 S
+1999
+2000
+2001
+2000
+2003
+1996
+2000
+1996
+
+4 da december 1996
+4 da december 1996
+24 d’october
+2001
 24 da favrer
 2000
 16 d’october
@@ -2432,30 +2423,21 @@ Usbekistan
 1997
 9 d’avrigl
 2001
-23 da matg
-2002
-17 da schaner
-2002
-16 da zercladur 2000
-30 d’avrigl
-1998
-19 da zercladur 1996
-1. da november 1996
-16 da matg
-2002
-23 da matg
-2000
-29 da mars
-2001
-9 da december 1999
-27 da zercladur 1997
-3 da fanadur
-2003
-17 da favrer
-1999
-25 d’avrigl
-1997
 
+18 da november 2002
+3 da zercladur 2006
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+23 da schaner
+2003
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
 18 da november 2002
 18 da november 2002
 18 da november 2002
@@ -2486,26 +2468,11 @@ Usbekistan
 18 da november 2002
 18 da november 2002
 18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-18 da november 2002
-
-30
-
-18 da november 2002
-18 da november 2002
+31
 
 0.107
 
-Dretgs da l’uffant
+Dretgs umans e libertads fundamentalas
 
 Stadis participants
 
@@ -2515,12 +2482,49 @@ successiun (S)
 
 Entrada en vigur
 
+Surinam
+Swaziland
+Siria
+Tailanda
+Togo
+Trinidad e Tobago
+Tschad
+Republica Tscheca
+Tunesia
+Tirchia
+Uganda
+Ucraina
+Uruguai
+Usbekistan
 Venezuela
 Emirats Arabs Unids
 Reginavel Unì
 Vietnam
 Cipra
 
+23 da matg
+2002
+17 da schaner
+2002
+16 da zercladur 2000
+30 d’avrigl
+1998
+19 da zercladur 1996
+1. da november 1996
+16 da matg
+2002
+23 da matg
+2000
+29 da mars
+2001
+9 da december 1999
+27 da zercladur 1997
+3 da fanadur
+2003
+17 da favrer
+1999
+25 d’avrigl
+1997
 2 da november 1998
 11 da november 1997
 17 da fanadur
@@ -2534,15 +2538,23 @@ Cipra
 18 da november 2002
 18 da november 2002
 18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
 
 a
 
-La midada na vala betg per Tokelau.
-
-31
-
-0.107
-
 32
 
-Dretgs umans e libertads fundamentalas
+La midada na vala betg per Tokelau.
+
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002
+18 da november 2002

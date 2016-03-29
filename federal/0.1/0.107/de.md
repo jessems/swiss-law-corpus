@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-de-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20160330/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20160330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 4. Juni 2014)
+(Stand am 30. März 2016)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -942,7 +942,7 @@ Abgeschlossen in New York am 20. November 1989
 
 Rechte des Kindes. Übereink.
 
-Geltungsbereich des Übereinkommens am 21. Mai 20147
+Geltungsbereich am 30. März 20167
 Vertragsstaaten
 
 Ratifikation
@@ -983,12 +983,11 @@ Burkina Faso
 Burundi
 Chile
 China*
-Hongkonga
+Hongkong a
 Macau
 Cook-Inseln*
 Costa Rica
 Côte d’Ivoire
-Dänemark* **
 
 28. März
 1994
@@ -1056,8 +1055,6 @@ Dänemark* **
 1990
 4. Februar
 1991
-19. Juli
-1991
 
 27. April
 1994
@@ -1118,14 +1115,12 @@ Dänemark* **
 20. September 1990
 6. März
 1991
-18. August
-1991
 
 7
 
-AS 1998 2055, 2004 339, 2007 417, 2010 1619 und 2014 1311. Eine aktualisierte
-Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 1998 2055, 2004 339, 2007 417, 2010 1619, 2014 1311 und 2016 1181.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1141,6 +1136,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemark* **
 Deutschland* **
 Dominica
 Dominikanische Republik
@@ -1184,8 +1180,9 @@ Kap Verde
 Kasachstan
 Katar*
 Kenia
-Kirgisistan
 
+19. Juli
+1991
 6. März
 1992
 13. März
@@ -1265,9 +1262,9 @@ Kirgisistan
 1995
 30. Juli
 1990
-7. Oktober
-1994 B
 
+18. August
+1991
 5. April
 1992
 12. April
@@ -1335,7 +1332,6 @@ Kirgisistan
 3. Mai
 1995
 2. September 1990
-6. November 1994
 
 24
 
@@ -1351,6 +1347,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kirgisistan
 Kiribati*
 Kolumbien*
 Komoren
@@ -1363,7 +1360,7 @@ Kuba*
 Kuwait*
 Laos
 Lesotho
-Lettland
+Lettland**
 Libanon
 Liberia
 Libyen
@@ -1395,6 +1392,8 @@ Nepal
 Neuseeland*
 Nicaragua
 
+7. Oktober
+1994 B
 11. Dezember 1995 B
 28. Januar
 1991
@@ -1471,6 +1470,7 @@ Nicaragua
 5. Oktober
 1990
 
+6. November 1994
 10. Januar
 1996
 27. Februar
@@ -1548,7 +1548,6 @@ Nicaragua
 6. Mai
 1993
 4. November 1990
-
 25
 
 0.107
@@ -1574,7 +1573,7 @@ Nigeria
 Niue
 Norwegen**
 Oman*
-Österreich* **
+Österreich**
 Pakistan
 Palau
 Palästina
@@ -1604,9 +1603,9 @@ Simbabwe
 Singapur*
 Slowakei* **
 Slowenien*
+Somalia*
 Spanien*
 Sri Lanka
-St. Kitts und Nevis
 
 6. Februar
 1995
@@ -1676,11 +1675,11 @@ St. Kitts und Nevis
 1993 N
 6. Juli
 1992 N
+1. Oktober
+2015
 6. Dezember 1990
 12. Juli
 1991
-24. Juli
-1990
 
 17. Dezember 1997
 17. Dezember 1997
@@ -1743,11 +1742,12 @@ St. Kitts und Nevis
 1993
 25. Juni
 1991
+31. Oktober
+2015
 5. Januar
 1991
 11. August
 1991
-2. September 1990
 
 26
 
@@ -1761,119 +1761,127 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+St. Kitts und Nevis
+24. Juli
+1990
 St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
-Swasiland*
-Syrien*
-Tadschikistan
-Tansania
-Thailand*
-Timor-Leste
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik*
-Tunesien*
-Türkei*
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay*
-Usbekistan
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate*
-Vereinigtes Königreich*
-Anguilla*
-Bermudas*
-Britische Jungferninseln*
-Falklandinseln*
-Insel Man*
-Jersey
-Kaimaninseln*
-Montserrat*
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)*
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)*
-Turks- und Caicosinseln*
-Vietnam
-
 16. Juni
 1993
+St. Vincent und die Grenadinen
 26. Oktober
 1993
+Südafrika
 16. Juni
 1995
+Sudan
 3. August
 1990
+Südsudan
+23. Januar
+2015 B
+Suriname
 1. März
 1993
+Swasiland*
 7. September 1995
+Syrien*
 15. Juli
 1993
+Tadschikistan
 26. Oktober
 1993 B
+Tansania
 10. Juni
 1991
+Thailand*
 27. März
 1992 B
+Timor-Leste
 16. April
 2003 B
+Togo
 1. August
 1990
+Tonga
 6. November 1995 B
+Trinidad und Tobago
 5. Dezember 1991
+Tschad
 2. Oktober
 1990
+Tschechische Republik*
 22. Februar
 1993 N
+Tunesien*
 30. Januar
 1992
+Türkei*
 4. April
 1995
+Turkmenistan
 20. September 1993 B
+Tuvalu
 22. September 1995 B
+Uganda
 17. August
 1990
+Ukraine
 28. August
 1991
+Ungarn
 7. Oktober
 1991
+Uruguay*
 20. November 1990
+Usbekistan
 29. Juni
 1994 B
+Vanuatu
 7. Juli
 1993
+Venezuela*
 13. September 1990
+Vereinigte Arabische Emirate*
 3. Januar
 1997 B
+Vereinigtes Königreich*
 16. Dezember 1991
+Anguilla*
 7. September 1994
+Bermudas*
 7. September 1994
+Britische Jungferninseln*
 7. September 1994
+Falklandinseln*
 7. September 1994
+Insel Man*
 7. September 1994
+Jersey
 29. April
 2014
+Kaimaninseln*
 7. September 1994
+Montserrat*
+7. September 1994
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)*
+7. September 1994
+St. Helena und Nebengebiete
+(Ascension und Tristan da Cunha)* 7. September 1994
+Turks- und Caicosinseln*
 7. September 1994
 
+Inkrafttreten
+
+2. September 1990
 16. Juli
 1993
 25. November 1993
 16. Juli
 1995
 2. September 1990
+22. Februar
+2015
 31. März
 1993
 7. Oktober
@@ -1925,19 +1933,9 @@ Vietnam
 2014
 7. September 1994
 7. September 1994
-
-7. September 1994
-
-7. September 1994
-
 7. September 1994
 7. September 1994
-28. Februar
-1990
-
 7. September 1994
-7. September 1994
-2. September 1990
 27
 
 0.107
@@ -1950,35 +1948,33 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+28. Februar
 23. April
 7. Februar
 
-*
-**
-
 Inkrafttreten
 
+1990
 1992
 1991
 
+2. September 1990
 23. Mai
-9. März
-
 1992
+9. März
 1991
 
-Vorbehalte und Erklärungen.
-Einwendungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz,
-in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehungserklärung Grossbritanniens in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere
-Verwaltungsregion (SAR) der Volksrepubik China. Aufgrund der chinesisch-britischen
-Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der Rückgabe an die
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehungserklärung Grossbritanniens in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere
+Verwaltungsregion (SAR) der Volksrepubik China. Aufgrund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der Rückgabe an die
 Volksrepublik China in Hongkong anwendbar waren, auch in der SAR anwendbar.
 
 Vorbehalte und Erklärungen
@@ -2012,8 +2008,8 @@ Rechte des Kindes. Übereink.
 
 Artikel 40
 Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen Anspruch auf einen Beistand noch die organisatorische und personelle Trennung zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
-...11
-...12
+…11
+…12
 
 11
 12
@@ -2056,7 +2052,7 @@ Burkina Faso
 Chile
 China
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
@@ -2074,7 +2070,6 @@ Guatemala
 Guinea
 Guyana
 Haiti
-Heiliger Stuhl
 
 28. Dezember 1998
 21. Januar
@@ -2143,8 +2138,6 @@ Heiliger Stuhl
 1999
 15. September 1998
 20. Dezember 2000
-15. August
-1996
 
 18. November 2002
 18. November 2002
@@ -2187,7 +2180,6 @@ Heiliger Stuhl
 18. November 2002
 18. November 2002
 18. November 2002
-18. November 2002
 
 13
 
@@ -2207,6 +2199,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Heiliger Stuhl
 Indonesien
 Irak
 Iran
@@ -2250,8 +2243,9 @@ Mazedonien
 Mexiko
 Moldau
 Monaco
-Mongolei
 
+15. August
+1996
 17. Dezember 1998
 31. Dezember 2001
 13. November 2001
@@ -2324,8 +2318,8 @@ Mongolei
 1998
 26. Mai
 1999
-19. Dezember 1997
 
+18. November 2002
 18. November 2002
 18. November 2002
 18. November 2002
@@ -2372,7 +2366,6 @@ Mongolei
 18. November 2002
 18. November 2002
 18. November 2002
-18. November 2002
 31
 
 0.107
@@ -2386,11 +2379,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mongolei
 Montenegro
 Mosambik
 Myanmar
 Namibia
-Neuseelanda
+Neuseeland a
 Nicaragua
 Niederlande
 Aruba
@@ -2429,8 +2423,8 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
-Suriname
 
+19. Dezember 1997
 23. Oktober
 2006 N
 4. März
@@ -2446,6 +2440,7 @@ Suriname
 18. Dezember 2000
 4. Dezember 1996
 
+18. November 2002
 3. Juni
 2006
 18. November 2002
@@ -2515,8 +2510,6 @@ Suriname
 1997
 9. April
 2001
-23. Mai
-2002
 
 18. November 2002
 18. November 2002
@@ -2551,7 +2544,6 @@ Suriname
 18. November 2002
 18. November 2002
 18. November 2002
-18. November 2002
 
 32
 
@@ -2566,6 +2558,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Suriname
 Swasiland
 Syrien
 Thailand
@@ -2585,6 +2578,8 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+23. Mai
+2002
 17. Januar
 2002
 16. Juni
@@ -2617,6 +2612,7 @@ Zypern
 2000
 20. September 2001
 
+18. November 2002
 18. November 2002
 18. November 2002
 18. November 2002
