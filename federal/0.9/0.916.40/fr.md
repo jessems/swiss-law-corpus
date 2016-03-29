@@ -4,8 +4,8 @@ sr: "0.916.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/723_759_747"
 title: "Arrangement international du 25 janvier 1924 pour la création, à Paris, d'un office international des épizooties (avec statuts)"
 lang: "fr"
-version: "2005-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/723_759_747/20050105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-723_759_747-20050105-fr-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/723_759_747/20160330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-723_759_747-20160330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,19 @@ Approuvé par l’Assemblée fédérale le 12 février 19261
 Instrument de ratification déposé par la Suisse le 6 juillet 1926
 Entré en vigueur pour la Suisse le 6 juillet 1926
 
-(Etat le 26 avril 2005)
+(Etat le 30 mars 2016)
 
 Les Gouvernements de la République Argentine, de la Belgique, du Brésil,
 de la Bulgarie, du Danemark, de l’Egypte, de l’Espagne, de la Finlande,
 de la France, de la Grande-Bretagne, de la Grèce, du Guatemala, de la Hongrie,
-de l’Italie, du Luxembourg, du Maroc, du Mexique, de la Principauté de
-Monaco, des Pays-Bas, du Pérou, de la Pologne, du Portugal, de la Roumanie,
-du Siam, de la Suède, de la Suisse, de la République Tchécoslovaque et
-de la Tunisie,
+de l’Italie, du Luxembourg, du Maroc, du Mexique, de la Principauté de Monaco,
+des Pays-Bas, du Pérou, de la Pologne, du Portugal, de la Roumanie, du Siam,
+de la Suède, de la Suisse, de la République Tchécoslovaque et de la Tunisie,
 Ayant jugé utile d’organiser l’Office international des Epizooties, visé dans le vœu
 émis par la Conférence internationale pour l’étude des épizooties, le 27 mai 1921,
-ont résolu de conclure un arrangement à cet effet et sont convenus de ce qui suit:
+ont résolu de conclure un arrangement à cet effet et
+sont convenus de ce qui suit:
+
 Art. 1
 Les Hautes Parties contractantes s’engagent à fonder et à entretenir un Office international des Epizooties dont le siège est à Paris.
 Art. 2
@@ -53,7 +54,7 @@ AF du 12 fév. 1926 (RO 42 758)
 
 0.916.40
 
-Agriculture
+Production agricole
 
 Art. 4
 Les sommes représentant la part contributive de chacun des Etats contractants sont
@@ -85,7 +86,8 @@ période, l’intention d’en faire cesser les effets en ce qui les concerne.
 
 2
 
-Création d'un Office international des Epizooties
+Création, à Paris, d’un Office international des Epizooties.
+Ar. international
 
 0.916.40
 
@@ -99,7 +101,7 @@ Fait à Paris, le 25 janvier 1924.
 
 0.916.40
 
-Agriculture
+Production agricole
 
 Annexe
 
@@ -145,11 +147,12 @@ Les Gouvernements adressent à l’office:
 Par la voie télégraphique, notification des premiers cas de peste bovine ou de
 fièvre aphteuse constatés dans un pays ou dans une région jusque-là indemnes;
 
-0.916.40
-
-Création d'un Office international des Epizooties
+Création, à Paris, d’un Office international des Epizooties.
+Ar. international
 
 2.
+
+0.916.40
 
 A intervalles réguliers, des bulletins établis suivant un modèle adopté par le
 comité donnant les renseignements sur la présence et l’extension des maladies comprises dans la liste suivante:
@@ -192,7 +195,7 @@ directeur, qui en rend compte au comité.
 
 0.916.40
 
-Agriculture
+Production agricole
 
 Art. 9
 Les renseignements recueillis par l’office sont portés à la connaissance des Etats
@@ -252,7 +255,8 @@ annuel, est placé en fonds d’Etat de premier ordre.
 
 6
 
-Création d'un Office international des Epizooties
+Création, à Paris, d’un Office international des Epizooties.
+Ar. international
 
 0.916.40
 
@@ -278,9 +282,9 @@ participants après la clôture de l’exercice.
 
 0.916.40
 
-Agriculture
+Production agricole
 
-Champ d’application le 5 janvier 2005
+Champ d’application le 30 mars 20162
 Etats parties
 
 Ratification
@@ -301,6 +305,7 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahamas
 Bahreïn
 Bangladesh
 Barbade
@@ -320,15 +325,11 @@ Burundi
 Cambodge
 Cameroun
 Canada
+Cap-Vert
 Chili
 Chine
 Chine (Taiwan)
 Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
 
 25 juillet
 4 novembre
@@ -343,6 +344,7 @@ Corée (Nord)
 9 février
 30 juin
 28 février
+18 août
 27 août
 15 octobre
 29 novembre
@@ -362,15 +364,13 @@ Corée (Nord)
 3 avril
 21 février
 14 avril
+26 décembre
 2 avril
 18 février
 1er octobre
 13 novembre
-2 janvier
-22 décembre
-20 juin
-22 mars
-2 mars
+
+2
 
 8
 
@@ -389,6 +389,7 @@ Entrée en vigueur
 1925 A
 1928 A
 1995 A
+2010 A
 1993 A
 1997 A
 1999 A
@@ -408,15 +409,11 @@ Entrée en vigueur
 1951 A
 1962 S
 1959 A
+2006 A
 1962 A
 1992 A
 1954 A
 1961 A
-1956 A
-1993 A
-1983 A
-1948 A
-2001 A
 
 25 juillet
 4 novembre
@@ -431,6 +428,7 @@ Entrée en vigueur
 9 février
 30 juin
 28 février
+18 août
 27 août
 15 octobre
 29 novembre
@@ -450,15 +448,11 @@ Entrée en vigueur
 3 avril
 1er janvier
 14 avril
+26 décembre
 2 avril
 18 février
 1er octobre
 13 novembre
-2 janvier
-22 décembre
-20 juin
-22 mars
-2 mars
 
 1960
 1936
@@ -473,6 +467,7 @@ Entrée en vigueur
 1925
 1928
 1995
+2010
 1993
 1997
 1999
@@ -492,19 +487,20 @@ Entrée en vigueur
 1951
 1960
 1959
+2006
 1962
 1992
 1954
 1961
-1956
-1993
-1983
-1948
-2001
+
+RO 1974 994, 1981 1132, 1983 327, 1989 1572, 1992 678, 2005 1865, 2016 1197.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.916.40
 
-Création d'un Office international des Epizooties
+Création, à Paris, d’un Office international des Epizooties.
+Ar. international
 
 Etats parties
 
@@ -513,6 +509,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -529,6 +530,7 @@ Espagne
 Estonie
 Etats-Unis
 Ethiopie
+Fidji
 Finlande
 France
 Nouvelle-Calédonie
@@ -550,14 +552,12 @@ Indonésie
 Iran
 Iraq
 Irlande
-Islande
-Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
 
+2 janvier
+22 décembre
+20 juin
+22 mars
+2 mars
 21 novembre
 28 juin
 19 mars
@@ -574,6 +574,7 @@ Kazakhstan
 13 janvier
 29 juillet
 2 novembre
+18 mai
 12 janvier
 11 juin
 13 février
@@ -595,16 +596,14 @@ Kazakhstan
 24 février
 16 avril
 30 mai
-20 janvier
-24 janvier
-23 mai
-15 octobre
-27 janvier
-26 juillet
-23 avril
 
 Entrée en vigueur
 
+1956 A
+1993 A
+1983 A
+1948 A
+2001 A
 1953 A
 1993 A
 1962 A
@@ -621,6 +620,7 @@ Entrée en vigueur
 1992 A
 1975 A
 1977 A
+2007 A
 1925
 1926
 1950 A
@@ -642,14 +642,12 @@ Entrée en vigueur
 1959 A
 1928 A
 1924 A
-1995 A
-1949 A
-1927
-1997 A
-1930 A
-1961 A
-1993 A
 
+2 janvier
+22 décembre
+20 juin
+22 mars
+2 mars
 21 novembre
 28 juin
 19 mars
@@ -666,6 +664,7 @@ Entrée en vigueur
 13 janvier
 29 juillet
 2 novembre
+18 mai
 12 janvier
 11 juin
 13 février
@@ -687,14 +686,12 @@ Entrée en vigueur
 24 février
 16 avril
 30 mai
-20 janvier
-24 janvier
-23 mai
-15 octobre
-27 janvier
-26 juillet
-23 avril
 
+1956
+1993
+1983
+1948
+2001
 1953
 1993
 1962
@@ -711,6 +708,7 @@ Entrée en vigueur
 1992
 1975
 1977
+2007
 1925
 1926
 1950
@@ -732,18 +730,11 @@ Entrée en vigueur
 1959
 1928
 1924
-1995
-1949
-1927
-1997
-1930
-1961
-1993
 9
 
 0.916.40
 
-Agriculture
+Production agricole
 
 Etats parties
 
@@ -752,6 +743,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Koweït
@@ -759,7 +757,9 @@ Laos
 Lesotho
 Lettonie
 Liban
+Libéria
 Libye
+Liechtenstein
 Lituanie
 Lituanie
 Luxembourg
@@ -767,15 +767,18 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
 Maurice
 Mauritanie
 Mexique
+Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -784,19 +787,14 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
 
+20 janvier
+24 janvier
+23 mai
+15 octobre
+27 janvier
+26 juillet
+23 avril
 28 août
 8 juillet
 16 mars
@@ -804,23 +802,28 @@ Portugal
 22 juin
 29 mai
 1er octobre
+30 mai
 7 avril
-1 janvier
+1er janvier
+1er janvier
 21 octobre
 24 mars
 10 septembre
 29 septembre
 19 mars
 30 mars
+7 novembre
 25 janvier
 27 avril
 6 mai
 20 novembre
 21 août
 7 décembre
+6 mars
 24 janvier
 3 mars
 4 mai
+10 août
 16 mars
 24 août
 10 décembre
@@ -829,23 +832,18 @@ Portugal
 7 juillet
 20 juin
 9 juin
-19 août
-16 avril
-10 août
-9 octobre
-21 mars
-28 décembre
-12 décembre
-26 août
-16 mars
-29 novembre
-18 février
-17 juin
 
 10
 
 Entrée en vigueur
 
+1995 A
+1949 A
+1927
+1997 A
+1930 A
+1961 A
+1993 A
 1964 A
 1992 A
 1988 A
@@ -853,7 +851,9 @@ Entrée en vigueur
 1984 A
 1992 A
 1948 A
+2014 A
 1982 A
+2008 A
 1932 A
 1931 A
 1928
@@ -861,15 +861,18 @@ Entrée en vigueur
 1969 S
 1970 A
 1984 A
+2007 A
 1961 A
 1989 A
 1925
 1985 A
 1959 A
 1949
+2009 A
 1995 A
 1925
 1989 A
+2007 A
 1949 A
 1989 A
 1990 A
@@ -878,19 +881,14 @@ Entrée en vigueur
 1959 A
 1969 A
 1947 A
-1924 A
-1984 A
-1982 A
-1992 A
-1949 A
-1977 A
-1967 A
-1926
-1998
-1985 A
-1925
-1926
 
+20 janvier
+24 janvier
+23 mai
+15 octobre
+27 janvier
+26 juillet
+23 avril
 28 août
 8 juillet
 16 mars
@@ -898,7 +896,9 @@ Entrée en vigueur
 22 juin
 29 mai
 1er octobre
+30 mai
 7 avril
+1er janvier
 1er janvier
 21 octobre
 24 mars
@@ -906,15 +906,18 @@ Entrée en vigueur
 26 juin
 19 mars
 30 mars
+7 novembre
 25 janvier
 27 avril
 6 mai
 20 novembre
 21 août
 7 décembre
+6 mars
 24 janvier
 3 mars
 4 mai
+10 août
 16 mars
 24 août
 10 décembre
@@ -923,19 +926,14 @@ Entrée en vigueur
 7 juillet
 20 juin
 9 juin
-19 août
-16 avril
-10 août
-9 octobre
-21 mars
-28 décembre
-12 décembre
-26 août
-16 mars
-29 novembre
-18 février
-17 juin
 
+1995
+1949
+1927
+1997
+1930
+1961
+1993
 1964
 1992
 1988
@@ -943,7 +941,9 @@ Entrée en vigueur
 1984
 1992
 1948
+2014
 1982
+2008
 1932
 1931
 1928
@@ -951,15 +951,18 @@ Entrée en vigueur
 1960
 1970
 1984
+2007
 1961
 1989
 1925
 1985
 1959
 1949
+2009
 1995
 1925
 1989
+2007
 1949
 1989
 1990
@@ -968,22 +971,11 @@ Entrée en vigueur
 1959
 1969
 1947
-1924
-1984
-1982
-1992
-1949
-1977
-1967
-1926
-1998
-1985
-1925
-1926
 
 0.916.40
 
-Création d'un Office international des Epizooties
+Création, à Paris, d’un Office international des Epizooties.
+Ar. international
 
 Etats parties
 
@@ -992,8 +984,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nouvelle-Zélande
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
 Qatar
 République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -1001,15 +1007,18 @@ Iles Falkland
 Montserrat
 Russie
 Rwanda
+Saint-Marin
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
+Seychelles
 Sierra Leone
 Singapour
 Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1018,8 +1027,200 @@ Swaziland
 Syrie
 Tadjikistan
 Tanzanie
+
+19 août
+16 avril
+10 août
+9 octobre
+21 mars
+28 décembre
+16 juillet
+12 décembre
+26 août
+16 mars
+29 novembre
+18 février
+17 juin
+6 mai
+4 août
+28 janvier
+15 mars
+16 juillet
+11 juillet
+8 septembre
+16 avril
+29 octobre
+7 mai
+9 avril
+8 mai
+22 février
+21 novembre
+20 mai
+13 avril
+2 novembre
+3 mai
+30 décembre
+10 mai
+10 octobre
+30 mai
+12 mars
+17 septembre
+6 juillet
+10 janvier
+23 novembre
+24 octobre
+21 septembre
+9 mai
+
+Entrée en vigueur
+
+1924 A
+1984 A
+1982 A
+1992 A
+1949 A
+1977 A
+2009 A
+1967 A
+1926
+1998
+1985 A
+1925
+1926
+1994 A
+1959 A
+2003 A
+1993 A
+1927
+1925
+1927 A
+1964 A
+1927 A
+2002 A
+2009 A
+2002 A
+1961 A
+2002 A
+2010 A
+1970 A
+1993 A
+1993 A
+1991 A
+1974 A
+1959 A
+2014 A
+1971 A
+1925
+1926
+2002 A
+1970 A
+1986 A
+1992 A
+1967 A
+
+19 août
+16 avril
+10 août
+9 octobre
+21 mars
+28 décembre
+16 juillet
+12 décembre
+26 août
+16 mars
+29 novembre
+18 février
+17 juin
+6 mai
+4 août
+28 janvier
+15 mars
+16 juillet
+11 juillet
+8 septembre
+16 avril
+29 octobre
+7 mai
+9 avril
+8 mai
+22 février
+21 novembre
+20 mai
+13 avril
+2 novembre
+3 mai
+30 décembre
+10 mai
+10 octobre
+30 mai
+12 mars
+17 septembre
+6 juillet
+10 janvier
+23 novembre
+24 octobre
+21 septembre
+9 mai
+
+1924
+1984
+1982
+1992
+1949
+1977
+2009
+1967
+1926
+1998
+1985
+1925
+1926
+1994
+1959
+2003
+1993
+1927
+1925
+1927
+1964
+1927
+2002
+2009
+2002
+1961
+2002
+2010
+1970
+1993
+1993
+1991
+1974
+1959
+2014
+1971
+1925
+1926
+2002
+1970
+1986
+1992
+1967
+11
+
+0.916.40
+
+Production agricole
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Trinité-et-Tobago
 Tunisie
@@ -1034,34 +1235,9 @@ Yémen
 Zambie
 Zimbabwe
 
-6 mai
-4 août
-15 mars
-16 juillet
-11 juillet
-8 septembre
-16 avril
-29 octobre
-7 mai
-8 mai
-22 février
-21 novembre
-13 avril
-2 novembre
-3 mai
-30 décembre
-10 mai
-10 octobre
-12 mars
-17 septembre
-6 juillet
-10 janvier
-23 novembre
-24 octobre
-21 septembre
-9 mai
 21 septembre
 6 mai
+16 novembre
 12 août
 18 mai
 14 février
@@ -1076,36 +1252,13 @@ Zimbabwe
 23 janvier
 11 décembre
 
+12
+
 Entrée en vigueur
 
-1994 A
-1959 A
-1993 A
-1927
-1925
-1927 A
-1964 A
-1927 A
-2002 A
-2002 A
-1961 A
-2002 A
-1970 A
-1993 A
-1993 A
-1991 A
-1974 A
-1959 A
-1971 A
-1925
-1926
-2002 A
-1970 A
-1986 A
-1992 A
-1967 A
 1959 A
 1927
+2010 A
 1968 A
 1998 A
 1925
@@ -1120,34 +1273,9 @@ Entrée en vigueur
 1970 S
 1961 A
 
-6 mai
-4 août
-15 mars
-16 juillet
-11 juillet
-8 septembre
-16 avril
-29 octobre
-7 mai
-8 mai
-22 février
-21 novembre
-13 avril
-2 novembre
-3 mai
-30 décembre
-10 mai
-10 octobre
-12 mars
-17 septembre
-6 juillet
-10 janvier
-23 novembre
-24 octobre
-21 septembre
-9 mai
 21 septembre
 6 mai
+16 novembre
 12 août
 18 mai
 14 février
@@ -1162,34 +1290,9 @@ Entrée en vigueur
 24 octobre
 11 décembre
 
-1994
-1959
-1993
-1927
-1925
-1927
-1964
-1927
-2002
-2002
-1961
-2002
-1970
-1993
-1993
-1991
-1974
-1959
-1971
-1925
-1926
-2002
-1970
-1986
-1992
-1967
 1959
 1927
+2010
 1968
 1998
 1925
@@ -1203,11 +1306,3 @@ Entrée en vigueur
 1999
 1964
 1961
-
-11
-
-0.916.40
-
-12
-
-Agriculture

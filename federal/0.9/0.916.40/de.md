@@ -4,8 +4,8 @@ sr: "0.916.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/723_759_747"
 title: "Internationales Übereinkommen vom 25. Januar 1924 für die Schaffung eines internationalen Seuchenamtes in Paris (mit Statuten)"
 lang: "de"
-version: "2005-01-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/723_759_747/20050105/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-723_759_747-20050105-de-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/723_759_747/20160330/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-723_759_747-20160330-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 12. Februar 19262
 Ratifikationsurkunde von der Schweiz hinterlegt am 6. Juli 1926
 In Kraft getreten für die Schweiz am 6. Juli 1926
 
-(Stand am 26. April 2005)
+(Stand am 30. März 2016)
 
 Die Regierungen von Argentinien, Belgien, Brasilien, Bulgarien, Dänemark,
 Ägypten, Spanien, Finnland, Frankreich, Grossbritannien, Griechenland,
@@ -29,7 +29,9 @@ Guatemala, Ungarn, Italien, Luxemburg, Marokko, Mexiko, des Fürstentums
 Monaco, der Niederlande, von Peru, Polen, Portugal, Rumänien, Siam, Schweden,
 der Schweiz, der Tschechoslowakei und von Tunis
 haben es für nützlich erachtet, das in der internationalen Konferenz vom 27. Mai
-1921 zum Studium der Tierseuchen in Aussicht genommene internationale Seuchenamt einzurichten, und zu diesem Endzweck folgendes Übereinkommen abgeschlossen:
+1921 zum Studium der Tierseuchen in Aussicht genommene internationale Seuchenamt einzurichten, und zu diesem Endzweck folgendes Übereinkommen
+abgeschlossen:
+
 Art. 1
 Die hohen vertragsschliessenden Parteien verpflichten sich, ein internationales
 Seuchenamt mit Sitz in Paris zu gründen und zu unterhalten.
@@ -43,8 +45,7 @@ nach den Bestimmungen der in Artikel 2 vorgesehenen Statuten festgesetzt wird.
 
 BS 14 175; BBl 1925 II 657
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltextes.
 2
 AS 42 722
 
@@ -52,7 +53,7 @@ AS 42 722
 
 0.916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 4
 Die Vertragsstaaten haben die ihnen auffallenden Beiträge jeweilen auf Beginn eines
@@ -83,7 +84,8 @@ Ablauf dieser Frist gekündigt haben.
 
 2
 
-Internationales Seuchenamt
+Schaffung eines internationalen Seuchenamtes in Paris.
+Internationales Übereink.
 
 0.916.40
 
@@ -99,7 +101,7 @@ So geschehen zu Paris, am 25. Januar 1924.
 
 0.916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anlage
 
@@ -145,11 +147,12 @@ Die Regierungen übermitteln dem Amt:
 auf telegraphischem Wege Anzeigen über Ausbrüche von Rinderpest oder
 Maul- und Klauenseuche in einem bis dahin seuchefreien Land oder Landesteil;
 
-0.916.40
-
-Internationales Seuchenamt
+Schaffung eines internationalen Seuchenamtes in Paris.
+Internationales Übereink.
 
 2.
+
+0.916.40
 
 in regelmässigen Zeitzwischenräumen Berichte nach einem einheitlichen,
 durch das Komitee festgesetzten Muster, welche Auskunft geben über das
@@ -194,7 +197,7 @@ Direktors, welcher dem Komitee hierüber Bericht erstattet.
 
 0.916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 9
 Die von dem Amt eingezogenen Erkundigungen werden den Vertragsstaaten durch
@@ -251,9 +254,10 @@ zu lassen.
 
 6
 
-Internationales Seuchenamt
-
 0.916.40
+
+Schaffung eines internationalen Seuchenamtes in Paris.
+Internationales Übereink.
 
 Art. 12
 Ein bestimmter Betrag der jährlichen Einnahmen ist vorab zur Bildung eines Reservefonds zu verwenden. Der Gesamtbetrag dieses Reservefonds, welcher die Höhe
@@ -277,24 +281,55 @@ Ein Bericht über die Verwaltung der Gelder und Wertschriften des Amts ist den
 beteiligten Staaten nach Abschluss des Geschäftsjahres zu unterbreiten.
 (Es folgen die Unterschriften)
 
-7
-
-0.916.40
-
-Landwirtschaft
-
-Geltungsbereich am 5. Januar 2005
+Geltungsbereich am 30. März 20163
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
-
-Inkrafttreten
+Nachfolgeerklärung (N)
 
 Afghanistan
 Ägypten
 Albanien
+
+25. Juli
+6. Januar
+11. Februar
+
+3
+
+Inkrafttreten
+
+1960 B
+1927
+1991 B
+
+25. Juli
+6. Januar
+11. Februar
+
+1960
+1927
+1991
+
+AS 1974 994, 1981 1132, 1983 327, 1989 1572, 1992 678, 2005 1865 und 2016 1197.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+7
+
+0.916.40
+
+Landwirtschaftliche Produktion
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Algerien
 Andorra
 Angola
@@ -304,6 +339,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Barbados
@@ -328,19 +364,7 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
-Dschibuti
-Ecuador
-El Salvador
-Eritrea
-Estland
-Finnland
 
-25. Juli
-1960 B
-6. Januar
-1927
-11. Februar
-1991 B
 13. Februar
 1969 N
 16. Januar
@@ -357,6 +381,8 @@ Finnland
 2. November 1977 B
 9. Februar
 1925 B
+18. August
+2010 B
 27. August
 1993 B
 15. Oktober
@@ -401,24 +427,7 @@ Finnland
 1928 B
 28. Januar
 2003 B
-27. Januar
-2003 B
-8. März
-1963 B
-22. Oktober
-1997 B
-12. September 1994 B
-13. Januar
-1992 B
-12. Januar
-1925
 
-25. Juli
-1960
-6. Januar
-1927
-11. Februar
-1991
 3. Juli
 1962
 16. Januar
@@ -435,6 +444,8 @@ Finnland
 2. November 1977
 9. Februar
 1925
+18. August
+2010
 27. August
 1993
 15. Oktober
@@ -479,6 +490,37 @@ Finnland
 1928
 28. Januar
 2003
+
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreich
+
+28. Januar
+2003 B
+27. Januar
+2003 B
+8. März
+1963 B
+22. Oktober
+1997 B
+12. September 1994 B
+13. Januar
+1992 B
+18. Mai
+2007 B
+12. Januar
+1925
+11. Juni
+1926
+
+28. Januar
+2003
 27. Januar
 2003
 8. März
@@ -488,24 +530,28 @@ Finnland
 12. September 1994
 13. Januar
 1992
+18. Mai
+2007
 12. Januar
 1925
+11. Juni
+1926
 
 8
 
 0.916.40
 
-Internationales Seuchenamt
+Schaffung eines internationalen Seuchenamtes in Paris.
+Internationales Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Frankreich
 Neukaledonien
 Gabun
 Gambia
@@ -533,6 +579,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -548,10 +595,7 @@ Kuba
 Kuwait
 Laos
 Lesotho
-Lettland
 
-11. Juni
-1926
 13. Februar
 1950 B
 27. Juli
@@ -604,6 +648,7 @@ Lettland
 1962 N
 14. April
 1959 B
+26. Dezember 2006 B
 23. April
 1993 B
 6. Mai
@@ -631,11 +676,7 @@ Lettland
 1951 B
 22. Juni
 1984 B
-29. Mai
-1992 B
 
-11. Juni
-1926
 13. Februar
 1950
 27. Juli
@@ -688,6 +729,7 @@ Lettland
 1960
 14. April
 1959
+26. Dezember 2006
 23. April
 1993
 6. Mai
@@ -715,29 +757,31 @@ Lettland
 1951
 22. Juni
 1984
-29. Mai
-1992
 9
 
 0.916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lettland
 Libanon
+Liberia
 Libyen
+Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -745,9 +789,11 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
+Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -760,6 +806,7 @@ Nigeria
 Norwegen
 Oman
 Österreich
+Papua-Neuguinea
 Pakistan
 Panama
 Paraguay
@@ -768,18 +815,17 @@ Philippinen
 Polen
 Portugal
 Ruanda
-Rumänien
-Russland
-Sambia
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
 
+29. Mai
+1992 B
 1. Oktober
 1948 B
+30. Mai
+2014 B
 7. April
 1982 B
+1. Januar
+2008 B
 1. Januar
 1932 B
 24. März
@@ -789,6 +835,7 @@ Schweiz
 1984 B
 19. März
 1970 B
+7. November 2007 B
 25. Januar
 1961 B
 27. April
@@ -800,12 +847,16 @@ Schweiz
 20. November 1985 B
 10. September 1993 B
 7. Dezember 1949
+6. März
+2009 B
 24. Januar
 1995 B
 3. März
 1925
 4. Mai
 1989 B
+10. August
+2007 B
 16. März
 1949 B
 24. August
@@ -829,6 +880,8 @@ Schweiz
 1984 B
 30. Juni
 1928 B
+16. Juli
+2009 B
 21. März
 1949 B
 28. Dezember 1977 B
@@ -842,24 +895,17 @@ Schweiz
 1926
 7. Mai
 2002 B
-16. Juli
-1927
-29. Oktober
-1927 B
-23. Januar
-1970 N
-8. Mai
-2002 B
-22. Februar
-1971 B
-17. September 1925
-6. Juli
-1926
 
+29. Mai
+1992
 1. Oktober
 1948
+30. Mai
+2014
 7. April
 1982
+1. Januar
+2008
 1. Januar
 1932
 24. März
@@ -870,6 +916,7 @@ Schweiz
 1984
 19. März
 1970
+7. November 2007
 25. Januar
 1961
 27. April
@@ -881,12 +928,16 @@ Schweiz
 20. November 1985
 10. September 1993
 7. Dezember 1949
+6. März
+2009
 24. Januar
 1995
 3. März
 1925
 4. Mai
 1989
+10. August
+2007
 16. März
 1949
 24. August
@@ -910,6 +961,8 @@ Schweiz
 1984
 30. Juni
 1928
+16. Juli
+2009
 21. März
 1949
 28. Dezember 1977
@@ -923,36 +976,33 @@ Schweiz
 1926
 7. Mai
 2002
-16. Juli
-1927
-29. Oktober
-1927
-24. Oktober
-1964
-8. Mai
-2002
-22. Februar
-1971
-17. September 1925
-6. Juli
-1926
 
 10
 
 0.916.40
 
-Internationales Seuchenamt
+Schaffung eines internationalen Seuchenamtes in Paris.
+Internationales Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänien
+Russland
+Sambia
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
+Seychellen
 Sierra Leone
 Simbabwe
 Singapur
@@ -963,12 +1013,14 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Trinidad und Tobago
 Tschad
@@ -983,18 +1035,27 @@ Uruguay
 Usbekistan
 Vanuatu
 Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Falklandinseln
-Montserrat
-Vereinigte Staaten
-Vietnam (Süd)
-Zentralafrikanische Republik
-Zypern
 
+16. Juli
+1927
+29. Oktober
+1927 B
+23. Januar
+1970 N
+9. April
+2009 B
+8. Mai
+2002 B
+22. Februar
+1971 B
+17. September 1925
+6. Juli
+1926
 22. Februar
 1961 B
 21. November 2002 B
+20. Mai
+2010 B
 13. April
 1970 B
 11. Dezember 1961 B
@@ -1011,6 +1072,8 @@ Zypern
 4. November 1936 B
 10. Oktober
 1959 B
+30. Mai
+2014 B
 10. Januar
 2002 B
 23. November 1970 B
@@ -1021,6 +1084,7 @@ Zypern
 1967 B
 6. Mai
 1927
+16. November 2010 B
 12. August
 1968 B
 18. Mai
@@ -1047,24 +1111,27 @@ Zypern
 1981 B
 23. Januar
 1948 B
-14. April
-1980 B
-11. Juli
-1925
-8. September 1927 B
-16. April
-1964 B
-29. Juli
-1975 B
-22. Februar
-1951 B
-4. August
-1959 B
-13. November 1961 B
 
+16. Juli
+1927
+29. Oktober
+1927
+24. Oktober
+1964
+9. April
+2009
+8. Mai
+2002
+22. Februar
+1971
+17. September 1925
+6. Juli
+1926
 22. Februar
 1961
 21. November 2002
+20. Mai
+2010
 13. April
 1970
 11. Dezember 1961
@@ -1081,6 +1148,8 @@ Zypern
 4. November 1936
 10. Oktober
 1959
+30. Mai
+2014
 10. Januar
 2002
 23. November 1970
@@ -1091,6 +1160,7 @@ Zypern
 1967
 6. Mai
 1927
+16. November 2010
 12. August
 1968
 18. Mai
@@ -1117,6 +1187,44 @@ Zypern
 1981
 23. Januar
 1948
+11
+
+0.916.40
+
+Landwirtschaftliche Produktion
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Falklandinseln
+Montserrat
+Vereinigte Staaten
+Vietnam (Süd)
+Zentralafrikanische Republik
+Zypern
+
+14. April
+1980 B
+11. Juli
+1925
+8. September 1927 B
+16. April
+1964 B
+29. Juli
+1975 B
+22. Februar
+1951 B
+4. August
+1959 B
+13. November 1961 B
+
 14. April
 1980
 11. Juli
@@ -1132,10 +1240,4 @@ Zypern
 1959
 13. November 1961
 
-11
-
-0.916.40
-
 12
-
-Landwirtschaft
