@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-it-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20160330/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20160330-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19962
 Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997
 Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 4 giugno 2014)
+(Stato 30 marzo 2016)
 
 Preambolo
 Gli Stati parti alla presente Convenzione
@@ -44,11 +44,12 @@ il suo ruolo nella collettività,
 Riconoscendo che il fanciullo, ai fini dello sviluppo armonioso e completo della sua
 personalità deve crescere in un ambiente familiare in un clima di felicità, di amore e
 di comprensione,
+In considerazione del fatto che occorre preparare pienamente il fanciullo ad avere
+una sua vita individuale nella Società, ed educarlo nello spirito degli ideali procla-
 
 RU 1998 2055; FF 1994 V 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1998 2053
 3
@@ -60,8 +61,7 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
-In considerazione del fatto che occorre preparare pienamente il fanciullo ad avere
-una sua vita individuale nella Società, ed educarlo nello spirito degli ideali proclamati nello Statuto delle Nazioni Unite, in particolare in uno spirito di pace, di dignità, di tolleranza, di libertà, di uguaglianza e di solidarietà,
+mati nello Statuto delle Nazioni Unite, in particolare in uno spirito di pace, di dignità, di tolleranza, di libertà, di uguaglianza e di solidarietà,
 Tenendo presente che la necessità di concedere una protezione speciale al fanciullo è
 stata enunciata nella Dichiarazione di Ginevra del 1924 sui diritti del fanciullo e
 nella Dichiarazione dei Diritti del Fanciullo adottata dall’Assemblea Generale il
@@ -91,6 +91,12 @@ delle condizioni di vita dei fanciulli di tutti i Paesi, in particolare nei Paes
 sviluppo,
 Hanno convenuto quanto segue:
 
+Prima parte
+Art. 1
+Ai sensi della presente Convenzione si intende per fanciullo ogni essere umano
+avente un’età inferiore a diciott’anni, salvo se abbia raggiunto prima la maturità in
+virtù della legislazione applicabile.
+
 4
 5
 
@@ -103,11 +109,6 @@ Diritti del fanciullo. Conv.
 
 0.107
 
-Prima parte
-Art. 1
-Ai sensi della presente Convenzione si intende per fanciullo ogni essere umano
-avente un’età inferiore a diciott’anni, salvo se abbia raggiunto prima la maturità in
-virtù della legislazione applicabile.
 Art. 2
 1. Gli Stati parti si impegnano a rispettare i diritti enunciati nella presente Convenzione ed a garantirli ad ogni fanciullo che dipende dalla loro giurisdizione, senza
 distinzione di sorta ed a prescindere da ogni considerazione di razza, di colore, di
@@ -133,6 +134,12 @@ Art. 4
 Gli Stati parti si impegnano ad adottare tutti i provvedimenti legislativi, amministrativi ed altri, necessari per attuare i diritti riconosciuti dalla presente Convenzione.
 Trattandosi di diritti economici, sociali e culturali essi adottano tali provvedimenti
 entro i limiti delle risorse di cui dispongono e, se del caso, nell’ambito della cooperazione internazionale.
+Art. 5
+Gli Stati parti rispettano la responsabilità, il diritto ed il dovere dei genitori o, se del
+caso, dei membri della famiglia allargata o della collettività, come previsto dagli usi
+locali, dei tutori o altre persone legalmente responsabili del fanciullo, di dare a
+quest’ultimo, in maniera corrispondente allo sviluppo delle sue capacità, l’orientamento ed i consigli adeguati all’esercizio dei diritti che gli sono riconosciuti dalla
+presente Convenzione.
 
 3
 
@@ -140,12 +147,6 @@ entro i limiti delle risorse di cui dispongono e, se del caso, nell’ambito del
 
 Diritti dell’uomo e libertà fondamentali
 
-Art. 5
-Gli Stati parti rispettano la responsabilità, il diritto ed il dovere dei genitori o, se del
-caso, dei membri della famiglia allargata o della collettività, come previsto dagli usi
-locali, dei tutori o altre persone legalmente responsabili del fanciullo, di dare a
-quest’ultimo, in maniera corrispondente allo sviluppo delle sue capacità, l’orientamento ed i consigli adeguati all’esercizio dei diritti che gli sono riconosciuti dalla
-presente Convenzione.
 Art. 6
 1. Gli Stati parti riconoscono che ogni fanciullo ha un diritto inerente alla vita.
 2. Gli Stati parti assicurano in tutta la misura del possibile la sopravvivenza e lo
@@ -172,13 +173,6 @@ una decisione debba essere presa riguardo al luogo di residenza del fanciullo.
 2. In tutti i casi previsti al paragrafo 1 del presente articolo, tutte le Parti interessate
 devono avere la possibilità di partecipare alle deliberazioni e di far conoscere le loro
 opinioni.
-
-4
-
-Diritti del fanciullo. Conv.
-
-0.107
-
 3. Gli Stati parti rispettano il diritto del fanciullo separato da entrambi i genitori o
 da uno di essi, di intrattenere regolarmente rapporti personali e contatti diretti con
 entrambi i suoi genitori, a meno che ciò non sia contrario all’interesse preminente
@@ -187,7 +181,13 @@ del fanciullo.
 la detenzione, l’imprigionamento, l’esilio, l’espulsione o la morte (compresa la
 morte, quale che ne sia la causa, sopravvenuta durante la detenzione) di entrambi i
 genitori o di uno di essi, o del fanciullo, lo Stato parte fornisce dietro richiesta ai
-genitori, al fanciullo oppure, se del caso, ad un altro membro della famiglia, le informazioni essenziali concernenti il luogo dove si trovano il familiare o i familiari, a
+genitori, al fanciullo oppure, se del caso, ad un altro membro della famiglia, le infor4
+
+Diritti del fanciullo. Conv.
+
+0.107
+
+mazioni essenziali concernenti il luogo dove si trovano il familiare o i familiari, a
 meno che la divulgazione di tali informazioni possa mettere a repentaglio il benessere del fanciullo. Gli Stati parti vigilano inoltre affinché la presentazione di tale
 domanda non comporti di per sé conseguenze pregiudizievoli per la persona o per le
 persone interessate.
@@ -211,12 +211,6 @@ Art. 12
 1. Gli Stati parti garantiscono al fanciullo capace di discernimento il diritto di esprimere liberamente la sua opinione su ogni questione che lo interessa, le opinioni del
 fanciullo essendo debitamente prese in considerazione tenendo conto della sua età e
 del suo grado di maturità.
-5
-
-0.107
-
-Diritti dell’uomo e libertà fondamentali
-
 2. A tal fine, si darà in particolare al fanciullo la possibilità di essere ascoltato in
 ogni procedura giudiziaria o amministrativa che lo concerne, sia direttamente, sia
 tramite un rappresentante o un organo appropriato, in maniera compatibile con le
@@ -224,6 +218,12 @@ regole di procedura della legislazione nazionale.
 Art. 13
 1. Il fanciullo ha diritto alla libertà di espressione. Questo diritto comprende la
 libertà di ricercare, di ricevere e di divulgare informazioni ed idee di ogni specie,
+5
+
+0.107
+
+Diritti dell’uomo e libertà fondamentali
+
 indipendentemente dalle frontiere, sotto forma orale, scritta, stampata o artistica, o
 con ogni altro mezzo a scelta del fanciullo.
 2. L’esercizio di questo diritto può essere regolamentato unicamente dalle limitazioni stabilite dalla legge e che sono necessarie:
@@ -258,16 +258,17 @@ privata, nella sua famiglia, nel suo domicilio o nella sua corrispondenza, e nep
 di affronti illegali al suo onore e alla sua reputazione.
 2. Il fanciullo ha diritto alla protezione della legge contro tali interferenze o tali
 affronti.
+Art. 17
+Gli Stati parti riconoscono l’importanza della funzione esercitata dai mass-media e
+vigilano affinché il fanciullo possa accedere ad una informazione ed a materiali provenienti da fonti nazionali ed internazionali varie, soprattutto se finalizzati a promuovere il suo benessere sociale, spirituale e morale nonché la sua salute fisica e
+mentale. A tal fine, gli Stati parti:
+
 6
 
 Diritti del fanciullo. Conv.
 
 0.107
 
-Art. 17
-Gli Stati parti riconoscono l’importanza della funzione esercitata dai mass-media e
-vigilano affinché il fanciullo possa accedere ad una informazione ed a materiali provenienti da fonti nazionali ed internazionali varie, soprattutto se finalizzati a promuovere il suo benessere sociale, spirituale e morale nonché la sua salute fisica e
-mentale. A tal fine, gli Stati parti:
 a)
 
 incoraggiano i mass-media a divulgare informazioni e materiali che hanno
@@ -310,6 +311,10 @@ fisiche o mentali, di abbandono o di negligenza, di maltrattamenti o di sfruttam
 compresa la violenza sessuale, per tutto il tempo in cui è affidato all’uno o all’altro,
 o ad entrambi, i suoi genitori, al suo rappresentante legale (o rappresentanti legali),
 oppure ad ogni altra persona che ha il suo affidamento.
+2. Le suddette misure di protezione comporteranno, a seconda del caso, procedure
+efficaci per la creazione di programmi sociali finalizzati a fornire l’appoggio necessario al fanciullo e a coloro ai quali egli è affidato, nonché per altre forme di prevenzione, ed ai fini dell’individuazione, del rapporto, del rinvio, dell’inchiesta, della
+trattazione e dei seguiti da dare ai casi di maltrattamento del fanciullo di cui sopra;
+esse dovranno altresì includere, se necessario, procedure di intervento giudiziario.
 
 7
 
@@ -317,10 +322,6 @@ oppure ad ogni altra persona che ha il suo affidamento.
 
 Diritti dell’uomo e libertà fondamentali
 
-2. Le suddette misure di protezione comporteranno, a seconda del caso, procedure
-efficaci per la creazione di programmi sociali finalizzati a fornire l’appoggio necessario al fanciullo e a coloro ai quali egli è affidato, nonché per altre forme di prevenzione, ed ai fini dell’individuazione, del rapporto, del rinvio, dell’inchiesta, della
-trattazione e dei seguiti da dare ai casi di maltrattamento del fanciullo di cui sopra;
-esse dovranno altresì includere, se necessario, procedure di intervento giudiziario.
 Art. 20
 1. Ogni fanciullo il quale è temporaneamente o definitivamente privato del suo
 ambiente familiare oppure non può essere lasciato in tale ambiente nel suo proprio
@@ -334,9 +335,6 @@ culturale e linguistica.
 Art. 21
 Gli Stati parti che ammettono e/o autorizzano l’adozione, si accertano che l’interesse
 superiore del fanciullo sia la considerazione fondamentale in materia, e:
-
-8
-
 a)
 
 vigilano affinché l’adozione di un fanciullo sia autorizzata solo dalle autorità
@@ -364,11 +362,7 @@ d)
 adottano ogni adeguata misura per vigilare affinché, in caso di adozione
 all’estero, il collocamento del fanciullo non diventi fonte di profitto materiale indebito per le persone che ne sono responsabili;
 
-Diritti del fanciullo. Conv.
-
 e)
-
-0.107
 
 ricercano le finalità del presente articolo stipulando accordi o intese bilaterali o multilaterali a seconda dei casi, e si sforzano in questo contesto di vigilare affinché le sistemazioni di fanciulli all’estero siano effettuate dalle autorità o dagli organi competenti.
 
@@ -376,6 +370,12 @@ Art. 22
 1. Gli Stati parti adottano misure adeguate affinché un fanciullo il quale cerca di
 ottenere lo statuto di rifugiato, oppure è considerato come rifugiato ai sensi delle
 regole e delle procedure del diritto internazionale o nazionale applicabile, solo o
+8
+
+Diritti del fanciullo. Conv.
+
+0.107
+
 accompagnato dal padre e dalla madre o da ogni altra persona, possa beneficiare
 della protezione e dell’assistenza umanitaria necessarie per consentirgli di usufruire
 dei diritti che gli sono riconosciuti dalla presente Convenzione e dagli altri strumenti
@@ -402,7 +402,16 @@ condizioni del fanciullo ed alla situazione dei suoi genitori o di coloro ai qua
 affidato.
 3. In considerazione delle particolari esigenze dei minori handicappati, l’aiuto fornito in conformità con il paragrafo 2 del presente articolo è gratuito ogni qualvolta
 ciò sia possibile, tenendo conto delle risorse finanziarie dei loro genitori o di coloro
-ai quali il minore è affidato. Tale aiuto è concepito in modo tale che i minori handicappati abbiano effettivamente accesso all’educazione,
+ai quali il minore è affidato. Tale aiuto è concepito in modo tale che i minori handicappati abbiano effettivamente accesso all’educazione, alla formazione, alle cure
+sanitarie, alla riabilitazione, alla preparazione al lavoro ed alle attività ricreative e
+possano beneficiare di questi servizi in maniera atta a concretizzare la più completa
+integrazione sociale ed il loro sviluppo personale, anche nell’ambito culturale e
+spirituale.
+4. In uno spirito di cooperazione internazionale, gli Stati parti favoriscono lo scambio di informazioni pertinenti nel settore delle cure sanitarie preventive e del trattamento medico, psicologico e funzionale dei minori handicappati, anche mediante la
+divulgazione di informazioni concernenti i metodi di riabilitazione ed i servizi di
+formazione professionale, nonché l’accesso a tali dati, in vista di consentire agli
+Stati parti di migliorare le proprie capacità e competenze e di allargare la loro esperienza in tali settori. A tal riguardo, si terrà conto in particolare della necessità dei
+Paesi in via di sviluppo.
 
 9
 
@@ -410,14 +419,6 @@ ai quali il minore è affidato. Tale aiuto è concepito in modo tale che i minor
 
 Diritti dell’uomo e libertà fondamentali
 
-alla formazione, alle cure sanitarie, alla riabilitazione, alla preparazione al lavoro ed
-alle attività ricreative e possano beneficiare di questi servizi in maniera atta a concretizzare la più completa integrazione sociale ed il loro sviluppo personale, anche
-nell’ambito culturale e spirituale.
-4. In uno spirito di cooperazione internazionale, gli Stati parti favoriscono lo scambio di informazioni pertinenti nel settore delle cure sanitarie preventive e del trattamento medico, psicologico e funzionale dei minori handicappati, anche mediante la
-divulgazione di informazioni concernenti i metodi di riabilitazione ed i servizi di
-formazione professionale, nonché l’accesso a tali dati, in vista di consentire agli
-Stati parti di migliorare le proprie capacità e competenze e di allargare la loro esperienza in tali settori. A tal riguardo, si terrà conto in particolare della necessità dei
-Paesi in via di sviluppo.
 Art. 24
 1. Gli Stati parti riconoscono il diritto del minore di godere del miglior stato di
 salute possibile e di beneficiare di servizi medici e di riabilitazione. Essi si sforzano
@@ -460,13 +461,6 @@ ed i servizi in materia di pianificazione familiare.
 pregiudizievoli per la salute dei minori.
 4. Gli Stati parti si impegnano a favorire ed a incoraggiare la cooperazione internazionale in vista di attuare gradualmente una completa attuazione del diritto riconosciuto nel presente articolo. A tal fine saranno tenute in particolare considerazione la
 necessità dei Paesi in via di sviluppo.
-
-10
-
-Diritti del fanciullo. Conv.
-
-0.107
-
 Art. 25
 Gli Stati parti riconoscono al fanciullo che è stato collocato dalle autorità competenti
 al fine di ricevere cure, una protezione oppure una terapia fisica o mentale, il diritto
@@ -475,6 +469,13 @@ collocazione.
 Art. 26
 1. Gli Stati parti riconoscono ad ogni fanciullo il diritto di beneficiare della sicurezza sociale, compresa la previdenza sociale, ed adottano le misure necessarie per
 garantire una completa attuazione di questo diritto in conformità con la loro legislazione nazionale.
+
+10
+
+Diritti del fanciullo. Conv.
+
+0.107
+
 2. Le prestazioni, se necessarie, dovranno essere concesse in considerazione delle
 risorse e della situazione del minore e delle persone responsabili del suo mantenimento e tenendo conto di ogni altra considerazione relativa ad una domanda di prestazione effettuata dal fanciullo o per suo conto.
 Art. 27
@@ -496,13 +497,6 @@ Art. 28
 1. Gli Stati parti riconoscono il diritto del fanciullo all’educazione, ed in particolare,
 al fine di garantire l’esercizio di tale diritto gradualmente ed in base all’uguaglianza
 delle possibilità:
-
-11
-
-0.107
-
-Diritti dell’uomo e libertà fondamentali
-
 a)
 
 rendono l’insegnamento primario obbligatorio e gratuito per tutti;
@@ -531,6 +525,12 @@ diminuzione del tasso di abbandono della scuola.
 2. Gli Stati parti adottano ogni adeguato provvedimento per vigilare affinché la
 disciplina scolastica sia applicata in maniera compatibile con la dignità del fanciullo
 in quanto essere umano ed in conformità con la presente Convenzione.
+11
+
+0.107
+
+Diritti dell’uomo e libertà fondamentali
+
 3. Gli Stati parti favoriscono ed incoraggiano la cooperazione internazionale nel
 settore dell’educazione, in vista soprattutto di contribuire ad eliminare l’ignoranza e
 l’analfabetismo nel mondo e facilitare l’accesso alle conoscenze scientifiche e tecniche ed ai metodi di insegnamento moderni. A tal fine, si tiene conto in particolare
@@ -564,12 +564,6 @@ di inculcare al fanciullo il rispetto dell’ambiente naturale.
 maniera da nuocere alla libertà delle persone fisiche o giuridiche di creare e di dirigere istituzioni didattiche a condizione che i principi enunciati al paragrafo 1 del
 presente articolo siano rispettati e che l’educazione impartita in tali istituzioni sia
 conforme alle norme minime prescritte dallo Stato.
-12
-
-Diritti del fanciullo. Conv.
-
-0.107
-
 Art. 30
 Negli Stati in cui esistono minoranze etniche, religiose o linguistiche oppure persone
 di origine autoctona, un fanciullo autoctono o che appartiene a una di tali minoranze
@@ -579,7 +573,13 @@ membri del suo gruppo.
 Art. 31
 1. Gli Stati parti riconoscono al fanciullo il diritto al riposo ed al tempo libero, di
 dedicarsi al gioco e ad attività ricreative proprie della sua età e di partecipare liberamente alla vita culturale ed artistica.
-2. Gli Stati parti rispettano e favoriscono il diritto del fanciullo di partecipare pienamente alla vita culturale ed artistica ed incoraggiano l’organizzazione, in condizioni di uguaglianza, di mezzi appropriati di divertimento e di attività ricreative,
+2. Gli Stati parti rispettano e favoriscono il diritto del fanciullo di partecipare pienamente alla vita culturale ed artistica ed incoraggiano l’organizzazione, in condi12
+
+Diritti del fanciullo. Conv.
+
+0.107
+
+zioni di uguaglianza, di mezzi appropriati di divertimento e di attività ricreative,
 artistiche e culturali.
 Art. 32
 1. Gli Stati parti riconoscono il diritto del fanciullo di essere protetto contro lo
@@ -609,12 +609,6 @@ illecito di queste sostanze.
 Art. 34
 Gli Stati parti si impegnano a proteggere il fanciullo contro ogni forma di sfruttamento sessuale e di violenza sessuale. A tal fine, gli Stati adottano in particolare
 ogni adeguata misura a livello nazionale, bilaterale e multilaterale per impedire:
-13
-
-0.107
-
-Diritti dell’uomo e libertà fondamentali
-
 a)
 
 che dei fanciulli siano incitati o costretti a dedicarsi ad una attività sessuale
@@ -632,13 +626,17 @@ materiale a carattere pornografico.
 Art. 35
 Gli Stati parti adottano ogni adeguato provvedimento a livello nazionale, bilaterale e
 multilaterale per impedire il rapimento, la vendita o la tratta di fanciulli per qualunque fine e sotto qualsiasi forma.
+
+13
+
+0.107
+
+Diritti dell’uomo e libertà fondamentali
+
 Art. 36
 Gli Stati parti proteggono il fanciullo contro ogni altra forma di sfruttamento pregiudizievole al suo benessere in ogni suo aspetto.
 Art. 37
 Gli Stati parti vigilano affinché:
-
-14
-
 a)
 
 nessun fanciullo sia sottoposto a tortura o a pene o trattamenti crudeli, inumani o degradanti. Né la pena capitale né l’imprigionamento a vita senza
@@ -669,10 +667,6 @@ di contestare la legalità della loro privazione di libertà dinanzi un Tribunal
 o altra autorità competente, indipendente ed imparziale, ed una decisione
 sollecita sia adottata in materia.
 
-Diritti del fanciullo. Conv.
-
-0.107
-
 Art. 38
 1. Gli Stati parti si impegnano a rispettare ed a far rispettare le regole del diritto
 umanitario internazionale loro applicabili in caso di conflitto armato, e la cui protezione si estende ai fanciulli.
@@ -684,6 +678,13 @@ non ha raggiunto l’età di quindici anni. Nell’incorporare persone aventi pi
 4. In conformità con l’obbligo che spetta loro in virtù del diritto umanitario internazionale di proteggere la popolazione civile in caso di conflitto armato, gli Stati
 parti adottano ogni misura possibile a livello pratico affinché i fanciulli coinvolti in
 un conflitto armato possano beneficiare di cure e di protezione.
+
+14
+
+Diritti del fanciullo. Conv.
+
+0.107
+
 Art. 39
 Gli Stati parti adottano ogni adeguato provvedimento per agevolare il riadattamento
 fisico e psicologico ed il reinserimento sociale di ogni fanciullo vittima di ogni
@@ -709,16 +710,7 @@ affinché ogni fanciullo sospettato o accusato di reato penale abbia almeno
 diritto alle seguenti garanzie:
 i) di essere ritenuto innocente fino a quando la sua colpevolezza non sia
 stata legalmente stabilita;
-
-15
-
-0.107
-
-Diritti dell’uomo e libertà fondamentali
-
-ii)
-
-di essere informato il prima possibile e direttamente, oppure, se del
+ii) di essere informato il prima possibile e direttamente, oppure, se del
 caso, tramite i suoi genitori o rappresentanti legali, delle accuse portate
 contro di lui, e di beneficiare di un’assistenza legale o di ogni altra assistenza appropriata per la preparazione e la presentazione della sua difesa;
 iii) che il suo caso sia giudicato senza indugio da un’autorità o istanza giudiziaria competenti, indipendenti ed imparziali per mezzo di un procedimento equo ai sensi di legge in presenza del suo legale o di altra assistenza appropriata, nonché in presenza dei suoi genitori o rappresentanti
@@ -729,6 +721,13 @@ di interrogare o far interrogare i testimoni a carico e di ottenere la comparsa 
 parità;
 v) qualora venga riconosciuto che ha commesso reato penale, poter ricorrere contro questa decisione ed ogni altra misura decisa di conseguenza
 dinanzi un’autorità o istanza giudiziaria superiore competente, indipendente ed imparziale, in conformità con la legge;
+
+15
+
+0.107
+
+Diritti dell’uomo e libertà fondamentali
+
 vi) farsi assistere gratuitamente da un interprete se non comprende o non
 parla la lingua utilizzata;
 vii) che la sua vita privata sia pienamente rispettata in tutte le fasi della procedura.
@@ -753,11 +752,6 @@ reato.
 Art. 41
 Nessuna delle disposizioni della presente Convenzione pregiudica disposizioni più
 propizie all’attuazione dei diritti del fanciullo che possono figurare:
-
-16
-
-Diritti del fanciullo. Conv.
-
 a)
 
 nella legislazione di uno Stato parte; oppure
@@ -765,8 +759,6 @@ nella legislazione di uno Stato parte; oppure
 b)
 
 nel diritto internazionale in vigore per questo Stato.
-
-0.107
 
 Seconda parte
 Art. 42
@@ -778,7 +770,15 @@ obblighi da essi contratti in base alla presente Convenzione, è istituito un Co
 dei Diritti del Fanciullo che adempie alle funzioni definite in appresso.
 2. Il Comitato si compone di diciotto esperti di alta moralità ed in possesso di una
 competenza riconosciuta nel settore oggetto della presente Convenzione. I suoi
-membri sono eletti dagli Stati parti tra i loro cittadini e partecipano a titolo personale, secondo il criterio di un’equa ripartizione geografica ed in considerazione dei
+membri sono eletti dagli Stati parti tra i loro cittadini e partecipano a titolo perso-
+
+16
+
+Diritti del fanciullo. Conv.
+
+0.107
+
+nale, secondo il criterio di un’equa ripartizione geografica ed in considerazione dei
 principali ordinamenti giuridici.6
 3. I membri del Comitato sono eletti a scrutinio segreto su una lista di persone designate dagli Stati parti. Ciascuno Stato parte può designare un candidato tra i suoi
 cittadini.
@@ -799,16 +799,6 @@ loro candidatura è ripresentata. Il mandato di cinque dei membri eletti nella p
 elezione scade alla fine di un periodo di due anni; i nomi di tali cinque membri
 saranno estratti a sorte dal presidente della riunione immediatamente dopo la prima
 elezione.
-6
-
-Nuovo testo giusta la Dec. del 12 dic. 1995, in vigore il 18 nov. 2002 (RU 2007 4095).
-
-17
-
-0.107
-
-Diritti dell’uomo e libertà fondamentali
-
 7. In caso di decesso o di dimissioni di un membro del Comitato oppure se, per
 qualsiasi altro motivo, un membro dichiara di non poter più esercitare le sue funzioni in seno al Comitato, lo Stato parte che aveva presentato la sua candidatura
 nomina un altro esperto tra i suoi cittadini per coprire il seggio resosi vacante, fino
@@ -822,7 +812,17 @@ determinata e se necessario modificata da una riunione degli Stati parti alla pr
 Convenzione, sotto riserva dell’approvazione dell’Assemblea Generale.
 11. Il Segretario Generale dell’Organizzazione delle Nazioni Unite mette a disposizione del Comitato il personale e le strutture di cui quest’ultimo necessita per adempiere con efficacia alle sue mansioni in base alla presente Convenzione.
 12. I membri del Comitato istituito in base alla presente Convenzione ricevono con
-l’approvazione dell’Assemblea Generale, emolumenti prelevati sulle risorse dell’Organizzazione delle Nazioni Unite alle condizioni e secondo le modalità stabilite
+l’approvazione dell’Assemblea Generale, emolumenti prelevati sulle risorse del6
+
+Nuovo testo giusta la Dec. del 12 dic. 1995, in vigore il 18 nov. 2002 (RU 2007 4095).
+
+17
+
+0.107
+
+Diritti dell’uomo e libertà fondamentali
+
+l’Organizzazione delle Nazioni Unite alle condizioni e secondo le modalità stabilite
 dall’Assemblea Generale.
 Art. 44
 1. Gli Stati parti si impegnano a sottoporre al Comitato, tramite il Segretario Generale dell’Organizzazione delle Nazioni Unite, rapporti sui provvedimenti che essi
@@ -846,18 +846,14 @@ base in precedenza fornite.
 4. Il Comitato può chiedere agli Stati parti ogni informazione complementare relativa all’applicazione della Convenzione.
 5. Il Comitato sottopone ogni due anni all’Assemblea Generale, tramite il Consiglio
 economico e sociale, un rapporto sulle attività del Comitato.
-18
-
-Diritti del fanciullo. Conv.
-
-0.107
-
 6. Gli Stati parti fanno in modo che i loro rapporti abbiano una vasta diffusione nei
 loro Paesi.
 Art. 45
 Al fine di promuovere l’attuazione effettiva della Convenzione ed incoraggiare la
 cooperazione internazionale nel settore oggetto della Convenzione:
 a)
+
+18
 
 le Istituzioni specializzate, il Fondo delle Nazioni Unite per l’infanzia ed
 altri organi delle Nazioni Unite hanno diritto di farsi rappresentare
@@ -866,6 +862,10 @@ che rientrano nell’ambito del loro mandato. Il Comitato può invitare le Istit
 altro organismo competente che riterrà appropriato, a dare pareri specializzati sull’attuazione della Convenzione in settori di competenza dei loro rispettivi mandati. Il Comitato può invitare le Istituzioni specializzate, il Fondo
 delle Nazioni Unite per l’Infanzia ed altri organi delle Nazioni Unite a sottoporgli rapporti sull’attuazione della Convenzione in settori che rientrano
 nell’ambito delle loro attività;
+
+Diritti del fanciullo. Conv.
+
+0.107
 
 b)
 
@@ -893,13 +893,6 @@ La presente Convenzione è aperta alla firma di tutti gli Stati.
 Art. 47
 La presente Convenzione è soggetta a ratifica. Gli strumenti di ratifica saranno
 depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Unite.
-
-19
-
-0.107
-
-Diritti dell’uomo e libertà fondamentali
-
 Art. 48
 La presente Convenzione rimarrà aperta all’adesione di ogni Stato. Gli strumenti di
 adesione saranno depositati presso il Segretario Generale dell’Organizzazione delle
@@ -913,6 +906,12 @@ questo Stato del suo strumento di ratifica o di adesione.
 Art. 50
 1. Ogni Stato parte può proporre un emendamento a depositarne il testo presso il
 Segretario Generale dell’Organizzazione delle Nazioni Unite. Il Segretario Generale
+19
+
+0.107
+
+Diritti dell’uomo e libertà fondamentali
+
 comunica quindi la proposta di emendamento agli Stati parti, con la richiesta di far
 sapere se siano favorevoli ad una Conferenza degli Stati parti al fine dell’esame
 delle proposte e della loro votazione. Se, entro quattro mesi a decorrere dalla data di
@@ -932,13 +931,6 @@ all’atto della ratifica o dell’adesione.
 2. Non sono autorizzate riserve incompatibili con l’oggetto e le finalità della presente Convenzione.
 3. Le riserve possono essere ritirate in ogni tempo per mezzo di notifica indirizzata
 in tal senso al Segretario Generale delle Nazioni Unite il quale ne informerà quindi
-
-20
-
-Diritti del fanciullo. Conv.
-
-0.107
-
 tutti gli Stati. Tale notifica avrà effetto alla data in cui è ricevuta dal Segretario
 Generale.
 Art. 52
@@ -953,6 +945,13 @@ Art. 54
 L’originale della presente Convenzione i cui testi in lingua araba, cinese, francese,
 inglese, russa e spagnola fanno ugualmente fede, sarà depositato presso il Segretario
 Generale dell’Organizzazione delle Nazioni Unite.
+
+20
+
+Diritti del fanciullo. Conv.
+
+0.107
+
 In fede di che, i plenipotenziari sottoscritti debitamente abilitati a tal fine dai loro
 rispettivi governi, hanno firmato la presente Convenzione.
 Fatto a New York, il 20 novembre 1989.
@@ -964,7 +963,7 @@ Fatto a New York, il 20 novembre 1989.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 21 maggio 20147
+Campo d’applicazione il 30 marzo 20167
 Stati partecipanti
 
 Ratifica
@@ -982,7 +981,7 @@ Arabia Saudita*
 Argentina*
 Armenia
 Australia*
-Austria* **
+Austria**
 Azerbaigian
 Bahamas*
 Bahrein
@@ -994,7 +993,7 @@ Belize
 Benin
 Bhutan
 Bolivia
-Bosnia ed Erzegovin
+Bosnia ed Erzegovina
 Botswana*
 Brasile
 Brunei*
@@ -1146,7 +1145,7 @@ Entrata in vigore
 1° novembre 1990
 12 settembre 1990
 
-RU 1998 2055, 2004 339, 2007 417, 2010 1619 e 2014 1311.
+RU 1998 2055, 2004 339, 2007 417, 2010 1619, 2014 1311 e 2016 1181.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1407,7 +1406,7 @@ Irlanda**
 Islanda*
 Isole Cook*
 Isole Marshall
-Israele
+Israele*
 Italia**
 Kazakstan
 Kenya
@@ -1416,7 +1415,7 @@ Kiribati*
 Kuwait*
 Laos
 Lesotho
-Lettonia
+Lettonia**
 Libano
 Liberia
 Libia
@@ -1882,10 +1881,12 @@ Singapore*
 Siria*
 Slovacchia* **
 Slovenia
+Somalia*
 Spagna*
 Sri Lanka
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia**
 Svizzera*
@@ -1903,8 +1904,6 @@ Turkmenistan
 Tuvalu
 Ucraina
 Uganda
-Ungheria
-Uruguay*
 
 23 aprile
 28 settembre
@@ -1926,10 +1925,12 @@ Uruguay*
 15 luglio
 28 maggio
 6 luglio
+1° ottobre
 6 dicembre
 12 luglio
 16 giugno
 3 agosto
+23 gennaio
 1° marzo
 29 giugno
 24 febbraio
@@ -1947,8 +1948,6 @@ Uruguay*
 22 settembre
 28 agosto
 17 agosto
-7 ottobre
-20 novembre
 
 26
 
@@ -1974,10 +1973,12 @@ Entrata in vigore
 1993
 1993 S
 1992 S
+2015
 1990
 1991
 1995
 1990
+2015 A
 1993
 1990
 1997
@@ -1993,8 +1994,6 @@ Entrata in vigore
 1995
 1993 A
 1995 A
-1991
-1990
 1991
 1990
 
@@ -2018,10 +2017,12 @@ Entrata in vigore
 14 agosto
 1° gennaio
 25 giugno
+31 ottobre
 5 gennaio
 11 agosto
 16 luglio
 2 settembre
+22 febbraio
 31 marzo
 2 settembre
 26 marzo
@@ -2039,8 +2040,6 @@ Entrata in vigore
 22 ottobre
 27 settembre
 16 settembre
-6 novembre
-20 dicembre
 
 1992
 1990
@@ -2062,10 +2061,12 @@ Entrata in vigore
 1993
 1993
 1991
+2015
 1991
 1991
 1995
 1990
+2015
 1993
 1990
 1997
@@ -2083,8 +2084,6 @@ Entrata in vigore
 1995
 1991
 1990
-1991
-1990
 
 0.107
 
@@ -2097,6 +2096,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria
+Uruguay*
 Uzbekistan
 Vanuatu
 Venezuela*
@@ -2105,6 +2106,8 @@ Yemen
 Zambia
 Zimbabwe
 
+7 ottobre
+20 novembre
 29 giugno
 7 luglio
 13 settembre
@@ -2113,13 +2116,10 @@ Zimbabwe
 6 dicembre
 11 settembre
 
-*
-**
-
-a
-
 Entrata in vigore
 
+1991
+1990
 1994 A
 1993
 1990
@@ -2128,6 +2128,8 @@ Entrata in vigore
 1991
 1990
 
+6 novembre
+20 dicembre
 29 luglio
 6 agosto
 13 ottobre
@@ -2136,6 +2138,8 @@ Entrata in vigore
 5 gennaio
 11 ottobre
 
+1991
+1990
 1994
 1993
 1990
@@ -2144,19 +2148,16 @@ Entrata in vigore
 1992
 1990
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
-Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione
-d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è
-divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
-In virtù della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili
-a Hong Kong prima dell’annessione alla Repubblica popolare di Cina rimangono
-applicabili alla RAS.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
+dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
+Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione
+d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è divenuta
+una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili a Hong Kong prima
+dell’annessione alla Repubblica popolare di Cina rimangono applicabili alla RAS.
 
 Riserve e dichiarazioni
 Svizzera8

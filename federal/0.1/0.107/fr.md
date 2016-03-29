@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2014-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20140604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20140604-fr-pdf-a.pdf"
+version: "2016-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20160330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20160330-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19961
 Instrument de ratification déposé par la Suisse le 24 février 1997
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(Etat le 4 juin 2014)
+(Etat le 30 mars 2016)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -29,7 +29,8 @@ Unies2, la reconnaissance de la dignité inhérente à tous les membres de la fa
 humaine ainsi que l’égalité et le caractère inaliénable de leurs droits sont le fondement de la liberté, de la justice et de la paix dans le monde,
 ayant présent à l’esprit le fait que les peuples des Nations Unies ont, dans la Charte,
 proclamé à nouveau leur foi dans les droits fondamentaux de l’homme et dans la
-dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès social et d’instaurer de meilleures conditions de vie dans une liberté plus grande,
+dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès social et d’instaurer de meilleures conditions de vie dans une liberté plus
+grande,
 reconnaissant que les Nations Unies, dans la Déclaration universelle des droits de
 l’homme et dans les Pactes internationaux relatifs aux droits de l’homme, ont proclamé et sont convenues que chacun peut se prévaloir de tous les droits et de toutes
 les libertés qui y sont énoncés, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion,
@@ -663,9 +664,7 @@ possibilité de libération ne doivent être prononcés pour les infractions com
 b)
 
 nul enfant ne soit privé de liberté de façon illégale ou arbitraire.
-L’arrestation, la détention ou l’emprisonnement d’un enfant doit être en
-conformité avec la loi, n’être qu’une mesure de dernier ressort, et être d’une
-durée aussi brève que possible;
+L’arrestation, la détention ou l’emprisonnement d’un enfant doit être en conformité avec la loi, n’être qu’une mesure de dernier ressort, et être d’une durée aussi brève que possible;
 
 c)
 
@@ -733,8 +732,9 @@ moins le droit aux garanties suivantes:
 i) être présumé innocent jusqu’à ce que sa culpabilité ait été légalement
 établie,
 ii) être informé dans le plus court délai et directement des accusations portées contre lui, ou, le cas échéant, par l’intermédiaire de ses parents ou
-représentants légaux, et bénéficier d’une assistance juridique ou de toute autre assistance appropriée pour la préparation et la présentation de
-sa défense,
+représentants légaux, et bénéficier d’une assistance juridique ou de
+toute autre assistance appropriée pour la préparation et la présentation
+de sa défense,
 iii) que sa cause soit entendue sans retard par une autorité ou une instance
 judiciaire compétentes, indépendantes et impartiales, selon une procédure équitable aux termes de la loi, en présence de son conseil juridique
 ou autre et, à moins que cela ne soit jugé contraire à l’intérêt supérieur
@@ -745,7 +745,8 @@ l’interrogatoire des témoins à décharge dans des conditions d’égalité,
 v) s’il est reconnu avoir enfreint la loi pénale, faire appel de cette décision
 et de toute mesure arrêtée en conséquence devant une autorité ou une
 instance judiciaire supérieure compétentes, indépendantes et impartiales, conformément à la loi,
-vi) se faire assister gratuitement d’un interprète s’il ne comprend ou ne parle pas la langue utilisée,
+vi) se faire assister gratuitement d’un interprète s’il ne comprend ou ne
+parle pas la langue utilisée,
 vii) que sa vie privée soit pleinement respectée à tous les stades de la procédure.
 
 3. Les Etats parties s’efforcent de promouvoir l’adoption de lois, de procédures, la
@@ -791,8 +792,9 @@ Art. 43
 des obligations contractées par eux en vertu de la présente Convention, il est institué
 un Comité des droits de l’enfant qui s’acquitte des fonctions définies ci-après.
 2. Le Comité se compose de dix-huit experts de haute moralité et possédant une
-compétence reconnue dans le domaine visé par la présente Convention. Ses membres sont élus par les Etats parties parmi leurs ressortissants et siègent à titre personnel, compte tenu de la nécessité d’assurer une répartition géographique équitable et
-eu égard aux principaux systèmes juridiques.5
+compétence reconnue dans le domaine visé par la présente Convention. Ses
+membres sont élus par les Etats parties parmi leurs ressortissants et siègent à titre
+personnel, compte tenu de la nécessité d’assurer une répartition géographique équitable et eu égard aux principaux systèmes juridiques.5
 3. Les membres du Comité sont élus au scrutin secret sur une liste de personnes
 désignées par les Etats parties. Chaque Etat partie peut désigner un candidat parmi
 ses ressortissants.
@@ -906,16 +908,15 @@ sont transmises à tout Etat partie intéressé et portées à l’attention de
 l’Assemblée générale, accompagnées, le cas échéant, des observations des
 Etats parties.
 
-Troisième Partie
-Art. 46
-La présente Convention est ouverte à la signature de tous les Etats.
-
 19
 
 0.107
 
 Droits de l’homme et libertés fondamentales
 
+Troisième Partie
+Art. 46
+La présente Convention est ouverte à la signature de tous les Etats.
 Art. 47
 La présente Convention est sujette à ratification. Les instruments de ratification
 seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
@@ -944,16 +945,17 @@ article entre en vigueur lorsqu’il a été approuvé par l’Assemblée géné
 Nations Unies et accepté par une majorité des deux tiers des Etats parties.
 3. Lorsqu’un amendement entre en vigueur, il a force obligatoire pour les Etats parties qui l’ont accepté, les autres Etats parties demeurant liés par les dispositions de la
 présente Convention et par tous amendements antérieurs acceptés par eux.
-Art. 51
-1. Le Secrétaire général de l’Organisation des Nations Unies recevra et communiquera à tous les Etats le texte des réserves qui auront été faites par les Etats au moment de la ratification ou de l’adhésion.
-2. Aucune réserve incompatible avec l’objet et le but de la présente Convention
-n’est autorisée.
+
 20
 
 Droits de l’enfant. Conv.
 
 0.107
 
+Art. 51
+1. Le Secrétaire général de l’Organisation des Nations Unies recevra et communiquera à tous les Etats le texte des réserves qui auront été faites par les Etats au moment de la ratification ou de l’adhésion.
+2. Aucune réserve incompatible avec l’objet et le but de la présente Convention
+n’est autorisée.
 3. Les réserves peuvent être retirées à tout moment par notification adressée au
 Secrétaire général de l’Organisation des Nations Unies, lequel en informe tous les
 Etats parties à la Convention. La notification prend effet à la date à laquelle elle est
@@ -977,7 +979,7 @@ Fait à New York, le 20 novembre 1989.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application de la Convention le 21 mai 20146
+Champ d’application de la Convention le 30 mars 20166
 Etats parties
 
 Ratification
@@ -997,7 +999,7 @@ Arabie Saoudite*
 Argentine*
 Arménie
 Australie*
-Autriche* **
+Autriche**
 Azerbaïdjan
 Bahamas*
 Bahreïn
@@ -1186,7 +1188,7 @@ Entrée en vigueur
 1992
 1994
 
-RO 1998 2055, 2004 339, 2007 417, 2010 1619, 2014 1311.
+RO 1998 2055, 2004 339, 2007 417, 2010 1619, 2014 1311, 2016 1181.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1444,7 +1446,7 @@ Iran*
 Iraq*
 Irlande**
 Islande*
-Israël
+Israël*
 Italie**
 Jamaïque
 Japon*
@@ -1456,7 +1458,7 @@ Kiribati*
 Koweït*
 Laos
 Lesotho
-Lettonie
+Lettonie**
 Liban
 Libéria
 Libye
@@ -1929,7 +1931,9 @@ Sierra Leone
 Singapour*
 Slovaquie* **
 Slovénie
+Somalie*
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède**
 Suisse*
@@ -1954,7 +1958,6 @@ Vanuatu
 Venezuela*
 Vietnam
 Yémen
-Zambie
 
 16 août
 24 janvier
@@ -1973,7 +1976,9 @@ Zambie
 5 octobre
 28 mai
 6 juillet
+1er octobre
 3 août
+23 janvier
 12 juillet
 29 juin
 24 février
@@ -1998,7 +2003,6 @@ Zambie
 13 septembre
 28 février
 1er mai
-6 décembre
 
 26
 
@@ -2021,7 +2025,9 @@ Entrée en vigueur
 1995 A
 1993 S
 1992 S
+2015
 1990
+2015 A
 1991
 1990
 1997
@@ -2046,7 +2052,6 @@ Entrée en vigueur
 1990
 1990
 1991
-1991
 
 15 septembre
 23 février
@@ -2065,7 +2070,9 @@ Entrée en vigueur
 4 novembre
 1er janvier
 25 juin
+31 octobre
 2 septembre
+22 février
 11 août
 2 septembre
 26 mars
@@ -2090,7 +2097,6 @@ Entrée en vigueur
 13 octobre
 2 septembre
 31 mai
-5 janvier
 
 1990
 1991
@@ -2109,7 +2115,9 @@ Entrée en vigueur
 1995
 1993
 1991
+2015
 1990
+2015
 1991
 1990
 1997
@@ -2134,7 +2142,6 @@ Entrée en vigueur
 1990
 1990
 1991
-1992
 
 0.107
 
@@ -2149,31 +2156,26 @@ succession (S)
 
 Entrée en vigueur
 
+Zambie
 Zimbabwe
 
+6 décembre 1991
 11 septembre 1990
 
+5 janvier
 11 octobre
 
-*
-**
-
-a
-
+1992
 1990
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,
-les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
-populaire de Chine demeurent applicables à la RAS.
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a
+Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong
+est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.
 
 27
 
