@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2016-01-16"
-source: "https://www.lexfind.ch/tolv/169884/fr"
+version: "2016-03-30"
+source: "https://www.lexfind.ch/tolv/169885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -361,13 +361,14 @@ Art. 53(20) Votations cantonales et communales
 – les textes soumis à la votation;
 – des explications qui comportent s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l’initiative d'autre part;
 – les recommandations du Grand Conseil ou du Conseil municipal. (35)
-2 En matière cantonale, le commentaire des autorités est rédigé par le Conseil d'Etat. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon
+2 Le texte soumis à la votation et les explications peuvent cependant leur être remis plus tôt. La chancellerie d’Etat publie, sur support électronique et au plus tard 6 semaines avant le
+jour de la votation, les textes soumis à la votation et les explications qui les accompagnent. (70)
+3 En matière cantonale, le commentaire des autorités est rédigé par le Conseil d'Etat. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon
 objective le point de vue du Grand Conseil et indique le résultat du vote en mentionnant, le cas échéant, l’avis du Conseil d’Etat et d’importantes minorités.(48) Le Conseil d'Etat soumet
-son projet de commentaire au bureau du Grand Conseil, dont il recueille les observations.(35)
-3 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon objective
+son projet de commentaire au bureau du Grand Conseil, dont il recueille les observations.(70)
+4 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève et neutre de chaque objet soumis à votation, défend de façon objective
 le point de vue du Conseil municipal et indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48) L'exécutif soumet son projet de
-commentaire au bureau du Conseil municipal, dont il recueille les observations.(35)
-4 (53)
+commentaire au bureau du Conseil municipal, dont il recueille les observations.(70)
 5 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations cantonales, au plus tôt 4 semaines avant le jour de la votation, les bulletins de
 vote, les textes soumis à la votation et les explications y relatives. (35)
 Art. 54(64) Elections
@@ -419,8 +420,8 @@ Art. 59(46) Vote au local
 Art. 60(38) Vote électronique
 1 Lors de votations, l'électeur peut voter à distance par la voie électronique.
 2 Le matériel de vote envoyé à l'électeur contient les éléments nécessaires pour exercer le vote électronique.
-3 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des
 
+3 Pour exercer le vote électronique, l'électeur s'authentifie en ligne au moyen des éléments fournis, remplit le bulletin électronique et le valide en acquiesçant à l'acheminement des
 données vers l'urne électronique.
 4 L'électeur ne peut voter par la voie électronique que si le matériel informatique qu'il utilise présente un niveau de sécurité suffisant.
 5 Pour être enregistré, le vote électronique doit être validé au plus tard le samedi précédant la clôture du scrutin à 12 heures.
@@ -428,12 +429,9 @@ données vers l'urne électronique.
 renoncer ou à suspendre l'exercice du vote électronique s'il considère que les conditions de sécurité ne sont pas garanties. Il fait fréquemment tester la sécurité du système de vote
 électronique. Il le fait en outre auditer au moins une fois tous les 3 ans. Les résultats de l'audit sont rendus publics.
 7 Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications.
-8 Le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, à l'exception des résultats de
-l'audit prévu à l'alinéa 6, ne peuvent être communiqués à des tiers en application de la loi sur l’information du public, l’accès aux documents et la protection des données
-personnelles (42), du 5 octobre 2001.
-9 Les membres de la commission électorale centrale y ont toutefois accès en tout temps.
-10 Le code source peut en outre être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la
-confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.
+8 Le Conseil d'Etat prend les mesures nécessaires afin de rendre public le code source des applications permettant de faire fonctionner le vote électronique. Il fixe les conditions,
+l'étendue et les modalités pratiques de cette publicité.(69)
+9 Les membres de la commission électorale centrale ont accès en tout temps au code source mentionné à l'alinéa 8. (69)
 Art. 61(38) Vote par correspondance : principe
 1 L'électeur peut voter par correspondance.
 2 Le vote par correspondance est ouvert dès réception par l'électeur de son matériel électoral.
@@ -500,8 +498,8 @@ Art. 69(46) Indemnités
 Le Conseil d’Etat détermine par voie réglementaire les conditions et les montants des indemnités qui sont susceptibles d’être versées aux jurés et aux supports qui participent à la
 préparation des opérations électorales et au dépouillement.
 Art. 70(9)
-
 Art. 71 Procès-verbal
+
 1 Un procès-verbal des opérations électorales est établi en double exemplaire.
 2 Il est signé par le président et le vice-président et il est transmis immédiatement à l’autorité compétente avec le procès-verbal des réclamations. (9)
 Art. 72(25) Consultation du procès-verbal
@@ -579,8 +577,8 @@ Elections
 3 Pour l’élection du Conseil national et les élections avec dépouillement par lecture électronique, les frais d’impression et d’expédition des bulletins sont à la charge de l’Etat. (66)
 4 Pour toutes les autres élections, les frais d’impression des bulletins sont à la charge des partis politiques, autres associations ou groupements. (46)
 Art. 82(9) Participation aux frais électoraux
-
 1 L’Etat participe pour un montant variant selon l’importance du scrutin, mais ne pouvant pas dépasser un maximum de 10 000 F par liste, aux frais électoraux des partis politiques,
+
 autres associations ou groupements prenant part à une élection, à l’exception de l’élection du Conseil national et des élections avec dépouillement par lecture électronique.(66)
 2 Cette participation est versée si :
 a) dans un scrutin proportionnel la liste obtient 5% au minimum des suffrages;
@@ -664,8 +662,8 @@ c) permettre à chaque signataire d’inscrire :
 Art. 88 Mise à disposition des listes
 Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des
 électeurs.
-
 Art. 89(53) Dépôt des listes
+
 1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum, au service
 des votations et élections, avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012.
 2 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle.
@@ -743,8 +741,8 @@ Art. 100A(53) Vacance en cours de mandat
 Section 2 Types d’élections majoritaires
 § 1 Conseil des Etats
 Art. 101 (53) Conseil des Etats
-
 L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 55 de la constitution de la République et canton de Genève, du 14 octobre 2012, le même jour que l’élection
+
 au Conseil national.
 
 § 2 Conseil d’Etat
@@ -820,8 +818,8 @@ Art. 120 (17) Généralité
 1 er juillet au 31 décembre. (53)
 2 Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, sous réserve des articles 121 à 140.
 Art. 121 (17) Eligibilité
-
 1 Sont éligibles les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton, ainsi que les
+
 employeurs et salariés étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton. (53)
 2 Sont également éligibles les citoyens suisses liés par des rapports de droit public dans le canton, ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus,
 ainsi que les ressortissants étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton en étant liés par des
@@ -1137,6 +1135,16 @@ Modification du 4 octobre 2013
 
 1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014.
 2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature.
+Modifications du 29 janvier 2016
+
+3 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, sous réserve de l'article 60, alinéa 8, et de l'alinéa 4 de la présente disposition, le code
+source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, ne peuvent être communiqués à des tiers
+sur la base de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. (69)
+4 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le code source mentionné à l'article 60, alinéa 8, peut être éprouvé, sans toutefois être
+reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce
+test.(69)
+5 A l'échéance d'un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le Conseil d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de
+l'article 60, alinéa 8 (publicité du code source).(69)
 
 RSG
 
@@ -1318,6 +1326,10 @@ n.t. : 21/2, 29A/1, 29A/2, 29A/5, 30B, 41/1c, 41/1d, 41/1e, 50/1b, 56/b, 65A/1, 
 a. : 20, 42/2, 81/2 (sous-note)
 67. n.t. : 9, 57/3, 103/2, 172/1
 68. n.t. : 122/1
+69. n. : 193/3, 193/4, 193/5;
+n.t. : 60/8, 60/9;
+a. : 60/10
+70. n. : (d. : 53/2-3 >> 53/3-4) 53/2
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1328,3 +1340,6 @@ a. : 20, 42/2, 81/2 (sous-note)
 
 23.01.2015 21.03.2015
 13.11.2015 16.01.2016
+29.01.2016 30.03.2016
+
+29.01.2016 30.03.2016
