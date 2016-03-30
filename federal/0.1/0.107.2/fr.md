@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2014-01-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20140107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20140107-fr-pdf-a.pdf"
+version: "2016-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20160331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20160331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 7 janvier 2014)
+(Etat le 31 mars 2016)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -123,17 +123,18 @@ Art. 2
 Aux fins du présent Protocole:
 a)
 
-On entend par «vente d’enfants» tout acte ou toute transaction en vertu desquels un enfant est remis par toute personne ou tout groupe de personnes à
-une autre personne ou groupe de personnes contre rémunération ou tout autre avantage;
+on entend par «vente d’enfants» tout acte ou toute transaction en vertu desquels un enfant est remis par toute personne ou tout groupe de personnes à
+une autre personne ou groupe de personnes contre rémunération ou tout
+autre avantage;
 
 b)
 
-On entend par «prostitution des enfants» le fait d’utiliser un enfant aux fins
+on entend par «prostitution des enfants» le fait d’utiliser un enfant aux fins
 d’activités sexuelles contre rémunération ou toute autre forme d’avantage;
 
 c)
 
-On entend par «pornographie mettant en scène des enfants» toute représentation, par quelque moyen que ce soit, d’un enfant s’adonnant à des activités
+on entend par «pornographie mettant en scène des enfants» toute représentation, par quelque moyen que ce soit, d’un enfant s’adonnant à des activités
 sexuelles explicites, réelles ou simulées, ou toute représentation des organes
 sexuels d’un enfant, à des fins principalement sexuelles.
 
@@ -143,29 +144,30 @@ soient pleinement couverts par son droit pénal, que ces infractions soient comm
 au plan interne ou transnational, par un individu ou de façon organisée:
 a)
 
-Dans le cadre de la vente d’enfants telle que définie à l’art. 2:
-(i) Le fait d’offrir, de remettre, ou d’accepter un enfant, quel que soit le
+dans le cadre de la vente d’enfants telle que définie à l’art. 2:
+(i) le fait d’offrir, de remettre, ou d’accepter un enfant, quel que soit le
 moyen utilisé, aux fins:
 a. D’exploitation sexuelle de l’enfant,
 b. De transfert d’organe de l’enfant à titre onéreux,
 c. De soumettre l’enfant au travail forcé,
-(ii) Le fait d’obtenir indûment, en tant qu’intermédiaire, le consentement à
+(ii) le fait d’obtenir indûment, en tant qu’intermédiaire, le consentement à
 l’adoption d’un enfant, en violation des instruments juridiques internationaux relatifs à l’adoption;
 
 b)
 
-Le fait d’offrir, d’obtenir, de procurer ou de fournir un enfant à des fins de
+le fait d’offrir, d’obtenir, de procurer ou de fournir un enfant à des fins de
 prostitution, telle que définie à l’art. 2;
 
 c)
 
-Le fait de produire, de distribuer, de diffuser, d’importer, d’exporter,
-d’offrir, de vendre ou de détenir aux fins susmentionnées, des matériels pornographiques mettant en scène des enfants, tels que définis à l’art. 2.
+le fait de produire, de distribuer, de diffuser, d’importer, d’exporter, d’offrir,
+de vendre ou de détenir aux fins susmentionnées, des matériels pornographiques mettant en scène des enfants, tels que définis à l’art. 2.
 
 2. Sous réserve du droit interne d’un Etat Partie, les mêmes dispositions valent en
 cas de tentative de commission de l’un quelconque de ces actes, de complicité dans
 sa commission ou de participation à celle-ci.
-3. Tout Etat Partie rend ces infractions passibles de peines appropriées tenant compte de leur gravité.
+3. Tout Etat Partie rend ces infractions passibles de peines appropriées tenant
+compte de leur gravité.
 3
 
 0.107.2
@@ -173,7 +175,8 @@ sa commission ou de participation à celle-ci.
 Droits de l’homme et libertés fondamentales
 
 4. Sous réserve des dispositions de son droit interne, tout Etat Partie prend, s’il y a
-lieu, les mesures qui s’imposent, afin d’établir la responsabilité des personnes morales pour les infractions visées au par. 1 du présent article. Selon les principes juridiques de l’Etat Partie, cette responsabilité peut être pénale, civile ou administrative.
+lieu, les mesures qui s’imposent, afin d’établir la responsabilité des personnes morales pour les infractions visées au par. 1 du présent article. Selon les principes
+juridiques de l’Etat Partie, cette responsabilité peut être pénale, civile ou administrative.
 5. Les Etats Parties prennent toutes les mesures juridiques et administratives appropriées pour s’assurer que toutes les personnes intervenant dans l’adoption d’un
 enfant agissent conformément aux dispositions des instruments juridiques internationaux applicables.
 Art. 4
@@ -185,12 +188,12 @@ dans cet Etat.
 aux fins de connaître des infractions visées au par. 1 de l’art. 3, dans les cas suivants:
 a)
 
-Lorsque l’auteur présumé de l’infraction est un ressortissant dudit Etat, ou a
+lorsque l’auteur présumé de l’infraction est un ressortissant dudit Etat, ou a
 sa résidence habituelle sur le territoire de celui-ci;
 
 b)
 
-Lorsque la victime est un ressortissant dudit Etat.
+lorsque la victime est un ressortissant dudit Etat.
 
 3. Tout Etat Partie prend également les mesures propres à établir sa compétence aux
 fins de connaître des infractions susmentionnées lorsque l’auteur présumé de
@@ -239,20 +242,20 @@ Art. 7
 Sous réserve des dispositions de leur droit interne, les Etats Parties:
 a)
 
-Prennent des mesures appropriées pour permettre la saisie et la confiscation,
+prennent des mesures appropriées pour permettre la saisie et la confiscation,
 selon que de besoin:
-(i) Des biens tels que documents, avoirs et autres moyens matériels utilisés
+(i) des biens tels que documents, avoirs et autres moyens matériels utilisés
 pour commettre les infractions visées dans le présent Protocole ou en
 faciliter la commission,
-(ii) Du produit de ces infractions;
+(ii) du produit de ces infractions;
 
 b)
 
-Donnent effet aux demandes de saisie ou de confiscation des biens ou produits visés au paragraphe a) émanant d’un autre Etat Partie;
+donnent effet aux demandes de saisie ou de confiscation des biens ou produits visés au paragraphe a) émanant d’un autre Etat Partie;
 
 c)
 
-Prennent des mesures en vue de fermer provisoirement ou définitivement les
+prennent des mesures en vue de fermer provisoirement ou définitivement les
 locaux utilisés pour commettre lesdites infractions.
 
 Art. 8
@@ -261,7 +264,7 @@ nécessaires pour protéger les droits et les intérêts des enfants victimes de
 proscrites par le présent Protocole, en particulier:
 a)
 
-En reconnaissant la vulnérabilité des enfants victimes et en adaptant les procédures de manière à tenir compte de leurs besoins particuliers, notamment
+en reconnaissant la vulnérabilité des enfants victimes et en adaptant les procédures de manière à tenir compte de leurs besoins particuliers, notamment
 en tant que témoins;
 
 5
@@ -272,32 +275,33 @@ Droits de l’homme et libertés fondamentales
 
 b)
 
-En tenant les enfants victimes informés de leurs droits, de leur rôle ainsi que
+en tenant les enfants victimes informés de leurs droits, de leur rôle ainsi que
 de la portée, du calendrier et du déroulement de la procédure, et de la décision rendue dans leur affaire;
 
 c)
 
-En permettant que les vues, les besoins ou les préoccupations des enfants
+en permettant que les vues, les besoins ou les préoccupations des enfants
 victimes soient présentés et examinés au cours de la procédure lorsque leurs
 intérêts personnels sont en jeu, d’une manière conforme aux règles de procédure du droit interne;
 
 d)
 
-En fournissant une assistance appropriée aux enfants victimes à tous les stades de la procédure judiciaire;
+en fournissant une assistance appropriée aux enfants victimes à tous les
+stades de la procédure judiciaire;
 
 e)
 
-En protégeant, s’il y a lieu, la vie privée et l’identité des enfants victimes et
+en protégeant, s’il y a lieu, la vie privée et l’identité des enfants victimes et
 en prenant des mesures conformes au droit interne pour prévenir la diffusion
 de toute information pouvant conduire à leur identification;
 
 f)
 
-En veillant, le cas échéant, à ce que les enfants victimes, ainsi que leur famille et les témoins à charge, soient à l’abri de l’intimidation et des représailles;
+en veillant, le cas échéant, à ce que les enfants victimes, ainsi que leur famille et les témoins à charge, soient à l’abri de l’intimidation et des représailles;
 
 g)
 
-En évitant tout retard indu dans le prononcé du jugement et l’exécution des
+en évitant tout retard indu dans le prononcé du jugement et l’exécution des
 ordonnances ou des décisions accordant une indemnisation aux enfants victimes.
 
 2. Les Etats Parties veillent à ce qu’une incertitude quant à l’âge réel de la victime
@@ -357,11 +361,11 @@ Aucune des dispositions du présent Protocole ne porte atteinte aux dispositions
 propices à la réalisation des droits de l’enfant qui peuvent figurer:
 a)
 
-Dans la législation d’un Etat Partie;
+dans la législation d’un Etat Partie;
 
 b)
 
-Dans le droit international en vigueur pour cet Etat.
+dans le droit international en vigueur pour cet Etat.
 
 7
 
@@ -441,11 +445,13 @@ tous les Etats qui l’ont signée.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 7 janvier 20147
+Champ d’application le 31 mars 20167
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaraion de
+succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -461,6 +467,7 @@ Arménie
 Australie
 Autriche**
 Azerbaïdjan
+Bahamas
 Bahreïn
 Bangladesh
 Bélarus
@@ -483,8 +490,6 @@ Chili
 Chine b
 Macao
 Chypre**
-Colombie*
-Comores
 
 19 septembre
 30 juin
@@ -500,6 +505,7 @@ Comores
 8 janvier
 6 mai
 3 juillet
+28 septembre
 21 septembre
 6 septembre
 23 janvier
@@ -522,8 +528,6 @@ Comores
 3 décembre
 3 décembre
 6 avril
-11 novembre
-23 février
 
 7
 
@@ -545,6 +549,7 @@ Entrée en vigueur
 2007
 2004
 2002
+2015 A
 2004 A
 2000
 2002 A
@@ -567,8 +572,6 @@ Entrée en vigueur
 2002
 2002
 2006
-2003
-2007 A
 
 19 octobre
 30 juillet
@@ -584,6 +587,7 @@ Entrée en vigueur
 8 février
 6 juin
 3 août
+28 octobre
 21 octobre
 18 janvier
 23 février
@@ -606,8 +610,6 @@ Entrée en vigueur
 3 janvier
 3 janvier
 6 mai
-11 décembre
-23 mars
 
 2002
 2003
@@ -623,6 +625,7 @@ Entrée en vigueur
 2007
 2004
 2002
+2015
 2004
 2002
 2002
@@ -645,11 +648,9 @@ Entrée en vigueur
 2003
 2003
 2006
-2003
-2007
 
 RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033,
-2014 289.
+2014 289, 2016 1183.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -662,9 +663,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaraion de
+succession (S)
 
+Colombie*
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
@@ -675,11 +681,13 @@ Djibouti
 Dominique
 Egypte
 El Salvador*
+Emirats arabes unis*
 Equateur
 Erythrée
 Espagne**
 Estonie
 Etats-Unis*
+Ethiopie
 Finlande
 France**
 Gabon
@@ -692,6 +700,7 @@ Guinée
 Guinée-Bissau
 Guinée équatoriale
 Guyana
+Haïti
 Honduras
 Hongrie**
 Inde
@@ -700,16 +709,12 @@ Iran
 Iraq
 Islande
 Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kirghizistan
-Koweït*
 
+11 novembre
+23 février
 27 octobre
 11 novembre
+10 novembre
 24 septembre
 9 avril
 19 septembre
@@ -720,11 +725,13 @@ Koweït*
 20 septembre
 12 juillet
 17 mai
+2 mars
 30 janvier
 16 février
 18 décembre
 3 août
 23 décembre
+25 mars
 1er juin
 5 février
 1er octobre
@@ -737,6 +744,7 @@ Koweït*
 1er novembre
 7 février
 30 juillet
+9 septembre
 8 mai
 24 février
 16 août
@@ -745,18 +753,14 @@ Koweït*
 24 juin
 9 juillet
 23 juillet
-9 mai
-26 août
-24 janvier
-4 décembre
-24 août
-12 février
-26 août
 
 Entrée en vigueur
 
+2003
+2007 A
 2009 A
 2001 A
+2014
 2004
 2002
 2011 A
@@ -767,11 +771,13 @@ Entrée en vigueur
 2002 A
 2002 A
 2004
+2016 A
 2004
 2005 A
 2001
 2004
 2002
+2014 A
 2012
 2003
 2007
@@ -784,6 +790,7 @@ Entrée en vigueur
 2010
 2003 A
 2010 A
+2014
 2002 A
 2010
 2005
@@ -792,16 +799,12 @@ Entrée en vigueur
 2008 A
 2001
 2008
-2002
-2011
-2005
-2006
-2001
-2003 A
-2004 A
 
+11 décembre
+23 mars
 27 novembre
 18 janvier
+10 décembre
 24 octobre
 9 mai
 19 octobre
@@ -812,11 +815,13 @@ Entrée en vigueur
 20 octobre
 12 août
 17 juin
+2 avril
 29 février
 16 mars
 18 janvier
 3 septembre
 23 janvier
+25 avril
 1er juillet
 5 mars
 1er novembre
@@ -829,6 +834,7 @@ Entrée en vigueur
 1er décembre
 7 mars
 30 août
+9 octobre
 8 juin
 24 mars
 16 septembre
@@ -837,16 +843,12 @@ Entrée en vigueur
 24 juillet
 18 janvier
 23 août
-9 juin
-26 septembre
-24 février
-4 janvier
-18 janvier
-12 mars
-26 septembre
 
+2003
+2007
 2009
 2002
+2014
 2004
 2002
 2011
@@ -857,11 +859,13 @@ Entrée en vigueur
 2002
 2002
 2004
+2016
 2004
 2005
 2002
 2004
 2003
+2014
 2012
 2003
 2007
@@ -874,6 +878,7 @@ Entrée en vigueur
 2010
 2003
 2010
+2014
 2002
 2010
 2005
@@ -882,13 +887,6 @@ Entrée en vigueur
 2008
 2002
 2008
-2002
-2011
-2005
-2007
-2002
-2003
-2004
 11
 
 0.107.2
@@ -899,7 +897,17 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaraion de
+succession (S)
 
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kirghizistan
+Kiribati
+Koweït*
 Laos*
 Lesotho
 Lettonie
@@ -935,17 +943,15 @@ Norvège**
 Nouvelle-Zélande d
 Oman*
 Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Paraguay
-Pays-Bas e
-Aruba
-Partie caraïbe (Bonaire, Sint
-Eustatius et Saba)
-Pérou
-Philippines
 
+9 mai
+26 août
+24 janvier
+4 décembre
+24 août
+12 février
+16 septembre
+26 août
 20 septembre
 24 septembre
 22 février
@@ -981,13 +987,19 @@ Philippines
 20 septembre
 17 septembre
 30 novembre
-23 décembre
-5 juillet
-9 février
-18 août
-23 août
-17 octobre
 
+12
+
+Entrée en vigueur
+
+2002
+2011
+2005
+2006
+2001
+2003 A
+2015 A
+2004 A
 2006 A
 2003
 2006
@@ -1023,13 +1035,15 @@ Philippines
 2011
 2004 A
 2001 A
-2008 A
-2011
-2001
-2003
-2005
-2006
 
+9 juin
+26 septembre
+24 février
+4 janvier
+18 janvier
+12 mars
+16 octobre
+26 septembre
 20 octobre
 24 octobre
 22 mars
@@ -1065,13 +1079,15 @@ Philippines
 20 octobre
 17 octobre
 18 janvier
-23 janvier
-5 août
-18 janvier
-18 septembre
-23 septembre
-17 octobre
 
+2002
+2011
+2005
+2007
+2002
+2003
+2015
+2004
 2006
 2003
 2006
@@ -1107,32 +1123,6 @@ Philippines
 2011
 2004
 2002
-2009
-2011
-2002
-2003
-2005
-2006
-
-10 octobre
-8 mai
-28 mai
-
-2010
-2002
-2002
-
-10 octobre
-8 juin
-28 juin
-
-2010
-2002
-2002
-
-12
-
-Entrée en vigueur
 
 0.107.2
 
@@ -1143,7 +1133,21 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Déclaraion de
+succession (S)
 
+Entrée en vigueur
+
+Ouzbékistan
+Pakistan
+Panama
+Paraguay
+Pays-Bas e
+Aruba
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
+Pérou
+Philippines
 Pologne
 Portugal
 Qatar
@@ -1152,6 +1156,7 @@ République dominicaine
 République tchèque**
 Roumanie
 Royaume-Uni
+Jersey
 Russie
 Rwanda
 Sainte-Lucie
@@ -1176,18 +1181,38 @@ Tanzanie
 Tchad
 Thaïlande
 Timor-Leste
-Togo
-Tunisie
-Turkménistan
-Turquie*
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zimbabwe
 
+23 décembre
+5 juillet
+9 février
+18 août
+23 août
+17 octobre
+
+2008 A
+2011
+2001
+2003
+2005
+2006
+
+23 janvier
+5 août
+18 janvier
+18 septembre
+23 septembre
+17 octobre
+
+2009
+2011
+2002
+2003
+2005
+2006
+
+10 octobre
+8 mai
+28 mai
 4 février
 16 mai
 14 décembre
@@ -1196,6 +1221,7 @@ Zimbabwe
 26 août
 18 octobre
 20 février
+29 avril
 24 septembre
 14 mars
 8 octobre
@@ -1220,20 +1246,10 @@ Zimbabwe
 28 août
 11 janvier
 16 avril
-2 juillet
-13 septembre
-28 mars
-19 août
-3 juillet
-3 juillet
-17 mai
-8 mai
-20 décembre
-15 décembre
-14 février
 
-Entrée en vigueur
-
+2010
+2002
+2002
 2005
 2003
 2001 A
@@ -1242,6 +1258,7 @@ Entrée en vigueur
 2013
 2001
 2009
+2014
 2013
 2002 A
 2013
@@ -1266,18 +1283,10 @@ Entrée en vigueur
 2002
 2006 A
 2003 A
-2004
-2002
-2005 A
-2002
-2003
-2003
-2007
-2002
-2001
-2004 A
-2012 A
 
+10 octobre
+8 juin
+28 juin
 4 mars
 16 juin
 18 janvier
@@ -1286,6 +1295,7 @@ Entrée en vigueur
 26 septembre
 18 janvier
 20 mars
+29 avril
 24 octobre
 14 avril
 8 novembre
@@ -1310,18 +1320,10 @@ Entrée en vigueur
 28 septembre
 11 février
 16 mai
-2 août
-13 octobre
-28 avril
-19 septembre
-3 août
-3 août
-17 juin
-8 juin
-18 janvier
-15 janvier
-14 mars
 
+2010
+2002
+2002
 2005
 2003
 2002
@@ -1330,6 +1332,7 @@ Entrée en vigueur
 2013
 2002
 2009
+2014
 2013
 2002
 2013
@@ -1354,6 +1357,69 @@ Entrée en vigueur
 2002
 2006
 2003
+13
+
+0.107.2
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaraion de
+succession (S)
+
+Togo
+Tunisie
+Turkménistan
+Turquie*
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zimbabwe
+
+2 juillet
+13 septembre
+28 mars
+19 août
+3 juillet
+3 juillet
+17 mai
+8 mai
+20 décembre
+15 décembre
+14 février
+
+Entrée en vigueur
+
+2004
+2002
+2005 A
+2002
+2003
+2003
+2007
+2002
+2001
+2004 A
+2012 A
+
+2 août
+13 octobre
+28 avril
+19 septembre
+3 août
+3 août
+17 juin
+8 juin
+18 janvier
+15 janvier
+14 mars
+
 2004
 2002
 2005
@@ -1366,38 +1432,15 @@ Entrée en vigueur
 2005
 2012
 
-13
-
-0.107.2
-
-Etats parties
-
-*
-**
-
-a
-b
-c
-d
-e
+* Réserves et déclarations.
+** Objections.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume de Belgique.
+b Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
+c Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+d Le Protocole ne s'applique pas au Tokélaou.
+e Pour le Royaume en Europe.
 
 14
-
-Droits de l’homme et libertés fondamentales
-
-Ratification
-Adhésion (A)
-
-Entrée en vigueur
-
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume de Belgique.
-Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
-Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
-Le Protocole ne s'applique pas au Tokélaou.
-Pour le Royaume en Europe.
