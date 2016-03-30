@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2014-01-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20140107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20140107-de-pdf-a.pdf"
+version: "2016-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20160331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20160331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 7. Januar 2014)
+(Stand am 31. März 2016)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -440,11 +440,12 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 7. Januar 20149
+Geltungsbereich am 31. März 20169
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -459,7 +460,9 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
+Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Belarus
@@ -476,15 +479,13 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-Chinab
+China b
 Macau
 Costa Rica
 Côte d’Ivoire
 Dänemark* c
 Deutschland**
 Dominica
-Dominikanische Republik
-Dschibuti
 
 19. September 2002 B
 5. Februar
@@ -505,8 +506,11 @@ Dschibuti
 2005
 3. Juli
 2002
+25. März
+2014 B
 8. Januar
 2007
+28. September 2015 B
 21. September 2004 B
 6. September 2000
 23. Januar
@@ -542,9 +546,6 @@ Dschibuti
 15. Juli
 2009
 20. September 2002 B
-6. Dezember 2006 B
-27. April
-2011
 
 19. Oktober
 2002
@@ -568,8 +569,12 @@ Dschibuti
 2005
 3. August
 2002
+25. April
+2014
 8. Februar
 2007
+28. Oktober
+2015
 21. Oktober
 2004
 18. Januar
@@ -613,18 +618,13 @@ Dschibuti
 2009
 20. Oktober
 2002
-6. Januar
-2007
-27. Mai
-2011
 
 9
 
 10
 
-AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033 und
-2014 289. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 2006 5441, 2007 1325, 2008 615, 2009 57 7099, 2011 511, 2012 1487 6033, 2014 289
+und 2016 1183. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.107.2
 
@@ -635,9 +635,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador*
 Eritrea
@@ -653,6 +656,7 @@ Guatemala
 Guinea
 Guinea-Bissau
 Guyana
+Haiti
 Heiliger Stuhl
 Honduras
 Indien
@@ -672,16 +676,16 @@ Kap Verde
 Kasachstan
 Katar
 Kirgisistan
+Kiribati
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)*
-Kroatien
-Kuba
-Kuwait*
-Laos*
+Korea (Nord-)
 
+6. Dezember 2006 B
+27. April
+2011
 30. Januar
 2004
 17. Mai
@@ -710,6 +714,7 @@ Laos*
 1. November 2010
 30. Juli
 2010 B
+9. September 2014
 24. Oktober
 2001
 8. Mai
@@ -742,20 +747,19 @@ Laos*
 14. Dezember 2001 B
 12. Februar
 2003 B
+16. September 2015 B
 11. November 2003
 23. Februar
 2007 B
 27. Oktober
 2009 B
 11. November 2001 B
-24. September 2004
-13. Mai
-2002
-25. September 2001
-26. August
-2004 B
-20. September 2006
+10. November 2014
 
+6. Januar
+2007
+27. Mai
+2011
 29. Februar
 2004
 17. Juni
@@ -782,6 +786,8 @@ Laos*
 1. Dezember 2010
 30. August
 2010
+9. Oktober
+2014
 18. Januar
 2002
 8. Juni
@@ -818,22 +824,15 @@ Laos*
 2002
 12. März
 2003
+16. Oktober
+2015
 11. Dezember 2003
 23. März
 2007
 27. November 2009
 18. Januar
 2002
-24. Oktober
-2004
-13. Juni
-2002
-18. Januar
-2002
-26. September 2004
-20. Oktober
-2006
-
+10. Dezember 2014
 11
 
 0.107.2
@@ -844,9 +843,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)*
+Kroatien
+Kuba
+Kuwait*
+Laos*
 Lesotho
 Lettland
 Libanon
@@ -874,9 +879,9 @@ Mosambik
 Myanmar
 Namibia
 Nepal
-Neuseelandd
+Neuseeland d
 Nicaragua
-Niederlandee
+Niederlande e
 Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
@@ -885,12 +890,14 @@ Nigeria
 Norwegen**
 Oman*
 Österreich**
-Pakistan
-Panama
-Paraguay
-Peru
-Philippinen
 
+24. September 2004
+13. Mai
+2002
+25. September 2001
+26. August
+2004 B
+20. September 2006
 24. September 2003
 22. Februar
 2006
@@ -946,6 +953,15 @@ Philippinen
 17. Oktober
 2006
 
+24. Oktober
+2004
+13. Juni
+2002
+18. Januar
+2002
+26. September 2004
+20. Oktober
+2006
 24. Oktober
 2003
 22. März
@@ -1014,16 +1030,6 @@ Philippinen
 17. September 2004 B
 6. Mai
 2004
-5. Juli
-2011
-9. Februar
-2001
-18. August
-2003
-8. Mai
-2002
-28. Mai
-2002
 
 10. Oktober
 2010
@@ -1036,15 +1042,6 @@ Philippinen
 2004
 6. Juni
 2004
-5. August
-2011
-18. Januar
-2002
-18. September 2003
-8. Juni
-2002
-28. Juni
-2002
 
 12
 
@@ -1057,9 +1054,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Pakistan
+Panama
+Paraguay
+Peru
+Philippinen
 Polen
 Portugal
 Ruanda
@@ -1098,12 +1101,17 @@ Turkmenistan
 Uganda
 Ukraine
 Ungarn**
-Uruguay
-Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Staaten*
 
+5. Juli
+2011
+9. Februar
+2001
+18. August
+2003
+8. Mai
+2002
+28. Mai
+2002
 4. Februar
 2005
 16. Mai
@@ -1166,15 +1174,16 @@ Vereinigte Staaten*
 2003
 24. Februar
 2010
-3. Juli
-2003
-23. Dezember 2008 B
-17. Mai
-2007
-8. Mai
-2002
-23. Dezember 2002
 
+5. August
+2011
+18. Januar
+2002
+18. September 2003
+8. Juni
+2002
+28. Juni
+2002
 4. März
 2005
 16. Juni
@@ -1242,16 +1251,6 @@ Vereinigte Staaten*
 2003
 24. März
 2010
-3. August
-2003
-23. Januar
-2009
-17. Juni
-2007
-8. Juni
-2002
-23. Januar
-2003
 13
 
 0.107.2
@@ -1262,49 +1261,73 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate*
 Vereinigtes Königreich
+Jersey
+Vereinigte Staaten*
 Vietnam
 Zentralafrikanische Republik
 Zypern**
 
+3. Juli
+2003
+23. Dezember 2008 B
+17. Mai
+2007
+8. Mai
+2002
+2. März
+2016 B
 20. Februar
 2009
+29. April
+2014
+23. Dezember 2002
 20. Dezember 2001
 24. Oktober
 2012
 6. April
 2006
 
+3. August
+2003
+23. Januar
+2009
+17. Juni
+2007
+8. Juni
+2002
+2. April
+2016
 20. März
 2009
+29. April
+2014
+23. Januar
+2003
 18. Januar
 2002
 24. November 2012
 6. Mai
 2006
 
-*
-**
-
-a
-b
-c
-d
-e
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Für das Königreich Belgien.
+b Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
+c Das Protokoll gilt nicht für die Färöer und Grönland.
+d Das Protokoll gilt nicht für Tokelau.
+e Für das Königreich in Europa.
 
 14
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich Belgien.
-Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
-Das Protokoll gilt nicht für die Färöer und Grönland.
-Das Protokoll gilt nicht für Tokelau.
-Für das Königreich in Europa.
