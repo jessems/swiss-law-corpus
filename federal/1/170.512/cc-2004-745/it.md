@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb)"
 short: "LPubb"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulle raccolte del diritto federale e sul Foglio federale
 (Legge sulle pubblicazioni ufficiali, LPubb)1
-del 18 giugno 2004 (Stato 1° gennaio 2016)
+del 18 giugno 2004 (Stato 1° aprile 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale (Cost.)2;
@@ -417,11 +417,8 @@ Art. 13a
 1 Sulla piattaforma di pubblicazione sono inoltre pubblicati:
 
 a.28 …
-b.
-
-i documenti relativi alle procedure di consultazione e alle indagini conoscitive
-ai sensi della legge del 18 marzo 200529 sulla consultazione;
-
+b.29 i documenti relativi alle procedure di consultazione ai sensi della legge del 18
+marzo 200530 sulla consultazione;
 c.
 
 le versioni previgenti dei testi del diritto federale;
@@ -439,6 +436,7 @@ pubblicati altri testi connessi con la legislazione.
 27
 28
 29
+30
 
 6
 
@@ -449,6 +447,8 @@ Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 201
 Introdotta dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
 FF 2013 6069).
 Entra in vigore ulteriormente.
+Nuovo testo giusta il n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016
+(RU 2015 3977, 2016 925; FF 2013 6069 7619).
 RS 172.061
 
 L sulle pubblicazioni ufficiali
@@ -458,7 +458,7 @@ L sulle pubblicazioni ufficiali
 Sezione 5: Disposizioni comuni
 Art. 14
 
-Lingue dei testi pubblicati30
+Lingue dei testi pubblicati31
 
 1 La pubblicazione è fatta contemporaneamente nelle lingue ufficiali tedesco, fran-
 
@@ -481,15 +481,15 @@ gli interessati usino tali testi esclusivamente nella lingua originale.
 
 regione linguistica interessata le decisioni e le comunicazioni dell’Amministrazione
 federale e di organizzazioni o persone di diritto pubblico o privato secondo l’articolo 13 capoverso 2, per quanto tali decisioni e comunicazioni siano rilevanti esclusivamente sotto il profilo locale.
-4 La traduzione dei documenti relativi alle procedure di consultazione e alle indagini
-conoscitive è retta dalla legislazione in materia di procedura di consultazione31.32
+4 La traduzione dei documenti relativi alle procedure di consultazione è retta dalla
+legislazione in materia di procedura di consultazione32.33
 5 La pubblicazione di testi in romancio è retta dall’articolo 11 della legge del 5 ottobre
-200733 sulle lingue.34
+200734 sulle lingue.35
 6 I testi pubblicati sulla piattaforma di pubblicazione di particolare importanza o di
 
 interesse internazionale possono essere pubblicati in altre lingue, in particolare in
-inglese.35
-Art. 14a36
+inglese.36
+Art. 14a37
 
 Atti normativi dell’Assemblea federale
 
@@ -501,19 +501,19 @@ Consigli.
 
 rendum, alla scadenza del termine di referendum e all’entrata in vigore, a completare i
 rinvii alla RU, al FF e alla RS, nonché ad adeguare la presentazione.
-30
 31
 32
 33
 34
 35
 36
+37
 
-Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016
-(RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015
+3977; FF 2013 6069).
 RS 172.061 e 172.061.1
-Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
-FF 2013 6069).
+Introdotto dal n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 2015 3977,
+2016 925; FF 2013 6069 7619).
 RS 441.1
 Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977;
 FF 2013 6069).
@@ -525,7 +525,7 @@ FF 2013 6069).
 7
 
 170.512
-Art. 1537
+Art. 1538
 
 Disposizioni generali delle autorità federali ufficiali
 
@@ -540,7 +540,7 @@ la versione a cui si rimanda.
 3 La versione determinante dei trattati e delle risoluzioni internazionali è stabilita
 
 dalle rispettive disposizioni.
-Art. 1638
+Art. 1639
 
 Versione stampata
 
@@ -553,7 +553,7 @@ stampata edizioni periodiche dei testi pubblicati sulla piattaforma di pubblicaz
 3 Definisce la quantità minima di esemplari da produrre in forma stampata dei testi
 
 pubblicati nella RU e nel FF, nonché le sedi del loro deposito.
-Art. 16a39
+Art. 16a40
 
 Sicurezza dei dati
 
@@ -561,7 +561,7 @@ Il Consiglio federale stabilisce le misure necessarie volte a garantire l’aute
 l’integrità e la conservazione dei testi pubblicati sulla piattaforma di pubblicazione
 nonché il perfetto funzionamento della stessa; a tal fine tiene conto dello stato della
 tecnica.
-Art. 16b40
+Art. 16b41
 
 Protezione dei dati
 
@@ -569,19 +569,19 @@ Protezione dei dati
 
 pubblicazioni secondo la presente legge possono contenere dati personali;
 possono in particolare contenere anche dati personali degni di particolare protezione
-secondo l’articolo 3 lettera c della legge federale del 19 giugno 199241 sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una
+secondo l’articolo 3 lettera c della legge federale del 19 giugno 199242 sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una
 legge federale.
 
 2 I testi contenenti dati personali degni di particolare protezione non devono rimanere
 
 pubblicamente accessibili in linea o contenere più informazioni di quanto sia giustificato dal loro scopo.
 
-37
-
 38
+
 39
 40
 41
+42
 
 8
 
@@ -604,8 +604,8 @@ L sulle pubblicazioni ufficiali
 dei dati personali degni di particolare protezione nell’ambito della pubblicazione in
 linea; a tal fine tiene conto dello stato della tecnica.
 
-Art. 1742
-Art. 1843
+Art. 1743
+Art. 1844
 
 Consultazione
 
@@ -619,7 +619,7 @@ b.
 gli atti normativi pubblicati in via straordinaria che non sono ancora stati
 inseriti nella RU (art. 7 cpv. 4).
 
-Art. 1944
+Art. 1945
 
 Emolumenti
 
@@ -629,7 +629,7 @@ l’articolo 18 sono gratuite.
 2 Il Consiglio federale determina gli emolumenti per la fornitura dei testi stampati e
 
 dei dati elettronici secondo la presente legge.
-Art. 19a45
+Art. 19a46
 
 Terzi offerenti
 
@@ -637,7 +637,7 @@ Il Consiglio federale può prevedere condizioni particolari per terzi offerenti,
 particolare oneri per lo sfruttamento di dati.
 
 Sezione 6: Disposizioni finali
-Art. 19b46
+Art. 19b47
 
 Esecuzione
 
@@ -649,12 +649,12 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-La legge del 21 marzo 198647 sulle pubblicazioni ufficiali è abrogata.
-42
+La legge del 21 marzo 198648 sulle pubblicazioni ufficiali è abrogata.
 43
 44
 45
 46
+47
 
 Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977;
 FF 2013 6069).
@@ -676,7 +676,7 @@ Disposizioni generali delle autorità federali ufficiali
 
 Modifica del diritto vigente
 
-…48
+…49
 Art. 22
 
 Referendum ed entrata in vigore
@@ -684,11 +684,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200549
+Data dell’entrata in vigore: 1° gennaio 200550
 
-47
 48
 49
+50
 
 10
 

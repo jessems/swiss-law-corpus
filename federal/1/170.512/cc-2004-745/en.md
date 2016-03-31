@@ -4,8 +4,8 @@ sr: "170.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-en-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160401/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,28 +17,24 @@ Federal Act
 on the Compilations of Federal Legislation
 and the Federal Gazette
 (Publications Act, PublA)
-of 18 June 2004 (Status as of 1 January 2016)
-
-Please note: this translation does not yet include the amendments of 1.4.2016
+of 18 June 2004 (Status as of 1 April 2016)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 173 paragraph 2 of the Federal Constitution1,
 and having considered the Federal Council Dispatch of 22 October 20032,
 decrees:
 
-Section 1:
-
-General Provisions3
-
+Section 1
 Art. 1
 
+General Provisions3
 Subject matter4
 
 This Act regulates the publication by the Federal Chancellery of:5
 a.
 
 the compilations of federal legislation (the Official Compilation of Federal
-Legislation, AS and the Systematic Compilation of Federal Legislation, SR);
+Legislation, AS and the Classified Compilation of Federal Legislation, SR);
 
 b.
 
@@ -55,6 +51,7 @@ Online publication
 1 Publication under this Act takes place centrally via a publicly accessible online
 
 platform (the publications platform).
+
 AS 2004 4929
 1
 SR 101
@@ -80,11 +77,11 @@ Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 
 170.512
 
-Federal Auhorities
+Federal Authorities
 
 2 …8
 
-Section 2:
+Section 2
 
 Official Compilation of Federal Legislation
 
@@ -253,7 +250,7 @@ Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 
 170.512
 
-Federal Auhorities
+Federal Authorities
 
 2 Agreements and decrees under Articles 3 and 4 whose commencement date is not
 
@@ -323,9 +320,9 @@ Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 
 Publications Act
 
-Section 3:
+Section 3
 
-Systematic Compilation of Federal Legislation
+Classified Compilation of Federal Legislation
 
 Art. 1120
 
@@ -356,7 +353,7 @@ references or abbreviations in the SR.
 
 Act of 13 December 200221 applies.
 
-Section 4:
+Section 4
 
 Federal Gazette
 
@@ -399,7 +396,7 @@ Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 Jan. 20
 170.512
 f.
 
-Federal Auhorities
+Federal Authorities
 
 simple federal decrees that are not published in the AS in accordance with
 Article 2 letter h;
@@ -431,16 +428,13 @@ administrative duties but do not form part of the Federal Administration.25
 ence or source (Art. 5).
 4 For the correction of texts, Article 10 applies by analogy.
 
-Section 4a:26 Other Texts published on the Publications Platform
+Section 4a26 Other Texts published on the Publications Platform
 Art. 13a
 1 The following texts are also published on the publications platform:
 
 a.27 …
-b.
-
-the documents relating to consultation proceedings and hearings under the
-Consultation Procedure Act of 18 March 200528;
-
+b.28 the documents relating to consultation proceedings under the Consultation
+Procedure Act of 18 March 200529;
 c.
 
 former versions of federal law;
@@ -458,6 +452,7 @@ are published on the publications platform.
 26
 27
 28
+29
 
 6
 
@@ -468,19 +463,21 @@ Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
 Not yet in force.
+Amended by No III of the Federal Act of 26 Sept. 2014, in force since 1 April 2016
+(AS 2015 3977, 2016 925; BBl 2013 7057 8875).
 SR 172.061
 
 170.512
 
 Publications Act
 
-Section 5:
+Section 5
 
 Common Provisions
 
 Art. 14
 
-Languages of published texts29
+Languages of published texts30
 
 1 Publication is effected simultaneously in the official languages German, French
 
@@ -502,16 +499,16 @@ the persons concerned use the texts only in their original language.
 Federal Administration and by organisations and persons under public or private law
 in accordance with Article 13 paragraph 2 are published only in the official language
 of the persons concerned, provided these are solely of local significance.
-4 The translation of documents related to consultation proceedings and hearings is
+4 The translation of documents related to consultation proceedings is governed by
 
-governed by the legislation on the consultation procedure30.31
+the legislation on the consultation procedure31.32
 5 The publication of texts in Romansh is governed by Article 11 of the Languages
 
-Act of 5 October 200732.33
+Act of 5 October 200733.34
 6 Texts of particular importance or international interest that are published on the
-publications platform may also be published in other languages, in particular English.34
+publications platform may also be published in other languages, in particular English.35
 
-Art. 14a35
+Art. 14a36
 
 Federal Assembly enactments
 
@@ -523,19 +520,19 @@ the Councils.
 
 a referendum, the expiry of that deadline and the entry into force, to complete missing AS, BBl and SR references and to make formatting changes.
 
-29
 30
 31
 32
 33
 34
 35
+36
 
 Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
 SR 172.061 and 172.061.1
-Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
-(AS 2015 3977; BBl 2013 7057).
+Inserted by No III of the Federal Act of 26 Sept. 2014, in force since 1 April 2016
+(AS 2015 3977, 2016 925; BBl 2013 7057 8875).
 SR 441.1
 Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
@@ -547,9 +544,9 @@ Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 7
 
 170.512
-Art. 1536
+Art. 1537
 
-Federal Auhorities
+Federal Authorities
 
 Authoritative version
 
@@ -561,7 +558,7 @@ is authoritative.
 3 The authoritative version of international treaties and decrees under international
 
 law is determined by the provisions thereof.
-Art. 1637
+Art. 1638
 
 Printed versions
 
@@ -574,21 +571,21 @@ form.
 
 the AS and Federal Gazette that may be made available, and where they shall be
 deposited.
-Art. 16a38
+Art. 16a39
 
 Data security
 
 The Federal Council shall determine the measures required to guarantee the authenticity, integrity and the safekeeping of texts published on the publications platform
 and the smooth operation of the publications platform; in doing so, it shall take
 account of the state of the art.
-Art. 16b39
+Art. 16b40
 
 Data protection
 
 1 Publications under this Act may contain personal data; in particular, they may also
 
 contain sensitive personal data in terms of Article 3 letter c of the Federal Act of 19
-June 199240 on Data Protection, where this is required for a publication provided for
+June 199241 on Data Protection, where this is required for a publication provided for
 in a federal act.
 2 Texts that contain sensitive personal data may not be made publicly available
 
@@ -597,11 +594,11 @@ online for longer or contain more information than their purpose requires.
 
 ensure the protection of sensitive personal data in online publications; in doing so, it
 shall take account of the state of the art.
-36
 37
 38
 39
 40
+41
 
 8
 
@@ -619,8 +616,8 @@ SR 235.1
 
 Publications Act
 
-Art. 1741
-Art. 1842
+Art. 1742
+Art. 1843
 
 Inspection
 
@@ -634,7 +631,7 @@ b.
 enactments published under the exceptional procedure that have not yet been
 included in the AS (Art. 7 para. 4).
 
-Art. 1943
+Art. 1944
 
 Fees
 
@@ -644,18 +641,18 @@ free of charge.
 2 . The Federal Council shall regulate the fees for the provision of printed texts and
 
 electronic data under this Act.
-Art. 19a44
+Art. 19a45
 
 Third-party suppliers
 
 The Federal Council may make third party suppliers subject to special conditions, in
 particular in relation to the use of data.
 
-Section 6:
+Section 6
 
 Final Provisions
 
-Art. 19b45
+Art. 19b46
 
 Implementation
 
@@ -667,14 +664,14 @@ Art. 20
 
 Repeal of current legislation
 
-The Publications Act of 21 March 198646 is repealed.
+The Publications Act of 21 March 198647 is repealed.
 
-41
 42
 43
 44
 45
 46
+47
 
 Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
@@ -693,12 +690,12 @@ Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 Jan. 2016
 170.512
 Art. 21
 
-Federal Auhorities
+Federal Authorities
 
 Amendment of current legislation
 
 The following federal acts are amended as follows:
-…47
+…48
 Art. 22
 
 Referendum and commencement
@@ -706,10 +703,10 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 January 200548
+Commencement date: 1 January 200549
 
-47
 48
+49
 
 10
 
