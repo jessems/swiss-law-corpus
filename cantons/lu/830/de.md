@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "830"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/58825/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/184807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11117"
 format: "pdf"
 ---
 
 Nr. 830
 Heilmittelverordnung
-vom 28. April 2009 (Stand 1. Januar 2015)
+vom 28. April 2009 (Stand 1. April 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 16 Absatz 1d, 31, 35, 36, 37 Absatz 1b, c und e, 38 Absatz 3, 57
@@ -69,7 +69,7 @@ Therapeuten der Komplementärmedizin, die Spitalapotheken, die Apotheken von Hei
 Kantonstierarzt oder -ärztin
 Der Kantonstierarzt oder die Kantonstierärztin ist verantwortlich für die einschlägigen
 Kontrollen und Inspektionen sowie für den Vollzug der Heilmittelgesetzgebung gemäss
-den Artikeln 30 und 31 der Tierarzneimittelverordnung vom 18. August 2004 3, inklusive
+den Artikeln 30 und 31 der Tierarzneimittelverordnung vom 18. August 20043, inklusive
 der Betäubungsmittel.
 1
 
@@ -102,8 +102,7 @@ Das Kontrollrecht und die Beschlagnahme richten sich nach § 60 des Gesundheitsg
 2.1 Arzneimittel
 § 6
 Die Dienststelle Gesundheit und Sport5 bewilligt die Herstellung von Arzneimitteln,
-die nach Formula magistralis, nach Formula officinalis oder nach eigener Formel
-gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes hergestellt werden.
+die nach Formula magistralis, nach Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes hergestellt werden.
 1
 
 3
@@ -207,7 +206,7 @@ erstatten.
 § 12
 
 Ausstellung
-Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte sowie Tierärztinnen und -ärzte dürfen Rezepte ausstellen.
+Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und -ärzte dürfen Rezepte ausstellen. *
 1
 
 § 13
@@ -403,8 +402,7 @@ Der verantwortliche Leiter oder die verantwortliche Leiterin einer öffentlichen
 
 2
 
-Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung
-gemäss § 16 der Verordnung über die universitären Medizinalberufe vertreten lassen.
+Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Verordnung über die universitären Medizinalberufe vertreten lassen.
 3
 
 Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
@@ -418,8 +416,7 @@ Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche A
 § 27
 
 Versandhandel
-Wer einen Versandhandel gemäss Artikel 27 des Heilmittelgesetzes betreiben will,
-benötigt eine Bewilligung der Dienststelle Gesundheit und Sport.
+Wer einen Versandhandel gemäss Artikel 27 des Heilmittelgesetzes betreiben will, benötigt eine Bewilligung der Dienststelle Gesundheit und Sport.
 1
 
 2
@@ -516,8 +513,8 @@ Im Übrigen gelten die §§ 20–22 und 25 sinngemäss.
 § 34
 
 Betriebsbewilligung
-Die Dienststelle Gesundheit und Sport erteilt die Betriebsbewilligung für eine Drogerie, wenn die Führung durch einen Drogisten oder eine Drogistin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die
-Drogerie den Vorschriften von § 36 entspricht.
+Die Dienststelle Gesundheit und Sport erteilt die Betriebsbewilligung für eine Drogerie, wenn die Führung durch einen Drogisten oder eine Drogistin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass
+die Drogerie den Vorschriften von § 36 entspricht.
 1
 
 2
@@ -589,9 +586,7 @@ Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
 2
 
-Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung
-gemäss § 20 der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten
-vertreten lassen.
+Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 20 der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vertreten lassen.
 
 Nr. 830
 3
@@ -655,26 +650,31 @@ Element
 Erlass
 § 2 Abs. 1
 § 4 Abs. 4
+§ 12 Abs. 1
 
 Beschlussdatum
 28.04.2009
 18.01.2011
 22.10.2013
+23.02.2016
 
 Inkrafttreten
 01.06.2009
 01.02.2011
 28.10.2013
+01.04.2016
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2009 113
 G 2011 34
 G 2013 566
+G 2016 12
 
 Nr. 830
 
@@ -685,23 +685,28 @@ Beschlussdatum
 28.04.2009
 18.01.2011
 22.10.2013
+23.02.2016
 
 Inkrafttreten
 01.06.2009
 01.02.2011
 28.10.2013
+01.04.2016
 
 Element
 Erlass
 § 2 Abs. 1
 § 4 Abs. 4
+§ 12 Abs. 1
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2009 113
 G 2011 34
 G 2013 566
+G 2016 12
