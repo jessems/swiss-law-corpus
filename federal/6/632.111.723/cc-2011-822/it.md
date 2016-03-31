@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Ordinanza del 23 novembre 2011 concernente i contributi all'esportazione di prodotti agricoli trasformati (Ordinanza sui contributi all'esportazione)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20130101-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di prodotti agricoli trasformati
 632.111.723
 
 (Ordinanza sui contributi all’esportazione)
-del 23 novembre 2011 (Stato 1° gennaio 2013)
+del 23 novembre 2011 (Stato 1° aprile 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -67,16 +67,17 @@ segalato
 Germi di frumento, segala e frumento segalato
 
 RU 2011 5939
-1
 RS 632.111.72
-2
 RS 172.010
+
+1
+2
 
 1
 
 632.111.723
 
-Tariffa doganale svizzera
+Tariffe doganali
 
 2 Per i prodotti di uova delle voci 0408.1110/1190, 0408.1910/1990, 0408.9110/9190
 
@@ -106,8 +107,13 @@ hanno subito una trasformazione sufficiente; il semplice miscuglio di prodotti
 di base o la loro semplice imballatura per l’uso nel commercio al minuto e
 operazioni analoghe non costituiscono una trasformazione sufficiente.
 
-2 Non sono concessi contributi all’esportazione per:
+2 ...5
 
+Art. 2a6
+
+Esportazioni che non beneficiano di contributi
+
+Non sono concessi contributi all’esportazione per:
 a.
 
 i prodotti di base trasformati in preparazioni alimentari non usuali;
@@ -118,7 +124,11 @@ i prodotti di base importati sotto forma di miscugli che non figurano nei capito
 
 c.
 
-i prodotti che non sono destinati all’alimentazione umana.
+i prodotti che non sono destinati all’alimentazione umana;
+
+d.
+
+l’esportazione nei Paesi meno avanzati secondo la lista emanata dalle Nazioni Unite7.
 
 Art. 3
 
@@ -127,28 +137,36 @@ Ripartizione in categorie di prodotti di base
 Il DFF può, d’intesa con il DEFR, ripartire i mezzi a disposizione per i contributi
 all’esportazione tra le categorie dei latticini di base, dei cereali di base e di altri
 prodotti di base.
+
+3
+
+4
+5
+6
+7
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con
+effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 632.10, Allegato
+Abrogato dal n. I dell’O dell’11 mar. 2016, con effetto dal 1° apr. 2016 (RU 2016 955).
+Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 955).
+La lista in inglese è consultabile al seguente indirizzo: www.unctad.org > ALDC > LDCs >
+UN recognition of LCDs
+
+O sui contributi all’esportazione
+
 Art. 4
+
+632.111.723
 
 Riduzioni dei contributi
 
 Per esportazioni a destinazione di determinati Paesi che offrono condizioni particolari
 atte ad agevolare l’importazione il DFF può, d’intesa con il DEFR, fissare contributi
 meno elevati per i rispettivi prodotti di base o rinunciare completamente alla concessione di contributi.
-
-3
-
-4
-
-2
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con
-effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-RS 632.10, Allegato
-
-Ordinanza sui contributi all’esportazione
-
-632.111.723
 
 Sezione 2: Aliquote dei contributi all’esportazione
 Art. 5
@@ -162,7 +180,7 @@ differenze tra i prezzi nazionali e quelli esteri dei prodotti di base.
 
 prezzi svizzeri dei prodotti di base e quelli dell’UE. Le aliquote dei contributi
 all’esportazione non devono superare le differenze di prezzo in conformità delle
-disposizioni contenute nella tabella III del Protocollo n. 2 del 22 luglio 19725 riguardante taluni prodotti agricoli trasformati.
+disposizioni contenute nella tabella III del Protocollo n. 2 del 22 luglio 19728 riguardante taluni prodotti agricoli trasformati.
 3 Per le esportazioni verso Stati non membri dell’UE, sono determinanti le differenze
 tra i prezzi svizzeri dei prodotti di base e quelli del mercato mondiale.
 4 Le aliquote dei contributi all’esportazione non devono superare le aliquote di dazio
@@ -190,15 +208,8 @@ di grasso dei componenti lattei, ma al tenore di grasso del prodotto di base.
 4 Per calcolare il prezzo della farina di grano tenero sul mercato mondiale è deter-
 
 minante il prezzo del grano tenero sul mercato mondiale.
-5 Per i prodotti di uova secondo l’articolo 1 capoverso 2, l’aliquota del contributo
 
-all’esportazione è calcolata sulla base dell’aliquota di dazio per le uova di trasformazione destinate all’industria alimentare.
-6 Per gli zuccheri e le melasse delle voci 1701, 1702 e 1703 della tariffa doganale,
-
-l’aliquota del contributo all’esportazione corrisponde all’aliquota di dazio applicabile
-all’importazione di tali prodotti di base.
-
-5
+8
 
 RS 0.632.401.2
 
@@ -206,8 +217,15 @@ RS 0.632.401.2
 
 632.111.723
 
-Tariffa doganale svizzera
+Tariffe doganali
 
+5 Per i prodotti di uova secondo l’articolo 1 capoverso 2, l’aliquota del contributo
+
+all’esportazione è calcolata sulla base dell’aliquota di dazio per le uova di trasformazione destinate all’industria alimentare.
+6 Per gli zuccheri e le melasse delle voci 1701, 1702 e 1703 della tariffa doganale,
+
+l’aliquota del contributo all’esportazione corrisponde all’aliquota di dazio applicabile
+all’importazione di tali prodotti di base.
 7 Per i germi di frumento, segala e frumento segalato della voce ex 1104.3089 della
 
 tariffa doganale, l’aliquota del contributo corrisponde all’aliquota di dazio per germi
@@ -258,9 +276,14 @@ mezzi sono stati riservati.
 mente al capoverso 3 sono ridotti in funzione dei contributi all’esportazione concessi
 al richiedente durante l’anno di contribuzione precedente. A tale proposito l’AFD
 provvede affinché gli importi fino a 100 000 franchi non siano ridotti.
-5 Il 25 per cento dei mezzi disponibili sono riservati per i richiedenti:
 
 4
+
+O sui contributi all’esportazione
+
+632.111.723
+
+5 Il 25 per cento dei mezzi disponibili sono riservati per i richiedenti:
 
 a.
 
@@ -270,10 +293,6 @@ contribuzione precedente;
 b.
 
 che hanno esaurito l’importo riservato.
-
-Ordinanza sui contributi all’esportazione
-
-632.111.723
 
 6 Se per gli importi riservati secondo il capoverso 1 non è stata presentata una do-
 
@@ -335,7 +354,13 @@ zione doganale d’esportazione, nella forma prevista dal diritto doganale.
 data d’accettazione della dichiarazione doganale d’esportazione da parte
 dell’ufficio doganale è determinante per stabilire quale aliquota del contributo
 all’esportazione è applicabile.
+
+5
+
+632.111.723
 Art. 13
+
+Tariffe doganali
 
 Calcolo dei contributi all’esportazione
 
@@ -344,13 +369,6 @@ Calcolo dei contributi all’esportazione
 impiegate nella fabbricazione dei prodotti trasformati esportati. Le quantità sono
 determinate in per cento, conformemente alla ricetta di fabbricazione del prodotto
 esportato.
-
-5
-
-632.111.723
-
-Tariffa doganale svizzera
-
 2 Se è comprovato che la fabbricazione cagiona perdite derivanti dall’evaporazione, il
 
 contributo all’esportazione è calcolato secondo la percentuale della quantità di
@@ -360,8 +378,8 @@ prodotti di base contenuta nel prodotto trasformato esportato.
 contributo all’esportazione.
 Art. 14
 
-Esportazioni verso Stati membri dell’UE con successivo trasporto
-in un Paese terzo
+Esportazioni verso Stati membri dell’UE con successivo trasporto in
+un Paese terzo
 
 1 Per i prodotti trasformati esportati verso Stati membri dell’UE e successivamente
 trasportati in un Paese terzo senza essere immessi in libera pratica nell’UE, è concessa
@@ -414,7 +432,7 @@ almeno cinque anni.
 
 6
 
-Ordinanza sui contributi all’esportazione
+O sui contributi all’esportazione
 
 Art. 16
 
@@ -474,8 +492,8 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 dicembre 20046 sui contributi all’esportazione è abrogata.
-6
+L’ordinanza del 22 dicembre 20049 sui contributi all’esportazione è abrogata.
+9
 
 [RU 2005 533, 2006 867 all. n. 1, 2007 1469 all. 4 n. 16]
 
@@ -484,7 +502,7 @@ L’ordinanza del 22 dicembre 20046 sui contributi all’esportazione è abrogat
 632.111.723
 Art. 22
 
-Tariffa doganale svizzera
+Tariffe doganali
 
 Entrata in vigore
 
