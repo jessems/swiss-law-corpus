@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/84477/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/84491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf-layout"
 ---
@@ -58,11 +58,11 @@ Bezeichnungen wie Präsident, Departementsvorsteher und dergleichen beziehen sic
 
 <sup>2</sup> Er bezeichnet provisorische Stimmenzähler und leitet die Verhandlungen, bis die Wahlprotokolle genehmigt sind und der Rat seinen Präsidenten gewählt hat.
 
-###### § 5[^6] Genehmigung der Wahlen
+###### § 5[^6] Erwahrung der Wahlen
 
-<sup>1</sup> Der Rat entscheidet auf Grund eines Berichtes der Rechts- und Justizkommission über die Gültigkeit der Wahl seiner Mitglieder.
+<sup>1</sup> Der Rat entscheidet auf Antrag der Rechts- und Justizkommission über die Gültigkeit der Wahl seiner Mitglieder.
 
-<sup>2</sup> Personen, deren Wahl bestritten ist, begeben sich während der Behandlung der Wahlbeschwerden in Ausstand.
+<sup>2</sup> Personen, deren Wahl bestritten ist, begeben sich während der Behandlung der Wahleinsprachen in Ausstand.
 
 ###### § 6 Gottesdienst und Vereidigung
 
@@ -84,7 +84,7 @@ Bezeichnungen wie Präsident, Departementsvorsteher und dergleichen beziehen sic
 
 ###### § 8[^7] Wahlen
 
-<sup>1</sup> Der Kantonsrat bestellt an der konstituierenden Sitzung seine Organe und nimmt die übrigen, in seine Zuständigkeit fallenden Wahlen vor.
+<sup>1</sup> Der Kantonsrat wählt an der konstituierenden Sitzung seine Organe.
 
 <sup>2</sup> Die Amtsdauer der ständigen Kommissionen beginnt am Tag ihrer Bestellung und endigt am Tag ihrer Neubestellung. Die Berichterstattung über den Jahresbericht und die Geschäftsberichte für das dem Wahljahr vorausgehende Jahr obliegt aber den Kommissionen, die im Berichtsjahr im Amt waren. Gehört kein Mitglied einer solchen Kommission mehr dem Kantonsrat an, so erstattet die Kommission ihren Bericht schriftlich.
 
@@ -126,7 +126,7 @@ Die Ratsleitung hat namentlich folgende Aufgaben:
 
 - a) Sie gibt dem Rat bekannt, welche Geschäfte ständigen Kommissionen zugewiesen werden.
 - b) Sie schlägt dem Rat die Einsetzung von Spezialkommissionen und von ständigen Kommissionen im Sinne von § 12 Abs. 2 sowie die Mitgliederzahl dieser Kommissionen vor.
-- c) Sie wirkt bei der Wahl des Protokollführers mit.
+- c) Sie wirkt bei der Wahl des Protokollführers und des Standesweibels mit.
 - d) Sie legt in Absprache mit dem Regierungsrat die Sitzungstermine und das Geschäftsverzeichnis fest.
 - e) Sie erledigt Zuschriften an den Rat, soweit sie nicht einer Kommission zu überweisen oder dem Rat vorzulegen sind.
 - f) Sie genehmigt das Kantonsratsprotokoll.
@@ -159,7 +159,7 @@ Die Ratsleitung hat namentlich folgende Aufgaben:
 - c) die Kommission für Bauten, Strassen und Anlagen mit elf Mitgliedern;
 - d) die Kommission für Raumplanung, Umwelt und Verkehr mit elf Mitgliedern;
 - e) die Kommission für Gesundheit und Soziale Sicherheit mit elf Mitgliedern;
-- f) die Konkordatskommission mit elf Mitgliedern;
+- f) d die Kommission für Bildung und Kultur mit elf Mitgliedern;
 - g) die Aufsichtskommission für die Kantonalbank mit fünf Mitgliedern.
 
 <sup>2</sup> Durch besonderen Beschluss kann der Kantonsrat jederzeit weitere ständige Kommissionen bestellen, jedoch nur bis zum Ende einer Amtsdauer.
@@ -192,15 +192,7 @@ Die Ratsleitung hat namentlich folgende Aufgaben:
 
 <sup>4</sup> Die Mitglieder der parlamentarischen Untersuchungskommission haben die Geheimhaltungspflicht gemäss § 16b Abs. 3[^18] strikte zu beachten.
 
-###### § 13b[^19] Mitwirkung und Aufsicht bei Konkordaten
-
-<sup>1</sup> Der Regierungsrat informiert die Konkordatskommission rechtzeitig über die Aufnahme, den Gegenstand und den Verlauf von Konkordatsverhandlungen.
-
-<sup>2</sup> Er holt vor wichtigen Entscheidungen die Stellungnahme der Kommission ein. Diese kann Empfehlungen für die Verhandlungen und Entscheide abgeben.
-
-<sup>3</sup> Der Kantonsrat wählt auf Antrag der Konkordatskommission die Mitglieder von parlamentarischen Geschäftsprüfungskommissionen, in denen dem Kanton Schwyz auf Grund Interkantonaler Vereinbarungen Sitze zustehen.
-
-<sup>4</sup> Die Konkordatskommission regelt in Absprache mit der Staatswirtschaftskommission die Berichterstattung über die Tätigkeit von Interkantonalen Geschäftsprüfungskommissionen.
+###### § 13b[^19]
 
 ###### § 14[^20] Einberufung
 
@@ -284,7 +276,16 @@ Die Kommissionen können die Öffentlichkeit über ihre Verhandlungen informiere
 
 <sup>3</sup> Die Ratsleitung kann die Aufgabenerfüllung in Pflichtenheften näher regeln.
 
-###### § 22[^29]
+###### § 22[^29] Mitwirkung und Aufsicht bei Konkordaten
+
+<sup>1</sup> Der Regierungsrat:
+
+- a) informiert die zuständigen Kommissionen rechtzeitig über die Aufnahme, den Gegenstand und den Verlauf von Konkordatsverhandlungen;
+- b) holt vor wichtigen Entscheidungen die Stellungnahme der zuständigen Kommissionen ein, welche Empfehlungen für die Verhandlungen und Entscheide abgeben können.
+
+<sup>2</sup> Der Kantonsrat wählt auf Antrag der zuständigen Kommissionen die Mitglieder von parlamentarischen Geschäftsprüfungskommissionen, in denen dem Kanton Schwyz auf Grund interkantonaler Vereinbarungen Sitze zustehen.
+
+<sup>3</sup> Die zuständigen Kommissionen regeln in Absprache mit der Staatswirtschaftskommission die Berichterstattung über die Tätigkeit von interkantonalen Geschäftsprüfungskommissionen.
 
 ###### § 23[^30]
 
@@ -677,13 +678,8 @@ Beteiligt sich der Präsident an der Beratung eines Geschäftes, so führt währ
 
 <sup>1</sup> Die Abstimmung nimmt der Präsident in folgender Weise vor:
 
-- 1. entweder grundsätzlich, indem über die Hauptanträge einzeln oder in Gegen-
-
-überstellung zuerst abgestimmt und dabei die Abänderungsanträge nachheriger Abstimmung vorbehalten werden;
-
-- 2. oder eventuell, indem zuerst mit Vorbehalt der Hauptanträge über die Abän-
-
-derungsanträge selbst entschieden wird. Liegen auch Unterabänderungsanträge vor, so ist zuerst subeventuell abzustimmen.
+- 1. entweder grundsätzlich, indem über die Hauptanträge einzeln oder in Gegenüberstellung zuerst abgestimmt und dabei die Abänderungsanträge nachheriger Abstimmung vorbehalten werden;
+- 2. oder eventuell, indem zuerst mit Vorbehalt der Hauptanträge über die Abänderungsanträge selbst entschieden wird. Liegen auch Unterabänderungsanträge vor, so ist zuerst subeventuell abzustimmen.
 
 <sup>2</sup> Ist eine Abstimmungsfrage teilbar, so hat jedes Mitglied das Recht, getrennte Abstimmung zu verlangen.
 
@@ -697,7 +693,7 @@ Wird nach Paragraphen oder Abschnitten abgestimmt, so ist am Schluss noch ein Ha
 
 <sup>2</sup> Ein Wiedererwägungsbeschluss bedarf einer Zweidrittelsmehrheit der Stimmenden.
 
-<sup>3</sup> Voranschlag, Kreditbeschlüsse und Erlasse des Kantonsrates, die für den Kanton Ausgaben von einmalig mehr als Fr. 125 000.-- oder wiederkehrend jährlich mehr als Fr. 25 000.-- zur Folge haben, gelten als angenommen, wenn 60 Mitglieder zustimmen.
+<sup>3</sup> ...
 
 ###### § 74[^74] Form der Abstimmungen
 
@@ -837,21 +833,24 @@ Staatswirtschaftskommission
 
 - - Kontrolle der Geschäftsführung des Regierungsrates und der kantonalen Verwaltung auf Rechtmässigkeit, Sparsamkeit und Wirtschaftlichkeit im Rahmen der parlamentarischen Oberaufsicht
 - - Vorberatung des Aufgaben- und Finanzplans inklusive des Voranschlages, der Nachtragskredite und des Jahresberichts
+- - Mitwirkung bei der Beschlussfassung, Vorberatung und Aufsicht bei Konkordaten in den Belangen der Finanzen und der interkantonalen Zusammenarbeit[^87]
 
 Rechts- und Justizkommission
 
-- - Oberaufsicht über die Rechtspflege (inklusive die Rechtspflege durch die Strafverfolgungsbehörden; exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz[^87]
-- - Prüfung der vom Kantonsrat zu validierenden Wahlen
-- - Vorbereitung und Vorberatung der Wahl der vom Kantonsrat zu wählenden Mitglieder der Justizbehörden[^88]
-- - Vorberatung von neuen oder zu revidierenden Rechtspflegeerlassen
-- - Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe des Justizgesetzes[^89]
+- - Oberaufsicht über die Rechtspflege (inklusive die Rechtspflege durch die Strafverfolgungsbehörden; exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz[^88]
+- - Prüfung der vom Kantonsrat zu erwahrenden Wahlen[^89]
+- - Vorbereitung und Vorberatung der Wahl der vom Kantonsrat zu wählenden Mitglieder der Justizbehörden[^90]
+- - Vorberatung des Erlasses, der Änderung und der Aufhebung von rechtsetzenden Bestimmungen im Bereich der Rechtspflege[^91]
+- - Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe des Justizgesetzes[^92]
 - - Vorberatung von Petitionen
+- - Mitwirkung bei der Beschlussfassung, Vorberatung und Aufsicht bei Konkordaten in den Belangen Justizorganisation, Rechtspflege, öffentliche Sicherheit und Datenschutz[^93]
 
 Kommission für Bauten, Strassen und Anlagen
 
-- - Vorberatung von Krediten für Hoch- und Tiefbauten des Kantons
+- - Vorberatung von Ausgabenbeschlüssen für Hoch- und Tiefbauten des Kantons[^94]
 - - Vorberatung von Kantonsbeiträgen an Hoch- und Tiefbauten Dritter
-- - Vorberatung von Erlassen und Erlassrevisionen aus den Bereichen des Strassenrechts sowie der öffentlichen Bauten und Anlagen
+- - Vorberatung des Erlasses, der Änderung und der Aufhebung von rechtsetzenden Bestimmungen aus den Bereichen des Strassenrechts sowie der öffentlichen Bauten und Anlagen[^95]
+- - Mitwirkung bei der Beschlussfassung, Vorberatung und Aufsicht bei Konkordaten in den Belangen Bauten, Strassen und Anlagen[^96]
 
 Kommission für Raumplanung, Umwelt und Verkehr
 
@@ -859,44 +858,47 @@ Kommission für Raumplanung, Umwelt und Verkehr
 - - Vorberatung von Plänen und Berichten zum Umweltschutz
 - - Vorberatung der Vorlagen für Grundangebote des regionalen öffentlichen Verkehrs
 - - Vorberatung von Investitionsbeiträgen für den öffentlichen Verkehr
-- - Vorberatung von Erlassen und Erlassrevisionen aus den Bereichen Raumplanung, Umwelt und Verkehr, mit Einschluss spezifischer Abgabeerlasse
+- - Vorberatung des Erlasses, der Änderung und der Aufhebung von rechtsetzenden Bestimmungen aus den Bereichen Raumplanung, Umwelt und Verkehr, mit Einschluss spezifischer Abgabeerlasse[^97]
+- - Mitwirkung bei der Beschlussfassung, Vorberatung und Aufsicht bei Konkordaten in den Belangen Raumplanung, Umwelt und Verkehr[^98]
 
 Kommission für Gesundheit und Soziale Sicherheit
 
-- - Vorberatung von Vorlagen, welche die Bereiche Gesundheit, Heime und Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei betreffen
+- - Vorberatung des Erlasses, der Änderung und der Aufhebung von rechtsetzenden Bestimmungen sowie von andern Vorlagen im Bereich Gesundheit, Heime und Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei[^99]
 - - Vorberatung von Bürgerrechtsvorlagen
+- - Mitwirkung bei der Beschlussfassung, Vorberatung und Aufsicht bei Konkordaten in den Belangen Gesundheit und Soziale Sicherheit[^100]
 
-Konkordatskommission[^90]
+Konkordatskommission[^101]
 
-- - Information über Aufnahme, Gegenstand und Verlauf von Konkordatsverhandlungen
-- - Abgabe von Stellungnahmen und Empfehlungen zu wichtigen Entscheidungen und zu Verhandlungen
-- - Vorberatung von Vorlagen über den Beitritt zu neuen oder geänderten Konkordaten und über den Austritt aus Konkordaten
-- - Unterbreitung von Wahlvorschlägen für die Mitglieder Interkantonaler Geschäftsprüfungskommissionen
-- - Regelung der Berichterstattung über die Tätigkeit Interkantonaler Geschäftsprüfungskommissionen in Absprache mit der Staatswirtschaftskommission.
+Kommission für Bildung und Kultur[^102]
 
-Aufsichtskommission für die Kantonalbank
+- - Vorberatung des Erlasses, der Änderung und der Aufhebung von rechtsetzenden Bestimmungen sowie von Berichten in den Bereichen Bildung und Kultur
+- - Vorberatung von Ausgabenbeschlüssen betreffend Bildung und Kultur, soweit dafür nicht die Kommission für Bauten, Strassen und Anlagen zuständig ist
+- - Vorberatung von Leistungsauftrag und Globalkredit für die Pädagogische Hochschule Schwyz
+- - Mitwirkung bei der Beschlussfassung, Vorberatung und Aufsicht bei Konkordaten in den Belangen Bildung und Kultur
 
-- - vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank[^91]
+Aufsichtskommission für die Kantonalbank[^103]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom 25. April 2007 (GS 21-126), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153d), vom 18. November 2009 (Justizverordnung, GS 22-82n), vom 28. Juni 2012 (Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung, GS 23-44a), vom 20. Februar 2013 (GS 23-67), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80d), vom 20. November 2013 (FHG, GS 23-83a) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+- - vgl. § 22 des Gesetzes über die Schwyzer Kantonalbank[^104]
+
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom 25. April 2007 (GS 21-126), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153d), vom 18. November 2009 (Justizverordnung, GS 22-82n), vom 28. Juni 2012 (Kantonsratsbeschluss Ausgabenbremse und Aufwandbegrenzung, GS 23-44a), vom 20. Februar 2013 (GS 23-67), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80d), vom 20. November 2013 (FHG, GS 23-83a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Oktober 2015 (GS 24-48).
 [^2]: Fassung vom 25. September 2013.
 [^3]: Neu eingefügt am 16. September 1998.
 [^4]: Neu eingefügt am 16. September 1998.
 [^5]: Fassung vom 16. September 1998.
-[^6]: Abs. 1 in der Fassung vom 16. September 1998.
-[^7]: Abs. 1 in der Fassung vom 16. September 1998; Abs. 2 in der Fassung vom 20. November 2013.
+[^6]: Randtitel, Abs. 1 und 2 in der Fassung vom 21. Oktober 2015.
+[^7]: Abs. 2 in der Fassung vom 20. November 2013; Abs. 1 in der Fassung vom 21. Oktober 2015.
 [^8]: Fassung vom 16. September 1998.
 [^9]: Die früheren Abs. 2-4 wurden in der Fassung vom 27. Januar 1988 zu Abs. 3-5; Abs. 1, 2, 5 und 6 sowie Randtitel in der Fassung vom 16. September 1998.
 [^10]: Neu eingefügt am 16. September 1998.
 [^11]: Abs. 1 und 2 sowie Randtitel in der Fassung vom 16. September 1998 (Abs. 3 und 4 aufgehoben).
 [^12]: Neu eingefügt am 16. September 1998.
-[^13]: Neu eingefügt am 16. September 1998.
+[^13]: Neu eingefügt am 16. September 1998; Bst. c in der Fassung vom 21. Oktober 2015.
 [^14]: Abs. 2, 3 und 4 in der Fassung vom 16. September 1998.
-[^15]: Abs. 1 Bst. f in der Fassung vom 15. Februar 2006, dabei wird der bisherige Bst. f zu Bst. g; Abs. 3 (neu) in der Fassung vom 16. September 1998.
+[^15]: Abs. 1 Bst. f in der Fassung vom 15. Februar 2006, dabei wird der bisherige Bst. f zu Bst. g; Abs. 1 Bst. f in der Fassung vom 21. Oktober 2015; Abs. 3 (neu) in der Fassung vom 16. September 1998.
 [^16]: Abs. 3 am 27. Januar 1988 aufgehoben; Abs. 1 und 2 in der Fassung vom 16. September 1998.
 [^17]: Neu eingefügt am 27. Januar 1988; Abs. 1 und 3 (neu; der bisherige Abs. 3 wird zu Abs. 4) in der Fassung vom 16. September 1998.
 [^18]: Nachträgliche redaktionelle Anpassung vom 20. Mai 2009 (Bisheriger § 16a wurde mit Änderung vom 16. September 1998 zu § 16b).
-[^19]: Fassung vom 15. Februar 2006.
+[^19]: Aufgehoben am 21. Oktober 2015.
 [^20]: Abs. 1 in der Fassung vom 27. Januar 1988, Abs. 2 in der Fassung vom 16. September 1998 und Abs. 3 neu eingefügt am 23. Mai 2007.
 [^21]: Neu eingefügt am 20. November 2013.
 [^22]: Fassung vom 16. September 1998.
@@ -906,7 +908,7 @@ Aufsichtskommission für die Kantonalbank
 [^26]: Abs. 3 in der Fassung vom 16. September 1998 und Abs. 4 in der Fassung vom 26. Juni 2003.
 [^27]: Neu eingefügt am 16. September 1998.
 [^28]: Abs. 4 aufgehoben; Abs. 2 und 3 sowie Randtitel in der Fassung vom 16. September 1998; Abs. 1 in der Fassung vom 25. September 2013.
-[^29]: Aufgehoben am 15. Mai 2011 (Abl 2011 994).
+[^29]: Aufgehoben am 15. Mai 2011 (Abl 2011 994); neu eingefügt am 21. Oktober 2015.
 [^30]: Aufgehoben am 15. Mai 2011 (Abl 2011 994).
 [^31]: Aufgehoben am 15. Mai 2011 (Abl 2011 994).
 [^32]: Aufgehoben am 15. Mai 2011 (Abl 2011 994).
@@ -950,7 +952,7 @@ Aufsichtskommission für die Kantonalbank
 [^70]: Abs. 1 in der Fassung vom 27. Januar 1988.
 [^71]: Abs. 1 in der Fassung vom 26. Juni 2003.
 [^72]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. Juni 2003. Die bisherigen Abs. 2 bis 5 werden zu Abs. 3 bis 6.
-[^73]: Abs. 3 neu eingefügt am 28. Juni 2012.
+[^73]: Abs. 3 gemäss GS 23-48a am 1. Januar 2018 ausser Kraft getreten.
 [^74]: Abs. 2 und 4 in der Fassung vom 27. Januar 1988.
 [^75]: Abs. 1 und 3 in der Fassung vom 27. Januar 1988, wo die früheren Abs. 2 und 3 zu Abs. 4 und 5 wurden; Abs. 2 in der Fassung vom 16. September 1998.
 [^76]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 25. September 2013.
@@ -962,10 +964,23 @@ Aufsichtskommission für die Kantonalbank
 [^82]: SRSZ 233.110.
 [^83]: SRSZ 400.100.
 [^84]: Abs. 1 und 2 in der Fassung vom 25. September 2013.
-[^85]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548), vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2001), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 18. November 2009 am 1. April 2010 (§ 77 Bst. e, Abl 2010 643) und am 1. Januar 2011 (§ 39 und Anhang, Abl 2010 1508), vom 28. Juni 2012 am 1. Dezember 2012 (Abl 2012 2757), vom 20. Februar 2013 am 1. Juni 2013 (Abl 2013 1283), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 20. November 2013 am 1. Januar 2016 (Abl 2015 2211) in Kraft getreten.
+[^85]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548), vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2001), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 18. November 2009 am 1. April 2010 (§ 77 Bst. e, Abl 2010 643) und am 1. Januar 2011 (§ 39 und Anhang, Abl 2010 1508), vom 28. Juni 2012 am 1. Dezember 2012 (Abl 2012 2757), vom 20. Februar 2013 am 1. Juni 2013 (Abl 2013 1283), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 20. November 2013 am 1. Januar 2016 (Abl 2015 2211) und vom 21. Oktober 2015 am 1. April 2016 (Abl 2016 434) in Kraft getreten.
 [^86]: Neu angefügt am 16. September 1998.
-[^87]: Fassung vom 20. Februar 2013.
-[^88]: Neu eingefügt am 20. Februar 2013.
-[^89]: Fassung vom 18. November 2009.
-[^90]: Neu eingefügt am 15. Februar 2006.
-[^91]: SRSZ 321.100.
+[^87]: Neu eingefügt am 21. Oktober 2015.
+[^88]: Fassung vom 20. Februar 2013.
+[^89]: Fassung vom 21. Oktober 2015.
+[^90]: Neu eingefügt am 20. Februar 2013.
+[^91]: Fassung vom 21. Oktober 2015.
+[^92]: Fassung vom 18. November 2009.
+[^93]: Neu eingefügt am 21. Oktober 2015.
+[^94]: Fassung vom 21. Oktober 2015.
+[^95]: Fassung vom 21. Oktober 2015.
+[^96]: Neu eingefügt am 21. Oktober 2015.
+[^97]: Fassung vom 21. Oktober 2015.
+[^98]: Neu eingefügt am 21. Oktober 2015.
+[^99]: Fassung vom 21. Oktober 2015.
+[^100]: Neu eingefügt am 21. Oktober 2015.
+[^101]: Aufgehoben am 21. Oktober 2015.
+[^102]: Neu eingefügt am 21. Oktober 2015.
+[^103]: Fassung vom 21. Oktober 2015.
+[^104]: SRSZ 321.100.
