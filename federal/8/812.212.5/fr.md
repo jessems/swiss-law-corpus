@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Ordonnance du 17 octobre 2001 sur la publicité pour les médicaments (OPuM)"
 short: "OPuM"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20110701-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ sur la publicité pour les médicaments
 
 812.212.5
 
-(OPMéd)
-du 17 octobre 2001 (Etat le 1er juillet 2011)
+(OPuM)
+du 17 octobre 2001 (Etat le 1er avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 31 à 33 de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -64,30 +64,29 @@ publicité pour les médicaments: toute forme d’information, de prospection
 ou d’incitation qui vise à encourager la prescription, la remise, la vente, la
 consommation ou l’utilisation de médicaments;
 
-RO 2001 3477
-1
-RS 812.21
-2
-Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
-3
-RS 810.21
-4
-Introduit par le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juillet 2007 (RO 2007 1961).
-
-1
-
-812.212.5
-
-Substances thérapeutiques
-
 b.
 
 publicité destinée au public: toute publicité pour les médicaments qui
 s’adresse au public;
 
+RO 2001 3477
+1
+RS 812.21
+2
+Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
+en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+3
+RS 810.21
+4
+Introduit par le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
+en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+
+1
+
+812.212.5
 c.
+
+Substances thérapeutiques
 
 publicité destinée aux professionnels: toute publicité qui s’adresse aux personnes habilitées à prescrire, à remettre ou à utiliser des médicaments à titre
 professionnel et sous leur propre responsabilité.
@@ -171,14 +170,15 @@ Exigences relatives à la publicité destinée aux professionnels
 
 être conformes à la dernière information sur le médicament telle qu’elle a été
 approuvée par l’Institut suisse des produits thérapeutiques (institut); la publicité doit
+en particulier se limiter aux indications et aux possibilités d’emploi reconnues par
+l’institut.
+
 2
 
-Publicité pour les médicaments
+Publicité pour les médicaments. O
 
 812.212.5
 
-en particulier se limiter aux indications et aux possibilités d’emploi reconnues par
-l’institut.
 2 Si l’information sur le médicament n’est pas encore publiée, le titulaire de l’auto-
 
 risation doit joindre à la publicité destinée aux professionnels le contenu intégral de
@@ -239,13 +239,15 @@ source;
 6
 7
 8
-9
 
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
 
 3
 
@@ -295,26 +297,30 @@ d’emballage, l’échantillon doit comporter les données devant figurer sur l
 récipient et le matériel d’emballage;
 b.
 
+9
+10
+
+4
+
 la dernière information approuvée par l’institut doit être remise avec
 l’échantillon. Si cette dernière figure déjà dans le Compendium suisse des
 médicaments, dans le Compendium de la Société des vétérinaires suisses ou
 dans une publication jugée équivalente par l’institut, un renvoi à cette publication suffit;
 
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+Publicité pour les médicaments. O
+
 c.
+
+812.212.5
 
 les échantillons ne doivent pas être plus grands que le plus petit conditionnement commercialisé.
 
 3 La vente d’échantillons est interdite.
-10
-
-4
-
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-
-Publicité pour les médicaments
-
-812.212.5
-
 4 Sont réservées, en ce qui concerne la remise d’échantillons contenant des psycho-
 
 tropes ou des stupéfiants, les dispositions de l’ordonnance du 25 mai 2011 sur le
@@ -373,7 +379,7 @@ affirmer qu’un médicament à usage humain ne provoque pas d’accoutumance.
 
 RS 812.121.1
 Nouvelle teneur selon l’art. 87 ch. 2 de l’O du 25 mai 2011 sur le contrôle des stupéfiants,
-en vigueur depuis le 1er juillet 2011 (RO 2011 2561).
+en vigueur depuis le 1er juil. 2011 (RO 2011 2561).
 
 5
 
@@ -446,37 +452,38 @@ annonces publicitaires doivent être clairement séparés.
 
 vent être qualifiés de «nouveauté» que durant la première année de leur autorisation
 en Suisse. La publicité doit clairement exprimer en quoi consiste la nouveauté.
-5 La publicité doit clairement caractériser en tant que tels les médicaments des caté-
 
-gories de remise C et D. Elle doit comporter au moins les données suivantes:
-a.
 13
 
 6
 
-le nom de la préparation (marque) et le nom du titulaire de l’autorisation;
 RS 812.212.21
 
-Publicité pour les médicaments
+Publicité pour les médicaments. O
 
 812.212.5
+
+5 La publicité pour les médicaments des catégories de remise C et D doit clairement
+
+les présenter comme des médicaments. Elle doit donner au moins les informations
+suivantes:14
+a.
+
+le nom de la préparation (marque) et le nom du titulaire de l’autorisation;
 
 b.
 
 au moins une indication ou une possibilité d’emploi;
 
-c.
-
-une invitation expresse et bien lisible à lire la notice d’emballage (ou, pour
-les médicaments sans notice, le texte de l’emballage extérieur). L’art. 17
-s’applique à la publicité dans les médias électroniques et au cinéma;
-
+c.15 l’avertissement exprès et bien lisible:
+1. pour les médicaments avec notice d’emballage: «Ceci est un médicament autorisé. Lisez la notice d’emballage.»,
+2. pour les médicaments sans notice d’emballage: «Ceci est un médicament autorisé. Lisez les informations figurant sur l’emballage.»;
 d.
 
 les délais d’attente pour les médicaments destinés à des animaux servant à la
 production de denrées alimentaires.
 
-Art. 1714
+Art. 1716
 
 Avertissement obligatoire pour la publicité relative
 aux médicaments des catégories de remise C et D diffusée
@@ -484,25 +491,59 @@ par les médias électroniques
 
 1 Les spots télévisés et les publicités cinématographiques doivent être suivis du texte
 
-fixe suivant: «Ceci est un médicament. Demandez conseil à votre spécialiste et lisez
-la notice d’emballage» (ou «le texte de l’emballage» pour les médicaments sans
-notice). Cet avertissement doit être énoncé de manière claire et audible et apparaître
-bien lisiblement sur fond neutre, dans une police d’écriture qui occupe au moins un
-tiers de l’image (pour la publicité cinématographique, la police d’écriture doit être
-au moins la police usuelle des sous-titres). En cas de publicités muettes, il suffit que
-l’avertissement soit visible.
-2 Les spots radiophoniques doivent être suivis de l’avertissement suivant: «… (nom
+suivant: «Ceci est un médicament autorisé. Demandez conseil à votre spécialiste et
+lisez la notice d’emballage» si le médicament est accompagné d’une notice ou «Ceci
+est un médicament autorisé. Demandez conseil à votre spécialiste et lisez les informations figurant sur l’emballage» si le médicament n’a pas de notice.17 Cet avertissement doit être énoncé de manière claire et audible et apparaître bien lisiblement
+sur fond neutre, dans une police d’écriture qui occupe au moins un tiers de l’image
+(pour la publicité cinématographique, la police d’écriture doit être au moins la police
+usuelle des sous-titres). En cas de publicités muettes, il suffit que l’avertissement
+soit visible.
+2 Les spots radiophoniques doivent être suivis de l’avertissement suivant: «[Nom de
 
-de la préparation) est un médicament. Demandez conseil à votre spécialiste et lisez
-la notice d’emballage» (ou «le texte de l’emballage» pour les médicaments sans
-notice). Cet avertissement doit être énoncé de manière claire et audible.
-3 Les publicités diffusées par affichage électronique doivent être suivies du texte fixe
+la préparation] est un médicament autorisé. Demandez conseil à votre spécialiste et
+lisez la notice d’emballage» si le médicament est accompagné d’une notice ou
+«[Nom de la préparation] est un médicament autorisé. Demandez conseil à votre
+spécialiste et lisez les informations figurant sur l’emballage» si le médicament n’a
+pas de notice.18 Cet avertissement doit être énoncé de manière claire et audible.
+3 Les publicités diffusées par affichage électronique doivent être suivies du texte
 
-suivant: «Ceci est un médicament. Demandez conseil à votre spécialiste et lisez la
-notice d’emballage» (ou «le texte de l’emballage» pour les médicaments sans
-notice). Cet avertissement doit apparaître pendant au moins cinq secondes, de
-manière bien lisible sur fond neutre, dans une police d’écriture qui occupe au moins
-un tiers de l’affichage.
+suivant: «Ceci est un médicament autorisé. Demandez conseil à votre spécialiste et
+lisez la notice d’emballage» si le médicament est accompagné d’une notice ou «Ceci
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+
+7
+
+812.212.5
+
+Substances thérapeutiques
+
+est un médicament autorisé. Demandez conseil à votre spécialiste et lisez les informations figurant sur l’emballage» si le médicament n’a pas de notice.19 Cet avertissement doit apparaître pendant au moins cinq secondes, de manière bien lisible sur
+fond neutre, dans une police d’écriture qui occupe au moins un tiers de l’affichage.
+Art. 17a20
+
+Publicité avec le statut de médicament autorisé
+
+1 Toute publicité pour un médicament des catégories de remise C et D doit mention-
+
+ner son statut de médicament autorisé en utilisant les textes visés aux art. 16, al. 5,
+let. c, et 17.
+2 La représentation graphique figurant en annexe peut y être ajoutée.
+
 Art. 18
 
 Publicité de marque
@@ -510,28 +551,17 @@ Publicité de marque
 1 Lorsque la publicité a pour seule fonction de rappeler une marque, on indiquera
 
 exclusivement le nom de la préparation, avec mention ou non du titulaire de
-l’autorisation.15
+l’autorisation.21
 2 La publicité de marque n’est pas autorisée au cinéma, à la radio et à la télévision.
 
-14
-15
-
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-
-7
-
-812.212.5
 Art. 19
-
-Substances thérapeutiques
 
 Echantillons
 
 1 Les échantillons remis au public doivent être clairement et durablement désignés
 
 comme «échantillon gratuit». Ils doivent correspondre aux exigences de l’institut en
-ce qui concerne les textes et les données devant figurer sur les récipients et le matériel d’emballage.16
+ce qui concerne les textes et les données devant figurer sur les récipients et le matériel d’emballage.22
 2 Les échantillons de médicaments à usage humain ne doivent pas dépasser la dose
 
 journalière recommandée.
@@ -541,10 +571,30 @@ remis au public que par les points de remise autorisés. Il est interdit de les 
 libre-service.
 4 La vente d’échantillons est interdite.
 
+19
+20
+21
+22
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+Publicité pour les médicaments. O
+
 Art. 20
 
+812.212.5
+
 Restriction de la publicité destinée au public pour certains
-médicaments à usage humain17
+médicaments à usage humain23
 
 Les médicaments à usage humain, destinés à être administrés oralement et contenant
 de l’alcool, ne sont autorisés dans la publicité radiophonique et télévisuelle que s’ils
@@ -586,32 +636,20 @@ g.
 toute forme d’encouragement à prendre contact avec le titulaire de
 l’autorisation;
 
-h.18 la mise sur pied de concours.
+h.24 la mise sur pied de concours.
 2 Les dispositions de l’al. 1, let. b et d à h, ne s’appliquent pas aux médicaments de
 
-la catégorie de remise E.19
-
-16
-17
-18
-19
-
-8
-
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-
-Publicité pour les médicaments
-
+la catégorie de remise E.25
 Art. 22
-
-812.212.5
 
 Eléments publicitaires illicites
 
 Sont interdits les éléments qui:
+
+23
+24
+25
+
 a.
 
 feraient apparaître la consultation médicale ou vétérinaire ou l’intervention
@@ -631,6 +669,19 @@ autre traitement ou d’un autre médicament;
 d.
 
 suggéreraient que l’état de bonne santé ordinaire du sujet puisse être amélioré par l’utilisation du médicament;
+
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+9
+
+812.212.5
+
+Substances thérapeutiques
 
 e.
 
@@ -669,7 +720,8 @@ est due au fait qu’il s’agit d’un «produit naturel» ou d’un type simil
 
 l.
 
-pourraient faire croire à une anamnèse induisant le sujet à établir un faux autodiagnostic ou le détenteur de l’animal à établir un faux diagnostic;
+pourraient faire croire à une anamnèse induisant le sujet à établir un faux
+autodiagnostic ou le détenteur de l’animal à établir un faux diagnostic;
 
 m. utiliseraient de manière abusive, alarmiste ou trompeuse des représentations
 visuelles d’altérations du corps humain ou animal ou de ses parties, dues à
@@ -680,21 +732,13 @@ mentionneraient le nombre des sujets ou des animaux traités;
 
 o.
 
-utiliseraient des expressions pouvant susciter la peur;
+utiliseraient des expressions pouvant susciter la peur.
 
-p.
-
-mentionneraient que le médicament est autorisé.
-
-9
-
-812.212.5
-
-Substances thérapeutiques
+p.26 …
 
 Section 4
 
-Contrôle20
+Contrôle27
 
 Art. 23
 
@@ -704,7 +748,24 @@ Contrôle préalable
 
 des catégories de remise C et D, ainsi que la publicité destinée au public au sens de
 l’art. 15, let. a et c, pour les analgésiques, les somnifères et les sédatifs, les laxatifs et
-les anorexigènes doivent être soumises à l’autorisation de l’institut avant leur diffusion initiale.21
+les anorexigènes doivent être soumises à l’autorisation de l’institut avant leur diffusion initiale.28
+
+26
+27
+28
+
+10
+
+Abrogée par le ch. I de l’O du 11 mars 2016, avec effet au 1er avr. 2016 (RO 2016 971).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+Publicité pour les médicaments. O
+
+812.212.5
+
 2 L’institut peut obliger le titulaire d’une autorisation qui viole gravement ou de
 
 façon répétée les dispositions sur la publicité à lui soumettre, pendant une durée
@@ -731,11 +792,6 @@ médicale ou spécialisée appropriée en rapport avec les préparations mises s
 marché.
 3 Elle assume les tâches suivantes:
 
-20
-21
-
-10
-
 a.
 
 elle s’assure que la publicité respecte les dispositions applicables;
@@ -760,47 +816,81 @@ elle conserve, durant six mois au moins à compter de la dernière utilisation
 promotionnelle, chaque publicité diffusée pour un médicament et établit une
 liste de tous les destinataires, des modes de diffusion et de la date de la première diffusion.
 
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-
-Publicité pour les médicaments
-
 Section 5
 
-Dispositions finales22
+Dispositions finales29
 
-Art. 25a23
+Art. 25a30
 
 Dispositions transitoires
-
-812.212.5
 
 1 Les publicités diffusées par affichage électronique qui ne satisfont pas à l’art. 17,
 
 al. 3, peuvent encore être diffusées jusqu’au 31 octobre 2004.
-2 Les échantillons fabriqués avant l’entrée en vigueur des nouvelles dispositions sti-
 
-pulées à l’art. 10, al. 2, let. a et à l’art. 19, al. 1, peuvent encore être distribués au
-plus tard jusqu’au 30 juin 2005.
-Art. 26
+29
+30
 
-Entrée en vigueur24
-
-La présente ordonnance entre en vigueur le 1er janvier 2002.
-
-22
-23
-24
-
-Anciennement avant l’art. 26. Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004
+Anciennement avant l’art. 26. Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en
+vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+Introduit par le ch. I 4 de l’O du 18 août 2004 , en vigueur depuis le 1er sept. 2004
 (RO 2004 4037).
-Introduit par le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
-Introduit par le ch. I 4 de l’O du 18 août 2004 (RO 2004 4037).
 
 11
 
 812.212.5
 
+Substances thérapeutiques
+
+2 Les échantillons fabriqués avant l’entrée en vigueur des nouvelles dispositions sti-
+
+pulées à l’art. 10, al. 2, let. a et à l’art. 19, al. 1, peuvent encore être distribués au
+plus tard jusqu’au 30 juin 2005.
+Art. 25b31
+
+Disposition transitoire relative à la modification du 11 mars 2016
+
+La publicité destinée au public relative aux médicaments des catégories de remise
+C et D peut être faite conformément aux anciens art. 16, al. 5, let. c, et 17 jusqu’au
+1er avril 2019.
+Art. 26
+
+Entrée en vigueur32
+
+La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+31
+32
+
 12
+
+Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+Introduit par le ch. I 4 de l’O du 18 août 2004 , en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+
+812.212.5
+
+Publicité pour les médicaments. O
+
+Annexe33
+(art. 17a, al. 2)
+
+Représentation graphique pour la publicité avec le statut
+de médicament autorisé
+
+Médicament
+autorisé
+
+33
+
+Introduite par le ch. II de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 971).
+
+13
+
+812.212.5
+
+14
 
 Substances thérapeutiques
