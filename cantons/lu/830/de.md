@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "830"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/830/versions/2216/show_as_json"
+version: "2016-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/830/versions/2798/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11117"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 28.04.2009 (Stand 01.01.2015)
+vom 28.04.2009 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### § 12 Ausstellung
 
-<sup>1</sup> Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte sowie Tierärztinnen und -ärzte dürfen Rezepte ausstellen.
+<sup>1</sup> Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und -ärzte dürfen Rezepte ausstellen. \*
 
 ###### § 13 Verschreibung von Heilmitteln
 
@@ -343,6 +343,7 @@ G 2009 113
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 113 |
 | § 2 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 4 | 22.10.2013 | 28.10.2013 | eingefügt | G 2013 566 |
+| § 12 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -351,6 +352,7 @@ G 2009 113
 | 28.04.2009 | 01.06.2009 | Erlass | Erstfassung | G 2009 113 |
 | 18.01.2011 | 01.02.2011 | § 2 Abs. 1 | geändert | G 2011 34 |
 | 22.10.2013 | 28.10.2013 | § 4 Abs. 4 | eingefügt | G 2013 566 |
+| 23.02.2016 | 01.04.2016 | § 12 Abs. 1 | geändert | G 2016 12 |
 
 [^1]: SRL Nr. 800
 [^2]: SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
