@@ -4,283 +4,628 @@ sr: "412.101.221.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/820"
 title: "Ordinanza della SEFRI del 30 ottobre 2009 sulla formazione professionale di base Aiuto costruttrice di modelli e stampi/Aiuto costruttore di modelli e stampi con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/820/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2009-820-20130101-it-xml.xml"
-format: "akn"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/820/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-820-20160401-it-pdf-a.pdf"
+format: "pdf"
 ---
+
+Ordinanza della SEFRI1
 
 412.101.221.24
 
-Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Aiuto costruttrice di modelli e stampi/<br>Aiuto costruttore di modelli e stampi <br>con certificato federale di formazione pratica (CFP)
+sulla formazione professionale di base
+Aiuto costruttrice di modelli e stampi/
+Aiuto costruttore di modelli e stampi
+con certificato federale di formazione pratica (CFP)
+del 30 ottobre 2009 (Stato 1° aprile 2016)
 
-del 30 ottobre 2009 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+30906
 
-| 30906 | Aiuto costruttrice di modelli e stampi CFP/ Aiuto costruttore di modelli e stampi CFP Formenpraktikerin EBA/Formenpraktiker EBA Aide-mouleuse AFP/Aide-mouleurAFP |
-|---|---|
+Aiuto costruttrice di modelli e stampi CFP/
+Aiuto costruttore di modelli e stampi CFP
+Formenpraktikerin EBA/Formenpraktiker EBA
+Aide-mouleuse AFP/Aide-mouleurAFP
 
-La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), <br>di concerto con il Segreteria di Stato dell’economia,
-
-visto l’articolo 19 della legge del 13 dicembre 2002[^2] sulla formazione <br>professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^4] sulla <br>protezione dei giovani lavoratori (OLL 5),
-
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
+di concerto con il Segreteria di Stato dell’economia,
+visto l’articolo 19 della legge del 13 dicembre 20022 sulla formazione
+professionale (LFPr);
+visto l’articolo 12 dell’ordinanza del 19 novembre 20033 sulla formazione
+professionale (OFPr);
+visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 20074 sulla
+protezione dei giovani lavoratori (OLL 5),
 ordina:
 
-# Sezione 1: Oggetto e durata
+Sezione 1: Oggetto e durata
+Art. 1
 
-###### Art. 1 Profilo professionale
+Profilo professionale
 
-<sup>1</sup>
+1 Gli aiuto costruttori di modelli e stampi di livello CFP svolgono, in particolare, le
 
-Gli aiuto costruttori di modelli e stampi di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+seguenti attività e si contraddistinguono per i seguenti comportamenti:
+a.
 
-- a. realizzano forme e modelli per diversi procedimenti e utilizzi;
-- b. creano forme e modelli che fabbricano sia manualmente sia con l’impiego di macchine. A tale fine si avvalgono delle loro capacità e abilità manuali in maniera specifica e seguendo istruzioni;
-- c. elaborano soluzioni funzionali; pensano e operano in funzione delle esigenze della clientela, rispettando criteri economici. Realizzano i loro incarichi e progetti in modo sistematico;
-- d. rispettano i principi della sicurezza sul lavoro e della protezione della salute e dell’ambiente.
+realizzano forme e modelli per diversi procedimenti e utilizzi;
 
-###### Art. 2 Durata e inizio
+b.
 
-<sup>1</sup> La formazione professionale di base dura due anni.
+creano forme e modelli che fabbricano sia manualmente sia con l’impiego di
+macchine. A tale fine si avvalgono delle loro capacità e abilità manuali in
+maniera specifica e seguendo istruzioni;
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+RU 2009 6603
+1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2013.
+2
+RS 412.10
+3
+RS 412.101
+4
+RS 822.115
 
-# Sezione 2: Obiettivi ed esigenze
+1
 
-###### Art. 3 Profilo delle competenze
+412.101.221.24
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di profilo delle competenze.
+Istruzione professionale
 
-<sup>2</sup> Il profilo delle competenze vale per tutti i luoghi di formazione.
+c.
 
-<sup>3</sup>
+elaborano soluzioni funzionali; pensano e operano in funzione delle esigenze
+della clientela, rispettando criteri economici. Realizzano i loro incarichi e
+progetti in modo sistematico;
 
-Il profilo delle competenze comprende le seguenti competenze operative:
+d.
 
-- a. creazione di pezzi;
-- b. fabbricazione manuale di pezzi;
-- c. fabbricazione meccanica convenzionale di pezzi.
+rispettano i principi della sicurezza sul lavoro e della protezione della salute
+e dell’ambiente.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 2
 
-###### Art. 4
+Durata e inizio
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+1 La formazione professionale di base dura due anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+relativa scuola professionale.
 
-<sup>3</sup>
+Sezione 2: Obiettivi ed esigenze
+Art. 3
 
-In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in formazione in conformità al loro stato di formazione per le attività qui di seguito elencate:
+Profilo delle competenze
 
-- a. lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di sicurezza o per scarsa esperienza o formazione, non possono individuare o prevenire;
-- b. servizio e manutenzione di recipienti a pressione con contenuto nocivo, infiammabile o esplosivo.
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
 
-<sup>4</sup> Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, adeguate al più elevato pericolo d’infortunio; esse devono trovare riscontro nella trasmissione delle conoscenze e delle capacità concernenti la sicurezza sul lavoro e la protezione della salute.
+sotto forma di profilo delle competenze.
+2 Il profilo delle competenze vale per tutti i luoghi di formazione.
+3 Il profilo delle competenze comprende le seguenti competenze operative:
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+a.
 
-###### Art. 5 Parti svolte dai luoghi di formazione
+creazione di pezzi;
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+b.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono dedicate all’insegnamento dello sport.
+fabbricazione manuale di pezzi;
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 18 e massima di 22 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+c.
 
-###### Art. 6 Lingua d’insegnamento
+fabbricazione meccanica convenzionale di pezzi.
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 4
+1 All’inizio della formazione, gli operatori forniscono e spiegano alle persone in
 
-<sup>2</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e
+alla protezione della salute e dell’ambiente.
+2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di forma-
 
-# Sezione 5: Piano di formazione e cultura generale
+zione e considerate ai fini delle procedure di qualificazione.
+3 In deroga all’articolo 4 capoverso 1 OLL 5 è ammesso l’impiego di persone in
 
-###### Art. 7 Piano di formazione
+formazione in conformità al loro stato di formazione per le attività qui di seguito
+elencate:
+a.
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+2
 
-<sup>2</sup>
+lavori che si effettuano con macchine, equipaggiamenti o attrezzi che presentano rischi di incidenti, che presumibilmente i giovani, per mancanza di
+sicurezza o per scarsa esperienza o formazione, non possono individuare o
+prevenire;
 
-Il piano di formazione specifica le competenze operative di cui all’articolo 3 capoverso 3 come segue:
+Formazione professionale di base Aiuto costruttrice/Aiuto costruttore
+di modelli e stampi con CFP. O della SEFRI
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni sul posto di lavoro;
-- c. definisce il profilo delle competenze determinante per lo sviluppo delle competenze;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+b.
 
-<sup>3</sup>
+412.101.221.24
 
-Il piano di formazione stabilisce inoltre:
+servizio e manutenzione di recipienti a pressione con contenuto nocivo,
+infiammabile o esplosivo.
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. la ripartizione fra i tre luoghi di formazione della responsabilità per la trasmissione dei singoli obiettivi e per lo sviluppo delle competenze;
-- c. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione professionale di base;
-- d. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+4 Tale deroga presuppone una formazione, istruzioni e sorveglianza maggiori, ade-
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente l’attuazione della formazione professionale di base con indicazione di titolo, data e centro di distribuzione.
+guate al più elevato pericolo d’infortunio; tali precauzioni particolari sono fissate nel
+piano di formazione sotto forma di misure di accompagnamento riguardanti la
+sicurezza sul lavoro e la protezione della salute.5
 
-###### Art. 8 Cultura generale
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 5
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Parti svolte dai luoghi di formazione
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
+1 La formazione professionale pratica si svolge in media su quattro giorni alla setti-
 
-###### Art. 9 Requisiti professionali minimi richiesti ai formatori
+mana per tutta la durata della formazione professionale di base.
+2 L’insegnamento scolastico obbligatorio comprende 720 lezioni. Di queste, 80 sono
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+dedicate all’insegnamento dello sport.
+3 I corsi interaziendali hanno una durata complessiva minima di 18 e massima di
 
-- a. attestato federale di capacità di costruttore di modelli e stampi e almeno due anni di esperienza professionale nel campo d’insegnamento;
-- b. attestato federale di capacità di modellista tecnico qualificato e almeno due anni di esperienza professionale nel campo d’insegnamento;
-- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo del costruttore di modelli e stampi AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
-- d. diploma di formazione professionale superiore in ambito pertinente;
-- e. diploma di una scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
+22 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
+Art. 6
 
-###### Art. 10 Numero massimo di persone in formazione
+Lingua d’insegnamento
 
-<sup>1</sup>
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-Una persona in formazione può svolgere il tirocinio in un’azienda se:
+la scuola professionale.
+2 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-- a. vi è occupato al 100 per cento un formatore qualificato; oppure
-- b. vi sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+Sezione 5: Piano di formazione e cultura generale
+Art. 76
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+Piano di formazione
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità oppure di un certificato federale di formazione pratica nel campo professionale della persona in formazione o chi dispone di una qualifica equivalente.
+di formazione, emanato dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.
+2 Il piano di formazione:
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+a.
 
-# Sezione7: Documentazione dell’apprendimento e delle prestazioni
+5
+6
 
-###### Art. 11 Formazione in azienda
+riporta i contenuti della formazione di base e le disposizioni relative alla
+sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo
+di formazione;
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+3
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione almeno una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
+412.101.221.24
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+Istruzione professionale
 
-###### Art. 12 Formazione scolastica e formazione di base organizzata dalla scuola
+b.
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+riporta la griglia delle lezioni della scuola professionale;
 
-# Sezione 8: Procedure di qualificazione
+c.
 
-###### Art. 13 Ammissione
+designa l’ente responsabile dei corsi interaziendali e definisce l’organizzazione dei corsi e la loro ripartizione sulla durata della formazione professionale di base;
+
+d.
+
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+
+3 Al piano di formazione sono allegati:
+
+a.
+
+l’elenco degli strumenti per la promozione della qualità della formazione
+professionale di base con indicazione del centro di distribuzione;
+
+b.
+
+le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.
+
+Art. 8
+
+Cultura generale
+
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20067 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 9
+
+Requisiti professionali minimi richiesti ai formatori
+
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+
+7
+
+4
+
+a.
+
+attestato federale di capacità di costruttore di modelli e stampi e almeno due
+anni di esperienza professionale nel campo d’insegnamento;
+
+b.
+
+attestato federale di capacità di modellista tecnico qualificato e almeno due
+anni di esperienza professionale nel campo d’insegnamento;
+
+c.
+
+attestato federale di capacità di una professione affine con le necessarie
+conoscenze professionali nel campo del costruttore di modelli e stampi AFC
+e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+
+d.
+
+diploma di formazione professionale superiore in ambito pertinente;
+
+e.
+
+diploma di una scuola universitaria professionale in ambito pertinente e
+almeno due anni di esperienza professionale nel campo d’insegnamento.
+
+RS 412.101.241
+
+Formazione professionale di base Aiuto costruttrice/Aiuto costruttore
+di modelli e stampi con CFP. O della SEFRI
+
+Art. 10
+
+412.101.221.24
+
+Numero massimo di persone in formazione
+
+1 Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascu-
+
+no almeno al 60 per cento può svolgere il tirocinio una persona in formazione.8
+2 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.9
+3 È considerato specialista il titolare di un attestato federale di capacità, di un certifi-
+
+cato federale di formazione pratica o di una qualifica equivalente nel campo della
+persona in formazione.10
+4 Nelle aziende che possono impiegare solo una persona in formazione una seconda
+
+persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.11
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+Sezione7: Documentazione dell’apprendimento e delle prestazioni
+Art. 11
+
+Documentazione dell’apprendimento in azienda12
+
+1 La persona in formazione tiene una documentazione dell’apprendimento, in cui
+
+annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze
+fatte in azienda.
+2 e 3 ...13
+
+Art. 11a14
+
+Rapporto di formazione
+
+1 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
+
+dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione
+professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei
+corsi interaziendali. Discute il rapporto con la persona in formazione.
+8
+9
+10
+11
+12
+13
+14
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+Abrogati dal n. I dell’O della SEFRI del 22 feb. 2016, con effetto dal 1° apr. 2016
+(RU 2016 1003).
+Introdotto dal n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+
+5
+
+412.101.221.24
+
+Istruzione professionale
+
+2 Se necessario, il formatore e la persona in formazione concordano misure per il
+
+raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure
+e le decisioni adottate vengono messe per iscritto.
+3 Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concor-
+
+date e ne riporta l’esito nel successivo rapporto di formazione.
+4 Se gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della forma-
+
+zione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
+Art. 12
+
+Documentazione delle prestazioni nella formazione scolastica e
+nella formazione di base organizzata dalla scuola15
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+Sezione 8: Procedure di qualificazione
+Art. 13
+
+Ammissione
 
 È ammesso alle procedure di qualificazione chi ha assolto la formazione professionale di base:
+a.
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo dell’aiuto costruttore di modelli e stampi CFP;
-  - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 15).
+secondo le disposizioni della presente ordinanza;
 
-###### Art. 14 Oggetto
+b.
 
-Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui all’articolo 3 capoverso 3.
+in un istituto di formazione autorizzato dal Cantone; o
 
-###### Art. 15 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+c.
 
-<sup>1</sup>
+al di fuori di un ciclo di formazione regolamentato, se
+1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
+2. di tale esperienza professionale ha svolto almeno tre anni nel campo
+dell’aiuto costruttore di modelli e stampi CFP;
+3. rende verosimile il possesso dei requisiti per l’esame finale (art. 15).
 
-L’esame finale della procedura di qualificazione valuta i campi di qualificazione sotto elencati nel seguente modo:
+Art. 14
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 8 a 12 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Oggetto
 
-<sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
+Nelle procedure di qualificazione si deve dimostrare di aver acquisito le competenze
+operative di cui all’articolo 3 capoverso 3.
+Art. 15
 
-###### Art. 16 Superamento dell’esame finale, calcolo e ponderazione delle note
+Durata e svolgimento della procedura di qualificazione con esame
+finale
 
-<sup>1</sup>
+1 L’esame finale della procedura di qualificazione valuta i campi di qualificazione
 
-La procedura di qualificazione con esame finale è superata se:
+sotto elencati nel seguente modo:
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+15
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
+6
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto di tutte le note semestrali relative all’insegnamento professionale.
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
 
-<sup>4</sup>
+Formazione professionale di base Aiuto costruttrice/Aiuto costruttore
+di modelli e stampi con CFP. O della SEFRI
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+412.101.221.24
 
-- a. lavoro pratico: 60 per cento;
-- b. cultura generale: 20 per cento;
-- c. nota relativa all’insegnamento professionale: 20 per cento.
+a.
 
-###### Art. 17 Ripetizioni
+«lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 8 a
+12 ore. L’esame ha luogo verso la fine della formazione professionale di
+base. La persona in formazione deve dimostrare di essere in grado di eseguire le attività richieste in modo professionalmente corretto e adeguato alle
+necessità e alla situazione. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e dei corsi interaziendali;
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+b.
 
-<sup>2</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota relativa all’insegnamento professionale fanno stato solo le nuove note.
+«cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del
+27 aprile 200616 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-###### Art. 18 Caso particolare
+2 Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota relativa all’insegnamento professionale.
+d’esame.
+Art. 16
 
-<sup>2</sup>
+Superamento dell’esame finale, calcolo e ponderazione delle note
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+1 La procedura di qualificazione con esame finale è superata se:
 
-- a. lavoro pratico: 80 per cento;
-- b. cultura generale: 20 per cento.
+a.
 
-# Sezione 9: Attestazioni e titolo
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore; e
 
-###### Art. 19
+b.
 
-<sup>1</sup> Chi ha superato una procedura di qualificazione consegue il certificato federale di formazione pratica (CFP).
+la nota complessiva raggiunge o supera il 4.
 
-<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi del titolo legalmente protetto di «aiuto costruttrice di modelli e stampi CFP»/«aiuto costruttore di modelli e stampi CFP».
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
 
-<sup>3</sup>
+ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
 
-Se il certificato federale di formazione pratica è stato conseguito mediante procedura di qualificazione con esame finale, nel certificato delle note sono riportate:
+punto o al mezzo punto delle quattro note semestrali relative all’insegnamento
+professionale.17
+4 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 18 capoverso 1, la nota relativa all’insegnamento professionale.
+a.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità
+lavoro pratico: 60 per cento;
 
-###### Art. 20
+b.
 
-<sup>1</sup>
+cultura generale: 20 per cento;
 
-La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente composizione:
+c.
 
-- a. da quattro a sei rappresentanti dell’associazione SWISS FORM;
-- b. un rappresentante dei docenti di materie professionali;
-- c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+nota relativa all’insegnamento professionale: 20 per cento.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+Art. 17
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^7] sulle commissioni. Essa si autocostituisce.
+Ripetizioni
 
-<sup>4</sup>
+1 La
 
-La Commissione ha i seguenti compiti:
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 7 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Gli adeguamenti devono essere approvati dai rappresentanti della Confederazione e dei Cantoni e convalidati dalla SEFRI;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze operative di cui all’articolo 3.
+2 Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professio-
 
-# Sezione 11: Disposizioni finali
+nale, resta valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il
 
-###### Art. 21 Entrata in vigore
+16
+17
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2010.
+RS 412.101.241
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
 
-<sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 13–19) entrano in vigore il 1° gennaio 2012.
+7
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 822.115
-[^5]: RS 412.101.241
-[^6]: RS 412.101.241
-[^7]: RS 172.31
+412.101.221.24
+
+Istruzione professionale
+
+calcolo della nota relativa all’insegnamento professionale fanno stato solo le nuove
+note.
+Art. 18
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
+
+a.
+
+lavoro pratico: 80 per cento;
+
+b.
+
+cultura generale: 20 per cento.
+
+Sezione 9: Attestazioni e titolo
+Art. 19
+1 Chi ha superato una procedura di qualificazione consegue il certificato federale di
+
+formazione pratica (CFP).
+2 Il certificato federale di formazione pratica conferisce al titolare il diritto di avva-
+
+lersi del titolo legalmente protetto di «aiuto costruttrice di modelli e stampi
+CFP»/«aiuto costruttore di modelli e stampi CFP».18
+3 Se il certificato federale di formazione pratica è stato conseguito mediante proce-
+
+dura di qualificazione con esame finale, nel certificato delle note sono riportate:
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 18 capoverso 1, la nota relativa all’insegnamento professionale.
+
+Sezione 10:
+Commissione svizzera per lo sviluppo professionale e la qualità
+Art. 20
+1 La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguente
+
+composizione:
+
+18
+
+8
+
+a.
+
+da quattro a sei rappresentanti dell’associazione SWISS FORM;
+
+b.
+
+un rappresentante dei docenti di materie professionali;
+
+c.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+
+Formazione professionale di base Aiuto costruttrice/Aiuto costruttore
+di modelli e stampi con CFP. O della SEFRI
+
+412.101.221.24
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno
+
+199619 sulle commissioni. Essa si autocostituisce.
+4 La Commissione svolge in particolare i seguenti compiti:
+
+a.
+
+verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto
+di eventuali nuovi aspetti organizzativi della formazione professionale di
+base;
+
+b.
+
+chiede alla competente organizzazione del mondo del lavoro di presentare
+alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
+
+c.
+
+chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di
+formazione, qualora gli sviluppi osservati lo rendano necessario;
+
+d.
+
+esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+
+e.
+
+esprime un parere riguardo agli strumenti per la promozione della qualità
+della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.20
+
+Sezione 11: Disposizioni finali
+Art. 21
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2010.
+2 Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo
+
+(art. 13–19) entrano in vigore il 1° gennaio 2012.
+
+19
+20
+
+RS 172.31
+Nuovo testo giusta il n. I dell’O della SEFRI del 22 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 1003).
+
+9
+
+412.101.221.24
+
+10
+
+Istruzione professionale
