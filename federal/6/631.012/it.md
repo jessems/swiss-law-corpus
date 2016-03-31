@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160301-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° marzo 2016)
+del 4 aprile 2007 (Stato 1° aprile 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -671,26 +671,15 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 1301]
 [RU 1996 2122, 1997 1476, 1999 1068]
 
-631.012
-
 O sulle agevolazioni doganali
 
+631.012
 Allegato 115
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
-Voce di tariffa16 Designazione della merce
 
 15
-
-16
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
 
 Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD dei 30
@@ -736,8 +725,8 @@ del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 20
 del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641), del 25 giu. 2015
 (RU 2015 2257), del 19 ago. 2015 (RU 2015 2945), del 24 set. 2015 (RU 2015 3757), del
 23 ott. 2015 (RU 2015 4247), del 20 nov. 2015 (RU 2015 4931) , 22 dic. 2015 (RU 2016
-35) e del 17 feb. 2016, in vigore dal 1° mar. 2016 (RU 2016 595).
-RS 632.10 all.
+35), del 17 feb. 2016 (RU 2016 595) e del 16 mar. 2016, in vigore dal 1° mar. 2016 (RU
+2016 953).
 
 11
 
@@ -1256,19 +1245,22 @@ residui per il foraggiamento
 per la fabbricazione di
 derrate alimentari, con
 residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il
+per la fabbricazione
+di derrate alimentari,
+con residui per il
 foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1359,13 +1351,13 @@ esente
 
 1.50
 
-5.50
+7.––
 
-5.50
+7.––
 
-7.50
+8.––
 
-5.50
+7.––
 
 20.—
 20.—
@@ -1502,8 +1494,6 @@ Ordinamento generale delle dogane
 Designazione della merce
 
 1104 22 20 – – di avena
-.
-
 22 20 – – di avena
 
 22 20 – – avena per farina, mondata,
@@ -1543,9 +1533,10 @@ peso lordo
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 per la fabbricazione di
 prodotti finiti di avena
 per l’alimentazione
@@ -1591,15 +1582,16 @@ per l’alimentazione
 umana, ma non per la
 sgrassatura parziale
 
-8.80
+10.—
+
+10.—
 
 10.—
 ––.20
 
 10.—
-12. —
+12.60
 
-10.—
 10.—
 10.—
 26.13
@@ -2955,7 +2947,7 @@ Grani di cereali, frantumati e preparati
 Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
-che beneficiano di agevolazioni secondo l’ordinanza del 25 giugno 199517
+che beneficiano di agevolazioni secondo l’ordinanza del 25 giugno 199516
 sulle aliquote di dazio per le merci nel
 traffico con gli Stati con cui esistono
 accordi di libero scambio: fr. 4.80.
@@ -2999,7 +2991,7 @@ Polpe
 99 96
 2005.
 
-17
+16
 
 Impiego
 
@@ -4447,7 +4439,7 @@ Allegato 2
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [18]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [17]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -4462,7 +4454,7 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-18
+17
 
 Inserire lo scopo d’impiego per il quale la merce è stata tassata.
 
