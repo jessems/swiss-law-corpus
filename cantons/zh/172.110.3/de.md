@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/134116/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/134119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "pdf"
 ---
@@ -15,31 +15,34 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 Organisationsverordnung
 der Finanzdirektion (OV FD)
-(vom 15. Oktober 2014)1
+(vom 8. Dezember 2015)1
 Die Finanzdirektion,
-gestützt auf § 60 Abs. 1 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung (VOG RR) vom 18. Juli
-20073,
+gestützt auf § 40 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (OG RR) vom 6. Juni 20053
+und § 60 Abs. 1 der Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung (VOG RR) vom 18. Juli 20074,
 verfügt:
 
-1. Teil: Allgemeines
-§ 1. Diese Verordnung bezweckt die Regelung der Grundsätze Ziel und Zweck
-der Organisation und der Geschäftsordnung der Finanzdirektion.
-§ 2. 1 Diese Verordnung gilt für die Finanzdirektion (FD).
-Geltungsbereich
-2 Für die KANTAG Liegenschaften AG (KANTAG) gilt sie direkt,
-wo dies ausdrücklich erwähnt ist, und subsidiär, soweit dies mit deren
-Funktionen und Aufgaben gemäss RRB Nr. 892/1998 und Nr. 1991/
-1998 sowie den Statuten und Reglementen der KANTAG vereinbar ist.
+1. Teil: Organisation
+A. Gliederung
+§ 1. Die Finanzdirektion (FD) besteht aus der Direktionsvorste- Gliederung
+herin oder dem Direktionsvorsteher und den ihr oder ihm unmittelbar
+beigeordneten Mitarbeitenden sowie den folgenden Verwaltungseinheiten:
+a. Generalsekretariat (GS),
+b. Finanzverwaltung (FV),
+c. Amt für Tresorerie (AFT),
+d. Steueramt (STA),
+e. Personalamt (PA),
+f. KITT-Geschäftsstelle (KITT-GS),
+g. Kantonale Drucksachen- und Materialzentrale (KDMZ).
 
-2. Teil: Organisation
-A. Gliederung und Aufgaben
-§ 3. Die Direktion gliedert sich in folgende Verwaltungseinheiten: Gliederung
-a. Generalsekretariat,
-b. Verwaltungseinheiten gemäss Anhang 2 VOG RR.
-§ 4. Die Finanzdirektion ist zuständig für die Erfüllung der Auf- Aufgaben
-gaben gemäss Anhang 1 Kapitel C VOG RR.
+B. Direktionsvorsteherin oder Direktionsvorsteher
+§ 2. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Aufgaben
+trägt die oberste Verantwortung für die Führung und Steuerung der
+Direktion und deren Aufgabenerfüllung.
+2 Sie oder er
+a. stellt die Umsetzung der Legislaturziele des Regierungsrates in der
+Direktion sicher,
 
-1. 1. 15 - 87
+1. 4. 16 - 92
 
 1
 
@@ -47,44 +50,46 @@ gaben gemäss Anhang 1 Kapitel C VOG RR.
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
-B. Direktionsvorsteherin oder Direktionsvorsteher
-Stellung und
-Aufgaben
-
-§ 5. Die Direktionsvorsteherin oder der Direktionsvorsteher trägt
-die oberste Verantwortung für die Führung und Steuerung der Direktion und deren Aufgabenerfüllung. Sie oder er
-a. stellt die Umsetzung der Legislaturziele des Regierungsrates in der
-Direktion sicher,
 b. legt die Legislaturziele und die ordentliche Aufgaben- und Finanzplanung der Direktion fest,
 c. genehmigt Planungen und Anträge der Verwaltungseinheiten,
-d. weist dem Generalsekretariat und den Verwaltungseinheiten Aufgaben und Kompetenzen zu,
-e. beaufsichtigt das Generalsekretariat und die Verwaltungseinheiten,
+d. weist den Verwaltungseinheiten Aufgaben und Kompetenzen zu,
+e. beaufsichtigt die Verwaltungseinheiten,
 f. gewährleistet die Vollzugs- und Rechtspflegeaufgaben der Direktion,
-g. führt die direkt Unterstellten und legt die Führungsinstrumente
-der Direktion fest.
-
+g. führt die direkt Unterstellten und legt die Führungs- und Controllinginstrumente der Direktion fest.
 Unterstellungen
 
-§ 6. Der Direktionsvorsteherin oder dem Direktionsvorsteher
-sind direkt unterstellt:
-a. die Generalsekretärin oder der Generalsekretär,
-b. die Amtschefinnen oder Amtschefs,
-c. die Geschäftsführerin oder der Geschäftsführer der KANTAG
-(administrativ und bezüglich des Verwaltungsratspräsidiums),
-d. die oder der Kommunikationsbeauftragte,
-e. die Assistentin oder der Assistent der Direktionsvorsteherin oder
-des Direktionsvorstehers (Vorzimmer),
-f. weitere Personen gemäss Weisung der Direktionsvorsteherin oder
-des Direktionsvorstehers.
+§ 3. Der Direktionsvorsteherin oder dem Direktionsvorsteher
+direkt unterstellt sind:
+a. die ihr oder ihm unmittelbar beigeordneten Mitarbeitenden gemäss
+§§ 4–6,
+b. die Leiterinnen und Leiter der Verwaltungseinheiten gemäss §§ 9
+und 10 (Amtschefinnen und Amtschefs sowie Generalsekretärin
+oder Generalsekretär).
 
-C. Generalsekretariat
-Aufgaben
+Assistentin
+oder Assistent
+im Vorzimmer
 
-§ 7. 1 Das Generalsekretariat ist allgemeine Stabsstelle und Dienstleistungszentrum der Direktion.
-2 Das Generalsekretariat
-a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher in ihren bzw. seinen Aufgaben,
-b. führt eine Geschäftskontrolle über die Direktionsgeschäfte (§ 64
-VOG RR),
+§ 4. Die Assistentin oder der Assistent im Vorzimmer unterstützt
+die Direktionsvorsteherin oder den Direktionsvorsteher in administrativen Belangen einschliesslich der Terminplanung.
+
+Kommunikationsbeauftragte
+oder Kommunikationsbeauftragter
+
+§ 5. 1 Die oder der Kommunikationsbeauftragte ist Ansprechstelle
+in der Direktion für Information und Kommunikation und gewährleistet die Information und Kommunikation innerhalb und ausserhalb der
+Direktion.
+2 Sie oder er erfüllt zu diesem Zweck insbesondere die folgenden
+Aufgaben:
+a. Erarbeitung und Umsetzung der Kommunikationsstrategie,
+b. Beratung und Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers in allen medialen Angelegenheiten, einschliesslich Kommunikationsplanung,
+c. Betreuung der Medien (Medienmitteilungen, Sprachregelungen,
+Medienkonferenzen und Mediengespräche, Erstellung eines Pressespiegels),
+d. Verfassen, Koordinieren und Redigieren von Referaten, Grussworten, Artikeln sowie anderen Beiträgen, jeweils in Absprache mit
+den Verwaltungseinheiten,
+e. direktionsinterne Kommunikation,
+f. Gestaltung und Aktualisierung der Internet- und Intranetseite der
+Direktion,
 
 2
 
@@ -92,33 +97,43 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
-c. unterstützt und begleitet die Verwaltungseinheiten bei den von diesen zu erfüllenden Aufgaben der Direktion und bringt dabei insbesondere die Sicht der Direktion ein,
-d. ist Ansprechstelle in der Direktion für Rechtsfragen (ohne Personalrecht), Direktionscontrolling (ohne Personalbelange), Direktionslogistik sowie für grundsätzliche Fragen aus dem Zuständigkeitsbereich der Direktion,
-e. vertritt die Direktion in den Koordinationsorganen der Direktionen nach §§ 68 ff. VOG RR, in Verwaltungsräten, Stiftungen, Kommissionen, Arbeitsgruppen, soweit die Vertretung nicht durch die
-Direktionsvorsteherin oder den Direktionsvorsteher oder Mitarbeitende einer Verwaltungseinheit wahrgenommen wird,
-f. führt das Verfahren und bereitet die Entscheide bei Aufsichtsbeschwerden, Rekursen und anderen an die Direktion gerichteten
-Rechtsmitteln zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers vor,
-g. ist zuständig für die Aufgaben gemäss Anhang 1 dieser Verordnung
-und erfüllt andere Aufgaben der Direktion, soweit sie keiner Verwaltungseinheit zugewiesen sind.
-§ 8. 1 Die Generalsekretärin oder der Generalsekretär legt die Organisation
-Organisation des Generalsekretariates in schriftlicher Form fest.
-2 Als Ausnahmen gemäss § 62 Abs. 2 VOG RR sind die folgenden
-Themen und Aufgaben nicht dem Generalsekretariat, sondern folgenden Verwaltungseinheiten zugewiesen:
-a. Personal (die FD betreffend): Personalamt,
-b. Information und Kommunikation: Kommunikationsbeauftragte oder
-Kommunikationsbeauftragter.
-3 Die Finanzverwaltung betreut die Finanzen des Kantons, die Direktionscontrollerin oder der Direktionscontroller jene der Direktion.
-4 Das Kantonale IT-Team (KITT) übernimmt Aufgaben im Bereich
-der Informatik für den Kanton, die oder der Informatikverantwortliche die Führung der Informatik in der Direktion. Der Betrieb der
-Informatik erfolgt durch das Kantonale Steueramt.
-§ 9. 1 Die Generalsekretärin oder der Generalsekretär unter- Generalstützt die Direktionsvorsteherin oder den Direktionsvorsteher in ihren sekretärin oder
-bzw. seinen Aufgaben, leitet das Generalsekretariat und koordiniert Generalsekretär
-Stellung und
-die direktionsinterne sowie die direktionsübergreifende Zusammen- a.
-Aufgaben
-arbeit.
+g. Organisation von internen und externen Anlässen mit Kommunikationsbezug,
+h. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
+direktionsinternen Projekten und Arbeitsgruppen.
+§ 6. 1 Die oder der Compliancebeauftragte unterstützt die Direk- Compliancetionen und die Staatskanzlei in ihren Bemühungen zur Compliance beauftragte oder
+Complianceund koordiniert diese.
+beauftragter
+2 Sie oder er erfüllt zu diesem Zweck insbesondere die folgenden
+Aufgaben:
+a. Erarbeitung von Weisungen und Reglementen oder Unterstützung
+der Direktionen und der Staatskanzlei bei deren Erarbeitung,
+b. Hinwirkung auf die Erarbeitung von Compliance-Prozessen und
+Entwicklung entsprechender Massnahmen,
+c. Durchführung interner Schulungen,
+d. Beantwortung von Anfragen.
 
-1. 1. 15 - 87
+C. Verwaltungseinheiten
+§ 7. Die Verwaltungseinheiten
+Aufgaben
+a. erfüllen die Aufgaben, die ihnen durch das übergeordnete Recht, a. Verwaltungsim
+durch den Anhang zu dieser Verordnung oder durch schriftliche einheiten
+Allgemeinen
+Weisung der Direktionsvorsteherin oder des Direktionsvorstehers
+zugewiesen sind,
+b. erledigen Aufträge der Direktionsvorsteherin oder des Direktionsvorstehers,
+c. wirken bei der Vorbereitung von sie betreffenden Regierungsgeschäften mit,
+d. wirken bei Gesetzgebungsvorhaben und anderen Projekten mit
+oder leiten solche.
+§ 8. 1 Das Generalsekretariat erfüllt die Aufgaben einer Verwal- b. Generalsekretariat
+tungseinheit gemäss § 7.
+im Besonderen
+2 Es ist zudem allgemeine Stabsstelle und Dienstleistungszentrum
+der Direktion und
+a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei ihren oder seinen Aufgaben,
+b. führt eine Geschäftskontrolle über die Direktionsgeschäfte,
+c. unterstützt und begleitet die Verwaltungseinheiten bei ihren Aufgaben und bringt dabei insbesondere die Sicht der Direktion ein,
+
+1. 4. 16 - 92
 
 3
 
@@ -126,105 +141,23 @@ arbeit.
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
-2 Sie oder er vertritt die Direktionsvorsteherin oder den Direktionsvorsteher auf deren oder dessen konkrete Ermächtigung hin innerhalb
-der Direktion und ist insoweit gegenüber den Verwaltungseinheiten
-weisungsbefugt.
-3 Die Generalsekretärin oder der Generalsekretär hat insbesondere folgende Aufgaben wahrzunehmen:
-a. Planung der Aufgaben und Steuerung der Aufgabenerfüllung des
-Generalsekretariates,
-b. Geschäftszuteilung sowie Geschäfts- und Fristenkontrolle für die
-Direktionsgeschäfte,
-c. Personalführung im Generalsekretariat,
-d. Regelung der organisatorischen Belange und Festlegung von Prozessen in der Direktion, in Absprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher,
-e. Qualitätsmanagement für das Generalsekretariat,
-f. Koordination der Zusammenarbeit unter den Verwaltungseinheiten der Direktion sowie mit den anderen Direktionen und der
-Staatskanzlei,
-g. Stellvertretung der oder des Kommunikationsbeauftragten während
-deren bzw. dessen Abwesenheiten,
-h. Aufgaben gemäss Weisung der Direktionsvorsteherin oder des
-Direktionsvorstehers.
+d. ist Ansprechstelle in der Direktion für Rechtsfragen (ausserhalb
+der Zuständigkeitsbereiche der anderen Verwaltungseinheiten),
+Direktionscontrolling (ohne Personalbelange) und Direktionslogistik sowie für grundsätzliche Fragen aus dem Zuständigkeitsbereich
+der Direktion,
+e. vertritt die Direktion in den Koordinationsorganen der Direktionen gemäss §§ 68 ff. VOG RR sowie in Organen juristischer Personen, Kommissionen und Arbeitsgruppen, soweit die Vertretung
+nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher
+wahrgenommen wird oder einer anderen Verwaltungseinheit übertragen wird,
+f. erfüllt Aufgaben der Direktion, die keiner anderen Verwaltungseinheit zugewiesen sind.
+3 Die Aufgabenbereiche Personal sowie Information und Kommunikation sind als Ausnahmen gemäss § 62 Abs. 2 VOG RR dem Personalamt beziehungsweise der oder dem Kommunikationsbeauftragten
+statt dem Generalsekretariat zugewiesen.
+Leitung
+a. Verwaltungseinheiten im
+Allgemeinen
 
-b. Unterstellungen
-
-§ 10. 1 Der Generalsekretärin oder dem Generalsekretär sind
-unterstellt:
-a. die stellvertretende Generalsekretärin oder der stellvertretende
-Generalsekretär,
-b. die Direktionscontrollerin oder der Direktionscontroller,
-c. die oder der Informatikverantwortliche der Direktion,
-d. das KITT-Mitglied der Direktion,
-e. die Juristinnen und Juristen des Generalsekretariates,
-f. die Leiterin oder der Leiter des Lotteriefonds sowie die wissenschaftliche Mitarbeiterin oder der wissenschaftliche Mitarbeiter
-des Lotteriefonds,
-g. die Adjunktin oder der Adjunkt des Generalsekretariates,
-h. die Verwaltungsassistentinnen und Verwaltungsassistenten des
-Generalsekretariates.
-2 Die Aufgaben für die Unterstellten werden schriftlich festgehalten
-(vgl. auch § 2 der Vollzugsverordnung zum Personalgesetz [VVO PG]
-vom 19. Mai 19994).
-
-4
-
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-172.110.3
-
-§ 11. Die Generalsekretärin oder der Generalsekretär bestimmt c. Stellim Einvernehmen mit der Direktionsvorsteherin oder dem Direktions- vertretung
-vorsteher die Stellvertretung.
-
-D. Kommunikationsbeauftragte oder Kommunikationsbeauftragter
-§ 12. 1 Die oder der Kommunikationsbeauftragte ist Ansprech- Zuständigkeit
-stelle in der Direktion für Information und Kommunikation (§ 62 und Aufgaben
-Abs. 1 lit. g und Abs. 2 VOG RR).
-2 Sie oder er gewährleistet die Information und Kommunikation
-innerhalb und ausserhalb der Direktion und erfüllt insbesondere folgende Aufgaben:
-a. Erarbeitung und Umsetzung der Kommunikationsstrategie,
-b. Beratung und Unterstützung der Direktionsvorsteherin oder des
-Direktionsvorstehers in allen medialen Angelegenheiten, einschliesslich Kommunikationsplanung,
-c. Betreuung der Medien (Medienmitteilungen, Sprachregelungen,
-Medienkonferenzen und Mediengespräche, Erstellung eines Pressespiegels),
-d. Verfassen, Koordinieren und Redigieren von Referaten, Grussworten, Artikeln sowie anderen Beiträgen, jeweils in Absprache
-mit den Verwaltungseinheiten,
-e. direktionsinterne Kommunikation,
-f. Gestaltung und Aktualisierung der Internet- und Intranetseite der
-Direktion,
-g. Organisation von internen und externen Anlässen mit Kommunikationsbezug (Medienkonferenzen usw.),
-h. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
-direktionsinternen Projekten und Arbeitsgruppen.
-3 Die Aufgaben der oder des Kommunikationsbeauftragten werden
-durch die Generalsekretärin oder den Generalsekretär und bei deren
-oder dessen Abwesenheiten, durch die stellvertretende Generalsekretärin oder den stellvertretenden Generalsekretär wahrgenommen.
-
-E. Verwaltungseinheiten
-§ 13. 1 Die Verwaltungseinheiten
-Zuständigkeit
-a. bearbeiten die ihnen von der Rechtsordnung zugewiesenen Aufgabenbereiche,
-
-1. 1. 15 - 87
-
-5
-
-172.110.3
-
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-b. erledigen Aufträge der Direktionsvorsteherin oder des Direktionsvorstehers,
-c. wirken bei der Vorbereitung von sie betreffenden Regierungsgeschäften mit,
-d. wirken bei Gesetzgebungsvorhaben und anderen Projekten mit
-oder leiten solche.
-2 Die Zuständigkeitsbereiche der Finanzdirektion nach Anhang 1
-Kapitel C VOG RR werden gemäss Anhang 1 dieser Verordnung den
-einzelnen Verwaltungseinheiten zugewiesen.
-3 Weitere Aufgabenbereiche werden durch schriftliche Weisung der
-Direktionsvorsteherin oder des Direktionsvorstehers den einzelnen
-Verwaltungseinheiten zugewiesen.
-Aufgaben
-
-Organisationsregelungen
-
-§ 14. Die Amtschefin oder der Amtschef trägt die Verantwortung
-für die Führung, Steuerung und Aufgabenerfüllung in ihrer bzw. seiner
-Verwaltungseinheit. Es werden insbesondere folgende Aufgaben wahrgenommen:
+§ 9. 1 Die Leiterin oder der Leiter der Verwaltungseinheit trägt
+die Verantwortung für die Führung, Steuerung und Aufgabenerfüllung
+in ihrer oder seiner Verwaltungseinheit. Sie oder er erfüllt insbesondere die folgenden Aufgaben:
 a. Umsetzung der Legislaturziele des Regierungsrates und der Direktion in der Verwaltungseinheit,
 b. Planung der Aufgaben und Steuerung der Aufgabenerfüllung der
 Verwaltungseinheit,
@@ -236,59 +169,133 @@ Direktionsvorstehers,
 g. Zusammenarbeit innerhalb und ausserhalb der Verwaltung, sofern
 diese nicht in die Zuständigkeit der Direktion fällt,
 h. Repräsentationsaufgaben.
-a.
-b.
-c.
-d.
-e.
-f.
-6
 
-§ 15. 1 Die Amtschefin oder der Amtschef
-regelt die Gliederung und Organisation der Verwaltungseinheit,
-regelt Unterstellungsverhältnisse und Stellvertretungen,
-definiert Aufgaben der Gliederungseinheiten und der Direktunterstellten,
-regelt die Kompetenzen (Entscheidbefugnisse, Ausgabenkompetenzen, Zeichnungsbefugnisse usw.),
-bezeichnet Ansprechpersonen für die Zusammenarbeit mit dem
-Generalsekretariat, andern Verwaltungseinheiten und Dritten,
-legt die Information und Kommunikation fest,
+b. Generalsekretariat
+im Besonderen
+
+§ 10. 1 Die Generalsekretärin oder der Generalsekretär erfüllt
+mit Bezug auf das Generalsekretariat die Aufgaben der Leiterin oder
+des Leiters einer Verwaltungseinheit gemäss § 9.
+
+4
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
-g. trifft die nach den massgebenden Erlassen erforderlichen Regelungen für die Verwaltungseinheit.
-2 Die Regelung dieser organisatorischen Belange erfolgt in schriftlicher Form.
+2 Darüber hinaus erfüllt sie oder er insbesondere die folgenden Aufgaben:
+a. Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers bei ihren oder seinen Aufgaben,
+b. Geschäftszuteilung sowie Geschäfts- und Fristenkontrolle für die
+Direktionsgeschäfte,
+c. Führung eines Multiprojektmanagements (MPM), das einen Überblick über die wichtigsten Projekte in der Direktion ermöglicht,
+d. Regelung des Zugriffs auf die Datenbanken des Regierungsrates
+und der Direktion, soweit dieser nicht durch Regierungsratsbeschluss
+geregelt ist,
+e. Regelung der organisatorischen Belange und Festlegung von Prozessen in der Direktion, in Absprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher,
+f. Koordination der Zusammenarbeit unter den Verwaltungseinheiten
+der Direktion sowie mit den anderen Direktionen und der Staatskanzlei.
+3 Die Generalsekretärin oder der Generalsekretär vertritt die Direktionsvorsteherin oder den Direktionsvorsteher innerhalb der Direktion
+und ist insoweit gegenüber den anderen Verwaltungseinheiten weisungsberechtigt. Auf besondere Ermächtigung hin oder bei Dringlichkeit
+vertritt sie oder er die Direktionsvorsteherin oder den Direktionsvorsteher auch ausserhalb der Direktion und beim Beschluss über Ausgaben.
 
-3. Teil: Kompetenzen
-§ 16. 1 Die Generalsekretärin oder der Generalsekretär bzw. die ErstAmtschefin oder der Amtschef entscheiden in eigenem Namen, soweit instanzlicher
-Entscheid
-Rechtsordnung oder diese Verordnung dies vorsehen.
-2 Bei Praxisänderungen sowie bei Gegenständen von grundsätzlicher,
-präjudizieller oder besonderer politischer Bedeutung ist in jedem Fall
-vorgängig Rücksprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher zu nehmen.
-3 Abs. 2 gilt nicht für Praxisänderungen oder Praxisfestlegungen im
-steuerlichen Bereich. Eine Rücksprache mit der Direktionsvorsteherin
-oder dem Direktionsvorsteher ist lediglich bei besonderer politischer
-Bedeutung erforderlich.
-§ 17. 1 Die Generalsekretärin oder der Generalsekretär bzw. die Allgemeine
-Amtschefin oder der Amtschef legt der Direktionsvorsteherin oder genehmigungsdem Direktionsvorsteher folgende Geschäfte zur Genehmigung vor: pflichtige
-Geschäfte
-a. Planung und Zielfestlegungen,
-b. Projekte von besonderer politischer Bedeutung, Projekte mit erheblichen organisatorischen, personellen oder finanziellen Auswirkungen sowie Projekte mit erheblichem Aufwand,
-c. Individuelle Lohnerhöhungen, welche die zur Verfügung stehende
-Lohnsumme überschreiten,
-d. Organisatorische Regelungen gemäss § 9 und § 15 Abs. 1 lit. a–d
-dieser Verordnung.
-2 Über Projektschritte, Zielerreichungen und den Vollzug von Aufgaben wird die Direktionsvorsteherin oder der Direktionsvorsteher
-regelmässig informiert.
-§ 18. 1 Die Generalsekretärin oder der Generalsekretär bzw. die Personelles
-Amtschefin oder der Amtschef legt der Direktionsvorsteherin oder
-dem Direktionsvorsteher folgende Personalgeschäfte zur Genehmigung vor:
-a. Stellenpläne,
-b. Dienstreisen ins Ausland,
-c. Dienstwohnungen,
-1. 1. 15 - 87
+§ 11. 1 Die Leiterin oder der Leiter erlässt ein Organisationsreg- Organisationslement für seine oder ihre Verwaltungseinheit und legt darin insbeson- reglemente
+dere fest:
+a. die Gliederung und Organisation der Verwaltungseinheit,
+b. die Unterstellungsverhältnisse,
+c. die Aufgaben der Gliederungseinheiten und der Direktunterstellten,
+d. die Kompetenzen der leitenden Mitarbeitenden (Entscheidbefugnisse, Ausgabenkompetenzen, Zeichnungsbefugnisse usw.),
+e. die Stellvertretung für sich selbst und die Direktunterstellten,
+f. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen,
+g. die nach dem übergeordneten Recht, insbesondere nach der Gesetzgebung über die Information und den Datenschutz, erforderlichen
+Regelungen für die Verwaltungseinheit.
+
+1. 4. 16 - 92
+
+5
+
+172.110.3
+
+Organisationsverordnung der Finanzdirektion (OV FD)
+
+2 Das Organisationsreglement des Steueramtes beschränkt sich auf
+diejenigen Regelungen, die nicht bereits in der Verordnung über die
+Organisation des kantonalen Steueramtes vom 17. Dezember 20086 enthalten sind.
+3 Die Leiterin oder der Leiter der Verwaltungseinheit übermittelt
+das Organisationsreglement und seine Änderungen spätestens vier
+Wochen vor ihrem Inkrafttreten der Generalsekretärin oder dem Generalsekretär zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers. Diese oder dieser kann jederzeit Änderungen verlangen.
+4 Die Leiterin oder der Leiter macht das Organisationsreglement
+und seine Änderungen den Mitarbeitenden der Verwaltungseinheit in
+geeigneter Form bekannt.
+
+2. Teil: Kompetenzen
+Entscheide
+a. als erste
+Instanz
+
+§ 12. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
+entscheidet erstinstanzlich namens der Direktion.
+2 Sie oder er kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten Aufgabenbereichen namens der Direktion zu entscheiden.
+3 Die Verwaltungseinheiten entscheiden erstinstanzlich in eigenem
+Namen in den Zuständigkeitsbereichen gemäss dem Anhang zu dieser
+Verordnung und in den anderen von der Rechtsordnung vorgesehenen
+Fällen.
+
+b. als Rechtsmittelinstanz
+
+§ 13. 1 Das Generalsekretariat entscheidet über Rekurse und Aufsichtsbeschwerden namens der Direktion.
+2 Das Steueramt erledigt das Inkasso der Gebühren und Kosten.
+Die Entscheide werden dem Steueramt zu diesem Zweck mitgeteilt.
+3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
+Entscheidkompetenz für bestimmte Arten von Geschäften einer anderen Verwaltungseinheit, insbesondere dem Steueramt, übertragen. Entsprechende Regelungen werden im Internet veröffentlicht.
+
+Ausgaben
+a. Befugnisse
+
+§ 14. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
+beschliesst im Rahmen des übergeordneten Rechts über Ausgaben,
+soweit nicht die Verwaltungseinheiten zuständig sind.
+
+6
+
+Organisationsverordnung der Finanzdirektion (OV FD)
+
+172.110.3
+
+2
+
+Die Verwaltungseinheiten beschliessen über:
+a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
+b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
+Fr. 100 000,
+c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 20085 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im
+Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
+3 Diese Ausgabenkompetenzen gelten sinngemäss auch für:
+a. den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere die Vergabe von Aufträgen an Dritte,
+b. die Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens ins Finanzvermögen sowie deren Veräusserung,
+c. den Abschluss von Verträgen, die zu Einnahmen führen.
+4 Das Generalsekretariat entscheidet zudem über:
+a. die Annahme gesetzlicher Erbschaften gemäss § 49 Abs. 1 FCV sowie
+anderer Erbschaften und Zuwendungen gemäss § 49 Abs. 3 FCV
+bis zu einem Nettowert von Fr. 500 000, soweit die Finanzdirektion
+zuständig ist,
+b. die Anerkennung von (nicht versicherten) Staatshaftungsbegehren
+sowie den Abschluss von Vergleichen über solche bis Fr. 20 000.
+§ 15. 1 Ausgaben werden durch Verfügung der zuständigen Stelle b. Bewilligung
+oder durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt.
+2 Die Unterzeichnung des Rechnungsbelegs durch die berechtigte
+Person gilt in den folgenden Fällen als Ausgabenbewilligung:
+a. Ausgaben bis zum Betrag von Fr. 10 000,
+b. Löhne und Sozialleistungen,
+c. Versicherungsprämien,
+d. gesetzlich vorgeschriebene Abgaben und Gebühren,
+e. Rechnungen für Telefon (ohne Installationskosten und Gebührenablösungen) und Frankaturen,
+f. Gebühren und Spesen von Post und Banken,
+g. Strom-, Wasser- und Heizmaterialrechnungen,
+h. Zahlungen aufgrund von Urteilen verwaltungsunabhängiger Gerichtsbehörden,
+i. Kapitalrückzahlungen und Zinszahlungen,
+j. interne Verrechnungen.
+
+1. 4. 16 - 92
 
 7
 
@@ -296,44 +303,42 @@ c. Dienstwohnungen,
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
-d.
-e.
-f.
-g.
+Unterschrift
 
-Öffentliche Ämter von Mitarbeitenden,
-Andere Nebenbeschäftigungen,
-Gesuche um Entbindung vom Amtsgeheimnis,
-Spesenabrechnungen der Amtschefinnen und Amtschefs.
-2 Sie entscheiden in eigenem Namen folgende Personalgeschäfte
-von Mitarbeitenden bis und mit Lohnklasse 16:
-a. Anstellungen, Änderungen beim Beschäftigungsgrad, individuelle
-Lohnerhöhungen, Besoldungen (inkl. Gewährung von Zulagen),
-Funktionswechsel, Versetzungen, Rückstufungen, Auflösungen und
-Kündigungen des Arbeitsverhältnisses,
-b. Abordnungen von Mitarbeitenden,
-c. Annahme von Geschenken.
-3 Die Amtschefin oder der Amtschef informiert die Direktionsvorsteherin oder den Direktionsvorsteher in geeigneter Weise über die
-Abordnungen von Mitarbeitenden.
-4 Geschäfte gemäss Abs. 2 von Mitarbeitenden ab Lohnklasse 17
-und höher werden der Direktionsvorsteherin oder dem Direktionsvorsteher zum Visum vorgelegt. Geschäfte ab Lohnklasse 23 und Geschäfte, welche Mitarbeitende betreffen, die der Amtschefin oder dem
-Amtschef direkt unterstellt sind, werden der Direktionsvorsteherin
-oder dem Direktionsvorsteher zur Genehmigung vorgelegt.
-5 Die Generalsekretärin oder der Generalsekretär bzw. die Amtschefin oder der Amtschef kann für ihre bzw. seine Mitarbeitenden in
-eigener Kompetenz beschliessen:
-a. Spesen,
-b. Dienstaltersgeschenke,
-c. Dienstreisen im Inland,
-d. Ferien und bezahlte Urlaube,
-e. Anordnungen von Mehrzeit und Überzeit.
-Information
+§ 16. 1 Entscheide und Ausgabenbewilligungen werden von derjenigen Person unterzeichnet, die für den Entscheid oder die Ausgabenbewilligung zuständig ist.
+2 Im Übrigen ist die sachverantwortliche Person zur Unterzeichnung von Schriftstücken berechtigt, soweit diese Verordnung und das
+anwendbare Organisationsreglement nichts anderes vorsehen.
+3 Verträge, die zu Verpflichtungen des Kantons führen, werden mit
+Doppelunterschrift unterzeichnet, wobei die linienvorgesetzte Person
+links und die sachverantwortliche Person rechts unterzeichnet.
 
-§ 19. 1 Alle Mitarbeitenden der Direktion informieren umgehend
-ihre Vorgesetzte oder ihren Vorgesetzten über ausserordentliche Vorfälle in ihrem Aufgabenbereich, wenn diese
-a. einen dringenden Handlungs- oder Koordinationsbedarf auslösen
-können,
-b. von besonderer Tragweite oder von politischer Bedeutung sein
-können.
+Personalgeschäfte
+
+§ 17. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
+legt im Rahmen des übergeordneten Rechts fest, über welche Personalgeschäfte die Direktion oder die Verwaltungseinheiten entscheiden
+und inwieweit sie oder er über Personalgeschäfte zu informieren ist.
+2 Das Personalamt unterbreitet der Direktionsvorsteherin oder dem
+Direktionsvorsteher Vorschläge für eine entsprechende Regelung und
+allfällige Anpassungen.
+3 Die Regelung wird im Intranet veröffentlicht.
+
+3. Teil: Zusammenarbeit
+A. Sitzungen
+Geschäftsleitungssitzungen
+
+§ 18. 1 Zur gegenseitigen Information, Koordination und Vernetzung führt die Direktionsvorsteherin oder der Direktionsvorsteher
+regelmässig Geschäftsleitungssitzungen mit den Leiterinnen und Leitern aller Verwaltungseinheiten und der oder dem Kommunikationsbeauftragten durch.
+2 In den Geschäftsleitungssitzungen werden insbesondere die folgenden Inhalte thematisiert:
+a. Führung und Aufgabenerfüllung der Direktion,
+b. Direktionsstrategie in den Querschnittaufgaben,
+c. Schwerpunktthemen, die mehrere Verwaltungseinheiten betreffen,
+d. Geschäftsverwaltung.
+
+Amtsrapporte
+
+§ 19. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion
+führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch. An den Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen
+teil.
 
 8
 
@@ -341,38 +346,35 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
-2 In ihrem Aufgaben- und Entscheidungsbereich nehmen sie vorab
-mit ihren Vorgesetzten Rücksprache, wenn politisch sensible Entscheidungen oder Entscheidungen von besonderer Tragweite anstehen oder
-wenn andere Verwaltungseinheiten von den Entscheidungen wesentlich betroffen sein können.
-3 In den Fällen gemäss Abs. 1 lit. a und b informieren die Vorgesetzten ihrerseits die eigenen Vorgesetzten.
-4 In Fällen von möglicherweise strafbarem oder anderweitigem
-grobem Fehlverhalten ist durch die Vorgesetzten oder aus zwingenden
-Gründen durch die Mitarbeitenden selber unverzüglich die Direktionsvorsteherin oder der Direktionsvorsteher zu informieren.
-5 Die Verwaltungseinheiten oder einzelne Mitarbeitende informieren die Direktionsvorsteherin oder den Direktionsvorsteher über
-wesentliche Verfahren bei der Ombudsstelle.
+2 In den Rapporten werden insbesondere die folgenden Inhalte
+thematisiert:
+a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
+b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Informationsmanagement und Kommunikation,
+c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Zwischenberichte, Personal- und IT-Controlling usw.),
+d. Orientierung über wichtige Projekte, Entwicklungen, besondere
+Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
+Umfeld.
 
-§ 20. 1 Die Generalsekretärin oder der Generalsekretär bzw. die Ausgaben
-Amtschefin oder der Amtschef beschliesst in Vertretung der Finanz- a. Generelles
-direktion über:
-a. neue oder gebundene einmalige Ausgaben im Betrag bis Fr. 500 000,
-b. neue oder gebundene wiederkehrende Ausgaben im Betrag bis jährlich Fr. 100 000,
-c. gebundene wiederkehrende Ausgaben, sofern diese zulasten eines
-der in Anhang 1 der Finanzcontrollingverordnung (FCV) vom
-5. März 20086 aufgeführten Konten des kantonalen Kontenplans zu
-verbuchen sind,
-d. gebundene wiederkehrende Ausgaben, sofern diese im Rahmen
-der in Anhang 2 der FCV aufgeführten Bestimmungen zu verbuchen sind.
-2 Sie entscheiden insbesondere auch in folgenden, innerhalb ihrer
-Finanzkompetenz liegenden Fällen:
-a. Abschluss von Verträgen, die zu Einnahmen führen, bis zu den
-Beträgen gemäss Kompetenzregelung betreffend Ausgaben (§§ 20
-und 21),
-b. Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, bis zu
-den Beträgen gemäss Kompetenzregelung betreffend Ausgaben
-(§§ 20 und 21),
-c. Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens bis zum Betrag von Fr. 500 000 ins Finanzvermögen sowie über deren Veräusserung.
+§ 20. Für den persönlichen und vertraulichen Austausch führt die Chefgespräche
+Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Chefgespräche mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch.
 
-1. 1. 15 - 87
+B. Informationsfluss
+§ 21. 1 Geschäfte werden zwischen der Direktionsvorsteherin oder Übermittlung
+dem Direktionsvorsteher und den Verwaltungseinheiten in beiden von Geschäften
+Richtungen über das Generalsekretariat übermittelt.
+2 Die Übermittlung kann stattdessen direkt erfolgen:
+a. bei besonderer Dringlichkeit,
+b. bei Personalgeschäften.
+§ 22. 1 Anträge an den Regierungsrat sowie Anträge an die Direk- Interne
+tionsvorsteherin oder den Direktionsvorsteher werden vorab den Ver- Stellungnahmen
+waltungseinheiten, die in ihren Zuständigkeitsbereichen gemäss dem
+Anhang zu dieser Verordnung besonders betroffen sind, zur Stellungnahme unterbreitet.
+2 Die Stellungnahmen werden dem Antrag beigelegt.
+§ 23. Die Verantwortlichen der Verwaltungseinheiten für die Quer- Koordination
+schnittaufgaben Finanzen und Controlling, Personal, Informatik und bei QuerschnittKommunikation sorgen für die erforderliche Koordination unter den aufgaben
+Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
+
+1. 4. 16 - 92
 
 9
 
@@ -380,46 +382,43 @@ c. Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
-3 Die Generalsekretärin oder der Generalsekretär entscheidet zudem in folgenden Fällen:
-a. Annahme gesetzlicher Erbschaften gemäss § 49 Abs. 1 FCV sowie
-anderer Erbschaften und Zuwendungen gemäss § 49 Abs. 3 FCV
-bis zu einem Nettowert von Fr. 500 000, soweit die Finanzdirektion
-zuständig ist,
-b. Gutheissung von (nicht versicherten) Staatshaftungsbegehren bis
-zum Betrag von Fr. 20 000, sofern diese nicht aus in Abs. 4 genannten Gründen der Direktionsvorsteherin oder dem Direktionsvorsteher vorzulegen sind.
-4 Eine Ausgabe bedarf unabhängig ihrer Höhe der Zustimmung
-der Direktionsvorsteherin oder des Direktionsvorstehers, wenn sie
-a. einen politisch besonders sensiblen Bereich betrifft,
-b. in der Finanzplanung nicht vorgesehen ist oder von dieser abweicht,
-c. auf deren oder dessen Weisung erfolgte.
-5 Ist die Generalsekretärin oder der Generalsekretär bzw. die Amtschefin oder der Amtschef verhindert, beschliesst die Stellvertretung
-während der Abwesenheit.
+Information
+über Planungen
+und Projekte
 
-b. Einfaches
-Verfahren
+§ 24. 1 Die Leiterin oder der Leiter der Verwaltungseinheit informiert die Direktionsvorsteherin oder den Direktionsvorsteher frühzeitig über die folgenden Geschäfte:
+a. grundlegende Planungen und Zielfestlegungen,
+b. Projekte von besonderer politischer Bedeutung, mit erheblichen
+organisatorischen, personellen oder finanziellen Auswirkungen
+oder mit erheblichem Aufwand.
+2 Über Projektschritte, Zielerreichungen und den Vollzug von Aufgaben wird die Direktionsvorsteherin oder der Direktionsvorsteher
+regelmässig informiert.
 
-§ 21. Die Unterzeichnung des Rechnungsbelegs durch die berechtigte Person gilt in folgenden Fällen als Ausgabenbewilligung:
-a. Ausgaben bis zum Betrag von Fr. 10 000,
-b. Löhne und Sozialleistungen,
-c. Versicherungsprämien,
-d. Gesetzlich vorgeschriebene Abgaben und Gebühren,
-e. Rechnungen für Telefon (ohne Installationskosten und Gebührenablösungen) und Frankaturen,
-f. Gebühren und Spesen von Post und Banken,
-g. Strom-, Wasser- und Heizmaterialrechnungen,
-h. Zahlungen aufgrund von Urteilen verwaltungsunabhängiger Gerichtsbehörden,
-i. Kapitalrückzahlungen und Zinszahlungen,
-j. Interne Verrechnungen.
+Information
+über besondere
+Angelegenheiten
 
-c. Budget
+§ 25. 1 Alle Mitarbeitenden der Direktion informieren umgehend
+ihre Vorgesetzte oder ihren Vorgesetzten über ausserordentliche Vorfälle in ihrem Aufgabenbereich, wenn diese
+a. einen dringenden Handlungs- oder Koordinationsbedarf auslösen
+können,
+b. von besonderer Tragweite oder von politischer Bedeutung sein können.
+2 In ihrem Aufgaben- und Entscheidungsbereich nehmen sie vorab
+mit ihren Vorgesetzten Rücksprache, wenn politisch sensible Entscheidungen oder Entscheidungen von besonderer Tragweite anstehen oder
+wenn andere Verwaltungseinheiten von den Entscheidungen wesentlich betroffen sein können.
+3 Bei Praxisänderungen oder -festlegungen von besonderer politischer Bedeutung sowie bei anderen Angelegenheiten von besonderer politischer Bedeutung ist vorab Rücksprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher zu nehmen.
+4 Über Fälle von möglicherweise strafbarem oder anderweitigem
+grobem Fehlverhalten informieren die Vorgesetzten oder aus zwingenden Gründen die Mitarbeitenden selber unverzüglich die Direktionsvorsteherin oder den Direktionsvorsteher.
 
-§ 22. Es wird auf die anwendbaren Regelungen gemäss Gesetz
-über Controlling und Rechnungslegung (CRG) vom 9. Januar 20065
-verwiesen.
+Gegenseitigkeitsprinzip
 
-d. Delegation
+§ 26. Führungskräfte und Mitarbeitende kommunizieren aktiv
+und holen sich die für ihre Aufgabenerfüllung notwendigen Informationen.
 
-§ 23. 1 Die Delegation von Aufgaben gemäss § 9 oder 14 an Mitarbeitende zur selbstständigen Erledigung erfolgt in Absprache mit
-der Direktionsvorsteherin oder dem Direktionsvorsteher.
+Vier-AugenPrinzip
+
+§ 27. Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder finanziellen Auswirkungen, werden nach dem
+Vier-Augen-Prinzip vorbereitet, soweit keine gleichwertigen allgemeinen Vorkehren bestehen.
 
 10
 
@@ -427,37 +426,39 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
-2 Die Kompetenzen der Generalsekretärin oder des Generalsekretärs bzw. der Amtschefin oder des Amtschefs können mit Zustimmung
-der Direktionsvorsteherin oder des Direktionsvorstehers ganz oder
-teilweise mit Verfügung delegiert werden.
+§ 28. 1 Die zuständige Abteilung des Personalamtes steht den PersonalMitarbeitenden für personalrechtliche Fragen und für die persönliche auskünfte
+Beratung direkt zur Verfügung.
+2 Die Anfragen werden vertraulich behandelt.
 
-§ 24. Verpflichtungen in Form von Verträgen oder Verfügungen e. Doppelsind mit Doppelunterschrift zu unterzeichnen. Die linienvorgesetzte unterschrift
-Person unterzeichnet links, die sachverantwortliche Person rechts.
-§ 25. Ausgaben werden durch Verfügung der zuständigen Stelle f. Form der
-oder durch Freigabe der Rechnungsbelege durch die berechtigte Per- Ausgabenbewilligung
-son bewilligt.
+4. Teil: Aussenkontakte
+§ 29. 1 Die Verwaltungseinheiten äussern sich zu Geschäften und Grundsatz
+Vorkommnissen aus ihrem Zuständigkeitsbereich gemäss dem Anhang
+zu dieser Verordnung, soweit diese Verordnung nichts anderes vorsieht.
+2 Die oder der Kommunikationsbeauftragte kann zur Sicherstellung einer kohärenten Kommunikation Weisungen erteilen.
+§ 30. 1 Zu Geschäften von besonderer Tragweite äussert sich aus- Geschäfte
+schliesslich die Direktionsvorsteherin oder der Direktionsvorsteher von besonderer
+Tragweite
+oder die oder der Kommunikationsbeauftragte.
+2 Als Geschäfte von besonderer Tragweite gelten insbesondere:
+a. Geschäfte, die über das eigene Fachgebiet hinausgehen,
+b. Geschäfte, die eine politische Komponente beinhalten,
+c. Geschäfte, die nicht eingeschätzt werden können (insbesondere
+hinsichtlich ihrer politischen oder fachlichen Bedeutung),
+d. Interviews und grössere Publikationen,
+e. Krisensituationen.
+§ 31. 1 Die Verwaltungseinheiten informieren die Kommunika- Medientionsbeauftragte oder den Kommunikationsbeauftragten unverzüglich anfragen und
+über eingegangene Medienanfragen und anstehende Öffentlichkeits- Öffentlichkeitsarbeiten
+arbeiten.
+2 Die oder der Kommunikationsbeauftragte übernimmt die Beantwortung der Medienanfragen und die Öffentlichkeitsarbeiten in der
+Regel selber. Bei Geschäften ohne besondere Tragweite kann sie oder
+er dies im Einzelfall oder allgemein für bestimmte Fälle der zuständigen Verwaltungseinheit überlassen.
+§ 32. 1 Medienmitteilungen und Medienkonferenzen werden von Medienmitteilungen
+der oder dem Kommunikationsbeauftragten koordiniert.
+und
+2 Sie oder er holt dafür vorab das Einverständnis der Direktions-konferenzen
+vorsteherin oder des Direktionsvorstehers ein und besorgt die Koordination mit der Kommunikationsabteilung des Regierungsrates.
 
-4. Teil: Führung und Zusammenarbeit
-A. Allgemeines
-§ 26. Wichtige Entscheidungen, insbesondere solche mit wesent- Leitlinie
-lichen rechtlichen oder finanziellen Auswirkungen, werden nach dem
-Mehr-Augen-Prinzip vorbereitet.
-
-B. Führungsinstrumente
-§ 27. Die Direktionsvorsteherin oder der Direktionsvorsteher ver- Zielvereineinbart jährlich Ziele und führt Mitarbeitendenbeurteilungen (MAB) barung und
-Mitarbeitendendurch mit den ihr bzw. ihm Direktunterstellten.
-beurteilung
-§ 28. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion Direktionsführt die Direktionsvorsteherin oder der Direktionsvorsteher mit der rapporte
-a. Zweck, Inhalt
-Amtschefin oder dem Amtschef periodische Rapporte durch.
-und Termine
-2 In den Rapporten werden insbesondere folgende Inhalte thematisiert:
-a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
-b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Informationsmanagement und Kommunikation,
-c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht,
-Zwischenberichte, Personal- und IT-Controlling usw.),
-
-1. 1. 15 - 87
+1. 4. 16 - 92
 
 11
 
@@ -465,210 +466,78 @@ Zwischenberichte, Personal- und IT-Controlling usw.),
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
-d. Orientierung über wichtige Projekte, Entwicklungen, besondere
-Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
-Umfeld.
-3 Die Rapporttermine werden in der Rapport-Datenbank bekanntgegeben. Nach Bedarf werden zusätzliche Sitzungen festgelegt oder
-Sitzungen abgesagt.
-b. Teilnehmende
-
-§ 29. 1 An den Rapporten nehmen teil:
-a. die Direktionsvorsteherin oder der Direktionsvorsteher,
-b. die Generalsekretärin oder der Generalsekretär oder bei deren
-oder dessen Abwesenheit die Stellvertretung,
-c. die Amtschefin oder der Amtschef,
-d. weitere Personen nach Bedarf und in Absprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher.
-2 Die Sitzungen werden von der Direktionsvorsteherin oder dem
-Direktionsvorsteher geleitet.
-3 Gesamtrapporte unter Teilnahme aller Amtschefinnen und Amtschefs sowie der Generalsekretärin oder des Generalsekretärs finden
-nach Bedarf statt.
-
-c. Vorbereitung
-und Protokoll
-
-§ 30. 1 Traktandenliste und begleitende Unterlagen werden zwei
-Arbeitstage vor dem Rapport bis 12.00 Uhr durch die Amtschefin oder
-den Amtschef und die Generalsekretärin oder den Generalsekretär in
-die Rapport-Datenbank eingetragen.
-2 Die Generalsekretärin oder der Generalsekretär führt ein Protokoll.
-
-Multiprojektmanagement
-a. Zweck
-
-§ 31. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
-oder nach Absprache die Generalsekretärin oder der Generalsekretär
-führt das Multiprojektmanagement (MPM). Dieses Instrument ermöglicht den Überblick über die wichtigsten Projekte in der Direktion. Die
-Kriterien betreffend die Aufnahme von Projekten sind schriftlich festgelegt.
-2 Sitzungen zum MPM finden jährlich drei- bis viermal statt.
-
-b. Teilnehmende
-
-a.
-b.
-c.
-d.
-
-12
-
-§ 32. 1 Teilnehmende an den Sitzungen zum MPM sind:
-die Generalsekretärin oder der Generalsekretär,
-die Direktionscontrollerin oder der Direktionscontroller,
-die oder der Informatikverantwortliche der Direktion,
-weitere Personen nach Aufgebot der vorsitzenden Person.
-
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-172.110.3
-
-2 Die Generalsekretärin oder der Generalsekretär informiert die
-Direktionsvorsteherin oder den Direktionsvorsteher im Rahmen eines
-Rapportes.
-
-C. Spezifische Führungsvorgaben
-§ 33. 1 Bei Anträgen an den Regierungsrat oder an die Direk- Finanzielle
-tionsvorsteherin oder den Direktionsvorsteher sind jeweils die finan- Führung
-ziellen Auswirkungen zu beschreiben. Dies ist Aufgabe der antragstellenden Verwaltungseinheit.
-2 Vor der Vorlage an den Regierungsrat bzw. die Direktionsvorsteherin oder den Direktionsvorsteher sind diese Anträge zur Antragsbereinigung dem RR-Controlling der Finanzverwaltung vorzulegen.
-3 Bei Geschäften mit grösseren finanziellen Auswirkungen erstellt
-die Finanzverwaltung zuhanden der antragstellenden Verwaltungseinheit einen Mitbericht.
-4 In Zweifelsfällen entscheidet die Generalsekretärin oder der
-Generalsekretär, ob eine Vorlage an die Finanzverwaltung oder das
-RR-Controlling nötig ist oder nicht.
-5 Die Stellungnahme des RR-Controllings oder der Finanzverwaltung wird den Antragsakten beigelegt.
-§ 34. 1 Personalgeschäfte der Finanzdirektion für den Regierungs- Führung von
-rat sind jeweils durch das Vorzimmer der Staatsschreiberin oder dem Personalgeschäften
-Staatsschreiber zur Genehmigung vorzulegen.
-2 Personalgeschäfte innerhalb der Kompetenz der Finanzdirektion
-sind vorgängig dem Chef oder der Chefin des Personalamtes zur Prüfung vorzulegen.
-3 Die Stellungnahme des Personalamtes bzw. der Staatsschreiberin
-oder des Staatsschreibers ist dem Antrag beizulegen.
-§ 35. Anträge an die Direktionsvorsteherin oder den Direktions- Führung von
-vorsteher sowie an den Regierungsrat mit IT-Relevanz sind vorgängig IT-Geschäften
-der oder dem Informatikverantwortlichen der Direktion vorzulegen.
-Deren oder dessen Stellungnahme ist dem Antrag beizulegen.
-§ 36. Anträge an die Direktionsvorsteherin oder den Direktions- Führung von
-vorsteher sowie an den Regierungsrat mit Beschaffungsrelevanz sind Beschaffungsvorgängig der Kantonalen Drucksachen- und Materialzentrale (kdmz) geschäften
-vorzulegen. Deren Stellungnahme ist dem Antrag beizulegen.
-
-1. 1. 15 - 87
-
-13
-
-172.110.3
-
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-5. Teil: Kommunikation
-Interne
 Kommunikation
-a. Grundsatz
+mit dem
+Kantonsrat,
+Parteien,
+Verbänden und
+der BVK
 
-§ 37. Führungskräfte und Mitarbeitende kommunizieren aktiv und
-holen sich die für ihre Aufgabenerfüllung notwendigen Informationen
-(Gegenseitigkeitsprinzip).
+§ 33. Die Kommunikation mit dem Kantonsrat, politischen Parteien, Interessenverbänden und dem Stiftungsrat der BVK Personalvorsorge des Kantons Zürich erfolgt über die Direktionsvorsteherin
+oder den Direktionsvorsteher oder in ihrem oder seinem Auftrag.
 
-b. Dienstweg
+Gesuche um
+Informationszugang
 
-§ 38. 1 Geschäfte werden zwischen den Verwaltungseinheiten und
-der Direktionsvorsteherin oder dem Direktionsvorsteher in beide Richtungen auf dem Dienstweg übermittelt. Letzterer führt grundsätzlich
-über das Generalsekretariat (ohne Personalgeschäfte).
-2 Bei besonderer Dringlichkeit und Wichtigkeit erfolgt die Übermittlung direkt an die Direktionsvorsteherin oder den Direktionsvorsteher.
+§ 34. 1 Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 20072 in ihrem Zuständigkeitsbereich
+gemäss dem Anhang zu dieser Verordnung.
+2 Betrifft ein Gesuch Belange der gesamten Direktion oder die
+Zuständigkeitsbereiche mehrerer Verwaltungseinheiten, wird es vom
+Generalsekretariat behandelt.
+3 Die Verwaltungseinheiten informieren das Generalsekretariat
+jährlich über die von ihnen behandelten Gesuche.
 
-c. Fachdienstweg
+5. Teil: Schlussbestimmungen
+Ausführungsbestimmungen
 
-§ 39. Zusammenarbeit und Informationsübermittlung in den Querschnittaufgaben Finanzen und Controlling, Personal, Informatik und
-Kommunikation erfolgen auf dem Fachdienstweg. Die Fachverantwortlichen sorgen für die erforderliche Informationsverbreitung in
-den Verwaltungseinheiten.
+§ 35. Die Direktionsvorsteherin oder der Direktionsvorsteher kann
+ausführende oder ergänzende Weisungen zu dieser Verordnung erlassen.
 
-d. Personalamt
+Organisationsreglemente
 
-§ 40. 1 Das Personalamt steht sämtlichen Mitarbeitenden für personalrechtliche Fragen sowie für die persönliche Beratung direkt zur
-Verfügung.
-2 Die Anfragen werden vertraulich behandelt.
+§ 36. Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekretärin oder dem Generalsekretär zuhanden
+der Direktionsvorsteherin oder des Direktionsvorstehers bis spätestens 30. September 2016 ein Organisationsreglement gemäss § 11, das
+spätestens auf den 1. Januar 2017 in Kraft gesetzt werden kann.
 
-e. Zugriff auf
-Datenbanken
+Inkrafttreten
 
-§ 41. Die Erteilung der Zugriffsberechtigung auf die Datenbanken des Regierungsrates oder der Direktion wird – soweit sie nicht
-durch Regierungsratsbeschluss geregelt ist – durch die Direktionsvorsteherin oder den Direktionsvorsteher geregelt.
-
-Externe
-Kommunikation
-a. Grundsatz
-
-§ 42. Die Verwaltungseinheiten informieren die Kommunikationsbeauftragte oder den Kommunikationsbeauftragten der Direktion unverzüglich über eingegangene Medienanfragen oder anstehende Öffentlichkeitsarbeiten. Die oder der Kommunikationsbeauftragte kann zur
-Sicherstellung einer kohärenten Kommunikation Weisungen erteilen.
-
-b. Geschäfte
-von besonderer
-Tragweite
-
-§ 43. 1 Zu Geschäften von besonderer Tragweite äussert sich ausschliesslich die Direktionsvorsteherin oder der Direktionsvorsteher
-bzw. die oder der Kommunikationsbeauftragte.
-2 Als Geschäfte von besonderer Tragweite gelten insbesondere:
-a. Geschäfte, welche über das eigene Fachgebiet hinausgehen,
-b. Geschäfte, die eine politische Komponente beinhalten,
-c. Geschäfte, welche nicht eingeschätzt werden können (politische
-oder fachliche Bedeutung),
-
-14
-
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-172.110.3
-
-d. Interviews und grössere Publikationen betreffend,
-e. Krisensituationen.
-3 Die Kommunikation mit dem Kantonsrat und den politischen
-Parteien erfolgt ausschliesslich über die Direktionsvorsteherin oder
-den Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Entsprechende Kontaktnahmen sind an die Direktionsvorsteherin oder den
-Direktionsvorsteher weiterzuleiten.
-§ 44. Medienmitteilungen und Medienkonferenzen werden durch c. Mediendie Kommunikationsbeauftragte oder den Kommunikationsbeauftrag- mitteilungen
-Medienten koordiniert. Sie bzw. er holt die Zustimmung der Direktionsvorste- und
-konferenzen
-herin oder des Direktionsvorstehers ein und koordiniert mit der Kommunikationsabteilung des Regierungsrates.
-§ 45. 1 Die Verwaltungseinheiten behandeln Gesuche um Infor- d. Öffentlichmationszugang gemäss Gesetz über die Information und den Daten- keitsprinzip
-schutz (IDG) vom 12. Februar 20072 in ihrem Aufgabenbereich. Sie
-informieren die IDG-Ansprechperson der Direktion jährlich über die
-behandelten Gesuche.
-2 Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten, ist es der IDG-Ansprechperson der Direktion zu überweisen.
-3 Im Weiteren wird auf die spezialrechtlichen Bestimmungen betreffend Information und Datenschutz verwiesen.
-
-6. Teil: Schlussbestimmung
-§ 46. 1 Diese Verordnung tritt am 1. Januar 2015 in Kraft. Sie Inkrafttreten
-ersetzt alle Weisungen, die Bereiche regeln, die auch in dieser Verordnung geregelt werden.
-2 Die Weisung der Finanzdirektion betreffend Erledigung von Verfahren im Zuständigkeitsbereich der Finanzdirektion vom 1. Januar
-2012 bleibt vorbehalten.
+§ 37. 1 Diese Verordnung tritt am 1. April 2016 in Kraft.
+2 Die Organisationsverordnung der Finanzdirektion vom 15. Oktober 2014 wird auf diesen Zeitpunkt aufgehoben.
 
 1
 
-OS 69, 486; Begründung siehe ABl 2014-10-24.
+OS 71, 44; Begründung siehe ABl 2015-12-24.
 LS 170.4.
-3 LS 172.11.
-4 LS 177.111.
-5 LS 611.
-6 LS 611.2.
+3 LS 172.1.
+4 LS 172.11.
+5 LS 611.2.
+6 LS 631.51.
 2
 
-1. 1. 15 - 87
-
-15
-
-172.110.3
+12
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
-Anhang 1
-Zuständigkeitsbereiche gemäss § 13 OV FD, basierend auf Anhang 1
-Kapitel C VOG RR
+172.110.3
+
+Anhang
+Zuständigkeitsbereiche der Verwaltungseinheiten gemäss § 7 OV FD
 Bereich
 
-Zuständig
+Zuständigkeit
 
+Zuständigkeitsbereiche der Direktion gemäss Anhang 1 VOG RR
 1. Finanz- und Rechnungswesen
-sowie Finanzcontrolling
+
+Finanzcontrolling
 
 Finanzverwaltung
+(direktionsübergreifend
+und direktionsintern)
+Finanzverwaltung
+(direktionsübergreifend)
+Generalsekretariat
+(direktionsintern)
 
 2. Vermögensverwaltung und Tresorerie
 
@@ -678,8 +547,8 @@ Amt für Tresorerie
 
 Steueramt
 
-4. Finanzpolitik einschliesslich Finanz- und
-Lastenausgleich mit Bund und Kantonen
+4. Finanzpolitik einschliesslich Finanz- und Lastenausgleich
+mit Bund und Kantonen
 
 Finanzverwaltung
 
@@ -705,45 +574,60 @@ Personalamt
 
 10. Personalvorsorge
 
-– Koordination zur Stiftung
-BVK: Generalsekretär
-– Personalamt
+Personalamt
 
-11. Zentrale Beschaffung von Drucksachen und Material KDMZ
-12. Querschnittsdienstleistungen in den Bereichen:
+11. Zentrale Beschaffung von Drucksachen und Material
+
+Kantonale Drucksachenund Materialzentrale
+
+12. Querschnittdienstleistungen in den Bereichen:
 – Personalwesen und Personalentwicklung
 – Rechnungswesen
 – Informatik
 
+1. 4. 16 - 92
+
 Personalamt
 Finanzverwaltung
-Kantonales IT-Team,
-KITT (Geschäfte Kanton),
-Informatikverantwortlicher
-Direktion (Führung IT FD),
-Steueramt (Betrieb IT FD)
+KITT-Geschäftsstelle
+(direktionsübergreifend)
+Generalsekretariat
+(direktionsintern
+[Führung]; Betrieb durch
+eine von der Direktionsvorsteherin oder vom
+Direktionsvorsteher
+bestimmte Verwaltungseinheit)
 
-Weitere Zuständigkeitsbereiche der Finanzdirektion
-Erbanfälle
+13
+
+172.110.3
+
+Organisationsverordnung der Finanzdirektion (OV FD)
+
+Bereich
+
+Zuständigkeit
+
+Weitere Zuständigkeitsbereiche der Direktion
+Erbschaften und Zuwendungen Dritter
 
 Generalsekretariat
 
-Sicherstellung von Staatsbeiträgen, Erlass von Darlehen
+Sicherstellung von Staatsbeiträgen und Erlass von Darlehen
 
 Generalsekretariat
 
-Aufsichtsbeschwerden
+Inseratewesen
+
+Kommunikationsbeauftragte/r
+
+Rekurse und Aufsichtsbeschwerden
 
 Generalsekretariat
+(oder andere
+Verwaltungseinheit
+gemäss besonderer
+Regelung der Direktionsvorsteherin oder des
+Direktionsvorstehers)
 
-Inseratewesen (Rabattvereinbarungen)
-
-Generalsekretariat/
-Kommunikationsbeauftragte/
-Kommunikationsbeauftragter
-
-Liegenschaftenverwaltung
-
-KANTAG
-
-16
+14
