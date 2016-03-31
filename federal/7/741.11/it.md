@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20160101-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle norme della circolazione stradale
 741.11
 
 (ONC)1
-del 13 novembre 1962 (Stato 1° gennaio 2016)
+del 13 novembre 1962 (Stato 1° aprile 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 31 capoversi 2bis e 2ter, 41 capoverso 2bis, 55 capoverso 7 lettera a,
@@ -638,8 +638,7 @@ velocità massima prescritta per la categoria cui appartiene il suo veicolo; ci�
 vale per i conducenti di ciclomotori.45
 Art. 6
 
-Comportamento verso i pedoni e gli utenti di mezzi simili
-a veicoli46
+Comportamento verso i pedoni e gli utenti di mezzi simili a veicoli46
 (art. 33 LCStr)
 
 1 Davanti ai passaggi pedonali senza regolazione del traffico, il conducente deve
@@ -721,7 +720,7 @@ destra della carreggiata offre spazio sufficiente. I veicoli lenti devono circol
 colonna più a destra.
 3 Nella circolazione in colonne parallele e, all’interno delle località, sulle strade a
 più corsie per una medesima direzione è permesso passare sulla destra di altri veicoli, purché questi non si fermino per dare la precedenza ai pedoni o agli utenti di
-mezzi simili a veicoli. 55 È vietato sorpassare a destra con manovre di uscita e di
+mezzi simili a veicoli.55 È vietato sorpassare a destra con manovre di uscita e di
 rientro.56
 4 Se veicoli a motore a ruote simmetriche e velocipedi utilizzano la medesima corsia,
 i veicoli a motore devono circolare a sinistra e i velocipedi a destra. I ciclisti possono derogare all’obbligo di circolare a destra:
@@ -1315,8 +1314,7 @@ ruote degli autoveicoli pesanti, degli autotreni e dei rimorchi staccati anche s
 strade in leggero pendio. Prima di ripartire, la strada deve essere liberata dagli oggetti adoperati come cunei.
 Art. 2393
 
-Uso del segnale di veicolo fermo e delle luci di avvertimento
-lampeggianti
+Uso del segnale di veicolo fermo e delle luci di avvertimento lampeggianti
 (art. 4 cpv. 1 LCStr)
 
 1 Il segnale di veicolo fermo prescritto (art. 90 cpv. 2 OETV94) deve trovarsi in un
@@ -1601,8 +1599,8 @@ marcia.
 sufficienti i catarifrangenti.
 Art. 32117
 
-Illuminazione di rimorchi e veicoli rimorchiati nonché uso di
-luci di lavoro e luci orientabili
+Illuminazione di rimorchi e veicoli rimorchiati nonché uso di luci di
+lavoro e luci orientabili
 (art. 41 LCStr)
 
 1 Le luci dei rimorchi e dei veicoli rimorchiati devono essere accese contempora-
@@ -1806,7 +1804,7 @@ obbligo attenersi ai cenni e alle istruzioni dei conducenti dei veicoli di linea
 
 *
 
-127
+...127
 
 Art. 39
 
@@ -2664,8 +2662,7 @@ scendervi e sporgersi.
 colo, salvo nei cortei su percorso chiuso.
 Art. 61192
 
-Passeggeri su veicoli adibiti al trasporto di cose e su veicoli
-agricoli
+Passeggeri su veicoli adibiti al trasporto di cose e su veicoli agricoli
 (art. 30 cpv. 1 LCStr)
 
 1 Sui posti in piedi autorizzati dei veicoli adibiti al trasporto di cose può essere
@@ -2986,13 +2983,14 @@ a.
 
 per un asse semplice
 
+10,00
+
 b.222 per un asse semplice trainato di:
 1. raccoglitrici agricole con pneumatici larghi
+14,00
 (art. 27 cpv. 1bis OETV223)
 2. altri autoveicoli
-c.
-
-d.
+11,50
 
 218
 219
@@ -3003,20 +3001,18 @@ d.
 
 42
 
-10,00
-
-14,00
-11,50
+c.
 
 per un asse doppio il cui passo è meno di 1,00 m
 1. di veicoli a motore
-2. di rimorchi
-
 11,50
+2. di rimorchi
 11,00
 
-per un asse doppio il cui passo è compreso tra 1,00 e meno
-di 1,30 m
+d.
+
+per un asse doppio il cui passo è compreso
+tra 1,00 e meno di 1,30 m
 
 16,00
 
@@ -3031,45 +3027,48 @@ Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° lug. 2012
 (RU 2012 1821).
 RS 741.41
 
-Norme della circolazione stradale. O
-
 741.11
+
+Norme della circolazione stradale. O
 
 Tonnellate
 
 e.
 
-per un asse doppio il cui passo è compreso tra 1,30 e meno di 1,80
-m
+per un asse doppio il cui passo è compreso tra 1,30
+e meno di 1,80 m
+
 18,00
 
 f.
 
-per un asse doppio il cui passo è compreso tra 1,30 m e meno di
-1,80 m, il cui asse motore è equipaggiato da pneumatici gemellati
-e di una sospensione pneumatica o di una sospensione riconosciuta
-equivalente secondo l’articolo 57 OETV o che ciascuno degli assi
-motori è equipaggiato di pneumatici gemellati e il carico massimo
+per un asse doppio il cui passo è compreso tra 1,30 m e
+meno di 1,80 m, il cui asse motore è equipaggiato da
+pneumatici gemellati e di una sospensione pneumatica
+o di una sospensione riconosciuta equivalente secondo
+l’articolo 57 OETV o che ciascuno degli assi motori
+è equipaggiato di pneumatici gemellati e il carico
+massimo autorizzato per asse non supera 9,50 t
+
 19,00
-autorizzato per asse non supera 9,50 t
 
 g.
 
-per un asse doppio di rimorchio il cui passo è di m 1,80 o più
-
-h.224 per un asse triplo con passi inferiori o uguali a 1,30 m
-i.225
-k.226
+per un asse doppio di rimorchio il cui passo è
+di m 1,80 o più
 
 20,00
+
+h.224 per un asse triplo con passi inferiori o uguali a 1,30 m
+
 21,00
 
-per un asse triplo con passi superiori a 1,30 m e di 1,40 m
-al massimo
+i.225 per un asse triplo con passi superiori a 1,30 m e
+di 1,40 mal massimo
 
 24,00
 
-per un asse triplo con uno passo superiore a 1,40 m
+k.226 per un asse triplo con uno passo superiore a 1,40 m
 
 27,00
 
@@ -4227,18 +4226,27 @@ più volte senza interruzione.
 
 di eliminare gli avversari danneggiando il loro veicolo (corse di stock-car e simili), e
 le gare d’inseguimento degli aerostati con classificazione in base al tempo impiegato.
-3 L’autorità cantonale può, tuttavia, permettere le gare di velocità con motoveicoli su
+3 L’autorità cantonale può, tuttavia, permettere:
 
-prato, le gare d’abilità su terreno accidentato, le gare di velocità con veicoli speciali
-di 250 cm3 di cilindrata al massimo (ad es. go-kart) e gli slalom automobilistici.332
-Art. 95
+a.
 
-Permessi
+gare di velocità con motoveicoli su prato;
 
-1 Le domande per manifestazioni, assoggettate al permesso devono essere presentate
+b.
 
-all’autorità cantonale, almeno un mese prima della gara. Sono da allegare un disegno
-del regolamento, un piano del percorso e l’orario, come anche indicazioni circa i
+gare di abilità su terreno accidentato;
+
+c.
+
+gare di velocità con veicoli speciali di cilindrata massima di 250 cm3;
+
+d.
+
+slalom automobilistici;
+
+e.
+
+gare di velocità nell’ambito dei campionati di formula E.332
 
 329
 
@@ -4249,15 +4257,22 @@ Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 200
 331 Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
-332 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
-(RU 2005 4487).
+332 Nuovo testo giusta il n. I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016
+(RU 2016 403), la lett. e si applica fino al 31 mar. 2021.
 
 59
 
 741.11
+Art. 95
 
 Circolazione stradale
 
+Permessi
+
+1 Le domande per manifestazioni, assoggettate al permesso devono essere presentate
+
+all’autorità cantonale, almeno un mese prima della gara. Sono da allegare un disegno
+del regolamento, un piano del percorso e l’orario, come anche indicazioni circa i
 provvedimenti di protezione previsti, l’organizzazione del servizio sanitario e il
 numero approssimativo dei partecipanti.*
 2 Gli organizzatori non hanno alcun diritto al permesso. Esso deve essere rifiutato, se è
@@ -4271,6 +4286,10 @@ traffico.
 4 Se il regolamento di gara prevede delle velocità medie, gli organizzatori devono
 
 approntare controlli segreti; eccessi di velocità devono essere adeguatamente considerati nella classificazione.
+5 Per le gare nell’ambito dei campionati di formula E l’autorità cantonale definisce
+
+nell’autorizzazione una velocità massima adeguata al circuito e ai veicoli. L’autorità
+cantonale garantisce il controllo e il rispetto della velocità massima.333
 *
 
 Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959
@@ -4280,8 +4299,21 @@ Capo terzo: Disposizioni penali
 (art. 103 cpv. 1 LCStr)
 
 Art. 96
-Chiunque viola le disposizioni della presente ordinanza è punito con la multa333, se
+Chiunque viola le disposizioni della presente ordinanza è punito con la multa334, se
 non è applicabile alcun’altra disposizione penale.
+
+333
+
+Introdotto dal n. I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016 al 31 mar. 2021
+(RU 2016 403).
+334 Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2101).
+
+60
+
+Norme della circolazione stradale. O
+
+741.11
 
 Capo quarto: Disposizioni transitorie e finali
 Art. 97
@@ -4292,38 +4324,24 @@ Permessi
 1 L’USTRA può regolamentare dettagli tecnici ed emanare istruzioni concernenti
 
 l’esecuzione della presente ordinanza. In singoli casi può concedere deroghe alle
-singole disposizioni, segnatamente circa l’uso dei veicoli.334
+singole disposizioni, segnatamente circa l’uso dei veicoli.335
 2 Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli mili-
 
 tari.
-
-333
-
-Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2101).
-334 Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016
-(RU 2015 2451).
-
-60
-
-Norme della circolazione stradale. O
-
-Art. 98335
-
-741.11
+Art. 98336
 
 Disposizione transitoria della modifica del 15 maggio 2002
 
 I veicoli già in circolazione che corrispondono alla definizione vigente prima del
-1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV336 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
+1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV337 e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali
 fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
-Art. 98a337
+Art. 98a338
 
 Disposizione transitoria della modifica del 24 giugno 2015
 
 1 I caschi di protezione per conducenti di ciclomotori che erano ammessi secondo il
 
-diritto previgente possono essere ancora impiegati fino al 31 dicembre 2020.338
+diritto previgente possono essere ancora impiegati fino al 31 dicembre 2020.339
 2 Per i veicoli a motore immatricolati per la prima volta prima del 1° ottobre 1997 il
 
 carico per asse di cui all’articolo 67 capoverso 2 lettere b e c può raggiungere fino al
@@ -4342,38 +4360,23 @@ Entrata in vigore; abrogazioni
 1 La presente ordinanza entra in vigore il 1° gennaio 1963.
 2 Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr
 
-e la legge federale del 23 giugno 1961339 che modifica quella sulla circolazione
+e la legge federale del 23 giugno 1961340 che modifica quella sulla circolazione
 stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai
-rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie
-prescrizioni esecutive.
-3 Sono abrogati: la legge federale del 15 marzo 1932340 sulla circolazione degli
-
-autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
-decreto del Consiglio federale del 14 febbraio 1939341 concernente gli autoveicoli
-impiegati pel trasporto di animali vivi.
-4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
-
-federale del 15 marzo 1932342 sulla circolazione degli autoveicoli e dei velocipedi
 335
 336
 337
 338
 339
 340
-341
-342
 
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2451).
 Nuovo testo giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002
 (RU 2002 1931).
 RS 741.41
 Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
 La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3145).
 RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
-[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
-1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
-[CS 9 363]
-[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
-1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
 
 61
 
@@ -4381,17 +4384,27 @@ RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
 
 Circolazione stradale
 
+rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie
+prescrizioni esecutive.
+3 Sono abrogati: la legge federale del 15 marzo 1932341 sulla circolazione degli
+
+autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il
+decreto del Consiglio federale del 14 febbraio 1939342 concernente gli autoveicoli
+impiegati pel trasporto di animali vivi.
+4 Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge
+
+federale del 15 marzo 1932343 sulla circolazione degli autoveicoli e dei velocipedi
 restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono
 contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un
 elenco delle disposizioni ancora in vigore.
 
-Disposizioni finali della modifica del 25 gennaio 1989343
+Disposizioni finali della modifica del 25 gennaio 1989344
 Ad art. 3b cpv. 3
 L’obbligo per i ciclomotoristi di portare il casco vige a contare dal 1° gennaio 1990.
 Ad art. 41 cpv. 1 e 1bis
 L’articolo 41 capoversi 1 e 1bis è applicabile dal 1° luglio 1989
 
-Disposizioni finali della modifica del 22 dicembre 1993344
+Disposizioni finali della modifica del 22 dicembre 1993345
 Ad art. 59a
 1 Il detentore di ogni autoveicolo immatricolato innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione (esclusi gli autoveicoli di
 lavoro e gli autoveicoli agricoli) deve procurarsi un documento di manutenzione del
@@ -4402,39 +4415,47 @@ sistema antinquinamento entro il 1° marzo 1995.
 innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione deve procurarsi un documento di manutenzione del sistema antinquinamento e
 fare effettuare il primo servizio di manutenzione del sistema antinquinamento entro
 il 1° luglio 1995.
-3 Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995
 
-in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
-l’equipaggiamento dei veicoli stradali345 previgente.
-4 Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 feb-
-
-braio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
-
+341
+342
 343
 344
 345
 
 62
 
+[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
+1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
+[CS 9 363]
+[CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3,
+1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
 RU 1989 410
 RU 1994 167
-[RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922,
-1981 572 art. 72 n. 3, 1982 495 531 n. II 1107, 1983 627 art. 88 n. 1, 1984 1338,
-1985 608 620 art. 36 cpv. 1, 1986 1833, 1988 876, 1989 410 n. II 2 1195, 1991 78 n. III,
-1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I
-lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
 
 Norme della circolazione stradale. O
 
 741.11
 
-Disposizione finale della modifica del 22 ottobre 1997346
+3 Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995
+
+in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e
+l’equipaggiamento dei veicoli stradali346 previgente.
+4 Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 feb-
+
+braio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
+
+Disposizione finale della modifica del 22 ottobre 1997347
 Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma
 svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 
 346
 
-RU 1997 2404
+[RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922,
+1981 572 art. 72 n. 3, 1982 495 531 n. II 1107, 1983 627 art. 88 n. 1, 1984 1338,
+1985 608 620 art. 36 cpv. 1, 1986 1833, 1988 876, 1989 410 n. II 2 1195, 1991 78 n. III,
+1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I
+lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
+347 RU 1997 2404
 
 63
 
@@ -4442,9 +4463,9 @@ RU 1997 2404
 
 Circolazione stradale
 
-Allegato I347
+Allegato I348
 
-347
+348
 
 64
 
@@ -4453,9 +4474,9 @@ Abrogato dal n. I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 19
 Norme della circolazione stradale. O
 
 741.11
-Allegato II348
+Allegato II349
 
-348
+349
 
 Abrogato dall’art. 72 n. 2 dell’O del 27 mag. 1981 sulla protezione degli animali, con
 effetto dal 1° lug. 1981 (RU 1981 572).
