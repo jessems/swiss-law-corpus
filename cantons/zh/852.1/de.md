@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Kinder- und Jugendhilfegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/128499/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/128501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "pdf"
 ---
@@ -220,11 +220,11 @@ die der Genehmigung durch die Direktion bedarf.
 § 20.10 Gemeinden können zusätzliche Leistungen der ambulan- Ergänzende
 ten Kinder- und Jugendhilfe erbringen, insbesondere im Bereich der Leistungen
 Jugendarbeit.
-§ 21.11 1 Die Gemeinden bevorschussen Unterhaltsbeiträge und Finanzielle
-leisten Überbrückungshilfe sowie Beiträge für die Betreuung von Klein- Leistungen
-a. Grundsatz
-kindern.
-2 Ein Anspruch besteht, wenn die anrechenbaren finanziellen Mittel zur Deckung der anerkannten Lebenskosten nicht ausreichen.
+§ 21. 1 Die Gemeinden bevorschussen Unterhaltsbeiträge und leis- Finanzielle
+Leistungen
+ten Überbrückungshilfe.14
+2 Ein Anspruch besteht, wenn die anrechenbaren finanziellen Mit- a. Grundsatz
+tel zur Deckung der anerkannten Lebenskosten nicht ausreichen.
 3 Die Verordnung legt die anrechenbaren Mittel fest, regelt die
 Bemessung und die regelmässige Anpassung der Bemessungsfaktoren
 an die Teuerung.
@@ -234,6 +234,7 @@ bleibt der Aufenthalt zu Ausbildungszwecken während höchstens eines
 Jahres an einer staatlichen oder staatlich anerkannten Schule.
 2 Kein Anspruch auf Alimentenbevorschussung oder Überbrückungshilfe besteht, wenn die unterhaltspflichtige Person mit den
 unterhaltsberechtigten Kindern und Jugendlichen während mindestens der Hälfte der Woche im gleichen Haushalt lebt.
+
 1. 4. 16 - 92
 
 5
@@ -259,29 +260,25 @@ d. Überbrückungshilfe
 § 24.11 1 Kinder nicht verheirateter Eltern haben während des Verfahrens zur Regelung des Unterhalts Anspruch auf Überbrückungshilfe ihrer Wohnsitzgemeinde.
 2 Die Überbrückungshilfe bemisst sich nach der Höhe des voraussichtlichen Unterhaltsbeitrags. Sie darf den Höchstbetrag einer vollen
 Waisen- und Kinderrente gemäss AHV-/IV-Gesetzgebung8 nicht übersteigen. Sie wird bis zum Vorliegen eines vollstreckbaren Unterhaltstitels, längstens jedoch während vier Jahren ab Geburt des Kindes, ausgerichtet.
+§ 25.15
 
-e. Beiträge für
-die Betreuung
-von Kleinkindern
-
-§ 25.11 1 Eltern, die sich persönlich der Pflege und Erziehung ihrer
-Kleinkinder widmen, haben Anspruch auf Beiträge der Wohnsitzgemeinde des Kindes, wenn
-a. der gesuchstellende Elternteil Wohnsitz im Kanton hat und
-b. die Betreuung durch Dritte gesamthaft drei Tage in der Woche nicht
-übersteigt.
-2 Die Erwerbstätigkeit oder eine vom Bund oder Kanton anerkannte
-Ausbildung
-a. darf beim alleinerziehenden Elternteil ein Pensum von 60% nicht
-übersteigen,
-b. muss bei zusammenlebenden Eltern, Ehepaaren oder eingetragenen Paaren mindestens ein volles Pensum und darf höchstens eineinhalb Pensen betragen.
-3 Die Beiträge werden frühestens ab der Geburt des Kindes bis
-längstens zur Vollendung des zweiten Altersjahres ausgerichtet. Sie
-betragen pro Monat höchstens das Dreifache des Höchstbetrages einer
-vollen Waisen- und Kinderrente gemäss AHV-/IV-Gesetzgebung8.
-
-f. Verfahren
+e.14 Verfahren
 
 § 26.11 1 Gesuche für finanzielle Leistungen werden der Jugendhilfestelle eingereicht.
+2 Diese klärt ab, ob die Anspruchsvoraussetzungen erfüllt sind, stellt
+dem zuständigen Gemeindeorgan Antrag und vollzieht dessen Entscheid.
+3 Die Verordnung regelt die Einzelheiten.
+
+f.14 Rückerstattung
+
+§ 27.11 1 Der unterhaltspflichtige Elternteil ist zur Rückerstattung
+bevorschusster Unterhaltsbeiträge und Überbrückungshilfe verpflichtet.
+2 Zu Unrecht ausgerichtete Leistungen werden von der gesuchstellenden Person zurückgefordert.
+
+5. Abschnitt: Sonderpädagogische Massnahmen
+Massnahmearten
+
+§ 28.10 Die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich umfassen heilpädagogische Früherziehung, Audiopädagogik und Logopädie.
 
 6
 
@@ -289,16 +286,6 @@ Kinder- und Jugendhilfegesetz (KJHG)
 
 852.1
 
-2 Diese klärt ab, ob die Anspruchsvoraussetzungen erfüllt sind, stellt
-dem zuständigen Gemeindeorgan Antrag und vollzieht dessen Entscheid.
-3 Die Verordnung regelt die Einzelheiten.
-
-§ 27.11 1 Der unterhaltspflichtige Elternteil ist zur Rückerstattung g. Rückbevorschusster Unterhaltsbeiträge und Überbrückungshilfe verpflichtet. erstattung
-2 Zu Unrecht ausgerichtete Leistungen werden von der gesuchstellenden Person zurückgefordert.
-
-5. Abschnitt: Sonderpädagogische Massnahmen
-§ 28.10 Die sonderpädagogischen Massnahmen im Vor- und Nach- Massnahmeschulbereich umfassen heilpädagogische Früherziehung, Audiopäda- arten
-gogik und Logopädie.
 § 29.10 Kinder mit Aufenthalt im Kanton Zürich haben Anspruch Vorschulbereich
 auf heilpädagogische Früherziehung und Audiopädagogik bis längstens zwei Jahre nach Eintritt in die Volksschule sowie auf Logopädie
 bis zum Eintritt in die Volksschule, wenn
@@ -314,21 +301,10 @@ setzt die Abklärung durch eine Abklärungsstelle voraus.
 2 Die Eltern bzw. die oder der mündige Jugendliche und die Abklärungsstelle entscheiden einvernehmlich über die durchzuführende
 Massnahme. Verneint die Abklärungsstelle die Notwendigkeit gegen
 den Willen der Eltern bzw. der oder des mündigen Jugendlichen, überweist sie die Akten der Direktion zum Entscheid.
-
-1. 4. 16 - 92
-
-7
-
-852.1
-
-Kinder- und Jugendhilfegesetz (KJHG)
-
-Bewilligungspflicht
+§ 32.10 1 Institutionen und selbstständig tätige Personen, die auf- Bewilligungsgrund dieses Gesetzes sonderpädagogische Massnahmen durchführen, pflicht
 a. Erteilung der
-Bewilligung
-
-§ 32.10 1 Institutionen und selbstständig tätige Personen, die aufgrund dieses Gesetzes sonderpädagogische Massnahmen durchführen,
 bedürfen einer Bewilligung der Direktion.
+Bewilligung
 2 Die Direktion erteilt die Bewilligung, wenn die gesuchstellende
 Person bzw. die von der Institution bezeichnete fachlich verantwortliche Leitung
 a. die in der Verordnung festgelegten Anforderungen an die Berufsausbildung und die Berufserfahrung erfüllt,
@@ -336,15 +312,19 @@ b. Gewähr für eine einwandfreie Berufsausübung bietet und
 c. vertrauenswürdig ist.
 3 Die Direktion erteilt die Zulassung befristet. Sie kann sie mit Auflagen und Bedingungen verbinden.
 4 Die Verordnung regelt die Einzelheiten.
-
-b. Entzug der
+§ 33.10 1 Die Direktion entzieht die Bewilligung, wenn die Voraus- b. Entzug der
 Bewilligung
-
-§ 33.10 1 Die Direktion entzieht die Bewilligung, wenn die Voraussetzungen für ihre Erteilung nicht mehr vorliegen.
+setzungen für ihre Erteilung nicht mehr vorliegen.
 2 Die Verwaltungs- und die Strafbehörden sowie die Gerichte teilen der Direktion Wahrnehmungen mit, die für einen Bewilligungsentzug erheblich sein können.
+1. 4. 16 - 92
 
+7
+
+852.1
 Bezeichnung
 von Abklärungsstellen
+
+Kinder- und Jugendhilfegesetz (KJHG)
 
 § 34.10 Die Direktion bezeichnet die Abklärungsstellen für sonderpädagogische Massnahmen und schliesst mit diesen Leistungsvereinbarungen gemäss § 12 ab.
 
@@ -362,17 +342,12 @@ Gemeinden erfolgt für jede Jugendhilferegion im Verhältnis zur unter
 20-jährigen Bevölkerung.
 4 Die Verordnung regelt die Einzelheiten der Ermittlung der Gemeindebeiträge und das Verfahren.
 
-8
-
-Kinder- und Jugendhilfegesetz (KJHG)
-
-852.1
-
-§ 36.12 1 Die mit Aufgaben der Kinder- und Jugendhilfe nach die- Gebühren
-sem Gesetz betrauten Stellen erheben Gebühren für
-a. Gebührena. Gutachten und Berichte, die sie im Auftrag von Kindes- und Er- pflichtige
+Gebühren
+a. Gebührenpflichtige
 Leistungen
-wachsenenschutzbehörden und gerichtlichen Behörden erstellen,
+
+§ 36.12 1 Die mit Aufgaben der Kinder- und Jugendhilfe nach diesem Gesetz betrauten Stellen erheben Gebühren für
+a. Gutachten und Berichte, die sie im Auftrag von Kindes- und Erwachsenenschutzbehörden und gerichtlichen Behörden erstellen,
 b. die Anhörung von Kindern, die sie im Auftrag von Kindes- und
 Erwachsenenschutzbehörden und gerichtlichen Behörden durchführen,
 c. zeitintensive oder auf längere Dauer angelegte Beratungen und
@@ -386,23 +361,53 @@ g. die Begleitung bei der Ausübung von Besuchsrechten,
 h. Elternbildungsveranstaltungen,
 i. Abklärungen, Berichte und Entscheide in Adoptionsverfahren,
 j. Nachlassregelungen in Erbschaftsfällen, sofern im Nachlass genügend Mittel vorhanden sind,
+
+8
+
+Kinder- und Jugendhilfegesetz (KJHG)
+
+852.1
+
 k. die Erteilung und Erneuerung von Zulassungen gemäss § 32 und
 damit im Zusammenhang stehende Aufsichtstätigkeiten.
 2 Für Leistungen gemäss Abs. 1 lit. a und b werden keine Gebühren
 erhoben, wenn eine Kindes- und Erwachsenenschutzbehörde des Kantons Auftraggeberin ist.
+a.
+b.
+c.
+d.
+e.
+
 § 37.10 Gebührenpflichtig sind für die Leistungen
 b. Gebührenpflichtige
-a. gemäss § 36 Abs. 1 lit. a–c: die auftraggebenden Behörden,
+gemäss § 36 Abs. 1 lit. a–c: die auftraggebenden Behörden,
 Stellen und
-b. gemäss § 36 Abs. 1 lit. d–g und i: die Eltern bzw. die zukünftigen Personen
+gemäss § 36 Abs. 1 lit. d–g und i: die Eltern bzw. die zukünftigen Personen
 Adoptiveltern unter solidarischer Haftung,
-c. gemäss § 36 Abs. 1 lit. h: die Veranstaltungsteilnehmenden,
-d. gemäss § 36 Abs. 1 lit. j: die Erbinnen und Erben unter solidarischer Haftung,
-e. gemäss § 36 Abs. 1 lit. k: die entsprechenden Leistungsanbieterinnen und -anbieter.
+gemäss § 36 Abs. 1 lit. h: die Veranstaltungsteilnehmenden,
+gemäss § 36 Abs. 1 lit. j: die Erbinnen und Erben unter solidarischer Haftung,
+gemäss § 36 Abs. 1 lit. k: die entsprechenden Leistungsanbieterinnen und -anbieter.
+
 § 38.10 1 Die Gebühren werden nach den tatsächlichen Kosten c. Bemessungsfestgesetzt. Die zuständige Stelle kann die Gebühren in begründeten grundsatz
 Fällen, insbesondere aus Gründen des Kindeswohls, ganz oder teilweise
 erlassen.
-
+2 Die Verordnung legt den Gebührenrahmen fest. Bei den Leistungen gemäss § 36 Abs. 1 lit. d–g werden die wirtschaftlichen Verhältnisse der Eltern berücksichtigt.
+§ 39.10 1 Die Direktion richtet den Gemeinden, die ihre Leistun- Kostenanteil an
+gen gemäss §§ 15–17 selbstständig erbringen, einen Kostenanteil aus. die Gemeinden
+2 Grundlage der Berechnung bilden die Kosten der von den kantonalen Jugendhilfestellen pro Kopf der unter 20-jährigen Bevölkerung
+erbrachten Leistungen gemäss §§ 15–17.
+3 Der Betrag gemäss Abs. 2 wird mit der Zahl der unter 20-jährigen
+Bevölkerung der Gemeinden multipliziert. Der Kostenanteil entspricht
+40% dieses Betrages.
+§ 40. 1 Die Direktion kann an Gemeinden und Dritte, die zusätz- Subventionen
+liche Aufgaben im Bereich der ambulanten Kinder- und Jugendhilfe
+erfüllen, Subventionen bis zu zwei Dritteln der anrechenbaren Kosten
+ausrichten.13
+2 Zusätzliche Aufgaben sind insbesondere:
+a. Angebote zur gezielten Förderung von Kindern im Vorschulalter,
+b. die Erprobung besonderer Angebots- und Betreuungsformen,
+c. Angebote der Jugendarbeit,
+d. allgemeine Förder- und Präventionsmassnahmen von gemeindeübergreifender Bedeutung.
 1. 4. 16 - 92
 
 9
@@ -411,28 +416,6 @@ erlassen.
 
 Kinder- und Jugendhilfegesetz (KJHG)
 
-2 Die Verordnung legt den Gebührenrahmen fest. Bei den Leistungen gemäss § 36 Abs. 1 lit. d–g werden die wirtschaftlichen Verhältnisse der Eltern berücksichtigt.
-
-Kostenanteil an
-die Gemeinden
-
-§ 39.10 1 Die Direktion richtet den Gemeinden, die ihre Leistungen gemäss §§ 15–17 selbstständig erbringen, einen Kostenanteil aus.
-2 Grundlage der Berechnung bilden die Kosten der von den kantonalen Jugendhilfestellen pro Kopf der unter 20-jährigen Bevölkerung
-erbrachten Leistungen gemäss §§ 15–17.
-3 Der Betrag gemäss Abs. 2 wird mit der Zahl der unter 20-jährigen
-Bevölkerung der Gemeinden multipliziert. Der Kostenanteil entspricht
-40% dieses Betrages.
-
-Subventionen
-
-§ 40. 1 Die Direktion kann an Gemeinden und Dritte, die zusätzliche Aufgaben im Bereich der ambulanten Kinder- und Jugendhilfe
-erfüllen, Subventionen bis zu zwei Dritteln der anrechenbaren Kosten
-ausrichten.13
-2 Zusätzliche Aufgaben sind insbesondere:
-a. Angebote zur gezielten Förderung von Kindern im Vorschulalter,
-b. die Erprobung besonderer Angebots- und Betreuungsformen,
-c. Angebote der Jugendarbeit,
-d. allgemeine Förder- und Präventionsmassnahmen von gemeindeübergreifender Bedeutung.
 3 Die Subventionen an Dritte berücksichtigen die wirtschaftliche
 Leistungsfähigkeit der Gesuchstellenden.
 4 Die Subventionen können in Form von Pauschalen ausgerichtet
@@ -450,11 +433,9 @@ Aufhebung bisherigen Rechts
 § 42.11 Das Gesetz über die Jugendhilfe (Jugendhilfegesetz) vom
 14. Juni 1981 wird aufgehoben.
 
-10
-
-Kinder- und Jugendhilfegesetz (KJHG)
-
-852.1
+Änderung
+bisherigen
+Rechts
 
 § 43. Die nachstehenden Gesetze werden wie folgt geändert:
 a.10 Gesetz über die Bezirksverwaltung (BezVG)
@@ -462,16 +443,12 @@ vom 10. März 19854: . . .9
 11
 b. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 (EG zum ZGB) vom 2. April 19115: . . .9
-10
-c. Einführungsgesetz zum Bundesgesetz über die Berufsbildung
+c.10 Einführungsgesetz zum Bundesgesetz über die Berufsbildung
 (EG BBG) vom 14. Januar 20086: . . .9
 
-Änderung
-bisherigen
-Rechts
+Übergangsbestimmungen
 
-§ 44.10 1 Bewilligungen von Leistungsanbieterinnen und -anbie- Übergangstern, von sonderpädagogischen Massnahmen, die gestützt auf bisheri- bestimmungen
-ges Recht erteilt wurden, bleiben während eines Jahres nach Inkrafttreten dieses Gesetzes gültig.
+§ 44.10 1 Bewilligungen von Leistungsanbieterinnen und -anbietern, von sonderpädagogischen Massnahmen, die gestützt auf bisheriges Recht erteilt wurden, bleiben während eines Jahres nach Inkrafttreten dieses Gesetzes gültig.
 2 Bedarfsgerechte Angebote an familienergänzender Betreuung
 gemäss § 18 und an Schulsozialarbeit gemäss § 19 stehen spätestens
 drei Jahre nach Inkrafttreten dieses Gesetzes zur Verfügung.
@@ -484,8 +461,18 @@ ABl 2010, 17.
 4 LS 173.1.
 5 LS 230.
 6 LS 413.31.
-7 SR 210.
-8 SR 831.10, SR 831.20.
+2
+
+10
+
+Kinder- und Jugendhilfegesetz (KJHG)
+
+852.1
+
+7
+
+SR 210.
+SR 831.10, SR 831.20.
 9 Text siehe OS 66, 991.
 10 Inkrafttreten: 1. Januar 2012 (ABl 2011, 3592).
 11 Inkrafttreten: 1. Januar 2013 (OS 67, 642).
@@ -494,7 +481,11 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 13 Fassung gemäss Gesetz über die Anpassung der Gesetzgebung im Bereich der
 Bildungsdirektion an das Gesetz über die Information und den Datenschutz
 vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2015.
-2
+14 Fassung gemäss G vom 30. November 2015 (OS 71, 109; ABl 2015-10-09). In
+Kraft seit 1. April 2016.
+15 Aufgehoben durch G vom 30. November 2015 (OS 71, 109; ABl 2015-10-09).
+In Kraft seit 1. April 2016.
+8
 
 1. 4. 16 - 92
 
