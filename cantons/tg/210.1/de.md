@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/92966/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/92967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.1
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-vom 3. Juli 1991 (Stand 1. September 2015)
+vom 3. Juli 1991 (Stand 1. April 2016)
 
 1. Sachliche Zuständigkeit
 § 1
@@ -36,8 +36,8 @@ angehören (Artikel 84 Absatz 1 ZGB);
 ZGB).
 § 3*
 Kindes- und Erwachsenenschutzbehörde
-1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide
-zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Der Regierungsrat bezeichnet die einzelnen Aufgaben und Entscheide.
+1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Der Regierungsrat bezeichnet
+die einzelnen Aufgaben und Entscheide.
 2 … *
 
 1)
@@ -119,8 +119,7 @@ Zivilstandsamt
 1 Das Zivilstandsamt erfüllt die ihm im Zivilstandswesen übertragenen Aufgaben.
 § 6
 Betreibungsamt
-1 Das Betreibungsamt ist ausserhalb des Schuldbetreibungs- und Konkurswesens
-zuständig für:
+1 Das Betreibungsamt ist ausserhalb des Schuldbetreibungs- und Konkurswesens zuständig für:
 1. * Entgegennahme der Zahlung des Grundpfandschuldners bei unbekanntem
 Wohnsitz des Gläubigers (Artikel 851 Absatz 2 ZGB4));
 2.
@@ -185,8 +184,7 @@ Antrag auf Verschollenenerklärung (Artikel 550 Absatz 1 ZGB);
 13. Aufnahme des öffentlichen Inventars (Artikel 580 folgende ZGB);
 14. Durchführung der amtlichen Liquidation (Artikel 595 ZGB);
 15. Mitwirkung bei der Teilung auf Verlangen eines Gläubigers (Artikel 609 Absatz 1 ZGB);
-16. Anordnung und Durchführung der amtlichen Mitwirkung bei der Teilung
-gemäss § 65;
+16. Anordnung und Durchführung der amtlichen Mitwirkung bei der Teilung gemäss § 65;
 17. Durchführung der Versteigerung von Erbschaftssachen (Artikel 612 Absatz 3
 ZGB);
 18. Aufnahme von Wechselprotesten (Artikel 1033 folgende OR5)).
@@ -244,9 +242,13 @@ ZGB);
 2.
 Aufsicht über Einrichtungen der beruflichen Vorsorge insbesondere über Personalvorsorgestiftungen (Artikel 62 Absatz 2 BVG3));
 3. * administrative Aufsicht über die Kindes- und Erwachsenenschutzbehörden sowie Aufgaben, die das Bundesrecht einer kantonalen Behörde überträgt, insbesondere
-3.1. Namensänderung (Artikel 30 Absatz 1 und 2 ZGB);
-3.2. Klage auf Ungültigkeit einer Ehe (Artikel 106 Absatz 1 ZGB);
-3.3. Mitwirkung bei Abklärung und Aufsicht über die Vermittlung von Kindern zur Adoption (Artikel 269c Absatz 3 ZGB);
+3.1.
+Namensänderung (Artikel 30 Absatz 1 und 2 ZGB);
+3.2.
+Klage auf Ungültigkeit einer Ehe (Artikel 106 Absatz 1 ZGB);
+3.3.
+Mitwirkung bei Abklärung und Aufsicht über die Vermittlung von
+Kindern zur Adoption (Artikel 269c Absatz 3 ZGB);
 
 1)
 2)
@@ -266,10 +268,13 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 Erteilung von Bewilligungen und Ausübung der Aufsicht im Bereich
 der ausserfamiliären Kinderbetreuung (Artikel 316 Absatz 1 ZGB4));
-3.5. Aufgaben und Entscheide im Zusammenhang mit Adoptionsplatzierungen (Artikel 316 Absatz 1bis ZGB);
-3.6. Aufgaben, die gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum
-Schutz von Kindern und Erwachsenen (BG-KKE2)) der für das HKsÜ3)
-und das HEsÜ4) zuständigen Zentralen Behörde des Kantons obliegen.
+3.5.
+Aufgaben und Entscheide im Zusammenhang mit Adoptionsplatzierungen (Artikel 316 Absatz 1bis ZGB);
+3.6.
+Aufgaben, die gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum
+Schutz von Kindern und Erwachsenen (BG-KKE2)) der für das
+HKsÜ3) und das HEsÜ4) zuständigen Zentralen Behörde des Kantons
+obliegen.
 4.
 Ermächtigung von Geldinstituten und Genossenschaften zur Viehverpfändung
 (Artikel 885 Absatz 1 ZGB);
@@ -296,8 +301,6 @@ Vermittlung von geeigneten Plätzen zur ausserfamiliären Kinderbetreuung, sowei
 3.
 fachliche Begutachtung und Beratung in allen Fragen der ausserfamiliären
 Kinderbetreuung;
-4.
-Begleitung und Krisenintervention bei ausserfamiliärer Kinderbetreuung, soweit diese Aufgaben nicht von Dritten wahrgenommen werden;
 4)
 2)
 3)
@@ -318,19 +321,20 @@ Vom Bund genehmigt am 13. Juli 1999.
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
+4.
 5.
 
 210.1
 
+Begleitung und Krisenintervention bei ausserfamiliärer Kinderbetreuung, soweit diese Aufgaben nicht von Dritten wahrgenommen werden;
 Sicherstellung der Aus- und Weiterbildung von Personen, welche im Bereich
 der ausserfamiliären Kinderbetreuung tätig sind.
 
 § 11c *
 Obergericht
 1 Das Obergericht ist gerichtliche Beschwerdeinstanz im Sinne von Artikel 450 Absatz 1 ZGB1).
-2 Es
-nimmt die fachliche Aufsicht gegenüber den Kindes- und Erwachsenenschutzbehörden wahr. In diesem Zusammenhang erlässt es die nötigen
-Bestimmungen und sorgt für eine einheitliche Rechtsanwendung.
+2 Es nimmt die fachliche Aufsicht gegenüber den Kindes- und Erwachsenenschutzbehörden wahr. In diesem Zusammenhang erlässt es die nötigen Bestimmungen und
+sorgt für eine einheitliche Rechtsanwendung.
 3 Das Obergericht ist zuständiges Gericht für Kindesentführungsverfahren (Artikel 7 Absatz 1 BG-KKE2)). Es beauftragt die Generalstaatsanwaltschaft mit dem
 Vollzug (Artikel 12 Absatz 1 BG-KKE).
 § 12
@@ -352,9 +356,6 @@ die Notariate;
 Regierungsrat
 1 Der Regierungsrat ist zuständig für:
 1. * ...
-2. * ...
-3.
-Bewilligung für das Pfandleihgewerbe (Artikel 907 Absatz 1 ZGB);
 1)
 2)
 3)
@@ -370,10 +371,14 @@ Vom Bund genehmigt am 13. Juli 1999.
 7
 
 210.1
+2. *
+3.
 4.
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
+...
+Bewilligung für das Pfandleihgewerbe (Artikel 907 Absatz 1 ZGB);
 Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR1)).
 
 § 15 *
@@ -384,10 +389,9 @@ Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR1)).
 2.1. Kindes- und Erwachsenenschutzbehörde *
 § 16 *
 Wahl und Stellung
-1 Der
-Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel
-beide Geschlechter an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von
-Artikel 6 Absatz 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 19502).
+1 Der Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel beide Geschlechter
+an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von Artikel 6 Absatz 1
+der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 19502).
 2 Der Regierungsrat ermöglicht den Gemeinden des Bezirks, sich vor der Wahl zu
 den vorgeschlagenen Kandidaten zu äussern.
 3 Als Mitglieder dieser Behörde sind Personen wählbar, die
@@ -406,7 +410,6 @@ Mitglieder und der Sekretariate der Kindes- und Erwachsenenschutzbehörden.
 3 Jede Kindes- und Erwachsenenschutzbehörde regelt in einer Geschäftsordnung die
 Aufgabenteilung und die interne Organisation. Diese Geschäftsordnung bedarf der
 Genehmigung durch das Obergericht.
-
 1)
 2)
 
@@ -441,8 +444,9 @@ Sitz, Büroräumlichkeiten
 in welcher die betroffene Person bei Errichtung der Vormundschaft oder der
 umfassenden Beistandschaft ihren Wohnsitz hat;
 2.
-in welche die Person mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb des eigenen Zuständigkeitsgebietes oder
-nach Übertragung der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt verlegt.
+in welche die Person mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb des eigenen Zuständigkeitsgebietes oder nach Übertragung
+der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde
+ihren gewöhnlichen Aufenthalt verlegt.
 2 Der Regierungsrat bestimmt den Ort der Büroräumlichkeiten für die Kindes- und
 Erwachsenenschutzbehörden.
 
@@ -460,9 +464,7 @@ sein.
 Einführungsgesetz zum ZGB (EG ZGB)
 
 § 17a * Aufgaben
-1 Die
-Berufsbeistandschaft sorgt im Auftrag der Kindes- und Erwachsenenschutzbehörde für die nötige Betreuung. Sie legt verbindliche Standards
-fest, in welcher Qualität und Quantität die Betreuungsleistungen zu erbringen sind.
+1 Die Berufsbeistandschaft sorgt im Auftrag der Kindes- und Erwachsenenschutzbehörde für die nötige Betreuung. Sie legt verbindliche Standards fest, in welcher Qualität und Quantität die Betreuungsleistungen zu erbringen sind.
 2 Die Berufsbeistandschaft ist für die Instruktion und Begleitung von Privatbeiständen zuständig.
 3 Sie sorgt für eine fachliche Weiterbildung der Berufs- und Privatbeistände.
 4 Sie führt im Auftrag der Kindes- und Erwachsenenschutzbehörde Sachverhaltsabklärungen durch.
@@ -604,8 +606,7 @@ oder vom Unterzeichner als die seinige erklärt wird.
 
 § 36
 Übrige Veröffentlichungen
-1 Unter Vorbehalt entgegenstehender Vorschriften erfolgen alle übrigen durch das Zivilrecht vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und
-Ankündigungen im kantonalen Amtsblatt.
+1 Unter Vorbehalt entgegenstehender Vorschriften erfolgen alle übrigen durch das Zivilrecht vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Ankündigungen im kantonalen Amtsblatt.
 
 13
 
@@ -729,7 +730,8 @@ Eltern (Artikel 309 und 308 Absatz 2 ZGB) erübrigt sich, wenn
 1.
 die Anerkennung (Artikel 260 ZGB) innerhalb von drei Monaten seit der Geburt und
 2.
-die Regelung der Unterhaltspflicht durch einen von der Kindes- und Erwachsenenschutzbehörde genehmigten Unterhaltsvertrag (Artikel 287 Absatz 1 ZGB) innerhalb von sechs Monaten seit der Geburt erfolgt ist.
+die Regelung der Unterhaltspflicht durch einen von der Kindes- und Erwachsenenschutzbehörde genehmigten Unterhaltsvertrag (Artikel 287 Absatz 1
+ZGB) innerhalb von sechs Monaten seit der Geburt erfolgt ist.
 § 46 *
 Abfindungsvertrag
 1 Mit der Genehmigung eines Abfindungsvertrages (Artikel 288 Absatz 2 Ziffer 1
@@ -756,9 +758,7 @@ Kindeswohls erfährt, ist zur Meldung an die Kindes- und Erwachsenenschutzbehör
 § 48 *
 Zurückbehaltung in der Klinik
 1 Die vom Regierungsrat bezeichneten Kliniken für Kinder und Jugendliche sind bei
-einer Gefährdung des Kindeswohls befugt, ein Kind gegen den Willen der Eltern
-zurückzubehalten, bis ein Entscheid der Kindes- und Erwachsenenschutzbehörde
-vorliegt.
+einer Gefährdung des Kindeswohls befugt, ein Kind gegen den Willen der Eltern zurückzubehalten, bis ein Entscheid der Kindes- und Erwachsenenschutzbehörde vorliegt.
 
 5.4. Kindesvermögen
 § 49 *
@@ -766,8 +766,7 @@ Inventar
 1 Das Inventar über das Kindesvermögen (Artikel 318 Absatz 2 ZGB1)) ist der Kindes- und Erwachsenenschutzbehörde innert einer von ihr anzusetzenden Frist einzureichen.
 2 Wird die Frist nicht eingehalten, ist das Inventar unvollständig oder fehlerhaft und
 wird der Mangel innert einer Nachfrist nicht behoben, ordnet die Kindes- und Erwachsenenschutzbehörde ein amtliches Inventar an.
-3 Die Steuerbehörden sowie das Notariat sind gegenüber der Kindes- und Erwachsenenschutzbehörde zu Auskünften über die Vermögensverhältnisse des Kindes
-verpflichtet.
+3 Die Steuerbehörden sowie das Notariat sind gegenüber der Kindes- und Erwachsenenschutzbehörde zu Auskünften über die Vermögensverhältnisse des Kindes verpflichtet.
 
 5.5. Beistandschaft *
 § 50 *
@@ -946,7 +945,8 @@ für Grundbuchgebühren;
 6. * für die Kosten des Kantons bei der Sanierung von mit Schadstoffen oder Abfällen belasteten Standorten, soweit die Kosten dem Eigentümer des betroffenen Grundstückes überbunden werden können;
 6a. * für die dem Kanton oder den Gemeinden anfallenden Kosten der Ersatzvornahme beim Anschluss eines Grundstückes ausserhalb der Bauzonen an die
 öffentliche Kanalisation;
-7. * für Forderungen des Kantons aus Konzessionen oder Bewilligungen zur Nutzung öffentlichen Wassers, wenn die Nutzung mit dem betreffenden Grundstück einen engen Zusammenhang aufweist.
+7. * für Forderungen des Kantons aus Bewilligungen oder Konzessionen zur Nutzung öffentlichen Wassers und des Untergrundes, wenn die Nutzung mit dem
+betreffenden Grundstück einen engen Zusammenhang aufweist;
 8. * für Abgaben von Planungsmehrwerten gemäss den §§ 63 bis 65 des Planungsund Baugesetzes4).
 2 Das Grundpfandrecht gemäss Absatz 1 Ziffern 1 bis 4 umfasst die fälligen Betreffnisse des laufenden sowie der beiden vorangegangenen Jahre 5). *
 3 Die gesetzlichen Grundpfandrechte gehen den im Grundbuch eingetragenen Belastungen vor; sie stehen untereinander im gleichen Rang.
@@ -1014,8 +1014,8 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 § 73
 Einführung des Grundbuches
-1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB1) an. Das Grundbuch
-kann auch für Teile einer Gemeinde eingeführt werden.
+1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB1) an. Das Grundbuch kann
+auch für Teile einer Gemeinde eingeführt werden.
 § 74
 Übertragung, nicht eingetragene Rechte
 1 Die im kantonalen Grundbuch eingetragenen Rechtsverhältnisse werden von Amtes
@@ -1633,6 +1633,7 @@ ABl. 35/1999
 Einführungsgesetz zum ZGB (EG ZGB)
 
 Element
+§ 68 Abs. 1, 7.
 § 68 Abs. 1, 8.
 § 68 Abs. 2
 § 69
@@ -1645,6 +1646,7 @@ Element
 § 84
 
 Beschluss
+18.11.2015
 21.12.2011
 15.12.1993
 29.02.2012
@@ -1657,6 +1659,7 @@ Beschluss
 29.02.2012
 
 Inkrafttreten
+01.04.2016
 01.01.2013
 01.01.1994
 01.01.2013
@@ -1669,6 +1672,7 @@ Inkrafttreten
 30.06.2012
 
 Änderung
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1681,6 +1685,7 @@ eingefügt
 geändert
 
 Amtsblatt
+ABl. 48/2015
 ABl. 1/2011
 ABl. 50/1993
 ABl. 10/2012
