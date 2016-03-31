@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/2206/show_as_json"
+version: "2016-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/2775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.01.2015)
+vom 28.04.2009 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -72,25 +72,37 @@ beschliesst:
 
 <sup>1</sup> Die zuständige Dienststelle[^8] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich selbständig ausüben.
 
-###### § 6 Berufsbezeichnungen und Titel \*
+###### § 6 Berufsbezeichnungen, Titel und Bekanntmachungen \*
 
 <sup>1</sup> Für die Berufsbezeichnungen gelten die Bestimmungen des eidgenössischen Medizinalberufegesetzes und der bundesrätlichen Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007[^9].
 
 <sup>2</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden. \*
 
+<sup>3</sup> Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus. \*
+
+<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich selbständigen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^10] über die Bezeichnung von öffentlichen Apotheken. \*
+
 ###### § 7 \* Meldepflichten
 
-<sup>1</sup> Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke sind der zuständigen Dienststelle gemäss § 3 Absatz 1 rechtzeitig zu melden.
+<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich selbständigen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 3 Absatz 1 umgehend zu melden. \*
 
 <sup>2</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, die ihren universitären Medizinalberuf während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der zuständigen Dienststelle gemäss § 3 Absatz 1 schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
 
-<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^10] festgelegt ist.
+<sup>3</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen universitären Medizinalberuf in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^11] festgelegt ist.
 
 <sup>4</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 2 und 3 dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 3 Absatz 1 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der universitären Medizinalberufe ein.
 
+###### § 7a \* Betriebliche Voraussetzungen
+
+<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber müssen über die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufs für die Erbringung ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 über die Einrichtung von Apotheken.
+
 ###### § 8 Aufzeichnungspflicht
 
-<sup>1</sup> Personen, die einen universitären Medizinalberuf ausüben, haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person beziehungsweise zum Tier, zur Diagnose sowie über den Zeitpunkt und die Art der Behandlung enthalten.
+<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen. \*
+
+<sup>1<sup>bis</sup></sup> Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden. Die Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein. \*
+
+<sup>1<sup>ter</sup></sup> Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen auch im Falle der Aufgabe der Tätigkeit für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch für den Fall ihres Todes. Das Berufsgeheimnis ist zu wahren. \*
 
 <sup>2</sup> Für die Aufzeichnungen über die abgegebenen und die hergestellten Arzneimittel gelten die Bestimmungen der eidgenössischen und der kantonalen Heilmittelgesetzgebung.
 
@@ -130,9 +142,9 @@ beschliesst:
 <sup>2</sup> Sie dürfen
 
 - a. Röntgenbilder des Bewegungsapparates anfertigen,
-- b. \* im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden.
+- b. \* im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der Dienststelle Gesundheit und Sport bezeichnet werden, sowie Arzneimittel nach Artikel 4 Unterabsatz b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 1995[^12] verordnen.
 
-<sup>3</sup> Sie dürfen keine Arzneimittel der Abgabekategorien A, B, C und D abgeben. Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin zuzuweisen, wenn Krankheiten vorliegen, die nicht durch manipulative Massnahmen behandelt werden können.
+<sup>3</sup> Sie dürfen keine Arzneimittel der Abgabekategorien A bis D abgeben. Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin zuzuweisen, wenn Krankheiten vorliegen, die nicht durch chiropraktische Massnahmen behandelt werden können. \*
 
 ###### § 14 Apothekerinnen und Apotheker
 
@@ -156,21 +168,51 @@ beschliesst:
 
 # 3 Stellvertretung und Assistenz
 
-###### § 16 Bewilligungsvoraussetzungen
+###### § 16 Stellvertretung \*
 
-<sup>1</sup> Zur Stellvertretung und zur Assistenz wird zugelassen, wer die Voraussetzungen zur fachlich selbständigen Berufsausübung in einem universitären Medizinalberuf erfüllt.
+<sup>1</sup> Zur Stellvertretung wird zugelassen, wer die Voraussetzungen zur fachlich selbständigen Tätigkeit im betreffenden universitären Medizinalberuf erfüllt. \*
 
-<sup>2</sup> Ausserdem können zugelassen werden
+<sup>2</sup> Die Bewilligung wird der vertretenen universitären Medizinalperson für die Dauer der begründeten vorübergehenden Verhinderung erteilt, längstens jedoch für sechs Monate. Sie kann aus wichtigen Gründen verlängert werden. Für die Stellvertretung von Apothekerinnen und Apothekern kann die Bewilligung unbefristet erteilt werden. \*
 
-- a. Kandidatinnen und Kandidaten der Humanmedizin, die an einer schweizerischen medizinischen Fakultät immatrikuliert sind und mindestens sechs Wochen des Wahlstudienjahres beim betreffenden Arzt oder bei der betreffenden Ärztin absolviert haben,
-- b. Kandidatinnen und Kandidaten der Zahnmedizin, die an einer schweizerischen zahnmedizinischen Fakultät immatrikuliert sind und vier klinische Semester absolviert haben,
-- c. Kandidatinnen und Kandidaten der Tiermedizin, die an einer schweizerischen veterinärmedizinischen Fakultät immatrikuliert sind und vier klinische Semester absolviert haben,
-- d. Apothekerassistentinnen und -assistenten mit mindestens einem Jahr beruflicher Erfahrung in der gleichen Apotheke,
-- e. Chiropraktorinnen und Chiropraktoren mit einem anerkannten Diplom in Chiropraktik.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
 
-###### § 17 Befristung
+<sup>3</sup> Erfolgt die Stellvertretung durch eine universitäre Medizinalperson, die im Kanton Luzern bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung. \*
 
-<sup>1</sup> Stellvertreter- und Assistentenbewilligungen sind zu befristen. Sie können verlängert werden.
+###### § 17 Assistenz \*
+
+<sup>1</sup> Als Assistentinnen und Assistenten gelten Personen, die unter fachlicher Kontrolle einer universitären Medizinalperson mit Berufsausübungsbewilligung in einem Medizinalberuf tätig sind. \*
+
+<sup>2</sup> Die Bewilligung für die Beschäftigung einer Assistenz wird einer universitären Medizinalperson erteilt, wenn der Assistent oder die Assistentin \*
+
+- a. ein eidgenössisches oder ein als gleichwertig anerkanntes ausländisches Diplom gemäss Medizinalberufegesetz besitzt,
+- b. vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet.
+
+Ärztinnen und Ärzte sowie Chiropraktorinnen und Chiropraktoren müssen sich zusätzlich in Weiterbildung zu einem eidgenössischen Weiterbildungstitel gemäss Medizinalberufegesetz befinden.
+
+<sup>3</sup> Die Bewilligung ist befristet: \*
+
+- a. bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
+- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^13] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
+
+<sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen. \*
+
+<sup>5</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Assistenten oder der Assistentin angemessene fachliche Kontrolle. Er oder sie hat in der Regel anwesend zu sein. \*
+
+###### § 17a \* Praktikantinnen und Praktikanten
+
+<sup>1</sup> Personen, die sich in einem universitären Medizinalberuf ausbilden lassen, dürfen von einer universitären Medizinalperson mit Berufsausübungsbewilligung während längstens zwölf Monaten ohne Bewilligung als fachlich kontrolliert tätige Praktikantinnen oder Praktikanten beschäftigt werden, wenn sie
+
+- a. an einer eidgenössischen oder einer gleichwertigen ausländischen Hochschule einen entsprechenden Bachelorabschluss erlangt haben,
+- b. für den betreffenden Masterstudiengang immatrikuliert sind und
+- c. seit der Immatrikulation für den Masterstudiengang die gemäss geltender Studienordnung erforderliche Anzahl Kreditpunkte geleistet haben.
+
+Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 Absatz 1 zu melden.
+
+<sup>2</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie hat anwesend zu sein.
 
 # 4 Obduktion und Organentnahme
 
@@ -178,18 +220,19 @@ beschliesst:
 
 <sup>1</sup> Hat sich die verstorbene Person nicht zu einer Obduktion geäussert, sind folgende Personen als nächste Angehörige der Reihe nach berechtigt, einer solchen zuzustimmen oder sie abzulehnen:
 
-- a. Personen, die in einer Patientenverfügung zur Vertretung bei medizinischen Massnahmen bezeichnet wurden,
-- b. der gesetzliche Vertreter oder die gesetzliche Vertreterin,
-- c. der Ehegatte oder die Ehegattin, der Partner oder die Partnerin bei einer eingetragenen Partnerschaft beziehungsweise der Lebenspartner oder die Lebenspartnerin,
-- d. die urteilsfähigen Nachkommen,
-- e. die Eltern,
-- f. die Geschwister.
+- a. \* die in einer Patientenverfügung oder in einem Vorsorgeauftrag bezeichnete Person,
+- b. \* der Beistand oder die Beiständin mit einem Vertretungsrecht bei medizinischen Massnahmen,
+- c. \* wer als Ehegatte oder Ehegattin, eingetragener Partner oder eingetragene Partnerin einen gemeinsamen Haushalt mit der urteilsunfähigen Person führt oder ihr regelmässig und persönlich Beistand leistet,
+- d. \* die Person, die mit der urteilsunfähigen Person einen gemeinsamen Haushalt führt und ihr regelmässig und persönlich Beistand leistet,
+- e. \* die Nachkommen, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten,
+- f. \* die Eltern, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten,
+- g. \* die Geschwister, wenn sie der urteilsunfähigen Person regelmässig und persönlich Beistand leisten.
 
 <sup>2</sup> Die Personen gemäss Absatz 1 können Einsicht in den Obduktionsbefund verlangen, sofern sich die verstorbene Person nicht dagegen ausgesprochen hat oder anderweitige gesetzliche Gründe entgegenstehen.
 
 ###### § 19 Organentnahme
 
-<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^11].
+<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^14].
 
 <sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale Ethikkommission.
 
@@ -197,7 +240,7 @@ beschliesst:
 
 ###### § 20 Strafbestimmungen
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6, 7 Absätze 1–4, 8 Absatz 1, 9 und 11–16 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6, 7, 8, 9 und 11–17a übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
 
 ###### § 21 Bisherige Bewilligungen
 
@@ -205,7 +248,7 @@ beschliesst:
 
 ###### § 22 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^12] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985[^15] wird aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -223,9 +266,43 @@ G 2009 89
 | § 3 Abs. 3 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 4 Abs. 1 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 6 | 16.03.2012 | 01.05.2012 | Titel geändert | G 2012 83 |
+| § 6 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 6 Abs. 2 | 16.03.2012 | 01.05.2012 | eingefügt | G 2012 83 |
+| § 6 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 6 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 7 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
+| § 7 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 7a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 8 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 8 Abs. 1<sup>bis</sup> | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 8 Abs. 1<sup>ter</sup> | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 13 Abs. 2, b. | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
+| § 13 Abs. 2, b. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 13 Abs. 3 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 16 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
+| § 16 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 16 Abs. 2 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 16 Abs. 2, a. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
+| § 16 Abs. 2, b. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
+| § 16 Abs. 2, c. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
+| § 16 Abs. 2, d. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
+| § 16 Abs. 2, e. | 23.02.2016 | 01.04.2016 | aufgehoben | G 2016 12 |
+| § 16 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 17 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
+| § 17 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 17 Abs. 2 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 17 Abs. 3 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 17 Abs. 4 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 17 Abs. 5 | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 17a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 18 Abs. 1, a. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 18 Abs. 1, b. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 18 Abs. 1, c. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 18 Abs. 1, d. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 18 Abs. 1, e. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 18 Abs. 1, f. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 18 Abs. 1, g. | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 20 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -240,6 +317,40 @@ G 2009 89
 | 16.03.2012 | 01.05.2012 | § 6 Abs. 2 | eingefügt | G 2012 83 |
 | 29.10.2013 | 01.12.2013 | § 3 Abs. 2 | geändert | G 2013 570 |
 | 29.10.2013 | 01.12.2013 | § 7 | geändert | G 2013 570 |
+| 23.02.2016 | 01.04.2016 | § 6 | Titel geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 6 Abs. 3 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 6 Abs. 4 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 7 Abs. 1 | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 7a | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 8 Abs. 1 | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 8 Abs. 1<sup>bis</sup> | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 8 Abs. 1<sup>ter</sup> | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 13 Abs. 2, b. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 13 Abs. 3 | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 | Titel geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 1 | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 2 | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 2, a. | aufgehoben | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 2, b. | aufgehoben | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 2, c. | aufgehoben | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 2, d. | aufgehoben | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 2, e. | aufgehoben | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 16 Abs. 3 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17 | Titel geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17 Abs. 1 | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17 Abs. 2 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17 Abs. 3 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17 Abs. 4 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17 Abs. 5 | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 17a | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, a. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, b. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, c. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, d. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, e. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, f. | geändert | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 18 Abs. 1, g. | eingefügt | G 2016 12 |
+| 23.02.2016 | 01.04.2016 | § 20 Abs. 1 | geändert | G 2016 12 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
@@ -250,6 +361,9 @@ G 2009 89
 [^7]: SR 811.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^8]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
 [^9]: SR 811.112.0. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^10]: SR 935.01
-[^11]: SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^12]: G 1985 192 (SRL Nr. 805)
+[^10]: SRL Nr. 830. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^11]: SR 935.01
+[^12]: SR 832.112.31
+[^13]: SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^14]: SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^15]: G 1985 192 (SRL Nr. 805)
