@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 short: "PublG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Bundesblatt
 170.512
 
 (Publikationsgesetz, PublG)
-vom 18. Juni 2004 (Stand am 1. Januar 2016)
+vom 18. Juni 2004 (Stand am 1. April 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 173 Absatz 2 der Bundesverfassung (BV)1,
@@ -81,7 +81,7 @@ Noch nicht in Kraft.
 
 170.512
 
-Bündesbehörden im Allgemeinen
+Bundesbehörden im Allgemeinen
 
 2. Abschnitt: Amtliche Sammlung des Bundesrechts
 Art. 2
@@ -249,7 +249,7 @@ Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 
 170.512
 
-Bündesbehörden im Allgemeinen
+Bundesbehörden im Allgemeinen
 
 2 Verträge und Beschlüsse nach den Artikeln 3 und 4, deren Inkrafttreten zum Zeit-
 
@@ -394,7 +394,7 @@ Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 201
 170.512
 f.
 
-Bündesbehörden im Allgemeinen
+Bundesbehörden im Allgemeinen
 
 die einfachen Bundesbeschlüsse, die nicht nach Artikel 2 Buchstabe h in der
 AS veröffentlicht werden;
@@ -433,10 +433,7 @@ Art. 13a
 1 Auf der Publikationsplattform werden des Weiteren veröffentlicht:
 
 a.27 …
-b.
-
-die Unterlagen zu Vernehmlassungen und Anhörungen im Sinne des Vernehmlassungsgesetzes vom 18. März 200528;
-
+b.28 die Unterlagen zu Vernehmlassungen im Sinne des Vernehmlassungsgesetzes vom 18. März 200529;
 c.
 
 vergangene Fassungen des Bundesrechts;
@@ -454,6 +451,7 @@ der Gesetzgebung haben, auf der Publikationsplattform veröffentlicht werden.
 26
 27
 28
+29
 
 6
 
@@ -464,6 +462,8 @@ Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
 Noch nicht in Kraft.
+Fassung gemäss Ziff. III des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
+(AS 2015 3977, 2016 925; BBl 2013 7057 8875).
 SR 172.061
 
 Publikationsgesetz
@@ -473,7 +473,7 @@ Publikationsgesetz
 5. Abschnitt: Gemeinsame Bestimmungen
 Art. 14
 
-Sprachen der veröffentlichten Texte29
+Sprachen der veröffentlichten Texte30
 
 1 Die Veröffentlichung erfolgt gleichzeitig in den Amtssprachen Deutsch, Franzö-
 
@@ -495,18 +495,18 @@ die Betroffenen diese Texte ausschliesslich in der Originalsprache benützen.
 desverwaltung sowie von Organisationen und Personen des öffentlichen oder des
 privaten Rechts nach Artikel 13 Absatz 2 nur in der Amtssprache des betroffenen
 Sprachgebietes veröffentlicht werden, sofern sie von ausschliesslich lokaler Bedeutung sind.
-4 Für die Übersetzung der Unterlagen zu Vernehmlassungen und Anhörungen gilt
+4 Für die Übersetzung der Unterlagen zu Vernehmlassungen gilt die Gesetzgebung
 
-die Gesetzgebung über das Vernehmlassungsverfahren30.31
+über das Vernehmlassungsverfahren31.32
 5 Die Veröffentlichung von Texten in Rätoromanisch richtet sich nach Artikel 11 des
 
-Sprachengesetzes vom 5. Oktober 200732.33
+Sprachengesetzes vom 5. Oktober 200733.34
 6 Auf
 
 der Publikationsplattform veröffentlichte Texte von besonderer Tragweite
-oder internationalem Interesse können in weiteren Sprachen, insbesondere in Englisch, veröffentlicht werden.34
+oder internationalem Interesse können in weiteren Sprachen, insbesondere in Englisch, veröffentlicht werden.35
 
-Art. 14a35
+Art. 14a36
 
 Erlasse der Bundesversammlung
 
@@ -514,19 +514,19 @@ Erlasse der Bundesversammlung
 
 sammlung in den drei Amtssprachen in der von den Räten angenommenen endgültigen Fassung.
 
-29
 30
 31
 32
 33
 34
 35
+36
 
 Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
 SR 172.061 und 172.061.1
-Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
-(AS 2015 3977; BBl 2013 7057).
+Eingefügt durch Ziff. III des BG vom 26. Sept. 2014, in Kraft seit 1. April 2016
+(AS 2015 3977, 2016 925; BBl 2013 7057 8875).
 SR 441.1
 Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
@@ -539,12 +539,12 @@ Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 
 170.512
 
-Bündesbehörden im Allgemeinen
+Bundesbehörden im Allgemeinen
 
 2 Dabei ist sie nur befugt, die Information über die Referendumsfrist, den Ablauf der
 
 Referendumsfrist und die Inkraftsetzung hinzuzufügen, fehlende AS-, BBl- und SRReferenzen zu ergänzen sowie gestalterische Anpassungen vorzunehmen.
-Art. 1536
+Art. 1537
 
 Massgebende Fassung
 
@@ -556,7 +556,7 @@ auf die verwiesen wird.
 3 Welche Fassung von völkerrechtlichen Verträgen und von Beschlüssen des inter-
 
 nationalen Rechts massgebend ist, richtet sich nach deren Bestimmungen.
-Art. 1637
+Art. 1638
 
 Gedruckte Fassungen
 
@@ -571,7 +571,7 @@ vertrieben werden.
 
 und im BBl veröffentlichten Texten bereitgestellt werden, sowie die Stellen, bei
 denen sie hinterlegt werden.
-Art. 16a38
+Art. 16a39
 
 Datensicherheit
 
@@ -579,20 +579,20 @@ Der Bundesrat legt die notwendigen Massnahmen fest, um die Authentizität, die
 Integrität und die Aufbewahrung der auf der Publikationsplattform veröffentlichten
 Texte sowie den störungsfreien Betrieb der Publikationsplattform zu gewährleisten;
 er berücksichtigt dabei den Stand der Technik.
-Art. 16b39
+Art. 16b40
 
 Datenschutz
 
 1 Veröffentlichungen nach diesem Gesetz können Personendaten enthalten; insbe-
 
 sondere können sie auch besonders schützenswerte Personendaten nach Artikel 3
-Buchstabe c des Bundesgesetzes vom 19. Juni 199240 über den Datenschutz ent-
+Buchstabe c des Bundesgesetzes vom 19. Juni 199241 über den Datenschutz ent-
 
-36
 37
 38
 39
 40
+41
 
 8
 
@@ -620,8 +620,8 @@ Zweck erfordert.
 
 line-Veröffentlichung den Schutz von besonders schützenswerten Personendaten
 sicherzustellen; er berücksichtigt dabei den Stand der Technik.
-Art. 1741
-Art. 1842
+Art. 1742
+Art. 1843
 
 Einsichtnahme
 
@@ -635,7 +635,7 @@ b.
 
 die ausserordentlich veröffentlichten Erlasse, die noch nicht in die AS aufgenommen worden sind (Art. 7 Abs. 4).
 
-Art. 1943
+Art. 1944
 
 Gebühren
 
@@ -645,16 +645,16 @@ Artikel 18 sind unentgeltlich.
 2 Der Bundesrat regelt die Gebühren für die Abgabe von gedruckten Texten und von
 
 elektronischen Daten nach diesem Gesetz.
-Art. 19a44
+Art. 19a45
 
 Drittanbieter
 
 Der Bundesrat kann für Drittanbieter besondere Bedingungen vorsehen, insbesondere Auflagen für die Verwertung von Daten.
 
-41
 42
 43
 44
+45
 
 Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016
 (AS 2015 3977; BBl 2013 7057).
@@ -669,10 +669,10 @@ Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 
 170.512
 
-Bündesbehörden im Allgemeinen
+Bundesbehörden im Allgemeinen
 
 6. Abschnitt: Schlussbestimmungen
-Art. 19b45
+Art. 19b46
 
 Vollzug
 
@@ -684,13 +684,13 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Das Publikationsgesetz vom 21. März 198646 wird aufgehoben.
+Das Publikationsgesetz vom 21. März 198647 wird aufgehoben.
 Art. 21
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…47
+…48
 Art. 22
 
 Referendum und Inkrafttreten
@@ -698,12 +698,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200548
+Datum des Inkrafttretens: 1. Januar 200549
 
-45
 46
 47
 48
+49
 
 10
 
