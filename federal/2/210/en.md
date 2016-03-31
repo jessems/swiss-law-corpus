@@ -4,8 +4,8 @@ sr: "210"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20160101-en-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20160401/en/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20160401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,6 @@ provided for information purposes only and has no legal force.
 Swiss Civil Code
 of 10 December 1907 (Status as of 1 January 2016)
 
-Please note: this translation does not yet include the amendments of 1.4.2016
 Please note: this translation does not yet include the amendments of 1.1.2017
 
 The Federal Assembly of the Swiss Confederation,
@@ -55,18 +54,19 @@ rights and in the performance of his or her obligations.
 
 Art. 3
 person, there shall be a presumption of good faith.
-AS 24 233, 27 207 und BS 2 3
+
+AS 24 233, 27 207 and BS 2 3
 1
 [CCFL 1 3]. This provision corresponds to Art. 122 of the Federal Constitution of
 18 April 1999 (SR 101).
 2
 Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 3
 BBl 1904 IV 1, 1907 VI 367
 4
-Amended by No I 1 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1). This amendment is taken into consideration
+Term in accordance with No I 1 of the Federal Act of 26 June 1998, in force since
+1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). This amendment is taken into consideration
 throughout the Code.
 
 1
@@ -148,8 +148,8 @@ public document
 
 evidenced by them, unless their content is shown to be incorrect.
 
-Amended by No I 1 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1). This amendment is taken into consideration
+Term in accordance with No I 1 of the Federal Act of 26 June 1998, in force since
+1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). This amendment is taken into consideration
 throughout the Code.
 SR 220
 
@@ -200,14 +200,16 @@ c. …
 7
 8
 9
+
 10
 
 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
 from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), with effect from 1 Jan. 2013 (AS 2011 725;
+BBl 2006 7001).
 Repealed by No I of the Federal Act of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169).
 
 3
@@ -312,7 +314,7 @@ faith.
 erroneously assume that he or she has the capacity to act, he or she is
 liable for the loss or damage incurred.
 Art. 19c18
-4.Strictly
+4. Strictly
 personal rights
 
 1 Persons capable of judgement but lacking capacity to act exercise
@@ -355,9 +357,9 @@ Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 
 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended of margin title in accordance with No I 3 of the Federal Act of 30 June 1972, in
-force since 1 April 1973 (AS 1972 2819 2829, 1973 92; BBl 1971 I 1200).
-Amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
+force since 1 April 1973 (AS 1972 2819, 1973 92; BBl 1971 I 1200).
+Term amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
 
 5
 
@@ -424,7 +426,7 @@ established a domicile in Switzerland.
 6
 
 Amended by Annex No. 8 of the Registered Partnership Act of 18 June 2004, in force
-since 1 Jan. 2007 (SR 211.231).
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
@@ -490,17 +492,17 @@ Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 26 June 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1). This amendment is taken into consideration
+Term in accordance with No I 1 of the Federal Act of 26 June 26 June 1998, in force since
+1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1). This amendment is taken into consideration
 throughout the Code.
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
+(AS 1984 778; BBl 1982 II 636).
 Amended by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
+(AS 1984 778; BBl 1982 II 636).
 
 7
 
@@ -530,9 +532,10 @@ continues to have an offensive effect.
 2 In particular the applicant may request that the rectification or the
 
 judgment be notified to third parties or published.
-3 Claims for damages and satisfaction or for the handing over of
+3 Claims for damages and satisfaction and for handing over profits in
 
-profits are reserved, in accordance with in accordance with the provisions governing agency without authority.
+accordance with the provisions governing agency without authority
+are reserved.
 Art. 28b33
 b. Violence,
 threats or
@@ -581,15 +584,14 @@ with the landlord’s consent, transfer the rights and obligations
 under the lease to the applicant alone.
 
 Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
+(AS 1984 778; BBl 1982 II 636).
 Amended by No I of the Federal Act of 23 June 2006 (Protection of the Personality
-against Violence, Threats and Harassment), in force since 1 July 2007
-(AS 2007 137 139; BBl 2005 6871 6897).
+against Violence, Threats and Harassment), in force since 1 July 2007 (AS 2007 137;
+BBl 2005 6871 6897).
 Inserted by No I of the Federal Act of 16 Dec. 1983 (AS 1984 778; BBl 1982 II 636).
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000
-(SR 272). Amended by No I of the Federal Act of 23 June 2006 (Protection of the
-Personality against Violence, Threats and Harassment), in force since 1 July 2007
-(AS 2007 137 139; BBl 2005 6871 6897).
+Amended by No I of the Federal Act of 23 June 2006 (Protection of the Personality
+against Violence, Threats and Harassment), in force since 1 July 2007 (AS 2007 137;
+BBl 2005 6871 6897).
 
 Swiss Civil Code
 
@@ -599,9 +601,11 @@ Swiss Civil Code
 
 order the immediate expulsion of the offending party from the joint
 dwelling and shall enact rules governing the procedure.
-Art. 28c-Art. 28f34
+Art. 28c–28f34
+3. …
+
 Art. 28g35
-3. Right of reply
+4. Right of reply
 a. Principle36
 
 1 Any person whose personality rights are directly affected by a repre-
@@ -631,13 +635,7 @@ latest within three months of publication.
 2 The media company must immediately inform the author of the reply
 
 when it will be published or why it is rejected.
-Art. 28k39
-d. Publication
 
-1 The reply must be published as soon as possible and in such a man-
-
-ner as to ensure that it reaches the same audience or readership as the
-contentious representation.
 34
 
 35
@@ -645,22 +643,19 @@ contentious representation.
 
 37
 38
-39
 
 Inserted by No I of the Federal Act of 16 Dec. 1983 (AS 1984 778; BBl 1982 II 636).
 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
 from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
+(AS 1984 778; BBl 1982 II 636).
 Amended by No I of the Federal Act of 23 June 2006 (Protection of the Personality
-against Violence, Threats and Harassment), in force since 1 July 2007
-(AS 2007 137 139; BBl 2005 6871 6897).
+against Violence, Threats and Harassment), in force since 1 July 2007 (AS 2007 137;
+BBl 2005 6871 6897).
 Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
+(AS 1984 778; BBl 1982 II 636).
 Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
-Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
+(AS 1984 778; BBl 1982 II 636).
 
 9
 
@@ -668,6 +663,13 @@ Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
 
 Swiss Civil Code
 
+Art. 28k39
+d. Publication
+
+1 The reply must be published as soon as possible and in such a man-
+
+ner as to ensure that it reaches the same audience or readership as the
+contentious representation.
 2 The reply must be identified as such; the media company is not
 
 permitted to make any addition except to state whether it stands by its
@@ -708,10 +710,8 @@ a. General43
 
 change his or her name for good cause.44
 2 …45
-3 A person adversely affected by a change of name may contest the
 
-same in court within one year of learning thereof.
-
+39
 40
 41
 42
@@ -722,14 +722,17 @@ same in court within one year of learning thereof.
 10
 
 Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
-(AS 1984 778 782; BBl 1982 II 636).
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
+(AS 1984 778; BBl 1982 II 636).
+Inserted by No I of the Federal Act of 16 Dec. 1983, in force since 1 July 1985
+(AS 1984 778; BBl 1982 II 636).
+Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
 from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
 since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 Repealed by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), with effect
 from 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 
@@ -737,6 +740,9 @@ Swiss Civil Code
 
 210
 
+3 A person adversely affected by a change of name may contest the
+
+same in court within one year of learning thereof.
 Art. 30a46
 b. On the death
 of a spouse
@@ -792,24 +798,24 @@ death
 1 If it is highly probable that a person is dead because he or she has
 
 Art. 35
+
+46
+
 disappeared in extremely life-threatening circumstances or has been
 missing for a lengthy period without any sign of life, the court may
 declare that person presumed dead on application by any person
 deriving rights from his or her death.
-2 …47
-
-46
-47
 
 Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
 since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
 
 11
 
 210
 
 Swiss Civil Code
+
+2 …47
 
 Art. 36
 2. Procedure
@@ -855,33 +861,34 @@ I. In general
 
 1.
 
-a person’s particulars, such as those relating to birth, marriage
-and death;
-
-2.51 a person’s status under the law of persons and family law,
-such as majority, parentage and marriage;
-3.
+47
 48
 49
 50
-51
 
 12
 
-names;
+a person’s particulars, such as those relating to birth, marriage
+and death;
 
+Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I 1 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I of the Federal Act of 5 Oct. 2001 (Electronic civil register), in force
-since 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
 
 210
 
 Swiss Civil Code
+
+2.51 a person’s status under the law of persons and family law,
+such as majority, parentage and marriage;
+3.
+
+names;
 
 4.
 
@@ -931,16 +938,19 @@ Art. 43
 2. By the register
 authorities
 
+51
 52
 53
 
 The register authorities must of their own accord rectify mistakes
 resulting from an obvious oversight or error.
 
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I of the Federal Act of 5 Oct. 2001 (Electronic civil register), in force
-since 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
+since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
 Repealed by No I of the Federal Act of 5 Oct. 2001 (Electronic civil register), with effect
-from 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
+from 1 July 2004 (AS 2004 2911; BBl 2001 1639).
 
 13
 
@@ -994,7 +1004,7 @@ Art. 44
 B. Organisation
 I. Civil register
 authorities
-1. they maintain the civil register.
+1. they maintain the civil register;
 1. Civil registrars
 
 54
@@ -1009,23 +1019,23 @@ authorities
 
 2.
 
-they make notifications and provide extracts.
+they make notifications and provide extracts;
 
 3.
 
 they carry out the preparatory procedure for weddings and
-conduct the wedding ceremony.
+conduct the wedding ceremony;
 
 Introduced by No I of the Federal Act of 5 Oct. 2001 (Electronic civil register), in force
-since 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
+since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
 Inserted by No. I 3 of the Federal Act of 15 June 2012 on Measures against Forced
 Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
 SR 143.1
 Amended by Annex 1 No. 4 of the Federal Act of 13 June 2008 on the Federal Police
-Information Systems, in force since 5 Dec. 2008 (SR 361).
+Information Systems, in force since 5 Dec. 2008 (AS 2008 4980; BBl 2006 5061).
 SR 361
 Now: Art. 365.
-Currently the Federal Office of Police
+Currently the Federal Office of Police.
 
 210
 
@@ -1048,21 +1058,21 @@ authorities
 tasks:
 1.
 
-it supervises the register offices.
+it supervises the register offices;
 
 2.
 
-it supports and advises the register offices.
+it supports and advises the register offices;
 
 3.
 
 it assists in maintaining the civil register and in carrying out
-the preparatory procedure for weddings.
+the preparatory procedure for weddings;
 
 4.
 
 it issues directives on recognition and recording of matters relating to civil status that occur abroad and of foreign judicial
-and administrative decisions concerning civil status.
+and administrative decisions concerning civil status;
 
 5.
 
@@ -1105,9 +1115,9 @@ the organisational and technical measures necessary to safeguard data protection
 archiving.
 
 Amended by No I of the Federal Act of 5 Oct. 2001 (Electronic civil register), in force
-since 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
+since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
 Inserted by No I of the Federal Act of 5 Oct. 2001 (Electronic civil register), in force since
-1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
+1 July 2004 (AS 2004 2911; BBl 2001 1639).
 
 15
 
@@ -1138,7 +1148,7 @@ civil register offices are subject to disciplinary measures taken by the
 cantonal supervisory authority.
 2 Disciplinary measures shall consist of reprimands, fines of up to
 
-CHF 1,000 or, in serious cases, removal from office.
+CHF 1000 or, in serious cases, removal from office.
 3 The right to prosecute is reserved.
 
 Art. 48
@@ -1150,16 +1160,20 @@ I. Federal law
 2 In particular it regulates:
 
 1.
-2.
+
+3.
 
 the registers to be maintained and the information to be recorded;
 the use of the OASI number in accordance with Article 50c of
 the Federal Act of 20 December 194664 on the Old-Age and
-Survivors' Insurance for the purpose of electronic data exchange between official registers of persons.
+Survivors' Insurance for the purpose of electronic data exchange between official registers of persons;
+the maintenance of the register;
 
-3.
+4.
 
 supervision.65
+
+2.
 
 3 To ensure technically reliable implementation the Federal Council
 
@@ -1169,20 +1183,14 @@ personnel in the civil register service and for the function of registrar.
 5 It determines the conditions on which it is permissible by electronic
 
 means:
-
+1.
 63
 64
 65
 
 16
 
-1.
-
 to provide civil status information;
-
-2.
-
-to make declarations concerning civil status;
 
 SR 170.32
 SR 831.10; AS 2006 5259 (BBl 2006 5777)
@@ -1192,6 +1200,10 @@ since 1 Jan. 2008 (SR 431.02).
 210
 
 Swiss Civil Code
+
+2.
+
+to make declarations concerning civil status;
 
 3.
 
@@ -1230,23 +1242,15 @@ Art. 53
 B. Legal
 capacity
 
-Legal entities have all the rights and duties other than those which
-presuppose intrinsically human attributes, such as gender, age or
-kinship.
-Art. 54
-
-C. Capacity to
-act
-I. requirements
-
 66
 67
 
-Legal entities have capacity to act once the governing bodies required
-by law and their articles of association have been appointed.
+Legal entities have all the rights and duties other than those which
+presuppose intrinsically human attributes, such as gender, age or
+kinship.
 
 Inserted by No I of the Federal Act of 5 Oct. 2001 (Electronic Civil Register), in force
-since 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
+since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
 Amended by No I 1 of the Federal Act of 12 Dec. 2014 on the Implementation of the 2012
 Revision of the Recommendations of the Financial Action Task Force, in force since
 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
@@ -1257,7 +1261,15 @@ Revision of the Recommendations of the Financial Action Task Force, in force sin
 
 Swiss Civil Code
 
+Art. 54
+C. Capacity
+to act
+I. Requirements
+
+Legal entities have capacity to act once the governing bodies required
+by law and their articles of association have been appointed.
 Art. 55
+
 II. Action on
 behalf of the
 legal entity
@@ -1306,10 +1318,6 @@ company law
 of persons which pursue a commercial purpose are
 subject to the provisions on companies and cooperatives.
 
-3 Common land cooperatives and similar bodies remain subject to the
-
-provisions of cantonal law.
-
 68
 
 69
@@ -1318,14 +1326,18 @@ provisions of cantonal law.
 
 Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 Amended by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 
 210
 
 Swiss Civil Code
+
+3 Common land cooperatives and similar bodies remain subject to the
+
+provisions of cantonal law.
 
 Chapter Two: Associations
 Art. 60
@@ -1352,8 +1364,14 @@ appointed, the association is eligible for entry in the commercial
 register.
 2 The association must be registered if it:
 
-1. conducts a commercial operation in pursuit of its objects;
-2. is subject to an audit requirement.71
+1.
+
+conducts a commercial operation in pursuit of its objects;
+
+2.
+
+is subject to an audit requirement.71
+
 3 The articles of association and a list of committee members must be
 
 enclosed with the application for registration.
@@ -1378,19 +1396,18 @@ provisions apply.
 2 Mandatory provisions of law cannot be altered by the articles of
 
 association.
-
 70
 
 71
 
 Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 
 19
 
@@ -1482,11 +1499,11 @@ auditors if two of the following figures are exceeded in two successive
 business years:
 1.
 
-total assets of CHF 10 million,
+total assets of CHF 10 million;
 
 2.
 
-turnover of CHF 20 million,
+turnover of CHF 20 million;
 
 3.
 
@@ -1515,20 +1532,20 @@ are free to make such auditing arrangements as they deem fit.
 
 Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
-companies and modifications to the law on companies limited by shares, cooperatives,
-the commercial register and company names) (AS 2007 4791 4839; BBl 2002 3148,
-2004 3969). Amended by Annex No. 1 of the Federal Act of 23 Dec. 2011 (Accounting
-Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+companies and modifications to the law on companies limited by shares, cooperatives, the
+commercial register and company names; AS 2007 4791; BBl 2002 3148, 2004 3969).
+Amended by Annex No. 1 of the Federal Act of 23 Dec. 2011 (Accounting Law), in force
+since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 SR 220
 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 SR 220
-Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA –
+Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA;
 SR 171.10).
 
 21
@@ -1598,10 +1615,10 @@ quires a resolution by the members and good cause.
 
 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 Amended by No I of the Federal Act of 17 Dec. 2004 (Determination of Subscription
-Duties for Association Members), in force since 1 June 2005 (AS 2005 2117 2118;
+Duties for Association Members), in force since 1 June 2005 (AS 2005 2117;
 BBl 2004 4835 4843).
 
 Swiss Civil Code
@@ -1667,7 +1684,7 @@ competent authority or an interested party may apply for a court order
 of dissolution.
 
 Inserted by No I of the Federal Act of 17 Dec. 2004 (Determination of Subscription
-Duties for Association Members), in force since 1 June 2005 (AS 2005 2117 2118;
+Duties for Association Members), in force since 1 June 2005 (AS 2005 2117;
 BBl 2004 4835 4843).
 
 23
@@ -1727,13 +1744,13 @@ The foundation charter shall stipulate the foundation’s governing
 bodies and the manner in which it is to be administered.
 
 Amended by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 
 Swiss Civil Code
 
@@ -1768,6 +1785,13 @@ Art. 83c88
 2. Supervisory
 authority
 
+The external auditors must provide the supervisory authority with a
+copy of the audit report and all important communications with the
+foundation.
+Art. 83d89
+
+IV. Organisational defects
+
 84
 
 85
@@ -1776,26 +1800,32 @@ authority
 87
 88
 
-The external auditors must provide the supervisory authority with a
-copy of the audit report and all important communications with the
-foundation.
+89
 
-Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations)
-(AS 2005 4545; BBl 2003 8153 8191). Amended by Annex No. 1 of the Federal Act of
-23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679;
-BBl 2008 1589).
+1 If the planned system of organisation proves inadequate or if the
+
+foundation lacks one of the prescribed governing bodies or one such
+body is not lawfully constituted, the supervisory authority must take
+the necessary measures. In particular it may:
+
+Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations; AS 2005 4545;
+BBl 2003 8153 8191). Amended by Annex No. 1 of the Federal Act of 23 Dec. 2011
+(Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 SR 220
-Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations)
-(AS 2005 4545; BBl 2003 8153 8191). Amended by Annex No 1 of the Federal Act of
-16 Dec. 2005 (Law on limited liability companies and modifications to the law on
-companies limited by shares, cooperatives, the commercial register and company names),
-in force since 1 Jan. 2008 (AS 2007 4791 4839;
-BBl 2002 3148, 2004 3969).
+Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations; AS 2005 4545;
+BBl 2003 8153 8191). Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law
+on limited liability companies and modifications to the law on companies limited by
+shares, cooperatives, the commercial register and company names), in force since
+1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 SR 220
 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
+Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
+companies and modifications to the law on companies limited by shares, cooperatives, the
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 
 25
 
@@ -1803,14 +1833,6 @@ commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
 
 Swiss Civil Code
 
-Art. 83d89
-IV. Organisational defects
-
-1 If the planned system of organisation proves inadequate or if the
-
-foundation lacks one of the prescribed governing bodies or one such
-body is not lawfully constituted, the supervisory authority must take
-the necessary measures. In particular it may:
 1.
 
 set a time limit within which the foundation must restore the
@@ -1843,10 +1865,11 @@ vision at cantonal level.90
 
 are used for their declared purpose.
 Art. 84a91
-Cbis. Measures in 1 Where there are grounds for concern that the foundation is overthe event of
+C . Measures in 1 Where there are grounds for concern that the foundation is overthe event of
 overindebtedness indebted or will no longer be able to meet its obligations in the longer
 and insolvency
 term, its board of trustees must draw up an interim balance sheet at
+bis
 
 liquidation values and submit it to the external auditors. If the foundation has no external auditors, the board of trustees must submit the
 interim balance sheet to the supervisory authority.
@@ -1854,26 +1877,6 @@ interim balance sheet to the supervisory authority.
 
 or will no longer be able to meet its obligations in the longer term, it
 must submit the interim balance sheet to the supervisory authority.
-89
-
-90
-91
-
-26
-
-Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
-companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
-Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
-Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
-
-Swiss Civil Code
-
-210
-
 3 The supervisory authority shall direct the board of trustees to take
 
 the necessary measures. If it fails to do so, the supervisory authority
@@ -1881,6 +1884,21 @@ takes such measures itself.
 4 If necessary, the supervisory authority shall take legal enforcement
 
 measures; the provisions of company law on commencement or deferral of compulsory dissolution apply mutatis mutandis.
+
+90
+91
+
+26
+
+Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+
+Swiss Civil Code
+
+210
+
 Art. 84b92
 Art. 8593
 D. Modification
@@ -1902,8 +1920,9 @@ the competent federal or cantonal authority may amend the objects of
 supervisory
 the foundation where the original objects have altered in significance
 authority or the
-board of trustees or effect to such an extent that the foundation has plainly become
-94
+or effect to such an extent that the foundation has plainly become
+board of
+trustees94
 estranged from the founder’s intentions.95
 2 Subject to the same requirements, conditions that are detrimental to
 
@@ -1922,26 +1941,34 @@ disposition
 since the foundation was established or since the last amendment
 requested by the founder.
 
+2 Where the foundation pursues public or charitable objects within the
+
+meaning of Art. 56 lit. g of the Federal Act of 14 December 1990 on
+Direct Federal Taxation97, such new objects must likewise be public or
+charitable.
+
 92
 
 93
 94
 95
 96
+97
 
-Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations)
-(AS 2005 4545; BBl 2003 8153 8191). Repealed by Annex No 1 of the Federal Act of
-16 Dec. 2005 (Law on limited liability companies and modifications to the law on
-companies limited by shares, cooperatives, the commercial register and company names),
-with effect from 1 Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+Inserted by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations; AS 2005 4545;
+BBl 2003 8153 8191). Repealed by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law
+on limited liability companies and modifications to the law on companies limited by
+shares, cooperatives, the commercial register and company names), with effect from
+1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 Amended by No I of the Federal Act of 8 Oct. 2004 (Law on Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 Amended by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 Amended by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 Inserted by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+SR 642.11
 
 27
 
@@ -1949,11 +1976,6 @@ Inserted by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in forc
 
 Swiss Civil Code
 
-2 Where the foundation pursues public or charitable objects within the
-
-meaning of Art. 56 lit. g of the Federal Act of 14 December 1990 on
-Direct Federal Taxation97, such new objects must likewise be public or
-charitable.
 3 The right to amend a foundation’s objects is neither transferable nor
 
 heritable. If the founder is a legal entity, the right extinguishes at the
@@ -2006,18 +2028,23 @@ its objects have become unlawful or immoral.
 2 Family and ecclesiastical foundations shall be dissolved by court
 
 order.
+Art. 89101
+II. Right to apply 1 Any interested party may file an application or bring an action for
+for dissolution,
+deletion from the the dissolution of a foundation.
+register
 
-97
 98
 
-SR 642.11
 Inserted by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 99
 Inserted by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 100 Amended by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+101 Amended by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
+1 Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 
 28
 
@@ -2025,11 +2052,6 @@ Inserted by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in forc
 
 Swiss Civil Code
 
-Art. 89101
-II. Right to apply 1 Any interested party may file an application or bring an action for
-for dissolution,
-deletion from the the dissolution of a foundation.
-register
 2 Dissolution must be reported to the commercial registrar so that the
 
 entry may be deleted.
@@ -2058,15 +2080,16 @@ beneficiaries may sue the foundation for the distribution of
 benefits if they have paid contributions into it or if according to the
 foundation’s regulations they have a legal entitlement to such benefits.
 
-6 The following additional provisions of the Federal Act of 25 June
+6 For employee benefits schemes providing old age, survivors’ and
 
-1982 on Occupational Old Age, Survivors' and Invalidity Pension
-Provision108 apply to employee benefits schemes that provide Old
-Age, Survivors’ and Invalidity Pension Provisions:
-1.109 the definition and principles of occupational pension arrangements and the insurable salary or income (Art. 1, 33a and
+invalidity pensions which are subject to the Vested Benefits Act of
+17 December 1993108 (VBA), the provisions of the Federal Act of 25
+June 1982 on Occupational Old Age, Survivors' and Invalidity Pension Provision (OPA)109 on the following matters apply:110
+1.111 the definition and principles of occupational pension arrangements and the insurable salary or income (Art. 1, 33a and
 33b),
-101
+
 102
+
 103
 104
 105
@@ -2074,24 +2097,29 @@ Age, Survivors’ and Invalidity Pension Provisions:
 107
 108
 109
+110
+111
 
-Amended by No I of the Federal Act of 8 Oct. 2004 (Law of Foundations), in force since
-1 Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
-Originally Art. 89bis. Inserted by No II of the Federal Act of 21 March 1958, in force since
-1 July 1958 (AS 1958 379 381; BBl 1956 II 825).
-Amended by No II Art. 2 No 1 of the Federal Act of 25 June 1971, in force since 1 Jan.
-1972 (AS 1971 1465; BBl 1967 II 241).
+Inserted by No II of the Federal Act of 21 March 1958, in force since 1 July 1958
+(AS 1958 379; BBl 1956 II 825). Originally Art. 89bis, until the entry into force of the
+Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of
+Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No II Art. 2 No 1 of the Federal Act of 25 June 1971, in force since
+1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
 SR 220
-Amended by No II Art. 2 No 1 of the Federal Act of 25 June 1971, in force since 1 Jan.
-1972 (AS 1971 1465; BBl 1967 II 241).
-Amended by No II Art. 2 No 1 of the Federal Act of 25 June 1971, in force since 1 Jan.
-1972 (AS 1971 1465; BBl 1967 II 241).
-Repealed by No III of the Federal Act of 21 June 1996 (AS 1996 3067;
-BBl 1996 I 564 580).
+Amended by No II Art. 2 No 1 of the Federal Act of 25 June 1971, in force since
+1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+Amended by No II Art. 2 No 1 of the Federal Act of 25 June 1971, in force since
+1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+Repealed by No III of the Federal Act of 21 June 1996, with effect from 1 Jan. 1997
+(AS 1996 3067; BBl 1996 I 564 580).
+SR 831.42
 SR 831.40
+Amended by No I of the Federal Act of 25 Sept. 2015 (Employee Benefits Schemes), in
+force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649).
 Amended by No II 1 of the Federal Act of 11 Dec. 2009 (Measures to Facilitate the
-Employment of Older Persons), in force since 1 Jan. 2011
-(AS 2010 4427; BBl 2007 5669).
+Employment of Older Persons), in force since 1 Jan. 2011 (AS 2010 4427;
+BBl 2007 5669).
 
 29
 
@@ -2099,27 +2127,28 @@ Employment of Older Persons), in force since 1 Jan. 2011
 
 Swiss Civil Code
 
-2.110 additional buy-ins for early withdrawal of retirement benefits
-(Art. 13a para. 8),
+2.112 the requirement of being subject to OASI (Art. 5 para. 1),
 3.
 
 the beneficiaries in the case of survivors’ benefits (Art. 20a),
 
-3a.111 the provisional continuation of insurance and of the entitlement to benefits on the reduction or termination of the invalidity pension (Art. 26a),
-4.112 the adjustment of plan benefits to inflation (Art. 36 para. 2–4),
+3a.113 the provisional continuation of insurance and of the entitlement to benefits on the reduction or termination of the invalidity pension (Art. 26a),
+4.114 the adjustment of plan benefits to inflation (Art. 36 para. 2–4),
 5.
 
 the limitation period for entitlements and the safekeeping of
 insurance documents (Art. 41),
 
-5a.113 the use, processing and disclosure of the OASI number for
+5a.115 the use, processing and disclosure of the OASI number for
 the Old Age and Survivors’ Insurance (Art. 48 para. 4, Art.
 85a lit. f and Art. 86a para. 2 lit. bbis)
 6.
 
 liability (Art. 52),
 
-7.114 the licensing and
+7.116 the
+
+licensing and
 (Art. 52a–52e),
 
 duties
@@ -2132,57 +2161,57 @@ supervisory
 
 bodies
 
-8.115 the integrity and loyalty of the persons responsible, transactions with close associates and conflicts of interest
+8.117 the integrity and loyalty of the persons responsible, transactions with close associates and conflicts of interest
 (Art. 51b, 51c and 53a),
 9.
 
 partial or total liquidation (Art. 53b–53d),
 
-10.116 termination of contracts (Art. 53e),
+10.118 termination of contracts (Art. 53e),
 11. the guarantee fund (Art. 56 para. 1 lit. c and para. 2–5,
 Art. 56a, 57 and 59),
-12.117 supervision and oversight (Art. 61–62a and 64–64c),
-13.118 …
-
-110
-111
+12.119 supervision and oversight (Art. 61–62a and 64–64c),
+13.120 …
+14.121 financial security (Art. 65 para. 1, 3 and 4, Art. 66 para. 4,
+Art. 67 and Art. 72a–72g),
 112
 113
 114
 115
 116
-
 117
 118
+119
+120
+121
 
 30
 
-No 2 is obsolete due to the rejection of the 11th OASI revision of 3 Oct. 2003 (BBl 2004
-3943).
+Amended by No I of the Federal Act of 25 Sept. 2015 (Employee Benefits Schemes), in
+force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649).
 Inserted by Annex No 2 of the Federal Act of 18 March 2011 (6th IV Revision, first
 package of measures), in force since 1 Jan. 2012 (AS 2011 5659; BBl 2010 1817).
 Amended by Annex No 1 of the Federal Act of 18 June 2004, in force since 1 Jan. 2005
-(AS 2004 4635 4638; BBl 2003 6399).
+(AS 2004 4635; BBl 2003 6399).
 Inserted by Annex No 1 of the Federal Act of 23 June 2006 (New OASI Insurance
-Number), in force since 1 Dec. 2007 (AS 2007 5259 5263; BBl 2006 501).
+Number), in force since 1 Dec. 2007 (AS 2007 5259; BBl 2006 501).
 Amended by No II 1 of the Federal Act of 19 March 2010 (OPA Structural Reform), in
 force since 1 Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 Amended by No II 1 of the Federal Act of 19 March 2010 (OPA Structural Reform), in
 force since 1 Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 Amended by No II of the Federal Act of 20 Dec. 2006 (Change of Employee Benefits
-Scheme), in force since 1 May 2007
-(AS 2007 1803 1805; BBl 2005 5941 5953).
+Scheme), in force since 1 May 2007 (AS 2007 1803 1805; BBl 2005 5941 5953).
 Amended by No II 1 of the Federal Act of 19 March 2010 (OPA Structural Reform), in
 force since 1 Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 Repealed by No. II 1 of the Federal Act of 19 March 2010 (OPA Structural Reform), with
 effect from 1 Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+Amended by No II 1 of the Federal Act of 17 Dec. 2010 (Funding of benefits schemes for
+public corporations), in force since 1 Jan. 2012 (AS 2011 3385; BBl 2008 8411).
 
 210
 
 Swiss Civil Code
 
-14.119 financial security (Art. 65 para. 1, 3 and 4, Art. 66 para. 4,
-Art. 67 and Art. 72a–72g),
 15. transparency (Art. 65a),
 16. reserves (Art. 65b),
 17. insurance contracts between occupational benefits schemes
@@ -2192,9 +2221,89 @@ and insurance institutions (Art. 68 para. 3 and 4),
 20. criminal provisions (Art. 75–79),
 21. buy-in (Art. 79b),
 22. insurable salary and income (Art. 79c),
-23. provision of information to insured persons (Art. 86b).120
+23. provision of information to insured persons (Art. 86b).122
+7 For employee benefits schemes providing old age, survivors’ and
 
-Title Twobis:121 122 Collective Assets
+invalidity pensions but which are not subject to the VBA, such as
+employer-sponsored welfare funds with discretionary benefits and
+financing foundations, only the following provisions of the OPA
+apply:
+1.
+
+the requirement of being subject to OASI (Art. 5 para. 1);
+
+2.
+
+the use, processing and disclosure of the OASI number (Art.
+48 para. 4, 85a let. f and 86a para. 2 let. bbis).
+
+3.
+
+liability (Art. 52);
+
+4.
+
+the licensing and duties of the auditors (Art. 52a, 52b and 52c
+para. 1 let. a–d and g, 2 and 3);
+
+5.
+
+the integrity and loyalty of the persons responsible, transactions with close associates and conflicts of interest (Art. 51b,
+51c and 53a);
+
+6.
+
+total liquidation (Art. 53c);
+
+7.
+
+supervision and oversight (Art. 61–62a and 64–64b);
+
+8.
+
+legal recourse (Art. 73 and 74);
+
+9.
+
+criminal provisions (Art. 75–79);
+
+10. tax treatment (Art. 80, 81 para. 1 and 83).123
+8 For employee benefits schemes under paragraph 7, the following
+
+provisions also apply:
+
+122
+
+Inserted by Annex No 1 of the Federal Act of 25 June 1982 on Old Age, Survivors’ and
+Disability Insurance (AS 1983 797; BBl 1976 I 149). Amended by Annex No 1 of the
+Federal Act of 3 Oct. 2003 (1st revision of OPA), No. 6, 7, 10-12, 14 (with the exception
+of Art. 66 para. 4), 15, 17-20 and 23 in force since 1 April 2004, No. 3-5, 8, 9, 13, 14
+(Art. 66 para. 4) and 16 in force since 1 Jan. 2005, No. 1, 21 and 22 in force since
+1 Jan. 2006 (AS 2004 1677; BBl 2000 2637).
+123 Inserted by No I of the Federal Act of 25 Sept. 2015 (Employee Benefits Schemes), in
+force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649).
+
+31
+
+210
+
+Swiss Civil Code
+
+1.
+
+they manage their assets so that security, an adequate yield on
+investments and the required liquidity for their tasks are guaranteed.
+
+2.
+
+the supervisory authority shall rule on partial liquidation matters related to employer-sponsored welfare funds with discretionary benefits at the request of the foundation board.
+
+3.
+
+they shall respect the principles of equal treatment and fairness
+mutatis mutandis.124
+
+Title Twobis:125 126 Collective Assets
 Art. 89b
 A. No management
 
@@ -2214,35 +2323,28 @@ B. Jurisdiction
 1 The canton in which the main part of the collective is managed has
 
 jurisdiction.
-
-119
-
-Amended by No II 1 of the Federal Act of 17 Dec. 2010 (Funding of benefits schemes for
-public corporations), in force since 1 Jan. 2012
-(AS 2011 3385; BBl 2008 8411).
-120 Inserted by Annex No 1 of the Federal Act of 25 June 1982 on Old Age, Survivors’ and
-Disability Insurance (SR 831.40). Amended by Annex No 1 of the Federal Act of 3 Oct.
-2003 (1st revision of OPA), No. 6, 7, 10-12, 14 (with the exception of Art. 66 para. 4), 15,
-17-20 and 23 in force since 1 April 2004, No. 3-5, 8, 9, 13, 14 (Art. 66 para. 4) and 16 in
-force since 1 Jan. 2005, No. 1, 21 and 22 in force since 1 Jan. 2006 (AS 2004 1677 1700;
-BBl 2000 2637).
-121 Corrected by the Federal Assembly Drafting Committee (Art. 58 Abs. 1 ParlA SR 171.10).
-122 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-31
-
-210
-
-Swiss Civil Code
-
 2 Unless the canton provides otherwise, the authority that supervises
 
 the foundations has jurisdiction.
 
+124
+
+Inserted by No I of the Federal Act of 25 Sept. 2015 (Employee Benefits Schemes), in
+force since 1 April 2016 (AS 2016 935; BBl 2014 6143 6649).
+125 Corrected by the Federal Assembly Drafting Committee (Art. 58 Abs. 1 ParlA;
+SR 171.10).
+126 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+32
+
+Swiss Civil Code
+
+210
+
 Part Two: Family Law
 Division One: Marital Law
-Title Three:123 Marriage
+Title Three:127 Marriage
 Chapter One: Engagement
 Art. 90
 A. Betrothal
@@ -2250,7 +2352,7 @@ A. Betrothal
 1 Engagement is constituted by mutual promises to marry.
 2 Minors incur no obligation through betrothal without the consent of
 
-their legal representative.124
+their legal representative.128
 3 Engagement does not give rise to any actionable obligation to marry.
 
 Art. 91
@@ -2277,21 +2379,8 @@ Art. 93
 
 III. Limitation
 
-123
-
 Claims arising from the engagement are subject to a time limit of one
 year from the ending of the engagement.
-
-Amended by No I 2 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-124 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-32
-
-Swiss Civil Code
-
-210
 
 Chapter Two: Requirements for Marriage
 Art. 94
@@ -2303,16 +2392,29 @@ marry
 be able to marry, the parties to the engagement must have
 reached 18 years of age and have the capacity of judgement.
 
-2 …125
+2 …129
+
+127
+
+Amended by No I 2 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+128 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+33
+
+210
+
+Swiss Civil Code
 
 Art. 95
 B. Impediments
-I. Kinship126
+I. Kinship130
 
 1 Marriage
 
 between lineal relatives and between siblings or halfsiblings, whether related to each other by parentage or adoption, is
-prohibited.127
+prohibited.131
 
 2 Adoption does not remove the impediment to marriage constituted
 
@@ -2339,24 +2441,7 @@ choice.
 3 No religious wedding ceremony is permitted prior to the civil cere-
 
 mony.
-
-125
-
-Repealed by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), with effect from 1 Jan. 2013 (AS 2011 725;
-BBl 2006 7001).
-126 Amended by Annex No. 8 of the Civil Partnerships Act of 18 June 2004, in force since
-1 Jan. 2006 (SR 211.231).
-127 Amended by Annex No. 8 of the Civil Partnerships Act of 18 June 2004, in force since
-1 Jan. 2006 (SR 211.231).
-
-33
-
-210
-
-Swiss Civil Code
-
-Art. 97a128
+Art. 97a132
 bis
 
 A . Circumvention of the
@@ -2375,19 +2460,36 @@ Art. 98
 B. Preparatory
 procedure
 I. Request
+129
 
 1 The preparatory procedure is carried out at the civil register office at
 
 the domicile of the bride or groom at their request.
-2 They must appear in person. If they may show that they clearly
 
+Repealed by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), with effect from 1 Jan. 2013 (AS 2011 725;
+BBl 2006 7001).
+130 Amended by Annex No. 8 of the Civil Partnerships Act of 18 June 2004, in force since
+1 Jan. 2006 (AS 2005 5685; BBl 2003 1288).
+131 Amended by Annex No. 8 of the Civil Partnerships Act of 18 June 2004, in force since
+1 Jan. 2006 (AS 2005 5685; BBl 2003 1288).
+132 Inserted by Annex No II 4 of the Federal Act of 16 Dec. 2005 on Foreign Nationals, in
+force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+
+34
+
+210
+
+Swiss Civil Code
+
+2 They must appear in person. If they may show that they clearly
 cannot be required to do so, the preparatory procedure may be carried
 out in writing.
 3 They must furnish documentary proof of identity and personally
 declare at the civil register office that they satisfy the legal requirements for marriage; they must also produce any necessary consent.
 4 Engaged couples who are not Swiss citizens must prove during the
 
-preparatory procedure that they are lawfully resident in Switzerland.129
+preparatory procedure that they are lawfully resident in Switzerland.133
 Art. 99
 II. Conduct and
 completion of
@@ -2404,7 +2506,7 @@ the request has been duly submitted;
 
 the identity of the engaged couple has been established; and
 
-3.130 the requirements for marriage are satisfied, and in particular
+3.134 the requirements for marriage are satisfied, and in particular
 whether there are any circumstances that suggest that the request clearly does not reflect the free will of the engaged couple.
 2 Provided these requirements are fulfilled, the civil register office
 
@@ -2414,25 +2516,10 @@ completed and of the legally prescribed time limits for marriage.
 
 regulations, the civil register office sets the date of the wedding ceremony or, upon request, authorises that it may be conducted in another
 civil register district.
-128
-
-Inserted by Annex No II 4 of the Federal Act of 16 Dec. 2005 on Foreign Nationals, in
-force since 1 Jan. 2008 (SR 142.20).
-129 Inserted by No I of the Federal Act of 12 June 2009 (Prevention of Marriages in the event
-of Unlawful Residence), in force since 1 Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
-130 Amended by No I 3 of the Federal Act of 15 June 2012 on Measures against Forced
-Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-
-34
-
-Swiss Civil Code
-
-210
-
 4 The civil register office must inform the competent authority of the
 
 identity of any engaged couple who have not proven that they are
-lawfully resident in Switzerland.131
+lawfully resident in Switzerland.135
 Art. 100
 III. Time limits
 
@@ -2444,6 +2531,21 @@ preparatory procedure.
 
 fear that observing the ten-day minimum period might render the
 wedding ceremony impossible, the civil registrar may, subject to
+133
+
+Inserted by No I of the Federal Act of 12 June 2009 (Prevention of Marriages in the event
+of Unlawful Residence), in force since 1 Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+134 Amended by No I 3 of the Federal Act of 15 June 2012 on Measures against Forced
+Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+135 Inserted by No I of the Federal Act of 12 June 2009 (Prevention of Marriages in the event
+of Unlawful Residence), in force since 1 Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+
+35
+
+210
+
+Swiss Civil Code
+
 medical confirmation, reduce the period or conduct the wedding
 ceremony immediately.
 Art. 101
@@ -2466,7 +2568,7 @@ II. Form
 
 1 A wedding is a public ceremony that takes place in the presence of
 
-two adult witnesses who are capable of judgement.132
+two adult witnesses who are capable of judgement.136
 2 The civil registrar asks the bride and groom individually whether
 
 each wishes to marry the other.
@@ -2479,19 +2581,6 @@ provisions
 
 The Federal Council and, within the scope of their powers, the cantons
 shall enact the necessary implementing provisions.
-
-131
-
-Inserted by No I of the Federal Act of 12 June 2009 (Prevention of Marriages in the event
-of Unlawful Residence), in force since 1 Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
-132 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-35
-
-210
-
-Swiss Civil Code
 
 Chapter Four: Annulment of Marriage
 Art. 104
@@ -2507,70 +2596,66 @@ not subject to a
 time limit
 I. Grounds
 
+136
+
 Grounds for annulment are:
 1.
 
-that one of the spouses133 was already married at the time of
+that one of the spouses137 was already married at the time of
 the wedding and the previous marriage had not been dissolved
 by divorce or by the death of the previous spouse;
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+137 Footnote relevant to German text only.
+
+36
+
+210
+
+Swiss Civil Code
 
 2.
 
 that one of the spouses lacked capacity of judgement at the
 time of the wedding and has not regained such capacity since;
 
-3.134 that the marriage was prohibited due to kinship.
-4.135 one of the spouses has no intention of living with the other,
+3.138 that the marriage was prohibited due to kinship;
+4.139 one of the spouses has no intention of living with the other,
 but wishes to circumvent the provisions on the admission and
-residence of foreign nationals.
-5.136 a spouse has not married of his or her own free will;
-6.137 one of the spouses is a minor, unless the continuation of the
+residence of foreign nationals;
+5.140 a spouse has not married of his or her own free will;
+6.141 one of the spouses is a minor, unless the continuation of the
 marriage is in the overriding interest of this spouse.
 Art. 106
 II. Action for
 annulment
 
-1 An action for annulment is brought ex officio by the competent
+1 An
 
+action for annulment is brought ex officio by the competent
 cantonal authority at the domicile of the spouses; in addition, any
 interested party is entitled to bring such action. Provided this is compatible with their duties, the federal and cantonal authorities shall
 contact the authority competent for the action if they have reason to
-believe that there are grounds for annulment.138
+believe that there are grounds for annulment.142
+
 2 If the marriage has been otherwise dissolved, the authority may no
 
 longer seek an annulment ex officio; however, any interested party
 may seek a declaration of annulment.
 3 An action for annulment may be brought at any time.
-133
-134
-135
-136
-137
-138
-
-36
-
-Footnote relevant to German text only.
-Amended by No. 8 of the Civil Partnerships Act of 18 June 2004, in force since 1 Jan.
-2006 (SR 211.231).
-Inserted by Annex No II 4 of the Federal Act of 16 Dec. 2005 on Foreign Nationals, in
-force since 1 Jan. 2008 (SR 142.20).
-Inserted by No. I 3 of the Federal Act of 15 June 2012 on Measures against Forced
-Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-Inserted by No. I 3 of the Federal Act of 15 June 2012 on Measures against Forced
-Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-Last sentence inserted by No I 3 of the Federal Act of 15 June 2012 on Measures against
-Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-
-210
-
-Swiss Civil Code
 
 Art. 107
 C. Annulment
 subject to a time
 limit
 I. Grounds
+
+138
+139
+140
+141
+142
 
 A spouse may seek a declaration of annulment if he or she:
 1.
@@ -2589,7 +2674,24 @@ contracted the marriage because he or she was intentionally
 deceived with regard to essential personal attributes of the
 other spouse;
 
-4.139 …
+Amended by No. 8 of the Civil Partnerships Act of 18 June 2004, in force since
+1 Jan. 2006 (AS 2005 5685; BBl 2003 1288).
+Inserted by Annex No II 4 of the Federal Act of 16 Dec. 2005 on Foreign Nationals, in
+force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+Inserted by No. I 3 of the Federal Act of 15 June 2012 on Measures against Forced
+Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+Inserted by No. I 3 of the Federal Act of 15 June 2012 on Measures against Forced
+Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+Last sentence inserted by No I 3 of the Federal Act of 15 June 2012 on Measures against
+Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+
+37
+
+210
+
+Swiss Civil Code
+
+4.143 …
 Art. 108
 II. Action for
 annulment
@@ -2620,29 +2722,23 @@ children.
 3 The presumption of paternity in favour of the husband does not
 
 apply if the marriage is annulled because it served to circumvent the
-provisions on the admission and residence of foreign nationals.140
-Art. 110141
+provisions on the admission and residence of foreign nationals.144
+Art. 110145
 
-139
-
-Repealed by No I 3 of the Federal Act of 15 June 2012 on Measures against ForcedMarriages, with effect from 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-140 Inserted by Annex No II 4 of the Federal Act of 16 Dec. 2005 on Foreign Nationals, in
-force since 1 Jan. 2008 (SR 142.20).
-141 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-37
-
-210
-
-Swiss Civil Code
-
-Title Four:142 Divorce and Separation
+Title Four:146 Divorce and Separation
 Chapter One: Requirements for Divorce
-Art. 111143
+Art. 111147
 A. Divorce by
 joint request
 I. Comprehensive agreement
+
+143
+144
+145
+146
+147
+
+38
 
 1 Where the spouses jointly request divorce and submit a comprehen-
 
@@ -2650,11 +2746,27 @@ sive agreement on the consequences of the divorce along with any
 necessary documents and with joint applications in respect of the
 children, the court shall hear the spouses both separately and together.
 The hearing may comprise two or more sessions.
+
+Repealed by No I 3 of the Federal Act of 15 June 2012 on Measures against ForcedMarriages, with effect from 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+Inserted by Annex No II 4 of the Federal Act of 16 Dec. 2005 on Foreign Nationals, in
+force since 1 Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Amended by No I 3 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I of the Federal Act of 25 Sept. 2009 (Reflection Period in Divorce
+Proceedings by joint Application), in force since 1 Feb. 2010 (AS 2010 281;
+BBl 2008 1959 1975).
+
+Swiss Civil Code
+
+210
+
 2 If the court is persuaded that desire for divorce and the agreement
+
 are the product of free will and careful reflection and that the agreement with the applications in respect of the children may be approved,
 the court shall issue the divorce decree.
 Art. 112
-
 II. Partial
 agreement
 
@@ -2665,53 +2777,51 @@ matters on which they cannot reach agreement.
 
 parties on those consequences of the divorce on which they have
 reached agreement and on their request that the remaining consequences be decided by the court.
-3 …144
+3 …148
 
-Art. 113145
-Art. 114146
+Art. 113149
+Art. 114150
 B. Divorce at the
 petition of one
 spouse
 I. After living
 apart
 
-142
-143
-
-144
-145
-146
-
-38
-
 A spouse may petition for divorce if, at the time the petition is filed or
 at the time the divorce request is replaced by a divorce petition, the
 spouses have lived apart for at least two years.
+Art. 115151
 
-Amended by No I 3 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Amended by No I of the Federal Act of 25 Sept. 2009 (Reflection Period in Divorce
-Proceedings by joint Application), in force since 1 Feb. 2010 (AS 2010 281 282;
-BBl 2008 1959 1975).
-Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Amended by No I of the Federal Act of 19 Dec. 2003 (Separation Period in Divorce Law),
-in force since 1 June 2004 (AS 2004 2161 2162; BBl 2003 3927 5825).
-
-Swiss Civil Code
-
-210
-
-Art. 115147
 II. Irretrievable
 breakdown
 
 Prior to the expiry of the two-year period, a spouse may petition for
 divorce if the marriage has irretrievably broken down for compelling
 reasons for which he or she is not responsible.
-Art. 116148
+Art. 116152
+
+148
+149
+150
+151
+152
+
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Amended by No I of the Federal Act of 19 Dec. 2003 (Separation Period in Divorce Law),
+in force since 1 June 2004 (AS 2004 2161; BBl 2003 3927 5825).
+Amended by No I of the Federal Act of 19 Dec. 2003 (Separation Period in Divorce Law),
+in force since 1 June 2004 (AS 2004 2161; BBl 2003 3927 5825).
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+39
+
+210
+
+Swiss Civil Code
 
 Chapter Two: Separation
 Art. 117
@@ -2721,7 +2831,7 @@ and procedure
 1 Spouses may petition for a separation decree subject to the same
 
 requirements as apply to divorce.
-2 …149
+2 …153
 3 The
 
 right to petition for divorce is unaffected by the separation
@@ -2739,32 +2849,15 @@ tal property separation of property regime.
 the marital union apply mutatis mutandis.
 
 Chapter Three: Consequences of Divorce
-Art. 119150
+Art. 119154
 A. Civil status of 1 A spouse who has changed his or her surname on marriage retains
 divorced spouses
 
 that surname following divorce; he or she may at any time declare
 before the civil registrar the wish to revert to the name by which he or
 she was known prior to the marriage.
-
-147
-
-Amended by No I of the Federal Act of 19 Dec. 2003 (Separation Period in Divorce Law),
-in force since 1 June 2004 (AS 2004 2161 2162; BBl 2003 3927 5825).
-148 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-149 Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-150 Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-
-39
-
-210
-
-Swiss Civil Code
-
 Art. 120
+
 B. Marital
 property law and
 inheritance law
@@ -2786,6 +2879,20 @@ C. Family home
 or for other compelling reasons, the court may transfer the rights and
 obligations under the tenancy agreement to that spouse provided this
 is not inequitable for the other.
+
+153
+
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+154 Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+40
+
+Swiss Civil Code
+
+210
+
 2 The previous tenant is jointly and severally liable for payment of the
 
 rent up to the date on which the tenancy ends or may be terminated
@@ -2808,10 +2915,10 @@ fall due
 is entitled to half of the withdrawal benefits of the other spouse calcu1. Division of
 lated over the duration of the marriage in accordance with the Federal
 withdrawal
-Act of 17 December 1993151 on the Vesting of Occupational Old Age,
+Act of 17 December 1993155 on the Vesting of Occupational Old Age,
 benefits
 
-Survivors' and Invalidity Benefits.
+Survivors’ and Invalidity Benefits.
 
 2 If the spouses have mutual entitlements, only the difference is divided.
 
@@ -2819,21 +2926,10 @@ Art. 123
 2. Waiver and
 exclusion
 
-151
-
-40
-
-SR 831.42
-
 1 Under the divorce agreement, a spouse may waive his or her entitle-
 
 ment entirely or in part, provided appropriate provision for old age
 and invalidity is assured in some other manner.
-
-210
-
-Swiss Civil Code
-
 2 The court may refuse the division of pension benefits entirely or in
 
 part if it would clearly be inequitable in the light of the division of the
@@ -2851,6 +2947,17 @@ the marriage cannot be divided, appropriate compensation is payable.
 2 The court may order the spouse liable to pay such compensation to
 
 furnish security for it, where justified in the circumstances.
+
+155
+
+SR 831.42
+
+41
+
+210
+
+Swiss Civil Code
+
 Art. 125
 E. Post-marital
 maintenance
@@ -2916,12 +3023,6 @@ has wilfully brought about his or her own indigence;
 has committed a serious criminal offence against the other
 spouse or a person close to him or her.
 
-41
-
-210
-
-Swiss Civil Code
-
 Art. 126
 II. Modalities of
 maintenance
@@ -2935,6 +3036,12 @@ maintenance commences.
 
 may be ordered instead of regular payments.
 3 The court may attach conditions to the maintenance contribution.
+
+42
+
+Swiss Civil Code
+
+210
 
 Art. 127
 III. Regular
@@ -2977,27 +3084,32 @@ receiving party or the paying party.
 2 Unless otherwise agreed, it likewise expires on the remarriage of the
 
 party entitled to receive maintenance.
-
-42
-
-210
-
-Swiss Civil Code
-
 Art. 131
-IV.
-Enforcement
+IV. Enforcement
 1. Enforcement
 assistance and
 advance
 payments
 
+156
+
 1 Where the obliged party fails to pay maintenance, the child protec-
 
-tion authority152 or another government body designated by cantonal
+tion authority156 or another government body designated by cantonal
 law shall on request, in the most appropriate way and usually without
 charge, assist the party entitled to maintenance to enforce his or her
 claims.
+
+Term in accordance with No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection
+Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725;
+BBl 2006 7001). This amendment has been made throughout the text.
+
+43
+
+210
+
+Swiss Civil Code
+
 2 Public law may provide for advance payments where the obliged
 
 party fails to pay maintenance.
@@ -3020,7 +3132,7 @@ entitled to maintenance.
 if there are grounds to suspect that said party is preparing to abscond
 or is dissipating or concealing his assets, the court may order him to
 post appropriate security for future maintenance contributions.
-Art. 133153
+Art. 133157
 F. Children
 I. Parental rights
 and obligations
@@ -3053,21 +3165,6 @@ feasible, the opinion of the child.
 3 It may order that the child maintenance contribution continue to be
 
 paid after the child reaches the age of majority.
-
-152
-
-Term in accordance with No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection
-Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725;
-BBl 2006 7001). This amendment has been made throughout the text.
-153 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-
-43
-
-210
-
-Swiss Civil Code
-
 Art. 134
 II. Change of
 circumstances
@@ -3079,25 +3176,36 @@ by the child protection authority provided this is in the child’s best
 interests due to a substantial change in circumstances.
 2 The requirements for the modification of other parental rights and -
 
-obligations are governed by the provisions on the effects of the parentchild relationship.154
+obligations are governed by the provisions on the effects of the parentchild relationship.158
+157
+
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+158 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+
+44
+
+Swiss Civil Code
+
+210
+
 3 If the parents agree, the child protection authority reassesses parental
 
 responsibility, residence and approves a child support agreement. In
 the other cases, the court competent to modify the divorce decree
-decides.155
+decides.159
 4 If the court is required to decide on the modification of parental
 
 responsibility, residence or the child maintenance contribution for a
 minor child, it shall if necessary also reassess contact or sharing of
 parenting duties; in the other cases, the child protection authority shall
-decide on the modification of contact or sharing of parenting duties.156
-
-Chapter Four: Procedure for Divorce
-Art. 135–149157
+decide on the modification of contact or sharing of parenting duties.160
+Art. 135–149161
 Art. 150–158
 Repealed
 
-Title Five:158 General Effects of Marriage
+Title Five:162 General Effects of Marriage
 Art. 159
 A. Marital union; 1 The wedding ceremony binds the spouses in marital union.
 rights and duties
@@ -3105,33 +3213,9 @@ of spouses
 2 They mutually undertake to strive to safeguard the interests of the
 
 marital union and to care jointly for the children.
-154
-155
-156
-157
-158
-
-44
-
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Amendment of Title Five in accordance with No I 1 of the Federal Act of 5 Oct. 1984, in
-force since 1 Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). See also
-Art. 8–8b of the Final Title below.
-
-Swiss Civil Code
-
-210
-
 3 They owe each other loyalty and support.
 
-Art. 160159
+Art. 160163
 B. Surname
 
 1 Each spouse retains his or her surname.
@@ -3143,7 +3227,32 @@ surname.
 
 the surnames their children will bear. In justified cases, the civil
 registrar may relieve the bride and groom of this obligation.
-Art. 161160
+159
+160
+161
+162
+
+163
+
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Amendment of Title Five in accordance with No I 1 of the Federal Act of 5 Oct. 1984, in
+force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). See also Art. 8–8b of
+the Final Title below.
+Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+45
+
+210
+
+Swiss Civil Code
+
+Art. 161164
 C. Cantonal and
 communal
 citizenship
@@ -3180,20 +3289,6 @@ supports the career or business of the other spouse is entitled to receive from 
 
 personal resources of the receiving spouse and the need to provide
 conscientiously for the family, career and business.
-
-159
-
-Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-160 Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-
-45
-
-210
-
-Swiss Civil Code
-
 Art. 165
 III. Extraordinary contributions by one
 spouse
@@ -3210,6 +3305,18 @@ he or she was obliged to contribute.
 3 However, a spouse is not entitled to compensation if such extraordi-
 
 nary contribution was made under a work, loan or partnership agreement or on the basis of some other legal relationship.
+
+164
+
+46
+
+Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+210
+
+Swiss Civil Code
+
 Art. 166
 F. Representation of the
 marital union
@@ -3236,7 +3343,7 @@ extent these do not exceed his or her powers of representation in a
 manner apparent to third parties, also renders the other spouse jointly
 and severally liable for such actions.
 Art. 167
-G. Spouses'
+G. Spouses’
 career or
 business
 
@@ -3261,12 +3368,6 @@ home or limit the rights in respect of the family home by other transactions onl
 2 If the spouse cannot obtain such consent or it is withheld without
 
 good cause, he or she may petition the court.
-46
-
-Swiss Civil Code
-
-210
-
 Art. 170
 J. Duty to inform 1 Each spouse has the right to demand information from the other
 
@@ -3278,6 +3379,13 @@ necessary documents.
 3 This does not apply to any information held by lawyers, solicitors,
 
 doctors, clergy and their auxiliary staff which is subject to professional confidentiality.
+
+47
+
+210
+
+Swiss Civil Code
+
 Art. 171
 K. Protection of
 the marital union
@@ -3287,6 +3395,7 @@ agencies
 The cantons must ensure that spouses experiencing marital problems
 may seek help individually or jointly from marriage guidance or
 family counselling agencies.
+Art. 172
 
 II. Court
 measures
@@ -3294,7 +3403,6 @@ measures
 
 1 If a spouse fails to fulfil his or her duties to the family or if the
 
-Art. 172
 spouses disagree on matters of importance to the marital union, they
 may apply jointly or separately to the court for mediation.
 2 The court reminds the spouses of their duties and attempts to settle
@@ -3305,7 +3413,7 @@ agency.
 3 If necessary, at the request of one spouse the court will take the steps
 
 envisaged by law. The provision governing the protection of the
-person from violence, threats or harassment applies mutatis mutandis.161
+person from violence, threats or harassment applies mutatis mutandis.165
 Art. 173
 2. While living
 together
@@ -3322,19 +3430,6 @@ children or supports the other’s career or business.
 3 Payments may be claimed for the future and for one year preceding
 
 the request.
-
-161
-
-Second sentence inserted by No I of the Federal Act of 23 June 2006 (Protection of the
-Personality against Violence, Threats or Harassment), in force since 1 July 2007
-(AS 2007 137 139; BBl 2005 6871 6897).
-
-47
-
-210
-
-Swiss Civil Code
-
 Art. 174
 b. Revocation of
 powers of
@@ -3350,6 +3445,19 @@ revocation only by communications in person.
 3 The revocation is effective towards third parties acting in good faith
 
 only if it has been made public by order of the court.
+
+165
+
+48
+
+Second sentence inserted by No I of the Federal Act of 23 June 2006 (Protection of the
+Personality against Violence, Threats or Harassment), in force since 1 July 2007
+(AS 2007 137; BBl 2005 6871 6897).
+
+210
+
+Swiss Civil Code
+
 Art. 175
 3. Suspension of
 joint household
@@ -3358,13 +3466,13 @@ a. Grounds
 A spouse is entitled to suspend the joint household for as long as his
 or her personality rights or financial security or the welfare of the
 family are seriously endangered by living together.
+Art. 176
 
 b. Arrangements
 for living apart
 
 1 If the suspension of the joint household is justified, at the request of
 
-Art. 176
 one spouse the court will:
 1.
 
@@ -3385,7 +3493,7 @@ ble, in particular because the other spouse refuses to do so without
 good cause.
 3 If the spouses have minor children, the court must take the necessary
 steps in accordance with the provisions governing the legal effects of
-the parent-child relationship.162
+the parent-child relationship.166
 
 Art. 177
 4. Directions to
@@ -3402,42 +3510,42 @@ of assets
 1 To the extent required to ensure the family’s financial security or
 
 Art. 178
-
-162
-
-48
-
 fulfilment of a financial obligation arising from the marital union, at
-
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-Swiss Civil Code
-
-210
-
 the request of one spouse the court may make the power to dispose of
 certain assets conditional on its consent.
 2 The court orders the appropriate protective measures.
 3 If it prohibits a spouse from disposing of land it must have a note to
 
 this effect recorded in the land register.
-Art. 179163
-6. Change of
-circumstances164
 
-1 1 If there is a change in circumstances, at the request of either spouse
+166
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+49
+
+210
+
+Swiss Civil Code
+
+Art. 179167
+6. Change of
+circumstances168
+
+1 If there is a change in circumstances, at the request of either spouse
+
 the court shall modify the measures or revoke the same if they are no
 longer justified. The provisions on a change of circumstances in
-divorce cases apply mutatis mutandis.165
+divorce cases apply mutatis mutandis.169
 2 If the spouses resume living together, the measures ordered in con-
 
 nection with living apart lapse, with the exception of the separation of
 property and the child protection measures.
-Art. 180166
+Art. 180170
 Repealed
 
-Title Six:167 Marital Property Law
+Title Six:171 Marital Property Law
 Chapter One: General Provisions
 Art. 181
 A. Ordinary
@@ -3453,44 +3561,46 @@ agreement
 I. Choice of
 regime
 
-163
-164
-165
-166
-167
-
 1 A marital agreement may be concluded before or after the wedding.
 2 The engaged couple or the spouses may choose, set aside or modify
 their marital property regime only within the limits of the law.
-
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
-Amended of Title Six in accordance with No I 1 of the Federal Act of 5 Oct. 1984, in
-force since 1 Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). See also
-Art. 9–11a of the Final Title below.
-
-49
-
-210
-
-Swiss Civil Code
 
 Art. 183
 II. Capacity to
 enter into an
 agreement
 
+167
+168
+169
+170
+171
+
+50
+
 1 A person wishing to enter into a marital agreement must have ca-
 
 pacity of judgement.
+
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+Amended of Title Six in accordance with No I 1 of the Federal Act of 5 Oct. 1984, in
+force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). See also Art. 9–11a
+of the Final Title below.
+
+210
+
+Swiss Civil Code
+
 2 Minors, or adults subject to a deputyship that covers the conclusion
 
-of a marital agreement require the consent of their legal representative.168
+of a marital agreement require the consent of their legal representative.172
 Art. 184
 III. Form of the
 agreement
@@ -3536,34 +3646,33 @@ if the other spouse permanently lacks capacity of judgement.
 
 legal representative may likewise request separation of property for
 this reason.
-Art. 186169
+Art. 186173
 2. …
 
-Repealed
 Art. 187
-
 3. Revocation
 
 1 The spouses may at any time reinstate their previous marital property
 
 regime or implement a new one by marital agreement.
-
-168
-
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-169 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
-
-50
-
-Swiss Civil Code
-
-210
-
 2 If the reason for the separation of property no longer exists, at the
 
 request of one spouse the court may direct that the previous marital
 property regime be reinstated.
+
+172
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+173 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+
+51
+
+210
+
+Swiss Civil Code
+
 Art. 188
 II. In the event of
 bankruptcy or
@@ -3581,13 +3690,12 @@ If a spouse living under the community of property regime is pursued
 for a personal debt and his or her share of the common property is
 distrained, the debt collection supervisory authority may move that the
 court order a separation of property.
+Art. 190
 
-b. Motion170
+b. Motion174
 
 1 The motion is directed against both spouses.
-
-Art. 190
-2 …171
+2 …175
 
 Art. 191
 3. Revocation
@@ -3618,25 +3726,28 @@ regime may not have the effect of releasing an asset with which one of
 the spouses or the marital union had hitherto been liable to creditors
 from such liability.
 
-170
-
-Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
-171 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
-
-51
-
-210
-
-Swiss Civil Code
-
 2 If such an asset has been transferred to the other spouse, the latter
 
 must pay the debt but may be released from such liability to the extent
 that he or she may prove that the asset received is worth less than the
 debt.
-Art. 194172
-Repealed
+
+174
+
+Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+175 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+
+52
+
+210
+
+Swiss Civil Code
+
+Art. 194176
+E. …
+
 Art. 195
 F. Management
 of one spouse’s
@@ -3679,9 +3790,7 @@ property
 quired for valuable consideration during the marital property regime.
 2 In particular, the acquired property of a spouse comprises:
 
-172
-
-52
+176
 
 1.
 
@@ -3696,12 +3805,6 @@ and social welfare institutions;
 
 compensation for inability to work;
 
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
-
-210
-
-Swiss Civil Code
-
 4.
 
 income derived from his or her own property;
@@ -3709,6 +3812,15 @@ income derived from his or her own property;
 5.
 
 property acquired to replace acquired property.
+
+Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+
+53
+
+210
+
+Swiss Civil Code
 
 Art. 198
 III. Individual
@@ -3780,19 +3892,21 @@ parties
 
 Each spouse is liable for his or her debts with all his or her property.
 
-53
-
-210
-
-Swiss Civil Code
-
-Art. 203
 D. Debts
 between spouses
 
 1 The marital property regime does not affect the maturity of debts
 
+Art. 203
+
+54
+
 contracted between spouses.
+
+Swiss Civil Code
+
+210
+
 2 However, if payment of debts or the restitution of objects owed by a
 
 spouse would cause him or her serious difficulties which might endanger the marital union, such spouse may request a time limit within
@@ -3852,14 +3966,8 @@ calculated according to the proceeds obtained and is due immediately.
 
 written agreement, spouses may exclude participation in the
 increased value or vary the proportion thereof.
-
-54
-
-210
-
-Swiss Civil Code
-
 Art. 207
+
 III. Calculating
 the surplus for
 each spouse
@@ -3871,18 +3979,24 @@ property
 
 1 The property acquired during marriage and the individual property of
 
-2. Additions
-
-1 The following are added to the property acquired during marriage:
-
 each spouse are separated according to their value at the time of the
 dissolution of the marital property regime.
 2 Lump sum pension or invalidity benefits received by a spouse are
 
 added to his or her individual property in an amount equivalent to the
+55
+
+210
+
+Swiss Civil Code
+
 present value of the pension or invalidity annuity to which he or she
 would be entitled on dissolution of the marital property regime.
 Art. 208
+2. Additions
+
+1 The following are added to the property acquired during marriage:
+
 1.
 
 the value of dispositions made without consideration by one
@@ -3893,7 +4007,7 @@ the usual occasional gifts;
 
 the value of assets disposed of by one spouse during the marital property regime with the intention of diminishing the other’s share.
 
-2 …173
+2 …177
 
 Art. 209
 3. Compensation
@@ -3925,33 +4039,33 @@ Art. 210
 
 assets added in and claims for compensation, and after deduction of
 the debts encumbering the acquired property, constitutes the surplus.
-173
-
-Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-55
-
-210
-
-Swiss Civil Code
-
 2 A deficit is disregarded.
 
 Art. 211
 IV. Valuation
 1. Market value
 
+177
+
+56
+
 For the purpose of liquidating the marital property regime, assets are
 stated at their market value.
 
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+Swiss Civil Code
+
+210
+
+Art. 212
 2. Capitalised
 value
 a. In general
 
 1 An agricultural enterprise which one spouse continues to operate as
 
-Art. 212
 owner or in respect of which the surviving spouse or one of the issue
 makes a justified claim for undivided allocation is stated at its capitalised value when calculating the proportionate added value and the
 claim for participation.
@@ -3995,12 +4109,6 @@ in the surplus
 surplus of the other spouse.
 2 The claims are set off.
 
-56
-
-Swiss Civil Code
-
-210
-
 Art. 216
 2. By agreement
 a. In general
@@ -4012,6 +4120,13 @@ agreement.
 
 entitlements of children who are not the common issue of the spouses
 or those of the issue of such children.
+
+57
+
+210
+
+Swiss Civil Code
+
 Art. 217
 b. On divorce,
 separation,
@@ -4024,6 +4139,7 @@ order
 In the case of divorce, separation, annulment of marriage or separation
 of property by court order, agreements varying the statutory participation in the surplus are valid only if the marital property agreement
 expressly so provides.
+Art. 218
 
 VI. Payment of
 the participation
@@ -4041,7 +4157,6 @@ effects
 
 1 To ensure that the surviving spouse may maintain his or her accus-
 
-Art. 218
 increased value would cause serious difficulties for the debtor, he or
 she may request a deferral.
 2 Unless otherwise agreed by the spouses, the participation claim and
@@ -4066,13 +4181,6 @@ the home may be granted rather than a usufruct or right of residence.
 es in which the deceased practised a profession or ran a business and
 which are required by one of his or her issue in order to continue said
 profession or business, subject to the provisions of agricultural inheritance law.
-
-57
-
-210
-
-Swiss Civil Code
-
 Art. 220
 3. Claims against 1 If the assets of the debtor or his or her estate are insufficient to cover
 third parties
@@ -4086,10 +4194,16 @@ up to the amount of the shortfall.
 
 or his or her heirs learn of the infringement of their rights, but in any
 event ten years after the dissolution of the marital property regime.
+58
+
+Swiss Civil Code
+
+210
+
 3 Moreover,
 
 the provisions governing claims in abatement under
-inheritance law apply mutatis mutandis.174
+inheritance law apply mutatis mutandis.178
 
 Chapter Three: Community of Property
 Art. 221
@@ -4131,10 +4245,6 @@ property regimes
 
 1 By marital agreement, the spouses may exclude from the community
 
-174
-
-58
-
 erty to the property acquired during marriage.
 2 Revenue from individual property becomes common property.
 
@@ -4142,14 +4252,6 @@ Art. 224
 of property specific assets or types of assets, such as land, a spouse’s
 income from work or assets used to practise a profession or run a
 business.
-
-Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
-
-Swiss Civil Code
-
-210
-
 2 Unless otherwise agreed, income from such assets does not become
 
 common property.
@@ -4163,6 +4265,18 @@ tions by third parties or by law.
 2 By law, items for the exclusive personal use of a spouse and claims
 
 for satisfaction constitute individual property.
+
+178
+
+Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+
+59
+
+210
+
+Swiss Civil Code
+
 3 A spouse’s statutory inheritance entitlement may not pass to him or
 
 her from his or her relatives as individual property where the marital
@@ -4214,23 +4328,29 @@ purposes
 If a spouse practises a profession or runs a business on his or her own
 using common property with the other’s consent, he or she may conclude all transactions that such activities entail.
 
-59
-
-210
-
-Swiss Civil Code
-
-Art. 230
 4. Renunciation
 and acceptance
 of inheritances
 
 1 Without the other’s consent, a spouse is not entitled to renounce an
 
+Art. 230
 inheritance which would become common property or accept inheritance of an overindebted estate.
 2 If the spouse is unable to obtain consent or if it is withheld without
 
-good cause, he or she may petition the court.175
+good cause, he or she may petition the court.179
+
+179
+
+60
+
+Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
+1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+210
+
+Swiss Civil Code
+
 Art. 231
 5. Liability and
 management
@@ -4289,18 +4409,6 @@ individual property and half the value of the common property.
 2 Claims arising from the unjust enrichment of the marital union are
 
 reserved.
-
-175
-
-60
-
-Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
-1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-Swiss Civil Code
-
-210
-
 Art. 235
 D. Debts
 between spouses
@@ -4313,6 +4421,13 @@ contracted between spouses.
 spouse would cause him or her serious difficulties which might endanger the marital union, such spouse may request to be granted a
 time limit in which to satisfy the claim; the claim is to be secured
 where reasonable in the circumstances.
+
+61
+
+210
+
+Swiss Civil Code
+
 Art. 236
 E. Dissolution of
 the property
@@ -4368,20 +4483,21 @@ contributed to the acquisition, improvement or preservation of an asset
 belonging to another category of property, the provisions governing
 increased value in relation to participation in acquired property apply
 mutatis mutandis.
-61
-
-210
-
-Swiss Civil Code
-
 Art. 240
+
 V. Valuation
+
+62
 
 For the purpose of valuing the common property at hand at the time of
 the dissolution of the marital property regime, the defining juncture is
 the time of the division.
-Art. 241
 
+Swiss Civil Code
+
+210
+
+Art. 241
 VI. Division
 1. On death or
 implementation
@@ -4439,17 +4555,17 @@ share of the estate.
 
 spouse or the other legal heirs of the deceased spouse, a usufruct or
 right of residence may be granted in lieu of ownership.
-
-62
-
-Swiss Civil Code
-
-210
-
 3 If the community of property is not dissolved by death, each spouse
 
 may make such requests where he or she may show an overriding
 interest.
+
+63
+
+210
+
+Swiss Civil Code
+
 Art. 245
 3. Other assets
 
@@ -4504,25 +4620,24 @@ contracted between spouses.
 spouse would cause him or her serious difficulties which might endanger the marital union, such spouse may request to be granted a
 time limit in which to satisfy the claim; the claim is to be secured
 where reasonable in the circumstances.
-
-63
-
-210
-
-Swiss Civil Code
-
 Art. 251
 D. Allocation of
 property in coownership
+
+64
 
 Where one spouse shows an overriding interest in gaining sole possession of an object or asset in co-ownership, and notwithstanding any
 other legal measures available, he or she may request that said object
 or asset be allocated to him or her in return for compensation.
 
+Swiss Civil Code
+
+210
+
 Division Two: Kinship
-Title Seven: Formation of the Parent-child Relationship176
-Chapter One: General Provisions177
-Art. 252178
+Title Seven: Formation of the Parent-child Relationship180
+Chapter One: General Provisions181
+Art. 252182
 A. Formation of
 parent-child
 relationship in
@@ -4536,47 +4651,18 @@ the birth of the child.
 married to the mother, by recognition or by court declaration.
 3 Moreover, the parent-child relationship is formed by adoption.
 
-Art. 253179
+Art. 253183
 B. …
 
-Art. 254180
+Art. 254184
 
-Chapter Two: Paternity of the Husband181
-Art. 255182
+Chapter Two: Paternity of the Husband185
+Art. 255186
 A. Presumption
 
 1 Where a child is born in wedlock, the husband is deemed to be the
 
 father.
-
-176
-177
-178
-179
-180
-181
-182
-
-64
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
-Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-
-210
-
-Swiss Civil Code
-
 2 If the husband dies, he is deemed to be the father provided the child
 
 is born within 300 days of his death or, if born thereafter, if it is
@@ -4585,7 +4671,37 @@ shown that the child was conceived before the husband’s death.
 
 have been the father provided the child is born within 300 days of the
 life-threatening event or the last sign of life.
-Art. 256183
+
+180
+181
+182
+183
+184
+185
+186
+
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+
+65
+
+210
+
+Swiss Civil Code
+
+Art. 256187
 B. Denial
 I. Right of
 challenge
@@ -4596,7 +4712,7 @@ challenge
 
 by the husband;
 
-2.184 by the child if the spouses cease living together while the child
+2.188 by the child if the spouses cease living together while the child
 is still a minor.
 2 The husband’s challenge is directed against the child and the mother,
 
@@ -4604,8 +4720,8 @@ that of the child against the husband and the mother.
 3 The husband has no right of challenge if he consented to impregna-
 
 tion by a third party. The child’s right to challenge paternity is subject
-to the Reproductive Medicine Act of 18 December 1998185.186
-Art. 256a187
+to the Reproductive Medicine Act of 18 December 1998189.190
+Art. 256a191
 II. Grounds for
 challenge
 1. In the case of
@@ -4613,6 +4729,13 @@ conception in
 wedlock
 
 1 If a child was conceived in wedlock, the challenging party must
+
+show that the husband is not the father.
+2 The child is presumed to have been conceived in wedlock if it was
+
+born no earlier than 180 days after the wedding and no later than
+300 days after the marriage was dissolved as a result of death.192
+Art. 256b193
 
 2. In the case of
 conception
@@ -4622,49 +4745,42 @@ were living apart
 
 1 If a child was conceived before the marriage was concluded or at a
 
-show that the husband is not the father.
-2 The child is presumed to have been conceived in wedlock if it was
-
-born no earlier than 180 days after the wedding and no later than
-300 days after the marriage was dissolved as a result of death.188
-Art. 256b189
-
-183
-184
-185
-186
-187
-188
-189
-
 time when the spouses were living apart, no further grounds need be
 given for the challenge.
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-SR 810.11
-Amended by Art. 39 of the Federal Act on Medically Assisted Reproduction of 18 Dec.
-1998 in force since 1 Jan. 2001 (SR 810.11).
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-
-65
-
-210
-
-Swiss Civil Code
-
 2 However, in such cases the paternity of the husband is still presumed
 
 where the court is satisfied that he had sexual intercourse with the
 mother around the date of the conception.
-Art. 256c190
+
+187
+188
+189
+190
+191
+192
+193
+
+66
+
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+SR 810.11
+Amended by Art. 39 of the Federal Act on Medically Assisted Reproduction of
+18 Dec. 1998 in force since 1 Jan. 2001 (AS 2000 3055; BBl 1996 III 205).
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+Swiss Civil Code
+
+210
+
+Art. 256c194
 III. Time limits
 
 1 The husband must file the challenge within one year of learning of
@@ -4673,12 +4789,12 @@ the birth and of the fact that he is not the father or that another man
 had sexual intercourse with the mother around the date of the conception, but in any event not later than five years after the birth.
 2 The child’s challenge must be filed at the latest within one year of
 
-attaining the age of majority.191
+attaining the age of majority.195
 3 Once
 
 these time limits have expired, a challenge of paternity is
 admissible provided there is good cause for the delay.
-Art. 257192
+Art. 257196
 
 C. Conflict of
 presumptions
@@ -4686,11 +4802,11 @@ presumptions
 1 Where a child was born within 300 days of the dissolution of the
 
 marriage as a result of death and the mother has since remarried, the
-second husband is deemed to be the father.193
+second husband is deemed to be the father.197
 2 If this presumption is disproved, the first husband is deemed to be
 
 the father.
-Art. 258194
+Art. 258198
 D. Challenge by
 the parents
 
@@ -4704,46 +4820,49 @@ apply mutatis mutandis.
 
 on the date on which the father or mother learns of the husband’s
 death or loss of capacity of judgement.
-
-190
-191
-192
-193
-194
-
-66
-
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-
-210
-
-Swiss Civil Code
-
-Art. 259195
+Art. 259199
 E. Marriage of
 the parents
+
+194
+195
+196
+197
+198
+199
 
 1 If the parents marry each other, the provisions governing children
 
 born in wedlock apply mutatis mutandis to a child born prior to the
 marriage, providing the paternity of the husband is established by
 recognition or court declaration.
+
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+67
+
+210
+
+Swiss Civil Code
+
 2 Recognition may be challenged:
 
 1.
 
 by the mother;
 
-2.196 by the child or, after his or her death, by his or her issue if the
+2.200 by the child or, after his or her death, by his or her issue if the
 spouses ceased living together while the child was still a minor or if recognition did not occur until after the child's twelfth
 birthday;
 3.
@@ -4760,8 +4879,8 @@ provisions governing challenge of recognition apply mutatis
 mutandis.
 
 Chapter Three: Recognition and Court Declaration of
-Paternity197
-Art. 260198
+Paternity201
+Art. 260202
 A. Recognition
 I. Admissibility
 and form
@@ -4772,35 +4891,11 @@ father may recognise the child.
 2 Where the recognising person is a minor or subject to a general
 
 deputyship or if the adult protection authority has issued a related
-order, recognition requires the consent of his or her legal representative.199
+order, recognition requires the consent of his or her legal representative.203
 3 Recognition is effected by means of a declaration made before the
 
 civil registrar or by testamentary disposition or, if an action to determine paternity is pending, by a declaration made to the court.
-
-195
-196
-197
-198
-199
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978 (AS
-1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978 (AS
-1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-67
-
-210
-
-Swiss Civil Code
-
-Art. 260a200
+Art. 260a204
 II. Challenge
 1. Right of
 challenge
@@ -4812,12 +4907,36 @@ the commune of origin or domicile of the recognising person.
 2 The recognising person is entitled to file a challenge only if he or she
 
 recognised the child under threat of imminent and substantial risk to
+
+200
+201
+202
+203
+204
+
+68
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+Swiss Civil Code
+
+210
+
 his or her own life, limb, reputation or property or to those of a person
 close to him or her, or in the erroneous belief that he was the father.
 3 The challenge is directed against the recognising person and the
 
 child, insofar as they themselves are not the challenging persons.
-Art. 260b201
+Art. 260b205
 2. Grounds
 
 1 The challenging person must prove that the recognising person is not
@@ -4827,7 +4946,7 @@ the child’s father.
 
 recognising person may satisfy the court that he had sexual intercourse
 with the mother around the time of the child’s conception.
-Art. 260c202
+Art. 260c206
 3. Time limits
 
 1 The challenge must be filed within one year of the date on which the
@@ -4839,29 +4958,11 @@ she learned of his or her error or on which the threat ceased, but in any
 event within five years of the recognition.
 2 In all cases, the child may file the challenge at any time prior to the
 
-elapse of one year after attaining the age of majority.203
+elapse of one year after attaining the age of majority.207
 3 Once these time limits have expired, a challenge of recognition is
 
 admissible provided there is good cause for the delay.
-
-200
-
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-201 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-202 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-203 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-68
-
-210
-
-Swiss Civil Code
-
-Art. 261204
+Art. 261208
 B. Action to
 determine
 paternity
@@ -4879,7 +4980,25 @@ against the competent authority of his last domicile.
 3 If the father has died, the court must inform his wife that the action
 
 has been brought so that she may safeguard her interests.
-Art. 262205
+
+205
+
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+206 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+207 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+208 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+69
+
+210
+
+Swiss Civil Code
+
+Art. 262209
 II. Presumption
 
 1 If the defendant had sexual intercourse with the mother during the
@@ -4893,7 +5012,7 @@ the child was conceived.
 3 There is no such presumption if the defendant shows that his paterni-
 
 ty is either impossible or less probable than that of another man.
-Art. 263206
+Art. 263210
 III. Time limits
 
 1 The action is admissible both before and after the birth but must be
@@ -4903,7 +5022,7 @@ brought:
 
 by the mother within one year of the birth;
 
-2.207 by the child at any time prior to the elapse of one year after
+2.211 by the child at any time prior to the elapse of one year after
 attaining the age of majority.
 2 If a parent-child relationship already exists with another man, the
 
@@ -4912,37 +5031,47 @@ which said relationship is annulled.
 3 Once these time limits have expired, an action for determination of
 paternity is admissible provided there is good cause for the delay.
 
-204
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-205 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-206 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-207 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-69
-
-210
-
-Swiss Civil Code
-
-Chapter Four208: Adoption
-Art. 264209
+Chapter Four:212 Adoption
+Art. 264213
 A. Adoption of
 minors
 I. General
-requirements210
+requirements214
+
+209
+210
+211
+212
+213
+
+214
+
+70
 
 A child may be adopted if the prospective adoptive parents have raised
 and cared for the child for at least one year and provided the general
 circumstances suggest that establishing a parent-child relationship
 would be in the child’s best interests without being inequitable to
 other children of the adoptive parents.
-Art. 264a211
 
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Originally Chapter Three.
+Amended by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
+Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
+force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+Swiss Civil Code
+
+210
+
+Art. 264a215
 II. Joint adoption 1 Spouses may only adopt jointly; other persons are not permitted to
 
 adopt jointly.
@@ -4951,8 +5080,8 @@ adopt jointly.
 reached the age of 35.
 3 Where spouses have been married for at least five years, one is
 
-allowed to adopt the other’s child.212
-Art. 264b213
+allowed to adopt the other’s child.216
+Art. 264b217
 III. Adoption by
 a single person
 
@@ -4963,44 +5092,13 @@ least 35 years old.
 singly where joint adoption proves impossible because the other
 spouse permanently lacks capacity of judgement or has been of unknown whereabouts for more than two years or if the spouses have
 been separated by court order for more than three years.
-Art. 265214
+Art. 265218
 IV. Child's age
 and consent
-
-208
-209
-
-210
-211
-212
-213
-214
-
-70
 
 1 The child must be at least 16 years younger than the adoptive par-
 
 ents.
-
-Originally Chapter Three
-Amended by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
-Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
-force since 1 Jan. 2003 (SR 211.221.31).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-
-210
-
-Swiss Civil Code
-
 2 If the child is capable of judgement, its consent is required for the
 
 adoption.
@@ -5009,7 +5107,7 @@ adoption.
 the child has a legal guardian, the adoption requires the
 consent of the guardianship supervisory authority even if the child is
 capable of judgement.
-Art. 265a215
+Art. 265a219
 
 V. Parents’
 consent
@@ -5022,7 +5120,30 @@ child protection authority of the parents’ or child’s domicile or temporary 
 3 Such consent is valid even if the future adoptive parents are not
 
 named or not yet determined.
-Art. 265b216
+215
+216
+217
+218
+219
+
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+
+71
+
+210
+
+Swiss Civil Code
+
+Art. 265b220
 2. Time of
 consent
 
@@ -5032,7 +5153,7 @@ the birth of the child.
 2 It may be revoked within six weeks of having been received.
 3 Where consent, having been revoked, is given again, it is then final.
 
-Art. 265c217
+Art. 265c221
 3. Dispensing
 with consent
 a. Requirements
@@ -5048,7 +5169,7 @@ permanently lacks capacity of judgement,
 
 if he or she has not cared for the child to any meaningful degree.
 
-Art. 265d218
+Art. 265d222
 b. Decision
 
 1 Where the child is placed in foster care with a view to subsequent
@@ -5057,39 +5178,48 @@ adoption and the consent of one parent is not forthcoming, the child
 protection authority of the child’s domicile shall decide whether to
 dispense with such consent at the request of an adoption agency or the
 adoptive parents, and as a rule before the child is placed in care.
-215
-
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-216 Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-217 Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-218 Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-
-71
-
-210
-
-Swiss Civil Code
-
 2 In all other cases, the decision is made at the time of the adoption.
 3 The decision to dispense with the consent of a parent because he or
 
 she has not cared for the child to any meaningful degree must be
 notified to him or her in writing.
-Art. 266219
+Art. 266223
 B. Adoption of
-an adult220
+an adult224
 
-1 Provided he or she has no issue, an adult may be adopted:221
+220
+221
+222
+223
+224
+225
+
+72
+
+1 Provided he or she has no issue, an adult may be adopted:225
 
 1.
 
 if he or she suffers from a physical or mental disability necessitating constant care and the adoptive parents have looked after him or her for at least five years,
 
-2.222 if the adoptive parents raised and cared for the person for at
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+210
+
+Swiss Civil Code
+
+2.226 if the adoptive parents raised and cared for the person for at
 least five years while he or she was still a minor,
 3.
 
@@ -5101,8 +5231,8 @@ shared a home with the adoptive parents for at least five years.
 spouse.
 3 In all other respects, the provisions governing adoption of minors
 
-apply mutatis mutandis.223
-Art. 267224
+apply mutatis mutandis.227
+Art. 267228
 C. Effect
 I. In general
 
@@ -5115,33 +5245,7 @@ relationship continues with the father or mother who is married to the
 adoptive parent.
 3 On adoption the child may be given a new first name.
 
-219
-220
-221
-222
-223
-224
-
-72
-
-Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-
-Swiss Civil Code
-
-210
-
-Art. 267a225
+Art. 267a229
 II. Citizenship
 
 1 In lieu of his or her previous citizenship, a minor acquires the can-
@@ -5152,7 +5256,7 @@ or she bears.
 
 has the cantonal and communal citizenship of the parent whose name
 he or she bears.
-Art. 268226
+Art. 268230
 D. Procedure
 I. In general
 
@@ -5164,12 +5268,37 @@ the adoptive parents’ domicile.
 loss of capacity of judgement of the adopting parent does not preclude
 the adoption providing the fulfilment of the other requirements is not
 thereby affected.
+226
+227
+228
+229
+
+230
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200). Amended by No I of the Federal Act of 30 Sept. 2011
+(Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581)
+Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+
+73
+
+210
+
+Swiss Civil Code
+
 3 If the child attains the age of majority after the application for adop-
 
 tion has been submitted, the provisions governing the adoption of
 minors continue to apply provided the requirements for adoption were
-previously fulfilled.227
-Art. 268a228
+previously fulfilled.231
+Art. 268a232
 II. Investigation
 
 1 An application for adoption may not be upheld until all material
@@ -5184,33 +5313,13 @@ health of the adoptive parents, their mutual relationship, their suitability as 
 3 Where the adoptive parents have issue of their own, the latter’s
 
 attitude to the adoption must be taken into account.
-
-225
-
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200). Amended by No I of the Federal Act of 30 Sept.
-2011 (Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573
-7581)
-226 Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-227 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-228 Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-
-73
-
-210
-
-Swiss Civil Code
-
-Art. 268b229
+Art. 268b233
 Dbis. Confidentiality of adoption
-information230
+information234
 
 Without their consent, the identity of the adoptive parents must not be
 disclosed to the child’s biological parents.
-Art. 268c231
+Art. 268c235
 
 Dter. Information
 on biological
@@ -5230,7 +5339,33 @@ of the biological parents.
 3 The cantons shall designate a suitable body to provide the child with
 
 counselling and support on request.
-Art. 269232
+231
+232
+233
+234
+
+235
+
+74
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Amended by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
+Convention and Measures to Protect Children in respect of Inter-country Adoption, in
+force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+Inserted by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
+Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
+force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+
+Swiss Civil Code
+
+210
+
+Art. 269236
 E. Challenge
 I. Grounds
 1. Lack of
@@ -5242,7 +5377,7 @@ whose consent is required may bring an action to challenge the adoption providin
 2 However, the parents are not entitled to bring such action where they
 
 may appeal against the decision to the Federal Supreme Court.
-Art. 269a233
+Art. 269a237
 2. Other defects
 
 1 If the adoption displays other grave defects, it may be challenged by
@@ -5252,40 +5387,13 @@ domicile.
 2 However, a challenge is excluded if the defect has been rectified in
 the interim or if it relates solely to procedural provisions.
 
-229
-230
-
-231
-
-232
-233
-
-74
-
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Amended by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
-Convention and Measures to Protect Children in respect of Inter-country Adoption, in
-force since 1 Jan. 2003 (SR 211.221.31).
-Inserted by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
-Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
-force since 1 Jan. 2003 (SR 211.221.31).
-Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-
-Swiss Civil Code
-
-210
-
-Art. 269b234
+Art. 269b238
 II. Time limits
 
 An action to challenge the adoption must be brought within six
 months of discovering the grounds for the challenge and in any event
 within two years of the adoption.
-Art. 269c235
+Art. 269c239
 
 F. Adoption
 agency services
@@ -5299,18 +5407,45 @@ agency activities.
 
 tion with his or her professional activities requires an official licence;
 this does not apply to agency services rendered by the child protection
-authority.236
+authority.240
 3 The Federal Council enacts the implementing regulations and deter-
 
 mines the manner in which the cantonal authorities responsible for
 placing children in foster care with a view to subsequent adoption are
 to be involved in assessing fulfilment of the requirements for approval
 of adoption and in carrying out the necessary supervision.
-4 …237
 
-Title Eight: Effects of the Parent-Child Relationship238
-Section One: Community of Parents and Children239
-Art. 270240
+236
+237
+238
+239
+
+240
+
+Amended by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Inserted by No I 3 of the Federal Act of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200).
+Amended by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
+Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
+force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+
+75
+
+210
+
+Swiss Civil Code
+
+4 …241
+
+Title Eight: Effects of the Parent-Child Relationship242
+Section One: Community of Parents and Children243
+Art. 270244
 A. Family
 surname
 I. Child of
@@ -5323,41 +5458,9 @@ given to their children when they married.
 2 Within one year of the birth of their first child, the parents may
 
 request that the child take the surname of the other parent.
-234
-235
-
-236
-237
-238
-239
-240
-
-Inserted by No I 1 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Inserted by No I 3 of the Federal Act of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200).
-Amended by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
-Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
-force since 1 Jan. 2003 (SR 211.221.31).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Repealed by Annex No. 15 of the Federal Administrative Court Law of 17 June 2005, in
-effect since 1 Jan. 2007 (SR 173.32).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-
-75
-
-210
-
-Swiss Civil Code
-
 3 If the parents bear a joint family name, the child takes that name.
 
-Art. 270a241
+Art. 270a245
 II. Child of
 unmarried
 parents
@@ -5378,49 +5481,56 @@ er's name before marriage.
 4 A change in the allocation of parental responsibility has no effect on
 
 names. The provisions on changing names are reserved.
-Art. 270b242
-III. Consent of
-the child
-
-If the child has attained the age of twelve, his or her surname may
-only be changed if he or she consents.
-
-B. Citizenship
-
-1 The child acquires the cantonal and communal citizenship of the
-
-Art. 271243
-parent whose surname the child bears.
-2 Where a child acquires the surname of the other parent while still a
-
-minor, the child acquires the cantonal and communal citizenship of
-that parent.
-Art. 272244
-C. Support and
-common welfare
 
 241
-
-Parents and children owe each other such support, consideration and
-respect as the good of the family community requires.
-
-Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship) (AS 2012
-2569; BBl 2009 7573 7581). Amended by No I of the Federal Act of 21 June 2013
-(Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-242 Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-243 Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-244 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+242
+243
+244
+245
 
 76
+
+Repealed by Annex No. 15 of the Federal Administrative Court Law of 17 June 2005, in
+effect since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship;
+AS 2012 2569; BBl 2009 7573 7581). Amended by No I of the Federal Act of 21 June
+2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 Swiss Civil Code
 
 210
 
-Art. 273245
+Art. 270b246
+III. Consent of
+the child
+
+If the child has attained the age of twelve, his or her surname may
+only be changed if he or she consents.
+Art. 271247
+
+B. Citizenship
+
+1 The child acquires the cantonal and communal citizenship of the
+
+parent whose surname the child bears.
+2 Where a child acquires the surname of the other parent while still a
+
+minor, the child acquires the cantonal and communal citizenship of
+that parent.
+Art. 272248
+C. Support and
+common welfare
+
+Parents and children owe each other such support, consideration and
+respect as the good of the family community requires.
+Art. 273249
+
 D. Contact
 I. Parents and
 children
@@ -5429,7 +5539,7 @@ children
 1 Parents not granted parental responsibility or whose children are not
 
 resident with them are entitled to reasonable contact with their minor
-children, and their children are entitled to contact with them.246
+children, and their children are entitled to contact with them.250
 2 The child protection authority may remind parents, foster parents or
 
 the child of their duties and issue them with instructions where the
@@ -5439,13 +5549,40 @@ reason.
 3 Contact entitlements must be stipulated if either the father or the
 
 mother so requests.
-Art. 274247
+Art. 274251
 2. Restrictions
 
 1 The father and the mother must refrain from any conduct that im-
 
 pairs the child’s relationship with the other parent or makes the task of
-the person with custody more difficult.248
+the person with custody more difficult.252
+
+246
+247
+248
+249
+250
+251
+
+Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+Amended by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+77
+
+210
+
+Swiss Civil Code
+
 2 Where contact with the child is not in its best interests, or the parents
 
 breach their duties in the course of such contact or have not cared for
@@ -5456,7 +5593,7 @@ parents’ right of contact with the child may be refused or withdrawn.
 their consent may be dispensed with, their right of contact with the
 child is extinguished as soon as the child is placed in foster care with a
 view to future adoption.
-Art. 274a249
+Art. 274a253
 II. Third parties
 
 1 In extraordinary circumstances, a right of contact with the child may
@@ -5465,34 +5602,12 @@ also be granted to other persons and in particular to relatives, to the
 extent this serves the child’s best interests.
 2 The restrictions on parents’ visiting rights apply mutatis mutandis.
 
-245
-246
-247
-248
-249
-
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-
-77
-
-210
-
-Swiss Civil Code
-
-Art. 275250
+Art. 275254
 III. Responsible
 authorities
 
 1 Responsibility for orders regulating rights of contact with the child
+
 lies with the child protection authority at the child’s domicile and with
 that of his or her place of temporary residence, insofar as the latter has
 taken or is taking child protection measures.
@@ -5500,19 +5615,43 @@ taken or is taking child protection measures.
 
 maintenance contribution in accordance with the provisions on the
 divorce and protection of the marital union, it shall also regulate
-contact.251
+contact.255
 3 Where no orders have yet been issued regulating the father’s and
 
 mother’s contact entitlements, no contact may be had against the will
 of the person granted parental responsibility or with whom the child
 resides.
-Art. 275a252
+Art. 275a256
 E. Right to
 information
+
+252
+253
+254
+255
+256
+
+78
 
 1 Parents who do not exercise parental responsibility should be in-
 
 formed of special events in the child’s life and consulted before important decisions affecting its development are taken.
+
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+
+Swiss Civil Code
+
+210
+
 2 They are entitled to obtain information concerning the child’s condition and development from third parties involved in its care, such as
 teachers and doctors, in the same manner as the person with parental
 responsibility.
@@ -5520,39 +5659,15 @@ responsibility.
 
 tact with the child apply mutatis mutandis.
 
-Section Two: Parents’ Duty of Maintenance253
-Art. 276254
+Section Two: Parents’ Duty of Maintenance257
+Art. 276258
 A. Object and
 scope
-
-250
-251
-252
-253
-254
-
-78
 
 1 The parents must provide for the child’s maintenance, including the
 
 costs of raising the child, its education and measures taken for his or
 her protection.
-
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-
-Swiss Civil Code
-
-210
-
 2 Maintenance is provided by caring for and raising the child or, where
 
 he or she does not reside with the parents, in the form of monetary
@@ -5561,40 +5676,19 @@ payments.
 
 that the child may reasonably be expected to meet the costs thereof
 from his or her own earnings or other resources.
-Art. 277255
+Art. 277259
 B. Duration
 
 1 The parents’ duty of maintenance lasts until the child attains the age
 
-of majority.256
+of majority.260
 2 If at that juncture the child has not yet had a suitable education, the
 
-parents must pay for his or her maintenance, to the extent conscionable in the overall circumstances, until such time as the child can complete a suitable education within the customary timescale.257
-Art. 278258
+parents must pay for his or her maintenance, to the extent conscionable in the overall circumstances, until such time as the child can complete a suitable education within the customary timescale.261
+Art. 278262
 C. Married
 parents
 
-1 For the duration of their marriage, the parents bear the costs of
-
-maintenance in accordance with the provisions of marital law.
-2 Each spouse must give the other all reasonable assistance in dis-
-
-charging the duty to maintain children born prior to the marriage.
-Art. 279259
-D. Court action
-I. Right to sue260
-
-1 The child is entitled to sue the father or the mother or both for
-
-maintenance in future and for one year prior to the bringing of such
-action.
-2—3 …261
-
-Art. 280–284262
-II. and III. …
-
-255
-256
 257
 258
 259
@@ -5602,21 +5696,22 @@ II. and III. …
 261
 262
 
+1 For the duration of their marriage, the parents bear the costs of
+
+maintenance in accordance with the provisions of marital law.
+
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
+(AS 1995 1126; BBl 1993 I 1169).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
-Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
-Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+(AS 1977 237; BBl 1974 II 1).
 
 79
 
@@ -5624,7 +5719,23 @@ from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 Swiss Civil Code
 
-Art. 285263
+2 Each spouse must give the other all reasonable assistance in dis-
+
+charging the duty to maintain children born prior to the marriage.
+Art. 279263
+D. Court action
+I. Right to sue264
+
+1 The child is entitled to sue the father or the mother or both for
+
+maintenance in future and for one year prior to the bringing of such
+action.
+2–3 …265
+
+Art. 280–284266
+II. and III. …
+
+Art. 285267
 IV. Amount of
 child maintenance contribution
 
@@ -5633,7 +5744,7 @@ child maintenance contribution
 needs and to the parents’ financial circumstances and resources and
 also take due account of the child’s assets and income and the extent
 of child care provided by the parent with whom the child does not
-reside.264
+reside.268
 2 Unless the court rules otherwise, any child allowance, social security
 
 children’s supplement and similar child support benefits to which the
@@ -5643,11 +5754,41 @@ addition to the child maintenance contribution.
 duty of maintenance subsequently receives social security children’s
 supplements or similar child support benefits which replace his employment income, he must pay said benefits to the child; by operation
 of law, his existing child maintenance contribution is automatically
-reduced by the amount of such new benefits.265
+reduced by the amount of such new benefits.269
 3 The child maintenance contribution is payable in advance on the
 
 dates stipulated by the court.
-Art. 286266
+
+263
+264
+265
+266
+267
+268
+269
+
+80
+
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+Repealed by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+
+210
+
+Swiss Civil Code
+
+Art. 286270
 V. Change of
 circumstances
 
@@ -5663,32 +5804,8 @@ living.
 the child the court will set a new level of child maintenance contribution or revoke it entirely.
 3 Should the child have unforeseen, extraordinary needs the court may
 
-order the parents to make a special financial contribution.267
-
-263
-264
-265
-266
-267
-
-80
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-
-210
-
-Swiss Civil Code
-
-Art. 287268
+order the parents to make a special financial contribution.271
+Art. 287272
 E. Maintenance
 agreements
 I. Regular
@@ -5704,7 +5821,7 @@ approval of the child protection authority.
 3 If the agreement is concluded in court proceedings, such approval
 
 must be given by the court.
-Art. 288269
+Art. 288273
 II. Final
 settlement
 
@@ -5724,41 +5841,16 @@ approved it, and
 once the settlement amount has been paid into the account
 designated in the approval.
 
-Art. 289270
-F. Fulfilment
-I. Entitlement
-
-1 The right to child maintenance contributions is that of the child and,
-so long as he or she is a minor, is fulfilled by payment to the child's
-legal representative or to the person with whom the child resides.271
-2 However, where the state authority assumes the cost of maintaining
-
-the child, such claim and all attendant rights pass to the state authority.
-Art. 290272
-II. Enforcement
-1. Suitable
-assistance
-
-268
-269
 270
-271
-272
-
-If the father or mother fails to fulfil the duty of maintenance, the child
-protection authority or another government body designated by cantonal law shall on request, in the most appropriate way and without
-charge, assist the other parent to enforce his or her claim to maintenance.
 
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
+271 Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+272 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+273 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 
 81
 
@@ -5766,14 +5858,33 @@ Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
 
 Swiss Civil Code
 
-Art. 291273
+Art. 289274
+F. Fulfilment
+I. Entitlement
+
+1 The right to child maintenance contributions is that of the child and,
+so long as he or she is a minor, is fulfilled by payment to the child's
+legal representative or to the person with whom the child resides.275
+2 However, where the state authority assumes the cost of maintaining
+
+the child, such claim and all attendant rights pass to the state authority.
+Art. 290276
+II. Enforcement
+1. Suitable
+assistance
+
+If the father or mother fails to fulfil the duty of maintenance, the child
+protection authority or another government body designated by cantonal law shall on request, in the most appropriate way and without
+charge, assist the other parent to enforce his or her claim to maintenance.
+Art. 291277
+
 2. Directions to
 debtors
 
 If the parents neglect to take due care of the child, the court may order
 their debtors to make payment in whole or in part to the child’s legal
 representative.
-Art. 292274
+Art. 292278
 
 III. Security
 
@@ -5781,7 +5892,7 @@ If the parents are persistently neglectful in their duty of maintenance,
 or if there are grounds to suspect that they are preparing to abscond or
 are dissipating or concealing their assets, the court may order them to
 furnish appropriate security for future child maintenance contributions.
-Art. 293275
+Art. 293279
 
 G. Public law
 
@@ -5792,7 +5903,33 @@ nor the child may defray them.
 2 Public law also governs the provision of advances to maintain the
 
 child if the parents fail to fulfil their duty of maintenance.
-Art. 294276
+274
+275
+276
+277
+278
+279
+
+82
+
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+210
+
+Swiss Civil Code
+
+Art. 294280
 H. Foster parents 1 Foster parents are entitled to receive an appropriate fostering allow-
 
 ance unless otherwise agreed or clearly dictated by the circumstances.
@@ -5800,43 +5937,17 @@ ance unless otherwise agreed or clearly dictated by the circumstances.
 
 subsequent adoption there is a presumption that no remuneration is
 due.
-Art. 295277
+Art. 295281
 J. Rights of the
 unmarried
 mother
 
 1 Up to one year after the birth at the latest, the mother may file a
 
-claim against the father or his legal heirs for compensation:278
+claim against the father or his legal heirs for compensation:282
 1.
 
-273
-274
-275
-276
-277
-278
-
-82
-
 in respect of the confinement costs;
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
-1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-210
-
-Swiss Civil Code
 
 2.
 
@@ -5856,10 +5967,9 @@ tion for such costs if the pregnancy ends prematurely.
 contract must be taken into consideration to the extent justified in the
 circumstances.
 
-Section Three: Parental Responsibility279
-Art. 296280
+Section Three: Parental Responsibility283
+Art. 296284
 A. Principles
-I. In general
 
 1 Parental responsibility serves the well-being of the child.
 2 Until such time as they attain the age of majority, children remain
@@ -5869,9 +5979,34 @@ the joint parental responsibility of their father and mother.
 
 exercise parental responsibility. When the parents attain the age of
 majority, they are assigned parental responsibility. If the general
+280
+281
+282
+283
+
+284
+
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
+1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Inserted by No I 1 of the Federal Act of 25 June 1976 (AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+
+83
+
+210
+
+Swiss Civil Code
+
 deputyship is revoked, the child protection authority shall assign
 parental responsibility in a manner appropriate to the child's wellbeing.
-Art. 297281
+Art. 297285
 Abis. Death of a
 parent
 
@@ -5883,24 +6018,7 @@ the surviving parent retains sole parental responsibility.
 tion authority shall assign parental responsibility to the surviving
 parent or if a legal guardian is appointed for the child, to the person
 more suited to safeguarding the child's well-being.
-
-279
-
-Inserted by No I 1 of the Federal Act of 25 June 1976 (AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-280 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-281 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-
-83
-
-210
-
-Swiss Civil Code
-
-Art. 298282
+Art. 298286
 Ater. Divorce and 1 In divorce proceedings or proceedings to protect the marital union,
 other marital
 the court shall assign one parent sole parental responsibility if this is
@@ -5918,7 +6036,7 @@ matters.
 
 shall request the child protection authority to appoint a legal
 guardian for the child if neither the mother nor the father can be expected to accept parental responsibility.
-Art. 298a283
+Art. 298a287
 
 Aquater. Recognition and court
 declaration of
@@ -5934,6 +6052,8 @@ of the judgment, joint parental responsibility is established based on a
 joint declaration by the parents.
 2 In the declaration, the parents confirm that they:
 
+285
+
 1.
 
 are prepared to accept joint responsibility for the child; and
@@ -5942,6 +6062,20 @@ are prepared to accept joint responsibility for the child; and
 
 have agreed on residence and contact or on the sharing of parenting duties and on the child maintenance contribution for the
 child.
+
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+286 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+287 Inserted by No I 4 of the Federal Act of 26 June 1998 (AS 1999 1118; BBl 1996 I 1).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+
+84
+
+Swiss Civil Code
+
+210
 
 3 Before making the declaration, the parents may seek advice from the
 
@@ -5954,33 +6088,16 @@ child's domicile.
 5 Unless and until the declaration has been made, the mother has sole
 
 parental responsibility.
-Art. 298b284
+Art. 298b288
 II. Decision of
 the child
 protection
 authority
 
-282
-
 1 If a parent refuses to make a declaration on joint parental responsi-
 
 bility, the other parent may request the child protection authority at the
 child's domicile to intervene.
-
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-283 Inserted by No I 4 of the Federal Act of 26 June 1998 (AS 1999 1118; BBl 1996 I 1).
-Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-284 Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-
-84
-
-Swiss Civil Code
-
-210
-
 2 The child protection authority shall order joint parental responsibil-
 
 ity, unless the mother should retain sole parental responsibility or sole
@@ -5995,42 +6112,30 @@ action for payment of the support contribution is reserved.
 protection authority shall assign parental responsibility to the father or
 appoint a legal guardian for the child, depending on which measure is
 more suitable to safeguard the child's well-being.
-Art. 298c285
+Art. 298c289
 III. Paternity
 action
 
 If the court upholds a paternity action, it shall order joint parental
 responsibility unless the mother retains sole parental responsibility or
 sole parental responsibility is assigned to the father in order to safeguard the child's well-being.
-Art. 298d286
 
 IV. Change in
 circumstances
 
-1 At the request of either parent, the child or ex officio, the child
+1 At the request of either parent, the child or ex officio, the child pro-
 
-protection authority shall reassign parental responsibility if this is
-necessary to safeguard of the child's well-being due to a substantial
-change in circumstances.
-2 It may limit itself to regulating residence, contact or the sharing of
+Art. 298d290
+tection authority shall reassign parental responsibility if this is necessary to safeguard of the child's well-being due to a substantial change
+in circumstances.
 
-parenting duties.
-Art. 299287
-Aquinquies. Stepparents288
-
-Each spouse must give the other reasonable support in exercising
-parental responsibility over the latter’s children and must represent the
-other spouse as circumstances require.
-
-285
+288
 
 Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-286 Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+289 Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-287 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-288 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+290 Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 85
@@ -6039,9 +6144,19 @@ since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 Swiss Civil Code
 
-Art. 300289
+2 It may limit itself to regulating residence, contact or the sharing of
+
+parenting duties.
+Art. 299291
+Aquinquies. Stepparents292
+
+Each spouse must give the other reasonable support in exercising
+parental responsibility over the latter’s children and must represent the
+other spouse as circumstances require.
+Art. 300293
+
 Asexies. Foster
-parents290
+parents294
 
 1 If a child is placed in foster care with third parties, unless the rele-
 
@@ -6051,7 +6166,7 @@ the proper fulfilment of their duties.
 2 Foster parents must be consulted before any important decisions are
 
 taken regarding the child.
-Art. 301291
+Art. 301295
 B. Scope
 I. In general
 
@@ -6067,7 +6182,7 @@ the matter is routine or urgent;
 
 2.
 
-the other parent cannot be consulted without incurring unreasonable trouble or expense.292
+the other parent cannot be consulted without incurring unreasonable trouble or expense.296
 
 2 The
 
@@ -6080,44 +6195,48 @@ the child’s opinion in important matters.
 
 parents’ consent, nor may he or she be unlawfully removed from
 them.
-4 The parents give the child his or her first name.
 
-Art. 301a293
-II. Deciding on
-the place of
-residence
-
-1 Parental responsibility includes the right to decide on the child's
-
-place of residence.
-2 If parents exercise joint parental responsibility and if one parent
-
-wishes to change the child's place of residence, this requires the consent of the other parent or a decision of the court or the child protection authority if:
-a.
-289
-290
 291
 292
 293
+294
+295
+296
 
 86
 
-the new place of residence is outside Switzerland; or
-
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 210
 
 Swiss Civil Code
+
+4 The parents give the child his or her first name.
+
+Art. 301a297
+II. Deciding on
+the place of
+residence
+
+1 Parental responsibility includes the right to decide on the child's
+place of residence.
+2 If parents exercise joint parental responsibility and if one parent
+
+wishes to change the child's place of residence, this requires the consent of the other parent or a decision of the court or the child protection authority if:
+a.
+
+the new place of residence is outside Switzerland; or
 
 b.
 
@@ -6135,8 +6254,8 @@ duty to provide information.
 
 responsibility, residence, contact and the child maintenance contribution in such a way as to safeguard the child's well-being. If they are
 unable to agree, the court or the child protection authority decides.
-Art. 302294
-III. Upbringing295
+Art. 302298
+III. Upbringing299
 
 1 The parents must raise the child according to their circumstances and
 
@@ -6150,25 +6269,14 @@ child’s abilities and inclinations.
 
 authorities and, where required, with public and charitable youth
 support agencies.
-Art. 303296
-IV. Religious
-upbringing297
 
-1 The parents are free to determine the child’s religious upbringing.
-2 Any agreement restricting this freedom is invalid.
-3 Once a child is 16 years of age, he or she is free to decide his or her
+297
 
-own religious denomination.
-
-294
-
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-295 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-296 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-297 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+298 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+299 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 87
@@ -6177,43 +6285,43 @@ since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 Swiss Civil Code
 
-Art. 304298
+Art. 303300
+IV. Religious
+upbringing301
+
+1 The parents are free to determine the child’s religious upbringing.
+2 Any agreement restricting this freedom is invalid.
+3 Once a child is 16 years of age, he or she is free to decide his or her
+
+own religious denomination.
+Art. 304302
 V. Representation
 1. In relation to
 third parties
-a. In general299
+a. In general303
 
 1 By operation of law, the parents are vested with the power to repre-
 
 sent the child in all dealings with third parties to the extent they have
-parental responsibility for the child.300
+parental responsibility for the child.304
 2 If both parents have parental responsibility, all third parties acting in
-good faith may assume that each parent acts with the other’s consent.301
+good faith may assume that each parent acts with the other’s consent.305
 3 Parents acting as their child's representative may not provide any
 
 financial guarantees, establish any foundations or make gifts on behalf
-of the client, with the exception of customary occasional gifts.302
-Art. 305303
+of the client, with the exception of customary occasional gifts.306
+Art. 305307
 b. Child’s legal
-status304
+status308
 
 1 A child under parental responsibility may by his or her own acts
 
 establish rights and obligations and exercise strictly personal rights
-under the law of persons.305
+under the law of persons.309
 2 The child is liable with all his or her assets for any obligations en-
 
 tered into, without regard to the parents’ property rights.
-Art. 306306
-1 Children with capacity of judgement who are under parental respon2. Within the
-family communisibility may, with their parents’ consent, act for the family as a whole,
-ty
-but in so doing engage not themselves but their parents.307
-2 If the parents are prevented from acting or if they have interests in a
 
-matter that conflict with those of the child, the child protection authority shall appoint a deputy or regulate the matter itself.308
-298
-299
 300
 301
 302
@@ -6223,29 +6331,28 @@ matter that conflict with those of the child, the child protection authority sha
 306
 307
 308
+309
 
 88
 
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978 (AS
-1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
@@ -6253,10 +6360,18 @@ Swiss Civil Code
 
 210
 
+Art. 306310
+1 Children with capacity of judgement who are under parental respon2. Within the
+family communisibility may, with their parents’ consent, act for the family as a whole,
+ty
+but in so doing engage not themselves but their parents.311
+2 If the parents are prevented from acting or if they have interests in a
+
+matter that conflict with those of the child, the child protection authority shall appoint a deputy or regulate the matter itself.312
 3 In the event of a conflict of interests, the parents' powers become
 
-automatically void by law in relation to the matter concerned.309
-Art. 307310
+automatically void by law in relation to the matter concerned.313
+Art. 307314
 C. Child
 protection
 I. Appropriate
@@ -6274,38 +6389,40 @@ family home.
 
 child of their duties, issue specific instructions regarding care, upbringing or education and appoint a suitable person or agency with
 powers to investigate and monitor the situation.
-Art. 308311
-II. Deputyship312 1 Where circumstances so require, the child protection authority shall
+Art. 308315
+II. Deputyship316 1 Where circumstances so require, the child protection authority shall
 
 appoint a child deputy whose function is to help the parents look after
 the child by providing advice and practical support.
 2 It may assign special powers to the deputy, in particular to represent
 
 the child in the paternity action, in safeguarding the child's right to
-child support and the child's other rights and in supervising contact.313
-3 Parental responsibility may be restricted accordingly.
-
-Art. 309314
-
-309
+child support and the child's other rights and in supervising contact.317
 310
 311
 312
 313
 314
+315
+316
+317
 
+Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Repealed by No I of the Federal Act of 21 June 2013 (Parental Responsibility), with effect
-from 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 89
 
@@ -6313,11 +6430,14 @@ from 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 Swiss Civil Code
 
-Art. 310315
+3 Parental responsibility may be restricted accordingly.
+
+Art. 309318
+Art. 310319
 III. Revocation
 of the right to
 decide on place
-of residence316
+of residence320
 
 1 Where there is no other way to avert a threat to the child’s well-
 
@@ -6334,16 +6454,16 @@ the circumstances.
 
 the child protection authority may forbid the parents to take the child
 back if such action might pose a serious risk to the child’s development.
-Art. 311317
+Art. 311321
 IV. Withdrawal
 of parental
 responsibility
-1. Ex-officio318
+1. Ex-officio322
 
 1 If other child protection measures have failed or offer little prospect
 
-of proving adequate, the child protection authority shall revoke parental responsibility:319
-1.320 if the parents are unable to exercise parental responsibility as
+of proving adequate, the child protection authority shall revoke parental responsibility:323
+1.324 if the parents are unable to exercise parental responsibility as
 required on account of inexperience, illness, disability, absence, violent behaviour or other similar reasons;
 2.
 
@@ -6356,27 +6476,24 @@ child.
 parental responsibility is withdrawn from both parents, a
 legal guardian is appointed for their children.
 
-3 Unless
-
-expressly ordered otherwise, the withdrawal of parental
-responsibility is effective in respect of all the children, including those
-born subsequently.
-
-315
-316
-317
 318
 319
 320
+321
+322
+323
+324
 
 90
 
+Repealed by No I of the Federal Act of 21 June 2013 (Parental Responsibility), with effect
+from 1 July 2014 (AS 2014 357; BBl 2011 9077).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
 since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 2 of the Federal Act of 19. Dec. 2008 (Adult Protection Law, Law of
@@ -6388,11 +6505,17 @@ since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 
 Swiss Civil Code
 
-Art. 312321
-2. With the
-parents' consent322
+3 Unless
 
-The child protection authority shall withdraw parental responsibility:323
+expressly ordered otherwise, the withdrawal of parental
+responsibility is effective in respect of all the children, including those
+born subsequently.
+Art. 312325
+
+2. With the
+parents' consent326
+
+The child protection authority shall withdraw parental responsibility:327
 1.
 
 if the parents so request for good cause;
@@ -6402,7 +6525,7 @@ if the parents so request for good cause;
 if the parents have consented to having the child adopted in
 future by unnamed third parties.
 
-Art. 313324
+Art. 313328
 V. Change in
 circumstances
 
@@ -6412,7 +6535,7 @@ be adapted to suit the new situation.
 2 On no account may parental responsibility be restored within less
 
 than one year of its withdrawal.
-Art. 314325
+Art. 314329
 VI. Procedure
 1. General
 
@@ -6426,35 +6549,30 @@ parents to attempt mediation.
 
 tasks of the deputy and any restrictions on parental responsibility in
 the decision.
-Art. 314a326
+Art. 314a330
 2. Hearing for
 the child
+
+325
+326
+327
+328
+329
+330
 
 1 The child is heard in person in an appropriate manner by the child
 
 protection authority or by a third party appointed for this purpose,
 unless this is inadvisable due to the child's age or other good cause.
-2 The record of the hearing contains only the findings of relevance to
-
-the decision. The parents are informed of these findings.
-3 A child capable of judgement may appeal against a decision to refuse
-
-a hearing.
-321
-322
-323
-324
-325
-326
 
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Inserted by No II of the Federal Act of 6 Oct. 1978 (AS 1980 31 35; BBl 1977 III 1).
@@ -6467,7 +6585,13 @@ Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 
 
 Swiss Civil Code
 
-Art. 314abis 327
+2 The record of the hearing contains only the findings of relevance to
+
+the decision. The parents are informed of these findings.
+3 A child capable of judgement may appeal against a decision to refuse
+
+a hearing.
+Art. 314abis 331
 3. Representation for the child
 
 1 If necessary, the child protection authority shall order the child to be
@@ -6488,7 +6612,7 @@ parental responsibility or important contact issues.
 
 3 The child's deputy may file applications and appeals.
 
-Art. 314b328
+Art. 314b332
 4. Committal to
 a secure
 institution or
@@ -6502,13 +6626,13 @@ apply mutatis mutandis.
 2 If the child is capable of judgement, he or she may petition the court
 
 directly.
-Art. 315329
+Art. 315333
 VII. Jurisdiction
-1. In general330
+1. In general334
 
 1 Child protection measures are ordered by the child protection author-
 
-ities at the child’s domicile.331
+ities at the child’s domicile.335
 2 If the child lives with foster parents or otherwise outside the parental
 
 family home or if there is risk in delay, responsibility also rests with
@@ -6516,49 +6640,46 @@ the authorities of the place in which the child is currently staying.
 3 If the latter authorities implement a child protection measure, they
 
 must inform the authority at the child’s domicile.
-Art. 315a332
-2. In marital
-proceedings
-a. Jurisdiction of
-the court
-327
-328
-329
-330
+
 331
 332
+333
+334
+335
 
 92
-
-1 If the court is called on to rule on relations between the parents and
-
-the children in accordance with the provisions governing divorce or
 
 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Inserted by No I 1 of the Federal Act of 25 June 1976 (AS 1977 237; BBl 1974 II 1).
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
 
 210
 
 Swiss Civil Code
 
+Art. 315a336
+2. In marital
+proceedings
+a. Jurisdiction of
+the court
+
+1 If the court is called on to rule on relations between the parents and
+
+the children in accordance with the provisions governing divorce or
 protection of the marital union, it must also order all necessary child
 protection measures and instruct the child protection authority to
-implement them.333
+implement them.337
 2 The court may also modify child protection measures already in
 
 place to take account of changes in circumstances.
-3 However, the child protection authority retains the power:334
+3 However, the child protection authority retains the power:338
 
 1.
 
@@ -6571,7 +6692,7 @@ to order such measures as are required immediately to protect
 the child where the court is unlikely to be able to do so in
 good time.
 
-Art. 315b335
+Art. 315b339
 b. Amendment
 of court orders
 
@@ -6588,42 +6709,40 @@ in proceedings to alter the divorce decree pursuant to the regulations governing
 
 3.
 
-in proceedings to modify measures for protection of the marital union; the regulations governing divorce are applicable
-mutatis mutandis.
+in proceedings to modify measures for protection of the marital union; the regulations governing divorce are applicable mutatis mutandis.
 
-2 In all other cases jurisdiction lies with the child protection authority.
-336
+2 In all other cases jurisdiction lies with the child protection authori-
 
-Art. 316337
+ty.340
+Art. 316341
 VIII. Supervision of foster
 children
+
+336
+
+337
+338
+339
+340
+341
 
 1 Any person taking in foster children requires authorisation from and
 
 is under the supervision of the child protection authority at his domicile or some other body designated by the canton.
-1bis Where a child is fostered with a view to subsequent adoption, a
-single cantonal authority is responsible.338
 
-333
-334
-335
-336
-337
-338
-
+Inserted by No I 1 of the Federal Act of 25 June 1976 (AS 1977 237; BBl 1974 II 1).
+Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1999 1118; BBl 1996 I 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Inserted by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
-Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
-force since 1 Jan. 2003 (SR 211.221.31).
+(AS 1977 237; BBl 1974 II 1).
 
 93
 
@@ -6631,9 +6750,11 @@ force since 1 Jan. 2003 (SR 211.221.31).
 
 Swiss Civil Code
 
+1bis Where a child is fostered with a view to subsequent adoption, a
+single cantonal authority is responsible.342
 2 The Federal Council enacts implementing regulations.
 
-Art. 317339
+Art. 317343
 IX. Co-operation
 in youth support
 
@@ -6642,8 +6763,8 @@ co-operation between the authorities and official bodies in the areas of
 child protection under civil law, the criminal law relating to young
 offenders and other youth support activities.
 
-Section Four: Property of the Child340
-Art. 318341
+Section Four: Property of the Child344
+Art. 318345
 A. Management
 
 1 As long as they have custody of the child, the parents have the right
@@ -6651,12 +6772,12 @@ A. Management
 and the duty to administer the child’s property.
 2 If a parent dies, the surviving parent must file an inventory of the
 
-child's property with the child protection authority.342
+child's property with the child protection authority.346
 3 If the child protection authority regards it as appropriate in view of
 
 the nature and extent of the child's property and the personal circumstances of the parents, it shall order an inventory to be prepared or
-regular accounts and reports to be submitted.343
-Art. 319344
+regular accounts and reports to be submitted.347
+Art. 319348
 B. Use of
 income
 
@@ -6666,33 +6787,38 @@ ty for the child’s maintenance, upbringing and education and, where
 equitable, also for the requirements of the household.
 2 Any surplus accrues to the child’s property.
 
-339
-340
-341
 342
+
 343
 344
+345
+346
+347
+348
 
 94
 
+Inserted by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Adoption
+Convention and Measures to Protect Children in respect of Inter-Country Adoption, in
+force since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
 
 Swiss Civil Code
 
 210
 
-Art. 320345
+Art. 320349
 C. Drawing on
 the child’s assets
 
@@ -6704,7 +6830,7 @@ requirements.
 
 education, the child protection authority may permit the parents to
 make use of other parts of the child’s assets in specific amounts.
-Art. 321346
+Art. 321350
 D. Freely
 disposable
 property of the
@@ -6718,7 +6844,7 @@ was expressly excluded.
 2 Management by the parents is excluded only where expressly so
 
 provided when the child is endowed with the assets.
-Art. 322347
+Art. 322351
 II. Statutory
 entitlement
 
@@ -6729,7 +6855,7 @@ ment may also be excluded from management by the parents.
 
 child protection authority may require the latter to carry out periodic
 accounting and reporting.
-Art. 323348
+Art. 323352
 III. Employment
 income,
 professional and
@@ -6744,16 +6870,16 @@ her parents for use in the child's professional or business activities.
 quire the child to make an appropriate contribution to his or her
 maintenance.
 
-345
+349
 
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-346 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-347 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-348 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+(AS 1977 237; BBl 1974 II 1).
+350 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+351 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+352 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 
 95
 
@@ -6761,7 +6887,7 @@ Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
 
 Swiss Civil Code
 
-Art. 324349
+Art. 324353
 E. Protection of
 the child’s
 property
@@ -6779,7 +6905,7 @@ or furnish security.
 3 Procedure and jurisdiction are regulated mutatis mutandis by the
 
 provisions governing child protection.
-Art. 325350
+Art. 325354
 II. Withdrawal of 1 If there is no other way to avert a threat to the child’s property, the
 management
 
@@ -6794,7 +6920,7 @@ is not managed by the parents is threatened.
 or the amounts designated for use or released to cover the child’s
 needs are not being used as intended, the child protection authority
 may also appoint a child welfare advocate to manage those assets.
-Art. 326351
+Art. 326355
 F. End of asset
 management
 I. Return of
@@ -6803,7 +6929,7 @@ property
 On termination of parental responsibility or the parents’ management,
 the parents must hand over the child’s property together with a final
 statement of account to the adult child or to the child’s legal representative.
-Art. 327352
+Art. 327356
 
 II. Liability
 
@@ -6816,16 +6942,16 @@ good faith.
 3 The parents do not owe compensation for any authorised expendi-
 
 tures on the child or the household.
-349
+353
 
 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-350 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-351 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+(AS 1977 237; BBl 1974 II 1).
+354 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+355 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-352 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
+356 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 
 96
 
@@ -6833,7 +6959,7 @@ Swiss Civil Code
 
 210
 
-Section Five:353 Minors subject to Guardianship
+Section Five:357 Minors subject to Guardianship
 Art. 327a
 A. Principle
 
@@ -6863,7 +6989,7 @@ apply mutatis mutandis.
 
 Title Nine: Family Community
 Chapter One: Duty of Assistance
-Art. 328354
+Art. 328358
 A. Persons
 obliged to lend
 assistance
@@ -6874,16 +7000,27 @@ any lineal relatives of older or younger generations who would suffer
 hardship without such assistance.
 2 The duty of maintenance of parents, spouses and registered partners
 
-is reserved.355
+is reserved.359
+Art. 329
+B. Scope and
+enforcement of
+the claim for
+assistance360
 
-353
+1 The claim for assistance is directed against those with a duty to
+
+provide it in order of their inheritance entitlements; the amount is
+
+357
 
 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-354 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118; BBl 1144 II 1).
-355 Amended by Annex No. 8 of the Federal Act on Partnerships of 18 June 2004, in force
-since 1 Jan. 2007 (SR 211.231).
+358 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+359 Amended by Annex No. 8 of the Federal Act on Partnerships of 18 June 2004, in force
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+360 Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
 
 97
 
@@ -6891,24 +7028,15 @@ since 1 Jan. 2007 (SR 211.231).
 
 Swiss Civil Code
 
-Art. 329
-B. Scope and
-enforcement of
-the claim for
-assistance356
-
-1 The claim for assistance is directed against those with a duty to
-
-provide it in order of their inheritance entitlements; the amount is
 dependent on the degree of assistance required to maintain the indigent claimant and on the circumstances of the person obliged to provide it.
 2 Where in the light of special circumstances the court deems it inequi-
 
 table to require a person to fulfil his duty of assistance, the court may
-restrict such duty or revoke it entirely.357
+restrict such duty or revoke it entirely.361
 3 The
 
 provisions governing child maintenance entitlement and the
-transfer of such entitlement to the state authority are applicable mutatis mutandis.358
+transfer of such entitlement to the state authority are applicable mutatis mutandis.362
 
 Art. 330
 C. Maintenance
@@ -6936,32 +7064,8 @@ within the household.
 2 The
 
 authority extends over all persons living in the household,
-whether relatives by blood359 or by marriage or employees or persons
-in a similar position based on a contractual relationship.360
-
-356
-357
-358
-359
-360
-
-98
-
-Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Amended by No II Art. 2 No. 2 of the Federal Act of 25 June 1971, in force since 1 Jan.
-1972 (AS 1971 1465; BBl 1967 II 241).
-
-Swiss Civil Code
-
-210
-
+whether relatives by blood363 or by marriage or employees or persons
+in a similar position based on a contractual relationship.364
 Art. 332
 B. Effect
 I. House rules
@@ -6973,6 +7077,24 @@ take due account of the interests of all involved.
 2 In particular, the household members must be allowed the freedom
 
 required for their education, occupation and religious practices.
+
+361
+
+Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+362 Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+363 Amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+364 Amended by No II Art. 2 No. 2 of the Federal Act of 25 June 1971, in force since
+1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+
+98
+
+Swiss Civil Code
+
+210
+
 3 All property brought in by the household members must be kept safe
 
 and sound by the head of the family with the same care and attention
@@ -6985,16 +7107,16 @@ II. Liability
 suffers from a mental disability, is subject to a general deputyship, or
 is mentally ill, the head of the family is liable unless he can show that
 his supervision of the household was as diligent as would normally be
-expected in the circumstances prevailing.361
+expected in the circumstances prevailing.365
 2 The head of the family is obliged to ensure that the condition of a
 
 household member who suffers from a mental disability or a mental
-illness does not result in risk or injury to himself or to others.362
+illness does not result in risk or injury to himself or to others.366
 3 Where necessary, the head of the family must notify the competent
 
 authority with a view to having the requisite precautionary measures
 put in place.
-Art. 334363
+Art. 334367
 III. Claims of
 children and
 grandchildren
@@ -7003,41 +7125,17 @@ grandchildren
 1 Adult children or grandchildren who have contributed their labour or
 
 income to parents or grandparents with whom they live in a common
-household are entitled to suitable compensation in return.364
+household are entitled to suitable compensation in return.368
 2 In the event of dispute the court determines the amount of compensa-
 
 tion, the security required and the payment method.
-Art. 334bis365
+Art. 334bis 369
 2. Asserting
 claims
-
-361
-362
-363
-364
-365
 
 1 The compensation due to children or grandchildren may be claimed
 
 on the debtor’s death.
-
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Amended by No I 1 of the Federal Act of 6 Oct. 1972, in force since 15 Feb. 1973
-(AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-Inserted by No I 1 of the Federal Act of 6 Oct. 1972, in force since 15 Feb. 1973
-(AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
-
-99
-
-210
-
-Swiss Civil Code
-
 2 It may also be claimed during the debtor’s lifetime if his property is
 
 distrained or he is declared bankrupt, the common household ceases to
@@ -7045,6 +7143,29 @@ exist or the business changes hands.
 3 The claim is not subject to a statutory time limit, but must be brought
 
 at the latest on division of the deceased debtor’s estate.
+
+365
+366
+367
+368
+369
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Amended by No I 1 of the Federal Act of 6 Oct. 1972, in force since 15 Feb. 1973
+(AS 1973 93; BBl 1970 I 805, 1971 I 737).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Inserted by No I 1 of the Federal Act of 6 Oct. 1972, in force since 15 Feb. 1973
+(AS 1973 93; BBl 1970 I 805, 1971 I 737).
+
+99
+
+210
+
+Swiss Civil Code
 
 Chapter Three: Family Property
 Art. 335
@@ -7099,13 +7220,6 @@ common economic activity.
 2 Unless otherwise provided, they enjoy equal rights in the co-owned
 
 property.
-
-100
-
-210
-
-Swiss Civil Code
-
 3 For the duration of their joint ownership in undivided shares, they
 
 may neither seek a division of the property nor dispose of their own
@@ -7115,9 +7229,16 @@ Art. 340
 and representation
 a. In general
 
+100
+
 1 The affairs of the joint ownership in undivided shares are regulated
 
 by all the co-owners acting collectively.
+
+210
+
+Swiss Civil Code
+
 2 Each co-owner may take ordinary administrative actions on his own
 
 initiative.
@@ -7180,12 +7301,6 @@ if a co-owner is declared bankrupt;
 
 at the request of a co-owner for good cause.
 
-101
-
-210
-
-Swiss Civil Code
-
 Art. 344
 2. Notice,
 insolvency,
@@ -7197,6 +7312,13 @@ vided shares or is declared bankrupt, or if his share is realised after
 having been distrained, joint ownership in undivided shares may be
 maintained by the other co-owners provided they reach a settlement
 with him or his creditors.
+
+101
+
+210
+
+Swiss Civil Code
+
 2 A co-owner who marries is entitled to request such settlement with-
 
 out giving notice of termination.
@@ -7246,16 +7368,17 @@ consideration of the provisions governing the division of the estate.
 
 ed shares is subject to the provisions governing the joint ownership in
 undivided shares of a collectively managed business.
+
 102
 
 Swiss Civil Code
 
 210
 
-Art. 349–358366
-Art. 359367
+Art. 349–358370
+Art. 359371
 
-Division Three368: The Protection of Adults
+Division Three: 372 The Protection of Adults
 Title Ten:
 Own Arrangements for Care and Statutory Measures
 Section One: Own Arrangements for Care
@@ -7295,14 +7418,14 @@ II. Revocation
 1 The client may revoke the advance care directive at any time in
 
 either of the ways provided for its execution.
+370
 
-366
-367
-
-Repealed by No I 4 of the Federal Act of 26 June 1998 (AS 1999 1118; BBl 1996 I 1).
-Repealed by No II 21 of the Federal Act of 15 Dec. 1989 on Approval of Cantonal
-Decrees by the Federal Government (AS 1991 362; BBl 1988 II 1333).
-368 Amended by No I 1 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Repealed by No I 4 of the Federal Act of 26 June 1998, with effect from 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+371 Repealed by No II 21 of the Federal Act of 15 Dec. 1989 on Approval of Cantonal
+Decrees by the Federal Government, with effect from 1 Feb. 1991 (AS 1991 362;
+BBl 1988 II 1333).
+372 Amended by No I 1 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 103
@@ -7348,7 +7471,7 @@ if further adult protection measures are required.
 3 If the appointee accepts the advance care directive, the authority
 
 shall advise him or her of his or her obligations under the provisions
-of the Code of Obligations369 on agency contracts and issue him or her
+of the Code of Obligations373 on agency contracts and issue him or her
 with a formal document stating his or her powers.
 Art. 364
 D. Interpretation
@@ -7364,7 +7487,7 @@ E. Fulfilment
 Art. 365
 appointee shall represent the client in accordance with the
 advance care directive and fulfil his or her duties with due care in
-accordance with the provisions of the Code of Obligations370 on
+accordance with the provisions of the Code of Obligations374 on
 agency contracts.
 
 2 Where transactions must be carried out that are not covered by the
@@ -7376,8 +7499,8 @@ protection authority immediately.
 
 cease to apply by law.
 
-369
-370
+373
+374
 
 104
 
@@ -7563,12 +7686,12 @@ the right to open and deal with post, if necessary.
 the registered partner must obtain the consent of the adult protection
 authority.
 Art. 375
-B. Exercise
-of the right to act
-as representative
+B. Exercise of
+the right to act as
+representative
 
 The exercise of the right to act as representative is governed by the
-provisions of the Code of Obligations371 on agency contracts mutatis
+provisions of the Code of Obligations375 on agency contracts mutatis
 mutandis.
 Art. 376
 
@@ -7590,7 +7713,7 @@ shall at the request of a closely associated person or ex officio revoke
 the power of the spouse or registered partner to act as representative
 partly or fully and shall appoint a deputy.
 
-371
+375
 
 SR 220
 
@@ -8237,7 +8360,7 @@ and confidentiality
 
 1 In fulfilling his or her tasks, the deputy shall have the same duty of
 
-care as an agent under the provisions of the Code of Obligations372.
+care as an agent under the provisions of the Code of Obligations376.
 2 The deputyship is subject to a duty of confidentiality unless this is
 
 contrary to overriding interests.
@@ -8269,7 +8392,7 @@ ed.
 3 If necessary, it shall take measures to safeguard the interests of the
 
 client appropriately.
-372
+376
 
 SR 220
 
@@ -8714,7 +8837,6 @@ in cases of measures restricting freedom of movement.
 which notice of the decision is given. In the case of measures restricting freedom of movement, an appeal may be made to the court at any
 time.
 3 The procedure is governed mutatis mutandis by the provisions on
-
 proceedings before a judicial appellate authority.
 4 An application for judicial assessment must be passed on to the
 
@@ -9166,13 +9288,13 @@ law
 The liability of a person entrusted with another's care as well as that of
 a spouse or registered partner of a person lacking capacity of judgement or of a representative in the case of medical measures, insofar as
 that person is not a welfare deputy is governed by the provisions of the
-Code of Obligations373 on agency.
+Code of Obligations377 on agency.
 
 Part Three: Law of Succession
 Division One: Heirs
 Title Thirteen: Statutory Heirs
 Art. 457
-A. Related374
+A. Related378
 heirs
 I. Issue
 
@@ -9210,12 +9332,12 @@ degrees per stirpes.
 
 without issue, that entire half of the estate is inherited by the heirs on
 that side.
-373
-374
+377
+378
 
 SR 220
 Amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973 (AS
-1972 2819 2829; BBl 1971 I 1200).
+1972 2819; BBl 1971 I 1200).
 
 131
 
@@ -9226,13 +9348,13 @@ Swiss Civil Code
 5 If there are no heirs in either the paternal or the maternal side, the
 
 entire estate passes to the heirs in the other side.
-Art. 460375
+Art. 460379
 IV. Scope of
 succession rights
 
 The succession rights of relatives end with the line of the grandparents.
-Art. 461376
-Art. 462377
+Art. 461380
+Art. 462381
 
 B. Surviving
 spouses and
@@ -9254,37 +9376,39 @@ with heirs in the parental line;
 
 the entire estate, where no heirs exist in the parental line either.
 
-Art. 463–464378
-Art. 465379
+Art. 463–464382
+Art. 465383
 
 C…
 
-Art. 466380
+Art. 466384
 D. State
 authority
 
-375
-376
-377
-378
 379
 380
+381
+382
+383
+384
 
 132
 
 Where the deceased leaves no heirs, his or her estate passes to the
 canton in which he or she was last resident or to the commune designated by the law of that canton.
 
-Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988 (
-AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-Repealed by No I 2 of the Federal Act of 25 June 1976 (AS 1977 237; BBl 1974 II 1).
-Amended by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan. 2007 (SR 211.231).
-Repealed by No I 2 of the Federal Act of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1191).
-Repealed by No I 3 of the Federal Act of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200).
-However, see Art. 12a Final Title below.
 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+Repealed by No I 2 of the Federal Act of 25 June 1976, with effect from 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+Amended by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+Repealed by No I 2 of the Federal Act of 5 Oct. 1984, with effect from 1 Jan 1988
+(AS 1986 122; BBl 1979 II 1191).
+Repealed by No I 3 of the Federal Act of 30 June 1972, with effect from 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200). However, see Art. 12a Final Title below.
+Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
 Swiss Civil Code
 
@@ -9298,7 +9422,7 @@ A. Wills
 Any person who has the capacity of judgement and is at least 18 years
 old has the right to draw up a will disposing of his or her property in
 accordance with the limits and forms prescribed by law.
-Art. 468381
+Art. 468385
 
 B. Contract of
 succession
@@ -9338,17 +9462,17 @@ powers
 
 partner may make a testamentary disposition of that part of his or her
 property which exceeds the statutory entitlement of the survivor or
-survivors.382
+survivors.386
 2 A person who is not survived by any such heirs may dispose of his
 
 or her entire property by testamentary disposition.
 
-381
+385
 
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-382 Amended by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan. 2007 (SR 211.231).
+386 Amended by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 133
 
@@ -9356,7 +9480,7 @@ since 1 Jan. 2007 (SR 211.231).
 
 Swiss Civil Code
 
-Art. 471383
+Art. 471387
 II. Statutory
 entitlement
 
@@ -9370,8 +9494,8 @@ rights;
 
 for each parent, one-half;
 
-3.384 for the surviving spouse or registered partner, one-half.
-Art. 472385
+3.388 for the surviving spouse or registered partner, one-half.
+Art. 472389
 III. …
 
 Art. 473
@@ -9381,16 +9505,16 @@ spouse
 
 1 By a testamentary disposition, the testator may grant the surviving
 
-spouse a usufruct of the entire part of the estate passing to their common issue.386
+spouse a usufruct of the entire part of the estate passing to their common issue.390
 2 This usufruct shall replace the statutory succession right due to the
 
 spouse where the common issue are co-heirs with the spouse. In
 addition to this usufruct, the disposable part is one-quarter of the
-estate.387
+estate.391
 3 If the surviving spouse remarries, the usufruct ceases to apply to that
 
 part of the estate which, on succession, could not have been encumbered by a usufruct under the provisions ordinarily governing the
-statutory entitlements of the deceased’s issue.388
+statutory entitlements of the deceased’s issue.392
 Art. 474
 V. Calculation of 1 The disposable part is calculated on the basis of the value of the
 the disposable
@@ -9403,26 +9527,26 @@ debts
 the costs of sealing and of drawing up the inventory and the maintenance claims of members of the household for one month are deducted
 from value of the estate.
 
-383
-384
-385
-386
 387
 388
+389
+390
+391
+392
 
 134
 
 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 Amended by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force
-since 1 Jan. 2007 (SR 211.231).
+since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 Repealed by No I 2 of the Federal Act of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1191).
 Amended by No I of the Swiss Civil Code of 5 Oct. 2001, in force since 1 March 2002
 (AS 2002 269 270; BBl 2001 1121 2011 2111).
 Amended by No I of the Swiss Civil Code of 5 Oct. 2001, in force since 1 March 2002
 (AS 2002 269 270; BBl 2001 1121 2011 2111).
 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
 210
 
@@ -9450,7 +9574,7 @@ I. Grounds
 
 The testator has the power to deprive an heir of his or her statutory
 entitlement by means of a testamentary disposition:
-1.389 if the heir has committed a serious crime against the testator or
+1.393 if the heir has committed a serious crime against the testator or
 a person close to him or her;
 2.
 
@@ -9485,10 +9609,10 @@ correct.
 
 itance is indicated, the disposition shall be upheld insofar as it does
 not deprive the disinherited person of his or her statutory entitlement
-389
+393
 
 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1999 1118; BBl 1996 I 1).
 
 135
 
@@ -9540,12 +9664,12 @@ are deemed not to exist.
 4 If an animal receives a bequest by testamentary disposition, this
 
 disposition is deemed to be a burden by which the animal must be
-cared for according to its needs.390
+cared for according to its needs.394
 Art. 483
 C. Naming of
 heirs
 
-390
+394
 
 136
 
@@ -9554,7 +9678,7 @@ heirs
 fraction thereof.
 
 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 Swiss Civil Code
 
@@ -9693,7 +9817,7 @@ Swiss Civil Code
 3 If the provisional heir dies before the testator or is unworthy of
 
 inheritance or disclaims the inheritance, it passes to the remainderman.
-Art. 492a391
+Art. 492a395
 V. Issue lacking
 capacity of
 judgement
@@ -9745,7 +9869,7 @@ itance also applies to the issue of the renouncing party.
 Art. 496
 2. Void renunciation
 
-391
+395
 
 1 Where certain persons are named in the renunciation contact as heirs
 
@@ -9852,8 +9976,8 @@ involved
 
 1 Persons who lack capacity to act, have been deprived of their civil
 
-rights due to a criminal conviction392 or are unable to read or write,
-lineal relatives393 or siblings of the testator or their spouses and the
+rights due to a criminal conviction396 or are unable to read or write,
+lineal relatives397 or siblings of the testator or their spouses and the
 testator’s spouse are not permitted to act as authenticating officials or
 witnesses when making a will in the form of a public deed.
 2 No disposition may be made in the will in favour of any authenticat-
@@ -9874,7 +9998,7 @@ will
 
 Art. 505
 start to finish, include an indication of the day, month and year on
-which it is drawn up, and be signed by the testator.394
+which it is drawn up, and be signed by the testator.398
 2 The cantons must ensure that such wills can be forwarded, whether
 
 open or sealed, to an authority for safekeeping.
@@ -9886,14 +10010,14 @@ a. Dispositions
 
 extraordinary circumstances such as the imminent risk of death,
 
-392
+396
 
 The suspension of civil rights and privileges due to criminal conviction has been
-abolished (see AS 1971 777; BBl 1965 I 561 und AS 1974 55; BBl 1974 I 1457).
-393 Amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-394 Amended by No I of the Federal Act of 23 June 1995, in force since 1 Jan. 1996
-(AS 1995 4882 4883; BBl 1994 III 516, V 607).
+abolished (see AS 1971 777; BBl 1965 I 561 and AS 1974 55; BBl 1974 I 1457).
+397 Amended by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+398 Amended by No I of the Federal Act of 23 June 1995, in force since 1 Jan. 1996
+(AS 1995 4882; BBl 1994 III 516, V 607).
 
 141
 
@@ -10004,7 +10128,7 @@ from the contract
 
 A person entitled to benefits inter vivos under a contract of succession
 may declare his or her withdrawal from the contract in accordance
-with the provisions of the Code of Obligations395 in the event of
+with the provisions of the Code of Obligations399 in the event of
 failure to perform such benefits or to furnish security for them.
 
 2. Predeceased
@@ -10019,7 +10143,7 @@ becomes void.
 as a result of the contract of succession, unless otherwise provided, the
 heirs of the deceased may demand restitution of the amount involved.
 
-395
+399
 
 SR 220
 
@@ -10098,7 +10222,7 @@ Art. 520
 II. On grounds of 1 If the testamentary disposition is formally defective, it is declared
 formal defect
 invalid on being contested before a court.
-1. In general396
+1. In general400
 2 If the formal defect consists in the certain persons being party to the
 
 execution of the disposition who or whose family members are beneficiaries under the testamentary disposition, only the clauses relating
@@ -10106,7 +10230,7 @@ to those beneficiaries shall be declared invalid.
 3 The right of action is governed by the same provisions as apply in
 
 the event of a lack of testamentary capacity.
-Art. 520a397
+Art. 520a401
 2. In holographic
 wills
 
@@ -10145,12 +10269,12 @@ tlements of the statutory heirs are deemed merely to be instructions for
 dividing the estate unless it is evident from the disposition that the
 testator intended otherwise.
 
-396
+400
 
 Amended by No I of the Federal Act of 23 June 1995, in force since 1 Jan. 1996
-(AS 1995 4882 4883; BBl 1994 III 516, V 607).
-397 Inserted by No I of the Federal Act of 23 June 1995, in force since 1 Jan. 1996
-(AS 1995 4882 4883; BBl 1994 III 516, V 607).
+(AS 1995 4882; BBl 1994 III 516, V 607).
+401 Inserted by No I of the Federal Act of 23 June 1995, in force since 1 Jan. 1996
+(AS 1995 4882; BBl 1994 III 516, V 607).
 
 145
 
@@ -10259,7 +10383,7 @@ annuities such that their capitalised value over their probable duration
 exceeds the disposable part of the estate, the heirs are entitled either to
 seek proportionate abatement of such rights or to redeem them by
 surrendering the disposable part of the estate to the beneficiaries.
-Art. 531398
+Art. 531402
 
 6. On naming of
 remaindermen
@@ -10271,7 +10395,7 @@ Art. 532
 III. Order of
 abatement
 
-398
+402
 
 Abatement applies first to testamentary dispositions and thereafter to
 dispositions inter vivos in reverse chronological order until the statutory entitlement has been reconstituted.
@@ -10363,13 +10487,13 @@ death.
 Art. 538
 B. Place where
 succession
-commences399
+commences403
 
 1 Succession
 
 commences in respect of the entire estate at the deceased’s last domicile.
 
-2 … 400
+2 …404
 
 Art. 539
 C. Requirements 1 Every person is capable of being an heir and acquiring property by
@@ -10404,11 +10528,12 @@ he or she wilfully and unlawfully rendered the person now deceased permanently i
 by malice, coercion or threat he or she induced the person now
 deceased to make or revoke a testamentary disposition or prevented him or her from doing so;
 
-399
+403
 
 Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
-400 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000 (SR 272).
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+404 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 149
 
@@ -10427,7 +10552,7 @@ person now deceased from drawing up a new one.
 has forgiven the person concerned.
 Art. 541
 b. Effect on issue 1 Unworthiness to inherit applies only to the person concerned.
-2 his or her issue inherit from the deceased as if the person unworthy
+2 His or her issue inherit from the deceased as if the person unworthy
 
 to inherit were predeceased.
 Art. 542
@@ -10460,13 +10585,13 @@ Art. 544
 onwards, providing he or she is subsequently born alive.
 1bis If it is required to protect the child's interests, the child protection
 
-authority shall establish a deputyship.401
-2 If the child is stillborn, it is disregarded for inheritance purposes.402
+authority shall establish a deputyship.405
+2 If the child is stillborn, it is disregarded for inheritance purposes.406
 
 Art. 545
 4. Remaindermen
 
-401
+405
 
 1 The testator may bequeath his or her estate or part thereof to a person
 
@@ -10475,7 +10600,7 @@ a remainderman.
 
 Inserted by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-402 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+406 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 150
@@ -10582,35 +10707,35 @@ A. In general
 
 1 The competent authority must of its own accord take all measures
 
-necessary to ensure proper succession.403
+necessary to ensure proper succession.407
 2 In the cases envisaged by law, in particular, such measures include
 
 sealing the estate, drawing up the inventory, appointing the estate
 administrators and reading out the wills of the deceased.
-3 … 404
+3 …408
 
 Art. 552
 B. Sealing the
 estate
 
 The order to seal the estate is given whenever provided for by cantonal law.
+Art. 553
 
 C. Inventory
 
 1 The order to draw up an inventory is given:
 
-Art. 553
 1.
 
-403
+407
 
 where an heir is under guardianship or is to be made a ward of
 court;
 
 Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
-404 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000
-(SR 272).
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+408 Repealed by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, with effect from
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 152
 
@@ -10629,7 +10754,7 @@ at the request of one of the heirs.
 4.
 
 where an adult heir is or is to be made subject to a general
-deputyship.405
+deputyship.409
 
 2 The inventory is drawn up in accordance with the provisions of
 
@@ -10669,7 +10794,7 @@ estate is entrusted to him or her.
 3 Where the deceased was subject to a deputyship that covers asset
 
 management, the deputy is responsible for administering the estate
-unless other instructions apply.406
+unless other instructions apply.410
 Art. 555
 II. In the case of
 unknown heirs
@@ -10684,11 +10809,11 @@ come forward and claim them within one year.
 known to the authority, the estate passes to the state authority with
 right to succeed, subject to any action for recovery of inheritance.
 
-405
+409
 
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-406 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+410 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
 153
@@ -10777,7 +10902,7 @@ debts of the heirs.
 
 which succession commenced and the statutory heirs must relinquish
 the estate to them according to the rules governing possession.
-Art. 561407
+Art. 561411
 II. …
 
 Art. 562
@@ -10812,15 +10937,12 @@ between
 creditors and
 legatees
 
-407
+411
 
 1 The claims of the testator’s creditors precede those of legatees.
-2 The claims of the heir’s creditors rank equally with those of the
 
-testator’s creditors, provided the heir acquired the inheritance without
-reservation.
-
-Repealed by No I 2 of the Federal Act of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1191).
+Repealed by No I 2 of the Federal Act of 5 Oct. 1984, with effect from 1 Jan. 1988
+(AS 1986 122; BBl 1979 II 1191).
 
 155
 
@@ -10828,6 +10950,10 @@ Repealed by No I 2 of the Federal Act of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1
 
 Swiss Civil Code
 
+2 The claims of the heir’s creditors rank equally with those of the
+
+testator’s creditors, provided the heir acquired the inheritance without
+reservation.
 Art. 565
 4. Abatement
 
@@ -10886,10 +11012,6 @@ right to disclaim passes to his or her heirs.
 they learned that the inheritance passed to the deceased heir and ends
 no sooner than the date on which the time limit for disclaiming the
 inheritance from the deceased heir expires.
-3 Where such heirs disclaim the inheritance and it passes to other heirs
-
-who previously had no succession rights, the disclaimer time limit for
-the latter begins on the date on which they learned of the disclaimer.
 
 156
 
@@ -10897,6 +11019,10 @@ Swiss Civil Code
 
 210
 
+3 Where such heirs disclaim the inheritance and it passes to other heirs
+
+who previously had no succession rights, the disclaimer time limit for
+the latter begins on the date on which they learned of the disclaimer.
 Art. 570
 4. Form
 
@@ -10950,21 +11076,20 @@ If the deceased’s issue have disclaimed the inheritance, the authority
 notifies the disclaimer to the surviving spouse, who is entitled to
 declare acceptance within one month.
 
-3. Disclaimer in
-favour of
-subsequent heirs
-
-1 When disclaiming the inheritance, the heirs may request that it be
-
-Art. 575
-offered to their subsequent heirs before the estate is liquidated.
-
 157
 
 210
 
 Swiss Civil Code
 
+Art. 575
+3. Disclaimer in
+favour of
+subsequent heirs
+
+1 When disclaiming the inheritance, the heirs may request that it be
+
+offered to their subsequent heirs before the estate is liquidated.
 2 In this event, the authority informs the subsequent heirs that the
 
 preceding heirs have disclaimed, and if the former fail to declare their
@@ -11088,7 +11213,6 @@ IV. Result
 
 made available for perusal by all interested parties for at least one
 month.
-
 159
 
 210
@@ -11280,9 +11404,9 @@ A. Requirements
 better claim than the current possessor to an estate or a part thereof
 may assert his or her claim by bringing an action for recovery of
 inheritance.
-2 …408
+2 …412
 
-408
+412
 
 162
 
@@ -11361,7 +11485,7 @@ Swiss Civil Code
 
 contributions made to the household they shared with the deceased
 must be added to the debts of the estate unless this would render the
-estate overindebted.409
+estate overindebted.413
 Art. 604
 B. Right to
 division
@@ -11410,12 +11534,12 @@ method of division.
 
 must provide precise information regarding such circumstances prior
 to the division.
-409
+413
 
 164
 
 Inserted by No I 1 of the Federal Act of 6 Oct. 1972, in force since 15 Feb. 1973
-(AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
+(AS 1973 93; BBl 1970 I 805, 1971 I 737).
 
 Swiss Civil Code
 
@@ -11506,7 +11630,7 @@ an object, it must be sold and the proceeds divided.
 and, in the absence of agreement among the heirs, the competent
 authority decides whether such auction is to be public or only among
 the heirs.
-Art. 612a410
+Art. 612a414
 IV. Allocation of 1 Where the house or apartment in which the spouses lived or the
 the home and
 household effects form part of the estate, the surviving spouse may
@@ -11529,7 +11653,7 @@ profession or business, subject to the provisions of agricultural law of
 succession.
 4 The
 
-same provisions apply mutatis mutandis to registered partners.411
+same provisions apply mutatis mutandis to registered partners.415
 
 Art. 613
 D. Special items
@@ -11551,12 +11675,12 @@ whether to sell such items or to allocate them, against the recipient’s
 portion or otherwise, giving due regard to local custom and, in the
 absence of such custom, to the personal circumstances of the heirs.
 
-410
+414
 
 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-411 Inserted by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force since
-1 Jan. 2007 (SR 211.231).
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+415 Inserted by Annex No. 8 of the Same-Sex Partnership Act of 18 June 2004, in force since
+1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 166
 
@@ -11564,7 +11688,7 @@ Swiss Civil Code
 
 210
 
-Art. 613a412
+Art. 613a416
 I.bis Agricultural
 inventory
 
@@ -11589,8 +11713,8 @@ estate property
 If as a result of the division an heir receives estate property that is
 pledged to secure the debts of the deceased, the debt to the pledgee is
 likewise transferred to him or her.
-Art. 616413
-Art. 617414
+Art. 616417
+Art. 617418
 
 IV. Land
 1. Method of
@@ -11606,24 +11730,24 @@ procedure
 
 1 Where the heirs are unable to agree on the market value, it is esti-
 
-mated by an officially appointed expert.415
-2 …416
+mated by an officially appointed expert.419
+2 …420
 
-412
-413
-414
-415
 416
+417
+418
+419
+420
 
 Inserted by Art. 92 No 1 of the Federal Act of 4 Oct. 1991 on Rural Land Rights, in force
-since 1 Jan. 1994 (SR 211.412.11).
-Repealed by Art. 92 No 1 of the Federal Act of 4 Oct 1991 on Rural Land Rights
-(SR 211.412.11).
+since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+Repealed by Art. 92 No 1 of the Federal Act of 4 Oct 1991 on Rural Land Rights, with
+effect from 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
 Amended by Art. 92 No 1 of the Federal Act of 4 Oct. 1991 on Rural Land Rights, in
-force since 1 Jan. 1994 (SR 211.412.11).
+force since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
 Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Repealed by No I 1 of the Federal Act of 6 Oct. 1972
+Repealed by No I 1 of the Federal Act of 6 Oct. 1972, with effect from 15 Feb. 1994
 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
 
 167
@@ -11632,15 +11756,15 @@ Repealed by No I 1 of the Federal Act of 6 Oct. 1972
 
 Swiss Civil Code
 
-Art. 619417
+Art. 619421
 V. Agricultural
 businesses and
 land
 
 The method of including and allocating agricultural enterprises and
-agricultural land is governed by the Federal Act of 4 October 1991418
+agricultural land is governed by the Federal Act of 4 October 1991422
 on Rural Land Rights.
-Art. 620-625419
+Art. 620-625423
 
 Chapter Three: Hotchpot
 Art. 626
@@ -11679,13 +11803,13 @@ made in their favour exceed the value of their share of the estate.
 
 by the testator and to the co-heirs’ right to abatement of the advancements.
 
-417
+421
 
 Amended by Art. 92 No 1 of the Federal Act of 4 Oct. 1991 on Rural Land Rights, in
-force since 1 Jan. 1994 (SR 211.412.11).
-418 SR 211.412.11
-419 Repealed by Art. 92 No 1 of the Federal Act of 4 Oct 1991 on Rural Land Rights
-(SR 211.412.11).
+force since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+422 SR 211.412.11
+423 Repealed by Art. 92 No 1 of the Federal Act of 4 Oct 1991 on Rural Land Rights with
+effect from 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
 
 168
 
@@ -11728,13 +11852,13 @@ children are subject to hotchpot only insofar as they exceed the normal
 amounts.
 2 Children still in education or who suffer from disabilities must be
 
-granted appropriate advance payments on division of the estate.420
+granted appropriate advance payments on division of the estate.424
 Art. 632
 E. Occasional
 gifts
 
 Customary occasional gifts are not subject to hotchpot.
-Art. 633421
+Art. 633425
 
 Chapter Four: Completion and Effect of Division
 Art. 634
@@ -11748,11 +11872,11 @@ have been formed and received or on conclusion of the contract of
 division.
 2 In order to be valid, the contract of division must be done in writing.
 
-420
+424
 
 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
-421 Repealed by No I 1 of the Federal Act of 6 Oct. 1972
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+425 Repealed by No I 1 of the Federal Act of 6 Oct. 1972, with effect from 15 Feb. 1994
 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
 
 169
@@ -11768,7 +11892,7 @@ of the estate
 
 1 In order to be valid, contracts between heirs regarding assignment of
 
-shares of the estate must be done in writing.422
+shares of the estate must be done in writing.426
 2 If such contracts are concluded by an heir with third parties, they do
 
 not give the latter any right to participate in the division of the estate,
@@ -11823,12 +11947,12 @@ agreed to a division or transfer of such debts.
 after the division or the subsequent date on which the debt claim fell
 due.
 
-422
+426
 
 170
 
 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191).
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
 Swiss Civil Code
 
@@ -11856,7 +11980,7 @@ Title Eighteen: General Provisions
 Art. 641
 A. Nature of
 ownership
-I. In general423
+I. In general427
 
 1 The owner of an object is free to dispose of it as he or she sees fit
 
@@ -11864,7 +11988,7 @@ within the limits of the law.
 2 He or she has the right to reclaim it from anyone withholding it from
 
 him or her and to protect it against any unwarranted interference.
-Art. 641a424
+Art. 641a428
 II. Animals
 
 1 Animals are not objects.
@@ -11888,14 +12012,15 @@ II. Natural fruits
 held to be an essential part of an object and which cannot be detached
 without destroying, damaging or altering it.
 Art. 643
+2 Natural fruits are the periodic produce and revenues customarily
 
-423
+derived from an object used according to its purpose.
+427
 
 Amended by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles:
-Animals), in force since 1 April 2003
-(AS 2003 463 466; BBl 2002 4164 5806).
-424 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
+428 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 171
 
@@ -11903,9 +12028,6 @@ in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
 Swiss Civil Code
 
-2 Natural fruits are the periodic produce and revenues customarily
-
-derived from an object used according to its purpose.
 3 Prior to separation, the natural fruits are an integral part of the ob-
 
 ject.
@@ -11947,7 +12069,7 @@ which is physically undivided.
 
 of his or her share in the object, and said share may be alienated and
 pledged by him or her, or distrained by his or her creditors.
-Art. 647425
+Art. 647429
 2. Use and
 administration
 rules
@@ -11955,17 +12077,20 @@ rules
 1 The co-owners may agree rules on use and administration that devi-
 
 ate from the statutory provisions and provide therein that the rules
-may be amended with the consent of the majority of all co-owners.426
+may be amended with the consent of the majority of all co-owners.430
 1bis Any amendment to the provisions of the use and administration
 rules on the allocation of exclusive rights of use also requires the
-consent of the co-owners who are directly affected.427
+consent of the co-owners who are directly affected.431
 
-425
+429
 
 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-426 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+(AS 1964 993; BBl 1962 II 1461).
+430 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
+BBl 2007 5283).
+431 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
 172
@@ -11987,7 +12112,7 @@ to take, on his or her own initiative and at the expense of all
 co-owners, such measures as are urgently needed to safeguard
 the object against imminent or incremental damage.
 
-Art. 647a428
+Art. 647a432
 3. Ordinary
 administration
 
@@ -12002,7 +12127,7 @@ of monies on behalf of all the co-owners.
 carry out administration may be submitted to a different regime,
 subject to the statutory provisions governing necessary and urgent
 measures.
-Art. 647b429
+Art. 647b433
 4. Major
 administrative
 acts
@@ -12015,7 +12140,7 @@ in land improvements and the appointment of an administrator whose
 authority extends beyond ordinary administrative acts.
 2 The provisions governing necessary construction work are reserved.
 
-Art. 647c430
+Art. 647c434
 5. Construction
 work
 a. Necessary
@@ -12026,17 +12151,14 @@ consent of the majority of co-owners where such work does not fall
 under the authority of each individual co-owner to take ordinary
 administrative steps.
 
-427
+432
 
-Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
-other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
-BBl 2007 5283).
-428 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-429 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-430 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+433 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+434 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
 
 173
 
@@ -12044,7 +12166,7 @@ BBl 2007 5283).
 
 Swiss Civil Code
 
-Art. 647d431
+Art. 647d435
 b. Useful work
 
 1 Renovations and refurbishments aimed at enhancing the value or
@@ -12062,7 +12184,7 @@ his or her share, the alteration may be carried out without his or her
 consent only if the other co-owners assume such part of his or her
 share of the costs as exceeds that which he or she may reasonably be
 expected to meet.
-Art. 647e432
+Art. 647e436
 c. Works to
 improve
 appearance or
@@ -12079,7 +12201,7 @@ may be carried out even against the wishes of a dissenting co-owner
 providing they do not permanently impair the latter’s right of use and
 enjoyment and the other co-owners compensate him or her for the
 merely temporary impairment and assume his or her share of the costs.
-Art. 648433
+Art. 648437
 6. Power of
 disposal over the
 object
@@ -12096,14 +12218,14 @@ they have unanimously agreed some other arrangement.
 ownership shares, the co-owners are not permitted to further encumber
 the object itself with such charges.
 
-431
+435
 
 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-432 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-433 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
+436 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+437 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
 
 174
 
@@ -12111,7 +12233,7 @@ Swiss Civil Code
 
 210
 
-Art. 649434
+Art. 649438
 7. Costs and
 expenses
 
@@ -12124,20 +12246,20 @@ shares.
 
 he or she is entitled to compensation from the others to an equivalent
 extent.
-Art. 649a435
+Art. 649a439
 8. Binding nature
 of rules and
 noting in the
-land register436
+land register440
 
 The use and administration rules agreed by the co-owners, their administrative decisions and all relevant court judgments and orders are
 also binding on a co-owner’s legal successor and on any person acquiring a right in rem to a co-ownership share.
 2 They
 
 may be noted next to co-ownership shares of immovable
-property in the land register.437
+property in the land register.441
 
-Art. 649b438
+Art. 649b442
 9. Exclusion
 from collective
 ownership
@@ -12160,18 +12282,18 @@ him or her to alienate his or her share and, should he or she fail to do
 so within the allowed time limit, shall order it to be sold at public
 auction in accordance with the provisions governing the forced sale of
 
-434
-435
-436
-
-437
-
 438
+439
+440
+
+441
+
+442
 
 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
@@ -12179,7 +12301,7 @@ Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certifi
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
 
 175
 
@@ -12188,7 +12310,7 @@ Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
 Swiss Civil Code
 
 land to the exclusion of the provisions governing dissolution of coownership.
-Art. 649c439
+Art. 649c443
 b. Further
 entitled persons
 
@@ -12201,7 +12323,7 @@ request division
 
 1 Every co-owner has the right to request the dissolution of the co-
 
-Art. 650440
+Art. 650444
 ownership unless this is excluded by an agreement, by division of the
 object into condominium units or by the dedication of the object to a
 permanent purpose.
@@ -12209,7 +12331,7 @@ permanent purpose.
 
 of an agreement which, where the object is land, is valid only if done
 as a public deed and which may be entered under priority notice in the
-land register.441
+land register.445
 3 Dissolution may not be requested at an inopportune time.
 
 Art. 651
@@ -12228,25 +12350,25 @@ public auction or private auction among the co-owners.
 3 Physical division giving rise to unequal shares may entail monetary
 
 payments to balance out the shares.
-Art. 651a442
+Art. 651a446
 c. Animals kept
 as pets
 
-439
+443
 
 1 In the event of disputes over ownership of animals kept as pets rather
 
 than for investment or commercial purposes, the court will award sole
 
 Inserted by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-440 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-441 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+(AS 1964 993; BBl 1962 II 1461).
+444 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+445 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-442 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+446 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 176
 
@@ -12292,7 +12414,7 @@ terminated.
 2 Unless otherwise provided, division of the object is effected accord-
 
 ing to the provisions governing co-ownership.
-Art. 654a443
+Art. 654a447
 III. Joint
 ownership of
 agricultural
@@ -12300,14 +12422,14 @@ enterprises and
 land
 
 The dissolution of joint ownership of agricultural enterprises and
-agricultural land is governed by the Federal Act of 4 October 1991444
+agricultural land is governed by the Federal Act of 4 October 1991448
 on Rural Land Rights.
 
-443
+447
 
 Inserted by Art. 92 No 1 of the Federal Act of 4 Oct. 1991 on Rural Land Rights, in force
-since 1 Jan. 1994 (SR 211.412.11).
-444 SR 211.412.11
+since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+448 SR 211.412.11
 
 177
 
@@ -12318,11 +12440,11 @@ Swiss Civil Code
 Title Nineteen: Land Ownership
 Chapter One: Object, Acquisition and Loss of Land
 Ownership
-Art. 655445
+Art. 655449
 A. Subject
 matter
 I. Immovable
-property446
+property450
 
 1 The object of land ownership is all immovable property.
 2 Within the meaning of this Code, immovable property includes:
@@ -12353,9 +12475,9 @@ for a specific person; and
 
 2.
 
-is established for at least 30 years or for an unlimited period.447
+is established for at least 30 years or for an unlimited period.451
 
-Art. 655a448
+Art. 655a452
 II. Dependent
 property
 
@@ -12371,21 +12493,21 @@ Art. 656
 B. Acquisition
 I. Registration
 
-445
+449
 
 1 The acquisition of land ownership must be recorded in the land
 
 register.
 
 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-446 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+(AS 1964 993; BBl 1962 II 1461).
+450 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-447 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+451 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-448 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+452 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -12441,7 +12563,7 @@ an appropriate period.
 Art. 660
 4. Ground
 displacement
-a. In general449
+a. In general453
 
 1 Ground displacement from one parcel of land to another does not
 
@@ -12451,11 +12573,11 @@ alter the boundaries of the parcels.
 process are subject to the provisions governing driftage or the joining
 and mixing of chattels.
 
-449
+453
 
 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 179
 
@@ -12463,7 +12585,7 @@ force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 Swiss Civil Code
 
-Art. 660a450
+Art. 660a454
 b. Constant
 ground displacement
 
@@ -12477,7 +12599,7 @@ characteristics of the land in question.
 3 Where a parcel of land forms part of such an area, this fact must be
 
 notified in an appropriate manner to the interested parties and recorded in the land register.
-Art. 660b451
+Art. 660b455
 c. Redrawing of
 boundaries
 
@@ -12516,14 +12638,14 @@ of the 30-year adverse possession period.
 expiry of a publicly notified period for objections, provided no such
 objections have been raised or those raised have been dismissed.
 
-450
+454
 
 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-451 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+455 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 180
 
@@ -12565,7 +12687,7 @@ enforcement or court judgment, the acquirer may obtain such registration on his 
 3 Changes to land ownership occurring by operation of law as a result
 
 of marital community of property or the dissolution thereof shall be
-recorded in the land register at the request of either spouse.452
+recorded in the land register at the request of either spouse.456
 Art. 666
 C. Loss
 
@@ -12577,10 +12699,10 @@ and on complete loss of the immovable property.
 is determined according to federal and cantonal compulsory purchase
 law.
 
-452
+456
 
 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
 181
 
@@ -12588,7 +12710,7 @@ Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
 
 Swiss Civil Code
 
-Art. 666a453
+Art. 666a457
 D. Judicial
 measures
 I. Where the
@@ -12618,8 +12740,8 @@ the land register at the location of the immovable property.
 4 The ordering of measures does not interrupt the period required to
 
 obtain extraordinary adverse possession.
-Art. 666b454
-II. in the absence
+Art. 666b458
+II. In the absence
 of the required
 management
 bodies
@@ -12647,7 +12769,7 @@ Art. 668
 II. Boundaries
 1. Type of
 boundary
-453
+457
 
 1 Land boundaries are established by the land register plans and by
 
@@ -12656,7 +12778,7 @@ boundary markings on the land itself.
 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-454 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+458 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -12672,7 +12794,7 @@ and the boundary markings, the land register plans are presumed
 correct.
 3 The foregoing presumption does not apply to areas designated by the
 
-canton as being in permanent danger of ground displacement.455
+canton as being in permanent danger of ground displacement.459
 Art. 669
 2. Duty to
 establish
@@ -12723,11 +12845,11 @@ out acted in bad faith, the court may award full damages.
 bad faith, the damages awarded may not exceed the minimum value of
 the building work to the landowner.
 
-455
+459
 
 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 183
 
@@ -12778,14 +12900,14 @@ conduits
 
 located outside the parcel of land which they serve are, except where
 otherwise regulated, the property of the utility plant from which they
-come or to which they lead.456
+come or to which they lead.460
 2 Where the provisions of the law of neighbours do not apply, the
 
 encumbrance of parcels of land by rights in rem relating to such pipes,
 cables and conduits belonging to another person is established by way
 of easement.
 
-456
+460
 
 184
 
@@ -12800,7 +12922,7 @@ Swiss Civil Code
 3 If the pipe, cable or conduit is visible, the easement is created when
 
 the pipe, cable or conduit is laid. In other cases, it is created by entry
-in the land register.457
+in the land register.461
 Art. 677
 5. Movable
 structures
@@ -12824,19 +12946,19 @@ structures.
 2 An easement corresponding to a building right may be created in
 
 respect of individual plants and plantations for a minimum of ten and
-a maximum of 100 years.458
+a maximum of 100 years.462
 3 The servient owner may request the termination of the easement
 
 before the end of the agreed duration in the event of the termination of
 a lease agreement concluded between him or her and the easement
 beneficiary concerning the use of the land. The court shall determine
-the financial consequences taking due account of all the circumstances.459
+the financial consequences taking due account of all the circumstances.463
 Art. 679
 V. Landowner’s
 liability
 1. Acts in excess
 of ownership
-rights460
+rights464
 
 1 Where a person incurs or is at risk of damage because a landowner
 
@@ -12847,16 +12969,16 @@ damage and for damages.
 
 land of certain properties, the aforementioned rights apply only if the
 
-457
+461
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-458 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4121 4122; BBl 2002 4721).
-459 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4121 4122; BBl 2002 4721).
-460 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+462 Amended by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4121; BBl 2002 4721).
+463 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4121; BBl 2002 4721).
+464 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -12867,8 +12989,8 @@ BBl 2007 5283).
 Swiss Civil Code
 
 regulations that applied at the time the building or installation was
-constructed were not complied with.461
-Art. 679a462
+constructed were not complied with.465
+Art. 679a466
 2. Lawful
 management of
 the land
@@ -12891,7 +13013,7 @@ executed in the form of a public deed and recorded in the land register.
 3 Public law restrictions on ownership may not be revoked or modi-
 
 fied.
-Art. 681463
+Art. 681467
 II. Restrictions
 on alienation;
 statutory right of
@@ -12909,7 +13031,7 @@ with a right of pre-emption of equal or higher rank.
 3 Statutory
 
 rights of pre-emption may neither be inherited nor assigned. They take precedence over contractual rights of pre-emption.
-Art. 681a464
+Art. 681a468
 
 2. Exercise
 
@@ -12917,20 +13039,20 @@ Art. 681a464
 
 persons with a right of pre-emption of the terms thereof.
 
-461
+465
 
 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-462 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+466 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-463 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+467 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-464 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+468 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 186
 
@@ -12948,7 +13070,7 @@ owner in the land register.
 
 that time a person may exercise a right of pre-emption
 against any owner of the land.
-Art. 681b465
+Art. 681b469
 
 3. Modification,
 waiver
@@ -12962,17 +13084,17 @@ of pre-emption is held by the current owner of another parcel of land.
 2 The beneficiary may waive his or her statutory right of pre-emption
 
 in writing once the event that triggers it has occurred.
-Art. 682466
+Art. 682470
 4. In respect of
 co-ownership
 and building
-rights467
+rights471
 
 1 Co-owners have a right of pre-emption against any person acquiring
 
 a share who is not a co-owner. If several co-owners exercise their right
 of pre-emption, the share is allocated to them in proportion to their
-existing shares.468
+existing shares.472
 2 The owner of a parcel of land encumbered with a distinct and per-
 
 manent building right shall also have a right of pre-emption in respect
@@ -12980,31 +13102,31 @@ of that right over anyone wishing to acquire it, and the holder of the
 right has a right of pre-emption in respect of the parcel of land it
 encumbers, providing the land is used in the exercise of his or her
 right.
-3…469
-
-465
-
-466
-467
-
-468
+3…473
 
 469
 
+470
+471
+
+472
+
+473
+
 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 Repealed by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
-Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land)
-(AS 1993 1404; BBl 1988 III 953).
+Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), with
+effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 187
 
@@ -13012,20 +13134,20 @@ Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land)
 
 Swiss Civil Code
 
-Art. 682a470
+Art. 682a474
 5. Right of preemption of farms
 and farmland
 
 Rights of pre-emption of agricultural enterprises and agricultural land
-are also governed by the Federal Act of 4 October 1991471 on Rural
+are also governed by the Federal Act of 4 October 1991475 on Rural
 land Rights.
-Art. 683472
+Art. 683476
 Art. 684
 
 III. Law of
 neighbours
 1. Excess
-detriment473
+detriment477
 
 1 In exercising their ownership rights, including in particular the right
 
@@ -13034,7 +13156,7 @@ from any excess detrimental to neighbouring properties.
 2 In particular all harmful effects that are not justified by the location
 and character of the land or by local custom such as air pollution
 emissions of noxious vapours, noise, vibrations, radiation or the
-deprivation of sunlight or daylight are prohibited.474
+deprivation of sunlight or daylight are prohibited.478
 
 Art. 685
 2. Excavation
@@ -13058,22 +13180,22 @@ regulations
 excavation and construction works.
 2 They have the right to issue further building regulations.
 
-470
-471
-472
-
-473
-
 474
+475
+476
+
+477
+
+478
 
 188
 
 Inserted by Art. 92 No 1 of the Federal Act of 4 Oct. 1991 on Rural Land Rights, in force
-since 1 Jan. 1994 (SR 211.412.11).
+since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
 SR 211.412.11
 Repealed by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
-Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land)
-(AS 1993 1404; BBl 1988 III 953).
+Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), with
+effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
@@ -13097,7 +13219,7 @@ following his or her complaint in relation thereto.
 2 If a landowner tolerates branches overhanging cultivated or devel-
 
 oped land, he or she is entitled to the fruit that grows on them.
-3 these provisions do not apply to adjoining parcels of woodland.
+3 These provisions do not apply to adjoining parcels of woodland.
 
 Art. 688
 b. Cantonal
@@ -13151,7 +13273,7 @@ his or her land in exchange for full compensation, to the extent that
 Swiss Civil Code
 
 such works would be impossible or prohibitively expensive if they did
-not traverse his or her land.475
+not traverse his or her land.479
 2 The right for pipes, cables and conduits to traverse an adjoining
 
 parcel of land may not be claimed on the basis of the law of neighbours in cases subject to compulsory purchase under cantonal or
@@ -13160,7 +13282,7 @@ federal law.
 
 shall be recorded in the land register as an easement at the expense of
 the dominant owner. The right for pipes, cables and conduits to traverse an adjoining parcel of land may be cited in opposition to a person
-acquiring a parcel of land in good faith, even if it is not registered.476
+acquiring a parcel of land in good faith, even if it is not registered.480
 Art. 692
 b. Safeguarding
 the interests of
@@ -13203,12 +13325,12 @@ her neighbours to grant him or her the necessary right of way in exchange for fu
 2 This right is in the first place exercised against the neighbour who, in
 
 the light of existing ownership and access circumstances, may most
-475
+479
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-476 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+480 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -13320,7 +13442,7 @@ scenic vantage points and protection of mineral springs.
 
 1 Where it is possible to carry out land improvements, such as water-
 
-Art. 703477
+Art. 703481
 course modifications, drainage, irrigation, reforestation, path-building,
 land consolidation procedures and the like, only by collective endeavour and such endeavour has been approved by the majority of the
 landowners owning more than half of the land involved, the other
@@ -13334,17 +13456,16 @@ detailed rules on consolidation of landholdings.
 
 improvements and may declare that the corresponding provisions also
 apply to building land and to areas designated as being in permanent
-danger of ground displacement.478
+danger of ground displacement.482
+481
 
-477
-478
+Amended by Art. 121 of the Agriculture Act, in force since 1 Jan. 1954 (AS 1953 1073;
+BBl 1951 I 130).
+482 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 192
-
-Amended by Art. 121 of the Agriculture Act, in force since 1 Jan. 1954 [AS 1953 1073].
-Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
-Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
 
 Swiss Civil Code
 
@@ -13477,7 +13598,7 @@ from contamination.
 
 Swiss Civil Code
 
-Chapter Three:479 Condominium
+Chapter Three:483 Condominium
 Art. 712a
 A. Definition
 and object
@@ -13531,10 +13652,10 @@ condominium owners executed in the same form may stipulate that
 other parts of the building are common property, failing which they
 are presumed to be the object of a exclusive right.
 
-479
+483
 
 Inserted by No II of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
 
 195
 
@@ -13555,11 +13676,11 @@ entered under priority notice in the land register.
 usufruct or right of residence or letting of a unit is valid only if the
 other co-owners do not object by resolution made within 14 days of
 receiving notice of such transaction.
-3 The objection is ineffective if made without good cause.480
+3 The objection is ineffective if made without good cause.484
 
 Art. 712d
-B. Creation
-and extinction
+B. Creation and
+extinction
 I. Deed of
 constitution
 
@@ -13584,28 +13705,28 @@ Art. 712e
 II. Layout of the
 condominium
 units and shares
-in the property481
+in the property485
 
 1 The
 
 deed of constitution must specify the manner in which the
 property is divided into condominium units and define the share that
 each unit represents of the value of the property or of the building
-right expressed as fractions with a common denominator.482
+right expressed as fractions with a common denominator.486
 
 2 Alteration of the size of a share requires the consent of all directly
 
 involved parties and the approval of the assembly of condominium
 owners; however, each condominium owner is entitled to seek rectification if his or her share has been defined incorrectly in error or is no
 
-480
+484
 
 Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-481 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+485 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-482 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+486 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -13642,11 +13763,11 @@ or
 
 the building has been divided into condominium units for
 more than 50 years and can no longer be used in accordance
-with the regulations due to its poor structural condition.483
+with the regulations due to its poor structural condition.487
 
 4 Condominium owners wishing to maintain the condominium may
 
-prevent such termination by buying out the others.484
+prevent such termination by buying out the others.488
 Art. 712g
 C. Administration and use
 I. Applicable
@@ -13666,13 +13787,13 @@ passed by a majority of the condominium owners who together represent more than 
 4 Any amendment to the allocation of exclusive rights of use in ac-
 
 cordance with the regulations shall also require the consent of the
-condominium owners directly affected.485
-483
+condominium owners directly affected.489
+487
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-484 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+488 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -13749,7 +13870,7 @@ act
 
 Art. 712l
 
-485
+489
 
 198
 
@@ -13769,7 +13890,7 @@ Swiss Civil Code
 2 The community of condominium owners may sue and collect debts
 
 in its own name and may be sued or subjected to debt collection
-proceedings.486
+proceedings.490
 Art. 712m
 D. Organisation
 I. Assembly of
@@ -13835,10 +13956,10 @@ Art. 712o
 
 together have only one vote, to be cast by one of their number as their
 representative.
-486
+490
 
 Amended by Annex No. 2 of the Civil Jurisdiction Act of 24 March 2000, in force since
-1 Jan. 2001 (SR 272).
+1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 199
 
@@ -14026,7 +14147,7 @@ III. Found
 property
 1. Reporting,
 tracing
-a. In general487
+a. In general491
 
 1 A person finding a lost object must inform its owner and, if the latter
 
@@ -14039,19 +14160,18 @@ object clearly exceeds ten francs.
 used for public services or public transport must deposit it with the
 head of the household, the tenant or the supervisor.
 
-487
+491
 
 202
 
 Amended by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles:
-Animals), in force since 1 April 2003
-(AS 2003 463 466; BBl 2002 4164 5806).
+Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 Swiss Civil Code
 
 210
 
-Art. 720a488
+Art. 720a492
 b. Animals
 
 1 A person who finds a lost animal must, subject to Art. 720 para. 3,
@@ -14083,11 +14203,11 @@ ownership of the find if it has not been possible to trace the rightful
 owner within five years of the announcement or public notice being
 given of the find.
 1bis In the case of animals kept as pets rather than for investment or
-commercial purposes, the period is two months.489
+commercial purposes, the period is two months.493
 1ter If the finder puts the animal in a home with the intention of re-
 
 nouncing its ownership, on expiry of the two-month period the animal
-home is at liberty to dispose of the animal as it sees fit.490
+home is at liberty to dispose of the animal as it sees fit.494
 2 If the find is returned to its owner, the finder is entitled to compensa-
 
 tion for all outlays and to a suitable finder’s reward.
@@ -14102,15 +14222,15 @@ Art. 723
 1 If an object of value is found in circumstances indicating with cer-
 
 tainty that it has lain buried or hidden so long that it will not be possible to trace its owner, it is treated as treasure trove.
-488
+492
 
 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806). Para. 2 comes into
-force on 1 April 2004.
-489 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-490 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806). Para. 2 comes into force
+on 1 April 2004.
+493 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
+494 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 203
 
@@ -14133,11 +14253,11 @@ scientific value
 
 1 Ownerless natural specimens and antiquities of scientific value are
 
-the property of the canton on whose territory they are found.491
+the property of the canton on whose territory they are found.495
 1bis Such objects must not be alienated without the consent of the
 competent cantonal authorities. They may not be purchased in good
 faith or acquired through adverse possession. There is no time limit on
-the canton’s right to recover them.492
+the canton’s right to recover them.496
 2 The owner of the land on which such objects are found is obliged to
 
 permit their excavation in exchange for compensation for the damage
@@ -14170,12 +14290,12 @@ the original owner.
 court may award the newly created object to the original owner even if
 his or her work is more valuable than the material.
 3 Claims for damages and unjust enrichment are reserved.
-491
+495
 
 Amended by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force
-since 1 June 2005 (SR 444.1).
-492 Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force
-since 1 June 2005 (SR 444.1).
+since 1 June 2005 (AS 2005 1869; BBl 2008 535).
+496 Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force
+since 1 June 2005 (AS 2005 1869; BBl 2008 535).
 
 204
 
@@ -14209,11 +14329,11 @@ faith that he or she owns it, he or she becomes its owner by adverse
 possession.
 
 1bis In the case of animals kept as pets rather than for investment or
-commercial purposes, the period is two months.493
+commercial purposes, the period is two months.497
 1ter Subject to exceptions prescribed by law, the time limit for adverse
 
 possession in the case of objects of cultural heritage within the meaning of Art. 2 para. 1 of the Cultural Property Transfer Act of 20 June
-2003494 is 30 years.495
+2003498 is 30 years.499
 2 Involuntary loss of possession does not interrupt adverse possession
 
 provided the possessor regains the chattel within one year or by means
@@ -14229,13 +14349,13 @@ Even where possession has been lost, ownership of the chattel is not
 extinguished until the owner relinquishes his or her right or until
 another person subsequently acquires ownership.
 
-493
+497
 
 Inserted by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles: Animals),
-in force since 1 April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
-494 SR 444.1
-495 Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force
-since 1 June 2005 (SR 444.1).
+in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5806).
+498 SR 444.1
+499 Inserted by Art. 32 No 1 of the Cultural Property Transfer Act of 20 June 2003, in force
+since 1 June 2005 (AS 2005 1869; BBl 2008 535).
 
 205
 
@@ -14258,7 +14378,7 @@ owner of the dominant property.
 
 easement. Any person acquiring the dominant or servient property is
 only bound by such an obligation if it is based on an entry in the land
-register.496
+register.500
 Art. 731
 B. Creation and
 extinction
@@ -14272,7 +14392,7 @@ registration of an easement, except where otherwise provided.
 3 Adverse possession of an easement is possible only in respect of
 
 parcels of land which may be possessed adversely.
-Art. 732497
+Art. 732501
 2. Legal
 transaction
 
@@ -14288,7 +14408,7 @@ Art. 733
 favour of own
 property
 
-496
+500
 
 The owner of a property may create an easement on a property in
 favour of another property which he or she also owns.
@@ -14296,7 +14416,7 @@ favour of another property which he or she also owns.
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-497 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+501 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -14378,7 +14498,7 @@ Swiss Civil Code
 
 the dead season or for carting wood, rights of pasture, of transit for
 watering cattle or for irrigation and similar rights.
-Art. 740a498
+Art. 740a502
 5. In the case of
 two or more
 beneficiaries
@@ -14402,10 +14522,10 @@ for the exercise of an easement.
 
 parties are responsible for its maintenance in proportion to their interests. An alternative arrangement is binding on the acquirer of the
 dominant and the acquirer of the servient property if there is proof
-thereof in the land register.499
+thereof in the land register.503
 Art. 742
 III. Relocation of 1 If only part of a property is affected by the exercise of an easement,
-the encumthe servient owner is entitled, provided he or she can show a legitibrance500
+the encumthe servient owner is entitled, provided he or she can show a legitibrance504
 
 mate interest and bears the cost, to request that the right be transferred
 to another location which is no less suitable for the beneficiary.
@@ -14413,20 +14533,20 @@ to another location which is no less suitable for the beneficiary.
 2 He or she is entitled to do so even if the easement is recorded in the
 
 land register as being in a specific location.
-3 …501
+3 …505
 
-498
+502
 
 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-499 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+503 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-500 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+504 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-501 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+505 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -14436,7 +14556,7 @@ Swiss Civil Code
 
 210
 
-Art. 743502
+Art. 743506
 IV. Partition of a
 property
 
@@ -14447,8 +14567,10 @@ tinues to exist in favour of each part of the dominant property.
 
 exercise of the easement is limited to individual parts of the property,
 it must be deleted in respect of the other parts.
-3 The revision procedure is governed by the regulations on the deletion and amendment of land register entries.
-Art. 744503
+3 The revision procedure is governed by the regulations on the dele-
+
+tion and amendment of land register entries.
+Art. 744507
 
 Chapter Two: Usufruct and other Personal Servitudes
 Art. 745
@@ -14463,7 +14585,7 @@ assets.
 object on the usufructuary.
 3 A usufruct of immovable property may be limited to a specific part
 
-thereof.504
+thereof.508
 Art. 746
 II. Establishment
 1. In general
@@ -14473,25 +14595,24 @@ II. Establishment
 quirer and a usufruct of immovable property by entry in the land
 register.
 2 The provisions governing ownership apply to the acquisition of a
+
 usufruct of chattels and of immovable property as well as to entry in
 the land register, except where otherwise provided.
-Art. 747505
-
+Art. 747509
 2. …
 
-Repealed.
-
-502
+506
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-503 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+507 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-504 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
-(AS 2003 4121 4122; BBl 2002 4721).
-505 Repealed by No I 2 of the Federal Act of 5 Oct. 1984 (AS 1986 122; BBl 1979 II 1191).
+508 Inserted by No I of the Federal Act of 20 June 2003, in force since 1 Jan. 2004
+(AS 2003 4121; BBl 2002 4721).
+509 Repealed by No I 2 of the Federal Act of 5 Oct. 1984, with effect from 1 Jan. 1988
+(AS 1986 122; BBl 1979 II 1191).
 
 209
 
@@ -14911,7 +15032,7 @@ Art. 779
 C. Building right
 I. Object and
 entry in the land
-register506
+register510
 
 1 Immovable property may be encumbered with an easement entitling
 
@@ -14921,7 +15042,7 @@ on such land.
 3 If the building right has the character of a distinct and permanent
 
 right it may be recorded in the land register as immovable property.
-Art. 779a507
+Art. 779a511
 II. Legal
 transaction
 
@@ -14932,10 +15053,10 @@ a public deed.
 
 provisions should be noted in the land register, they are also only valid
 if done as a public deed.
-Art. 779b508
+Art. 779b512
 III. Nature,
 scope and
-noting509
+noting513
 
 1 Contractual provisions on the nature and scope of a building right,
 
@@ -14945,20 +15066,20 @@ of the building right, are binding on every new owner of the right and
 the servient property.
 2 Additional contractual provisions may be noted in the land register,
 
-if the parties so agree.510
-Art. 779c511
+if the parties so agree.514
+Art. 779c515
 IV. Consequences of expiry
 1. Reversion
 
-506
-507
-
-508
-509
-
 510
-
 511
+
+512
+513
+
+514
+
+515
 
 216
 
@@ -14966,14 +15087,14 @@ When the building right expires, any existing construction reverts to
 the landowner and becomes an integral part of his or her parcel of
 land.
 
-Amended of the margin title in accordance with No I of the Federal Act of 19 March
-1965, in force since 1 July 1965 (AS 1965 445 450; BBl 1963 I 969).
+Amended by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
+(AS 1965 445; BBl 1963 I 969).
 Inserted by No I of the Federal Act of 19 March 1965 (AS 1965 445; BBl 1963 I 969).
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
+(AS 1965 445; BBl 1963 I 969).
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
@@ -14981,13 +15102,13 @@ Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certifi
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
+(AS 1965 445; BBl 1963 I 969).
 
 Swiss Civil Code
 
 210
 
-Art. 779d512
+Art. 779d516
 2. Compensation
 
 1 The landowner must pay the holder of the expired right adequate
@@ -15003,8 +15124,8 @@ as security may request that a charge on immovable property be registered in pla
 3 Such registration must be made within three months of expiry of the
 
 building right.
-Art. 779e513
-Art. 779f514
+Art. 779e517
+Art. 779f518
 V. Premature
 reversion
 1. Prerequisites
@@ -15013,7 +15134,7 @@ If the holder of the building right grossly violates his or her right in
 rem or his or her contractual obligations, the owner is entitled to
 premature reversion by requesting that the building right with all
 rights and encumbrances be transferred back to him or her.
-Art. 779g515
+Art. 779g519
 
 2. Exercising the 1 The right of reversion may be exercised only provided adequate
 right of reversion
@@ -15026,18 +15147,18 @@ fault.
 
 compensation has been paid or secured.
 
-512
+516
 
 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
-513 Inserted by No I of the Federal Act of 19 March 1965 (AS 1965 445; BBl 1963 I 969).
+(AS 1965 445; BBl 1963 I 969).
+517 Inserted by No I of the Federal Act of 19 March 1965 (AS 1965 445; BBl 1963 I 969).
 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-514 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
-515 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
+518 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
+(AS 1965 445; BBl 1963 I 969).
+519 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
+(AS 1965 445; BBl 1963 I 969).
 
 217
 
@@ -15045,7 +15166,7 @@ BBl 2007 5283).
 
 Swiss Civil Code
 
-Art. 779h516
+Art. 779h520
 3. Other
 applicable cases
 
@@ -15062,14 +15183,14 @@ charge
 
 1 Provided the building right is recorded in the land register, the land-
 
-Art. 779i517
+Art. 779i521
 owner is entitled to record a charge thereon against each current
 holder as security for up to three annual payments.
 2 Where the remuneration does not consist of equal annual payments,
 
 the landowner is entitled to record a statutory charge for an amount
 aggregating three annual payments.
-Art. 779k518
+Art. 779k522
 2. Registration
 
 1 The charge may be recorded at any time during the existence of the
@@ -15078,7 +15199,7 @@ building right and is exempt from deletion in compulsory sale proceedings.
 2 The provisions governing recording of a building contractor’s charge
 
 apply mutatis mutandis.
-Art. 779l519
+Art. 779l523
 VII. Maximum
 duration
 
@@ -15102,16 +15223,16 @@ and channelling-off of water.
 3 If the right of access to water is distinct and permanent, it may be
 
 recorded in the land register as immovable property.
-516
+520
 
 Inserted by No I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
-517 Inserted by section I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
-518 Inserted by section I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
-519 Inserted by section I of the Federal Act of 19 March 1965, in force since 1 July 1965
-(AS 1965 445 450; BBl 1963 I 969).
+(AS 1965 445; BBl 1963 I 969).
+521 Inserted by section I of the Federal Act of 19 March 1965, in force since 1 July 1965
+(AS 1965 445; BBl 1963 I 969).
+522 Inserted by section I of the Federal Act of 19 March 1965, in force since 1 July 1965
+(AS 1965 445; BBl 1963 I 969).
+523 Inserted by section I of the Federal Act of 19 March 1965, in force since 1 July 1965
+(AS 1965 445; BBl 1963 I 969).
 
 218
 
@@ -15133,7 +15254,7 @@ their nature and scope is based on the beneficiaries’ normal needs.
 3 In other respects they are subject to the provisions governing ease-
 
 ments.
-Art. 781a520
+Art. 781a524
 F. Judicial
 measures
 
@@ -15155,7 +15276,7 @@ beneficiary.
 3 Other than in the case of public law real burdens, a real burden may
 
 have as its object only one obligation, which is determined either by
-the nature of the servient property or the economic needs of the benefited property.521
+the nature of the servient property or the economic needs of the benefited property.525
 Art. 783
 B. Establishment
 and extinction
@@ -15171,12 +15292,12 @@ ed in Swiss currency which, in the case of periodic payments and in
 the absence of any agreement to the contrary, shall equal twenty times
 the annual payment.
 
-520
+524
 
 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-521 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+525 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -15189,13 +15310,13 @@ Swiss Civil Code
 3 The provisions governing land ownership apply to the acquisition or
 
 registration of real burdens, unless otherwise provided.
-Art. 784522
+Art. 784526
 2. Public law
 real burdens
 
 The establishment of public law real burdens and their effect in relation to third parties acting in good faith is governed by analogy by the
 provisions of cantonal law on statutory charges.
-Art. 785523
+Art. 785527
 Art. 786
 
 II. Extinction
@@ -15208,12 +15329,10 @@ complete loss of the servient property.
 the burdened owner acquires a right against the beneficiary for the
 deletion of the entry.
 Art. 787
-2. Redemption
-a. By the creditor
+1 The creditor may request redemption of the real burden by agree2. Redemption
+a. By the creditor ment and also:528
 
-The creditor may request redemption of the real burden by agreement
-and also:524
-1.525 if the servient property has been divided and the creditor does
+1.529 if the servient property has been divided and the creditor does
 not accept the transfer of the debt to the divided parts;
 2.
 
@@ -15227,16 +15346,16 @@ if the debtor is in arrears for three years’ worth of performance.
 2 If the creditor requests redemption due to the division of the proper-
 
 ty, the he or she must give one year’s notice of termination within one
-month of the transfer becoming legally binding.526
-522
-
-523
-
-524
-
-525
-
+month of the transfer becoming legally binding.530
 526
+
+527
+
+528
+
+529
+
+530
 
 220
 
@@ -15318,9 +15437,9 @@ comes the obligor under the real burden.
 2 If the land is divided, the owners of the divided parts become debtors
 
 under the real burden. The debt is apportioned over the divided parts
-of the property in accordance with the provisions on mortgages.527
+of the property in accordance with the provisions on mortgages.531
 
-527
+531
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
@@ -15340,7 +15459,7 @@ I. Types
 
 1 A charge may be created on immovable property in the form of a
 
-mortgage or a mortgage certificate.528
+mortgage or a mortgage certificate.532
 2 No other types of charge on immovable property are permitted.
 
 Art. 794
@@ -15390,7 +15509,7 @@ must be clearly specified.
 
 division of the property has been recorded in the land register.
 
-528
+532
 
 222
 
@@ -15417,11 +15536,11 @@ encumbered for a specified portion of the total debt.
 3 Unless otherwise agreed, the total amount secured by the charge is
 
 divided in proportion to the values of the properties.
-Art. 798a529
+Art. 798a533
 3. Agricultural
 properties
 
-The Federal Act of 4 October 1991530 on Rural Land Rights applies to
+The Federal Act of 4 October 1991534 on Rural Land Rights applies to
 the establishment of charges over agricultural properties.
 
 B. Creation and
@@ -15437,7 +15556,7 @@ property is created by its recording in the land register.
 
 2 A legal transaction creating a charge on immovable property is valid
 
-only if done as a public deed.531
+only if done as a public deed.535
 Art. 800
 2. In the case of
 joint ownership
@@ -15458,12 +15577,12 @@ entry or the complete loss of the property.
 
 and cantonal compulsory purchase law.
 
-529
+533
 
 Inserted by Art. 92 No 1 of the Federal Act of 4 Oct. 1991 on Rural Land Rights, in force
-since 1 Jan. 1994 (SR 211.412.11).
-530 SR 211.412.11
-531 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+since 1 Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+534 SR 211.412.11
+535 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -15571,12 +15690,12 @@ creditor
 
 from the owner and shall acquire a charge on the property for the
 corresponding amount. This charge does not require to be recorded in
-the land register and takes precedence over all other registered encumbrances.532
+the land register and takes precedence over all other registered encumbrances.536
 4 If the amount of the charge exceeds 1000 francs and the charge is not
 
 recorded in the land register within four months of completion of the
 measures, it may not cited in opposition to third parties who rely on the
-land register in good faith.533
+land register in good faith.537
 Art. 809
 b. Security,
 restoration,
@@ -15594,12 +15713,12 @@ ciation.
 the creditor may request redemption of such portion of the debt as is
 appropriate to compensate for the reduced degree of security.
 
-532
+536
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-533 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+537 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -15623,13 +15742,13 @@ indemnified for the loss.
 the creditor is entitled to take measures to prevent or
 eliminate the depreciation. He or she shall acquire a charge on the
 property for his or her costs which does not render the owner personally liable. This charge does not require to be recorded in the land
-register and takes precedence over all other registered encumbrances.534
+register and takes precedence over all other registered encumbrances.538
 
 3 If the amount of the charge exceeds 1000 francs and the charge is not
 
 recorded in the land register within four months of completion of the
 measures, it may not be cited in opposition to third parties who rely on
-the land register in good faith.535
+the land register in good faith.539
 Art. 811
 3. Disposal of
 minor portions
@@ -15658,12 +15777,12 @@ for payment of the value of his or her right out of the enforcement
 proceeds, such claim taking precedence over the beneficiaries of
 encumbrances subsequently recorded in the land register.
 
-534
+538
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-535 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+539 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -15750,7 +15869,7 @@ for the principal;
 
 for the costs of debt enforcement and default interest;
 
-3.536 for three years’ accrued annual interest due on the date of the
+3.540 for three years’ accrued annual interest due on the date of the
 application for foreclosure or the debtor is declared bankrupt,
 plus the interest due since the last maturity date; in the case of
 a mortgage certificate only the interest actually due is secured
@@ -15758,12 +15877,13 @@ by the charge.
 2 The interest rate originally agreed must not exceed five per cent to
 
 the detriment of subordinate charge creditors.
-Art. 819537
+Art. 819541
 4. Security for
 maintenance
 costs
 
-If a creditor has incurred expenses necessary for the maintenance of
+1 If a creditor has incurred expenses necessary for the maintenance of
+
 the property, in particular by paying insurance premiums owed by the
 owner, such expenses are secured by a charge over the property. This
 charge does not require to be recorded in the land register and takes
@@ -15791,7 +15911,7 @@ Art. 821
 2. Extinction of
 debt and charge
 
-536
+540
 
 1 If a land improvement is made without state subsidy, the debt in
 
@@ -15801,7 +15921,7 @@ five per cent of the registered amount of the charge.
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-537 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+541 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -15828,7 +15948,7 @@ the property subject to the charge provided adequate security is furnished.
 3 In other respects, the cantonal provisions governing fire insurance
 
 are reserved.
-Art. 823538
+Art. 823542
 X. Untraceable
 creditor
 
@@ -15864,7 +15984,7 @@ evidential status and does not constitute a negotiable instrument.
 
 ed to the mortgage deed.
 
-538
+542
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
@@ -15932,22 +16052,23 @@ Art. 830
 c. Official
 valuation
 
+230
+
 Cantonal law may provide that the redemption amount be determined
 by an official valuation rather than by sale at public auction.
-Art. 831
-
-4. Termination
-
-230
 
 Swiss Civil Code
 
 210
 
+Art. 831
+4. Termination
+
 Where the owner of the mortgaged property is not also the debtor,
 notice given by the creditor to terminate his or her claim is binding on
 the owner only if it is served on both him or her and the debtor.
 Art. 832
+
 1 The alienation of a mortgaged property does not affect liability under
 C. Effect
 I. Ownership and the mortgage and of the debtor unless otherwise agreed.
@@ -15998,7 +16119,7 @@ in the land register.
 
 Swiss Civil Code
 
-Art. 836539
+Art. 836543
 1 Where cantonal law grants the creditor the right to a charge in reD. Statutory
 charge on
 spect of debts that are directly related to the servient property, the
@@ -16017,7 +16138,7 @@ no longer be cited in opposition to third parties who rely on the land
 register in good faith.
 3 More restrictive regulations under cantonal law are reserved.
 
-Art. 837540
+Art. 837544
 II. With entry
 1. Cases in point
 
@@ -16053,7 +16174,7 @@ Art. 838
 co-heirs and
 co-owners
 
-539
+543
 
 A charge in favour of the vendor, co-heirs or co-owners in undivided
 shares must be registered within three months of transfer of ownership.
@@ -16061,7 +16182,7 @@ shares must be registered within three months of transfer of ownership.
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-540 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+544 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -16071,7 +16192,7 @@ Swiss Civil Code
 
 210
 
-Art. 839541
+Art. 839545
 3. Tradesmen
 and building
 contractors
@@ -16121,7 +16242,7 @@ claim
 
 Art. 841
 
-541
+545
 
 the claims of tradesmen and building contractors are not
 wholly satisfied by foreclosure, the shortfall must be compensated for
@@ -16150,7 +16271,7 @@ the land register, a mortgage is the only form of charge on immovable
 property that may be registered until the time limit for the registration
 of building contractor’s charges has expired.
 
-Chapter Three:542 Mortgage Certificates
+Chapter Three:546 Mortgage Certificates
 Art. 842
 A. Mortgage
 certificate
@@ -16191,7 +16312,7 @@ Art. 845
 IV. Sale.
 Division
 
-542
+546
 
 234
 
@@ -16225,7 +16346,6 @@ tionship nor include conditions or considerations in return.
 ments on the rate of interest, repayment instalments and discharge as
 well as other ancillary provisions relating to the mortgage certificate
 debt. A reference to a separate agreement is permitted.
-
 Art. 847
 debtor at six months notice at the end of any month unless otherwise
 agreed.
@@ -16264,6 +16384,9 @@ creditors, debtor and owner with all due care and impartiality
 2 The name the authorised person must be recorded in the land register
 
 and on the document of title.
+3 If the power of attorney lapses and the persons involved are unable
+
+to agree, the court shall make the necessary arrangements.
 
 235
 
@@ -16271,9 +16394,6 @@ and on the document of title.
 
 Swiss Civil Code
 
-3 If the power of attorney lapses and the persons involved are unable
-
-to agree, the court shall make the necessary arrangements.
 Art. 851
 IX. Place of
 payment
@@ -16330,23 +16450,25 @@ cate.
 Art. 855
 2. Deletion
 
-236
-
 A mortgage certificate on paper may not be deleted from the land
 register before the document of title has been cancelled or declared
 void by the court.
 
-210
-
-Swiss Civil Code
-
-Art. 856
 XIII. Public call
 to creditors
 
 1 If the creditor under a mortgage certificate has not come forward for
 
+Art. 856
+
+236
+
 ten years and if no demand has been made for interest during that
+
+210
+
+Swiss Civil Code
+
 period, the owner of the mortgaged property may ask the court to
 make a public call for the creditor to come forward within six months
 2 If the creditor fails to come forward within this period and if an
@@ -16414,6 +16536,9 @@ entry in the land register and a document of title
 2 The bearer or a specific person, in particular the landowner, may be
 
 named as the creditor under the paper mortgage certificate.
+3 The mortgage certificate shall take effect on registration even if the
+
+document of title has not yet been issued.
 
 237
 
@@ -16421,9 +16546,6 @@ named as the creditor under the paper mortgage certificate.
 
 Swiss Civil Code
 
-3 The mortgage certificate shall take effect on registration even if the
-
-document of title has not yet been issued.
 Art. 861
 2. Document of
 title
@@ -16485,6 +16607,10 @@ IV. Cancellation
 intention of repaying the debt, the creditor may request the court to
 cancel the document of title and order the debtor to make payment or
 that a new document of title be issued for as yet unmatured claims
+2 The cancellation is made in accordance with the provisions govern-
+
+ing the cancellation of bearer securities but subject to a notice period
+of six months
 
 238
 
@@ -16492,14 +16618,10 @@ that a new document of title be issued for as yet unmatured claims
 
 Swiss Civil Code
 
-2 The cancellation is made in accordance with the provisions govern-
-
-ing the cancellation of bearer securities but subject to a notice period
-of six months
 3 Likewise, the debtor may request that a lost certificate which has
 
 already been redeemed be cancelled.
-Art. 866-874
+Art. 866–874
 Repealed
 
 Chapter Four: Issue of Bonds secured by a Charge on
@@ -16523,7 +16645,7 @@ by establishing a charge on immovable property for the entire
 bond issue in favour of the issuer and establishing a charge on
 that debt in favour of the bond holders.
 
-Art. 876-883543
+Art. 876–883547
 
 Title Twenty-Three: Charges on Chattels
 Chapter One: Pledges of Chattels and Special Liens
@@ -16541,8 +16663,11 @@ only by the transfer of possession of the pledged chattel to the pledgee.
 general lien over it, provided that third parties do not have rights over
 the chattel as a result of prior possession, even if the pledgor had no
 authority to alienate it.
+3 The general lien is not established as long as the pledgor retains
 
-543
+exclusive possession of the chattel.
+
+547
 
 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637;
@@ -16554,9 +16679,6 @@ BBl 2007 5283).
 
 Swiss Civil Code
 
-3 The general lien is not established as long as the pledgor retains
-
-exclusive possession of the chattel.
 Art. 885
 2. Pledge of
 livestock
@@ -16567,10 +16689,10 @@ tions and co-operatives authorised to carry out such transactions by
 the competent authority of the canton in which they have their seat
 may be established without transfer of possession by entry in a public
 register and notification to the debt collection office.
-2 The Federal Council regulates the keeping of the register.544
+2 The Federal Council regulates the keeping of the register.548
 3 The cantons may levy fees for entries in the register and the associ-
 
-ated administration; they determine the register districts and the responsible officials.545
+ated administration; they determine the register districts and the responsible officials.549
 Art. 886
 3. Subordinate
 pledge
@@ -16604,15 +16726,16 @@ Art. 889
 
 where the pledge is extinguished due to payment of the debt or for
 some other reason.
-2 he or she is not obliged to return the pledged chattel, in whole or in
+2 He or she is not obliged to return the pledged chattel, in whole or in
 
 part, until his or her claim has been fully satisfied.
-544
+
+548
 
 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
 force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-545 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+549 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
 force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
@@ -16773,7 +16896,7 @@ pledgee is sufficient to establish the pledge.
 either endorsed or accompanied by a declaration of assignment.
 3 The pledging of intermediated securities is governed exclusively by
 
-the Intermediated Securities Act of 3 October 2008546.547
+the Intermediated Securities Act of 3 October 2008550.551
 Art. 902
 III. In the case of
 documents of
@@ -16809,12 +16932,12 @@ which have already fallen due.
 documents, unless otherwise agreed, they are also covered by pledged
 to the extent that the pledge has been validly established.
 
-546
-547
+550
+551
 
 SR 957.1
 Inserted by Annex No 1 of the Intermediated Securities Act of 3 Oct. 2008, in force since
-1 Jan. 2010 (SR 957.1).
+1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 
 243
 
@@ -16826,7 +16949,7 @@ Art. 905
 II. Representation of pledged
 shares and
 capital contributions to limited
-liability companies548
+liability companies552
 
 1 Pledged shares are represented at general meetings of shareholders
 
@@ -16835,7 +16958,7 @@ by the shareholder rather than the pledgee.
 
 capital contributions to a limited liability company are
 represented in the members' general meeting by the member rather
-than the pledgee.549
+than the pledgee.553
 Art. 906
 
 1 If diligent administration so requires, the creditor may give notice to
@@ -16875,16 +16998,16 @@ only, but may be renewed.
 
 comply with the provisions applicable to his or her business.
 
-548
+552
 
 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008
-(AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
-549 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
+553 Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008
-(AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
 
 244
 
@@ -16953,8 +17076,8 @@ full current month.
 
 the pawnbroker has expressly reserved the right to return the
 pawned chattel to any bearer of the pawn receipt, he or she may do so
-as long as he or she does not know and could not reasonably be expected to know that the bearer acquired the receipt unlawfully.
-Art. 914
+as long as he or she does not know and could not reasonably be expected to know that the bearer acquired the receipt unlawfully.Art.
+914
 
 C. Purchase with
 right of repurchase
@@ -16974,10 +17097,10 @@ governing
 pawnbroking
 
 1 Cantonal law may issue further regulations governing pawnbroking.
-2 …550
+2 …554
 
-Chapter Four: Mortgage Bonds
-Art. 916–918551
+Chapter Four: …
+Art. 916–918555
 
 Division Three: Possession and the Land Register
 Title Twenty-Four: Possession
@@ -17020,14 +17143,14 @@ means by which the recipient may gain effective control of it.
 2 Transfer is complete once the transferee is able to exercise effective
 
 control over the object with the consent of the prior possessor.
-Art. 923
-II. Among absent
-persons
-550
+
+554
 
 Repealed by Section II 21 of the Federal Act of 15 Dec. 1989 on the Approval of Cantonal
-Decrees by the Confederation (AS 1991 362; BBl 1988 II 1333).
-551 Repealed by Art. 52 No. 2 of the Mortgage Bond Act of 25 June 1930 (SR 211.423.4).
+Decrees by the Confederation, with effect from 1 Feb. 1991 (AS 1991 362;
+BBl 1988 II 1333).
+555 Repealed by Art. 52 No. 2 of the Mortgage Bond Act of 25 June 1930, with effect from
+1 Feb. 1931 (BS 2 747; BBl 1925 III 527).
 
 246
 
@@ -17035,9 +17158,14 @@ Swiss Civil Code
 
 210
 
+Art. 923
+II. Among absent
+persons
+
 Transfer among persons who are absent is completed on delivery of
 the object to the transferee or his or her representative.
 Art. 924
+
 III. Without
 physical transfer
 
@@ -17182,13 +17310,13 @@ chattels
 1 A possessor whose chattel has been stolen or lost, or who has other-
 
 wise been dispossessed of it against his or her will, may reclaim it
-from any possessor within a period of five years. Article 722 is reserved.552
+from any possessor within a period of five years. Article 722 is reserved.556
 1bis The right to recover an object of cultural heritage as defined by
 Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June
-2003553, possession of which has been lost against the owner’s will,
+2003557, possession of which has been lost against the owner’s will,
 prescribes one year after the owner becomes aware of where and by
 whom such object is being held, but at the latest 30 years after the
-loss.554
+loss.558
 2 If a chattel has been sold at public auction, or on the market, or by a
 
 merchant dealing in goods of the same kind, it may be reclaimed from
@@ -17227,14 +17355,14 @@ recovery of possession.
 2 However, a person who exercises effective control over the land may
 
 bring an action for wrongful dispossession or trespass.
-552
+
+556
 
 Amended by No I of the Federal Act of 4 Oct. 2002 (Article of Basic Principles:
-Animals), in force since 1 April 2003
-(AS 2003 463 466; BBl 2002 4164 5086).
-553 SR 444.1
-554 Inserted by Art. 32 No 1 of the Federal Act on Transfer of Cultural Heritage of 20 June
-2003, in force since 1 June 2005 (SR 444.1)
+Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5086).
+557 SR 444.1
+558 Inserted by Art. 32 No 1 of the Federal Act on Transfer of Cultural Heritage of 20 June
+2003, in force since 1 June 2005 (AS 2005 1869; BBl 2008 535).
 
 249
 
@@ -17312,13 +17440,13 @@ parts
 
 porting documents and property descriptions appended to the main
 register, and the journal.
-3 The land register may be kept on paper or electronically.555
+3 The land register may be kept on paper or electronically.559
 4 Where the land register is kept electronically, legal effect attaches to
 
 such data as are properly stored in the system and legible in letters and
 figures or displayed on plans by means of the technical capabilities of
-the devices and equipment used by the land register.556
-Art. 943557
+the devices and equipment used by the land register.560
+Art. 943561
 2. Registered
 data
 a. Object
@@ -17357,19 +17485,19 @@ registration.
 2 If registered immovable property is transformed into property that is
 
 not subject to registration, it is deleted from the land register.
-3 … 558
+3 …562
 
-555
+559
 
 Inserted by Annex 1 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in force
-since 1 Jan. 2005 (SR 943.03).
-556 Inserted by Annex 1 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in force
-since 1 Jan. 2005 (SR 943.03).
-557 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-558 Repealed by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+560 Inserted by Annex 1 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in force
+since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+561 Amended by No I of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+562 Repealed by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immoveable Property Law) and the Code of Obligations (Sale of Immoveable
-Property) (AS 1993 1404; BBl 1988 III 953).
+Property), with effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 251
 
@@ -17444,7 +17572,7 @@ Swiss Civil Code
 Art. 949
 4. Implementing
 ordinances
-a. In general559
+a. In general563
 
 1 The Federal Council prescribes the land register forms, issues the
 
@@ -17454,7 +17582,7 @@ auxiliary registers.
 
 tion of rights in rem on land under cantonal law, but such provisions
 become valid only when approved by the Confederation.
-Art. 949a560
+Art. 949a564
 b. For electronic
 registers
 
@@ -17492,7 +17620,7 @@ long-term data security and data archiving.
 
 partment of Defence, Civil Protection and Sport define data models
 and standard interfaces for the land register and official land surveys.
-Art. 950561
+Art. 950565
 5. Official
 cadastral survey
 
@@ -17500,20 +17628,20 @@ cadastral survey
 
 are based on the official cadastral survey, and in particular on a plan
 drawn for the land register.
-2 The Geoinformation Act of 5 October 2007562 regulates the qualita-
+2 The Geoinformation Act of 5 October 2007566 regulates the qualita-
 
 tive and technical requirements of the official cadastral survey.
-559
+563
 
 Amended by No 1 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in force
-since 1 Jan. 2005 (SR 943.03).
-560 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
-Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land)
-(AS 1993 1404; BBl 1988 III 953). Amended by No 1 of the Federal Act of 19 Dec. 2003
-on Electronic Signatures, in force since 1 Jan. 2005 (SR 943.03).
-561 Amended by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, in force
-since 1 July 2008 (SR 510.62).
-562 SR 510.62
+since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+564 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land;
+AS 1993 1404; BBl 1988 III 953). Amended by No 1 of the Federal Act of 19 Dec. 2003
+on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+565 Amended by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, in force
+since 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+566 SR 510.62
 
 253
 
@@ -17555,7 +17683,7 @@ officials and supervision arrangements.
 2 The regulations issued by the cantons, save for those concerning the
 
 appointment and remuneration of officials, are subject to approval by
-the Confederation.563
+the Confederation.567
 Art. 954
 3. Fees
 
@@ -17566,7 +17694,7 @@ necessary surveys.
 
 to land exchanges for the purpose of agricultural consolidation.
 Art. 955
-III. Liability564
+III. Liability568
 
 1 The cantons are liable for any losses arising from the maintenance of
 
@@ -17576,12 +17704,12 @@ the land register.
 employees and against the immediate supervisory bodies if they are at
 fault.
 3 They may require the officials and employees to provide security.
-563
+567
 
 Amended by No II 21 of the Federal Act of 15 Dec. 1989 on the Approval of Cantonal
-Decrees by the Confederation, in force since 1 Feb. 1991
-(AS 1991 362 369; BBl 1988 II 1333).
-564 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362;
+BBl 1988 II 1333).
+568 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -17591,7 +17719,7 @@ BBl 2007 5283).
 
 Swiss Civil Code
 
-Art. 956565
+Art. 956569
 IV. Administrative supervision
 
 1 The management of the land registries is subject to the administra-
@@ -17599,7 +17727,7 @@ IV. Administrative supervision
 tive supervision of the cantons.
 2 The Confederation exercises the supervisory control.
 
-Art. 956a566
+Art. 956a570
 V. Legal
 protection
 1. Right of
@@ -17628,7 +17756,7 @@ the federal supervisory authority.
 3 No appeal may be brought against an entry, amendment or deletion
 
 of rights in rem or priority notices executed in the main register.
-Art. 956b567
+Art. 956b571
 2. Appeal
 proceedings
 
@@ -17638,20 +17766,20 @@ ties must be filed amounts to 30 days.
 2 Where the land registry refuses to carry out or delays in carrying out
 
 a specific official act, however, an appeal may be filed at any time.
-Art. 957568
+Art. 957572
 
-565
+569
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-566 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+570 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-567 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+571 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-568 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+572 Repealed by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -17708,8 +17836,8 @@ notice for individual parcels of land if they result from:
 an official order made to secure disputed or enforceable
 claims;
 
-2.569 a distraint order;
-3.570 a case in which entry under priority notice is envisaged by
+2.573 a distraint order;
+3.574 a case in which entry under priority notice is envisaged by
 law, such as a remainderman’s expectancy.
 2 On entry under priority notice, the restrictions on powers of disposal
 
@@ -17734,12 +17862,12 @@ his or her application.
 court order and the right, provided it is later confirmed, becomes
 effective in rem as of the date of the provisional entry.
 
-569
+573
 
 Amended by Annex No. 4 of the Federal Act of 16 Dec. 1994, in force since 1 Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-570 Amended by No I 4 pf the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1995 1227; BBl 1991 III 1).
+574 Amended by No I 4 pf the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
 
 256
 
@@ -17751,15 +17879,15 @@ Swiss Civil Code
 
 fies the court of his or her entitlement, approves the provisional entry,
 precisely specifying its nature, duration and effect and, where necessary, setting a time limit within which the applicant must bring an
-action to assert his or her rights.571
-Art. 961a572
+action to assert his or her rights.575
+Art. 961a576
 d. Entry of
 subordinate
 rights
 
 A priority notice in the land register does not preclude the registration
 of a right with a subordinate rank.
-Art. 962573
+Art. 962577
 
 II. Noting
 1. Restrictions
@@ -17782,9 +17910,8 @@ which restrictions on ownership must be noted in the land register.
 The cantons may provide for additional notes. They shall draw up a
 list of circumstances requiring a note, which must be passed on to the
 Confederation.
-Art. 962a574
-2. Of
-representatives
+Art. 962a578
+2. Of representatives
 
 The following may be noted in the land register:
 1.
@@ -17795,17 +17922,17 @@ the statutory representative at his or her request or at the request of the comp
 
 the estate administrator, the representative of the heirs, the official liquidator and the executors at their request or at the request of the heirs or the competent authority;
 
-571
+575
 
 Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-572 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
-Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land)
-(AS 1993 1404; BBl 1988 III 953).
-573 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+576 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
+Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+577 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-574 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+578 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -17918,11 +18045,11 @@ V. Duty to notify 1 The registrar must notify interested parties of all disposit
 
 land register made without their knowledge; he or she shall, in particular, notify any acquisition of ownership by a third party to parties with
 rights of pre-emption which are entered under priority notice in the
-land register or to parties with rights which exist by law and are evident from the land register.575
+land register or to parties with rights which exist by law and are evident from the land register.579
 2 The time limit for challenging such dispositions begins on receipt of
 
 such notification.
-Art. 970576
+Art. 970580
 C. Public nature
 of land register
 I. Information
@@ -17947,13 +18074,13 @@ the name and identity of the owner;
 
 the form of ownership and the date of acquisition.
 
-575
+579
 
 Amended by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
-force since 1 Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-576 Amended by Annex No 1 of the Federal Act of 19 Dec 2003 on Electronic Signatures, in
-force since 1 Jan. 2005 (SR 943.03).
+force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+580 Amended by Annex No 1 of the Federal Act of 19 Dec 2003 on Electronic Signatures, in
+force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 
 259
 
@@ -17969,7 +18096,7 @@ protection of personal privacy.
 4 An objection based on ignorance of a land register entry is inadmis-
 
 sible.
-Art. 970a577
+Art. 970a581
 II. Publication
 
 1 The cantons may provide that all acquisitions of immovable property
@@ -18019,16 +18146,16 @@ ter, has acquired property or any other right in rem in reliance thereon,
 is protected in such acquisition.
 2 This rule does not apply to boundaries of land in areas designated by
 
-the cantons as being in permanent danger of ground displacement.578
-577
+the cantons as being in permanent danger of ground displacement.582
+581
 
 260
 
 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
-Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land),
-(AS 1993 1404; BBl 1988 III 953). Amended by Annex No 1 of the Federal Act of
-19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005
-(SR 943.03).
+Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land;
+AS 1993 1404; BBl 1988 III 953). Amended by Annex No 1 of the Federal Act of
+19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085;
+BBl 2001 5679).
 
 Swiss Civil Code
 
@@ -18050,10 +18177,10 @@ the basis of an invalid transaction.
 
 invoke its defectiveness directly against the third party acting in bad
 faith.
-Art. 974a579
-E. Deletion
-and amendment
-of entries
+Art. 974a583
+E. Deletion and
+amendment of
+entries
 I. Revision
 1. On the
 division of
@@ -18070,7 +18197,7 @@ is not done, the application must be rejected.
 
 cumstances does not relate to a divided part, it must be deleted. The
 procedure is governed by the regulations on the deletion of an entry.
-Art. 974b580
+Art. 974b584
 2. In the case of 1 Two or more parcels of land belonging to one owner may only be
 the consolidation
 of parcels of land consolidated if no land charges or real burdens have to be transferred
@@ -18093,15 +18220,15 @@ by consolidation.
 4 The provisions on revision on the division of property apply by
 
 analogy.
-578
+582
 
 Inserted by No I of the Federal Act of 4 Oct. 1991 on the Partial Revision of the Civil
 Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in
 force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-579 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+583 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-580 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+584 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -18113,7 +18240,7 @@ Swiss Civil Code
 
 Art. 975
 II. Unwarranted
-entries581
+entries585
 
 1 Where an entry of a right in rem is unwarranted or a correct entry
 
@@ -18123,23 +18250,13 @@ deletion or amendment of the entry.
 2 Rights in rem acquired in good faith by third parties relying on the
 
 entry and claims for damages are reserved.
-Art. 976582
+Art. 976586
 III. Simplified
 deletion
 1. Clearly
 insignificant
 entries
 
-1 Where an entry has lost all legal significance, any party encumbered
-
-thereby may request its deletion; the land registrar may also delete it
-of his or her own accord.
-2 If the land registrar complies with such request or makes the deletion
-
-of his or her own accord, he or she must inform the interested parties.
-3 Any person whose rights are infringed by a deletion may bring an
-
-action for re-entry.
 The land register may delete an entry ex officio if the entry:
 1.
 
@@ -18159,7 +18276,7 @@ cannot affect the property due to the local situation;
 
 relates to a property that no longer exists.
 
-Art. 976a583
+Art. 976a587
 2. Other entries
 a. In general
 
@@ -18171,16 +18288,27 @@ request its deletion.
 2 If the land registry regards the request as justified, it shall inform the
 
 beneficiary that it will delete the entry unless he or she files an objection with land registry within 30 days.
+Art. 976b588
+b. On objection
 
-581
+1 If the beneficiary files an objection, the land registry shall reassess
+
+the request for deletion at the request of the encumbered person.
+2 If the land registry concludes that the request should be granted
+
+despite the objection, it shall notify the beneficiary that it will delete
+585
 
 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-582 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+586 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-583 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+587 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
+BBl 2007 5283).
+588 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -18190,18 +18318,9 @@ Swiss Civil Code
 
 210
 
-Art. 976b584
-b. On objection
-
-1 If the beneficiary files an objection, the land registry shall reassess
-
-the request for deletion at the request of the encumbered person.
-2 If the land registry concludes that the request should be granted
-
-despite the objection, it shall notify the beneficiary that it will delete
 the entry from the main register unless the beneficiary brings a court
 action to declare that the entry is of legal significance.
-Art. 976c585
+Art. 976c589
 3. Public
 revision
 procedure
@@ -18216,7 +18335,7 @@ in this area.
 
 further simplify the revision procedure or issue regulations that deviate from federal law.
 Art. 977
-IV. Corrections586
+IV. Corrections590
 
 1 Unless the interested parties consent in writing, the land registrar
 
@@ -18229,17 +18348,34 @@ and make a new one.
 accord in accordance with regulations to be issued by the Federal
 Council.
 
-584
+Final Title:
+Commencement and Implementing Provisions591
+Chapter One:
+Application of Former and New Law592
+Art. 1
+1 When this Code comes into force, the legal effects of circumstances
+A. General
+provisions
+which occurred previously remain subject to those provisions of
+I. General rule of
+non-retroactive
+federal or cantonal law which were applicable when the circumstances
+effect
+
+occurred.
+
+589
 
 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-585 Inserted by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
-other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
-BBl 2007 5283).
-586 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+590 Amended by No I 1 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
+591 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+592 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
 
 263
 
@@ -18247,36 +18383,23 @@ BBl 2007 5283).
 
 Swiss Civil Code
 
-Final Title:
-Commencement and Implementing Provisions587
-Chapter One:
-Application of Former and New Law588
-Art. 1
-1 On commencement of the Civil Code, the legal effects of circumA. General
-provisions
-stances which occurred previously remain subject to those provisions
-I. General rule of
-non-retroactive
-of federal or cantonal law which were applicable when the circumeffect
-
-stances occurred.
-
 2 Accordingly, the legally binding nature and consequences of acts
 
 which took place before the commencement hereof remain subject to
 the law which was applicable at the time.
 3 However, circumstances occurring after the commencement hereof
 
-are subject to the new law, unless the Code provides otherwise.
+are subject to the new law, unless this Code provides otherwise.
 Art. 2
 II. Retroactive
 effect
 1. Public policy
 and good morals
 
-1 On its commencement, those provisions of the Civil Code specifical-
+1 The provisions of this Code specifically enacted in the interests of
 
-ly enacted in the interests of public policy and good morals are applicable to all circumstances, unless the law provides otherwise.
+public policy and good morals apply when it comes into force to all
+circumstances, unless this Code provides otherwise.
 2 Accordingly, provisions of the previous law which under the new
 
 law are deemed to contravene public policy and good morals cease to
@@ -18285,23 +18408,43 @@ Art. 3
 2. Relationships
 defined by law
 
-On commencement of the Civil Code, legal relationships whose
-content is defined by law irrespective of the will of the parties concerned are subject to the new law, even if previously such relationships were valid.
+When this Code comes into force, legal relationships whose content is
+defined by law irrespective of the will of the parties concerned are
+subject to the new law, even if previously such relationships were
+valid.
 Art. 4
 
 3. Non-vested
 rights
 
-587
-
 The legal effects of circumstances which occurred while the previous
 law was still in force and which enjoy no protection under the new law
 are subject to the latter once it has come into force.
 
-Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-588 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+B. Law of
+persons
+I. Capacity to act
+
+1 Capacity to act shall be assessed in all cases in accordance with the
+
+Art. 5
+provisions of this Code.
+2 However, any person who has the capacity to act under the previous
+
+law when this Code comes into force but who would not have the
+capacity to act under the new law will also be recognised as having the
+capacity to act when this Code comes into force.
+Art. 6
+II. Presumed
+death
+
+1 The declaration of presumed death becomes subject to the new law
+
+when this Code comes into force.
+2 When this Code comes into force, declarations of death or absence
+
+under the previous law have the same effects as a declaration of presumed death under the new law, but the consequences that have occurred under the previous law prior to this Code coming into force,
+such as succession or dissolution of marriage, remain valid.
 
 264
 
@@ -18309,7 +18452,12 @@ Swiss Civil Code
 
 210
 
-Art. 6a589
+3 Proceedings ongoing when the new law comes into force shall be
+
+restarted in accordance with the provisions of this Code, taking account of the time that has elapsed, or, if requested by the parties,
+concluded in accordance with the previous procedure, respecting the
+previous deadlines.
+Art. 6a593
 IIa. Central civil
 register database
 
@@ -18319,14 +18467,13 @@ dure for keeping the civil register to the electronic civil register.
 2 The Confederation assumes the capital investment costs up to an
 
 amount of 5 million francs.
-Art. 6b590
+Art. 6b594
 III. Legal entities 1 Associations of persons and institutions or foundations that had
-1. In
-acquired legal personality under the previous law, retain their persongeneral591
+1. In general595
+acquired legal personality under the previous law, retain their person-
 
 ality under the new law even where they would not acquire legal
 personality under the new law.
-
 2 Existing legal entities that require to be entered in the public register
 
 in accordance with this Code must register within five years of the
@@ -18339,43 +18486,22 @@ in the commercial register when the Amendment of 12 December
 legal entities. They must be entered in the commercial register within
 five years of the Amendment coming into force. The Federal Council
 shall take the special circumstances of religious foundations into
-account when determining the requirements for entry in the commercial register.592
+account when determining the requirements for entry in the commercial register.596
 3 The status of the legal personality of all legal entities is determined
 by the new law as soon as this Code comes into force.
 
-Art. 6c593
-2. Accounting
-and auditors
-
-589
-590
-591
-
-592
-
 593
 
-594
-
-The provisions of the Amendment of 16 December 2005594 relating to
-accounting and auditors apply from first financial year that begins on
-or after the commencement of this Code.
-
 Inserted by No 1 of the Federal Act of 5 Oct. 2001 (Electronic civil register), in force
-since 1 July 2004 (AS 2004 2911 2913; BBl 2001 1639).
-Originally Art. 6a. Previously Art. 7.
-Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
+since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
+594 Originally Art. 6a. Previously Art. 7.
+595 Amended by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
 companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
-Inserted by No I 1 of the Federal Act of 12 Dec. 2014 on the Implementation of the 2012
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
+596 Inserted by No I 1 of the Federal Act of 12 Dec. 2014 on the Implementation of the 2012
 Revision of the Recommendations of the Financial Action Task Force, in force since
 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
-companies and modifications to the law on companies limited by shares, cooperatives, the
-commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791
-4839; BBl 2002 3148, 2004 3969).
-AS 2007 4791; BBl 2002 3148, 2004 3969
 
 265
 
@@ -18383,25 +18509,33 @@ AS 2007 4791; BBl 2002 3148, 2004 3969
 
 Swiss Civil Code
 
-Art. 7595
+Art. 6c597
+2. Accounting
+and auditors
+
+The provisions of the Amendment of 16 December 2005598 relating to
+accounting and auditors apply from first financial year that begins on
+or after the commencement of this Code.
+
 C. Family law
 I. Marriage
 
 1 The new law applies to marriage as soon as the Federal Act of
 
-26 June 1998596 has come into force.
+Art. 7599
+26 June 1998600 has come into force.
 2 Marriages subject to grounds for annulment under the previous law
 
 may, once the new law has come into force, only be annulled under
 the new law. However the period that has lapsed before this date will
 be taken into account in determining time limits.
-Art. 7a597
+Art. 7a601
 Ibis. Divorce
 1. Principle
 
 1 Divorce proceedings are governed by the new law as soon as the
 
-Federal Act of 26 June 1998598 has come into force.
+Federal Act of 26 June 1998602 has come into force.
 2 Divorces that had taken full legal effect under the previous law
 
 remain valid; the new provisions on enforcement apply to periodic
@@ -18411,18 +18545,49 @@ alternative to maintenance or as a maintenance contribution.
 
 with the previous law with the exception of the provisions on children
 and procedural matters.
-Art. 7b599
+Art. 7b603
 2. Pending
 divorce proceedings
 
 1 The new law applies to divorce proceedings that are pending on the
 
-commencement of the Federal Act of 26 June 1998600 and which must
+commencement of the Federal Act of 26 June 1998604 and which must
 be judged by a cantonal authority.
 2 New legal requests that are required due to the change in the appli-
 
 cable law are permitted; uncontested parts of the judgment remain
 binding, unless they are materially so closely connected with the
+597
+
+598
+599
+600
+601
+602
+603
+604
+
+266
+
+Inserted by Annex No 1 of the Federal Act of 16 Dec. 2005 (Law on limited liability
+companies and modifications to the law on companies limited by shares, cooperatives, the
+commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
+AS 2007 4791; BBl 2002 3148, 2004 3969
+Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+AS 1999 1118; BBl 1996 I 1
+Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+AS 1999 1118; BBl 1996 I 1
+Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
+(AS 1999 1118; BBl 1996 I 1).
+AS 1999 1118; BBl 1996 I 1
+
+Swiss Civil Code
+
+210
+
 requests that remain to be judged that it makes sense to reassess the
 entire case
 3 The Federal Supreme Court decides in accordance with the previous
@@ -18430,48 +18595,24 @@ entire case
 law in cases where the contested judgment was issued before the
 commencement of the Federal Act of 26 June 1998; this also applies if
 the case is referred back to the cantonal authority.
-
-595
-596
-597
-598
-599
-600
-
-266
-
-Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-AS 1999 1118; BBl 1996 I 1
-Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-AS 1999 1118; BBl 1996 I 1
-Inserted by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-AS 1999 1118; BBl 1996 I 1
-
-Swiss Civil Code
-
-210
-
-Art. 7c601
+Art. 7c605
 3. Period of
 separation for
 pending divorce
 proceedings
 
 For divorce proceedings that are pending on commencement of the
-Amendment of 19 December 2003602 and must be judged by a cantonal authority, the period of separation under the new law applies.
-Art. 8603
+Amendment of 19 December 2003606 and must be judged by a cantonal authority, the period of separation under the new law applies.
+Art. 8607
 
-Iter. Effects
-the marriage in
+Iter. Effects the
+marriage in
 general
 1. Principle
 
 For the effects of the marriage in general, the new law applies as soon
 as the Federal Act of 5 October 1984 has come into force.
-Art. 8a604
+Art. 8a608
 
 2. Surname
 
@@ -18479,52 +18620,31 @@ A spouse who changed his or her name on marriage before the
 amendment to this Code of 30 September 2011 came into force may
 declare to the civil registrar at any time that he or she wishes to use his
 or her name before marriage again.
-Art. 8b605
+Art. 8b609
 
 3. Citizenship
-
-A Swiss woman who married under the previous law may within one
-year of the new law coming into force declare to the competent authority of her former canton of origin that she wishes to retain the
-citizenship that she held as a single woman.
-Art. 9606
-
-II. Marital
-property law
-applicable to
-marriages
-contracted before
-1 January
-1912607
-
-601
-602
-603
-604
 
 605
 606
 607
+608
 
-The legal effects on marital property of marriages contracted before 1
-January 1912 are governed by the provisions of the Civil Code on the
-application of the previous and new law that came into force on that
-day.
+609
+
+A Swiss woman who married under the previous law may within one
+year of the new law coming into force declare to the competent authority of her former canton of origin that she wishes to retain the
+citizenship that she held as a single woman.
 
 Inserted by No I of the Federal Act of 19 Dec. 2003 (Period of Separation under Divorce
-Law), in force since 1 June 2004 (AS 2004 2161 2162; BBl 2003 3927 5825).
+Law), in force since 1 June 2004 (AS 2004 2161; BBl 2003 3927 5825).
 AS 2004 2161
 Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
+(AS 1999 1118; BBl 1996 I 1).
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984 (AS 1986 122 153 Art. 1;
+BBl 1979 II 1191). Amended by No I of the Federal Act of 30 Sept. 2011 (Name and
+Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191). Amended by No I of the Federal
-Act of 30 Sept. 2011 (Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569;
-BBl 2009 7573 7581).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-For the application of the transitional law, see also the previous provisions of the Sixth
-Title at the end of the Civil Code.
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 
 267
 
@@ -18532,50 +18652,69 @@ Title at the end of the Civil Code.
 
 Swiss Civil Code
 
-Art. 9a608
+Art. 9610
+II. Marital
+property law
+applicable to
+marriages
+contracted before
+1 January
+1912611
+
+The legal effects on marital property of marriages contracted before 1
+January 1912 are governed by the provisions of the Civil Code on the
+application of the previous and new law that came into force on that
+day.
+Art. 9a612
+
 IIbis. Marital
 property law
 applicable to
 marriages
 contracted after
 1 January
-1912609
+1912613
 1. In general
 
 1 The new law applies to marriages that exist when the Federal Act of
-
-2. Change
-from a union of
-property to
-participation in
-acquired
-property
-a. Change to the
-bodies of assets
-
-1 Spouses
 
 5 October 1984 comes into force, unless otherwise provided.
 2 The legal effects on marital property of marriages that were dis-
 
 solved before the Federal Act of 5 October 1984 came into force are
 governed by the previous law.
-Art. 9b610
-who have hitherto been subject to a union of property
+Art. 9b614
+
+2. Change from a 1 Spouses who have hitherto been subject to a union of property
+union of
 regime are now subject to the regulations on participation in acquired
+property to
+participation in
 property in relation to each other and to third parties.
-
-2 The assets of each spouse become his or her own property or acqui-
-
+acquired
+property
+2 The assets of each spouse become his or her own property or acquia. Change to the
 sitions in accordance with the regulations on participation in acquired
+bodies of assets
+
 property; separate property in terms of a marital agreement becomes
 personal assets.
+
 3 The wife reclaims the property she brought into the marriage that
 
 became her husband's property or makes a claim for compensation.
-Art. 9c611
+Art. 9c615
 b. Preferential
 right
+
+610
+611
+612
+613
+614
+615
+
+268
 
 In the event of the husband's bankruptcy and the distraint of his assets,
 the previous provisions on the wife's right to compensation in respect
@@ -18583,6 +18722,23 @@ of property that she has brought into the marriage and which is no
 longer available continue to apply for ten years after the new law
 comes into force.
 
+Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+For the application of the transitional law, see also the previous provisions of the Sixth
+Title at the end of the Civil Code.
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+See the provisions applicable until 31 Dec. 1987 at the end of this text.
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+
+Swiss Civil Code
+
+210
+
+Art. 9d616
 c. Division of
 marital property
 under the new
@@ -18590,7 +18746,6 @@ law
 
 1 After the new law comes into force, the division of marital property
 
-Art. 9d 612
 between the spouses is governed for the entire duration of the previous
 and the new statutory marital property regime by the regulations on
 participation in acquired property, unless the spouses have completed
@@ -18600,33 +18755,11 @@ union of property at the time when the new law comes into force.
 
 notice to the other that the current marital property regime of union of
 property must be dissolved in accordance with the previous law.
-608
-609
-610
-611
-612
-
-268
-
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-See the provisions applicable until 31 Dec. 1987 at the end of this text.
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-
-Swiss Civil Code
-
-210
-
 3 If the marital property regime is dissolved because an action filed
 
 before the new law comes into force is upheld, the division of marital
 property is governed by the previous law.
-Art. 9e613
+Art. 9e617
 3. Retention of
 the union of
 property regime
@@ -18644,7 +18777,7 @@ third party if that third party is or should be aware of it.
 3 The new regulations on the separation of property apply in future to
 
 the spouses' separate property.
-Art. 9f 614
+Art. 9f618
 4. Retention of
 separation of
 property by
@@ -18654,16 +18787,33 @@ or by court order
 In the case of a separation of property established by operation of the
 law or by court order, the spouses are subject to the new provisions on
 the separation of property.
-Art. 10615
+Art. 10619
 
 5. Marital
 agreement
-a. In
-general
+a. In general
 
 1 If the spouses have entered into a marital agreement in accordance
 
 with the Civil Code, this marital agreement continues to apply and
+
+616
+
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+617 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+618 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+619 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+
+269
+
+210
+
+Swiss Civil Code
+
 their entire marital property regime continues to be governed by the
 previous law, subject to the reservation of the provisions of this Title
 on separate property, legal effect on third parties and the contractual
@@ -18676,26 +18826,10 @@ the spouses' separate property.
 union of property regime must not adversely affect the statutory
 inheritance entitlements of children who are not the common issue of
 the spouses or those of the issue of such children.
-
-613
-
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-614 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-615 Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-
-269
-
-210
-
-Swiss Civil Code
-
-Art. 10a616
+Art. 10a620
 b. Legal effect in
-relation to
-third parties
+relation to third
+parties
 
 1 The marital property regime may only be cited in opposition to a
 
@@ -18704,7 +18838,7 @@ third party if that third party is or should be aware of it.
 
 third parties, the provisions on participation in acquired property apply
 from now on in relation to such parties.
-Art. 10b617
+Art. 10b621
 c. Application of
 the new law
 
@@ -18718,18 +18852,33 @@ marital property register office at their domicile.
 
 apply to the total amount of the surplus of both spouses, unless a
 marital property agreement provides otherwise.
-Art. 10c618
+Art. 10c622
 d. Contractual
 separation of
 property
 according to
 previous law
 
+620
+
 If the spouses agreed to a separation of property under the previous
 law, they are subject in future to the new provisions on the separation
 of property.
-Art. 10d 619
 
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+621 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+622 Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 AS 1986 153 Art. 1; BBl 1979 II 1191).
+
+270
+
+Swiss Civil Code
+
+210
+
+Art. 10d623
 e. Marital
 agreements
 concluded with a
@@ -18740,7 +18889,7 @@ force
 Marital agreements concluded before the Federal Act of 5 October
 1984 comes into force but which are intended to take effect only under
 the new law do not require the approval of the child protection authority.
-Art. 10e620
+Art. 10e624
 
 f. Register of
 marital property
@@ -18750,30 +18899,7 @@ marital property
 entries will be made in the register of marital property.
 2 The right to inspect the register continues to apply.
 
-616
-617
-618
-619
-620
-
-270
-
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122 AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-
-Swiss Civil Code
-
-210
-
-Art. 11621
+Art. 11625
 6. Repayment of
 debts in the case
 of separation of
@@ -18785,14 +18911,14 @@ If a separation of assets under the law of marital property in connection with t
 a spouse who is liable to pay debts or the replace property that is due,
 he or she may request additional time to pay; the debt must be secured
 if this is justified by the circumstances.
-Art. 11a622
+Art. 11a626
 
 7. Protection of
 creditors
 
 If the marital property rights change when the Federal Act of 5 October 1984 comes into force, the provisions on the protection the creditors in the event of a change in the marital property regime govern
 liability.
-Art. 12623
+Art. 12627
 
 1 As soon as this Code comes into force, the establishment and effects
 III. The parentchild relationship
@@ -18806,6 +18932,30 @@ surname and the citizenship acquired under previous law are retained.
 new law but who are under guardianship when the new law comes
 into force must be placed under parental authority no later than one
 year after that date unless the contrary was ordered under the provisions on the withdrawal of parental of authority.
+
+623
+624
+625
+626
+627
+
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
+(AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+271
+
+210
+
+Swiss Civil Code
+
 3A
 
 transfer or withdrawal of parental authority officially ordered
@@ -18817,36 +18967,13 @@ force.
 responsibility is assigned to only one parent, the other parent may
 within one year of this Amendment coming into force request the
 competent authority to order joint parental responsibility. Article 298b
-applies mutatis mutandis.624
+applies mutatis mutandis.628
 5 A parent whose parental responsibility is revoked on divorce may
 
 file a request with the competent court only if the divorce was decreed
 less than five years before the Amendment of 21 June 2013 comes
-into force.625
-621
-622
-623
-624
-625
-
-Amended by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Inserted by No I 2 of the Federal Act of 5 Oct. 1984, in force since 1 Jan. 1988
-(AS 1986 122; AS 1986 153 Art. 1; BBl 1979 II 1191).
-Amended by No I 2 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
-since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-
-271
-
-210
-
-Swiss Civil Code
-
-Art. 12a626
+into force.629
+Art. 12a630
 IIIbis. Adoption
 1. Continuation
 of the previous
@@ -18856,7 +18983,7 @@ law
 
 Act of 30 June 1972 on the Amendment of the Swiss Civil Code come
 into force continues to be governed by the law that came into force on
-1 January 1912627; consents validly given in accordance with this law
+1 January 1912631; consents validly given in accordance with this law
 remain effective in every case.
 2 Persons
 
@@ -18864,24 +18991,57 @@ who are not yet 20 years old when the Federal Act of
 7 October 1994 comes into force may still be adopted in accordance
 with the provisions on minority after attaining majority provided the
 application is filed within two years of the Federal Act coming into
-force and of their 20th birthday.628
-Art. 12b629
+force and of their 20th birthday.632
+Art. 12b633
 
 2. Application of
 the new law
+
+628
+629
+630
+631
+
+632
+633
+
+272
 
 1 The adoption of a minor pronounced under the previous law may on
 
 joint application by the adoptive parents and the adoptive child be
 made subject to the new provisions within five years of their coming
 into force.
+
+Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Inserted by No I of the Federal Act of 21 June 2013 (Parental Responsibility), in force
+since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+Inserted by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+Art. 465 Civil Code in the version of 1 Jan. 1912:
+1
+An adoptive child and his or her issue have the same rights of succession in respect of
+the adoptive parents as the issue of their marriage.
+2
+Adoptive parents and their blood relatives have no rights of succession in respect of an
+adoptive child.
+Inserted by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
+(AS 1995 1126; BBl 1993 I 1169).
+Inserted by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+
+Swiss Civil Code
+
+210
+
 2 The attainment of majority by the adoptive child does not render this
 
 application inadmissible.
 3 The new provisions on procedure apply; the consent of the parents is
 
 not required.
-Art. 12c630
+Art. 12c634
 3. Adoption of
 adults or wards
 of court
@@ -18897,37 +19057,7 @@ consent of the parents to the adoption of minors do not apply.
 3 The application must be filed within five years of the new provisions
 
 coming into force.
-
-626
-627
-
-628
-629
-630
-
-272
-
-Inserted by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Art. 465 Civil Code in the version of 1 Jan. 1912:
-1
-An adoptive child and his or her issue have the same rights of succession in respect of
-the adoptive parents as the issue of their marriage.
-2
-Adoptive parents and their blood relatives have no rights of succession in respect of an
-adoptive child.
-Inserted by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-Inserted by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-Inserted by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
-(AS 1972 2819 2829; BBl 1971 I 1200).
-
-Swiss Civil Code
-
-210
-
-Art. 12cbis 631
+Art. 12cbis635
 4. Adoption
 agencies
 
@@ -18941,7 +19071,7 @@ immediately transfer to the federal supervisory authority all the files
 relating to supervision and the licensing procedure that were opened
 within the five years prior to the amendment of Article 269c dated
 22 June 2001 coming into force.
-Art. 12d632
+Art. 12d636
 
 IIIter. Contesting
 a declaration of
@@ -18950,7 +19080,7 @@ legitimacy
 The contesting of a declaration of legitimacy made under the previous
 law is governed by analogy by the provisions of the new laws on the
 contesting of recognition following the parents' marriage.
-Art. 13633
+Art. 13637
 
 IV. Paternity
 actions
@@ -18963,7 +19093,25 @@ accordance with the new law.
 2 The effects until the new law comes into force are determined by the
 
 previous law.
-Art. 13a634
+634
+
+Inserted by No I 3 of the Federal Act of 30 June 1972, in force since 1 April 1973
+(AS 1972 2819; BBl 1971 I 1200).
+635 Inserted by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Convention on
+Adoption and on Measures to Protect Children in International Adoption Cases, in force
+since 1 Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+636 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+637 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+
+273
+
+210
+
+Swiss Civil Code
+
+Art. 13a638
 2. New actions
 
 1 If a pecuniary obligation on the father's part is established by court
@@ -18975,26 +19123,7 @@ force, the child may within two years bring an action under the provisions of th
 
 likely to be the father than another person, the right to claim future
 maintenance lapses.
-
-631
-
-Inserted by Annex No. 2 of the Federal Act of 22 June 2001 on the Hague Convention on
-Adoption and on Measures to Protect Children in International Adoption Cases, in force
-since 1 Jan. 2003 (SR 211.221.31).
-632 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-633 Amended by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-634 Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
-(AS 1977 237 264; BBl 1974 II 1).
-
-273
-
-210
-
-Swiss Civil Code
-
-Art. 13b635
+Art. 13b639
 IVbis. Time limit
 for the declaration and the
 contesting of the
@@ -19005,12 +19134,12 @@ Any person who attains majority due to the Federal Act of 7 October
 1994 coming into force may in any case file an action within one year
 to declare or contest the parent-child relationship.
 
-Art. 13c636
+Art. 13c640
 IVter. Maintenance contributions
 
 Maintenance contributions that were fixed for the period before majority is attained before the Federal Act of 7 October 1994 came into
 force remain due until the person concerned has reached the age of 20.
-Art. 13d637
+Art. 13d641
 
 IVquater. Name of
 the child
@@ -19030,14 +19159,32 @@ may be made within one year of the new law coming into force.
 3 In accordance with Article 270b, this shall be subject to the child's
 consent.
 
-Art. 14638
+638
+
+Inserted by No I 1 of the Federal Act of 25 June 1976, in force since 1 Jan. 1978
+(AS 1977 237; BBl 1974 II 1).
+639 Inserted by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
+(AS 1995 1126; BBl 1993 I 1169).
+640 Inserted by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
+(AS 1995 1126; BBl 1993 I 1169).
+641 Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
+since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+274
+
+Swiss Civil Code
+
+210
+
+Art. 14642
 V. Adult
 protection
 1. Existing
 measures
 
-The new law governs adult protection as soon as the Amendment of
-19 December 2008639 comes into force.
+1 The new law governs adult protection as soon as the Amendment of
+
+19 December 2008643 comes into force.
 2 Persons who have been made wards of court under the previous law
 
 shall be made subject to a general deputyship under the new law. The
@@ -19045,28 +19192,6 @@ adult protection authority shall adapt to the new law as soon as possible. Unles
 parental responsibility, parents are exempt from the obligation to
 prepare an inventory, report and file accounts regularly and to obtain
 consent for certain transactions.
-635
-636
-637
-638
-639
-
-274
-
-Inserted by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-Inserted by No I of the Federal Act of 7 Oct. 1994, in force since 1 Jan. 1996
-(AS 1995 1126 1131; BBl 1993 I 1169).
-Inserted by No I of the Federal Act of 30 Sept. 2011 (Name and Citizenship), in force
-since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-AS 2011 725
-
-Swiss Civil Code
-
-210
-
 3 Other measures ordered under the previous law cease to apply three
 
 years after the Amendment of 19 December 2008 comes into force
@@ -19074,20 +19199,20 @@ unless the adult protection authority transforms them into a measure
 under the new law.
 4 Where a doctor based on Article 397b paragraph 2 in its version of 1
 
-January 1981640 ordered the care-related detention of a mentally ill
+January 1981644 ordered the care-related detention of a mentally ill
 person, this measure shall continue to apply. The relevant institution
 shall notify the adult protection authority six months at the latest after
 the new law comes into force whether it regarded the requirements for
 hospitalisation to be met. The adult protection authority shall carry out
 the required enquiries in accordance with the provisions on regular
 review and if applicable confirm the hospitalisation decision.
-Art. 14a641
+Art. 14a645
 2. Pending
 proceedings
 
 1 Pending proceedings shall be continued by the new competent au-
 
-thority after the Amendment of 19 December 2008642 comes into
+thority after the Amendment of 19 December 2008646 comes into
 force.
 2 The new procedural law applies.
 3 The authority shall decide whether and to what extent the previous
@@ -19099,12 +19224,34 @@ law
 I. Heirs and
 succession
 
+642
+643
+644
+645
+
+646
+
 1 The
 
 succession rights and the related and inseparable effects on
 marital property under cantonal law of the death of a father, a mother
 or a spouse are determined, provided the deceased dies before this
 Code comes into force, by the previous law.
+
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+AS 2011 725
+AS 1980 31
+Inserted by No II of the Federal Act of 6 Oct. 1978 (AS 1980 31; BBl 1977 III 1).
+Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+AS 2011 725
+
+275
+
+210
+
+Swiss Civil Code
 
 2 The foregoing applies both to heirs and to succession.
 
@@ -19123,21 +19270,6 @@ testamentary capacity under its provisions.
 
 defect if it complies with the provisions on form that applied when it
 was made or at the time of death.
-640
-641
-
-AS 1980 31
-Inserted by No II of the Federal Act of 6 Oct. 1978 (AS 1980 31; BBl 1977 III 1).
-Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
-Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-642 AS 2011 725
-
-275
-
-210
-
-Swiss Civil Code
-
 3 The
 
 contesting of a disposition on the grounds that the testator
@@ -19183,15 +19315,22 @@ Art. 19
 III. Adverse
 possession
 
+276
+
 1 Adverse possession is governed by the new law after this Code
 
 comes into force.
+
+Swiss Civil Code
+
+210
+
 2 If however adverse possession recognised under the new law has
 
 begun under the previous law, the time that elapsed before this Code
 comes into force is taken into account in the calculating the period of
 adverse possession.
-Art. 20643
+Art. 20647
 IV. Special
 rights of
 ownership
@@ -19199,23 +19338,12 @@ ownership
 another person's
 land
 
-643
-
-276
-
 1 Existing rights of ownership in relation to trees on another person's
 
 land continue to be recognised under cantonal law.
 2 The cantons shall have the power to limit or revoke these conditions.
 
-Amended by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-
-Swiss Civil Code
-
-210
-
-Art. 20bis 644
+Art. 20bis 648
 2. Condominium
 a. Original
 
@@ -19227,7 +19355,7 @@ b. Converted
 
 1 The
 
-Art. 20ter 645
+Art. 20ter 649
 cantons may also make condominium recorded in the land
 register in forms that accord with the law that came into force on 1
 January 1912 subject to the new regulations on condominium.
@@ -19235,7 +19363,7 @@ January 1912 subject to the new regulations on condominium.
 2 The new law becomes effective when the corresponding amendment
 
 is made to the entries in the land register.
-Art. 20quater 646
+Art. 20quater 650
 c. Correction of
 the land registers
 
@@ -19253,27 +19381,17 @@ valid following the introduction of the land register even if not registered, bu
 acting in good faith.
 2 Obligations ancillary to easements that were established before the
 
-amendment of 11 December 2009647 came into force and which are
-based solely on land register supporting documents may continue to
-be cited in opposition to third parties who rely on the land register in
-good faith.648
-
-644
-645
-646
+amendment of 11 December 2009651 came into force and which are
 647
-648
 
-Inserted by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-Inserted by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-Inserted by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
-AS 2011 4637
-Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
-other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
-BBl 2007 5283).
+Amended by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+648 Inserted by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+649 Inserted by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
+650 Inserted by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
+(AS 1964 993; BBl 1962 II 1461).
 
 277
 
@@ -19281,6 +19399,9 @@ BBl 2007 5283).
 
 Swiss Civil Code
 
+based solely on land register supporting documents may continue to
+be cited in opposition to third parties who rely on the land register in
+good faith.652
 Art. 22
 1 Documents of title existing when this Code comes into force remain
 VI. Charges on
@@ -19303,8 +19424,8 @@ ty may only be created in the forms recognised herein.
 
 forms for their creation remain valid.
 Art. 24
-3. Repayment
-of securities
+3. Repayment of
+securities
 
 1 The repayment and modification the title, release from liability under
 
@@ -19333,10 +19454,25 @@ immovable
 property
 a. In general
 
+651
+652
+
+278
+
 1 The rights and obligations of the creditor and of the debtor in rela-
 
 tion to the contractual effect of charges existing when this Code comes
 into force are governed by the previous law.
+
+AS 2011 4637
+Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
+BBl 2007 5283).
+
+Swiss Civil Code
+
+210
+
 2 In relation to effects that arise by operation of the law which cannot
 
 be modified contractually, the new law also applies to existing charges.
@@ -19347,30 +19483,24 @@ Art. 27
 b. Rights to
 security
 
-278
-
 The rights of the charge creditor during the existing legal relationship,
 such as rights to security, and the rights of the debtor are governed by
-
-Swiss Civil Code
-
-210
-
 the new law in relation to all charges from the time at which this Code
 comes into force.
 Art. 28
+
 c. Termination,
 transfer
 
 For charges existing when this Code comes into force, the termination
 of the secured debts and the transfer the document of title are governed by the previous law, subject to the reservation of the mandatory
 provisions of the new law.
-Art. 29
 
 6. Ranking
 
 1 Until the introduction of the land register, the ranking of charges is
 
+Art. 29
 governed by the previous law.
 2 Following the introduction of the land register, the ranking of credi-
 
@@ -19385,30 +19515,17 @@ claim a vacant position or an advancement in ranking, the new law
 applies on the introduction of the land register and in every case from
 five years after this Code comes into force, subject to the reservation
 of creditors' existing special claims.
-2 The cantons may enact further transitional provisions.649
+2 The cantons may enact further transitional provisions.653
 
-Art. 31 and 32650
+Art. 31 and 32654
 8. …
 
-Art. 32
-b. Continuation
-of the previous
-law
-
-1 The regulations under the previous law on the limit to encumbrances
-
-remain in force for the creation of mortgage certificates, unless the
-cantons enact new provisions thereon.
-2 In addition, they continue apply until their repeal by the cantons for
-
-the creation of contractually agreed mortgages on rural land.
-
-649
+653
 
 Amended by No II 21 of the Federal Act of 15 Dec. 1989 on the Approval of Cantonal
-Legislation by the Confederation, in force since 1 Feb. 1991
-(AS 1991 362 369; BBl 1988 II 1333).
-650 Repealed by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+Legislation by the Confederation, in force since 1 Feb. 1991 (AS 1991 362;
+BBl 1988 II 1333).
+654 Repealed by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -19432,9 +19549,9 @@ the new law.
 2 If this occurs, the provisions of this Code also apply to such cantonal
 
 charges from the date on which the Code comes into force.
-3 …651
+3 …655
 
-Art. 33a652
+Art. 33a656
 10. Continued
 application of
 previous law to
@@ -19451,7 +19568,7 @@ cates created under federal law or earlier law into forms of charge
 under the current law. Conversion may also involve the introduction
 of personal liability for the owner of the mortgaged property for minor
 sums.
-Art. 33b653
+Art. 33b657
 11. Conversion
 the form of the
 mortgage
@@ -19459,7 +19576,7 @@ certificate
 
 The landowner and the mortgage certificate creditors may jointly
 request in writing that a mortgage certificate on paper recorded before
-the amendment of 11 December 2009654 comes into force be converted into a register mortgage certificate.
+the amendment of 11 December 2009658 comes into force be converted into a register mortgage certificate.
 
 VII. Charges on
 chattels
@@ -19477,17 +19594,17 @@ to run if the debt is due for payment from the date on which the new
 law comes into force and in other cases from the date on which it
 becomes due for payment or when termination is permitted.
 
-651
+655
 
 Repealed by No II 21 of the Federal Act of 15 Dec. 1989 on the Approval of Cantonal
 Legislation by the Confederation (AS 1991 362; BBl 1988 II 1333).
-652 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+656 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-653 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+657 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-654 AS 2011 4637
+658 AS 2011 4637
 
 280
 
@@ -19534,10 +19651,10 @@ register
 
 Art. 38
 plan for the introduction of the land register. It may delegate this
-responsibility to the competent department or office.655
-2 …656
+responsibility to the competent department or office.659
+2 …660
 
-Art. 39657
+Art. 39661
 2. Official
 cadastral survey
 a. …
@@ -19550,14 +19667,14 @@ land register
 
 the land register.
 
-655
+659
 
 Amended by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, in force
-since 1 July 2008 (SR 510.62).
-656 Repealed by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, with
-effect from 1 July 2008 (SR 510.62).
-657 Repealed by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, with
-effect from 1 July 2008 (SR 510.62)
+since 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+660 Repealed by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, with
+effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+661 Repealed by Annex No II of the Federal Act of 5 Oct. 2007 on Geoinformation, with
+effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817)
 
 281
 
@@ -19572,26 +19689,21 @@ are available.
 Art. 41
 c. Time schedule
 
-1 …658
+1 …662
 2 The
 
 surveying and the introduction of the land register may be
 carried out successively for the individual districts of a canton.
-Art. 42659
+Art. 42663
 
 Art. 43
-3. Registration
-of rights in rem
-a. Procedure
-
-1 On the introduction of the land register, rights in rem that already
-
+3. Registration of 1 On the introduction of the land register, rights in rem that already
+rights in rem
 exist shall be recorded in the register.
-2 For
+a. Procedure
+2 For this purpose, an announcement must be made to the public
 
-this purpose, an announcement must be made to the public
 requesting them to give notice of and register these rights.
-
 3 Rights in rem registered under the previous law in public books
 
 shall, provided they may be created under the new law, be entered ex
@@ -19610,19 +19722,19 @@ have all rights in rem that are not recorded in the land register declared
 invalid after a specific date subject to prior notice.
 3 Unregistered public law real burdens and statutory charges under
 
-cantonal law created before the amendment of 11 December 2009660
+cantonal law created before the amendment of 11 December 2009664
 comes into force may for a period of ten years from the date on which
 the amendment comes into force be cited in opposition to third parties
-who rely on the land register in good faith.661
+who rely on the land register in good faith.665
 
-658
+662
 
 Repealed by Annex No II of the Federal Act of 5 October 2007 on Geoinformation, with
-effect from 1 July 2008 (SR 510.62).
-659 Repealed by Annex No II of the Federal Act of 5 October 2007 on Geoinformation, with
-effect from 1 July 2008 (SR 510.62).
-660 AS 2011 4637
-661 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+663 Repealed by Annex No II of the Federal Act of 5 October 2007 on Geoinformation, with
+effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+664 AS 2011 4637
+665 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -19632,7 +19744,7 @@ Swiss Civil Code
 
 210
 
-Art. 45662
+Art. 45666
 4. Abolished
 rights
 
@@ -19685,10 +19797,10 @@ another equivalent institution established, these procedures do not
 have the same effect as being recorded in the land register in relation
 to third parties relying thereon in good faith.
 
-662
+666
 
 Amended by No IV of the Federal Act of 19 Dec. 1963, in force since 1 Jan. 1965
-(AS 1964 993 1005; BBl 1962 II 1461).
+(AS 1964 993; BBl 1962 II 1461).
 
 283
 
@@ -19739,26 +19851,27 @@ cantons
 1 The cantons shall enact the provisions required to supplement the
 
 Civil Code, including in particular those governing the competent
-authorities and the establishment of civil registries, guardianship
+authorities667 and the establishment of civil registries, guardianship
 authorities and land registries.
 2 The cantons shall enact any such supplementary provisions as are
 
 required to implement the Civil Code and may do so provisionally in
-the form of ordinances.663
-3 Cantonal provisions on register law require federal approval.664
+the form of ordinances.668
+3 Cantonal provisions on register law require federal approval.669
 4 Notice of cantonal provisions on other matters must be given to the
 
-Federal Office of Justice.665
+Federal Office of Justice.670
+667
+668
 
-663
-
+Presently the Adult protection authority (see Art. 440).
 Amended by No II 21 of the Federal Act of 15 Dec. 1989 on Approval of Cantonal
-Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362 369; BBl 1988 II
-1333).
-664 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
+Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362;
+BBl 1988 II 1333).
+669 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-665 Inserted by No II 21 of the Federal Act of 15 Dec. 1989 on Approval of Cantonal Decrees
-by the Confederation, in force since 1 Feb. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+670 Inserted by No II 21 of the Federal Act of 15 Dec. 1989 on Approval of Cantonal Decrees
+by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
 Amended by No I 2 of the Federal Act of 19 Dec. 2008 (Adult Protection Law, Law of
 Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
 
@@ -19793,12 +19906,12 @@ created.
 
 an administrative authority, the cantons may designate either as the
 competent authority.
-3 Unless the Civil Procedure Code of 19 December 2008666 applies,
-the cantons regulate proceedings.667
+3 Unless the Civil Procedure Code of 19 December 2008671 applies,
+the cantons regulate proceedings.672
 
 Art. 55
 D. Public deeds
-I. In general668
+I. In general673
 
 1 The cantons shall regulate the manner in which public deeds are
 
@@ -19806,7 +19919,7 @@ drawn up on their territory.
 2 They enact provisions for the drawing up of public deeds in foreign
 
 languages.
-Art. 55a669
+Art. 55a674
 II. Electronic
 copies and
 legalisations
@@ -19823,16 +19936,16 @@ original documents on paper and that the signatures are genuine.
 3 The authenticating official must use a qualified electronic signature
 based on a qualified certificate from a recognised provider of certifica-
 
-666
-667
+671
+672
 
 SR 272
 Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since
 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-668 Amended by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
+673 Amended by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates
 and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
-669 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
+674 Inserted by No I 2 of the Federal Act of 11 Dec. 2009 (Register Mortgage Certificates and
 other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637;
 BBl 2007 5283).
 
@@ -19843,12 +19956,12 @@ BBl 2007 5283).
 Swiss Civil Code
 
 tion services in accordance with the Federal Act of 19 December
-2003670 on Electronic Signatures.
+2003675 on Electronic Signatures.
 4 The Federal Council shall issue implementing provisions that guar-
 
 antee the interoperability of computer systems and the integrity,
 authenticity and security of the data.
-Art. 56671
+Art. 56676
 E. Allocation of
 water rights
 
@@ -19858,37 +19971,39 @@ Rights to public waters may be recorded in the land register as distinct
 and permanent rights, provided they have been granted for at least 30
 years or indefinitely and are not allocated to a dominant property in
 the form of an easement.
-Art. 57672
-Art. 58673
+Art. 57677
 
+F.–H. …
+
+Art. 58678
 J. Debt collection and
 bankruptcy
 
-When this Code comes into force, the Federal Act of 11 April 1889674
+When this Code comes into force, the Federal Act of 11 April 1889679
 on Debt Collection and Bankruptcy is amended as follows:
-…675
-Art. 59676
+…680
+Art. 59681
 
 K. Application
 of Swiss and
 foreign law
 
-1 The Federal Act of 25 June 1891677 on the Civil Law Status of
+1 The Federal Act of 25 June 1891682 on the Civil Law Status of
 Immigrants and Temporary Residents remains in force in respect of
 the legal status of Swiss nationals abroad and of foreigners in Switzerland and insofar as different laws apply in the cantons.
-2 …678
+2 …683
 
-670
-671
-672
-673
-
-674
 675
 676
-
 677
 678
+
+679
+680
+681
+
+682
+683
 
 286
 
@@ -19896,7 +20011,7 @@ SR 943.03
 See current Art. 59 of the Federal Act of 22 Dec. 1916 on Exploitation of Water
 Resources (SR 721.80).
 Repealed by Art. 53 para. 1 item b of the Federal Act of 8 Nov. 1934 on Banks and
-Savings Banks (SR 952.0).
+Savings Banks (AS 51 117; BS 10 337; BBl 1934 I 171).
 Last four articles renumbered owing to revocation of the original Art. 58 and 59, in
 accordance with No I of the Code of Obligations transitional provisions, in force since
 1 Jan. 1912 (SR 220).
@@ -19919,28 +20034,29 @@ Swiss Civil Code
 1891:
 Art. 7a–7i
 …
-Art. 60679
+Art. 60684
 L. Repeal of
 federal civil law
 
 1 When this Code comes into force, any provisions of federal civil law
 
 which contradict it are repealed.
-2 In particular, the following are repealed:
+2 In particular, the following are repealed: the Federal Act of 24 De-
 
-the Federal Act of 24 December 1874680 on the Determination and
-Documentation of Civil Status and Marriage; the Federal Act of 22
-June 1881681 on Personal Capacity to Act; the Federal Act of 14 June
-1881682 on the Code of Obligations.
+cember 1874685 on the Determination and Documentation of Civil
+Status and Marriage; the Federal Act of 22 June 1881686 on Personal
+Capacity to Act; the Federal Act of 14 June 1881687 on the Code of
+Obligations.
 3 The
 
 special acts concerning the railways, steamships, the post,
 telegraph and telephone services, the seizure and compulsory liquidation of railways, the laws relating to factory employment and liability
 arising from the operation of factories and other enterprises, and all
 federal laws on matters governed by the Code of Obligations which
-have been enacted to supplement the Federal Act of 14 June 1881683
-on the Code of Obligations, remain in force.
-Art. 61684
+have been enacted to supplement the Federal Act of 14 June 1881 on
+the Code of Obligations, remain in force.
+Art. 61688
+
 M. Final
 Provision
 
@@ -19949,28 +20065,41 @@ Provision
 
 authorised to declare individual provisions effective at an earlier date.
 
-679
-680
-681
-682
-683
 684
+685
+686
+687
+688
 
-Amended by No I of the Code of Obligations transitional provisions, in force since 1 Jan.
-1912 (SR 220).
+Amended by No I of the Code of Obligations transitional provisions, in force since
+1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725; 1911 I 845).
 [AS 1 506]
 [AS 5 556]
-[AS 5 635, 11 490; CCFL 2 784 Art. 103 (1)]
-[AS 5 635, 11 490; CCFL 2 784 Art. 103 (1)]
+[AS 5 635, 11 490; CCFL 2 784 Art. 103 para. 1]
 Last four articles renumbered owing to revocation of the original Art. 58 and 59, in
 accordance with No I of the Code of Obligations transitional provisions, in force since
-1 Jan. 1912 (SR 220).
+1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725; 1911 I 845).
 
 287
 
 210
 
 Swiss Civil Code
+
+Text of the Previous Provisions689 of Title Six
+Title Six: Marital Property Law
+
+689
+
+288
+
+BS 2 3. These provisions apply as transitional law insofar as provided by Art. 9a ff. Final
+Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated
+into English
+
+Swiss Civil Code
+
+210
 
 Table of Contents
 Introduction
@@ -19993,6 +20122,7 @@ D. General provisions of the Code of Obligations
 E. Rules of evidence
 I. Burden of proof
 II. Proof by public document
+Repealed
 
 Art. 5
 Art. 6
@@ -20022,7 +20152,6 @@ act. Principle
 b. Consent of the legal representative
 c. Absence of consent
 4. Strictly personal rights
-288
 
 Art. 11
 Art. 12
@@ -20036,6 +20165,9 @@ Art. 19
 Art. 19a
 Art. 19b
 Art. 19c
+289
+
+210
 
 Swiss Civil Code
 
@@ -20051,7 +20183,6 @@ b. Change of domicile, temporary residence
 c. Domicile of minors
 d. Persons in institutions
 
-210
 Art. 19d
 Art. 20
 Art. 21
@@ -20100,14 +20231,12 @@ II. Proof
 a. In general
 b. Presumption of death
 
+290
+
 Art. 31
 Art. 32
 Art. 33
 Art. 34
-
-289
-
-210
 
 Swiss Civil Code
 
@@ -20116,6 +20245,8 @@ III. Declaration of presumed death
 2. Procedure
 3. Failure of application
 4. Effect
+
+210
 
 Art. 35
 Art. 36
@@ -20173,7 +20304,6 @@ D. Seat
 E. Dissolution
 I. Application of assets
 II. Liquidation
-290
 
 Art. 52
 Art. 53
@@ -20183,12 +20313,13 @@ Art. 55
 Art. 56
 Art. 57
 Art. 58
+291
+
+210
 
 Swiss Civil Code
 
 F. Reservation of public law and company law
-
-210
 
 Art. 59
 
@@ -20260,17 +20391,16 @@ Art. 79
 Chapter Three: Foundations
 A. Formation
 I. In general
+292
 
 Art. 80
-291
-
-210
 
 Swiss Civil Code
 
 II. Form of establishment
 III. Challenge
 
+210
 Art. 81
 Art. 82
 
@@ -20337,13 +20467,13 @@ Title Three: Marriage
 Chapter One: Engagement
 A. Betrothal
 
-292
-
 Art. 90
 
-Swiss Civil Code
+293
 
 210
+
+Swiss Civil Code
 
 B. Ending the engagement
 I. Gifts
@@ -20416,15 +20546,14 @@ Chapter One: Requirements for Divorce
 A. Divorce by joint request
 I. Comprehensive agreement
 II. Partial agreement
+294
 
 Art. 111
 Art. 112
-293
-
-210
 
 Swiss Civil Code
 
+210
 Art. 113
 
 B. Divorce at the petition of one spouse
@@ -20492,9 +20621,11 @@ Art. 150–158
 
 Title Five: General Effects of Marriage
 A. Marital union; rights and duties of spouses
-294
 
 Art. 159
+295
+
+210
 
 Swiss Civil Code
 
@@ -20526,8 +20657,6 @@ b. Arrangements for living apart
 4. Directions to debtors
 5. Restriction of power to dispose of assets
 6. Change of circumstances
-
-210
 
 Art. 160
 Art. 161
@@ -20561,16 +20690,16 @@ I. Choice of regime
 II. Capacity to enter into an agreement
 III. Form of the agreement
 
+296
+
 Art. 181
 Art. 182
 Art. 183
 Art. 184
 
-295
+Swiss Civil Code
 
 210
-
-Swiss Civil Code
 
 C. Extraordinary property regime
 I. At the request of one spouse
@@ -20627,8 +20756,6 @@ III. Calculating the surplus for each spouse
 1. Separation of acquired property and individual property
 2. Additions
 
-296
-
 Art. 196
 Art. 197
 Art. 198
@@ -20643,6 +20770,10 @@ Art. 205
 Art. 206
 Art. 207
 Art. 208
+
+297
+
+210
 
 Swiss Civil Code
 
@@ -20667,8 +20798,6 @@ increased value
 1. Deferred payment
 2. Home and household effects
 3. Claims against third parties
-
-210
 
 Art. 209
 Art. 210
@@ -20710,20 +20839,19 @@ I. Common property
 purposes
 4. Renunciation and acceptance of inheritances
 5. Liability and management costs
+298
 
 Art. 227
 Art. 228
 Art. 229
 Art. 230
 Art. 231
-297
-
-210
 
 Swiss Civil Code
 
 II. Individual property
 
+210
 Art. 232
 
 C. Liability toward third parties
@@ -20793,7 +20921,9 @@ Art. 252
 Art. 253
 Art. 254
 
-298
+299
+
+210
 
 Swiss Civil Code
 
@@ -20810,8 +20940,6 @@ III. Time limits
 C. Conflict of presumptions
 D. Challenge by the parents
 E. Marriage of the parents
-
-210
 
 Art. 255
 Art. 256
@@ -20860,6 +20988,7 @@ a. Requirements
 b. Decision
 
 B. Adoption of an adult
+300
 
 Art. 264
 Art. 264a
@@ -20871,11 +21000,10 @@ Art. 265c
 Art. 265d
 
 Art. 266
-299
-
-210
 
 Swiss Civil Code
+
+210
 
 C. Effect
 I. In general
@@ -20941,7 +21069,6 @@ B. Duration
 C. Married parents
 D. Court action
 I. Right to sue
-300
 
 Art. 273
 Art. 274
@@ -20953,6 +21080,9 @@ Art. 276
 Art. 277
 Art. 278
 Art. 279
+301
+
+210
 
 Swiss Civil Code
 
@@ -20960,7 +21090,6 @@ II. and III. …
 IV. Amount of child maintenance contribution
 V. Change of circumstances
 
-210
 Art. 280–284
 Art. 285
 Art. 286
@@ -21027,6 +21156,8 @@ V. Representation
 a. In general
 b. Child’s legal status
 
+302
+
 Art. 301
 Art. 301a
 Art. 302
@@ -21035,14 +21166,11 @@ Art. 303
 Art. 304
 Art. 305
 
-301
-
-210
-
 Swiss Civil Code
 
 2. Within the family community
 
+210
 Art. 306
 
 C. Child protection
@@ -21110,10 +21238,12 @@ F. End of asset management
 I. Return of property
 II. Liability
 
-302
-
 Art. 326
 Art. 327
+
+303
+
+210
 
 Swiss Civil Code
 
@@ -21122,8 +21252,6 @@ A. Principle
 B. Legal status
 I. Of the child
 II. Of the guardian
-
-210
 
 Art. 327a
 Art. 327b
@@ -21161,6 +21289,7 @@ IV. Dissolution
 2. Notice, insolvency, marriage
 3. Death of a co-owner
 4. Division
+304
 
 Art. 328
 Art. 329
@@ -21184,7 +21313,6 @@ Art. 343
 Art. 344
 Art. 345
 Art. 346
-303
 
 210
 
@@ -21247,10 +21375,12 @@ Registered Partner
 A. Requirements for and extent of the right to act as
 representative
 B. Exercise of the right to act as representative
-304
 
 Art. 374
 Art. 375
+305
+
+210
 
 Swiss Civil Code
 
@@ -21266,8 +21396,6 @@ Sub-Section Three: Stays in Residential or Care
 Institutions
 A. Care agreement
 B. Restriction of freedom of movement
-
-210
 
 Art. 376
 
@@ -21314,6 +21442,7 @@ II. Asset management
 
 C. Advisory deputyship
 D. Combination of deputyships
+306
 
 Art. 390
 Art. 391
@@ -21324,13 +21453,12 @@ Art. 395
 
 Art. 396
 Art. 397
-305
-
-210
 
 Swiss Civil Code
 
 E. General deputyship
+
+210
 
 Art. 398
 
@@ -21399,7 +21527,9 @@ Sub-Section Eight: Special Provisions for Family
 Members
 Art. 420
 
-306
+307
+
+210
 
 Swiss Civil Code
 
@@ -21411,8 +21541,6 @@ II. Other cases
 
 C. Continuation of transactions
 D. Final report and final accounts
-
-210
 
 Art. 421
 Art. 422
@@ -21475,11 +21603,9 @@ Art. 442
 Section Two: Procedure
 Sub-section One: Before the Adult Protection Authority
 A. Notification rights and obligations
+308
 
 Art. 443
-307
-
-210
 
 Swiss Civil Code
 
@@ -21488,9 +21614,17 @@ C. Precautionary measures
 D. Procedural principles
 E. Hearing
 
-308
+210
 
 Art. 444
 Art. 445
 Art. 446
 Art. 447
+
+309
+
+210
+
+310
+
+Swiss Civil Code
