@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/981/versions/2634/show_as_json"
+version: "2016-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/981/versions/2774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10817"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Get
 
 (Gastgewerbeverordnung, GaV)
 
-vom 30.01.1998 (Stand 01.01.2014)
+vom 30.01.1998 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,11 +25,15 @@ auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-# 1 Zuständigkeit
+# 1 Allgemeine Bestimmungen \*
 
-###### § 1 Luzerner Polizei[^2]
+###### § 1 Zuständigkeit der Luzerner Polizei[^2] \*
 
 <sup>1</sup> Die Luzerner Polizei ist Bewilligungsinstanz im Sinn des Gesetzes und vollzieht das Gesetz, soweit nicht Aufgaben einer andern Instanz zugewiesen sind.
+
+###### § 1a \* Ausnahmen für Kleinstanlässe
+
+<sup>1</sup> Das Gesetz findet keine Anwendung auf den Verkauf von kalten Speisen und alkoholfreien Getränken durch Vereine und andere gemeinnützige Organisationen, wenn keine Konsumationsplätze angeboten werden und der Anlass nicht länger als vier Stunden dauert.
 
 # 2 Nachweis gastgewerblicher Kenntnisse und staatliche Prüfung
 
@@ -276,6 +280,9 @@ K 1998 348 | G 1998 45
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 30.01.1998 | 15.02.1998 | Erstfassung | K 1998 348 \| G 1998 45 |
+| Titel 1 | 16.02.2016 | 01.04.2016 | geändert | G 2016 7 |
+| § 1 | 16.02.2016 | 01.04.2016 | Titel geändert | G 2016 7 |
+| § 1a | 16.02.2016 | 01.04.2016 | eingefügt | G 2016 7 |
 | § 4 Abs. 1 | 16.12.2003 | 01.01.2004 | geändert | G 2003 464 |
 | § 13 Abs. 2 | 29.10.2013 | 01.01.2014 | geändert | G 2013 523 |
 | § 14 Abs. 2 | 04.06.2013 | 01.07.2013 | geändert | G 2013 273 |
@@ -306,6 +313,9 @@ K 1998 348 | G 1998 45
 | 04.06.2013 | 01.07.2013 | § 14 Abs. 2 | geändert | G 2013 273 |
 | 04.06.2013 | 01.07.2013 | § 22a | eingefügt | G 2013 273 |
 | 29.10.2013 | 01.01.2014 | § 13 Abs. 2 | geändert | G 2013 523 |
+| 16.02.2016 | 01.04.2016 | Titel 1 | geändert | G 2016 7 |
+| 16.02.2016 | 01.04.2016 | § 1 | Titel geändert | G 2016 7 |
+| 16.02.2016 | 01.04.2016 | § 1a | eingefügt | G 2016 7 |
 
 [^1]: SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1, 3, 19, 25 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
