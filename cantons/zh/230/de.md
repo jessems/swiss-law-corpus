@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/123104/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/123111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 1
 
@@ -116,7 +116,7 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9 e und 10 b Schlusstitel ZGB20).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates28.
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 3
 
@@ -172,8 +172,7 @@ EG ZGB
 16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB20),
 17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR23).
 § 45.65 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG2).
-§ 45 a.53
-§ 46.53
+§§ 45 a und 46.53
 
 F. Öffentliche Bekanntmachungen52
 § 47. 1 Die durch das Zivilgesetzbuch vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Auskündigungen erfolgen durch Aufnahme in das kantonale Amtsblatt. Die Behörde, die
@@ -192,7 +191,7 @@ Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 5
 
@@ -260,7 +259,7 @@ PartG22).59
 § 70.74
 § 71.53
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 7
 
@@ -328,7 +327,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 9
 
@@ -395,7 +394,7 @@ der Einsprachen einzelner Erben anordnen.
 § 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 11
 
@@ -469,7 +468,7 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 13
 
@@ -541,7 +540,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 15
 
@@ -607,7 +606,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 17
 
@@ -676,7 +675,7 @@ und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Priva
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
 a.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 19
 
@@ -754,7 +753,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 21
 
@@ -819,7 +818,7 @@ Beurkundung herstellen (Art. 948 ZGB20).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 23
 
@@ -882,7 +881,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 25
 
@@ -907,6 +906,7 @@ A. Öffentliche Beurkundung
 § 236. Die öffentliche Beurkundung von Willenserklärungen und
 die Errichtung öffentlicher Urkunden über Tatbestände und Vorgänge
 sowie über rechtliche Verhältnisse erfolgen durch den Notar.
+§ 236 a.77 Wer eine öffentliche Urkunde errichtet, darf davon elektronische Ausfertigungen erstellen.
 § 237. 1 Für die öffentliche Beurkundung ist jeder Notar des Kantons zuständig.
 2 Für die Beurkundung von Rechtsgeschäften über dingliche oder
 vormerkbare persönliche Rechte an Grundstücken ist nur der Notar
@@ -919,7 +919,6 @@ Tatsachen und für die Beobachtung der vorgeschriebenen Formen verantwortlich.
 Notar die Identität und gegebenenfalls die Vertretungsbefugnis der
 mitwirkenden Personen, ihre Urteilsfähigkeit und soweit erforderlich
 ihre Handlungsfähigkeit.
-
 26
 
 EG ZGB
@@ -959,7 +958,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 27
 
@@ -1007,6 +1006,9 @@ sei.
 § 250. Die Sicherung des Datums einer Privaturkunde erfolgt
 durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung,
 wann und durch wen die Urkunde vorgelegt wurde.
+§ 250 a.77 Wer zur Vornahme von Beglaubigungen ermächtigt ist,
+darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von
+Unterschriften elektronisch beglaubigen.
 
 Dritter Titel: Übergangs- und Schlussbestimmungen
 I. Eheliches Güterrecht
@@ -1022,16 +1024,16 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-§ 257. Vormundschaften über Personen, deren Aufenthalt unbekannt ist, werden als Beistandschaften fortgeführt.
-§ 258.
-
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 29
 
 230
 
 EG ZGB
+
+§ 257. Vormundschaften über Personen, deren Aufenthalt unbekannt ist, werden als Beistandschaften fortgeführt.
+§ 258.
 
 V. Grundpfandrecht
 § 259. 1 Dem Inhaberschuldbrief des neuen Rechts werden gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die
@@ -1057,7 +1059,6 @@ Schuld der Wert ihrer Grundstücke zur Zeit der Geschreiung.
 oder teilweise zur Befriedigung des Gläubigers verwendet worden, so
 hat der Geschreite das Rückgriffsrecht gegen den eigentlichen Schuldner, nicht aber gegen die Mitgeschreiten.
 §§ 263–265.
-
 30
 
 EG ZGB
@@ -1091,7 +1092,7 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB20).
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 31
 
@@ -1170,7 +1171,7 @@ LS 211.1.
 4 LS 242.
 2
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 33
 
@@ -1272,7 +1273,7 @@ Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 
-1. 1. 16 - 91
+1. 4. 16 - 92
 
 35
 
@@ -1312,7 +1313,9 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 2013.
 75 Eingefügt durch G vom 25. November 2012 (OS 68, 311; ABl 2010, 2402). In
 Kraft seit 1. November 2013.
-76 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+76 Eingefügt durch G über das Meldewesen und die Einwohnerregister vom
 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+77 Eingefügt durch G vom 17. August 2015 (OS 71, 88; ABl 2014-10-31). In Kraft
+seit 1. April 2016.
 
 36
