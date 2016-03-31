@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2014-05-19"
-source: "https://www.lexfind.ch/tolv/52263/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/52264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 575a
 Verordnung
 zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung)
-vom 20. Mai 2014 (Stand 19. Mai 2014)
+vom 20. Mai 2014 (Stand 1. April 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 20131,
@@ -424,6 +424,9 @@ Ausbildung als Lebenshaltungskosten gemäss § 19 Absatz 2 angerechnet.
 2
 
 Zusätzlich werden Mehrkosten für auswärtige Verpflegung gemäss Anhang angerechnet.
+3
+
+Ist die Person in Ausbildung alleinerziehend, können die Kosten für die Betreuung ihrer Kinder gemäss Anhang angerechnet werden. *
 
 § 25
 
@@ -436,15 +439,16 @@ eine Reisezeit von mehr als 45 Minuten zwischen elterlichem Wohnort und Ausbildu
 c.
 die Person in Ausbildung in einem gemeinsamen Haushalt mit eigenen Kindern,
 mit der Ehegattin oder dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner oder in einem eheähnlichen Verhältnis mit gemeinsamen Kindern lebt.
-2
-Lebt die Person in Ausbildung ohne eigene Familie in einem eigenen Haushalt, richtet
-sich die Anrechnung der Lebenshaltungskosten nach den im Anhang aufgeführten Pauschalen.
 1
 
 Nr. 575a
 
 9
 
+2
+
+Lebt die Person in Ausbildung ohne eigene Familie in einem eigenen Haushalt, richtet
+sich die Anrechnung der Lebenshaltungskosten nach den im Anhang aufgeführten Pauschalen.
 3
 
 Lebt die Person in Ausbildung mit eigener Familie in einem gemeinsamen Haushalt,
@@ -457,15 +461,16 @@ Kinder gemäss Anhang angerechnet werden.
 § 26
 
 Einnahmenüberschuss
-Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anrechenbaren Ausgaben ein Einnahmenüberschuss,
-so besteht kein Anspruch auf Ausbildungsbeiträge.
+Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben ein Einnahmenüberschuss, so
+besteht kein Anspruch auf Ausbildungsbeiträge. *
 1
 
 § 27
 
 Fehlbetrag
 Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben ein Fehlbetrag, wird in dieser
-Höhe ein Ausbildungsbeitrag gewährt. § 28 bleibt vorbehalten.
+Höhe, auf- oder abgerundet auf die nächsten 100 Franken, ein Ausbildungsbeitrag
+gewährt. § 28 bleibt vorbehalten. *
 1
 
 § 28
@@ -511,9 +516,9 @@ Laufbahnentwurf zu enthalten.
 
 2
 
-Das Gesuch ist spätestens einen Monat nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu
+Das Gesuch ist spätestens drei Monate nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu
 erneuern. Für alle übrigen Ausbildungen und für Weiterbildungen ist keine Erneuerung
-notwendig.
+notwendig. *
 
 § 30
 
@@ -709,9 +714,8 @@ Lebenshaltungskosten bei eigenem Haushalt ohne eigene Familie
 
 1
 
-a.
-Grundbedarf
-Fr. 9054.– pro Jahr
+a. * Grundbedarf
+Fr. 9060.– pro Jahr
 b.
 Wohnkosten
 Fr. 7800.– pro Jahr
@@ -726,22 +730,33 @@ SRL Nr. 866a
 Nr. 575a
 
 § A1-7
+1
 
 13
-
 Lebenshaltungskosten bei eigenem Haushalt mit eigener Familie
 (§§ 20 Abs. 2 und 25 Abs. 3 und 4)
-1
-Alleinerziehende, Betreuung der Kinder bis zum Erreichen des 15. Altersjahres
-(§ 25 Abs. 4):
-a.
-1 Kind
-Fr. 6700.– pro Jahr
-b.
-jedes weitere Kind
-Fr. 2000.– pro Jahr
+
+…*
+
 2
+
 Für Grundbedarf, Wohnkosten und Gesundheitskosten gelten die Pauschalen im Familien-/Elternbudget gemäss Abschnitt A1.1.
+
+§ A1-8 *
+
+Alleinerziehende, Betreuung der Kinder bis zum Erreichen
+des 15. Altersjahres (§§ 24 Abs. 3 und 25 Abs. 4)
+
+1
+
+a.
+b.
+
+1 Kind
+jedes weitere Kind
+
+Fr. 6700.– pro Jahr
+Fr. 2000.– pro Jahr
 
 14
 
@@ -750,18 +765,53 @@ Nr. 575a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 24 Abs. 3
+§ 26 Abs. 1
+§ 27 Abs. 1
+§ 29 Abs. 2
+§ A1-6 Abs. 1, a.
+§ A1-7 Abs. 1
+§ A1-8
 
 Beschlussdatum
 20.05.2014
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
 
 Inkrafttreten
 19.05.2014
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 2014 227
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
 
 Nr. 575a
 
@@ -770,15 +820,50 @@ Nr. 575a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 20.05.2014
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
+08.03.2016
 
 Inkrafttreten
 19.05.2014
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 
 Element
 Erlass
+§ 24 Abs. 3
+§ 26 Abs. 1
+§ 27 Abs. 1
+§ 29 Abs. 2
+§ A1-6 Abs. 1, a.
+§ A1-7 Abs. 1
+§ A1-8
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 2014 227
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
+G 2016 18
