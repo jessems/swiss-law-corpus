@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.13"
 title: "Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/123794/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/123801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22264"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden (IR
 ZSJ)
-vom 12.11.2010 (Stand 01.06.2013)
+vom 12.11.2010 (Stand 01.04.2016)
 
 Das Obergericht des Kantons Bern,
 gestützt auf Artikel 33 und 36 Absatz 2 des Informationsgesetzes vom 2. November 1993 (IG)1) und Artikel 8, 12 Absatz 2 Buchstabe f, 38 Absatz 2 Buchstabe b des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)2),
@@ -30,7 +30,8 @@ Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit
 der Zivil-, Straf- und Jugendgerichtsbehörden.
 2
 
-Es findet Anwendung auf das Obergericht, das kantonale Zwangsmassnahmengericht, das Wirtschaftsstrafgericht, das Jugendgericht, die Regionalgerichte, die regionalen Zwangsmassnahmengerichte sowie die regionalen Schlichtungsbehörden.
+Es findet Anwendung auf das Obergericht, das kantonale Zwangsmassnahmengericht, das Wirtschaftsstrafgericht, das Jugendgericht, die Regionalgerichte, die regionalen Zwangsmassnahmengerichte sowie die regionalen
+Schlichtungsbehörden.
 Art. 2
 Grundsätze
 1
@@ -52,15 +53,16 @@ BSG 161.1
 11-72
 2)
 
-2
-
 162.13
+
+2
 
 Art. 3
 Informationsstellen
 1
-Jede Gerichtsbehörde verfügt über eine Informationsstelle. Diese nimmt Anfragen entgegen, vermittelt, koordiniert und informiert. Vorbehalten bleiben andere Zuständigkeiten, insbesondere jene der Verfahrensleitung gemäss Artikel
-14.
+Jede Gerichtsbehörde verfügt über eine Informationsstelle. Diese nimmt Anfragen entgegen, vermittelt, koordiniert und informiert. Vorbehalten bleiben
+andere Zuständigkeiten, insbesondere jene der Verfahrensleitung gemäss den
+Artikeln 13 bis 15. *
 2
 
 Informationsstellen sind
@@ -87,7 +89,7 @@ Art. 4
 Forschung, Praxisbildung und Statistik
 1
 Die Gerichtsbehörden können auf Anfrage Dritter und unter Beachtung der
-Datenschutzgesetzgebung, Personendaten zur Bearbeitung für nicht personenbezogene, wissenschaftliche Zwecke bekannt geben.
+Datenschutzgesetzgebung Personendaten zur Bearbeitung für nicht personenbezogene, wissenschaftliche Zwecke bekannt geben. *
 Art. 5
 Gerichtsverwaltung
 1
@@ -145,22 +147,44 @@ Mitteilung an andere Behörden
 1
 Die Verfahrensleitung ist verantwortlich für die gesetzlich vorgesehenen Mitteilungen an andere Gerichte oder Behörden.
 Art. 10
-Entscheidpublikation
+Information über die Rechtsprechung *
 1
-Das Obergericht veröffentlicht seine Entscheide im Internet, soweit sie von besonderem Interesse sind. Die Abteilungen regeln das Verfahren über die Auswahl der zu veröffentlichenden Entscheide.
+Das Obergericht informiert die Öffentlichkeit über seine Rechtsprechung. Dafür werden insbesondere die folgenden Mittel eingesetzt: *
+a*
+b*
+c*
+d*
+
+Entscheiddatenbank,
+Entscheidauflagen,
+Mitteilungen an die Medien,
+Entscheidpublikationen in Fachzeitschriften und juristischen Datenbanken.
+
+162.13
+
+4
+
 2
 
-Es kann seine Entscheide unter Wahrung des Amtsgeheimnisses Fachzeitschriften und juristischen Datenbanken zur Verfügung stellen.
+Die Geschäftsleitung entscheidet über die Zusammenarbeit mit Verlagen
+und die geeigneten Publikationsmedien. *
 3
 
 Die erstinstanzlichen Gerichtsbehörden entscheiden selbst über die Publikation ihrer in Rechtskraft erwachsenen Entscheide.
 4
 
-Die Veröffentlichung von Entscheiden erfolgt in anonymisierter Form.
+Die Veröffentlichung von Entscheiden erfolgt in anonymisierter Form. In Zweifelsfällen trifft die Verfahrensleitung die geeigneten Massnahmen zum Persönlichkeitsschutz der Parteien. *
+Art. 10a * Publikationskonzept
+1
+Das Obergericht erlässt ein Publikationskonzept zur Entscheiddatenbank, das
+insbesondere festlegt,
+a
+b
+c
 
-4
-
-162.13
+welche Entscheide zu veröffentlichen sind,
+in welcher Form die Entscheide zu veröffentlichen sind und
+nach welchen Grundsätzen die Anonymisierung der Entscheide erfolgt.
 
 Art. 11
 Bekanntmachung der zivilrechtlichen Entscheide
@@ -173,18 +197,22 @@ werden.
 Entscheide in Schlichtungsverfahren, schriftlichen Summarverfahren, familienrechtlichen Verfahren sowie der Aufsichtsbehörde in Betreibungs- und Konkurssachen und des Kindes- und Erwachsenenschutzgerichts werden der Öffentlichkeit nicht zugänglich gemacht. *
 3
 
-Auf Anfrage und gegen Gebühr werden erstellte Erwägungen in den Verfahren
-gemäss Absatz 1 in anonymisierter Form abgegeben.
+Auf Gesuch hin und gegen Gebühr können erstellte Erwägungen von Entscheiden, die nicht in der Entscheiddatenbank veröffentlicht werden, in anonymisierter Form abgegeben werden. Über das Gesuch entscheidet die Verfahrensleitung. *
+
+5
+
+162.13
+
 Art. 12
 Bekanntmachung der strafrechtlichen Entscheide
 1
 Rubrum und Dispositiv aller nicht öffentlich verkündeten, verfahrensabschliessenden Entscheide des Vormonats stehen der Öffentlichkeit ab dem fünfzehnten Tag eines jeden Monats während 15 Arbeitstagen auf dem jeweiligen Gerichtssekretariat zur Einsichtnahme offen, sofern dem nicht die Schweizerische
-Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung,
-JStPO)1), der Opferschutz, andere gesetzliche Bestimmungen oder überwiegende Interessen entgegenstehen. Die Dokumente können ausnahmsweise anonymisiert werden.
+Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 1), insbesondere Artikel 69 Absatz 3, die Schweizerische Jugendstrafprozessordnung
+vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) 2), der Opferschutz,
+andere gesetzliche Bestimmungen oder überwiegende Interessen entgegenstehen. Die Dokumente können ausnahmsweise anonymisiert werden. *
 2
 
-Auf Anfrage und gegen Gebühr werden erstellte Erwägungen in den Verfahren
-gemäss Absatz 1 in anonymisierter Form abgegeben.
+Auf Gesuch hin und gegen Gebühr können erstellte Erwägungen von Entscheiden, die nicht in der Entscheiddatenbank veröffentlicht werden, in anonymisierter Form abgegeben werden. Über das Gesuch entscheidet die Verfahrensleitung. *
 
 3 Verfahrensbezogene Anfragen
 Art. 13
@@ -196,34 +224,35 @@ Auskünfte zu einzelnen hängigen oder abgeschlossenen Verfahren
 
 Als Dritte gelten Personen, die am jeweiligen Verfahren nicht als Partei bzw.
 Partei- oder Behördenvertreterinnen beteiligt sind, einschliesslich Medienschaffende, sowie mit der Sache nicht befasste Gerichte und Behörden.
-
-1)
-
-SR 312.1; BBl 2009 1993.
-
-5
-
-162.13
-
 3
 
 Akten sind schriftliche, elektronische oder andere Aufzeichnungen, die in einem Verfahren vor Gericht entgegengenommen, beigezogen oder erstellt worden sind, sowie Beweisgegenstände.
 4
 
 Gesuche müssen schriftlich und unter Angabe der Gründe eingereicht werden.
-
 Art. 14
 Gesuche schweizerischer Gerichte und Behörden
 1
 Auf begründetes Gesuch hin werden inländischen Gerichten und Behörden
 Akten zwecks Einsichtnahme zur Verfügung gestellt, soweit eine gesetzliche
 Bestimmung dies vorsieht.
+
+1)
+2)
+
+SR 312.0
+SR 312.1
+
+162.13
+
+6
+
 Art. 15
 Gesuche ausländischer Gerichte und Behörden
 1
 Gesuche ausländischer Gerichte und Behörden um Überlassung von Akten,
-Akteneinsicht oder die Erteilung von Auskünften betreffend gerichtliche Verfahren sind gemäss den bundesrechtlichen Vorschriften oder gemäss den Bestimmungen der anwendbaren Staatsverträge über die internationale Rechtshilfe zu
-behandeln und in dem dafür vorgesehenen Verfahren zu erledigen.
+Akteneinsicht oder die Erteilung von Auskünften betreffend gerichtliche Verfahren sind gemäss den bundesrechtlichen Vorschriften oder gemäss den Bestimmungen der anwendbaren Staatsverträge über die internationale Rechtshilfe
+zu behandeln und in dem dafür vorgesehenen Verfahren zu erledigen.
 2
 
 Sofern gemäss den genannten Bestimmungen die Gewährung von Rechtshilfe für den betreffenden Fall nicht vorgesehen ist, ist jede Auskunft sowie Überlassung von Akten oder Akteneinsicht zu verweigern.
@@ -247,11 +276,6 @@ Liste der akkreditierten Medienschaffenden
 1
 Das Generalsekretariat des Obergerichts führt eine Liste der akkreditierten
 Medienschaffenden.
-
-6
-
-162.13
-
 2
 
 Die aktualisierte Liste wird den erstinstanzlichen Gerichtsbehörden regelmässig zugänglich gemacht.
@@ -260,11 +284,15 @@ Akkreditierungen des Verwaltungsgerichts
 1
 Die durch das Verwaltungsgericht des Kantons Bern akkreditierten Medienschaffenden werden auf Wunsch gleich behandelt wie die gestützt auf dieses
 Reglement durch das Obergericht akkreditierten.
+
+7
+
+162.13
+
 2
 
 Die durch das Verwaltungsgericht des Kantons Bern akkreditierten Medienschaffenden können sich auf Wunsch und unter Angabe der nötigen Daten in
-die Liste der durch das Obergericht akkreditierten Medienschaffenden eintragen
-lassen.
+die Liste der durch das Obergericht akkreditierten Medienschaffenden eintragen lassen.
 Art. 19
 Grundsätze
 1
@@ -298,24 +326,22 @@ Dauer und Aufhebung der Akkreditierung, Sanktionen
 Die Akkreditierung erfolgt für eine Dauer von vier Jahren oder während einer
 laufenden Vierjahresperiode für deren Rest. Die Medienschaffenden haben
 rechtzeitig um Erneuerung der Akkreditierung nachzusuchen.
-
-7
-
-162.13
-
 2
 
 Die Geschäftsleitung hebt die Akkreditierung auf, wenn die Voraussetzungen
 für deren Erteilung nicht mehr gegeben sind.
+
+162.13
+
+8
+
 3
 
 Akkreditierte Medienschaffende, die gegen die Vorschriften dieses Reglements verstossen, können verwarnt werden. In schweren Fällen wird die Akkreditierung vorübergehend oder dauerhaft entzogen. Die Gerichte melden dem
 Obergericht festgestellte Verstösse.
 4
 
-Akkreditierte Medienschaffende sind für die Einhaltung der Vorschriften dieses
-Reglements auch dann verantwortlich, wenn an ihrer Stelle nicht akkreditierte
-Drittpersonen von den Gerichtsbehörden erhaltene Informationen bearbeiten.
+Akkreditierte Medienschaffende sind für die Einhaltung der Vorschriften dieses Reglements auch dann verantwortlich, wenn an ihrer Stelle nicht akkreditierte Drittpersonen von den Gerichtsbehörden erhaltene Informationen bearbeiten.
 Art. 22
 Zulassung im Einzelfall
 1
@@ -326,7 +352,8 @@ Für die Medienschaffenden ohne Akkreditierung gelten die gleichen Pflichten
 wie für die akkreditierten Medienschaffenden, insbesondere die Grundsätze gemäss Artikel 19.
 3
 
-Die gemäss Absatz 1 vorgelegten Ausweisdokumente oder Kopien davon werden zu den Akten genommen.
+Die gemäss Absatz 1 vorgelegten Ausweisdokumente oder Kopien davon
+werden zu den Akten genommen.
 Art. 23
 Bild- und Tonaufnahmen
 1
@@ -347,22 +374,21 @@ Art. 26
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
-
-8
 2
 
-162.13
 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
 
+9
 Bern, 12. November 2010
 
+162.13
 Im Namen des Obergerichts
 Der Präsident: Trenkel
 Der Generalsekretär: Kohler
 
-9
-
 162.13
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -370,21 +396,77 @@ Beschluss
 14.12.2012
 12.04.2013
 12.04.2013
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2013
 01.06.2013
 01.06.2013
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 
 Element
 Erlass
 Art. 11 Abs. 2
 Art. 5 Abs. 2
 Art. 20 Abs. 1, d
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, c
+Art. 10 Abs. 1, d
+Art. 10 Abs. 2
+Art. 10 Abs. 4
+Art. 10a
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -394,28 +476,84 @@ BAG-Fundstelle
 13-8
 13-38
 13-38
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
 
-10
+11
 
 162.13
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 4 Abs. 1
 Art. 5 Abs. 2
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, c
+Art. 10 Abs. 1, d
+Art. 10 Abs. 2
+Art. 10 Abs. 4
+Art. 10a
 Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 20 Abs. 1, d
 
 Beschluss
 12.11.2010
+20.11.2015
+20.11.2015
 12.04.2013
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 14.12.2012
+20.11.2015
+20.11.2015
+20.11.2015
 12.04.2013
 
 Inkrafttreten
 01.01.2011
+01.04.2016
+01.04.2016
 01.06.2013
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 01.01.2013
+01.04.2016
+01.04.2016
+01.04.2016
 01.06.2013
 
 Änderung
@@ -423,9 +561,37 @@ Erstfassung
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-72
+16-006
+16-006
 13-38
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
 13-8
+16-006
+16-006
+16-006
 13-38

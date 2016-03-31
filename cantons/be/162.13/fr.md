@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.13"
 title: "Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/123794/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/123801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22264"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ format: "pdf"
 Règlement
 sur l’information par les autorités judiciaires civiles, pénales et des
 mineurs (RI CPM)
-du 12.11.2010 (état au 01.06.2013)
+du 12.11.2010 (état au 01.04.2016)
 
 La Cour suprême du canton de Berne,
 vu les articles 33 et 36, alinéa 2 de la loi du 2 novembre 1993 sur l’information
-du public (LIn)1) ainsi que les articles 8, 12, alinéa 2, lettre f et 38, alinéa 2, lettre
-b de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du
+du public (LIn)1) ainsi que les articles 8, 12, alinéa 2, lettre f et 38, alinéa 2,
+lettre b de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du
 Ministère public (LOJM)2),
 sur proposition du directoire,
 arrête:
@@ -61,17 +61,17 @@ RSB 161.1
 11-72
 2)
 
-2
-
 162.13
+
+2
 
 Art. 3
 Services d’information
 1
 Chaque autorité judiciaire dispose d’un service d’information. Celui-ci
 réceptionne les demandes, transmet, coordonne et informe. Les autres
-compétences, en particulier celles de la direction de la procédure en vertu de
-l’article 14, sont réservées.
+compétences, en particulier celles de la direction de la procédure en vertu des
+articles 13 à 15, sont réservées. *
 2
 
 Les services d’information sont assurés par
@@ -93,17 +93,17 @@ En règle générale, les demandes orales reçoivent des réponses orales, les
 demandes écrites des réponses écrites.
 4
 
-Si une demande engendre un travail particulier, un émolument peut être perçu
-sur la base du décret du 24 mars 2010 concernant les frais de procédure et les
-émoluments administratifs des autorités judiciaires et du Ministère public
+Si une demande engendre un travail particulier, un émolument peut être
+perçu sur la base du décret du 24 mars 2010 concernant les frais de procédure
+et les émoluments administratifs des autorités judiciaires et du Ministère public
 (décret sur les frais de procédure, DFP)1).
 Art. 4
 Recherche, jurisprudence et statistique
 1
 Sur demande de tiers et en tenant compte de la législation sur la protection
 des données, les autorités judiciaires peuvent communiquer des données
-personnelles dans un but scientifique qui est sans relation directe avec les
-personnes intéressées.
+personnelles dans un but scientifique qui est sans relation directe avec des
+personnes. *
 Art. 5
 Administration judiciaire
 1
@@ -113,9 +113,9 @@ principaux changements organisationnels et de personnel.
 2
 
 Le rapport d’activité annuel de la Cour suprême est publié. Il renseigne sur la
-marche des affaires des autorités judiciaires civiles, pénales et des mineurs, sur
-leurs activités administratives, ainsi que sur l’activité de surveillance de la Cour
-suprême. *
+marche des affaires des autorités judiciaires civiles, pénales et des mineurs,
+sur leurs activités administratives, ainsi que sur l’activité de surveillance de la
+Cour suprême. *
 
 1)
 
@@ -162,18 +162,31 @@ cadre des dispositions légales.
 Art. 9
 Communication à d’autres autorités
 1
-La direction de la procédure est responsable des communications prévues par
-la loi, devant être faites aux autres tribunaux ou autorités.
+La direction de la procédure est responsable des communications prévues
+par la loi, devant être faites aux autres tribunaux ou autorités.
 Art. 10
-Publication de décisions
+Information concernant la jurisprudence *
 1
-La Cour suprême publie ses décisions sur internet, dans la mesure où il s’agit
-de décisions revêtant un intérêt particulier. Les sections règlent la procédure
-concernant le choix des décisions devant être publiées.
-2
+La Cour suprême informe le public sur sa jurisprudence en utilisant en
+particulier les moyens suivants: *
+a*
+b*
+c*
+d*
 
-Sous respect du secret de fonction, elle peut mettre ses décisions à la
-disposition de revues spécialisées et de banques de données juridiques.
+banque de données des décisions,
+collections de décisions,
+communiqués de presse,
+publications de décisions dans des revues spécialisées et dans des
+banques de données juridiques.
+2
+Le directoire statue sur la collaboration avec des maisons d’édition et sur les
+moyens de publication appropriés. *
+
+162.13
+
+4
+
 3
 
 Les autorités judiciaires de première instance décident elles-mêmes si elles
@@ -181,11 +194,20 @@ souhaitent publier les décisions qu’elles ont rendues et qui sont entrées en
 force.
 4
 
-La publication des décisions a lieu sous une forme anonymisée.
+La publication des décisions a lieu sous une forme anonymisée. En cas de
+doutes, la direction de la procédure prend les mesures nécessaires relatives à
+la protection de la personnalité des parties. *
+Art. 10a * Concept de publication
+1
+La Cour suprême adopte un concept de publication concernant la banque de
+données des décisions, qui définit notamment
+a
+b
+c
 
-4
-
-162.13
+quelles sont les décisions qui doivent être publiées;
+sous quelle forme les décisions doivent être publiées et
+selon quels principes les décisions sont anonymisées.
 
 Art. 11
 Communication des décisions de droit civil
@@ -200,46 +222,48 @@ sous une forme anonymisée.
 
 Les décisions rendues dans le cadre de procédures de conciliation, de
 procédures sommaires écrites, de procédures du droit de la famille, ainsi que
-celles rendues par l’Autorité de surveillance en matière de poursuite pour dettes
-et de faillite et par le Tribunal de la protection de l’enfant et de l’adulte ne sont
-pas rendues accessibles au public. *
+celles rendues par l’Autorité de surveillance en matière de poursuite pour
+dettes et de faillite et par le Tribunal de la protection de l’enfant et de l’adulte ne
+sont pas rendues accessibles au public. *
 3
 
 Sur demande et contre émoluments, les considérants élaborés dans le cadre
-de procédures selon l’alinéa 1 sont remis sous forme anonymisée.
-Art. 12
-Communication des décisions de droit pénal
-1
-La page de garde et le dispositif de toutes les décisions mettant fin à
-l’instance du mois précédent et qui n’ont pas été rendues en audience publique
-peuvent être consultés par le public à partir du quinzième jour du mois, pendant
-15 jours ouvrables, au secrétariat du tribunal, à moins que des dispositions
-contraires de la loi fédérale du 20 mars 2009 sur la procédure applicable aux
-mineurs (procédure pénale applicable aux mineurs, PPMin) 1), la protection des
-victimes, d’autres dispositions légales ou des intérêts prépondérants ne s’y
-opposent. Les documents peuvent exceptionnellement être disponibles sous
-une forme anonymisée.
-2
-
-Sur demande et contre émoluments, les considérants élaborés dans le cadre
-de procédures selon l’alinéa 1 sont remis sous forme anonymisée.
-
-3 Demandes en relation avec la procédure
-Art. 13
-Renseignements concernant les procédures pendantes ou closes
-1
-La direction de la procédure est compétente pour décider de fournir à des tiers
-des renseignements spécifiques à la procédure et de permettre à des tiers de
-consulter les dossiers.
-
-1)
-
-RS 312.1; FF 2009 1993.
+de décisions qui ne sont pas publiées dans la banque de données des
+décisions peuvent être remis sous forme anonymisée. La direction de la
+procédure statue sur la demande. *
 
 5
 
 162.13
 
+Art. 12
+Communication des décisions de droit pénal
+1
+La page de garde et le dispositif de toutes les décisions mettant fin à
+l'instance du mois précédent et qui n'ont pas été rendues en audience publique
+peuvent être consultés par le public à partir du quinzième jour du mois,
+pendant 15 jours ouvrables, au secrétariat du tribunal, à moins que des
+dispositions contraires du code de procédure pénale suisse du 5 octobre 2007
+(code de procédure pénale, CPP) 1), notamment l’article 69, alinéa 3, de la loi
+fédérale du 20 mars 2009 sur la procédure applicable aux mineurs (procédure
+pénale applicable aux mineurs, PPMin)2), la protection des victimes, d'autres
+dispositions légales ou des intérêts prépondérants ne s'y opposent. Les
+documents peuvent exceptionnellement être disponibles sous une forme
+anonymisée. *
+2
+
+Sur demande et contre émoluments, les considérants élaborés dans le cadre
+de décisions qui ne sont pas publiées dans la banque de données des
+décisions peuvent être remis sous forme anonymisée. La direction de la
+procédure statue sur la demande. *
+
+3 Demandes en relation avec la procédure
+Art. 13
+Renseignements concernant les procédures pendantes ou closes
+1
+La direction de la procédure est compétente pour décider de fournir à des
+tiers des renseignements spécifiques à la procédure et de permettre à des tiers
+de consulter les dossiers.
 2
 
 Sont considérés comme des tiers les personnes qui ne participent pas à la
@@ -260,6 +284,16 @@ Demandes de tribunaux et d’autorités suisses
 1
 Sur demande motivée, les tribunaux et les autorités suisses sont autorisés à
 consulter les dossiers, dans la mesure où une disposition légale le prévoit.
+1)
+2)
+
+RS 312.0
+RS 312.1
+
+162.13
+
+6
+
 Art. 15
 Demandes de tribunaux et d’autorités étrangers
 1
@@ -293,11 +327,6 @@ l’employeur ou tout autre document équivalent.
 
 L’accréditation peut être refusée lorsqu’il existe des doutes sérieux que celui
 ou celle qui la sollicite n’est pas digne de confiance.
-
-6
-
-162.13
-
 Art. 17
 Liste des accréditations
 1
@@ -305,14 +334,19 @@ Le secrétariat général de la Cour suprême tient une liste des professionnels
 des médias accrédités.
 2
 
-La liste actualisée est régulièrement communiquée aux autorités judiciaires de
-première instance.
+La liste actualisée est régulièrement communiquée aux autorités judiciaires
+de première instance.
 Art. 18
 Accréditations du Tribunal administratif
 1
 Les professionnels des médias accrédités par le Tribunal administratif du
 canton de Berne sont, sur demande, traités comme les professionnels des
 médias accrédités par la Cour suprême sur la base du présent règlement.
+
+7
+
+162.13
+
 2
 
 Les professionnels des médias accrédités par le Tribunal administratif du
@@ -328,8 +362,8 @@ intérêts dignes de protection des parties à la procédure, en particulier de 
 sphère privée.
 2
 
-Les noms ne peuvent être cités que si la direction de la procédure compétente
-l’a autorisé ou si les personnes concernées ont donné leur accord.
+Les noms ne peuvent être cités que si la direction de la procédure
+compétente l’a autorisé ou si les personnes concernées ont donné leur accord.
 Art. 20
 Prestations de service des autorités judiciaires
 1
@@ -338,8 +372,8 @@ service suivantes:
 a
 
 information concernant les dates et les objets, ainsi que les parties à la
-procédure des audiences publiques par courriel (souhait à déposer auprès
-de l’autorité judiciaire concernée),
+procédure des audiences publiques par courriel (souhait à déposer
+auprès de l’autorité judiciaire concernée),
 b
 remise de documents (acte d’accusation, présentation de l’état de fait,
 jugement de première instance, etc.) dans les audiences publiques de
@@ -353,11 +387,6 @@ envoi direct des communiqués de presse par courriel.
 2
 Les informations et les envois sont effectuées si possible par voie
 électronique.
-
-7
-
-162.13
-
 3
 
 Les autorités judiciaires peuvent prévoir un embargo pour la publication des
@@ -373,6 +402,11 @@ utile.
 
 Le directoire révoque l’accréditation si les conditions posées à son octroi ne
 sont plus réunies.
+
+162.13
+
+8
+
 3
 
 Les professionnels des médias accrédités qui enfreignent les dispositions du
@@ -388,9 +422,9 @@ Art. 22
 Autorisation dans un cas particulier
 1
 La direction de la procédure peut autoriser, pour une procédure déterminée,
-des professionnels des médias qui s’identifient au moyen d’une carte de presse
-et d’une attestation de l’employeur et leur fournir pour cette procédure les
-mêmes prestations de service que celles mentionnées à l’article 20.
+des professionnels des médias qui s’identifient au moyen d’une carte de
+presse et d’une attestation de l’employeur et leur fournir pour cette procédure
+les mêmes prestations de service que celles mentionnées à l’article 20.
 2
 
 Les professionnels des médias qui n’ont pas d’accréditation doivent respecter
@@ -403,13 +437,9 @@ documents sont consignés dans le dossier.
 Art. 23
 Prises de vue et de son
 1
-Les prises de vue et de son dans le bâtiment du tribunal ou aux abords de ses
-entrées, de même que lors d’actes de procédure en dehors du bâtiment sont
-interdites.
-
-8
-
-162.13
+Les prises de vue et de son dans le bâtiment du tribunal ou aux abords de
+ses entrées, de même que lors d’actes de procédure en dehors du bâtiment
+sont interdites.
 
 5 Dispositions transitoires et dispositions finales
 Art. 24
@@ -420,8 +450,8 @@ l’ancien droit ne reçoivent que les prestations de service selon ce droit.
 Art. 25
 Abrogation d’un acte législatif
 1
-Le règlement du 9 décembre 1996 sur l’information du public par les tribunaux
-civils et pénaux (RSB 162.13) est abrogé.
+Le règlement du 9 décembre 1996 sur l’information du public par les
+tribunaux civils et pénaux (RSB 162.13) est abrogé.
 Art. 26
 Entrée en vigueur
 1
@@ -430,15 +460,17 @@ Le présent règlement entre en vigueur le 1er janvier 2011.
 
 Il est publié dans le Recueil officiel des lois bernoises.
 
+9
 Berne, le 12 novembre 2010
 
+162.13
 Au nom de la Cour suprême,
 le président: Trenkel
 le secrétaire général: Kohler
 
-9
-
 162.13
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -446,6 +478,20 @@ Décision
 14.12.2012
 12.04.2013
 12.04.2013
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 
 Entrée en
 vigueur
@@ -453,6 +499,20 @@ vigueur
 01.01.2013
 01.06.2013
 01.06.2013
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 
 Elément
 
@@ -464,8 +524,36 @@ Texte législatif
 Art. 11 al. 2
 Art. 5 al. 2
 Art. 20 al. 1, d
+Art. 3 al. 1
+Art. 4 al. 1
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 10 al. 2
+Art. 10 al. 4
+Art. 10a
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 12 al. 2
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -474,8 +562,22 @@ modifié
 13-8
 13-38
 13-38
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
 
-10
+11
 
 162.13
 
@@ -485,20 +587,62 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1
+Art. 4 al. 1
 Art. 5 al. 2
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, a
+Art. 10 al. 1, b
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 10 al. 2
+Art. 10 al. 4
+Art. 10a
 Art. 11 al. 2
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 12 al. 2
 Art. 20 al. 1, d
 
 12.11.2010
+20.11.2015
+20.11.2015
 12.04.2013
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 14.12.2012
+20.11.2015
+20.11.2015
+20.11.2015
 12.04.2013
 
 Entrée en
 vigueur
 01.01.2011
+01.04.2016
+01.04.2016
 01.06.2013
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 01.01.2013
+01.04.2016
+01.04.2016
+01.04.2016
 01.06.2013
 
 Modification
@@ -509,8 +653,36 @@ première version
 modifié
 modifié
 modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 
 11-72
+16-006
+16-006
 13-38
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
+16-006
 13-8
+16-006
+16-006
+16-006
 13-38
