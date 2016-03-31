@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Ordonnance du DDPS du 3 août 2012 sur la Haute école fédérale de sport de Macolin (Ordonnance sur la HEFSM, O-HEFSM)"
 short: "O-HEFSM"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20121001-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Haute école fédérale de sport de Macolin
 415.012
 
 (Ordonnance sur la HEFSM, O-HEFSM)
-du 3 août 2012 (Etat le 1er octobre 2012)
+du 3 août 2012 (Etat le 1er avril 2016)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -147,11 +147,11 @@ l’expiration du délai imparti, l’OFSPO résilie le contrat de travail.
 
 2
 
-Ordonnance sur la HEFSM
+415.012
+
+O sur la HEFSM
 
 Art. 7
-
-415.012
 
 Etudiants et auditeurs
 
@@ -172,14 +172,17 @@ Art. 8
 
 Buts
 
-1 La filière d’études bachelor permet d’acquérir des compétences en sciences du
+1 La
 
-sport nécessaires à l’exercice d’une activité professionnelle en tant que spécialiste du
-sport.
+filière d’études bachelor permet d’acquérir des compétences nécessaires à
+l’exercice d’activités professionnelles dans le domaine du sport avec pour spécialisation la didactique du sport ou le management du sport, et d’entamer des études de
+sciences du sport dans une filière master.2
+
 2 La
 
-filière d’études master permet d’acquérir les compétences nécessaires à
-l’exercice d’activités professionnelles et d’activités de recherche dans la spécialisation choisie et à la poursuite d’études doctorales.
+filière d’études master permet d’acquérir des compétences nécessaires à
+l’exercice d’activités professionnelles et d’activités de recherche dans le domaine du
+sport d’élite, avec pour spécialisation les sciences de l’entraînement ou le management du sport, et d’être admis en doctorat.3
 
 3 Les filières de formation continue permettent, après avoir achevé des études dans
 
@@ -211,126 +214,181 @@ d’accumulation de points (ECTS).
 2 Un point ECTS correspond à une prestation d’études qui peut être fournie dans le
 
 cadre de 25 à 30 heures de travail.
-Art. 10
 
-Structure des études
+2
+3
 
-1 Les études s’articulent autour d’unités d’études d’une durée limitée ayant des liens
-
-thématiques (modules). Un module se compose d’une ou de plusieurs unités
-d’enseignement (cours).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
 
 3
 
 415.012
+Art. 104
 
 Sport et activité physique
 
-2 L’OFSPO publie un livret des modules pour chaque filière d’études. Celui-ci décrit
+Structure des filières d’études
 
-les modules obligatoires et les modules à option et précise également:
+1 Les filières d’études s’articulent en unités d’enseignement d’une durée limitée et
+
+ayant des liens thématiques (modules). Un module se compose d’un ou de plusieurs
+cours.
+2 On distingue les types de cours suivants:
+
 a.
 
-les conditions d’inscription au cours;
+les cours qui doivent être suivis pour obtenir la validation d’un module
+(cours obligatoires);
 
 b.
 
-les objectifs pédagogiques à atteindre;
+les cours qui doivent être choisis dans un groupe de cours et suivis pour
+obtenir la validation d’un module (cours à option obligatoires);
 
 c.
 
-le contenu du cours;
+les cours qui peuvent être choisis librement dans un groupe de cours (cours à
+option).
+
+Art. 10a5
+
+Livret des modules
+
+L’OFSPO publie un livret des modules pour chaque filière d’études bachelor et
+chaque filière d’études master. Ce livret décrit:
+
+4
+5
+
+4
+
+a.
+
+le type de cours;
+
+b.
+
+les objectifs pédagogiques;
+
+c.
+
+le contenu des cours et la liste des cours qui composent un module;
 
 d.
 
-les méthodes d’enseignement et d’apprentissage;
+les connaissances préalables requises pour pouvoir suivre les différents cours
+avec succès;
 
 e.
 
-les activités professionnelles pratiques à accomplir durant les études;
+les méthodes d’enseignement et d’apprentissage;
 
 f.
 
-les dates et horaires des cours et des évaluations de compétences;
+les dates des cours et des évaluations de compétences;
 
 g.
 
-les conditions d’admission aux évaluations de compétences;
+la forme et les modalités des évaluations de compétences ainsi que les évaluations de compétences partielles et leur pondération les unes par rapport
+aux autres;
 
 h.
 
-les formes et les modalités d’évaluation de compétences;
+le regroupement de cours donnant lieu à une évaluation de compétences
+commune;
 
 i.
 
-le nombre de points ECTS associés au cours;
+le nombre de points ECTS correspondant à chaque cours ou module;
 
 j.
 
-l’assiduité au cours;
+les règles d’assiduité aux cours qui ont lieu sous la forme de semaines à
+thème, de séminaires ou de cours pratiques, ainsi qu’aux exposés donnés par
+des conférenciers dans le cadre d’un cours;
 
 k.
 
-les frais supplémentaires de transport, d’hébergement, de restauration et de
-matériel spécifique induits par certains cours donnés à l’extérieur;
+le nombre de points ECTS à obtenir dans les cours à option obligatoires;
 
 l.
 
-pour les cours optionnels obligatoires: le nombre minimum de personnes
-requis pour que le cours ait lieu et, le cas échéant, le nombre maximum de
-personnes;
+les frais supplémentaires d’hébergement, de transport, de restauration et de
+matériel que les étudiants doivent assumer dans certains cours ainsi que
 
-m. pour les cours à option obligatoires, la question du paiement d’émoluments
-en cas de non-participation ou de désistement après le début du cours.
-3 L’étudiant doit suivre un nombre minimal de cours optionnels obligatoires.
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
 
-Art. 11
+415.012
+
+O sur la HEFSM
+
+l’obligation ou non de s’acquitter d’une taxe en cas de non-participation ou
+de désistement;
+m. pour les cours à option obligatoires et les cours à option: le nombre minimum d’étudiants nécessaires à leur réalisation, ainsi qu’un éventuel nombre
+maximum;
+n.
+
+le nombre minimum d’étudiants nécessaire pour qu’une spécialisation soit
+dispensée;
+
+o.
+
+les délais et échéances à respecter pour être admis dans la filière d’études
+ainsi que les délais et échéances à respecter dans le cadre de la filière
+d’études (calendrier académique).
+
+Art. 116
 
 Début des études
 
-1 Les filières bachelor et master débutent au semestre d’automne.
-2 Les étudiants admis dans les filières d’études doivent s’immatriculer avant le début
-
-du semestre.
-3 La HEFSM aménage les cours de telle manière que les étudiants à temps plein
-
-puissent terminer leur études dans la durée réglementaire.
+Les filières bachelor et master débutent au semestre d’automne.
 Art. 12
 
 Langue d’enseignement
 
 1 La langue d’enseignement est l’allemand ou le français.
-2 Des cours peuvent être dispensés en anglais.
+2 Certains cours ou parties de cours peuvent être dispensés en anglais.7
 
-Art. 13
+Art. 138
 
-Inscription aux cours et évaluations de compétences
+Inscription
 
-La participation aux cours et aux évaluations de compétences est subordonnée à une
-inscription préalable.
+1 La participation aux cours est subordonnée à une inscription.
+2 L’inscription à un cours inclut l’inscription à l’évaluation de compétences correspondante.
 
-4
-
-Ordonnance sur la HEFSM
-
-Art. 14
-
-415.012
-
-Contrôle des études
-
-1 La HEFSM contrôle, pour chaque étudiant, les évaluations de compétences effec-
-
-tuées.
-2 Elle communique aux étudiants une fois par année les résultats des évaluations de
-
-compétences.
+Art. 14 et 159
 Art. 15
 
 Réalisation de filières d’études, de spécialisations et de cours
 
 La HEFSM peut subordonner la réalisation de filières d’études, de spécialisations et
 de cours à un nombre minimal d’étudiants.
+
+6
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Abrogés par ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939).
+
+5
+
+415.012
+
+Sport et activité physique
 
 Section 2
 
@@ -343,10 +401,8 @@ Aptitude générale pour la filière bachelor
 1 La HEFSM organise le test d’aptitude une fois par année.
 2 Ne sont pas admis au test d’aptitude les candidats qui:
 
-a.
-
-ne sont pas en mesure de remplir les conditions de l’art. 21 au début des études;
-
+a.10 n’apportent pas dans les délais figurant dans le calendrier académique la
+preuve qu’ils peuvent remplir les conditions définies à l’art. 21;
 b.
 
 ont déjà été admis dans une haute école pour suivre une filière bachelor dans
@@ -386,32 +442,44 @@ gymnastique et danse.
 
 2 Ces domaines sont évalués selon une échelle de notes de 1 à 6. La HEFSM peut
 
-appliquer des échelles d’évaluation différenciées pour les femmes et pour les hommes dans les domaines «athlétisme», «course d’endurance/cross» et «natation».
+appliquer des échelles d’évaluation différenciées pour les femmes et pour les
+hommes dans les domaines «athlétisme», «course d’endurance/cross» et «natation».
 3 Le domaine «jeux» compte double.
 4 Le test d’aptitude sportive est réputé réussi si la somme de toutes les notes est d’au
 
 moins 28 et si le candidat n’obtient pas une note inférieure à 4 dans plus de deux
 domaines.
+5 Les sportifs d’élite détenteurs d’une carte or, argent, bronze ou élite de l’asso-
 
-5
+ciation faîtière du sport suisse (Swiss Olympic) ou qui ont détenu une carte de ce
+type jusqu’à un an avant leur inscription au test d’aptitude, sont admis dans la filière
+bachelor sans test d’aptitude pour autant qu’ils remplissent les conditions d’admission visées aux art. 16 et 21.11
+
+10
+11
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
 
 415.012
-Art. 18
 
-Sport et activité physique
+O sur la HEFSM
 
-Test d’aptitude complémentaire
-
-La HEFSM peut soumettre les candidats qui ont réussi le test d’aptitude sportive à
-d’autres tests, permettant d’évaluer notamment leur aptitude à suivre l’enseignement
-en sciences du sport.
-Art. 19
+Art. 1812
+Art. 1913
 
 Limitation du nombre d’étudiants
 
-Si le nombre de candidats ayant réussi le test d’aptitude est supérieur au nombre de
-places d’études disponibles, celles-ci seront attribuées selon l’ordre des résultats
-obtenus au test.
+1 Si le nombre de candidats ayant réussi le test d’aptitude est supérieur au nombre de
+
+places d’études disponibles, celles-ci sont attribuées dans l’ordre des résultats obtenus au test.
+2 Les candidats visés à l’art. 17, al. 5, ont la priorité sur les candidats qui ont réussi
+le test d’aptitude.
+
 Art. 20
 
 Validité du test d’aptitude
@@ -459,12 +527,23 @@ subordonne l’aptitude aux études à cette lettre.
 
 le nombre de postulations pertinentes est supérieur au nombre de places
 d’études disponibles, celles-ci sont attribuées selon l’ordre suivant:
-
-6
-
 a.
 
+12
+13
+
 lauréats d’une filière bachelor à la HEFSM;
+
+Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+7
+
+415.012
+
+Sport et activité physique
 
 b.
 
@@ -476,10 +555,6 @@ c.
 
 autres lauréats d’une filière bachelor ou d’une formation équivalente au
 niveau d’une haute école.
-
-Ordonnance sur la HEFSM
-
-415.012
 
 4 Si la filière master intègre une spécialisation pour laquelle le candidat n’a pas
 
@@ -494,24 +569,79 @@ Section 3
 
 Filières bachelor et master
 
-Art. 23
+Art. 2314
 
-Nombre de points ECTS et durée des études
+Nombre de points ECTS et durée réglementaire des études
 
-1 La filière bachelor comprend 180 points ECTS et dure six semestres; elle com-
+1 La filière bachelor comprend 180 points ECTS. En suivant des cours à option, on
 
-prend des études de base et des études spécialisées.
-2 La filière master Sport d’élite comprend 120 points ECTS et dure quatre semestres.
-3 Les étudiants peuvent interrompre leurs études en s’exmatriculant pendant deux
+peut acquérir jusqu’à 20 points supplémentaires.
+2 La filière master comprend 120 points ECTS.
+3 La HEFSM aménage les filières de telle manière que les étudiants à plein temps
 
-semestres au maximum. L’interruption n’est pas imputée à la durée réglementaire
-des études.
-Art. 24
+puissent terminer la filière bachelor en six semestres d’études et la filière master en
+quatre.
+Art. 23a15
+
+Durée maximale des études
+
+1 Les attestations de compétences requises pour l’obtention du diplôme doivent être
+
+fournies:
+a.
+
+dans la filière bachelor: en douze semestres au maximum;
+
+b.
+
+dans la filière master: en huit semestres au maximum.
+
+2 Sur demande, la direction des études peut prolonger la durée maximale des études
+
+de quatre semestres au plus, et de huit semestres au plus pour les sportifs d’élite en
+activité.
+3 Tout étudiant qui dépasse la durée maximale des études est exclu des études.
+
+14
+15
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
+Art. 23b16
+
+Interruption de la filière d’études
+
+1 Sur demande, la direction des études peut autoriser un étudiant à interrompre ses
+
+études dans sa filière, une seule fois durant un semestre ou durant deux semestres
+consécutifs.
+2 L’interruption n’est pas comptabilisée dans la durée maximale des études.
+3 Aucune taxe d’études n’est due durant l’interruption.
+4 Durant l’interruption, les étudiants ne sont pas autorisés à assister aux cours ni à se
+
+présenter aux évaluations de compétences.
+5 Aucune interruption n’est autorisée durant les prolongations d’études accordées
+
+conformément à l’art. 23a, al. 2.
+Art. 2417
 
 Contenu des études
 
-Le contenu des modules des filières bachelor et master ainsi que les spécialisations
-proposées dans les filières master sont définis dans les annexes 1 et 2.
+1 La filière bachelor se compose d’études de base et d’une spécialisation. Les conte-
+
+nus sont définis à l’annexe 1.
+2 La filière master se compose d’études de base et d’une spécialisation. Les contenus
+
+sont définis à l’annexe 2.
 Art. 25
 
 Durée d’études autorisée
@@ -542,7 +672,15 @@ Prestations d’études fournies dans d’autres établissements
 
 ont été fournies dans d’autres hautes écoles.
 
-7
+16
+17
+
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+9
 
 415.012
 
@@ -553,50 +691,32 @@ Sport et activité physique
 modules dans une autre haute école doivent préalablement conclure avec la direction
 des études une convention sur la prise en compte des prestations d’études qu’ils y
 fourniront.
-3 Pour acquérir le titre au sens de l’art. 62, al. 3, OESp, ils doivent avoir acquis au
+3 Pour acquérir le titre au sens de l’art. 62, al. 3, OESp, les étudiants doivent avoir
 
-moins la moitié des points ECTS exigés pour l’obtention du diplôme de fin d’études,
-dont ceux requis pour son travail de diplôme à la HEFSM.
-Art. 27
-
-Travail de diplôme
-
-1 L’obtention du bachelor ou du master est subordonnée à la rédaction d’un travail
-
-écrit. Celui-ci constitue un module, qui fait l’objet d’une note.
-2 10 points ECTS sont attribués pour un travail de bachelor jugé satisfaisant.
-3 20 points ECTS au moins sont attribués pour un travail de master jugé satisfaisant.
-4 Si un travail de diplôme obtient une note insuffisante, l’art. 44 s’applique par
-
-analogie.
-Art. 28
+acquis au moins la moitié des points ECTS exigés à la HEFSM pour l’obtention du
+diplôme de fin d’études, dont ceux pour le travail de bachelor conformément à
+l’annexe 1, let. A, ch. 9, et ceux pour le travail de master conformément à l’annexe 2, let. A, ch. 6.18
+Art. 2719
+Art. 2820
 
 Note finale
 
-1 La note finale de la filière bachelor est la moyenne des notes obtenues dans les
+La note finale de la filière est la moyenne des notes obtenues dans les modules des
+études de base et de la spécialisation, pondérée par les points ECTS associés à ces
+modules.
+Art. 2921
 
-différents modules des études spécialisées, pondérée selon les points ECTS associés
-aux modules.
-2 La note finale de la filière master est la moyenne des notes obtenues dans tous les
+Réussite de la filière d’études
 
-modules, pondérée selon les points ECTS associés aux modules.
-Art. 29
-
-Réussite des études
-
-Les études sont réputées réussies lorsque l’étudiant:
+La filière est réputée réussie lorsque l’étudiant:
 a.
 
-a achevé tous les modules et les cours obligatoires avec les évaluations de
-compétences requises;
+a obtenu la validation de tous les modules des études de base et de la spécialisation choisie, et qu’il
 
 b.
 
-a obtenu les points ECTS nécessaires; et
-
-c.
-
-n’a obtenu aucune note inférieure à 2,5.
+a suivi et obtenu la validation d’autant de cours à option obligatoires que
+nécessaire pour obtenir le nombre points ECTS requis.
 
 Art. 30
 
@@ -607,22 +727,45 @@ Diplôme et certificat pour les prestations fournies
 diplôme ainsi qu’un certificat indiquant les prestations fournies.
 2 Le diplôme est délivré avec les appréciations suivantes:
 
+18
+19
+20
+21
+
+10
+
 Note 6,00
-à partir de la note 5,50
-à partir de la note 5,00
-à partir de la note 4,50
-à partir de la note 4,00
-8
 
 = summa cum laude
+
+à partir de la note 5,50
+
 = insigni cum laude
+
+à partir de la note 5,00
+
 = magna cum laude
+
+à partir de la note 4,50
+
 = cum laude
+
+à partir de la note 4,00
+
 = rite
 
-Ordonnance sur la HEFSM
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
 
 415.012
+
+O sur la HEFSM
 
 3 Quiconque ne remplit pas les conditions d’obtention du diplôme n’obtient qu’un
 
@@ -659,14 +802,12 @@ Section 5
 
 Evaluations de compétences
 
-Art. 33
+Art. 3322
 
 Généralités
 
-1 Une évaluation de compétences notée a lieu à la fin de chaque cours. Plusieurs
-
-cours d’un même module peuvent être regroupés dans une évaluation de compétences commune.
-2 Par évaluation de compétences on entend:
+1 Une évaluation de compétences a lieu à la fin de chaque cours.
+2 Par évaluations de compétences, on entend:
 
 a.
 
@@ -674,29 +815,42 @@ les examens oraux et écrits;
 
 b.
 
-toute autre forme de contrôle de compétences, en particulier les travaux
-écrits, les exposés, les leçons d’examen et les stages.
+les autres formes de contrôles de compétences telles que les travaux semestriels, les exposés, les examens de motricité sportive, les leçons d’examen,
+les stages et les travaux de groupe.
 
-3 La présence régulière aux cours est obligatoire pour pouvoir participer aux évalua-
+3 Plusieurs cours du même module peuvent être regroupés dans une évaluation de
 
-tions de compétences.
-Art. 34
+compétences commune.
+4 Une évaluation de compétences peut se composer de plusieurs évaluations de
 
-Calendrier et langues
+compétences partielles.
+5 L’admission à l’évaluation de compétences correspondant à un cours est subor-
 
-1 Les évaluations de compétences ont généralement lieu à la fin de chaque semestre
+donnée au respect des règles d’assiduité définies dans le livret des modules. La
+direction des études peut, sur demande, autoriser un étudiant qui n’a pas respecté les
+règles d’assiduité à se présenter à l’évaluation de compétences si ses absences sont
+excusables.
+22
 
-ainsi qu’avant le début du semestre d’automne (session d’examens).
-2 Les évaluations de compétences doivent en principe être réalisées dans la langue
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
 
-d’enseignement. La direction du cours peut autoriser d’autres langues.
-
-9
+11
 
 415.012
-Art. 35
+Art. 3423
 
 Sport et activité physique
+
+Langue
+
+1 Les évaluations de compétences doivent être réalisées dans la langue d’ensei-
+
+gnement.
+2 Lorsqu’un cours a été dispensé entièrement ou partiellement en anglais, la direc-
+
+tion des études peut autoriser ou ordonner que la langue d’examen soit l’anglais.
+Art. 35
 
 Examinateurs
 
@@ -738,22 +892,44 @@ Appréciation des évaluations de compétences; notes
 3 Echelle:
 
 Note de 5,75 à 6,00
-Note de 5,25 à 5,70
-Note de 4,75 à 5,20
-Note de 4,25 à 4,70
-Note de 4,00 à 4,20
-Note de 1,00 à 3,95
 
 = excellent
+
+Note de 5,25 à 5,70
+
 = très bien
+
+Note de 4,75 à 5,20
+
 = bien
+
+Note de 4,25 à 4,70
+
 = satisfaisant
+
+Note de 4,00 à 4,20
+
 = suffisant
+
+Note de 1,00 à 3,95
+
 = insuffisant
 
 4 Exceptionnellement, l’évaluation peut être exprimée sous forme des appréciations
 
 «réussi» (> suffisant) ou «non réussi» (< suffisant).
+
+23
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
 Art. 38
 
 Absences et interruption
@@ -768,13 +944,7 @@ une convocation, les maladies et accidents attestés par un certificat médical 
 le décès d’un proche.
 3 La direction des études peut accepter d’autres raisons fondées.
 
-10
-
-Ordonnance sur la HEFSM
-
 Art. 39
-
-415.012
 
 Tricherie
 
@@ -790,10 +960,10 @@ Art. 40
 
 Note de module
 
-1 La note de module est la moyenne des notes obtenues dans les différents cours du
+1 Si un module se compose de plusieurs cours, la note de module est la moyenne des
 
-module pondérées par les points ECTS qui leur sont associés. Le calcul est arrondi
-au vingtième de point.
+notes obtenues dans tous les cours de ce module, pondérée par les points ECTS
+associés à ces cours. Le calcul est arrondi au centième de point.24
 2 Si un étudiant suit plus de cours qu’il n’est nécessaire pour atteindre le nombre de
 
 points ECTS minimal dans un module, les cours pris en compte sont ceux où il
@@ -802,9 +972,9 @@ Art. 41
 
 Réussite d’un module
 
-1 Un module est validé lorsque la note de module atteint au moins 4,00 et qu’aucune
+1 Un module est validé lorsque la note de module atteint au moins 4,00 et qu'aucune
 
-note de cours n’est inférieure à 2,50.
+note de cours n'est inférieure à 2,50.
 2 Lorsqu’un module est validé, le nombre total de points ECTS associés au module
 
 est attribué. S’il n’est pas validé, aucun point ECTS n’est attribué.
@@ -820,6 +990,17 @@ Notification des résultats et consultation des dossiers
 1 Les résultats des évaluations de compétences sont notifiés aux étudiants au plus
 
 tard deux mois après la fin de chaque session d’examen.
+24
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+13
+
+415.012
+
+Sport et activité physique
+
 2 Les étudiants ont le droit de consulter leurs dossiers d’examen après la notification
 
 des résultats.
@@ -833,13 +1014,6 @@ Répétition de l’examen
 
 pour les études.
 4 Si l’évaluation de compétences est répétée, c’est la meilleure note qui est retenue.
-
-11
-
-415.012
-
-Sport et activité physique
-
 5 L’examinateur fixe la forme de l’examen à répéter. Celui-ci peut prendre une
 
 forme différente de l’évaluation de compétences initiale ou se présenter sous une
@@ -867,25 +1041,66 @@ au moins trois ans.
 
 Chapitre 3
 
-Formation des entraîneurs
+Formation des entraîneurs et autres filières de formation25
 
 Art. 47
-1 L’OFSPO propose, en collaboration avec la fédération faîtière du sport suisse, des
 
-formations reconnues par l’Office fédéral de la formation professionnelle et de la
-technologie, qui permettent d’obtenir les qualifications professionnelles suivantes:
+Formation des entraîneurs26
+
+1 La HEFSM propose, en collaboration avec Swiss Olympic et l’association profes-
+
+sionnelle des entraîneurs de sport de performance et de sport d’élite, des formations
+reconnues par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation,
+qui permettent d’obtenir les qualifications professionnelles suivantes:27
 a.
+25
+26
+27
+
+14
 
 entraîneur de sport de performance avec brevet fédéral;
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+415.012
+
+O sur la HEFSM
 
 b.
 
 entraîneur de sport d’élite diplômé.
 
-2 La fédération faîtière du sport suisse est l’organisation du monde du travail com-
+2 Swiss Olympic est, avec l’association professionnelle des entraîneurs de sport de
 
-pétente pour l’édiction de règlements selon l’art. 28, al. 2, de la loi fédérale du
-13 décembre 2002 sur la formation professionnelle2.
+performance et de sport d’élite, l’organisation du monde du travail compétente pour
+l’édiction des règlements selon l’art. 28, al. 2, de la loi fédérale du 13 décembre
+2002 sur la formation professionnelle28.29
+Art. 47a30
+
+Autres filières de formation
+
+La HEFSM peut proposer les autres filières de formation suivantes:
+a.
+
+pour les étudiants des hautes écoles pédagogiques ou les étudiants qui étudient les sciences du sport ou une discipline apparentée dans les hautes
+écoles universitaires, des formations dans des sports spécifiques;
+
+b.
+
+pour les moniteurs de sport, les enseignants de sport et d’autres personnes
+intéressées issues de domaines apparentés au sport, des cours de formation et
+de formation continue sur des thèmes propres au sport;
+
+c.
+
+pour les moniteurs de sport, des filières de formation continue dans le
+domaine de la formation des formateurs, notamment les filières qui mènent
+au certificat de la Fédération suisse pour la formation continue.
 
 Chapitre 4
 
@@ -898,17 +1113,6 @@ entraîneurs, des émoluments sont prélevés.
 2 Les étudiants qui n’acquittent pas les taxes d’études ou qui les acquittent avec du
 
 retard sont exclus de l’ensemble des cours du semestre correspondant.
-
-2
-
-12
-
-RS 412.10
-
-Ordonnance sur la HEFSM
-
-415.012
-
 3 Le semestre auquel s’applique l’exclusion est comptabilisé dans la durée totale des
 
 études.
@@ -924,22 +1128,40 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
+28
+29
+30
+31
+
 l’ordonnance du 1er juin 1978 concernant l’éducation physique dans les
-écoles professionelles3;
+écoles professionelles31;
+
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+[RO 1978 1240, 1998 1833 art. 2 let. p]
+
+15
+
+415.012
+
+Sport et activité physique
 
 2.
 
 l’ordonnance du 11 décembre 1987 concernant les exigences minimales des
-examens pour l’obtention des diplômes I et II de maître d’éducation physique4;
+examens pour l’obtention des diplômes I et II de maître d’éducation physique32;
 
 3.
 
-l’ordonnance du 21 janvier 1992 fixant les indemnités des cours de perfectionnement pour l’enseignement de la gymnastique et des sports5;
+l’ordonnance du 21 janvier 1992 fixant les indemnités des cours de perfectionnement pour l’enseignement de la gymnastique et des sports33;
 
 4.
 
 l’ordonnance du DDPS du 14 janvier 2005 sur les filières d’études bachelor
-et master en sport de la haute école fédérale de sport6.
+et master en sport de la haute école fédérale de sport34.
 
 Art. 50
 
@@ -955,146 +1177,212 @@ de Macolin in Sport» ou de «Bachelor of Science Haute école fédérale de spo
 Macolin in Sports».
 2 Jusqu’à l’entrée en vigueur de la loi du 30 septembre 2011 sur l’encouragement et
 
-la coordination des hautes écoles7, les diplômes des filières d’études sont délivrés
+la coordination des hautes écoles35, les diplômes des filières d’études sont délivrés
 conjointement par la HEFSM et par la Haute école spécialisée bernoise.
 3 Le droit actuel reste applicable aux personnes qui ont déjà commencé leurs études
 
 au moment de l’entrée en vigueur de la présente ordonnance; la présente ordonnance
 s’applique dans tous les cas aux personnes qui commencent leurs études au semestre
 d’hiver 2012/2013.
+4 Pour les personnes ayant déjà entamé une filière d’études lors de l’entrée en
+
+vigueur de la modification du 12 mars 201636 de la présente ordonnance, le droit
+applicable est le droit qui était en vigueur au début de leurs études dans ladite filière.37
 Art. 51
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
 
-3
-4
-5
-6
-7
+32
+33
+34
+35
+36
+37
 
-[RO 1978 1240, 1998 1833 art. 2 let. p]
+16
+
 [RO 1988 243, 1996 3113]
 [RO 1992 492, 1996 3114]
 [RO 2005 487, 2006 4787 ch. II, 2007 4299, 2010 3869]
 FF 2011 6863
+RO 2016 939
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
 
-13
+O sur la HEFSM
+
+415.012
+Annexe 138
+(art. 24, al. 1)
+
+Contenu des études dans la filière bachelor
+A.
+
+Etudes de base
+
+1.
+
+«Bases de biologie et bases des sciences de l’entraînement», avec des cours
+permettant d’acquérir des bases en biologie, en sciences de l’entraînement et
+en sciences du mouvement.
+
+2.
+
+«Bases de didactique du sport», avec des cours sur les concepts et les principes de l’enseignement du sport.
+
+3.
+
+«Bases de management du sport», avec des cours sur l’économie d’entreprise ainsi que sur les fondements et les structures du système du sport
+suisse.
+
+4.
+
+«Travaux scientifiques», avec des cours sur le travail scientifique et la
+recherche en sciences du sport.
+
+5.
+
+«Culture du sport et du mouvement», avec des cours sur la culture du sport
+et du mouvement ainsi que sur l’encouragement du sport en Suisse.
+
+6
+
+«Pratique sportive», avec des cours sur les sports d’équipes, la gymnastique
+aux agrès, l’athlétisme, la natation, le mouvement et la création, les sports de
+combat, les sports de neige et les sports de plein air.
+
+7.
+
+«Médias et communication», avec des cours sur la communication et les
+médias.
+
+8.
+
+«Semestre d’immersion», avec des cours permettant de préparer, réaliser et
+finaliser le semestre d’immersion.
+
+9.
+
+«Travail de bachelor», avec des cours permettant de concevoir et d’élaborer
+le travail de bachelor.
+
+B.
+
+Spécialisation en didactique du sport
+«Didactique du sport», avec des cours sur la didactique du sport appliquée
+aux domaines Education physique, Sport de performance, Travail d’intégration dans le sport et Encouragement de l’activité physique.
+
+C.
+
+Spécialisation en management du sport
+«Management du sport», avec des cours sur la direction et l’organisation, le
+marketing, les événements sportifs et les installations sportives.
+
+38
+
+Nouvelle teneur selon le ch. II de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+17
 
 415.012
 
 Sport et activité physique
 
-Annexe 1
-(Art. 24)
+Annexe 239
+(art. 24, al. 2)
 
-Modules et cours de la filière bachelor
-A
+Contenu des études dans la filière master
+A.
 
 Etudes de base
-Les études de base sont constituées d’un module qui comporte des cours sur
-les thèmes suivants: sciences du sport; travail scientifique; compétences
-transversales et bases de l’entraînement.
-
-B
-
-Etudes spécialisées
 
 1.
 
-Module «Sciences du sport»
-Ce module comporte les cours suivants: théorie du mouvement; théorie de
-l’entraînement; activité physique, sport et santé; psychologie du sport;
-médecine du sport; management du sport.
+«Méthodes de travail scientifiques», avec des cours sur les méthodes de
+recherche, les statistiques, la recherche et le développement dans le sport
+d’élite ainsi que la rédaction de travaux scientifiques.
 
 2.
 
-Module «Travail scientifique»
-Ce module comporte les cours suivants: rédaction scientifique; statistiques;
-méthodologie; anglais; informatique.
+«Sciences de l’entraînement 1», avec des cours sur la physiologie de la
+performance et le diagnostic ainsi que sur le développement des athlètes de
+la relève et le développement de la performance.
 
 3.
 
-Module «Compétences transversales»
-Ce module comporte les cours suivants: économie d’entreprise; sport et
-environnement; expérience pratique dans la formation.
+«Sciences de l’entraînement 2», avec des cours de psychologie du sport et
+de coaching ainsi que de technique et tactique.
 
 4.
 
-Module «Formation pratique et méthodologique en sport»
-Ce module comporte des cours sur les jeux sportifs, les sports de neige, les
-sports aquatiques, les sports de plein air, les sports individuels et les sports
-en salle.
+«Management du sport 1», avec des cours d’économie du sport, de droit
+appliqué au sport et d’éthique dans le domaine du sport d’élite.
 
 5.
 
-Module «Domaines extrascolaires»
-Ce module comporte les cours suivants: sport de compétition; sport-santé;
-sport de loisirs; alimentation; analyse du mouvement; médias et communication; méthodes de monitorage; expérience pratique dans le secteur extrascolaire.
+«Management du sport 2», avec des cours de management stratégique du
+sport, de marketing du sport et de communication dans le sport.
 
 6.
 
-Module «Science de l’éducation»
-Ce module comporte des cours sur les sciences de l’éducation, la didactique
-générale et la didactique spécialisée.
+«Mémoire de master», avec des cours sur la disposition du mémoire et sur le
+travail de master.
 
-7.
+B.
 
-14
+Spécialisation en sciences de l’entraînement
 
-Module «Travail de bachelor»
-
-Ordonnance sur la HEFSM
-
-415.012
-Annexe 2
-(Art. 24)
-
-Modules et cours de la filière master
 1.
 
-Module «Bases scientifiques»
-Ce module comporte des cours sur les méthodes de recherche dans les
-sciences du sport, sur la recherche et le développement dans le sport d’élite
-et sur la rédaction scientifique.
+«Sciences de l’entraînement, spécialisation 1», avec des cours sur l’entraînement de l’athlétisme ainsi que sur le développement des athlètes de la relève
+et le développement de la performance.
 
 2.
 
-Module «Sciences de l’entraînement 1»
-Ce module comporte les cours suivants: condition physique; relève et développement de la performance; psychologie du sport et coaching; physiothérapie et médecine du sport; technique et tactique.
+«Sciences de l’entraînement, spécialisation 2, avec des cours sur les méthodes de recherche en sciences de l’entraînement, la psychologie du sport et
+le coaching, la médecine du sport et la physiothérapie du sport.
 
 3.
 
-Module «Management du sport 1»
-Ce module comporte les cours suivants: économie du sport; sport et droit;
-management stratégique et sport; marketing du sport et communication.
+«Stage», avec un stage dans le domaine des sciences de l’entraînement.
 
-4.
+C.
 
-Module «Thèse»
-Ce module comporte les cours suivants: colloque de recherche et travail de
-master.
+Spécialisation en management du sport
 
-et
-5.
+1.
 
-Module «Sciences de l’entraînement 2» pour la spécialisation «sciences de
-l’entraînement».
-Ce module comporte les cours suivants: condition physique; relève et développement de la performance; psychologie du sport et coaching; stage.
+«Management du sport, spécialisation 1», avec des cours sur la politique des
+fédérations sportives à l’échelle internationale, la politique du sport d’élite à
+l’échelle internationale et le management des événements sportifs internationaux.
 
-ou
-6.
+39
 
-Module «Management du sport 2» pour la spécialisation «management du
-sport».
-Ce module comporte les cours suivants: sport et gestion d’évènements
-internationaux; innovation et technologie dans le sport; stage.
+18
 
-15
+Nouvelle teneur selon le ch. II de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+O sur la HEFSM
 
 415.012
 
-16
+2.
+
+«Management du sport, spécialisation 2», avec des cours sur la gestion des
+ressources, la gestion de l’innovation et les méthodes de recherche en économie du sport.
+
+3.
+
+«Stage», avec un stage dans le domaine du management du sport.
+
+19
+
+415.012
+
+20
 
 Sport et activité physique
