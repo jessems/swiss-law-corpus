@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "421.17"
 title: "Gebührentarif der Schweizerischen Rheinhäfen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/16204/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/16205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3768"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 421.17
 
 Gebührentarif der Schweizerischen Rheinhäfen
-Vom 4. Dezember 2008 (Stand 1. Januar 2011)
+Vom 4. Dezember 2008 (Stand 1. April 2016)
 
 Die Schweizerischen Rheinhäfen,
 gestützt auf § 33 des Staatsvertrags über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft
@@ -636,22 +636,73 @@ c. * Aufwand für zusätzlich benötigte Abklärungen
 nach Aufwand
 d. * Fotobogen pro Seite
 10.00
-§ 10
-Schlussbestimmungen
+§ 9a *
+
+Lotsendienst im Abschnitt Mittlere Rheinbrücke Basel – UW
+Birsfelden (berg- und talwärts)
 1
-Der Beschluss des Regierungsrates des Kantons Basel-Landschaft Nummer
-178 vom 11. Dezember 20072) sowie der Beschluss des Regierungsrates des
-Kantons Basel-Stadt Nummer 07/37/17 vom 20. November 2007, Ziffer 4 und
-5, werden aufgehoben.
+Schiffe bis 2‘000 Tonnen
+a.
+Grundtarif
+86.00
+b.
+Samstagstarif
+108.00
+c.
+Sonntagstarif
+129.00
+d.
+Feiertagstarif
+172.00
+e.
+Nachtzuschlag2) (zusätzlich zum Grundtarif)
+25.00
 2
-Der Anhang II zur Hafenordnung für die Rheinhäfen beider Basel vom
-7./14. September 19733) wird aufgehoben.
-3
-Die Regierungen der Vertragskantone Basel-Landschaft und Basel-Stadt haben diesen Gebührentarif genehmigt. Er ist zu publizieren und wird am 1. Januar 2009 wirksam.
+Schiffe länger als 100 m oder grösser als 2‘000 Tonnen
+a.
+Grundtarif
+100.00
+b.
+Samstagstarif
+125.00
+c.
+Sonntagstarif
+150.00
+d.
+Feiertagstarif
+200.00
+3)
+e.
+Nachtzuschlag (zusätzlich zum Grundtarif)
+25.00
+§ 9b *
+
+Lotsendienst im Abschnitt Basel – Rheinfelden (berg- und talwärts)
+1
+Schiffe über 110 m bis 125 m
+a.
+Grundtarif
+140.00
+b.
+Samstagstarif
+175.00
+c.
+Sonntagstarif
+210.00
+d.
+Feiertagstarif
+280.00
+e.
+Nachtzuschlag4) (zusätzlich zum Grundtarif)
+25.00
 
 1) Übereinkommen über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt vom 9. September 1996 (Ratifikationsurkunde von der Schweiz am 16. Juli 1998 hinterlegt, in Kraft getreten am 1. November 2009).
-2) GS 36.432, SGS 421.17
-3) SGS 421.13
+2) Der Nachtzuschlag fällt vom 1. April bis 30. September von 20.00 Uhr bis 06.00 Uhr an, vom 1. Oktober bis am 31. März
+von 19.00 Uhr bis 07.00 Uhr.
+3) Der Nachtzuschlag fällt vom 1. April bis 30. September von 20.00 Uhr bis 06.00 Uhr an, vom 1. Oktober bis am 31. März
+von 19.00 Uhr bis 07.00 Uhr.
+4) Der Nachtzuschlag fällt vom 1. April bis 30. September von 20.00 Uhr bis 06.00 Uhr an, vom 1. Oktober bis am 31. März
+von 19.00 Uhr bis 07.00 Uhr.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -660,6 +711,122 @@ GS 37.0213
 421.17
 
 8
+2
+
+Schubverband
+a.
+Grundtarif
+b.
+Samstagstarif
+c.
+Sonntagstarif
+d.
+Feiertagstarif
+e.
+Nachtzuschlag1) (zusätzlich zum Grundtarif)
+
+200.00
+250.00
+300.00
+400.00
+25.00
+
+§ 9c *
+Lotsendienst im Abschnitt Basel – Augst (berg- und talwärts)
+1
+Alle Schiffe
+a.
+Grundtarif
+256.00
+b.
+Samstagstarif
+320.00
+c.
+Sonntagstarif
+384.00
+d.
+Feiertagstarif
+512.00
+e.
+Nachtzuschlag2) (zusätzlich zum Grundtarif)
+25.00
+§ 9d *
+
+Lotsendienst im Abschnitt Birsfelden – Augst (berg- und talwärts)
+1
+Alle Schiffe
+a.
+Grundtarif
+156.00
+b.
+Samstagstarif
+195.00
+c.
+Sonntagstarif
+234.00
+d.
+Feiertagstarif
+312.00
+e.
+Nachtzuschlag3) (zusätzlich zum Grundtarif)
+25.00
+§ 9e *
+Allgemeine Dienstleistung der Lotsen
+1
+Wartezeit und übriger Personaleinsatz (unabhängig der Lotsentätigkeit)
+a.
+Grundtarif
+100.00
+b.
+Samstagstarif
+125.00
+c.
+Sonntagstarif
+150.00
+d.
+Feiertagstarif
+200.00
+§ 10
+
+Schlussbestimmungen
+
+1) Der Nachtzuschlag fällt vom 1. April bis 30. September von 20.00 Uhr bis 06.00 Uhr an, vom 1. Oktober bis am 31. März
+von 19.00 Uhr bis 07.00 Uhr.
+2) Der Nachtzuschlag fällt vom 1. April bis 30. September von 20.00 Uhr bis 06.00 Uhr an, vom 1. Oktober bis am 31. März
+von 19.00 Uhr bis 07.00 Uhr.
+3) Der Nachtzuschlag fällt vom 1. April bis 30. September von 20.00 Uhr bis 06.00 Uhr an, vom 1. Oktober bis am 31. März
+von 19.00 Uhr bis 07.00 Uhr.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
+
+9
+
+421.17
+
+1
+
+Der Beschluss des Regierungsrates des Kantons Basel-Landschaft Nummer
+178 vom 11. Dezember 20071) sowie der Beschluss des Regierungsrates des
+Kantons Basel-Stadt Nummer 07/37/17 vom 20. November 2007, Ziffer 4 und
+5, werden aufgehoben.
+2
+Der Anhang II zur Hafenordnung für die Rheinhäfen beider Basel vom
+7./14. September 19732) wird aufgehoben.
+3
+Die Regierungen der Vertragskantone Basel-Landschaft und Basel-Stadt haben diesen Gebührentarif genehmigt. Er ist zu publizieren und wird am 1. Januar 2009 wirksam.
+
+1) GS 36.432, SGS 421.17
+2) SGS 421.13
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0213
+
+421.17
+
+10
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -862,13 +1029,63 @@ eingefügt
 
 GS 37.0377
 
+30.11.2015
+
+01.04.2016
+
+§ 9a
+
+eingefügt
+
+GS 2016.054
+
+30.11.2015
+
+01.04.2016
+
+§ 9b
+
+eingefügt
+
+GS 2016.054
+
+30.11.2015
+
+01.04.2016
+
+§ 9c
+
+eingefügt
+
+GS 2016.054
+
+30.11.2015
+
+01.04.2016
+
+§ 9d
+
+eingefügt
+
+GS 2016.054
+
+30.11.2015
+
+01.04.2016
+
+§ 9e
+
+eingefügt
+
+GS 2016.054
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0213
 
 421.17
 
-9
+11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1070,6 +1287,56 @@ GS 37.0377
 eingefügt
 
 GS 37.0377
+
+§ 9a
+
+30.11.2015
+
+01.04.2016
+
+eingefügt
+
+GS 2016.054
+
+§ 9b
+
+30.11.2015
+
+01.04.2016
+
+eingefügt
+
+GS 2016.054
+
+§ 9c
+
+30.11.2015
+
+01.04.2016
+
+eingefügt
+
+GS 2016.054
+
+§ 9d
+
+30.11.2015
+
+01.04.2016
+
+eingefügt
+
+GS 2016.054
+
+§ 9e
+
+30.11.2015
+
+01.04.2016
+
+eingefügt
+
+GS 2016.054
 
 * Änderungstabellen am Schluss des Erlasses
 
