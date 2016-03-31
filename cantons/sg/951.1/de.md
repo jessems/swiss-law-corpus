@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/74055/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/74057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Verwaltungsrechtspflege
-vom 16. Mai 1965 (Stand 1. Januar 2016)
+vom 16. Mai 1965 (Stand 1. April 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrats vom 26. April 19631 Kenntnis genommen
@@ -194,9 +194,8 @@ Die Handlungsfähigkeit für das Verwaltungsverfahren richtet sich nach dem
 Schweizerischen Zivilgesetzbuch5, soweit das öffentliche Recht nichts anderes bestimmt.
 1
 
-Ist ein Beteiligter oder sein Vertreter unfähig, die Angelegenheit gehörig zu
-führen, so kann die Behörde die Bestellung eines Rechtsbeistandes verlangen.
-Wird der Aufforderung keine Folge geleistet, so kann die Kindes- und Erwachsenenschutzbehörde auf Kosten des Beteiligten einen Rechtsbeistand bestellen.
+Ist ein Beteiligter oder sein Vertreter unfähig, die Angelegenheit gehörig zu führen, so kann die Behörde die Bestellung eines Rechtsbeistandes verlangen. Wird
+der Aufforderung keine Folge geleistet, so kann die Kindes- und Erwachsenenschutzbehörde auf Kosten des Beteiligten einen Rechtsbeistand bestellen.
 2
 
 Art. 10
@@ -252,9 +251,7 @@ Art. 11bis*
 
 Elektronische Einreichung
 
-Eingaben und Beilagen können elektronisch eingereicht werden, wenn die
-Behörde diese Form zugelassen hat. Die Behörde veröffentlicht ihre Adresse für
-elektronische Eingaben im Internet.
+Eingaben und Beilagen können elektronisch eingereicht werden, wenn die Behörde diese Form zugelassen hat. Die Behörde veröffentlicht ihre Adresse für elektronische Eingaben im Internet.
 1
 
 Bei elektronischer Übermittlung muss das Dokument, das die Eingabe und die
@@ -276,8 +273,7 @@ Auskunftspersonen und Zeugen, durch Beizug von Urkunden, Amtsberichten und
 Sachverständigen, durch Augenschein sowie auf andere geeignete Weise.
 1
 
-Sind zur Wahrung des öffentlichen Interesses keine besonderen Erhebungen
-nötig, so sind nur die von den Beteiligten angebotenen und die leicht zugänglichen
+Sind zur Wahrung des öffentlichen Interesses keine besonderen Erhebungen nötig, so sind nur die von den Beteiligten angebotenen und die leicht zugänglichen
 Beweise über erhebliche Tatsachen aufzunehmen.
 2
 
@@ -292,9 +288,7 @@ Art. 13*
 
 b) Aussagen
 
-Für den Beweis durch Parteiaussagen, Zeugen und Sachverständige gelten
-sachgemäss die Vorschriften der Schweizerischen Zivilprozessordnung vom
-19. Dezember 2008.7
+Für den Beweis durch Parteiaussagen, Zeugen und Sachverständige gelten sachgemäss die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.7
 1
 
 Art. 14
@@ -495,9 +489,8 @@ Art. 26*
 
 c) öffentliche Bekanntmachung
 
-Verfügungen werden durch Veröffentlichung im amtlichen Publikationsorgan
-eröffnet, wenn der Betroffene unbekannten Aufenthaltes ist und keinen Vertreter
-mit Wohnsitz oder Sitz in der Schweiz hat oder wenn er im Ausland Wohnsitz oder
+Verfügungen werden durch Veröffentlichung im amtlichen Publikationsorgan eröffnet, wenn der Betroffene unbekannten Aufenthaltes ist und keinen Vertreter mit
+Wohnsitz oder Sitz in der Schweiz hat oder wenn er im Ausland Wohnsitz oder
 Sitz hat und keine Zustelladresse bezeichnet.
 1
 
@@ -528,8 +521,8 @@ Art. 28
 
 Widerruf
 
-Verfügungen können durch die erlassende Behörde oder durch die Aufsichtsbehörde geändert oder aufgehoben werden, wenn der Widerruf die Betroffenen
-nicht belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
+Verfügungen können durch die erlassende Behörde oder durch die Aufsichtsbehörde geändert oder aufgehoben werden, wenn der Widerruf die Betroffenen nicht
+belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
 1
 
 Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig
@@ -555,8 +548,7 @@ Ausübung bestimmt waren, ohne Entschädigung zurückfordern.
 1
 
 Wird an solchen Urkunden oder anderen Sachen ein schutzwürdiges Interesse
-glaubhaft gemacht, so können sie wieder ausgehändigt werden, nachdem die
-Behörde sie als ungültig gekennzeichnet hat.
+glaubhaft gemacht, so können sie wieder ausgehändigt werden, nachdem die Behörde sie als ungültig gekennzeichnet hat.
 2
 
 11
@@ -836,9 +828,7 @@ b) Verwaltungsrekurskommission als Vorinstanz des Verwaltungsgerichtes
 Bei der Verwaltungsrekurskommission können mit Rekurs angefochten werden:
 a) Sozialhilfe: Verfügungen auf Rückerstattung finanzieller Sozialhilfe;
 b) Arbeitnehmerschutz:
-1. Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes
-zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die
-Arbeits- und Ruhezeit, den Sonderschutz der jugendlichen und weiblichen Arbeitnehmer und die Betriebsordnung;
+1. Verfügungen der zum Vollzug des eidgenössischen Arbeitsgesetzes zuständigen Stellen betreffend die Anwendbarkeit des Gesetzes, die Arbeitsund Ruhezeit, den Sonderschutz der jugendlichen und weiblichen Arbeitnehmer und die Betriebsordnung;
 2. Verfügungen der zum Vollzug des Bundesgesetzes über die Heimarbeit
 zuständigen Stelle;
 c) Berufsbildung: Verfügungen des Amtes für Berufsbildung gegenüber Lehrbetrieben und Lehrlingen;
@@ -856,7 +846,7 @@ des Kantons oder der Schätzungskommission im Kostenverlegungsverfahren nach Was
 Arbeitsbeschaffungskontos;
 4. Verfügungen und Entscheide der zuständigen Behörde bei Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 Bst. b und
 Art. 122 Abs. 2 des Baugesetzes;
-f) Jagd: Entscheide des Wildschadenschätzers;
+f)* …
 g) öffentliche Dienstpflichten:
 1. Verfügungen der Feuerschutzkommission betreffend die Feuerwehrdienstpflicht oder die Ersatzsteuerpflicht;
 2. Verfügungen der Feuerschutzkommission betreffend die Wind- und
@@ -876,8 +866,9 @@ h) Abgaben:
 sowie Verzugszinsen;
 3. Entscheide des Gemeinderates betreffend die Veranlagung zum Feuerwehrdienstersatz;
 4. Einspracheentscheide der Militärpflichtersatzverwaltung;
-5. selbständige Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt über Gebühren, Taxen, Beiträge und
-andere öffentlich-rechtliche Geldleistungen Privater sowie über öffentlich-rechtliche Sicherheitsleistungen und Rückerstattungen Privater;
+5. selbständige Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen
+öffentlich-rechtlichen Anstalt über Gebühren, Taxen, Beiträge und andere
+öffentlich-rechtliche Geldleistungen Privater sowie über öffentlich-rechtliche Sicherheitsleistungen und Rückerstattungen Privater;
 6. Verfügungen des zuständigen Departementes über Perimeterbeiträge an
 das Rheinunternehmen;
 7. Verfügungen des zuständigen Departementes über die Beiträge der
@@ -940,8 +931,7 @@ Art. 43bis*
 
 e) Departement
 
-Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicherungsgericht oder an die Regierung offensteht, können mit Rekurs beim
-zuständigen Departement angefochten werden:
+Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicherungsgericht oder an die Regierung offensteht, können mit Rekurs beim zuständigen Departement angefochten werden:
 a) Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen
 Anstalt, ausgenommen der Verwaltungskommission der Gebäudeversicherungsanstalt;
 b) Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule des Kantons St.Gallen, des Verwaltungsrates der Spitalverbunde und des Gesundheitsrates.
@@ -963,8 +953,8 @@ Art. 44*
 
 g) bei vorsorglichen und Vollstreckungsmassnahmen von Verwaltungsbehörden
 
-Vorsorgliche Massnahmen und Vollstreckungsmassnahmen von Verwaltungsbehörden, eingeschlossen die Androhung des Vollstreckungszwangs, sind bei der
-in der Hauptsache zuständigen Rekursinstanz anfechtbar.
+Vorsorgliche Massnahmen und Vollstreckungsmassnahmen von Verwaltungsbehörden, eingeschlossen die Androhung des Vollstreckungszwangs, sind bei der in
+der Hauptsache zuständigen Rekursinstanz anfechtbar.
 1
 
 Für die Regierung entscheidet das zuständige Departement, für die übrigen
@@ -1180,8 +1170,8 @@ Art. 58*
 
 Ergänzende Vorschriften
 
-Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich der Rekurs
-sachgemäss nach den Vorschriften des zweiten Teils dieses Gesetzes über das Verfahren vor den Verwaltungsbehörden.
+Soweit dieser Abschnitt nichts anderes bestimmt, richtet sich der Rekurs sachgemäss nach den Vorschriften des zweiten Teils dieses Gesetzes über das Verfahren
+vor den Verwaltungsbehörden.
 1
 
 Gegen Entscheide der Verwaltungsrekurskommission und des Versicherungsgerichtes sind Wiedererwägungsgesuche nicht zulässig.
@@ -1564,8 +1554,7 @@ Art. 83
 Frist
 
 Das Wiederaufnahmebegehren kann innert drei Monaten eingereicht werden,
-nachdem der Betroffene vom Wiederaufnahmegrund Kenntnis erhalten hat,
-spätestens aber innert zehn Jahren seit der Eröffnung der Verfügung oder des Entscheides.
+nachdem der Betroffene vom Wiederaufnahmegrund Kenntnis erhalten hat, spätestens aber innert zehn Jahren seit der Eröffnung der Verfügung oder des Entscheides.
 1
 
 Das Wiederaufnahmebegehren, mit dem geltend gemacht wird, die Verfügung
@@ -1654,8 +1643,7 @@ d) Verwaltungsrekurskommission oder Versicherungsgericht entscheidet das
 Verwaltungsgericht.
 1
 
-Der Entscheid nach Abs. 1 Bst. a dieser Bestimmung kann mit Rekurs an das
-zuständige Departement, der Entscheid nach Abs. 1 Bst. b dieser Bestimmung mit
+Der Entscheid nach Abs. 1 Bst. a dieser Bestimmung kann mit Rekurs an das zuständige Departement, der Entscheid nach Abs. 1 Bst. b dieser Bestimmung mit
 Rekurs an die Regierung weitergezogen werden. Der Rekursentscheid kann mit
 Beschwerde beim Verwaltungsgericht angefochten werden.
 2
@@ -1761,8 +1749,7 @@ Art. 93sexies* c) Weiterzug
 Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel weitergezogen werden wie der Entscheid, dessen Erläuterung beantragt wird.
 1
 
-Entspricht die Behörde oder das Gericht dem Gesuch, wird der Entscheid neu
-eröffnet.
+Entspricht die Behörde oder das Gericht dem Gesuch, wird der Entscheid neu eröffnet.
 2
 
 Art. 93septies* Berichtigung
@@ -1981,9 +1968,7 @@ Art. 105
 b) Handlungen, Duldungen, Unterlassungen
 
 Ist die Verfügung oder der Entscheid auf Vornahme einer Handlung, auf Duldung oder auf Unterlassung gerichtet, so erfolgt die Zwangsvollstreckung, wenn
-nötig mit polizeilicher Hilfe, auf dem Wege der Ersatzvornahme durch die
-Behörde oder einen von ihr beauftragten Dritten oder durch unmittelbaren
-Zwang.
+nötig mit polizeilicher Hilfe, auf dem Wege der Ersatzvornahme durch die Behörde oder einen von ihr beauftragten Dritten oder durch unmittelbaren Zwang.
 1
 
 Sofern nicht Gefahr im Verzug liegt, muss das Zwangsmittel unter Ansetzung einer angemessenen Frist angedroht werden.
@@ -1993,14 +1978,6 @@ Die Zwangsvollstreckung durch Ersatzvornahme oder durch unmittelbaren
 Zwang findet keine Anwendung in Abgabesachen.
 3
 
-34
-
-BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; EG zum BG über
-Schuldbetreibung und Konkurs, sGS 971.1,
-
-33
-
-951.1
 Art. 106
 
 Androhung der Ungehorsamsstrafe
@@ -2009,6 +1986,14 @@ Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Straf
 androhen.
 1
 
+34
+
+BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; EG zum BG über
+Schuldbetreibung und Konkurs, sGS 971.1,
+
+33
+
+951.1
 Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292
 des Schweizerischen Strafgesetzbuches35 vorgesehene Strafe angedroht werden.
 2
@@ -2458,6 +2443,7 @@ Bestimmung
 Art. 39quater
 Art. 40
 Art. 41
+Art. 41, Abs. 1, f)
 Art. 41bis
 Art. 41ter
 Art. 42
@@ -2497,13 +2483,13 @@ Art. 71d
 Gliederungstitel 3.4.2.
 Art. 72
 Art. 73
-Art. 74
 
 Änderungstyp
 eingefügt
 geändert
 geändert
 aufgehoben
+aufgehoben
 eingefügt
 geändert
 aufgehoben
@@ -2542,12 +2528,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 nGS-Fundstelle
 45–99
 42–55
 47–21
+2015-063
 45–99
 47–149
 42–55
@@ -2587,12 +2573,12 @@ nGS-Fundstelle
 35–35
 35–35
 35–35
-45–99
 
 Erlassdatum
 15.06.2010
 23.01.2007
 19.04.2011
+18.11.2014
 15.06.2010
 24.04.2012
 23.01.2007
@@ -2632,12 +2618,12 @@ Erlassdatum
 26.05.2000
 26.05.2000
 26.05.2000
-15.06.2010
 
 Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2016
 keine Angabe
 01.01.2013
 keine Angabe
@@ -2677,12 +2663,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 39
 
 951.1
 Bestimmung
+Art. 74
 Art. 75
 Gliederungstitel 3.4.3.
 Art. 76, Abs. 1
@@ -2728,6 +2714,7 @@ Art. 134, Abs. 1
 40
 
 Änderungstyp
+geändert
 aufgehoben
 geändert
 geändert
@@ -2771,6 +2758,7 @@ eingefügt
 geändert
 
 nGS-Fundstelle
+45–99
 35–35
 31–27
 31–27
@@ -2814,6 +2802,7 @@ nGS-Fundstelle
 31–27
 
 Erlassdatum
+15.06.2010
 26.05.2000
 09.11.1995
 09.11.1995
@@ -2857,6 +2846,7 @@ Erlassdatum
 09.11.1995
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3384,6 +3374,7 @@ Erlassdatum
 24.04.2012
 24.04.2012
 26.06.2012
+18.11.2014
 04.08.2015
 04.08.2015
 04.08.2015
@@ -3425,6 +3416,7 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.09.2012
+01.04.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3466,6 +3458,7 @@ Art. 71c
 Art. 71d
 Art. 97bis
 Art. 59bis
+Art. 41, Abs. 1, f)
 Art. 30, Abs. 2, d)
 Art. 30, Abs. 2, e)
 Art. 30, Abs. 3
@@ -3507,6 +3500,7 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -3548,6 +3542,7 @@ nGS-Fundstelle
 47–149
 47–149
 47–85
+2015-063
 2015-089
 2015-089
 2015-089
