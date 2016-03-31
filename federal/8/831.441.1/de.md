@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20160101-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.441.1
 
 (BVV 2)
-vom 18. April 1984 (Stand am 1. Januar 2016)
+vom 18. April 1984 (Stand am 1. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19821
@@ -786,7 +786,7 @@ Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 SR 831.42
 SR 831.425
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge. V
@@ -2118,7 +2118,7 @@ c.
 
 welcher Anteil der Überschüsse auf das Vorsorgewerk entfällt.
 
-Art 48c137
+Art. 48c137
 
 Information der Versicherten
 (Art. 86b Abs. 2 BVG)
@@ -2912,19 +2912,15 @@ der beruflichen Vorsorge
 Die Bestimmungen dieses Abschnitts gelten sinngemäss auch für:
 a.
 
-Finanzierungsstiftungen;
+Personalfürsorgestiftungen nach Artikel 89a Absatz 6 des Zivilgesetzbuches182;
 
 b.
 
-Patronale Wohlfahrtsfonds;
+den Sicherheitsfonds.
 
-c.
+Art. 60183
 
-Sicherheitsfonds.
-
-Art. 60182
-
-5. Kapitel:183
+5. Kapitel:184
 Einkauf, versicherbarer Lohn und versicherbares Einkommen
 Art. 60a
 
@@ -2939,12 +2935,12 @@ Vorsorgeplans (Art. 1g).
 
 Höchstbetrag der Einkaufssumme reduziert sich um ein Guthaben in der
 Säule 3a, soweit es die aufgezinste Summe der jährlichen gemäss Artikel 7 Absatz 1
-Buchstabe a der Verordnung vom 13. November 1985184 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen vom Einkommen
+Buchstabe a der Verordnung vom 13. November 1985185 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen vom Einkommen
 höchstens abziehbaren Beiträge ab vollendetem 24. Altersjahr der versicherten
 Person übersteigt. Bei der Aufzinsung kommen die jeweils gültigen BVG-Mindestzinssätze zur Anwendung.
 3 Hat eine versicherte Person Freizügigkeitsguthaben, die sie nicht nach Artikel 3
 
-und 4 Absatz 2bis FZG185 in eine Vorsorgeeinrichtung übertragen musste, reduziert
+und 4 Absatz 2bis FZG186 in eine Vorsorgeeinrichtung übertragen musste, reduziert
 sich der Höchstbetrag der Einkaufssumme um diesen Betrag.
 
 180
@@ -2953,13 +2949,15 @@ sich der Höchstbetrag der Einkaufssumme um diesen Betrag.
 183
 184
 185
+186
 
 44
 
 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3435).
-Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 3435).
+Fassung gemäss Ziff. I der V vom 24. Febr. 2016, in Kraft seit 1. April 2016
+(AS 2016 975).
+SR 210
 Aufgehoben durch Ziff. I der V vom 1. April 2009, mit Wirkung seit 1. Juni 2009
 AS 2009 1667).
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2000 3086). Fassung gemäss Ziff. I
@@ -2969,7 +2967,7 @@ SR 831.42
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge. V
 
-Art. 60b186
+Art. 60b187
 
 831.441.1
 
@@ -3028,7 +3026,7 @@ Einkauf und Wohneigentumsvorbezug
 In den Fällen, in denen eine Rückzahlung des Vorbezugs für die Wohneigentumsförderung nach Artikel 30d Absatz 3 Buchstabe a BVG nicht mehr zulässig ist, darf
 das Reglement der Vorsorgeeinrichtung freiwillige Einkäufe zulassen, soweit sie
 zusammen mit den Vorbezügen die reglementarisch maximal zulässigen Vorsorgeansprüche nicht überschreiten.
-186
+187
 
 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4587).
@@ -3039,37 +3037,36 @@ Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-6. Kapitel:187 Besondere Bestimmungen
-Art. 60e188
+6. Kapitel:188 Besondere Bestimmungen
+Art. 60e189
 
-Gebühr für besonderen Aufwand189
+Gebühr für besonderen Aufwand190
 
 1 In den Fällen nach Artikel 86a Absatz 5 BVG wird eine Gebühr erhoben, wenn die
 
-Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969190 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969191 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 86a Absatz 4 BVG wird eine kostendeckende
 
 Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
-Art. 60ebis 191 Beschwerdelegitimation des BSV
+Art. 60ebis 192 Beschwerdelegitimation des BSV
 Das BSV ist berechtigt, gegen Entscheide der kantonalen Gerichte und des Bundesverwaltungsgerichts beim Bundesgericht Beschwerde zu erheben.
 
-7. Kapitel:192 Schlussbestimmungen
-1. Abschnitt: Aufhebung und Änderung bisherigen Rechts193
-Art. 60f194
+7. Kapitel:193 Schlussbestimmungen
+1. Abschnitt: Aufhebung und Änderung bisherigen Rechts194
+Art. 60f195
 
 Aufhebung bisherigen Rechts
 
-1 Die Verordnung vom 7. Dezember 1987195 über die Ausnahmen von der Schwei-
+1 Die Verordnung vom 7. Dezember 1987196 über die Ausnahmen von der Schwei-
 
 gepflicht in der beruflichen Vorsorge und über die Auskunftspflicht der AHV/IVOrgane wird aufgehoben.
-2 Die Verordnung vom 17. Februar 1988196 über die Verpfändung von Ansprüchen
+2 Die Verordnung vom 17. Februar 1988197 über die Verpfändung von Ansprüchen
 
-einer Vorsorgeeinrichtung wird aufgehoben.197
+einer Vorsorgeeinrichtung wird aufgehoben.198
 
-187
 188
 189
 190
@@ -3080,6 +3077,7 @@ einer Vorsorgeeinrichtung wird aufgehoben.197
 195
 196
 197
+198
 
 46
 
@@ -3109,11 +3107,11 @@ Art. 61
 
 Verordnung über die Alters- und Hinterlassenenversicherung
 
-Die Verordnung vom 31. Oktober 1947198 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
-…199
-Art. 62200
+Die Verordnung vom 31. Oktober 1947199 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
+…200
+Art. 62201
 
-1a. Abschnitt:201
+1a. Abschnitt:202
 Ausführungsbestimmungen zu Buchstabe e der
 Übergangsbestimmungen der 1. BVG-Revision
 Art. 62a
@@ -3137,7 +3135,7 @@ c.
 den anwendbaren Umwandlungssatz bei der Berechnung der Invalidenrente
 nach Artikel 24 Absatz 2 BVG.
 
-1b. Abschnitt:202
+1b. Abschnitt:203
 Übergangsbestimmungen der Ausführungsbestimmungen von
 Buchstabe e der Übergangsbestimmungen der 1. BVG-Revision
 Art. 62b
@@ -3149,17 +3147,17 @@ Anspruch auf Rente für Frauen mit den Jahrgängen 1942 und 1943
 res haben Frauen der Jahrgänge 1942 und 1943 Anspruch auf eine Altersleistung,
 wenn sie keine weitere Erwerbstätigkeit mehr ausüben und auch nicht als arbeitslos
 gemeldet sind.
-198
 199
 200
+201
 
 SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 Die Änd. können unter AS 1984 543 konsultiert werden.
 Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-201 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
 202 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4279 4653).
+203 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4279 4653).
 
 47
@@ -3221,8 +3219,8 @@ Mindestumwandlungssatz Frauen
 Art. 63
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-Schlussbestimmung der Änderung vom 23. Oktober 2002203
-Schlussbestimmungen der Änderung vom 24. März 2004204
+Schlussbestimmung der Änderung vom 23. Oktober 2002204
+Schlussbestimmungen der Änderung vom 24. März 2004205
 1 Die Vorsorgeeinrichtungen müssen ihre Reglemente und ihre Organisation bis zum
 
 31. Dezember 2004 den neuen Bestimmungen dieser Änderung anpassen.
@@ -3230,8 +3228,8 @@ Schlussbestimmungen der Änderung vom 24. März 2004204
 
 beim Arbeitgeber sowie für Grundpfänder nach Artikel 58 Absatz 2 Buchstabe b
 gelten die neuen Begrenzungen ab 1. Januar 2006.
-203
 204
+205
 
 48
 
@@ -3243,7 +3241,7 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge. V
 
 831.441.1
 
-Schlussbestimmungen der Änderung vom 18. August 2004205
+Schlussbestimmungen der Änderung vom 18. August 2004206
 a. Mindestumwandlungssatz und ordentliches Rentenalter für bestimmte Jahrgänge
 (Bst. b der Übergangsbestimmungen der 1. BVG-Revision)
 
@@ -3314,7 +3312,7 @@ Entsteht der Anspruch auf eine Hinterlassenen- oder Invalidenleistung nach dem
 31. Dezember 2004, und lag der letzte koordinierte Lohn während des letzten Versicherungsjahres (Art. 18) vor dem 1. Januar 2005, so wird dieser ab diesem Datum
 um 5,9 Prozent erhöht.
 
-205
+206
 
 AS 2004 4279 4653
 
@@ -3329,7 +3327,7 @@ d. Reglementarische Bestimmungen zur Teil- oder Gesamtliquidation
 
 Die Anpassung der Reglemente und Verträge muss spätestens drei Jahre nach Inkrafttreten dieser Verordnungsänderung abgeschlossen sein.
 
-Schlussbestimmungen der Änderung vom 10. Juni 2005206
+Schlussbestimmungen der Änderung vom 10. Juni 2005207
 a. Formelle Anpassung
 Die Vorsorgeeinrichtungen müssen die formelle Anpassung der Reglemente innerhalb von zwei Jahren nach Inkrafttreten dieser Änderung vornehmen.
 b. Anlagestrategien
@@ -3347,19 +3345,19 @@ tieferes Rentenalter als 58 Jahre vorsahen, während fünf Jahren ab Inkrafttret
 dieser Änderung für jene Versicherten beibehalten, die am 31. Dezember 2005 bei
 ihnen versichert waren.
 
-Schlussbestimmung der Änderung vom 19. September 2008207
+Schlussbestimmung der Änderung vom 19. September 2008208
 Die Vorsorgeeinrichtungen und die Einrichtungen nach Artikel 59 müssen bis zum
 1. Januar 2011 die Anlage des Vermögens an die Bestimmungen dieser Änderung
 anpassen.
 
-Übergangsbestimmung zur Änderung vom 10. und 22. Juni 2011208
+Übergangsbestimmung zur Änderung vom 10. und 22. Juni 2011209
 Die Vorsorgeeinrichtungen müssen ihre Reglemente und Verträge sowie ihre Organisation bis zum 31. Dezember 2012 den Artikeln 48f Absätze 1 und 2, 48g–48l und
 49a Absatz 2 in der Fassung der Änderung vom 10. und 22. Juni 2011 anpassen. Die
 erstmalige Prüfung nach den neuen Bestimmungen erfolgt für das Rechnungsjahr
 2012.
-206
 207
 208
+209
 
 50
 
@@ -3371,7 +3369,7 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge. V
 
 831.441.1
 
-Übergangsbestimmungen zur Änderung vom 6. Juni 2014209
+Übergangsbestimmungen zur Änderung vom 6. Juni 2014210
 1 Die Vorsorgeeinrichtungen müssen die Anlage des Vermögens sowie ihre Regle-
 
 mente bis zum 31. Dezember 2014 der Änderung vom 6. Juni 2014 dieser Verordnung anpassen.
@@ -3379,7 +3377,7 @@ mente bis zum 31. Dezember 2014 der Änderung vom 6. Juni 2014 dieser Verordnung
 
 jahr 2015.
 
-209
+210
 
 AS 2014 1585
 
@@ -3389,7 +3387,7 @@ AS 2014 1585
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang210
+Anhang211
 (Art. 44 Abs. 1)
 
 Ermittlung der Unterdeckung
@@ -3418,7 +3416,7 @@ notwendiger Verstärkungen (z.B. für steigende Lebenserwartung).
 
 deckung im Sinne von Artikel 44 Absatz 1 vor.
 
-210
+211
 
 52
 

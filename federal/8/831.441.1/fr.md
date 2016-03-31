@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)"
 short: "OPP 2"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20160101-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.441.1
 
 (OPP 2)
-du 18 avril 1984 (Etat le 1er janvier 2016)
+du 18 avril 1984 (Etat le 1er avril 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance
@@ -823,7 +823,7 @@ Introduite par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avr. 
 RS 831.42
 RS 831.425
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette mod. dans tout le texte.
 
 Prévoyance professionnelle vieillesse, survivants et invalidité. O
@@ -3015,24 +3015,20 @@ de prévoyance informe immédiatement l’organe de révision des
 communications visées aux al. 1 et 2.181
 Art. 59182
 
-Application des prescriptions de placement à d’autres institutions de
-la prévoyance professionnelle
+Application des prescriptions de placement à d’autres institutions
+de la prévoyance professionnelle
 (art. 71, al. 1, LPP)
 
 Les dispositions de la présente section s’appliquent par analogie:
 a.
 
-aux fondations de financement;
+aux fondations de prévoyance visées à l’art. 89a, al. 6, du code civil183;
 
 b.
 
-aux fonds patronaux de prévoyance;
-
-c.
-
 au fonds de garantie.
 
-Art. 60183
+Art. 60184
 
 178
 179
@@ -3040,6 +3036,7 @@ Art. 60183
 181
 182
 183
+184
 
 44
 
@@ -3051,15 +3048,16 @@ Introduit par le ch. I de l’O du 1er juin 1993, en vigueur depuis le 1er juil.
 (RO 1993 1881).
 Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 3435).
-Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 3435).
+Nouvelle teneur selon le ch. I de l’O du 24 fév. 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 975).
+RS 210
 Abrogé par le ch. I de l’O du 1er avr. 2009, avec effet au 1er juin 2009 (RO 2009 1667).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité. O
 
 831.441.1
 
-Chapitre 5184 Rachat, salaire assurable et revenu assurable
+Chapitre 5185 Rachat, salaire assurable et revenu assurable
 Art. 60a
 
 Rachat
@@ -3073,14 +3071,14 @@ reconnus que la détermination du plan de prévoyance (art. 1g).
 la personne assurée qui dépasse la somme, additionnée d’intérêts, des cotisations
 maximales annuellement déductibles du revenu à partir de 24 ans selon l’art. 7, al. 1,
 let. a, de l’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement
-pour les cotisations versées à des formes reconnues de prévoyance185. Les intérêts
+pour les cotisations versées à des formes reconnues de prévoyance186. Les intérêts
 sont calculés sur la base du taux d’intérêt minimal LPP en vigueur pour les années
 correspondantes.
 3 Si une personne assurée dispose d’un avoir de libre passage qui ne devait pas être
 
-transféré dans une institution de prévoyance en vertu des art. 3 et 4, al. 2bis, LFLP186,
+transféré dans une institution de prévoyance en vertu des art. 3 et 4, al. 2bis, LFLP187,
 le montant maximal de la somme de rachat est diminué de ce montant.
-Art. 60b187
+Art. 60b188
 
 Cas particuliers
 (Art. 79b, al. 2, LPP)
@@ -3110,13 +3108,13 @@ c.
 que l’assuré ne fasse pas valoir pour ce transfert une déduction en matière
 d’impôts directs de la Confédération, des cantons et des communes.
 
-184
+185
 
 Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2000 3086). Nouvelle teneur selon
 le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4279).
-185 RS 831.461.3
-186 RS 831.42
-187 Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
+186 RS 831.461.3
+187 RS 831.42
+188 Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4587).
 
 45
@@ -3155,17 +3153,17 @@ la propriété du logement n’est plus admis en vertu de l’art. 30d, al. 3, l
 règlement de l’institution de prévoyance peut permettre des rachats volontaires pour
 autant que ces rachats, ajoutés aux versements anticipés, ne dépassent pas les prétentions de prévoyance maximales admises par le règlement.
 
-Chapitre 6188 Dispositions spéciales
-Art. 60e189
+Chapitre 6189 Dispositions spéciales
+Art. 60e190
 
-Emolument pour tâches spéciales190
+Emolument pour tâches spéciales191
 
 1 Un émolument est perçu dans les cas visés à l’art. 86a, al. 5, LPP, lorsque la com-
 
 munication de données nécessite de nombreuses copies ou autres reproductions ou
 des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative191.
+procédure administrative192.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -3175,14 +3173,14 @@ l’art. 86a, al. 4, LPP.
 
 pour d’autres justes motifs.
 
-188
+189
 
 Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2909).
-189 Anciennement art. 60b (RO 2005 5257).
-190 Introduit par le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012
+190 Anciennement art. 60b (RO 2005 5257).
+191 Introduit par le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3435).
-191 RS 172.041.0
+192 RS 172.041.0
 
 46
 
@@ -3190,32 +3188,31 @@ Prévoyance professionnelle vieillesse, survivants et invalidité. O
 
 831.441.1
 
-Art. 60ebis 192 Qualité pour recourir de l’OFAS
+Art. 60ebis 193 Qualité pour recourir de l’OFAS
 L’OFAS est autorisé à former un recours devant le Tribunal fédéral contre les décisions rendues par les tribunaux cantonaux et le Tribunal administratif fédéral.
 
-Chapitre 7193 Dispositions finales
+Chapitre 7194 Dispositions finales
 Section 1
-Abrogation et modification du droit en vigueur194
-Art. 60f195
+Abrogation et modification du droit en vigueur195
+Art. 60f196
 
 Abrogation du droit en vigueur
 
 1 L’ordonnance du 7 décembre 1987 sur les exceptions à l’obligation de garder le
 
 secret dans la prévoyance professionnelle et sur l’obligation de renseigner incombant
-aux organes de l’AVS/AI196 est abrogée.
+aux organes de l’AVS/AI197 est abrogée.
 2 L’ordonnance du 17 février 1988 sur la mise en gage des droits d’une institution de
 
-prévoyance197 est abrogée.198
+prévoyance198 est abrogée.199
 Art. 61
 
 Règlement sur l’assurance-vieillesse et survivants
 
-Le règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants199 est modifie comme il suit:
-…200
-Art. 62201
+Le règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants200 est modifie comme il suit:
+…201
+Art. 62202
 
-192
 193
 194
 195
@@ -3225,6 +3222,7 @@ Art. 62201
 199
 200
 201
+202
 
 Introduit par le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3435).
@@ -3248,13 +3246,13 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Section 1a202
+Section 1a203
 Dispositions en application de la let. e des dispositions transitoires de la
 1re révision de la LPP
 Art. 62a
 1 L’âge ordinaire de la retraite des femmes dans la loi fédérale du 20 décembre 1946
 
-sur l’assurance-vieillesse et survivants203 vaut aussi comme âge ordinaire de la
+sur l’assurance-vieillesse et survivants204 vaut aussi comme âge ordinaire de la
 retraite des femmes dans la LPP (art. 13, al. 1, LPP).
 2 Cet âge de la retraite est également déterminant:
 
@@ -3275,7 +3273,7 @@ c.
 pour le taux de conversion applicable lors du calcul de la rente d’invalidité
 selon l’art. 24, al. 2, LPP.
 
-Section 1b204
+Section 1b205
 Disposition transitoire concernant les dispositions en application de la
 let. e des dispositions transitoires de la 1re révision de la LPP
 Art. 62b
@@ -3293,12 +3291,12 @@ ne peut entraîner l’application d’un taux de conversion inférieur à 7,20 
 
 conversion de la rente sera adapté en conséquence.
 
-202
+203
 
 Introduite par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4279 4653).
-203 RS 831.10
-204 Introduite par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
+204 RS 831.10
+205 Introduite par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4279 4653).
 
 48
@@ -3356,8 +3354,8 @@ Entrée en vigueur
 Art. 63
 La présente ordonnance entre en vigueur le 1er janvier 1985.
 
-Dispositions finales de la modification du 23 octobre 2002205
-Dispositions finales de la modification du 24 mars 2004206
+Dispositions finales de la modification du 23 octobre 2002206
+Dispositions finales de la modification du 24 mars 2004207
 1 Les institutions de prévoyance doivent adapter d’ici au 31 décembre 2004 leurs
 
 règlements et leur organisation aux nouvelles dispositions introduites par la présente
@@ -3368,11 +3366,11 @@ immobiliers au sens de l’art. 58, al. 2, let. b, déjà existants au moment de
 vigueur de la présente modification, les nouvelles limitations s’appliquent à partir du
 1er janvier 2006.
 
-205
+206
 
 RO 2002 3904. Abrogées par le ch. IV 50 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-206 RO 2004 1709
+207 RO 2004 1709
 
 49
 
@@ -3380,7 +3378,7 @@ formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Dispositions finales de la modification du 18 août 2004207
+Dispositions finales de la modification du 18 août 2004208
 a. Taux de conversion minimal et âge ordinaire de la retraite pour des classes d’âge
 déterminées
 (let. b des dispositions transitoires de la 1re révision LPP)
@@ -3452,7 +3450,7 @@ le 31 décembre 2004 et que le salaire coordonné de la dernière année d’ass
 (art. 18) a été perçu avant le 1er janvier 2005, celui-ci est majoré de 5,9 % dès cette
 date.
 
-207
+208
 
 50
 
@@ -3468,7 +3466,7 @@ d. Dispositions réglementaires concernant les liquidations totales et partielle
 Les règlements et les contrats doivent être adaptés dans un délai de trois ans au plus
 après l’entrée en vigueur de la présente modification.
 
-Dispositions finales de la modification du 10 juin 2005208
+Dispositions finales de la modification du 10 juin 2005209
 a. Adaptation formelle
 Les institutions de prévoyance doivent adapter formellement leurs règlements dans
 un délai de deux ans à compter de la date de l’entrée en vigueur de la présente modification.
@@ -3487,17 +3485,17 @@ prévoyaient un âge de la retraite inférieur à 58 ans pendant cinq ans à com
 date de l’entrée en vigueur de la présente modification, pour les assurés qui étaient
 présents dans leurs effectifs au 31 décembre 2005.
 
-Disposition finale de la modification du 19 septembre 2008209
+Disposition finale de la modification du 19 septembre 2008210
 Les institutions de prévoyance et les institutions au sens de l’art. 59 doivent adapter
 le placement de leur fortune aux dispositions de la présente modification avant le
 1er janvier 2011.
 
-Dispositions transitoires de la modification des 10 et 22 juin 2011210
+Dispositions transitoires de la modification des 10 et 22 juin 2011211
 Les institutions de prévoyance adaptent leurs règlements et contrats et leur organisation d’ici au 31 décembre 2012 à la teneur des art. 48f, al. 1 et 2, 48g à 48l et 49a,
 al. 2, de la modification des 10 et 22 juin 2011. Le premier contrôle selon les nouvelles dispositions porte sur l’exercice comptable 2012.
-208
 209
 210
+211
 
 RO 2005 4279
 RO 2008 4651
@@ -3509,7 +3507,7 @@ RO 2011 3435
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Disposition transitoire de la modification du 6 juin 2014211
+Disposition transitoire de la modification du 6 juin 2014212
 1 Les fondations de placement adaptent le placement de leur fortune et leurs règle-
 
 ments à la modification du 6 juin 2014 de la présente ordonnance d’ici au 31 décembre 2014.
@@ -3517,7 +3515,7 @@ ments à la modification du 6 juin 2014 de la présente ordonnance d’ici au 31
 
 2015.
 
-211
+212
 
 52
 
@@ -3527,7 +3525,7 @@ Prévoyance professionnelle vieillesse, survivants et invalidité. O
 
 831.441.1
 
-Annexe212
+Annexe213
 (art. 44, al. 1)
 
 Calcul du découvert
@@ -3547,7 +3545,7 @@ où Cp: est égal au capital de prévoyance actuariel nécessaire à la date du 
 2 Si le taux de couverture est inférieur à 100 %, il existe un découvert au sens de
 l’art. 44, al. 1.
 
-212
+213
 
 Introduite par le ch. II de l’O du 21 mai 2003 (RO 2003 1725). Nouvelle teneur selon le
 ch. II de l’O des 10 et 22 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 3435).
