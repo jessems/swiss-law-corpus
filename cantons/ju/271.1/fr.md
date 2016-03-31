@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "271.1"
 title: "Loi d'introduction du Code de procédure civile suisse"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/45730/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/45734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8536"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ du Code de procédure civile suisse (LiCPC)
 du 16 juin 2010
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 4, alinéa 1, du Code de procédure civile du 19 décembre 20081),
+vu l'article 4, alinéa 1, du Code de procédure civile du 19 décembre 2008 1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -25,20 +25,17 @@ Objet
 Article premier 1 La présente loi détermine les compétences matérielles
 et fonctionnelles des juridictions civiles de la République et Canton du Jura
 et de leurs organes.
-2
+2 Elle contient, en outre, les dispositions nécessaires à l'exécution du Code
 
-Elle contient, en outre, les dispositions nécessaires à l'exécution du Code
 de procédure civile (CPC).
 Organisation de
 la justice civile
 
 Art. 2 1 L'organisation, l'administration et la surveillance des juridictions
 civiles sont réglées par la loi d'organisation judiciaire.
-2
+2 Les dispositions d'autres lois cantonales sont réservées.
 
 Terminologie
-
-Les dispositions d'autres lois cantonales sont réservées.
 
 Art. 3 Les termes utilisés dans la présente loi pour désigner des
 personnes s'appliquent indifféremment aux femmes et aux hommes.
@@ -50,20 +47,17 @@ Tribunal cantonal
 Art. 4 1 La Cour civile statue, sur appel ou sur recours, contre les
 décisions de première instance, dans les cas et aux conditions prévus par
 les articles 308 et suivants et 319 et suivants du Code de procédure civile.
-2
+2 Elle est compétente pour connaître, en instance cantonale unique, des
 
-Elle est compétente pour connaître, en instance cantonale unique, des
 affaires mentionnées aux articles 5, 7 et 8 du Code de procédure civile.
 
 1
 
 271.1
 
-3
+3 Elle est le tribunal supérieur compétent en matière d'arbitrage dans les
 
-Elle est le tribunal supérieur compétent en matière d'arbitrage dans les
 cas prévus à l'article 356, alinéa 1, du Code de procédure civile.
-
 Président de la
 Cour civile
 
@@ -71,14 +65,12 @@ Art. 5 1 Le président de la Cour civile ou, sur délégation de celui-ci, le
 greffier est autorité de conciliation dans les causes dont connaît la Cour
 civile en tant qu'instance cantonale unique en vertu des articles 7 et 8 du
 Code de procédure civile.
-2
+2 Dans toutes les causes dont connaît la Cour civile, le président ou le juge
 
-Dans toutes les causes dont connaît la Cour civile, le président ou le juge
 qu'il désigne est juge instructeur. Celui-ci dirige la procédure préparatoire
 des débats principaux.
-3
+3 Lorsque l'action principale relève de la compétence de la Cour civile en
 
-Lorsque l'action principale relève de la compétence de la Cour civile en
 vertu des articles 5 et 7 du Code de procédure civile, le président est
 compétent pour :
 a) fixer les avances de frais et statuer sur les requêtes de sûretés en
@@ -95,16 +87,22 @@ est pendante;
 g) conseiller aux parties de procéder à une médiation, ratifier l'accord
 conclu, le cas échéant, dans le cadre de la médiation, ainsi que pour
 ratifier les autres conventions extrajudiciaires.
-4
+4 Dans les causes déférées à la Cour civile en application de l'article 8 du
 
-Dans les causes déférées à la Cour civile en application de l'article 8 du
 Code de procédure civile, le président est compétent pour statuer dans les
 cas mentionnés à l'alinéa 3, dès la litispendance seulement.
+5 Dans les causes déférées à la Cour civile sur appel ou sur recours, il est
 
-5
-
-Dans les causes déférées à la Cour civile sur appel ou sur recours, il est
 compétent dans les cas mentionnés à l'alinéa 3.
+6 Le président de la Cour civile est également compétent pour statuer sur la
+
+désignation d'un contrôleur spécial en vertu de l'article 697b du Code des
+obligations15) (art. 5, al. 1, lettre g, CPC).13)
+
+2
+
+271.1
+
 Juge civil du
 Tribunal de
 première
@@ -113,19 +111,13 @@ instance
 Art. 6 1 Le juge civil du Tribunal de première instance exerce toutes les
 compétences qui ne sont pas attribuées à la Cour civile du Tribunal
 cantonal ou à une autre juridiction.
-
-2
-
-271.1
-
 2
 
 Lorsque la procédure au fond doit être précédée d'une tentative de
 conciliation, il est autorité de conciliation dans les causes dont il connaît. Il
 peut déléguer cette tâche au greffier.
-3
+3 Il est compétent pour exercer les actes mentionnés à l'article 356, alinéa
 
-Il est compétent pour exercer les actes mentionnés à l'article 356, alinéa
 2, du Code de procédure civile.
 Tribunal des
 baux à loyer et à
@@ -148,23 +140,21 @@ nombre suffisant pour statuer, la décision sur la récusation est prise par le
 plenum du Tribunal cantonal sans les juges concernés par la demande. Au
 besoin, le plenum du Tribunal cantonal peut être complété par des
 personnes éligibles selon l'article 7 de la loi d'organisation judiciaire11).
-2
+2 La demande de récusation du juge civil est tranchée par un autre juge du
 
-La demande de récusation du juge civil est tranchée par un autre juge du
 Tribunal de première instance ou, au besoin, par un juge extraordinaire
 désigné par le président du Tribunal de première instance parmi les
 personnes éligibles à cette fonction.
-3
+3 La demande de récusation d'un greffier ou d'un
 
-La demande de récusation d'un greffier ou d'un autre fonctionnaire de
+autre fonctionnaire de
 l'ordre judiciaire est tranchée par le président de la cour ou du tribunal ou
 par le juge auprès duquel il exerce.
 b) Jugement de
 l'affaire
 
-4
+4 Si la demande de récusation est admise, l'autorité de récusation, en règle
 
-Si la demande de récusation est admise, l'autorité de récusation, en règle
 générale, statue elle-même sur le fond de l'affaire; elle peut aussi désigner
 un autre juge ou un autre tribunal.
 CHAPITRE III : Autres dispositions
@@ -175,15 +165,15 @@ CPC)
 
 Art. 9 Les délibérations des autorités judiciaires se déroulent à huis clos.
 
+3
+
+271.1
+
 Tarif des frais
 (art. 96 CPC)
 
 Art. 10 Le tarif des frais judiciaires et des dépens est réglé par la
 législation spéciale.
-
-3
-
-271.1
 
 Frais de la
 médiation
@@ -192,19 +182,20 @@ CPC)
 
 Art. 11 1 Les frais de la médiation sont en principe pris en charge par l'Etat
 lorsque le tribunal recommande le recours à la médiation.
-2
+2 Le tribunal peut toutefois, selon les circonstances, mettre, totalement ou
 
-Le tribunal peut toutefois, selon les circonstances, mettre, totalement ou
 partiellement, ces frais à la charge d'une partie, notamment lorsque celle-ci
 procède de manière téméraire ou abusive ou prolonge excessivement la
 procédure.
+3 Le Gouvernement peut, par voie d'ordonnance, définir les qualifications
 
-3
+que doivent présenter les médiateurs pour que leur rétribution soit prise en
+charge par l'Etat, le tarif de celle-ci, ainsi que le plafond des frais
+remboursés par l'Etat.14)
+4
 
-Le Gouvernement peut, pour le surplus, passer des conventions
-prévoyant une prise en charge partielle des frais de médiation par l'Etat
-avec des médiateurs privés ou des associations.
-
+Sous réserve du droit fédéral, les médiateurs rétribués par l'Etat sont
+soumis au secret de fonction.13)
 Remboursement
 de l'assistance
 judiciaire
@@ -212,12 +203,10 @@ judiciaire
 Art. 12 1 La Recette et Administration de district procède au
 remboursement de l'assistance judiciaire aux conditions prévues à l'article
 123 du Code de procédure civile.
-2
+2 Une copie de la partie du jugement qui accorde l'assistance judiciaire est,
 
-Une copie de la partie du jugement qui accorde l'assistance judiciaire est,
 dès l'entrée en force de ce dernier, notifiée à la Recette et Administration
 de district.
-
 Exécution du
 jugement par un
 tiers (art. 343, al.
@@ -226,8 +215,20 @@ tiers (art. 343, al.
 Art. 13 Lorsque la juridiction civile compétente ordonne l'exécution du
 jugement par un tiers, elle peut enjoindre à la police de prêter main-forte à
 celui-ci.
-CHAPITRE IV : Dispositions transitoires
 
+Entraide
+judiciaire
+internationale
+
+Art. 13a13) Le Tribunal de première instance est l'autorité cantonale
+compétente dans le domaine de l'entraide judiciaire internationale en
+matière civile.
+
+4
+
+271.1
+
+CHAPITRE IV : Dispositions transitoires
 Recours (art.
 405, al. 1, CPC)
 
@@ -242,14 +243,10 @@ prononcées sous
 l'ancien droit
 
 Art. 15 Les mises à ban prononcées sur la base des articles 94 à 96 de la
-loi d'introduction du Code civil suisse du 9 novembre 19782) continuent de
+loi d'introduction du Code civil suisse du 9 novembre 1978 2) continuent de
 déployer leurs effets.
-
-4
-
-271.1
-
 CHAPITRE V : Dispositions finales
+
 Abrogation du
 droit en vigueur
 
@@ -278,6 +275,11 @@ Art. 17 Les lois mentionnées ci-après sont modifiées comme il suit :
 1. Loi d'introduction du Code civil suisse du 9 novembre 19782) :
 Article premier
 …3)
+
+5
+
+271.1
+
 Article 2
 …3)
 Article 7a
@@ -286,11 +288,6 @@ Article 11
 Abrogé
 Articles 94 à 96
 Abrogés
-
-5
-
-271.1
-
 2. Loi du 30 juin 1983 instituant le Conseil de prud'hommes4):
 Article 2, alinéa 1
 …3)
@@ -310,6 +307,11 @@ Article 21
 …3)
 Article 21a
 Abrogé
+
+6
+
+271.1
+
 Article 22
 …3)
 Articles 23 à 25a
@@ -318,11 +320,6 @@ Article 26
 …3)
 Articles 27 à 38
 Abrogés
-
-6
-
-271.1
-
 Article 40
 Abrogé
 Articles 42, 43 et 45
@@ -343,6 +340,11 @@ Article 23
 …3)
 Articles 24 à 28
 Abrogés
+
+7
+
+271.1
+
 Article 29
 …3)
 Article 30, alinéa 1
@@ -351,11 +353,6 @@ Articles 31 et 31a
 Abrogés
 Article 32
 …3)
-
-7
-
-271.1
-
 Articles 33 à 41
 Abrogés
 4. Loi du 11 décembre 1996 portant introduction de la loi fédérale sur
@@ -375,13 +372,14 @@ Abrogé
 7. Loi du 26 septembre 2007 sur les activités économiques9) :
 Article 38
 Abrogé
-Référendum
-
-Art. 18 La présente loi est soumise au référendum facultatif.
 
 8
 
 271.1
+
+Référendum
+
+Art. 18 La présente loi est soumise au référendum facultatif.
 
 Entrée en
 vigueur
@@ -398,27 +396,21 @@ Le secrétaire : Jean-Baptiste Maître
 
 RS 272
 RSJU 211.1
-3)
-Texte inséré dans ladite loi
-4)
-RSJU 182.34
-5)
-RSJU 182.35
-6)
-RSJU 281.1
-7)
-RSJU 824.21
-8)
-RSJU 832.10
-9)
-RSJU 930.1
-10) er
-1 janvier 2011
-11)
-RSJU 181.1
-12)
-Nouvelle teneur selon le ch. I de la loi du 29 janvier 2014, en vigueur depuis le 1er mai
+3) Texte inséré dans ladite loi
+4) RSJU 182.34
+5) RSJU 182.35
+6) RSJU 281.1
+7) RSJU 824.21
+8) RSJU 832.10
+9) RSJU 930.1
+10) 1er janvier 2011
+11) RSJU 181.1
+12) Nouvelle teneur selon le ch. I de la loi du 29 janvier 2014, en vigueur depuis le 1 er mai
 2014
+13) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er avril 2016
+14) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le
+1er avril 2016
+15) RS 220
 2)
 
 9
