@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/86161/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/86166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.8
 
 Wassernutzungsgesetz
-vom 25. August 1999 (Stand 1. Januar 2016)
+vom 25. August 1999 (Stand 1. April 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -31,7 +31,7 @@ Minute aufweist;
 die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an
 Teilen von ihnen nicht Privateigentum nachgewiesen wird. In Leitungen oder
 Kanälen abgeleitetes Wasser bleibt öffentliches Wasser.
-4. * das Tiefenwasser.
+4. * …
 2 Das öffentliche Wasser steht unter der Hoheit des Kantons. Die Nutzung steht dem
 Kanton zu.
 3 An öffentlichem Wasser können keine dinglichen Rechte ersessen werden.
@@ -62,9 +62,9 @@ Duldungspflichten
 1 Grundeigentümer haben jederzeit das schonende Befahren, Betreten oder vorübergehende Benützen ihrer Liegenschaften durch die zuständigen Organe des Kantons
 oder der Gemeinden sowie durch die von diesen Beauftragten zu dulden, soweit es
 für die Erfüllung der Aufgaben gemäss diesem Gesetz erforderlich ist.
-2 Entstehen Grundeigentümern durch Handlungen gemäss Absatz 1 Schäden, ist angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht überwiegend
-dem unmittelbaren Schutz des betroffenen Eigentums diente oder zu dessen Nutzen
-erfolgte.
+2 Entstehen Grundeigentümern durch Handlungen gemäss Absatz 1 Schäden, ist
+angemessener Ersatz zu leisten, wenn die verursachende Handlung nicht überwiegend dem unmittelbaren Schutz des betroffenen Eigentums diente oder zu dessen
+Nutzen erfolgte.
 3 Die Benützung ist rechtzeitig anzuzeigen.
 4 Grundeigentümer haben die Einrichtung kleiner Messanlagen auf ihren Grundstücken zu dulden. Entsteht ihnen dadurch ein wesentlicher Nachteil, ist eine Entschädigung auszurichten.
 
@@ -427,6 +427,7 @@ Wassernutzungsgesetz (WNG)
 Element
 Erlass
 § 1 Abs. 1, 4.
+§ 1 Abs. 1, 4.
 § 15 Abs. 2, 4.
 § 17 Abs. 1, 1
 § 17 Abs. 1, 3.
@@ -437,6 +438,7 @@ Erlass
 Beschluss
 25.08.1999
 27.03.2013
+18.11.2015
 21.12.2011
 22.04.2015
 22.04.2015
@@ -447,6 +449,7 @@ Beschluss
 Inkrafttreten
 01.01.2000
 01.08.2013
+01.04.2016
 01.01.2013
 01.01.2016
 01.01.2016
@@ -457,6 +460,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -467,6 +471,7 @@ geändert
 Amtsblatt
 ABl. 35/1999
 14/2013
+48/2015
 1/2012
 18/2015
 18/2015
