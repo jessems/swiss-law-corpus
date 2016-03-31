@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.4"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64654/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/64655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12432"
 format: "pdf"
 ---
@@ -20,8 +20,9 @@ maturité professionnelle orientation Economie et services,
 type Economie, modèle 3+1 (concentré) en école à plein
 temps
 
-Etat en
-août 2015
+Etat au
+er
+1 avril 2016
 
 La Cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -538,7 +539,7 @@ examen oral
 
 Note d'expérience de la
 partie moyenne de
-entreprise
+l'entreprise
 
 quatre notes deux STA et
 une UF (ou CC-CIE) et
@@ -709,7 +710,7 @@ d'examen en cours et ne peuvent pas consulter leurs épreuves.
 Notes de CFC et
 MP
 
-Art. 42
+Art. 422)
 suit:
 
 1
@@ -742,19 +743,22 @@ b) partie scolaire:
 
 Français
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou
+à l'entier
 
 - branche 2
 
 Allemand ou Italien
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou
+à l'entier
 
 - branche 3
 
 Anglais
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou
+à l'entier
 
 - branche 4
 
@@ -766,14 +770,14 @@ moyenne arrondie au dixième
 
 E&S1
 
-moyenne arrondie au dixième
-
 - branche 6
 
 E&S2
 
-pondérée deux fois moyenne
-arrondie au dixième
+moyenne arrondie au
+dixième pondérée deux
+fois
+moyenne arrondie au dixième
 
 - branche 7
 
@@ -784,31 +788,38 @@ moyenne arrondie au dixième
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
-- Français
-- Allemand ou Italien
-- Anglais
 
-moyenne arrondie au
-dixième
-moyenne arrondie au
-dixième
-moyenne arrondie au
+2)
+
+er
+
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+
 9
 
 414.110.15.4
-dixième
-moyenne arrondie au
-dixième
-moyenne arrondie au
-dixième
-moyenne arrondie au
-dixième
-note d'école
-
+- Français
+- Allemand ou Italien
+- Anglais
 - Mathématiques
 - Finance et comptabilité
 - Economie et droit
 - Histoire et institutions politiques
+
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+note d'école
+
 - Technique et environnement
 - Travail interdisciplinaire
 
@@ -816,8 +827,9 @@ Moyenne générale Art. 43
 du CFC
 
 note d'école
-note du TIB et note du TIP
-arrondie au dixième
+note du TIB et note du TP
+moyenne arrondie au
+demi ou à l'entier
 
 Deux moyennes générales sont calculées pour le CFC:
 
@@ -855,6 +867,9 @@ b) obtenir dans les branches de MP:
 – une somme des écarts entre les moyennes de branche insuffisantes et la
 note 4.0 inférieure ou égale à 2.0.
 
+10
+
+414.110.15.4
 Mention
 
 Art. 47 La mention "Très bien" est décernée aux candidats obtenant le
@@ -866,10 +881,6 @@ et MP
 
 Art. 48 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 qu'elle remplisse les conditions requises pour l'obtenir.
-
-10
-
-414.110.15.4
 2
 
 En cas d'échec au CFC et de réussite des examens de MP, le titre de
@@ -942,6 +953,10 @@ dans le calcul des notes.
 Lorsque la personne ne suit pas d'enseignement, seule compte la note
 d'examen. Dans les branches du domaine complémentaire, un examen
 particulier doit être passé.
+
+11
+
+414.110.15.4
 Diplôme
 international de
 langue
@@ -950,9 +965,6 @@ Art. 51 La dispense de suivi de cours et/ou d'examen pour les élèves
 titulaires d'un diplôme international de langue reconnu est régie par une
 directive interne du service.
 
-11
-
-414.110.15.4
 CHAPITRE 7
 Dispositions finales
 Recours
@@ -960,7 +972,7 @@ Recours
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19792).
+19793).
 
 Entrée en vigueur
 
@@ -975,7 +987,7 @@ présent règlement. Ils seront considérés comme répétants.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-2)
+3)
 
 12
 
