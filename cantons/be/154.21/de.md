@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/125060/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/125079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.03.2016)
+vom 22.02.1995 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -27,7 +27,7 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung mit den Anhängen I bis IX gilt für die Erhebung von Gebüh ren durch die kantonale Verwaltung.
+Diese Verordnung mit den Anhängen I bis IX gilt für die Erhebung von Gebühren durch die kantonale Verwaltung.
 2
 
 Vorbehalten bleiben gebührenrechtliche Bestimmungen der besonderen Gesetzgebung sowie Entgelte für Dienstleistungen im nicht hoheitlichen Bereich.
@@ -59,9 +59,9 @@ BSG 620.0
 * Änderungstabellen am Schluss des Erlasses
 95-24
 
-2
-
 154.21
+
+2
 
 Art. 3
 Periodische Anpassung
@@ -142,8 +142,7 @@ Art. 9
 3 Besonders aufwendige Geschäfte
 1
 Für besonders aufwendige Geschäfte kann eine Gebühr bis zum zweifachen
-Betrag des Ansatzes eines fixen Tarifs oder der Obergrenze eines Rahmentarifs
-erhoben werden.
+Betrag des Ansatzes eines fixen Tarifs oder der Obergrenze eines Rahmentarifs erhoben werden.
 Art. 9a *
 Gebührenreduktion bei gleichartigen Dienstleistungen
 1
@@ -158,9 +157,9 @@ Zusammensetzung der Gebühren
 Die in dieser Verordnung und ihren Anhängen festgelegten Gebühren umfassen den für die Dienstleistungen normalerweise anfallenden Verwaltungsaufwand wie Personal-, Raum-, Material-, Geräte- und Maschinenkosten sowie
 Post- und Telefongebühren.
 
-4
-
 154.21
+
+4
 
 Art. 11
 2 Besondere Dienstleistungen
@@ -218,12 +217,12 @@ Art. 15
 Besondere Fälle der Verfahrenserledigung
 1
 Wird ein Verwaltungsverfahren gegenstandslos oder durch Vergleich oder
-Rückzug des Gesuchs erledigt, so kann die Gebühr angemessen reduziert oder
-es kann ganz auf sie verzichtet werden.
+Rückzug des Gesuchs erledigt, so kann die Gebühr angemessen reduziert
+oder es kann ganz auf sie verzichtet werden.
 2
 
-Die Gebühren für besondere Dienstleistungen gemäss Artikel 11 bleiben in der
-Regel geschuldet.
+Die Gebühren für besondere Dienstleistungen gemäss Artikel 11 bleiben in
+der Regel geschuldet.
 Art. 16
 Wiederaufnahme
 1
@@ -258,16 +257,16 @@ weitere zusammen mit dem Gesamtentscheid bzw. der Baubewilligung zu eröffnende 
 BSG 170.11
 BSG 724.1
 
-6
-
 154.21
+
+6
 
 3 Gebühren im Verwaltungsjustizverfahren
 Art. 19
 Beschwerdeverfahren allgemein
 1
-Für Entscheide in Verwaltungsjustizsachen wird eine Pauschalgebühr von 200
-bis 4000 Taxpunkten erhoben.
+Für Entscheide in Verwaltungsjustizsachen wird eine Pauschalgebühr von
+200 bis 4000 Taxpunkten erhoben.
 2
 
 Für Entscheide betreffend Zwischenverfügungen wird eine Pauschalgebühr
@@ -289,8 +288,8 @@ Wird auf eine Beschwerde nicht eingetreten, oder wird ein Verfahren gegenstandsl
 die Gebühr angemessen reduziert oder es kann ganz auf sie verzichtet werden.
 2
 
-Die Gebühren für besondere Dienstleistungen gemäss Artikel 11 bleiben in der
-Regel geschuldet.
+Die Gebühren für besondere Dienstleistungen gemäss Artikel 11 bleiben in
+der Regel geschuldet.
 3
 
 Werden in einem einzigen Entscheid mehrere Beschwerden beurteilt, so kann
@@ -311,21 +310,21 @@ Kanzleigebühren
 1
 Für die Kanzleigebühren gelten folgende Ansätze:
 a*
-b*
 
 für Schwarz-Weiss-Fotokopien pro Seite: 0.4 bis 2 Taxpunkte;
-für Farbfotokopien pro Seite: 0.8 bis 3 Taxpunkte;
 
 7
 
 154.21
 
+b*
 c*
 d
 
+für Farbfotokopien pro Seite: 0.8 bis 3 Taxpunkte;
 für Beglaubigungen von Unterschriften: 25 Taxpunkte;
-für Bestätigungen von Sachverhalten und Rechtskraftbescheinigungen: 30
-Taxpunkte.
+für Bestätigungen von Sachverhalten und Rechtskraftbescheinigungen:
+30 Taxpunkte.
 2
 Die Direktionen legen die Gebührenhöhe für Fotokopien direktionsintern fest.
 Sie können bei grösseren Mengen innerhalb des Rahmentarifs Rabatte gewähren. *
@@ -399,19 +398,19 @@ Taxpunkte
 
 Für Porto und Versand werden die effektiven Kosten zusätzlich in Rechnung
 gestellt.
+
+154.21
+
+8
+
 3
 
 Für Sonderdrucke von Erlassen mit einem festen Umschlag wird ein Zuschlag
 von zwei Taxpunkten erhoben.
-
-8
-
-154.21
-
 4
 
-Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag von
-zwei bis fünf Taxpunkten erhoben.
+Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag
+von zwei bis fünf Taxpunkten erhoben.
 5
 
 Studierende und Lehrlinge erhalten auf diesen Ansätzen einen Rabatt von 20
@@ -484,13 +483,17 @@ Taxpunkte
 
 42 *
 
-über 308
-
-45 *
-
 9
 
 154.21
+
+Seitenzahl
+
+Taxpunkte
+
+über 308
+
+45 *
 
 2
 
@@ -501,8 +504,8 @@ gestellt.
 Für Ausgaben mit einem festen Umschlag wird ein Zuschlag von drei Taxpunkten erhoben.
 4
 
-Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag von
-zwei bis fünf Taxpunkten erhoben.
+Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag
+von zwei bis fünf Taxpunkten erhoben.
 5
 
 Für Ausgaben mit farbigen Illustrationen im Text wird ein Zuschlag von zwei
@@ -537,19 +540,18 @@ Andere Auskünfte
 1
 Schriftliche Auskünfte, Gutachten und Ähnliches ausserhalb hängiger kantonaler Verfahren werden nach Zeitaufwand in Rechnung gestellt.
 2
-3
 
 Eine Gebühr unter 100 Taxpunkten wird nicht erhoben.
 
-Die zuständige Behörde oder Amtsstelle kann im Einzelfall oder für bestimmte
-Kategorien derartiger Auskünfte im Rahmen ihrer Ausgabenbefugnis auf die
-Gebührenerhebung verzichten, wenn die Interessen des Kantons dies erfordern
-oder die Auferlegung von Gebühren stossend wäre.
+154.21
 
 10
 
-154.21
+3
 
+Die zuständige Behörde oder Amtsstelle kann im Einzelfall oder für bestimmte
+Kategorien derartiger Auskünfte im Rahmen ihrer Ausgabenbefugnis auf die
+Gebührenerhebung verzichten, wenn die Interessen des Kantons dies erfordern oder die Auferlegung von Gebühren stossend wäre.
 Art. 29
 2 Ausnahmen
 1
@@ -594,13 +596,7 @@ Gutheissende Verfügungen gemäss Art. 23 und 24 Datenschutzgesetz 3) sind
 grundsätzlich gebührenfrei.
 2
 
-Hat die ersuchende Person zur widerrechtlichen Bearbeitung Anlass gegeben,
-so wird eine Bearbeitungsgebühr von 30 bis 200 Taxpunkten erhoben.
-3
-
-Für abweisende Verfügungen wird eine Bearbeitungsgebühr von 100 bis 400
-Taxpunkten erhoben.
-
+Hat die ersuchende Person zur widerrechtlichen Bearbeitung Anlass gegeben, so wird eine Bearbeitungsgebühr von 30 bis 200 Taxpunkten erhoben.
 1)
 2)
 3)
@@ -613,16 +609,21 @@ BSG 152.04
 
 154.21
 
+3
+
+Für abweisende Verfügungen wird eine Bearbeitungsgebühr von 100 bis 400
+Taxpunkten erhoben.
 Art. 34
 Kurse und Vorträge
 1
-Führt die kantonale Verwaltung Kurse und Vorträge durch, wird von teilnehmenden Dritten pro halben Tag eine Gebühr von 125 bis 400 Taxpunkten erhoben.
+Führt die kantonale Verwaltung Kurse und Vorträge durch, wird von teilnehmenden Dritten pro halben Tag eine Gebühr von 125 bis 400 Taxpunkten erho ben.
 2
 
 Für die Mitarbeit von Staatspersonal an Kursen und Vorträgen wird eine Gebühr nach Zeitaufwand geschuldet.
 3
 
-Stehen die Veranstaltungen nach den Absätzen 1 und 2 im überwiegenden In teresse des Kantons, können die Gebühren reduziert werden, namentlich für
+Stehen die Veranstaltungen nach den Absätzen 1 und 2 im überwiegenden
+Interesse des Kantons, können die Gebühren reduziert werden, namentlich für
 Gemeinden und Private, denen öffentlichrechtliche Aufgaben übertragen sind.
 4
 
@@ -630,8 +631,9 @@ Keine Gebühren werden erhoben, wenn die Veranstaltungen im ausschliesslichen In
 Art. 35
 Aufsichtsrechtliche Untersuchungen
 1
-Werden durch eine aufsichtsrechtliche Untersuchung rechts- oder ordnungswidrige Zustände festgestellt, so hat in der Regel die Person, Körperschaft oder
-Anstalt, gegen die sich die Untersuchung richtete, nach Massgabe der Untersuchungsergebnisse die Gebühren zu tragen.
+Werden durch eine aufsichtsrechtliche Untersuchung rechts- oder ordnungswidrige Zustände festgestellt, so hat in der Regel die Person, Körperschaft
+oder Anstalt, gegen die sich die Untersuchung richtete, nach Massgabe der
+Untersuchungsergebnisse die Gebühren zu tragen.
 2
 
 Aufsichtsrechtliche Untersuchungen werden nach Zeitaufwand in Rechnung
@@ -649,44 +651,17 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
 1)
 2)
 
 Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger1):
 Gemeindeverordnung vom 30. November 1977 (BSG 170.111):
 Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung2)):
-
 Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
-Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorge einrichtungen, BSG 212.223.1
-
-12
+Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorge-
 
 154.21
-
 4.
-
-Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
-für den deutschsprachigen Teil des Kantons Bern3):
-Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen im
-deutschsprachigen Teil des Kantons Bern2):
-Verordnung vom 7. Juli 1982 über die Ausbildung und die Prüfungen von
-Sekundarlehrern im französischsprachigen Teil des Kantons Bern (BSG
-430.213.321.1):
-Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und Diplomierung von Kandidaten des Höheren Lehramtes (VHL) 3):
-Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
-Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum
-politicarum) 4):
-Verordnung vom 18. September 1974 über die Ausbildung und Prüfung
-von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 5):
-Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen6):
-Verordnung vom 17. August 1988 über die ordentlichen Maturitätsprüfungen an den Gymnasien des Kantons Bern (BSG 433.351):
-Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen7):
-Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG 435.211):
-Verordnung vom 17. August 1988 über die ausserordentlichen Maturitätsprüfungen des Kantons Bern (gültig bis 31. 12. 1998):
-Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 8):
-Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
-
 5.
 6.
 7.
@@ -700,7 +675,7 @@ Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
 15.
 16.
 
-3)
+1)
 
 2)
 
@@ -714,6 +689,30 @@ Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
 7)
 8)
 
+12
+
+Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
+für den deutschsprachigen Teil des Kantons Bern1):
+Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen
+im deutschsprachigen Teil des Kantons Bern2):
+Verordnung vom 7. Juli 1982 über die Ausbildung und die Prüfungen von
+Sekundarlehrern im französischsprachigen Teil des Kantons Bern (BSG
+430.213.321.1):
+Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und
+Diplomierung von Kandidaten des Höheren Lehramtes (VHL) 3):
+Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
+Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 4):
+Verordnung vom 18. September 1974 über die Ausbildung und Prüfung
+von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 5):
+Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen6):
+Verordnung vom 17. August 1988 über die ordentlichen Maturitätsprüfungen an den Gymnasien des Kantons Bern (BSG 433.351):
+Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen7):
+Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG 435.211):
+Verordnung vom 17. August 1988 über die ausserordentlichen Maturitätsprüfungen des Kantons Bern (gültig bis 31. 12. 1998):
+Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 8):
+Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
+
+einrichtungen, BSG 212.223.1
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule;
 BSG 436.911
 Aufgehoben durch Änderung vom 28. 6. 2006 der V über die deutschsprachige Pädagogische
@@ -723,7 +722,7 @@ BSG 436.911
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule,
 BSG 436.911
 gültig bis 31. 12. 2003 BAG 00–52
-Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Er ziehungsberatung-Schulpsychologie, BSG 431.51
+Aufgehoben; jetzt Verordnung vom 25. 6. 2003 über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie, BSG 431.51
 Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121
 Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 
@@ -746,7 +745,8 @@ die Psychotherapeuten (BSG 811.67):
 Privatspitals oder einer anderen Krankenpflegeeinrichtung 2) :
 24. Verordnung vom 1. Mai 1985 zum Bundesgesetz über die Betäubungsmittel (BSG 813.131)3):
 25. Einführungsverordnung vom 27. Oktober 1993 zum eidgenössischen Giftgesetz (EV GiftG) 4):
-26. Verordnung vom 21. März 1990 über die öffentlichen und die privaten Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
+26. Verordnung vom 21. März 1990 über die öffentlichen und die privaten
+Apotheken sowie über die Spitalapotheken (Apothekenverordnung) (BSG
 813.41):
 27. Drogerienverordnung vom 21. März 1990 (BSG 813.45):
 28. Verordnung vom 12. November 1985 über die Schwimmbäder (BSG
@@ -774,9 +774,9 @@ Aufgehoben durch V vom 24. 1. 2007 über Handel und Gewerbe, BSG 930.11
 Aufgehoben durch Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG
 152.221.121, BAG 02–75
 
-14
-
 154.21
+
+14
 
 33. Verordnung vom 16. Mai 1990 über die Umweltverträglichkeitsprüfung
 (KPUPV)1):
@@ -845,18 +845,15 @@ Folgende Erlasse werden aufgehoben:
 
 Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei
 (BSG 154.210)
-2. Verordnung vom 17. 6. 92 über die Gebühren der Volkswirtschaftsdirektion
-(BSG 154.211)
+2. Verordnung vom 17. 6. 92 über die Gebühren der Volkswirtschaftsdirektion (BSG 154.211)
 3. Verordnung vom 20. 5. 92 über die Gebühren der Gesundheits- und Fürsorgedirektion (BSG 154.212)
 4. Verordnung vom 12. Dezember 1992 über die Gebühren der Justizdirektion (BSG 154.213)
-5. Verordnung 1 vom 10. Dezember 1975 über die Gebühren der Polizei- und
-Militärdirektion (BSG 154.214)
-6. Verordnung 2 vom 13. November 1984 über die Gebühren der Polizei- und
-Militärdirektion (BSG 154.215)
+5. Verordnung 1 vom 10. Dezember 1975 über die Gebühren der Polizeiund Militärdirektion (BSG 154.214)
+6. Verordnung 2 vom 13. November 1984 über die Gebühren der Polizeiund Militärdirektion (BSG 154.215)
 7. Verordnung vom 18. Dezember 1991 über die Gebühren der Finanzdirektion (BSG 154.217)
 8. Verordnung vom 7. August 1991 über die Gebühren der Erziehungsdirektion (BSG 154.218)
-9. Verordnung vom 14. November 1990 über die Gebühren und Auslagen der
-Baudirektion (BSG 154.219)
+9. Verordnung vom 14. November 1990 über die Gebühren und Auslagen
+der Baudirektion (BSG 154.219)
 10. Verordnung vom 13. März 1991 über die Gebühren der Direktion für Verkehr, Energie und Wasser (BSG 154.220)
 
 10)
@@ -866,17 +863,17 @@ Baudirektion (BSG 154.219)
 Aufgehoben durch Änderung vom 26. 10. 2005 der V über die beruflichen Tätigkeiten im Gesundheitswesen, BSG 811.111; BAG 05–124
 Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg. Waffenrechts; BSG 943.511.1
 
-16
-
 154.21
+
+16
 
 11. Verordnung vom 25. August 1981 über die Gebühren der Gemeindedirektion (BSG 154.224)
 12. Verordnung vom 16. Dezember 1992 über die Gebühren der Regierungsstatthalter (BSG 154.31)
 13. Verordnung vom 27. Mai 1992 über die Gebühren der Grundbuchämter
 (BSG 215.326.1)
 14. Verordnung vom 27. Februar 1985 über die Gebühren für die Patentprüfungen der Primar-, Haushaltungs-, Arbeitslehrer und -lehrerinnen, Kindergärtner und Kindergärtnerinnen (BSG 430.210.36)
-15. Tarif vom 26. Juni 1907 für die Verrichtungen der Medizinalpersonen (BSG
-811.91)
+15. Tarif vom 26. Juni 1907 für die Verrichtungen der Medizinalpersonen
+(BSG 811.91)
 16. Verordnung vom 29. April 1899 betr. die Gebühren für die Verrichtungen
 der Hebammen (BSG 811.981)
 17. Verordnung vom 7. Oktober 1987 über die Gebühren der Forstdirektion in
@@ -925,7 +922,7 @@ T5 Übergangsbestimmung der Änderung vom 20.06.2007 *
 Art. T5-1 *
 1
 Die Jahresgebühr 2007 der Gemeinden für den Zugriff auf das Grundstückdateninformationssystem GRUDIS berechnet sich nach dieser Änderung, sofern
-dies für die Gemeinde günstiger ist. Andernfalls berechnet sich die Jahresgebühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
+dies für die Gemeinde günstiger ist. Andernfalls berechnet sich die Jahresge bühr 2007 nach bisherigem Recht, sofern der Gemeinde das Zugriffsrecht vor
 dem Inkrafttreten dieser Änderung erteilt worden ist.
 
 T6 Übergangsbestimmungen der Änderung vom 09.11.2011 *
@@ -943,9 +940,9 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-18
-
 154.21
+
+18
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1405,7 +1402,7 @@ BAG-Fundstelle
 03-5
 03-9
 
-20
+154.21
 Beschluss
 18.12.2002
 22.01.2003
@@ -1453,7 +1450,7 @@ Beschluss
 26.10.2005
 09.11.2005
 
-154.21
+20
 Inkrafttreten
 01.01.2003
 01.04.2003
@@ -1852,9 +1849,9 @@ geändert
 
 09-57
 
-22
-
 154.21
+
+22
 
 Beschluss
 27.05.2009
@@ -1912,14 +1909,6 @@ Inkrafttreten
 
 01.08.2009
 
-27.05.2009
-
-01.08.2009
-
-27.05.2009
-
-01.08.2009
-
 Element
 Art. 24 Abs. 1, Tabelle, "41 bis 56" /
 "Taxpunkte"
@@ -1947,10 +1936,6 @@ Art. 25 Abs. 1, Tabelle, "5 bis 8" /
 Art. 25 Abs. 1, Tabelle, "9 bis 16" /
 "Taxpunkte"
 Art. 25 Abs. 1, Tabelle, "17 bis 24" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "25 bis 40" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "41 bis 56" /
 "Taxpunkte"
 
 Änderung
@@ -1995,14 +1980,6 @@ geändert
 geändert
 
 09-57
-09-57
-
-geändert
-
-09-57
-
-geändert
-
 09-57
 
 geändert
@@ -2056,6 +2033,14 @@ Inkrafttreten
 01.08.2009
 
 27.05.2009
+
+01.08.2009
+
+27.05.2009
+
+01.08.2009
+
+27.05.2009
 24.06.2009
 12.08.2009
 12.08.2009
@@ -2067,16 +2052,6 @@ Inkrafttreten
 21.10.2009
 23.12.2009
 30.06.2010
-25.08.2010
-20.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-27.10.2010
-27.10.2010
-24.11.2010
-15.12.2010
-04.05.2011
 
 01.08.2009
 01.09.2009
@@ -2090,18 +2065,12 @@ Inkrafttreten
 01.01.2010
 01.03.2010
 01.09.2010
-01.11.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.02.2011
-01.03.2011
-01.08.2011
 
 Element
+Art. 25 Abs. 1, Tabelle, "25 bis 40" /
+"Taxpunkte"
+Art. 25 Abs. 1, Tabelle, "41 bis 56" /
+"Taxpunkte"
 Art. 25 Abs. 1, Tabelle, "57 bis 92" /
 "Taxpunkte"
 Art. 25 Abs. 1, Tabelle, "93 bis 128"
@@ -2130,16 +2099,6 @@ Anhang 02B
 Anhang 04A
 Anhang 05C
 Anhang 06
-Anhang 04A
-Art. 25 Abs. 1
-Anhang 01
-Art. 25 Abs. 1
-Anhang 08
-Anhang 05C
-Anhang 03
-Anhang 08
-Anhang 03
-Anhang 08
 
 Änderung
 geändert
@@ -2175,22 +2134,20 @@ geändert
 
 09-57
 
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 geändert
-Inhalt geändert
+
+09-57
+
 geändert
+
+09-57
+
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2210,19 +2167,19 @@ Inhalt geändert
 09-127
 10-10
 10-60
-10-68
-10-71
-10-71
-10-76
-10-76
-10-108
-10-96
-10-104
-11-5
-11-44
 
-24
+154.21
 Beschluss
+25.08.2010
+20.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+27.10.2010
+27.10.2010
+24.11.2010
+15.12.2010
+04.05.2011
 29.06.2011
 21.09.2011
 26.10.2011
@@ -2258,19 +2215,19 @@ Beschluss
 18.09.2013
 18.09.2013
 16.10.2013
-16.10.2013
-11.12.2013
-11.12.2013
-19.02.2014
-21.05.2014
-21.05.2014
-03.09.2014
-03.09.2014
-29.10.2014
-29.10.2014
 
-154.21
+24
 Inkrafttreten
+01.11.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.02.2011
+01.03.2011
+01.08.2011
 01.08.2011
 01.01.2012
 01.01.2012
@@ -2306,18 +2263,18 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.03.2014
-01.03.2014
-01.05.2014
-01.08.2014
-01.08.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Element
+Anhang 04A
+Art. 25 Abs. 1
+Anhang 01
+Art. 25 Abs. 1
+Anhang 08
+Anhang 05C
+Anhang 03
+Anhang 08
+Anhang 03
+Anhang 08
 Anhang 02B
 Anhang 02B
 Anhang 08
@@ -2353,19 +2310,19 @@ Anhang 08
 Anhang 02B
 Anhang 08
 Anhang 02C
-Anhang 02C
-Anhang 05A
-Anhang 05A
-Anhang 05B
-Anhang 06
-Anhang 07
-Anhang 04B
-Anhang 04B
-Anhang 08
-Anhang 08
 
 Änderung
 Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2393,16 +2350,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2412,6 +2359,16 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+10-68
+10-71
+10-71
+10-76
+10-76
+10-108
+10-96
+10-104
+11-5
+11-44
 11-63
 11-111
 11-125
@@ -2447,19 +2404,19 @@ BAG-Fundstelle
 13-73
 13-80
 13-83
-13-83
-14-15
-14-15
-14-29
-14-52
-14-52
-14-77
-14-77
-14-100
-14-101
 
 25
 Beschluss
+16.10.2013
+11.12.2013
+11.12.2013
+19.02.2014
+21.05.2014
+21.05.2014
+03.09.2014
+03.09.2014
+29.10.2014
+29.10.2014
 05.11.2014
 05.11.2014
 03.12.2014
@@ -2476,13 +2433,25 @@ Beschluss
 04.11.2015
 04.11.2015
 11.11.2015
+10.02.2016
 
 154.21
 Inkrafttreten
+01.01.2014
+01.03.2014
+01.03.2014
+01.05.2014
+01.08.2014
+01.08.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.02.2015
 01.02.2015
+01.01.2016
 01.01.2016
 01.03.2016
 01.01.2016
@@ -2494,9 +2463,19 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
+01.04.2016
 
 Element
+Anhang 02C
+Anhang 05A
+Anhang 05A
+Anhang 05B
+Anhang 06
+Anhang 07
+Anhang 04B
+Anhang 04B
+Anhang 08
+Anhang 08
 Anhang 06
 Anhang 08
 Anhang 05B
@@ -2513,6 +2492,7 @@ Anhang 08
 Anhang 02B
 Anhang 03
 Anhang 08
+Anhang 05B
 
 Änderung
 Inhalt geändert
@@ -2531,8 +2511,29 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+13-83
+14-15
+14-15
+14-29
+14-52
+14-52
+14-77
+14-77
+14-100
+14-101
 14-109
 14-109
 15-4
@@ -2549,10 +2550,11 @@ BAG-Fundstelle
 15-91
 15-91
 15-95
-
-26
+16-016
 
 154.21
+
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -2761,10 +2763,6 @@ Art. 25 Abs. 1, Tabelle, "25 bis 40" /
 "Taxpunkte"
 Art. 25 Abs. 1, Tabelle, "41 bis 56" /
 "Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "57 bis 92" /
-"Taxpunkte"
-Art. 25 Abs. 1, Tabelle, "93 bis 128"
-/ "Taxpunkte"
 
 154.21
 Beschluss
@@ -2883,24 +2881,12 @@ geändert
 
 09-57
 
-27.05.2009
-
-01.08.2009
-
-geändert
-
-09-57
-
-27.05.2009
-
-01.08.2009
-
-geändert
-
-09-57
-
-28
+154.21
 Element
+Art. 25 Abs. 1, Tabelle, "57 bis 92" /
+"Taxpunkte"
+Art. 25 Abs. 1, Tabelle, "93 bis 128"
+/ "Taxpunkte"
 Art. 25 Abs. 1, Tabelle, "129 bis
 164" / "Taxpunkte"
 Art. 25 Abs. 1, Tabelle, "165 bis
@@ -2931,18 +2917,8 @@ Titel T6
 Art. T6-1
 Anhang 01
 Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 01
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
-Anhang 02B
 
-154.21
+28
 Beschluss
 27.05.2009
 
@@ -2953,6 +2929,22 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+09-57
+
+27.05.2009
+
+01.08.2009
+
+geändert
+
+09-57
+
+27.05.2009
+
+01.08.2009
+
+geändert
+
 09-57
 
 27.05.2009
@@ -3013,16 +3005,6 @@ geändert
 09.11.2011
 07.05.2003
 06.08.2003
-02.07.2008
-27.05.2009
-22.09.2010
-09.11.2011
-23.10.1996
-23.10.1996
-11.12.1996
-26.11.1997
-21.10.1998
-19.05.1999
 
 01.08.1996
 01.08.2006
@@ -3042,16 +3024,6 @@ geändert
 01.01.2012
 01.08.2003
 01.01.2004
-01.08.2008
-01.08.2009
-01.01.2011
-01.01.2012
-01.01.1997
-01.01.1997
-01.01.1997
-01.02.1998
-01.04.1999
-01.08.1999
 
 eingefügt
 geändert
@@ -3069,16 +3041,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -3100,19 +3062,19 @@ Inhalt geändert
 11-134
 03-40
 03-79
-08-73
-09-57
-10-71
-11-134
-96-96
-96-97
-97-10
-98-2
-98-75
-99-53
 
 29
 Element
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
+Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
@@ -3148,19 +3110,19 @@ Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
-Anhang 02C
-Anhang 02C
-Anhang 02C
-Anhang 02C
-Anhang 02D
-Anhang 02D
-Anhang 02D
-Anhang 02D
-Anhang 02E
-Anhang 02E
 
 154.21
 Beschluss
+02.07.2008
+27.05.2009
+22.09.2010
+09.11.2011
+23.10.1996
+23.10.1996
+11.12.1996
+26.11.1997
+21.10.1998
+19.05.1999
 27.10.1999
 19.01.2000
 25.10.2000
@@ -3196,18 +3158,18 @@ Beschluss
 24.10.2001
 20.10.2004
 09.11.2011
-16.10.2013
-16.10.2013
-21.10.2015
-21.10.2015
-26.11.1997
-21.10.1998
-22.10.2003
-22.10.2003
-23.10.1996
-26.11.1997
 
 Inkrafttreten
+01.08.2008
+01.08.2009
+01.01.2011
+01.01.2012
+01.01.1997
+01.01.1997
+01.01.1997
+01.02.1998
+01.04.1999
+01.08.1999
 01.01.2000
 01.08.2000
 01.01.2001
@@ -3243,16 +3205,6 @@ Inkrafttreten
 01.01.2002
 01.01.2005
 01.01.2012
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2016
-01.02.1998
-01.01.1999
-01.01.2004
-01.01.2004
-01.01.1997
-01.02.1998
 
 Änderung
 Inhalt geändert
@@ -3294,14 +3246,24 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
 Inhalt geändert
-aufgehoben
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+08-73
+09-57
+10-71
+11-134
+96-96
+96-97
+97-10
+98-2
+98-75
+99-53
 99-92
 00-16
 00-114
@@ -3337,67 +3299,67 @@ BAG-Fundstelle
 01-75
 04-77
 11-134
-13-83
-13-83
-15-81
-15-82
-98-2
-98-75
-03-96
-03-96
-96-97
-98-2
-
-30
-Element
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02E
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04A
-Anhang 04B
 
 154.21
+Element
+Anhang 02C
+Anhang 02C
+Anhang 02C
+Anhang 02C
+Anhang 02D
+Anhang 02D
+Anhang 02D
+Anhang 02D
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02E
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 04A
+Anhang 04A
+
+30
 Beschluss
+16.10.2013
+16.10.2013
+21.10.2015
+21.10.2015
+26.11.1997
+21.10.1998
+22.10.2003
+22.10.2003
+23.10.1996
+26.11.1997
 25.10.2000
 24.10.2001
 26.02.2003
@@ -3433,18 +3395,18 @@ Beschluss
 04.11.2015
 25.10.1995
 20.10.1999
-25.10.2000
-18.09.2002
-25.06.2003
-17.09.2008
-24.06.2009
-21.10.2009
-25.08.2010
-26.10.2011
-09.11.2011
-29.08.2007
 
 Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.02.1998
+01.01.1999
+01.01.2004
+01.01.2004
+01.01.1997
+01.02.1998
 01.01.2001
 01.01.2002
 01.05.2003
@@ -3480,25 +3442,15 @@ Inkrafttreten
 01.01.2016
 01.01.1996
 01.01.2000
-01.01.2001
-22.08.2002
-01.09.2003
-01.01.2009
-01.09.2009
-01.01.2010
-01.11.2010
-01.01.2012
-01.01.2012
-01.11.2007
 
 Änderung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+aufgehoben
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3539,6 +3491,16 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+13-83
+13-83
+15-81
+15-82
+98-2
+98-75
+03-96
+03-96
+96-97
+98-2
 00-114
 01-75
 03-31
@@ -3574,24 +3536,24 @@ BAG-Fundstelle
 15-91
 95-102
 99-90
-00-110
-02-58
-03-70
-08-107
-09-71
-09-127
-10-68
-11-129
-11-134
-07-93
 
 31
 Element
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
+Anhang 04A
 Anhang 04B
 Anhang 04B
 Anhang 04B
 Anhang 04B
 Anhang 04B
+Anhang 04B
 Anhang 05A
 Anhang 05A
 Anhang 05A
@@ -3622,19 +3584,19 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
-Anhang 05B
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 05C
-Anhang 06
 
 154.21
 Beschluss
+25.10.2000
+18.09.2002
+25.06.2003
+17.09.2008
+24.06.2009
+21.10.2009
+25.08.2010
+26.10.2011
+09.11.2011
+29.08.2007
 14.10.2009
 09.11.2011
 04.09.2013
@@ -3670,18 +3632,18 @@ Beschluss
 12.08.2009
 11.01.2012
 19.02.2014
-03.12.2014
-26.02.1997
-17.09.2003
-23.03.2005
-17.10.2007
-29.04.2009
-23.12.2009
-27.10.2010
-03.12.2014
-18.10.1995
 
 Inkrafttreten
+01.01.2001
+22.08.2002
+01.09.2003
+01.01.2009
+01.09.2009
+01.01.2010
+01.11.2010
+01.01.2012
+01.01.2012
+01.11.2007
 01.01.2010
 01.01.2012
 01.01.2014
@@ -3717,16 +3679,6 @@ Inkrafttreten
 01.11.2009
 01.04.2012
 01.05.2014
-01.02.2015
-01.05.1997
-01.01.2004
-01.06.2005
-01.01.2008
-01.07.2009
-01.03.2010
-01.01.2011
-01.02.2015
-01.01.1996
 
 Änderung
 Inhalt geändert
@@ -3765,7 +3717,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3776,6 +3728,16 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+00-110
+02-58
+03-70
+08-107
+09-71
+09-127
+10-68
+11-129
+11-134
+07-93
 09-119
 11-134
 13-72
@@ -3811,67 +3773,68 @@ BAG-Fundstelle
 09-91
 12-15
 14-29
-15-4
-97-28
-03-88
-05-25
-07-108
-09-49
-10-10
-10-108
-15-4
-95-86
-
-32
-Element
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 07
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
 
 154.21
+Element
+Anhang 05B
+Anhang 05B
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 05C
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 06
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+
+32
 Beschluss
+03.12.2014
+10.02.2016
+26.02.1997
+17.09.2003
+23.03.2005
+17.10.2007
+29.04.2009
+23.12.2009
+27.10.2010
+03.12.2014
+18.10.1995
 27.11.2002
 20.10.2004
 27.04.2005
@@ -3906,19 +3869,19 @@ Beschluss
 16.08.2006
 20.06.2007
 29.10.2008
-29.10.2008
-14.10.2009
-22.09.2010
-24.11.2010
-04.05.2011
-26.10.2011
-09.11.2011
-25.01.2012
-17.10.2012
-04.09.2013
-18.09.2013
 
 Inkrafttreten
+01.02.2015
+01.04.2016
+01.05.1997
+01.01.2004
+01.06.2005
+01.01.2008
+01.07.2009
+01.03.2010
+01.01.2011
+01.02.2015
+01.01.1996
 01.01.2003
 01.01.2005
 01.07.2005
@@ -3953,22 +3916,11 @@ Inkrafttreten
 01.11.2006
 01.09.2007
 01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.02.2011
-01.08.2011
-01.01.2012
-01.01.2012
-01.04.2012
-01.01.2013
-01.01.2014
-01.01.2014
 
 Änderung
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
+Name geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4013,6 +3965,17 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+15-4
+16-016
+97-28
+03-88
+05-25
+07-108
+09-49
+10-10
+10-108
+15-4
+95-86
 03-4
 04-86
 05-35
@@ -4047,20 +4010,20 @@ BAG-Fundstelle
 06-91
 07-75
 08-124
-08-125
-09-118
-10-76
-10-104
-11-44
-11-125
-11-134
-12-22
-12-86
-13-72
-13-80
 
 33
 Element
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4080,6 +4043,17 @@ Anhang 10
 
 154.21
 Beschluss
+29.10.2008
+14.10.2009
+22.09.2010
+24.11.2010
+04.05.2011
+26.10.2011
+09.11.2011
+25.01.2012
+17.10.2012
+04.09.2013
+18.09.2013
 29.10.2014
 29.10.2014
 05.11.2014
@@ -4098,6 +4072,17 @@ Beschluss
 24.10.2012
 
 Inkrafttreten
+01.01.2009
+01.01.2010
+01.01.2011
+01.02.2011
+01.08.2011
+01.01.2012
+01.01.2012
+01.04.2012
+01.01.2013
+01.01.2014
+01.01.2014
 01.01.2015
 01.01.2015
 01.01.2015
@@ -4121,6 +4106,17 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -4134,6 +4130,17 @@ Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+08-125
+09-118
+10-76
+10-104
+11-44
+11-125
+11-134
+12-22
+12-86
+13-72
+13-80
 14-100
 14-101
 14-109
@@ -5388,6 +5395,9 @@ nach Zeitaufwand
 300 bis 500
 200
 
+100
+gebührenfrei
+100
 300
 500
 720
@@ -6743,7 +6753,7 @@ Taxpunkte
 
 Anhang 5B: Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes
 (SVSA)
-(Stand 01.02.2015)
+(Stand 01.04.2016)
 
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
@@ -6780,6 +6790,7 @@ Kontrollprüfungen und Kontrollfahrten aller Kategorien
 1.6
 1.6.1
 1.6.2
+1.6.3
 1.7
 1.8
 1.8.1
@@ -6789,7 +6800,6 @@ Kontrollprüfungen und Kontrollfahrten aller Kategorien
 1.8.4
 1.8.5
 1.8.6
-1.8.7
 
 Andere, in diesem Tarif nicht ausdrücklich erwähnte praktische Prüfungen für
 Fahrzeugführerinnen und -führer und Schiffsführerinnen und -führer
@@ -6802,6 +6812,8 @@ Eignungsabklärungen
 Prüfung der verkehrspsychologischen Eignung durch Mitarbeitende des
 Verkehrsprüfzentrums
 Abklärung der körperlichen Fahreignung von behinderten Personen
+Beratungsgespräche vor der formellen Abklärung der Fahreignung und der
+Fahrkompetenz (namentlich in Form von Kontrollfahrten)
 ...
 Fahrzeugprüfungen
 Leichte Motorwagen (ganze Prüfung, Teilprüfung)
@@ -6812,7 +6824,6 @@ b gewerbliche
 Leichte Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
 Schwere Arbeitsmaschinen (ganze Prüfung, Teilprüfung)
 Arbeitskarren (gewerbliche und landwirtschaftliche) bis 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
-Arbeitskarren (gewerbliche und landwirtschaftliche) über 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
 
 80.– bis 400.–
 80.– bis 400.–
@@ -6829,6 +6840,7 @@ Ansatz gemäss Prüfungsgebühr der entsprechenden Kategorie
 
 150.– bis 750.–
 gebührenfrei
+40.- bis 200.-
 
 60.– bis 300.–
 120.– bis 600.–
@@ -6837,13 +6849,13 @@ gebührenfrei
 120.– bis 600.–
 120.– bis 600.–
 60.– bis 300.–
-120.– bis 600.–
 
 2
 
 154.21-A5B
 Franken
 
+1.8.7
 1.8.8
 1.8.9
 1.8.10
@@ -6851,6 +6863,7 @@ Franken
 1.8.12
 1.8.13
 
+Arbeitskarren (gewerbliche und landwirtschaftliche) über 3'500 kg Gesamtgewicht (ganze Prüfung, Teilprüfung)
 Anhänger bis 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung, Teilprüfung)
 Anhänger über 3'500 kg Gesamtgewicht, inkl. Arbeitsanhänger (ganze Prüfung, Teilprüfung)
 Tiefganganhänger (ganze Prüfung, Teilprüfung)
@@ -6893,6 +6906,7 @@ Kanton
 1.13
 Verspätetes Abmelden oder Fernbleiben von einer Prüfung
 
+120.– bis 600.–
 60.– bis 300.–
 120.– bis 600.–
 120.– bis 600.–
@@ -7025,8 +7039,8 @@ Inspektorin oder Inspektor
 
 30.– bis 150.–
 30.– bis 150.–
-60.– bis 300.–
-60.– bis 300.–
+30.– bis 150.–
+30.– bis 150.–
 Ansatz gemäss Gebühr
 der entsprechenden
 Inspektion
@@ -7069,7 +7083,7 @@ eines befristeten Ausweises
 3.2.4 Gültigmachen eines annullierten Ausweises
 3.2.5 Austausch eines gültigen Ausweises
 Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Ersatzfahr3.2.6
-zeugausweises oder einer generellen Ersatzfahrzeugbewilligung
+zeugausweises oder einer Ersatzfahrzeugbewilligung
 (Bewilligungen mit einer Gültigkeitsdauer bis 24 Stunden werden gebührenfrei ausgestellt.)
 Ausstellen, Ändern oder Verlängern der Gültigkeitsdauer eines Tagesaus3.2.7 weises für ein Motorfahrzeug oder einen Anhänger (inkl. allfällige Kontrollschilder)
 3.2.8 Kaution für die Abgabe von Tageskontrollschildern
@@ -7101,7 +7115,7 @@ Franken
 20.– bis 60.–
 20.– bis 60.–
 20.– bis 60.–
-40.– bis 200.–
+20.– bis 100.–
 
 10.– bis 50.–
 200.– bis 1000.–
@@ -7162,12 +7176,12 @@ b höchstens einjährige Bewilligungen entsprechend Buchstabe a
 c mehrjährige Bewilligungen entsprechend Buchstabe a
 d Zuschläge für Bewilligungen, bei denen der Rahmen gemäss Buchstabe a
 überschritten wird:
-aa Ausnahme Gewicht pro weitere Tonne
-bb Ausnahme Breite und Höhe pro weiter 25 cm
-cc Ausnahme Länge pro weitere 5 m
-dd Überhang vorne und/oder hinten
-ee pro zusätzliche Strecke oder Fahrt
-ff pro weiteren Gültigkeitsmonat
+1. Ausnahme Gewicht pro weitere Tonne
+2. Ausnahme Breite und Höhe pro weitere 25 cm
+3. Ausnahme Länge pro weitere 5 m
+4. Überhang vorne und/oder hinten
+5. pro zusätzliche Strecke oder Fahrt
+6. pro weiteren Gültigkeitsmonat
 e Dauerbewilligungen für Motorschlitten, Pistenfahrzeuge, landwirtschaftliche Ausnahmefahrzeuge, Schaustellerfahrzeuge
 f Sonderverarbeitung zu spät eingereichter Gesuche
 Sonntags- und Nachtfahrbewilligungen
@@ -7198,7 +7212,7 @@ Franken
 80.– bis 400.–
 200.– bis 1000.–
 
-2.– bis 10.–
+1.– bis 5.–
 10.– bis 40.–
 10.– bis 40.–
 10.– bis 40.–
