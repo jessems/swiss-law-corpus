@@ -1,203 +1,195 @@
 ---
 jurisdiction: "NE"
 number: "414.112"
-title: "Loi sur le fonds pour l'insertion professionnelle des personnes de moins de 30 ans"
+title: "Loi sur l'insertion des jeunes en formation professionnelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63087/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/63089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12001"
 format: "pdf"
 ---
 
 414.112
-5
-décembre
-2006
+26
+janvier
+2016
 
 Loi
-sur le fonds pour l'insertion professionnelle
-des personnes de moins de 30 ans
+sur l'insertion des jeunes en formation professionnelle
+(LIFP)
 
 Etat au
 er
-1 janvier 2011
+1 avril 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 18 octobre 2006,
-décrète:
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
+20021) ;
+sur la proposition du Conseil d'État, du 1er juillet 2015,
+décrète :
 
 CHAPITRE PREMIER
-But et objectifs
+But et bénéficiaires
 But
 
-Article premier La présente loi crée un fonds pour l’insertion professionnelle
-des personnes de moins de 30 ans (ci-après: le fonds).
-
-Objectifs du fonds
-
-Art. 2 1Le fonds est destiné à encourager l'insertion et la réinsertion
-professionnelle des jeunes adultes âgés de moins de 30 ans (ci-après: les
-jeunes adultes).
+Article premier 1La présente loi a pour but de favoriser l'insertion en
+formation professionnelle des jeunes en difficultés multiples.
 2
 
-Il vise notamment à:
+Elle veille à amener les jeunes à être suffisamment autonomes pour se former
+et obtenir un titre de formation reconnu.
+Définition
 
-a) offrir aux jeunes adultes la possibilité d'entrer dans le monde du travail;
-b) encourager le maintien en formation, le maintien en emploi et l'intégration
-professionnelle des jeunes adultes;
-c) promouvoir les mesures préventives d'exclusion professionnelle des jeunes
-adultes.
+Art. 2 Au sens de la présente loi, par insertion en formation professionnelle
+on entend la mise en œuvre de moyens et de conditions permettant l'obtention
+d'une certification fédérale reconnue en formation professionnelle initiale.
 
-CHAPITRE 2
-Prestations
-Prestations du
-fonds
+Bénéficiaires
 
-Art. 31) Dans le cadre de la poursuite de ses objectifs, le fonds peut financer
-notamment les actions suivantes:
-a) accompagnement individuel;
-b) information et sensibilisation relatives au marché du travail;
-c) incitation à l’offre de places d’apprentissage et de stage;
-d) soutien scolaire durant la période d’encadrement du jeune;
-e) offre de stages et placements en entreprise;
-f) encouragement à la formation continue des jeunes adultes;
-g) création d’entreprises sociales;
+Art. 3 1Peuvent bénéficier des prestations prévues par la présente loi les
+jeunes en difficultés multiples ou sans solution de formation, domiciliés dans le
+canton ou en apprentissage dans une entreprise du canton.
+2
+
+Par jeunes, on entend toute personne âgée de moins de 35 ans.
+
+3
+
+Sont considérées comme difficultés multiples, les troubles et empêchements
+qui nécessitent une intervention pluridisciplinaire et qui ne permettent pas au
+jeune de s'assumer seul.
+Exclusion
+
+Art. 4 Ne peuvent bénéficier des prestations prévues par la présente loi :
+a) les jeunes qui n'ont pas les capacités nécessaires pour entreprendre une
+formation ou qui bénéficient des prestations de l'assurance invalidité ;
+b) les jeunes souffrant d'une addiction grave ne leur permettant pas de suivre
+une formation ou d'exercer une profession.
 
 o
 
-FO 2006 N 95
+FO 2016 N 6
 1)
-er
-Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RS 412.10
 
 1
 
 414.112
-h) programmes de mesures d’intégration professionnelle et d’emplois
-temporaires;
-i) programmes
-entreprise.
+CHAPITRE 2
+Prestations
+Prestations
 
-individuels
+Art. 5 Dans le but de favoriser l'insertion en formation professionnelle, les
+prestations suivantes sont offertes :
+a) accompagnement individuel ;
+b) coordination de réseau (case management) ;
+c) lutte contre l'endettement ;
+d) mesures pour apprendre à gérer son budget ;
+e) évaluation et maintien des compétences et connaissances scolaires par un
+soutien ;
+f) soutien individuel dans les démarches et techniques de recherche d'une
+place d'apprentissage ;
+g) développement d'un projet professionnel ;
+h) soutien dans le cadre de mentoring.
 
-et
+Mandats de
+prestation
 
-collectifs
-
-d’insertion
-
-professionnelle
-
-en
-
-2
-
-Ces actions peuvent être confiées à une institution externe par le biais d’un
-mandat de prestations. En ce cas, le mandat précisera les objectifs à atteindre,
-le montant alloué, le délai et l’organe de surveillance.
-Prestations aux
-ressources
-humaines et
-moyens
-techniques
-
-Art. 3a2) Le fonds finance les moyens suivants:
-a) les formations, supports de cours et autres moyens propres à permettre à
-l'équipe d'encadrement de maintenir et développer les connaissances
-nécessaires à la prise en charge et à l'accompagnement des jeunes adultes
-concernée;
-b) l'infrastructure informatique et les moyens de communication appropriés à
-la réalisation des objectifs du fonds.
-
-Autorités
-compétentes
-
-Art. 4 Le département désigné par le Conseil d'Etat détermine les actions
-soutenues par le fonds et fixe les montants qui leur sont alloués.
+Art. 6 Un mandat de prestation peut être confié à une organisation ou
+institution externe active en matière d'insertion, sans but lucratif. En ce cas, le
+mandat précisera les objectifs à atteindre, le montant alloué, le délai et le
+processus de vérification de l'atteinte des objectifs.
 
 CHAPITRE 3
-Ressources
-Ressources
+Procédure
+Annonce
 
-Art. 53) 1Les ressources du fonds proviennent de versements de l'Etat, fixés
-par le Grand Conseil.
+Art. 7 1Pour pouvoir bénéficier des prestations mentionnées dans la présente
+loi, les jeunes doivent s'annoncer ou être annoncés auprès du service
+compétent.
 2
 
-Ces versements s'élèvent à un million de francs par an au minimum, à partir
-du 1er janvier 2014.
+En collaboration avec le jeune et avec son consentement, le service récolte
+les informations nécessaires à la constitution d'un dossier qui permette de
+cerner les besoins et possibilités de la personne.
+Protection des
+données
 
-CHAPITRE 4
-Mise en œuvre, contrôle et évaluation
-Mise en oeuvre
-
-Art. 64) 1L'entité responsable de l'organisation et de la surveillance des
-formations postobligatoires est chargée de la mise en œuvre de la présente loi.
+Art. 8 1Le service peut solliciter les services ou institutions publics,
+notamment scolaires et sociales, afin d'obtenir les informations nécessaires à
+l'évaluation de la situation des jeunes.
 2
 
-Elle fixe des indicateurs de suivi.
+Un système de partage d'informations en ligne est mis en place comportant
+les données nécessaires aux tâches prévues à l’article 5 de la présente loi.
+3
 
-Coordination
+Le Conseil d'État est compétent pour désigner le maître du système
+d’information, établir le catalogue des données traitées, déterminer la durée et
+les modalités de conservation des données et réglementer les droits d'accès. Il
+peut désigner un prestataire chargé de la technique, de l'organisation et de la
+sécurité, qui est habilité pour ce faire à accéder aux données, y compris
+sensibles, nécessaires pour l'exécution de ses tâches.
+4
 
-Art. 75) 1Les actions menées dans le cadre de l'insertion socioprofessionnelle
-des jeunes sont suivies par le Groupe de pilotage de la collaboration
-interinstitutionnelle (GP CII), dans le but d'assurer une nécessaire coordination
-interdépartementale.
+Le service en charge de l'application informe le jeune des caractéristiques du
+système d'information, en particulier des points essentiels s'agissant de la
+finalité du traitement, du catalogue de données, des échanges et des accès
+existants ou pouvant être accordés et de son droit d'accès à ses données
+personnelles.
 2
-
-Le Conseil d'Etat invite périodiquement les partenaires concernés, mais au
-moins une fois par année, pour les informer des actions entreprises et de leurs
-résultats.
-
-2)
-3)
-4)
-5)
-
-2
-
-er
-
-Introduit par L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 414.112
+5
+
+Les données sont conservées tant qu'elles sont nécessaires, puis soumises
+aux dispositions régissant les archives de l'État.
+6
+
+Les règles cantonales sur la protection des données s’appliquent pour le
+surplus.
+Consultation
+
+Art. 9 Le jeune peut solliciter en tout temps la consultation du fichier le
+concernant.
+
+CHAPITRE 4
+Autorités
+Règlement
+d'application
+
+Art. 10 1Le Conseil d'État désigne dans un règlement le département et le
+service en charge de l'application de la présente loi.
+2
+
+Il précise également les actions et les moyens qui lui sont alloués.
+
 CHAPITRE 5
 Dispositions finales
-Référendum
+Abrogation
 
-Art. 8 La présente loi est soumise au référendum facultatif.
+Art. 11 La loi sur le fonds pour l'insertion professionnelle des personnes de
+moins de 30 ans, du 5 décembre 20062), est abrogée.
 
 Promulgation et
 entrée en vigueur
 
-Art. 9 1La présente loi entre en vigueur le 1er janvier 2007. Le Conseil d'Etat
-présente un rapport d'information sur la mise en œuvre des mesures dans les
-3 premiers mois de l'année.
+Art. 12
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
 2
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+Le Conseil d'État fixe la date de son entrée en vigueur et pourvoit, s'il y a lieu,
+à sa promulgation et à son exécution.
 
-Rapport avec
-d'autres lois
+Loi promulguée par le Conseil d'État le 21 mars 2016.
+L'entrée en vigueur est fixée avec effet au 1er avril 2016.
 
-Art. 10 1La promulgation et l'entrée en vigueur de la présente loi sont
-subordonnées à l'adoption par le Grand Conseil des projets de loi découlant du
-rapport 06.043, lequel est destiné à améliorer la situation financière de l'Etat et,
-en cas de référendum, à leur acceptation par le peuple.
-2
+2)
 
-En cas de refus de l'une ou l'autre des lois mentionnées à l'alinéa précédent
-par le Grand Conseil ou, en cas de référendum, par le peuple, la présente loi
-devient caduque de plein droit.
-3
-
-Cette caducité est constatée par le Conseil d'Etat par voie d'arrêté.
-
-Loi promulguée par le Conseil d'Etat le 19 février 2007.
+FO 2006 N° 95
 
 3
