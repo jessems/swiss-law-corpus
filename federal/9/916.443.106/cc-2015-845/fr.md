@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160213-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 13 février 2016)
+du 18 novembre 2015 (Etat le 1er avril 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -272,8 +272,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 4
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
-14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475) et du 11 fév. 2016, en
-vigueur depuis le 13 fév. 2016 (RO 2016 511).
+14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475) et du 11 fév. 2016
+(RO 2016 511) et du 30 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 1045).
 
 4
 
@@ -502,8 +502,8 @@ no 853/2004
 Règlement (CE) no 853/2004 du Parlement européen et du Conseil du
 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux
 denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55;
-modifié en dernier lieu par le règlement (UE) 1137/2014, JO L 307 du
-28.10.2014, p. 28
+modifié en dernier lieu par le règlement (UE) 2016/355, JO L 67 du
+12.3.2016, p. 22.
 
 30. Règlement (CE)
 no 854/2004

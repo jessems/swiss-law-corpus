@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160213-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 13 febbraio 2016)
+del 18 novembre 2015 (Stato 1° aprile 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -265,7 +265,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 4
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
-14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475) e dell’11 feb. 2016, in vigore dal 13 feb. 2016 (RU 2016 511).
+14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), dell’11 feb. 2016 (RU 2016
+511) e del 30 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 1045).
 
 4
 
@@ -477,11 +478,12 @@ e 92/65/CEE e che abroga la direttiva 72/462/CEE, GU L 139 del
 glio, del 29 aprile 2004, sull’igiene dei prodotti alimentari, GU L 139
 del 30.4.2004, pag. 1; modificato da ultimo dal regolamento (CE) n.
 219/2009, GU L 87 del 31.3.2009, pag. 109.
-29. Regolamento (CE) Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consin. 853/2004
-glio, del 29 aprile 2004, che stabilisce norme specifiche in materia di
-igiene per gli alimenti di origine animale, GU L 139 del 30.4.2004,
-pag. 55; modificato da ultimo dal regolamento (UE) n. 1137/2014,
-GU L 307 del 28.10.2014, pag. 28.
+29. Regolamento (CE) Regolamento (CE) n. 853/2004 del Parlamento europeo e del
+n. 853/2004
+Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in
+materia di igiene per gli alimenti di origine animale, GU L 139 del
+30.4.2004, pag. 55; modificato da ultimo dal regolamento (UE)
+2016/355, GU L 67 del 12.3.2016, pag. 22.
 30. Regolamento (CE) Regolamento (CE) n. 854/2004 del Parlamento europeo e del Consin. 854/2004
 glio, del 29 aprile 2004, che stabilisce norme specifiche per
 l’organizzazione di controlli ufficiali sui prodotti di origine animale
