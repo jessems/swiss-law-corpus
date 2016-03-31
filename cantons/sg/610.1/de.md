@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/610.1/versions/1874/show_as_json"
+version: "2016-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/610.1/versions/2056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15659"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz
 
 (LaG)
 
-vom 21.06.2002 (Stand 01.01.2015)
+vom 21.06.2002 (Stand 01.04.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -192,6 +192,10 @@ als Gesetz:[^4]
 
 <sup>1</sup> Der Kanton kann Beiträge an Institutionen des Betriebshelferdienstes und des freiwilligen Landdienstes leisten.\*
 
+###### Art. 18a\* Beiträge des Kantons
+
+<sup>1</sup> Der Kanton kann Massnahmen für die Verhütung von Wildschaden in der Landwirtschaft unterstützen durch Beiträge für den Herdenschutz und Beratung.
+
 # (5.) V. Grundeigentum und Pacht
 
 ## (5.1.) 1. Bäuerliches Bodenrecht
@@ -357,6 +361,7 @@ nGS 37–91
 | Art. 16, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 17, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 18, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 18a | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 21, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 23, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 23, Abs. 1, f) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
@@ -385,6 +390,7 @@ nGS 37–91
 |---|---|---|---|---|
 | 21.06.2002 | 01.10.2002 | Erlass | Grunderlass | 37–91 |
 | 21.11.2006 | *keine Angabe* | Art. 30 | geändert | 42–30 |
+| 18.11.2014 | 01.04.2016 | Art. 18a | eingefügt | 2015-063 |
 | 27.01.2015 | 01.01.2015 | Gliederungstitel 1<sup>bis</sup>. | eingefügt | 2015-040 |
 | 27.01.2015 | 01.01.2015 | Art. 1a | eingefügt | 2015-040 |
 | 27.01.2015 | 01.01.2015 | Art. 1b | eingefügt | 2015-040 |
@@ -428,7 +434,7 @@ nGS 37–91
 | 27.01.2015 | 01.01.2015 | Art. 39 | eingefügt | 2015-040 |
 
 [^1]: ABl 2001, 1525 ff.
-[^2]: sGS 111.1
+[^2]: sGS 111.1.
 [^3]: BG über die Landwirtschaft vom 29. April 1998, SR 910.1; BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11; BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
 [^4]: Abgekürzt LaG. Vom Grossen Rat erlassen am 7. Mai 2002; nach unbenützter Referendumsfrist rechtsgültig geworden am 21. Juni 2002; in Vollzug ab 1. Oktober 2002.
 [^5]: SR 910.1.
