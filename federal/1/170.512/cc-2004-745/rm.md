@@ -4,33 +4,37 @@ sr: "170.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-rm-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160401/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160401-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 170.512
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
 Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
+rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
 nagina validitad legala.
 
 Lescha federala
 davart las collecziuns dal dretg federal
 e davart il Fegl uffizial federal
 (Lescha davart las publicaziuns uffizialas, LPubl)
-dals 18 da zercladur 2004 (versiun dal 1. da schaner 2010)
-Attenziun: Las midadas per il 1.1.2016 n’èn betg anc integradas.
-Attenziun: Las midadas per il 1.4.2016 n’èn betg anc integradas.
+dals 18 da zercladur 2004 (versiun dal 1. d’avrigl 2016)
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin l’artitgel 173 alinea 2 da la Constituziun federala (Cst.)1, suenter avair
-gì invista da la missiva dal Cussegl federal dals 22 d’october 20032,
+sa basond sin l’artitgel 173 alinea 2 da la Constituziun federala (Cst.)1,
+suenter avair gì invista da la missiva dal Cussegl federal dals 22 d’october 20032,
 concluda:
 
-1. secziun: Object
+1. secziun
+
+Disposiziuns generalas3
+
 Art. 1
-Questa lescha regla la publicaziun:
+
+Object4
+
+Questa lescha regla la publicaziun tras la Chanzlia federala:5
 a.
 
 da las collecziuns dal dretg federal (Collecziun uffiziala da las leschas
@@ -38,12 +42,51 @@ federalas, CULF e Collecziun sistematica dal dretg federal, CS);
 
 b.
 
-dal Fegl uffizial federal.
+dal Fegl uffizial federal;
 
-2. secziun: Collecziun uffiziala dal dretg federal
+c.6
+
+d’auters texts che han in connex cun la legislaziun.
+
+AS 2004 4929
+1
+CS 101
+2
+BBl 2003 7711
+3
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+4
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+5
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+6
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+1
+
+170.512
+Art. 1a7
+
+Autoritads federalas en general
+
+Publicaziun online
+
+1 La publicaziun tenor questa lescha ha lieu en moda centrala sur ina plattafurma
+
+online ch’è accessibla publicamain (plattafurma da publicaziun).
+2 …8
+
+2. secziun
+
+Collecziun uffiziala dal dretg federal
+
 Art. 2
 
-Relaschs da la Confederaziun
+Decrets da la Confederaziun
 
 En la CULF vegnan publitgads:
 a.
@@ -58,28 +101,15 @@ c.
 
 las ordinaziuns da l’Assamblea federala;
 
-CULF 2004 4929
-1
-CS 101
-2
-Fegl uffizial federal 2003 7711
-
-1
-
-170.512
-
-Publicaziuns uffizialas
-
 d.
 
 las ordinaziuns dal Cussegl federal;
 
 e.
 
-ils ulteriurs relaschs legislativs da las autoritads federalas sco er
-d’organisaziuns e da persunas dal dretg public u dal dretg privat che
-adempleschan incumbensas administrativas, ma che n’appartegnan betg a
-l’administraziun federala;
+ils ulteriurs decrets legislativs da las autoritads federalas sco er d’organisaziuns e da persunas dal dretg public u dal dretg privat che adempleschan
+incumbensas administrativas, ma che n’appartegnan betg a l’administraziun
+federala;
 
 f.
 
@@ -102,105 +132,139 @@ Contracts internaziunals e conclus dal dretg internaziunal
 
 a.
 
-ils contracts internaziunals che suttastattan al referendum tenor ils artitgels
-140 alinea 1 litera b e 141 alinea 1 litera d Cst.;
+ils contracts internaziunals ed ils conclus dal dretg internaziunal che suttastattan al referendum obligatoric tenor l’artitgel 140 alinea 1 litera b u al
+referendum facultativ tenor l’artitgel 141 alinea 1 litera d Cst.;
 
 b.
 
-ils ulteriurs contracts internaziunals che cuntegnan normas da dretg u che
-autoriseschan da relaschar talas;
+ils ulteriurs contracts internaziunals e conclus dal dretg internaziunal che
+cuntegnan normas da dretg u che autoriseschan da decretar talas.9
 
-c.
-
-ils conclus che cuntegnan normas da dretg u che autoriseschan da relaschar
-talas d’organisaziuns e d’organs ch’èn vegnids installads tras contracts
-internaziunals.
-
-2 Il Cusseglier federal po decider che conclus e contracts, che na cuntegnan naginas
+2 Il Cussegl federal po decider che conclus e contracts, che na cuntegnan naginas
 
 normas da dretg, vegnian publitgads en la CULF.
-3 Contracts che valan main che 6 mais sco er contracts d’ina impurtanza limitada na
 
-vegnan betg publitgads. Il Cussegl federal regla las excepziuns.
+7
+8
+9
+
+2
+
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Betg anc en vigur.
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+Lescha davart las publicaziuns uffizialas
+
+170.512
+
+3 Il Cussegl federal fixescha las premissas, sut las qualas contracts e conclus che
+
+valan maximalmain 6 mais sco er contracts e conclus d’ina impurtanza restrenschida
+na vegnan betg publitgads en la CULF.10
 Art. 4
 
-Contracts tranter la Confederaziun ed ils chantuns
+Contracts tranter la Confederaziun ed ils chantuns sco er
+tranter ils chantuns11
 
 En la CULF vegnan publitgads:
 a.
 
 ils contracts tranter la Confederaziun ed ils chantuns che cuntegnan normas
-da dretg u che autoriseschan da relaschar talas;
+da dretg u che autoriseschan da decretar talas;
 
 b.
 
 auters contracts tranter la Confederaziun ed ils chantuns, uschenavant ch’il
-Cussegl federal decida quai.
+Cussegl federal decida quai;
 
-Art. 5
+c.12 contracts tranter ils chantuns che la Confederaziun ha declerà sco generalmain liants (art. 48a Cst.).
+Art. 513
 
 Publicaziun tras renviament
 
 1 Ils texts tenor ils artitgels 2–4, che n’èn betg adattads da vegnir publitgads en la
 
-CULF pervia da lur caracter spezial, vegnan publitgads mo cun il titel sco er cun la
-referenza u cun la funtauna, numnadamain sch’els:
-
-2
-
+CULF pervia da lur caracter spezial, vegnan menziunads mo cun il titel sco er cun
+ina referenza u cun la funtauna, numnadamain sche:
 a.
 
-concernan mo in pitschen circul da persunas;
+els concernan mo in pitschen circul da persunas;
 
 b.
 
-èn da natira tecnica e sa drizzan mo a spezialistas e spezialists;
+els èn da natira tecnica e sa drizzan mo a persunas spezialisadas;
 
 c.
 
-ston vegnir publitgads en in auter format.
+els ston vegnir publitgads en in format che n’è betg adattà per ina publicaziun en la CULF; u
 
-Lescha da publicaziun
+d.
 
-170.512
+ina lescha federala u in’ordinaziun da l’Assamblea federala ordinescha la
+publicaziun ordaifer la CULF.
 
-2 Er mo cun il titel sco er cun la referenza u cun la funtauna vegnan publitgads texts
+2 Texts tenor ils artitgels 2–4 ch’èn publitgads en in auter organ da publicaziun
 
-en la CULF:
-a.
+accessibel gratuitamain en Svizra, vegnan menziunads en la CULF mo cun il titel
+sco er cun la referenza a quest organ u cun la funtauna.
+3 Ils artitgels 6–10 e 14 èn applitgabels.
 
-sch’ina lescha federala u in’ordinaziun da l’Assamblea federala ordinescha
-la publicaziun ordaifer la CULF;
-
-b.
-
-sch’els èn publitgads en in organ uffizial accessibel en Svizra.
-
-3 Texts tenor ils alineas 1 e 2 vegnan publitgads en in auter organ u sco stampat
-
-separà u consegnads da l’uffizi cumpetent sin dumonda. Ils artitgels 6–10 e 14 èn
-applitgabels.
-Art. 6
+Art. 614
 
 Excepziuns da l’obligaziun da publicaziun
 
-Relaschs e contracts internaziunals che ston vegnir tegnids secrets en l’interess da la
-defensiun naziunala, na vegnan betg publitgads en la CULF.
-Art. 7
+1 Decrets da la Confederaziun sco er contracts internaziunals e conclus dal dretg
 
-Publicaziun ordinaria u extraordinaria
+internaziunal che ston vegnir tegnids secrets per mantegnair la segirezza interna ed
+10
+11
+12
+13
+14
+
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016,
+cun excepziun da l’al. 1 frasa introductiva (AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+3
+
+170.512
+
+Autoritads federalas en general
+
+externa da la Svizra u pervia d’obligaziuns che resultan dal dretg internaziunal, na
+vegnan betg publitgads en la CULF.
+2 Uschenavant
+
+ch’ils texts tenor l’alinea 1 prevesan obligaziuns internaziunalas,
+vegnan obligadas mo quellas persunas, a las qualas èn vegnidas communitgadas las
+disposiziuns correspundentas.
+Art. 715
+
+Publicaziun ordinaria, urgenta ed extraordinaria
 
 1 Ils texts tenor ils artitgels 2–4 vegnan publitgads en la CULF almain 5 dis avant
 
 ch’els entran en vigur.
-2 Contracts, dals quals l’entrada en vigur n’è anc betg enconuschenta il mument
+2 Contracts e conclus tenor ils artitgels 3 e 4, dals quals l’entrada en vigur n’è betg
 
-ch’els vegnan approvads, vegnan publitgads immediatamain suenter che lur entrada
-en vigur è enconuschenta.
-3 In relasch vegn publitgà per entant en ina procedura extraordinaria, sche quai è
+anc enconuschenta il mument ch’els vegnan approvads, vegnan publitgads immediatamain suenter che lur entrada en vigur è enconuschenta.
+3 In text vegn publitgà excepziunalmain il pli tard il di da l’entrada en vigur (publi-
 
-necessari per garantir l’effect, sche quai è urgent (art. 165 Cst.) u sche quai è
-necessari pervia da circumstanzas extraordinarias.
+caziun urgenta), sche quai è necessari per garantir l’effect.
+4 Sche la plattafurma da publicaziun n’è betg accessibla, vegnan ils texts publitgads
+
+cun auters meds (publicaziun extraordinaria).
 Art. 8
 
 Effects giuridics da la publicaziun
@@ -208,58 +272,74 @@ Effects giuridics da la publicaziun
 1 Obligaziuns giuridicas da texts tenor ils artitgels 2–4 resultan, uschespert ch’ils
 
 texts èn vegnids publitgads tenor las disposiziuns da questa secziun.
-2 Sch’in relasch vegn publitgà en la CULF suenter ch’el è entrà en vigur, resultan
+2 Sch’in decret vegn publitgà en la CULF suenter ch’el è entrà en vigur, resultan
 
-obligaziuns da quel relasch pir il di suenter sia publicaziun. L’artitgel 7 alinea 3 resta
+obligaziuns da quel decret pir il di suenter sia publicaziun. L’artitgel 7 alinea 3 resta
 resalvà.
-3 Sch’in
+3 Sch’in decret vegn publitgà en ina procedura extraordinaria, ha la persuna pertu-
 
-relasch vegn publitgà en ina procedura extraordinaria, ha la persuna
-pertutgada il dretg da cumprovar ch’ella n’ha betg enconuschì il relasch e ch’ella na
-l’ha betg pudì enconuscher malgrà ch’ella ha duvrà tut la premura pretendida da las
+tgada il dretg da cumprovar ch’ella n’ha betg enconuschì il decret e ch’ella na l’ha
+betg pudì enconuscher malgrà ch’ella ha duvrà tut la premura pretendida da las
 circumstanzas.
-Art. 9
-
-Versiun decisiva
-
-1 Per relaschs e per contracts tranter la Confederaziun ed ils chantuns è decisiva la
-
-versiun ch’è vegnida publitgada en l’ediziun stampada da la CULF. Sch’in text
-cumpara là mo cun il titel sco er cun la referenza u cun la funtauna, è decisiva la
-versiun, a la quala i vegn renvià.
-2 La versiun decisiva da contracts e da conclus internaziunals sa drizza tenor lur
-disposiziuns.
-
-3
-
-170.512
+Art. 916
 Art. 10
-
-Publicaziuns uffizialas
 
 Rectificaziuns formalas
 
-1 La Chanzlia federala rectifitgescha en la CULF tar relaschs dal Cussegl federal sco
+1 La Chanzlia chantunala curregia en la CULF sbagls che midan il senn e formula-
 
-er da ses departaments e da ses uffizis sbagls e formulaziuns che midan il senn, che
-na correspundan betg al conclus da l’autoritad che al relascha.
-2 Per rectifitgar relaschs da l’Assamblea federala vala l’artitgel 58 da la Lescha dal
+ziuns che na correspundan betg al conclus da l’organ decretant:
 
-parlament dals 13 da december 20023.
+15
+16
 
-3. secziun: Collecziun sistematica dal dretg federal
-Art. 11
+4
+
+a.
+
+en decrets da la Confederaziun, cun excepziun dals decrets da l’Assamblea
+federala: en atgna responsabladad;
+
+b.
+
+en contracts internaziunals ed en conclus dal dretg internaziunal: en enclegientscha cun ils partenaris da contract.17
+
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+Lescha davart las publicaziuns uffizialas
+
+170.512
+
+2 Per rectifitgar decrets da l’Assamblea federala vala l’artitgel 58 da la Lescha dal
+
+parlament dals 13 da december 200218.
+3 Sbagls en decrets da l’Assamblea federala ch’èn resultads tras la publicaziun,
+
+vegnan curregids da la Chanzlia federala en la CULF en enclegientscha cun la
+Cumissiun da redacziun da l’Assamblea federala.19
+
+3. secziun
+
+Collecziun sistematica dal dretg federal
+
+Art. 1120
 
 Cuntegn
 
-1 La CS è ina collecziun rectifitgada ed ordinada tenor champs da relaschs, da
+La CS è ina collecziun rectifitgada, ordinada tenor domenas ed actualisada permanentamain:
+a.
 
-contracts internaziunals e da conclus sco er da contracts tranter la Confederaziun ed
-ils chantuns ch’èn vegnids publitgads en la CULF e ch’èn actualmain en vigur, sco
-er da las constituziuns dals chantuns. Ella vegn actualisada periodicamain.
-2 Il Cussegl federal regla en tge cas che texts, che valan mo curtamain, na vegnan
+dals texts publitgads en la CULF, cun excepziun dals conclus federals che
+concernan l’approvaziun da contracts internaziunals u da conclus dal dretg
+internaziunal e che na cuntegnan naginas normas da dretg; e
 
-betg integrads en la CS.
+b.
+
+da las constituziuns chantunalas.
+
 Art. 12
 
 Rectificaziuns ed adattaziuns nunformalas
@@ -267,51 +347,52 @@ Rectificaziuns ed adattaziuns nunformalas
 1 La Chanzlia federala rectifitgescha nunformalmain en la CS sbagls che na midan
 
 betg il senn.
-2 Ella
+2 Ella adatta nunformalmain en la CS indicaziuns sco designaziuns d’unitads admi-
 
-adatta nunformalmain en la CS indicaziuns sco designaziuns d’unitads
-administrativas, renviaments, referenzas u abreviaziuns.
+nistrativas, renviaments, referenzas u abreviaziuns.
+3 Per rectifitgar decrets da l’Assamblea federala vala l’artitgel 58 da la Lescha dal
 
-3 Per rectifitgar relaschs da l’Assamblea federala vala l’artitgel 58 da la Lescha dal
+parlament dals 13 da december 200221.
 
-parlament dals 13 da december 20024.
+4. secziun
 
-4. secziun: Fegl uffizial federal
+Fegl uffizial federal
+
 Art. 13
 1 En il Fegl uffizial federal vegnan publitgads:
 
-3
-4
-
-4
-
 a.
 
-las missivas ed ils sbozs dal Cussegl federal tar relaschs da l’Assamblea
+las missivas ed ils sbozs dal Cussegl federal tar decrets da l’Assamblea
 federala;
 
-b.
+b.22 ils rapports ed ils sbozs da cumissiuns da l’Assamblea federala tar decrets da
+l’Assamblea federala e las posiziuns correspundentas dal Cussegl federal;
+17
+18
+19
+20
+21
 
-ils rapports ed ils sbozs da cumissiuns da l’Assamblea federala tar relaschs
-da l’Assamblea federala;
-
-c.
-
-ulteriurs rapports e posiziuns dal Cussegl federal, da cumissiuns da
-l’Assamblea federala u dals tribunals federals;
-
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
 CS 171.10
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
 CS 171.10
 
-Lescha da publicaziun
+5
 
 170.512
 
+Autoritads federalas en general
+
+c.23 …
 d.
 
-ils conclus federals davart midadas da la Constituziun sco er davart
-l’approvaziun da contracts internaziunals tenor l’artitgel 140 alinea 1 litera b
-Cst.;
+ils conclus federals davart midadas da la Constituziun sco er davart l’approvaziun da contracts internaziunals tenor l’artitgel 140 alinea 1 litera b Cst.;
 
 e.
 
@@ -323,83 +404,236 @@ f.
 ils conclus federals simpels che na vegnan betg publitgads en la CULF tenor
 l’artitgel 2 litera h;
 
+fbis.24 directivas dal Cussegl federal;
 g.
 
 ulteriurs texts che ston vegnir publitgads tenor la legislaziun federala.
 
-2 En il Fegl uffizial federal pon ultra da quai vegnir publitgads conclus, directivas e
+2 En il Fegl uffizial federal pon ultra da quai vegnir publitgads:
 
-communicaziuns dal Cussegl federal, da l’administraziun federala sco er
-d’organisaziuns e da persunas dal dretg public e dal dretg privat che adempleschan
-incumbensas administrativas, ma che n’appartegnan betg a l’administraziun
-federala.
-3 Uschenavant
-
-che quai para d’esser cunvegnent po la publicaziun vegnir
-restrenschida al titel sco er a la referenza u a la funtauna (art. 5).
-
-4 Per rectifitgar ils texts vala l’artitgel 10 tenor il senn.
-
-5. secziun: Disposiziuns cuminaivlas
-Art. 14
-
-Publicaziun en las linguas uffizialas
-
-1 La publicaziun vegn fatga a medem temp en las linguas uffizialas tudestg, franzos
-
-e talian. En cas da relaschs èn liantas da medema maniera las trais versiuns.
-2 Il Cussegl federal po decider che texts, che vegnan publitgads mo cun il titel sco er
-
-cun la referenza u cun la funtauna, na vegnan betg publitgads en tuttas trais linguas
-uffizialas u ch’i vegn renunzià d’als translatar en ina lingua uffiziala:
 a.
 
-sche las disposiziuns che quests texts cuntegnan n’obligheschan betg
-directamain las persunas pertutgadas; u
+rapports, posiziuns u cunvegnas dal Cussegl federal, da las cumissiuns da
+l’Assamblea federala u dals tribunals da la Confederaziun, sche quests texts
+na ston betg vegnir publitgads tenor l’alinea 1;
 
 b.
 
-sche las persunas pertutgadas dovran quests texts exclusivamain en la lingua
-originala.
+conclus e communicaziuns dal Cussegl federal;
 
-3 La
+c.
 
-Chanzlia federala po decretar che conclus e communicaziuns da
-l’administraziun federala sco er d’organisaziuns e da persunas dal dretg public e dal
-dretg privat vegnian publitgads tenor l’artitgel 13 alinea 2 mo en la lingua uffiziala
-dal territori linguistic pertutgà, uschenavant ch’els èn exclusivamain d’impurtanza
-locala.
+conclus, directivas e communicaziuns da l’administraziun federala sco er
+d’organisaziuns e da persunas dal dretg public e dal dretg privat ch’adempleschan incumbensas administrativas, ma che n’appartegnan betg a l’administraziun federala.25
 
-5
+3 Uschenavant che quai para d’esser cunvegnent po la publicaziun vegnir restren-
+
+schida al titel sco er a la referenza u a la funtauna (art. 5).
+4 Per rectifitgar ils texts vala l’artitgel 10 tenor il senn.
+
+4a. secziun26
+Ulteriurs texts publitgads sin la plattafurma da publicaziun
+Art. 13a
+1 Plinavant vegnan publitgads sin la plattafurma da publicaziun:
+
+a.27 …
+b.28 ils documents tar consultaziuns en il senn da la Lescha da consultaziun dals
+18 da mars 200529;
+22
+23
+24
+25
+26
+27
+
+6
+
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Betg anc en vigur
+
+Lescha davart las publicaziuns uffizialas
 
 170.512
 
-Publicaziuns uffizialas
+c.
 
-Art. 155
-Art. 16
+versiuns anteriuras dal dretg federal;
 
-Furma stampada e furma electronica
+d.
 
-1 Las collecziuns dal dretg federal ed il Fegl uffizial federal vegnan publitgads en
+translaziuns da publicaziuns uffizialas, en spezial en rumantsch ed en
+englais.
 
-furma stampada ed en furma electronica.
-2 En cas da texts che vegnan publitgads mo cun il titel sco er cun la referenza u cun
+2 Il Cussegl federal po prevair che ulteriurs texts che han in connex cun la legisla-
 
-la funtauna, po la publicaziun sa restrenscher a la furma stampada u a la furma
-electronica.
-3 Sche la legislaziun na dispona betg autramain, vegnan texts cun datas da persunas
+ziun vegnian publitgads sin la plattafurma da publicaziun.
 
-en il senn da l’artitgel 3 litera a da la Lescha federala dals 19 da zercladur 19926
-davart la protecziun da datas publitgads en moda anonimisada en la furma
-electronica.
-Art. 17
+5. secziun
 
-Dimensiun da la publicaziun
+Disposiziuns cuminaivlas
 
-La Confederaziun sa restrenscha da publitgar ils texts en quella furma ch’è vegnida
-concludida dals organs cumpetents.
-Art. 18
+Art. 14
+
+Linguas dals texts publitgads30
+
+1 La publicaziun vegn fatga a medem temp en las linguas uffizialas tudestg, franzos
+
+e talian. En cas da decrets èn liantas da medema maniera las trais versiuns.
+2 Il Cussegl federal po decider che texts, che vegnan publitgads mo cun il titel sco er
+
+cun ina referenza u cun la funtauna, na vegnian betg publitgads en tuttas trais linguas
+uffizialas u ch’i vegnia renunzià d’als translatar en las linguas uffizialas, sche:
+a.
+
+las disposiziuns che quests texts cuntegnan n’obligheschan betg directamain
+las persunas pertutgadas; u
+
+b.
+
+las persunas pertutgadas dovran quests texts exclusivamain en la lingua
+originala.
+
+3 La Chanzlia federala po decretar che conclus e communicaziuns da l’administra-
+
+ziun federala sco er d’organisaziuns e da persunas dal dretg public e dal dretg privat
+vegnian publitgads tenor l’artitgel 13 alinea 2 mo en la lingua uffiziala dal territori
+linguistic pertutgà, uschenavant ch’els èn exclusivamain d’impurtanza locala.
+4 Per translatar ils documents tar consultaziuns vala la legislaziun davart la proce-
+
+dura da consultaziun31.32
+5 La publicaziun da texts en rumantsch sa drizza tenor l’artitgel 11 da la Lescha da
+
+linguas dals 5 d’october 200733.34
+6 Ils texts publitgads sin la plattafurma da publicaziun che han ina impurtanza spe-
+
+ziala u ch’èn d’in interess internaziunal pon vegnir publitgads en autras linguas, en
+spezial en englais.35
+
+28
+29
+30
+31
+32
+33
+34
+35
+
+Versiun tenor la cifra III da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2016
+(AS 2015 3977, 2016 925; BBl 2013 7057 8875).
+CS 172.061
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+CS 172.061 e 172.061.1
+Integrà tras la cifra III da la LF dals 26 da sett. 2014, en vigur dapi il 1. d’avr. 2016
+(AS 2015 3977, 2016 925; BBl 2013 7057 8875).
+CS 441.1
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+7
+
+170.512
+Art. 14a36
+
+Autoritads federalas en general
+
+Decrets da l’Assamblea federala
+
+1 La Chanzlia federala publitgescha en il Fegl uffizial federal ed en la CULF en las
+
+trais linguas uffizialas ils decrets da l’Assamblea federala en la versiun definitiva
+acceptada da las chombras.
+2 Per quest intent dastga ella unicamain agiuntar l’infurmaziun davart il termin da
+
+referendum, la scadenza dal termin da referendum e l’entrada en vigur, cumplettar
+renviaments a la CULF, al Fegl uffizial federal ed a la CS sco er far adattaziuns dal
+format.
+Art. 1537
+
+Versiun decisiva
+
+1 Per ils decrets da la Confederaziun, per ils contracts tranter la Confederaziun ed ils
+
+chantuns sco er per ils contracts tranter ils chantuns (art. 2 e 4) è decisiva la versiun
+publitgada en la CULF. Sch’in text vegn publitgà tras in renviament, è decisiva la
+versiun, a la quala i vegn renvià.
+2 Decisiva è la versiun publitgada sin la plattafurma da publicaziun.
+3 La versiun decisiva da contracts internaziunals e da conclus dal dretg internaziunal
+
+resulta da lur disposiziuns.
+Art. 1638
+
+Versiuns stampadas
+
+1 Ils texts publitgads sin la plattafurma da publicaziun pon vegnir retratgs en furma
+
+stampada.
+2 Il Cussegl federal fixescha sut tge cundiziuns ch’ediziuns periodicas da texts publi-
+
+tgads sin la plattafurma da publicaziun vegnan producidas e distribuidas en furma
+stampada.
+3 El fixescha il dumber minimal d’exemplars da texts publitgads en la CULF ed en il
+
+Fegl uffizial federal che vegnan mess a disposiziun en furma stampada, sco er ils
+lieus nua ch’els vegnan depositads.
+Art. 16a39
+
+Segirezza da las datas
+
+Il Cussegl federal fixescha las mesiras necessarias per garantir l’autenticitad, l’integritad e la conservaziun dals texts publitgads sin la plattafurma da publicaziun sco
+er in manaschi da la plattafurma da publicaziun senza disturbis; per quest intent
+resguarda el il stadi da la tecnica.
+
+36
+37
+38
+39
+
+8
+
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+Lescha davart las publicaziuns uffizialas
+
+Art. 16b40
+
+170.512
+
+Protecziun da datas
+
+1 Las publicaziuns tenor questa lescha pon cuntegnair datas persunalas; en spezial
+
+pon ellas er cuntegnair datas persunalas spezialmain sensiblas tenor l’artitgel 3 litera
+c da la Lescha federala dals 19 da zercladur 199241 davart la protecziun da datas,
+uschenavant che quai è necessari per ina publicaziun previsa en ina lescha federala.
+2 Texts che cuntegnan datas persunalas spezialmain sensiblas na dastgan betg restar
+
+pli ditg accessibels publicamain online e betg cuntegnair dapli infurmaziuns che quai
+ch’i dovra tenor lur intent.
+3 Il Cussegl federal fixescha las ulteriuras mesiras necessarias per garantir la protec-
+
+ziun da datas persunalas spezialmain sensiblas tar la publicaziun online; per quest
+intent resguarda el il stadi da la tecnica.
+Art. 1742
+Art. 1843
 
 Invista
 
@@ -407,66 +641,76 @@ Tar la Chanzlia federala e tar ils posts designads dals chantuns poi vegnir pren
 invista:
 a.
 
-da las collecziuns dal dretg federal e dal Fegl uffizial federal;
+dals cuntegns da la plattafurma da publicaziun; e
 
 b.
 
-dals relaschs publitgads en ina procedura extraordinaria che n’èn anc betg
-vegnids integrads en la CULF (art. 7 al. 3).
+dals decrets publitgads sin via extraordinaria che n’èn betg anc vegnids integrads en la CULF (art. 7 al. 4).
 
-Art. 19
+Art. 1944
 
 Taxas
 
-1 Il
+1 La consultaziun da la plattafurma da publicaziun sco er l’invista en il senn da
 
-Cussegl federal regla las taxas per consegnar las publicaziuns tenor questa
-lescha. El po prevair cundiziuns spezialas per terzs purschiders.
+l’artitgel 18 èn gratuitas.
+2 Il Cussegl federal regla las taxas per consegnar texts stampads e datas electronicas
 
-2 La consultaziun en furma electronica da las collecziuns dal dretg federal e dal Fegl
+tenor questa lescha.
+Art. 19a45
 
-uffizial federal è gratuita.
+Terzs offerents
 
-6. secziun: Disposiziuns finalas
+Per terzs offerents po il Cussegl federal prevair cundiziuns spezialas, en spezial
+pretensiuns per l’utilisaziun da datas.
+
+40
+41
+42
+43
+44
+45
+
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+CS 235.1
+Abolì tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+
+9
+
+170.512
+
+Autoritads federalas en general
+
+6. secziun
+
+Disposiziuns finalas
+
+Art. 19b46
+
+Execuziun
+
+1 La Chanzlia federala maina la plattafurma da publicaziun.
+2 Ella ademplescha las ulteriuras incumbensas tenor questa lescha, nun che autras
+
+unitads administrativas sajan cumpetentas per talas.
 Art. 20
 
 Aboliziun dal dretg vertent
 
-La Lescha da publicaziun dals 21 da mars 19867 vegn abolida.
-
-5
-6
-7
-
-6
-
-abolì tras la cifra II 1 da l’agiunta tar la LF da linguas dals 5 d’october 2007, en vigur
-dapi il 1. da schaner 2010 (CS 441.1)
-CS 235.1
-[CULF 1987 600]
-
-Lescha da publicaziun
-
+La Lescha da publicaziun dals 21 da mars 198647 vegn abolida.
 Art. 21
-
-170.512
 
 Midada dal dretg vertent
 
-Las leschas federalas qua sutvart vegnan midadas sco suonda:
-1: Lescha federala dals 17 da december 19768 davart ils dretgs politics
-Art. 32 al. 2
-…
-Art. 52 al. 3 segunda frasa
-…
-2: Lescha federala dals 13 da december 2002 davart la furmaziun professiunala9
-Art. 19 al. 4
-…
-Art. 28 al. 2 quarta frasa
-…
-3. Lescha federala dals 21 da zercladur 199110 davart radio e televisiun
-Art. 6 al. 3 lit. b
-…
+…48
 Art. 22
 
 Referendum ed entrada en vigur
@@ -474,25 +718,17 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 200511
+Data da l’entrada en vigur: 1. da schaner 200549
 
-8
-9
+46
+47
+48
+49
+
 10
 
-11
-
-CS 161.1. Las midadas qua sutvart èn integradas en il relasch menziunà.
-CS 412.10 Las midadas qua sutvart èn integradas en il relasch menziunà.
-[CULF 1992 601, 1993 3354, 1997 2187 agiunta cifra 4, 2000 1891 cifra VIII 2, 2001
-2790 agiunta cifra 2, 2002 1904 art. 36 cifra 2, 2004 297 cifra I 3 1633 cifra I 9, 2006
-1039 art. 2; CULF 2007 737 agiunta cifra I]
-COCF dals 17 da november 2004 (CULF 2004 4936)
-
-7
-
-170.512
-
-8
-
-Publicaziuns uffizialas
+Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da chan. 2016
+(AS 2015 3977; BBl 2013 7057).
+[AS 1987 600]
+Las midadas pon vegnir consultadas en la AS 2004 4929.
+COCF dals 17 da nov. 2004.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Loi fédérale du 18 juin 2004 sur les recueils du droit fédéral et la Feuille fédérale (Loi sur les publications officielles, LPubl)"
 short: "LPubl"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les recueils du droit fédéral et la Feuille fédérale
 170.512
 
 (Loi sur les publications officielles, LPubl)
-du 18 juin 2004 (Etat le 1er janvier 2016)
+du 18 juin 2004 (Etat le 1er avril 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution (Cst.)1,
@@ -439,16 +439,10 @@ titre et à l’adjonction d’une référence ou de l’organisme auprès duque
 obtenu (art. 5).
 4 L’art. 10 s’applique par analogie à la correction des textes.
 
-Section 4a27 Autres textes publiés sur la plate-forme
-Art. 13a
-1 Sont également publiés sur la plate-forme les textes suivants:
-
-a.28 …
 23
 24
 25
 26
-27
 
 6
 
@@ -460,18 +454,18 @@ Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv
 (RO 2015 3977; FF 2013 6325).
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3977; FF 2013 6325).
 
 L sur les publications officielles
 
-b.
-
 170.512
 
-les documents relatifs aux procédures de consultation et aux auditions au
-sens de la loi du 18 mars 2005 sur la consultation29;
+Section 4a27 Autres textes publiés sur la plate-forme
+Art. 13a
+1 Sont également publiés sur la plate-forme les textes suivants:
 
+a.28 …
+b.29 les documents relatifs aux procédures de consultation au sens de la loi du
+18 mars 2005 sur la consultation30;
 c.
 
 les versions antérieures du droit fédéral;
@@ -490,7 +484,7 @@ Dispositions communes
 
 Art. 14
 
-Langues de publication30
+Langues de publication31
 
 1 La publication a lieu simultanément dans les langues officielles que sont l’alle-
 
@@ -514,40 +508,38 @@ nant soit de l’administration fédérale soit d’une organisation ou d’une 
 droit public ou de droit privé (art. 13, al. 2) ne seront publiées que dans la langue
 officielle de la région linguistique concernée, pour autant qu’elles revêtent une
 importance exclusivement locale.
-4 La traduction des documents relatifs aux procédures de consultation et aux auditi-
 
-ons est régie par la législation sur la procédure de consultation31.32
-5 La publication des textes en langue romanche est régie par l’art. 11 de la loi du
-
-5 octobre 2007 sur les langues33.34
-6 Les textes publiés sur la plate-forme qui sont de portée majeure ou d’intérêt inter-
-
-national peuvent être publiés dans d’autres langues, en particulier en anglais.35
+27
 28
 29
 30
 31
-32
-33
-34
 
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
 Entre en vigueur ultérieurement.
+Nouvelle teneur selon le ch. III de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2015 3977, 2016 925; FF 2013 6325 7957).
 RS 172.061
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-RS 172.061 et 172.061.1
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3977; FF 2013 6325).
-RS 441.1
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3977; FF 2013 6325).
 
 7
 
 170.512
-Art. 14a36
 
 Dispositions générales des autorités fédérales
+
+4 La traduction des documents relatifs aux procédures de consultation est régie par la
+
+législation sur la procédure de consultation32.33
+5 La publication des textes en langue romanche est régie par l’art. 11 de la loi du
+
+5 octobre 2007 sur les langues34.35
+6 Les textes publiés sur la plate-forme qui sont de portée majeure ou d’intérêt inter-
+
+national peuvent être publiés dans d’autres langues, en particulier en anglais.36
+Art. 14a37
 
 Actes de l’Assemblée fédérale
 
@@ -560,7 +552,7 @@ adoptée par les conseils.
 rendaire, à l’échéance du délai référendaire et à l’entrée en vigueur, à compléter les
 renvois manquants au RO, à la FF et au RS, ainsi qu’à procéder à des modifications
 purement formelles.
-Art. 1537
+Art. 1538
 
 Version faisant foi
 
@@ -572,7 +564,7 @@ il est renvoyé fait foi.
 2 La version publiée sur la plate-forme fait foi.
 3 Les traités et décisions de droit international précisent quelle version fait foi.
 
-Art. 1638
+Art. 1639
 
 Version imprimée
 
@@ -580,18 +572,10 @@ Version imprimée
 2 Le Conseil fédéral détermine les conditions auxquelles il y a lieu d’établir, à des
 fins de commercialisation, des éditions périodiques imprimées des textes publiés sur
 la plate-forme.
-3 Le
 
-Conseil fédéral détermine le nombre minimal d’exemplaires imprimés des
-textes publiés dans le RO et dans la FF qu’il y a lieu d’établir, et leurs dépositaires.
-Art. 16a39
-
-Sécurité des données
-
-Le Conseil fédéral arrête les mesures garantissant l’authenticité, l’intégrité et la
-conservation des textes publiés sur la plate-forme ainsi que le bon fonctionnement
-de celle-ci, en tenant compte de l’état de la technique.
-
+32
+33
+34
 35
 36
 37
@@ -600,6 +584,12 @@ de celle-ci, en tenant compte de l’état de la technique.
 
 8
 
+RS 172.061 et 172.061.1
+Introduit par le ch. III de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016
+(RO 2015 3977, 2016 925; FF 2013 6325 7957).
+RS 441.1
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
 (RO 2015 3977; FF 2013 6325).
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
@@ -608,21 +598,30 @@ Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3977; FF 2013 6325).
 
 L sur les publications officielles
 
-Art. 16b40
-
 170.512
+
+3 Le
+
+Conseil fédéral détermine le nombre minimal d’exemplaires imprimés des
+textes publiés dans le RO et dans la FF qu’il y a lieu d’établir, et leurs dépositaires.
+Art. 16a40
+
+Sécurité des données
+
+Le Conseil fédéral arrête les mesures garantissant l’authenticité, l’intégrité et la
+conservation des textes publiés sur la plate-forme ainsi que le bon fonctionnement
+de celle-ci, en tenant compte de l’état de la technique.
+Art. 16b41
 
 Protection des données
 
 1 Les publications au sens de la présente loi peuvent contenir des données personnel-
 
 les; elles peuvent contenir en particulier des données sensibles au sens de l’art. 3,
-let. c, de la loi fédérale du 19 juin 1992 sur la protection des données41, lorsque cela
+let. c, de la loi fédérale du 19 juin 1992 sur la protection des données42, lorsque cela
 est nécessaire en vertu d’une obligation de publication prévue par une loi fédérale.
 2 Les textes contenant des données sensibles ne doivent pas rester accessibles en
 
@@ -632,8 +631,8 @@ nécessaire au regard de leur finalité.
 
 protection des données sensibles qui font l’objet d’une publication en ligne, en
 tenant compte de l’état de la technique.
-Art. 1742
-Art. 1843
+Art. 1743
+Art. 1844
 
 Consultation
 
@@ -648,22 +647,13 @@ b.
 les textes faisant l’objet d’une publication extraordinaire (art. 7, al. 4), qui ne
 sont pas encore publiés dans le RO.
 
-Art. 1944
+Art. 1945
 
 Emoluments
 
 1 La consultation de la plate-forme et la consultation au sens de l’art. 18 sont gra-
 
 tuites.
-2 Le Conseil fédéral fixe les émoluments exigibles pour la remise des textes im-
-
-primés et des données électroniques visées par la présente loi.
-Art. 19a45
-
-Tiers diffuseurs
-
-Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tiers diffuseurs, en particulier des obligations liées à l’utilisation des données.
-
 40
 41
 42
@@ -673,6 +663,8 @@ Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tie
 
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
 (RO 2015 3977; FF 2013 6325).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
 RS 235.1
 Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er janv. 2016
 (RO 2015 3977; FF 2013 6325).
@@ -680,8 +672,6 @@ Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
-(RO 2015 3977; FF 2013 6325).
 
 9
 
@@ -689,11 +679,20 @@ Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv.
 
 Dispositions générales des autorités fédérales
 
+2 Le Conseil fédéral fixe les émoluments exigibles pour la remise des textes im-
+
+primés et des données électroniques visées par la présente loi.
+Art. 19a46
+
+Tiers diffuseurs
+
+Le Conseil fédéral peut prévoir des conditions spéciales applicables aux tiers diffuseurs, en particulier des obligations liées à l’utilisation des données.
+
 Section 6
 
 Dispositions finales
 
-Art. 19b46
+Art. 19b47
 
 Exécution
 
@@ -705,13 +704,12 @@ Art. 20
 
 Abrogation du droit en vigueur
 
-La loi du 21 mars 1986 sur les publications officielles47 est abrogée.
+La loi du 21 mars 1986 sur les publications officielles48 est abrogée.
 Art. 21
 
 Modification du droit en vigueur
 
-Les lois mentionnées ci-après sont modifiées comme suit:
-…48
+…49
 Art. 22
 
 Référendum et entrée en vigueur
@@ -719,15 +717,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200549
+Date de l’entrée en vigueur: 1er janvier 200550
 
 46
 47
 48
 49
+50
 
 10
 
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
+(RO 2015 3977; FF 2013 6325).
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
 (RO 2015 3977; FF 2013 6325).
 [RO 1987 600]
