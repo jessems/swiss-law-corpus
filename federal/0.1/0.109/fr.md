@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2015-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20150904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20150904-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 20131
 Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 4 septembre 2015)
+(Etat le 1er avril 2016)
 
 Les Etats Parties à la présente Convention,
 a)
@@ -1657,7 +1657,7 @@ En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs 
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 4 septembre 20159
+Champ d’application le 1er avril 20169
 Etats parties
 
 Ratification
@@ -1670,6 +1670,7 @@ Albanie
 Algérie
 Allemagne**
 Andorre
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Arménie**
@@ -1677,6 +1678,7 @@ Australie*
 Autriche**
 Azerbaïdjan*
 Bahreïn
+Bahamas
 Bangladesh
 Barbade
 Belgique* **
@@ -1698,10 +1700,8 @@ Macao
 Chypre*
 Colombie
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Sud)*
-Costa Rica
-Côte d’Ivoire
-Croatie
 
 18 septembre
 30 novembre
@@ -1710,6 +1710,7 @@ Croatie
 4 décembre
 24 février
 11 mars
+7 janvier
 24 juin
 2 septembre
 22 septembre
@@ -1717,6 +1718,7 @@ Croatie
 26 septembre
 28 janvier
 22 septembre
+28 septembre
 30 novembre
 27 février
 2 juillet
@@ -1738,10 +1740,8 @@ Croatie
 27 juin
 10 mai
 2 septembre
+30 septembre
 11 décembre
-1er octobre
-10 janvier
-15 août
 
 9
 
@@ -1756,6 +1756,7 @@ Entrée en vigueur
 2009
 2009
 2014
+2016
 2008 A
 2008
 2010
@@ -1763,6 +1764,7 @@ Entrée en vigueur
 2008
 2009
 2011
+2015
 2007
 2013 A
 2009
@@ -1784,10 +1786,8 @@ Entrée en vigueur
 2011
 2011
 2014
+2015 A
 2008
-2008
-2014
-2007
 
 18 octobre
 3 mai
@@ -1796,6 +1796,7 @@ Entrée en vigueur
 3 janvier
 26 mars
 10 avril
+6 février
 24 juillet
 2 octobre
 22 octobre
@@ -1803,6 +1804,7 @@ Entrée en vigueur
 26 octobre
 27 février
 22 octobre
+28 octobre
 3 mai
 29 mars
 1er août
@@ -1824,10 +1826,8 @@ Entrée en vigueur
 27 juillet
 9 juin
 2 octobre
+30 octobre
 10 janvier
-31 octobre
-9 février
-3 mai
 
 2012
 2008
@@ -1836,6 +1836,7 @@ Entrée en vigueur
 2010
 2009
 2014
+2016
 2008
 2008
 2010
@@ -1843,6 +1844,7 @@ Entrée en vigueur
 2008
 2009
 2011
+2015
 2008
 2013
 2009
@@ -1864,12 +1866,10 @@ Entrée en vigueur
 2011
 2011
 2014
+2015
 2009
-2008
-2014
-2008
 
-RO 2014 1119 3269, 2015 3763.
+RO 2014 1119 3269, 2015 3763, 2016 1145.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1882,6 +1882,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Costa Rica
+Côte d’Ivoire
+Croatie
 Cuba
 Danemark
 Djibouti
@@ -1924,10 +1927,10 @@ Kiribati
 Koweït*
 Laos
 Lesotho
-Lettonie**
-Libéria
-Lituanie*
 
+1er octobre
+10 janvier
+15 août
 6 septembre
 24 juillet
 18 juin
@@ -1970,12 +1973,12 @@ Lituanie*
 22 août
 25 septembre
 2 décembre
-1er mars
-26 juillet
-18 août
 
 Entrée en vigueur
 
+2008
+2014
+2007
 2007
 2009
 2012 A
@@ -2018,10 +2021,10 @@ Entrée en vigueur
 2013 A
 2009
 2008 A
-2010
-2012
-2010
 
+31 octobre
+9 février
+3 mai
 3 mai
 23 août
 18 juillet
@@ -2064,10 +2067,10 @@ Entrée en vigueur
 21 septembre
 25 octobre
 1er janvier
-31 mars
-25 août
-17 septembre
 
+2008
+2014
+2008
 2008
 2009
 2012
@@ -2110,9 +2113,6 @@ Entrée en vigueur
 2013
 2009
 2009
-2010
-2012
-2010
 29
 
 0.109
@@ -2124,6 +2124,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lettonie**
+Libéria
+Lituanie*
 Luxembourg
 Macédoine
 Madagascar
@@ -2147,7 +2150,7 @@ Nicaragua
 Niger
 Nigéria
 Norvège*
-Nouvelle-Zélandea
+Nouvelle-Zélande a
 Népal
 Oman
 Ouganda
@@ -2166,10 +2169,10 @@ République dominicaine
 République tchèque**
 Roumanie**
 Royaume-Uni*
-Russie
-Rwanda
-Saint-Marin
 
+1er mars
+26 juillet
+18 août
 26 septembre
 29 décembre
 12 juin
@@ -2212,14 +2215,14 @@ Saint-Marin
 28 septembre
 31 janvier
 8 juin
-25 septembre
-15 décembre
-22 février
 
 30
 
 Entrée en vigueur
 
+2010
+2012
+2010
 2011
 2011
 2015
@@ -2262,10 +2265,10 @@ Entrée en vigueur
 2009
 2011
 2009
-2012
-2008 A
-2008
 
+31 mars
+25 août
+17 septembre
 26 octobre
 28 janvier
 12 juillet
@@ -2308,10 +2311,10 @@ Entrée en vigueur
 28 octobre
 2 mars
 8 juillet
-25 octobre
-14 janvier
-3 mai
 
+2010
+2012
+2010
 2011
 2012
 2015
@@ -2354,9 +2357,6 @@ Entrée en vigueur
 2009
 2011
 2009
-2012
-2009
-2008
 
 0.109
 
@@ -2367,7 +2367,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Russie
+Rwanda
+Saint-Marin
 Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
 Serbie
 Seychelles
 Sierra Leone
@@ -2375,6 +2379,7 @@ Singapour*
 Slovaquie* **
 Slovénie
 Soudan
+Sri Lanka
 Suède**
 Suisse**
 Swaziland
@@ -2398,7 +2403,11 @@ Yémen
 Zambie
 Zimbabwe
 
+25 septembre
+15 décembre
+22 février
 29 octobre
+5 novembre
 31 juillet
 2 octobre
 4 octobre
@@ -2406,6 +2415,7 @@ Zimbabwe
 26 mai
 24 avril
 24 avril
+8 février
 15 décembre
 15 avril
 24 septembre
@@ -2431,7 +2441,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+2012
+2008 A
+2008
 2010 A
+2015 A
 2009
 2009
 2010
@@ -2439,6 +2453,7 @@ Entrée en vigueur
 2010
 2008
 2009
+2016
 2008
 2014 A
 2012
@@ -2462,7 +2477,11 @@ Entrée en vigueur
 2010
 2013 A
 
+25 octobre
+14 janvier
+3 mai
 28 novembre
+5 décembre
 30 août
 1er novembre
 3 novembre
@@ -2470,6 +2489,7 @@ Entrée en vigueur
 25 juin
 24 mai
 24 mai
+9 mars
 14 janvier
 15 mai
 24 octobre
@@ -2493,7 +2513,11 @@ Entrée en vigueur
 3 mars
 23 octobre
 
+2012
+2009
+2008
 2010
+2015
 2009
 2009
 2010
@@ -2501,6 +2525,7 @@ Entrée en vigueur
 2010
 2008
 2009
+2016
 2009
 2014
 2012
