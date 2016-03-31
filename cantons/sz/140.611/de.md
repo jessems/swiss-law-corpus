@@ -1,270 +1,211 @@
 ---
 jurisdiction: "SZ"
 number: "140.611"
-title: "Verordnung über das Archivwesen des Kantons Schwyz"
+title: "Archivverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84067/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/84071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17021"
 format: "pdf-layout"
 ---
 
-# Verordnung über das Archivwesen des Kantons Schwyz[^1]
+# Archivverordnung (ArchV)[^1]
 
-(Vom 10. Mai 1994)
+(Vom 8. März 2016)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 41 Abs. 2 des Gemeindeorganisationsgesetzes[^2] und § 22 Abs. 2 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz,[^3]
+gestützt auf § 24 Abs. 3 des Archivgesetzes (ArchG) vom 18. November 2015,[^2]
 
 beschliesst:
 
-# I. Allgemeines
+# I. Grundsätze der Archivierung
 
-###### § 1 Gegenstand
+###### § 1 Nachvollziehbarkeit des staatlichen Handelns
 
-Diese Verordnung bezieht sich auf:
+<sup>1</sup> Die öffentlichen Organe stellen sicher, dass ihre Geschäftstätigkeit aufgrund ihrer Unterlagen jederzeit überprüft und nachvollzogen werden kann.
 
-- - das Staatsarchiv des Kantons Schwyz
-- - das Bundesbriefmuseum
-- - die Registraturen und Ablagen der Departemente/Ämter/Dienststellen/Anstalten (Verwaltungsabteilungen) und Gerichte des Kantons
-- - das Archivwesen der Bezirke und deren Gerichte, der Gemeinden und der Zweckverbände.
+<sup>2</sup> Sie bewahren deshalb vollständige und authentische Unterlagen gemäss den Grundsätzen der Archivierung (§§ 6 - 11 ArchG) unbefristet auf.
 
-###### § 2 Vorbehaltene rechtliche Bestimmungen
+###### § 2 Archivwürdigkeit
 
-Vorbehalten bleiben die entsprechenden bundesrechtlichen Regelungen.
+<sup>1</sup> Unterlagen sind archivwürdig, wenn sie von dauerndem Wert sind für:
 
-###### § 3 Zweck der Archive
+- a) die Wahrung der Interessen der öffentlichen Organe;
+- b) die Wahrung berechtigter Interessen betroffener Personen oder Dritter;
+- c) die Verwaltungstätigkeit, Gesetzgebung und Rechtsprechung;
+- d) die Nachvollziehbarkeit der Tätigkeiten und Organisation der Behörden;
+- e) die Wissenschaft, Forschung und Kultur.
 
-<sup>1</sup> Die Archive stellen die dokumentarische Überlieferung im Kanton Schwyz auf allen Stufen sicher und tragen zur Wahrung der Rechtssicherheit bei.
+<sup>2</sup> Sind Unterlagen nicht archivwürdig, können sie nach einer Aufbewahrungsfrist von 20 Jahren vernichtet werden, sofern sie zur Erfüllung der Aufgaben nicht mehr benötigt werden und keine besonderen gesetzlichen Bestimmungen dagegen sprechen.
 
-<sup>2</sup> Sie stehen unter Vorbehalt der §§ 6-8 für Auskünfte zu amtlichen Zwecken und der interessierten Öffentlichkeit, namentlich der Geschichtsforschung, zur Verfügung.
+###### § 3 Registraturpläne und Zwischenarchive
 
-###### § 4 Begriffe
+<sup>1</sup> Registraturpläne bestimmen die Systematik der Aktenablage. Zwischenarchive sind physische Aufbewahrungsorte für Unterlagen vor ihrer Archivierung.
 
-<sup>1</sup> Archivgut sind Urkunden, Protokolle, Amtsbücher, Akten, Register, Karteien, Bildmaterial (Karten, Pläne, Graphiken, Fotos, Filme, Plakate und ähnliches), Tondokumente, Druckschriften, Zeitungen und andere Datenträger aller Art.
+<sup>2</sup> Die öffentlichen Organe erstellen Registraturpläne für ihre Ablagen und führen diese nach.
 
-<sup>2</sup> Staatliches Archivgut sind jene Unterlagen, die bei den öffentlichen Organen aller Stufen oder bei deren Rechtsvorgängern entstanden und archivwürdig sind.
+<sup>3</sup> Sie bezeichnen hierfür eine verantwortliche Person.
 
-<sup>3</sup> Die Archive können archivwürdige Unterlagen anderer Herkunft entgegennehmen. Diese unterliegen den Bestimmungen über das staatliche Archivgut, sofern mit den Deponenten, Donatoren oder Verkäufern nichts anderes vereinbart wird.
+###### § 4 Aufgaben des Staatsarchivs
 
-<sup>4</sup> Archivwürdig sind Unterlagen, welche für die Behörden und Verwaltungen aller Stufen sowie für die Öffentlichkeit und namentlich die Geschichtsforschung von dauerndem Wert sind.
+<sup>1</sup> Das Staatsarchiv erfüllt die Aufgaben gemäss Archivgesetz. Zusätzlich hat es:
 
-<sup>5</sup> Als Archive gelten die Endstandorte für archivwürdige Unterlagen des Kantons, der Bezirke, Gemeinden und Zweckverbände (Endarchive). Die Verwaltungsabteilungen aller Stufen führen Registraturen und Ablagen.
+- a) archivtechnische Weisungen zu dieser Verordnung zu erlassen;
+- b) Merkblätter zuhanden der öffentlichen Organe zur Verfügung zu stellen;
+- c) die kantonale Sammlung der Altertümer zu verwalten, zu dokumentieren und nach Möglichkeit in geeigneter Weise der Öffentlichkeit zu präsentieren;
+- d) die kantonale Kunstsammlung zu verwalten;
+- e) eine archäologische Fundortkartei zu führen und die organisatorischen und administrativen Belange von archäologischen Untersuchungen sicherzustellen;
+- f) den Kulturgüterschutz in fachlichen Belangen zu unterstützen;
+- g) die Benutzer seiner Bestände im Rahmen seiner Möglichkeiten in ihren Forschungen zu unterstützen.
 
-###### § 5 Generelle Ablieferungspflicht
+<sup>2</sup> Das Staatsarchiv erlässt in Absprache mit dem Amt für Informatik Weisungen für die elektronische Archivierung.
 
-<sup>1</sup> Die Behörden und Verwaltungen aller Stufen sind zur regelmässigen bzw. periodischen Ablieferung der archivwürdigen Unterlagen an ihre Archive verpflichtet.
+# II. Archivgut des Kantons
 
-<sup>2</sup> Als geheim klassifizierte Unterlagen oder nicht mehr benötigte archivwürdige Personendaten sind ebenfalls abzuliefern.
+###### § 5 Anbietepflicht
 
-<sup>3</sup> Ohne Zustimmung der Archivverantwortlichen und vor der Abklärung der Archivwürdigkeit dürfen keine Unterlagen vernichtet werden.
+<sup>1</sup> Archivwürdige Unterlagen müssen dem Staatsarchiv angeboten werden, wenn sie zur Aufgabenerfüllung nicht mehr ständig benötigt werden, spätestens jedoch 20 Jahre nach dem Abschluss des Geschäfts.
 
-<sup>4</sup> Die Entscheidung über die Archivwürdigkeit liegt in Absprache mit den abliefernden Stellen bei den zuständigen Archivverantwortlichen.
+<sup>2</sup> Die Ablieferungsbedingungen der analogen wie auch der digitalen Unterlagen werden mit einer Vereinbarung zwischen dem Staatsarchiv und der abliefernden Stelle geregelt.
 
-###### § 6 Benützung des Archivgutes
+###### § 6 Bewertung durch das Staatsarchiv
 
-<sup>1</sup> Das Archivgut kann unter Vorbehalt von §§ 7 und 8 von jedermann und in der Regel unentgeltlich benützt werden.
+<sup>1</sup> Die öffentlichen Organe des Kantons bezeichnen die Unterlagen, die sie gemäss § 2 Bst. d ArchG als archivwürdig erachten und bereiten sie organisatorisch und konservatorisch so auf, dass ihre Archivwürdigkeit ohne zusätzlichen Aufwand bewertet werden kann.
 
-<sup>2</sup> Die Benützung wird nach Ablauf der Sperrfrist eingeschränkt oder untersagt, wenn einschränkende Abmachungen mit Deponenten bestehen oder Wert und Zustand des Archivgutes entgegenstehen.
+<sup>2</sup> Das Staatsarchiv bewertet die Unterlagen und entscheidet über ihre Archivwürdigkeit nach Anhörung des abliefernden öffentlichen Organs.
 
-<sup>3</sup> Die abliefernde Stelle kann ihr Archivgut jederzeit unter Vorbehalt von § 8 dieser Verordnung benützen.
+<sup>3</sup> Das Staatsarchiv entscheidet, ob Unterlagen in analoger, in elektronischer Form oder in beiden Formen archiviert werden.
 
-<sup>4</sup> Andere öffentliche Organe dürfen das Archivgut während der Sperrfrist mit Zustimmung der abliefernden oder der ihr vorgesetzten Stelle benutzen.
+###### § 7 Ablieferung
 
-###### § 7 Sperrfristen
+<sup>1</sup> Die Staatskanzlei ist zur Ablieferung der archivwürdigen Unterlagen des Kantonsrates und des Regierungsrates verpflichtet.
 
-<sup>1</sup> Das staatliche Archivgut unterliegt unbesehen seines Standortes einer Sperrfrist von 35 Jahren. Massgebend ist das Jahr des Abschlusses eines Dossiers.
+<sup>2</sup> Die Departemente, Ämter, Dienststellen und Anstalten sind zur Ablieferung der archivwürdigen Unterlagen aus ihrem Zuständigkeitsbereich verpflichtet.
 
-<sup>2</sup> Unterlagen, die vor der Ablieferung der Öffentlichkeit zugänglich waren, unterliegen keiner Sperrfrist.
+<sup>3</sup> Die Gerichte und Strafverfolgungsbehörden liefern die archivwürdigen Unterlagen gemäss besonderer Vereinbarung mit dem Staatsarchiv ab.
 
-<sup>3</sup> Für das Archivgut der Gerichte ab 1848 gilt eine generelle Sperrfrist. Ausnahmen sind durch das zuständige Gericht oder das Kantonsgericht zu bewilligen.
+###### § 8 Unterlagen aus elektronischen Systemen
 
-<sup>4</sup> Die Sperrfrist kann durch die für das jeweilige Archiv zuständige Behörde für ganze Bestände oder einzelne Aktenstücke verlängert werden, wenn das öffentliche Interesse oder besonders schutzwürdige Interessen betroffener Personen dies erfordern.
+<sup>1</sup> Bereits bei der Planung neuer elektronischer Systeme sind das Staatsarchiv und das Amt für Informatik bezüglich Archivierungsfragen in angemessener Form beizuziehen.
 
-<sup>5</sup> Die Sperrfrist kann durch die für das jeweilige Archiv zuständige Behörde für ganze Bestände oder einzelne Aktenstücke verkürzt werden, wenn das Archivgut zu wissenschaftlichen oder schützenswerten persönlichen Zwecken benötigt wird und sichergestellt ist, dass schutzwürdige Interessen nicht beeinträchtigt werden.
+<sup>2</sup> Das Staatsarchiv erhält Zugang zu allen elektronischen Unterlagen, die auf ihre Archivwürdigkeit geprüft werden müssen, soweit dies zur Erfüllung seiner Aufgaben erforderlich ist.
 
-<sup>6</sup> Insbesondere kann die Sperrfrist für Unterlagen über Amtsträger oder Personen der Zeitgeschichte unter Berücksichtigung ihrer schutzwürdigen Belange verkürzt werden.
+<sup>3</sup> Elektronische Unterlagen sind nach ihrer Ablieferung an das Staatsarchiv in den Systemen des zuständigen öffentlichen Organs zu löschen. Eine Löschung zu einem späteren Zeitpunkt ist nach Absprache mit dem Staatsarchiv zulässig.
 
-###### § 8[^4] Personendaten
+###### § 9 Überführung der Unterlagen
 
-<sup>1</sup> Vor Ablauf der Sperrfrist dürfen Personendaten für wissenschaftliche, nicht personenbezogene Zwecke bearbeitet werden, wenn die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt, und die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
+<sup>1</sup> Die öffentlichen Organe des Kantons sind für die Überführung der Unterlagen ins Staatsarchiv verantwortlich. Die Überführung der Unterlagen erfolgt nach Absprache der Beteiligten.
 
-<sup>2</sup> In Zweifels- und Konfliktfällen ist vor einem Entscheid durch die Archivverantwortlichen die Stellungnahme des Datenschutzbeauftragten einzuholen.
+<sup>2</sup> Die Unterlagen sind dem Staatsarchiv so anzubieten, dass sie jederzeit gelesen und erschlossen werden können.
 
-<sup>3</sup> Jede Person kann während der Sperrfrist ihre Rechte auf Einsichtnahme und Auskunft nach dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz[^5] geltend machen.
+<sup>3</sup> Den abzuliefernden Unterlagen ist ein Verzeichnis der Unterlagen beizulegen, das folgende Informationen enthält:
 
-<sup>4</sup> Personendaten, die nicht archivwürdig sind, müssen vernichtet werden, sobald sie nicht mehr benötigt werden.
+- a) Inhaltsbeschreibung;
+- b) Hinweis auf Personendaten;
+- c) Laufzeiten serieller Unterlagen;
+- d) Umfang und Volumen.
 
-# II. Das Staatsarchiv
+###### § 10 Übernahmeprotokoll
 
-###### § 9 Organisation
+Das Staatsarchiv erstellt ein Übernahmeprotokoll der abgelieferten Unterlagen.
 
-<sup>1</sup> Das Staatsarchiv umfasst:
+###### § 11 Archivierung von elektronischen Unterlagen
 
-- - das kantonale Archiv
-- - die Bilddokumentation des Kantons
-- - die Aufsicht über die Archive der Bezirke, Gemeinden und kommunalen Zweckverbände
-- - den Kulturgüterschutz und die administrativen und organisatorischen Belange der Archäologie.
+<sup>1</sup> Das Staatsarchiv ist für die Bereitstellung eines zentralen Speichers sowie eines Verzeichnissystems für die Archivierung von elektronischen Unterlagen der öffentlichen Organe des Kantons verantwortlich.
 
-<sup>2</sup> Es wird vom Staatsarchivar oder der Staatsarchivarin geleitet.
+<sup>2</sup> Der Standort des zentralen Speichers wird in Absprache mit dem Amt für Informatik bestimmt.
 
-###### § 10 Aufgaben
+# III. Öffentlichkeit und Nutzung des kantonalen Archivguts
 
-Das Staatsarchiv hat:
+###### § 12 Einsichtsrecht
 
-- - das Archivgut sachgerecht zu verwahren, instandzusetzen, zu erschliessen und für die Benützung bereitzustellen.
-- - die Unterlagen der Behörden, Departemente, Staatskanzlei, Ämter, selbständigen Dienststellen und Anstalten des Kantons (staatliches Archivgut) auf ihre Archivwürdigkeit zu prüfen und entgegenzunehmen.
-- - archivwürdige Unterlagen anderer Herkunft entgegenzunehmen und seinem rechtlichen und sachlichen Charakter entsprechend zu behandeln.
-- - Sicherheitsmassnahmen für das Archivgut im Sinne des Kulturgüterschutzes zu treffen.
-- - an der Erforschung des Archivgutes und entsprechenden Veröffentlichungen mitzuwirken und insbesondere die Kantons- und Ortsgeschichte zu pflegen, soweit personelle und sachliche Mittel dafür bereitgestellt werden.
-- - die Organe des Kantons bei der Führung ihrer Ablagen und Registraturen zu beraten.
-- - die Bezirke, Gemeinden und Zweckverbände in den Archivangelegenheiten zu beraten und am Kommunaluntersuch des zuständigen Departementes mitzuwirken.
-- - die kantonale Kunstsammlung und die Sammlung der Altertümer zu verwalten, zu dokumentieren und in geeigneter Weise der Öffentlichkeit zu präsentieren.
-- - die archäologische Fundortkartei zu führen und die organisatorischen und administrativen Belange von archäologischen Untersuchungen sicherzustellen.
+<sup>1</sup> Die Bestände des Staatsarchivs stehen der Öffentlichkeit unter Vorbehalt von §§ 1 Abs. 3 und 15-18 ArchG zur Verfügung.
 
-###### § 11 Aufbewahrungsdauer des Archivgutes
+<sup>2</sup> Das Staatsarchiv kann anstelle von Originalen Kopien (z.B. Mikrofilm) oder Digitalisate zur Verfügung stellen, wenn es zum Schutz des Archivguts nötig ist.
 
-<sup>1</sup> Das Staatsarchiv ist das Endarchiv der Behörden, Departemente, Staatskanzlei, Ämter, selbständigen Dienststellen und Anstalten des Kantons.
+###### § 13 Zugang über Internet
 
-<sup>2</sup> Es bewahrt die archivwürdigen Unterlagen von dauerndem Wert unbefristet auf.
+Das Staatsarchiv kann unter Beachtung der datenschutzrechtlichen Bestimmungen elektronische Findmittel, Transkriptionen, Bilder und Fotos im Internet zugänglich machen.
 
-<sup>3</sup> Das Staatsarchiv legt in Absprache mit den Verwaltungsabteilungen die Aufbewahrungsfristen für deren Schriftgut fest und erstellt Kassationslisten.
+###### § 14 Beschränkung des Einsichtsrechts
 
-<sup>4</sup> Die Kassationslisten bezeichnen das Schriftgut, das nach Ablauf der Aufbewahrungsfrist, ohne Rückfrage beim Staatsarchiv, vernichtet werden kann.
+<sup>1</sup> Das Staatsarchiv kann die Einsichtnahme beschränken oder verweigern, wenn das betroffene Archivgut wegen seines Alters oder seiner Beschaffenheit nicht oder nur unter besonderen Schutzmassnahmen vorgelegt werden kann.
 
-###### § 12 Gebührenpflicht
+<sup>2</sup> Die Einsichtnahme in Archivgut kann wegen unverhältnismässigen Aufwands verweigert werden, namentlich wenn die personellen Ressourcen nicht ausreichen.
 
-<sup>1</sup> Die Benützung des Staatsarchivs und seiner Bestände erfolgt grundsätzlich unentgeltlich.
+###### § 15 Nutzungsreglement
 
-<sup>2</sup> Die Ausnahmen ergeben sich aus der Gebührenordnung für die Verwaltung und Rechtspflege im Kanton Schwyz vom 20. Januar 1975.[^6]
+<sup>1</sup> Das Staatsarchiv regelt die Benützung seiner Bestände in einem Reglement.
 
-###### § 13 Ausleihe des Archivgutes
+<sup>2</sup> Bei Widerhandlungen gegen das Reglement oder bei Nichteinhalten von Weisungen des Personals des Staatsarchivs kann die Amtsleitung Personen von der weiteren Nutzung ausschliessen.
 
-<sup>1</sup> Grundsätzlich erfolgt keine Ausleihe von Archivgut.
+# IV. Archivgut der Bezirke, Gemeinden und weiteren öffentlichen Organe
 
-<sup>2</sup> Befristete Ausnahmen können durch das Staatsarchiv bewilligt werden für Amtsstellen, inländische Archive, Bibliotheken, Museen, sofern die Sicherheit gewährleistet ist und es sich nicht um schutzwürdige personenbezogene Daten handelt.
+###### § 16 Geltungsbereich
 
-<sup>3</sup> Die Ausleihe besonders wertvoller Archivalien und Sammlungsobjekte muss durch den Regierungsrat bewilligt werden.
+<sup>1</sup> Die Bestimmungen von §§ 1-3, 5-6, 12-15 und 19 gelten sinngemäss auch für die Archive der Bezirke und Gemeinden sowie der weiteren öffentlichen Organe gemäss § 2 Bst. a ArchG.
 
-# III. Das Bundesbriefmuseum
+<sup>2</sup> Die Bezirks- und Gemeinderäte sowie die zuständigen Stellen der weiteren öffentlichen Organe regeln die Führung ihrer Archive näher.
 
-###### § 14 Definition und Aufgabe
+<sup>3</sup> Urkundspersonen gemäss § 10 EGzZGB[^3] unterstehen nicht der Aufsicht und dem Weisungsrecht des Staatsarchivs. Für sie gilt die Spezialgesetzgebung und die Aufsicht obliegt dem Kantonsgericht.
 
-<sup>1</sup> Das Bundesbriefmuseum enthält die Bundesbriefe von 1291 bis 1513, die Freiheitsbriefe der Schwyzer ab 1240 sowie einige bedeutende gemeineidgenössische Dokumente und die Sammlung der Landes- und Kriegsfahnen des Standes Schwyz.
+###### § 17 Mitwirkung des Staatsarchivs
 
-<sup>2</sup> Das Bundesbriefmuseum hat seinen Charakter als Dokumentationsstätte der Entstehung der Eidgenossenschaft und als Zeugnis des historischen Verständnisses seiner Gründungszeit 1936 zu bewahren. Es ist von nationaler Bedeutung und dient als Empfangsort offizieller Besuche.
-
-<sup>3</sup> Mit der permanenten Ausstellung und mit Wechselausstellungen sowie geeigneten lnformationsmitteln ist bei den Besuchern, vorab bei der Schuljugend, das Verständnis für die Frühzeit der Eidgenossenschaft und die ältere schweizerische Verfassungsgeschichte zu fördern.
-
-###### § 15 Organisation
-
-<sup>1</sup> Das Bundesbriefmuseum untersteht der gleichen Leitung wie das Staatsarchiv.
-
-<sup>2</sup> Die Öffnungszeiten müssen den Usanzen nationaler Museen entsprechen. An den Samstagen und Sonntagen ist das Museum in der Regel offen zu halten.
-
-<sup>3</sup> Die Museumsleitung ist für die fachgerechte Ausstellung sowie die Sicherstellung der Besucherbetreuung und der Führungen im Museum verantwortlich.
-
-###### § 16 Behandlung des Ausstellungsgutes
-
-<sup>1</sup> Der fachgerechten Aufbewahrung und Darstellung des national bedeutenden Ausstellungsgutes ist, wenn nötig unter Beizug externer Fachleute, höchste Aufmerksamkeit zu schenken.
-
-<sup>2</sup> Eine Ausleihe einzelner Exponate kann nur ausnahmsweise und mit Bewilligung des Regierungsrates vorgenommen werden.
-
-# IV. Ablagen und Registraturen der Verwaltungsabteilungen und Gerichte des Kantons
-
-###### § 17 Ablageordnungen und Registraturpläne
-
-<sup>1</sup> Die Verwaltungsabteilungen und Gerichte erstellen Ablageordnungen und/oder Registraturpläne für ihre Ablagen und Registraturen.
-
-<sup>2</sup> Das Staatsarchiv kann zur Beratung und Mithilfe beigezogen werden.
-
-<sup>3</sup> Seinen Beauftragten ist zu den Ablagen und Registraturen im Rahmen dieser Verordnung jederzeit Zutritt zu gewähren.
-
-###### § 18 Verantwortlichkeit
-
-Die Verwaltungsabteilungen und Gerichte bezeichnen eine verantwortliche Person für ihre Ablagen und Registraturen.
-
-###### § 19 Ablieferung an das Staatsarchiv
-
-<sup>1</sup> Archivwürdige Unterlagen, die von den Verwaltungsabteilungen und Gerichten für ihre Tätigkeit im Normalfall nicht mehr benötigt werden, sind dem Staatsarchiv periodisch abzuliefern.
-
-<sup>2</sup> Archivwürdige Unterlagen sollen nicht länger als 15 Jahre in den Ablagen und Registraturen der Gerichte und Verwaltungsabteilungen abgelegt bleiben.
-
-<sup>3</sup> Die Ablieferung erfolgt nach vorgängiger Absprache mit dem Staatsarchiv.
-
-<sup>4</sup> Das abzuliefernde Archivgut ist mit den Signaturen der bisherigen Ablage oder Registrierung in ein Inventar zuhanden des Staatsarchivs aufzunehmen.
-
-###### § 20 Befristete Aufbewahrung
-
-<sup>1</sup> Ausnahmsweise kann Archivgut, das zur befristeten Aufbewahrung vorgesehen ist, dem Staatsarchiv zur Verwahrung übergeben werden, sofern dieses über die entsprechenden Raumkapazitäten verfügt.
-
-<sup>2</sup> In diesen Fällen ist die Aufbewahrungsdauer durch die abliefernde Stelle anzugeben.
-
-# V. Archive der Bezirke, Gemeinden und Zweckverbände
-
-###### § 21 Pflicht zur Archivführung
-
-<sup>1</sup> Die Bezirke, Gemeinden und überkommunalen Zweckverbände sind zur Führung eines Archivs verpflichtet.
-
-<sup>2</sup> Die Archive müssen als Endarchive für alle Verwaltungsabteilungen geführt werden.
-
-###### § 22 Archivordnung
-
-<sup>1</sup> Die allgemeinen Bestimmungen dieser Verordnung gelten sinngemäss auch für die Archive der Bezirke, Gemeinden und überkommunalen Zweckverbände.
-
-<sup>2</sup> Die Bezirks- und Gemeinderäte sowie die zuständigen Organe der Zweckverbände ordnen die Führung ihrer Archive näher.
-
-###### § 23 Verantwortlichkeit
-
-<sup>1</sup> Die zuständigen Behörden bestimmen eine verantwortliche Person für die Führung ihres Archivs.
-
-<sup>2</sup> Der verantwortlichen Person müssen insbesondere Weisungsbefugnisse in Archivfragen gegenüber allen Verwaltungsabteilungen erteilt werden.
-
-###### § 24 Archivräumlichkeiten
-
-<sup>1</sup> Die Endarchive sind sofern möglich in Kulturgüterschutzräumen unterzubringen.
-
-<sup>2</sup> Wo dies nicht möglich ist, sind die Archive in trockenen, gut belüftbaren, möglichst vor Feuer und Wassereinbrüchen gesicherten Räumen unterzubringen.
-
-###### § 25 Mitwirkung des Staatsarchivs
-
-<sup>1</sup> Das Staatsarchiv berät die Bezirke, Gemeinden und Zweckverbände in allen Archivfragen und stellt die notwendigen Unterlagen zur Verfügung.
+<sup>1</sup> Das Staatsarchiv berät die Bezirke, Gemeinden und die weiteren öffentlichen Organe in allen Archivfragen und stellt die notwendigen Hilfsmittel zur Verfügung.
 
 <sup>2</sup> Dem Staatsarchiv sind Archivreglemente, Archivpläne und Inventare zuzustellen.
 
-<sup>3</sup> Das Staatsarchiv besucht die Archive regelmässig und berichtet darüber dem zuständigen Departement im Rahmen der Gemeindeaufsicht.
+<sup>3</sup> Das Staatsarchiv nimmt die fachliche Aufsicht in der Regel im Rahmen der Kommunaluntersuche wahr.
 
-###### § 26 Ersatzvornahme
+###### § 18 Elektronische Archivierung im Staatsarchiv
 
-Ist ein Bezirk, eine Gemeinde oder ein Zweckverband nicht willens oder in der Lage, sein Endarchiv sachgerecht unterzubringen oder zu betreuen, wird durch das zuständige Departement eine Überführung unter Kostenfolge in das Staatsarchiv angeordnet.
+Für die Benützung der kantonalen Archivlösung zur elektronischen Archivierung erlässt das Staatsarchiv in Absprache mit dem Amt für Informatik Weisungen.
 
-# VI. Rechtsschutz
+# V. Archivgut anderer Herkunft
 
-###### § 27[^7]
+###### § 19 Archivgut Dritter
 
-Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, sind die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^8] bzw. dem Justizgesetz[^9] zulässig.
+<sup>1</sup> Vor der Eröffnung eines Depots muss zwischen dem zuständigen Archiv und dem Deponenten ein Vertrag abgeschlossen werden.
+
+<sup>2</sup> Das zuständige Archiv erstellt ein Übernahmeprotokoll über die abgelieferten Unterlagen.
+
+# VI. Bundesbriefmuseum
+
+###### § 20 Aufgaben des Bundesbriefmuseums
+
+<sup>1</sup> Das Archivgut gemäss § 20 ArchG wird dauernd im Bundesbriefmuseum der Öffentlichkeit zugänglich gemacht.
+
+<sup>2</sup> Das Bundesbriefmuseum hat seinen Charakter als Dokumentationsstätte der Entwicklung der Eidgenossenschaft und als Zeugnis des historischen Verständnisses seiner Gründungszeit zu bewahren. Es ist von nationaler Bedeutung und dient als Empfangsort offizieller Besuche.
+
+<sup>3</sup> Mit der Dauerausstellung, mit Wechselausstellungen sowie geeigneten Informationsmitteln und -angeboten, insbesondere auch für Schulen, ist das Verständnis für die Frühzeit der Eidgenossenschaft und die ältere schweizerische Verfassungsgeschichte zu fördern.
+
+###### § 21 Organisation
+
+<sup>1</sup> Die Museumsleitung ist für die Dauerausstellung, Sonderausstellungen sowie die Sicherstellung der Besucherbetreuung und der Angebote im Museum verantwortlich.
+
+<sup>2</sup> Das Amt für Kultur erlässt eine Hausordnung. Die Öffnungszeiten des Bundesbriefmuseums müssen den Usanzen nationaler Museen entsprechen.
+
+###### § 22 Behandlung des Ausstellungsgutes
+
+<sup>1</sup> Die Aufbewahrung und Darstellung des national bedeutenden Ausstellungsgutes hat fachgerecht zu erfolgen. Dazu können bei Bedarf externe Fachleute beigezogen werden.
+
+<sup>2</sup> Eine Ausleihe einzelner Exponate kann nur ausnahmsweise und mit Bewilligung des Regierungsrates vorgenommen werden.
 
 # VII. Schlussbestimmungen
 
-###### § 28
+###### § 23 Aufhebung bisherigen Rechts
 
-Die Verordnung über das Staatsarchiv und die Archive der Bezirke und Gemeinden vom 27. November 1967[^10] und die Weisungen des Justizdepartementes für die Führung der Bezirks- und Gemeindearchive vom 12. Dezember 1978 werden aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über das Archivwesen des Kantons Schwyz vom 10. Mai 1994[^4] aufgehoben.
 
-###### § 29
+###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 1994 in Kraft.[^11]
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Sie tritt am 1. April 2016 in Kraft.[^5]
 
-[^1]: GS 18-435 mit Änderung vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131g) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-[^2]: SRSZ 152.100.
-[^3]: SRSZ 140.410.
-[^4]: Abs. 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^5]: SRSZ 140.410.
-[^6]: SRSZ 173.111.
-[^7]: Fassung vom 7. Dezember 2010.
-[^8]: SRSZ 234.110.
-[^9]: SRSZ 231.110.
-[^10]: GS 15-458.
-[^11]: Änderung vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)in Kraft getreten.
+[^1]: GS 24-64.
+[^2]: SRSZ 140.610.
+[^3]: SRSZ 210.100.
+[^4]: GS 18-435.
+[^5]: Abl 2016 568.
