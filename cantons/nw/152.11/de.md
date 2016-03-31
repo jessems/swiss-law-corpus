@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/181298/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/181299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
 
 152.11 Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der
 Verwaltung (Regierungsratsverordnung)
-vom 07. Juli 1998 1
+vom 7. Juli 1998 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26, 36 und 39 des Gesetzes vom 4. Februar 1998
 über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsgesetz) 2 ,
@@ -39,9 +39,9 @@ Die Finanzdirektion erfüllt die Aufgaben auf dem Gebiete des Finanzhaushaltes, 
 Informatik.
 § 3
 
-2. Baudirektion 8
+2. Baudirektion 11
 
-Die Baudirektion erfüllt die Aufgaben auf dem Gebiet des Tiefbaus einschliesslich Wasserbau, des Hochbaus und der
+Die Baudirektion erfüllt die Aufgaben auf dem Gebiet der Mobilität, des Gefahrenmanagements, des Hochbaus und der
 Liegenschaftsverwaltung, der Raumplanung einschliesslich Natur- und Landschaftsschutz sowie der amtlichen
 Vermessung.
 § 4
@@ -569,7 +569,7 @@ der Aufsicht;
 
 dem Controlling.
 
-2… 8
+2 ... 8
 
 § 43
 
@@ -727,3 +727,7 @@ Fassung gemäss Regierungsratsbeschluss vom 7. April 2009, A 2009, 563; in Kraft
 10
 
 Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1283; in Kraft seit 1. Juli 2014
+
+11
+
+Fassung gemäss Regierungsratsbeschluss vom 15. Dezember 2015, A 2016, 7; in Kraft seit 1. April 2016
