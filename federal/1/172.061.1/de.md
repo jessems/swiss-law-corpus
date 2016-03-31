@@ -5,372 +5,239 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/543"
 title: "Verordnung vom 17. August 2005 über das Vernehmlassungsverfahren (Vernehmlassungsverordnung, VlV)"
 short: "VlV"
 lang: "de"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20050901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-543-20050901-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20160401/de/xml/fedlex-data-admin-ch-eli-cc-2005-543-20160401-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über das Vernehmlassungsverfahren
-
 172.061.1
+
+Verordnung<br>über das Vernehmlassungsverfahren
 
 (Vernehmlassungsverordnung, VlV)
-vom 17. August 2005 (Stand am 23. August 2005)
+
+vom 17. August 2005 (Stand am 1. April 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 11 des Vernehmlassungsgesetzes vom 18. März 20051 (VlG),
+
+gestützt auf Artikel 11 des Vernehmlassungsgesetzes vom 18. März 2005[^1] (VlG),
+
 verordnet:
 
-1. Abschnitt: Geltungsbereich
-Art. 1
+# 1. Abschnitt: Geltungsbereich
 
-Vernehmlassungen
-(Art. 5 Abs. 1 VlG)
+###### Art. 1[^2]
 
-Diese Verordnung gilt für Vernehmlassungen, die vom Bundesrat eröffnet werden.
-Art. 2
+<sup>1</sup> Diese Verordnung gilt für die Vernehmlassungsverfahren, die vom Bundesrat, von einem Departement, der Bundeskanzlei oder einer Einheit der Bundesverwaltung eröffnet werden (eröffnende Behörde).
 
-Anhörungen
-(Art. 10 VlG)
+<sup>2</sup> Soweit ein Gesetz oder eine Verordnung nichts anderes bestimmt, gelten die Bestimmungen dieser Verordnung sinngemäss auch für die parlamentarischen Kommissionen.
 
-1 Anhörungen werden von der Bundeskanzlei, den Departementen sowie im Rahmen
+###### Art. 2[^3]
 
-ihres Zuständigkeitsbereiches von den Ämtern und Behördenkommissionen eröffnet.
-2 Für Anhörungen gelten sinngemäss die folgenden Bestimmungen:
+# 2. Abschnitt: Planung und Koordination[^4]
 
-a.
+###### Art. 3[^5] Planung
 
-Sie werden in die Halbjahresplanung aufgenommen (Art. 3–5).
+Die für die Durchführung von Vernehmlassungen zuständigen Behörden (federführende Behörden) erstellen eine Planung ihrer Vernehmlassungen und aktualisieren sie laufend.
 
-b.
+###### Art. 4[^6] Koordination (Art. 5 Abs. 3 VlG)
 
-Sie werden in die öffentlich zugängliche Liste aufgenommen (Art. 12
-Abs. 3), und die Unterlagen werden in elektronischer Form öffentlich zugänglich gemacht (Art. 14 Abs. 1).
+<sup>1</sup> Die federführenden Behörden orientieren die Bundeskanzlei über die Planung ihrer Vernehmlassungen; sie nennen ihr zu jedem Vorhaben den Titel in den drei Amtssprachen und die Frist zur Einreichung der Stellungnahmen.
 
-c.
+<sup>2</sup> Die Bundeskanzlei sorgt für die zeitliche Koordination der Vernehmlassungen.
 
-Über die Ergebnisse wird ein Bericht erstellt (Art. 20 Abs. 1 und 21 Abs. 2).
+###### Art. 4a[^7] Konsultation der Bundeskanzlei
 
-3 Die übrigen Bestimmungen dieser Verordnung können auf Anhörungen angewen-
+<sup>1</sup> Die federführende Behörde unterbreitet der Bundeskanzlei rechtzeitig vor der Eröffnung des Vernehmlassungsverfahrens die Vernehmlassungsunterlagen zur Konsultation.
 
-det werden, wenn sich das als sinnvoll erweist.
+<sup>2</sup> Sie konsultiert die Bundeskanzlei auch dann, wenn sie nach Artikel 3*a* VlG auf die Durchführung einer Vernehmlassung verzichten will.
 
-2. Abschnitt: Planung
-Art. 3
+###### Art. 5 Information und Veröffentlichung
 
-Halbjahresplanung
+<sup>1</sup> Die Bundeskanzlei informiert den Bundesrat, die Büros der eidgenössischen Räte, die Kantone, die politischen Parteien und die Medien halbjährlich über die geplanten Vernehmlassungen.
 
-Die Departemente und die Bundeskanzlei erstellen eine Halbjahresplanung ihrer
-Vernehmlassungen.
+<sup>2</sup> Sie führt in elektronischer Form eine öffentlich zugängliche, laufend aktualisierte Liste der geplanten Vernehmlassungen.[^8]
 
-AS 2005 4103
-1
-SR 172.061
+# 3. Abschnitt: Eröffnung
 
-1
+###### Art. 6[^9] Begründungspflicht
 
-172.061.1
-Art. 4
+Im Antrag an die eröffnende Behörde ist insbesondere zu begründen:
 
-Gesetzgebung
+- a. weshalb das Vernehmlassungsverfahren gestützt auf Artikel 3 Absatz 1 VlG durchgeführt werden muss oder gestützt auf Artikel 3 Absatz 2 VlG durchgeführt werden soll;
+- b. weshalb gegebenenfalls von der Frist nach Artikel 7 Absatz 3 VlG ausnahmsweise abgewichen werden soll.
 
-Koordination
-(Art. 5 Abs. 3 VlG)
+###### Art. 7[^10] Umfang und Sprache der Vernehmlassungsunterlagen
 
-1 Die Departemente orientieren die Bundeskanzlei über die Planung ihrer Vernehm-
+<sup>1</sup>
 
-lassungen; sie nennen ihr zu jeder Vorlage den Titel in den drei Amtssprachen und
-die Frist zur Einreichung der Stellungnahmen.
-2 Sie legen in Absprache mit der Bundeskanzlei fest, ob eine Vernehmlassung oder
+Die Vernehmlassungsunterlagen umfassen:
 
-eine Anhörung durchzuführen ist.
-3 Die Bundeskanzlei sorgt für die zeitliche Koordination der Vernehmlassungen.
+- a. die Vernehmlassungsvorlage;
+- b. den erläuternden Bericht;
+- c. die Orientierungsschreiben an die Adressaten;
+- d. die Adressatenliste.
 
-Art. 5
+<sup>2</sup> Sie sind in den drei Amtssprachen zu erstellen.
 
-Information und Veröffentlichung
+<sup>3</sup>
 
-1 Die Bundeskanzlei informiert den Bundesrat, die Büros der eidgenössischen Räte,
+Vernehmlassungsvorlage und erläuternder Bericht können in den folgenden Fällen in nur einer oder zwei Amtssprachen erstellt werden:
 
-die Kantone, die politischen Parteien und die Medien halbjährlich über die geplanten
-Vernehmlassungen.
-2 Sie veröffentlicht halbjährlich in elektronischer Form eine Liste der geplanten
+- a. bei völkerrechtlichen Verträgen: wenn das Vorhaben dringlich ist;
+- b. bei Vernehmlassungen nach Artikel 3 Absatz 2 VlG: wenn das Vorhaben ausschliesslich von lokaler oder regionaler Bedeutung ist.
 
-Vernehmlassungen.
+###### Art. 8[^11] Erläuternder Bericht
 
-3. Abschnitt: Eröffnung
-Art. 6
+<sup>1</sup> Der erläuternde Bericht gibt einen Überblick über die Vorlage und legt ihre Grundzüge und ihre Ziele dar.
 
-Antrag an den Bundesrat
-(Art. 3 und 7 VlG)
+<sup>2</sup> Er erläutert bei Erlassentwürfen die einzelnen Bestimmungen.
 
-Das Departement oder die Bundeskanzlei legt im Antrag an den Bundesrat auf
-Eröffnung eines Vernehmlassungsverfahrens insbesondere dar:
-a.
+<sup>3</sup>
 
-ob das Vernehmlassungsverfahren gestützt auf Artikel 3 Absatz 1 VlG oder
-gestützt auf Artikel 3 Absatz 2 VlG durchgeführt werden muss;
+Er enthält Ausführungen und wo nötig Fragen an die Adressaten, insbesondere:
 
-b.
+- a. zu den personellen, organisatorischen und finanziellen Auswirkungen auf Bund, Kantone, Gemeinden und allfällige weitere Vollzugsträger;
+- b. zur Notwendigkeit, die Umsetzung mit den Vollzugsträgern koordiniert zu planen;
+- c. zum Zeitbedarf für die Umsetzung in den Kantonen und den Gemeinden;
+- d. zu den wirtschaftlichen Auswirkungen.
 
-weshalb das Vernehmlassungsverfahren ausnahmsweise konferenziell
-durchgeführt werden soll;
+<sup>4</sup> Er enthält bei Erlassentwürfen, bei denen mit erheblichen Auswirkungen auf die Vollzugsträger und die weiteren Normadressaten zu rechnen ist, Ausführungen zum voraussichtlichen Inhalt der darauf gestützt zu erlassenden Verordnungen.
 
-c.
+<sup>5</sup> Im Übrigen gelten die Vorgaben für Inhalt und Gliederung von Botschaften des Bundesrates sinngemäss.
 
-weshalb von der Frist nach Artikel 7 Absätze 2 und 3 VlG ausnahmsweise
-abgewichen werden soll.
+###### Art. 9[^12] Orientierungsschreiben an die Adressaten
 
-Art. 7
+<sup>1</sup>
 
-Beilagen zum Antrag an den Bundesrat
+Das Orientierungsschreiben an die Adressaten der Vernehmlassung enthält:
 
-1 Dem Antrag an den Bundesrat liegt der Entwurf der Vernehmlassungsunterlagen
+- a. einen Hinweis auf den Entscheid zur Eröffnung der Vernehmlassung;
+- b. die Angabe der Vernehmlassungsfrist und gegebenenfalls die Begründung für die Verkürzung der Frist;
+- c. die elektronische Bezugsquelle für die Vernehmlassungsunterlagen.
 
-sowie der Entwurf der Medienmitteilungen bei.
-2 Die Vernehmlassungsunterlagen umfassen:
+<sup>2</sup> Die Kantone sowie allfällige weitere Vollzugsträger werden im Orientierungsschreiben ausdrücklich eingeladen, zu den Ausführungen im erläuternden Bericht und zu allfälligen darin gestellten Fragen Stellung zu nehmen.
 
-2
+<sup>3</sup> Das Orientierungsschreiben an die Kantone wird an die Regierungen adressiert.
 
-a.
+###### Art. 10[^13] Adressatenliste (Art. 4 Abs. 2 und 3 VlG)
 
-die Vernehmlassungsvorlage;
+<sup>1</sup> Die Adressatenliste enthält die ständigen Adressaten gemäss Artikel 4 Absatz 3 VlG sowie die von der federführenden Behörde bestimmten weiteren interessierten Kreise.
 
-b.
+<sup>2</sup> Sie enthält keine Verwaltungseinheiten der zentralen und der dezentralen Bundesverwaltung sowie der kantonalen Verwaltungen; ausgenommen sind die im Einzelfall interessierten ausserparlamentarischen Kommissionen nach Anhang 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^14].
 
-den erläuternden Bericht;
+###### Art. 11 Bundesgericht und andere richterliche Behörden des Bundes
 
-c.
+<sup>1</sup> Betrifft eine Vorlage das Verfahren vor dem Bundesgericht oder vor einer anderen richterlichen Behörde des Bundes, werden das Bundesgericht und die andere betroffene richterliche Behörde des Bundes zur Stellungnahme eingeladen.
 
-die Begleitschreiben an die Adressaten;
+<sup>2</sup> Betrifft eine Vorlage die Stellung, Organisation oder Verwaltung des Bundesgerichtes oder einer anderen richterlichen Behörde des Bundes, werden das Bundesgericht und die andere betroffene richterliche Behörde des Bundes vor der Eröffnung der Vernehmlassung zu einer Stellungnahme im Rahmen einer Anhörung eingeladen. Sie werden in der Vernehmlassung wiederum zur Stellungnahme eingeladen.
 
-d.
+###### Art. 12[^15] Information (Art. 5 VlG)
 
-die Adressatenliste.
+<sup>1</sup> Die federführende Behörde informiert die Medien unmittelbar nach dem Beschluss über die Eröffnung.
 
-Vernehmlassungsverordnung
+<sup>2</sup> Die Bundeskanzlei informiert die Büros der eidgenössischen Räte unmittelbar nach dem Beschluss des Bundesrates über die Eröffnung einer Vernehmlassung zu einer Verordnung.
 
-172.061.1
+###### Art. 13[^16] Bekanntmachung (Art. 9 Abs. 1 Bst. a VlG)
 
-3 Die Beilagen sind in den drei Amtssprachen zu erstellen. Bei völkerrechtlichen
+<sup>1</sup> Die Bundeskanzlei gibt die Eröffnung jeder Vernehmlassung nach Artikel 3 Absatz 1 VlG im Bundesblatt bekannt.
 
-Verträgen können Vernehmlassungsvorlage und erläuternder Bericht in dringlichen
-Fällen in nur einer oder zwei Amtssprachen erstellt werden.
-Art. 8
+<sup>2</sup> Sie führt in elektronischer Form eine öffentlich zugängliche, laufend aktualisierte Liste der laufenden Vernehmlassungen.
 
-Erläuternder Bericht
+# 4. Abschnitt: Durchführung
 
-Der erläuternde Bericht gibt einen kurzen Überblick über die Vorlage, legt ihre
-Grundzüge und ihre Ziele dar und enthält Ausführungen zur Umsetzung. Bei Erlassentwürfen sind die einzelnen Bestimmungen zu erläutern. Im Übrigen gelten die
-Vorgaben für die Gestaltung von Botschaften des Bundesrates sinngemäss.
-Art. 9
+###### Art. 14[^17] Vernehmlassungsunterlagen (Art. 9 Abs. 1 Bst. a VlG)
 
-Begleitschreiben an die Adressaten
+Die Bundeskanzlei macht die Vernehmlassungsunterlagen unmittelbar nach dem Beschluss über die Eröffnung in elektronischer Form öffentlich zugänglich.
 
-1 Das Begleitschreiben enthält:
-
-a.
-
-einen Hinweis auf den Eröffnungsentscheid;
-
-b.
-
-die Angabe der Vernehmlassungsfrist;
-
-c.
-
-gegebenenfalls Fragen zu den wesentlichen Punkten der Vorlage;
-
-d.
-
-die elektronische Bezugsquelle für die Vernehmlassungsunterlagen.
-
-2 Das Begleitschreiben an die Kantone geht an die Regierungen.
-
-Art. 10
-
-Adressatenliste
-(Art. 4 Abs. 2 und 3 VlG)
-
-1 Die Adressatenliste enthält die ständigen Adressaten gemäss Artikel 4 Absatz 3
-
-VlG sowie die von den Departementen im Einvernehmen mit der Bundeskanzlei
-bestimmten interessierten Kreise.
-2 Die
-
-Adressatenlisten enthalten keine Einheiten der zentralen oder dezentralen
-Bundesverwaltung.
-Art. 11
-
-Bundesgericht und andere richterliche Behörden des Bundes
-
-1 Betrifft eine Vorlage das Verfahren vor dem Bundesgericht oder vor einer anderen
-
-richterlichen Behörde des Bundes, werden das Bundesgericht und die andere betroffene richterliche Behörde des Bundes zur Stellungnahme eingeladen.
-2 Betrifft eine Vorlage die Stellung, Organisation oder Verwaltung des Bundes-
-
-gerichtes oder einer anderen richterlichen Behörde des Bundes, werden das Bundesgericht und die andere betroffene richterliche Behörde des Bundes vor der Eröffnung
-der Vernehmlassung zu einer Stellungnahme im Rahmen einer Anhörung eingeladen. Sie werden in der Vernehmlassung wiederum zur Stellungnahme eingeladen.
-Art. 12
-
-Information und Veröffentlichung
-(Art. 5 Abs. 3 VlG)
-
-1 Die Bundeskanzlei informiert die Medien unmittelbar nach dem Beschluss des
-
-Bundesrates.
-
-3
-
-172.061.1
-
-Gesetzgebung
-
-2 Sie informiert die Büros der eidgenössischen Räte unmittelbar nach dem Beschluss
-
-des Bundesrates über die Eröffnung einer Vernehmlassung zu einer Verordnung.
-3 Sie führt eine in elektronischer Form öffentlich zugängliche Liste der eröffneten
-
-Vernehmlassungen.
-Art. 13
-
-Bekanntmachung
-(Art. 5 Abs. 3 VlG)
-
-Die Bundeskanzlei gibt die Eröffnung jeder Vernehmlassung im Bundesblatt
-bekannt.
-
-4. Abschnitt: Durchführung
-Art. 14
-
-Vernehmlassungsunterlagen
-(Art. 9 Abs. 1 Bst. a VlG)
-
-1 Die Bundeskanzlei macht die Vernehmlassungsunterlagen unmittelbar nach dem
-
-Beschluss des Bundesrates über die Eröffnung in elektronischer Form öffentlich
-zugänglich.
-2 Die Vernehmlassungsunterlagen werden durch die zuständige Verwaltungseinheit
-
-oder durch das Bundesamt für Bauten und Logistik an die Vernehmlassungsadressaten versendet.
-Art. 15
-
-Form der Stellungnahmen
-(Art. 7 Abs. 1 VlG)
+###### Art. 15 Form der Stellungnahmen (Art. 7 Abs. 1 VlG)
 
 Die Stellungnahmen sind in Papierform oder in elektronischer Form einzureichen.
-Art. 16
 
-Veröffentlichung der Stellungnahmen
-(Art. 9 Abs. 1 Bst. b VlG)
+###### Art. 16[^18] Veröffentlichung der Stellungnahmen (Art. 9 Abs. 1 Bst. b VlG)
 
-Die zuständige Verwaltungseinheit macht die Stellungnahmen und die Protokolle
-der konferenziellen Vernehmlassungsverfahren nach Ablauf der Vernehmlassungsfrist öffentlich zugänglich.
-Art. 17
+Die Bundeskanzlei macht nach Ablauf der Vernehmlassungsfrist die Stellungnahmen sowie die Protokolle nach Artikel 7 Absatz 2 VlG öffentlich zugänglich.
 
-Konferenzielles Vernehmlassungsverfahren
-(Art. 6 Abs. 1 und 7 Abs. 3 VlG)
+###### Art. 17[^19]
 
-1 Das konferenzielle Vernehmlassungsverfahren kann auch gruppenweise durchge-
+# 5. Abschnitt: Ergebnisse des Vernehmlassungsverfahrens und weiteres Vorgehen
 
-führt werden.
-2 Bei einem konferenziellen Vernehmlassungsverfahren ist Gelegenheit zur schrift-
+###### Art. 18[^20] Antrag (Art. 8 VlG)
 
-lichen Stellungnahme zu gewähren.
+<sup>1</sup> Im Antrag an die für die Verabschiedung des Vorhabens zuständige Behörde sind die Vernehmlassungsergebnisse zusammenfassend zu gewichten und zu bewerten. Wo es um Fragen der Umsetzung oder des Vollzugs von Bundesrecht geht, werden die Stellungnahmen der Kantone besonders berücksichtigt.
 
-4
+<sup>2</sup> Hat der Bundesrat die Vernehmlassung eröffnet und besteht aufgrund der Vernehmlassungsergebnisse in wesentlichen Punkten der Vorlage Unklarheit über das weitere Vorgehen, so ist dem Bundesrat zuerst Antrag über das weitere Vorgehen zu stellen.
 
-Vernehmlassungsverordnung
+###### Art. 19 Beilagen zum Antrag
 
-172.061.1
+<sup>1</sup>
 
-5. Abschnitt:
-Ergebnisse des Vernehmlassungsverfahrens und weiteres Vorgehen
-Art. 18
+Dem Antrag liegen bei:
 
-Antrag an den Bundesrat
-(Art. 8 VlG)
+- a. der Ergebnisbericht;
+- b. der Entwurf der Vorlage sowie bei Vorlagen des Bundesrates an die Bundesversammlung der Entwurf der Botschaft, sofern nicht zuerst dem Bundesrat ein Antrag über das weitere Vorgehen gestellt wird;
+- c. der Entwurf der Medienmitteilungen.
 
-1 Das Departement oder die Bundeskanzlei gewichtet und bewertet im Antrag an den
+<sup>2</sup> Die Beilagen werden in den drei Amtssprachen erstellt.
 
-Bundesrat die Vernehmlassungsergebnisse zusammenfassend. Die Stellungnahmen
-der Kantone werden besonders berücksichtigt, wenn es um Fragen der Umsetzung
-oder des Vollzugs von Bundesrecht geht.
-2 Besteht auf Grund der Vernehmlassungsergebnisse in wesentlichen Punkten der
+<sup>3</sup> Auf Verlangen des Bundesgerichtes wird seine Stellungnahme im Botschaftsentwurf vollständig aufgenommen.
 
-Vorlage Unklarheit über das weitere Vorgehen, ist dem Bundesrat zuerst Antrag
-über das weitere Vorgehen zu stellen.
-Art. 19
+###### Art. 20[^21] Ergebnisbericht (Art. 8 VlG)
 
-Beilagen zum Antrag
+<sup>1</sup> Der Ergebnisbericht informiert über die eingereichten Stellungnahmen und fasst deren Inhalte übersichtlich und wertungsfrei zusammen.
 
-1 Dem Antrag liegen bei:
+<sup>2</sup> Die Stellungnahmen zur Frage der Umsetzung durch die Kantone oder andere Vollzugsträger werden in einem eigenen Kapitel dargestellt.
 
-a.
+<sup>3</sup> Die Protokolle zu Sitzungen nach Artikel 7 Absatz 2 VlG sind Bestandteil des Ergebnisberichts.
 
-der Ergebnisbericht;
+###### Art. 21[^22] Veröffentlichung und Information
 
-b.
+<sup>1</sup> Die Bundeskanzlei macht den Ergebnisbericht unmittelbar nach der Kenntnisnahme durch die eröffnende Behörde in elektronischer Form zugänglich.
 
-der Entwurf der Vorlage sowie bei Vorlagen des Bundesrates an die Bundesversammlung der Entwurf der Botschaft, sofern nicht zuerst dem Bundesrat ein Antrag über das weitere Vorgehen gestellt wird;
+<sup>2</sup> Die federführende Behörde informiert die Vernehmlassungsteilnehmer und die Medien unmittelbar nach dem Beschluss über die Veröffentlichung des Ergebnisberichts.
 
-c.
+<sup>3</sup> Die Bundeskanzlei führt in elektronischer Form eine öffentlich zugängliche, laufend aktualisierte Liste der abgeschlossenen Vernehmlassungen.
 
-der Entwurf der Medienmitteilungen.
+# 5a. Abschnitt:[^23] Begründung des Verzichts auf eine Vernehmlassung
 
-2 Die Beilagen werden in den drei Amtssprachen erstellt.
-3 Auf Verlangen des Bundesgerichtes wird seine Stellungnahme im Botschaftsent-
+###### Art. 21a
 
-wurf vollständig aufgenommen.
-Art. 20
+Wurde gestützt auf Artikel 3*a* VlG auf ein Vernehmlassungsverfahren verzichtet, so muss dies begründet werden:
 
-Ergebnisbericht
-(Art. 7 Abs. 4 und Art. 8 VlG)
+- a. im Antrag auf Verabschiedung des betreffenden Vorhabens;
+- b. in den Erläuterungen zum Vorhaben, insbesondere in der Botschaft.
 
-1 Der Ergebnisbericht informiert über die eingereichten Stellungnahmen und fasst
+# 6. Abschnitt: Schlussbestimmungen
 
-deren Inhalte übersichtlich und wertungsfrei zusammen.
-2 Bei konferenziellen Vernehmlassungen bildet zusätzlich das Protokoll Teil des
+###### Art. 22 Aufhebung bisherigen Rechts
 
-Ergebnisberichtes.
-Art. 21
+Die Verordnung vom 17. Juni 1991[^24] über das Vernehmlassungsverfahren wird aufgehoben.
 
-Information und Veröffentlichung
-(Art. 9 Abs. 1 Bst. c VlG)
-
-1 Die Bundeskanzlei informiert die Medien unmittelbar nach dem Beschluss des
-
-Bundesrates.
-2 Die Bundeskanzlei macht den Ergebnisbericht unmittelbar nach dem Beschluss des
-
-Bundesrates in elektronischer Form öffentlich zugänglich.
-3 Die
-
-zuständige Verwaltungseinheit informiert die Vernehmlassungsteilnehmer
-über die Veröffentlichung des Ergebnisberichtes unter Hinweis auf die elektronische
-Bezugsquelle bei der Bundeskanzlei.
-
-5
-
-172.061.1
-
-Gesetzgebung
-
-6. Abschnitt: Schlussbestimmungen
-Art. 22
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 17. Juni 19912 über das Vernehmlassungsverfahren wird aufgehoben.
-Art. 23
-
-Inkrafttreten
+###### Art. 23 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2005 in Kraft.
 
-2
-
-6
-
-[AS 1991 1632, 1996 1651 Art. 22]
+[^1]: SR 172.061
+[^2]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^3]: Aufgehoben durch Ziff. I der V vom 11. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 929).
+[^4]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^5]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^6]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^7]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^8]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^9]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^10]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^11]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^12]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^13]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^14]: SR 172.010.1
+[^15]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^16]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^17]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^18]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^19]: Aufgehoben durch Ziff. I der V vom 11. März 2016, mit Wirkung seit 1. April 2016 (AS 2016 929).
+[^20]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^21]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^22]: Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^23]: Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016 (AS 2016 929).
+[^24]: [AS 1991 1632, 1996 1651 Art. 22]

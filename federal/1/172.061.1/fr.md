@@ -5,385 +5,239 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/543"
 title: "Ordonnance du 17 août 2005 sur la procédure de consultation (Ordonnance sur la consultation, OCo)"
 short: "OCo"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-543-20050901-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/543/20160401/fr/xml/fedlex-data-admin-ch-eli-cc-2005-543-20160401-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la procédure de consultation
-
 172.061.1
+
+Ordonnance<br>sur la procédure de consultation
 
 (Ordonnance sur la consultation, OCo)
-du 17 août 2005 (Etat le 23 août 2005)
+
+du 17 août 2005 (Etat le 1<sup>er</sup> avril 2016)
 
 Le Conseil fédéral suisse,
-vu l’art. 11 de la loi du 18 mars 2005 sur la consultation (LCo)1,
+
+vu l’art. 11 de la loi du 18 mars 2005 sur la consultation (LCo)[^1],
+
 arrête:
 
-Section 1
-Art. 1
+# Section 1 Champ d’application
 
-Champ d’application
-Consultations
-(art. 5, al. 1, LCo)
+###### Art. 1[^2]
 
-La présente ordonnance s’applique aux procédures de consultation ouvertes par le
-Conseil fédéral.
-Art. 2
+<sup>1</sup> La présente ordonnance s’applique aux procédures de consultation ouvertes par le Conseil fédéral, un département, la Chancellerie fédérale ou une unité de l’administration fédérale (autorités compétentes pour ouvrir une consultation).
 
-Auditions
-(art. 10 LCo)
+<sup>2</sup> A moins qu’une loi ou une ordonnance n’en dispose autrement, les dispositions de la présente ordonnance s’appliquent aussi par analogie aux commissions parlementaires.
 
-1 Les auditions sont ouvertes par la Chancellerie fédérale, par les départements et,
+###### Art. 2[^3]
 
-dans les limites de leurs compétences, par les offices et par les commissions décisionnelles.
-2 Les dispositions suivantes s’appliquent par analogie aux auditions:
+# Section 2 Planification et coordination[^4]
 
-a.
+###### Art. 3[^5] Planification
 
-les auditions sont intégrées dans la planification semestrielle (art. 3 à 5);
+Les autorités compétentes pour le déroulement de la procédure de consultation (autorités responsables) établissent une planification de leurs consultations et la mettent régulièrement à jour.
 
-b.
+###### Art. 4[^6] Coordination (art. 5, al. 3, LCo)
 
-elles sont inscrites sur la liste publique (art. 12, al. 3), et le dossier est rendu
-public sous forme électronique (art. 14, al. 1);
+<sup>1</sup> Les autorités responsables renseignent la Chancellerie fédérale sur la planification de leurs consultations; elles lui indiquent le titre de chaque projet dans les trois langues officielles et le délai de remise des avis.
 
-c.
+<sup>2</sup> La Chancellerie fédérale veille à la coordination du calendrier des consultations.
 
-les résultats sont consignés dans un rapport (art. 20, al. 1, et 21, al. 2).
+###### Art. 4a[^7] Avis de la Chancellerie fédérale
 
-3 Les autres dispositions de la présente ordonnance peuvent être déclarées applica-
+<sup>1</sup> L’autorité responsable soumet le dossier de consultation à l’avis de la Chancellerie fédérale suffisamment longtemps avant l’ouverture de la procédure de consultation.
 
-bles aux auditions si cela se révèle judicieux.
+<sup>2</sup> Elle prend l’avis de la Chancellerie fédérale même lorsqu’elle entend renoncer, en se fondant sur l’art. 3*a* LCo, à organiser une consultation.
 
-Section 2
+###### Art. 5 Information et publication
 
-Planification
+<sup>1</sup> La Chancellerie fédérale informe tous les six mois le Conseil fédéral, les bureaux des Chambres fédérales, les cantons, les partis politiques et les médias des consultations programmées.
 
-Art. 3
+<sup>2</sup> Elle gère sous forme électronique une liste des consultations prévues accessible au public et tenue à jour.[^8]
 
-Planification semestrielle
+# Section 3 Ouverture
 
-Les départements et la Chancellerie fédérale établissent une planification semestrielle de leurs consultations.
+###### Art. 6[^9] Obligation de motiver
 
-RO 2005 4103
-1
-RS 172.061
+La proposition soumise à l’autorité compétente pour ouvrir la consultation indique notamment:
 
-1
+- a. les motifs pour lesquels la procédure de consultation doit être organisée conformément à l’art. 3, al. 1, LCo ou pour lesquels il est prévu de l’organiser en vertu de l’art. 3, al. 2, LCo;
+- b. les motifs d’une éventuelle dérogation, à titre exceptionnel, au délai fixé à l’art. 7, al. 3, LCo.
 
-172.061.1
-Art. 4
+###### Art. 7[^10] Contenu et langue du dossier de consultation
 
-Législation
+<sup>1</sup>
 
-Coordination
-(art. 5, al. 3, LCo)
+Le dossier de consultation comprend:
 
-1 Les départements renseignent la Chancellerie fédérale sur la planification de leurs
+- a. le projet mis en consultation;
+- b. le rapport explicatif;
+- c. la lettre d’information adressée aux destinataires;
+- d. la liste des destinataires.
 
-consultations; ils lui indiquent le titre de chaque projet dans les trois langues officielles et le délai de remise des avis.
-2 Ils déterminent, après entente avec la Chancellerie fédérale, s’il y a lieu d’organiser
+<sup>2</sup> Il doit être rédigé dans les trois langues officielles.
 
-une consultation ou une audition.
-3 La Chancellerie fédérale veille à coordonner le calendrier des consultations.
+<sup>3</sup>
 
-Art. 5
+Dans les cas suivants, le projet mis en consultation et le rapport explicatif peuvent n’être rédigés que dans une ou deux langues officielles:
 
-Information et publication
+- a. pour les traités internationaux: s’il y a urgence;
+- b. pour les consultations organisées en vertu de l’art. 3, al. 2, LCo: si le projet ne revêt qu’un intérêt local ou régional.
 
-1 La Chancellerie fédérale informe tous les six mois le Conseil fédéral, les bureaux
+###### Art. 8[^11] Rapport explicatif
 
-des Chambres fédérales, les cantons, les partis politiques et les médias des consultations programmées.
-2 Elle publie tous les six mois, sous forme électronique, une liste des consultations
-programmées.
+<sup>1</sup> Le rapport explicatif expose brièvement le projet, dont il présente les grandes lignes et les objectifs.
 
-Section 3
+<sup>2</sup> Dans le cas d’un projet d’acte, les dispositions prévues font l’objet d’un commentaire détaillé.
 
-Ouverture
+<sup>3</sup>
 
-Art. 6
+Le rapport contient des explications et, si le projet le demande, adresse aux destinataires des questions, notamment en ce qui concerne:
 
-Proposition adressée au Conseil fédéral
-(art. 3 et 7 LCo)
+- a. les conséquences en termes de ressources humaines, d’organisation et de finances pour la Confédération, les cantons et les communes, ainsi que pour d’autres organes d’exécution éventuels;
+- b. la nécessité de coordonner la planification de la mise en œuvre avec les différents organes d’exécution;
+- c. le temps qu’exigera la mise en œuvre dans les cantons et les communes;
+- d. les conséquences économiques.
 
-Le département ou la Chancellerie fédérale indique notamment, dans la proposition
-d’ouverture d’une procédure de consultation adressée au Conseil fédéral:
-a.
+<sup>4</sup> Dans le cas d’un projet d’acte dont on peut présumer qu’il aura des conséquences importantes pour les organes d’exécution ou pour d’autres destinataires des normes prévues, le rapport contient des explications relatives au contenu envisagé pour les ordonnances à édicter sur la base de cet acte.
 
-si la consultation doit être organisée en vertu de l’art. 3, al. 1, LCo ou de
-l’art. 3, al. 2, LCo;
+<sup>5</sup> Au demeurant, les directives régissant le contenu et la structure des messages du Conseil fédéral s’appliquent par analogie.
 
-b.
+###### Art. 9[^12] Lettre d’information aux destinataires
 
-les raisons pour lesquelles la consultation doit, à titre exceptionnel, être
-menée sous la forme d’une conférence;
+<sup>1</sup>
 
-c.
+La lettre d’information adressée aux destinataires de la consultation contient:
 
-les raisons pour lesquelles il doit être dérogé, à titre exceptionnel, au délai
-fixé à l’art. 7, al. 2 et 3, LCo.
+- a. la mention de la décision d’ouvrir la procédure de consultation;
+- b. l’indication du délai de consultation et, le cas échéant, la justification du raccourcissement du délai;
+- c. l’adresse électronique à laquelle le dossier de consultation peut être obtenu.
 
-Art. 7
+<sup>2</sup> Elle invite expressément les cantons et, le cas échéant, les autres organes d’exécution à donner leur avis sur les explications et à répondre aux éventuelles questions contenues dans le rapport explicatif.
 
-Documents annexés à la proposition
+<sup>3</sup> La lettre d’information destinée aux cantons est adressée aux gouvernements cantonaux.
 
-1 Le projet de dossier envoyé en consultation et les projets de communiqués de
+###### Art. 10[^13] Liste des destinataires (art. 4, al. 2 et 3, LCo)
 
-presse doivent être annexés à la proposition adressée au Conseil fédéral.
-2 Le dossier envoyé en consultation comprend:
+<sup>1</sup> La liste des destinataires comprend les organisations consultées systématiquement selon l’art. 4, al. 3, LCo ainsi que les autres milieux intéressés.
 
-2
+<sup>2</sup> Elle ne comprend aucune unité administrative de l’administration fédérale centrale ou décentralisée, ni des administrations cantonales; font exception les commissions extraparlementaires figurant à l’annexe 2 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^14] intéressées dans un cas particulier.
 
-a.
+###### Art. 11 Tribunal fédéral et autres autorités judiciaires de la Confédération
 
-le projet mis en consultation;
+<sup>1</sup> Si un projet concerne la procédure devant le Tribunal fédéral ou devant une autre autorité judiciaire de la Confédération, le Tribunal fédéral et, si elle est concernée, l’autre autorité judiciaire de la Confédération sont invités à exprimer leur avis.
 
-b.
+<sup>2</sup> Si un projet concerne le statut, l’organisation ou l’administration du Tribunal fédéral ou d’une autre autorité judiciaire de la Confédération, le Tribunal fédéral et, si elle est concernée, l’autre autorité judiciaire de la Confédération sont invités à se prononcer, dans le cadre d’une audition, avant l’ouverture de la procédure de consultation. Ils sont de nouveau invités à se prononcer dans le cadre de la procédure de consultation.
 
-le rapport explicatif;
+###### Art. 12[^15] Information (art. 5 LCo)
 
-c.
+<sup>1</sup> Les autorités responsables informent les médias aussitôt que la décision d’ouvrir une consultation a été prise.
 
-la lettre d’accompagnement à l’attention des organisations consultées;
+<sup>2</sup> La Chancellerie fédérale informe les bureaux des Chambres fédérales aussitôt que le Conseil fédéral a décidé d’ouvrir la procédure de consultation concernant une ordonnance.
 
-d.
+###### Art. 13[^16] Publication de l’ouverture d’une procédure de consultation (art. 9, al. 1, let. a, LCo)
 
-la liste des organisations consultées.
+<sup>1</sup> La Chancellerie fédérale publie l’ouverture de chaque procédure de consultation visée à l’art. 3, al. 1, LCo dans la Feuille fédérale.
 
-Ordonnance sur la consultation
+<sup>2</sup> Elle gère sous forme électronique une liste des consultations en cours accessible au public et tenue à jour.
 
-172.061.1
+# Section 4 Déroulement
 
-3 Les documents annexés doivent être rédigés dans les trois langues officielles. Dans
+###### Art. 14[^17] Dossier de consultation (art. 9, al. 1, let. a, LCo)
 
-le cas d’un traité international, le projet mis en consultation et le rapport explicatif
-peuvent, s’il y a urgence, être rédigés dans une ou deux langues officielles uniquement.
-Art. 8
+La Chancellerie fédérale rend public, sous forme électronique, le dossier de consultation aussitôt que la décision d’ouvrir la procédure de consultation a été prise.
 
-Rapport explicatif
-
-Le rapport explicatif doit exposer brièvement le projet, en présenter les grandes
-lignes et les objectifs et renseigner sur la mise en œuvre. Dans le cas d’un projet
-d’acte, chacune des dispositions doit faire l’objet d’un commentaire. Pour le reste,
-les règles régissant la présentation des messages du Conseil fédéral sont applicables
-par analogie.
-Art. 9
-
-Lettre d’accompagnement à l’attention des organisations consultées
-
-1 La lettre d’accompagnement doit:
-
-a.
-
-faire mention de la décision d’ouverture de la procédure de consultation;
-
-b.
-
-indiquer le délai de la consultation;
-
-c.
-
-le cas échéant, comporter des questions sur les points essentiels du projet;
-
-d.
-
-indiquer l’adresse électronique à laquelle le dossier envoyé en consultation
-peut être obtenu.
-
-2 La lettre d’accompagnement destinée aux cantons est adressée à leur gouverne-
-
-ment.
-Art. 10
-
-Liste des organisations consultées
-(art. 4, al. 2 et 3, LCo)
-
-1 La liste des organisations consultées contient les organisations consultées systé-
-
-matiquement selon l’art. 4, al. 3, LCo et les autres milieux concernés déterminés par
-les départements en accord avec la Chancellerie fédérale.
-2 Elle ne contient aucune unité de l’administration fédérale centrale ou décentralisée.
-
-Art. 11
-
-Tribunal fédéral et autres autorités judiciaires de la Confédération
-
-1 Si un projet concerne la procédure devant le Tribunal fédéral ou devant une autre
-
-autorité judiciaire de la Confédération, le Tribunal fédéral et, si elle est concernée,
-l’autre autorité judiciaire de la Confédération sont invités à exprimer leur avis.
-2 Si un projet concerne le statut, l’organisation ou l’administration du Tribunal fédéral ou d’une autre autorité judiciaire de la Confédération, le Tribunal fédéral et, si
-elle est concernée, l’autre autorité judiciaire de la Confédération sont invités à se
-prononcer, dans le cadre d’une audition, avant l’ouverture de la procédure de consultation. Ils sont de nouveau invités à se prononcer dans le cadre de la procédure de
-consultation.
-
-3
-
-172.061.1
-Art. 12
-
-Législation
-
-Information et publication
-(art. 5, al. 3, LCo)
-
-1 La Chancellerie fédérale informe les médias dès que le Conseil fédéral a pris sa
-
-décision.
-2 Elle informe les bureaux des Chambres fédérales dès que le Conseil fédéral a
-
-décidé d’ouvrir la procédure de consultation concernant une ordonnance.
-3 Elle tient, sous forme électronique, une liste publique des procédures de consulta-
-
-tion ouvertes.
-Art. 13
-
-Annonce de l’ouverture de la procédure de consultation
-(art. 5, al. 3, LCo)
-
-La Chancellerie fédérale publie dans la Feuille fédérale l’annonce de l’ouverture de
-la procédure de consultation.
-
-Section 4
-
-Déroulement
-
-Art. 14
-
-Dossier envoyé en consultation
-(art. 9, al. 1, let. a, LCo)
-
-1 La Chancellerie fédérale rend public, sous forme électronique, le dossier envoyé en
-
-consultation dès que le Conseil fédéral a décidé d’ouvrir la procédure de consultation.
-2 L’unité administrative compétente ou l’Office fédéral des constructions et de la
-
-logistique envoie le dossier aux organisations consultées.
-Art. 15
-
-Forme des avis
-(art. 7, al. 1, LCo)
+###### Art. 15 Forme des avis (art. 7, al. 1, LCo)
 
 Les avis sont remis sur support papier ou sous forme électronique.
-Art. 16
 
-Publication des avis
-(art. 9, al. 1, let. b, LCo)
+###### Art. 16[^18] Publication des avis exprimés (art. 9, al. 1, let. b, LCo)
 
-Après l’expiration du délai de la consultation, l’unité administrative compétente rend
-publics les avis exprimés et les procès-verbaux des consultations menées sous la
-forme d’une conférence.
-Art. 17
+Après l’expiration du délai de consultation, la Chancellerie fédérale publie les avis exprimés et les procès-verbaux prévus à l’art. 7, al. 2, LCo.
 
-Consultation menée sous la forme d’une conférence
-(art. 6, al. 1, et 7, al. 3, LCo)
+###### Art. 17[^19]
 
-1 Une consultation menée sous la forme d’une conférence peut se faire par groupes
+# Section 5 Résultats de la consultation et suite des travaux
 
-d’organisations consultées.
-2 En cas de consultation menée sous la forme d’une conférence, les avis doivent
+###### Art. 18[^20] Proposition (art. 8 LCo)
 
-pouvoir être exprimés par écrit.
+<sup>1</sup> La proposition soumise à l’autorité compétente pour adopter le projet présente une évaluation et une pondération des résultats de la consultation sous une forme résumée. Les avis exprimés par les cantons sont tout particulièrement pris en compte lorsqu’il s’agit de questions touchant à la mise en œuvre ou à l’exécution de dispositions du droit fédéral.
 
-4
+<sup>2</sup> Si la consultation a été ouverte par le Conseil fédéral et que ses résultats soulèvent, sur des points essentiels du projet, des doutes quant à la suite à donner aux travaux, une proposition relative à la suite des travaux sera tout d’abord soumise au Conseil fédéral.
 
-Ordonnance sur la consultation
+###### Art. 19 Documents annexés à la proposition
 
-Section 5
-Art. 18
+<sup>1</sup>
 
-172.061.1
+Doivent être annexés à la proposition:
 
-Résultats de la consultation et suite des travaux
-Proposition adressée au Conseil fédéral
-(art. 8 LCo)
+- a. le rapport rendant compte des résultats de la consultation;
+- b. le projet proprement dit et, s’il s’agit d’un projet du Conseil fédéral destiné à l’Assemblée fédérale, le projet de message, pour autant qu’une proposition sur la suite des travaux n’ait pas été adressée préalablement au Conseil fédéral;
+- c. les projets de communiqués de presse.
 
-1 Dans la proposition adressée au Conseil fédéral, le département ou la Chancellerie
+<sup>2</sup> Les documents annexés doivent être rédigés dans les trois langues officielles.
 
-fédérale présente une évaluation et une pondération des résultats de la consultation
-sous une forme résumée. Les avis exprimés par les cantons doivent être tout particulièrement pris en compte lorsqu’il s’agit de questions touchant à la mise en œuvre
-ou à l’exécution de dispositions du droit fédéral.
-2 Si les résultats de la consultation soulèvent, sur des points essentiels, des doutes
+<sup>3</sup> Si le Tribunal fédéral en fait la demande, son avis est intégré *in extenso* dans le projet de message.
 
-quant à la suite des travaux, il faut d’abord adresser au Conseil fédéral une proposition sur la suite des travaux.
-Art. 19
+###### Art. 20[^21] Rapport de résultats (art. 8 LCo)
 
-Documents annexés à la proposition
+<sup>1</sup> Le rapport de résultats renseigne sur les avis exprimés et en donne un résumé sans porter d’appréciation.
 
-1 Doivent être annexés à la proposition:
+<sup>2</sup> Les avis relatifs à la mise en œuvre par les cantons ou par d’autres organes d’exécution sont présentés dans un chapitre à part.
 
-a.
+<sup>3</sup> Les procès-verbaux des séances prévus à l’art. 7, al. 2, LCo font partie du rapport de résultats.
 
-le rapport rendant compte des résultats de la consultation;
+###### Art. 21[^22] Publication et information
 
-b.
+<sup>1</sup> La Chancellerie fédérale rend le rapport de résultats accessible au public, sous forme électronique, aussitôt que l’autorité compétente pour ouvrir la consultation en a pris acte.
 
-le projet proprement dit et, s’il s’agit d’un projet du Conseil fédéral destiné à
-l’Assemblée fédérale, le projet de message, pour autant qu’une proposition
-sur la suite des travaux n’ait pas été adressée préalablement au Conseil fédéral;
+<sup>2</sup> Les autorités responsables informent les participants à la procédure de consultation et les médias de la publication du rapport de résultats aussitôt que la décision a été prise.
 
-c.
+<sup>3</sup> La Chancellerie fédérale gère sous forme électronique une liste des procédures de consultation terminées accessible au public et tenue à jour.
 
-les projets de communiqués de presse.
+# Section 5a[^23] Exposé des motifs de la renonciation à une consultation
 
-2 Les documents annexés doivent être rédigés dans les trois langues officielles.
-3 Si le Tribunal fédéral en fait la demande, son avis est intégré in extenso dans le
-projet de message.
+###### Art. 21a
 
-Art. 20
+Les motifs d’une éventuelle renonciation, fondée sur l’art. 3*a* LCo, à organiser une consultation doivent être indiqués:
 
-Rapport rendant compte des résultats de la consultation
-(art. 7, al. 4, et art. 8 LCo)
+- a. dans la proposition d’approbation du projet correspondant;
+- b. dans les explications relatives au projet, notamment dans le message.
 
-1 Le rapport rendant compte des résultats de la consultation renseigne sur les avis
+# Section 6 Dispositions finales
 
-exprimés et en donne un résumé sans porter d’appréciation.
-2 Dans le cas d’une consultation menée sous la forme d’une conférence, le procès-
+###### Art. 22 Abrogation du droit en vigueur
 
-verbal est intégré au rapport rendant compte des résultats de la consultation.
-Art. 21
+L’ordonnance du 17 juin 1991 sur la procédure de consultation[^24] est abrogée.
 
-Information et publication
-(art. 9, al. 1, let. c, LCo)
+###### Art. 23 Entrée en vigueur
 
-1 La Chancellerie fédérale informe les médias dès que le Conseil fédéral a pris sa
+La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2005.
 
-décision.
-2 Elle rend public, sous forme électronique, le rapport rendant compte des résultats
-
-de la consultation dès que le Conseil fédéral a pris sa décision.
-
-5
-
-172.061.1
-
-Législation
-
-3 L’unité administrative compétente informe les participants à la consultation de la
-
-publication du rapport rendant compte des résultats de la consultation en leur indiquant l’adresse électronique à laquelle le rapport peut être obtenu à la Chancellerie
-fédérale.
-
-Section 6
-
-Dispositions finales
-
-Art. 22
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 17 juin 1991 sur la procédure de consultation2 est abrogée.
-Art. 23
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er septembre 2005.
-
-2
-
-6
-
-[RO 1991 1632, 1996 1651 art. 32]
+[^1]: RS 172.061
+[^2]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^3]: Abrogé par le ch. I de l’O du 11 mars 2016, avec effet au 1er avr. 2016 (RO 2016 929).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^7]: Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^14]: RS 172.010.1
+[^15]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^19]: Abrogé par le ch. I de l’O du 11 mars 2016, avec effet au 1er avr. 2016 (RO 2016 929).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^23]: Introduite par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 929).
+[^24]: [RO 1991 1632, 1996 1651 art. 22]
