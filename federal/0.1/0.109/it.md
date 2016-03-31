@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2015-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20150904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20150904-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 20132
 Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 4 settembre 2015)
+(Stato 1° aprile 2016)
 
 Gli Stati parte di questa Convenzione,
 (a) richiamando i principi proclamati nello Statuto delle Nazioni Unite3 che
@@ -45,7 +45,7 @@ nella società su base di uguaglianza con gli altri;
 
 RU 2014 1119; FF 2013 575
 1
-Dall’originale francese.
+Dal testo originale francese.
 2
 RU 2014 1117
 3
@@ -459,8 +459,7 @@ sperimentazioni mediche o scientifiche.
 giudiziaria o di altra natura per impedire che persone con disabilità, su base di uguaglianza con gli altri, subiscano torture, pene o trattamenti crudeli, inumani o degradanti.
 Art. 16
 
-Diritto di non essere sottoposto a sfruttamento, violenza e
-maltrattamenti
+Diritto di non essere sottoposto a sfruttamento, violenza e maltrattamenti
 
 1. Gli Stati parte prenderanno tutte le misure legislative, amministrative, sociali,
 educative e di altra natura adeguate per proteggere le persone con disabilità, all’interno e all’esterno dell’ambiente domestico, contro ogni forma di sfruttamento, di
@@ -855,8 +854,8 @@ alle stesse al fine di rappresentare le persone con disabilità a livello
 internazionale, nazionale, regionale e locale.
 Art. 30
 
-Partecipazione alla vita culturale, alla ricreazione, al tempo libero
-e allo sport
+Partecipazione alla vita culturale, alla ricreazione, al tempo libero e
+allo sport
 
 1. Gli Stati parte riconoscono il diritto delle persone con disabilità a partecipare
 parte su base di uguaglianza con gli altri alla vita culturale e prendono tutte le misure
@@ -1240,7 +1239,7 @@ rispettivi Governi, hanno firmato la presente Convenzione.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 4 settembre 201510
+Campo d’applicazione il 1° aprile 201610
 Stati partecipanti
 
 Ratifica
@@ -1251,12 +1250,14 @@ Albania
 Algeria
 Andorra
 Angola
+Antigua e Barbuda
 Arabia Saudita
 Argentina
 Armenia**
 Australia*
 Austria**
 Azerbaigian*
+Bahama
 Bahrein
 Bangladesh
 Barbados
@@ -1280,23 +1281,23 @@ Macao
 Cipro*
 Colombia
 Congo (Brazzaville)
+Congo (Kinshasa)
 Cook, Isole
 Corea del Sud*
-Costa d’Avorio
-Costa Rica
-Croazia
 
 18 settembre
 11 febbraio
 4 dicembre
 11 marzo
 19 maggio
+28 settembre
 24 giugno
 2 settembre
 22 settembre
 17 luglio
 26 settembre
 28 gennaio
+28 settembre
 22 settembre
 30 novembre
 27 febbraio
@@ -1320,11 +1321,9 @@ Croazia
 27 giugno
 10 maggio
 2 settembre
+30 settembre
 8 maggio
 11 dicembre
-10 gennaio
-1° ottobre
-15 agosto
 
 10
 
@@ -1337,12 +1336,14 @@ Entrata in vigore
 2009
 2014
 2014 A
+2015
 2008 A
 2008
 2010
 2008
 2008
 2009
+2015
 2011
 2007
 2013 A
@@ -1366,23 +1367,23 @@ Entrata in vigore
 2011
 2011
 2014
+2015 A
 2009 A
 2008
-2014
-2008
-2007
 
 18 ottobre
 13 marzo
 3 gennaio
 10 aprile
 18 giugno
+28 settembre
 24 luglio
 2 ottobre
 22 ottobre
 16 agosto
 26 ottobre
 27 febbraio
+28 ottobre
 22 ottobre
 3 maggio
 29 marzo
@@ -1406,13 +1407,11 @@ Entrata in vigore
 27 luglio
 9 giugno
 2 ottobre
+30 ottobre
 7 giugno
 10 gennaio
-9 febbraio
-31 ottobre
-3 maggio
 
-RU 2014 1119 3269 e 2015 3763.
+RU 2014 1119 3269, 2015 3763, 2016 1145.
 Una versione aggiornata del campo d’applicazione è pubblicata sul Sito internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1421,12 +1420,14 @@ DFAE (www.dfae.admin.ch/trattati).
 2010
 2014
 2014
+2015
 2008
 2008
 2010
 2008
 2008
 2009
+2015
 2011
 2008
 2013
@@ -1450,11 +1451,9 @@ DFAE (www.dfae.admin.ch/trattati).
 2011
 2011
 2014
+2015
 2009
 2009
-2014
-2008
-2008
 
 0.109
 
@@ -1465,6 +1464,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Costa d’Avorio
+Costa Rica
+Croazia
 Cuba
 Danimarca
 Dominica
@@ -1507,10 +1509,10 @@ Kuwait*
 Laos
 Lesotho
 Lettonia**
-Liberia
-Lituania*
-Lussemburgo
 
+10 gennaio
+1° ottobre
+15 agosto
 6 settembre
 24 luglio
 1° ottobre
@@ -1553,12 +1555,12 @@ Lussemburgo
 25 settembre
 2 dicembre
 1° marzo
-26 luglio
-18 agosto
-26 settembre
 
 Entrata in vigore
 
+2014
+2008
+2007
 2007
 2009
 2012
@@ -1601,10 +1603,10 @@ Entrata in vigore
 2009
 2008 A
 2010
-2012
-2010
-2011
 
+9 febbraio
+31 ottobre
+3 maggio
 3 maggio
 23 agosto
 31 ottobre
@@ -1647,10 +1649,10 @@ Entrata in vigore
 25 ottobre
 1° gennaio
 31 marzo
-25 agosto
-17 settembre
-26 ottobre
 
+2014
+2008
+2008
 2008
 2009
 2012
@@ -1693,9 +1695,6 @@ Entrata in vigore
 2009
 2009
 2010
-2012
-2010
-2011
 29
 
 0.109
@@ -1707,6 +1706,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Liberia
+Lituania*
+Lussemburgo
 Macedonia
 Madagascar
 Malawi
@@ -1731,7 +1733,7 @@ Nicaragua
 Niger
 Nigeria
 Norvegia*
-Nuova Zelandaa
+Nuova Zelanda a
 Oman
 Pakistan
 Palau
@@ -1749,10 +1751,10 @@ Ruanda
 Russia
 Saint Vincent e Grenadine
 San Marino
-Seicelle
-Senegal
-Serbia
 
+26 luglio
+18 agosto
+26 settembre
 29 dicembre
 12 giugno
 27 agosto
@@ -1795,14 +1797,14 @@ Serbia
 25 settembre
 29 ottobre
 22 febbraio
-2 ottobre
-7 settembre
-31 luglio
 
 30
 
 Entrata in vigore
 
+2012
+2010
+2011
 2011
 2015
 2009
@@ -1845,95 +1847,98 @@ Entrata in vigore
 2012
 2010 A
 2008
-2009
-2010
-2009
 
-28 gennaio
-2012
-12 luglio
-2015
-26 settembre 2009
-18 agosto
-2010
-5 maggio
-2010
-7 maggio
-2008
-9 novembre 2012
-8 maggio
-2009
-16 aprile
-2015
-3 maggio
-2012
-7 febbraio
-2010
-3 maggio
-2008
-21 ottobre
-2010
-12 giugno
-2009
-2 dicembre 2009
-29 febbraio
-2012
-6 gennaio
-2012
-3 maggio
-2008
-27 luglio
-2012
-6 giugno
-2010
-3 maggio
-2008
-24 luglio
-2008
-24 ottobre
-2010
-3 luglio
-2013
-25 ottobre
-2008
-5 febbraio
-2009
-4 agosto
-2011
-11 luglio
-2013
-2 maggio
-2014
-3 maggio
-2008
+25 agosto
+17 settembre
 26 ottobre
-2013
-3 ottobre
-2008
+28 gennaio
+12 luglio
+26 settembre
+18 agosto
+5 maggio
+7 maggio
+9 novembre
+8 maggio
+16 aprile
 3 maggio
-2008
-25 ottobre
-2012
-23 ottobre
-2009
+7 febbraio
+3 maggio
+21 ottobre
 12 giugno
-2008
-8 luglio
-2009
-2 marzo
-2011
-14 gennaio
-2009
-25 ottobre
-2012
-28 novembre 2010
+2 dicembre
+29 febbraio
+6 gennaio
 3 maggio
-2008
-1° novembre 2009
-7 ottobre
+27 luglio
+6 giugno
+3 maggio
+24 luglio
+24 ottobre
+3 luglio
+25 ottobre
+5 febbraio
+4 agosto
+11 luglio
+2 maggio
+3 maggio
+26 ottobre
+3 ottobre
+3 maggio
+25 ottobre
+23 ottobre
+12 giugno
+8 luglio
+2 marzo
+14 gennaio
+25 ottobre
+28 novembre
+3 maggio
+
+2012
 2010
-30 agosto
+2011
+2012
+2015
 2009
+2010
+2010
+2008
+2012
+2009
+2015
+2012
+2010
+2008
+2010
+2009
+2009
+2012
+2012
+2008
+2012
+2010
+2008
+2008
+2010
+2013
+2008
+2009
+2011
+2013
+2014
+2008
+2013
+2008
+2008
+2012
+2009
+2008
+2009
+2011
+2009
+2012
+2010
+2008
 
 0.109
 
@@ -1944,12 +1949,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
 Sierra Leone
 Singapore*
 Siria*
 Slovacchia* **
 Slovenia
 Spagna**
+Sri Lanka
 Sudafrica
 Sudan
 Svezia**
@@ -1975,12 +1985,17 @@ Yemen
 Zambia
 Zimbabwe
 
+5 novembre
+2 ottobre
+7 settembre
+31 luglio
 4 ottobre
 18 luglio
 10 luglio
 26 maggio
 24 aprile
 3 dicembre
+8 febbraio
 30 novembre
 24 aprile
 15 dicembre
@@ -2013,12 +2028,17 @@ a
 
 Entrata in vigore
 
+2015 A
+2009
+2010
+2009
 2010
 2013
 2009
 2010
 2008
 2007
+2016
 2007
 2009
 2008
@@ -2044,66 +2064,70 @@ Entrata in vigore
 2010
 2013 A
 
-3 novembre
+5 dicembre 2015
+1° novembre 2009
+7 ottobre
+2010
+30 agosto
+2009
+3 novembre 2010
 17 agosto
+2013
 9 agosto
+2009
 25 giugno
+2010
 24 maggio
+2008
 3 maggio
+2008
+9 marzo
+2016
 3 maggio
+2008
 24 maggio
+2009
 14 gennaio
+2009
 15 maggio
-24 ottobre
-10 dicembre
-28 agosto
-31 marzo
-25 luglio
-3 maggio
-28 ottobre
-4 ottobre
-17 gennaio
-6 marzo
-25 ottobre
-3 maggio
-22 gennaio
-13 marzo
-22 novembre
-24 ottobre
-7 marzo
-25 aprile
-3 marzo
-23 ottobre
-
-2010
-2013
-2009
-2010
-2008
-2008
-2008
-2009
-2009
 2014
+24 ottobre
 2012
-2009
+10 dicembre 2009
+28 agosto
 2008
+31 marzo
 2011
+25 luglio
 2015
+3 maggio
 2008
+28 ottobre
 2009
+4 ottobre
 2008
+17 gennaio
 2014
+6 marzo
 2010
+25 ottobre
 2008
+3 maggio
 2008
+22 gennaio
 2011
+13 marzo
 2009
-2008
+22 novembre 2008
+24 ottobre
 2013
+7 marzo
 2015
+25 aprile
 2009
+3 marzo
 2010
+23 ottobre
 2013
 
 Riserve e dichiarazioni.
@@ -2115,15 +2139,15 @@ Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazi
 Berna.
 La Conv. non si applica a Tokelau.
 
-Obiezioni
-Svizzera
-Il 15 aprile 2014, la Svizzera ha depositato le tre obiezioni seguenti presso il Segretario generale dell’Organizzazione delle Nazioni Unite:
 31
 
 0.109
 
 Diritto dell’uomo e libertà fondamentali
 
+Obiezioni
+Svizzera
+Il 15 aprile 2014, la Svizzera ha depositato le tre obiezioni seguenti presso il Segretario generale dell’Organizzazione delle Nazioni Unite:
 1) In relazione alla riserva formulata dalla Repubblica di El Salvador in occasione
 della firma e confermata al momento della ratifica:
 «Il Consiglio federale svizzero ha esaminato la riserva formulata dal Governo della
@@ -2158,16 +2182,17 @@ far prevalere. Di conseguenza, la riserva è incompatibile con l’oggetto e lo 
 della Convenzione e, pertanto, inammissibile conformemente all’articolo 46 paragrafo 1 di detta Convenzione.
 È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
 hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
-disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
-dalle convenzioni di cui sono parte.
-Il Consiglio federale svizzero fa pertanto obiezione alla riserva della Repubblica
-Islamica dell’Iran. Tale obiezione non preclude l’entrata in vigore della Convenzione, nella sua integralità, tra la Repubblica Islamica dell’Iran e la Svizzera».
+
 32
 
 Diritti delle persone con disabilità. Conv.
 
 0.109
 
+disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
+dalle convenzioni di cui sono parte.
+Il Consiglio federale svizzero fa pertanto obiezione alla riserva della Repubblica
+Islamica dell’Iran. Tale obiezione non preclude l’entrata in vigore della Convenzione, nella sua integralità, tra la Repubblica Islamica dell’Iran e la Svizzera».
 3) In relazione alla riserva formulata dalla Malaysia al momento della ratifica:
 «Il Consiglio federale ha esaminato la riserva formulata dal Governo della Malaysia
 al momento della ratifica della Convenzione sui diritti delle persone con disabilità.
