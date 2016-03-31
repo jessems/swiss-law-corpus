@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Ordinanza del DDPS del 3 agosto 2012 sulla Scuola universitaria federale dello sport di Macolin (Ordinanza SUFSM, O-SUFSM)"
 short: "O-SUFSM"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20121001-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla Scuola universitaria federale dello sport di Macolin
 (Ordinanza SUFSM, O-SUFSM)
-del 3 agosto 2012 (Stato 1° ottobre 2012)
+del 3 agosto 2012 (Stato 1° aprile 2016)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
@@ -163,13 +163,15 @@ Art. 8
 
 Obiettivi
 
-1 I cicli di studio di bachelor consentono di acquisire le competenze in scienze dello
+1 Il ciclo di studio di bachelor consente di acquisire le competenze necessarie per
 
-sport necessarie per esercitare la professione di specialista dello sport.
-2 I cicli di studio di master consentono di acquisire le competenze necessarie per
+accedere con successo alle attività professionali negli indirizzi di approfondimento
+didattica dello sport o management dello sport e per essere ammessi ai cicli di studio
+di master.2
+2 Il ciclo di studio di master consente di acquisire le competenze necessarie per
 
-svolgere attività professionali e di ricerca nel rispettivo indirizzo di approfondimento
-nonché per avviare gli studi di dottorato.
+svolgere attività professionali e di ricerca nello sport di punta negli indirizzi di
+approfondimento didattica dello sport o management dello sport e per essere ammessi al dottorato.3
 3 Dopo la conclusione degli studi universitari, i cicli di studio di perfezionamento
 
 consentono di:
@@ -196,116 +198,150 @@ pean Credit Transfer System (ECTS).
 2 Un punto di credito (credito ECTS) corrisponde a una prestazione di studio che
 
 può essere fornita in circa 25–30 ore.
-Art. 10
 
-Struttura degli studi
+2
+3
 
-1 Gli studi si articolano in unità formative raggruppate per temi e di durata limitata
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
 
-(moduli). Un modulo comprende a sua volta una o più attività didattiche (corsi).
-2 Per ogni ciclo di studi l’UFSPO pubblica un manuale. Vi sono riportati i corsi
-
-obbligatori e quelli obbligatori a scelta e contiene informazioni in merito a:
-a.
-
-i presupposti per l’ammissione al corso;
-
-b.
-
-gli obiettivi di apprendimento da raggiungere;
-
-c.
-
-il contenuto del corso;
 3
 
 415.012
+Art. 104
 
 Sport e attività fisica
 
+Struttura dei cicli di studio
+
+1 I cicli di studio si articolano in unità formative raggruppate per temi e di durata
+
+limitata (moduli). Un modulo comprende a sua volta una o più attività didattiche
+(corsi).
+2 Si distinguono i seguenti tipi di corsi:
+
+a.
+
+corsi che devono essere frequentati per superare un modulo (corsi obbligatori);
+
+b.
+
+corsi che devono essere scelti nell’ambito di un gruppo di corsi ed essere
+frequentati per superare un modulo (corsi obbligatori a scelta);
+
+c.
+
+corsi che possono essere scelti liberamente nell’ambito di un gruppo di corsi
+(corsi a scelta).
+
+Art. 10a5
+
+Manuale per il modulo
+
+L’UFSPO pubblica un manuale per ogni ciclo di studio di bachelor o di master.
+Questo manuale contiene informazioni in merito a:
+
+4
+5
+
+4
+
+a.
+
+il tipo di corso;
+
+b.
+
+gli obiettivi di apprendimento;
+
+c.
+
+i contenuti dei corsi e la loro ripartizione nel quadro di un modulo;
+
 d.
 
-i metodi di insegnamento e di apprendimento;
+le conoscenze pregresse che si richiedono per portare a termine con successo
+i singoli corsi;
 
 e.
 
-le attività professionali pratiche da svolgere nel corso degli studi;
+i metodi di insegnamento e di apprendimento;
 
 f.
 
-le date e gli orari dei corsi e delle verifiche delle competenze;
+le date dei corsi e delle verifiche delle competenze;
 
 g.
 
-le condizioni di ammissione alle verifiche delle competenze;
+le forme e le modalità delle verifiche delle competenze, le verifiche delle
+competenze parziali e l’importanza attribuita alle une rispetto alle altre;
 
 h.
 
-le forme e le modalità delle verifiche delle competenze;
+il raggruppamento di singoli corsi in un’unica verifica delle competenze;
 
 i.
 
-i punti di credito attribuiti al corso;
+i punti ECTS attribuiti al corso e al modulo;
 
 j.
 
-le regole di frequenza del corso;
+le regole di frequenza ai corsi che si tengono sotto forma di settimane tematiche, seminari o corsi pratici e alle conferenze di relatori invitati nell’ambito
+dei corsi;
 
 k.
 
-i costi supplementari per determinati corsi, risultanti da vitto, alloggio, trasporti e materiale specifico;
+il totale dei punti ETCS che devono essere acquisiti nei corsi obbligatori a
+scelta;
 
 l.
 
-per i corsi obbligatori a scelta: il numero minimo di partecipanti necessario
-per il regolare svolgimento del corso e l’eventuale numero massimo di
-iscritti;
+i costi supplementari per determinati corsi, risultanti da vitto, alloggio, trasporti e materiale specifico, nonché l’indicazione se la mancata partecipazione o il ritiro sono soggetti a costi;
 
-m. per i corsi obbligatori a scelta: l’indicazione se la mancata partecipazione o
-il ritiro sono soggetti al pagamento di un emolumento.
-3 Lo studente deve assolvere un numero minimo di corsi obbligatori a scelta.
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
 
-Art. 11
+Ordinanza SUFSM
+
+415.012
+
+m. per i corsi obbligatori a scelta e i corsi a scelta, il numero minimo di partecipanti necessario per il regolare svolgimento del corso ed eventualmente il
+numero massimo di partecipanti;
+n.
+
+il numero minimo di partecipanti necessario per il regolare svolgimento di
+un approfondimento;
+
+o.
+
+i termini e le scadenze in vigore per l’ammissione al ciclo di studio e per il
+ciclo di studio (calendario accademico).
+
+Art. 116
 
 Inizio degli studi
 
-1 I cicli di studio di bachelor e di master iniziano nel semestre autunnale.
-2 Chi è stato ammesso agli studi deve immatricolarsi prima dell’inizio del semestre.
-3 La SUFSM organizza i corsi in modo da consentire a chi studia a tempo pieno di
-concludere gli studi entro la loro durata regolare.
-
+I cicli di studio di bachelor e di master iniziano nel semestre autunnale.
 Art. 12
 
 Lingua d’insegnamento
 
 1 La lingua d’insegnamento è il tedesco o il francese.
-2 Possono essere tenuti anche corsi in inglese.
+2 Singoli corsi o parti di essi possono essere tenuti in inglese.7
 
-Art. 13
+Art. 138
 
-Iscrizione ai corsi e alle verifiche delle competenze
+Iscrizione
 
-La partecipazione ai corsi o alle verifiche delle competenze presuppone l’iscrizione.
-Art. 14
+1 La partecipazione ai corsi presuppone un’iscrizione.
+2 Con l’iscrizione al corso gli studenti sono iscritti anche alla relativa verifica delle
+competenze.
 
-Controllo degli studi
-
-1 Per ogni studente la SUFSM amministra un sistema di controllo delle verifiche
-
-delle competenze svolte.
-2 Una volta all’anno comunica agli studenti lo stato delle verifiche delle competenze
-
-svolte.
-Art. 15
-
-Svolgimento di cicli di studio, indirizzi di approfondimento e corsi
-
-La SUFSM può subordinare la realizzazione di cicli di studio, indirizzi di approfondimento e corsi all’iscrizione di un numero minimo di studenti.
-4
-
-Ordinanza SUFSM
-
-415.012
+Art. 14 e 159
 
 Sezione 2: Ammissione agli studi
 Art. 16
@@ -315,17 +351,36 @@ Attitudini generali per il corso di bachelor
 1 La SUFSM effettua una volta all’anno un esame attitudinale.
 2 Non sono ammessi all’esame attitudinale i candidati che:
 
-a.
-
-entro l’inizio degli studi non sono in grado di soddisfare le condizioni di cui
-all’articolo 21;
-
+a.10 non comprovano entro i termini riportati nel calendario accademico il rispetto delle condizioni di cui all’articolo 21;
 b.
+6
+7
+8
+9
+10
 
 sono già stati ammessi in una scuola universitaria a un corso di bachelor nei
-campi «scienze dello sport e del movimento», «insegnamento dell’educazione fisica e dello sport», «management dello sport» e non lo hanno portato
-a termine con successo.
+campi «scienze dello sport e del movimento», «insegnamento dell’educa-
 
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Abrogati dal n. I dell’O del DDPS del 12 mar. 2016, con effetto dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+5
+
+415.012
+
+Sport e attività fisica
+
+zione fisica e dello sport», «management dello sport» e non lo hanno portato
+a termine con successo.
 Art. 17
 
 Esame pratico delle attitudini sportive
@@ -365,26 +420,43 @@ corsa di resistenza/cross e il nuoto, per uomini e donne si possono prevedere pa
 4 L’esame pratico delle attitudini sportive è superato se la somma di tutte le note è
 
 almeno pari a 28 e non più di due ambiti sono stati valutati con note inferiori a 4.
-Art. 18
+5 Gli sportivi di punta che possiedono una carta oro, argento, bronzo o élite della
 
-Esame attitudinale approfondito
-
-La SUFSM può sottoporre a un esame attitudinale approfondito i candidati che
-hanno superato l’esame pratico delle attitudini sportive, segnatamente per verificare
-la loro capacità a seguire le lezioni nel campo delle scienze dello sport.
-Art. 19
+federazione mantello dello sport svizzero (Swiss Olympic) o che hanno posseduto
+una simile carta fino a un massimo di un anno prima dell’esame attitudinale, sono
+ammessi al ciclo di studio di bachelor senza esame attitudinale, purché soddisfino le
+condizioni di ammissione di cui agli articoli 16 e 21.11
+Art. 1812
+Art. 1913
 
 Disponibilità limitata di posti di studio
 
-Se il numero di candidati che ha superato l’esame attitudinale è superiore al numero
-di posti di studio disponibili, questi sono attribuiti secondo la graduatoria dei risultati dell’esame.
+1 Se il numero di candidati che ha superato l’esame attitudinale è superiore al nume-
 
-5
+ro di posti di studio disponibili, questi sono attribuiti secondo la graduatoria dei
+risultati dell’esame.
+2 I candidati di cui all’articolo 17 capoverso 5 hanno priorità sulle persone che hanno
 
-415.012
+superato l’esame attitudinale.
+
+11
+12
+13
+
+6
+
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Abrogato dal n. I dell’O del DDPS del 12 mar. 2016, con effetto dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+Ordinanza SUFSM
+
 Art. 20
 
-Sport e attività fisica
+415.012
 
 Validità dell’esame attitudinale
 
@@ -455,34 +527,90 @@ vincoli e condizioni.
 campi «scienze dello sport e del movimento», «insegnamento di educazione fisica e
 sport» e «management dello sport» presso una scuola universitaria e non lo ha portato a termine con successo.
 
-6
-
-Ordinanza SUFSM
+7
 
 415.012
 
+Sport e attività fisica
+
 Sezione 3: Corsi di bachelor e di master
-Art. 23
+Art. 2314
 
 Totale dei crediti e durata regolare degli studi
 
-1 Il corso di bachelor comprende 180 crediti ECTS e dura sei semestri; è suddiviso
+1 Il corso di bachelor comprende 180 crediti ECTS. Assolvendo corsi a scelta, si
 
-in studi di base e studi specialistici.
-2 Il corso di master in sport di punta comprende 120 crediti ECTS e dura quattro
+possono acquisire fino a 20 crediti ECTS supplementari.
+2 Il corso di master comprende 120 crediti ECTS.
+3 La SUFSM organizza i cicli di studio in maniera tale da consentire a chi studia a
 
-semestri.
-3 Gli studenti possono interrompere lo studio per un massimo di due semestri tramite
+tempo pieno di assolvere il ciclo di studio di bachelor in sei semestri e il ciclo di
+studio di master in quattro semestri.
+Art. 23a15
 
-l’exmatricolazione. L’interruzione non viene computata nel calcolo della durata
-degli studi ammessa.
-Art. 24
+Durata degli studi ammessa
+
+1 Le verifiche delle competenze necessarie per la conclusione degli studi devono
+
+essere svolte:
+a.
+
+nel ciclo di studio di bachelor, entro dodici semestri al massimo;
+
+b.
+
+nel ciclo di studio di master, entro otto semestri al massimo.
+
+2 Su domanda, la direzione degli studi può prolungare di quattro semestri al massimo
+
+la durata degli studi ammessa e, se si tratta di sportivi di punta in attività, di otto
+semestri al massimo.
+3 Lo studente che oltrepassa la durata degli studi ammessa viene escluso dal ciclo di
+
+studio.
+Art. 23b16
+
+Interruzione del ciclo di studio
+
+1 Su domanda, la direzione degli studi autorizza uno studente a interrompere il ciclo
+
+di studio una sola volta durante un semestre o durante due semestri consecutivi.
+2 L’interruzione non è computata nella durata degli studi ammessa.
+3 Durante l’interruzione non si devono pagare gli emolumenti.
+4 Durante l’interruzione gli studenti non possono frequentare le lezioni o sostenere
+
+verifiche delle competenze.
+5 Durante il prolungamento della durata degli studi ammessa di cui all’articolo 23a
+
+capoverso 2 non si autorizzano interruzioni.
+
+14
+15
+16
+
+8
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+Ordinanza SUFSM
+
+Art. 2417
+
+415.012
 
 Contenuti degli studi
 
-I contenuti dei moduli che compongono i cicli di studio di bachelor o di master e gli
-indirizzi di approfondimento nei cicli di studio di master si fondano sugli allegati 1
-e 2.
+1 Il corso di studio di bachelor è suddiviso in uno studio di base e in un approfondi-
+
+mento. I contenuti sono stabiliti nell’allegato 1.
+2 Il corso di studio di master è suddiviso in uno studio di base e in un approfondi-
+
+mento. I contenuti sono stabiliti nell’allegato 2.
 Art. 25
 
 Durata degli studi ammessa
@@ -520,53 +648,45 @@ degli studi un accordo riguardo al riconoscimento delle prestazioni di studio fo
 nell’altra scuola.
 3 Per il conseguimento dei titoli di cui all’articolo 62 capoverso 3 OPSpo è necessa-
 
-rio aver ottenuto almeno la metà dei punti di credito richiesti per la conclusione
-degli studi, tra cui quelli per il lavoro di diploma presso la SUFSM.
+rio aver ottenuto presso la SUFSM almeno la metà dei crediti ECTS richiesti per la
+conclusione degli studi, fra cui quelli per il lavoro di bachelor di cui all’allegato 1
+lettera A numero 9 e per la tesi di master di cui all’allegato 2 lettera A numero 6.18
 
-7
+17
+18
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+9
 
 415.012
-Art. 27
 
 Sport e attività fisica
 
-Lavoro di diploma
-
-1 Per concludere gli studi è necessario redigere un lavoro scritto. Esso corrisponde a
-
-un modulo e viene valutato con una nota.
-2 Per un lavoro di bachelor sufficiente sono computati 10 crediti ECTS.
-3 Per un lavoro di master sufficiente sono computati almeno 20 crediti ECTS.
-4 Se un lavoro finale viene valutato insufficiente si applica per analogia l’articolo 44.
-
-Art. 28
+Art. 2719
+Art. 2820
 
 Nota finale
 
-1 La nota finale del corso di bachelor risulta dalla media delle note dei moduli che
+La nota finale del ciclo di studio risulta dalla media delle note dei moduli che compongono lo studio di base e dell’approfondimento scelto, ponderata sulla base dei
+crediti ECTS attribuiti ai moduli.
+Art. 2921
 
-compongono gli studi specialistici ponderata sulla base dei crediti ECTS attribuiti ai
-moduli.
-2 La nota finale del corso di master risulta dalla media di tutte le note dei moduli
+Riuscita del ciclo di studio
 
-ponderata secondo i crediti ECTS attribuiti ai moduli.
-Art. 29
-
-Riuscita degli studi
-
-Gli studi sono riusciti se:
+Il ciclo di studio è riuscito se:
 a.
 
-sono stati conclusi tutti i moduli e i corsi obbligatori con le verifiche delle
-competenze richieste;
+si sono superati tutti i moduli dello studio di base e dell’approfondimento
+scelto; e
 
 b.
 
-sono stati ottenuti i crediti ECTS necessari; e
-
-c.
-
-nessun corso è stato valutato con una nota inferiore a 2.5.
+si sono frequentati e superati tutti i corsi obbligatori a scelta necessari per
+acquisire i crediti ECTS richiesti.
 
 Art. 30
 
@@ -579,11 +699,17 @@ bachelor o di master e un certificato delle prestazioni fornite.
 
 espressa con le menzioni seguenti:
 nota 6.00
+a partire dalla nota 5.50
+a partire dalla nota 5.00
+a partire dalla nota 4.50
+a partire dalla nota 4.00
+
 = summa cum laude
-a partire dalla nota 5.50 = insigni cum laude
-a partire dalla nota 5.00 = magna cum laude
-a partire dalla nota 4.50 = cum laude
-a partire dalla nota 4.00 = rite
+= insigni cum laude
+= magna cum laude
+= cum laude
+= rite
+
 3 Gli studenti che non soddisfano i requisiti per l’ottenimento del diploma finale
 
 ricevono soltanto un certificato attestante le singole prestazioni fornite.
@@ -594,7 +720,18 @@ Ulteriori verifiche delle competenze
 Se uno studente ha totalizzato più crediti ECTS di quelli richiesti per l’ottenimento
 del diploma finale, questi vengono riportati separatamente nel compendio delle prestazioni.
 
-8
+19
+20
+21
+
+10
+
+Abrogato dal n. I dell’O del DDPS del 12 mar. 2016, con effetto dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
 
 Ordinanza SUFSM
 
@@ -616,14 +753,11 @@ c.
 almeno 60 crediti, per cicli di studio con diploma di master di perfezionamento (Master of Advanced Studies).
 
 Sezione 5: Verifiche delle competenze
-Art. 33
+Art. 3322
 
 In generale
 
-1 Ogni corso si conclude con una verifica delle competenze che è oggetto di una
-
-valutazione. Più corsi dello stesso modulo possono essere raggruppati nella stessa
-verifica delle competenze.
+1 Ogni corso si conclude con una verifica delle competenze.
 2 Sono considerate verifiche delle competenze:
 
 a.
@@ -632,23 +766,46 @@ gli esami orali o scritti;
 
 b.
 
-altre forme di controllo delle competenze, in particolare i lavori scritti, le
-relazioni, le lezioni d’esame e gli stage pratici.
+altre forme di controllo delle competenze come lavori di semestre, relazioni,
+esami motori, lezioni d’esame, stage pratici e lavori di gruppo.
 
-3 Il rispetto delle regole di frequenza è indispensabile per l’ammissione alla verifica
-delle competenze nel relativo corso.
+3 Più corsi dello stesso modulo possono essere raggruppati nella stessa verifica delle
 
-Art. 34
+competenze.
+4 Una verifica delle competenze può comporsi di diverse verifiche delle competenze
 
-Date e lingua
+parziali.
+5 L’ammissione
 
-1 Le verifiche delle competenze si svolgono di regola tutte alla fine di ogni semestre
+alla verifica delle competenze nel relativo corso presuppone il
+rispetto delle regole di frequenza stabilito nel manuale del modulo. Su domanda, la
+direzione degli studi può autorizzare uno studente che non ha rispettato le regole di
+frequenza a presentarsi alla verifica delle competenze se le sue assenze sono scusabili.
+Art. 3423
 
-e prima dell’inizio del semestre autunnale (sessioni di esame).
-2 Le verifiche delle competenze si svolgono di regola nella lingua in cui sono state
+Lingua
 
-impartite le lezioni. La direzione degli studi può ammettere anche altre lingue.
+1 Le verifiche delle competenze devono svolgersi in una delle lingue in cui sono
+
+state impartite le lezioni.
+2 Se un corso si è tenuto tutto o in parte in inglese, la direzione degli studi può
+
+ammettere o imporre l’inglese come lingua di esame.
+
+22
+23
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+11
+
+415.012
 Art. 35
+
+Sport e attività fisica
 
 Esaminatori
 
@@ -665,11 +822,6 @@ quali prestazioni devono essere fornite;
 b.
 
 secondo quali criteri si valutano le prestazioni;
-9
-
-415.012
-
-Sport e attività fisica
 
 c.
 
@@ -691,12 +843,20 @@ Valutazione delle verifiche delle competenze; note dei corsi
 2 Tutte le note possono essere suddivise in ventesimi di punto.
 3 Scala delle note:
 
-Nota 5.75–6.00 = eccellente
-Nota 5.25–5.70 = ottimo
-Nota 4.75–5.20 = buono
-Nota 4.25–4.70 = soddisfacente
-Nota 4.00–4.20 = sufficiente
-Nota 1.00–3.95 = insufficiente
+Nota 5.75–6.00
+Nota 5.25–5.70
+Nota 4.75–5.20
+Nota 4.25–4.70
+Nota 4.00–4.20
+Nota 1.00–3.95
+
+= eccellente
+= ottimo
+= buono
+= soddisfacente
+= sufficiente
+= insufficiente
+
 4 In via eccezionale la valutazione può essere espressa con la menzione «superato»
 (> sufficiente) o «non superato» (< sufficiente).
 
@@ -720,6 +880,13 @@ Comportamento disonesto
 1 Chi, con mezzi disonesti, cerca di ottenere una valutazione migliore per sé o per
 
 un’altra persona, riceve la menzione «non superato» o la nota 1.
+
+12
+
+Ordinanza SUFSM
+
+415.012
+
 2 Gli esaminatori redigono un rapporto scritto sull’accaduto e ne informano la dire-
 
 zione degli studi affinché possa avviare un eventuale procedimento disciplinare nei
@@ -728,17 +895,10 @@ Art. 40
 
 Nota del modulo
 
-1 La nota del modulo risulta dalla media di tutte le note dei corsi che lo compongono
+1 Se un modulo si compone di diversi corsi, la nota del modulo risulta dalla media di
 
-ponderata secondo i crediti ECTS. Per il calcolo si arrotonda a un ventesimo di
-punto.
-
-10
-
-Ordinanza SUFSM
-
-415.012
-
+tutte le note dei corsi che lo compongono, ponderata sulla base dei crediti ECTS. Per
+il calcolo si arrotonda a un centesimo di punto.24
 2 Se in un modulo lo studente frequenta più corsi di quelli necessari per ottenere il
 
 minimo necessario di crediti, si considerano i corsi in cui si sono ottenuti i risultati
@@ -780,7 +940,18 @@ Ripetizione delle verifiche
 
 quella della prima verifica. Può avere luogo anche sotto forma di una rielaborazione
 della prima verifica delle competenze.
+
+24
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+13
+
+415.012
 Art. 45
+
+Sport e attività fisica
 
 Esclusione dagli studi
 
@@ -795,24 +966,20 @@ Conservazione della documentazione
 fino allo scadere del termine di ricorso contro la decisione riguardante il diploma e
 la nota finale o fino alla conclusione definitiva dell’eventuale procedura di ricorso,
 ma in ogni caso per almeno tre anni.
-
-11
-
-415.012
-
-Sport e attività fisica
-
 2 Se uno studente non conclude regolarmente il ciclo di studi, la documentazione
 
 relativa alla verifica delle competenze deve essere conservata fino allo scadere della
 durata massima degli studi, ma comunque per almeno tre anni.
 
-Capitolo 3: Formazione degli allenatori
+Capitolo 3: Formazione degli allenatori e altri cicli di formazione25
 Art. 47
-1 L’UFSPO, in collaborazione con l’associazione mantello dello sport svizzero, offre
 
-formazioni per le seguenti qualifiche professionali riconosciute dall’Ufficio federale
-della formazione professionale e della tecnologia:
+Formazione degli allenatori26
+
+1 La SUFSM, in collaborazione con Swiss Olympic e l’Associazione professionale
+
+degli allenatori di sport di prestazione e di sport di punta, offre formazioni per le
+seguenti qualifiche professionali riconosciute dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione:27
 a.
 
 allenatore di sport di prestazione con attestato professionale federale;
@@ -821,10 +988,56 @@ b.
 
 allenatore di sport di punta diplomato.
 
-2 L’associazione mantello dello sport svizzero è l’organizzazione del mondo del
+2 Swiss Olympic, insieme all’Associazione professionale degli allenatori di sport di
 
-lavoro competente per emanare i regolamenti di cui all’articolo 28 capoverso 2 della
-legge federale del 13 dicembre 20022 sulla formazione professionale.
+prestazione e di sport di punta, è l’organizzazione del mondo del lavoro competente
+per emanare i regolamenti di cui all’articolo 28 capoverso 2 della legge federale del
+13 dicembre 200228 sulla formazione professionale.29
+Art. 47a30
+
+Altri cicli di formazione
+
+La SUFSM può offrire gli ulteriori cicli di formazione seguenti:
+
+25
+26
+27
+28
+29
+30
+
+14
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+RS 412.10
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+Ordinanza SUFSM
+
+415.012
+
+a.
+
+formazione in singole discipline sportive per gli studenti delle alte scuole
+pedagogiche o per gli studenti di cicli di studio in scienze dello sport o in discipline simili presso scuole universitarie;
+
+b.
+
+corsi di formazione o perfezionamento su temi specifici dello sport per monitori di sport, maestri di sport e altre persone interessate del mondo dello
+sport;
+
+c.
+
+cicli di perfezionamento per sportivi nel campo della formazione dei formatori, che portano all’ottenimento del certificato della Federazione svizzera
+per la formazione continua.
 
 Capitolo 4: Emolumenti
 Art. 48
@@ -844,38 +1057,40 @@ Abrogazione del diritto vigente
 
 Sono abrogate:
 
-2
-3
-4
-
-12
+31
+32
+33
+34
 
 1.
 
-l’ordinanza del 1° giugno 19783 sull’educazione fisica nelle scuole professionali;
+l’ordinanza del 1° giugno 197831 sull’educazione fisica nelle scuole professionali;
 
 2.
 
-l’ordinanza dell’11 dicembre 19874 sulle esigenze minime degli esami di diploma federale I e II per maestri di ginnastica e sport;
-
-RS 412.10
-[RU 1978 1240, 1998 1833 art. 2 lett. p]
-[RU 1988 243 1063, 1996 3113]
-
-Ordinanza SUFSM
-
-415.012
+l’ordinanza dell’11 dicembre 198732 sulle esigenze minime degli esami di
+diploma federale I e II per maestri di ginnastica e sport;
 
 3.
 
-l’ordinanza del 21 gennaio 19925 che regola le indennità dei corsi di perfezionamento per l’insegnamento della ginnastica e dello sport;
+l’ordinanza del 21 gennaio 199233 che regola le indennità dei corsi di perfezionamento per l’insegnamento della ginnastica e dello sport;
 
 4.
 
-l’ordinanza del DDPS del 14 gennaio 20056 sui cicli di studio di bachelor e
+l’ordinanza del DDPS del 14 gennaio 200534 sui cicli di studio di bachelor e
 di master presso la Scuola universitaria federale dello sport.
 
+[RU 1978 1240, 1998 1833 art. 2 lett. p]
+[RU 1988 243 1063, 1996 3113]
+[RU 1992 492, 1996 3114]
+[RU 2005 487, 2006 4787 n. II, 2007 4299, 2010 3869]
+
+15
+
+415.012
 Art. 50
+
+Sport e attività fisica
 
 Diritto transitorio
 
@@ -886,7 +1101,7 @@ sempre che siano in grado di dimostrare di aver frequentato un corso post-diplom
 livello universitario o di possedere un’esperienza professionale di almeno cinque
 anni in ambito sportivo. Esse sono autorizzate a utilizzare il titolo «Bachelor of
 Science in Sport della Scuola universitaria federale dello sport Macolin» o «Bachelor of Science in Sports della Scuola universitaria federale dello sport Macolin»
-2 Fino all’entrata in vigore della legge federale del 30 settembre 20117 sulla promo-
+2 Fino all’entrata in vigore della legge federale del 30 settembre 201135 sulla promo-
 
 zione e sul coordinamento del settore universitario svizzero, i diplomi dei cicli di
 studio sono rilasciati congiuntamente dalla SUFSM e dalla Scuola universitaria
@@ -895,134 +1110,180 @@ professionale di Berna.
 
 momento dell’entrata in vigore della presente ordinanza; per quanti iniziano gli studi
 nel semestre invernale 2012/2013 vale in ogni caso la presente ordinanza.
+4 Alle persone che al momento dell’entrata in vigore della modifica del 12 marzo
+
+201636 della presente ordinanza hanno già iniziato un ciclo di studio si applica il
+diritto che era in vigore al momento dell’inizio di tale ciclo di studio.37
 Art. 51
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-5
-6
-7
-
-[RU 1992 492, 1996 3114]
-[RU 2005 487, 2006 4787 n. II, 2007 4299, 2010 3869]
-FF 2011 6629
-
-13
-
-415.012
-
-Sport e attività fisica
-
-Allegato 1
-(art. 24)
-
-Moduli e corsi del corso di bachelor
-A
-
-Studi di base
-La formazione di base consiste in un modulo che comprende corsi di scienze
-dello sport, metodologia del lavoro scientifico, competenze trasversali,
-pratica sportiva (formazione pratica e metodologica) e basi della teoria
-dell’allenamento.
-
-B
-
-Studi specialistici
-
-1.
-
-Modulo «Scienze dello sport»
-Il modulo comprende i corsi: teoria del movimento, teoria dell’allenamento,
-movimento, sport e salute, psicologia dello sport, medicina dello sport,
-management dello sport.
-
-2.
-
-Modulo «Metodologia del lavoro scientifico»
-Il modulo comprende i corsi: redazione scientifica, statistica, principi di
-metodologia, inglese e informatica.
-
-3.
-
-Modulo «Competenze trasversali»
-Il modulo comprende i corsi: economia aziendale, sport e ambiente, esperienze pratiche nel campo della formazione.
-
-4.
-
-Modulo «Formazione alla metodologia e alla pratica sportiva»
-Il modulo comprende i corsi: giochi sportivi, sport sulla neve, sport acquatici, sport all’aperto, sport individuali e sport indoor.
-
-5.
-
-Modulo «Ambiti extrascolastici»
-Il modulo comprende i corsi: sport di competizione, sport per la salute, sport
-nel tempo libero, alimentazione, analisi del movimento, media e comunicazione, metodi di monitoraggio ed esperienze pratiche in ambito extrascolastico.
-
-6.
-
-Modulo «Scienze dell’educazione»
-Il modulo comprende i corsi: scienze dell’educazione, didattica generale e
-didattica specializzata.
-
-7.
-
-14
-
-Modulo «Lavoro di bachelor»
-
-Ordinanza SUFSM
-
-415.012
-Allegato 2
-(art. 24)
-
-Moduli e corsi del corso di master
-1.
-
-Modulo «Basi scientifiche»
-Il modulo comprende i corsi: metodologia della ricerca nelle scienze dello
-sport, ricerca e sviluppo nello sport di punta, redazione scientifica.
-
-2.
-
-Modulo «Scienze dell’allenamento 1»
-Il modulo comprende i corsi: condizione fisica, nuove leve e sviluppo delle
-prestazioni, psicologia dello sport e coaching, fisioterapia dello sport e
-medicina dello sport, tecnica e tattica.
-
-3.
-
-Modulo «Management dello sport 1»
-Il modulo comprende i corsi: economia dello sport, sport e diritto, management strategico e sport, marketing nello sport e comunicazione.
-
-4.
-
-Modulo «Lavoro di master»
-Il modulo comprende i corsi: colloquio di ricerca e redazione del lavoro di
-master.
-
-e
-5.
-
-Modulo «Scienze dell’allenamento 2» per l’indirizzo di approfondimento
-«scienze dell’allenamento».
-Il modulo comprende i corsi: condizione fisica, nuove leve e sviluppo delle
-prestazioni, psicologia dello sport e coaching, periodo di tirocinio.
-
-oppure
-6.
-
-Modulo «Management dello sport 2» per l’orientamento di approfondimento
-management dello sport
-Il modulo comprende i corsi: management di eventi e di manifestazioni
-sportive internazionali, innovazione e tecnologia nello sport, periodo di tirocinio.
-
-15
-
-415.012
+35
+36
+37
 
 16
 
+FF 2011 6629
+RU 2016 939
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+415.012
+
+Ordinanza SUFSM
+
+Allegato 138
+(art. 24 cpv. 1)
+
+Contenuti del ciclo di studio di bachelor
+A.
+
+Studi di base
+
+1.
+
+«Basi di biologia e di scienze dello sport», con corsi dedicati alle conoscenze
+di base in biologia, scienze dell’allenamento e scienze motorie.
+
+2.
+
+«Basi di didattica dello sport», con corsi su competenze e principi
+dell’insegnamento dello sport.
+
+3.
+
+«Basi di management dello sport», con corsi di economia aziendale e su basi
+e strutture del sistema sport Svizzera.
+
+4.
+
+«Il lavoro scientifico (nello sport)», con corsi su lavori scientifici e ricerca
+nelle scienze dello sport.
+
+5.
+
+«Cultura dello sport e del movimento», con corsi su cultura e movimento
+nello sport e sulla promozione dello sport in Svizzera.
+
+6.
+
+«Pratica sportiva», con corsi su giochi sportivi, ginnastica agli attrezzi,
+atletica leggera, sport natatori, movimento e composizione, sport di combattimento, sport sulla neve e sport all’aperto.
+
+7.
+
+«Media e comunicazione», con corsi sulla comunicazione e sui mezzi di
+comunicazione di massa.
+
+8.
+
+«Semestre di immersione», con corsi dedicati a preparazione, svolgimento e
+valutazione del semestre di immersione totale.
+
+9.
+
+«Lavoro di bachelor», con corsi sulla concezione e la realizzazione del
+lavoro conclusivo del ciclo di bachelor.
+
+B.
+
+Approfondimento nella didattica dello sport
+«Didattica dello sport», con corsi in didattica specializzata nei campi professionali educazione allo sport, sport di prestazione, lavoro di integrazione nello sport e promozione del movimento.
+
+C.
+
+Approfondimento nel management dello sport
+«Management dello sport», con corsi su direzione e organizzazione, marketing, eventi sportivi e impianti sportivi.
+
+38
+
+Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
+1° apr. 2016 (RU 2016 939).
+
+17
+
+415.012
+
 Sport e attività fisica
+
+Allegato 239
+(art. 24 cpv. 2)
+
+Contenuti del ciclo di studio di master
+A.
+
+Studi di base
+
+1.
+
+«Metodologia del lavoro scientifico», con corsi su metodi di ricerca, statistica, ricerca e sviluppo nello sport di punta e redazione scientifica.
+
+2.
+
+«Scienze dell’allenamento 1», con corsi su fisiologia della prestazione e
+diagnostica, sviluppo delle nuove leve e delle prestazioni.
+
+3.
+
+«Scienze dell’allenamento 2», con corsi su psicologia dello sport e coaching,
+tecnica e tattica.
+
+4.
+
+«Management dello sport 1», con corsi su economia dello sport, sport e
+diritto, sport di punta e etica.
+
+5.
+
+«Management dello sport 2», con corsi management strategico e sport,
+marketing nello sport e comunicazione.
+
+6.
+
+«Tesi di master», con corsi su fase di preparazione e lavoro di master.
+
+B.
+
+Approfondimento in scienze dell’allenamento
+
+1.
+
+«Scienze dell’allenamento, specializzazione 1», con corsi sull’allenamento
+in atletica leggera e sullo sviluppo delle nuove leve e delle prestazioni.
+
+2.
+
+«Scienze dell’allenamento, specializzazione 2», con corsi su metodologia
+della ricerca nelle scienze dello sport, psicologia dello sport e coaching, medicina dello sport e fisioterapia dello sport.
+
+3.
+
+«Periodo di tirocinio», dedicato alla pratica in scienze dell’allenamento.
+
+C.
+
+Approfondimento in management dello sport
+
+1.
+
+«Management dello sport specializzazione 1», con corsi su politica internazionale delle federazioni sportive, politica internazionale dello sport di punta
+e management internazionale degli eventi sportivi.
+
+2.
+
+«Management dello sport specializzazione 2», con corsi su management
+delle risorse, management delle innovazioni e metodi di ricerca nell’economia dello sport.
+
+3.
+
+«Periodo di tirocinio», dedicato alla pratica nel management dello sport.
+
+39
+
+18
+
+Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
+1° apr. 2016 (RU 2016 939).
