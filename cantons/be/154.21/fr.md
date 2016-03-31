@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/125060/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/125079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.03.2016)
+du 22.02.1995 (état au 01.04.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les
@@ -59,9 +59,9 @@ Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (L
 * Tableaux des modifications à la fin du document
 95-24
 
-2
-
 154.21
+
+2
 
 Art. 2a *
 Couverture des coûts
@@ -109,8 +109,8 @@ b
 c
 
 les émoluments dont le montant est fixe;
-les émoluments dont le montant reste à fixer entre une limite supérieure et
-une limite inférieure données (selon un barème cadre);
+les émoluments dont le montant reste à fixer entre une limite supérieure
+et une limite inférieure données (selon un barème cadre);
 les émoluments dont le montant est calculé en fonction du temps requis.
 
 Art. 7
@@ -188,9 +188,9 @@ charges administratives habituelles nécessaires à la prestation des services,
 telles que frais de personnel, de locaux, de matériel, des appareils et des
 machines ainsi que les frais postaux et téléphoniques.
 
-4
-
 154.21
+
+4
 
 Art. 11
 2 Services particuliers
@@ -206,8 +206,8 @@ Les charges concernant les corapports sont comprises dans les émoluments
 forfaitaires.
 2
 
-Lorsque l'émolument est calculé en fonction du temps, les charges concernant
-les corapports, elles aussi calculées en fonction du temps, lui sont
+Lorsque l'émolument est calculé en fonction du temps, les charges
+concernant les corapports, elles aussi calculées en fonction du temps, lui sont
 additionnées.
 3
 
@@ -272,9 +272,9 @@ d’aménagement n’est pas soumise à émolument. *
 2
 
 Pour les opérations exigeant un nombre considérable d’heures de travail,
-notamment lorsque l’administration traite et admet des oppositions nombreuses
-ou délicates, les communes et les régions d’aménagement concernées versent
-un émolument de 400 à 4000 points. *
+notamment lorsque l’administration traite et admet des oppositions
+nombreuses ou délicates, les communes et les régions d’aménagement
+concernées versent un émolument de 400 à 4000 points. *
 3
 
 L’examen préalable d’actes législatifs communaux au sens de l’article 55,
@@ -283,8 +283,8 @@ fonction du temps requis. *
 Art. 18
 Etude d'impact sur l'environnement
 1
-L'émolument pour la participation d'autorités cantonales à des études d'impact
-sur l'environnement est fixé en fonction du temps requis.
+L'émolument pour la participation d'autorités cantonales à des études
+d'impact sur l'environnement est fixé en fonction du temps requis.
 Art. 18a *
 
 Procédure directrice au sens de la loi de coordination et permis de
@@ -302,9 +302,9 @@ permis de construire.
 RSB 170.11
 RSB 724.1
 
-6
-
 154.21
+
+6
 
 3 Emoluments concernant les procédures de justice administrative
 Art. 19
@@ -341,8 +341,8 @@ En règle générale, les émoluments de l'article 11 restent dus.
 3
 
 S'il est statué sur plusieurs recours en une seule décision sur recours, le
-montant de l'émolument forfaitaire perçu auprès de chacun des recourants peut
-être raisonnablement réduit.
+montant de l'émolument forfaitaire perçu auprès de chacun des recourants
+peut être raisonnablement réduit.
 Art. 22
 3 Révision, interprétation et rectification
 1
@@ -452,9 +452,9 @@ Les frais effectifs de port et d'expédition sont facturés en supplément.
 
 Alinéa 1 selon teneur du 27. 5. 2009
 
-8
-
 154.21
+
+8
 
 3
 
@@ -564,8 +564,8 @@ Un supplément de deux à cinq points est perçu pour les documents
 comportant des illustrations polychromes.
 6
 
-Un supplément maximal de 30 points peut être perçu pour les documents dont
-le contenu constitue une performance intellectuelle particulière ou une
+Un supplément maximal de 30 points peut être perçu pour les documents
+dont le contenu constitue une performance intellectuelle particulière ou une
 prestation de service et pour les documents qui possèdent une valeur sur le
 marché.
 7
@@ -594,8 +594,8 @@ Autres renseignements
 1 Principe
 1
 Les renseignements écrits, les expertises et documents analogues qui ne
-concernent pas des procédures cantonales pendantes sont facturés en fonction
-du temps requis.
+concernent pas des procédures cantonales pendantes sont facturés en
+fonction du temps requis.
 2
 3
 
@@ -607,9 +607,9 @@ renoncer à percevoir des émoluments dans le cadre de ses compétences en
 matière d'autorisation de dépenses, lorsque l'intérêt du canton l'exige ou
 lorsqu'il serait choquant d'exiger des émoluments.
 
-10
-
 154.21
+
+10
 
 Art. 29
 2 Exceptions
@@ -688,8 +688,8 @@ Pour assister aux cours et aux exposés organisés par l'administration
 cantonale, les tiers versent un émolument de 125 à 400 points par demijournée.
 2
 
-Un émolument fixé en fonction du temps requis est dû pour la collaboration du
-personnel de l'administration cantonale à des cours ou à des exposés.
+Un émolument fixé en fonction du temps requis est dû pour la collaboration
+du personnel de l'administration cantonale à des cours ou à des exposés.
 3
 
 Quand les manifestations selon les 1er et 2e alinéas présentent un intérêt
@@ -728,11 +728,32 @@ Ordonnance du 3 mars 1982 sur l'admission de travailleurs étrangers
 (RSB 122.27):
 Ordonnance du 30 novembre 1977 sur les communes (RSB 170.111):
 
-12
-
 154.21
-
 3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+1)
+
+2)
+
+3)
+
+4)
+
+5)
+
+6)
+
+12
 
 Ordonnance du 10 novembre 1993 concernant la surveillance des
 fondations et des institutions de prévoyance (Ordonnance sur les
@@ -764,29 +785,6 @@ les écoles cantonales du degré diplôme (RSB 433.520)6):
 Ordonnance du 14 décembre 1983 sur l'apprentissage (RSB 435.211):
 Ordonnance du 17 août 1988 concernant les examens extraordinaires de
 maturité dans le canton de Berne (RSB 436.722):
-
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-6)
 
 Abrogée par O du 22. 10. 2009 sur la surveillance des fondations et des institutions de
 prévoyance (OSFI); RSB 212.223.1
@@ -852,13 +850,13 @@ Abrogée par O du 20. 6. 2012 portant introduction de la législation fédérale
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
 
-14
-
 154.21
 
+14
+
 30. Ordonnance du 19 mai 1993 sur l'exploitation de distributeurs
-automatiques de marchandises et de prestations de services (Ordonnance
-sur les distributeurs automatiques; RSB 817.015):
+automatiques de marchandises et de prestations de services
+(Ordonnance sur les distributeurs automatiques; RSB 817.015):
 31. Ordonnance du 10 mars 1993 sur les emballages pour boissons (OCEB)
 (RSB 817.016)1):
 32. Ordonnance du 1er décembre 1982 sur le commerce des vins (RSB
@@ -886,8 +884,7 @@ sur les épizooties (RSB 916.51):
 (RSB 916.761):
 43. Ordonnance du 24 avril 1985 portant introduction de la législation fédérale
 sur la protection des animaux (RSB 916.812)5):
-44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
-et des oiseaux (RSB 922.111)6):
+
 1)
 
 2)
@@ -896,35 +893,37 @@ et des oiseaux (RSB 922.111)6):
 
 4)
 5)
-6)
 
-Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la Direction
-de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02–75
+Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la
+Direction de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB
+02–75
 Abrogée par O du 14. 10. 2009 relative à l'étude d'impact sur l'environnement (OCEIE); RSB
 820.111
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
 Abrogée par O cantonale du 14. 10. 2009 sur la protection contre le bruit (OCPB); RSB 824.761
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 
 15
 
 154.21
 
+44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
+et des oiseaux (RSB 922.111)6):
 45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des
-chasseurs (RSB 922.21)1):
+chasseurs (RSB 922.21)2):
 46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
-chasseurs (RSB 922.25)2) :
+chasseurs (RSB 922.25)3) :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
 48. Ordonnance du 23 décembre 1981 concernant les guides de montagne
 (RSB 935.221):
-49. Ordonnance du 25 juin 1986 concernant les maîtres de ski (RSB 935.222):
+49. Ordonnance du 25 juin 1986 concernant les maîtres de ski (RSB
+935.222):
 50. Ordonnance du 7 mars 1967 portant exécution de la loi du 17 avril 1966
 sur la projection des films (RSB 935.411):
 51. Ordonnance du 30 mai 1990 sur les appareils de jeu (RSB 935.551):
 52. Ordonnance du 19 décembre 1990 sur les opticiens et les opticiennes
-(RSB 935.981.1)3):
+(RSB 935.981.1)4):
 53. Ordonnance du 30 juillet 1968 concernat l'exercice du métier de nettoyeur
 d'onglons (RSB 935.991.1):
 54. Ordonnance du 19 mai 1993 sur l'industrie ambulante (RSB 935.993.4):
@@ -941,12 +940,11 @@ Les textes suivants sont abrogés:
 1.
 2.
 3.
-4.
-5.
 
-1)
+6)
 2)
 3)
+4)
 
 Ordonnance du 9 septembre 1992 fixant les émoluments de la
 Chancellerie d'Etat (RSB 154.210)
@@ -954,29 +952,42 @@ Ordonnance du 17 juin 1992 fixant les émoluments de la Direction de
 l'économie publique (RSB 154.211)
 Ordonnance du 20 mai 1992 sur les émoluments de la Direction de
 l'hygiène publique et des oeuvres sociales (RSB 154.212)
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
+Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le
+secteur sanitaire (OSP), RSB 811.111; ROB 05–124
+
+154.21
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+
+16
+
 Ordonnance du 12 décembre 1992 fixant les émoluments de la Direction
 de la justice (RSB 154.213)
 Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la
 Direction de la police et des affaires militaires (RSB 154.214)
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le secteur
-sanitaire (OSP), RSB 811.111; ROB 05–124
-
-16
-
-154.21
-
-6.
-
 Ordonnance (2) du 13 novembre 1984 fixant les émoluments de la
 Direction de la police et des affaires militaires (RSB 154.215)
-Ordonnance du 18 décembre 1991 sur les émoluments de la Direction des
-finances (RSB 154.217)
+Ordonnance du 18 décembre 1991 sur les émoluments de la Direction
+des finances (RSB 154.217)
 Ordonnance du 7 août 1991 sur les émoluments de la Direction de
 l'instruction publique (RSB 154.218)
-Ordonnance du 14 novembre 1990 concernant les émoluments et débours
-de la Direction des travaux publics (RSB 154.219)
+Ordonnance du 14 novembre 1990 concernant les émoluments et
+débours de la Direction des travaux publics (RSB 154.219)
 Ordonnance du 13 mars 1991 concernant les émoluments de la Direction
 des transports, de l'énergie et des eaux (RSB 154.220)
 Ordonnance du 25 août 1981 concernant les émoluments de la Direction
@@ -994,18 +1005,6 @@ Ordonnance du 29 avril 1899 concernant les honoraires des sagesfemmes (RSB 811.9
 Ordonnance du 7 octobre 1987 fixant les émoluments de la Direction des
 forêts pour les activités relatives à la pêche ou relevant de l'Inspection de
 la pêche (RSB 923.60)
-
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
 
 Art. 39
 Entrée en vigueur
@@ -1034,8 +1033,8 @@ abonnement conclus avant l'entrée en vigueur de la présente modification.
 T3 Dispositions transitoires de la modification du 24.10.2001 *
 Art. T3-1 *
 1
-La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux
-participants au semestre d'hiver 2001/2002 qui suivent le perfectionnement
+La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable
+aux participants au semestre d'hiver 2001/2002 qui suivent le perfectionnement
 modulaire en agriculture et économie domestique.
 2
 
@@ -1056,8 +1055,13 @@ Art. T5-1 *
 L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est
 calculé en application de la présente modification à condition que cela soit plus
 favorable pour la commune. Dans le cas contraire, l'émolument de 2007 est
-déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
-accordé à la commune avant l'entrée en vigueur de la présente modification.
+déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait
+été accordé à la commune avant l'entrée en vigueur de la présente
+modification.
+
+154.21
+
+18
 
 T6 Dispositions transitoires de la modification du 09.11.2011 *
 Art. T6-1 *
@@ -1065,11 +1069,6 @@ Art. T6-1 *
 Les émoluments prévus à l'annexe VII, chiffres 3.1.1, 3.2.1, 3.4.2 et 3.8.2
 s'appliquent seulement aux examens passés à partir de l'année scolaire
 2012/2013.
-
-18
-
-154.21
-
 2
 
 Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le
@@ -1305,7 +1304,7 @@ Contenu modifié
 98-75
 98-75
 
-20
+154.21
 Décision
 21.10.1998
 21.10.1998
@@ -1352,7 +1351,7 @@ Décision
 23.10.2002
 27.11.2002
 
-154.21
+20
 Entrée en
 vigueur
 01.01.1999
@@ -1777,10 +1776,10 @@ introduit
 05-120
 05-120
 
-22
+154.21
 Décision
 
-154.21
+22
 
 19.10.2005
 26.10.2005
@@ -1912,11 +1911,11 @@ Art. 24 al. 1,
 Tableau, "5 à 8" /
 "Points"
 Art. 24 al. 1,
-Tableau, "9 à 16" /
-"Points"
+Tableau, "9 à
+16" / "Points"
 Art. 24 al. 1,
-Tableau, "17 à 24"
-/ "Points"
+Tableau, "17 à
+24" / "Points"
 
 introduit
 Contenu modifié
@@ -2076,14 +2075,14 @@ Modification
 Référence ROB
 
 Art. 24 al. 1,
-Tableau, "25 à 40"
-/ "Points"
+Tableau, "25 à
+40" / "Points"
 Art. 24 al. 1,
-Tableau, "41 à 56"
-/ "Points"
+Tableau, "41 à
+56" / "Points"
 Art. 24 al. 1,
-Tableau, "57 à 92"
-/ "Points"
+Tableau, "57 à
+92" / "Points"
 Art. 24 al. 1,
 Tableau, "93 à
 128" / "Points"
@@ -2113,14 +2112,14 @@ Art. 25 al. 1,
 Tableau, "5 à 8" /
 "Points"
 Art. 25 al. 1,
-Tableau, "9 à 16" /
-"Points"
+Tableau, "9 à
+16" / "Points"
 Art. 25 al. 1,
-Tableau, "17 à 24"
-/ "Points"
+Tableau, "17 à
+24" / "Points"
 Art. 25 al. 1,
-Tableau, "25 à 40"
-/ "Points"
+Tableau, "25 à
+40" / "Points"
 
 modifié
 
@@ -2183,11 +2182,11 @@ modifié
 modifié
 
 09-57
-
-24
-Décision
 
 154.21
+Décision
+
+24
 
 27.05.2009
 
@@ -2272,11 +2271,11 @@ Modification
 Référence ROB
 
 Art. 25 al. 1,
-Tableau, "41 à 56"
-/ "Points"
+Tableau, "41 à
+56" / "Points"
 Art. 25 al. 1,
-Tableau, "57 à 92"
-/ "Points"
+Tableau, "57 à
+92" / "Points"
 Art. 25 al. 1,
 Tableau, "93 à
 128" / "Points"
@@ -2627,7 +2626,7 @@ Contenu modifié
 14-29
 14-52
 
-26
+154.21
 Décision
 21.05.2014
 03.09.2014
@@ -2650,8 +2649,9 @@ Décision
 04.11.2015
 04.11.2015
 11.11.2015
+10.02.2016
 
-154.21
+26
 Entrée en
 vigueur
 01.08.2014
@@ -2664,6 +2664,7 @@ vigueur
 01.02.2015
 01.02.2015
 01.01.2016
+01.01.2016
 01.03.2016
 01.01.2016
 01.01.2016
@@ -2674,7 +2675,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
+01.04.2016
 
 Elément
 
@@ -2703,7 +2704,9 @@ Annexe 08
 Annexe 02B
 Annexe 03
 Annexe 08
+Annexe 05B
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2747,6 +2750,7 @@ Contenu modifié
 15-91
 15-91
 15-95
+16-016
 
 27
 
@@ -2828,20 +2832,20 @@ Art. 24 al. 1,
 Tableau, "5 à 8" /
 "Points"
 Art. 24 al. 1,
-Tableau, "9 à 16" /
-"Points"
+Tableau, "9 à
+16" / "Points"
 Art. 24 al. 1,
-Tableau, "17 à 24"
-/ "Points"
+Tableau, "17 à
+24" / "Points"
 Art. 24 al. 1,
-Tableau, "25 à 40"
-/ "Points"
+Tableau, "25 à
+40" / "Points"
 Art. 24 al. 1,
-Tableau, "41 à 56"
-/ "Points"
+Tableau, "41 à
+56" / "Points"
 Art. 24 al. 1,
-Tableau, "57 à 92"
-/ "Points"
+Tableau, "57 à
+92" / "Points"
 Art. 24 al. 1,
 Tableau, "93 à
 128" / "Points"
@@ -2942,9 +2946,9 @@ modifié
 
 09-57
 
-28
-
 154.21
+
+28
 
 Elément
 
@@ -2989,20 +2993,20 @@ Art. 25 al. 1,
 Tableau, "5 à 8" /
 "Points"
 Art. 25 al. 1,
-Tableau, "9 à 16" /
-"Points"
+Tableau, "9 à
+16" / "Points"
 Art. 25 al. 1,
-Tableau, "17 à 24"
-/ "Points"
+Tableau, "17 à
+24" / "Points"
 Art. 25 al. 1,
-Tableau, "25 à 40"
-/ "Points"
+Tableau, "25 à
+40" / "Points"
 Art. 25 al. 1,
-Tableau, "41 à 56"
-/ "Points"
+Tableau, "41 à
+56" / "Points"
 Art. 25 al. 1,
-Tableau, "57 à 92"
-/ "Points"
+Tableau, "57 à
+92" / "Points"
 Art. 25 al. 1,
 Tableau, "93 à
 128" / "Points"
@@ -3351,9 +3355,9 @@ Contenu modifié
 98-2
 98-75
 
-30
-
 154.21
+
+30
 
 Elément
 
@@ -3829,9 +3833,9 @@ Contenu modifié
 09-127
 10-68
 
-32
-
 154.21
+
+32
 
 Elément
 
@@ -3876,7 +3880,7 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
-Annexe 05C
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -3921,11 +3925,11 @@ Annexe 05C
 11.01.2012
 19.02.2014
 03.12.2014
+10.02.2016
 26.02.1997
 17.09.2003
 23.03.2005
 17.10.2007
-29.04.2009
 
 Entrée en
 vigueur
@@ -3968,16 +3972,17 @@ vigueur
 01.04.2012
 01.05.2014
 01.02.2015
+01.04.2016
 01.05.1997
 01.01.2004
 01.06.2005
 01.01.2008
-01.07.2009
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4021,7 +4026,6 @@ Titre modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
 11-129
 11-134
@@ -4062,11 +4066,11 @@ Contenu modifié
 12-15
 14-29
 15-4
+16-016
 97-28
 03-88
 05-25
 07-108
-09-49
 
 33
 
@@ -4079,6 +4083,7 @@ Décision
 Annexe 05C
 Annexe 05C
 Annexe 05C
+Annexe 05C
 Annexe 06
 Annexe 06
 Annexe 06
@@ -4102,7 +4107,6 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4121,6 +4125,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+29.04.2009
 23.12.2009
 27.10.2010
 03.12.2014
@@ -4164,10 +4169,10 @@ Annexe 08
 22.09.2010
 24.11.2010
 04.05.2011
-26.10.2011
 
 Entrée en
 vigueur
+01.07.2009
 01.03.2010
 01.01.2011
 01.02.2015
@@ -4211,7 +4216,6 @@ vigueur
 01.01.2011
 01.02.2011
 01.08.2011
-01.01.2012
 
 Modification
 
@@ -4262,6 +4266,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+09-49
 10-10
 10-108
 15-4
@@ -4305,16 +4310,16 @@ Contenu modifié
 10-76
 10-104
 11-44
-11-125
-
-34
 
 154.21
+
+34
 
 Elément
 
 Décision
 
+Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4337,6 +4342,7 @@ Annexe 09
 Annexe 09
 Annexe 10
 
+26.10.2011
 09.11.2011
 25.01.2012
 17.10.2012
@@ -4361,6 +4367,7 @@ Annexe 10
 
 Entrée en
 vigueur
+01.01.2012
 01.01.2012
 01.04.2012
 01.01.2013
@@ -4397,6 +4404,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4409,6 +4417,7 @@ Contenu modifié
 Contenu modifié
 introduit
 
+11-125
 11-134
 12-22
 12-86
@@ -7140,8 +7149,7 @@ Traitement de contrôles de plausibilité, à partir du troisième contrôle par
 
 Annexe 5B: Emoluments de l'Office de la circulation routière et de la
 navigation (OCRN)
-(état au 01.02.2015)
-
+(état au 01.04.2016)
 Les émoluments suivants sont exprimés en francs.
 CHF
 1.
@@ -7177,6 +7185,7 @@ Examens et courses de contrôle pour toutes les catégories
 1.6
 1.6.1
 1.6.2
+1.6.3
 1.7
 1.8
 1.8.1
@@ -7186,9 +7195,9 @@ Examens et courses de contrôle pour toutes les catégories
 1.8.4
 1.8.5
 1.8.6
-1.8.7
 
-Autres examens pratiques de conduite de véhicules ou de bateaux ne figurant pas dans le présent tarif
+Autres examens pratiques de conduite de véhicules ou de bateaux ne
+figurant pas dans le présent tarif
 Examens théoriques de conduite de véhicules et de bateaux
 a Examen en groupe
 b Examen individuel
@@ -7197,6 +7206,8 @@ Examen d'aptitude à la conduite
 Examen d'aptitude psychologique à circuler dans le trafic, effectué auprès
 des collaborateurs et collaboratrices des centres d'expertises et d'examens
 Examen d'aptitude physique à la conduite pour personnes handicapées
+Entretien de conseil préalable à l'examen formel de l'aptitude et des qualifications nécessaires à la conduite (notamment par le biais d'une course de
+contrôle)
 ...
 Expertises de véhicules
 Voitures automobiles légères (expertise complète, expertise partielle)
@@ -7209,8 +7220,6 @@ Machines de travail légères (expertise complète, expertise partielle)
 Machines de travail lourdes (expertise complète, expertise partielle)
 Chariots de travail (industriels et agricoles) jusqu'à 3500 kg de poids total
 (expertise complète, expertise partielle)
-Chariots de travail (industriels et agricoles) de plus de 3500 kg de poids total
-(expertise complète, expertise partielle)
 
 80.– à 400.–
 80.– à 400.–
@@ -7218,7 +7227,8 @@ Chariots de travail (industriels et agricoles) de plus de 3500 kg de poids total
 
 100.– à 300.–
 400.– à 800.–
-selon l'émolument d'examen de la catégorie concernée
+selon l'émolument d'examen de la catégorie
+concernée
 80.– à 400.–
 
 20.– à 100.–
@@ -7227,6 +7237,7 @@ selon l'émolument d'examen de la catégorie concernée
 
 150.– à 750.–
 gratuit
+40.– à 200.–
 
 60.– à 300.–
 120.– à 600.–
@@ -7236,13 +7247,13 @@ gratuit
 120.– à 600.–
 120.– à 600.–
 60.– à 300.–
-120.– à 600.–
 
 2
 
 154.21-A5B
 CHF
 
+1.8.7
 1.8.8
 1.8.9
 1.8.10
@@ -7250,6 +7261,8 @@ CHF
 1.8.12
 1.8.13
 
+Chariots de travail (industriels et agricoles) de plus de 3500 kg de poids total
+(expertise complète, expertise partielle)
 Remorques jusqu'à 3500 kg de poids total, y compris remorques de travail
 (expertise complète, expertise partielle)
 Remorques de plus de 3500 kg de poids total, y compris remorques de
@@ -7296,6 +7309,7 @@ canton
 Désistement tardif ou non présentation à un examen
 1.13.1 Absence sans excuse
 
+120.– à 600.–
 60.– à 300.–
 120.– à 600.–
 120.– à 600.–
@@ -7417,12 +7431,13 @@ gratuit
 120.– à 600.–
 120.– à 600.–
 120.– à 600.–
-300.– à 1500.– par inspecteur ou inspectrice
+300.– à 1500.– par
+inspecteur ou inspectrice
 
 30.– à 150.–
 30.– à 150.–
-60.– à 300.–
-60.– à 300.–
+30.– à 150.–
+30.– à 150.–
 selon l'émolument d'inspection de la catégorie
 concernée
 60.− à 300.−
@@ -7457,7 +7472,8 @@ CHF
 
 Permis pour conducteurs et conductrices de véhicules à moteur, cyclomoteurs, bateaux et permis de moniteurs et monitrices de conduite
 Traitement d'une demande
-a en vue d'obtenir un permis d'élève conducteur ou conductrice ou un permis de conduire (en fonction de la catégorie)
+a en vue d'obtenir un permis d'élève conducteur ou conductrice ou un
+permis de conduire (en fonction de la catégorie)
 b en vue de passer un examen de conduite complet ou partiel pour véhicules à moteur ou bateaux dans le canton de Berne par des candidats et
 candidates issus d'un autre canton
 c et d ...
@@ -7465,8 +7481,9 @@ Etablissement, échange ou prolongation de la durée de validité d'un permis
 d'élève conducteur ou conductrice ou d'un permis de conduire
 Enregistrement, modification ou annulation de catégories, de restrictions, de
 compléments (codes), etc.
-(l'annulation volontaire de catégories est gratuite, hormis lorsque cette annulation est effectuée simultanément avec l'échange d'un ancien permis de
-conduire contre un permis de conduire au format carte de crédit)
+(l'annulation volontaire de catégories est gratuite, hormis lorsque cette
+annulation est effectuée simultanément avec l'échange d'un ancien permis
+de conduire contre un permis de conduire au format carte de crédit)
 Autorisation pour les instructeurs et instructrices d'élèves conducteurs ou
 conductrices de camions
 Etablissement ou prolongation de la durée de validité d'un permis de conduire international ou d'un certificat international pour conduite de bateaux
@@ -7482,14 +7499,14 @@ cyclomoteurs
 Etablissement d'une nouvelle combinaison détenteur ou détentrice, véhicule/bateau, plaques de contrôle ou signes distinctifs/vignette
 Etablissement d'un permis de circulation collectif pour véhicules à moteur,
 remorques ou bateaux
-Changement de la compagnie d'assurance-responsabilité civile, de la description du véhicule, ainsi que l'enregistrement ou l'annulation de conditions
-particulières, de décisions ou d'autorisations, prolongation de la durée de
-validité d'un permis à terme
+Changement de la compagnie d'assurance-responsabilité civile, de la
+description du véhicule, ainsi que l'enregistrement ou l'annulation de conditions particulières, de décisions ou d'autorisations, prolongation de la durée
+de validité d'un permis à terme
 Validation d'un permis annulé
 Echange d'un permis valable
 Etablissement, modification ou prolongation de la durée de validité d'un
-permis pour un véhicule de remplacement ou de l'autorisation générale pour
-un véhicule de remplacement
+permis pour un véhicule de remplacement ou de l'autorisation pour un
+véhicule de remplacement
 (les autorisations pour une durée allant jusqu'à 24 heures sont établies
 gratuitement)
 Etablissement, modification ou prolongation de la durée de validité d'un
@@ -7515,7 +7532,7 @@ Caution nécessaire pour la délivrance de plaques de contrôle à court terme
 20.– à 60.–
 20.– à 60.–
 20.– à 60.–
-40.– à 200.–
+20.– à 100.–
 
 10.– à 50.–
 200.– à 1000.–
@@ -7565,7 +7582,8 @@ g correspondance, visites ou entretiens coûteux (surtaxe)
 h traitement accéléré de demandes déposées hors délai (surtaxe)
 3.3.2 Véhicules et transports spéciaux
 a autorisations jusqu'à 40 tonnes de poids total, longueur jusqu'à 25 mètres,
-largeur jusqu'à 3 mètres, hauteur jusqu'à 4 mètres, porte-à-faux avant jusqu'à 5 mètres, porte-à-faux arrière jusqu'à 7 mètres, jusqu'à trois courses
+largeur jusqu'à 3 mètres, hauteur jusqu'à 4 mètres, porte-à-faux avant
+jusqu'à 5 mètres, porte-à-faux arrière jusqu'à 7 mètres, jusqu'à trois courses
 ou parcours, dont la durée de validité est d'un mois au maximum
 b autorisations similaires à celles figurant sous le point a, avec une durée
 de validité d'un an au maximum
@@ -7573,7 +7591,7 @@ c autorisations similaires à celles figurant sous le point a, avec une durée
 de validité de plusieurs années
 d suppléments pour les autorisations dont les données sont supérieures à
 celles figurant sous le point a:
-aa exception relative au poids, par tranche d'une tonne
+1. exception relative au poids, par tranche d'une tonne
 
 200.– à 1000.–
 100.– à 500.–
@@ -7605,7 +7623,7 @@ aa exception relative au poids, par tranche d'une tonne
 80.– à 400.–
 200.– à 1000.–
 
-2.– à 10.–
+1.– à 5.–
 
 6
 
@@ -7631,13 +7649,14 @@ CHF
 3.4.6
 3.4.7
 
-bb exception relative à la largeur et à la hauteur, par tranche de 25 centimètres
-cc exception relative à la longueur, par tranche de 5 mètres
-dd porte-à-faux avant et/ou arrière
-ee par parcours ou course supplémentaire
-ff prolongation d'un mois de la durée de validité
-e autorisations de longue durée pour les motoneiges, les véhicules de damage des pistes de ski, les véhicules agricoles spéciaux, les véhicules pour
-forains
+2. exception relative à la largeur et à la hauteur, par tranche de 25 centimètres
+3. exception relative à la longueur, par tranche de 5 mètres
+4. porte-à-faux avant et/ou arrière
+5. par parcours ou course supplémentaire
+6. prolongation d'un mois de la durée de validité
+e autorisations de longue durée pour les motoneiges, les véhicules de
+damage des pistes de ski, les véhicules agricoles spéciaux, les véhicules
+pour forains
 f traitement spécial des demandes ayant été présentées trop tard
 Autorisations pour les courses de nuit ou du dimanche
 a autorisations valables jusqu'à un mois et autorisations pour les courses
@@ -7766,10 +7785,11 @@ c d'échanger un permis de conduire étranger sans examen de conduite
 préalable contre un permis de conduire suisse équivalent
 Avertissement selon la LCR, l'OAC ou la LNI
 80.– à 400.–
-Retrait ou interdiction de faire usage du permis d'élève conducteur ou conductrice, du permis de conduire un véhicule à moteur ou un bateau, hormis
+Retrait ou interdiction de faire usage du permis d'élève conducteur ou
+conductrice, du permis de conduire un véhicule à moteur ou un bateau,
 150.– à 750.–
-les retraits préventifs ou les interdictions d'en faire usage dus à une maladie
-physique ou mentale
+hormis les retraits préventifs ou les interdictions d'en faire usage dus à une
+maladie physique ou mentale
 Interdiction de circuler avec des véhicules automobiles qui ne requièrent pas
 de permis de conduire ainsi que pour les voituriers, hormis les interdictions
 60.– à 300.–
@@ -7844,7 +7864,7 @@ b matériel
 5.2
 5.2.1
 
-cfrais de programmation et de production pour des prestations à caractère
+c frais de programmation et de production pour des prestations à caractère
 unique ou périodique
 Renseignements
 Renseignements concernant les détenteurs et détentrices, transmis par
@@ -7880,7 +7900,8 @@ c menace de recouvrement présentée par écrit
 Vente d'imprimés et de matériel
 Frais de port exprès, taxes pour envoi contre remboursement, frais de
 transport
-Frais de déplacement (examens de conduite, expertises de véhicules, inspections et instructions n'ayant pas lieu dans les centres d'expertises et
+Frais de déplacement (examens de conduite, expertises de véhicules,
+inspections et instructions n'ayant pas lieu dans les centres d'expertises et
 d'examens, examens de conduite pour bateaux et inspections de bateaux
 suivant le lieu, inspections des lieux, etc.
 
@@ -7937,7 +7958,8 @@ Coûts de l'exécution par substitution, dus notamment à la mise au sec, au
 transport, à l'entreposage et à l'élimination de bateaux ou à l'élimination
 d'installations se trouvant illicitement sur les places d'amarrage
 Exonération et réduction de l'émolument
-Les organisations permanentes ou temporaires d'utilité publique ou de bienfaisance peuvent être exonérées totalement ou partiellement des émoluments figurant dans la présente annexe.
+Les organisations permanentes ou temporaires d'utilité publique ou de
+bienfaisance peuvent être exonérées totalement ou partiellement des émoluments figurant dans la présente annexe.
 Lorsque commande est passée en grand nombre pour une même prestation, le seuil inférieur appliqué pour la prestation peut être abaissé de 75
 pour cent au plus.
 
