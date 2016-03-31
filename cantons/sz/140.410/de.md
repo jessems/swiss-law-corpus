@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.410"
 title: "Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81791/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/81796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16595"
 format: "pdf-layout"
 ---
@@ -211,11 +211,9 @@ Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn dadurch die
 - a) die Überwachung in geeigneter Weise erkennbar gemacht wird;
 - b) die gespeicherten Personendaten nach spätestens 120 Stunden gelöscht oder innerhalb dieser Frist mit einem Strafantrag bzw. einer Strafanzeige der Polizei übergeben werden.
 
-###### § 22 d) Archivieren und Vernichten
+###### § 22[^6] d) Archivieren und Vernichten
 
-<sup>1</sup> Personendaten, die nicht mehr benötigt werden, sind zu archivieren, zu anonymisieren oder zu vernichten.
-
-<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Aktenübernahme durch das Staatsarchiv, die Benutzung archivierter Bestände und Sperrfristen.
+Personendaten, die von den öffentlichen Organen zur Erfüllung ihrer Aufgaben nicht mehr benötigt werden, sind unter Vorbehalt gesetzlicher Löschungspflichten aufzubewahren, soweit erforderlich zu anonymisieren, zu archivieren oder zu vernichten.
 
 ###### § 23 5. Rechte der betroffenen Person – a) Register
 
@@ -264,15 +262,18 @@ Jede betroffene Person kann:
 
 <sup>2</sup> Für den Datenschutz verantwortlich und für den Erlass von Verfügungen nach Massgabe der Bestimmungen über den Datenschutz zuständig ist das öffentliche Organ, das die betreffenden Personendaten bearbeitet.
 
-###### § 28 2. Beauftragte Person für Öffentlichkeit und Datenschutz – a) Wahl und Stellung
+###### § 28[^7] 2. Beauftragte Person für Öffentlichkeit und Datenschutz – a) Wahl und Stellung
 
-<sup>1</sup> Der Regierungsrat wählt jeweils für eine Amtsdauer eine Person als Beauftragte für Öffentlichkeit und Datenschutz sowie eine Stellvertretung.
+<sup>1</sup> Der Kantonsrat wählt jeweils für eine Amtsdauer eine Person als Beauftragte für Öffentlichkeit und Datenschutz sowie eine Stellvertretung.
 
-<sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz erfüllt ihre Aufgaben unabhängig und selbstständig. Administrativ ist sie einem Departement oder der Staatskanzlei zugeordnet.
+<sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz:
 
-<sup>3</sup> Sie steht unter der Oberaufsicht des Kantonsrates, beantragt ihm die Bewilligung der für die Aufgabenerfüllung erforderlichen finanziellen Mittel und verfügt darüber.
+- a) steht unter der Oberaufsicht des Kantonsrates;
+- b) beantragt dem Kantonsrat die Bewilligung der für die Aufgabenerfüllung erforderlichen finanziellen Mittel und verfügt darüber;
+- c) erfüllt ihre Aufgaben unabhängig und selbstständig;
+- d) ist administrativ einem Departement oder der Staatskanzlei zugeordnet.
 
-<sup>4</sup> Der Regierungsrat ist unter Wahrung der Rechte des Kantonsrates gemäss Abs. 3 ermächtigt, die Aufgaben der beauftragten Person für Öffentlichkeit und Datenschutz einer geeigneten Person bzw. Stelle eines andern Kantons zu übertragen oder mit andern Kantonen ein gemeinsames Organ für diese Aufgaben einzurichten.
+<sup>3</sup> Der Regierungsrat ist unter Wahrung der Rechte des Kantonsrates ermächtigt, die Aufgaben der beauftragten Person für Öffentlichkeit und Datenschutz einer geeigneten Person bzw. Stelle eines anderen Kantons zu übertragen oder mit anderen Kantonen ein gemeinsames Organ für diese Aufgaben einzurichten.
 
 ###### § 29 b) Aufgaben
 
@@ -291,7 +292,7 @@ Die beauftragte Person für Öffentlichkeit und Datenschutz ist kantonales Kontr
 - d) mit den Kontrollorganen der andern Kantone, des Bundes und des Auslandes zusammenarbeitet;
 - e) dem Kantonsrat sowie den Bezirken und Gemeinden gegenüber Rechenschaft über ihre Tätigkeit ablegt und sie sowie die Öffentlichkeit periodisch über wichtige Feststellungen und Beurteilungen informiert.
 
-###### § 30[^6] c) Befugnisse
+###### § 30[^8] c) Befugnisse
 
 <sup>1</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz wird von Amtes wegen oder auf Anzeige hin tätig.
 
@@ -323,7 +324,7 @@ Ansprüche nach diesem Gesetz können mündlich oder schriftlich beim zuständig
 
 <sup>3</sup> Kommt eine Schlichtung zu Stande, ist das Gesuch erledigt. Wird keine Schlichtung erzielt, gibt die beauftragte Person für Öffentlichkeit und Datenschutz eine schriftliche Empfehlung ab.
 
-###### § 35[^7] d) Verfügung und Rechtsmittel
+###### § 35[^9] d) Verfügung und Rechtsmittel
 
 <sup>1</sup> Verlangt die gesuchstellende Person weder die Durchführung des Schlichtungsverfahrens noch den Erlass einer anfechtbaren Verfügung, gilt das Gesuch mit der Stellungnahme gemäss § 33 als erledigt.
 
@@ -331,15 +332,15 @@ Ansprüche nach diesem Gesetz können mündlich oder schriftlich beim zuständig
 
 <sup>3</sup> Gegen die Verfügung sind die Rechtsmittel nach Massgabe des Verwaltungsrechtspflegegesetzes zulässig.
 
-###### § 36[^8] 4. Anwendbares Verfahrensrecht
+###### § 36[^10] 4. Anwendbares Verfahrensrecht
 
 <sup>1</sup> Das Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und Datenschutz ist formlos.
 
-<sup>2</sup> Im Übrigen richten sich Verfahren und Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.[^9]
+<sup>2</sup> Im Übrigen richten sich Verfahren und Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.[^11]
 
 ###### § 37 5. Gebühren und Entgelte
 
-<sup>1</sup> Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^10] erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
+<sup>1</sup> Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^12] erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
 
 <sup>2</sup> Keine Gebühr wird erhoben:
 
@@ -366,19 +367,19 @@ Die Bestimmungen über das Öffentlichkeitsprinzip, namentlich §§ 5 – 7, sin
 
 ###### § 40 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992[^11] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992[^13] aufgehoben.
 
 ###### § 41 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^12]
+- a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^14]
 
 § 14 Die Einwohnerkontrolle darf Dritten Personendaten nach Massgabe von § 12 des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz bekannt geben.
 
 Abs. 2 und 3 werden aufgehoben.
 
-- b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987[^13]
+- b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987[^15]
 
 § 1 Abs. 1
 
@@ -410,7 +411,7 @@ Für rechtsetzende Erlasse ist die Veröffentlichung im Amtsblatt rechtswirksam 
 
 Abschnittstitel B und § 8 werden aufgehoben
 
-- c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^14]
+- c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^16]
 
 § 14 Abs. 3 (neu)
 
@@ -421,7 +422,7 @@ Anhang: Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 Rechts- und Justizkommission (erster Spiegelstrich)
 
 - − Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz
-- d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März 2000[^15]
+- d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März 2000[^17]
 
 § 4 Abs. 1 und 5
 
@@ -429,28 +430,30 @@ Rechts- und Justizkommission (erster Spiegelstrich)
 
 <sup>5</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz, soweit das Bundesrecht oder Spezialerlasse nichts anderes bestimmen.
 
-###### § 42[^16] Referendum, Publikation, Inkrafttreten
+###### § 42[^18] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^17]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^19]
 
-[^1]: GS 21-153 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 21-153 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Oktober 2015 (GO-KR, GS 24-48a) und vom 18. November 2015 (ArchG, GS 24-57a).
 [^2]: Angenommen an der Volksabstimmung vom 24. Februar 2008 mit 24 781 Ja gegen 9011 Nein.
 [^3]: SRSZ 210.100.
 [^4]: SRSZ 451.100.
 [^5]: Abs. 2 in der Fassung vom 17. Dezember 2008.
-[^6]: Abs. 3 in der Fassung vom 17. Dezember 2013.
-[^7]: Abs. 3 in der Fassung vom 17. Dezember 2013.
-[^8]: Abs. 2 in der Fassung vom 17. Dezember 2013.
-[^9]: SRSZ 234.110.
-[^10]: SRSZ 173.111.
-[^11]: SRSZ 140.410; GS 18-215.
-[^12]: SRSZ 111.110; GS 17-659.
-[^13]: SRSZ 140.200; GS 17-681.
-[^14]: SRSZ 142.110; GS 16-841.
-[^15]: SRSZ 520.110; GS 19-572.
-[^16]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^17]: Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^6]: Fassung vom 18. November 2015.
+[^7]: Fassung vom 21. Oktober 2015.
+[^8]: Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^9]: Abs. 3 in der Fassung vom 17. Dezember 2013.
+[^10]: Abs. 2 in der Fassung vom 17. Dezember 2013.
+[^11]: SRSZ 234.110.
+[^12]: SRSZ 173.111.
+[^13]: SRSZ 140.410; GS 18-215.
+[^14]: SRSZ 111.110; GS 17-659.
+[^15]: SRSZ 140.200; GS 17-681.
+[^16]: SRSZ 142.110; GS 16-841.
+[^17]: SRSZ 520.110; GS 19-572.
+[^18]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^19]: Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 21. Oktober 2015 am 1. April 2016 (Abl 2016 434) und vom 18. November 2015 am 1. April 2016 (Abl 2016 563) in Kraft getreten.
