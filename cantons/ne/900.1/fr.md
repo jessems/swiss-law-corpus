@@ -1,385 +1,159 @@
 ---
 jurisdiction: "NE"
 number: "900.1"
-title: "Loi sur la promotion de l'économie cantonale"
+title: "Loi sur l'appui au développement économique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62831/fr"
+version: "2016-04-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/900.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11921"
-format: "pdf"
+format: "portal-html"
 ---
 
-900.1
-10
-octobre
-1978
+29 septembre 2015
 
-Loi
-sur la promotion de l'économie cantonale
+Loi sur l'appui au développement économique (LADE)
 
-Etat au
-er
-1 août 2013
+[^1]
+
+Etat au 1<sup>er</sup> avril 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat,
-décrète:
-
-But
-
-Article premier 1L'Etat veille au maintien de l'activité économique du canton
-et à son développement.
-2
-
-A cet effet, il prend les mesures prévues par la présente loi et collabore avec
-les communes ainsi qu'avec les milieux intéressés.
-3
-
-Il a pour principal objectif le maintien et la création d'emplois par
-l'encouragement de la diversification et de l'innovation.
-4
-
-Il tient compte des intérêts régionaux ainsi que des impératifs d'un
-aménagement rationnel du territoire.
-5
-
-Il prend les mesures nécessaires à l'exécution des lois fédérales entrant dans
-le cadre défini par la présente loi.
-Mesures pouvant
-bénéficier du
-soutien de l'Etat
-
-Art. 2 Peuvent être soutenues les mesures de l'économie privée ou de
-l'économie mixte visant, dans les limites d'une saine gestion:
-a) à maintenir et à développer des activités importantes pour le canton, une
-région ou une commune, en encourageant les efforts de diversification et
-d'innovation;
-b) à implanter des entreprises nouvelles dans les domaines industriel,
-commercial ou des services;
-c) à rechercher de nouveaux marchés.
-
-Projets favorisant
-l'emploi et
-l'équilibre régional
-
-Art. 2a1) 1L'Etat peut octroyer des contributions financières pour soutenir des
-projets favorisant l’équilibre économique régional, la création de nouvelles
-places de travail ou le maintien à long terme d'emplois, à condition que les
-projets d'investissement aient un caractère novateur ou de diversification, de
-haute valeur ajoutée et qu'ils utilisent du personnel qualifié.
-2
-
-Le soutien financier peut être accordé aussi bien à des projets d'entreprises
-existantes qu'à de nouvelles implantations.
-Recyclage
-
-Art. 3 L'Etat peut, en outre, encourager la reconversion et la réintégration
-dans le circuit économique des personnes qui perdent leur emploi ou sont
-menacées de le perdre à la suite de réformes de structures, de fermeture ou
-de fusions d'entreprises.
-RLN VII 110
-1)
-o
-Introduit par L du 22 juin 1998 (FO 998 N 49)
-
-1
-
-900.1
-Aide financière
-
-Art. 42) L'Etat peut accorder les aides financières suivantes:
-a) cautionnement de crédits bancaires, en principe limités au remboursement
-de la perte;
-b) prise en charge partielle d'intérêts dus à une banque;
-c) à titre exceptionnel, octroi de prêts au besoin à des conditions
-préférentielles, lorsque des crédits sont refusés en raison d'un resserrement
-exceptionnel du marché monétaire et financier ou pour des motifs ne tenant
-pas suffisamment compte de l'intérêt du projet dans le cadre des buts de la
-présente loi;
-d) contribution au recyclage, à la création d'emplois et participation aux frais
-d'études visant à la création d'emplois.
-2
-
-Dans les cas visés à l'article 2a, le soutien de l'Etat peut revêtir la forme de
-prestations à fonds perdus. Le montant des contributions financières est fixé
-en fonction de l'importance du projet pour l'économie cantonale.
-Mesures relatives Art. 53) 1L'Etat peut acquérir la propriété de terrains ou se faire octroyer
-aux terrains et aux d'autres droits sur ceux-ci et prendre en charge totalement ou partiellement
-immeubles à
-usage industriel ou l'équipement de terrains.
-commercial
-2
-
-Des transferts de terrains ou de droits sur ceux-ci peuvent avoir lieu, au
-besoin, à un prix de faveur.
-3
-
-Toutes précautions utiles seront prises, en particulier sous forme d'inscription
-au registre foncier, pour garantir la restitution du terrain à l'Etat ou l'extinction
-du droit en cas d'affectation contraire au but assigné ou d'impossibilité
-d'atteindre ce dernier. Dans les mêmes conditions, les avantages pécuniaires
-devront être restitués.
-4
-
-L'Etat peut également aider financièrement les communes à acquérir la
-propriété de terrains ou à se faire octroyer d'autres droits sur ceux-ci et à
-prendre en charge l'équipement de terrains.
-5
 
-Il peut subordonner ses interventions à une participation des communes.
+vu l'article 5, alinéa 1, lettre *f*, de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^2];
 
-6
+sur la proposition du Conseil d'Etat, du 26 mai 2015,
 
-Dans les mêmes conditions, il peut exceptionnellement acquérir ou aider
-financièrement les communes à acquérir des bâtiments à usage industriel ou
-commercial.
-Allègements
-fiscaux
-
-Art. 6 Dans les limites de la législation fiscale, l'Etat peut accorder des
-allégements aux entreprises faisant des efforts de recherches et
-d'investissements conformes aux buts de la présente loi.
-
-Centre de
-formation CIM
-
-Art. 6a4) L'Etat peut participer aux démarches tendant à créer, avec la
-Confédération et d'autres cantons, un centre de formation CIM (production
-intégrée par ordinateur) et conclure un accord dans ce but.
-
-2)
-3)
-4)
-
-2
-
-o
-
-Teneur selon L du 19 octobre 1982 et L du 22 juin 1998 (FO 1998 N 49)
-Teneur selon L du 19 octobre 1982
-Introduit par L du 10 octobre 1990 (RLN XV 307)
-
-900.1
-Structure interface
-
-Art. 6b5) Pour favoriser l'exploitation d'inventions et de moyens techniques
-nouveaux, l'Etat participe notamment à la création et au financement de la
-Fondation pour le soutien à la recherche appliquée (FSRA).
-
-Soutien à d'autres
-institutions
-
-Art. 6c6) 1L'Etat peut accorder des subventions ou d'autres aides à des
-organismes qui concourent aux buts de la présente loi notamment dans les
-domaines suivants:
-–
-–
-–
-–
-–
-2
-
-capital-risque, capital de proximité;
-transfert de technologies;
-sous-traitance et innovation;
-accompagnement à la gestion;
-consultance.
-
-L'Etat participe aux programmes
-développement de l'économie.
-
-fédéraux
-
-d'encouragement
-
-au
-
-3
-
-L'Etat peut soutenir l'office neuchâtelois de cautionnement mutuel pour
-artisans et commerçants, notamment en participant à son capital, en lui
-accordant des arrière-cautions et en prenant à sa charge une partie des frais
-administratifs.
-Rapport du
-Conseil d'Etat
-
-Art. 77) Au moins une fois dans le courant de chaque législature, le Conseil
-d'Etat présente au Grand Conseil un rapport sur l'exécution de la loi, l'analyse
-des principales branches d'activité du canton et sur le programme qu'il se
-propose de mettre en oeuvre, dans le cadre de la loi, en vue de promouvoir
-l'économie neuchâteloise.
-
-Statistiques
-1. en général
-
-Art. 7a8) Un recueil de statistiques est publié chaque année. Il comprend
-notamment des informations sur l'évolution démographique et économique du
-canton.
-
-2. locaux
-industriels ou
-commerciaux
-vacants
-
-Art. 7b9) 1L'Etat établit chaque année, en collaboration avec les communes et
-avec les personnes physiques ou morales qui gèrent des surfaces
-immobilières destinées à des activités économiques, une statistique des
-locaux vacants.
-2
-
-Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il peut
-notamment obliger les propriétaires et les gérants d'immeubles, ainsi que
-toutes autres personnes physiques ou morales susceptibles de fournir des
-informations utiles, à renseigner l'autorité sur les caractéristiques des objets
-vacants.
-Commission
-consultative
-
-Art. 810) 1Il est institué auprès du Conseil d'Etat une commission consultative
-nommée par lui au début de chaque législature. Elle est présidée par le chef
-du Département de l'économie et de l'action sociale. Pour le surplus, elle se
-constitue elle-même et organise librement ses travaux.
-5)
-
-Introduit par L du 10 octobre 1990 (RLN XV 307)
-o
-Introduit par L du 22 juin 1998 (FO 1998 N 49)
-7)
-o
-Teneur selon L du 22 juin 1998 (FO 1998 N 49)
-8)
-o
-Introduit par L du 22 juin 1998 (FO 1998 N 49)
-9)
-o
-Introduit par L du 22 juin 1998 (FO 1998 N 49)
-10)
-La désignation du département a été adaptée en application de l'article 2 de la L portant
-modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-er
-25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
-6)
-
-3
-
-900.1
-2
-
-Elle formule son préavis sur les questions que le Conseil d'Etat lui soumet.
-Elle saisit le Conseil d'Etat des propositions qu'elle élabore de sa propre
-initiative. Elle s'efforce de coordonner les travaux des différentes institutions
-économiques du canton.
-Fonds de
-promotion de
-l'économie
-
-Art. 911) 1Afin de permettre la réalisation des buts définis par la présente loi et
-la participation du canton à des mesures fédérales allant dans le même sens, il
-est créé un fonds de promotion de l'économie neuchâteloise auquel sont
-affectés l'avoir du fonds cantonal de lutte contre le chômage créé par arrêté du
-7 avril 1924 et l'avoir du fonds de réserve créé par la loi sur l'office
-économique, du 19 mai 194312).
-2
-
-Ce fonds est alimenté:
-
-a) par les intérêts de ses capitaux;
-b) par un versement porté chaque année au budget de l'Etat et pouvant
-dépasser le cas échéant le montant prévu à l'article 39 de la Constitution
-cantonale;
-c) par les sommes remboursées en vertu des dispositions fédérales et
-cantonales applicables en la matière.
-3
-
-Il peut également être mis à contribution pour appuyer la réalisation
-d'infrastructures touristiques, ainsi que toute autre action servant à la
-promotion du tourisme.
-Procédure
-
-Art. 1013) 1Les demandes d'aides financières et d'allégements fiscaux sont
-adressées au département désigné par le Conseil d'Etat.
-2
-
-La présente loi ne confère aucun droit à l'obtention d'une aide ou d'un
-allégement.
-Attributions du
-Conseil d'Etat
-
-Art. 11 Le Conseil d'Etat prend les décisions relevant de l'application de la
-présente loi.
-
-Obligation de
-renseigner
-
-Art. 12 Le requérant est tenu de fournir tout renseignement. Il permettra aux
-autorités qui le demandent de prendre connaissance des livres et de tout autre
-document utile.
-
-Infraction à
-l'obligation de
-renseigner et
-renseignements
-fallacieux
-
-Art. 13 1En cas d'infraction à l'obligation de renseigner, de même que si les
-autorités sont induites en erreur par des renseignements fallacieux ou par la
-dissimulation de faits, ou encore lorsqu'il y a tentative de les induire en erreur,
-l'aide sera refusée et la restitution des prestations déjà fournies sera exigée.
-2
-
-S'ils sont fautifs, les requérants ou les autres intéressés pourront être exclus
-de toute aide prévue par la présente loi.
-Remboursement
-des aides
-financières
-
-Art. 14 L'Etat peut exiger le remboursement des aides financières si les
-circonstances le justifient et le permettent.
-
-11)
-
-Teneur selon L du 3 février 1981 avec effet au 12 août 1981 (RLN VIII 26) et L du 22 mai
-o
-er
-1996 (FO 1996 N 39) avec effet au 1 janvier 1996
-12)
-RLN I 789
-13)
-o
-Teneur selon L du 22 juin 1998 (FO 1998 N 49)
-
-4
-
-900.1
-Abrogation de la
-loi du 17
-décembre 1974
-
-Art. 15 La loi du 17 décembre 197414), instituant une commission consultative
-pour les questions d'ordre économique est abrogée.
-
-Exécution
-
-Art. 16 Le Conseil d'Etat arrête les dispositions d'exécution.
-
-Référendum et
-entrée en vigueur
-
-Art. 17
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et fixe la date de son
-entrée en vigueur.
-
-Loi promulguée par le Conseil d'Etat le 1er décembre 1978.
-
-14)
-
-RLN V 868
-
-5
+décrète :
+
+# Chapitre premier Buts, objectifs et organisation
+
+###### Article premier Buts
+
+<sup>1</sup> La présente loi a pour but de favoriser le développement économique durable du canton en renforçant la diversité de son tissu économique et en stimulant la création de richesses et d'emplois, ainsi que l'innovation.
+
+<sup>2</sup> Elle permet également d'aider des entreprises en cas de circonstances exceptionnelles.
+
+###### Art. 2 Objectifs principaux et axes stratégiques
+
+<sup>1</sup> Les objectifs principaux de la loi sont de favoriser l'innovation, d'améliorer les conditions-cadres offertes aux entreprises et à leurs collaborateurs, de faciliter les échanges entre l'Etat et les entreprises, de promouvoir le canton comme site d'investissements et d'implantation, de favoriser la circulation des richesses, de créer des zones d'activité économique.
+
+<sup>2</sup> Ils se déclinent sur quatre axes stratégiques:
+
+- a) l'appui aux entreprises liées à l'innovation;
+- b) l'intégration des entreprises au sein du tissu économique;
+- c) la promotion de la place économique neuchâteloise et de son image;
+- d) la prospection et l'implantation d'entreprises.
+
+###### Art. 3 Principes
+
+<sup>1</sup> Dans son action, l'Etat porte une attention particulière à la prise en compte des principes du développement durable.
+
+<sup>2</sup> Il veille à préserver la capacité des générations futures à satisfaire à leurs propres besoins, notamment au plan environnemental.
+
+<sup>3</sup> Il privilégie un renforcement du tissu économique, en veillant à ne pas créer de distorsion de concurrence.
+
+<sup>4</sup> Il contribue au maintien et à la création d'emplois, dans le respect des conditions de travail et de rémunération usuelles.
+
+###### Art. 4 Organisation
+
+<sup>1</sup> Le Conseil d'Etat est l'autorité en charge de l'exécution de la loi.
+
+<sup>2</sup> Il désigne le département et le service chargés de sa mise en œuvre et peut déléguer certaines de ses compétences.
+
+<sup>3</sup> Il organise la coordination transversale de l'action des collectivités en faveur du développement économique.
+
+<sup>4</sup> Le Conseil d'Etat peut créer des commissions consultatives en fonction des besoins.
+
+# chapitre 2 Moyens pour réaliser les buts et objectifs principaux
+
+###### Art. 5 Facilitation
+
+<sup>1</sup> L'Etat informe, conseille et appuie les entreprises en fonction de leurs besoins.
+
+<sup>2</sup> Il facilite l'accès à ses services et fournit toutes informations utiles aux entreprises.
+
+<sup>3</sup> Il favorise la mise en relation d'acteurs économiques.
+
+<sup>4</sup> Il facilite le développement de conditions-cadres favorables à l'investissement, à l'implantation d'entreprises et de personnes, ainsi qu'au recrutement de compétences.
+
+###### Art. 6 Collaboration et partenariats
+
+<sup>1</sup> Pour contribuer à la réalisation des buts et objectifs de la présente loi, l'Etat peut collaborer, si nécessaire en concluant des conventions, à l'échelle internationale, nationale, intercantonale avec les collectivités publiques, les milieux économiques intéressés et les entreprises. L'Etat peut notamment établir des partenariats avec les acteurs économiques.
+
+<sup>2</sup> Il peut aussi agir par des entités auxquelles il délègue certaines tâches moyennant la conclusion d'un contrat de prestations.
+
+###### Art. 7 Communes
+
+<sup>1</sup> L'Etat collabore étroitement avec les communes dans le but d'optimiser l'effort d'appui au développement économique.
+
+<sup>2</sup> Il peut conclure avec elles des conventions-programmes ou des contrats de prestations.
+
+###### Art. 8 Aides financières
+
+<sup>1</sup> Des subventions sous forme d'aides financières peuvent être allouées.
+
+- a) à des projets innovants dans la phase de création, de développement ou de commercialisation, en lien notamment avec des instituts de recherche;
+- b) à des projets et infrastructures améliorant les conditions-cadres, notamment les incubateurs et les hôtels d'entreprises;
+- c) à des projets susceptibles de développer le tissu économique du canton;
+- d) à des projets liés à la promotion de l'image et à l'attractivité de la place économique neuchâteloise.
+
+<sup>2</sup> Lorsqu'un intérêt majeur le justifie, des subventions ponctuelles, sous forme d'aides financières, peuvent être allouées à des entreprises soumises à des circonstances exceptionnelles, notamment en cas de revers conjoncturels.
+
+<sup>3</sup> Les subventions peuvent être attribuées notamment sous forme de prestations pécuniaires à fonds perdus, de prêts sans intérêts ou à taux d'intérêt réduit et de cautionnement.
+
+<sup>4</sup> Elles sont allouées par voie de décision ou font l'objet de contrats de prestations.
+
+<sup>5</sup> La présente loi ne confère aucun droit à l'octroi d'une subvention.
+
+<sup>6</sup> Le Conseil d'Etat arrête les conditions d'octroi des aides, notamment en prenant en compte les aspects sociaux et environnementaux.
+
+###### Art. 9 Politique immobilière et foncière
+
+<sup>1</sup> L'Etat crée, en collaboration avec les communes, des pôles de développement économique propres à favoriser des effets d'entraînement à travers des réseaux de compétences; il s'assure que les zones d'activité économique répondent aux critères du développement durable, en particulier les pôles de développement économique.
+
+<sup>2</sup> Il favorise la réhabilitation et la valorisation d'immeubles ou bien-fonds dans des friches industrielles ou des zones d'activité économique.
+
+<sup>3</sup> La réalisation de la politique foncière et immobilière peut se faire par toute opération immobilière ou foncière, y compris par le financement d'équipements de terrains.
+
+###### Art. 10 Promotion de l'image
+
+<sup>1</sup> L'Etat développe et promeut une image d'excellence de la qualité du tissu économique cantonal destiné à valoriser la place économique neuchâteloise et à renforcer son attractivité.
+
+<sup>2</sup> Il peut également soutenir les initiatives portées par d'autres acteurs publics ou privés visant notamment à développer une marque d'excellence.
+
+###### Art. 11 Prospection
+
+<sup>1</sup> L'Etat peut conduire une politique de prospection économique, notamment à l'étranger, en vue d'attirer et d'implanter des entreprises, des investisseurs et des compétences dans le canton.
+
+<sup>2</sup> Il peut prospecter les marchés et les domaines d'activités identifiés, afin d'attirer et d'implanter des entreprises, des investisseurs et des compétences.
+
+# chapitre 3 Dispositions transitoires et finales
+
+###### Art. 12 Dispositions transitoires – 1. Aides
+
+Les aides financières accordées sur la base de la loi sur la promotion de l'économie cantonale, du 10 octobre 1978[^3], restent soumises aux conditions prévues lors de leur octroi.
+
+###### Art. 13 2. Financement
+
+Le fonds de promotion de l'économie créé par la loi sur la promotion de l'économie cantonale, du 10 octobre 1978, sera supprimé au 31 décembre 2017. Le solde de sa fortune bonifiera les comptes 2017 de l'Etat.
+
+###### Art. 14 Abrogation
+
+La loi sur la promotion de l'économie cantonale, du 10 octobre 1978[^4], est abrogée.
+
+###### Art. 15 Référendum, promulgation et exécution
+
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
+
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
+<sup>3</sup> Il fixe la date de son entrée en vigueur.
+
+Loi promulguée par le Conseil d'Etat le 30 novembre 2015.
+
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> avril 2016.
+
+[^1]: FO 2015 No 42
+[^2]: RSN 101
+[^3]: RSN 900.1
+[^4]: RLN VII 110
