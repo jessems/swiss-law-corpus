@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160301-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. März 2016)
+vom 4. April 2007 (Stand am 1. April 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -664,7 +664,6 @@ Anhang 115
 (Art. 3)
 
 Zollerleichterungen je nach Verwendungszweck
-
 15
 
 10
@@ -717,8 +716,9 @@ Sept. 2014 (AS 2014 3125), vom 24. Okt. 2014 (AS 2014 3681), vom 19. Dez. 2014 (
 2015 (AS 2015 363), vom 27. März 2015 (AS 2015 995), vom 23. April 2015 (AS 2015
 1247), vom 26. Mai 2015 (AS 2015 1641), vom 25. Juni 2015 (AS 2015 2257), vom 19.
 Aug. 2015 (AS 2015 2945), vom 24. Sept. 2015 (AS 2015 3757), vom 23. Okt. 2015 (AS
-2015 4247), vom 20. Nov. 2015 (AS 2015 4931), vom 22. Dez. 2015 (AS 2016 35) und
-vom 17. Febr. 2016, in Kraft seit 1. März 2016 (AS 2016 595).
+2015 4247), vom 20. Nov. 2015 (AS 2015 4931), vom 22. Dez. 2015 (AS 2016 35), vom
+17. Febr. 2016 (AS 2016 595) und vom 16. März 2016, in Kraft seit 1. April 2016 (AS
+2016 953).
 
 631.012
 
@@ -1301,10 +1301,10 @@ brutto
 1.50
 frei
 1.50
-5.50
-5.50
-7.50
-5.50
+7.––
+7.––
+8.––
+7.––
 20.—
 20.—
 20.—
@@ -1488,7 +1488,7 @@ brutto
 10.—
 
 10.—
-8.80
+10.––
 —.60
 
 10.—
@@ -1522,7 +1522,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-12.––
+12.60
 10. —
 
 17
@@ -4159,10 +4159,6 @@ zur Verwendung in Spitälern und Kliniken
 
 ––.10
 
-––.10
-
-40.––
-
 zur Verwendung in Spitälern und Kliniken
 
 40.––
@@ -4196,6 +4192,10 @@ Wiedergewinnung von
 Edelmetallen
 
 8.––
+
+––.10
+
+40.––
 
 27.—
 
