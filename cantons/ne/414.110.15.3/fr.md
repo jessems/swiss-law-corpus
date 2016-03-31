@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.3"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64674/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/64675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12438"
 format: "pdf"
 ---
@@ -19,8 +19,9 @@ concernant la filière employé de commerce CFC et
 maturité professionnelle orientation Economie et services,
 type Economie, modèle i (intégré) en école à plein temps
 
-Etat en
-août 2015
+Etat au
+er
+1 avril 2016
 
 La Cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -452,67 +453,58 @@ pratique intégrée
 
 b) partie scolaire:
 
-6
+3
 
 - branche 1
 
 Français
 
-note d'examen et note
-d'école
+note d'examen et note d'école
 
 - branche 2
 
 Allemand ou Italien
 
-note d'examen et note
-d'école
+note d'examen et note d'école
 
 - branche 3
 
 Anglais
 
-note d'examen et note
-d'école
+note d'examen et note d'école
 
 - branche 4
 
 ICA
 
-note d'examen et note
-d'école
+note d'examen et note d'école
 
 - branche 5
 
 E&S1
 
-note
-d'examen
-de
-Finance et comptabilité
-et Economie et droit
+note d'examen de Finance et
+comptabilité et Economie et droit
 
 - branche 6
 
 E&S2
 
-note d'école de Finance
-et
-comptabilité
-et
+note d'école de Finance et
+comptabilité et Economie et droit
 
-414.110.15.3
-Economie et droit
 - branche 7
 
 Travaux de projet
 
-moyenne d'"Approfondir
-et relier" et du TIP
-
-3
+moyenne d'"Approfondir et relier"
+et du TIP
 
 Pour la MP, les branches suivantes sont prises en compte:
+
+6
+
+414.110.15.3
 - Français
 
 note d'examen et note d'école
@@ -602,10 +594,6 @@ Seuls les élèves sous contrat de formation sont admis aux examens.
 
 Tout retrait avant ou pendant la session d'examens est considéré comme un
 échec.
-
-7
-
-414.110.15.3
 3
 
 En cas d'empêchement dû à la maladie ou à un accident, un certificat médical
@@ -619,14 +607,16 @@ Manquements
 
 Art. 37 En cas d'absence injustifiée, d'indiscipline, de manquement grave
 durant l'examen (tels que fraude ou tentative de fraude), les candidats sont
+7
+
+414.110.15.3
 exclus de la procédure de qualification. Le renvoi est considéré comme un
 échec. Les candidats ne peuvent se prévaloir d'aucun acquis pour la session
 d'examen en cours et ne peuvent pas consulter leurs épreuves.
-
 Note de CFC et
 MP
 
-Art. 38
+Art. 382)
 suit:
 
 1
@@ -640,21 +630,22 @@ Pour le CFC, les branches suivantes sont prises en compte:
 a) partie entreprise:
 - branche 1
 
-Pratique professionnelle – écrit
+Pratique professionnelle –
+écrit
 
 note d'examen
 
 - branche 2
 
-Pratique professionnelle – oral
+Pratique professionnelle –
+oral
 
 note d'examen
 
 - branche 3
 
 Note d'expérience de la
-partie moyenne
-entreprise
+partie moyenne entreprise
 
 arrondie au demi-point ou
 à l'entier pondérée 2 fois
@@ -664,19 +655,18 @@ b) partie scolaire:
 
 Français
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à
+l'entier
+moyenne arrondie au demi ou à
+l'entier
 
 - branche 2
 
 Allemand ou Italien
 
-moyenne arrondie au dixième
-
 - branche 3
 
 Anglais
-
-moyenne arrondie au dixième
 
 - branche 4
 
@@ -688,13 +678,12 @@ moyenne arrondie au dixième
 
 E&S1
 
-moyenne pondérée 2 fois
-arrondie au dixième
-
 - branche 6
 
 E&S2
 
+moyenne arrondie au dixième
+pondérée deux fois
 moyenne arrondie au dixième
 
 - branche 7
@@ -703,32 +692,35 @@ Travaux de projet
 
 moyenne arrondie au dixième
 
+moyenne arrondie au demi ou à
+l'entier
+
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
 Français
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à l'entier
 
 Allemand ou Italien
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à l'entier
 
 Anglais
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à l'entier
 
 Mathématiques
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à l'entier
 
 Finance et comptabilité
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à l'entier
 
 Economie et droit
 
-moyenne arrondie au dixième
+moyenne arrondie au demi ou à l'entier
 
 Histoire et institutions politiques
 
@@ -739,20 +731,25 @@ Technique et environnement
 note d'école
 
 Travail interdisciplinaire
-
-8
-
-note TIB et note du TIP moyenne
-arrondie au dixième
-
-414.110.15.3
 Moyenne générale Art. 39
 du CFC
+
+note du TIB et note du TP moyenne
+arrondie au demi ou à l'entier
 
 Deux moyennes générales sont calculées pour le CFC:
 
 a) pour les branches de la partie entreprise: la branche 3 compte double;
 b) pour les branches de la partie scolaire: la branche 5 compte double.
+2)
+
+8
+
+er
+
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+
+414.110.15.3
 Conditions de
 réussite du CFC
 
@@ -791,8 +788,12 @@ Art. 43 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la
 mention "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
 
-Articulation CFC et Art. 44 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
+Articulation CFC et Art. 44
 MP
+
+1
+
+La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 qu'elle remplisse les conditions requises pour l'obtenir.
 2
 
@@ -819,11 +820,12 @@ moins, seules les nouvelles notes sont prises en compte. Si la note de branche
 a) si la note "Approfondir et relier" est insuffisante, un des trois modules doit
 être refait et noté. Pour le calcul de la note de branche, seule la nouvelle
 note compte;
+b) si la note "Travail autonome" (TIP) est insuffisante, ce module doit être
+refait. Pour le calcul de la note de branche, seule la nouvelle note compte.
+
 9
 
 414.110.15.3
-b) si la note "Travail autonome" (TIP) est insuffisante, ce module doit être
-refait. Pour le calcul de la note de branche, seule la nouvelle note compte.
 4
 
 Pour les élèves qui ne fréquentent plus l'école et/ou la pratique
@@ -883,7 +885,7 @@ Recours
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19792).
+19793).
 
 Entrée en vigueur
 
@@ -893,17 +895,13 @@ Art. 49 1Le présent règlement entre en vigueur dès l'année scolaire 20152016
 En cas de redoublement de la première ou deuxième année, les élèves qui
 ont débuté leur formation lors de la rentrée 2014-2015 seront soumis au
 présent règlement.
-
-2)
-
-10
-
-RSN 152.130
-
-414.110.15.3
 3
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-11
+3)
+
+10
+
+RSN 152.130
