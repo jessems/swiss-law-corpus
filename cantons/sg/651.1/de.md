@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.1"
 title: "Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/651.1/versions/1780/show_as_json"
+version: "2016-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/651.1/versions/2057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16660"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zur eidgenössischen Waldgesetzgebung
 
-vom 29.11.1998 (Stand 23.09.2007)
+vom 29.11.1998 (Stand 01.04.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -163,7 +163,7 @@ als Gesetz:[^5]
 
 ###### Art. 15\* Einschränkungen
 
-<sup>1</sup> Die für den Wald zuständige Stelle des Kantons verfügt unter Vorbehalt der Zuständigkeit der Wildschadenkommission[^17] über die Notwendigkeit von Zäunen.
+<sup>1</sup> Die für den Wald zuständige Stelle des Kantons verfügt über die Notwendigkeit von Zäunen, die im Wald stehen oder die Zugänglichkeit des Waldes für die Allgemeinheit einschränken. Sie holt vorgängig eine Stellungnahme der für die Jagd zuständigen Stelle des Kantons ein.\*
 
 <sup>2</sup> Im Wald sind Reiten und Radfahren abseits von öffentlichen Strassen und Wegen verboten. Die Regierung kann das Verbot durch Verordnung lockern oder auf weitere Freizeitbetätigungen ausdehnen, wenn diese geeignet sind, die Erhaltung des Waldes zu gefährden oder seine Funktionen zu beeinträchtigen.
 
@@ -174,7 +174,7 @@ als Gesetz:[^5]
 
 ###### Art. 16 Ausnahmen vom Fahrverbot
 
-<sup>1</sup> Die Regierung kann durch Verordnung Ausnahmen vom Fahrverbot zulassen:[^18]
+<sup>1</sup> Die Regierung kann durch Verordnung Ausnahmen vom Fahrverbot zulassen:[^17]
 
 - a) für jagdliche Zwecke;
 - b) zur land- und alpwirtschaftlichen Bewirtschaftung;
@@ -209,7 +209,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Regierung bezeichnet die nachteiligen Nutzungen durch Verordnung.
 
-<sup>2</sup> Die für den Wald zuständige Stelle des Kantons kann nachteilige Nutzungen[^19] bewilligen. Die Voraussetzungen der Bewilligung richten sich nach den Voraussetzungen der Rodungsbewilligung.[^20]
+<sup>2</sup> Die für den Wald zuständige Stelle des Kantons kann nachteilige Nutzungen[^18] bewilligen. Die Voraussetzungen der Bewilligung richten sich nach den Voraussetzungen der Rodungsbewilligung.[^19]
 
 <sup>3</sup> In der Bewilligung wird die nachteilige Nutzung sachlich, räumlich und in der Regel zeitlich begrenzt.
 
@@ -237,21 +237,21 @@ als Gesetz:[^5]
 
 ###### Art. 23 Waldreservate
 
-<sup>1</sup> Zur Erhaltung besonders wertvoller Waldgebiete, zum Schutz bedrohter Pflanzen- und Tierarten sowie zur Förderung der naturnahen Waldentwicklung können Waldreservate ausgeschieden werden.[^21]
+<sup>1</sup> Zur Erhaltung besonders wertvoller Waldgebiete, zum Schutz bedrohter Pflanzen- und Tierarten sowie zur Förderung der naturnahen Waldentwicklung können Waldreservate ausgeschieden werden.[^20]
 
-<sup>2</sup> Das für den Wald zuständige Departement[^22] trifft die zum dauernden Schutz des Waldreservats erforderlichen Massnahmen durch Vereinbarung mit dem Waldeigentümer, nötigenfalls durch Verfügung.
+<sup>2</sup> Das für den Wald zuständige Departement[^21] trifft die zum dauernden Schutz des Waldreservats erforderlichen Massnahmen durch Vereinbarung mit dem Waldeigentümer, nötigenfalls durch Verfügung.
 
-<sup>3</sup> Es kann die Schutzmassnahme als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.[^23]
+<sup>3</sup> Es kann die Schutzmassnahme als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.[^22]
 
-###### Art. 24\* Bewirtschaftung[^24]
+###### Art. 24\* Bewirtschaftung[^23]
 
 <sup>1</sup> Die Bewirtschaftung des Waldes ist Sache des Eigentümers.
 
 <sup>2</sup> Die für den Wald zuständige Stelle des Kantons verfügt Pflegeeingriffe, wo es die Schutzfunktion erfordert, und erlässt Weisungen über Begründung und Pflege von Jungwald.
 
-<sup>3</sup> Sie bewilligt Holzschläge[^25]. Keiner Bewilligung bedarf die Zwangsnutzung infolge äusserer Einwirkungen.
+<sup>3</sup> Sie bewilligt Holzschläge[^24]. Keiner Bewilligung bedarf die Zwangsnutzung infolge äusserer Einwirkungen.
 
-###### Art. 25\* Forstliches Vermehrungsgut[^26]
+###### Art. 25\* Forstliches Vermehrungsgut[^25]
 
 <sup>1</sup> Die für den Wald zuständige Stelle des Kantons führt einen Samenerntekataster. Dieser bezeichnet die Waldbestände, die sich zur Samenernte eignen.
 
@@ -261,17 +261,17 @@ als Gesetz:[^5]
 
 ## (3.2.) 2. Verhütung und Behebung von Schäden am Wald
 
-###### Art. 26\* Waldschäden[^27]
+###### Art. 26\* Waldschäden[^26]
 
 <sup>1</sup> Der Waldeigentümer meldet der für den Wald zuständigen Stelle des Kantons Waldschäden, welche die Erhaltung des Waldes gefährden können.
 
-<sup>2</sup> Die für den Wald zuständige Stelle des Kantons ordnet die erforderlichen Massnahmen[^28] an.
+<sup>2</sup> Die für den Wald zuständige Stelle des Kantons ordnet die erforderlichen Massnahmen[^27] an.
 
-<sup>3</sup> Der Waldeigentümer führt die Massnahmen[^29] aus.
+<sup>3</sup> Der Waldeigentümer führt die Massnahmen[^28] aus.
 
 ###### Art. 27\* Wildschäden
 
-<sup>1</sup> Die für den Wald zuständige Stelle des Kantons erhebt periodisch die Wildschadensituation und erarbeitet in Zusammenarbeit mit der für die Jagd zuständigen Stelle des Kantons Konzepte zur Verhütung von Wildschäden.[^30]
+<sup>1</sup> Die für den Wald zuständige Stelle des Kantons erhebt periodisch die Wildschadensituation und erarbeitet in Zusammenarbeit mit der für die Jagd zuständigen Stelle des Kantons Konzepte zur Verhütung von Wildschäden.[^29]
 
 # (4.) IV. Förderungsmassnahmen und Finanzierung
 
@@ -287,7 +287,7 @@ als Gesetz:[^5]
 
 ###### Art. 30\* Kantonsbeiträge a) Ausrichtung 1. Allgemein
 
-<sup>1</sup> Der Kanton leistet im Rahmen der vom Kantonsrat bewilligten Kredite und unter den Voraussetzungen nach Art. 35 des Bundesgesetzes über den Wald vom 4. Oktober 1991[^31] Beiträge an Massnahmen:
+<sup>1</sup> Der Kanton leistet im Rahmen der vom Kantonsrat bewilligten Kredite und unter den Voraussetzungen nach Art. 35 des Bundesgesetzes über den Wald vom 4. Oktober 1991[^30] Beiträge an Massnahmen:
 
 - a) zur Erhaltung und Pflege des Schutzwaldes;
 - b) zur Förderung der Biodiversität, insbesondere von Waldreservaten und ökologischen Ergänzungsflächen im Wald;
@@ -299,7 +299,8 @@ als Gesetz:[^5]
 <sup>3</sup> Er kann im Rahmen der vom Kantonsrat bewilligten Kredite mit Beiträgen unterstützen:
 
 - 1. forstliche Beratungs-, Versuchs- und Fortbildungstätigkeit;
-- 2. befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft für Werbung und Absatzförderung bei aussergewöhnlichem Holzanfall.
+- 2. befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft für Werbung und Absatzförderung bei aussergewöhnlichem Holzanfall;
+- 3.\* Massnahmen zur Verhütung von Wildschaden im Wald.
 
 ###### Art. 30<sup>bis</sup>\* 2. Verbesserungen der Bewirtschaftungsbedingungen
 
@@ -324,7 +325,7 @@ als Gesetz:[^5]
 
 <sup>3</sup> Die Verpflichtung zum Schadenersatz und zum ordnungsgemässen Unterhalt bleiben vorbehalten.
 
-###### Art. 32\* Kosten der Waldregion aufgrund des Leistungsauftrags a) Umfang[^32][^33]
+###### Art. 32\* Kosten der Waldregion aufgrund des Leistungsauftrags a) Umfang[^31][^32]
 
 <sup>1</sup> Die Kosten, die der Waldregion aus der Erfüllung des Leistungsauftrags entstehen, werden gesondert erfasst nach den Aufwendungen für:
 
@@ -332,7 +333,7 @@ als Gesetz:[^5]
 - b) Unterstützungsaufgaben;
 - c) den Waldrat.
 
-###### Art. 33\* b) Kostenbeteiligung[^34]
+###### Art. 33\* b) Kostenbeteiligung[^33]
 
 <sup>1</sup> Die Kosten der Waldregion für:
 
@@ -340,23 +341,23 @@ als Gesetz:[^5]
 - b) Unterstützungsaufgaben tragen die politischen Gemeinden zu 35 Prozent und die Waldeigentümer zu 65 Prozent;
 - c) den Waldrat trägt der Kanton.
 
-###### Art. 34\* c) Kostenschlüssel[^35]
+###### Art. 34\* c) Kostenschlüssel[^34]
 
-<sup>1</sup> Die politischen Gemeinden leisten ihren Kostenanteil nach Waldfläche und Einwohnerzahl[^36]. Waldfläche und Einwohnerzahl werden gleich gewichtet.
+<sup>1</sup> Die politischen Gemeinden leisten ihren Kostenanteil nach Waldfläche und Einwohnerzahl[^35]. Waldfläche und Einwohnerzahl werden gleich gewichtet.
 
 <sup>2</sup> Die Waldeigentümer leisten ihren Kostenanteil nach dem Ertragswert ihres Waldes.
 
-###### Art. 34<sup>bis</sup>\* d) Veranlagung und Bezug der Waldeigentümeranteile[^37]
+###### Art. 34<sup>bis</sup>\* d) Veranlagung und Bezug der Waldeigentümeranteile[^36]
 
 <sup>1</sup> Die politische Gemeinde veranlagt und bezieht für den Kanton die Kostenanteile der Waldeigentümer zusammen mit der Grundsteuer.
 
-###### Art. 34<sup>ter</sup>\* e) Globalkredit 1. Bereitstellung[^38]
+###### Art. 34<sup>ter</sup>\* e) Globalkredit 1. Bereitstellung[^37]
 
 <sup>1</sup> Zur Deckung der Kosten nach Art. 32 dieses Erlasses steht der Waldregion ein Globalkredit zur Verfügung.
 
 <sup>2</sup> Der Kantonsrat beschliesst den Globalkredit mit dem Voranschlag.
 
-###### Art. 34<sup>quater</sup>\* 2. Abweichungen[^39]
+###### Art. 34<sup>quater</sup>\* 2. Abweichungen[^38]
 
 <sup>1</sup> Positive und negative Abweichungen vom Globalkredit werden der Globalkreditrückstellung zugewiesen.
 
@@ -364,7 +365,7 @@ als Gesetz:[^5]
 
 <sup>3</sup> Eine Unterdeckung der Globalkreditrückstellung wird innert dreier Jahre ausgeglichen.
 
-###### Art. 34<sup>quinquies</sup>\* Weitere Kosten der Waldregion[^40]
+###### Art. 34<sup>quinquies</sup>\* Weitere Kosten der Waldregion[^39]
 
 <sup>1</sup> Die Waldregion übernimmt die weiteren Aufgaben nach Art. 4 Abs. 3 dieses Erlasses wenigstens kostendeckend.
 
@@ -372,13 +373,13 @@ als Gesetz:[^5]
 
 <sup>3</sup> Eine Unterdeckung der allgemeinen Rückstellung wird innert dreier Jahre ausgeglichen. Kann sie nicht ausgeglichen werden, decken die politischen Gemeinden und die Waldeigentümer der Waldregion den Fehlbetrag. Die Regierung regelt Kostenteiler und Verfahren durch Verordnung.
 
-###### Art. 35\* Kostentragung durch Dritte[^41]
+###### Art. 35\* Kostentragung durch Dritte[^40]
 
-<sup>1</sup> Für angeordnete forstliche Massnahmen[^42] können die nach Abzug der Bundes- und Kantonsbeiträge verbleibenden Kosten der politischen Gemeinde oder Dritten überbunden werden, wenn sie daraus einen Nutzen ziehen.
+<sup>1</sup> Für angeordnete forstliche Massnahmen[^41] können die nach Abzug der Bundes- und Kantonsbeiträge verbleibenden Kosten der politischen Gemeinde oder Dritten überbunden werden, wenn sie daraus einen Nutzen ziehen.
 
 ###### Art. 36\* Investitionskredite
 
-<sup>1</sup> Die für den Wald zuständige Stelle des Kantons kann für die vom Bund zur Verfügung gestellten Investitionskredite[^43] Sicherheiten verlangen.
+<sup>1</sup> Die für den Wald zuständige Stelle des Kantons kann für die vom Bund zur Verfügung gestellten Investitionskredite[^42] Sicherheiten verlangen.
 
 ###### Art. 37\* Spezialfinanzierung
 
@@ -407,7 +408,7 @@ als Gesetz:[^5]
 
 <sup>3</sup> …
 
-###### Art. 40\* Polizeiliche Befugnisse und Anzeigepflicht[^44]
+###### Art. 40\* Polizeiliche Befugnisse und Anzeigepflicht[^43]
 
 <sup>1</sup> Die für den Wald zuständige Stelle des Kantons hat bei begründetem Verdacht der Widerhandlung gegen die Waldgesetzgebung folgende polizeilichen Befugnisse:
 
@@ -432,17 +433,17 @@ als Gesetz:[^5]
 
 <sup>2</sup> Die Regierung kann im Rahmen des Vollzugs der Waldgesetzgebung Vereinbarungen mit anderen Kantonen und Staaten abschliessen.
 
-###### Art. 42 [^45]
+###### Art. 42 [^44]
 
-###### Art. 43 [^46]
+###### Art. 43 [^45]
 
-###### Art. 44 [^47]
+###### Art. 44 [^46]
 
-###### Art. 45 [^48]
+###### Art. 45 [^47]
 
 ###### Art. 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Forstgesetz vom 1. Dezember 1970[^49] wird aufgehoben.
+<sup>1</sup> Das Forstgesetz vom 1. Dezember 1970[^48] wird aufgehoben.
 
 ###### Art. 47 Übergangsbestimmungen a) nachteilige Nutzungen
 
@@ -485,6 +486,7 @@ nGS 35–9
 | Art. 12 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
 | Art. 13 | geändert | 41–80 | 01.06.2006 | *keine Angabe* |
 | Art. 15 | geändert | 41–80 | 01.06.2006 | *keine Angabe* |
+| Art. 15, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 17 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
 | Art. 18 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
 | Art. 19 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
@@ -497,6 +499,7 @@ nGS 35–9
 | Art. 28 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
 | Art. 29 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
 | Art. 30 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 30, Abs. 3, 3. | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 30<sup>bis</sup> | eingefügt | 41–80 | 01.08.2006 | *keine Angabe* |
 | Art. 30<sup>ter</sup> | eingefügt | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 31 | geändert | 41–80 | 01.08.2006 | *keine Angabe* |
@@ -563,6 +566,8 @@ nGS 35–9
 | 23.09.2007 | *keine Angabe* | Art. 30 | geändert | 43–40 |
 | 23.09.2007 | *keine Angabe* | Art. 30<sup>ter</sup> | eingefügt | 43–40 |
 | 01.08.2008 | *keine Angabe* | Art. 5<sup>ter</sup> | eingefügt | 41–80 |
+| 18.11.2014 | 01.04.2016 | Art. 15, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 30, Abs. 3, 3. | eingefügt | 2015-063 |
 
 [^1]: ABl 1997, 665.
 [^2]: Insbesondere BG über den Wald vom 4. Oktober 1991, SR 921.0, und eidgV über den Wald vom November 1992, SR 921.01.
@@ -580,36 +585,35 @@ nGS 35–9
 [^14]: Art. 29 BauG, sGS 731.1.
 [^15]: Vgl. Art. 14 der eidgV über den Wald vom 30. November 1992, SR 921.01, sowie Art. 22 und 24 des BG über die Raumplanung vom 22. Juni 1979, SR 700.
 [^16]: Art. 58 BauG, sGS 731.1.
-[^17]: Art. 55 JG, sGS 853.1, i.V. m. Art. 52 JV, sGS 853.11.
-[^18]: Vgl. Art. 15 Abs. 2 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 13 der eidgV über den Wald vom 30. November 1992, SR 921.01.
-[^19]: Art. 16 Abs. 2 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
-[^20]: Art. 5 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
-[^21]: Art. 20 Abs. 4 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
-[^22]: Volkswirtschaftsdepartement; Art. 21 lit. b GeschR, sGS 141.3.
-[^23]: Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (SR 210).
-[^24]: In Vollzug ab 1. Januar 2009.
-[^25]: Vgl. Art. 21 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
+[^17]: Vgl. Art. 15 Abs. 2 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 13 der eidgV über den Wald vom 30. November 1992, SR 921.01.
+[^18]: Art. 16 Abs. 2 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
+[^19]: Art. 5 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
+[^20]: Art. 20 Abs. 4 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
+[^21]: Volkswirtschaftsdepartement; Art. 21 lit. b GeschR, sGS 141.3.
+[^22]: Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^23]: In Vollzug ab 1. Januar 2009.
+[^24]: Vgl. Art. 21 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
+[^25]: In Vollzug ab 1. Januar 2009.
 [^26]: In Vollzug ab 1. Januar 2009.
-[^27]: In Vollzug ab 1. Januar 2009.
+[^27]: Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
 [^28]: Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
-[^29]: Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
-[^30]: Vgl. Art. 31 der eidgV über den Wald vom 30. November 1992, SR 921.01.
-[^31]: SR 921.0.
-[^32]: Art. 4 Abs. 2 dieses Erlasses.
+[^29]: Vgl. Art. 31 der eidgV über den Wald vom 30. November 1992, SR 921.01.
+[^30]: SR 921.0.
+[^31]: Art. 4 Abs. 2 dieses Erlasses.
+[^32]: In Vollzug ab 1. Januar 2009.
 [^33]: In Vollzug ab 1. Januar 2009.
 [^34]: In Vollzug ab 1. Januar 2009.
-[^35]: In Vollzug ab 1. Januar 2009.
-[^36]: Die Einwohnerzahl wird nach der ständigen Bevölkerung bemessen; Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über die Durchführung von statistischen Erhebungen des Bundes, SR 431.012.1, Anhang 1.
+[^35]: Die Einwohnerzahl wird nach der ständigen Bevölkerung bemessen; Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über die Durchführung von statistischen Erhebungen des Bundes, SR 431.012.1, Anhang 1.
+[^36]: In Vollzug ab 1. Januar 2009.
 [^37]: In Vollzug ab 1. Januar 2009.
 [^38]: In Vollzug ab 1. Januar 2009.
 [^39]: In Vollzug ab 1. Januar 2009.
 [^40]: In Vollzug ab 1. Januar 2009.
-[^41]: In Vollzug ab 1. Januar 2009.
-[^42]: Insbesondere Art. 19 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 15 ff. der eidgV über den Wald vom 30. November 1992, SR 921.01.
-[^43]: Art. 40 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 60 ff. der eidgV über den Wald vom 30. November 1992, SR 921.01.
-[^44]: In Vollzug ab 1. Januar 2009.
+[^41]: Insbesondere Art. 19 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 15 ff. der eidgV über den Wald vom 30. November 1992, SR 921.01.
+[^42]: Art. 40 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 60 ff. der eidgV über den Wald vom 30. November 1992, SR 921.01.
+[^43]: In Vollzug ab 1. Januar 2009.
+[^44]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^45]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^46]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^47]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^48]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^49]: nGS 30–28 (sGS 651.1).
+[^48]: nGS 30–28 (sGS 651.1).
