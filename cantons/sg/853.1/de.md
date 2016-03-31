@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.1"
 title: "Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.1/versions/1909/show_as_json"
+version: "2016-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.1/versions/2027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15318"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sow
 
 (JG)
 
-vom 17.11.1994 (Stand 01.07.2015)
+vom 17.11.1994 (Stand 01.04.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -31,16 +31,16 @@ als Gesetz:[^3]
 
 ###### Art. 1\* Zweck
 
-<sup>1</sup> Der Staat sorgt für:
+<sup>1</sup> Der Kanton sorgt für:\*
 
 - a) Schutz, Aufbau und Verbesserung der Lebensräume der wildlebenden Säugetiere und Vögel;
 - b) standortgerechte und funktionstüchtige Lebensgemeinschaften;
 - c) Schutz wildlebender Tierarten;
 - d) jagdliche Nutzung der Wildbestände;
 - e) Beschränkung schädigender Einflüsse wildlebender Tiere;
-- f) Aus- und Weiterbildung der Jäger, der Wildhutorgane und der Jagdaufseher.
+- f)\* Aus- und Weiterbildung der Jägerinnen und Jäger sowie der Aufsichtsorgane.
 
-<sup>2</sup> Die politische Gemeinde wirkt mit. Sie bestimmt eine verantwortliche Stelle oder wenigstens eine verantwortliche Person.
+<sup>2</sup> …\*
 
 ###### Art. 2\* Jagdregal a) Kanton und Jagdpacht
 
@@ -242,85 +242,102 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die zuständige Stelle des Kantons entscheidet Streitigkeiten zwischen Hegegemeinschaft und Jagdgesellschaft abschliessend.
 
-# (4.) IV. Regaleinnahmen
+# (4.) IV. Pachtzins\*
 
 ###### Art. 25\* Grundsatz
 
-<sup>1</sup> Einnahmen aus dem Jagdregal fallen dem Kanton zu. Sie decken dessen Aufwendungen nach diesem Erlass, soweit nicht andere Mittel zur Verfügung stehen.
+<sup>1</sup> Die Jagdgesellschaften bezahlen dem Kanton jährlich einen Pachtzins.\*
 
-<sup>2</sup> Pächter bezahlen einen Pachtzins und eine Jagdausweisgebühr, Jagdgäste eine Jagdausweisgebühr und einen Regalzuschlag, angehende Jäger eine Jagdausweisgebühr.
+<sup>2</sup> Grundlage des Pachtzinses bildet der auf alle Reviere bezogene Gesamtpachtzins.\*
 
-<sup>3</sup> Der Regalzuschlag wird nach der Gültigkeitsdauer und dem Preis vergleichbarer Angebote bemessen. Er beträgt höchstens das Vierfache der Jagdausweisgebühr.
+<sup>3</sup> …\*
 
-###### Art. 26\* Pachtzins a) Festsetzung
+###### Art. 26\* Gesamtpachtzins a) Grundlagen\*
 
-<sup>1</sup> Das zuständige Departement setzt den Pachtzins des Reviers fest.
+<sup>1</sup> Die zuständige Stelle des Kantons ermittelt den Gesamtpachtzins.\*
 
-<sup>2</sup> Es stellt auf die Bewertung des Reviers ab und berücksichtigt insbesondere den Finanzbedarf des Kantons für die Erfüllung der Aufgaben nach diesem Erlass. Aufgabe nach diesem Erlass ist auch die Leistung des Kantons- und Gemeindeanteils.
+<sup>2</sup> Der Gesamtpachtzins bemisst sich nach den ungedeckten Kosten der Jagd.\*
 
-###### Art. 27\* b) Anpassung
+<sup>3</sup> Massgebend sind Aufwand und Ertrag des vorletzten Kalenderjahres vor Beginn der Pachtdauer.\*
 
-<sup>1</sup> Das zuständige Departement kann den Pachtzins frühestens nach vier Jahren einmal der Teuerung und dem Finanzbedarf des Kantons anpassen.
+###### Art. 27\* b) Aufwand\*
 
-<sup>2</sup> Wurde das Revier neu bewertet, wird der Pachtzins auf Beginn des nächsten Pachtjahres angepasst.
+<sup>1</sup> Als Aufwand gelten die Kosten des Kantons für den Vollzug der eidgenössischen und kantonalen Jagdgesetzgebung, insbesondere für:\*
 
-###### Art. 28\* c) Kantons- und Gemeindeanteil
+- a)\* die Wildhut;
+- b)\* die zuständige Stelle des Kantons;
+- c)\* Beiträge an Lebensraum- und Artenschutzmassnahmen;
+- d)\* die Entschädigung von Wildschaden.
 
-<sup>1</sup> Der Kanton erhält einen Drittel des Pachtzinses, die politische Gemeinde einen Sechstel des Pachtzinses der Reviere im Gemeindegebiet.
+<sup>2</sup> Beiträge an Lebensraum- und Artenschutzmassnahmen werden bis zu einem jährlichen Gesamtbetrag von Fr. 100 000.– als Aufwand angerechnet. Die Regierung passt die Betragsgrenze auf Beginn jeder Pachtdauer an die allgemeine Teuerung an.\*
 
-###### Art. 29\* Jagdrechnung
+<sup>3</sup> Entschädigungen für Wildschaden werden in Form einer jährlichen Pauschale als Aufwand angerechnet. Die Regierung legt die Pauschale unter Berücksichtigung der entstandenen und der zukünftig zu erwartenden Schäden fest.\*
 
-<sup>1</sup> Der Kanton führt die Jagdrechnung als Spezialfinanzierung.
+###### Art. 28\* c) Ertrag\*
 
-# (5.) V. Jagdausübung
+<sup>1</sup> Als Ertrag gelten:\*
+
+- a)\* Beiträge des Bundes an den Vollzug der eidgenössischen und kantonalen Jagdgesetzgebung;
+- b)\* Gebühren.
+
+###### Art. 29\* Pachtzins der Reviere\*
+
+<sup>1</sup> Die zuständige Stelle des Kantons verteilt den Gesamtpachtzins auf die Reviere.\*
+
+<sup>2</sup> Die Verteilung richtet sich nach den Revierbewertungen.\*
+
+<sup>3</sup> Die Pachtzinsen werden in der Ausschreibung festgelegt und gelten für die ganze Pachtdauer.\*
+
+# (5.) V. Jagdberechtigung\*
 
 ###### Art. 30 Fähigkeitsausweis a) Voraussetzung
 
-<sup>1</sup> Wer die Jägerprüfung bestanden hat, erhält den Fähigkeitsausweis.
+<sup>1</sup> Wer die Jagdprüfung bestanden hat, erhält den Fähigkeitsausweis.\*
 
-###### Art. 31\* b) Jägerprüfung 1. allgemein
+###### Art. 31\* b) Jagdprüfung 1. allgemein\*
 
-<sup>1</sup> Die Regierung regelt die Jägerprüfung durch Verordnung.[^4]
+<sup>1</sup> Die Regierung regelt die Jagdprüfung durch Verordnung.[^4]\*
 
-<sup>2</sup> Das zuständige Departement[^5] ernennt eine Jägerprüfungskommission.
+<sup>2</sup> Das zuständige Departement[^5] ernennt eine Jagdprüfungskommission.\*
 
-<sup>3</sup> Es kann andere Jägerprüfungen ganz oder teilweise anerkennen und Gegenrechtsvereinbarungen abschliessen.
+<sup>3</sup> Es kann andere Jagdprüfungen ganz oder teilweise anerkennen und Gegenrechtsvereinbarungen abschliessen.\*
 
 ###### Art. 32\* 2. Wiederholung
 
-<sup>1</sup> Bestehen erhebliche Zweifel an der jagdlichen Eignung, kann die zuständige Stelle des Kantons die vollständige oder teilweise Wiederholung der Jägerprüfung anordnen.
+<sup>1</sup> Bestehen erhebliche Zweifel an der jagdlichen Eignung, kann die zuständige Stelle des Kantons die vollständige oder teilweise Wiederholung der Jagdprüfung anordnen.\*
 
 ###### Art. 33 Jagdberechtigung a) Grundsatz
 
-<sup>1</sup> Zur Jagd im Revier ist als Pächter, Jagdaufseher oder Gast der Jagdgesellschaft berechtigt, wer:
+<sup>1</sup> Zur Jagd berechtigt ist, wer:\*
 
 - a) wenigstens 18 Jahre alt ist;
 - b) über den Fähigkeitsausweis verfügt;
-- c) für die Jagd versichert ist.[^6]
+- c)\* für die Jagd versichert ist;[^6]
+- d)\* den periodischen Nachweis der Treffsicherheit[^7] erbracht hat.
 
-###### Art. 34 b) Ausnahmen 1. angehender Jäger
+###### Art. 34 b) Ausnahmen\*
 
-<sup>1</sup> Der angehende Jäger ist während höchstens zweier aufeinanderfolgender Jahre seit bestandenen Prüfungen im Schiessen zur Jagd berechtigt.
+<sup>1</sup> Ohne Fähigkeitsausweis ist zur Jagd berechtigt:\*
 
-###### Art. 35 2. Jagdgast
+- a)\* die angehende Jägerin oder der angehende Jäger während zwei aufeinanderfolgenden Jahren seit bestandenen Prüfungen im Schiessen;
+- b)\* der Jagdgast an höchstens sechs Tagen im Kalenderjahr.
 
-<sup>1</sup> Ohne Fähigkeitsausweis ist ein Jagdgast zur Jagdausübung an höchstens sechs Tagen im Kalenderjahr berechtigt.
-
-<sup>2</sup> Er bedarf eines Jagdpasses.
+###### Art. 35\* …
 
 ###### Art. 36 c) Versicherung
 
-<sup>1</sup> Die Versicherung richtet sich nach der Bundesgesetzgebung.[^7]
+<sup>1</sup> Die Versicherung richtet sich nach der Bundesgesetzgebung.[^8]
 
 <sup>2</sup> Die Jagdgesellschaft kontrolliert die Versicherung.
 
 ###### Art. 37\* d) Ausschluss 1. von Gesetzes wegen
 
-<sup>1</sup> Von der Jagdberechtigung ausgeschlossen ist, wer:
+<sup>1</sup> Von der Jagdberechtigung ausgeschlossen ist:\*
 
-- a) rechtskräftige Abgaben trotz Mahnung nicht leistet;
-- b) wegen eines Verbrechens oder vorsätzlichen Vergehens zu einer Freiheitsstrafe von mehr als drei Monaten, einer Geldstrafe von mehr als 90 Tagessätzen oder gemeinnütziger Arbeit von mehr als 360 Stunden oder innert fünf Jahren erneut wegen Widerhandlung gegen Jagd-, Fischerei- oder Tierschutzvorschriften sowie Vorschriften über den Biotopschutz rechtskräftig verurteilt wurde;
-- c) in mehr als zwei Revieren Pächter oder Jagdaufseher ist.
+- a)\* …
+- b)\* wer wegen eines Verbrechens oder vorsätzlichen Vergehens zu einer Freiheitsstrafe von mehr als drei Monaten, einer Geldstrafe von mehr als 90 Tagessätzen oder gemeinnütziger Arbeit von mehr als 360 Stunden oder innert fünf Jahren erneut wegen Widerhandlung gegen Jagd-, Fischerei- oder Tierschutzvorschriften sowie Vorschriften über den Biotopschutz rechtskräftig verurteilt wurde;
+- c)\* …
+- d)\* wem wegen eines Hinderungsgrundes nach Art. 31 Abs. 1 Bst. b in Verbindung mit Art. 8 Abs. 2 des Bundesgesetzes über Waffen, Waffenzubehör und Munition vom 20. Juni 1987[^9] die Jagdwaffe beschlagnahmt wurde.
 
 <sup>2</sup> Der Ausschluss dauert bei Verurteilung fünf Jahre seit Eintritt der Rechtskraft, im Übrigen bis zum Wegfall des Grundes.
 
@@ -331,8 +348,8 @@ als Gesetz:[^3]
 <sup>1</sup> Die zuständige Stelle des Kantons schliesst von der Jagdberechtigung aus, wer:
 
 - a) keine Gewähr für vorschriftsmässiges Jagen bietet, insbesondere gegen die Jagdvorschriften oder die Vorschriften für Reviere und Hegegebiet wiederholt oder grob verstösst oder bei der Jagdausübung die öffentliche Sicherheit gefährdet;
-- b) Dritten die Jagd gegen Entgelt ermöglicht. Vorbehalten bleibt die Anstellung von Jagdaufsehern;
-- c) als Jagdaufseher wiederholt oder grob oder als Wildhüter die ihm obliegenden Pflichten verletzt.
+- b)\* Dritten die Jagd gegen Entgelt ermöglicht. Vorbehalten bleibt die Anstellung als Jagdaufsicht;
+- c)\* als Jagdaufsicht wiederholt oder grob die Aufsichtspflichten verletzt.
 
 <sup>2</sup> Sie verfügt den Ausschluss für die Dauer von sechs Monaten bis fünf Jahren und kann den Fähigkeitsausweis entziehen.
 
@@ -342,23 +359,37 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei einem Verzicht auf die Jagdberechtigung sind st.gallische Jagdausweise, insbesondere der Fähigkeitsausweis, abzugeben.
 
+###### Art. 38<sup>ter</sup>\* Jagdausweis und Jagdpass
+
+<sup>1</sup> Pächterinnen und Pächter, Jagdgäste mit Fähigkeitsausweis sowie angehende Jägerinnen und Jäger lösen einen Jagdausweis. Der Jagdausweis bescheinigt die Jagdberechtigung.
+
+<sup>2</sup> Jagdgäste ohne Fähigkeitsausweis lösen einen Jagdpass. Der Jagdpass begründet die Jagdberechtigung.
+
+<sup>3</sup> Die Regierung regelt die Einzelheiten durch Verordnung. Sie regelt insbesondere die Geltungsdauer des Jagdausweises.
+
 # (6.) VI. Lebensraum und Lebensgemeinschaft
 
 ###### Art. 39\* Schutz
 
-<sup>1</sup> Die zuständige Behörde stellt den Schutz von Lebensraum und Lebensgemeinschaft sicher durch:
+<sup>1</sup> Die zuständige Behörde stellt den Schutz, die Aufwertung und die Vernetzung von Lebensräumen und Lebensgemeinschaften sicher durch:\*
 
 - a) Berücksichtigung des Zwecks dieses Gesetzes in Richt-, Regional- und Ortsplanung sowie in anderen Planungen;
 - b) Bedingungen und Auflagen in Bewilligungen für Eingriffe in den Lebensraum;
 - c) Beschränkung von Nutzungen des Lebensraumes, wenn diese Tiere erheblich stören oder Pflanzen erheblich schädigen;
-- d) Schutzmassnahmen.[^8]
+- d)\* allgemein verbindliche Schutzmassnahmen, insbesondere Wildruhezonen. Die politische Gemeinde kann Wildruhezonen festlegen. Das Verfahren richtet sich sachgemäss nach den Bestimmungen der Baugesetzgebung[^10] über den Erlass von Schutzverordnungen.
 
-<sup>2</sup> Das für die Jagd zuständige Departement[^9] stellt den Schutz von Lebensraum und Lebensgemeinschaft sicher durch:
+<sup>2</sup> Das für die Jagd zuständige Departement[^11] stellt den Schutz von Lebensraum und Lebensgemeinschaft sicher durch:
 
 - 1. jagdplanerische Massnahmen;
 - 2. Regelung der Jagd in Schutzgebieten;
 - 3. auf die örtlichen Verhältnisse abgestimmte Massnahmen zur Erhaltung gefährdeter Tiere;
 - 4. Verbot, jagdbares Wild zu halten, wenn sich dies auf die natürliche Lebensgemeinschaft nachteilig auswirkt.
+
+###### Art. 39<sup>bis</sup>\* Beiträge
+
+<sup>1</sup> Die zuständige Stelle des Kantons kann Beiträge für Lebensraum- und Artenschutzmassnahmen ausrichten.
+
+<sup>2</sup> Die Regierung regelt die Einzelheiten durch Verordnung.
 
 ###### Art. 40\* Beeinträchtigung a) Tiere
 
@@ -366,15 +397,15 @@ als Gesetz:[^3]
 
 <sup>2</sup> Wildernde Hunde und verwilderte Hauskatzen können beseitigt werden.
 
-<sup>3</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^10]
+<sup>3</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^12]
 
 ###### Art. 41 b) Anlagen
 
-<sup>1</sup> Anlagen, insbesondere unnötige Zäune, werden beseitigt, wenn sie den Lebensraum unverhältnismässig stören.
+<sup>1</sup> Anlagen, insbesondere unnötige Zäune, werden verboten oder beseitigt, wenn sie den Lebensraum unverhältnismässig stören.\*
 
-###### Art. 41<sup>bis</sup>\* c) Verbot erheblich störender Freizeitbetätigungen
+<sup>2</sup> Bei Anlagen, die im Wald liegen oder die Zugänglichkeit des Waldes für die Allgemeinheit einschränken, verfügt die für den Wald zuständige Stelle des Kantons.\*
 
-<sup>1</sup> Die für die Jagd zuständige Stelle des Kantons kann örtlich und zeitlich begrenzte Verbote der Ausübung von Freizeitbetätigungen verfügen, wenn diese erheblich störende Auswirkungen auf Lebensraum oder Lebensgemeinschaft haben.
+###### Art. 41<sup>bis</sup>\* …
 
 ###### Art. 41<sup>quater</sup>\* …
 
@@ -383,6 +414,10 @@ als Gesetz:[^3]
 ###### Art. 42\* Jagdplanung a) Erlass
 
 <sup>1</sup> Die zuständige Stelle des Kantons erlässt in regelmässigen Abständen die Jagdplanung.
+
+<sup>2</sup> Die Jagdplanung hat zum Ziel, den Wildbestand quantitativ und qualitativ zu regulieren sowie eine angemessene jagdliche Nutzung sicherzustellen.\*
+
+<sup>3</sup> Sie orientiert sich an wildbiologischen Grundsätzen, an der Lebensraumkapazität, an der Wildschadensituation und am Tierschutz.\*
 
 ###### Art. 43\* b) Umsetzung 1. Jagdvorschriften
 
@@ -409,17 +444,19 @@ als Gesetz:[^3]
 
 ###### Art. 46 Jagdbetrieb a) Zutritt
 
-<sup>1</sup> Zur Ausübung der Jagd darf der Jagdberechtigte fremden Boden betreten.
+<sup>1</sup> Zur Ausübung der Jagd dürfen die Jagdberechtigten fremden Boden betreten.\*
 
 ###### Art. 47 b) Schonung
 
-<sup>1</sup> Der Jagdberechtigte schont fremdes Eigentum, insbesondere Kulturen, Haus- und Nutztiere.
+<sup>1</sup> Die Jagdberechtigten schonen fremdes Eigentum, insbesondere Kulturen, Haus- und Nutztiere.\*
 
 ###### Art. 48 c) Zustimmung
 
-<sup>1</sup> Reviereinrichtungen bedürfen der Zustimmung des Grundbesitzers. Verweigert er diese, kann die Einrichtung bewilligt werden, soweit sie für die Jagdausübung unerlässlich und der Eingriff in das Grundeigentum verhältnismässig ist.
+<sup>1</sup> Reviereinrichtungen bedürfen der Zustimmung der Grundeigentümerin oder des Grundeigentümers.\*
 
-<sup>2</sup> Vorbehalten bleiben erforderliche weitere Bewilligungen.
+<sup>2</sup> Wird die Zustimmung verweigert, kann die zuständige Stelle des Kantons die Einrichtung bewilligen, soweit diese für die Jagdausübung unerlässlich und der Eingriff in das Grundeigentum verhältnismässig ist.\*
+
+<sup>3</sup> Vorbehalten bleiben erforderliche weitere Bewilligungen.\*
 
 ###### Art. 48<sup>bis</sup>\* d) am öffentlichen Ruhetag
 
@@ -427,108 +464,87 @@ als Gesetz:[^3]
 
 # (8.) VIII. Wildschaden
 
-## (8.1.) 1. Verhütung
+## (8.1.) …\*
 
-###### Art. 49\* Grundsatz
+###### Art. 48<sup>ter</sup>\* Begriff und Grundsätze
 
-<sup>1</sup> Der Besitzer trifft zur Verhütung von Wildschaden Massnahmen, soweit diese nötig, zumutbar und mit den jagdlichen Zielen vereinbar sind.
+<sup>1</sup> Wildschaden ist Schaden, den jagdbare oder geschützte Tiere nach der eidgenössischen Jagdgesetzgebung[^13] an Wald, landwirtschaftlichen Kulturen oder Nutztieren anrichten.
 
-<sup>2</sup> Die Regierung regelt durch Verordnung insbesondere:
+<sup>2</sup> Die Verhütung von Wildschaden hat Vorrang vor der Entschädigung von eingetretenem Schaden.
 
-- a) Mittel;
-- b) örtliche, zeitliche und wildartspezifische Einschränkungen;
-- c) Massnahmen, welche:
-- 1. die Jagdgesellschaft durchzuführen hat oder ihr vorbehalten sind;
-- 2. der Bewilligung der zuständigen Stelle des Kantons bedürfen.
+<sup>3</sup> Wildschaden wird verhütet durch:
 
-###### Art. 50\* Kosten a) Entschädigung
+- a) die Jagdplanung;
+- b) den Abschuss einzelner Tiere;
+- c) Massnahmen zur Lebensraumaufwertung;
+- d) Massnahmen zur Lebensraumberuhigung;
+- e) Massnahmen der Besitzerin oder des Besitzers von Wald, landwirtschaftlichen Kulturen oder Nutztieren.
 
-<sup>1</sup> Massnahmen werden durch den Kanton angemessen entschädigt, wenn:
+###### Art. 49\* Massnahmen der Besitzerin oder des Besitzers\*
 
-- a) der Wildschaden zu entschädigen wäre;
-- b) die Kosten erheblich sind.
+<sup>1</sup> Die Besitzerin oder der Besitzer trifft zur Verhütung von Wildschaden Massnahmen, soweit diese nötig, zumutbar und mit den jagdlichen Zielen vereinbar sind.\*
 
-<sup>2</sup> Leistungen, die der Besitzer im zumutbaren Rahmen selbst erbringen kann, werden nicht entschädigt.
+<sup>2</sup> Die Regierung regelt durch Verordnung, unter welchen Voraussetzungen eine Massnahme nötig, zumutbar und mit den jagdlichen Zielen vereinbar ist.\*
 
-<sup>3</sup> Der Entschädigungsanspruch verwirkt mit Ablauf von zwei Jahren nach Abschluss der Massnahme.
+- a)\* …
+- b)\* …
+- c)\* …
+- 1.\* …
+- 2.\* …
 
-###### Art. 51\* b) Rückerstattung
+###### Art. 50\* …
 
-<sup>1</sup> Die Jagdgesellschaft erstattet dem Kanton die Hälfte der Entschädigung zurück.
+###### Art. 51\* …
 
-<sup>2</sup> Der Betrag wird herabgesetzt, wenn die Jagdgesellschaft nachweist, dass sie keine jagdlichen Massnahmen zur Verhütung des Schadens ergreifen kann.
+## (8.2.) …\*
 
-<sup>3</sup> Der Betrag wird heraufgesetzt, wenn die Massnahmen notwendig geworden sind, weil die Jagdgesellschaft ihre jagdlichen Aufgaben vernachlässigt hat.
+###### Art. 52\* Entschädigung\*
 
-## (8.2.) 2. Entschädigung
+<sup>1</sup> Der Kanton entschädigt Wildschaden nach der eidgenössischen Jagdgesetzgebung, wenn der Schaden nicht gestützt auf einen anderen Rechtsgrund hätte geltend gemacht werden können.\*
 
-###### Art. 52\* Grundsatz
+<sup>2</sup> Die Entschädigung wird herabgesetzt oder ausgeschlossen, wenn die Geschädigte oder der Geschädigte für Umstände einzustehen hat, die auf die Entstehung oder Vergrösserung des Schadens eingewirkt haben.\*
 
-<sup>1</sup> Wildschaden wird nach der eidgenössischen Jagdgesetzgebung entschädigt, sofern der Schaden nicht gestützt auf einen anderen Rechtsgrund hätte geltend gemacht werden können.
+<sup>3</sup> Die Regierung erlässt ergänzende Bestimmungen über die Bemessung der Entschädigung.\*
 
-<sup>2</sup> Die Entschädigung wird herabgesetzt, wenn der Geschädigte für Umstände einzustehen hat, die auf die Entstehung oder Vergrösserung des Schadens eingewirkt haben.
+###### Art. 53\* …
 
-###### Art. 53\* Leistung und Rückerstattung
+###### Art. 54 Verjährung\*
 
-<sup>1</sup> Der Kanton entschädigt Wildschaden.
-
-<sup>2</sup> Die Bestimmung dieses Gesetzes über die Rückerstattung von Kosten für Massnahmen zur Verhütung von Wildschaden wird sachgemäss angewendet.
-
-###### Art. 54 Verwirkung und Verjährung
-
-<sup>1</sup> Der Entschädigungsanspruch verwirkt, wenn:
-
-- a) der Schaden nicht sofort gemeldet wird;
-- b) Beweismittel beseitigt werden.
+<sup>1</sup> …\*
 
 <sup>2</sup> Der Anspruch auf Entschädigung verjährt fünf Jahre nach der schädigenden Einwirkung.
 
 <sup>3</sup> Die Verjährung steht während der Dauer eines Rechtsverfahrens still.
 
-## (8.3.) 3. Wildschadenschätzer\*
+## (8.3.) …\*
 
-###### Art. 55\* Aufgaben
+###### Art. 55\* …
 
-<sup>1</sup> Der Wildschadenschätzer entscheidet über:
+###### Art. 56\* …
 
-- a) Streitigkeiten über Massnahmen zur Verhütung von Wildschaden;
-- b) Begehren um Beseitigung störender Anlagen;
-- c) Begehren auf Bewilligung unerlässlicher Reviereinrichtungen;
-- d) Ansprüche auf Entschädigung und Rückerstattung nach diesem Gesetz.
+###### Art. 57\* …
 
-<sup>2</sup> Er entscheidet über Bewilligungen der zuständigen Stelle des Kantons für Massnahmen zur Verhütung von Wildschaden als Rekursinstanz abschliessend.
+# (9.) IX. Aufsicht\*
 
-###### Art. 56\* Wahl
+###### Art. 58\* Aufsichtsorgane a) kantonale Wildhut\*
 
-<sup>1</sup> Das zuständige Departement wählt wenigstens zwei unabhängige Wildschadenschätzer und je einen Stellvertreter mit jagdlichen sowie forstlichen oder landwirtschaftlichen Kenntnissen.
+<sup>1</sup> Organe der kantonalen Wildhut sind die Leiterin oder der Leiter der zuständigen Stelle des Kantons, ihre oder seine Stellvertretung sowie die weiteren Mitarbeitenden der zuständigen Stelle des Kantons, die unmittelbar für den Vollzug der eidgenössischen und kantonalen Jagdgesetzgebung zuständig sind, insbesondere die Wildhüterinnen und die Wildhüter.\*
 
-<sup>2</sup> Es bestimmt das Einsatzgebiet des Wildschadenschätzers.
+<sup>2</sup> …\*
 
-###### Art. 57\* Verfahren
+###### Art. 59\* b) private Jagdaufsicht\*
 
-<sup>1</sup> Die zuständige Stelle des Kantons kann Entscheide über die Entschädigung für Verhütungsmassnahmen und Wildschaden sowie über die Rückerstattung nach diesem Erlass mit Rekurs und Beschwerde weiterziehen.
+<sup>1</sup> Die Jagdgesellschaft kann eine Pächterin oder einen Pächter als Jagdaufsicht bestimmen. Wenn der Vollzug der Aufgaben nach diesem Erlass es erfordert, kann die zuständige Stelle des Kantons die Jagdgesellschaft verpflichten, eine Jagdaufsicht zu bestimmen.\*
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.[^11]
+<sup>2</sup> Die Jagdaufsicht erfüllt die vom zuständigen Departement festgelegten Voraussetzungen.\*
 
-# (9.) IX. Aufsicht und Kosten für Dienstleistungen
-
-###### Art. 58\* Aufsicht a) kantonale Wildhut
-
-<sup>1</sup> Organe der Wildhut sind der Leiter der zuständigen Stelle des Kantons, sein Stellvertreter und die Wildhüter.
-
-<sup>2</sup> Die zuständige Stelle des Kantons kann die Jagdausübung des Wildhüters im Kanton St.Gallen in den Anstellungsbedingungen beschränken.
-
-###### Art. 59\* b) private Jagdaufseher
-
-<sup>1</sup> Die Jagdgesellschaft kann einen Pächter als Jagdaufseher bestimmen. Wenn der Vollzug der Aufgaben nach diesem Erlass es erfordert, kann die zuständige Stelle des Kantons die Jagdgesellschaft verpflichten, einen Jagdaufseher zu bestimmen.
-
-<sup>2</sup> Der Jagdaufseher erfüllt die vom zuständigen Departement festgelegten Voraussetzungen.
+<sup>3</sup> Die Berechtigung als Jagdaufsicht wird im Jagdausweis eingetragen.\*
 
 ###### Art. 60\* c) weitere Organe
 
-<sup>1</sup> Weitere Aufsichtsorgane sind Kantons- und Gemeindepolizei, Forstdienst, Fischereiaufsicht sowie die verantwortliche Stelle oder die verantwortliche Person der politischen Gemeinde.
+<sup>1</sup> Weitere Aufsichtsorgane sind Kantons- und Gemeindepolizei sowie Forstdienst und Fischereiaufsicht.\*
 
-<sup>2</sup> Sie können durch die Wildhut zu Einsätzen unentgeltlich beigezogen werden.
+<sup>2</sup> Sie können durch die kantonale Wildhut zu Einsätzen unentgeltlich beigezogen werden.\*
 
 ###### Art. 61\* Aufgaben
 
@@ -537,7 +553,7 @@ als Gesetz:[^3]
 - a) Beobachtung und Schutz des Lebensraumes, der Lebensgemeinschaft und der Wildbestände;
 - b) Kontrolle der Jagd;
 - c) Bestandesregulierung nach Weisung der zuständigen Stelle des Kantons;
-- d) Abschuss von Tieren in dringenden Fällen durch die Wildhut oder Jagdaufseher;
+- d)\* Abschuss von Tieren in dringenden Fällen durch die kantonale Wildhut oder die Jagdaufsicht;
 - e) Durchführung von Massnahmen zur Verhütung von Wildschaden in Nichtjagdgebieten;
 - f) Beratung und Öffentlichkeitsarbeit.
 
@@ -545,26 +561,27 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Aufsichtsorgane können bei begründetem Verdacht der Widerhandlung gegen jagdrechtliche Bestimmungen und gegen Vorschriften über den Schutz von Lebensräumen Personen anhalten und ihre Personalien feststellen.
 
-<sup>2</sup> Den Organen der Wildhut kommen darüber hinaus folgende polizeiliche Befugnisse zu:
+<sup>2</sup> Den Organen der kantonalen Wildhut und den von der zuständigen Stelle des Kantons bestimmten Aufsichtsorganen kommen darüber hinaus folgende polizeiliche Befugnisse zu:\*
 
 - a) Festhaltung von Personen und Sicherstellung von Gegenständen bis zum Eintreffen der Polizei;
-- b) Durchsuchung von Personen und Kontrolle von Behältnissen.
+- b)\* Durchsuchung von Personen und Kontrolle von Behältnissen;
+- c)\* Bussenerhebung auf der Stelle.
 
 <sup>3</sup> Die Aufsichtsorgane weisen sich bei Amtshandlungen aus.
 
-###### Art. 62<sup>bis</sup>\* Kosten für Dienstleistungen
+###### Art. 62<sup>bis</sup>\* Tätigkeiten zu Gunsten von Privaten\*
 
-<sup>1</sup> Für Dienstleistungen der Aufsichtsorgane und der Pächter zu Gunsten Dritter kann eine Entschädigung verlangt werden. Zu entschädigen sind insbesondere:
+<sup>1</sup> Für Tätigkeiten der Aufsichtsorgane sowie der Pächterinnen und der Pächter zu Gunsten von Privaten kann eine Gebühr verlangt werden. Gebührenpflichtig sind insbesondere:\*
 
-- a) Einsätze zur Schadenabwehr;
+- a)\* die Unterstützung Privater bei Selbsthilfemassnahmen gegen jagdbare Tiere und die vom Bundesrat bezeichneten geschützten Tierarten[^14];
 - b) Einsätze bei Verkehrsunfällen mit Wild;
 - c) Abschuss ausgerissener Tiere.
 
-<sup>2</sup> Kostenpflichtig sind bei Verkehrsunfällen mit Wild der Fahrzeuglenker, in den übrigen Fällen in erster Linie der Auftraggeber, dann der Begünstigte und in letzter Linie der Verursacher.
+<sup>2</sup> Gebührenpflichtig sind bei Verkehrsunfällen mit Wild die Fahrzeuglenkerin oder der Fahrzeuglenker, in den übrigen Fällen in erster Linie die Auftraggeberin oder der Auftraggeber, dann die Begünstigte oder der Begünstigte und in letzter Linie die Verursacherin oder der Verursacher.\*
 
-<sup>3</sup> Die Entschädigung bestimmt sich nach dem Zeit- und Sachaufwand, bei Pächtern zu den Ansätzen, die für die Wildhut gelten.
+<sup>3</sup> Die Gebühr bestimmt sich nach dem Zeit- und Sachaufwand, bei Pächterinnen und Pächtern zu den Ansätzen, die für die kantonale Wildhut gelten.\*
 
-<sup>4</sup> Im Streitfall verfügt die zuständige Stelle des Kantons über Kostenpflicht und -höhe.
+<sup>4</sup> Im Streitfall verfügt die zuständige Stelle des Kantons über Gebührenpflicht und -höhe.\*
 
 # (10.) X. Jagdkommission
 
@@ -572,7 +589,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Jagdkommission besteht aus neun Mitgliedern.
 
-<sup>2</sup> Der Vorsteher des zuständigen Departementes[^12] führt den Vorsitz.
+<sup>2</sup> Die Vorsteherin oder der Vorsteher des zuständigen Departementes[^15] führt den Vorsitz.\*
 
 <sup>3</sup> Die Regierung ernennt die Mitglieder. Dabei achtet sie darauf, dass die Interessen der Jagd, der Forstwirtschaft, der Landwirtschaft, der politischen Gemeinden sowie des Natur- und Tierschutzes vertreten sind.
 
@@ -594,18 +611,19 @@ als Gesetz:[^3]
 
 <sup>1</sup> Mit Busse bis zu Fr. 20 000.– wird bestraft, wer vorsätzlich oder fahrlässig:
 
-- a) Lebensräume von Pflanzen und wildlebenden Tieren in schwerwiegender Weise beeinträchtigt oder örtlich und zeitlich begrenzte Verbote erheblich störender Freizeitbetätigungen missachtet;
-- b) ohne die vorgeschriebene Versicherung jagt oder als Mitglied der Jagdgesellschaft das Bestehen der Versicherung nicht kontrolliert;
+- a)\* Lebensräume von Pflanzen und wildlebenden Tieren in schwerwiegender Weise beeinträchtigt oder ein in einer Wildruhezone geltendes Verbot oder Gebot missachtet;
+- b)\* als Mitglied der Jagdgesellschaft nicht kontrolliert, ob sein Jagdgast zur Jagd berechtigt ist;
 - c) als Mitglied der Jagdgesellschaft Personen ohne Fähigkeitsausweis bei der Jagd unbeaufsichtigt lässt;
 - d) nicht wahrheitsgemässe Angaben zum Jagdbetrieb macht;
-- e) für die Jagdausübung ein Entgelt anbietet oder entgegennimmt. Vorbehalten bleibt die Anstellung von Jagdaufsehern;
-- f) ohne Registrierung geschützte Tiere präpariert, präparieren lässt oder damit Handel treibt.
+- e)\* für die Jagdausübung ein Entgelt anbietet oder entgegennimmt. Vorbehalten bleibt die Anstellung als Jagdaufsicht;
+- f)\* ohne Registrierung geschützte Tiere präpariert, präparieren lässt oder damit Handel treibt;
+- g)\* gegen eine Bestimmung der Verordnung der Regierung oder der Jagdvorschriften der zuständigen Stelle des Kantons verstösst, wenn die Verordnung oder die Jagdvorschriften einen Verstoss gegen die Bestimmung ausdrücklich als strafbar bezeichnen.
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
 ###### Art. 66 b) Mitteilung
 
-<sup>1</sup> Strafurteile, die sich auf die eidgenössische oder kantonale Jagdgesetzgebung[^13] stützen, werden dem zuständigen Departement[^14] mitgeteilt.
+<sup>1</sup> Strafurteile, die sich auf die eidgenössische oder kantonale Jagdgesetzgebung[^16] stützen, werden dem zuständigen Departement[^17] mitgeteilt.
 
 ###### Art. 67\* Einziehung
 
@@ -613,17 +631,17 @@ als Gesetz:[^3]
 
 <sup>2</sup> Jagdbares Wild aus Revieren fällt der Jagdgesellschaft, andere eingezogene Gegenstände fallen dem Kanton zu.
 
-<sup>3</sup> Im Übrigen gelten für die Einziehung die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937.[^15]
+<sup>3</sup> Im Übrigen gelten für die Einziehung die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937.[^18]
 
-###### Art. 68 [^16]
+###### Art. 68 [^19]
 
-###### Art. 69 [^17]
+###### Art. 69 [^20]
 
-###### Art. 70 [^18]
+###### Art. 70 [^21]
 
 ###### Art. 71 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Jagdgesetz vom 5. März 1950[^19] wird aufgehoben.
+<sup>1</sup> Das Jagdgesetz vom 5. März 1950[^22] wird aufgehoben.
 
 ###### Art. 72 Übergangsbestimmungen a) Pacht
 
@@ -631,21 +649,29 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Vorschriften dieses Gesetzes über die Zusammensetzung der Jagdgesellschaft werden ab Neuvergabe der Reviere angewendet, ausgenommen beim Wechsel von Pächtern.
 
-<sup>3</sup> Die Pachtzinse werden auf Vollzugsbeginn dieses Gesetzes[^20] neu festgesetzt.
+<sup>3</sup> Die Pachtzinse werden auf Vollzugsbeginn dieses Gesetzes[^23] neu festgesetzt.
 
 ###### Art. 73 b) Jagdkasse
 
-<sup>1</sup> Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes[^21] aufgelöst.
+<sup>1</sup> Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes[^24] aufgelöst.
 
 <sup>2</sup> Der Kassabestand wird der Jagdrechnung gutgeschrieben.
 
 ###### Art. 74 c) Jagdplanung
 
-<sup>1</sup> Das zuständige Departement[^22] erlässt innert zwei Jahren seit Vollzugsbeginn dieses Gesetzes[^23] die Jagdplanung.
+<sup>1</sup> Das zuständige Departement[^25] erlässt innert zwei Jahren seit Vollzugsbeginn dieses Gesetzes[^26] die Jagdplanung.
 
 ###### Art. 75\* Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^24]
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^27]
+
+###### Art. 76\* Übergangsbestimmungen des II. Nachtrags vom 18. November 2014
+
+<sup>1</sup> Die bei Vollzugsbeginn dieses Erlasses hängigen Verfahren nach Art. 55 und 57 des Jagdgesetzes vom 17. November 1994[^28] in der Fassung vor der Änderung durch diesen Erlass werden nach bisherigem Recht erledigt.
+
+<sup>2</sup> Der Saldo der Spezialfinanzierung nach Art. 29 des Jagdgesetzes vom 17. November 1994 in der Fassung vor der Änderung durch diesen Erlass wird per Beginn der ersten Pachtdauer nach diesem Erlass der laufenden Rechnung des Kantons gutgeschrieben.
+
+<sup>3</sup> Die Regierung kann die am 31. März 2016 ablaufende Pachtdauer um höchstens zwei Jahre verlängern.
 
 nGS 31–50
 
@@ -655,6 +681,9 @@ nGS 31–50
 |---|---|---|---|---|
 | Erlass | Grunderlass | 31–50 | 17.11.1994 | 01.06.1996 |
 | Art. 1 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 1, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 1, Abs. 1, f) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 1, Abs. 2 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 2 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 3, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 3, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
@@ -721,45 +750,156 @@ nGS 31–50
 | Art. 23, Abs. 2, 3. | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 23, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 24 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Gliederungstitel 4. | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 25 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 25, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 25, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 25, Abs. 3 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 26 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 26 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 26, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 26, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 26, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 27 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 27 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 1, c) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 1, d) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 27, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 28 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 28 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 28, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 28, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 28, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 29 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 29 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 29, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 29, Abs. 2 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 29, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Gliederungstitel 5. | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 30, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 31 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 31 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 31, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 31, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 31, Abs. 3 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 32 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 32, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 33, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 33, Abs. 1, c) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 33, Abs. 1, d) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 34 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 34, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 34, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 34, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 35 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 37 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
+| Art. 37, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 37, Abs. 1, a) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 37, Abs. 1, b) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 37, Abs. 1, c) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 37, Abs. 1, d) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 38 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 38, Abs. 1, b) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 38, Abs. 1, c) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 38<sup>bis</sup> | eingefügt | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 38<sup>ter</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 39 | geändert | 35–9 | 29.11.1998 | *keine Angabe* |
+| Art. 39, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 39, Abs. 1, d) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 39<sup>bis</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 40 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 41, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 41, Abs. 2 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 41<sup>bis</sup> | eingefügt | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 41<sup>bis</sup> | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 41<sup>quater</sup> | aufgehoben | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 42 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 42, Abs. 2 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 42, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 43 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 44 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 45 | geändert | 47–82 | 16.11.2010 | *keine Angabe* |
+| Art. 46, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 47, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 48, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 48, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 48, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 48<sup>bis</sup> | eingefügt | 39–88 | 29.06.2004 | *keine Angabe* |
+| Gliederungstitel 8.1. | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 48<sup>ter</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 49 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 49 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 2, a) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 2, b) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 2, c) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 2, 1. | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 49, Abs. 2, 2. | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 50 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 50 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 51 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 51 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Gliederungstitel 8.2. | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 52 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 52 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 52, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 52, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 52, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 53 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 53 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 54 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 54, Abs. 1 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Gliederungstitel 8.3. | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Gliederungstitel 8.3. | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 55 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 55 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 56 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 56 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 57 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 57 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Gliederungstitel 9. | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 58 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 58 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 58, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 58, Abs. 2 | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 59 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 59 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 59, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 59, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 59, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 60 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 60, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 60, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 61 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 61, Abs. 1, d) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 62 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 62, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62, Abs. 2, b) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62, Abs. 2, c) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 62<sup>bis</sup> | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 62<sup>bis</sup> | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 1, a) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 3 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 62<sup>bis</sup>, Abs. 4 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 63 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 63, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 64 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 65 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
+| Art. 65, Abs. 1, a) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 65, Abs. 1, b) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 65, Abs. 1, e) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 65, Abs. 1, f) | geändert | 2015-063 | 18.11.2014 | 01.04.2016 |
+| Art. 65, Abs. 1, g) | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 67 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 75 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 76 | eingefügt | 2015-063 | 18.11.2014 | 01.04.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -813,6 +953,9 @@ nGS 31–50
 | 21.11.2006 | *keine Angabe* | Art. 37 | geändert | 42–30 |
 | 21.11.2006 | *keine Angabe* | Art. 65 | geändert | 42–30 |
 | 16.11.2010 | *keine Angabe* | Art. 45 | geändert | 47–82 |
+| 18.11.2014 | 01.04.2016 | Art. 1, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 1, Abs. 1, f) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 1, Abs. 2 | aufgehoben | 2015-063 |
 | 18.11.2014 | 01.07.2015 | Art. 3, Abs. 1 | geändert | 2015-063 |
 | 18.11.2014 | 01.07.2015 | Art. 3, Abs. 2 | geändert | 2015-063 |
 | 18.11.2014 | 01.07.2015 | Gliederungstitel 2.1. | geändert | 2015-063 |
@@ -872,28 +1015,143 @@ nGS 31–50
 | 18.11.2014 | 01.07.2015 | Art. 23, Abs. 2 | geändert | 2015-063 |
 | 18.11.2014 | 01.07.2015 | Art. 23, Abs. 2, 3. | geändert | 2015-063 |
 | 18.11.2014 | 01.07.2015 | Art. 23, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Gliederungstitel 4. | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 25, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 25, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 25, Abs. 3 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 26 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 26, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 26, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 26, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 1, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 1, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 1, c) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 1, d) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 27, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 28 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 28, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 28, Abs. 1, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 28, Abs. 1, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 29 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 29, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 29, Abs. 2 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 29, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Gliederungstitel 5. | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 30, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 31 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 31, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 31, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 31, Abs. 3 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 32, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 33, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 33, Abs. 1, c) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 33, Abs. 1, d) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 34 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 34, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 34, Abs. 1, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 34, Abs. 1, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 35 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 37, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 37, Abs. 1, a) | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 37, Abs. 1, b) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 37, Abs. 1, c) | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 37, Abs. 1, d) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 38, Abs. 1, b) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 38, Abs. 1, c) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 38<sup>ter</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 39, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 39, Abs. 1, d) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 39<sup>bis</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 41, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 41, Abs. 2 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 41<sup>bis</sup> | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 42, Abs. 2 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 42, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 46, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 47, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 48, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 48, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 48, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Gliederungstitel 8.1. | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 48<sup>ter</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 2, a) | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 2, b) | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 2, c) | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 2, 1. | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 49, Abs. 2, 2. | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 50 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 51 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Gliederungstitel 8.2. | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 52 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 52, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 52, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 52, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 53 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 54 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 54, Abs. 1 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Gliederungstitel 8.3. | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 55 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 56 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 57 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Gliederungstitel 9. | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 58 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 58, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 58, Abs. 2 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 59 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 59, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 59, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 59, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 60, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 60, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 61, Abs. 1, d) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62, Abs. 2, b) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62, Abs. 2, c) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62<sup>bis</sup> | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62<sup>bis</sup>, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62<sup>bis</sup>, Abs. 1, a) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62<sup>bis</sup>, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62<sup>bis</sup>, Abs. 3 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 62<sup>bis</sup>, Abs. 4 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 63, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 65, Abs. 1, a) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 65, Abs. 1, b) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 65, Abs. 1, e) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 65, Abs. 1, f) | geändert | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 65, Abs. 1, g) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.04.2016 | Art. 76 | eingefügt | 2015-063 |
 
 [^1]: ABl 1993, 1928.
 [^2]: BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0.
 [^3]: Abgekürzt JG. nGS 31–50. Vom Grossen Rat erlassen am 28. September 1994, nach unbenützter Referendumsfrist rechtsgültig geworden am 17. November 1994, in Vollzug ab 1. Juni 1996. Art. 39, 40, 41, 43, 49 und 70 dieses Gesetzes vom Eidgenössischen Departement des Innern genehmigt am 8. Dezember 1994.
 [^4]: VJP, sGS 853.15.
-[^5]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^5]: Volkswirtschaftsdepartement; Art. 21 Bst. bter GeschR, sGS 141.3.
 [^6]: Art. 36 dieses G.
-[^7]: Art. 16 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0 in Verbindung mit Art. 14 der eidgV über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01.
-[^8]: Insbesondere nach Art. 99 Abs. 1 BauG, sGS 731.1.
-[^9]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^10]: JV, sGS 853.11.
-[^11]: sGS 951.1.
-[^12]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^13]: Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art. 65 dieses G.
-[^14]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^15]: SR 311.0.
-[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^19]: nGS 14–33 (sGS 853.1).
-[^20]: 1. Juni 1996.
-[^21]: 1. Juni 1996.
-[^22]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^7]: Art. 2 Abs. 2<sup>bis</sup> Bst. a der eidg Jagdverordnung, SR 922.01.
+[^8]: Art. 16 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0 in Verbindung mit Art. 14 der eidgV über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01.
+[^9]: SR 514.54.
+[^10]: Art. 29 ff. des Baugesetzes, sGS 731.1.
+[^11]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^12]: JV, sGS 853.11.
+[^13]: Art. 2, 5 und 7 des eidg Jagdgesetzes vom 20. Juni 1986, SR 922.0.
+[^14]: Art. 12 Abs. 3 Satz 2 des eidg Jagdgesetzes vom 20. Juni 1986, SR 922.0.
+[^15]: Volkswirtschaftsdepartement; Art. 21 Bst. bter GeschR, sGS 141.3.
+[^16]: Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art. 65 dieses G.
+[^17]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^18]: SR 311.0.
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^22]: nGS 14–33 (sGS 853.1).
 [^23]: 1. Juni 1996.
 [^24]: 1. Juni 1996.
+[^25]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^26]: 1. Juni 1996.
+[^27]: 1. Juni 1996.
+[^28]: 853.1.
