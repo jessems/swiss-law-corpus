@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160301-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. März 2016)
+vom 26. Oktober 2011 (Stand am 1. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -7916,18 +7916,6 @@ brutto
 (CHF)
 [1]
 
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -8010,46 +7998,142 @@ brutto
 1104.1993
 1104.2390
 
-0511.9110
-0709.9991
-0713.1091
-0713.3111
-0713.3212
-0713.3391
-0713.3511
-0713.3912
-0713.4091
-0713.6011
-0713.9022
-0714.3010
-0802.2110
-0802.3110
-0813.4081
-0813.5081
-1001.1931
-1001.9931
-1002.9031
-1003.9020
-1003.9059
-1004.9031
-1005.9021
-1006.1021
-1006.3021
-1007.9031
-1008.1039
-1008.2940
-1008.4031
-1008.5039
-1008.6049
-1008.9040
-1102.2020
-1102.9052
-1103.1320
-1103.1929
-1103.2022
-1104.1912
-1104.2220
-1104.2912
+39
+
+4.70
+3.70
+6.00
+0.60
+5.00
+5.00
+0.50
+5.00
+5.00
+0.50
+6.00
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.40 *
+1.40 *
+1.20 *
+3.00 *
+42.00
+0.25 *
+11.00 *
+16.00 *
+16.00 *
+0.20
+16.00 *
+3.00
+0.40 *
+57.00
+16.00 *
+16.00 *
+17.00 *
+19.00 *
+18.00 *
+21.00 *
+16.70 *
+24.30 *
+7.00
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
+4.70 0511.9110
+5.00 0709.9991
+0.60 0713.1091
+6.00 0713.3111
+5.00 0713.3212
+0.50 0713.3391
+5.00 0713.3511
+5.00 0713.3912
+0.50 0713.4091
+5.00 0713.6011
+6.00 0713.9022
+0.00 0714.3010
+0.00 0802.2110
+0.00 0802.3110
+0.00 0813.4081
+3.70 0813.5081
+11.90 1001.1931
+40.00 1001.9931
+55.00 1002.9031
+51.50 1003.9020
+16.00 * 1003.9059
+0.20 * 1004.9031
+43.00 1005.9021
+1.10 * 1006.1021
+0.00 1006.3021
+0.00 1007.9031
+16.00 * 1008.1039
+0.00 1008.2940
+0.10 1008.4031
+16.00 * 1008.5039
+16.00 * 1008.6049
+14.00 * 1008.9040
+23.95 * 1102.2020
+15.00 * 1102.9052
+19.00 * 1103.1320
+13.70 * 1103.1929
+19.00 * 1103.2022
+20.35 * 1104.1912
+25.00 * 1104.2220
+27.65 * 1104.2912
+
+0.00
+11.00 *
+6.00
+5.00
+0.50
+5.00
+5.00
+0.50
+5.00
+6.00
+0.60
+0.00
+0.00
+0.00
+0.00
+0.00
+16.00 *
+16.00 *
+16.00 *
+6.50 *
+13.00 *
+16.00 *
+2.75 *
+16.00 *
+16.00 *
+16.00 *
+3.00
+0.00
+16.00 *
+14.00 *
+16.00 *
+0.40 *
+13.00 *
+1.70
+16.00 *
+20.30 *
+18.00 *
+19.00 *
+20.30 *
+18.00 *
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
 
 0511.9911
 0712.9070
@@ -8092,174 +8176,49 @@ brutto
 1104.2230
 1104.2923
 
-39
-
-4.70
 3.70
-6.00 *
-0.60 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-6.00 *
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.10
-1.10
-1.10
-2.75 *
-42.00
-0.00
-10.00
-15.00
-15.00
-0.20
-15.00
-3.00
-0.35
-57.00
-15.00
-13.00
-16.00
-16.00
-17.00
-18.00
-14.70
-23.95 *
-7.00
-
-4.70
-5.00 *
-0.60 *
-6.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-6.00 *
+11.00 *
+6.00
+0.50
+5.00
+5.00
+0.50
+5.00
+5.00
+0.60
+6.00
 0.00
 0.00
 0.00
 0.00
 3.70
-11.90
-40.00
-55.00
-51.50
-15.00
-0.00
-43.00
-1.00
-0.00
-0.00
-15.00
-0.00
-0.10
-15.00
-15.00
-11.00
-23.55
-14.00
-16.00
-11.70
-16.00
-20.00
-22.00
-26.95
-
-0.00
-10.00
-6.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-6.00 *
-0.60 *
-0.00
-0.00
-0.00
-0.00
-0.00
-15.00
-15.00
-15.00
-6.00 *
+14.00 *
+14.00 *
 12.00 *
-15.00
-2.50
-15.00
-15.00
-15.00
-3.00
-0.00
-15.00
-11.00
-15.00
-0.35
-12.00
-1.70
-15.00
-20.00
-17.00
-16.00
-20.00
-15.00
-
-3.70
-10.00
-6.00 *
-0.50 *
-5.00 *
-5.00 *
-0.50 *
-5.00 *
-5.00 *
-0.60 *
-6.00 *
-0.00
-0.00
-0.00
-0.00
-3.70
-11.00
-11.00
-11.00
-0.35 *
-1.80 *
-0.00
-15.00
+0.40 *
+1.95 *
+1.00 *
+16.00 *
 0.00
 0.00
 7.00
 0.10
-15.00
-11.00
-0.35
-1.50
-16.00
-18.00
-16.00
-25.00
+16.00 *
+14.00 *
+0.40 *
+1.60 *
+19.00 *
+19.00 *
+19.00 *
+25.50 *
 0.00
-18.00
-20.00 *
-14.70
+21.00 *
+21.00 *
+16.70 *
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 15. Febr. 2016, in Kraft seit 1. März 2016
-(AS 2016 611).
+Fassung gemäss Ziff. I der V des BLW vom 16. März 2016, in Kraft seit 1. April 2016
+(AS 2016 977).
 
 57
 
@@ -8513,14 +8472,14 @@ brutto
 
 58
 
-23.95 *
+24.30 *
 2.70
-8.70 *
+8.70
 2.70
 0.00
 3.70
 24.35
-0.00
+0.30 *
 43.75
 0.10
 0.10
@@ -8568,7 +8527,7 @@ brutto
 0.00
 0.00
 
-20.00 *
+21.00 *
 0.00
 0.00
 3.70
@@ -8623,12 +8582,12 @@ brutto
 0.00
 0.00
 
-21.00
+24.00 *
 8.70
 9.70
 4.70
 1.70
-0.00
+3.00 *
 0.10
 0.10
 0.10
@@ -8835,8 +8794,6 @@ brutto
 2309.9089
 3823.1110
 
-[1]
-
 0.00
 0.00
 0.00
@@ -8871,7 +8828,7 @@ brutto
 0.00
 0.00
 7.00
-161.15
+161.30 *
 11.70
 0.00
 
@@ -8885,12 +8842,12 @@ brutto
 0.00
 6.00
 0.00
-2.00 *
+2.00
 0.00
 0.00
 2.70
 3.00
-6.95 *
+8.15 *
 17.70
 
 0.00
@@ -8905,14 +8862,14 @@ brutto
 15.00
 0.00
 0.00
-4.00
+8.00 *
 0.00
-6.95 *
-6.95 *
+8.15 *
+8.15 *
 0.00
 
-Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
-mit einem «*» gekennzeichnet.
+[1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind mit
+einem «*» gekennzeichnet.
 
 59
 
@@ -9625,27 +9582,17 @@ Gebührensätze im Warenverkehr mit dem Ausland
 Für Einfuhren mit GEB werden folgende Verwaltungsgebühren erhoben:
 Warengruppe
 
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-
-h.
-
-Früchte und Gemüse, inklusive Tiefkühlgemüse und Setzzwiebeln
-Früchte zu Most- und Brennzwecken, inklusive Obstprodukte
-Kartoffeln, inklusive Saatkartoffeln und Kartoffelprodukte
-Schnittblumen
-Milchprodukte (ohne Käse und Quark)
-Geflügel, Geflügelfleisch inklusive Zubereitungen
-Lebende Tiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung
+a. Früchte und Gemüse, inklusive Tiefkühlgemüse und Setzzwiebeln
+b. Früchte zu Most- und Brennzwecken, inklusive Obstprodukte
+c. Kartoffeln, inklusive Saatkartoffeln und Kartoffelprodukte
+d. Schnittblumen
+e. Milchprodukte (ohne Käse und Quark)
+f. Geflügel, Geflügelfleisch inklusive Zubereitungen
+g. Lebende Tiere der Rindvieh-, Schweine-, Schaf- und Ziegengattung
 Samen der Rindviehgattung, Fleisch und Schlachtnebenprodukte,
 sowie Wurstwaren und ähnliche Erzeugnisse, inklusive Trockenfleisch,
 Fleischkonserven usw.
-Weiss- und Rotwein sowie Traubensaft
+h. Weiss- und Rotwein sowie Traubensaft
 
 Gebühr je veranlagte
 Warenpartie
