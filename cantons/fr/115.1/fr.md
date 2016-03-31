@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/24780/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/24783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -64,12 +64,10 @@ a) les Suisses et Suissesses domiciliés dans la commune ;
 b) les étrangers et étrangères domiciliés dans la commune qui sont
 domiciliés dans le canton depuis au moins cinq ans et au bénéfice d’une
 autorisation d’établissement (permis C).
-2 La commune procède à l'enregistrement dans le registre électoral. Dans ce
-but, l'Etat lui fournit régulièrement la liste détaillée des étrangers et
-étrangères de la commune remplissant les conditions de l'alinéa 1 let. b. En
-cas de doute sur la qualité de citoyenneté active, l'étranger ou l'étrangère,
-dont la qualité est en question, est tenu-e de collaborer à l'établissement des
-faits justifiant l'octroi de cette qualité.
+2 La commune procède à l'enregistrement dans le registre électoral. En cas
+de doute sur la qualité de citoyenneté active, l'étranger ou l'étrangère, dont
+la qualité est en question, est tenu-e de collaborer à l'établissement des faits
+justifiant l'octroi de cette qualité.
 3…
 4 Les étrangers ou étrangères inscrits au registre électoral d’une commune
 qui quittent le canton sont, à leur retour, réinscrits dans le registre électoral
@@ -91,18 +89,16 @@ discernement qui aurait pu être prononcée en vertu du droit suisse.
 3 La personne qui exerce ses droits politiques dans un autre canton ne jouit
 pas de l’exercice des droits politiques en matière cantonale et communale
 dans le canton de Fribourg.
-
+4 L’autorité de protection de l’adulte communique à la commune concernée
+toute mesure au sens de l’alinéa 1 qu’elle ordonne, ainsi que tout fait y
+relatif qui a une incidence sur la tenue du registre électoral.
 2
 
 Droits politiques – L
 
-115.1
-
-4 L’autorité de protection de l’adulte communique à la commune concernée
-
-toute mesure au sens de l’alinéa 1 qu’elle ordonne, ainsi que tout fait y
-relatif qui a une incidence sur la tenue du registre électoral.
 Art. 3
+
+115.1
 
 Domicile politique
 
@@ -126,6 +122,9 @@ Registre électoral
 Art. 4
 
 Tenue du registre
+
+1 Chaque
+
 commune tient un registre électoral dans lequel sont inscrites
 toutes les personnes jouissant de l’exercice des droits politiques.
 1bis Le registre électoral des Suisses et Suissesses de l’étranger est
@@ -139,15 +138,7 @@ scrutin. L’article 2 al. 2 est réservé.
 4 Après sa clôture et jusqu’à la fin du scrutin, aucune inscription ni
 radiation ne peuvent être opérées au registre électoral. Sont réservées les
 inscriptions ou les radiations ordonnées par décision de justice.
-1 Chaque
-
-3
-
-Droits politiques – L
-
 Art. 5
-
-115.1
 
 Publicité
 
@@ -157,7 +148,14 @@ peut en tout temps consulter le registre électoral de toute commune. Pour
 les personnes n’ayant l’exercice des droits politiques qu’en matière
 communale, l’accès est limité au registre électoral dans lequel elles sont
 inscrites.
+3
+
+Droits politiques – L
+
+115.1
+
 2 Tout parti politique ou groupe d’électeurs et électrices peut, sur demande
+
 écrite, obtenir une copie du registre électoral. Le conseil communal peut
 exiger le remboursement des frais.
 3 Lorsqu’une personne a fait bloquer la communication de ses données
@@ -195,13 +193,7 @@ président ou sa présidente.
 4 Le conseil communal peut en plus désigner des scrutateurs ou scrutatrices
 qui, sous la responsabilité du bureau électoral, participent aux opérations du
 scrutin.
-4
-
-Droits politiques – L
-
 Art. 8
-
-115.1
 
 Obligation et dispense
 
@@ -211,15 +203,16 @@ de scrutateur ou scrutatrice a l’obligation de la remplir.
 
 2 Toutefois, les personnes suivantes en sont d’office dispensées :
 
-a)
-b)
-c)
-d)
+a) les député-e-s aux Chambres fédérales ;
+4
 
-les député-e-s aux Chambres fédérales ;
-les membres du Conseil d’Etat ;
-les député-e-s ainsi que les membres du Secrétariat du Grand Conseil ;
-le chancelier ou la chancelière d’Etat et le vice-chancelier ou la vicechancelière d’Etat ;
+Droits politiques – L
+
+115.1
+
+b) les membres du Conseil d’Etat ;
+c) les député-e-s ainsi que les membres du Secrétariat du Grand Conseil ;
+d) le chancelier ou la chancelière d’Etat et le vice-chancelier ou la vicechancelière d’Etat ;
 e) les préfets ;
 f) les magistrats et magistrates permanents des autorités judiciaires ;
 g) le personnel de la Chancellerie d’Etat, des préfectures et du service
@@ -232,41 +225,33 @@ h) les Suisses et Suissesses de l’étranger.
 l’état civil.
 
 Art. 9
-
 Incompatibilité
-
 1 Lors des élections cantonales ou communales, une personne candidate ne
-
 peut être ni membre du bureau électoral ni scrutateur ou scrutatrice.
-
 2 De même, les parents en ligne directe d’une personne candidate ainsi que
-
 son conjoint, ou sa conjointe, ou la personne avec laquelle elle est liée par
 un partenariat enregistré ne peuvent être ni membres du bureau électoral, ni
 scrutateurs ou scrutatrices.
 CHAPITRE 3
 Scrutin
 Art. 10
-
 Organisation
-
 1 Le Conseil d’Etat organise :
-
 a) les votations et les élections fédérales ;
 b) les votations et les élections cantonales ;
 c) les élections communales générales.
 2 Le conseil communal organise :
+a) les votations communales ;
+b) les élections communales complémentaires.
+3 En cas d’application, par analogie, de la présente loi aux votations
+organisées par les associations de communes ou les agglomérations, le
+comité de direction de l’association ou le comité d’agglomération exerce
 5
 
 Droits politiques – L
 
 115.1
 
-a) les votations communales ;
-b) les élections communales complémentaires.
-3 En cas d’application, par analogie, de la présente loi aux votations
-organisées par les associations de communes ou les agglomérations, le
-comité de direction de l’association ou le comité d’agglomération exerce
 les attributions dévolues au conseil communal lors des votations
 communales.
 Art. 11
@@ -305,13 +290,6 @@ de leur choix. Il en va de même en matière communale, dans les communes
 où une pratique bilingue est généralisée.
 4 Le bureau électoral veille à ce que du matériel de vote soit à la disposition
 des électeurs et électrices lors du scrutin.
-
-6
-
-115.1
-
-Droits politiques – L
-
 Art. 13
 
 Jours et heures du scrutin
@@ -321,11 +299,17 @@ Jours et heures du scrutin
 du corps électoral.
 
 2 Le scrutin est ouvert le dimanche, au moins de 11 à 12 heures.
-3 Le
-
-conseil communal a la possibilité d’ouvrir le scrutin également le
+3 Le conseil communal a la possibilité d’ouvrir le scrutin également le
 vendredi et/ou le samedi.
+
+6
+
+Droits politiques – L
+
+115.1
+
 4 Au sens de la présente loi, le jour du scrutin est le dimanche.
+
 Art. 14
 
 Fermeture et sécurité des urnes
@@ -340,12 +324,14 @@ pose des scellés.
 3 Le bureau électoral assure la sécurité des urnes pendant toutes les
 interruptions du scrutin.
 Art. 15
+
 Aménagement des locaux de vote
+
+1 Les
+
 locaux de vote sont aménagés de manière à assurer la liberté, le
 secret, la sécurité et la facilité du vote.
 2 Un emplacement pouvant servir d’isoloir est au besoin aménagé.
-1 Les
-
 Art. 16
 
 Ordre dans les locaux de vote
@@ -363,41 +349,37 @@ vote.
 troublent les opérations du scrutin et à celles qui contrôlent les votants et
 votantes ou cherchent à les influencer.
 Art. 17
-
 Vote au local de vote
-
-1 La personne exerçant son droit de vote au
-
+1 La personne exerçant son droit de vote au local de vote s’y présente
 personnellement, avec son matériel.
-
-local de vote s’y présente
-
+2 Après avoir été enregistrée et sitôt le sceau communal apposé sur son
+matériel de vote, elle remet son certificat de capacité civique à un
+scrutateur ou une scrutatrice qui proclame son nom.
+3 La personne exerçant son droit de vote dépose elle-même dans l’urne
+l’enveloppe de vote contenant le bulletin de vote ou la liste électorale.
+Art. 18
+Vote anticipé
+1 Dès réception du matériel de vote, toute personne peut exercer son droit
+de vote de manière anticipée, par correspondance ou par dépôt.
 7
 
 Droits politiques – L
 
 115.1
 
-2 Après avoir été enregistrée et sitôt le sceau communal apposé sur son
+2 Elle doit apposer sa signature sur le certificat de capacité civique, sous
 
-matériel de vote, elle remet son certificat de capacité civique à un
-scrutateur ou une scrutatrice qui proclame son nom.
-3 La personne exerçant son droit de vote dépose elle-même dans l’urne
-l’enveloppe de vote contenant le bulletin de vote ou la liste électorale.
+peine de nullité de son vote.
 
-Art. 18
-Vote anticipé
-1 Dès réception du matériel de vote, toute personne peut exercer son droit
-de vote de manière anticipée, par correspondance ou par dépôt.
-2 Elle doit apposer sa signature sur le certificat de capacité civique qui sert
-d’enveloppe-réponse, sous peine de nullité de son vote.
 2bis La personne incapable d’écrire peut faire compléter son bulletin de vote
+
 ou sa liste électorale, puis faire signer le certificat de capacité civique par
 une personne de son choix capable d’exercer les droits civils. Cette dernière
 adjoint, de manière lisible, son nom, son prénom et son adresse complète à
 sa signature.
-3 L’enveloppe-réponse fermée, contenant l’enveloppe de vote dans laquelle
-se trouve uniquement le bulletin de vote ou la liste électorale, doit être :
+3 L’enveloppe-réponse fermée, contenant le certificat de capacité civique et
+l’enveloppe de vote dans laquelle se trouve uniquement le bulletin de vote
+ou la liste électorale, doit être :
 a) soit postée de manière à parvenir au bureau électoral avant la clôture du
 scrutin. Les frais de port sont en principe à la charge de la personne
 votant. Les enveloppes non ou insuffisamment affranchies sont
@@ -417,18 +399,9 @@ Les personnes incapables d’accomplir les actes nécessaires à l’exercice du
 droit de vote peuvent voter à domicile, en présence d’une délégation du
 bureau électoral.
 Art. 20
-
 Clôture du scrutin
-
 Le président ou la présidente du bureau électoral prononce la clôture du
 scrutin le dimanche, à 12 heures, et fait fermer le local de vote.
-
-8
-
-Droits politiques – L
-
-115.1
-
 CHAPITRE 4
 Opérations après le scrutin
 Art. 21
@@ -437,6 +410,12 @@ Lieu du dépouillement des votes
 direction.
 2 Dans les communes ayant plusieurs locaux de vote, le dépouillement
 s’effectue au lieu où siège le président ou la présidente du bureau électoral
+8
+
+Droits politiques – L
+
+115.1
+
 ou dans chacun des locaux de vote, sous la responsabilité d’un membre du
 bureau électoral désigné à cet effet.
 3 Le préfet peut ordonner toutes les mesures nécessaires à la sécurité du
@@ -455,8 +434,12 @@ dimanche du scrutin.
 des listes électorales.
 4 Le nombre de personnes qui votent est déterminé par le nombre de
 bulletins de vote ou de listes électorales déposés.
-Art. 22a b) Mesures de sécurité en cas de dépouillement anticipé
+Art. 22a
+
+b) Mesures de sécurité en cas de dépouillement anticipé
+
 1 Toutes les mesures utiles doivent être prises pour que soit garanti le secret
+
 du dépouillement anticipé. Le bureau électoral prend les mesures adéquates
 afin que, notamment :
 a) toute communication avec l’extérieur à partir du local de dépouillement
@@ -467,13 +450,6 @@ d’exceptions décidées de cas en cas par le président ou la présidente du
 bureau électoral et moyennant le respect des précautions d’usage.
 2 Toutes les absences sont mentionnées sur le procès-verbal, de même que
 chaque prise de contact avec l’extérieur.
-
-9
-
-Droits politiques – L
-
-115.1
-
 Art. 22b
 
 c) Utilisation de lecteurs optiques
@@ -481,8 +457,19 @@ aa) Autorisation
 Les communes peuvent, avec l’accord de la Chancellerie d’Etat, utiliser des
 lecteurs optiques pour procéder au dépouillement des bulletins de vote
 communaux, cantonaux et fédéraux.
-Art. 22c bb) Bulletins de vote
+
+9
+
+115.1
+
+Droits politiques – L
+
+Art. 22c
+
+bb) Bulletins de vote
+
 1 Les bulletins de vote compatibles avec les lecteurs optiques sont établis
+
 par les communes concernées, de manière que l’exercice du droit de vote
 puisse se faire sans confusion.
 2 Tous les objets présentés en votations communales, cantonales et
@@ -496,12 +483,8 @@ leur envoi aux personnes ayant l’exercice des droits politiques.
 charge des communes concernées. Les frais d’une éventuelle réimpression
 incombent à la collectivité qui en est responsable.
 Art. 23
-
 Bulletins blancs et nuls
-
-1 Sont
-
-déclarés blancs les bulletins qui ne portent aucune réponse à la
+1 Sont déclarés blancs les bulletins qui ne portent aucune réponse à la
 question soumise au vote. Si un bulletin comprend plus d’une question, les
 questions restées sans réponse sont déclarées votes blancs.
 2 Sont déclarés nuls les bulletins :
@@ -516,16 +499,7 @@ g) qui portent un signe destiné ou propre à identifier la personne qui vote ;
 h) qui ont été remplis autrement qu’à la main ;
 i) qui, insérés en plusieurs exemplaires dans une même enveloppe, ne sont
 pas identiques.
-
-10
-
-Droits politiques – L
-
-115.1
-
-3 Sur un
-
-bulletin comprenant plus d’une question, les causes de nullité
+3 Sur un bulletin comprenant plus d’une question, les causes de nullité
 visées aux lettres d et e n’affectent que les questions concernées.
 Art. 24
 
@@ -533,30 +507,52 @@ Listes électorales en blanc ou nulles
 
 1 Sont déclarées
 
-listes en blanc les listes qui ne portent aucun nom de
 personne.
+
+listes en blanc les listes qui ne portent aucun nom de
+
+10
+
+Droits politiques – L
+
+115.1
+
 2 Sont déclarées nulles les listes :
-a) qui ne sont pas établies sur une liste électorale officielle ;
-b) qui ne sont pas insérées dans une enveloppe de vote officielle ;
-c) qui ne sont pas destinées à l’élection en cause ;
-d) qui ne contiennent aucun nom lisible ;
-e) dont tous les suffrages sont nuls ;
-f) qui portent l’en-tête d’une liste déposée mais aucun nom de candidat ou
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+g)
+h)
+i)
+
+j)
+k)
+
+qui ne sont pas établies sur une liste électorale officielle ;
+qui ne sont pas insérées dans une enveloppe de vote officielle ;
+qui ne sont pas destinées à l’élection en cause ;
+qui ne contiennent aucun nom lisible ;
+dont tous les suffrages sont nuls ;
+qui portent l’en-tête d’une liste déposée mais aucun nom de candidat ou
 candidate officiel-le pour les élections selon le mode de scrutin
 proportionnel ;
-g) qui contiennent des expressions inconvenantes ou blessantes ;
-h) qui ont été remplies ou modifiées autrement qu’à la main ;
-i) qui, imprimées, portent des noms et prénoms de candidats ou
+qui contiennent des expressions inconvenantes ou blessantes ;
+qui ont été remplies ou modifiées autrement qu’à la main ;
+qui, imprimées, portent des noms et prénoms de candidats ou
 candidates inscrits sur des listes déposées différentes ou ne reproduisent
 pas, en suivant l’ordre des noms et prénoms, l’une ou l’autre des listes
 officielles ;
-j) qui portent un signe destiné ou propre à identifier la personne qui vote ;
-k) qui, insérées en plusieurs exemplaires dans une même enveloppe, ne
+qui portent un signe destiné ou propre à identifier la personne qui vote ;
+qui, insérées en plusieurs exemplaires dans une même enveloppe, ne
 sont pas identiques.
+
 Art. 25
-
 Suffrages nuls
-
 Sont déclarés nuls les suffrages qui s’expriment par :
 a) le nom d’une personne qui n’est pas éligible ou ne peut pas être
 candidate dans l’élection en cause ;
@@ -566,14 +562,7 @@ désigner sans erreur possible une personne ;
 d) un nom biffé ;
 e) un nom répété, dans les cas où le cumul est interdit ;
 f) des noms en sus du nombre de sièges à pourvoir.
-
-11
-
-Droits politiques – L
-
 Art. 26
-
-115.1
 
 Procès-verbal
 
@@ -584,7 +573,14 @@ mentionne les résultats détaillés du dépouillement des votes et les
 opérations effectuées.
 2 Le procès-verbal est dressé en deux exemplaires, sur la formule officielle
 prévue à cet effet.
+11
+
+Droits politiques – L
+
+115.1
+
 3 Le Conseil d’Etat peut émettre des prescriptions complémentaires.
+
 Art. 27
 
 Communication des résultats
@@ -620,20 +616,18 @@ comme adoptés lorsqu’ils ont été acceptés par la majorité des personnes
 participant au scrutin, calculée sur le nombre de bulletins valables. Sont
 réservés les cas où la loi permet l’acceptation de deux objets alternatifs ;
 ceux-ci sont départagés par une question subsidiaire.
+Art. 30
+Conservation et destruction des pièces
+La conservation ainsi que la destruction des procès-verbaux et des pièces de
+chaque scrutin fédéral, cantonal ou communal sont effectuées selon les
+prescriptions du Conseil d’Etat.
 
 12
 
 Droits politiques – L
 
-Art. 30
-
 115.1
 
-Conservation et destruction des pièces
-
-La conservation ainsi que la destruction des procès-verbaux et des pièces de
-chaque scrutin fédéral, cantonal ou communal sont effectuées selon les
-prescriptions du Conseil d’Etat.
 TITRE II
 Votations
 CHAPITRE PREMIER
