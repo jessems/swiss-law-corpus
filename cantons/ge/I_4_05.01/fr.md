@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/176427/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/176428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -249,7 +249,7 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 1,5
 1 pers.
 
-18%
+19%
 
 2 pers.
 
@@ -261,25 +261,25 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3,5
 
-20%
+21%
 
-22%
+23%
 
-22%
+23%
 
-28%
+29%
 
-18%
+19%
 
-18%
+19%
 
-20%
+21%
 
-22%
+23%
 
-18%
+19%
 
-18%
+19%
 
 3 pers.
 4 pers.
@@ -288,17 +288,17 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 4,5
 
-22%
+23%
 
-28%
+29%
 
-20%
+21%
 
-22%
+23%
 
-18%
+19%
 
-18%
+19%
 
 5 pers.
 etc.
@@ -313,37 +313,37 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3 pers.
 
-22%
+23%
 
-28%
+29%
 
 4 pers.
 
-20%
+21%
 
-22%
+23%
 
-22%
+23%
 
-28%
+29%
 
 5 pers.
 
-18%
+19%
 
-18%
+19%
 
-20%
+21%
 
-22%
+23%
 
 7
 
 7,5
 
-22%
+23%
 
-28%
+29%
 
 etc.
 
@@ -351,7 +351,7 @@ etc.
 2 pers.
 
 etc.
-Lorsque le barème de sortie est atteint, le taux d’effort est de 28% dans tous les cas.(31)
+Lorsque le barème de sortie est atteint, le taux d’effort est de 29% dans tous les cas.(35)
 Dérogation au barème d’entrée
 
 2 Si, pour un logement déterminé, le bailleur apporte la preuve que, malgré des recherches diligentes, notamment par voie
@@ -531,19 +531,19 @@ Art. 20K(10) Dispositions générales applicables
 Pour le surplus, les dispositions de la section 1 sont applicables.
 
 Section 5(10) Allocation de logement
-Art. 21(31) Taux d’effort pour l’allocation
+Art. 21(35) Taux d’effort pour l’allocation
 1 Le loyer représente une charge manifestement trop lourde au sens de l’article 39A de la loi, lorsque le taux d’effort effectif
 du groupe de personnes occupant le logement est supérieur de plus de 30% aux taux d’effort fixés à l’article 30 de la loi,
 soit :
 a) pour une occupation d’une pièce de plus que le nombre de personnes
 
-26,0%
+27,3%
 
 b) pour une occupation supérieure à celle fixée à la lettre a
 
-23,4%
+24,7%
 
-c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 28,6%
+c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 29,9%
 
 Tableau des taux d’effort pour l’allocation
 
@@ -567,19 +567,19 @@ Grandeur du logement en nombre de pièces
 
 4,5
 
-23,4% 26,0% 28,6% 28,6%
+24,7% 27,3% 29,9% 29,9%
 
 2 pers.
 
-23,4% 23,4% 26,0% 28,6% 28,6%
+24,7% 24,7% 27,3% 29,9% 29,9%
 
 3 pers.
 
-23,4% 23,4% 26,0% 28,6%
+24,7% 24,7% 27,3% 29,9%
 
 4 pers.
 
-23,4% 23,4%
+24,7% 24,7%
 
 5 pers.
 etc.
@@ -600,15 +600,15 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 2 pers.
 3 pers.
 
-28,6%
+29,9%
 
 4 pers.
 
-26,0% 28,6% 28,6%
+27,3% 29,9% 29,9%
 
 5 pers.
 
-23,4% 23,4% 26,0% 28,6% 28,6%
+24,7% 24,7% 27,3% 29,9% 29,9%
 
 etc.
 Art. 21A(15) Limite de fortune
@@ -644,7 +644,7 @@ Sous-occupation consécutive à un décès
 
 1 Le bénéficiaire d’une allocation de logement, en sous-occupation, au sens de la loi, à la suite du décès d’un occupant du
 logement, conserve son droit à l’allocation jusqu’au terme de la période d’application suivant le décès.
-2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 36,4%.(31)
+2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 37,7%.(35)
 
 Art. 24(15) Montant de l’allocation
 1 Le montant de l'allocation correspond à la différence entre le loyer effectif et le loyer théorique pour l'allocation, selon les
@@ -747,7 +747,7 @@ Le service compétent peut requérir du locataire la restitution de surtaxes imp
 dans un délai de 5 ans.
 
 Section 7(15) Prêts à terme consentis aux coopérateurs
-Art. 34D(31) Taux d'effort pour les prêts à terme consentis aux coopérateurs
+Art. 34D(35) Taux d'effort pour les prêts à terme consentis aux coopérateurs
 1 L'acquisition des parts sociales représente une charge manifestement trop lourde au sens de l'article 39E de la loi, lorsque
 
 le taux d'effort effectif du groupe de personnes désirant occuper le logement est supérieur de plus de 30% aux taux d'effort
@@ -755,13 +755,13 @@ le taux d'effort effectif du groupe de personnes désirant occuper le logement e
 fixés à l'article 30 de la loi, soit :
 a) pour une occupation d’une pièce de plus que le nombre de personnes
 
-26,0%
+27,3%
 
 b) pour une occupation supérieure à celle fixée à la lettre a
 
-23,4%
+24,7%
 
-c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 28,6%
+c) pour une occupation inférieure à celle fixée à la lettre a, sans qu’il y ait sous-occupation 29,9%
 
 Tableau des taux d’effort pour les prêts à terme consentis aux coopérateurs
 
@@ -785,19 +785,19 @@ Grandeur du logement en nombre de pièces
 
 4,5
 
-23,4% 26,0% 28,6% 28,6%
+24,7% 27,3% 29,9% 29,9%
 
 2 pers.
 
-23,4% 23,4% 26,0% 28,6% 28,6%
+24,7% 24,7% 27,3% 29,9% 29,9%
 
 3 pers.
 
-23,4% 23,4% 26,0% 28,6%
+24,7% 24,7% 27,3% 29,9%
 
 4 pers.
 
-23,4% 23,4%
+24,7% 24,7%
 
 5 pers.
 etc.
@@ -818,15 +818,15 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 2 pers.
 3 pers.
 
-28,6%
+29,9%
 
 4 pers.
 
-26,0% 28,6% 28,6%
+27,3% 29,9% 29,9%
 
 5 pers.
 
-23,4% 23,4% 26,0% 28,6% 28,6%
+24,7% 24,7% 27,3% 29,9% 29,9%
 
 etc.
 Art. 34E(15) Limite de fortune
@@ -3080,3 +3080,9 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 27.08.2014
 
 06.09.2014
+
+35. n.t. : 8/1, 21, 23/2, 34D
+
+02.03.2016
+
+01.04.2016
