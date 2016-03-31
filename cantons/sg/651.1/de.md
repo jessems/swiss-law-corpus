@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.1"
 title: "Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82113/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/185442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16660"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur eidgenössischen Waldgesetzgebung
-vom 29. November 1998 (Stand 23. September 2007)
+vom 29. November 1998 (Stand 1. April 2016)
 
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 18. März 19971 Kenntnis genommen und
+hat von der Botschaft der Regierung vom 18. März 19971 Kenntnis genommen
+und
 erlässt
 in Ausführung der eidgenössischen Waldgesetzgebung 2 und Art. 1 Abs. 1 lit. a und
 c sowie Art. 7 Abs. 4 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel3
@@ -33,7 +34,7 @@ Art. 1
 Begriff des Waldes
 
 Die Regierung bestimmt durch Verordnung die Werte, ab denen eine bestockte
-Fläche als Wald gilt. 6
+Fläche als Wald gilt.6
 1
 
 Art. 2*
@@ -56,7 +57,8 @@ Insbesondere BG über den Wald vom 4. Oktober 1991, SR 921.0, und eidgV über de
 vom November 1992, SR 921.01.
 SR 922.0.
 sGS 111.1.
-Abgekürzt EG-WaG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 29. November 1998; soweit genehmigungspflichtig vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 10. Januar 2000; in Vollzug ab 1. Januar 2000.
+Abgekürzt EG-WaG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung
+angenommen worden und rechtsgültig geworden am 29. November 1998; soweit genehmigungspflichtig vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 10. Januar 2000; in Vollzug ab 1. Januar 2000.
 Art. 2 Abs. 4 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 1 Abs.1 der
 eidgV über den Wald vom 30. November 1992, SR 921.01.
 
@@ -146,7 +148,7 @@ a) bestimmt die Umsetzung des Leistungsauftrags;
 b) entscheidet über die Übertragung und die Übernahme von Aufgaben;
 c) regelt die Organisation der Waldregion;
 d) wählt das Personal. Die Wahl des Regionalförsters bedarf der Genehmigung
-des für den Wald zuständigen Departementes; 9
+des für den Wald zuständigen Departementes;9
 e) hat die Aufsicht über die Geschäftsführung und beschliesst insbesondere Voranschlag und Stellenplan;
 f) ist Ansprechpartner der Interessengruppen.
 1
@@ -222,8 +224,9 @@ c) Ausgleich erheblicher Vorteile
 Erwächst dem Rodungsberechtigten durch die Rodungsbewilligung ein erheblicher Vorteil, leistet er dafür eine Ausgleichszahlung von 60 Prozent.11
 1
 
-Als erheblicher Vorteil gilt der Wert, um den der Verkehrswert der gerodeten Fläche abzüglich der Kosten für Ersatzmassnahmen den zehnfachen Verkehrswert der
-Waldfläche vor der Rodung übersteigt.
+Als erheblicher Vorteil gilt der Wert, um den der Verkehrswert der gerodeten
+Fläche abzüglich der Kosten für Ersatzmassnahmen den zehnfachen Verkehrswert
+der Waldfläche vor der Rodung übersteigt.
 2
 
 Die für den Wald zuständige Stelle des Kantons verlangt vom Rodungsberechtigten die angemessene Sicherstellung der Ausgleichszahlung.
@@ -316,29 +319,29 @@ Art. 15*
 
 Einschränkungen
 
-Die für den Wald zuständige Stelle des Kantons verfügt unter Vorbehalt der Zuständigkeit der Wildschadenkommission 17 über die Notwendigkeit von Zäunen.
+Die für den Wald zuständige Stelle des Kantons verfügt über die Notwendigkeit
+von Zäunen, die im Wald stehen oder die Zugänglichkeit des Waldes für die Allgemeinheit einschränken. Sie holt vorgängig eine Stellungnahme der für die Jagd zuständigen Stelle des Kantons ein.*
 1
 
-Im Wald sind Reiten und Radfahren abseits von öffentlichen Strassen und Wegen
-verboten. Die Regierung kann das Verbot durch Verordnung lockern oder auf weitere Freizeitbetätigungen ausdehnen, wenn diese geeignet sind, die Erhaltung des
-Waldes zu gefährden oder seine Funktionen zu beeinträchtigen.
+Im Wald sind Reiten und Radfahren abseits von öffentlichen Strassen und Wegen verboten. Die Regierung kann das Verbot durch Verordnung lockern oder auf
+weitere Freizeitbetätigungen ausdehnen, wenn diese geeignet sind, die Erhaltung
+des Waldes zu gefährden oder seine Funktionen zu beeinträchtigen.
 2
 
 15
 16
-17
 
 Vgl. Art. 14 der eidgV über den Wald vom 30. November 1992, SR 921.01, sowie Art. 22 und
 24 des BG über die Raumplanung vom 22. Juni 1979, SR 700.
 Art. 58 BauG, sGS 731.1.
-Art. 55 JG, sGS 853.1, i.V. m. Art. 52 JV, sGS 853.11.
 
 5
 
 651.1
 Wo der Schutz der Lebensräume oder die Walderhaltung es erfordert, kann die
 für den Wald zuständige Stelle des Kantons:
-a) auf öffentlichen Strassen und Wegen ein allgemeines Fahrverbot oder ein Reitverbot verfügen;
+a) auf öffentlichen Strassen und Wegen ein allgemeines Fahrverbot oder ein
+Reitverbot verfügen;
 b) das Skifahren im Wald verbieten.
 3
 
@@ -346,7 +349,7 @@ Art. 16
 
 Ausnahmen vom Fahrverbot
 
-Die Regierung kann durch Verordnung Ausnahmen vom Fahrverbot zulassen: 18
+Die Regierung kann durch Verordnung Ausnahmen vom Fahrverbot zulassen: 17
 a) für jagdliche Zwecke;
 b) zur land- und alpwirtschaftlichen Bewirtschaftung;
 c) für öffentliche Aufgaben;
@@ -394,7 +397,7 @@ a) was als grosse Veranstaltung gilt;
 b) Ausnahmen von der Bewilligungspflicht.
 3
 
-18
+17
 
 6
 
@@ -412,7 +415,8 @@ Nachteilige Nutzungen
 
 Die Regierung bezeichnet die nachteiligen Nutzungen durch Verordnung.
 
-Die für den Wald zuständige Stelle des Kantons kann nachteilige Nutzungen 19 bewilligen. Die Voraussetzungen der Bewilligung richten sich nach den Voraussetzungen der Rodungsbewilligung.20
+Die für den Wald zuständige Stelle des Kantons kann nachteilige Nutzungen 18
+bewilligen. Die Voraussetzungen der Bewilligung richten sich nach den Voraussetzungen der Rodungsbewilligung.19
 2
 
 In der Bewilligung wird die nachteilige Nutzung sachlich, räumlich und in der
@@ -429,8 +433,9 @@ Art. 20
 Waldentwicklungsplan
 a) Inhalt
 
-Der Waldentwicklungsplan gibt Aufschluss über die Standortverhältnisse, legt die
-Ziele der Waldentwicklung sowie die Bewirtschaftungsgrundsätze fest und gewichtet die Waldfunktionen.
+Der Waldentwicklungsplan gibt Aufschluss über die Standortverhältnisse, legt
+die Ziele der Waldentwicklung sowie die Bewirtschaftungsgrundsätze fest und
+gewichtet die Waldfunktionen.
 1
 
 2
@@ -444,8 +449,7 @@ b) Verfahren
 
 Das für den Wald zuständige Departement erlässt den Waldentwicklungsplan.
 
-Der Planentwurf wird während 60 Tagen öffentlich aufgelegt. Die amtliche Bekanntmachung erfolgt im kantonalen Amtsblatt. Während der Auflagefrist können
-Einwendungen erhoben und Vorschläge eingereicht werden.
+Der Planentwurf wird während 60 Tagen öffentlich aufgelegt. Die amtliche Bekanntmachung erfolgt im kantonalen Amtsblatt. Während der Auflagefrist können Einwendungen erhoben und Vorschläge eingereicht werden.
 2
 
 Art. 22*
@@ -459,8 +463,8 @@ richtet sich nach den Zielen und Grundsätzen des Waldentwicklungsplans.
 Eigentümer von mehr als 50 ha Waldfläche erstellen einen Betriebsplan und führen diesen periodisch nach. Die für den Wald zuständige Stelle des Kantons genehmigt den Betriebsplan.
 2
 
+18
 19
-20
 
 Art. 16 Abs. 2 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
 Art. 5 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
@@ -474,21 +478,21 @@ Waldreservate
 
 Zur Erhaltung besonders wertvoller Waldgebiete, zum Schutz bedrohter
 Pflanzen- und Tierarten sowie zur Förderung der naturnahen Waldentwicklung
-können Waldreservate ausgeschieden werden. 21
+können Waldreservate ausgeschieden werden. 20
 1
 
-Das für den Wald zuständige Departement 22 trifft die zum dauernden Schutz des
+Das für den Wald zuständige Departement 21 trifft die zum dauernden Schutz des
 Waldreservats erforderlichen Massnahmen durch Vereinbarung mit dem Waldeigentümer, nötigenfalls durch Verfügung.
 2
 
 Es kann die Schutzmassnahme als öffentlich-rechtliche Eigentumsbeschränkung
-im Grundbuch anmerken lassen.23
+im Grundbuch anmerken lassen.22
 3
 
 Art. 24*
 1
 
-Bewirtschaftung24
+Bewirtschaftung23
 
 Die Bewirtschaftung des Waldes ist Sache des Eigentümers.
 
@@ -497,13 +501,13 @@ Schutzfunktion erfordert, und erlässt Weisungen über Begründung und Pflege vo
 Jungwald.
 2
 
-Sie bewilligt Holzschläge25. Keiner Bewilligung bedarf die Zwangsnutzung infolge
+Sie bewilligt Holzschläge24. Keiner Bewilligung bedarf die Zwangsnutzung infolge
 äusserer Einwirkungen.
 3
 
 Art. 25*
 
-Forstliches Vermehrungsgut26
+Forstliches Vermehrungsgut25
 
 Die für den Wald zuständige Stelle des Kantons führt einen Samenerntekataster.
 Dieser bezeichnet die Waldbestände, die sich zur Samenernte eignen.
@@ -516,6 +520,18 @@ nur in den dafür bezeichneten Beständen erfolgen.
 Sie bedarf der Zustimmung des Waldeigentümers und der für den Wald zuständigen Stelle des Kantons.
 3
 
+2. Verhütung und Behebung von Schäden am Wald
+Art. 26*
+
+(3.2.)
+
+Waldschäden26
+
+Der Waldeigentümer meldet der für den Wald zuständigen Stelle des Kantons
+Waldschäden, welche die Erhaltung des Waldes gefährden können.
+1
+
+20
 21
 22
 23
@@ -527,36 +543,26 @@ Sie bedarf der Zustimmung des Waldeigentümers und der für den Wald zuständige
 
 Art. 20 Abs. 4 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
 Volkswirtschaftsdepartement; Art. 21 lit. b GeschR, sGS 141.3.
-Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (SR 210).
+Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 In Vollzug ab 1. Januar 2009.
 Vgl. Art. 21 des BG über den Wald vom 4. Oktober 1991, SR 921.0.
 In Vollzug ab 1. Januar 2009.
+In Vollzug ab 1. Januar 2009.
 
 651.1
-2. Verhütung und Behebung von Schäden am Wald
-Art. 26*
-
-(3.2.)
-
-Waldschäden27
-
-Der Waldeigentümer meldet der für den Wald zuständigen Stelle des Kantons
-Waldschäden, welche die Erhaltung des Waldes gefährden können.
-1
-
-Die für den Wald zuständige Stelle des Kantons ordnet die erforderlichen Massnahmen28 an.
+Die für den Wald zuständige Stelle des Kantons ordnet die erforderlichen Massnahmen27 an.
 2
 
 3
 
-Der Waldeigentümer führt die Massnahmen 29 aus.
+Der Waldeigentümer führt die Massnahmen28 aus.
 
 Art. 27*
 
 Wildschäden
 
 Die für den Wald zuständige Stelle des Kantons erhebt periodisch die Wildschadensituation und erarbeitet in Zusammenarbeit mit der für die Jagd zuständigen
-Stelle des Kantons Konzepte zur Verhütung von Wildschäden. 30
+Stelle des Kantons Konzepte zur Verhütung von Wildschäden. 29
 1
 
 IV. Förderungsmassnahmen und Finanzierung
@@ -582,27 +588,14 @@ Der Kanton fördert die Verwendung einheimischen Holzes, soweit dies technisch
 möglich und wirtschaftlich tragbar ist.
 1
 
-27
-28
-29
-30
-
-In Vollzug ab 1. Januar 2009.
-Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
-Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
-Vgl. Art. 31 der eidgV über den Wald vom 30. November 1992, SR 921.01.
-
-9
-
-651.1
 Art. 30*
 
 Kantonsbeiträge
 a) Ausrichtung
 1. Allgemein
 
-Der Kanton leistet im Rahmen der vom Kantonsrat bewilligten Kredite und unter
-den Voraussetzungen nach Art. 35 des Bundesgesetzes über den Wald vom 4. Oktober 199131 Beiträge an Massnahmen:
+Der Kanton leistet im Rahmen der vom Kantonsrat bewilligten Kredite und unter den Voraussetzungen nach Art. 35 des Bundesgesetzes über den Wald vom
+4. Oktober 199130 Beiträge an Massnahmen:
 a) zur Erhaltung und Pflege des Schutzwaldes;
 b) zur Förderung der Biodiversität, insbesondere von Waldreservaten und ökologischen Ergänzungsflächen im Wald;
 c) zum Schutz von Menschen und erheblichen Sachwerten vor Naturgefahren;
@@ -613,16 +606,31 @@ Er trägt die Kosten für Waldentwicklungspläne und deren Grundlagen, abzüglic
 allfälliger Bundesbeiträge.
 2
 
+27
+28
+29
+30
+
+Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
+Vgl. Art. 28 f. der eidgV über den Wald vom 30. November 1992, SR 921.01.
+Vgl. Art. 31 der eidgV über den Wald vom 30. November 1992, SR 921.01.
+SR 921.0.
+
+9
+
+651.1
 Er kann im Rahmen der vom Kantonsrat bewilligten Kredite mit Beiträgen unterstützen:
 1. forstliche Beratungs-, Versuchs- und Fortbildungstätigkeit;
-2. befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft für Werbung und Absatzförderung bei aussergewöhnlichem Holzanfall.
+2. befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft für Werbung und Absatzförderung bei aussergewöhnlichem Holzanfall;
+3.* Massnahmen zur Verhütung von Wildschaden im Wald.
 3
 
 Art. 30bis*
 
 2. Verbesserungen der Bewirtschaftungsbedingungen
 
-Betriebe der Waldwirtschaft erhalten Beiträge nach Art. 30 dieses Erlasses an Verbesserungen der Bewirtschaftungsbedingungen, wenn der Betrieb:
+Betriebe der Waldwirtschaft erhalten Beiträge nach Art. 30 dieses Erlasses an
+Verbesserungen der Bewirtschaftungsbedingungen, wenn der Betrieb:
 a) nach betriebswirtschaftlichen Grundsätzen geführt wird;
 b) sich, sofern er keine hinreichende Betriebsgrösse aufweist, an einer überbetrieblichen Zusammenarbeit oder an einer Betriebsgemeinschaft beteiligt.
 1
@@ -641,19 +649,9 @@ b) Rückerstattung
 Die über den Kantonsbeitrag verfügende Behörde fordert diesen ganz oder teilweise zurück, wenn:
 a) unterstützte Massnahmen nicht ordnungsgemäss durchgeführt werden;
 b) unterstützte Werke ihrem Zweck entfremdet oder nicht ordnungsgemäss unterhalten werden;
-1
-
-31
-
-10
-
-SR 921.0.
-
-651.1
-c)
-
-Bedingungen und Auflagen im Zusammenhang mit der Leistung von
+c) Bedingungen und Auflagen im Zusammenhang mit der Leistung von
 Kantonsbeiträgen missachtet werden.
+1
 
 Rückerstattungs- und Unterhaltspflicht können im Grundbuch angemerkt werden. Die Rückerstattungspflicht erlischt 30 Jahre nach Abnahme der Schlussabrechnung.
 2
@@ -665,17 +663,26 @@ bleiben vorbehalten.
 Art. 32*
 
 Kosten der Waldregion aufgrund des Leistungsauftrags
-a) Umfang3233
+a) Umfang3132
 
 Die Kosten, die der Waldregion aus der Erfüllung des Leistungsauftrags entstehen, werden gesondert erfasst nach den Aufwendungen für:
 a) hoheitliche Aufgaben;
-b) Unterstützungsaufgaben;
-c) den Waldrat.
 1
 
+31
+32
+
+10
+
+Art. 4 Abs. 2 dieses Erlasses.
+In Vollzug ab 1. Januar 2009.
+
+651.1
+b) Unterstützungsaufgaben;
+c) den Waldrat.
 Art. 33*
 
-b) Kostenbeteiligung34
+b) Kostenbeteiligung33
 
 Die Kosten der Waldregion für:
 a) hoheitliche Aufgaben tragen der Kanton zu 75 Prozent und die politischen
@@ -687,34 +694,19 @@ c) den Waldrat trägt der Kanton.
 
 Art. 34*
 
-c) Kostenschlüssel35
+c) Kostenschlüssel34
 
-Die politischen Gemeinden leisten ihren Kostenanteil nach Waldfläche und Einwohnerzahl36. Waldfläche und Einwohnerzahl werden gleich gewichtet.
+Die politischen Gemeinden leisten ihren Kostenanteil nach Waldfläche und
+Einwohnerzahl35. Waldfläche und Einwohnerzahl werden gleich gewichtet.
 1
 
 Die Waldeigentümer leisten ihren Kostenanteil nach dem Ertragswert ihres
 Waldes.
 2
 
-32
-33
-34
-35
-36
-
-Art. 4 Abs. 2 dieses Erlasses.
-In Vollzug ab 1. Januar 2009.
-In Vollzug ab 1. Januar 2009.
-In Vollzug ab 1. Januar 2009.
-Die Einwohnerzahl wird nach der ständigen Bevölkerung bemessen; Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über die Durchführung von statistischen Erhebungen des Bundes, SR 431.012.1,
-Anhang 1.
-
-11
-
-651.1
 Art. 34bis*
 
-d) Veranlagung und Bezug der Waldeigentümeranteile 37
+d) Veranlagung und Bezug der Waldeigentümeranteile36
 
 Die politische Gemeinde veranlagt und bezieht für den Kanton die Kostenanteile
 der Waldeigentümer zusammen mit der Grundsteuer.
@@ -723,7 +715,7 @@ der Waldeigentümer zusammen mit der Grundsteuer.
 Art. 34ter*
 
 e) Globalkredit
-1. Bereitstellung38
+1. Bereitstellung37
 
 Zur Deckung der Kosten nach Art. 32 dieses Erlasses steht der Waldregion ein
 Globalkredit zur Verfügung.
@@ -733,10 +725,29 @@ Globalkredit zur Verfügung.
 
 Der Kantonsrat beschliesst den Globalkredit mit dem Voranschlag.
 
-Art. 34quater* 2. Abweichungen39
+Art. 34quater* 2. Abweichungen38
 Positive und negative Abweichungen vom Globalkredit werden der Globalkreditrückstellung zugewiesen.
 1
 
+33
+34
+35
+
+36
+37
+38
+
+In Vollzug ab 1. Januar 2009.
+In Vollzug ab 1. Januar 2009.
+Die Einwohnerzahl wird nach der ständigen Bevölkerung bemessen; Grundlage ist die eidgenössische Statistik des jährlichen Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über die Durchführung von statistischen Erhebungen des Bundes, SR 431.012.1,
+Anhang 1.
+In Vollzug ab 1. Januar 2009.
+In Vollzug ab 1. Januar 2009.
+In Vollzug ab 1. Januar 2009.
+
+11
+
+651.1
 Die zurückgestellten Mittel dürfen nur für Zwecke verwendet werden, für deren
 Erfüllung sie im Globalkredit eingestellt wurden.
 2
@@ -744,7 +755,7 @@ Erfüllung sie im Globalkredit eingestellt wurden.
 Eine Unterdeckung der Globalkreditrückstellung wird innert dreier Jahre ausgeglichen.
 3
 
-Art. 34quinquies* Weitere Kosten der Waldregion40
+Art. 34quinquies* Weitere Kosten der Waldregion39
 Die Waldregion übernimmt die weiteren Aufgaben nach Art. 4 Abs. 3 dieses Erlasses wenigstens kostendeckend.
 1
 
@@ -756,32 +767,18 @@ und die Waldeigentümer der Waldregion den Fehlbetrag. Die Regierung regelt
 Kostenteiler und Verfahren durch Verordnung.
 3
 
-37
-38
-39
-40
-
-12
-
-In Vollzug ab 1. Januar 2009.
-In Vollzug ab 1. Januar 2009.
-In Vollzug ab 1. Januar 2009.
-In Vollzug ab 1. Januar 2009.
-
-651.1
 Art. 35*
 
-Kostentragung durch Dritte41
+Kostentragung durch Dritte40
 
-Für angeordnete forstliche Massnahmen 42 können die nach Abzug der Bundesund Kantonsbeiträge verbleibenden Kosten der politischen Gemeinde oder Dritten
-überbunden werden, wenn sie daraus einen Nutzen ziehen.
+Für angeordnete forstliche Massnahmen41 können die nach Abzug der Bundesund Kantonsbeiträge verbleibenden Kosten der politischen Gemeinde oder Dritten überbunden werden, wenn sie daraus einen Nutzen ziehen.
 1
 
 Art. 36*
 
 Investitionskredite
 
-Die für den Wald zuständige Stelle des Kantons kann für die vom Bund zur Verfügung gestellten Investitionskredite 43 Sicherheiten verlangen.
+Die für den Wald zuständige Stelle des Kantons kann für die vom Bund zur Ver fügung gestellten Investitionskredite42 Sicherheiten verlangen.
 1
 
 Art. 37*
@@ -794,6 +791,21 @@ Der Kanton führt eine Spezialfinanzierung, welcher Ersatzabgaben und Ausgleichs
 Die Mittel der Spezialfinanzierung werden für Kantonsbeiträge an Walderhaltungsmassnahmen verwendet.
 2
 
+39
+40
+41
+42
+
+12
+
+In Vollzug ab 1. Januar 2009.
+In Vollzug ab 1. Januar 2009.
+Insbesondere Art. 19 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 15 ff.
+der eidgV über den Wald vom 30. November 1992, SR 921.01.
+Art. 40 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 60 ff. der eidgV über
+den Wald vom 30. November 1992, SR 921.01.
+
+651.1
 Art. 38*
 
 Forstreserve
@@ -817,23 +829,10 @@ Mit Busse bis Fr. 20 000.– wird bestraft, wer vorsätzlich oder fahrlässig:
 a) im Wald bauliche Vorhaben ohne forstrechtliche Bewilligung erstellt, zweckentfremdet oder erweitert oder die Bedingungen und Auflagen missachtet;
 b) im Waldbestand verbotene Freizeitbetätigungen ausübt;
 c) ohne Bewilligung nachteilige Nutzungen vornimmt;
-1
-
-41
-42
-43
-
-In Vollzug ab 1. Januar 2009.
-Insbesondere Art. 19 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 15 ff.
-der eidgV über den Wald vom 30. November 1992, SR 921.01.
-Art. 40 des BG über den Wald vom 4. Oktober 1991, SR 921.0, und Art. 60 ff. der eidgV über
-den Wald vom 30. November 1992, SR 921.01.
-
-13
-
-651.1
 d) Lebensräume von Pflanzen und wildlebenden Tieren in schwerwiegender
 Weise beeinträchtigt, die Meldepflicht für Veranstaltungen missachtet, Veranstaltungen ohne Bewilligung durchführt oder Bedingungen und Auflagen verletzt.
+1
+
 2
 
 Versuch und Gehilfenschaft sind strafbar.
@@ -844,7 +843,7 @@ Versuch und Gehilfenschaft sind strafbar.
 
 Art. 40*
 
-Polizeiliche Befugnisse und Anzeigepflicht 44
+Polizeiliche Befugnisse und Anzeigepflicht43
 
 Die für den Wald zuständige Stelle des Kantons hat bei begründetem Verdacht
 der Widerhandlung gegen die Waldgesetzgebung folgende polizeilichen Befugnisse:
@@ -862,6 +861,13 @@ Sie weist sich bei Amtshandlungen aus.
 
 Sie zeigt Widerhandlungen gegen die Waldgesetzgebung an.
 
+43
+
+In Vollzug ab 1. Januar 2009.
+
+13
+
+651.1
 Art. 41
 
 Ergänzendes Recht
@@ -878,28 +884,21 @@ g) Verwendung umweltgefährdender Stoffe im Wald.
 Die Regierung kann im Rahmen des Vollzugs der Waldgesetzgebung Vereinbarungen mit anderen Kantonen und Staaten abschliessen.
 2
 
-44
-
-14
-
-In Vollzug ab 1. Januar 2009.
-
-651.1
 Art. 42
 
-45
+44
 
 Art. 43
 
-46
+45
 
 Art. 44
 
-47
+46
 
 Art. 45
 
-48
+47
 
 Art. 46
 
@@ -907,7 +906,7 @@ Aufhebung bisherigen Rechts
 
 1
 
-Das Forstgesetz vom 1. Dezember 197049 wird aufgehoben.
+Das Forstgesetz vom 1. Dezember 197048 wird aufgehoben.
 
 Art. 47
 
@@ -927,6 +926,21 @@ Der Waldbaufond wird bei Vollzugsbeginn dieses Gesetzes aufgelöst.
 Das Fondvermögen wird der Spezialfinanzierung für Walderhaltungsmassnahmen zugeführt.
 2
 
+44
+45
+46
+47
+48
+
+14
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 30–28 (sGS 651.1).
+
+651.1
 Art. 49
 
 c) Forstreservefond
@@ -941,18 +955,6 @@ Art. 50
 Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
-
-45
-46
-47
-48
-49
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 30–28 (sGS 651.1).
 
 15
 
@@ -977,6 +979,7 @@ Art. 10
 Art. 12
 Art. 13
 Art. 15
+Art. 15, Abs. 1
 Art. 17
 Art. 18
 Art. 19
@@ -989,6 +992,7 @@ Art. 27
 Art. 28
 Art. 29
 Art. 30
+Art. 30, Abs. 3, 3.
 Art. 30bis
 Art. 30ter
 Art. 31
@@ -998,7 +1002,6 @@ Art. 34
 Art. 34bis
 Art. 34ter
 Art. 34quater
-Art. 34quinquies
 
 16
 
@@ -1032,13 +1035,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1061,6 +1065,7 @@ nGS-Fundstelle
 41–80
 41–80
 41–80
+2015-063
 41–80
 41–80
 41–80
@@ -1073,9 +1078,9 @@ nGS-Fundstelle
 41–80
 41–80
 43–40
+2015-063
 41–80
 43–40
-41–80
 41–80
 41–80
 41–80
@@ -1102,6 +1107,7 @@ Erlassdatum
 01.08.2006
 01.06.2006
 01.06.2006
+18.11.2014
 01.08.2006
 01.08.2006
 01.08.2006
@@ -1114,9 +1120,9 @@ Erlassdatum
 01.08.2006
 01.08.2006
 23.09.2007
+18.11.2014
 01.08.2006
 23.09.2007
-01.08.2006
 01.08.2006
 01.08.2006
 01.08.2006
@@ -1143,6 +1149,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1155,10 +1162,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2016
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1168,6 +1175,7 @@ keine Angabe
 
 651.1
 Bestimmung
+Art. 34quinquies
 Art. 35
 Art. 36
 Art. 37
@@ -1176,6 +1184,7 @@ Art. 39
 Art. 40
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 geändert
@@ -1188,6 +1197,7 @@ nGS-Fundstelle
 41–80
 41–80
 41–80
+41–80
 42–30
 41–80
 
@@ -1196,10 +1206,12 @@ Erlassdatum
 01.08.2006
 01.08.2006
 01.08.2006
+01.08.2006
 21.11.2006
 01.08.2006
 
 Vollzugsbeginn
+01.01.2009
 01.01.2009
 keine Angabe
 keine Angabe
@@ -1395,6 +1407,8 @@ Erlassdatum
 23.09.2007
 23.09.2007
 01.08.2008
+18.11.2014
+18.11.2014
 
 18
 
@@ -1412,6 +1426,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2016
+01.04.2016
 
 Bestimmung
 Art. 34bis
@@ -1427,6 +1443,8 @@ Art. 39
 Art. 30
 Art. 30ter
 Art. 5ter
+Art. 15, Abs. 1
+Art. 30, Abs. 3, 3.
 
 Änderungstyp
 eingefügt
@@ -1441,6 +1459,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -1457,3 +1477,5 @@ nGS-Fundstelle
 43–40
 43–40
 41–80
+2015-063
+2015-063
