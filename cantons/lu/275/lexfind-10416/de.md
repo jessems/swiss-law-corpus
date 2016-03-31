@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/55346/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/55347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010 (Stand 1. November 2015)
+vom 14. Dezember 2010 (Stand 1. April 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
@@ -30,7 +30,7 @@ beschliesst:
 
 Gliederung
 Die Staatsanwaltschaft gliedert sich in die Oberstaatsanwaltschaft, die Abteilung
-Zentrale Dienste und fünf untersuchungsführende Abteilungen.
+Zentrale Dienste und sechs untersuchungsführende Abteilungen. *
 1
 
 2
@@ -39,7 +39,7 @@ Die untersuchungsführenden Abteilungen 1, 2 und 3 mit Sitz in Kriens, Emmen und
 Sursee führen in den drei Gebieten des Kantons gemäss Anhang Strafverfahren durch.
 3
 
-Die Abteilung Spezialdelikte und die Jugendanwaltschaft führen im ganzen Kantonsgebiet Strafverfahren durch.
+Die Abteilung Spezialdelikte, die Abteilung Wirtschaftsdelikte und die Jugendanwaltschaft führen im ganzen Kantonsgebiet Strafverfahren durch. *
 1
 2
 3
@@ -122,22 +122,28 @@ Nr. 275
 § 5
 
 Aufgaben der untersuchungsführenden Abteilungen
-Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und
-Vermögenskriminalität, die umfangreiche Untersuchungen erfordern oder in rechtlicher
-oder tatsächlicher Hinsicht komplex sind.
+Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet der schweren Betäubungsmittel-, der schweren Vermögens- und der Internetkriminalität sowie
+Strafverfahren zu Bestechung und Menschenhandel und gegen Intensivtäterinnen und
+-täter. *
 1
 
 2
 
-Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 20097 zu erledigen sind (§ 71 JusG). *
+Die Abteilung Wirtschaftsdelikte bearbeitet insbesondere Fälle aus dem Gebiet des
+kaufmännischen und wirtschaftlichen Verkehrs, die umfangreich sowie rechtlich und
+sachverhaltsmässig komplex sind oder deren Untersuchung umfassende Kenntnisse im
+Finanz- und Rechnungswesen erfordert. *
 3
 
-Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der
-Abteilung Spezialdelikte und der Jugendanwaltschaft erledigt werden, und weitere von
-der Oberstaatsanwaltschaft zugewiesene Geschäfte.
+Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 20097 zu erledigen sind (§ 71 JusG). *
 4
 
-In dringlichen Angelegenheiten können strafprozessuale Massnahmen vor der Zuteilung getroffen werden.
+Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der
+Abteilung Spezialdelikte, der Abteilung Wirtschaftsdelikte und der Jugendanwaltschaft
+erledigt werden, und weitere von der Oberstaatsanwaltschaft zugewiesene Geschäfte. *
+5
+
+In dringlichen Angelegenheiten können strafprozessuale Massnahmen vor der Zuteilung getroffen werden. *
 
 § 6
 
@@ -176,17 +182,19 @@ i.
 Durchführung von Vergleichsverhandlungen,
 j.
 Mitteilungen über den Abschluss der Untersuchung.
-2
-Der zuständige Staatsanwalt oder die zuständige Staatsanwältin kann den Staatsanwalts-Assistentinnen und -Assistenten im Einzelfall die Erledigung weiterer untergeordneter Untersuchungshandlungen übertragen.
 1
 
 7
 
-SR 312.1 (AS 2010 1573)
+SR 312.1
 
 4
 
 Nr. 275
+
+2
+
+Der zuständige Staatsanwalt oder die zuständige Staatsanwältin kann den Staatsanwalts-Assistentinnen und -Assistenten im Einzelfall die Erledigung weiterer untergeordneter Untersuchungshandlungen übertragen.
 
 § 8
 
@@ -241,16 +249,16 @@ Zentralen Dienste, gegen Jugendliche bei der Jugendanwaltschaft ein.
 Die Übertretungsstrafrichterinnen und -richter bei den Zentralen Diensten verfolgen
 und beurteilen die von der Luzerner Polizei zur Anzeige gebrachten Übertretungen. *
 3
-4
 
 Sie entscheiden über Einsprachen gegen Strafbefehle. *
-
-In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die
-zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin. *
 
 Nr. 275
 
 5
+
+4
+
+In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin. *
 
 § 12
 
@@ -273,8 +281,7 @@ Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 14 der Vost
 Biometrische erkennungsdienstliche Daten und DNA-Profile
 Die Staatsanwaltschaft ist die zentrale kantonale Stelle für die Meldung des Eintretens
 der gesetzlichen Voraussetzungen für die Löschung der Daten von Personen und von
-Spuren gemäss Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 20139 und für die Löschung von Profilen
-gemäss Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 200410 an den Bund.
+Spuren gemäss Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 20139 und für die Löschung von Profilen gemäss Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 200410 an den Bund.
 1
 
 4 Zusammenarbeit mit Behörden
@@ -293,7 +300,6 @@ Weisungen und Aufträge.
 
 Das Polizeikommando legt Dienstbefehle, die das Vorgehen im Ermittlungsverfahren
 regeln, dem Oberstaatsanwalt oder der Oberstaatsanwältin zur Genehmigung vor.
-
 8
 9
 10
@@ -314,8 +320,7 @@ a.
 das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
 b. * die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei
 Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte
-und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben
-gemäss dem Gesundheitsgesetz vom 13. September 200511 gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
+und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 200511 gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
 c.
 die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische
 oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet,
@@ -471,8 +476,15 @@ Nr. 275
 Element
 Erlass
 Ingress
+§ 1 Abs. 1
+§ 1 Abs. 3
 § 4 Abs. 2
+§ 5 Abs. 1
 § 5 Abs. 2
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 5 Abs. 5
 § 11 Abs. 2
 § 11 Abs. 3
 § 11 Abs. 4
@@ -485,8 +497,15 @@ Ingress
 Beschlussdatum
 14.12.2010
 22.09.2015
+13.10.2015
+13.10.2015
 28.08.2012
+13.10.2015
 28.08.2012
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
 03.02.2015
 03.02.2015
 03.02.2015
@@ -499,8 +518,15 @@ Beschlussdatum
 Inkrafttreten
 01.01.2011
 01.11.2015
+01.04.2016
+01.04.2016
 01.09.2012
+01.04.2016
 01.09.2012
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 01.03.2015
 01.03.2015
 01.03.2015
@@ -513,8 +539,15 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -527,8 +560,15 @@ eingefügt
 Fundstelle G
 G 2010 350
 G 2015 238
+G 2015 248
+G 2015 248
 G 2012 227
+G 2015 248
 G 2012 227
+G 2015 248
+G 2015 248
+G 2015 248
+G 2015 248
 G 2015 82
 G 2015 82
 G 2015 82
@@ -556,6 +596,13 @@ Beschlussdatum
 03.02.2015
 22.09.2015
 22.09.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
 
 Inkrafttreten
 01.01.2011
@@ -570,6 +617,13 @@ Inkrafttreten
 01.03.2015
 01.11.2015
 01.11.2015
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 
 Element
 Erlass
@@ -584,6 +638,13 @@ Erlass
 § 11 Abs. 4
 Ingress
 § 12a
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 5 Abs. 5
 
 Änderung
 Erstfassung
@@ -596,6 +657,13 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 
@@ -612,3 +680,10 @@ G 2015 82
 G 2015 82
 G 2015 238
 G 2015 238
+G 2015 248
+G 2015 248
+G 2015 248
+G 2015 248
+G 2015 248
+G 2015 248
+G 2015 248
