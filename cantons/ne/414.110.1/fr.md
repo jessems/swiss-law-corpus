@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/57529/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/57531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ juillet
 Règlement
 général des filières de maturité professionnelle
 
-Etat en
-août 2015
+Etat au
+er
+1 avril 2016
 
 La Cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -533,14 +534,14 @@ sur l'année en filière maturité post-CFC.
 Le dossier relatif au TIP remis après le délai imparti est sanctionné par la note
 1.0. S'il n'est pas du tout rendu, l'accès à l'examen oral est refusé et le TIP est
 sanctionné par la note 1.0.
-Calcul des notes
-
-Art. 39 1La note d'école correspond à la moyenne des notes de tous les
-bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 
 7
 
 414.110.1
+Calcul des notes
+
+Art. 395) 1La note d'école correspond à la moyenne des notes de tous les
+bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 2
 
 La note d'examen correspond à la prestation notée ou à la moyenne des
@@ -548,7 +549,7 @@ prestations d'examen dans la branche considérée. Elle est arrondie au demipoin
 3
 
 La note de branche correspond soit à la note d'école, soit à la combinaison de
-la note d'école et de la note d'examen, arrondie à la première décimale.
+la note d'école et de la note d'examen, arrondie au demi-point ou à l'entier.
 4
 
 La note globale correspond à la moyenne des notes de branche, arrondie à la
@@ -613,15 +614,21 @@ parties évaluées à remanier;
 b) le travail interdisciplinaire dans les branches (TIB) doit faire l'objet d'un
 examen oral s'il est insuffisant;
 c) la note d'école (TIB) est prise en compte si elle est suffisante.
+
+5)
+
+8
+
+er
+
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+
+414.110.1
 4
 
 Si une personne suit l'enseignement pendant au moins deux semestres en
 vue de répéter l'examen final, seules les nouvelles notes d'école comptent
 dans le calcul des notes.
-
-8
-
-414.110.1
 5
 
 Lorsque la personne ne suit pas d'enseignement, seule compte la note
@@ -679,7 +686,6 @@ professionnelle.
 
 En dérogation à la lettre c), une insuffisance supplémentaire, mais supérieure
 ou égale à 3.0 est admise dans les branches de la formation CFC.
-
 9
 
 414.110.1
@@ -741,8 +747,8 @@ temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)5);
-b) filière selon le modèle 3+1 (concentré)6).
+a) filière selon le modèle 3i (intégré)6);
+b) filière selon le modèle 3+1 (concentré)7).
 
 Promotion dans la
 filière CFC/MP
@@ -755,12 +761,9 @@ Art. 53 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
 non-promotion pour les branches CFC et qui n'a bénéficié d'aucune promotion
 conditionnelle dans le profil M, est soit promu conditionnellement dans le profil
 M ou soit recommandé pour un passage en profil E.
-2
 
-L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC et qui a déjà bénéficié d'une promotion
-conditionnelle en profil M, peut :
-5)
 6)
+7)
 
 10
 
@@ -768,6 +771,10 @@ RSN 414.110.15.1
 RSN 414.110.15.2
 
 414.110.1
+2
+
+L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC et qui a déjà bénéficié d'une promotion
+conditionnelle en profil M, peut :
 - redoubler dans le profil M;
 - redoubler dans le profil E;
 - poursuivre dans le profil E s'il a une moyenne générale de 4.0 et un écart à
@@ -801,6 +808,16 @@ Economie et droit
 écrit
 écrit
 
+Prise en compte
+Art. 54a8) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
+des notes de
+la formation professionnelle initiale d'Employée de commerce/employé de
+branche de
+commerce avec certificat fédéral de capacité (CFC), du 26 septembre 20119),
+maturité dans le
+CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
+commerce profil E, sont arrondies au demi-point ou à l'entier.
+voie duale
 Articulation de la
 maturité
 professionnelle
@@ -842,9 +859,21 @@ environnement
 
 Français
 Allemand/Anglais/Italien
+
+8)
+9)
+
 Economie
 Société
 
+er
+
+Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
+RS 412.101.221.73
+
+11
+
+414.110.1
 CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
@@ -854,9 +883,6 @@ maturités professionnelles santé et travail social, modèle intégré, les él
 promus du degré 11 de la section de maturités et les élèves ayant réussi le
 cours de maturité et sensibilisation à la profession.
 
-11
-
-414.110.1
 Promotion pour le
 CFC d'assistante
 ou d'assistant en
@@ -932,9 +958,6 @@ Allemand
 Anglais
 Mathématiques
 Sciences naturelles branche 1
-(chimie, biologie)
-Sciences naturelles branche 2
-(Physique)
 
 12
 
@@ -943,10 +966,15 @@ Forme
 écrit et oral
 écrit et oral
 écrit
+
+414.110.1
+(chimie, biologie)
+Sciences naturelles branche 2
+(Physique)
+
 écrit
 écrit
 
-414.110.1
 CHAPITRE 5
 Maturité technique, architecture et sciences de la vie
 Admission en
@@ -1014,15 +1042,15 @@ droit qui redoublent ou qui répètent une année.
 
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
-Abrogation
-
-Art. 66 Le présent règlement abroge:
-
 13
 
 414.110.1
+Abrogation
+
+Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-19997).
+199910).
+
 Recours
 
 Art. 67 1Les décisions rendues en application du présent règlement peuvent
@@ -1031,10 +1059,10 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19798).
+et la juridiction administratives (LPJA), du 27 juin 197911).
 
-7)
-8)
+10)
+11)
 
 14
 
