@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.153"
 title: "Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/99/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/193729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ format: "pdf"
 Verordnung
 über die Gebühren und die Benutzung von kantonalen
 Gebäuden und Anlagen
-Vom 22. März 2001 (Stand 1. Januar 2013)
+Vom 22. März 2001 (Stand 1. April 2016)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 45 des Organisationsgesetzes vom 26. März 1985 1) und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 2),
+gestützt auf § 45 des Organisationsgesetzes vom 26. März 1985 1) und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November
+1977 2),
 beschliesst:
 § 1
 Grundsatz und Geltungsbereich
@@ -35,8 +36,7 @@ Verträge über die gemeinsame Finanzierung und Nutzung von kantonalen Gebäuden
 Für militärische Nutzungen gelten die Weisungen und Entschädigungsansätze des
 Bundesamtes für Betriebe des Heeres (BABHE), Sektion Truppenrechnungswesen.
 6
-Für besondere Gebäude und Anlagen sowie für besondere Anlässe kann der Regierungsrat die Benutzungsbestimmungen und -gebühren in Abweichung zu dieser
-Verordnung festlegen.
+Für besondere Gebäude und Anlagen sowie für besondere Anlässe kann der Regierungsrat die Benutzungsbestimmungen und -gebühren in Abweichung zu dieser Verordnung festlegen.
 
 1)
 2)
@@ -45,7 +45,7 @@ SAR 153.100
 SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2001 S. 87
+2001 S. 87
 
 1
 
@@ -66,8 +66,21 @@ massgebend.
 5
 Verwaltungsintern werden Benutzungsgebühren und Hauswartsentschädigungen
 nur dann erhoben, wenn dies für den Nachweis der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich ist.
+§ 2a * Parkplatzgebühren generell
+1
+Das Parkieren auf vom Kanton zur Verfügung gestellten Autoparkplätzen ist grundsätzlich gebührenpflichtig. Ausgenommen sind die Standorte gemäss Anhang 2.
+2
+Die Gebührenansätze sind in Anhang 1 Ziff. 9 geregelt.
+§ 2b * Parkplatzgebühren für das Personal des Kantons
+1
+Die Gebührenansätze für das Personal des Kantons sind in Anhang 1 Ziff. 10 geregelt. Die Gebührenpflicht besteht von Montag bis Freitag von 08:00 bis 17:00 Uhr.
+2
+Als Personal des Kantons gemäss dieser Bestimmung gelten alle Personalgruppen
+der kantonalen Verwaltung und der Gerichte sowie die Mitglieder des Grossen Rats
+und des Regierungsrats.
 § 3
 Gebührenberechnung
+1
 Die im Anhang unter Ziffer 1–5 aufgeführten Benutzungsgebühren gelten für einen
 Halbtag oder einen Abend. Für eine ganztägige Benutzung (inkl. Abend) werden
 zwei Halbtage verrechnet.
@@ -81,7 +94,12 @@ Sind bei der semesterweisen Benutzung die Gebäude und Anlagen an Feiertagen
 und während der Schulferien nicht benutzbar, entsteht kein Anspruch auf Rückerstattung.
 5
 Die Gebühren beinhalten die Benutzung der Standardeinrichtung. Zusätzlich bereitzustellende Geräte und Einrichtungen sind separat zu entschädigen.
+
+2
+
+661.153
 6
+
 In den Gebühren für die Benutzung von Klavier, Konzertflügel und Orgel ist das
 Stimmen dieser Instrumente nicht enthalten.
 7
@@ -91,19 +109,11 @@ Energie, Wasser und Heizung inbegriffen. Der über den Normalgebrauch hinausgehe
 Die Mindestgebühr für eine einmalige Nutzung beträgt Fr. 20.–, für eine semesterweise Benutzung Fr. 120.–.
 9
 Das Inkasso der Gebühren erfolgt in der Regel im Voraus.
-1
-
 § 4
 Gebührenerhöhung
-Die im Anhang unter Ziffer 1–6 aufgeführten Benutzungsgebühren können um
-maximal 50 % erhöht werden, wenn die Kosten nicht gedeckt werden oder wenn die
-Nachfrage Erhöhungen zulässt.
-
 1
-
-2
-
-661.153
+Die im Anhang unter Ziffer 1–6 aufgeführten Benutzungsgebühren können um maximal 50 % erhöht werden, wenn die Kosten nicht gedeckt werden oder wenn die
+Nachfrage Erhöhungen zulässt.
 § 5
 Gebührenermässigung
 1
@@ -124,19 +134,20 @@ Die Mindestgebühr nach § 3 Abs. 8 sowie der Zuschlag für elektrische Energie,
 Wasser und Heizung werden nicht ermässigt.
 § 6
 Hauswartsentschädigungen
-Die Entschädigung für die Hauswartsdienste sowie die Verrechnung anderer personeller Leistungen werden nach Aufwand bemessen. Sie können nicht reduziert
-werden. Bei regelmässiger Benutzung eines Gebäudes oder einer Anlage kann die
-Hauswartsentschädigung nach Massgabe des durchschnittlichen Aufwands pauschaliert werden.
+1
+Die Entschädigung für die Hauswartsdienste sowie die Verrechnung anderer personeller Leistungen werden nach Aufwand bemessen. Sie können nicht reduziert werden. Bei regelmässiger Benutzung eines Gebäudes oder einer Anlage kann die Hauswartsentschädigung nach Massgabe des durchschnittlichen Aufwands pauschaliert
+werden.
 2
 Bei Inanspruchnahme der Hauswartsdienste oder anderer personeller Leistungen
-wird im Minimum eine Viertelstunde verrechnet. Angebrochene Viertelstunden
-werden voll verrechnet.
-3
-An Werktagen zwischen 20 Uhr und 7 Uhr, an Samstagen sowie an Sonn- und
-Feiertagen wird ein Zuschlag von 40 % auf den Stundenansätzen gemäss Ziffer 8
-des Anhangs zu dieser Verordnung erhoben.
-1
+wird im Minimum eine Viertelstunde verrechnet. Angebrochene Viertelstunden werden voll verrechnet.
 
+3
+
+661.153
+3
+
+An Werktagen zwischen 20 Uhr und 7 Uhr, an Samstagen sowie an Sonn- und Fei ertagen wird ein Zuschlag von 40 % auf den Stundenansätzen gemäss Ziffer 8 des
+Anhangs zu dieser Verordnung erhoben.
 § 7
 Vollzug
 1
@@ -144,16 +155,11 @@ Die Staatskanzlei, die Departemente und die Justizleitung (im Folgenden als Depa
 2
 Sie bestimmen die für den Vollzug zuständigen Amtsstellen.
 3
-Die Departemente erlassen die notwendigen Benutzungsreglemente und regeln
-deren Vollzug.
+Die Departemente erlassen die notwendigen Benutzungsreglemente und regeln deren Vollzug.
 § 8
 Zuständigkeiten der Amtsstellen
 1
 Die von den Departementen bezeichneten Amtsstellen erstellen die Belegungspläne, erteilen die Benutzungsbewilligungen und sind für die organisatorischen Anordnungen sowie für das Inkasso der Gebühren und der Hauswartsentschädigungen zuständig.
-
-3
-
-661.153
 § 9
 Rechte und Pflichten der Nutzungsberechtigten
 1
@@ -172,6 +178,7 @@ Nutzungsberechtigten auferlegt.
 Das Nichtbefolgen von Anordnungen kann die Verweigerung von weiteren Benutzungsbewilligungen auf unbestimmte Zeit nach sich ziehen.
 § 10
 Haftung
+1
 Die Haftung für Schäden aus der Benutzung richtet sich nach den Bestimmungen
 des Bundeszivilrechts.
 2
@@ -179,56 +186,54 @@ des Bundeszivilrechts.
 3
 …*
 4
-Die Benutzungsbewilligung kann vom Vorliegen einer Haftpflichtversicherung
-abhängig gemacht werden.
-1
+Die Benutzungsbewilligung kann vom Vorliegen einer Haftpflichtversicherung abhängig gemacht werden.
 
+4
+
+661.153
 § 11 * Rechtsmittel
-Gegen Entscheide über die Benutzung von kantonalen Gebäuden und Anlagen
-kann innert 30 Tagen seit Zustellung beim zuständigen Departement Einsprache
-erhoben werden.
-
 1
-
+Gegen Entscheide über die Benutzung von kantonalen Gebäuden und Anlagen
+kann innert 30 Tagen seit Zustellung beim zuständigen Departement Einsprache erhoben werden.
 § 12
 Gebührenanpassungen
+1
 Der Regierungsrat passt die Gebühren- und Entschädigungsansätze periodisch der
 Kostenentwicklung an.
 2
 Die Erhöhung erfolgt in der Regel sobald der Landesindex der Konsumentenpreise
 seit der letzten Anpassung um mehr als 5 % angestiegen ist.
-1
-
 § 13
 Aufhebung bisherigen Rechts
 1
 Die Gebühren- und Benutzungsordnung für die kantonalen Schulanlagen vom
 23. Juni 1986 1) ist aufgehoben.
-
-1)
-
-4
-
-AGS Bd. 12 S. 55
-
-661.153
 § 14
 Änderung bisherigen Rechts
 1
 Die Verordnung über die Schweizerische Bauschule Aarau (SBA) vom 12. Juli
-2000 1)wird wie folgt geändert:
+2000 2)wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 15
 Übergangsbestimmung
 1
-Bestehende Vereinbarungen und Verträge mit nutzungsberechtigten Dritten sind
-innert sechs Monaten nach Inkrafttreten dieser Verordnung oder auf den nächstmöglichen Kündigungstermin anzupassen. Ausgenommen sind Verträge über die gemeinsame Finanzierung und Nutzung von kantonalen Gebäuden und Anlagen gemäss § 1 Abs. 4.
+Bestehende Vereinbarungen und Verträge mit nutzungsberechtigten Dritten sind innert sechs Monaten nach Inkrafttreten dieser Verordnung oder auf den nächstmöglichen Kündigungstermin anzupassen. Ausgenommen sind Verträge über die gemeinsame Finanzierung und Nutzung von kantonalen Gebäuden und Anlagen gemäss § 1
+Abs. 4.
 § 16
 Publikation und Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli
 2001 in Kraft.
 
+1)
+2)
+
+AGS Bd. 12 S. 55
+AGS 2000 S. 123 (SAR 422.711)
+
+5
+
+661.153
 Aarau, 22. März 2001
 
 Regierungsrat Aargau
@@ -237,11 +242,7 @@ WERTLI
 Staatsschreiber
 PFIRTER
 
-1)
-
-AGS 2000 S. 123 (SAR 422.711)
-
-5
+6
 
 661.153
 
@@ -253,8 +254,10 @@ Beschluss
 13.01.2010
 13.01.2010
 27.06.2012
-
-6
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 Inkrafttreten
 01.02.2003
@@ -263,6 +266,10 @@ Inkrafttreten
 01.03.2010
 01.03.2010
 01.01.2013
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
 
 Element
 § 5 Abs. 2bis
@@ -271,6 +278,10 @@ Element
 § 10 Abs. 2
 § 10 Abs. 3
 § 7 Abs. 1
+§ 2a
+§ 2b
+Anhang 1
+Anhang 2
 
 Änderung
 eingefügt
@@ -279,65 +290,92 @@ totalrevidiert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2003 S. 27
-AGS 2003 S. 27
-AGS 2008 S. 467
-AGS 2010 S. 31
-AGS 2010 S. 31
-AGS 2012/5-9
+2003 S. 27
+2003 S. 27
+2008 S. 467
+2010 S. 31
+2010 S. 31
+2012/5-09
+2016/1-04
+2016/1-04
+2016/1-04
+2016/1-04
+
+7
 
 661.153
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 2a
+§ 2b
 § 5 Abs. 2bis
 § 5 Abs. 3
 § 7 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3
 § 11
+Anhang 1
+Anhang 2
+
+8
 
 Beschluss
+11.11.2015
+11.11.2015
 22.01.2003
 22.01.2003
 27.06.2012
 13.01.2010
 13.01.2010
 21.05.2008
+11.11.2015
+11.11.2015
 
 Inkrafttreten
+01.04.2016
+01.04.2016
 01.02.2003
 01.02.2003
 01.01.2013
 01.03.2010
 01.03.2010
 01.01.2009
+01.04.2016
+01.04.2016
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 aufgehoben
 aufgehoben
 totalrevidiert
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2003 S. 27
-AGS 2003 S. 27
-AGS 2012/5-9
-AGS 2010 S. 31
-AGS 2010 S. 31
-AGS 2008 S. 467
-
-7
-
-Anhang
+2016/1-04
+2016/1-04
+2003 S. 27
+2003 S. 27
+2012/5-09
+2010 S. 31
+2010 S. 31
+2008 S. 467
+2016/1-04
+2016/1-04
 
 661.153
-
-Anhang
+Anhang 1 1 (Stand 1. April 2016)
 
 Gebührentarif für die Benutzung von kantonalen Gebäuden und
 Anlagen
@@ -383,6 +421,7 @@ Fachzimmer für naturwissenschaftliche Fächer
 1.6
 
 Fachraum für Hauswirtschaft, Handarbeit oder Werken
+100.–
 
 1.7
 
@@ -396,10 +435,11 @@ Schulküche
 
 250.–
 
-100.–
-
 Ziff. 2
 Konferenz- und Sitzungszimmer
+
+1
+
 2.1
 
 Bis 15 Plätze
@@ -411,6 +451,13 @@ Bis 15 Plätze
 16 bis 49 Plätze
 
 75.–
+
+Anhang 1 zur Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden
+und Anlagen vom 22. März 2001 (SAR 661.153)
+
+1
+
+661.153
 
 Ziff. 3
 Säle
@@ -455,12 +502,6 @@ Foyer
 Bühne separat
 
 100.–
-
-1
-
-661.153
-
-Anhang
 
 Ziff. 4
 
@@ -532,15 +573,17 @@ Festbestuhlung
 
 150.–
 
+2
+
+661.153
+
 Ziff. 5
+Benutzungsgebühr pro
+Halbtag* oder Abend*
 
 Musikinstrumente
 
-Benutzungsgebühr
-pro Halbtag* oder
-Abend*
 Fr.
-
 5.1
 
 Klavier
@@ -558,12 +601,6 @@ Konzertflügel
 Orgel
 
 50.–
-
-2
-
-661.153
-
-Anhang
 
 Ziff. 6
 
@@ -624,7 +661,9 @@ Flutlichtanlage
 
 100.–
 
-* Halbtag = Morgen 07.00 Uhr bis 12.30 Uhr, Nachmittag 12.30 Uhr bis 18.00 Uhr
+*
+
+Halbtag = Morgen 07.00 Uhr bis 12.30 Uhr, Nachmittag 12.30 Uhr bis 18.00 Uhr
 Abend ab 18.00 Uhr
 
 Ziff. 7
@@ -666,6 +705,102 @@ Fr.
 
 661.153
 
+Ziff. 9
+Parkplatzgebühren generell
+
+Gebühr
+Fr.
+
+9.1
+
+Parkplatzgebühr pro Std. (gemäss Angaben vor Ort)*
+
+0 - 5.–
+
+9.2
+
+Gebühr ohne gültige Parkerlaubnis pro Ereignis
+
+40.–
+
+*
+
+Die Parkplatzgebühr wird in der Regel mittels Parkuhren oder Parkkarten vor Ort erhoben.
+
+Ziff. 10
+Parkplatzgebühren für das Personal des Kantons
+
+Gebühr
+Fr.
+
+10.1
+
+Jahresparkkarte *
+
+720.–
+
+10.2
+
+Monatsparkkarte
+
+75.–
+
+10.3
+
+Tagesparkkarte
+
+5.–
+
+10.4
+
+Gebühr ohne gültige Parkerlaubnis pro Ereignis
+
+40.–
+
+*
+
 4
 
-Anhang
+Jahresparkkarten können grundsätzlich nur für ganze Jahre bezogen werden.
+
+661.153
+Anhang 2 1 (Stand 1. April 2016)
+
+Standorte ohne Parkplatzgebühr
+Ziff. 1
+An folgenden Standorten wird keine Parkplatzgebühr erhoben:
+
+1
+
+a)
+
+Eiken, Zivilschutzzentrum
+
+b)
+
+Gränichen, Liebegg
+
+c)
+
+Lenzburg, Justizvollzugsanstalt
+
+d)
+
+Schafisheim, Länzert
+
+e)
+
+Standorte Museum Aargau
+
+f)
+
+Olsberg, Kloster
+
+g)
+
+Werkhöfe Departement Bau, Verkehr und Umwelt
+
+Anhang 2 zur Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden
+und Anlagen vom 22. März 2001 (SAR 661.153)
+
+1
