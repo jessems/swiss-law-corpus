@@ -5,29 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/542"
 title: "Loi fédérale du 18 mars 2005 sur la procédure de consultation (Loi sur la consultation, LCo)"
 short: "LCo"
 lang: "fr"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20131125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20131125-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/542/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-542-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.061
 Loi fédérale
 sur la procédure de consultation
+
+172.061
+
 (Loi sur la consultation, LCo)
-du 18 mars 2005 (Etat le 25 novembre 2013)
+du 18 mars 2005 (Etat le 1er avril 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 147 de la Constitution1,
 vu le message du Conseil fédéral du 21 janvier 20042,
 arrête:
+
 Art. 1
 
 Champ d’application
 
 1 La présente loi fixe les principes généraux de la procédure de consultation.
-2 Les procédures de consultation sont ouvertes soit par le Conseil fédéral, soit par
+2 Elle s’applique aux procédures de consultation ouvertes par le Conseil fédéral, par
 
-une commission parlementaire.
+un département, par la Chancellerie fédérale, par une unité de l’administration
+fédérale ou par une commission parlementaire.3
 Art. 2
 
 But de la procédure de consultation
@@ -39,7 +43,7 @@ de ses décisions.
 2 Elle permet de déterminer si un projet de la Confédération est matériellement cor-
 
 rect, exécutable et susceptible d’être bien accepté.
-Art. 3
+Art. 34
 
 Objet de la procédure de consultation
 
@@ -51,14 +55,14 @@ les modifications de la Constitution;
 
 b.
 
-les dispositions légales visées à l’art. 164, al. 1, let. a à g, de la Constitution;
+les projets de loi au sens de l’art. 164, al. 1, de la Constitution;
 
 c.
 
 les traités internationaux qui sont soumis au référendum prévu par l’art. 140,
 al. 1, let. b, de la Constitution ou sujets au référendum prévu par l’art. 141,
 al. 1, let. d, ch. 3, de la Constitution, ou encore qui touchent des intérêts
-essentiels des cantons.
+essentiels des cantons;
 
 RO 2005 4099
 
@@ -67,6 +71,12 @@ Les termes désignant des personnes s’appliquent également aux femmes et aux 
 RS 101
 2
 FF 2004 485
+3
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
+4
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
 
 1
 
@@ -74,15 +84,36 @@ FF 2004 485
 
 Conseil fédéral et administration fédérale
 
-1bis Il est possible de renoncer à une consultation lorsque le projet porte principalement sur l’organisation ou les procédures des autorités fédérales, ou sur la répartition
-des compétences entre les autorités fédérales.3
-2 Une consultation est organisée sur les autres projets qui ont une grande portée politi-
+d.
 
-que, financière, économique, écologique, sociale ou culturelle ou dont l’exécution sera
-confiée en grande partie à des organes extérieurs à l’administration fédérale.
-3 Lorsque les cantons sont particulièrement concernés par un projet d’ordonnance,
+les ordonnances et autres projets qui ont une grande portée politique, financière, économique, écologique, sociale ou culturelle;
 
-ils sont consultés.
+e.
+
+les ordonnances et autres projets qui ne relèvent pas de la let. d mais qui touchent particulièrement les cantons ou certains d’entre eux ou dont l’exécution sera confiée en grande partie à des organes extérieurs à l’administration
+fédérale.
+
+2 Une consultation peut également être organisée pour les projets qui ne remplissent
+
+aucune des conditions prévues à l’al. 1.
+Art. 3a5
+
+Renonciation à une procédure de consultation
+
+1 Il est possible de renoncer à une procédure de consultation lorsqu’une des condi-
+
+tions suivantes est remplie:
+a.
+
+le projet porte principalement sur l’organisation ou les procédures des autorités fédérales ou sur la répartition des compétences entre autorités fédérales;
+
+b.
+
+aucune information nouvelle n’est à attendre du fait que les positions des milieux intéressés sont connues, notamment parce que l’objet dont traite le projet a déjà été mis en consultation précédemment.
+
+2 La renonciation à la procédure de consultation doit être justifiée par des motifs
+
+objectifs.
 Art. 4
 
 Participation
@@ -90,10 +121,7 @@ Participation
 1 Toute personne ou organisation peut participer à la consultation et exprimer un avis.
 2 Sont invités à donner un avis:
 
-a.
-
-les cantons;
-
+a.6 les gouvernements cantonaux;
 b.
 
 les partis politiques représentés à l’Assemblée fédérale;
@@ -106,82 +134,127 @@ d.
 
 les associations faîtières de l’économie qui œuvrent au niveau national;
 
-e.
-
-les autres milieux concernés par le projet dans le cas d’espèce.
-
+e.7 les autres milieux et les commissions extraparlementaires concernés par le
+projet dans le cas d’espèce.
 3 La Chancellerie fédérale tient une liste des organisations consultées systématique-
 
 ment en vertu de l’al. 2, let. a à d.
-Art. 5
 
-Ouverture
-
-1 Le
-
-Conseil fédéral ouvre la procédure de consultation concernant ses projets
-d’acte.
-
-2 La commission parlementaire compétente ouvre la procédure de consultation sur
-
-les projets d’actes qu’elle a élaborés.
-3 La
-
-Chancellerie fédérale assure la coordination des consultations et publie
-l’ouverture de toute procédure de consultation; elle indique le délai et le service où
-le dossier peut être obtenu.
-Art. 6
-
-Déroulement
-
-1 Le département ou la Chancellerie fédérale sont chargés de préparer la procédure
-
-de consultation, d’en assurer le déroulement, d’en rassembler les résultats et de les
-évaluer.
-2 La commission parlementaire compétente assure le déroulement de la procédure de
-
-consultation qu’elle a ouverte (art. 5, al. 2). Elle peut faire appel aux services de
-l’administration fédérale pour préparer la consultation et en rassembler les résultats.
-3
+5
+6
+7
 
 2
 
-Introduit par le ch. III de la LF du 21 juin 2013 (Amélioration de l’organisation et des
-procédures du Parlement), en vigueur depuis le 25 nov. 2013 (RO 2013 3687;
-FF 2011 6261 6297).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016
+(RO 2016 925; FF 2013 7957).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
 
-Loi sur la consultation
+L sur la consultation
 
-Art. 7
+Art. 58
 
 172.061
 
-Forme et délai
+Ouverture
 
-1 La consultation a lieu par écrit, sur support papier et par voie électronique.
-2 Le délai de la consultation est de trois mois. S’il comprend des jours de vacances
+1 La procédure de consultation concernant un projet issu de l’administration fédérale
 
-ou des jours fériés, il est prolongé de manière appropriée; il peut également être
-prolongé en fonction de la teneur ou de l’ampleur du projet.
-3 A titre exceptionnel, lorsqu’il y a urgence:
-
+est ouverte:
 a.
 
-le délai peut être raccourci;
+par le Conseil fédéral pour les projets visés à l’art. 3, al. 1;
 
 b.
 
-la consultation peut être menée en tout ou en partie sous la forme d’une
-conférence.
+par le département compétent ou par la Chancellerie fédérale pour les projets
+visés à l’art. 3, al. 2;
 
-4 Si une consultation est menée sous la forme d’une conférence, un procès-verbal est
+c.
 
-dressé.
+par l’unité compétente de l’administration fédérale centrale ou décentralisée,
+pour autant qu’elle ait la compétence d’édicter des règles de droit.
+
+2 La procédure de consultation concernant un projet issu de l’Assemblée fédérale est
+
+ouverte par la commission parlementaire compétente.
+3 La Chancellerie fédérale coordonne les consultations. Elle publie l’ouverture de
+
+toute procédure de consultation, en mentionnant le délai de consultation et le service
+auprès duquel le dossier peut être obtenu.
+Art. 69
+
+Déroulement
+
+1 L’autorité compétente pour ouvrir la consultation prépare la procédure de consulta-
+
+tion, en assure le déroulement, en rassemble les résultats et les évalue. Lorsque c’est
+le Conseil fédéral qui ouvre la consultation, les tâches en question sont assumées par
+le département compétent.
+2 Les commissions parlementaires peuvent faire appel aux services de l’admini-
+
+stration fédérale pour préparer une consultation et en rassembler les résultats.
+Art. 710
+
+Forme et délai
+
+1 Les dossiers soumis à consultation sont disponibles sur support papier ou sous
+
+forme électronique. Le Conseil fédéral peut prévoir qu’une consultation sera menée
+exclusivement par voie électronique dès lors que les conditions techniques sont
+réunies.
+2 L’autorité compétente pour le déroulement de la procédure de consultation peut en
+
+outre inviter les milieux intéressés à des séances de travail. Celles-ci font l’objet
+d’un procès-verbal.
+3 Le délai de consultation est de trois mois au moins. Il est prolongé de manière
+
+appropriée pour tenir compte des périodes de vacances et des jours fériés, ainsi que
+du contenu et de l’ampleur du projet. Le délai minimal se prolonge:
+a.
+
+8
+9
+10
+
+de trois semaines pour une consultation qui englobe la période allant du
+15 juillet au 15 août;
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
+
+3
+
+172.061
+
+Conseil fédéral et administration fédérale
+
+b.
+
+de deux semaines pour une consultation qui englobe la période de Noël et du
+Nouvel An;
+
+c.
+
+d’une semaine pour une consultation qui englobe la période de Pâques.
+
+4 Si le projet ne souffre aucun retard, le délai peut être raccourci à titre exceptionnel.
+
+Les motifs objectifs qui justifient l’urgence doivent être communiqués aux destinataires de la consultation.
 Art. 8
 
 Traitement des avis
 
-Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
+1 Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
+2 Les résultats de la consultation sont résumés dans un rapport.11
+
 Art. 9
 
 Publicité
@@ -190,37 +263,35 @@ Publicité
 
 a.
 
-le dossier soumis à consultation;
+le dossier soumis à consultation, ainsi que tous les documents, prises de position ou avis de droit mentionnés dans le rapport explicatif;
 
 b.
 
-après expiration du délai de consultation, les avis exprimés et le procès-verbal des consultations menées sous la forme d’une conférence;
+les avis exprimés et, le cas échéant, les procès-verbaux prévus à l’art. 7,
+al. 2: après expiration du délai de consultation;
 
 c.
 
-le rapport rendant compte des résultats de la consultation, après que le
-Conseil fédéral en a pris connaissance.
+le rapport rendant compte des résultats de la consultation (art. 8, al. 2): après
+que l’autorité ayant ouvert la procédure a pris connaissance de ce rapport.12
 
 2 La Confédération assure l’accès aux avis exprimés en autorisant leur consultation
 
 sur place, en en fournissant des copies ou en les publiant sous forme électronique;
 les avis peuvent être préparés à cet effet.
-3 La loi du 17 décembre 2004 sur la transparence4 n’est pas applicable.
+3 La loi du 17 décembre 2004 sur la transparence13 n’est pas applicable.
 
-Art. 10
-
-Auditions sur des projets de portée mineure
-
-1 Le département ou la Chancellerie fédérale peuvent solliciter l’avis des milieux
-
-concernés sur les projets de portée mineure.
-2 Le résultat de ces auditions est public.
-
+Art. 1014
 Art. 11
 
 Dispositions d’exécution
 
 Le Conseil fédéral règle les modalités par voie d’ordonnance, notamment:
+
+11
+12
+13
+14
 
 4
 
@@ -232,28 +303,30 @@ b.
 
 le contenu du dossier soumis à consultation ainsi que la façon de le constituer et de le remettre;
 
-RS 152.3
-
-3
-
-172.061
-
-Conseil fédéral et administration fédérale
-
 c.
 
 le déroulement de la procédure de consultation par voie électronique;
 
-d.
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2016
+(RO 2016 925; FF 2013 7957).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er avr. 2016 (RO 2016 925; FF 2013 7957).
+RS 152.3
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er avr. 2016 (RO 2016 925;
+FF 2013 7957).
 
-la manière de traiter les avis reçus, notamment leur évaluation, leur préparation, leur publication et leur archivage.
+L sur la consultation
+
+d.
 
 Art. 12
 
+172.061
+
+la manière de traiter les avis reçus, notamment leur évaluation, leur préparation, leur publication et leur archivage.
 Modification du droit en vigueur
 
-Les lois mentionnées ci-après sont modifiées comme suit:
-...5
+…15
 Art. 13
 
 Référendum et entrée en vigueur
@@ -261,12 +334,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er septembre 20056
+Date de l’entrée en vigueur: 1er septembre 200516
 
-5
-6
-
-4
+15
+16
 
 Les mod. peuvent être consultées au RO 2005 4099.
 ACF du 17 août 2005
+
+5
+
+172.061
+
+6
+
+Conseil fédéral et administration fédérale
