@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)"
 short: "OCR"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20160101-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les règles de la circulation routière
 741.11
 
 (OCR)1
-du 13 novembre 1962 (Etat le 1er janvier 2016)
+du 13 novembre 1962 (Etat le 1er avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 31, al. 2bis et 2ter, 41, al. 2bis, 55, al. 7, let. a, 57 et 106, al. 1,
@@ -2637,7 +2637,7 @@ Protection de la chaussée
 Le conducteur d’un véhicule évitera de salir la chaussée. Les chaussées qui ont été
 souillées seront signalées aux autres usagers de la route et immédiatement nettoyées.
 
-I.a193 Emissions de gaz d’échappement.
+Ia.193 Emissions de gaz d’échappement.
 Entretien du système antipollution des véhicules
 Art. 59a194
 
@@ -4492,9 +4492,11 @@ empruntant de manière répétée et ininterrompue un parcours délimité, si de
 cipants s’efforceront d’éliminer leurs concurrents en endommageant leur véhicule
 (courses dites de stock-car, etc.) de même que les rallyes-ballons où le classement se
 fait sur la base du temps le plus court.
-3 Sont admises toutefois, avec l’autorisation des cantons, les courses de motocycles
+3 Sont admises toutefois, avec l’autorisation des cantons:
 
-sur gazon, les courses mettant en jeu l’habileté des concurrents à circuler sur un
+a.
+
+les courses de motocycles sur gazon;
 
 340
 
@@ -4514,8 +4516,24 @@ totale de la procédure fédérale, avec effet au 1er janv. 2007
 
 Circulation routière
 
-terrain difficile, les courses de véhicules spéciaux dont la cylindrée n’excède pas
-250 cm3, telles que les courses dites de karts, et les slaloms pour automobiles.344
+b.
+
+les courses mettant en jeu l’habileté des concurrents à circuler sur un terrain
+difficile;
+
+c.
+
+les courses de véhicules spéciaux dont la cylindrée n’excède pas 250 cm3,
+telles que les courses dites de karts;
+
+d.
+
+les slaloms pour automobiles;
+
+e.
+
+les courses effectuées dans le cadre du championnat de Formule E.344
+
 Art. 95
 
 Autorisation
@@ -4539,31 +4557,38 @@ que sur des routes barrées à la circulation.
 
 festation effectuera des contrôles secrets et les dépassements de la vitesse seront pris
 en considération lors du classement.
+5 En ce qui concerne les courses effectuées dans le cadre du championnat de For-
+
+mule E, l’autorité cantonale fixe une vitesse maximale adaptée au circuit et aux
+véhicules dans l’autorisation qu’elle délivre. Elle s’assure que la vitesse maximale
+autorisée est contrôlée et respectée.345
 *
 
+344
+
 En ce qui concerne l’attestation d’assurance, voir les art. 30 et 31 de l’O du 20 nov. 1959
-sur l’assurance des véhicules345.
+sur l’assurance des véhicules346.
+
+Nouvelle teneur selon le ch. I de l’O du 18 déc. 2015, en vigueur depuis le 1er avr. 2016
+(RO 2016 403). La let. e a effet jusqu’au 31 mars 2021.
+345 Introduit par le ch. I de l’O du 18 déc. 2015, en vigueur du 1er avr. 2016 au 31 mars 2021.
+(RO 2016 403).
+346 RS 741.31
+
+64
+
+Règles de circulation routière. O
 
 Chapitre 3
+
+741.11
 
 Disposition pénale
 (art. 103, al. 1, LCR)
 
 Art. 96
 Celui qui aura violé une prescription de la présente ordonnance sera puni de
-l’amende346 si aucune autre disposition pénale n’est applicable.
-
-344
-
-Nouvelle teneur selon le ch. I de l’O du 17 août 2005, en vigueur depuis le 1er mars 2006
-(RO 2005 4487).
-345 RS 741.31
-346 Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juil. 2007 (RO 2007 2101).
-
-64
-
-Règles de circulation routière. O
+l’amende347 si aucune autre disposition pénale n’est applicable.
 
 Chapitre 4
 
@@ -4572,55 +4597,44 @@ Dispositions transitoires et finales
 Art. 97
 
 Instructions; exceptions
-
-741.11
-
 (art. 106, al. 1, LCR)
+
 1 L’OFROU peut régler des détails techniques et édicter des instructions concernant
 
 l’application de la présente ordonnance. Dans certains cas, il peut autoriser des
 dérogations à certaines dispositions, notamment en ce qui concerne l’usage des
-véhicules.347
+véhicules.348
 2 Sont réservées les prescriptions spéciales concernant la circulation routière militaire.
 
-Art. 98348
+Art. 98349
 
 Disposition transitoire de la modification du 15 mai 2002
 
 Les véhicules déjà en circulation, qui répondent à la définition du cycle valable avant
-le 1er août 2002 conformément à l’art. 24, al. 1, OETV349 et satisfont à toutes les exigences techniques requises pour les cycles, peuvent être utilisés comme des cycles
+le 1er août 2002 conformément à l’art. 24, al. 1, OETV350 et satisfont à toutes les exigences techniques requises pour les cycles, peuvent être utilisés comme des cycles
 jusqu’au 31 décembre 2003, à condition d’être munis d’une vignette pour cycle.
-Art. 98a350
+Art. 98a351
 
 Disposition transitoire de la modification du 24 juin 2015
 
 1 Les casques des conducteurs de cyclomoteurs qui étaient admis selon l’ancien droit
 
-peuvent encore être utilisés jusqu’au 31 décembre 2020.351
+peuvent encore être utilisés jusqu’au 31 décembre 2020.352
 2 Pour les véhicules automobiles admis pour la première fois à la circulation avant le
 1er octobre 1997, la charge maximale par essieu prévue à l’art. 67, al. 2, let. b et c
 peut être de 12,00 t au maximum jusqu’au 31 décembre 2022, pour autant que les
 valeurs maximales inscrites dans le permis de circulation ne soient pas dépassées.
 3 Pour les véhicules automobiles admis pour la première fois à la circulation avant le
 1er octobre 1997, la charge par essieu prévue à l’art. 67, al. 2, let. f peut être de
-20,00 t au maximum jusqu’au 31 décembre 2022, pour autant que la charge maximale admissible de chaque essieu n’excède pas 10,00 t et que les valeurs maximales
-inscrites dans le permis de circulation ne soient pas dépassées.
-
-Art. 99
-
-Entrée en vigueur, abrogation de dispositions antérieures
-(art. 107, al. 1 et 3, LCR)
-
-1 La présente ordonnance entre en vigueur le 1er janvier 1963.
-2 Le même jour entrent en vigueur les dispositions de la LCR qui n’étaient pas
-
-encore applicables ainsi que la loi fédérale du 23 juin 1961 modifiant la LCR352.
 347
 348
 349
 350
 351
+352
 
+Nouvelle expression selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2101).
 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 2451).
 Abrogé par le ch. I de l’O du 10 juil. 1972 (RO 1972 1605). Nouvelle teneur selon le
@@ -4636,30 +4650,57 @@ Erratum du 15 sept. 2015 (RO 2015 3145).
 
 Circulation routière
 
+20,00 t au maximum jusqu’au 31 décembre 2022, pour autant que la charge maximale admissible de chaque essieu n’excède pas 10,00 t et que les valeurs maximales
+inscrites dans le permis de circulation ne soient pas dépassées.
+Art. 99
+
+Entrée en vigueur, abrogation de dispositions antérieures
+(art. 107, al. 1 et 3, LCR)
+
+1 La présente ordonnance entre en vigueur le 1er janvier 1963.
+2 Le même jour entrent en vigueur les dispositions de la LCR qui n’étaient pas
+
+encore applicables ainsi que la loi fédérale du 23 juin 1961 modifiant la LCR353.
 L’art. 12 LCR ne sera toutefois pas applicable aux véhicules automobiles et aux
 remorques avant que le Conseil fédéral ait édicté les dispositions d’exécution nécessaires.
 3 Cessent d’être applicables la loi fédérale du 15 mars 1932 sur la circulation des
 
-véhicules automobiles et des cycles353, toutes les dispositions antérieures relatives
+véhicules automobiles et des cycles354, toutes les dispositions antérieures relatives
 aux règles de circulation, et l’arrêté du Conseil fédéral du 14 février 1939 concernant
-les véhicules automobiles employés au transport des animaux vivants354.
+les véhicules automobiles employés au transport des animaux vivants355.
 4 A l’exception des règles de circulation, les ordonnances et arrêtés du Conseil fédéral édictés en application de la loi fédérale du 15 mars 1932 sur la circulation des
 véhicules automobiles et des cycles restent en vigueur jusqu’à nouvel ordre, dans la
 mesure où ils ne sont pas contraires à la LCR ainsi qu’aux prescriptions d’exécution
 de celle-ci. Le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication établit une liste des dispositions restant en vigueur.
 
-Dispositions finales de la modification du 25 janvier 1989355
+Dispositions finales de la modification du 25 janvier 1989356
 Ad art. 3b, al. 3
 L’obligation pour les cyclomotoristes de porter le casque est valable à partir du
 1er janvier 1990.
 Ad art. 41 al. 1 et 1bis
 L’art. 41, al. 1 et 1bis, est applicable dès le 1er juillet 1989.
 
-Dispositions finales de la modification du 22 décembre 1993356
+Dispositions finales de la modification du 22 décembre 1993357
 Ad art. 59a
 1 Le détenteur de toute voiture automobile immatriculée avant le 1er juillet 1994 qui
 est équipée d’un moteur à allumage par compression (à l’exception des voitures
+353
+354
+
+RS 741.01 art. 33 al. 1 et 2, 49 al. 2.
+[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
+1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
+355 [RS 9 354]
+356 RO 1989 410
+357 RO 1994 167
+
+66
+
+Règles de circulation routière. O
+
+741.11
+
 automobiles de travail et des voitures automobiles agricoles) doit se procurer une
 fiche d’entretien du système antipollution et faire effectuer le premier service antipollution d’ici au 1er mars 1995.
 2 Le détenteur de toute voiture automobile de travail ou voiture automobile agricole
@@ -4670,35 +4711,19 @@ effectuer le premier service antipollution d’ici au 1er juillet 1995.
 3 Pour les véhicules dispensés de l’homologation et immatriculés avant le 1er mars
 
 1995 à la suite d’un contrôle individuel, la mesure de la fumée peut être effectuée
-352
-353
-
-RS 741.01 art. 33 al. 1 et 2, 49 al. 2.
-[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
-1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
-354 [RS 9 354]
-355 RO 1989 410
-356 RO 1994 167
-
-66
-
-Règles de circulation routière. O
-
-741.11
-
 conformément à la version antérieure de l’annexe 3 de l’ordonnance du 27 août 1969
-sur la construction et l’équipement des véhicules routiers357.
+sur la construction et l’équipement des véhicules routiers358.
 4 Lorsqu’il s’agit de véhicules mis pour la première fois en circulation entre le
 
 1er juillet 1994 et le 28 février 1995, on peut renoncer à une mesure de la fumée lors
 du contrôle subséquent des gaz d’échappement précédant la première immatriculation.
 
-Disposition finale de la modification du 22 octobre 1997358
+Disposition finale de la modification du 22 octobre 1997359
 Les vêtements conformes à l’art. 48, al. 3, OCR, qui ne répondent toutefois pas aux
 exigences de la norme suisse SN 640 710, peuvent encore être utilisés jusqu’au
 31 décembre 2000.
 
-357
+358
 
 [RO 1969 841, 1972 1609, 1975 541 ch. II 2, 1976 2611 2867, 1979 1922,
 1981 572 art. 72 ch. 3, 1982 495 531 ch. II 1107, 1983 627 art. 88 ch. 1, 1984 1338,
@@ -4706,7 +4731,7 @@ exigences de la norme suisse SN 640 710, peuvent encore être utilisés jusqu’
 1994 167ch. II 214 ch. I, II 816 ch. II 3 1326. RO 1995 4425 annexe 1 ch. I let. a].
 Voir actuellement l’O du 19 juin 1995 concernant les exigences techniques requises pour
 les véhicules routiers (RO 1995 4425).
-358 RO 1997 2404
+359 RO 1997 2404
 
 67
 
@@ -4714,9 +4739,9 @@ les véhicules routiers (RO 1995 4425).
 
 Circulation routière
 
-Annexe I359
+Annexe I360
 
-359
+360
 
 68
 
@@ -4726,9 +4751,9 @@ Règles de circulation routière. O
 
 741.11
 
-Annexe II360
+Annexe II361
 
-360
+361
 
 Abrogée par l’art. 72 ch. 2 de l’O du 27 mai 1981 sur la protection des animaux, avec effet
 au 1er juil. 1981 (RO 1981 572).
