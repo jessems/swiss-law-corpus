@@ -1,1141 +1,499 @@
 ---
 jurisdiction: "VD"
 number: "416.11"
-title: "LOI sur l'aide aux études et à la formation professionnelle"
+title: "LOI sur l’aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/133240/fr"
+version: "2016-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fdf6e629-bfd1-4fd2-8591-d62e12711197/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23727"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 11.09.1973, entrée en vigueur le 01.11.1973 - Etat au 01.01.2010 (en vigueur)
-
 LOI
+
 sur l'aide aux études et à la formation professionnelle
+
 (LAEF)
 
-416.11
-
-du 11 septembre 1973
+du 1 juillet 2014
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
+vu l'article 66 de la Constitution fédérale
+
+vu l'Accord intercantonal du 18 juin 2009 sur l'harmonisation des régimes de bourses d'études[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-Généralités
-
-Art. 1
-1
-
-L'Etat encourage financièrement l'apprentissage et la poursuite des études après le terme de l'obligation scolaire.
-
-Art. 2
-1
-
-Le soutien de l'Etat est destiné à compléter celui de la famille, au besoin à y suppléer. Il doit être suffisant pour supprimer
-tout obstacle financier à la poursuite des études et à la formation professionnelle.
-Art. 3
-1
-
-L'Etat coordonne son action avec celles de la Confédération, des autres cantons, des communes et de toute autre
-corporation de droit public ou institution de droit privé qui pourraient concourir au même but.
-Art. 4
-1
-
-Toute personne remplissant les conditions fixées par la présente loi a droit au soutien financier de l'Etat si elle en fait la
-demande.
-2
-Par une information systématique et généralisée à tous les niveaux de l'enseignement, les autorités responsables de
-l'application de la présente loi veillent à faire connaître les possibilités d'aide qu'elle offre et à susciter les demandes des
-ayants droit.
-Art. 5
-1
-
-L'octroi d'un soutien financier en vertu de la présente loi ne peut être soumis à une condition limitant le libre choix des
-études. Il ne peut non plus lier le requérant à l'obligation de servir l'Etat après la fin des études.
-
-416.11
-
-L. aide aux études et à la formation professionnelle
-
-Art. 6 1, 6
-1
-
-Le soutien financier de l'Etat est octroyé, lorsqu'il est nécessaire :
-1. Aux étudiants et élèves fréquentant, dans le Canton de Vaud, les écoles
-publiques ou reconnues d'utilité publique qui préparent :
-a. au baccalauréat, certificat de maturité, diplôme de culture générale et
-diplôme d'études commerciales ;
-b. aux titres et professions universitaires ;
-c. aux professions de l'enseignement ;
-d. aux professions artistiques ;
-e. aux professions sociales ;
-f. aux professions paramédicales et hospitalières ;
-g. aux professions de l'agriculture.
-1a. Aux élèves du raccordement des types I et II et de l'Ecole de
-perfectionnement.
-2. Aux apprentis, élèves et étudiants fréquentant, dans le Canton de Vaud, les
-écoles relevant de la législation fédérale Aou cantonale Bsur la formation
-professionnelle.
-3. Aux élèves, étudiants et apprentis fréquentant des établissements
-d'instruction hors du Canton de Vaud pour des raisons reconnues valables,
-telles que la proximité géographique ou la possibilité d'y obtenir une
-formation ou un titre professionnel pour lesquels le Canton de Vaud ne
-possède pas d'école appropriée.
-Aucune aide ne sera toutefois allouée si la fréquentation d'une école hors du
-canton est motivée par l'intention d'éluder les exigences inhérentes à
-l'organisation ou à la réglementation ou au programme des études dans le
-Canton de Vaud.
-4. Exceptionnellement aux élèves fréquentant des écoles privées, si des
-raisons impérieuses les empêchent de fréquenter les écoles publiques ou
-reconnues.
-5. Aux personnes qui, après l'obtention d'un premier titre professionnel ou
-universitaire, continuent ou reprennent leurs études dans un établissement
-public ou reconnu permettant d'accéder à un titre plus élevé dans la
-formation choisie initialement.
-Une aide peut être accordée sous forme de prêt pendant une année
-académique pour la préparation d'un troisième cycle ou d'un
-diplôme postgrade.
-Une aide peut être également accordée pour l'élaboration d'une thèse
-universitaire. En règle générale, cette aide se fera pour une période de trois
-ans et sous forme de prêt.
-6. Aux personnes qui, après l'obtention d'un premier titre professionnel ou
-universitaire, continuent ou reprennent leurs études en vue d'une activité
-différente.
-En règle générale, l'aide est accordée sous forme de prêt si le requérant a
-reçu une bourse pour la formation précédente. Elle est accordée sous
-forme de bourse au requérant qui a épuisé son droit aux indemnités de
-chômage.
-7. Aux personnes dont la reconversion est rendue nécessaire par la
-conjoncture économique ou des raisons de santé, pour autant que l'aide ne
-soit pas financée par une assurance sociale ou d'autres tiers.
-2
-Le Conseil d'Etat a la faculté de mettre au bénéfice du soutien prévu par la présente loi les élèves des cours spéciaux qu'il
-peut instituer ou reconnaître.
-Art. 7 1
-1
-
-Le soutien de l'Etat n'est accordé, en principe, qu'aux élèves réguliers, aux étudiants immatriculés, aux apprentis au
-bénéfice d'un contrat d'apprentissage officiel.
-2
-Exceptionnellement, le soutien financier peut être accordé aux requérants qui, à cause de circonstances indépendantes de
-leur volonté, ne remplissent pas encore la condition prévue à l'alinéa précédent.
-
-Bourses, subsides et prêts de formation
-
-416.11
-
-Art. 8
-1
-
-Celui qui demande le soutien financier de l'Etat pour ses études ou sa formation professionnelle s'engage à faire preuve de
-la diligence et de l'assiduité nécessaires à leur succès.
-Art. 9 6
-1
-
-Sous réserve des exceptions prévues par la présente loi, l'aide aux études et à la formation professionnelle est accordée
-sous la forme d'allocations à fonds perdu.
-2
-Des prêts peuvent être accordés même en dehors des cas prévus par la loi et à titre complémentaire.
-Art. 10
-1
-
-Par voie d'arrêté, le Conseil d'Etat peut instituer des bourses spéciales non soumises aux dispositions de la présente loi,
-notamment en vue d'assurer le recrutement du personnel nécessaire à l'accomplissement des tâches de l'Etat. Ces bourses
-sont régies par des règlements spéciaux.
-
-Chapitre II
-
-Conditions de nationalité et de domicile
-
-Art. 11 6, 7
-1
-
-Bénéficient de l'aide aux études et à la formation professionnelle, à la condition que leurs parents soient domiciliés dans le
-Canton de Vaud, sauf exceptions prévues aux articles 12 et 13 ci-après:
-a. les Suisses et les ressortissants des Etats membres de l'Union européenne;
-b. les étrangers non ressortissants des Etats membres de l'Union européenne et les apatrides domiciliés depuis cinq ans
-au moins dans le Canton de Vaud ou ayant obtenu le permis d'établissement, ou jouissant du statut de réfugié
-octroyé par le Département fédéral de justice et police.
-2
-Les élèves, étudiants et apprentis dont les parents sont exemptés des impôts sur le revenu et la fortune en vertu des
-immunités fiscales prévues par les accords internationaux, ne peuvent, en principe, bénéficier d'une allocation.
-Art. 12 1, 2, 3, 6
-1
-
-Le domicile des parents n'est pas pris en considération :
-1. Si d'autres personnes domiciliées dans le Canton de Vaud subviennent à
-l'entretien du requérant.
-2. Si depuis dix-huit mois au moins, le requérant majeur est domicilié dans le
-Canton de Vaud et s'y est rendu financièrement indépendant.
-Est réputé financièrement indépendant le requérant âgé de moins de
-vingt-cinq ans qui a exercé une activité lucrative continue, en principe
-pendant dix-huit mois immédiatement avant le début des études ou de la
-formation pour lesquelles il demande l'aide de l'Etat.
-Si le requérant est âgé de plus de vingt-cinq ans, il doit avoir exercé une
-activité lucrative pendant douze mois en principe.
-Un programme facultatif de perfectionnement linguistique d'une durée de
-trois mois au maximum peut être compris dans cette période.
-3. La gestion d'un ménage familial est également considérée comme activité
-lucrative.
-4. Si le requérant, fils ou fille de parents vaudois domiciliés à l'étranger, désire
-faire ses études ou acquérir sa formation en Suisse.
-5. Si des conventions de réciprocité conclues avec d'autres cantons ou avec des
-pays étrangers dérogent à la règle du domicile de l'article 11, premier alinéa.
-6. Les réfugiés et les apatrides majeurs qui sont orphelins de père et mère ou
-dont les parents résident à l'étranger, ont leur domicile en matière de bourses
-dans le Canton, s'ils y sont assignés.
-Art. 12a 6
-1
-
-Une fois acquis, le domicile en matière de bourses d'études reste valable aussi longtemps qu'un nouveau domicile n'est pas
-constitué.
-Art. 13
-1
-
-Les cas où la détermination du domicile donne lieu à des difficultés seront réglés avec le canton d'origine ou tout autre
-canton, de manière à éviter, d'une part, le cumul des allocations, d'autre part, le refus de tout soutien au requérant qui, par
-ailleurs, remplirait les conditions exigées pour en bénéficier.
-
-416.11
-Chapitre III
-
-L. aide aux études et à la formation professionnelle
-
-Conditions financières
-
-Art. 14 1
-1
-
-La nécessité et la mesure du soutien à accorder dépendent des moyens financiers dont le requérant et ses père et mère
-(ci-après: les parents) disposent pour assumer les frais d'études, de formation et d'entretien du requérant.
-2
-Toutefois, la capacité financière des personnes autres que les parents qui subviennent à l'entretien du requérant et celle du
-requérant lui-même sont seules prises en considération dans les cas prévus à l'article 12, chiffres 1 et 2. Il en est de même
-si, pour des causes indépendantes de sa volonté et de celle de ses parents, le requérant est laissé à ses seules ressources pour
-le financement de ses études ou de sa formation.
-3
-Si, dans les cas prévus à l'alinéa 2 ci-dessus, les parents du requérant possèdent une fortune importante, le soutien de l'Etat
-pourra consister partiellement ou totalement en un prêt.
-Art. 15 1
-1
-
-Si les parents refusent d'accorder le soutien financier qu'on serait en droit d'attendre de leur part, le montant de l'allocation
-ne dépassera pas celui qui serait octroyé si le requérant bénéficiait du soutien de ses parents. Un prêt pourra être accordé
-pour compléter ou remplacer l'allocation.
-2
-Si le requérant refuse le soutien financier de ses parents, aucune aide financière de l'Etat ne peut lui être accordée.
-Art. 16
-1
-
-Entrent en ligne de compte pour l'évaluation de la capacité financière :
-1. Les charges, à savoir les dépenses d'entretien et de logement.
-2. Les ressources, à savoir:
-a. le revenu net admis par la commission d'impôt ;
-b. la fortune, dans la mesure où elle dépasse le but d'une juste prévoyance et si, par son mode d'investissement, le
-capital peut supporter, en faveur du requérant, des prélèvements qui ne portent pas un préjudice sensible à
-l'activité économique de la famille ;
-c. l'aide financière accordée par toute institution publique ou privée, si ce subside est expressément destiné au
-paiement des frais d'études tels qu'ils sont définis à l'article 19 de la présente loi.
-
-Art. 17 6, 8
-1
-
-Pour établir la capacité financière du requérant marié ou lié par un partenariat enregistré, on tiendra compte de celle de
-son conjoint ou de son partenaire, et de celle de ses parents si la personne ne s'est pas rendue financièrement indépendante à
-l'égard de ces derniers conformément à l'article 12, chiffre 2.
-Art. 18
-1
-
-Les charges sont calculées selon un barème des charges normales, compte tenu de la composition de la famille et du
-nombre et de l'âge des enfants. Ce barème, établi et périodiquement adapté par la Commission cantonale des bourses
-d'études, doit être approuvé par le Conseil d'Etat.
-Art. 19
-1
-
-Sont prises en considération pour le calcul du coût des études, toutes les dépenses qu'elles nécessitent, y compris celles
-qui résultent de la distance entre le domicile et le lieu des études.
-Art. 20
-1
-
-Le soutien de l'Etat est accordé quand les charges, augmentées du coût des études du requérant, excèdent le revenu.
-
-Art. 21
-1
-
-Le montant de l'allocation peut dépasser le maximum fixé par la Confédération Apour le subventionnement des cantons en
-matière de bourses d'études, notamment en faveur des requérants qui, pour poursuivre des études, doivent renoncer à une
-activité lucrative.
-Art. 22 1
-1
-
-Le prêt est remboursé dès la fin des études selon les modalités arrêtées par l'Office cantonal des bourses d'études et
-d'apprentissage, compte tenu de possibilités financières de l'emprunteur. Si le remboursement n'est pas terminé après cinq
-ans, un intérêt sera perçu sur le solde encore dû.
-2
-A la demande du débiteur, l'échéance du remboursement peut être, pour de justes motifs, prolongée. Si les circonstances
-le justifient, le prêt ou le solde encore dû peut être en tout temps converti partiellement ou totalement en allocation à fonds
-perdu.
-
-Bourses, subsides et prêts de formation
-
-Chapitre IV
-
-416.11
-
-Conditions et modalités diverses
-
-Art. 23
-1
-
-L'allocation est octroyée pour la durée d'une année au plus. Elle est renouvelable, année après année, en principe dans les
-limites de la durée normale des études ou de l'apprentissage. Pour de justes motifs, le soutien de l'Etat peut être toutefois
-prolongé.
-Art. 24 1
-1
-
-Le changement de formation ou d'études au cours ou au terme de la première année pour laquelle le soutien de l'Etat a été
-accordé est sans effet sur le droit aux allocations.
-2
-Si le changement intervient ultérieurement, le soutien de l'Etat se fera dès lors sous forme de prêt, à moins que l'intéressé
-ne s'engage à rembourser les allocations reçues pour les études initiales, cela dès la deuxième année où il a bénéficié du
-soutien de l'Etat.
-3
-Si un requérant entreprend une troisième formation, sans avoir achevé les deux précédentes, il n'a plus droit au soutien de
-l'Etat.
-Art. 25
-1
-
-Au cours de la période pour laquelle l'allocation a été octroyée, le bénéficiaire ou son représentant légal:
-a. doit déclarer sans délai à l'Office cantonal des bourses d'études et d'apprentissage tout fait nouveau de nature à
-entraîner la suppression ou la réduction des prestations qui lui sont accordées;
-b. peut demander l'augmentation de l'allocation si un changement dans sa situation est propre à en rendre le montant
-insuffisant.
-
-Art. 26
-1
-
-Le soutien financier de l'Etat cesse dès le moment où le bénéficiaire ne remplit plus l'une ou l'autre des conditions prévues
-par la loi.
-Art. 27
-1
-
-Si le bénéficiaire d'allocation compromet par sa négligence le succès de ses études, le renouvellement de l'aide peut lui
-être refusé.
-Art. 28
-1
-
-La restitution des allocations peut être exigée du bénéficiaire qui, sans raison impérieuse, renonce à toutes études ou
-formation professionnelle régulières.
-Art. 29 1
-1
-
-La demande d'allocation peut être rejetée, temporairement ou définitivement, si le requérant ou ses parents, ou son
-représentant légal donnent des indications inexactes en vue d'un profit illicite.
-Art. 30
-1
-
-Lorsqu'une allocation a été touchée indûment, sur la foi d'indications inexactes, sa restitution est exigée, sans préjudice
-des poursuites pénales contre les personnes responsables.
-Art. 31
-1
-
-La restitution des allocations versées est exigée si le bénéficiaire, ses parents ou ceux qui pourvoient à son entretien les
-détournent des fins auxquelles la présente loi les destine.
-Art. 32
-1
-
-Les demandes en restitution se prescrivent par cinq ans dès le versement de la dernière allocation.
-
-Chapitre V
-
-Organisation et procédure
-
-Art. 33 1
-1
-
-Il est institué:
-– une Commission cantonale des bourses d'études;
-– un Office cantonal des bourses d'études et d'apprentissage.
-
-416.11
-
-L. aide aux études et à la formation professionnelle
-
-2
-
-…
-
-Art. 34 6, 7
-1
-
-Le Conseil d'Etat désigne une commission cantonale des bourses d'études, composée de treize à quinze membres, dont:
-– un représentant de chacun des départements de la formation et de la jeunesse, de l'économie, des institutions et des
-relations extérieures, de la santé et de l'action sociale;
-– un étudiant de l'Université de Lausanne;
-– un étudiant de l'Ecole polytechnique fédérale de Lausanne;
-– un étudiant d'un établissement cantonal d'enseignement professionnel supérieur;
-– un apprenti ou un élève d'un autre établissement vaudois de formation professionnelle;
-– cinq à sept personnes que leur activité professionnelle ou leur autorité reconnue rendent aptes à conseiller l'Etat dans
-sa politique d'aide aux études et à la formation professionnelle. Le Conseil d'Etat choisit le président parmi elles.
-2
-Le directeur de l'Office cantonal des bourses d'études et d'apprentissage assiste aux séances avec voix consultative.
-Art. 35 1
-1
-
-La Commission cantonale des bourses d'études (ci-après: la Commission cantonale):
-– examine le rapport annuel de l'Office cantonal des bourses d'études et d'apprentissage sur les décisions prises en
-application de la présente loi et fait part de ses observations au Conseil d'Etat;
-– propose au Conseil d'Etat les barèmes selon l'article 18 de la présente loi;
-– se prononce sur toutes les questions de principe relatives à l'application de la présente loi;
-– donne au Conseil d'Etat son avis sur tout projet de modification de la présente loi et de ses dispositions d'exécution;
-– donne son avis sur les cas que lui soumet l'Office cantonal des bourses d'études et d'apprentissage;
-– donne son avis sur les cas que lui soumet le Conseil d'Etat.
-
-Art. 36 1, 2, 7
-1
-
-L'Office cantonal des bourses d'études et d'apprentissage (ci-après : l'office) est rattaché administrativement au
-Département de la formation et de la jeunesse.
-2
-L'office reçoit les demandes, examine leur recevabilité et dresse le dossier des requérants en recueillant les
-renseignements propres à établir leur situation.
-3
-Fondé sur la présente loi, le règlement d'application Aet le barème en vigueur, l'office calcule le montant de l'aide à
-accorder et en informe le requérant.
-Art. 37 1
-
-…
-
-Art. 38
-
-1
-
-…
-
-Art. 39
-
-1, 9, 10
-
-1
-
-Les demandes sont adressées à l'Office. Si le requérant est mineur, la signature du représentant légal est exigée, sauf
-circonstances particulières. La demande du requérant majeur financièrement dépendant de ses parents est présumée connue
-d'eux.
-2
-Le requérant, ainsi que ses parents, peuvent être convoqués par l'office. Ils doivent être entendus s'ils en font la demande.
-3
-La décision rendue par l'office peut faire l'objet d'une réclamation. La loi sur la procédure administrative Aest applicable.
-4
-…
-5
-…
-6
-…
-7
-L'autorité statue dans un délai de trente jours dès le dépôt de la réclamation.
-Art. 40 4, 11
-1
-
-Les montants affectés au paiement des allocations et des prêts sont prélevés sur le budget de l'office. Les remboursements
-des prêts et des allocations accordés en vertu de la présente loi sont portés en recettes du budget de l'office.
-2
-La répartition des dépenses et revenus entre l'Etat et les communes, engagés à ce titre, s'effectue selon les principes établis
-dans la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale (LOF) A.
-Art. 40a 4
-1
-
-Le solde disponible au 31 décembre 1986 du Fonds cantonal des bourses d'études est porté en recettes du budget de
-l'office.
-2
-Un montant est inscrit au budget annuel pour permettre au Conseil d'Etat d'accorder des aides et des prêts dans des cas
-dignes d'intérêt non prévus par la loi.
-
-Bourses, subsides et prêts de formation
-
-Art. 41 1, 5
-
-416.11
-
-…
-
-Chapitre VI
-
-Dispositions finales
-
-Art. 42
-1
+# Chapitre I Généralités
 
-Un règlement, arrêté par le Conseil d'Etat, fixe les modalités d'application de la présente loi A.
+###### Art. 1 Objet
 
-Art. 43
-1
+<sup>1</sup> La présente loi règle l'octroi d'aides financières aux personnes dont les ressources sont reconnues insuffisantes pour poursuivre une formation au-delà de la scolarité obligatoire.
 
-La présente loi annule et remplace toutes les dispositions légales et réglementaires existantes concernant l'octroi
-d'allocations et de prêts pour les études et la formation professionnelle, à l'exception des règlements régissant les
-allocations spéciales au sens de l'article 10. Les obligations contractées par les bénéficiaires d'allocations et de prêts
-octroyés en vertu de dispositions antérieures à la présente loi restent valables.
-Art. 43a 11
-1
+###### Art. 2 Principes
 
-Jusqu'à l'entrée en vigueur de la loi du 2 juin 2009 modifiant celle du 24 novembre 2003 sur l'organisation et le
-financement de la politique sociale, les dépenses pour l'aide à la formation professionnelle des personnes faisant partie du
-programme d'insertion des jeunes adultes par la formation professionnelle (programme FORJAD), fondées sur la présente
-loi, sont assimilées à des mesures d'insertion sociale au sens des articles 47 et suivants de la loi du 2 décembre 2003 sur
-l'action sociale vaudoise (LASV) Aet font l'objet d'une répartition entre l'Etat et les communes selon les principes établis
-dans la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale (LOF) B.
-Art. 44
-1
+<sup>1</sup> Par son aide financière, l'Etat assure aux personnes en formation des conditions minimales d'existence et promeut l'égalité des chances en visant à supprimer tout obstacle financier à la poursuite des études et à la formation professionnelle.
 
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
+<sup>2</sup> Toute personne remplissant les conditions fixées par la présente loi a droit au soutien de l'Etat.
 
-Entrée en vigueur : 01.11.1973
+<sup>3</sup> Cette aide est subsidiaire à celle de la famille, de toute autre personne tenue légalement de pourvoir à l'entretien de la personne en formation, ainsi qu'aux prestations de tiers.
 
-en vigueur
-Etat au 01.01.2010
+<sup>4</sup> L'octroi d'une aide financière ne doit pas être conditionné par des critères restreignant le libre choix d'une formation reconnue.
 
-Tableau des modifications ( LAEF )
+###### Art. 3 Terminologie
 
-416.11
+<sup>1</sup> Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique indifféremment aux femmes et aux hommes.
 
-Loi sur l'aide aux études et à la formation professionnelle (LAEF)
-du 11.09.1973
+###### Art. 4 Coordination
 
-(RA/FAO 1973 230)
+<sup>1</sup> L'Etat coordonne son action avec celles de la Confédération, des autres cantons, des communes et de toute autre corporation de droit public ou institution de droit privé qui pourraient concourir au même but.
 
-EMPL :
-05.09.1973 pm 1126
+###### Art. 5 Information
 
-1er débat :
-05.09.1973 pm 1263, 1274
+<sup>1</sup> L'Etat veille à mettre en place une information systématique et généralisée des aides proposées et des conditions auxquelles elles peuvent être obtenues.
 
-2ème débat :
-11.09.1973 pm 1502
+###### Art. 6 Autorité en charge de l'application de la présente loi[^2]
 
-416.11-01
+<sup>1</sup> Le département en charge de la formation (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
 
-modif. en
-bloc le 22.05.1979
+<sup>2</sup> Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de l'aide aux études et à la formation professionnelle (ci-après : le service)[^3] .
 
-(RA/FAO 1979 146)
+###### Art. 7 Dispositions spéciales
 
-EMPL :
-15.05.1979 am 416
+<sup>1</sup> Par voie d'arrêté, le Conseil d'Etat peut instituer des allocations spéciales, notamment en vue d'assurer le recrutement du personnel nécessaire à l'accomplissement des tâches de l'Etat ou soutenir les personnes au bénéfice d'une mesure d'insertion sociale. Ces allocations sont régies par des règlements spéciaux.
 
-1er débat :
-15.05.1979 am 440, 462
+# Chapitre II Prestations
 
-2ème débat :
-22.05.1979 am 687, 696, 701
+## Section I Conditions d'octroi de l'aide
 
-Art.
-6
+###### Art. 8 Ayants droit
 
-Alinéa(s)
-1 ch.3
+<sup>1</sup> A condition que leur domicile déterminant se trouve dans le Canton de Vaud, l'aide financière de l'Etat est accordée aux :
 
-En vigueur le
+- a. citoyens suisses domiciliés en Suisse sous réserve de la lettre b ;
+- b. citoyens suisses dont les parents vivent à l'étranger ou qui vivent à l'étranger sans leurs parents, pour les formations en Suisse, si ces personnes n'y ont pas droit en leur lieu de domicile étranger par défaut de compétence ;
+- c. ressortissants des Etats membres de l'UE/AELE ou d'Etats avec lesquels la Suisse a conclu des accords internationaux, dans la mesure où ils sont traités à égalité avec les citoyens suisses en matière d'allocations de formation ;
+- d. personnes titulaires d'un permis d'établissement ;
+- e. personnes titulaires d'une autorisation de séjour et domiciliées en Suisse depuis au moins 5 ans ;
+- f. personnes reconnues comme réfugiées ou apatrides par la Suisse ;
+- g. personnes admises à titre provisoire qui ne sont pas reconnues comme réfugiées et dont les parents ne bénéficient pas de prestations de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA).
 
-Etat
-Modification
+<sup>2</sup> Les personnes séjournant dans le Canton de Vaud à des fins exclusives de formation n'ont pas droit à une aide de l'Etat.
 
-historique
+<sup>3</sup> L'aide n'est accordée, en principe, qu'aux élèves et aux étudiants régulièrement inscrits et aux apprentis au bénéfice d'un contrat d'apprentissage ou de formation approuvé par l'autorité compétente.
 
-6
+###### Art. 9 Domicile déterminant
 
-1 ch.5-6
+<sup>1</sup> Vaut domicile déterminant en matière d'aide aux études et à la formation professionnelle :
 
-Introduction
+- a. le domicile civil des parents ou le siège de la dernière autorité tutélaire compétente, sous réserve de la lettre d ;
+- b. le canton d'origine des citoyens suisses dont les parents ne sont pas domiciliés en Suisse ou qui sont domiciliés à l'étranger sans leurs parents, sous réserve de la lettre d ;
+- c. le canton dans lequel sont assignés les réfugiés ou apatrides majeurs qui sont orphelins de père et mère, ou dont les parents sont établis à l'étranger, sous réserve de la lettre d ;
+- d. le canton dans lequel les personnes majeures ont élu domicile pendant au moins deux ans et où elles ont exercé une activité lucrative garantissant leur indépendance financière, après avoir terminé une première formation donnant accès à un métier et avant de commencer la formation pour laquelle elles sollicitent une bourse ou un prêt d'études. L'article 28, alinéas 3 et 4, est applicable.
 
-historique
+<sup>2</sup> Les cas où la détermination du domicile donne lieu à des difficultés sont réglés avec le canton d'origine ou tout autre canton, de manière à éviter, d'une part, le cumul des allocations, d'autre part, le refus de tout soutien au requérant qui, par ailleurs, remplirait les conditions exigées pour en bénéficier.
 
-7
+<sup>3</sup> Une fois acquis, le domicile déterminant reste valable aussi longtemps qu'un nouveau domicile n'est pas constitué.
 
-2
+###### Art. 10 Formations reconnues
 
-Modification
+<sup>1</sup> L'aide financière de l'Etat est octroyée aux personnes qui suivent, auprès d'un établissement de formation reconnu, l'une des formations suivantes, à condition qu'elles ne soient pas dispensées dans le cadre de la scolarité obligatoire :
 
-historique
+- a. les mesures de transition organisées par le canton ;
+- b. les formations préparatoires obligatoires pour accéder à une formation des degrés secondaire II et tertiaire, ainsi que les programmes passerelles ;
+- c. les formations des degrés secondaire II et tertiaire qui se terminent par un titre reconnu par le Canton de Vaud ou la Confédération.
 
-12
+###### Art. 11 Etablissements de formation reconnus
 
-1 ch.1-2
+<sup>1</sup> Sont des établissements de formation reconnus :
 
-Modification
+- a. les établissements publics de formation en Suisse ;
+- b. les établissements privés de formation en Suisse subventionnés par le Canton de Vaud ou la Confédération et qui délivrent un titre reconnu par le Canton de Vaud ou la Confédération ;
+- c. les établissements privés subventionnés et mandatés par le canton pour mettre en œuvre des mesures de transition.
 
-historique
+###### Art. 12 Formation à l'étranger
 
-12
+<sup>1</sup> Une aide financière peut être octroyée pour une formation suivie à l'étranger, si :
 
-1 ch.3
+- a. le requérant remplit les conditions d'inscription ou d'immatriculation pour la formation équivalente ou comparable en Suisse, et ;
+- b. la formation se termine par un titre reconnu en Suisse.
 
-Abrogation
+<sup>2</sup> Le requérant démontre au besoin que le titre visé est reconnu en Suisse.
 
-historique
+###### Art. 13 Structure de la formation
 
-14
+<sup>1</sup> L'aide financière de l'Etat est en principe limitée aux formations suivies à plein temps.
 
-2,3
+<sup>2</sup> Une aide financière peut être octroyée pour une formation à temps partiel, si :
 
-Modification
+- a. la réglementation applicable à la formation suivie impose cette structure de formation ;
+- b. un tel aménagement de la formation est rendu nécessaire pour des raisons sociales, familiales ou de santé.
 
-historique
+## Section II Modalités d'octroi de l'aide
 
-Modification
+###### Art. 14 Allocations
 
-historique
+<sup>1</sup> L'Etat octroie son aide en principe sous forme de bourses et exceptionnellement sous forme de prêts.
 
-15
+<sup>2</sup> L'allocation est accordée pour un an. Elle est renouvelable dans les limites des conditions et modalités d'octroi posées par la présente loi.
 
-ev le 01.11.1973
+###### Art. 15 Bourses
 
-(RA/FAO 1973 230)
+<sup>1</sup> Les bourses sont des allocations en espèces, uniques ou périodiques, attribuées à fonds perdu, sous réserve des cas de changement et d'abandon de formation.
 
-ev le 01.01.1980
+<sup>2</sup> Une bourse peut être octroyée pour autant que la formation entreprise permette d'obtenir un titre de niveau plus élevé que celui déjà obtenu. Les formations préparatoires et les mesures de transition sont réservées.
 
-(RA/FAO 1979 146)
+<sup>3</sup> Une bourse ne peut être attribuée pour les formations entreprises après l'obtention d'un Master.
 
-22
+<sup>4</sup> Toutefois, une bourse est également octroyée au requérant déjà détenteur d'un Master ou d'un titre professionnalisant pour accomplir une formation s'achevant par un titre inférieur ou équivalent à celui dont il dispose :
 
-1
+- a. en cas de reconversion rendue nécessaire pour des raisons de santé ou de conjoncture économique, pour autant que la possibilité de la prise en charge de la formation n'existe pas dans le cadre d'autres mesures de soutien ;
+- b. lorsqu'un tel titre est requis pour l'accès à la formation considérée ;
+- c. si un intérêt public prépondérant l'exige, notamment en vue d'assurer le recrutement du personnel nécessaire à l'accomplissement des tâches de l'Etat.
 
-Modification
+###### Art. 16 Prêts
 
-historique
+<sup>1</sup> Les prêts sont des allocations en espèces, uniques ou périodiques, qui doivent être remboursées conformément à l'article 34.
 
-24
+<sup>2</sup> Un prêt peut être octroyé :
 
-3
+- a. pour la préparation d'un diplôme subséquent au Master ou pour l'élaboration d'une thèse universitaire. Ce prêt se limite à une durée maximale de respectivement un et trois ans ;
+- b. pour la formation entreprise lorsqu'elle ne permet pas d'obtenir un titre plus élevé ;
+- c. dans les autres cas expressément prévus par la présente loi.
 
-Introduction
+<sup>3</sup> Le règlement[^4] détermine le montant maximal qui peut être accordé sous forme de prêt à une même personne.
 
-historique
+###### Art. 17 Durée[^5] – a) Relative
 
-Modification
+<sup>1</sup> Sauf circonstances particulières, l'aide financière de l'Etat ne s'étend pas au-delà de la durée minimale prévue par la réglementation applicable à la formation suivie prolongée de deux semestres.
 
-historique
+<sup>2</sup> Dans les cas de formation à temps partiel, la durée du droit à une allocation est prolongée en conséquence.
 
-29
-33
+<sup>3</sup> En cas de circonstances particulières au sens du premier alinéa, seule une allocation sous forme de prêt peut être octroyée.
 
-2
+###### Art. 18 b) Absolue[^6]
 
-Abrogation
+<sup>1</sup> Une allocation sous forme de bourse ne peut être octroyée pour une formation ou part de formation entreprise ou poursuivie après une durée totale de dix années de formation postobligatoire.
 
-historique
+<sup>2</sup> Sont réservés les cas de :
 
-35
+- a. reconversion au sens de l'article 15, alinéa 4, lettre a ;
+- b. formation à temps partiel au sens de l'article 13, alinéa 2 ;
+- c. changement de formation pour des raisons médicales visé à l'article 19, alinéa 4 ;
+- d. formation exceptionnellement longue, notamment la médecine, ou un parcours long comprenant des formations visées à l'article 10, lettres a et b de la présente loi.
 
-tt6
+###### Art. 19 Changement de formation
 
-Modification
+<sup>1</sup> Il y a changement de formation lorsque le requérant quitte la formation suivie pour une autre formation, sans avoir obtenu le titre visé.
 
-historique
+<sup>2</sup> Un changement de formation intervenant au cours ou au terme de la première année pour laquelle l'aide de l'Etat a été accordée n'a pas d'effets sur le droit à l'aide de l'Etat pour la nouvelle formation entreprise, si ce n'est que la durée de celle-ci ne peut plus être prolongée au sens de l'article 17, alinéa 1.
 
-35
+<sup>3</sup> En cas de changement de formation intervenant ultérieurement, seul un prêt peut être accordé, à moins que l'intéressé ne s'engage à rembourser les frais de formation reçus dès la deuxième année de la formation interrompue pour laquelle il a bénéficié de l'aide de l'Etat. Dans ce cas, la durée de la nouvelle formation ne peut plus être prolongée au sens de l'article 17, alinéa 1.
 
-tt1
+<sup>4</sup> Le changement de formation pour des raisons médicales proscrivant la poursuite de la formation considérée n'a pas d'effets sur le droit à l'aide de l'Etat pour la nouvelle formation entreprise.
 
-Abrogation
+<sup>5</sup> Aucune aide de l'Etat n'est accordée lorsqu'une troisième formation est entreprise alors que les deux formations précédentes, ayant fait l'objet d'allocations, n'ont pas été achevées.
 
-historique
+###### Art. 20 Abandon de formation
 
-36
+<sup>1</sup> Il y a abandon de formation lorsque le requérant quitte la formation suivie sans avoir obtenu le titre visé et sans reprendre de formation dans un délai de deux ans à compter de l'interruption.
 
-Modification
+<sup>2</sup> Les effets liés au changement de formation prévus à l'article 19, alinéas 2, 3, 4 et 5, sont applicables à la nouvelle formation entreprise après un abandon.
 
-historique
+## Section III Calcul de l'aide
 
-37
+###### Art. 21 Principes de calcul
 
-Abrogation
+<sup>1</sup> L'aide de l'Etat couvre les besoins du requérant, comprenant ses charges normales et ses frais de formation, dans la mesure où ils dépassent sa capacité financière et celle des autres personnes visées à l'article 23.
 
-historique
+<sup>2</sup> Les besoins du requérant sont déterminés en fonction d'un budget établi pour l'année de formation considérée.
 
-38
+<sup>3</sup> Le budget du requérant et, le cas échéant, des personnes visées à l'article 23, alinéa 3, est séparé de celui des personnes visées à l'article 23, alinéas 1 et 2. Lorsque les parents du requérant sont séparés ou divorcés, des budgets séparés propres à chaque cellule familiale sont établis, sous réserve de l'article 24, alinéas 1 et 2.
 
-Abrogation
+<sup>4</sup> La capacité financière est définie par la différence entre les charges normales et le revenu déterminant.
 
-historique
+<sup>5</sup> La loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (LHPS)[^7] est applicable en ce qui concerne la notion de revenu déterminant, la définition de l'unité économique de référence et la hiérarchisation des prestations sociales.
 
-Modification
+###### Art. 22 Revenu déterminant[^8]
 
-historique
+<sup>1</sup> Dans le cadre de la présente loi, le revenu déterminant comprend le revenu déterminant unifié, au sens de l'article 6 LHPS[^7] , auquel est ajoutée toute prestation financière accordée par un tiers ou une institution publique ou privée.
 
-Modification
+<sup>2</sup> Exceptionnellement et sur demande motivée du requérant ou de sa famille, la fortune prise en compte au sens de l'article 6, alinéa 2, lettre b, LHPS ne tient pas compte des éléments de la fortune commerciale dont le mode d'investissement ne peut supporter des prélèvements en faveur du requérant sans porter un préjudice sensible à l'activité économique concernée.
 
-historique
+<sup>3</sup> L'article 7 LHPS est également applicable à la fortune immobilière des parents de la personne en formation.
 
-39
+###### Art. 23 Unité économique de référence
 
-2
+<sup>1</sup> L'unité économique de référence comprend, pour le calcul de l'aide financière, le requérant, ses parents et les autres enfants mineurs ou majeurs à charge de la famille, ainsi que toute autre personne tenue légalement de pourvoir à son entretien.
 
-41
+<sup>2</sup> Lorsque les parents vivent de manière séparée, chacun des deux parents ainsi que leur conjoint et enfants à charge respectifs sont compris dans l'unité économique de référence.
 
-416.11-02
+<sup>3</sup> Le conjoint ainsi que les enfants à charge du requérant sont également compris dans l'unité économique de référence.
 
-modif. en
-bloc le 27.02.1980
+<sup>4</sup> Le partenaire enregistré ou vivant en ménage commun est assimilé au conjoint dans le cadre de la présente disposition.
 
-(RA/FAO 1980 15)
+<sup>5</sup> Les autres personnes tenues légalement de pourvoir à l'entretien du requérant sont traitées de la même manière que les parents dans le cadre de la présente disposition.
 
-EMPL :
-19.02.1980 am 1135
+###### Art. 24 Contribution d'entretien des parents
 
-1er débat :
-19.02.1980 am 1144
+<sup>1</sup> Si, avant l'entrée en formation, une décision judiciaire a fixé une contribution d'entretien en faveur du requérant, cette contribution peut être prise en compte dans le revenu déterminant du requérant, pour autant qu'elle corresponde à la situation financière effective du ou des parents débiteurs. Dans ce cas, le ou les parents débiteurs et leur cellule familiale ne sont pas pris en compte dans l'unité économique de référence.
 
-2ème débat :
-27.02.1980 am 1309
+<sup>2</sup> Une convention de médiation établissant, avant l'entrée en formation, la contribution d'entretien du ou des parents, en raison de dissensions familiales établies, déploie les mêmes effets que ceux énoncés à l'alinéa précédent pour une décision judiciaire, pour autant qu'elle ait été reconnue par un service de l'Etat et qu'elle corresponde à la situation financière effective du ou des parents débiteurs.
 
-Art.
-12
+<sup>3</sup> Aucune aide n'est versée au requérant qui refuse le soutien financier de ses parents.
 
-Alinéa(s)
-2
+###### Art. 25 Refus des parents de contribuer à l'entretien – a) Principe
 
-En vigueur le
+<sup>1</sup> Si les conditions d'octroi d'une aide sont remplies et que les parents refusent d'accorder le soutien financier qu'on est en droit d'attendre de leur part, le montant de la bourse ne dépassera pas celui qui serait octroyé si le requérant bénéficiait de ce soutien. Un prêt est accordé, sur demande, pour compléter ou remplacer l'allocation.
 
-Etat
-Modification
+<sup>2</sup> Si l'étendue de l'obligation d'entretien due au requérant est déterminée, avant la fin de la formation pour laquelle un prêt est alloué en application du premier alinéa, par une décision judiciaire ou une convention de médiation correspondant à la situation financière effective du ou des parents débiteurs, la part du prêt qui ne serait pas couverte par cette décision ou cette convention est transformée en bourse.
 
-historique
+###### Art. 26 b) Médiation
 
-36
+<sup>1</sup> Sur demande du requérant ou de ses parents, le service donne tout renseignement utile sur les possibilités de médiation existantes.
 
-1
+<sup>2</sup> Dans les situations de dissensions familiales établies, le service propose au requérant et à ses parents une médiation par l'intermédiaire d'un organe neutre afin d'établir la contribution d'entretien.
 
-Modification
+<sup>3</sup> Si la médiation prévue à l'alinéa 2 est entreprise :
 
-historique
+- a. le service prend en charge les deux premières séances ;
+- b. il peut impartir un délai aux parties pour trouver un arrangement ;
+- c. les parties informent le service de l'aboutissement de la médiation et des termes de l'accord ou de son échec ;
+- d. en cas d'échec et si les circonstances le justifient, le service peut décider, sur demande motivée du requérant, de ne pas tenir compte, dans le revenu déterminant de ce dernier, de la contribution d'entretien du ou des parents. Dans ce cas, le ou les parents débiteurs et leur cellule familiale ne sont pas pris en compte dans l'unité économique de référence.
 
-416.11-03
+###### Art. 27 c) Subrogation
 
-modif. en
-bloc le 09.05.1983
+<sup>1</sup> Lorsque l'Etat accorde un prêt en application de l'article 25, alinéa 1, il peut se subroger aux droits du requérant créancier de l'obligation d'entretien, pour autant que le revenu de ses parents dépasse les valeurs seuils découlant de l'article 328, alinéa 1, du Code civil .
 
-(RA/FAO 1983 147)
+###### Art. 28 Statut de requérant indépendant
 
-EMPL :
-03.05.1983 pm 212
+<sup>1</sup> Il est tenu compte partiellement de la capacité financière des parents du requérant si celui-ci répond cumulativement aux conditions suivantes :
 
-1er débat :
-03.05.1983 pm 218, 220
+- a. il est majeur ;
+- b. il a terminé une première formation donnant accès à un métier ;
+- c. il a exercé une activité lucrative pendant deux ans, sans interruption, lui garantissant d'être financièrement indépendant avant de commencer la formation pour laquelle il sollicite l'aide de l'Etat.
 
-2ème débat :
-09.05.1983 pm 427
+<sup>2</sup> Si le requérant a atteint l'âge de 25 ans et remplit les conditions mentionnées aux lettres b et c du premier alinéa, il n'est pas tenu compte de la capacité financière de ses parents.
 
-Art.
-12
+<sup>3</sup> Quatre années d'exercice d'une activité lucrative assurant l'indépendance financière valent première formation.
 
-En vigueur le
+<sup>4</sup> Le service militaire, le service civil, le chômage et la tenue d'un ménage avec des mineurs ou des personnes nécessitant des soins sont assimilés à l'exercice d'une activité lucrative.
 
-Etat
-Modification
+<sup>5</sup> Si, dans les cas prévus ci-dessus, les parents du requérant possèdent une fortune importante, l'aide financière de l'Etat pourra consister partiellement ou totalement en un prêt.
 
-Alinéa(s)
-1 ch.6
+###### Art. 29 Charges normales
 
-416.11-04
+<sup>1</sup> Les charges normales correspondent aux frais mensuels minimum d'une famille et comprennent, notamment, le logement, l'entretien, les assurances, les frais médicaux et dentaires, les frais de garde, les impôts, ainsi que les loisirs.
 
-modif. en
-bloc le 01.12.1986
+<sup>2</sup> Elles sont établies de manière forfaitaire selon un barème tenant compte de la composition de la famille et du lieu de domicile. Elles sont adoptées et réexaminées périodiquement par le Conseil d'Etat sur préavis de la Commission cantonale des bourses d'études.
 
-(RA/FAO 1986 454)
+<sup>3</sup> Pour les requérants qui ne remplissent pas les conditions du statut de requérant indépendant au sens de l'article 28, il est tenu compte d'un logement propre dans les charges normales :
 
-ev le 01.05.1980
+- a. s'ils ont assumé seuls les frais liés à un tel logement pendant 2 ans au moins, ou ;
+- b. s'ils ont constitué une cellule familiale propre avec enfant à charge, ou ;
+- c. s'ils connaissent des dissensions établies avec leurs parents.
 
-ev le 12.07.1983
+###### Art. 30 Frais de formation
 
-(RA/FAO 1980 15)
+<sup>1</sup> Sont notamment considérés comme frais de formation et reconnus aux conditions fixées par le règlement[^4] , les écolages et diverses taxes d'études, le matériel et les manuels, ainsi que les autres frais accessoires nécessités par les études et non pris en compte dans le revenu déterminant, tels que ceux liés aux transports ou à un logement séparé de celui des parents en raison de la distance.
 
-(RA/FAO 1983 147)
+<sup>2</sup> Les frais de formation sont établis sur la base de montants forfaitaires tels que déterminés et fixés par le Conseil d'Etat sur préavis de la Commission cantonale des bourses d'études.
 
-historique
+<sup>3</sup> Si l'établissement fréquenté est un établissement vaudois, le montant pris en compte à titre de frais de formation n'est pas supérieur à celui qui serait retenu pour la formation équivalente la moins coûteuse dans le canton.
 
-ev le 01.01.1987
+<sup>4</sup> Si l'établissement fréquenté se situe hors du canton, le montant pris en compte à titre de frais de formation n'est pas supérieur à celui qui serait retenu pour la formation équivalente la moins coûteuse ; pour les formations à l'étranger, ce montant ne dépassera en tous les cas pas le forfait maximal déterminé et fixé par le Conseil d'Etat, au sens de l'alinéa 2, pour les frais de formation en Suisse.
 
-(RA/FAO 1986 454)
+###### Art. 31 Formation à temps partiel
 
-EMPL :
-1er débat :
-24.11.1986 pm 579, 581, 587 24.11.1986 pm 619, 621
+<sup>1</sup> Lorsque la réglementation applicable à la formation suivie impose au requérant de poursuivre sa formation à temps partiel, le calcul de l'aide tient compte du taux de formation.
 
-2ème débat :
-01.12.1986 pm 823
+<sup>2</sup> Lorsque des raisons sociales, familiales ou de santé justifient l'aménagement de la formation à temps partiel, l'aide accordée n'est pas réduite en fonction du taux de formation. La prise en compte des prestations pouvant être octroyées par d'autres mesures de soutien est toutefois réservée.
 
-Art.
-40
+## Section IV Fin du droit aux prestations et remboursement
 
-Etat
-Modification
+###### Art. 32 Fin du droit aux prestations
 
-historique
+<sup>1</sup> L'aide financière de l'Etat cesse dès le moment où le bénéficiaire ne remplit plus l'une des conditions prévues par la loi.
 
-Introduction
+###### Art. 33 Restitution de la bourse
 
-historique
+<sup>1</sup> En cas d'interruption de la formation en cours d'année, le bénéficiaire doit restituer les frais de formation ainsi que les montants visant à couvrir ses charges normales, pour la période de formation non suivie.
 
-40a
+<sup>2</sup> L'aide financière perçue pour la période de formation non suivie doit être restituée dans les 30 jours suivant la notification de la décision de restitution.
 
-Alinéa(s)
+<sup>3</sup> En cas d'abandon des études au sens de l'article 20, alinéa 1, le bénéficiaire doit de surcroît rembourser les frais de formation perçus pour la période de formation suivie de la dernière année, achevée ou interrompue. Cette obligation de restitution n'est pas applicable à l'abandon de formation pour raisons impérieuses.
 
-En vigueur le
+<sup>4</sup> Le remboursement des frais de formation pour la période de formation suivie doit être effectué aux mêmes conditions que celles prévues à l'article 34, alinéas 1 et 4.
 
-416.11-05
+###### Art. 34 Remboursement du prêt
 
-modif. en
-bloc le 18.12.1989
+<sup>1</sup> Le prêt doit être remboursé dans un délai de 5 ans dès la fin des études ou dès leur interruption selon les modalités arrêtées par le département. Au-delà de cette échéance, un intérêt est perçu sur le solde encore dû.
 
-(RA/FAO 1989 628)
+<sup>2</sup> En cas d'interruption de la formation en cours d'année, la part du prêt correspondant à la période de formation non suivie doit être remboursée dans les 30 jours dès la notification de la décision de remboursement.
 
-EMPL :
-21.11.1989 am 514, 598
+<sup>3</sup> Si le bénéficiaire d'un prêt qui a interrompu sa formation établit qu'il débutera une nouvelle formation reconnue lors de la rentrée scolaire ou académique suivante, le remboursement de sa dette est suspendu jusqu'au terme ou à l'arrêt de la nouvelle formation. L'alinéa 2 est réservé.
 
-1er débat :
-22.11.1989 am 800, 818
+<sup>4</sup> Le Conseil d'Etat fixe les conditions dans lesquelles le département peut renoncer à demander le remboursement du prêt.
 
-2ème débat :
-12.12.1989 pm 1954,
-18.12.1989 pm 2042
+###### Art. 35 Aides perçues indûment ou détournées
 
-Art.
-41
+<sup>1</sup> L'allocation perçue doit entièrement être restituée par le bénéficiaire qui :
 
-En vigueur le
+- a. a obtenu indûment cette aide de l'Etat sur la base d'informations inexactes ou incomplètes ;
+- b. a détourné l'aide à d'autres fins que celles auxquelles la présente loi les destine.
 
-Etat
-Abrogation
+<sup>2</sup> Toute nouvelle demande d'aide financière peut être rejetée temporairement ou définitivement.
 
-Alinéa(s)
+<sup>3</sup> Si le réexamen de la situation du requérant, notamment dans le cas visé à l'article 41, alinéa 2, conduit à constater que tout ou partie de l'aide a été versée à tort, celle-ci doit être restituée.
 
-416.11-06
+<sup>4</sup> Les allocations doivent être restituées dans les 30 jours suivant la notification de la décision de restitution.
 
-modif. en
-bloc le 10.11.1997
+###### Art. 36 Solidarité
 
-(RA/FAO 1997 632)
+<sup>1</sup> Le ou les parents du requérant détenteurs de l'autorité parentale sont solidairement responsables du remboursement et de la restitution des allocations perçues jusqu'à sa majorité.
 
-EMPL :
-03.11.1997 pm 4515
+###### Art. 37 Compensation
 
-1er débat :
-03.11.1997 pm 4564, 4571
+<sup>1</sup> Toute dette découlant d'une obligation de restitution de bourses ou de remboursement d'un prêt peut être compensée avec l'allocation octroyée dans le cadre d'une demande d'aide ultérieure.
 
-2ème débat :
-10.11.1997 pm 4931, 4933,
-4934
+###### Art. 38 Prescription
 
-ev le 01.07.1991
+<sup>1</sup> Le droit de demander restitution s'éteint cinq ans après le versement de la dernière allocation. Si la créance naît d'un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
 
-(RA/FAO 1991 162)
+# Chapitre III Procédure et organisation
 
-historique
+## Section I Procédure
 
-ev le 01.07.1998
+###### Art. 39 Dépôt de la demande[^9]
 
-(RA/FAO 1997 632)
+<sup>1</sup> Celui qui veut exercer son droit aux prestations doit présenter sa demande sur formule officielle.
 
-Art.
-6
+<sup>2</sup> Elle doit être signée du requérant et, s'il est mineur, de son représentant légal.
 
-Alinéa(s)
-En vigueur le
-1 ch.1 a,ch.56
+###### Art. 40 Effet de la demande
 
-Etat
-Modification
+<sup>1</sup> L'allocation est accordée pour l'année de formation qui suit le dépôt de la demande.
 
-historique
+<sup>2</sup> Si la demande est déposée en cours d'année, l'aide est octroyée pour la partie restante de l'année de formation en cours. Aucune demande ne peut être acceptée si elle n'est pas déposée au moins 3 mois avant la fin de l'année de formation.
 
-6
+###### Art. 41 Obligation d'informer
 
-1 ch.1a,ch.7
+<sup>1</sup> Le requérant est tenu de communiquer toutes les indications nécessaires à la détermination du droit aux prestations. Ces indications doivent être complètes et conformes à la vérité.
 
-Introduction
+<sup>2</sup> Au cours de la période pour laquelle l'allocation a été octroyée, le bénéficiaire ou son représentant légal doit annoncer, sans délai, tout changement sensible dans sa situation personnelle ou financière, de nature à entraîner la modification des prestations qui lui sont accordées. Dans un tel cas, le service est fondé à procéder au réexamen de sa décision.
 
-historique
+###### Art. 42 Voies de droit
 
-9
+<sup>1</sup> Une réclamation peut être ouverte à l'encontre des décisions rendues en première instance en vertu de la présente loi.
 
-2
+<sup>2</sup> La loi du 28 octobre 2008 sur la procédure administrative (LPA-VD)[^10] est applicable pour le surplus.
 
-Modification
+## Section II Dispositions pénales
 
-historique
+###### Art. 43 Sanctions pénales
 
-11
+<sup>1</sup> Celui qui, intentionnellement, aura trompé l'Etat par des indications inexactes, aura omis de lui communiquer toutes les indications nécessaires à la détermination du droit aux prestations ou de lui fournir les informations par lui requises ou encore aura détourné l'aide à d'autres fins que celles auxquelles la présente loi les destine est passible d'une amende de dix mille francs au plus.
 
-1b
+<sup>2</sup> Toute autre contravention à la présente loi, à ses dispositions d'exécution ou à des décisions fondées sur celles-ci, est passible d'une amende de mille francs au plus et de dix mille francs au plus dans les cas graves ou en cas de récidive.
 
-Modification
+<sup>3</sup> Ces infractions sont réprimées conformément à la loi du 19 mai 2009 sur les contraventions (LContr)[^11] .
 
-historique
+## Section III Protection des données
 
-12
+###### Art. 44 Traitement de données[^12]
 
-1 ch.2-3,ch.6
+<sup>1</sup> Le service est une autorité au sens de l'article 12, alinéa 1, LHPS[^7] . Les dispositions de la LHPS relatives à la protection des données, respectivement le chapitre IV Base centralisée de données sociales et protection des données, sont applicables à toutes les données collectées par le service et ce pour tous les membres de l'unité économique de référence au sens de l'article 23.
 
-Modification
+<sup>2</sup> Le service peut collecter des données supplémentaires nécessaires à l'application de la présente loi, y compris des données sensibles, au sens de la loi vaudoise du 11 septembre 2007 sur la protection des données personnelles (LPrD)[^13] .
 
-historique
+<sup>3</sup> Les données ne sont traitées, en particulier s'agissant de la collecte, que dans la mesure nécessaire à l'application de la présente loi.
 
-12a
+<sup>4</sup> Le département détermine les catégories de données que le service est habilité à traiter dans le système d'information et fixe les règles et les limites d'accès.
 
-Introduction
+<sup>5</sup> Pour le surplus, la LPrD est applicable.
 
-historique
+###### Art. 45 Communication de données[^14]
 
-17
+<sup>1</sup> Le service peut transmettre aux Centres sociaux régionaux, les données au sens de l'article 44, alinéa 2, si elles sont nécessaires à la détermination de leurs prestations.
 
-Modification
+<sup>2</sup> Le service peut échanger avec le service en charge de l'aide sociale les données concernant les personnes au bénéfice de mesures d'insertion sociale au sens des articles 47 et suivants de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^15] , si elles sont nécessaires à l'accomplissement de ses tâches.
 
-historique
+<sup>3</sup> Un échange d'informations peut intervenir entre le service et les établissements de formation concernés, notamment pour les cas d'interruption de formation.
 
-Modification
+<sup>4</sup> Le service peut, dans le cadre de l'entraide administrative, transmettre aux autres cantons et à la Confédération les données nécessaires à l'exercice de leurs tâches.
 
-historique
+## Section IV Commission cantonale des bourses d'études
 
-34
+###### Art. 46 Institution et composition de la Commission cantonale des bourses d'études
 
-1 tt4
+<sup>1</sup> Une Commission cantonale des bourses d'études est instituée (ci-après : la commission).
 
-416.11-07
+<sup>2</sup> La commission est composée de représentants de l'Etat et des communes, des personnes en formation et des milieux concernés, tels que les associations patronales et syndicales.
 
-modif. en
-bloc le 12.11.2001
+<sup>3</sup> Le Conseil d'Etat en nomme les membres et le président.
 
-(RA/FAO 2001 635)
+###### Art. 47 Compétences de la commission
 
-EMPL :
-06.11.2001 pm 4557
+<sup>1</sup> La commission :
 
-1er débat :
-06.11.2001 pm 4613
+- a. examine le rapport annuel sur les décisions prises en application de la présente loi et fait part de ses observations au Conseil d'Etat ;
+- b. propose au Conseil d'Etat le montant des charges et des frais de formation reconnus par le règlement ;
+- c. se prononce sur toutes les questions de principe relatives à l'application de la présente loi ;
+- d. donne au Conseil d'Etat son avis sur tout projet de modification de la présente loi et ses dispositions d'exécution ;
+- e. donne son avis sur les cas que lui soumet le Conseil d'Etat ;
+- f. désigne, parmi ses membres, un bureau.
 
-2ème débat :
-12.11.2001 pm 4771
+###### Art. 48 Attributions du bureau de la commission
 
-Art.
-11
+<sup>1</sup> Le bureau de la commission, après examen des circonstances de fait, donne son préavis à l'intention du chef de service pour l'octroi d'une aide à titre exceptionnel notamment dans les cas suivants :
 
-Alinéa(s)
-1 a-b
+- a. la nécessité d'un aménagement de la formation à temps partiel au sens de l'article 13, alinéa 2, lettre b ;
+- b. l'admission des cas de reconversion au sens de l'article 15, alinéa 4, lettre a, y compris ceux résultant de l'inadéquation entre la formation suivie et la profession visée ;
+- c. l'admission de circonstances particulières pour la prolongation de la durée de la formation au sens de l'article 17, alinéa 1 ;
+- d. l'admission de raisons médicales proscrivant la poursuite de la formation au sens de l'article 19, alinéa 4 ;
+- e. l'établissement de dissensions familiales établies au sens des articles 24, alinéa 2, 26, alinéa 2, et 29, alinéa 3, lettre c ;
+- f. l'admission de circonstances justifiant la non prise en compte de la contribution d'entretien du ou des parents au sens de l'article 26, alinéa 3, lettre d.
 
-En vigueur le
+<sup>2</sup> Le Conseil d'Etat peut confier au bureau de la commission d'autres compétences de préavis sur des objets particuliers.
 
-Etat
-Modification
+# Chapitre IV Dispositions finales
 
-historique
+###### Art. 49 Abrogation
 
-34
+<sup>1</sup> La loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) est abrogée.
 
-1
+###### Art. 50 Dispositions transitoires
 
-Modification
+<sup>1</sup> Les demandes d'aide relatives à une année de formation en cours au moment de l'entrée en vigueur de la présente loi sont traitées conformément à la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (ci-après : l'ancienne législation).
 
-historique
+<sup>2</sup> Les décisions rendues en application de l'ancienne législation déploient leurs effets jusqu'à la fin de l'année de formation concernée, sous réserve de l'alinéa 3.
 
-36
+<sup>3</sup> Les décisions de restitution des allocations pour abandon de formation rendues en application de l'ancienne législation restent valables après l'entrée en vigueur de la présente loi, et ce, jusqu'au remboursement complet des montants qu'elles ont fixés.
 
-1
+<sup>4</sup> Les requérants reconnus financièrement indépendants en application de l'ancienne législation demeurent au bénéfice de ce statut jusqu'à la fin réglementaire de la formation en cours. Il ne sera dès lors pas tenu compte de la capacité financière de leurs parents jusqu'à ce terme.
 
-Modification
+###### Art. 51 Entrée en vigueur
 
-historique
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-416.11-08
-
-modif. en
-bloc le 19.12.2006
-
-(RA/FAO 29.12.2006)
-
-EMPL :
-13.12.2006 am 6638
-
-1er débat :
-13.12.2006 am 6794
-
-2ème débat :
-19.12.2006 pm 7105
-
-Art.
-17
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-416.11-09
-
-modif. en
-bloc le 06.05.2008
-
-(RA/FAO 20.05.2008)
-
-ev le 01.06.2002
-
-ev le 01.01.2007
-
-(RA/FAO 2001 635)
-
-(RA/FAO 20.02.2007)
-
-historique
-
-ev le 31.12.2008
-
-(RA/FAO 12.09.2008)
-Actes liés
-
-Art.
-39
-
-Alinéa(s)
-3-7
-
-416.11-10
-
-En vigueur le
-01.01.2009
-
-Etat
-Introduction
-
-modif. en
-bloc le 28.10.2008
-
-(RA/FAO 11.11.2008)
-
-historique
-
-ev le 01.01.2009
-
-(RA/FAO 30.12.2008)
-Actes liés
-
-Les modiﬁcations 9 et 10 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
-différentes sont mentionnées.
-Art.
-39
-
-Alinéa(s)
-3
-
-39
-
-4-6
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Abrogation
-
-historique
-
-416.11-11
-
-modif. en
-bloc le 02.06.2009
-
-(RA/FAO 23.06.2009)
-
-ev le 01.01.2010
-
-(RA/FAO 18.08.2009)
-Actes liés
-
-Art.
-40
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Introduction
-
-historique
-
-43a
-
-01.07.2009
-
-Introduction
-
-historique
-
-416.11-12
-
-modif. en
-bloc le 09.11.2010
-
-(RA/FAO 23.11.2010)
-Actes liés
-
-Art.
-16
-
-Alinéa(s)
-1
-
-En vigueur le
-Inconnue
-
-Etat
-Modification
-
-historique
-
-416.11
-
-Tableau des commentaires (LAEF)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur l'aide aux études et à la formation professionnelle (LAEF)
-du 11.09.1973
-
-Art. 6
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-Comm. B : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
-
-Art. 21 lien vers article
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-
-Art. 36 lien vers article
-Comm. A : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
-formation professionnelle (RSV 416.11.1)
-
-Art. 39 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 40 lien vers article
-Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
-
-Art. 42 lien vers article
-Comm. A : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
-formation professionnelle (RSV 416.11.1)
-
-Art. 43a lien vers article
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
-Comm. B : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
+[^1]: Accord intercantonal du 18.06.2009 sur l'harmonisation des régimes de bourses d'études (BLV 416.91)
+[^2]: Historique: Modif. 2 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^3]: Service de l'enseignement spécialisé et de l'appui à la formation
+[^4]: Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11.1)
+[^5]: Historique: Modif. 3 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 18, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 39, Al. 3; entrée en vigueur au 01.03.2021)
+[^6]: Historique: Modif. 3 du 08.12.2020 (Introduction Art. 17, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 39, Al. 3; entrée en vigueur au 01.03.2021)
+[^7]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^8]: Historique: Modif. 1 du 08.12.2015 (Abrogation Al. 2; entrée en vigueur au 01.01.2017)
+[^9]: Historique: Modif. 3 du 08.12.2020 (Introduction Art. 17, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 18, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021) / Modif. 4 du 31.03.2026 (Modification Al. 1-3; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Introduction Art. 45, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
+[^10]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^11]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^12]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Al. 1, a-d; entrée en vigueur au 01.01.2027; Abrogation Al. 2-3; entrée en vigueur au 01.01.2027; Modification Al. 4; entrée en vigueur au 01.01.2027; Abrogation Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Introduction Art. 45, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
+[^13]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^14]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Modification Al. 1-4; entrée en vigueur au 01.01.2027; Introduction Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
+[^15]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^16]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^17]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^18]: Code civil suisse du 10 décembre 1907, RS 210
