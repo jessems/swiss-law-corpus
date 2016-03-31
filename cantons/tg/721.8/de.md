@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2807/show_as_json"
+version: "2016-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2808/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Wassernutzungsgesetz
 
-vom 25.08.1999 (Stand 01.01.2016)
+vom 25.08.1999 (Stand 01.04.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -24,7 +24,7 @@ vom 25.08.1999 (Stand 01.01.2016)
 - 1. die Grundwasservorkommen mit einer mittleren Ergiebigkeit von gesamthaft über 500 Litern pro Minute;
 - 2. das als See-, Fluss- oder Bachquelle natürlich zu Tage tretende Grundwasser, wenn dieses ein stehendes oder fliessendes Oberflächengewässer mit ständiger Wasserführung und einem festen Gerinne bildet oder massgeblich speist. Die Speisung gilt als massgeblich, wenn diese allein ein Oberflächengewässer bilden würde und eine mittlere Ergiebigkeit von gesamthaft über 300 Litern pro Minute aufweist;
 - 3. die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an Teilen von ihnen nicht Privateigentum nachgewiesen wird. In Leitungen oder Kanälen abgeleitetes Wasser bleibt öffentliches Wasser.
-- 4. \* das Tiefenwasser.
+- 4. \* …
 
 <sup>2</sup> Das öffentliche Wasser steht unter der Hoheit des Kantons. Die Nutzung steht dem Kanton zu.
 
@@ -305,6 +305,7 @@ ABl. 35/1999
 |---|---|---|---|---|
 | Erlass | 25.08.1999 | 01.01.2000 | Erstfassung | ABl. 35/1999 |
 | § 1 Abs. 1, 4. | 27.03.2013 | 01.08.2013 | eingefügt | 14/2013 |
+| § 1 Abs. 1, 4. | 18.11.2015 | 01.04.2016 | aufgehoben | 48/2015 |
 | § 15 Abs. 2, 4. | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
 | § 17 Abs. 1, 1. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 17 Abs. 1, 3. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
