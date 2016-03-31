@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160101-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er janvier 2016)
+du 9 novembre 2001 (Etat le 1er avril 2016)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -38,8 +38,9 @@ la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012, le
 supplément 8.1 à la Pharmacopoea Europaea de mars 2013, le supplément
 8.2 à la Pharmacopoea Europaea de juin 2013, le supplément 8.3 à la
 Pharmacopoea Europaea de novembre 2013, le supplément 8.4 à la Pharmacopoea Europaea de mars 2014, le supplément 8.5 à la Pharmacopoea
-Europaea de juin 2014 et le supplément 8.6 à la Pharmacopoea Europaea
-de novembre 2014;
+Europaea de juin 2014, le supplément 8.6 à la Pharmacopoea Europaea de
+novembre 2014 et le supplément 8.7 à la Pharmacopoea Europaea de mars
+2015;
 
 RO 2001 3008
 1
@@ -56,8 +57,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 11 sept. 2015, en vigueur
-depuis le 1er janv. 2016 (RO 2015 3759).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 27 nov. 2015, en vigueur
+depuis le 1er avr. 2016 (RO 2015 5929).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -74,8 +75,9 @@ b.
 
 Substances thérapeutiques
 
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012, supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et supplément 11.2
-à la Pharmacopoea Helvetica de mai 2015.
+la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012, le
+supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et le supplément
+11.2 à la Pharmacopoea Helvetica de mai 2015.
 
 Art. 1a9
 
