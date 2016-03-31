@@ -1,277 +1,194 @@
 ---
 jurisdiction: "FR"
 number: "821.22.11"
-title: "Ausführungsbeschluss zur Bundesgesetzgebung über Betäubungsmittel"
+title: "Verordnung über die Betäubungsmittel"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/25032/fr"
+version: "2016-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.22.11/versions/5489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.22.11
-Arrêté
-du 10 octobre 1978
 
-d’exécution de la législation fédérale sur les stupéfiants 1)
-1) L’abrogation de cet arrêté était prévue par l’arrêté du 14.5.1984, lequel n’est
+Ordonnance sur les stupéfiants
 
-pas entré en vigueur en raison du refus de son approbation par le Conseil
-fédéral (cf. art. 19 al. 1 dudit arrêté, BL 1984, p. 129).
+du 12.04.2016 (version entrée en vigueur le 01.04.2016)
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi fédérale du 3 octobre 1951 sur les stupéfiants modifiée le 20 mars
-1975 ;
-Vu le règlement d’exécution du 4 mars 1952 de ladite loi modifiée le 1er
-mai 1953 ;
-Vu l’article 67 de la loi du 6 mai 1943 sur la police de santé ;
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+Le Conseil d'Etat du canton de Fribourg
 
-Arrête :
-I. Dispositions générales
-Art. 1
-Autorité cantonale compétente
-1 La Direction de la santé et des affaires sociales (ci-après : la Direction)
-exerce les attributions conférées par la législation fédérale à l’autorité
-cantonale.
-2 En particulier, la Direction est l’autorité compétente pour :
+Vu la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (LStup);
 
-a) accorder les autorisations prévues aux articles 4 et 14 de la loi fédérale
-sur les stupéfiants (ci-après : loi fédérale) ;
-b) retirer les autorisations conformément à l’article 12 de la loi fédérale ;
-c) recueillir les dénonciations des cas de dépendance et leur donner la
-suite qu’ils appellent (art. 15 de la loi fédérale) ;
-d) procéder aux contrôles (art. 16 à 18 de la loi fédérale) et ordonner la
-confiscation prévue à l’article 124 de la loi du 16 novembre 1999 sur la
-santé ;
-1
+Vu la loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh);
 
-Stupéfiants – A
+Vu l'ordonnance fédérale du 25 mai 2011 sur le contrôle des stupéfiants (OCStup);
 
-821.22.11
+Vu l'ordonnance fédérale du 25 mai 2011 relative à l'addiction aux stupéfiants et aux autres troubles liés à l'addiction (OAStup);
 
-e) dénoncer au juge les infractions à la loi fédérale et à ses arrêtés
-d’exécution ;
-f) surveiller la transformation ou la destruction des stocks éventuels de
-stupéfiants prohibés (art. 8 al. 4 de la loi fédérale) ;
-g) désigner et surveiller les institutions de prévention de traitement et
-d’assistance agréées.
-Art. 2
-Commission cantonale
-1 La Commission de promotion de la santé et de prévention est l’organe
-consultatif du Conseil d’Etat et de la Direction en matière de lutte contre
-les toxicomanies.
-2 Elle veille à l’information relative aux stupéfiants et aux toxicomanies et
-assure la coordination des efforts déployés dans ce sens (art. 15a de la loi
-fédérale).
-Art. 3
-Autorité de surveillance
-Le Conseil d’Etat est l’autorité de surveillance au sens de l’article 34 let. e
-de la loi fédérale.
-II. Placement à des fins d’assistance et traitement des personnes
-dépendantes
-Art. 4
-Placement à des fins d’assistance
-Le placement à des fins d’assistance, le traitement ambulatoire et le
-contrôle posthospitalier des personnes dépendantes sont réglés par les
-dispositions de la législation sur la protection de l’enfant et de l’adulte.
-Art. 5 à 8
-...
-Art. 9
+Vu l'ordonnance du Département fédéral de l'intérieur du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (OTStu-DFI);
 
-Autorisation spéciale pour le traitement des personnes
-dépendantes (art. 15a al. 5 de la loi fédérale)
-1 Les médecins des centres officiels, de même que les médecins praticiens,
-peuvent prescrire des stupéfiants en vue du traitement de maintenance des
-personnes dépendantes, dans les limites des connaissances scientifiques et
-de la pratique médicale admise en Suisse. Le médecin cantonal accorde une
-autorisation individuelle pour une période limitée. L’autorisation peut être
-renouvelée.
+Vu les articles 9, 11 et 120 de la loi du 16 novembre 1999 sur la santé;
 
-2
+Sur la proposition de la Direction de la santé et des affaires sociales,
 
-Stupéfiants – A
+Arrête:
 
-821.22.11
+###### Art. 1 Autorités cantonales compétentes – La Direction de la santé et des affaires sociales
 
-2 Les médecins informent le Service du médecin cantonal, au moyen d’une
+<sup>1</sup> La Direction de la santé et des affaires sociales (ci-après: la Direction) exerce les compétences sanitaires conférées aux cantons par la législation fédérale qui ne sont pas attribuées à d'autres autorités ou organes.
 
-formule adéquate, du début, de la fin ainsi que de l’éventuelle interruption
-du traitement de chaque personne dépendante.
-3 Les médecins qui traitent les personnes dépendantes au moyen de
-stupéfiants, en dehors des centres officiels, doivent demander au médecin
-cantonal l’autorisation d’utiliser ce traitement pour chaque patient. Ils
-utilisent à cette fin les formules adéquates.
-4 Le médecin doit s’adresser au pharmacien pour la fourniture du stupéfiant
-destiné au traitement des personnes dépendantes.
-5 Le médecin et le pharmacien sont seuls habilités à dispenser la dose du
-stupéfiant. Ils doivent s’assurer de l’absorption de la dose prescrite.
-L’administration doit avoir lieu chaque fois sous leur contrôle.
-6 L’autorisation accordée au médecin et au pharmacien est valable pour une
-durée maximale de douze mois. Le médecin traitant précise la dose ainsi
-que le plan relatif à la « dispensation » par le médecin ou à la remise par le
-pharmacien de stupéfiants et, le cas échéant, d’autres médicaments
-psychotropes à la personne dépendante. Le médecin traitant et le
-pharmacien doivent fournir périodiquement respectivement au médecin
-cantonal et au pharmacien cantonal, au moyen de la formule adéquate, les
-informations nécessaires, en corrélation avec le traitement de la personne
-dépendante. Le médecin cantonal demande l’exécution de contrôles pour
-déterminer la consommation d’autres substances. Sur la base de ces
-indications, l’autorisation peut être renouvelée.
-7 Les pharmaciens doivent fournir les stupéfiants au cabinet du médecin,
-sans intermédiaire. La livraison aux centres officiels doit se faire selon les
-même règles. Ils ne peuvent dispenser le stupéfiant à la personne
-dépendante qu’en étroite collaboration avec le médecin traitant.
-Art. 9bis Directives pour le traitement des personnes dépendantes
-1 La Direction émet les directives relatives au traitement par les stupéfiants
-destinés aux personnes dépendantes.
-2 Le médecin cantonal peut, en cas de violation grave des dispositions
-légales ou des directives, révoquer les autorisations de traitement aux
-stupéfiants.
-Art. 9ter
+<sup>2</sup> Elle peut notamment:
 
-Violation du contrat thérapeutique
+- a) édicter les directives d'application de la présente ordonnance, en particulier pour ce qui est du contrôle des stupéfiants et du traitement au moyen de stupéfiants de patients ou patientes dépendants (art. 3e al. 1 LStup);
+- b) limiter, en application de l'article 9 al. 4 LStup, les droits des médecins dentistes à certains stupéfiants;
+- c) priver, en vertu de l'article 12 LStup, les professionnel-le-s de la santé qui deviennent dépendants, pour un temps déterminé ou à titre définitif, du droit de se procurer, de détenir, d'utiliser et de remettre des stupéfiants dans le cadre de la loi sur les produits thérapeutiques;
+- d) autoriser les établissements hospitaliers et les instituts de recherche scientifique à se procurer, à détenir ou à utiliser des stupéfiants (art. 14 al. 1 et 2 LStup).
 
-La personne dépendante est informée que le médecin traitant est en droit
-d’interrompre le traitement en cas de violation du contrat thérapeutique.
+###### Art. 2 Autorités cantonales compétentes – La Direction de la sécurité et de la justice
 
-3
+<sup>1</sup> La Direction de la sécurité et de la justice exerce les compétences suivantes:
 
-Stupéfiants – A
+- a) organiser la transformation ou la destruction de stocks de stupéfiants prohibés ordonnées par les autorités judiciaires (art. 8 al. 4 LStup);
+- b) autoriser les autorités cantonales et notamment la police à se procurer, à importer, à détenir, à utiliser, à remettre ou à exporter des stupéfiants, sur le préavis du ou de la procureur-e général-e (art. 14a al. 1<sup>bis</sup> LStup);
+- c) communiquer à l'Office fédéral de la police toute poursuite pénale engagée en raison d'une infraction à la législation fédérale sur les stupéfiants (art. 29e al. 2 LStup).
 
-821.22.11
+###### Art. 3 Autorités cantonales compétentes – Le ou la médecin cantonal-e
 
-Art. 9quater Formule mensuelle de contrôle du traitement au stupéfiant
-Les médecins et les pharmaciens doivent faire parvenir à la fin de chaque
-mois au pharmacien cantonal la formule dûment complétée relative à la
-distribution des doses au cours du mois précédent.
-III. Dispositions concernant la dispensation, l’acquisition et l’utilisation
-des stupéfiants
-Art. 10
+<sup>1</sup> Le ou la médecin cantonal-e exerce les compétences suivantes:
 
-Médecins-dentistes, médecins-vétérinaires
+- a) autoriser, conformément à l'article 3e al. 1 LStup, la prescription, la remise et l'administration des stupéfiants destinés au traitement des personnes dépendantes;
+- b) décider de l'interruption des prescriptions injustifiées;
+- c) dénoncer, en cas de soupçon fondé, à l'Office cantonal de la circulation et de la navigation (ci-après: OCN) les personnes qui font une utilisation abusive de stupéfiants et qui, en conduisant, mettent en danger leur vie ou celle d'autres usagers et usagères de la voie publique.
 
-Les médecins-dentistes et les médecins-vétérinaires peuvent se procurer,
-détenir, utiliser et dispenser les stupéfiants figurant aux tableaux
-régulateurs établis à leur intention par la Direction.
-Art. 11
-Pharmacies publiques
-Les pharmaciens sont tenus de conserver les bulletins de livraison pour
-stupéfiants pendant dix ans et de les classer par ordre de substances.
-Art. 12
-Ordonnances
-1 Les ordonnances prescrivant des stupéfiants, aussi bien celles des
-médecins et médecins-vétérinaires que celles des hôpitaux, des cliniques et
-des pharmacies privées, doivent être classées séparément par substance
-selon l’ordre chronologique. Elles sont conservées pendant dix ans.
-2 Une copie de l’ordonnance peut être remise, sur demande, aux caisses
-d’assurance-maladie.
-Art. 13
-1 Les prescriptions médicales contenant des stupéfiants sont apostillées de
+###### Art. 4 Autorités cantonales compétentes – Le pharmacien ou la pharmacienne cantonal-e
 
-la lettre S, marquée au crayon rouge.
+<sup>1</sup> Le pharmacien ou la pharmacienne cantonal-e exerce les compétences suivantes:
 
-2 Il en est de même des copies insérées au registre des ordonnances.
+- a) préaviser les décisions prises par la Direction en application de l'article 1;
+- b) recueillir et surveiller les notifications de prescription et de remise de médicaments contenant des substances soumises à contrôle pour une indication thérapeutique différente de celle qui est admise par Swissmedic (art. 11 al. 1<sup>bis</sup> LStup), y compris lorsque la posologie dépasse celle qui est fixée selon l'autorisation de mise sur le marché du médicament, pour pouvoir préparer, le cas échéant, les décisions d'interruption de traitements infondés;
+- c) procéder aux contrôles dans le cadre des compétences cantonales (art. 16 à 18 LStup et art. 69 OCStup) et donner les informations et conseils y relatifs;
+- d) dénoncer, en cas de soupçon fondé, à l'OCN les personnes qui font une utilisation abusive de stupéfiants et qui, en conduisant, mettent en danger leur vie ou celle d'autres usagers et usagères de la voie publique;
+- e) faire éliminer les médicaments altérés, périmés ou inutilisés contenant des substances soumises à contrôle provenant de prestataires de la santé humaine.
 
-Art. 14
-1 Les pharmaciens sont tenus d’établir, au 1er janvier de chaque année, le
-relevé exact des stocks de stupéfiants qu’ils détiennent.
-2 A cet effet, ils remplissent et signent les formules d’inventaires et de
-mouvements remises par le pharmacien cantonal et les lui renvoient
-jusqu’au 15 février.
-Art. 15
-...
+###### Art. 5 Autorités cantonales compétentes – Le ou la vétérinaire cantonal-e
 
-4
+<sup>1</sup> Le ou la vétérinaire cantonal-e est l'organe exécutif en matière de remise, d'acquisition, d'utilisation et de contrôle des médicaments à usage vétérinaire contenant des substances soumises à contrôle.
 
-Stupéfiants – A
+###### Art. 6 Autorités cantonales compétentes – Disposition commune
 
-821.22.11
+<sup>1</sup> Les autorités susmentionnées prennent les mesures adéquates pour empêcher l'utilisation abusive de substances soumises à contrôle.
 
-Art. 16
-Contrôles spéciaux
-Des contrôles spéciaux portant sur les livraisons faites en emballages dits
-« cliniques » pourront être exécutés.
-Art. 17
-Les pharmaciens doivent faire parvenir à la fin de chaque trimestre de
-l’année civile au pharmacien cantonal :
-a) les bulletins de commande ou ordonnances relatifs aux livraisons faites
-aux médecins, médecins-dentistes et médecins-vétérinaires, aux
-établissements hospitaliers et instituts scientifiques, aux pharmacies
-privées, à des personnes ou institutions domiciliées dans le canton ;
-b) les ordonnances établies par des médecins qui ne sont pas en possession
-de l’autorisation cantonale de pratiquer ;
-c) le résumé écrit de toutes les ordonnances prescrivant des stupéfiants qui
-ont été exécutés durant cette période. Ce résumé doit contenir :
-1. la date de l’exécution de l’ordonnance
-2. le nom du produit et sa quantité
-3. le nom du client et son année de naissance
-4. le nom du médecin
-5. la date de l’établissement de l’ordonnance.
-Art. 18
-Pharmacie privée
-Les médecins autorisés à exploiter une pharmacie privée ont l’obligation de
-tenir un journal dans lequel ils doivent inscrire toute quantité de stupéfiants
-dont ils font l’acquisition, ainsi que les noms et prénoms des personnes
-auxquelles ils dispensent des stupéfiants, en indiquant la quantité dispensée
-à chacune d’elles. Ils feront parvenir au pharmacien cantonal à la fin de
-chaque trimestre les documents cités à l’article 17 let. a et c.
-Art. 19
-Instituts scientifiques
-Les instituts scientifiques au bénéfice de l’autorisation selon la loi fédérale
-(art. 14 al. 2), doivent remettre, à la fin de l’année, au pharmacien cantonal
-un rapport précisant :
-a) les stocks initiaux et finals de stupéfiants ;
-b) les quantités acquises ou fabriquées ;
-c) les quantités utilisées et dans quel but.
+<sup>2</sup> Elles sont compétentes pour dénoncer à la justice pénale les infractions à la loi fédérale sur les stupéfiants et les substances psychotropes ainsi qu'à ses actes d'exécution.
 
-5
+<sup>3</sup> Sous réserve du droit fédéral, la loi sur la protection des données s'applique aux échanges de données des autorités susmentionnées.
 
-Stupéfiants – A
+###### Art. 7 Collège d'indication
 
-821.22.11
+<sup>1</sup> Le Collège d'indication est une commission nommée par la Direction et rattachée au Service du médecin cantonal.
 
-Art. 20
-Taxes
-1 L’octroi des autorisations prévues aux articles 4 et 14 de la loi fédérale est
-soumis au paiement d’une taxe, conformément à l’arrêté relatif au tarif des
-émoluments administratifs.
-2 Les contrôles périodiques sont gratuits. Les contrôles spéciaux, exécutés
-en cas de doute sur la régularité des opérations, sont soumis à une taxe de
-30 francs à 400 francs si le contrôle révèle une faute du pharmacien.
-IV. Dispositions pénales et finales
-Art. 21
-Les infractions au présent arrêté, qui ne sont pas prévues aux articles 19 à
-28 de la loi fédérale, sont passibles de l’amende infligée par le juge
-ordinaire.
-Art. 21a
+<sup>2</sup> Il est composé de neuf spécialistes du dispositif cantonal des addictions. Pour les décisions concernant des personnes mineures, la Direction peut nommer d'autres spécialistes, siégeant en lieu et place de membres titulaires.
 
-Amendes d’ordre
+<sup>3</sup> Il a pour mission:
 
-Les agents de la Police cantonale sont compétents pour infliger les amendes
-d’ordre au sens de l’article 28b de la loi fédérale.
-Art. 22
+- a) de recueillir les annonces en cas de troubles ou de risques de troubles liés à l'addiction au sens de l'article 3c LStup;
+- b) de trier les situations qui requièrent une prestation des services et institutions mandatés par l'Etat (pré-indication);
+- c) d'évaluer et d'orienter les situations complexes en fonction de l'indice de gravité ainsi que de fournir des recommandations d'intervention ou de mesures thérapeutiques individualisées (indication).
 
-Disposition abrogatoire
+<sup>4</sup> Dans les limites de la législation sur les stupéfiants et de celle sur la protection des données, le Collège d'indication peut recevoir, traiter et transmettre les données nécessaires à la mise en place d'un traitement.
 
-L’arrêté d’exécution de la loi fédérale sur les stupéfiants et de son
-règlement d’exécution du 6 février 1960 est abrogé.
-Art. 23
+<sup>5</sup> La base de données du Collège d'indication est gérée par le Service du médecin cantonal. Elle est limitée aux informations permettant une évaluation du degré de l'addiction et de l'aide nécessaire.
 
-Exécution
+###### Art. 8 Autorité de surveillance
 
-...
-Art. 24
-Entrée en vigueur
-1 Le présent arrêté entre en vigueur après son approbation par le Conseil
-fédéral.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+<sup>1</sup> Le Conseil d'Etat exerce la surveillance générale sur les autorités, organes et institutions chargés de l'exécution de la législation fédérale sur les stupéfiants.
 
-Approbation
-Cet arrêté a été approuvé par le Conseil fédéral le 16.3.1979.
-La modification du 13.1.1981 a été approuvée par le Conseil fédéral le
-1.5.1981.
+###### Art. 9 Placement à des fins d'assistance
 
-6
+<sup>1</sup> Le placement à des fins d'assistance, le traitement ambulatoire et le contrôle posthospitalier des personnes dépendantes sont réglés par les dispositions de la législation sur la protection de l'enfant et de l'adulte.
+
+###### Art. 10 Traitement de substitution (art. 3e LStup) – Condition d'autorisation
+
+<sup>1</sup> Une autorisation pour un traitement de substitution peut être octroyée au médecin traitant ou à la médecin traitante à la condition que:
+
+- a) les directives sur le traitement au moyen de médicaments contenant des substances soumises à contrôle (art. 1 al. 2 let. a) soient respectées;
+- b) le médecin traitant ou la médecin traitante bénéficie du droit d'utiliser des médicaments contenant des substances soumises à contrôle (art. 9 et 12 LStup).
+
+<sup>2</sup> Pour chaque patient ou chaque patiente pouvant suivre un traitement de substitution, le médecin traitant ou la médecin traitante transmet au ou à la médecin cantonal-e toutes les indications requises à l'article 9 OAStup et motive la nécessité du traitement.
+
+<sup>3</sup> Le ou la médecin cantonal-e peut soumettre le traitement d'un patient ou d'une patiente à conditions ou restrictions ou l'interdire.
+
+###### Art. 11 Traitement de substitution (art. 3e LStup) – Validité de l'autorisation
+
+<sup>1</sup> L'autorisation est valable deux ans. Elle est prolongée sur demande motivée.
+
+<sup>2</sup> L'autorisation n'est pas transmissible.
+
+###### Art. 12 Traitement de substitution (art. 3e LStup) – Retrait de l'autorisation
+
+<sup>1</sup> L'autorisation peut être retirée à son ou sa titulaire si:
+
+- a) les conditions ne sont plus remplies en raison de changements essentiels des faits à l'appui de l'autorisation;
+- b) le médecin traitant ou la médecin traitante s'est vu retirer le droit d'utiliser des médicaments contenant des substances soumises à contrôle (art. 12 LStup).
+
+<sup>2</sup> Les autorités administratives introduisent les processus nécessaires pour assurer la surveillance.
+
+###### Art. 13 Médecins dentistes, médecins vétérinaires
+
+<sup>1</sup> Les médecins dentistes et les médecins vétérinaires peuvent se procurer, détenir, utiliser et dispenser les stupéfiants figurant dans les tableaux régulateurs établis à leur intention par la Direction.
+
+###### Art. 14 Obligation de renseigner
+
+<sup>1</sup> Les responsables d'une pharmacie publique, d'un hôpital ou d'une institution au bénéfice d'une autorisation cantonale ainsi que les médecins autorisés à exploiter une pharmacie privée font parvenir annuellement au pharmacien ou à la pharmacienne cantonal-e les données relatives à l'acquisition de substances figurant dans l'annexe 2, tableau a, OTStu-DFI et à l'utilisation qui en a été faite.
+
+<sup>2</sup> Sur requête du pharmacien ou de la pharmacienne cantonal-e, ils fournissent ces données pour les produits figurant dans les autres annexes de l'ordonnance.
+
+<sup>3</sup> A la demande du pharmacien ou de la pharmacienne cantonal-e, les instituts scientifiques au bénéfice d'une autorisation cantonale sont également soumis à cette obligation de renseigner.
+
+###### Art. 15 Taxes (art. 29d al. 2 LStup) – Principes
+
+<sup>1</sup> Les autorisations sont octroyées gratuitement, à la condition que les demandes soient d'emblée complètes et que leur traitement n'engendre qu'un travail standard lié à l'administration générale de l'activité.
+
+<sup>2</sup> Un tarif horaire est applicable aux autres prestations ou démarches administratives, en particulier:
+
+- a) aux inspections spéciales ainsi qu'aux autres activités particulières de contrôle, y inclus leur préparation, le rapport correspondant et les coûts relatifs aux déplacements (temps de travail, débours);
+- b) aux mesures administratives;
+- c) aux démarches administratives occasionnées par la non-observation de délais ou d'obligations de notification;
+- d) au travail administratif occasionné par des demandes d'autorisation retirées;
+- e) au travail administratif lié aux autorisations exceptionnelles, soumises à condition ou à charge.
+
+###### Art. 16 Taxes (art. 29d al. 2 LStup) – Tarif horaire
+
+<sup>1</sup> Le tarif horaire est fixé comme il suit:
+
+- a) collaborateurs et collaboratrices en classe de traitement 20 et plus: Fr. 180
+- b) collaborateurs et collaboratrices en classe de traitement 19 et moins: Fr. 80
+
+<sup>2</sup> Un minimum de 80 francs est facturé.
+
+###### Art. 17 Dispositions pénales
+
+<sup>1</sup> La poursuite et le jugement des infractions à la présente ordonnance qui ne sont pas prévues aux articles 19 à 28 LStup ont lieu conformément à la loi sur la justice.
+
+<sup>2</sup> Les agents et agentes de la Police cantonale sont compétents pour infliger les amendes d'ordre au sens de l'article 28b LStup.
+
+###### Art. 18 Abrogation
+
+<sup>1</sup> L'arrêté du 10 octobre 1978 d'exécution de la législation fédérale sur les stupéfiants (RSF 821.22.11) est abrogé.
+
+###### Art. 19 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> avril 2016.
+
+2016_059
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 12.04.2016 | Acte | acte de base | 01.04.2016 | 2016_059 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 12.04.2016 | 01.04.2016 | 2016_059 |
