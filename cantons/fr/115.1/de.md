@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/24780/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/24783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -69,23 +69,18 @@ a) Schweizerinnen und Schweizer in ihrer Wohnsitzgemeinde;
 b) niederlassungsberechtigte Ausländerinnen und Ausländer in ihrer
 Wohnsitzgemeinde, wenn sie seit mindestens fünf Jahren im Kanton
 Wohnsitz haben (C-Ausweis).
-2 Die Wohnsitzgemeinde nimmt die Eintragung ins Stimmregister vor. Zu
-diesem Zweck liefert der Staat ihr regelmässig die detaillierte Liste der
-Ausländerinnen und Ausländer, die die Bedingungen nach Absatz 1 Bst. b
-erfüllen. Bestehen Zweifel über die Stimmberechtigung, so müssen die
-betreffenden Ausländerinnen und Ausländer bei der Feststellung des
-Sachverhalts, der ihre Eintragung rechtfertigen würde, mitwirken.
+2 Die Wohnsitzgemeinde nimmt die Eintragung ins Stimmregister vor.
+Bestehen Zweifel über die Stimmberechtigung, so müssen die betreffenden
+Ausländerinnen und Ausländer bei der Feststellung des Sachverhalts, der
+ihre Eintragung rechtfertigen würde, mitwirken.
 3…
 4 Im Stimmregister einer Gemeinde eingetragene Ausländerinnen und
 Ausländer, die den Kanton verlassen, werden bei ihrer Rückkehr erneut ins
 Stimmregister ihrer Wohnsitzgemeinde eingetragen, sofern sie über eine
 Niederlassungsbewilligung verfügen.
 Art. 2b
-
 c) Gründe für den Ausschluss
-
 1
-
 Wer aufgrund dauernder Urteilsunfähigkeit unter umfassender
 Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten
 wird, ist in kantonalen und kommunalen Angelegenheiten nicht
@@ -95,6 +90,9 @@ Ausland von einer Schutzmassnahme betroffen sind, die aufgrund
 dauernder Urteilsunfähigkeit den Entzug der Handlungsfähigkeit zur Folge
 hat, sofern diese Massnahme auch nach schweizerischem Recht hätte
 ausgesprochen werden können.
+3 Personen, die ihre politischen Rechte in einem anderen Kanton ausüben,
+können ihre politischen Rechte in kantonalen und kommunalen
+Angelegenheiten im Kanton Freiburg nicht wahrnehmen.
 
 2
 
@@ -102,11 +100,9 @@ Politische Rechte – G
 
 115.1
 
-3 Personen, die ihre politischen Rechte in einem anderen Kanton ausüben,
+4
 
-können ihre politischen Rechte in kantonalen und kommunalen
-Angelegenheiten im Kanton Freiburg nicht wahrnehmen.
-4 Die Erwachsenenschutzbehörde teilt der betreffenden Gemeinde alle
+Die Erwachsenenschutzbehörde teilt der betreffenden Gemeinde alle
 Massnahmen im Sinne von Absatz 1 mit, die sie anordnet, und jeden
 diesbezüglichen Sachverhalt, der einen Einfluss auf die Führung des
 Stimmregisters hat.
@@ -145,22 +141,22 @@ die Registerführung im Einzelnen.
 3 Eintragungen und Streichungen werden von Amtes wegen vorgenommen.
 Personen, die am Wahl- oder Abstimmungstag stimmberechtigt werden,
 werden berücksichtigt. Artikel 2 Abs. 2 bleibt vorbehalten.
-
+4 Nach der Schliessung des Stimmregisters und bis zum Abschluss des
+Urnengangs darf keine Eintragung oder Streichung vorgenommen werden.
+Gerichtlich angeordnete Eintragungen und Streichungen bleiben
+vorbehalten.
 3
 
 Politische Rechte – G
 
+Art. 5
+
 115.1
 
-4 Nach
-
-der Schliessung des Stimmregisters und bis zum Abschluss des
-Urnengangs darf keine Eintragung oder Streichung vorgenommen werden.
-Gerichtlich angeordnete Eintragungen und Streichungen bleiben
-vorbehalten.
-
-Art. 5
 Öffentlichkeit
+
+1
+
 Jede in kantonalen Angelegenheiten stimmberechtigte Person kann
 jederzeit in das Stimmregister jeder Gemeinde Einsicht nehmen. Bei den
 nur in Gemeindeangelegenheiten Stimmberechtigten ist der Zugang auf das
@@ -175,11 +171,13 @@ die für die Identifizierung dieser Person unerlässlichen Daten beschränkt.
 verwendet werden. Wer einen Zugang beantragt, unterschreibt ein
 Formular, das auf diese Bedingung und die Strafandrohung für die
 Nichteinhaltung (Art. 158 Bst. d) hinweist.
+Art. 6
+
+Organisation
+
 1
 
-Art. 6
-Organisation
-1 Der Gemeinderat ernennt eine Stimmregisterführerin oder einen
+Der Gemeinderat ernennt eine Stimmregisterführerin oder einen
 Stimmregisterführer. Andernfalls übernimmt die Gemeindeschreiberin oder
 der Gemeindeschreiber diese Aufgabe.
 2 Der Gemeinderat ist für die Führung des Stimmregisters verantwortlich.
@@ -196,16 +194,16 @@ Wählergruppen angemessen Rechnung. Diese können innerhalb der im
 Ausführungsreglement festgesetzten Fristen Vorschläge unterbreiten.
 3 Das Wahlbüro konstituiert sich so rasch wie möglich und bezeichnet seine
 Präsidentin oder seinen Präsidenten.
+4 Der Gemeinderat kann zudem Stimmenzählerinnen und -zähler
+bezeichnen, die unter der Verantwortung des Wahlbüros an den
+Abstimmungsvorgängen mitwirken.
+
 4
 
 115.1
 
 Politische Rechte – G
-4
 
-Der Gemeinderat kann zudem Stimmenzählerinnen und -zähler
-bezeichnen, die unter der Verantwortung des Wahlbüros an den
-Abstimmungsvorgängen mitwirken.
 Art. 8
 
 Amtszwang und Dispens
@@ -238,38 +236,37 @@ nachweisen, auf ihr schriftliches Gesuch hin dispensieren.
 Amt für
 Zivilstandswesen.
 
-Art. 9
-
 institutionelle
 
 Angelegenheiten, Einbürgerungen
 
 und
 
+Art. 9
 Unvereinbarkeit
-
 1 Bei kantonalen und kommunalen Wahlen darf eine Kandidatin oder ein
-
 Kandidat weder Mitglied des Wahlbüros noch Stimmenzählerin oder
 -zähler sein.
 2 Verwandte in gerader Linie sowie der Ehegatte oder die Ehegattin einer
 Kandidatin oder eines Kandidaten oder die Person, mit der die Kandidatin
 oder der Kandidat in eingetragener Partnerschaft lebt, dürfen ebenfalls
 weder Mitglied des Wahlbüros noch Stimmenzählerin oder -zähler sein.
+3. KAPITEL
+Urnengang
+Art. 10
 
+Organisation
+
+1 Der Staatsrat organisiert:
+
+a) die eidgenössischen Wahlen und Abstimmungen;
+b) die kantonalen Wahlen und Abstimmungen;
 5
 
 Politische Rechte – G
 
 115.1
 
-3. KAPITEL
-Urnengang
-Art. 10
-Organisation
-1 Der Staatsrat organisiert:
-a) die eidgenössischen Wahlen und Abstimmungen;
-b) die kantonalen Wahlen und Abstimmungen;
 c) die Gesamterneuerungswahlen der Gemeinden.
 2 Der Gemeinderat organisiert:
 a) die Gemeindeabstimmungen;
@@ -311,12 +308,6 @@ folgenden Fristen erhalten:
 a) bei eidgenössischen, kantonalen und kommunalen Abstimmungen
 frühestens 28 Tage, spätestens jedoch 21 Tage vor dem
 Abstimmungstag;
-6
-
-Politische Rechte – G
-
-115.1
-
 b) spätestens 10 Tage vor den eidgenössischen, kantonalen und
 kommunalen Wahlen, beim zweiten Wahlgang jedoch spätestens
 5 Tage vorher.
@@ -325,11 +316,23 @@ Bei eidgenössischen und kantonalen Urnengängen hat jede
 stimmberechtigte Person das Recht, das Material in der Amtssprache ihrer
 Wahl zu erhalten. Dies gilt in Gemeinden, in denen die Zweisprachigkeit
 allgemein praktiziert wird, auch für kommunale Urnengänge.
+
+6
+
+Politische Rechte – G
 4
-Das Wahlbüro sorgt dafür, dass das Stimmmaterial den
+
+Das Wahlbüro sorgt dafür, dass das Stimmmaterial
 Stimmberechtigten beim Urnengang zur Verfügung steht.
 Art. 13
+
+115.1
+den
+
 Zeitpunkt des Urnengangs
+
+1
+
 Die Urnengänge finden an den im Beschluss zur Einberufung der
 Stimmberechtigten festgesetzten Tagen und Zeiten statt.
 2 Der Urnengang wird am Sonntag mindestens von 11 bis 12 Uhr geöffnet.
@@ -337,14 +340,9 @@ Stimmberechtigten festgesetzten Tagen und Zeiten statt.
 öffnen.
 4 Der Wahl- oder Abstimmungstag im Sinne dieses Gesetzes ist der
 Sonntag.
-1
-
 Art. 14
-
 Schliessung und Sicherheit der Urnen
-
 1 Bei jedem Urnengang schliesst das Wahlbüro die Urnen am ersten Tag ab,
-
 der für die Zustellung des Stimmmaterials an die Stimmberechtigten
 vorgesehen ist.
 2 Bei der Schliessung der Urnen vergewissert sich die Präsidentin oder der
@@ -353,33 +351,39 @@ versiegelt sie.
 3 Das Wahlbüro gewährleistet die Sicherheit der Urnen während jeglicher
 Unterbrechung des Urnengangs.
 Art. 15
+
 Einrichtung der Wahllokale
+
 1 Die Abstimmungslokale werden so eingerichtet, dass die freie, geheime,
+
 sichere und einfache Stimmabgabe gewährleistet ist.
+
 2 Falls notwendig werden Stimmkabinen eingerichtet.
 
 Art. 16
+
 Ordnung in den Wahllokalen
+
+1
+
 Das Wahlbüro sorgt für die Aufrechterhaltung der Ordnung in den
 Wahllokalen und ihrer unmittelbaren Umgebung; falls notwendig kann es
 Polizei anfordern.
-1
-
-7
-
-Politische Rechte – G
-
-115.1
-
 2 Wahlpropaganda, das Verteilen von Flugblättern, Parteizetteln oder Listen
-
 von Parteien oder politischen Gruppierungen, das Abhaken der
 Stimmenden und das Sammeln von Unterschriften ist in den Wahllokalen
 verboten.
 3 Das Wahlbüro untersagt den Personen, die den Urnengang stören oder die
 Stimmenden kontrollieren oder sie zu beeinflussen versuchen, den Zutritt
 zum Wahllokal.
+
+7
+
+Politische Rechte – G
+
 Art. 17
+
+115.1
 
 Stimmabgabe im Wahllokal
 
@@ -402,14 +406,15 @@ Vorzeitige Stimmabgabe
 
 Abgabe bei der Gemeinde vorzeitig ausüben, sobald sie das Stimmmaterial
 erhalten hat.
-2 Sie muss auf dem Stimmrechtsausweis, der als Antwortcouvert dient,
-unterschreiben, andernfalls ist die Stimme ungültig.
+2 Sie muss auf dem Stimmrechtsausweis unterschreiben, andernfalls ist die
+Stimme ungültig.
 2bis Schreibunfähige können ihren Stimmzettel oder ihre Wahlliste von
 einer handlungsfähigen Person ihrer Wahl ausfüllen und den
 Stimmrechtsausweis unterschreiben lassen. Diese setzt gut leserlich ihren
 Namen, Vornamen und ihre vollständige Adresse zu ihrer Unterschrift.
-3 Das verschlossene Antwortcouvert mit dem Stimmcouvert, das lediglich
-den Stimmzettel oder die Wahlliste enthält, muss:
+3 Das verschlossene Antwortcouvert mit dem Stimmrechtsausweis und dem
+Stimmcouvert, das lediglich den Stimmzettel oder die Wahlliste enthält,
+muss:
 a) entweder rechtzeitig der Post übergeben werden, so dass es vor der
 Schliessung des Urnengangs beim Wahlbüro eintrifft; die Portokosten
 gehen grundsätzlich zu Lasten der stimmberechtigten Person; nicht oder
@@ -419,33 +424,23 @@ Sonntag bei der Gemeindeschreiberei oder an einem vom Gemeinderat
 bezeichneten Ort abgegeben werden.
 4 Jedes organisierte Sammeln der Antwortcouverts ist verboten (Art. 282bis
 des Schweizerischen Strafgesetzbuchs).
-8
-
-115.1
-
-Politische Rechte – G
 5
-
-Die Antwortcouverts werden
+Die Antwortcouverts werden nach ihrem Eingang bei der
 Gemeindeschreiberei erfasst.
 Art. 19
-
-nach
-
-ihrem
-
-Eingang
-
-bei
-
-der
 
 Stimmabgabe daheim
 
 Personen, die an den für die Ausübung des Stimmrechts notwendigen
 Handlungen verhindert sind, können in Anwesenheit einer Delegation des
 Wahlbüros daheim stimmen.
+8
+
+Politische Rechte – G
+
 Art. 20
+
+115.1
 
 Schliessung des Urnengangs
 
@@ -455,15 +450,10 @@ abschliessen.
 4. KAPITEL
 Vorgehen nach dem Urnengang
 Art. 21
-
 Ort der Stimmenauszählung
-
 1 Die Stimmen werden am Sitz des Wahlbüros und unter dessen Leitung
-
 ausgezählt.
-
 2 In Gemeinden mit mehreren Wahllokalen erfolgt die Auszählung am Sitz
-
 der Präsidentin oder des Präsidenten des Wahlbüros oder in den einzelnen
 Wahllokalen unter der Leitung eines zu diesem Zweck bezeichneten
 Mitglieds des Wahlbüros.
@@ -483,26 +473,20 @@ Abstimmungssonntags begonnen werden.
 Wahllisten.
 4 Die Zahl der Stimmenden entspricht der Zahl der eingegangenen
 Stimmzettel oder Wahllisten.
-
-9
-
-Politische Rechte – G
-
-Art. 22a
-
-115.1
-
-b) Sicherheitsmassnahmen bei vorzeitiger Auszählung
-
-1
-
-Alle zweckdienlichen Massnahmen müssen getroffen werden, damit
+Art. 22a b) Sicherheitsmassnahmen bei vorzeitiger Auszählung
+1 Alle zweckdienlichen Massnahmen müssen getroffen werden, damit
 gewährleistet ist, dass die Ergebnisse der vorzeitigen Auszählung geheim
 bleiben. Das Wahlbüro trifft geeignete Massnahmen, damit namentlich:
 a) keine Mitteilungen vom Lokal, in dem die Stimmen vorzeitig
 ausgezählt werden, nach aussen dringen können;
 b) die Stimmenzählerinnen und Stimmenzähler das Lokal, in dem die
 Stimmen vorzeitig ausgezählt werden, nicht vor der Schliessung des
+9
+
+Politische Rechte – G
+
+115.1
+
 Urnengangs verlassen können; Ausnahmen, über die die Präsidentin
 oder der Präsident des Wahlbüros von Fall zu Fall unter Einhaltung der
 üblichen Vorsichtsmassnahmen entscheidet, bleiben vorbehalten.
@@ -539,29 +523,27 @@ Stimmberechtigten verschickt werden.
 der Gemeinden. Die Kosten für einen eventuellen Neudruck trägt das
 Gemeinwesen, das dafür verantwortlich ist.
 Art. 23
+
 Leere und ungültige Stimmzettel
+
 1 Als leer werden die Stimmzettel erklärt, die keine Antwort auf die zur
+
 Abstimmung unterbreitete Frage enthalten. Wenn ein Stimmzettel mehrere
 Fragen umfasst, gelten die unbeantworteten Fragen als leere Stimmen.
 2 Stimmzettel sind ungültig, wenn sie:
+a) nicht amtlich sind;
+b) nicht in einem amtlichen Stimmcouvert abgegeben werden;
+c) nicht für die betreffende Abstimmung bestimmt sind;
+d) nicht mit Ja oder Nein auf die gestellte Frage antworten oder wenn bei
+einer Abstimmung über zwei alternative Vorlagen beide Vorschläge
+angekreuzt sind;
+e) eine unleserliche oder zweideutige Antwort enthalten;
 10
 
 Politische Rechte – G
 
 115.1
 
-a)
-b)
-c)
-d)
-
-nicht amtlich sind;
-nicht in einem amtlichen Stimmcouvert abgegeben werden;
-nicht für die betreffende Abstimmung bestimmt sind;
-nicht mit Ja oder Nein auf die gestellte Frage antworten oder wenn bei
-einer Abstimmung über zwei alternative Vorlagen beide Vorschläge
-angekreuzt sind;
-e) eine unleserliche oder zweideutige Antwort enthalten;
 f) ungeziemende und beleidigende Ausdrücke enthalten;
 g) ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
 Person zu identifizieren;
@@ -573,40 +555,55 @@ Bei einem Stimmzettel mit mehreren Fragen betreffen die
 Ungültigkeitsgründe nach den Buchstaben d und e nur die entsprechenden
 Fragen.
 Art. 24
+
 Leere oder ungültige Wahllisten
+
 1 Als leer werden die Listen erklärt, die keinen Namen enthalten.
 2 Listen sind ungültig, wenn sie:
-a) nicht amtlich sind;
-b) nicht in einem amtlichen Stimmcouvert abgegeben werden;
-c) nicht für die betreffende Wahl bestimmt sind;
-d) keinen leserlichen Namen enthalten;
-e) nur ungültige Stimmen enthalten;
-f) bei Proporzwahlen die Bezeichnung der eingereichten Liste, aber keine
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+j)
+k)
+
+nicht amtlich sind;
+nicht in einem amtlichen Stimmcouvert abgegeben werden;
+nicht für die betreffende Wahl bestimmt sind;
+keinen leserlichen Namen enthalten;
+nur ungültige Stimmen enthalten;
+bei Proporzwahlen die Bezeichnung der eingereichten Liste, aber keine
 offiziellen Kandidatinnen oder Kandidaten enthalten;
-g) ungeziemende und beleidigende Ausdrücke enthalten;
-h) anders als handschriftlich ausgefüllt oder geändert wurden;
-i) falls sie gedruckt sind, die Namen und Vornamen von Kandidatinnen
+ungeziemende und beleidigende Ausdrücke enthalten;
+anders als handschriftlich ausgefüllt oder geändert wurden;
+falls sie gedruckt sind, die Namen und Vornamen von Kandidatinnen
 und Kandidaten verschiedener eingereichter Listen enthalten oder nicht
 in der genauen Reihenfolge der Namen und Vornamen eine der
 offiziellen Listen wiedergeben;
-j) ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
+ein Zeichen enthalten, das bestimmt oder geeignet ist, die stimmende
 Person zu identifizieren;
+in mehreren Exemplaren im selben Couvert abgegeben werden, aber
+nicht gleichlautend sind.
+
+Art. 25
+Ungültige Stimmen
+Stimmen sind ungültig:
+a) wenn sie für Personen abgegeben werden, die nicht wählbar sind oder
+die in der betreffenden Wahl nicht kandidieren dürfen;
+b) wenn der betreffende Name unleserlich ist;
 11
 
 Politische Rechte – G
 
 115.1
 
-k) in mehreren Exemplaren im selben Couvert abgegeben werden, aber
-nicht gleichlautend sind.
-Art. 25
-
-Ungültige Stimmen
-
-Stimmen sind ungültig:
-a) wenn sie für Personen abgegeben werden, die nicht wählbar sind oder
-die in der betreffenden Wahl nicht kandidieren dürfen;
-b) wenn der betreffende Name unleserlich ist;
 c) wenn nicht alle Angaben gemacht werden, die zu einer einwandfreien,
 jeden Zweifel ausschliessenden Feststellung der Kandidatin oder des
 Kandidaten erforderlich sind;
@@ -614,8 +611,12 @@ d) wenn der Name gestrichen ist;
 e) wenn ein Name wiederholt wird, soweit das Kumulieren verboten ist;
 f) soweit ihre Zahl die Zahl der zu besetzenden Sitze übersteigt.
 Art. 26
+
 Protokoll
-1 Das Wahlbüro erstellt für jeden Urnengang ein Protokoll, das die
+
+1
+
+Das Wahlbüro erstellt für jeden Urnengang ein Protokoll, das die
 detaillierten Ergebnisse der Stimmenauszählung und die vorgenommenen
 Handlungen enthält.
 2 Das Protokoll wird auf dem entsprechenden amtlichen Formular in zwei
@@ -642,16 +643,7 @@ gemäss
 den
 einschlägigen
 Bundesbestimmungen.
-
-12
-
-Politische Rechte – G
-
-115.1
-
-4
-
-Der Staatsrat übermittelt dem Grossen Rat, zusammen mit den
+4 Der Staatsrat übermittelt dem Grossen Rat, zusammen mit den
 entsprechenden Akten, die Ergebnisse der Wahlen in den Ständerat, den
 Grossen Rat, den Staatsrat und das Amt des Oberamtmanns.
 Art. 28
@@ -662,7 +654,16 @@ b) Kommunale Urnengänge
 
 ein Exemplar des Protokolls an den Oberamtmann und schlägt das Ergebnis
 des Urnengangs sogleich öffentlich an.
-2 Bei Gesamterneuerungswahlen der Gemeindebehörden stellt der
+
+12
+
+Politische Rechte – G
+
+115.1
+
+2
+
+Bei Gesamterneuerungswahlen der Gemeindebehörden stellt der
 Oberamtmann die Übermittlung der Ergebnisse aller Gemeinden seines
 Bezirks sicher.
 Art. 29
@@ -699,6 +700,8 @@ Feststellung und Veröffentlichung der Ergebnisse
 
 Bei eidgenössischen Abstimmungen veröffentlicht der Staatsrat die
 kantonalen Ergebnisse des Urnengangs im Amtsblatt.
+2 Bei kantonalen Abstimmungen stellt der Staatsrat das endgültige Ergebnis
+des Urnengangs fest und veröffentlicht es im Amtsblatt.
 
 13
 
@@ -706,28 +709,19 @@ Politische Rechte – G
 
 115.1
 
-2 Bei kantonalen Abstimmungen stellt der Staatsrat das endgültige Ergebnis
-
-des Urnengangs fest und veröffentlicht es im Amtsblatt.
 2. KAPITEL
 Abstimmungen der Gemeinden
 Art. 33
-
 Einberufung der Stimmberechtigten
-
 Der Gemeinderat beruft die Stimmberechtigten spätestens am Montag der
 sechsten Woche vor dem Urnengang mit einem im Amtsblatt
 veröffentlichten Beschluss ein.
 Art. 34
-
 Feststellung und Veröffentlichung der endgültigen Ergebnisse
-
 Der Gemeinderat stellt das endgültige Ergebnis des Urnengangs fest und
 schlägt es öffentlich an.
 Art. 35
-
 Abstimmung an der Gemeindeversammlung
-
 Die
 Ausübung
 der
@@ -743,8 +737,11 @@ Wahlen
 1. KAPITEL
 Wahllisten
 Art. 36
+
 Bezeichnung und ausschliessliche Verwendung der Listen
+
 1 Jede Wahlliste muss eine Bezeichnung tragen, die sie von den übrigen
+
 Listen unterscheidet, die im Wahlkreis für die betreffende Wahl eingereicht
 wurden. Für die Wahl in den Grossen Rat in den Wahlkreisen Glane und
 Vivisbach bleibt Artikel 75a Abs. 2 und 3 zur Listenbezeichnung
@@ -757,19 +754,19 @@ Die körperschaftlich organisierten politischen Parteien oder
 Wählergruppen können sich durch eine ausdrückliche Erklärung das Recht
 auf die ausschliessliche Verwendung der Bezeichnung ihrer Liste für die
 Zukunft sichern, solange sie diese nicht geändert haben.
+4 Zur Annahme dieser Erklärung ist befugt:
+a) die Staatskanzlei bei den eidgenössischen und kantonalen Wahlen;
+
 14
 
 Politische Rechte – G
 
 115.1
 
-4 Zur Annahme dieser Erklärung ist befugt:
-
-a) die Staatskanzlei bei den eidgenössischen und kantonalen Wahlen;
 b) die Gemeindeschreiberei bei den Gemeindewahlen.
 Art. 37
 Berichtigung der Wahllisten
-Führt die Bezeichnung einer Wahlliste zu Verwechslungen mit der
+1 Führt die Bezeichnung einer Wahlliste zu Verwechslungen mit der
 Bezeichnung einer Wahlliste, die früher eingereicht wurde oder über das
 Recht auf ausschliessliche Verwendung verfügt, oder enthält sie
 Ausdrücke, die für eine Partei, eine Wählergruppe, eine Kandidatin oder
@@ -787,8 +784,6 @@ a) der Staatsrat bei den eidgenössischen und kantonalen Wahlen;
 b) der Oberamtmann bei den Gemeindewahlen.
 4 Bei kantonalen und Gemeindewahlen kann gegen den Entscheid gemäss
 den Artikeln 150 ff. Beschwerde geführt werden.
-1
-
 Art. 38
 Druck der Wahllisten
 1 Bei den kantonalen Wahlen organisiert der Staat den Druck der Wahllisten
@@ -805,6 +800,7 @@ Inhalt der Wahllisten
 
 Die den Stimmberechtigten ausgehändigten leeren und gedruckten Listen
 müssen die im Ausführungsreglement aufgeführten Angaben enthalten.
+
 15
 
 Politische Rechte – G
