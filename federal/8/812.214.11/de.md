@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160101-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2016)
+vom 9. November 2001 (Stand am 1. April 2016)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -36,8 +36,8 @@ Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012,
 Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013, Nachtrag 8.2
 zur Pharmacopoea Europaea vom Juni 2013, Nachtrag 8.3 zur Pharmacopoea Europaea vom November 2013, Nachtrag 8.4 zur Pharmacopoea
 Europaea vom März 2014, Nachtrag 8.5 zur Pharmacopoea Europaea vom
-Juni 2014 und Nachtrag 8.6 zur Pharmacopoea Europaea vom November
-2014;
+Juni 2014, Nachtrag 8.6 zur Pharmacopoea Europaea vom November 2014
+und Nachtrag 8.7 zur Pharmacopoea Europaea vom März 2015;
 
 AS 2001 3008
 1
@@ -53,8 +53,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 11. Sept. 2015, in Kraft seit
-1. Jan. 2016 (AS 2015 3759).
+Fassung gemäss Ziff. I der V des Institutsrats vom 27. Nov. 2015, in Kraft seit
+1. April 2016 (AS 2015 5929).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
@@ -116,8 +116,7 @@ Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 
 a.
 
-Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für
-Gesundheit und Soziale Sicherheit11;
+Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für Gesundheit und Soziale Sicherheit11;
 
 b.
 
