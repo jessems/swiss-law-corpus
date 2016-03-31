@@ -3,326 +3,207 @@ jurisdiction: "JU"
 number: "817.190"
 title: "Ordonnance portant exécution de la législation fédérale sur l'abattage d'animaux et le contrôle des viandes"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/48537/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/48539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9158"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-817.190
+Ordonnance portant exécution de la législation fédérale sur l'abattage d'animaux et le contrôle des viandes
 
-Ordonnance
-portant exécution de la législation fédérale sur l'abattage
-d'animaux et le contrôle des viandes
 du 24 avril 2012
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 44 et suivants de l'ordonnance fédérale du 23 novembre 2005
-concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)1),
-vu l'ordonnance du DFI du 23 novembre 2005 sur l'hygiène (OHyg)2),
-vu l'ordonnance du DFE du 23 novembre 2005 concernant l'hygiène lors de
-l'abattage d'animaux (OHyAb)3),
-vu l'ordonnance fédérale du 16 novembre 2011 concernant la formation de
-base, la formation qualifiante et la formation continue des personnes
-travaillant dans le secteur vétérinaire public4),
+
+vu les articles 44 et suivants de l'ordonnance fédérale du 23 novembre 2005 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV)[^1],
+
+vu l'ordonnance du DFI du 23 novembre 2005 sur l'hygiène (OHyg)[^2],
+
+vu l'ordonnance du DFE du 23 novembre 2005 concernant l'hygiène lors de l'abattage d'animaux (OHyAb)[^3],
+
+vu l'ordonnance fédérale du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^4],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Objet
+# SECTION 1 : Dispositions générales
 
-Article premier
-La présente ordonnance règle l'application dans la
-République et Canton du Jura de l'ordonnance fédérale concernant l'abattage
-et le contrôle des viandes (OAbCV)1).
+###### Article premier Objet
 
-Terminologie
+La présente ordonnance règle l'application dans la République et Canton du Jura de l'ordonnance fédérale concernant l'abattage et le contrôle des viandes (OAbCV)[^1].
 
-Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s'appliquent indifféremment aux femmes et aux hommes.
-SECTION 2 : Organisation du contrôle
+###### Art. 2 Terminologie
 
-Vétérinaire
-cantonal
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 3 1 Le vétérinaire cantonal est responsable de l'exécution des
-dispositions fédérales et cantonales régissant l'inspection des abattoirs et des
-contrôles en relation avec l'abattage. Outre les tâches énumérées à l'article
-54, alinéa 1, OAbCV1), il lui incombe également :
-a) de diriger le contrôle dans le domaine de la détention et de l'abattage du
-bétail;
-b) de coordonner l'activité des vétérinaires officiels et des assistants officiels
-qui lui sont subordonnés;
-c) d'assurer le contrôle de la transformation de la viande;
-1
+# SECTION 2 : Organisation du contrôle
 
-817.190
-d) d'ordonner les enquêtes nécessaires;
-e) d'établir et de transmettre aux autorités fédérales et cantonales
-intéressées un rapport annuel comprenant la statistique des animaux
-abattus et les résultats des inspections;
-f) de vérifier, en fonction des risques, si les établissements respectent les
-charges mentionnées dans l'autorisation d'exploiter et s'ils entretiennent
-parfaitement les installations et les équipements.
-2
+###### Art. 3 Vétérinaire cantonal
 
-Vétérinaires
-officiels
+<sup>1</sup> Le vétérinaire cantonal est responsable de l'exécution des dispositions fédérales et cantonales régissant l'inspection des abattoirs et des contrôles en relation avec l'abattage. Outre les tâches énumérées à l'article 54, alinéa 1, OAbCV[^1], il lui incombe également :
 
-Le Gouvernement nomme le vétérinaire cantonal.
+- a) de diriger le contrôle dans le domaine de la détention et de l'abattage du bétail;
+- b) de coordonner l'activité des vétérinaires officiels et des assistants officiels qui lui sont subordonnés;
+- c) d'assurer le contrôle de la transformation de la viande;
+- d) d'ordonner les enquêtes nécessaires;
+- e) d'établir et de transmettre aux autorités fédérales et cantonales intéressées un rapport annuel comprenant la statistique des animaux abattus et les résultats des inspections;
+- f) de vérifier, en fonction des risques, si les établissements respectent les charges mentionnées dans l'autorisation d'exploiter et s'ils entretiennent parfaitement les installations et les équipements.
 
-Art. 4 1 Les vétérinaires officiels dirigent et effectuent les contrôles des
-animaux avant et après l'abattage; ils veillent au respect des dispositions
-légales sur l'hygiène des viandes, les épizooties et la protection des animaux.
-2
-
-Ils exécutent les tâches mentionnées aux articles 55 à 60 OAbCV1).
-
-3
+<sup>2</sup> Le Gouvernement nomme le vétérinaire cantonal.
 
-Les vétérinaires officiels consignent chaque jour par écrit les résultats des
-contrôles effectués sur les animaux avant et après l'abattage, ainsi que les
-résultats des autres contrôles.
+###### Art. 4[^5] Vétérinaires officiels
 
-4
+<sup>1</sup> Les vétérinaires officiels dirigent et effectuent le contrôle des animaux avant abattage et le contrôle des viandes.
 
-Ils notifient au vétérinaire cantonal les infractions aux législations sur les
-denrées alimentaires, sur la protection des animaux et sur les épizooties.
+<sup>2</sup> Ils exécutent les tâches qui leur sont attribuées par la législation; ils veillent au respect des dispositions légales sur l'hygiène des viandes, les épizooties et la protection des animaux, ainsi que des directives de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
 
-Assistants
-officiels
+<sup>3</sup> Les vétérinaires officiels consignent chaque jour, par écrit, les résultats du contrôle des animaux avant abattage, du contrôle des viandes et des autres contrôles effectués.
 
-Art. 5 1 L'autorité compétente peut instituer des assistants officiels affectés au
-contrôle des animaux avant abattage et au contrôle des viandes.
-2
+<sup>4</sup> Ils notifient au vétérinaire cantonal les infractions aux législations sur les denrées alimentaires, sur la protection des animaux et sur les épizooties.
 
-Ils travaillent selon les instructions des vétérinaires officiels et sont habilités
-à effectuer les tâches énumérées à l'article 57 OAbCV1).
+<sup>5</sup> Dans l'accomplissement de leurs tâches, les vétérinaires officiels suivent les instructions du vétérinaire cantonal et respectent leur cahier des charges.
 
-Nomination
+###### Art. 4a[^6] Vétérinaires non officiels
 
-Art. 6 1 Les vétérinaires officiels et les assistants officiels doivent respecter
-les conditions de formation de l'ordonnance fédérale concernant la formation
-de base, la formation qualifiante et la formation continue des personnes
-travaillant dans le secteur vétérinaire public4).
-2
+<sup>1</sup> Le vétérinaire cantonal peut confier à des vétérinaires non officiels le contrôle des animaux avant abattage et le contrôle des viandes.
 
-Les vétérinaires officiels peuvent être des vétérinaires praticiens
-indépendants ou employés par l'Etat. Ils sont nommés par le Gouvernement
-sur proposition du vétérinaire cantonal.
+<sup>2</sup> Les vétérinaires non officiels sont également soumis aux devoirs figurant à l'article 4, alinéas 2 à 5.
 
-3
+###### Art. 5 Assistants officiels
 
-Les assistants officiels sont nommés par le vétérinaire cantonal.
+<sup>1</sup> L'autorité compétente peut instituer des assistants officiels affectés au contrôle des animaux avant abattage et au contrôle des viandes.
 
-4
+<sup>2</sup> Ils travaillent selon les instructions des vétérinaires officiels et sont habilités à effectuer les tâches énumérées à l'article 57 OAbCV[^1].
 
-Les personnes visées à l'alinéa 1 sont nommées pour une période
-coïncidant avec la législature. En cas de manquements graves ou répétés, ils
-peuvent être révoqués par l'autorité de nomination.
+###### Art. 6[^5] Engagement a) Vétérinaires officiels et assistants officiels
 
-2
+<sup>1</sup> Les vétérinaires officiels et les assistants officiels doivent respecter les conditions de formation de l'ordonnance fédérale concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^4].
 
-817.190
+<sup>2</sup> Les vétérinaires officiels sont nommés par le département dont dépend le Service de la consommation et des affaires vétérinaires (dénommé ci-après : "le Département") sur proposition du vétérinaire cantonal. Un cercle d'abattoirs peut leur attribué.
 
-Rémunération
-des activités
-liées aux
-contrôles des
-viandes
-
-Art. 7 1 Les rétributions versées pour le travail effectué dans le domaine du
-contrôle des viandes sont couvertes par l'Etat après déduction des
-émoluments perçus auprès des bouchers.
-2
+<sup>3</sup> Les modalités d'engagement des vétérinaires officiels sont précisées dans un mandat passé en la forme écrite avec le Département.
 
-Le Gouvernement fixe, par voie d'arrêté, les indemnités à verser aux
-vétérinaires officiels dans le cadre du contrôle des viandes.
-3
+<sup>4</sup> Les alinéas 2 et 3 ne s'appliquent pas au personnel du Service de la consommation et des affaires vétérinaires, qui est soumis à la législation sur le personnel de l'Etat.
 
-Lorsque les vétérinaires officiels sont des vétérinaires indépendants et qu'ils
-effectuent, dans le cadre du contrôle des viandes, des prestations liées à la
-lutte contre les épizooties, à la protection des animaux ou au contrôle de la
-transformation de la viande, l'Etat rémunère ces activités en vertu de
-l'ordonnance sur les honoraires des médecins-vétérinaires agissant à la
-requête des autorités5) .
-4
+###### Art. 6a[^6] b) Vétérinaires non officiels
 
-A cet effet, les vétérinaires officiels établissent des rapports et décomptes
-séparés pour les différents types de prestations.
-SECTION 3 : Etablissements d'abattage
-Exigences
+<sup>1</sup> Les vétérinaires non officiels doivent avoir les qualifications suffisantes pour effectuer les tâches qui leur sont confiées.
 
-Art. 8 Les exploitants d'abattoirs doivent respecter les exigences de la
-législation fédérale relative à l'hygiène des viandes, de la législation sur les
-épizooties ainsi que de celle sur la protection des animaux.
+<sup>2</sup> Les modalités d'engagement des vétérinaires non officiels sont définies dans un mandat passé en la forme écrite avec le vétérinaire cantonal.
 
-Construction,
-transformation
+###### Art. 7[^5] Rémunération des activités liées aux contrôles des viandes
 
-Art. 9 1 Quiconque veut construire un nouvel abattoir ou entreprendre des
-transformations doit déposer une demande écrite auprès du vétérinaire
-cantonal.
-2
+<sup>1</sup> Les rétributions versées pour le travail effectué dans le cadre du contrôle des animaux avant abattage et du contrôle des viandes sont couvertes par l'Etat après déduction des émoluments perçus auprès des bouchers.
 
-Le vétérinaire cantonal approuve les plans de construction ou de
-transformation des petits et grands établissements.
-Autorisation
-d'exploitation
+<sup>2</sup> Le Gouvernement fixe, par voie d'arrêté, les indemnités à verser aux vétérinaires officiels et aux vétérinaires non officiels mandatés dans le cadre du contrôle animaux avant abattage et du contrôle des viandes.
 
-Art. 10 1 Le vétérinaire cantonal délivre l'autorisation d'exploitation et lui
-attribue un numéro de contrôle. Les exigences prévues par l'article 8 OAbCV1)
-et les directives techniques de l'Office vétérinaire fédéral du 24 mai 2006 sur
-la procédure d'autorisation des abattoirs doivent être respectées.
-2
+<sup>3</sup> Les autres prestations effectuées sur demande de l'autorité compétente sont rémunérées conformément à l'ordonnance du 24 juin 1997 sur les honoraires des médecins-vétérinaires agissant à la requête des autorités[^7].
 
-L'autorisation est valable dix ans, même en cas de changement d'exploitant.
+<sup>4</sup> A cet effet, les vétérinaires officiels et les vétérinaires non officiels établissent des rapports et décomptes séparés pour les différents types de prestations.
 
-3
+<sup>5</sup> Cette disposition ne s'applique pas au personnel du Service de la consommation et des affaires vétérinaires, qui est rémunéré conformément à la législation sur le personnel de l'Etat.
 
-817.190
+# SECTION 3 : Etablissements d'abattage
 
-SECTION 4 : Abattages
-Laissez-passer
+###### Art. 8 Exigences
 
-Art. 11 Avant leur introduction dans l'abattoir, la déclaration sanitaire ou le
-passeport des animaux de boucherie prévu par la législation sur les
-épizooties doit être remis au vétérinaire officiel ou à la personne responsable
-de la réception de ces animaux.
+Les exploitants d'abattoirs doivent respecter les exigences de la législation fédérale relative à l'hygiène des viandes, de la législation sur les épizooties ainsi que de celle sur la protection des animaux.
 
-Contrôle ante
-mortem
+###### Art. 9 Construction, transformation
 
-Art. 12 1 Avant l'abattage, le bétail de boucherie doit être examiné par un
-vétérinaire officiel ou la personne responsable désignée.
-2
+<sup>1</sup> Quiconque veut construire un nouvel abattoir ou entreprendre des transformations doit déposer une demande écrite auprès du vétérinaire cantonal.
 
-Le contrôle ante mortem doit être effectué conformément aux directives
-techniques de l'Office vétérinaire fédéral du 24 mai 2006 concernant
-l'exécution du contrôle des animaux avant abattage.
-3
+<sup>2</sup> Le vétérinaire cantonal approuve les plans de construction ou de transformation des petits et grands établissements.
 
-Le contrôle doit avoir lieu dans les 24 heures qui suivent l’arrivée des
-animaux à l’abattoir et moins de 24 heures avant l’abattage.
+###### Art. 10 Autorisation d'exploitation
 
-4
+<sup>1</sup> Le vétérinaire cantonal délivre l'autorisation d'exploitation et lui attribue un numéro de contrôle. Les exigences prévues par l'article 8 OAbCV[^1] et les directives techniques de l'Office vétérinaire fédéral du 24 mai 2006 sur la procédure d'autorisation des abattoirs doivent être respectées.
 
-Dans des cas particuliers, le vétérinaire cantonal peut autoriser le contrôle
-ante mortem dans le troupeau de provenance ou sur un marché. Le contrôle
-ne doit toutefois pas avoir lieu plus de trois jours avant l'abattage. Il doit être
-attesté par un certificat sanitaire.
+<sup>2</sup> L'autorisation est valable dix ans, même en cas de changement d'exploitant.
 
-5
+# SECTION 4 : Abattages
 
-L'alinéa 4 n'est pas applicable pour les animaux des espèces bovine, ovine
-et caprine.
-Modalités de
-contrôle
+###### Art. 11 Laissez-passer
 
-Art. 13 1 Si les circonstances l'exigent, le vétérinaire cantonal peut ordonner
-un contrôle régulier dans les établissements pratiquant l'abattage de la volaille
-domestique, des lapins domestiques, du gibier et des poissons.
-2
+Avant leur introduction dans l'abattoir, la déclaration sanitaire ou le passeport des animaux de boucherie prévu par la législation sur les épizooties doit être remis au vétérinaire officiel ou à la personne responsable de la réception de ces animaux.
 
-L'établissement doit surveiller l'hygiène de façon systématique. Il doit
-notamment respecter les règles d'hygiène imposées par la législation
-fédérale.
-Estampilles
+###### Art. 12 Contrôle ante mortem
 
-Art. 14 Les estampilles du contrôle des viandes sont livrées par l'autorité
-cantonale compétente.
+<sup>1</sup> Avant l'abattage, le bétail de boucherie doit être examiné par un vétérinaire officiel ou la personne responsable désignée.
 
-Carcasses et
-abats
+<sup>2</sup> Le contrôle ante mortem doit être effectué conformément aux directives techniques de l'Office vétérinaire fédéral du 24 mai 2006 concernant l'exécution du contrôle des animaux avant abattage.
 
-Art. 15 Les carcasses et les abats impropres à la consommation, de même
-que les autres déchets animaux, doivent être éliminés conformément aux
-législations fédérales et cantonales en vigueur.
+<sup>3</sup> Le contrôle doit avoir lieu dans les 24 heures qui suivent l’arrivée des animaux à l’abattoir et moins de 24 heures avant l’abattage.
 
-4
+<sup>4</sup> Dans des cas particuliers, le vétérinaire cantonal peut autoriser le contrôle ante mortem dans le troupeau de provenance ou sur un marché. Le contrôle ne doit toutefois pas avoir lieu plus de trois jours avant l'abattage. Il doit être attesté par un certificat sanitaire.
 
-817.190
+<sup>5</sup> L'alinéa 4 n'est pas applicable pour les animaux des espèces bovine, ovine et caprine.
 
-SECTION 5 : Emoluments
-Principe
+###### Art. 13 Modalités de contrôle
 
-Art. 16 L'Etat perçoit des émoluments pour le contrôle des animaux avant
-abattage et pour le contrôle des viandes.
+<sup>1</sup> Si les circonstances l'exigent, le vétérinaire cantonal peut ordonner un contrôle régulier dans les établissements pratiquant l'abattage de la volaille domestique, des lapins domestiques, du gibier et des poissons.
 
-Encaissement
+<sup>2</sup> L'établissement doit surveiller l'hygiène de façon systématique. Il doit notamment respecter les règles d'hygiène imposées par la législation fédérale.
 
-Art. 17 1 Les émoluments pour le contrôle des animaux avant abattage et
-pour le contrôle des viandes sont encaissés par le Service de la
-consommation et des affaires vétérinaires auprès des établissements
-d'abattage.
-2
+###### Art. 14 Estampilles
 
-L'Etat facture ses émoluments sur la base des décomptes mensuels fournis
-par les vétérinaires officiels.
-Tarifs
+Les estampilles du contrôle des viandes sont livrées par l'autorité cantonale compétente.
 
-Art. 18 1 Le Gouvernement fixe, par voie d'arrêté, le cadre des émoluments
-perçus.
-2
+###### Art. 15 Carcasses et abats
 
-L'émolument de base perçu pour la visite et l'octroi d'une autorisation
-d'exploitation d'un établissement d'abattage est fixé dans le cadre du décret
-fixant les émoluments de l'administration cantonale6).
-SECTION 6 : Dispositions diverses
-Analyse des
-échantillons
+Les carcasses et les abats impropres à la consommation, de même que les autres déchets animaux, doivent être éliminés conformément aux législations fédérales et cantonales en vigueur.
 
-Art. 19 Le vétérinaire cantonal désigne le laboratoire où les échantillons
-prélevés dans le cadre du contrôle des animaux avant et après l'abattage sont
-envoyés pour analyse.
+# SECTION 5 : Emoluments
 
-Pesage
+###### Art. 16 Principe
 
-Art. 20 Le pesage est effectué par l'établissement ou par l'autorité
-compétente, sous la surveillance du responsable du contrôle des viandes.
+L'Etat perçoit des émoluments pour le contrôle des animaux avant abattage et pour le contrôle des viandes.
 
-Procédure, voies
-de droit
+###### Art. 17 Encaissement
 
-Art. 21 A défaut de règle particulière de la présente ordonnance, les
-procédures de décision, d'opposition et de recours sont régies par le Code de
-procédure administrative7).
+<sup>1</sup> Les émoluments pour le contrôle des animaux avant abattage et pour le contrôle des viandes sont encaissés par le Service de la consommation et des affaires vétérinaires auprès des établissements d'abattage.
 
-5
+<sup>2</sup> L'Etat facture ses émoluments sur la base des décomptes mensuels fournis par les vétérinaires officiels.
 
-817.190
+###### Art. 18 Tarifs
 
-SECTION 7 : Dispositions finales
+<sup>1</sup> Le Gouvernement fixe, par voie d'arrêté, le cadre des émoluments perçus.
 
-Abrogation
+<sup>2</sup> L'émolument de base perçu pour la visite et l'octroi d'une autorisation d'exploitation d'un établissement d'abattage est fixé dans le cadre du décret fixant les émoluments de l'administration cantonale[^8].
 
-Art. 22 L'ordonnance du 30 juin 1998 concernant le contrôle des viandes est
-abrogée.
+# SECTION 6 : Dispositions diverses
 
-Entrée en
-vigueur
+###### Art. 19 Analyse des échantillons
 
-Art. 23 La présente ordonnance entre en vigueur 1er juillet 2012.
+Le vétérinaire cantonal désigne le laboratoire où les échantillons prélevés dans le cadre du contrôle des animaux avant et après l'abattage sont envoyés pour analyse.
+
+###### Art. 20 Pesage
+
+Le pesage est effectué par l'établissement ou par l'autorité compétente, sous la surveillance du responsable du contrôle des viandes.
+
+###### Art. 21 Procédure, voies de droit
+
+A défaut de règle particulière de la présente ordonnance, les procédures de décision, d'opposition et de recours sont régies par le Code de procédure administrative[^9].
+
+# SECTION 7 : Dispositions finales
+
+###### Art. 22 Abrogation
+
+L'ordonnance du 30 juin 1998 concernant le contrôle des viandes est abrogée.
+
+###### Art. 23 Entrée en vigueur
+
+La présente ordonnance entre en vigueur 1er juillet 2012.
+
 Delémont, le 24 avril 2012
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Elisabeth Baume-Schneider Le chancelier : Sigismond Jacquod
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-RS 817.190
-RS 817.024.1
-RS 817.190.1
-RS 916.402
-RSJU 811.941
-RSJU 176.21
-RSJU 175.1
-
-6
+[^1]: RS 817.190
+[^2]: RS 817.024.1
+[^3]: RS 817.190.1
+[^4]: RS 916.402
+[^5]: Nouvelle teneur selon le ch. I de l'ordonnance du 19 janvier 2016, en vigueur depuis le 1er avril 2016
+[^6]: Introduit par le ch. I de l'ordonnance du 19 janvier 2016, en vigueur depuis le 1er avril 2016
+[^7]: RSJU 811.941
+[^8]: RSJU 176.21
+[^9]: RSJU 175.1
