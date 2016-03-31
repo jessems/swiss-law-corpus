@@ -1,1263 +1,2216 @@
 ---
 jurisdiction: "VD"
 number: "416.11.1"
-title: "RÈGLEMENT d'application de la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle"
+title: "RÈGLEMENT d'application de la loi du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/96065/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/96072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18960"
 format: "pdf"
 ---
 
-Adopté le 21.02.1975, entrée en vigueur le 21.02.1975 - Etat au 01.01.2014 (en vigueur)
+Entrée en vigueur dès le 01.04.2016 (Actuelle)
 
 RÈGLEMENT
 416.11.1
-d'application de la loi du 11 septembre 1973 sur l'aide aux études et à la formation
-professionnelle
+d'application de la loi du 1er juillet 2014 sur l'aide aux
+études et à la formation professionnelle
 (RLAEF)
-du 21 février 1975
-
+du 11 novembre 2015
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+vu l'article 51 de la loi du 1er juillet 2014 sur l'aide aux études et à la formation
+professionnelle (LAEF)[A]
+vu le préavis du Département de la formation, de la jeunesse et de la culture
 
-vu l'article 42 de la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle A
-vu le préavis du Département de l'instruction publique et des cultes B
 arrête
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
 
+(BLV 416.11)
+
+Chapitre I
 Art. 1
-(Loi art. 1) 4, 6, 7, 8
-1
-Les élèves libérés de l'obligation scolaire fréquentant encore un établissement de la scolarité obligatoire ne peuvent
-bénéficier de l'aide financière prévue par la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle
-(ci-après : la loi) A.
-2
-Les personnes qui ont bénéficié avant leur 41ème année d'un bilan social au sens de l'article 50, alinéa 1 de la loi
-du 2 décembre 2003 sur l'action sociale vaudoise (LASV)Bet pour lesquels le Service de prévoyance et d'aide sociales
-(ci-après : SPAS) a validé leur formation comme étant une mesure d'insertion sociale, au sens des articles 47 et suivants
-LASV, bénéficient d'une aide financière aux conditions spécifiées dans le présent règlement.
+
+Généralités
+Objet
+
+1 Le présent règlement a pour objet de préciser les modalités d'application de la loi
+
+du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle (ci-après : la
+loi)[A] .
+2 Les barèmes figurant en annexe en font partie intégrante. Ils fixent les montants et
+
+seuils nécessaires au calcul des allocations.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
 Art. 2
-(Loi art. 4) 4
+
+Principe de subsidiarité (art. 2 de la loi)
+
+1 La subsidiarité de l'aide implique pour le requérant l'obligation d'entreprendre toutes
+
+les démarches utiles auprès des personnes ou organismes concernés pour éviter ou
+limiter l'aide financière de l'Etat prévue par la loi[A] . Il doit en particulier demander les
+prestations des assurances sociales compétentes.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
 1
-Les possibilités d'aide qu'offre la loi Adoivent figurer dans les programmes des cours publiés par les établissements
-scolaires.
-2
-Les directeurs d'écoles, le personnel enseignant, les conseillers en orientation rappellent, si nécessaire, ces possibilités aux
-élèves et à leurs parents lors des options scolaires, de manière que le choix entre elles soit déterminé avant tout par les
-aptitudes, les talents et les goûts des enfants.
-3
-L'Office cantonal des bourses d'études et d'apprentissage (ci-après: l'office), les secrétariats des établissements scolaires,
-les offices d'orientation professionnelle tiennent à la disposition du public une notice contenant toutes informations utiles
-sur les dispositions de la loi.
-4
-Les demandes déposées en cours de formation sont traitées dès la date du dépôt au prorata des mois d'études encore à
-effectuer.
-Art. 2a
-(Loi art. 4) 4, 6
-1
-Il y a deux catégories de boursiers:
-a. les boursiers suisses ou étrangers dépendant de leurs deux parents ou de l'un d'entre eux seulement au sens des
-articles 276 et 277 du Code civil suisse A;
-b. ...
-c. les boursiers financièrement indépendants tels que définis à l'article 12, chiffre 2, de la loi B.
+
 Art. 3
-(Loi art. 6, ch. 3) 1
-1
-Sont reconnues comme raisons valables pour la fréquentation d'un établissement d'instruction sis hors du Canton de Vaud:
-a. la proximité d'un établissement sis dans un autre canton si elle est propre à diminuer sensiblement le coût des études;
-b. l'impossibilité d'obtenir dans le canton, faute d'école appropriée ou à cause du manque de place, le titre de formation
-professionnelle ou universitaire désiré.
+
+Office cantonal des bourses d'études et d'apprentissage (art. 6 de la
+loi)
+
+1 Le service en charge de l'aide aux études et à la formation professionnelle[B] exerce ses
+
+compétences par l'intermédiaire de l'Office cantonal des bourses d'études et
+d'apprentissage (ci-après : l'office), sous réserve des compétences spécifiques du chef
+de service expressément prévues par la loi[A] et le présent règlement.
+2 L'office est placé sous la responsabilité d'un chef d'office.
+3 Les tâches principales de l'office consistent à déterminer l'aide à accorder, à gérer la
+
+base de données des requérants et bénéficiaires de l'aide et à traiter le remboursement
+des prêts, la restitution des allocations, ainsi que les réclamations.
+4 Pour le surplus, l'office assume notamment les tâches particulières suivantes :
+
+a.
+
+assurer l'information au public des possibilités d'aide, notamment en mettant la
+documentation utile à disposition des personnes intéressées, des
+établissements de formation et des centres d'orientation, ainsi qu'en participant
+à des manifestations publiques d'information ;
+
+b.
+
+établir les décomptes et statistiques pour la Confédération et, le cas échéant,
+pour d'autres corporations ou institutions de droit public ou privé qui collaborent
+avec l'Etat dans le domaine de l'aide aux études et à la formation
+professionnelle ;
+
+c.
+
+établir le rapport annuel sur les décisions prises en application de la loi à
+l'attention de la Commission cantonale des bourses d'études (ci-après : la
+commission) ;
+
+d.
+
+exécuter les travaux demandés par la commission, concernant notamment les
+barèmes des charges normales et les frais de formation reconnus ;
+
+e.
+
+soumettre au bureau de la commission, pour préavis, les cas ressortant de sa
+compétence ;
+
+f.
+
+assurer le secrétariat de la commission et de son bureau ;
+
+g.
+
+représenter le canton lors des conférences intercantonales.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+[B] Service de l'enseignement spécialisé et de l'appui à la formation
+
 2
-Si la fréquentation d'un établissement hors du Canton de Vaud est motivée par d'autres raisons, l'aide à fonds perdu ne
-dépassera pas le montant qui serait alloué pour les mêmes études poursuivies dans le canton.
+
+Chapitre II
+
+Prestations
+
+Section I
+
+Conditions d'octroi de l'aide
+
 Art. 4
-(Loi art. 6, ch. 4) 7
-1
-Sont considérées comme des raisons impérieuses pour la fréquentation d'une école privée, à condition que la formation
-envisagée permette l'obtention d'un titre reconnu:
-a. la nécessité d'un rattrapage scolaire pour des causes indépendantes de la volonté et des capacités du requérant, si ce
-rattrapage ne peut se faire dans une école publique ou reconnue ;
-b. le fait qu'aucune autre alternative ne soit envisageable, si la demande d'aide pour cette formation émane d'un
 
-416.11.1
+Elèves et étudiants régulièrement inscrits et apprentis au bénéfice
+d'un contrat d'apprentissage ou de formation (art. 8 de la loi)
 
-R. d'applic. LAEF
+1 Est considéré comme régulièrement inscrit, celui qui est admis par l'établissement de
 
-requérant visé à l'article 1, alinéa 2 du présent règlement ;
-c. l'état de santé du requérant, qui rend temporairement ou définitivement impossible la fréquentation de l'école
-publique ou reconnue que ses capacités intellectuelles lui permettraient de suivre.
-2
-L'octroi d'une aide peut être subordonné au résultat d'une expertise médicale ou psychotechnique.
-3
-L'aide de l'Etat ne doit pas faire double emploi avec les prestations de l'assurance-invalidité.
+formation concerné et qui est effectivement en formation.
+
+2 Pour les apprentis, l'article 15 du règlement du 30 juin 2010 d'application de la loi
+
+du 9 juin 2009 sur la formation professionnelle (RLVLFPr)[C] est réservé.
+
+[C] Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation
+
+professionnelle (BLV 413.01.1)
+
 Art. 5
-(Loi art. 6, ch. 5) 1
-1
-L'obtention d'un nouveau titre universitaire de même niveau ne peut être considérée comme l'acquisition d'un titre plus
-élevé au sens de l'article 6, chiffre 5, même s'il permet une promotion dans la profession choisie initialement.
-Art. 5a 4
-1
 
-Les prêts consentis par l'office ne peuvent dépasser, pour toute la durée d'une formation et dans tous les cas, le montant de
-deux bourses annuelles accordées à des requérants célibataires financièrement indépendants.
-2
-Le montant annuel ne peut en aucun cas excéder la valeur d'une bourse annuelle accordée à un requérant célibataire
-financièrement indépendant.
-Art. 5b 4, 6
+Ayants droit admis à titre provisoire (art. 8 de la loi)
+
+1 Les parents du requérant admis à titre provisoire mais non reconnu comme réfugié,
+
+selon l'article 83, alinéa 8, de la loi fédérale du 16 décembre 2005 sur les étrangers
+(LEtr)[D] , sont réputés ne plus bénéficier des prestations de la loi du 7 mars 2006 sur
+l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[E] , pour autant
+que l'ensemble de leur famille, y compris le requérant, n'en bénéficie plus.
+[D] Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
+
+[E] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories
+
+d'étrangers (BLV 142.21)
+
 Art. 6
-1
 
-…
+Domicile déterminant des parents séparés ou divorcés (art. 9 de la
+loi)
 
-1
+1 Lorsque les parents sont séparés ou divorcés, le domicile déterminant est celui du
 
-L'octroi d'un prêt ne peut mettre le boursier au bénéfice d'une aide supérieure au maximum prévu par le barème.
+parent qui exerce l'autorité parentale ou qui l'a exercée en dernier.
 
-Art. 6a
-(Loi art. 7) 4, 6
-1
-L'office s'assure auprès des établissements que le requérant est régulièrement inscrit à une filière de formation. Au besoin,
-il peut demander au requérant de fournir une attestation.
-Art. 6b
-(Loi art. 9) 6
-1
-L'office peut accorder un prêt aux boursiers indépendants célibataires, mariés ou liés par un partenariat enregistré, pour
-l'année qui précède l'examen final, en cas de cessation de l'activité d'appoint et jusqu'à concurrence de la franchise de
-salaire prévue par le barème du Conseil d'Etat.
+2 En cas d'autorité parentale conjointe, le domicile déterminant est celui du parent qui
+
+exerce principalement la garde du requérant ou de celui qui l'a exercée en dernier. En
+cas de garde partagée à parts égales, le domicile déterminant est celui du parent auprès
+duquel le requérant a son lieu de résidence principale.
+3 Si les parents élisent domicile dans des cantons différents après la majorité du
+
+requérant, le domicile déterminant est celui du parent chez lequel il réside
+principalement.
+
+3
+
+4 Lorsque la séparation ou le divorce intervient après la majorité du requérant, le
+
+domicile déterminant est celui du parent chez lequel il réside principalement ou, à
+défaut, du parent qui pourvoit à son entretien de manière prépondérante. En l'absence
+d'un entretien prépondérant, l'office décide du rattachement du requérant au domicile de
+l'un ou l'autre des parents, le cas échéant, en concertation avec l'éventuel autre canton
+concerné.
+
 Art. 7
-(Loi art. 11 et 12)
-1
-Sont applicables, pour la détermination du domicile des parents, dans le cas du requérant mineur, les dispositions du Code
-civil A.
-2
-Pour le requérant majeur qui ne subvient pas à son entretien et aux frais de ses études, le domicile pris en considération est
-celui de ses parents ou de la personne à qui il est principalement à charge.
-3
-Le requérant majeur qui se prévaut de son indépendance financière doit en apporter la preuve.
-4
-Le mariage, en cours d'études, du bénéficiaire d'une allocation est sans effet sur la règle du domicile.
-Art. 7a
-(Loi art. 11, 12 et 14) 4
-1
-Une aide accordée à un requérant financièrement indépendant peut être constituée pour partie en prêt en fonction de la
-fortune familiale (fortune des parents/père et mère et du conjoint) selon barème du Conseil d'Etat.
-2
-Si le requérant majeur dispose d'une fortune personnelle, le montant de la bourse allouée peut être réduit selon barème du
-Conseil d'Etat.
+
+Canton d'origine du requérant (art. 9 de la loi)
+
+1 Si le requérant a plusieurs cantons d'origine, on retiendra celui du droit de cité le plus
+
+récent.
+
 Art. 8
-(Loi art. 14, 16 et 18) 1, 4, 7
-1
-La mesure dans laquelle les père et mère (ci-après: les parents) peuvent subvenir aux coûts des études et d'entretien du
-requérant dépendant est appréciée en comparant les revenus et la fortune de la famille avec ses charges normales.
-2
-Ces charges correspondent aux frais mensuels minimum d'une famille pour l'alimentation, le loyer, les services
-industriels, l'équipement, le ménage, l'habillement, les assurances, le dentiste, les impôts, les loisirs et les divers.
-2bis
-Les charges mensuelles de la famille des requérants dépendants et celles des requérants indépendants sont fixées par le
-barème du Conseil d'Etat.
-3
-Le revenu et la part de la fortune familiale prise en considération (art. 10) constituent le revenu déterminant.
-Art. 8a
-(Loi art. 14, 16 et 18) 7
-1
-Les charges prévues par le barème pour les requérants indépendants s'appliquent, par analogie, aux requérants dépendants
-qui sont visés à l'article 1, alinéa 2 du présent règlement et pour lesquels le SPAS a validé la nécessité d'un logement
-séparé.
-2
-L'allocation versée aux requérants visés par l'alinéa précédent est constituée du montant de l'ensemble de leurs charges,
-frais d'études en sus.
-3
-L'allocation versée à ces requérants peut être réduite si le revenu déterminant de leur famille, pris isolément, montre un
-excédent ; la déduction correspond à la part afférente au requérant, soit l'excédent divisé par le nombre de personnes
-composant la famille.
 
-Bourses, subsides et prêts de formation
+Formations reconnues (art. 10 de la loi)
 
-Art. 8b 6, 7
+1 Les formations dispensées aux personnes libérées de l'obligation scolaire qui
 
-…
+fréquentent encore un établissement de l'enseignement obligatoire, telles que les
+classes de raccordement ou de rattrapage au sens de la loi du 7 juin 2011 sur
+l'enseignement obligatoire (LEO)[F] , sont réputées être des formations dispensées dans
+le cadre de la scolarité obligatoire et sortent du champ d'application de la loi[A] .
+2 Par mesures de transition organisées par le canton au sens de la loi, il faut entendre
 
-6, 7
+les mesures de préparation à la formation initiale qui comprennent une initiation à la
+pratique professionnelle et des cours de rattrapage scolaire adaptés, selon la liste
+dressée par le département.
 
-…
+3 Par formations préparatoires obligatoires et programmes passerelles au sens de la loi,
 
-Art. 8c
+il faut entendre les cours préparatoires ou transitoires exigés du requérant, compte tenu
+de son parcours de formation, afin d'accéder à la formation supérieure visée.
+4 Sont également pris en compte au titre de formations préparatoires obligatoires ou de
 
-416.11.1
+programmes passerelle les stages préalables, s'ils sont imposés par le règlement de la
+formation visée et sont régis par un programme de formation ou agréés par
+l'établissement de formation concerné.
+5 Au degré secondaire II et tertiaire, les stages et les séjours linguistiques sont pris en
+
+considération, dans la limite des forfaits définis en annexe, s'ils sont imposés et
+intégrés dans le programme de la formation poursuivie.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+[F] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+
+4
 
 Art. 9
-(Loi art. 15) 1
-1
-En cas de refus des parents de contribuer, dans la mesure de leurs moyens, aux frais d'études ou d'entretien du requérant,
-l'office s'enquiert auprès d'eux des raisons qui motivent leur carence. Il attire leur attention sur les charges qui résultent de
-l'obligation pour l'intéressé de rembourser le prêt qui pourrait lui être octroyé.
+
+Etablissements privés de formation subventionnés reconnus (art. 11
+de la loi)
+
+1 Par établissement privé de formation subventionné au sens de la loi[A] , il faut entendre
+
+un établissement faisant l'objet d'un subventionnement direct ou indirect du Canton de
+Vaud ou de la Confédération de nature à faire diminuer sensiblement les coûts de
+formation et lui permettant ainsi d'être considéré comme exerçant une tâche publique.
+
+2 Lorsque seule une filière ou part de formation est subventionnée, seule cette filière ou
+
+part de formation est réputée reconnue.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
 Art. 10
-(Loi art. 16) 1, 4, 6
-1
-Le revenu familial déterminant (capacité financière) est constitué du code 650 de la décision de taxation définitive relative
-à la période fiscale de référence. La période fiscale de référence est celle qui précède l'année civile précédant la demande. A
-défaut, l'office statue provisoirement sur la base de la dernière décision de taxation disponible.
-2
-A ce revenu peut s'ajouter une part de la fortune des parents, déterminée par un barème du Conseil d'Etat.
-3
-Les commissions d'impôt renseignent directement l'office sur la taxation fiscale et les éléments constitutifs de la fortune
-nette.
-Art. 10a 4
-1
 
-La part du ou des salaires bruts d'apprentissage, de formation ou d'appoint qui dépasse la franchise autorisée par le barème
-du Conseil d'Etat est comptée dans le calcul de la capacité financière de la famille selon le nombre de mois pour lesquels
-l'aide est demandée.
-Art. 10b 4, 6, 7
-1
+Formation à l'étranger (art. 12 de la loi)
 
-L'Office procède à une évaluation du revenu déterminant lorsque :
-a. la taxation fiscale admet un revenu net équivalent à zéro, ou
-b. le requérant indépendant diminue ou cesse son activité lucrative dans le but de débuter une formation.
-2
-A cet effet, il demande à la famille les éléments permettant d'établir un revenu déterminant vraisemblable (budgets, fiches
-de salaires, pensions, rentes diverses, etc.).
-3
-Sont notamment comptées sans franchise dans le calcul de la capacité financière de la famille, les pensions alimentaires,
-les rentes d'orphelins, les rentes survivants et invalidité. Seules les déductions forfaitaires admises par l'administration
-cantonale des impôts pourront être opérées.
-4
-…
-Art. 10c 4, 6
-1
+1 Par conditions d'inscription ou d'immatriculation au sens de la loi[A] , il faut entendre
 
-Si les parents déclarent leurs impôts de manière séparée, l'office additionne les revenus résultant des deux décisions de
-taxation ainsi que les charges respectives.
-2
-Si l'office ne peut obtenir les décisions de taxation sans faute du requérant, il évalue le revenu du parent concerné sur la
-base des éléments dont il dispose.
-3
-Exceptionnellement, l'office peut renoncer à la recherche de ces informations, si leur obtention requiert la mise en oeuvre
-d'un dispositif manifestement disproportionné.
-Art. 10d 4
-1
+les conditions ordinaires d'admission, telle que la détention d'une maturité ou d'un titre
+jugé équivalent pour le tertiaire, soit celles faisant référence au système éducatif suisse
+fondé sur les niveaux d'enseignement découlant des standards de classification au plan
+international.
+2 Par formation équivalente ou comparable en Suisse au sens de la loi, il faut entendre la
 
-En principe, aucun soutien financier n'est accordé au requérant si lui ou ses parents sont au bénéfice d'une taxation
-d'office.
-Art. 10e 4
-1
+formation en Suisse qui permet d'obtenir un titre de même niveau dans le domaine de
+formation visé ou dans un domaine connexe.
 
-Si le requérant financièrement dépendant dispose d'une fortune personnelle, le montant de la bourse alloué peut être réduit
-selon barème du Conseil d'Etat.
-Art. 11 1, 4, 7 …
-Art. 11a 4, 5, 7 …
-Art. 11b 7
-1
+3 Lorsque la reconnaissance d'un titre étranger ne peut être établie formellement, l'office
 
-Sous réserve de l'article 33, le droit à l'aide financière est déterminé comme suit :
-a. l'insuffisance du revenu familial par rapport aux charges reconnues à l'article 8 est comblée jusqu'à concurrence du
-montant plafond fixé dans le barème, coût d'études en sus ;
-b. l'excédent du revenu familial par rapport aux charges reconnues à l'article 8 est réparti entre les membres de la
-famille, à raison d'une part par personne ;
-c. si la part de l'excédent du revenu familial afférente au requérant est égale ou supérieure au coût des études, aucune
-aide n'est octroyée.
+l'apprécie librement en se fondant notamment sur le fait que le titre est délivré ou
+reconnu par l'Etat où la formation est dispensée et qu'il présente un niveau de
+qualification comparable à des titres suisses.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
 
-416.11.1
+(BLV 416.11)
 
-R. d'applic. LAEF
+Art. 11
 
-Art. 12
-(Loi art. 19) 1, 4, 6
-1
-Les éléments constituant le coût des études sont:
-a. les écolages et les diverses taxes scolaires;
-b. les fournitures (manuels, instruments, matériel) indispensables à la poursuite normale des études;
-c. les vêtements de travail spéciaux;
-d. les frais de déplacement du domicile au lieu de travail ou d'études et vice versa ou, le cas échéant, les frais de
-logement hors de la famille;
-e. les frais de repas si la distance entre le domicile et le lieu de travail ou d'études ou les exigences des horaires le
-justifient.
-2
-Les frais mentionnés à la lettre a sont comptés dans le coût des études selon les tarifs des établissements de formation.
-3
-Les frais mentionnés aux lettres b) à e) font l'objet d'un forfait selon barème du Conseil d'Etat. Ils sont comptés pour onze
-mois pour les apprentissages et dix mois pour les gymnases, écoles assimilées et Hautes Ecoles, à l'exception des frais de
-logement qui sont comptés pour douze mois.
-Art. 13
-(Loi art. 19)
-1
-L'office se tient constamment renseigné sur les modifications des lois, règlements, plans d'études et tarifs qui peuvent
-influer sur le coût des études et, en conséquence, sur le montant des allocations.
-Art. 13a
-(Loi art. 22) 1, 4, 6
-1
-En règle générale, le montant du remboursement annuel sera fixé de manière que le prêt soit remboursé en 5 ans.
-2
-Toutefois les mensualités ne seront pas inférieures à Fr.100.-. L'intérêt perçu sur le solde encore dû après 5 ans est de 5%
-l'an.
-3
-Sont compétents pour renoncer à la restitution partielle ou totale des allocations :
-– le chef de l'office jusqu'à Fr. 15'000.- ;
-– le chef du département en charge de l'aide aux études et à la formation au-delà.
-4
+Formation à temps partiel (art. 13 de la loi)
 
-Lorsque les frais à engager pour la récupération d'une créance sont disproportionnés par rapport au montant de celle-ci, la
-créance peut être abandonnée.
-Art. 14
-(Loi art. 23) 4
-1
-La durée normale des études est déterminée par la loi régissant la formation en question ou par le règlement ou le plan
-d'études de l'établissement d'instruction.
-2
-Les motifs qui peuvent justifier la prolongation de l'aide jusqu'à une année supplémentaire sont:
-a. la maladie ou l'accident;
-b. le service militaire d'une durée supérieure à celle des cours de répétition;
-c. le séjour à l'étranger dans l'intérêt des études du bénéficiaire;
-d. l'échec s'il n'est pas imputable à la négligence de l'intéressé;
-e. toutes circonstances personnelles ou familiales propres à perturber gravement le cours normal des études.
-3
-Celui qui a déjà bénéficié d'un soutien financier d'une année supplémentaire en raison d'un changement d'orientation n'a
-pas droit à une nouvelle aide supplémentaire même si les conditions énumérées aux lettres a à e sont remplies.
-Art. 15
-(Loi art. 25)
-1
-Sont considérés comme faits nouveaux dont la déclaration est obligatoire;
-a. toutes circonstances qui provoquent l'interruption ou la cessation des études;
-b. l'amélioration importante de la situation financière prise en considération lors de l'octroi de l'aide.
-2
-En cas de réduction ou de suppression de l'aide, les montants touchés pour la période en question seront remboursés
-partiellement ou totalement. Ils pourront être aussi imputés au compte d'une période suivante si le renouvellement de l'aide
-se justifie.
-3
-Le cas du bénéficiaire qui omet de déclarer un fait nouveau au sens du premier alinéa du présent article est assimilé à celui
-du requérant qui a obtenu une aide sur la foi d'indications inexactes (loi, art. 30 A).
-Art. 15a
-(Loi art. 25) 6
-1
-Est considéré comme étant propre à rendre le montant d'une allocation insuffisant, le changement de situation qui induit :
-a. une diminution supérieure à vingt pour cent entre le revenu familial déterminant tel que défini à l'article 10 du
-présent règlement et celui basé sur le code 650 de la dernière taxation fiscale rendue au cours de l'année civile
-pendant laquelle la demande a été déposée.
-b. une augmentation supérieure à vingt pour cent des charges normales retenues lors du calcul de l'allocation,
-intervenue au cours de la période pour laquelle cette dernière a été octroyée.
+1 Est considérée comme une formation à temps partiel donnant droit à une allocation, la
 
-Bourses, subsides et prêts de formation
+formation dont le taux d'occupation est de 30% au minimum d'une formation
+équivalente à temps plein. Le taux d'occupation comprend les périodes de cours et le
+travail personnel.
+2 Sont notamment prises en considération pour établir qu'un aménagement de la
 
-416.11.1
+formation à temps partiel est rendu nécessaire, pour des raisons sociales, familiales ou
+de santé, les circonstances suivantes :
+a.
 
-Art. 16
-(Loi art. 27 et 28) 1, 4, 6, 7
-1
-Le bénéficiaire de l'aide se rend coupable de négligence si, sans raison valable, il ne se présente pas dans les délais
-normaux aux examens, ou s'il subit un échec imputable au manque d'assiduité ou à la paresse. Il appartient aux directions
-des établissements d'enseignement de renseigner l'office sur les cas qu'il leur soumet.
-2
-Le boursier qui n'épuise pas toutes les possibilités offertes par le règlement d'études ou de formation de repasser ses
-examens et d'obtenir le titre visé est réputé avoir abandonné ses études ou sa formation sans raison impérieuse. Il doit
-restituer les sommes reçues s'il ne reprend pas toutes autres études ou formation dans un délai de deux ans à compter de son
-abandon.
-3
-Pour les requérants visés à l'article 1, alinéa 2 du présent règlement, les années de formation achevées et réussies sont
-acquises. Les sommes versées pour ces années ne sont pas sujettes à remboursement.
-4
-La restitution des sommes perçues se fait aux mêmes conditions que le remboursement du prêt.
-Art. 17
-(Loi art. 30)
-1
-La restitution des allocations touchées indûment se fait aux conditions fixées à l'article 22, alinéa 1, de la loi A. Les
-facilités de remboursement prévues à l'alinéa 2 de ce même article ne sont pas applicables.
-Art. 18
-(Loi art. 35)
-1
-La Commission cantonale des bourses d'études est convoquée par son président chaque fois que des objets de sa
-compétence l'exigent, mais au moins une fois par an pour l'examen du rapport annuel de l'office.
-2
-Les travaux de secrétariat de la commission sont assurés par l'office.
-Art. 18a
-(Loi art. 35) 2
-1
-La Commission cantonale des bourses d'études nomme un bureau chargé de préaviser sur les cas dignes d'intérêt.
-2
-Le bureau comprend le président ainsi que deux membres de la Commission cantonale des bourses d'études représentant
-l'un le secteur des études universitaires, l'autre celui de la formation professionnelle. Le directeur de l'office assiste aux
-séances du bureau avec voix consultative.
-3
-S'il l'estime nécessaire, le bureau peut faire appel à des experts extérieurs et à des membres de la Commission cantonale
-des bourses d'études.
-4
-Le droit de saisine appartient au directeur de l'office.
-Art. 19
-(Loi art. 36) 4
-1
-L'office est placé sous la responsabilité d'un directeur.
-2
-L'office s'organise en secteurs dont les tâches sont le calcul de l'aide à accorder aux formations régies par les lois fédérale
-B
-Aet cantonale sur la formation professionnelle, l'attribution des allocations et prêts pour toutes les autres formations
-prévues à l'article 6, chiffre 1, de la loi.
-Art. 20
-(Loi art. 36) 2
-1
-En plus des tâches qui lui sont attribuées par l'article 36 de la loi A, l'office:
-1. administre le Fonds cantonal des bourses d'études prévu à l'article 40 de la loi;
-2. tient le fichier des bénéficiaires de l'aide;
-3. contrôle le remboursement des prêts et allocations;
-4. établit les décomptes avec la Confédération et, le cas échéant, avec les corporations et institutions de droit public ou
-privé qui collaborent avec l'Etat dans le domaine de l'aide aux études;
-5. établit le rapport annuel adressé à la Commission cantonale des bourses d'études;
-6. s'acquitte des travaux qui lui sont demandés par la Commission cantonale des bourses d'études, concernant
-notamment les barèmes;
-7. fournit aux établissements d'instruction la documentation nécessaire à l'information du public, selon l'article 2 du
-présent règlement;
-8. sert d'office central d'information et de documentation sur l'aide aux études;
-9. soumet les cas dignes d'intérêt au bureau de la Commission cantonale des bourses d'études pour préavis.
-Art. 21
-(Loi art. 36)
-1
-Peuvent être sollicités d'apporter leur concours à l'établissement de la situation du requérant:
-– les commissions d'impôts;
-– le requérant lui-même, qui peut être convoqué et doit l'être, s'il le demande;
-– les père et mère du requérant ou les personnes qui assument une charge d'entretien à son égard.
-
-416.11.1
-2
-
-R. d'applic. LAEF
-
-Peuvent aussi être consultées:
-– la direction de l'école suivie antérieurement, s'il s'agit d'une première demande; de celle pour laquelle l'aide est
-demandée, si le requérant y est en cours d'études;
-– toutes autres personnes, autorités publiques, institutions, qui peuvent apporter un élément d'appréciation jugé
-nécessaire.
-
-Art. 21a
-(Loi art. 36) 6
-1
-L'office fixe chaque année un délai pour le dépôt des demandes de bourses et des demandes de renouvellement de
-bourses.
-2
-L'office fixe un délai raisonnable au requérant pour que ce dernier lui fournisse les informations ou documents dont il
-dispose qui sont nécessaires à l'établissement de sa situation.
-3
-Si la demande du requérant ne peut être complétée qu'en cours de formation, faute pour ce dernier d'avoir fait preuve de la
-diligence requise, l'office peut décider de réduire le subside octroyé au prorata des mois d'études encore à effectuer.
-Art. 22
-(Loi art. 36)
-1
-Si l'allocation est accordée pour une année entière, son paiement se fait en un ou plusieurs versements, dont les montants
-sont calculés en fonction du coût des études et des besoins du bénéficiaire pendant la période en question.
-Art. 23
-(Loi art. 36)
-1
-L'allocation ou le prêt accordé à un requérant mineur est versé, sauf circonstances particulières, en main du représentant
-légal.
-Art. 24 1
-
-…
-
-Art. 25 1, 3
-
-…
-
-Art. 26
-(Loi art. 39 et 41) 1
-1
-Les décisions de l'office sont communiquées aux requérants ou à leurs représentants légaux. Elles indiquent les voies et
-délai de recours.
-Art. 27 1, 3
-
-…
-
-Art. 28 1, 3
-
-…
-
-1, 3
-
-…
-
-Art. 30 1, 3
-
-…
-
-Art. 31 1, 3
-
-…
-
-1, 3
-
-…
-
-Art. 29
-
-Art. 32
-
-Art. 33
-Dispositions transitoires 7
-1
-Du 1er juillet au 31 décembre 2009, l'article 11b n'est applicable qu'aux requérants visés à l'article 1, alinéa 2 du présent
-règlement.
-2
-Si, au 1er juillet 2009, les requérants visés à l'alinéa précédent ou à l'article 8a ont déjà débuté leur formation ou la
-débutent à la rentrée 2009/2010, l'office devra établir, jusqu'au terme de celle-ci, la mesure du soutien financier des parents
-selon les normes retenues par l'autorité d'application du revenu d'insertion.
-3
-Si un requérant a déposé une demande de bourse avant le 1er janvier 2010 et s'il s’avère que l'application de l'article 11b
-lui aurait été plus favorable pour l'année de formation 2009/2010, l'office procédera à un nouveau calcul du droit à la
-bourse, pour la période de formation restante, selon l'article 11b.
-
-en vigueur
-Etat au 01.01.2014
-
-Tableau des modifications ( RLAEF )
-
-416.11.1
-
-Règlement d'application de la loi du 11 septembre 1973 sur l'aide
-aux études et à la formation professionnelle (RLAEF)
-du 21.02.1975
-
-(RA/FAO 1975 21)
-
-ev le 21.02.1975
-
-(RA/FAO 1975 21)
-
-416.11.1-01
-
-modif. en
-bloc le 28.12.1979
-
-(RA/FAO 1979 639)
-
-ev le 01.01.1980
-
-(RA/FAO 1979 639)
-
-Art.
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique
+la nécessité de l'aménagement est reconnue par l'établissement de formation
+considéré pour l'un de ces motifs,
 
 5
 
-Modification
+b.
 
-historique
+les raisons invoquées sont en principe propres à empêcher l'exercice d'une
+activité lucrative parallèle à la formation.
+
+Section II
+Art. 12
+
+Modalités d'octroi de l'aide
+Bourses (art. 15 de la loi)
+a) Echéance
+
+1 Le droit à la bourse échoit à l'obtention :
+
+a.
+
+au degré tertiaire A, d'un master ;
+
+b.
+
+au degré tertiaire B, de l'examen professionnel fédéral, de l'examen professionnel
+fédéral supérieur ou d'un diplôme d'école supérieure. L'article 13, alinéa 2, est
+réservé.
+
+Art. 13
+
+b) Titre de niveau plus élevé
+
+1 La détermination d'un titre de niveau plus élevé fait référence au système éducatif
+
+suisse fondé sur les niveaux d'enseignement découlant des standards de classification
+au plan international.
+2 La formation du degré tertiaire A qui suit un titre du degré tertiaire B donne droit à une
+
+bourse.
+
+3 L'acquisition d'un titre permettant une promotion ou des débouchés plus larges que la
+
+formation achevée ne suffit pas pour reconnaître l'existence d'un titre de niveau plus
+élevé.
+4 Sont pris en considération tous les titres obtenus qu'ils aient ou non donné droit à
+
+l'octroi d'une allocation.
+
+Art. 14
+
+c) Reconversion
+
+1 Il y a reconversion, au sens de la loi[A] , lorsque le requérant reprend une nouvelle
+
+formation après avoir obtenu un titre reconnu, de niveau équivalent ou supérieur, à
+l'issue d'une formation ayant ou non donné droit à l'octroi d'une allocation.
+2 Une reconversion est considérée comme nécessaire, lorsque le requérant ne peut
+
+définitivement plus valoriser son titre de formation sur le marché de l'emploi et si la
+raison dont il peut se prévaloir n'était pas connue avant le début de sa première
+formation.
+3 Les raisons médicales justifiant une reconversion doivent être attestées par un avis
+
+médical circonstancié.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
 
 6
 
-Modification
-
-historique
-
-8
-
-Modification
-
-historique
-
-9
-
-Modification
-
-historique
-
-10
-
-Abrogation
-
-historique
-
-11
-
-Modification
-
-historique
-
-12
-
-Modification
-
-historique
-
-13a
-
-Introduction
-
-historique
-
-16
-
-Modification
-
-historique
-
-24
-
-Abrogation
-
-historique
-
-25
-
-Modification
-
-historique
-
-26
-
-Modification
-
-historique
-
-27
-
-Modification
-
-historique
-
-28
-
-Modification
-
-historique
-
-29
-
-Modification
-
-historique
-
-30
-
-Modification
-
-historique
-
-31
-
-Modification
-
-historique
-
-32
-
-Modification
-
-historique
-
-Alinéa(s)
-
-416.11.1-02
-
-modif. en
-bloc le 28.03.1990
-
-(RA/FAO 1990 134)
-
-ev le 01.07.1990
-
-Art.
-18a
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Introduction
-
-historique
-
-20
-
-1 ch.9
-
-Introduction
-
-historique
-
-416.11.1-03
-
-modif. en
-bloc le 21.06.1991
-
-(RA/FAO 1991 239)
-
-Art.
-25
-
-En vigueur le
-
-Etat
-Abrogation
-
-historique
-
-27
-
-Abrogation
-
-historique
-
-28
-
-Abrogation
-
-historique
-
-29
-
-Abrogation
-
-historique
-
-30
-
-Abrogation
-
-historique
-
-31
-
-Abrogation
-
-historique
-
-32
-
-Abrogation
-
-historique
-
-Alinéa(s)
-
-ev le 01.07.1991
-
-(RA/FAO 1990 134)
-
-ev le 10.07.1996
-
-(RA/FAO 1991 239)
-
-416.11.1-04
-
-modif. en
-bloc le 10.07.1996
-
-(RA/FAO 1996 236)
-
-Art.
-1
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Introduction
-
-historique
-
-2
-
-2
-
-Modification
-
-historique
-
-2
-
-4
-
-Introduction
-
-historique
-
-(RA/FAO 1996 236)
-
-2a
-
-Introduction
-
-historique
-
-5a
-
-Introduction
-
-historique
-
-5b
-
-Introduction
-
-historique
-
-6a
-
-Introduction
-
-historique
-
-7a
-
-Introduction
-
-historique
-
-8
-
-Modification
-
-historique
-
-10
-
-Modification
-
-historique
-
-10a
-
-Introduction
-
-historique
-
-10b
-
-Introduction
-
-historique
-
-10c
-
-Introduction
-
-historique
-
-10d
-
-Introduction
-
-historique
-
-10e
-
-Introduction
-
-historique
-
-11
-
-Modification
-
-historique
-
-11a
-
-Introduction
-
-historique
-
-12
-
-2,3
-
-Introduction
-
-historique
-
-13a
-
-3
-
-Introduction
-
-historique
-
-14
-
-3
-
-Introduction
-
-historique
-
-16
-
-2
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-19
-
-416.11.1-05
-
-modif. en
-bloc le 18.08.1999
-
-(RA/FAO 1999 465)
-
-Art.
-11a
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-ev le 18.08.1999
-
-(RA/FAO 1999 465)
-
-historique
-
-416.11.1-06
-
-modif. en
-bloc le 23.08.2006
-
-(RA/FAO 01.09.2006)
-
-ev le 01.08.2006
-
-Art.
-1
-
-Alinéa(s)
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-1
-
-2
-
-Abrogation
-
-historique
-
-2a
-
-1b
-
-Abrogation
-
-historique
-
-5b
-
-Abrogation
-
-historique
-
-6a
-
-Modification
-
-historique
-
-6b
-
-Introduction
-
-historique
-
-8a
-
-Introduction
-
-historique
-
-8b
-
-Introduction
-
-historique
-
-8c
-
-Introduction
-
-historique
-
-(RA/FAO 01.09.2006)
-
-10
-
-1
-
-Modification
-
-historique
-
-10b
-
-1
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-10c
-12
-
-1 d,3
-
-Modification
-
-historique
-
-13a
-
-3
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-15a
-16
-
-2
-
-21a
-
-416.11.1-07
-
-modif. diff. le 01.07.2009 (RA/FAO 01.09.2009)
-
-ev le 01.07.2009
-
-(RA/FAO 01.09.2009)
-Actes liés
-
-Art.
-1
-
-Alinéa(s)
-2
-
-4
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-1
-
-Modification
-
-historique
-
-8
-
-2
-
-Modification
-
-historique
-
-8
-
-2bis
-
-Introduction
-
-historique
-
-8a
-
-Modification
-
-historique
-
-8b
-
-Abrogation
-
-historique
-
-8c
-
-Abrogation
-
-historique
-
-10b
-
-3
-
-Modification
-
-historique
-
-10b
-
-4
-
-Abrogation
-
-historique
-
-11
-
-01.01.2010
-
-Abrogation
-
-historique
-
-11a
-
-01.01.2010
-
-Abrogation
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-11b
-16
-
-3-4
-
-33
-
-416.11.1-08
-
-modif. en
-bloc le 11.12.2013
-
-(RA/FAO 20.12.2013)
-
-ev le 01.01.2014
-
-(RA/FAO 20.12.2013)
-Actes liés
-
-Art.
-1
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Tableau des commentaires (RLAEF)
-
-416.11.1
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement d'application de la loi du 11 septembre 1973 sur l'aide aux études et
-à la formation professionnelle (RLAEF)
-du 21.02.1975
-
-Préambule
-Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
-Comm. B : Actuellement Département des institutions et de la sécurité
-
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
-Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
-
-Art. 2a
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
-
-Art. 7
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
 Art. 15
 
-lien vers article
+Conditions d'octroi du prêt (art. 16 de la loi)
 
-Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
+1 La détermination du montant du prêt est effectuée selon les modalités applicables au
+
+calcul d'une bourse.
+
+2 Le montant maximal qui peut être accordé sous forme de prêt à une même personne
+
+est de CHF 25'000.- par année de formation et de CHF 50'000.- pour l'ensemble de la
+formation.
+
+3 Ces limites ne sont toutefois pas applicables aux prêts octroyés en application des
+
+articles 25, alinéa 1, in fine, et 28, alinéa 5, de la loi[A] .
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Art. 16
+
+Détermination de la durée relative (art. 17 de la loi)
+
+1 Toute année entamée, ayant donné droit à l'octroi d'une allocation, est comptabilisée,
+
+qu'elle ait été menée à terme ou interrompue.
+
+2 Sont notamment considérées comme circonstances particulières pouvant donner droit
+
+à l'octroi d'un prêt lorsque la durée relative est atteinte, toutes circonstances
+personnelles, familiales ou de santé, passagères ou durables, de nature à perturber de
+manière sensible et indépendamment de la volonté du requérant le cours normal de la
+formation.
 
 Art. 17
 
-lien vers article
+Détermination de la durée absolue (art. 18 de la loi)
 
-Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
+1 Sont prises en compte dans la durée absolue de dix ans toutes les années de
+
+formation, qu'elles aient donné droit ou non à l'octroi d'une allocation, qu'elles aient
+conduit ou non à l'obtention d'un titre et qu'elles aient été menées à terme ou
+interrompues.
+2 Lorsque le requérant invoque un des motifs justifiant l'exception visée par l'article 18,
+
+alinéa 2, de la loi[A] , la durée absolue est prolongée des seules années liées au motif
+invoqué.
+3 Au-delà de la durée absolue et en cas de circonstances particulières intervenues
+
+durant le parcours de formation, une allocation sous forme de prêt peut être octroyée,
+sur préavis du bureau de la commission.
+4 Sont notamment considérées comme circonstances particulières, celles mentionnées
+
+à l'article 16, alinéa 2, ou encore, lorsque cela se justifie, un échec définitif sanctionnant
+l'une des formations suivies durant le parcours.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+7
+
+Art. 18
+
+Changement de formation pour des raisons médicales (art. 19 de la
+loi)
+
+1 Est considérée comme raisons médicales proscrivant la poursuite de la formation
+
+entreprise, toute atteinte à la santé qui est la cause principale du changement
+nécessaire de formation et qui est suffisamment importante pour l'imposer. L'article 14,
+alinéa 3, est applicable.
+2 Le requérant conserve son droit à la prolongation de la nouvelle formation au sens de
+
+l'article 17, alinéa 1, de la loi[A] et n'est pas tenu au remboursement des frais de
+formation tel que prévu à l'article 19, alinéa 3, de la loi.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
 
 Art. 19
 
-lien vers article
+Engagement à rembourser (art. 19 et 20 de la loi)
 
-Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-Comm. B : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
+1 En cas de changement de formation, le requérant qui s'engage à rembourser les frais
 
+de formation reçus pour la formation antérieure interrompue signe une reconnaissance
+de dette.
+2 L'alinéa 1 s'applique également au cas de reprise de formation après un abandon. Il
+
+est, le cas échéant, tenu compte des montants restitués en vertu de l'article 33, alinéa 3,
+de la loi.
+
+Section III
 Art. 20
 
-lien vers article
+Calcul de l'aide
+Budget séparé des parents (art. 21 de la loi)
+a) Principes
 
-Comm. A : Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (RSV 416.11)
+1 Le budget séparé des parents sert à déterminer la part contributive attendue des
+
+parents du requérant dépendant ou partiellement indépendant.
+
+2 Il comprend les enfants à charge, à l'exception du requérant pour lequel un budget
+
+propre est établi et, le cas échéant, des autres enfants en formation postobligatoire.
+3 Lorsque les parents sont séparés ou divorcés, leurs budgets séparés comprennent leur
+
+conjoint et enfants à charge respectifs.
+
+4 Le budget séparé des parents est établi en tenant compte de la capacité financière des
+
+personnes concernées.
+
+8
+
+Art. 21
+
+b) Détermination des charges des parents
+
+1 Les charges normales de base des parents correspondent aux charges normales de
+
+base totales de la famille incluant, s'ils sont dépendants, le requérant et, le cas échéant,
+les autres enfants en formation postobligatoire, moins sa part, respectivement leurs
+parts. Chaque part est déterminée en divisant les charges normales de base totales de
+la famille par le nombre de personnes qui la composent.
+2 Si le requérant et, le cas échéant, les autres enfants en formation postobligatoire sont
+
+partiellement indépendants, les charges normales de base des parents correspondent à
+celles de la famille sans tenir compte de ces enfants.
+3 Si les parents du requérant sont séparés ou divorcés, l'alinéa premier s'applique au
+
+budget du parent auquel il est rattaché en application de l'article 6.
+
+4 Aux charges normales de base des parents s'ajoutent les charges normales
+
+complémentaires et la charge fiscale au sens de l'article 34.
+
+Art. 22
+
+c) Calcul de la part contributive
+
+1 Une fois la capacité financière des parents déterminée, il est procédé à la
+
+compensation des ressources perçues par les parents qui sont destinées au requérant
+et qui sont de ce fait portées au budget propre de ce dernier.
+2 Lorsque les parents poursuivent également une formation reconnue au sens de la loi[A]
+
+, leurs frais de formation sont pris en considération dans le calcul de leur part
+contributive.
+
+3 Si, après ces déductions, le budget séparé des parents présente un excédent, celui-ci
+
+est divisé par le nombre d'enfants à charge en formation postobligatoire. Le résultat
+constitue la part contributive des parents.
+
+4 Dans les cas visés à l'article 20, alinéa 3, chacun des éventuels excédents est divisé
+
+par le nombre d'enfants en formation postobligatoire pour lesquels le parent a une
+obligation d'entretien et pour lesquels une pension alimentaire n'a pas été prise en
+compte dans le cadre du revenu déterminant de ce parent.
+
+5 Lorsque le requérant est partiellement indépendant, la part contributive de ses parents
+
+est prise en considération à raison de 50%. Le cas échéant, la part contributive des
+autres enfants dépendants en formation postobligatoire est augmentée des 50%
+restants.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+9
+
+Art. 23
+
+Budget propre du requérant (art. 21 de la loi)
+a) Principes et calcul de l'allocation
+
+1 Le budget propre du requérant sert à la détermination de ses besoins et de son droit à
+
+une allocation.
+
+2 Il est établi en tenant compte de sa capacité financière et, s'il est marié ou a des
+
+enfants à charge, de la capacité financière de son conjoint et de ses enfants.
+
+3 Les besoins du requérant comprennent ses frais de formation, ses charges normales,
+
+ainsi que, le cas échéant, sa participation aux charges normales de ses enfants.
+4 Sont destinées à couvrir les besoins du requérant :
+
+a.
+
+son revenu déterminant au sens de l'article 22, alinéa 1, de la loi[A] ;
+
+b.
+
+les ressources qui lui sont destinées, y compris celles qui ne lui sont pas versées
+directement, telles que les allocations familiales, les contributions d'entretien et
+les rentes ; ainsi que, le cas, échéant,
+
+c.
+
+l'excédent résultant du calcul de la capacité financière de son conjoint, au sens
+de l'article 27, alinéa 2 ; et
+
+d.
+
+la part contributive de ses parents au sens de l'article 22.
+
+5 Si la somme des montants mentionnés à l'alinéa précédent ne permet pas de couvrir
+
+les besoins du requérant, une allocation à hauteur de ce différentiel lui est octroyée.
+
+6 Est prise en considération pour déterminer la répartition de l'allocation du requérant
+
+indépendant entre bourse et prêt, selon le barème défini en annexe, la fortune imposable
+de ses parents, au sens de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[G]
+.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+[G] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 24
+
+b) Détermination des charges du requérant
+
+1 Les charges normales de base du requérant dépendant correspondent à une part des
+
+charges normales de base totales de ses parents calculée conformément à l'article 21,
+alinéa 1.
+2 Si le requérant dépendant peut prétendre à la prise en considération d'un logement
+
+propre, s'il est partiellement indépendant ou indépendant, ses charges normales de base
+sont déterminées indépendamment de celles de ses parents.
+
+10
+
+3 Dans les cas visés à l'alinéa précédent, si le requérant est marié et, cas échéant, a des
+
+enfants à charge, ses charges normales de base correspondent à une part des charges
+normales de base totales du ménage qu'il compose avec son conjoint et, cas échéant,
+ses enfants. Cette part est déterminée en divisant les charges normales de base totales
+de ce ménage par le nombre de personnes qui le composent.
+4 Les enfants à charge du requérant séparé ou divorcé sont pris en compte dans le
+
+ménage pour le calcul des charges normales de base totales au sens de l'alinéa
+précédent, si le requérant en a la garde, respectivement, s'ils sont majeurs, s'ils résident
+chez le requérant.
+5 Aux charges normales de base du requérant s'ajoutent les charges normales
+
+complémentaires et la charge fiscale au sens de l'article 34.
+
+Art. 25
+
+c) Détermination des charges du conjoint et des enfants
+
+1 Les charges normales de base du conjoint du requérant et, le cas échéant, de leurs
+
+enfants à charge sont déterminées en tenant compte du ménage qu'ils composent avec
+le requérant selon les modalités définies à l'article 24, alinéas 3 et 4.
+2 Si le requérant est dépendant, la part des charges normales de base de son conjoint
+
+correspond aux charges normales de base totales de leur ménage, moins la part du
+requérant établie conformément à l'article 24, alinéa 1.
+3 Aux charges normales de base du conjoint et des enfants s'ajoutent les charges
+
+normales complémentaires et la charge fiscale au sens de l'article 34.
+
+Art. 26
+
+d) Répartition des revenus et charges des enfants
+
+1 Les revenus et les charges normales des enfants à charge du requérant sont ajoutés à
+
+ses propres revenus et charges dans la proportion suivante :
+a.
+
+pour moitié, si le requérant est marié ou s'il est séparé ou divorcé et exerce une
+garde partagée ;
+
+b.
+
+en totalité, si le requérant est séparé ou divorcé et exerce seul la garde.
+
+2 Si le requérant séparé ou divorcé exerce une garde partagée, un supplément forfaitaire
+
+pour le logement lui est alloué.
+
+3 Il n'est toutefois pas tenu compte des revenus et charges des enfants à charge du
+
+requérant qui sont également en formation postobligatoire et remplissent les conditions
+d'octroi d'une aide au sens des articles 8 et 10 à 20 de la loi[A] .
+4 Les revenus et les charges normales des enfants sont prises en compte de la
+
+même manière dans le calcul de la capacité financière du conjoint du requérant.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+11
+
+Art. 27
+
+e) Capacité financière du conjoint
+
+1 Dans le calcul de la capacité financière du conjoint, figurent ses charges normales
+
+déterminées en application de l'article 25 et sa participation aux charges normales des
+enfants établie conformément à l'article 26.
+2 Lorsque le conjoint poursuit une formation reconnue au sens de la loi[G] , ses frais de
+
+formation sont également pris en considération.
+
+3 Si le revenu déterminant du conjoint lui permet de couvrir les charges et, le cas
+
+échéant, les frais mentionnées aux alinéas précédents, l'éventuel excédent est intégré
+au budget du requérant.
+[G] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 28
+
+Revenu déterminant (art. 22 de la loi)
+
+1 Par prestations financières accordées par un tiers ou une institution publique ou
+
+privée, il faut notamment entendre les prestations complémentaires AVS/AI et les
+bourses émanant d'organismes privés ou publics dans la mesure où elles sont
+destinées à couvrir les mêmes buts que ceux poursuivis par la loi.
+
+2 L'office procède à l'actualisation du revenu déterminant des personnes concernées
+
+conformément à l'article 8, alinéa 2, de la loi du 9 novembre 2010 sur l'harmonisation et
+la coordination de l'octroi des prestations sociales et d'aide à la formation et au
+logement cantonales vaudoises (LHPS)[H] , lorsque l'écart entre la situation financière
+réelle et celle se fondant sur la dernière décision de taxation disponible, voire la dernière
+actualisation, est de 20% au moins.
+[H] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des
+
+prestations sociales et d'aide à la formation et au logement cantonales vaudoises
+(BLV 850.03)
+
+Art. 29
+
+Contribution d'entretien des parents (art. 24 de la loi)
+
+1 Lorsque la contribution d'entretien ne correspond pas à la situation financière effective
+
+du ou des parents, l'office procède à la détermination de leur part contributive
+conformément aux articles 20 à 22.
+
+2 Lorsqu'une nouvelle décision modifie le montant de la contribution d'entretien après le
+
+début de la formation, cette dernière est prise en compte à partir du moment où elle
+entre en vigueur. Dans ce cas, le droit à l'allocation est calculé au pro rata des mois de
+formation encore à effectuer.
+
+3 Si la contribution d'entretien est fixée de manière globale pour l'entretien de la famille
+
+ou de tous les enfants, la part retenue en faveur de l'entretien du requérant correspond
+au montant total de la contribution divisé par le nombre de personnes susceptibles d'en
+bénéficier.
+
+12
+
+Art. 30
+
+Refus des parents de contribuer à l'entretien (art. 25 de la loi)
+
+1 En cas de refus des parents de contribuer, l'office s'enquiert des raisons de leur
+
+position et les rend attentifs aux conséquences de leur refus.
+2 La mise en place d'une médiation est proposée.
+
+Art. 31
+
+Médiation (art. 26 de la loi)
+
+1 L'office indique la liste des organes neutres de médiation reconnus aux parents et au
+
+requérant qui acceptent d'entreprendre une procédure de médiation.
+
+2 Un délai d'un mois leur est imparti pour saisir l'organe choisi et de deux mois pour
+
+informer l'office des suites qu'ils entendent donner à la démarche entreprise.
+3 La médiation n'a pas d'effet suspensif sur le droit à l'allocation.
+
+Art. 32
+
+Subrogation (art. 27 de la loi)
+
+1 Les parents du requérant sont considérés vivre dans l'aisance, au sens de
+
+l'article 328 du Code civil[I] , lorsque leurs revenus dépassent les valeurs seuils des
+normes édictées par la Conférence suisse des institutions d'action sociale (CSIAS).
+[I] Code civil suisse du 10.12.1907 (RS 210)
+
+Art. 33
+
+Indépendance financière (art. 28 de la loi)
+
+1 Le requérant qui se prévaut de son indépendance financière doit apporter la preuve
+
+qu'il remplit les conditions cumulatives de l'article 28, alinéa 1, de la loi[A] .
+
+2 La condition de l'âge est acquise le premier jour du mois qui suit la majorité,
+
+respectivement qui suit le 25ème anniversaire.
+
+3 Est réputé avoir exercé une activité lucrative garantissant l'indépendance financière, le
+
+requérant qui, durant la période déterminante, a réalisé un revenu global équivalent à
+ses charges normales de base.
+4 Lorsque le requérant ne dispose pas d'une première formation donnant accès à un
+
+métier, quatre années consécutives durant lesquelles il a exercé une activité lucrative
+garantissant l'indépendance financière, au sens de l'alinéa 3, valent première formation.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Art. 34
+
+Composition des charges normales (art. 29 de la loi)
+
+1 Les charges normales fixées par le barème annexé sont composées des charges
+
+normales de base, auxquelles s'ajoutent les charges normales complémentaires et la
+charge fiscale.
+13
+
+2 Les charges normales de base comprennent notamment le logement, l'entretien et
+
+l'intégration sociale. Elles sont établies selon un forfait tenant compte du domicile pris
+en considération.
+3 Les charges normales complémentaires comprennent notamment l'assurance-
+
+maladie, les frais médicaux et dentaires, ainsi que les autres frais. Elles sont établies de
+manière forfaitaire selon la composition de la famille.
+4 La charge fiscale est prise en considération pour les personnes fiscalement
+
+imposables. Elle est établie de manière forfaitaire selon un taux déterminé par le revenu
+fiscal net au sens de la LI[G] et la composition de la famille. Il est tenu compte des
+enfants dans la détermination de ce taux s'ils sont dépendants et à charge des parents
+au sens du droit fiscal.
+[G] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+Art. 35
+
+Frais de formation reconnus (art. 30 de la loi)
+a) Généralités
+
+1 Les frais de formation reconnus sont déterminés par des forfaits fixés dans le
+
+barème annexé.
+
+2 Les frais de transport et de repas sont reconnus au titre de frais de formation dans la
+
+mesure où ils ne sont pas couverts par les frais d'acquisition du revenu pris en compte
+dans le revenu déterminant du requérant.
+
+Art. 36
+
+b) Frais d'études
+
+1 Les forfaits pour les frais d'études comprennent :
+
+a.
+
+les taxes d'immatriculation, d'inscription et d'examens ;
+
+b.
+
+le matériel, tels que l'achat ou la location d'outils, d'instruments ou d'appareils de
+toute nature, y compris les ordinateurs, les manuels, ainsi que les vêtements ;
+
+c.
+
+les frais particuliers tels que ceux liés aux cours facultatifs, ou aux voyages
+d'étude.
+
+2 Ils sont déterminés dans le barème annexé selon les degrés et secteurs de formation.
+
+Les forfaits sont adaptés en cas de prolongation de la formation, au sens de
+l'article 17 de la loi[A] , et de formation à temps partiel.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+14
+
+Art. 37
+
+c) Frais de transport
+
+1 Les frais de transport doivent être justifiés par la distance entre le lieu principal de
+
+formation et le domicile du requérant ou son lieu de résidence, en cas de logement
+séparé ou de logement propre.
+2 Les frais de transport sont déterminés sur la base de forfaits en fonction de la
+
+distance et correspondent au maximum au prix d'un abonnement annuel en transport
+public.
+
+Art. 38
+
+d) Frais de repas
+
+1 Un complément aux frais de repas est pris en compte si la distance ou l'horaire des
+
+cours ne permet pas au requérant de regagner, pour le repas de midi, son domicile ou,
+en cas de logement propre, son lieu de résidence.
+2 La condition posée à l'alinéa précédent est réputée réalisée lorsque le requérant ne
+
+dispose pas d'au moins 30 minutes pour prendre le repas de midi à domicile, hors du
+temps de déplacement.
+3 Le forfait pour le complément aux frais de repas couvre jusqu'à 5 jours au maximum
+
+durant 38 semaines pour les formations en école et durant 44 semaines pour les
+formations duales.
+
+Art. 39
+
+e) Frais de logement séparé et pension
+
+1 Les frais d'un logement séparé et de pension sont pris en compte, si :
+
+a.
+
+la distance entre le domicile des parents du requérant dépendant et son lieu
+principal de formation excède une durée d'une heure trente par trajet simple
+course, et que
+
+b.
+
+la prise d'un logement séparé est propre à faire diminuer sensiblement la durée
+du trajet ; ou si
+
+c.
+
+les horaires de la formation l'exigent.
+
+2 La durée est déterminée par l'horaire des transports publics entre l'heure de départ du
+
+domicile et l'heure d'arrivée sur le lieu de formation.
+
+3 Les frais d'un logement séparé peuvent exceptionnellement être pris en compte pour
+
+un requérant indépendant ou pour un requérant dépendant pouvant prétendre à la prise
+en considération d'un logement propre, lorsque cela se justifie par sa situation familiale.
+4 Les frais effectifs de logement sont pris en considération jusqu'au maximum du forfait
+
+fixé dans le barème pour l'ensemble de l'année de formation et pour autant que le
+requérant puisse justifier d'un logement séparé.
+
+15
+
+5 Les frais de pension sont comptés, selon le forfait fixé dans le barème annexé,
+
+durant 10 mois pour les formations en école et durant 11 mois pour les formations
+duales. Le forfait correspond à un complément par rapport à la part couvrant les repas
+déjà incluse dans les charges normales de base.
+6 Lorsque des frais de pension sont octroyés, le requérant ne peut prétendre en sus à
+
+l'allocation de frais de repas au sens de l'article 38.
+
+Art. 40
+
+Formation la moins coûteuse (art. 30 de la loi)
+
+1 Pour déterminer la formation la moins coûteuse, les frais de formation sont comparés
+
+globalement en tenant compte de la durée de la formation.
+
+2 Par formation équivalente, au sens de la loi[A] , il faut entendre celle qui permet
+
+d'obtenir un titre de même niveau dans le domaine de formation visé ou dans un
+domaine connexe. Des différences dans le programme de cours, la forme ou la structure
+de la formation ou encore la langue de l'enseignement ne sont notamment pas
+déterminantes.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Art. 41
+
+Formation à temps partiel (art. 31 de la loi)
+
+1 Pour les formations à temps partiel admises en vertu de l'article 31, alinéa 1, de la loi[A]
+
+, les charges normales de base du requérant et, cas échéant, la part de celles de ses
+enfants sont prises en compte proportionnellement au taux de formation. Ses charges
+normales complémentaires, ainsi que ses frais de formation sont pris en compte en
+totalité. L'article 36, alinéa 2, est réservé.
+2 Lorsque le requérant, pour des raisons sociales, familiales ou de santé, choisit une
+
+formation réglementée à temps partiel, l'article 31, alinéa 2, de la loi s'applique.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Section IV
+Art. 42
+
+Remboursement
+Modalités de remboursement du prêt (art. 34 de la loi)
+
+1 Le remboursement du prêt fait l'objet d'un plan de paiement.
+2 En règle générale, le prêt est remboursé annuellement à raison de 1/5 de son montant
+
+dans le délai de 5 ans fixé à l'article 34, alinéa 1, de la loi[A] .
+
+3 Exceptionnellement, l'échéance et les mensualités peuvent être adaptées en fonction
+
+de la situation financière du bénéficiaire et sur demande motivée de ce dernier. En règle
+générale, les mensualités ne peuvent être inférieures à CHF 100.-.
+
+16
+
+4 Un intérêt de 5% l'an est perçu au-delà du délai de 5 ans.
+5 Dans tous les cas, le prêt est remboursé dans un délai maximal de 10 ans dès la fin ou
+
+l'interruption de la formation pour laquelle il a été octroyé.
+
+6 En cas de non-respect du plan de paiement, l'entier de la créance devient exigible.
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Art. 43
+
+Renonciation au remboursement du prêt (art. 34 de la loi)
+
+1 Il peut être renoncé en tout ou en partie au remboursement du prêt, notamment si :
+
+a.
+
+le requérant se trouve dans une situation d'insolvabilité durable indépendante de
+sa volonté ;
+
+b.
+
+le remboursement plongerait durablement le requérant dans une situation
+financière précaire ;
+
+c.
+
+les frais à engager pour le recouvrement de la créance sont disproportionnés par
+rapport au montant de celle-ci.
+
+2 Le requérant qui entend demander la renonciation au remboursement, au sens de
+
+l'alinéa premier, lettres a) et b), doit adresser à l'office une demande dûment motivée.
+3 Il est procédé à une éventuelle renonciation, une fois seulement la première échéance
+
+devenue exigible et non de manière anticipée.
+
+4 Sont compétents pour procéder à cette renonciation :
+
+a.
+
+l'office jusqu'à 15'000.- ;
+
+b.
+
+le service jusqu'à 25'000.- ;
+
+c.
+
+le département au-delà.
+
+Art. 44
+
+Remboursement des frais de formation (art. 33 de la loi)
+
+1 Les modalités de remboursement du prêt et les conditions de renonciation au
+
+remboursement s'appliquent également au remboursement des frais de formation prévu
+aux articles 19, alinéa 3, 20, alinéa 2, et 33, alinéa 3, de la loi[A] .
+2 En cas de changement de formation ou de reprise d'une formation après abandon, le
+
+remboursement est exigé à l'issue de la nouvelle formation achevée ou interrompue.
+
+3 Est considérée comme raison impérieuse d'un abandon, toute cause indépendante de
+
+la volonté du requérant s'il est établi qu'elle rend impossible la reprise d'une formation
+dans un délai de 2 ans à compter de l'interruption de la formation pour laquelle une
+bourse a été octroyée.
+
+17
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Chapitre III
+
+Procédure et organisation
+
+Section I
+
+Procédure
+
+Art. 45
+
+Formalités du dépôt de la demande (art. 39 et 41 de la loi)
+
+1 Le requérant adresse à l'office sa demande au moyen du formulaire prévu à cet effet,
+
+accompagné des pièces utiles à la détermination de son droit à une allocation selon la
+liste établie par l'office, avant le début de l'année de formation pour laquelle l'aide est
+demandée.
+2 Elle doit être renouvelée pour chaque année de formation.
+3 Si la demande n'est pas dûment signée, un délai est imparti au requérant pour corriger
+
+ce vice de forme. Si le requérant ne s'exécute pas, la demande est réputée nulle.
+
+Art. 46
+
+Traitement de la demande (art. 39 de la loi)
+
+1 Après réception de la demande, l'office constitue un dossier et procède à la
+
+détermination du droit à l'allocation.
+
+2 Il examine la recevabilité de la demande et vérifie au besoin l'exactitude des données
+
+et pièces transmises.
+
+3 L'office entend le requérant et ses parents, s'ils en font la demande.
+4 Lorsque l'office dispose d'un droit d'accès direct aux données, au sens de l'article 45,
+
+alinéa 3, de la loi[A] , il s'assure lui-même de l'inscription ou l'immatriculation régulière du
+requérant auprès de l'établissement de formation concerné, ainsi que de l'existence d'un
+contrat d'apprentissage dûment approuvé par l'autorité compétente.
+5 Exceptionnellement, l'office peut renoncer à la recherche d'informations, si leur
+
+obtention requiert la mise en œuvre d'un dispositif manifestement disproportionné.
+Dans ce cas, il se prononce en l'état du dossier.
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Art. 47
+
+Effets de la demande (art. 40 et 41 de la loi)
+
+1 Le droit à l'allocation prend naissance à la date du dépôt de la demande, mais au plus
+
+tôt au début de l'année de formation considérée.
+
+18
+
+2 Si la demande est incomplète, l'office exige du requérant la production des pièces
+
+manquantes ou complémentaires nécessaires.
+
+3 Si, par sa faute, le requérant ne s'exécute pas dans le délai imparti, l'office peut réduire
+
+l'allocation au pro rata des mois de formation encore à effectuer ou rendre une décision
+de refus d'aide.
+
+Art. 48
+
+Versement des allocations (art. 40 de la loi)
+
+1 Les bourses sont versées selon les modalités arrêtées par l'office, soit en principe en
+
+deux fois, sauf circonstances particulières justifiant des versements mensuels.
+
+2 Lorsque l'attestation de formation ne peut être obtenue directement par l'office, sa
+
+réception conditionne le versement de l'allocation.
+
+3 Lorsque le requérant est mineur, l'allocation est en principe versée à son représentant
+
+légal.
+
+Art. 49
+
+Caducité (art. 40 de la loi)
+
+1 Les allocations qui, par manquement fautif du requérant, ne peuvent être versées
+
+pendant l'année de formation pour laquelle elles ont été octroyées deviennent
+caduques.
+
+2 Il y a manquement fautif notamment lorsque le requérant fournit, après le terme de
+
+l'année de formation, un document en sa possession ou des pièces et informations dont
+il avait la maîtrise.
+
+Art. 50
+
+Réexamen (art. 41 de la loi)
+
+1 Est notamment considéré comme changement sensible dans la situation personnelle
+
+ou financière du requérant et de sa famille dont la déclaration est obligatoire :
+a.
+
+toute circonstance qui provoque l'interruption ou la cessation de la formation
+pour laquelle l'aide a été octroyée ;
+
+b.
+
+toute augmentation ou diminution de plus de 20% du revenu déterminant ou des
+charges normales ;
+
+c.
+
+tout changement personnel ou familial concernant notamment l'état civil ou le
+domicile.
+
+2 L'augmentation de l'allocation prend effet rétroactivement au mois de la survenance
+
+des faits, si le changement est annoncé dans les 30 jours. A défaut, elle prend effet dès
+le mois de l'annonce du changement.
+3 La diminution de l'allocation prend effet rétroactivement au mois de la survenance des
+
+faits.
+
+19
+
+4 En cas de changement de situation en cours d'année de formation, mais avant qu'une
+
+décision ne soit rendue, la modification prend effet dès le mois de la survenance.
+
+5 Le cas du bénéficiaire qui omet de déclarer un fait nouveau justifiant la diminution de
+
+l'allocation est assimilé à celui du requérant qui a obtenu une aide sur la base
+d'indications inexactes, au sens de l'article 35, alinéa 1, de la loi[A] .
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Section II
+Art. 51
+
+Protection des données
+Traitement et communication des données (art. 44 et 45 de la loi)
+
+1 Les données supplémentaires que l'office est habilité à collecter sont notamment :
+
+a.
+
+toutes les données financières des membres de l'unité économique de référence
+(UER) non domiciliés dans le canton et qui ne figurent pas dans la base
+centralisée de données sociales ;
+
+b.
+
+les données nécessaires à la détermination des frais de formation ;
+
+c.
+
+les données nécessaires à la détermination du parcours de formation ;
+
+d.
+
+les données liées à la composition de la famille ;
+
+e.
+
+les données nécessaires à la détermination des situations spéciales, notamment
+celles de la compétence du bureau de la commission.
+
+2 L'office peut, au besoin, s'adresser à tous les membres de l'UER, à l'établissement de
+
+formation concerné, ainsi qu'à toutes autres personnes, autorités publiques ou
+institutions susceptibles d'apporter un élément déterminant.
+
+3 L'information concernant la collecte de données a généralement lieu une seule fois au
+
+moment de la première collecte de données, mais au plus tard avant qu'une décision ne
+soit rendue. Elle est donnée à tous les membres de l'UER dont les données sont
+collectées. Les membres de l'UER ayant signé la demande de bourse sont réputés avoir
+été informés par ce biais.
+4 Les établissements de formation avisant directement l'office de l'inscription, de
+
+l'immatriculation des requérants ou des interruptions de formation peuvent être
+informés de l'existence d'une décision d'octroi.
+
+5 Seules des données anonymisées peuvent être transmises aux autres cantons et à la
+
+Confédération dans le cadre de l'entraide administrative ou à des fins statistiques, à
+moins que, sur demande expresse et motivée, des données nominatives soient
+nécessaires pour un cas particulier, notamment en application de l'article 9, alinéa 2, de
+la loi[A] . Les règles sur le secret de fonction et la protection des données sont réservées.
+
+20
+
+[A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle
+
+(BLV 416.11)
+
+Section III
+Art. 52
+
+Commission cantonale des bourses d'études
+Composition de la commission (art. 46 de la loi)
+
+1 La commission est composée de quinze à dix-sept membres, dont :
+
+a.
+
+un représentant de chacun des départements en charge de la formation, de
+l'économie et de l'action sociale ;
+
+b.
+
+un représentant des communes ;
+
+c.
+
+un représentant des étudiants de l'Université de Lausanne ;
+
+d.
+
+un représentant des étudiants de l'Ecole polytechnique fédérale de Lausanne ;
+
+e.
+
+un représentant des étudiants d'une haute école spécialisée vaudoise, au sens
+de l'article 1 de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type
+HES (LHEV)[J] ;
+
+f.
+
+un représentant des étudiants d'un établissement cantonal d'enseignement
+professionnel supérieur ;
+
+g.
+
+un représentant des apprentis ou élèves d'un établissement vaudois de
+formation professionnelle ;
+
+h.
+
+six à huit personnes que leur activité professionnelle ou leur autorité reconnue
+rendent aptes à conseiller l'Etat dans sa politique d'aide aux études et à la
+formation professionnelle, parmi lesquelles le Conseil d'Etat choisit le président.
+
+2 Le chef de l'office assiste aux séances avec voix consultative. Les chefs du
+
+département et du service sont invités permanents.
+
+3 Le Conseil d'Etat, après consultation des départements et des milieux concernés,
+
+nomme les membres de la commission pour la durée d'une législature. Leur mandat est
+renouvelable.
+4 Il délègue au département en charge de la formation la nomination des représentants
+
+des étudiants et apprentis mentionnés sous lettres c) à g), en raison du taux de rotation
+élevé lié à leur statut.
+[J] Loi du 11.06.2013 sur les hautes écoles vaudoises de type HES (BLV 419.01)
+
+Art. 53
+
+Fonctionnement de la commission (art. 46 de la loi)
+
+1 La commission est convoquée par son président chaque fois que des objets de sa
+
+compétence l'exigent, mais au minimum une fois par an pour l'examen du rapport
+annuel de l'office.
+
+21
+
+2 Elle se prononce à la majorité simple des membres présents. En cas d'égalité, la voix
+
+du président est prépondérante.
+
+3 Si les circonstances l'exigent, les membres de la commission peuvent faire part de leur
+
+détermination par correspondance.
+
+Art. 54
+
+Composition du bureau (art. 48 de la loi)
+
+1 Le bureau est composé de trois membres. Il comprend le président, ainsi que deux
+
+autres membres de la commission représentant respectivement le secteur des études
+universitaires et celui de la formation professionnelle.
+2 Le chef de l'office assiste aux séances avec voix consultative.
+3 S'il l'estime nécessaire, le bureau peut faire appel à des membres de la commission et
+
+à des experts extérieurs.
+
+4 Le droit de saisine du bureau appartient au chef de l'office.
+
+Art. 55
+
+Fonctionnement du bureau (art. 48 de la loi)
+
+1 Le bureau est convoqué en règle générale chaque fois que des objets de sa
+
+compétence l'exigent.
+
+2 Il ne peut valablement préaviser que lorsque tous ses membres ont statué.
+3 Si les circonstances l'exigent, le bureau peut statuer par voie de circulation. Il peut en
+
+outre rendre des décisions de principe avec délégation de compétence au chef de
+l'office pour application.
+4 Il se prononce à la majorité simple. En cas d'égalité, la voix du président est
+
+prépondérante.
+
+Chapitre IV
+Art. 56
+
+Dispositions finales
+
+Abrogation (art. 49 de la loi)
+
+1 Le règlement d'application du 21 février 1975 de la loi du 11 septembre 1973 sur l'aide
+
+aux études et à la formation professionnelle (RLAEF) est abrogé.
+
+Art. 57
+
+Entrée en vigueur (art. 51 de la loi)
+
+1 Le Département de la formation, de la jeunesse et de la culture est chargé de
+
+l'exécution du présent règlement qui entre en vigueur le 1er avril 2016.
+
+Annexes
+1. Barèmes
+
+22
+
+Barèmes
+
+Annexe au Règlement d’application de la loi sur l’aide aux études et à la formation
+professionnelle (RLAEF)
+
+1
+
+Charges normales (34 RLAEF)
+
+1.1
+
+Charges normales de base
+
+1.1.1 Charges normales de base totales des parents du requérant et du requérant
+Les charges normales de base totales des parents du requérant (art. 21 al. 1 et 2 RLAEF), ainsi que celles du
+requérant dépendant (art. 24 al. 1 RLAEF) sont établies sur la base des normes suivantes :
+
+Zone 2
+Composition Nb
+de la cellule personnes
+
+1A
+1A+1E
+1A+2E
+1A+3E
+1A+4E
+1A+5E
+1A+6E
+1A+7E
+1A+8E
+1A+9E
+2A
+2A+1E
+2A+2E
+2A+3E
+2A+4E
+2A+5E
+2A+6E
+2A+7E
+2A+8E
+2A+9E
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+
+Zone 3
+
+Nyon-Rolle
+
+Est-Lausannois, Morges-Aubonne,
+Prilly-Echallens, Lausanne, Ouestlausannois, Orbe-Cossonay-La Vallée,
+Riviera, Yverdon-Grandson
+
+Aigle-Bex, Pays
+d’Enhaut, Broye
+
+2'000
+3'200
+3'600
+4'500
+5'000
+5'500
+5'900
+6'350
+6'800
+7'250
+2'800
+3'800
+4'200
+5'000
+5'500
+5'700
+6'200
+6'650
+7'100
+7'550
+
+1'960
+3'200
+3'600
+4'400
+4'900
+5'400
+5'800
+6'250
+6'700
+7'150
+2'700
+3'700
+4'200
+4'900
+5'400
+5'600
+6'100
+6'550
+7'000
+7'450
+
+1'850
+3'000
+3'400
+4'200
+4'700
+5'100
+5'600
+6'050
+6'500
+6'950
+2'600
+3'600
+4'000
+4'700
+5'100
+5'400
+5'800
+6'250
+6'700
+7'150
+
+Zone 1
+
+Au-delà, un montant forfaitaire de CHF 250.- par mois et par personne supplémentaire est ajouté.
+Ces normes servent également de base au calcul des charges normales de base du requérant qui a son
+propre ménage avec enfants (art. 24 al. 3 RLAEF), ainsi qu’au conjoint du requérant et à leurs enfants (art.
+25 RLAEF).
+Le supplément forfaitaire pour le logement accordé au requérant séparé ou divorcé pour son enfant dont il a
+la garde partagée (art. 26 al. 2 RLAEF) s’élève à 250.-.
+
+1
+
+1.1.2 Charges normales de base totales du requérant dans son logement propre
+Lorsque le requérant est dépendant et peut prétendre à la prise en considération d’un logement propre,
+lorsqu’il est partiellement indépendant ou indépendant (art. 24 al. 2 RLAEF), ses charges normales de base
+sont établies comme suit :
+Composition cellule du requérant
+
+Zone 1
+
+Zone 2
+
+Zone 3
+
+Requérant vivant seul
+
+1'790.-
+
+1'760.-
+
+1'680.-
+
+Requérant et son conjoint
+
+2'510.-
+
+2'465.-
+
+2'350.-
+
+Ces normes servent également de base au calcul des charges normales de base du conjoint du requérant
+dépendant sans logement propre (art. 25 al. 2 RLAEF).
+Lorsque le domicile déterminant des parents ou le lieu de formation du requérant se trouve hors du Canton
+de Vaud, en Suisse, le forfait applicable est celui de la zone 2.
+Lorsque celui-ci se trouve à l’étranger, ce forfait est pondéré selon le pourvoir d’achat du pays considéré,
+conformément aux taux définis à l’article 8 de l’ordonnance du 31 octobre 2007 sur les allocations
+familiales (OAFam), à savoir :
+a) à 100% du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à plus des
+deux tiers du pouvoir d’achat en Suisse ;
+b) à deux tiers du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à plus
+d’un tiers du pouvoir d’achat en Suisse ;
+c) à un tiers du montant du forfait, lorsque le pouvoir d’achat du pays considéré s’élève à un tiers ou
+moins du pouvoir d’achat en Suisse.
+
+1.2
+
+Charges normales complémentaires (art. 34 al. 3RLAEF)
+
+Les charges normales complémentaires sont allouées au titre de complément aux charges normales de base,
+telles que déterminées au point 1.1 ci-dessus, selon les valeurs suivantes :
+annuel
+
+<18 ans
+
+18-25 ans
+
+>25 ans
+
+1’100
+
+3’500
+
+3’850
+
+Un seul forfait s’applique à l’année de formation considérée et il se détermine en fonction de l’âge au
+31 décembre de ladite année.
+
+1.3
+
+Charge fiscale (art. 34 al. 4 RLAEF)
+
+Lorsque le revenu est imposé en Suisse, un montant forfaitaire est ajouté aux charges normales de base,
+telles que déterminées au point 1.1 ci-dessus, défini selon les pourcentages suivants :
+Composition
+cellule/
+Revenu
+imposable
+
+1A
+
+2A
+
+2A+
+1E
+
+2A+
+2E
+
+2A+
+3E
+
+2A+
+4E
+
+2A+
+5E+
+
+1A+
+1E
+
+1A+
+2E
+
+1A+
+3E
+
+1A+
+4E
+
+1A+
+5E+
+
+> 10'000
+
+5.0
+
+3.5
+
+2.9
+
+2.5
+
+2.3
+
+2.2
+
+2.0
+
+3.5
+
+2.9
+
+2.5
+
+2.3
+
+2.1
+
+>20'000
+
+7.5
+
+5.3
+
+4.6
+
+4.1
+
+3.7
+
+3.4
+
+3.0
+
+5.3
+
+4.6
+
+4.1
+
+3.7
+
+3.4
+
+> 30'000
+
+9.0
+
+6.8
+
+5.8
+
+5.2
+
+4.7
+
+4.3
+
+4.0
+
+6.7
+
+5.8
+
+5.2
+
+4.7
+
+4.3
+
+> 40'000
+
+10.0
+
+7.8
+
+7.0
+
+6.3
+
+5.6
+
+5.2
+
+4.8
+
+8.0
+
+7.0
+
+6.2
+
+5.6
+
+5.2
+
+> 50'000
+
+10.7
+
+8.7
+
+7.8
+
+7.1
+
+6.4
+
+5.8
+
+5.4
+
+8.8
+
+7.8
+
+7.1
+
+6.4
+
+5.9
+
+> 60'000
+
+11.3
+
+9.3
+
+8.5
+
+7.7
+
+7.2
+
+6.6
+
+6.1
+
+9.3
+
+8.5
+
+7.7
+
+7.1
+
+6.6
+
+> 70'000
+
+12.0
+
+9.8
+
+9.0
+
+8.3
+
+7.7
+
+7.2
+
+6.7
+
+9.8
+
+9.0
+
+8.3
+
+7.7
+
+7.2
+
+> 80'000
+
+12.6
+
+10.3
+
+9.4
+
+8.8
+
+8.2
+
+7.7
+
+7.3
+
+10.3
+
+9.5
+
+8.8
+
+8.1
+
+7.7
+
+> 90'000
+
+13.2
+
+10.7
+
+9.8
+
+9.2
+
+8.7
+
+8.1
+
+7.6
+
+10.7
+
+9.8
+
+9.2
+
+8.6
+
+8.1
+
+> 100'000
+
+13.7
+
+11.1
+
+10.2
+
+9.5
+
+9.0
+
+8.5
+
+8.0
+
+11.0
+
+10.2
+
+9.5
+
+9.0
+
+8.5
+
+0
+
+2
+
+> 110'000
+
+14.2
+
+11.5
+
+10.5
+
+9.8
+
+9.3
+
+8.9
+
+8.4
+
+11.5
+
+10.5
+
+9.8
+
+9.3
+
+8.9
+
+> 120'000
+
+14.6
+
+11.8
+
+10.8
+
+10.2
+
+9.6
+
+9.2
+
+8.8
+
+11.8
+
+10.8
+
+10.2
+
+9.6
+
+9.2
+
+> 130'000
+
+15.0
+
+12.2
+
+11.2
+
+10.5
+
+9.8
+
+9.4
+
+9.0
+
+12.1
+
+11.1
+
+10.5
+
+9.8
+
+9.4
+
+> 140'000
+
+15.4
+
+12.5
+
+11.4
+
+10.7
+
+10.1
+
+9.6
+
+9.3
+
+12.5
+
+11.4
+
+10.7
+
+10.1
+
+9.6
+
+> 150'000
+
+15.7
+
+12.8
+
+11.7
+
+10.9
+
+10.4
+
+9.9
+
+9.5
+
+12.8
+
+11.7
+
+10.9
+
+10.4
+
+9.9
+
+2
+
+Frais de formation (art. 35 à 41 RLAEF)
+
+2.1
+
+Frais d’études (art. 36 RLAEF)
+
+Les frais d’études pris en compte sont établis comme suit :
+
+Niveau
+
+Catégorie
+
+Secondaire II
+
+Passerelles et
+transitions
+Gymnases
+Apprentissages
+Formation en école
+Maturité post CFC
+Ecole supérieure
+Haute école
+Université
+
+Tertiaire B
+Tertiaire A
+
+Forfait annuel
+Plein temps
+300
+
+Forfait annuel
+Temps partiel ou
+redoublement
+-
+
+1'500
+600
+1'500
+600
+2'500
+2'500
+2'500
+
+1’100
+300
+800
+2’000
+1’800
+1’800
+
+Les forfaits ci-dessus sont également applicables aux formations poursuivies hors du Canton de Vaud, en
+Suisse ou à l’étranger, selon les niveaux et catégories correspondants.
+
+2.2
+
+Frais de transport (art. 37 RLAEF)
+
+Les frais de transport pour une formation poursuivie dans le Canton de Vaud sont pris en compte comme
+suit :
+
+Nombre de zones
+1 -2
+3
+4
+5
+6
+7
+8
+9
+10 et +
+AG
+
+< 25ans
+400.600.800.900.1'100.1'200.1'250.1'300.1'400.2'400.-
+
+≥ 25 ans
+600.1'000.1'300.1'500.1'700.1'900.2'000.2'100.2'300.3'300.-
+
+Lorsque la formation est poursuivie hors des zones ou hors du canton, en Suisse ou à l’étranger, les frais de
+transport reconnus sont pris en considération jusqu’à concurrence des forfaits ci-dessus.
+
+2.3
+
+Frais de repas (art. 38 RLAEF)
+
+Un complément aux frais de repas de CHF 7.- par repas est accordé, soit au maximum CHF 1'330.- par an
+pour les formations en école et CHF 1'540.- par an pour les formations duales.
+
+3
+
+2.4
+
+Frais de logement séparé et pension (art. 39 RLAEF)
+
+Les frais d’un logement séparé sont pris en considération jusqu’à un montant maximal de CHF 500.- par
+mois durant l’année de formation.
+Les frais de pension alloués en sus s’élèvent à CHF 280.- par mois de formation, soit au maximum à CHF
+2'800.- pour les formations en école et CHF 3'080.- pour les formations duales.
+
+3
+
+Indépendance financière
+
+3.1
+
+Activité lucrative suffisante (art. 33 RLAEF)
+
+Pour se prévaloir de son indépendance financière, le requérant doit pouvoir justifier d’une activité lucrative
+régulière et continue durant 24 mois, suffisante pour couvrir ses charges normales de base, telles que
+déterminées au point 1.1.2 ci-dessus.
+Une absence totale de revenu durant certains mois peut exceptionnellement être admise pour le requérant,
+qui a réalisé un revenu global équivalent ou supérieur à ses charges normales de base et démontre avoir
+préservé son indépendance financière en vivant sur ses économies durant cette période.
+L’exercice d’une activité lucrative suffisante doit être attesté par une taxation fiscale, par la production de
+fiches de salaire ou, à défaut, des relevés bancaires.
+
+3.2
+
+Rôle de la fortune des parents des indépendants dans la répartition
+prêt/bourse (art. 23 al. 6 RLAEF)
+
+L’importance de la fortune imposable des parents du requérant indépendant pour la répartition de
+l’allocation entre bourse et prêt est établie comme suit :
+De la fortune retenue, l’office déduira 50% pour le conjoint et divisera le solde par le nombre de personnes
+qui constituent la famille (conjoint et enfants compris). Le résultat obtenu intervient comme suit dans la
+répartition bourse / prêt :
+
+Jusqu’à 99'999.100'000 à 199'999
+200'000 à 299'999
+300'000 à 399'999
+400'000 à 500'000
+au-delà
+
+bourse
+
+prêt (à disposition)
+
+100%
+75%
+50%
+30%
+5%
+-
+
+25%
+50%
+70%
+95%
+sur examen
+
+4
