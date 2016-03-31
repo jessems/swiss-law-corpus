@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2015-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20150904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20150904-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 20132
 Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 4. September 2015)
+(Stand am 1. April 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 a)
@@ -1618,7 +1618,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 4. September 201514
+Geltungsbereich am 1. April 201614
 Vertragsstaaten
 
 Ratifikation
@@ -1632,11 +1632,13 @@ Albanien
 Algerien
 Andorra
 Angola
+Antigua und Barbuda
 Argentinien
 Armenien**
 Aserbaidschan*
 Äthiopien
 Australien*
+Bahamas
 Bahrain
 Bangladesch
 Barbados
@@ -1664,8 +1666,6 @@ Dänemark
 Ecuador
 El Salvador
 Estland*
-Europäische Union*
-Frankreich* **
 
 18. September 2012 B
 14. April
@@ -1677,6 +1677,8 @@ Frankreich* **
 2014
 19. Mai
 2014 B
+7. Januar
+2016
 2. September 2008
 22. September 2010
 28. Januar
@@ -1685,6 +1687,7 @@ Frankreich* **
 2010
 17. Juli
 2008
+28. September 2015
 22. September 2011
 30. November 2007
 27. Februar
@@ -1735,9 +1738,6 @@ Frankreich* **
 14. Dezember 2007
 30. Mai
 2012
-23. Dezember 2010
-18. Februar
-2010
 
 18. Oktober
 2012
@@ -1751,6 +1751,8 @@ Frankreich* **
 2014
 18. Juni
 2014
+6. Februar
+2016
 2. Oktober
 2008
 22. Oktober
@@ -1761,6 +1763,8 @@ Frankreich* **
 2010
 16. August
 2008
+28. Oktober
+2015
 22. Oktober
 2011
 3. Mai
@@ -1813,17 +1817,12 @@ Frankreich* **
 2008
 29. Juni
 2012
-22. Januar
-2011
-20. März
-2010
 
 14
 
 30
 
-AS 2014 1119 3269, 2015 3763. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2014 1119 3269, 2015 3763 und 2016 1145. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.109
 
@@ -1836,6 +1835,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Europäische Union*
+Frankreich* **
 Gabun
 Gambia
 Georgien*
@@ -1867,6 +1868,7 @@ Kenia
 Kiribati
 Kolumbien
 Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
 Kuba
@@ -1878,10 +1880,10 @@ Liberia
 Litauen*
 Luxemburg
 Madagaskar
-Malawi
-Malaysia*
-Malediven
 
+23. Dezember 2010
+18. Februar
+2010
 1. Oktober
 2007
 6. Juli
@@ -1937,6 +1939,7 @@ Malediven
 10. Mai
 2011
 2. September 2014
+30. September 2015 B
 11. Dezember 2008
 15. August
 2007
@@ -1954,13 +1957,11 @@ Malediven
 26. September 2011
 12. Juni
 2015
-27. August
-2009
-19. Juli
-2010
-5. April
-2010
 
+22. Januar
+2011
+20. März
+2010
 3. Mai
 2008
 5. August
@@ -2019,6 +2020,8 @@ Malediven
 2011
 2. Oktober
 2014
+30. Oktober
+2015
 10. Januar
 2009
 3. Mai
@@ -2039,11 +2042,6 @@ Malediven
 2011
 12. Juli
 2015
-26. September 2009
-18. August
-2010
-5. Mai
-2010
 31
 
 0.109
@@ -2057,6 +2055,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Malawi
+Malaysia*
+Malediven
 Mali
 Malta*
 Marokko
@@ -2073,7 +2074,7 @@ Myanmar
 Namibia
 Nauru
 Nepal
-Neuseelanda
+Neuseeland a
 Nicaragua
 Niger
 Nigeria
@@ -2095,14 +2096,17 @@ Rumänien**
 Russland
 Sambia
 San Marino
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden**
 Schweiz**
-Senegal
-Serbien
-Seychellen
-Sierra Leone
 
+27. August
+2009
+19. Juli
+2010
+5. April
+2010
 7. April
 2008
 10. Oktober
@@ -2163,19 +2167,18 @@ Sierra Leone
 2010
 22. Februar
 2008
+5. November 2015 B
 24. Juni
 2008 B
 15. Dezember 2008
 15. April
 2014 B
-7. September 2010
-31. Juli
-2009
-2. Oktober
-2009
-4. Oktober
-2010
 
+26. September 2009
+18. August
+2010
+5. Mai
+2010
 7. Mai
 2008
 9. November 2012
@@ -2250,18 +2253,13 @@ Sierra Leone
 2010
 3. Mai
 2008
+5. Dezember 2015
 24. Juli
 2008
 14. Januar
 2009
 15. Mai
 2014
-7. Oktober
-2010
-30. August
-2009
-1. November 2009
-3. November 2010
 
 32
 
@@ -2276,11 +2274,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Senegal
+Serbien
+Seychellen
+Sierra Leone
 Simbabwe
 Singapur*
 Slowakei* **
 Slowenien
 Spanien**
+Sri Lanka
 St. Vincent und die Grenadinen
 Sudan
 Swasiland
@@ -2306,6 +2309,13 @@ Vereinigtes Königreich*
 Vietnam
 Zypern*
 
+7. September 2010
+31. Juli
+2009
+2. Oktober
+2009
+4. Oktober
+2010
 23. September 2013 B
 18. Juli
 2013
@@ -2314,6 +2324,8 @@ Zypern*
 24. April
 2008
 3. Dezember 2007
+8. Februar
+2016
 29. Oktober
 2010 B
 24. April
@@ -2354,6 +2366,12 @@ Zypern*
 27. Juni
 2011
 
+7. Oktober
+2010
+30. August
+2009
+1. November 2009
+3. November 2010
 23. Oktober
 2013
 17. August
@@ -2364,6 +2382,8 @@ Zypern*
 2008
 3. Mai
 2008
+9. März
+2016
 28. November 2010
 24. Mai
 2009
@@ -2413,15 +2433,10 @@ Zypern*
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden mit Ausnahme jener der Schweiz,
-in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a
-Das Übereinkommen gilt nicht für Tokelau.
-
-Einwendungen
-Schweiz
-Am 15. April 2014 hat die Schweiz drei Einwendungen beim Generalsekretär der
-Vereinten Nationen hinterlegt und Einspruch gegen folgende Vorbehalte erhoben:
+in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
+Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereinkommen gilt nicht für Tokelau.
 
 33
 
@@ -2429,6 +2444,10 @@ Vereinten Nationen hinterlegt und Einspruch gegen folgende Vorbehalte erhoben:
 
 Menschenrechte und Grundfreiheiten
 
+Einwendungen
+Schweiz
+Am 15. April 2014 hat die Schweiz drei Einwendungen beim Generalsekretär der
+Vereinten Nationen hinterlegt und Einspruch gegen folgende Vorbehalte erhoben:
 1) Gegen den Vorbehalt, den die Republik El Salvador bei der Unterzeichnung
 angebracht und bei der Ratifizierung bestätigt hat:
 «Der Schweizerische Bundesrat hat den Vorbehalt geprüft, den die Regierung der
@@ -2461,15 +2480,14 @@ Bestimmungen des Übereinkommens noch die innerstaatlichen Rechtsbestimmungen pr
 Infolgedessen ist der Vorbehalt nicht mit dem Ziel und Zweck des Übereinkommens
 vereinbar. Er ist daher gemäss Artikel 46 Absatz 1 des Übereinkommens unzulässig.
 Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
-zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
-Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
-
-34
+zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragspar34
 
 Rechte von Menschen mit Behinderungen. Übereink.
 
 0.109
 
+teien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
+Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
 Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt der Islamischen Republik Iran. Dieser Einspruch steht dem vollständigen Inkrafttreten des
 Übereinkommens zwischen der Islamischen Republik Iran und der Schweiz nicht
 entgegen.»
