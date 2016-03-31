@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/68057/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/68059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -212,7 +212,7 @@ Auszubildende
 
 4.
 
-Verwaltungsorganisation mit Führungsstruktur und -instrumenten sowie Organisationsentwicklung
+Verwaltungsorganisation mit Führungsstruktur und –instrumenten sowie Organisationsentwicklung
 
 2 Der Finanzdirektion sind zugewiesen:
 
@@ -285,43 +285,67 @@ Rechtsberatung und Beschwerdeinstruktion
 
 öffentliches Beschaffungswesen
 
-8. 4
-b.
+8. 16
 
-öffentlicher Verkehr und Projektentwicklung
+Landerwerb und Dienstbarkeiten
 
-Tiefbauamt
+9. 16
 
-c.
+Projektentwicklung
 
+b. 16
+
+Amt für Mobilität
 1.
 
-Kantonsstrassen und Radwege
+Verkehrsplanung
 
 2.
 
-Wasserbau Aa-Wasser
+Öffentlicher Verkehr
 
 3.
 
-Gewässerunterhalt des Aa-Wassers und des Vierwaldstättersees
+Langsamverkehr
 
 4.
 
-Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
+Kantonsstrassen und kantonale Radwege
 
 5.
 
-Regulierung Vierwaldstättersee und Überwachung von Stauanlagen
+Sicherheitsbeauftragter Verkehr
+
+c. 16
+
+d
+
+Amt für Gefahrenmanagement
+1.
+
+Wasserbau Engelberger-Aa
+
+2.
+
+Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
+
+3.
+
+Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
+
+4.
+
+Regulierung Vierwaldstättersee
+
+5.
+
+Naturgefahren (Wasser, Erdbeben)
 
 6.
 
-Naturgefahren (Wasser)
+Überwachung von Stauanlagen
 
 Hochbauamt
-
-d.
-
 1.
 
 Hochbauten des Kantons
@@ -330,11 +354,11 @@ Hochbauten des Kantons
 
 Raumbewirtschaftung
 
-3.
-
-Verwaltung der Liegenschaften, Einräumung von Dienstbarkeiten
-
+3. 16
 4.
+e.
+
+Verwaltung der Liegenschaften
 
 Miet- und Pachtverträge
 
@@ -353,15 +377,13 @@ Bauten und Anlagen ausserhalb der Bauzonen
 
 Natur- und Landschaftsschutz
 
-4. 7
-5.
+4. 16
 
-Geoinformation
-Fusswege
+Amtliche Vermessung und Geoinformation
 
-6. 9
+5. 16
 
-Projektbewilligungen gemäss Flurgenossenschaftsgesetzgebung
+Baukoordination
 
 2 Der Baudirektion sind zugewiesen:
 
@@ -430,10 +452,6 @@ Staatshaftung
 13. 7
 
 b.
-
-c.
-
-d.
 
 …
 
@@ -512,7 +530,12 @@ Fischerei
 
 Hundeverzeichnis, Hundesteuer
 
+c.
+
 Grundbuchamt und Notariat
+
+d.
+
 1.
 
 Grundbuch
@@ -526,6 +549,9 @@ Notariat
 Grundbuchbereinigung
 
 Kantonspolizei
+
+e.
+
 1.
 
 Kriminal-, Verkehrs- und Sicherheitspolizei einschliesslich Staatsschutz
@@ -533,8 +559,6 @@ Kriminal-, Verkehrs- und Sicherheitspolizei einschliesslich Staatsschutz
 2.
 
 Seepolizei
-
-e.
 
 3.
 
@@ -634,8 +658,6 @@ Bildungsdirektion
 
 a.
 
-b.
-
 Direktionssekretariat
 1.
 
@@ -644,6 +666,8 @@ Planung und Organisation
 2.
 
 Vorbereitung von Geschäften
+
+b.
 
 3.
 
@@ -670,7 +694,6 @@ Ausbildungsbeiträge (Stipendien und Darlehen)
 Aufsicht über private Bildungsinstitutionen
 
 Amt für Volksschulen und Sport
-
 1.
 
 Volksschulen
@@ -788,6 +811,8 @@ Landwirtschafts- und Umweltdirektion
 
 a.
 
+b.
+
 Direktionssekretariat
 1.
 
@@ -810,7 +835,6 @@ Kommunikation und Öffentlichkeitsarbeit
 Controlling
 
 6.
-b.
 
 Beziehungen zu den Korporationen
 
@@ -844,10 +868,6 @@ baulicher und stofflicher Gewässerschutz in der Landwirtschaft
 
 c.
 
-d.
-
-…
-
 8.
 
 Soziale Begleitmassnahmen
@@ -877,9 +897,13 @@ Naturgefahren (Lawinen, Rutschungen und Steinschlag)
 
 Wanderwege
 
-6.
+6. 16
 
-Kantonal konzessionierte Luftseilbahnen und Skilifte
+d.
+
+…
+
+Luftseilbahnen und Skilifte
 
 7.
 
@@ -978,8 +1002,6 @@ a.
 
 b.
 
-c.
-
 Direktionssekretariat
 1.
 
@@ -1020,7 +1042,7 @@ Institutionen im Gesundheitswesen
 
 4.
 
-Patientenrechte und -pflichten
+Patientenrechte und –pflichten
 
 5.
 
@@ -1059,6 +1081,8 @@ Heilpädagogische Werkstätten
 
 IVSE-Verbindungsstelle
 
+c.
+
 13.
 
 Betäubungsmittel
@@ -1079,7 +1103,7 @@ Sozialhilfe (ohne Bereich Amt für Asyl und Flüchtlinge)
 
 3.
 
-Pflegekinderaufsicht und -bewilligung
+Pflegekinderaufsicht und –bewilligung
 
 4.
 
@@ -1161,7 +1185,7 @@ VIII.
 
 Volkswirtschaftsdirektion
 
-1 1 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -1379,3 +1403,7 @@ Fassung gemäss Regierungsratsbeschluss vom 1. Dezember 2015, A 2015, 1979; in K
 15
 
 Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2015, A 2015, 2025; in Kraft seit 1. Januar 2016
+
+16
+
+Fassung gemäss Regierungsratsbeschluss vom 15. Dezember 2015, A 2016, 7; in Kraft seit 1. April 2016
