@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/126682/fr"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/126692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des travaux publics, des
 transports et de l'énergie (Ordonnance d'organisation TTE, OO TTE)
-du 18.10.1995 (état au 01.01.2016)
+du 18.10.1995 (état au 01.04.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 33 et 50, lettre b de la loi du 20 juin 1995 sur
@@ -64,9 +64,9 @@ RSB 152.01
 * Tableaux des modifications à la fin du document
 95-96
 
-2
-
 152.221.191
+
+2
 
 2 Structure
 Art. 2 *
@@ -97,7 +97,8 @@ Art. 3
 Commissions
 1
 Les commissions permanentes suivantes instituées par la législation spéciale
-sont attribuées à la Direction des travaux publics, des transports et de l'énergie:
+sont attribuées à la Direction des travaux publics, des transports et de
+l'énergie:
 a
 
 Commission cantonale pour l'étude des problèmes relatifs au bruit des
@@ -174,9 +175,9 @@ complète dans la mesure requise celui de la Direction.
 
 Les présentes dispositions sont applicables par analogie aux chefs d'étatmajor, aux chefs de section et aux chefs des services décentralisés.
 
-4
-
 152.221.191
+
+4
 
 4 Tâches des unités administratives
 Art. 6 *
@@ -208,8 +209,8 @@ traite et coordonne les domaines des finances, de la comptabilité, du
 personnel, de l'organisation, du bilinguisme, de l'informatique et du
 contrôle de gestion ainsi que des autres tâches transversales de la
 Direction;
-représente le canton au sein des organes administratifs des entreprises de
-transport concessionnaires ou en charge des tiers.
+représente le canton au sein des organes administratifs des entreprises
+de transport concessionnaires ou en charge des tiers.
 
 Art. 7
 Office juridique (OJ TTE)
@@ -220,10 +221,10 @@ a
 prépare la législation relevant de la Direction ou assure le suivi de ces
 travaux, en collaboration avec les offices concernés;
 b * dirige les procédures de recours pour la Direction et le Conseil-exécutif;
-c * représente la Direction et le Conseil-exécutif devant les autorités de justice
-administrative cantonales et fédérales et les tribunaux dans toutes les
-affaires ressortissant à la Direction des travaux publics, des transports et
-de l'énergie, sous réserve de l'article 15;
+c * représente la Direction et le Conseil-exécutif devant les autorités de
+justice administrative cantonales et fédérales et les tribunaux dans toutes
+les affaires ressortissant à la Direction des travaux publics, des transports
+et de l'énergie, sous réserve de l'article 15;
 d
 fournit une assistance juridique aux offices et coordonne l'application du
 droit;
@@ -250,7 +251,8 @@ f
 g
 h
 
-conseille le gouvernement et l’administration dans le domaine de l’énergie;
+conseille le gouvernement et l’administration dans le domaine de
+l’énergie;
 encourage l’utilisation efficace de l’énergie et le recours aux énergies
 renouvelables au niveau cantonal, communal ainsi qu’auprès des privés;
 planifie et organise la mise en œuvre de la stratégie énergétique
@@ -290,22 +292,22 @@ dirige, surveille et vérifie les travaux concernant la mensuration officielle e
 les coordonne avec les autres travaux de mensuration;
 fournit les données géographiques de base et aide les autres offices à les
 appliquer;
-seconde d'autres services de l'administration cantonale dans les questions
-techniques de mensuration;
+seconde d'autres services de l'administration cantonale dans les
+questions techniques de mensuration;
 exerce la surveillance des mensurations cadastrales.
 conseille, soutient et coordonne les Directions et la Chancellerie d’Etat en
 matière d’informations géographiques et édicte les directives techniques
 requises;
 exerce la surveillance du cadastre des conduites;
 
-6
-
 152.221.191
+
+6
 
 i*
 
-est compétent pour déterminer les noms géographiques de la mensuration
-officielle;
+est compétent pour déterminer les noms géographiques de la
+mensuration officielle;
 k * définit la localité après avoir entendu les communes concernées et La
 Poste Suisse, puis en fixe la délimitation, le nom et l’orthographe;
 l * coordonne les modifications du périmètre d’une localité avec les
@@ -332,16 +334,16 @@ g
 h
 i
 k
-
 1)
 
 est compétent en matière de planification, d'exécution et de contrôle des
 tâches qui lui incombent dans les domaines de la protection des eaux, de
-la gestion des déchets, des substances dangereuses pour l'environnement
-et de la prévention des accidents majeurs;
+la gestion des déchets, des substances dangereuses pour
+l'environnement et de la prévention des accidents majeurs;
 exécute les prescriptions concernant la protection des sols dans les sites
 bâtis et dans les cas liés à des projets de construction;
-exerce la surveillance sur la protection des eaux et la gestion des déchets;
+exerce la surveillance sur la protection des eaux et la gestion des
+déchets;
 réalise des études sur les eaux de surface et les eaux souterraines;
 identifie et évalue les pollutions et les risques de pollution des eaux, les
 atteintes au sol et les sources de pollution, et prend les mesures
@@ -427,14 +429,18 @@ accomplit les tâches qui lui incombent en vertu de la législation sur les
 transports publics;
 RS 741.01
 
+152.221.191
+c
+d
+
+e
+f
+
 8
 
-152.221.191
-
-c
-
-assure l'élaboration des stratégies et des documents de base intermodaux
-ainsi que la planification et la coordination des projets intermodaux;
+assure l'élaboration des stratégies et des documents de base
+intermodaux ainsi que la planification et la coordination des projets
+intermodaux;
 accomplit les tâches qui lui incombent en vertu de la législation sur les
 installations à câbles et accorde en particulier l'autorisation d'exploiter les
 téléskis, les téléphériques et les ascenseurs obliques non soumis à
@@ -442,11 +448,6 @@ concession fédérale;
 traite les affaires relevant de la navigation aérienne;
 veille à ce que la planification des transports soit harmonisée avec
 l'aménagement du territoire cantonal.
-
-d
-
-e
-f
 
 Art. 14
 Office des immeubles et des constructions (OIC)
@@ -458,6 +459,7 @@ c*
 d*
 e
 f*
+g*
 
 gère l'ensemble des propriétés foncières du canton, à l'exception des
 routes cantonales et nationales, conclut les contrats correspondants au
@@ -472,32 +474,30 @@ accorde les autorisations et les concessions relatives à l'utilisation des
 objets soumis à la souveraineté du canton, dans la mesure où aucune
 autre unité administrative n'est compétente pour le faire;
 est compétent pour les achats centralisés de prestations de management
-de l'entretien, d'exploitation des bâtiments et de mobilier de bureau.
+de l'entretien, d'exploitation des bâtiments et de mobilier de bureau;
+accorde l'autorisation pour le transfert en propriété de terrains sans
+maître.
 
 Art. 15 *
 Représentation dans les procès
 1
-Les offices disposant d’un office juridique propre représentent la Direction et le
-Conseil-exécutif devant les autorités de justice administrative cantonales et
+Les offices disposant d’un office juridique propre représentent la Direction et
+le Conseil-exécutif devant les autorités de justice administrative cantonales et
 fédérales et les tribunaux dans toutes les affaires ressortissant à la Direction
 des travaux publics, des transports et de l’énergie.
+
+9
+
+152.221.191
 
 5 Personnel
 Art. 16
 1
 La Direction dispose des postes de cadre suivants:
 a
-
-un secrétaire général ou une secrétaire générale,
-
-9
-
-152.221.191
-
 b*
 
-générales
-
+un secrétaire général ou une secrétaire générale,
 deux secrétaires généraux suppléants ou secrétaires
 suppléantes,
 c * sept chefs ou cheffes d’office.
@@ -515,9 +515,11 @@ Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-10
+générales
 
 152.221.191
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -748,6 +750,8 @@ Décision
 11.11.2015
 11.11.2015
 11.11.2015
+17.02.2016
+17.02.2016
 
 152.221.191
 Entrée en
@@ -759,6 +763,8 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2016
+01.04.2016
 
 Elément
 
@@ -773,6 +779,8 @@ Art. 14 al. 1, f
 Art. 3 al. 1, e1
 Art. 9 al. 1, a
 Art. 9 al. 1, h
+Art. 14 al. 1, f
+Art. 14 al. 1, g
 
 abrogé
 Contenu modifié
@@ -781,6 +789,8 @@ introduit
 introduit
 modifié
 modifié
+modifié
+introduit
 
 14-100
 14-100
@@ -789,10 +799,12 @@ modifié
 15-95
 15-95
 15-95
-
-12
+16-019
+16-019
 
 152.221.191
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -952,8 +964,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 introduit
@@ -1026,6 +1038,8 @@ Décision
 Art. 14 al. 1, c
 Art. 14 al. 1, d
 Art. 14 al. 1, f
+Art. 14 al. 1, f
+Art. 14 al. 1, g
 Art. 15
 Art. 16 al. 1, b
 Art. 16 al. 1, c
@@ -1034,6 +1048,8 @@ Annexe 1
 29.10.2014
 29.10.2014
 05.11.2014
+17.02.2016
+17.02.2016
 26.10.2005
 02.07.1997
 29.10.2008
@@ -1044,6 +1060,8 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2016
+01.04.2016
 01.01.2006
 01.01.1998
 01.01.2009
@@ -1057,6 +1075,8 @@ modifié
 abrogé
 introduit
 modifié
+introduit
+modifié
 modifié
 modifié
 Contenu modifié
@@ -1064,6 +1084,8 @@ Contenu modifié
 14-100
 14-100
 14-109
+16-019
+16-019
 05-129
 97-54
 08-125

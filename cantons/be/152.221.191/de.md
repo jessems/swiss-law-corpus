@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/126682/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/126692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und
 Energiedirektion (Organisationsverordnung BVE; OrV BVE)
-vom 18.10.1995 (Stand 01.01.2016)
+vom 18.10.1995 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 21, Artikel 25, Artikel 33 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
+gestützt auf Artikel 21, Artikel 25, Artikel 33 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
 Verwaltung1) (Organisationsgesetz, OrG)
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
@@ -27,8 +27,7 @@ beschliesst:
 1 Aufgaben der Bau-, Verkehrs- und Energiedirektion
 Art. 1
 1
-Die Bau-, Verkehrs- und Energiedirektion erfüllt die ihr übertragenen Aufgaben
-auf dem Gebiet
+Die Bau-, Verkehrs- und Energiedirektion erfüllt die ihr übertragenen Aufgaben auf dem Gebiet
 a*
 b
 c
@@ -61,9 +60,9 @@ BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 95-96
 
-2
-
 152.221.191
+
+2
 
 2 Gliederung
 Art. 2 *
@@ -116,10 +115,9 @@ Die Direktion kann zur Bearbeitung bestimmter Fragen Fachleute beiziehen.
 Art. 4
 Direktorin oder Direktor
 1
-Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen
-im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht durch
-die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem
-Amt oder einer anderen Organisationseinheit übertragen ist.
+Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht
+durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat,
+einem Amt oder einer anderen Organisationseinheit übertragen ist.
 2
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen. Mögliche Regelungsgegenstände sind insbesondere:
@@ -151,15 +149,16 @@ mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie
 mit verwaltungsexternen Stellen zusammen.
 2
 
-Sie bestimmen die Organisation und die Abläufe ihrer Organisationseinheit, legen Aufgaben, Kompetenzen und Verantwortung ihrer Mitarbeiterinnen und Mitarbeiter fest und können dazu ein Reglement erlassen, soweit die Geschäftsordnung der Ergänzung bedarf.
+Sie bestimmen die Organisation und die Abläufe ihrer Organisationseinheit,
+legen Aufgaben, Kompetenzen und Verantwortung ihrer Mitarbeiterinnen und
+Mitarbeiter fest und können dazu ein Reglement erlassen, soweit die Geschäftsordnung der Ergänzung bedarf.
 3
 
-Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher
-von Stäben, Abteilungen und dezentralisierten Zweigstellen.
-
-4
+Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und dezentralisierten Zweigstellen.
 
 152.221.191
+
+4
 
 4 Aufgaben der Organisationseinheiten
 Art. 6 *
@@ -180,10 +179,13 @@ befasst sich mit der Aufgabenplanung;
 koordiniert die amtsübergreifenden Tätigkeiten innerhalb der Direktion und
 weist die Geschäfte zu, welche keinem andern Amt übertragen sind, soweit es sie nicht selbst behandelt;
 vermittelt den Verkehr mit den Organen des Grossen Rates, dem Regierungsrat, der Staatskanzlei und den Direktionen sowie den Behörden des
-Bundes, der Kantone und der Gemeinden, soweit er nicht einem Amt übertragen ist;
-informiert die Öffentlichkeit in Zusammenarbeit mit den zuständigen kantonalen Stellen;
+Bundes, der Kantone und der Gemeinden, soweit er nicht einem Amt
+übertragen ist;
+informiert die Öffentlichkeit in Zusammenarbeit mit den zuständigen
+kantonalen Stellen;
 betreut und koordiniert das Finanz-, Rechnungs- und Personalwesen, die
-Organisation, die Zweisprachigkeit, die Informatik, das Controlling und andere Querschnittsaufgaben der Direktion;
+Organisation, die Zweisprachigkeit, die Informatik, das Controlling und
+andere Querschnittsaufgaben der Direktion;
 vertritt den Kanton in den Verwaltungsorganen von konzessionierten
 Transportunternehmungen oder beauftragt Dritte mit dieser Vertretung.
 
@@ -202,8 +204,8 @@ leistet den Ämtern rechtliche Unterstützung und koordiniert die Rechtsanwendun
 e * ist Anlaufstelle für Datenschutzfragen des Generalsekretariates und der
 Ämter.
 2
-In Geschäften, in denen dem Rechtsamt im Beschwerdefall die Instruktion des
-Verfahrens obliegen würde, ist ihm jede Mitwirkung oder Beratung untersagt.
+In Geschäften, in denen dem Rechtsamt im Beschwerdefall die Instruktion
+des Verfahrens obliegen würde, ist ihm jede Mitwirkung oder Beratung untersagt.
 
 5
 
@@ -227,8 +229,8 @@ fördert die effiziente Energienutzung und den Einsatz erneuerbarer Energien auf
 plant und organisiert die Umsetzung der kantonalen Energiestrategie,
 ist Fachstelle für den Vollzug der kantonalen Energiegesetzgebung und
 vollzieht die kantonalen Aufgaben im Bereich der Stromversorgung,
-ist Fachstelle und gegebenenfalls Leitbehörde in Bewilligungsverfahren für
-Energieleitungen,
+ist Fachstelle und gegebenenfalls Leitbehörde in Bewilligungsverfahren
+für Energieleitungen,
 beurteilt nach Rücksprache mit den besonderen Fachstellen die Umweltverträglichkeitsberichte und beantragt für den Entscheid der zuständigen
 Behörde die zu treffenden Massnahmen,
 ist Koordinationsorgan bei amts- und direktionsübergreifenden Umweltfragen und behandelt Umweltfragen, soweit nicht eine andere Fachstelle zuständig ist,
@@ -255,14 +257,16 @@ und koordiniert diese mit den andern Vermessungsvorhaben;
 beschafft geographische Grundlagedaten und unterstützt die übrigen Ämter in der Anwendung dieser Daten;
 unterstützt andere Stellen der Kantonsverwaltung bei vermessungstechnischen Fragen;
 hat die Aufsicht im Vermessungswesen;
-berät, unterstützt und koordiniert die Direktionen und die Staatskanzlei hinsichtlich der Geoinformation und erlässt die notwendigen fachlichen Weisungen;
+berät, unterstützt und koordiniert die Direktionen und die Staatskanzlei
+hinsichtlich der Geoinformation und erlässt die notwendigen fachlichen
+Weisungen;
 hat die Aufsicht über den Leitungskataster;
 ist zuständig für die Festlegung der geografischen Namen der amtlichen
 Vermessung;
 
-6
-
 152.221.191
+
+6
 
 k*
 
@@ -307,7 +311,6 @@ ist zuständige Stelle im Bereich der Wassernutzungsabgaben;
 ist zuständig für die Vollzugsaufgaben im Bereich des Bergregals.
 
 Art. 11 *
-
 1)
 
 …
@@ -372,9 +375,9 @@ sorgt für die Abstimmung der Verkehrsplanung mit der kantonalen Raumplanung.
 
 SR 741.01
 
-8
-
 152.221.191
+
+8
 
 Art. 14
 Amt für Grundstücke und Gebäude (AGG)
@@ -387,6 +390,7 @@ c*
 d*
 e
 f*
+g*
 
 steuert und bewirtschaftet das gesamte kantonale Grundeigentum mit
 Ausnahme der Kantons- und Nationalstrassen, schliesst im Namen des
@@ -397,7 +401,9 @@ vertritt den Kanton als Bauherrn bei Baumassnahmen für Grundstücke
 und Gebäude des Kantons und erteilt die damit verbundenen Aufträge;
 …
 erteilt Bewilligungen und Konzessionen für Nutzungen von unter kantonaler Hoheit stehenden Sachen, soweit nicht eine andere Organisationseinheit zuständig ist;
-ist zuständig für zentrale Beschaffungen von Facility Management-Leistungen für den Gebäudebetrieb und Büromobiliar.
+ist zuständig für zentrale Beschaffungen von Facility Management-Leistungen für den Gebäudebetrieb und Büromobiliar;
+erteilt die Bewilligung zur Übertragung von herrenlosem Land zu
+Eigentum.
 
 Art. 15 *
 Prozessvertretung
@@ -431,9 +437,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 
-10
-
 152.221.191
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -664,6 +670,8 @@ Beschluss
 11.11.2015
 11.11.2015
 11.11.2015
+17.02.2016
+17.02.2016
 
 152.221.191
 Inkrafttreten
@@ -673,6 +681,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2016
+01.04.2016
 
 Element
 Anhang 1
@@ -681,6 +691,8 @@ Art. 14 Abs. 1, f
 Art. 3 Abs. 1, e1
 Art. 9 Abs. 1, a
 Art. 9 Abs. 1, h
+Art. 14 Abs. 1, f
+Art. 14 Abs. 1, g
 
 Änderung
 Inhalt geändert
@@ -689,6 +701,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 14-100
@@ -697,10 +711,12 @@ BAG-Fundstelle
 15-95
 15-95
 15-95
-
-12
+16-019
+16-019
 
 152.221.191
+
+12
 
 Änderungstabelle - nach Artikel
 Element
@@ -857,8 +873,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 eingefügt
@@ -927,6 +943,8 @@ BAG-Fundstelle
 Element
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, f
+Art. 14 Abs. 1, f
+Art. 14 Abs. 1, g
 Art. 15
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
@@ -936,6 +954,8 @@ Anhang 1
 Beschluss
 29.10.2014
 05.11.2014
+17.02.2016
+17.02.2016
 26.10.2005
 02.07.1997
 29.10.2008
@@ -944,6 +964,8 @@ Beschluss
 Inkrafttreten
 01.01.2015
 01.01.2015
+01.04.2016
+01.04.2016
 01.01.2006
 01.01.1998
 01.01.2009
@@ -953,6 +975,8 @@ Inkrafttreten
 aufgehoben
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 Inhalt geändert
@@ -960,6 +984,8 @@ Inhalt geändert
 BAG-Fundstelle
 14-100
 14-109
+16-019
+16-019
 05-129
 97-54
 08-125
