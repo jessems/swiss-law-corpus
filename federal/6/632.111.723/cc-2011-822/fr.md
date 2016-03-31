@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Ordonnance du 23 novembre 2011 réglant les contributions à l'exportation de produits agricoles transformés (Ordonnance sur les contributions à l'exportation)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20130101-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de produits agricoles transformés
 632.111.723
 
 (Ordonnance sur les contributions à l’exportation)
-du 23 novembre 2011 (Etat le 1er janvier 2013)
+du 23 novembre 2011 (Etat le 1er avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation et
@@ -38,7 +38,7 @@ ci-après:
 No du tarif
 
 0401. 2010/2090
-0401 5020
+0401. 5020
 0402. 1000,
 2111/2119
 0402. 2120
@@ -48,9 +48,6 @@ ex 0402. 9110, 9910
 1101. 0043, 0048
 1102. 9044
 1103. 1199, 1919
-1104. 1919,
-2913, 2918
-1104. 3089
 
 Lait d’une teneur en poids de matières grasses excédant 1 % mais
 n’excédant pas 6 %
@@ -63,6 +60,11 @@ Autres matières grasses provenant du lait
 Farines de froment (blé), d’épeautre, de seigle et de méteil
 Autres produits de la mouture de froment (blé), d’épeautre, de seigle et
 de méteil
+
+1104. 1919, 2913,
+2918
+1104. 3089
+
 Germes de froment (blé), de seigle et de méteil
 
 RO 2011 5939
@@ -75,7 +77,7 @@ RS 172.010
 
 632.111.723
 
-Tarif douanier suisse
+Tarifs douaniers
 
 2 En accord avec le Département fédéral de l’économie, de la formation et de la
 
@@ -106,7 +108,22 @@ b.
 ont fait l’objet d’une transformation suffisante; le simple mélange de produits de base, leur simple conditionnement en emballages pour la vente au
 détail et les opérations similaires ne constituent pas une transformation suffisante.
 
-2 Ne bénéficient pas de contributions à l’exportation:
+2 …5
+
+Art. 2a6
+
+Exportations ne donnant pas droit à des contributions
+
+Ne bénéficient pas de contributions à l’exportation:
+
+3
+
+4
+5
+6
+7
+
+2
 
 a.
 
@@ -119,9 +136,28 @@ chap. 4 et 11 du tarif des douanes;
 
 c.
 
-les produits qui ne sont pas destinés à l’alimentation humaine.
+les produits qui ne sont pas destinés à l’alimentation humaine;
+
+d.
+
+les exportations vers les pays figurant sur la liste des pays les moins avancés
+arrêtée par les Nations Unies7.
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+RS 632.10, Annexe
+Abrogé par le ch. I de l’O du 11 mars 2016, avec effet au 1er avr. 2016 (RO 2016 955).
+Introduit par le ch. I de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 955).
+La liste est disponible en version anglaise à l’adresse suivante: www.unctad.org >
+ALDC > LDCs > UN recognition of LCDs
+
+O sur les contributions à l’exportation
 
 Art. 3
+
+632.111.723
 
 Répartition des moyens financiers en catégories de produits de base
 
@@ -136,19 +172,6 @@ En accord avec le DEFR, le DFF peut fixer des contributions moins élevées ou
 renoncer à l’allocation de contributions pour l’exportation de produits de base vers
 des pays de destination qui offrent des conditions particulières facilitant leur importation.
 
-3
-
-4
-
-2
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-RS 632.10, Annexe
-
-Ordonnance sur les contributions à l’exportation
-
 Section 2
 
 Taux des contributions à l’exportation
@@ -157,15 +180,12 @@ Art. 5
 
 Principes
 
-632.111.723
-
 1 Les contributions à l’exportation compensent, dans les limites des moyens à dispo-
 
 sition, la différence entre les prix suisses et étrangers des produits de base.
 2 Pour les exportations vers des Etats membres de l’UE, la différence entre les prix
 
-des produits de base pratiqués en Suisse et ceux pratiqués dans l’UE est déterminante. Les taux des contributions à l’exportation ne doivent pas dépasser les différences de prix figurant dans le tableau III du protocole no 2 du 22 juillet 1972
-concernant certains produits agricoles transformés5.
+des produits de base pratiqués en Suisse et ceux pratiqués dans l’UE est déterminante. Les taux des contributions à l’exportation ne doivent pas dépasser les différences de prix figurant dans le tableau III du protocole no 2 du 22 juillet 1972 concernant certains produits agricoles transformés8.
 3 Pour les exportations vers des pays autres que les Etats membres de l’UE, la diffé-
 
 rence entre les prix des produits de base pratiqués en Suisse et les prix de ces produits sur le marché mondial est déterminante.
@@ -189,6 +209,16 @@ que sont le lait écrémé en poudre, le lait entier en poudre et le beurre. Le 
 méthode de calcul des contributions à l’exportation en accord avec le DEFR. Le cas
 échéant, les aides accordées pour la promotion des ventes de produits laitiers dans le
 pays sont déduites des taux calculés.
+8
+
+RS 0.632.401.2
+
+3
+
+632.111.723
+
+Tarifs douaniers
+
 3 Par dérogation à l’al. 2, le DFF peut, en accord avec le DEFR, calculer les taux des
 
 contributions à l’exportation de certains produits laitiers de base non pas en fonction
@@ -204,17 +234,6 @@ l’industrie alimentaire.
 6 Le taux des contributions à l’exportation de sucres et de mélasses visés à l’art. 1,
 
 al. 3, correspond au droit de douane perçu à l’importation de ces produits de base.
-
-5
-
-RS 0.632.401.2
-
-3
-
-632.111.723
-
-Tarif douanier suisse
-
 7 Le taux des contributions à l’exportation de germes de froment (blé), de seigle et
 
 de méteil du no ex 1104.3089 du tarif des douanes correspond au droit de douane
@@ -251,6 +270,8 @@ l’année de contributions précédente, un montant est réservé pour l’ann�
 termine le 30 novembre de l’année en cours.
 3 La réservation des moyens s’effectue sur la base:
 
+4
+
 a.
 
 du type et de la quantité des produits de base visés à l’art. 1 qui ont été
@@ -259,6 +280,10 @@ exportés par le requérant durant l’année de contributions précédente, et
 b.
 
 des taux des contributions à l’exportation en vigueur au moment de la réservation.
+
+O sur les contributions à l’exportation
+
+632.111.723
 
 4 Si les montants réservés conformément à l’al. 3 sont supérieurs à 75 % des moyens
 
@@ -280,13 +305,7 @@ qui ont épuisé le montant réservé.
 
 sée avant le 31 décembre suivant l’année de contributions pour les moyens réservés
 conformément à l’al. 1, ces montants peuvent être utilisés conformément à l’al. 5.
-4
-
-Ordonnance sur les contributions à l’exportation
-
 Art. 10
-
-632.111.723
 
 Allocation des contributions
 
@@ -342,6 +361,13 @@ Déclaration d’exportation
 1 Les contributions à l’exportation ne sont allouées que si elles sont demandées dans
 
 la déclaration d’exportation, dans la forme requise selon le droit douanier.
+
+5
+
+632.111.723
+
+Tarifs douaniers
+
 2 La date d’acceptation de la déclaration d’exportation par le bureau de douane
 
 détermine le taux des contributions à l’exportation applicable.
@@ -359,13 +385,7 @@ produit de base dans le produit transformé exporté.
 3 Aucune contribution à l’exportation n’est accordée pour les pertes de fabrication ne
 
 résultant pas de l’évaporation.
-
-5
-
-632.111.723
 Art. 14
-
-Tarif douanier suisse
 
 Produits exportés vers des Etats membres de l’UE puis transportés
 dans un pays tiers
@@ -415,7 +435,14 @@ dans leur emballage original.
 produits de base, les factures établies pour les produits transformés exportés et
 d’autres documents pouvant servir de preuve doivent être tenus à la disposition de
 l’AFD pendant au moins cinq ans.
+
+6
+
+O sur les contributions à l’exportation
+
 Art. 16
+
+632.111.723
 
 Contrôles d’entreprise
 
@@ -432,14 +459,7 @@ personnel de douane.
 4 Le droit de contrôler prend fin cinq ans après l’exportation des produits transfor-
 
 més. L’ouverture d’une enquête pénale est réservée.
-
-6
-
-Ordonnance sur les contributions à l’exportation
-
 Art. 17
-
-632.111.723
 
 Refus et remboursement
 
@@ -476,25 +496,25 @@ Dispositions transitoires
 
 le lait d’une teneur en poids de matières grasses n’excédant pas 1 % du
 no 0401.1010/1090 du tarif des douanes.
+
+7
+
+632.111.723
 Art. 21
+
+Tarifs douaniers
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 22 décembre 2004 sur les contributions à l’exportation6 est abrogée.
+L’ordonnance du 22 décembre 2004 sur les contributions à l’exportation9 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-6
-
-[RO 2005 533, 2006 867 annexe ch. 1, 2007 1469 annexe 4 ch. 16]
-
-7
-
-632.111.723
+9
 
 8
 
-Tarif douanier suisse
+[RO 2005 533, 2006 867 annexe ch. 1, 2007 1469 annexe 4 ch. 16]

@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Verordnung vom 23. November 2011 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten (Ausfuhrbeitragsverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20130101-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ aus Landwirtschaftsprodukten
 632.111.723
 
 (Ausfuhrbeitragsverordnung)
-vom 23. November 2011 (Stand am 1. Januar 2013)
+vom 23. November 2011 (Stand am 1. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -77,7 +77,7 @@ SR 172.010
 
 632.111.723
 
-Schweizerischer Zolltarif
+Zolltarife
 
 (EFD) im Einvernehmen mit dem Eidgenössische Departement für Wirtschaft,
 Bildung und Forschung (WBF)3 Ausfuhrbeiträge gewähren.
@@ -104,20 +104,30 @@ ausreichend verarbeitet worden sind; das blosse Mischen von Grundstoffen
 oder deren blosses Abfüllen in Kleinhandelspackungen und dergleichen gilt
 nicht als ausreichende Verarbeitung.
 
-2 Keine Ausfuhrbeiträge werden gewährt:
+2 …5
 
+Art. 2a6
+
+Nicht beitragsberechtigte Ausfuhren
+
+Keine Ausfuhrbeiträge werden gewährt für:
 a.
 
-für Grundstoffe, die zu ungebräuchlichen Nahrungsmittelzubereitungen verarbeitet worden sind;
+Grundstoffe, die zu ungebräuchlichen Nahrungsmittelzubereitungen verarbeitet worden sind;
 
 b.
 
-für importierte Grundstoffmischungen, die nicht unter die Kapitel 4 und 11
-des Zolltarifs fallen;
+importierte Grundstoffmischungen, die nicht unter die Kapitel 4 und 11 des
+Zolltarifs fallen;
 
 c.
 
-für Erzeugnisse, die nicht zur menschlichen Ernährung bestimmt sind.
+Erzeugnisse, die nicht zur menschlichen Ernährung bestimmt sind;
+
+d.
+
+Ausfuhren in Länder gemäss der durch die Vereinten Nationen erlassenen
+Liste der am wenigsten entwickelten Länder7.
 
 Art. 3
 
@@ -125,25 +135,35 @@ Aufteilung der finanziellen Mittel auf die Grundstoffkategorien
 
 Das EFD kann im Einvernehmen mit dem WBF die für die Ausfuhrbeiträge verfügbaren Mittel aufgrund des jeweiligen Mittelbedarfs im Vorjahr auf die Kategorien
 «Milchgrundstoffe», «Getreidegrundstoffe» und «Andere» aufteilen.
-Art. 4
-
-Beitragsreduktionen
-
-Für die Ausfuhr nach Bestimmungsländern mit besonderen, die Einfuhr erleichternden Bedingungen kann das EFD im Einvernehmen mit dem WBF für die entsprechenden Grundstoffe tiefere Beiträge festlegen oder auf die Gewährung von Beiträgen ganz verzichten.
 
 3
 
 4
+5
+6
+7
 
 2
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 632.10 Anhang
+Aufgehoben durch Ziff. I der V vom 11. März 2016, mit Wirkung seit 1. April 2016
+(AS 2016 955).
+Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 955).
+Die Liste ist auf Englisch einsehbar unter: www.unctad.org > ALDC > LDCs > UN
+recognition of LCDs
 
 Ausfuhrbeitragsverordnung
 
+Art. 4
+
 632.111.723
+
+Beitragsreduktionen
+
+Für die Ausfuhr nach Bestimmungsländern mit besonderen, die Einfuhr erleichternden Bedingungen kann das EFD im Einvernehmen mit dem WBF für die entsprechenden Grundstoffe tiefere Beiträge festlegen oder auf die Gewährung von Beiträgen ganz verzichten.
 
 2. Abschnitt: Ausfuhrbeitragsansätze
 Art. 5
@@ -157,7 +177,7 @@ schiede zwischen den inländischen und den ausländischen Grundstoffpreisen.
 
 Ausfuhren nach EU-Mitgliedstaaten sind die Unterschiede zwischen den
 inländischen und den EU-Grundstoffpreisen massgebend. Die Ausfuhrbeitragsansätze dürfen die Preisunterschiede gemäss den Bestimmungen in der Tabelle III des
-Protokolls Nr. 2 vom 22. Juli 19725 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse nicht überschreiten.
+Protokolls Nr. 2 vom 22. Juli 19728 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse nicht überschreiten.
 3 Für Ausfuhren nach anderen Ländern als EU-Mitgliedstaaten sind die Unterschiede
 
 zwischen den inländischen Preisen und den Weltmarktpreisen der Grundstoffe
@@ -188,6 +208,17 @@ Beitragsansätzen abgezogen.
 
 einzelne Milchgrundstoffe Ausfuhrbeitragsansätze berechnen, die sich nicht auf die
 im Grundstoff enthaltenen Milchbestandteile, sondern auf die Unterschiede zwischen den inländischen und den ausländischen Preisen des entsprechenden Grundstoffes beziehen.
+
+8
+
+SR 0.632.401.2
+
+3
+
+632.111.723
+
+Zolltarife
+
 4 Für die Berechnung des Weltmarktpreises von Weichweizenmehl ist der Welt-
 
 marktpreis von Weichweizen massgebend.
@@ -197,17 +228,6 @@ des Zollansatzes für Verarbeitungseier für die Nahrungsmittelindustrie ermitte
 6 Bei Zucker und Melassen nach Artikel 1 Absatz 3 entspricht der Ausfuhrbeitrags-
 
 ansatz dem bei der Einfuhr dieser Grundstoffe zu entrichtenden Zollansatz.
-
-5
-
-SR 0.632.401.2
-
-3
-
-632.111.723
-
-Schweizerischer Zolltarif
-
 7 Bei
 
 Keimen von Weizen, Roggen und Mengkorn der Zolltarif-Nummern
@@ -260,6 +280,12 @@ Gesuchsteller gewährten Ausfuhrbeiträge gekürzt. Die EZV berücksichtigt dabe
 dass Beträge bis zu 100 000 Franken nicht gekürzt werden.
 5 25 Prozent der verfügbaren Mittel werden reserviert für Gesuchsteller:
 
+4
+
+Ausfuhrbeitragsverordnung
+
+632.111.723
+
 a.
 
 denen im vorangehenden Beitragsjahr keine Ausfuhrbeiträge gewährt wurden;
@@ -272,14 +298,7 @@ die den reservierten Betrag ausgeschöpft haben.
 
 des Beitragsjahrs kein Gesuch um Ausfuhrbeiträge eingereicht wurde, können diese
 Beträge nach Absatz 5 verwendet werden.
-
-4
-
-Ausfuhrbeitragsverordnung
-
 Art. 10
-
-632.111.723
 
 Gewährung der Beiträge
 
@@ -342,6 +361,12 @@ Bemessung der Ausfuhrbeiträge
 1 Die Ausfuhrbeiträge bemessen sich nach den zur Herstellung des ausgeführten
 
 Verarbeitungserzeugnisses verwendeten Grundstoffmengen. Diese werden nach
+5
+
+632.111.723
+
+Zolltarife
+
 ihrem prozentualen Anteil am ausgeführten Erzeugnis gemäss Fabrikationsrezeptur
 ermittelt.
 2 Entstehen bei der Herstellung nachweisbare Verluste durch Verdunstung, so wird
@@ -350,13 +375,7 @@ der Ausfuhrbeitrag nach dem prozentualen Anteil der Grundstoffmenge am ausgefüh
 3 Auf Fabrikationsverlusten, die nicht durch Verdunstung entstanden sind, wird kein
 
 Ausfuhrbeitrag gewährt.
-
-5
-
-632.111.723
 Art. 14
-
-Schweizerischer Zolltarif
 
 Ausfuhren nach EU-Mitgliedstaaten mit anschliessender
 Beförderung in ein Drittland
@@ -413,6 +432,13 @@ Betriebskontrollen
 1 Die EZV kann jederzeit und ohne Vorankündigung Kontrollen beim Gesuchsteller
 
 durchführen.
+
+6
+
+Ausfuhrbeitragsverordnung
+
+632.111.723
+
 2 Sie kann eine physische Kontrolle der Art, Menge und Beschaffenheit von Grund-
 
 stoffen und von Verarbeitungserzeugnissen vornehmen, alle erforderlichen Auskünfte verlangen sowie Daten, Dokumente, Systeme und Informationen prüfen, die
@@ -424,13 +450,7 @@ verlangten Weise mitzuwirken.
 4 Das Kontrollrecht endet fünf Jahre nach der Ausfuhr der Verarbeitungserzeug-
 
 nisse. Vorbehalten bleibt die Eröffnung einer Strafuntersuchung.
-6
-
-Ausfuhrbeitragsverordnung
-
 Art. 17
-
-632.111.723
 
 Verweigerung und Rückforderung
 
@@ -461,14 +481,14 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Ausfuhrbeitragsverordnung vom 22. Dezember 20046 wird aufgehoben.
+Die Ausfuhrbeitragsverordnung vom 22. Dezember 20049 wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-6
+9
 
 [AS 2005 533, 2006 867 Anhang Ziff. 1, 2007 1469 Anhang 4 Ziff. 16]
 
@@ -478,4 +498,4 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 8
 
-Schweizerischer Zolltarif
+Zolltarife
