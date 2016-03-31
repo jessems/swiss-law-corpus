@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.1"
 title: "Landwirtschaftsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/77989/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/238040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15659"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ Gesetzessammlung des Kantons St.Gallen
 610.1
 
 Landwirtschaftsgesetz
-vom 21. Juni 2002 (Stand 1. Januar 2015)
+vom 21. Juni 2002 (Stand 1. April 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 26. Juni 20011 Kenntnis genommen und
 erlässt
 im Hinblick auf Art. 20 der Kantonsverfassung vom 27. November 20002 und in
-Ausführung der eidgenössischen Landwirtschaftsgesetzgebung 3
+Ausführung der eidgenössischen Landwirtschaftsgesetzgebung3
 als Gesetz:4
 
 I. Allgemeine Bestimmungen
@@ -39,21 +39,7 @@ Selbsthilfe der Landwirte und der Bäuerinnen.
 
 3
 
-1
-2
-3
-4
-
 Begleitende Massnahmen lindern soziale Härten der Strukturentwicklung.
-
-ABl 2001, 1525 ff.
-sGS 111.1
-BG über die Landwirtschaft vom 29. April 1998, SR 910.1; BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11; BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
-Abgekürzt LaG. Vom Grossen Rat erlassen am 7. Mai 2002; nach unbenützter Referendumsfrist rechtsgültig geworden am 21. Juni 2002; in Vollzug ab 1. Oktober 2002.
-
-nGS 37–91
-
-610.1
 
 Ibis. Direktzahlungen*
 Art. 1a*
@@ -65,6 +51,21 @@ Grundsatz
 Der Kanton richtet Direktzahlungen nach dem Bundesgesetz über die Landwirtschaft vom 29. April 19985 aus.
 1
 
+1
+2
+3
+4
+5
+
+ABl 2001, 1525 ff.
+sGS 111.1.
+BG über die Landwirtschaft vom 29. April 1998, SR 910.1; BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11; BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
+Abgekürzt LaG. Vom Grossen Rat erlassen am 7. Mai 2002; nach unbenützter Referendumsfrist rechtsgültig geworden am 21. Juni 2002; in Vollzug ab 1. Oktober 2002.
+SR 910.1.
+
+nGS 37–91
+
+610.1
 Art. 1b*
 
 Kantonale Beiträge
@@ -117,15 +118,6 @@ a) an Versuche und Entwicklungskosten;
 b) als Förderpreise.
 2
 
-5
-6
-
-2
-
-SR 910.1.
-SR 910.1.
-
-610.1
 Art. 3
 
 Kennzeichnung und Absatzförderung
@@ -133,8 +125,20 @@ Kennzeichnung und Absatzförderung
 Der Kanton fördert:*
 a) die Erarbeitung von Grundlagen für die Registrierung von Ursprungsbezeichnungen und geografischen Angaben;7
 b) Massnahmen zur Qualitätssicherung;
-c) regionale Massnahmen der Produzentinnen und der Produzenten zur Absatzförderung.8
 1
+
+6
+7
+
+2
+
+SR 910.1.
+Art. 16 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+610.1
+c)
+
+regionale Massnahmen der Produzentinnen und der Produzenten zur Absatzförderung.8
 
 Er kann Beiträge an gemeinschaftliche Massnahmen ausrichten. Diese werden in
 der Regel befristet.
@@ -161,7 +165,7 @@ c) die Zusammenarbeit zwischen Alpwirtschaft, Berg- und Tallandwirtschaft.
 1
 
 Er kann Beiträge leisten:
-1. an die vom Bund anerkannten Zuchtorganisationen nach dem Bundesrecht; 10
+1. an die vom Bund anerkannten Zuchtorganisationen nach dem Bundesrecht;10
 2. an Viehschauen und regionale Viehmärkte;
 3. an arbeitsteilige Produktionsformen zwischen Berg und Tal.
 2
@@ -177,24 +181,12 @@ Der Kanton fördert den umweltschonenden Pflanzenbau sowie die Bekämpfung
 von Schädlingen und ansteckenden Krankheiten.*
 1
 
-7
-8
-9
-10
-
-Art. 16 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 12 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 13 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 142 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-
-3
-
-610.1
 Art. 7
 
 Beiträge
 
-Der Kanton kann Beiträge an umweltschonende Pflanzenschutzmassnahmen ausrichten.*
+Der Kanton kann Beiträge an umweltschonende Pflanzenschutzmassnahmen
+ausrichten.*
 1
 
 Bei ausserordentlichen Ereignissen kann er Beiträge zur Abfindung von Schäden
@@ -202,6 +194,17 @@ ausrichten, die infolge behördlich angeordneter Abwehrmassnahmen eingetreten
 sind.
 2
 
+8
+9
+10
+
+Art. 12 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 13 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 142 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+3
+
+610.1
 4. Weinbau
 Art. 8
 1
@@ -215,7 +218,7 @@ Der Kanton fördert qualitativ hoch stehende Weinbauprodukte.*
 Die Regierung regelt durch Verordnung insbesondere:
 a) die Verwendung der Bezeichnung;11
 b) den Mindestzuckergehalt;12
-c) den Höchstertrag je Flächeneinheit. 13
+c) den Höchstertrag je Flächeneinheit.13
 2
 
 III. Beratung
@@ -242,37 +245,39 @@ Er kann regionale oder nationale landwirtschaftliche Beratungsdienste und Beratu
 IV. Strukturverbesserungen und soziale Begleitmassnahmen
 1. Strukturverbesserungen
 Art. 11
+1
+
+Grundsatz
+
+Beiträge
+a) ordentliche
+
+Der Kanton leistet Beiträge an Strukturverbesserungen nach dem Bundesrecht.15*
 
 11
 12
 13
 14
+15
 
 4
 
-Grundsatz
-
-Art. 63 Abs. 2 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Vgl. Art. 136 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-
-(4.)
 (4.1.)
-
-610.1
-1
 
 Der Kanton fördert Strukturverbesserungen.*
 
 Art. 12
 1
 
-Beiträge
-a) ordentliche
+(4.)
 
-Der Kanton leistet Beiträge an Strukturverbesserungen nach dem Bundesrecht. 15*
+Art. 63 Abs. 2 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 64 Abs. 3 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Vgl. Art. 136 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 93 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
 
+610.1
 Art. 13
 
 b) ausserordentliche
@@ -310,7 +315,7 @@ Bundesrecht.16
 1
 
 Die Auflagen nach Art. 13 Abs. 2 dieses Gesetzes werden als öffentlich-rechtliche
-Eigentumsbeschränkungen im Grundbuch angemerkt. 17
+Eigentumsbeschränkungen im Grundbuch angemerkt.17
 2
 
 Art. 16
@@ -318,22 +323,8 @@ Art. 16
 
 Investitionskredite
 
-Der Kanton gewährt Investitionskredite nach dem Bundesrecht. 18*
+Der Kanton gewährt Investitionskredite nach dem Bundesrecht.18*
 
-15
-16
-17
-18
-
-Art. 93 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-Art. 91, 102 ff. und 171 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1;
-Art. 35 ff. der eidgV über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 1998, SR 913.1.
-Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-Art. 105 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
-
-5
-
-610.1
 2. Soziale Begleitmassnahmen
 Art. 17
 
@@ -344,12 +335,33 @@ Betriebshilfe
 Der Kanton gewährt Betriebshilfe im Rahmen der bundesrechtlichen Massnahmen.19*
 1
 
+16
+17
+18
+19
+
+Art. 91, 102 ff. und 171 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1;
+Art. 35 ff. der eidgV über die Strukturverbesserungen in der Landwirtschaft vom 7. Dezember 1998, SR 913.1.
+Art. 962 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+Art. 105 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+Art. 78 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
+
+5
+
+610.1
 Art. 18
 
 Hilfsdienste
 
 Der Kanton kann Beiträge an Institutionen des Betriebshelferdienstes und des
 freiwilligen Landdienstes leisten.*
+1
+
+Art. 18a*
+
+Beiträge des Kantons
+
+Der Kanton kann Massnahmen für die Verhütung von Wildschaden in der Landwirtschaft unterstützen durch Beiträge für den Herdenschutz und Beratung.
 1
 
 V. Grundeigentum und Pacht
@@ -362,7 +374,7 @@ Art. 19
 Alprechte
 
 Das Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199120 wird
-auf den Erwerb von Alprechten 21, die nicht zu einem landwirtschaftlichen
+auf den Erwerb von Alprechten21, die nicht zu einem landwirtschaftlichen
 Gewerbe gehören und höchstens zwei Kuhrechte umfassen, nicht angewendet.
 1
 
@@ -370,7 +382,7 @@ Art. 20
 
 Vorkaufsrecht
 
-Öffentlich-rechtliche Körperschaften, die zum Zweck von Güterzusammenlegungen gegründet worden sind, haben ein Vorkaufsrecht an Grundstücken im Beizugsgebiet, wenn diese dem statutarischen Zweck der Körperschaft dienen. 22
+Öffentlich-rechtliche Körperschaften, die zum Zweck von Güterzusammenlegungen gegründet worden sind, haben ein Vorkaufsrecht an Grundstücken im Beizugsgebiet, wenn diese dem statutarischen Zweck der Körperschaft dienen.22
 1
 
 2
@@ -384,9 +396,6 @@ Aufsichtsbehörde
 Die Regierung bezeichnet eine Aufsichtsbehörde, die Bewilligungen der zuständigen Stelle des Kantons anfechten kann.23*
 1
 
-2. Landwirtschaftliche Pacht
-
-19
 20
 21
 22
@@ -394,9 +403,6 @@ Die Regierung bezeichnet eine Aufsichtsbehörde, die Bewilligungen der zuständi
 
 6
 
-(5.2.)
-
-Art. 78 ff. des BG über die Landwirtschaft vom 29. April 1998, SR 910.1.
 SR 211.412.11.
 Art. 5 Bst. b des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 Art. 56 Abs. 1 Bst. a des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR
@@ -404,12 +410,15 @@ Art. 56 Abs. 1 Bst. a des BG über das bäuerliche Bodenrecht vom 4. Oktober 199
 Art. 90 Bst. b des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 
 610.1
+2. Landwirtschaftliche Pacht
 Art. 22
+
+(5.2.)
 
 Alpen
 
-Die Regierung kann durch Verordnung den zulässigen Pachtzins 24 für Alpen und
-Alprechte nach dem Bundesrecht erhöhen 25, wenn dies für den Unterhalt der
+Die Regierung kann durch Verordnung den zulässigen Pachtzins24 für Alpen und
+Alprechte nach dem Bundesrecht erhöhen25, wenn dies für den Unterhalt der
 Alpen notwendig ist.
 1
 
@@ -427,7 +436,7 @@ c) unterstützt den Pflanzenschutzdienst bei der Bekämpfung von Schadorganismen
 d) führt den Rebbaukataster;
 e) erhebt Einsprache in den vom Bundesgesetz über die landwirtschaftliche
 Pacht vom 4. Oktober 198526 bezeichneten Fällen;27
-f)* entscheidet über Gesuche zur Bewirtschaftung und Pflege von Brachland; 28
+f)* entscheidet über Gesuche zur Bewirtschaftung und Pflege von Brachland;28
 g)* schliesst nach der Bundesgesetzgebung über die Landwirtschaft vorgeschriebene Bewirtschaftungsverträge für Flächen mit naturschützerischen Auflagen
 ab29. Das Verfahren richtet sich sachgemäss nach dem Gesetz über die Abgeltung ökologischer Leistungen vom 22. September 199130.
 1
@@ -435,7 +444,9 @@ ab29. Das Verfahren richtet sich sachgemäss nach dem Gesetz über die Abgeltung
 Sie lässt im Grundbuch anmerken:31
 1. landwirtschaftliche Grundstücke in der Bauzone, die dem Bundesgesetz über
 das bäuerliche Bodenrecht vom 4. Oktober 199132 unterstellt sind;
-2. nichtlandwirtschaftliche Grundstücke ausserhalb der Bauzone, die dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199133 nicht unterstellt sind.
+2. nichtlandwirtschaftliche Grundstücke ausserhalb der Bauzone, die dem
+Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 199133 nicht
+unterstellt sind.
 2
 
 24
@@ -497,9 +508,9 @@ Art. 26a*
 Elektronische Einreichung37
 
 Elektronisch einzureichen sind:
-a) Gesuche um Ausrichtung von Direktzahlungen; 38
-b) Geodaten je Betrieb für das geografische Informationssystem; 39
-c) Daten für das Register über die Betriebe nach der eidgenössischen Tierseuchengesetzgebung 40.41
+a) Gesuche um Ausrichtung von Direktzahlungen;38
+b) Geodaten je Betrieb für das geografische Informationssystem;39
+c) Daten für das Register über die Betriebe nach der eidgenössischen Tierseuchengesetzgebung40.41
 1
 
 Art. 27
@@ -509,8 +520,8 @@ Rechtsschutz*
 Gegen Verfügungen über Direktzahlungen kann innert 14 Tagen seit der Eröffnung Einsprache erhoben werden.*
 1
 
-Vernetzungsbeiträge und Landschaftsqualitätsbeiträge werden im Verfahren über
-Direktzahlungen angefochten.*
+Vernetzungsbeiträge und Landschaftsqualitätsbeiträge werden im Verfahren
+über Direktzahlungen angefochten.*
 2
 
 34
@@ -583,10 +594,9 @@ abis)* Beitragssätze für Vernetzungsbeiträge und Landschaftsqualitätsbeiträ
 Rahmen der Höchstsätze des Bundes;
 ater)* Gesuchsformulare zur Ausrichtung von Direktzahlungen, die zu unterzeichnen oder mit einer anerkannten elektronischen Signatur zu versehen sind;
 aquater)* Erfassung der Geodaten je Betrieb für das geografische Informationssystem;
-b) Massnahmen zur Förderung des Weinbaus; 42
-c)* Aufsicht, Verfahren, Kostentragung sowie Haftung und Verantwortlichkeit bei
-der Aufgabenübertragung an die Landwirtschaftliche Kreditgenossenschaft
-des Kantons St.Gallen;
+b) Massnahmen zur Förderung des Weinbaus;42
+c)* Aufsicht, Verfahren, Kostentragung sowie Haftung und Verantwortlichkeit
+bei der Aufgabenübertragung an die Landwirtschaftliche Kreditgenossenschaft des Kantons St.Gallen;
 d)* die Bemessung der Entschädigung für kantonale Dienstleistungen und Ausnahmen von der Entgeltlichkeit.
 1
 
@@ -672,9 +682,8 @@ Art. 39*
 Übergangsbestimmungen des Nachtrags vom 27. Januar 2015
 
 Bewirtschafterinnen und Bewirtschafter mit Verträgen nach der Gesetzgebung
-über die Abgeltung ökologischer Leistungen 52 (Verträge betreffend Biotopschutz
-und ökologischer Ausgleich), die bei Vollzugsbeginn dieses Erlasses laufen, werden
-ab dem Beitragsjahr 2015 wie folgt entschädigt:
+über die Abgeltung ökologischer Leistungen52 (Verträge betreffend Biotopschutz
+und ökologischer Ausgleich), die bei Vollzugsbeginn dieses Erlasses laufen, werden ab dem Beitragsjahr 2015 wie folgt entschädigt:
 1. Bewirtschafterinnen und Bewirtschafter, die nach neuem Recht gleich viel
 oder mehr Beiträge erhalten, werden ab 1. Januar 2015 nach neuem Recht entschädigt. Der Vertrag wird für die verbleibende Vertragsdauer entsprechend
 angepasst.
@@ -715,6 +724,7 @@ Art. 14, Abs. 1
 Art. 16, Abs. 1
 Art. 17, Abs. 1
 Art. 18, Abs. 1
+Art. 18a
 Art. 21, Abs. 1
 Art. 23, Abs. 1, a)
 Art. 23, Abs. 1, f)
@@ -756,18 +766,17 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
 eingefügt
 geändert
 aufgehoben
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 eingefügt
 geändert
@@ -797,6 +806,7 @@ nGS-Fundstelle
 2015-040
 2015-040
 2015-040
+2015-063
 2015-040
 2015-040
 2015-040
@@ -828,6 +838,7 @@ Erlassdatum
 27.01.2015
 27.01.2015
 27.01.2015
+18.11.2014
 27.01.2015
 27.01.2015
 27.01.2015
@@ -859,6 +870,7 @@ Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -945,6 +957,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -968,13 +981,13 @@ geändert
 eingefügt
 geändert
 aufgehoben
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 
 nGS-Fundstelle
 37–91
 42–30
+2015-063
 2015-040
 2015-040
 2015-040
@@ -1008,6 +1021,7 @@ nGS-Fundstelle
 Erlassdatum
 21.06.2002
 21.11.2006
+18.11.2014
 27.01.2015
 27.01.2015
 27.01.2015
@@ -1040,6 +1054,7 @@ Erlassdatum
 Vollzugsbeginn
 01.10.2002
 keine Angabe
+01.04.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1072,6 +1087,7 @@ keine Angabe
 Bestimmung
 Erlass
 Art. 30
+Art. 18a
 Gliederungstitel 1bis.
 Art. 1a
 Art. 1b
@@ -1112,16 +1128,13 @@ Art. 26, Abs. 1
 13
 
 610.1
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 27.01.2015
 01.01.2015
-27.01.2015
-01.01.2015
-
-Bestimmung
 Art. 26a
+27.01.2015
+01.01.2015
 Art. 27
-
 27.01.2015
 27.01.2015
 27.01.2015
@@ -1132,17 +1145,6 @@ Art. 27
 27.01.2015
 27.01.2015
 27.01.2015
-
-Art. 27, Abs. 1
-Art. 27, Abs. 2
-Art. 28, Abs. 1
-Art. 31, Abs. 1
-Art. 31, Abs. 1, abis)
-Art. 31, Abs. 1, ater)
-Art. 31, Abs. 1, aquater)
-Art. 31, Abs. 1, c)
-Art. 31, Abs. 1, d)
-Art. 39
 
 14
 
@@ -1157,10 +1159,20 @@ Art. 39
 01.01.2015
 01.01.2015
 
+Art. 27, Abs. 1
+Art. 27, Abs. 2
+Art. 28, Abs. 1
+Art. 31, Abs. 1
+Art. 31, Abs. 1, abis)
+Art. 31, Abs. 1, ater)
+Art. 31, Abs. 1, aquater)
+Art. 31, Abs. 1, c)
+Art. 31, Abs. 1, d)
+Art. 39
+
 Änderungstyp
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 eingefügt
 geändert
