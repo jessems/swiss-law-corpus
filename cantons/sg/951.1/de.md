@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/1958/show_as_json"
+version: "2016-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.01.2016)
+vom 16.05.1965 (Stand 01.04.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -429,7 +429,7 @@ als Gesetz:[^2]
   -  Verfügungen und Entscheide der zuständigen Stelle der Gemeinde oder des Kantons oder der Schätzungskommission im Kostenverlegungsverfahren nach Wasserbaugesetz;
   -  Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos;
   -  Verfügungen und Entscheide der zuständigen Behörde bei Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 Bst. b und Art. 122 Abs. 2 des Baugesetzes;
-- f) Jagd: Entscheide des Wildschadenschätzers;
+- f)\* …
 - g) öffentliche Dienstpflichten:
   -  Verfügungen der Feuerschutzkommission betreffend die Feuerwehrdienstpflicht oder die Ersatzsteuerpflicht;
   -  Verfügungen der Feuerschutzkommission betreffend die Wind- und Feuerwachpflicht;
@@ -1133,6 +1133,7 @@ nGS 3, 477
 | Art. 39<sup>quater</sup> | eingefügt | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 40 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 41 | geändert | 47–21 | 19.04.2011 | *keine Angabe* |
+| Art. 41, Abs. 1, f) | aufgehoben | 2015-063 | 18.11.2014 | 01.04.2016 |
 | Art. 41<sup>bis</sup> | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 41<sup>ter</sup> | eingefügt | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 42 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
@@ -1339,6 +1340,7 @@ nGS 3, 477
 | 24.04.2012 | 01.01.2013 | Art. 71d | geändert | 47–149 |
 | 24.04.2012 | 01.01.2013 | Art. 97<sup>bis</sup> | geändert | 47–149 |
 | 26.06.2012 | 01.09.2012 | Art. 59<sup>bis</sup> | geändert | 47–85 |
+| 18.11.2014 | 01.04.2016 | Art. 41, Abs. 1, f) | aufgehoben | 2015-063 |
 | 04.08.2015 | 01.01.2016 | Art. 30, Abs. 2, d) | geändert | 2015-089 |
 | 04.08.2015 | 01.01.2016 | Art. 30, Abs. 2, e) | eingefügt | 2015-089 |
 | 04.08.2015 | 01.01.2016 | Art. 30, Abs. 3 | geändert | 2015-089 |
