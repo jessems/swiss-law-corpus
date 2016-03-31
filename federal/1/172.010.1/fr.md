@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20160101-fr-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20160401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er janvier 2016)
+du 25 novembre 1998 (Etat le 1er avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47, 57c, al. 2, et 57g, al. 1, de la loi du 21 mars 1997
@@ -1059,7 +1059,7 @@ pour toutes les activités qui sont liées à leur mandat.
 48
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1), avec effet au
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au
 1er janv. 2013.
 Nouvelle teneur selon le ch. IV de l’O du 24 nov. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5461).
@@ -1224,9 +1224,34 @@ depuis le 1er janv. 2016 (RO 2015 3989).
 17
 
 172.010.1
-Art. 16
+Art. 15a53
 
 Conseil fédéral et administration fédérale
+
+Collaboration avec les cantons et les autres organes d’exécution
+
+1 Lorsqu’un projet de la Confédération touche à des intérêts cantonaux ou commu-
+
+naux essentiels, le département compétent ou la Chancellerie fédérale y associe de
+manière appropriée les organes cantonaux compétents ainsi que, lorsque c’est opportun, les associations faîtières suisses des communes, des villes et des régions de
+montagne.
+2 Les intérêts essentiels visés à l’al. 1 sont notamment touchés lorsque:
+
+a.
+
+la mise en œuvre du projet incombe en tout ou en partie à des organes cantonaux ou communaux et requiert de leur part des ressources humaines ou
+financières considérables;
+
+b.
+
+des organes cantonaux ou communaux doivent être réorganisés, ou que
+
+c.
+
+des organes cantonaux ou communaux doivent procéder à des modifications
+essentielles du droit.
+
+Art. 16
 
 Conférence des secrétaires généraux
 (art. 53 LOGA)
@@ -1255,12 +1280,23 @@ moyens à utiliser.
 
 a.
 
+53
+
+18
+
 des planifications générales portant sur l’ensemble des domaines de la politique fédérale, telles que les grandes lignes de la politique gouvernementale
 selon l’art. 18 et les objectifs annuels du Conseil fédéral selon l’art. 19
 (plans matériels généraux) ainsi que les plans financiers prévus par la loi
-fédérale du 6 octobre 1989 sur les finances de la Confédération53 et par
-l’ordonnance du 11 juin 1990 sur les finances de la Confédération54;
 
+Introduit par le ch. II de l’O du 11 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 929).
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
+fédérale du 6 octobre 1989 sur les finances de la Confédération54 et par
+l’ordonnance du 11 juin 1990 sur les finances de la Confédération55;
 b.
 
 des planifications spécifiques portant sur certains domaines de la politique
@@ -1281,34 +1317,12 @@ A ces fins, elles collaborent avec les départements.
 5 Les plans établis par le Conseil fédéral ou les départements lient les unités admi-
 
 nistratives inférieures.
-
-53
-
-54
-
-18
-
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 app. ch. 11,
-1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707
-art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6
-1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la LF du 7 oct. 2005
-(RS 611.0).
-[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
-annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
-RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
-
-Organisation du gouvernement et de l’administration. O
-
 Art. 18
 
-172.010.1
-
 Grandes lignes de la politique gouvernementale
-(art. 45bis de la loi du 23 mars 1962 sur les rapports entre les conseils, LREC55)
+(art. 45bis de la loi du 23 mars 1962 sur les rapports entre les conseils, LREC56)
 
-1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politi-
-
-que générale de l’activité gouvernementale pendant une législature.
+1 Les Grandes lignes de la politique gouvernementale indiquent l’orientation politique générale de l’activité gouvernementale pendant une législature.
 2 Elles dressent un bilan de la législature précédente.
 3 Elles fixent les objectifs et les résultats à atteindre, indiquent les mesures prioritai-
 
@@ -1325,9 +1339,37 @@ objectifs annuels du Conseil fédéral précisent les grandes orientations de
 l’activité gouvernementale pour l’année suivante, déterminent les objectifs à atteindre ainsi que les mesures à prendre et indiquent les objets à soumettre aux Chambres
 fédérales.
 
+54
+
+55
+
+56
+
+[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 app. ch. 11,
+1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707
+art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6
+1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la LF du 7 oct. 2005
+(RS 611.0).
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
+art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 art. 16
+ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 app. ch. 1, 1992 641 2344, 1994 360
+2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1 2022 annexe
+ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093, 2001 114 ch. I 1,
+2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3]. Voir actuellement la
+LF du 13 déc. 2002 sur le Parlement (RS 171.10).
+
+19
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 2 Les objectifs annuels constituent la base de la planification des affaires du Conseil
 
-fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance selon la section 5 et de la présentation du rapport de gestion annuel selon l’art. 45 LREC56.
+fédéral selon l’art. 2, du controlling selon l’art. 21, de la surveillance selon la section 5 et de la présentation du rapport de gestion annuel selon l’art. 45 LREC57.
 Art. 20
 
 Objectifs annuels des départements et de la Chancellerie fédérale
@@ -1339,7 +1381,7 @@ avec les planifications gouvernementales et les soumettent au Conseil fédéral 
 qu’il en prenne acte.
 2 Ils font rapport sur leur activité dans le cadre de la présentation du rapport de ges-
 
-tion annuel du Conseil fédéral, conformément à l’art. 45 LREC57.
+tion annuel du Conseil fédéral, conformément à l’art. 45 LREC58.
 Art. 21
 
 Controlling
@@ -1351,32 +1393,10 @@ suivre le déroulement des travaux de façon à atteindre les objectifs.
 
 Département fédéral des finances (DFF). A ces fins, la Chancellerie fédérale et le
 DFF collaborent avec les autres départements.
-
-55
-
-56
-57
-
-[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
-art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 art. 16
-ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 app. ch. 1, 1992 641 2344, 1994 360
-2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1 2022 annexe
-ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093, 2001 114 ch. I 1,
-2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3]. Voir actuellement la
-LF du 13 déc. 2002 sur le Parlement (RS 171.10).
-Voir actuellement la LF du 13 déc. 2002 sur le Parlement (RS 171.10).
-Voir actuellement la LF du 13 déc. 2002 sur le Parlement (RS 171.10).
-
-19
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
 3 Les départements sont responsables du controlling dans leur domaine. Ils s’assu-
 
 rent que leur controlling concorde avec celui du Conseil fédéral.
-Art. 2258
+Art. 2259
 
 Enregistrement de l’activité de l’administration
 
@@ -1385,9 +1405,9 @@ Enregistrement de l’activité de l’administration
 tique des dossiers.
 2 L’utilisation de systèmes de gestion électronique des affaires est régie par l’ordon-
 
-nance GEVER du 30 novembre 201259.
+nance GEVER du 30 novembre 201260.
 
-Section 3a60 Conventions de prestations
+Section 3a61 Conventions de prestations
 Art. 22a
 
 Gestion par conventions sur les prestations
@@ -1397,6 +1417,29 @@ Gestion par conventions sur les prestations
 
 départements ou les services qu’ils désignent passent des conventions de
 prestations avec leurs unités administratives. Celles-ci contiennent au moins:
+
+57
+58
+59
+
+60
+61
+
+20
+
+Voir actuellement la LF du 13 déc. 2002 sur le Parlement (RS 171.10).
+Voir actuellement la LF du 13 déc. 2002 sur le Parlement (RS 171.10).
+Nouvelle teneur selon l’art. 25 ch. 2 de l’O du 30 nov. 2012 sur la gestion électronique
+des affaires dans l’administration fédérale, en vigueur depuis le 1er janv. 2013
+(RO 2012 6669).
+RS 172.010.441
+Introduite par le ch. 1 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle
+comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 a.
 
 les objectifs annuels du Conseil fédéral et des départements, conformément
@@ -1411,13 +1454,6 @@ c.
 les objectifs en matière de prestations et de résultats des groupes de prestations, en règle générale assortis des indicateurs et valeurs cible.
 
 2 Il n’y a pas lieu de conclure de convention de prestations avec:
-
-58
-
-59
-60
-
-20
 
 a.
 
@@ -1459,17 +1495,6 @@ j.
 
 la Commission fédérale de l’électricité;
 
-Nouvelle teneur selon l’art. 25 ch. 2 de l’O du 30 nov. 2012 sur la gestion électronique
-des affaires dans l’administration fédérale, en vigueur depuis le 1er janv. 2013
-(RO 2012 6669).
-RS 172.010.441
-Introduite par le ch. 1 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle
-comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 k.
 
 la Commission fédérale de la communication;
@@ -1494,13 +1519,24 @@ l’art. 38a, al. 5, LOGA.
 Section 4
 
 Information et communication
-(art. 10, 10a, 11, 34, 40 et 54 LOGA)61
+(art. 10, 10a, 11, 34, 40 et 54 LOGA)62
 
 Art. 23
 1 La Chancellerie fédérale est responsable, en collaboration avec les départements,
 
 de l’information de l’Assemblée fédérale, des cantons et du public portant sur les
 décisions et les intentions du Conseil fédéral, ainsi que sur les mesures qu’il prend.
+62
+
+Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
+1er oct. 2002 (RO 2002 2827).
+
+21
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 Elle assure la planification indispensable et élabore les principes régissant la politique de communication du Conseil fédéral.
 2 Les départements et la Chancellerie fédérale répondent de l’information et de la
 
@@ -1513,17 +1549,6 @@ la communication; elle peut arrêter des instructions à cet effet.
 4 S’il y a lieu, le Conseil fédéral peut centraliser l’information et la communication
 
 auprès du président de la Confédération, de la Chancellerie fédérale, d’un département ou d’une unité administrative. L’organe désigné a le droit de donner des instructions.
-
-61
-
-Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
-1er oct. 2002 (RO 2002 2827).
-
-21
-
-172.010.1
-
-Conseil fédéral et administration fédérale
 
 Section 5
 
@@ -1564,7 +1589,14 @@ b.
 2 En règle générale, le contrôle d’une unité administrative est confié à un organe
 
 indépendant de celle-ci.
-Art. 2662
+
+22
+
+Organisation du gouvernement et de l’administration. O
+
+Art. 2663
+
+172.010.1
 
 Contrôle exercé par le Conseil fédéral
 (art. 8, al. 3 et 4, 25, al. 2, let. c et d, 32, let. e, LOGA)
@@ -1572,7 +1604,7 @@ Contrôle exercé par le Conseil fédéral
 Dans l’exercice des tâches de contrôle prévues par la loi, le Conseil fédéral et le président de la Confédération sont assistés par la Chancellerie fédérale. S’il y a lieu
 d’approfondir une question interdépartementale, un groupe de travail selon l’art. 56
 LOGA peut être institué ou des consultants externes selon l’art. 57 LOGA sollicités.
-Art. 2763
+Art. 2764
 
 Contrôle des tâches de la Confédération
 (art. 5 LOGA)
@@ -1583,27 +1615,12 @@ tâches, leurs prestations, leurs procédures et leur organisation en appliquant
 de la nécessité et les principes fixés aux art. 11 et 12; elles pourvoient le cas échéant
 aux adaptions et aux suppressions qui s’imposent.
 2 La Conférence des secrétaires généraux assure la coordination.
-
-62
-63
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 3 L’Administration fédérale des finances coordonne, avec le concours de la Confé-
 
 rence des secrétaires généraux, l’examen prévu à l’al. 1 et l’examen prévu à l’art. 5
-de la loi du 5 octobre 1990 sur les subventions64.65
+de la loi du 5 octobre 1990 sur les subventions65.66
 
-Section 666
+Section 667
 
 Enquête administrative
 
@@ -1617,7 +1634,7 @@ et 26, qui vise à établir si un état de fait exige une intervention d’offic
 2 Elle n’est pas dirigée contre des personnes déterminées. Sont réservées l’enquête
 
 disciplinaire prévue par l’art. 98 de l’ordonnance du 3 juillet 2001 sur le personnel
-de la Confédération67 et les procédures pénales.
+de la Confédération68 et les procédures pénales.
 Art. 27b
 
 Procédures concomitantes
@@ -1625,6 +1642,32 @@ Procédures concomitantes
 1 Une enquête administrative ne doit pas gêner une enquête pénale ni une enquête
 
 effectuée par un organe de surveillance parlementaire.
+
+63
+64
+65
+66
+
+67
+68
+
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+RS 616.1
+Introduite par le ch. 1 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle
+comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5251).
+RS 172.220.111.3
+
+23
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 2 Lorsqu’un conflit de procédure est prévisible, l’autorité qui a ordonné l’ouverture
 
 de l’enquête suspend l’enquête administrative ou y met fin.
@@ -1644,12 +1687,6 @@ Organe chargé de l’enquête
 
 1 Toute enquête administrative doit être confiée à des personnes:
 
-64
-65
-
-66
-67
-
 a.
 
 qui répondent aux critères quant à leur personne, à leurs aptitudes professionnelles et à leurs compétences techniques;
@@ -1661,18 +1698,6 @@ qui n’exercent pas d’activité dans l’unité à contrôler, et
 c.
 
 qui ne mènent pas, en parallèle, dans la même affaire, une enquête disciplinaire ou une autre enquête relevant du droit du personnel.
-RS 616.1
-Introduite par le ch. 1 de l’annexe à l’O du 14 oct. 2015 (Optimisation du nouveau modèle
-comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5251).
-RS 172.220.111.3
-
-23
-
-172.010.1
-
-Conseil fédéral et administration fédérale
 
 2 L’enquête peut être confiée à des personnes extérieures à l’administration fédérale.
 
@@ -1683,7 +1708,7 @@ l’enquête.
 directives; il ne peut pas édicter de décision.
 4 Les dispositions sur la récusation de l’art. 10 de la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative (PA)68 sont applicables par analogie.
+1968 sur la procédure administrative (PA)69 sont applicables par analogie.
 Art. 27e
 
 Mandat
@@ -1691,6 +1716,11 @@ Mandat
 1 L’autorité qui ordonne l’ouverture de l’enquête donne un mandat écrit. Celui-ci
 
 détermine notamment:
+
+69
+
+24
+
 a.
 
 l’objet de l’enquête;
@@ -1726,6 +1756,11 @@ la présentation des rapports;
 i.
 
 les délais à respecter.
+RS 172.021
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
 
 2 Les pièces existantes doivent être fournies avec le mandat.
 
@@ -1746,23 +1781,11 @@ Exécution de l’enquête
 
 1 Pour constater les faits, l’organe chargé de l’enquête procède à l’administration des
 
-preuves conformément à l’art. 12 PA69. L’audition de témoins n’est pas reconnue
+preuves conformément à l’art. 12 PA70. L’audition de témoins n’est pas reconnue
 dans les enquêtes administratives.
 2 Les autorités et les employés de la Confédération touchés par une enquête admi-
 
 nistrative sont tenus de collaborer à la constatation des faits.
-68
-69
-
-24
-
-RS 172.021
-RS 172.021
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
 3 Si, au cours de l’enquête, il doit demander des informations visées par le secret de
 
 fonction à d’autres départements ou à la Chancellerie fédérale, l’organe chargé de
@@ -1792,8 +1815,20 @@ Protection des données personnelles
 
 Tout service administratif appelé à communiquer des données personnelles à
 l’organe chargé de l’enquête doit s’assurer de lui-même que les exigences fixées
-dans la loi fédérale du 19 juin 1992 sur la protection des données70 sont remplies.
+dans la loi fédérale du 19 juin 1992 sur la protection des données71 sont remplies.
+
+70
+71
+
+RS 172.021
+RS 235.1
+
+25
+
+172.010.1
 Art. 27j
+
+Conseil fédéral et administration fédérale
 
 Résultats
 
@@ -1812,17 +1847,7 @@ sonnes touchées par l’enquête des résultats de l’enquête.
 résultats d’une enquête administrative peuvent donner lieu à l’ouverture
 d’autres procédures, prévues en particulier par le droit du personnel.
 
-70
-
-RS 235.1
-
-25
-
-172.010.1
-
-Conseil fédéral et administration fédérale
-
-Chapitre 3a71
+Chapitre 3a72
 Approbation d’actes législatifs cantonaux
 Art. 27k
 
@@ -1859,7 +1884,19 @@ Approbation en l’absence de litige
 En l’absence de litige, le département compétent donne son approbation dans les
 deux mois qui suivent la remise. Il communique son approbation au canton et à la
 Chancellerie fédérale.
+
+72
+
+26
+
+Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
+(RO 2006 1269).
+
+Organisation du gouvernement et de l’administration. O
+
 Art. 27n
+
+172.010.1
 
 Approbation en cas de litige
 (art. 61b, al. 3, LOGA)
@@ -1878,18 +1915,7 @@ dans les deux mois qui suivent la réception des observations du canton.
 
 lui proposant d’approuver l’acte sous réserve ou de refuser l’approbation.
 
-71
-
-26
-
-Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
-(RO 2006 1269).
-
-Organisation du gouvernement et de l’administration. O
-
-172.010.1
-
-Chapitre 3b72
+Chapitre 3b73
 Conventions des cantons entre eux ou avec l’étranger
 Art. 27o
 
@@ -1928,6 +1954,17 @@ Information des cantons tiers
 tiers) de la convention portée à sa connaissance; cette information est effectuée dans
 les 14 jours suivant la réception de la convention sous la forme d’une publication
 dans la Feuille fédérale.
+73
+
+Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
+(RO 2006 1269).
+
+27
+
+172.010.1
+
+Conseil fédéral et administration fédérale
+
 2 Elle mentionne dans cette publication les cantons contractants, le titre de la convention et le service auprès duquel le texte de la convention peut être retiré ou consulté.
 3 Les al. 1 et 2 s’appliquent par analogie aux conventions passées par les cantons
 
@@ -1943,17 +1980,7 @@ compétent.
 
 Chancellerie fédérale désigne le département chargé du dossier et en informe les
 autres départements concernés.
-72
-
-Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
-(RO 2006 1269).
-
-27
-
-172.010.1
 Art. 27s
-
-Conseil fédéral et administration fédérale
 
 Communication des conclusions de l’examen; objection à une
 convention
@@ -1994,6 +2021,12 @@ et de la Chancellerie fédérale
 
 Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque département
 et de la Chancellerie fédérale. Cette ordonnance règle notamment:
+28
+
+Organisation du gouvernement et de l’administration. O
+
+172.010.1
+
 a.
 
 les objectifs, les principes et les compétences décisionnelles du département
@@ -2004,21 +2037,9 @@ b.
 les objectifs, les tâches et les compétences décisionnelles des groupements et
 des offices;
 
-c.73 l’organe du département auquel les unités administratives décentralisées sont
+c.74 l’organe du département auquel les unités administratives décentralisées sont
 rattachées et, pour autant qu’ils ne soient pas définis dans d’autres dispositions, les objectifs, les tâches et les compétences décisionnelles de ces unités.
-
-73
-
-28
-
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
-(RO 2010 3175).
-
-Organisation du gouvernement et de l’administration. O
-
 Art. 29
-
-172.010.1
 
 Règlements d’organisation des départements et de la
 Chancellerie fédérale
@@ -2041,7 +2062,7 @@ c.
 
 la délégation de signature;
 
-d.74
+d.75
 
 le recours des groupements et des offices à des consultants externes.
 
@@ -2071,7 +2092,7 @@ a.
 
 la préparation des affaires du Conseil fédéral;
 
-b.75
+b.76
 
 …
 
@@ -2086,11 +2107,22 @@ la préparation et l’établissement d’actes législatifs fédéraux;
 e.
 
 les principes de l’attribution des compétences décisionnelles au niveau adéquat;
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
+(RO 2010 3175).
+Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+Abrogée par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
+
+29
+
+172.010.1
+
+Conseil fédéral et administration fédérale
 
 f.
 
 la phase préliminaire de la procédure législative, pour autant qu’elle ne soit
-pas réglée dans l’ordonnance du 17 juin 1991 sur la procédure de consultation76;
+pas réglée dans l’ordonnance du 17 juin 1991 sur la procédure de consultation77;
 
 g.
 
@@ -2102,18 +2134,6 @@ h.
 la composition, la nomination, les mandats et les procédures des organes
 d’état-major, de planification et de coordination, ainsi que leurs rapports
 avec le reste de l’administration;
-
-Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-Abrogée par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
-[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
-17 août 2005 sur la consultation (RS 172.061.1).
-
-29
-
-172.010.1
-
-Conseil fédéral et administration fédérale
 
 i.
 
@@ -2135,28 +2155,22 @@ m. la coordination de l’information et de la communication.
 
 Section 2
 Autorisation de procéder à des actes pour un Etat étranger et pour des
-tribunaux internationaux77
+tribunaux internationaux78
 Art. 31
 1 Dans leur domaine, les départements et la Chancellerie fédérale décident des auto-
 
 risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs
-publics, prévues à l’art. 271, ch. 1, du code pénal78.
+publics, prévues à l’art. 271, ch. 1, du code pénal79.
 1bis Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à
 la coopération avec les tribunaux internationaux chargés de poursuivre les violations
-graves du droit international humanitaire79 sont octroyées par l’Office fédéral de la
-justice.80
+graves du droit international humanitaire80 sont octroyées par l’Office fédéral de la
+justice.81
 2 Les cas d’importance majeure, sur le plan politique ou autre, doivent être soumis
 
 au Conseil fédéral.
 3 Les décisions doivent être communiquées au Ministère public de la Confédération
 
-et aux départements concernés.81
-
-Section 3
-
-…
-
-Art. 3282
+et aux départements concernés.82
 
 77
 78
@@ -2167,6 +2181,8 @@ Art. 3282
 
 30
 
+[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
+17 août 2005 sur la consultation (RS 172.061.1).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
 RS 311.0
@@ -2175,17 +2191,22 @@ Introduit par le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depui
 (RO 2004 433).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
-Abrogé par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
 
 Organisation du gouvernement et de l’administration. O
 
-Section 4
+Section 3
 
 172.010.1
 
 …
 
-Art. 3383
+Art. 3283
+
+Section 4
+
+…
+
+Art. 3384
 
 Section 5
 
@@ -2194,7 +2215,7 @@ Abrogation du droit en vigueur
 Art. 34
 L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à
 la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code
-pénal84 est abrogé.
+pénal85 est abrogé.
 
 Section 6
 
@@ -2206,9 +2227,9 @@ Art. 35
 1999.
 2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
 
-1999 sur l’organisation de la Chancellerie fédérale85.
+1999 sur l’organisation de la Chancellerie fédérale86.
 
-Disposition transitoire de la modification du 26 novembre 200886
+Disposition transitoire de la modification du 26 novembre 200887
 1 Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011,
 
 les départements procèdent au remplacement des membres des commissions qu’ils
@@ -2217,24 +2238,18 @@ ont instituées avant le 1er janvier 2009.
 
 l’art. 8f ne s’applique qu’aux membres des commissions nouvellement instituées.
 
-Disposition transitoire de la modification du 27 novembre 200987
-Les indemnités versées aux membres des commissions extraparlementaires sont
-adaptées aux dispositions de la modification du 27 novembre 2009 de la présente
-ordonnance dans les meilleurs délais, mais au plus tard pour le début de la nouvelle
-législature du Conseil national.
-
 83
 84
 85
 86
 87
 
+Abrogé par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
 Abrogé par le ch. I de l’O du 16 janv. 2008, avec effet au 1er fév. 2008 (RO 2008 191).
 [RO 1971 1053]
 [RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7. RO 2008 5153
 art. 11]. Cette O est entrée en vigueur le 1er juin 1999.
 RO 2008 5949
-RO 2009 6137
 
 31
 
@@ -2242,7 +2257,13 @@ RO 2009 6137
 
 Conseil fédéral et administration fédérale
 
-Dispositions transitoires de la modification du 30 juin 201088
+Disposition transitoire de la modification du 27 novembre 200988
+Les indemnités versées aux membres des commissions extraparlementaires sont
+adaptées aux dispositions de la modification du 27 novembre 2009 de la présente
+ordonnance dans les meilleurs délais, mais au plus tard pour le début de la nouvelle
+législature du Conseil national.
+
+Dispositions transitoires de la modification du 30 juin 201089
 Si le rattachement à l’administration décentralisée d’une unité administrative au sens
 de l’annexe 1 a des effets sur le statut de la caisse de pensions de cette unité, ceux-ci
 ne se réalisent qu’avec la modification des dispositions d’organisation de la loi
@@ -2252,15 +2273,17 @@ vertu de l’art. 8, al. 2, seront réexaminées et intégrées dans cette annex
 prochain renouvellement intégral, conformément à l’art. 57d LOGA.
 
 88
+89
 
 32
 
+RO 2009 6137
 RO 2010 3175
 
 Organisation du gouvernement et de l’administration. O
 
 172.010.1
-Annexe 189
+Annexe 190
 (art. 8, al. 1)
 
 Liste des unités de l’administration fédérale
@@ -2296,7 +2319,7 @@ Aucun
 participation majoritaire:
 Aucune
 
-89
+90
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 30 juin 2010 (RO 2010 3175). Mise à jour
 selon le ch. I de l’O du 27 oct. 2010 (RO 2010 5047), l’art. 15 de l’O du 20 avril 2011
@@ -2926,7 +2949,7 @@ Organisation du gouvernement et de l’administration. O
 
 172.010.1
 
-Annexe 290
+Annexe 291
 (art. 8, al. 2, 8e, al. 2, let. gbis, 8n, al. 2, 8o, al. 2, 8p, al. 2, et 8q, al. 2)
 
 Commissions extraparlementaires
@@ -2968,7 +2991,7 @@ Commission fédérale de sécurité nucléaire
 Commission fédérale pour la protection de la nature et du paysage
 Commission fédérale pour la recherche énergétique
 
-90
+91
 
 Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. I 2 al. 2
 de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631). Mise à jour
@@ -3201,7 +3224,7 @@ pour des projets pilotes
 Commission fédérale d’experts en matière de registre de
 commerce
 Commission fédérale en matière de poursuite et de faillite
-Commission fédérale des migrations91
+Commission fédérale des migrations92
 
 Commissions extraparlementaires de suivi du marché: types de
 commission, montant de l’indemnité et département compétent
@@ -3288,10 +3311,10 @@ DETEC
 Autorité indépendante d’examen des M1
 plaintes en matière de radio-télévision
 
-91
+92
 
 La désignation de la commission a été adaptée en application de l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2016.
+17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
 
 51
 
@@ -3335,9 +3358,9 @@ en francs
 Organisation du gouvernement et de l’administration. O
 
 172.010.1
-Annexe 392
+Annexe 393
 
-92
+93
 
 Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Abrogée par le ch. II al. 2 de l’O du
 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
