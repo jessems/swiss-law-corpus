@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.410"
 title: "Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81791/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/81796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16595"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -59,24 +60,34 @@ Begriffe
 Im Sinne dieses Gesetzes sind:
 a) öffentliche Organe: Regierungsrat, Erziehungsrat, Behörden, Kommissionen,
 Verwaltungsstellen und Anstalten des Kantons, der Bezirke und Gemeinden.
-Ebenfalls als öffentliche Organe gelten Organisationen und Personen des öffentlichen und privaten Rechts, soweit sie mit der Erfüllung öffentlicher
-Aufgaben betraut sind.
-
-SRSZ 1.1.2015
+Ebenfalls als öffentliche Organe gelten Organisationen und Personen des öfSRSZ 1.2.2016
 
 1
 
 140.410
-b) amtliche Dokumente: Aufzeichnungen, welche die Erfüllung einer öffentlichen Aufgabe betreffen, unabhängig von der Darstellungsform und vom Informationsträger. Ausgenommen sind Aufzeichnungen, die nicht fertig gestellt oder ausschliesslich für den persönlichen Gebrauch bestimmt sind.
-c) Personendaten: Informationen, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person beziehen.
-d) besonders schützenswerte Personendaten: Angaben über die religiöse, weltanschauliche oder politische Ansicht, Zugehörigkeit und Betätigung, über
+
+b)
+
+c)
+d)
+
+e)
+f)
+
+g)
+
+fentlichen und privaten Rechts, soweit sie mit der Erfüllung öffentlicher
+Aufgaben betraut sind.
+amtliche Dokumente: Aufzeichnungen, welche die Erfüllung einer öffentlichen Aufgabe betreffen, unabhängig von der Darstellungsform und vom Informationsträger. Ausgenommen sind Aufzeichnungen, die nicht fertig gestellt oder ausschliesslich für den persönlichen Gebrauch bestimmt sind.
+Personendaten: Informationen, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person beziehen.
+besonders schützenswerte Personendaten: Angaben über die religiöse, weltanschauliche oder politische Ansicht, Zugehörigkeit und Betätigung, über
 den persönlichen Geheimbereich, insbesondere den seelischen, geistigen
 oder körperlichen Zustand, über die Rassenzugehörigkeit, über Massnahmen
 der Sozialhilfe sowie über polizeiliche Ermittlungen, Strafverfahren, Straftaten und die dafür verhängten Strafen oder Massnahmen.
-e) Datensammlung: Bestand von Personendaten, der so aufgebaut ist, dass die
+Datensammlung: Bestand von Personendaten, der so aufgebaut ist, dass die
 Daten nach den betroffenen Personen erschliessbar sind.
-f) Bearbeiten von Personendaten: jeder Umgang mit Personendaten, unabhängig von den angewandten Mitteln und Verfahren, wie das Beschaffen, Aufbewahren, Verändern, Verknüpfen, Bekanntgeben, Veröffentlichen, Archivieren oder Vernichten.
-g) betroffene Person: natürliche oder juristische Person, über die Personendaten bearbeitet werden.
+Bearbeiten von Personendaten: jeder Umgang mit Personendaten, unabhängig von den angewandten Mitteln und Verfahren, wie das Beschaffen, Aufbewahren, Verändern, Verknüpfen, Bekanntgeben, Veröffentlichen, Archivieren oder Vernichten.
+betroffene Person: natürliche oder juristische Person, über die Personendaten bearbeitet werden.
 
 II. Recht auf Zugang zu amtlichen Dokumenten
 §5
@@ -100,14 +111,14 @@ Ausnahmen
 Kein Anspruch auf Zugang besteht für:
 a) amtliche Dokumente von Administrativuntersuchungen und Disziplinarverfahren sowie von hängigen verwaltungsrechtlichen Einsprache- und Beschwerdeverfahren;
 b) amtliche Dokumente aus internen Mitberichtsverfahren;
-c) amtliche Dokumente aus nicht öffentlichen Verhandlungen. Beschlüsse sind
-unter Vorbehalt von Abs. 2 zugänglich.
 
 1
 
 2
 
 140.410
+c) amtliche Dokumente aus nicht öffentlichen Verhandlungen. Beschlüsse sind
+unter Vorbehalt von Abs. 2 zugänglich.
 2
 Der Zugang zu amtlichen Dokumenten wird aufgeschoben, eingeschränkt oder
 verweigert, wenn ihm überwiegende öffentliche oder private Interessen entgegenstehen.
@@ -127,7 +138,6 @@ von Dritten freiwillig und unter Zusicherung der Geheimhaltung mitgeteilt
 worden sind;
 b) die Offenlegung von Tatsachen zur Folge hätte, die dem Berufs-, Geschäftsoder Fabrikationsgeheimnis unterliegen oder die urheberrechtlich geschützt
 sind.
-
 §7
 
 Adressat und Inhalt des Gesuchs
@@ -156,16 +166,18 @@ Personendaten müssen richtig und, soweit es der Zweck des Bearbeitens verlangt,
 3
 Personendaten dürfen nur zu dem Zweck bearbeitet werden, der bei der Beschaffung angegeben wurde, der aus den Umständen ersichtlich oder gesetzlich
 vorgesehen ist.
-4
-Personendaten müssen durch angemessene technische und organisatorische
-Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 140.410
+Personendaten müssen durch angemessene technische und organisatorische
+Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
+
+4
+
 §9
 
 b) Rechtsgrundlage
@@ -217,25 +229,24 @@ ausdrücklich vorgesehen, kann auf die Information verzichtet werden.
 3. Bekanntgabe von Personendaten
 a) Grundsätze
 
-1
 Andern öffentlichen Organen und Privaten dürfen bekannt gegeben werden:
 a) Name, Vorname, Adresse und Geburtsdatum einer Person;
 b) Daten, welche die betroffene Person allgemein zugänglich gemacht hat.
 2
 Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten
-Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben,
-wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
+Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Weg1
 
 4
 
 140.410
+zugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben,
+wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
+3
 Systematisch geordnet dürfen Daten im Sinne von Abs. 1 und 2 nur bekannt
 gegeben werden, wenn sich der Empfänger der Daten ausdrücklich dazu verpflichtet, sie ausschliesslich für schützenswerte ideelle Zwecke zu verwenden
 und sie nicht an Dritte weiterzugeben.
 4
 Die Datensperre gemäss § 13 bleibt vorbehalten.
-3
-
 § 13
 
 b) Datensperre
@@ -280,18 +291,17 @@ Besonders schützenswerte Personendaten dürfen durch ein Abrufverfahren nur
 zugänglich gemacht werden, wenn das Gesetz es ausdrücklich vorsieht.
 1
 
+SRSZ 1.2.2016
+
+5
+
+140.410
 § 17
 
 f) Veröffentlichung
 
 Personendaten können veröffentlicht werden, wenn:
 a) die Publikation gesetzlich vorgesehen ist, oder
-
-SRSZ 1.1.2015
-
-5
-
-140.410
 b) daran ein allgemeines Interesse besteht und die Publikation keine besonders
 schützenswerten Personendaten enthält, oder
 c) die betroffene Person dazu ihre Einwilligung gibt.
@@ -351,16 +361,13 @@ Polizei übergeben werden.
 6
 
 140.410
-§ 22
+§ 22 6
 
 d) Archivieren und Vernichten
 
-Personendaten, die nicht mehr benötigt werden, sind zu archivieren, zu anonymisieren oder zu vernichten.
-2
-Der Regierungsrat erlässt Vorschriften über die Aktenübernahme durch das
-Staatsarchiv, die Benutzung archivierter Bestände und Sperrfristen.
-1
-
+Personendaten, die von den öffentlichen Organen zur Erfüllung ihrer Aufgaben
+nicht mehr benötigt werden, sind unter Vorbehalt gesetzlicher Löschungspflichten aufzubewahren, soweit erforderlich zu anonymisieren, zu archivieren oder zu
+vernichten.
 § 23
 
 5. Rechte der betroffenen Person
@@ -400,19 +407,17 @@ werden, wenn
 a) wichtige öffentliche Interessen oder besonders schutzwürdige Interessen
 Dritter es erfordern, oder
 b) die Daten ausschliesslich zu einem nicht personenbezogenen Zweck bearbeitet werden.
-
+2
+Können der betroffenen Person Auskunft oder Einsicht nicht gewährt werden,
+weil diese sie zu stark belasten würde oder andere wichtige Gründe dagegen
+sprechen, so kann sie einer Person ihres Vertrauens gegeben werden.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 7
 
 140.410
-Können der betroffenen Person Auskunft oder Einsicht nicht gewährt werden,
-weil diese sie zu stark belasten würde oder andere wichtige Gründe dagegen
-sprechen, so kann sie einer Person ihres Vertrauens gegeben werden.
-2
-
 § 26
 
 d) Berichtigung, Unterlassung
@@ -439,25 +444,25 @@ Massgabe der Bestimmungen über den Datenschutz zuständig ist das öffentliche
 Organ, das die betreffenden Personendaten bearbeitet.
 1
 
-§ 28
+§ 28 7
 
 2. Beauftragte Person für Öffentlichkeit und Datenschutz
 a) Wahl und Stellung
 
-Der Regierungsrat wählt jeweils für eine Amtsdauer eine Person als Beauftragte
+Der Kantonsrat wählt jeweils für eine Amtsdauer eine Person als Beauftragte
 für Öffentlichkeit und Datenschutz sowie eine Stellvertretung.
 2
-Die beauftragte Person für Öffentlichkeit und Datenschutz erfüllt ihre Aufgaben
-unabhängig und selbstständig. Administrativ ist sie einem Departement oder der
-Staatskanzlei zugeordnet.
+Die beauftragte Person für Öffentlichkeit und Datenschutz:
+a) steht unter der Oberaufsicht des Kantonsrates;
+b) beantragt dem Kantonsrat die Bewilligung der für die Aufgabenerfüllung
+erforderlichen finanziellen Mittel und verfügt darüber;
+c) erfüllt ihre Aufgaben unabhängig und selbstständig;
+d) ist administrativ einem Departement oder der Staatskanzlei zugeordnet.
 3
-Sie steht unter der Oberaufsicht des Kantonsrates, beantragt ihm die Bewilligung der für die Aufgabenerfüllung erforderlichen finanziellen Mittel und verfügt
-darüber.
-4
-Der Regierungsrat ist unter Wahrung der Rechte des Kantonsrates gemäss
-Abs. 3 ermächtigt, die Aufgaben der beauftragten Person für Öffentlichkeit und
-Datenschutz einer geeigneten Person bzw. Stelle eines andern Kantons zu übertragen oder mit andern Kantonen ein gemeinsames Organ für diese Aufgaben
-einzurichten.
+Der Regierungsrat ist unter Wahrung der Rechte des Kantonsrates ermächtigt,
+die Aufgaben der beauftragten Person für Öffentlichkeit und Datenschutz einer
+geeigneten Person bzw. Stelle eines anderen Kantons zu übertragen oder mit
+anderen Kantonen ein gemeinsames Organ für diese Aufgaben einzurichten.
 1
 
 § 29
@@ -465,12 +470,12 @@ einzurichten.
 b) Aufgaben
 
 Die beauftragte Person für Öffentlichkeit und Datenschutz ist kantonales Kontrollorgan im Sinne des Bundesgesetzes über den Datenschutz und:
-8
-
-140.410
 a) überwacht die Anwendung der Vorschriften über das Öffentlichkeitsprinzip
 und den Datenschutz;
 b) berät die Behörden bei der Anwendung der Vorschriften über das Öffentlichkeitsprinzip und den Datenschutz;
+8
+
+140.410
 c) nimmt Stellung zu Entwürfen von Erlassen und zu Massnahmen, die für den
 Zugang zu amtlichen Dokumenten oder für den Datenschutz von erheblicher
 Bedeutung sind;
@@ -486,7 +491,7 @@ Datenschutz betreffen;
 d) mit den Kontrollorganen der andern Kantone, des Bundes und des Auslandes zusammenarbeitet;
 e) dem Kantonsrat sowie den Bezirken und Gemeinden gegenüber Rechenschaft über ihre Tätigkeit ablegt und sie sowie die Öffentlichkeit periodisch
 über wichtige Feststellungen und Beurteilungen informiert.
-§ 30 6
+§ 30 8
 
 c) Befugnisse
 
@@ -515,17 +520,17 @@ Die beauftragte Person für Öffentlichkeit und Datenschutz, ihre Stellvertretun
 sowie ihre Hilfspersonen sind in Bezug auf Informationen und Personendaten,
 die sie bei ihrer Tätigkeit erfahren, zur gleichen Verschwiegenheit verpflichtet
 wie das zuständige öffentliche Organ.
-SRSZ 1.1.2015
-
-9
-
-140.410
 § 32
 
 3. Verfahren
 a) Gesuch
 
 Ansprüche nach diesem Gesetz können mündlich oder schriftlich beim zuständigen öffentlichen Organ geltend gemacht werden.
+SRSZ 1.2.2016
+
+9
+
+140.410
 § 33
 
 b) Stellungnahme
@@ -555,7 +560,7 @@ zuständigen öffentlichen Organ still.
 Kommt eine Schlichtung zu Stande, ist das Gesuch erledigt. Wird keine
 Schlichtung erzielt, gibt die beauftragte Person für Öffentlichkeit und Datenschutz eine schriftliche Empfehlung ab.
 
-§ 35 7
+§ 35 9
 
 d) Verfügung und Rechtsmittel
 
@@ -567,34 +572,35 @@ Das zuständige öffentliche Organ entscheidet über das Gesuch mit einer Verfü
 Gegen die Verfügung sind die Rechtsmittel nach Massgabe des Verwaltungsrechtspflegegesetzes zulässig.
 1
 
-§ 36 8
+§ 36 10
 
 4. Anwendbares Verfahrensrecht
 
-1
 Das Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und
 Datenschutz ist formlos.
 2
-Im Übrigen richten sich Verfahren und Rechtsschutz nach dem Verwaltungsrechtspflegegesetz. 9
+Im Übrigen richten sich Verfahren und Rechtsschutz nach dem Verwaltungsrechtspflegegesetz. 11
+1
 
-10
-
-140.410
 § 37
 
 5. Gebühren und Entgelte
 
 Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe
 der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-Schwyz 10 erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
+Schwyz 12 erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
 2
 Keine Gebühr wird erhoben:
+1
+
+10
+
+140.410
 a) wenn der Zugang zu amtlichen Dokumenten einen geringen Aufwand erfordert;
 b) für die Bearbeitung von Gesuchen, welche die eigenen Personendaten betreffen.
 3
 Im Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und
 Datenschutz werden keine Verfahrenskosten erhoben und keine Parteientschädigungen ausgerichtet.
-1
 
 V. Strafbestimmung
 § 38
@@ -607,6 +613,7 @@ verwendet oder sie an Dritte weitergibt (§ 12 Abs. 3);
 b) wer für nicht personenbezogene Zwecke überlassene Personendaten zweckwidrig verwendet oder sie an Dritte weitergibt (§ 19 Abs. 2);
 c) wer als beauftragte Person gemäss § 20 ohne ausdrückliche Ermächtigung
 des Auftrag gebenden öffentlichen Organs Personendaten für sich oder andere verwendet oder anderen bekannt gibt.
+
 VI. Schlussbestimmungen
 § 39
 
@@ -619,26 +626,26 @@ einem öffentlichen Organ erstellt oder empfangen wurden.
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992 11 aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 1992 13 aufgehoben.
 § 41
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-SRSZ 1.1.2015
-
-11
-
-140.410
 a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom
-14. Mai 1987 12
+14. Mai 1987 14
 
 § 14
 Die Einwohnerkontrolle darf Dritten Personendaten nach Massgabe von § 12 des
 Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz bekannt
 geben.
 Abs. 2 und 3 werden aufgehoben.
-b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987 13
+SRSZ 1.2.2016
+
+11
+
+140.410
+b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 1987 15
 
 § 1 Abs. 1
 1
@@ -671,10 +678,7 @@ und massgebend.
 Abschnittstitel B und § 8
 werden aufgehoben
 c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April
-1977 14
-12
-
-140.410
+1977 16
 
 § 14 Abs. 3 (neu)
 3
@@ -684,8 +688,11 @@ Anhang: Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 Rechts- und Justizkommission (erster Spiegelstrich)
 − Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und
 Datenschutz
+12
+
+140.410
 d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März
-2000 15
+2000 17
 
 § 4 Abs. 1 und 5
 1
@@ -697,7 +704,7 @@ Daten zu machen und die betroffene Person nicht zu informieren.
 Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der
 Verwaltung und den Datenschutz, soweit das Bundesrecht oder Spezialerlasse
 nichts anderes bestimmen.
-§ 42 16
+§ 42 18
 
 Referendum, Publikation, Inkrafttreten
 
@@ -706,13 +713,13 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 17
+des Inkrafttretens. 19
 1
 
 1
-
-GS 21-153 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b) und
-vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+GS 21-153 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b),
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21.
+Oktober 2015 (GO-KR, GS 24-48a) und vom 18. November 2015 (ArchG, GS 24-57a).
 2
 Angenommen an der Volksabstimmung vom 24. Februar 2008 mit 24 781 Ja gegen 9011
 Nein.
@@ -723,37 +730,37 @@ SRSZ 451.100.
 5
 Abs. 2 in der Fassung vom 17. Dezember 2008.
 6
-Abs. 3 in der Fassung vom 17. Dezember 2013.
+Fassung vom 18. November 2015.
 7
-Abs. 3 in der Fassung vom 17. Dezember 2013.
+Fassung vom 21. Oktober 2015.
 8
-Abs. 2 in der Fassung vom 17. Dezember 2013.
+Abs. 3 in der Fassung vom 17. Dezember 2013.
 9
-SRSZ 234.110.
+Abs. 3 in der Fassung vom 17. Dezember 2013.
 10
-SRSZ 173.111.
+Abs. 2 in der Fassung vom 17. Dezember 2013.
 11
-SRSZ 140.410; GS 18-215.
+SRSZ 234.110.
 12
+SRSZ 173.111.
+13
+SRSZ 140.410; GS 18-215.
+14
 SRSZ 111.110; GS 17-659.
-
-SRSZ 1.1.2015
-
-13
-
-140.410
-13
-
-SRSZ 140.200; GS 17-681.
-SRSZ 142.110; GS 16-841.
 15
-SRSZ 520.110; GS 19-572.
+SRSZ 140.200; GS 17-681.
 16
-Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+SRSZ 142.110; GS 16-841.
 17
+SRSZ 520.110; GS 19-572.
+18
+Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+19
 Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderungen vom 17. Dezember 2008
-am 1. Januar 2009 (Abl 2009 307) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
-2974) in Kraft getreten.
-14
+am 1. Januar 2009 (Abl 2009 307), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
+2974), vom 21. Oktober 2015 am 1. April 2016 (Abl 2016 434) und vom 18. November 2015
+am 1. April 2016 (Abl 2016 563) in Kraft getreten.
 
-14
+SRSZ 1.2.2016
+
+13
