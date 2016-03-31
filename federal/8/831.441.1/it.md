@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordinanza del 18 aprile 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (OPP 2)"
 short: "OPP 2"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20160101-it-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20160401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.441.1
 
 (OPP 2)
-del 18 aprile 1984 (Stato 1° gennaio 2016)
+del 18 aprile 1984 (Stato 1° aprile 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 97 capoverso 1 della legge federale del 25 giugno 19821
@@ -787,7 +787,7 @@ Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2
 RS 831.42
 RS 831.425
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta
 mod. è tenuto conto in tutto il presente testo.
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. O
@@ -2923,26 +2923,24 @@ Applicabilità delle prescrizioni in materia d’investimenti ad altri
 istituti della previdenza professionale
 (art. 71 cpv. 1 LPP)
 
-Le disposizioni della presente sezione si applicano per analogia anche a:
+Le disposizioni della presente sezione si applicano per analogia anche:
 a.
 
-le fondazioni di finanziamento;
+alle fondazioni di previdenza di cui all’articolo 89a capoverso 6 del Codice
+civile184;
 
 b.
 
-i fondi padronali di previdenza;
+al fondo di garanzia.
 
-c.
-
-il fondo di garanzia.
-
-Art. 60184
+Art. 60185
 
 180
 181
 182
 183
 184
+185
 
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1709).
@@ -2950,8 +2948,9 @@ Introdotto dal n. I dell’O del 1° giu. 1993, in vigore dal 1° lug. 1993
 (RU 1993 1881).
 Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 3435).
-Nuovo testo giusta il n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 3435).
+Nuovo testo giusta il n. I dell’O del 24 feb. 2016, in vigore dal 1° apr. 2016
+(RU 2016 975).
+RS 210
 Abrogato dal n. I dell’O del 1° apr. 2009, con effetto dal 1° giu. 2009 (RU 2009 1667).
 
 43
@@ -2960,7 +2959,7 @@ Abrogato dal n. I dell’O del 1° apr. 2009, con effetto dal 1° giu. 2009 (RU 
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Capitolo 5:185 Acquisto, salario assicurabile e reddito assicurabile
+Capitolo 5:186 Acquisto, salario assicurabile e reddito assicurabile
 Art. 60a
 
 Acquisto
@@ -2973,14 +2972,14 @@ in base a principi tecnici riconosciuti, su cui si fonda il piano di previdenza 
 
 nella misura in cui questo supera la somma, compresi gli interessi, dei contributi
 massimi deducibili annualmente dal reddito a partire dai 24 anni giusta l’articolo 7
-capoverso 1 lettera a dell’ordinanza del 13 novembre 1985186 sulla legittimazione
+capoverso 1 lettera a dell’ordinanza del 13 novembre 1985187 sulla legittimazione
 alle deduzioni fiscali per i contributi a forme di previdenza riconosciute. Gli interessi
 sono calcolati in base al tasso d’interesse minimo LPP in vigore per gli anni corrispondenti.
 3 Se un assicurato dispone di un avere di libero passaggio che non doveva essere
 
-trasferito in un istituto di previdenza giusta gli articoli 3 e 4 capoverso 2bis LFLP187,
+trasferito in un istituto di previdenza giusta gli articoli 3 e 4 capoverso 2bis LFLP188,
 l’ammontare massimo della somma di acquisto è ridotto di questo importo.
-Art. 60b188
+Art. 60b189
 
 Casi speciali
 (art. 79b cpv. 2 LPP)
@@ -2997,7 +2996,7 @@ non hanno ancora riscattato tutte le prestazioni regolamentari di procedere al r
 limite di riscatto giusta il capoverso 1 primo periodo non è applicabile se
 l’assicurato fa trasferire i diritti o gli averi previdenziali acquisiti all’estero, a condizione che:
 
-185
+186
 
 a.
 
@@ -3015,9 +3014,9 @@ imposte dirette federali, cantonali e comunali.
 
 Introdotto dal n. I dell’O del 27 nov. 2000 (RU 2000 3086). Nuovo testo giusta il n. I
 dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
-186 RS 831.461.3
-187 RS 831.42
-188 Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
+187 RS 831.461.3
+188 RS 831.42
+189 Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011
 (RU 2010 4587).
 
 44
@@ -3055,13 +3054,13 @@ Nei casi in cui il rimborso di un prelievo anticipato per la promozione della pr
 d’abitazioni giusta l’articolo 30d capoverso 3 lettera a LPP non è più consentito, il
 regolamento dell’istituto di previdenza può permettere acquisti volontari, a condizione che questi, aggiunti ai prelievi anticipati, non superino le prestazioni previdenziali massime previste dal medesimo.
 
-Capitolo 6:189 Disposizioni speciali
-Art. 60e190
+Capitolo 6:190 Disposizioni speciali
+Art. 60e191
 
-Emolumento per compiti particolari191
+Emolumento per compiti particolari192
 
 1 Nei casi di cui all’articolo 86a capoverso 5 LPP, è riscosso un emolumento se la
-comunicazione di dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969192 sulle tasse e spese nella procedura amministrativa.
+comunicazione di dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969193 sulle tasse e spese nella procedura amministrativa.
 2 Per le pubblicazioni di cui all’articolo 86a capoverso 4 LPP è riscosso un emolu-
 
 mento a copertura delle spese.
@@ -3069,15 +3068,15 @@ mento a copertura delle spese.
 
 tato o per altri gravi motivi.
 
-189
 190
 191
+192
 
 Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2909).
 Originario art. 60b (RU 2005 5257).
 Introdotto dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
 (RU 2011 3435).
-192 RS 172.041.0
+193 RS 172.041.0
 
 45
 
@@ -3085,32 +3084,31 @@ Introdotto dal n. I dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Art. 60ebis 193 Diritto di ricorso dell’UFAS
+Art. 60ebis 194 Diritto di ricorso dell’UFAS
 L’UFAS è legittimato a interporre ricorso al Tribunale federale contro le decisioni
 dei tribunali cantonali e del Tribunale amministrativo federale.
 
-Capitolo 7:194 Disposizioni finali
-Sezione 1: Abrogazione e modifica del diritto vigente195
-Art. 60f 196
+Capitolo 7:195 Disposizioni finali
+Sezione 1: Abrogazione e modifica del diritto vigente196
+Art. 60f 197
 
 Diritto previgente: abrogazione
 
-1 L’ordinanza del 7 dicembre 1987197 sulle deroghe all’obbligo del segreto nella
+1 L’ordinanza del 7 dicembre 1987198 sulle deroghe all’obbligo del segreto nella
 
 previdenza professionale e sull’obbligo d’informazione degli organi dell’AVS/AI è
 abrogata.
-2 L’ordinanza del 17 febbraio 1988198 sulla costituzione in pegno di diritti degli
-istituti di previdenza è abrogata.199
+2 L’ordinanza del 17 febbraio 1988199 sulla costituzione in pegno di diritti degli
+istituti di previdenza è abrogata.200
 
 Art. 61
 
 Ordinanza sull’assicurazione per la vecchiaia e i superstiti
 
-L’ordinanza del 31 ottobre 1947200 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
-…201
-Art. 62202
+L’ordinanza del 31 ottobre 1947201 sull’assicurazione per la vecchiaia e per i superstiti è modificata come segue:
+…202
+Art. 62203
 
-193
 194
 195
 196
@@ -3120,6 +3118,7 @@ Art. 62202
 200
 201
 202
+203
 
 46
 
@@ -3143,13 +3142,13 @@ Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. O
 
 831.441.1
 
-Sezione 1a:203
+Sezione 1a:204
 Disposizioni d’esecuzione relative alla lettera e delle disposizioni
 transitorie della 1a revisione della LPP
 Art. 62a
 1 L’età ordinaria di pensionamento delle donne nella legge federale del 20 dicembre
 
-1946204 su l’assicurazione per la vecchiaia e per i superstiti vale anche come età
+1946205 su l’assicurazione per la vecchiaia e per i superstiti vale anche come età
 ordinaria di pensionamento delle donne nella LPP (art. 13 LPP).
 2 Questa età di pensionamento è parimenti determinante per:
 
@@ -3169,7 +3168,7 @@ c.
 l’aliquota di conversione applicabile al momento di calcolare la rendita di
 invalidità secondo l’articolo 24 capoverso 2 LPP.
 
-Sezione 1b:205
+Sezione 1b:206
 Disposizioni transitorie relative alle disposizioni d’esecuzione della
 lettera e delle disposizioni transitorie della 1a revisione della LPP
 Art. 62b
@@ -3188,12 +3187,12 @@ cento.
 
 conversione della rendita è adeguata di conseguenza.
 
-203
+204
 
 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279
 4653).
-204 RS 831.10
-205 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279
+205 RS 831.10
+206 Introdotta dal n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4279
 4653).
 
 47
@@ -3248,8 +3247,8 @@ Sezione 2: Entrata in vigore
 Art. 63
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
-Disposizioni finali della modifica del 23 ottobre 2002206
-Disposizioni finali della modifica del 24 marzo 2004207
+Disposizioni finali della modifica del 23 ottobre 2002207
+Disposizioni finali della modifica del 24 marzo 2004208
 1 Gli istituti di previdenza devono adeguare entro il 31 dicembre 2004 i propri rego-
 
 lamenti e la loro organizzazione alle nuove disposizioni introdotte dalla presente
@@ -3260,12 +3259,12 @@ immobiliari ai sensi dell’articolo 58 capoverso 2 lettera b già esistenti al 
 dell’entrata in vigore della presente modifica, le nuove limitazioni si applicano a
 partire dal 1° gennaio 2006.
 
-206
+207
 
 RU 2002 3904. Abrogate dal n. IV 50 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
-207 RU 2004 1709
+208 RU 2004 1709
 
 48
 
@@ -3273,7 +3272,7 @@ Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. O
 
 831.441.1
 
-Disposizioni finali della modifica del 18 agosto 2004208
+Disposizioni finali della modifica del 18 agosto 2004209
 a. Aliquota minima di conversione ed età ordinaria di pensionamentoper determinate classi di età
 (lett. b delle disposizioni transitorie della 1a revisione della LPP)
 
@@ -3345,7 +3344,7 @@ Se il diritto a una prestazione per superstiti o d’invalidità nasce dopo il 3
 percepito prima del 1° gennaio 2005, esso è aumentato del 5,9 per cento a partire da
 questa data.
 
-208
+209
 
 RU 2004 4279 4653
 
@@ -3361,7 +3360,7 @@ d. Disposizioni regolamentari in caso di liquidazione parziale o totale
 I regolamenti e gli accordi devono essere adeguati al più tardi entro tre anni
 dall’entrata in vigore della presente modifica.
 
-Disposizioni finali della modifica del 10 giugno 2005209
+Disposizioni finali della modifica del 10 giugno 2005210
 a. Adeguamento formale
 Gli istituti di previdenza devono adeguare formalmente i loro regolamenti entro un
 termine di due anni dall’entrata in vigore della presente modifica.
@@ -3378,19 +3377,19 @@ Per le persone già assicurate presso di loro al 31 dicembre 2005, gli istituti 
 pensionamento inferiore a 58 anni durante cinque anni a contare dalla data
 dell’entrata in vigore della presente modifica.
 
-Disposizione finale della modifica del 19 settembre 2008210
+Disposizione finale della modifica del 19 settembre 2008211
 Gli istituti di previdenza e le istituzioni ai sensi dell’articolo 59 devono adeguare
 l’investimento del loro patrimonio alle disposizioni della presente modifica entro il
 1° gennaio 2011.
 
-Disposizione transitoria della modifica del 10 e 22 giugno 2011211
+Disposizione transitoria della modifica del 10 e 22 giugno 2011212
 Gli istituti di previdenza devono adeguare entro il 31 dicembre 2012 i propri regolamenti e contratti, come pure la loro organizzazione, agli articoli 48f capoversi 1 e
 2, 48g‒48l e 49a capoverso 2 introdotti dalla modifica del 10 e 22 giugno 2011. La
 prima verifica secondo le nuove disposizioni si svolge per l’esercizio 2012.
 
-209
 210
 211
+212
 
 50
 
@@ -3401,7 +3400,7 @@ RU 2011 3435
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità. O
 
 831.441.1
-Allegato212
+Allegato213
 (art. 44 cpv. 1)
 
 Calcolo dell’importo scoperto
@@ -3410,26 +3409,18 @@ Calcolo dell’importo scoperto
 Pp x 100
  grado di copertura in percentuale
 Cp
-Pp corrisponde a:
-
-Tutti gli attivi alla data di chiusura del bilancio a valori di
-mercato, al netto degli obblighi, del conto terzi e delle riserve
-di contributi del datore di lavoro per le quali non vi è un accordo di rinuncia all’utilizzazione. È determinante il patrimonio di
+Pp corrisponde a: Tutti gli attivi alla data di chiusura del bilancio a valori di mercato, al netto degli obblighi, del conto terzi e delle riserve di contributi del datore di lavoro per le quali non vi è un accordo di rinuncia all’utilizzazione. È determinante il patrimonio di
 previdenza effettivo risultante dalla situazione finanziaria reale
-conformemente all’articolo 47 capoverso 2. La riserva di contributi dei datori di lavoro con rinuncia all’utilizzazione
-(RCDL con rinuncia all’utilizzazione), le riserve di fluttuazione e le riserve di fluttuazione nella ripartizione devono essere
-aggiunte al patrimonio di previdenza disponibile.
-
-Cp corrisponde a:
-
-Capitale di previdenza attuariale necessario nel giorno di chiusura del bilancio (capitali a risparmio e capitali di copertura),
+conformemente all’articolo 47 capoverso 2. La riserva di contributi dei datori di lavoro con rinuncia all’utilizzazione (RCDL
+con rinuncia all’utilizzazione), le riserve di fluttuazione e le riserve di fluttuazione nella ripartizione devono essere aggiunte al
+patrimonio di previdenza disponibile.
+Cp corrisponde a: Capitale di previdenza attuariale necessario nel giorno di chiusura del bilancio (capitali a risparmio e capitali di copertura),
 compresi i necessari consolidamenti (p. es. in ragione dell’aumento della speranza di vita).
-
 2 Se il grado di copertura così calcolato è inferiore al 100 per cento, vi è copertura
 
 insufficiente ai sensi dell’articolo 44 capoverso 1.
 
-212
+213
 
 Introdotto dal n. II dell’O del 21 mag. 2003 (RU 2003 1725). Nuovo testo giusta il n. II
 dell’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3435).
