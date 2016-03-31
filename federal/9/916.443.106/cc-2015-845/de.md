@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160213-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 13. Februar 2016)
+vom 18. November 2015 (Stand am 1. April 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -262,8 +262,8 @@ Fassung gemäss ABl. L 195 vom 2.6.2004, S. 12.
 4
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475) und vom 11. Febr. 2016,
-in Kraft seit 13. Febr. 2016 (AS 2016 511).
+14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475), vom 11. Febr. 2016
+(AS 2016 511) und vom 30. März 2016, in Kraft seit 1. April 2016 (AS 2016 1045).
 
 4
 
@@ -492,8 +492,8 @@ Nr. 853/2004
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des
 Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für
 Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55;
-zuletzt geändert durch Verordnung (EU) Nr. 1137/2014, ABl. L 307
-vom 28.10.2014, S. 28.
+zuletzt geändert durch Verordnung (EU) 2016/355, ABl. L 67 vom
+12.3.2016, S. 22.
 
 30. Verordnung (EG)
 Nr. 854/2004
