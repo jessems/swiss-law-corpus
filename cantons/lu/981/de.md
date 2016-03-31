@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/57134/de"
+version: "2016-04-01"
+source: "https://www.lexfind.ch/tolv/57135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10817"
 format: "pdf"
 ---
@@ -14,19 +14,27 @@ Verordnung
 zum Gesetz über das Gastgewerbe, den Handel
 mit alkoholischen Getränken und die Fasnacht
 (Gastgewerbeverordnung, GaV)
-vom 30. Januar 1998 (Stand 1. Januar 2014)
+vom 30. Januar 1998 (Stand 1. April 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 des Gastgewerbegesetzes vom 15. September 1997 1,
 auf Antrag des Volkswirtschaftsdepartementes,
 beschliesst:
 
-1 Zuständigkeit
+1 Allgemeine Bestimmungen *
 § 1
 
-Luzerner Polizei2
+Zuständigkeit der Luzerner Polizei2 *
 Die Luzerner Polizei ist Bewilligungsinstanz im Sinn des Gesetzes und vollzieht das
 Gesetz, soweit nicht Aufgaben einer andern Instanz zugewiesen sind.
+1
+
+§ 1a *
+
+Ausnahmen für Kleinstanlässe
+Das Gesetz findet keine Anwendung auf den Verkauf von kalten Speisen und alkoholfreien Getränken durch Vereine und andere gemeinnützige Organisationen, wenn keine
+Konsumationsplätze angeboten werden und der Anlass nicht länger als vier Stunden
+dauert.
 1
 
 1
@@ -540,6 +548,9 @@ Nr. 981
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Titel 1
+§1
+§ 1a
 § 4 Abs. 1
 § 13 Abs. 2
 § 14 Abs. 2
@@ -555,6 +566,9 @@ Titel 7
 
 Beschlussdatum
 30.01.1998
+16.02.2016
+16.02.2016
+16.02.2016
 16.12.2003
 29.10.2013
 04.06.2013
@@ -570,6 +584,9 @@ Beschlussdatum
 
 Inkrafttreten
 15.02.1998
+01.04.2016
+01.04.2016
+01.04.2016
 01.01.2004
 01.01.2014
 01.07.2013
@@ -586,6 +603,9 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+Titel geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -600,6 +620,9 @@ eingefügt
 
 Fundstelle G
 K 1998 348 | G 1998 45
+G 2016 7
+G 2016 7
+G 2016 7
 G 2003 464
 G 2013 523
 G 2013 273
@@ -632,6 +655,9 @@ Beschlussdatum
 04.06.2013
 04.06.2013
 29.10.2013
+16.02.2016
+16.02.2016
+16.02.2016
 
 Inkrafttreten
 15.02.1998
@@ -647,6 +673,9 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.01.2014
+01.04.2016
+01.04.2016
+01.04.2016
 
 Element
 Erlass
@@ -662,6 +691,9 @@ Titel 7
 § 14 Abs. 2
 § 22a
 § 13 Abs. 2
+Titel 1
+§1
+§ 1a
 
 Änderung
 Erstfassung
@@ -677,6 +709,9 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+Titel geändert
+eingefügt
 
 Fundstelle G
 K 1998 348 | G 1998 45
@@ -692,3 +727,6 @@ G 2009 271
 G 2013 273
 G 2013 273
 G 2013 523
+G 2016 7
+G 2016 7
+G 2016 7
