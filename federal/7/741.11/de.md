@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20160101-de-pdf-a.pdf"
+version: "2016-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20160401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verkehrsregelnverordnung
 741.11
 
 (VRV)1
-vom 13. November 1962 (Stand am 1. Januar 2016)
+vom 13. November 1962 (Stand am 1. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 31 Absätze 2bis und 2ter, 41 Absatz 2bis,
@@ -4228,10 +4228,29 @@ Strassenverkehr
 
 (sogenannte Stock-Car-Veranstaltungen u. dgl.) sowie Ballonverfolgungsfahrten auf
 Zeit.
-3 Gestattet sind jedoch mit Bewilligung der kantonalen Behörde Rasenrennen mit
+3 Gestattet sind jedoch mit Bewilligung der kantonalen Behörde:
 
-Motorrädern, Geschicklichkeits-Wettfahrten im Gelände, Rennen mit besonderen
-Fahrzeugen von höchstens 250 ccm Zylinderinhalt wie so genannte Karts und Autoslaloms.333
+a.
+
+Rasenrennen mit Motorrädern;
+
+b.
+
+Geschicklichkeitswettfahrten im Gelände;
+
+c.
+
+Rennen mit besonderen Fahrzeugen von höchstens 250 cm3 Zylinderinhalt
+wie sogenannte Karts;
+
+d.
+
+Autoslaloms;
+
+e.
+
+Rennen im Rahmen der Formel-E-Meisterschaft.333
+
 Art. 95
 
 Bewilligungen
@@ -4257,29 +4276,33 @@ mit Motorfahrzeugen, wie Bergrennen, sind nur auf abgesperrten Strassen gestatte
 
 Kontrollen vorzunehmen und Überschreitungen bei der Bewertung angemessen zu
 berücksichtigen.
+5 Für Rennen im Rahmen der Formel-E-Meisterschaft legt die kantonale Behörde in
+
+der Bewilligung eine für Rennkurs und Fahrzeuge angemessene Höchstgeschwindigkeit fest. Die kantonale Behörde stellt sicher, dass die Höchstgeschwindigkeit
+kontrolliert und durchgesetzt wird.334
 *
+
+333
 
 Für den Versicherungsnachweis vgl. die Art. 30 und 31 der
 Verkehrsversicherungsverordnung vom 20. Nov. 1959 (SR 741.31).
 
-3. Abschnitt: Strafbestimmung
-Art. 96
-(Art. 103 Abs. 1 SVG)
-
-Wer Vorschriften dieser Verordnung verletzt, wird, wenn keine andere Strafbestimmung anwendbar ist, mit Busse334 bestraft.
-
-333
-
-Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
-(AS 2005 4487).
-334 Ausdruck gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2101).
+Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. April 2016
+(AS 2016 403). Bst. e gilt nur bis zum 31. März 2021.
+334 Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft vom 1. April 2016 bis zum
+31. März 2021 (AS 2016 403).
 
 60
 
 Verkehrsregelnverordnung
 
 741.11
+
+3. Abschnitt: Strafbestimmung
+Art. 96
+(Art. 103 Abs. 1 SVG)
+
+Wer Vorschriften dieser Verordnung verletzt, wird, wenn keine andere Strafbestimmung anwendbar ist, mit Busse335 bestraft.
 
 4. Abschnitt: Übergangs- und Schlussbestimmungen
 Art. 97
@@ -4290,23 +4313,23 @@ Weisungen; Ausnahmen
 1 Das ASTRA kann für die Durchführung dieser Verordnung technische Einzelheiten
 
 regeln und Weisungen erlassen. In Einzelfällen kann es Ausnahmen von einzelnen
-Bestimmungen, namentlich für die Verwendung der Fahrzeuge, bewilligen.335
+Bestimmungen, namentlich für die Verwendung der Fahrzeuge, bewilligen.336
 2 Sondervorschriften für den militärischen Strassenverkehr bleiben vorbehalten.
 
-Art. 98336
+Art. 98337
 
 Übergangsbestimmung zur Änderung vom 15. Mai 2002
 
-Bereits in Verkehr stehende Fahrzeuge, welche der vor dem 1. August 2002 geltenden Fahrraddefinition nach Artikel 24 Absatz 1 VTS337 entsprechen und alle technischen Anforderungen an Fahrräder erfüllen, dürfen noch bis zum 31. Dezember 2003
+Bereits in Verkehr stehende Fahrzeuge, welche der vor dem 1. August 2002 geltenden Fahrraddefinition nach Artikel 24 Absatz 1 VTS338 entsprechen und alle technischen Anforderungen an Fahrräder erfüllen, dürfen noch bis zum 31. Dezember 2003
 wie Fahrräder verwendet werden, sofern sie eine Fahrradvignette tragen.
-Art. 98a338
+Art. 98a339
 
 Übergangsbestimmung zur Änderung vom 24. Juni 2015
 
 1 Schutzhelme für Führerinnen und Führer von Motorfahrrädern, die nach bishe-
 
 rigem Recht zulässig waren, dürfen noch bis zum 31. Dezember 2020 verwendet
-werden.339
+werden.340
 2 Bei Motorfahrzeugen, die vor dem 1. Oktober 1997 erstmals zum Verkehr zugelas-
 
 sen worden sind, darf die Achslast nach Artikel 67 Absatz 2 Buchstaben b und c bis
@@ -4314,6 +4337,30 @@ zum 31. Dezember 2022 maximal 12,00 t betragen, soweit dabei die im Fahrzeugausw
 3 Bei Motorfahrzeugen, die vor dem 1. Oktober 1997 erstmals zum Verkehr zugelas-
 
 sen worden sind, darf die zulässige Achslast nach Artikel 67 Absatz 2 Buchstabe f
+335
+336
+337
+338
+339
+340
+
+Ausdruck gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2101).
+Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2451).
+Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss
+Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
+SR 741.41
+Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2451).
+Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen Text (AS 2015 3145).
+
+61
+
+741.11
+
+Strassenverkehr
+
 bis zum 31. Dezember 2022 maximal 20,00 t betragen, wenn dabei die höchstzulässige Achslast von 10,00 t je Achse und die im Fahrzeugausweis eingetragenen
 Höchstwerte nicht überschritten werden.
 Art. 99
@@ -4323,35 +4370,10 @@ Inkrafttreten, Aufhebung bisherigen Rechts
 
 1 Diese Verordnung tritt am 1. Januar 1963 in Kraft.
 2 Am gleichen Tage treten die noch nicht in Geltung stehenden Bestimmungen des
-SVG und das Bundesgesetz vom 23. Juni 1961340 betreffend Änderung des Bundes-
-
-335
-336
-337
-338
-339
-340
-
-Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2451).
-Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss
-Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
-SR 741.41
-Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2451).
-Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen Text (AS 2015 3145).
-AS 1962 1362 (SVG 33 Abs. 1 und 2, 49 Abs. 2)
-
-61
-
-741.11
-
-Strassenverkehr
-
-gesetzes über den Strassenverkehr in Kraft. Artikel 12 SVG ist jedoch auf Motorfahrzeuge und Anhänger erst anwendbar, wenn der Bundesrat die erforderlichen
+SVG und das Bundesgesetz vom 23. Juni 1961341 betreffend Änderung des Bundesgesetzes über den Strassenverkehr in Kraft. Artikel 12 SVG ist jedoch auf Motorfahrzeuge und Anhänger erst anwendbar, wenn der Bundesrat die erforderlichen
 Ausführungsvorschriften erlässt.
-3 Aufgehoben sind das Bundesgesetz vom 15. März 1932341 über den Motorfahrzeug- und Fahrradverkehr sowie alle Verkehrsregeln des bisherigen Rechts, ferner
-der Bundesratsbeschluss vom 14. Februar 1939342 über die zum Transport von
+3 Aufgehoben sind das Bundesgesetz vom 15. März 1932342 über den Motorfahrzeug- und Fahrradverkehr sowie alle Verkehrsregeln des bisherigen Rechts, ferner
+der Bundesratsbeschluss vom 14. Februar 1939343 über die zum Transport von
 lebenden Tieren verwendeten Motorfahrzeuge.
 4 Die Verordnungen und Beschlüsse, die der Bundesrat in Ausführung des Bundes-
 
@@ -4359,7 +4381,7 @@ gesetzes vom 15. März 1932 über den Motorfahrzeug- und Fahrradverkehr erlassen
 hat, bleiben, mit Ausnahme der darin enthaltenen Verkehrsregeln, bis auf weiteres in
 Kraft, soweit sie dem SVG oder dessen Ausführungsvorschriften nicht widersprechen. Das UVEK stellt eine Liste der noch in Kraft bleibenden Bestimmungen auf.
 
-Schlussbestimmungen der Änderung vom 25. Januar 1989343
+Schlussbestimmungen der Änderung vom 25. Januar 1989344
 Zu Art. 3b Abs. 3
 
 Die Helmtrag-Pflicht für die Führer von Motorfahrrädern gilt ab 1. Januar 1990.
@@ -4367,7 +4389,7 @@ Zu Art. 41 Abs. 1 und 1bis
 
 Artikel 41 Absätze 1 und 1bis gilt ab 1. Juli 1989.
 
-Schlussbestimmungen der Änderung vom 22. Dezember 1993344
+Schlussbestimmungen der Änderung vom 22. Dezember 1993345
 1 Für die vor dem 1. Juli 1994 immatrikulierten Motorwagen mit Selbstzündungs-
 
 motor (ausgenommen Arbeitsmotorwagen und landwirtschaftliche Motorwagen) hat
@@ -4376,16 +4398,15 @@ die erste Abgaswartung durchführen zu lassen.
 2 Für die vor dem 1. Juli 1994 immatrikulierten Arbeitsmotorwagen und landwirt-
 
 schaftlichen Motorwagen mit Selbstzündungsmotoren hat der Halter bis zum 1. Juli
-1995 ein Abgas-Wartungsdokument zu beschaffen und die erste Abgaswartung
-durchführen zu lassen.
-
 341
+342
 
+AS 1962 1362 (SVG 33 Abs. 1 und 2, 49 Abs. 2)
 [BS 7 595 614; AS 1948 531, 1949 II 1491 Art. 4, 1959 679 Art. 107 Abs. 3, 1960 1157
 Art. 28 Abs. 1 Ziff. 1, 1308 Art. 4 Abs. 6]
-342 [BS 9 360]
-343 AS 1989 410
-344 AS 1994 167
+343 [BS 9 360]
+344 AS 1989 410
+345 AS 1994 167
 
 62
 
@@ -4393,26 +4414,28 @@ Verkehrsregelnverordnung
 
 741.11
 
+1995 ein Abgas-Wartungsdokument zu beschaffen und die erste Abgaswartung
+durchführen zu lassen.
 3 Für Fahrzeuge, die von der Typenprüfung befreit sind und vor dem 1. März 1995
 
 durch Einzelprüfung zum Verkehr zugelassen werden, kann die Rauchmessung nach
-bisherigem Anhang 3 der Verordnung vom 27. August 1969345 über Bau und Ausrüstung der Strassenfahrzeuge erfolgen.
+bisherigem Anhang 3 der Verordnung vom 27. August 1969346 über Bau und Ausrüstung der Strassenfahrzeuge erfolgen.
 4 An Fahrzeugen, die zwischen dem 1. Juli 1994 und dem 28. Februar 1995 erstmals
 
 in Verkehr gesetzt werden, kann bei der Abgas-Nachkontrolle vor der ersten Inverkehrsetzung auf eine Rauchmessung verzichtet werden.
 
-Schlussbestimmung der Änderung vom 22. Oktober 1997346
+Schlussbestimmung der Änderung vom 22. Oktober 1997347
 Kleidung nach Artikel 48 Absatz 3 VRV, die nicht der Schweizer Norm SN 640 710
 entspricht, kann noch bis zum 31. Dezember 2000 verwendet werden.
 
-345
+346
 
 [AS 1969 821, 1972 1577 1748, 1975 541 Ziff. II 2, 1976 2611, 1979 1922,
 1981 572 Art. 72 Ziff. 3, 1982 495 531 Ziff. II, 1983 627 Art. 88 Ziff. 1, 1984 1338,
 1985 608, 1986 1833, 1989 410 Ziff. II 2 1195, 1991 78 Ziff. III, 1992 536,
 1994 167 Ziff. II 214 Ziff. I, II 816 Ziff. II 3 1326. AS 1995 4425 Anhang 1 Ziff. I Bst. a].
 Siehe heute die V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41).
-346 AS 1997 2404
+347 AS 1997 2404
 
 63
 
@@ -4420,9 +4443,9 @@ Siehe heute die V vom 19. Juni 1995 über die technischen Anforderungen an Stras
 
 Strassenverkehr
 
-Anhang I347
+Anhang I348
 
-347
+348
 
 64
 
@@ -4432,9 +4455,9 @@ Aufgehoben durch Ziff. I der V vom 7. März 1994, mit Wirkung seit 1. April 1994
 Verkehrsregelnverordnung
 
 741.11
-Anhang II348
+Anhang II349
 
-348
+349
 
 Aufgehoben durch Art. 72 Ziff. 2 der Tierschutzverordnung vom 27. Mai 1981, mit
 Wirkung seit 1. Juli 1981 (AS 1981 572).
