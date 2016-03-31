@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "276"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/276/versions/2446/show_as_json"
+version: "2016-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/276/versions/2778/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11800"
 format: "lexwork"
 ---
@@ -13,21 +13,19 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte
 
-vom 10.05.2010 (Stand 01.01.2013)
+vom 10.05.2010 (Stand 01.04.2016)
 
 Der Kantonsrat des Kantons Luzern,
 
-gestützt auf § 56 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^1],
-
-nach Einsicht in die Botschaft des Regierungsrates vom 30. März 2010[^2],
+gestützt auf § 61 Absatz 1 des Justizgesetzes vom 10. Mai 2010[^1], \*
 
 beschliesst:
 
 ###### § 1 Staatsanwältinnen und -anwälte
 
-<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Staatsanwältinnen und -anwälte wird wie folgt festgelegt:
+<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Staatsanwältinnen und -anwälte werden wie folgt festgelegt: \*
 
-- a. \* 28 vollamtliche Staatsanwältinnen oder -anwälte,
+- a. \* 33 vollamtliche Staatsanwältinnen oder -anwälte,
 - b. 2 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 beziehungsweise 50 Prozent.
 
 ###### § 2 Jugendanwältinnen und -anwälte
@@ -39,11 +37,11 @@ beschliesst:
 
 ###### § 3 Aufhebung von Erlassen
 
-<sup>1</sup> Der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte vom 27. Januar 1997[^3] und der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Jugendanwältinnen und -anwälte vom 27. Januar 1997[^4] werden aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte vom 27. Januar 1997[^2] und der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Jugendanwältinnen und -anwälte vom 27. Januar 1997[^3] werden aufgehoben.
 
 ###### § 4 Inkrafttreten
 
-<sup>1</sup> Der Kantonsratsbeschluss tritt gleichzeitig mit dem Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^5] in Kraft. Er ist zu veröffentlichen.
+<sup>1</sup> Der Kantonsratsbeschluss tritt gleichzeitig mit dem Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010[^4] in Kraft. Er ist zu veröffentlichen.
 
 K 2010 1471 | G 2010 186
 
@@ -52,7 +50,10 @@ K 2010 1471 | G 2010 186
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.05.2010 | 01.01.2011 | Erstfassung | K 2010 1471 \| G 2010 186 |
+| Ingress | 14.09.2015 | 01.04.2016 | geändert | G 2015 231 |
+| § 1 Abs. 1 | 14.09.2015 | 01.04.2016 | geändert | G 2015 231 |
 | § 1 Abs. 1, a. | 10.12.2012 | 01.01.2013 | geändert | G 2012 393 |
+| § 1 Abs. 1, a. | 14.09.2015 | 01.04.2016 | geändert | G 2015 231 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -60,9 +61,11 @@ K 2010 1471 | G 2010 186
 |---|---|---|---|---|
 | 10.05.2010 | 01.01.2011 | Erlass | Erstfassung | K 2010 1471 \| G 2010 186 |
 | 10.12.2012 | 01.01.2013 | § 1 Abs. 1, a. | geändert | G 2012 393 |
+| 14.09.2015 | 01.04.2016 | Ingress | geändert | G 2015 231 |
+| 14.09.2015 | 01.04.2016 | § 1 Abs. 1 | geändert | G 2015 231 |
+| 14.09.2015 | 01.04.2016 | § 1 Abs. 1, a. | geändert | G 2015 231 |
 
-[^1]: SRL Nr. 260 (G 2010 129)
-[^2]: KR 2010 996
-[^3]: G 1997 37 (SRL Nr. 307)
-[^4]: G 1997 39 (SRL Nr. 311)
-[^5]: SRL Nr. 260 (G 2010 129). Das Gesetz trat am 1. Januar 2011 in Kraft.
+[^1]: SRL Nr. 260
+[^2]: G 1997 37 (SRL Nr. 307)
+[^3]: G 1997 39 (SRL Nr. 311)
+[^4]: SRL Nr. 260 (G 2010 129). Das Gesetz trat am 1. Januar 2011 in Kraft.
