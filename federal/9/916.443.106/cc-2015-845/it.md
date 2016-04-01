@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160401-it-pdf-a.pdf"
+version: "2016-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160402-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° aprile 2016)
+del 18 novembre 2015 (Stato 2 aprile 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -265,8 +265,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 4
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
-14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), dell’11 feb. 2016 (RU 2016
-511) e del 30 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 1045).
+14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016
+(RU 2016 1045) e del 31 mar. 2016, in vigore dal 2 apr. 2016 (RU 2016 1047).
 
 4
 
@@ -669,7 +669,7 @@ zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2016/148, GU L 30 del 5.2.2016, pag. 17.
+(UE) 2016/433, GU L 76 del 23.3.2016, pag. 29.
 50. Decisione
 2008/866/CE
 
