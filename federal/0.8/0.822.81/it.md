@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2014-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20141016/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20141016-it-pdf-a.pdf"
+version: "2016-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 1° ottobre 20102
 Documento di ratifica svizzero depositato il 21 febbraio 2011
 Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 16 ottobre 2014)
+(Stato 4 aprile 2016)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -138,7 +138,7 @@ RS 0.747.341.2
 RS 0.747.305.15
 RS 0.820.1
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -187,6 +187,12 @@ e)
 
 prescrizioni della presente Convenzione rinvia alle prescrizioni degli articoli, dei Regolamenti e della parte A del Codice che fanno parte della presente Convenzione;
 
+f)
+
+marittimi o marittimo designa ogni persona che sia impiegata o ingaggiata o
+lavori a qualsiasi titolo a bordo di una nave alla quale si applichi questa
+Convenzione;
+
 RS 0.747.305.412
 
 3
@@ -194,12 +200,6 @@ RS 0.747.305.412
 0.822.81
 
 Tutela dei lavoratori
-
-f)
-
-marittimi o marittimo designa ogni persona che sia impiegata o ingaggiata o
-lavori a qualsiasi titolo a bordo di una nave alla quale si applichi questa
-Convenzione;
 
 g)
 
@@ -248,16 +248,16 @@ Stato Membro, le disposizioni pertinenti del suddetto Codice non saranno applica
 dal momento che la materia di cui si tratta è disciplinata differentemente dalla legislazione nazionale, dalle contrattazioni collettive o da altre misure. L’autorità competente potrà decidere in questo senso solo in consultazione con le organizzazioni
 degli armatori e dei marittimi interessate, e soltanto rispetto a navi con tonnellaggio
 lordo inferiore a 200 che non effettuano viaggi internazionali.
-
-4
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
 7. Ogni decisione presa da uno Stato Membro in virtù dei paragrafi 3, 5 o 6
 dev’essere comunicata al Direttore Generale dell’Ufficio Internazionale del Lavoro,
 che ne informerà gli Stati Membri dell’OIL.
+
+4
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
 8. Salvo disposizione contraria espressa, ogni riferimento alla «Convenzione»
 riguarda anche i Regolamenti e il Codice.
 
@@ -297,16 +297,17 @@ Convenzione. Salvo disposizione contraria di questa, il rispetto di questi dirit
 essere assicurato dalla legislazione nazionale, dai contratti collettivi applicabili, dalla
 pratica o da altre misure.
 
+Responsabilità di applicare e di fare rispettare le disposizioni
+Art. V
+1. Ogni Stato Membro deve applicare e fare rispettare la legislazione o le altre
+misure che abbia adottato al fine di adempiere agli obblighi contrattuali ai fini della
+
 5
 
 0.822.81
 
 Tutela dei lavoratori
 
-Responsabilità di applicare e di fare rispettare le disposizioni
-Art. V
-1. Ogni Stato Membro deve applicare e fare rispettare la legislazione o le altre
-misure che abbia adottato al fine di adempiere agli obblighi contrattuali ai fini della
 presente Convenzione per quanto riguarda le navi ed i marittimi sotto la sua giurisdizione.
 2. Ogni Stato Membro deve esercitare efficacemente la sua giurisdizione ed il suo
 controllo sulle navi battenti la sua bandiera dotandosi di un sistema atto a garantire il
@@ -339,20 +340,19 @@ Art. VI
 Regolamenti e ad applicare ognuna di esse nel modo indicato nelle disposizioni
 corrispondenti della Parte A del Codice. Inoltre, deve tenere in debita considerazione
 di adempiere ai suoi obblighi nel modo prescritto nella Parte B del Codice.
-
-6
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
 3. Uno Stato Membro che non sia in grado di attuare i diritti ed i principi secondo il
 modo indicato nella Parte A del Codice può, salvo disposizione contraria espressa
 della presente Convenzione, applicare le prescrizioni per mezzo di disposizioni
 legislative, regolamentari o di altro tipo che siano sostanzialmente equivalenti alle
 disposizioni della parte A.
 4. Ai soli fini delle disposizioni del paragrafo 3 del presente articolo, una legge,
-regolamento, contratto collettivo o qualsiasi altra misura di applicazione sarà considerata sostanzialmente equivalente nel contesto della presente Convenzione se lo
+regolamento, contratto collettivo o qualsiasi altra misura di applicazione sarà consi6
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
+derata sostanzialmente equivalente nel contesto della presente Convenzione se lo
 Stato Membro verifica che:
 a)
 
@@ -382,12 +382,6 @@ tonnellaggio lordo della flotta mercantile mondiale.
 4. Dopo ciò, questa Convenzione entrerà in vigore per ogni Stato Membro 12 mesi
 dopo la data della registrazione della sua ratifica.
 
-7
-
-0.822.81
-
-Tutela dei lavoratori
-
 Denuncia
 Art. IX
 1. Uno Stato Membro che abbia ratificato la presente Convenzione può denunciarlo
@@ -395,6 +389,12 @@ dopo la decorrenza di un periodo di dieci anni a partire dalla data della messa 
 vigore iniziale della Convenzione, mediante un atto comunicato al Direttore Generale dell’Ufficio Internazionale del Lavoro ai fini della registrazione. Le denuncia
 diventerà effettiva soltanto un anno dopo che essere stata registrata.
 2. Ogni Stato Membro che, nell’anno successivo al periodo di dieci anni menzionato al paragrafo 1 del presente articolo, non eserciti il diritto di denuncia previsto,
+7
+
+0.822.81
+
+Tutela dei lavoratori
+
 sarà vincolato per un nuovo periodo di dieci anni e, successivamente, potrà denunciare la presente Convenzione alla scadenza di ogni nuovo periodo di dieci anni alle
 condizioni di cui al presente articolo.
 
@@ -418,6 +418,14 @@ Convenzione sul Vitto e sul servizio di catering (dell’Equipaggio delle Navi) 
 1946 (n. 68)
 Convenzione sulla Certificazione dei Cuochi delle Navi del 1946 (n. 69)
 Convenzione sulla Sicurezza Sociale (dei Marittimi) del 1946 (n. 70)
+Convenzione sulle Ferie Retribuite (dei Marittimi) del 1946 (n. 72)
+Convenzione sull’Esame Medico (dei Marittimi) del 1946 (n. 73)
+Convenzione sulla Certificazione di Marinaio Qualificato del 1946 (n. 74)
+Convenzione sugli Alloggi degli Equipaggi del 1946 (n. 75)
+Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale del 1946 (n. 76)
+Convenzione sulle Ferie Retribuite (dei Marittimi) (Revisionata) del 1949 (n. 91)
+Convenzione sugli Alloggi degli Equipaggi (Revisionata) del 1949 (n. 92)
+
 17
 18
 19
@@ -428,17 +436,10 @@ Convenzione sulla Sicurezza Sociale (dei Marittimi) del 1946 (n. 70)
 [RU 1960 487, 1962 1413]
 [RU 1960 490, 1962 1413]
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-Convenzione sulle Ferie Retribuite (dei Marittimi) del 1946 (n. 72)
-Convenzione sull’Esame Medico (dei Marittimi) del 1946 (n. 73)
-Convenzione sulla Certificazione di Marinaio Qualificato del 1946 (n. 74)
-Convenzione sugli Alloggi degli Equipaggi del 1946 (n. 75)
-Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale del 1946 (n. 76)
-Convenzione sulle Ferie Retribuite (dei Marittimi) (Revisionata) del 1949 (n. 91)
-Convenzione sugli Alloggi degli Equipaggi (Revisionata) del 1949 (n. 92)
 Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
 1949 (n. 93)
 Convenzione (Marittima) sui Salari, Ore di Lavoro e sul Personale (Revisionata) del
@@ -466,9 +467,17 @@ Art. XI
 1. Il Direttore Generale dell’Ufficio Internazionale del Lavoro notificherà a tutti gli
 Stati Membri dell’OIL la registrazione di tutte le ratifiche, accettazioni e denunce
 che gli saranno comunicate in virtù della presente Convenzione.
+2. Quando le condizioni enunciate nel paragrafo 3 dell’articolo VIII sono state
+adempiute, il Direttore Generale segnalerà all’attenzione degli Stati Membri
+dell’OIL sulla data in cui la Convenzione entrerà in vigore.
+Art. XII
+Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al Segretario Generale dell’Organizzazione delle Nazioni Unite, ai fini della registrazione in
+conformità all’articolo 102 della Carta delle Nazioni Unite21, i dettagli completi su
 20
+21
 
 [RU 1990 1572]
+RS 0.120
 
 9
 
@@ -476,12 +485,6 @@ che gli saranno comunicate in virtù della presente Convenzione.
 
 Tutela dei lavoratori
 
-2. Quando le condizioni enunciate nel paragrafo 3 dell’articolo VIII sono state
-adempiute, il Direttore Generale segnalerà all’attenzione degli Stati Membri
-dell’OIL sulla data in cui la Convenzione entrerà in vigore.
-Art. XII
-Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al Segretario Generale dell’Organizzazione delle Nazioni Unite, ai fini della registrazione in
-conformità all’articolo 102 della Carta delle Nazioni Unite21, i dettagli completi su
 tutte le ratifiche, delle accettazioni e delle denunce registrate in virtù della presente
 Convenzione.
 
@@ -507,16 +510,6 @@ in essa.
 Emendamenti alla presente Convenzione
 Art. XIV
 1. La Conferenza Generale dell’OIL può adottare degli emendamenti a ogni disposizione della presente Convenzione nel quadro dell’articolo 19 della Costituzione
-21
-
-10
-
-RS 0.120
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
 dell’OIL e con le regole e le procedure dell’OIL relativa all’adozione delle Convenzioni. Gli emendamenti al Codice possono ugualmente essere adottati conformemente alle procedure prescritte all’articolo XV.
 2. Il testo degli emendamenti devono essere comunicati per la ratifica agli Stati
 Membri i cui strumenti di ratifica della presente Convenzione siano stati registrati
@@ -525,6 +518,12 @@ prima della loro adozione.
 Membri dell’OIL per la ratifica conformemente all’articolo 19 della Costituzione.
 4. Un emendamento deve ritenersi accettato alla data in cui siano stati registrati gli
 strumenti di ratifica di questo emendamento o, secondo il caso, gli strumenti di
+10
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
 ratifica della Convenzione emendata di almeno 30 Stati Membri rappresentanti in
 totale almeno il 33 per cento del tonnellaggio lordo della flotta mercantile mondiale.
 5. Un emendamento adottato nel quadro dell’articolo 19 della Costituzione deve
@@ -551,12 +550,6 @@ Convenzione deve entrare in vigore per lo Stato Membro interessato 12 mesi dopo
 questa; dal momento dell’entrata in vigore della Convenzione modificata in conformità al paragrafo 7 del presente articolo, l’emendamento avrà forza obbligatoria per
 lo Stato Membro interessato, salvo disposizione contraria del suddetto emendamento.
 
-11
-
-0.822.81
-
-Tutela dei lavoratori
-
 Emendamenti al Codice
 Art. XV
 1. Il codice può essere emendato o in virtù della procedura enunciata all’articolo XIV, oppure, salvo un espressa previsione contraria, secondo la procedura
@@ -566,6 +559,13 @@ Internazionale del Lavoro dal Governo di uno Stato Membro dell’OIL, dal gruppo
 dei rappresentanti degli armatori oppure dal gruppo dei rappresentanti dei marittimi
 nominati nella Commissione di cui all’articolo XIII. Un emendamento proposto da
 un Governo deve essere stato proposto o sostenuto da almeno cinque Governi di
+
+11
+
+0.822.81
+
+Tutela dei lavoratori
+
 Stati Membri che abbiano ratificato la Convenzione oppure dal gruppo dei rappresentanti degli armatori o dei marittimi già citati.
 3. Dopo aver verificato che la proposta di emendamento corrisponda alle condizioni
 stabilite al paragrafo 2 del presente articolo, il Direttore Generale deve comunicarla
@@ -603,13 +603,7 @@ essa lo auspica.
 6. Il Direttore Generale deve notificare gli emendamenti approvati dalla Conferenza
 a ciascuno degli Stati Membri il cui strumento di ratifica della presente Convenzione
 è stato registrato prima della data di questa approvazione. Questi Stati Membri sono
-in seguito designati come gli «Stati Membri che hanno già ratificato la Conven12
-
-Lavoro marittimo. Conv. del 2006
-
-0.822.81
-
-zione». La notifica che essi ricevono deve fare riferimento al presente articolo ed un
+in seguito designati come gli «Stati Membri che hanno già ratificato la Convenzione». La notifica che essi ricevono deve fare riferimento al presente articolo ed un
 termine dev’essere loro assegnato per esprimere formalmente il loro disaccordo.
 Questo termine dev’essere di due anni a partire dalla data di notifica a meno che,
 quando approva l’emendamento, la Conferenza fissi un termine diverso che
@@ -620,6 +614,13 @@ accettato a meno che, prima della scadenza del termine prescritto, più del 40 p
 cento degli Stati Membri che abbiano ratificato la Convenzione e che rappresentino
 almeno del per cento del tonnellaggio lordo delle navi esprimano formalmente il
 loro disaccordo presso Direttore Generale.
+
+12
+
+Lavoro marittimo. Conv. 2006
+
+0.822.81
+
 8. Un emendamento che si considera essere stato accettato deve entrare in vigore sei
 mesi dopo la fine del termine fissato per tutti gli Stati Membri che abbiano già
 ratificato la Convenzione, eccetto quelli che hanno formalmente espresso il loro
@@ -652,13 +653,6 @@ sia stata registrata.
 ratificata solo nella sua forma emendata.
 13. Nella misura in cui un certificato di lavoro marittimo affronta i problemi oggetto
 di un emendamento alla Convenzione che è entrata in vigore:
-
-13
-
-0.822.81
-
-Tutela dei lavoratori
-
 a)
 
 uno Stato Membro che ha accettato questo emendamento non è obbligato ad
@@ -672,6 +666,12 @@ b)
 
 uno Stato Membro che abbia accettato l’emendamento deve estendere il
 beneficio della Convenzione per quanto riguarda i certificati di lavoro marittimo rilasciati alle navi battenti la bandiera di un altro Stato Membro che
+13
+
+0.822.81
+
+Tutela dei lavoratori
+
 abbia informato, ai sensi del paragrafo 8 b) del presente articolo, che non
 applicherà l’emendamento per un periodo determinato in conformità al paragrafo 10 del presente articolo.
 
@@ -681,12 +681,12 @@ Le versioni francese e inglese del testo della presente Convenzione fanno ugualm
 
 14
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
-Nota esplicativa sui Regolamenti e sul Codice della Convenzione
-sul lavoro marittimo
+Nota esplicativa sui Regolamenti e sul Codice della Convenzione sul
+lavoro marittimo
 1. La presente nota non fa parte della Convenzione sul lavoro marittimo. Essa è
 destinata solo a facilitare la lettura.
 2. La Convenzione si compone di tre parti distinte ma collegate tra loro, cioè gli
@@ -702,12 +702,28 @@ disposizioni dovrebbero essere attuate, le modifiche che saranno eventualmente
 apportate non devono ridurre la portata generale degli articoli e dei Regolamenti.
 5. Le disposizioni dei Regolamenti e del Codice sono raggruppate sotto i cinque
 Titoli seguenti:
-Titolo 1: Prescrizioni minime per il lavoro dei marittimi a bordo di una nave
-Titolo 2: Condizioni di impiego
-Titolo 3: Alloggi, strutture ricreative, vitto e servizio di catering
-Titolo 4: Tutela della salute, assistenza medica, assistenza sociale e protezione
-della sicurezza sociale
-Titolo 5: Adempimento e applicazione delle disposizioni.
+Titolo 1:
+
+Prescrizioni minime per il lavoro dei marittimi a bordo di una
+nave
+
+Titolo 2:
+
+Condizioni di impiego
+
+Titolo 3:
+
+Alloggi, strutture ricreative, vitto e servizio di catering
+
+Titolo 4:
+
+Tutela della salute, assistenza medica, assistenza sociale e
+protezione della sicurezza sociale
+
+Titolo 5:
+
+Adempimento e applicazione delle disposizioni.
+
 6. Ogni titolo contiene gruppi di disposizioni relative ad un diritto o un principio
 (o una misura di attuazione per il Titolo 5), con una numerazione corrispondente. Di
 conseguenza, il primo gruppo del Titolo 1 include il Regolamento 1.1 , la Norma
@@ -730,7 +746,6 @@ osservati ed applicati.
 è la facoltà concessa a ciascun Stato Membro, se del caso (articolo VI paragrafo 3),
 di dare attuazione alle disposizioni dettagliate della parte A del Codice mettendo
 in pratica misure sostanzialmente equivalenti (come definito all’articolo VI paragrafo 4).
-
 15
 
 0.822.81
@@ -767,12 +782,12 @@ garantire senza un più ampio esame che le misure adottate dagli Stati Membri di
 
 16
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
 
+Lavoro marittimo. Conv. 2006
+
 Le norme e il codice
-Titolo 1
+Titolo 1:
 Prescrizioni minime per il lavoro dei marittimi a bordo di una nave
 Regolamento 1.1
 
@@ -873,9 +888,9 @@ sottoposti ad un nuovo esame da parte di un altro medico oppure di un perito san
 
 RS 0.747.341.2
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 6. Ciascun certificato medico deve, in particolare, attestare che:
 a)
@@ -986,7 +1001,7 @@ come sono enunciati nella presente Convenzione.
 
 20
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -1098,9 +1113,9 @@ previa verifica che il servizio di reclutamento e collocamento interessato soddi
 condizioni previste dalle leggi e dai regolamenti nazionali.
 22
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 7. L’autorità competente deve garantire che sussistano adeguate meccanismi e
 procedure al fine di indagare, se necessario, sui reclami relativi alle attività dei
@@ -1219,7 +1234,7 @@ d)
 procedure volte a garantire che i servizi d’assunzione e di collocamento dei
 marittimi o il loro personale non sfruttino i marittimi quando si tratta di ottenere un impiego a bordo di specifiche navi o da parte di specifiche compagnie;
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -1294,7 +1309,7 @@ la pianificazione della manodopera, tenendo conto della domanda e dell’offerta
 
 Tutela dei lavoratori
 
-Titolo 2
+Titolo 2:
 Condizioni di impiego
 Regolamento 2.1
 
@@ -1354,7 +1369,7 @@ ogni marittimo deve ricevere un documento contenente i suoi stati di servizio a 
 parzialmente da un accordo di contrattazione collettiva, una copia di tale contratto
 collettivo dev’essere tenuta a disposizione a bordo. Quando il contratto di arruola26
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -1488,9 +1503,9 @@ loro carico o ai beneficiari legali.
 
 28
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 4. I provvedimenti atti a garantire che i marittimi possano trasferire i loro guadagni
 ai familiari includono, in particolare:
@@ -1625,7 +1640,7 @@ luogo della retribuzione o mediante ogni altra compensazione così prevista.
 collettivi, dovrebbero tener conto dei seguenti principi:
 30
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -1745,8 +1760,8 @@ dovuto.
 
 Linea guida B2.2.4
 
-Paga base minima mensile oppure ammontare
-del salario dei marittimi qualificati
+Paga base minima mensile oppure ammontare del
+salario dei marittimi qualificati
 
 1. La paga base o il salario per un mese civile di servizio di un marinaio qualificato
 non dovrebbe essere inferiore all’importo stabilito periodicamente dalla Commissione Marittima Congiunta o con un altro organo autorizzato a farlo dal Consiglio di
@@ -1763,11 +1778,11 @@ arruolamento, purché tali termini e condizioni siano approvati dall’autorità
 
 RS 0.822.727.3
 
-Lavoro marittimo. Conv. del 2006
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 Regolamento 2.3
-
-0.822.81
 
 Ore di lavoro e ore di riposo
 
@@ -1871,9 +1886,9 @@ lavorano a bordo delle navi in viaggi brevi.
 una nave di esigere che un marittimo effettui le ore di servizio necessarie per garantire l’immediata sicurezza della nave, delle persone a bordo o del carico, o per
 portare aiuto ad altre navi o a persone in emergenza in mare. Se necessario, il capi34
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 tano potrà sospendere gli orari normali di lavoro o di riposo ed esigere che un marittimo presti le ore di lavoro necessarie fino a che non sia stata ristabilita la normalità.
 Quanto prima possibile dopo che è stata ristabilita la normalità, il capitano deve
@@ -1997,11 +2012,11 @@ c)
 i permessi temporanei di scendere a terra accordati ai marittimi durante il
 contratto di arruolamento; e
 
-Lavoro marittimo. Conv. del 2006
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 d)
-
-0.822.81
 
 i congedi compensativi di qualsiasi natura, nelle condizioni determinate da
 l’autorità competente o in ogni paese. ferie compensative di qualsiasi tipo,
@@ -2113,9 +2128,9 @@ terze persone.
 
 38
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 5. Se un armatore omette di stipulare accordi per il rimpatrio dei marittimi che
 hanno diritto a essere rimpatriati o di fronteggiarne il costo:
@@ -2247,9 +2262,9 @@ b)
 
 il luogo previsto dal contratto collettivo;
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 c)
 
@@ -2305,21 +2320,20 @@ l’impiego sulla nave alturiera.
 41
 
 0.822.81
+Regolamento 2.6
 
 Tutela dei lavoratori
 
-Regolamento 2.6
-
-Indennizzo del marittimo in caso di perdita
-o di naufragio della nave
+Indennizzo del marittimo in caso di perdita o di
+naufragio della nave
 
 Scopo: Garantire che i marittimi siano risarciti qualora avvenga perdita o naufragio della nave
 1. I marittimi hanno diritto ad un adeguato indennizzo in caso di lesione, danno o
 disoccupazione derivante da perdita o affondamento della nave.
 Norma A2.6
 
-Indennizzo del marittimo in caso di perdita o di naufragio
-della nave
+Indennizzo del marittimo in caso di perdita o di naufragio della
+nave
 
 1. Ogni Stato Membro deve emanare disposizioni che garantiscano che, in ogni caso
 di perdita o naufragio di una nave, l’armatore debba pagare ad ogni marittimo a
@@ -2329,8 +2343,8 @@ pregiudicare qualsiasi altro diritto che il marittimo possa avere in ragione del
 legislazione nazionale dello Stato Membro interessato per i danni o le lesioni derivanti dalla perdita o dal naufragio della nave.
 Linea guida B2.6
 
-Indennizzo del marittimo in caso di perdita
-o di naufragio della nave
+Indennizzo del marittimo in caso di perdita o di
+naufragio della nave
 
 Linea guida B2.6.1
 
@@ -2365,9 +2379,9 @@ essere dotata a bordo di un equipaggio che sia adeguato, in termini di consisten
 qualifiche, a garantire la sicurezza e la salvaguardia della nave e del suo equipaggio,
 42
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 in tutte le condizioni operative, in conformità con la documentazione relativa al
 livello minimo di sicurezza dell’organico oppure con un documento equivalente
@@ -2479,11 +2493,11 @@ situazione economica e sociale della nazione interessata.
 
 44
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
 
-Titolo 3
+Lavoro marittimo. Conv. 2006
+
+Titolo 3:
 Alloggi, strutture ricreative, vitto e servizio di catering
 Regolamento 3.1
 
@@ -2530,8 +2544,7 @@ sia ispezionato per garantire l’iniziale e continua conformità con tali norme
 presente Norma, l’autorità competente deve, previa consultazione con le organizzazioni degli armatori e dei marittimi interessate:
 a)
 
-tener conto del Regolamento 4.3 e delle connesse disposizioni del Codice
-riguardanti la tutela della salute e della sicurezza come pure la prevenzione
+tener conto del regolamento 4.3 e delle connesse disposizioni del Codice riguardanti la tutela della salute e della sicurezza come pure la prevenzione
 degli incidenti, alla luce delle specifiche necessità dei marittimi che vivono e
 lavorano a bordo delle navi; e
 
@@ -2625,7 +2638,7 @@ competente può, a condizione che adeguate disposizioni siano stati prese per
 
 RS 0.747.363.33
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -2764,7 +2777,7 @@ cabine destinate ai marittimi che svolgano le funzioni di ufficiali della nave,
 qualora non sia previsto un salotto personale o una sala di ricreazione, non
 può essere inferiore a 7.5 metri quadrati per persona nel caso di ufficiali
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -2876,9 +2889,9 @@ in un registro ed essere disponibili per la consultazione.
 degli armatori e dei marittimi interessate, concedere di applicare imparzialmente
 50
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 variazioni rispetto alla presente Norma, a condizione che tali variazioni non si risolvano in condizioni complessivamente meno favorevoli di quelle che risulterebbero
 dall’applicazione della suddetta Norma.
@@ -2983,9 +2996,9 @@ testa di ciascuna cuccetta.
 
 52
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 3. Appropriati norme di illuminazione naturale ed artificiale dovrebbero essere
 stabiliti dall’autorità competente.
@@ -3098,9 +3111,9 @@ Servizi igienici
 con materiali approvati, con una superficie liscia, non soggetta a rompersi, a sfaldarsi o a corrodersi.
 54
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 2. Ogni toilette dovrebbe essere di un modello approvato e fornita di un ampio
 flusso di acqua o di un altro mezzo di sgombro adeguato, come un sistema di aspirazione, in stato di costante funzionamento e a comando individuale.
@@ -3248,9 +3261,9 @@ e)
 
 ove possibile, impianti per il nuoto;
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 f)
 
@@ -3363,9 +3376,9 @@ c)
 il personale del servizio di cucina e di catering deve essere adeguatamente
 formato ed istruito per l’esercizio delle sue funzioni.
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 3. Gli armatori devono assicurare che i marittimi ingaggiati come cuochi della nave
 siano addestrati, qualificati e provvisti della qualifica e della competenza per esercitare questa funzione conformemente alle disposizioni delle leggi e dei regolamenti
@@ -3460,7 +3473,7 @@ certificati di capacità di cuoco di bordo rilasciati da un altro Stato Membro, 
 abbia ratificato la presente Convenzione oppure la Convenzione sulla Certificazione
 dei Cuochi di Bordo (n. 69) del 1946, oppure da un’altra istituzione riconosciuta.
 
-Titolo 4
+Titolo 4:
 Tutela della salute, assistenza medica, assistenza sociale e protezione
 della sicurezza sociale
 Regolamento 4.1
@@ -3475,9 +3488,9 @@ salute e che abbiano accesso a sollecita e adeguata assistenza medica durante la
 durata del loro servizio a bordo.
 60
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 2. La tutela e l’assistenza di cui al paragrafo 1 del presente Regolamento devono, in
 via di principio, essere fornite gratuitamente ai marittimi.
@@ -3594,7 +3607,7 @@ dovrebbe esigere che:
 
 62
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -3708,7 +3721,7 @@ lo sviluppo ed il coordinamento degli sforzi di ricerca e di soccorso e
 l’organizzazione di pronta assistenza medica e di evacuazione in mare, in
 caso di malato o infortunato grave a bordo di una nave, grazie in particolare
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -3839,9 +3852,9 @@ gli armatori devono essere responsabili di pagare il costi delle spese delle
 esequie, in caso di morte che avvenga a bordo o a terra durante il periodo di
 arruolamento.
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 2. Le leggi o i regolamenti nazionali possono limitare la responsabilità dell’armatore per quanto riguarda il rimborso delle spese di assistenza medica, del vitto e
 dell’alloggio per un periodo che non deve essere inferiore a 16 settimane a partire
@@ -3955,7 +3968,7 @@ programmi di bordo per la prevenzione degli incidenti sul lavoro e degli
 infortuni e delle malattie professionali, come pure un costante miglioramento della tutela della sicurezza e della salute sul lavoro, coinvolgendo
 nella loro attuazione i rappresentanti dei marittimi ed ogni altra persona interessata, tenendo conto delle misure preventive, inclusi il controllo del progetto e delle opere d’ingegneria, la sostituzione delle operazioni e delle pro-
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -4083,9 +4096,9 @@ f)
 gli effetti delle vibrazioni ai quali sono sottoposti i marittimi nei posti di
 lavoro e negli alloggi a bordo della nave;
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 g)
 
@@ -4230,9 +4243,9 @@ riguardano.
 
 72
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 2. Si dovrebbe, altresì, tenere conto degli articoli 7 e 11 della Convenzione sulla
 Guardia delle Macchine26 del 1963 (n. 119), e delle corrispondenti norme della
@@ -4358,9 +4371,9 @@ protezione in materia di sicurezza e di salute sul lavoro e di prevenzione degli
 
 74
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 3. In occasione dell’elaborazione dei programmi in materia di tutela della sicurezza
 e della salute sul lavoro e di prevenzione degli incidenti, ogni Stato Membro
@@ -4500,7 +4513,7 @@ pure delle norme stabilite dalle organizzazioni internazionali.
 
 76
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -4629,7 +4642,7 @@ Servizi di assistenza sociale nei porti
 1. Ogni Stato Membro dovrebbe fornire o assicurare la fornitura di impianti e servizi di assistenza sociale, come possa essere richiesto, in adeguati porti del Paese.
 78
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -4760,9 +4773,9 @@ speciale la cui infrazione potrebbe mettere in pericolo la loro libertà.
 
 80
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 4. Le autorità competenti dovrebbero dotare le aree portuali e le strade di accesso ai
 porti di adeguata illuminazione e segnaletica stradale e di regolari sorveglianze per
@@ -4862,9 +4875,9 @@ garantire il mantenimento dei diritti relativi alla sicurezza sociale, previsti 
 
 82
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 sistemi contributivi o non contributivi, acquisiti o in corso di acquisizione, da parte
 di tutti i marittimi, indipendentemente dal loro luogo di residenza.
@@ -4918,7 +4931,7 @@ giurisdizione in materia sociale, dovrebbe assicurarsi che gli obblighi degli ar
 in materia di tutela della sicurezza sociale siano osservati, in particolare per ciò che
 riguarda il versamento dei contributi agli enti di sicurezza sociale.
 
-Titolo 5
+Titolo 5:
 Adempimento e applicazione delle disposizioni
 1. I Regolamenti contenuti nel presente Titolo specificano la responsabilità di ogni
 Stato Membro quanto al pieno rispetto e all’attuazione dei principi e dei diritti
@@ -4950,9 +4963,9 @@ presente Convenzione.
 
 84
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 3. Nell’istituire un efficace sistema di verifica e certificazione delle condizioni del
 lavoro marittimo, uno Stato Membro può, dove opportuno, autorizzare le istituzioni
@@ -5062,11 +5075,11 @@ deve rendere la lista a disposizione del pubblico.
 
 86
 
-Lavoro marittimo. Conv. del 2006
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 Linea guida B5.1.2
-
-0.822.81
 
 Autorizzazione delle organizzazioni riconosciute
 
@@ -5192,7 +5205,7 @@ competente o da una organizzazione riconosciuta debitamente autorizzata a questo
 scopo, per una durata che non deve eccedere cinque anni. Un elenco delle punti, che
 88
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -5305,9 +5318,9 @@ ispettori dello Stato di bandiera, dei funzionari autorizzati dello Stato del po
 rappresentanti degli armatori e dei marittimi in altro modo simile.
 90
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 12. Una copia valida ed aggiornata del certificato di lavoro marittimo ed una dichiarazione di conformità del lavoro marittimo, accompagnati da una versione in lingua
 inglese quando non è in questa lingua, devono essere conservate a bordo ed una
@@ -5414,9 +5427,9 @@ l’applicazione operata nelle leggi e nei regolamenti nazionali.
 
 92
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 2. Nella parte A del Codice sono enunciate prescrizioni dettagliate riguardanti il
 sistema d’ispezione e di applicazione citato al paragrafo 1 del presente Regolamento.
@@ -5519,9 +5532,9 @@ nazionali per qualsiasi perdita o danno che derivi dall’esercizio illecito dei
 degli ispettori. L’onere della prova deve, in ogni caso, essere a carico dell’querelante.
 94
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 17. Devono essere previste ed effettivamente applicate da parte di ogni Stato Membro sanzioni adeguate ed altre misure correttive per le violazioni delle prescrizioni
 della presente Convenzione, inclusi i diritti dei marittimi, e per l’ostruzionismo
@@ -5648,9 +5661,9 @@ marittimo dovrebbe essere informato o assistere nel momento in cui il campione
 
 96
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 viene prelevato o portato via. La quantità di questo campione dovrebbe essere correttamente registrata dall’ispettore.
 10. La relazione annuale pubblicata dall’autorità competente di ogni Stato Membro,
@@ -5777,9 +5790,9 @@ d)
 
 i marittimi dovrebbero sempre avere il diritto di essere accompagnati e rappresentati da un altro marittimo di loro scelta a bordo della nave interessata;
 
-Lavoro marittimo. Conv. del 2006
-
 0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 e)
 
@@ -5893,7 +5906,7 @@ marittimi, oppure quando il funzionario autorizzato ha ragione di ritenere che q
 
 100
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -5995,12 +6008,11 @@ fermo della nave.
 
 102
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 Regolamento 5.2.2
 
 0.822.81
-
 Procedure di trattazione a terra dei reclami dei marittimi
 
 1. Ogni Stato Membro deve garantire che i marittimi a bordo delle navi che fanno
@@ -6093,11 +6105,11 @@ fornitura di manodopera.
 Costituzione dell’OIL.
 104
 
-Lavoro marittimo. Conv. del 2006
+0.822.81
+
+Lavoro marittimo. Conv. 2006
 
 Norma A5.3
-
-0.822.81
 
 Responsabilità del fornitore di manodopera
 
@@ -6142,7 +6154,7 @@ Pagamento dei salari
 
 0.822.81
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 Allegato A5-II
 Certificato di lavoro marittimo
@@ -6176,12 +6188,12 @@ Nome e indirizzo dell’armatore28
 Per le navi coperte dallo schema provvisorio di misurazione di tonnellaggio adottato
 dall’IMO, il totale lordo del tonnellaggio è quello che viene incluso nella rubrica
 OSSERVAZIONI del Certificato Internazionale di Tonnellaggio (1969). V. art. II (1) c)
-della Convenzione.
+della Conv.
 Per «armatore» si intende il proprietario della nave, o un’organizzazione o una persona
 fisica, quale un amministratore, un noleggiatore di barca, che abbia assunto la responsabilità dell’operazione della nave dal proprietario e che, nell’assumersi tale responsabilità,
 abbia acconsentito a farsi carico dei doveri e delle responsabilità imposte agli armatori in
-conformità della Convenzione, noncurante dell’ipotesi che qualunque altra organizzazione o persona fisica compia alcuni dei doveri o delle responsabilità per conto
-dell’armatore. V. art. II (1) j) della Convenzione.
+conformità della Conv., noncurante dell’ipotesi che qualunque altra organizzazione o persona fisica compia alcuni dei doveri o delle responsabilità per conto dell’armatore. V. art.
+II (1) j) della Conv.
 
 107
 
@@ -6237,7 +6249,7 @@ di alloggio) o per altri motivi.
 
 0.822.81
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 Ispezione aggiuntiva:
 
@@ -6336,7 +6348,7 @@ Ore di lavoro e ore di riposo (Regolamento 2.3) ................................
 
 0.822.81
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 10. Vitto e mensa (Regolamento 3.2) ...........................................................................
 11. Salute, sicurezza e prevenzione degli infortuni (Regolamento 4.3) .......................
@@ -6386,7 +6398,7 @@ Data: ........................................................................
 
 112
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -6466,13 +6478,13 @@ Data: ........................................................................
 
 Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona,
 quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la
-responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori conformemente a questa Convenzione, senza riguardo a che altre organizzazioni o
-persone adempiano ad alcuni dei doveri o responsabilità a carico dell’amatore. Si veda
-l’art. II(1) j) di questa Convenzione.
+responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori conformemente a questa Conv., senza riguardo a che altre organizzazioni o persone
+adempiano ad alcuni dei doveri o responsabilità a carico dell’amatore. Si veda l’art. II(1)
+j) di questa Conv.
 
 0.822.81
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 Certificato provvisorio di lavoro marittimo
 Emanato conformemente alle disposizioni dell’articolo V e del Titolo 5
@@ -6503,12 +6515,11 @@ Nome e recapito dell’armatore31 ..............................................
 Per le navi coperte da uno schema temporaneo di misurazione del tonnellaggio adottato
 dall’IMO, il tonnellaggio lordo è quello che è incluso nella colonna delle
 OSSERVAZIONI del Certificato Internazionale di Tonnellaggio del 1969. Si veda
-l’art. II(1) c) della Convenzione.
+l’art. II(1) c) della Conv.
 Armatore sta ad indicare il proprietario della nave o diversa organizzazione o persona,
 quale un amministratore, un agente o un noleggiatore a scafo nudo, che si sia assunto la
-responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Convenzione, senza riguardo a che altre organizzazioni
-o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda
-l’Articolo II (1) j) della presente Convenzione.
+responsabilità della gestione della nave del proprietario e che, nell’assumersi tale responsabilità, abbia accettato di farsi carico dei doveri e delle responsabilità imposte agli armatori in conformità con la presente Conv., senza riguardo a che altre organizzazioni o persone adempiano ad alcuni dei doveri o responsabilità a carico dell’armatore. Si veda
+l’Articolo II (1) j) della presente Conv.
 
 115
 
@@ -6548,7 +6559,7 @@ Firma dell’ufficiale debitamente autorizzato ad emanare il certificato tempora
 
 116
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 Allegato A5-III
@@ -6631,7 +6642,7 @@ il Ministero dei Trasporti Marittimi («Ministero») non disponga un periodo dif
 
 118
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
 0.822.81
 
@@ -6689,9 +6700,9 @@ ed il numero di telefono dello specialista e la data della consultazione.
 
 0.822.81
 
-Lavoro marittimo. Conv. del 2006
+Lavoro marittimo. Conv. 2006
 
-Campo d’applicazione il 16 ottobre 201432
+Campo d’applicazione il 4 aprile 201632
 Stati partecipanti
 
 Ratifica
@@ -6708,12 +6719,15 @@ Benin
 Bosnia ed Erzegovina
 Bulgaria
 Canada
+Capo Verde
+Cina
 Cipro
 Congo (Brazzaville)
 Corea del Sud
 Croazia
 Danimarca
 Faeröer, Isole
+Figi
 Filippine
 Finlandia
 Francia
@@ -6723,6 +6737,7 @@ Germania
 Ghana
 Giappone
 Grecia
+India
 Iran
 Irlanda
 Italia
@@ -6732,16 +6747,12 @@ Lettonia
 Liberia
 Lituania
 Lussemburgo
-Malaysia
-Maldive
-Malta
-Marocco
 
 11 agosto
 28 maggio
 21 dicembre
 11 febbraio
-28 aprile
+6 novembre
 20 giugno
 20 agosto
 8 luglio
@@ -6749,12 +6760,15 @@ Marocco
 18 gennaio
 12 gennaio
 15 giugno
+6 ottobre
+12 novembre
 20 luglio
 7 aprile
 9 gennaio
 12 febbraio
 23 giugno
 9 luglio
+10 ottobre
 20 agosto
 9 gennaio
 28 febbraio
@@ -6764,6 +6778,7 @@ Marocco
 16 agosto
 5 agosto
 4 gennaio
+9 ottobre
 11 giugno
 21 luglio
 19 novembre
@@ -6773,10 +6788,6 @@ Marocco
 7 giugno
 20 agosto
 20 settembre
-20 agosto
-7 ottobre
-22 gennaio
-10 settembre
 
 32
 
@@ -6794,12 +6805,15 @@ Entrata in vigore
 2010
 2010
 2010
+2015
+2015
 2012
 2014
 2014
 2010
 2011
 2013
+2014
 2012
 2013
 2013
@@ -6809,6 +6823,7 @@ Entrata in vigore
 2013
 2013
 2013
+2015
 2014
 2014
 2013
@@ -6818,16 +6833,12 @@ Entrata in vigore
 2006
 2013
 2011
-2013
-2014
-2013
-2012
 
 20 agosto
 28 maggio
 20 agosto
 20 agosto
-28 aprile
+6 novembre
 20 giugno
 20 agosto
 8 luglio
@@ -6835,12 +6846,15 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
+6 ottobre
+12 novembre
 20 agosto
 7 aprile
 9 gennaio
 20 agosto
 20 agosto
 9 luglio
+10 ottobre
 20 agosto
 9 gennaio
 28 febbraio
@@ -6850,6 +6864,7 @@ Entrata in vigore
 16 agosto
 5 agosto
 4 gennaio
+9 ottobre
 11 giugno
 21 luglio
 19 novembre
@@ -6859,10 +6874,6 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
-20 agosto
-7 ottobre
-22 gennaio
-10 settembre
 
 2013
 2015
@@ -6876,12 +6887,15 @@ Entrata in vigore
 2013
 2013
 2013
+2016
+2016
 2013
 2015
 2015
 2013
 2013
 2014
+2015
 2013
 2014
 2014
@@ -6891,6 +6905,7 @@ Entrata in vigore
 2014
 2014
 2014
+2016
 2015
 2015
 2014
@@ -6898,14 +6913,10 @@ Entrata in vigore
 2013
 2013
 2013
-2014
-2013
-2014
-2015
 2014
 2013
 
-RU 2013 2511 2793, 2014 1227 e 2014 3539.
+RU 2013 2511 2793, 2014 1227 539 e 2016 1247.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -6919,12 +6930,20 @@ Stati partecipanti
 
 Ratifica
 
+Malaysia
+Maldive
+Malta
+Marocco
 Marshall, Isole
 Maurizio
+Mongolia
+Montenegro
 Nicaragua
 Nigeria
 Norvegia
+Nuova Zelanda a
 Paesi Bassi
+Curaçao
 Palau
 Panama
 Polonia
@@ -6933,6 +6952,7 @@ Bermuda
 Cayman, Isole
 Gibilterra
 Man, Isola di
+Romania
 Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
@@ -6949,12 +6969,20 @@ Tuvalu
 Ungheria
 Vietnam
 
+20 agosto
+7 ottobre
+22 gennaio
+10 settembre
 25 settembre
 30 maggio
+1° settembre
+3 febbraio
 20 dicembre
 18 giugno
 10 febbraio
+9 marzo
 13 dicembre
+14 aprile
 29 maggio
 6 febbraio
 3 maggio
@@ -6963,6 +6991,7 @@ Vietnam
 7 agosto
 7 agosto
 7 agosto
+24 novembre
 20 agosto
 21 febbraio
 9 novembre
@@ -6979,16 +7008,28 @@ Vietnam
 31 luglio
 8 maggio
 
+a
+
+La Convenzione non si applica a Tokelau.
+
 122
 
 Entrata in vigore
 
-2007
+2013
 2014
 2013
+2012
+2007
+2014
+2015
+2015
+2013
 2013
 2009
+2016
 2011
+2015
 2012
 2009
 2012
@@ -6997,6 +7038,7 @@ Entrata in vigore
 2013
 2013
 2013
+2015
 2012
 2012
 2010
@@ -7014,19 +7056,28 @@ Entrata in vigore
 2013
 
 20 agosto
+7 ottobre
+22 gennaio
+10 settembre
+20 agosto
 30 maggio
+1° settembre
+3 febbraio
 20 dicembre
 18 giugno
 20 agosto
+9 marzo
+20 agosto
+14 aprile
 20 agosto
 20 agosto
 20 agosto
-20 agosto
 7 agosto
 7 agosto
 7 agosto
 7 agosto
 7 agosto
+24 novembre
 20 agosto
 20 agosto
 20 agosto
@@ -7043,20 +7094,29 @@ Entrata in vigore
 31 luglio
 8 maggio
 
-2013
+2014
 2015
 2014
+2013
+2013
+2015
+2016
+2016
 2014
+2014
+2013
+2017
+2013
+2015
 2013
 2013
 2013
-2013
-2013
 2014
 2014
 2014
 2014
 2014
+2016
 2013
 2013
 2013
