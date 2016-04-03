@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione"
 lang: "it"
-version: "2013-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20130110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20130110-it-pdf-a.pdf"
+version: "2016-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20160404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20160404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 2000 2
 Ratificata con strumenti depositati dalla Svizzera il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 10 gennaio 2013)
+(Stato 4 aprile 2016)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -49,10 +49,9 @@ lavoro in occasione della sua 86a sessione;
 
 RU 2003 927; FF 2000 277
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
-Art. 1 cpv. 1 lett. c del DF del 9 mar. 2000 (RU 2003 926)
+Art. 1 cpv. 1 lett. c del DF del 9 mar. 2000 (RU 2003 926).
 3
 RS 0.822.723.8
 4
@@ -74,6 +73,7 @@ avendo deciso che queste proposte prenderanno la forma di una Convenzione intern
 addotta addì diciassette giugno millenovecentonovantanove, la Convenzione qui
 appresso, denominata Convenzione concernente le forme più manifeste di
 sfruttamento del fanciullo sul lavoro, 1999.
+
 Art. 1
 Ciascun Membro che ratifica la presente Convenzione deve prendere provvedimenti
 immediati ed efficaci per garantire il divieto e l’abolizione delle forme più manifeste
@@ -259,7 +259,7 @@ RS 0.120
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 10 gennaio 20138
+Campo d’applicazione il 4 aprile 20168
 Stati partecipanti
 
 Ratifica
@@ -302,6 +302,9 @@ Ciad
 Cile
 Cina
 Cipro
+Colombia
+Comore
+Congo (Brazzaville)
 
 7 aprile
 2 agosto
@@ -339,6 +342,9 @@ Cipro
 17 luglio
 8 agosto
 27 novembre
+28 gennaio
+17 marzo
+29 aprile
 
 8
 
@@ -382,6 +388,9 @@ Entrata in vigore
 2000
 2002
 2000
+2005
+2004
+2002
 
 7 aprile
 2 agosto
@@ -419,6 +428,9 @@ Entrata in vigore
 17 luglio
 8 agosto
 27 novembre
+28 gennaio
+17 marzo
+29 aprile
 
 2011
 2002
@@ -456,10 +468,13 @@ Entrata in vigore
 2001
 2003
 2001
+2006
+2005
+2003
 
-RU 2003 933, 2005 1781, 2006 4209, 2010 4235 e 2013 413
+RU 2003 927, 2005 1781, 2006 4209, 2010 4235, 2013 413 e 2016 1245.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(www.dfae.admin.ch/trattati
+(www.dfae.admin.ch/trattati).
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
 sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
@@ -470,15 +485,13 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Colombia
-Comore
-Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Croazia
-Danimarcaa
+Cuba
+Danimarca a
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -511,15 +524,17 @@ Haiti
 Honduras
 Indonesia
 Iran
+Iraq
+Irlanda
+Islanda
+Israele
 
-28 gennaio
-17 marzo
-29 aprile
 20 giugno
 29 marzo
 10 settembre
 7 febbraio
 17 luglio
+28 settembre
 14 agosto
 4 gennaio
 15 novembre
@@ -553,19 +568,21 @@ Iran
 25 ottobre
 28 marzo
 8 maggio
+9 luglio
+20 dicembre
+29 maggio
+15 marzo
 
 0.822.728.2
 
 Entrata in vigore
 
-2005
-2004
-2002
 2001
 2001
 2001
 2003
 2001
+2015
 2000
 2001
 2000
@@ -599,15 +616,17 @@ Entrata in vigore
 2001
 2000
 2002
+2001
+1999
+2000
+2005
 
-28 gennaio
-17 marzo
-29 aprile
 20 giugno
 29 marzo
 10 settembre
 7 febbraio
 17 luglio
+28 settembre
 14 agosto
 4 gennaio
 15 novembre
@@ -641,15 +660,17 @@ Entrata in vigore
 25 ottobre
 28 marzo
 8 maggio
+9 luglio
+20 dicembre
+29 maggio
+15 marzo
 
-2006
-2005
-2003
 2002
 2002
 2002
 2004
 2002
+2016
 2001
 2002
 2001
@@ -668,7 +689,7 @@ Entrata in vigore
 2003
 2003
 2001
-2005
+2004
 2002
 2006
 2001
@@ -683,7 +704,10 @@ Entrata in vigore
 2002
 2001
 2003
-
+2002
+2000
+2001
+2006
 7
 
 0.822.728.2
@@ -696,10 +720,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Iraq
-Irlanda
-Islanda
-Israele
 Italia
 Kazakstan
 Kenya
@@ -718,6 +738,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -728,6 +749,7 @@ Moldova
 Mongolia
 Montenegro
 Mozambico
+Myanmar
 Namibia
 Nepal
 Nicaragua
@@ -739,11 +761,10 @@ Oman
 Paesi Bassi
 Aruba
 Pakistan
+Panama
+Papua Nuova Guinea
+Paraguay
 
-9 luglio
-20 dicembre
-29 maggio
-15 marzo
 7 giugno
 26 febbraio
 7 maggio
@@ -762,6 +783,7 @@ Pakistan
 4 ottobre
 19 novembre
 10 novembre
+4 gennaio
 14 luglio
 15 giugno
 26 gennaio
@@ -772,6 +794,7 @@ Pakistan
 26 febbraio
 3 giugno
 16 giugno
+18 dicembre
 15 novembre
 3 gennaio
 6 novembre
@@ -783,15 +806,14 @@ Pakistan
 14 febbraio
 22 giugno
 11 ottobre
+31 ottobre
+2 giugno
+7 marzo
 
 8
 
 Entrata in vigore
 
-2001
-1999
-2000
-2005
 2000
 2003
 2001
@@ -810,6 +832,7 @@ Entrata in vigore
 2001
 1999
 2000
+2013
 2000
 2001
 2001
@@ -820,6 +843,7 @@ Entrata in vigore
 2001
 2006 S
 2003
+2013
 2000
 2002
 2000
@@ -831,11 +855,10 @@ Entrata in vigore
 2002
 2011
 2001
+2000
+2000
+2001
 
-9 luglio
-20 dicembre
-29 maggio
-15 marzo
 7 giugno
 26 febbraio
 7 maggio
@@ -854,6 +877,7 @@ Entrata in vigore
 4 ottobre
 19 novembre
 10 novembre
+4 gennaio
 14 luglio
 15 giugno
 26 gennaio
@@ -864,6 +888,7 @@ Entrata in vigore
 26 febbraio
 3 giugno
 16 giugno
+18 dicembre
 15 novembre
 3 gennaio
 6 novembre
@@ -875,11 +900,10 @@ Entrata in vigore
 14 febbraio
 22 giugno
 11 ottobre
+31 ottobre
+2 giugno
+7 marzo
 
-2002
-2000
-2001
-2006
 2001
 2004
 2002
@@ -898,6 +922,7 @@ Entrata in vigore
 2002
 2000
 2001
+2014
 2001
 2002
 2002
@@ -908,6 +933,7 @@ Entrata in vigore
 2002
 2006
 2004
+2014
 2001
 2003
 2001
@@ -918,6 +944,9 @@ Entrata in vigore
 2002
 2003
 2011
+2002
+2001
+2001
 2002
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
@@ -929,15 +958,12 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Panama
-Papua Nuova Guinea
-Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
 Regno Unito
-Guerneseyb
+Guernesey b
 Rep. Centrafricana
 Romania
 Ruanda
@@ -945,6 +971,7 @@ Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
 San Marino
 São Tomé e Príncipe
@@ -956,11 +983,13 @@ Singapore
 Siria
 Slovacchia
 Slovenia
+Somalia
 Spagna
 Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -971,10 +1000,8 @@ Thailandia
 Timor-Leste
 Togo
 Trinidad e Tobago
+Tunisia
 
-31 ottobre
-2 giugno
-7 marzo
 10 gennaio
 9 agosto
 15 giugno
@@ -988,6 +1015,7 @@ Trinidad e Tobago
 12 ottobre
 6 dicembre
 4 dicembre
+13 aprile
 30 giugno
 15 marzo
 4 maggio
@@ -999,11 +1027,13 @@ Trinidad e Tobago
 22 maggio
 20 dicembre
 8 maggio
+20 marzo
 2 aprile
 1° marzo
 2 dicembre
 7 giugno
 7 marzo
+29 aprile
 12 aprile
 13 giugno
 28 giugno
@@ -1014,14 +1044,12 @@ Trinidad e Tobago
 16 giugno
 19 settembre
 23 aprile
+28 febbraio
 
 0.822.728.2
 
 Entrata in vigore
 
-2000
-2000
-2001
 2002
 2002
 2000
@@ -1035,6 +1063,7 @@ Entrata in vigore
 2000
 2000
 2001
+2012
 2008
 2000
 2005
@@ -1046,11 +1075,13 @@ Entrata in vigore
 2003
 1999
 2001
+2014
 2001
 2001
 1999
 2000
 2003
+2012
 2006
 2001
 2000
@@ -1061,10 +1092,8 @@ Entrata in vigore
 2009
 2000
 2003
+2000
 
-31 ottobre
-2 giugno
-7 marzo
 10 gennaio
 9 agosto
 15 giugno
@@ -1078,6 +1107,7 @@ Entrata in vigore
 12 ottobre
 6 dicembre
 4 dicembre
+13 aprile
 30 giugno
 15 marzo
 4 maggio
@@ -1089,11 +1119,13 @@ Entrata in vigore
 22 maggio
 20 dicembre
 8 maggio
+20 marzo
 2 aprile
 1° marzo
 2 dicembre
 7 giugno
 7 marzo
+29 aprile
 12 aprile
 13 giugno
 28 giugno
@@ -1104,10 +1136,8 @@ Entrata in vigore
 16 giugno
 19 settembre
 23 aprile
+28 febbraio
 
-2001
-2001
-2002
 2003
 2003
 2001
@@ -1121,6 +1151,7 @@ Entrata in vigore
 2001
 2001
 2002
+2013
 2009
 2001
 2006
@@ -1132,11 +1163,13 @@ Entrata in vigore
 2004
 2000
 2002
+2015
 2002
 2002
 2000
 2001
 2004
+2013
 2007
 2002
 2001
@@ -1147,7 +1180,7 @@ Entrata in vigore
 2010
 2001
 2004
-
+2001
 9
 
 0.822.728.2
@@ -1160,7 +1193,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Tunisia
 Turchia
 Turkmenistan
 Ucraina
@@ -1175,7 +1207,6 @@ Yemen
 Zambia
 Zimbabwe
 
-28 febbraio
 2 agosto
 15 novembre
 14 dicembre
@@ -1190,13 +1221,8 @@ Zimbabwe
 10 dicembre
 11 dicembre
 
-*
-a
-b
-
 Entrata in vigore
 
-2000
 2001
 2010
 2000
@@ -1211,7 +1237,6 @@ Entrata in vigore
 2001
 2000
 
-28 febbraio
 2 agosto
 15 novembre
 14 dicembre
@@ -1226,7 +1251,6 @@ Entrata in vigore
 10 dicembre
 11 dicembre
 
-2001
 2002
 2011
 2001
@@ -1241,10 +1265,10 @@ Entrata in vigore
 2002
 2001
 
-Comunicazione, vedi qui appresso.
-Non si applica alle Isole Faeröer né alla Groenlandia.
-S’applica senza modifiche a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui
-autorità si estende alle isole di Aurigny e Sercq).
+* Comunicazione, vedi qui appresso.
+a Non si applica alle Isole Faeröer né alla Groenlandia.
+b S’applica senza mod. a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui autorità
+si estende alle isole di Aurigny e Sercq).
 
 Comunicazione
 Stati Uniti
@@ -1272,14 +1296,14 @@ lavoro ha indirizzato al Governo degli Stati Uniti una comunicazione datata
 9 febbraio 2000, del tenore seguente:
 Ho preso nota che lo strumento indica che l’autorizzazione della ratifica è
 subordinata a due considerazioni che espongono l’interpretazione del
-10
+Governo in merito a talune disposizioni della Convenzione. In quanto depo10
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
 sul lavoro e l’azione immediata volta alla loro abolizione. Conv. n. 182
 
 0.822.728.2
 
-Governo in merito a talune disposizioni della Convenzione. In quanto depositario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
+sitario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
 in cui tali considerazioni chiarificano o precisano il senso della Convenzione
 in merito alla legislazione o alla pratica nazionali o si riferiscono a una questione accessoria che concerne l’applicazione della Convenzione a livello
 nazionale, e non hanno l’obiettivo di apportare una riserva che modifica o

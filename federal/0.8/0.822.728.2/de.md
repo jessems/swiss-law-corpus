@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit"
 lang: "de"
-version: "2013-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20130110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20130110-de-pdf-a.pdf"
+version: "2016-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20160404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20160404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 10. Januar 2013)
+(Stand am 4. April 2016)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -50,8 +50,7 @@ Rechte bei der Arbeit und ihre Folgemassnahmen,
 
 AS 2003 927; BBl 2000 330
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Art. 1 Abs. 1 Bst. c des BB vom 9. März 2000 (AS 2003 926).
 3
@@ -76,6 +75,7 @@ erhalten sollen.
 Die Konferenz nimmt heute, am 17. Juni 1999, das folgende Übereinkommen an, das
 als Übereinkommen über die schlimmsten Formen der Kinderarbeit, 1999,
 bezeichnet wird.
+
 Art. 1
 Jedes Mitglied, das dieses Übereinkommen ratifiziert, hat unverzügliche und wirksame Massnahmen zu treffen, um sicherzustellen, dass die schlimmsten Formen der
 Kinderarbeit vordringlich verboten und beseitigt werden.
@@ -252,8 +252,13 @@ SR 0.120
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 10. Januar 20138
+Geltungsbereich am 4. April 20168
 Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -287,20 +292,13 @@ Chile
 China
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark a
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-
-8
-
-6
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Inkrafttreten
+Ecuador
+El Salvador
 
 7. April
 2010
@@ -370,6 +368,9 @@ Inkrafttreten
 15. November 2000
 28. Februar
 2005
+19. September 2000
+12. Oktober
+2000
 
 7. April
 2011
@@ -439,8 +440,15 @@ Inkrafttreten
 15. November 2001
 28. Februar
 2006
+19. September 2001
+12. Oktober
+2001
 
-AS 2003 933, 2005 1781, 2006 4209, 2010 4235 und 2013 413.
+8
+
+6
+
+AS 2003 927, 2005 1781, 2006 4209, 2010 4235, 2013 413 und 2016 1245.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -451,8 +459,11 @@ der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 Vertragsstaaten
 
-Ecuador
-El Salvador
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Estland
 Fidschi
 Finnland
@@ -494,15 +505,9 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Kroatien
+Kuba
 
-Ratifikation
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-19. September 2000
-12. Oktober
-2000
 24. September 2001
 17. April
 2002
@@ -581,10 +586,10 @@ Inkrafttreten
 2001
 29. März
 2001
-
-19. September 2001
-12. Oktober
+17. Juli
 2001
+28. September 2015
+
 24. September 2002
 17. April
 2003
@@ -628,7 +633,7 @@ Inkrafttreten
 7. Juni
 2001
 13. Oktober
-2005
+2004
 18. Juni
 2002
 15. Juni
@@ -663,13 +668,22 @@ Inkrafttreten
 2002
 29. März
 2002
+17. Juli
+2002
+28. September 2016
 7
 
 0.822.728.2
 
+Arbeitnehmerschutz
+
 Vertragsstaaten
 
-Kroatien
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Kuwait
 Laos
 Lesotho
@@ -682,6 +696,7 @@ Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -693,6 +708,7 @@ Moldau
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nepal
 Neuseeland
@@ -713,17 +729,6 @@ Philippinen
 Polen
 Portugal
 
-8
-
-Arbeitnehmerschutz
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-17. Juli
-2001
 15. August
 2000
 13. Juni
@@ -744,6 +749,8 @@ Inkrafttreten
 2001
 19. November 1999
 10. November 2000
+4. Januar
+2013
 14. Juli
 2000
 15. Juni
@@ -765,6 +772,7 @@ Inkrafttreten
 2006 N
 16. Juni
 2003
+18. Dezember 2013
 15. November 2000
 3. Januar
 2002
@@ -799,8 +807,6 @@ Inkrafttreten
 15. Juni
 2000
 
-17. Juli
-2002
 15. August
 2001
 13. Juni
@@ -821,6 +827,8 @@ Inkrafttreten
 2002
 19. November 2000
 10. November 2001
+4. Januar
+2014
 14. Juli
 2001
 15. Juni
@@ -842,6 +850,7 @@ Inkrafttreten
 2006
 16. Juni
 2004
+18. Dezember 2014
 15. November 2001
 3. Januar
 2003
@@ -876,6 +885,8 @@ Inkrafttreten
 15. Juni
 2001
 
+8
+
 0.822.728.2
 
 Verbot und unverzügliche Massnahmen zur Beseitigung
@@ -883,9 +894,15 @@ der schlimmsten Formen der Kinderarbeit. Übereink. Nr. 182
 
 Vertragsstaaten
 
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Ruanda
 Rumänien
 Russland
+Salomoninseln
 Sambia
 Samoa
 San Marino
@@ -901,6 +918,7 @@ Simbabwe
 Singapur
 Slowakei
 Slowenien
+Somalia
 Spanien
 Sri Lanka
 St. Kitts und Nevis
@@ -908,6 +926,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
@@ -923,20 +942,14 @@ Tunesien
 Türkei
 Turkmenistan
 Uganda
-Ukraine
-Ungarn
-Uruguay
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Inkrafttreten
 
 23. Mai
 2000
 13. Dezember 2000
 25. März
 2003
+13. April
+2012
 10. Dezember 2001
 30. Juni
 2008
@@ -963,6 +976,8 @@ Inkrafttreten
 20. Dezember 1999
 8. Mai
 2001
+20. März
+2014
 2. April
 2001
 1. März
@@ -975,6 +990,8 @@ Inkrafttreten
 2000
 7. März
 2003
+29. April
+2012
 12. April
 2006
 23. Oktober
@@ -1001,17 +1018,14 @@ Inkrafttreten
 15. November 2010
 21. Juni
 2001
-14. Dezember 2000
-20. April
-2000
-3. August
-2001
 
 23. Mai
 2001
 13. Dezember 2001
 25. März
 2004
+13. April
+2013
 10. Dezember 2002
 30. Juni
 2009
@@ -1038,6 +1052,8 @@ Inkrafttreten
 20. Dezember 2000
 8. Mai
 2002
+20. März
+2015
 2. April
 2002
 1. März
@@ -1050,6 +1066,8 @@ Inkrafttreten
 2001
 7. März
 2004
+29. April
+2013
 12. April
 2007
 23. Oktober
@@ -1076,38 +1094,38 @@ Inkrafttreten
 15. November 2011
 21. Juni
 2002
-14. Dezember 2001
-20. April
-2001
-3. August
-2002
 9
 
 0.822.728.2
 
-Vertragsstaaten
-
-Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich
-Guernseyb
-Vietnam
-Zentralafrikanische Republik
-Zypern
-*
-a
-b
-
 Arbeitnehmerschutz
+
+Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
+Guernsey b
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+14. Dezember 2000
+20. April
+2000
+3. August
+2001
 24. Juni
 2008
 28. August
@@ -1126,8 +1144,13 @@ Inkrafttreten
 2000
 27. November 2000
 
+14. Dezember 2001
+20. April
+2001
+3. August
+2002
 24. Juni
-2008
+2009
 28. August
 2007
 8. Juni
@@ -1144,9 +1167,9 @@ Inkrafttreten
 2001
 27. November 2001
 
-Mitteilung siehe hiernach.
-Nicht anwendbar auf die Färöer-Inseln und Grönland.
-Anwendung ohne Abweichungen auf Guernsey (mit Ausnahme des «Bailiwick»
+* Mitteilung siehe hiernach.
+a Nicht anwendbar auf die Färöer-Inseln und Grönland.
+b Anwendung ohne Abweichungen auf Guernsey (mit Ausnahme des «Bailiwick»
 Guernsey, welchem die Inseln Alderney und Sark unterstehen).
 
 Mitteilung
@@ -1173,7 +1196,6 @@ dass sich der in Artikel 7 des Übereinkommens 182 festgehaltene Ausdruck
 Bevor der Generaldirektor des Internationalen Arbeitsamtes die Eintragung der
 Ratifizierung des Übereinkommens durch die Vereinigten Staaten von Amerika
 vornahm, hat er der Regierung der USA eine auf den 9. Februar 2000 datierte Mitteilung mit folgendem Inhalt zukommen lassen:
-
 10
 
 Verbot und unverzügliche Massnahmen zur Beseitigung
