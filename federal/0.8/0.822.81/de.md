@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2014-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20141016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20141016-de-pdf-a.pdf"
+version: "2016-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 16. Oktober 2014)
+(Stand am 4. April 2016)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -6326,7 +6326,7 @@ Datum der Konsultation.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 16. Oktober 201432
+Geltungsbereich am 4. April 201632
 Vertragsstaaten
 
 Ratifikation
@@ -6344,20 +6344,24 @@ Belize
 Benin
 Bosnien und Herzegowina
 Bulgarien
+China
 Dänemark
 Färöer
 Deutschland
+Fidschi
 Finnland
 Frankreich
 Neukaledonien
 Gabun
 Ghana
 Griechenland
+Indien
 Iran
 Irland
 Italien
 Japan
 Kanada
+Kap Verde
 Kiribati
 Kenia
 Kongo (Brazzaville)
@@ -6369,10 +6373,6 @@ Litauen
 Luxemburg
 Malaysia
 Malediven
-Malta
-Marokko
-Marshallinseln
-Mauritius
 
 11. August
 2011
@@ -6381,8 +6381,7 @@ Mauritius
 21. Dezember 2011
 11. Februar
 2008
-28. April
-2014
+6. November 2014
 20. Juni
 2013
 20. August
@@ -6395,12 +6394,15 @@ Mauritius
 2010
 12. Januar
 2010
+12. November 2015
 23. Juni
 2011
 9. Juli
 2013
 16. August
 2013
+10. Oktober
+2014
 9. Januar
 2013
 28. Februar
@@ -6412,6 +6414,8 @@ Mauritius
 2013
 4. Januar
 2013
+9. Oktober
+2015
 11. Juni
 2014
 21. Juli
@@ -6421,6 +6425,8 @@ Mauritius
 2013
 15. Juni
 2010
+6. Oktober
+2015
 24. Oktober
 2011
 31. Juli
@@ -6442,12 +6448,6 @@ Mauritius
 2013
 7. Oktober
 2014
-22. Januar
-2013
-10. September 2012
-25. September 2007
-30. Mai
-2014
 
 20. August
 2013
@@ -6457,8 +6457,7 @@ Mauritius
 2013
 20. August
 2013
-28. April
-2015
+6. November 2015
 20. Juni
 2014
 20. August
@@ -6471,12 +6470,15 @@ Mauritius
 2013
 20. August
 2013
+12. November 2016
 20. August
 2013
 9. Juli
 2014
 16. August
 2014
+10. Oktober
+2015
 9. Januar
 2014
 28. Februar
@@ -6488,6 +6490,8 @@ Mauritius
 2014
 4. Januar
 2014
+9. Oktober
+2016
 11. Juni
 2015
 21. Juli
@@ -6497,6 +6501,8 @@ Mauritius
 2014
 20. August
 2013
+6. Oktober
+2016
 20. August
 2013
 31. Juli
@@ -6519,19 +6525,14 @@ Mauritius
 2014
 7. Oktober
 2015
-22. Januar
-2014
-10. September 2013
-20. August
-2013
-30. Mai
-2015
 
 32
 
 122
 
-AS 2013 2511 2793, 2014 1227 und 3539. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2013 2511 2793, 2014 1227 3539 und 2016 1247.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.822.81
 
@@ -6543,14 +6544,23 @@ Ratifikation
 
 Inkrafttreten
 
+Malta
+Marokko
+Marshallinseln
+Mauritius
+Mongolei
+Montenegro
+Neuseeland a
 Nicaragua
 Niederlande
+Curaçao
 Nigeria
 Norwegen
 Palau
 Panama
 Philippinen
 Polen
+Rumänien
 Russland
 Samoa
 Schweden
@@ -6573,8 +6583,21 @@ Kaimaninseln
 Vietnam
 Zypern
 
+22. Januar
+2013
+10. September 2012
+25. September 2007
+30. Mai
+2014
+1. September 2015
+3. Februar
+2015
+9. März
+2016
 20. Dezember 2013
 13. Dezember 2011
+14. April
+2015
 18. Juni
 2013
 10. Februar
@@ -6587,6 +6610,7 @@ Zypern
 2012
 3. Mai
 2012
+24. November 2015
 20. August
 2012
 21. November 2013
@@ -6628,9 +6652,23 @@ Zypern
 20. Juli
 2012
 
+22. Januar
+2014
+10. September 2013
+20. August
+2013
+30. Mai
+2015
+1. September 2016
+3. Februar
+2016
+9. März
+2017
 20. Dezember 2014
 20. August
 2013
+14. April
+2015
 18. Juni
 2014
 20. August
@@ -6643,6 +6681,7 @@ Zypern
 2013
 20. August
 2013
+24. November 2016
 20. August
 2013
 21. November 2014
@@ -6684,6 +6723,10 @@ Zypern
 2014
 20. August
 2013
+
+a
+
+Das Übereinkommen gilt nicht für Tokelau.
 
 123
 
