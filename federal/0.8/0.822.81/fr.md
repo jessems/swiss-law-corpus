@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2014-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20141016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20141016-fr-pdf-a.pdf"
+version: "2016-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20160404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20160404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 16 octobre 2014)
+(Etat le 4 avril 2016)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -6671,7 +6671,7 @@ nom, son numéro de téléphone et la date de la consultation.
 
 Protection des travailleurs
 
-Champ d’application le 16 octobre 201431
+Champ d’application le 4 avril 201631
 Etats parties
 
 Ratification
@@ -6690,6 +6690,8 @@ Bosnie et Herzégovine
 Bulgarie
 Bénin
 Canada
+Cap-Vert
+Chine
 Chypre
 Congo (Brazzaville)
 Corée (Sud)
@@ -6697,6 +6699,7 @@ Croatie
 Danemark
 Iles Féroé
 Espagne
+Fidji
 Finlande
 France
 Nouvelle-Calédonie
@@ -6705,6 +6708,7 @@ Ghana
 Grèce
 Hongrie
 Iles Marshall
+Inde
 Iran
 Irlande
 Italie
@@ -6712,10 +6716,6 @@ Japon
 Kenya
 Kiribati
 Lettonie
-Libéria
-Lituanie
-Luxembourg
-Malaisie
 
 20 juin
 16 août
@@ -6723,7 +6723,7 @@ Malaisie
 28 mai
 21 décembre
 11 février
-28 avril
+6 novembre
 20 juin
 20 août
 8 juillet
@@ -6731,6 +6731,8 @@ Malaisie
 12 janvier
 13 juin
 15 juin
+6 octobre
+12 novembre
 20 juillet
 7 avril
 9 janvier
@@ -6738,6 +6740,7 @@ Malaisie
 23 juin
 9 juillet
 4 février
+10 octobre
 9 janvier
 28 février
 28 février
@@ -6746,6 +6749,7 @@ Malaisie
 4 janvier
 31 juillet
 25 septembre
+9 octobre
 11 juin
 21 juillet
 19 novembre
@@ -6753,10 +6757,6 @@ Malaisie
 31 juillet
 24 octobre
 12 août
-7 juin
-20 août
-20 septembre
-20 août
 
 31
 
@@ -6778,6 +6778,8 @@ Entrée en vigueur
 2010
 2011
 2010
+2015
+2015
 2012
 2014
 2014
@@ -6785,6 +6787,7 @@ Entrée en vigueur
 2011
 2013
 2010
+2014
 2013
 2013
 2013
@@ -6793,6 +6796,7 @@ Entrée en vigueur
 2013
 2013
 2007
+2015
 2014
 2014
 2013
@@ -6800,10 +6804,6 @@ Entrée en vigueur
 2014
 2011
 2011
-2006
-2013
-2011
-2013
 
 20 juin
 16 août
@@ -6811,7 +6811,7 @@ Entrée en vigueur
 28 mai
 20 août
 20 août
-28 avril
+6 novembre
 20 juin
 20 août
 8 juillet
@@ -6819,6 +6819,8 @@ Entrée en vigueur
 20 août
 20 août
 20 août
+6 octobre
+12 novembre
 20 août
 7 avril
 9 janvier
@@ -6826,6 +6828,7 @@ Entrée en vigueur
 20 août
 9 juillet
 20 août
+10 octobre
 9 janvier
 28 février
 28 février
@@ -6834,6 +6837,7 @@ Entrée en vigueur
 4 janvier
 31 juillet
 20 août
+9 octobre
 11 juin
 21 juillet
 19 novembre
@@ -6841,10 +6845,6 @@ Entrée en vigueur
 31 juillet
 20 août
 20 août
-20 août
-20 août
-20 août
-20 août
 
 2014
 2014
@@ -6860,6 +6860,8 @@ Entrée en vigueur
 2013
 2013
 2013
+2016
+2016
 2013
 2015
 2015
@@ -6867,6 +6869,7 @@ Entrée en vigueur
 2013
 2014
 2013
+2015
 2014
 2014
 2014
@@ -6875,6 +6878,7 @@ Entrée en vigueur
 2014
 2014
 2013
+2016
 2015
 2015
 2014
@@ -6882,12 +6886,8 @@ Entrée en vigueur
 2015
 2013
 2013
-2013
-2014
-2013
-2014
 
-RO 2013 2511 2793, 2014 1227 3539.
+RO 2013 2511 2793, 2014 1227 3539, 2016 1247.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -6899,18 +6899,27 @@ Etats parties
 
 Ratification
 
+Libéria
+Lituanie
+Luxembourg
+Malaisie
 Maldives
 Malte
 Maroc
 Maurice
+Mongolie
+Monténégro
 Nicaragua
 Nigéria
 Norvège
+Nouvelle-Zélande a
 Palaos
 Panama
 Pays-Bas
+Curaçao
 Philippines
 Pologne
+Roumanie
 Royaume-Uni
 Bermudes
 Gibraltar
@@ -6929,18 +6938,27 @@ Togo
 Tuvalu
 Vietnam
 
+7 juin
+20 août
+20 septembre
+20 août
 7 octobre
 22 janvier
 10 septembre
 30 mai
+1er septembre
+3 février
 20 décembre
 18 juin
 10 février
+9 mars
 29 mai
 6 février
 13 décembre
+14 avril
 20 août
 3 mai
+24 novembre
 7 août
 7 août
 7 août
@@ -6959,20 +6977,31 @@ Vietnam
 16 février
 8 mai
 
+a
+
 Entrée en vigueur
 
+2006
+2013
+2011
+2013
 2014
 2013
 2012
 2014
+2015
+2015
 2013
 2013
 2009
+2016
 2012
 2009
 2011
+2015
 2012
 2012
+2015
 2013
 2013
 2013
@@ -6991,18 +7020,27 @@ Entrée en vigueur
 2012
 2013
 
+20 août
+20 août
+20 août
+20 août
 7 octobre
 22 janvier
 10 septembre
 30 mai
+1er septembre
+3 février
 20 décembre
 18 juin
 20 août
+9 mars
 20 août
 20 août
 20 août
+14 avril
 20 août
 20 août
+24 novembre
 7 août
 7 août
 7 août
@@ -7021,35 +7059,46 @@ Entrée en vigueur
 20 août
 8 mai
 
+2013
+2014
+2013
+2014
 2015
 2014
 2013
 2015
+2016
+2016
 2014
 2014
 2013
+2017
 2013
 2013
 2013
-2013
-2013
-2014
-2014
-2014
-2014
-2014
-2013
-2013
-2013
-2014
-2014
 2015
 2013
 2013
+2016
+2014
+2014
+2014
+2014
+2014
 2013
 2013
 2013
 2014
+2014
+2015
+2013
+2013
+2013
+2013
+2013
+2014
+
+La Convention ne s’applique pas au Tokélaou.
 
 119
 
