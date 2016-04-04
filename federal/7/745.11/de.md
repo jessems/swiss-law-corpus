@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Verordnung vom 4. November 2009 über die Personenbeförderung (VPB)"
 short: "VPB"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160101-de-pdf-a.pdf"
+version: "2016-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20160405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20160405-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 745.11
 
 (VPB)
-vom 4. November 2009 (Stand am 1. Januar 2016)
+vom 4. November 2009 (Stand am 5. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20a Absatz 6 und 63 Absatz 1
@@ -26,7 +26,7 @@ verordnet:
 1. Kapitel: Allgemeine Bestimmungen
 Art. 1
 
-Gegenstand
+Gegenstand<
 
 Diese Verordnung regelt:
 a.
@@ -167,10 +167,7 @@ d.
 
 Fahrten, bei denen Reisende gesammelt oder bestimmte Reiseziele angekündigt werden (linienverkehrsähnliche Fahrten), insbesondere Fahrten auf Verlangen und Sammelfahrten, mit Erschliessungsfunktion;
 
-e.
-
-Transfers von Fluggästen zwischen einem Flughafen und einem touristischen Ort oder Gebiet (Flughafentransfers).
-
+e.5 Transfers von Fluggästen zwischen einem Flughafen und einem touristischen Ort oder Gebiet (Flughafentransfers).
 Art. 7
 
 Personenbeförderungen mit Bewilligungspflicht
@@ -204,6 +201,7 @@ Ausnahmen vom Personenbeförderungsregal
 1 Vom Personenbeförderungsregal sind ausgenommen:
 
 4
+5
 
 a.
 
@@ -222,17 +220,19 @@ d.
 
 die ausschliessliche Beförderung von Angehörigen der Armee;
 
-e.
-
-Fahrten, mit denen vorab gebildete Fahrgastgruppen von einem gemeinsamen Ausgangspunkt zu einem gemeinsamen Reiseziel befördert werden, sofern die Beförderung im Rahmen eines Pauschalreiseangebots erfolgt;
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
+Die Berichtigung vom 5. April 2016 betrifft nur den französischen Text (AS 2016 1077).
 
 3
 
 745.11
 
 Personenbeförderung
+
+e.
+
+Fahrten, mit denen vorab gebildete Fahrgastgruppen von einem gemeinsamen Ausgangspunkt zu einem gemeinsamen Reiseziel befördert werden, sofern die Beförderung im Rahmen eines Pauschalreiseangebots erfolgt;
 
 f.
 
@@ -294,6 +294,10 @@ Voraussetzungen der Erteilung
 
 4
 
+Personenbeförderung. V
+
+745.11
+
 a.
 
 die geplante Transportleistung zweckmässig und wirtschaftlich erbracht werden kann, insbesondere keine wesentlichen Interessen der Raumplanung und
@@ -302,17 +306,9 @@ des Umweltschutzes entgegenstehen;
 b.
 
 für das bestehende Angebot anderer Transportunternehmen keine volkswirtschaftlich nachteiligen Wettbewerbsverhältnisse entstehen, insbesondere:
-
-Personenbeförderung. V
-
-1.
-2.
-
-745.11
-
-keine bestehenden und vom Bund konzessionierten Verkehrsangebote
+1. keine bestehenden und vom Bund konzessionierten Verkehrsangebote
 in ihrem Bestand gefährdet werden,
-keine bestehenden und von der öffentlichen Hand durch Betriebs- oder
+2. keine bestehenden und von der öffentlichen Hand durch Betriebs- oder
 Investitionsbeiträge mitfinanzierten Verkehrsangebote wesentlich konkurrenziert werden;
 
 c.
@@ -326,14 +322,14 @@ das Unternehmen für die Einhaltung der gesetzlichen Bestimmungen Gewähr bietet
 2 Bei Flughafentransfers wird vermutet, dass sie keine bestehenden und von der
 
 öffentlichen Hand mitfinanzierten Verkehrsangebote wesentlich konkurrenzieren.
-Art. 125
+Art. 126
 
 Konzessionsgesuch
 
 1 Das Unternehmen muss das Konzessionsgesuch frühestens zehn und spätestens
 
 drei Monate vor dem Zeitpunkt, auf den die Fahrten aufgenommen oder erweitert
-werden sollen, beim BAV einreichen. Wird das Gesuch im Rahmen einer Ausschreibung nach Artikel 32 PBG eingereicht, so richten sich die Fristen nach Artikel 27e Absatz 2 der Verordnung vom 11. November 20096 über die Abgeltung des
+werden sollen, beim BAV einreichen. Wird das Gesuch im Rahmen einer Ausschreibung nach Artikel 32 PBG eingereicht, so richten sich die Fristen nach Artikel 27e Absatz 2 der Verordnung vom 11. November 20097 über die Abgeltung des
 regionalen Personenverkehrs.
 2 Das Gesuch muss begründet sein und die im Anhang genannten Angaben enthal-
 
@@ -349,26 +345,13 @@ Ausschreibungsofferte einreichen. Das Gesuch muss die Angaben nach Anhang
 Ziffer I Buchstaben a, d, f, i, k, l und n sowie Anhang Ziffer II Buchstabe a enthalten. Die Besteller können vom Unternehmen mit dem wirtschaftlich günstigsten
 Angebot nach Artikel 32g Absatz 1 PBG vor Beginn der Anhörung zusätzliche
 Angaben verlangen.
-Art. 13
 
-Anhörung
-(Art. 6 Abs. 1 PBG)
-
-1 Das BAV hört vor der Erteilung einer Konzession die betroffenen Kantone, Ver-
-
-kehrsverbünde, Transportunternehmen und Infrastrukturbetreiberinnen an.7
-2 Die Anhörung von Gemeinden, anderen Behörden sowie weiteren interessierten
-
-Kreisen ist Sache der Kantone.
-5
 6
 7
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
 SR 745.16
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
 
 5
 
@@ -376,12 +359,23 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 
 Personenbeförderung
 
-Art. 148
+Art. 13
+
+Anhörung
+(Art. 6 Abs. 1 PBG)
+
+1 Das BAV hört vor der Erteilung einer Konzession die betroffenen Kantone, Ver-
+
+kehrsverbünde, Transportunternehmen und Infrastrukturbetreiberinnen an.8
+2 Die Anhörung von Gemeinden, anderen Behörden sowie weiteren interessierten
+
+Kreisen ist Sache der Kantone.
+Art. 149
 
 Koordination innerhalb des öffentlichen Verkehrs
 
 Das BAV berücksichtigt bei der Erteilung der Konzession die Koordination innerhalb des öffentlichen Verkehrs.
-Art. 159
+Art. 1510
 
 Dauer der Konzession
 (Art. 6 Abs. 3 PBG)
@@ -406,10 +400,8 @@ eine Ausschreibung eine kürzere Geltungsdauer vorgesehen hat.
 3 Bei längerer Amortisationsdauer der Betriebsmittel kann die Konzession für eine
 
 längere Dauer, jedoch höchstens für 25 Jahre erteilt oder erneuert werden.
-4 Bei Seilbahnen beträgt die Dauer der Konzession 25 Jahre. Sie kann für eine
+4 …11
 
-kürzere Dauer erteilt oder erneuert werden, wenn das Transportunternehmen dies
-beantragt.
 Art. 16
 
 Erneuerung der Konzession
@@ -421,7 +413,31 @@ Art. 17
 
 Änderung der Konzession
 
-1 Das BAV kann die Konzession während ihrer Dauer ändern.10
+1 Das BAV kann die Konzession während ihrer Dauer ändern.12
+
+8
+9
+10
+11
+12
+
+6
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+Aufgehoben durch Ziff. III der V vom 2. Sept. 2015, mit Wirkung seit 1. Okt. 2015
+(AS 2015 3167).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+
+Personenbeförderung. V
+
+745.11
+
 2 Geringfügige
 
 Abweichungen von der Konzession, insbesondere betreffend die
@@ -434,24 +450,7 @@ Meldung mit.
 4 Die Verkehrsleistung darf während höchstens eines Jahres ganz oder teilweise mit
 
 einem anderen als in der Konzession vorgesehenen Verkehrsmittel ausgeführt werden, ohne dass die Konzession geändert werden muss.
-8
-9
-10
-
-6
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-Personenbeförderung. V
-
 Art. 18
-
-745.11
 
 Übertragung der Konzession
 
@@ -472,7 +471,7 @@ Erfüllung der Pflichten verantwortlich.
 3 Werden Rechte und Pflichten eines von der öffentlichen Hand durch Betriebs- oder
 
 Investitionsbeiträge mitfinanzierten Verkehrsangebotes übertragen, so stellt das
-konzessionierte Unternehmen sicher, dass für das übertragene Angebot die Vorschriften über die Rechnungslegung nach Artikel 35 PBG eingehalten werden.11
+konzessionierte Unternehmen sicher, dass für das übertragene Angebot die Vorschriften über die Rechnungslegung nach Artikel 35 PBG eingehalten werden.13
 4 Die Betriebsverträge sind dem BAV zur Kenntnisnahme zuzustellen.
 
 Art. 20
@@ -488,7 +487,18 @@ Aufhebung der Konzession
 Will die Inhaberin der Konzession ihre Tätigkeit aufgeben, so muss sie beim BAV
 ein Gesuch um Aufhebung der Konzession stellen. Sie darf vor der Aufhebung der
 Konzession den Betrieb nicht einstellen.
-Art. 2212
+
+13
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+
+7
+
+745.11
+Art. 2214
+
+Personenbeförderung
 
 Widerruf der Konzession
 (Art. 9 Abs. 3 und 4 PBG)
@@ -499,20 +509,6 @@ Art. 23
 Amtliche Bezeichnung
 
 Das BAV legt nach Rücksprache mit dem Unternehmen dessen amtliche Bezeichnung und Initialen fest. Diese sind für Fahrplan- und Tarifpublikationen verbindlich.
-
-11
-12
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-7
-
-745.11
-
-Personenbeförderung
 
 3. Abschnitt:
 Zulassung von Fahrzeugen für konzessionierte Verkehrsangebote
@@ -531,7 +527,7 @@ Strassen- und Schiffsverkehr.
 Zulassungsbehörden oder den von diesen autorisierten Betrieben und Organisationen
 übertragen, wenn sie für die vorschriftsgemässe Durchführung Gewähr bieten. Sie
 erstatten dem BAV Bericht über die vorgenommenen Prüfungen.
-Art. 2513
+Art. 2515
 
 Zulassung der Fahrzeuge
 
@@ -550,7 +546,22 @@ Konzession erforderlichen Strassenfahrzeuge und Schiffe in ständiger Einsatzber
 2 Mehrere konzessionierte Unternehmen können Ersatzfahrzeuge gemeinsam benüt-
 
 zen.
+
+14
+15
+
+8
+
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+
+Personenbeförderung. V
+
 Art. 27
+
+745.11
 
 Prüfung nach der Zulassung
 
@@ -567,19 +578,7 @@ Art. 28
 Fahrzeugwechsel, Änderungen und Beanstandung
 
 Fahrzeugwechsel, Änderungen und polizeiliche Beanstandungen an Strassenfahrzeugen und Schiffen sind dem BAV unverzüglich zu melden.
-
-13
-
-8
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-Personenbeförderung. V
-
 Art. 29
-
-745.11
 
 Nachträgliche Änderungen an Fahrzeugen
 
@@ -611,14 +610,25 @@ d.
 
 das Unternehmen für die Einhaltung der gesetzlichen Bestimmungen Gewähr bietet.
 
-Art. 30a14
+Art. 30a16
 
 Befreiung von den Grundpflichten
 (Art. 7 Abs. 3 PBG)
 
 Für die Personenbeförderung von geringer Bedeutung nach Artikel 7 PBG ist das
 Unternehmen von den Grundpflichten nach den Artikeln 12–16 PBG befreit.
+
+16
+
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+
+9
+
+745.11
 Art. 31
+
+Personenbeförderung
 
 Erneuerung der Bewilligung
 (Art. 9 Abs. 1 und 2 PBG)
@@ -638,17 +648,6 @@ Verzicht auf die Bewilligung
 
 zichten.
 2 Sie muss den Verzicht der Bewilligungsbehörde melden.
-
-14
-
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-9
-
-745.11
-
-Personenbeförderung
 
 Art. 34
 
@@ -688,7 +687,13 @@ im grenzüberschreitenden Verkehr befördert werden.
 2 Mit einer Bewilligung nach diesem Kapitel dürfen Reisende nicht ausschliesslich
 
 innerhalb der Schweiz befördert werden (Kabotageverbot).
+10
+
+Personenbeförderung. V
+
 Art. 38
+
+745.11
 
 Personenbeförderungen mit eidgenössischer Bewilligung
 
@@ -712,12 +717,6 @@ Ausnahmen vom Personenbeförderungsregal
 (Art. 5 PBG)
 
 1 Vom Personenbeförderungsregal sind ausgenommen:
-
-10
-
-Personenbeförderung. V
-
-745.11
 
 a.
 
@@ -775,6 +774,13 @@ Fahrtenblatt im Strassenverkehr
 1 Im Strassenverkehr ist bei grenzüberschreitenden Rundfahrten und Pendelfahrten
 
 mit Unterbringung nach Artikel 39 Buchstaben f und g ein Fahrtenblatt mit der
+
+11
+
+745.11
+
+Personenbeförderung
+
 zugehörigen Übersetzungssammlung mitzuführen. Es muss jeweils vor Antritt der
 Fahrt ausgefüllt werden.
 2 Das Fahrtenblatt muss mindestens folgende Angaben enthalten:
@@ -797,12 +803,6 @@ d.
 die beteiligten Verkehrsunternehmen.
 
 3 Es wird vom BAV oder durch eine von ihm benannte Stelle herausgegeben.
-
-11
-
-745.11
-
-Personenbeförderung
 
 Art. 42
 
@@ -837,19 +837,25 @@ a.
 
 die Unternehmen für die Einhaltung der gesetzlichen Bestimmungen Gewähr bieten;
 
-b.15 …
-c.16 die Funktionsfähigkeit eines vergleichbaren Verkehrsangebotes im Rahmen
+b.17 …
+c.18 die Funktionsfähigkeit eines vergleichbaren Verkehrsangebotes im Rahmen
 eines oder mehrerer öffentlichen Dienstleistungsaufträge mit gemeinwirtschaftlichen Verpflichtungen auf den betreffenden direkten Teilstrecken
 nicht ernsthaft beeinträchtigt wird;
-d.17 …
-
-15
-16
 17
 18
 
 12
 
+Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3217).
+Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3217).
+
+Personenbeförderung. V
+
+745.11
+
+d.19 …
 e.
 
 die Fahrten mit Fahrzeugen durchgeführt werden, die dem Transportunternehmen unmittelbar zur Verfügung stehen;
@@ -862,20 +868,8 @@ internationalen Abkommen;
 
 g.
 
-sämtliche beteiligten Unternehmen über eine Mindestversicherung nach Artikel 3 der Verkehrsversicherungsverordnung vom 20. November 195918
+sämtliche beteiligten Unternehmen über eine Mindestversicherung nach Artikel 3 der Verkehrsversicherungsverordnung vom 20. November 195920
 verfügen, die in sämtlichen betroffenen Staaten gilt;
-
-Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 3217).
-Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 3217).
-Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 3217).
-SR 741.31
-
-Personenbeförderung. V
-
-745.11
 
 h.
 
@@ -918,6 +912,19 @@ klärung erhalten hat, wirksam.
 3 Wird der Verzicht mit fehlender Nachfrage begründet, so beträgt die Frist einen
 
 Monat.
+19
+20
+
+Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3217).
+SR 741.31
+
+13
+
+745.11
+
+Personenbeförderung
+
 4 Das Unternehmen hat die Einstellung des Verkehrsdienstes den Kundinnen und
 
 Kunden sowie der Öffentlichkeit bekannt zu machen.
@@ -933,15 +940,7 @@ Bewilligungsgesuche
 
 1 Gesuche um Erteilung, Erneuerung oder Änderung von Bewilligungen nach die-
 
-sem Kapitel sind in einfacher Ausfertigung dem BAV frühestens zehn und spätes-
-
-13
-
-745.11
-
-Personenbeförderung
-
-tens sechs Monate vor dem Zeitpunkt, auf den die Fahrten aufgenommen oder
+sem Kapitel sind in einfacher Ausfertigung dem BAV frühestens zehn und spätes-tens sechs Monate vor dem Zeitpunkt, auf den die Fahrten aufgenommen oder
 weitergeführt werden sollen, einzureichen.
 2 Die Gesuche müssen die in Ziffer VI des Anhangs genannten Angaben enthalten.
 
@@ -997,7 +996,14 @@ allfällige Bedingungen und Auflagen sowie wichtige Hinweise.
 
 gungsurkunde ist im grenzüberschreitenden Linienbusverkehr in jedem Fahrzeug
 mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
+
+14
+
+Personenbeförderung. V
+
 Art. 51
+
+745.11
 
 Fahrgastlisten im Strassenverkehr
 
@@ -1006,8 +1012,6 @@ Fahrgastlisten im Strassenverkehr
 das Erstellen einer Fahrgastliste vor jeder Fahrt. Die Fahrgastliste muss auf der Fahrt
 mitgeführt werden.
 2 Die Liste muss mindestens folgende Angaben enthalten:
-
-14
 
 a.
 
@@ -1033,11 +1037,7 @@ f.
 
 den Ausgangs- und den Zielort;
 
-Personenbeförderung. V
-
 g.
-
-745.11
 
 die Namen und Vornamen sowie den Ein- und den Aussteigeort der Fahrgäste.
 
@@ -1073,11 +1073,17 @@ Zuständigkeit
 Für die Erteilung und den Widerruf von Bewilligungen ist das UVEK zuständig. Das
 BAV ist zuständig für die Erneuerung und die Änderung der Bewilligungen.
 
+15
+
+745.11
+
+Personenbeförderung
+
 4. Kapitel: Transportvertrag
 1. Abschnitt:
 Personentransport im konzessionierten Verkehr und
 im bewilligten grenzüberschreitenden Verkehr
-Art. 55a19
+Art. 55a21
 
 Tarifpflicht
 (Art. 15 PBG)
@@ -1085,18 +1091,6 @@ Tarifpflicht
 1 Für die Bestimmung der Tarifhöhe sind insbesondere die Reisedistanz, der Kom-
 
 fort der Fahrzeuge sowie die Attraktivität des Angebotes und der Anschlussverbindungen massgebend.
-
-19
-
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-15
-
-745.11
-
-Personenbeförderung
-
 2 Die Unternehmen stimmen ihre Tarifgestaltungen zur Dämpfung der Nachfrage-
 
 spitzen sowie zur Glättung der Auslastung der Fahrzeuge und der Infrastruktur
@@ -1105,7 +1099,7 @@ untereinander ab.
 
 sind, muss die Bindung durch einen angemessenen Aufpreis aufgehoben werden
 können.
-Art. 5620
+Art. 5622
 
 Direkter Verkehr im konzessionierten Verkehr
 (Art. 16 PBG)
@@ -1140,6 +1134,21 @@ Fahrausweis
 1 Die Reisenden müssen gültige Fahrausweise besitzen. Sie müssen sie für die Dauer
 
 der Fahrt aufbewahren und auf Verlangen den Kontrollberechtigten vorweisen.
+
+21
+22
+
+16
+
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+
+Personenbeförderung. V
+
+745.11
+
 2 Die Tarife können die Reisenden verpflichten, ihre Fahrausweise zu entwerten.
 
 Diese Pflicht ist an den Stationen bekannt zu machen und, soweit möglich, an den
@@ -1156,11 +1165,6 @@ Linienbusverkehr
 
 das Unternehmen den Fahrgästen einen Einzel- oder Sammelfahrausweis ausstellen,
 der folgende Angaben enthält:
-
-20
-
-16
-
 a.
 
 den Namen sowie die Adresse des Transportunternehmens;
@@ -1168,13 +1172,6 @@ den Namen sowie die Adresse des Transportunternehmens;
 b.
 
 den Abfahrts- und den Zielort;
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-Personenbeförderung. V
-
-745.11
 
 c.
 
@@ -1198,7 +1195,7 @@ die Vertragsbedingungen, die, soweit zulässig, von den gesetzlichen Bestimmunge
 
 2 Vorbehalten bleiben abweichende Bestimmungen in internationalen Abkommen.
 
-Art. 58a21
+Art. 58a23
 
 Informationssysteme über Reisende ohne gültigen Fahrausweis:
 Datenbearbeitung, Zugang und Datensicherheit
@@ -1217,7 +1214,19 @@ für die Erhebung eines Zuschlags oder zur Identifizierung von Reisenden benöti
 des Informationssystems und das abrufende Unternehmen sicherstellen, dass nur
 Personen Daten abrufen können, die diese für die Erhebung des Zuschlags oder zur
 Identifizierung von Reisenden benötigen.
-Art. 58b22
+
+23
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3217).
+
+17
+
+745.11
+
+Personenbeförderung
+
+Art. 58b24
 
 Informationssysteme über Reisende ohne gültigen Fahrausweis:
 Auskunft und Berichtigung
@@ -1235,25 +1244,9 @@ Art. 59
 
 Ausschluss vom Transport im Allgemeinen
 
-(Art. 12 Abs. 2 PBG)23
+(Art. 12 Abs. 2 PBG)25
 
 1 Das Unternehmen kann Personen vom Transport ausschliessen, die:
-21
-22
-23
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 3217).
-Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 3217).
-Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) angepasst.
-
-17
-
-745.11
-
-Personenbeförderung
 
 a.
 
@@ -1291,6 +1284,12 @@ sie weiterhin Dritte gefährden wird.
 3 Eine Gefährdung Dritter kann namentlich darin bestehen, dass die betreffende
 
 Person:
+
+24
+25
+
+18
+
 a.
 
 sich rücksichtslos verhalten hat;
@@ -1298,6 +1297,15 @@ sich rücksichtslos verhalten hat;
 b.
 
 einen lawinengefährdeten Hang befahren hat;
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3217).
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+
+Personenbeförderung. V
+
+745.11
 
 c.
 
@@ -1317,9 +1325,6 @@ Anschlussbruch im konzessionierten Verkehr
 
 im konzessionierten Verkehr eine Verspätung oder der Ausfall eines
 Kurses Reisende daran, ihre Reise mit dem im Fahrplan vorgesehenen Kurs fortzusetzen, so können sie:
-
-18
-
 a.
 
 auf die Weiterreise verzichten und den Preis der Fahrt und des Gepäcktransports für die nicht befahrene Strecke zurückverlangen;
@@ -1330,13 +1335,8 @@ die unentgeltliche Rückreise und Rückbeförderung des Gepäcks zur Ausgangssta
 
 c.
 
-die Weiterreise mit dem nächsten geeigneten Kurs antreten; das Unternehmen muss den Fahrausweis wenn nötig ändern (Verlängerung der Geltungs-
+die Weiterreise mit dem nächsten geeigneten Kurs antreten; das Unternehmen muss den Fahrausweis wenn nötig ändern (Verlängerung der Geltungsdauer, Streckenwechsel, Gültigkeitsvermerk für eine höhere Klasse oder eine andere Fahrzeuggattung), ohne einen Preiszuschlag zu verlangen;
 
-Personenbeförderung. V
-
-745.11
-
-dauer, Streckenwechsel, Gültigkeitsvermerk für eine höhere Klasse oder eine andere Fahrzeuggattung), ohne einen Preiszuschlag zu verlangen;
 d.
 
 der Weiterreise mit einem andern Verkehrsträger zustimmen.
@@ -1361,16 +1361,28 @@ Von der Mitnahme ausgeschlossenes Handgepäck
 
 1 Als Handgepäck dürfen nicht mitgenommen werden:
 
+26
+27
+
 a.
 
 Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
-Verordnung vom 29. November 200224 über die Beförderung gefährlicher
-Güter auf der Strasse (SDR) oder nach den gestützt auf Artikel 1 der Gütertransportverordnung vom 4. November 200925 (GüTV) vom UVEK erlassenen Ausführungsbestimmungen;
+Verordnung vom 29. November 200226 über die Beförderung gefährlicher
+Güter auf der Strasse (SDR) oder nach den gestützt auf Artikel 1 der Gütertransportverordnung vom 4. November 200927 (GüTV) vom UVEK erlassenen Ausführungsbestimmungen;
 
 b.
 
 Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung
 nicht entsprechen;
+
+SR 741.621
+SR 742.411
+
+19
+
+745.11
+
+Personenbeförderung
 
 c.
 
@@ -1399,22 +1411,10 @@ im konzessionierten Verkehr
 
 1 Als Reisegepäck dürfen nicht gesendet werden:
 
-24
-25
-
-SR 741.621
-SR 742.411
-
-19
-
-745.11
-
-Personenbeförderung
-
 a.
 
 Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
-SDR26 oder gestützt auf Artikel 1 GüTV27 vom UVEK erlassenen Ausführungsbestimmungen;
+SDR28 oder gestützt auf Artikel 1 GüTV29 vom UVEK erlassenen Ausführungsbestimmungen;
 
 b.
 
@@ -1450,6 +1450,19 @@ Fahrt teilnehmen.
 
 Identifizierung jedes Gepäckstücks ermöglichen und den Namen sowie die Adresse
 des Unternehmens enthalten.
+
+28
+29
+
+20
+
+SR 741.621
+SR 742.411
+
+Personenbeförderung. V
+
+745.11
+
 3 Der Transport von Reisegepäck im Fahrgastraum ist verboten. Im Gepäckraum
 
 darf ausschliesslich Reisegepäck transportiert werden.
@@ -1470,19 +1483,7 @@ Lieferfrist im konzessionierten Verkehr
 ab dem übernächsten Tag, 9 Uhr, zur Abholung bereitgestellt werden.
 2 Nach 19 Uhr aufgegebenes Reisegepäck gilt als am nächsten Tag aufgegeben.
 
-26
-27
-
-20
-
-SR 741.621
-SR 742.411
-
-Personenbeförderung. V
-
 Art. 68
-
-745.11
 
 Ablieferung im konzessionierten Verkehr
 
@@ -1520,7 +1521,13 @@ werden, sofern es die Natur des Reisegepäcks gestattet.
 4 Das Unternehmen hat die Rechte und Pflichten eines Beauftragten der berechtigten
 
 Person. Es haftet für Schäden jedoch nur bis zum Wert des Reisegepäcks.
+
+21
+
+745.11
 Art. 71
+
+Personenbeförderung
 
 Verlust im konzessionierten Verkehr
 (Art. 27 und 9. Abschnitt PBG)
@@ -1544,12 +1551,7 @@ b.
 den Transportpreis, Zölle und sonstige Beträge, die die reisende Person für
 das verlorene Reisegepäck bezahlt hat.
 
-21
-
-745.11
 Art. 72
-
-Personenbeförderung
 
 Aufgefundenes Reisegepäck im konzessionierten Verkehr
 (Art. 27 und 9. Abschnitt PBG)
@@ -1588,6 +1590,13 @@ Person erstellt.
 3 Der berechtigten Person ist eine Abschrift der Tatbestandsaufnahme unentgeltlich
 
 auszuhändigen. Es bleibt ihr vorbehalten, eine gerichtliche Feststellung zu verlangen.
+
+22
+
+Personenbeförderung. V
+
+745.11
+
 4 Wird das Reisegepäck beschädigt, so muss das Unternehmen eine dem nachgewie-
 
 senen Sachschaden entsprechende Entschädigung zahlen.
@@ -1612,13 +1621,6 @@ Verspätete Ablieferung im konzessionierten Verkehr
 Unternehmen den nachgewiesenen Schaden ersetzen, jedoch höchstens 200 Franken
 je Gepäckstück und je angefangene 24 Stunden seit dem Verlangen der Ablieferung
 und für höchstens 14 Tage.
-
-22
-
-Personenbeförderung. V
-
-745.11
-
 2 Diese Entschädigung ist zusätzlich zur Entschädigung für teilweisen Verlust oder
 
 teilweise Beschädigung zu bezahlen, sofern der Schaden nicht wegen der verspäteten Ablieferung entstanden ist. In diesem Fall darf sie insgesamt jedoch nicht höher
@@ -1670,6 +1672,12 @@ zugelassen hat, für höchstens 8000 Franken je Fahrzeug.
 2 Die Entschädigung für verspätete Ablieferung darf den Transportpreis nicht über-
 
 steigen.
+23
+
+745.11
+
+Personenbeförderung
+
 3 Das Unternehmen haftet nicht für die Beschädigung oder den Verlust von Gegen-
 
 ständen, die auf dem Motorfahrzeug gelassen werden. Für die Beschädigung oder
@@ -1684,14 +1692,8 @@ Fahrzeug findet, muss sie unverzüglich dem Personal abgeben.
 2 Das Unternehmen wird als Finderin betrachtet, kann aber keinen Finderlohn bean-
 
 spruchen.
-
-23
-
-745.11
-
-Personenbeförderung
-
 3 Das Unternehmen muss die Person, die die Sache verloren hat, benachrichtigen,
+
 wenn es sie kennt, und die Fundsache angemessen aufbewahren.
 4 Nachdem das Unternehmen die Fundsache drei Monate aufbewahrt hat, kann es sie
 
@@ -1724,6 +1726,9 @@ Anlagen, Einrichtungen und Fahrzeugen gewähren.
 Unternehmen lassen Kontrollen zur Feststellung der ordnungsgemässen
 Durchführung der Beförderungen, insbesondere der Lenk- und Ruhezeiten der
 Fahrerinnen und Fahrer, zu. Im Rahmen dieser Kontrollen können die Kontrollberechtigten insbesondere:
+
+24
+
 a.
 
 die Bücher und sonstigen Geschäftsunterlagen des Unternehmens prüfen;
@@ -1732,11 +1737,15 @@ b.
 
 an Ort und Stelle Kopien oder Auszüge der Bücher und Unterlagen anfertigen.
 
+Personenbeförderung. V
+
+745.11
+
 4 Muss der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen Na-
 
 turereignissen oder Unfällen, unterbrochen werden, so muss das Unternehmen dies
 unverzüglich dem BAV sowie den betroffenen Kundinnen und Kunden mitteilen.
-5 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200028.
+5 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200030.
 
 Art. 79
 
@@ -1746,19 +1755,6 @@ Datenbearbeitung durch das BAV
 1 Zum Zweck der Verkehrsplanung kann das BAV von den Unternehmen folgende
 
 Daten zu den Linien, Linienabschnitten und Gebieten verlangen:
-
-28
-
-24
-
-[AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 59
-Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von
-Zwischenfällen im Verkehrswesen (SR 742.161).
-
-Personenbeförderung. V
-
-745.11
-
 a.
 
 Passagierzahlen für den durchschnittlichen Tagesverkehr, für den durchschnittlichen Werktagsverkehr, für die richtungsgetrennte Morgenspitzenstunde und für die richtungsgetrennte Abendspitzenstunde;
@@ -1808,6 +1804,18 @@ regal oder die Bestimmungen der Konzession oder Bewilligung verletzt, so räumt 
 ihm eine Frist zur Einhaltung seiner Pflichten ein mit der Androhung, dass im Unterlassungsfall Verwaltungssanktionen angeordnet werden.
 2 Das BAV kann Verwaltungssanktionen anordnen, wenn:
 
+30
+
+[AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 59
+Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von
+Zwischenfällen im Verkehrswesen (SR 742.161).
+
+25
+
+745.11
+
+Personenbeförderung
+
 a.
 
 ohne diese damit zu rechnen ist, dass die anwendbaren Bestimmungen nicht
@@ -1836,12 +1844,6 @@ die Passagieraufnahme verbieten.
 
 men.
 
-25
-
-745.11
-
-Personenbeförderung
-
 7. Kapitel: Schlussbestimmungen
 Art. 82
 
@@ -1850,18 +1852,18 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 25. November 199829 über die Personenbeförderungskonzession;
+Verordnung vom 25. November 199831 über die Personenbeförderungskonzession;
 
 2.
 
-Verordnung vom 5. November 198630 über den Transport im öffentlichen
+Verordnung vom 5. November 198632 über den Transport im öffentlichen
 Verkehr.
 
 Art. 83
 
 Änderung bisherigen Rechts
 
-...31
+...33
 Art. 84
 
 Übergangsbestimmungen
@@ -1880,9 +1882,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-29
-30
 31
+32
+33
 
 26
 
@@ -1894,7 +1896,7 @@ Die Änderung kann unter AS 2009 6027 konsultiert werden.
 
 Personenbeförderung. V
 
-Anhang32
+Anhang34
 (Art. 12 Abs. 2 und 48 Abs. 2)
 I
 Alle Konzessionsgesuche müssen enthalten:
@@ -1958,7 +1960,7 @@ Angaben über die Arbeitsbedingungen und Gesamtarbeitsverträge.
 II
 Konzessionsgesuche für Busse müssen zusätzlich zu Ziffer I enthalten:
 
-32
+34
 
 a.
 
@@ -2002,7 +2004,7 @@ Konzessionsgesuche für Eisenbahnen müssen zusätzlich zu Ziffer I enthalten:
 a.
 
 den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach
-Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195733 oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 199834;
+Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195735 oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 199836;
 
 b.
 
@@ -2012,8 +2014,8 @@ den Umsatzanteil, den das Unternehmen als Deckungsbeitrag nach Artikel 20 Absatz
 VI
 1. Gesuche um eidgenössische Bewilligungen müssen enthalten:
 
-33
-34
+35
+36
 
 28
 
@@ -2043,13 +2045,6 @@ f.
 
 den Fahrplan;
 
-SR 742.101
-SR 742.122
-
-Personenbeförderung. V
-
-745.11
-
 g.
 
 ein Haltestellenverzeichnis mit der genauen Anschrift oder eindeutigen Bezeichnung der Haltestellen;
@@ -2061,6 +2056,12 @@ die Fahrpreistabelle;
 i.
 
 eine Kopie der Zulassungsbewilligung sämtlicher beteiligten Unternehmen;
+SR 742.101
+SR 742.122
+
+Personenbeförderung. V
+
+745.11
 
 j.
 
