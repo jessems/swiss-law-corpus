@@ -4,8 +4,8 @@ sr: "0.672.936.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/20"
 title: "Accord du 6 octobre 2011 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord concernant la coopération en matière de fiscalité (avec annexe, déclaration e procès-verbal)"
 lang: "fr"
-version: "2013-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130406-fr-pdf-a.pdf"
+version: "2016-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20160406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20160406-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Protocole de modification du 20 mars 20121
 Approuvé par l’Assemblée fédérale le 15 juin 20122
 Entré en vigueur par échange de notes le 1er janvier 2013
 
-(Etat le 6 avril 2013)
+(Etat le 6 avril 2016)
 
 La Confédération suisse
 et
@@ -42,13 +42,16 @@ de double imposition»),
 sont convenus des dispositions suivantes:
 
 Partie 1
+
 Dispositions générales
+
 Art. 1
 
 Objet et but
 
 1. Le présent accord a pour but de garantir, par la coopération bilatérale des Etats
 contractants, l’imposition effective des personnes concernées au Royaume-Uni. Les
+Etats contractants conviennent que la coopération prévue par le présent accord
 RO 2013 135; FF 2012 4553
 1
 Le Prot. de mod. (FF 2012 4819) n’est pas publié au RO; seule l’est la version consolidée
@@ -64,7 +67,6 @@ RS 0.672.936.712
 
 Double imposition
 
-Etats contractants conviennent que la coopération prévue par le présent accord
 atteindra un niveau dont l’effet est durablement équivalent à celui de l’échange
 automatique de renseignements en matière de fiscalité des revenus et des gains
 réalisés sur les avoirs de ces personnes.
@@ -77,8 +79,7 @@ sont imposés en vue de leur régularisation;
 b)
 
 l’imposition effective des revenus et des gains réalisés sur les avoirs détenus
-en Suisse par ou pour le compte de personnes concernées et les mesures
-visant à sauvegarder le but du présent accord;
+en Suisse par ou pour le compte de personnes concernées et les mesures visant à sauvegarder le but du présent accord;
 
 c)
 
@@ -122,7 +123,7 @@ le terme «Suisse» désigne le territoire de la Confédération suisse conform�
 d)
 
 l’expression «autorité compétente» désigne:
-– dans le cas du Royaume-Uni, les Commissioners for Her Majesty’s
+– dans le cas du Royaume-Uni, les Commissioners for Her Majesty’s Revenue and Customs ou leur représentant autorisé,
 
 RS 0.641.926.81
 
@@ -133,12 +134,12 @@ e)
 
 0.672.936.74
 
-Revenue and Customs ou leur représentant autorisé,
 dans le cas de la Suisse, le Département fédéral des finances ou l’autorité que celui-ci a désignée;
 
 l’expression «agent payeur suisse» désigne les banques au sens de la loi
 suisse du 8 novembre 1934 sur les banques5 et les négociants en papiersvaleurs au sens de la loi suisse du 24 mars 1995 sur les bourses6, ainsi que
-les personnes physiques et morales résidant ou établies en Suisse, les sociétés de personnes et les établissements stables de sociétés étrangères qui, à titre régulier, acceptent, détiennent, investissent ou transfèrent des avoirs de
+les personnes physiques et morales résidant ou établies en Suisse, les sociétés de personnes et les établissements stables de sociétés étrangères qui, à
+titre régulier, acceptent, détiennent, investissent ou transfèrent des avoirs de
 tiers, paient des revenus ou des gains, ou en attribuent le paiement, dans le
 cadre de leur activité.
 Nonobstant ce qui précède, aux fins de la partie 3, les personnes qui paient
@@ -161,8 +162,7 @@ Ne sont pas considérés comme des avoirs aux fins du présent accord:
 – les contenus de coffres-forts,
 – les biens immobiliers,
 – les biens meubles,
-– les contrats d’assurance soumis à la réglementation de l’Autorité fédérale de surveillance des marchés financiers, à l’exception des avoirs
-détenus par une société d’assurance dans un compte séparé des propres
+– les contrats d’assurance soumis à la réglementation de l’Autorité fédérale de surveillance des marchés financiers, à l’exception des avoirs détenus par une société d’assurance dans un compte séparé des propres
 comptes de la société d’assurance, dont la couverture d’assurance est
 minimale et dont les conditions de paiement et de remboursement ne se
 limitent pas au décès, à l’invalidité ou à la maladie (ci-après dénommés
@@ -206,9 +206,11 @@ en matière d’impôts directs selon le droit du lieu de sa constitution ou de 
 direction effective, ou qu’elle est considérée, selon le droit du Royaume-Uni,
 comme non transparente en matière de revenus.
 Une personne physique résidant au Royaume-Uni n’est pas considérée
-comme une personne concernée pour les avoirs de groupements de personnes, de patrimoines, de trusts ou de fondations, si le bénéficiaire effectif de
-ces avoirs ne peut pas être établi de manière définitive, par exemple en raison du caractère discrétionnaire de l’arrangement considéré.
-Le bénéficiaire effectif d’un manteau d’assurance n’est pas considéré comme une personne concernée si la société d’assurance confirme à l’agent
+comme une personne concernée pour les avoirs de groupements de personnes, de patrimoines, de trusts ou de fondations, si le bénéficiaire effectif
+de ces avoirs ne peut pas être établi de manière définitive, par exemple en
+raison du caractère discrétionnaire de l’arrangement considéré.
+Le bénéficiaire effectif d’un manteau d’assurance n’est pas considéré
+comme une personne concernée si la société d’assurance confirme à l’agent
 payeur suisse qu’il établira l’attestation nécessaire à l’intention de l’autorité
 compétente du Royaume-Uni.
 Aux fins de la partie 3, une personne physique n’est pas considérée comme
@@ -221,7 +223,7 @@ Lorsqu’un agent payeur suisse dispose de renseignements suggérant que la
 personne physique qui reçoit un paiement de revenus ou des gains selon
 l’art. 19, al. 1 et 2, ou à laquelle ces revenus ou ces gains sont attribués peut
 ne pas être la personne concernée, il doit prendre des mesures raisonnables
-pour établir l’identité de la personne concernée. Lorsque l’agent payeur suis-
+pour établir l’identité de la personne concernée. Lorsque l’agent payeur
 
 4
 
@@ -229,7 +231,8 @@ Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
 
-se n’est pas en mesure d’identifier la personne concernée, il considère la personne physique en question comme la personne concernée.
+suisse n’est pas en mesure d’identifier la personne concernée, il considère la
+personne physique en question comme la personne concernée.
 Dès lors qu’au moins un des bénéficiaires effectifs d’une relation collective,
 d’un compte-joint ou d’un dépôt est une personne concernée, la totalité des
 avoirs doit lui être attribuée. Cette règle ne s’applique pas lorsque l’agent
@@ -246,16 +249,13 @@ j)
 l’expression «personne physique non domiciliée au Royaume-Uni» désigne:
 (i) aux fins de la partie 2 uniquement, une personne qui, à la date de référence 2, n’était pas domiciliée au Royaume-Uni et a requis l’imposition
 selon le système du rapatriement pour l’année fiscale qui s’achève le
-5 avril 2011 ou le 5 avril 2012, pour autant que cet état de fait soit
-confirmé lors du processus d’attestation conformément à l’art. 4,
+5 avril 2011 ou le 5 avril 2012, pour autant que cet état de fait soit confirmé lors du processus d’attestation conformément à l’art. 4,
 (ii) aux fins de la partie 3 uniquement, une personne qui n’est pas domiciliée au Royaume-Uni et requiert l’imposition selon le système du rapatriement au Royaume-Uni pour l’année fiscale concernée, pour autant
-que cet état de fait ait été confirmé lors du processus d’attestation
-conformément à l’art. 4;
+que cet état de fait ait été confirmé lors du processus d’attestation conformément à l’art. 4;
 
 k)
 
-l’expression «contribuable britannique» désigne une personne physique
-imposable ou potentiellement imposable au Royaume-Uni;
+l’expression «contribuable britannique» désigne une personne physique imposable ou potentiellement imposable au Royaume-Uni;
 
 l)
 
@@ -272,8 +272,8 @@ cinq mois à compter de l’entrée en vigueur du présent accord;
 n)
 
 le terme «investigations» désigne:
-(i) toute enquête pénale conduite par l’autorité compétente du RoyaumeUni dans un domaine de compétence des Commissioners for Her
-Majesty’s Revenue and Customs en vertu du Commissioners for Revenue and Customs Act 2005, ou concernant une infraction en matière de
+(i) toute enquête pénale conduite par l’autorité compétente du RoyaumeUni dans un domaine de compétence des Commissioners for Her Majesty’s Revenue and Customs en vertu du Commissioners for Revenue
+and Customs Act 2005, ou concernant une infraction en matière de
 blanchiment d’argent selon la partie 7 du Proceeds of Crime Act 2002
 en lien avec ces compétences, ou
 (ii) toute enquête civile fondée sur les compétences légales en matière de
@@ -291,9 +291,8 @@ de manière collective et fondée sur des renseignements spécifiques
 fournis par des tiers;
 o)
 
-l’expression «United Kingdom disclosure facility» (ci-après dénommée
-«facilité de régularisation») désigne un dispositif ou une campagne proposé
-par l’autorité compétente du Royaume-Uni, par le biais duquel les personnes
+l’expression «United Kingdom disclosure facility» (ci-après dénommée «facilité de régularisation») désigne un dispositif ou une campagne proposé par
+l’autorité compétente du Royaume-Uni, par le biais duquel les personnes
 physiques imposables au Royaume-Uni ont ou ont eu la possibilité de régulariser leur situation fiscale au Royaume-Uni;
 
 p)
@@ -306,8 +305,7 @@ l’expression «personne autorisée» désigne tous les représentants personne
 d’une personne concernée après le décès de celle-ci, ou les bénéficiaires des
 avoirs de cette personne après son décès.
 
-2. Dans le présent accord, tout renvoi à une disposition légale d’un des Etats
-contractants concerne la version de la loi en vigueur au moment de la signature du
+2. Dans le présent accord, tout renvoi à une disposition légale d’un des Etats contractants concerne la version de la loi en vigueur au moment de la signature du
 présent accord. Les autorités compétentes peuvent convenir d’appliquer une disposition dans la version de la loi en vigueur au moment de l’application, pour autant que
 les modifications apportées concernent uniquement des aspects mineurs de la disposition et n’en affectent pas la portée générale, ou d’appliquer une autre disposition
 dont la portée générale est similaire sur le plan matériel, pour autant que les modifications apportées concernent uniquement des aspects mineurs de la disposition et
@@ -358,8 +356,8 @@ rapatriement pour les années fiscales définies à l’art. 2, al. 1, let. j.
 conseiller fiscal vérifie que:
 a)
 
-la déclaration d’impôt au Royaume-Uni pour l’année fiscale concernée
-inclut une demande ou une déclaration de non-domiciliation au RoyaumeUni; et
+la déclaration d’impôt au Royaume-Uni pour l’année fiscale concernée inclut une demande ou une déclaration de non-domiciliation au Royaume-Uni;
+et
 
 b)
 
@@ -370,16 +368,15 @@ Tax Act 2007 a été acquitté; et que
 
 c)
 
-suivant les renseignements dont il dispose, l’autorité compétente du Royaume-Uni ne conteste pas formellement le statut domiciliaire de la personne
-concernée.
+suivant les renseignements dont il dispose, l’autorité compétente du
+Royaume-Uni ne conteste pas formellement le statut domiciliaire de la personne concernée.
 
 3. Aux fins de la partie 2, l’attestation doit avoir été remise à l’agent payeur suisse à
 la date de référence 3.
 4. Aux fins de la partie 3, la personne concernée transmet au plus tard le 31 mars à
 l’agent payeur suisse, par une déclaration, son intention de demander l’imposition
 selon le système du rapatriement pour l’année fiscale suivante. Elle remet ensuite à
-l’agent payeur suisse, au plus tard le 31 mars suivant la fin de l’année fiscale
-concernée, une attestation à l’appui de son intention.
+l’agent payeur suisse, au plus tard le 31 mars suivant la fin de l’année fiscale concernée, une attestation à l’appui de son intention.
 5. Dans sa déclaration d’intention, la personne concernée précise la procédure à
 suivre par l’agent payeur suisse si les liquidités disponibles sont insuffisantes; elle
 indique soit:
@@ -394,15 +391,16 @@ b)
 
 Double imposition
 
-qu’elle autorise l’agent payeur suisse à transmettre les renseignements
-conformément à l’art. 22, al. 3.
+qu’elle autorise l’agent payeur suisse à transmettre les renseignements conformément à l’art. 22, al. 3.
 
 Si la personne concernée ne choisit aucune des options citées ci-dessus, la let. b
 s’applique, comme si la personne concernée avait autorisé par écrit l’agent payeur
 suisse à transmettre les renseignements.
 
 Partie 2
+
 Régularisation du passé
+
 Art. 5
 
 Options à la disposition des personnes concernées
@@ -452,6 +450,7 @@ Information de la personne concernée par l’agent payeur suisse
 les agents payeurs suisses informent les titulaires de comptes et dépôts pour lesquels
 une personne concernée a été identifiée de la teneur du présent accord et des droits et
 obligations qui en découlent pour la personne concernée.
+
 8
 
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
@@ -490,8 +489,7 @@ la date de référence 2;
 
 b)
 
-si la relation d’affaires avec cet agent payeur suisse subsiste à la date de
-référence 3.
+si la relation d’affaires avec cet agent payeur suisse subsiste à la date de référence 3.
 
 2. Si les avoirs mentionnés dans la communication selon l’al. 1 étaient déposés
 auprès d’un agent payeur suisse à la date de référence 2 et que la relation d’affaires
@@ -561,12 +559,14 @@ référence 3. Les paiements uniques qui sont prélevés ultérieurement à titr
 
 10
 
-La teneur de ce paragraphe découle de l’application de l’Ac.amiable du 18 avril 2012
-mettant en œuvre l’art. XVIII du prot. (voir FF 2012 4819) signé le 20 mars 2012 portant
-modification de l’ac. entre la Confédération suisse et le Royaume-Uni de GrandeBretagne et d’Irlande du Nord concernant la coopération en matière de fiscalité, signé le
-6 oct. 2011 à Londres. Cet Ac. amiable est publié en annexe au Message du 18 avril 2012
-relatif à l’approbation de l’ac. avec l’Allemagne concernant la coopération en matière de
-fiscalité et de marchés financiers et de l’ac. avec le Royaume-Uni concernant la coopération en matière de fiscalité ainsi qu’à la LF sur l’imposition internationale à la source
+La teneur de ce paragraphe découle de l’application de l’Ac. amiable du 18 avr. 2012
+mettant en œuvre l’art. XVIII du Prot. (voir FF 2012 4819) signé le 20 mars 2012 portant
+mod. de l’Ac. entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et
+d’Irlande du Nord concernant la coopération en matière de fiscalité, signé le 6 oct. 2011 à
+Londres. Cet Ac. amiable est publié en annexe au Message du 18 avril 2012 relatif à
+l’approbation de l’Ac. avec l’Allemagne concernant la coopération en matière de fiscalité
+et de marchés financiers et de l’ac. avec le Royaume-Uni concernant la coopération en
+matière de fiscalité ainsi qu’à la LF sur l’imposition internationale à la source
 (voir FF 2012 4885).
 
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
@@ -580,14 +580,13 @@ les paiements uniques selon les al. 2 et 3 en livres sterling. Si le compte ou l
 n’est pas géré dans cette monnaie, l’agent payeur suisse convertit le montant en se
 référant au cours fixe des devises publié par SIX Telekurs SA à la date correspondante. Le transfert par l’autorité compétente suisse à l’autorité compétente du
 Royaume-Uni s’effectue également en livres sterling.
-7. Sous réserve de l’al. 12, une fois que l’attestation établie selon l’al. 4 a été
-approuvée, la personne concernée cesse d’être redevable des impôts du RoyaumeUni énumérés à l’al. 10 pour les périodes fiscales ou les obligations fiscales citées à
-l’al. 11 en lien avec les avoirs au titre desquels le paiement unique a été effectué.
-L’effet extinctif inclut, sans limitation, les intérêts, les pénalités et les suppléments
-qui pourraient être perçus en lien avec lesdites obligations fiscales. La personne
-concernée cesse aussi d’être redevable des impôts du Royaume-Uni énumérés à
-l’al. 10, en rapport avec des engagements découlant de la succession d’une personne
-décédée en lien avec les avoirs sur lesquels le paiement unique a été effectué.
+7. Sous réserve de l’al. 12, une fois que l’attestation établie selon l’al. 4 a été approuvée, la personne concernée cesse d’être redevable des impôts du Royaume-Uni
+énumérés à l’al. 10 pour les périodes fiscales ou les obligations fiscales citées à l’al.
+11 en lien avec les avoirs au titre desquels le paiement unique a été effectué. L’effet
+extinctif inclut, sans limitation, les intérêts, les pénalités et les suppléments qui
+pourraient être perçus en lien avec lesdites obligations fiscales. La personne concernée cesse aussi d’être redevable des impôts du Royaume-Uni énumérés à l’al. 10, en
+rapport avec des engagements découlant de la succession d’une personne décédée en
+lien avec les avoirs sur lesquels le paiement unique a été effectué.
 8. L’effet extinctif des dettes fiscales cité à l’al. 7 s’applique aussi aux personnes
 physiques conjointement ou solidairement responsables.
 9. Si la personne concernée est une personne physique non domiciliée au RoyaumeUni:
@@ -600,8 +599,7 @@ du capital ne génèrent aucune nouvelle obligation fiscale au Royaume-Uni;
 b)
 
 en cas d’application de la méthode de l’autodéclaration, les dispositions de
-l’al. 7 s’appliquent uniquement aux revenus, aux gains et aux montants
-déclarés à l’agent payeur suisse dans le cadre de l’autodéclaration.
+l’al. 7 s’appliquent uniquement aux revenus, aux gains et aux montants déclarés à l’agent payeur suisse dans le cadre de l’autodéclaration.
 
 10. L’effet extinctif cité à l’al. 7 s’applique aux impôts du Royaume-Uni mentionnés à l’annexe 36, ch. 63, al. 1, let. a, b, d et f, du Finance Act 2008, à l’exclusion
 des obligations liées à tout ou partie de ces impôts qui ont été transférées à une
@@ -610,8 +608,7 @@ personne concernée.
 énumérés à l’al. 10 qui concernent:
 a)
 
-les périodes imposables s’achevant avant l’entrée en vigueur du présent
-accord;
+les périodes imposables s’achevant avant l’entrée en vigueur du présent accord;
 
 b)
 
@@ -694,12 +691,10 @@ Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 ties, ou qu’une sanction civile pouvait être infligée en vertu du
 Customs and Excise Management Act 1979, ou
 – l’enquête a été menée afin d’établir si les obligations fiscales de la
-personne concernée sont correctes et à jour au Royaume-Uni
-concernant ses avoirs et ses intérêts en Suisse,
+personne concernée sont correctes et à jour au Royaume-Uni concernant ses avoirs et ses intérêts en Suisse,
 et que la personne concernée n’a pas déclaré d’intérêts dans des avoirs
 en Suisse avant les investigations ou durant celles-ci.
-Si, au cours de l’investigation, la personne concernée a déclaré dans leur
-intégralité les avoirs qu’elle détient, la présente lettre ne s’applique pas aux
+Si, au cours de l’investigation, la personne concernée a déclaré dans leur intégralité les avoirs qu’elle détient, la présente lettre ne s’applique pas aux
 paiements de l’impôt au sens de la partie 3;
 c)
 
@@ -723,14 +718,14 @@ en cas de paiements des autorités du Royaume-Uni au profit de personnes
 qui n’y ont pas droit.
 
 Dans les cas mentionnés ci-dessus, le paiement unique est assimilé par l’autorité
-compétente du Royaume-Uni au paiement d’un acompte sur des impôts du Royaume-Uni et d’autres obligations de la personne concernée envers le Royaume-Uni (y
-compris, sans limitation, les intérêts, les pénalités et les suppléments), en rapport
-avec ces avoirs.
+compétente du Royaume-Uni au paiement d’un acompte sur des impôts du
+Royaume-Uni et d’autres obligations de la personne concernée envers le RoyaumeUni (y compris, sans limitation, les intérêts, les pénalités et les suppléments), en
+rapport avec ces avoirs.
 14. Les personnes physiques n’ont pas le droit d’imputer le paiement unique dans le
 cadre du calcul de leur impôt en lien avec les périodes imposables ou des obligations
 fiscales citées à l’al. 11.
-15. Le présent article n’influence pas le calcul de la base de perception des ressources propres provenant de la taxe sur la valeur ajoutée selon le règlement 1553/89/CE
-du Conseil.
+15. Le présent article n’influence pas le calcul de la base de perception des ressources propres provenant de la taxe sur la valeur ajoutée selon le règlement
+1553/89/CE du Conseil.
 Art. 10
 
 Déclaration volontaire
@@ -752,8 +747,7 @@ concernée;
 
 b)
 
-le numéro fiscal de référence au Royaume-Uni, dans la mesure où il est
-connu;
+le numéro fiscal de référence au Royaume-Uni, dans la mesure où il est connu;
 
 c)
 
@@ -790,17 +784,17 @@ désistement.
 le modèle prédéfini.
 Art. 12
 
-Conduite fautive en lien avec le statut de non-domiciliation
-au Royaume-Uni
+Conduite fautive en lien avec le statut de non-domiciliation au
+Royaume-Uni
 
-1. L’effet extinctif décrit à l’art. 9, al. 7 et 9, ne s’applique pas si la personne
-concernée:
+1. L’effet extinctif décrit à l’art. 9, al. 7 et 9, ne s’applique pas si la personne concernée:
 
 14
 
 a)
 
-a faussement déclaré être une personne physique non domiciliée au Royaume-Uni; ou
+a faussement déclaré être une personne physique non domiciliée au
+Royaume-Uni; ou
 
 b)
 
@@ -825,7 +819,8 @@ souhaite effectuer un paiement unique selon l’art. 9, ou que le paiement uniqu
 prélevé par défaut selon l’art. 5, al. 3, mais qu’elle n’a pas mis à la disposition de
 l’agent payeur suisse à la date de référence 3 un montant suffisant, l’agent payeur
 suisse accorde par écrit à la personne concernée une prolongation de délai de huit
-semaines au plus à compter de la date de référence 3 pour assurer le paiement unique. Lorsque l’art. 8, al. 2, s’applique, mais que les liquidités mises à disposition
+semaines au plus à compter de la date de référence 3 pour assurer le paiement
+unique. Lorsque l’art. 8, al. 2, s’applique, mais que les liquidités mises à disposition
 sont insuffisantes, l’agent payeur suisse accorde une prolongation de huit semaines
 au plus à compter de la date à laquelle il a prélevé le paiement unique. L’information
 par l’agent payeur suisse doit faire référence aux éventuelles conséquences pour la
@@ -933,10 +928,10 @@ Partie 3
 Prélèvement par les agents payeurs suisses d’un impôt à la source
 Art. 19
 
-Prélèvement par les agents payeurs suisses d’un impôt à la source
-à effet libératoire
+Prélèvement par les agents payeurs suisses d’un impôt à la source à
+effet libératoire
 
-1.9 Sous réserve des dispositions de l’art. 21, les agents payeurs suisses prélèvent un
+1. Sous réserve des dispositions de l’art. 21, les agents payeurs suisses prélèvent un
 impôt à la source à effet libératoire (ci-après dénommé «impôt») sur les revenus
 générés et les gains réalisés sur les avoirs de personnes concernées, aux taux suivants:
 a)
@@ -945,17 +940,14 @@ revenus d’intérêts au sens de l’art. 25, pour autant qu’ils ne fassent p
 l’objet d’une retenue d’impôt ou d’une divulgation volontaire conformément
 à l’accord sur la fiscalité de l’épargne: 43 %;
 
-b)
-
-revenus de dividendes au sens de l’art. 26: 35 %;
-
+b)9 revenus de dividendes au sens de l’art. 26: 35,6 %;
 c)
 
 autres revenus au sens de l’art. 27: 43 %;
 
 d)
 
-gains en capital au sens de l’art. 28: 27 %.
+gains en capital au sens de l’art. 28: 27 %.10
 
 2. Les personnes physiques non domiciliées au Royaume-Uni sont assujetties à
 l’impôt sur les revenus et les gains cités à l’al. 1 seulement si:
@@ -967,17 +959,18 @@ b)
 
 des montants découlant des revenus et gains dont la source ne se trouve pas
 au Royaume-Uni sont rapatriés au Royaume-Uni. Aux fins du présent accord
-uniquement, sont considérés comme «rapatriés» les montants transférés
-directement à un bénéficiaire au Royaume-Uni, sauf si la personne concernée déclare à l’agent payeur suisse que ledit montant n’est pas rapatrié sous
-une forme imposable, ou les montants que la personne concernée a déclarés
-à l’agent payeur suisse comme faisant l’objet d’un rapatriement.
+uniquement, sont considérés comme «rapatriés» les montants transférés directement à un bénéficiaire au Royaume-Uni, sauf si la personne concernée
+déclare à l’agent payeur suisse que ledit montant n’est pas rapatrié sous une
+forme imposable, ou les montants que la personne concernée a déclarés à
+l’agent payeur suisse comme faisant l’objet d’un rapatriement.
 
 L’al. 5 ne s’applique pas aux transferts ou paiements autres que ceux prévus à la
 let. b qui constituent ou sont réputés constituer un rapatriement en vertu du droit du
 Royaume-Uni.
-
 9
+10
 
+Nouvelle teneur selon la mod. en vigueur depuis le 6 avril 2016 (RO 2016 1071).
 Nouvelle teneur selon le prot. du 6 avril 2013, en vigueur depuis le 6 avril 2013
 (RO 2013 1033).
 
@@ -987,7 +980,7 @@ Nouvelle teneur selon le prot. du 6 avril 2013, en vigueur depuis le 6 avril 201
 
 Double imposition
 
-3.10 Lorsqu’une personne concernée a transmis sa déclaration d’intention conformément à l’art. 4, al. 4, mais que son statut de personne physique non domiciliée au
+3. Lorsqu’une personne concernée a transmis sa déclaration d’intention conformément à l’art. 4, al. 4, mais que son statut de personne physique non domiciliée au
 Royaume-Uni n’est pas attesté à la date mentionnée dans ledit alinéa, l’agent payeur
 suisse n’assimile pas la personne concernée à une personne physique non domiciliée
 au Royaume-Uni et, par conséquent, prélève l’impôt selon l’al. 1 à compter du début
@@ -1001,7 +994,7 @@ l’objet d’une retenue d’impôt ou d’une divulgation volontaire conformé
 
 b)
 
-revenus de dividendes au sens de l’art. 26: 37,5 %;
+revenus de dividendes au sens de l’art. 26: 38,1 %;
 
 c)
 
@@ -1009,7 +1002,7 @@ autres revenus au sens de l’art. 27: 45 %;
 
 d)
 
-gains en capital au sens de l’art. 28: 28 %.
+gains en capital au sens de l’art. 28: 28 %.11
 
 4. La partie assujettie à l’impôt est la personne concernée. Les revenus et les gains
 en capital réalisés sur les avoirs détenus par un agent payeur suisse en qualité
@@ -1039,7 +1032,7 @@ cadre de l’application de la présente partie. L’autorité compétente suiss
 délai toute modification des taux des impôts prélevés selon la présente partie et
 veille à ce que les agents payeurs suisses en soient informés.
 
-10
+11
 
 18
 
@@ -1092,8 +1085,7 @@ concernée;
 
 b)
 
-le numéro fiscal de référence au Royaume-Uni, dans la mesure où il est
-connu;
+le numéro fiscal de référence au Royaume-Uni, dans la mesure où il est connu;
 
 c)
 
@@ -1228,7 +1220,8 @@ l’avoir n’existait pas à cette date, la valeur vénale à sa date de créat
 
 c)
 
-si ladite valeur vénale est inconnue, le prix d’acquisition est considéré comme nul;
+si ladite valeur vénale est inconnue, le prix d’acquisition est considéré
+comme nul;
 
 d)
 
@@ -1246,7 +1239,6 @@ déduction de gains en capital antérieurs à titre rétroactif, ni être transf
 compte détenu auprès d’un autre agent payeur suisse.
 8. Aucun autre dégrèvement ou allégement ne peut être déduit de gains en capital,
 ni servir à augmenter des pertes en capital découlant de la cession d’avoirs.
-
 Art. 25
 
 Définition des revenus d’intérêts
@@ -1256,13 +1248,13 @@ a)
 
 les intérêts versés ou crédités sur un compte qui se rapportent à des créances
 de toute nature, assorties ou non de garanties hypothécaires ou d’une clause
-de participation aux bénéfices du débiteur. Cela inclut notamment les reve21
+de participation aux bénéfices du débiteur. Cela inclut notamment les revenus des fonds publics et des obligations d’emprunts, y compris les primes
+21
 
 0.672.936.74
 
 Double imposition
 
-nus des fonds publics et des obligations d’emprunts, y compris les primes
 et lots attachés à ceux-ci, mais exclut les intérêts de prêts entre personnes
 physiques n’agissant pas dans le cadre de leur activité professionnelle. Les
 intérêts moratoires pour paiement tardif ne sont pas considérés comme des
@@ -1274,15 +1266,13 @@ rachat des créances visées à la let. a;
 
 c)
 
-les revenus d’intérêts directs ou générés par l’intermédiaire d’une entité
-visée à l’art. 4, al. 2, de la directive 2003/48/CE du Conseil du 3 juin 2003
-en matière de fiscalité des revenus de l’épargne sous forme de paiements
+les revenus d’intérêts directs ou générés par l’intermédiaire d’une entité visée à l’art. 4, al. 2, de la directive 2003/48/CE du Conseil du 3 juin 2003 en
+matière de fiscalité des revenus de l’épargne sous forme de paiements
 d’intérêts (ci-après dénommée «directive»), distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
@@ -1294,8 +1284,7 @@ parts ou d’unités dans les organismes et entités suivants:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -1332,8 +1321,7 @@ Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) fonds de placement suisses;
@@ -1346,8 +1334,7 @@ parts ou d’unités dans les organismes et entités suivants:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -1369,8 +1356,7 @@ l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
@@ -1389,8 +1375,7 @@ de l’Union européenne,
 Double imposition
 
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -1411,8 +1396,7 @@ l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses;
@@ -1424,8 +1408,7 @@ parts ou d’unités dans les organismes et entités suivants:
 (i) des organismes de placement collectif domiciliés dans un Etat membre
 de l’Union européenne,
 (ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en
-informent l’agent payeur suisse,
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
 (iii) des organismes de placement collectif établis en dehors du territoire de
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
@@ -1492,16 +1475,16 @@ réputée domiciliée aux fins d’imposition en matière de succession selon le
 fiscal du Royaume-Uni. Dans ce cas, il n’y a ni prélèvement d’impôt selon l’al. 2 ni
 déclaration selon l’al. 3.
 2. Une personne autorisée peut, dans un délai d’une année à compter de la date du
-décès de la personne concernée, autoriser par écrit l’agent payeur suisse à transmet25
+décès de la personne concernée, autoriser par écrit l’agent payeur suisse à trans25
 
 0.672.936.74
 
 Double imposition
 
-tre les renseignements selon l’al. 3. En l’absence d’une telle autorisation, une fois le
-délai échu ou s’il apprend après coup le décès de la personne concernée, l’agent
-payeur suisse prélève un montant correspondant à 40 % des avoirs existants à la date
-du décès de la personne concernée. L’agent payeur suisse transfère sans délai
+mettre les renseignements selon l’al. 3. En l’absence d’une telle autorisation, une
+fois le délai échu ou s’il apprend après coup le décès de la personne concernée,
+l’agent payeur suisse prélève un montant correspondant à 40 % des avoirs existants à
+la date du décès de la personne concernée. L’agent payeur suisse transfère sans délai
 l’impôt prélevé à l’autorité compétente suisse. L’art. 29, al. 2, s’applique au montant
 prélevé selon le présent alinéa.
 3. Si la personne autorisée fournit à l’agent payeur suisse une autorisation écrite,
@@ -1522,8 +1505,7 @@ compte ou de dépôt, code IBAN);
 
 d)
 
-le nom et l’adresse de la personne autorisée, dans la mesure où ils sont
-connus;
+le nom et l’adresse de la personne autorisée, dans la mesure où ils sont connus;
 
 e)
 
@@ -1562,11 +1544,12 @@ Art. 33
 
 Mesures d’accompagnement destinées à protéger le but de l’accord
 
-1. Nonobstant toute autre disposition permettant à l’autorité compétente du Royaume-Uni de demander des renseignements à la Suisse, l’autorité compétente suisse,
-afin de protéger le but du présent accord, fournit des renseignements à l’autorité
-compétente du Royaume-Uni si celle-ci indique dans sa demande l’identité d’un
-contribuable britannique ainsi que des raisons plausibles. La demande ne doit pas
-mentionner obligatoirement le nom de l’agent payeur suisse.
+1. Nonobstant toute autre disposition permettant à l’autorité compétente du
+Royaume-Uni de demander des renseignements à la Suisse, l’autorité compétente
+suisse, afin de protéger le but du présent accord, fournit des renseignements à
+l’autorité compétente du Royaume-Uni si celle-ci indique dans sa demande l’identité
+d’un contribuable britannique ainsi que des raisons plausibles. La demande ne doit
+pas mentionner obligatoirement le nom de l’agent payeur suisse.
 2. Pour permettre l’identification du contribuable britannique, l’autorité compétente
 du Royaume-Uni communique le nom, l’adresse et, si elles sont connues, la date de
 naissance et la profession ainsi que tout autre renseignement pouvant servir à identifier cette personne.
@@ -1617,9 +1600,8 @@ se trouvant sur un compte ou un dépôt au moment de l’entrée en vigueur du p
 (iii) les revenus générés et les gains en capital réalisés après la date d’entrée
 en vigueur du présent accord ont été imposés conformément à l’art. 19,
 al. 1 et 2, ou, le cas échéant, le paiement libératoire au sens de la déclaration commune relative à un paiement libératoire a été appliqué,
-(iv) depuis la date de référence 2, le compte ou le dépôt n’a enregistré aucune entrée de capitaux; aux fins du présent sous-alinéa, les avoirs déposés entre la date de référence 2 et la date d’entrée en vigueur du présent
-accord et qui font partie des avoirs visés par l’art. 9, al. 12, ne sont pas
-considérés comme des entrées de capitaux.
+(iv) depuis la date de référence 2, le compte ou le dépôt n’a enregistré aucune entrée de capitaux; aux fins du présent sous-alinéa, les avoirs déposés entre la date de référence 2 et la date d’entrée en vigueur du présent accord et qui font partie des avoirs visés par l’art. 9, al. 12, ne sont
+pas considérés comme des entrées de capitaux.
 9. En toutes circonstances, l’autorité compétente du Royaume-Uni peut demander
 l’assistance administrative ou l’entraide judiciaire en se basant sur les dispositions
 légales correspondantes en vigueur en Suisse.
@@ -1637,9 +1619,10 @@ mixte n’ait fixé le nombre maximum de demandes.
 12. La commission mixte réexamine au début de chaque année le nombre maximum
 de demandes par année civile et, si nécessaire, l’adapte pour cette année d’après les
 demandes effectuées trois ans auparavant. Le premier réexamen a lieu début 2016.
-Si, durant l’année concernée, les demandes de renseignements de l’autorité compétente du Royaume-Uni représentent moins de 20 % du nombre maximum de demandes autorisées selon le présent article, le nombre maximum de demandes par année
-civile n’est pas adapté. En revanche, si les demandes de l’autorité compétente du
-Royaume-Uni pour l’année concernée représentent 20 % ou plus du nombre maximum de demandes autorisées selon cet article, les règles suivantes sont applicables:
+Si, durant l’année concernée, les demandes de renseignements de l’autorité compétente du Royaume-Uni représentent moins de 20 % du nombre maximum de demandes autorisées selon le présent article, le nombre maximum de demandes par
+année civile n’est pas adapté. En revanche, si les demandes de l’autorité compétente
+du Royaume-Uni pour l’année concernée représentent 20 % ou plus du nombre
+maximum de demandes autorisées selon cet article, les règles suivantes sont applicables:
 
 28
 
@@ -1652,14 +1635,15 @@ selon les lettres b et c;
 b)
 
 si, compte tenu de la let. a, plus des deux tiers du nombre total des demandes
-permettent d’identifier, directement ou indirectement, des obligations fiscales envers le Royaume-Uni s’élevant au minimum à 10 000 livres sterling, le
+permettent d’identifier, directement ou indirectement, des obligations fis-
 
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
 
-nombre maximum de demandes par année civile est augmenté de 15 % pour
-l’année concernée;
+cales envers le Royaume-Uni s’élevant au minimum à 10 000 livres sterling,
+le nombre maximum de demandes par année civile est augmenté de 15 %
+pour l’année concernée;
 c)
 
 si, compte tenu de la let. a, moins d’un tiers du nombre total des demandes
@@ -1695,7 +1679,9 @@ du Royaume-Uni rembourse le trop-perçu à l’autorité compétente suisse.
 cas d’espèce concret.
 
 Partie 4
+
 Dispositions finales
+
 Art. 35
 
 Déduction de frais
@@ -1875,16 +1861,16 @@ David Cameron
 Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-Annexe 111
+Annexe 112
 
 Calcul du montant du paiement unique selon l’art. 9, al. 2
  2 
 n
 2  C 9 '  C 10 '    
  1 n
+ C   C   
 Cd 
 
- C   C   
 t 
    
 P  max   3  d
@@ -1892,12 +1878,12 @@ P  max   3  d
 10 
 2
  3  10
-  
+ 
 
 
 t min  C d
-
 
+
 
 («formule de
 base»)
@@ -1961,40 +1947,41 @@ n
 8
 
 si C d   C  0 , cette valeur est fixée à zéro.
-Le paiement unique augmenté P' est calculé comme suit:
-Si cf ≥ 0,34 (c.-à-d. 34 %), et:
-si 1 mio ≤ Cd < 2 mio,
-si 2 mio ≤ Cd < 3 mio,
-11
 
-cf' est égale à 0,35
-cf' est égale à 0,36
+12
 
 La teneur de cette annexe découle de l’application de l’Ac. amiable du 18 avril 2012
-mettant en œuvre l’article XVIII du prot. (voir FF 2012 4819) signé le 20 mars 2012 portant modification de l’accord entre la Confédération suisse et le Royaume-Uni de GrandeBretagne et d’Irlande du Nord concernant la coopération en matière de fiscalité, signé le
-6 oct. 2011 à Londres. Cet Ac. amiable est publié en annexe au Message du 18 avril 2012
-relatif à l’approbation de l’ac. avec l’Allemagne concernant la coopération en matière de
-fiscalité et de marchés financiers et de l’ac. avec le Royaume-Uni concernant la coopération en matière de fiscalité ainsi qu’à la LF sur l’imposition internationale à la source
+mettant en œuvre l’article XVIII du prot. (voir FF 2012 4819) signé le 20 mars 2012 portant mod. de l’Ac. entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne
+et d’Irlande du Nord concernant la coopération en matière de fiscalité, signé le 6 oct. 2011
+à Londres. Cet Ac. amiable est publié en annexe au Message du 18 avril 2012 relatif à
+l’approbation de l’ac. avec l’Allemagne concernant la coopération en matière de fiscalité
+et de marchés financiers et de l’Ac. avec le Royaume-Uni concernant la coopération en
+matière de fiscalité ainsi qu’à la LF sur l’imposition internationale à la source
 (voir FF 2012 4885).
 
 33
 
 0.672.936.74
-si 3 mio ≤ Cd < 4 mio,
-si 4 mio ≤ Cd < 5 mio,
-si 5 mio ≤ Cd < 6 mio,
-si 6 mio ≤ Cd < 7 mio,
-si 7 mio ≤ Cd,
 
 Double imposition
 
+Le paiement unique augmenté P' est calculé comme suit:
+Si cf ≥ 0,34 (c.-à-d. 34 %), et:
+cf' est égale à 0,35
+si 1 mio ≤ Cd < 2 mio,
+si 2 mio ≤ Cd < 3 mio,
+cf' est égale à 0,36
+si 3 mio ≤ Cd < 4 mio,
 cf' est égale à 0,37
+si 4 mio ≤ Cd < 5 mio,
 cf' est égale à 0,38
+si 5 mio ≤ Cd < 6 mio,
 cf' est égale à 0,39
+si 6 mio ≤ Cd < 7 mio,
 cf' est égale à 0,40
+si 7 mio ≤ Cd,
 cf' est égale à 0,41.
-
-Dans ce cas, P' = cf'  Cd.
+Dans ce cas, P' = cf' · Cd.
 L’art. 9, al. 6 stipule que le paiement unique est calculé en livres sterling. Par conséquent, tous les montants indiqués dans cette annexe sont en livres sterling.
 P
 P'
@@ -2040,7 +2027,7 @@ Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
 
-Déclaration commune relative à un paiement libératoire12
+Déclaration commune relative à un paiement libératoire13
 Conformément à la politique de la Suisse visant à ne pas attirer de capitaux non
 déclarés et au souhait du Royaume-Uni d’accorder un effet libératoire aux contribuables du Royaume-Uni qui se sont vu prélever une retenue d’impôt selon l’accord
 sur la fiscalité de l’épargne, la Suisse et le Royaume-Uni sont convenus de ce qui
@@ -2059,7 +2046,7 @@ l’accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne 
 d’Irlande du Nord concernant la coopération en matière de fiscalité, le paiement
 libératoire sera modifié en conséquence.
 
-12
+13
 
 Nouvelle teneur selon le prot. du 6 avril 2013, en vigueur depuis le 6 avril 2013
 (RO 2013 1033).
@@ -2124,16 +2111,10 @@ ils exécuteront de bonne foi les obligations convenues; ils ne violeront pas le
 
 Déclaration du Royaume-Uni relative à l’acquisition de données
 dérobées concernant des clients de banques suisses
-A l’occasion de la signature de l’accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord concernant la coopération en
-matière de fiscalité, le Gouvernement du Royaume-Uni déclare qu’il ne cherchera
-pas activement à acquérir des données dérobées auprès de banques en Suisse
-concernant les clients de ces dernières.
-
-37
-
-0.672.936.74
-
-Double imposition
+A l’occasion de la signature de l’accord entre la Confédération suisse et le
+Royaume-Uni de Grande-Bretagne et d’Irlande du Nord concernant la coopération
+en matière de fiscalité, le Gouvernement du Royaume-Uni déclare qu’il ne cherchera
+pas activement à acquérir des données dérobées auprès de banques en Suisse concernant les clients de ces dernières.
 
 Lettre d’accompagnement de l’autorité compétente au Royaume-Uni
 concernant les enquêtes pénales
@@ -2156,8 +2137,15 @@ trait à la fiscalité, passibles d’au moins deux années d’emprisonnement.
 Les conseillers professionnels, agents payeurs suisses et leurs employés devront se
 conformer à leurs obligations légales en lien avec le blanchiment d’argent. En ce qui
 concerne l’absence d’enquête pénale, donner des assurances absolues n’est jamais
-possible; mais il est hautement improbable qu’il soit d’intérêt public pour le Royaume-Uni que des conseillers professionnels, agents payeurs suisses et leurs employés
-fassent l’objet d’une enquête pénale de la part des HMRC.
+possible; mais il est hautement improbable qu’il soit d’intérêt public pour le
+37
+
+0.672.936.74
+
+Double imposition
+
+Royaume-Uni que des conseillers professionnels, agents payeurs suisses et leurs
+employés fassent l’objet d’une enquête pénale de la part des HMRC.
 Toutes les assurances données se rapportent uniquement aux investigations entreprises par les HMRC. Les enquêtes pénales portant sur des infractions ayant trait à la
 fiscalité ne sont pas du ressort exclusif des HMRC; aucune assurance ne peut être
 donnée quant aux activités d’autres agences du Royaume-Uni chargées de
@@ -2169,6 +2157,7 @@ rapport avec des avoirs définis dans l’accord en Suisse. Aucune assurance ne 
 soit en rapport avec des avoirs situés hors de Suisse.
 Lorsque les circonstances le permettent, les mots et les expressions utilisés dans la
 présente lettre ont le même sens que celui que leur confère l’accord.
+
 6 octobre 2011
 Dave Hartnett CB, Permanent Secretary for Tax
 For and on behalf of Her Majesty’s Revenue & Customs of the
@@ -2181,8 +2170,8 @@ Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 0.672.936.74
 
 Fourniture
-de prestations transfrontalières de services financiers
-au Royaume-Uni par des entreprises de Suisse
+de prestations transfrontalières de services financiers au Royaume-Uni
+par des entreprises de Suisse
 
 Le Département fédéral des finances
 et
@@ -2198,13 +2187,20 @@ concernées.
 Signé en deux exemplaires en langue française et en langue anglaise, le 6 octobre
 2011.
 
-Pour et au nom du Département fédéral des finances,
-l’autorité compétente au titre dudit accord pour la Confédération suisse
+Pour et au nom du
+Département fédéral des finances,
+l’autorité compétente au
+titre dudit accord pour la
+Confédération suisse
+
+Pour et au nom des Commissioners for
+Her Majesty’s Revenue and Customs,
+l’autorité compétente au titre dudit accord
+pour le Royaume-Uni de Grande-Bretagne
+et d’Irlande du Nord
+
 Michael Ambühl
 
-Pour et au nom des Commissioners for Her Majesty’s Revenue and Customs,
-l’autorité compétente au titre dudit accord
-pour le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord
 Dave Hartnett
 
 39
@@ -2214,8 +2210,8 @@ Dave Hartnett
 Double imposition
 
 Fourniture
-de prestations transfrontalières de services financiers
-au Royaume-Uni par des entreprises de Suisse
+de prestations transfrontalières de services financiers au Royaume-Uni
+par des entreprises de Suisse
 
 Introduction
 Section A: Ouverture de comptes et acceptation de dépôts
@@ -2224,19 +2220,13 @@ Section C: Contacts avec de futurs clients et desserte de clients existants: exe
 Order, FPO)
 Annexe: Interdictions et exigences générales
 
-40
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-0.672.936.74
-
 Introduction
 1. Le présent mémorandum a été établi par le Trésor britannique à l’issue de discussions menées à Berne le 10 juin 2011 en présence de représentants du Trésor britannique (HMT), de l’Autorité britannique des services financiers (FSA), du Département fédéral suisse des finances (DFF) et de l’Association suisse des banquiers
-(ASB). Il répond aux questions soulevées par les banques suisses quant à la fourniture de prestations transfrontalières de services financiers aux particuliers au Royaume-Uni. A ce titre, il ne constitue pas une analyse approfondie des éléments que les
-entreprises étrangères doivent prendre en considération s’ils souhaitent prendre
-contact avec des consommateurs britanniques ou leur fournir des prestations de
-services financiers, mais décrit le cadre approprié et guide les banques et établissements financiers suisses qui souhaitent fournir de telles prestations transfrontalières
-au Royaume-Uni.
+(ASB). Il répond aux questions soulevées par les banques suisses quant à la fourniture de prestations transfrontalières de services financiers aux particuliers au
+Royaume-Uni. A ce titre, il ne constitue pas une analyse approfondie des éléments
+que les entreprises étrangères doivent prendre en considération s’ils souhaitent
+prendre contact avec des consommateurs britanniques ou leur fournir des prestations
+de services financiers, mais décrit le cadre approprié et guide les banques et établissements financiers suisses qui souhaitent fournir de telles prestations transfrontalières au Royaume-Uni.
 2. Le présent mémorandum comporte deux types d’informations:
 a)
 
@@ -2251,8 +2241,15 @@ en relation avec la législation et ne doivent pas être pris comme points
 d’appui isolément.
 
 3. De nombreux aspects de la réglementation des services financiers au RoyaumeUni dérivent de la législation de l’Union européenne (UE).
-4. Dans certains cas, il est possible pour les entreprises étrangères d’effectuer certaines activités en rapport avec les consommateurs soit en relation avec une entreprise agréée, soit par l’intermédiaire de celle-ci (voir sections A à C ci-après), ou bien
-encore en créant elles-mêmes une entreprise agréée par la FSA. La procédure
+
+40
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+
+0.672.936.74
+
+4. Dans certains cas, il est possible pour les entreprises étrangères d’effectuer certaines activités en rapport avec les consommateurs soit en relation avec une entreprise agréée, soit par l’intermédiaire de celle-ci (voir sections A à C ci-après), ou
+bien encore en créant elles-mêmes une entreprise agréée par la FSA. La procédure
 d’autorisation ne prend généralement pas plus de six mois.
 Un établissement financier suisse peut effectuer des activités au Royaume-Uni sans
 avoir besoin d’être agréé par la FSA s’il offre certains services prescrits en relation
@@ -2260,13 +2257,6 @@ avec une entreprise agréée britannique ou par l’intermédiaire de celle-ci.
 5. Les trois sections qui suivent sont conçues comme un guide destiné à permettre
 aux entreprises suisses d’identifier des occasions d’affaires potentielles. L’annexe
 énonce les interdictions et restrictions générales applicables à l’ensemble des entreprises désireuses d’entrer en contact avec des consommateurs.
-
-41
-
-0.672.936.74
-
-Double imposition
-
 6. Le présent mémorandum décrit les principales caractéristiques de la position
 juridique concernant la fourniture de prestations transfrontalières de services financiers en juillet 2011. Aucun changement de fond de la législation nationale n’est
 envisagé pour l’instant. Au cas où, à l’avenir, des modifications de loi susceptibles
@@ -2276,7 +2266,9 @@ apporter à ce mémorandum.
 5 août 2011
 
 Section A
+
 Ouverture de compte et acceptation de dépôts
+
 7. Un dépôt implique le paiement d’une somme d’argent assortie de l’hypothèse
 d’un engagement à la rembourser. Par conséquent, le dépôt n’est réalisé que lorsque
 l’obligation de le rembourser survient. Ainsi, par exemple, l’activité d’acceptation
@@ -2302,6 +2294,13 @@ restriction des promotions financières, voir section C.
 8. L’acceptation de fonds en dehors du Royaume-Uni sur un compte étranger ne
 permet pas, en soi, que des activités réglementées soient effectuées au Royaume-Uni
 eu égard à ce compte sans qu’il soit nécessaire d’examiner séparément si chaque
+
+41
+
+0.672.936.74
+
+Double imposition
+
 activité est effectuée en conformité avec la loi de 2000 sur les services et marchés
 financiers (Financial Services and Markets Act 2000, FSMA).
 Tout établissement financier suisse doit se demander si, en fournissant des services
@@ -2312,13 +2311,6 @@ individuellement les autres activités que l’établissement financier suisse e
 conformes à la FSMA.
 9. L’organisation de dépôts ou les conseils relatifs aux dépôts ne constituent pas des
 activités soumises à la FSMA. En revanche, la restriction à la promotion financière
-
-42
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-0.672.936.74
-
 prévue à l’art. 21 FSMA s’applique bel et bien à la communication de promotions
 ayant trait à un dépôt (voir section C).
 10. En ce qui concerne les dépôts, l’ordonnance de 2000 concernant la loi sur les
@@ -2345,8 +2337,7 @@ s’il est réglementé; et
 
 e)
 
-les détails de tout mécanisme de recours et les informations sur le capital
-nécessaires pour attester de la solvabilité de l’entreprise.
+les détails de tout mécanisme de recours et les informations sur le capital nécessaires pour attester de la solvabilité de l’entreprise.
 
 Un établissement financier suisse peut, conformément à son autorisation suisse,
 promouvoir son service d’acceptation de dépôts suisse auprès de personnes au
@@ -2367,26 +2358,33 @@ de tout autre type de promotion, y compris:
 – en contactant les futurs clients par fax,
 à condition que la communication contienne des informations spécifiques
 telles que:
-– le nom,
-– le pays d’enregistrement (le cas échéant),
-– l’établissement principal,
-– s’il est réglementé, et
-– les détails de tout mécanisme de recours et informations sur le capital
-nécessaires pour attester de la solvabilité de l’entreprise.
 
-43
+42
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+
+–
+–
+–
+–
+–
 
 0.672.936.74
 
-Double imposition
+le nom,
+le pays d’enregistrement (le cas échéant),
+l’établissement principal,
+s’il est réglementé, et
+les détails de tout mécanisme de recours et informations sur le capital
+nécessaires pour attester de la solvabilité de l’entreprise.
 
 Section B
 Exemption pour les personnes de l’étranger: activités pouvant être
 effectuées sans autorisation par des établissements financiers suisses
 11. Une exemption à l’obligation de disposer d’une autorisation est possible pour
 les personnes hors du Royaume-Uni (overseas persons) dans des circonstances
-spécifiques. L’ordonnance de 2001 relative à la loi sur les services et marchés financiers de 2000 (ordonnance sur les activités réglementées, Regulated Activities
-Order) définit une personne hors du Royaume-Uni comme une personne qui effectue certaines activités réglementées, mais ne les réalise pas ou ne propose pas de les
+spécifiques. L’ordonnance de 2001 relative à la loi sur les services et marchés financiers de 2000 (ordonnance sur les activités réglementées, Regulated Activities Order) définit une personne hors du Royaume-Uni comme une personne qui effectue
+certaines activités réglementées, mais ne les réalise pas ou ne propose pas de les
 réaliser à partir d’un établissement permanent qu’elle détient au Royaume-Uni.
 12. L’exemption pour les personnes hors du Royaume-Uni, énoncée à l’art. 72 de
 l’ordonnance sur les activités réglementées, s’applique aux activités réglementées
@@ -2437,19 +2435,18 @@ accepter de gérer des placements en dehors du Royaume-Uni (en d’autres
 termes, les actifs doivent être gérés à partir de la Suisse ou d’un autre pays);
 
 sans devoir disposer d’une autorisation au Royaume-Uni.
+43
+
+0.672.936.74
+
+Double imposition
+
 14. L’exemption devrait être disponible pour les activités réglementées pertinentes,
 hormis celles qui ont trait aux transactions hypothécaires, dans les deux cas de
 grande portée énoncés ci-dessous. Pour certaines de ces activités réglementées,
 l’exemption s’applique dans chaque cas, dans d’autres, elle ne s’applique que dans
 un seul cas.
 15. Le premier cas est celui où la nature de l’activité réglementée exige l’implication directe d’une autre personne, et où cette autre personne est autorisée ou
-
-44
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-0.672.936.74
-
 exemptée (et agit dans le cadre de cette exemption). Par exemple, cela peut se présenter:
 a)
 
@@ -2467,9 +2464,10 @@ Un établissement financier suisse qui répond aux conditions de l’exemption c
 britannique autorisé ou exempté, plutôt que directement avec le client.
 16. Le deuxième cas est celui où une activité réglementée particulière est effectuée
 par suite de ce que l’on nomme un «contact légitime» (legitimate approach). Un
-contact pris par une personne au Royaume-Uni avec une personne hors du Royaume-Uni est dit légitime dès lors qu’il n’a été sollicité en aucune manière par personne hors du Royaume-Uni, ou qu’il a été sollicité sans contrevenir aux restrictions
-relatives à la promotion financière selon la section 21. Un contact pris par la personne hors du Royaume-Uni ou en son nom est dit légitime lorsqu’il ne contrevient pas
-à la section 21.
+contact pris par une personne au Royaume-Uni avec une personne hors du
+Royaume-Uni est dit légitime dès lors qu’il n’a été sollicité en aucune manière par
+personne hors du Royaume-Uni, ou qu’il a été sollicité sans contrevenir aux restrictions relatives à la promotion financière selon la section 21. Un contact pris par la
+personne hors du Royaume-Uni ou en son nom est dit légitime lorsqu’il ne contrevient pas à la section 21.
 17. Les exemptions aux restrictions à la promotion financière introduites au titre de
 la section 21 seront déterminantes pour savoir s’il y a eu contravention à ces restrictions.
 Lorsqu’une personne au Royaume-Uni contacte un établissement financier suisse:
@@ -2483,6 +2481,9 @@ après avoir été sollicité, à condition que ces sollicitations soient confor
 aux exigences de la FPO;
 
 l’établissement financier suisse peut, sans autorisation:
+
+44
+
 –
 
 réaliser des transactions avec une personne au Royaume-Uni (ou pour son
@@ -2497,11 +2498,9 @@ dispenser des conseils au Royaume-Uni; ou
 conclure des accords au Royaume-Uni en vue d’effectuer certaines activités
 réglementées.
 
-45
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 Section C
 Contacts avec de futurs clients et desserte de clients existants:
@@ -2553,17 +2552,13 @@ Art. 10
 19. L’art. 10 FPO empêche toute exemption prévue par la FPO qui s’appliquerait
 par ailleurs lorsque la promotion a trait à la conclusion d’un contrat d’assurance
 éligible (c’est-à-dire un contrat d’assurance lié à un placement) sauf si l’assureur est:
-
-46
-
 –
 
 autorisé;
 
 –
 
-au bénéfice d’une exemption quant au fait d’effectuer ou d’exécuter des
-contrats d’assurance auxquels se rapporte la promotion;
+au bénéfice d’une exemption quant au fait d’effectuer ou d’exécuter des contrats d’assurance auxquels se rapporte la promotion;
 
 –
 
@@ -2577,11 +2572,12 @@ une entreprise autorisée à exercer des activités d’assurance auxquelles la
 promotion se rapporte dans un pays ou territoire figurant sur la liste de
 l’annexe 2 de la FPO (la Suisse ne figure pas sur la liste).
 
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
-
-Art. 14
+45
 
 0.672.936.74
+Art. 14
+
+Double imposition
 
 (Suivi de communications en temps non réel et communications
 sollicitées en temps réel)
@@ -2635,11 +2631,11 @@ de vendre ou de gérer ce genre de placements.
 24. La promotion financière proprement dite ne doit pas porter sur un placement
 contrôlé fourni par une personne qui y est identifiée, et ne doit pas non plus identifier quiconque comme étant une personne exerçant une activité contrôlée.
 
-47
+46
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 25. D’autres personnes peuvent être en mesure de profiter de l’exemption. Par
 exemple, une personne effectuant une promotion financière générique peut
@@ -2665,8 +2661,7 @@ Art. 28 et 28A
 –
 
 lorsqu’elle ne s’adresse qu’à un seul destinataire ou groupe de destinataires
-dans l’attente qu’ils entreprennent une activité de placement de façon
-conjointe;
+dans l’attente qu’ils entreprennent une activité de placement de façon conjointe;
 
 –
 
@@ -2681,11 +2676,7 @@ Si une de ces conditions est réunie, mais pas la totalité, ce fait sera pris e
 si aucune des conditions n’est remplie, la communication peut malgré tout être
 considérée comme une communication ponctuelle, selon les circonstances.
 Les communications ponctuelles non sollicitées en temps réel portant sur certaines
-activités contrôlées sont également exemptées si les conditions suivantes sont
-réunies:
-
-48
-
+activités contrôlées sont également exemptées si les conditions suivantes sont réunies:
 –
 
 l’auteur de la communication a des motifs raisonnables de penser que le destinataire comprend le risque associé à l’activité de placement concernée; et
@@ -2695,10 +2686,11 @@ l’auteur de la communication a des motifs raisonnables de penser que le destin
 l’auteur de la communication avait des motifs raisonnables de croire, au
 moment d’effectuer la communication, que le destinataire s’attendrait à être
 approché en relation avec l’activité de placement concernée.
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+47
 
 0.672.936.74
+
+Double imposition
 
 Un établissement financier suisse peut téléphoner à un client existant ou potentiel ou
 lui envoyer à titre ponctuel une communication écrite adaptée à ses besoins et portant sur certains types d’activité de placement. Si la communication est un appel
@@ -2723,7 +2715,8 @@ Royaume-Uni dans le cours de certaines activités contrôlées qu’il effectue 
 du Royaume-Uni, ou aux fins de celles-ci. Cela permet à un auteur de communications hors du Royaume-Uni, par exemple, de répondre:
 a)
 
-à une demande téléphonique spontanée de la part d’une personne au Royaume-Uni; ou
+à une demande téléphonique spontanée de la part d’une personne au
+Royaume-Uni; ou
 
 b)
 
@@ -2745,11 +2738,11 @@ récemment, un de ses clients pendant qu’elle aussi était hors du Royaume-Uni
 Un établissement financier suisse peut écrire à toute personne qui est, ou était, à tout
 moment dans les 12 derniers mois, une personne pour laquelle cet établissement
 financier suisse avait fait des affaires à l’époque où le client vivait en dehors du
-49
+48
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 Royaume-Uni. L’établissement a «fait des affaires» s’il a effectué ou fait effectuer
 une transaction, fourni des services de conservation ou dispensé des conseils en
@@ -2793,27 +2786,23 @@ règlement des différends et d’indemnisation.
 32. Le destinataire doit également avoir clairement indiqué qu’il accepte la qualification après avoir reçu une occasion appropriée d’étudier ces informations. A cette
 fin, il n’existe pas de définition de la notion d’occasion appropriée. De l’avis de la
 FSA, cette notion exige sans doute que le destinataire doit avoir eu un temps raisonnable pour réfléchir à la question et, le cas échéant, demander des conseils à des
-50
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+49
 
 0.672.936.74
 
+Double imposition
+
 tiers. La définition du temps raisonnable dépend de la situation du destinataire, mais
 il est peu probable qu’une période inférieure à 24 heures soit suffisante.
-Un établissement financier suisse peut téléphoner à une personne (ou prendre
-contact en temps réel par d’autres moyens avec elle):
+Un établissement financier suisse peut téléphoner à une personne (ou prendre contact en temps réel par d’autres moyens avec elle):
 –
 
-s’il a des motifs raisonnables de penser que le destinataire possède des
-connaissances suffisantes pour comprendre les risques associés à l’activité
-contrôlée à laquelle se rapporte la promotion financière;
+s’il a des motifs raisonnables de penser que le destinataire possède des connaissances suffisantes pour comprendre les risques associés à l’activité contrôlée à laquelle se rapporte la promotion financière;
 
 –
 
 s’il a fait savoir au destinataire qu’il ne bénéficiera pas des protections au
-titre de la FSMA eu égard à l’activité ou à la réalisation de promotions
-financières non sollicitées en temps réel;
+titre de la FSMA eu égard à l’activité ou à la réalisation de promotions financières non sollicitées en temps réel;
 
 –
 
@@ -2845,7 +2834,8 @@ d’une société non cotée en bourse; ou
 
 c)
 
-des unités de mécanismes de placement collectif investissant de façon prédominante dans des actions ou obligations d’une société non cotée en bourse.
+des unités de mécanismes de placement collectif investissant de façon prédominante dans des actions ou obligations d’une société non cotée en
+bourse.
 
 L’exemption ne s’applique que lorsque la personne reçoit un avertissement au sens
 de l’art. 48, et que la communication s’accompagne d’informations concernant
@@ -2856,11 +2846,11 @@ conseils spécialisés auprès d’une personne autorisée.
 éventuel, si bien que sa perte maximale doit se limiter au montant qu’il investit.
 L’expression «société non cotée en bourse» est définie à l’art. 3 FPO. Cette exemption devrait être utile pour les sociétés non cotées en bourse à la recherche de capital-risque.
 
-51
+50
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 Un établissement financier suisse respectant les exigences de l’art. 48 peut adresser
 une communication en temps non réel ou une communication sollicitée en temps
@@ -2910,9 +2900,6 @@ Art. 50 et 50A
 (Investisseurs sophistiqués)
 
 37. Il existe deux exemptions touchant aux investisseurs sophistiqués:
-
-52
-
 a)
 
 la première (art. 50, investisseurs sophistiqués) s’applique aux personnes qui
@@ -2924,9 +2911,11 @@ b)
 la seconde (art. 50A, investisseurs sophistiqués auto-certifiés) est similaire à
 l’exemption pour individus certifiés comme étant fortunés, s’applique lorsque l’investisseur s’est auto-certifié et a trait à un éventail plus étroit de placements spécifiés.
 
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+51
 
 0.672.936.74
+
+Double imposition
 
 Ces deux exemptions exigent que certaines informations soient communiquées à
 l’investisseur, et l’art. 50A comporte en outre une exigence de mise en garde. Pour
@@ -2990,11 +2979,11 @@ ou de trusts non constitués en sociétés, ou d’investisseurs sophistiqués c
 auto-certifiés.
 Un établissement financier suisse peut adresser une communication en temps non
 réel ou une communication sollicitée en temps réel à une association s’il a des
-53
+52
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 motifs raisonnables de croire que celle-ci est constituée en totalité ou de façon
 prédominante:
@@ -3053,15 +3042,14 @@ condition que cela soit autorisé au titre de la FSMA et que toute promotion fin
 suisse peut comprendre:
 –
 
-54
-
 la prise de contact avec des clients existants par courrier postal, courrier
 électronique, fax ou téléphone en vue de fournir des informations sur le
 compte du client (relevé, analyse de performance, etc.);
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+53
 
 0.672.936.74
+
+Double imposition
 
 –
 
@@ -3074,7 +3062,9 @@ la fourniture de matériel de marketing général, de bulletins d’information,
 marketing de marque et d’informations générales.
 
 Annexe
+
 Interdictions et exigences générales
+
 Interdiction générale
 42. Au titre de la FSMA, les personnes morales, partenariats, individus et associations non constituées en sociétés peuvent recevoir de la part de la FSA l’autorisation
 de réaliser diverses activités financières qui sont soumises à réglementation. Mais
@@ -3102,11 +3092,11 @@ siège social n’est pas au Royaume-Uni mais que l’activité est exercée à 
 établissement qu’elle détient au Royaume-Uni.
 Un établissement financier suisse doit comprendre l’interdiction générale et connaître les conséquences qui pourraient en découlent s’il ne la respecte pas.
 
-55
+54
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 La restriction aux promotions financières
 47. Une promotion financière est une communication faite dans le cadre d’une
@@ -3152,11 +3142,11 @@ valeurs mobilières (OPCVM), peut demander à être un mécanisme reconnu au tit
 de la section 272 de la FSMA, et cette demande sera accordée si le fonds répond à
 toutes les exigences de cette section. La FSA a six mois pour étudier ces demandes.
 Ces mécanismes peuvent faire l’objet d’une promotion auprès du grand public. Une
-56
-
-Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
+55
 
 0.672.936.74
+
+Double imposition
 
 consultation à ce sujet sera menée lors de la mise en œuvre de la directive sur les
 gestionnaires de fonds de placement dits alternatifs (directive AIFM) d’ici 2013.
@@ -3203,14 +3193,20 @@ Exigences concernant le prospectus
 titres au public au Royaume-Uni ou de demander l’admission de ces titres au négoce
 sur un marché réglementé opérant au Royaume-Uni. En revanche, cela est licite si
 
-57
+56
+
+Coopération en matière de fiscalité. Ac. avec le Royaume-Uni
 
 0.672.936.74
-
-Double imposition
 
 un prospectus approuvé a été mis à disposition du public avant que l’offre ou que la
 demande ne soit faite.
 58. Il existe également des exemptions applicables à l’offre de titres.
 
+57
+
+0.672.936.74
+
 58
+
+Double imposition
