@@ -4,8 +4,8 @@ sr: "0.672.936.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/20"
 title: "Abkommen vom 6. Oktober 2011 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Zusammenarbeit im Steuerbereich (mit Anhang, Erkl. und Prot.)"
 lang: "de"
-version: "2013-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130406/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130406-de-pdf-a.pdf"
+version: "2016-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20160406/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20160406-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen am 6. Oktober 2011
 Von der Bundesversammlung genehmigt am 15. Juni 20123
 In Kraft getreten durch Notenaustausch am 1. Januar 2013
 
-(Stand am 6. April 2013)
+(Stand am 6. April 2016)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -43,7 +43,7 @@ sind wie folgt übereingekommen:
 
 AS 2013 135; BBl 2012 4943
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Das Änderungsprotokoll (BBl 2012 5215) ist nicht in der AS publiziert. Veröffentlicht
 wird hier nur die konsolidierte Version des Abk. Die nicht konsolidierte Version des Abk.
@@ -67,11 +67,9 @@ Inhalt und Zweck
 
 1. Mit diesem Abkommen soll durch bilaterale Zusammenarbeit der Vertragsstaaten
 die effektive Besteuerung der betroffenen Personen im Vereinigten Königreich
-sichergestellt werden. Die Vertragsstaaten sind sich einig, dass die in diesem
-Abkommen vorgesehene bilaterale Zusammenarbeit einen Stand erreichen wird, der
-in seiner Wirkung dem automatischen Informationsaustausch im Bereich der
-Besteuerung von Erträgen und Gewinnen aus Vermögenswerten dieser Personen
-dauerhaft gleichkommt.
+sichergestellt werden. Die Vertragsstaaten sind sich einig, dass die in diesem Abkommen vorgesehene bilaterale Zusammenarbeit einen Stand erreichen wird, der in
+seiner Wirkung dem automatischen Informationsaustausch im Bereich der Besteuerung von Erträgen und Gewinnen aus Vermögenswerten dieser Personen dauerhaft
+gleichkommt.
 2. Zu diesem Zweck unterstützen die zuständigen Behörden der Vertragsstaaten
 einander durch die folgenden Hauptelemente:
 a)
@@ -124,8 +122,7 @@ b)
 bedeutet «Vereinigtes Königreich» Grossbritannien und Nordirland einschliesslich der ausserhalb der Hoheitsgewässer des Vereinigten Königreichs
 liegenden Gebiete, die nach dem Recht des Vereinigten Königreichs über
 den Festlandsockel und in Übereinstimmung mit dem Völkerrecht schon
-jetzt oder später als Gebiete bezeichnet werden, in denen das Vereinigte
-Königreich Rechte hinsichtlich des Meeresgrundes und des Meeresuntergrundes sowie ihrer Bodenschätze ausüben darf;
+jetzt oder später als Gebiete bezeichnet werden, in denen das Vereinigte Königreich Rechte hinsichtlich des Meeresgrundes und des Meeresuntergrundes sowie ihrer Bodenschätze ausüben darf;
 
 c)
 
@@ -135,8 +132,7 @@ Rechtsvorschriften;
 d)
 
 bedeutet «zuständige Behörde»:
-– im Fall des Vereinigten Königreichs die Commissioners for Her
-Majesty’s Revenue and Customs oder ihren bevollmächtigten Vertreter,
+– im Fall des Vereinigten Königreichs die Commissioners for Her Majesty’s Revenue and Customs oder ihren bevollmächtigten Vertreter,
 – im Fall der Schweiz das Eidgenössische Finanzdepartement oder eine
 von ihm bestimmte Behörde;
 
@@ -144,19 +140,13 @@ e)
 
 bedeutet «schweizerische Zahlstelle» Banken nach dem schweizerischen
 Bankengesetz vom 8. November 19346, Wertpapierhändler nach dem Börsengesetz vom 24. März 19957 sowie in der Schweiz ansässige beziehungsweise errichtete natürliche und juristische Personen, Personengesellschaften
-und Betriebsstätten ausländischer Gesellschaften, die im Rahmen ihrer
-Geschäftstätigkeit regelmässig Vermögenswerte von Dritten entgegennehmen, halten, anlegen, übertragen oder lediglich Erträge oder Gewinne für
-Drittparteien zahlen oder solche Zahlungen im Rahmen ihrer üblichen
-Geschäftstätigkeit absichern.
+und Betriebsstätten ausländischer Gesellschaften, die im Rahmen ihrer Geschäftstätigkeit regelmässig Vermögenswerte von Dritten entgegennehmen,
+halten, anlegen, übertragen oder lediglich Erträge oder Gewinne für Drittparteien zahlen oder solche Zahlungen im Rahmen ihrer üblichen Geschäftstätigkeit absichern.
 Ungeachtet des Obenstehenden werden für die Zwecke von Teil 3 dieses
 Abkommens Personen, die Dividenden oder Zinsen direkt an ihre Beteiligten oder Gläubiger zahlen, allein durch diesen Umstand nicht zur Zahlstelle,
-sofern die Summe der jährlich bezahlten Dividenden und Zinsen einen
-Betrag von einer Million Schweizer Franken nicht übersteigt.
+sofern die Summe der jährlich bezahlten Dividenden und Zinsen einen Betrag von einer Million Schweizer Franken nicht übersteigt.
 
 f)
-
-6
-7
 
 bedeutet «Vermögenswerte» alle Formen von bankfähigen Vermögenswerten, die bei einer schweizerischen Zahlstelle verbucht sind, insbesondere:
 – Geldkonten und Edelmetallkonten,
@@ -165,6 +155,11 @@ bedeutet «Vermögenswerte» alle Formen von bankfähigen Vermögenswerten, die 
 – Optionen, Schuldtitel und Termingeschäfte,
 – andere von Banken gehandelte strukturierte Produkte wie Zertifikate
 und Wandelanleihen.
+Nicht als Vermögenswerte gelten für die Zwecke dieses Abkommens:
+– Inhalte von Schrankfächern;
+
+6
+7
 
 SR 952.0
 SR 954.1
@@ -172,18 +167,20 @@ SR 954.1
 3
 
 0.672.936.74
+–
+–
+–
 
 Doppelbesteuerung
 
-Nicht als Vermögenswerte gelten für die Zwecke dieses Abkommens:
-– Inhalte von Schrankfächern;
-– Grundstücke;
-– Gegenstände des beweglichen Vermögens;
-– Versicherungsverträge, die regulatorisch der schweizerischen Finanzmarktaufsicht unterstellt sind, ausgenommen Vermögenswerte, die von
+Grundstücke;
+Gegenstände des beweglichen Vermögens;
+Versicherungsverträge, die regulatorisch der schweizerischen Finanzmarktaufsicht unterstellt sind, ausgenommen Vermögenswerte, die von
 einer Versicherungsgesellschaft getrennt von den eigenen Konten der
 Versicherungsgesellschaft gehalten werden in Verbindung mit einem
 minimalen Versicherungsschutz und Aus- oder Rückzahlungsbedingungen, die nicht auf Tod, Invalidität oder Krankheit beschränkt sind,
 gehalten werden (nachfolgend «Lebensversicherungsmantel» genannt);
+
 g)
 
 bedeutet «Konto oder Depot» ein Konto oder Depot, auf dem Vermögenswerte verbucht sind; werden die Begriffe «Konto» oder «Depot» unabhängig
@@ -192,8 +189,7 @@ dem Zusammenhang erforderlich ist;
 
 h)
 
-bedeutet «betroffene Person» eine im Vereinigten Königreich ansässige
-natürliche Person, die:
+bedeutet «betroffene Person» eine im Vereinigten Königreich ansässige natürliche Person, die:
 als Vertragspartner einer schweizerischen Zahlstelle Konto- oder Depotinhaber sowie nutzungsberechtigte Person der Vermögenswerte ist, oder
 nach den von einer schweizerischen Zahlstelle gestützt auf die geltenden
 schweizerischen Sorgfaltspflichten und unter Berücksichtigung sämtlicher
@@ -204,15 +200,15 @@ Verbindungen, die kein Handels-, Fabrikations- oder anderes nach
 kaufmännischer Art geführtes Gewerbe betreiben), oder
 – einer Lebensversicherungsgesellschaft im Zusammenhang mit einem
 Lebensversicherungsmantel, oder
-– einer anderen natürlichen Person, die über ein Konto oder Depot bei
-einer schweizerischen Zahlstelle verfügt.
+– einer anderen natürlichen Person, die über ein Konto oder Depot bei einer schweizerischen Zahlstelle verfügt.
 Eine Sitzgesellschaft im obengenannten Sinne gilt ausnahmsweise als nutzungsberechtigte Person, wenn der Nachweis erbracht ist, dass sie aufgrund
-der nach dem Recht des Ortes ihrer Errichtung oder der tatsächlichen Verwaltung anwendbaren allgemeinen Regeln für die direkten Steuern selbst
-effektiv besteuert wird oder nach dem Recht des Vereinigten Königreichs als
+der nach dem Recht des Ortes ihrer Errichtung oder der tatsächlichen Verwaltung anwendbaren allgemeinen Regeln für die direkten Steuern selbst effektiv besteuert wird oder nach dem Recht des Vereinigten Königreichs als
 intransparent bezüglich ihres Einkommens gilt.
 Eine im Vereinigten Königreich ansässige natürliche Person gilt nicht als
 betroffene Person hinsichtlich Vermögenswerten von Personenverbindungen, Vermögenseinheiten, Trusts oder Stiftungen, wenn keine feststehende
 wirtschaftliche Berechtigung an solchen Vermögenswerten besteht, beispielsweise aufgrund des Ermessenscharakters der entsprechenden Vereinbarung.
+Die nutzungsberechtigte Person eines Lebensversicherungsmantels gilt nicht
+als betroffene Person, wenn die Versicherungsgesellschaft gegenüber der
 
 4
 
@@ -220,8 +216,6 @@ Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-Die nutzungsberechtigte Person eines Lebensversicherungsmantels gilt nicht
-als betroffene Person, wenn die Versicherungsgesellschaft gegenüber der
 schweizerischen Zahlstelle bestätigt, dass sie der zuständigen Behörde des
 Vereinigten Königreichs die entsprechende Bescheinigung vorlegen wird.
 Für die Zwecke von Teil 3 gilt eine natürliche Person nicht als betroffene
@@ -259,17 +253,16 @@ Vereinigten Königreich hat und die Inanspruchnahme der «Remittance
 Basis»-Besteuerung im Vereinigten Königreich für das entsprechende
 Steuerjahr beantragt und dies nach dem Bescheinigungsprozess nach
 Artikel 4 überprüft wurde;
-5
-
-0.672.936.74
-
-Doppelbesteuerung
 
 k)
 
 bedeutet «im Vereinigten Königreich steuerpflichtige Person» eine natürliche Person, die im Vereinigten Königreich steuerpflichtig ist oder sein kann;
+5
 
+0.672.936.74
 l)
+
+Doppelbesteuerung
 
 bedeutet «Steuerjahr» das Steuerjahr im Vereinigten Königreich, das jeweils
 vom 6. April eines Jahres bis zum 5. April des darauffolgenden Jahres dauert;
@@ -281,11 +274,6 @@ m) bedeuten die Ausdrücke:
 vier Monaten nach dem Inkrafttreten dieses Abkommens folgt,
 – «Stichtag 4» der letzte Tag desjenigen Monats, der einem Zeitraum von
 fünf Monaten nach dem Inkrafttreten dieses Abkommens folgt;
-
-8
-
-6
-
 n)
 
 bedeutet «Untersuchung»:
@@ -305,8 +293,7 @@ o)
 
 bedeutet «United Kingdom disclosure facility» (nachfolgend «Offenlegungsprogramm» genannt) von der zuständigen Behörde im Vereinigten
 Königreich angebotene Programme oder Kampagnen, die im Vereinigten
-Königreich steuerpflichtigen Personen ermöglichen beziehungsweise ermöglicht haben, ihre steuerlichen Verhältnisse im Vereinigten Königreich zu
-regularisieren;
+Königreich steuerpflichtigen Personen ermöglichen beziehungsweise ermöglicht haben, ihre steuerlichen Verhältnisse im Vereinigten Königreich zu regularisieren;
 
 p)
 
@@ -317,17 +304,20 @@ q)
 bedeutet «ermächtigte Person» alle persönlichen Vertreter einer verstorbenen betroffenen Person oder die Berechtigten, auf die die Vermögenswerte
 infolge des Todes übergehen.
 
+2. Wenn dieses Abkommen auf eine bestimmte Gesetzesbestimmung eines Vertragsstaats verweist, ist die Fassung zum Zeitpunkt der Unterzeichnung dieses Abkommens gemeint. Die zuständigen Behörden können vereinbaren, eine Bestimmung in der Fassung zum Anwendungszeitpunkt anzuwenden, falls diese
+8
+
+6
+
 SR 642.21 (VStG)
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-2. Wenn dieses Abkommen auf eine bestimmte Gesetzesbestimmung eines Vertragsstaats verweist, ist die Fassung zum Zeitpunkt der Unterzeichnung dieses
-Abkommens gemeint. Die zuständigen Behörden können vereinbaren, eine Bestimmung in der Fassung zum Anwendungszeitpunkt anzuwenden, falls diese Bestimmung nur in geringfügiger Weise, die den allgemeinen Charakter nicht berührt,
-geändert wurde, oder aber eine andere, wesentlich ähnliche Bestimmung anzuwenden, die nur in geringfügiger Weise, die den allgemeinen Charakter nicht berührt,
-geändert wurde. Die zuständigen Behörden benachrichtigen die Öffentlichkeit
-unverzüglich über ihre Vereinbarung.
+Bestimmung nur in geringfügiger Weise, die den allgemeinen Charakter nicht berührt, geändert wurde, oder aber eine andere, wesentlich ähnliche Bestimmung
+anzuwenden, die nur in geringfügiger Weise, die den allgemeinen Charakter nicht
+berührt, geändert wurde. Die zuständigen Behörden benachrichtigen die Öffentlichkeit unverzüglich über ihre Vereinbarung.
 3. Bei der Anwendung dieses Abkommens durch einen Vertragsstaat hat, wenn der
 Zusammenhang nichts anderes erfordert, jeder im Abkommen nicht definierte Ausdruck die Bedeutung, die ihm im Anwendungszeitpunkt nach dem Recht dieses
 Vertragsstaates zukommt, wobei die Bedeutung nach dem in diesem Staat anzuwendenden Steuerrecht den Vorrang vor einer Bedeutung hat, die der Ausdruck nach
@@ -356,6 +346,8 @@ Steuerberater, der Mitglied des anerkannten Berufsverbands ist, bescheinigt, das
 betroffene Person ihren Wohnsitz nicht im Vereinigten Königreich hat und dass sie
 die Inanspruchnahme der «Remittance Basis»-Besteuerung für die in Artikel 2
 Absatz 1 Buchstabe j definierten Steuerjahre beantragt hat.
+2. Vor der Bescheinigung, dass eine betroffene Person ein «non-UK domiciled
+individual» für die Zwecke dieses Abkommens ist, muss der Rechtsanwalt, Buchhalter oder Steuerberater überprüfen:
 
 7
 
@@ -363,18 +355,15 @@ Absatz 1 Buchstabe j definierten Steuerjahre beantragt hat.
 
 Doppelbesteuerung
 
-2. Vor der Bescheinigung, dass eine betroffene Person ein «non-UK domiciled
-individual» für die Zwecke dieses Abkommens ist, muss der Rechtsanwalt, Buchhalter oder Steuerberater überprüfen:
 a)
 
-dass die britische Steuererklärung für das massgebende Steuerjahr einen
-Antrag oder eine Erklärung enthält, dass kein Wohnsitz im Vereinigten
-Königreich besteht; und
+dass die britische Steuererklärung für das massgebende Steuerjahr einen Antrag oder eine Erklärung enthält, dass kein Wohnsitz im Vereinigten Königreich besteht; und
 
 b)
 
-dass die Steuererklärung gegebenenfalls den Antrag auf die «Remittance
-Basis»-Besteuerung nach Teil 14 Kapitel A1 des Income Tax Act 2007 enthält und dass die nach Abschnitt 809H des Income Tax Act 2007 geschuldete Steuer gezahlt wurde; und
+dass die Steuererklärung gegebenenfalls den Antrag auf die «Remittance Basis»-Besteuerung nach Teil 14 Kapitel A1 des Income Tax Act 2007 enthält
+und dass die nach Abschnitt 809H des Income Tax Act 2007 geschuldete
+Steuer gezahlt wurde; und
 
 c)
 
@@ -390,8 +379,7 @@ schweizerischen Zahlstelle bis spätestens zum 31. März nach dem Ende des massg
 Zahlstelle verfahren soll, wenn keine ausreichenden Mittel verfügbar sind; ob:
 a)
 
-die betroffene Person beabsichtigt, fehlende Beträge innerhalb von acht
-Wochen ab dem 31. März nach dem Ende des massgebenden Steuerjahres zu
+die betroffene Person beabsichtigt, fehlende Beträge innerhalb von acht Wochen ab dem 31. März nach dem Ende des massgebenden Steuerjahres zu
 zahlen; oder
 
 b)
@@ -414,14 +402,16 @@ domiciled individual» ist und bei einer schweizerischen Zahlstelle an den Stich
 Zahlstelle anzuweisen, auf den Vermögenswerten eine Einmalzahlung nach Artikel
 9 Absatz 2 vorzunehmen, oder die schweizerische Zahlstelle zu einer Meldung nach
 Artikel 10 zu ermächtigen.
+2. Unter Vorbehalt von Absatz 3 hat eine betroffene Person, die ein «non-UK
+domiciled individual» ist und die bei einer schweizerischen Zahlstelle zu den Stich-
+
 8
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-2. Unter Vorbehalt von Absatz 3 hat eine betroffene Person, die ein «non-UK
-domiciled individual» ist und die bei einer schweizerischen Zahlstelle zu den Stichtagen 2 und 3 Vermögenswerte hält, bezüglich dieser Vermögenswerte die folgenden Möglichkeiten:
+tagen 2 und 3 Vermögenswerte hält, bezüglich dieser Vermögenswerte die folgenden Möglichkeiten:
 a)
 
 die schweizerische Zahlstelle zur Vornahme einer Einmalzahlung nach Artikel 9 Absatz 2 anzuweisen (nachstehend «Kapitalmethode» genannt); oder
@@ -432,11 +422,12 @@ die schweizerische Zahlstelle zu einer Meldung nach Artikel 10 zu ermächtigen; 
 
 c)
 
-alle zwischen dem Stichtag 1 und dem Tag der Paraphierung dieses
-Abkommens in das Vereinigte Königreich überwiesenen («remitted») ausländischen Erträge und Gewinne sowie alle in demselben Zeitraum angefallenen Beträge aus steuerbaren Quellen im Vereinigten Königreich, auf welchen nicht der gesamte Betrag der britischen Steuer gezahlt wurde
-(nachstehend «ausgelassene Steuerbemessungsgrundlage» genannt), der
-schweizerischen Zahlstelle mittels einer Selbstdeklaration in der vorgeschriebenen Form mitzuteilen und sie zur Vornahme einer Einmalzahlung
-nach Artikel 9 Absatz 3 anzuweisen (nachstehend «Selbstdeklarationsmethode» genannt); oder
+alle zwischen dem Stichtag 1 und dem Tag der Paraphierung dieses Abkommens in das Vereinigte Königreich überwiesenen («remitted») ausländischen Erträge und Gewinne sowie alle in demselben Zeitraum angefallenen
+Beträge aus steuerbaren Quellen im Vereinigten Königreich, auf welchen
+nicht der gesamte Betrag der britischen Steuer gezahlt wurde (nachstehend
+«ausgelassene Steuerbemessungsgrundlage» genannt), der schweizerischen
+Zahlstelle mittels einer Selbstdeklaration in der vorgeschriebenen Form mitzuteilen und sie zur Vornahme einer Einmalzahlung nach Artikel 9 Absatz 3
+anzuweisen (nachstehend «Selbstdeklarationsmethode» genannt); oder
 
 d)
 
@@ -466,14 +457,15 @@ Rechte und Pflichten der betroffenen Personen
 Möglichkeiten sie für die am Stichtag 3 bestehenden Konten oder Depots auswählt.
 Diese Mitteilung ist unwiderruflich. Vor dem Inkrafttreten dieses Abkommens abgegebene Mitteilungen werden ab dem Zeitpunkt des Inkrafttretens dieses Abkommens
 unwiderruflich.
+2. Die betroffene Person stellt der schweizerischen Zahlstelle einen ausreichenden
+Geldbetrag für die Begleichung der Einmalzahlung nach Artikel 9 zur Verfügung.
+
 9
 
 0.672.936.74
 
 Doppelbesteuerung
 
-2. Die betroffene Person stellt der schweizerischen Zahlstelle einen ausreichenden
-Geldbetrag für die Begleichung der Einmalzahlung nach Artikel 9 zur Verfügung.
 3. Ist der Konto- oder Depotinhaber mit der betroffenen Person nicht identisch, so
 ist die schweizerische Zahlstelle berechtigt, nach den Weisungen und Mitteilungen
 des Konto- oder Depotinhabers zu handeln.
@@ -511,8 +503,7 @@ und
 c)
 
 jede ehemalige schweizerische Zahlstelle schriftlich ermächtigen, sämtliche
-notwendigen Informationen zur Umsetzung der nach Artikel 7 Absatz 1
-gewählten Möglichkeit der neuen schweizerischen Zahlstelle auf Anfrage zu
+notwendigen Informationen zur Umsetzung der nach Artikel 7 Absatz 1 gewählten Möglichkeit der neuen schweizerischen Zahlstelle auf Anfrage zu
 übermitteln.
 
 3. Waren die Vermögenswerte gemäss der Mitteilung nach Absatz 1 am Stichtag 2
@@ -525,6 +516,7 @@ weiteren Massnahmen nach diesem Teil durch.
 5. Kommt die betroffene Person ihren Verpflichtungen nach den Absätzen 1–4 nicht
 nach, so meldet die neue schweizerische Zahlstelle die verfügbaren Angaben in
 Übereinstimmung mit Artikel 10, wie wenn die betroffene Person die schweizerische Zahlstelle schriftlich zur Meldung ermächtigt hätte.
+
 10
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
@@ -539,10 +531,8 @@ Einmalzahlung mit abgeltender Wirkung
 per Stichtag 3 eine Einmalzahlung auf den Vermögenswerten der betroffenen Person.
 2. Unter Vorbehalt von Absatz 3 bemisst sich die Einmalzahlung nach Anhang I
 dieses Abkommens. Der Steuersatz beträgt 34 Prozent. Beträgt die Steuerbelastung
-34 Prozent oder mehr und beträgt das relevante Kapital ein Pfund Sterling oder
-mehr, so wird die (auf das gesamte relevante Kapital anwendbare) Steuerbelastung
-pro Million Pfund Sterling relevantes Kapital um je einen Prozentpunkt erhöht, bis
-maximal 41 Prozent. Der Minimalsteuersatz beträgt 21 Prozent.9
+sl 34 Prozent oder mehr und beträgt das relevante Kapital eine Million Pfund Sterling oder mehr, so wird die (auf das gesamte relevante Kapital anwendbare) Steuerbelastung pro Million Pfund Sterling relevantes Kapital um je einen Prozentpunkt
+erhöht, bis maximal 41 Prozent. Der Minimalsteuersatz beträgt 21 Prozent.9
 3. Wenn ein «non-UK domiciled individual» sich für die Selbstdeklarationsmethode
 entschieden hat, beträgt die Einmalzahlung 34 Prozent der ausgelassenen Steuerbemessungsgrundlage, die der schweizerischen Zahlstelle gemeldet wurde.
 4. Zum Zeitpunkt der Erhebung der Einmalzahlung stellt die schweizerische Zahlstelle der betroffenen Person eine Bescheinigung in der vorgeschriebenen Form aus.
@@ -564,13 +554,10 @@ Währung, so nimmt die schweizerische Zahlstelle die Umrechnung zum Devisentages
 9
 
 Die Fassung dieses Abs. ergibt sich aus der Anwendung der Verständigungsvereinbarung
-(siehe BBl 2012 5215) vom 18. April 2012 zur Umsetzung von Art. XVIII des am 20.
-März 2012 unterzeichneten Prot. zur Änd. des am 6. Okt. 2011 in London unterzeichneten
-Abk. zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich
-von Grossbritannien und Nordirland über die Zusammenarbeit im Steuerbereich. Diese
-Verständigungsvereinbarung ist im Anhang zur Botschaft vom 18. April 2012 zur
-Genehmigung der Abk. mit Deutschland über die Zusammenarbeit im Steuer- und im
-Finanzmarktbereich und mit dem Vereinigten Königreich über die Zusammenarbeit im
+(siehe BBl 2012 5215) vom 18. April 2012 zur Umsetzung von Art. XVIII des am
+20. März 2012 unterzeichneten Prot. zur Änd. des am 6. Okt. 2011 in London unterzeichneten Abk. zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Zusammenarbeit im Steuerbereich.
+Diese Verständigungsvereinbarung ist im Anhang zur Botschaft vom 18. April 2012 zur
+Genehmigung der Abk. mit Deutschland über die Zusammenarbeit im Steuer- und im Finanzmarktbereich und mit dem Vereinigten Königreich über die Zusammenarbeit im
 Steuerbereich sowie zum BG über die internationale Quellenbesteuerung veröffentlicht
 (siehe BBl 2012 5285).
 
@@ -592,9 +579,9 @@ gilt auch für gesamtschuldnerisch haftende Personen.
 9. Im Falle einer betroffenen Person, die ein «non-UK domiciled individual» ist:
 a)
 
-falls die Kapitalmethode angewandt wird, gelten die Bestimmungen von
-Absatz 7, und die künftigen Zahlungen aus dem Betrag, der den Mitteln
-nach der Anwendung der Kapitalmethode entspricht, begründen keine weiteren Steuerschulden im Vereinigten Königreich;
+falls die Kapitalmethode angewandt wird, gelten die Bestimmungen von Absatz 7, und die künftigen Zahlungen aus dem Betrag, der den Mitteln nach
+der Anwendung der Kapitalmethode entspricht, begründen keine weiteren
+Steuerschulden im Vereinigten Königreich;
 
 b)
 
@@ -649,8 +636,7 @@ dem Inkrafttreten dieses Abkommens, welche die zwischen dem
 Stichtag 1 und dem Stichtag 2 erfolgten Abflüsse kompensieren,
 und
 (ii) der Wertsteigerungen zwischen dem Stichtag 2 und dem Inkrafttreten dieses Abkommens auf den am Stichtag 2 vorhandenen
-Vermögenswerten (wobei als Wertsteigerungen Erträge und
-Gewinne nach Artikel 19 Absatz 1 sowie nicht realisierte Kapitalgewinne gelten),
+Vermögenswerten (wobei als Wertsteigerungen Erträge und Gewinne nach Artikel 19 Absatz 1 sowie nicht realisierte Kapitalgewinne gelten),
 sofern die betroffene Person der schweizerischen Zahlstelle spätestens
 per Stichtag 3 alle notwendigen Unterlagen zur Verfügung stellt, um
 die Ereignisse nach (i) und (ii) zu berechnen.
@@ -707,9 +693,9 @@ stammen, das nicht mit der Missachtung der Steuergesetzgebung des Vereinigten K�
 
 e)
 
-wenn die Vermögenswerte (direkt oder indirekt) aus verbrecherischen
-Angriffen und systematischem Betrug gegen die Steuer- und Zulagenordnung des Vereinigten Königreichs stammen, insbesondere in Fällen, in
-denen die Behörden des Vereinigten Königreichs Zahlungen an unberechtigte Personen leisten.
+wenn die Vermögenswerte (direkt oder indirekt) aus verbrecherischen Angriffen und systematischem Betrug gegen die Steuer- und Zulagenordnung
+des Vereinigten Königreichs stammen, insbesondere in Fällen, in denen die
+Behörden des Vereinigten Königreichs Zahlungen an unberechtigte Personen leisten.
 
 In den oben genannten Fällen wird eine geleistete Einmalzahlung von der zuständigen Behörde des Vereinigten Königreichs als Anzahlung an geschuldete Steuern des
 Vereinigten Königreichs im Zusammenhang mit diesen Vermögenswerten oder an
@@ -723,11 +709,8 @@ Art. 10
 
 Freiwillige Meldung
 
-1. Wenn die betroffene Person der schweizerischen Zahlstelle die schriftliche
-Ermächtigung zur Meldung nach Artikel 7 Absatz 1 erteilt hat, übermittelt die
-schweizerische Zahlstelle der zuständigen schweizerischen Behörde monatlich, zum
-ersten Mal einen Monat nach Stichtag 3 und zum letzten Mal sechs Monate nach
-Stichtag 3, die folgenden Angaben:
+1. Wenn die betroffene Person der schweizerischen Zahlstelle die schriftliche Ermächtigung zur Meldung nach Artikel 7 Absatz 1 erteilt hat, übermittelt die schweizerische Zahlstelle der zuständigen schweizerischen Behörde monatlich, zum ersten
+Mal einen Monat nach Stichtag 3 und zum letzten Mal sechs Monate nach Stichtag 3, die folgenden Angaben:
 a)
 
 14
@@ -749,8 +732,7 @@ Name und Anschrift der schweizerischen Zahlstelle;
 
 d)
 
-Kundennummer des Konto- oder Depotinhabers (Kunden-, Konto- oder
-Depot-Nummer, IBAN-Code);
+Kundennummer des Konto- oder Depotinhabers (Kunden-, Konto- oder Depot-Nummer, IBAN-Code);
 
 e)
 
@@ -766,9 +748,7 @@ die zuständige schweizerische Behörde, die sie unverzüglich an die zuständig
 Behörde des Vereinigten Königreichs weiterleitet.
 3. Die schweizerischen Zahlstellen stellen der betroffenen Person eine Bescheinigung in der vorgeschriebenen Form aus.
 4. Kann die zuständige Behörde des Vereinigten Königreichs die betroffene Person
-aufgrund der übermittelten Informationen nicht identifizieren, so kann sie die
-zuständige schweizerische Behörde um Klarstellung oder weitere Informationen
-ersuchen.
+aufgrund der übermittelten Informationen nicht identifizieren, so kann sie die zuständige schweizerische Behörde um Klarstellung oder weitere Informationen ersuchen.
 Art. 11
 
 Ausstiegsmethode für «non-UK domiciled individuals»
@@ -874,8 +854,7 @@ Vorauszahlung durch schweizerische Zahlstellen
 Inkrafttreten dieses Abkommens eine Abwicklungsgesellschaft. Diese übernimmt
 stellvertretend für die schweizerischen Zahlstellen die Rechte und Pflichten dieses
 Artikels und handelt als Pooling- und Clearing-Stelle.
-2. Die schweizerischen Zahlstellen leisten innerhalb von 25 Tagen nach dem
-Inkrafttreten dieses Abkommens eine Vorauszahlung in der Höhe von 500 Millionen
+2. Die schweizerischen Zahlstellen leisten innerhalb von 25 Tagen nach dem Inkrafttreten dieses Abkommens eine Vorauszahlung in der Höhe von 500 Millionen
 Schweizer Franken an die zuständige schweizerische Behörde. Die zuständige
 schweizerische Behörde überweist diese Vorauszahlung innerhalb eines Monats
 nach dem Inkrafttreten dieses Abkommens an die zuständige Behörde des Vereinigten Königreichs.
@@ -914,29 +893,27 @@ Art. 19
 Erhebung einer Quellensteuer mit abgeltender Wirkung
 durch schweizerische Zahlstellen
 
-1.10 Unter Vorbehalt der Bestimmungen von Artikel 21 erhebt die schweizerische
+1. Unter Vorbehalt der Bestimmungen von Artikel 21 erhebt die schweizerische
 Zahlstelle auf Erträgen und Gewinnen der betroffenen Personen aus Vermögenswerten eine Quellensteuer mit abgeltender Wirkung (nachstehend «Quellensteuer»
 genannt) zu den folgenden Sätzen:
 a)
 
 Zinsertrag nach Artikel 25, soweit darauf nicht in Anwendung des Zinsbesteuerungsabkommens ein Steuerrückbehalt erhoben worden oder eine freiwillige Offenlegung erfolgt ist: 43 Prozent;
 
-b)
-
-Dividendenertrag nach Artikel 26: 35 Prozent;
-
+b)10 Dividendenertrag nach Artikel 26: 35,6 Prozent;
 c)
 
 sonstige Einkünfte nach Artikel 27: 43 Prozent;
 
 d)
 
-Veräusserungsgewinn nach Artikel 28: 27 Prozent.
+Veräusserungsgewinn nach Artikel 28: 27 Prozent.11
 
 2. Ein «non-UK domiciled individual» schuldet die Steuer für die in Absatz 1
 aufgeführten Erträge und Gewinne nur dann, wenn:
 
 10
+11
 
 18
 
@@ -951,6 +928,7 @@ die Beträge aus den Erträgen und Gewinnen aus einer Quelle ausserhalb des
 Vereinigten Königreichs an das Vereinigte Königreich überwiesen werden.
 Einzig für die Zwecke dieses Abkommens gelten Beträge als «überwiesen»,
 
+Fassung gemäss der am 6. April 2016 in Kraft getretenen Änd. (AS 2016 1071).
 Fassung gemäss Prot. vom 6. April 2013, in Kraft seit 6. April 2013 (AS 2013 1033).
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
@@ -962,27 +940,23 @@ Zahlstelle die Beträge als Überweisung («remittance»).
 Absatz 5 ist nicht anwendbar auf andere als in Buchstabe b erwähnte Transfers und
 Zahlungen, die Überweisungen («remittances») darstellen oder nach dem Recht des
 Vereinigten Königreichs als solche gelten.
-3.11 Hat eine betroffene Person eine Absichtserklärung nach Artikel 4 Absatz 4
-abgegeben, wurde aber ihr Status als «non-UK domiciled individual» bis zu dem in
-der erwähnten Bestimmung festgelegten Zeitpunkt nicht bescheinigt, so behandelt
-die schweizerische Zahlstelle die betroffene Person nicht als «non-UK domiciled
-individual», sondern erhebt ab Beginn des massgebenden Steuerjahres die Steuer
-nach Absatz 1. Anders als in Absatz 1 betragen die in einem solchen Fall anwendbaren Steuersätze:
+3. Hat eine betroffene Person eine Absichtserklärung nach Artikel 4 Absatz 4 abgegeben, wurde aber ihr Status als «non-UK domiciled individual» bis zu dem in der
+erwähnten Bestimmung festgelegten Zeitpunkt nicht bescheinigt, so behandelt die
+schweizerische Zahlstelle die betroffene Person nicht als «non-UK domiciled individual», sondern erhebt ab Beginn des massgebenden Steuerjahres die Steuer nach
+Absatz 1. Anders als in Absatz 1 betragen die in einem solchen Fall anwendbaren
+Steuersätze:
 a)
 
 Zinsertrag nach Artikel 25, soweit darauf nicht in Anwendung des Zinsbesteuerungsabkommens ein Steuerrückbehalt erhoben worden oder eine freiwillige Offenlegung erfolgt ist: 45 Prozent;
 
-b)
-
-Dividendenertrag nach Artikel 26: 37,5 Prozent;
-
+b)12 Dividendenertrag nach Artikel 26: 38,1 Prozent;
 c)
 
 sonstige Einkünfte nach Artikel 27: 45 Prozent;
 
 d)
 
-Veräusserungsgewinn nach Artikel 28: 28 Prozent.
+Veräusserungsgewinn nach Artikel 28: 28 Prozent.13
 
 4. Die betroffene Person ist die steuerpflichtige Person. Erträge und Gewinne aus
 Vermögenswerten, die eine schweizerische Zahlstelle zugunsten der betroffenen
@@ -1003,9 +977,10 @@ schweizerische Behörde unverzüglich schriftlich über veröffentlichte und ang
 und Gewinne nach diesem Abkommen und Erbschaftsfälle betreffen.
 2. Werden die Höchststeuersätze auf Erträgen, Gewinnen oder Erbschaftsfällen im
 Recht des Vereinigten Königreichs nach Unterzeichnung dieses Abkommens geändert, so werden die Sätze der nach diesem Teil des Abkommens erhobenen Steuern
-zeitgleich und um die Anzahl Prozentpunkte angepasst, um welche die ordentlichen
-11
+12
+13
 
+Fassung gemäss der am 6. April 2016 in Kraft getretenen Änd. (AS 2016 1071).
 Fassung gemäss Prot. vom 6. April 2013, in Kraft seit 6. April 2013 (AS 2013 1033).
 
 19
@@ -1014,6 +989,7 @@ Fassung gemäss Prot. vom 6. April 2013, in Kraft seit 6. April 2013 (AS 2013 10
 
 Doppelbesteuerung
 
+zeitgleich und um die Anzahl Prozentpunkte angepasst, um welche die ordentlichen
 Steuersätze geändert werden, sofern die zuständige schweizerische Behörde innerhalb von 30 Tagen, nachdem sie die Mitteilung nach Absatz 1 von der zuständigen
 Behörde des Vereinigten Königreichs erhalten hat, nicht schriftlich informiert, dass
 die Steuersatzänderungen bei der Anwendung dieses Teils nicht nachvollzogen
@@ -1049,20 +1025,19 @@ eine Meldung dieser Erträge und Gewinne vor.
 die schweizerische Zahlstelle ausdrücklich, der zuständigen Behörde des Vereinigten Königreichs die Erträge und Kapitalgewinne aus einer Quelle im Vereinigten
 Königreich und die Überweisung («remittance») von Vermögenswerten von einem
 Konto oder Depot ins Vereinigte Königreich zu melden, so nimmt die schweizerische Zahlstelle anstelle der Erhebung der Steuer eine Meldung der Erträge, Kapitalgewinne und Überweisungen («remittances») vor.
-
-20
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 3. Die Meldung umfasst folgende Angaben:
 a)
+
+20
 
 Identität (Name, Vorname und Geburtsdatum) und Adresse der betroffenen
 Person;
 
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
 b)
+
+0.672.936.74
 
 soweit bekannt, die Steuer-Identifikationsnummer im Vereinigten Königreich;
 
@@ -1072,8 +1047,7 @@ Name und Adresse der schweizerischen Zahlstelle;
 
 d)
 
-Kundennummer des Konto- oder Depotinhabers (Kunden-, Konto- oder
-Depot-Nummer, IBAN-Code);
+Kundennummer des Konto- oder Depotinhabers (Kunden-, Konto- oder Depot-Nummer, IBAN-Code);
 
 e)
 
@@ -1119,13 +1093,6 @@ Bemessungsgrundlage
 
 1. Der Betrag, auf dem die Steuer erhoben wird, ist der Betrag ohne jeden Abzug.
 2. Die Steuer wird auf Zinserträgen wie folgt erhoben:
-
-21
-
-0.672.936.74
-
-Doppelbesteuerung
-
 a)
 
 im Falle eines Zinsertrags nach Artikel 25 Absatz 1 Buchstabe a: auf dem
@@ -1135,8 +1102,12 @@ b)
 
 im Falle eines Zinsertrags nach Artikel 25 Absatz 1 Buchstabe b oder d: auf
 dem Betrag der dort bezeichneten Zinsen oder Erträge;
+21
 
+0.672.936.74
 c)
+
+Doppelbesteuerung
 
 im Falle eines Zinsertrags nach Artikel 25 Absatz 1 Buchstabe c: auf dem
 Betrag der dort bezeichneten Zinsen.
@@ -1150,13 +1121,11 @@ Sachdividende zum Zeitpunkt des Zuflusses;
 
 b)
 
-im Falle einer Dividende nach Artikel 26 Absatz 1 Buchstabe b: auf dem
-Betrag der dort bezeichneten Dividenden;
+im Falle einer Dividende nach Artikel 26 Absatz 1 Buchstabe b: auf dem Betrag der dort bezeichneten Dividenden;
 
 c)
 
-im Falle einer Dividende nach Artikel 26 Absatz 1 Buchstabe c: auf dem
-Betrag der dort bezeichneten Einkünfte.
+im Falle einer Dividende nach Artikel 26 Absatz 1 Buchstabe c: auf dem Betrag der dort bezeichneten Einkünfte.
 
 4. Die Steuer wird auf sonstigen Einkünften wie folgt erhoben:
 a)
@@ -1178,9 +1147,6 @@ Betrag der dort bezeichneten sonstigen Erträge.
 erhoben. Der Veräusserungsgewinn entspricht dem Veräusserungserlös abzüglich
 der Anschaffungskosten und der Nebenkosten des Erwerbs und der Veräusserung,
 Dabei gelten folgende Regeln:
-
-22
-
 a)
 
 Die Anschaffungskosten entsprechen in jedem Fall dem effektiven Kaufpreis, es sei denn, in Ausnahmefällen stehen keine genauen Unterlagen mehr
@@ -1204,13 +1170,16 @@ Depot eines Dritten, so stellt dies eine Veräusserung dar. In diesem Fall gilt
 der Veräusserungserlös als Verkehrswert des Vermögenswertes. Keine Veräusserung stellen Übertragungen zwischen Ehegatten oder Partnern einer
 eingetragenen Partnerschaft vor.
 
+6. Verluste aus der Veräusserung von in der Schweiz verbuchten Vermögenswerten
+können mit künftig anfallenden Gewinnen aus der Veräusserung von bei derselben
+schweizerischen Zahlstelle gehaltenen, in der Schweiz verbuchten Vermögenswerten verrechnet werden.
+
+22
+
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-6. Verluste aus der Veräusserung von in der Schweiz verbuchten Vermögenswerten
-können mit künftig anfallenden Gewinnen aus der Veräusserung von bei derselben
-schweizerischen Zahlstelle gehaltenen, in der Schweiz verbuchten Vermögenswerten verrechnet werden.
 7. Verluste aus der Veräusserung von Vermögenswerten können weder durch
 Verlustrücktrag mit früheren Veräusserungsgewinnen verrechnet noch auf ein Konto
 bei einer anderen schweizerischen Zahlstelle übertragen werden.
@@ -1244,8 +1213,7 @@ ausgeschüttet oder thesauriert werden von:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 
 d)
@@ -1253,6 +1221,9 @@ d)
 diesbezügliche Erträge, die bei Verkauf, Rückzahlung oder Einlösung von
 Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
 (i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
+(ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
+Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
+hiervon unterrichten,
 
 23
 
@@ -1260,11 +1231,7 @@ Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert w
 
 Doppelbesteuerung
 
-(ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
-Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
-hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 2. Liegen einer schweizerischen Zahlstelle keine Informationen über den Anteil der
 Zinszahlungen an den Erträgen vor, so gilt in den Fällen nach Absatz 1 Buchstaben c
@@ -1274,17 +1241,11 @@ Art. 26
 Definition der Dividendenerträge
 
 Für die Zwecke dieses Abkommens gelten als «Dividendenerträge»:
-
-24
-
 a)
 
 auf ein Konto eingezahlte oder einem Konto gutgeschriebene Dividenden,
-die Einkünfte aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit
-Gewinnbeteiligung darstellen, sowie aus sonstigen Gesellschaftsanteilen
-stammende Einkünfte, die nach dem Recht des Staates oder Territoriums, in
-dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien
-steuerlich gleichgestellt sind;
+die Einkünfte aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung darstellen, sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Recht des Staates oder Territoriums, in dem
+die ausschüttende Gesellschaft ansässig ist, den Einkünften aus Aktien steuerlich gleichgestellt sind;
 
 b)
 
@@ -1294,8 +1255,7 @@ laufende Dividendenerträge, die ausgeschüttet oder thesauriert werden von:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 
 c)
@@ -1306,19 +1266,20 @@ Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert w
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
 Art. 27
-
-0.672.936.74
 
 Definition der sonstigen Einkünfte
 
 Für die Zwecke dieses Abkommens gelten als «sonstige Einkünfte»:
+24
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
+
 a)
 
 Ersatzzahlungen für Zinsen nach Artikel 25 Absatz 1 Buchstabe a und Dividenden nach Artikel 26 Absatz 1 Buchstabe a, Beträge, die nach den Steuergesetzen des Vereinigten Königreichs für Steuerzwecke als Erträge aus
@@ -1333,8 +1294,7 @@ laufende sonstige Einkünfte, die ausgeschüttet oder thesauriert werden von:
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 
 c)
@@ -1345,8 +1305,7 @@ Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert w
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach Artikel 4 Absatz 3 der
 Richtlinie Gebrauch gemacht haben und die schweizerische Zahlstelle
 hiervon unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 
 Art. 28
@@ -1364,17 +1323,16 @@ b)
 
 direkte oder über eine Einrichtung nach Artikel 4 Absatz 2 der Richtlinie erzielte Veräusserungsgewinne, die ausgeschüttet oder thesauriert werden von:
 (i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
+(ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach 4 Absatz 3 der Richtlinie
+
 25
 
 0.672.936.74
 
 Doppelbesteuerung
 
-(ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach 4 Absatz 3 der Richtlinie
-Gebrauch gemacht haben und die schweizerische Zahlstelle hiervon
-unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+Gebrauch gemacht haben und die schweizerische Zahlstelle hiervon unterrichten,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds;
 c)
 
@@ -1384,10 +1342,8 @@ diesbezügliche Erträge, die bei Verkauf, Rückzahlung oder Einlösung von
 Aktien oder Anteilen an den nachstehend aufgeführten Einrichtungen realisiert werden:
 (i) in einem Mitgliedstaat der Europäischen Union niedergelassenen Organismen für gemeinsame Anlagen,
 (ii) in einem Mitgliedstaat der Europäischen Union niedergelassenen Einrichtungen, die von der Wahlmöglichkeit nach 4 Absatz 3 der Richtlinie
-Gebrauch gemacht haben und die schweizerische Zahlstelle hiervon
-unterrichten,
-(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz
-errichteten Organismen für gemeinsame Anlagen,
+Gebrauch gemacht haben und die schweizerische Zahlstelle hiervon unterrichten,
+(iii) ausserhalb des Gebiets der Europäischen Union und der Schweiz errichteten Organismen für gemeinsame Anlagen,
 (iv) schweizerischen Anlagefonds.
 Administrative Bestimmungen
 
@@ -1445,12 +1401,11 @@ Königreich hatte und nach dem Steuerrecht des Vereinigten Königreichs nicht al
 Erbschaftssteuerzwecken im Vereinigten Königreich wohnhaft galt. In diesem Fall
 wird keine Steuer nach Absatz 2 erhoben und keine Meldung nach Absatz 3 vorgenommen.
 2. Eine ermächtigte Person kann innerhalb einer Frist von einem Jahr ab dem Zeitpunkt des Todes der betroffenen Person die schweizerische Zahlstelle schriftlich
-ermächtigen, eine Meldung nach Absatz 3 vorzunehmen. Liegt keine solche
-Ermächtigung vor, erhebt die schweizerische Zahlstelle nach Ablauf dieser Frist
-oder zum Zeitpunkt des späteren Bekanntwerdens des Todes der betroffenen Person
-einen Betrag in der Höhe von 40 Prozent der im Todeszeitpunkt der betroffenen
-Person bei ihr verbuchten Vermögenswerte. Die schweizerische Zahlstelle überweist
-die erhobene Steuer umgehend an die zuständige schweizerische Behörde. Artikel 29 Absatz 2 ist für den nach diesem Absatz erhobenen Betrag anwendbar.
+ermächtigen, eine Meldung nach Absatz 3 vorzunehmen. Liegt keine solche Ermächtigung vor, erhebt die schweizerische Zahlstelle nach Ablauf dieser Frist oder
+zum Zeitpunkt des späteren Bekanntwerdens des Todes der betroffenen Person einen
+Betrag in der Höhe von 40 Prozent der im Todeszeitpunkt der betroffenen Person bei
+ihr verbuchten Vermögenswerte. Die schweizerische Zahlstelle überweist die erhobene Steuer umgehend an die zuständige schweizerische Behörde. Artikel 29 Absatz
+2 ist für den nach diesem Absatz erhobenen Betrag anwendbar.
 3. Im Falle der schriftlichen Ermächtigung durch die ermächtigte Person nimmt die
 schweizerische Zahlstelle umgehend die Meldung folgender Angaben an die zuständige schweizerische Behörde vor:
 
@@ -1471,8 +1426,7 @@ Name und Anschrift der schweizerischen Zahlstelle;
 
 c)
 
-Kundennummer des Konto- oder Depotinhabers (Kunden-, Konto- oder
-Depotnummer, IBAN-Code);
+Kundennummer des Konto- oder Depotinhabers (Kunden-, Konto- oder Depotnummer, IBAN-Code);
 
 d)
 
@@ -1493,8 +1447,7 @@ oder die Angaben nach Absatz 3 umgehend an die zuständige Behörde des Vereinig
 6. Gleichzeitig mit der Erhebung der Steuer nach Absatz 2 oder der Meldung nach
 Absatz 3 erstellt die schweizerische Zahlstelle zuhanden der ermächtigten Person
 eine Bescheinigung in der vorgeschriebenen Form.
-7. Die ermächtigte Person kann bei der zuständigen Behörde des Vereinigten
-Königreichs unter Vorlage einer nach Absatz 6 ausgestellten Bescheinigung beantragen, dass die nach Absatz 2 erhobene Steuer als Anzahlung behandelt wird an die
+7. Die ermächtigte Person kann bei der zuständigen Behörde des Vereinigten Königreichs unter Vorlage einer nach Absatz 6 ausgestellten Bescheinigung beantragen, dass die nach Absatz 2 erhobene Steuer als Anzahlung behandelt wird an die
 Erbschaftssteuern des Vereinigten Königreichs (inklusive insbesondere Zinsen und
 Bussen) im Zusammenhang mit den zum Zeitpunkt des Todes der betroffenen Person bei der schweizerischen Zahlstelle verbuchten Vermögenswerten. Die zuständige Behörde des Vereinigten Königreichs erstattet der ermächtigten Person einen
 Überschuss zurück. In diesem Fall ist Absatz 8 nicht anwendbar.
@@ -1558,22 +1511,20 @@ in Bezug auf Konten oder Depots von im Vereinigten Königreich steuerpflichtigen
 (i) nach dem Stichtag 2 keine Änderung in der Nutzungsberechtigung
 stattgefunden hat, wobei eine Änderung in der Nutzungsberechtigung
 infolge eines Erbgangs für die Zwecke dieses Unterabsatzes als Änderung der Nutzungsberechtigung gilt,
-
-29
+(ii) die Einmalzahlung nach Artikel 9 Absatz 2 auf allen im Zeitpunkt des
+Inkrafttretens dieses Abkommens auf dem Konto oder Depot verbuch29
 
 0.672.936.74
 
 Doppelbesteuerung
 
-(ii) die Einmalzahlung nach Artikel 9 Absatz 2 auf allen im Zeitpunkt des
-Inkrafttretens dieses Abkommens auf dem Konto oder Depot verbuchten Vermögenswerten geleistet wurde,
+ten Vermögenswerten geleistet wurde,
 (iii) die nach dem Inkrafttreten dieses Abkommens entstandenen Erträge
 und realisierten Kapitalgewinne nach Artikel 19 Absätzen 1 und 2 besteuert wurden, oder gegebenenfalls die Abgeltungszahlung im Sinne
 der gemeinsamen Erklärung über eine Abgeltungszahlung angewandt
 wurde,
 (iv) nach Stichtag 2 dem Konto oder Depot keine Neugelder zugeflossen
-sind, wobei für die Zwecke dieses Unterabsatzes zwischen dem Stichtag 2 und dem Inkrafttreten dieses Abkommens zugeflossene Vermögenswerte, die Bestandteil der Vermögenswerte nach Artikel 9
-Absatz 12 sind, nicht als Neugeldzuflüsse gelten.
+sind, wobei für die Zwecke dieses Unterabsatzes zwischen dem Stichtag 2 und dem Inkrafttreten dieses Abkommens zugeflossene Vermögenswerte, die Bestandteil der Vermögenswerte nach Artikel 9 Absatz 12 sind, nicht als Neugeldzuflüsse gelten.
 9. Die zuständige Behörde des Vereinigten Königreichs kann in jedem Fall gestützt
 auf die in der Schweiz anwendbaren einschlägigen Gesetzesbestimmungen Amtsoder Rechtshilfe beantragen.
 10. Die zuständige schweizerische Behörde unterrichtet die im Vereinigten Königreich steuerpflichtige Person vor der Übermittlung der Auskünfte über die beabsichtigte Auskunftserteilung. Die Person ist berechtigt, gegen die beabsichtigte
@@ -1598,20 +1549,18 @@ ersucht, so gelten die folgenden Regeln:
 
 a)
 
-Ersuchen, die lediglich zur Identifizierung von Konten und Depots nach
-Absatz 8 Buchstabe b führen, werden für die Qualifizierung und die Zählung
+Ersuchen, die lediglich zur Identifizierung von Konten und Depots nach Absatz 8 Buchstabe b führen, werden für die Qualifizierung und die Zählung
 der gestellten Ersuchen nach den Buchstaben b und c nicht berücksichtigt.
 
 b)
 
 Führen mehr als zwei Drittel der unter Berücksichtigung von Buchstabe a
-insgesamt gestellten Ersuchen zu einer direkten oder indirekten Identifizierung von zusätzlichen Steuerschulden gegenüber dem Vereinigten König-
+insgesamt gestellten Ersuchen zu einer direkten oder indirekten Identifizierung von zusätzlichen Steuerschulden gegenüber dem Vereinigten Königreich in der Höhe von mindestens 10 000 Pfund Sterling, so erhöht sich die
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-reich in der Höhe von mindestens 10 000 Pfund Sterling, so erhöht sich die
 maximale Anzahl der für das laufende Kalenderjahr zulässigen Ersuchen um
 15 Prozent.
 c)
@@ -1636,11 +1585,10 @@ einem Staat oder Territorium ihrer freien Wahl anlegen kann.
 2. Schweizerische Zahlstellen werden künstliche Strukturen, bei denen sie wissen,
 dass einziger oder hauptsächlicher Zweck die Umgehung der Besteuerung von
 betroffenen Personen nach den Bestimmungen dieses Abkommens im Zusammenhang mit ihren Vermögenswerten ist, weder selber verwalten noch deren Verwendung unterstützen.
-3. Ungeachtet dessen, dass die betroffene Person Schuldner der Steuer nach Artikel 19 Absatz 4 ist, ist eine schweizerische Zahlstelle, die in Widerspruch zu
-Absatz 2 gehandelt hat, zur Zahlung eines Betrages in der Höhe der umgangenen
-Steuer an die zuständige schweizerische Behörde verpflichtet. Diese leitet den
-Betrag an die zuständige Behörde des Vereinigten Königreichs weiter. Die schweizerische Zahlstelle kann gegen eine an solchen Strukturen beteiligte betroffene
-Person Rückgriff nehmen.
+3. Ungeachtet dessen, dass die betroffene Person Schuldner der Steuer nach Artikel 19 Absatz 4 ist, ist eine schweizerische Zahlstelle, die in Widerspruch zu Absatz 2 gehandelt hat, zur Zahlung eines Betrages in der Höhe der umgangenen Steuer
+an die zuständige schweizerische Behörde verpflichtet. Diese leitet den Betrag an
+die zuständige Behörde des Vereinigten Königreichs weiter. Die schweizerische
+Zahlstelle kann gegen eine an solchen Strukturen beteiligte betroffene Person Rückgriff nehmen.
 Das Vereinigte Königreich behält in keinem Fall im Zusammenhang mit Vermögenswerten doppelt bezahlte Beträge ein. Wurde ein Betrag doppelt bezahlt, so
 nimmt die zuständige Behörde des Vereinigten Königreichs im Ausmass des doppelt
 bezahlten Betrages eine Rückerstattung an die zuständige schweizerische Behörde
@@ -1801,8 +1749,7 @@ dieses Abkommen nach Absatz 3 kündigen.
 
 a)
 
-bleiben die Ansprüche der betroffenen Person nach Artikel 23 und der
-ermächtigten Person nach Artikel 32 Absatz 7 unberührt;
+bleiben die Ansprüche der betroffenen Person nach Artikel 23 und der ermächtigten Person nach Artikel 32 Absatz 7 unberührt;
 
 b)
 
@@ -1835,7 +1782,7 @@ David Cameron
 
 Doppelbesteuerung
 
-Anhang I12
+Anhang I14
 
 Berechnungsmethode für die Einmalzahlung nach Artikel 9
 Absatz 2
@@ -1853,8 +1800,8 @@ SB  max   3  r 8
 10
 2
 
-
   
+
 
 
 
@@ -1877,7 +1824,7 @@ Kr  
 
 
 
-
+
 sl
 
 K8
@@ -1896,7 +1843,17 @@ K10
 8
 max 
 
- K 8   Wertsteigerungen   Abflüsse 
+
+
+K
+Wertsteige
+rungen
+Abflüsse
+
+
+8
+
+
 i 9
 i 1
 
@@ -1915,8 +1872,7 @@ n
 8
 
 Der erhöhte Steuerbetrag SB' errechnet sich wie folgt:
-Falls sl ≥ 0.34 (d.h. 34 %) und:
-12
+14
 
 36
 
@@ -1929,6 +1885,9 @@ Steuerbereich sowie zum BG über die internationale Quellenbesteuerung veröffen
 
 Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
+0.672.936.74
+
+Falls sl ≥ 0.34 (d.h. 34 %) und:
 falls 1 Mio. ≤ Kr < 2 Mio.,
 falls 2 Mio. ≤ Kr < 3 Mio.,
 falls 3 Mio. ≤ Kr < 4 Mio.,
@@ -1936,8 +1895,6 @@ falls 4 Mio. ≤ Kr < 5 Mio.,
 falls 5 Mio. ≤ Kr < 6 Mio.,
 falls 6 Mio. ≤ Kr < 7 Mio.,
 falls 7 Mio. ≤ Kr,
-
-0.672.936.74
 
 dann gilt sl' = 0.35
 dann gilt sl' = 0.36
@@ -1981,7 +1938,8 @@ Jahr i, 1 ≤ i ≤ 10, wobei das Jahr 1 am 01.01.2003 beginnt
 Kapitalbestand am Ende des Jahres i
 Kapitalbestand am Ende des achten Jahres (31.12.2010)
 Kapitalbestand am Ende des zehnten Jahres (31.12.2012)
-Fiktives Kapital am Ende des neunten (31.12.2011), resp. des zehnten Jahres (31.12.2012)
+Fiktives Kapital am Ende des neunten (31.12.2011), resp. des zehn
+ten Jahres (31.12.2012)
 Rendite (3 % per annum)
 Minimalsteuersatz (21 %)
 Zuflüsse in den Jahren 9 und 10, welche Abflüsse in den Jahren 1–8
@@ -1993,7 +1951,7 @@ kompensieren
 
 Doppelbesteuerung
 
-Gemeinsame Erklärung über eine Abgeltungszahlung13
+Gemeinsame Erklärung über eine Abgeltungszahlung15
 Entsprechend der Schweizer Politik, keine unversteuerten Gelder anzuziehen, und
 dem Wunsch des Vereinigten Königreichs, den im Vereinigten Königreich steuerpflichtigen Personen, bei denen ein Steuerrückbehalt nach dem Zinsbesteuerungsabkommen erhoben worden ist, eine Abgeltungszahlung zu gewähren, haben die
 Schweiz und das Vereinigte Königreich Folgendes vereinbart:
@@ -2006,11 +1964,10 @@ auf Zinserträgen nach dem Zinsbesteuerungsabkommen wählt, stimmt sie auch der
 Abgeltungszahlung in der Höhe von 8 Prozent auf diesen Zinsen zu. Die schweizerischen Zahlstellen stellen den im Vereinigten Königreich steuerpflichtigen Personen
 eine Bescheinigung aus, dass die Abgeltungszahlung vorgenommen wurde. Die
 durch diese Zahlung generierten Erträge werden von der zuständigen schweizerischen Behörde an die zuständige Behörde des Vereinigten Königreichs überwiesen.
-Bei einer Änderung des anwendbaren Steuersatzes für Zinserträge nach dem
-Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten
+Bei einer Änderung des anwendbaren Steuersatzes für Zinserträge nach dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten
 Königreich von Grossbritannien und Nordirland über die Zusammenarbeit im Steuerbereich wird die Abgeltungszahlung entsprechend angepasst.
 
-13
+15
 
 38
 
@@ -2041,9 +1998,8 @@ zu strafrechtlichen Untersuchungen;
 
 –
 
-dem Memorandum über die Bereitstellung von grenzüberschreitenden
-Finanzdienstleistungen im Vereinigten Königreich durch Unternehmen in
-der Schweiz und der dazugehörigen Note.
+dem Memorandum über die Bereitstellung von grenzüberschreitenden Finanzdienstleistungen im Vereinigten Königreich durch Unternehmen in der
+Schweiz und der dazugehörigen Note.
 
 Für die
 Schweizerische Eidgenossenschaft:
@@ -2078,12 +2034,6 @@ des Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten
 Steuerbereich, dass sie sich nicht aktiv um den Erwerb von bei Banken in der
 Schweiz entwendeten Kundendaten bemühen wird.
 
-40
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 Begleitschreiben der zuständigen Behörde des Vereinigten Königreichs
 betreffend strafrechtlicher Untersuchungen
 In Anbetracht der Unterzeichnung des Abkommens zwischen der Schweizerischen
@@ -2097,6 +2047,13 @@ Sofern eine betroffene Person zustimmt, entweder eine Einmalzahlung nach Artikel
 sich unwiderruflich für eine der Möglichkeiten entschieden hat, höchst unwahrscheinlich, dass HMRC gegen diese Person eine strafrechtliche Untersuchung einleitet wegen eines Steuerdelikts im Zusammenhang mit Steuerschulden aus der Vergangenheit auf Vermögenswerten im Sinne dieses Abkommens. Dies gilt nicht,
 wenn die Vermögenswerte den Erlös aus einem (nicht mit einem Steuerdelikt verbundenen) Verbrechen oder den Erlös aus einem mit einem Steuerdelikt mit einer
 Strafandrohung von mindestens zwei Jahren Haft verbundenen Verbrechen darstellen.
+
+40
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
+
 Professionelle Berater, schweizerische Zahlstellen und ihre Angestellten müssen ihre
 gesetzlichen Pflichten in Bezug auf die Geldwäscherei einhalten. Eine uneingeschränkte Garantie gegen strafrechtliche Untersuchungen besteht nie. Jedoch ist es
 höchst unwahrscheinlich, dass die Einleitung von strafrechtlichen Untersuchungen
@@ -2112,6 +2069,11 @@ Personen in Bezug auf Vermögenswerte im Sinne dieses Abkommens in der
 Schweiz, die vom Abkommen erfasst sind. Für strafrechtliche Untersuchungen
 gegen Personen in Bezug auf Vermögenswerte ausserhalb der Schweiz werden
 keinerlei Zusicherungen gemacht.
+Sofern der Zusammenhang es rechtfertigt, kommt den in diesem Schreiben verwendeten Begriffen und Ausdrücken dieselbe Bedeutung wie im Abkommen zu.
+6. Oktober 2011
+Dave Hartnett CB, Permanent Secretary for Tax
+For and on behalf of Her Majesty’s Revenue & Customs of the
+United Kingdom of Great Britain and Northern Ireland
 
 41
 
@@ -2119,22 +2081,9 @@ keinerlei Zusicherungen gemacht.
 
 Doppelbesteuerung
 
-Sofern der Zusammenhang es rechtfertigt, kommt den in diesem Schreiben verwendeten Begriffen und Ausdrücken dieselbe Bedeutung wie im Abkommen zu.
-6. Oktober 2011
-Dave Hartnett CB, Permanent Secretary for Tax
-For and on behalf of Her Majesty’s Revenue & Customs of the
-United Kingdom of Great Britain and Northern Ireland
-
-42
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 Bereitstellung
 von grenzüberschreitenden Finanzdienstleistungen
-im Vereinigten Königreich
-durch Unternehmen in der Schweiz
+im Vereinigten Königreich durch Unternehmen in der Schweiz
 
 Das Eidgenössische Finanzdepartement
 und
@@ -2158,16 +2107,15 @@ der im Rahmen des erwähnten Abkommens zuständigen Behörde
 des Vereinigten Königreichs von Grossbritannien und Nordirland
 Dave Hartnett
 
-43
+42
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-Doppelbesteuerung
-
 Bereitstellung
 von grenzüberschreitenden Finanzdienstleistungen
-im Vereinigten Königreich
-durch Unternehmen in der Schweiz
+im Vereinigten Königreich durch Unternehmen in der Schweiz
 
 Einleitung
 Abschnitt A: Kontoeröffnung und Einlagengeschäft
@@ -2175,11 +2123,11 @@ Abschnitt B: Overseas Persons’ Exclusion: Nicht bewilligungspflichtige Geschä
 Abschnitt C: Kontaktierung potenzieller Kunden und Bedienung bestehender Kunden: Wesentliche Ausnahmeregelungen in der Financial Promotion Order (FPO)
 Anhang: Allgemeine Verbote und Anforderungen
 
-44
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+43
 
 0.672.936.74
+
+Doppelbesteuerung
 
 Einleitung
 1. Dieses Memorandum wurde vom britischen Finanzministerium HM Treasury
@@ -2187,8 +2135,7 @@ Einleitung
 HMT, der britischen Finanzmarktaufsichtsbehörde Financial Services Authority
 (FSA), des Eidgenössischen Finanzdepartements (EFD) und der Schweizerischen
 Bankiervereinigung (SBV) beteiligt waren. Es konzentriert sich auf Fragen, die von
-Schweizer Banken hinsichtlich der Bereitstellung von grenzüberschreitenden
-Finanzdienstleistungen für Retailkunden im Vereinigten Königreich (UK) aufgeworfen wurden. Insofern stellt es keine umfassende Analyse sämtlicher Punkte dar, die
+Schweizer Banken hinsichtlich der Bereitstellung von grenzüberschreitenden Finanzdienstleistungen für Retailkunden im Vereinigten Königreich (UK) aufgeworfen wurden. Insofern stellt es keine umfassende Analyse sämtlicher Punkte dar, die
 ausländische Unternehmen berücksichtigen müssen, wenn sie britische Kunden
 kontaktieren und/oder ihnen Finanzdienstleistungen anbieten möchten. Hingegen
 beschreibt es die geltenden Rahmenbedingungen und dient als Leitfaden für
@@ -2225,15 +2172,15 @@ Unternehmen gelten, die Kunden kontaktieren wollen.
 Bereitstellung von grenzüberschreitenden Finanzdienstleistungen gemäss Stand im
 Juli 2011. Gegenwärtig sind keine substanziellen Änderungen im innerstaatlichen
 Recht geplant. Falls in Zukunft Gesetzesänderungen eintreten, die wesentliche
-Auswirkungen auf Kernpunkte dieses Memorandums haben, werden britische
-45
+Auswirkungen auf Kernpunkte dieses Memorandums haben, werden britische Be-
+
+44
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
 
-Doppelbesteuerung
-
-Behördenvertreter entsprechende Änderungen des Memorandums, die sich als
-notwendig erweisen könnten, zur Diskussion bringen.
+hördenvertreter entsprechende Änderungen des Memorandums, die sich als notwendig erweisen könnten, zur Diskussion bringen.
 5. August 2011
 
 Abschnitt A:
@@ -2266,25 +2213,23 @@ erlaubt für sich alleine nicht die Ausübung regulierter Geschäftstätigkeiten
 im Zusammenhang mit diesem Konto; zudem muss gesondert geprüft werden, ob
 jede dieser Tätigkeiten in Übereinstimmung mit dem Gesetz über Finanzdienstleistungen und -märkte von 2000 (Financial Services and Market Act 2000, nachfolgend «FSMA» genannt) durchgeführt wird.
 Ein Schweizer Finanzinstitut muss prüfen, ob es durch die Bereitstellung von mit
-einer Einlage verbundenen Dienstleistungen für Personen im UK auch andere
-Geschäftstätigkeiten ausübt, die durch die FSA reguliert sind.
+einer Einlage verbundenen Dienstleistungen für Personen im UK auch andere Geschäftstätigkeiten ausübt, die durch die FSA reguliert sind.
 Auch wenn die Entgegennahme der Einlagen in der Schweiz erfolgt, müssen folglich andere Geschäftstätigkeiten, die das Schweizer Finanzinstitut im Zusammenhang mit diesem Konto ausüben will, gesondert betrachtet und auf ihre Übereinstimmung mit den Bestimmungen des FSMA geprüft werden.
 9. Vereinbarungen und Beratungen im Zusammenhang mit Einlagen sind nicht
 durch das FSMA reguliert. Hingegen findet die Beschränkung der Finanzwerbung
 im Sinne von Section 21 FSMA Anwendung auf Werbung, die sich auf eine Einlage
 bezieht. (Siehe Abschnitt C)
-46
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+45
 
 0.672.936.74
+
+Doppelbesteuerung
 
 10. In der Financial Services and Market Act 2000 (Financial Promotion) Order
 2000 («FPO»)der einschlägigen Gesetzgebung für nicht autorisierte Personen – ist
 vorgesehen, dass jede Form von interaktiver Realtime-Finanzwerbung (real time
 communications) betreffend Einlagen von der Beschränkung der Finanzwerbung
-ausgenommen ist. Zudem ist auch jede Form von nicht interaktiver Nicht-RealtimeFinanzwerbung (non-real time communications) ausgenommen, sofern diese
-bestimmte Informationen umfasst, einschliesslich:
+ausgenommen ist. Zudem ist auch jede Form von nicht interaktiver Nicht-RealtimeFinanzwerbung (non-real time communications) ausgenommen, sofern diese bestimmte Informationen umfasst, einschliesslich:
 a)
 
 Name;
@@ -2313,8 +2258,7 @@ jede Art von «interaktiver» Werbung, einschliesslich:
 – Treffen mit potenziellen Kunden, um sie über das Einlagengeschäft des
 Schweizer Finanzinstituts zu informieren,
 – Telefonanrufe an potenzielle Kunden, um sie über das Einlagengeschäft
-des Schweizer Finanzinstituts zu informieren oder um Treffen zur
-Besprechung dieser Geschäftstätigkeiten zu vereinbaren;
+des Schweizer Finanzinstituts zu informieren oder um Treffen zur Besprechung dieser Geschäftstätigkeiten zu vereinbaren;
 
 b)
 
@@ -2330,11 +2274,11 @@ enthalten sind, so beispielsweise:
 – Angabe darüber, ob das Unternehmen reguliert ist, und
 – Einzelheiten zu Abhilfeverfahren und die erforderlichen Finanzinformationen, welche die Solvenz des Unternehmens belegen.
 
-47
+46
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
 
 0.672.936.74
-
-Doppelbesteuerung
 
 Abschnitt B:
 Overseas Persons’ Exclusion: Nicht bewilligungspflichtige
@@ -2398,15 +2342,14 @@ ausgenommen solcher im Zusammenhang mit einer Immobilienfinanzierung, zur
 Anwendung gebracht werden können. Für einige regulierte Tätigkeiten gilt die
 Ausnahmeregelung in beiden Fällen, für andere nur in einem der beiden.
 
-48
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+47
 
 0.672.936.74
 
-15. Der erste Fall liegt vor, wenn die Art der regulierten Tätigkeit die direkte Beteiligung einer anderen Person bedingt und diese Person autorisiert oder von der
-Bewilligungspflicht befreit ist (und im Geltungsbereich dieser Befreiung operiert).
-Dies gilt beispielsweise, wenn:
+Doppelbesteuerung
+
+15. Der erste Fall liegt vor, wenn die Art der regulierten Tätigkeit die direkte Beteiligung einer anderen Person bedingt und diese Person autorisiert oder von der Bewilligungspflicht befreit ist (und im Geltungsbereich dieser Befreiung operiert). Dies
+gilt beispielsweise, wenn:
 a)
 
 die im UK befindliche Person, mit der eine ausländische Person Geschäfte
@@ -2452,18 +2395,18 @@ im UK beratend tätig sein; oder
 im UK eine Einverständniserklärung zur Übernahme bestimmter regulierter
 Tätigkeiten abschliessen.
 
-49
-
-0.672.936.74
-
-Doppelbesteuerung
-
 Abschnitt C:
 Kontaktierung potenzieller Kunden und Bedienung bestehender
 Kunden: Wichtige Ausnahmeregelungen in der Financial Promotion
 Order (FPO)
 18. Die Beschränkung der Finanzwerbung ist im Anhang ausgeführt (Par. 47–51).
 In diesem Abschnitt werden die wichtigsten Ausnahmeregelungen für nicht autorisierte Personen beschrieben. Die Bestimmungen zur Finanzwerbung kommen in
+48
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
+
 Verbindung mit «kontrollierten Tätigkeiten» (controlled activities) und «kontrollierten Anlagen» (controlled investments) gemäss Definition in der FPO zur Anwendung. Nachfolgend sind die Ausnahmeregelungen der FPO aufgeführt, die für ausländische Personen am relevantesten sein dürften.
 Unter Einhaltung der FPO kann die Finanzwerbung durch Schweizer Finanzinstitute, die in der UK nicht autorisiert sind, auf verschiedenen Wegen erfolgen. Dazu
 gehören:
@@ -2506,9 +2449,6 @@ Anwendung auf qualifizierende Versicherungsverträge
 19. Artikel 10 der FPO verhindert die Anwendung jeder ansonsten geltenden Ausnahmeregelung der FPO, falls sich die Finanzwerbung auf den Abschluss eines
 «qualifizierenden Versicherungsvertrags» (qualifying contract of insurance, d.h.
 Versicherungen mit Anlagezweck) bezieht, ausser wenn der Versicherer:
-
-50
-
 –
 
 autorisiert ist;
@@ -2524,17 +2464,19 @@ ein Unternehmen ist, das seinen Hauptsitz (oder eine Zweigstelle oder eine
 Geschäftsstelle) in einem anderen EWR-Staat hat und gemäss den Gesetzen
 dieses Staates berechtigt ist, das mit der Werbung verbundene Versicherungsgeschäft zu betreiben; oder
 
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
 –
-
-Art. 14
-
-0.672.936.74
 
 ein Unternehmen ist, das in einem Land oder einem Gebiet gemäss Schedule
 2 der FPO über eine Bewilligung für das Versicherungsgeschäft verfügt, auf
 das sich die Werbung bezieht (die Schweiz ist darin nicht aufgelistet).
+
+49
+
+0.672.936.74
+Art. 14
+
+Doppelbesteuerung
+
 Nachfassende Non-Realtime-Werbung sowie erwünschte
 Realtime-Werbung (Follow up non-real time communications and
 solicited real time communications)
@@ -2576,15 +2518,8 @@ Angestellten, Direktor oder Partner des gleichen Unternehmens oder des gleichen
 Partnerunternehmens erbraucht wird.
 Wenn ein Schweizer Finanzinstitut eine Person bereits einmal in Übereinstimmung
 mit den Bedingungen einer Ausnahmeregelung in der FPO kontaktiert hat, dann
-kann sie die gleiche Person innerhalb eines Jahres im Zusammenhang mit der
-ursprünglichen Werbung nochmals kontaktieren.
-
-51
-
-0.672.936.74
+kann sie die gleiche Person innerhalb eines Jahres im Zusammenhang mit der ursprünglichen Werbung nochmals kontaktieren.
 Art. 17
-
-Doppelbesteuerung
 
 Generische Werbemassnahmen (Generic promotions)
 
@@ -2592,6 +2527,13 @@ Generische Werbemassnahmen (Generic promotions)
 Werbung für eine ganze Produkteklasse handelt, beispielsweise für Investment
 Trusts. Solche Finanzwerbungen können von Personen wie etwa einem Verband
 stammen, die selbst keine kontrollierten Tätigkeiten ausüben. Allerdings darf dabei
+
+50
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
+
 kein bestimmtes Produkt und keine Person erwähnt werden, die in Bezug auf solche
 Anlagen beratend tätig ist, solche Anlagen vereinbart, verkauft oder verwaltet.
 24. Die Finanzwerbung selbst darf sich nicht auf eine kontrollierte Anlage (controlled investment) beziehen, die von einer in der Werbung genannten Person angeboten
@@ -2637,15 +2579,15 @@ ist.
 
 Wenn eine, aber nicht alle dieser Voraussetzungen erfüllt sind, wird diese Tatsache
 bei der Abwägung, ob es sich um eine einmalige Mitteilung handelt oder nicht,
-52
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 berücksichtigt. Sogar wenn keine dieser Voraussetzungen erfüllt ist, kann die Mitteilung abhängig von den Umständen als einmalig eingestuft werden.
 Unaufgeforderte einmalige Realtime-Mitteilungen im Zusammenhang mit bestimmten kontrollierten Tätigkeiten sind ebenfalls ausgenommen, wenn die folgenden
 Voraussetzungen erfüllt sind:
+51
+
+0.672.936.74
+
+Doppelbesteuerung
+
 –
 
 wenn der Anbieter aus hinreichenden Gründen davon ausgehen kann, dass
@@ -2689,16 +2631,16 @@ kontaktiert, kann das Schweizer Finanzinstitut auf die Anfrage antworten, falls 
 sich auf bestimmte kontrollierte Tätigkeiten bezieht.
 Wenn eine Person im UK das Schweizer Finanzinstitut telefonisch aufgrund einer
 Werbung kontaktiert, die den Bestimmungen dieses Kapitels entspricht, kann das
-53
-
-0.672.936.74
-
-Doppelbesteuerung
-
 Schweizer Finanzinstitut bezüglich gewisser kontrollierter Tätigkeiten auf diese
 Anfrage antworten.
 30. Artikel 31 nimmt Non-Realtime-Werbungen eines ausländischen Anbieters von
 ausserhalb des UK an ehemals ausländische Kunden aus, sofern gewisse Voraussetzungen erfüllt sind. Gemäss den Bestimmungen dieser Ausnahmeregelung muss der
+52
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
+
 Anbieter seinen Sitz im Ausland haben und mit einer Person kommunizieren, die zu
 seinen Kunden zählt oder bis vor kurzem dazu zählte, als diese Person noch ausserhalb des UK wohnhaft war.
 Ein Schweizer Finanzinstitut kann jede Person anschreiben, für die es zu irgendeinem Zeitpunkt in den vergangenen zwölf Monaten Geschäfte getätigt hat, als der
@@ -2715,9 +2657,7 @@ a)
 
 Artikel 32 sieht eine Ausnahme vor für unaufgeforderte Realtime-Werbung
 von ausländischen Anbietern an Personen, die zuvor im Ausland waren und
-zu diesem Zeitpunkt zu den Kunden des Finanzinstituts gehörten. Diese
-Regelung hängt von gewissen Bedingungen ab, einschliesslich in einem weiteren Sinne davon, ob der Kunde vernünftigerweise erwarten kann, zum
-Thema der Werbung kontaktiert zu werden.
+zu diesem Zeitpunkt zu den Kunden des Finanzinstituts gehörten. Diese Regelung hängt von gewissen Bedingungen ab, einschliesslich in einem weiteren Sinne davon, ob der Kunde vernünftigerweise erwarten kann, zum Thema der Werbung kontaktiert zu werden.
 Ein Schweizer Finanzinstitut kann jede Person telefonisch kontaktieren, mit
 der es zum Zeitpunkt, als diese Person ausserhalb des UK lebte, Geschäfte
 tätigte, wenn diese Person vernünftigerweise erwarten kann, hinsichtlich der
@@ -2731,24 +2671,21 @@ Anwendung findet, die sich aus der Mitteilung ergibt.
 
 b)
 
-54
-
 Artikel 33 ist eine Ausnahmeregelung für erfahrene Investoren (sophisticated investors) und kommt allgemein ausgedrückt dann zur Anwendung,
 wenn der ausländische Anbieter:
 i) hinreichende Gründe für die Annahme hat, dass der Empfänger über
 ausreichend Wissen und Erfahrung verfügt, um die Risiken im Zusammenhang mit der kontrollierten Tätigkeit zu verstehen, auf die sich die
 Finanzwerbung bezieht;
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
-ii)
-
-den Empfänger darüber informiert hat, dass er im Hinblick auf das vorliegende Anlageangebot nicht in den Genuss der im FSMA enthaltenen
+ii) den Empfänger darüber informiert hat, dass er im Hinblick auf das vorliegende Anlageangebot nicht in den Genuss der im FSMA enthaltenen
 Schutzbestimmungen kommt und dass die FSMA-Schutzbestimmungen
 bezüglich unaufgeforderter Realtime-Finanzwerbung ebenfalls nicht
 zur Anwendung kommen;
+53
+
+0.672.936.74
+
+Doppelbesteuerung
+
 iii) den Empfänger darüber informiert hat, ob er auf die Vorteile eines
 Schlichtungs- und Entschädigungsplans verzichten wird oder nicht.
 32. Der Empfänger muss zudem klar zum Ausdruck gegeben haben, dass er diese
@@ -2767,9 +2704,7 @@ bezieht;
 –
 
 es den Empfänger darüber informiert hat, dass er im Hinblick auf das vorliegende Anlageangebot nicht in den Genuss der im FSMA enthaltenen
-Schutzbestimmungen kommt und dass die FSMA-Schutzbestimmungen
-bezüglich unaufgeforderter Realtime-Finanzwerbung ebenfalls nicht zur
-Anwendung kommen;
+Schutzbestimmungen kommt und dass die FSMA-Schutzbestimmungen bezüglich unaufgeforderter Realtime-Finanzwerbung ebenfalls nicht zur Anwendung kommen;
 
 –
 
@@ -2790,15 +2725,12 @@ Nicht-Realtime- oder erwünschte Realtime-Finanzwerbung für bestimmte Anlagen
 ausser Kraft. Sie kommt zur Anwendung, wenn sich die Werbung an eine Person
 richtet, bei welcher der Anbieter hinreichende Gründe für die Annahme hat, dass es
 sich bei ihr um eine zertifizierte vermögende Privatperson handelt. Die Ausnahmeregelung umfasst verschiedene bezeichnete Anlagen, einschliesslich:
+
+54
+
 a)
 
 Aktien oder Obligationen oder alternative Anleihen eines nicht börsennotierten Unternehmens; oder
-
-55
-
-0.672.936.74
-
-Doppelbesteuerung
 
 b)
 
@@ -2807,6 +2739,10 @@ Optionsscheine, Zertifikate für bestimmte Wertpapiere, Optionen, Termingeschäf
 c)
 
 Anteile an Kapitalanlagegesellschaften, die vorwiegend in Aktien oder Obligationen eines nicht börsennotierten Unternehmens investieren.
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
 
 Die Ausnahmeregelung kommt nur dann zur Anwendung, wenn gegenüber der
 Person ein Warnhinweis in Übereinstimmung mit Artikel 48 geäussert wird und die
@@ -2848,16 +2784,17 @@ Finanzwerbung ausschliesslich an solche Personen richtet.
 36. Ein finanzstarkes Unternehmen, eine finanzstarke nicht eingetragene Vereinigung oder ein finanzstarker Trust ist eine Person, welche die Bedingungen von
 Artikel 49(2)(a) bis (d) erfüllt, die mehrheitlich die Höhe der gehaltenen Vermögenswerte betreffen. Ausserdem legt diese Ausnahmeregelung fest, dass eine
 Finanzwerbung, die an Personen erbracht wurde oder gerichtet ist, welche unter
-56
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 Artikel 49(2)(a) bis (d) fallen, auch an alle anderen Personen erbracht oder gerichtet
 werden kann, an welche die Finanzwerbung rechtmässigerweise erbracht werden
 darf (Art. 49(2)(e)). Dies würde Personen wie etwa ausländische Empfänger (Art. 12
 – Communications to overseas recipients) und Anlagefachleute (Art. 19 – Investment professionals) mit einschliessen.
+
+55
+
+0.672.936.74
+
+Doppelbesteuerung
+
 Ein Schweizer Finanzinstitut kann jedes Unternehmen, jede Vereinigung und jeden
 Trust auf irgendeine Weise kontaktieren, wenn es hinreichende Gründe für die
 Annahme hat, dass der Empfänger ein finanzstarkes Unternehmen, eine finanzstarke
@@ -2890,8 +2827,7 @@ Ein Schweizer Finanzinstitut kann jede Person auf jegliche Weise kontaktieren,
 wenn der Empfänger ein zertifizierter erfahrener Investor mit einem aktuellen Zertifikat ist und die Mitteilung einen Hinweis:
 –
 
-darauf enthält, dass das Finanzinstitut von der Beschränkung der Finanzwerbung im Sinne von Section 21 ausgenommen ist, da sich die Werbung an
-einen zertifizierten erfahrenen Investor richtet;
+darauf enthält, dass das Finanzinstitut von der Beschränkung der Finanzwerbung im Sinne von Section 21 ausgenommen ist, da sich die Werbung an einen zertifizierten erfahrenen Investor richtet;
 
 –
 
@@ -2905,23 +2841,22 @@ fachkundige Beratung einholen sollten;
 
 –
 
-darauf enthält, dass die Mitteilung nicht von einer autorisierten Person
-genehmigt wurde;
+darauf enthält, dass die Mitteilung nicht von einer autorisierten Person genehmigt wurde;
 
 –
 
-auf die damit verbundenen Risiken eines Verlusts des gesamten Kapitals
-oder einer zusätzlichen Verbindlichkeit enthält;
-
-57
-
-0.672.936.74
-
-Doppelbesteuerung
+auf die damit verbundenen Risiken eines Verlusts des gesamten Kapitals oder einer zusätzlichen Verbindlichkeit enthält;
 
 und unter der Voraussetzung, dass die Mitteilung den Empfänger nicht dazu auffordert oder verleitet, mit der Person, die das Zertifikat für erfahrene Investoren unterzeichnet hat, eine Anlagetätigkeit einzugehen, und dass sich die Mitteilung ausschliesslich auf eine Beschreibung der Anlagen beschränkt, für die der Investor
 zertifiziert ist.
+
+56
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
 Art. 51
+
+0.672.936.74
 
 Vereinigungen von finanzstarken/erfahrenen Investoren
 (Associations of high net worth/sophisticated investors)
@@ -2947,8 +2882,7 @@ d)
 zertifizierten oder selbstdeklarierten erfahrenen Investoren.
 
 39. Die Finanzwerbung darf sich nicht auf eine Anlage beziehen, aufgrund derer
-einer Person zusätzliche Verbindlichkeiten entstehen können, die über ihre
-ursprüngliche Investition hinausgehen. Die Person, welche die Werbung weiterverbreitet, muss hinreichende Gründe für die Annahme haben, dass eine Vereinigung mehrheitlich aus zertifizierten vermögenden Privatpersonen, finanzstarken
+einer Person zusätzliche Verbindlichkeiten entstehen können, die über ihre ursprüngliche Investition hinausgehen. Die Person, welche die Werbung weiterverbreitet, muss hinreichende Gründe für die Annahme haben, dass eine Vereinigung mehrheitlich aus zertifizierten vermögenden Privatpersonen, finanzstarken
 Unternehmen, Vereinigungen oder Trusts oder zertifizierten oder selbstdeklarierten
 erfahrenen Investoren besteht.
 Ein Schweizer Finanzinstitut kann Nicht-Realtime- oder erwünschte RealtimeWerbung an Vereinigungen weiterverbreiten, wenn es aus hinreichenden Gründen
@@ -2980,20 +2914,18 @@ markets)
 40. Diese Ausnahmeregelung kommt für Unternehmen zur Anwendung, deren
 Wertpapiere auf einem relevanten Markt bereits zum Handel zugelassen sind. Solche
 Unternehmen müssen jedoch sicherstellen, dass sie die spezifischen Anforderungen
-58
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 gemäss Artikel 69(3) erfüllen. Sehr allgemein ausgedrückt erfüllt eine Finanzwerbung diese Anforderungen:
 a)
 
 wenn sie einzig deshalb als Finanzwerbung gilt, weil sie Anreize bezüglich
 bestimmter Anlagen enthält, die vom Unternehmen oder einem Konzernmitglied selbst ausgegeben wurden oder ausgegeben werden, oder wenn sie von
 solchen Anreizen begleitet wird; und
+57
 
+0.672.936.74
 b)
+
+Doppelbesteuerung
 
 wenn die Mitteilung, falls sie Angaben zu historischen Preisen oder Erträgen
 der Anlagen des Unternehmens enthält, von einer Erklärung begleitet ist,
@@ -3027,12 +2959,6 @@ und über neue Produkte und Anlagemöglichkeiten zu informieren;
 Versand allgemeiner Marketing-Unterlagen, Newsletters, Brand-Marketing
 und allgemeiner Informationen.
 
-59
-
-0.672.936.74
-
-Doppelbesteuerung
-
 Anhang
 Allgemeine Verbote und Anforderungen
 Das allgemeine Verbot
@@ -3044,6 +2970,12 @@ der FSA die Bewilligung dazu zu haben oder gemäss FSMA davon ausgenommen
 zu sein (The general prohibition).
 43. Die von der FSA im FSMA regulierten Tätigkeiten sind in der Regulated Activities Order aufgeführt. Dazu gehören beispielsweise: Annahme von Einlagen, Verwaltung von Anlagen und Anlagenhandel als Agent. Allgemein ausgedrückt ist eine
 regulierte Tätigkeit eine in der Regulated Activities Order aufgeführte Tätigkeit, die
+58
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
+
 geschäftlich im Zusammenhang mit einer oder mehreren in der Regulated Activities
 Order aufgeführten Anlagen ausgeübt wird.
 44. Gemäss Section 23 FSMA begeht eine Person eine strafbare Handlung, wenn
@@ -3068,13 +3000,6 @@ Die Beschränkung der Finanzwerbung
 eine Einladung oder einen Anreiz darstellt, sich an einer Anlagetätigkeit zu beteiligen. Section 21 FSMA legt fest, dass eine nicht autorisierte Person im Zuge ihrer
 Geschäftstätigkeit keine Einladung und keinen Anreiz für eine Beteiligung an einer
 Investitionstätigkeit kommunizieren darf, ausser wenn der Inhalt der entsprechenden
-
-60
-
-Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
-
-0.672.936.74
-
 Mitteilung im Sinne von Section 21 von einer autorisierten Person genehmigt wurde
 oder von der Beschränkung ausgenommen ist.
 48. Gemäss Section 25 FSMA begeht eine Person eine strafbare Handlung, wenn
@@ -3087,8 +3012,14 @@ die gebotene Sorgfaltspflicht erfüllt hat, um die strafbare Handlung zu vermeid
 gewisse Vereinbarungen möglicherweise nicht durchgesetzt werden können (siehe
 Section 30 – Enforceability of agreements resulting from unlawful communications).
 Dies gilt für Vereinbarungen, die eine Person als Kunde und in Folge einer Mitteilung eingegangen ist, die gegen Section 21 verstösst.
-50. Eine autorisierte Person verstösst nicht gegen Section 21, wenn sie eine
-Finanzwerbung weiterverbreitet. Bei der Weiterverbreitung oder Genehmigung einer
+
+59
+
+0.672.936.74
+
+Doppelbesteuerung
+
+50. Eine autorisierte Person verstösst nicht gegen Section 21, wenn sie eine Finanzwerbung weiterverbreitet. Bei der Weiterverbreitung oder Genehmigung einer
 Finanzwerbung ist eine autorisierte Person jedoch verpflichtet, sich an die Regelungen zur Finanzwerbung zu halten, welche die FSA in Section 145 FSMA erlassen
 hat.
 51. Die FPO umfasst weitreichende Ausnahmeregelungen; die wichtigsten sind in
@@ -3112,18 +3043,14 @@ anerkannte Anlageformen). Es gibt eine beschränkte Anzahl von Ausnahmen zu
 dieser allgemeinen Beschränkung.
 53. Ein Nicht-UK-Fonds, die nicht als OGAW-Fonds (UCITS-Fonds) anerkannt
 ist, kann einen Antrag zur Anerkennung als anerkannter Fonds im Sinne von Section 272 FSMA stellen, der gewährt wird, wenn er alle in dieser Section festgelegten
-Anforderungen erfüllt. Die FSA hat sechs Monate Zeit, um solche Anträge zu
-behandeln. Solche anerkannten Fonds können öffentlich beworben werden. Diese
+Anforderungen erfüllt. Die FSA hat sechs Monate Zeit, um solche Anträge zu behandeln. Solche anerkannten Fonds können öffentlich beworben werden. Diese
 Regelung wird im Rahmen der Umsetzung der Richtlinie zur Regulierung der Manager alternativer Investmentfonds (AIFM-Richtlinie) bis 2013 angepasst werden.
 54. Section 21 untersagt Werbung für nicht regulierte Kapitalanlagen durch nicht
 autorisierte Personen, ausser wenn die Werbung von einer autorisierten Person
 genehmigt oder von der Beschränkung befreit ist. Section 238 untersagt Werbung
 für nicht regulierte kollektive Kapitalanlagen durch autorisierte Personen, ausser:
-61
 
-0.672.936.74
-
-Doppelbesteuerung
+60
 
 a)
 
@@ -3132,15 +3059,16 @@ der FSMA 2000 (Promotion of CIS) (Exemptions) Order 2001, eine entsprechende Aus
 
 b)
 
-wenn die Finanzwerbung gewisse festgelegte Arten von Kapitalanlagen
-betrifft, die gemäss den Vorschriften der FSA in Section 238(5) von der
-Beschränkung für Finanzwerbung ausgenommen ist, falls sie sich nicht an
-Personen der allgemeinen Öffentlichkeit richtet;
+wenn die Finanzwerbung gewisse festgelegte Arten von Kapitalanlagen betrifft, die gemäss den Vorschriften der FSA in Section 238(5) von der Beschränkung für Finanzwerbung ausgenommen ist, falls sie sich nicht an Personen der allgemeinen Öffentlichkeit richtet;
 
 c)
 
 wenn es sich um eine einzelne Immobilienanlage handelt und ihre Bewerbung gemäss Bestimmungen des HM Treasury in Section 239 (Singe property schemes) ausgenommen ist. Bis zum heutigen Zeitpunkt hat das HM
 Treasury noch keine Bestimmungen zu Section 239 erlassen.
+
+Zusammenarbeit im Steuerbereich. Abk. mit dem Vereinigten Königreich
+
+0.672.936.74
 
 Ein Schweizer Finanzinstitut, das im UK nicht zugelassen ist, darf keine kollektiven
 Kapitalanlagen bewerben, ausser wenn dafür eine Ausnahmeregelung gemäss FPO
@@ -3166,4 +3094,10 @@ jedoch rechtmässig, wenn der geprüfte Prospekt der Öffentlichkeit zugänglich
 gemacht wurde, bevor das Angebot gemacht oder der Antrag gestellt wurde.
 58. In Bezug auf das Angebot von Wertpapieren gibt es ebenfalls Ausnahmebestimmungen.
 
+61
+
+0.672.936.74
+
 62
+
+Doppelbesteuerung

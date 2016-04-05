@@ -4,8 +4,8 @@ sr: "0.672.936.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/20"
 title: "Convenzione del 6 ottobre 2011 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord concernente la collaborazione in ambito fiscale (con all., dichiarazione e verbale)"
 lang: "it"
-version: "2013-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20130406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20130406-it-pdf-a.pdf"
+version: "2016-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/20/20160406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-20-20160406-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Protocollo di modifica del 20 marzo 20122
 Approvata dall’Assemblea federale il 15 giugno 20123
 Entrata in vigore mediante scambio di note il 1° gennaio 2013
 
-(Stato 6 aprile 2013)
+(Stato 6 aprile 2016)
 
 La Confederazione Svizzera
 e
@@ -41,8 +41,7 @@ hanno convenuto quanto segue:
 
 RU 2013 135; FF 2012 4343
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Il Prot. di mod. (v. FF 2012 4609) non è pubblicato nella RU, in cui figura solamente la
 versione consolidata della Conv. La versione non consolidata della Conv. è pubblicata nel
@@ -58,7 +57,7 @@ RS 0.672.936.712
 
 Doppia imposizione
 
-Parte 1
+Parte 1:
 In generale
 Art. 1
 
@@ -110,10 +109,8 @@ o il Regno Unito;
 
 b)
 
-il termine «Regno Unito» designa la Gran Bretagna e l’Irlanda del Nord
-come anche il territorio adiacente alle acque territoriali del Regno Unito che,
-in accordo con il diritto internazionale, è stato o potrà essere ulteriormente
-designato dalla legislazione del Regno Unito concernente la piattaforma continentale come un territorio sul quale il Regno Unito può esercitare diritti
+il termine «Regno Unito» designa la Gran Bretagna e l’Irlanda del Nord come anche il territorio adiacente alle acque territoriali del Regno Unito che, in
+accordo con il diritto internazionale, è stato o potrà essere ulteriormente designato dalla legislazione del Regno Unito concernente la piattaforma continentale come un territorio sul quale il Regno Unito può esercitare diritti so-
 
 RS 0.641.926.81
 
@@ -121,8 +118,8 @@ Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
 0.672.936.74
 
-sovrani per quanto concerne il fondo ed il sottosuolo marini, così come le
-loro risorse naturali;
+vrani per quanto concerne il fondo ed il sottosuolo marini, così come le loro
+risorse naturali;
 c)
 
 il termine «Svizzera» designa il territorio della Confederazione Svizzera in
@@ -139,16 +136,13 @@ o un’autorità da esso designata;
 e)
 
 l’espressione «agente pagatore svizzero» designa le banche secondo la legge
-dell’8 novembre 19346 sulle banche, i commercianti di valori mobiliari
-secondo la legge del 24 marzo 19957 sulle borse, nonché le persone fisiche e
+dell’8 novembre 19346 sulle banche, i commercianti di valori mobiliari secondo la legge del 24 marzo 19957 sulle borse, nonché le persone fisiche e
 giuridiche residenti o stabilite in Svizzera, le società di persone e le stabili
 organizzazioni di società estere che nel quadro della loro attività accettano,
-detengono, investono o trasferiscono regolarmente valori patrimoniali di terzi oppure pagano solo redditi o utili per conto di terzi o garantiscono tali
-pagamenti nel quadro della loro attività abituale.
+detengono, investono o trasferiscono regolarmente valori patrimoniali di terzi oppure pagano solo redditi o utili per conto di terzi o garantiscono tali pagamenti nel quadro della loro attività abituale.
 Nonostante quanto precede ai fini della Parte 3 della presente Convenzione,
 le persone che pagano i dividendi o gli interessi direttamente ai loro partecipanti o creditori non sono considerati agenti pagatori, purché la somma dei
-dividendi e degli interessi pagati annualmente non superi l’importo di 1
-milione di franchi svizzeri;
+dividendi e degli interessi pagati annualmente non superi l’importo di 1 milione di franchi svizzeri;
 
 f)
 
@@ -195,8 +189,7 @@ nel Regno Unito che:
 quale parte contraente di un agente pagatore svizzero è la titolare del conto o
 del deposito nonché la beneficiaria effettiva dei valori patrimoniali; oppure
 secondo le constatazioni effettuate da un agente pagatore svizzero sulla base
-dei vigenti obblighi di diligenza svizzeri e in considerazione di tutte le circostanze note, è considerata la beneficiaria effettiva dei valori patrimoniali
-detenuti da:
+dei vigenti obblighi di diligenza svizzeri e in considerazione di tutte le circostanze note, è considerata la beneficiaria effettiva dei valori patrimoniali detenuti da:
 – società di sede (in particolare persone giuridiche, società, istituti, fondazioni, trust, società fiduciarie e formazioni analoghe che non esercitano
 attività commerciali o di fabbricazione o altre attività gestite secondo
 criteri commerciali), oppure
@@ -235,14 +228,11 @@ e il suo Stato di domicilio o di giurisdizione all’agente pagatore svizzero.
 L’agente pagatore svizzero che dispone di informazioni secondo cui la persona fisica che percepisce un reddito o un utile secondo i paragrafi 1 e 2
 dell’articolo 19 o a favore della quale sono attribuiti simili redditi o utili potrebbe non essere la persona interessata si adopera in modo adeguato per determinare l’identità della persona interessata. Se non è in grado di identificare la persona interessata, l’agente pagatore svizzero considera la persona
 fisica in questione alla stregua di persona interessata.
-Qualora almeno una persona interessata partecipasse a una relazione collettiva o a un conto o a un deposito congiunto, i valori patrimoniali sono da
-attribuire alla persona interessata. Questa regola non vale se l’agente pagatore svizzero è in grado di identificare tutte le persone interessate. In questo
-caso l’agente pagatore svizzero ripartisce i valori patrimoniali in base al
-numero delle parti contraenti, salvo se l’agente pagatore svizzero dispone di
-informazioni e documenti che forniscono una chiave di ripartizione diversa.
-Qualora una persona interessata partecipasse a una società di persone, si
-applicano per analogia le normative del presente paragrafo concernente la
-relazione collettiva e il conto o il deposito congiunto;
+Qualora almeno una persona interessata partecipasse a una relazione collettiva o a un conto o a un deposito congiunto, i valori patrimoniali sono da attribuire alla persona interessata. Questa regola non vale se l’agente pagatore
+svizzero è in grado di identificare tutte le persone interessate. In questo caso
+l’agente pagatore svizzero ripartisce i valori patrimoniali in base al numero
+delle parti contraenti, salvo se l’agente pagatore svizzero dispone di informazioni e documenti che forniscono una chiave di ripartizione diversa. Qualora una persona interessata partecipasse a una società di persone, si applicano per analogia le normative del presente paragrafo concernente la relazione
+collettiva e il conto o il deposito congiunto;
 i)
 
 l’espressione «titolare del conto» o «titolare del deposito» designa la controparte di un agente pagatore svizzero in relazione con i valori patrimoniali di
@@ -295,8 +285,7 @@ nel quadro dei compiti della Commissioners for Her Majesty’s Revenue
 and Customs secondo il Commissioners for Revenue and Customs Act
 2005, nonché in relazione a reati di riciclaggio di denaro connessi a
 questi compiti secondo la Parte 7 del Proceeds of Crime Act 2002, o
-(ii) le inchieste amministrative, che si basano su competenze legali, effettuate per garantire la correttezza degli obblighi fiscali della persona
-interessata nel Regno Unito, o
+(ii) le inchieste amministrative, che si basano su competenze legali, effettuate per garantire la correttezza degli obblighi fiscali della persona interessata nel Regno Unito, o
 (iii) le inchieste coordinate e gestite sottoforma di progetto delle autorità
 competenti del Regno Unito riguardo un gruppo identificato di contribuenti e che si basano su informazioni specifiche di terzi;
 
@@ -410,7 +399,7 @@ paragrafo 3 dell’articolo 22.
 Se la persona interessata non sceglie alcuna delle possibilità di cui sopra, è applicabile la lettera b, come se la persona interessata avesse autorizzato per scritto l’agente
 pagatore svizzero a trasmettere le informazioni.
 
-Parte 2
+Parte 2:
 Regolarizzazione del passato
 Art. 5
 
@@ -445,13 +434,11 @@ fonte non si trova nel Regno Unito e ritornati («remitted») nel Regno Unito
 nonché tutti gli importi di fonti imponibili britanniche sui quali non è stata
 pagata la totalità dell’imposta dovuta nel Regno Unito (di seguito: «base di
 calcolo dell’imposta tralasciata») e autorizzare l’agente pagatore svizzero a
-effettuare un pagamento unico secondo il paragrafo 3 dell’articolo 9 (di
-seguito: «metodo di autodichiarazione»);
+effettuare un pagamento unico secondo il paragrafo 3 dell’articolo 9 (di seguito: «metodo di autodichiarazione»);
 
 d)
 
-confermare all’agente pagatore svizzero che non sceglie alcuna delle possibilità di cui alle lettere a–c del presente paragrafo (di seguito: «metodo di
-rinuncia»).
+confermare all’agente pagatore svizzero che non sceglie alcuna delle possibilità di cui alle lettere a–c del presente paragrafo (di seguito: «metodo di rinuncia»).
 
 Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
@@ -461,8 +448,8 @@ Collaborazione in ambito fiscale. Conv. con il Regno Unito
 delle possibilità di cui ai paragrafi 1 e 2, l’agente pagatore svizzero preleva il pagamento unico secondo il paragrafo 2 dell’articolo 9.
 Art. 6
 
-Informazione della persona interessata da parte dell’agente
-pagatore svizzero
+Informazione della persona interessata da parte dell’agente pagatore
+svizzero
 
 1. Entro due mesi dall’entrata in vigore della presente Convenzione gli agenti pagatori svizzeri informano i titolari di conti o depositi presso cui la persona interessata è
 stata identificata del contenuto della presente Convenzione come pure dei diritti e
@@ -497,16 +484,14 @@ pagatore svizzero il giorno di riferimento 2; e
 
 b)
 
-se la relazione commerciale con questo agente pagatore svizzero esiste
-ancora il giorno di riferimento 3.
+se la relazione commerciale con questo agente pagatore svizzero esiste ancora il giorno di riferimento 3.
 
 2. Se i valori patrimoniali menzionati nella comunicazione di cui al paragrafo 1
 erano contabilizzati presso un agente pagatore svizzero il giorno di riferimento 2 e la
 relazione commerciale tra la persona interessata e l’agente pagatore svizzero non
 esiste più il giorno di riferimento 3, il nuovo agente pagatore svizzero adotta le
 misure menzionate nella presente Parte. I precedenti agenti pagatori svizzeri sono
-tenuti a cooperare su domanda del nuovo agente pagatore. Al più tardi entro il
-giorno di riferimento 4 la persona interessata deve:
+tenuti a cooperare su domanda del nuovo agente pagatore. Al più tardi entro il giorno di riferimento 4 la persona interessata deve:
 9
 
 0.672.936.74
@@ -558,12 +543,12 @@ fino a un massimo del 41 per cento. L’aliquota minima ammonta al 21 per cento.
 10
 
 Il testo di questo par. risulta dall’applicazione dall’Acc. amichevole del 18 apr. 2012 che
-attua l’art. XVIII del Prot.o (v. FF 2012 4609) firmato il 20 mar. 2012 che modifica Conv.
+attua l’art. XVIII del Prot.o (v. FF 2012 4609) firmato il 20 mar. 2012 che mod. la Conv.
 firmata a Londra il 6 ott. 2011 tra la Confederazione Svizzera e il Regno Unito della Gran
 Bretagna e dell’Irlanda del Nord concernente la collaborazione in ambito fiscale. Detto
-Acc. amichevole è pubblicato in allegato al messaggio del 18 apr. 2012 relativo
-all’approvazione della Conv. con la Germania concernente la collaborazione in ambito di
-fiscalità e di mercati finanziari e della Conv. con il Regno Unito concernente la collaborazione in ambito fiscale nonché alla LF sull’imposizione alla fonte in ambito internazionale (v. FF 2012 4675).
+Acc. amichevole è pubblicato in all. al M del 18 apr. 2012 relativo all’approvazione della
+Conv. con la Germania concernente la collaborazione in ambito di fiscalità e di mercati
+finanziari e della Conv. con il Regno Unito concernente la collaborazione in ambito fiscale nonché alla LF sull’imposizione alla fonte in ambito internazionale (v. FF 2012 4675).
 
 Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
@@ -638,9 +623,7 @@ c)
 se non esiste periodo fiscale, i debiti fiscali sorti prima dell’entrata in vigore
 della presente Convenzione.
 
-12. L’importo regolarizzato sul conto o sul deposito secondo il paragrafo 7 al
-momento dell’entrata in vigore della presente Convenzione ammonta a Cd, come
-definito nell’allegato I:
+12. L’importo regolarizzato sul conto o sul deposito secondo il paragrafo 7 al momento dell’entrata in vigore della presente Convenzione ammonta a Cd, come definito nell’allegato I:
 a)
 
 se C10 è minore di C8, Cd corrisponde all’importo C8;
@@ -651,21 +634,15 @@ se C10 è uguale o maggiore a C8 e uguale o minore a 1,2 * C8, Cd corrisponde al
 
 c)
 
-se C10 è maggiore di 1,2 * C8, Cd corrisponde al maggiore dei seguenti
-importi:
+se C10 è maggiore di 1,2 * C8, Cd corrisponde al maggiore dei seguenti importi:
 – 1.2 * C8; o
 – C8, più la somma:
 (i) dei valori patrimoniali in entrata tra il giorno di riferimento 2 e
 l’entrata in vigore della presente Convenzione che compensano i
-valori patrimoniali in uscita tra il giorno di riferimento 1 e il
-giorno di riferimento 2, e
+valori patrimoniali in uscita tra il giorno di riferimento 1 e il giorno di riferimento 2, e
 (ii) degli aumenti di valore tra il giorno di riferimento 2 e l’entrata in
-vigore della presente Convenzione dei valori patrimoniali a disposizione il giorno di riferimento 2 (sono considerati aumenti di
-valore i redditi secondo il paragrafo 1 dell’articolo 19 e gli utili
-derivanti da operazioni di cambio non realizzati),
-purché la persona interessata dell’agente pagatore svizzero metta a
-disposizione, entro il giorno di riferimento 3, tutta la documentazione
-necessaria per calcolare gli eventi secondo (i) e (ii).
+vigore della presente Convenzione dei valori patrimoniali a disposizione il giorno di riferimento 2 (sono considerati aumenti di valore i redditi secondo il paragrafo 1 dell’articolo 19 e gli utili derivanti da operazioni di cambio non realizzati),
+purché la persona interessata dell’agente pagatore svizzero metta a disposizione, entro il giorno di riferimento 3, tutta la documentazione necessaria per calcolare gli eventi secondo (i) e (ii).
 
 Tuttavia, nella misura in cui i capitali provengono direttamente o indirettamente dal
 Regno Unito e sono defluiti dal Regno Unito tra la data della firma e l’entrata in
@@ -683,9 +660,8 @@ Collaborazione in ambito fiscale. Conv. con il Regno Unito
 a)
 
 se, al giorno di riferimento 3, la situazione fiscale della persona interessata
-che detiene i valori patrimoniali è oggetto di un’indagine, a meno che la persona interessata ha autorizzato previamente un agente pagatore svizzero a
-effettuare un pagamento unico in relazione con i valori patrimoniali secondo
-il presente articolo;
+che detiene i valori patrimoniali è oggetto di un’indagine, a meno che la persona interessata ha autorizzato previamente un agente pagatore svizzero a effettuare un pagamento unico in relazione con i valori patrimoniali secondo il
+presente articolo;
 
 b)
 
@@ -696,16 +672,13 @@ conclusa prima del giorno di riferimento 3, e:
 se si tratta di un’inchiesta penale sfociata in una condanna per un reato
 punibile nel Regno Unito con almeno due anni di detenzione, o
 
-(ii) se si tratta di un’inchiesta amministrativa conclusa dopo il giorno di
-riferimento 1 che:
+(ii) se si tratta di un’inchiesta amministrativa conclusa dopo il giorno di riferimento 1 che:
 – i Commissioners for Her Majesty’s Revenue and Customs hanno
 deciso che le direttive emesse a suo tempo dall’autorità competente britannica contemplavano l’allestimento di un Certificate of
 Full Disclosure o di un Statement of Assets and Liabilities, o che
 poteva essere sancita una pena amministrativa secondo il Customs
 and Excise Management Act 1979, o
-– l’inchiesta è stata effettuata allo scopo di stabilire se la persona
-interessata è tassata correttamente nel Regno Unito per quanto
-concerne i suoi valori patrimoniali o gli interessi in Svizzera,
+– l’inchiesta è stata effettuata allo scopo di stabilire se la persona interessata è tassata correttamente nel Regno Unito per quanto concerne i suoi valori patrimoniali o gli interessi in Svizzera,
 e se la persona interessata non ha dichiarato i valori patrimoniali in
 Svizzera prima o durante le indagini.
 Se durante l’indagine la persona interessata ha dichiarato tutti i valori patrimoniali che detiene, la presente lettera non è applicabile ai pagamenti d’imposta secondo la Parte 3;
@@ -725,9 +698,8 @@ reato diverso dal mancato rispetto della legislazione fiscale del Regno Unito;
 e)
 
 se gli averi patrimoniali provengono (direttamente o indirettamente) da reati
-e da frodi sistematiche contro l’ordinamento fiscale e delle indennità del
-Regno Unito, in particolare nei casi in cui le autorità del Regno Unito
-pagano persone non autorizzate.
+e da frodi sistematiche contro l’ordinamento fiscale e delle indennità del Regno Unito, in particolare nei casi in cui le autorità del Regno Unito pagano
+persone non autorizzate.
 
 Nei casi di cui sopra l’autorità competente britannica considera il pagamento unico
 come un acconto per le imposte del Regno Unito o per altri debiti fiscali (in particolare gli interessi, le multe e le penalità) che la persona interessata ha nei confronti
@@ -787,8 +759,8 @@ trasmesse, la competente autorità del Regno Unito può richiedere precisazioni 
 informazioni supplementari alla competente autorità svizzera.
 Art. 11
 
-Metodo di rinuncia per persone fisiche non domiciliate
-nel Regno Unito
+Metodo di rinuncia per persone fisiche non domiciliate nel Regno
+Unito
 
 1. I paragrafi 7 e 9 dell’articolo 9 non sono applicabili se una persona interessata
 non domiciliata nel Regno Unito ha scelto il metodo di rinuncia.
@@ -928,41 +900,36 @@ momento della firma della presente Convenzione e il giorno di riferimento 3. La
 comunicazione menziona inoltre il numero di persone interessate per Stato o Territorio. Gli Stati contraenti non pubblicano le informazioni raccolte e comunicate in
 virtù del presente articolo.
 
-Parte 3
-Riscossione da parte degli agenti pagatori svizzeri di un’imposta
-alla fonte
+Parte 3:
+Riscossione da parte degli agenti pagatori svizzeri di un’imposta alla
+fonte
 Art. 19
 
-Riscossione da parte degli agenti pagatori svizzera di un’imposta
-alla fonte con effetto liberatorio
+Riscossione da parte degli agenti pagatori svizzera di un’imposta alla
+fonte con effetto liberatorio
 
-1.10 Fatte salve le disposizioni dell’articolo 21, gli agenti pagatori svizzeri riscuotono un’imposta alla fonte con effetto liberatorio (di seguito «imposta alla fonte») su
+1. Fatte salve le disposizioni dell’articolo 21, gli agenti pagatori svizzeri riscuotono
+un’imposta alla fonte con effetto liberatorio (di seguito «imposta alla fonte») su
 redditi e utili da valori patrimoniali, alle aliquote seguenti:
 a)
-
-10
 
 redditi derivanti da pagamenti di interessi secondo l’articolo 25, per quanto
 non sono oggetto di ritenuta d’imposta o di divulgazione volontaria conformemente all’Accordo sulla fiscalità del risparmio: 43 per cento;
 
-Nuovo testo giusta il Prot. del 6 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1033).
-
 17
 
 0.672.936.74
-b)
 
-redditi su dividendi secondo l’articolo 26: 35 per cento;
+Doppia imposizione
 
+b)10 redditi su dividendi secondo l’articolo 26: 35,6 per cento;
 c)
 
 altri redditi secondo l’articolo 27: 43 per cento;
 
 d)
 
-utili da alienazione secondo l’articolo 28: 27 per cento.
-
-Doppia imposizione
+utili da alienazione secondo l’articolo 28: 27 per cento.11
 
 2. Una persona non domiciliata nel Regno Unito è assoggettata all’imposta su
 redditi e utili di cui al paragrafo 1 solo se:
@@ -979,7 +946,7 @@ che la persona interessata a dichiarato all’agente pagatore svizzero sono cons
 
 Il paragrafo 5 si applica esclusivamente a trasferimenti e pagamenti di cui alla lettera
 b, considerati come un ritorno («remittance») secondo il diritto del Regno Unito.
-3.11 Se la persona interessata ha trasmesso la sua dichiarazione d’intenti conformemente al paragrafo 4 dell’articolo 4, ma il suo statuto di persona non domiciliata nel
+3. Se la persona interessata ha trasmesso la sua dichiarazione d’intenti conformemente al paragrafo 4 dell’articolo 4, ma il suo statuto di persona non domiciliata nel
 Regno Unito non è stato attestato alla data menzionata nella disposizione di cui
 sopra, l’agente pagatore svizzero considera la persona interessata come domiciliata
 nel Regno Unito e, dall’inizio dell’anno fiscale interessato, effettua una riscossione
@@ -990,17 +957,14 @@ a)
 redditi derivanti da pagamenti di interessi secondo l’articolo 25, per quanto
 non sono oggetto di ritenuta d’imposta o di divulgazione volontaria conformemente all’Accordo sulla fiscalità del risparmio: 45 per cento;
 
-b)
-
-redditi su dividendi secondo l’articolo 26: 37,5 per cento;
-
+b)12 redditi su dividendi secondo l’articolo 26: 38,1 per cento;
 c)
 
 altri redditi secondo l’articolo 27: 45 per cento;
 
 d)
 
-utili da alienazione secondo l’articolo 28: 28 per cento.
+utili da alienazione secondo l’articolo 28: 28 per cento.13
 
 4. La persona interessata è la parte contribuente. Redditi e utili realizzati su valori
 patrimoniali detenuti da agenti pagatori svizzeri a favore della persona interessata in
@@ -1010,12 +974,17 @@ interessata.
 articolo, le imposte del Regno Unito della persona interessata si estinguono compresi gli interessi, le multe e le penalità considerati per i redditi e gli utili di cui al
 paragrafo 1 e 2. Gli altri debiti fiscali della persona interessata nei confronti del
 Regno Unito, compresi gli obblighi fiscali relativi a redditi o utili, non sono contemplati in questo paragrafo.
-
+10
 11
+12
+13
 
 18
 
-Nuovo testo giusta il Prot. del 6 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1033).
+Nuovo testo giusta la mod. entrata in vigore con effetto dal 6 apr. 2016 (RU 2016 1071).
+Nuovo testo giusta la mod. entrata in vigore con effetto dal 6 apr. 2013 (RU 2013 1033).
+Nuovo testo giusta la mod. entrata in vigore con effetto dal 6 apr. 2016 (RU 2016 1071).
+Nuovo testo giusta la mod. entrata in vigore con effetto dal 6 apr. 2013 (RU 2013 1033).
 
 Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
@@ -1216,15 +1185,12 @@ Doppia imposizione
 
 c)
 
-se il valore venale è sconosciuto, i costi di acquisizione sono considerati
-nulli;
+se il valore venale è sconosciuto, i costi di acquisizione sono considerati nulli;
 
 d)
 
-se la persona interessata trasferisce valori patrimoniali su un conto o un
-deposito di terzi, l’operazione è considerata un’alienazione. In questo caso il
-ricavo dell’alienazione è considerato come il valore venale del valore patrimoniale. Non sono considerati alienazioni i trasferimenti tra coniugi o
-partner in unione domestica registrata.
+se la persona interessata trasferisce valori patrimoniali su un conto o un deposito di terzi, l’operazione è considerata un’alienazione. In questo caso il
+ricavo dell’alienazione è considerato come il valore venale del valore patrimoniale. Non sono considerati alienazioni i trasferimenti tra coniugi o partner in unione domestica registrata.
 
 6. Le perdite da alienazioni di valori patrimoniali depositati in Svizzera possono
 essere compensati in Svizzera con ulteriori utili da alienazione realizzati presso lo
@@ -1244,10 +1210,12 @@ Definizione dei redditi derivanti da pagamenti di interessi
 
 a)
 
-gli interessi pagati o accreditati su un conto relativi a crediti di qualsiasi
-natura, garantiti o no da ipoteca e portanti o no una clausola di partecipazione agli utili del debitore, in particolare i redditi dei titoli del debito pubblico e delle obbligazioni di prestito, ivi compresi i premi e gli utili connessi
-a tali titoli od obbligazioni, ma esclusi gli interessi sui prestiti tra persone
-fisiche che non agiscono nel quadro delle loro attività professionali. Le penalità di mora non costituiscono redditi derivanti da pagamenti di interessi;
+gli interessi pagati o accreditati su un conto relativi a crediti di qualsiasi natura, garantiti o no da ipoteca e portanti o no una clausola di partecipazione
+agli utili del debitore, in particolare i redditi dei titoli del debito pubblico e
+delle obbligazioni di prestito, ivi compresi i premi e gli utili connessi a tali
+titoli od obbligazioni, ma esclusi gli interessi sui prestiti tra persone fisiche
+che non agiscono nel quadro delle loro attività professionali. Le penalità di
+mora non costituiscono redditi derivanti da pagamenti di interessi;
 
 b)
 
@@ -1257,9 +1225,7 @@ crediti di cui alla lettera a;
 c)
 
 i redditi derivanti da pagamenti di interessi provenienti direttamente o tramite un’entità di cui al paragrafo 2 dell’articolo 4 della direttiva 2003/48/CE
-del Consiglio del 3 giugno 2003, in materia di tassazioni dei redditi da
-risparmio sotto forma di pagamento di interessi (di seguito «la direttiva»),
-distribuiti o capitalizzati da:
+del Consiglio del 3 giugno 2003, in materia di tassazioni dei redditi da risparmio sotto forma di pagamento di interessi (di seguito «la direttiva»), distribuiti o capitalizzati da:
 (i) organismi di investimento collettivo domiciliati in uno Stato membro
 dell’Unione Europea,
 (ii) entità domiciliate in uno Stato membro dell’Unione Europea che esercitano l’opzione di cui al paragrafo 3 dell’articolo 4 della direttiva e ne
@@ -1299,8 +1265,7 @@ Territorio in cui la società distributrice è residente;
 
 b)
 
-i redditi su dividendi derivanti direttamente o tramite un’entità di cui al
-paragrafo 2 dell’articolo 4 della direttiva, distribuiti o capitalizzati da:
+i redditi su dividendi derivanti direttamente o tramite un’entità di cui al paragrafo 2 dell’articolo 4 della direttiva, distribuiti o capitalizzati da:
 (i) organismi di investimento collettivo domiciliati in uno Stato membro
 dell’Unione Europea,
 (ii) entità domiciliate in uno Stato membro dell’Unione Europea che esercitano l’opzione di cui al paragrafo 3 dell’articolo 4 della direttiva e ne
@@ -1412,9 +1377,9 @@ della realizzazione dell’utile e la trasferiscono entro due mesi dalla fine de
 civile all’autorità competente svizzera. Congiuntamente al trasferimento, gli agenti
 pagatori svizzeri comunicano all’autorità competente svizzera la ripartizione, conformemente alla presente Parte, degli importi fiscali riscossi nelle diverse categorie
 di ricavi e utili da capitale.
-2. L’agente pagatore svizzero calcola l’imposta in lire sterline la riscuote e la trasferisce all’autorità competente svizzera. Qualora il conto o il deposito non fosse
-gestito in tale valuta, l’agente pagatore svizzero procede alla conversione al corso
-fisso del giorno pubblicato da SIX Telekurs SA per i giorni di riferimento determinanti per il calcolo.
+2. L’agente pagatore svizzero calcola l’imposta in lire sterline la riscuote e la trasferisce all’autorità competente svizzera. Qualora il conto o il deposito non fosse gestito in tale valuta, l’agente pagatore svizzero procede alla conversione al corso fisso
+del giorno pubblicato da SIX Telekurs SA per i giorni di riferimento determinanti
+per il calcolo.
 3. L’autorità competente svizzera trasferisce l’imposta all’autorità competente britannica in un solo pagamento in lire sterline entro tre mesi dalla fine dell’anno
 fiscale.
 4. In caso di comunicazione volontaria ai sensi dell’articolo 22, l’agente pagatore
@@ -1466,8 +1431,7 @@ interessata, autorizzare per iscritto l’agente pagatore svizzero a trasmettere
 il termine o se viene a conoscenza a posteriori del decesso della persona interessata,
 l’agente pagatore svizzero riscuote un importo corrispondente al 40 per cento dei
 valori patrimoniali esistenti alla data del decesso della persona interessata. L’agente
-pagatore svizzero trasferisce senza indugio l’imposta prelevata all’autorità competente svizzera. Il paragrafo 2 dell’articolo 29 si applica all’importo prelevato
-secondo il presente paragrafo.
+pagatore svizzero trasferisce senza indugio l’imposta prelevata all’autorità competente svizzera. Il paragrafo 2 dell’articolo 29 si applica all’importo prelevato secondo il presente paragrafo.
 3. Se la persona autorizzata fornisce all’agente pagatore svizzero un’autorizzazione
 scritta, quest’ultimo trasmette senza indugio le seguenti informazioni all’autorità
 competente svizzera:
@@ -1611,10 +1575,9 @@ le richieste che permettono unicamente l’identificazione di conti e di deposit
 
 b)
 
-se, tenuto conto della lettera a, più dei due terzi delle richieste complessivamente presentate permettono l’identificazione diretta o indiretta di debiti
-fiscali nei confronti del Regno Unito di almeno 10 000 lire sterline, il
-numero massimo di richieste ammesso aumenta del 15 per cento per l’anno
-civile in corso;
+se, tenuto conto della lettera a, più dei due terzi delle richieste complessivamente presentate permettono l’identificazione diretta o indiretta di debiti fiscali nei confronti del Regno Unito di almeno 10 000 lire sterline, il numero
+massimo di richieste ammesso aumenta del 15 per cento per l’anno civile in
+corso;
 
 c)
 
@@ -1653,7 +1616,7 @@ restituisce all’autorità competente svizzera l’importo pagato in eccesso.
 4. Il paragrafo 3 è applicato soltanto se nel singolo caso concreto esistono prove
 inequivocabili e dirette.
 
-Parte 4
+Parte 4:
 Disposizioni finali
 Art. 35
 
@@ -1672,8 +1635,8 @@ misure di reciprocità. Queste misure comprendono lo scambio di informazioni di
 natura simile a quello che il Regno Unito applica nei confronti di altri Stati o Territori. Gli Stati contraenti disciplinano le modalità d’attuazione in un accordo.
 Art. 37
 
-Impiego e divulgazione delle informazioni ricevute
-secondo la presente Convenzione
+Impiego e divulgazione delle informazioni ricevute secondo la
+presente Convenzione
 
 1. Fatti salvi i capoversi 2 e 3, tutte le informazioni ottenute da uno Stato contraente
 nel quadro dell’applicazione della presente Convenzione devono essere trattate in
@@ -1685,8 +1648,7 @@ nell’ambito di un procedimento giudiziario pubblico o di una decisione giudizi
 consentito dal diritto dei due Stati contraenti e l’autorità competente dello Stato
 contraente che ha trasmesso le informazioni vi ha acconsentito.
 3. I paragrafi 1 e 2 non si applicano a informazioni ottenute dall’autorità competente
-britannica in seguito a una comunicazione volontaria della persona interessata
-secondo gli articoli 10 e 22 o della persona autorizzata secondo il paragrafo 3
+britannica in seguito a una comunicazione volontaria della persona interessata secondo gli articoli 10 e 22 o della persona autorizzata secondo il paragrafo 3
 dell’articolo 32.
 Art. 38
 
@@ -1793,8 +1755,7 @@ d’imposta, il Regno Unito può denunciare la presente Convenzione secondo il p
 5. In caso di denuncia della presente Convenzione:
 a)
 
-le pretese della persona interessata secondo l’articolo 23 e delle persone
-autorizzate secondo il paragrafo 7 dell’articolo 32 restano impregiudicate;
+le pretese della persona interessata secondo l’articolo 23 e delle persone autorizzate secondo il paragrafo 7 dell’articolo 32 restano impregiudicate;
 
 b)
 
@@ -1815,13 +1776,11 @@ ciascun testo facente egualmente fede.
 
 Per la
 Confederazione Svizzera
+Eveline Widmer-Schlumpf
 
 Per il
 Regno Unito di Gran Bretagna e
 dell’Irlanda del Nord
-
-Eveline Widmer-Schlumpf
-
 David Cameron
 
 33
@@ -1830,10 +1789,10 @@ David Cameron
 
 Doppia imposizione
 
-Allegato I12
+Allegato I14
 
-Calcolo dell’importo del pagamento unico secondo
-il paragrafo 2 dell’articolo 9
+Calcolo dell’importo del pagamento unico secondo il paragrafo 2
+dell’articolo 9
  2 
 2  C 9 '  C 10 '    
 n
@@ -1886,16 +1845,7 @@ se C 8  C10  1.2  C 8
 8
 max 
  se C10  1.2  C 8
-C
-aumenti
-di
-valore
-recuperi
-
-
-
- 8 
-
+C 8   aumenti di valore   recuperi 
 i 9
 i 1
 
@@ -1909,17 +1859,17 @@ se C  n  C  0 , questa grandezza è considerata uguale a zero.
 d
 8
 
-12
+14
 
 34
 
 Il testo di questo all. risulta dall’applicazione dall’Acc. amichevole del 18 apr. 2012 che
-attua l’art. XVIII del Prot. (v. FF 2012 4609) firmato il 20 mar. 2012 che modifica Conv.
+attua l’art. XVIII del Prot. (v. FF 2012 4609) firmato il 20 mar. 2012 che mod. la Conv.
 firmata a Londra il 6 ott. 2011 tra la Confederazione Svizzera e il Regno Unito della Gran
 Bretagna e dell’Irlanda del Nord concernente la collaborazione in ambito fiscale. Detto
-Acc. amichevole è pubblicato in allegato al messaggio del 18 apr. 2012 relativo
-all’approvazione della Conv. con la Germania concernente la collaborazione in ambito di
-fiscalità e di mercati finanziari e della Conv. con il Regno Unito concernente la collaborazione in ambito fiscale nonché alla LF sull’imposizione alla fonte in ambito internazionale (v. FF 2012 4675).
+Acc. amichevole è pubblicato in all. al M del 18 apr. 2012 relativo all’approvazione della
+Conv. con la Germania concernente la collaborazione in ambito di fiscalità e di mercati
+finanziari e della Conv. con il Regno Unito concernente la collaborazione in ambito fiscale nonché alla LF sull’imposizione alla fonte in ambito internazionale (v. FF 2012 4675).
 
 Collaborazione in ambito fiscale. Conv. con il Regno Unito
 
@@ -1935,8 +1885,6 @@ se 5 mio.≤ Cd < 6 mio.,
 se 6 mio.≤ Cd < 7 mio.,
 se 7 mio.≤ Cd,
 
-Dunque P ' = of ' Cd.
-
 allora of ' = 0,35
 allora of ' = 0,36
 allora of ' = 0,37
@@ -1945,6 +1893,7 @@ allora of ' = 0,39
 allora of ' = 0,40
 allora of ' = 0,41
 
+Dunque P ' = of '· Cd.
 Il paragrafo 6 dell’articolo 9 stabilisce che il pagamento unico è calcolato in lire
 sterline. Tutti gli importi del presente allegato sono in lire sterline.
 P
@@ -1970,11 +1919,9 @@ Aliquota (34 %)
 Onere fiscale
 Onere fiscale maggiorato
 Capitale determinante
-Numero di anni della relazione bancaria prima del 31.12.2010,
-0≤n≤8
-Capitale alla fine dell’anno in cui è stata aperta la relazione
-bancaria. Per le relazioni bancarie aperte prima del 01.01.2003 è
-determinante il capitale al 31.12.2002.
+Numero di anni della relazione bancaria prima del 31.12.2010, 0 ≤
+n≤8
+Capitale alla fine dell’anno in cui è stata aperta la relazione bancaria. Per le relazioni bancarie aperte prima del 01.01.2003 è determinante il capitale al 31.12.2002.
 Anno i, 1 ≤ i ≤ 10, dove l’anno 1 inizia il 01.01.2003
 Capitale alla fine dell’anno i
 Capitale alla fine dell’ottavo anno (31.12.2010)
@@ -1992,7 +1939,7 @@ degli anni da 1 a 8
 
 Doppia imposizione
 
-Dichiarazione congiunta relativa al pagamento liberatorio13
+Dichiarazione congiunta relativa al pagamento liberatorio15
 Conformemente alla politica Svizzera volta a non attirare capitali non dichiarati e al
 desiderio del Regno Unito di accordare un effetto liberatorio ai residenti del Regno
 Unito cui è stata riscossa una ritenuta d’imposta secondo l’Accordo sulla fiscalità
@@ -2013,11 +1960,11 @@ dell’aliquota d’imposta applicabile ai redditi derivanti da pagamenti di int
 secondo la Convenzione tra la Confederazione Svizzera e il Regno Unito della Gran
 Bretagna e dell’Irlanda del Nord concernente la collaborazione in ambito fiscale.
 
-13
+15
 
 36
 
-Nuovo testo giusta il Prot. del 6 apr. 2013, in vigore dal 6 apr. 2013 (RU 2013 1033).
+Nuovo testo giusta la mod. entrata in vigore con effetto dal 6 apr. 2013 (RU 2013 1033).
 
 0.672.936.74
 
@@ -2051,13 +1998,11 @@ società svizzere nel Regno Unito, con relativa nota.
 
 Per la
 Confederazione Svizzera
+Eveline Widmer-Schlumpf
 
 Per il
 Regno Unito di Gran Bretagna
 e dell’Irlanda del Nord
-
-Eveline Widmer-Schlumpf
-
 David Cameron
 
 37
@@ -2119,8 +2064,8 @@ stesso significato che è stato loro attribuito nella Convenzione.
 
 6 ottobre 2011
 Dave Hartnett CB, Permanent Secretary for Tax
-In nome e per conto dei Commissioners for Her Majesty’s Revenue and Customs
-del Regno Unito della Gran Bretagna e dell’Irlanda del Nord
+In nome e per conto dei Commissioners for Her Majesty’s Revenue and Customs del
+Regno Unito della Gran Bretagna e dell’Irlanda del Nord
 39
 
 0.672.936.74
@@ -2141,13 +2086,20 @@ finanziari transfrontalieri da parte di società svizzere nel Regno Unito fornir
 istituzioni finanziarie svizzere direttive adeguate per offrire tali servizi finanziari.
 Firmato il 6 ottobre 2011 in duplice esemplare nelle lingue francese e inglese.
 
-In nome e per conto del Dipartimento federale delle finanze,
-autorità competente per la Confederazione Svizzera nell’ambito della Convenzione
+In nome e per conto del
+Dipartimento federale delle finanze,
+autorità competente per la
+Confederazione Svizzera nell’ambito
+della Convenzione
+
+In nome e per conto dei Commissioners
+for Her Majesty’s Revenue and Customs,
+autorità competente per il Regno Unito
+della Gran Bretagna e dell’Irlanda del
+Nord nell’ambito della Convenzione
+
 Michael Ambühl
 
-In nome e per conto dei Commissioners for Her Majesty’s Revenue and Customs,
-autorità competente per il Regno Unito della Gran Bretagna e dell’Irlanda del Nord
-nell’ambito della Convenzione
 Dave Hartnett
 
 40
@@ -2166,12 +2118,6 @@ Parte B: Overseas Persons’ Exclusion: (Esclusione delle persone straniere): at
 che possono essere svolte dagli istituti finanziari svizzeri senza autorizzazione
 Parte C: Contatto di potenziali clienti e assistenza di quelli esistenti: regolamentazioni d’eccezione rilevanti nel Financial Promotion Order (FPO)
 Allegato: Divieti e requisiti generali
-
-41
-
-0.672.936.74
-
-Doppia imposizione
 
 Introduzione
 1. Il presente memorandum è stato redatto dal Ministero dell’economia e delle
@@ -2202,6 +2148,12 @@ dalla legislazione dell’UE.
 consumatori congiuntamente a una società autorizzata o attraverso la medesima (cfr.
 parti A–C seguenti) oppure costituendo a loro volta una società autorizzata dalla
 FSA. La procedura di autorizzazione in genere non richiede più di sei mesi.
+41
+
+0.672.936.74
+
+Doppia imposizione
+
 Un istituto finanziario svizzero può esercitare determinate attività nel Regno Unito
 senza essere autorizzato dalla FSA, se propone certi servizi prescritti in collaborazione con o per il tramite di una società autorizzata del Regno Unito.
 5. Le tre parti seguenti sono concepite come guida per consentire alle società svizzere di individuare eventuali opportunità commerciali. L’allegato specifica i divieti
@@ -2215,13 +2167,7 @@ del presente memorandum, le autorità del Regno Unito discuteranno le eventuali
 modifiche necessarie.
 5 agosto 2011
 
-42
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
-Parte A
+Parte A:
 Apertura di un conto e raccolta di depositi
 7. Un deposito consiste nell’accettazione di una somma di denaro con l’assunzione
 dell’obbligo di restituirla. Di conseguenza, un deposito è fatto soltanto se sussiste
@@ -2252,6 +2198,13 @@ Services and Markets Act 2000, «FSMA»).
 Un istituto finanziario svizzero deve verificare se, nel fornire a persone nel Regno
 Unito servizi in relazione con il deposito, non svolga altre attività regolamentate
 dalla FSA.
+
+42
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
+0.672.936.74
+
 Di conseguenza, anche se l’attività di raccolta di depositi avviene in Svizzera, le
 altre attività che l’istituto finanziario svizzero desidera attuare in relazione con il
 conto in questione devono essere esaminate individualmente per verificarne la conformità con il FSMA.
@@ -2270,11 +2223,6 @@ il nome;
 b)
 
 il Paese di costituzione della società (se rilevante);
-43
-
-0.672.936.74
-
-Doppia imposizione
 
 c)
 
@@ -2294,8 +2242,7 @@ mediante:
 a)
 
 qualsiasi forma di promozione «interattiva», comprese:
-– riunioni con i potenziali clienti per illustrare le attività di raccolta di
-depositi dell’istituto finanziario svizzero,
+– riunioni con i potenziali clienti per illustrare le attività di raccolta di depositi dell’istituto finanziario svizzero,
 – telefonate ai potenziali clienti per presentare le attività di raccolta di
 depositi dell’istituto finanziario svizzero o per organizzare riunioni in
 cui discutere su tali attività;
@@ -2311,10 +2258,17 @@ a condizione che la comunicazione contenga determinate informazioni, quali, per 
 – il Paese di costituzione della società (se rilevante),
 – il luogo di attività principale del depositario,
 – se la società è regolamentata, e
-– dettagli su eventuali piani di risanamento come pure le necessarie
-informazioni sul capitale a prova della solvibilità della società.
 
-Parte B
+43
+
+0.672.936.74
+–
+
+Doppia imposizione
+
+dettagli su eventuali piani di risanamento come pure le necessarie informazioni sul capitale a prova della solvibilità della società.
+
+Parte B:
 Overseas Persons’ Exclusion (Esclusione delle persone straniere):
 attività che possono essere svolte dagli istituti finanziari svizzeri senza
 autorizzazione
@@ -2323,13 +2277,6 @@ Financial Services and Markets Act 2000 (Regulated Activities) Order 2001 (il
 «Regulated Activities Order»), è considerato persona straniera un soggetto che
 svolge determinate attività regolamentate, ma non le svolge né propone di svolgerle
 da una sede d’affari permanente da esso mantenuta nel Regno Unito.
-
-44
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 12. L’esclusione delle persone straniere, prevista nell’articolo 72 del Regulated
 Activities Order, si applica ad attività quali:
 a)
@@ -2350,8 +2297,7 @@ gestire un sistema multilaterale di contrattazioni;
 
 e)
 
-accettare di svolgere determinate attività, compresa l’accettazione della
-gestione di investimenti; e
+accettare di svolgere determinate attività, compresa l’accettazione della gestione di investimenti; e
 
 f)
 
@@ -2380,8 +2326,13 @@ senza dover disporre di autorizzazione nel Regno Unito.
 14. L’esclusione delle persone straniere dall’obbligo di autorizzazione dovrebbe
 essere applicabile alle relative attività regolamentate rilevanti, illustrate nei due casi
 generali riportati di seguito eccetto quelle connesse al finanziamento di immobili.
-Per alcune di queste attività la regolamentazione d’eccezione è applicabile in
-entrambi i casi, per altre soltanto in un caso.
+Per alcune di queste attività la regolamentazione d’eccezione è applicabile in entrambi i casi, per altre soltanto in un caso.
+44
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
+0.672.936.74
+
 15. Nel primo caso la natura dell’attività regolamentata richiede il coinvolgimento
 diretto di un’altra persona che è autorizzata o esclusa dall’obbligo di autorizzazione
 (e opera nell’ambito di tale esclusione). Per esempio se:
@@ -2398,13 +2349,6 @@ Un istituto finanziario svizzero che risponde ai requisiti dell’esclusione dal
 di autorizzazione delle persone straniere può svolgere determinate attività prescritte
 senza bisogno di autorizzazione se tratta con un intermediario del Regno Unito
 autorizzato o esonerato da tale obbligo anziché direttamente con il cliente.
-
-45
-
-0.672.936.74
-
-Doppia imposizione
-
 16. Il secondo caso si verifica se una particolare attività regolamentata viene svolta
 come risultato di quello che viene definito «contatto legittimo» (legitimate approach). Un contatto di una persona straniera da parte di un soggetto nel Regno Unito è
 legittimo nella misura in cui non sia stato richiesto in alcun modo dalla persona
@@ -2438,7 +2382,7 @@ fornire consulenza nel Regno Unito, oppure;
 
 concordare nel Regno Unito di svolgere determinate attività regolamentate.
 
-Parte C
+Parte C:
 Contatto di potenziali clienti e assistenza di quelli esistenti:
 regolamentazioni d’eccezione rilevanti nel Financial Promotion Order
 (FPO)
@@ -2447,13 +2391,17 @@ regolamentazioni d’eccezione rilevanti nel Financial Promotion Order
 persone non autorizzate. Le disposizioni sulla promozione finanziaria si applica in
 materia di «attività controllate» (controlled activities) e «investimenti controllati»
 (controlled investments) come specificato nel FPO. Le regolamentazioni d’eccezione
+
+45
+
+0.672.936.74
+
+Doppia imposizione
+
 di più probabile rilevanza per le persone straniere, contenute nel FPO, sono riportate
 di seguito.
 A condizione che siano in conformità con il FPO, le promozioni finanziarie da parte
 di istituti finanziari svizzeri non autorizzati nel Regno Unito possono essere effettuate con mezzi diversi, ad esempio mediante:
-
-46
-
 –
 
 opuscoli sul prodotto, ricerche sugli investimenti e materiale di marketing;
@@ -2474,8 +2422,6 @@ contatto telefonico;
 
 corrispondenza scritta;
 
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
 –
 
 contatto personale; e
@@ -2483,8 +2429,6 @@ contatto personale; e
 –
 
 supporti di vendita.
-
-0.672.936.74
 
 Gli istituti finanziari svizzeri possono svolgere promozioni finanziarie presso persone nel Regno Unito solo in determinati casi. Tali casi variano secondo la natura
 del prodotto in questione e del cliente.
@@ -2501,8 +2445,7 @@ autorizzato;
 
 –
 
-esonerato per quanto concerne l’emissione e l’attuazione dei contratti di
-assicurazione a cui si riferisce la promozione;
+esonerato per quanto concerne l’emissione e l’attuazione dei contratti di assicurazione a cui si riferisce la promozione;
 
 –
 
@@ -2517,13 +2460,19 @@ non vi figura).
 
 Art. 14
 
-Promozioni successive non in tempo reale e promozioni successive
-in tempo reale richieste (Follow up non-real time communications
-and solicited real time communications)
+Promozioni successive non in tempo reale e promozioni successive in
+tempo reale richieste (Follow up non-real time communications and
+solicited real time communications)
 
 20. I punti principali della regolamentazione d’eccezione di cui all’articolo 14 del
 FPO sono i seguenti: le promozioni finanziarie, eccetto quelle in tempo reale spontanee, sono escluse dalla restrizione se fanno seguito a una promozione finanziaria
 precedente (follow up). Ci deve tuttavia essere conformità anche con un’altra regolamentazione d’eccezione, per esempio quella prevista per le promozioni finanziarie
+46
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
+0.672.936.74
+
 rivolte a persone facoltose (high net worth individuals) o a investitori esperti (sophisticated investors) (vedi sotto), comprendente determinate indicazioni o informazioni. La promozione finanziaria è considerata un follow up se soddisfa determinate
 condizioni specifiche, tra cui:
 a)
@@ -2542,12 +2491,6 @@ che si riferisca al medesimo oggetto della promozione finanziaria precedente; e
 d)
 
 che sia fatta entro 12 mesi dalla promozione finanziaria precedente.
-
-47
-
-0.672.936.74
-
-Doppia imposizione
 
 21. Questa regolamentazione d’eccezione non si applica se la promozione finanziaria originaria è stata effettuata nell’ambito di una regolamentazione d’eccezione
 che non richiedeva indicazioni o informazioni. È tuttavia probabile che, in molti casi
@@ -2579,6 +2522,12 @@ nell’ambito di questo investimento.
 25. Altre persone possono fruire di questa regolamentazione d’eccezione ad esempio, una persona che effettua una promozione finanziaria generica è identificabile,
 indipendentemente dal fatto di potere o non potere esercitare un’attività controllata a
 condizione che la promozione finanziaria non identifichi – direttamente o indirettamente – la persona in questione come soggetto che svolge un’attività controllata.
+47
+
+0.672.936.74
+
+Doppia imposizione
+
 Un istituto finanziario svizzero può promuovere genericamente una categoria di
 prodotti nel Regno Unito e includere il nome dell’istituto finanziario stesso. Tuttavia, la promozione non deve menzionare prodotti specifici né suggerire che l’istituto
 finanziario in questione fornisce uno dei prodotti di tale categoria (a meno che non
@@ -2591,13 +2540,7 @@ Investitori professionisti (Investment professionals)
 persone, sufficientemente qualificate per capire i rischi impliciti, sono escluse dalla
 restrizione. Tali categorie includono le società autorizzate dalla FSA e gli studi di
 professionisti esenti quali avvocati o contabili (professional firms).
-48
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
 Art. 28 e 28A
-
-0.672.936.74
 
 Comunicazioni occasionali (One-off communications)
 
@@ -2611,8 +2554,7 @@ che si ingaggino nelle operazioni d’investimento;
 
 –
 
-l’identità del prodotto o del servizio oggetto della comunicazione è stata
-determinata in funzione delle particolari circostanze del destinatario; e
+l’identità del prodotto o del servizio oggetto della comunicazione è stata determinata in funzione delle particolari circostanze del destinatario; e
 
 –
 
@@ -2638,7 +2580,14 @@ potenziale cliente una specifica comunicazione scritta occasionale, relativa a d
 l’istituto deve ragionevolmente supporre che il cliente è consapevole dei rischi e si
 aspetta di essere contattato dall’istituto stesso in merito all’investimento. In generale, «occasionale» significa che la comunicazione non rientra in una campagna di
 marketing organizzata e che la promozione riguarda un prodotto che l’istituto finanziario, in base attività del cliente di cui è a conoscenza, ritiene possa interessarlo.
+
+48
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 Art. 30–33
+
+0.672.936.74
 
 Offerenti stranieri (Overseas communicators)
 
@@ -2651,14 +2600,9 @@ tempo reale effettuate da un offerente straniero nell’ambito di o finalizzate 
 offerente straniero di rispondere ad esempio:
 a)
 
-a una richiesta telefonica spontanea da parte di una persona nel Regno
-Unito; o
-49
+a una richiesta telefonica spontanea da parte di una persona nel Regno Unito; o
 
-0.672.936.74
 b)
-
-Doppia imposizione
 
 a una richiesta che fa seguito a una promozione finanziaria dell’offerente
 straniero, approvata da una persona autorizzata.
@@ -2689,6 +2633,12 @@ a)
 l’articolo 32 prevede un’eccezione per le promozioni finanziarie spontanee
 in tempo reale, indirizzate da un offerente straniero a persone che precedentemente vivevano all’estero e che in quel periodo erano suoi clienti. Devono
 essere soddisfatte determinate condizioni, compresa quella che, in linea di
+49
+
+0.672.936.74
+
+Doppia imposizione
+
 massima, il cliente possa ragionevolmente aspettarsi di essere contattato in
 merito all’oggetto della promozione finanziaria.
 Un istituto finanziario svizzero può telefonare a qualsiasi persona con la
@@ -2696,19 +2646,9 @@ quale abbia avuto rapporti di affari nel periodo in cui essa viveva fuori dal
 Regno Unito, se la persona in questione può ragionevolmente aspettarsi di
 essere contattata in merito alla promozione e in una precedente occasione è
 stata informata dall’istituto finanziario svizzero, tra l’altro:
-– del fatto che le disposizioni di tutela del FSMA non sono applicabili
-alle promozioni finanziarie spontanee in tempo reale né a qualsiasi
-attività d’investimento risultante da tali promozioni; e
-– se un piano di risoluzione delle controversie o di compensazione si
-applica alle transazioni risultanti dalla comunicazione.
-
-50
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
+– del fatto che le disposizioni di tutela del FSMA non sono applicabili alle promozioni finanziarie spontanee in tempo reale né a qualsiasi attività d’investimento risultante da tali promozioni; e
+– se un piano di risoluzione delle controversie o di compensazione si applica alle transazioni risultanti dalla comunicazione.
 b)
-
-0.672.936.74
 
 L’articolo 33 è analogo a una regolamentazione d’eccezione per investitori
 esperti e in linea di massima è applicabile se l’offerente estero:
@@ -2724,15 +2664,16 @@ ai piani di risoluzione delle controversie o di compensazione.
 Non esiste una definizione di opportunità adeguata a tal fine. Secondo la FSA,
 probabilmente ciò implica che al destinatario sia concesso un periodo di tempo
 ragionevole per riflettere sulla questione e, se del caso, farsi consigliare. Quale sia il
-periodo di tempo ragionevole dipende dalle circostanze del destinatario, ma è
-improbabile che meno di 24 ore siano considerate sufficienti.
+periodo di tempo ragionevole dipende dalle circostanze del destinatario, ma è improbabile che meno di 24 ore siano considerate sufficienti.
 Un istituto finanziario svizzero può telefonare (o stabilire un altro contatto in tempo
 reale) con qualsiasi persona se:
+
+50
+
 –
 
-ha ragionevoli motivi di supporre che il destinatario è sufficientemente
-informato per comprendere i rischi impliciti dell’attività controllata alla
-quale fa riferimento la promozione finanziaria;
+ha ragionevoli motivi di supporre che il destinatario è sufficientemente informato per comprendere i rischi impliciti dell’attività controllata alla quale
+fa riferimento la promozione finanziaria;
 
 –
 
@@ -2749,7 +2690,11 @@ ha informato il destinatario che perderà vantaggi relativi ai piani di risoluzi
 ha chiaramente indicato di accettare le condizioni dopo aver avuto un tempo
 sufficiente (più di 24 ore) per riflettere sulle informazioni.
 
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 Art. 48
+
+0.672.936.74
 
 Persone facoltose certificate (Certified high net worth individuals)
 
@@ -2768,12 +2713,7 @@ b)
 warrant, certificati rappresentanti determinati titoli, opzioni, operazioni a termine o contratti per differenza su azioni o obbligazioni di una società non
 quotata in borsa; oppure
 
-51
-
-0.672.936.74
 c)
-
-Doppia imposizione
 
 quote di organismi collettivi d’investimento che investono prevalentemente
 in azioni o obbligazioni di una società non quotata in borsa.
@@ -2815,21 +2755,20 @@ Società con disponibilità finanziarie rilevanti, trust ecc.
 35. Questa regolamentazione d’eccezione funziona su una base diversa da quella
 per le persone fisiche facoltose. Non è richiesto un certificato o una dichiarazione
 che devono essere firmati. Invece, la persona che effettua la promozione deve avere
-ragionevoli motivi di credere che i destinatari siano società con disponibilità finanziarie rilevanti, associazioni non registrate (unincorporated associations) o trust o si
-deve ragionevolmente supporre che la promozione finanziaria sia rivolta esclusivamente a tali persone.
-36. Una società con disponibilità finanziarie rilevanti, un’associazione non
-registrata con disponibilità finanziarie rilevanti o un trust con disponibilità finanziarie rilevanti è una persona che ottempera alle condizioni di cui all’articolo 49(2) (a)
-fino a (d), concernenti in gran parte il patrimonio detenuto. La regolamentazione
-d’eccezione prevede inoltre che una promozione finanziaria fatta o rivolta alle persone di cui all’articolo 49(2) (a) a (d) può essere fatta o rivolta a qualsiasi altra
-persona alla quale possa essere legittimamente fatta (articolo 49(2) (e)), includendo
-così persone come i destinatari stranieri (articolo 12 – Comunicazioni a destinatari
-
-52
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
+51
 
 0.672.936.74
 
+Doppia imposizione
+
+ragionevoli motivi di credere che i destinatari siano società con disponibilità finanziarie rilevanti, associazioni non registrate (unincorporated associations) o trust o si
+deve ragionevolmente supporre che la promozione finanziaria sia rivolta esclusivamente a tali persone.
+36. Una società con disponibilità finanziarie rilevanti, un’associazione non registrata con disponibilità finanziarie rilevanti o un trust con disponibilità finanziarie
+rilevanti è una persona che ottempera alle condizioni di cui all’articolo 49(2) (a) fino
+a (d), concernenti in gran parte il patrimonio detenuto. La regolamentazione
+d’eccezione prevede inoltre che una promozione finanziaria fatta o rivolta alle persone di cui all’articolo 49(2) (a) a (d) può essere fatta o rivolta a qualsiasi altra
+persona alla quale possa essere legittimamente fatta (articolo 49(2) (e)), includendo
+così persone come i destinatari stranieri (articolo 12 – Comunicazioni a destinatari
 stranieri) (Communications to overseas recipients) e gli investitori professionisti
 (articolo 19 – Investitori professionisti) (Investment professionals).
 Un istituto finanziario svizzero può contattare qualsiasi società, associazione o trust
@@ -2858,6 +2797,9 @@ controllare che l’investimento rientri nell’ambito del certificato e nel cas
 Un istituto finanziario svizzero può contattare chiunque in qualsiasi modo se il
 destinatario è un investitore esperto con certificato aggiornato e la comunicazione
 indica:
+
+52
+
 –
 
 che l’istituto finanziario è escluso dalla restrizione sulle promozioni finanziarie di cui alla sezione 21, poiché il destinatario è un investitore esperto;
@@ -2874,7 +2816,11 @@ che, in caso di dubbio sull’investimento proposto, si raccomanda all’investi
 
 che la comunicazione non è stata approvata da una persona autorizzata;
 
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 –
+
+0.672.936.74
 
 i rischi impliciti di perdere i propri fondi o di incorrere in debiti supplementari;
 
@@ -2882,13 +2828,7 @@ a condizione che la comunicazione non inviti o induca il destinatario a intrapre
 attività d’investimento con la persona che ha firmato il certificato di investitore
 esperto e a condizione che la comunicazione si limiti alla descrizione di investimenti
 per i quali l’investitore è certificato.
-
-53
-
-0.672.936.74
 Art. 51
-
-Doppia imposizione
 
 Associazioni di investitori facoltosi/investitori esperti
 (Associations of high net worth/sophisticated investors)
@@ -2943,8 +2883,7 @@ se la comunicazione promozionale è relativa a un investimento nel quale nessuna
 persona può incorrere in debiti superiori all’ammontare del proprio investimento.
 Art. 69
 
-Promozione di titoli già ammessi alla negoziazione in
-determinati mercati
+Promozione di titoli già ammessi alla negoziazione in determinati mercati
 (Promotion of Securities already admitted to certain markets)
 
 40. Questa regolamentazione d’eccezione si applica alle società i cui titoli possono
@@ -2952,14 +2891,17 @@ già essere negoziati in un mercato rilevante. Tuttavia, tali società dovranno 
 di ottemperare ai requisiti specifici dell’articolo 69(3). In generale, la promozione
 finanziaria soddisfa i suddetti requisiti se:
 
-54
+53
+
+0.672.936.74
+
+Doppia imposizione
 
 a)
 
 la sola ragione per cui si tratta di una promozione finanziaria è che contiene
 un incentivo o è accompagnata da un incentivo per determinati investimenti
-emessi o sul punto di essere emessi dalla società o da un membro del
-gruppo; e
+emessi o sul punto di essere emessi dalla società o da un membro del gruppo; e
 
 b)
 
@@ -2967,22 +2909,16 @@ se contiene riferimenti a prezzi o rendimenti passati degli investimenti della
 società, è accompagnata da una dichiarazione che le prestazioni precedenti
 non sono indicative di quelle future.
 
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 Un istituto finanziario svizzero, che è una persona giuridica, può beneficiare di
 questa regolamentazione d’eccezione solo in relazione alle proprie azioni e obbligazioni o ai relativi warrant e certificati che si riferiscono a tali titoli o in relazione alle
 azioni o obbligazioni o i relativi warrant e certificati che si riferiscono a tali titoli di
 un membro del gruppo.
 Contatti abituali con clienti esistenti
 41. Ci sono norme della FSA che riguardano tutte le comunicazioni delle società
-autorizzate indirizzate ai clienti e non soltanto i messaggi promozionali. Sono
-inclusi, ad esempio, i rapporti annuali, le risposte a richieste di informazioni, i
-reclami o la corrispondenza ordinaria. In conformità con il concetto della normativa
-della FSA, basato sul rischio, le disposizioni applicabili alle comunicazioni non
-promozionali sono severe. Il principio fondamentale è che le comunicazioni devono
-essere corrette, chiare e non fuorvianti.
+autorizzate indirizzate ai clienti e non soltanto i messaggi promozionali. Sono inclusi, ad esempio, i rapporti annuali, le risposte a richieste di informazioni, i reclami o
+la corrispondenza ordinaria. In conformità con il concetto della normativa della
+FSA, basato sul rischio, le disposizioni applicabili alle comunicazioni non promozionali sono severe. Il principio fondamentale è che le comunicazioni devono essere
+corrette, chiare e non fuorvianti.
 Le società svizzere possono contattare i clienti nel Regno Unito a condizione che ciò
 sia consentito dal FSMA e che qualsiasi promozione finanziaria sia ammesso dal
 FPO. Di conseguenza, i contatti da parte delle società svizzere possono comprendere:
@@ -3007,18 +2943,18 @@ Divieto generale
 42. Secondo il FSMA, le persone giuridiche, le partnership, i privati e le associazioni non registrate possono essere autorizzati dalla FSA a svolgere diverse attività
 finanziarie regolamentate. Tuttavia, nessuno può svolgere o pretendere di svolgere
 un’attività regolamentata nel Regno Unito senza l’autorizzazione della FSA o senza
+
+54
+
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
+0.672.936.74
+
 essere escluso dall’obbligo di autorizzazione ai sensi del FSMA (The general prohibition).
 43. Le attività disciplinate dalla FSA nel FSMA sono specificate nel Regulated
 Activities Order. Esse comprendono ad esempio, accettare depositi, gestire e negoziare investimenti come agente. In linea di massima, un’attività regolamentata è
 definita nel Regulated Activities Order e svolta a fini commerciali in relazione con
 uno o più degli investimenti specificati nel Regulated Activities Order.
-
-55
-
-0.672.936.74
-
-Doppia imposizione
-
 44. Secondo la sezione 23 del FSMA, chi, nello svolgimento delle sua attività, viola
 il divieto generale di cui alla sezione 19 del FSMA, commette un reato. Sebbene
 l’autore del reato sia passibile di due anni di reclusione al massimo e di una multa
@@ -3052,18 +2988,17 @@ le ragionevoli precauzioni ed esercitato la necessaria diligenza per evitare di 
 49. Un’altra conseguenza di una violazione della sezione 21 del FSMA è che certi
 accordi potrebbero essere inapplicabili (vedi sezione 30 – Esecutorietà di accordi
 risultanti da comunicazioni illecite – Enforceability of agreements resulting from
+55
+
+0.672.936.74
+
+Doppia imposizione
+
 unlawful communications). Ciò vale per gli accordi stipulati da una persona come
 cliente in seguito a una comunicazione avvenuta in violazione della sezione 21 del
 FSMA.
 50. La comunicazione di una promozione finanziaria da parte di una persona autorizzata non costituisce violazione della sezione 21. Tuttavia, nel comunicare o
 nell’approvare una promozione finanziaria, la persona autorizzata deve osservare le
-
-56
-
-Collaborazione in ambito fiscale. Conv. con il Regno Unito
-
-0.672.936.74
-
 disposizioni sulla promozione finanziaria della FSA come risulta nella sezione 145
 del FSMA.
 51. Le regolamentazioni d’eccezione contenute nel FPO sono di vasta portata;
@@ -3096,6 +3031,9 @@ cui la promozione finanziaria sia approvata da una persona autorizzata o esclusa
 dalla restrizione. La sezione 238 vieta quindi la promozione di organismi
 d’investimento collettivo non regolamentati da parte di persone autorizzate eccetto
 nel caso in cui:
+
+56
+
 a)
 
 sia prevista la relativa regolamentazione d’eccezione in un ordinamento
@@ -3109,17 +3047,15 @@ ai sensi della sezione 238(5) per escludere dalla restrizione la promozione di
 fondi corrispondenti a determinate descrizioni salvo che al grande pubblico,
 oppure
 
+Collaborazione in ambito fiscale. Conv. con il Regno Unito
+
 c)
+
+0.672.936.74
 
 si tratti di un singolo fondo d’investimento immobiliare la cui promozione è
 esclusa dalla restrizione conformemente alle norme emanate dall’HM Treasury ai sensi della sezione 239 (Single property scheme). Attualmente non vi
 sono disposizioni dell’HM Treasury in materia.
-
-57
-
-0.672.936.74
-
-Doppia imposizione
 
 Un istituto finanziario svizzero non autorizzato nel Regno Unito non deve promuovere fondi comuni d’investimento salvo se sussiste la regolamentazione d’eccezione
 del FPO.
@@ -3129,9 +3065,8 @@ riconosciuti. I fondi OICVM possono essere pubblicizzati solo se figurano tra i 
 riconosciuti dalla FSA.
 Le società svizzere possono beneficiare dell’intenzione dell’HM Treasury di esercitare l’opzione di un regime nazionale di collocamento privato nell’ambito della
 AIFMD.
-55. La sezione 240 – Restrizioni dell’approvazione di promozioni finanziarie
-(Restriction on approval of promotion) vieta inoltre a una persona autorizzata di
-approvare una promozione finanziaria ai sensi della sezione 21 se non fosse consentito a tale persona di comunicarla ai sensi della sezione 238.
+55. La sezione 240 – Restrizioni dell’approvazione di promozioni finanziarie (Restriction on approval of promotion) vieta inoltre a una persona autorizzata di approvare una promozione finanziaria ai sensi della sezione 21 se non fosse consentito a
+tale persona di comunicarla ai sensi della sezione 238.
 56. Nella sezione 238(5) la FSA ha emanato disposizioni che consentono alle società autorizzate di comunicare o approvare una promozione finanziaria per un
 organismo d’investimento collettivo non regolamentato in determinate circostanze
 elencate nel manuale della FSA COBS 4.12.1R.
@@ -3142,4 +3077,10 @@ mercato regolamentato nel Regno Unito. È tuttavia lecito nel caso in cui un pro
 proposta siano presentate.
 58. Esistono anche regolamentazioni d’eccezione che riguardano l’offerta di titoli.
 
+57
+
+0.672.936.74
+
 58
+
+Doppia imposizione
