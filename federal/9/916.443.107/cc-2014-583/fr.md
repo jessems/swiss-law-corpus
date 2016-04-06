@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2016-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160219-fr-pdf-a.pdf"
+version: "2016-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 19 février 2016)
+du 21 octobre 2014 (Etat le 7 avril 2016)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -62,11 +62,11 @@ Nouvelle teneur selon le ch. I de l’O de l’OSAV du 7 janv. 2016, en vigueur 
 Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant des
 mesures zoosanitaires de lutte contre la peste porcine africaine dans certains Etats
 membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
-p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2016/180, JO L 35 du
-11.2.2016, p. 12.
+p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2016/464, JO L 80 du
+31.3.2016, p. 36.
 6
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 fév. 2016, en vigueur depuis le
-19 fév. 2016 (RO 2016 559).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 avr. 2016, en vigueur depuis le 7
+avr. 2016 (RO 2016 1079).
 
 1
 
@@ -196,8 +196,8 @@ Etats membres et zones concernés
 1
 1.1
 
-Risque découlant d’une proximité relative avec la population
-de porcs sauvages contaminés par la peste porcine africaine
+Risque découlant d’une proximité relative avec la population de
+porcs sauvages contaminés par la peste porcine africaine
 Estonie
 
 Les zones suivantes en Estonie:
@@ -240,12 +240,17 @@ la ville (linn) de Tallinn;
 
 –
 
-le comté (maakond) de Läänemaa;
+la région (maakond) de Läänemaa;
 
 –
 
-la partie de la commune (vald) de Kuusalu située au nord de la route
-no 1 (E20);
+la partie de la commune (vald) de Jõelähtme située au Nord de la route no 1
+(E20);
+
+–
+
+la partie de la commune (vald) de Kuusalu située au Nord de la route no 1
+(E20);
 
 –
 
@@ -258,10 +263,6 @@ la commune (vald) de Haljala;
 –
 
 la commune (vald) de Harku;
-
-–
-
-la commune (vald) de Jõelähtme;
 
 –
 
@@ -293,24 +294,16 @@ la commune (vald) de Padise;
 
 –
 
-la commune (vald) de Raasiku;
-
-–
-
-la commune (vald) de Rae;
-
-–
-
 la commune (vald) de Saku;
-Nouvelle teneur selon le ch. II de l’O de l’OSAV du 17 fév. 2016, en vigueur depuis le
-19 fév. 2016 (RO 2016 559).
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
 la commune (vald) de Saue;
+Nouvelle teneur selon le ch. II de l’O de l’OSAV du 5 avr. 2016, en vigueur depuis le 7
+avr. 2016 (RO 2016 1079).
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -416,13 +409,7 @@ la municipalité (novads) de Vecumnieki;
 
 la municipalité (novads) de Viesīte.
 
-5
-
-916.443.107
-
 1.3
-
-Production agricole
 
 Lituanie
 
@@ -430,29 +417,35 @@ Les zones suivantes en Lituanie:
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Jurbarkas,
-les conseils des seniors (seniūnijos) de Raudonė, de Veliuona, de Seredžius
-et de Juodaičiai;
+les conseils des seniors (seniūnija) de Raudonė, de Veliuona, de Seredžius et
+de Juodaičiai;
+5
+
+916.443.107
+
+Production agricole
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Pakruojis,
-les conseils des seniors (seniūnijos) de Klovainiai, de Rozalimas et de Pakruojis;
+les conseils des seniors (seniūnija) de Klovainiai, de Rozalimas et de
+Pakruojis;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de
-Panevežys, la partie du conseil des seniors (seniūnija) de Krekenava située à
+Panevežys, la partie du conseil des seniors (seniūnija) de Krekenava, située à
 l’ouest de la rivière Nevėžis;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Raseiniai,
-les conseils des seniors (seniūnijos) d’Ariogala (ville), de Betygala, de Pagojukai et de Šiluva;
+les conseils des seniors (seniūnija) d’Ariogala (ville), de Betygala, de Pagojukai et de Šiluva;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Šakiai, les
-conseils des seniors (seniūnijos) de Plokščiai, de Kriūkai, de Lekėčiai, de
+conseils des seniors (seniūnija) de Plokščiai, de Kriūkai, de Lekėčiai, de
 Lukšiai, de Griškabūdis, de Barzdai, de Žvirgždaičiai, de Sintautai, de
 Kudirkos Naumiestis, de Slavikai et de Šakiai;
 
@@ -470,15 +463,15 @@ la commune (rajono savivaldybė, municipalité de district) de Radviliškis;
 
 –
 
-la municipalité simple (savivaldybė) de Kalvarija;
+la commune (savivaldybė, municipalité simple) de Kalvarija;
 
 –
 
-la municipalité simple (savivaldybė) de Kazlų Rūda;
+la commune (savivaldybė, municipalité simple) de Kazlų Rūda;
 
 –
 
-la municipalité simple (savivaldybė) de Marijampolė.
+la commune (savivaldybė, municipalité simple) de Marijampolė.
 
 1.4
 
@@ -498,22 +491,17 @@ Bargłów Kościelny;
 
 dans le district (powiat) de Białystok, les communes (gminy) de Choroszcz,
 de Juchnowiec Kościelny, de Suraż, de Turośń Kościelna, de Tykocin, de
-Łapy, de Poświętne, de Zawady et de Dobrzyniewo Duże;
+Łapy, de Poświętne, de Zawady, de Dobrzyniewo Duże;
 
 –
 
 dans le district (powiat) d’Hajnówka, les communes (gminy) de Dubicze
-Cerkiewne, Kleszczele et Czeremcha;
+Cerkiewne, de Kleszczele et de Czeremcha;
 
 –
 
 dans le district (powiat) de Siemiatycze, les communes (gminy) de Grodzisk,
 de Dziadkowice et de Milejczyce;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-916.443.107
 
 –
 
@@ -524,13 +512,19 @@ Kobylin-Borzymy, de Kulesze Kościelne, de Sokoły, de Wysokie Mazowieckie avec 
 
 le district (powiat) de Sejny;
 
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+916.443.107
+
 –
 
-dans le district (powiat) de Suwałki, les communes (gminy) de RutkaTartak, de Szypliszki, de Suwałki et de Raczki;
+dans le district (powiat) de Suwałki, les communes (gminy) de Rutka-Tartak,
+de Szypliszki, de Suwałki et de Raczki;
 
 –
 
-dans le district (powiat) de Zambrów, la commune (gmina) de Rutki;
+dans le district (powiat) de Zambrów, la commune (gminy) de Rutki;
 
 –
 
@@ -583,37 +577,49 @@ la ville (linn) de Viljandi;
 
 –
 
-le comté (maakond) d’Ida-Virumaa;
+la région (maakond) d’Ida-Virumaa;
 
 –
 
-le comté (maakond) de Põlvamaa;
+la région (maakond) de Põlvamaa;
 
 –
 
-le comté (maakond) de Raplamaa;
+la région (maakond) de Raplamaa;
 
 –
 
-la partie de la commune (vald) de Kuusalu située au sud de la route
-no 1 (E20);
+la partie de la commune (vald) de Jõelähtme située au Sud de la route no 1
+(E20);
 
 –
 
-la partie de la commune (vald) de Palamuse située à l’est de la ligne de chemin de fer Tallinn–Tartu;
+la partie de la commune (vald) de Kuusalu située au Sud de la route no 1
+(E20);
 
 –
 
-la partie de la commune (vald) de Pärsti située à l’ouest de la route no 24126;
+la partie de la commune (vald) de Palamuse située à l’Est de la ligne de
+chemin de fer Tallinn–Tartu;
 
 –
 
-la partie de la commune (vald) de Suure-Jaani située à l’ouest de la route
+la partie de la commune (vald) de Pärsti située à l’Ouest de la route
+no 24126;
+
+–
+
+la partie de la commune (vald) de Suure-Jaani située à l’Ouest de la route
 no 49;
 
 –
 
-la partie de la commune (vald) de Tabivere située à l’est de la ligne de chemin de fer Tallinn–Tartu;
+la partie de la commune (vald) de Tabivere située à l’Est de la ligne de chemin de fer Tallinn–Tartu;
+
+–
+
+la partie de la commune (vald) de Tamsalu située au Nord-Est de la ligne de
+chemin de fer Tallinn–Tartu;
 7
 
 916.443.107
@@ -624,17 +630,12 @@ Production agricole
 
 –
 
-la partie de la commune (vald) de Tamsalu située au nord-est de la ligne de
-chemin de fer Tallinn–Tartu;
-
-–
-
-la partie de la commune (vald) de Tartu située à l’est de la ligne de chemin
+la partie de la commune (vald) de Tartu située à l’Est de la ligne de chemin
 de fer Tallinn–Tartu;
 
 –
 
-la partie de la commune (vald) de Viiratsi située à l’ouest de la ligne définie
+la partie de la commune (vald) de Viiratsi située à l’Ouest de la ligne définie
 par la partie occidentale de la route no 92 jusqu’au croisement avec la route
 no 155, puis de la route no 155 jusqu’au croisement avec la route no 24156,
 puis de la route no 24156 jusqu’à la traversée de la rivière Verilaske et enfin
@@ -655,10 +656,6 @@ la commune (vald) d’Alatskivi;
 –
 
 la commune (vald) d’Anija;
-
-–
-
-la commune (vald) d’Are;
 
 –
 
@@ -735,6 +732,14 @@ la commune (vald) de Peipsiääre;
 –
 
 la commune (vald) de Piirissaare;
+
+–
+
+la commune (vald) de Raasiku;
+
+–
+
+la commune (vald) de Rae;
 
 –
 
@@ -978,16 +983,15 @@ Les zones suivantes en Lituanie:
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) d’Anykščiai,
-les conseils des seniors (seniūnijos) d’Andrioniškis, d’Anykščiai, de Debeikiai, de Kavarskas, de Kurkliai, de Skiemonys, de Traupis, de Troškūnai
-et la partie de Svėdasai située au sud de la route no 118;
+les conseils des seniors (seniūnija) d’Andrioniškis, d’Anykščiai, de Debei¬kiai, de Kavarskas, de Kurkliai, de Skiemonys, de Traupis, de Troškūnai
+et la partie de Svėdasai située au Sud de la route no 118;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Jonava,
-les conseils des seniors (seniūnijos) de Šilų, de Bukonių et, dans le conseil
-des seniors (seniūnija) de Žeimių, les villages (kaimas) de Biliuškiai, de
-Drobiškiai, de Normainiai II, de Normainėliai, de Juškonys, de Pauliukai, de
-Mitėniškiai, de Zofijauka et de Naujokai;
+les conseils des seniors (seniūnija) de Šilų, Bukonių et, dans les conseils des
+seniors (seniūnija) de Žeimių, les villages (kaimas) de Biliuškiai, de Drobiškiai, de Normainiai II, de Normainėliai, de Juškonys, de Pauliukai, de
+Mitėniškiai, de Zofijauka, de Naujokai;
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -997,45 +1001,42 @@ présente dans certains Etats membres de l’UE. O de l’OSAV
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de
-Kaišiadorys, les conseils des seniors (seniūnijos) de Kaišiadorių apylinkės,
-de Kruonio, de Nemaitonių, de Paparčių, de Žąslių, de Žiežmarių, de
-Žiežmarių apylinkės et la partie du conseil des seniors (seniūnija) de
-Rumšiškių située au sud de la route no A1;
+Kaišiadorys, les conseils des seniors (seniūnija) de Kaišiadorių apylinkės, de
+Kruonio, de Nemaitonių, de Paparčių, de Žąslių, de Žiežmarių, de Žiežmarių
+apylinkės et la partie du conseil des seniors (seniūnija) de Rumšiškių située
+au Sud de la route n° A1;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Kaunas,
-les conseils des seniors (seniūnijos) d’Akademijos, d’Alšėnų, de Babtų, de
+les conseils des seniors (seniūnija) d’Akademijos, d’Alšėnų, de Babtų, de
 Batniavos, de Čekiškės, de Domeikavos, d’Ežerėlio, de Garliavos, de Garliavos apylinkių, de Kačerginės, de Kulautuvos, de Linksmakalnio, de Raudondvario, de Ringaudų, de Rokų, de Samylų, de Taurakiemio, d’Užliedžių,
 de Vilkijos, de Vilkijos apylinkių et de Zapyškio;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Kėdainiai,
-les conseils des seniors (seniūnijos) de Josvainių, de Pernaravos, de Krakių,
+les conseils des seniors (seniūnija) de Josvainių, de Pernaravos, de Krakių,
 de Dotnuvos, de Gudžiūnų, de Surviliškio, de Vilainių, de Truskavos, de
-Šėtos et de Kėdainių miesto;
-
-–
-
-Dans la commune (rajono savivaldybė, municipalité de district) de
-Panevėžys, les conseils des seniors (seniūnijos) de Karsakiškio, de Naujamiesčio, de Miežiškių, de Paįstrio, de Panevėžio, de Ramygalos, de
-Raguvos, de Smilgių, d’Upytės, de Vadoklių, et de Velžio et la partie du
-conseil des seniors (seniūnija) de Krekenavos située à l’est de la rivière
-Nevėžis;
+Šėtos, de Kėdainių miesto;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de
-Šalčininkai, les conseils des seniors (seniūnijos) de Jašiūnų, de Turgelių,
-d’Akmenynės, de Šalčininkų, de Gerviškių, de Butrimonių, d’Eišiškių, de
-Poškonių et de Dieveniškių;
+Panevėžys, les conseils des seniors (seniūnija) de Karsakiškio, de Naujamiesčio, de Miežiškių, de Paįstrio, de Panevėžio, de Ramygalos, de
+Raguvos, de Smilgių, de Upytės, de Vadoklių et de Velžio et la partie des
+seniors (seniūnija) de Krekenavos située à l’est de la rivière Nevėžis;
+
+–
+
+dans la commune (rajono savivaldybė, municipalité de district) de
+Šalčininkai, les conseils des seniors (seniūnija) de Jašiūnų, Turgelių,
+Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Varėna,
-les conseils des seniors (seniūnijos) de Kaniavos, de Marcinkonių et de
-Merkinės;
+les conseils des seniors (seniūnija) de Kaniavos, Marcinkonių, Merkinės;
 
 –
 
@@ -1071,7 +1072,7 @@ la commune (rajono savivaldybė, municipalité de district) de Druskininkai;
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) d’Ignalina;
+la commune (rajono savivaldybė, municipalité de district) de Ignalina;
 
 –
 
@@ -1084,6 +1085,10 @@ la commune (rajono savivaldybė, municipalité de district) de Molėtai;
 –
 
 la commune (rajono savivaldybė, municipalité de district) de Prienai;
+
+–
+
+la commune (rajono savivaldybė, municipalité de district) de Rokiškis;
 11
 
 916.443.107
@@ -1092,15 +1097,11 @@ Production agricole
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) de Rokiškis;
-
-–
-
 la commune (rajono savivaldybė, municipalité de district) de Širvintos;
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) de Švencionys;
+la commune (rajono savivaldybė, municipalité de district) de Švenčionys;
 
 –
 
@@ -1120,15 +1121,15 @@ la commune (rajono savivaldybė, municipalité de district) de Zarasai;
 
 –
 
-la municipalité simple (savivaldybė) de Birštonas;
+la commune (savivaldybė, municipalité simple) de Birštonas;
 
 –
 
-la municipalité simple (savivaldybė) d’Elektrėnai;
+la commune (savivaldybė, municipalité simple) d’Elektrėnai.
 
 –
 
-la municipalité simple (savivaldybė) de Visaginas.
+la commune (savivaldybė, municipalité simple) de Visaginas.
 
 2.4
 
@@ -1138,22 +1139,23 @@ Les zones suivantes en Pologne, situées dans la voïvodie (województwo) de Pod
 –
 
 dans le district (powiat) de Białystok, les communes (gminy) de Czarna
-Białostocka, de Supraśl, de Wasilków et de Zabłudów;
+Białostocka, de Gródek, de Michałowo, de Supraśl, de Wasilków ainsi de
+Zabłudów;
 
 –
 
 dans le district (powiat) de Sokółka, les communes (gminy) de Dąbrowa
-Białostocka, de Janów, de Nowy Dwór et de Sidra;
+Białostocka, de Janów, de Krynki, de Kuźnica, de Nowy Dwór, de Sidra, de
+Sokółka et de Szudziałowo;
 
 –
 
-dans le district (powiat) d’Augustów, la commune (gmina) de Lipsk;
+dans le district (powiat) d’Augustów, la commune (gminy) de Lipsk;
 
 –
 
-dans le district (powiat) d’Hajnowski, les communes (gminy) de Czyże, de
-Białowieża et d’Hajnówka avec la ville d’Hajnówka, de Narew et de
-Narewka.
+dans le district (powiat) d’Hajnówka, les communes (gminy) de Czyże, de
+Białowieża et d’Hajnówka avec la ville d’Hajnówka, de Narew, de Narewka.
 
 3
 3.1
@@ -1326,6 +1328,9 @@ Production agricole
 Lettonie
 
 Les zones suivantes en Lettonie:
+
+14
+
 –
 
 dans la municipalité (novads) de Limbaži, les communes rurales (pagasti) de
@@ -1428,29 +1433,31 @@ la ville républicaine de Daugavpils;
 
 la ville républicaine de Rēzekne.
 
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
 3.3
+
+916.443.107
 
 Lituanie
 
 Les zones suivantes en Lituanie:
+
+4
+
 –
 
-14
-
 dans la commune (rajono savivaldybė, municipalité de district) d’Anykščiai,
-le conseil des seniors (seniūnija) de Viešintos et la partie du conseil des seniors (seniūnija) de Svėdasai située au nord de la route no 118;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-916.443.107
+le conseil des seniors (seniūnija) de Viešintos et la partie du conseil des
+seniors (seniūnija) de Svėdasai située au Nord de la route no 118;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Jonava,
-les conseils des seniors (seniūnijos) d’Upninkų, de Ruklos, de Dumsių,
+les conseils des seniors (seniūnija) d’Upninkų, de Ruklos, de Dumsių,
 d’Užusalių, de Kulvos et, dans le conseil des seniors (seniūnija) de Žeimiai,
-les villages (kaimai) d’Akliai, d’Akmeniai, de Barsukinė, de Blauzdžiai, de
+les villages (kaimas) d’Akliai, d’Akmeniai, de Barsukinė, de Blauzdžiai, de
 Gireliai, de Jagėlava, de Juljanava, de Kuigaliai, de Liepkalniai, de Martyniškiai, de Milašiškiai, de Mimaliai, de Naujasodis, de Normainiai I, de
 Paduobiai, de Palankesiai, de Pamelnytėlė, de Pėdžiai, de Skrynės, de Svalkeniai, de Terespolis, de Varpėnai, de Žeimių gst., de Žieveliškiai et de
 Žeimių miestelis;
@@ -1458,13 +1465,13 @@ Paduobiai, de Palankesiai, de Pamelnytėlė, de Pėdžiai, de Skrynės, de Svalk
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de
-Kaišiadorys, les conseils des seniors (seniūnijos) de Palomenės, de Pravieniškių et la partie du conseil des seniors (seniūnija) de Rumšiškių située
-au nord de la route no A1;
+Kaišiadorys, les conseils des seniors (seniūnija) de Palomenės, de Pravieniškių et la partie du conseil des seniors (seniūnija) de Rumšiškių située
+au Nord de la route n° A1;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Kaunas,
-les conseils des seniors (seniūnijos) de Vandžiogalos, de Lapių, de Karmėlavos et de Neveronių;
+les conseils des seniors (seniūnija) de Vandžiogalos, de Lapių, de Karmėlavos et de Neveronių;
 
 –
 
@@ -1474,14 +1481,14 @@ le conseil des seniors (seniūnija) de Pelėdnagių;
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de
-Šalčininkai, les conseils des seniors (seniūnijos) de Baltosios Vokės, de
+Šalčininkai, les conseils des seniors (seniūnija) de Baltosios Vokės, de
 Pabarės, de Dainavos et de Kalesninkų;
 
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) de Varėna,
-les conseils des seniors (seniūnijos) de Valkininkų, de Jakėnų, de Matuizų,
-de Varėnos et de Vydenių;
+les conseils des seniors (seniūnija) de Valkininkų, de Jakėnų, de Matuizų, de
+Varėnos et de Vydenių;
 
 –
 
@@ -1489,32 +1496,15 @@ la commune (miesto savivaldybė, municipalité urbaine) de Jonava;
 
 –
 
+la commune (rajono savivaldybė, municipalité de district) d’Ignalina;
+
+–
+
 la commune (rajono savivaldybė, municipalité de district) de Kupiškis;
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) de Trakai.
-
-3.4
-
-Pologne
-
-Les zones suivantes en Pologne, situées dans la voïvodie (województwo) de Podlachie:
-–
-
-dans le district (powiat) de Bialystok, les communes (gminy) de Gródek et
-de Michałowo;
-
-–
-
-dans le district (powiat) de Sokółka, les communes (gminy) de Krynki, de
-Kuźnica, de Sokółka et de Szudziałowo.
-
-15
-
-916.443.107
-
-4
+la municipalité du district de Trakai;
 
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine
@@ -1522,6 +1512,10 @@ africaine: zones où la maladie est endémique
 
 Les zones suivantes en Italie:
 Toutes les zones de la Sardaigne.
+
+15
+
+916.443.107
 
 16
 
