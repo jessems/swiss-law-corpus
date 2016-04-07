@@ -3,13 +3,13 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2016-03-22"
-source: "https://www.lexfind.ch/tolv/123388/it"
+version: "2016-04-08"
+source: "https://www.lexfind.ch/tolv/123392/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
 
-2.4.1.8
+N 2.4.1.8
 Regolamento
 sulle deleghe di competenze decisionali
 (del 24 agosto 1994)
@@ -3542,11 +3542,24 @@ Delega a
 
 Reclamo
 
-Sezione circolazione fino a fr.
-30'000.–
-Segreteria generale fino a fr.
-50'000.–
+Sezione circolazione
+fino a fr. 30'000.–
+Segreteria generale
+fino a fr. 50'000.–
 Dipartimento fino a fr. 100'000.–
+
+NO
+
+acquisto abbigliamento ed equipaggiamento personale;
+acquisto, manutenzione e sostituzione di attrezzature e
+acquisto di materiale di consumo specifico delle
+Strutture carcerarie cantonali
+
+CdS
+
+Divisione della giustizia
+fino a fr. 30’000.–
+Dipartimento fino a fr. 50’000.–
 
 NO
 
@@ -3559,6 +3572,15 @@ Delega a
 Reclamo
 
 fino a fr. 30’000.– DI oltre CdS
+
+NO
+
+CdS
+
+Ufficiale e caposervizio fino a fr.
+10'000.–
+Comandante fino a fr. 30'000.–
+Dipartimento oltre
 
 NO
 
@@ -3617,15 +3639,6 @@ L
 19
 
 ogni spesa concernente la scuola aspiranti gendarmi
-
-CdS
-
-Ufficiale e caposervizio fino a fr.
-10'000.–
-Comandante fino a fr. 30'000.–
-Dipartimento oltre
-
-NO
 
 R
 
@@ -6427,5 +6440,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55; BU 2016, 184.
-L’allegato è aggiornato al 22 marzo 2016.
+2016, 19; BU 2016, 54-55; BU 2016, 184, BU 2016, 199.
+L’allegato è aggiornato al 8 aprile 2016.
