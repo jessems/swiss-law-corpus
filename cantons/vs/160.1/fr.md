@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/96575/fr"
+version: "2016-04-08"
+source: "https://www.lexfind.ch/tolv/96580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 -1-
 
 Loi
-sur les droits politiques
+sur les droits politiques (LcDP)
 du 13 mai 2004
 Le Grand Conseil du canton du Valais
 vu les articles 34, 39 et 136 de la Constitution fédérale et les articles 30 à 35,
@@ -2674,39 +2674,40 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi.
 3
 La présente loi est soumise au référendum facultatif.
 4
-Le Conseil d'Etat fixe la date de son entrée en vigueur.1
+Le Conseil d'Etat fixe la date de son entrée en vigueur.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 13
 mai 2004.
 Le président du Grand Conseil: Patrice Clivaz
 Le chef du Service parlementaire: Claude Bumann
-Approuvé par la Chancellerie fédérale le 21 octobre 2004 Les modifications
-du 12 décembre 2007 ont été approuvées par la Chancellerie fédérale le 20
-mars 2008
+Approuvé par la Chancellerie fédérale le 21 octobre 2004
+Les modifications du 12 décembre 2007 ont été approuvées par la
+Chancellerie fédérale le 20 mars 2008
 
 160.1
 - 47 Intitulé et modifications
-L sur les droits politiques du 13 mai 2004
+Loi sur les droits politiques (LcDP) du 13
+mai 2004
 1
-modification du 12 décembre 2007: a.: art.
-207; n.: art. 164bis, 208bis; n.t.: art. 16, 17,
-25, 26, 45, 55, 56, 59, 73, 118, 127, 128, 164,
-165, 167, 170, 172, 175, 178, 184, 185, 187,
-190, 199, 200, 206, 208, 224
+Modification du 12 décembre 2007
 2
-Modification du 8 mai 2008: n.t.: art. 200
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Modification du 8 mai 2008
+Modification par le Décret sur le mode
+d'élection du Grand Conseil du 9 mars 2016
+(RS/VS 160.101)
 
 Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 2004, 71
-BO No 51/2007
 
 Entrée en
 vigueur
-1.1.2005
-1.4.2008
+01.01.2005
 
+BO No 51/2007
 BO No 20/2008
+BO No 15/2016
 
-1.9.2008
+01.04.2008
+01.09.2008
+08.04.2016
