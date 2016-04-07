@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/96575/de"
+version: "2016-04-08"
+source: "https://www.lexfind.ch/tolv/96580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 -1-
 
 Gesetz
-über die politischen Rechte
+über die politischen Rechte (GpolR)
 vom 13. Mai 2004
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 34, 39 und 136 der Bundesverfassung und die Artikel
@@ -2944,17 +2944,15 @@ Durch die Bundeskanzlei genehmigt am 21. Oktober 2004
 Die Änderungen vom 12. Dezember 2007 wurden von der Bundeskanzlei am
 20. März 2008 genehmigt
 Titel und Änderungen
-G über die politischen Rechte vom 13. Mai
-2004
+Gesetz über die politischen Rechte (GpolR)
+vom 13. Mai 2004
 1
-Änderung vom 12. Dezember 2007: a.: Art.
-207; n.: Art. 164bis, 208bis; n.W.: Art. 16, 17,
-25, 26, 45, 55, 56, 59, 73, 118, 127, 128, 164,
-165, 167, 170, 172, 175, 178, 184, 185, 187,
-190, 199, 200, 206, 208, 224
+Änderung vom 12. Dezember 2007
 2
-Änderung vom 8. Mai 2008: n.W.: Art. 200
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+Änderung vom 8. Mai 2008
+Änderung durch das Dekret über den
+Wahlmodus des Grossen Rates vom 9. März
+2016 (SGS/VS 160.101)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -2962,12 +2960,12 @@ Veröffentlichung
 GS/VS 2004, 74
 
 Inkrafftreten
-1.1.2005
+01.01.2005
 
 Abl. Nr. 51/2007
-
-1.4.2008
-
 Abl. Nr. 20/2008
+Abl. Nr. 15/2016
 
-1.9.2008
+01.04.2008
+01.09.2008
+08.04.2016
