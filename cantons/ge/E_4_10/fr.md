@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170224/fr"
+version: "2016-04-09"
+source: "https://www.lexfind.ch/tolv/170225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -147,6 +147,27 @@ des mesures.
 5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services, à l’exception de celles prévues à
 l’alinéa 1, lettre d.
 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
+Art. 5A (9) Devoir d’information
+Coopération
+
+1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité et de l’économie et la direction de l’établissement d’exécution de la
+peine ou de la mesure, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives.
+Etat de nécessité
+
+2 Les médecins, les psychologues et tout autre intervenant thérapeutique informent sans délai le département de la sécurité et de l’économie ou la direction de l’établissement
+d’exécution de la peine ou de la mesure de tout fait dont ils ont connaissance et qui serait de nature à faire craindre pour la sécurité de la personne détenue, celle de l’établissement, du
+personnel, des intervenants et des codétenus ou celle de la collectivité, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts
+sauvegardés par une telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP).
+Evaluation de la dangerosité
+
+3 Les médecins, les psychologues et tout autre intervenant thérapeutique peuvent communiquer aux autorités compétentes, au sens des articles 3 et 5 de la présente loi ou à tout
+expert mandaté par elles, tout fait pertinent de nature à influencer la peine ou la mesure en cours, permettant d’évaluer le caractère dangereux d’une personne condamnée à une peine
+ou à une mesure, ou de se prononcer sur un éventuel allègement dans l’exécution de celle-ci. Ils doivent le faire sur requête spécifique et motivée desdites autorités.
+Levée du secret professionnel
+
+4 Lorsqu’une information est couverte par le secret professionnel et sous réserve de l’alinéa 2, la personne condamnée est consultée et doit préalablement donner son accord à sa
+transmission. En cas de refus, les médecins, les psychologues et tout autre intervenant thérapeutique saisissent la commission du secret professionnel instituée par la loi sur la santé,
+du 7 avril 2006.
 Art. 6 Conseil d’Etat
 1 Le Conseil d’Etat est compétent pour :
 a) édicter par voie de règlement les dispositions disciplinaires en matière d’exécution des peines et des mesures (art. 91, al. 3, CP);
@@ -181,6 +202,7 @@ l'autorisation préalable du Grand Conseil (art. 7, al. 2, lettre b, CPP).
 2 Le Ministère public demande l'autorisation de poursuivre.
 3 La décision du Grand Conseil est prise à la majorité absolue et sur présentation d'un rapport de la commission législative, qui aura notamment entendu celui qui fait l'objet de la
 demande d'autorisation de poursuivre.
+
 4 Le Grand Conseil délibère à huis clos.
 Art. 10A(4) Activités de la police, des agents de la police municipale et des membres du Corps des gardes-frontière
 En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
@@ -196,7 +218,6 @@ Art. 11 Autorités administratives compétentes en matière de contraventions
 2 Lorsque la loi désigne une autre autorité administrative (art. 17, al. 1, CPP), cette dernière est seule habilitée à poursuivre et juger les contraventions spécialement placées dans sa
 compétence.
 3 Pour garantir l'exercice uniforme de l'action publique (art. 16, al. 1, CPP), le Ministère public peut édicter des directives générales et abstraites à l'attention du service des
-
 contraventions.
 4 Aux fins d'application de la procédure ordinaire, le Ministère public peut dessaisir le service des contraventions tant que celui-ci n'a pas rendu d'ordonnance pénale (art. 357, al. 2,
 CPP) ou d'ordonnance de classement (art. 357, al. 3, CPP).
@@ -265,6 +286,7 @@ crime ou un délit (art. 217, al. 2, CPP);
 b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
 3 Sans préjudice des règles de compétence internes à la police, le Conseil d'Etat peut réserver par règlement la décision ou la prise d'autres mesures de contrainte à des fonctionnaires
 de police titulaires d'un grade ou d'une fonction déterminés.
+
 Art. 27 Récompense
 1 Le Ministère public peut offrir publiquement une récompense aux particuliers qui apportent une contribution déterminante aux recherches (art. 211, al. 2, CPP).
 2 Le montant maximal de la récompense et les modalités de son versement font l'objet d'un règlement du Conseil d'Etat.
@@ -278,7 +300,6 @@ Art. 30 Recours
 1 Les décisions et les mesures relatives à l’exécution de la détention provisoire ou de la détention pour des motifs de sûreté peuvent faire l’objet d’un recours auprès de la chambre
 pénale de recours de la Cour de justice (art. 235, al. 5, CPP).
 2 Les articles 379 à 397 CPP s’appliquent par analogie.
-
 Art. 31 Morts suspectes
 Sont soumis à l'obligation d'annoncer sur-le-champ à la police ou au Ministère public les cas de mort suspecte (art. 253, al. 4, CPP) :
 a) les médecins, en particulier le médecin qui a constaté le décès et le médecin traitant;
@@ -346,6 +367,7 @@ Le Tribunal d’application des peines et des mesures statue dans les cas visés
 Art. 42(1) Cour de justice
 1 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre :
 a) les décisions rendues par le département de la sécurité et de l’économie (8), ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les articles 379 à 397
+
 CPP s’appliquant par analogie;
 b) les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
 2 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant
@@ -361,7 +383,6 @@ a) l’autorité compétente (art. 4, 5 et 9 DPMin);
 b) l’autorité pénale des mineurs (art. 20 DPMin);
 c) l’autorité de jugement (art. 10 à 14, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1, 4 et 5, 25, 26, 31, al. 1 à 3 et 5, 32, al. 4, 34 et 35 DPMin) dans le cadre de la procédure
 de l’ordonnance pénale (art. 32, al. 1, PPMin);
-
 d) l’autorité d’exécution (art 16, 17, 18, al. 1, phr. 1, 19, 23, al. 4 et 5, 24, al. 2 et 3, 28, 29 et 31, al. 1 et 3, DPMin, en relation avec l’art. 42, al. 1, PPMin).
 2 Le juge du Tribunal des mineurs est compétent pour :
 a) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou
@@ -430,6 +451,7 @@ Art. 58 Perquisition
 2 Par une délégation écrite, il peut se faire remplacer par un fonctionnaire de police.
 Art. 59 Mandat d’arrêt et mise en liberté provisoire
 Le juge du Tribunal des mineurs est compétent pour :
+
 a) entendre la personne arrêtée provisoirement et décerner le mandat d’arrêt ou ordonner sa mise en liberté (art. 51, al. 3 à 5, DPA);
 b) recevoir l’avis de maintien de la plainte contre la mise en liberté de la personne arrêtée provisoirement (art. 51, al. 6, phr. 2, DPA);
 c) décerner le mandat d’arrêt (art. 53, al. 2, DPA);
@@ -445,7 +467,6 @@ Art. 60 Mesures provisoires
 Les autorités désignées dans le présent titre sont compétentes pour ordonner les mesures provisoires préalables à leurs décisions (art. 18, al. 1, EIMP).
 Art. 61 Suspension et reprise de l’action pénale
 La suspension et la reprise de l’action pénale à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
-
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 Art. 62 Suspension et reprise de l’exécution d’une sanction
@@ -517,6 +538,7 @@ g) statuer sur l’application du droit étranger (art. 65 EIMP);
 h) statuer sur la présence de personnes qui participent à la procédure à l’étranger (art. 65a EIMP);
 i) statuer sur la faculté des ayants droit de participer à la procédure d’entraide et de consulter le dossier (art. 80b EIMP);
 j) recevoir le consentement des ayants droit à l’exécution simplifiée de l’entraide et clore la procédure (art. 80c EIMP);
+
 k) statuer sur l’octroi et l’étendue de l’entraide aux termes d’une décision motivée de clôture (art. 80d EIMP).
 
 Chapitre IV Délégation de la poursuite pénale
@@ -531,7 +553,6 @@ Art. 76 Procédure pénale des majeurs
 Le Ministère public est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 91, al. 2, EIMP).
-
 Art. 77 Procédure pénale des mineurs
 Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin), le juge du Tribunal des mineurs est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
@@ -603,6 +624,7 @@ Art. 84 Approbation de l’effacement de profils d’ADN
 L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1, LPADN) par :
 a) le Tribunal des mesures de contrainte;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
+
 Art. 85(1) Identification de personnes en dehors d’une procédure pénale
 1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1 en relation avec al. 5, LPADN) pour ordonner :
 a) l’établissement d’un profil d’ADN à partir d’échantillons provenant de personnes décédées (art. 6, al. 1, lettre a, LPADN);
@@ -659,6 +681,7 @@ Entrée en vigueur
 26.04.2013
 03.06.2013
 15.05.2014
+04.02.2016
 
 03.09.2012
 01.01.2013
@@ -667,6 +690,7 @@ Entrée en vigueur
 01.10.2013
 03.06.2013
 15.05.2014
+09.04.2016
 
 Modifications :
 1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
@@ -679,3 +703,4 @@ a. : 3/ze, 11/5
 6. n.t. : 25/a
 7. n.t. : rectification selon 7C/1, B 2 05 (49/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
+9. n. : 5A
