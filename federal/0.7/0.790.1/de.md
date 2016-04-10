@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Übereinkommen vom 22. April 1968 über die Rettung und die Rückführung von Raumfahrern sowie die Rückgabe von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2010-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20100204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20100204-de-pdf-a.pdf"
+version: "2016-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20160411/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20160411-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 2. Oktober 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969
 In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 4. Februar 2010)
+(Stand am 11. April 2016)
 
 Die Vertragsparteien,
 Eingedenk der grossen Bedeutung des Vertrags3 über die Grundsätze zur Regelung
@@ -35,6 +35,7 @@ In dem Wunsch, die internationale Zusammenarbeit bei der friedlichen Erforschung
 und Nutzung des Weltraums zu fördern,
 Bewegt von Gefühlen der Menschlichkeit,
 Sind wie folgt übereingekommen:
+
 Art. 1
 Erfährt oder entdeckt eine Vertragspartei, dass die Besatzung eines Raumfahrzeugs
 in einem ihrer Hoheitsgewalt unterstehenden Gebiet oder auf hoher See oder an
@@ -101,7 +102,7 @@ Vertragspartei auf Wunsch der Startbehörde und mit deren Hilfe, wenn dies verla
 2
 
 Rettung und Rückführung von Raumfahrern sowie Rückgabe
-von in den Weltraum gestarteten Gegenständen
+von in den Weltraum gestarteten Gegenständen. Übereink.
 
 0.790.1
 
@@ -177,9 +178,9 @@ SR 0.120
 0.790.1
 
 Rettung und Rückführung von Raumfahrern sowie Rückgabe
-von in den Weltraum gestarteten Gegenständen
+von in den Weltraum gestarteten Gegenständen. Übereink.
 
-Geltungsbereich am 4. Februar 20105
+Geltungsbereich am 11. April 20165
 Vertragsstaaten
 
 Ratifikation6
@@ -223,12 +224,12 @@ Chile
 8. Oktober 1981
 China
 20. Dezember 1988 B
-Hongkonga
+Hongkong a
 3. Juni
 1997
+Macau b
 13. Oktober
 1999
-Macaub
 Dänemark
 6. Mai
 1969
@@ -271,6 +272,7 @@ Guyana
 1969
 
 5
+
 6
 
 Inkrafttreten
@@ -323,8 +325,9 @@ Inkrafttreten
 30. Mai
 1969
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1970 95, 1973 596, 1979 1564, 1982 1737, 1985 1692, 1987 1218, 1990 1995,
+2005 1631, 2010 603 und 2016 1239. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 Die Ratifikations- oder Beitrittsurkunden oder Nachfolgeerklärungen werden bei den
 Regierungen der Vereinigten Staaten von Amerika, des Vereinigten Königreichs und der
 Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten
@@ -340,7 +343,7 @@ Weltraumrecht
 
 Vertragsstaaten
 
-Ratifikation6
+Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
@@ -358,12 +361,15 @@ Japan
 Kamerun
 Kanada
 Kasachstan
+Katar
 Korea (Süd-)
+Kroatien
 Kuba
 Kuwait*
 Laos
 Libanon
 Libyen
+Litauen
 Madagaskar
 Malediven
 Marokko
@@ -375,7 +381,10 @@ Nepal
 Neuseeland
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -384,11 +393,6 @@ Pakistan
 Papua-Neuguinea
 Peru
 Polen
-Portugal
-Rumänien*
-Russland
-Sambia
-San Marino
 
 9. Juli
 1979 B
@@ -411,8 +415,12 @@ San Marino
 1975
 11. Juli
 1998 B
+13. März
+2012 B
 4. April
 1969
+18. Mai
+1994 N
 3. April
 1984 B
 7. Juni
@@ -421,6 +429,8 @@ San Marino
 31. März
 1969
 10. Dezember 2009 B
+25. März
+2013 B
 11. Februar
 1969
 3. April
@@ -440,34 +450,10 @@ San Marino
 1969
 17. Februar
 1981
-20. Dezember 1985
 17. Februar
 1981
-15. Januar
-1969
-26. Februar
-1973
-20. April
-1970
-19. Februar
-1970
-17. Oktober
-1973 B
-27. Oktober
-1980 B
-21. März
-1979 B
-14. Februar
-1969
-25. März
-1970
-28. Juni
-1971
-3. Dezember 1968
-20. August
-1973 B
-10. August
-1970
+17. Februar
+1981
 
 9. Juli
 1979
@@ -489,8 +475,11 @@ San Marino
 1975
 11. Juli
 1998
+13. März
+2012
 4. April
 1969
+8. Oktober 1991
 3. April
 1984
 7. Juni
@@ -499,6 +488,8 @@ San Marino
 31. März
 1969
 10. Dezember 2009
+25. März
+2013
 11. Februar
 1969
 3. April
@@ -517,49 +508,75 @@ San Marino
 1969
 17. Februar
 1981
-1. Januar
-1986
 17. Februar
 1981
+17. Februar
+1981
+
+17. Februar
+17. Februar
 15. Januar
-1969
 26. Februar
-1973
 20. April
-1970
 19. Februar
-1970
-17. Oktober 1973
-27. Oktober 1980
+17. Oktober
+27. Oktober
 21. März
-1979
 14. Februar
-1969
-25. März
-1970
-28. Juni
-1971
-3. Dezember 1968
-20. August
-1973
-10. August
-1970
+
+17. Februar
+17. Februar
+15. Januar
+26. Februar
+20. April
+19. Februar
+17. Oktober
+27. Oktober
+21. März
+14. Februar
 
 6
+
+1981
+1981
+1969
+1973
+1970
+1970
+1973 B
+1980 B
+1979 B
+1969
+
+1981
+1981
+1969
+1973
+1970
+1970
+1973
+1980
+1979
+1969
 
 0.790.1
 
 Rettung und Rückführung von Raumfahrern sowie Rückgabe
-von in den Weltraum gestarteten Gegenständen
+von in den Weltraum gestarteten Gegenständen. Übereink.
 
 Vertragsstaaten
 
-Ratifikation6
+Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Portugal
+Rumänien*
+Russland
+Sambia
+San Marino
 Schweden
 Schweiz
 Serbien
@@ -575,7 +592,7 @@ Thailand
 Tonga
 Tschechische Republik
 Tunesien
-Türkei
+Türkei*
 Ukraine
 Ungarn**
 Uruguay
@@ -587,6 +604,15 @@ Souveränität des Vereinigten
 Königreichs
 Zypern
 
+25. März
+1970
+28. Juni
+1971
+3. Dezember 1968
+20. August
+1973 B
+10. August
+1970
 21. Juli
 1969 B
 18. Dezember 1969
@@ -624,6 +650,15 @@ Zypern
 3. Dezember 1968
 3. Dezember 1968
 
+25. März
+1970
+28. Juni
+1971
+3. Dezember 1968
+20. August
+1973
+10. August
+1970
 21. Juli
 1969
 18. Dezember 1969
@@ -667,33 +702,51 @@ Zypern
 3. Dezember 1968
 17. Dezember 1970
 
-*
-**
-
-a
-
-b
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
-Vom 3. Dez. 1968 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internetseite der Regierung Vereinigten Königreichs:
+www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary#space eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
+a Vom 3. Dez. 1968 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 25. März 1970 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
 
 7
 
 0.790.1
 
+Vertragsstaaten
+
+b
+
 8
+
+Weltraumrecht
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vom 25. März 1970 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
+Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch
+in der SAR Macau anwendbar.
+
+Rettung und Rückführung von Raumfahrern sowie Rückgabe
+von in den Weltraum gestarteten Gegenständen. Übereink.
+
+0.790.1
+
+9
+
+0.790.1
+
+10
 
 Weltraumrecht
