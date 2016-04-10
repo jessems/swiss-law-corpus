@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Accord du 22 avril 1968 sur le sauvetage des astronautes, le retour des astronautes et la restitution des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2010-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20100204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20100204-fr-pdf-a.pdf"
+version: "2016-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20160411/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20160411-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,21 +23,22 @@ Approuvé par l’Assemblée fédérale le 2 octobre 19691
 Instrument de ratification déposé par la Suisse le 18 décembre 1969
 Entrée en vigueur pour la Suisse le 18 décembre 1969
 
-(Etat le 4
+(Etat le 11
 
-février 2010)
+avril 2016)
 
 Les Parties contractantes,
-Notant l’importance considérable du Traité2 sur les principes régissant les activités
+notant l’importance considérable du Traité2 sur les principes régissant les activités
 des Etats en matière d’exploration et d’utilisation de l’espace extra-atmosphérique, y
 compris la Lune et les autres corps célestes, qui prévoit que toute l’assistance possible sera prêtée aux astronautes en cas d’accident, de détresse ou d’atterrissage forcé,
 que le retour des astronautes sera effectué promptement et en toute sécurité, et que
 les objets lancés dans l’espace extra-atmosphérique seront restitués,
-Désireuses de développer et de matérialiser davantage encore ces obligations,
-Soucieuses de favoriser la coopération internationale en matière d’exploration et
+désireuses de développer et de matérialiser davantage encore ces obligations,
+soucieuses de favoriser la coopération internationale en matière d’exploration et
 d’utilisation pacifiques de l’espace extra-atmosphérique,
-Animées par des sentiments d’humanité,
-Sont convenues de ce qui suit;
+animées par des sentiments d’humanité,
+sont convenues de ce qui suit;
+
 Art. 1
 Chaque Partie contractante qui apprend ou constate que l’équipage d’un engin spatial a été victime d’un accident, ou se trouve en détresse, ou a fait un atterrissage
 forcé ou involontaire sur un territoire relevant de sa juridiction ou un amerrissage
@@ -45,15 +46,9 @@ forcé en haute mer, ou a atterri en tout autre lieu qui ne relève pas de la ju
 d’un Etat,
 a.
 
-En informera immédiatement l’autorité de lancement ou, si elle ne peut
+en informera immédiatement l’autorité de lancement ou, si elle ne peut
 l’identifier et communiquer immédiatement avec elle, diffusera immédiatement cette information par tous les moyens de communication appropriés
 dont elle dispose;
-
-b.
-
-En informera immédiatement le Secrétaire général de l’Organisation des
-Nations Unies à qui il appartiendra de diffuser cette information sans délai
-par tous les moyens de communication appropriés dont il dispose.
 
 RO 1970 99; FF 1969 I 865
 1
@@ -64,8 +59,13 @@ RS 0.790
 1
 
 0.790.1
+b.
 
 Droit spatial
+
+en informera immédiatement le Secrétaire général de l’Organisation des
+Nations Unies à qui il appartiendra de diffuser cette information sans délai
+par tous les moyens de communication appropriés dont il dispose.
 
 Art. 2
 Dans le cas où, par suite d’un accident, de détresse ou d’un atterrissage forcé ou involontaire, l’équipage d’un engin spatial atterrit sur un territoire relevant de la juridiction d’une Partie contractante, cette dernière prendra immédiatement toutes les
@@ -98,17 +98,15 @@ l’Organisation des Nations Unies.
 2. Chaque Partie contractante qui exerce sa juridiction sur le territoire sur lequel a
 été découvert un objet spatial ou des éléments constitutifs dudit objet prendra, sur la
 demande de l’autorité de lancement et avec l’assistance de cette autorité, si elle est
-demandée, les mesures qu’elle jugera possibles pour récupérer l’objet ou ses éléments constitutifs.
-
 2
 
 Sauvetage et retour des astronautes ainsi que la restitution des objets
-lancés dans l’espace extra-atmosphérique
+lancés dans l’espace extra-atmosphérique. Ac.
 
 0.790.1
 
-3. Sur la demande de l’autorité de lancement, les objets lancés dans l’espace
-extra-atmosphérique ou les éléments constitutifs desdits objets trouvés au-delà des
+demandée, les mesures qu’elle jugera possibles pour récupérer l’objet ou ses éléments constitutifs.
+3. Sur la demande de l’autorité de lancement, les objets lancés dans l’espace extra-atmosphérique ou les éléments constitutifs desdits objets trouvés au-delà des
 limites territoriales de l’autorité de lancement seront remis aux représentants de
 l’autorité de lancement ou tenus à leur disposition, ladite autorité devant fournir, sur
 demande, des données d’identification avant que ces objets ne lui soient restitués.
@@ -139,9 +137,6 @@ désignés comme étant les gouvernements dépositaires.
 3. Le présent Accord entrera en vigueur lorsque cinq gouvernements, y compris
 ceux qui sont désignés comme étant les gouvernements dépositaires aux termes du
 présent Accord, auront déposé leurs instruments de ratification.
-4. Pour les Etats dont les instruments de ratification ou d’adhésion seront déposés
-après l’entrée en vigueur du présent Accord, celui-ci prendra effet à la date du dépôt
-de leurs instruments de ratification ou d’adhésion.
 
 3
 
@@ -149,6 +144,9 @@ de leurs instruments de ratification ou d’adhésion.
 
 Droit spatial
 
+4. Pour les Etats dont les instruments de ratification ou d’adhésion seront déposés
+après l’entrée en vigueur du présent Accord, celui-ci prendra effet à la date du dépôt
+de leurs instruments de ratification ou d’adhésion.
 5. Les gouvernements dépositaires informeront sans délai tous les Etats qui auront
 signé le présent Accord ou y auront adhéré de la date de chaque signature, de la date
 du dépôt de chaque instrument de ratification du présent Accord ou d’adhésion au
@@ -184,9 +182,9 @@ RS 0.120
 0.790.1
 
 Sauvetage et retour des astronautes ainsi que la restitution des objets
-lancés dans l’espace extra-atmosphérique
+lancés dans l’espace extra-atmosphérique. Ac.
 
-Champ d’application le 4 février 20104
+Champ d’application le 11 avril 20164
 Etats parties
 
 Ratification5
@@ -213,10 +211,11 @@ Cameroun
 Canada
 Chili
 Chine
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Chypre
 Corée (Sud)
+Croatie
 Cuba
 Danemark
 Egypte
@@ -248,6 +247,7 @@ Etats-Unis
 13 octobre
 17 décembre
 4 avril
+18 mai
 3 avril
 6 mai
 11 décembre
@@ -257,6 +257,7 @@ Etats-Unis
 3 décembre
 
 4
+
 5
 
 Entrée en vigueur
@@ -284,6 +285,7 @@ Entrée en vigueur
 1999
 1970
 1969
+1994 S
 1984 A
 1969
 1968
@@ -315,6 +317,7 @@ Entrée en vigueur
 20 décembre
 17 décembre
 4 avril
+8 octobre
 3 avril
 6 mai
 11 décembre
@@ -346,6 +349,7 @@ Entrée en vigueur
 1999
 1970
 1969
+1991
 1984
 1969
 1968
@@ -354,8 +358,10 @@ Entrée en vigueur
 2001
 1968
 
+RO 1970 99, 1973 595, 1979 1564, 1982 1737, 1985 1692, 1987 1218, 1990 1995, 2005
+1631, 2010 603, 2016 1239.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 Les instruments de ratification ou d’adhésion ou les déclarations de succession sont
 déposés auprès des Gouvernements des Etats-Unis, du Royaume-Uni et de la Fédération
 de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou
@@ -400,6 +406,7 @@ Koweït*
 Laos
 Liban
 Libye
+Lituanie
 Madagascar
 Maldives
 Maroc
@@ -415,11 +422,10 @@ Nouvelle-Zélande
 Pakistan
 Papouasie-Nouvelle-Guinée
 Pays-Bas
-Antilles néerlandaises
 Aruba
-Pérou
-Pologne
-Portugal
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 
 19 décembre
 14 juillet
@@ -445,6 +451,7 @@ Portugal
 27 novembre
 31 mars
 10 décembre
+25 mars
 11 février
 3 avril
 20 novembre
@@ -461,14 +468,7 @@ Portugal
 27 octobre
 17 février
 17 février
-20 décembre
-21 mars
-14 février
-25 mars
-
-6
-
-Entrée en vigueur
+17 février
 
 2005
 1972 S
@@ -494,6 +494,7 @@ Entrée en vigueur
 1972
 1969
 2009 A
+2013 A
 1969
 1970
 1970
@@ -510,10 +511,7 @@ Entrée en vigueur
 1980 A
 1981
 1981
-1985
-1979 A
-1969
-1970
+1981
 
 19 décembre
 10 octobre
@@ -539,6 +537,7 @@ Entrée en vigueur
 27 novembre
 31 mars
 10 décembre
+25 mars
 11 février
 3 avril
 20 novembre
@@ -555,10 +554,7 @@ Entrée en vigueur
 27 octobre
 17 février
 17 février
-1er janvier
-21 mars
-14 février
-25 mars
+17 février
 
 2005
 1970
@@ -584,6 +580,7 @@ Entrée en vigueur
 1972
 1969
 2009
+2013
 1969
 1970
 1970
@@ -600,15 +597,24 @@ Entrée en vigueur
 1980
 1981
 1981
-1986
-1979
-1969
-1970
+1981
+
+17 février
+
+1981
+
+17 février
+
+1981
+
+6
+
+Entrée en vigueur
 
 0.790.1
 
 Sauvetage et retour des astronautes ainsi que la restitution des objets
-lancés dans l’espace extra-atmosphérique
+lancés dans l’espace extra-atmosphérique. Ac.
 
 Etats parties
 
@@ -617,13 +623,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Sint Maarten
+Pérou
+Pologne
+Portugal
+Qatar
 République tchèque
 Roumanie*
 Royaume-Uni
 Anguilla
-Territoires sous la
-souveraineté territoriale
-du Royaume-Uni
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
 Russie
 Saint-Marin
 Saint-Vincent-et-les Grenadines
@@ -638,26 +650,46 @@ Syrie
 Thaïlande
 Tonga
 Tunisie
-Turquie
+Turquie*
 Ukraine
 Uruguay
 Zambie
 
+17 février
+21 mars
+14 février
+25 mars
+13 mars
 29 septembre
 28 juin
 3 décembre
 3 décembre
 
+1981
+1979 A
+1969
+1970
+2012 A
 1993 S
 1971
 1968
 1968
 
+17 février
+21 mars
+14 février
+25 mars
+13 mars
 1er janvier
 28 juin
 3 décembre
 3 décembre
 
+1981
+1979
+1969
+1970
+2012
 1993
 1971
 1968
@@ -743,31 +775,21 @@ Zambie
 1969
 1973
 
-*
-**
-
-a
-
-b
-
-Entrée en vigueur
-
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Du 3 déc. 1968 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
+a Du 3 déc. 1968 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire
-de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 25 mars 1970 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
+b Du 25 mars 1970 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la RAS
+Macao à partir du 20 déc. 1999.
 
 7
 

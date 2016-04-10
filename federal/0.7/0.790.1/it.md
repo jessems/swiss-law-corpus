@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Accordo del 22 aprile 1968 sul salvataggio ed il ricupero dei cosmonauti nonché sulla restituzione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2010-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20100204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20100204-it-pdf-a.pdf"
+version: "2016-04-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20160411/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20160411-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 2 ottobre 19692
 Strumento di ratificazione depositato dalla Svizzera il 18 dicembre 1969
 Entrato in vigore per la Svizzera il 18 dicembre 1969
 
-(Stato 4 febbraio 2010)
+(Stato 11 aprile 2016)
 
 Gli Stati partecipi del presente Accordo,
 riconosciuta l’importanza considerevole del Trattato3 sulle norme per l’esplorazione
@@ -36,6 +36,7 @@ desiderosi di promuovere la cooperazione tra gli Stati nel campo dell’esploraz
 dell’utilizzazione dello spazio extra-atmosferico,
 animati da sentimenti umanitari,
 hanno convenuto quanto segue:
+
 Art. 1
 Ogni Parte contraente che apprende o costata che l’equipaggio di un veicolo spaziale
 è stato vittima di un incidente, si trova in difficoltà, o ha compiuto un atterraggio di
@@ -50,8 +51,7 @@ cui può disporre;
 
 RU 1970 99; FF 1969 I 645
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1970 89
 3
@@ -98,7 +98,7 @@ dell’Organizzazione delle Nazioni Unite.
 2
 
 Salvataggio e ricupero dei cosmonauti nonché restituzione
-degli oggetti lanciati nello spazio extra-atmosferico
+degli oggetti lanciati nello spazio extra-atmosferico. Acc.
 
 0.790.1
 
@@ -175,9 +175,9 @@ RS 0.120
 0.790.1
 
 Salvataggio e ricupero dei cosmonauti nonché restituzione
-degli oggetti lanciati nello spazio extra-atmosferico
+degli oggetti lanciati nello spazio extra-atmosferico. Acc.
 
-Campo di applicazione il 4 febbraio 20105
+Campo d’applicazione l’11 aprile 20165
 Stati partecipanti
 
 Ratifica6
@@ -202,10 +202,11 @@ Canada
 Ceca, Repubblica
 Cile
 Cina
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Cipro
 Corea (Sud)
+Croazia
 Cuba
 Danimarca
 Ecuador
@@ -218,7 +219,6 @@ Finlandia
 Francia
 Gabon
 Gambia
-Germania
 
 26 dicembre
 26 marzo
@@ -241,6 +241,7 @@ Germania
 13 ottobre
 17 dicembre
 4 aprile
+18 maggio
 3 aprile
 6 maggio
 7 marzo
@@ -253,9 +254,9 @@ Germania
 31 dicembre
 2 aprile
 26 luglio
-17 febbraio
 
 5
+
 6
 
 Entrata in vigore
@@ -281,6 +282,7 @@ Entrata in vigore
 1999
 1970
 1969
+1994 S
 1984 A
 1969
 1969
@@ -293,7 +295,6 @@ Entrata in vigore
 1975 A
 1969 A
 1968 A
-1972
 
 1° novembre
 26 marzo
@@ -316,6 +317,7 @@ Entrata in vigore
 20 dicembre
 17 dicembre
 4 aprile
+8 ottobre
 3 aprile
 6 maggio
 7 marzo
@@ -328,7 +330,6 @@ Entrata in vigore
 31 dicembre
 2 aprile
 3 dicembre
-17 febbraio
 
 1981
 1969
@@ -351,6 +352,7 @@ Entrata in vigore
 1999
 1970
 1969
+1991
 1984
 1969
 1969
@@ -363,13 +365,14 @@ Entrata in vigore
 1975
 1969
 1968
-1972
 
+RU 1970 99, 1973 597, 1979 1564, 1982 1737, 1985 1692, 1987 1218, 1990 1995, 2005
+1631, 2010 603 e 2016 1239.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-Gli strumenti di ratifica o di adesione o le dichiarazioni di successione sono stati
-depositati presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa,
-sia simultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi precitati. Le date si riferiscono alla prima ratifica, adesione o dichiarazione di successione.
+DFAE (www.dfae.admin.ch/trattati).
+Gli strumenti di ratifica, di adesione o le dichiarazioni di successione, sono stati depositati
+presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa, sia simultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi precitati. Le
+date si riferiscono alla prima ratifica, adesione o dichiarazione di successione.
 
 5
 
@@ -379,11 +382,12 @@ Diritto spaziale
 
 Stati partecipanti
 
-Ratifica6
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Germania
 Giappone
 Grecia
 Guinea-Bissau
@@ -401,6 +405,7 @@ Kuwait*
 Laos
 Libano
 Libia
+Lituania
 Madagascar
 Maldive
 Marocco
@@ -414,21 +419,19 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Papua Nuova Guinea
 Perù
 Polonia
 Portogallo
-Regno Unito
-Anguilla
-Territori sotto la sovranità
-territoriale del Regno Unito
-Romania*
-Russia
-Saint Vincent e Grenadine
+Qatar
 
+17 febbraio
 20 giugno
 7 luglio
 14 ottobre
@@ -446,6 +449,7 @@ Saint Vincent e Grenadine
 27 novembre
 31 marzo
 10 dicembre
+25 marzo
 11 febbraio
 3 aprile
 20 novembre
@@ -460,15 +464,9 @@ Saint Vincent e Grenadine
 8 luglio
 17 febbraio
 17 febbraio
-20 dicembre
-17 ottobre
-27 ottobre
-21 marzo
-14 febbraio
-25 marzo
-3 dicembre
-3 dicembre
+17 febbraio
 
+1972
 1983 A
 1975
 1976 A
@@ -486,6 +484,7 @@ Saint Vincent e Grenadine
 1972
 1969
 2009 A
+2013 A
 1969
 1970
 1970
@@ -500,15 +499,9 @@ Saint Vincent e Grenadine
 1969
 1981
 1981
-1985
-1973 A
-1980 A
-1979 A
-1969
-1970
-1968
-1968
+1981
 
+17 febbraio
 20 giugno
 7 luglio
 14 ottobre
@@ -526,6 +519,7 @@ Saint Vincent e Grenadine
 27 novembre
 31 marzo
 10 dicembre
+25 marzo
 11 febbraio
 3 aprile
 20 novembre
@@ -540,15 +534,9 @@ Saint Vincent e Grenadine
 8 luglio
 17 febbraio
 17 febbraio
-1° gennaio
-17 ottobre
-27 ottobre
-21 marzo
-14 febbraio
-25 marzo
-3 dicembre
-3 dicembre
+17 febbraio
 
+1972
 1983
 1975
 1976
@@ -566,6 +554,7 @@ Saint Vincent e Grenadine
 1972
 1969
 2009
+2013
 1969
 1970
 1970
@@ -580,34 +569,43 @@ Saint Vincent e Grenadine
 1969
 1981
 1981
-1986
+1981
+
+17 febbraio
+17 febbraio
+17 ottobre
+27 ottobre
+21 marzo
+14 febbraio
+25 marzo
+13 marzo
+
+1981
+1981
+1973 A
+1980 A
+1979 A
+1969
+1970
+2012 A
+
+17 febbraio
+17 febbraio
+17 ottobre
+27 ottobre
+21 marzo
+14 febbraio
+25 marzo
+13 marzo
+
+1981
+1981
 1973
 1980
 1979
 1969
 1970
-1968
-1968
-
-3 dicembre
-28 giugno
-3 dicembre
-13 maggio
-
-1968
-1971
-1968
-1999 S
-
-3 dicembre
-28 giugno
-3 dicembre
-3 dicembre
-
-1968
-1971
-1968
-1968
+2012
 
 6
 
@@ -616,15 +614,24 @@ Entrata in vigore
 0.790.1
 
 Salvataggio e ricupero dei cosmonauti nonché restituzione
-degli oggetti lanciati nello spazio extra-atmosferico
+degli oggetti lanciati nello spazio extra-atmosferico. Acc.
 
 Stati partecipanti
 
-Ratifica6
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Regno Unito
+Anguilla
+Territori sotto la sovranità
+territoriale del Regno Unito
+Romania*
+Russia
+Saint Vincent e Grenadine
 San Marino
 Seicelle
 Serbia
@@ -640,12 +647,28 @@ Swaziland
 Thailandia
 Tonga
 Tunisia
-Turchia
+Turchia*
 Ucraina
 Ungheria**
 Uruguay
 Zambia
 
+3 dicembre
+3 dicembre
+
+1968
+1968
+
+3 dicembre
+3 dicembre
+
+1968
+1968
+
+3 dicembre
+28 giugno
+3 dicembre
+13 maggio
 10 agosto
 5 gennaio
 27 aprile
@@ -667,15 +690,10 @@ Zambia
 25 febbraio
 20 agosto
 
-*
-**
-
-a
-
-b
-
-Entrata in vigore
-
+1968
+1971
+1968
+1999 S
 1970
 1978 A
 1992 S
@@ -697,6 +715,10 @@ Entrata in vigore
 1969
 1973 A
 
+3 dicembre
+28 giugno
+3 dicembre
+3 dicembre
 10 agosto
 5 gennaio
 1° marzo
@@ -718,6 +740,10 @@ Entrata in vigore
 25 febbraio
 20 agosto
 
+1968
+1971
+1968
+1968
 1970
 1978
 1971
@@ -739,19 +765,17 @@ Entrata in vigore
 1969
 1973
 
-Riserve e dichiarazioni.
-Obiezioni.
-Riserve, dichiarazione ed obiezioni, non sono pubblicate nella RU. I testi, in lingua
-inglese, delle stesse possono essere ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.
-Dal 3 dic. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
-Dal 25 mar. 1970 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in inglese,
+può essere consultato sul sito Internet del Governo del Regno Unito:
+www.gov.uk/government/collections/treaties-for-which-the-uk-is-depositary#space oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+a Dal 3 dic. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
+dal 1° lug. 1997.
+b Dal 25 mar. 1970 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
 20 dic. 1999.
 
 7
