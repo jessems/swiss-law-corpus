@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-03-22"
-source: "https://www.lexfind.ch/tolv/123936/it"
+version: "2016-04-11"
+source: "https://www.lexfind.ch/tolv/123937/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -584,13 +584,29 @@ Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), sottoscritto tra l’Associ
 ambito socio-sanitario (ACAS) e HSK per quanto attiene alle cure acute e transitorie - 22 marzo
 2016 (BU 2016, 221).
 DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle prestazioni
-ambulatoriali presso istituti ospedalieri privati - 22 marzo 2016 ( BU 2016, 222).
-DE conc. la convenzione sottoscrittra tra i fisioterapisti rappresentati da physioswiss, la
+ambulatoriali presso istituti ospedalieri privati - 22 marzo 2016 (BU 2016, 222).
+DE conc. la convenzione sottoscritta tra i fisioterapisti rappresentati da physioswiss, la
 Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e il gruppo CSS Assicurazione - 22 marzo
 2016 (BU 2016, 223).
 DE conc. l’accordo tariffale sottoscritto tra la Clinica Hildebrand, Brissago e tarifsuisse - 22 marzo
 2016 (BU 2016, 224).
 
+DE concernente la convenzione e i relativi allegati stipulati tra la Clinica Sant’Anna, Sorengo e gli
+assicuratori malattie - 11 aprile 2016 (BU 2016, 277).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra l’Istituto di prevenzione e riabilitazione
+cardiocircolatoria ambulatoriale (IRCAm), sedi di Muralto e Vezia, e la Cooperativa di acquisti
+Helsana, Sanitas, CPT (HSK), per la riabilitazione cardiaca ambulatoriale e la riabilitazione
+ambulatoriale agli arti inferiori per malattia occlusiva arteriosa periferica (MAP) ai sensi
+dell’Ordinanza sulle prestazioni (OPre) - 11 aprile 2016 (BU 2016, 278).
+DE conc. il contratto di adesione alla convenzione amministrativa tra CURAVIVA Svizzera e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), sottoscritto tra l’Associazione dei Comuni in
+ambito socio-sanitario (ACAS) e HSK per quanto attiene alle cure in strutture diurne e notturne 11 aprile 2016 (BU 2016, 279).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione dei Comuni in ambito
+socio-sanitario (ACAS) e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), riguardanti la
+remunerazione di trasporti indicati dal profilo medico conformemente alla legge federale
+sull’assicurazione malattie (LAMal) - 11 aprile 2016 (BU 2016, 280).
+DE conc. la convenzione e i relativi allegati stipulati tra la Clinica Ars Medica, Gravesano e gli
+assicuratori malattie - 11 aprile 2016 (BU 2016, 281).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
 091/814.30.10.
