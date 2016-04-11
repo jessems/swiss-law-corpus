@@ -3,191 +3,347 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/3121/de"
+version: "2016-04-12"
+source: "https://www.lexfind.ch/tolv/3122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 1
 
 412.011
 
 Standeskommissionsbeschluss
 zur Gymnasialverordnung
-vom 14. August 20061
+vom 12. April 2016
 
-Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 3 Abs. 3 und 4, Art. 4 Abs. 3, Art. 12 Abs. 1 und Art. 15 Abs. 1 der
-Gymnasialverordnung vom 30. November 1998 (GymV),2
+Die Standeskommission des Kantons Appenzell I. Rh.,
+gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom 30. November
+1998 (GymV),
 beschliesst:
 
-I. Stellenpläne
+I. Organisation
 
 Art. 1
-Der Stellenplan des Gymnasiums St. Antonius, Appenzell, umfasst die Stellen der
-Lehrer*, der Schulleitung, der schulischen Mitarbeiter, der Verwaltung und des
-Hausdienstes.
+1
+
+Die Schulleitung besteht aus dem Rektor, zwei Prorektoren und dem Verwalter.
+
+Schulleitung
+
+2
+
+Der Verwalter nimmt bei Geschäften, die seinen Aufgabenbereich berühren, an
+den Schulleitungssitzungen teil.
+3
+
+Die Schulleitung erlässt für alle Mitglieder Pflichtenhefte und kann für Kommissionen und Konferenzen Pflichtenhefte erlassen.
+4
+
+Die Pflichtenhefte der Schulleitung bedürfen der Genehmigung durch das Erziehungsdepartement.
 Art. 2
-Bezogen auf eine einfach geführte Jahrgangsklasse werden 1,8 volle Lehrerstellen
-bewilligt.
+1
+
+Die Prorektoren nehmen Aufgaben der Schulleitung wahr. Sie sind dem Rektor
+unterstellt.
+
+Prorektoren
+
+2
+
+Ein Prorektor wird als Vertreter des Rektors bestimmt. Untereinander sind die Prorektoren gegenseitig Vertreter.
 Art. 3
-Für die Schulleitung werden folgende Stellen bewilligt:
--
+1
 
-Rektor:
+Der Verwalter ist im Rahmen der Vorgaben der Schulleitung für die administrativen
+Belange der Schule verantwortlich.
 
-die Tätigkeit als Rektor gilt als Pensum im Umfange von 14 Wochenlektionen.
+Verwalter
 
--
+2
 
-Prorektor:
-
-die Tätigkeit als Prorektor gilt als Pensum im Umfange von 10 Wochenlektionen.
+Er ist dem Rektor unterstellt.
 Art. 4
 
-Für die Hilfstätigkeit in der Schule werden folgende Stellen bewilligt:
--
+1
 
-Assistent in der Chemie:
+Die Koordinationskommission dient der Verbindung zwischen Schulleitung und
+Lehrkörper sowie der gegenseitigen Abstimmung der Arbeiten. Sie behandelt pädagogische Themen, welche die ganze Schule betreffen.
 
-eine 50 %-Stelle;
+AI 013.12-56.52-127099
 
--
+Koordinationskommission
 
-Assistent in der Biologie:
-
-eine 20 %-Stelle.
-
-1 Mit Revision vom 16. September 2014.
-2 Ingress abgeändert durch StKB vom 16. September 2014.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 412.011
 
 2
 
+2
+
+Sie setzt sich aus dem Rektor, den Prorektoren sowie einer durch das Departement festzulegenden Anzahl von Vertretern der Lehrerschaft und weiterer Schulbeteiligten zusammen.
+3
+
+Sie wird vom Rektor oder einem Prorektor geführt.
 Art. 5
-Für die Verwaltung werden folgende Stellen bewilligt:
--
 
-Verwalter: die Tätigkeit als Verwalter gilt als 30 %-Stelle;
+Lehrpersonenkonferenz
 
--
+1
 
-Sekretariat: die Tätigkeit im Sekretariat umfasst anderthalb Sekretariatsstellen.
+Die Lehrpersonenkonferenz dient dem Austausch unter allen Personen, die mit
+einem pädagogischen Auftrag an der Schule arbeiten. Sie behandelt Fragen der
+Schul- und Unterrichtsentwicklung sowie der beruflichen Weiterentwicklung.
+2
+
+Sie setzt sich aus der Schulleitung, allen Lehrpersonen sowie der Bibliotheksleitung zusammen. Sie kann weitere Personen als stimmberechtigte Mitglieder aufnehmen.
+3
+
+Die Schülerorganisation ist mit zwei nicht stimmberechtigten Vertretern in der Konferenz vertreten.
+4
+
+Die Konferenz wird von einer Lehrperson, welche der Koordinationskommission
+angehört, geführt.
 Art. 6
+Promotionskonferenz
 
-Für den Hausdienst werden folgende Stellen bewilligt:
--
+1
 
-zwei volle Abwartsstellen;
+Die Promotionskonferenz dient dem Austausch und der Entscheidfindung in Fragen, welche die Entwicklung und die Leistungen der einzelnen Schüler betreffen.
+Sie entscheidet über die Promotion der Schüler.
+2
 
--
-
-drei volle Hauspflegerstellen;
-
--
-
-eine Kochstelle.
+Ihr gehören der Rektor, der die Konferenz leitet, die Prorektoren und alle Lehrpersonen, welche in der jeweiligen Klasse unterrichten, an. Sie kann weitere Personen
+aufnehmen.
 Art. 7
+Fachehrpersonenkonferenz
 
-Die Standeskommission legt die Stellen nach Art. 1 dieses Beschlusses in der Regel ein halbes Jahr vor Schulbeginn fest.
+1
+
+Die Konferenz der Fachlehrpersonen dient der Koordination der Lehrarbeit auf der
+Klassenebene sowie dem Austausch unter den Beteiligten.
+2
+
+Sie setzt sich aus den an einer Klasse beteiligten Lehrpersonen zusammen. Sie
+kann weitere Personen beiziehen und wird durch die jeweilige Klassenlehrperson
+geführt.
 Art. 8
-Das Erziehungsdepartement (nachfolgend Departement genannt) kann Weisungen
-betreffend die Anstellung des Personals gemäss den Art. 3 - 5 dieses Beschlusses
-erlassen.
-II. Lehrpensen
+Weitere Gremien
+
+Die Schulleitung kann weitere Gremien zur fachlichen Kooperation und zur Vernetzung einrichten, insbesondere Fachschaften oder Verwaltungsgremien.
+
+AI 013.12-56.52-127099
+
+Gesetzessammlung Appenzell I. Rh. – April 2016
+3
+
+412.011
 
 Art. 9
 1
 
-Ein volles Pensum beträgt für Lehrer mit akademischen Fächern 23 Lektionen à 45
-Minuten pro Woche.
+Eine Klasse soll im Regelfall mindestens 15 und höchstens 26 Schüler umfassen.
+
+Klassen
+
 2
 
-Für die übrigen Lehrer beträgt das volle Pensum 28 Lektionen à 45 Minuten pro
-Woche.
-III. Ferienanspruch der Lehrer
+Über Ausnahmen entscheidet das Departement, wobei der Schulleitung ein Antragsrecht zusteht.
+3
+
+Das Erziehungsdepartement legt jeweils im Frühjahr aufgrund der zu erwartenden
+Schülerzahlen die Klassenzahlen für das nächste Schuljahr fest.
+II. Stellenplan
 
 Art. 10
 1
 
-Die Lehrer am Gymnasium St. Antonius, Appenzell, haben einen Ferienanspruch
-von acht Wochen im Jahr.
+Der Stellenplan umfasst sämtliche Stellen am Gymnasium St. Antonius.
+
+Stellenplan
+
 2
 
-Sie haben ihre unterrichtsfreie Arbeitszeit für die Unterrichtsplanung (Jahresplanung, Semesterplanung), für die Vorbereitung der Lektionen, die Fortbildung und
-gegebenenfalls für wissenschaftliche Arbeit einzusetzen.
+Er ist unterteilt in einen Stellenplan für das Lehrpersonal und einen für das Verwaltungspersonal.
+2
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Er wird jährlich durch das Erziehungsdepartement überprüft.
+Art. 11
+
+1
+
+Eine Klasse umfasst 1.8 volle Lehrpersonenstellen.
+
+2
+
+Auf Antrag der Schulleitung kann das Departement die Anzahl der Lehrpersonenstellen zeitlich begrenzt verändern.
+
+Stellen pro Klasse
+
 3
 
-412.011
-
-IV. Besoldung der Lehrer
-
-Art. 11
-Lehrer in akademischen Fächern werden in die Klasse 16 oder 17 der im Anhang
-aufgeführten Einstufungstabelle eingereiht.
+Schulassistenten und Begleitpersonen werden nicht bei den Lehrpersonen angerechnet, sondern als Verwaltungspersonal angestellt.
 Art. 12
 1
 
-Lehrer in gestalterischen und musischen Fächern werden in die Klassen 15-17 der
-im Anhang aufgeführten Einstufungstabelle eingereiht.
+Das Pensum der pädagogischen Schulleitung umfasst insgesamt höchstens
+35 Lektionen (35/23), davon entfallen in der Regel 17 Lektionen auf den Rektor.
+
+Schulleitungspensen
+
 2
 
-Turnlehrer werden in die Klasse 15 oder 16 der im Anhang aufgeführten Einstufungstabelle eingereiht.
+Die Aufteilung auf die einzelnen Mitglieder wird durch das Departement vorgenommen.
+III. Lehrpersonen
+
 Art. 13
-Die Standeskommission kann in besonderen Fällen eine andere als in den vorstehenden Artikeln vorgesehene Einstufung vornehmen oder die Ausrichtung von
-Funktionszulagen beschliessen.
-Art. 14
-Schul-Assistenten werden in die Klassen 5 - 7 der im Anhang aufgeführten Einstufungstabelle eingereiht.
-Art. 15
-1
+Die Arbeitszeit für Lehrpersonen am Gymnasium gliedert sich in die Hauptelemente
+Unterrichtszeit und unterrichtsfreie Zeit.
 
-Der durch die Klasse und die entsprechende Stufe definierte Jahreslohn gilt für ein
-volles Lehrerpensum.
-2
+AI 013.12-56.52-127099
 
-Über- und Unterpensen werden im Verhältnis der erteilten Lektionen zum vollen
-Lehrerpensum honoriert.
-Art. 16
-Der nach Art. 5 dieses Beschlusses berechnete Lohn sowie die Funktionszulagen
-werden in 13 Monatsraten ausbezahlt.
-Art. 17
-1
+Arbeitszeit
 
-Die Erfüllung von Nebenaufgaben ist nicht lohnberechtigt.
-
-2
-
-Für besonders zeitaufwendige Nebenaufgaben kann eine Entschädigung ausgerichtet werden.
-3
-
-Auf jeden Fall werden die notwendigen Spesen ersetzt.
-
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – April 2016
 
 412.011
 
 4
 
-V. Übergangsbestimmung und Inkrafttreten
+Art. 14
+Unterrichtszeit
 
+1
+
+Die Unterrichtszeit beträgt für Lehrpersonen mit akademischen Fächern bei einem
+Vollpensum 23 Lektionen à 45 Minuten pro Woche.
+2
+
+Für die übrigen Lehrpersonen beträgt sie bei einem Vollpensum 28 Lektionen à
+45 Minuten pro Woche.
+Art. 15
+Unterrichtsfreie
+Zeit
+
+Die unterrichtsfreie Zeit dient der
+a) Unterrichts- und Semesterplanung;
+b) Vor- und Nachbearbeitung der Lektionen;
+c) Vorbereitung und Organisation von Projekten;
+d) Betreuung und Beratung der Schüler und Zusammenarbeit mit den Eltern;
+e) Fortbildung;
+f) Erledigung administrativer Aufgaben;
+g) Erledigung von Gemeinschaftsaufgaben.
+Art. 16
+
+Präsenzverpflichtung
+
+1
+
+Die Schulleitung kann Lehrpersonen für Arbeitsbereiche ausserhalb des Unterrichts zur Präsenz verpflichten:
+a) während der Unterrichtswochen für durchschnittlich höchstens fünf Stunden pro
+Woche;
+b) während der unterrichtsfreien Zeit für höchstens fünf Tage pro Semester.
+2
+
+Die Schulleitung kann Lehrpersonen mit Teilpensen die Präsenzverpflichtung angemessen kürzen.
+Art. 17
+Ferienanspruch
+
+1
+
+Der Ferienanspruch der Lehrpersonen beträgt fünf Wochen pro Jahr.
+
+2
+
+Der Ferienbezug ist mit der Schulleitung abzusprechen.
+
+3
+
+Die Schulleitung kann für den Bezug Weisungen erlassen.
 Art. 18
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2016
+Gehaltseinstufung
+
+1
+
+Lehrpersonen in akademischen Fächern werden in die Klasse 16 oder 17 gemäss
+Anhang eingereiht.
+2
+
+Lehrpersonen in gestalterischen und musischen Fächern werden in die Klassen 15
+bis 17 gemäss Anhang eingereiht.
+3
+
+Lehrpersonen für Sport werden in die Klasse 15 oder 16 gemäss Anhang eingereiht.
+4
+
+Die Standeskommission kann in besonderen Fällen eine andere Einstufung vornehmen oder die Ausrichtung von Funktionszulagen beschliessen.
+
+AI 013.12-56.52-127099
+
+Gesetzessammlung Appenzell I. Rh. – April 2016
+5
 
 412.011
 
-5
+Art. 19
+1
 
+Das Gehalt gemäss Anhang bezieht sich auf ein ganzes Jahr und ein volles Pensum. Es wird unter Einbezug allfälliger Funktionszulagen in 13 Monatsraten ausbezahlt.
+
+Jahresgehalt
+
+2
+
+Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten Lektionen
+zum vollen Pensum berechnet.
+Art. 20
+1
+
+Nebenaufgaben gelten mit dem ordentlichen Lohn als abgegolten.
+
+2
+
+Für besonders zeitaufwendige Nebenaufgaben kann das Departement separate
+Entschädigungen bewilligen.
+
+Zusätzliche Entschädigungen
+
+3
+
+Die notwendigen und ausgewiesenen Spesen werden separat ersetzt.
+Art. 21
+
+Ergänzend und sinngemäss gilt für die Lehrpersonen am Gymnasium das Personalrecht für das Staatspersonal.
+
+Ergänzendes
+Recht
+
+IV. Schlussbestimmungen
+
+Art. 22
+Der Standeskommissionsbeschluss zur Gymnasialverordnung vom 14. August 2006
+wird aufgehoben.
+
+Aufhebung bestehenden
+Rechts
+
+Art. 23
+Dieser Beschluss tritt sofort in Kraft.
+
+AI 013.12-56.52-127099
+
+Inkrafttreten
+
+Gesetzessammlung Appenzell I. Rh. – April 2016
+
+E412.011
+
+6
 Anhang
+
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die nachstehende Einstufungstabelle massgebend:
 
 Gehaltsskala 2016
@@ -919,3 +1075,5 @@ Kl.
 157'100
 
 158'000
+
+AI 013.12-56.52-127099
