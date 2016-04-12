@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2015-07-06"
-source: "https://www.lexfind.ch/tolv/54688/fr"
+version: "2016-04-13"
+source: "https://www.lexfind.ch/tolv/54689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-6 juillet 2015
+13 avril 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -50,7 +50,7 @@ Communes:
 
 Eli10 SA
 
-Boudry, Milvignes (localités
+Boudry, Cornaux, Milvignes (localités
 d'Auvernier et de Bôle)
 
 Groupe E SA
@@ -80,16 +80,12 @@ départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31),
 er
 1 août 2013.
 3)
-Teneur selon A du 26 janvier 2009 (FO 2009 N° 4), A du 22 mai 2013 (FO 2013 N° 21) avec
-effet immédiat et A du 6 juillet 2015 (FO 2015 N° 27) avec effet immédiat
+Teneur selon A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat, A du 6 juillet 2015 (FO
+2015 N° 27) avec effet immédiat et A du 13 avril 2016 (FO 2016 N° 15) avec effet immédiat
 
 1
 
 731.270.1
-SI Cornaux
-
-Cornaux
-
 Service technique Cortaillod
 
 Cortaillod
