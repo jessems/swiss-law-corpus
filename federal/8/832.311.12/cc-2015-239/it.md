@@ -4,8 +4,8 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Ordinanza del 15 aprile 2015 sulla sicurezza dei lavoratori nei lavori in condizioni di sovrappressione"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160101-it-pdf-a.pdf"
+version: "2016-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in condizioni di sovrappressione
 
 832.311.12
 
-del 15 aprile 2015 (Stato 1° gennaio 2016)
+del 15 aprile 2015 (Stato 14 aprile 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 83 capoverso 1 della legge federale del 20 marzo 19811
@@ -117,8 +117,8 @@ motivata da ragioni di medicina del lavoro.
 
 Art. 3
 
-Norme riconosciute per la sicurezza nei lavori in condizioni
-di sovrappressione
+Norme riconosciute per la sicurezza nei lavori in condizioni di
+sovrappressione
 
 1 Per l’intera durata dei lavori in condizioni di sovrappressione devono essere rispet-
 
@@ -188,8 +188,8 @@ o uccise delle persone.
 Sezione 2: Pianificazione e preparazione dei lavori
 Art. 6
 
-Pianificazione e preparazione dei lavori in condizioni
-di sovrappressione
+Pianificazione e preparazione dei lavori in condizioni di
+sovrappressione
 
 1 I lavori in condizioni di sovrappressione devono essere pianificati e preparati in
 
@@ -1486,6 +1486,46 @@ Art. 61
 Modifica di un altro atto normativo
 
 ...14
+Art. 61a15
+
+Disposizioni transitorie
+
+Fino al loro adeguamento le seguenti disposizioni non sono applicabili ai lavoratori
+subacquei della polizia e di salvataggio nel quadro dei loro interventi professionali
+conformemente alla loro destinazione come anche agli istruttori subacquei nel
+quadro della loro attività di formazione professionale:
+a.
+
+art. 12 (compiti dei tecnici);
+
+b.
+
+art. 15 (condizioni per l’esecuzione dei lavori);
+
+c.
+
+art. 21 cpv. 1 lett. b (camera di decompressione);
+
+d.
+
+art. 22 (camera di decompressione);
+
+e.
+
+art. 47 cpv. 2 (garanzia di respirazione in caso di perdita di coscienza);
+
+f.
+
+art. 52 cpv. 1 e 2 (profondità di immersione massima);
+
+g.
+
+art. 54 (impiego di tecnici);
+
+h.
+
+art. 55 (numero minimo di tecnici).
+
 Art. 62
 
 Entrata in vigore
@@ -1496,10 +1536,12 @@ Entrata in vigore
 12
 13
 14
+15
 
 RS 832.30
 [RU 1961 69, 2002 3925]
 La mod. può essere consultata alla RU 2015 1187.
+Introdotto dal n. I dell’O del 13 apr. 2016, in vigore dal 14 apr. 2016 (RU 2016 1151).
 
 21
 

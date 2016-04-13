@@ -4,8 +4,8 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Ordonnance du 15 avril 2015 sur la sécurité des travailleurs lors de travaux en milieu hyperbare"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160101-fr-pdf-a.pdf"
+version: "2016-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ en milieu hyperbare
 
 832.311.12
 
-du 15 avril 2015 (Etat le 1er janvier 2016)
+du 15 avril 2015 (Etat le 14 avril 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 83, al. 1, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents
@@ -1532,6 +1532,45 @@ Art. 61
 Modification d’un autre acte
 
 …14
+Art. 61a15
+
+Dispositions transitoires
+
+Jusqu’à leur adaptation, les dispositions suivantes ne s’appliquent pas aux scaphandriers de police et de sauvetage, dans le cadre de leurs interventions professionnelles
+conformément à leur destination, ni aux instructeurs de plongée dispensant des cours
+de formation, dans le cadre de leur occupation professionnelle:
+a.
+
+art. 12 (tâches des spécialistes);
+
+b.
+
+art. 15 (conditions nécessaires à l’exécution des travaux);
+
+c.
+
+art. 21, al. 1, let. b (chambre de traitement);
+
+d.
+
+art. 22 (utilisation de la chambre de traitement)
+
+e.
+
+art. 47, al. 2 (garantie de la respiration en cas de perte de connaissance);
+
+f.
+
+art. 52, al. 1 et 2 (profondeur maximale de plongée);
+
+g.
+
+art. 54 (engagement de spécialistes);
+
+h.
+
+art. 55 (nombre minimal de spécialistes).
+
 Art. 62
 
 Entrée en vigueur
@@ -1540,8 +1579,11 @@ Entrée en vigueur
 2 L’art. 50, al. 2, entre en vigueur le 1er janvier 2018.
 
 14
+15
 
 La mod. peut être consultée au RO 2015 1187.
+Introduit par le ch. I de l’O du 13 avr. 2016, en vigueur depuis le 14 avr. 2016
+(RO 2016 1151).
 
 21
 
