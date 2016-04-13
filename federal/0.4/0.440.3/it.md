@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuti del Centro internazionale di studi per la conservazione e il restauro di beni culturali del dicembre 1956"
 lang: "it"
-version: "2012-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20121127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20121127-it-pdf-a.pdf"
+version: "2016-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20160414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20160414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Istrumento d’adesione depositato dalla Svizzera il 27 marzo 1959
 Entrati in vigore per la Svizzera il 27 marzo 1959
 Emendati con decisione dell’Assemblea generale il 21 novembre 2003
 
-(Stato 27 novembre 2012)
+(Stato 14 aprile 2016)
 
 Art. 1
 
@@ -53,10 +53,11 @@ l’educazione, la scienza e la cultura (in seguito «UNESCO») può diventare u
 membro dell’ICCROM presentando una dichiarazione formale di adesione al Direttore generale dell’UNESCO. Lo Stato che, in tal modo, è diventato membro
 dell’ICCROM e che, in seguito, cessa di essere membro dell’UNESCO, conserva
 tuttavia il suo statuto di membro dell’ICCROM.
+
 RU 1976 2153, 2004 4987
+Dal testo originale francese.
+
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
 
 1
 
@@ -110,7 +111,8 @@ previste dall’articolo 2 paragrafo 3;
 
 2
 
-Centro internazionale di studi per la conservazione e il restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali.
+Statuti
 
 0.440.3
 
@@ -154,7 +156,6 @@ dei membri eletti non può tuttavia superare venticinque.
 scelta dei candidati si tiene conto dell’interesse insito in una rappresentanza
 equa di tutte le grandi regioni culturali del mondo e in una copertura appropriata dei diversi campi di specializzazione corrispondenti all’attività
 dell’ICCROM. L’Assemblea generale tiene ugualmente in considerazione
-
 3
 
 0.440.3
@@ -208,7 +209,8 @@ generale, in stretta collaborazione con il Direttore generale, in vista di garan
 
 4
 
-Centro internazionale di studi per la conservazione e il restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali.
+Statuti
 
 0.440.3
 
@@ -257,7 +259,6 @@ iii) una volta nell’intervallo tra le sessioni appena menzionate a (i) e (ii);
 (d) all’inizio della prima delle sessioni che seguono una sessione ordinaria
 dell’Assemblea generale, elegge il suo presidente e il suo ufficio, che restano
 in funzione fino alla chiusura della seguente sessione ordinaria dell’Assemblea generale;
-
 5
 
 0.440.3
@@ -309,7 +310,8 @@ un progetto di programma di attività e di bilancio. Conformemente alle decision
 dell’Assemblea generale e del Consiglio, il Direttore generale è responsabile dell’esecuzione efficace e razionale del programma di attività che è stato approvato. Il
 6
 
-Centro internazionale di studi per la conservazione e il restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali.
+Statuti
 
 0.440.3
 
@@ -418,11 +420,12 @@ Il testo francese e il testo inglese del presente statuto fanno parimenti fede.
 
 8
 
-Centro internazionale di studi per la conservazione e il restauro dei beni culturali
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali.
+Statuti
 
 0.440.3
 
-Campo d’applicazione il 27 novembre 20122
+Campo d’applicazione il 14 aprile 20162
 Stati partecipanti
 
 Ratifica
@@ -466,7 +469,6 @@ Corea (Sud)
 Côte d’Ivoire
 Croazia
 Cuba
-Danimarca
 
 8 gennaio
 11 aprile
@@ -506,7 +508,6 @@ Danimarca
 17 dicembre
 18 ottobre
 25 giugno
-27 dicembre
 
 2
 
@@ -550,7 +551,6 @@ Entrata in vigore
 1985
 1993
 1971
-1972
 
 7 febbraio
 11 aprile
@@ -590,7 +590,6 @@ Entrata in vigore
 17 dicembre
 18 ottobre
 25 giugno
-1° gennaio
 
 2010
 1962
@@ -630,10 +629,9 @@ Entrata in vigore
 1985
 1993
 1971
-1973
 
-RU 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4995, 2006
-3333, 2008 4063 e 2013 275.
+RU 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4987, 2006
+3333, 2008 4063, 2013 275 e 2016 1233.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
@@ -648,6 +646,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Danimarca
 Dominicana, Repubblica
 Ecuador
 Egitto
@@ -671,7 +672,7 @@ Haiti
 Honduras
 India
 Iran
-Iraqa
+Iraq a
 Irlanda
 Israele
 Italia
@@ -686,209 +687,177 @@ Lituania
 Lussemburgo
 Macedonia
 Madagascar
+Malawi
 Malaysia
 Maldive
 Mali
 Malta
 Marocco
-Mauritania
-Maurizio
 
+27 dicembre 1972
 11 marzo
+1958
 21 aprile
-5 novembre
-23 dicembre
+1980
+5 novembre 1959
+23 dicembre 2009 A
 10 gennaio
-5 dicembre
-15 dicembre
+2001 A
+5 dicembre 1975
+15 dicembre 1983
 3 luglio
-29 settembre
+1981 A
+29 settembre 1964
 20 marzo
-11 dicembre
-23 novembre
+1961
+11 dicembre 1998
+23 novembre 2001 A
 30 ottobre
+1964
 23 febbraio
-19 dicembre
+1959
+19 dicembre 1967
 10 luglio
+1958
 17 marzo
-18 settembre
-16 settembre
+1987
+18 settembre 1975
+16 settembre 1999 A
 21 maggio
+1992
 26 maggio
+1964
 2 ottobre
-18 dicembre
-14 novembre
-22 dicembre
+1961
+18 dicembre 1972
+14 novembre 2011 A
+22 dicembre 1986
 1° giugno
+1958
 24 ottobre
-16 settembre
+1960
+16 settembre 1998
 27 marzo
+1962
 22 maggio
+2006 A
 1° giugno
+2007 A
 1° marzo
+2012 A
 4 luglio
-1° settembre
+1958
+1° settembre 1959
 21 ottobre
-18 dicembre
+1991
+18 dicembre 1978
 12 ottobre
-3 settembre
-4 novembre
+1993
+3 settembre 1963
+25 giugno
+2013 A
+4 novembre 1966
 7 giugno
+2012 A
 9 ottobre
+1989
 24 agosto
+1965
 28 aprile
+1958
+
+1° gennaio 1973
+10 maggio
+1958
+21 aprile
+1980
+5 novembre 1959
+22 gennaio
+2010
+9 febbraio
+2001
+5 dicembre 1975
+15 dicembre 1983
+3 luglio
+1981
+29 settembre 1964
+20 marzo
+1961
+10 gennaio
+1999
+23 dicembre 2001
 30 ottobre
-29 giugno
+1964
+23 febbraio
+1959
+19 dicembre 1967
+10 luglio
+1958
+17 marzo
+1987
+18 settembre 1975
+16 ottobre
+1999
+21 maggio
+1992
+26 maggio
+1964
+2 ottobre
+1961
+18 dicembre 1972
+14 novembre 2011
+22 dicembre 1986
+1° giugno
+1958
+24 ottobre
+1960
+16 ottobre
+1998
+27 marzo
+1962
+21 giugno
+2006
+1 ° luglio
+2007
+31 marzo
+2012
+4 luglio
+1958
+1° settembre 1959
+21 ottobre
+1991
+18 dicembre 1978
+12 ottobre
+1993
+3 settembre 1963
+25 luglio
+2013
+4 novembre 1966
+7 luglio
+2012
+9 ottobre
+1989
+24 agosto
+1965
+10 maggio
+1958
 
 10
 
-Entrata in vigore
+Centro internazionale di studi per la conservazione e il restauro dei beni culturali.
+Statuti
 
-1958
-1980
-1959
-2009 A
-2001 A
-1975
-1983
-1981 A
-1964
-1961
-1998
-2001 A
-1964
-1959
-1967
-1958
-1987
-1975
-1999 A
-1992
-1964
-1961
-1972
-2011 A
-1986
-1958
-1960
-1998
-1962
-2006 A
-2007 A
-2012 A
-1958
-1959
-1991
-1978
-1993
-1963
-1966
-2012 A
-1989
-1965
-1958
-2009 A
-1998 A
-
-10 maggio
-21 aprile
-5 novembre
-22 gennaio
-9 febbraio
-5 dicembre
-15 dicembre
-3 luglio
-29 settembre
-20 marzo
-10 gennaio
-23 dicembre
-30 ottobre
-23 febbraio
-19 dicembre
-10 luglio
-17 marzo
-18 settembre
-16 ottobre
-21 maggio
-26 maggio
-2 ottobre
-18 dicembre
-14 novembre
-22 dicembre
-1° giugno
-24 ottobre
-16 ottobre
-27 marzo
-21 giugno
-1 ° luglio
-31 marzo
-4 luglio
-1° settembre
-21 ottobre
-18 dicembre
-12 ottobre
-3 settembre
-4 novembre
-7 luglio
-9 ottobre
-24 agosto
-10 maggio
-29 novembre
-29 luglio
-
-1958
-1980
-1959
-2010
-2001
-1975
-1983
-1981
-1964
-1961
-1999
-2001
-1964
-1959
-1967
-1958
-1987
-1975
-1999
-1992
-1964
-1961
-1972
-2011
-1986
-1958
-1960
-1998
-1962
-2006
-2007
-2012
-1958
-1959
-1991
-1978
-1993
-1963
-1966
-2012
-1989
-1965
-1958
-2009
-1998
-
-Centro internazionale di studi per la conservazione e il restauro dei beni culturali
+0.440.3
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Mauritania
+Maurizio
 Messico
 Monaco
 Mongolia
@@ -931,197 +900,151 @@ Swaziland
 Tanzania
 Thailandia
 Togo
-Trinidad e Tobago
-Tunisia
-Turchia
 
+30 ottobre
+2009 A
+29 giugno
+1998 A
 8 agosto
-13 novembre
+1961
+13 novembre 2007 A
 30 giugno
+2003 A
 17 agosto
-17 novembre
+2007 A
+17 novembre 2003 A
 5 ottobre
-2 novembre
+1987
+2 novembre 1998
 23 giugno
+1969
 30 agosto
-12 dicembre
-1° gennaio
+1971
+12 dicembre 1961
+1° gennaio 1980
 19 marzo
-13 novembre
+1987
+13 novembre 2003 A
 16 aprile
+1959
 2 gennaio
+1964
 21 giugno
+1973
 7 febbraio
+1962
 10 maggio
-14 settembre
+1958
+14 settembre 1967
 26 marzo
-4 gennaio
-19 gennaio
-17 novembre
-2 aprile
-5 settembre
-16 dicembre
-17 giugno
-5 novembre
-29 novembre
-28 febbraio
-2 marzo
-23 aprile
-9 settembre
-20 gennaio
-18 dicembre
-10 novembre
-1° settembre
-27 marzo
-25 settembre
-22 marzo
-8 febbraio
-12 agosto
-19 ottobre
-21 maggio
-7 gennaio
-
-0.440.3
-
-Entrata in vigore
-
-1961
-2007 A
-2003 A
-2007 A
-2003 A
-1987
-1998
-1969
-1971
-1961
-1980
-1987
-2003 A
-1959
-1964
-1973
-1962
-1958
-1967
 2012 A
-1968
-1960
-2004 A
-1991
-2006 A
-2005 A
-1959
-1959
-2000
-1996
-1979
-1958
-1958
-1971
-2003 A
-1960
-1969
-1959
-2007 A
-2004
-1967
-2005 A
-2007 A
-1969
-1969
-
-8 agosto
-13 dicembre
-30 luglio
-16 settembre
-17 dicembre
-5 ottobre
-2 dicembre
-23 giugno
-30 agosto
-12 dicembre
-1° gennaio
-19 marzo
-13 dicembre
-16 aprile
-2 gennaio
-21 giugno
-7 febbraio
-10 maggio
-14 settembre
-26 aprile
 4 gennaio
-19 gennaio
-17 dicembre
-2 aprile
-5 ottobre
-15 gennaio
-17 giugno
-5 novembre
-29 dicembre
-29 marzo
-2 marzo
-10 maggio
-9 settembre
-20 gennaio
-17 gennaio
-10 novembre
-1° settembre
-27 marzo
-25 ottobre
-21 aprile
-8 febbraio
-11 settembre
-18 novembre
-21 maggio
-7 gennaio
-
-1961
-2007
-2003
-2007
-2003
-1987
-1998
-1969
-1971
-1961
-1980
-1987
-2003
-1959
-1964
-1973
-1962
-1958
-1967
-2012
 1968
+19 gennaio
 1960
-2004
+17 novembre 2004 A
+2 aprile
 1991
-2006
-2006
+5 settembre 2006 A
+16 dicembre 2005 A
+17 giugno
 1959
-1959
-2000
+5 novembre 1959
+29 novembre 2000
+28 febbraio
 1996
+2 marzo
 1979
+23 aprile
 1958
-1958
+9 settembre 1958
+20 gennaio
 1971
-2004
-1960
-1969
+18 dicembre 2003 A
+10 novembre 1960
+1° settembre 1969
+27 marzo
 1959
-2007
+25 settembre 2007 A
+22 marzo
 2004
+8 febbraio
 1967
-2005
+12 agosto
+2005 A
+
+29 novembre 2009
+29 luglio
+1998
+8 agosto
+1961
+13 dicembre 2007
+30 luglio
+2003
+16 settembre 2007
+17 dicembre 2003
+5 ottobre
+1987
+2 dicembre 1998
+23 giugno
+1969
+30 agosto
+1971
+12 dicembre 1961
+1° gennaio 1980
+19 marzo
+1987
+13 dicembre 2003
+16 aprile
+1959
+2 gennaio
+1964
+21 giugno
+1973
+7 febbraio
+1962
+10 maggio
+1958
+14 settembre 1967
+26 aprile
+2012
+4 gennaio
+1968
+19 gennaio
+1960
+17 dicembre 2004
+2 aprile
+1991
+5 ottobre
+2006
+15 gennaio
+2006
+17 giugno
+1959
+5 novembre 1959
+29 dicembre 2000
+29 marzo
+1996
+2 marzo
+1979
+10 maggio
+1958
+9 settembre 1958
+20 gennaio
+1971
+17 gennaio
+2004
+10 novembre 1960
+1° settembre 1969
+27 marzo
+1959
+25 ottobre
 2007
-1969
-1969
+21 aprile
+2004
+8 febbraio
+1967
+11 settembre 2005
 11
 
 0.440.3
@@ -1133,7 +1056,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Ungheria
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina
 Uruguay
 Venezuela
 Vietnam
@@ -1141,7 +1067,10 @@ Yemen
 Zambia
 Zimbabwe
 
-7 giugno
+19 ottobre
+21 maggio
+7 gennaio
+16 dicembre
 7 febbraio
 29 novembre
 7 agosto
@@ -1153,9 +1082,14 @@ a
 
 12
 
+Adesione conformemente all’art. 2 par. 4 degli Statuti.
+
 Entrata in vigore
 
-1993
+2007 A
+1969
+1969
+2015 A
 2002 A
 1989
 1972
@@ -1163,9 +1097,10 @@ Entrata in vigore
 2003 A
 1993
 
-Adesione conformemente all’art. 2 par. 4 degli Statuti.
-
-7 giugno
+18 novembre
+21 maggio
+7 gennaio
+15 gennaio
 9 marzo
 29 novembre
 7 agosto
@@ -1173,7 +1108,10 @@ Adesione conformemente all’art. 2 par. 4 degli Statuti.
 12 settembre
 19 novembre
 
-1993
+2007
+1969
+1969
+2016
 2002
 1989
 1972
