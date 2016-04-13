@@ -4,8 +4,8 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Verordnung vom 15. April 2015 über die Sicherheit der Arbeitnehmerinnen und Arbeitnehmer bei Arbeiten im Überdruck"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160101-de-pdf-a.pdf"
+version: "2016-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20160414/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-239-20160414-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Arbeitnehmer bei Arbeiten im Überdruck
 
 832.311.12
 
-vom 15. April 2015 (Stand am 1. Januar 2016)
+vom 15. April 2015 (Stand am 14. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 83 Absatz 1 des Bundesgesetzes vom 20. März 19811
@@ -63,8 +63,7 @@ das in seiner Zusammensetzung atmosphärischer Luft entspricht;
 
 c.
 
-Atemgas: Gasgemisch, das aus medizinischen Gründen geeigneter ist als
-atmosphärische Luft;
+Atemgas: Gasgemisch, das aus medizinischen Gründen geeigneter ist als atmosphärische Luft;
 
 d.
 
@@ -97,8 +96,7 @@ Druckerhöhung bis zum Arbeitsdruck oder während der Zeit der Druckabsenkung bi
 
 g.
 
-Behandlungskammer: Raum, in dem Personen mittels Veränderung des
-Arbeitsdrucks medizinisch behandelt werden können;
+Behandlungskammer: Raum, in dem Personen mittels Veränderung des Arbeitsdrucks medizinisch behandelt werden können;
 
 h.
 
@@ -203,11 +201,9 @@ b.
 
 Erste-Hilfe- und Rettungsmaterial.
 
-4 Die
+4 Die Materialien, Installationen und Geräte müssen sich in betriebssicherem Zu-
 
-Materialien, Installationen und Geräte müssen sich in betriebssicherem
-Zustand befinden und den Anforderungen der Arbeitssicherheit entsprechen.
-
+stand befinden und den Anforderungen der Arbeitssicherheit entsprechen.
 5 Alle Arbeitnehmerinnen und Arbeitnehmer sind vor Beginn der Arbeiten über das
 
 Verhalten im Notfall anzuleiten.
@@ -360,10 +356,9 @@ Stellung der leitenden Person gegenüber der Suva
 
 erteilen und ihre Unterlagen zur Einsicht vorlegen. Die Suva informiert den Arbeitgeber.
 2 Die Suva berät und unterstützt die leitende Person.
-3 Die leitende Person muss die Suva unverzüglich benachrichtigen, wenn eine
-unmittelbare und schwere Gefahr für das Leben und die Gesundheit der Arbeitnehmerinnen und Arbeitnehmer besteht und wenn der Arbeitgeber sich weigert, die
-notwendigen Massnahmen zu ergreifen.
+3 Die leitende Person muss die Suva unverzüglich benachrichtigen, wenn eine un-
 
+mittelbare und schwere Gefahr für das Leben und die Gesundheit der Arbeitnehmerinnen und Arbeitnehmer besteht und wenn der Arbeitgeber sich weigert, die notwendigen Massnahmen zu ergreifen.
 Art. 15
 
 Voraussetzungen für die Ausführung der Arbeiten
@@ -456,8 +451,7 @@ Arbeiten im Überdruck ausgebildet sind. Er muss ihre Ausbildung schriftlich dok
 mindestens folgende Themen:
 a.
 
-Einflüsse der Arbeiten im Überdruck auf den menschlichen Körper und
-deren Folgen für die Gesundheit;
+Einflüsse der Arbeiten im Überdruck auf den menschlichen Körper und deren Folgen für die Gesundheit;
 
 b.
 
@@ -501,10 +495,9 @@ Weiterbildung
 
 rende Weiterbildung aller Arbeitnehmerinnen und Arbeitnehmer gewährleistet ist.
 Er muss ihre Weiterbildung schriftlich dokumentieren.
-2 Bei
+2 Bei der Weiterbildung sind allfällige Veränderungen von Arbeitsmethoden, Um-
 
-der Weiterbildung sind allfällige Veränderungen von Arbeitsmethoden,
-Umfeld oder Installationen am Arbeitsplatz zu berücksichtigen.
+feld oder Installationen am Arbeitsplatz zu berücksichtigen.
 
 5. Abschnitt: Medizinische Betreuung und Behandlungskammer
 Art. 20
@@ -551,10 +544,9 @@ im Überdruck Erkrankten oder Verunfallten geeignet sein.
 3 Die Anzahl und die Kapazität der Behandlungskammern sind der Zahl am Arbeits-
 
 platz zu erwartenden Personen anzupassen.
-4 Der
+4 Der Standort der Behandlungskammer ist so zu wählen, dass diese von den Ar-
 
-Standort der Behandlungskammer ist so zu wählen, dass diese von den
-Arbeitsplätzen im Überdruck aus in kurzer Zeit erreicht werden kann.
+beitsplätzen im Überdruck aus in kurzer Zeit erreicht werden kann.
 Art. 22
 
 Betrieb der Behandlungskammer
@@ -700,10 +692,9 @@ mit ihrer oder seiner Tätigkeit angemessen zu informieren.
 6 Die Arbeitnehmerin oder der Arbeitnehmer hat Zugang zu der Gesundheitsakte
 
 und allen Unterlagen über die sie oder ihn betreffenden arbeitsmedizinischen Massnahmen.
-7 Der
+7 Der Arbeitgeber sorgt dafür, dass die Arbeitsärztin oder der Arbeitsarzt die Ge-
 
-Arbeitgeber sorgt dafür, dass die Arbeitsärztin oder der Arbeitsarzt die
-Gesundheitsakte spätestens ein Jahr nach Abschluss der Arbeiten der Suva übergibt.
+sundheitsakte spätestens ein Jahr nach Abschluss der Arbeiten der Suva übergibt.
 Die Suva muss die Gesundheitsakte während 40 Jahren aufbewahren.
 Art. 25
 
@@ -1149,8 +1140,7 @@ müssen ein oder mehrere motorisierte Rettungsboote zur Verfügung
 stehen. Diese müssen unabhängig von den laufenden Taucherarbeiten verwendet
 werden können. Keine motorisierten Rettungsboote müssen zur Verfügung stehen,
 wenn die Rettung von einem Ort an der Oberfläche aus, namentlich vom Ufer, von
-Pontons, Flossen, Plattformen, Stegen oder aus der Luft von Helikoptern aus
-gewährleistet ist.
+Pontons, Flossen, Plattformen, Stegen oder aus der Luft von Helikoptern aus gewährleistet ist.
 
 3 Es sind geeignete Massnahmen zu treffen, um die Taucherinnen und Taucher vor
 
@@ -1304,8 +1294,7 @@ nach den anerkannten Regeln für ein sicheres Arbeiten im Überdruck nach Artike
 In jedem Fall dürfen folgende Partialdrücke nicht überschritten werden:
 a.
 
-für Sauerstoff: 1,4 bar bei Arbeiten im Überdruck und 1,6 bar bei der
-Dekompression;
+für Sauerstoff: 1,4 bar bei Arbeiten im Überdruck und 1,6 bar bei der Dekompression;
 
 b.
 
@@ -1349,9 +1338,8 @@ folgen.
 nicht mehr als 5 Tagen erfolgen. Erfolgen die Tauchgänge an 5 aufeinanderfolgenden Tagen, so muss eine expositionsfreie Zeit von 48 Stunden eingehalten werden.
 3 Die tägliche Tauchzeit und die expositionsfreie Zeit sind mit der Arbeitsärztin oder
 
-dem Arbeitsarzt abzusprechen. Im Einzelfall kann die Arbeitsärztin oder der
-Arbeitsarzt diese Zeiten entsprechend dem aktuellen Befinden der Taucherin oder
-des Tauchers reduzieren.
+dem Arbeitsarzt abzusprechen. Im Einzelfall kann die Arbeitsärztin oder der Arbeitsarzt diese Zeiten entsprechend dem aktuellen Befinden der Taucherin oder des
+Tauchers reduzieren.
 
 3. Abschnitt: Einsatz und Mindestanzahl fachkundiger Personen
 Art. 54
@@ -1399,8 +1387,7 @@ eine Taucherin oder ein Taucher im Wasser, die oder der über eine Sicherungslei
 
 b.
 
-eine Person an der Oberfläche, welche die Taucherin oder den Taucher
-dauernd überwacht und die Rettung sicherstellt.
+eine Person an der Oberfläche, welche die Taucherin oder den Taucher dauernd überwacht und die Rettung sicherstellt.
 
 3 Bei Taucherarbeiten mit von der Wasseroberfläche ausgehender schlauchgestützter
 
@@ -1426,8 +1413,7 @@ eine Taucherin oder ein Taucher im Wasser;
 
 b.
 
-eine Person an der Oberfläche, welche die Taucherin oder den Taucher
-dauernd überwacht und die Rettung sicherstellt.
+eine Person an der Oberfläche, welche die Taucherin oder den Taucher dauernd überwacht und die Rettung sicherstellt.
 
 4. Abschnitt: Unterwasserarbeiten mit besonderen Gefahren
 Art. 56
@@ -1501,6 +1487,62 @@ Art. 61
 Änderung eines anderen Erlasses
 
 …14
+Art. 61a15
+
+Übergangsbestimmungen
+
+Bis zu ihrer Anpassung finden folgende Bestimmungen für Polizei- und Rettungstaucherinnen und -taucher im Rahmen ihrer bestimmungsgemässen Einsätze sowie
+für Tauchinstruktorinnen und -instruktoren im Rahmen ihrer beruflichen Ausbildungstätigkeit keine Anwendung:
+
+12
+13
+14
+15
+
+a.
+
+Artikel 12 (Aufgaben der fachkundigen Person);
+
+b.
+
+Artikel 15 (Voraussetzungen für die Ausführung der Arbeiten);
+
+SR 832.30
+[AS 1961 69, 2002 3925]
+Die Änderung kann unter AS 2015 1187 konsultiert werden.
+Eingefügt durch Ziff. I der V vom 13. April 2016, in Kraft seit 14. April 2016
+(AS 2016 1151).
+
+21
+
+832.311.12
+
+Kranken- und Unfallversicherung
+
+c.
+
+Artikel 21 Absatz 1 Buchstabe b (Behandlungskammer);
+
+d.
+
+Artikel 22 (Betrieb der Behandlungskammer);
+
+e.
+
+Artikel 47 Absatz 2 (Gewährleistung der Atmung bei Bewusstlosigkeit);
+
+f.
+
+Artikel 52 Absätze 1 und 2 (Maximale Tauchtiefe);
+
+g.
+
+Artikel 54 (Einsatz fachkundiger Personen);
+
+h.
+
+Artikel 55 (Mindestanzahl fachkundiger Personen).
+
 Art. 62
 
 Inkrafttreten
@@ -1508,18 +1550,4 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2016 in Kraft.
 2 Artikel 50 Absatz 2 tritt am 1. Januar 2018 in Kraft.
 
-12
-13
-14
-
-SR 832.30
-[AS 1961 69, 2002 3925]
-Die Änderung kann unter AS 2015 1187 konsultiert werden.
-
-21
-
-832.311.12
-
 22
-
-Kranken- und Unfallversicherung
