@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Satzung der Internationalen Studienzentrale für die Erhaltung und Restaurierung von Kulturgut vom Dezember 1956"
 lang: "de"
-version: "2012-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20121127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20121127-de-pdf-a.pdf"
+version: "2016-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20160414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20160414-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. März 1959
 In Kraft getreten für die Schweiz am 27. März 1959
 Geändert durch Beschluss der Generalversammlung am 24. April 1963
 
-(Stand am 27. November 2012)
+(Stand am 14. April 2016)
 
 Art. 1
 
@@ -58,7 +58,7 @@ Ausgabe dieser Sammlung.
 
 0.440.3
 
-Kunst – Kultur
+Kunst. Kultur
 
 2. Jeder Mitgliedstaat der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur (UNESCO) kann durch Hinterlegung einer förmlichen
@@ -99,8 +99,8 @@ Die Generalversammlung hat folgende Aufgaben:
 das Tätigkeitsprogramm und den Voranschlag der ICCROM für die folgenden zwei Jahre.
 2
 
-Internationale Studienzentrale für die Erhaltung
-und Restaurierung von Kulturgut
+Internationale Studienzentrale für die Erhaltung und Restaurierung
+von Kulturgut. Satzung
 
 0.440.3
 
@@ -142,7 +142,7 @@ Gesamtzahl der gewählten Mitglieder darf jedoch fünfundzwanzig nicht
 
 0.440.3
 
-Kunst – Kultur
+Kunst. Kultur
 
 (c) Die von der Generalversammlung gewählten Mitglieder müssen hochqualifizierte Sachverständige aus dem Bereich der Erhaltung und Restaurierung
 von Kulturgut sein; dabei ist darauf zu achten, dass eine gerechte Vertretung
@@ -189,8 +189,8 @@ des von ihr genehmigten Tätigkeitsprogramms und Voranschlags;
 
 4
 
-Internationale Studienzentrale für die Erhaltung
-und Restaurierung von Kulturgut
+Internationale Studienzentrale für die Erhaltung und Restaurierung
+von Kulturgut. Satzung
 
 0.440.3
 
@@ -237,7 +237,7 @@ Rat selbst nichts anderes beschliesst;
 
 0.440.3
 
-Kunst – Kultur
+Kunst. Kultur
 
 (d) wählt zu Beginn der ersten Sitzung nach einer ordentlichen Tagung der Generalversammlung einen Vorsitzenden und ein Büro, deren Amtszeit bis zum
 Ende der folgenden ordentlichen Tagung der Generalversammlung dauert;
@@ -275,8 +275,8 @@ zweckmässige Ausführung des genehmigten Tätigkeitsprogramms gemäss den
 
 6
 
-Internationale Studienzentrale für die Erhaltung
-und Restaurierung von Kulturgut
+Internationale Studienzentrale für die Erhaltung und Restaurierung
+von Kulturgut. Satzung
 
 0.440.3
 
@@ -326,7 +326,7 @@ sich davon überzeugt hat, dass der Mitgliedstaat wegen besonderer Umstände aus
 0.440.3
 Art. 10
 
-Kunst – Kultur
+Kunst. Kultur
 
 Austritt von Mitgliedstaaten
 
@@ -379,10 +379,10 @@ verbindlich.
 
 0.440.3
 
-Internationale Studienzentrale für die Erhaltung
-und Restaurierung von Kulturgut
+Internationale Studienzentrale für die Erhaltung und Restaurierung
+von Kulturgut. Satzung
 
-Geltungsbereich am 27. November 20122
+Geltungsbereich am 14. April 20162
 Vertragsstaaten
 
 Ratifikation
@@ -566,15 +566,14 @@ Griechenland
 
 2
 
-AS 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4995,
-2006 3333, 2008 4063 und 2013 275. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1976 2153, 1983 140, 1985 1490, 1987 839, 1989 180, 1990 1266, 2004 4987,
+2006 3333, 2008 4063, 2013 275 und 2016 1233. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
 0.440.3
 
-Kunst – Kultur
+Kunst. Kultur
 
 Vertragsstaaten
 
@@ -588,7 +587,7 @@ Guyana
 Haiti
 Honduras
 Indien
-Iraka
+Irak a
 Iran
 Irland
 Israel
@@ -616,6 +615,7 @@ Libyen
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Malaysia
 Malediven
 Mali
@@ -627,7 +627,6 @@ Mazedonien
 Mexiko
 Monaco
 Mongolei
-Montenegro
 
 18. September 1975
 16. September 1999 B
@@ -683,6 +682,8 @@ Montenegro
 1991
 18. Dezember 1978
 3. September 1963
+25. Juni
+2013 B
 4. November 1966
 7. Juni
 2012 B
@@ -703,8 +704,6 @@ Montenegro
 13. November 2007 B
 30. Juni
 2003 B
-17. August
-2007 B
 
 18. September 1975
 16. Oktober
@@ -762,6 +761,8 @@ Montenegro
 1991
 18. Dezember 1978
 3. September 1963
+25. Juli
+2013
 4. November 1966
 7. Juli
 2012
@@ -781,14 +782,13 @@ Montenegro
 13. Dezember 2007
 30. Juli
 2003
-16. September 2007
 
 10
 
 0.440.3
 
-Internationale Studienzentrale für die Erhaltung
-und Restaurierung von Kulturgut
+Internationale Studienzentrale für die Erhaltung und Restaurierung
+von Kulturgut. Satzung
 
 Vertragsstaaten
 
@@ -797,6 +797,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -840,8 +841,9 @@ Togo
 Trinidad und Tobago
 Tschad
 Tschechische Republik
-Tunesien
 
+17. August
+2007 B
 17. November 2003 B
 5. Oktober
 1987
@@ -911,9 +913,8 @@ Tunesien
 2000 B
 29. Februar
 1996
-21. Mai
-1969
 
+16. September 2007
 17. Dezember 2003
 5. Oktober
 1987
@@ -984,13 +985,11 @@ Tunesien
 2000
 30. März
 1996
-21. Mai
-1969
 11
 
 0.440.3
 
-Kunst – Kultur
+Kunst. Kultur
 
 Vertragsstaaten
 
@@ -999,8 +998,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tunesien
 Türkei
-Ungarn
+Ukraine
 Uruguay
 Venezuela
 Vereinigte Arabische Emirate
@@ -1009,10 +1009,11 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+21. Mai
+1969
 7. Januar
 1969
-7. Juni
-1993
+16. Dezember 2015 B
 7. Februar
 2002 B
 29. November 1989
@@ -1026,10 +1027,12 @@ Zypern
 6. Mai
 1963
 
+21. Mai
+1969
 7. Januar
 1969
-7. Juni
-1993
+15. Januar
+2016
 9. März
 2002
 29. November 1989
