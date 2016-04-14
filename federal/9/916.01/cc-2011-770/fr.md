@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160401-fr-pdf-a.pdf"
+version: "2016-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er avril 2016)
+du 26 octobre 2011 (Etat le 15 avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -8966,7 +8966,8 @@ Contingent tarifaire
 62
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I de l’O du
-20 mai 2015 (RO 2015 1759), le ch. I des O de l’OFAG du 10 fév. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 529).
+20 mai 2015 (RO 2015 1759), le ch. I de l’O de l’OFAG du 23 mars 2016, en vigueur
+depuis le 15 avr. 2016 (RO 2016 1057).
 Applicable à partir du 1er juil. 2012.
 
 O sur les importations agricoles
@@ -9270,12 +9271,10 @@ Augmentation temporaire du contingent tarifaire pour
 les pommes de terre destinées à la transformation [2]
 Augmentation temporaire du contingent tarifaire pour
 les pommes de terre destinées à la transformation [3]
-Augmentation temporaire du contingent tarifaire pour
 
 14.1
 14.1.1
 14.1.2
-14.1.3
 
 Contingent
 tarifaire
@@ -9286,7 +9285,6 @@ tarifaire
 18 250
 20 000
 10 000
-15 000
 
 65
 
@@ -9299,21 +9297,29 @@ Désignation de la marchandise
 contingent tarifaire
 [1]
 
-14.1.4
-14.2
-
 [1]
 
+14.1.3
+
+Augmentation temporaire du contingent tarifaire pour
 les pommes de terre de consommation [4]
 Augmentation temporaire du contingent tarifaire pour
-les pommes de terre de semence [5]
+les pommes de terre de consommation [5]
+Augmentation temporaire du contingent tarifaire pour
+les pommes de terre de semence [6]
 Produits à base de pommes de terre
+
+14.1.4
+14.1.5
+14.2
 
 Contingent
 tarifaire
 (en tonnes)
 [1]
 
+15 000
+8 500
 3 500
 4 000
 
@@ -9325,6 +9331,7 @@ L’importation à partir de zones franches conformément au règlement du
 [3] valable du 1er mars 2016 au 30 juin 2016
 [4] valable du 1er février 2016 au 15 juin 2016
 [5] valable à partir du 1er février 2016
+[6] valable du 1er février 2016 au 31 décembre 2016
 
 8. Marché des légumes frais
 Numéro du
@@ -9357,10 +9364,16 @@ Désignation de la marchandise
 
 Légumes congelés
 
+66
+
 Contingent tarifaire
 (en tonnes)
 
 4500
+
+O sur les importations agricoles
+
+916.01
 
 10. Marché des fruits frais
 Numéro du contingent tarifaire
@@ -9371,39 +9384,23 @@ Désignation de la marchandise
 
 Pommes, poires et coings, frais
 
-15 800
-[2]
-
 18
 
 Abricots, cerises, prunes et prunelles (y compris quetsches),
 frais
 
-16 340
-
-66
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-O sur les importations agricoles
-
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
-
-916.01
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-[2]
 19
 
 Autres fruits, frais
 
+Contingent tarifaire
+(en tonnes)
+[1]
+
+15 800
+[2]
+16 340
+[2]
 13 360
 [2] [3]
 
@@ -9456,6 +9453,10 @@ Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
+Contingent tarifaire
+(en tonnes)
+[1]
+
 26
 
 Froment (blé) dur, pour l’alimentation humaine
@@ -9469,6 +9470,16 @@ Céréales panifiables
 
 70 000
 [2]
+
+67
+
+916.01
+
+Production agricole
+
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
 
 27.1
 
@@ -9490,21 +9501,6 @@ Contingent tarifaire
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
-
-67
-
-916.01
-
-Numéro du contingent tarifaire
-
-Production agricole
-
-Désignation de la marchandise
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
 [2] Le contingent tarifaire peut être dépassé.
 
 13. Marché du vin, du jus de raisin et du moût de raisin
