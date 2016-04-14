@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160401-de-pdf-a.pdf"
+version: "2016-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20160415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20160415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. April 2016)
+vom 26. Oktober 2011 (Stand am 15. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8975,8 +8975,8 @@ Umfang des Zollkontingents (Tonnen)
 22 500
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
-(AS 2015 1759) und des BLW vom 10. Febr. 2016, in Kraft seit 1. März 2016
-(AS 2016 529).
+(AS 2015 1759) und der V des BLW vom 23. März 2016, in Kraft seit 15. April 2016
+(AS 2016 1057).
 Gültig ab 1. Juli 2012.
 
 Agrareinfuhrverordnung
@@ -9263,79 +9263,74 @@ Schnittblumen
 sowie Kartoffelprodukte
 Nummer des
 Zollkontingents
+[1]
 
 Erzeugnis
-
-[1]
-
-[1]
 
 14
 
 Kartoffeln, inklusive Saatkartoffeln, sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
-Vorübergehende Erhöhung des Zollkontingents für
-Veredelungskartoffeln [2]
-Vorübergehende Erhöhung des Zollkontingents für
-Veredlungskartoffeln [3]
+Vorübergehende Erhöhung des Zollkontingents
+für Veredelungskartoffeln [2]
+Vorübergehende Erhöhung des Zollkontingents
+für Veredlungskartoffeln [3]
+Vorübergehende Erhöhung des Zollkontingents
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 
-Umfang des
-Zollkontingents
-(Tonnen)
+[1]
+
+Umfang des Zollkontingents (Tonnen)
 [1]
 
 22 250
 18 250
 20 000
 10 000
+15 000
 
 63
 
 916.01
 
-Landwirtschaftliche Produktion
-
 Nummer des
 Zollkontingents
-
-Erzeugnis
-
 [1]
-
-[1]
-
-14.1.3
-
-Vorübergehende Erhöhung des Zollkontingents für
-Speisekartoffeln [4]
-Vorübergehende Erhöhung des Zollkontingents für
-Saatkartoffeln [5]
-Kartoffelprodukte
 
 14.1.4
+14.1.5
 14.2
 
-Umfang des
-Zollkontingents
-(Tonnen)
+Landwirtschaftliche Produktion
+
+Erzeugnis
 [1]
 
-15 000
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+für Speisekartoffeln [4]
+Vorübergehende Erhöhung des Zollkontingents
+für Speisekartoffeln [5]
+Vorübergehende Erhöhung des Zollkontingents
+für Saatkartoffeln [6]
+Kartoffelprodukte
+
+8 500
 3 500
 4 000
 
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
-Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der
-Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
-an die zu verteilende Kontingentsmenge angerechnet.
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
+nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende Kontingentsmenge angerechnet.
 [2] gilt vom 1. Januar 2016 bis zum 30. Juni 2016
 [3] gilt vom 1. März 2016 bis zum 30. Juni 2016
 [4] gilt vom 1. Februar 2016 bis zum 15. Juni 2016
-[5] gültig ab 1. Februar 2016
+[5] gilt vom 15. April 2016 bis zum 15. Juni 2016
+[6] gilt vom 1. Februar 2016 bis zum 31. Dezember 2016
 
 8. Marktordnung Frisches Gemüse
 Nummer des
