@@ -4,8 +4,8 @@ sr: "734.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199"
 title: "Ordonnance du 30 mars 1994 sur les installations électriques à courant fort (Ordonnance sur le courant fort)"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20120701-fr-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20160420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations électriques à courant fort
 734.2
 
 (Ordonnance sur le courant fort)
-du 30 mars 1994 (Etat le 1er juillet 2012)
+du 30 mars 1994 (Etat le 20 avril 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 24 juin 19021 concernant les installations
@@ -34,9 +34,9 @@ Champ d’application
 
 présente ordonnance s’applique à l’établissement, à l’exploitation et à
 l’entretien d’installations électriques à courant fort.
-2 Les dispositions relatives à l’établissement s’appliquent aux installations existan-
+2 Les
 
-tes:
+dispositions relatives à l’établissement s’appliquent aux installations existantes:
 a.
 
 en cas de transformation complète;
@@ -60,6 +60,7 @@ qu’au prix de sérieuses difficultés ou si elles entravent le développement 
 ou la protection de l’environnement, le Département fédéral de l’environnement, des
 transports, de l’énergie et de la communication (département)3, ou dans les cas de
 moindre importance, l’organe de contrôle compétent (art. 21 de la loi sur les installations électriques, LIE) peut, sur demande motivée, consentir des dérogations.
+
 RO 1994 1199
 1
 RS 734.0
@@ -69,14 +70,14 @@ RS 734.0
 7 nov. 2001 (RS 734.27).
 3
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette mod. dans tout le texte.
 
 1
 
 734.2
 
-Energie
+Installations électriques
 
 5 La présente ordonnance n’est pas applicable aux installations électriques visées à
 l’art. 42, al. 1, de l’ordonnance du 23 novembre 1983 sur les chemins de fer4.5
@@ -89,7 +90,8 @@ Sauf dispositions contraires dans la présente ordonnance, les ordonnances suiva
 s’appliquent également:6
 a.
 
-l’ordonnance du 30 mars 19947 sur les installations électriques à courant faible;
+l’ordonnance du 30 mars 19947 sur les installations électriques à courant
+faible;
 
 b.
 
@@ -144,21 +146,22 @@ Couloir de montage: espace libre dans une installation à courant fort, dimensio
 
 RS 742.141.1
 Introduit par le ch. II 2 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
-1er juillet 2012 (RO 2011 6233).
+1er juil. 2012 (RO 2011 6233).
 Nouvelle teneur selon l’art. 59 al. 1 de l’O du 5 déc. 1994 sur les installations électriques
-des chemins de fer (RO 1995 1024).
+des chemins de fer, en vigueur depuis le 1er janv. 1995 (RO 1995 1024).
 RS 734.1
 RS 734.31
 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
-1er juillet 2012 (RO 2011 6233).
+1er juil. 2012 (RO 2011 6233).
 RS 742.141.1
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 avril 1997 sur les matériels électriques à basse tension (RO 1997 1016).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 avr. 1997 sur les matériels
+électriques à basse tension, en vigueur depuis le 1er mai 1997 (RO 1997 1016).
 RS 734.26
 [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4,
 1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du
 7 nov. 2001 (RS 734.27).
 
-Courant fort
+O sur le courant fort
 
 734.2
 
@@ -214,7 +217,7 @@ et autres conduites métalliques (9).
 
 734.2
 
-Energie
+Installations électriques
 
 18. Mode de mise à la terre du point neutre: manière de raccorder à la terre, par
 l’intermédiaire d’une impédance, le point étoile de générateurs, transformateurs ou autres dispositifs, dans le but de créer un point neutre. Les manières
@@ -250,19 +253,20 @@ exposé en faisant un pas d’un mètre (26).
 
 4
 
+O sur le courant fort
+
 734.2
 
-Courant fort
-
-30. Terre d’installation ou terre générale: prise de terre d’une installation à haute tension (1).
+30. Terre d’installation ou terre générale: prise de terre d’une installation à
+haute tension (1).
 31. Terre séparée: prise de terre suffisamment éloignée des autres pour ne subir
 d’elles qu’une influence négligeable (28).
 32. Zone d’exploitation: zone présentant un danger accru, dans l’installation
 électrique (6).
 
 Chapitre 2
-Principes de sécurité applicables à l’établissement, à l’exploitation
-et à l’entretien des installations électriques à courant fort
+Principes de sécurité applicables à l’établissement, à l’exploitation et à
+l’entretien des installations électriques à courant fort
 Section 1
 Installations
 Art. 4
@@ -276,13 +280,11 @@ présente ordonnance et les règles techniques reconnues. Lorsqu’ils sont util
 exploités conformément à leur destination ainsi qu’en cas de perturbation prévisible,
 ils ne doivent mettre en danger ni les personnes ni les choses. Lorsque l’ordonnance
 ne prescrit rien, on s’en tiendra aux règles techniques reconnues.
-2
+2 Sont réputées règles techniques reconnues en particulier les normes internationales
 
-Sont réputées règles techniques reconnues en particulier les normes internationales
 harmonisées de la CEI14 et du CENELEC15. A défaut, on s’en tiendra aux normes
 suisses16.17
-3
-S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.18
+3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.18
 
 Art. 5
 
@@ -296,7 +298,6 @@ perturber de façon inadmissible d’autres installations et équipements élect
 
 installations à courant fort susceptibles d’être perturbées et les équipements électriques qui y sont raccordés, utilisés conformément à leur destination, ne doivent pas
 être perturbés de façon inadmissible par d’autres installations ou équipements électriques.
-
 14
 15
 16
@@ -307,14 +308,16 @@ Commission Electronique Internationale
 Comité Européen de Normalisation ELECtrotechnique
 La liste des normes ainsi que leurs textes s’obtiennent au Centre suisse d’information
 pour règles techniques (switec), Mühlebachstrasse 54, 8008 Zurich.
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
 
 5
 
 734.2
 
-Energie
+Installations électriques
 
 3 Quiconque veut établir, exploiter ou modifier des installations à courant fort qui
 
@@ -324,9 +327,9 @@ prendre à temps des mesures de protection.
 respect des règles techniques reconnues, les intéressés cherchent à s’entendre. S’ils
 n’y parviennent pas, le département tranche. Il consulte au préalable les organes de
 contrôle compétents.
-5 Les dispositions de l’ordonnance du 9 avril 199719 sur la compatibilité électroma-
+5 Les dispositions de ordonnance du 25 novembre 2015 sur la compatibilité électro-
 
-gnétique sont applicables.20
+magnétique19 sont applicables.20
 Art. 6
 
 Prévention des incendies
@@ -375,20 +378,18 @@ construction et de l’exploitation d’installations électriques22 doivent êt
 
 6
 
-[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3. RO 2009 6243 annexe 3 ch. I].
-Voir actuellement l’O du 18 nov. 2009 (RS 734.5).
-Introduit par le ch. 2 de l’annexe à l’O du 9 avril 1997 sur la compatibilité
-électromagnétique (RO 1997 1008).
-Remises sur demande par l’Association des établissements cantonaux d’assurance
-incendie, Bundesgasse 20, 3011 Berne.
+RS 734.5. Nouvelle expression selon l’art. 30 al. 2 let. b de l’O du 25 nov. 2015 sur la
+compatibilité électromagnétique, en vigueur depuis le 20 avr. 2016 (RO 2016 119).
+Introduit par le ch. 2 de l’annexe à l’O du 9 avr. 1997 sur la compatibilité électromagnétique, en vigueur depuis le 1er mai 1997 (RO 1997 1008).
+Remises sur demande par l’Association des établissements cantonaux d’assurance incendie, Bundesgasse 20, 3011 Berne.
 Remises sur demande par l’Union des centrales suisses d’électricité (UCS), CP 6140,
 8023 Zurich.
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Art. 8
+
+734.2
 
 Signaux de danger
 
@@ -417,8 +418,8 @@ d’installations sous tension en régime de service, ni des matériels électri
 sont raccordés.
 Art. 11
 
-Qualifications des personnes travaillant dans des installations
-à courant fort
+Qualifications des personnes travaillant dans des installations à
+courant fort
 
 1 Seules des personnes compétentes peuvent être employées à surveiller les travaux
 
@@ -449,7 +450,7 @@ RS 832.30
 
 734.2
 
-Energie
+Installations électriques
 
 3 L’instruction doit en particulier transmettre des connaissances sur:
 
@@ -514,11 +515,11 @@ etc.).
 
 8
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Art. 16
+
+734.2
 
 Communication obligatoire
 
@@ -589,7 +590,7 @@ tient compte des conditions extérieures, du type d’installation et de la soll
 
 734.2
 
-Energie
+Installations électriques
 
 2 La périodicité des contrôles ne doit pas excéder cinq ans 24. L’organe de con-
 
@@ -658,9 +659,9 @@ pacitifs ou inductifs ne doivent produire ni décharge disruptive ni détériora
 RO 1995 702
 RS 734.31
 
-734.2
+O sur le courant fort
 
-Courant fort
+734.2
 
 3 Les positions d’enclenchement ou de déclenchement des interrupteurs et des sec-
 
@@ -717,7 +718,7 @@ l’intérieur de l’installation, par des dispositifs de sectionnement doivent
 734.2
 Art. 26
 
-Energie
+Installations électriques
 
 Service
 
@@ -778,11 +779,11 @@ l’installation en régime de service.
 Remises sur demande par l’Association suisse pour la surveillance des récipients sous
 pression, case postale, 8030 Zurich.
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Art. 30
+
+734.2
 
 Installations de protection contre l’incendie
 
@@ -849,7 +850,7 @@ pas affectés de manière inadmissible.
 
 734.2
 
-Energie
+Installations électriques
 
 2 Les couloirs d’installations électriques ne doivent pas servir de lieux de passage
 
@@ -910,9 +911,9 @@ aux parties sous tension doit être d’au moins 1,5 m+0,01 m par kV de tension 
 
 14
 
-734.2
+O sur le courant fort
 
-Courant fort
+734.2
 
 6 L’éclairage électrique doit être suffisant. Un éclairage de secours ou une lampe de
 
@@ -961,7 +962,7 @@ trôle pouvant mesurer les fuites de gaz, à moins que la quantité de gaz ne so
 
 734.2
 
-Energie
+Installations électriques
 
 Section 4
 
@@ -1022,9 +1023,9 @@ on appliquera les dispositions valables pour les installations en locaux.
 RS 734.31
 RS 734.31
 
-734.2
+O sur le courant fort
 
-Courant fort
+734.2
 
 Section 5
 Dispositions supplémentaires pour les stations transformatrices
@@ -1083,7 +1084,7 @@ utilisable sans danger. Ce dispositif n’est pas nécessaire si la ligne d’am
 734.2
 Art. 49
 
-Energie
+Installations électriques
 
 Supports de stations sur poteau
 
@@ -1111,8 +1112,8 @@ Installations d’exploitation à basse tension
 
 Art. 51
 
-Installations d’exploitation à basse tension placées dans
-des installations à haute tension
+Installations d’exploitation à basse tension placées dans des
+installations à haute tension
 
 Lorsque la fonction des installations d’exploitation à basse tension placées dans des
 installations à haute tension l’exige, on peut s’écarter des dispositions de l’ordonnance du 6 septembre 198930 sur les installations électriques à basse tension.
@@ -1141,9 +1142,7 @@ RS 734.31
 1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du
 7 nov. 2001 (RS 734.27).
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Chapitre 4
 Section 1
@@ -1155,6 +1154,8 @@ Art. 53
 
 Principe
 
+734.2
+
 1 Les parties conductrices qui ne sont pas normalement sous tension doivent être mi-
 
 ses à la terre afin de réduire, pour les personnes, le risque d’être soumises à des tensions de contact et de pas, et pour les choses, le risque dû à des courants de défaut ou
@@ -1165,8 +1166,8 @@ en cas de défaut à certains endroits afin de limiter les tensions qui pourraie
 en danger des personnes ou détériorer l’isolation.
 Art. 54
 
-Tensions de contact et tensions de pas admissibles
-dans les installations à courant fort
+Tensions de contact et tensions de pas admissibles dans les
+installations à courant fort
 
 1 En cas de défaut à la terre dans une installation à courant fort, les tensions de con-
 
@@ -1209,10 +1210,10 @@ l’art. 56.
 734.2
 Art. 55
 
-Energie
+Installations électriques
 
-Tensions de contact et de pas admissibles dans les installations
-à basse tension
+Tensions de contact et de pas admissibles dans les installations à
+basse tension
 
 1 Dans les réseaux de distribution à basse tension, tout contact entre ou un plusieurs
 
@@ -1229,8 +1230,8 @@ continu.
 
 Art. 56
 
-Mesures propres à réduire les dangers dans les installations
-à courant fort
+Mesures propres à réduire les dangers dans les installations à
+courant fort
 
 1 Pour réduire les dangers résultant de défauts à la terre, les parties conductrices des
 
@@ -1241,7 +1242,8 @@ entre elles (maillées) et mises à la terre de manière que, par une dispositio
 notamment par les mesures suivantes:
 a.
 
-la limitation du gradient de tension par la disposition de l’installation de mise à la terre;
+la limitation du gradient de tension par la disposition de l’installation de
+mise à la terre;
 
 b.
 
@@ -1282,9 +1284,9 @@ une terre séparée:
 
 20
 
-734.2
+O sur le courant fort
 
-Courant fort
+734.2
 
 a.
 
@@ -1356,7 +1358,7 @@ RS 734.1
 734.2
 Art. 59
 
-Energie
+Installations électriques
 
 Mise à la terre des éléments de lignes
 
@@ -1406,9 +1408,7 @@ La pose, la maintenance et le contrôle des installations de mise à la terre do
 
 22
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Section 2
 
@@ -1418,6 +1418,8 @@ Art. 62
 
 Mesures de protection contre les courts-circuits et les défauts
 à la terre
+
+734.2
 
 1 Toutes les parties d’une installation à courant fort doivent être construites de façon
 
@@ -1466,7 +1468,7 @@ dommage.
 
 734.2
 
-Energie
+Installations électriques
 
 Chapitre 5
 Section 1
@@ -1538,11 +1540,11 @@ doivent être vérifiés périodiquement.
 
 24
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Art. 69
+
+734.2
 
 Documentation technique
 
@@ -1576,8 +1578,7 @@ d’une installation;
 
 f.
 
-les croisements et les parallélismes avec des lignes électriques ou des
-conduites;
+les croisements et les parallélismes avec des lignes électriques ou des conduites;
 
 g.
 
@@ -1619,7 +1620,7 @@ fort dans lesquelles des travaux sont en cours doivent être verrouillés en pos
 
 734.2
 
-Energie
+Installations électriques
 
 3 Dans les installations où des travaux sont en cours, les manœuvres de couplage sur
 
@@ -1687,11 +1688,11 @@ court-circuitées pendant la durée de ceux-ci.
 
 26
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Art. 74
+
+734.2
 
 Réenclenchement des installations à courant fort
 
@@ -1762,7 +1763,7 @@ existante et répondre aux règles reconnues de la technique.
 
 734.2
 
-Energie
+Installations électriques
 
 Art. 79
 
@@ -1822,11 +1823,11 @@ b.
 
 pour des installations non surveillées: des coffrages fixes ou des clôtures appropriées munies de panneaux avertisseurs.
 
-734.2
-
-Courant fort
+O sur le courant fort
 
 Art. 82
+
+734.2
 
 Matériaux de construction
 
@@ -1882,20 +1883,13 @@ La mod. peut être consultée au RO 1994 1199.
 
 734.2
 
-Energie
+Installations électriques
 
 Annexe 1
 (art. 27 et 35)
 
-Dimensions minimales des passages et accès dans les
-installations en locaux
-
-1.
-
-2.
-
-3.
-
+Dimensions minimales des passages et accès dans les installations
+en locaux
 Largeur
 libre
 m
@@ -1904,7 +1898,7 @@ Hauteur
 libre
 m
 
-Couloirs de service
+1. Couloirs de service
 Installations à basse tension
 Installations à haute tension
 
@@ -1914,7 +1908,7 @@ Installations à haute tension
 2,0
 2,1
 
-Couloirs de montage
+2. Couloirs de montage
 Installations à basse tension ouvertes
 Installations blindées
 
@@ -1939,13 +1933,13 @@ m
 1,95
 1,95
 
-Accès
+3. Accès
 Portes des installations à basse tension
 Portes des installations à haute tension
 Sortie de secours
 Puits d’accès (diamètre) 
-
 Remarque
+
 Lorsqu’il y a des éléments sous tension au plafond d’une installation en locaux, les
 distances indiquées à l’annexe 2 sont applicables.
 
@@ -1953,7 +1947,7 @@ distances indiquées à l’annexe 2 sont applicables.
 
 734.2
 
-Courant fort
+O sur le courant fort
 
 Annexe 2
 (art. 36)
@@ -1962,19 +1956,6 @@ Distances minimales dans les installations en locaux
 Tension nominale
 kV 1
 Tension de service maximum kV
-
-1. Distance minimum
-entre les éléments
-sous tension et
-a. les barrières
-b. les grillages
-c. les panneaux
-pleins (mis à la
-terre)
-2. Hauteur minimum
-entre l’emplacement
-de service et les éléments sous tension
-non protégés
 
 3
 3,6
@@ -2009,48 +1990,37 @@ non protégés
 150
 170
 
+1. Distance minimum
+entre les éléments
+sous tension et
+a. les barrières
 m 0,20 0,50 0,50 0,50 0,50 0,50 0,50 0,70 0,85 1,10 1,30 1,50
+b. les grillages
 m 0,15 0,16 0,16 0,19 0,22 0,26 0,37 0,58 0,73 1,00 1,20 1,40
 m 0,08 0,08 0,09 0,12 0,16 0,22 0,32 0,50 0,70 0,90 1,10 1,30
-m 2,3 2,5
-
-2,5
-
-2,5
-
-2,5
-
-2,5
-
-2,6
-
-2,75 2,9
-
-3,4
-
-3,55 3,7
+c. les panneaux
+pleins (mis à la
+terre)
+2. Hauteur minimum m 2,3 2,5 2,5 2,5 2,5 2,5 2,6 2,75 2,9 3,4 3,55 3,7
+entre l’emplacement
+de service et les éléments sous tension
+non protégés
 
 Dimensionnement à titre indicatif
-1.
-2.
-3.
-4.
-5.
-6.
-
-Hauteur des barrières, installations à haute tension:
+1. Hauteur des barrières, installations à haute tension:
 0,5 m et 1,4 m
-Hauteur des barrières, installations à basse tension:
+2. Hauteur des barrières, installations à basse tension:
 1,2 m
-Hauteur minimum des panneaux:
+3. Hauteur minimum des panneaux:
 1,8 m
-Grillage, – maillage maximum:
+4. Grillage,
+– maillage maximum:
 40 mm
 – grosseur du fil minimum:
 2 mm
-Pour les hauteurs minimales, il faut respecter les marches, les tabourets isolants ou les
+5. Pour les hauteurs minimales, il faut respecter les marches, les tabourets isolants ou les
 installations analogues.
-Les distances indiquées sont valables pour les altitudes allant jusqu’à 1000 m. Il faut les
+6. Les distances indiquées sont valables pour les altitudes allant jusqu’à 1000 m. Il faut les
 augmenter de façon linéaire de 14 pour cent par 1000 m.
 
 31
@@ -2058,14 +2028,17 @@ augmenter de façon linéaire de 14 pour cent par 1000 m.
 734.2
 
 Installations en locaux: dimensions minimales [m]
+Installation à haute tension
+
+Installation à basse tension
 
 32
 
-Energie
+Installations électriques
 
 734.2
 
-Courant fort
+O sur le courant fort
 
 Annexe 3
 (art. 43 et 48)
@@ -2136,7 +2109,7 @@ les augmenter de façon linéaire de 14 pour cent par 1000 m supplémentaires.
 
 734.2
 
-Energie
+Installations électriques
 
 Annexe 4
 (art. 54, 55 et 57)

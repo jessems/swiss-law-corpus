@@ -4,8 +4,8 @@ sr: "734.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199"
 title: "Verordnung vom 30. März 1994 über elektrische Starkstromanlagen (Starkstromverordnung)"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20120701-de-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20160420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 734.2
 
 (Starkstromverordnung)
-vom 30. März 1994 (Stand am 1. Juli 2012)
+vom 30. März 1994 (Stand am 20. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 24. Juni 19021 betreffend die
@@ -55,6 +55,7 @@ vorbehalten.
 
 Schwierigkeiten eingehalten werden oder erweisen sie sich für die technische Entwicklung oder den Schutz der Umwelt als hinderlich, so kann das Eidgenössische
 Departement für Umwelt, Verkehr, Energie und Kommunikation3 (Departement) oder
+in weniger bedeutenden Fällen die zuständige Kontrollstelle (Art. 21 Elektrizitätsgesetz) auf begründetes Gesuch hin Abweichungen bewilligen.
 
 AS 1994 1199
 1
@@ -65,15 +66,14 @@ Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe h
 vom 7. Nov. 2001 (SR 734.27).
 3
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 
 1
 
 734.2
 
-Energie
+Elektrische Anlagen
 
-in weniger bedeutenden Fällen die zuständige Kontrollstelle (Art. 21 Elektrizitätsgesetz) auf begründetes Gesuch hin Abweichungen bewilligen.
 5 Diese Verordnung gilt nicht für die elektrischen Anlagen nach Artikel 42 Absatz 1
 
 der Eisenbahnverordnung vom 23. November 19834.5
@@ -129,18 +129,23 @@ Arbeitserder: In Schaltanlagen fest eingebaute, kurzschlussfeste Erdungsvorricht
 Berührungssicher: Hochspannungsanlagen oder -apparate, die vollwandig
 mit elektrisch leitendem und geerdetem Material abgedeckt sind bzw. Niederspannungsanlagen oder -apparate, die mit elektrisch leitendem und geerdetem Material abgedeckt oder doppelt isoliert sind;
 
+4.
+
+Berührungsspannung: Teil der Erdungsspannung über den menschlichen
+Körper zwischen Hand und Fuss (horizontaler Abstand vom Berührungspunkt: 1 m);
+
 SR 742.141.1
 Eingefügt durch Beilage 2 Ziff. II 2 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
 (AS 2011 6233).
 Fassung gemäss Art. 59 Abs. 1 der V vom 5. Dez. 1994 über elektrische Anlagen von
-Bahnen (AS 1995 1024).
+Bahnen, in Kraft seit 1. Jan. 1995 (AS 1995 1024).
 SR 734.1
 SR 734.31
 Fassung gemäss Beilage 2 Ziff. II 2 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
 (AS 2011 6233).
 SR 742.141.1
 Fassung gemäss Ziff. 3 des Anhanges der V über elektrische Niederspannungserzeugnisse
-vom 9. April 1997 (AS 1997 1016).
+vom 9. April 1997, in Kraft seit 1. Mai 1997 (AS 1997 1016).
 SR 734.26
 [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
 Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V
@@ -149,11 +154,6 @@ vom 7. Nov. 2001 (SR 734.27).
 Starkstromverordnung
 
 734.2
-
-4.
-
-Berührungsspannung: Teil der Erdungsspannung über den menschlichen
-Körper zwischen Hand und Fuss (horizontaler Abstand vom Berührungspunkt: 1 m);
 
 5.
 
@@ -196,13 +196,14 @@ Verbindung zwischen aktiven Anlageteilen, wenn im Fehlerstromkreis kein
 Nutzwiderstand liegt;
 18. Kurzschlussfest: Eigenschaft eines Betriebsmittels, bei Kurzschluss den
 höchsten dynamischen und thermischen Beanspruchungen an seinem Einbauort ohne Beeinträchtigung seiner Funktionsfähigkeit standzuhalten;
+19. Maststation: Transformatorenstation auf einem Freileitungstragwerk;
+
 3
 
 734.2
 
-Energie
+Elektrische Anlagen
 
-19. Maststation: Transformatorenstation auf einem Freileitungstragwerk;
 20. Montagegang: Freiraum in Starkstromanlagen, der so bemessen ist, dass
 noch gewisse Arbeiten möglich sind;
 21. Niederspannungsanlage: Starkstromanlage mit einer Nennspannung von
@@ -229,6 +230,7 @@ bei der in voraussehbaren Störfällen Ströme auftreten, die Personen gefährde
 Schutzleiter (PE- oder PEN-Leiter) an die Speisestelle zurückgeführt werden;
 32. TT-System (Schutzerdung): Schutzmassnahme, bei welcher Fehlerströme
 über einen örtlichen Erder und das Erdreich an die Speisestelle zurückfliessen.
+
 4
 
 Starkstromverordnung
@@ -248,15 +250,12 @@ Sicherheit
 sen nach den Vorschriften dieser Verordnung und den anerkannten Regeln der Technik erstellt, geändert, instandgehalten und kontrolliert werden. Sie dürfen bei bestimmungsgemässem Betrieb oder Gebrauch sowie in voraussehbaren Störfällen
 weder Personen noch Sachen gefährden. Wo diese Verordnung keine Vorschriften
 enthält, gelten die anerkannten Regeln der Technik.
-2
+2 Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC14 und
 
-Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC14 und
 CENELEC15. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen16.17
-3
+3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
 
-Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
 Normen oder allfällige technische Weisungen zu berücksichtigen.18
-
 Art. 5
 
 Störschutz
@@ -279,7 +278,6 @@ Anlagen von seinem Vorhaben rechtzeitig schriftlich benachrichtigen, damit im vo
 gen auf, die nur mit grossem Aufwand beseitigt werden können, so suchen sich die
 Beteiligten zu verständigen. Kommt keine Einigung zustande, so entscheidet das
 Departement. Es hört zuvor die zuständigen Kontrollstellen an.
-
 14
 15
 16
@@ -291,18 +289,20 @@ International Electrotechnical Commission.
 Comité Européen de Normalisation ELECtrotechnique.
 Die Liste der Titel der Normen sowie deren Texte können beim Schweizerischen Informationszentrum für technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen
 werden.
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997 (AS 1998 54).
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997 (AS 1998 54).
+Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1998 54).
+Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1998 54).
 
 5
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 5 Für die elektromagnetische Verträglichkeit gelten die Bestimmungen der Verord-
 
-nung vom 9. April 199719 über die elektromagnetische Verträglichkeit.20
+nung vom vom 25. November 201519 über die elektromagnetische Verträglichkeit20.21
 Art. 6
 
 Brandschutz
@@ -329,7 +329,7 @@ Brände wirksam bekämpft werden können.
 
 2 Massgebend sind die Brandschutznormen der Vereinigung Kantonaler Feuerversi-
 
-cherungen21.
+cherungen22.
 Art. 7
 
 Landschafts- und Umweltschutz
@@ -344,31 +344,30 @@ und Instandhaltung von Starkstromanlagen zu beachten.
 
 elektrotechnische Einrichtungen wassergefährdende Flüssigkeiten, so
 sind die Regeln der Technik zu befolgen, insbesondere die technischen Empfehlungen des Verbandes Schweizerischer Elektrizitätswerke (VSE) über den Schutz der
-Gewässer bei Erstellung und Betrieb von elektrischen Anlagen22.
+Gewässer bei Erstellung und Betrieb von elektrischen Anlagen23.
 
 Art. 8
 
 Sicherheitskennzeichnung
 
 In Starkstromanlagen muss bei allen Zugängen, Umzäunungen, Türen und ähnlichen
-Einrichtungen mit dauerhaft lesbaren Warnzeichen23, gegebenenfalls mit ergänzendem Text, auf das Vorhandensein von gefährlichen elektrischen Spannungen hingewiesen werden.
+Einrichtungen mit dauerhaft lesbaren Warnzeichen24, gegebenenfalls mit ergänzendem Text, auf das Vorhandensein von gefährlichen elektrischen Spannungen hingewiesen werden.
 
 19
 20
 21
 22
 23
+24
 
 6
 
-[AS 1997 1008, 2000 762 Ziff. I 6 3012 Ziff. I Art. 34 Abs. 3. AS 2009 6243 Anhang 3
-Ziff. I]. Siehe heute: die V vom 18. Nov. 2009 (SR 734.5).
+SR 734.5
+Bezeichnung gemäss Art. 30 Abs. 2 Bst. b der V vom 25. Nov. 2015 über die elektromagnetische Verträglichkeit, in Kraft seit 20. April 2016 (AS 2016 119).
 Eingefügt durch Ziff. 2 des Anhanges der V über die elektromagnetische Verträglichkeit
-vom 9. April 1997 (AS 1997 1008).
-Zu beziehen bei: Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20,
-3011 Bern
-Zu beziehen bei: Verband Schweizerischer Elektrizitätswerke (VSE), Postfach 6140,
-8023 Zürich
+vom 9. April 1997, in Kraft seit 1. Mai 1997 (AS 1997 1008).
+Bezug bei: Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3011 Bern
+Bezug bei: Verband Schweizerischer Elektrizitätswerke (VSE), PF 6140, 8023 Zürich
 SN 0055000
 
 Starkstromverordnung
@@ -380,7 +379,7 @@ Art. 9
 
 Grundsatz
 
-Soweit dieser Abschnitt keine abweichenden Bestimmungen enthält gilt die Verordnung vom 19. Dezember 198324 über die Verhütung von Unfällen und Berufskrankheiten.
+Soweit dieser Abschnitt keine abweichenden Bestimmungen enthält gilt die Verordnung vom 19. Dezember 198325 über die Verhütung von Unfällen und Berufskrankheiten.
 Art. 10
 
 Schutz vor Berührung
@@ -415,7 +414,7 @@ Instruktionen richtet sich nach dem Ausbildungsstand der betroffenen Personen, d
 vorzunehmenden Arbeiten und der Art der Anlagen.
 3 Die Instruktion hat insbesondere Kenntnisse zu vermitteln über:
 
-24
+25
 
 a.
 
@@ -435,7 +434,7 @@ SR 832.30
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 d.
 
@@ -574,7 +573,7 @@ Zeitpunkt der tatsächlichen Erledigung fest.
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 2 Die Berichte sind während mindestens zwei Kontrollperioden aufzubewahren und
 
@@ -592,7 +591,7 @@ Zutritt von unberechtigten Personen sowie das Eindringen von Tieren, Flüssigkei
 und schädlichen Gasen möglichst verhindern.
 2 Die Abstände zwischen Starkstrom- und Rohrleitungsanlagen bestimmen sich nach
 
-der Leitungsverordnung vom 30. März 199425.
+der Leitungsverordnung vom 30. März 199426.
 Art. 21
 
 Netzunterteilung
@@ -629,7 +628,7 @@ Nullpunktbehandlung im Hochspannungsnetz
 Betriebsinhaber von Hochspannungsnetzen bestimmen für jedes Netz ohne
 galvanische Verbindung zu anderen Netzen die zweckmässige Nullpunktbehandlung.
 
-25
+26
 
 10
 
@@ -697,7 +696,7 @@ und nötigenfalls durch Montagegänge zu erschliessen.
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 2 Gänge müssen so gestaltet und unterhalten sein, dass sie jederzeit als Fluchtweg
 
@@ -724,7 +723,7 @@ Hilfsanlagen
 
 Betrieb von Druckbehältern und den Regeln der Technik entsprechen. Als Regeln
 der Technik gelten insbesondere die Vorschriften des Schweizerischen Vereins für
-Druckbehälterüberwachung26.
+Druckbehälterüberwachung27.
 2 Ortsfeste Apparate von Brandschutz-, Einbruchschutz-, Störmelde- und Beleuch-
 
 tungseinrichtungen usw. sind so anzuordnen, dass bei Instandhaltung und Kontrolle
@@ -749,7 +748,7 @@ Betriebsunterlagen
 Von Kraftwerken, Unterwerken, Schaltanlagen und Transformatorenstationen müssen alle gültigen, für den Betrieb notwendigen technischen Unterlagen wie Dispositionspläne, Schemata und Bedienungsanleitungen wichtiger Apparate an geeigneter
 Stelle verfügbar sein.
 
-26
+27
 
 12
 
@@ -814,19 +813,19 @@ Freie oder in sichere Bereiche führen.
 6 Notausgänge und Fluchtwege müssen immer frei bleiben und nach den Regeln der
 
 Technik gekennzeichnet sein.
-
-13
-
-734.2
 Art. 36
-
-Energie
 
 Mindestabstände, Mindesthöhen und Minimalmasse
 
 1 Die in Innenraumanlagen einzuhaltenden Mindestabstände, Mindesthöhen und Mi-
 
 nimalmasse sind in Anhang 2 festgehalten.
+13
+
+734.2
+
+Elektrische Anlagen
+
 2 Schaltschränke mit einer Höhe von weniger als 2,2 m müssen oben geschlossen
 
 sein.
@@ -881,15 +880,16 @@ wenn sie nur über einen vertikalen Einstieg zugänglich sind.
 
 werden, der vom Betriebsraum durch eine Türe abgetrennt ist.
 
+3. Abschnitt: Zusätzliche Bestimmungen für gasisolierte Anlagen
+Art. 40
+1 Für Druckgehäuse von gasisolierten Anlagen gilt Artikel 29 Absatz 1.
+
 14
 
 Starkstromverordnung
 
 734.2
 
-3. Abschnitt: Zusätzliche Bestimmungen für gasisolierte Anlagen
-Art. 40
-1 Für Druckgehäuse von gasisolierten Anlagen gilt Artikel 29 Absatz 1.
 2 Die Betriebsinhaber der Starkstromanlagen müssen in einem besonderen Anlagen-
 
 schema die Gasversorgung darstellen und dieses Schema an geeigneter Stelle zur
@@ -929,24 +929,14 @@ Bodenabstand von höchstens 10 cm aufweisen.
 3 Für die Dimensionierung der Abspann- und Tragkonstruktionen sowie deren Fun-
 
 damente gelten die Bestimmungen über Freileitungen in der Leitungsverordnung
-vom 30. März 199427.
+vom 30. März 199428.
 Art. 42
 
 Wege innerhalb der Anlage
 
 Wege innerhalb der Freiluftanlage müssen mindestens 1,2 m breit sein und eine
 lichte Höhe von 2,5 m aufweisen.
-
-27
-
-SR 734.31
-
-15
-
-734.2
 Art. 43
-
-Energie
 
 Sicherheitsabstände
 
@@ -954,6 +944,17 @@ Sicherheitsabstände
 
 Erdboden oder begehbaren Teilen innerhalb von Freiluftanlagen richten sich nach
 Anhang 3 Kolonne 3.
+
+28
+
+SR 734.31
+
+15
+
+734.2
+
+Elektrische Anlagen
+
 2 Die Kontrollstelle kann Unterschreitungen dieser Abstände bewilligen, wenn die
 
 unter Spannung stehenden Anlageteile so gesichert sind, dass eine Gefährdung des
@@ -966,7 +967,7 @@ jedem Fall einzuhalten.
 
 Breite von 1,6 m+0,01 m pro kV Nennspannung und einer Höhe von 6 m bei Anlagen unter 220 kV, einer Höhe von 6,6 m bei Anlagen von 220 kV und einer Höhe
 von 7,1 m bei Anlagen von 380 kV keine spannungsführenden Teile befinden. Diese
-Höhe ist sinngemäss nach Artikel 33 der Leitungsverordnung vom 30. März 199428
+Höhe ist sinngemäss nach Artikel 33 der Leitungsverordnung vom 30. März 199429
 anzupassen, sofern das Gelände unmittelbar ausserhalb der Umzäunung befahrbar
 ist.
 Art. 44
@@ -997,8 +998,13 @@ trennbar sein.
 
 einzeln und unter Spannung abtrennbar sein. Ausgenommen sind Zuleitungen zu
 Spannungswandlern und Überspannungsableitern.
+Art. 46
 
-28
+Anordnung
+
+Transformatoren und dazugehörige Schalter oder Sicherungen sind grundsätzlich in
+der gleichen Anlage und örtlich so anzuordnen, dass sie gefahrlos bedient und kontrolliert werden können.
+29
 
 16
 
@@ -1006,15 +1012,9 @@ SR 734.31
 
 Starkstromverordnung
 
-Art. 46
+Art. 47
 
 734.2
-
-Anordnung
-
-Transformatoren und dazugehörige Schalter oder Sicherungen sind grundsätzlich in
-der gleichen Anlage und örtlich so anzuordnen, dass sie gefahrlos bedient und kontrolliert werden können.
-Art. 47
 
 Überstromschutz
 
@@ -1049,7 +1049,7 @@ Tragwerke von Maststationen
 1 Die Berechnung und Erstellung der Tragwerke von Maststationen richtet sich nach
 
 den Bestimmungen über Freileitungen in der Leitungsverordnung vom 30. März
-199429.
+199430.
 2 Werden die für Freileitungen vorgeschriebenen Abstände zum Boden unterschrit-
 
 ten, so gilt die Maststation als Freiluftanlage.
@@ -1066,16 +1066,6 @@ Transformatorenstationen in Gebäuden gelten zusätzlich die Bestimmungen
 
 schutz.
 
-29
-
-SR 734.31
-
-17
-
-734.2
-
-Energie
-
 6. Abschnitt: Betriebseigene Niederspannungsanlagen
 Art. 51
 
@@ -1083,7 +1073,18 @@ Betriebseigene Niederspannungsanlagen in Hochspannungsanlagen
 
 Wenn es die Zweckbestimmung von betriebseigenen Niederspannungsanlagen in
 Hochspannungsanlagen erfordert, kann von den Bestimmungen der Verordnung vom
-6. September 198930 über elektrische Niederspannungsinstallationen abgewichen
+
+30
+
+SR 734.31
+
+17
+
+734.2
+
+Elektrische Anlagen
+
+6. September 198931 über elektrische Niederspannungsinstallationen abgewichen
 werden.
 Art. 52
 
@@ -1126,17 +1127,9 @@ unter Berücksichtigung des höchstmöglichen einpoligen Erdschlussstromes dauer
 
 bei Erdschlüssen folgende Bedingungen eingehalten werden:
 
-30
+31
 
 18
-
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V
-vom 7. Nov. 2001 (SR 734.27).
-
-Starkstromverordnung
-
-734.2
 
 a.
 
@@ -1147,9 +1140,18 @@ die Berührungsspannungen die Werte nach Anhang 4 einzuhalten;
 b.
 
 In besiedelten Gebieten, in der näheren Umgebung von Einzelbauten und an
-Verkehrswegen, wo sich Personen regelmässig für kurze Zeit aufhalten, dürfen die Werte für Berührungsspannungen während höchstens zwei Sekunden
-überschritten werden;
+Verkehrswegen, wo sich Personen regelmässig für kurze Zeit aufhalten, dür-
 
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
+Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V
+vom 7. Nov. 2001 (SR 734.27).
+
+Starkstromverordnung
+
+734.2
+
+fen die Werte für Berührungsspannungen während höchstens zwei Sekunden
+überschritten werden;
 c.
 
 Im übrigen Gebiet dürfen die Berührungsspannungen die Werte nach Absatz 1 überschreiten. Die Werte über 50 V Wechselspannung, bzw. 120 V
@@ -1202,11 +1204,6 @@ Bilden isolierter Standorte oder Isolieren von berührbaren leitfähigen Teilen;
 c.
 
 Abschrankungen;
-19
-
-734.2
-
-Energie
 
 d.
 
@@ -1215,6 +1212,12 @@ Schnellabschaltung;
 e.
 
 Verwendung von Langstabisolatoren oder von Isolatoren, bei denen ein Fehler während des Betriebes sicher erkennbar ist;
+
+19
+
+734.2
+
+Elektrische Anlagen
 
 f.
 
@@ -1261,7 +1264,7 @@ Teile ausserhalb der Anlageerdung müssen unter sich und mit einer Sondererdung
 verbunden werden.
 6 Für die Schwachstromanlagen im Wirkungsbereich der Anlageerdung sind die in
 
-der Schwachstromverordnung vom 30. März 199431 festgelegten Schutzmassnahmen
+der Schwachstromverordnung vom 30. März 199432 festgelegten Schutzmassnahmen
 zu treffen.
 Art. 58
 
@@ -1269,7 +1272,10 @@ Erden von Niederspannungsanlagen
 
 1 In jedem Niederspannungsnetz ist ein Punkt nahe der Speisestelle direkt zu erden.
 
-In Drehstromnetzen ist es in der Regel der Sternpunkt des Transformators. Die Nie31
+In Drehstromnetzen ist es in der Regel der Sternpunkt des Transformators. Die Niederspannungsnetze sind als TN-Systeme (Nullung) oder TT-Systeme (Schutzerdung)
+auszubilden.
+
+32
 
 20
 
@@ -1279,8 +1285,6 @@ Starkstromverordnung
 
 734.2
 
-derspannungsnetze sind als TN-Systeme (Nullung) oder TT-Systeme (Schutzerdung)
-auszubilden.
 2 In Niederspannungs-Sonderanlagen (Steuersysteme, Wandlerstromkreise, Anspei-
 
 sung einzelner Verbraucher, Anlagen, die keine Betriebsunterbrüche zulassen usw.)
@@ -1341,7 +1345,7 @@ Beim Übergang von Kabeln auf Freileitungen kann auf die Erdung verzichtet werde
 734.2
 Art. 60
 
-Energie
+Elektrische Anlagen
 
 Bemessung der Erdungen
 
@@ -1450,7 +1454,7 @@ Berührung unter Spannung stehender Teile, gegen Lichtbogen und mechanische Gefa
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 b.
 
@@ -1608,7 +1612,7 @@ beitsstellen markiert und, wenn nötig, abgeschrankt werden.
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 2 Elektrisch leitende Konstruktionsteile müssen, auch wenn sie nicht der Stromfüh-
 
@@ -1735,7 +1739,7 @@ durch andere gleichwertige oder durch zusätzliche Massnahmen gewährleistet ist
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 3 Wird eine provisorische Anlage nur für wenige Tage erstellt, so können auch Er-
 
@@ -1781,19 +1785,19 @@ Art. 84
 
 Aufhebung bisherigen Rechtes
 
-Die Starkstromverordnung vom 7. Juli 193332 wird aufgehoben.
+Die Starkstromverordnung vom 7. Juli 193333 wird aufgehoben.
 Art. 85
 
 Änderung bisherigen Rechtes
 
-…33
+…34
 Art. 86
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 1994 in Kraft.
-32
 33
+34
 
 28
 
@@ -1809,6 +1813,7 @@ Anhang 1
 (Art. 27 und 35)
 
 Minimalmasse für Gänge und Zugänge in Innenraumanlagen
+
 1.
 
 2.
@@ -1884,7 +1889,7 @@ gelten die Abstände nach Anhang 2.
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 Anhang 2
 (Art. 36)
@@ -1974,8 +1979,8 @@ Bemessungshinweise
 
 Schrankenhöhe Hochspannungsanlagen: 0,5 m und 1,4 m
 Schrankenhöhe Niederspannungsanlagen: 1,2 m
-Gitter- und Verschalungshöhe:
 min. 1,8 m
+Gitter- und Verschalungshöhe:
 Gitterabschluss
 – max. Maschenweite:
 40 mm
@@ -1995,7 +2000,7 @@ Innenraumanlagen: Minimalmasse in m
 
 734.2
 
-Energie
+Elektrische Anlagen
 
 Anhang 3
 (Art. 43 und 48)
@@ -2075,4 +2080,4 @@ Zulässige Berührungsspannungen
 
 34
 
-Energie
+Elektrische Anlagen
