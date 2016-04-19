@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordinanza del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160101-it-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 9 marzo 2007 (Stato 1° gennaio 2016)
+del 9 marzo 2007 (Stato 20 aprile 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13a capoverso 3, 22 capoverso 3, 24 capoversi 1bis e 2,
@@ -335,6 +335,13 @@ pubblica mobile da o verso aeromobili ai sensi del Regolamento delle radiocomuni
 bordo di aeromobili.
 2 L’UFCOM disciplina le eccezioni.
 
+Art. 13
+
+Interferenze nel traffico delle telecomunicazioni o della
+radiodiffusione
+
+1 L’UFCOM cerca, su richiesta, di determinare la causa di un’interferenza.
+
 18
 19
 20
@@ -351,21 +358,17 @@ RS 0.784.403.1
 5
 
 784.102.1
-Art. 13
 
 Telecomunicazioni
 
-Interferenze nel traffico delle telecomunicazioni o della
-radiodiffusione
-
-1 L’UFCOM cerca, su richiesta, di determinare la causa di un’interferenza.
 2 L’UFCOM decide i provvedimenti volti a far cessare l’interferenza, nonché la
 
 ripartizione dei costi risultanti da questi provvedimenti.22
-2bis Il gestore dell’impianto che subisce l’interferenza deve adottare egli stesso i
-provvedimenti necessari se la causa dell’interferenza è imputabile al fatto che
-l’impianto:
+2bis ...23
+3 Per le spese dovute alla localizzazione di un’interferenza, l’UFCOM riscuote una
 
+tassa presso il gestore dell’impianto che genera l’interferenza o ne è disturbato, se la
+causa dell’interferenza risiede nel fatto che l’impianto:
 a.
 
 non corrisponde allo stato attuale della tecnica;
@@ -377,12 +380,8 @@ alle regole tecniche riconosciute; o
 
 c.
 
-non è stato utilizzato conformemente alle prescrizioni vigenti.23
+è stato utilizzato contrariamente alle prescrizioni vigenti.24
 
-3 Per i costi risultanti dagli accertamenti, l’UFCOM riscuote un emolumento presso
-
-il gestore dell’impianto che subisce o provoca l’interferenza se la causa di
-quest’ultima rientra in una delle fattispecie descritte al capoverso 2bis.24
 4 I gestori di impianti di radiocomunicazione devono concedere all’UFCOM l’acces-
 
 so gratuito agli impianti e fornire informazioni.
@@ -404,31 +403,34 @@ Domanda di concessione
 1 Chi intende ottenere una concessione, deve inoltrare una domanda presso l’autorità
 
 concedente nella forma da lei richiesta.
-
-22
-23
-24
-25
-
-6
-
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4171).
-Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4171).
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4171).
-Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4425).
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O
-
-784.102.1
-
 2 Il richiedente fornisce tutte le informazioni necessarie all’esame della sua domanda
 
 e delle condizioni di rilascio della concessione, nonché alla definizione del contenuto di quest’ultima. Su richiesta designa un responsabile tecnico.
 2bis I richiedenti stabiliti all’estero devono indicare un indirizzo di corrispondenza in
 Svizzera presso cui possono essere notificate validamente in particolare le comunicazioni, le citazioni e le decisioni ad essi destinate.26
+
+22
+23
+
+24
+25
+26
+
+6
+
+Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4171).
+Introdotto dal n. I dell’O del 5 nov. 2014 (RU 2014 4171). Abrogato dell’art. 30 cpv. 3
+dell’O del 25 nov. 2015 sulla compatibilità elettromagnetica, con effetto dal 20 apr. 2016
+(RU 2016 119).
+Nuovo testo giusta l’art. 30 cpv. 3 dell’O del 25 nov. 2015 sulla compatibilità elettromagnetica, in vigore dal 20 apr. 2016 (RU 2016 119).
+Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4425).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6569).
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O
+
+784.102.1
+
 3 Il richiedente può utilizzare lo spettro di frequenze soltanto dopo aver ricevuto la
 
 concessione da parte dell’autorità concedente.
@@ -478,10 +480,17 @@ Rinnovo e proroga della concessione
 si giustifica una pubblica gara ai sensi dell’articolo 24 capoverso 1 LTC.
 2 La concessione può prevedere la proroga o il rinnovo automatici.
 
-26
+Sezione 2: Pubblica gara delle concessioni di radiocomunicazione
+Art. 20
+
+Requisiti formali
+
+1 La pubblica gara indetta per il rilascio di una concessione secondo l’articolo 24
+
+LTC è pubblicata nel Foglio federale con l’indicazione del termine per l’inoltro delle
+
 27
 
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6569).
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6569).
 
@@ -491,14 +500,6 @@ Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 201
 
 Telecomunicazioni
 
-Sezione 2: Pubblica gara delle concessioni di radiocomunicazione
-Art. 20
-
-Requisiti formali
-
-1 La pubblica gara indetta per il rilascio di una concessione secondo l’articolo 24
-
-LTC è pubblicata nel Foglio federale con l’indicazione del termine per l’inoltro delle
 offerte. I documenti relativi alla pubblica gara indicano i criteri di aggiudicazione e
 la loro ponderazione.
 2 Se l’offerta è incompleta o lacunosa, l’autorità concedente può fissare un termine
@@ -544,9 +545,6 @@ Rilascio della concessione al miglior offerente
 
 vendita deve essere appropriato. L’autorità concedente fissa a tale scopo una posta
 minima. Il limite inferiore della posta minima equivale alla somma:
-
-8
-
 a.
 
 delle tasse di concessione per tutta la durata della concessione, aggiornate in
@@ -557,10 +555,6 @@ b.
 delle tasse amministrative riscosse per la pubblica gara e il rilascio della
 concessione.
 
-Gestione delle frequenze e concessioni di radiocomunicazione. O
-
-784.102.1
-
 2 L’autorità concedente può esigere dai candidati che forniscano cauzioni a garanzia
 
 del pagamento dell’importo offerto. L’importo dell’aggiudicazione è pagabile in una
@@ -568,7 +562,13 @@ volta sola, subito dopo il rilascio della concessione. Non può essere rimborsat
 concessione è limitata, sospesa, revocata, ritirata o restituita prima della sua scadenza.
 3 È applicabile per analogia l’articolo 22 capoversi 3 e 4.
 
+8
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O
+
 Art. 24
+
+784.102.1
 
 Modifica, sospensione e interruzione della procedura di pubblica
 gara
@@ -613,16 +613,7 @@ programmi con diritto d’accesso.
 2 Se le condizioni di cui al capoverso 1 non sono soddisfatte, le concessioni di radio-
 
 comunicazione ai sensi dell’articolo 25 sono di regola rilasciate mediante una pubblica gara.
-28
-
-RS 784.401
-
-9
-
-784.102.1
 Art. 27
-
-Telecomunicazioni
 
 Trasferimento
 
@@ -630,7 +621,16 @@ Se il titolare di una concessione di radiocomunicazione ai sensi dell’articolo
 rinuncia o non è in grado di adempiere il suo obbligo d’esercizio, previa consultazione delle emittenti di programmi con diritto d’accesso direttamente toccate,
 l’autorità concedente può trasferire la concessione di radiocomunicazione a una di
 queste emittenti.
+28
+
+RS 784.401
+
+9
+
+784.102.1
 Art. 28
+
+Telecomunicazioni
 
 Durata
 
@@ -679,6 +679,13 @@ digitale di programmi e servizi di telecomunicazione.
 5 L’autorità concedente disciplina i dettagli per l’utilizzazione delle frequenze OUC
 
 in digitale nella concessione di radiocomunicazione.
+Art. 29
+
+Ripresa del segnale del programma
+
+In caso di diffusione digitale, il concessionario di radiocomunicazione riprende il
+segnale di un programma con diritto d’accesso all’entrata della miscelazione del
+segnale (multiplexer).
 
 29
 
@@ -688,15 +695,7 @@ Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 20
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
 
-Art. 29
-
 784.102.1
-
-Ripresa del segnale del programma
-
-In caso di diffusione digitale, il concessionario di radiocomunicazione riprende il
-segnale di un programma con diritto d’accesso all’entrata della miscelazione del
-segnale (multiplexer).
 
 Sezione 4: Radioamatori
 Art. 3030
@@ -740,18 +739,6 @@ per la concessione per radioamatori 3:
 4. del certificato di radioamatore principiante.
 3 La concessione per l’utilizzazione di impianti di radiocomunicazione incustoditi è
 accordata soltanto alle associazioni di radioamatori.
-
-30
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7085).
-
-11
-
-784.102.1
-
-Telecomunicazioni
-
 Art. 32
 Bande di frequenze e aggiunte all’indicativo di chiamata
 L’UFCOM definisce le bande di frequenze, i modi d’utilizzazione e le aggiunte
@@ -763,6 +750,17 @@ Utilizzazione dell’impianto di radiocomunicazione
 1 Il titolare di una concessione per radioamatori può utilizzare l’impianto di radio-
 
 comunicazione solo per trasmettere informazioni di carattere tecnico sulle prove di
+30
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7085).
+
+11
+
+784.102.1
+
+Telecomunicazioni
+
 trasmissione e di ricezione, per messaggi personali e per messaggi in casi di emergenza.
 2 Non sono ammessi in particolare:
 
@@ -816,6 +814,7 @@ Art. 36
 Impianti di radiocomunicazione di un’associazione di radioamatori
 
 Chi vuole utilizzare gli impianti di radiocomunicazione di un’associazione di radioamatori deve essere titolare del corrispondente certificato di capacità.
+
 12
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
@@ -941,7 +940,7 @@ RS 0.784.403.1
 Il testo della Conv. può essere ottenuto dietro pagamento presso l’UFCOM, rue de
 l’Avenir 44, casella postale, 2501 Bienne, o gratuitamente all’indirizzo Internet seguente:
 www.ufcom.ch > Temi > Frequenze & antenne > Utilizzo delle frequenze con o senza
-concessioni > Servizio radiotelefonico della navigazione interna
+concessioni > Servizio radiotelefonico della navigazione interna.
 Ottenibile presso l’edizione Binnenschiffahrts-Verlag G.m.b.H., Dammstrasse 15–17,
 D-47119 Duisburg 13 (Ruhrort).
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
