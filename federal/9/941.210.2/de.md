@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Verordnung des EJPD vom 5. Oktober 2010 über Messmittel zur Bestimmung des Alkoholgehaltes und der Alkoholmenge (Alkoholbestimmungsverordnung, AlkBestV)"
 short: "AlkBestV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20130101-de-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20160420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EJPD
 über Messmittel zur Bestimmung des Alkoholgehaltes
 und der Alkoholmenge
 (Alkoholbestimmungsverordnung, AlkBestV)
-vom 5. Oktober 2010 (Stand am 1. Januar 2013)
+vom 5. Oktober 2010 (Stand am 20. April 2016)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
@@ -82,18 +82,15 @@ Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 d.
 
-Alkoholgehalt: Anteil von Alkohol in einer Alkohol-Wasser-Mischung,
-angegeben in Massen- oder Volumenprozent;
+Alkoholgehalt: Anteil von Alkohol in einer Alkohol-Wasser-Mischung, angegeben in Massen- oder Volumenprozent;
 
 e.
 
-Alkoholmenge: in Litern ausgedrücktes Volumen des reinen Alkohols in
-einer Alkohol-Wasser-Mischung bei Referenztemperatur;
+Alkoholmenge: in Litern ausgedrücktes Volumen des reinen Alkohols in einer Alkohol-Wasser-Mischung bei Referenztemperatur;
 
 f.
 
-nichtelektronisches Messmittel: Messmittel, das den Alkoholgehalt bei
-Umgebungstemperatur anzeigt;
+nichtelektronisches Messmittel: Messmittel, das den Alkoholgehalt bei Umgebungstemperatur anzeigt;
 
 g.
 
@@ -168,8 +165,7 @@ menge berechnet werden kann.
 mittel verwendet werden, die der Messmittelverordnung unterstehen.
 4 Landwirtschaftliche Brennereien nach Artikel 3 Absatz 1 Buchstabe c der Alko-
 
-holverordnung vom 12. Mai 19997 (AlkV) können für die Bestimmung der
-Gesamtmasse oder des Gesamtvolumens auch Messmittel verwenden, die nicht der
+holverordnung vom 12. Mai 19997 (AlkV) können für die Bestimmung der Gesamtmasse oder des Gesamtvolumens auch Messmittel verwenden, die nicht der
 Messmittelverordnung unterstehen.
 
 3. Abschnitt: Nichtelektronische Messmittel
@@ -183,11 +179,9 @@ Art. 9
 
 Verfahren für das Inverkehrbringen
 
-1 Nichtelektronische
+1 Nichtelektronische Messmittel der Genauigkeitsklassen I–III bedürfen einer or-
 
-Messmittel der Genauigkeitsklassen I–III bedürfen einer
-ordentlichen Zulassung und einer Ersteichung nach Anhang 5 der Messmittelverordnung durch das METAS.
-
+dentlichen Zulassung und einer Ersteichung nach Anhang 5 der Messmittelverordnung durch das METAS.
 2 Nichtelektronische Messmittel der Genauigkeitsklasse IV sind allgemein zugelas-
 
 sen.
@@ -199,6 +193,12 @@ Grundlegende Anforderungen
 
 Elektronische Messmittel müssen die grundlegenden Anforderungen nach Anhang 1
 der Messmittelverordnung und nach Anhang 2 der vorliegenden Verordnung erfüllen.
+Art. 11
+
+Verfahren für das Inverkehrbringen
+
+Die Konformität von elektronischen Messmitteln mit den grundlegenden Anforderungen nach Artikel 10 wird mit den folgenden Verfahren nach Anhang 2 der
+Messmittelverordnung bewertet und bescheinigt:
 
 7
 
@@ -207,23 +207,15 @@ SR 680.11
 3
 
 941.210.2
-Art. 11
+a.
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Verfahren für das Inverkehrbringen
-
-Die Konformität von elektronischen Messmitteln mit den grundlegenden Anforderungen nach Artikel 10 wird mit den folgenden Verfahren nach Anhang 2 der
-Messmittelverordnung bewertet und bescheinigt:
-a.
-
 Bauartprüfung (Modul B); und
 
-b.
-
-Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
-Fertigungskontrolle, ergänzt durch Produktprüfungen durch eine Konformitätsbewertungsstelle (Modul C1).
-
+b.8 Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
+Fertigungskontrolle mit überwachten Produktprüfungen in unregelmässigen
+Abständen (Modul C2).
 Art. 12
 
 Verfahren zur Erhaltung der Messbeständigkeit
@@ -253,7 +245,7 @@ Art. 14
 
 Änderung bisherigen Rechts
 
-…8
+…9
 Art. 15
 
 Übergangsbestimmungen
@@ -268,21 +260,17 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 8
+9
 
 4
 
+Fassung gemäss Ziff. I der V des EJPD vom 25. Nov. 2015, in Kraft seit 20. April 2016
+(AS 2016 243).
 Die Änderung kann unter AS 2010 4595 konsultiert werden.
 
 Alkoholbestimmungsverordnung
 
 941.210.2
-
-5
-
-941.210.2
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Anhang 1
 (Art. 8)
 
@@ -290,7 +278,7 @@ Spezifische Anforderungen an nichtelektronische Messmittel
 1
 
 Genauigkeitsklassen I–III
-Es gelten die Anforderungen der Norm OIML R 44, Ausgabe 19859.
+Es gelten die Anforderungen der Norm OIML R 44, Ausgabe 198510.
 
 2
 
@@ -323,7 +311,7 @@ Anwendungsbereich
 
 Genauigkeitsklasse
 
-AlkV10
+AlkV11
 
 Klasse II
 
@@ -335,7 +323,7 @@ als 200 Liter reinen Alkohol herstellen (Art. 13 AlkV)
 
 Klasse IV
 
-Verordnung des EDI vom 23. November 200511
+Verordnung des EDI vom 23. November 200512
 über alkoholische Getränke
 
 Klasse IV
@@ -343,22 +331,24 @@ Klasse IV
 
 Die anzuwendende Messmethode wird durch das Schweizerische Lebensmittelbuch (SLMB) vorgegeben.
 
-9
-
 10
-11
 
-6
+11
+12
 
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool et
 thermomètres utilisés en alcoométrie, Edition 1985. Der Text der Norm kann in französischer oder englischer Sprache beim Eidgenössischen Institut für Metrologie, 3003 Bern
 gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse abgerufen werden: www.oiml.org/publications.
 SR 680.11
-SR 817.022.110
+[AS 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391.
+AS 2013 4977]. Siehe heute: die V des EDI vom 29. Nov. 2013 (SR 817.022.110 9).
 
-Alkoholbestimmungsverordnung
+5
 
 941.210.2
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Anhang 2
 (Art. 10)
 
@@ -366,7 +356,7 @@ Spezifische Anforderungen an elektronische Messmittel
 1
 
 Normen
-Für elektronische Messmittel gelten die folgenden internationalen Normen12:
+Für elektronische Messmittel gelten die folgenden internationalen Normen13:
 – EN ISO 15212-1: 1999, Dichtemessgeräte nach dem Schwingerprinzip
 Teil 1: Laborgeräte;
 – EN ISO 15121-2: 2002, Dichtemessgeräte nach dem Schwingerprinzip,
@@ -375,8 +365,7 @@ Teil 2: Prozessgeräte für homogene Flüssigkeiten.
 2
 
 Umrechnung der Dichte in Alkoholgehalt
-Das elektronische Messmittel muss die gemessene Dichte unter Berücksichtigung der internationalen Alkoholtafeln nach Artikel 5 Absatz 3 in den
-Alkoholgehalt bei Referenztemperatur umrechnen und anzeigen.
+Das elektronische Messmittel muss die gemessene Dichte unter Berücksichtigung der internationalen Alkoholtafeln nach Artikel 5 Absatz 3 in den Alkoholgehalt bei Referenztemperatur umrechnen und anzeigen.
 
 3
 
@@ -384,17 +373,16 @@ Anwendungsbereich
 Elektronische Messmittel dürfen in denjenigen Anwendungsbereichen
 verwendet werden, in denen nichtelektronische Messmittel der Genauigkeitsklasse IV verwendet werden dürfen (Anhang 1 Ziff. 3).
 
-12
+13
+
+6
 
 Die Normen können bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistr. 29,
 8400 Winterthur, www.snv.ch bezogen oder beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen werden.
 
-7
+Alkoholbestimmungsverordnung
 
 941.210.2
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 Anhang 3
 (Art. 12)
 
@@ -421,8 +409,7 @@ einzuhalten.
 
 Alle Instandhaltungsarbeiten sind mit Hilfe eines Instandhaltungsdokuments
 nachzuweisen. Es muss insbesondere die Geräteidentifikation, das Datum,
-die ausgeführten Arbeiten, die verwendeten Mess- und Prüfmittel, die Person, welche die Instandhaltung durchgeführt hat, und deren Unterschrift
-enthalten.
+die ausgeführten Arbeiten, die verwendeten Mess- und Prüfmittel, die Person, welche die Instandhaltung durchgeführt hat, und deren Unterschrift enthalten.
 
 2
 
@@ -441,13 +428,13 @@ Der Vergleich erfolgt bei der typischen Einsatztemperatur des elektronischen Mes
 
 Die maximal zulässige Abweichung beträgt 0,1 % vol oder 0,1 % mass.
 
-8
+7
 
 941.210.2
 
-Alkoholbestimmungsverordnung
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 413
+Anhang 414
 (Art. 13)
 
 Konformitätskennzeichen und zusätzliche erforderliche
@@ -463,38 +450,31 @@ a. folgendem Konformitätskennzeichen und folgender Kennnummer:
 einer Mindesthöhe von 5 mm:
 
 CH
-2. Kennnummer(n) der Konformitätsbewertungsstelle(n), die die Prüfung(en) vorgenommen hat (haben);
-b. folgendem Metrologie-Kennzeichen: Buchstabe «M» und die letzten
+2.
+
+b.
+
+c.
+
+1.2
+
+Kennnummer(n) der Konformitätsbewertungsstelle(n), die die Prüfung(en) vorgenommen hat (haben);
+folgendem Metrologie-Kennzeichen: Buchstabe «M» und die letzten
 beiden Ziffern des Jahres, in dem das Kennzeichen angebracht wurde,
-eingerahmt durch ein Rechteck, wobei die Höhe des Rechtecks der Höhe
-des Konformitätskennzeichens entspricht; das Metrologie-Kennzeichen
-steht unmittelbar hinter dem Konformitätskennzeichen;
-c. folgenden Aufschriften:
+eingerahmt durch ein Rechteck, wobei die Höhe des Rechtecks der Höhe des Konformitätskennzeichens entspricht; das MetrologieKennzeichen steht unmittelbar hinter dem Konformitätskennzeichen;
+folgenden Aufschriften:
 1. Name der Herstellerin,
 2. Nummer des Bauartprüfzertifikats,
 3. gegebenenfalls besondere Temperaturgrenzen in der Form:
 «… °C / … °C».
-1.2
 
 Einrichtung zum Anbringen des Konformitätskennzeichens
-Am Messmittel sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so
-beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen
+Am Messmittel sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen
 lassen, ohne beschädigt zu werden, und dass die Kennzeichen und Aufschriften bei normaler Gebrauchslage des Messmittels gut sichtbar sind. Das
 Kennzeichen und die Aufschriften sind einander deutlich zugeordnet am
 Messmittel anzubringen.
 
-13
-
-Bereinigt gemäss Ziff. I 3 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im
-Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-
-9
-
-941.210.2
-
 1.3
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Verwendung eines Kennzeichnungsschildes
 Wird ein Kennzeichnungsschild verwendet, so muss es gesichert werden
@@ -502,4 +482,9 @@ können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden.
 Ist das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel
 angebracht werden können.
 
-10
+14
+
+8
+
+Bereinigt gemäss Ziff. I 3 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im
+Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
