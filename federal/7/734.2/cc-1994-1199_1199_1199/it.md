@@ -4,8 +4,8 @@ sr: "734.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199"
 title: "Ordinanza del 30 marzo 1994 sugli impianti elettrici a corrente forte (Ordinanza sulla corrente forte)"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20120701-it-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20160420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti elettrici a corrente forte
 734.2
 
 (Ordinanza sulla corrente forte)
-del 30 marzo 1994 (Stato 1° luglio 2012)
+del 30 marzo 1994 (Stato 20 aprile 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 24 giugno 19021 concernente gli impianti
@@ -66,14 +66,15 @@ RU 1994 1199
 RS 734.0
 2
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n.
-II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l'O del 7 nov. 2001 (RS 734.27).
+II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001, in vigore dal
+1° gen. 2002 (RS 734.27).
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 4
 RS 742.141.1
 5
-Introdotto dal n. II 2 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° lug. 2012
+Introdotto dal n. II 2 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
 
 1
@@ -81,7 +82,7 @@ Introdotto dal n. II 2 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal 1° 
 734.2
 Art. 2
 
-Energia
+Impianti elettrici
 
 Altre prescrizioni
 
@@ -92,7 +93,7 @@ l’ordinanza del 30 marzo 19946 sugli impianti elettrici a corrente debole;
 
 b.
 
-l’ordinanza del 30 marzo 19947 sulle linee elettriche;
+l’ordinanza del 30 marzo 19947 sulle linee elettriche (OLEI);
 
 c.8
 
@@ -153,25 +154,25 @@ Impianto a corrente debole: impianto elettrico che, conformemente all’articolo
 
 Impianto a corrente forte: secondo l’articolo 2 capoverso 2 della legge
 sull’elettricità, impianto elettrico per la produzione, la trasformazione, la
-conversione, il convogliamento, la distribuzione e l’impiego dell’energia e-
+conversione, il convogliamento, la distribuzione e l’impiego dell’energia
 
 RS 734.1
 RS 734.31
-Nuovo testo giusta il II n. 2 dell'annesso 2 all'O del 16 nov. 2011, in vigore dal
+Nuovo testo giusta il II n. 2 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal
 1° lug. 2012 (RU 2011 6233).
 RS 742.141.1
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 apr. 1997 sui prodotti elettrici a bassa tensione
-(RU 1997 1016).
+Nuovo testo giusta il n. 3 dell’all. all’O del 9 apr. 1997 sui prodotti elettrici a bassa tensione, in
+vigore dal 1° mag. 1997 (RU 1997 1016).
 RS 734.26
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n.
-II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l'O del 7 nov. 2001
-(RS 734.27).
+II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001, in vigore dal
+1° gen. 2002 (RS 734.27).
 
-Corrente forte. O
+O sulla corrente forte
 
 734.2
 
-lettrica, esercito con correnti che potrebbero risultare pericolose per le persone o dannose per le cose, o quando tali correnti potrebbero apparire in caso
+elettrica, esercito con correnti che potrebbero risultare pericolose per le persone o dannose per le cose, o quando tali correnti potrebbero apparire in caso
 di difetti prevedibili;
 9.
 
@@ -211,7 +212,7 @@ altri organi ausiliari;
 
 734.2
 
-Energia
+Impianti elettrici
 
 pianti o apparecchi a bassa tensione rivestiti di materiale elettricamente conduttore messo a terra o dotati di doppio isolamento;
 22. Resistenza al cortocircuito: proprietà di un elemento d’esercizio di resistere
@@ -248,9 +249,9 @@ conformemente al loro scopo o in presenza di guasti prevedibili, essi non devono
 
 4
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 mettere in pericolo persone o cose. Laddove la presente ordinanza non contiene
 prescrizioni, si farà riferimento alle regole riconosciute della tecnica.
@@ -279,9 +280,9 @@ potrebbero disturbare o mettere in pericolo altri impianti elettrici è tenuto a
 
 interferenze inammissibili, eliminabili solo con grande dispendio, le parti in causa
 cercano di mettersi d’accordo. Se nessun accordo può essere raggiunto, decide il Dipartimento. In precedenza, questi consulta gli organi di controllo interessati.
-5 Per la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del 9
+5 Per la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del 25
 
-aprile 199718 sulla compatibilità elettromagnetica.19
+novembre 201518 sulla compatibilità elettromagnetica19.20
 Art. 6
 
 Protezione dagli incendi
@@ -289,7 +290,7 @@ Protezione dagli incendi
 1 Gli impianti a corrente forte devono essere costruiti, modificati, gestiti e mantenuti
 
 in modo che:
-a.
+
 13
 14
 15
@@ -297,24 +298,30 @@ a.
 17
 18
 19
-
-venga ridotto in larga misura il rischio di incendi e di esplosioni;
+20
 
 Commissione elettrotecnica internazionale.
 Comitato europeo di normalizzazione elettrotecnica.
 L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
-Nuovo testo giusta il n. 1 dell’all. dell’O dell’8 dic. 1997 (RU 1998 54).
-Nuovo testo giusta il n. 1 dell’all. dell’O dell’8 dic. 1997 (RU 1998 54).
-[RU 1997 1008, 2000 I n. 6 3012 I art. 34 cpv. 3. RU 2011 6243 all. 3]. Vedi ora l'O del
-18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
-Introdotto dal n. 2 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica
-(RU 1997 1008).
+Nuovo testo giusta il n. 1 dell’all. dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
+Nuovo testo giusta il n. 1 dell’all. dell’O dell’8 dic. 1997, in vigore dal 1° gen. 1998
+(RU 1998 54).
+RS 734.5
+Nuova espr. giusta l’art. 30 cpv. 2 lett. b dell’O del 25 nov. 2015 sulla compatibilità
+elettromagnetica, in vigore dal 20 apr. 2016 (RU 2016 119).
+Introdotto dal n. 2 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica, in vigore dal
+1° mag. 1997 (RU 1997 1008).
 
 5
 
 734.2
 
-Energia
+Impianti elettrici
+
+a.
+
+venga ridotto in larga misura il rischio di incendi e di esplosioni;
 
 b.
 
@@ -333,7 +340,7 @@ gli incendi possano essere combattuti efficacemente.
 2 Sono
 
 determinanti le norme antincendio della Associazione delle assicurazioni
-cantonali contro gli incendi20.
+cantonali contro gli incendi21.
 Art. 7
 
 Protezione del paesaggio e dell’ambiente
@@ -345,13 +352,13 @@ corrente forte devono tener conto delle prescrizioni determinanti relative alla 
 
 occorre rispettare le regole della tecnica, in particolare le Raccomandazioni tecniche
 dell’Unione delle centrali svizzere di elettricità (UCS) in materia di protezione delle
-acque nella costruzione e l’esercizio degli impianti elettrici21.
+acque nella costruzione e l’esercizio degli impianti elettrici22.
 Art. 8
 
 Segnali di sicurezza
 
 Tutti gli accessi, i recinti, le porte e dispositivi analoghi degli impianti a corrente
-forte devono essere dotati di segnali d’avvertimento22 indelebili, se del caso con testo aggiuntivo, aventi lo scopo di richiamare l’attenzione sulla presenza di tensioni
+forte devono essere dotati di segnali d’avvertimento23 indelebili, se del caso con testo aggiuntivo, aventi lo scopo di richiamare l’attenzione sulla presenza di tensioni
 elettriche pericolose.
 
 Sezione 2: Prevenzione degli infortuni
@@ -360,7 +367,7 @@ Art. 9
 Principio
 
 Se la presente sezione non dispone altrimenti, trova applicazione l’ordinanza del
-19 dicembre 198323 sulla prevenzione degli infortuni e delle malattie professionali.
+19 dicembre 198324 sulla prevenzione degli infortuni e delle malattie professionali.
 Art. 10
 
 Protezione dal contatto
@@ -368,11 +375,10 @@ Protezione dal contatto
 Gli esercenti degli impianti a corrente forte provvedono affinché le persone non
 edotte sui pericoli non possano esporsi a pericolo avvicinandosi, direttamente o indirettamente (ad es. con utensili, attrezzi di uso comune, ecc.), anche per inavvertenza, agli elementi dell’impianto sotto tensione in esercizio ed ai dispositivi elettrici
 ad essi raccordati.
-
-20
 21
 22
 23
+24
 
 6
 
@@ -382,11 +388,11 @@ Ottenibile presso: Unione centrali svizzere di elettricità, Casella postale 614
 SN 0055000
 RS 832.30
 
-734.2
-
-Corrente forte. O
+O sulla corrente forte
 
 Art. 11
+
+734.2
 
 Requisiti delle persone occupate negli impianti a corrente forte
 
@@ -462,7 +468,7 @@ sporre il materiale in modo che, in presenza di infortunio e di sinistri, si pos
 
 734.2
 
-Energia
+Impianti elettrici
 
 2 Essi devono apporre in maniera ben visibile, nella zona d’esercizio, cartelli con
 
@@ -528,9 +534,9 @@ c.
 
 i dispositivi di protezione sono regolati correttamente ed in grado di funzionare efficacemente;
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 d.
 
@@ -578,7 +584,7 @@ per quanto possibile, ad evitare l’accesso alle persone non autorizzate e ad i
 che animali, liquidi o gas nocivi possano penetrare all’interno.
 2 Le distanze da rispettare tra gli impianti a corrente forte e gli impianti di trasporto
 
-in condotta sono definite nell’ordinanza del 30 marzo 199424 sulle linee elettriche.
+in condotta sono definite nell’OLEI25.
 Art. 21
 
 Suddivisione della rete elettrica
@@ -586,7 +592,7 @@ Suddivisione della rete elettrica
 1 Le reti elettriche devono essere suddivise mediante sezionatori per manovra sotto
 
 tensione in modo che tratte di rete, chiaramente definite, possano essere rese completamente esenti da tensione.
-24
+25
 
 RS 734.31
 
@@ -594,7 +600,7 @@ RS 734.31
 
 734.2
 
-Energia
+Impianti elettrici
 
 2 Gli esercenti debbono assicurarsi che le parti disinserite dell’impianto non possano
 essere alimentate da sorgenti estranee e che non possano prodursi ritorni di tensione.
@@ -654,9 +660,9 @@ in modo che, nel caso di difetti, il personale non si trovi esposto a pericolo.
 controllare l’assenza di tensione delle tratte separabili mediante sezionatori, e che
 10
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 queste tratte possano essere messe a terra e cortocircuitate senza che le parti vicine
 sotto tensione possano costituire pericolo. Se vengono montati interruttori di terra ad
@@ -714,10 +720,10 @@ ed all’esercizio dei recipienti a pressione e le regole della tecnica. Per reg
 
 734.2
 
-Energia
+Impianti elettrici
 
 tecnica si intendono in particolare le prescrizioni della Associazione svizzera per il
-controllo dei recipienti a pressione25.
+controllo dei recipienti a pressione26.
 2 Gli apparecchi fissi antincendio e di protezione contro gli scassi, come pure i di-
 
 spositivi di segnalazione di guasti e di illuminazione, ecc. devono essere disposti in
@@ -758,16 +764,16 @@ lo svolgimento di brevi lavori necessari all’esercizio.
 
 pianti ad alta tensione solo se vengono adottate speciali misure di sicurezza.
 
-25
+26
 
 12
 
 Ottenibile presso: Associazione svizzera per il controllo dei recipienti a pressione (SVDB),
 casella postale, 8030 Zurigo
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 Sezione 2: Impianti al chiuso
 Art. 34
@@ -833,7 +839,7 @@ chiuse verso il posto di manovra.
 734.2
 Art. 38
 
-Energia
+Impianti elettrici
 
 Misure costruttive
 
@@ -889,9 +895,9 @@ mettere in pericolo il personale dell’impianto nel caso di fuoriuscita di gas.
 
 14
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 5 Prima di aprire i compartimenti a gas vanno prese misure di protezione atte ad
 eliminare senza pericolo gli eventuali prodotti di decomposizione pulvurulenti o
@@ -914,8 +920,7 @@ Recinzioni e impalcature
 alta almeno 2,2 m. Nelle regioni nevose, questa altezza va aumentata in conseguenza.
 2 La rete di recinzione deve avere maglie di larghezza non superiore a 4 cm ed una
 distanza dal terreno non superiore a 10 cm.
-3 Per il dimensionamento delle costruzioni di amarraggio e di sostegno, e delle relative fondazioni, valgono le disposizioni sulle linee aeree dell’ordinanza del 30 marzo
-199426 sulle linee elettriche.
+3 Per il dimensionamento delle costruzioni di amarraggio e di sostegno, e delle relative fondazioni, valgono le disposizioni sulle linee aeree dell’OLEI27.
 
 Art. 42
 
@@ -943,7 +948,8 @@ posta ad almeno 2,25 m dal suolo.
 la recinzione dell’impianto e larga 1,6 m + 0,01 m per ogni kV di tensione nominale
 ed alta 6 m per gli impianti di tensione inferiore a 220 kV, alta 6,6 m per quelli di
 tensione pari a 220 kV e alta 7,1 m per quelli di tensione pari a 380 kV. Detta altezza
-26
+
+27
 
 RS 734.31
 
@@ -951,11 +957,10 @@ RS 734.31
 
 734.2
 
-Energia
+Impianti elettrici
 
-deve essere adattata per analogia conformemente all’articolo 33 dell’ordinanza del
-30 marzo 199427 sulle linee elettriche, se il terreno nelle immediate vicinanze della
-recinzione, all’esterno della stessa, è praticabile.
+deve essere adattata per analogia conformemente all’articolo 33 dell’OLEI28, se il
+terreno nelle immediate vicinanze della recinzione, all’esterno della stessa, è praticabile.
 Art. 44
 
 Impianti protetti
@@ -1007,15 +1012,15 @@ Distanze di sicurezza per i trasformatori su palo
 1 La distanza verticale tra le parti ancora sotto tensione ad interruttore di linea aperto
 
 e le parti più vicine del trasformatore su palo non deve essere inferiore a 1,5 m.
-27
+28
 
 16
 
 RS 734.31
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 2 La distanza verticale tra le parti ancora sotto tensione ad interruttore di linea aperto
 e le posizioni da raggiungere per l’esecuzione dei comandi e della manutenzione (a
@@ -1029,8 +1034,7 @@ Sostegni dei trasformatori su palo
 
 1 Il calcolo e la costruzione dei sostegni per trasformatori su palo si effettua in con-
 
-formità alle disposizioni sulle linee aeree dell’ordinanza del 30 marzo 199428 sulle
-linee elettriche.
+formità alle disposizioni sulle linee aeree dell’OLEI29.
 2 Se le distanze dal suolo prescritte per le linee aeree non sono rispettate, il trasfor-
 
 matore su palo è considerato impianto all’aperto.
@@ -1052,7 +1056,7 @@ Impianti a bassa tensione propri all’esercizio negli impianti
 ad alta tensione
 
 Se lo scopo degli impianti a bassa tensione disposti negli impianti ad alta tensione lo
-esige, si può derogare dalle disposizioni dell’ordinanza del 6 settembre 198929 sugli
+esige, si può derogare dalle disposizioni dell’ordinanza del 6 settembre 198930 sugli
 impianti elettrici a bassa tensione.
 Art. 52
 
@@ -1066,18 +1070,19 @@ protetti contro la corrosione.
 Gli esercenti fanno in modo che non si possa venire accidentalmente in contatto con
 parti sotto tensione superiore a 250 V.
 
-28
 29
+30
 
 RS 734.31
 [RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4, 1999 704 n.
-II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l'O del 7 nov. 2001 (RS 734.27).
+II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001, in vigore dal
+1° gen. 2002 (RS 734.27).
 
 17
 
 734.2
 
-Energia
+Impianti elettrici
 
 3 Il personale va informato dei pericoli; vanno inoltre adottate le necessarie misure di
 
@@ -1137,9 +1142,9 @@ particolari, soprattutto lungo i percorsi di accesso agli impianti ad alta tensi
 
 18
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 interruttori su palo, devono essere applicate le misure di protezione di cui all’articolo 56.
 Art. 55
@@ -1213,7 +1218,7 @@ terra indipendente:
 
 734.2
 
-Energia
+Impianti elettrici
 
 a.
 
@@ -1240,7 +1245,7 @@ loro e ad una terra indipendente.
 6 Per gli impianti a corrente debole all’interno della zona di influenza della terra
 
 dell’impianto vanno prese le misure di protezione definite nell’ordinanza del
-30 marzo 199430 sugli impianti a corrente debole.
+30 marzo 199431 sugli impianti a corrente debole.
 Art. 58
 
 Messa a terra degli impianti a bassa tensione
@@ -1258,7 +1263,7 @@ interruzione dell’esercizio, ecc.) si può rinunciare alla messa a terra di un
 
 questa alimentate, è eseguita secondo il sistema TN, si devono rispettare, a completamento dell’articolo 55, le seguenti condizioni:
 
-30
+31
 
 20
 
@@ -1276,13 +1281,13 @@ a quelle dei relativi conduttori di fase;
 
 RS 734.1
 
-734.2
-
-Corrente forte. O
+O sulla corrente forte
 
 c.
 
 Art. 59
+
+734.2
 
 per le linee in cavo, il conduttore PEN, o il conduttore di protezione PE, deve avere, di regola, la stessa conduttività dei rispettivi conduttori di fase.
 Messa a terra dei componenti di linea
@@ -1335,7 +1340,7 @@ devono avvenire secondo le regole riconosciute della tecnica, tenuto conto degli
 
 734.2
 
-Energia
+Impianti elettrici
 
 Sezione 2: Protezione contro le sovracorrenti
 Art. 62
@@ -1382,9 +1387,9 @@ pericoli o danni in seguito a sovratensioni interne ed esterne all’impianto st
 
 22
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 Capitolo 5: Lavori sugli impianti a corrente forte
 Sezione 1: Disposizioni generali
@@ -1459,7 +1464,7 @@ carico scritto e mette a disposizione i documenti tecnici necessari. Nel caso di
 
 734.2
 
-Energia
+Impianti elettrici
 
 agli impianti a bassa tensione, di eliminazione delle perturbazioni di esercizio e nei
 casi di una certa semplicità, l’incarico e le informazioni necessarie possono essere
@@ -1531,9 +1536,9 @@ emanato dal responsabile sul posto di lavoro.
 
 24
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 Sezione 2: Lavori agli impianti a corrente forte disinseriti
 Art. 72
@@ -1604,7 +1609,7 @@ il via libera al reinserimento quando l’impianto è pronto ad entrare in servi
 
 734.2
 
-Energia
+Impianti elettrici
 
 Sezione 3: Lavori agli impianti a corrente forte sotto tensione
 Art. 75
@@ -1674,9 +1679,9 @@ deve essere almeno addestrato.
 
 26
 
-734.2
+O sulla corrente forte
 
-Corrente forte. O
+734.2
 
 2 I lavori agli impianti a bassa tensione appartenenti all’azienda (ad es. linee di ali-
 
@@ -1740,7 +1745,7 @@ trattati o rivestiti in modo da risultare ignifughi.
 734.2
 Art. 83
 
-Energia
+Impianti elettrici
 
 Smontaggio e verifica
 
@@ -1752,30 +1757,30 @@ Art. 84
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 7 luglio 193331 sugli impianti a corrente forte è abrogata.
+L’ordinanza del 7 luglio 193332 sugli impianti a corrente forte è abrogata.
 Art. 85
 
 Modificazione del diritto in vigore
 
-…32
+…33
 Art. 86
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1994.
 
-31
 32
+33
 
 28
 
 [CS 4 809; RU 1948 737, 1954 1042, 1971 24, 1975 1848, 1977 1943, 1985 35, 1987 888 art. 21
 22 lett. a, 1989 1834 art. 41 n. 1, 1993 901 all. n. 13]
-Le mod. possono essere consultate alla RU RU 1994 1199.
+Le mod. possono essere consultate alla RU 1994 1199.
 
 734.2
 
-Corrente forte. O
+O sulla corrente forte
 
 Appendice 1
 (art. 27 e 35)
@@ -1853,7 +1858,7 @@ Se al soffitto dei locali degli impianti al chiuso si trovano parti in tensione,
 
 734.2
 
-Energia
+Impianti elettrici
 
 Appendice 2
 (art. 36)
@@ -1925,8 +1930,8 @@ a pareti piene
 (messi a terra)
 2. Altezza mini- m 2,3 2,5 2,5 2,5 2,5 2,5 2,6 2,75 2,9 3,4 3,55 3,7
 ma tra il posto
-di manovra e le
-parti in tensione non protette
+di manovra e
+le parti in tensione non protette
 Indicazioni per il dimensionamento
 1.
 2.
@@ -1935,12 +1940,14 @@ Indicazioni per il dimensionamento
 5.
 6.
 
+30
+
 altezza degli armadi negli impianti ad alta tensione:
 0,5 m e 1,4 m
-1,2 m
 altezza degli armadi negli impianti a bassa tensione:
-altezza delle griglie e dei rivestimenti:
+1,2 m
 min. 1,8 m
+altezza delle griglie e dei rivestimenti:
 griglie di protezione – dimensione massima delle maglie:
 40 mm
 – spessore minimo del filo:
@@ -1950,14 +1957,11 @@ d’appoggio isolati o simili.
 Le distanze indicate valgono per altitudini fino a 1000 m s.l.m. Per altitudini superiori, le
 distanze vanno aumentate linearmente del 14 per cento per ogni 1000 m in più.
 
-Impianti al chiuso: dimensioni minime in m
-
-30
-
-Corrente forte. O
+O sulla corrente forte
 
 734.2
 
+Impianti al chiuso: dimensioni minime in m
 Impianti ad alta tensione
 
 31
@@ -1967,11 +1971,11 @@ Impianti a bassa tensione
 
 32
 
-Energia
+Impianti elettrici
 
 734.2
 
-Corrente forte. O
+O sulla corrente forte
 
 Appendice 3
 (art. 43 e 48)
@@ -2038,7 +2042,7 @@ le distanze vanno aumentate linearmente del 14 percento per ogni 1000 m in più.
 
 734.2
 
-Energia
+Impianti elettrici
 
 Appendice 4
 (art. 54, 55 e 57)
