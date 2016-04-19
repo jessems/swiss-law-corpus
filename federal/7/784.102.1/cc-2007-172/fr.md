@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OGC)"
 short: "OGC"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160101-fr-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 784.102.1
 
 (OGC)
-du 9 mars 2007 (Etat le 1er janvier 2016)
+du 9 mars 2007 (Etat le 20 avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 13a, al. 3, 22, al. 3, 24, al. 1bis et 2, 26, al. 2, 32a, 34, al. 1ter, 59, al. 3,
@@ -364,9 +364,11 @@ Télécommunications
 2 L’OFCOM décide des mesures à prendre afin de mettre fin à la perturbation ainsi
 
 que le cas échéant de la répartition des frais afférents à ces mesures.22
-2bis L’exploitant de l’installation perturbée doit prendre lui-même les mesures néces-
+2bis …23
+3 L’OFCOM prélève auprès de l’exploitant de l’installation perturbée ou perturba-
 
-saires si la cause de la perturbation réside dans le fait que cette installation:
+trice un émolument pour les frais occasionnés par la recherche de l'origine de la
+perturbation si la cause de celle-ci réside dans le fait que cette installation:
 a.
 
 ne correspond pas à l’état actuel de la technique;
@@ -374,15 +376,12 @@ ne correspond pas à l’état actuel de la technique;
 b.
 
 n’a pas été mise en service conformément aux instructions du fabricant et
-aux bonnes pratiques d’ingénierie; ou
+aux bonnes pratiques d’ingénierie, ou
 
 c.
 
-n’a pas été utilisée conformément aux prescriptions en vigueur.23
+n’a pas été utilisée conformément aux prescriptions en vigueur.24
 
-3 L’OFCOM prélève un émolument pour les frais engendrés par la recherche auprès
-
-de l’exploitant de l’installation perturbée ou perturbatrice si la cause de la perturbation réside dans l’un des faits mentionnés à l’al. 2bis.24
 4 L’exploitant de l’installation doit accorder gratuitement à l’OFCOM l’accès aux
 
 installations et lui fournir les informations nécessaires.
@@ -415,6 +414,7 @@ dernière. Il peut être invité à désigner un responsable technique.
 
 22
 23
+
 24
 25
 26
@@ -423,10 +423,10 @@ dernière. Il peut être invité à désigner un responsable technique.
 
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4171).
-Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4171).
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4171).
+Introduit par le ch. I de l’O du 5 nov. 2014 (RO 2014 4171). Abrogé par l’art. 30 al. 3 de
+l’O du 25 nov. 2015 sur la compatibilité électromagnétique, avec effet au 20 avr. 2016
+(RO 2016 119).
+Nouvelle teneur selon l’art. 30 al. 3 de l’O du 25 nov. 2015 sur la compatibilité électromagnétique, en vigueur depuis le 20 avr. 2016 (RO 2016 119).
 Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4425).
 Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6569).

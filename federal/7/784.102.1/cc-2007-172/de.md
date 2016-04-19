@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Verordnung vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160101-de-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 9. März 2007 (Stand am 1. Januar 2016)
+vom 9. März 2007 (Stand am 20. April 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13a Absatz 3, 22 Absatz 3, 24 Absätze 1bis und 2,
@@ -353,26 +353,24 @@ Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Fernmeldeverkehr
 
-2bis Die Betreiberin oder der Betreiber der gestörten Fernmeldeanlage muss die
-erforderlichen Massnahmen selbst ergreifen, wenn diese:
+2bis …23
+3 Das BAKOM erhebt bei der Betreiberin oder beim Betreiber der gestörten oder
 
+störenden Anlage eine Gebühr für die entstandenen Ermittlungskosten, wenn der
+Grund der Störung in der Tatsache liegt, dass die Anlage:
 a.
 
 nicht dem Stand der Technik entspricht;
 
 b.
 
-nicht gemäss den Anweisungen des Herstellers und den anerkannten Regeln
+nicht gemäss den Anweisungen der Herstellerin und den anerkannten Regeln
 der Technik in Betrieb genommen wurde; oder
 
 c.
 
-im Widerspruch zu den geltenden Vorschriften benutzt worden ist.23
+im Widerspruch zu den geltenden Vorschriften benutzt worden ist.24
 
-3 Das BAKOM erhebt bei der Betreiberin oder beim Betreiber der gestörten oder
-
-störenden Fernmeldeanlage eine Gebühr für die entstandenen Ermittlungskosten,
-wenn die Ursache der Störung in einer Tatsache nach Absatz 2bis liegt.24
 4 Betreiberinnen und Betreiber von Funkanlagen müssen dem BAKOM unentgelt-
 
 lich Zutritt zu den Anlagen gewähren und Auskunft erteilen.
@@ -404,16 +402,18 @@ Verfügungen rechtsgültig zugestellt werden können.26
 
 sionsbehörde die Konzession erteilt hat.
 23
+
 24
 25
 26
 
 6
 
-Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4171).
-Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4171).
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014 (AS 2014 4171). Aufgehoben durch
+Art. 30 Abs. 3 der V vom 25. Nov. 2015 über die elektromagnetische Verträglichkeit,
+mit Wirkung seit 20. April 2016 (AS 2016 119).
+Fassung gemäss Art. 30 Abs. 3 der V vom 25. Nov. 2015 über die elektromagnetische
+Verträglichkeit, in Kraft seit 20. April 2016 (AS 2016 119).
 Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
 (AS 2015 4425).
 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
