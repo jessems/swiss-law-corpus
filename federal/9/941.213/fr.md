@@ -4,8 +4,8 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Ordonnance du DFJP du 16 avril 2004 sur les instruments de pesage à fonctionnement non automatique (OIPNA)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20160101-fr-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20160420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ non automatique
 
 941.213
 
-du 16 avril 2004 (Etat le 1er janvier 2016)
+du 16 avril 2004 (Etat le 20 avril 2016)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11 al. 2, 24, al. 3, et 33 de l’ordonnance du
@@ -94,10 +94,7 @@ d.
 échelon de vérification (e): valeur exprimée en unités de masse, utilisée pour
 la classification des instruments de pesage à fonctionnement non automatique et pour la définition des erreurs maximales tolérées3;
 
-e.
-
-mise sur le marché: transfert ou remise, à titre onéreux ou non, d’un instrument de pesage à fonctionnement non automatique.
-
+e.4 …
 Art. 4
 
 Unités
@@ -142,9 +139,9 @@ masse volumique de l’air
 1,2 kg/m3.
 
 2 Les poids étalons et les pièces de charge utilisés pour la vérification ne doivent pas
-
-être entachés d’une erreur supérieure à un tiers de l’erreur maximale4 tolérée de
+être entachés d’une erreur supérieure à un tiers de l’erreur maximale5 tolérée de
 l’instrument de pesage à vérifier applicable pour la charge en question.
+
 3
 4
 
@@ -152,8 +149,8 @@ l’instrument de pesage à vérifier applicable pour la charge en question.
 
 Nouvelle expression selon le ch. II 1 de l’O du DFJP du 2 oct. 2006, en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
-Nouvelle expression selon le ch. II 1 de l’O du DFJP du 2 oct. 2006, en vigueur depuis le
-30 oct. 2006 (RO 2006 4189).
+Abrogée par le ch. I de l’O du DFJP du 25 nov. 2015, avec effet au 20 avr. 2016
+(RO 2015 5849).
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
@@ -169,8 +166,8 @@ conformément à l’annexe 1, ch. 2, ne peuvent être utilisés que pour peser 
 2 Dans les autres cas, les instruments de pesage de la classe d’exactitude
 ne
 peuvent être utilisés qu’avec l’autorisation de l’Institut fédéral de métrologie
-(METAS)5. METAS peut accorder des exceptions, notamment dans le domaine des
-contrôles routiers ou dans le commerce des biens à bon marché.6
+(METAS)6. METAS peut accorder des exceptions, notamment dans le domaine des
+contrôles routiers ou dans le commerce des biens à bon marché.7
 
 Section 2
 
@@ -190,50 +187,58 @@ normes techniques fixées à l’annexe 2, on admet qu’il satisfait aux exigen
 
 est connecté à des dispositifs qui ne sont pas utilisés pour les applications visées à
 l’art. 2, ces dispositifs ne sont pas soumis aux exigences essentielles.
-Art. 8
+Art. 88
 
-Procédures d’évaluation de la conformité
+Procédure d’évaluation de la conformité
 
 1 La conformité des instruments de pesage à fonctionnement non automatique aux
 
-exigences essentielles est évaluée et attestée, au choix du requérant, par l’une des
-procédures mentionnées ci-dessous:
+exigences essentielles est établie, au choix du fabricant, par l’une des procédures
+mentionnées ci-dessous:
 a.
 
-l’examen de type conformément à l’annexe 3, ch. 1, suivi soit de la déclaration de conformité au type sur la base de l’assurance de la qualité de la production visée à l’annexe 3, ch. 2, soit de la vérification visée à l’annexe 3,
-ch. 3.
+le module B prévu à l’annexe 3, ch. 1, suivi soit du module D prévu à
+l’annexe 3, ch. 2, soit du module F prévu à l’annexe 3, ch. 4;
 
 b.
 
-la vérification à l’unité conformément à l’annexe 3, ch. 4.
+le module G prévu à l’annexe 3, ch. 6.
 
-2 Lors du choix de la procédure conformément à l’al. 1, let. a, les instruments de pe-
+2 Lors du choix de la procédure conformément à l’al. 1, let. a, les instruments de
 
-sage à fonctionnement non automatique qui ne possèdent pas de dispositifs électroniques et dont le dispositif mesureur de charge n’utilise pas de ressort pour équilibrer la charge nécessitent uniquement soit la procédure de la déclaration de
-conformité au type sur la base de l’assurance de la qualité de la production visée à
-l’annexe 3, ch. 2, soit la vérification visée à l’annexe 3, ch. 3.
+pesage à fonctionnement non automatique qui ne possèdent pas de dispositifs électroniques et dont le dispositif mesureur de charge n’utilise pas de ressort pour équilibrer la charge n’ont pas besoin d’être soumis à la procédure prévue au module B.
+
 5
-
 6
 
+7
+8
+
+Nouvelle expression selon le ch. II 1 de l’O du DFJP du 2 oct. 2006, en vigueur depuis le
+30 oct. 2006 (RO 2006 4189).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006, en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
+Nouvelle teneur selon le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
 
 3
 
 941.213
-Art. 97
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Lorsque dans ces cas, le module B n’est pas utilisé, le module D1 prévu à
+l’annexe 3, ch. 3, ou le module F1 prévu à l’annexe 3, ch. 5, devra être utilisé.
+Art. 99
 
 Organismes d’évaluation de la conformité
 
 Les organismes qui exécutent les procédures d’évaluation de la conformité doivent
 prouver qu’ils satisfont aux critères visés à l’art. 25 de l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation (OAccD)8.
+sur l’accréditation et la désignation (OAccD)10.
 Art. 10
 
 Déclaration de conformité
@@ -274,37 +279,37 @@ f.
 
 le cas échéant, le nom et l’adresse de l’organisme d’évaluation de la conformité.
 
-4 La déclaration de conformité doit pouvoir être présentée durant dix ans à compter
+4 …11
 
-de la fabrication de l’instrument de pesage. Lorsque celui-ci est fabriqué en série, le
-délai court à partir de la date de fabrication du dernier exemplaire.
 Art. 11
 
 Dossier technique
 
-1 La personne responsable de la mise sur le marché doit pouvoir présenter dans un
+1 …12
+2 La documentation technique fixée à l’annexe 3 doit être rédigée dans une des
+langues officielles de la Suisse ou en anglais. Elle peut être rédigée dans une autre
 
-délai raisonnable, pendant dix ans à partir de la fabrication de l’instrument de pesage, une documentation technique suffisante pour prouver la satisfaction aux exigences essentielles. Lorsque l’instrument est fabriqué en série, le délai court à partir
-de la date de fabrication du dernier exemplaire.
-2 La documentation technique doit être formulée dans une des langues officielles de
-
-la Suisse ou en anglais. Elle peut être formulée dans une autre langue dans la mesure
-où les renseignements nécessaires à l’évaluation sont donnés dans une des langues
-officielles de la Suisse ou en anglais.
-
-7
-8
+9
+10
+11
+12
 
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 5849).
 RS 946.512
+Abrogé par le ch. I de l’O du DFJP du 25 nov. 2015, avec effet au 20 avr. 2016
+(RO 2015 5849).
+Abrogé par le ch. I de l’O du DFJP du 25 nov. 2015, avec effet au 20 avr. 2016
+(RO 2015 5849).
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
+langue pourvu que les renseignements nécessaires à l’évaluation soient fournis dans
+une des langues officielles de la Suisse ou en anglais.13
 3 Elle doit comprendre au moins:
 
 a.
@@ -356,6 +361,23 @@ connecté à des dispositifs qui n’ont pas fait l’objet d’une évaluation 
 conformément à l’art. 8, chacun de ces dispositifs doit porter le symbole fixé à
 l’annexe 5, ch. 2.
 
+Section 2a14 Obligations des opérateurs économiques
+Art. 14a
+Les obligations des opérateurs économiques sont notamment régies par l’annexe 6.
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
+Introduite par le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
+
+5
+
+941.213
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 Section 3
 
 Obligations de l’utilisateur
@@ -373,12 +395,7 @@ trument de pesage et il doit être en tout temps en mesure d’informer celle-ci
 des instruments de pesage qu’il utilise.
 3 Il est responsable de ce que la vérification ultérieure soit effectuée dans les délais.
 
-5
-
-941.213
 Art. 16
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Instruments de pesage utilisés pour les buts visés à l’art. 2, let. b
 
@@ -396,22 +413,40 @@ Section 4
 Contrôles des instruments de pesage après leur mise sur le marché
 Art. 17
 
-Surveillance du marché9
+Surveillance du marché15
 
 1 Les instruments de pesage à fonctionnement non automatique sont soumis à la
 
-surveillance du marché.10
+surveillance du marché.16
 2 Dans le cadre de la surveillance du marché, les organes d’exécution compétents
 
 contrôlent si les instruments de pesage qui ont été mis sur le marché ou mis en
-service répondent aux prescriptions de la présente ordonnance.11
+service répondent aux prescriptions de la présente ordonnance.17
 3 Les contrôles se font de manière aléatoire ou sur la base d’une présomption fondée
 
 selon laquelle un instrument de pesage ne répond pas aux prescriptions.
 4 Ces contrôles peuvent avoir lieu auprès de l’utilisateur, du fabricant ou de l’impor-
 
 tateur.
+
+15
+16
+17
+
+6
+
+Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
 Art. 18
+
+941.213
 
 Vérification ultérieure, durée de validité de la vérification
 
@@ -419,35 +454,15 @@ Vérification ultérieure, durée de validité de la vérification
 
 visées à l’art. 2, let. a et c sont soumis périodiquement à une vérification ultérieure
 selon l’annexe 7, ch. 1, de l’ordonnance du 15 février 2006 sur les instruments de
-mesure.12
+mesure.18
 2 La vérification ultérieure des instruments de pesage à fonctionnement non automa-
 
 tique doit avoir lieu:
 a.
 
-9
-10
-11
-12
-
-6
-
 tous les six mois pour les instruments de pesage destinés à imprimer la quantité, le prix unitaire et le prix de vente sur les préemballages aléatoires, à
 l’exception des balances de comptoir avec imprimante qui ne servent
 qu’occasionnellement au pesage de préemballages aléatoires;
-
-Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
-en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
-Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
-en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
-Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
-en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
-30 oct. 2006 (RO 2006 4189).
-
-Instruments de pesage à fonctionnement non automatique. O du DFJP
-
-941.213
 
 b.
 
@@ -485,7 +500,18 @@ tuées dans l’étendue de pesage.
 
 exemptés de l’obligation de vérification ultérieure les dispositifs visés à
 l’art. 7, al. 3, lorsque ces dispositifs portent le marquage correspondant.
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
+30 oct. 2006 (RO 2006 4189).
+
+7
+
+941.213
 Art. 19
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Inspection générale
 
@@ -514,16 +540,9 @@ tionnement non automatique ne répond pas aux prescriptions légales, METAS le
 notifie à la personne responsable de la mise sur le marché et lui donne l’occasion de
 prendre position. METAS ordonne les mesures appropriées et accorde un délai
 convenable pour leur mise en œuvre. Il peut en particulier interdire toute mise sur le
-
-7
-
-941.213
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 marché, ordonner le rappel, la confiscation ou la saisie, ou encore publier les
-mesures qu’il a arrêtées.13
-2 METAS informe:14
+mesures qu’il a arrêtées.19
+2 METAS informe:20
 
 a.
 
@@ -542,38 +561,15 @@ prend les mesures appropriées pour restaurer la conformité à la loi.
 4 Lorsque la surveillance du marché ou l’inspection générale révèlent qu’un instru-
 
 ment de pesage ne répond pas aux prescriptions légales, les infractions sont sanctionnées selon les dispositions pénales prévues aux art. 20 à 24 de la loi fédérale du
-17 juin 2011 sur la métrologie15, aux art. 23 à 30 de la loi fédérale du 6 octobre 1995
-sur les entraves techniques au commerce16 et à l’art. 248 du code pénal17.18
-Art. 2119
+17 juin 2011 sur la métrologie21, aux art. 23 à 30 de la loi fédérale du 6 octobre 1995
+sur les entraves techniques au commerce22 et à l’art. 248 du code pénal23.24
 
-Emolument de contrôle
-
-Si la surveillance du marché ou l’inspection générale révèlent que les prescriptions
-de la présente ordonnance ont été enfreintes, l’autorité de contrôle perçoit un émolument calculé d’après la durée du travail, conformément à l’ordonnance du
-23 novembre 2005 sur les émoluments de vérification20.
-
-Section 5
-
-Dispositions finales
-
-Art. 22
-
-Dispositions transitoires
-
-1 Les instruments de pesage à fonctionnement non automatique qui ont été approu-
-
-vés conformément à l’ordonnance du DFJP du 15 août 1986 sur les instruments de
-pesage21 peuvent encore être mis sur le marché et présentés à la vérification initiale
-
-13
-14
-15
-16
-17
-18
 19
 20
 21
+22
+23
+24
 
 8
 
@@ -586,30 +582,64 @@ RS 946.51
 RS 311.0
 Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
 en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
-Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
-en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
-RS 941.298.1
-[RO 1986 2013, 2002 2136, 2004 2119. RO 2006 1545 art. 11]
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
+Art. 2125
+
 941.213
 
+Emolument de contrôle
+
+Si la surveillance du marché ou l’inspection générale révèlent que les prescriptions
+de la présente ordonnance ont été enfreintes, l’autorité de contrôle perçoit un émolument calculé d’après la durée du travail, conformément à l’ordonnance du
+23 novembre 2005 sur les émoluments de vérification26.
+
+Section 5
+
+Dispositions finales
+
+Art. 22
+
+Dispositions transitoires
+
+1 Les instruments de pesage à fonctionnement non automatique qui ont été approu-
+
+vés conformément à l’ordonnance du DFJP du 15 août 1986 sur les instruments de
+pesage27 peuvent encore être mis sur le marché et présentés à la vérification initiale
 définie à l’annexe 5, ch. 2, de l’ordonnance du 15 février 2006 sur les instruments de
-mesure jusqu’au 30 avril 2009.22
+mesure jusqu’au 30 avril 2009.28
 2 Les instruments de pesage à fonctionnement non automatique visés à l’al. 1 ayant
 
 subi la vérification initiale et les instruments de pesage à fonctionnement non automatique qui ont été vérifiés avant l’entrée en vigueur de la présente ordonnance peuvent continuer à être présentés à la vérification ultérieure.
+Art. 22a29
+
+Disposition transitoire relative à la modification du 25 novembre
+2015
+
+Les attestations de conformité des organismes d’évaluation de la conformité tels que
+les certificats d’examen de types et les certificats d’examen de la conception établis
+avant l’entrée en vigueur de la modification du 25 novembre 2015, demeurent valables jusqu’à leur expiration.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-22
+25
+26
+27
+28
+29
 
+Nouvelle teneur selon le ch. I 8 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+RS 941.298.1
+[RO 1986 2013, 2002 2136, 2004 2119. RO 2006 1545 art. 11]
 Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
 30 oct. 2006 (RO 2006 4189).
+Introduit par le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
 
 9
 
@@ -617,12 +647,12 @@ Nouvelle teneur selon le ch. I de l’O du DFJP du 2 oct. 2006 en vigueur depuis
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 123
+Annexe 130
 (art. 6 et 7, al. 1)
 
 Exigences essentielles pour les instruments de pesage à
 fonctionnement non automatique
-La terminologie utilisée est celle de l’Organisation internationale de métrologie légale (OIML24).
+La terminologie utilisée est celle de l’Organisation internationale de métrologie légale (OIML31).
 
 Remarque préliminaire
 Pour les instruments de pesage qui comportent ou qui sont connectés à plus d’un
@@ -651,8 +681,8 @@ spéciale
 fine
 moyenne
 ordinaire
-23
-24
+30
+31
 
 10
 
@@ -1064,7 +1094,7 @@ normales d’utilisation.
 9.2
 
 Les noms et les symboles des unités visées à l’art. 4 doivent être conformes
-aux prescriptions de l’ordonnance du 23 novembre 1994 sur les unités25.
+aux prescriptions de l’ordonnance du 23 novembre 1994 sur les unités32.
 
 9.3
 
@@ -1098,7 +1128,7 @@ Mise à zéro
 Les instruments peuvent être équipés de dispositifs de mise à zéro. Le fonctionnement de ces dispositifs doit permettre une mise à zéro précise, et ne
 doit pas être la cause de résultats de mesure incorrects.
 
-25
+32
 
 RS 941.202
 
@@ -1190,10 +1220,10 @@ Annexe 2
 
 Normes harmonisées pour instruments de pesage à
 fonctionnement non automatique
-Norme européenne EN 45501:199226
+Norme européenne EN 45501:199233
 Aspects métrologiques des instruments de pesage à fonctionnement non automatique
 
-26
+33
 
 Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (ASN), Bürglistrasse 29, 8400 Winterthur.
 
@@ -1203,118 +1233,118 @@ Les normes mentionnées peuvent être obtenues auprès de l’Association suisse
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 327
+Annexe 334
 (art. 8)
 
-Procédures d’évaluation de la conformité pour instruments de
-pesage à fonctionnement non automatique
+Procédure d’évaluation de la conformité
 1
 
-Examen de type (Module B)
+Module B: Examen de type
 
 1.1
 
-L’examen de type est la procédure par laquelle un organisme d’évaluation de
-la conformité vérifie et certifie qu’un instrument, représentatif de la production envisagée et appelé «type», satisfait aux dispositions applicables de la
-présente ordonnance.
+L’examen de type est la partie de la procédure d’évaluation de la conformité
+par laquelle un organisme d’évaluation de la conformité examine la conception technique d’un instrument et vérifie et atteste qu’elle répond aux exigences de la présente ordonnance qui lui sont applicables.
 
 1.2
 
-La demande d’examen de type est introduite auprès d’un seul organisme
-d’évaluation de la conformité par le fabricant ou par son représentant autorisé établi en Suisse.
-La demande doit comporter:
-– le nom et l’adresse du demandeur et, si la demande est introduite par le
-représentant autorisé, le nom et l’adresse de ce dernier également,
-– une déclaration écrite indiquant que la demande n’a pas été introduite
-auprès d’un autre organisme d’évaluation de la conformité,
-– la documentation technique décrite au ch. 6.
-Le demandeur met à la disposition de l’organisme d’évaluation de la conformité un «type» de l’instrument.
+L’examen de type peut être effectué suivant l’une des méthodes visées
+ci-après:
+a. examen d’un échantillon, représentatif de la production envisagée, du
+produit complet (type de production);
+b. évaluation de l’adéquation de la conception technique de l’instrument
+par un examen de la documentation technique et des preuves visées au
+ch. 1.3, assorti de l’examen d’échantillons, représentatifs de la production envisagée, d’une ou de plusieurs parties critiques de l’instrument
+(combinaison du type de production et du type de conception);
+c. évaluation de l’adéquation de la conception technique de l’instrument
+par un examen de la documentation technique visée au ch. 1.3 et des
+preuves, sans examen d’un échantillon (type de conception).
 
 1.3
 
-L’organisme d’évaluation de la conformité:
+Le fabricant introduit une demande d’examen de type auprès d’un seul
+organisme d’évaluation de la conformité de son choix.
+La demande comporte:
+a. le nom et l’adresse du fabricant, ainsi que le nom et l’adresse du mandataire si la demande est introduite par celui-ci;
+b. une déclaration écrite certifiant que la même demande n’a pas été introduite auprès d’un autre organisme d’évaluation de la conformité;
+c. la documentation technique; la documentation technique permet
+l’évaluation de l’instrument du point de vue de sa conformité aux exigences applicables de la présente ordonnance et inclut une analyse et
+une évaluation adéquates du ou des risques; elle précise les exigences
+applicables et couvre, dans la mesure nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement de l’instrument; la documentation technique comprend, le cas échéant, au moins les éléments
+suivants:
+1. une description générale de l’instrument,
+2. des dessins et schémas de la conception et de la fabrication des
+éléments tels que composants, sous-ensembles et circuits,
 
-1.3.1
-
-examine la documentation relative au projet et vérifie que le type a été fabriqué conformément à cette documentation;
-
-1.3.2
-
-convient avec le demandeur du lieu où les examens et/ou les essais seront
-effectués;
-
-1.3.3
-
-effectue ou fait effectuer les examens et/ou les essais appropriés pour vérifier que les solutions adoptées par le fabricant satisfont aux exigences essentielles lorsque les normes visées à l’art. 7, al. 2, n’ont pas été appliquées;
-
-1.3.4
-
-effectue ou fait effectuer les examens et/ou les essais appropriés pour vérifier, lorsque le fabricant a choisi d’appliquer les normes visées à l’art. 7,
-al. 2, que celles-ci ont été réellement appliquées, en assurant ainsi la conformité aux exigences essentielles.
-
-1.4
-
-Lorsque le type satisfait aux dispositions de la présente ordonnance,
-l’organisme d’évaluation de la conformité délivre au demandeur un certificat
-d’approbation de type. Ce certificat contient les conclusions de l’examen, les
-conditions (le cas échéant) de sa validité, les données nécessaires à l’identification de l’instrument approuvé et, si nécessaire, une description de son
-
-27
+34
 
 18
 
-Mise à jour selon le ch. II 2 de l’O du DFJP du 2 oct. 2006 en vigueur depuis le
-30 oct. 2006 (RO 2006 4189).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
-fonctionnement. Tous les éléments techniques pertinents, tels que dessins et
-schémas, sont à annexer au certificat d’approbation de type.
-Le certificat a une validité de dix ans à compter de la date de sa délivrance et
-peut être renouvelé pour de nouvelles périodes de dix ans.
-En cas de changements fondamentaux dans la conception de l’instrument,
-par exemple par suite de l’application de techniques nouvelles, la validité du
-certificat peut être limitée à deux ans et prorogée de trois ans.
-1.5
+3.
 
-Chaque organisme d’évaluation de la conformité met périodiquement à
-disposition de tous les États avec lesquels la Confédération suisse a conclu
-un accord sur la reconnaissance mutuelle d’évaluations de la conformité
-(États contractants) la liste:
-– des demandes d’examen de type reçues,
-– des certificats d’approbation de type délivrés,
-– des demandes de certificats d’approbation de type refusées,
-– des additifs et des modifications concernant les certificats déjà délivrés.
-En outre, chaque organisme d’évaluation de la conformité informe immédiatement tous les États contractants en cas du retrait de certificat d’approbation de type.
-Chaque État contractant met ces informations à la disposition des organismes qu’il a désignés.
+d.
+e.
 
-1.6
+1.4
 
-Les autres organismes d’évaluation de la conformité peuvent recevoir copie
-des certificats et de leurs annexes.
+les descriptions et explications nécessaires pour comprendre lesdits dessins et schémas ainsi que le fonctionnement de l’instrument,
+4. une liste des normes harmonisées, appliquées entièrement ou en
+partie, dont les références ont été publiées conformément à l’art. 7
+de l’ordonnance du 15 février 2006 sur les instruments de mesure
+(OIMes)35 et, lorsque ces normes harmonisées n’ont pas été appliquées, la description des solutions adoptées pour satisfaire aux
+exigences essentielles de la présente ordonnance, y compris une
+liste des autres spécifications techniques pertinentes appliquées;
+dans le cas où des normes harmonisées ont été appliquées en partie, la documentation technique précise les parties appliquées,
+5. les résultats des études techniques tels que calculs de conception et
+contrôles effectués, et
+6. les rapports d’essai;
+les échantillons, représentatifs de la production envisagée; l’organisme
+d’évaluation de la conformité peut demander d’autres exemplaires si le
+programme d’essais le requiert;
+les preuves à l’appui de l’adéquation de la solution retenue pour la conception technique; ces preuves mentionnent tous les documents qui ont
+été utilisés, en particulier lorsqu’on n’a pas appliqué entièrement les
+normes harmonisées applicables; elles comprennent, si nécessaire, les
+résultats d’essais effectués conformément à d’autres spécifications
+techniques pertinentes par le laboratoire approprié du fabricant ou par
+un autre laboratoire d’essai en son nom et sous sa responsabilité.
 
-1.7
+L’organisme d’évaluation de la conformité:
+en ce qui concerne l’instrument:
 
-Le demandeur informe l’organisme d’évaluation de la conformité qui a délivré le certificat d’approbation de type de toute modification apportée au type
-approuvé.
-Les modifications apportées au type approuvé doivent en outre recevoir
-l’approbation de l’organisme d’évaluation de la conformité qui a délivré le
-certificat d’approbation de type lorsque des changements influent sur la conformité aux exigences essentielles de la présente ordonnance ou sur les conditions prescrites pour l’utilisation de l’instrument. Cette approbation supplémentaire est donnée sous la forme d’un additif au certificat original
-d’approbation de type.
+1.4.1
 
-2
+examine la documentation technique et les preuves permettant d’évaluer
+l’adéquation de la conception technique de l’instrument;
+en ce qui concerne l’échantillon:
 
-Déclaration de conformité au type sur la base de l’assurance de
-la qualité de la production (Module D)
+1.4.2
 
-2.1
+vérifie que l’échantillon a été fabriqué en conformité avec la documentation
+technique et relève les éléments qui ont été conçus conformément aux dispositions applicables des normes harmonisées pertinentes, ainsi que les éléments qui ont été conçus conformément à d’autres spécifications techniques
+pertinentes;
 
-La déclaration de conformité au type sur la base de l’assurance de la qualité
-de la production est la procédure par laquelle le fabricant qui satisfait aux
-obligations du ch. 2.2 déclare que les instruments sont, le cas échéant, conformes au type décrit dans le certificat d’approbation de type et satisfont aux
-exigences de la présente ordonnance qui s’y appliquent.
+1.4.3
+
+effectue ou fait effectuer les examens et les essais appropriés pour vérifier si,
+dans le cas où le fabricant a choisi d’appliquer les solutions indiquées dans
+les normes harmonisées pertinentes, celles-ci ont été appliquées correctement;
+
+1.4.4
+
+effectue ou fait effectuer les examens et les essais appropriés pour vérifier si,
+dans le cas où les solutions indiquées dans les normes harmonisées ou dans
+les documents normatifs pertinents n’ont pas été appliquées, les solutions
+
+35
+
+RS 941.210
 
 19
 
@@ -1322,175 +1352,168 @@ exigences de la présente ordonnance qui s’y appliquent.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Le fabricant ou son mandataire appose sur chaque instrument la marque de
-conformité et les inscriptions prévues à l’annexe 5 et établit une déclaration
-écrite de conformité.
-La marque de conformité est suivie du numéro d’identification de
-l’organisme d’évaluation de la conformité responsable de la surveillance visée au ch. 2.4.
-2.2
+adoptées par le fabricant appliquant d’autres spécifications techniques pertinentes répondent aux exigences essentielles correspondantes de la présente
+ordonnance;
+1.4.5
 
-Le fabricant doit avoir mis en œuvre de manière appropriée un système de
-qualité décrit au ch. 2.3 et doit être assujetti à la surveillance comme indiqué
-au ch. 2.4.
+convient avec le fabricant de l’endroit où les examens et les essais seront
+effectués.
 
-2.3
+1.5
 
-Système d’assurance de la qualité
+L’organisme d’évaluation de la conformité établit un rapport d’évaluation
+répertoriant les activités prévues au ch. 1.4 et leurs résultats. Sous réserve de
+ses obligations vis-à-vis des autorités de désignation, l’organisme d’évaluation de la conformité ne divulgue le contenu de ce rapport, en totalité ou en
+partie, qu’avec l’accord du fabricant.
 
-2.3.1
+1.6
 
-Le fabricant introduit une demande d’approbation de son système d’assurance de la qualité auprès d’un organisme d’évaluation de la conformité.
-La demande comprend:
-– l’engagement de respecter les obligations découlant du système d’assurance de la qualité approuvé,
-– l’engagement de maintenir le système d’assurance de la qualité approuvé en vue d’assurer en permanence son adéquation et son efficacité.
-Le fabricant met à la disposition de l’organisme d’évaluation de la conformité toutes les informations nécessaires, en particulier la documentation relative au système d’assurance de la qualité et celle relative à la conception de
-l’instrument de pesage.
+Lorsque le type répond aux exigences de la présente ordonnance qui sont
+applicables à l’instrument concerné, l’organisme d’évaluation de la conformité délivre au fabricant un certificat d’approbation de type; ce certificat
+contient le nom et l’adresse du fabricant, les conclusions de l’examen, les
+conditions éventuelles de sa validité et les données nécessaires à l’identification du type approuvé; une ou plusieurs annexes peuvent être jointes au
+certificat d’approbation de type.
+Le certificat d’approbation de type et ses annexes contiennent toutes les
+informations nécessaires pour permettre l’évaluation de la conformité des
+instruments fabriqués au type examiné et le contrôle en service.
+Le certificat d’approbation de type a une validité de dix ans à compter de la
+date de sa délivrance et peut être renouvelé pour de nouvelles périodes de
+dix ans. En cas de changements fondamentaux dans la conception de
+l’instrument, tels que par suite de l’application de techniques nouvelles, la
+validité du certificat d’approbation de type peut être limitée à deux ans et
+prorogée de trois ans.
+Lorsque le type ne répond pas aux exigences applicables de la présente
+ordonnance, l’organisme d’évaluation de la conformité refuse de délivrer un
+certificat d’approbation de type et en informe le demandeur, en lui précisant
+les raisons de son refus.
 
-2.3.2
+1.7
 
-Le système d’assurance de la qualité doit assurer la conformité des instruments de pesage au type décrit dans le certificat d’approbation de type et à
-(aux) l’exigence(s) de la présente ordonnance qui s’y appliquent.
-Tous les éléments, toutes les exigences et les dispositions adoptés par le
-fabricant doivent faire l’objet d’une documentation systématique et ordonnée prenant la forme de règles, de procédures et d’instructions écrites. Cette
-documentation du système d’assurance de la qualité doit permettre une
-bonne compréhension des programmes, des plans, des manuels et des procès-verbaux relatifs à la qualité.
-Cette documentation doit comporter en particulier une description adéquate:
-– des objectifs de qualité et d’organisation, des responsabilités et des pouvoirs de la direction en ce qui concerne la qualité du produit,
-– du processus de fabrication, des techniques de contrôle et d’assurance
-de la qualité et des actions systématiques qui seront utilisées,
-– des examens et des essais qui seront effectués avant, durant et après la
-fabrication, ainsi que de leur fréquence,
-– des moyens permettant de surveiller l’obtention de la qualité requise
-pour le produit et le fonctionnement efficace du système d’assurance de
-la qualité.
+L’organisme d’évaluation de la conformité suit l’évolution de l’état de la
+technique généralement reconnu; lorsque cette évolution donne à penser que
+le type approuvé pourrait ne plus être conforme aux exigences applicables de
+la présente ordonnance, il détermine si des examens complémentaires sont
+nécessaires. Si tel est le cas, l’organisme d’évaluation de la conformité en informe le fabricant. Le fabricant informe l’organisme d’évaluation de la conformité qui détient la documentation technique relative au certificat
+d’approbation de type de toutes les modifications du type approuvé qui peuvent remettre en cause la conformité de l’instrument aux exigences fondamentales énoncées dans la présente ordonnance ou les conditions de validité
+dudit certificat. Ces modifications nécessitent une nouvelle approbation sous
+la forme d’un complément au certificat initial d’approbation de type.
+
+1.8
+
+Chaque organisme d’évaluation de la conformité informe son autorité de
+désignation des certificats d’approbation de type et des compléments qu’il a
 
 20
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
-2.3.3
-
 941.213
 
-L’organisme d’évaluation de la conformité examine et évalue le système
-d’assurance de la qualité pour déterminer s’il satisfait aux exigences visées
-au ch. 2.3.2. Il présume la conformité à ces exigences lorsque le système met
-en œuvre la norme harmonisée correspondante.
-L’organisme d’évaluation de la conformité notifie sa décision au fabricant et
-en informe les autres organismes d’évaluation de la conformité. La notification au fabricant comprend les conclusions de l’examen et, en cas de refus,
-la justification de la décision.
+délivrés ou retirés et lui transmet, périodiquement ou sur demande, la liste
+desdits certificats et compléments qu’il a refusés, suspendus ou soumis à
+d’autres restrictions.
+Chaque organisme d’évaluation de la conformité informe les autres organismes désignés des certificats d’approbation de type et des compléments
+qu’il a refusés, retirés, suspendus ou soumis à d’autres restrictions et, sur
+demande, des dits certificats et compléments qu’il a délivrés.
+L’organisme d’évaluation de la conformité conserve une copie du certificat
+d’approbation de type, de ses annexes et compléments, ainsi que le dossier
+technique, y compris la documentation communiquée par le fabricant, pour
+une durée allant jusqu’à la fin de la validité dudit certificat.
+1.9
 
-2.3.4
+Le fabricant tient à la disposition des autorités compétentes une copie du
+certificat d’approbation de type, de ses annexes et compléments, ainsi que la
+documentation technique, pour une durée de dix ans à partir du moment où
+l’instrument a été mis sur le marché.
 
-Le fabricant ou son représentant autorisé tient l’organisme d’évaluation de la
-conformité qui a approuvé le système d’assurance de la qualité informé de
-toute mise à jour de ce système d’assurance de la qualité à la suite des changements entraînés par exemple par les nouvelles technologies et les nouveaux concepts de qualité.
+1.10
 
-2.3.5
+Le mandataire du fabricant peut introduire la demande visée au ch. 1.3 et
+s’acquitter des obligations visées aux ch. 1.7 et 1.9 pour autant qu’elles
+soient spécifiées dans le mandat.
 
-Tout organisme d’évaluation de la conformité qui retire son approbation à un
-système d’assurance de la qualité en informe les autres organismes d’évaluation de la conformité.
+2
 
-2.4
+Module D: Conformité au type sur la base de l’assurance de
+la qualité de la production
 
-Surveillance
+2.1
 
-2.4.1
+La conformité au type sur la base de l’assurance de la qualité de la production est la partie de la procédure d’évaluation de la conformité par laquelle le
+fabricant remplit les obligations prévues aux ch. 2.2 et 2.5 et assure et déclare sous sa seule responsabilité que les instruments concernés sont conformes au type décrit dans le certificat d’approbation de type et répond aux
+exigences de la présente ordonnance qui leur sont applicables.
 
-La surveillance a pour objet d’assurer que le fabricant remplit correctement
-les obligations qui découlent du système d’assurance de la qualité approuvé.
+2.2
 
-2.4.2
+Fabrication
+Le fabricant applique un système de qualité approuvé pour la production,
+l’inspection finale des produits et l’essai des instruments concernés conformément au ch. 2.3, et est soumis à la surveillance conformément au ch. 2.4.
 
-Le fabricant doit autoriser l’organisme d’évaluation de la conformité à accéder, aux fins d’inspection, aux lieux de fabrication, d’inspection, d’essai et
-de stockage; il lui fournit toutes les informations nécessaires, notamment:
-– la documentation relative au système d’assurance de la qualité,
-– la documentation technique,
-– les procès-verbaux relatifs à la qualité, tels que les rapports d’inspection
-et les données d’essais et d’étalonnage, les rapports sur la qualification
-du personnel concerné, etc.
-L’organisme d’évaluation de la conformité effectue périodiquement des audits afin d’assurer que le fabricant maintient et applique le système
-d’assurance de la qualité; il fournit un rapport d’audit au fabricant.
-En outre, l’organisme d’évaluation de la conformité peut effectuer des visites inopinées chez le fabricant. A l’occasion de ces visites, l’organisme notifié peut procéder à des audits complets ou partiels. Il fournit un rapport de la
-visite et, le cas échéant, un rapport d’audit au fabricant.
+2.3
 
-2.4.3
+Système de qualité
 
-L’organisme d’évaluation de la conformité s’assure que le fabricant maintient et applique le système d’assurance de la qualité approuvé.
+2.3.1
 
-3
-
-Vérification du produit (Module F)
-
-3.1
-
-La vérification du produit est la procédure par laquelle le fabricant ou son
-mandataire établi en Suisse assure et déclare que les instruments qui ont été
-soumis aux dispositions du ch. 3.3 sont conformes, le cas échéant, au type
-
+Le fabricant introduit, auprès d’un organisme d’évaluation de la conformité
+de son choix, une demande d’évaluation de son système de qualité pour les
+instruments concernés.
+La demande comporte:
+a. le nom et l’adresse du fabricant, ainsi que le nom et l’adresse du mandataire si la demande est introduite par celui-ci;
+b. une déclaration écrite certifiant que la même demande n’a pas été introduite auprès d’un autre organisme d’évaluation de la conformité;
+c. toutes les informations appropriées pour la catégorie d’instruments en
+cause;
 21
 
 941.213
+d.
+e.
+2.3.2
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-décrit dans le certificat d’examen de type et remplissent les exigences applicables de la présente ordonnance.
-3.2
+la documentation relative au système de qualité; et
+la documentation technique relative au type approuvé et une copie du
+certificat d’approbation de type.
 
-Le fabricant prend toutes les mesures nécessaires pour que le procédé de
-fabrication assure la conformité des instruments, le cas échéant, au type décrit dans le certificat d’approbation de type et aux exigences applicables de
-la présente ordonnance. Le fabricant ou son mandataire établi en Suisse appose la marque de conformité sur chaque instrument de pesage et établit une
-déclaration écrite de conformité.
+Le système de qualité garantit la conformité des instruments au type décrit
+dans le certificat d’approbation de type et aux exigences de la présente ordonnance qui leur sont applicables.
+Tous les éléments, toutes les exigences et toutes les dispositions adoptés par
+le fabricant sont réunis de manière systématique et ordonnée dans une documentation sous la forme de politiques, de procédures et d’instructions
+écrites. Cette documentation relative au système de qualité permet une interprétation uniforme des programmes, des plans, des manuels et des dossiers
+de qualité.
+Elle contient en particulier une description adéquate:
+a. des objectifs de qualité, de l’organigramme, ainsi que des responsabilités et compétences du personnel d’encadrement en matière de qualité
+des produits;
+b. des techniques correspondantes de fabrication, de contrôle de la qualité
+et d’assurance de la qualité, des procédés et des actions systématiques
+qui seront utilisés;
+c. des examens et des essais qui seront effectués avant, pendant et après la
+fabrication, avec indication de la fréquence à laquelle ils auront lieu;
+d. des dossiers de qualité tels que les rapports d’inspection et données
+d’essais, les données d’étalonnage, les rapports sur la qualification du
+personnel concerné;
+e. des moyens de surveillance permettant de contrôler l’obtention de la
+qualité requise des produits et le bon fonctionnement du système de
+qualité.
 
-3.3
+2.3.3
 
-L’organisme d’évaluation de la conformité effectue les examens et les essais
-appropriés afin de vérifier la conformité du produit aux exigences de la présente ordonnance par contrôle et essai de chaque instrument de pesage
-comme spécifié au ch. 3.5.
-
-3.4
-
-Pour les instruments de pesage non soumis à approbation de type, la documentation relative à la conception de l’instrument visée au ch. 6 doit être accessible à l’organisme d’évaluation de la conformité si celui-ci la demande.
-
-3.5
-
-Vérification par contrôle et essai de chaque instrument
-
-3.5.1
-
-Tous les instruments de pesage sont examinés individuellement et des essais
-appropriés, définis dans la ou les normes applicables visées à l’art. 7, al. 2,
-ou des essais équivalents sont effectués en vue de la vérification de la conformité de ceux-ci, le cas échéant, au type décrit dans le certificat
-d’approbation de type et aux exigences applicables de la présente ordonnance.
-
-3.5.2
-
-L’organisme d’évaluation de la conformité appose ou fait apposer son numéro d’identification sur chaque instrument dont la conformité aux exigences a été constatée et établit une attestation écrite de conformité relative aux
-essais effectués.
-
-3.5.3
-
-Le fabricant ou son mandataire doit être en mesure de présenter sur demande
-les attestations de conformité de l’organisme d’évaluation de la conformité.
-
-4
-
-Vérification à l’unité (Module G)
-
-4.1
-
-La vérification à l’unité est la procédure par laquelle le fabricant ou son
-mandataire établi en Suisse assure et déclare que l’instrument de pesage, en
-général conçu pour une application spécifique et qui a obtenu l’attestation
-visée au ch. 4.2, est conforme aux exigences applicables de la présente ordonnance. Le fabricant ou son mandataire établi en Suisse appose la marque
-de conformité sur l’instrument de pesage et établit une déclaration écrite de
-conformité.
-
-4.2
-
-L’organisme d’évaluation de la conformité examine l’instrument de pesage
-et effectue les essais appropriés, définis dans la ou les normes applicables visées à l’art. 7, al. 2, ou des essais équivalents en vue de la vérification de sa
-conformité aux exigences applicables de la présente ordonnance.
+L’organisme d’évaluation de la conformité évalue le système de qualité pour
+déterminer s’il répond aux exigences visées au ch. 2.3.2.
+Il présume la conformité à ces exigences pour les éléments du système de
+qualité qui sont conformes aux spécifications correspondantes de la norme
+harmonisée applicable.
+L’équipe d’auditeurs possède une expérience des systèmes de gestion de la
+qualité et comporte au moins un membre ayant de l’expérience dans
+l’évaluation du groupe d’instruments et de la technologie concernés, ainsi
+qu’une connaissance des exigences applicables de la présente ordonnance.
+L’audit comprend une visite d’évaluation dans les installations du fabricant.
+L’équipe d’auditeurs examine la documentation technique visée au ch. 2.3.1,
+let. e, afin de vérifier la capacité du fabricant à déterminer les exigences applicables de la présente ordonnance et à réaliser les examens nécessaires en
+vue d’assurer la conformité de l’instrument à ces exigences.
+La décision est notifiée au fabricant. La notification contient les conclusions
+de l’audit et la décision d’évaluation motivée.
 
 22
 
@@ -1498,56 +1521,71 @@ Instruments de pesage à fonctionnement non automatique. O du DFJP
 
 941.213
 
-L’organisme d’évaluation de la conformité appose ou fait apposer son numéro d’identification sur l’instrument de pesage dont la conformité aux exigences a été constatée et établit une attestation écrite de conformité relative
-aux essais effectués.
-4.3
+2.3.4
 
-La documentation technique relative à la conception de l’instrument de pesage visée au ch. 6 a pour but de permettre l’évaluation de la conformité aux
-exigences de la présente ordonnance, ainsi que la compréhension de la conception, de la fabrication et du fonctionnement de l’instrument. Elle doit être
-accessible à l’organisme d’évaluation de la conformité.
+Le fabricant s’engage à remplir les obligations découlant du système de
+qualité tel qu’il est approuvé et à faire en sorte qu’il demeure adéquat et efficace.
 
-4.4
+2.3.5
 
-Le fabricant ou son mandataire doit être en mesure de présenter sur demande
-les attestations de conformité de l’organisme d’évaluation de la conformité.
+Le fabricant informe l’organisme d’évaluation de la conformité ayant approuvé le système de qualité de tout projet de modification de celui-ci.
+L’organisme d’évaluation de la conformité évalue les modifications proposées et décide si le système de qualité modifié continuera à répondre aux
+exigences prévues au ch. 2.3.2 ou si une nouvelle évaluation est nécessaire.
+Il notifie sa décision au fabricant. La notification contient les conclusions de
+l’examen et la décision d’évaluation motivée.
 
-5
+2.4
 
-Dispositions communes
+Surveillance sous la responsabilité de l’organisme d’évaluation de la conformité
 
-5.1
+2.4.1
 
-La déclaration de conformité au type sur la base de l’assurance de la qualité
-de la production, la vérification du produit et la vérification à l’unité doivent
-normalement être effectuées au lieu d’utilisation de l’instrument. Elles peuvent être effectuées dans l’usine du fabricant ou en tout autre lieu si le transport au lieu d’utilisation ne rend pas nécessaire le démontage de l’instrument
-de pesage, si la mise en service au lieu d’utilisation ne rend pas nécessaire
-l’assemblage de l’instrument ou d’autres travaux techniques d’installation
-susceptibles d’affecter les performances de l’instrument, et si la valeur de la
-gravité sur le lieu de mise en service est prise en considération ou si les performances de l’instrument sont insensibles aux variations de la gravité.
+Le but de la surveillance est d’assurer que le fabricant remplit correctement
+les obligations découlant du système de qualité approuvé.
 
-5.2
+2.4.2
 
-Si les performances de l’instrument sont sensibles aux variations de la gravité, les procédures visées au ch. 5.1 peuvent être effectuées en deux étapes;
-la deuxième étape comprendra tous les examens et les essais dont le résultat
-dépend de la gravité et la première étape tous les autres examens et essais.
-La deuxième étape sera réalisée au lieu d’utilisation de l’instrument. Dans le
-cas où un état contractant a établi des zones de gravité sur son territoire,
-l’expression «au lieu d’utilisation de l’instrument» peut s’entendre comme
-«dans la zone d’utilisation de l’instrument».
+Le fabricant autorise l’organisme d’évaluation de la conformité à accéder, à
+des fins d’évaluation, aux lieux de fabrication, d’inspection, d’essai et de
+stockage et lui fournit toutes les informations nécessaires, notamment:
+a. la documentation sur le système de qualité;
+b. les dossiers de qualité, tels que les rapports d’inspection et les données
+d’essai et d’étalonnage, les rapports sur la qualification du personnel
+concerné.
 
-5.3.1
+2.4.3
 
-Lorsqu’un fabricant a choisi l’exécution de l’une des procédures en deux
-étapes et lorsque ces deux étapes sont effectuées par des parties différentes,
-l’instrument de pesage qui a fait l’objet de la première étape de la procédure
-doit porter le numéro d’identification de l’organisme d’évaluation de la conformité qui a participé à cette étape.
+L’organisme d’évaluation de la conformité effectue périodiquement des
+audits pour s’assurer que le fabricant maintient et applique le système de
+qualité; il transmet un rapport d’audit au fabricant.
 
-5.3.2
+2.4.4
 
-La partie qui a effectué la première étape de la procédure délivre pour chacun des instruments de pesage une attestation écrite contenant les données
-nécessaires à l’identification de l’instrument et spécifiant les examens et les
-essais qui ont été effectués.
-La partie qui effectue la deuxième étape de la procédure effectue les examens et les essais qui n’ont pas encore été réalisés.
+En outre, l’organisme d’évaluation de la conformité peut effectuer des
+visites inopinées chez le fabricant. A l’occasion de telles visites, l’organisme
+d’évaluation de la conformité peut, si nécessaire, effectuer ou faire effectuer
+des essais d’instruments pour vérifier le bon fonctionnement du système de
+qualité. L’organisme d’évaluation de la conformité remet au fabricant un
+rapport de visite et, s’il y a eu des essais, un rapport d’essai.
+
+2.5
+
+Marquage de conformité et déclaration de conformité
+
+2.5.1
+
+Le fabricant appose le marquage de conformité et le marquage métrologique
+supplémentaire prévus à l’art. 13, et, sous la responsabilité de l’organisme
+d’évaluation de la conformité visée au ch. 2.3.1, le numéro d’identification
+de ce dernier sur chaque instrument individuel qui est conforme au type décrit dans le certificat d’approbation de type et qui répond aux exigences applicables de la présente ordonnance.
+
+2.5.2
+
+Le fabricant établit une déclaration de conformité écrite concernant chaque
+modèle d’instrument et la tient à la disposition des autorités compétentes
+pendant dix ans à partir du moment où l’instrument a été mis sur le marché.
+La déclaration de conformité précise le modèle d’instrument pour lequel elle
+a été établie.
 
 23
 
@@ -1555,99 +1593,668 @@ La partie qui effectue la deuxième étape de la procédure effectue les examens
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Le fabricant ou son mandataire doit être en mesure de présenter sur demande
-les attestations de conformité de l’organisme d’évaluation de la conformité.
-5.3.3
+Une copie de la déclaration de conformité est mise à la disposition des
+autorités compétentes sur demande.
+2.6
 
-Le fabricant qui a choisi la déclaration de conformité au type sur la base de
-l’assurance de la qualité de la production à la première étape peut, pour la
-deuxième étape, soit utiliser la même procédure, soit décider d’utiliser la vérification.
+Le fabricant tient à la disposition des autorités compétentes pendant dix ans
+à partir du moment où l’instrument a été mis sur le marché:
+a. la documentation prévue au ch. 2.3.1;
+b. les informations relatives aux modifications approuvées prévues au
+ch. 2.3.5;
+c. les décisions et rapports de l’organisme d’évaluation de la conformité
+prévus au ch. 2.3.5, 2.4.3 et 2.4.4.
 
-5.3.4
+2.7
 
-La marque de conformité est à apposer sur l’instrument après achèvement de
-la deuxième étape, de même que le numéro d’identification de l’organisme
-d’évaluation de la conformité qui a participé à la deuxième étape.
+Chaque organisme d’évaluation de la conformité informe son autorité de
+désignation des approbations de systèmes de qualité délivrées ou retirées et
+lui transmet, périodiquement ou sur demande, la liste des approbations qu’il
+a refusées, suspendues ou soumises à d’autres restrictions.
 
-6
+2.8
 
-Documentation technique relative au projet
+Mandataire
+Les obligations du fabricant prévues au ch. 2.3.1, 2.3.5, 2.5 et 2.6 peuvent
+être remplies par son mandataire, en son nom et sous sa responsabilité, pour
+autant qu’elles soient spécifiées dans le mandat.
 
-6.1
+3
 
-La documentation technique sur les instruments de pesage à fonctionnement
-non automatique doit permettre de comprendre la conception, la fabrication
-et le fonctionnement du produit, et d’évaluer sa conformité aux exigences de
-la présente ordonnance.
+Module D1: Assurance de la qualité de la production
 
-6.2
+3.1
 
-La documentation comprend les éléments suivants dans la mesure où ils sont
-nécessaires à l’évaluation:
-– une description générale du type;
-– les études de conception, les dessins de fabrication et les schémas des
-composants, les sous-assemblages, les circuits et les autres parties pertinentes;
-– des descriptions et les explications nécessaires pour la compréhension
-de ce qui précède, notamment le fonctionnement de l’instrument;
-– une liste des normes visées à l’art. 7, al. 2, appliquées entièrement ou en
-partie, et des descriptions des solutions adoptées pour satisfaire aux
-exigences essentielles lorsque les normes visées à l’art. 7, al. 2, n’ont
-pas été appliquées;
-– les résultats des calculs de conception effectués et des examens;
-– les rapports d’essai;
-– les certificats d’approbation de type et les résultats d’essais correspondants concernant des instruments contenant des éléments identiques à
-ceux du projet.
+L’assurance de la qualité de la production est la partie de la procédure
+d’évaluation de la conformité par laquelle le fabricant remplit les obligations
+prévues aux ch. 3.2, 3.4 et 3.7 et assure et déclare sous sa seule responsabilité que les instruments concernés répondent aux exigences de la présente ordonnance qui leur sont applicables.
+
+3.2
+
+Documentation technique
+Le fabricant établit la documentation technique. La documentation permet
+l’évaluation de l’instrument du point de vue de sa conformité aux exigences
+pertinentes et inclut une analyse et une évaluation adéquates du ou des
+risques. Elle précise les exigences applicables et couvre, dans la mesure nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement de
+l’instrument. La documentation technique comprend, le cas échéant, au
+moins les éléments suivants:
+a. une description générale de l’instrument;
+b. des dessins et schémas de la conception et de la fabrication des éléments tels que composants, sous-ensembles et circuits;
+c. les descriptions et explications nécessaires pour comprendre lesdits dessins et schémas ainsi que le fonctionnement de l’instrument;
+d. une liste des normes harmonisées, appliquées entièrement ou en partie,
+dont les références ont été publiées conformément à l’art. 7 OIMes et,
+lorsque ces normes harmonisées n’ont pas été appliquées, la description
+des solutions adoptées pour satisfaire aux exigences essentielles de la
+présente ordonnance, y compris une liste des autres spécifications tech-
 
 24
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
+e.
+f.
+
 941.213
-Annexe 4
-(art. 9)
 
-Critères à remplir par les organismes d’évaluation de la
-conformité pour l’accomplissement des tâches relatives aux
-procédures d’évaluation de la conformité
-1
+niques pertinentes appliquées. Dans le cas où des normes harmonisées
+ont été appliquées en partie, la documentation technique précise les parties appliquées;
+les résultats des études techniques tels que calculs de conception et
+contrôles effectués;
+les rapports d’essai.
 
-Les organismes doivent disposer du personnel, des moyens et de l’équipement nécessaires.
+3.3
 
-2
+Le fabricant tient la documentation technique à la disposition des autorités
+compétentes pendant dix ans à partir du moment où l’instrument a été mis
+sur le marché.
 
-Le personnel doit avoir les compétences techniques et faire preuve d’intégrité professionnelle.
+3.4
 
-3
+Fabrication
+Le fabricant applique un système de qualité approuvé pour la production,
+l’inspection finale des produits et l’essai des instruments concernés conformément au ch. 3.5, et est soumis à la surveillance prévues au ch. 3.6.
 
-Les organismes doivent travailler de manière indépendante de tout milieu ou
-groupe ou de toute personne ayant un intérêt direct ou indirect dans les instruments de pesage à fonctionnement non automatique en ce qui concerne la
-réalisation des essais, la préparation des procès-verbaux, la délivrance des
-certificats et des attestations et la surveillance prévue par cette ordonnance.
+3.5
 
-4
+Système de qualité
 
-Le personnel doit garder le secret sur les observations faites en relation avec
-les évaluations de la conformité (secret professionnel).
+3.5.1
 
-5
+Le fabricant introduit, auprès d’un organisme d’évaluation de la conformité
+de son choix, une demande d’évaluation de son système de qualité pour les
+instruments concernés.
+La demande comporte:
+a. le nom et l’adresse du fabricant, ainsi que le nom et l’adresse du mandataire si la demande est introduite par celui-ci;
+b. une déclaration écrite certifiant que la même demande n’a pas été introduite auprès d’un autre organisme d’évaluation de la conformité;
+c. toutes les informations appropriées pour la catégorie d’instruments en
+cause;
+d. la documentation relative au système de qualité;
+e. la documentation technique prévue au ch. 3.2.
 
-Les organismes doivent souscrire une assurance de responsabilité civile si
-leur responsabilité civile n’est pas couverte par l’État en vertu de la loi nationale.
+3.5.2
 
-L’autorité de désignation procède à une vérification périodique des conditions indiquées aux ch. 1 et 2.
-
+Le système de qualité garantit la conformité des instruments aux exigences
+de la présente ordonnance qui leur sont applicables.
+Tous les éléments, toutes les exigences et dispositions adoptés par le fabricant sont réunis de manière systématique et ordonnée dans une documentation sous la forme de politiques, de procédures et d’instructions écrites. Cette
+documentation relative au système de qualité permet une interprétation uniforme des programmes, des plans, des manuels et des dossiers de qualité.
+Elle contient en particulier une description adéquate:
+a. des objectifs de qualité, de l’organigramme, ainsi que des responsabilités et compétences du personnel d’encadrement en matière de qualité
+des produits;
+b. des techniques correspondantes de fabrication, de contrôle de la qualité
+et d’assurance de la qualité, des procédés et des actions systématiques
+qui seront utilisés;
+c. des examens et des essais qui seront effectués avant, pendant et après la
+fabrication, avec indication de la fréquence à laquelle ils auront lieu;
 25
+
+941.213
+d.
+e.
+
+3.5.3
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+des dossiers de qualité tels que les rapports d’inspection et données
+d’essais, les données d’étalonnage, les rapports sur la qualification du
+personnel concerné;
+des moyens de surveillance permettant de contrôler l’obtention de la
+qualité requise des produits et le bon fonctionnement du système de
+qualité.
+
+L’organisme d’évaluation de la conformité évalue le système de qualité pour
+déterminer s’il répond aux exigences prévues au ch. 3.5.2.
+Il présume la conformité à ces exigences pour les éléments du système de
+qualité qui sont conformes aux spécifications correspondantes de la norme
+harmonisée applicable.
+L’équipe d’auditeurs possède une expérience des systèmes de gestion de la
+qualité et comporte au moins un membre ayant de l’expérience dans
+l’évaluation du groupe d’instruments et de la technologie concernés, ainsi
+qu’une connaissance des exigences applicables de la présente ordonnance.
+L’audit comprend une visite d’évaluation dans les installations du fabricant.
+L’équipe d’auditeurs examine la documentation technique prévue au ch. 3.2
+afin de vérifier la capacité du fabricant à déterminer les exigences applicables de la présente ordonnance et à réaliser les examens nécessaires en vue
+d’assurer la conformité de l’instrument à ces exigences.
+La décision est notifiée au fabricant. La notification contient les conclusions
+de l’audit et la décision d’évaluation motivée.
+
+3.5.4
+
+Le fabricant s’engage à remplir les obligations découlant du système de
+qualité tel qu’il est approuvé et à faire en sorte qu’il demeure adéquat et efficace.
+
+3.5.5
+
+Le fabricant informe l’organisme d’évaluation de la conformité ayant
+approuvé le système de qualité de tout projet de modification de celui-ci.
+L’organisme d’évaluation de la conformité évalue les modifications proposées et décide si le système de qualité modifié continuera à répondre aux
+exigences prévues au ch. 3.5.2 ou si une nouvelle évaluation est nécessaire.
+Il notifie sa décision au fabricant. La notification contient les conclusions de
+l’examen et la décision d’évaluation motivée.
+
+3.6
+
+Surveillance sous la responsabilité de l’organisme d’évaluation de la conformité
+
+3.6.1
+
+Le but de la surveillance est d’assurer que le fabricant remplit correctement
+les obligations découlant du système de qualité approuvé.
+
+3.6.2
+
+Le fabricant autorise l’organisme d’évaluation de la conformité à accéder, à
+des fins d’évaluation, aux lieux de fabrication, d’inspection, d’essai et de
+stockage et lui fournit toutes les informations nécessaires, notamment:
+a. la documentation sur le système de qualité;
+b. la documentation technique prévue au ch. 3.2;
+
+26
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+c.
+
+941.213
+
+les dossiers de qualité, tels que les rapports d’inspection et les données
+d’essais et d’étalonnage, les rapports sur la qualification du personnel
+concerné.
+
+3.6.3
+
+L’organisme d’évaluation de la conformité effectue périodiquement des
+audits pour s’assurer que le fabricant maintient et applique le système de
+qualité; il transmet un rapport d’audit au fabricant.
+
+3.6.4
+
+En outre, l’organisme d’évaluation de la conformité peut effectuer des
+visites inopinées chez le fabricant. A l’occasion de telles visites, l’organisme
+d’évaluation de la conformité peut, si nécessaire, effectuer ou faire effectuer
+des essais de produits pour vérifier le bon fonctionnement du système de
+qualité. L’organisme d’évaluation de la conformité remet au fabricant un
+rapport de visite et, s’il y a eu des essais, un rapport d’essai.
+
+3.7
+
+Marquage de conformité et déclaration de conformité
+
+3.7.1
+
+Le fabricant appose le marquage de conformité et le marquage métrologique
+supplémentaire prévus à l’art. 13, et, sous la responsabilité de l’organisme
+d’évaluation de la conformité prévu au ch. 3.5.1, le numéro d’identification
+de ce dernier sur chaque instrument individuel qui répond aux exigences applicables de la présente ordonnance.
+
+3.7.2
+
+Le fabricant établit une déclaration de conformité écrite concernant chaque
+modèle d’instrument et la tient à la disposition des autorités compétentes
+pendant dix ans à partir du moment où l’instrument a été mis sur le marché.
+La déclaration de conformité précise le modèle d’instrument pour lequel elle
+a été établie.
+Une copie de la déclaration de conformité est mise à la disposition des
+autorités compétentes sur demande.
+
+3.8
+
+Le fabricant tient à la disposition des autorités compétentes pendant dix ans
+à partir du moment où l’instrument a été mis sur le marché:
+a. la documentation préve au ch. 3.5.1;
+b. les informations relatives aux modifications approuvées prévues au
+ch. 3.5.5;
+c. les décisions et rapports de l’organisme d’évaluation de la conformité
+prévus au ch. 3.5.5, 3.6.3 et 3.6.4.
+
+3.9
+
+Chaque organisme d’évaluation de la conformité informe son autorité de
+désignation des approbations de systèmes de qualité délivrées ou retirées et
+lui transmet, périodiquement ou sur demande, la liste des approbations qu’il
+a refusées, suspendues ou soumises à d’autres restrictions.
+
+3.10
+
+Mandataire
+Les obligations du fabricant prévues aux ch. 3.3, 3.5.1, 3.5.5, 3.7 et 3.8
+peuvent être remplies par son mandataire, en son nom et sous sa responsabilité, pour autant qu’elles soient spécifiées dans le mandat.
+
+27
 
 941.213
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 5
+4
+
+Module F: Conformité au type sur la base de la vérification
+du produit
+
+4.1
+
+La conformité au type sur la base de la vérification du produit est la partie de
+la procédure d’évaluation de la conformité par laquelle le fabricant remplit
+les obligations prévues aux ch. 4.2 et 4.5 et assure et déclare sous sa seule
+responsabilité que les instruments concernés qui ont été soumis aux dispositions du ch. 4.3, sont conformes au type décrit dans le certificat d’approbation de type et répondent aux exigences de la présente ordonnance qui leur
+sont applicables.
+
+4.2
+
+Fabrication
+Le fabricant prend toutes les mesures nécessaires pour que le procédé de
+fabrication et le suivi de celui-ci assurent la conformité des instruments
+fabriqués au type approuvé décrit dans le certificat d’approbation de type et
+aux exigences de la présente ordonnance qui leur sont applicables.
+
+4.3
+
+Vérification
+Un organisme d’évaluation de la conformité choisi par le fabricant effectue
+les examens et essais appropriés pour vérifier la conformité des instruments
+au type approuvé décrit dans le certificat d’approbation de type et aux exigences applicables de la présente ordonnance.
+Les examens et essais destinés à vérifier la conformité des instruments aux
+exigences applicables sont effectués par contrôle et essai de chaque instrument conformément au ch. 4.4.
+
+4.4
+
+Vérification de conformité par contrôle et essai de chaque instrument
+
+4.4.1
+
+Tous les instruments sont examinés individuellement et des essais appropriés, définis dans les normes harmonisées applicables, ou des essais équivalents définis dans d’autres spécifications techniques applicables, sont effectués afin de vérifier la conformité au type approuvé décrit dans le certificat
+d’approbation de type et aux exigences pertinentes de la présente ordonnance.
+En l’absence d’une telle norme harmonisée, l’organisme d’évaluation de la
+conformité concerné décide des essais appropriés à effectuer.
+
+4.4.2
+
+L’organisme d’évaluation de la conformité délivre un certificat de conformité en ce qui concerne les contrôles et essais effectués et appose, ou fait apposer sous sa responsabilité, son numéro d’identification sur chaque instrument
+approuvé.
+Le fabricant tient les certificats de conformité à la disposition des autorités
+compétentes à des fins d’inspection pendant une durée de dix ans à partir du
+moment où l’instrument a été mis sur le marché.
+
+4.5
+
+Marquage de conformité et déclaration de conformité
+
+4.5.1
+
+Le fabricant appose le marquage de conformité et le marquage métrologique
+supplémentaire prévus à l’art. 13, et, sous la responsabilité de l’organisme
+d’évaluation de la conformité prévu au ch. 4.3, le numéro d’identification de
+
+28
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+941.213
+
+ce dernier sur chaque instrument individuel qui est conforme au type décrit
+dans le certificat d’approbation de type et qui répond aux exigences applicables de la présente ordonnance.
+4.5.2
+
+Le fabricant établit une déclaration de conformité écrite concernant chaque
+modèle d’instrument et la tient à la disposition des autorités compétentes
+pendant dix ans à partir du moment où l’instrument a été mis sur le marché.
+La déclaration de conformité précise le modèle d’instrument pour lequel elle
+a été établie.
+Une copie de la déclaration de conformité est mise à la disposition des
+autorités compétentes sur demande.
+Si l’organisme d’évaluation de la conformité prévu au ch. 4.3 donne son
+accord, le fabricant peut également apposer, sous la responsabilité dudit
+organisme, le numéro d’identification de ce dernier sur les instruments.
+
+4.6
+
+Avec l’accord de l’organisme d’évaluation de la conformité et sous la responsabilité de celui-ci, le fabricant peut apposer le numéro d’identification
+dudit organisme sur les instruments au cours de la fabrication.
+
+4.7
+
+Mandataire
+Les obligations du fabricant peuvent être remplies par son mandataire, en
+son nom et sous sa responsabilité, pour autant qu’elles soient spécifiées dans
+le mandat. Un mandataire ne peut remplir les obligations du fabricant prévues au ch. 4.2.
+
+5
+
+Module F1: Conformité sur la base de la vérification du produit
+
+5.1
+
+La conformité sur la base de la vérification du produit est la partie de la
+procédure d’évaluation de la conformité par laquelle le fabricant remplit les
+obligations prévues au ch. 5.2, 5.3 et 5.6 et assure et déclare sous sa seule
+responsabilité que les instruments concernés, qui ont été soumis aux dispositions du ch. 5.4, répondent aux exigences de la présente ordonnance qui leur
+sont applicables.
+
+5.2
+
+Documentation technique
+
+5.2.1
+
+Le fabricant établit la documentation technique. La documentation technique
+permet l’évaluation de l’instrument du point de vue de sa conformité aux
+exigences pertinentes et inclut une analyse et une évaluation adéquates du ou
+des risques. Elle précise les exigences applicables et couvre, dans la mesure
+nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement
+de l’instrument. La documentation technique comprend, le cas échéant, au
+moins les éléments suivants:
+a. une description générale de l’instrument;
+b. des dessins et schémas de la conception et de la fabrication des éléments tels que composants, sous-ensembles et circuits;
+c. les descriptions et explications nécessaires pour comprendre lesdits dessins et schémas ainsi que le fonctionnement de l’instrument;
+29
+
+941.213
+d.
+
+e.
+f.
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+une liste des normes harmonisées, appliquées entièrement ou en partie,
+dont les références ont été publiées conformément à l’art. 7 OIMes et,
+lorsque ces normes harmonisées n’ont pas été appliquées, la description
+des solutions adoptées pour satisfaire aux exigences essentielles de la
+présente ordonnance, y compris une liste des autres spécifications techniques pertinentes appliquées. Dans le cas où des normes harmonisées
+ont été appliquées en partie, la documentation technique précise les parties appliquées;
+les résultats des études techniques tels que calculs de conception et contrôles effectués, et
+les rapports d’essai.
+
+5.2.2
+
+Le fabricant tient la documentation technique à la disposition des autorités
+compétentes pendant dix ans à partir du moment où l’instrument a été mis
+sur le marché.
+
+5.3
+
+Fabrication
+Le fabricant prend toutes les mesures nécessaires pour que le procédé de
+fabrication et le suivi de celui-ci assurent la conformité des instruments fabriqués aux exigences applicables de la présente ordonnance.
+
+5.4
+
+Vérification
+Un organisme d’évaluation de la conformité choisi par le fabricant effectue
+les examens et essais appropriés pour vérifier la conformité des instruments
+aux exigences applicables de la présente ordonnance.
+Les examens et essais destinés à vérifier la conformité à ces exigences sont
+effectués par contrôle et essai de chaque instrument conformément au
+ch. 5.5.
+
+5.5
+
+Vérification de conformité par contrôle et essai de chaque instrument
+
+5.5.1
+
+Tous les instruments sont examinés individuellement et des essais appropriés, définis dans les normes harmonisées applicables, ou des essais équivalents définis dans d’autres spécifications techniques applicables, sont effectués afin de vérifier la conformité aux exigences qui leur sont applicables.
+En l’absence d’une telle norme harmonisée, l’organisme d’évaluation de la
+conformité concerné décide des essais appropriés à effectuer.
+
+5.5.2
+
+L’organisme d’évaluation de la conformité délivre un certificat de conformité en ce qui concerne les contrôles et essais effectués et appose, ou fait apposer sous sa responsabilité, son numéro d’identification sur chaque instrument
+approuvé.
+Le fabricant tient les certificats de conformité à la disposition des autorités
+compétentes pendant une période de dix ans à partir du moment où
+l’instrument a été mis sur le marché.
+
+5.6
+
+Marquage de conformité et déclaration de conformité
+
+5.6.1
+
+Le fabricant appose le marquage de conformité et le marquage métrologique
+supplémentaire prévus à l’art. 13, et, sous la responsabilité de l’organisme
+
+30
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+941.213
+
+d’évaluation de la conformité prévu au ch. 5.4, le numéro d’identification de
+ce dernier sur chaque instrument individuel qui répond aux exigences applicables de la présente ordonnance.
+5.6.2
+
+Le fabricant établit une déclaration de conformité écrite concernant chaque
+modèle d’instrument et la tient à la disposition des autorités compétentes
+pendant une durée de dix ans à partir du moment où l’instrument a été mis
+sur le marché. La déclaration de conformité précise le modèle d’instrument
+pour lequel elle a été établie.
+Une copie de la déclaration de conformité est mise à la disposition des
+autorités compétentes sur demande.
+Si l’organisme d’évaluation de la conformité prévu au ch. 5.5 donne son
+accord, le fabricant peut également apposer, sous la responsabilité dudit
+organisme, le numéro d’identification de ce dernier sur les instruments.
+
+5.7
+
+Avec l’accord de l’organisme d’évaluation de la conformité et sous la responsabilité de celui-ci, le fabricant peut apposer le numéro d’identification
+dudit organisme sur les instruments au cours de la fabrication.
+
+5.8
+
+Mandataire
+Les obligations du fabricant peuvent être remplies par son mandataire, en
+son nom et sous sa responsabilité, pour autant qu’elles soient spécifiées dans
+le mandat. Un mandataire ne peut remplir les obligations du fabricant prévues au ch. 5.2.1 et 5.3.
+
+6
+
+Module G: Conformité sur la base de la vérification à l’unité
+
+6.1
+
+La conformité sur la base de la vérification à l’unité est la procédure
+d’évaluation de la conformité par laquelle le fabricant remplit les obligations
+prévues aux ch. 6.2, 6.3 et 6.5 et assure et déclare sous sa seule responsabilité que l’instrument concerné, qui a été soumis aux dispositions du ch. 6.4,
+répond aux exigences de la présente ordonnance qui lui sont applicables.
+
+6.2
+
+Documentation technique
+
+6.2.1
+
+Le fabricant établit la documentation technique et la met à la disposition de
+l’organisme d’évaluation de la conformité prévu au ch. 6.4. La documentation permet l’évaluation de l’instrument du point de vue de sa conformité
+aux exigences pertinentes et inclut une analyse et une évaluation adéquates
+du ou des risques. Elle précise les exigences applicables et couvre, dans la
+mesure nécessaire à l’évaluation, la conception, la fabrication et le fonctionnement de l’instrument.
+La documentation technique comprend, le cas échéant, au moins les éléments suivants:
+a. une description générale de l’instrument;
+b. des dessins et schémas de la conception et de la fabrication des éléments tels que composants, sous-ensembles et circuits;
+
+31
+
+941.213
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+c.
+
+les descriptions et explications nécessaires pour comprendre lesdits dessins et schémas ainsi que le fonctionnement de l’instrument;
+une liste des normes harmonisées, appliquées entièrement ou en partie,
+dont les références ont été publiées conformément à l’art. 7 OIMes et,
+lorsque ces normes harmonisées n’ont pas été appliquées, la description
+des solutions adoptées pour satisfaire aux exigences essentielles de la
+présente ordonnance, y compris une liste des autres spécifications techniques pertinentes appliquées. Dans le cas où des normes harmonisées
+ont été appliquées en partie, la documentation technique précise les parties appliquées;
+les résultats des études techniques tels que calculs de conception et contrôles effectués;
+les rapports d’essai.
+
+d.
+
+e.
+f.
+6.2.2
+
+Le fabricant tient la documentation technique à la disposition des autorités
+compétentes pendant dix ans à partir du moment où l’instrument a été mis
+sur le marché.
+
+6.3
+
+Fabrication
+Le fabricant prend toutes les mesures nécessaires pour que le procédé de
+fabrication et le suivi de celui-ci assurent la conformité de l’instrument
+fabriqué aux exigences applicables de la présente ordonnance.
+
+6.4
+
+Vérification
+Un organisme d’évaluation de la conformité choisi par le fabricant effectue
+ou fait effectuer les examens et essais appropriés décrits dans les normes
+harmonisées pertinentes ou des essais équivalents exposés dans d’autres spécifications techniques pertinentes, pour vérifier la conformité de l’instrument
+aux exigences applicables de la présente ordonnance. En l’absence d’une
+telle norme harmonisée, l’organisme d’évaluation de la conformité concerné
+décide des essais appropriés à effectuer.
+L’organisme d’évaluation de la conformité délivre un certificat de conformité en ce qui concerne les examens et essais effectués et appose, ou fait apposer sous sa responsabilité, son numéro d’identification sur l’instrument approuvé.
+Le fabricant tient les certificats de conformité à la disposition des autorités
+compétentes pendant dix ans à partir du moment où l’instrument a été mis
+sur le marché.
+
+6.5
+
+Marquage de conformité et déclaration de conformité
+
+6.5.1
+
+Le fabricant appose le marquage de conformité et le marquage métrologique
+supplémentaire prévus à l’art. 13, et, sous la responsabilité de l’organisme
+d’évaluation de la conformité prévu au ch. 6.4, le numéro d’identification de
+ce dernier sur chaque instrument individuel qui répond aux exigences applicables de la présente ordonnance.
+
+32
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+6.5.2
+
+941.213
+
+Le fabricant établit une déclaration de conformité écrite et la tient à la disposition des autorités compétentes pendant une durée de dix ans à partir du
+moment où l’instrument a été mis sur le marché. La déclaration de conformité précise l’instrument pour lequel elle a été établie.
+Une copie de la déclaration de conformité est mise à la disposition des
+autorités compétentes sur demande.
+
+6.6
+
+Mandataire
+Les obligations du fabricant prévues aux ch. 6.2.2 et 6.5 peuvent être remplies par son mandataire, en son nom et sous sa responsabilité, pour autant
+qu’elles soient spécifiées dans le mandat.
+
+7
+
+Dispositions communes
+
+7.1
+
+L’évaluation de la conformité conformément au module D, D1, F, F1 ou G
+peut être effectuée dans l’usine du fabricant et en tout autre lieu si le transport au lieu d’utilisation ne rend pas nécessaire le démontage de
+l’instrument, si la mise en service au lieu d’utilisation ne rend pas nécessaire
+l’assemblage de l’instrument ou d’autres travaux techniques d’installation
+susceptibles d’affecter les performances de l’instrument, et si la valeur de la
+gravité au lieu de mise en service est prise en considération ou si les performances de l’instrument sont insensibles aux variations de gravité. Dans tous
+les autres cas, elle est effectuée au lieu d’utilisation de l’instrument.
+
+7.2
+
+Si les performances de l’instrument sont sensibles aux variations de gravité,
+les procédures prévues au ch. 7.1 peuvent être effectuées en deux étapes; la
+seconde étape comprend tous les examens et essais dont le résultat dépend
+de la gravité et la première étape tous les autres examens et essais. La
+seconde étape est réalisée au lieu d’utilisation de l’instrument. En ce qui
+concerne les instruments de pesage sensibles aux variations de gravité, le
+lieu d’utilisation de l’instrument correspond à la zone de gravité d’utilisation
+de l’instrument.
+
+7.2.1
+
+Lorsqu’un fabricant a choisi l’exécution en deux étapes de l’une des procédures prévues au ch. 7.1 et lorsque ces deux étapes sont effectuées par des
+parties différentes, l’instrument qui a fait l’objet de la première étape de la
+procédure porte le numéro d’identification de l’organisme d’évaluation de la
+conformité qui a participé à cette étape.
+
+7.2.2
+
+La partie qui a effectué la première étape de la procédure délivre pour chacun des instruments une attestation écrite contenant les données nécessaires
+à l’identification de l’instrument et spécifiant les examens et essais qui ont
+été effectués.
+La partie qui effectue la seconde étape de la procédure effectue les examens
+et essais qui n’ont pas encore été réalisés.
+Le fabricant ou son mandataire est en mesure de présenter sur demande les
+attestations de conformité de l’organisme d’évaluation de la conformité.
+
+33
+
+941.213
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+7.2.3
+
+Le fabricant qui a choisi le module D ou D1 à la première étape peut, pour la
+seconde étape, soit utiliser la même procédure, soit décider d’utiliser le module F ou F1, selon le cas.
+
+7.2.4
+
+Le marquage de conformité et le marquage métrologique supplémentaire
+prévus à l’art. 13 sont à apposer sur l’instrument après achèvement de la seconde étape, de même que le numéro d’identification de l’organisme
+d’évaluation de la conformité qui a participé à la seconde étape.
+
+34
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+941.213
+Annexe 436
+
+36
+
+Abrogée par le ch. II al. 2 de l’O du DFJP du 25 nov. 2015, avec effet au 20 avr. 2016
+(RO 2015 5849).
+
+35
+
+941.213
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Annexe 537
 (art. 13, al. 1)
 
 Marque de conformité et indications supplémentaires
-nécessaires pour les instruments de pesage à fonctionnement non
-automatique
+nécessaires pour les instruments de pesage à fonctionnement
+non automatique
 1
 
 Marques et inscriptions
@@ -1663,14 +2270,18 @@ La marque de conformité constituée par le symbole suivant:
 CH
 
 b.
+
 c.
 
-26
+37
+
+36
 
 La hauteur du symbole ne peut pas être inférieure à 5 mm.
 – Le ou les numéros d’identification du ou des organismes d’évaluation de la conformité qui ont effectué la surveillance, la vérification ou la vérification à l’unité.
-Une vignette carrée d’au moins 12,5 mm de côté, verte, portant la lettre
-M en caractère majuscule d’imprimerie noir (marquage métrologique).
+le marquage métrologique supplémentaire, constitué par la lettre «M» et
+les deux derniers chiffres de l’année d’apposition de la marque, dans un
+encadré rectangulaire, la hauteur du rectangle correspondant à la hauteur de la marque de conformité.
 Les inscriptions ci-après:
 – le cas échéant, le numéro du certificat d’approbation de type;
 – la marque ou le nom du fabricant;
@@ -1694,11 +2305,17 @@ forme: T = – …;
 Lim …;
 – le cas échéant, les limites particulières de température sous la
 forme: … °C / … °C;
-– le cas échéant, le rapport entre récepteur de poids et de charge.
+
+Mise à jour selon le ch. II al. 3 de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
 
 Instruments de pesage à fonctionnement non automatique. O du DFJP
 
+–
+
 941.213
+
+le cas échéant, le rapport entre récepteur de poids et de charge.
 
 1.2
 
@@ -1746,10 +2363,305 @@ Le symbole pour le marquage de dispositifs complémentaires conformément
 un fond carré rouge d’au moins 25 mm de côté, le tout barré par les deux
 diagonales du carré.
 
-27
+37
 
 941.213
 
-28
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Annexe 638
+(art. 14a)
+
+Obligations des opérateurs économiques
+1
+
+Obligations du fabricant
+
+1.1
+
+Le fabricant s’assure que les instruments de pesage qu’il met sur le marché
+ont été conçus et fabriqués conformément aux exigences essentielles énoncées à l’annexe 1.
+
+1.2
+1.2.1
+
+Le fabricant établit la documentation technique prévue à l’art. 11 et
+l’annexe 3 et effectue ou fait effectuer la procédure d’évaluation de la conformité prévue à l’art. 8.
+
+1.2.2
+
+Lorsqu’il a été démontré, à l’aide de cette procédure d’évaluation de la
+conformité, qu’un instrument de pesage respecte les exigences applicables,
+le fabricant établit une déclaration de conformité conformément à l’art. 10 et
+appose le marquage de conformité ainsi que le marquage métrologique supplémentaire prévus à l’art. 13.
+
+1.3
+
+Le fabricant conserve la documentation technique et la déclaration de conformité prévue à l’art. 10 pendant dix ans à partir de la mise sur le marché de
+l’instrument de pesage.
+
+1.4.1
+
+Le fabricant veille à ce que des procédures soient en place pour que la production en série reste conforme à la présente ordonnance. Il est dûment tenu
+compte des modifications de la conception ou des caractéristiques de
+l’instrument de pesage ainsi que des modifications des normes harmonisées,
+des documents normatifs ou des autres spécifications techniques par rapport
+auxquels la conformité d’un instrument de pesage est déclarée.
+
+1.4.2
+
+Lorsque cela semble approprié au vu des risques que présente un instrument
+de pesage, le fabricant effectue des essais par sondage sur les instruments de
+pesage mis à disposition sur le marché, examine les réclamations, les instruments non conformes et les rappels d’instruments et, le cas échéant, tient
+un registre en la matière et informe les distributeurs d’un tel suivi.
+
+1.5
+
+Le fabricant s’assure que les instruments de pesage qu’il a mis sur le marché
+portent les inscriptions prévues à l’art. 13 et à l’annexe 5, ch. 1.1, let. c, ou,
+le cas échéant, le marquage prévu à l’art. 14 et à l’annexe 5, ch. 2.
+
+1.6
+
+Le fabricant indique son nom, sa raison sociale ou sa marque déposée et
+l’adresse postale à laquelle il peut être joint sur l’instrument de pesage.
+L’adresse précise un lieu unique où le fabricant peut être joint. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs et les autorités de surveillance du marché.
+
+38
+
+38
+
+Introduite par le ch. II al. 4 de l’O du DFJP du 25 nov. 2015, en vigueur depuis le
+20 avr. 2016 (RO 2015 5849).
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+941.213
+
+1.7
+
+Le fabricant s’assure que l’instrument de pesage qu’il met sur le marché est
+accompagné d’instructions et d’informations rédigées dans la ou les langues
+prévues à l’art. 10 de l’ordonnance du 15 février 2006 sur les instruments de
+mesure (OIMes)39. Ces instructions et ces informations, ainsi que tout étiquetage, sont clairs, compréhensibles et intelligibles.
+
+1.8
+
+Le fabricant qui considère ou a des raisons de croire qu’un instrument de
+pesage qu’il a mis sur le marché n’est pas conforme à la présente ordonnance prend immédiatement les mesures correctives nécessaires pour le
+mettre en conformité, le retirer ou le rappeler, si nécessaire. En outre, si
+l’instrument de pesage présente un risque, le fabricant en informe immédiatement METAS en fournissant des précisions, notamment sur la nonconformité et toute mesure corrective adoptée.
+
+1.9
+
+Sur requête motivée de METAS, le fabricant lui communique toutes les
+informations et tous les documents nécessaires sur support papier ou par
+voie électronique pour démontrer la conformité de l’instrument de pesage à
+la présente ordonnance, dans une langue aisément compréhensible par
+METAS. Ils coopère avec METAS, à sa demande, à toute mesure adoptée en
+vue d’éliminer les risques présentés par des instruments de pesage qu’il a
+mis sur le marché.
+
+2
+
+Obligations du mandataire
+
+2.1
+2.1.1
+
+Le fabricant peut désigner un mandataire par un mandat écrit.
+
+2.1.2
+
+Les obligations énoncées au ch. 1.1 et l’obligation d’établir la documentation technique prévue au ch. 1.2 ne peuvent être confiées au mandataire.
+
+2.2
+
+Le mandataire exécute les tâches indiquées dans le mandat reçu du fabricant.
+Le mandat doit au minimum autoriser le mandataire:
+a. à tenir la déclaration de conformité prévue à l’art. 10 et la documentation technique à la disposition des autorités de surveillance du marché
+pendant dix ans à partir de la mise sur le marché de l’instrument de pesage;
+b. sur requête motivée de METAS, à lui communiquer toutes les informations et tous les documents nécessaires pour démontrer la conformité de
+l’instrument de pesage;
+c. à coopérer avec METAS, à sa demande, à toute mesure adoptée en vue
+d’éliminer les risques présentés par les instruments de pesage couverts
+par le mandat délivré au mandataire.
+
+39
+
+RS 941.210
+
+39
+
+941.213
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+3
+
+Obligations de l’importateur
+
+3.1
+
+L’importateur ne met sur le marché que des instruments de pesage conformes.
+
+3.2
+3.2.1
+
+L’importateur met sur le marché un instrument de pesage uniquement s’il
+s’assure que la procédure appropriée d’évaluation de la conformité a été appliquée par le fabricant. Il s’assure que le fabricant a établi la documentation
+technique, que l’instrument de pesage porte le marquage de conformité et le
+marquage métrologique supplémentaire prévus à l’art. 13 et est accompagné
+des documents requis, et que le fabricant a respecté les exigences énoncées
+aux ch. 1.5 et 1.6.
+
+3.2.2
+
+Lorsqu’un importateur considère ou a des raisons de croire qu’un instrument
+de pesage n’est pas conforme aux exigences essentielles énoncées à
+l’annexe 1, il ne met cet instrument de pesage sur le marché qu’une fois que
+cet instrument de pesage a été mis en conformité. Si l’instrument de pesage
+présente un risque, l’importateur en informe le fabricant ainsi que METAS.
+
+3.3
+
+L’importateur indique son nom, sa raison sociale ou sa marque déposée et
+l’adresse postale à laquelle il peut être contacté sur l’instrument de pesage.
+Lorsque cela exigerait que l’emballage soit ouvert, ces indications peuvent
+figurer sur son emballage et dans un document accompagnant l’instrument
+de pesage. Les coordonnées sont indiquées dans une langue aisément compréhensible par les utilisateurs et les autorités de surveillance du marché.
+
+3.4
+
+L’importateur s’assure que l’instrument de pesage est accompagné
+d’instructions et d’informations rédigées dans la ou les langues prévues à
+l’art. 10 OIMes.
+
+3.5
+
+L’importateur s’assure que, tant qu’un instrument de pesage est sous sa
+responsabilité, ses conditions de stockage ou de transport ne compromettent
+pas sa conformité aux exigences essentielles énoncées à l’annexe 1.
+
+3.6
+
+Lorsque cela semble approprié au vu des risques que présente un instrument
+de pesage, l’importateur effectue des essais par sondage sur les instruments
+de pesage mis à disposition sur le marché, examine les réclamations, les instruments non conformes et les rappels d’instruments et, le cas échéant, tient
+un registre en la matière et informe les distributeurs d’un tel suivi.
+
+3.7
+
+L’importateur qui considère ou a des raisons de croire qu’un instrument de
+pesage qu’il a mis sur le marché n’est pas conforme à la présente ordonnance prend immédiatement les mesures correctives nécessaires pour le
+mettre en conformité, le retirer ou le rappeler, si nécessaire. En outre, si
+l’instrument de pesage présente un risque, l’importateur en informe immédiatement METAS en fournissant des précisions, notamment sur la nonconformité et toute mesure corrective adoptée.
+
+3.8
+
+L’importateur tient une copie de la déclaration de conformité prévue à
+l’art. 10 à la disposition des autorités de surveillance du marché pendant dix
+ans à compter de la mise de l’instrument de pesage sur le marché et s’assure
+
+40
+
+Instruments de pesage à fonctionnement non automatique. O du DFJP
+
+941.213
+
+que la documentation technique peut être fournie à ces autorités, sur demande.
+3.9
+
+Sur requête motivée de METAS, l’importateur lui communique toutes les
+informations et tous les documents nécessaires sur support papier ou par
+voie électronique pour démontrer la conformité de l’instrument de pesage à
+la présente ordonnance, dans une langue aisément compréhensible par
+METAS. Ils coopère avec METAS, à sa demande, à toute mesure adoptée en
+vue d’éliminer les risques présentés par des instruments de pesage qu’il a
+mis sur le marché.
+
+4
+
+Obligations du distributeur
+
+4.1
+
+Lorsqu’il met un instrument de pesage à disposition sur le marché, le distributeur agit avec la diligence requise en ce qui concerne les exigences de la
+présente ordonnance.
+
+4.2
+4.2.1
+
+Avant de mettre à disposition sur le marché un instrument de pesage, le
+distributeur vérifie qu’il porte le marquage de conformité et le marquage métrologique supplémentaire prévus à l’art. 13, qu’il est accompagné des documents requis, et d’instructions et d’informations rédigées dans la ou les
+langues prévues à l’art. 10 OIMes, et que le fabricant et l’importateur se sont
+respectivement conformés aux exigences énoncées aux ch. 1.5 et 1.6, et au
+ch. 3.3.
+
+4.2.2
+
+Lorsqu’un distributeur considère ou a des raisons de croire qu’un instrument
+de pesage n’est pas conforme aux exigences essentielles énoncées à
+l’annexe 1, il ne met cet instrument de pesage à disposition sur le marché
+qu’une fois que cet instrument de pesage a été mis en conformité. Si
+l’instrument de pesage présente un risque, le distributeur en informe le fabricant ou l’importateur ainsi que METAS.
+
+4.3
+
+Le distributeur s’assure que, tant qu’un instrument de pesage est sous sa
+responsabilité, ses conditions de stockage ou de transport ne compromettent
+pas sa conformité aux exigences essentielles énoncées à l’annexe 1.
+
+4.4
+
+Le distributeur qui considère ou a des raisons de croire qu’un instrument de
+pesage qu’il a mis à disposition sur le marché n’est pas conforme à la présente ordonnance, s’assure que sont prises les mesures correctives nécessaires pour le mettre en conformité, le retirer ou le rappeler, si nécessaire. En
+outre, si l’instrument de pesage présente un risque, le distributeur en informe
+immédiatement METAS en fournissant des précisions, notamment sur la
+non-conformité et toute mesure corrective adoptée.
+
+4.5
+
+Sur requête motivée de METAS, le distributeur lui communique toutes les
+informations et tous les documents nécessaires sur support papier ou par
+voie électronique pour démontrer la conformité d’un instrument de pesage. Il
+coopère avec METAS, à sa demande, à toute mesure adoptée en vue
+
+41
+
+941.213
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+d’éliminer les risques présentés par des produits qu’il a mis à disposition sur
+le marché.
+
+5
+
+Cas dans lesquels les obligations du fabricant s’appliquent à
+l’importateur et au distributeur
+Un importateur ou un distributeur endosse les obligations d’un fabricant
+conformément au ch. 1 lorsqu’il met un instrument de pesage sur le marché
+sous son nom ou sa marque, ou modifie un instrument de pesage déjà mis
+sur le marché de telle sorte que la conformité à la présente ordonnance peut
+en être affectée.
+
+6
+
+Identification des opérateurs économiques
+
+6.1
+
+Un opérateur économique, sur demande, identifie à l’intention des autorités
+de surveillance du marché:
+a. tout opérateur économique qui lui a fourni un instrument de pesage;
+b. tout opérateur économique auquel il a fourni un instrument de pesage.
+
+6.2
+
+Les opérateurs économiques doivent être en mesure de communiquer les
+informations prévues à l’al. 1 pendant dix ans à compter de la date à laquelle
+l’instrument de pesage leur a été fourni et pendant dix ans à compter de la
+date à laquelle ils ont fourni l’instrument de pesage.
+
+42
