@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/310"
 title: "Ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)"
 short: "OIT"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20150101-fr-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20160420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.2
 
 (OIT)
-du 14 juin 2002 (Etat le 1er janvier 2015)
+du 14 juin 2002 (Etat le 20 avril 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 21a, al. 2, 31, al. 1, 32, 32a, 33, al. 2, 34, al. 1ter, 59, al. 3, 62 et 64, al. 2,
@@ -182,8 +182,8 @@ et les interfaces auxquelles ces installations sont destinées. Une installation
 appartenir à plusieurs catégories d’installations.
 Art. 5a9
 
-Installations de télécommunication filaires utilisant
-la technologie CPL
+Installations de télécommunication filaires utilisant la
+technologie CPL
 
 Dans le but d’éviter des perturbations, l’OFCOM peut édicter des prescriptions
 techniques et administratives sur la mise en place et l’exploitation d’installations de
@@ -216,8 +216,8 @@ Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2
 Télécommunications
 
 Chapitre 2
-Offre et mise sur le marché d’installations de télécommunication
-neuves
+Offre et mise sur le marché d’installations de
+télécommunication neuves
 Section 1
 Conformité
 Art. 6
@@ -236,7 +236,7 @@ moyen des procédures d’évaluation de la conformité prévues aux art. 13 et 
 installations de télécommunication qui ne doivent pas faire l’objet d’une
 procédure d’évaluation de la conformité selon la présente ordonnance sont soumises
 à l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension10 et à
-l’ordonnance du 18 novembre 2009 sur la compatibilité électromagnétique11 en ce
+l’ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique11 en ce
 qui concerne les conditions de l’offre et de la mise sur le marché. Les art. 4 et 22 à
 25 de la présente ordonnance sont réservés.12
 4 L’art. 16a s’applique pour les installations de télécommunication perturbatrices
@@ -265,7 +265,8 @@ de la directive 2006/95/CE du Parlement européen et du Conseil du 12 décembre 
 membres relatives au matériel électrique destiné à être employé dans certaines limites de tension14, mais sans restriction de ces limites de tension;
 
 RS 734.26
-RS 734.5
+RS 734.5. Nouvelle expression selon l’art. 30 al. 2 let. e de l’O du 25 nov. 2015 sur la
+compatibilité électromagnétique, en vigueur depuis le 20 avr. 2016 (RO 2016 119).
 Nouvelle teneur selon le ch. II 7 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité
 électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 4771). Nouvelle teneur selon le
@@ -670,8 +671,8 @@ les qualifications dudit organisme satisfont aux exigences suisses (art. 18, al.
 LETC).
 
 Section 4
-Installations de télécommunication non soumises à l’évaluation
-et à la caractérisation
+Installations de télécommunication non soumises à l’évaluation et à
+la caractérisation
 Art. 16
 Ne sont pas soumises à l’évaluation de la conformité:27
 a.
@@ -885,8 +886,8 @@ mars 2007 sur la gestion des fréquences et les concessions de radiocommunicatio
 sion47 est réservé.
 Art. 1948
 
-Offre d’installations de radiocommunication dont l’exploitation
-est soumise à restriction ou interdiction
+Offre d’installations de radiocommunication dont l’exploitation est
+soumise à restriction ou interdiction
 
 Toute offre faite sans présentation physique d’un échantillon, en particulier sur
 Internet et des prospectus, d’une installation de radiocommunication dont l’exploitation est soumise à restriction ou interdiction doit clairement indiquer cette restriction
@@ -921,7 +922,9 @@ Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er
 Télécommunications
 
 Chapitre 2a49
+
 Mise en service d’installations de télécommunication
+
 Art. 19a
 1 Lors de la mise en service d’une installation de télécommunication, les instructions
 
@@ -958,7 +961,7 @@ gée doit transférer à l’acquéreur les informations concernant les éventue
 
 14
 
-Introduite par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4169).
 Nouvelle teneur selon le ch. I de l’O du 9 mars 2007, en vigueur depuis le 1er avr. 2007
 (RO 2007 995).
@@ -1402,8 +1405,7 @@ Procédure de contrôle interne de la fabrication
 
 Annexe III
 
-Procédure de contrôle interne de la fabrication plus essais
-spécifiques
+Procédure de contrôle interne de la fabrication plus essai spécifiques
 
 Annexe IV
 
