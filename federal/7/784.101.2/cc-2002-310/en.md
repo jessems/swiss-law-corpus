@@ -4,8 +4,8 @@ sr: "784.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/310"
 title: "Verordnung vom 14. Juni 2002 über Fernmeldeanlagen (FAV)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20150101-en-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20160420/en/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20160420-en-pdf-a.pdf"
 format: "pdf"
 ---
 
