@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20131201-it-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20160420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente gli impianti elettrici a bassa tensione
 734.27
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
-del 7 novembre 2001 (Stato 1° dicembre 2013)
+del 7 novembre 2001 (Stato 20 aprile 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021
@@ -54,25 +54,26 @@ presente ordinanza trova applicazione in tutta la sua estensione.
 
 grande difficoltà o ostacolano l’evoluzione tecnica, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) oppure in
 casi meno importanti l’Ispettorato federale degli impianti a corrente forte (Ispettorato) possono autorizzare deroghe dietro richiesta motivata.
-
-RU 2002 128
-1
-RS 734.0
-2
-RS 611.010
-
-1
-
-734.27
-
-Impianti elettrici
-
 5 La presente ordinanza non si applica:
 
 a.
 
 agli impianti elettrici secondo l’articolo 42 capoverso 1 dell’ordinanza del
 23 novembre 19833 sulle ferrovie;
+
+RU 2002 128
+1
+RS 734.0
+2
+RS 611.010
+3
+RS 742.141.1
+
+1
+
+734.27
+
+Impianti elettrici
 
 b.
 
@@ -137,26 +138,24 @@ gli impianti elettrici dei battelli.
 
 tensione e l’impianto elettrico è costituito dai morsetti d’ingresso del ruttore di
 sovraintensità.
+3 I gestori di rete sono imprese di diritto privato o pubblico che gestiscono una rete
 
-3
+di distribuzione di elettricità per la fornitura ai consumatori finali.
+
 4
 5
 
 2
 
-RS 742.141.1
 RS 743.011
 Nuovo testo giusta il n. II 3 dell’annesso 2 all’O del 16 nov. 2011, in vigore dal
 1° lug. 2012 (RU 2011 6233).
 
 O sugli impianti a bassa tensione
 
-734.27
-
-3 I gestori di rete sono imprese di diritto privato o pubblico che gestiscono una rete
-
-di distribuzione di elettricità per la fornitura ai consumatori finali.
 Art. 3
+
+734.27
 
 Esigenze di base in materia di sicurezza
 
@@ -189,10 +188,10 @@ altri impianti elettrici o da materiali elettrici.
 3 Per
 
 la compatibilità elettromagnetica di materiali incorporati o raccordati agli
-impianti si applicano le disposizioni dell’ordinanza del 18 novembre 20099 sulla
-compatibilità elettromagnetica.10
+impianti si applicano le disposizioni dell’ordinanza del 25 novembre 20159 sulla
+compatibilità elettromagnetica10.11
 
-4 Per la protezione dalle radiazioni non ionizzanti vigono le disposizioni dell’ordinanza del 23 dicembre 199911 sulla protezione dalle radiazioni non ionizzanti.
+4 Per la protezione dalle radiazioni non ionizzanti vigono le disposizioni dell’ordinanza del 23 dicembre 199912 sulla protezione dalle radiazioni non ionizzanti.
 5 Se, nonostante l’osservanza delle regole riconosciute della tecnica, si manifestano
 
 interferenze intollerabili ed eliminabili solo con grande dispendio, gli interessati
@@ -204,12 +203,15 @@ cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento, p
 9
 10
 11
+12
 
 International Elettronical Commission (Commissione elettrotecnica internazionale).
 Comité Européen de Normalisation ELECtrotechnique (Comitato europeo di
 normalizzazione elettrotecnica).
 Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 RS 734.5
+Nuova espr. giusta l’art. 30 cpv. 2 lett. d dell’O del 25 nov. 2015 sulla compatibilità
+elettromagnetica, in vigore dal 20 apr. 2016 (RU 2016 119).
 Nuovo testo giusta il n. II 5 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità
 elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 RS 814.710
@@ -299,35 +301,35 @@ affine a quella di installatore elettricista e può inoltre certificare lo svolg
 nel settore dell’installazione per un periodo di cinque anni e ha superato un
 esame pratico; o
 
-f.12 ha superato un esame equivalente all’esame superiore di maestro installatore
+f.13 ha superato un esame equivalente all’esame superiore di maestro installatore
 elettricista in un Paese membro del CENELEC con garanzia di reciprocità e
 può certificare lo svolgimento in Svizzera di un’attività pratica sotto la sorveglianza di una persona competente nel settore dell’installazione per un periodo di tre anni. L’Ispettorato decide nei casi di dubbio; esso può esigere un
 esame.
 2 I particolari dell’esame pratico sono disciplinati dalla Commissione degli esami
 
-professionali e di maestria USIE13/UCS14 con la partecipazione della Segreteria di
-Stato per la formazione, la ricerca e l’innovazione15. Diverse materie d’esame possono essere definite in base alla formazione precedente, mentre i settori delle norme,
+professionali e di maestria USIE14/UCS15 con la partecipazione della Segreteria di
+Stato per la formazione, la ricerca e l’innovazione16. Diverse materie d’esame possono essere definite in base alla formazione precedente, mentre i settori delle norme,
 delle tecniche di misurazione e dei controlli degli impianti devono essere esaminati
 in ogni caso.
 3 L’Ispettorato decide circa l’equivalenza di una formazione e riguardo alle profes-
 
-sioni affini a quelle di montatore o disegnatore elettricista.16
-
-12
+sioni affini a quelle di montatore o disegnatore elettricista.17
 
 13
+
 14
 15
-
 16
+
+17
 
 Nuovo testo giusta il n. 1 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
 sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
 Unione svizzera degli installatori elettricisti.
 Unione delle centrali svizzere di elettricità.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2013.
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2013.
 Nuovo testo giusta il n. 1 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
 sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
 
@@ -382,7 +384,7 @@ nel settore dell’installazione.
 3 L’esecuzione dei lavori d’installazione deve essere affidata solo a collaboratori
 
 che:
-a.17 possiedono un attestato federale di capacità di montatore elettricista o un diploma equivalente; l’Ispettorato decide circa l’equivalenza; o
+a.18 possiedono un attestato federale di capacità di montatore elettricista o un diploma equivalente; l’Ispettorato decide circa l’equivalenza; o
 b.
 
 possiedono un attestato federale di capacità di elettricisti di montaggio.
@@ -400,7 +402,7 @@ gliare al massimo cinque apprendisti o ausiliari.
 
 controllati.
 
-17
+18
 
 6
 
@@ -511,9 +513,6 @@ Autorizzazione per installazioni speciali
 conoscenze particolari (ad es. montacarichi, nastri trasportatori, impianti di allarme,
 insegne luminose, battelli) è concessa a un’impresa che affida l’esecuzione di tali
 lavori a propri dipendenti, i quali:
-
-2
-
 a.
 
 adempiono le condizioni poste agli elettricisti di fabbrica (art. 13 cpv. 1) e
@@ -528,7 +527,7 @@ mestiere o di una persona che ha superato il relativo esame dell’Ispettorato,
 tre anni di attività pratica su tali installazioni e hanno superato essi stessi
 questo esame.
 
-L’autorizzazione dà il diritto di eseguire i lavori d’installazione in essa menzionati.
+2 L’autorizzazione dà il diritto di eseguire i lavori d’installazione in essa menzionati.
 
 Art. 15
 
@@ -810,7 +809,7 @@ devono tenere una contabilità separata.
 4 L’accreditamento
 
 dei servizi d’ispezione è retto dall’ordinanza del 17 giugno
-199618 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
+199619 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
 requisiti tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni professionali.
 Art. 27
 
@@ -858,7 +857,7 @@ apparecchi di misurazione e di controllo adeguati e calibrati sono a disposizion
 
 3 L’autorizzazione è illimitata e non è trasferibile. È valida in tutta la Svizzera.
 
-18
+19
 
 12
 
@@ -1154,7 +1153,7 @@ Art. 41
 Tasse
 
 Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre
-199219 sull’Ispettorato federale degli impianti a corrente forte.
+199220 sull’Ispettorato federale degli impianti a corrente forte.
 Art. 42
 
 Disposizioni penali
@@ -1179,12 +1178,12 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 settembre 198920 concernente gli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del 6 settembre 198921 concernente gli impianti elettrici a bassa tensione è abrogata.
 Art. 44
 
 Disposizioni transitorie
 
-1 e 2 …21
+1 e 2 …22
 3 Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 4 Il titolare, secondo il diritto anteriore, di un’autorizzazione per eseguire controlli di
 
@@ -1195,9 +1194,9 @@ controllo entro due anni dall’entrata in vigore della presente ordinanza.
 6 I periodi di controllo fissati in base al diritto anteriore sono mantenuti. Se il controllo di un impianto richiesto dal diritto anteriore non ha ancora avuto luogo al
 momento dell’entrata in vigore della presente ordinanza, deve essere eseguito secondo le prescrizioni procedurali anteriori:
 
-19
 20
 21
+22
 
 RS 734.24
 [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
@@ -1240,14 +1239,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 O sugli impianti a bassa tensione
 
-Allegato22
+Allegato23
 
 (art. 32 cpv. 4)
 
 Periodicità dei controlli
 1.
 
-22
+23
 
 Impianti elettrici che sottostanno al controllo da parte di un servizio d’ispezione accreditato o dell’Ispettorato (impianti speciali, art. 32 cpv. 2)
 a. Sottostanno a un controllo annuale:
