@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.16"
 title: "Règlement sur les patrouilleurs et patrouilleuses scolaires adultes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174727/fr"
+version: "2016-04-20"
+source: "https://www.lexfind.ch/tolv/174728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31352"
 format: "pdf"
 ---
@@ -36,9 +36,16 @@ circulation.
 Art. 3 Engagement et supervision
 1 Les patrouilleuses sont engagées par les communes et sont aux frais de celles-ci.
 2 Leur engagement doit être préalablement agréé par le département de la sécurité et de l’économie (5) (ci-après : département).
-3 L’officier de gendarmerie responsable de la brigade d’éducation routière supervise l’exécution de la mission des patrouilleuses.
-Art. 4 Formation
-Les patrouilleuses reçoivent une formation de base, théorique et pratique, ainsi qu’une formation continue dispensées par la brigade d’éducation routière, sans frais pour les communes.
+3 A titre exceptionnel et sur présentation de justificatifs, les communes qui rencontrent des difficultés momentanées en matière de recrutement ou de gestion des patrouilleuses peuvent
+demander au département l'autorisation de mandater, à leurs frais, une entreprise de sécurité. L'autorisation est délivrée pour une durée d'une année, renouvelable sur présentation de
+justificatifs. Les personnes affectées à cette tâche doivent être préalablement agréées par le département et sont soumises aux mêmes obligations que les patrouilleuses engagées par
+les communes.(6)
+4 L’officier de gendarmerie responsable de la brigade d’éducation routière supervise l’exécution de la mission des patrouilleuses. (6)
+Art. 4 (6) Formation
+1 Les patrouilleuses engagées par les communes reçoivent une formation de base, théorique et pratique, ainsi qu'une formation continue dispensées par la brigade d'éducation routière,
+sans frais pour les communes.
+2 Les patrouilleuses engagées par les entreprises de sécurité mandatées par les communes reçoivent la même formation, moyennant paiement d'un émolument de 500 F, à charge des
+entreprises.
 Art. 5 Cahier des charges
 Les communes établissent un cahier des charges et en remettent un exemplaire au département.
 
@@ -60,9 +67,9 @@ L’horaire de service de chaque patrouilleuse est fixé par la commune, en acco
 scolaire. Il fait partie intégrante du cahier des charges.
 Art. 9 Equipement et matériel
 1 Dans l’exercice de leur mission, les patrouilleuses ont l’obligation d’être équipées selon les instructions du chef de la police, en accord avec la commune.
-2 L’équipement et le matériel sont à la charge des communes.
-Art. 10 Assurance-responsabilité civile
-Les communes pourvoient à l’assurance-responsabilité civile des patrouilleuses.
+2 L'équipement et le matériel sont à la charge des communes ou des entreprises de sécurité mandatées par celles-ci. (6)
+Art. 10(6) Assurance-responsabilité civile
+Les communes pourvoient à l'assurance-responsabilité civile des patrouilleuses, à l'exception de celles qui sont mandatées par une entreprise de sécurité.
 
 Chapitre III Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
@@ -91,12 +98,14 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+13.04.2016
 
 01.01.1994
 28.02.2006
 18.05.2010
 03.09.2012
 15.05.2014
+20.04.2016
 
 Modifications :
 1. n.t. : dénomination du département (3/2)
@@ -104,3 +113,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+6. n. : (d. : 3/3 >> 3/4) 3/3; n.t. : 4, 9/2, 10
