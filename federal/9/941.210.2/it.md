@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Ordinanza del DFGP del 5 ottobre 2010 sugli strumenti di misurazione utilizzati per determinare il tenore alcolico e la quantità di alcol (Ordinanza sulla determinazione del tenore alcolico, OTAl)"
 short: "OTAl"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20130101-it-pdf-a.pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20160420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Ordinanza del DFGP
 sugli strumenti di misurazione utilizzati per determinare
 il tenore alcolico e la quantità di alcol
 (Ordinanza sulla determinazione del tenore alcolico, OTAl)
-del 5 ottobre 2010 (Stato 1° gennaio 2013)
+del 5 ottobre 2010 (Stato 20 aprile 2016)
 
-Il Dipartimento federale di giustizia e polizia (DFGP) ,
+Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli strumenti
 di misurazione (ordinanza sugli strumenti di misurazione),2
@@ -89,7 +89,8 @@ tenore alcolico: quota di alcol in una miscela idroalcolica, espresso in percent
 
 e.
 
-quantità di alcol: volume di alcol puro espresso in litri di una miscela idroalcolica alle condizioni di riferimento;
+quantità di alcol: volume di alcol puro espresso in litri di una miscela
+idroalcolica alle condizioni di riferimento;
 
 f.
 
@@ -139,12 +140,11 @@ forma elettronica.
 
 Recommandation Internationale OIML R 22, Tables alcoométriques internationales,
 Edition 1975. Il testo francese o inglese della norma può essere ottenuto presso l’Ufficio
-federale di metrologia 3003 Berna, contro pagamento, consultato gratuitamente o
-scaricato sull’indirizzo internet www.oiml.org/publications/
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+federale di metrologia 3003 Berna, contro pagamento, consultato gratuitamente o scaricato sull’indirizzo Internet: www.oiml.org/publications.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
+16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Ordinanza sulla determinazione del tenore alcolico
+O sulla determinazione del tenore alcolico
 
 Art. 7
 
@@ -213,12 +213,8 @@ a.
 
 esame del tipo (modulo B); e
 
-b.
-
-dichiarazione di conformità basata sul controllo di produzione interno e sulle
-prove del prodotto eseguite da un organismo di valutazione della conformità
-(modulo C1).
-
+b.6 dichiarazione di conformità basata sul controllo di produzione interno e su
+controlli ufficiali del prodotto a intervalli irregolari (modulo C2).
 Art. 12
 
 Procedure per il mantenimento della stabilità di misurazione
@@ -247,7 +243,7 @@ Art. 14
 
 Modifica del diritto vigente
 
-...6
+…7
 Art. 15
 
 Disposizioni transitorie
@@ -262,12 +258,15 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
 6
+7
 
 4
 
-La modifica può essere consultata alla RU 2010 4595.
+Nuovo testo giusta il n. I dell’O del DFGP del 25 nov. 2015, in vigore dal 20 apr. 2016
+(RU 2016 243).
+La mod. può essere consultata alla RU 2010 4595.
 
-Ordinanza sulla determinazione del tenore alcolico
+O sulla determinazione del tenore alcolico
 
 941.210.2
 Allegato 1
@@ -277,7 +276,7 @@ Requisiti specifici degli strumenti di misurazione non elettronici
 1
 
 Classe di accuratezza I–III
-Valgono i requisiti della norma OIML R 44, edizione 19857.
+Valgono i requisiti della norma OIML R 44, edizione 19858.
 
 2
 
@@ -293,8 +292,7 @@ comprendere il tenore alcolico da determinare.
 2.2
 
 Il termometro deve indicare uno scarto massimo di scala di 1,0 °C. L’errore
-massimo ammissibile non deve superare un mezzo scarto di scala. Il termometro può essere montato negli strumenti di misurazione non elettronici
-della classe di accuratezza IV.
+massimo ammissibile non deve superare un mezzo scarto di scala. Il termometro può essere montato negli strumenti di misurazione non elettronici della classe di accuratezza IV.
 
 3
 
@@ -310,7 +308,7 @@ Campo d’applicazione
 
 Classe di accuratezza
 
-OLalc8
+OLalc9
 
 Classe II
 
@@ -321,8 +319,8 @@ alcool puro all’anno (art. 13 OLalc)
 
 Classe IV
 
-Ordinanza del DFI del 23 novembre 20059
-sulle bevande alcoliche
+Ordinanza del DFI del 23 novembre 200510 sulle
+bevande alcoliche
 
 Classe IV
 
@@ -330,11 +328,10 @@ Classe IV
 
 Il metodo di misurazione da applicare è indicato dal Manuale svizzero delle
 derrate alimentari (MSDA).
-
-7
-
 8
+
 9
+10
 
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool
 et thermomètres utilisés en alcoométrie, Edition 1985. Il testo francese o inglese della
@@ -342,7 +339,8 @@ norma può essere ordinato contro pagamento presso l’Istituto federale di metr
 3003 Berna, consultato gratuitamente oppure scaricato sul seguente indirizzo
 www.oiml.org/publications/
 RS 680.11
-RS 817.022.110
+[RU 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391.
+RU 2013 4977 art. 104]. Vedi ora l’O del DFI del 29 nov. 2013 (RS 817.022.110).
 
 5
 
@@ -357,7 +355,7 @@ Requisiti specifici degli strumenti di misurazione elettronici
 1
 
 Norme
-Per gli strumenti di misurazione elettronici valgono le seguenti norme internazionali10:
+Per gli strumenti di misurazione elettronici valgono le seguenti norme internazionali11:
 – EN ISO 15212-1: 1999, Densimetro oscillante Parte 1: strumenti di
 laboratorio;
 – EN ISO 15121-2: 2002, Densimetro oscillante, Parte 2: strumenti di
@@ -377,15 +375,14 @@ Gli strumenti di misurazione elettronici possono essere utilizzati nei campi
 d’applicazione nei quali strumenti di misurazione non elettronici della classe
 di accuratezza IV possono essere utilizzati (all. 1 n. 3).
 
-10
+11
 
 6
 
-Le norme possono essere ottenute presso l’Associazione svizzera di normalizzazione
-(SNV), 8400 Winterthur, o consultate gratuitamente presso l’Istituto federale di
-metrologia, 3003 Berna.
+Il testo di tali norme può essere consultato o ottenuto presso l’Associazione svizzera di
+normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch o consultate gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 
-Ordinanza sulla determinazione del tenore alcolico
+O sulla determinazione del tenore alcolico
 
 941.210.2
 Allegato 3
@@ -436,60 +433,65 @@ Lo scarto massimo ammesso è dello 0,1 % vol o dello 0,1 % mass.
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 411
+Allegato 412
 (art. 13)
 
-Marchi di conformità e necessarie indicazioni supplementari
-per gli strumenti di misurazione elettronici
+Marchi di conformità e necessarie indicazioni supplementari per
+gli strumenti di misurazione elettronici
 1
-
-Marchi e iscrizioni
-
 1.1
 
+Marchi e iscrizioni
 Simbolo
 Gli strumenti di misurazione elettronici devono essere muniti:
 a. del seguente marchio di conformità e del numero d’identificazione:
 1. l’altezza del marchio rappresentato dal simbolo seguente non può
 essere inferiore a 5 mm:
 
+2.
+b.
+
+c.
+
+1.2
+
 CH
-2. numeri d’identificazione degli organismi di valutazione della conformità che hanno eseguito le operazioni di verifica;
-b. della seguente marcatura metrologica: lettera «M» e ultime due cifre
+
+numeri d’identificazione degli organismi di valutazione della conformità che hanno eseguito le operazioni di verifica;
+della seguente marcatura metrologica: lettera «M» e ultime due cifre
 dell’anno di apposizione della marcatura, iscritti in un rettangolo dove
 l’altezza del rettangolo corrisponde all’altezza della marcatura di conformità; la marcatura metrologica è posta immediatamente dopo la
 marcatura di conformità;
-c. delle seguenti iscrizioni:
+delle seguenti iscrizioni:
 1. nome del fabbricante,
 2. il numero del certificato di esame del tipo,
 3. se del caso, valori limite particolari di temperatura nella forma
 «… °C / … °C».
-1.2
 
 Dispositivo per l’apposizione del marchio di conformità
 Gli strumenti di misurazione devono essere muniti del marchio di conformità e delle iscrizioni. Il marchio di conformità e le iscrizioni devono essere
 apposti sullo strumento in modo che sia impossibile rimuoverli senza danneggiare lo stesso e devono essere chiaramente visibili quando lo strumento
-è installato nella sua regolare posizione di funzionamento. Il marchio di
-conformità e le iscrizioni devono essere apposti insieme sullo strumento ma
-in maniera distinta.
+è installato nella sua regolare posizione di funzionamento. Il marchio di conformità e le iscrizioni devono essere apposti insieme sullo strumento ma in
+maniera distinta.
 
-11
+1.3
+
+Utilizzazione di una targhetta di supporto
+Se si utilizza una targhetta di supporto, questa deve poter essere assicurata
+mediante sigillatura, a meno che la sua eventuale asportazione dallo stru-
+
+12
 
 8
 
 Aggiornato dal n. I 3 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di
 metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 
-Ordinanza sulla determinazione del tenore alcolico
-
-1.3
+O sulla determinazione del tenore alcolico
 
 941.210.2
 
-Utilizzazione di una targhetta di supporto
-Se si utilizza una targhetta di supporto, questa deve poter essere assicurata
-mediante sigillatura, a meno che la sua eventuale asportazione dallo strumento comporti il danneggiamento della medesima. Se la targhetta di supporto va assicurata mediante sigillatura, deve essere possibile apporvi un
-sigillo di garanzia.
+mento comporti il danneggiamento della medesima. Se la targhetta di supporto va assicurata mediante sigillatura, deve essere possibile apporvi un sigillo di garanzia.
 
 9
 
