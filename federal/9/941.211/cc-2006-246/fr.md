@@ -4,515 +4,228 @@ sr: "941.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/246"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les mesures de volume"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20160420/fr/xml/fedlex-data-admin-ch-eli-cc-2006-246-20160420-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance du DFJP
-sur les mesures de volume
-
 941.211
 
-du 19 mars 2006 (Etat le 1er janvier 2013)
+Ordonnance du DFJP<br>sur les mesures de volume
+
+du 19 mars 2006 (État le 20 avril 2016)
 
 Le Département fédéral de justice et police (DFJP),
-vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33
-de l’ordonnance du 15 février 2006 sur les instruments de mesure (ordonnance
-sur les instruments de mesure)1,2
+
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 <br>de l’ordonnance du 15 février 2006 sur les instruments de mesure (ordonnance <br>sur les instruments de mesure)[^1],[^2]
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 La présente ordonnance fixe:
-a.
 
-les exigences afférentes aux mesures de volume;
+- a. les exigences afférentes aux mesures de volume;
+- b. les procédures de mise sur le marché de ces instruments de mesure;
+- c. les procédures destinées à maintenir la stabilité de mesure de ces instruments de mesure.
 
-b.
-
-les procédures de mise sur le marché de ces instruments de mesure;
-
-c.
-
-les procédures destinées à maintenir la stabilité de mesure de ces instruments
-de mesure.
-
-Art. 2
-
-Champ d’application
+###### Art. 2 Champ d’application
 
 Sont soumis aux dispositions de la présente ordonnance:
-a.
 
-les mesures de capacité de service;
+- a. les mesures de capacité de service;
+- b. les fûts et les citernes;
+- c. les autres mesures de volume, pour autant qu’elles soient utilisées pour les transactions commerciales et pour la détermination officielle de faits matériels.
 
-b.
-
-les fûts et les citernes;
-
-c.
-
-les autres mesures de volume, pour autant qu’elles soient utilisées pour les
-transactions commerciales et pour la détermination officielle de faits matériels.
-
-Art. 3
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
 
-mesures de volume: les instruments de mesure destinés à la détermination de
-volumes;
+- a. *mesures de volume:* les instruments de mesure destinés à la détermination de volumes;
+- b. *mesures de capacité de service:* les mesures de volume destinées à la détermination du volume du débit de boissons en vrac;
+- c. *fûts et citernes:* les mesures de volume fermées, mobiles ou fixes, qui sont munies d’ouvertures pouvant être fermées et qui servent à la détermination du volume;
+- d. *chambre mesureuse:* la partie de la mesure de volume destinée au mesurage;
+- e. *capacité nominale:* le volume que doit avoir la chambre mesureuse selon l’inscription qui y figure.
 
-b.
-
-mesures de capacité de service: les mesures de volume destinées à la détermination du volume du débit de boissons en vrac;
-
-RO 2006 1525
-1
-RS 941.210
-2
-Nouvelle teneur selon le ch. I 6 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
-en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
-
-1
-
-941.211
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-c.
-
-fûts et citernes: les mesures de volume fermées, mobiles ou fixes, qui sont
-munies d’ouvertures pouvant être fermées et qui servent à la détermination
-du volume;
-
-d.
-
-chambre mesureuse: la partie de la mesure de volume destinée au mesurage;
-
-e.
-
-capacité nominale: le volume que doit avoir la chambre mesureuse selon
-l’inscription qui y figure.
-
-Art. 4
-
-Conditions de référence
+###### Art. 4 Conditions de référence
 
 Les conditions de référence sont les suivantes:
-a.
 
-température en général:
+- a. température en général: 20 °C;
+- b. température pour les combustibles et les carburants: 15 °C.
 
-20 °C;
+# Section 2 Mesures de capacité de service
 
-b.
+###### Art. 5 Exigences essentielles
 
-température pour les combustibles et les carburants:
+<sup>1</sup> Les mesures de capacité de service doivent répondre aux exigences essentielles fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 1 de la présente ordonnance.
 
-15 °C.
+<sup>2</sup> L’exigence prévoyant que les mesures de capacité de service doivent porter des informations concernant leur exactitude conformément à l’annexe 1, ch. 9.1, de l’ordonnance sur les instruments de mesure, n’est pas applicable.
 
-Section 2
+###### Art. 6 Procédures de mise sur le marché
 
-Mesures de capacité de service
+<sup>1</sup>
 
-Art. 5
+La conformité des mesures de capacité de service avec les exigences essentielles mentionnées à l’art. 5 peut être évaluée et certifiée au choix du fabricant selon l’une des procédures suivantes prévues à l’annexe 2 de l’ordonnance sur les instruments de mesure:
 
-Exigences essentielles
+- a.[^3] déclaration de conformité sur la base d’un contrôle interne de la fabrication et de contrôles supervisés de l’instrument à des intervalles aléatoires (module A2);
+- b. déclaration de conformité sur la base d’une vérification du produit (module F1);
+- c. déclaration de conformité sur la base d’une assurance de la qualité du procédé de fabrication (module D1);
+- d. déclaration de conformité sur la base d’une assurance de la qualité de l’inspection et de l’essai du produit fini (module E1);
+- e. examen de type (module B) complété par la déclaration de conformité au type sur la base d’une assurance de la qualité du procédé de fabrication (module D);
+- f. examen de type (module B) complété par la déclaration de conformité au type sur la base d’une assurance de la qualité de l’inspection et de l’essai du produit fini (module E);
+- g. déclaration de conformité sur la base d’une assurance complète de la qualité (module H).
 
-1 Les mesures de capacité de service doivent répondre aux exigences essentielles
+<sup>2</sup> Si la procédure choisie prévoit qu’une copie de la déclaration de conformité est suffisante pour des lots et des ensembles, la présente disposition s’applique aux mesures de capacité de service.
 
-fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 1 de
-la présente ordonnance.
-2 L’exigence prévoyant que les mesures de capacité de service doivent porter des
+# Section 3 Fûts et citernes
 
-informations concernant leur exactitude conformément à l’annexe 1, ch. 9.1, de
-l’ordonnance sur les instruments de mesure, n’est pas applicable.
-Art. 6
+###### Art. 7 Exigences essentielles
 
-Procédures de mise sur le marché
+Les fûts et les citernes doivent répondre aux exigences essentielles fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 2 de la présente ordonnance.
 
-1 La conformité des mesures de capacité de service avec les exigences essentielles
+###### Art. 8 Procédures de mise sur le marché
 
-mentionnées à l’art. 5 peut être évaluée et certifiée au choix du fabricant selon l’une
-des procédures suivantes prévues à l’annexe 2 de l’ordonnance sur les instruments
-de mesure:
+<sup>1</sup> Les fûts et les citernes bénéficient d’une approbation générale. Ils sont soumis à une vérification initiale selon l’annexe 5 de l’ordonnance sur les instruments de mesure.
 
-2
+<sup>2</sup> Les fûts en métal d’une capacité nominale inférieure ou égale à 100 dm<sup>3</sup> peuvent être mis sur le marché marqués avec la marque du fabricant au lieu d’être vérifiés. Par le marquage, le fabricant confirme que le fût répond aux exigences essentielles.
 
-a.
+<sup>3</sup> Le respect des prescriptions relatives aux fûts marqués est contrôlé par échantillonnage par l’autorité ou l’organisme compétent. Ce contrôle a lieu, selon les directives de l’Institut fédéral de métrologie (METAS)[^4], chez le fabricant, voire chez l’importateur.
 
-déclaration de conformité sur la base d’un contrôle interne de la fabrication
-et de l’essai du produit par un organisme d’évaluation de la conformité
-(module A1);
+###### Art. 9 Procédures de maintien de la stabilité de mesure
 
-b.
+<sup>1</sup> La durée de validité de la vérification ou du marquage des fûts et des citernes de la classe d’exactitude A est illimitée.
 
-déclaration de conformité sur la base d’une vérification du produit (module F1);
+<sup>2</sup> Les fûts et les citernes de la classe d’exactitude B sont soumis à la vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure, effectuée tous les quatre ans par un office cantonal de vérification.
 
-c.
+<sup>3</sup> La durée de validité de la vérification ou du marquage expire en cas de modification permanente de la chambre mesureuse ou après une réparation.
 
-déclaration de conformité sur la base d’une assurance de la qualité du procédé de fabrication (module D1);
+<sup>4</sup> Le volume ou la tare des fûts et des citernes mobiles peuvent être vérifiés.
 
-d.
+# Section 4 Autres mesures de volume
 
-déclaration de conformité sur la base d’une assurance de la qualité de
-l’inspection et de l’essai du produit fini (module E1);
-
-e.
-
-examen de type (module B) complété par la déclaration de conformité au
-type sur la base d’une assurance de la qualité du procédé de fabrication
-(module D);
-
-Mesures de volume
-
-941.211
-
-f.
-
-examen de type (module B) complété par la déclaration de conformité au
-type sur la base d’une assurance de la qualité de l’inspection et de l’essai du
-produit fini (module E);
-
-g.
-
-déclaration de conformité sur la base d’une assurance complète de la qualité
-(module H).
-
-2 Si la procédure choisie prévoit qu’une copie de la déclaration de conformité est
-
-suffisante pour des lots et des ensembles, la présente disposition s’applique aux
-mesures de capacité de service.
-
-Section 3
-
-Fûts et citernes
-
-Art. 7
-
-Exigences essentielles
-
-Les fûts et les citernes doivent répondre aux exigences essentielles fixées à
-l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 2 de la présente ordonnance.
-Art. 8
-
-Procédures de mise sur le marché
-
-1 Les fûts et les citernes bénéficient d’une approbation générale. Ils sont soumis à
-
-une vérification initiale selon l’annexe 5 de l’ordonnance sur les instruments de
-mesure.
-2 Les fûts en métal d’une capacité nominale inférieure ou égale à 100 dm3 peuvent
-
-être mis sur le marché marqués avec la marque du fabricant au lieu d’être vérifiés.
-Par le marquage, le fabricant confirme que le fût répond aux exigences essentielles.
-3 Le respect des prescriptions relatives aux fûts marqués est contrôlé par échantil-
-
-lonnage par l’autorité ou l’organisme compétent. Ce contrôle a lieu, selon les directives de l’Institut fédéral de métrologie (METAS)3, chez le fabricant, voire chez
-l’importateur.
-Art. 9
-
-Procédures de maintien de la stabilité de mesure
-
-1 La durée de validité de la vérification ou du marquage des fûts et des citernes de la
-
-classe d’exactitude A est illimitée.
-2 Les fûts et les citernes de la classe d’exactitude B sont soumis à la vérification
-
-ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure,
-effectuée tous les quatre ans par un office cantonal de vérification.
-3 La durée de validité de la vérification ou du marquage expire en cas de modifica-
-
-tion permanente de la chambre mesureuse ou après une réparation.
-4 Le volume ou la tare des fûts et des citernes mobiles peuvent être vérifiés.
-
-3
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-3
-
-941.211
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Section 4
-
-Autres mesures de volume
-
-Art. 10
-
-Exigences essentielles
+###### Art. 10 Exigences essentielles
 
 Les mesures de volume selon l’art. 2, let. c, doivent répondre aux exigences essentielles fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure.
-Art. 11
 
-Procédures de mise sur le marché
+###### Art. 11 Procédures de mise sur le marché
 
-Les mesures de volume selon l’art. 2, let. c, sont soumises à une vérification initiale
-selon l’annexe 5, ch. 2, de l’ordonnance sur les instruments de mesure. METAS fixe
-dans chaque cas particulier les exigences auxquelles les mesures de volume doivent
-répondre lors de la vérification.
-Art. 12
+Les mesures de volume selon l’art. 2, let. c, sont soumises à une vérification initiale selon l’annexe 5, ch. 2, de l’ordonnance sur les instruments de mesure. METAS fixe dans chaque cas particulier les exigences auxquelles les mesures de volume doivent répondre lors de la vérification.
 
-Procédures de maintien de la stabilité de mesure
+###### Art. 12 Procédures de maintien de la stabilité de mesure
 
-1 Pour les mesures de volume selon l’art. 2, let. c, faites en matières qui garantissent
+<sup>1</sup> Pour les mesures de volume selon l’art. 2, let. c, faites en matières qui garantissent une stabilité permanente de leur forme, la validité de la vérification est illimitée.
 
-une stabilité permanente de leur forme, la validité de la vérification est illimitée.
-2 Les mesures de volume selon l’art. 2, let. c, faites en matières déformables doivent
+<sup>2</sup> Les mesures de volume selon l’art. 2, let. c, faites en matières déformables doivent subir une vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure, effectuée tous les quatre ans par un office cantonal de vérification.
 
-subir une vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les
-instruments de mesure, effectuée tous les quatre ans par un office cantonal de vérification.
+# Section 5 Dispositions finales
 
-Section 5
+###### Art. 13 Abrogation du droit en vigueur
 
-Dispositions finales
+L’ordonnance du DFJP du 2 novembre 1999 sur les mesures de volume[^5] est abrogée.
 
-Art. 13
+###### Art. 14 Dispositions transitoires
 
-Abrogation du droit en vigueur
+<sup>1</sup> Les mesures de volume mises sur le marché et vérifiées avant l’entrée en vigueur de la présente ordonnance peuvent continuer de subir une vérification ultérieure. Lors de la vérification ultérieure, les mesures de volume doivent respecter les erreurs maximales tolérées conformément aux dispositions antérieures.
 
-L’ordonnance du DFJP du 2 novembre 1999 sur les mesures de volume4 est abrogée.
-Art. 14
+<sup>2</sup> Les mesures de volume conformes au droit antérieur peuvent être mises sur le marché et vérifiées initialement selon l’annexe 5, ch. 2, de l’ordonnance sur les instruments de mesure pendant dix ans à partir de l’entrée en vigueur de la présente ordonnance. Après l’échéance de ces dix ans, elles pourront encore être vérifiées ultérieurement.
 
-Dispositions transitoires
+<sup>3</sup> Les mesures de volume conformes au droit antérieur pour lesquelles le marquage au lieu de la vérification initiale était permis, peuvent être mises sur les marché marquées, pendant dix ans à partir de l’entrée en vigueur de la présente ordonnance.
 
-1 Les mesures de volume mises sur le marché et vérifiés avant l’entrée en vigueur de
-
-la présente ordonnance peuvent continuer de subir une vérification ultérieure. Lors
-de la vérification ultérieure, les mesures de volume doivent respecter les erreurs
-maximales tolérées conformément aux dispositions antérieures.
-2 Les mesures de volume conformes au droit antérieur peuvent être mises sur le
-
-marché et vérifiées initialement selon l’annexe 5, ch. 2, de l’ordonnance sur les
-instruments de mesure pendant dix ans à partir de l’entrée en vigueur de la présente
-ordonnance. Après l’échéance de ces dix ans, ils pourront encore être vérifiées
-ultérieurement.
-3 Les mesures de volume conformes au droit antérieur pour lesquelles le marquage
-
-au lieu de la vérification initiale était permis, peuvent être mises sur les marché
-marquées, pendant dix ans à partir de l’entrée en vigueur de la présente ordonnance.
-4
-
-4
-
-[RO 1999 3048]
-
-Mesures de volume
-
-Art. 15
-
-941.211
-
-Entrée en vigueur
+###### Art. 15 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 30 octobre 2006.
 
-5
-
-941.211
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 Annexe 1
+
 (art. 5)
 
-Exigences spécifiques afférentes aux mesures de capacité
-de service
-A
+# Exigences spécifiques afférentes aux mesures de capacité de service
 
-Définitions
+## A Définitions
 
 Mesure à trait
-Mesure de capacité de service marquée d’un trait (repère de remplissage) indiquant
-la capacité nominale Vn.
+
+Mesure de capacité de service marquée d’un trait (repère de remplissage) indiquant la capacité nominale V<sub>n</sub>.
+
 Mesure à ras bord
-Mesure de capacité de service pour laquelle le volume intérieur est égal à la capacité
-nominale.
+
+Mesure de capacité de service pour laquelle le volume intérieur est égal à la capacité nominale.
+
 Mesure de transfert
+
 Mesure de capacité de service servant à verser le liquide avant sa consommation.
+
 Capacité
-Volume intérieur pour les mesures à ras bord et volume intérieur jusqu’au repère de
-remplissage pour les mesures à trait.
 
-B
+Volume intérieur pour les mesures à ras bord et volume intérieur jusqu’au repère de remplissage pour les mesures à trait.
 
-Exigences métrologiques
+## B Exigences métrologiques
 
-1
+### 1 Conditions de référence
 
-Conditions de référence
+- 1.1 La température de référence pour le mesurage de la capacité nominale est de 20 °C.
+- 1.2 Pour que l’indication soit correcte, la mesure doit être posée sur une surface de niveau.
 
-1.1
+### 2 Erreurs maximales tolérées (EMT)
 
-La température de référence pour le mesurage de la capacité nominale est de
-20 °C.
-
-1.2
-
-Pour que l’indication soit correcte, la mesure doit être posée sur une surface
-de niveau.
-
-6
-
-941.211
-
-Mesures de volume
-
-2
-
-Erreurs maximales tolérées (EMT)
 Tableau 1
-mesure à trait
 
-mesure à ras bord*
+|  | mesure à trait | mesure à ras bord* |
+|---|---|---|
+| mesures de transfert |  |  |
+| V<sub>n</sub> < 100 ml | ± 2 ml | 0<br>+ 4 ml |
+| V<sub>n</sub> ≥ 100 ml | ± 3 % | 0<br>+ 6 % |
+| mesures à boire |  |  |
+| V<sub>n</sub> < 200 ml | ± 5 % | 0<br>+ 10 % |
+| V<sub>n</sub> ≥ 200 ml | ± (5 ml + 2,5 % de V<sub>n</sub>) | 0<br>+ 10 ml + 5 % |
+| * La capacité des mesures à ras bord ne peut pas être inférieure à leur capacité nominale. |  |  |
 
-mesures de transfert
-Vn < 100 ml
+### 3 Matériaux
 
- 2 ml
+- Les mesures de capacité de service doivent être constituées d’un matériau suffisamment rigide et de dimensions stables pour que la capacité reste dans les limites des EMT.
 
-Vn ≥ 100 ml
+### 4 Forme
 
-3%
+- 4.1 Les mesures de transfert doivent être conçues de telle manière qu’un changement du contenu égal à l’EMT conduise à un changement de niveau d’au moins 2 mm au bord ou au repère de remplissage.
+- 4.2 Les mesures de transfert doivent être conçues de manière à ne pas empêcher l’écoulement de la totalité du liquide mesuré.
 
-0
-+ 4 ml
-0
-+6%
+### 5 Marquage
 
-mesures à boire
-Vn < 200 ml
-
-5%
-
-Vn ≥ 200 ml
-
- (5 ml + 2,5 % de Vn)
-
-*
-
-3
-
-0
-+ 10 %
-0
-+ 10 ml + 5 %
-
-La capacité des mesures à ras bord ne peut pas être inférieure à leur capacité
-nominale.
-
-Matériaux
-Les mesures de capacité de service doivent être constituées d’un matériau
-suffisamment rigide et de dimensions stables pour que la capacité reste dans
-les limites des EMT.
-
-4
-
-Forme
-
-4.1
-
-Les mesures de transfert doivent être conçues de telle manière qu’un changement du contenu égal à l’EMT conduise à un changement de niveau d’au
-moins 2 mm au bord ou au repère de remplissage.
-
-4.2
-
-Les mesures de transfert doivent être conçues de manière à ne pas empêcher
-l’écoulement de la totalité du liquide mesuré.
-
-5
-
-Marquage
-
-5.1
-
-La capacité nominale déclarée doit être marquée de façon claire et indélébile
-sur la mesure de capacité de service.
-
-5.2
-
-Les mesures de capacité de service peuvent aussi porter jusqu’à trois marques de capacité clairement reconnaissables, aucune d’elles devant être confondue avec une autre.
-
-5.3
-
-Tous les repères de remplissage doivent être suffisamment clairs et durables
-pour garantir que les EMT ne sont pas dépassées pendant l’utilisation.
-
-7
-
-941.211
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+- 5.1 La capacité nominale déclarée doit être marquée de façon claire et indélébile sur la mesure de capacité de service.
+- 5.2 Les mesures de capacité de service peuvent aussi porter jusqu’à trois marques de capacité clairement reconnaissables, aucune d’elles devant être confondue avec une autre.
+- 5.3 Tous les repères de remplissage doivent être suffisamment clairs et durables pour garantir que les EMT ne sont pas dépassées pendant l’utilisation.
 
 Annexe 2
+
 (art. 7)
 
-Exigences spécifiques afférentes aux fûts et aux citernes
-1
+# Exigences spécifiques afférentes aux fûts et aux citernes
 
-Erreurs maximales tolérées (EMT)
+## 1 Erreurs maximales tolérées (EMT)
 
-1.1
+- Les EMT pour les fûts et les citernes sont les suivantes:
+- 1.1 Classe d’exactitude A:
+- ± 0,5 % de la capacité nominale, mais pas moins de 0,10 L pour les fûts et les citernes en métal.
+- 1.2 Classe d’exactitude B:
+- ± 1,0 % de la capacité nominale, mais pas moins de 0,15 L pour les fûts et les citernes constitués de matériaux autres que le métal.
 
-Classe d’exactitude A:
+## 2 Matières et forme
 
-Les EMT pour les fûts et les citernes sont les suivantes:
- 0,5 % de la capacité nominale, mais pas moins de 0,10 L pour les fûts et
-les citernes en métal.
-1.2
+- 2.1 La chambre mesureuse doit être fabriquée en matière adéquate pour l’utilisation prévue, avoir une forme stable et être suffisamment étanche.
+- 2.2 Elle doit pouvoir être remplie durant l’utilisation de la mesure de volume sans qu’aucune poche d’air ne puisse se former.
+- 2.3 La forme et la matière des fûts destinés à être utilisés sous pression doivent garantir qu’une surpression de 5 bars n’entraînera pas de déformation permanente.
 
-Classe d’exactitude B:
- 1,0 % de la capacité nominale, mais pas moins de 0,15 L pour les fûts et
-les citernes constitués de matériaux autres que le métal.
+## 3 Symboles et inscriptions
 
-2
+- 3.1 Les fûts et les citernes doivent porter comme inscriptions la classe d’exactitude, la capacité nominale ainsi que le nom ou le symbole de l’unité correspondante.
+- 3.2 Les indications de volume doivent être faites en m<sup>3</sup>, en L ou en multiples ou sous-multiples de ces unités.
+- 3.3 Les symboles et les inscriptions doivent être apposés de manière indélébile et lisible, et être placés de manière à être bien visible lors de l’utilisation.
 
-Matières et forme
-
-2.1
-
-La chambre mesureuse doit être fabriquée en matière adéquate pour l’utilisation prévue, avoir une forme stable et être suffisamment étanche.
-
-2.2
-
-Elle doit pouvoir être remplie durant l’utilisation de la mesure de volume
-sans qu’aucune poche d’air ne puisse se former.
-
-2.3
-
-La forme et la matière des fûts destinés à être utilisés sous pression doivent
-garantir qu’une surpression de 5 bars n’entraînera pas de déformation permanente.
-
-3
-
-Symboles et inscriptions
-
-3.1
-
-Les fûts et les citernes doivent porter comme inscriptions la classe d’exactitude, la capacité nominale ainsi que le nom ou le symbole de l’unité correspondante.
-
-3.2
-
-Les indications de volume doivent être faites en m3, en L ou en multiples ou
-sous-multiples de ces unités.
-
-3.3
-
-Les symboles et les inscriptions doivent être apposés de manière indélébile
-et lisible, et être placés de manière à être bien visible lors de l’utilisation.
-
-8
+[^1]: RS 941.210
+[^2]: Nouvelle teneur selon le ch. I 6 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFJP du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 245).
+[^4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: [RO 1999 3048]
