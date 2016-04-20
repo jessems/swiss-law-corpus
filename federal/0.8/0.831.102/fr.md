@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convention n<sup>o</sup> 102 du 28 juin 1952 concernant la norme minimum de la sécurité sociale (avec annexe)"
 lang: "fr"
-version: "2013-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20130418/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20130418-fr-pdf-a.pdf"
+version: "2016-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20160421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20160421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 23 juin 19771
 Instrument de ratification déposé par la Suisse le 18 octobre 1977
 Entrée en vigueur pour la Suisse le 18 octobre 1978
 
-(Etat le 18 avril 2013)
+(Etat le 21 avril 2016)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -64,14 +64,14 @@ prescrit;
 
 RO 1978 1626; FF 1976 III 1345
 1
-Art. 1 al. 2 de l’AF du 23 juin 1977 ( RO 1978 1491).
+Art. 1 al. 2 de l’AF du 23 juin 1977 (RO 1978 1491).
 
 1
 
 0.831.102
 f)
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 le terme «stage» désigne soit une période de cotisation, soit une période
 d’emploi, soit une période de résidence, soit une combinaison quelconque de
@@ -124,7 +124,7 @@ déjà été spécifiées dans sa ratification, ou plusieurs d’entre elles.
 
 RS 0.820.1
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -141,8 +141,7 @@ protection résultant d’assurances qui, en vertu de la législation nationale,
 obligatoires pour les personnes protégées, lorsque ces assurances:
 a)
 
-sont contrôlées par les autorités publiques ou administrées en commun,
-conformément à des normes prescrites, par les employeurs et les travailleurs;
+sont contrôlées par les autorités publiques ou administrées en commun, conformément à des normes prescrites, par les employeurs et les travailleurs;
 
 b)
 
@@ -172,7 +171,7 @@ Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art. 1 al. 2).
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 9
 Les personnes protégées doivent comprendre:
@@ -227,7 +226,7 @@ doivent être établies de telle sorte qu’elles n’entraînent pas une charge
 
 4
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -269,7 +268,7 @@ Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art. 1 al. 2).
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 15
 Les personnes protégées doivent comprendre:
@@ -322,7 +321,7 @@ b)
 soit à 13 semaines par cas de maladie, avec la possibilité de ne pas servir la
 prestation pour les trois premiers jours de suspension du gain.
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -371,7 +370,7 @@ Cette partie n’est pas appliquée par la Suisse (RO 1978 1491 art. 1 al. 2).
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 24
 1. La prestation mentionnée à l’art. 22 doit être accordée pendant toute la durée de
@@ -415,7 +414,7 @@ et les prestations non contributives lorsque le gain du bénéficiaire, ou ses a
 
 8
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -486,7 +485,7 @@ par. 1 du présent article.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 3. Les dispositions du par. 1 du présent article seront considérées comme satisfaites
 lorsqu’une prestation calculée conformément à la Partie XI, mais selon un pourcentage inférieur de 10 unités à celui qui est indiqué dans le tableau annexé à ladite Partie pour le bénéficiaire-type, est au moins garantie à toute personne protégée qui a
@@ -531,7 +530,7 @@ b)
 incapacité de travail résultant d’un état morbide et entraînant la suspension
 du gain telle qu’elle est définie par la législation nationale;
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -602,7 +601,7 @@ ou d’un dentiste.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 3. Lorsqu’une déclaration a été faite en application de l’art. 3, les soins médicaux
 doivent comprendre au moins:
@@ -654,7 +653,7 @@ b)
 
 soit lorsque la garantie d’un emploi judicieux sera fournie aux autorités compétentes.
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -701,7 +700,7 @@ salariés travaillant dans des entreprises industrielles qui emploient
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 42
 Les prestations doivent comprendre:
@@ -751,7 +750,7 @@ L’éventualité couverte sera la grossesse, l’accouchement et leurs suites, 
 
 Cette partie n’est pas appliquée par la Suisse (RO 1978 1471 art. 1 al. 2).
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -807,7 +806,7 @@ soit conforme aux dispositions susdites.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 51
 Les prestations mentionnées aux art. 49 et 50 doivent, dans l’éventualité couverte,
@@ -856,7 +855,7 @@ soit, lorsqu’une déclaration a été faite en application de l’art. 3, des 
 salariés travaillant dans des entreprises industrielles qui emploient
 20 personnes au moins.
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -913,7 +912,7 @@ par. 2 du présent article.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 58
 Les prestations mentionnées aux art. 56 et 57 doivent être accordées pendant toute la
@@ -960,7 +959,7 @@ de salariés formant au total 50 % au moins de l’ensemble des salariés
 travaillant dans des entreprises industrielles qui emploient 20 personnes au
 moins.
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -1022,7 +1021,7 @@ par. 2 du présent article.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 5. Pour qu’une veuve sans enfant présumée incapable de subvenir à ses propres
 besoins, ait droit à une prestation de survivant, une durée minimum du mariage peut
@@ -1071,7 +1070,7 @@ soit une personne dont le gain est égal ou supérieur aux gains de 75 % de
 toutes les personnes protégées, ces gains étant déterminés sur une base
 annuelle ou sur la base d’une période plus courte, selon ce qui sera prescrit;
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 d)
 
@@ -1127,7 +1126,7 @@ suivant.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 5. Le manœuvre-type pour l’application de l’al. b) du paragraphe précédent sera
 choisi dans la classe occupant le plus grand nombre de personnes du sexe masculin
@@ -1180,7 +1179,7 @@ appliquant les dispositions de l’art. 66 et les dispositions de:
 
 0.831.102
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 i)
 ii)
@@ -1262,7 +1261,7 @@ l’existence d’un accord bilatéral ou multilatéral prévoyant une réciproc
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Partie XIII
 Dispositions communes
@@ -1333,7 +1332,7 @@ médicaux est confiée à un département gouvernemental responsable devant un p
 
 24
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -1371,7 +1370,7 @@ employeurs et des autorités publiques.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Partie XIV
 Dispositions diverses
@@ -1421,7 +1420,7 @@ v) le par. 2 de l’art. 71 quant à la proportion des ressources qui proviennen
 
 RS 0.820.1
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -1465,7 +1464,7 @@ La Suisse n’est pas partie à cette convention.
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 80
 1. Les déclarations qui seront communiquées au Directeur général du Bureau international du Travail, conformément au par. 2 de l’art. 35 de la Constitution de
@@ -1514,7 +1513,7 @@ d’invoquer une modification indiquée dans une déclaration antérieure.
 RS 0.820.1
 RS 0.820.1
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 
@@ -1558,7 +1557,7 @@ RS 0.120
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 86
 1. Au cas où la Conférence adopterait une nouvelle convention portant revision
@@ -1585,7 +1584,7 @@ foi.
 
 30
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
 0.831.102
 Annexe
@@ -1603,7 +1602,6 @@ Agriculture et élevage
 Sylviculture et exploitation forestière
 Chasse, piégeage et repeuplement en gibier
 Pêche
-Branche 1. Industries extractives:
 
 11.
 12.
@@ -1616,8 +1614,10 @@ Extraction des minerais
 Pétrole brut et gaz naturel
 Extraction de la pierre à bâtir, de l’argile et du sable
 Extraction de minerais non métallifères, non classés ailleurs
-Branches 2 – 3. Industries manufacturières:
 
+Branche 1. Industries extractives:
+
+Branches 2 – 3. Industries manufacturières:
 20.
 21.
 22.
@@ -1662,18 +1662,19 @@ Construction de machines (à l’exclusion des machines électriques)
 Construction de machines, appareils et fournitures électriques
 Construction de matériel de transport
 Industries manufacturières diverses
-Branche 4. Construction:
 
-40.
-
-Construction
 31
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
+Branche 4. Construction:
+40.
+
+Construction
 Branche 5. Electricité, gaz, eau et services sanitaires:
+
 51.
 52.
 
@@ -1722,9 +1723,9 @@ Branche 9. Activités mal désignées:
 
 0.831.102
 
-Norme minimum de la sécurité sociale
+Norme minimum de la sécurité sociale. Conv. no 102
 
-Champ d’application le 18 avril 201313
+Champ d’application le 21 avril 201613
 Etats parties
 
 Ratification
@@ -1755,6 +1756,7 @@ Islande
 Israël
 Italie
 Japon
+Jordanie
 Libye
 Luxembourg
 Macédoine
@@ -1768,8 +1770,6 @@ Pérou
 Pologne
 Portugal
 République tchèque
-Royaume-Uni
-Ile de Man
 
 18 janvier
 21 février
@@ -1795,6 +1795,7 @@ Ile de Man
 16 décembre
 8 juin
 2 février
+12 février
 19 juin
 31 août
 17 novembre
@@ -1808,8 +1809,6 @@ Ile de Man
 3 décembre
 17 mars
 1er janvier
-27 avril
-22 septembre
 
 13
 
@@ -1839,6 +1838,7 @@ Entrée en vigueur
 1955
 1956
 1976
+2014
 1975
 1964
 1991 S
@@ -1852,8 +1852,6 @@ Entrée en vigueur
 2003
 1994
 1993 S
-1954
-1960
 
 18 janvier
 21 février
@@ -1879,6 +1877,7 @@ Entrée en vigueur
 16 décembre
 8 juin
 2 février
+12 février
 19 juin
 31 août
 17 novembre
@@ -1892,8 +1891,6 @@ Entrée en vigueur
 3 décembre
 17 mars
 1er janvier
-27 avril
-22 septembre
 
 2007
 1959
@@ -1919,6 +1916,7 @@ Entrée en vigueur
 1956
 1957
 1977
+2015
 1976
 1965
 1991
@@ -1932,10 +1930,9 @@ Entrée en vigueur
 2004
 1995
 1993
-1955
-1960
 
-RO 1978 1657, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241, 2013 1299.
+RO 1978 1626, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241, 2013 1299,
+2016 1279.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1943,7 +1940,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.831.102
 
-Assurance-vieillesse et survivants
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Etats parties
 
@@ -1951,72 +1948,96 @@ Ratification
 Déclaration de
 succession (S)
 
+Royaume-Uni
+Ile de Man
 Roumanie
+Saint-Vincent-et-les Grenadines
 Sénégal
 Serbie
 Slovaquie
 Slovénie
 Suède
 Suisse*
+Tchad
+Togo
 Turquie
 Uruguay
 Venezuela
 
+27 avril
+22 septembre
 15 octobre
+25 novembre
 22 octobre
 24 novembre
 1er janvier
 29 mai
 12 août
 18 octobre
+4 juin
+7 juin
 29 janvier
 14 octobre
 5 novembre
 
-*
-
 Entrée en vigueur
 
+1954
+1960
 2009
+2015
 1962
 2000 S
 1993 S
 1992 S
 1953
 1977
+2015
+2013
 1975
 2010
 1982
 
+27 avril
+22 septembre
 15 octobre
+25 novembre
 22 octobre
 20 décembre
 1er janvier
 29 mai
 27 avril
 18 octobre
+4 juin
+7 juin
 29 janvier
 14 octobre
 5 novembre
 
+1955
+1960
 2010
+2016
 1963
 1955
 1993
 1992
 1955
 1978
+2016
+2014
 1976
 2011
 1983
 
-Réserves et déclarations, voir ci-après.
+*Réserves et déclarations, voir ci-après.
 
 Réserves et déclarations
 Bolivie
 En vertu de l’art. 3, par. 1, de la convention, le gouvernement se réserve le bénéfice
 des dérogations temporaires figurant dans les art. 9 d), 12 (2), 15 d), 18 (2), 27 d),
 33 b), 34 (3), 41 d), 48 c), 55 d) et 61 d).
+
 Suisse14
 En application de l’art. 2 b) de la convention, la Suisse a accepté les obligations des
 parties V, VI, VII, IX et X.

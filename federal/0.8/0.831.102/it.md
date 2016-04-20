@@ -4,8 +4,8 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.)"
 lang: "it"
-version: "2013-04-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20130418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20130418-it-pdf-a.pdf"
+version: "2016-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20160421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20160421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,19 +20,20 @@ Approvata dall’Assemblea federale il 23 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977
 Entrata in vigore per la Svizzera il 18 ottobre 1978
 
-(Stato 18 aprile 2013)
+(Stato 21 aprile 2016)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
-del Lavoro e ivi adunatasi il 4 giugno 1952, nella sua trentacinquesima sessione,
+del Lavoro e ivi adunatasi il 4 giugno 1952, nella sua trentacinquesima sessione;
 Dopo aver deciso di adottare diverse proposte inerenti alle norme minime della
 sicurezza sociale, oggetto compreso nel quinto punto dell’ordine del giorno della
-sessione,
-Dopo aver deciso che dette proposte dovranno assumere la forma di una convenzione internazionale,
-adotta, questo ventottesimo giorno di giugno millenovecentocinquantadue la convenzione seguente, denominata convenzione concernente la sicurezza sociale (norme
-minime), 1952:
+sessione;
+Dopo aver deciso che dette proposte dovranno assumere la forma di una convenzione internazionale;
+adotta, questo ventottesimo giorno di giugno millenovecentocinquantadue la
+convenzione seguente, denominata convenzione concernente la sicurezza sociale
+(norme minime), 1952:
 
-Parte I
+Parte I:
 Disposizioni generali
 Art. 1
 1. Secondo la presente convenzione:
@@ -55,25 +56,23 @@ d)
 il termine «vedova» designa una donna che era a carico del coniuge al
 momento della morte di costui;
 
+e)
+
+il termine «figlio» designa un fanciullo al di sotto dell’età in cui è prosciolto
+dall’obbligo scolastico oppure un fanciullo d’età inferiore ai 15 anni, secondo quanto è prescritto;
+
 RU 1978 1626; FF 1976 III 1313
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 2 del DF del 23 giu. 1977 (RU 1978 1491).
 
 1
 
 0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
-
-e)
-
-il termine «figlio» designa un fanciullo al di sotto dell’età in cui è prosciolto
-dall’obbligo scolastico oppure un fanciullo d’età inferiore ai 15 anni, secondo quanto è prescritto;
-
 f)
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 il termine «stage» designa sia un periodo di contribuzione, sia un periodo di
 impiego, sia un periodo di residenza, sia una combinazione qualsiasi di questi periodi, secondo quanto è prescritto.
@@ -121,7 +120,7 @@ sia che rinuncia ad avvalersi della deroga a contare da una data determinata.
 
 RS 0.820.1
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -155,7 +154,7 @@ c)
 soddisfano, congiuntamente con altre forme di protezione, se necessario, le
 pertinenti disposizioni convenzionali.
 
-Parte II
+Parte II:
 Cure mediche4
 Art. 7
 Qualsiasi Membro, per il quale è in vigore la presente parte della convenzione, deve
@@ -171,7 +170,7 @@ Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Art. 9
 La cerchia delle persone protette comprende:
@@ -226,7 +225,7 @@ altri enti riconosciuti dalle autorità pubbliche.
 
 4
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -244,7 +243,7 @@ malattie previste nella legislazione nazionale, per le quali sia riconosciuta la
 2. Se è stata fatta una dichiarazione in applicazione dell’articolo 3, la durata delle
 prestazioni può essere limitata a 13 settimane per caso.
 
-Parte III
+Parte III:
 Indennità di malattia5
 Art. 13
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -278,7 +277,7 @@ Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 0.831.102
 d)
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
 cento dell’insieme dei salariati operanti in aziende industriali che occupano
@@ -309,7 +308,7 @@ b)
 
 sia a 13 settimane per caso di malattia, con la possibilità di omettere la prestazione per i primi tre giorni di sospensione del guadagno.
 
-Parte IV
+Parte IV:
 Prestazioni di disoccupazione6
 Art. 19
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -322,7 +321,7 @@ conformemente agli articoli seguenti di detta parte.
 
 Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -377,7 +376,7 @@ comprende almeno 13 settimane nel corso di un periodo di 12 mesi.
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 3. La prestazione può essere omessa durante un periodo di attesa stabilito ai sette
 primi giorni, in ogni caso di sospensione del guadagno, contando i giorni di
@@ -386,7 +385,7 @@ prescritta, come facenti parte del medesimo caso di sospensione del guadagno.
 4. Ove trattisi di stagionali, la durata della prestazione e il periodo di attesa possono
 essere adeguati alle condizioni di impiego.
 
-Parte V
+Parte V:
 Prestazioni di vecchiaia
 Art. 25
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione deve
@@ -423,7 +422,7 @@ sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, cate
 cento dell’insieme dei salariati, operanti in aziende industriali che occupano
 almeno 20 persone.
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -482,7 +481,7 @@ una persona protetta, la quale, meramente per l’età avanzata, raggiunta nel m
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 in cui le disposizioni che permettono l’applicazione della presente parte della convenzione sono entrate in vigore, non ha potuto soddisfare le condizioni prescritte
 conformemente al paragrafo 2 del presente articolo, a meno che una prestazione
@@ -492,7 +491,7 @@ Art. 30
 Le prestazioni indicate negli articoli 28 e 29 sono concesse per tutta la durata
 dell’evento.
 
-Parte VI
+Parte VI:
 Prestazioni in caso di infortuni sul lavoro e di malattie professionali
 Art. 31
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -531,7 +530,7 @@ sia categorie prescritte di salariati, costituenti complessivamente almeno il
 di morte del sostegno di famiglia, parimente le mogli e i figli dei salariati di
 queste categorie;
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 b)
 
@@ -604,7 +603,7 @@ mediche cooperano, ove occorra, con i servizi generali di rieducazione professio
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2. La legislazione nazionale può autorizzare detti dipartimenti o dette istituzioni ad
 adottare provvedimenti intesi alla riqualificazione professionale delle persone di
@@ -637,7 +636,7 @@ Le prestazioni di cui agli articoli 34 e 36 devono essere accordate per tutta la
 dell’evento; nondimeno, per quanto concerne l’incapacità al lavoro, la prestazione
 può essere omessa per i primi tre giorni in ogni caso di sospensione del guadagno.
 
-Parte VII
+Parte VII:
 Assegni familiari
 Art. 39
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -646,7 +645,7 @@ agli articoli seguenti di detta Parte.
 
 12
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -709,13 +708,13 @@ sia l’1,5 per cento del salario suddetto, moltiplicato per il numero complessi
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Art. 45
 Le prestazioni, se consistono in un pagamento periodico, sono concesse per tutta la
 durata dell’evento.
 
-Parte VIII
+Parte VIII:
 Prestazioni di maternità7
 Art. 46
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -756,7 +755,7 @@ presente articolo.
 
 Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -794,7 +793,7 @@ dell’evento coperto; nondimeno, i pagamenti periodici possono essere limitati 
 un periodo più lungo di astensione dal lavoro, nel cui caso i pagamenti non possono
 essere limitati a un periodo di durata inferiore.
 
-Parte IX
+Parte IX:
 Prestazioni di invalidità
 Art. 53
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -804,7 +803,7 @@ garantire alle persone protette la concessione di prestazioni di invalidità, co
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Art. 54
 L’evento coperto consiste nell’inabilità a esercitare, ad un grado prescritto, un’attività professionale, sempreché sia probabile che detta inabilità sarà permanente o
@@ -862,7 +861,7 @@ a)
 a una persona protetta che abbia compiuto, prima dell’evento, secondo le
 norme prescritte, uno «stage» di cinque anni di contribuzione o di impiego;
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 b)
 
@@ -885,7 +884,7 @@ Art. 58
 Le prestazioni di cui agli articoli 56 e 57 devono essere concesse per tutta la durata
 dell’evento o fino alla loro sostituzione mediante una prestazione di vecchiaia.
 
-Parte X
+Parte X:
 Prestazioni ai superstiti
 Art. 59
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
@@ -904,7 +903,7 @@ le prestazioni contributive, qualora il guadagno del beneficiario ecceda un ammo
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Art. 61
 La cerchia delle persone protette comprende:
@@ -965,7 +964,7 @@ a)
 a una persona protetta il cui sostegno di famiglia ha compiuto, secondo le
 norme prescritte, uno «stage» di cinque anni di contribuzione o di impiego;
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 b)
 
@@ -994,7 +993,7 @@ Art. 64
 Le prestazioni di cui agli articoli 62 e 63 sono concesse per tutta la durata
 dell’evento.
 
-Parte XI
+Parte XI:
 Calcolo dei pagamenti periodici
 Art. 65
 1. Per ogni pagamento periodico cui si applica il presente articolo, l’ammontare
@@ -1014,7 +1013,7 @@ stabilito in modo che le disposizioni del paragrafo 1 del presente articolo sian
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 soddisfatte, qualora il guadagno precedente del beneficiario o del suo sostegno di
 famiglia sia inferiore o uguale al salario di un operaio qualificato di sesso maschile.
@@ -1065,7 +1064,7 @@ guadagni, risultanti da oscillazioni sensibili del costo della vita.
 
 20
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 0.831.102
 
@@ -1118,10 +1117,13 @@ guadagni, risultanti da oscillazioni sensibili del costo della vita.
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Art. 67
 Per ogni pagamento periodico cui si applica il presente articolo:
+
+22
+
 a)
 
 l’ammontare della prestazione deve essere stabilito secondo una scala prescritta, o secondo una scala stabilita dalle autorità pubbliche competenti,
@@ -1151,8 +1153,12 @@ i) dell’alinea b) dell’articolo 15 per la parte III;
 ii) dell’alinea b) dell’articolo 27 per la parte V;
 iii) dell’alinea b) dell’articolo 55 per la parte IX;
 iv) dell’alinea b) dell’articolo 61 per la parte X.
-Tabella (allegata alla parte XI)
 
+0.831.102
+
+Norme minime della sicurezza sociale. Conv. n. 102
+
+Tabella (allegata alla parte XI)
 Pagamenti periodici ai beneficiari-tipo
 Parte
 
@@ -1208,13 +1214,7 @@ VIII
 IX
 X
 
-22
-
-Norme minime della sicurezza sociale. Conv.
-
-0.831.102
-
-Parte XII
+Parte XII:
 Parità di trattamento dei residenti non cittadini
 Art. 68
 1. I residenti che non sono cittadini dello Stato di residenza devono avere gli stessi
@@ -1227,7 +1227,7 @@ gli obblighi risultanti dalla parte corrispondente della convenzione, devono ave
 riguardo a detta parte, gli stessi diritti dei cittadini del Membro interessato. Nondimeno, l’applicazione del presente paragrafo può essere subordinata all’esistenza di
 un accordo bilaterale o multilaterale di reciprocità.
 
-Parte XIII
+Parte XIII:
 Disposizioni comuni
 Art. 69
 Una prestazione cui avesse avuto diritto una persona protetta in applicazione di una
@@ -1236,6 +1236,12 @@ misura che può essere prescritta:
 a)
 
 fintanto che l’interessato non si trovi sul territorio del Membro;
+
+23
+
+0.831.102
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 b)
 
@@ -1263,12 +1269,6 @@ dall’interessato;
 f)
 
 qualora l’evento sia stato provocato intenzionalmente dall’interessato;
-
-23
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
 
 g)
 
@@ -1304,6 +1304,12 @@ di appello può anche essere negato.
 Art. 71
 1. Il costo delle prestazioni concesse in applicazione della presente convenzione e le
 spese amministrative di queste prestazioni devono essere finanziate collettivamente
+24
+
+Norme minime della sicurezza sociale. Conv. n. 102
+
+0.831.102
+
 mediante contribuzioni o imposte, oppure mediante i due sistemi congiunti, in modo
 da evitare che le persone di debole risorse abbiano a sopportare oneri gravosi e da
 tener conto della situazione economica del Membro e di quella delle categorie di
@@ -1317,12 +1323,6 @@ sul lavoro e di malattie professionali, se quest’ultime competono a un settore
 servizio delle prestazioni concesse in applicazione della presente convenzione e
 prendere ogni necessario provvedimento per conseguire questo scopo; esso deve, se
 del caso, assicurarsi che siano svolti periodicamente, in ogni caso prima di qualsiasi
-24
-
-Norme minime della sicurezza sociale. Conv.
-
-0.831.102
-
 modificazione delle prestazioni, del saggio di contribuzione o delle imposte destinate alla copertura degli eventi in questione, gli studi e i calcoli attuariali necessari,
 relativi all’equilibrio finanziario.
 Art. 72
@@ -1335,7 +1335,7 @@ pubbliche.
 2. Il Membro deve assumere una responsabilità generale per la buona gestione delle
 istituzioni e dei servizi che contribuiscono all’applicazione della presente convenzione.
 
-Parte XIV
+Parte XIV:
 Disposizioni varie
 Art. 73
 La presente convenzione non si applica:
@@ -1350,6 +1350,12 @@ della parte corrispondente della convenzione per il Membro interessato, nella
 misura in cui i diritti a tali prestazioni procedano da periodi anteriori alla
 data della suddetta entrata in vigore.
 
+25
+
+0.831.102
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 Art. 74
 La presente convenzione non deve essere considerata un atto di revisione di una
 qualsiasi delle convenzioni esistenti.
@@ -1358,13 +1364,6 @@ Se però così venisse disposto in una convenzione successivamente adottata dall
 Conferenza e inerente a una o a parecchie materie trattate nella presente convenzione, le disposizioni della presente convenzione, che verranno specificate nella
 nuova convenzione, cesserebbero di applicarsi a qualsiasi Membro avente ratificato
 quest’ultima, a contare dalla data della sua entrata in vigore per il Membro interessato.
-
-25
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
-
 Art. 76
 1. Qualsiasi Membro che ratifica la presente convenzione si obbliga a fornire, nel
 rapporto annuo che dovrà presentare in applicazione della convenzione, conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del
@@ -1394,6 +1393,13 @@ decide il Consiglio d’amministrazione, dei rapporti sullo stato della sua legi
 e della sua prassi concernenti le disposizioni di ciascuna delle parti da II a X della
 convenzione, che non sono già state specificate nella ratificazione del Membro di cui
 si tratta o in una notificazione successiva fatta in applicazione dell’articolo 4.
+
+26
+
+Norme minime della sicurezza sociale. Conv. n. 102
+
+0.831.102
+
 Art. 77
 1. La presente convenzione non si applica ai marinai, né ai marinai pescatori; per la
 protezione dei marinai e dei marinai pescatori, la Conferenza internazionale del
@@ -1405,13 +1411,7 @@ salariati, sia delle persone della popolazione attiva, sia dei residenti, comput
 calcolo dell’aliquota dei salariati o dei residenti che sono protetti in applicazione di
 una qualsiasi delle parti da II a X compresa nella ratificazione.
 
-26
-
-Norme minime della sicurezza sociale. Conv.
-
-0.831.102
-
-Parte XV
+Parte XV:
 Disposizioni finali
 Art. 78
 Le ratificazioni formali della presente convenzione sono comunicate al Direttore
@@ -1444,6 +1444,12 @@ d)
 
 i territori per i quali esso riserva la decisione in attesa di un esame più esaustivo della situazione.
 
+27
+
+0.831.102
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
 2. Gli obblighi menzionati negli alinea a) e b) del primo paragrafo del presente
 articolo sono considerati parti integranti della ratifica e ne avranno i medesimi
 effetti.
@@ -1452,13 +1458,6 @@ degli alinea b), c) e d) del primo paragrafo del presente articolo.
 4. Ciascun Membro può, durante i periodi nel corso dei quali la presente convenzione può essere disdetta conformemente alle disposizioni dell’articolo 82, comunicare
 al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i termini di qualsiasi dichiarazione precedente e indicante la situazione in territori
 determinati.
-
-27
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
-
 Art. 81
 1. Le dichiarazioni comunicate al Direttore generale dell’Ufficio internazionale del
 Lavoro, conformemente ai paragrafi 4 e 5 dell’articolo 35 della Costituzione
@@ -1484,19 +1483,19 @@ termine di un anno dopo la scadenza dei periodo decennale menzionato nel paragra
 rimane vincolato per un nuovo periodo decennale e, successivamente, potrà disdire
 la convenzione o una delle sue parti da II a X, oppure parecchie fra di esse, alla
 scadenza di ogni periodo decennale, nelle condizioni previste nel presente articolo.
+
+28
+
+Norme minime della sicurezza sociale. Conv. n. 102
+
+0.831.102
+
 Art. 83
 1. Il Direttore generale dell’Ufficio internazionale del Lavoro notificherà a tutti i
 Membri dell’Organizzazione internazionale del Lavoro la registrazione di ogni
 ratificazione, dichiarazione e disdetta comunicatagli, dai Membri dell’Organizzazione.
 2. Notificando ai Membri dell’Organizzazione la registrazione della seconda ratificazione comunicatagli, il Direttore generale avvertirà i Membri dell’Organizzazione
 riguardo alla data in cui la presente convenzione entrerà in vigore.
-
-28
-
-Norme minime della sicurezza sociale. Conv.
-
-0.831.102
-
 Art. 84
 Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite8, informazioni complete riguardo a ogni
 ratificazione, dichiarazione o atto di disdetta, registrati conformemente agli articoli
@@ -1524,7 +1523,6 @@ dei Membri.
 suo tenore, per i Membri che l’avessero ratificata e che non ratificassero la convenzione di revisione.
 Art. 87
 I tenori francese e inglese del testo della presente convenzione fanno parimente fede.
-
 8
 
 RS 0.120
@@ -1533,7 +1531,7 @@ RS 0.120
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Allegato
 
@@ -1618,7 +1616,7 @@ Costruzione
 
 30
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 51.
 52.
@@ -1669,9 +1667,9 @@ Attività non descritta adeguatamente
 
 0.831.102
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Campo d’applicazione il 18 aprile 20139
+Campo d’applicazione il 21 aprile 20169
 Stati partecipanti
 
 Ratifica
@@ -1689,6 +1687,7 @@ Bosnia e Erzegovina
 Brasile
 Bulgaria
 Ceca, Repubblica
+Ciad
 Cipro
 Congo (Kinshasa)
 Costa Rica
@@ -1698,6 +1697,7 @@ Ecuador
 Francia
 Germania
 Giappone
+Giordania
 Grecia
 Honduras
 Irlanda
@@ -1716,8 +1716,6 @@ Paesi Bassi
 Perù
 Polonia
 Portogallo
-Regno Unito
-Isola di Man
 
 18 gennaio
 2006
@@ -1734,6 +1732,8 @@ Isola di Man
 14 luglio
 2008
 1° gennaio 1993 S
+4 giugno
+2015
 3 settembre 1991
 3 aprile
 1987
@@ -1751,6 +1751,8 @@ Isola di Man
 1958
 2 febbraio
 1976
+12 febbraio
+2014
 16 giugno
 1955
 1° novembre 2012
@@ -1782,9 +1784,6 @@ Isola di Man
 3 dicembre 2003
 17 marzo
 1994
-27 aprile
-1954
-22 settembre 1960
 
 18 gennaio
 2007
@@ -1801,6 +1800,8 @@ Isola di Man
 14 luglio
 2009
 1° gennaio 1993
+4 giugno
+2016
 3 settembre 1992
 3 aprile
 1988
@@ -1818,6 +1819,8 @@ Isola di Man
 1959
 2 febbraio
 1977
+12 febbraio
+2015
 16 giugno
 1956
 1° novembre 2013
@@ -1849,21 +1852,19 @@ Isola di Man
 3 dicembre 2004
 17 marzo
 1995
-27 aprile
-1955
-22 settembre 1960
 
 9
 
 32
 
-RU 1978 1626, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241 e 2013 1299.
+RU 1978 1626, 1985 307, 1989 1480, 2002 2661, 2006 2983, 2010 4241, 2013 1299 e
+2016 1279.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.831.102
 
-Norme minime della sicurezza sociale. Conv.
+Norme minime della sicurezza sociale. Conv. n. 102
 
 Stati partecipanti
 
@@ -1871,7 +1872,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Regno Unito
+Isola di Man
 Romania
+Saint Vincent e Grenadine
 Senegal
 Serbia
 Slovacchia
@@ -1879,11 +1883,15 @@ Slovenia
 Spagna
 Svezia
 Svizzera*
+Togo
 Turchia
 Uruguay
 Venezuela
 
+27 aprile
+22 settembre
 15 ottobre
+25 novembre
 22 ottobre
 24 novembre
 1° gennaio
@@ -1891,15 +1899,17 @@ Venezuela
 29 giugno
 12 agosto
 18 ottobre
+7 giugno
 29 gennaio
 14 ottobre
 5 novembre
 
-*
-
 Entrata in vigore
 
+1954
+1960
 2009
+2015
 1962
 2000 S
 1993 S
@@ -1907,11 +1917,15 @@ Entrata in vigore
 1988
 1953
 1977
+2013
 1975
 2010
 1982
 
+27 aprile
+22 settembre
 15 ottobre
+25 novembre
 22 ottobre
 20 dicembre
 1° gennaio
@@ -1919,11 +1933,15 @@ Entrata in vigore
 29 giugno
 27 aprile
 18 ottobre
+7 giugno
 29 gennaio
 14 ottobre
 5 novembre
 
+1955
+1960
 2010
+2016
 1963
 1955
 1993
@@ -1931,17 +1949,19 @@ Entrata in vigore
 1989
 1955
 1978
+2014
 1976
 2011
 1983
 
-Riserve e dichiarazioni, vedi qui appresso.
+* Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Bolivia
 In virtù dell’articolo 3 paragrafo 1 della convenzione, questo Governo si riserva il
 beneficio delle deroghe temporanee previste negli articoli 9 d), 12 (2), 15 d), 18 (2),
 27 d), 33 b), 34 (3), 41 d), 48 c), 55 d) e 61 d).
+
 Svizzera
 Richiamandosi all’articolo 2 b) della convenzione, la Svizzera ha accettato gli obblighi sanciti delle parti V, VI, VII, IX e X.
 
@@ -1951,4 +1971,4 @@ Richiamandosi all’articolo 2 b) della convenzione, la Svizzera ha accettato gl
 
 34
 
-Assicurazione per la vecchiaia e i superstiti
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
