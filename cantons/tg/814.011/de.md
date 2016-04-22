@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "814.011"
 title: "Verordnung des Regierungsrates zur Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2009-09-19"
-source: "https://www.lexfind.ch/tolv/89328/de"
+version: "2016-04-23"
+source: "https://www.lexfind.ch/tolv/89332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18040"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Umweltverträglichkeitsprüfung
-vom 15. Dezember 1992 (Stand 19. September 2009)
+vom 15. Dezember 1992 (Stand 23. April 2016)
 
 1. Allgemeines, Zuständigkeit
 § 1*
@@ -126,32 +126,32 @@ Kantons werden aussenstehende Fachleute beigezogen.
 3. Übergangs- und Schlussbestimmungen
 § 9*
 Hängige Verfahren
-1 Wurde die Prüfung der Umweltverträglichkeit einer Anlage vor dem 1. Dezember 2008 in einem Verfahren anhängig gemacht, das nicht dem massgeblichen Verfahren nach dieser Verordnung entspricht, bleibt die Behörde für die Prüfung zuständig. Die nach dieser Verordnung zuständige Behörde ist zu informieren.
-
+1 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach altem
+Recht beurteilt. *
+§ 10
 1)
+2)
+
+...2)
 
 SR 814.011
+Aufhebung bisherigen Rechtes, ABl. 1993, Seite 124.
 
 3
 
 814.011
-§ 10
 
 RRV Umweltverträglichkeitsprüfung
-
-...1)
 
 § 11
 Inkrafttreten
 1 Diese Verordnung tritt nach Genehmigung durch den Bund mit der Publikation im
-Amtsblatt in Kraft2).
+Amtsblatt in Kraft3).
 
-1)
-2)
+3)
 
 4
 
-Aufhebung bisherigen Rechtes, ABl. 1993, Seite 124.
 Vom Bund genehmigt am 18. Januar 1993, in Kraft getreten am 30. Januar 1993.
 
 814.011
@@ -173,6 +173,8 @@ Erlass
 §4
 § 7 Abs. 1
 §9
+§ 9 Abs. 1
+Anhang 1
 
 Beschluss
 15.12.1992
@@ -188,6 +190,8 @@ Beschluss
 18.08.2009
 18.08.2009
 18.08.2009
+18.01.2016
+18.01.2016
 
 Inkrafttreten
 30.01.1993
@@ -203,6 +207,8 @@ Inkrafttreten
 19.09.2009
 19.09.2009
 19.09.2009
+23.04.2016
+23.04.2016
 
 Änderung
 Erstfassung
@@ -218,6 +224,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+Inhalt geändert
 
 Amtsblatt
 4/1993
@@ -233,6 +241,8 @@ Amtsblatt
 38/2009
 38/2009
 38/2009
+16/2016
+16/2016
 
 5
 
@@ -259,9 +269,12 @@ Behörde
 11.2
 
 * Hauptstrassen, die mit Bundeshilfe ausgebaut werden
+(Art. 12 des Bundesgesetzes
+über die Verwendung der
+zweckgebundenen Mineralölsteuer und der Nationalstrassenabgabe2))
 
 Genehmigungsverfahren
-(§ 21 des Gesetzes über Strassen und Wege2))
+(§ 21 des Gesetzes über Strassen und Wege3))
 
 Departement für
 Bau und Umwelt
@@ -278,18 +291,22 @@ Parkhäuser und -plätze für
 mehr als 500 Motorwagen
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
-Baugesetzes3))
+(§§ 98 ff. des Planungs- und
+Baugesetzes4))
 
 Gemeinde
 
 * Bei diesen Anlagetypen muss im massgeblichen Verfahren im Sinne von Artikel 12 Absatz 3
-UVPV4) auch das Bundesamt angehört werden.
+UVPV5) auch das Bundesamt angehört werden.
 
-1) Fassung gemäss RRV vom 18. November 2009, vom Bund genehmigt am 23. Oktober 2009.
-2) 725.1
-3) 700
-4) SR 814.011
+1) Fassung gemäss RRV vom 18. Januar 2016, vom Bund genehmigt am 1. April 2016 (ohne
+
+Nrn. 40.4 - 40.6), in Kraft getreten am 23. April 2016.
+
+2) SR 725.116.2
+3) 725.1
+4) 700
+5) SR 814.011
 
 1
 
@@ -346,10 +363,10 @@ Behörde
 
 21.2
 
-* Thermische Anlagen zur
+* Anlagen zur thermischen
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
+(§§ 98 ff. des Planungs- und
 Baugesetzes1))
 
 Gemeinde
@@ -358,9 +375,9 @@ Energieerzeugung mit einer
 Feuerungswärmeleistung oder
 einer pyrolytischen Leistung
 von
-- mehr als 100 MWth bei fossilen Energieträgern
-- mehr als 20 MWth bei erneuerbaren Energieträgern
-- mehr als 20 MWth bei kombinierten Energieträgern (fossil
+a. mehr als 50 MWth bei fossilen Energieträgern
+b. mehr als 20 MWth bei erneuerbaren Energieträgern
+c. mehr als 20 MWth bei kombinierten Energieträgern (fossil
 und erneuerbar)
 21.2a
 
@@ -375,36 +392,6 @@ mehr als 5 000 t Substrat
 
 814.011
 
-21.3
-
-* Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten
-Leistung von mehr als 3 MW
-(ausgenommen Anlagen, die
-dem Bahnbetrieb dienen)
-
-21.4
-
-Anlagen zur Nutzung der Erdwärme (einschliesslich der
-Wärme von Grundwasser) mit
-mehr als 5 MWth
-
-Konzessionsverfahren
-(§§ 13 ff. des Wassernutzungsgesetzes1))
-
-Departement für
-Bau und Umwelt
-
-* Bei diesen Anlagetypen muss im massgeblichen Verfahren im Sinne von Artikel 12 Absatz 3
-UVPV2) auch das Bundesamt angehört werden.
-
-1) 721.8
-2) SR 814.011
-
-4
-
-814.011
-Bei der Ermittlung des massgeblichen Verfahrens sind die Vorbehalte in § 2 Absätze
-2, 3 und 5 der Verordnung zu beachten.
 Nr.
 
 Anlagetyp
@@ -414,13 +401,32 @@ Massgebliches Verfahren
 Zuständige
 Behörde
 
+21.3
+
+* Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten
+Leistung von mehr als 3 MW
+(ausgenommen Anlagen, die
+dem Bahnbetrieb dienen)
+
+Konzessionsverfahren
+(§§ 13 ff. des Wassernutzungsgesetzes1))
+
+Departement für
+Bau und Umwelt
+
+21.4
+
+Anlagen zur Nutzung der Erdwärme (einschliesslich der
+Wärme von Grundwasser) mit
+mehr als 5 MWth
+
 21.6
 
-* Erdölraffinerien
+* Erdöl- und Gasraffinerien
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
-Baugesetzes1))
+(§§ 98 ff. des Planungs- und
+Baugesetzes2))
 
 Gemeinde
 
@@ -442,7 +448,17 @@ installierten Leistung von mehr
 als 5 MW, die nicht an Gebäuden angebracht sind
 
 * Bei diesen Anlagetypen muss im massgeblichen Verfahren im Sinne von Artikel 12 Absatz 3
-UVPV2) auch das Bundesamt angehört werden.
+UVPV3) auch das Bundesamt angehört werden.
+
+1) 721.8
+2) 700
+3) SR 814.011
+
+4
+
+814.011
+Bei der Ermittlung des massgeblichen Verfahrens sind die Vorbehalte in § 2 Absätze
+2, 3 und 5 der Verordnung zu beachten.
 
 22 Übertragung von Lagerung von Energie
 Nr.
@@ -461,13 +477,12 @@ Gas beziehungsweise 5 000 m3
 Flüssigkeit enthalten
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
-Baugesetzes)
+(§§ 98 ff. des Planungs- und
+Baugesetzes1))
 
 Gemeinde
 
 1) 700
-2) SR 814.011
 
 5
 
@@ -635,7 +650,7 @@ Behörde
 60.2
 
 Skilifte zur Erschliessung neuer Baubewilligungsverfahren
-Geländekammern oder für den (§§ 86 ff. des Planungs- und
+Geländekammern oder für den (§§ 98 ff. des Planungs- und
 Zusammenschluss von Schnee- Baugesetzes1))
 sportgebieten
 
@@ -701,7 +716,7 @@ Behörde
 * Aluminiumhütten
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
+(§§ 98 ff. des Planungs- und
 Baugesetzes1))
 
 Gemeinde
@@ -737,7 +752,7 @@ Pflanzenschutzmittel-, Biozidund Arzneimittelwirkstoffen
 
 Anlagen mit mehr als 5 000 m2
 Betriebsfläche oder einer Produktionskapazität von mehr als
-10 000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagentypen
+10 000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen
 Nrn. 70.5 und 70.5a
 
 * Bei diesen Anlagetypen muss im massgeblichen Verfahren im Sinne von Artikel 12 Absatz 3
@@ -766,7 +781,7 @@ Lagerkapazität von mehr als
 1000 t
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
+(§§ 98 ff. des Planungs- und
 Baugesetzes1))
 
 Gemeinde
@@ -775,27 +790,114 @@ Gemeinde
 
 Sprengstoff- und Munitionsfabriken
 
-70.9
-
-Schlächtereien und fleischverarbeitende Betriebe mit einer
-Produktionskapazität von mehr
-als 5 000 t im Jahr
-
 70.10 Zementfabriken
 70.10a Belagswerke mit einer Produk-
 
 tionskapazität von mehr als
 20 000 t pro Jahr
-70.11 Glashütten mit einer Produktionskapazität von mehr als
-30 000 t im Jahr
+70.11 Anlagen zur Herstellung von
+Glas einschliesslich Anlagen
+zur Herstellung von Glasfasern
+mit einer Schmelzkapazität von
+über 20 t pro Tag
 70.12 Zellstoff- (Zellulose-) Fabriken
 mit einer Produktionskapazität
 von mehr als 50 000 t im Jahr
+70.13 Industrieanlagen zur Herstellung von Papier und Pappe mit
+einer Produktionskapazität von
+über 20 t pro Tag
 70.14 Spanplattenwerke
+70.15 Anlagen zur Oberflächenbehandlung von Metallen und
+Kunststoffen durch ein elektrolytisches oder chemisches
+Verfahren, wenn das Volumen
+der Wirkbäder 30 m3 übersteigt
 
 1) 700
 
 10
+
+814.011
+Nr.
+
+Anlagetyp
+
+Massgebliches Verfahren
+
+Zuständige
+Behörde
+
+70.16 Anlagen zur Herstellung von
+Baubewilligungsverfahren
+Kalk in Drehrohöfen oder
+(§§ 98 ff. des Planungs- und
+anderen Öfen mit einer Produk- Baugesetzes1))
+tionskapazität von über 50 t pro
+Tag
+
+Gemeinde
+
+70.17 Anlagen zum Schmelzen mineralischer Stoffe einschliesslich
+Anlagen zur Herstellung von
+Mineralfasern mit einer
+Schmelzkapazität von über 20 t
+pro Tag
+70.18 Anlagen zur Herstellung von
+keramischen Erzeugnissen
+durch Brennen mit einer Produktionskapazität von über 75 t
+pro Tag oder einer Ofenkapazität von mehr als 4 m3 und einer
+Besatzdichte pro Ofen von über
+300 kg pro m3
+70.19 Anlagen zur Vorbehandlung
+oder zum Färben von Fasern
+oder Textilien mit einer Verarbeitungskapazität von über 10 t
+pro Tag
+70.20 Anlagen zur Oberflächenbehandlung von Stoffen, Gegenständen oder Erzeugnissen
+unter Verwendung organischer
+Lösungsmittel mit einer Verbrauchskapazität von über 150
+kg Lösungsmitteln pro Stunde
+oder von über 200 t pro Jahr
+
+1) 700
+
+11
+
+814.011
+Nr.
+
+Anlagetyp
+
+Massgebliches Verfahren
+
+Zuständige
+Behörde
+
+70.21 Schlächtereien, fleischverarbei- Baubewilligungsverfahren
+tende Betriebe und weitere
+(§§ 98 ff. des Planungs- und
+Betriebe zur Herstellung von
+Baugesetzes1))
+Nahrungsmittelerzeugnissen
+aus tierischen Rohstoffen (mit
+Ausnahme von Milch) mit
+einer Produktionskapazität von
+über 30 t Fertigerzeugnissen
+pro Tag
+
+Gemeinde
+
+70.22 Anlagen zur Herstellung von
+Nahrungsmittelerzeugnissen
+aus pflanzlichen Rohstoffen
+mit einer Produktionskapazität
+von über 300 t Fertigerzeugnissen pro Tag (Vierteljahresdurchschnittswert)
+70.23 Anlagen zur Behandlung und
+Verarbeitung von Milch, wenn
+die eingehende Milchmenge
+200 t pro Tag übersteigt (Jahresdurchschnittswert)
+
+1) 700
+
+12
 
 814.011
 Bei der Ermittlung des massgeblichen Verfahrens sind die Vorbehalte in § 2 Absätze
@@ -845,7 +947,7 @@ Gesamtvolumen von mehr als
 300 000 m3
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
+(§§ 98 ff. des Planungs- und
 Baugesetzes2))
 
 Gemeinde
@@ -853,7 +955,7 @@ Gemeinde
 1) 913.21
 2) 700
 
-11
+13
 
 814.011
 Bei der Ermittlung des massgeblichen Verfahrens sind die Vorbehalte in § 2 Absätze
@@ -879,7 +981,7 @@ GVE-Faktor gemäss der
 LBV1).
 
 Baubewilligungsverfahren
-(§§ 86 ff. des Planungs- und
+(§§ 98 ff. des Planungs- und
 Baugesetzes2))
 
 Gemeinde
@@ -893,7 +995,7 @@ Einkaufszentren und Fachmärkte mit einer Verkaufsfläche von mehr als 7 500 m2
 Güterumschlagsplätze und
 Verteilzentren mit einer Lagerfläche von mehr als 20 000 m2
 oder einem Lagervolumen von
-mehr als 120 000m3
+mehr als 120 000 m3
 
 80.7
 
@@ -901,16 +1003,20 @@ Ortsfeste Funkanlagen (nur
 Sendeeinrichtungen mit 500
 kW oder mehr Sendeleistung)
 
-80.8
+80.9
 
-Betriebe, in denen mit gentechnisch veränderten oder
-pathogenen Organismen eine
-Tätigkeit der Klasse 3 oder 4
-nach der Einschliessungsverordnung3) durchgeführt werden
-soll
+Anlagen zur Grundwasserfassung oder Grundwasseranreicherung mit einem jährlichen
+Entnahme- oder Anreicherungsvolumen von mindestens
+10 Millionen m3
+
+Konzessionsverfahren (§§ 13
+ff. des Wassernutzungsgesetzes3))
+
+Departement für
+Bau und Umwelt
 
 1) SR 910.91
 2) 700
-3) SR 814.912
+3) 721.8
 
-12
+14
