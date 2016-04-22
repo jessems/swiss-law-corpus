@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160402-it-pdf-a.pdf"
+version: "2016-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 2 aprile 2016)
+del 18 novembre 2015 (Stato 23 aprile 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -266,7 +266,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016
-(RU 2016 1045) e del 31 mar. 2016, in vigore dal 2 apr. 2016 (RU 2016 1047).
+(RU 2016 1045), del 31 mar. 2016 (RU 2016 1047) e del 21 apr. 2006, in vigore
+dal 23 apr. 2016 (RU 2016 1203).
 
 4
 
@@ -627,7 +628,8 @@ Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che
 fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro,
 di un paese terzo o di una delle loro regioni sulla base del loro rischio
 di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla
-decisione di esecuzione (UE) 2015/1356, GU del 6.8.2015, pag. 5.
+decisione di esecuzione (UE) 2016/600, GU L 103 del 19.4.2016,
+pag. 41.
 
 44. Decisione
 2007/642/CE
@@ -670,14 +672,6 @@ transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
 (UE) 2016/433, GU L 76 del 23.3.2016, pag. 29.
-50. Decisione
-2008/866/CE
-
-Decisione 2008/866/CE della Commissione, del 12 novembre 2008,
-relativa a misure di emergenza che sospendono le importazioni dal
-Perù di determinati molluschi bivalvi destinati al consumo umano,
-GU L 307 del 18.11.2008, pag. 9; modificata da ultimo dalla decisione
-di esecuzione 2015/2022, GU L 295 del 12.11.2015, pag. 45.
 
 9
 
@@ -689,6 +683,15 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
+
+50. Decisione
+2008/866/CE
+
+Decisione 2008/866/CE della Commissione, del 12 novembre 2008,
+relativa a misure di emergenza che sospendono le importazioni dal
+Perù di determinati molluschi bivalvi destinati al consumo umano,
+GU L 307 del 18.11.2008, pag. 9; modificata da ultimo dalla decisione
+di esecuzione 2015/2022, GU L 295 del 12.11.2015, pag. 45.
 
 51. Decisione
 2008/946/CE
@@ -747,6 +750,18 @@ importazioni in provenienza dai paesi terzi di pollame e uova da cova,
 GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
 pag. 105.
 
+10
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 58. Decisione
 2010/57/UE
 
@@ -754,18 +769,6 @@ Decisione 2010/57/UE della Commissione, del 3 febbraio 2010, che
 stabilisce le garanzie sanitarie per il trasporto di equidi attraverso i
 territori elencati nell’allegato I della direttiva 97/78/CE del Consiglio,
 versione della GU L 32 del 4.2.2010, pag. 9.
-
-10
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-Atto normativo di base UE
-
-916.443.106
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 59. Regolamento (UE) Regolamento (UE) n. 206/2010 della Commissione, del 12 marzo
 n. 206/2010
@@ -824,7 +827,18 @@ Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
 relativa all’approvazione dei piani presentati da paesi terzi a norma
 dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2015/1338, GU L 206 del 1.8.2015, pag. 69.
+(UE) 2016/601, GU L 103 del 19.4.2016, pag. 43.
+
+11
+
+916.443.106
+
+Produzione agricola
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
 
 66. Decisione di
 esecuzione
@@ -834,17 +848,6 @@ Decisione di esecuzione 2011/630/UE della Commissione, del
 20 settembre 2011, relativa alle importazioni nell’Unione di sperma di
 animali della specie bovina, GU L 247 del 24.9.2011, pag. 32; modificata da ultimo dalla decisione di esecuzione (UE) 2015/569, GU L 93
 del 9.4.2015, pag. 72.
-
-11
-
-916.443.106
-
-Atto normativo di base UE
-
-Produzione agricola
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 67. Regolamento (UE) Regolamento (UE) n. 28/2012 della Commissione, dell’11 gennaio
 n. 28/2012
@@ -918,20 +921,20 @@ di certificati sanitari per tali importazioni, versione della GU L 281 del
 n. 1079/2013
 2013, che fissa disposizioni transitorie per l’applicazione dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del Parlamento europeo e
 del Consiglio, versione della GU L 292 del 1.11.2013, pag. 10.
-75. ...
 
 12
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
 
-916.443.106
-
 Atto normativo di base UE
+
+916.443.106
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
+75. ...
 76. Regolamento di
 esecuzione (UE)
 n. 750/2014
