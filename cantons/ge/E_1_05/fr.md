@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/175912/fr"
+version: "2016-04-23"
+source: "https://www.lexfind.ch/tolv/175913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -48,8 +48,10 @@ h) bénéfice d’inventaire (art. 580 à 592 CC);
 i) liquidation officielle (art. 593 à 596 CC);
 j) désignation d’un représentant de la communauté héréditaire (art. 602, al. 2 et 3, CC);
 k) intervention au partage (art. 609, 611, 612, al. 3, et 613, al. 3, CC).
-2 Le Tribunal de première instance communique au juge de paix l'ouverture des procédures et ses décisions relatives à des successions, dans la mesure où elles concernent la
-liquidation par voie de faillite, la révocation de faillite, l'annulation de dispositions pour cause de mort et l'annulation d'une répudiation.
+2 Le juge de paix est l’autorité compétente pour exercer la surveillance des exécuteurs testamentaires, administrateurs d'office, liquidateurs officiels et représentants de la communauté
+héréditaire.(7)
+3 Le Tribunal de première instance et la Cour de justice communiquent au juge de paix l'ouverture des procédures et leurs décisions relatives à des successions, dans la mesure où
+elles concernent la liquidation par voie de faillite, la révocation de faillite, l'annulation de dispositions pour cause de mort et l'annulation d'une répudiation.(7)
 
 Sous-section 2 Tribunal de protection de l’adulte et de l’enfant
 Art. 4 Huis clos
@@ -57,13 +59,14 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 Art. 5 Compétences du juge
 1 Dans les situations pouvant concerner des adultes ou des enfants, le juge du Tribunal de protection est compétent pour :
 a) approuver ou refuser des comptes qui lui sont soumis (art. 318, al. 3, 322, al. 2, et 324, al. 2, art. 327c, al. 2, 368, al. 2, 415 et 425, al. 2 à 4, CC);
-b) désigner la personne du curateur en cas de remplacement (art. 400, al. 1, CC) ou celle de son substitut (art. 403, al. 1, CC);
+b) désigner la personne du curateur ou du tuteur en cas de remplacement (art. 400, al. 1, CC) ou celle de son substitut (art. 403, al. 1, CC); (7)
 c) veiller à ce que le curateur ou le tuteur reçoive les instructions, les conseils et le soutien dont il a besoin pour accomplir ses tâches (art. 400, al. 3, CC);
 d) accorder le consentement aux actes du curateur (art. 416 et 417 CC);
-e) procéder au changement de tuteur ou de curateur désigné au sein d’un service officiel;
+e) (7)
 f) accorder des dispenses à des parents ou à des proches dans le cadre de la curatelle (ou de la tutelle d’un mineur) qui leur est confiée (art. 420 CC);
-g) constater ou prononcer la libération du curateur de ses fonctions (art. 421, 422 et 423 CC);
-h) dispenser le curateur professionnel de l’obligation d’établir un rapport final, le cas échéant les comptes finaux, en cas de fin des rapports de travail (art. 425, al. 1, CC);
+g) constater ou prononcer la libération du curateur ou du tuteur de ses fonctions (art. 421, 422 et 423 CC); (7)
+h) dispenser le curateur ou le tuteur professionnel de l'obligation d'établir un rapport final, le cas échéant les comptes finaux, en cas de fin des rapports de travail (art. 425, al. 1,
+CC); (7)
 i) déléguer à l'institution la compétence de libérer la personne placée à des fins d'assistance (art. 428, al. 2, CC);
 j) intervenir pour demander toute information ou rapport en vue d’un examen périodique d’une mesure de placement à des fins d’assistance (art. 431 CC);
 k) procéder aux transferts de for (art. 442, al. 5, CC);
@@ -77,7 +80,8 @@ r) modifier le lieu de placement en matière de placement à des fins d’assist
 s) statuer en matière de décisions d’instruction nécessaires (art. 124 CPC) et de décisions incidentes (art. 237 CPC);
 t) statuer en matière d’interprétation et de rectification des décisions (art. 334 CPC);
 u) proroger le délai de dépôt d’une expertise (art. 49, al. 2, de la présente loi);
-v) autoriser les sorties temporaires (art. 69, al. 2, de la présente loi).
+v) autoriser les sorties temporaires (art. 69, al. 2, de la présente loi);
+w) fixer la rémunération du curateur ou du tuteur (art. 404, al. 2, CC). (7)
 2 Dans les cas concernant des adultes, le juge est compétent pour :
 a) constater l’existence et la validité d'un mandat pour cause d'inaptitude, en assurer si nécessaire l'interprétation et le complètement (art. 363 et 364 CC);
 b) prendre des mesures en faveur du mandant, dans le cadre d’un mandat pour cause d’inaptitude (art. 366 et 368 CC);
@@ -87,7 +91,7 @@ e) assurer la représentation de la personne incapable de discernement lors de l
 f) autoriser le curateur à prendre connaissance de la correspondance ou à pénétrer dans le logement de la personne concernée (art. 391, al. 3, CC);
 g) assumer ou confier à un membre de l’autorité une tâche à accomplir, donner un mandat à un tiers ou désigner une personne ou office qualifié (art. 392 CC);
 h) instaurer ou lever une mesure de curatelle d’accompagnement (art. 393 CC);
-i) assumer ou confier à un membre de l’autorité une tâche à accomplir, donner un mandat à un tiers ou désigner une personne ou office qualifié (art. 392 CC);
+i) (7)
 j) intervenir en cas d’empêchement du curateur ou de conflit d’intérêts (art. 403, al. 1, CC);
 k) assurer la collaboration à l'établissement de l'inventaire dressé à l'entrée en fonction du curateur et ordonner, au besoin, un inventaire public (art. 405, al. 2 et 3, CC);
 l) délivrer l'information selon laquelle une personne déterminée fait l'objet d'une mesure de protection (art. 451, al. 2, CC).
@@ -97,20 +101,19 @@ b) enregistrer le consentement donné à l'adoption par les père et mère de l'
 CC);
 c) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions (art. 273, al. 2, CC);
 d) prendre les mesures nécessaires concernant les relations personnelles (art. 275, al. 1, CC);
-e) approuver les conventions des parents relatives à l'entretien de l'enfant (art. 287, al. 1 et 2, 288, al. 2, ch. 1, et 134, al. 3, CC) ou à l'autorité parentale (art. 298, al. 3, 298a, al.
-1, et 134, al. 3, CC);
-f) désigner un curateur de représentation au mineur lorsque ses intérêts sont en opposition avec ceux de ses père et mère ou prendre les mesures nécessaires (art. 306, al. 2,
-CC);
+
+e) approuver les conventions des parents relatives à l'entretien de l'enfant (art. 287, al. 1 et 2, 288, al. 2, ch. 1, et 134, al. 3, CC) ou à l'autorité parentale (art. 134, al. 3, CC); (7)
+f) prendre les mesures nécessaires ou désigner un curateur de représentation à l'enfant lorsque ses père et mère sont empêchés d'agir ou si leurs intérêts entrent en conflit avec
+ceux de l'enfant (art. 306, al. 2, CC);(7)
 g) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions, désigner une personne ou un office qualifié qui aura un droit de
 regard et d’information (art. 307, al. 3, CC);
-h) désigner un curateur pour faire valoir la créance alimentaire de l’enfant, effectuer les démarches nécessaires à l’obtention de documents officiels ou gérer ses frais médicaux
-
-(art. 308, al. 2, CC);
-i) désigner un curateur à l’enfant né hors mariage (art. 309 CC);
+h) désigner un curateur pour faire valoir la créance alimentaire de l'enfant ou d'autres droits, effectuer les démarches nécessaires à l'obtention de documents officiels, gérer son
+assurance-maladie et ses frais médicaux, ainsi que, en cas d'accord des parties, pour surveiller les relations personnelles (art. 308, al. 2, CC);(7)
+i) (7)
 j) modifier le lieu de placement d’un enfant (art. 310, al. 1, CC);
 k) exhorter les parents à tenter une médiation (art. 314, al. 2, CC);
 l) désigner un curateur à l’enfant, au sens de l’article 314a bis CC;
-m) désigner un curateur, en exécution des décisions du juge civil (art. 315a, al. 1, CC);
+m) désigner un curateur ou un surveillant, en exécution des décisions du juge civil (art. 315a, al. 1, CC); (7)
 n) intervenir pour assurer la sauvegarde des biens de l'enfant (art. 318, 320, 322, 324 et 325 CC);
 o) donner ou refuser le consentement aux actes du tuteur (art. 416 et 417 CC);
 p) désigner un curateur à l’enfant conçu, si la sauvegarde de ses intérêts l’exige (art. 544, al. 1bis, CC);
@@ -184,13 +187,13 @@ Art. 17 Médiation
 1 L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et
 peuvent les inciter à y recourir.
 2 Lorsque la médiation résulte d’une exhortation faite par le Tribunal de protection (art. 314, al. 2, CC), 3 séances de médiation sont à la charge du pouvoir judiciaire.
+
 Art. 18 Mesures provisionnelles
 1 La juridiction compétente pour statuer au fond l’est également pour ordonner les mesures provisionnelles.
 2 Lorsque cette juridiction est collégiale, elle peut déléguer cette compétence à l’un de ses magistrats siégeant comme juge unique.
 Art. 19 Frais de justice
 1 Dans les procédures dont la gratuité n'est pas prévue par la loi, les juridictions prélèvent des frais de justice, lesquels comprennent des frais et des émoluments forfaitaires en
 couverture de leurs prestations. L'avance de ces frais de justice peut être exigée.
-
 2 Les frais correspondent aux coûts effectifs des actes concernés.
 3 Les émoluments forfaitaires sont calculés en fonction de la valeur litigieuse, s'il y a lieu, de l'ampleur et de la difficulté de la cause. Ils sont fixés en règle générale :
 a) entre 200 F et 5 000 F pour la juridiction gracieuse;
@@ -266,13 +269,13 @@ des sommes qu’il a payées.
 Titre III Procédure devant le Tribunal de protection de l’adulte et de l’enfant
 Chapitre I Principes – Règles de procédure
 Section 1 Droit applicable
+
 Art. 31 Droit fédéral et droit cantonal
 1 Sont applicables en matière de procédure devant le Tribunal de protection :
 a) les règles de procédure fixées par le code civil, notamment aux articles 443 à 450g CC;
 b) les dispositions de la présente loi;
 c) à titre complémentaire, les dispositions des articles 248 à 270 CPC relatives à la procédure sommaire;
 d) subsidiairement, les dispositions générales des articles 1 à 196 CPC, sous réserve des exceptions prévues à l’alinéa 2.
-
 2 L’application du code de procédure civile par le Tribunal de protection est exclue pour les dispositions suivantes :
 a) article 54, alinéas 1 et 3, principe de publicité;
 b) article 62, alinéa 2, attestation de dépôt;
@@ -313,6 +316,9 @@ a) dans les procédures instruites à l’égard d’un adulte, outre la personn
 avec elle ou l’un de ses parents jusqu’au 4e degré, dans la mesure où ils interviennent comme requérants;
 b) dans les procédures instruites à l’égard d’un mineur, le mineur concerné, ses père et mère et le cas échéant son représentant légal, de même que les tiers au sens de l’article
 274a CC.
+Art. 35A(7) Représentation conventionnelle des parties
+La représentation conventionnelle des parties est réservée aux avocats qui, en vertu de la loi fédérale sur la libre circulation des avocats, du 23 juin 2000, sont autorisés à pratiquer la
+représentation en justice devant les tribunaux suisses. L'article 432 CC demeure réservé.
 
 Section 3 Déroulement de la procédure
 Art. 36 Enquête – Etablissement des faits
@@ -320,14 +326,14 @@ Art. 36 Enquête – Etablissement des faits
 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne
 concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties
 peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose.
-3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte (2).
+3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte(2).
 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier.
 5 L’instruction a lieu indépendamment de la présence des parties.
 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
 Art. 37 Citation
 1 La citation à comparaître est expédiée 6 jours au moins avant la date de comparution.
-2 En cas de nécessité, ce délai peut être abrégé. Dans de tels cas, la réduction du délai est mentionnée dans la convocation qui peut être envoyée par télécopie, par courrier
-électronique ou par tout autre mode de communication.
+2 En cas de nécessité, ce délai peut être abrégé. Dans de tels cas, la convocation peut être envoyée par télécopie, par courrier électronique ou par tout autre mode de
+communication.(7)
 Art. 38 Audition des mineurs et des père et mère
 Dans les procédures concernant les mineurs, le Tribunal de protection :
 a) entend personnellement et de manière appropriée l’enfant concerné, conformément aux dispositions de l’article 314a CC, à moins que son âge ou d’autres motifs importants ne
@@ -343,13 +349,14 @@ témoigner telles que prévues par les articles 165 et 166 CPC ne peuvent pas ê
 3 Si, bien que régulièrement convoquée, la personne concernée ne comparaît pas, le Tribunal de protection peut la faire amener par la force publique lorsqu’une des mesures suivantes
 est instruite à son égard : curatelle de représentation, de coopération ou de portée générale, ou placement à des fins d’assistance.
 Art. 40 Représentant d'office
-1 Dans les procédures où une mesure restrictive de l’exercice des droits civils ou un placement à des fins d’assistance est instruit, le Tribunal de protection ordonne la représentation de
-la personne concernée dans la procédure et désigne un curateur conformément à l’article 449a CC.
+1 Dans les procédures où une mesure restrictive de l’exercice des droits civils ou un placement à des fins d’assistance est instruit, le Tribunal de protection ordonne la représentation
+par un avocat de la personne concernée dans la procédure et désigne un curateur conformément à l’article 449a CC.(7)
 2 Lorsque le placement à des fins d’assistance est ordonné par un médecin, il n’y a pas lieu à une telle représentation, sauf lorsque la personne concernée en fait la demande. Elle est
 informée de ses droits à cet égard lors du prononcé du placement.
 3 Même si l’assistance juridique n’a pas été sollicitée ou accordée, l’Etat rembourse ses frais au représentant commis d’office et lui verse l’indemnité prévue par le règlement si
 l’intéressé refuse de l’en défrayer. L’Etat peut recouvrer auprès de l’intéressé le montant ainsi payé.
 4 La présente disposition s’applique en matière de mainlevée des mesures précitées.
+
 Art. 41 Suspension des délais
 1 La suspension des délais légaux ou fixés judiciairement ne s’applique pas aux procédures devant le Tribunal de protection.
 2 Les parties sont rendues attentives à cette disposition.
@@ -402,7 +409,7 @@ Art. 51 Avance des frais judiciaires
 Il n’est pas perçu d’avance de frais judiciaires devant le Tribunal de protection, sous réserve de l’article 77.
 Art. 52 Répartition des frais judiciaires
 1 Si le Tribunal de protection prononce une mesure ou rejette une demande de mainlevée, les frais judiciaires sont mis à la charge de la personne concernée, dans la mesure de ses
-moyens.
+moyens. Il en est de même lorsque l'autorité de protection accorde ou refuse son consentement nécessaire à certains actes (art. 416 et 417 CC).(7)
 2 Dans la mesure où ils ne sont pas couverts selon l’alinéa 1, les frais judiciaires restent à la charge de l’Etat ou sont mis à la charge de la personne qui a requis la mesure en cas de
 requête téméraire ou abusive.
 3 L’article 22, alinéa 4, demeure réservé.
@@ -423,11 +430,10 @@ Art. 54 Compétences du Tribunal de protection
 1 Le Tribunal de protection prend les mesures prévues par les articles 426 et suivants CC et intervient conformément aux dispositions de la présente loi.
 2 Lorsqu’il se prononce sur la prolongation du placement ou dans les cas de recours, le Tribunal de protection a accès aux éléments pertinents du dossier médical de la personne
 concernée.
-Art. 55 Appui social ou médical
-Si les circonstances le permettent, le Tribunal de protection invite la personne concernée à accepter les conseils d'un service social ou à se soumettre à un examen médical. Il s'efforce
-de l'amener à suivre le traitement préconisé ou à prendre toutes les autres mesures préventives appropriées.
+Art. 55(7)
 Art. 56 Exécution des décisions
 1 L'exécution des décisions est assurée par le département de la sécurité et de l’économie (4).
+
 2 En cas de nécessité, le Tribunal de protection peut requérir l'assistance de la force publique.
 Art. 57 Sursis et prescription
 1 Le Tribunal de protection peut surseoir pendant 2 ans au plus à l’exécution d’une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne
@@ -436,10 +442,18 @@ sont pas observées.
 Art. 58 Cas de curatelle
 Le Tribunal de protection, en prononçant le placement ou pendant la durée de celui-ci, peut prendre les mesures nécessaires à la sauvegarde des intérêts matériels de la personne
 concernée, en application des articles 393 à 398 CC.
-
-Art. 59 Prise en charge lors de la sortie de l’institution
-1 L’institution s’efforce d’organiser, avec la collaboration de la personne concernée, sa prise en charge lors de sa sortie et prévoit un éventuel traitement ambulatoire.
-2 L’institution est tenue d’informer sans délai le curateur de la sortie de personnes sous mandat de protection.
+Art. 59(7) Traitements ambulatoires et prise en charge lors de la sortie de l'institution
+1 Lorsqu'une cause de placement à des fins d'assistance est réalisée, mais que les soins nécessités par la personne concernée peuvent encore être administrés sous forme
+ambulatoire, le Tribunal de protection peut, avec son accord, ordonner un tel traitement ambulatoire et les modalités de contrôle de son suivi. Il se fonde sur un constat médical.
+2 Si les circonstances le commandent, le Tribunal de protection désigne un curateur ayant pour mission d'assister la personne concernée et de veiller au respect des consignes en
+opérant les contrôles nécessaires. Par ailleurs, la personne concernée peut faire appel à une personne de confiance qui l’assiste pendant la durée du traitement (art. 432 CC par
+analogie).
+3 Cette procédure s'applique également en cas de prescription de soins ambulatoires à la sortie de l'établissement de la personne placée à des fins d'assistance.
+4 Si la personne concernée compromet le traitement ambulatoire, le curateur en avise sans délai l'autorité de protection.
+5 Le Tribunal de protection est compétent pour mettre fin au traitement prescrit. Il se fonde sur un constat médical. L'article 431 CC est applicable par analogie.
+6 S'agissant des voies de droit, les articles 450 et suivants CC s'appliquent.
+Art. 59A(7) Avis aux curateurs
+L'institution est tenue d'informer sans délai le curateur de la sortie de personnes sous mandat de protection.
 
 Section 2 Placement sur décision d’un médecin
 Art. 60 Compétences des médecins
@@ -500,6 +514,7 @@ protection auprès de la chambre de surveillance de la Cour de justice dans les 
 du dossier médical de la personne concernée.
 2 Elle doit convoquer les parties dans les 3 jours et statuer dans les 5 jours ouvrables suivant le dépôt du recours.
 3 Le recours n'a pas d'effet suspensif, sauf décision contraire de la chambre de surveillance de la Cour de justice. En cas de demande d'effet suspensif, elle doit statuer dans les
+
 3 jours ouvrables sur cette requête.
 Art. 73 Placement des mineurs
 1 Conformément à l’article 314b CC, les dispositions de la protection de l’adulte sur le placement à des fins d’assistance s’appliquent par analogie aux enfants placés dans une
@@ -512,12 +527,12 @@ La décision de placement reste applicable lorsque le patient est transféré mo
 Art. 75 Frais de placement
 Dans les limites de ses compétences, le Conseil d’Etat détermine par voie de règlement le mode de prise en charge du coût des placements à des fins d’assistance.
 
-Chapitre III Relations personnelles et autorité parentale (art. 273, 274a, 298 et 298a CC)
+Chapitre III(7) Relations personnelles, conventions en matière de contribution et autorité parentale (art. 273,
+274a, 287, al. 1, 298b et 298d CC)
 Art. 76 Requête
 Le Tribunal de protection est saisi de l’action concernant l’enfant mineur par une requête contenant l’exposé des faits et les conclusions, accompagnée des pièces justificatives et, le
 cas échéant, de la convention conclue entre les parents au sujet de la répartition des frais d’entretien de l’enfant.
 Art. 77 Avance de frais
-
 L’avance de frais qui peut être demandée aux parents et aux tiers ne dépasse pas 400 F.
 
 Chapitre IV Mesures de protection de l’enfant (art. 134, al. 3 et 4, 306 à 314, 318 à 325 et 327a CC)
@@ -525,13 +540,17 @@ Section 1 Généralités
 Art. 78 Compétence
 1 Le Tribunal de protection prend d’office toutes les mesures de protection des mineurs prévues par le code civil.
 2 Toute personne qui estime qu’une mesure au sens des articles 307 et suivants CC est nécessaire pour assurer la protection d’un mineur en informe le Tribunal de protection.
+Art. 78A(7) Collaboration de tiers et coordination dans la protection de la jeunesse
+1 Lors de l'examen de la situation personnelle du mineur, le Tribunal de protection collabore avec les autorités, services et professionnels chargés des mesures de droit civil pour la
+protection de l'enfance, du droit pénal des mineurs et d'autres formes d'aide à la jeunesse; il requiert les renseignements dont il a besoin.
+2 Ces autorités, services et professionnels sont tenus de fournir les renseignements demandés; le secret professionnel est réservé (art. 448 et 453 CC, applicables par analogie).
 Art. 79 Procédure de réintégration
 Les parents qui demandent à être réintégrés dans leurs droits en font la demande au Tribunal de protection, qui procède conformément aux dispositions du présent titre.
 Art. 80 Modification du jugement de divorce et protection des biens de l’enfant
 Les dispositions du présent titre s’appliquent par analogie à l’exercice des compétences attribuées au Tribunal de protection en matière de modification du jugement de divorce (art.
 134, al. 3 et 4, CC) et de protection des biens de l’enfant (art. 318 à 325 CC).
 Art. 81 Frais et indemnités
-1 La procédure est gratuite. Toutefois, les frais avancés par le greffe peuvent être mis à la charge de celui des parents qui succombe.
+1 La procédure est gratuite. Toutefois, les frais avancés par le greffe peuvent être mis à la charge des parties dans la mesure où elles disposent de ressources suffisantes. (7)
 2 En cas de placement, le Conseil d’Etat détermine par voie de règlement la part des frais à la charge des débiteurs de l’obligation d’entretien.
 3 Les autorités ayant qualité pour agir ne supportent pas de frais. Toutefois, si les circonstances le justifient, une indemnité en faveur des parents ne dépassant pas 1 000 F peut être
 mise à la charge de l’Etat.
@@ -545,9 +564,8 @@ ce dernier vise à aider les parents à organiser et planifier l'exercice du dro
 2 Les autorités judiciaires précisent l'étendue du droit de visite ainsi que le but et la durée du mandat confié au service de protection des mineurs.
 3 Le mandat confié au service de protection des mineurs n'excède pas deux ans. En cas de nécessité, il peut être prolongé. La durée de chaque prolongation ne peut excéder une
 année.
-Art. 84 Emoluments
-1 Un émolument peut être perçu auprès des parents. Les autorités judiciaires en fixent la répartition.
-2 Les émoluments, par mandat annuel, sont fixés dans le règlement sur les frais, émoluments et indemnités en procédure administrative, du 30 juillet 1986.
+Art. 84(7) Emoluments
+Un émolument peut être perçu auprès des parents. Les autorités judiciaires en fixent le montant, dans une fourchette établie par voie réglementaire, ainsi que la répartition entre eux.
 
 Chapitre V Administration de la curatelle
 Art. 85 Désignation du curateur
@@ -574,6 +592,7 @@ rectifier le compte qui serait incomplet ou confus, et lui fixe un délai à cet
 2 S’il approuve la gestion, le Tribunal de protection rend une décision et arrête la rémunération du curateur et le remboursement de ses frais justifiés. Il communique sa décision au
 curateur et à la personne concernée.
 3 Si le Tribunal de protection refuse son approbation, il en avise directement le curateur par décision écrite indiquant les motifs de son refus.
+
 Art. 90 Tarif de rémunération du curateur
 1 Le Tribunal de protection arrête la rémunération du curateur et le remboursement de ses frais, dans les limites fixées par le règlement du Conseil d’Etat.
 2 Le règlement du Conseil d’Etat définit également les principes de la rémunération et du remboursement des frais du curateur des personnes protégées indigentes.
@@ -595,7 +614,6 @@ Art. 93 Certificat d'héritier
 acte signé par au moins 2 témoins majeurs ayant connu le de cujus et ne tombant pas, par rapport à ce dernier, sous le coup d'une incompatibilité prévue à l'article 503 CC.
 2 En cas d'existence de dispositions pour cause de mort, la qualité d'héritier est attestée, dans le cadre de l'article 559 CC, par un certificat d'héritier dressé selon les modalités prévues
 à l'alinéa 1, complété par la mention des dispositions pour cause de mort et l'attestation que le délai d'opposition au testament est échu. Le certificat d'héritier est homologué par la
-
 Justice de paix.
 
 Chapitre II Scellés
@@ -656,6 +674,7 @@ Le procès-verbal de levée contient :
 a) la date;
 b) les noms, prénoms, demeure et élection de domicile du requérant;
 c) la date de l'envoi des convocations;
+
 d) les comparutions et dires des parties;
 e) l'état des scellés;
 f) le résultat des recherches d'éventuelles dispositions testamentaires;
@@ -679,7 +698,6 @@ b) un procès-verbal renfermant :
 1° la description et l'estimation des objets de valeur,
 2° l'état des dettes connues,
 3° la déclaration solennelle des comparants et des personnes qui, au moment du décès, faisaient ménage commun avec le défunt qu'ils n'ont détourné, vu détourner, ni su
-
 qu'il ait été détourné aucun bien dépendant de la succession,
 4° la mention des personnes en mains desquelles se trouvent les biens inventoriés,
 5° les dires, réquisitions, observations et protestations des parties;
@@ -736,6 +754,7 @@ Le registre foncier établit la liste des cas de mentions n'entrant pas dans les
 
 Section 2 Accessoires
 Art. 120 Définition
+
 1 Sont considérés comme accessoires de l'immeuble auquel elles sont attachées les conduites de desserte et d'évacuation. L'exception prévue à l'article 676 CC demeure réservée.
 2 Sont considérés comme accessoires d'un fonds les objets que le propriétaire y a placés pour le service et l'exploitation de ce fonds, notamment :
 a) les pressoirs, chaudières, alambics, cuves et tonnes;
@@ -760,7 +779,6 @@ y a lieu.
 Art. 125 Contribution du voisin joignant un mur
 Tout propriétaire joignant un mur a de même la faculté de le rendre mitoyen en tout ou en partie, en remboursant au maître du mur la moitié de la valeur de la portion qu'il veut rendre
 mitoyenne, et la moitié de la valeur du sol sur lequel le mur est bâti, sous réserve des dispositions de l'article 675 CC.
-
 Art. 126 Assentiment
 L'un des voisins ne peut pratiquer dans le corps d'un mur mitoyen aucun enfoncement, ni y appliquer ou appuyer aucun ouvrage sans le consentement de l'autre ou sans avoir, à son
 refus, fait régler par experts les moyens nécessaires pour que le nouvel ouvrage ne soit pas nuisible aux droits de l'autre.
@@ -815,7 +833,7 @@ Art. 133 Renonciation tacite
 cadastrales volontaires.
 2 Le renoncement inséré dans l'acte de modification cadastrale et mentionné au registre foncier devient opposable à tout tiers acquéreur.
 Art. 134 Disposition transitoire
-1 Sous réserve de l'alinéa 2, les plantations existantes au 10 juillet 1999 demeurent régies par l'ancien droit dans sa teneur au 1 er janvier 1998.
+1 Sous réserve de l'alinéa 2, les plantations existantes au 10 juillet 1999 demeurent régies par l'ancien droit dans sa teneur au 1er janvier 1998.
 2 L'article 129, alinéa 3, est applicable aux plantations existantes situées à plus de 2 mètres de la limite parcellaire et dont la hauteur, au 10 juillet 1999, ne dépasse pas :
 a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
 b) 16 mètres, entre 5 et 10 mètres de cette limite.
@@ -849,7 +867,6 @@ Art. 139 Glissements de terrain
 exhaustivité n'est pas garantie.
 3 Conformément à l'article 660a, alinéa 3, CC, l'indication qu'un immeuble appartient à un tel territoire est mentionnée au registre foncier avec avis au propriétaire concerné,
 conformément à l'article 169 de la présente loi.
-
 4 Tout propriétaire d'un terrain qui subit un mouvement permanent et qui apporte la preuve d'une différence substantielle entre les limites de son immeuble figurées sur le plan cadastral
 et celles existant sur le terrain peut exiger des propriétaires des immeubles concernés par ce glissement qu'ils prêtent concours à l'établissement des nouvelles limites.
 5 Les nouvelles limites sont établies par acte authentique, assorti d'un dossier de mutation, dressés par un ingénieur géomètre officiel, conformément aux dispositions de l'article 205
@@ -914,6 +931,7 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82),
 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979,
 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),
+
 12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),
 14° de la loi sur la gestion des déchets, du 20 mai 1999,
@@ -941,7 +959,6 @@ comportant le bâtiment assuré.
 Subrogation de l'assureur
 
 2 L'assureur qui, en raison de l'alinéa 1 du présent article, a dû payer un créancier lui est subrogé de plein droit jusqu'à due concurrence et peut poursuivre contre l'assuré son
-
 remboursement immédiat.
 
 Section 9 Gage mobilier
@@ -999,6 +1016,7 @@ copies de manière électronique.
 
 Sous-section 2 Introduction du feuillet fédéral
 Art. 160 Epuration des droits
+
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d'office :
 a) s'il est compatible avec le droit civil;
@@ -1022,7 +1040,6 @@ jamais été; à défaut d'inscription dans le délai fixé, ces droits sont dé
 4 Les contestations qui peuvent surgir entre intéressés au sujet des anciens droits sont de la compétence du Tribunal de première instance.
 Art. 163 Copropriété divise de l'ancien droit
 1 Les anciens droits genevois de copropriété sont adaptés au droit civil fédéral par acte authentique dressé par le conservateur ou un agent autorisé du registre foncier, dans le cadre
-
 de la procédure d'introduction du registre foncier fédéral.
 2 Si l'accord des propriétaires fait défaut, les anciens droits genevois de copropriété sont mentionnés au registre foncier conformément à l'article 45 du titre final du code civil.
 Art. 164 Réclamation
@@ -1081,6 +1098,7 @@ Art. 171 (3) Géomètre cantonal
 est porteur du brevet fédéral et inscrit au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008.
 2 Le géomètre cantonal statue sur les réclamations formulées, en cas d'opérations effectuées d'office par les ingénieurs géomètres officiels, lors des enquêtes publiques portant sur les
 premiers relevés et sur les renouvellements de mensuration.
+
 Art. 172 (3) Ingénieurs géomètres officiels
 1 Les ingénieurs géomètres officiels sont porteurs du brevet fédéral et inscrits au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du
 21 mai 2008.
@@ -1103,7 +1121,6 @@ Art. 175 (3) Mutation de projet avec abornement différé
 matérialisation préalable de l'abornement et sans levé préalable :
 a) si les lieux sont inaccessibles pour effectuer ces opérations et s'il n'est pas possible d'enlever ces obstacles sans causer des dégâts importants;
 b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements en limite de biens-fonds dont la réalisation est imminente.
-
 2 Dans les deux cas, une mention de mutation de projet avec abornement différé doit être requise auprès du registre foncier.
 3 Lorsque les constructions ou les équipements ont été réalisés ou que les obstacles ont disparu, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé et communique
 au registre foncier que la mention peut être radiée.
@@ -1161,6 +1178,7 @@ Sous-section 5(3) Dispositions spéciales
 Art. 185 (3) Accès aux immeubles
 1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres
 objets, dans la mesure nécessaire à l'exécution de leur activité.
+
 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de
 pénétrer dans des immeubles ou d'enlever des choses.
 3 Au besoin, à la demande de la direction (5), le Ministère public requiert l'assistance de la force publique.
@@ -1180,7 +1198,6 @@ Chapitre I Dispositions générales
 Art. 205 Actes et titres authentiques
 1 Les actes et titres revêtant la forme authentique sont dressés par un notaire sous réserve des alinéas 2 et 3 du présent article.
 2 Dans les cas de l'article 195a CC, ils peuvent être dressés par un juge de paix.
-
 3 Sont également des actes authentiques :
 a) les actes spéciaux dressés selon les formes prévues par le droit fédéral;
 b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un agent autorisé désigné par lui;
@@ -1239,6 +1256,7 @@ jugée par voie de procédure sommaire et à huis clos.
 Art. 217 Publication dans la Feuille d'avis officielle
 La vente est annoncée par des avis insérés 3 fois dans la Feuille d'avis officielle, à une semaine d'intervalle, indiquant le jugement en vertu duquel elle a lieu, les qualités des parties, la
 désignation des biens à vendre, conformes au cahier des charges, les lots et mises à prix, les lieu, jour et heure de l'adjudication et la date du cahier des charges.
+
 Art. 218 Affiches
 1 Il est, en outre, imprimé des affiches contenant les mêmes indications et qui sont apposées 2 fois, à 10 jours au moins d'intervalle, dans la ville de Genève et dans les communes de
 la situation des fonds à vendre.
@@ -1261,7 +1279,6 @@ Art. 223 Adjudication
 4 Le notaire est assisté d'un huissier judiciaire chargé du service des bougies.
 Art. 224 Vente à tout prix
 1 Dans le cas où faute d'enchérisseur il y a lieu à une vente au-dessous de l'estimation, il y est procédé sans nouveau cahier des charges, après les mesures de publicité prévues aux
-
 articles 217 et 218.
 2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 215.
 Art. 225 Demeure de l'adjudicataire
@@ -1319,6 +1336,7 @@ partenariat pour des personnes venant de l'étranger (art. 406c, al. 1, du code 
 Art. 235 Caisse de consignation
 1 La caisse de consignation est compétente pour recevoir les consignations (art. 851 CC).
 2 Le Conseil d'Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259g à 259i du code des obligations, ainsi
+
 que les modalités de leur versement et de leur affectation.
 Art. 236 Notaires
 Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 1988, sont autorisés à exercer les tâches qui leur sont dévolues par la présente loi.
@@ -1341,7 +1359,6 @@ Art. 240 Amendes
 a) à la présente loi;
 b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci.
 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
-
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes
 responsables.
@@ -1432,3 +1449,7 @@ section 2 du chap. II du titre V, sous-section 8 de la section 2 du chap. II du 
 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/4, 178, 180, 181/1, 185/3, 237 phr. 1, 237/a, 239)
 6. n.t. : 252
 23.01.2015 21.03.2015
+7. n. : (d. : 3/2 >> 3/3) 3/2, 5/1w, 35A, 59A, 78A;
+26.02.2016 23.04.2016
+n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f, 5/3h, 5/3m, 37/2, 40/1, 52/1, 59, chap. III du titre III, 81/1, 84;
+a. : 5/1e, 5/2i, 5/3i, 55
