@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160402-fr-pdf-a.pdf"
+version: "2016-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 2 avril 2016)
+du 18 novembre 2015 (Etat le 23 avril 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -273,7 +273,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
-(RO 2016 1045) et du 31 mars 2016, en vigueur depuis le 2 avr. 2016 (RO 2016 1047).
+(RO 2016 1045), du 31 mars 2016 (RO 2016 1047) et du 21 avr. 2016, en vigueur depuis
+le 23 avr. 2016 (RO 2016 1203).
 
 4
 
@@ -662,7 +663,7 @@ Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant
 le statut au regard de l’ESB des Etats membres ou des pays tiers, ou de
 leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 30.6.2007, p. 84; modifiée en dernier lieu par la décision d’exécution
-(UE) 2015/1356, JO du 6.8.2015, p. 5
+(UE) 2016/600, JO L 103 du 19.4.2016, p. 41
 
 44. Décision
 2007/642/CE
@@ -878,9 +879,9 @@ règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
 
 Décision 2011/163/UE de la Commission du 16 mars 2011 relative à
 l’approbation des plans soumis par les pays tiers conformément à
-l’art. 29 de la directive 96/23/CE du Conseil; JO L 70 du 17.3.2011,
+l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2015/1338, JO L 206 du 1.8.2015, p. 69
+2016/601, JO L 103 du 19.4.2016, p. 43
 
 11
 
