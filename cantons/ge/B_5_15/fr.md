@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/175953/fr"
+version: "2016-04-23"
+source: "https://www.lexfind.ch/tolv/175954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -728,8 +728,9 @@ c) classe 6 à 8 :
 d) classe 9 à 33 : 1,00% du traitement minimum.
 L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour les positions 4 à 11, l'augmentation est fixée à 2,65 fois l'augmentation de base.
 3 Le traitement maximum de chaque fonction est atteint par 22 augmentations annuelles successives.
-4 Le calcul d’une annuité supplémentaire s'établit au 1 er janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1 er septembre de chaque
-année dès 2010) et du corps enseignant universitaire (1er août de chaque année). Les fractions d'année ne sont pas prises en compte. (46)
+4 Le calcul du droit à une annuité supplémentaire s'établit au 1er janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1 er septembre de
+chaque année dès 2010) et du corps enseignant universitaire (1er août de chaque année). Les fractions d'année ne sont pas prises en compte dans le calcul du droit à une annuité
+supplémentaire.(a)
 5 Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue normalement pour leur fonction; ces
 derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier ainsi des annuités supplémentaires.
 Art. 3 Traitements « hors classes »
@@ -770,8 +771,8 @@ Rémunérations complémentaires
 ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 Art. 10(2) Droit au traitement
-1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 
+1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
 2 Le traitement est payé en 13 mensualités égales. (29)
 Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
@@ -780,11 +781,10 @@ personne candidate, des années consacrées à l’éducation des enfants, de l�
 antérieure à l’engagement. (19)
 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
-Art. 12(46) Augmentations annuelles
-1 Le Conseil d’Etat peut accorder chaque année aux membres du personnel, tout ou partie de l’augmentation annuelle prévue par l’échelle des traitements. Il tient compte de la
-situation économique et budgétaire.
-2 L’augmentation annuelle est perçue par le membre du personnel après 6 mois au moins d’activité dans sa fonction, jusqu’au moment où le maximum de la classe dans laquelle est
-rangée sa fonction est atteint.
+Art. 12(a) Augmentations annuelles
+1 Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est
+rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.(7)
+2 Demeurent réservés les cas où l’autorité d’engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
 Art. 13(2) Promotions
 1 Les promotions, soit les mutations à une nouvelle fonction de classe supérieure à celle exercée jusqu’alors se font compte tenu des exigences de la nouvelle fonction et de son rang
 hiérarchique.
@@ -1038,7 +1038,6 @@ a. : 17/4, 19
 42. n.t. : 9/3
 43. n.t. : 3/2
 44. n. : 23B; a. : 23A
-45. n.t. : 1/1c
 
 27.06.1975
 
@@ -1128,7 +1127,6 @@ a. : 17/4, 19
 04.10.2013
 23.01.2015
 29.01.2015
-17.09.2015
 
 25.08.2009
 01.06.2010
@@ -1145,12 +1143,17 @@ a. : 17/4, 19
 01.01.2014
 21.03.2015
 28.03.2015
-01.01.2016
 
+45. n.t. : 1/1c
 46. n.t. : 2/4, 12
+a. abrogation de la loi 11721 (ad 2/4, 12)
 
+17.09.2015
 17.12.2015
+26.02.2016
 
 01.01.2016
+01.01.2016
+23.04.2016
 
-Modifications :
+Modifications et commentaire :
