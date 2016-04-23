@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2015-12-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3653/show_as_json"
+version: "2016-04-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 30. Dezember 2015)
+Vom 21. April 1994 (Stand 24. April 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -45,7 +45,7 @@ beschliesst:[^3]
 
 ###### § 3 \* Stimmberechtigung
 
-<sup>1</sup> Stimmberechtigt ist, wer das 18. Altersjahr zurückgelegt hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird. \*
+<sup>1</sup> Stimmberechtigt ist, wer das 18. Altersjahr zurückgelegt hat und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird.
 
 ###### § 4 Stimmregister
 
@@ -312,6 +312,8 @@ beschliesst:[^3]
 <sup>3</sup> Vorgeschlagene dürfen ihren eigenen Wahlvorschlag nicht unterzeichnen.
 
 <sup>4</sup> Die an erster Stelle, im Verhinderungsfall die an zweiter Stelle Unterzeichnenden vertreten die Wahlvorschläge gegenüber den Behörden. In diesem Rahmen sind die Vertreterinnen oder Vertreter berechtigt und verpflichtet, alle erforderlichen Erklärungen verbindlich abzugeben.
+
+<sup>5</sup> Parteien oder Gruppierungen, welche bei der Wahl für die laufende Amtsdauer im Grossen Rat mindestens einen Sitz erzielten, werden im ganzen Kanton von der Unterzeichnungspflicht gemäss Abs. 1 befreit. Auf dem Wahlvorschlag haben zwei im Kanton Basel-Stadt stimmberechtigte Personen zu unterzeichnen, die den Wahlvorschlag gegenüber den Behörden vertreten. \*
 
 ###### § 37 Inhaltliche Erfordernisse
 
@@ -596,7 +598,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Wahlvorschläge für den zweiten Wahlgang können von den Vertreterinnen oder Vertretern der Vorschläge für den ersten Wahlgang ohne Mitwirkung der übrigen Unterzeichnenden eingereicht werden.
 
-<sup>2</sup> Neue Wahlvorschläge müssen von mindestens 30 Stimmberechtigten unterzeichnet sein. Sie haben den Erfordernissen von § 37 zu entsprechen.
+<sup>2</sup> Neue Wahlvorschläge müssen den Anforderungen der §§ 36 und 37 entsprechen. \*
 
 <sup>3</sup> Alle Wahlvorschläge müssen bis spätestens Mittwoch, 12.00 Uhr, nach dem ersten Wahlgang im Besitz des Büros für Wahlen und Abstimmungen sein. \*
 
@@ -721,7 +723,7 @@ Beim Regierungsrat kann Beschwerde erhoben werden:
 
 ###### § 87 Ausübung des Mandates
 
-<sup>1</sup> Sofern einer Beschwerde nicht ausdrücklich die aufschiebende Wirkung erteilt wird, haben die Gewählten bis zur Aufhebung der Wahl Sitz und Stimme. \*
+<sup>1</sup> Die gemäss § 56 gewählten Mitglieder des Grossen Rates haben bis zur Aufhebung der Wahl Sitz und Stimme. \*
 
 <sup>2</sup> In den übrigen Fällen üben die Gewählten ihr Amt bis zur Aufhebung der Wahl aus, sofern der gemäss § 81 oder § 84 erhobenen Beschwerde nicht die aufschiebende Wirkung erteilt wird. \*
 
@@ -795,7 +797,6 @@ KB 16.11.1994
 | 21.09.2011 | 06.11.2011 | § 76c | totalrevidiert | - |
 | 13.11.2013 | 01.01.2015 | § 1 Abs. 1, lit. c) | geändert | - |
 | 13.11.2013 | 22.06.2014 | § 3 | totalrevidiert | - |
-| 13.11.2013 | 22.06.2014 | § 3 Abs. 1 | geändert | KB 09.04.2014 |
 | 13.11.2013 | 01.01.2015 | § 9 Abs. 1 | geändert | - |
 | 13.11.2013 | 01.01.2015 | § 9 Abs. 3 | eingefügt | - |
 | 13.11.2013 | 01.01.2015 | § 11 Abs. 2<sup>bis</sup> | eingefügt | - |
@@ -811,6 +812,8 @@ KB 16.11.1994
 | 13.11.2013 | 15.03.2015 | § 77a | eingefügt | - |
 | 13.11.2013 | 22.06.2014 | § 87 Abs. 2 | geändert | - |
 | 03.06.2015 | 30.12.2015 | § 31 Abs. 1, lit. c) | geändert | KB 06.06.2015 |
+| 09.03.2016 | 24.04.2016 | § 36 Abs. 5 | eingefügt | KB 12.03.2016 |
+| 09.03.2016 | 24.04.2016 | § 72 Abs. 2 | geändert | KB 12.03.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -819,7 +822,6 @@ KB 16.11.1994
 | Erlass | 21.04.1994 | 30.12.1994 | Erstfassung | KB 16.11.1994 |
 | § 1 Abs. 1, lit. c) | 13.11.2013 | 01.01.2015 | geändert | - |
 | § 3 | 13.11.2013 | 22.06.2014 | totalrevidiert | - |
-| § 3 Abs. 1 | 13.11.2013 | 22.06.2014 | geändert | KB 09.04.2014 |
 | § 4 Abs. 3 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 4 Abs. 4 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 5 Abs. 2 | 21.09.2011 | 06.11.2011 | aufgehoben | - |
@@ -846,6 +848,7 @@ KB 16.11.1994
 | § 34 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
 | § 35 Abs. 1 | 27.06.2007 | 13.09.2007 | geändert | - |
 | § 35 Abs. 2 | 21.09.2011 | 06.11.2011 | aufgehoben | - |
+| § 36 Abs. 5 | 09.03.2016 | 24.04.2016 | eingefügt | KB 12.03.2016 |
 | § 38 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
 | § 39 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
 | § 40 Abs. 1 | 27.06.2007 | 13.09.2007 | geändert | - |
@@ -865,6 +868,7 @@ KB 16.11.1994
 | § 68 | 13.11.2013 | 01.01.2015 | totalrevidiert | - |
 | § 70 Abs. 2 | 21.09.2011 | 06.11.2011 | eingefügt | - |
 | § 71 Abs. 2 | 21.09.2011 | 06.11.2011 | eingefügt | - |
+| § 72 Abs. 2 | 09.03.2016 | 24.04.2016 | geändert | KB 12.03.2016 |
 | § 72 Abs. 3 | 27.06.2007 | 13.09.2007 | eingefügt | - |
 | Titel 4.C.II.I. | 21.09.2011 | 06.11.2011 | geändert | - |
 | § 76 | 21.09.2011 | 06.11.2011 | totalrevidiert | - |
