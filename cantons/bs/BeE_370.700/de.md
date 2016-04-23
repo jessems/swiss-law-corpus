@@ -3,191 +3,400 @@ jurisdiction: "BS"
 number: "BeE 370.700"
 title: "Reglement für das Gartenbad Bettingen"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20370.700/versions/2120/show_as_json"
+version: "2016-04-24"
+source: "https://www.lexfind.ch/tolv/21942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5008"
-format: "lexwork"
+format: "pdf"
 ---
+
+Gartenbad: Reglement
 
 BeE 370.700
 
-Reglement für das Gartenbad Bettingen
-
-Vom 13. Februar 2012 (Stand 1. Mai 2012)
-
+Reglement für das Gartenbad Bettingen (GartenbadReglement)
+Vom 18. April 2016 (Stand 24. April 2016)
 Der Gemeinderat Bettingen,
-
-gestützt auf § 32 Abs. 1 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985[^1],
-
+gestützt auf § 32 Abs. 1 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 1),
 beschliesst:
 
-###### § 1 Öffnungszeiten
-
-<sup>1</sup> Das Gartenbad ist in der Regel von Mitte Mai bis Mitte September geöffnet.
-
-<sup>2</sup> Der Gemeinderat legt die Betriebs- und Öffnungszeiten fest. Beginn und Schluss der Badesaison werden auf der Homepage der Gemeinde Bettingen und der Riehener Zeitung publiziert.
-
-<sup>3</sup> Bei ungünstiger Witterung (Regen, niedrige Wasser- /Aussentemperaturen), besonderen Anlässen und Vorkommnissen sowie Reinigungs- und Unterhaltsarbeiten können die Öffnungszeiten durch die Betriebsleiterin oder den Betriebsleiter vorübergehend eingeschränkt oder eingestellt werden.
-
-<sup>4</sup> Es ist untersagt, das Schwimmbad ausserhalb der Öffnungszeiten zu betreten.
-
-<sup>5</sup> Nächtliche Besucherinnen und Besucher werden verzeigt.
-
-###### § 2 Gebühren
-
-<sup>1</sup> Die Gebühren für die Benützung des Gartenbades und dessen Einrichtungen werden durch den Gemeinderat wie folgt festgelegt:
-
-<sup>2</sup> Die Eintrittsgebühren für Kinder (6.–15. Altersjahr) betragen:
-
-- 1. Einmaliger Eintritt
-- 2. Couponheft mit 10 Eintritten
-- 3. Saisonabonnement Auswärtige
-- 4. Saisonabonnement Einwohnerinnen und Einwohner Bettingen
-- 5. Für Kinder unter sechs Jahren wird keine Eintrittsgebühr erhoben.
-
-<sup>3</sup> Die Eintrittsgebühren für Erwachsene (ab 16. Altersjahr) betragen:
-
-- 1. Einmaliger Eintritt
-- 2. Couponheft mit 10 Eintritten
-- 3. Saisonabonnement Auswärtige
-- 4. Saisonabonnement Einwohnerinnen und Einwohner Bettingen
-
-<sup>4</sup> Die Eintrittsgebühren für Lernende, Studentinnen und Studenten (gegen Ausweis) sowie für AHV/IV-Rentnerinnen und -Rentner (gegen Ausweis) betragen:
-
-- 1. Einmaliger Eintritt
-- 2. Couponheft mit 10 Eintritten
-- 3. Saisonabonnement Auswärtige
-- 4. Saisonabonnement Einwohnerinnen und Einwohner Bettingen.
-
-<sup>5</sup> Reduzierte Abendeintritte – jeweils 1 Stunde vor Betriebsschluss:
-
-- 1. Einmaliger Eintritt Kinder (6.–15. Altersjahr)
-- 2. Einmaliger Eintritt Erwachsene
-
-<sup>6</sup> Die Miete für ein Schloss beträgt CHF 2 plus Depot CHF 5. Die Miete für ein Saisonkästchen beträgt CHF 30. Für Diebstahl und Sachbeschädigung wird nicht gehaftet.
-
-<sup>7</sup> Die Miete für Liegestühle beträgt pro Tag CHF 5 plus Depot CHF 10. Die Miete für Tischtennisschläger beträgt pro halbe Stunde CHF 1 plus Depot CHF 10.
-
-<sup>8</sup> Der Gemeinderat kann die Gebühren aufgrund der jährlichen Teuerung anpassen.
-
-###### § 3 Zutrittsbeschränkung
-
-<sup>1</sup> Das Schwimmbad darf nicht betreten:
-
-- 1. wer alkoholisiert ist oder unter Drogeneinfluss steht,
-- 2. wer an einer durch Körperkontakt oder im Wasser übertragbaren Krankheit leidet,
-- 3. wer wegen mangelnder Körperpflege die Hygiene gefährdet,
-- 4. wer durch sein Verhalten Anstoss erregt,
-- 5. wer weggewiesen wurde oder wem es durch Verfügung verboten ist.
-
-<sup>2</sup> Das Aufsichtspersonal übt die Zutrittskontrolle im Gartenbad aus und kann mitgebrachte Gepäckstücke auf alkoholische Getränke, Betäubungsmittel oder Drogen kontrollieren. Es sorgt für einen geordneten Badebetrieb und kann die hierzu notwendigen Anordnungen erlassen.
-
-<sup>3</sup> Das Aufsichtspersonal ist befugt, Personen, die gegen die allgemeine Ordnung verstossen, aus dem Gartenbad auszuschliessen. Es kann Anträge auf begrenztes oder definitives Eintrittsverbot bei der zuständigen Ressortvorsteherin oder beim zuständigen Ressortvorsteher oder bei der Gemeindeverwalterin oder beim Gemeindeverwalter stellen.
-
-<sup>4</sup> Der Ausschluss gilt für die gesamte Dauer des gelösten Eintrittes. Bei Saisonabonnementsbesitzerinnen und -besitzern entscheidet das Aufsichtspersonal, ob der Ausschluss nur für einen Tag gilt oder ob bei der zuständigen Ressortvorsteherin oder beim zuständigen Ressortvorsteher oder bei der Gemeindeverwalterin oder beim Gemeindeverwalter Antrag auf definitives Eintrittsverbot gestellt wird. Der Eintrittspreis wird nicht zurückerstattet.
-
-###### § 4 Kleinkinder
-
-<sup>1</sup> Vorschulpflichtige Kinder dürfen sich nur in Begleitung und unter ständiger Aufsicht durch Erwachsene oder Schülerinnen und Schüler im Alter von mindestens 12 Jahren im Schwimmbad aufhalten. Für unbeaufsichtigte Kinder im Gartenbadareal wird jede Haftung abgelehnt.
-
-###### § 5 Schulen
-
-<sup>1</sup> Schulklassen haben das Gartenbad nach telefonischer Anmeldung bei der Betriebsleiterin oder beim Betriebsleiter unter Führung ihrer Lehrerin oder ihres Lehrers geschlossen zu betreten und zu verlassen.
-
-<sup>2</sup> Klassen der Gemeindeschulen Bettingen-Riehen bezahlen keine Eintrittsgebühr. Der Einlass beschränkt sich auf höchstens 2 Schulklassen.
-
-<sup>3</sup> Alle übrigen Schulklassen bezahlen eine Pauschale von CHF 2 pro Person.
-
-<sup>4</sup> Beim Besuch von Schulklassen sprechen sich die begleitende Lehrkraft und die Bademeisterin oder der Bademeister über die Aufsicht ab.
-
-###### § 6 Vereine und Veranstaltungen
-
-<sup>1</sup> Für die Benützung des Gartenbades durch Vereine zu Übungszwecken oder für sportliche und andere Veranstaltungen erteilt die Betriebsleiterin oder der Betriebsleiter die Bewilligung.
-
-###### § 7 Sicherheit
-
-<sup>1</sup> Nichtschwimmerinnen und Nichtschwimmern ist der Aufenthalt im Schwimmerabteil untersagt.
-
-<sup>2</sup> Das Springen ins Schwimmbecken darf nur an den dafür vorgesehenen Stellen erfolgen und geschieht auf eigene Gefahr. Die Springenden haben sich zu überzeugen, dass der Sprung ohne Gefährdung anderer Badender ausgeführt werden kann.
-
-<sup>3</sup> Das Aufsichtspersonal kann bei regem Betrieb weitere Einschränkungen vornehmen, insbesondere der Erlass eines Benutzungsverbotes des Sprungbretts.
-
-<sup>4</sup> An Epilepsie leidende und andere besonders gefährdete Personen ohne dauernde Begleitung dürfen die Badezone nur nach Verständigung mit dem Aufsichtspersonal betreten.
-
-###### § 8 Unfälle und Beschädigungen
-
-<sup>1</sup> Bei Unfällen ist unverzüglich die Bademeisterin oder der Bademeister zu benachrichtigen.
-
-<sup>2</sup> Verunreinigungen oder Beschädigungen sind umgehend dem Badepersonal zu melden. Die Kosten für die Behebung von Verunreinigungen und Beschädigungen sind von der Verursacherin oder vom Verursacher zu tragen. Bei minderjährigen Kindern haften die Eltern oder die gesetzliche Vertreterin oder der gesetzliche Vertreter.
-
-###### § 9 Wertgegenstände
-
-<sup>1</sup> Für Wertgegenstände haften weder das Badepersonal noch die Einwohnergemeinde Bettingen. Zur Vermeidung von Diebstählen wird den Badegästen empfohlen, ein abschliessbares Garderobekästchen zu benützen oder Wertsachen bei der Kasse zu deponieren.
-
-<sup>2</sup> Fundgegenstände sind an der Kasse abzugeben und können von der rechtmässigen Besitzerin oder vom rechtmässigen Besitzer dort abgeholt werden.
-
-###### § 10 Allgemeine Ordnung
-
-<sup>1</sup> Die Besucherinnen und Besucher des Gartenbades haben auf die anderen Badegäste Rücksicht zu nehmen und zu den Anlagen Sorge zu tragen. Der benutzte Liegeplatz ist sauber zu verlassen; Papier und andere Abfälle sind in die hierfür aufgestellten Behälter zu werfen.
-
-<sup>2</sup> Das Baden in Unterhosen oder halblangen Strassenhosen ist aus hygienischen Gründen nicht gestattet.
-
-<sup>3</sup> Die Badegäste müssen so bekleidet sein, dass das allgemeine sittliche Empfinden nicht verletzt wird.
-
-<sup>4</sup> Das An- und Auskleiden soll in den Garderobenräumen erfolgen.
-
-<sup>5</sup> Die Badenden haben sich vor Benützung des Bassins abzuduschen und ihre Füsse in den Fusswaschbecken zu waschen.
-
-<sup>6</sup> Jede Verunreinigung des Wassers ist zu vermeiden.
-
-<sup>7</sup> Die Badegäste müssen aufeinander Rücksicht nehmen und vermeidbare Belästigungen unterlassen. Es ist insbesondere untersagt:
-
-- 1. das Mitbringen von Tieren
-- 2. Fahrzeuge, Rollschuhe oder Rollbretter zu benützen
-- 3. Badegäste zu belästigen, insbesondere zu bespritzen, unterzutauchen und ins Bassin zu werfen
-- 4. in den Garderoben und Kabinen, im Wasser und auf den Bassin-Umgängen zu rauchen, zu essen und zu trinken
-- 5. in den Bassins und Fusswaschbecken Seife zu verwenden
-- 6. offene Feuer zu entfachen und Kochapparate zu gebrauchen
-- 7. Personen ohne deren Zustimmung oder zu Erwerbszwecken zu filmen, zu fotografieren oder sonst wie Aufnahmen von ihnen zu machen
-- 8. alkoholische Getränke mitzubringen oder zu konsumieren
-- 9. in störender Weise zu musizieren oder Musikapparate laufen zu lassen
-- 10. die Alarmsirene oder Rettungseinrichtungen zu missbrauchen
-- 11. das Ballspielen oder andere Spiele, die Personen oder Pflanzen schädigen können
-- 12. das Rennen im Bereich der Bassinränder
-- 13. auf Bäume, Einrichtungen und Dächer zu klettern.
-
-###### § 11 Haftung
-
-<sup>1</sup> Die Gemeinde übernimmt keine Haftung für Verlust oder Beschädigungen von mitgebrachten Gegenständen.
-
-<sup>2</sup> Bei Unfällen tritt eine Haftung nach Art. 58 OR ein, wenn Mängel an Einrichtungen oder Verschulden des Personals nachgewiesen werde können.
-
-###### § 12 Organisation
-
-<sup>1</sup> Das Gartenbad wird von der Einwohnergemeinde Bettingen betrieben.
-
-<sup>2</sup> Die Einwohnergemeinde trifft alle für den Betrieb des Gartenbades erforderlichen Anforderungen.
-
-<sup>3</sup> Die Aufgaben, Pflichten und Befugnisse der Badmeisterinnen oder Badmeister sind in einem Merkblatt festgehalten.
-
-<sup>4</sup> Wünsche, Anregungen und Beschwerden betreffend des Schwimmbadpersonals, den Betrieb und die Einrichtungen des Gartenbades sind an die Gemeindekanzlei oder die ressortverantwortliche Gemeinderätin bzw. den ressortverantwortlichen Gemeinderat zu richten.
-
-*Schlussbestimmung*
-
-Dieses Reglement ist zu publizieren; es wird am 1. Mai 2012 wirksam. Auf den gleichen Zeitpunkt wird das Reglement für das Gartenbad vom 27. Januar 2004 aufgehoben.
-
-KB 25.02.2012
-
-# Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
-|---|---|---|---|---|
-| 13.02.2012 | 01.05.2012 | Erlass | Erstfassung | KB 25.02.2012 |
-
-# Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
-|---|---|---|---|---|
-| Erlass | 13.02.2012 | 01.05.2012 | Erstfassung | KB 25.02.2012 |
-
-[^1]: BeE 111.100.
+§ 1
+
+Öffnungszeiten
+
+Der Gemeinderat legt die Betriebs- und Öffnungszeiten fest. Beginn
+und Schluss der Badesaison werden auf der Homepage der Gemeinde
+Bettingen publiziert; ebenso können diese Informationen bei der
+Gemeindeverwaltung eingesehen werden.
+2
+Die Betriebsleitung kann aufgrund der Wetterverhältnisse oder bei
+besonderen Anlässen und Vorkommnissen sowie für Reinigungs- und
+Unterhaltsarbeiten die Öffnungszeiten vorübergehend einschränken,
+verlängern oder einstellen. Auch kann die Nutzung einzelner Bereiche
+des Gartenbads eingeschränkt werden.
+3
+Das Betreten des Gartenbads ausserhalb der Öffnungszeiten ist verboten und kann mit Busse geahndet werden.
+1
+
+§ 2
+
+Gebühren
+
+Der Gemeinderat legt die Gebühren für die Benützung des Gartenbads und dessen Einrichtungen in einem Anhang zu diesem Reglement fest. Diese können jederzeit der Teuerung angepasst werden.
+2
+Der Gemeinderat kann weitere Vergünstigungen im Rahmen der
+Bewegungs- und Gesundheitsförderung gewähren.
+3
+Ein Verlust des Saisonabonnements wird nicht ersetzt.
+4
+Bei Nichtgebrauch des Saisonabonnements besteht kein Anspruch
+auf Rückerstattung.
+1
+
+§ 3
+1
+
+1)
+
+Zutrittsbeschränkungen
+
+Das Gartenbad darf nicht betreten:
+1.
+wer alkoholisiert ist, unter Drogeneinfluss steht oder unter
+Einfluss anderer berauschender Mittel sich selbst oder andere
+Gäste gefährdet;
+2.
+wer offene Wunden hat oder an übertragbaren Krankheiten
+leidet;
+3.
+wer wegen mangelnder Körperpflege die Hygiene gefährdet;
+4.
+wer durch sein Verhalten Anstoss erregt;
+
+BeE 111.100
+
+1
+
+BeE 370.700
+
+Bettingen: Einwohnergemeinde
+
+5.
+
+wer weggewiesen wurde oder wem es durch Verfügung verboten ist, das Gartenbad zu betreten;
+6.
+wer Tiere mit sich führt; ausgenommen sind Personen mit
+Assistenzhunden.
+2
+Kinder unter acht Jahren haben nur in Begleitung von Erwachsenen
+oder Jugendlichen ab 14 Jahren Zutritt. Das Badepersonal kann zur
+Alterskontrolle einen Ausweis verlangen.
+3
+Das Badepersonal übt die Zutrittskontrolle im Gartenbad aus und
+kann mitgebrachte Gepäckstücke auf alkoholische Getränke, Betäubungsmittel oder Drogen kontrollieren. Es sorgt für einen geordneten
+Badebetrieb und kann die hierzu notwendigen Weisungen erteilen.
+4
+Das Badepersonal ist befugt, sämtliche Anlageteile jederzeit zu
+kontrollieren und zu beaufsichtigen. Die Privatsphäre der Badegäste
+ist dabei zu wahren.
+§ 4
+
+Sanktionen
+
+Die Betriebsleitung ist befugt, Personen zu verwarnen oder aus dem
+Gartenbad wegzuweisen, die gegen dieses Reglement oder gegen Weisungen des Badepersonals verstossen. Bei Abwesenheit der Betriebsleitung ist das Badepersonal für die Wegweisung zuständig.
+2
+Zur Durchsetzung einer Wegweisung kann die Betriebsleitung bzw.
+das Badepersonal die Hilfe der Polizei in Anspruch nehmen.
+3
+Die Gemeindeverwalterin oder der Gemeindeverwalter sowie die
+bereichsleitende Gemeinderätin oder der bereichsleitende Gemeinderat kann auf Antrag der Betriebsleitung ein zeitlich begrenztes Zutrittsverbot aussprechen und entscheidet bei Inhaberinnen oder Inhabern von Saisonabonnementen, wie lange das Zutrittsverbot gilt.
+4
+Die Gemeindeverwalterin oder der Gemeindeverwalter sowie die
+bereichsleitende Gemeinderätin oder der bereichsleitende Gemeinderat kann nach Anhörung der betroffenen Person ein definitives Zutrittsverbot erlassen.
+5
+Bei Zutrittsverboten wird der Eintrittspreis nicht zurückerstattet.
+6
+Gegen definitive Zutrittsverbote kann beim Gemeinderat innert 10
+Tagen seit deren Eröffnung Rekurs erhoben werden; innert 30 Tagen
+vom gleichen Zeitpunkt an gerechnet, hat die Rekursbegründung zu
+erfolgen. Der Gemeinderat entscheidet endgültig.
+1
+
+§ 5
+
+Schulklassen
+
+Schulklassen haben das Gartenbad nach Anmeldung beim zuständigen Badepersonal unter Führung ihrer Lehrkräfte geschlossen zu
+betreten und zu verlassen.
+2
+Der Einlass beschränkt sich auf höchstens zwei Schulklassen.
+3
+Beim Besuch von Schulklassen sprechen sich die begleitende Lehrkraft und das zuständige Badepersonal über die Aufsicht ab. Die Verantwortung für die Schülerinnen und Schüler verbleibt in jedem Fall
+bei der Lehrkraft.
+1
+
+2
+
+Gartenbad: Reglement
+
+§ 6
+
+BeE 370.700
+
+Bewilligungspflicht
+
+Für die Benützung des Gartenbades zu Trainingszwecken sowie für
+sportliche und andere Veranstaltungen erteilt die Betriebsleitung die
+Bewilligung.
+2
+Das Verteilen und der Verkauf von Waren und Produkten sowie von
+Prospekten und anderen Drucksachen ist untersagt. Ausnahmen können von der Betriebsleitung bewilligt werden.
+1
+
+§ 7
+
+Sicherheit
+
+Nichtschwimmerinnen und Nichtschwimmern ist der Aufenthalt im
+Schwimmerabteil untersagt.
+2
+Das Springen ins Schwimmbecken darf nur an den dafür vorgesehenen Stellen erfolgen und geschieht auf eigene Gefahr. Die Springenden haben sich zu überzeugen, dass der Sprung ohne Gefährdung
+anderer Badegäste ausgeführt werden kann.
+3
+Das Badepersonal kann bei regem Betrieb weitere Einschränkungen
+vornehmen.
+4
+Personen, die sich wegen körperlichen oder geistigen Beeinträchtigungen nicht sicher bewegen oder sich gefährden können (z.B. Epilepsie), sollen die Badezone zusammen mit einer geeigneten Begleitperson betreten oder das zuständige Badepersonal verständigen.
+1
+
+§ 8
+
+Haftung und Fundgegenstände
+
+Die Benutzung des Gartenbads erfolgt auf eigene Gefahr. Bei Unfällen tritt eine Haftung des Gartenbadbetriebes nur ein, wenn Mängel
+an Einrichtungen oder Verschulden des Personals nachgewiesen werden können.
+2
+Für unbeaufsichtigte Kinder im Gartenbadareal wird jede Haftung
+abgelehnt.
+3
+Für Verlust, Diebstahl oder Beschädigungen von mitgebrachten Gegenständen wird jede Haftung abgelehnt.
+4
+Fundgegenstände sind an der Kasse abzugeben und können von der
+rechtmässigen Besitzerin oder vom rechtmässigen Besitzer dort abgeholt werden.
+5
+Verunreinigungen oder Beschädigungen sind umgehend dem Badepersonal zu melden. Die Kosten für die Behebung von Verunreinigungen und Beschädigungen sind von der Verursacherin oder dem Verursacher zu tragen.
+1
+
+§ 9
+
+Allgemeine Verhaltensregeln
+
+Die Badegäste haben aufeinander Rücksicht zu nehmen und den
+Anlagen Sorge zu tragen. Der benutzte Liegeplatz ist sauber zu verlassen; Papier und andere Abfälle sind in die hierfür aufgestellten Behälter zu werfen.
+2
+Das Baden ist aus hygienischen Gründen ausschliesslich mit ordentlicher Badebekleidung aus Synthetikmaterialien (z.B. Bikini, Badekleid, Badehose oder kurze Badeshorts ohne Taschen, keine Unterwäsche, keine Bermudas) erlaubt.
+1
+
+3
+
+BeE 370.700
+
+Bettingen: Einwohnergemeinde
+
+Das Verhalten und die Badebekleidung darf das allgemeine sittliche
+Empfinden nicht verletzen.
+4
+Das An- und Auskleiden erfolgt in den Garderoberäumen.
+5
+Aus hygienischen Gründen ist das Duschen vor dem Baden obligatorisch.
+6
+Jede Verunreinigung des Wassers ist zu vermeiden.
+7
+Es ist insbesondere untersagt:
+3
+
+1.
+2.
+
+Tiere mitzubringen (vorbehältlich Assistenzhunde);
+mitgebrachte Lebensmittel im Kioskareal oder an den vorgesehenen Tischen und Stühlen zu konsumieren;
+3.
+Fahrzeuge, Rollschuhe oder Rollbretter zu benützen;
+4.
+Badegäste zu belästigen, insbesondere zu bespritzen, unterzutauchen und ins Bassin zu werfen;
+5.
+in den Garderoben und Kabinen, im Wasser und im Beckenbereich zu rauchen, zu essen und zu trinken;
+6.
+in den Bassins Seife zu verwenden;
+7.
+offene Feuer zu entfachen und Kochapparate zu gebrauchen;
+8.
+Personen ohne deren Zustimmung oder zu Erwerbszwecken
+zu filmen, zu fotografieren oder sonst wie Aufnahmen von ihnen zu machen;
+9.
+alkoholische Getränke mitzubringen oder zu konsumieren;
+10.
+in störender Weise zu musizieren oder elektronische Unterhaltungsgeräte abzuspielen;
+11.
+die Alarmsirene oder Rettungseinrichtungen zu missbrauchen;
+12.
+Ball oder andere Spiele, die Personen oder Pflanzen schädigen können, zu spielen;
+13.
+im Beckenbereich zu rennen;
+14.
+auf Bäume, Einrichtungen und Dächer zu klettern.
+8
+Das Badepersonal ist befugt, jederzeit ergänzende Regelungen für
+die Nutzung der jeweiligen Anlage festzusetzen und den Badegästen
+entsprechende Anweisungen zu erteilen.
+§ 10
+
+Organisation
+
+Die Einwohnergemeinde Bettingen betreibt das Gartenbad Bettingen.
+2
+Die Einwohnergemeinde Bettingen trifft alle für den Betrieb des
+Gartenbades erforderlichen Anordnungen.
+3
+Wünsche, Anregungen und Beschwerden über die Arbeitsausführung
+und Anordnungen des Badepersonals sind schriftlich an die Betriebsleitung Gartenbad zu richten.
+4
+Beschwerden gegen Entscheide und Anordnungen der Betriebsleitung sind schriftlich an den Gemeinderat zu richten.
+5
+Der Gemeinderat entscheidet endgültig.
+1
+
+4
+
+Gartenbad: Reglement
+
+BeE 370.700
+
+Schlussbestimmung
+Dieses Reglement ist zu publizieren; es wird sofort wirksam.
+
+5
+
+Gartenbad: Reglement
+
+Anhang
+
+BeE 370.700
+
+Anhang I: Gebührentarif Gartenbad Bettingen
+
+1. Einzeleintritte
+a) Kinder und Jugendliche (6 bis 16 Jahre)
+b) Schülerinnen und Schüler, Lehrlinge und
+Studierende (gegen Ausweis)
+c) Erwachsene (ab 16 Jahren)
+d) AHV/IV-Rentnerinnen und -Rentner
+(gegen Ausweis)
+
+CHF
+2.00
+4.00
+
+2. Einzeleintritte für die letzte Stunde
+a) Kinder und Jugendliche (6 bis 16 Jahre)
+b) Schülerinnen und Schüler, Lehrlinge und
+Studierende (gegen Ausweis)
+c) Erwachsene (ab 16 Jahren)
+d) AHV/IV-Rentnerinnen und -Rentner
+(gegen Ausweis)
+
+CHF
+1.50
+2.50
+
+3. 10er-Couponhefte (übertragbar)
+a) Kinder und Jugendliche (6 bis 16 Jahre)
+b) Schülerinnen und Schüler, Lehrlinge und
+Studierende (gegen Ausweis)
+c) Erwachsene (ab 16 Jahren)
+d) AHV/IV-Rentnerinnen und -Rentner
+(gegen Ausweis)
+
+CHF
+15.00
+35.00
+
+4. Saisonabonnemente (nicht übertragbar)
+a) Kinder und Jugendliche (6 bis 16 Jahre)
+b) Schülerinnen und Schüler, Lehrlinge und
+Studierende (gegen Ausweis)
+c) Erwachsene (ab 16 Jahren)
+d) AHV/IV-Rentnerinnen und -Rentner
+(gegen Ausweis)
+
+CHF
+40.00
+55.00
+
+5. Saisonabonnemente für Einwohnerinnen und
+Einwohner Bettingen (nicht übertragbar)
+a) Kinder und Jugendliche (6 bis 16 Jahre)
+b) Schülerinnen und Schüler, Lehrlinge und
+Studierende (gegen Ausweis)
+c) Erwachsene (ab 16 Jahren)
+d) AHV/IV-Rentnerinnen und -Rentner
+(gegen Ausweis)
+
+CHF
+
+5.00
+4.00
+
+3.50
+2.50
+
+45.00
+35.00
+
+80.00
+55.00
+
+20.00
+35.00
+55.00
+35.00
+
+6. Saisonabonnement für Geschäftsbetriebe mit
+Standort in Bettingen (nur betriebsintern übertragbar, gegen Ausweis)
+
+CHF
+80.00
+
+7. Mietgegenstände
+a) Schloss
+b) Saisonkästchen
+c) Liegestühle proTag
+d) Tischtennisschläger pro 30 Min.
+
+CHF
+2.00
+30.00
+5.00
+1.00
+1
+
+BeE 370.700 Anhang
+
+Bettingen: Einwohnergemeinde
+
+8. Depotkosten
+a) Schloss
+b) Liegestuhl
+c) Tischtennisschläger
+9. Schulklassen
+a) Klassen der Gemeindeschulen Bettingen und
+Riehen bezahlen keine Eintrittsgebühr.
+b) Alle übrigen Schulklassen bezahlen eine
+Pauschale von CHF 2.00 pro Person.
+
+2
+
+CHF
+5.00
+10.00
+10.00
