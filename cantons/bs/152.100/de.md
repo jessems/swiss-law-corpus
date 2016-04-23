@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2015-10-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3604/show_as_json"
+version: "2016-04-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3783/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 25. Oktober 2015)
+Vom 29. Juni 2006 (Stand 24. April 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -341,7 +341,9 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> In der Form einer Motion kann jedes Mitglied des Grossen Rates oder eine ständige Kommission den Antrag stellen, es sei der Regierungsrat zu verpflichten, dem Grossen Rat eine Vorlage zur Änderung der Verfassung oder zur Änderung eines bestehenden oder zum Erlass eines neuen Gesetzes oder eines Grossratsbeschlusses zu unterbreiten.
 
-<sup>2</sup> Motionen können sich nicht auf den ausschliesslichen Zuständigkeitsbereich des Regierungsrates oder den an ihn delegierten Rechtssetzungsbereich beziehen.
+<sup>1<sup>bis</sup></sup> In der Form einer Motion kann zudem jedes Mitglied des Grossen Rates oder eine ständige Kommission den Antrag stellen, es sei der Regierungsrat zu verpflichten, eine Massnahme zu ergreifen. Ist der Regierungsrat für die Massnahme zuständig, so trifft er diese oder unterbreitet dem Grossen Rat den Entwurf eines Erlasses gemäss Abs. 1, mit dem die Motion umgesetzt werden kann. \*
+
+<sup>2</sup> Unzulässig ist eine Motion, die auf den verfassungsrechtlichen Zuständigkeitsbereich des Regierungsrates, auf einen Einzelfallentscheid, auf einen in gesetzlich geordnetem Verfahren zu treffenden Entscheid oder einen Beschwerdeentscheid einwirken will. \*
 
 <sup>3</sup> Tritt der Rat auf die Motion ein, so gibt er dem Regierungsrat Gelegenheit, innert drei Monaten dazu Stellung zu nehmen, insbesondere zur Frage der rechtlichen Zulässigkeit des Begehrens.
 
@@ -355,7 +357,7 @@ erlässt folgendes Gesetz:
 
 <sup>4</sup> Der Grosse Rat kann jederzeit bei der Beratung eines Zwischenberichtes des Regierungsrates entscheiden, ob die Motion zur weiteren Bearbeitung an eine Grossratskommission zu überweisen oder ob sie abzuschreiben sei.
 
-<sup>5</sup> Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die darin verlangte Vorlage unterbreitet. Mit dem Eintreten auf die Vorlage entscheidet der Grosse Rat gleichzeitig über die Abschreibung der Motion.
+<sup>5</sup> Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die darin verlangte Vorlage unterbreitet oder die Massnahme trifft. Mit dem Eintreten auf die Vorlage oder den Bericht über die Umsetzung der Massnahme entscheidet der Grosse Rat gleichzeitig über die Abschreibung der Motion. \*
 
 ## (3.)II. Anzug
 
@@ -770,6 +772,9 @@ KB 05.07.2006
 | 09.09.2015 | 25.10.2015 | § 38 Abs. 2 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 38 Abs. 3 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 41 Abs. 1 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 24.04.2016 | § 42 Abs. 1<sup>bis</sup> | eingefügt | KB 12.03.2016 |
+| 09.09.2015 | 24.04.2016 | § 42 Abs. 2 | geändert | KB 12.03.2016 |
+| 09.09.2015 | 24.04.2016 | § 43 Abs. 5 | geändert | KB 12.03.2016 |
 | 09.09.2015 | 25.10.2015 | § 52 Abs. 2 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 60 Abs. 3 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 74 Abs. 1 | geändert | KB 12.09.2015 |
@@ -804,6 +809,9 @@ KB 05.07.2006
 | § 38 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 38 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 41 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 42 Abs. 1<sup>bis</sup> | 09.09.2015 | 24.04.2016 | eingefügt | KB 12.03.2016 |
+| § 42 Abs. 2 | 09.09.2015 | 24.04.2016 | geändert | KB 12.03.2016 |
+| § 43 Abs. 5 | 09.09.2015 | 24.04.2016 | geändert | KB 12.03.2016 |
 | § 46 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 46 Abs. 2 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 47 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
