@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160423/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160423-it-pdf-a.pdf"
+version: "2016-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160425-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 23 aprile 2016)
+del 18 novembre 2015 (Stato 25 aprile 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -266,8 +266,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016
-(RU 2016 1045), del 31 mar. 2016 (RU 2016 1047) e del 21 apr. 2006, in vigore
-dal 23 apr. 2016 (RU 2016 1203).
+(RU 2016 1045), del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203)
+e dell’8 apr. 2016, in vigore dal 25 apr. 2016 (RU 2016 1179).
 
 4
 
@@ -436,9 +436,9 @@ di Macedonia e dalla Serbia e Montenegro, versione di GU L 321 del
 Decisione 2004/211/CE della Commissione, del 6 gennaio 2004, che
 stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
 terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
-nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 del 11.3.2004,
+nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell'11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
-2015/1009, GU L 161 del 26.6.2015, pag. 22.
+2016/361, GU L 67 del 12.3.2016, pag. 57.
 
 6
 
