@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160425-it-pdf-a.pdf"
+version: "2016-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 25 aprile 2016)
+del 18 novembre 2015 (Stato 26 aprile 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -266,8 +266,9 @@ della GU L 195 del 2.6.2004, pag. 12.
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016
-(RU 2016 1045), del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203)
-e dell’8 apr. 2016, in vigore dal 25 apr. 2016 (RU 2016 1179).
+(RU 2016 1045), del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203),
+dell’8 apr. 2016 (RU 2016 1179) e del 19 apr. 2016, in vigore dal 26 apr. 2016 (RU 2016
+1201).
 
 4
 
@@ -770,12 +771,14 @@ stabilisce le garanzie sanitarie per il trasporto di equidi attraverso i
 territori elencati nell’allegato I della direttiva 97/78/CE del Consiglio,
 versione della GU L 32 del 4.2.2010, pag. 9.
 
-59. Regolamento (UE) Regolamento (UE) n. 206/2010 della Commissione, del 12 marzo
+59. Regolamento (UE) Regolamento (UE) n. 206/2010 della Commissione, del
 n. 206/2010
-2010, che istituisce elenchi di paesi terzi, territori o loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni
-fresche e che definisce le condizioni di certificazione veterinaria,
-GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal regolamento
-di esecuzione (UE) 2015/604, GU L 100 del 17.4.2015, pag. 60.
+12 marzo 2010, che istituisce elenchi di paesi terzi, territori o loro
+parti autorizzati a introdurre nell’Unione europea determinati animali
+e carni fresche e che definisce le condizioni di certificazione
+veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
+regolamento di esecuzione (UE) 2016/535, GU L 89 del 6.4.2016,
+pag. 8.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
