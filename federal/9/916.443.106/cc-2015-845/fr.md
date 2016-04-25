@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160425-fr-pdf-a.pdf"
+version: "2016-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 25 avril 2016)
+du 18 novembre 2015 (Etat le 26 avril 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -273,8 +273,9 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
-(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203) et
-du 8 avr. 2016, en vigueur depuis le 25 avr. 2016 (RO 2016 1179).
+(RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du
+8 avr. 2016 (RO 2016 1179) et du 19 avr. 2016, en vigueur depuis le 26 avr. 2016
+(RO 2016 1201).
 
 4
 
@@ -820,7 +821,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par le
-règlement d’exécution (UE) 2015/604, JO L 100 du 17.4.2015, p. 60
+règlement d’exécution (UE) 2016/535, JO L 89 du 6.4.2016, p. 8.
 
 60. Règlement (CE)
 no 605/2010
