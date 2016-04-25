@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "113.111"
 title: "Kantonale Ausweisverordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/84416/de"
+version: "2016-04-26"
+source: "https://www.lexfind.ch/tolv/84419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17086"
 format: "pdf-layout"
 ---
@@ -29,47 +29,58 @@ beschliesst:
 
 ###### § 2[^6] Antrag
 
-<sup>1</sup> Die antragstellende Person muss persönlich beim Amt vorsprechen. Anträge können bereits vorgängig mittels Internet, schriftlich oder telefonisch gestellt werden.
+<sup>1</sup> Zwecks Einreichung des Antrages auf Ausstellung eines Ausweises hat die antragstellende Person:
 
-<sup>2</sup> Die antragstellende Person kann eine digitale Fotografie mitbringen. Das Amt prüft, ob diese den bundesrechtlichen Anforderungen genügt.
+- a) persönlich beim Amt vorzusprechen;
+- b) die Personendaten vorgängig mittels Internet oder Telefon zu übermitteln.
 
-<sup>3</sup> Für die Beantragung einer Identitätskarte ohne Chip muss die antragstellende Person persönlich bei der Wohnsitzgemeinde vorsprechen. Sie hat eine Passfotografie mitzubringen.
+<sup>2</sup> Das Amt fertigt digitale Gesichtsbilder an. Mitgebrachte Fotografien in digitaler Form oder Papierform werden nicht angenommen.
 
-###### § 3 Verlust
+<sup>3</sup> Für die Beantragung einer Identitätskarte ohne Chip muss die antragstellende Person persönlich bei der Wohnsitzgemeinde vorsprechen. Sie hat eine Passfotografie in Papierform mitzubringen.
 
-Der Verlust eines Ausweises ist umgehend bei der Kantonspolizei anzuzeigen.
+###### § 3[^7] Datenbearbeitung
 
-###### § 4 Entzug
+Polizeistelle im Sinne von Art. 12 Abs. 2 Bst. d und e AwG ist die Kantonspolizei.
+
+###### § 4[^8] Verlust
+
+<sup>1</sup> Der Verlust eines Ausweises ist umgehend bei der Kantonspolizei anzuzeigen.
+
+<sup>2</sup> Der durch den Verlust ungültig gewordene Ausweis darf nicht zurückerstattet werden. Das Amt macht ihn unbrauchbar.
+
+###### § 5 Entzug
 
 <sup>1</sup> Das Amt ordnet den Entzug eines Ausweises an.
 
 <sup>2</sup> Stellt die Kantonspolizei oder eine andere Behörde das Vorliegen eines Entzugsgrundes nach Art. 7 AwG fest, stellt sie den Ausweis sicher und überweist ihn dem Amt.
 
-###### § 5[^7] Gebühren
+###### § 6[^9] Gebühren
 
 <sup>1</sup> Die Gebühren richten sich nach der VAwG (Anhang 2).
 
 <sup>2</sup> Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Gebührenertrag für die bei der Wohnsitzgemeinde beantragten Identitätskarten fällt zu 60% an die Gemeinde.
 
-###### § 6[^8]
+###### § 7[^10]
 
-###### § 7 Aufhebung bisherigen Rechts
+###### § 8 Aufhebung bisherigen Rechts
 
-Die Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959[^9] wird aufgehoben.
+Die Verordnung über die Ausstellung von Ausweisschriften vom 2. November 1959[^11] wird aufgehoben.
 
-###### § 8 Inkrafttreten
+###### § 9 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt rückwirkend auf den 1. März 2010 in Kraft.[^10]
+<sup>2</sup> Sie tritt rückwirkend auf den 1. März 2010 in Kraft.[^12]
 
-[^1]: GS 22-101 mit Änderung vom 7. Februar 2012 (GS 23-25).
+[^1]: GS 22-101 mit Änderung vom 7. Februar 2012 (GS 23-25) und vom 26. April 2016 (GS 24-65).
 [^2]: SR 143.1.
 [^3]: SR 143.11.
 [^4]: Fassung vom 7. Februar 2012.
 [^5]: Fassung vom 7. Februar 2012 (Abs. 2 und 3 neu).
-[^6]: Abs. 3 neu eingefügt am 7. Februar 2012.
-[^7]: Fassung vom 7. Februar 2012 (Abs. 2 neu).
-[^8]: Aufgehoben am 7. Februar 2012.
-[^9]: GS 14-279.
-[^10]: Abl 2010 1139. Die Änderung vom 7. Februar 2012 ist am 1. März 2012 (Abl 2012 372) in Kraft getreten.
+[^6]: Fassung vom 26. April 2016.
+[^7]: Neu eingefügt am 26. April 2016, bisherige §§ 4, 5, 6, 7 und 8 werden zu §§ 5, 6, 7, 8 und 9.
+[^8]: Abs. 2 neu eingefügt am 26. April 2016.
+[^9]: Fassung vom 7. Februar 2012 (Abs. 2 neu).
+[^10]: Aufgehoben am 7. Februar 2012.
+[^11]: GS 14-279.
+[^12]: Abl 2010 1139. Änderungen vom 7. Februar 2012 am 1. März 2012 (Abl 2012 372) und vom 26. April 2016 am 26. April 2016 (Abl 2016 1042) in Kraft getreten.
