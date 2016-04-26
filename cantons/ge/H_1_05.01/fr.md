@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/170929/fr"
+version: "2016-04-27"
+source: "https://www.lexfind.ch/tolv/170930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -141,7 +141,11 @@ d'horodateurs.
 à aucune dérogation aux règles générales de stationnement en zone bleue et aux endroits où la durée de parcage est
 contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa 2.
 4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 F à la demijournée, et de 20 F à la journée.
-5 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
+5 Des macarons multizones annuels « voitures en libre-service » peuvent, sur préavis du département, être délivrés aux
+
+entreprises proposant une offre de voitures automobiles en libre-service contre paiement d’une taxe de 480 F. Ces véhicules
+doivent être sérigraphiés.(30)
+6 Les articles 7C, alinéa 4, 7D et 7F sont réservés.(30)
 
 Chapitre IIB(23) Gestion de la compensation
 Art. 7H(23) Définitions
@@ -152,9 +156,9 @@ résidentiel, commercial ou mixte).
 
 place de stationnement.
 3 L’adaptation de la typologie désigne toute mutation du régime d’une place de stationnement vers un autre régime (par
+
 exemple : durée, tarification).
 Art. 7I(23) Equivalence
-
 1 La compensation, au sens de l'article 7B, alinéa 1, lettre b, de la loi doit permettre le stationnement d’un nombre
 
 équivalent d’usagers. Elle s'exerce par :
@@ -234,11 +238,10 @@ police et de mise en fourrière et les droits de garde sont à la charge de leur
 3 Toutefois, les véhicules parqués avant le placement de la signalisation mentionnée à l’alinéa 1 sont enlevés aux frais du
 
 maître de l’ouvrage ou de l’organisateur de la manifestation. Les émoluments rappelés à l’alinéa 2 sont également dus par
+
 lui.(1)
 Art. 9(8) Caravanes et autres remorques
-
 1 Le parcage des caravanes, autres véhicules de camping et remorques sur les places de parc et voies publiques des
-
 communes de Genève, Avully, Bellevue, Bernex, Carouge, Chêne-Bourg, Genthod, Grand-Saconnex, Lancy, Meyrin, Onex,
 Pregny-Chambésy, Thônex, Satigny et Vernier n’est autorisé que pour une durée ne dépassant pas 24 heures, dimanches et
 jours fériés non compris.(28)
@@ -304,6 +307,7 @@ Art. 16 Dispositions transitoires
 de nouveaux parcomètres ou de la transformation de ceux déjà en service.
 2 Dans l’intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
 a) 0,60 F pour 1 heure;
+
 b) 0,30 F pour 30 minutes.
 
 Modification du 18 décembre 2002
@@ -328,8 +332,6 @@ disposition de la vignette, au plus tard deux semaines avant cette date.(15)
 Annexe 1(12)
 
 Annexe 2(23)
-
-Image sans description
 
 Date
 d'adoption
@@ -529,3 +531,9 @@ Modifications :
 16.12.2015
 
 19.12.2015
+
+30. n. : (d. : 7G/5 >> 7G/6) 7G/5
+
+20.04.2016
+
+27.04.2016
