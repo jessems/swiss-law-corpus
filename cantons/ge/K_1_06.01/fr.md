@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06.01"
 title: "Règlement d'application de la loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/179678/fr"
+version: "2016-04-27"
+source: "https://www.lexfind.ch/tolv/179679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31846"
 format: "pdf"
 ---
@@ -277,33 +277,100 @@ bénéficiaire, le programme d'accès aux soins et le médecin traitant.
 prestations.
 
 Section 4 Immeubles avec encadrement pour personnes âgées (IEPA)
-Art. 31 Prestations
-1 Les immeubles avec encadrement pour personnes âgées proposent des logements adaptés aux ressources financières et aux besoins d'encadrement et de sécurité des personnes
-en âge AVS.
-2 Les prestations sont réparties en 3 catégories :
-a) prestations communes à tous les immeubles :
-1° logement adapté avec un système de sécurité intégré,
-2° repas de midi en salle à manger commune à tous les locataires,
-3° actions sociales communautaires de proximité pour maintenir et favoriser les liens sociaux avec les habitants du quartier,
-4° actions de prévention;
-b) prestations à la demande des locataires :
-1° aide pour la gestion administrative courante et accompagnement dans le cadre de démarches administratives,
-2° accompagnement en cas de problèmes de santé auprès des professionnels de la santé,
-3° demande de mesure de protection de l'adulte, (1)
-4° surveillance lors d'une absence non annoncée du locataire supérieure à 24 heures;
-c) prestations sur prescription médicale du médecin traitant ou sur indications des professionnels d'un centre de maintien à domicile.
-Art. 32 Critères d'admission
-1 Peuvent être admises en immeuble avec encadrement pour personnes âgées les personnes en âge AVS dont les limites de revenus permettent l'accès aux logements d'utilité
-publique au sens de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, et ayant un besoin de sécurité et/ou de contacts sociaux.
-2 Sont déterminants entres autres :
-a) la résidence dans le canton;
-b) le besoin de sécurité à domicile;
-c) le besoin de contacts sociaux;
-d) les besoins d'aide pour les activités de la vie quotidienne (AVQ) et pour les activités instrumentales de la vie quotidienne (AIVQ);
-e) les difficultés de la personne à gérer ses affaires administratives courantes et l'absence d'un proche aidant pouvant suppléer à ces difficultés.
-3 Des dérogations peuvent être accordées par la fondation propriétaire sur préavis des professionnels du programme d'accès aux soins.
-4 Les admissions se font sur la base d'un dossier complet remis par les professionnels du programme d'accès aux soins à la fondation propriétaire de l'immeuble.
-5 Un contrat d'accueil signé entre le bénéficiaire et le gérant de l'immeuble définit notamment les prestations qui lui sont fournies et ses obligations.
+Art. 31(3) Prestations
+1 Les immeubles avec encadrement pour personnes âgées (IEPA) proposent des logements adaptés aux besoins d'encadrement et de sécurité des personnes en âge AVS. Les
+prestations IEPA qui répondent à ces besoins sont :
+a) architecture adaptée aux personnes à mobilité réduite et à risque d'isolement social et de perte cognitive;
+b) système de sécurité intégré au bâti (espaces communs et appartements);
+c) accompagnement en cas de problème de santé auprès des professionnels de la santé;
+d) permanence nocturne;
+e) surveillance et recherche en cas d'absence non annoncée du locataire supérieure à 24 heures;
+f) possibilité de prendre un repas de midi ou une collation dans une salle à manger commune à tous les locataires;
+g) activités communautaires pour favoriser les liens sociaux;
+h) actions de prévention et de promotion de la santé;
+i) aide à la gestion administrative courante et accompagnement dans le cadre de démarches administratives;
+j) appui à la rédaction de directives anticipées et à la désignation d'un représentant thérapeutique.
+2 Les prestations mentionnées à l’alinéa 1, lettres f à j, sont mises à disposition au libre choix du locataire.
+Art. 32(3) Critères d'attribution des logements
+1 Un logement en immeuble avec encadrement pour personnes âgées peut être attribué à toute personne en âge AVS pour laquelle le besoin de sécurité et/ou de contacts sociaux est
+avéré, pour autant qu'elle ait résidé dans le canton au minimum pendant 2 années continues durant les 5 années précédant l'attribution du logement.
+2 Est déterminant le résultat de l'évaluation standardisée de la situation sanitaire et sociale de la personne candidate à un logement. A besoin égal, la priorité est donnée à la personne
+âgée qui a résidé le plus longtemps dans le canton.
+3 L'outil d'évaluation standardisée est celui qui sert à déterminer les besoins en aide et soins à domicile.
+4 L'outil d'évaluation standardisée doit être approuvé par le département.
+5 D'entente avec l'exploitant, le propriétaire de l’immeuble avec encadrement pour personnes âgées peut déroger aux critères d'attribution des logements.
+6 Au surplus, pour les logements qui sont soumis à la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, les conditions d'accès au logement prévues par
+cette loi doivent être respectées, sous réserve de dérogationsaccordées par le service chargé de l'application de la loi générale sur le logement et la protection des locataires, du 4
+décembre 1977.
+Art. 32A(3) Cadre de référence pour le propriétaire
+1 Tout immeuble avec encadrement pour personnes âgées doit correspondre aux besoins de la planification sanitaire cantonale et respecter un cadre de référence qui comporte 3
+volets : architectural, technique et opérationnel (prestations).
+2 Le département s’assure de la conformité des projets d’immeuble avec le cadre de référence. Il s’assure notamment que le projet opérationnel permette à l’exploitant de délivrer les
+prestations au sens de l’article 31.
+3 Le département met en place un monitorage de la demande et de l'offre en logements en immeuble avec encadrement pour personnes âgées, ainsi que des motifs de refus d'un
+logement par le propriétaire. Afin d'assurer un équilibre durable entre les besoins en logements et l'accessibilité financière à ces logements, il se réserve la possibilité de préaviser
+négativement un projet d'immeuble avec encadrement pour personnes âgées.
+Art. 32B(3) Propriétaire
+1 Le propriétaire est la personne physique ou morale qui possède les droits de propriété ou des droits réels sur le bien-fonds immobilier constituant l’immeuble avec encadrement pour
+personnes âgées.
+2 Le propriétaire doit respecter les critères d'attribution de logements en immeuble avec encadrement pour personnes âgées mentionnés à l'article 32.
+3 Le propriétaire prend en charge les coûts liés à l’installation ou à la mise à jour du système de sécurité effectuée par l'exploitant en raison d'une évolution technique.
+4 Le propriétaire doit permettre à l’exploitant de délivrer les prestations IEPA au sens de l’article 31.
+5 Afin de pallier l'obsolescence de l'immeuble, le propriétaire est tenu de prendre les mesures adéquates dans la perspective de travaux de rénovation ou d'entretien courants afin qu'en
+tout temps l'exploitant puisse délivrer les prestations IEPA au sens de l'article 31.
+Art. 32C(3) Exploitant – Fournisseur
+1 L'exploitant est la personne morale qui fournit les prestations d'un immeuble avec encadrement pour personnes âgées au sens du présent règlement.
+2 Seule une institution de santé, au sens de l’article 100 de la loi sur la santé, du 7 avril 2006, peut être autorisée par le département à délivrer en tant qu’exploitant des prestations
+IEPA au sens de l'article 31 du présent règlement.
+3 L’exploitant doit prendre en charge toutes les prestations IEPA. Il peut toutefois déléguer certaines prestations prévues à l'article 31 du présent règlement à un ou plusieurs autres
+fournisseurs.
+4 Dans tous les cas, il incombe à l'exploitant de garantir la qualité de toutes les prestations IEPA, qu'il les délivre lui-même ou qu'il les délègue à un ou plusieurs autres fournisseurs de
+prestations.
+5 Toutefois, l'exploitant n'est pas responsable de la qualité des prestations que le propriétaire déléguerait directement à d'éventuels fournisseurs de prestations tiers.
+6 L'exploitant réalise l'évaluation standardisée des besoins cliniques et sociaux de la personne candidate à un logement en immeuble avec encadrement pour personnes âgées et
+transmet une synthèse de son résultat au propriétaire de l'immeuble, incluant la recommandation d'attribution.
+7 L'exploitant répète cette évaluation régulièrement (au minimum une fois par an), notamment afin de s'assurer que les critères d'attribution du logement sont toujours remplis.
+8 Le département définit dans les contrats de prestations les informations statistiques que doit lui fournir l'exploitant, ainsi que la fréquence et les modalités de livraison de ces
+statistiques.
+Art. 32D(3) Autorisation d'exploiter et subventions
+1 L'autorisation d'exploiter un immeuble avec encadrement pour personnes âgées ne peut être délivrée qu’à une institution de santé qui présente un projet opérationnel conforme au
+cadre de référence, permettant de délivrer les prestations IEPA.
+2 Le département peut verser à l'institution de santé au bénéfice d'une autorisation d'exploiter un immeuble avec encadrement pour personnes âgées une subvention à l'exploitation,
+régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005, et/ou une subvention à l'investissement (équipements seulement), régie par la loi sur la gestion
+administrative et financière de l'Etat, du 4 octobre 2013.
+3 La surveillance de l'exploitant, et de la qualité de ses prestations, est assurée par le département, conformément aux articles 7 et suivants du règlement sur les institutions de santé,
+du 22 août 2006.
+Art. 32E (3) Relations contractuelles entre le locataire, le propriétaire, l'exploitant et le fournisseur
+Relations entre le propriétaire et l'exploitant
+
+1 Une convention de collaboration entre le propriétaire et l’exploitant précise le rôle de chacun pour ce qui touche à l'exploitation du bâtiment et sa mission (notamment aspects
+logistiques et financiers, intendance, prestations, ressources humaines), ainsi que les modalités de recours à d'éventuels fournisseurs de prestations tiers. Copie de cette convention est
+transmise au département.
+2 La convention de collaboration demande notamment au propriétaire d'assortir le contrat de bail à loyer qui le lie au locataire de conditions permettant à l'exploitant, respectivement le
+ou les fournisseurs, de délivrer les prestations IEPA selon l'article 31 du présent règlement.
+Relations entre le propriétaire et le locataire
+
+3 La relation entre le propriétaire et le locataire est un contrat de bail à loyer. Dans les logements à loyers libres, il est régi par le code des obligations (art. 273c). Dans les logements
+soumis à la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, il est régi par cette loi et les contrats de bail annexés au règlement d'exécution de la loi
+doivent être utilisés.
+4 Une annexe au contrat de bail à loyer décrit les conditions spécifiques requises à l'octroi d'un logement en immeuble avec encadrement pour personnes âgées.
+Relations entre l'exploitant et le locataire
+
+5 Un contrat d'accueil signé entre l'exploitant et le locataire décrit notamment les prestations obligatoires et facultatives et leurs prix, ainsi que leurs objectifs, de même que les droits et
+devoirs respectifs de l’exploitant et du locataire.
+Relations entre l'exploitant et le fournisseur
+
+6 Une convention de collaboration entre l’exploitant et le fournisseur précise le rôle de chacun pour ce qui a trait à la fourniture des prestations déléguées (notamment aspects
+logistiques et financiers, intendance, prestations, ressources humaines, qualité et responsabilité). Copie de cette convention est transmise au propriétaire, ainsi qu'au département.
+
+Relations entre le propriétaire et le fournisseur
+
+7 Une convention de collaboration entre le propriétaire et le fournisseur précise le rôle de chacun pour ce qui a trait à la fourniture des prestations déléguées (notamment aspects
+logistiques et financiers, intendance, prestations, ressources humaines, qualité et responsabilité). Copie de cette convention est transmise à l’exploitant, ainsi qu’au département.
+Révisions des conventions
+
+8 Les conventions de collaboration mentionnées aux alinéas 1 à 7 sont mises à jour à intervalle régulier ou dès qu’un élément essentiel de leur contenu change. Les conventions
+modifiées sont transmises au département.
 
 Titre III Aide aux proches
 Art. 33 But
@@ -372,10 +439,13 @@ Entrée en vigueur
 
 12.12.2012
 01.01.2013
+20.04.2016
 
 01.01.2013
 01.01.2013
+27.04.2016
 
 Modifications :
 1. n.t. : 13, 31/2b 3°
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2b, 9/2, 9/4, 9/5, 19/2a)
+3. n. : 32A, 32B, 32C, 32D, 32E; n.t. : 31, 32
