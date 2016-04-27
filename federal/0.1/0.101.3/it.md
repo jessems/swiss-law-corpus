@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accordo europeo del 5 marzo 1996 concernente le persone partecipanti alle procedure davanti alla Corte europea dei diritti dell'uomo"
 lang: "it"
-version: "2013-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20130412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20130412-it-pdf-a.pdf"
+version: "2016-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20160428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20160428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso a Strasburgo il 5 marzo 1996
 Firmato dalla Svizzera il 27 agosto 1998 2
 Entrato in vigore per la Svizzera il 1° gennaio 1999
 
-(Stato 12 aprile 2013)
+(Stato 28 aprile 2016)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Accordo,
 vista la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali3, firmata a Roma il 4 novembre 1950 (chiamata in seguito «la Convenzione»);
@@ -35,16 +35,15 @@ della Convenzione, alle persone partecipanti alle procedure davanti alla Corte d
 accordo, l’Accordo europeo concernente le persone partecipanti alle procedure
 davanti alla Corte europea dei diritti dell’uomo (chiamato in seguito «l’Accordo»),
 hanno convenuto quanto segue:
+
 Art. 1
 1. Il presente Accordo si applica alle seguenti persone:
 (a) ogni persona che partecipa alla procedura davanti alla Corte, sia in quanto
 parte, sia come rappresentante o consulente di una parte;
 (b) i testimoni, i periti chiamati dalla Corte, e le altre persone invitate dal Presidente della Corte a partecipare alla procedura.
-
 RU 2000 1664
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Senza riserva di ratifica.
 3
@@ -126,7 +125,8 @@ doveri, o all’esercizio dei loro diritti davanti alla Corte.
 paragrafo dell’articolo 2 del presente Accordo sia levata totalmente o parzialmente; essa non ha soltanto il diritto ma il dovere di levare l’immunità in
 tutti quei casi dove, a suo parere, la stessa impedisca di far giustizia o possa
 essere levata senza nuocere allo scopo per cui è concessa.
-(b) L’immunità può essere levata dalla Corte sia d’ufficio, sia su richiesta di ogni Parte contraente o di qualsiasi persona interessata.
+(b) L’immunità può essere levata dalla Corte sia d’ufficio, sia su richiesta di
+ogni Parte contraente o di qualsiasi persona interessata.
 (c) Le decisioni che pronunciano o rifiutano la levata dell’immunità sono motivate.
 3. Se una Parte contraente attesta che la levata dell’immunità prevista al primo paragrafo dell’articolo 2 del presente Accordo è necessaria per perseguire un delitto
 contro la sicurezza nazionale, la Corte deve levare l’immunità nella misura specificata nell’attestazione.
@@ -201,7 +201,7 @@ Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa comunicher
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 12 aprile 20136
+Campo d’applicazione il 28 aprile 20166
 Stati partecipanti
 
 Ratifica
@@ -230,6 +230,7 @@ Lettonia*
 Liechtenstein*
 Lituania
 Lussemburgo
+Malta*
 Moldova*
 Monaco*
 Norvegia
@@ -241,12 +242,11 @@ Sant’Eustachioe Saba)
 Sint Maarten
 Polonia*
 Regno Unito
+Guernsey
 Isola di Man
 Romania
+San Marino
 Slovacchia*
-Slovenia
-Spagna*
-Svezia
 
 26 febbraio
 24 novembre
@@ -270,6 +270,7 @@ Svezia
 21 gennaio
 18 febbraio
 12 marzo
+5 febbraio
 8 novembre
 19 marzo
 12 dicembre
@@ -299,6 +300,7 @@ Svezia
 1999 F
 2003
 1999
+2015
 2001
 2007
 2001 F
@@ -340,6 +342,8 @@ Svezia
 2003
 1° maggio
 1999
+1° aprile
+2015
 1° gennaio 2002
 1° maggio
 2007
@@ -352,37 +356,35 @@ Svezia
 21 gennaio
 6 dicembre
 9 novembre
+3 marzo
 2 ottobre
 9 aprile
+28 agosto
 21 maggio
-29 novembre
-19 gennaio
-30 settembre
 
 1997
 1997
 2012
 2001
+2015
 2003
 1999
+2015
 2003
-2001
-2001
-1998
 
 1° gennaio 1999
 1° gennaio 1999
 1° febbraio 2013
 1° gennaio 2002
+3 marzo
+2015
 1° novembre 2003
 1° giugno
 1999
+1° ottobre
+2015
 1° luglio
 2003
-1° gennaio 2002
-1° marzo
-2001
-1° gennaio 1999
 
 6
 
@@ -390,7 +392,7 @@ Svezia
 
 Entrata in vigore
 
-RU 2000 1664, 2003 2225, 2005 1905, 2009 1129 e 2013 1229.
+RU 2000 1664, 2003 2225, 2005 1905, 2009 1129, 2013 1229 e 2016 1319.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -405,11 +407,17 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
+Slovenia
+Spagna*
+Svezia
 Svizzera*
 Turchia*
 Ucraina
 Ungheria*
 
+29 novembre
+19 gennaio
+30 settembre
 27 agosto
 6 ottobre
 4 novembre
@@ -417,18 +425,29 @@ Ungheria*
 
 *
 
+a
+
 Entrata in vigore
 
+2001
+2001
+1998
 1998 F
 2004
 2004
 1998
 
 1° gennaio
+1° marzo
+1° gennaio
+1° gennaio
 1° dicembre
 1° gennaio
 1° gennaio
 
+2002
+2001
+1999
 1999
 2004
 2005
@@ -436,9 +455,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa.
 
 Riserve e dichiarazioni
 Svizzera
