@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Europäisches Übereinkommen vom 5. März 1996 über Personen, welche an Verfahren vor dem europäischen Gerichtshof für Menschenrechte teilnehmen"
 lang: "de"
-version: "2013-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20130412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20130412-de-pdf-a.pdf"
+version: "2016-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20160428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20160428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Strassburg am 5. März 1996
 Von der Schweiz unterzeichnet am 27. August 19982
 In Kraft getreten für die Schweiz am 1. Januar 1999
 
-(Stand am 12. April 2013)
+(Stand am 28. April 2016)
 
 Die Mitgliedstaaten des Europarats,
 die dieses Übereinkommen unterzeichnen,
@@ -40,10 +40,12 @@ Europäische Übereinkommen über die an Verfahren vor dem Europäischen Gericht
 werden,
 haben Folgendes vereinbart:
 
+Art. 1
+(1) Dieses Übereinkommen findet auf die folgenden Personen Anwendung:
+
 AS 2000 1664
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Ohne Ratifikationsvorbehalt
 3
@@ -59,8 +61,6 @@ SR 0.101.09
 
 Menschenrechte und Grundfreiheiten
 
-Art. 1
-(1) Dieses Übereinkommen findet auf die folgenden Personen Anwendung:
 (a) alle Personen, die als Partei oder als Vertreter oder Berater einer Partei an
 einem Verfahren vor dem Gerichtshof teilnehmen;
 (b) Zeugen und Sachverständige, die auf Vorladung des Gerichtshofs am Verfahren teilnehmen, und andere Personen, denen der Präsident des Gerichtshofs Gelegenheit gibt, am Verfahren teilzunehmen.
@@ -83,9 +83,6 @@ Art. 3
 Personen auf ungehinderten schriftlichen Verkehr mit dem Gerichtshof an.
 (2) Für Personen, denen die Freiheit entzogen ist, gehört zur Ausübung dieses
 Rechts insbesondere, dass
-
-2
-
 a)
 
 ihre Korrespondenz ohne ungebührliche Verzögerung und ohne Änderung
@@ -104,12 +101,15 @@ des Staates auftreten kann, in dem ihnen die Freiheit entzogen ist, schriftlich
 zu verkehren und sich mit ihm zu beraten, ohne dass eine andere Person
 mithört.
 
+(3) Bei der Anwendung der Absätze 1 und 2 ist ein Eingriff einer Behörde nur statthaft, soweit er gesetzlich vorgesehen und in einer demokratischen Gesellschaft im
+
+2
+
 Personen, welche an Verfahren vor dem europäischen Gerichtshof
-für Menschenrechte teilnehmen - Europäisches Übereinkommen
+für Menschenrechte teilnehmen. Europäisches Übereink.
 
 0.101.3
 
-(3) Bei der Anwendung der Absätze 1 und 2 ist ein Eingriff einer Behörde nur statthaft, soweit er gesetzlich vorgesehen und in einer demokratischen Gesellschaft im
 Interesse der nationalen Sicherheit, zur Aufdeckung und Verfolgung von Straftaten
 oder zum Schutz der Gesundheit notwendig ist.
 Art. 4
@@ -143,15 +143,14 @@ mit anderen Vertragsparteien ergeben, geht Absatz 2 vor.
 Art. 5
 (1) Immunitäten und Erleichterungen werden den in Artikel 1 Absatz 1 dieses Übereinkommens genannten Personen nur gewährt, um ihnen die Redefreiheit und Unabhängigkeit zu sichern, die für die Wahrnehmung ihrer Funktionen, Aufgaben und
 Pflichten oder für die Ausübung ihrer Rechte gegenüber dem Gerichtshof erforderlich sind.
-
-3
+(2) a) Nur der Gerichtshof ist zuständig, die in Artikel 2 Absatz 1 vorgesehene
+Immunität ganz oder teilweise aufzuheben; er hat nicht nur das Recht, son3
 
 0.101.3
 
 Menschenrechte und Grundfreiheiten
 
-(2) a) Nur der Gerichtshof ist zuständig, die in Artikel 2 Absatz 1 vorgesehene
-Immunität ganz oder teilweise aufzuheben; er hat nicht nur das Recht, sondern auch die Pflicht, die Immunität in allen Fällen aufzuheben, in denen sie
+dern auch die Pflicht, die Immunität in allen Fällen aufzuheben, in denen sie
 nach seiner Auffassung verhindern würde, dass der Gerechtigkeit Genüge
 geschieht, und in denen die vollständige oder teilweise Aufhebung den in
 Absatz 1 dieses Artikels bezeichneten Zweck nicht beeinträchtigen würde.
@@ -187,16 +186,16 @@ Art. 8
 Zeitabschnitt von einem Monat nach dem Tag folgt, an dem zehn Mitgliedstaaten
 des Europarats nach Artikel 7 ihre Zustimmung ausgedrückt haben, durch dieses
 Übereinkommen gebunden zu sein, beziehungsweise an dem Tag, an dem das Protokoll Nr. 11 zur Konvention in Kraft tritt, je nachdem, welcher Zeitpunkt der spätere ist.
+(2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch dieses
+Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
 
 4
 
 Personen, welche an Verfahren vor dem europäischen Gerichtshof
-für Menschenrechte teilnehmen - Europäisches Übereinkommen
+für Menschenrechte teilnehmen. Europäisches Übereink.
 
 0.101.3
 
-(2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch dieses
-Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der
 auf einen Zeitabschnitt von einem Monat nach der Unterzeichnung oder der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 Art. 9
 (1) Jeder Vertragsstaat kann bei der Hinterlegung seiner Ratifikations-, Annahmeoder Genehmigungsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung dieses Übereinkommens auf einzelne oder
@@ -246,9 +245,9 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 0.101.3
 
 Personen, welche an Verfahren vor dem europäischen Gerichtshof
-für Menschenrechte teilnehmen - Europäisches Übereinkommen
+für Menschenrechte teilnehmen. Europäisches Übereink.
 
-Geltungsbereich am 12. April 20136
+Geltungsbereich am 28. April 20166
 Vertragsstaaten
 
 Ratifikation
@@ -276,9 +275,10 @@ Lettland*
 Liechtenstein*
 Litauen
 Luxemburg
+Malta*
 Moldau*
 Monaco*
-Niederlande*
+Niederlande a *
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
@@ -288,11 +288,11 @@ Norwegen
 Österreich
 Polen*
 Rumänien
+San Marino
 Schweden
 Schweiz*
 Slowakei*
 Slowenien
-Spanien*
 
 26. Februar
 2003
@@ -326,6 +326,8 @@ Spanien*
 2003
 12. März
 1999
+5. Februar
+2015
 8. November 2001
 19. März
 2007
@@ -355,6 +357,7 @@ Spanien*
 1. März
 1. April
 1. Mai
+1. April
 1. Januar
 1. Mai
 1. Januar
@@ -380,6 +383,7 @@ Spanien*
 1999
 2003
 1999
+2015
 2002
 2007
 1999
@@ -396,14 +400,14 @@ Spanien*
 6. Dezember 2012
 9. April
 1999
+28. August
+2015
 30. September 1998
 27. August
 1998 U
 21. Mai
 2003
 29. November 2001
-19. Januar
-2001
 
 1. Januar
 1. Januar
@@ -411,11 +415,11 @@ Spanien*
 1. März
 1. Februar
 1. Juni
+1. Oktober
 1. Januar
 1. Januar
 1. Juli
 1. Januar
-1. März
 
 1999
 1999
@@ -423,15 +427,15 @@ Spanien*
 2001
 2013
 1999
+2015
 1999
 1999
 2003
 2002
-2001
 
 6
 
-AS 2000 1664, 2003 2225, 2005 1905, 2009 1129 und 2013 1229.
+AS 2000 1664, 2003 2225, 2005 1905, 2009 1129, 2013 1229 und 2016 1319.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -449,14 +453,18 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Spanien*
 Tschechische Republik*
 Türkei*
 Ukraine
 Ungarn*
 Vereinigtes Königreich
+Guernsey
 Insel Man
 Zypern
 
+19. Januar
+2001
 24. Juni
 1998
 6. Oktober
@@ -465,33 +473,39 @@ Zypern
 1. April
 1998
 9. November 2001
+3. März
+2015
 2. Oktober
 2003
 9. Februar
 2000
 
+1. März
 1. Januar
 1. Dezember
 1. Januar
 1. Januar
 1. Januar
+3. März
 1. November
 1. April
 
-*
-
+2001
 1999
 2004
 2005
 1999
 2002
+2015
 2003
 2000
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Schweiz

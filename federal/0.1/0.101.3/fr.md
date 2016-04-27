@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme"
 lang: "fr"
-version: "2013-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20130412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20130412-fr-pdf-a.pdf"
+version: "2016-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20160428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20160428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,23 +20,23 @@ Conclu à Strasbourg le 5 mars 1996
 Signé par la Suisse le 27 août 19981
 Entré en vigueur pour la Suisse le 1er janvier 1999
 
-(Etat le 12 avril 2013)
+(Etat le 28 avril 2016)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Accord,
-Vu la Convention de sauvegarde des droits de l’homme et des libertés fondamentales2, signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»);
-Vu l’Accord européen concernant les personnes participant aux procédures devant la
+vu la Convention de sauvegarde des droits de l’homme et des libertés fondamentales2, signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»);
+vu l’Accord européen concernant les personnes participant aux procédures devant la
 Commission et la Cour européennes des droits de l’homme3, signé à Londres le
 6 mai 1969;
-Vu le Protocole no 11 à la Convention, portant restructuration du mécanisme de
+vu le Protocole no 11 à la Convention, portant restructuration du mécanisme de
 contrôle établi par la Convention4, signé à Strasbourg le 11 mai 1994 (ci-après
 dénommé «Protocole no 11 à la Convention»), qui établit une nouvelle Cour permanente européenne des droits de l’homme (ci-après dénommée «la Cour») remplaçant
 la Commission et la Cour européennes des droits de l’homme;
-Considérant, à la lumière de ce développement, qu’il est opportun, pour mieux
-atteindre les objectifs de la Convention, que les personnes participant aux procédures devant la Cour se voient accorder certaines immunités et facilités par un nouvel
-accord, l’Accord européen concernant les personnes participant aux procédures
-devant la Cour européenne des droits de l’homme (ci-après dénommé «l’Accord»),
-Sont convenus de ce qui suit:
+considérant, à la lumière de ce développement, qu’il est opportun, pour mieux atteindre les objectifs de la Convention, que les personnes participant aux procédures
+devant la Cour se voient accorder certaines immunités et facilités par un nouvel accord, l’Accord européen concernant les personnes participant aux procédures devant
+la Cour européenne des droits de l’homme (ci-après dénommé «l’Accord»),
+sont convenus de ce qui suit:
+
 Art. 1
 1. Les personnes auxquelles le présent Accord s’applique sont:
 a.
@@ -49,8 +49,6 @@ b.
 les témoins, les experts appelés par la Cour, ainsi que les autres personnes
 invitées par le Président de la Cour à participer à la procédure.
 
-2. Aux fins d’application du présent Accord, le terme «Cour» désigne les comités,
-les chambres, le collège de la Grande Chambre, la Grande Chambre et les juges.
 RO 2000 1664
 1
 Sans réserve de ratification.
@@ -65,8 +63,10 @@ RS 0.101.09
 
 0.101.3
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
+2. Aux fins d’application du présent Accord, le terme «Cour» désigne les comités,
+les chambres, le collège de la Grande Chambre, la Grande Chambre et les juges.
 L’expression «participer à la procédure» vise aussi toute communication tendant à
 l’introduction d’une requête dirigée contre un Etat partie à la Convention.
 3. Dans le cas où, au cours de l’exercice par le Comité des Ministres des fonctions
@@ -113,16 +113,16 @@ pour assister à la procédure devant la Cour et en revenir.
 b.
 
 Aucune autre restriction ne peut être imposée à ces mouvements et déplacements que celles qui, prévues par la loi, constituent des mesures nécessaires,
-dans une société démocratique, à la sécurité nationale, à la sûreté publique,
-au maintien de l’ordre public, à la prévention des infractions pénales, à la
 
 2
 
 Personnes participant aux procédures devant la Cour européenne
-des droits de l'homme. Ac. européen
+des droits de l’homme. Ac. européen
 
 0.101.3
 
+dans une société démocratique, à la sécurité nationale, à la sûreté publique,
+au maintien de l’ordre public, à la prévention des infractions pénales, à la
 protection de la santé ou de la morale, ou à la protection des droits et libertés
 d’autrui.
 2. a.
@@ -170,12 +170,11 @@ Les décisions prononçant la levée d’immunité ou la refusant sont motivées
 l’art. 2 du présent Accord est nécessaire aux fins de poursuites pour atteinte à la
 sécurité nationale, la Cour doit lever l’immunité dans la mesure spécifiée dans
 l’attestation.
-
 3
 
 0.101.3
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 4. En cas de découverte d’un fait de nature à exercer une influence décisive et qui, à
 l’époque de la décision refusant la levée d’immunité, était inconnu de l’auteur de la
@@ -220,7 +219,7 @@ tout territoire désigné dans cette déclaration, aux conditions prévues selon
 4
 
 Personnes participant aux procédures devant la Cour européenne
-des droits de l'homme. Ac. européen
+des droits de l’homme. Ac. européen
 
 0.101.3
 
@@ -261,9 +260,9 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 0.101.3
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
-Champ d’application le 12 avril 20135
+Champ d’application le 28 avril 20165
 Etats parties
 
 Ratification
@@ -294,11 +293,11 @@ Lettonie*
 Liechtenstein*
 Lituanie
 Luxembourg
+Malta*
 Moldova*
 Monaco*
 Norvège
 Pays-Bas* a
-Antilles néerlandaises
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
@@ -308,6 +307,7 @@ Pologne*
 République tchèque*
 Roumanie
 Royaume-Uni
+Guernsey
 
 26 février
 11 septembre
@@ -332,10 +332,10 @@ Royaume-Uni
 21 janvier
 18 février
 12 mars
+5 février
 8 novembre
 19 mars
 12 décembre
-21 janvier
 21 janvier
 21 janvier
 21 janvier
@@ -363,71 +363,74 @@ Royaume-Uni
 1999 Si
 2003
 1999
+2015
 2001
 2007
 2001 Si
 1997
 1997
 1997
-1997
 
 1er avril
-2003
-1er novembre 2001
+1er novembre
 1er janvier
-1999
 1er mars
-2001
 1er août
-2000
 1er juillet
-2001
 1er avril
-2000
 1er février
-2000
 1er janvier
-1999
 1er mars
-2001
 1er mars
-2012
 1er février
-1999
 1er janvier
-1999
 1er juillet
-2001
 1er avril
-2005
 1er janvier
-1999
 1er juillet
-1999
 1er janvier
-1999
 1er janvier
-1999
-1er septembre 2006
+1er septembre
 1er mars
-1999
 1er avril
+1er mai
+1er avril
+1er janvier
+1er mai
+1er février
+1er janvier
+1er janvier
+1er janvier
+
 2003
-1er mai
+2001
 1999
-1er janvier
+2001
+2000
+2001
+2000
+2000
+1999
+2001
+2012
+1999
+1999
+2001
+2005
+1999
+1999
+1999
+1999
+2006
+1999
+2003
+1999
+2015
 2002
-1er mai
 2007
-1er février
 2002
-1er janvier
 1999
-1er janvier
 1999
-1er janvier
-1999
-1er janvier
 1999
 
 21 janvier
@@ -436,6 +439,7 @@ Royaume-Uni
 24 juin
 9 avril
 9 novembre
+3 mars
 
 1997
 1997
@@ -443,6 +447,7 @@ Royaume-Uni
 1998
 1999
 2001
+2015
 
 1er janvier
 1er janvier
@@ -450,12 +455,7 @@ Royaume-Uni
 1er janvier
 1er juin
 1er janvier
-
-5
-
-6
-
-Entrée en vigueur
+3 mars
 
 1999
 1999
@@ -463,15 +463,22 @@ Entrée en vigueur
 1999
 1999
 2002
+2015
 
-RO 2000 1664, 2003 2225, 2005 1905, 2009 1129, 2013 1229.
+5
+
+6
+
+Entrée en vigueur
+
+RO 2000 1664, 2003 2225, 2005 1905, 2009 1129, 2013 1229, 2016 1319.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.101.3
 
 Personnes participant aux procédures devant la Cour européenne
-des droits de l'homme. Ac. européen
+des droits de l’homme. Ac. européen
 
 Etats parties
 
@@ -481,6 +488,7 @@ réserve de ratification
 (Si)
 
 Ile de Man
+Saint-Marin
 Slovaquie*
 Slovénie
 Suède
@@ -489,6 +497,7 @@ Turquie*
 Ukraine
 
 2 octobre
+28 août
 21 mai
 29 novembre
 30 septembre
@@ -496,13 +505,10 @@ Ukraine
 6 octobre
 4 novembre
 
-*
-
-a
-
 Entrée en vigueur
 
 2003
+2015
 2003
 2001
 1998
@@ -510,24 +516,31 @@ Entrée en vigueur
 2004
 2004
 
-1er novembre 2003
+1er novembre
+1er octobre
 1er juillet
+1er janvier
+1er janvier
+1er janvier
+1er décembre
+1er janvier
+
 2003
-1er janvier
+2015
+2003
 2002
-1er janvier
 1999
-1er janvier
 1999
-1er décembre 2004
-1er janvier
+2004
 2005
 
-Réserves et déclarations.
+* Réserves et déclarations.
+
+a
+
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
 Réserves et déclarations
@@ -545,4 +558,4 @@ l’Etat, la défense nationale ou la puissance défensive du pays.»
 
 8
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
