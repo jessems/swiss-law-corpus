@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2015-05-09"
-source: "https://www.lexfind.ch/tolv/171595/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/171596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -712,7 +712,7 @@ Chapitre I Dispositions générales
 Art. 91 Dotation
 1 Le Tribunal pénal est doté de 20 postes de juge titulaire. (18)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
-3 20 juges assesseurs sont rattachés au Tribunal criminel. (23)
+3 20 juges assesseurs sont rattachés au Tribunal criminel. (24)
 Art. 92 Allocation des postes
 Siégeant en séance plénière, le Tribunal pénal alloue aux différents tribunaux qui le composent les postes de juge titulaire nécessaires à leur fonctionnement.
 
@@ -829,6 +829,7 @@ Art. 116 Compétence
 2 Il connaît en première instance des litiges portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20
 mars 1981.
 3 Il connaît en tant qu’instance de conciliation des recours portés devant la chambre administrative de la Cour de justice, lorsque la loi le prévoit. (11)
+4 Il exerce en outre les compétences qui lui sont attribuées par la loi. (22)
 
 Titre VIII Cour de justice
 Chapitre I Dispositions générales
@@ -838,8 +839,8 @@ Art. 117 Dotation
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février
 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des
-prud’hommes pendant 3 ans au moins. (3)
 
+prud’hommes pendant 3 ans au moins. (3)
 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du
 16 décembre 2005, sont rattachés à la chambre de surveillance.(11)
 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision.
@@ -919,8 +920,8 @@ b) la PPMin attribue à l’autorité de recours des mineurs.
 3 Elle exerce en outre les compétences que la LaCP lui attribue.
 
 Section 2 Chambre pénale d’appel et de révision
-Art. 129 Composition
 
+Art. 129 Composition
 1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
 2 Lorsqu’elle statue en appel ou en révision des jugements du Tribunal criminel, elle s’adjoint 4 juges assesseurs. (11)
 3 Lorsqu’elle statue en appel des jugements du Tribunal des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (11)
@@ -950,9 +951,9 @@ Art. 131 Composition
 1 La chambre administrative siège dans la composition de 3 juges.
 2 Elle siège dans la composition de 5 juges :
 a) lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence;
-b) lorsqu’elle connaît des décisions du Conseil d’Etat; (22)
-c) lorsqu’elle connaît des décisions du Grand Conseil; (22)
-d) lorsque le règlement de la juridiction le prévoit. (22)
+b) lorsqu’elle connaît des décisions du Conseil d’Etat; (23)
+c) lorsqu’elle connaît des décisions du Grand Conseil; (23)
+d) lorsque le règlement de la juridiction le prévoit. (23)
 Art. 132 Compétence
 1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les compétences de la chambre constitutionnelle et de la chambre des assurances
 sociales sont réservées.(21)
@@ -1095,8 +1096,8 @@ k) les juges titulaires et les juges suppléants du Tribunal administratif sont 
 l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribunal cantonal des assurances sociales sont transférés de plein droit à la chambre des assurances
 sociales de la Cour de justice;
 m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein droit à la Cour d’appel du pouvoir judiciaire.
-3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction
 
+3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction
 immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice
 dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices
 des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11)
@@ -1198,7 +1199,9 @@ n.t. : 41/1f
 21. n. : (d. : sections 1-2 du chap. IV du titre VIII de la 2 e partie >> sections 2-3 du chap. IV du titre VIII de la 2 e partie) section 1 du chap. IV du titre VIII de la 2 e partie, 130A,
 130B, 143/11, 143/12;
 n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
-22. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d))
+22. n. : 116/4
+09.09.2014 01.05.2016
+23. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d))
 13.11.2014 13.11.2014
-23. n.t. : 91/3
+24. n.t. : 91/3
 12.03.2015 09.05.2015
