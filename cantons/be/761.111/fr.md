@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/106667/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/106672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la circulation routière (OCCR)
-du 20.10.2004 (état au 01.01.2012)
+du 20.10.2004 (état au 01.05.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 2, alinéa 2, 10, alinéa 3, 11, alinéa 5 et 19 de la loi cantonaledu
@@ -904,6 +904,22 @@ consulter par une procédure d’appel informatisée les données dont dispose
 l’autorité compétente en matière de circulation routière concernant les
 véhicules, afin d’établir la valeur des biens réalisables des créanciers ou
 créancières dans le cadre d’une procédure de poursuite et de faillite.
+Art. 38c * Communication de données à l'Intendance des impôts
+1
+Afin de mener les procédures de taxation prévues par le droit fiscal,
+l'Intendance des impôts du canton de Berne peut consulter par une procédure
+d'appel informatisée les données dont dispose l'autorité compétente en matière
+de circulation routière concernant les véhicules.
+
+761.111
+
+18
+
+2
+
+La consultation des données est réservée aux secteurs qui ont besoin de
+connaître l'identité du détenteur ou de la détentrice d'un véhicule pour
+accomplir leurs tâches. Chaque consultation doit faire l'objet d'un procèsverbal. Les procès-verbaux sont détruits après six mois.
 Art. 39
 Communication des données pour des raisons de contrôle
 1
@@ -914,10 +930,6 @@ des véhicules de consulter les données nécessaires par procédure d’appel
 Art. 40 *
 
 …
-
-761.111
-
-18
 
 Art. 41 *
 
@@ -946,6 +958,7 @@ f
 g
 h
 i
+1)
 
 compatibilité avec les objectifs et les lignes politiques,
 compatibilité avec les tâches et les objectifs de l’autorité compétente,
@@ -958,6 +971,11 @@ neutralité lors de l’adjudication,
 relation contraignante avec un produit ou avec des acquisitions
 ultérieures,
 frais consécutifs.
+RSB 761.11
+
+19
+
+761.111
 
 Art. 42c * Contenu du contrat
 1
@@ -973,18 +991,12 @@ b
 c
 d
 e
-1)
 
 description précise et concrète des prestations échangées,
 dépendances réciproques s’il y a plusieurs prestataires,
 durée de l’échange des prestations,
 modalités de paiement (échéances, tranches, etc.),
 réglementation de la résiliation anticipée (restitution de prestations, etc.).
-RSB 761.11
-
-19
-
-761.111
 
 Art. 42d * Information
 1
@@ -1018,15 +1030,21 @@ s'il s’agit de routes à faible trafic et si les animaux sont habitués à l�
 
 Lorsque la voie est enneigée, le harnais doit être muni de clochettes ou de
 grelots.
+
+761.111
+
+20
+
 Art. 44
 Protection des animaux
 1
 Le harnais ou les éléments de l’attelage ne doivent pas entraver les animaux.
 Ils ne doivent pas non plus mettre en danger leur santé ni les blesser.
 2
-3
 
 Des animaux blessés, malades ou déficients ne doivent pas être attelés.
+
+3
 
 La pression spécifique des roues du véhicule à traction animale ne doit pas
 dépasser 100 kilogrammes par centimètre de largeur de roue lorsqu’il s’agit de
@@ -1034,11 +1052,6 @@ bandages en fer ou de caoutchouc plein. Elle ne doit pas dépasser 200
 kilogrammes par centimètre de largeur de roue lorsqu’il s’agit de pneumatiques
 à chambre à air ou de bandages élastiques pleins. La charge tractée doit être
 en juste proportion par rapport à la force de l'attelage.
-
-761.111
-
-20
-
 4
 
 Les entreprises de transport en calèche doivent faire en sorte que les
@@ -1074,17 +1087,17 @@ requises sur la base de prescriptions légales particulières, est réservé.
 Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou
 compétitions sportives ou d'autres manifestations similaires qui ont lieu sur la
 voie publique ou hors de la voie publique.
+
+21
+
+761.111
+
 Art. 45a * Concept de circulation
 1
 Si la manifestation entraîne une importante concentration de trafic,
 l’organisateur doit remettre lors du dépôt de sa demande d’autorisation un
 concept montrant les mesures prises pour garantir la circulation, les déviations
 requises, le service d’ordre et la gestion du stationnement.
-
-21
-
-761.111
-
 Art. 46
 Manifestations sportives
 1
@@ -1126,16 +1139,7 @@ La procédure d’autorisation pour les manifestations de sport motorisé,
 cyclistes, de course à pied ou de marche est régie par l’article 95 de
 l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière
 (OCR)2) et les directives intercantonales.
-Art. 48
-Manifestations de sport motorisé
-1
-Une manifestation de sport motorisé ne peut être autorisée que si elle
-présente un caractère traditionnel ou si elle a pour objet la sécurité ou
-l’éducation routières.
-2
 
-Une manifestation présente un caractère traditionnel lorsqu’elle a été
-organisée régulièrement sur plusieurs années.
 1)
 2)
 
@@ -1146,6 +1150,16 @@ RS 741.11
 
 22
 
+Art. 48
+Manifestations de sport motorisé
+1
+Une manifestation de sport motorisé ne peut être autorisée que si elle
+présente un caractère traditionnel ou si elle a pour objet la sécurité ou
+l’éducation routières.
+2
+
+Une manifestation présente un caractère traditionnel lorsqu’elle a été
+organisée régulièrement sur plusieurs années.
 3
 
 Si, une année, une manifestation à caractère traditionnel n’est pas organisée,
@@ -1188,6 +1202,11 @@ Les conducteurs et conductrices de karts non licenciés doivent être âgés d�
 moins dix ans. Ils doivent être capables, physiquement et psychiquement, de
 piloter ces véhicules avec assurance. Les exploitants et les exploitantes des
 pistes de karts sont tenus de vérifier si ces conditions sont remplies.
+
+23
+
+761.111
+
 4
 
 Les conducteurs et conductrices de karts doivent porter l’équipement de
@@ -1200,11 +1219,6 @@ Ne sont admis aux courses que les conducteurs et conductrices de karts
 titulaires d’une licence valable, établie par l’association sportive responsable.
 L’aptitude à la course doit préalablement être examinée par une personne
 compétente en la matière lorsqu’il s’agit de licences à court terme.
-
-23
-
-761.111
-
 Art. 51
 Courses d’entraînement
 1
@@ -1243,6 +1257,10 @@ Pour les manifestations sportives disputées avec des engins assimilés à des
 véhicules les compétences sont régies par l’article 53 qui s'applique par
 analogie.
 
+761.111
+
+24
+
 13 Autorisations spéciales pour les véhicules participant à des
 cortèges
 Art. 55
@@ -1250,11 +1268,6 @@ Art. 55
 Lors de cortèges folkloriques (carnaval, etc.) ne peuvent être autorisés que
 des véhicules pour lesquels une sécurité de fonctionnement suffisante peut
 être garantie.
-
-761.111
-
-24
-
 2
 
 Les autorisations spéciales ne sont délivrées que pour les véhicules dont les
@@ -1292,25 +1305,24 @@ La LCR et les ordonnances y relatives s’appliquent par analogie à l’utilisa
 hors de la voie publique des véhicules considérés dans ce chapitre, pour
 autant que la présente ordonnance ne prévoie pas d’exceptions ou de
 prescriptions complémentaires.
+
+25
+
+761.111
+
 Art. 57
 Conditions
 1
 L’autorité compétente en matière de circulation routière n’autorise l’utilisation
 des véhicules automobiles hors de la voie publique que
 a
-b
 
 si des bâtiments situés à l’écart ne peuvent pas être atteints par la voie
 publique (bordiers) ou
+b
 s’il y a un besoin réel et qu’un autre mode de transport s’avère
 inapproprié.
-
-25
-
-761.111
-
 2
-
 Le conducteur ou la conductrice d’un véhicule automobile doit être titulaire du
 permis de conduire de la catégorie correspondante et le véhicule doit être
 admis à circuler sur la voie publique conformément au droit fédéral sur la
@@ -1347,6 +1359,11 @@ L’autorité compétente en matière de circulation routière peut fixer des cr
 d’autorisation restrictifs pour les motoneiges et les véhicules qui leur sont
 assimilés (quadricycles, etc.) qui peuvent porter atteinte de manière sensible à
 la nature et à l’environnement (émission de bruit, de gaz d’échappement, etc.).
+
+761.111
+
+26
+
 Art. 61
 Cycles et véhicules qui leur sont assimilés
 1
@@ -1355,10 +1372,6 @@ locales, émettre des directives de comportement applicables aux cycles et aux
 véhicules qui leur sont assimilés. Elles peuvent aussi publier des parcours
 recommandés, de même que désigner et signaler des parcours spéciaux. Les
 instances cantonales concernées doivent être entendues.
-
-761.111
-
-26
 
 15 Haut-parleurs
 Art. 62
@@ -1397,6 +1410,11 @@ concernées.
 
 L’autorité compétente en matière de circulation routière règle les détails et
 édicte les directives qui s’imposent.
+
+27
+
+761.111
+
 Art. 64b * 2. Autorisation
 1
 Les prescriptions fédérales s’appliquent au stationnement facilité pour ce qui
@@ -1409,11 +1427,7 @@ routière.
 Pour être agréée, la demande doit être adressée sous forme écrite et
 accompagnée d’un certificat médical. Dans tous les cas, l’autorité peut exiger
 un examen supplémentaire avec rapport médical établi par un médecinconseil.
-
-27
 3
-
-761.111
 
 La durée de validité de l’autorisation est fixée au cas par cas.
 
@@ -1449,6 +1463,10 @@ cas faire l’objet d’une élucidation par le ou la titulaire de l’autorisat
 Il n’existe pas de droit au stationnement facilité pour dispenser des soins
 médicaux au domicile des patients.
 
+761.111
+
+28
+
 16 Utilisation des routes au-delà de l’usage commun
 Art. 65
 Prescriptions de police
@@ -1460,11 +1478,6 @@ Autorisation
 1
 L’utilisation des voies publiques pour des manifestations et des opérations qui
 dépassent le cadre de l’usage commun est soumise à autorisation.
-
-761.111
-
-28
-
 2
 
 La Police cantonale délivre les autorisations requises pour l’utilisation des
@@ -1499,6 +1512,10 @@ L’usage particulier des routes pour des installations, des objets ou autres
 aménagements, de même que pour le dépôt de matériel ou les travaux de
 terrassement, est soumis à la loi sur la construction.
 
+29
+
+761.111
+
 17 Voies de droit
 Art. 69
 Voies de droit
@@ -1511,15 +1528,6 @@ régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrat
 
 Aucune opposition ne peut être formée contre le retrait d’un permis de
 conduire.
-
-1)
-
-RSB 155.21
-
-29
-
-761.111
-
 Art. 70
 Dispositions pénales
 1
@@ -1539,9 +1547,9 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (OEmo)1):
+cantonale (OEmo)2):
 Ordonnance du 28 octobre 1998 sur l’imposition des véhicules routiers
-(OIV)2):
+(OIV)3):
 
 Art. 72
 Abrogation d’actes législatifs
@@ -1551,6 +1559,10 @@ Les actes législatifs suivants sont abrogés:
 2.
 3.
 
+1)
+2)
+3)
+
 ordonnance du 11 janvier 1978 sur la police des routes et la signalisation
 routière (ordonnance sur la police des routes) (RSB 761.151),
 ordonnance du 12 juin 1991 sur les manifestations relevant de la
@@ -1558,6 +1570,14 @@ circulation routière et sur l’utilisation de véhicules hors de la voie publi
 (OMUV) (RSB 761.171),
 ordonnance du 29 novembre 1989 sur l’assurance-responsabilité civile
 des cycles et des véhicules qui leur sont assimilés (RSB 761.421.1).
+
+RSB 155.21
+RSB 154.21
+RSB 761.611.1
+
+761.111
+
+30
 
 Art. 73
 Entrée en vigueur
@@ -1570,17 +1590,6 @@ Art. T1-1 *
 1
 Les rapports de médecins-conseils déjà établis sont maintenus. Le
 renouvellement est soumis à l'article 12c, alinéa 2.
-
-1)
-2)
-
-RSB 154.21
-RSB 761.611.1
-
-761.111
-
-30
-
 2
 
 les dispositions suivantes entrent en vigueur le 1 er août 2006: les articles 4a,
@@ -1878,6 +1887,7 @@ vigueur
 21.09.2011
 21.09.2011
 21.09.2011
+16.03.2016
 
 01.01.2012
 01.01.2012
@@ -1891,6 +1901,7 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.05.2016
 
 Elément
 
@@ -1929,6 +1940,7 @@ Art. 38b
 Art. 40
 Art. 41
 Art. 42
+Art. 38c
 
 modifié
 modifié
@@ -1980,6 +1992,7 @@ introduit
 abrogé
 abrogé
 abrogé
+introduit
 
 11-109
 11-109
@@ -1993,6 +2006,7 @@ abrogé
 11-109
 11-109
 11-109
+16-027
 
 33
 
@@ -2241,6 +2255,7 @@ Art. 36
 Art. 38 al. 1
 Art. 38a
 Art. 38b
+Art. 38c
 Art. 40
 Art. 41
 Art. 42
@@ -2273,6 +2288,7 @@ Art. T1-1
 04.04.2007
 18.06.2008
 21.09.2011
+16.03.2016
 21.09.2011
 21.09.2011
 21.09.2011
@@ -2307,6 +2323,7 @@ vigueur
 01.07.2007
 01.09.2008
 01.01.2012
+01.05.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2343,6 +2360,7 @@ abrogé
 modifié
 introduit
 introduit
+introduit
 abrogé
 abrogé
 abrogé
@@ -2375,6 +2393,7 @@ introduit
 07-44
 08-77
 11-109
+16-027
 11-109
 11-109
 11-109
