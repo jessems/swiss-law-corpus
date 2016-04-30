@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111.1"
 title: "Direktionsverordnung über die Bemessung von situationsbedingten Leistungen"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/133867/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/133869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23899"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Bemessung von situationsbedingten Leistungen (SILDV)
-vom 28.08.2015 (Stand 01.10.2015)
+vom 28.08.2015 (Stand 01.05.2016)
 
 Der Gesundheits- und Fürsorgedirektor des Kantons Bern,
 gestützt auf Artikel 8i Absatz 4 der Verordnung vom 24. Oktober 2001 über die
@@ -236,31 +236,21 @@ Für Ersatzanschaffungen gelten folgende Maximalbeträge bis zu:
 100 Franken für ein Büchergestell,
 80 Franken für einen Staubsauger.
 
-Art. 14
-Elektronische Geräte
-1
-Die Kosten zur Anschaffung eines TV-Gerätes pro Haushalt werden einmalig
-bis zum Maximalbetrag von 400 Franken übernommen. Anstelle eines TVGeräts kann bis zum gleichen Maximalbetrag wahlweise auch ein Computer
-angeschafft werden.
+Art. 14 *
 
-5
+…
 
-860.111.1
-
-2
-
-Computer werden zusätzlich zu einem TV-Gerät finanziert, wenn diese für
-eine Ausbildung oder aus anderen Gründen dringend notwendig sind. Für
-einen zusätzlichen Computer werden maximal Kosten bis zu 400 Franken
-übernommen.
 Art. 15
 Freizeitaktivitäten Minderjähriger
 1
 Ausserschulische Freizeitaktivitäten werden für Minderjährige bis zur Vollendung des 16. Lebensjahres übernommen, wenn diese Freizeitaktivitäten zur
 Entwicklung, zur Integration, aus präventiver Hinsicht oder aus gesundheitlichen Gründen zum Wohl des oder der Minderjährigen zwingend erforderlich
 sind.
+
+5
 2
 
+860.111.1
 Pro Jahr wird ein Maximalbetrag von bis zu 600 Franken übernommen.
 
 4 Übergangs- und Schlussbestimmungen
@@ -269,6 +259,10 @@ Einführung des Maximalbetrags
 1
 Für bestehende Unterbringungsverhältnisse gilt der Maximalbetrag gemäss
 Artikel 4 Absatz 1 spätestens ab 1. Oktober 2016.
+2
+
+Für bestehende Schulverhältnisse gilt der Maximalbetrag gemäss Artikel 9
+spätestens ab 1. Oktober 2016. *
 Art. 17
 Inkrafttreten
 1
@@ -286,18 +280,28 @@ Perrenoud
 Änderungstabelle - nach Beschluss
 Beschluss
 28.08.2015
+18.04.2016
+18.04.2016
 
 Inkrafttreten
 01.10.2015
+01.05.2016
+01.05.2016
 
 Element
 Erlass
+Art. 14
+Art. 16 Abs. 2
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 15-58
+16-032
+16-032
 
 7
 
@@ -306,15 +310,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 14
+Art. 16 Abs. 2
 
 Beschluss
 28.08.2015
+18.04.2016
+18.04.2016
 
 Inkrafttreten
 01.10.2015
+01.05.2016
+01.05.2016
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 15-58
+16-032
+16-032

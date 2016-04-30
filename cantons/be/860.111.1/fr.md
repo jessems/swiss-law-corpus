@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111.1"
 title: "Direktionsverordnung über die Bemessung von situationsbedingten Leistungen"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/133867/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/133869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23899"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur le calcul des prestations circonstancielles (ODPCirc)
-du 28.08.2015 (état au 01.10.2015)
+du 28.08.2015 (état au 01.05.2016)
 
 La Direction de la santé publique et de la prévoyance sociale du canton de
 Berne,
@@ -262,31 +262,21 @@ pour
 100 francs pour une bibliothèque,
 80 francs pour un aspirateur.
 
-Art. 14
-Appareils électroniques
-1
-Les frais d’acquisition d’un téléviseur par ménage sont pris en charge une
-seule fois jusqu’à concurrence de 400 francs au maximum. En lieu et place, un
-ordinateur peut être acquis pour le même montant maximum.
+Art. 14 *
 
-5
+…
 
-860.111.1
-
-2
-
-Les frais d’acquisition d’un ordinateur en plus d’un téléviseur sont pris en
-charge à condition que l’ordinateur soit indispensable à la formation ou pour
-d’autres raisons. Un ordinateur supplémentaire est pris en charge jusqu’à
-concurrence de 400 francs au maximum.
 Art. 15
 Activités de loisirs des mineurs
 1
 Les frais des activités extrascolaires des mineurs sont pris en charge jusqu’à
 16 ans révolus, pour autant que les activités soient indispensables à leur
 développement, à leur intégration, à la prévention, à leur santé ou à leur bienêtre.
+
+5
 2
 
+860.111.1
 Un montant maximum de 600 francs est pris en charge par année.
 
 4 Dispositions transitoires et dispositions finales
@@ -295,6 +285,10 @@ Application du montant maximum
 1
 Le maximum fixé à l’article 4, alinéa 1 s’applique aux placements en cours à
 partir du 1er octobre 2016 au plus tard.
+2
+
+Le maximum fixé à l’article 9 s’applique aux formations scolaires en cours à
+partir du 1er octobre 2016 au plus tard. *
 Art. 17
 Entrée en vigueur
 1
@@ -313,10 +307,14 @@ Perrenoud
 Tableau des modifications par date de décision
 Décision
 28.08.2015
+18.04.2016
+18.04.2016
 
 Entrée en
 vigueur
 01.10.2015
+01.05.2016
+01.05.2016
 
 Elément
 
@@ -325,10 +323,16 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 14
+Art. 16 al. 2
 
 première version
+abrogé
+introduit
 
 15-58
+16-032
+16-032
 
 7
 
@@ -340,17 +344,27 @@ Elément
 Décision
 
 Texte législatif
+Art. 14
+Art. 16 al. 2
 
 28.08.2015
+18.04.2016
+18.04.2016
 
 Entrée en
 vigueur
 01.10.2015
+01.05.2016
+01.05.2016
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
+introduit
 
 15-58
+16-032
+16-032
