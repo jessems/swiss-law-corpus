@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/175306/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/175307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -42,33 +42,86 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle du département de la sécurité et de l’économie (13) (ci-après : département) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département de la sécurité et de l’économie (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
-b) les relations du travail et le maintien de la paix sociale; (6)
-c) les conditions de travail et prestations sociales en usage à Genève; (6)
-d) la collecte de données relatives aux entreprises genevoises;(6)
-e) la main-d'œuvre étrangère.(6)
+b) les relations du travail et le maintien de la paix sociale;
+c) les conditions de travail et prestations sociales en usage à Genève;
+d) la collecte de données relatives aux entreprises genevoises;
+e) la main-d'œuvre étrangère.(16)
 2 Elle précise également la mise en œuvre, dans le canton de Genève, de la loi sur les travailleurs détachés.
-3 Elle définit le rôle de l'office cantonal de l'inspection et des relations du travail (ci-après : l'office) et des autres autorités concernées dans la mise en œuvre de la loi fédérale sur le
-travail au noir. (4)
+3 Elle définit le rôle de l'office cantonal de l'inspection et des relations du travail (ci-après : l'office), de l’inspection paritaire et des autres autorités concernées dans la mise en œuvre de
+la loi fédérale sur le travail au noir.(16)
 Art. 2 Autorités compétentes
-1 Le département est chargé de l'application des dispositions légales mentionnées en préambule de la présente loi, pour autant qu'elles ne sont pas expressément réservées à une
-autre autorité désignée par ces dernières, par la présente loi ou par d'autres lois cantonales.
+1 Le département est chargé de l'application des dispositions légales mentionnées en préambule de la présente loi, pour autant qu'elles ne soient pas expressément réservées ou
+attribuées à une autre autorité désignée par ces dernières, par la présente loi ou par d'autres lois cantonales. (16)
 2 La collaboration doit être assurée entre le département et les autres départements compétents, par exemple en matière de sécurité des bâtiments, des chantiers, ainsi que des
 ascenseurs, de protection contre les incendies, de toxicologie industrielle et de protection de l'environnement. Dans cet esprit, le département ne s'écarte pas des préavis techniques
 qui lui sont transmis conformément aux compétences spécifiques d'autres départements concernés.
 3 Les compétences du département sont en règle générale exercées par l'office, sauf exception prévue par la présente loi ou son règlement d'application.
+4 L’office produit et publie chaque année un rapport d’activité. (16)
+5 L’office est suffisamment doté en personnel. Pour les tâches prévues aux chapitres II, IV et VI, il bénéficie d’au moins 1 poste d'inspecteur pour 10 000 salariés en se basant sur le
+répertoire des entreprises du canton de Genève visé à l’article 40, sous déduction des emplois publics. (16)
+Art. 2A (16) Inspection paritaire des entreprises
+1 L’inspection paritaire est constituée sous la forme d’une commission officielle. Elle est rattachée administrativement au département. Sauf disposition contraire de la présente loi, la loi
+sur les commissions officielles, du 18 septembre 2009, est applicable. L’inspection paritaire est autonome et agit de son propre chef. Elle est composée paritairement de représentants
+des employeurs et de représentants des travailleurs, dont les compétences sont définies dans la présente loi.
+2 L’inspection paritaire est composée d’inspecteurs nommés par le Conseil d’Etat pour une durée de 5 ans, sur proposition pour moitié des organisations faîtières représentatives des
+employeurs et pour moitié des organisations faîtières représentatives des travailleurs.Le nombre d’inspecteurs est fixé par voie réglementaire et doit garantir le ratio de 1 inspecteur
+pour 10 000 salariés en se basant sur le répertoire des entreprises du canton de Genève, sous déduction des emplois publics. Les inspecteurs qui sont membres du bureau paritaire
+s’ajoutent à ce ratio. Le mandat des inspecteurs commence au 1 er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat. Les inspecteurs désignés en cours
+de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci. L’arrêté désignant les membres choisis est rendu public.
+3 L’inspection paritaire est dirigée par un bureau paritaire de 4 membres (ci‑après : bureau). Les organisations faîtières représentatives des employeurs et des travailleurs désignent
+chaque année les membres du bureau parmi les inspecteurs. Le bureau désigne chaque année en son sein un président, qui doit être alternativement un représentant des employeurs
+et un représentant des travailleurs. La composition du bureau et le nom du président sont communiqués au Conseil d’Etat et sont rendus publics.
+4 Le bureau coordonne et structure les activités de l’inspection paritaire. Il définit les objectifs et priorités de contrôle. Il supervise l’ensemble des contrôles et donne des instructions aux
+inspecteurs. Il garantit le respect des principes de la proportionnalité, de l’impartialité et de l’égalité de traitement lors des contrôles. Il fixe les règles internes de fonctionnement, de
+procédure et de contrôle.
+5 L’inspection paritaire établit chaque année un rapport d’activité qu’elle remet au Conseil d’Etat. L’inspection paritaire rend ce rapport public.
+6 Les inspecteurs de l’inspection paritaire sont tenus en toutes circonstances au respect de l'intérêt de l'Etat et doivent s'abstenir de tout ce qui peut lui porter préjudice, tant dans
+l’activité qu’ils déploient au sein de l’inspection paritaire que par leur comportement général. Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec
+diligence, en vue du bon accomplissement des tâches et missions de l’inspection paritaire.
+7 Les inspecteurs de l’inspection paritaire sont soumis au secret de fonction. Le bureau est compétent pour décider de la levée du secret de fonction des inspecteurs de l’inspection
+paritaire.
+8 Le bureau décide de la communication au public des informations sur les activités de l’inspection paritaire. Les requêtes individuelles d’accès à des documents susceptibles d’être
+communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, doivent être adressées au bureau, qui
+statue.
+9 L’activité effectuée par les inspecteurs de l’inspection paritaire est rétribuée. Le Conseil d’Etat détermine par voie réglementaire le taux horaire applicable et les modalités précises de
+la rétribution.
+10 Le Conseil d’Etat est l’autorité de surveillance de l’inspection paritaire qui s’assure du respect des obligations lui incombant ainsi qu’à ses inspecteurs. Il peut en tout temps enjoindre
+l’inspection paritaire de respecter la loi. Il peut, après avoir requis le préavis du bureau, révoquer pour justes motifs un inspecteur de l’inspection paritaire ayant gravement violé ses
+obligations, notamment son devoir de fidélité, d'assiduité ou de fonction.
+Art. 2B (16) Prérogatives de l'inspection paritaire
+1 L’inspection paritaire peut agir comme instance de contrôle dans les domaines prévus par la présente loi. Elle instruit et traite paritairement les dossiers.
+2 Pour accomplir les tâches et missions de l’inspection paritaire, les inspecteurs ont les prérogatives suivantes :
+a) accéder aux locaux et aux installations des entreprises ainsi qu’à tout autre lieu de travail;
+b) interroger les travailleurs hors la présence de l’employeur;
+c) consulter et se faire remettre tous documents et obtenir tous renseignements nécessaires.
+3 Sauf cas de force majeure, chaque contrôle de l’inspection paritaire doit être préalablement annoncé au bureau en mentionnant les motifs de contrôle et les modalités prévues. Le
+bureau s’oppose à des contrôles non conformes aux principes de proportionnalité et d’impartialité; une telle décision doit être prise à la majorité et doit être motivée.
+4 En cas de nécessité, le bureau peut requérir l’intervention de la police cantonale pour permettre l’exécution d’un contrôle.
+
+5 Sur la base des contrôles effectués, l’inspection paritaire peut inviter une entreprise à se conformer aux prescriptions légales qui lui sont applicables en lui accordant un délai à cet
+effet.
+6 Si l’entreprise refuse de se conformer à cette invitation ou ne respecte pas le délai imparti, l’inspection paritaire transmet son dossier à l’office ou à une autre autorité compétente pour
+qu’une décision soit rendue. En cas de mise en danger de la santé des travailleurs, l’inspection paritaire peut ordonner des mesures provisionnelles.
+Art. 2C (16) Collaboration entre les autorités et avec les commissions paritaires
+1 L’office et l’inspection paritaire coordonnent leurs activités et collaborent entre eux, en tant que cela est nécessaire à l’accomplissement de leurs tâches et missions. Ils s’informent des
+contrôles qu’ils effectuent et se transmettent au surplus les documents et renseignements nécessaires.
+2 Lorsque l’inspection paritaire transmet un dossier à l’office pour décision en application de l’article 2B, alinéa 6, l’office communique à l’inspection paritaire une copie de la décision
+rendue.
+3 L’inspection paritaire collabore avec les commissions paritaires. Lorsqu’un contrôle des conditions de travail est effectué par une commission paritaire, l’inspection paritaire ne peut
+intervenir qu’à titre subsidiaire. L’inspection paritaire peut effectuer des contrôles sur demande des commissions paritaires.
 
 Chapitre II Inspection du travail
 Section 1 Protection de la santé et sécurité au travail
 Art. 3 Compétences générales de l'office
-1 L'office est chargé de contrôler, en collaboration avec les autres autorités et organismes concernés, les installations, l'organisation mise en place, ainsi que les mesures prises pour
-garantir la protection de la santé et la sécurité des travailleurs. Il est habilité à exiger des employeurs à cette fin tous documents et renseignements nécessaires, sous peine des
-sanctions prévues par le droit fédéral ainsi que par la présente loi.
+1 L’office est chargé de contrôler, en collaboration avec les autres autorités et organismes concernés, les installations, l’organisation mise en place, ainsi que les mesures prises pour
+garantir la protection de la santé et la sécurité des travailleurs. L’inspection paritaire a également la faculté d’effectuer de tels contrôles. Ils sont habilités à exiger des employeurs à cette
+fin tous documents et renseignements nécessaires, sous peine des sanctions prévues par le droit fédéral ainsi que par la présente loi.(16)
 2 L'office est chargé des tâches concernant la prévention des accidents et des maladies professionnels découlant du titre sixième de la loi fédérale sur l'assurance-accidents, du 20
 mars 1981.
-3 L'office peut prescrire toutes les mesures dont l'expérience a démontré la nécessité, que l'état de la technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation de
-l'entreprise.
+3 L’office peut prescrire toutes les mesures dont l’expérience a démontré la nécessité, que l’état de la technique permet d’appliquer et qui sont adaptées aux conditions d’exploitation de
+l’entreprise. L’inspection paritaire peut également inviter l'entreprise à prendre de telles mesures.(16)
 4 L'office développe par ailleurs une politique active de formation et de promotion de la santé et de la sécurité au travail.
 5 L'office s'adjoint les services d'un ou plusieurs médecins-inspecteurs du travail, en vue d'assurer le traitement des aspects médicaux liés à la prévention des risques professionnels.
 Art. 4 Décisions
@@ -76,7 +129,12 @@ Art. 4 Décisions
 l'article 41, alinéa 3, de la loi sur le travail.
 2 L'office rend les décisions en matière d’assujettissement concernant les entreprises ou les parties d'entreprises industrielles, conformément à la loi sur le travail. (12)
 3 Les décisions et les mesures administratives prévues aux articles 50 à 53 de la loi sur le travail sont du ressort de l'office.
-4 L'office prend également les mesures de contrainte administrative prévues par l'article 86, alinéa 2, de la loi fédérale sur l'assurance-accidents, du 20 mars 1981.
+4 En cas de constat d’infraction à la loi, à une ordonnance ou à une décision de l’office, l’inspection paritaire signale l’infraction au contrevenant et l’invite à respecter la prescription ou
+décision qu’il a enfreinte conformément à l’article 51, alinéa 1, de la loi sur le travail.(16)
+5 L'office prend également les mesures de contrainte administrative prévues par l'article 86, alinéa 2, de la loi fédérale sur l'assurance-accidents, du 20 mars 1981. (16)
+6 Lorsque l’office, respectivement l’inspection paritaire, statue ou formule une invitation à se mettre en conformité, suite à une dénonciation, l’office, respectivement l'inspection paritaire,
+informe dans un délai raisonnable le plaignant des démarches entreprises dans le cadre de sa dénonciation. L'office lui notifie les décisions qui le concernent dans la mesure où il a
+qualité pour obtenir une telle décision.(16)
 Art. 5 Autorités fédérales
 Loi sur le travail
 
@@ -96,7 +154,6 @@ assujetti au régime de l'autorisation de construire.
 5 Le règlement d’application de la présente loi précise la coordination entre les différentes autorités compétentes ainsi que les règles applicables aux procédures d’approbation et de
 préavis.
 Art. 6A (12) Approbation
-
 Entreprises industrielles
 
 1 L’examen préalable concernant les entreprises industrielles est effectué dans le cadre de la procédure d’approbation visée à l’article 7 de la loi sur le travail.
@@ -128,9 +185,10 @@ Art. 8 Autorisations et dérogations
 accordées par l'office.
 2 Les autorisations et dérogations de caractère régulier ou périodique sont accordées par le secrétariat d'Etat à l'économie.
 3 Ces décisions font l'objet d'une information régulière par un moyen approprié.
+
 Art. 9 Contrôle des heures de travail
-1 Conformément à l'article 46 de la loi sur le travail, tout employeur doit pouvoir fournir à l'office en tout temps un état détaillé des horaires de travail et de repos effectués par chaque
-travailleur, sous peine des sanctions prévues par la loi sur le travail et par l'article 46 de la présente loi.
+1 Conformément à l’article 46 de la loi sur le travail, tout employeur doit pouvoir fournir à l’office et à l’inspection paritaire en tout temps un état détaillé des horaires de travail et de repos
+effectués par chaque travailleur, sous peine des sanctions prévues par la loi sur le travail et par l’article 46 de la présente loi. (16)
 2 Les documents tenus par l'employeur doivent mentionner la durée du travail supplémentaire au cours de chaque période de paie et totale au cours de l'année civile, ainsi que les
 jours de repos hebdomadaires accordés, à moins qu'ils ne tombent régulièrement un dimanche. Les périodes de repos compensatoire doivent être clairement indiquées comme telles.
 Art. 10 Jours fériés
@@ -180,7 +238,6 @@ Art. 16 Logement des travailleurs
 1 Tout employeur, soumis ou non à la loi sur le travail, qui loge ses travailleurs, avec ou sans pension, est tenu de leur procurer des locaux convenables et salubres, ainsi qu'une
 nourriture suffisante, le cas échéant.
 2 Sur demande de l'office, l'employeur doit être en mesure d'apporter la preuve que ces conditions sont satisfaites, sous peine des sanctions prévues par l'article 46 de la présente loi.
-
 3 L'office est tenu d'assurer une coordination avec les contrôles qui relèvent d'autres services de l'administration.
 Art. 17(12) Tabagisme passif
 L’office est l’autorité compétente pour l’exécution de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008, en ce qui concerne la protection des travailleurs.
@@ -202,16 +259,20 @@ Art. 18 Autorités compétentes (12)
 1 Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci‑après : conseil de surveillance) est
 l'autorité compétente en matière de politique générale du marché du travail.
 2 Le règlement d’application de la présente loi précise les compétences du conseil de surveillance. (12)
-3 La commission des mesures d’accompagnement dépend du conseil de surveillance; elle est chargée d’instruire pour lui les plaintes ou questions qui lui sont transmises. (12)
-4 L'autorité compétente au sens de l'article 360b, alinéa 5, du code des obligations est la chambre des relations collectives de travail. (12)
+3 Le conseil de surveillance produit et publie chaque année un rapport d’activité. (16)
+4 La commission des mesures d’accompagnement dépend du conseil de surveillance; elle est chargée d’instruire pour lui les plaintes ou questions qui lui sont transmises. (16)
+5 L'autorité compétente au sens de l'article 360b, alinéa 5, du code des obligations est la Chambre des relations collectives de travail. (16)
 Art. 19 Observatoire du marché du travail
+
 1 Il est constitué un observatoire du marché du travail (ci-après : l'observatoire), rattaché au conseil de surveillance. Il est composé :
 a) d'une personne représentant l'office;
 b) d'une personne représentant l'office cantonal de la statistique;
 c) d'une personne représentant le laboratoire d'économie appliquée de l'université de Genève.
 2 Les membres de l'observatoire peuvent être assistés ou remplacés par des collaborateurs ou collaboratrices.
 3 Au besoin, l'observatoire peut également avoir recours à des experts externes.
-4 L'observatoire a pour mission, en particulier :
+4 L’inspection paritaire collabore avec l’observatoire dans la détection de l’existence, dans une branche économique ou une profession, d’une sous‑enchère salariale abusive et
+répétée. (16)
+5 L'observatoire a pour mission, en particulier :
 a) d'observer l'évolution générale du marché du travail sous l'angle des salaires, des prestations sociales et des conditions de travail, conformément aux directives émises par le
 conseil de surveillance;
 b) de présenter régulièrement le résultat de ses travaux au conseil de surveillance;
@@ -219,7 +280,7 @@ c) sur mandat du conseil de surveillance, de réaliser les enquêtes relatives a
 justifie, dans le respect des attributions et compétences des diverses entités qui composent l'observatoire;
 d) d'assurer la coordination et l'échange régulier des différentes sources d'information disponibles dans les domaines observés;
 e) d'assister le conseil de surveillance dans l'élaboration des propositions d'adoption, de modification ou d'abrogation de contrats-type de travail comprenant des salaires
-minimaux obligatoires, conformément à l'article 34 de la présente loi.
+minimaux obligatoires, conformément à l'article 34 de la présente loi.(16)
 Art. 20 Sous-enchère salariale
 1 Dans le cadre des mesures d'accompagnement décrétées par la loi fédérale sur les travailleurs détachés et conformément à l'article 19, alinéa 4, lettre c, l'observatoire est en
 particulier chargé de recueillir les éléments permettant au conseil de surveillance de détecter l'existence, au sein d'une branche économique ou d'une profession, d'une sous-enchère
@@ -246,8 +307,8 @@ Section 2 Conditions de travail et prestations sociales en usage
 Art. 23 Constatation des usages
 1 L'office est l'autorité compétente chargée d'établir les documents qui reflètent les conditions de travail et prestations sociales en usage à Genève (ci-après : usages), sur la base des
 directives émises par le conseil de surveillance.
-2 Pour constater les usages, l'office se base notamment sur les conventions collectives de travail, les contrats-type de travail, les résultats de données recueillies ou d'enquêtes
-menées auprès des entreprises, les travaux de l'observatoire, ainsi que sur les statistiques disponibles en la matière.
+2 Pour constater les usages, l’office se base notamment sur les conventions collectives de travail, les contrats-types de travail, les résultats de données recueillies ou d’enquêtes
+menées auprès des entreprises, les travaux de l’observatoire dont son calculateur des salaires ainsi que sur les statistiques disponibles en la matière.(16)
 3 Sauf exception reconnue par le conseil de surveillance, les conventions collectives de travail qui ont fait l'objet d'une décision d'extension sont réputées constituer les usages du
 secteur concerné.
 4 L'office met ces informations à disposition du public intéressé par tout moyen approprié, notamment par le biais de l'Internet.
@@ -260,18 +321,22 @@ respecter les usages. L'office délivre à l'entreprise l'attestation correspond
 2 L'engagement vaut pour l'ensemble du personnel concerné. Il prend effet au jour de sa signature, sous réserve de l’alinéa 3.
 3 L’entreprise est réputée liée par un engagement dès l’instant où son personnel est appelé à travailler sur un marché public.
 Art. 26 Contrôle du respect des usages
-1 Le département est compétent pour contrôler le respect des usages au sein des entreprises concernées. Cette compétence est exercée par l'office, sous réserve de l'alinéa suivant.
+1 Le département est compétent pour contrôler le respect des usages au sein des entreprises concernées. Cette compétence est exercée par l’office, sous réserve de l’alinéa 2.
+L’inspection paritaire a également la faculté d’effectuer de tels contrôles.(16)
 2 Dans les secteurs couverts par une convention collective de travail étendue, le département peut déléguer aux associations contractantes le contrôle du respect des usages, par le
 biais d'un contrat de prestations.
-
 Art. 26A(12) Non-respect et contestation des usages
 1 Les entreprises en infraction aux usages font l’objet des sanctions prévues à l’article 45.
 2 L’article 45, alinéa 1, lettre a, est applicable lorsqu’une entreprise conteste les usages que l’office entend lui appliquer.
 
 Section 3 Conventions collectives de travail
 Art. 27 Maintien de la paix sociale
-L'office assiste le département dans les tâches qu'il accomplit en vue de favoriser le développement des organisations professionnelles, la conclusion de conventions collectives de
+1 L'office assiste le département dans les tâches qu'il accomplit en vue de favoriser le développement des organisations professionnelles, la conclusion de conventions collectives de
 travail, ainsi que pour prévenir les différends relatifs aux conditions de travail ou de salaire.
+2 L’office collabore activement avec les commissions paritaires des conventions collectives notamment afin de les inciter et de les aider à mettre en place un contrôle effectif du respect
+des dispositions conventionnelles. Les commissions paritaires peuvent mandater l’inspection paritaire pour effectuer des missions de contrôle.(16)
+3 A la demande des parties à une convention collective de travail, en vigueur ou dénoncée, l’observatoire effectue une enquête statistique sur les conditions de travail dans le secteur
+concerné par la convention. (16)
 Art. 28 Extension des conventions collectives
 1 Le Conseil d'Etat prononce, en vertu de l'article 7, alinéa 2, de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956,
 les décisions qui étendent le champ d'application d'une convention collective de travail au territoire du canton de Genève.
@@ -282,10 +347,11 @@ Art. 29 Extension facilitée des conventions collectives
 de travail, du 28 septembre 1956.
 2 A ce titre, il propose notamment au Conseil d'Etat, avec l'accord des parties signataires, l'extension des dispositions d'une convention collective sur la rémunération minimale, la
 durée du travail correspondante, ainsi que sur les contrôles paritaires.
+
 Art. 30(12) Organe spécial de contrôle
-1 La chambre des relations collectives de travail est compétente pour la désignation d'un organe spécial de contrôle, indépendant des parties, conformément à l'article 6 de la loi
+1 La Chambre des relations collectives de travail est compétente pour la désignation d'un organe spécial de contrôle, indépendant des parties, conformément à l'article 6 de la loi
 fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.
-2 La chambre des relations collectives de travail statue également sur l'étendue de la mission de l'organe spécial de contrôle, ainsi que sur la répartition des coûts de contrôle.
+2 La Chambre des relations collectives de travail statue également sur l'étendue de la mission de l'organe spécial de contrôle, ainsi que sur la répartition des coûts de contrôle.
 3 L'office peut être désigné en qualité d'organe spécial de contrôle.
 Art. 31 Obligation d'informer
 1 Les associations contractantes ou les commissions paritaires sont tenues d'adresser à l'office, dans les quinze jours qui suivent leur signature, toutes les conventions collectives de
@@ -297,18 +363,18 @@ L'office tient à jour un état des conventions collectives de travail en vigueu
 
 Section 4 Contrats-type de travail
 Art. 33 Autorité compétente
-La chambre des relations collectives de travail est l'autorité chargée d'édicter les contrats-type de travail, au sens des articles 359 et suivants du code des obligations.
+La Chambre des relations collectives de travail est l'autorité chargée d'édicter les contrats-type de travail, au sens des articles 359 et suivants du code des obligations.
 Art. 34 Commission tripartite
 1 Le conseil de surveillance assure la fonction de commission tripartite au sens de l'article 360b du code des obligations.
 2 En cas de sous-enchère salariale abusive et répétée au sein d'une branche économique ou d'une profession, le conseil de surveillance procède conformément à l'article 360b, alinéa
 3, du code des obligations et à l'article 1a de la loi du 26 septembre 1956 permettant d'étendre le champ d'application de la convention collective de travail.
 3 Lorsqu'il n'existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendue et que la tentative de trouver un accord avec
-les employeurs concernés n'aboutit pas dans un délai de deux mois, le conseil de surveillance peut proposer à la chambre des relations collectives de travail d'édicter un contrat-type de
-travail d'une durée limitée prévoyant des salaires minimaux, au sens de l'article 360a du code des obligations.
-4 La chambre des relations collectives de travail transmet au secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
+les employeurs concernés n'aboutit pas dans un délai de deux mois, le conseil de surveillance peut proposer à la Chambre des relations collectives de travail d'édicter un contrat-type
+de travail d'une durée limitée prévoyant des salaires minimaux, au sens de l'article 360a du code des obligations.
+4 La Chambre des relations collectives de travail transmet au secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
 Art. 34A(12) Contrôle des contrats-types de travail
-1 Le contrôle des salaires minimaux prescrits par un contrat-type de travail au sens de l'article 360a du code des obligations relève de la compétence du conseil de surveillance,
-conformément à la loi sur les travailleurs détachés. L'office procède aux investigations directes auprès des entreprises.
+1 Le contrôle des salaires minimaux prescrits par un contrat-type de travail, au sens de l’article 360a du code des obligations, relève de la compétence du conseil de surveillance,
+conformément à la loi sur les travailleurs détachés. L'office procède aux contrôles auprès des entreprises. L’inspection paritaire a également la faculté de procéder à des contrôles. (16)
 2 Demeurent réservées les compétences de contrôle de l’office en matière de contrats-types de travail fondées sur d’autres dispositions fédérales ou cantonales.
 Art. 34B(12) Mesures et sanctions administratives
 1 L’office est l’autorité compétente pour prononcer les mesures et sanctions administratives prévues à l'article 9 de la loi sur les travailleurs détachés.
@@ -316,20 +382,21 @@ Art. 34B(12) Mesures et sanctions administratives
 
 Section 5 Travailleurs détachés
 Art. 35 Autorité compétente
-1 L'office est l'autorité compétente au sens de l'article 7, alinéa 1, lettre d, de la loi sur les travailleurs détachés.
-2 L'office veille à la coordination des activités de contrôle menées par les différents organes compétents, notamment les commissions paritaires. Il leur communique copie des
-décisions rendues sur la base de leur rapport d’infractions et leur donne les instructions prévues par l'article 14 de la loi sur les travailleurs détachés. (12)
+1 L’office est l'autorité compétente au sens de l’article 7, alinéa 1, lettre d, de la loi sur les travailleurs détachés. L'inspection paritaire a également la faculté de procéder à des
+contrôles.(16)
+2 L’office veille à la coordination des activités de contrôle menées par les différents organes compétents, notamment l’inspection paritaire et les commissions paritaires. Il leur
+communique copie des décisions rendues sur la base de leurs rapports d'infraction. (16)
 3 Le prononcé des sanctions et mesures administratives prévues par l'article 9 de la loi sur les travailleurs détachés est du ressort de l'office.
 Art. 36 Obligation d'annonce
 1 L'annonce des travailleurs détachés doit être effectuée auprès de l'office.
 2 Dans les secteurs économiques couverts par une convention collective de travail étendue, l'office transmet les annonces des travailleurs détachés aux commissions paritaires.
-3 Quel que soit le secteur, les annonces des travailleurs détachés sont tenues à disposition du conseil de surveillance.
+3 Quel que soit le secteur, les annonces des travailleurs détachés sont tenues à disposition du conseil de surveillance et de l’inspection paritaire. (16)
 Art. 37 Contrôle
 1 Les différentes compétences de contrôle sont déterminées par l'article 7 de la loi sur les travailleurs détachés.
 2 Les compétences dévolues à l'autorité cantonale sont exercées par l'office. (12)
 Art. 38 Devoir de renseigner
-1 L'employeur est tenu de fournir à l'office tous les renseignements et documents demandés, sous peine des sanctions prévues par la loi sur les travailleurs détachés ainsi que par la
-présente loi.
+1 L’employeur est tenu de fournir à l’office et à l’inspection paritaire tous les renseignements et documents demandés dans les limites de la loi, sous peine des sanctions prévues par la
+loi sur les travailleurs détachés ainsi que par la présente loi.(16)
 2 Dans les secteurs couverts par une convention collective de travail étendue, l'employeur fournit aux commissions paritaires les renseignements nécessaires aux contrôles en matière
 de rémunération minimale, de durée du travail et du repos, ainsi que de durée minimale des vacances, sous peine des sanctions prévues par la loi sur les travailleurs détachés.
 
@@ -341,15 +408,14 @@ souhaitent fournir une prestation de service en Suisse d'une durée inférieure 
 Art. 38B(12) Contrôle, mesures et sanctions
 1 Sur requête des autorités de contrôle compétentes, les prestataires de services indépendants doivent apporter la preuve de leur statut d'indépendant.
 2 Les documents à présenter ainsi que la procédure sont réglés par la loi sur les travailleurs détachés.
-
 3 La personne contrôlée ainsi que son mandant ou maître d’ouvrage sont tenus de collaborer avec les autorités de contrôle, sous peine des sanctions prévues à l’article 46 de la
 présente loi et par la loi sur les travailleurs détachés.
 4 L’office peut prononcer la suspension des travaux pour contraindre la personne à quitter son lieu de travail, aux conditions prévues par la loi sur les travailleurs détachés. La décision
 est immédiatement exécutoire.
 
-Section 6(9) Secrétariat de la chambre des relations collectives de travail
+Section 6(9) Secrétariat de la Chambre des relations collectives de travail
 Art. 39(9) Compétences de l’office
-1 L’office assure le secrétariat de la chambre des relations collectives de travail.
+1 L’office assure le secrétariat de la Chambre des relations collectives de travail.
 2 La loi concernant la Chambre des relations collectives de travail, du 29 avril 1999, est applicable.
 
 Chapitre IVA(4) Lutte contre le travail au noir
@@ -357,9 +423,11 @@ Section 1(4) Autorités compétentes
 Art. 39A(4) Organe de contrôle cantonal
 1 L'office est l'organe de contrôle cantonal au sens de l'article 4, alinéa 1, de la loi fédérale sur le travail au noir.
 2 Il coordonne son activité avec celle du conseil de surveillance et le tient régulièrement informé.
+
 Art. 39B(4) Autres autorités
-Les autres autorités et les organisations privées concernées par la lutte contre le travail au noir selon l'article 11 de la loi fédérale sur le travail au noir exercent les contrôles relevant de
-leurs compétences spécifiques.
+1 Les autres autorités et les organisations privées concernées par la lutte contre le travail au noir selon l'article 11 de la loi fédérale sur le travail au noir exercent les contrôles relevant
+de leurs compétences spécifiques.
+2 L’inspection paritaire est habilitée à effectuer des contrôles. (16)
 Art. 39C(4) Collaboration
 1 Ces autorités et organisations collaborent activement entre elles et coopèrent pleinement avec l'office.
 2 Elles sont tenues de donner suite aux requêtes de l'office et lui donnent connaissance des indices sérieux de travail au noir qu'elles relèvent dans le cadre de leurs opérations
@@ -376,12 +444,14 @@ Art. 39E (4) Délégation
 
 Section 2(4) Contrôle
 Art. 39F(4) Objet
-Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner :
+1 Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner :
 a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
 b) l'exécution non déclarée de travaux par des travailleurs percevant des prestations de l'assurance-chômage, d'une autre assurance ou de l'aide sociale;
 c) l'exécution de travaux dans le cadre d'un contrat de travail non désigné comme tel, avec pour effet de contourner toutes les dispositions légales (indépendance fictive);
 d) l'occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers;
 e) la non-déclaration de travailleurs aux autorités fiscales en infraction à l'obligation légale de déclaration.
+2 Les contrôles concernant l’occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers ne peuvent être du ressort ni de l’inspection paritaire, ni
+d’organisations privées.(16)
 Art. 39G(4) Exécution
 1 Les employeurs, travailleurs et indépendants qui font l'objet d'un contrôle sont tenus de fournir aux autorités compétentes tous les documents et renseignements nécessaires, sous
 peine des sanctions prévues par la loi fédérale sur le travail au noir.
@@ -420,18 +490,22 @@ prévoit.
 2 La nécessité est notamment établie dans les cas suivants :
 a) risque imminent;
 b) dossiers incomplets ou ne répondant pas à la demande de l'office, après avertissement.
-
 Exécution forcée
 
 3 Lorsque les contrôles effectués révèlent des situations illicites, l'office arrête les mesures nécessaires en impartissant des délais appropriés. Si, après avertissement, l'entreprise
 n'applique pas ces mesures, celles-ci sont appliquées d'office et à ses frais. Sont réservés les cas dans lesquels l'exécution forcée est impossible ou disproportionnée.
-4 Toutefois, en cas de danger imminent, l'office peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
-5 L'office est habilité à requérir l'intervention de la gendarmerie pour la mise en œuvre d'un moyen de contrainte ou dans les cas de force majeure.
+4 Lorsque les contrôles qu'elle effectue révèlent des situations illicites, l’inspection paritaire peut recommander les mesures nécessaires en impartissant des délais appropriés. Si cette
+recommandation n’est pas suivie, l’office arrête les mesures nécessaires en impartissant des délais appropriés. Si, après avertissement, l’entreprise n’applique pas ces mesures, cellesci sont appliquées d’office et à ses frais. Sont réservés les cas dans lesquels l’exécution forcée est impossible ou disproportionnée.(16)
+5 Toutefois, en cas de danger imminent, l’office peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts. L’article 2B, alinéa 6,
+est réservé.(16)
+6 L’office est habilité à requérir l’intervention de la police cantonale pour la mise en œuvre d’un moyen de contrainte. Dans les cas de force majeure, l’office et l’inspection paritaire
+peuvent requérir l’intervention de la police cantonale.(16)
 Art. 45(12) Mesures et sanctions pour non-respect des usages
 1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage, l'office peut prononcer :
 a) une décision de refus de délivrance de l'attestation visée à l’article 25 pour une durée de 3 mois à 5 ans. La décision est immédiatement exécutoire;
 b) une amende administrative de 60 000 F au plus;
 c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
+
 2 Les mesures et sanctions visées à l’alinéa 1 sont infligées en tenant compte de la gravité et de la fréquence de l’infraction ainsi que des circonstances dans lesquelles elle a été
 commise. Elles peuvent être cumulées.
 3 L'office établit et met à jour une liste des entreprises faisant l’objet d’une décision exécutoire. Cette liste est accessible au public.
@@ -439,7 +513,7 @@ Art. 46(2) Amendes d’ordre(12)
 1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 F à 5 000 F. (12)
 2 L'office prononce l'amende.
 Art. 47 Recours
-1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
+1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la Chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Section 3 Sanctions pénales
@@ -491,9 +565,8 @@ L sur l’inspection et les relations du travail
 12.03.2004 15.05.2004
 01.06.2004
 
-(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de
-services,
-du 18 septembre 1992
+(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999
+(b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 46, 48
@@ -514,6 +587,9 @@ a. : 37/3, 39F/2, 46/3
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1)
 14. n.t. : rectification selon 7C/1, B 2 05 (17A/1)
 15. a. : 12A, 12C/1a
+16. n. : 2/4, 2/5, 2A, 2B, 2C, ( d. : 4/4 >> 4/5) 4/4, 4/6, ( d. : 18/3-4 >> 18/4-5) 18/3,
+(d. : 19/4 >> 19/5) 19/4, 27/2, 27/3, 39B/2, 39F/2, ( d. : 44/4-5 >> 44/5-6) 44/4;
+n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
 
 30.05.2006
 17.11.2006
@@ -543,6 +619,12 @@ a. : 37/3, 39F/2, 46/3
 03.06.2013
 16.11.2013
 
-15.02.2014 15.02.2014
-01.09.2014 01.09.2014
-17.09.2015 01.01.2016
+15.02.2014
+01.09.2014
+17.09.2015
+13.11.2015
+
+15.02.2014
+01.09.2014
+01.01.2016
+01.05.2016
