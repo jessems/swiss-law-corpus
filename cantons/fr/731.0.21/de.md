@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.21"
 title: "Verordnung betreffend die Richtlinien für die Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/21318/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/21320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4863"
 format: "pdf"
 ---
@@ -398,6 +398,7 @@ und das Modell der Feuerlöschposten fest sowie die Länge, die
 Beschaffenheit und den Durchmesser der Schläuche.
 2 Die Speisungshahnen der Feuerlöschposten sind mit einem StorzAnschluss 55 mm zu versehen.
 C. Gedeckte Behälter für die direkte Wasserentnahme (Feuerweiher)
+
 Art. 27
 Einzureichende Unterlagen
 1 Dem Beitragsgesuch sind ein Situationsplan im Massstab des
@@ -489,7 +490,7 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 Art. 34
 Staubecken
 Ein festes Staubecken mit ständiger Wasserstauung kann nur mit einer
-vorgängig eingeholten Bewilligung des Tiefbauamtes und des Amts für
+vorgängig eingeholten Bewilligung des Amts für Umwelt und des Amts für
 Wald, Wild und Fischerei gebaut werden.
 Art. 35
 
@@ -740,8 +741,11 @@ Motorfahrzeuge sind gemäss den Vorschriften der gültigen Verordnung
 2 Der Standort, auf welchem ein Magazin erstellt werden soll, ist vorgängig
 von der Gebäudeversicherung zu genehmigen.
 Art. 54
+
 Prüfung des Projektes
+
 1 Die Projekte werden von der Gebäudeversicherung geprüft, welche die
+
 Inneneinrichtung und die Aussenausführung sowie alle nötig erscheinenden
 Änderungen verlangen kann. Die Gebäudeversicherung kann zu gross
 bemessene und unzulängliche Projekte zurückweisen.
@@ -824,8 +828,7 @@ Art. 63
 Beitragsbedingungen
 Automatische Feuermelde- und
 Feuerlösch-Anlagen
-sind
-nur
+sind nur
 beitragsberechtigt, wenn diese Installationen durch die Bestimmungen der
 geltenden Verordnung über die Feuerpolizei nicht vorgeschrieben werden.
 Art. 64

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.21"
 title: "Verordnung betreffend die Richtlinien für die Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/21318/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/21320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4863"
 format: "pdf"
 ---
@@ -279,9 +279,7 @@ Mesures de prévention et de défense contre l'incendie, subsides – R
 2 Le programme de l’exécution des travaux doit être présenté en même
 
 temps que les propositions d’adjudication.
-
 3 Les travaux doivent être entrepris dans le délai d’une année, à compter du
-
 jour de l’avis d’octroi du subside, faute de quoi la promesse de subvention
 deviendra caduque.
 Art. 20
@@ -373,7 +371,9 @@ Construction
 1 L’emplacement, sur lequel un réservoir pour prise directe est projeté, doit
 
 être agréé par l’Etablissement.
+
 2 Les réservoirs seront construits en béton. L’étanchéité parfaite du fond et
+
 des parois doit être garantie. La dalle de couverture sera calculée de
 manière à supporter le poids d’un camion-tonne-pompe (10 t). Deux
 ouvertures munies d’un couvercle à verrouillage doivent être pratiquées
@@ -437,7 +437,7 @@ Art. 34
 Barrage- accumulation
 
 Un barrage permanent, avec accumulation d’eau, ne peut être construit
-qu’avec l’autorisation préalable du Service des ponts et chaussées et du
+qu’avec l’autorisation préalable du Service de l’environnement et du
 Service des forêts et de la faune.
 
 8
