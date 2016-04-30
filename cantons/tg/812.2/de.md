@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "812.2"
 title: "Verordnung des Regierungsrates betreffend Heilmittel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86481/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/86486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17587"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates betreffend Heilmittel
 (Heilmittelverordnung)
-vom 11. Dezember 2001 (Stand 1. Januar 2013)
+vom 11. Dezember 2001 (Stand 1. Mai 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -52,7 +52,7 @@ Einsicht in Unterlagen wie Rechnungen, Lieferscheine und Rezepte zu gewähren.
 
 812.2
 
-RRV Heilmittelverordnug (HeilmittelV)
+RRV Heilmittelverordnung (HeilmittelV)
 
 Die Kontrollorgane können von verwendungsfertigen Arzneimitteln sowie von
 Rohstoffen und von Halb- und Fertigfabrikaten, die zu ihrer Herstellung dienen, entschädigungslos Proben entnehmen.
@@ -96,7 +96,7 @@ Die Verfalldatenkontrolle muss gewährleistet sein.
 811.121
 SR 812.21
 
-RRV Heilmittelverordnug (HeilmittelV)
+RRV Heilmittelverordnung (HeilmittelV)
 
 812.2
 
@@ -107,22 +107,40 @@ und Einrichtungen verfügen. *
 2 Apotheken, die im Besitz einer Bewilligung zur Herstellung von Arzneimitteln
 sind, müssen ein geeignetes Laboratorium führen. *
 3 Zur Qualitätssicherung der Chemikalien und Eigenherstellungen müssen Identität
-und Qualität geprüft werden. Bei Vorliegen von chargenspezifischen Zertifikaten
-genügt der Identitätsnachweis. *
+und Qualität geprüft werden. Bei Vorliegen von chargenspezifischen Zertifikaten genügt der Identitätsnachweis. *
 4 Herstellung und Qualitätskontrolle müssen protokolliert werden; die Protokolle
 sind mindestens ein Jahr über das Verfalldatum hinaus aufzubewahren. *
 5 Arzneimittel der Listen A bis C dürfen nicht im direkten Zugriffsbereich des Publikums aufbewahrt werden. *
 6 Der Apotheker oder die Apothekerin hat während der Öffnungszeiten anwesend zu
 sein; bei Abwesenheit ist die Stellvertretung durch einen Apotheker oder eine Apothekerin oder einen Apotheker-Assistenten oder eine Apotheker-Assistentin sicherzustellen. *
+§ 11a *
+Impfen in Apotheken
+1 Apotheker und Apothekerinnen, welche über eine Impfbewilligung des Departementes für Finanzen und Soziales verfügen, dürfen nach Massgabe der Absätze 2
+bis 4 Personen ab 16 Jahren gemäss dem jeweils aktuellen schweizerischen Impfplan
+impfen.
+2 Eine Impfbewilligung wird erteilt, sofern der Apotheker oder die Apothekerin über
+den Fähigkeitsausweis FPH Impfen und Blutentnahme verfügt sowie die damit verbundene Fortbildung nachweist. Die Impfbewilligung ist jeweils auf zehn Jahre befristet.
+3 Die Impfungen sind in den Räumlichkeiten der Apotheke durchzuführen, für welche der Inhaber oder die Inhaberin der Impfbewilligung tätig ist. Die Apotheke verfügt über eine Reanimationsausrüstung.
+4 Folgeimpfungen dürfen nur vorgenommen werden, wenn die erste Impfung durch
+einen Arzt oder eine Ärztin erfolgt ist. Davon ausgenommen sind die Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME).
 § 12
 Betriebsvoraussetzungen für ärztliche Privatapotheken
 1 Die Dispensation hat durch den Arzt oder die Ärztin, den Zahnarzt oder die Zahnärztin selbst oder unter deren direkter Aufsicht zu erfolgen.
 2 Die Privatapotheke muss in einem separaten, begehbaren und verschliessbaren
 Raum untergebracht sein. Darin haben sich der Medikamentenkühlschrank und das
 zusätzlich verschliessbare Betäubungsmittelfach zu befinden. *
-3 Die Arzneimittel sind in Originalpackungen mit der beiliegenden Arzneimittelinformation zu dispensieren. Die Abgabe von Einzeldosen ist erlaubt, sofern die Behandlung nicht länger als 24 Stunden dauert. *
+
+3
+
+812.2
+
+RRV Heilmittelverordnung (HeilmittelV)
+
+Die Arzneimittel sind in Originalpackungen mit der beiliegenden Arzneimittelinformation zu dispensieren. Die Abgabe von Einzeldosen ist erlaubt, sofern die Behandlung nicht länger als 24 Stunden dauert. *
 4 Aus der Privatapotheke dürfen nur die eigenen Patienten und Patientinnen mit Arzneimitteln versorgt werden. *
-5 Die Herstellung sowie die Ab- und Umfüllung von Arzneimitteln sind nicht gestattet. *
+5 Die Herstellung sowie die Ab- und Umfüllung von Arzneimitteln sind nicht gestat tet. *
+3
+
 § 13
 Betriebsvoraussetzungen für tierärztliche Privatpraxen
 1 Die Dispensation hat durch den Tierarzt oder die Tierärztin selbst oder unter deren
@@ -131,13 +149,6 @@ direkter Aufsicht zu erfolgen.
 3 Die Herstellung von Arzneimitteln ist nicht gestattet.
 4 Die Arzneimittel dürfen den Tierhaltern und Tierhalterinnen nicht zugänglich sein
 und müssen verschliessbar aufbewahrt werden.
-
-3
-
-812.2
-
-RRV Heilmittelverordnug (HeilmittelV)
-
 § 14
 Betriebsvoraussetzungen für Privatapotheken in Heimen und Kliniken
 1 Die Privatapotheke muss durch einen Konsiliarapotheker oder eine Konsiliarapothekerin betreut sein.
@@ -150,12 +161,18 @@ Betriebsvoraussetzungen für Drogerien
 2 Pharmazeutische Eigenherstellung und Verkauf von offenen Chemikalien setzen
 ein entsprechendes Laboratorium voraus.
 3 Zur Qualitätssicherung der Chemikalien und Eigenherstellungen müssen Identität
-und Qualität geprüft werden. Bei Vorliegen von chargenspezifischen Zertifikaten
-genügt der Identitätsnachweis.
+und Qualität geprüft werden. Bei Vorliegen von chargenspezifischen Zertifikaten genügt der Identitätsnachweis.
 4 Herstellung und Qualitätskontrolle müssen protokolliert werden; die Protokolle
 sind mindestens ein Jahr über das Verfalldatum hinaus aufzubewahren.
 5 Das Drogeriesortiment umfasst die Heilmittel der Kategorien D bis E.
 6 Der Heilmittelverkauf darf nur bei Anwesenheit eines Drogisten oder einer Drogistin erfolgen.
+
+4
+
+RRV Heilmittelverordnung (HeilmittelV)
+
+812.2
+
 § 16
 Abwesenheit
 1 Ferien- und krankheitsbedingte Abwesenheiten und Stellvertretungen von Apothekern und Apothekerinnen sowie Drogisten und Drogistinnen sind dem Kantonsapotheker oder der Kantonsapothekerin zu melden.
@@ -169,12 +186,6 @@ wenn:
 die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
 2.
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
-
-4
-
-RRV Heilmittelverordnug (HeilmittelV)
-
-812.2
 
 4. Schlussbestimmungen
 § 18
@@ -199,16 +210,18 @@ Inkrafttreten
 
 812.2
 
-RRV Heilmittelverordnug (HeilmittelV)
+RRV Heilmittelverordnung (HeilmittelV)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 3
 § 11 Abs. 4
 § 11 Abs. 5
 § 11 Abs. 6
+§ 11a
 § 12 Abs. 2
 § 12 Abs. 3
 § 12 Abs. 4
@@ -218,12 +231,14 @@ Element
 6
 
 Beschluss
+11.12.2001
 04.12.2012
 04.12.2012
 04.12.2012
 04.12.2012
 04.12.2012
 04.12.2012
+15.03.2016
 04.12.2012
 04.12.2012
 04.12.2012
@@ -231,12 +246,14 @@ Beschluss
 04.12.2012
 
 Inkrafttreten
+01.01.2002
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -244,11 +261,13 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -257,12 +276,14 @@ geändert
 geändert
 
 Amtsblatt
+keine Angabe
 49/2012
 49/2012
 49/2012
 49/2012
 49/2012
 49/2012
+11/2016
 49/2012
 49/2012
 49/2012
