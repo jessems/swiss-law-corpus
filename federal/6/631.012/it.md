@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160401-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° aprile 2016)
+del 4 aprile 2007 (Stato 1° maggio 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -671,62 +671,124 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 1301]
 [RU 1996 2122, 1997 1476, 1999 1068]
 
+631.012
+
 O sulle agevolazioni doganali
 
-631.012
 Allegato 115
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+0103.
+
+Animali vivi della specie suina
+
+per la ricerca o la
+medicina
+
+Muscoli di manzo preparati, disossati,
+freschi o congelati
+Muscoli di manzo preparati, disossati,
+congelati
+Frattaglie commestibili di animali
+delle specie bovina, suina e ovina,
+congelate
+
+per la fabbricazione
+di carne secca
+per la fabbricazione
+di carne secca
+per la fabbricazione
+di foraggio per animali
+diversi da quelli da
+reddito
+(Per animali da reddito
+nell’agricoltura s’intendono gli animali delle
+specie equina, bovina,
+ovina, caprina e suina
+nonché i conigli e il
+pollame domestico)
+per la fabbricazione
+di foraggio per animali
+diversi da quelli da
+reddito
+(Per animali da reddito
+nell’agricoltura s’intendono gli animali delle
+specie equina, bovina,
+ovina, caprina e suina
+nonché i conigli e il
+pollame domestico)
+per la fabbricazione
+di foraggio per animali
+diversi da quelli da
+reddito
+(Per animali da reddito
+nell’agricoltura s’intendono gli animali delle
+specie equina, bovina,
+ovina, caprina e suina
+nonché i conigli e il
+pollame domestico)
+
+0201.
+0202.
+0206.
+
+0207.
+
+0208.
 
 15
 
-Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
-giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD dei 30
-giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007 4311),
-del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007 4645),
-31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD dei 27
-feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008 (RU
-2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008 3677),
-29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
-5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della DGD
-dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU 2009
-1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009 (RU
-2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug. 2009 (RU
-2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945), 28 ago. 2009
-(RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691), 25 nov.
-2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531), 23 feb.
-2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 26 mag. 2010 (RU 2010 2211),
-dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O della DGD del 29 giu. 2010
-(RU 2010 2961), dal n. II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dal n. I delle
-O del DGD dei 30 ago. 2010 (RU 2010 3979), 28 set. 2010 (RU 2010 4479), dell’O del
-DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei 28 ott. 2010 (RU
-2010 5015), 26 nov. 2010 (RU 2010 5831), dell’O del DFF del 13 dic. 2010 (RU 2010
-6389), dai n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111), 31 gen. 2011 (RU
-2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011 3717), dell’O del DFF
-dell’11 ago. 2011 (RU 2011 3895), delle O del DFF dei 26 ott. 2011 (RU 2011 5017), 28
-nov. 2011 (RU 2011 5917), delle O della DGD dei 28 nov. 2011 (RU 2011 5921), 21 dic.
-2011 (RU 2012 349), 30 gen. 2012 (RU 2012 701), 29 feb. 2012 (RU 2012 953), 27 mar.
-2012 (RU 2012 1603), 25 apr. 2012 (RU 2012 2395), dell’O del DFF del 27 apr. 2012
-(RU 2012 2581), delle O della DGD dei 29 mag. 2012 (RU 2012 3135), 26 giu. 2012 (RU
-2012 3779), 27 lug. 2012 (RU 2012 4171), 27 ago. 2012 (RU 2012 4581), dell’O del DFF
-del 21 set. 2012 (RU 2012 5273), delle O della DGD dei 26 set. 2012 (RU 2012 5419), 28
-nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle O della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 mar.
-2013 (RU 2013 941), del 24 apr. 2013 (RU 2013 1251), del 24 mag. 2013 (RU 2013
-1539), del 24 giu. 2013 (RU 2013 2063), del 30 lug. 2013 (RU 2013 2471), del 27 ago.
-2013 (RU 2013 2801), dell’O del DFF dell’11 set. 2013 (RU 2013 3169), della DGD del
-27 set. 2013 (RU 2013 3259), del 28 ott. 2013 (RU 2013 3547), del 21 nov. 2013 (RU
-2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del 26 feb.
-2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014 (RU 2014 1331),
-del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 2014
-(RU 2014 2637), del 29 set. 2014 (RU 2014 3125), del 24 ott. 2014 (RU 2014 3681), del
-19 dic. 2014 (RU 2015 21), dell’O del DFF del 19 gen. 2015, in vigore 1° feb. 2015 (RU
-2015 309), della DGD del 22 gen. 2015 (RU 2015 363), del 27 mar. 2015 (RU 2015 995)
-del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641), del 25 giu. 2015
-(RU 2015 2257), del 19 ago. 2015 (RU 2015 2945), del 24 set. 2015 (RU 2015 3757), del
-23 ott. 2015 (RU 2015 4247), del 20 nov. 2015 (RU 2015 4931) , 22 dic. 2015 (RU 2016
-35), del 17 feb. 2016 (RU 2016 595) e del 16 mar. 2016, in vigore dal 1° mar. 2016 (RU
-2016 953).
+10 90
+91 90
+30 99
+30 99
+22 90
+29 90
+41 91
+41 99
+49 91
+49 99
+90 90
+
+14 99
+27 99
+45 99
+55 99
+60 99
+
+10 00
+90 10
+
+Carni e frattaglie commestibili di
+animali di volatili della voce 0105,
+congelati
+
+Carni e frattaglie commestibili di
+conigli o di lepri o di selvaggina,
+congelati
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+10.—
+1190.—
+1190.—
+—.10
+
+—.10
+
+—.10
+
+Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
+dal n. I dell’O della DGD del 19 apr. 2016, in vigore dal 1° mag. 2016 (RU 2016 1217).
 
 11
 
@@ -740,221 +802,22 @@ Designazione della merce
 
 Impiego
 
-0103.
-
-Animali della specie suina, vivi
-
-per la ricerca o la medicina
-
-10.—
-
-per la fabbricazione di
-carne secca
-per la fabbricazione di
-carne secca
-per la fabbricazione di
-foraggio per animali
-diversi da quelli da
-reddito
-(Sono considerati
-animali da reddito
-quelli delle specie
-equina, bovina, suina,
-ovina e caprina nonché
-i conigli e il pollame
-domestico)
-per la fabbricazione di
-gelatina
-
-1190.––
-
-per la fabbricazione di
-foraggio per animali
-diversi da quelli da
-reddito (Sono considerati animali da reddito
-quelli delle specie
-equina, bovina, suina,
-ovina e caprina nonché
-i conigli e il pollame
-domestico)
-per la fabbricazione di
-foraggio per animali
-diversi da quelli da
-reddito (Sono considerati animali da reddito
-quelli delle specie
-equina, bovina, suina,
-ovina e caprina nonché
-i conigli e il pollame
-domestico)
-per l’allevamento ittico
-di pesci destinati al
-consumo
-
-—.10
-
-10 90
-91 90
-0201.
-
-Muscoli di manzo preparati, disossati,
-30 99 freschi o refrigerati
-0202.
-Muscoli di manzo preparati, disossati,
-30 99 congelati
-0206.
-Frattaglie commestibili di animali delle
-22 90 specie bovina, suina e ovina, congelate
-29 90
-41 91
-41 99
-49 91
-49 99
-90 90
-
-0206.
-
-Cotenna di maiale fresca, refrigerata o
-30 91 congelata
-49 91
-0207.
-Carni e frattaglie commestibili di
-14 99 animali di volatili della voce 0105,
-27 99 congelate
-45 99
-55 99
-60 99
-
-0208.
-
-Carni e frattaglie commestibili di
-10 00 conigli o di lepri o di selvaggina,
-90 10 congelate
-
 0301.
 
-Piccole trote arcobaleno (Onco91 00 rhynchus mykiss) d’un peso unitario
-non eccedente 100 g e d’una lunghezza
-non superiore a 20 cm
+Piccole trote arcobaleno (Oncorhynchus mykiss) d’un peso unitario
+non eccedente 100 g e d’una lunghezza non superiore a 20 cm
+Siero di latte in polvere,
+demineralizzato
+Siero di latte in polvere,
+demineralizzato
 
-12
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-1190.––
-—.10
-
-—.10
-
-—.10
+per l’allevamento ittico di
+pesci destinati al consumo
 
 2.40
 
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
-0404.
-
-0405.
-0407.
-0407.
-
-0407.
-
-0408.
-
-0511.
-
-0601.
-0804.
-0805.
-0809.
-
-Designazione della merce
-
-11 10
-19 10
-21 10
-29 10
-
-21 10
-29 10
-
-19 10
-
-99 19
-
-50.—
-
-Uova di volatili, in guscio, fresche
-
-come uova di trasformazione destinate
-all’industria alimentare
-
-35.—
-
-Uova di volatili, in guscio, fresche
-
-come uova di trasformazione destinate
-all’industria alimentare, per l’ottenimento di
-tuorli liquidi destinati
-alla fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
 per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-per la fabbricazione di
-foraggio per animali
-diversi da quelli da
-reddito (Sono considerati animali da reddito
-quelli delle specie
-equina, bovina, suina,
-ovina e caprina nonché
-i conigli e il pollame
-domestico)
-per la produzione di
-fiori da recidere
-mediante forzatura
-per la fabbricazione di
-surrogati del caffè
-per la fabbricazione di
-confettura
-per la fabbricazione di
-liquori
-
-1.—
-
-Burro di capra
-Uova da incubare
-
-Tuorli liquidi
-
-Merci di questa voce
-
-Cipolle di tulipani, allo stato di riposo
-10 10 vegetativo
-20 20
-10 00
-21 10
-21 11
-29 10
-29 11
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per la fabbricazione di
-prodotti alimentari o
+di prodotti alimentari
 come foraggio di complemento per animali
 giovani
 per la fabbricazione di
@@ -962,33 +825,104 @@ prodotti farmaceutici
 per la produzione di
 pulcini da ingrasso
 
-Siero di latte in polvere, demineralizza10 00 to
+50.—
 
+0404.
+0404.
+0405.
+0407.
+0407.
+0407.
+
+0408.
+
+0511.
+
+0601.
+0809.
+
+12
+
+91 00
+
+10 00
+10 00
 10 19
+11 10
+19 10
+21 10
+29 10
+21 10
+29 10
 
-Impiego
+19 10
 
-Fichi, secchi
-Arance amare, non involte, alla rinfusa
+99 19
+
+10 10
+21 10
+21 11
+29 10
+29 11
+
+Burro di capra
+Uova da incubare
+Uova di volatili, in guscio, fresche
+
+come uova di trasformazione destinate
+all’industria alimentare
+Uova di volatili, in guscio, fresche
+come uova di trasformazione destinate
+all’industria alimentare,
+per l’ottenimento di tuorli
+liquidi destinati alla
+fabbricazione industriale
+di prodotti della voce di
+tariffa 2103.9000
+Tuorli liquidi
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+Merci di questa voce
+per la fabbricazione
+di foraggio per animali
+diversi da quelli da
+reddito
+(Per animali da reddito
+nell’agricoltura s’intendono gli animali delle
+specie equina, bovina,
+ovina, caprina e suina
+nonché i conigli e il
+pollame domestico)
+Cipolle di tulipani, allo stato di riposo per la produzione di fiori
+da recidere mediante
+vegetativo
+forzatura
+per la fabbricazione
 Ciliegie
+di liquori
 
-20.––
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+50.—
+20.—
+1.—
+35.—
 1.—
 
 1.—
 
-––.10
-
-––.10
-2.—
-3.—
 —.10
 
-13
+—.10
+—.10
 
 631.012
 
-Ordinamento generale delle dogane
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -1000,101 +934,114 @@ Impiego
 
 Prugne
 
-per la fabbricazione di
-liquori
+per la fabbricazione
+di liquori
 
-––.10
+—.10
 
-per l’ulteriore lavorazione industriale
+Frutta, anche cotta in acqua o al
+vapore, congelata, senza aggiunta di
+zuccheri o di altri dolcificanti
+Osservazione:
+Per poter essere ammessa all’aliquota
+ridotta la frutta deve subire un procedimento di lavorazione. Il semplice
+imballaggio in recipienti più piccoli
+non costituisce una lavorazione
+ulteriore ai sensi dell’ordinanza
+Altra frutta, anche cotta in acqua o
+al vapore, congelata, senza aggiunta
+di zuccheri o di altri dolcificanti
+Frumento (grano) duro
 
-––.10
+per l’ulteriore lavorazione
+industriale
 
-per la fabbricazione di
-prodotti della voce di
-tariffa 2007
-per la fabbricazione di
-condimenti, idrolizzati
-di proteine, minestre,
-salse, preparazioni
-vitaminizzate
+—.10
 
-––.10
-
+per la fabbricazione
+di prodotti della voce
+di tariffa 2007
 per la fabbricazione di
 grano soffiato o tostato
-per la fabbricazione di
-boulgour
+per la fabbricazione
+di boulgour
 
+—.10
 11.—
 
-per la fabbricazione di
-grano duro precotto
+per la fabbricazione
+di grano duro precotto
 
 5.28
 
+per la fabbricazione
+di enzimi per foraggi
+
+esente
+
 0811.
+
+0811.
+1001.
 
 40 12
 40 13
 40 92
 40 93
-
-Frutta, anche cotte in acqua o al vapo10 00 re, congelate, senza aggiunta di zucche20 90 ri o di altri dolcificanti
-90 10 Osservazione:
+10 00
+20 90
+90 10
 90 29
-Per poter essere ammessa all’aliquota
-ridotta la frutta deve subire un procedimento di lavorazione. Il semplice
-imballaggio in recipienti più piccoli
-non costituisce una lavorazione ulteriore ai sensi dell’ordinanza.
-0811.
-Altre frutta, anche cotte in acqua o al
-90 90 vapore, congelate, senza aggiunta di
-zuccheri o di altri dolcificanti
-1001.
-Frumento (grano) duro
-19 29 Osservazione:
-L’agevolazione doganale è concessa se
-mediamente, durante un trimestre
-civile, almeno il 64 % dei prodotti della
-macinazione è ottenuto da grano duro e
-utilizzato conformemente all’impegno
-circa l’uso.
-1001.
-Frumento (grano) duro
+
+90 90
 19 29
-1001.
-Frumento (grano) duro
-19 29 Osservazione:
-L’agevolazione doganale è concessa se
-mediamente, durante un trimestre
-civile, almeno il 64 % dei prodotti della
-macinazione è ottenuto da grano duro e
-utilizzato conformemente all’impegno
-circa l’uso.
-1001.
-Frumento (grano) duro
-19 29 Osservazione:
-L’agevolazione doganale è concessa se
-mediamente, durante un trimestre
-civile, almeno il 64 % dei prodotti della
-macinazione è ottenuto da grano duro e
-utilizzato conformemente all’impegno
-circa l’uso.
 
-14
+1001.
+19 29
 
-Dazio di
-favore
+1001.
+
+19 29
+
+1001.
+19 39
+
+Frumento (grano) duro
+Osservazione:
+L’agevolazione doganale è concessa
+se mediamente, durante un trimestre
+civile, almeno il 64 % dei prodotti
+della macinazione è ottenuto da grano
+duro e utilizzato conformemente
+all’impegno circa l’uso.
+Frumento (grano) duro
+Osservazione:
+L’agevolazione doganale è concessa
+se mediamente, durante un trimestre
+civile, almeno il 64 % dei prodotti
+della macinazione è ottenuto da grano
+duro e utilizzato conformemente
+all’impegno circa l’uso.
+Frumento (grano) duro
+Osservazione:
+L’agevolazione doganale è concessa
+se mediamente, durante un trimestre
+civile, almeno il 64 % dei prodotti
+della macinazione è ottenuto da grano
+duro e utilizzato conformemente
+all’impegno circa l’uso.
+
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-3.—
-
 6.37
+
+13
 
 631.012
 
-O sulle agevolazioni doganali
+Ordinamento generale delle dogane
 
 Voce di tariffa
 
@@ -1102,29 +1049,34 @@ Designazione della merce
 
 1001.
 
-Frumento (grano) duro
-19 39 Osservazione:
-L’agevolazione doganale è concessa se
-mediamente, durante un trimestre
-civile, almeno il 64 % dei prodotti della
-macinazione è ottenuto da grano duro e
-utilizzato conformemente all’impegno
-circa l’uso.
-1001.
 Frumento (grano) tenero
-99 29
-1001.
-Frumento (grano) tenero
-99 29
-1001.
-Frumento (grano) tenero
-99 29 Osservazione:
+per la fabbricazione
+di amido
+Osservazione:
 L’agevolazione doganale è concessa
 soltanto se dal frumento viene estratto
 almeno il 55 % di farina di fabbricazione, poi trasformata in amido.
-1001.
 Frumento (grano) tenero
-99 29
+per la fabbricazione
+di succedanei del caffè
+Frumento (grano) tenero
+per la fabbricazione
+di farine gonfianti
+Frumento (grano) tenero
+per la fabbricazione,
+per estrusione, di succedanei soffiati del pane
+grattugiato o di legante/farcitura della voce di
+tariffa 1904.1090
+Farro
+per la fabbricazione di
+prodotti per soffiatura
+o tostatura
+Segala da semina
+per taglio verde
+
+1001.
+1001.
+1001.
 
 1001.
 1002.
@@ -1132,9 +1084,21 @@ Frumento (grano) tenero
 1003.
 1004.
 1005.
-1007
+1007.
 
-1008
+1008.
+
+1008.
+
+1008.
+
+14
+
+99 29
+
+99 29
+99 29
+99 29
 
 99 29
 10 00
@@ -1146,8 +1110,10 @@ Frumento (grano) tenero
 
 10 29
 
-Farro
-Segala da semina
+10 29
+
+29 29
+
 Segala
 Orzo
 Avena Strigosa Schreb.
@@ -1156,75 +1122,62 @@ Sorgo a grani
 
 Grano saraceno
 
+Grano saraceno
+
+Miglio
+
 Impiego
 
-Dazio di
-favore
+per la fabbricazione di
+succedanei del caffè
+per la fabbricazione
+di estratti di malto
+per alimenti
+per la concimazione verde
+per la fabbricazione
+di pop-corn per
+l’alimentazione umana
+per la fabbricazione
+di derrate alimentari, con
+residui per il foraggiamento
+per la fabbricazione
+di derrate alimentari,
+senza residui per il
+foraggiamento
+per la fabbricazione
+di derrate alimentari, con
+residui per il foraggiamento
+per la fabbricazione
+di derrate alimentari, con
+residui per il foraggiamento
+
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-per la fabbricazione di
-enzimi per foraggi
-
-esente
-
-per la fabbricazione di
-farine gonfianti
-per la fabbricazione di
-succedanei del caffè
-per la fabbricazione di
-amido
-
-2.—
-
-per la fabbricazione,
-per estrusione, di
-succedanei soffiati del
-pane grattugiato o di
-legante/farcitura della
-voce di tariffa
-1904.1090
-per la fabbricazione di
-prodotti per soffiatura o
-tostatura
-per taglio verde
-per la fabbricazione di
-succedanei del caffè
-per la fabbricazione di
-estratti di malto per
-alimenti
-per la concimazione
-verde
-per la fabbricazione di
-pop–corn
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari,
-senza residui per il
-foraggiamento
-
-2.—
 —.10
 
+2.—
+2.—
 2.—
 
 2.—
 esente
 2.—
 1.85
-––.10
+—.10
 —.50
 3.50
 
 —.60
 
-15
+1.50
+
+esente
 
 631.012
 
-Ordinamento generale delle dogane
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
@@ -1232,18 +1185,12 @@ Designazione della merce
 
 Impiego
 
-1008
+1008.
 
-Grano saraceno
+Scagliola
 
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
+per la fabbricazione
+di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
@@ -1254,9 +1201,8 @@ di derrate alimentari,
 con residui per il
 foraggiamento
 per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
+di derrate alimentari, con
+residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il
@@ -1270,10 +1216,9 @@ per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-
-1008
-
-1008
+per la fabbricazione
+di paste alimentari
+per usi tecnici
 
 1008.
 
@@ -1287,10 +1232,13 @@ per il foraggiamento
 1102.
 1102.
 1103.
-
-10 29
-
-29 29
+1103.
+1103.
+1103.
+1103.
+1103.
+1103.
+1103.
 
 30 20
 
@@ -1305,10 +1253,14 @@ per il foraggiamento
 20 10
 90 51
 90 61
-
-Miglio
-
-Scagliola
+11 19
+11 19
+11 99
+13 90
+19 19
+19 29
+19 39
+19 99
 
 Fonio (Digitaria spp.)
 
@@ -1321,52 +1273,210 @@ Altri cereali
 Farina di granturco
 Farina di riso
 Farine di altri cereali
+Semolino di grano duro, in recipienti
+eccedenti 5 kg
+Semolino di grano duro, in recipienti
+eccedenti 5 kg
+Semole e semolini di frumento
+(grano), altri
+Semole e semolini di granoturco
+Semole e semolini di segala, di
+frumento segalato o di triticale
+Semole e semolini di avena
+Semole e semolini di riso
+Semole e semolini di altri cereali
 
-Semole, semolini e agglomerati in
-forma di pellets, di cereali
-– semole e semolini
-11 19 – – semolino di grano duro
-11 19 – – semolino di grano duro
-11 99 – – altri
-13 90 – – di granoturco
-
-16
-
-per la fabbricazione di
-paste alimentari
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
 1.50
 
-esente
+7.50
 
-1.50
-
-7.––
-
-7.––
+7.50
 
 8.––
 
-7.––
+7.50
 
 20.—
 20.—
 20.—
-
 4.50
+4.50
+
+per usi tecnici
+
+40.—
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+
 4.50
 40.—
+10.—
 4.50
+10.—
+
+15
+
+631.012
+
+Ordinamento generale delle dogane
+
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+1103.
+
+Agglomerati in forma di pellets di
+frumento
+Agglomerati in forma di pellets di
+segala, di frumento segalato o di
+triticale
+Agglomerati in forma di altri cereali
+
+per usi tecnici
+
+40.—
+
+per usi tecnici
+
+40.—
+
+1103.
+1103.
+1104.
+1104.
+1104.
+1104.
+1104.
+
+1104.
+1104.
+1104.
+
+1104.
+1104.
+1104.
+1104.
+
+1104.
+
+16
+
+20 19
+20 29
+20 99
+12 90
+19 29
+19 99
+22 20
+22 20
+
+22 20
+23 90
+23 90
+
+23 90
+29 13
+29 18
+29 22
+
+29 22
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+Cereali schiacciati o in fiocchi di
+per l’alimentazione
+avena
+umana, senza residui
+per il foraggiamento
+Cereali schiacciati o in fiocchi di orzo per l’alimentazione
+umana, senza residui
+per il foraggiamento
+Cereali schiacciati o in fiocchi di altri per l’alimentazione
+cereali
+umana, senza residui
+per il foraggiamento
+Altri cereali lavorati di avena
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+Altri cereali lavorati di avena
+per la fabbricazione
+di derrate alimentari, con
+residui per il foraggiamento
+Avena per farina, mondata, contenen- per la fabbricazione di
+te ancora circa 10 per cento di grani
+prodotti finiti di avena per
+non mondati
+l’alimentazione umana
+per l’alimentazione
+Altri cereali lavorati di granoturco
+umana, senza residui
+per il foraggiamento
+Cosiddetto tritello di granoturco,
+per la fabbricazione
+cioè chicchi di granoturco spezzati
+di corn flakes
+grossolanamente, degerminati e
+mondati
+per usi tecnici
+Cereali di granoturco spezzati
+Altri cereali lavorati di spelta, monda- per usi tecnici
+ti o perlati
+Altri cereali lavorati di frumento
+per usi tecnici
+(grano), di segala, di frumento segalato o di triticale, mondati o perlati
+Altri cereali lavorati di miglio
+per la fabbricazione
+di derrate alimentari, con
+residui per il foraggiamento
+Altri cereali lavorati di miglio
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+10.—
+10.—
+10.—
+10.—
+10.—
+10.––
+
+—.60
+10.—
+—.20
+
+1.—
+40.—
+40.—
+—.35
+
+10.—
 
 631.012
 
@@ -1376,225 +1486,313 @@ Voce di tariffa
 
 Designazione della merce
 
-13 90 – – di granoturco
-– – di altri cereali
-19 19 – – – di segala, di frumento segalato
-o di triticale
-19 19 – – – di segala, di frumento segalato
-o di triticale
-19 29 – – – di avena
-19 29 – – – di avena
-19 39 – – – di riso
-19 39 – – – di riso
-19 99 – – – di altri cereali
-19 99 – – – di altri cereali
-– agglomerati in forma di pellets
-20 19 – – di frumento
-20 29 – – di segala, di frumento segalato
-o di triticale
-20 99 – – di altri cereali
+Impiego
 
 1104.
 
-20 99 – – di altri cereali
-Cereali altrimenti lavorati (p. es.
-mondati, schiacciati, in fiocchi, perlati,
-tagliati o spezzati), escluso il riso della
-voce 1006; germi di cereali, interi,
-schiacciati, in fiocchi o macinati
-– cereali schiacciati o in fiocchi
-12 90 – – di avena
-– – di altri cereali
-19 29 – – – di orzo
-19 99 – – – di altri cereali
-19 99 – – – fiocchi di altri cereali
-– altri cereali lavorati (p. es., mondati,
-perlati, tagliati o spezzati)
+Altri cereali lavorati, di orzo
 
-Impiego
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 
-Dazio di
-favore
+1104.
+1104.
+1104.
+1104.
+1104.
+1107.
+1107.
+
+1107.
+1107.
+1107.
+1107.
+
+1107.
+1107.
+1108.
+
+29 32
+
+29 32
+29 99
+30 89
+30 89
+30 89
+10 12
+10 12
+
+10 12
+10 93
+20 12
+20 12
+
+20 12
+20 93
+11 90
+
+1108.
+11 90
+1108.
+12 90
+
+Altri cereali lavorati di orzo
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+Altri cereali lavorati di altri cereali
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+Germi di frumento
+per la sgrassatura parziale,
+per l’alimentazione
+umana
+per l’alimentazione
+Germi di frumento
+umana, ma non per la
+sgrassatura parziale
+Germi di frumento (compreso il farro), per usi tecnici
+segala, frumento segalato o triticale,
+interi, schiacciati, in fiocchi o macinati
+per l’alimentazione
+Malto, non torrefatto, non franto
+umana, senza residui
+per il foraggiamento
+per la fabbricazione
+Malto, non torrefatto, non franto
+di derrate alimentari, con
+residui per il foraggiamento
+per la fabbricazione
+Malto, non torrefatto, non franto
+di estratti di malto
+per alimenti
+per l’alimentazione
+Malto, non torrefatto, franto
+umana, senza residui
+per il foraggiamento
+per l’alimentazione
+Malto, torrefatto, non franto
+umana, senza residui
+per il foraggiamento
+per la fabbricazione
+Malto, torrefatto, non franto
+di derrate alimentari, con
+residui per il foraggiamento
+per la fabbricazione
+Malto, torrefatto, non franto
+di estratti di malto
+per alimenti
+per l’alimentazione
+Malto, torrefatto, franto
+umana, senza residui
+per il foraggiamento
+per la fabbricazione
+Amido di frumento
+di destrina e glucosio
+
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-per la produzione di
-alcol o per usi tecnici
-
-4.50
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-40.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-40.—
-10.—
-10.—
-4.50
-4.50
-10.—
-10.—
-
-per usi tecnici
-per usi tecnici
-
-40.—
-40.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
+13.20
 
 10.—
 10.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-
+28.80
+26.13
 10.—
+1.50
+esente
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
+1.85
+10.—
+1.50
+esente
 
+1.85
 10.—
-10.—
-10.—
+1.—
+
+Amido di frumento
+
+per altri usi tecnici
+
+1.70
+
+Amido di granoturco
+
+per la fabbricazione
+di destrina e glucosio
+
+1.—
 
 17
 
 631.012
 
-Voce di tariffa
-
 Ordinamento generale delle dogane
+
+Voce di tariffa
 
 Designazione della merce
 
-1104 22 20 – – di avena
-22 20 – – di avena
-
-22 20 – – avena per farina, mondata,
-contenente ancora circa. 10 per
-cento di grani non mondati
-23 90 – – di granoturco
-23 90 – – cosiddetto tritello di granoturco,
-cioè chicchi di granoturco spezzati
-grossolanamente, degerminati
-e mondati
-23 90 – – di granoturco spezzati
-– – di altri cereali
-29 13 – – – spelta, mondata o perlata
-29 18 – – – di frumento (grano), di segala,
-di frumento segalato o di triticale, mondati o perlati
-29 22 – – – di miglio
-
-29 22 – – – di miglio
-29 32 – – – di orzo
-
-29 32 – – – di orzo
-29 99 – – – di altri cereali
-29 99 – – – di altri cereali
-30 89 – Germi di frumento, interi, schiacciati, in fiocchi o macinati
-
-18
-
 Impiego
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+1108.
 
-10.—
+Amido di granoturco
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
-per la fabbricazione di
-prodotti finiti di avena
-per l’alimentazione
-umana
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la fabbricazione di
-corn-flakes
+per altri usi tecnici
 
-—.60
+1.50
+
+Fecola di patate
 
 per usi tecnici
 
 1.—
 
-per usi tecnici
+Fecola di manioca
+
 per usi tecnici
 
-40.––
-40.––
+1.—
+
+Altri amidi
+
+per usi tecnici
+
+1.—
+
+Fave di soia
+
+per l’estrazione di oli e la
+fabbricazione industriale
+di prodotti della voce di
+tariffa 2103.9000
+per l’estrazione di oli e la
+fabbricazione industriale
+di prodotti della voce di
+tariffa 2103.9000
+
+—.10
+
+Semi di girasole
+
+per l’estrazione di oli e la
+fabbricazione industriale
+di prodotti della voce di
+tariffa 2103.9000
+
+—.10
+
+Strutto, fuso o pressato
 
 per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
+grassi commestibili
 
-––.35
+20.—
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
+Grasso di maiale (incluso lo strutto)
+e grasso di volatili
+
 per usi tecnici
-per l’alimentazione
-umana, ma non per la
-sgrassatura parziale
 
-10.—
+1.—
 
-10.—
+1108.
+1108.
+1108.
+1201.
 
-10.—
-––.20
+1205.
 
-10.—
-12.60
+1206.
 
-10.—
-10.—
-26.13
+1501.
+1501.
+
+1501.
+1502.
+
+1502.
+
+1503.
+
+18
+
+12 90
+13 90
+14 90
+19 99
+90 23
+90 24
+10 53
+10 54
+90 53
+90 54
+00 23
+00 24
+00 53
+00 54
+10 91
+10 99
+10 91
+10 99
+20 91
+20 99
+90 91
+90 99
+10 99
+10 91
+10 99
+90 91
+90 99
+10 91
+10 99
+90 91
+90 99
+00 91
+00 99
+
+Semi di colza
+
+Sugna
+
+come mezzo ausiliario
+nella fabbricazione del
+prosciutto
+Grassi di animali della specie bovina, per la fabbricazione di
+ovina o caprina, greggi o fusi, anche grassi commestibili
+pressati
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.10
+
+20.—
+15.—
+
+Grassi di animali della specie bovina, per usi tecnici
+ovina o caprina, greggi o fusi, anche
+pressati
+
+1.—
+
+Stearina solare, olio di strutto,
+oleostearina, oleomargarina e olio di
+sevo, non emulsionati, non mescolati
+né altrimenti preparati
+
+1.—
+
+per usi tecnici
 
 631.012
 
@@ -1604,129 +1802,133 @@ Voce di tariffa
 
 Designazione della merce
 
-30 89 – Germi di frumento
-
-30 89 – Germi di cereali, interi, schiacciati,
-in fiocchi o macinati
-1107.
-Malto, anche torrefatto
-– non torrefatto
-10 12 – – non franto
-10 93 – – altro
-– torrefatto
-20 12 – – non franto
-20 93 – – altro
-1107.
-
-1107.
-
-1107.
-1108.
-
-10 12
-
-20 12
-
-10 12
-20 12
-
-Malto, non torrefatto
-
-Malto, torrefatto
-
-Malto, anche torrefatto
-
-Amidi
-11 90 – amido di frumento
-11 90 – amido di frumento
-12 90 – amido di granoturco
-12 90
-13 90
-14 90
-19 99
-
-1201.
-
-90 23
-90 24
-
-– amido di granoturco
-– fecola di patate
-– fecola di manioca
-– altri amidi
-Fave di soia
-
 Impiego
 
-per la sgrassatura
-parziale,
-perl’alimentazione
-umana
+1504.
+
+Grassi e oli e loro frazioni, di pesci o
+di mammiferi marini, anche raffinati,
+ma non modificati chimicamente
+
 per usi tecnici
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la fabbricazionedi
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-derrate alimentari, con
-residui per il foraggiamento
-per la fabbricazione di
-estratti di malto per
-alimenti
-per la fabbricazione di
-destrina e glucosio
-per altri usi tecnici
-per la fabbricazione di
-destrina e glucosio
-per altri usi tecnici
+1.—
+
+Altri grassi e oli animali e loro frazio- per usi tecnici
+ni, anche raffinati, ma non modificati
+chimicamente
 per usi tecnici
-per usi tecnici
-per usi tecnici
-per l’estrazione di oli e
-la fabbricazione industriale di prodotti della
-voce di tariffa
+Olio di soia e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+1.—
+
+1506.
+1507.
+
+1507.
+
+1507.
+
+1508.
+
+1508.
+
+1508.
+
+10 98
+10 99
+20 91
+20 99
+30 91
+30 99
+00 91
+00 99
+10 90
+90 18
+90 19
+90 98
+90 99
+10 90
+90 18
+90 19
+90 98
+90 99
+90 98
+
+10 90
+90 18
+90 19
+90 98
+90 99
+10 90
+90 18
+90 19
+90 98
+90 99
+90 98
+
+Olio di soia e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
 2103.9000
 
-Dazio di
-favore
+Olio di soia e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per raffinazione successiva e poi fabbricazione di
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+per usi tecnici
+
+Olio di arachide e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+Olio di arachide e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+
+Olio di arachide e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per raffinazione successiva e poi fabbricazione di
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-28.80
-
-10.—
-
-1.50
-10.—
-
-1.50
-10.—
-esente
-
-esente
-
-1.85
+1.—
 
 1.—
-1.70
+
+140.20
+
 1.—
-1.50
+
 1.—
-1.—
-1.—
-—.10
+
+140.20
 
 19
 
@@ -1740,295 +1942,141 @@ Designazione della merce
 
 Impiego
 
-1205.
+1509.
 
-Semi di colza
-
-per l’estrazione di oli e
-la fabbricazione industriale di prodotti della
-voce di tariffa
-2103.9000
-per l’estrazione di oli e
-la fabbricazione industriale di prodotti della
-voce di tariffa
-2103.9000
-per la filatura, fabbricazione di carta,
-preparazione di materie
-esplosive, cotonecollodio, celluloide,
-acetato di cellulosa e
-viscosa
-per la fabbricazione di
-grassi commestibili
-
-—.10
-
-come mezzo ausiliario
-nella fabbricazione del
-prosciutto
-per usi tecnici
-
-20.—
-
-per la fabbricazione di
-grassi commestibili
-
-15.—
+Olio di oliva e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
 
 per usi tecnici
 
-1.—
+1509.
 
-per usi tecnici
+1510.
 
-1.—
+1510.
 
-per usi tecnici
+1511.
+1511.
 
-1.—
+1511.
 
-1206.
+1511.
 
-1404.
+1511.
 
-1501.
-1501.
-1501.
-
-10 53
-10 54
-90 53
-90 54
-00 23
-00 24
-00 53
-00 54
-
-Semi di girasole
-
-Linters di cotone, imbianchiti e sgras20 90 sati (idrofili)
-
-10 91
-10 99
-10 99
-
-Strutto, fuso o pressato
-Sugna
-
-Grasso di maiale (incluso lo strutto) e
-10 91 grasso di volatili
-10 99
-20 91
-20 99
-90 91
-90 99
-1502.
-Grassi di animali della specie bovina,
-10 91 ovina o caprina, greggi o fusi, anche
-10 99 pressati
-90 91
-90 99
-1502.
-Grassi di animali della specie bovina,
-10 91 ovina o caprina, greggi o fusi, anche
-10 99 pressati
-90 91
-90 99
-1503.
-Stearina solare, olio di strutto, oleostea00 91 rina, oleomargarina e olio di sevo, non
-00 99 emulsionati, non mescolati né altrimenti preparati
-1504.
-Grassi e oli e loro frazioni, di pesci o di
-10 98 mammiferi marini, anche raffinati, ma
-10 99 non modificati chimicamente
-20 91
-20 99
-30 91
-30 99
+1511.
 
 20
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+10 91
+10 99
+90 91
+90 99
+10 99
+90 99
+00 91
+00 99
 
-—.10
+00 91
+00 99
 
-3.—
+10 90
+10 90
 
-20.—
-
-1.—
-
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
-Designazione della merce
-
-1506.
-
-Altri grassi e oli animali e loro frazioni,
-00 91 anche raffinati, ma non modificati
-00 99 chimicamente
-1507.
-Olio di soia e sue frazioni, anche
-10 90 raffinati, ma non modificati chimica90 18 mente
+10 90
+90 18
 90 19
 90 98
 90 99
-1507.
-Olio di soia e sue frazioni, anche
-90 98 raffinati, ma non modificati chimicamente
-
-1507.
-
-Frazioni dell’olio di soia, anche raffina90 18 ti, non modificate chimicamente, aventi
-un punto di fusione più elevato di
-quello dell’olio di soia
-
-1507.
-
-Frazioni dell’olio di soia, anche raffina90 19 ti, non modificate chimicamente, aventi
-un punto di fusione più elevato di
-quello dell’olio di soia
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per usi tecnici
-
-1.––
-
-per usi tecnici
-
-1.––
-
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-
-140.20
-
-139.75
-
-140.90
-
-21
-
-631.012
-
-Voce di tariffa
-
-Ordinamento generale delle dogane
-
-Designazione della merce
-
-1507.
-
-Frazioni dell’olio di soia, non modifi90 18 cate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di soia, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-1507.
-Frazioni dell’olio di soia, non modifi90 19 cate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di soia, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-1507/
-Grassi e oli vegetali
-1515
-1508.
-
-Olio di arachide e sue frazioni, anche
-10 90 raffinati, ma non modificati chimica90 18 mente
+10 90
+90 18
 90 19
 90 98
 90 99
-1508.
-Olio di arachide e sue frazioni, anche
-90 98 raffinati, ma non modificati chimicamente
+90 18
 
-22
+90 18
 
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per la fabbricazione di
-grassi o di oli commestibili
-
-144.90
-
-per la fabbricazione di
-grassi o di oli commestibili
-
-146.15
+Olio di oliva e sue frazioni,
+anche affinati, ma non modificati
+chimicamente
 
 per la fabbricazione
 industriale di prodotti
 della voce di tariffa
 2103.9000
+Altri oli e loro frazioni, ottenuti esclu- per usi tecnici
+sivamente dalle olive, anche raffinati,
+ma non modificati chimicamente e
+miscele di tali oli o frazioni con gli oli
+o le frazioni della voce 1509
+Altri oli e loro frazioni, ottenuti esclu- per la fabbricazione
+sivamente dalle olive, anche raffinati, industriale di prodotti
+ma non modificati chimicamente e
+della voce di tariffa
+miscele di tali oli o frazioni con gli oli 2103.9000
+o le frazioni della voce 1509
+Olio di palma, greggio
+per la fabbricazione
+di prodotti della voce
+di tariffa 2104.1000
+per la fabbricazione
+Olio di palma, greggio
+di paste da spalmare delle
+voci di tariffa 2106.9050,
+2106.9073 o 2106.9074
 per usi tecnici
+Olio di palma e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
 
 1.—
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
+1.—
 
 1.—
 
-140.20
+1.—
+
+—.10
+6.—
+
+1.—
+
+Olio di palma e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+
+1.—
+
+Frazioni dell’olio di palma
+
+per raffinazione successiva e poi fabbricazione di
+prodotti della voce di
+tariffa 2104.1000
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+per la fabbricazione
+di prodotti della voce
+di tariffa 2104.1000
+
+—.10
+
+Frazioni dell’olio di palma
+
+10.—
 
 631.012
 
@@ -2038,26 +2086,21 @@ Voce di tariffa
 
 Designazione della merce
 
-1508.
+1511.
 
-Frazioni dell’olio di arachide, anche
-90 18 raffinati, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di arachide
-
-1508.
-
-Frazioni dell’olio di arachide, anche
-90 19 raffinati, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di arachide
-
-1508.
-
-Frazioni dell’olio di arachide, non
-90 18 modificate chimicamente, aventi un
-punto di fusione più elevato di quello
-dell’olio di arachide, raffinati
+Frazioni dell’olio di palma, anche
+per raffinazione successiraffinate, non modificate chimicamen- va e poi fabbricazione di
+te, aventi un punto di fusione più
+grassi ed oli commestibili
+elevato di quello dell’olio di palma
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Frazioni dell’olio di palma, non modi- per la fabbricazione
+ficate chimicamente, aventi un punto di grassi o di oli commedi fusione più elevato di quello
+stibili
+dell’olio di palma, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un procedimento di fabbricazione per effetto
@@ -2066,11 +2109,10 @@ materie prime e sostanze. Un semplice
 travaso – dopo la rifusione – in recipienti più piccoli o in determinate
 forme per la vendita al minuto, non
 basta.
-1508.
-Frazioni dell’olio di arachide, non
-90 19 modificate chimicamente, aventi un
-punto di fusione più elevato di quello
-dell’olio di arachide, raffinati
+Frazioni dell’olio di palma, non modi- per la fabbricazione
+ficate chimicamente, aventi un punto di grassi o di oli commedi fusione più elevato di quello
+stibili
+dell’olio di palma, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un procedimento di fabbricazione per effetto
@@ -2079,410 +2121,103 @@ materie prime e sostanze. Un semplice
 travaso – dopo la rifusione – in recipienti più piccoli o in determinate
 forme per la vendita al minuto, non
 basta.
+Olio di palma, altro che greggio
+per raffinazione successiva e poi fabbricazione di
+prodotti della voce
+di tariffa 2104.1000
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Olio di palma, altro che greggio
+per la fabbricazione
+di prodotti della voce
+di tariffa 2104.1000
+
+1511.
+
+1511.
+
+1511.
+
+1511.
+
+90 18
+
+90 18
+
+90 19
+
+90 98
+
+90 98
 
 Impiego
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per la fabbricazione di
-grassi o di oli commestibili
-
-per la fabbricazione di
-grassi o di oli commestibili
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
 139.75
 
-140.90
-
 144.90
 
 146.15
 
-23
+—.10
+
+10.—
+
+21
 
 631.012
-
-Voce di tariffa
 
 Ordinamento generale delle dogane
 
-Designazione della merce
-
-1509.
-
-Olio di oliva e sue frazioni, anche
-10 91 raffinati, ma non modificati chimica10 99 mente
-90 91
-90 99
-1510.
-Altri oli e loro frazioni, ottenuti esclu00 91 sivamente dalle olive, anche raffinati,
-00 99 ma non modificati chimicamente e
-miscele di tali oli o frazioni con gli oli
-o le frazioni della voce 1509
-1511.
-Olio di palma e sue frazioni, anche
-10 90 raffinati, ma non modificati chimica90 18 mente
-90 19
-90 98
-90 99
-1511.
-Olio di palma, greggio
-10 90
-1511.
-
-10 90
-
-Olio di palma, greggio
-
-1511.
-
-Frazioni dell’olio di palma, anche
-90 18 raffinati, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di palma
-
-1511.
-
-Frazioni dell’olio di palma, anche
-90 19 raffinati, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di palma
-
-24
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per usi tecnici
-
-1.—
-
-per usi tecnici
-
-1.—
-
-per usi tecnici
-
-1.—
-
-per la fabbricazione di
-prodotti della voce di
-tariffa 2104.1000
-per la fabbricazione di
-paste da spalmare delle
-voci di tariffa
-2106.9050, 2106.9073
-o 2106.9074
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-
-––.10
-6.––
-
-139.75
-
-140.90
-
-631.012
-
-O sulle agevolazioni doganali
-
 Voce di tariffa
 
 Designazione della merce
 
 1511.
 
-Frazioni dell’olio di palma, non modi90 18 ficate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di palma, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-1511.
-Frazioni dell’olio di palma, non modi90 19 ficate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di palma, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-1511.
-Frazioni dell’olio di palma
-90 18
-1511.
-
-90 18
-
-Frazioni dell’olio di palma
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per la fabbricazione di
-grassi o di oli commestibili
-
-144.90
-
-per la fabbricazione di
-grassi o di oli commestibili
-
-146.15
-
-per la fabbricazione di
-prodotti della voce di
-tariffa 2104.1000
-per raffinazione successiva e poi fabbricazione di prodotti della
-voce di tariffa
-2104.1000
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-
-10.––
-––.10
-
-25
-
-631.012
-
-Voce di tariffa
-
-1511.
-
-1511.
-1511.
+Olio di palma e sue frazioni,
+anche raffinati, ma non modificati
+chimicamente.
 
 1512.
 
-Ordinamento generale delle dogane
+1512.
 
-Designazione della merce
+1512.
 
-Olio di palma e sue frazioni, anche
-90 98 raffinati, ma non modificati chimicamente
+1513.
+
+22
 
 90 98
-90 98
 
-Olio di palma, altro che greggio
-Olio di palma, altro che greggio
-
-Oli di girasole, di cartamo o di cotone e
-11 90 loro frazioni, anche raffinati, ma non
-19 18 modificati chimicamente
+11 90
+19 18
 19 19
 19 98
 19 99
 21 90
 29 91
 29 99
-1512.
-Oli di girasole, di cartamo o di cotone e
-19 98 loro frazioni, anche raffinati, ma non
-29 91 modificati chimicamente
+11 90
+19 18
+19 19
+19 98
+19 99
+21 90
+29 91
+29 99
+19 98
+29 91
 
-26
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per la fabbricazione di
-prodotti della voce di
-tariffa 2104.1000
-per raffinazione successiva e poi fabbricazione di prodotti della
-voce di tariffa
-2104.1000
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per usi tecnici
-
-140.20
-
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-
-140.20
-
-10.––
-––.10
-
-1.—
-
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
-Designazione della merce
-
-1512.
-
-Frazioni dell’olio di girasole o di
-19 18 cartamo, anche raffinati, non modificate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di girasole o di cartamo
-
-1512.
-
-Frazioni dell’olio di girasole o di
-19 19 cartamo, anche raffinati, non modificate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di girasole o di cartamo
-
-1512.
-
-Frazioni dell’olio di girasole o di
-19 18 cartamo, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di girasole o di
-cartamo, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-
-Impiego
-
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per la fabbricazione di
-grassi o di oli commestibili
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-139.75
-
-140.90
-
-144.90
-
-27
-
-631.012
-
-Voce di tariffa
-
-Ordinamento generale delle dogane
-
-Designazione della merce
-
-1512.
-
-Frazioni dell’olio di girasole o di
-19 19 cartamo, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di girasole o di
-cartamo, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-1513.
-Oli di cocco (olio di copra), di palmisti
-11 90 o di babassù e loro frazioni, anche
-19 18 raffinati, ma non modificati chimica19 19 mente
+11 90
+19 18
+19 19
 19 98
 19 99
 21 90
@@ -2490,68 +2225,51 @@ Oli di cocco (olio di copra), di palmisti
 29 19
 29 98
 29 99
-1513.
-Oli di cocco (olio di copra), di palmisti
-19 98 o di babassù e loro frazioni, anche
-29 98 raffinati, ma non modificati chimicamente
-
-1513.
-
-1513.
-
-28
-
-21 90
-
-Olio di palmisti, greggio
-
-Frazioni dell’olio di palmisti o di
-29 18 babassù, anche raffinati, non modificate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di palmisti o di babassù
 
 Impiego
 
-per la fabbricazione di
-grassi o di oli commestibili
+per raffinazione successiva e poi fabbricazione di
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Oli di girasole, di cartamo o di cotone per usi tecnici
+e loro frazioni, anche raffinati, ma
+non modificati chimicamente
 
-per usi tecnici
+Oli di girasole, di cartamo o di cotone per la fabbricazione
+industriale di prodotti
+e loro frazioni, anche raffinati, ma
+della voce di tariffa
+non modificati chimicamente
+2103.9000
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per la fabbricazione di
-paste da spalmare delle
-voci di tariffa
-2106.9050 o 2106.9074
-per raffinazione successiva e poi fabbricazione di grassi e oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
+Oli di girasole, di cartamo o di cotone per raffinazione successie loro frazioni, anche raffinati, ma
+va e poi fabbricazione di
+non modificati chimicamente
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Oli di cocco (olio di copra), di palmi- per usi tecnici
+sti o di babassù e loro frazioni, anche raffinati, ma non modificati
+chimicamente
 
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-146.15
+140.20
 
 1.—
 
-147.55
+1.—
 
-6.–
+140.20
 
-154.40
+1.—
 
 631.012
 
@@ -2559,139 +2277,154 @@ O sulle agevolazioni doganali
 
 Voce di tariffa
 
-1513.
-
-1513.
-
 Designazione della merce
 
-Frazioni dell’olio di palmisti o di
-29 19 babassù, anche raffinati, non modificate chimicamente, aventi un punto di
-fusione più elevato di quello dell’olio
-di palmisti o di babassù
+Impiego
 
-Frazioni dell’olio di palmisti o di
-29 18 babassù, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di palmisti o di
-babassù, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
 1513.
-Frazioni dell’olio di palmisti o di
-29 19 babassù, non modificate chimicamente,
-aventi un punto di fusione più elevato
-di quello dell’olio di palmisti o di
-babassù, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
+
+Oli di cocco (olio di copra), di
+palmisti o di babassù e loro frazioni,
+anche raffinati, ma non modificati
+chimicamente
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+
+1513.
+
+1513.
+
+1513.
+
 1514.
-Oli di colza, di ravizzone o di senape, e
-11 90 loro frazioni, anche raffinati, ma non
-19 91 modificati chimicamente
+
+1514.
+
+11 90
+19 18
+19 19
+19 98
+19 99
+21 90
+29 18
+29 19
+29 98
+29 99
+19 98
+29 98
+
+21 90
+
+29 18
+
+11 90
+19 91
+19 99
+91 90
+99 91
+99 99
+11 90
+19 91
 19 99
 91 90
 99 91
 99 99
 
-Impiego
+Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche
+raffinati, ma non modificati
+chimicamente
 
-per raffinazione successiva e poi fabbricazione di grassi e oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per la fabbricazione di
-grassi o di oli commestibili
+per raffinazione successiva e poi fabbricazione di
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+per la fabbricazione
+Olio di palmisti, greggio
+di paste da spalmare delle
+voci di tariffa 2106.9050
+o 2106.9074
+Frazioni dell’olio di palmisti o di
+per raffinazione successibabassù, anche raffinati, non
+va e poi fabbricazione di
+modificate chimicamente, aventi un
+grassi ed oli commestibili
+punto di fusione più elevato di quello (La raffinazione successidell’olio di palmisti o di babassù
+va comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Oli di colza, di ravizzone o di senape, per usi technici
+e loro frazioni, anche raffinati, ma non
+modificati chimicamente
 
-per la fabbricazione di
-grassi o di oli commestibili
+Oli di colza, di ravizzone o di senape, per la fabbricazione
+e loro frazioni, anche raffinati, ma non industriale di prodotti
+della voce di tariffa
+modificati chimicamente
+2103.9000
 
-per usi technici
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
-
-155.70
-
-159.60
-
-160.95
 
 1.—
 
-29
+147.55
+
+6.—
+
+154.40
+
+1.—
+
+1.—
+
+23
 
 631.012
 
-Voce di tariffa
-
-1514.
-
 Ordinamento generale delle dogane
+
+Voce di tariffa
 
 Designazione della merce
 
-Oli di colza, di ravizzone o di senape, e
-19 91 loro frazioni, anche raffinati, ma non
-99 91 modificati chimicamente
+1514.
 
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-140.20
+Oli di colza, di ravizzone o di senape, per raffinazione successie loro frazioni, anche raffinati, ma non va e poi fabbricazione di
+modificati chimicamente
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+per usi tecnici
+Altri grassi e oli vegetali (compreso
+l’olio di ioioba) e loro frazioni, fissi,
+anche raffinati, ma non modificati
+chimicamente
 
 1515.
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per usi tecnici
+1515.
 
-140.20
+1515.
 
 1516.
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per usi tecnici
+24
 
-Altri grassi e oli vegetali (compreso
-11 90 l’olio di ioioba) e loro frazioni, fissi,
-19 91 anche raffinati, ma non modificati
-19 99 chimicamente
+19 91
+99 91
+
+11 90
+19 91
+19 99
 21 90
 29 91
 29 99
@@ -2709,19 +2442,20 @@ Altri grassi e oli vegetali (compreso
 90 39
 90 98
 90 99
-1515.
-Altri grassi e oli vegetali (compreso
-19 91 l’olio di ioioba) e loro frazioni, fissi,
-29 91 anche raffinati, ma non modificati
-30 91 chimicamente
+29 91
+29 99
+50 91
+50 99
+90 98
+90 99
+19 91
+29 91
+30 91
 50 91
 90 18
 90 28
 90 38
 90 98
-
-30
-
 10 91
 10 99
 20 92
@@ -2729,15 +2463,48 @@ Altri grassi e oli vegetali (compreso
 20 97
 20 98
 
+Impiego
+
+Grassi e oli di granturco, sesamo e
+altri oli vegetali e loro frazioni, anche
+raffinati, ma non modificati chimicamente
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+
+Altri grassi e oli vegetali (compreso
+l’olio di ioioba) e loro frazioni, fissi,
+anche raffinati, ma non modificati
+chimicamente
+
+per raffinazione successiva e poi fabbricazione di
+grassi ed oli commestibili
+(La raffinazione successiva comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+per usi technici
+
 Grassi e oli animali o vegetali e loro
 frazioni, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati
-o elaidinizzati, anche raffinati, ma non
-altrimenti preparati
+idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati,
+ma non altrimenti preparati
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+140.20
 
 1.—
 
-1.––
+1.—
+
+140.20
+
+1.—
 
 631.012
 
@@ -2745,33 +2512,43 @@ O sulle agevolazioni doganali
 
 Voce di tariffa
 
-1516.
-
 Designazione della merce
 
-Grassi e oli animali o vegetali e loro
-10 91 frazioni, diversi dagli oli di cocco o di
-20 93 salmisti, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati
-o elaidinizzati, anche raffinati, ma non
-altrimenti preparati
-
 1516.
 
-Grassi e oli animali o vegetali e loro
-10 99 frazioni, diversi dagli oli di cocco o di
-20 98 salmisti, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati
-o elaidinizzati, anche raffinati, ma non
-altrimenti preparati
-
-1516.
-
-Grassi e oli animali o vegetali e loro
-10 91 frazioni, diversi dagli oli di cocco o di
-20 93 salmisti, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati
-o elaidinizzati, raffinati, ma non
+Grassi e oli animali o vegetali e loro per raffinazione successifrazioni, diversi dagli oli di cocco o di va e poi fabbricazione di
+salmisti, parzialmente o totalmente
+grassi ed oli commestibili
+idrogenati, interesterificati, riesteri(La raffinazione successificati o elaidinizzati, anche raffinati, va comprende una o più
+ma non altrimenti preparati
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Grassi e oli animali o vegetali e loro per la fabbricazione
+frazioni, diversi dagli oli di cocco o di di grassi o di oli commesalmisti, parzialmente o totalmente
+stibili
+idrogenati, interesterificati, riesterificati o elaidinizzati, raffinati, ma non
+altrimenti preparati, raffinati
+Osservazione:
+L’agevolazione doganale è accordata
+solo se le frazioni subiscono un procedimento di fabbricazione per effetto
+della loro miscelazione con altre
+materie prime e sostanze. Un semplice
+travaso – dopo la rifusione – in recipienti più piccoli o in determinate
+forme per la vendita al minuto, non
+basta.
+Grassi e oli animali o vegetali e loro per raffinazione successifrazioni, diversi dagli oli di cocco o di va e poi fabbricazione di
+grassi ed oli commestibili
+salmisti, parzialmente o totalmente
+idrogenati, interesterificati, riesteri(La raffinazione successificati o elaidinizzati, anche raffinati, va comprende una o più
+ma non altrimenti preparati
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Grassi e oli animali o vegetali e loro per la fabbricazione
+frazioni, diversi dagli oli di cocco o di di grassi o di oli commesalmisti, parzialmente o totalmente
+stibili
+idrogenati, interesterificati, riesterificati o elaidinizzati, raffinati, ma non
 altrimenti preparati, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
@@ -2782,155 +2559,192 @@ travaso – dopo la rifusione – in recipienti più piccoli o in determinate
 forme per la vendita al minuto, non
 basta.
 
+1516.
+
+1516.
+
+1516.
+
+10 91
+20 93
+
+10 91
+20 93
+
+10 99
+20 98
+
+10 99
+20 98
+
 Impiego
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione, deodorizzazione)
-per la fabbricazione di
-grassi o di oli commestibili
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
 139.75
 
-140.90
-
 144.90
 
-31
-
-631.012
-
-Voce di tariffa
-
-1516.
-
-Ordinamento generale delle dogane
-
-Designazione della merce
-
-Grassi e oli animali o vegetali e loro
-10 99 frazioni, diversi dagli oli di cocco o di
-20 98 salmisti, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati
-o elaidinizzati, raffinati, ma non
-altrimenti preparati, raffinati
-Osservazione:
-L’agevolazione doganale è accordata
-solo se le frazioni subiscono un procedimento di fabbricazione per effetto
-della loro miscelazione con altre
-materie prime e sostanze. Un semplice
-travaso – dopo la rifusione – in recipienti più piccoli o in determinate
-forme per la vendita al minuto, non
-basta.
-1517.
-Miscele liquide o preparazioni alimen90 62/ tari liquide di grassi o di oli animali o
-90 99 vegetali o di frazioni di differenti grassi
-o oli di questo capitolo
-1518.
-Miscele non alimentari di oli vegetali
-00 19
-1518.
-Miscele non alimentari di grassi
-00 97 animali
-1602.
-Carne di manzo, cotta e congelata, in
-50 99 cubi di una lunghezza laterale di circa 2
-cm
-Carne di manzo, cotta e congelata, in
-1602.
-50 99 cubi di una lunghezza laterale di circa
-2 cm o macinata
-1701.
-Zucchero cristallizzato, allo stato
-12 00 solido, non lavorato, senza aggiunta di
-13 00 aromatizzanti o di coloranti
-14 00
-99 99
-1701.
-Zuccheri greggi, allo stato solido, non
-12 00 lavorati, senza aggiunta di aromatiz13 00 zanti o di coloranti
-14 00
-1702.
-Glucosio, allo stato solido, chimica30 29 mente puro o no
-30 38
-1702.
-Sciroppo di glucosio
-30 48
-
-32
-
-Impiego
-
-per la fabbricazione di
-grassi o di oli commestibili
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+140.90
 
 146.15
 
+25
+
+631.012
+
+Ordinamento generale delle dogane
+
+Voce di tariffa
+
+Designazione della merce
+
+1517.
+
+per usi tecnici
+Miscele liquide o preparazioni
+alimentari liquide di grassi o di oli
+animali o vegetali o di frazioni di
+differenti grassi o oli di questo capitolo
+
+1.—
+
+Miscele non alimentari di oli vegetali per usi tecnici
+
+1.—
+
+Miscele non alimentari di grassi
+animali
+Carne di manzo, cotta e congelata,
+in cubi di una lunghezza laterale di
+circa 2 cm
+Carne di manzo, cotta e congelata,
+in cubi di una lunghezza laterale di
+circa 2 cm o macinata
+Zucchero cristallizzato, allo stato
+solido, non lavorato, senza aggiunta
+di aromatizzanti o di coloranti
+
 per usi tecnici
 
 1.—
 
-per usi tecnici
+per la fabbricazione
+di minestra gulasch
 
-1.—
+—.10
 
-per usi tecnici
-
-1.––
-
-per la fabbricazione di
-minestra gulasch
-
-––.10
-
-per la fabbricazione di
-prodotti della voce di
-tariffa 2103.9000
-per la fabbricazione di
-mannite, sorbite, dei
-loro esteri e di acido
+per la fabbricazione
+di prodotti della voce
+di tariffa 2103.9000
+per la fabbricazione
+di mannite, sorbite,
+dei loro esteri e di acido
 gluconico
 
-–.10
+—.10
 esente
+
+Zuccheri greggi, allo stato solido,
+non lavorati, senza aggiunta
+di aromatizzanti o di coloranti
 
 per la raffinazione
 
 esente
 
+Glucosio, allo stato solido,
+chimicamente puro o no
+
 per usi tecnici
 
-––.90
+—.90
 
-utilizzato come sostanza nutritiva per i batteri
-nell’ambito della
-fabbricazione di
-prodotti farmaceutici
+1518.
+1518.
+1602.
+1602.
+1701.
 
-––.10
+1701.
+
+1702.
+1702.
+
+2001.
+2001.
+2001.
+2005.
+
+26
+
+90 62
+90 63
+90 67
+90 68
+90 71
+90 79
+90 81
+90 89
+90 91
+90 99
+00 19
+00 97
+50 99
+50 99
+12 00
+13 00
+14 00
+99 99
+12 00
+13 00
+14 00
+30 29
+30 38
+30 48
+
+10 10
+90 91
+90 98
+40 10
+51 10
+99 11
+
+Sciroppo di glucosio
+
+Impiego
+
+utilizzato come sostanza
+nutritiva per i batteri
+nell’ambito della fabbricazione di prodotti farmaceutici
+per l’ulteriore lavorazione
+Cipolle argentate, in recipienti
+industriale
+eccedenti 50 kg
+Cetriolini, in recipienti eccedenti 50 kg per l’ulteriore lavorazione
+industriale
+Peperoncini (capsicum annuum L.),
+per l’ulteriore lavorazione
+in recipienti eccedenti 50 kg
+industriale
+Legumi da granella, sgranati, precotti per la produzione
+o evaporati, disseccati, in recipienti di di minestre e salse pronte
+più di 5 kg
+per la cottura
+o il consumo
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.10
+
+3.—
+3.—
+3.—
+4.50
 
 631.012
 
@@ -2940,46 +2754,59 @@ Voce di tariffa
 
 Designazione della merce
 
-1904.
+Impiego
 
-Grani di cereali, frantumati e preparati
-90 90 Osservazione:
-Merci nel traffico con la Comunità
-economica europea, con l’Associazione
-europea di libero scambio e con paesi
-che beneficiano di agevolazioni secondo l’ordinanza del 25 giugno 199516
-sulle aliquote di dazio per le merci nel
-traffico con gli Stati con cui esistono
-accordi di libero scambio: fr. 4.80.
-2001.
-Cipolle argentate, in recipienti ecce10 10 denti 50 kg
-2001.
-Cetriolini, in recipienti eccedenti 50 kg
-90 91
-2001.
-Peperoncini (capsicum annuum L.), in
-90 98 recipienti eccedenti 50 kg
-2002.
-Polpe, puré e concentrati di pomodori,
-90 10 in recipienti di più di 5 kg, il cui tenore
-in estratto secco è di 25 % in peso o
-più, composti di pomodori e acqua, con
-o senza aggiunta di sale o altre sostanze
-di conservazione o di condimento
-2002.
-
-Polpe di pomodori, il cui tenore in
-90 10 estratto secco è di 7 a 10 % in peso
-
-Legumi da granella, sgranati, precotti o
-40 10 evaporati, disseccati, in recipienti di
-51 10 più di 5 kg
-99 11
-2005.
-Peperoncini (capsicum annuum L.), in
-9911 recipienti eccedenti 50 kg
 2008.
+
 Polpe
+
+per l’ulteriore lavorazione
+industriale
+
+—.10
+
+Polpe
+
+per la fabbricazione
+di prodotti della voce
+di tariffa 2007
+
+—.10
+
+Aloe vera
+
+per la fabbricazione di
+sostanze di base per
+l’ulteriore lavorazione
+per la fabbricazione
+di succhi d’uva analcolici
+o miscele analcoliche di
+succo d’uva con altri
+succhi di frutta
+per la fabbricazione
+di prodotti della voce
+di tariffa 2007
+per l’ulteriore lavorazione
+industriale
+
+10.—
+
+2008.
+
+2008.
+2009.
+
+2009.
+2009.
+2103.
+2103.
+
+2106.
+2106.
+2106.
+
+2106.
+
 19 10
 20 00
 30 10
@@ -2989,117 +2816,6 @@ Polpe
 80 00
 99 11
 99 96
-2005.
-
-16
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-per la fabbricazione di
-corn flakes e prodotti
-simili
-
-6.—
-
-per l’ulteriore lavorazione industriale
-per l’ulteriore lavorazione industriale
-per l’ulteriore lavorazione industriale
-per l’ulteriore lavorazione e condizionamento in recipienti
-ermeticamente chiusi
-di 5 kg o meno, nonché
-fabbricazione industriale di polvere di pomodoro
-per la fabbricazione di
-salse pronte per il
-consumo
-per la produzione di
-minestre e salse pronte
-per la cottura o il
-consumo
-per l’ulteriore lavorazione industriale
-per l’ulteriore lavorazione industriale
-
-3.—
-3.—
-3.—
-esente
-
-esente
-4.50
-
-3.—
-––.10
-
-RS 632.319
-
-33
-
-631.012
-
-Ordinamento generale delle dogane
-
-Voce di tariffa
-
-Designazione della merce
-
-Impiego
-
-2008.
-
-Polpe
-
-per la fabbricazione di
-prodotti della voce di
-tariffa 2007
-
-—.10
-
-Aloe vera
-
-per la fabbricazione di
-sostanze di base per
-l’ulteriore lavorazione
-per la fabbricazione di
-chips
-
-10.––
-
-per la fabbricazione di
-succhi d’uva analcolici
-o miscele analcoliche
-di succo d’uva con altri
-succhi di frutta
-per la fabbricazione di
-prodotti della voce di
-tariffa 2007
-per l’ulteriore lavorazione industriale
-per l’estrazione della
-materia farmaceutica di
-base «S-adenosil-Lmetionina (SAMe)»
-per l’ulteriore lavorazione per l’ottenimento
-diestratti, polvere e
-fiocchi per l’industria
-delle derrate alimentari
-per l’ulteriore lavorazione
-per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-per l’alimentazione di
-animali
-per l’alimentazione di
-animali
-per l’ulteriore lavorazione (preparazione di
-condimenti per minestrone ecc.)
-
-15.—
-
-2008.
-
 40 10
 50 10
 50 90
@@ -3108,351 +2824,217 @@ condimenti per minestrone ecc.)
 99 19
 99 97
 99 99
+61 11
 
-2008.
-
-Patate dolci, tagliate, imbianchite in
-99 99 acqua bollente, immerse in una soluzione zuccherina e congelate
-2009.
-Succhi d’uva, non concentrati, non
-61 11 fermentati, senza aggiunta di alcole, in
-recipienti di capacità eccedente 3 l
-2009.
-
-Altri succhi di frutta diversa dalla frutta
-81 10 tropicale, senza aggiunta di zuccheri o
-89 89 di altri dolcificanti
-2009.
-Succhi di frutta tropicali, senza aggiun89 81 ta di zuccheri o di altri dolcificanti
-2102.
-Sospensioni di lievito «Metiozim»
-10 99
-2102.
-
-2103.
-2103.
-
-2106.
-2106.
-2106.
-
-34
-
-Lieviti della cantina di fermentazione,
-10 99 con un tenore in estratto secco sino al
-20 %
-
+81 10
+89 89
+89 81
 10 00
 90 00
 
 10 11
 10 19
-
-Salsa di soia
-Salse
-
-Concentrato di proteine di soia
-Concentrato di proteine di soia
-
-Idrolizzati di proteine ed autolizzati di
-90 30 lievito
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-––.10
-
-—.10
-—.10
-1.—
-
-1.—
-
-10.—
-10.—
-
-––.10
-––.10
-20.—
-
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
-Designazione della merce
-
-Impiego
-
-2106.
-
-Preparazioni alimentari
-
-per la fabbricazione di
-gomme da masticare
-
-––.10
-
-2204.
-
-Vini per la lavorazione industriale,
-29 41 bianchi o rossi
-29 42
-
-4.—
-
-2207.
-
-Alcole etilico non denaturato con titolo
-10 00 alcolometrico volumico di 80 % vol o
-più
-
-2207.
-
-Alcole etilico non denaturato con titolo
-10 00 alcolometrico volumico di 80 % vol o
-più
-
-2208.
-
-Alcole etilico non denaturato con titolo
-90 10 alcolometrico volumico inferiore a 80
-% vol
-
-per l’ulteriore lavorazione, diversi dalla
-fabbricazione di
-bevande alcoliche
-inviato direttamente
-all’alcosuisse, centro di
-profitti della Regia
-federale degli alcool,
-per scorte obbligatorie
-per la denaturazione da
-parte dell’alcosuisse,
-centro di profitto della
-Regia federale degli
-alcool
-all’alcosuisse, centro di
-profitti della Regia
-federale degli alcool,
-per scorte obbligatorie
-per usi dietetici per
-l’alimentazione umana
-per usi come prodotto
-ausiliario per la preparazione del pane
-per usi come ausiliare
-tecnologico per alimenti per animali della
-specie bovina, bovina,
-caprina, suina ed
-equina nonché per
-conigli e volatili da
-cortile
-per utilizzo industriale
-come abrasivo per
-taglio a getto d’acqua o
-sabbiatura
-per usi come solvente,
-per la raffinazione e
-sintesi
-per la fabbricazione di
-cheteni o dichetene
-per la fabbricazione di
-materie ausiliarie tessili
-e per spalmare la carta
-detta «autocopiante»
-per l’ulteriore lavorazione
-
-2302.
+90 30
 
 90 74
 90 75
 90 76
 
-30 10
+Succhi d’uva, non concentrati,
+non fermentati, senza aggiunta di
+alcole, in recipienti di capacità eccedente 3 l
+Altri succhi di frutta diversa dalla
+frutta tropicale, senza aggiunta di
+zuccheri o di altri dolcificanti
+Succhi di frutta tropicali, senza
+aggiunta di zuccheri o di altri dolcificanti
+Salsa di soia
+Salse
 
-Crusche di frumento
+Concentrato di proteine di soia
+Concentrato di proteine di soia
+Idrolizzati di proteine ed autolizzati
+di lievito
+Preparazioni alimentari
 
-2302.
-
-Crusche di malto di frumento aroma30 10 tizzate
-
-2309.
-
-Preparazioni foraggere senza valore
-90 81 nutritivo
-90 82 Osservazione:
-90 89
-Indicare nella dichiarazione
-d’importazione il nome del prodotto
-secondo il permesso Agroscope.
-
-2513.
-
-Sabbia di granato naturale
-20 90
-
-2903.
-2915.
-3823.
-
-3824.
-
-13 00
-21 00
-11 90
-
-90 98
-
-Cloroformio (triclorometano) tecnico
-Acido acetico
-Acido stearico
-
-Preparazioni a base di caolino (slurry)
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
-
-18.—
-
-—.70
 
 15.—
 
-70.—
-70.—
-esente
-
-––.16
-
-1.50
-––.10
-1.—
-
-—.03
-
-35
-
-631.012
-
-Voce di tariffa
-
-Ordinamento generale delle dogane
-
-Designazione della merce
-
-3906.
-
-Copolimero aggiunto di acrilonitrile90 90 metacrilato su elastomero di butadine/acrilonitrile
-3920.
-Massa fibrosa costituita da fibrille di
-10 00 polietilene, sotto forma di lastre rettangolari inzuppate d’acqua
-3920.
-Altre lastre, altri fogli e pellicole di
-10 00/ materie plastiche non alveolari, diversi
-73 00 da quelli di fibra vulcanizzata, non
-79 90/ rinforzati né stratificati, né parimenti
-99 00 associati ad altre materie, senza supporto
-
-4104.
-4105.
-4106.
-
-Cuoi umidi sottoposti a preconciatura,
-11 00 d’un tenore in acqua superiore al 50 %
-19 00 in peso
-
-per la fabbricazione di
-fogli d’imballaggio
-
+—.10
 —.10
 
-per la fabbricazione di
-fibre-cemento
-
-3.80
-
-per la fabbricazione di
-pellicole fotografiche,
-anche con semplice
-spalmatura di uno
-strato adesivo per
-l’emulsione sensibilizzata; per la fabbricazione di film antistatici
-o con trattamento di
-superficie, su uno o
-ambedue i lati
-per la concia
+per l’ulteriore lavorazione
 
 10.—
 
-per la fabbricazione di
-carte e cartoni, pannolini e simili
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+per l’alimentazione
+di animali
+per l’alimentazione
+di animali
+per l’ulteriore lavorazione
+(preparazione
+di condimenti per minestrone ecc.)
+per la fabbricazione
+di gomme da masticare
 
-—.35
+10.—
 
-per la fabbricazione di
-carte e cartoni, pannolini e simili
-per la fabbricazione di
-carte e cartoni, pannolini e simili
+—.10
+—.10
+20.—
 
 —.10
 
-per la fabbricazione di
-cartone di imballaggi o
-di display
+27
 
-––.10
+631.012
 
-—.30
+Ordinamento generale delle dogane
 
-21 00
-31 00
-40 00
-91 00
+Voce di tariffa
 
-Paste chimiche di legno, al solfato,
-11 00 diverse da quelle per dissoluzione
-19 00
-29 00
-4703.
-Paste chimiche di legno, al solfato,
-21 00 diverse da quelle per dissoluzione
-Paste chimiche di legno, trattate chimi00 00 camente, termicamente e meccanicamente (CTMP = Chemical Thermo–
-Mecanical Pulp)
-4802.
-Carta e cartone Kraft, apprettati o
-55 19 frizionati, presentati in rotoli la cui
-58 10 larghezza eccede 36 cm, in cui almeno
-l’80 % in peso della massa fibrosa
-totale è costituito da fibre di legno
-ottenute con procedimento chimico al
-solfato o alla soda, di peso per m2
-uguale o superiore a 115 g e con
-resistenza minima alla rottura (metodo
-Mullen) pari ai valori indicati nella
-tabella della nota di sottovoce 1 relativa
-al capitolo 48
+Designazione della merce
 
-36
+2204.
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+Vini per la lavorazione industriale,
+bianchi o rossi
 
+2207.
+
+2302.
+2309.
+
+2513.
+2915.
+3823.
+3823.
+3824.
+3906.
+3920.
+3920.
+
+3920.
+
+28
+
+29 41
+29 42
 10 00
 
-4703.
+30 10
+90 81
+90 82
+90 89
 
-4705.
+20 90
+21 00
+11 90
+11 90
+90 98
+90 90
+10 00
+62 00
+
+62 00
 
 Impiego
 
+per l’ulteriore lavorazione, diversi dalla
+fabbricazione di bevande
+alcoliche
+Alcole etilico non denaturato con
+per la denaturazione da
+titolo alcolometrico volumico di 80 % parte dell’alcosuisse, centro
+vol o più
+di profitto della Regia
+federale degli alcool
+Crusche di frumento
+per usi dietetici per
+l’alimentazione umana
+Preparazioni foraggere senza valore
+per usi come ausiliare
+nutritivo
+tecnologico per alimenti
+Osservazione:
+(Per animali da reddito
+nell’agricoltura s’intenIndicare nella dichiarazione per
+dono gli animali delle
+l’importazione il nome del prodotto
+specie equina, bovina,
+secondo il permesso della Stazione
+ovina, caprina e suina
+federale di ricerca Agroscope
+nonché i conigli e il
+Liebefeld-Posieux ALP.
+pollame domestico)
+Sabbia di granato naturale
+per utilizzo industriale
+come abrasivo per taglio a
+getto d’acqua o sabbiatura
+Acido acetico
+per la fabbricazione
+di cheteni o dichetene
+per la fabbricazione di
+Acido stearico
+materie ausiliarie tessili
+Acido stearico
+per spalmare la carta detta
+«autocopiante»
+Preparazioni a base di caolino (slurry) per l’ulteriore lavorazione
+Copolimero aggiunto di acrilonitrile- per la fabbricazione
+metacrilato su elastomero di butadine/ di fogli d’imballaggio
+acrilonitrile
+per la fabbricazione
+Massa fibrosa costituita da fibrille
+di fibre-cemento
+di polietilene, sotto forma di lastre
+rettangolari inzuppate d’acqua
+per la fabbricazione di
+Altre lastre, altri fogli e pellicole di
+di poli(etilenetereftalato) non alveolari, film antistatici o con
+non rinforzati né stratificati, né pari- trattamento di superficie,
+menti associati a altre materie, senza su uno o ambedue i lati
+supporto
+Altre lastre, altri fogli e pellicole di
+per la fabbricazione di
+di poli(etilenetereftalato) non alveola- pellicole fotografiche,
+anche con semplice
+ri, non rinforzati né stratificati, né
+parimenti associati a altre materie,
+spalmatura di uno strato
+senza supporto
+adesivo per l’emulsione
+sensibilizzata
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+4.—
+
+—.70
+
+70.—
+esenti
+
+—.16
 —.10
+1.—
+1.—
+—.03
+—.10
+3.80
+10.—
+
+10.—
 
 631.012
 
@@ -3464,392 +3046,142 @@ Designazione della merce
 
 Impiego
 
-4804.
+4703.
 
+Paste chimiche di legno, al solfato,
+diverse da quelle per dissoluzione
+
+per la fabbricazione
+di carte e cartoni, pannolini e simili
+
+—.35
+
+per la fabbricazione
+di carte e cartoni, pannolini e simili
+Paste chimiche di legno, trattate chimi- per la fabbricazione
+camente, termicamente e meccanica- di carte e cartoni, pannolini e simili
+mente (CTMP = Chemical Thermo-Mecanical Pulp)
+per la fabbricazione
 Carta e cartone Kraft
+di cartone di imballaggi o
+di display
+per la fabbricazione
+Cartone di cellulosa, in rotoli
+di ritagli d’imballaggi per
+di peso eccedente 150 g per m2
+sigarette, cosiddetti
+«hinge lid (HL)»
+Cartone Kraft, patinato su una faccia per la fabbricazione
+d’imballaggi
+Tessuti honan e altri tessuti simili
+per la tingitura e la
+dell’Asia orientale, interamente di
+stampatura
+seta selvatica, greggi, scruditi o imbianchiti
+Filati di lana pettinata
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Filati di cotone, contenenti, in peso,
+per la fabbricazione di fili
+almeno 85 % di cotone
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Filati di cotone, contenenti, in peso,
+per la fabbricazione di fili
+meno di 85 % di cotone
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Tessuti di cotone
+per la confezione di
+coperte (diverse da quelle
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+Tessuti di cotone, contenenti, in peso, per la fabbricazione
+almeno 85 % di cotone
+di supporti per abrasivi
 
-per la fabbricazione di
-cartone di imballaggi o
-di display
-per la fabbricazione di
-cartone di imballaggi o
-di display
-per la fabbricazione di
-cartone di imballaggi o
-di display
+—.10
+
+4703.
+4705.
 
 4804.
+4810.
 
 11 00
 19 00
+29 00
+21 00
+00 00
 
-Carta e cartone Kraft
-
-4804.
-
-Carta Kraft in cui almeno l’80 % in
-21 00 peso della massa fibrosa totale è
-costituito da fibre di legno ottenute con
-procedimento chimico al solfato o alla
-soda, di peso per m2 superiore a 115 g
-e con resistenza minima alla rottura
-(metodo Mullen) di 393 kPa
-4804.
-Carta Kraft, apprettati o frizionati,
-31 90 presentati in rotoli, in cui almeno l’80
-% in peso della massa fibrosa totale è
-costituito da fibre di legno ottenute con
-procedimento chimico al solfato o alla
-soda, di peso per m2 superiore a 115 g
-e con resistenza minima alla rottura
-(metodo Mullen) di 393 kPa
-4810.
-Cartone di cellulosa, in rotoli di peso
-13 10 eccedente 150 g per m2
-4810.
-
-4810.
-5007.
-
-Carta, liscia non stampata, imbianchita,
-13 10 senza fibre approntate meccanicamen14 10 te, ricoperta su una faccia con caolino,
-19 00 in rotoli o in fogli, di peso eccedente
-150 g per m2
-39 10
-
-Cartone Kraft, patinato su una faccia
-
-Tessuti di seta o di cascami di seta,
-10 00 greggi, scruditi, imbianchiti o tinti
-20 10
-20 20
-90 10
-90 20
-5007.
-Tessuti honan e altri tessuti simili
-20 10 dell’Asia orientale, interamente di seta
-selvatica, greggi, scruditi o imbianchiti
-5107.
-Filati di lana pettinata
-20 92
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-––.10
-––.10
-––.10
-
-per la fabbricazione di
-cartone di imballaggi o
-di display
-
-––.10
-
-per la fabbricazione di
-ritagli d’imballaggi per
-sigarette, cosiddetti
-«hinge lid (HL)»
-ricopertura di lastre di
-polistirolo spongioso
-utilizzate per la fabbricazione di display o
-come materiale da
-stand delle fiere
-per la fabbricazione
-d’imballaggi
-ricami industriali
-
-6.—
-
-6.—
-
-esente
-150.—
-
-per la tingitura e la
-stampatura
-
-200.—
-
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-
-––.10
-
-37
-
-631.012
-
-Voce di tariffa
-
-Ordinamento generale delle dogane
-
-Designazione della merce
-
-5111.
-
-Tessuti di lana cardata o di peli fini
-11 00 cardati
+11 00
 19 00
-90 00
-5112.
-Tessuti di lana pettinata o di peli fini
-11 10 pettinati
-11 90
-19 10
-19 90
-90 10
-90 90
+13 10
+
+4810.
+39 10
+5007.
+20 10
+5107.
+
 5205.
-Filati di cotone, contenenti, in peso,
-12 90 almeno 85% di cotone
-24 90
 
 5206.
 
-Filati di cotone, contenenti, in peso,
-24 90 meno di 85% di cotone
+5208.
+
+5209.
+
+20 92
+
+12 90
+24 90
+
+24 90
 44 90
 
-5208.
-
-Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
-19 00 greggi, di peso non eccedente 60 g per
-m2
-5208.
-Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
-19 00 greggi, di un peso tra 60 e 120 g per m2
-5208.
-Tessuti di cotone
 11 00
 22 00
 23 00
 
-5208.
+11 00
+12 00
 
-Tessuti di cotone, greggi o cremati su
-12 00/ greggio, di peso eccedente 120 g per m2
-19 00
-5209.
-Tessuti di cotone, contenenti, in peso,
-1100 almeno 85 % di cotone
-1200
-5209.
-Tessuti di cotone, greggi o cremati su
-11 00/ greggio, di peso eccedente 120 g per m2
-19 00
-5210.
-Tessuti batista, calicò, cambrì musso-
+Paste chimiche di legno, al solfato,
+diverse da quelle per dissoluzione
 
-38
-
-Impiego
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-tessuti di fondo per ricami chimici
+—.10
 
-25.—
+—.10
+6.—
 
-tessuti di fondo per
-ricami chimici
+esente
+200.—
 
-25.—
+—.10
 
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-ricami industriali
+—.10
 
-––.10
+—.10
 
-50.—
+—.10
 
-ricami industriali
+—.10
 
-10.—
-
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-ricami industriali
-
-––.10
-
-––.10
-
-20.—
-
-per la fabbricazione di
-supporti per abrasivi
-
-––.10
-
-ricami industriali
-
-20.—
-
-ricami industriali
-
-50.—
-
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
-Designazione della merce
-
-11 00 lina, nansooc, percalle e velo di cotone,
-19 00 greggi, di peso non eccedente 60 g per
-m2
-5210.
-Tessuti batista, calicò, cambrì musso11 00 lina, nansooc, percalle e velo di cotone,
-19 00 greggi, di un peso tra 60 e 120 g per m2
-5210.
-Tessuti di cotone, greggi o cremati su
-11 00 greggio, di peso eccedente 120 g per m2
-19 00
-5211.
-Tessuti di cotone, contenenti, in peso,
-1100 meno di 85 % di cotone
-1200
-5211.
-Tessuti di cotone, greggi o cremati su
-11 00/ greggio, di peso eccedente 120 g per m2
-19 00
-5212.
-Tessuti batista, calicò, cambrì musso11 00 lina, nansooc, percalle e velo di cotone,
-greggi, di peso non eccedente 60 g per
-m2
-5212.
-Tessuti batista, calicò, cambrì musso11 00 lina, nansooc, percalle e velo di cotone,
-greggi, di un peso tra 60 e 120 g per m2
-5212.
-Tessuti di cotone, greggi o cremati su
-11 00 greggio, di peso eccedente 120 g per m2
-21 00
-5402.
-Filati da multifilamenti di poliammidi,
-11 00 aventi un titolo di 220–5500 decitex
-19 00
-5402.
-Filati di filamenti sintetici (diversi dai
-11 00 filati per cucire), di poliammidi, greggi,
-19 00 imbianchiti od appannati in bianco, non
-45 00 testurizzati, non ritorti, di 16,7 decitex o
-51 00 meno, non condizionati per la vendita al
-minuto
-5402.
-Filati da multifilamenti di poliesteri,
-20 00 aventi un titolo di 220 à 5500 decitex
-5402.
-
-Cordura, filati testurizzati, di poliam31 00 midi, aventi un titolo variante tra 180 e
-370 dtex
-5402.
-Cordura, filati testurizzati, di poli32 00 ammidi, aventi un titolo di 560 dtex
-5402.
-Filati di filamenti sintetici (fili di
-44 00 elastomero), di poliuretano, greggi,
-49 00 imbianchiti od appannati in bianco, non
-59 00 testurizzati, non ritorti, non condizionati
-per la vendita al minuto
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-ricami industriali
-
-10.—
-
-ricami industriali
-
-20.—
-
-per la fabbricazione di
-supporti per abrasivi
-
-––.10
-
-ricami industriali
-
-20.—
-
-ricami industriali
-
-50.—
-
-ricami industriali
-
-10.—
-
-ricami industriali
-
-20.—
-
-per la fabbricazione di
-corde, cordoncini, nastri
-e cinghie
-per l’avvolgimento a
-spirale
-
-––.50
-
-per la fabbricazione di
-corde, cordoncini, nastri
-e cinghie
-per la torcitura o la
-tessitura
-
-––.50
-
-per la torcitura o la
-tessitura
-per l’avvolgimento a
-spirale
-
-40.—
-
-10.––
-
-55.—
-
-10.––
-
-39
+29
 
 631.012
 
@@ -3859,109 +3191,141 @@ Voce di tariffa
 
 Designazione della merce
 
-Impiego
+5211.
+
+Tessuti di cotone, contenenti, in peso, per la fabbricazione
+meno di 85 % di cotone
+di supporti per abrasivi
+
+—.10
+
+Filati da multifilamenti di poliammidi, per la fabbricazione
+aventi un titolo di 220 a 5500 decitex di corde, cordoncini,
+nastri e cinghie
+per l’avvolgimento
+Filati di filamenti sintetici (diversi
+a spirale
+dai filati per cucire), di poliammidi,
+greggi, imbianchiti od appannati in
+bianco, non testurizzati, non ritorti, di
+16,7 decitex o meno, non condizionati
+per la vendita al minuto
+Filati da multifilamenti di poliesteri,
+per la fabbricazione
+aventi un titolo di 220 a 5500 decitex
+di corde, cordoncini,
+nastri e cinghie
+Cordura, filati testurizzati, di poliam- per la torcitura o la
+midi, aventi un titolo variante tra 180 e tessitura
+370 dtex
+Filati di filamenti sintetici
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Cordura, filati testurizzati, di poliam- per la torcitura o la
+midi, aventi un titolo di 560 dtex
+tessitura
+Filati di filamenti sintetici (fili di
+per l’avvolgimento
+elastomero), di poliuretano, greggi,
+a spirale
+imbianchiti od appannati in bianco,
+non testurizzati, non ritorti, non
+condizionati per la vendita al minuto
+Filati a alta tenacità di raion viscosa
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+per l’avvolgimento a
+Monofili (fili di elastomero)
+spirale
+di poliuretano, greggi, imbianchiti
+od appannati in bianco
+Monofili sintetici, della lunghezza
+per la fabbricazione
+di 1,5 m al massimo, anche in fasci,
+di spazzole e pennelli,
+misti con altre fibre
+scope e spolverini
+
+—.50
 
 5402.
+5402.
 
-Filati di filamenti sintetici
+5402.
+5402.
+5402.
 
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-per l’avvolgimento a
-spirale
-
-––.10
-
-per la fabbricazione di
-spazzole e pennelli,
-scope e spolverini
-per la fabbricazione di
-corde, cordoncini, nastri
-e cinghie
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-ricami industriali
-
-30.—
+5402.
+5402.
 
 5403.
 
+5404.
+5404.
+
+5404.
+
+30
+
+11 00
+12 00
+11 00
+19 00
+11 00
+19 00
+45 00
+51 00
+20 00
+31 00
 31 00
 33 00
 45 00
 
+32 00
+44 00
+49 00
+59 00
 10 00
 
-Filati a alta tenacità di raion viscosa
-
-5404.
-
-Monofili (fili di elastomero) di poliure11 00 tano, greggi, imbianchiti od appannati
-in bianco
-5404.
-Monofili sintetici, della lunghezza di
-11 00/ 1,5 m al massimo, anche in fasci, misti
-19 00 con altre fibre
-5404.
-Lamelle di polipropilene fibrillate
+11 00
+11 00
+12 00
+19 00
 90 00
-5407.
 
-Tessuti ottenuti con filati a alta tenacità
-10 00 di nylon o di altre poliammidi o di
-poliesteri
+Lamelle di polipropilene fibrillate
 
-5407.
+Impiego
 
-Tessuti di filati di filamenti sintetici,
-41 00 greggi, imbianchiti, appannati in bianco
-42 00 o tinti
-51 00
-52 00
-61 10
-61 20
-69 10
-69 20
-71 00
-72 00
-81 00
-82 00
-91 00
-92 00
+per la fabbricazione
+di corde, cordoncini,
+nastri e cinghie
 
-40
-
-Dazio di
-favore
+Dazio di favore
 Fr. / 100 kg
 peso lordo
-
-––.10
 
 10.—
 
-––.50
-––.10
+—.50
+55.—
+—.10
 
-100.—
+40.—
+10.—
+
+—.10
+
+10.—
+30.—
+
+—.50
 
 631.012
 
@@ -3973,326 +3337,186 @@ Designazione della merce
 
 5407.
 
-Tessuti di filati di filamenti di alcole
-71 00 polivinilico, greggi o tinti, di peso non
-72 00 eccedente 50 g per m2 (garza per ricami
-81 00 chimici)
-82 00
-91 00
-92 00
-5408.
-Tessuti di filati di filamenti artificiali,
-21 00 compresi i tessuti di prodotti della voce
-31 00 5405, greggi, imbianchiti o appannati in
-bianco
-5509.
+Tessuti ottenuti con filati a alta tenaci- per la confezione di
+tà di nylon o di altre poliammidi o
+coperte (diverse da quelle
+di poliesteri
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
 Filati di fibre sintetiche discontinue
-21 00
-99 10
-99 20
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Filati di fibre artificiali discontinue
+per la fabbricazione di fili
+e corde di gomma ricoperti di materie tessili della
+voce di tariffa 5604.1000
+o di spago, corde e funi
+della voce di tariffa 5607
+Tessuti di fibre sintetiche discontinue, per la fabbricazione
+contenenti, in peso, almeno 85 % di
+di supporti per abrasivi
+fibre discontinue di poliestere, greggio
+o imbianchiti
+per la confezione
+Tessuti di di fibre discontinue di
+poliestere
+di coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria
+da letto della voce
+di tariffa 6302
+Tessuti di fibre sintetiche discontinue, per la fabbricazione
+contenenti, in peso, meno di 85 % di di supporti per abrasivi
+tali fibre
+Nastri tessuti di fibre sintetiche
+per la fabbricazione
+di chiusure lampo
+Stoffe a maglia di iuta, impregnate di per la fabbricazione
+gomma naturale mediante procedi supporti antisdrucciodimento d’immersione, in pezza
+levoli per tappeti
+Stoffe per carde, con intercalazione
+per la fabbricazione
+o spalmatura di gomma o di sostanze di guarniture di carde
+simili
+Altre stoffe a maglia di cotone
+per la confezione di
+coperte (diverse da quelle
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+Altre stoffe a maglia di fibre sintetiche per la confezione di
+coperte (diverse da quelle
+a riscaldamento elettrico)
+della voce di tariffa 6301
+o biancheria da letto della
+voce di tariffa 6302
+
+5509.
 
 5510.
 
-11 00
-
-Filati di fibre artificiali discontinue
-
 5512.
-
-Tessuti di fibre sintetiche discontinue,
-11 00 contenenti, in peso, almeno l’85 % di
-fibre discontinue di poliestere, greggio
-o imbianchiti
-5512.
-Tessuti di fibre sintetiche discontinue,
-11 00 greggi, imbianchiti o tinti
-19 10
-21 00
-29 10
-91 00
-99 10
-Tessuti di fibre sintetiche discontinue,
-greggi imbianchiti o tinti, di un peso per
-m2
-Tessuti di di fibre discontinue di polie5513.
-11 00 stere
 
 5513.
 
-11 00/
-29 00
-
-– non eccedente 170 g
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-tessuti di fondo per ricami chimici
-
-30.—
-
-ricami industriali
-
-70.—
-
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-per la fabbricazione di
-fili e corde di gomma
-ricoperti di materie
-tessili della voce di
-tariffa 5604.1000 o di
-spago, corde e funi
-della voce di tariffa
-5607
-per la fabbricazione di
-supporti per abrasivi
-
-––.10
-
-ricami industriali
-
-50.—
-
-––.10
-
-––.10
-
-ricami industriali
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-
-––.10
-
-50.—
-
-41
-
-631.012
-
-Voce di tariffa
-
 5514.
+5806.
+5906.
+5911.
+6006.
 
-Ordinamento generale delle dogane
+6006.
 
-Designazione della merce
+10 00
 
-Tessuti di fibre sintetiche discontinue,
-11 00/ contenenti, in peso, meno dell’85 % di
-29 00 tali fibre
-5514.
-– eccedente 170 g
-11 00
-12 00
-5515.
-Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
-11 20
-12 10
-12 20
-13 10
-13 20
-19 10
-19 20
-21 10
-21 20
-22 10
-22 20
-29 10
-29 20
-91 10
-91 20
+21 00
 99 10
 99 20
-5516.
-Tessuti di fibre artificiali discontinue,
-11 00 greggi
-21 00
-31 00
-41 00
-91 00
-5806.
-Nastri tessuti di fibre sintetiche
+
+11 00
+
+11 00
+
+11 00
+
+11 00
+12 00
 32 00
-5906.
-Stoffe a maglia di iuta, impregnate di
-91 00 gomma naturale mediante procedimento d’immersione, in pezza
-5911.
-Stoffe per carde, con intercalazione o
-10 00 spalmatura di gomma o di sostanze
-simili
-6006.
-Altre stoffe a maglia di cotone
+91 00
+10 00
 21 00
 23 00
-
-42
-
-Impiego
-
-per la fabbricazione di
-supporti per abrasivi
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-––.10
-50.—
-
-ricami industriali
-
-50.—
-
-ricami industriali
-
-30.—
-
-per la fabbricazione di
-chiusure lampo
-per la fabbricazione di
-supporti antisdrucciolevoli per tappeti
-per la fabbricazione di
-guarniture di carde
-
-104.––
-
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-
-––.10
-
-38.—
-5. —
-
-631.012
-
-O sulle agevolazioni doganali
-
-Voce di tariffa
-
-Designazione della merce
-
-Impiego
-
-6006.
-
-Altre stoffe a maglia di fibre sintetiche
-
-per la confezione di
-coperte (diverse da
-quelle a riscaldamento
-elettrico) della voce di
-tariffa 6301 o biancheria da letto della voce di
-tariffa 6302
-per utilizzo negli
-ospedali e nelle cliniche
-
-––.10
-
-per utilizzo negli
-ospedali e nelle cliniche
-
-40.––
-
-per la previdenza in
-caso di pandemia
-
-40.––
-
-per la sfilacciatura o per
-la fabbricazione di
-strofinacci
-
-—.03
-
-per la fabbricazione di
-pattini da ghiaccio e
-pattini a rotelle
-per la fabbricazione di
-Sacchi filtranti (tasche) di fliselina di
-fibre di poliestere con strati intermedi di filtri
-fibre di vetro
-per la fusione e per il
-Argento, altro
-recupero dei metalli
-preziosi
-per la fusione e per il
-Oro, semilavorato
-recupero dei metalli
-preziosi
-per la fusione e per il
-Platino, greggio o in polvere
-recupero dei metalli
-preziosi
-per la fusione e per il
-Palladio
-recupero dei metalli
-preziosi
-per la fusione e per il
-Minuterie e oggetti di gioielleria e loro
-parti, di argento
-recupero dei metalli
-preziosi
-Minuterie e oggetti di gioielleria e loro
-per la fusione e per il
-parti, di altri metalli preziosi
-recupero dei metalli
-preziosi
-per la fusione e per il
-Oggetti di oreficeria e loro parti, di
-recupero dei metalli
-argento
-preziosi
-Oggetti di oreficeria e loro parti, di altri per la fusione e per il
-metalli preziosi
-recupero dei metalli
-preziosi
-
-48.—
 
 31 00
 33 00
 
+Impiego
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.10
+
+—.10
+
+—.10
+
+—.10
+
+—.10
+
+—.10
+104.—
+38.—
+5.—
+—.10
+
+—.10
+
+31
+
+631.012
+
+Ordinamento generale delle dogane
+
+Voce di tariffa
+
+Designazione della merce
+
 6210.
 
 Indumenti in stoffa non tessuta di
-10 00 polipropilene o polietilene, utilizzabili
+per utilizzo negli ospedali
+polipropilene o polietilene, utilizzabili e nelle cliniche
 una sola volta
-6307.
-Altri manufatti confezionati in stoffa
-90 99 non tessuta di polipropilene o polietilene, utilizzabili una sola volta
-6307.
+Altri manufatti confezionati in stoffa per utilizzo negli ospedali
+non tessuta di polipropilene o
+e nelle cliniche
+polietilene, utilizzabili una sola volta
 Mascherine igieniche o mascherine
-90 99 chirurgiche del tipo II o IIR (norma
+per la previdenza in caso
+chirurgiche del tipo II o IIR (norma
+di pandemia
 europea EN14683)
-6309.
-Oggetti da rigattiere, di materie tessili,
-00 00 recanti tracce apprezzabili di uso e presentati alla rinfusa o in balle, sacchi o
-imballaggi simili
-6403.
+Oggetti da rigattiere, di materie tessili, per la sfilacciatura o
+recanti tracce apprezzabili di uso e
+per la fabbricazione
+presentati alla rinfusa o in balle, sacchi di strofinacci
+o imballaggi simili
+per la fabbricazione
 Calzature
-19 00
-7019.
+di pattini da ghiaccio e
+pattini a rotelle
+per la fusione e per
+Argento, altro
+il recupero dei metalli
+preziosi
+per la fusione e per
+Oro, semilavorato
+il recupero dei metalli
+preziosi
+per la fusione e per
+Platino, greggio o in polvere
+il recupero dei metalli
+preziosi
+per la fusione e per
+Palladio
+il recupero dei metalli
+preziosi
+
+6307.
+6307.
+6309.
+
+6403.
 7106.
 7108.
 7110.
@@ -4301,8 +3525,19 @@ Calzature
 7113.
 7114.
 7114.
+7115.
+7115.
+7217.
+7225.
 
-90 90
+32
+
+10 00
+90 99
+90 99
+00 00
+
+19 00
 92 90
 13 00
 11 00
@@ -4312,134 +3547,145 @@ Calzature
 19 00
 11 90
 19 90
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-40.––
-
-27.—
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-
-43
-
-631.012
-
-Voce di tariffa
-
-7115.
-7115.
-7204.
-7217.
-7225.
-7226.
-7601.
-7605.
-
-Ordinamento generale delle dogane
-
-Designazione della merce
-
-Altri lavori di argento, anche dorato o
-90 10 platinato
+90 10
 90 20
-49 00
 10 10
-
-Altri lavori di oro o di platino
-Autoveicoli, usati, di ferro o di acciaio
-Fili di ferro o di acciai non legati
-
-Lamiere dette «magnetiche«, di acciaio
-11 11/ al silicio, in lastre o in nastri, senza
-19 90 riguardo alla larghezza
-
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la frantumazione
-(shredder)
-per la fabbricazione di
-punte di filo di ferro
-costruzione di parti
-elettriche di macchine
-ed apparecchi
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-8.––
-8.––
-esente
-––.10
-—.20
-
-11 11/
 19 90
-20 00
-21 00
-
-Alluminio greggio
-Fili di alluminio
-
-8408.
-
-Motori a pistone, con accensione per
-20 10 compressione (motori diesel)
-
-8408.
-
-Motori diesel o semi-diesel dei tipi
-utilizzati per la propulsione di veicoli
-20 90 del capitolo 87
-
-44
 
 Impiego
 
-per la pressione, laminazione o trafilatura
-per la trafilatura e
-ulteriore lavorazione
-industriale
-per il montaggio nei
-carrelli a motore per
-l’agricoltura della voce
-di tariffa 8704
-per il montaggio in
-macchine, apparecchi e
-congegni meccanici del
-capitolo 84
+Minuterie e oggetti di gioielleria e loro per la fusione e per
+parti, di argento
+il recupero dei metalli
+preziosi
+Minuterie e oggetti di gioielleria e loro per la fusione e per
+il recupero dei metalli
+parti, di altri metalli preziosi
+preziosi
+Oggetti di oreficeria e loro parti,
+per la fusione e per
+di argento
+il recupero dei metalli
+preziosi
+per la fusione e per
+Oggetti di oreficeria e loro parti,
+il recupero dei metalli
+di altri metalli preziosi
+preziosi
+Altri lavori di argento, anche dorato
+per la fusione e per
+o platinato
+il recupero dei metalli
+preziosi
+per la fusione e per
+Altri lavori di oro o di platino
+il recupero dei metalli
+preziosi
+Fili di ferro o di acciai non legati
+per la fabbricazione di
+punte di filo di ferro
+costruzione di parti
+Lamiere di acciai al silicio dette
+«magnetici», di larghezza di 600 mm elettriche di macchine ed
+apparecchi
+o più
 
-10.—
-—.60
-21.––
+Dazio di favore
+Fr. / 100 kg
+peso lordo
 
-21.––
+40.—
+40.—
+40.—
+—.03
+
+48.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+8.—
+—.10
+—.20
 
 631.012
 
 O sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+7226.
+
+Lamiere di acciai al silicio dette
+«magnetici», di larghezza inferiore
+a 600 mm
+Leghe di alluminio greggio
+
+7601.
+7605.
+8408.
+
+8408.
+
+11 90
+19 90
+20 00
+21 00
+20 10
+
+20 90
+
+Impiego
+
+costruzione di parti
+elettriche di macchine ed
+apparecchi
+per la pressione, laminazione o trafilatura
+Fili di alluminio
+per la trafilatura e ulteriore lavorazione industriale
+per il montaggio nei
+Motori a pistone, con accensione
+per compressione (motori diesel)
+carrelli a motore per
+l’agricoltura della voce di
+tariffa 8704
+Motori diesel o semi-diesel dei tipi
+per il montaggio in
+utilizzati per la propulsione di veicoli macchine, apparecchi e
+del capitolo 87
+congegni meccanici del
+capitolo 84
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+—.20
+10.—
+—.60
+21.—
+
+21.—
+
+33
+
+631.012
+
+Ordinamento generale delle dogane
 
 Allegato 2
 (art. 8 cpv. 1 e 17 cpv. 3)
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [17]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [16]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -4454,14 +3700,8 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-17
+16
+
+34
 
 Inserire lo scopo d’impiego per il quale la merce è stata tassata.
-
-45
-
-631.012
-
-46
-
-Ordinamento generale delle dogane
