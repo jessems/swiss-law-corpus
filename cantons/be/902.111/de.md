@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "902.111"
 title: "Kantonale Verordnung über Investitionshilfe für Berggebiete"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/131393/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/131397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23373"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 902.111
 
 Kantonale Verordnung über Investitionshilfe für Berggebiete (KIHV)
-vom 16.04.2008 (Stand 01.07.2008)
+vom 16.04.2008 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 4, 8 und 9 des Kantonalen Gesetzes vom 16. Juni 1997
@@ -37,7 +37,8 @@ Der gleiche örtliche Wirkungsbereich gilt für touristische Infrastrukturbeitr�
 nach Artikel 4a KIHG3).
 3
 
-In den Gemeinden Biel und Thun werden keine Beiträge oder Darlehen an Infrastrukturvorhaben ausgerichtet.
+…*
+
 Art. 3
 Anrechenbare Kosten
 1
@@ -183,18 +184,23 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 16.04.2008
+09.03.2016
 
 Inkrafttreten
 01.07.2008
+01.05.2016
 
 Element
 Erlass
+Art. 2 Abs. 3
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 08-54
+16-024
 
 5
 
@@ -203,15 +209,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 3
 
 Beschluss
 16.04.2008
+09.03.2016
 
 Inkrafttreten
 01.07.2008
+01.05.2016
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 08-54
+16-024
