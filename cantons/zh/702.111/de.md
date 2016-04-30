@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "702.111"
 title: "Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/702.111-075.html"
+version: "2016-05-01"
+source: "https://zh.odat.ch/cc/702.111-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22270"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG[^1]
+Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG[^1] (VSVK)[^2]
 
-(vom 12. Januar 2005)[^2]
+(vom 12. Januar 2005)[^3]
 
 Der Regierungsrat beschliesst:
 
@@ -57,10 +57,10 @@ Der Regierungsrat beschliesst:
 
 - a. Natur- und Heimatschutzkommission:
   - 1. Beurteilung der Gestaltung und Einordnung von Bauten und Anlagen (Gebäude, Strassen, elektrische Leitungen, Wasserbauten usw.) gemäss § 238 des Planungs- und Baugesetzes (PBG)[^1],
-  - 2. Behandlung von allgemeinen Fragen des Ortsbildschutzes gemäss § 23 Abs. 1 der Natur- und Heimatschutzverordnung (NHV)[^3],
-  - 3. Behandlung von Fragen des Natur- und Landschaftsschutzes gemäss §§ 13 ff. und 19 ff. NHV[^3].
+  - 2. Behandlung von allgemeinen Fragen des Ortsbildschutzes gemäss § 23 Abs. 1 der Natur- und Heimatschutzverordnung (NHV)[^4],
+  - 3. Behandlung von Fragen des Natur- und Landschaftsschutzes gemäss §§ 13 ff. und 19 ff. NHV[^4].
 - b. Denkmalpflegekommission:
-  - 1. Beurteilung von Fragen der Erhaltung, Instandstellung und Pflege von Objekten des Denkmalschutzes gemäss § 23 ff. NHV[^3], insbesondere Begutachtung der Schutzwürdigkeit,
+  - 1. Beurteilung von Fragen der Erhaltung, Instandstellung und Pflege von Objekten des Denkmalschutzes gemäss § 23 ff. NHV[^4], insbesondere Begutachtung der Schutzwürdigkeit,
 - 2. Stellungnahmen zuhanden der NHK bei Fragen des Ortsbildschutzes,
 - 3. Stellungnahme zuhanden der NHK bei Neubauten, die inventarisierte Denkmalschutzobjekte von überkommunaler Bedeutung beeinträchtigen könnten.
   - c. Archäologiekommission: Behandlung von Fragen der Erhaltung, Wiederherstellung, Erforschung und Pflege vorgeschichtlicher und geschichtlicher Stätten sowie archäologischer Funde.
@@ -71,7 +71,7 @@ Der Regierungsrat beschliesst:
 
 # 2. Verfahren
 
-###### § 5[^4] Einleitung
+###### § 5[^5] Einleitung
 
 <sup>1</sup> Die Direktionen des Regierungsrates, die Gemeinden und Dritte können um Erstattung einer Stellungnahme ersuchen. Gesuche sind der Baudirektion einzureichen.
 
@@ -97,13 +97,13 @@ Der Regierungsrat beschliesst:
 
 <sup>4</sup> Die kantonalen und die kommunalen Behörden und ihre Amtsstellen sind nicht an die Anträge der Kommissionen gebunden.
 
-###### § 8[^4] Schweigepflicht
+###### § 8[^5] Schweigepflicht
 
 Die Mitglieder der Kommissionen sind zur Verschwiegenheit über deren Geschäfte und Verhandlungen verpflichtet. Die Baudirektion kann sie von der Schweigepflicht entbinden.
 
 ###### § 9 Entschädigung der Kommissionsmitglieder
 
-Die Kommissionsmitglieder werden nach § 55 der Vollzugsverordnung zum Personalgesetz[^5] entschädigt.
+Die Kommissionsmitglieder werden nach § 55 der Vollzugsverordnung zum Personalgesetz[^6] entschädigt.
 
 # 3. Kostendeckung
 
@@ -121,13 +121,7 @@ Die Aufwendungen der Kommissionen und ihres Sekretariats werden vollumfänglich 
   - 3. von privaten Bauvorhaben, sofern die Aufwendungen Privaten weiterverrechnet werden können,
   - 4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
   - 5. von kantonalen Inventaren.
-- b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes.
-
-<sup>2</sup> Keine Kosten werden erhoben für die Begutachtung:
-
-- a. von Schutzobjekten im Zusammenhang mit Schutzmassnahmen, namentlich Verträge, Verfügungen, Verordnungen oder Rettungsgrabungen,
-- b. der Qualifizierung der Schutzobjekte als solche von kantonaler, regionaler oder kommunaler Bedeutung,
-- c. im Zusammenhang mit der Leistung eines Staatsbeitrages an die Erhaltung, den Unterhalt, die Pflege, die Wiederherstellung, den Ersatz, die Restauration oder die Renovation von Schutzobjekten.
+- b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes. 2 ... 8
 
 ###### § 12 Bemessung der Kosten
 
@@ -137,7 +131,7 @@ Die Aufwendungen der Kommissionen und ihres Sekretariats werden vollumfänglich 
 
 <sup>3</sup> Wenn die nach Aufwand berechneten Kosten in einem offensichtlichen Missverhältnis zur Bedeutung des Geschäfts stehen oder wenn ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz oder teilweise darauf verzichtet werden, die Kosten in Rechnung zu stellen.
 
-###### § 13[^6] Belastung der verbleibenden Aufwendungen
+###### § 13[^7] Belastung der verbleibenden Aufwendungen
 
 Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den folgenden Amtsstellen belastet:
 
@@ -153,8 +147,10 @@ Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl d
 <sup>2</sup> Auf den gleichen Zeitpunkt wird das Reglement für die Sachverständigenkommissionen gemäss § 216 PBG[^1] vom 31. August 1977 aufgehoben.
 
 [^1]: LS 700.1.
-[^2]: OS 60, 42.
-[^3]: LS 702.11.
-[^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 320; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^5]: LS 177.111.
-[^6]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^2]: Fassung gemäss RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29). In Kraft seit 1. Mai 2016.
+[^3]: OS 60, 42.
+[^4]: LS 702.11.
+[^5]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 320; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^6]: LS 177.111.
+[^7]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^8]: Aufgehoben durch RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29). In Kraft seit 1. Mai 2016.
