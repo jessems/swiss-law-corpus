@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)"
 short: "OAMal"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20160101-fr-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20160501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.102
 
 (OAMal)
-du 27 juin 1995 (Etat le 1er janvier 2016)
+du 27 juin 1995 (Etat le 1er mai 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale des assurances
@@ -5313,25 +5313,24 @@ Disposition finale de la modification du 2 octobre 2000352
 L’OFSP peut, durant cinq ans au plus, renoncer à adapter les prix de certains groupes de médicaments à la structure des prix prévue à l’art. 67 ou prévoir une adaptation échelonnée.
 
 Dispositions finales de la modification du 22 mai 2002353
-Dispositions finales de la modification du 6 juin 2003354
-Dispositions finales de la modification du 26 mai 2004355
+Disposition transitoire de la modification du 26 juin 2002354
+Les procédures pendantes à l’entrée en vigueur de la présente modification sont
+régies par le nouveau droit.
+
+Dispositions finales de la modification du 6 juin 2003355
+Dispositions finales de la modification du 26 mai 2004356
 1 Les assureurs doivent informer par écrit chaque assuré, le 31 octobre 2004 au plus
 
 tard, des nouvelles franchises à option qu’ils offrent et des réductions de primes
 accordées pour chacune d’elles.
-2 Pour les assurés qui ont choisi une franchise à option, la franchise à option offerte
 
-par l’assureur qui lui correspond ou celle dont le montant est le plus proche
-s’applique à partir du 1er janvier 2005. Si l’ancienne franchise se situe à égale distance des franchises supérieure et inférieure les plus proches, la franchise supérieure
-s’applique. Les assurés ayant une franchise à option peuvent cependant choisir une
-autre franchise ou s’affilier à l’assurance ordinaire, moyennant un préavis écrit
-donné à l’assureur le 30 novembre 2004 au plus tard.
 350
 351
 352
 353
 354
 355
+356
 
 RO 1997 2272. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
@@ -5340,6 +5339,7 @@ formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2000 2835
 RO 2002 1633. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2002 2129
 RO 2003 3249. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2004 3437
@@ -5350,7 +5350,15 @@ RO 2004 3437
 
 Assurance en cas de maladie et d’accidents
 
-Dispositions finales de la modification du 3 décembre 2004356
+2 Pour les assurés qui ont choisi une franchise à option, la franchise à option offerte
+
+par l’assureur qui lui correspond ou celle dont le montant est le plus proche
+s’applique à partir du 1er janvier 2005. Si l’ancienne franchise se situe à égale distance des franchises supérieure et inférieure les plus proches, la franchise supérieure
+s’applique. Les assurés ayant une franchise à option peuvent cependant choisir une
+autre franchise ou s’affilier à l’assurance ordinaire, moyennant un préavis écrit
+donné à l’assureur le 30 novembre 2004 au plus tard.
+
+Dispositions finales de la modification du 3 décembre 2004357
 1 Sont également reconnus comme diplômes au sens des art. 45, 47 à 49 et 50a les
 diplômes délivrés ou reconnus équivalents par l’organisme désigné en commun par
 les cantons ou par le DFI, avant l’entrée en vigueur de la présente modification.
@@ -5359,30 +5367,21 @@ les cantons ou par le DFI, avant l’entrée en vigueur de la présente modifica
 modification de l’art. 103, al. 5, l’ancienne réglementation est applicable pour la
 durée prévue du contrat, mais au plus tard jusqu’au 31 décembre 2005.
 
-Disposition finale de la modification du 9 novembre 2005357
-Dispositions finales de la modification du 26 avril 2006358
+Disposition finale de la modification du 9 novembre 2005358
+Dispositions finales de la modification du 26 avril 2006359
 1 Les assureurs doivent appliquer les prescriptions de l’art. 6a, d’ici au 1er août 2006.
-2 L’art. 10a s’applique dans son ancienne teneur359 aux assurés dont l’obligation
+2 L’art. 10a s’applique dans son ancienne teneur360 aux assurés dont l’obligation
 
 d’assurance a été suspendue avant le 1er juillet 2006 pour cause de service militaire.
 3 Les art. 65 à 65c ainsi que 66a s’appliquent aux médicaments qui ont été admis sur
 
 la liste des spécialités avant l’entrée en vigueur de la présente modification.
-4 …360
-5 …361
+4 …361
+5 …362
 
-Dispositions finales de la modification du 27 juin 2007362
-1 L’art. 65a s’applique dans sa teneur du 26 avril 2006363 aux préparations originales
+Dispositions finales de la modification du 27 juin 2007363
+1 L’art. 65a s’applique dans sa teneur du 26 avril 2006364 aux préparations originales
 admises dans la liste des spécialités avant l’entrée en vigueur de la présente modification.
-2 Les préparations originales et les génériques qui ont été admis dans la liste des
-
-spécialités entre le 1er janvier 1993 et le 31 décembre 2002 font l’objet d’un réexamen afin de contrôler jusqu’au 30 juin 2008 s’ils remplissent toujours les conditions
-d’admission. Le DFI définit la procédure applicable pour le réexamen.
-3 L’art. 66 s’applique également aux médicaments qui ont été admis sur la liste des
-
-spécialités avant le 10 mai 2006.
-
-356
 357
 358
 359
@@ -5390,6 +5389,7 @@ spécialités avant le 10 mai 2006.
 361
 362
 363
+364
 
 80
 
@@ -5407,6 +5407,13 @@ Assurance-maladie. O
 
 832.102
 
+2 Les préparations originales et les génériques qui ont été admis dans la liste des
+
+spécialités entre le 1er janvier 1993 et le 31 décembre 2002 font l’objet d’un réexamen afin de contrôler jusqu’au 30 juin 2008 s’ils remplissent toujours les conditions
+d’admission. Le DFI définit la procédure applicable pour le réexamen.
+3 L’art. 66 s’applique également aux médicaments qui ont été admis sur la liste des
+
+spécialités avant le 10 mai 2006.
 4 L’art. 105b, al. 1 et 2, ne s’applique pas aux primes échues avant le 1er août 2007,
 
 et aux participations aux coûts des prestations fournies avant le 1er août 2007.
@@ -5418,11 +5425,11 @@ prestations existant au 1er août 2007.
 frais de poursuite impayés qui étaient échus avant le 1er janvier 2006 n’empêchent
 pas un changement d’assureur.
 
-Disposition transitoire relative à la modification du 22 août 2007364
+Disposition transitoire relative à la modification du 22 août 2007365
 Les dispositions de la présente ordonnance concernant l’organe de révision s’appliquent à l’exercice qui commence à la date de l’entrée en vigueur de la présente
 modification ou au premier exercice suivant cette date.
 
-Dispositions finales de la modification du 22 octobre 2008365
+Dispositions finales de la modification du 22 octobre 2008366
 1 L’organisation prévue à l’art. 49, al. 2, de la loi, doit commencer son activité au
 
 plus tard le 31 janvier 2009. Les partenaires tarifaires et les cantons informent le
@@ -5440,13 +5447,8 @@ que des mesures de correction.
 rémunération de type Diagnosis Related Groups (DRG), l’évolution du Case Mix
 Index (CMI). Le monitoring sur l’ensemble des domaines visés à l’art. 49, al. 1, de
 la loi, y compris les domaines concernés avant et après l’hospitalisation, doit en
-particulier garantir qu’en plus du mécanisme de correction selon l’al. 2ter des mesures de correction supplémentaires puissent être effectuées par les partenaires tarifaires. Si les partenaires tarifaires ne peuvent s’entendre sur un monitoring correspondant, les fournisseurs de prestations transmettent trimestriellement aux assureurs
-les informations nécessaires à cet effet à partir de la date d’introduction selon l’al. 1
-des dispositions transitoires de la modification du 21 décembre 2007 de la loi et
-jusqu’à l’achèvement des mesures de correction. Les assureurs effectuent en com-
-
-364
-365
+particulier garantir qu’en plus du mécanisme de correction selon l’al. 2ter des mesures de correction supplémentaires puissent être effectuées par les partenaires tari365
+366
 
 RO 2007 3989
 RO 2008 5097
@@ -5457,8 +5459,11 @@ RO 2008 5097
 
 Assurance en cas de maladie et d’accidents
 
-mun un monitoring et publient semestriellement une évaluation qui sert de base aux
-mesures de correction des partenaires tarifaires.366
+faires. Si les partenaires tarifaires ne peuvent s’entendre sur un monitoring correspondant, les fournisseurs de prestations transmettent trimestriellement aux assureurs
+les informations nécessaires à cet effet à partir de la date d’introduction selon l’al. 1
+des dispositions transitoires de la modification du 21 décembre 2007 de la loi et
+jusqu’à l’achèvement des mesures de correction. Les assureurs effectuent en commun un monitoring et publient semestriellement une évaluation qui sert de base aux
+mesures de correction des partenaires tarifaires.367
 2ter Si, dans le cas d’un modèle de rémunération de type DRG, les partenaires tari-
 
 faires ne peuvent s’entendre sur des mesures de correction uniformes sur le plan
@@ -5468,36 +5473,32 @@ injustifiée de plus de 2 % du CMI effectif durant l’année de facturation par
 au CMI convenu, que du nombre de cas effectif durant l’année de facturation par
 rapport au nombre de cas pris en compte lors de la fixation par convention du CMI,
 rembourser les recettes supplémentaires l’année suivante d’après la répartition selon
-l’art. 49a de la loi. Les modalités de mise en œuvre sont convenues entre les fournisseurs de prestations et les assureurs.367
+l’art. 49a de la loi. Les modalités de mise en œuvre sont convenues entre les fournisseurs de prestations et les assureurs.368
 3 Les partenaires tarifaires soumettent au Conseil fédéral pour approbation le mon-
 
 tant de la contribution par cas visée à l’art. 59e, au plus tard lors de la première
 demande d’approbation selon l’al. 2.
-4 En dérogation aux dispositions finales de la modification du 22 octobre 2008368 de
+4 En dérogation aux dispositions finales de la modification du 22 octobre 2008369 de
 
 l’ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations
 par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans
-l’assurance-maladie369, en 2012 les coûts d’utilisation des immobilisations seront
+l’assurance-maladie370, en 2012 les coûts d’utilisation des immobilisations seront
 rémunérés, dans le cas d’un modèle de rémunération de type DRG, par un supplément sur les prix de base négociés dans les conventions tarifaires. Le supplément est
-de 10 %.370
+de 10 %.371
 
-Disposition finale de la modification du 13 mars 2009371
+Disposition finale de la modification du 13 mars 2009372
 En collaboration avec l’OFSP, avec les offices préposés au paiement des rentes et
 avec les représentations suisses à l’étranger compétentes, l’institution commune
 informe les rentiers qui résident dans un des nouveaux Etats membres de la Communauté européenne de l’obligation de s’assurer, dans les trois mois au plus tard
 après l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de
-l’accord sur la libre circulation des personnes372, concernant la participation de la
-Bulgarie et de la Roumanie, en tant que parties contractantes, à la suite de leur
-adhésion à l’Union européenne. Ces informations valent d’office pour les membres
-de la famille résidant dans un des nouveaux Etats membres de la communauté européenne. La Confédération prend en charge les frais d’information de l’institution
-commune.
-366
+l’accord sur la libre circulation des personnes373, concernant la participation de la
 367
 368
 369
 370
 371
 372
+373
 
 82
 
@@ -5516,12 +5517,17 @@ Assurance-maladie. O
 
 832.102
 
-Disposition transitoire de la modification du 24 juin 2009373
+Bulgarie et de la Roumanie, en tant que parties contractantes, à la suite de leur
+adhésion à l’Union européenne. Ces informations valent d’office pour les membres
+de la famille résidant dans un des nouveaux Etats membres de la communauté européenne. La Confédération prend en charge les frais d’information de l’institution
+commune.
+
+Disposition transitoire de la modification du 24 juin 2009374
 Pour les projets pilotes visés à l’art. 36a approuvés avant l’entrée en vigueur de la
 modification du 24 juin 2009, la durée de quatre ans est réduite du temps déjà écoulé
 lors de l’entrée en vigueur de la présente modification.
 
-Dispositions transitoires de la modification du 1er juillet 2009374
+Dispositions transitoires de la modification du 1er juillet 2009375
 1 L’OFSP réexamine si les prix de fabrique des préparations originales inscrites dans
 
 la liste des spécialités entre le 1er janvier 1955 et le 31 décembre 2006, remplissent
@@ -5558,14 +5564,8 @@ de 4 % au plus le prix calculé à l’al. 3.
 
 5 La baisse du prix prévue à l’al. 4 peut se faire par étapes. Si la baisse porte sur plus
 de 15 % de la valeur initiale, le prix, au 1er mars 2010, sera de 85 % de la valeur
-initiale et il sera abaissé, au 1er janvier 2011, au niveau du prix moyen calculé à
-l’al. 3.
-6 Les prix des génériques admis dans la liste des spécialités avant l’entrée en vigueur
-
-de la modification du 1er juillet 2009 sont réexaminés jusqu’au 1er janvier 2010 et
-adaptés au 1er mars 2010. Au titre de ce réexamen extraordinaire des prix, un générique est réputé économique si son prix de fabrique est inférieur d’au moins 10 % au
-373
 374
+375
 
 RO 2009 3525
 RO 2009 4245
@@ -5576,15 +5576,21 @@ RO 2009 4245
 
 Assurance en cas de maladie et d’accidents
 
+initiale et il sera abaissé, au 1er janvier 2011, au niveau du prix moyen calculé à
+l’al. 3.
+6 Les prix des génériques admis dans la liste des spécialités avant l’entrée en vigueur
+
+de la modification du 1er juillet 2009 sont réexaminés jusqu’au 1er janvier 2010 et
+adaptés au 1er mars 2010. Au titre de ce réexamen extraordinaire des prix, un générique est réputé économique si son prix de fabrique est inférieur d’au moins 10 % au
 prix de fabrique moyen de la préparation originale appliqué au 1er octobre 2009 à
 l’étranger. Le prix de fabrique moyen est calculé sur la base des prix pratiqués en
-Allemagne, en Autriche, au Danemark, en France, en Grande-Bretagne et aux PaysBas.375
+Allemagne, en Autriche, au Danemark, en France, en Grande-Bretagne et aux PaysBas.376
 7 La prime relative au prix et la prime par emballage selon l’art. 67, al. 1quater, de
 tous les médicaments admis dans la liste des spécialités jusqu’à l’entrée en vigueur
 de la modification du 1er juillet 2009 sont réexaminées avant le 1er janvier 2010 et
 adaptés le 1er mars 2010.
 
-Dispositions transitoires de la modification du 3 décembre 2010376
+Dispositions transitoires de la modification du 3 décembre 2010377
 1 Les assureurs doivent transmettre à l’OFSP, pour information, leur règlement de
 placement dans l’année qui suit l’entrée en vigueur de la modification du 3 décembre 2010.
 2 Ils doivent placer leur fortune conformément aux art. 80 à 80i d’ici à la clôture des
@@ -5596,13 +5602,16 @@ doivent être effectués conformément aux art. 80 à 80i d’ici au 31 décembr
 les placements visés à l’art. 80d, al. 1, let. e, existant au moment de l’entrée en
 vigueur de la modification du 3 décembre 2010.
 
-Dispositions transitoires de la modification du 22 juin 2011377
+Dispositions transitoires de la modification du 22 juin 2011378
 1 Les assureurs veillent à ce que leurs réserves atteignent le niveau minimal prescrit
 
 à l’art. 78a dans les cinq ans qui suivent son entrée en vigueur.
 2 Dans l’intervalle, les assureurs dont les réserves n’atteignent pas le niveau minimal
 
 doivent:
+
+376
+
 a.
 
 disposer de la réserve minimale de sécurité selon l’ancien art. 78, al. 4; et
@@ -5611,20 +5620,10 @@ b.
 
 se réassurer dans la mesure où ils comptent moins de 50 000 assurés.
 
-Disposition transitoire de la modification du 6 juillet 2011378
-Lorsqu’un assureur reçoit une demande de prise en charge de prestations par un
-bénéficiaire de l’aide d’urgence ayant fait l’objet d’une décision en matière d’asile
-entrée en force avant l’entrée en vigueur de la présente modification, les primes et le
-supplément de prime selon la présente modification sont dus avec effet rétroactif dès
-l’entrée en vigueur de la présente modification.
-
-375
-
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er oct. 2009
 (RO 2009 4759).
-376 RO 2010 6155
-377 RO 2011 3449
-378 RO 2011 3535
+377 RO 2010 6155
+378 RO 2011 3449
 
 84
 
@@ -5632,11 +5631,18 @@ Assurance-maladie. O
 
 832.102
 
-Disposition transitoire de la modification du 2 novembre 2011379
-L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à
-l’entrée en vigueur de la modification du …380 de l’annexe K de l’Accord AELE.381
+Disposition transitoire de la modification du 6 juillet 2011379
+Lorsqu’un assureur reçoit une demande de prise en charge de prestations par un
+bénéficiaire de l’aide d’urgence ayant fait l’objet d’une décision en matière d’asile
+entrée en force avant l’entrée en vigueur de la présente modification, les primes et le
+supplément de prime selon la présente modification sont dus avec effet rétroactif dès
+l’entrée en vigueur de la présente modification.
 
-Disposition transitoire de la modification du 4 juillet 2012382
+Disposition transitoire de la modification du 2 novembre 2011380
+L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à
+l’entrée en vigueur de la modification du …381 de l’annexe K de l’Accord AELE.382
+
+Disposition transitoire de la modification du 4 juillet 2012383
 1 Chaque assureur doit, en date du 31 décembre 2013 au plus tard, disposer d’un
 
 service de réception des données certifié selon l’art. 59a, al. 6. Aussi longtemps que
@@ -5647,37 +5653,34 @@ de la loi.
 
 de la réadaptation et de la psychiatrie transmettent les diagnostics et les procédures
 selon les modalités et les codes fixés dans les conventions tarifaires applicables
-jusqu’à ce que le DFI fixe les classifications qui leur sont applicables (art. 59abis).383
+jusqu’à ce que le DFI fixe les classifications qui leur sont applicables (art. 59abis).384
 
-Disposition transitoire de la modification du 8 mai 2013384
+Disposition transitoire de la modification du 8 mai 2013385
 L’art. 65f est également applicable aux demandes d’extension des indications et aux
 demandes de modification ou de suppression d’une limitation sur lesquelles l’OFSP
 ne s’est pas encore prononcé à l’entrée en vigueur de la présente modification.
 
-Disposition transitoire de la modification du 29 novembre 2013385
+Disposition transitoire de la modification du 29 novembre 2013386
 1 Les exemptions à l’obligation de s’assurer accordées par les cantons en vertu de
 
 l’art. 2, al. 4bis, restent valables jusqu’à leur échéance.
-2 L’art. 104, al. 2, let. c, dans la version de la modification du 3 décembre 2010386,
-
-est applicable aux prestations fournies avant le 1er mars 2014. La date déterminante
-est celle du traitement.
 
 379
 380
 381
 382
 383
+384
 
+RO 2011 3535
 RO 2012 955
 RO …
 RS 0.632.31
 RO 2012 4089
 Nouvelle teneur selon le ch. II de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4391, RO 2015 1177).
-384 RO 2013 1353
-385 RO 2013 4523
-386 RO 2010 6161
+385 RO 2013 1353
+386 RO 2013 4523
 
 85
 
@@ -5685,9 +5688,13 @@ Nouvelle teneur selon le ch. II de l’O du 19 nov. 2014, en vigueur depuis le 1
 
 Assurance en cas de maladie et d’accidents
 
-Dispositions transitoires de la modification du 29 avril 2015387
-1 Le premier réexamen des conditions d’admission au sens de l’art. 65d est réalisé en
-2016.
+2 L’art. 104, al. 2, let. c, dans la version de la modification du 3 décembre 2010387,
+est applicable aux prestations fournies avant le 1er mars 2014. La date déterminante
+est celle du traitement.
+
+Dispositions transitoires de la modification du 29 avril 2015388
+1 Aucun réexamen des conditions d’admission au sens de l’art. 65d n’est réalisé en
+2016.389
 2 Les dispositions de la modification du 29 avril 2015 sont également applicables
 
 aux demandes sur lesquelles l’OFSP ne s’est pas encore prononcé à l’entrée en
@@ -5707,16 +5714,21 @@ conditions d’admission au sens de l’article précité selon les conditions p
 l’art. 67, al. 2ter, de l’ancien droit.
 
 387
+388
+389
 
 86
 
+RO 2010 6161
 RO 2015 1255
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er mai 2016
+(RO 2016 1175).
 
 832.102
 
 Assurance-maladie. O
 
-Annexe 1388
+Annexe 1390
 (art. 70b)
 
 Emoluments perçus pour les inscriptions dans la liste
@@ -5749,7 +5761,7 @@ g. réexamen
 2. Emolument annuel pour tout médicament et pour tout emballage figurant
 dans la liste des spécialités
 
-388
+390
 
 40
 
@@ -5762,13 +5774,11 @@ ch. III de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 12
 
 Assurance en cas de maladie et d’accidents
 
-Annexe 2389
+Annexe 2391
 
 Abrogation et modification d’ordonnances fédérales
 1. Sont abrogées:
 
-389
-390
 391
 392
 393
@@ -5777,58 +5787,60 @@ Abrogation et modification d’ordonnances fédérales
 396
 397
 398
+399
+400
 
 88
 
 a.
 
-l’ordonnance I du 22 décembre 1964390 sur l’assurance-maladie concernant
+l’ordonnance I du 22 décembre 1964392 sur l’assurance-maladie concernant
 la comptabilité et le contrôle des caisses-maladie et des fédérations de réassurance reconnues par la Confédération, ainsi que le calcul des subsides
 fédéraux;
 
 b.
 
-l’ordonnance II du 22 décembre 1964391 sur l’assurance-maladie concernant
+l’ordonnance II du 22 décembre 1964393 sur l’assurance-maladie concernant
 l’assurance collective pratiquée par les caisses-maladie reconnues par la
 Confédération;
 
 c.
 
-l’ordonnance III du 15 janvier 1965392 sur l’assurance-maladie concernant
+l’ordonnance III du 15 janvier 1965394 sur l’assurance-maladie concernant
 les prestations des caisses-maladie et fédérations de réassurance reconnues
 par la Confédération;
 
 d.
 
-l’ordonnance IV du 15 janvier 1965393 sur l’assurance-maladie concernant la
+l’ordonnance IV du 15 janvier 1965395 sur l’assurance-maladie concernant la
 reconnaissance pour l’assurance-maladie des certificats cantonaux de capacité délivrés aux chiropraticiens;
 
 e.
 
-l’ordonnance V du 2 février 1965394 sur l’assurance-maladie concernant la
+l’ordonnance V du 2 février 1965396 sur l’assurance-maladie concernant la
 reconnaissance des caisses-maladie et des fédérations de réassurance, ainsi
 que leur sécurité financière;
 
 f.
 
-l’ordonnance VI du 11 mars 1966395 sur l’assurance-maladie concernant
+l’ordonnance VI du 11 mars 1966397 sur l’assurance-maladie concernant
 l’autorisation donnée au personnel paramédical de pratiquer à la charge de
 l’assurance-maladie;
 
 g.
 
-l’ordonnance VII du 29 mars 1966396 sur l’assurance-maladie concernant
+l’ordonnance VII du 29 mars 1966398 sur l’assurance-maladie concernant
 l’autorisation donnée aux laboratoires d’exercer leur activité à la charge de
 l’assurance-maladie;
 
 h.
 
-l’ordonnance VIII du 30 octobre 1968397 sur l’assurance-maladie concernant
+l’ordonnance VIII du 30 octobre 1968399 sur l’assurance-maladie concernant
 le choix des médicaments et des analyses;
 
 i.
 
-l’ordonnance du 22 novembre 1989398 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
+l’ordonnance du 22 novembre 1989400 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
 
 Anciennement annexe.
 [RO 1964 1296, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
@@ -5848,9 +5860,9 @@ Assurance-maladie. O
 832.102
 
 2. à 10.
-…399
+…401
 
-399
+401
 
 Les mod. peuvent être consultées au RO 1995 3867.
 
