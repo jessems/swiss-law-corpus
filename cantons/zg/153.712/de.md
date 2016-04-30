@@ -1,61 +1,85 @@
 ---
 jurisdiction: "ZG"
 number: "153.712"
-title: "Verfügung über die Delegation der Aufsichts- und Entscheidungsbefugnisse der Direktion des Innern im Bereich des Zivilstandswesens (inkl. Namensänderungen) und des Bürgerrechtswesens an das Direktionssekretariat sowie Unterstellung des Zivilstands- und Bürgerrechtsdienstes"
+title: "Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern und des Zivilstands- und Bürgerrechtsdienstes in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen"
 lang: "de"
-version: "2000-03-20"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.712/versions/745/show_as_json"
+version: "2016-05-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.712/versions/1545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20041"
 format: "lexwork"
 ---
 
 153.712
 
-Verfügung über die Delegation der Aufsichts- und Entscheidungsbefugnisse der Direktion des Innern im Bereich des Zivilstandswesens (inkl. Namensänderungen) und des Bürgerrechtswesens an das Direktionssekretariat sowie Unterstellung des Zivilstands- und Bürgerrechtsdienstes
+Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern und des Zivilstands- und Bürgerrechtsdienstes in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen
 
-Vom 19. März 2000 (Stand 20. März 2000)
+(DelV ZiBü)
+
+Vom 15. April 2016 (Stand 1. Mai 2016)
 
 Die Direktion des Innern des Kantons Zug,
 
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^1],
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998[^1] sowie § 1<sup>bis</sup> der Vollziehungsverordnung über das Zivilstandswesen (Kantonale Zivilstandsverordnung, kant. ZStV) vom 28. April 1981[^2],
 
 verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Die bisher der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 OG)
+<sup>1</sup> Die folgenden der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 OG) als Verwaltungsbehörde zustehenden Entscheid- und Aufsichtsbefugnisse werden an das Direktionssekretariat der Direktion des Innern (§ 2 Abs. 1 Ziff. 1 der kantonalen Verordnung über die Ämterzuteilung vom 9. Dezember 1998[^3]) delegiert:
 
-- a) gemäss der Bundesgesetzgebung über die Namensänderung (Art. 30 ZGB), das Personenstands- und das Zivilstandsrecht[^2] in Verbindung mit der kantonalen Vollziehungsverordnung über das Zivilstandswesen (Kantonale Zivilstandsverordnung, kant. ZStV) vom 28. April 1981[^3], sowie
-- b) gemäss der Bundesgesetzgebung über das Schweizer Bürgerrecht[^4] und gemäss dem kantonalen Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Kantonales Bürgerrechtsgesetz, kant. BüG) vom 3. September 1982[^5] sowie gemäss der kantonalen Vollziehungsverordnung zum Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Kantonale Bürgerrechtsverordnung, kant. BüV) vom 25. November 1992[^6].
+- a) Klagen auf Eintragung von streitigen Angaben über den Personenstand, auf Berichtigung oder auf Löschung einer Eintragung nach Art. 42 Abs. 2 des schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^4];
+- b) Beschwerden gegen Entscheide von Zivilgerichten nach Art. 42 Abs. 2 ZGB;
+- c) Disziplinarmassnahmen nach Art. 47 ZGB;
+- d) Beschwerdeverfahren gegen Verfügungen von Zivilstandsbeamtinnen und Zivilstandsbeamten nach Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung (ZStV) vom 28. April 2004[^5];
+- e) Bürgerrechtsfeststellungen nach Art. 49 des Bundesgesetzes über den Erwerb und Verlust des Schweizer Bürgerrechts (Bürgerrechtsgesetz, BüG) vom 29. September 1952[^6] sowie nach § 28 des Gesetzes betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (kantonales Bürgerrechtsgesetz, kant. BüG) vom 3. September 1992[^7].
 
-als Verwaltungsbehörde zustehenden Entscheidungs- und Aufsichtsbefugnisse werden an das Direktionssekretariat der Direktion des Innern (§ 2 Ziff. 1 der kantonalen Verordnung über die Ämterzuteilung vom 9. Dezember 1998[^7] delegiert.
+<sup>2</sup> Die folgenden der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 OG) als Verwaltungsbehörde zustehenden Entscheid- und Aufsichtsbefugnisse werden an den Zivilstands- und Bürgerrechtsdienst delegiert:
+
+- a) Bewilligungen für den Nachweis nicht streitiger Angaben durch Abgabe einer Erklärung vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten nach Art. 41 Abs. 1 ZGB;
+- b) Vernehmlassungen zu Eintragungs-, Berichtigungs- oder Löschungsklagen nach Art. 42 Abs. 1 ZGB sowie allgemeinen Feststellungsklagen im Bereich des Personenstandswesens;
+- c) Berichtigungsverfahren nach Art. 43 ZGB;
+- d) Ausübung sämtlicher Aufgaben nach Art. 45 Abs. 2 ZGB;
+- e) Namensänderungsentscheide nach Art. 30 Abs. 1 ZGB;
+- f) Verweigerung des kantonalen Bürgerrechtes nach § 21 Abs. 1 kant. BüG;
+- g) Durchführung der Verfahren zur Erteilung der eidgenössischen Einbürgerungsbewilligungen nach § 29 Abs. 2 kant. BüG;
+- h) Mitwirkung zu Bürgerrechtsfragen nach Bundesrecht gemäss § 29 Abs. 1 kant. BüG;
+- i) Durchführung der Verfahren zur Entlassung aus dem Kantons- und Gemeindebürgerrecht inkl. Entlassung aus dem Schweizer Bürgerrecht nach Art. 42 BüG und § 27 kant. BüG;
+- j) Feststellung des Verlustes eines zugerischen Gemeindebürgerrechts nach § 4 kant. BüG;
+- k) Vernehmlassung im Beschwerdeverfahren gegen Verfügungen des Zivilstands- und Bürgerrechtsdienstes.
+
+<sup>3</sup> In strittigen Fällen, vor Praxisänderungen und bei Grundsatzentscheiden zieht der Zivilstands- und Bürgerrechtsdienst die Direktion des Innern zur Entscheidfindung zu.
 
 ###### Ziff. 2
 
-<sup>1</sup> Der bisherige Zivilstands- und Bürgerrechtsdienst wird mit der gleichen Bezeichnung dem Direktionssekretariat unterstellt.
+<sup>1</sup> Der Zivilstands- und Bürgerrechtsdienst führt das Sonderzivilstandsamt nach § 1<sup>bis</sup> der Vollziehungsverordnung über das Zivilstandswesen (kantonale Zivilstandsverordnung, kant. ZStV) vom 28. April 1981[^8].
+
+<sup>2</sup> Dem Sonderzivilstandsamt kommen sämtliche Aufgaben nach Art. 2 Abs. 2 ZStV zu.
+
+<sup>3</sup> Die personelle Trennung bei der Ausübung der Aufsichts- und Beurkundungsbefugnisse ist mittels organisatorischer Massnahmen sicherzustellen.
 
 ###### Ziff. 3
 
-<sup>1</sup> Diese Verfügung tritt am 20. März 2000 in Kraft.
+<sup>1</sup> Der Zivilstands- und Bürgerrechtsdienst ist eine Abteilung des Direktionssekretariats.
 
-GS 26, 689
+GS 2016/016
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 19.03.2000 | 20.03.2000 | Erlass | Erstfassung | GS 26, 689 |
+| 15.04.2016 | 01.05.2016 | Erlass | Erstfassung | GS 2016/016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 19.03.2000 | 20.03.2000 | Erstfassung | GS 26, 689 |
+| Erlass | 15.04.2016 | 01.05.2016 | Erstfassung | GS 2016/016 |
 
 [^1]: BGS 153.1
-[^2]: SR 211.1
-[^3]: BGS 212.1
-[^4]: SR 141
-[^5]: BGS 121.3
-[^6]: BGS 121.31
-[^7]: BGS 153.2
+[^2]: BGS 212.1
+[^3]: BGS 153.2
+[^4]: SR 210
+[^5]: SR 211.112.2
+[^6]: SR 141.0
+[^7]: BGS 121.3
+[^8]: BGS 212.1
