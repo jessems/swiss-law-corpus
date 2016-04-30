@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Ordonnance du 17 octobre 2001 sur la publicité pour les médicaments (OPuM)"
 short: "OPuM"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160401-fr-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la publicité pour les médicaments
 812.212.5
 
 (OPuM)
-du 17 octobre 2001 (Etat le 1er avril 2016)
+du 17 octobre 2001 (Etat le 1er mai 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 31 à 33 de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -35,8 +35,8 @@ Objet et champ d’application2
 
 cité destinée au public pour les médicaments prêts à l’emploi (médicaments) à usage
 humain ou vétérinaire.
-1bis Elle s’applique également, par analogie, à la publicité destinée aux professionnels et à la publicité destinée au public pour les transplants standardisés au sens de
-l’art. 3, let. d, de la loi du 8 octobre 2004 sur la transplantation3.4
+1bis Elle s’applique également, par analogie, à la publicité destinée aux professionnels et à la publicité destinée au public pour les transplants standardisés au sens
+de l’art. 2, al. 1, let. c, de l’ordonnance du 16 mars 2007 sur la transplantation3.4
 2 Elle ne s’applique pas:
 
 a.
@@ -64,11 +64,6 @@ publicité pour les médicaments: toute forme d’information, de prospection
 ou d’incitation qui vise à encourager la prescription, la remise, la vente, la
 consommation ou l’utilisation de médicaments;
 
-b.
-
-publicité destinée au public: toute publicité pour les médicaments qui
-s’adresse au public;
-
 RO 2001 3477
 1
 RS 812.21
@@ -76,17 +71,25 @@ RS 812.21
 Nouvelle teneur selon le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
 en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
 3
-RS 810.21
+RS 810.211
 4
-Introduit par le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation,
-en vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+Introduit par le ch. 3 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation
+(RO 2007 1961). Nouvelle teneur selon le ch. I 5 de l’O du 23 mars 2016 sur l’exécution
+de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016
+(RO 2016 1171).
 
 1
 
 812.212.5
-c.
 
 Substances thérapeutiques
+
+b.
+
+publicité destinée au public: toute publicité pour les médicaments qui
+s’adresse au public;
+
+c.
 
 publicité destinée aux professionnels: toute publicité qui s’adresse aux personnes habilitées à prescrire, à remettre ou à utiliser des médicaments à titre
 professionnel et sous leur propre responsabilité.
@@ -170,15 +173,14 @@ Exigences relatives à la publicité destinée aux professionnels
 
 être conformes à la dernière information sur le médicament telle qu’elle a été
 approuvée par l’Institut suisse des produits thérapeutiques (institut); la publicité doit
-en particulier se limiter aux indications et aux possibilités d’emploi reconnues par
-l’institut.
-
 2
 
 Publicité pour les médicaments. O
 
 812.212.5
 
+en particulier se limiter aux indications et aux possibilités d’emploi reconnues par
+l’institut.
 2 Si l’information sur le médicament n’est pas encore publiée, le titulaire de l’auto-
 
 risation doit joindre à la publicité destinée aux professionnels le contenu intégral de
@@ -206,6 +208,12 @@ Art. 6
 Publicité informative
 
 Toute publicité doit comporter au moins:
+
+5
+6
+7
+8
+
 a.
 
 le nom de la préparation (marque);
@@ -232,14 +240,6 @@ f.
 
 la catégorie de remise;
 
-g.9 un renvoi à la notice d’emballage ou à la publication de l’information sur le
-médicament pour des informations plus détaillées, avec mention exacte de la
-source;
-5
-6
-7
-8
-
 Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
 1er sept. 2004 (RO 2004 4037).
 Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
@@ -252,11 +252,15 @@ Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
 3
 
 812.212.5
+
+Substances thérapeutiques
+
+g.9 un renvoi à la notice d’emballage ou à la publication de l’information sur le
+médicament pour des informations plus détaillées, avec mention exacte de la
+source;
 h.
 
 Art. 7
-
-Substances thérapeutiques
 
 les délais d’attente pour les médicaments destinés à des animaux servant à la
 production de denrées alimentaires.
@@ -305,7 +309,6 @@ b.
 la dernière information approuvée par l’institut doit être remise avec
 l’échantillon. Si cette dernière figure déjà dans le Compendium suisse des
 médicaments, dans le Compendium de la Société des vétérinaires suisses ou
-dans une publication jugée équivalente par l’institut, un renvoi à cette publication suffit;
 
 Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
 1er sept. 2004 (RO 2004 4037).
@@ -314,9 +317,10 @@ Nouvelle teneur selon le ch. I 4 de l’O du 18 août 2004, en vigueur depuis le
 
 Publicité pour les médicaments. O
 
-c.
-
 812.212.5
+
+dans une publication jugée équivalente par l’institut, un renvoi à cette publication suffit;
+c.
 
 les échantillons ne doivent pas être plus grands que le plus petit conditionnement commercialisé.
 
