@@ -1,0 +1,143 @@
+---
+jurisdiction: "ZH"
+number: "414.253.855"
+title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
+lang: "de"
+version: "2016-05-01"
+source: "https://zh.odat.ch/cc/414.253.855-093.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften
+
+(vom 10. Dezember 2015)[^1][^2]
+
+Die Hochschulleitung,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
+
+beschliesst:
+
+# A. Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Masterstudiengang International Business.
+
+###### § 2 Anhang
+
+Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
+
+###### § 3 Studium und Umfang
+
+<sup>1</sup> Der Masterstudiengang wird als Vollzeitstudium angeboten.
+
+<sup>2</sup> Die Regelstudiendauer beträgt drei Semester.
+
+<sup>3</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
+
+###### § 4 Anrechnung von Credits
+
+An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über Ausnahmen.
+
+# B. Zulassung zum Studium
+
+###### § 5 Voraussetzungen
+
+<sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:
+
+- a. Bachelorabschluss in Business Administration von 180 Credits,
+- b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
+
+<sup>2</sup> Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
+
+<sup>3</sup> Die Bewerberinnen und Bewerber müssen ausserdem
+
+- a. einen Nachweis der Englischkenntnisse auf Stufe C1 gemäss Common European Framework of Reference for Languages (CEFR) erbringen, sofern Englisch nicht ihre Muttersprache ist,
+- b. die Eignungsabklärung erfolgreich absolvieren.
+
+###### § 6 Eignungsabklärung
+
+<sup>1</sup> Die Studiengangleitung führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
+
+<sup>2</sup> Es werden folgende Kriterien überprüft:
+
+- a. Allgemeine Fachkompetenz
+- b. Motivation
+- c. Internationale Erfahrung
+
+<sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt werden.
+
+<sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+
+# C. Module
+
+###### § 7 Modulsprache und Durchführung
+
+<sup>1</sup> Die Module werden in englischer Sprache durchgeführt.
+
+<sup>2</sup> Module werden in der Regel einmal jährlich angeboten.
+
+<sup>3</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Wahlpflichtmodul.
+
+# D. Prüfungen und andere Leistungsnachweise
+
+###### § 8 Bestehen von Modulen
+
+Ein Modul ist bestanden, wenn
+
+- a. die Modulnote mindestens 4,00 beträgt und
+- b. alle nicht benoteten Leistungsnachweise des Moduls bestanden sind, sofern die Modulbeschreibung hierzu keine abweichende Bestehensvoraussetzung festhält.
+
+###### § 9 Expertinnen und Experten
+
+In der Modulbeschreibung kann vorgesehen werden, dass Expertinnen und Experten zur Beurteilung von Leistungsnachweisen, insbesondere von Masterarbeiten und Praxisprojekten, herangezogen werden.
+
+###### § 10 Nachbesserung oder Nachprüfung
+
+<sup>1</sup> Eine Nachbesserung oder Nachprüfung einzelner Leistungsnachweise oder Module ist möglich, sofern dies in der Modulbeschreibung festgehalten ist und die Bewertung mit mindestens der Note 3,50 erfolgte. Nach erfolgter Nachbesserung kann höchstens die Note 4,00 vergeben werden.
+
+<sup>2</sup> Die Studiengangleitung entscheidet über Art, Umfang, Form und Zeitpunkt der Nachbesserung oder Nachprüfung.
+
+###### § 11 Wiederholung von Modulen
+
+Von nicht bestandenen Modulen sind nur alle nicht bestandenen Leistungsnachweise zu wiederholen.
+
+# E. Studienabschluss und Masterdiplom
+
+###### § 12 Titel
+
+Das Masterstudium wird mit dem Titel «Master of Science ZFH in International Business» abgeschlossen.
+
+###### § 13 Bestehensvoraussetzungen
+
+Der Mastertitel wird vergeben, wenn
+
+- a. sämtliche Module bestanden und
+- b. 90 Credits erreicht sind.
+
+###### § 14 Abschlussnote
+
+Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+
+# Anhang zur Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+[^1]: OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
+[^2]: Inkrafttreten: 1. Mai 2016.
+[^3]: LS 414.252.3.
