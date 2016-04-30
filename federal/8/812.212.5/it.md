@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Ordinanza del 17 ottobre 2001 sulla pubblicità dei medicamenti (OPuM)"
 short: "OPuM"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160401-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pubblicità dei medicamenti
 812.212.5
 
 (OPuM)
-del 17 ottobre 2001 (Stato 1° aprile 2016)
+del 17 ottobre 2001 (Stato 1° maggio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 31–33 della legge del 15 dicembre 20001 sugli agenti terapeutici
@@ -33,8 +33,8 @@ Oggetto e campo d’applicazione2
 dei medicamenti pronti per l’uso della medicina umana e veterinaria.
 1bis Essa si applica per analogia anche alla pubblicità professionale e alla pubblicità
 
-destinata al pubblico di espianti standardizzati di cui all’articolo 3 lettera d della
-legge dell’8 ottobre 20043 sui trapianti.4
+destinata al pubblico di espianti standardizzati di cui all’articolo 2 capoverso 1
+lettera c dell’ordinanza del 16 marzo 20073 sui trapianti.4
 2 Non si applica:
 
 a.
@@ -63,11 +63,6 @@ del mercato e la creazione di incentivi che hanno come obiettivo di influire
 sulla prescrizione, la dispensazione, la vendita, il consumo o l’impiego di
 medicamenti;
 
-b.
-
-pubblicità destinata al pubblico: la pubblicità dei medicamenti che si rivolge
-al pubblico;
-
 RU 2001 3477
 1
 RS 812.21
@@ -75,17 +70,24 @@ RS 812.21
 Nuovo testo giusta il n. 3 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti, in vigore
 dal 1° lug. 2007 (RU 2007 1961).
 3
-RS 810.21
+RS 810.211
 4
-Introdotto dal n. 3 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RU 2007 1961).
+Introdotto dal n. 3 dell’all. 7 dell’O del 16 mar. 2007 sui trapianti (RU 2007 1961).
+Nuovo testo giusta il n. I 5 dell’O del 23 mar. 2016 concernente l’esecuzione della
+legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
 
 1
 
 812.212.5
-c.
 
 Sostanze terapeutiche
+
+b.
+
+pubblicità destinata al pubblico: la pubblicità dei medicamenti che si rivolge
+al pubblico;
+
+c.
 
 pubblicità professionale: pubblicità dei medicamenti che si rivolge al personale specializzato autorizzato alla prescrizione, alla dispensazione o all’impiego professionale di medicamenti sotto la propria responsabilità.
 
@@ -449,21 +451,19 @@ la novità.
 
 nella pubblicità inequivocabilmente come medicamenti. La pubblicità per questi
 medicamenti deve contenere almeno le seguenti indicazioni:
+a.
 13
 
 6
 
+il nome del preparato (marca) e il nome del titolare dell’omologazione;
 RS 812.212.21
 
 Pubblicità dei medicamenti. O
 
-812.212.5
-
-a.
-
-il nome del preparato (marca) e il nome del titolare dell’omologazione;
-
 b.
+
+812.212.5
 
 almeno un’indicazione o una possibilità di impiego;
 
@@ -498,6 +498,7 @@ leggere i dati riportati sull’imballaggio» per i medicamenti senza foglietto 
 3 Al termine di spot pubblicitari su pannelli elettronici luminosi deve essere visualizzata una dicitura con l’avvertenza seguente: «È un medicamento omologato. Rivolgersi allo specialista e leggere il foglietto illustrativo» per i medicamenti accompagnati da un foglietto illustrativo oppure: «È un medicamento omologato. Rivolgersi
 allo specialista e leggere i dati riportati sull’imballaggio» per i medicamenti senza
 foglietto illustrativo.18 Tale avvertenza deve essere ben leggibile su uno sfondo
+
 14
 15
 16
@@ -569,11 +570,7 @@ medicamenti per uso umano22
 La pubblicità radiofonica o televisiva di medicamenti per uso umano contenenti
 alcol, da prendere per via orale, è consentita solamente se il contenuto di alcol puro
 della dose massima, secondo il dosaggio raccomandato, è inferiore a 0,5 g.
-Art. 21
 
-Pubblicità illecita destinata al pubblico
-
-1 È illecito segnatamente:
 19
 20
 21
@@ -591,7 +588,13 @@ Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004, in vigore dal 1° set. 2
 
 Pubblicità dei medicamenti. O
 
+Art. 21
+
 812.212.5
+
+Pubblicità illecita destinata al pubblico
+
+1 È illecito segnatamente:
 
 a.
 
@@ -671,12 +674,6 @@ g.
 menzionare o far riferimento a pubblicazioni scientifiche, studi clinici, perizie, certificati o raccomandazioni di ricercatori, di persone attive nella sanità,
 di personalità note o di persone non specializzate nel campo medicofarmaceutico;
 
-h.
-
-mostrare persone con l’abbigliamento professionale di operatori sanitari,
-droghieri o personale paramedico o che stanno svolgendo attività specifiche
-del settore medico;
-
 Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004
 (RU 2004 4037).
 Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004
@@ -687,6 +684,12 @@ Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004, in vigore dal 1° set. 2
 812.212.5
 
 Sostanze terapeutiche
+
+h.
+
+mostrare persone con l’abbigliamento professionale di operatori sanitari,
+droghieri o personale paramedico o che stanno svolgendo attività specifiche
+del settore medico;
 
 i.
 
@@ -716,9 +719,7 @@ o.
 
 usare espressioni che possono incutere paura.
 
-p.25
-
-...
+p.25 ...
 
 Sezione 4: Controllo26
 Art. 23
@@ -744,13 +745,6 @@ Violazione
 violano presumibilmente le disposizioni sulla pubblicità dei medicamenti.
 2 L’Istituto indaga d’ufficio sulle presunte violazioni.
 
-Art. 25
-
-Misure di controllo interne del titolare dell’omologazione
-
-1 Il titolare dell’omologazione designa una persona responsabile della pubblicità del
-
-medicamento che mette in commercio.
 25
 26
 27
@@ -765,8 +759,15 @@ Nuovo testo giusta il n. I 4 dell’O del 18 ago. 2004, in vigore dal 1° set. 2
 
 Pubblicità dei medicamenti. O
 
+Art. 25
+
 812.212.5
 
+Misure di controllo interne del titolare dell’omologazione
+
+1 Il titolare dell’omologazione designa una persona responsabile della pubblicità del
+
+medicamento che mette in commercio.
 2 La persona designata deve disporre di una formazione in scienze naturali o in
 
 medicina o di un’altra formazione specialistica o esperienza appropriata.
