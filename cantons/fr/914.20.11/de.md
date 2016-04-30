@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.11"
 title: "Ausführungsverordnung zum Gesetz über die Nutztierversicherung"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/19721/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/19723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4557"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Ausführungsverordnung
 vom 3. November 2003
 
 zum Gesetz über die Nutztierversicherung (NTVV)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG);
@@ -25,59 +26,74 @@ beschliesst:
 Sanima
 1. Nutztierversicherung
 Art. 1
+
+Ausdehnung des Geltungsbereichs des NTVG (Art. 2 Abs. 2
+NTVG)
+Der Geltungsbereich des Gesetzes über die Nutztierversicherung wird auf
+folgende Gattungen ausgedehnt:
+a) Damhirsche und Rothirsche in Gehegen;
+b) Lamas und Alpakas.
+Art. 2
+
 Ausdehnung der Versicherungsdeckung (Art. 8 Abs. 2 NTVG)
-1 Die Nutztierversicherungsanstalt (Sanima) übernimmt die Kosten für die
-Diagnose bei den unten genannten Seuchen, sofern sie in begründeten
-Fällen vom zuständigen seuchenpolizeilichen Organ angeordnet worden
-sind, wie folgt:
-a) Paratuberkulose (Rinder, Schafe, Ziegen):
-Kosten für die Probeentnahmen und Laboruntersuchungen;
-b) Campylobacteriose (Geflügel, Rinder, Schafe, Ziegen, Schweine):
-Kosten für die Probeentnahmen und bakteriologische Untersuchungen
-von Kot und Organen;
-c) Maedi-Visna (Schafe):
-Kosten für die Probeentnahmen und Laboruntersuchungen;
-d) Chlamydienabort (Schafe, Ziegen):
-Bei Aborten die Kosten für
-Laboruntersuchungen;
 
+Bei
+den
+unten
+genannten
+Seuchen
+übernimmt
 die
-
-Probeentnahmen
-
-und
-
+Nutztierversicherungsanstalt (Sanima) die Kosten für die Diagnose, sofern
+sie in begründeten Fällen vom zuständigen seuchenpolizeilichen Organ
+angeordnet worden ist, sowie die Entschädigung für den Verlust von Tieren
+und die Impfkosten wie folgt:
+a) Campylobacteriose (Geflügel, Rinder, Schafe, Ziegen, Schweine)
+– Kosten für Probenahmen und bakteriologische Untersuchungen von
+Kot und Organen
+b) Maedi-Visna (Schafe)
 1
 
 Nutztierversicherung – V
 
+c)
+d)
+e)
+
+f)
+
+g)
+
+h)
+
 914.20.11
 
-e) Neosporose (Rinder, selten Schafe, Ziegen, Pferde):
-Bei Aborten die Kosten für die Probeentnahmen
-Laboruntersuchungen;
+– Kosten für Probenahmen und Laboruntersuchungen
+Chlamydienabort (Schafe, Ziegen)
+– Bei Aborten die Kosten für Probenahmen und Laboruntersuchungen
+Neosporose (Rinder, selten Schafe, Ziegen, Pferde)
+– Bei Aborten die Kosten für Probenahmen und Laboruntersuchungen
+Rauschbrand
+– Kosten für Probenahmen, Laboruntersuchungen und den Impfstoff;
+die Tierarztkosten für die Impfung gehen zulasten der Tierhalterin
+oder des Tierhalters. Nicht geimpfte Tiere, die infolge von
+Rauschbrand verenden, werden von der Sanima nur entschädigt,
+wenn der Schaden ausserhalb der Risikozonen nach der Verordnung
+über die Sömmerungsbedingungen entstanden ist und das Ergebnis
+der Laboruntersuchung positiv war
+Equine Arteritis (Pferde)
+– Kosten für Probenahmen und Laboruntersuchungen (nur bei
+Hengsten)
+Salmonella-Infektion (Geflügel, Schweine) (Salmonella Enteritidis und
+Salmonella Typhimurium)
+– Entschädigung für Tiere, die auf behördliche Anordnung
+geschlachtet oder abgetan und entsorgt werden müssen, um der
+Ausbreitung einer Seuche vorzubeugen
+Infektiöse Laryngotracheitis (Hühner)
+– Entschädigung für Tiere, die auf behördliche Anordnung
+geschlachtet oder abgetan und entsorgt werden müssen, um der
+Ausbreitung einer Seuche vorzubeugen.
 
-und
-
-f) Rauschbrand
-Kosten für die Probeentnahmen und Laboruntersuchungen;
-g) Equine Arteritis (Pferde):
-Kosten für die Probeentnahmen und Laboruntersuchungen (nur bei
-Hengsten).
-2 In Fällen von Paratuberkulose übernimmt die Sanima die Entschädigung
-für umgestandene Tiere und für Dauerausscheider (klinisch erkrankte
-Tiere).
-3 Bei der Impfung gegen Rauschbrand übernimmt die Sanima die Kosten
-des Impfstoffs. Die Kosten für den Tierarzt gehen zu Lasten der
-Tierhalterin oder des Tierhalters.
-4 Nicht geimpfte Tiere, die infolge von Rauschbrand verenden, werden von
-der Sanima nur entschädigt, wenn der Schaden ausserhalb der Risikozonen
-nach der Verordnung über die Sömmerungsbedingungen entstanden ist.
-Art. 2
-
-Untersuchungen im Rahmen der Tierseuchenbekämpfung
-
-…
 Art. 3
 Kostenbeteiligung bei Blitzschlag (Art. 9 Abs. 3 NTVG)
 1 Die Sanima beteiligt sich an den Kosten für die Entfernung und den
@@ -89,7 +105,14 @@ Diese zusätzliche Beteiligung beträgt höchstens 500 Franken pro
 Schadensfall.
 2 Ein Sonderfall liegt insbesondere vor, wenn der Einsatz eines Helikopters
 zur Bergung des Tieres notwendig ist.
+
+2
+
+Nutztierversicherung – V
+
 Art. 4
+
+914.20.11
 
 Kontrollorgan (Art. 18 NTVG)
 
@@ -99,12 +122,6 @@ Finanzielle Beteiligung des Staates (Art. 21 Abs. 2 NTVG)
 1 Die finanzielle Beteiligung des Staates an den Kosten der Bekämpfung
 von Tierseuchen erstreckt sich auf die Entschädigungen an die
 Tierhalterinnen und Tierhalter, die Vergütungen an Tierärztinnen und
-2
-
-Nutztierversicherung – V
-
-914.20.11
-
 Tierärzte,
 Bieneninspektorinnen
 und
@@ -121,14 +138,14 @@ und
 Desinfektionsmitteln und auf die übrigen Kosten, die mit der Bekämpfung
 der Tierseuchen verbunden sind.
 2…
-
 Art. 6
 
 Zählung (Art. 24 NTVG)
 a) Tierhalterinnen und Tierhalter
 Der Zählung unterliegen alle Tierhalterinnen und Tierhalter, die Tiere der
-Rinder-, Pferde-, Schweine-, Schaf- oder Ziegengattung, Hausgeflügel,
-Fische in Fischzuchten oder Bienenvölker halten.
+Rinder-, der Pferde-, der Schweine-, der Schaf- oder der Ziegengattung
+sowie Damhirsche oder Rothirsche in Gehegen, Lamas oder Alpakas,
+Hausgeflügel, Fische in Fischzuchten oder Bienenvölker halten.
 Art. 7
 b) Zuständigkeit
 1 Die Zählung erfolgt jährlich im Rahmen der landwirtschaftlichen
@@ -136,7 +153,6 @@ Erhebungen. Die Direktion der Institutionen und der Land- und
 Forstwirtschaft (die Direktion) legt die Einzelheiten der Zählung fest.
 2…
 3 Die Resultate der jährlichen Zählung werden vom Amt für Informatik und
-
 Telekommunikation verarbeitet und an die Sanima weitergeleitet.
 Art. 8
 
@@ -150,23 +166,31 @@ a) Tiere der Rindergattung:
 b) Tiere der Pferdegattung:
 1. Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel;
 2. Pferde, Maultiere und Maulesel über 30 Monate.
-c) Tiere der Schweinegattung:
-1. Mutterschweine (einschliesslich Saugferkel);
-2. abgesetzte Ferkel (9–25 kg);
-3. die übrigen Tiere der Schweinegattung.
-d) Tiere der Schafgattung:
-1. Jungschafe bis 1-jährig;
-
 3
 
 Nutztierversicherung – V
 
 914.20.11
 
+c) Tiere der Schweinegattung:
+1. Mutterschweine (einschliesslich Saugferkel);
+2. abgesetzte Ferkel (9–25 kg);
+3. die übrigen Tiere der Schweinegattung.
+d) Tiere der Schafgattung:
+1. Jungschafe bis 1-jährig;
 2. Schafe und Widder über 1-jährig.
 e) Tiere der Ziegengattung:
 1. Jungziegen bis 1-jährig sowie Zwergziegen;
 2. Ziegen und Ziegenböcke über 1-jährig.
+ebis)Damhirsche und Rothirsche in Gehegen:
+1. Damhirsche jeden Alters;
+2. Rothirsche jeden Alters.
+ter
+e ) Lamas und Alpakas:
+1. Lamas bis 2-jährig;
+2. Lamas über 2-jährig;
+3. Alpakas bis 2-jährig;
+4. Alpakas über 2-jährig.
 f) Geflügel:
 1. Truten jeden Alters;
 2. Junghennen, Junghähne und Küken (ohne Mastpoulets);
@@ -177,20 +201,26 @@ g) Alle gezählten Fischmengen aus Fischzuchten.
 h) Alle Bienenvölker.
 Art. 9
 Versicherungsperiode (Art. 25 NTVG)
-Die Versicherungsperiode beträgt ein Jahr und beginnt am Stichtag der
-Zählung.
+Die Versicherungsperiode beträgt ein Jahr und dauert vom 1. Januar bis 31.
+Dezember.
 Art. 10
 Prämien (Art. 26 NTVG)
 1 Die Sanima berechnet die Jahresprämie und stellt sie den Tierhalterinnen
 und Tierhaltern, die der Versicherung unterstellt sind, in Rechnung.
+4
+
+Nutztierversicherung – V
+
+914.20.11
+
 2 Die Sanima berechnet die von den Viehhändlerinnen und Viehhändlern
+
 geschuldete Jahresprämie aufgrund ihres üblichen durchschnittlichen
 Viehbestands und stellt sie in Rechnung. Die Zuständigkeiten der Sanima
 in Zusammenhang mit den Viehhandelspatenten und der entsprechenden
 Gebühr nach Artikel 28 Abs. 2 der Tierseuchenverordnung vom 8. April
 2014 bleiben vorbehalten.
-3 Die
-Sanima kann allen Tierhalterinnen und Tierhaltern eine
+3 Die Sanima kann allen Tierhalterinnen und Tierhaltern eine
 Minimalprämie in Rechnung stellen.
 4 Die Sanima kann von den Tierhalterinnen und Tierhaltern, die die
 Prämien nicht innert der festgesetzten Frist bezahlen, Mahnkosten und
@@ -199,31 +229,23 @@ Verzugszinsen von 5 % einfordern.
 Einheit
 Art. 11–15
 …
-4
-
-Nutztierversicherung – V
-
-914.20.11
-
 2. KAPITEL
 Lokale Rinderversicherungskassen
 Art. 16
-
 Statuten (Art. 41 NTVG)
-
-Unter Vorbehalt der Vorschriften des Gesetzes und der vorliegenden
+1 Unter Vorbehalt der Vorschriften des Gesetzes und der vorliegenden
 Verordnung sind für die lokalen Kassen die Bestimmungen ihrer Statuten
 massgeblich.
 2 Die Statuten werden der Direktion in 3 Exemplaren zur Genehmigung
 unterbreitet.
-1
-
 Art. 17
 
 Jahresrechnung (Art. 43 NTVG)
 
 1 Der Rechnungsabschluss erfolgt jedes Jahr auf den 31. Dezember.
-2 Die Kassiererin oder der Kassier muss die Jahresrechnung bis zum
+2
+
+Die Kassiererin oder der Kassier muss die Jahresrechnung bis zum
 1. Februar des auf den Abschluss folgenden Jahres dem Vorstand auf dem
 dazu vorgesehenen Formular unterbreiten.
 3 Vom Tag der Einberufung der Mitglieder zur Generalversammlung an
@@ -232,12 +254,16 @@ aufliegen.
 4 Nach ihrer Genehmigung durch die Generalversammlung, spätestens aber
 am 1. April, wird die Rechnung der Sanima übermittelt.
 
+5
+
+Nutztierversicherung – V
+
+914.20.11
+
 3. KAPITEL
 Die Rückversicherung bei der Sanima
 Art. 18
-
 Anspruch
-
 Die lokalen Kassen können alle Tiere der Rindergattung, die sie gegen das
 Risiko von ungeniessbarem Fleisch versichern, für die Dauer von
 mindestens einem Jahr bei der Sanima rückversichern.
@@ -251,20 +277,18 @@ muss der Sanima bis spätestens 30 Tage nach dem Stichtag der Zählung
 eine vollständige Liste der bei ihr versicherten Tierhalterinnen und
 Tierhalter mit Angabe des versicherten Tierbestandes pro Tierhalterin und
 Tierhalter vorlegen.
-
-5
-
-Nutztierversicherung – V
-
-914.20.11
-
 Art. 20
+
 Versicherungsperiode
+
 Die Versicherungsperiode entspricht derjenigen nach Artikel 9 dieser
 Verordnung.
 Art. 21
+
 Prämie
+
 1 Die Sanima berechnet die Jahresprämie und stellt sie der rückversicherten
+
 lokalen Kasse in Rechnung.
 2 Die Sanima kann von der lokalen Kasse, die die Jahresprämie nicht innert
 der festgesetzten Frist bezahlt, Mahnkosten und Verzugszinsen von 5 %
@@ -282,9 +306,18 @@ Verlustberichten laufend, jedoch spätestens bis 30 Tage nach Ablauf der
 Versicherungsperiode geltend machen.
 3 Die Verwaltungskommission legt die Höhe der Pauschalentschädigung für
 jede Tierkategorie jährlich fest.
+6
+
+Nutztierversicherung – V
+
 Art. 23
+
+914.20.11
+
 b) Kürzung oder Verlust des Entschädigungsanspruchs
+
 1 Die Sanima kann den Anspruch auf eine Pauschalentschädigung kürzen,
+
 wenn die lokale Kasse die Entschädigung nach Ablauf der Frist nach
 Artikel 22 Abs. 2 geltend macht.
 2 Der Anspruch auf eine Pauschalentschädigung geht verloren, wenn die
@@ -295,19 +328,14 @@ gegenüber der Sanima macht oder gegen Bestimmungen des Vertrags
 verstösst, kann die Sanima die Entschädigung kürzen oder die Auszahlung
 einer Entschädigung verweigern.
 Art. 24
+
 Kündigung des Rückversicherungsvertrages
+
 1 Die lokale Kasse kann den Rückversicherungsvertrag unter Einhaltung
+
 einer Kündigungsfrist von 30 Tagen auf Ende der Versicherungsperiode
 schriftlich kündigen.
-
-6
-
-Nutztierversicherung – V
-
-914.20.11
-
 2 Bei schwer wiegendem Verschulden im Sinne von Artikel 23 Abs. 3 kann
-
 die Sanima den Rückversicherungsvertrag unter Einhaltung einer Frist von
 30 Tagen auf das Ende der Versicherungsperiode schriftlich kündigen.
 3 Wird der Vertrag nicht schriftlich gekündigt, so gilt er als stillschweigend
@@ -315,9 +343,7 @@ um ein Jahr verlängert.
 4. KAPITEL
 Schlussbestimmungen
 Art. 25
-
 Aufhebung bisherigen Rechts
-
 Es werden aufgehoben:
 a) der Ausführungsbeschluss vom 1. Dezember 1987 zum Gesetz über die
 Viehversicherung (SGF 914.20.11);
@@ -329,6 +355,12 @@ d) der Beschluss vom 4. März 1998 zur Bekämpfung der Caprinen
 Arthritis-Encephalitis (SFG 914.11.41);
 e) die Verordnung vom 6. Januar 1993 über die Ergänzungsmassnahmen
 gegen die ansteckende Pferdemetritis (SFG 914.12.312);
+7
+
+Nutztierversicherung – V
+
+914.20.11
+
 f) der Beschluss vom 8. November 1994 über die Bekämpfung der
 Infektionen von Hühnern durch die Salmonella Enteritidis (SFG
 914.13.31);
@@ -343,13 +375,6 @@ j) der Beschluss vom 21. Dezember 1976 betreffend gewisse Massnahmen
 zur Bekämpfung der Tollwut (SFG 914.15.12);
 k) die Verordnung vom 17 Juli 1991 zur Bekämpfung der Tollwut (SFG
 914.15.121);
-
-7
-
-Nutztierversicherung – V
-
-914.20.11
-
 l) der Beschluss vom 15. Oktober 1991 betreffend die Übernahme der
 Kosten für die Vorbeugung und die Bekämpfung von weiteren
 ansteckenden Krankheiten (SFG 914.20.21).
