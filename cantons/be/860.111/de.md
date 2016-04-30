@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/102320/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/102334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.01.2016)
+vom 24.10.2001 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
@@ -248,42 +248,67 @@ Ausrichtung und Bemessung der wirtschaftlichen Hilfe
 Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der
 Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) 1) in der Fassung
 der vierten überarbeiteten Ausgabe vom April 2005 mit den Ergänzungen
-12/05, 12/07, 12/08, 12/10, 12/12 und 12/14 sind für den Vollzug der individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung
-keine andere Regelung vorsehen. *
+12/05, 12/07, 12/08, 12/10, 12/12, 12/14 und 12/15 sind für den Vollzug der individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung keine andere Regelung vorsehen. *
 2
 
-Der Betrag für den Grundbedarf des Lebensunterhalts richtet sich nach Ziffer
-B.2.2 der SKOS-Richtlinien in der Fassung der vierten überarbeiteten Ausgabe
-vom April 2005 mit den Ergänzungen 12/05, 12/07, 12/08 und 12/10. *
-Art. 8a *
-Integrationszulagen
-1
-Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16.
-Lebensjahr vollendet hat und nicht erwerbstätig ist, hat Anspruch auf eine minimale Integrationszulage (MIZ) von 100 Franken pro Monat, wenn sie nachweis lich nicht in der Lage ist, eine Eigenleistung zu erbringen. *
-2
+Der Grundbedarf für den Lebensunterhalt nach Haushaltsgrösse beträgt pro
+Monat, unter Vorbehalt von Absatz 3, für *
+a * eine Person
+CHF 977
+b * zwei Personen
+CHF 1 495
+c * drei Personen
+CHF 1 818
+d * vier Personen
+CHF 2 090
+e * fünf Personen
+CHF 2 364
+f * jede weitere Person
++ CHF 200
+3
+Bei jungen Erwachsenen wird der Grundbedarf für den Lebensunterhalt nach
+Lebens- und Wohnform pro Monat wie folgt festgelegt: *
+a
 
-Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16.
-Lebensjahr vollendet hat und nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nichterwerbstätige (IZU) von *
-a*
-
+b
+c
 1)
 
-100 Franken pro Monat, wenn sie sich nachweislich angemessen um ihre
-soziale und berufliche Integration bemüht, im Rahmen einer Ehe oder einer Partnerschaft Betreuungsaufgaben übernimmt oder eine anerkannte
-Ausbildung auf Sekundar- oder Tertiärstufe absolviert,
-
-Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.
+entsprechender Anteil bei einer Hausgemeinschaft mit den Eltern oder in
+einer familienähnlichen Gemeinschaft, wobei sich dieser nach dem
+Grundbedarf für den gesamten Haushalt, geteilt durch die Anzahl der im
+Haushalt lebenden Personen bestimmt,
+Pauschale von 748 Franken bei einer Zweckwohngemeinschaft,
+Pauschale von 782 Franken bei eigenem Haushalt aus wichtigen Gründen,
+http://skos.ch/skos-richtlinien/richtlinien-konsultieren
 
 860.111
+d
+
+e
 
 6
 
-b*
+gemäss Absatz 2 bei eigenem Haushalt, wenn sie
+1
+an einer auf die arbeitsmarktliche Integration ausgerichteten Ausbildung oder Massnahme teilnehmen,
+2
+einer angemessenen Erwerbstätigkeit nachgehen oder
+3
+eigene Kinder betreuen,
+Pauschale von 748 Franken bei eigenem Haushalt, ohne die Voraussetzungen nach den Buchstaben c und d zu erfüllen.
 
-200 Franken pro Monat, wenn sie alleinerziehend ein Kind unter vier
-Jahren, mehrere Kinder oder ein Kind mit einer Behinderung über vier
-Jahre betreut und wegen dieser Betreuungsaufgaben keiner Erwerbstätigkeit nachgehen kann oder neben diesen Betreuungsaufgaben an einer
-Massnahme nach Artikel 72 SHG teilnimmt.
+Art. 8a *
+1
+…*
+
+Integrationszulage für Nichterwerbstätige *
+
+2
+
+Jede bedürftige Person, die nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage von 100 Franken pro Monat, wenn sie sich nachweislich angemessen um ihre soziale und/oder berufliche Integration bemüht. *
+a* …
+b* …
 c* …
 3
 …*
@@ -292,14 +317,15 @@ c* …
 …*
 
 Art. 8b *
-Berücksichtigung von MIZ und IZU *
+Berücksichtigung der Integrationszulage *
 1
 Sind die Voraussetzungen für eine Integrationszulage nach Artikel 8a erfüllt,
-werden die Integrationszulagen bei der Berechnung, ob eine Bedürftigkeit vorliegt, als anrechenbarer Aufwand berücksichtigt. *
+wird die Integrationszulage bei der Berechnung, ob eine Bedürftigkeit vorliegt,
+als anrechenbarer Aufwand berücksichtigt. *
 2
 
-Sind die Voraussetzungen mehrerer Integrationszulagen erfüllt, wird die
-höchste berücksichtigt. *
+…*
+
 3
 
 …*
@@ -313,6 +339,11 @@ zu überprüfen.
 2
 
 Der Sozialdienst verfügt neu, wenn die Beurteilung der Integrationsbemühungen zu einem neuen Ergebnis führt.
+
+7
+
+860.111
+
 Art. 8d *
 
 Einkommensfreibetrag bei Erwerbstätigkeit
@@ -329,11 +360,6 @@ Einkommensfreibetrags Anspruch auf eine Integrationszulage gemäss Artikel
 
 Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit
 vorliegt, als Abzug vom anrechenbaren Einkommen berücksichtigt. *
-
-7
-
-860.111
-
 Art. 8e *
 2 Bemessung
 1
@@ -362,6 +388,11 @@ Höchstgrenze
 Integrationszulagen und Einkommensfreibeträge dürfen pro Haushalt bis zu
 fünf Personen 850 Franken und pro Haushalt mit sechs und mehr Personen
 1000 Franken pro Monat nicht übersteigen.
+
+860.111
+
+8
+
 Art. 8g *
 Zumutbare Arbeit
 1
@@ -371,11 +402,6 @@ Berufs Erwerbsarbeit zu suchen und anzunehmen.
 
 Die Teilnahme an von Gemeinden oder vom Kanton mitfinanzierten Qualifizierungs-, Beschäftigungs- und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus gesundheitlichen Gründen oder wegen
 Betreuungsaufgaben daran verhindert ist.
-
-860.111
-
-8
-
 Art. 8h *
 Obligatorische Krankenpflegeversicherung *
 1
@@ -401,6 +427,15 @@ Situationsbedingte Leistungen
 Aufgrund von besonderen gesundheitlichen, wirtschaftlichen oder familiären
 Umständen können bedürftigen Personen situationsbedingte Leistungen
 gewährt werden.
+
+1)
+
+BSG 842.111.1
+
+9
+
+860.111
+
 2
 
 Die situationsbedingten Leistungen müssen stets in einem angemessenen
@@ -413,15 +448,6 @@ Besteht bezüglich einer situationsbedingten Leistung eine Auswahl gleichermasse
 
 Die GEF erlässt eine Verordnung zur Bemessung von situationsbedingten
 Leistungen.
-
-1)
-
-BSG 842.111.1
-
-9
-
-860.111
-
 Art. 8k *
 2 Private Motorfahrzeuge
 1
@@ -452,6 +478,17 @@ Schweiz aufhalten.
 Die Sozialhilfe umfasst in diesen Fällen einen angemessen reduzierten
 Grundbedarf, die Krankenkassenprämie, die medizinische Grundversorgung
 sowie die Wohnkosten.
+
+1)
+2)
+
+SR 0.142.112.681
+SR 0.632.31
+
+860.111
+
+10
+
 3
 
 Nicht von der Einschränkung betroffen sind Personen mit einer Kurzaufenthaltsbewilligung für ein befristetes, unterjähriges Arbeitsverhältnis, die unter
@@ -463,16 +500,6 @@ vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation
 Für Personen gemäss Absatz 1, für die eine Rückreise in den Wohnsitz- bzw.
 Aufenthaltsstaat oder in den Heimatstaat möglich und zumutbar ist, beschränkt
 sich die Sozialhilfe auf einen angemessen reduzierten Grundbedarf, medizinische Notfallbehandlung sowie die Rückreisekosten.
-1)
-2)
-
-SR 0.142.112.681
-SR 0.632.31
-
-860.111
-
-10
-
 Art. 8m * Angebote für Jugendliche und junge Erwachsene
 1
 Die Sozialdienste gewährleisten, dass Jugendliche und junge Erwachsene
@@ -501,11 +528,15 @@ Art. 10a * Gesetzliche Grundpfandrechte
 Keine Verpflichtung gemäss Artikel 34 Absatz 4 SHG zur Eintragung eines gesetzlichen Grundpfandrechts besteht, wenn
 a
 b
-c
 
 zum Zeitpunkt des Eintritts der Bedürftigkeit bereits feststeht, wann sie
 wegfällt, und sie weniger als sechs Monate dauert,
 der Verkauf des Grundstücks bereits feststeht oder
+
+11
+c
+
+860.111
 der amtliche Wert des Grundstücks weniger als 50'000 Franken beträgt.
 
 Art. 11 *
@@ -513,11 +544,6 @@ Personen des Asylbereichs *
 1
 Falls die Trägerschaft eines Sozialdienstes den Vollzug der Sozialhilfe für vorläufig Aufgenommene, die sich länger als seit sieben Jahren in der Schweiz
 aufhalten, an eine andere öffentliche oder private Trägerschaft überträgt, kommen die Artikel 34 ff. über den Einbezug von Besoldungs- und Weiterbildungsaufwendungen zum Lastenausgleich zur Anwendung.
-
-11
-
-860.111
-
 Art. 11a *
 
 Rückerstattung
@@ -557,16 +583,15 @@ die Integration gefährdet,
 aufgrund der gesamten Umstände unbillig erscheint oder
 unter Berücksichtigung der finanziellen und persönlichen Situation unverhältnismässig erscheint.
 
+860.111
+
+12
+
 2.2 Zuständigkeit
 Art. 11d * Wohnsitz
 1
 Die Gemeinde, in der die bedürftige Person ihre Ausweisschriften hinterlegt
 hat, gilt als Wohnsitzgemeinde, wenn nicht nachgewiesen ist, dass der Wohnsitz sich nicht dort befindet.
-
-860.111
-
-12
-
 Art. 12
 Aufenthaltsgemeinde
 1
@@ -600,16 +625,6 @@ so rasch als möglich zu erstatten.
 3
 
 Für die Unterstützungsanzeigen sind die vom SOA vorgeschriebenen Formulare zu verwenden.
-Art. 15
-3 Abrechnungen
-1
-Hat eine Gemeinde im Laufe eines Kalendervierteljahres Unterstützungen
-ausgerichtet, die ganz oder teilweise von anderen Kantonen zu vergüten sind,
-hat sie darüber dem SOA binnen 30 Tagen nach Ablauf des Vierteljahres eine
-Abrechnung zuzustellen.
-2
-
-Für die Abrechnungen sind die vom SOA vorgeschriebenen Formulare zu verwenden.
 
 1)
 2)
@@ -623,17 +638,27 @@ SR 851.1
 
 860.111
 
+Art. 15
+3 Abrechnungen
+1
+Hat eine Gemeinde im Laufe eines Kalendervierteljahres Unterstützungen
+ausgerichtet, die ganz oder teilweise von anderen Kantonen zu vergüten sind,
+hat sie darüber dem SOA binnen 30 Tagen nach Ablauf des Vierteljahres eine
+Abrechnung zuzustellen.
+2
+
+Für die Abrechnungen sind die vom SOA vorgeschriebenen Formulare zu verwenden.
 Art. 16
 
 Burgerliche Sozialhilfe
 1 Zuständigkeit
 1
-Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG1) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
+Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG2) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
 Art. 17
 2 Kostenersatz
 1
 Das forderungsberechtigte Gemeinwesen macht den Kostenersatz gemäss
-Artikel 47 Absatz 2 SHG2) bei der zuständigen Burgergemeinde oder burgerlichen Korporation geltend.
+Artikel 47 Absatz 2 SHG3) bei der zuständigen Burgergemeinde oder burgerlichen Korporation geltend.
 2
 
 Die betroffenen Gemeinwesen sind gegenseitig zur Auskunft verpflichtet, soweit dies zur Geltendmachung und Festsetzung des Kostenersatzes erforderlich ist.
@@ -655,7 +680,16 @@ Art. 19
 Das SOA kann einer Burgergemeinde oder einer burgerlichen Korporation,
 die ihre Pflichten vernachlässigt oder den gesetzlichen Anforderungen nicht genügt, das Recht zur Ausübung der burgerlichen Sozialhilfe nach vorgängiger
 Mahnung entziehen.
+2)
+3)
+
+BSG 860.1
+BSG 860.1
+
+860.111
 2
+
+14
 
 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
 
@@ -669,16 +703,6 @@ Das SOA setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsper
 
 Die Bemessungsperiode umfasst jeweils das dritte bis und mit dem sechsten
 Jahr vor Beginn der Beitragsperiode. *
-1)
-2)
-
-BSG 860.1
-BSG 860.1
-
-860.111
-
-14
-
 Art. 21
 2 Höhe der Beiträge *
 1
@@ -713,10 +737,6 @@ Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Für zu viel in Rechnun
 
 Die Berechnung und der Zinssatz für die Verzugs- und Vergütungszinse richten sich nach der Verordnung vom 18. Oktober 2000 über den Bezug und die
 Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit (Bezugsverordnung, BEZV1)). *
-4
-
-Das SOA kann Burgergemeinden und burgerliche Korporationen bei Vorliegen einer grossen Härte für jeweils ein Jahr von der Beitragspflicht befreien. *
-
 1)
 
 BSG 661.733
@@ -724,6 +744,10 @@ BSG 661.733
 15
 
 860.111
+
+4
+
+Das SOA kann Burgergemeinden und burgerliche Korporationen bei Vorliegen einer grossen Härte für jeweils ein Jahr von der Beitragspflicht befreien. *
 
 2.3 Sozialinspektion *
 Art. 23a * Anforderungsprofil
@@ -768,15 +792,15 @@ Art. 23c * Ermächtigung zur Beweisaufnahme
 1
 Die Sozialinspektorinnen und Sozialinspektoren müssen zur Aufnahme von
 Beweismitteln ermächtigt sein.
-2
-
-Sozialinspektorinnen und Sozialinspektoren, die mittels Einzelauftrag für eine
-Sozialinspektion beauftragt werden, sind zur Aufnahme von Beweismitteln berechtigt.
 
 860.111
 
 16
 
+2
+
+Sozialinspektorinnen und Sozialinspektoren, die mittels Einzelauftrag für eine
+Sozialinspektion beauftragt werden, sind zur Aufnahme von Beweismitteln berechtigt.
 Art. 23d * Berichterstattung
 1
 Die Sozialdienste erstatten dem SOA Ende September jeden Jahres Bericht
@@ -1768,6 +1792,12 @@ Art. T4-1 *
 1
 Abweichend von Artikel 31i hat der Leistungserbringer eine Ausgleichszahlung an den Kanton zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung im Jahr 2014 mehr als 25 Prozent unter der Aus- und Weiterbildungsleistung nach Artikel 31f Absatz 1 liegt.
 
+T5 Übergangsbestimmung der Änderung vom 27.04.2016 *
+Art. T5-1 *
+1
+Die Sozialdienste setzen die Leistungen aufgrund der neuen Vorschriften bis
+spätestens 30. Juni 2016 neu fest.
+
 Bern, 24. Oktober 2001
 
 Im Namen des Regierungsrates
@@ -1914,8 +1944,8 @@ Art. 21 Abs. 1
 Änderung
 Erstfassung
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2638,8 +2668,8 @@ geändert
 Titel geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -3424,19 +3454,114 @@ BAG-Fundstelle
 43
 Beschluss
 25.01.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
 
 860.111
 Inkrafttreten
 01.01.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 
 Element
 Art. 34a Abs. 3
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
+Art. 8 Abs. 2, e
+Art. 8 Abs. 2, f
+Art. 8 Abs. 3
+Art. 8a
+Art. 8a Abs. 1
+Art. 8a Abs. 2
+Art. 8a Abs. 2, a
+Art. 8a Abs. 2, b
+Art. 8b
+Art. 8b Abs. 1
+Art. 8b Abs. 2
+Titel T5
+Art. T5-1
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 16-009
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
 
 860.111
 
@@ -3594,8 +3719,8 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -3665,15 +3790,29 @@ BAG-Fundstelle
 
 45
 Element
+Art. 8 Abs. 1
 Art. 8 Abs. 2
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
+Art. 8 Abs. 2, e
+Art. 8 Abs. 2, f
+Art. 8 Abs. 3
+Art. 8a
 Art. 8a
 Art. 8a Abs. 1
 Art. 8a Abs. 1
+Art. 8a Abs. 1
+Art. 8a Abs. 2
 Art. 8a Abs. 2
 Art. 8a Abs. 2
 Art. 8a Abs. 2
 Art. 8a Abs. 2, a
 Art. 8a Abs. 2, a
+Art. 8a Abs. 2, a
+Art. 8a Abs. 2, b
 Art. 8a Abs. 2, b
 Art. 8a Abs. 2, b
 Art. 8a Abs. 2, b
@@ -3684,7 +3823,10 @@ Art. 8a Abs. 4
 Art. 8a Abs. 4
 Art. 8b
 Art. 8b
+Art. 8b
 Art. 8b Abs. 1
+Art. 8b Abs. 1
+Art. 8b Abs. 2
 Art. 8b Abs. 2
 Art. 8b Abs. 3
 Art. 8c
@@ -3693,6 +3835,198 @@ Art. 8d Abs. 1
 Art. 8d Abs. 2
 Art. 8d Abs. 2
 Art. 8d Abs. 3
+
+860.111
+Beschluss
+27.04.2016
+29.10.2014
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+27.04.2016
+21.09.2005
+27.04.2016
+17.01.2007
+27.10.2010
+27.04.2016
+17.01.2007
+27.10.2010
+04.12.2013
+27.04.2016
+27.10.2010
+04.12.2013
+27.04.2016
+27.10.2010
+04.12.2013
+29.10.2014
+27.04.2016
+04.12.2013
+27.10.2010
+04.12.2013
+27.10.2010
+04.12.2013
+21.09.2005
+27.10.2010
+27.04.2016
+27.10.2010
+27.04.2016
+27.10.2010
+27.04.2016
+27.10.2010
+21.09.2005
+21.09.2005
+17.01.2007
+27.10.2010
+04.12.2013
+17.01.2007
+
+Inkrafttreten
+01.05.2016
+01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2006
+01.05.2016
+01.04.2007
+01.01.2011
+01.05.2016
+01.04.2007
+01.01.2011
+01.01.2014
+01.05.2016
+01.01.2011
+01.01.2014
+01.05.2016
+01.01.2011
+01.01.2015
+01.01.2015
+01.05.2016
+01.01.2014
+01.01.2011
+01.01.2014
+01.01.2011
+01.01.2014
+01.01.2006
+01.01.2011
+01.05.2016
+01.01.2011
+01.05.2016
+01.01.2011
+01.05.2016
+01.01.2011
+01.01.2006
+01.01.2006
+01.04.2007
+01.01.2011
+01.01.2014
+01.04.2007
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+16-036
+14-107
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+16-036
+05-110
+16-036
+07-26
+10-100
+16-036
+07-26
+10-100
+14-10
+16-036
+10-100
+14-10
+16-036
+10-100
+14-10
+14-107
+16-036
+14-10
+10-100
+14-10
+10-100
+14-10
+05-110
+10-100
+16-036
+10-100
+16-036
+10-100
+16-036
+10-100
+05-110
+05-110
+07-26
+10-100
+14-10
+07-26
+
+860.111
+Element
 Art. 8e
 Art. 8e Abs. 2
 Art. 8e Abs. 2, a
@@ -3710,198 +4044,6 @@ Art. 8h Abs. 2
 Art. 8h Abs. 3
 Art. 8i
 Art. 8k
-
-860.111
-Beschluss
-29.10.2014
-21.09.2005
-17.01.2007
-27.10.2010
-17.01.2007
-27.10.2010
-04.12.2013
-27.10.2010
-04.12.2013
-27.10.2010
-04.12.2013
-29.10.2014
-04.12.2013
-27.10.2010
-04.12.2013
-27.10.2010
-04.12.2013
-21.09.2005
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-21.09.2005
-21.09.2005
-17.01.2007
-27.10.2010
-04.12.2013
-17.01.2007
-21.09.2005
-27.10.2010
-27.10.2010
-27.10.2010
-21.09.2005
-21.09.2005
-17.10.2007
-04.12.2013
-02.11.2011
-02.11.2011
-04.12.2013
-02.11.2011
-04.12.2013
-02.11.2011
-02.11.2011
-23.10.2013
-23.10.2013
-
-Inkrafttreten
-01.01.2015
-01.01.2006
-01.04.2007
-01.01.2011
-01.04.2007
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2006
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2006
-01.01.2006
-01.04.2007
-01.01.2011
-01.01.2014
-01.04.2007
-01.01.2006
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2006
-01.01.2006
-01.01.2008
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-14-107
-05-110
-07-26
-10-100
-07-26
-10-100
-14-10
-10-100
-14-10
-10-100
-14-10
-14-107
-14-10
-10-100
-14-10
-10-100
-14-10
-05-110
-10-100
-10-100
-10-100
-10-100
-05-110
-05-110
-07-26
-10-100
-14-10
-07-26
-05-110
-10-100
-10-100
-10-100
-05-110
-05-110
-07-106
-14-10
-11-132
-11-132
-14-10
-11-132
-14-10
-11-132
-11-132
-13-92
-13-92
-
-860.111
-Element
 Art. 8l
 Art. 8m
 Art. 10a
@@ -3930,26 +4072,26 @@ Art. 23 Abs. 2
 Art. 23 Abs. 3
 Art. 23 Abs. 4
 Titel 2.3
-Art. 23a
-Art. 23b
-Art. 23c
-Art. 23d
-Art. 25a
-Art. 25a Abs. 1, c
-Art. 25a Abs. 1, c
-Art. 25a Abs. 1, c
-Art. 25a Abs. 1, c
-Art. 25a Abs. 1, d
-Art. 25a Abs. 1, d
-Art. 25a Abs. 1, d
-Art. 25a Abs. 1, d
-Art. 25a Abs. 1, e
-Art. 25a Abs. 1, e
-Art. 25a Abs. 1, e
-Art. 25a Abs. 1, e
 
 46
 Beschluss
+21.09.2005
+27.10.2010
+27.10.2010
+27.10.2010
+21.09.2005
+21.09.2005
+17.10.2007
+04.12.2013
+02.11.2011
+02.11.2011
+04.12.2013
+02.11.2011
+04.12.2013
+02.11.2011
+02.11.2011
+23.10.2013
+23.10.2013
 23.10.2013
 23.10.2013
 02.11.2011
@@ -3978,25 +4120,25 @@ Beschluss
 21.09.2005
 21.09.2005
 02.11.2011
-02.11.2011
-02.11.2011
-02.11.2011
-02.11.2011
-02.11.2011
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
 
 Inkrafttreten
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2008
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2012
@@ -4025,40 +4167,40 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
 
 Änderung
 eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
 geändert
 eingefügt
-Titel geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 Titel geändert
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -4072,25 +4214,25 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+05-110
+10-100
+10-100
+10-100
+05-110
+05-110
+07-106
+14-10
+11-132
+11-132
+14-10
+11-132
+14-10
+11-132
+11-132
+13-92
+13-92
 13-92
 13-92
 11-132
@@ -4119,11 +4261,231 @@ BAG-Fundstelle
 05-110
 05-110
 11-132
+
+47
+Element
+Art. 23a
+Art. 23b
+Art. 23c
+Art. 23d
+Art. 25a
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, e
+Art. 25a Abs. 1, e
+Art. 25a Abs. 1, e
+Art. 25a Abs. 1, e
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, i
+Art. 25a Abs. 1, i
+Art. 25a Abs. 1, i
+Art. 25a Abs. 1, i
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+
+860.111
+Beschluss
+02.11.2011
+02.11.2011
+02.11.2011
+02.11.2011
+02.11.2011
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 11-132
 11-132
 11-132
 11-132
 11-132
+13-44
+14-10
+14-85
+15-79
+13-44
+14-10
+14-85
+15-79
+13-44
+14-10
+14-85
+15-79
+13-44
+14-10
+14-85
+15-79
+13-44
+14-10
+14-85
+15-79
+13-44
+14-10
+14-85
+15-79
+13-44
+14-10
+14-85
+15-79
 13-44
 14-10
 14-85
@@ -4137,36 +4499,8 @@ BAG-Fundstelle
 14-85
 15-79
 
-47
+860.111
 Element
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, h
-Art. 25a Abs. 1, h
-Art. 25a Abs. 1, h
-Art. 25a Abs. 1, h
-Art. 25a Abs. 1, i
-Art. 25a Abs. 1, i
-Art. 25a Abs. 1, i
-Art. 25a Abs. 1, i
-Art. 25a Abs. 1, k
-Art. 25a Abs. 1, k
-Art. 25a Abs. 1, k
-Art. 25a Abs. 1, k
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
 Art. 25b
 Art. 25c
 Art. 25d
@@ -4184,198 +4518,6 @@ Art. 31e Abs. 1
 Art. 31f
 Art. 31g
 Art. 31h
-
-860.111
-Beschluss
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-02.11.2011
-02.11.2011
-02.11.2011
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-29.10.2014
-23.10.2013
-23.10.2013
-23.10.2013
-
-Inkrafttreten
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2012
-01.04.2012
-01.04.2012
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2014
-01.01.2014
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-13-44
-14-10
-14-85
-15-79
-13-44
-14-10
-14-85
-15-79
-13-44
-14-10
-14-85
-15-79
-13-44
-14-10
-14-85
-15-79
-13-44
-14-10
-14-85
-15-79
-13-44
-14-10
-14-85
-15-79
-13-44
-14-10
-14-85
-15-79
-11-132
-11-132 | 12-9
-11-132 | 12-9
-05-110
-05-110
-05-110
-05-110
-13-91
-13-91
-13-91
-13-91
-13-91
-13-91
-14-107
-13-91
-13-91
-13-91
-
-860.111
-Element
 Art. 31i
 Art. 31i Abs. 4
 Art. 32 Abs. 3
@@ -4404,26 +4546,26 @@ Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 34 Abs. 2
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, a
-Art. 34 Abs. 2, b
-Art. 34 Abs. 2, b
-Art. 34 Abs. 2, b
-Art. 34 Abs. 2, b
-Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 3
 
 48
 Beschluss
+02.11.2011
+02.11.2011
+02.11.2011
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+29.10.2014
+23.10.2013
+23.10.2013
+23.10.2013
 23.10.2013
 29.10.2014
 23.10.2013
@@ -4452,25 +4594,25 @@ Beschluss
 04.03.2009
 18.01.2010
 27.04.2010
-01.03.2011
-02.11.2011
-27.03.2012
-02.04.2013
-04.12.2013
-02.04.2013
-06.03.2014
-04.05.2015
-25.01.2016
-02.04.2013
-06.03.2014
-04.05.2015
-25.01.2016
-21.09.2005
-02.11.2011
-02.04.2013
-04.12.2013
 
 Inkrafttreten
+01.01.2012
+01.04.2012
+01.04.2012
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2015
 01.01.2014
@@ -4499,25 +4641,25 @@ Inkrafttreten
 01.01.2009
 01.01.2010
 01.01.2010
-01.01.2011
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2015
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2015
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -4546,25 +4688,25 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+11-132
+11-132 | 12-9
+11-132 | 12-9
+05-110
+05-110
+05-110
+05-110
+13-91
+13-91
+13-91
+13-91
+13-91
+13-91
+14-107
+13-91
+13-91
+13-91
 13-91
 14-107
 13-92
@@ -4593,26 +4735,26 @@ BAG-Fundstelle
 09-31
 10-18
 10-37
-11-26
-11-132
-12-31
-13-35
-14-10
-13-35
-14-34
-15-40
-16-009
-13-35
-14-34
-15-40
-16-009
-05-110
-11-132
-13-35
-14-10
 
 49
 Element
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
+Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
@@ -4641,26 +4783,26 @@ Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1
-Art. 38 Abs. 2
-Art. 38 Abs. 2
-Art. 38 Abs. 2
-Art. 38 Abs. 3
-Art. 38 Abs. 3
-Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 38 Abs. 4
-Art. 38 Abs. 4
-Art. 38 Abs. 5
-Art. 38 Abs. 5
-Art. 38a
-Art. 38a Abs. 1
-Art. 38a Abs. 1, a
-Art. 38a Abs. 1, b
-Art. 38a Abs. 1, c
-Art. 38a Abs. 1, c
 
 860.111
 Beschluss
+01.03.2011
+02.11.2011
+27.03.2012
+02.04.2013
+04.12.2013
+02.04.2013
+06.03.2014
+04.05.2015
+25.01.2016
+02.04.2013
+06.03.2014
+04.05.2015
+25.01.2016
+21.09.2005
+02.11.2011
+02.04.2013
+04.12.2013
 06.03.2014
 04.05.2015
 25.01.2016
@@ -4689,25 +4831,25 @@ Beschluss
 02.11.2011
 19.09.2012
 04.12.2013
-20.10.2004
-02.11.2011
-04.12.2013
-20.10.2004
-19.09.2012
-04.12.2013
-20.10.2004
-02.11.2011
-04.12.2013
-04.03.2009
-02.11.2011
-02.11.2011
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-21.10.2015
 
 Inkrafttreten
+01.01.2011
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2015
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2006
+01.01.2013
+01.01.2013
+01.01.2015
 01.01.2014
 01.01.2015
 01.01.2016
@@ -4736,23 +4878,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
-01.01.2005
-01.01.2013
-01.01.2014
-01.01.2005
-01.01.2013
-01.01.2015
-01.01.2005
-01.01.2013
-01.01.2015
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
 
 Änderung
 geändert
@@ -4760,6 +4885,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -4782,26 +4924,26 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
+11-26
+11-132
+12-31
+13-35
+14-10
+13-35
+14-34
+15-40
+16-009
+13-35
+14-34
+15-40
+16-009
+05-110
+11-132
+13-35
+14-10
 14-34
 15-40
 16-009
@@ -4830,26 +4972,26 @@ BAG-Fundstelle
 11-132
 12-78
 14-10
-04-82
-11-132
-14-10
-04-82
-12-78
-14-10
-04-82
-11-132
-14-10
-09-31
-11-132
-11-132
-14-10
-14-10
-14-10
-14-10
-15-83
 
 860.111
 Element
+Art. 38 Abs. 2
+Art. 38 Abs. 2
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 3
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 4
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 5
+Art. 38a
+Art. 38a Abs. 1
+Art. 38a Abs. 1, a
+Art. 38a Abs. 1, b
+Art. 38a Abs. 1, c
+Art. 38a Abs. 1, c
 Art. 38a Abs. 1, d
 Art. 38a Abs. 2
 Art. 38a Abs. 3
@@ -4878,26 +5020,26 @@ Art. 42 Abs. 2
 Art. 42 Abs. 2
 Art. 42 Abs. 3
 Art. 42 Abs. 4
-Art. 45 Abs. 3
-Art. 45 Abs. 4
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-Titel T4
-Art. T4-1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 3
-Anhang 4
-Anhang 5
 
 50
 Beschluss
+20.10.2004
+02.11.2011
+04.12.2013
+20.10.2004
+19.09.2012
+04.12.2013
+20.10.2004
+02.11.2011
+04.12.2013
+04.03.2009
+02.11.2011
+02.11.2011
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+21.10.2015
 21.10.2015
 19.09.2012
 04.12.2013
@@ -4926,25 +5068,25 @@ Beschluss
 27.10.2010
 20.10.2004
 20.10.2004
-20.10.2004
-20.10.2004
-21.09.2005
-21.09.2005
-04.06.2008
-04.06.2008
-02.11.2011
-02.11.2011
-23.10.2013
-23.10.2013
-02.11.2011
-02.11.2011
-23.10.2013
-16.09.2015
-23.10.2013
-23.10.2013
-23.10.2013
 
 Inkrafttreten
+01.01.2005
+01.01.2013
+01.01.2014
+01.01.2005
+01.01.2013
+01.01.2015
+01.01.2005
+01.01.2013
+01.01.2015
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
 01.01.2016
 01.01.2013
 01.01.2015
@@ -4973,25 +5115,25 @@ Inkrafttreten
 01.01.2011
 01.01.2005
 01.01.2005
-01.01.2005
-01.01.2005
-01.01.2006
-01.01.2006
-01.07.2008
-01.07.2008
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2014
-01.12.2015
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -5018,27 +5160,27 @@ Titel geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
-Inhalt geändert
-eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+04-82
+11-132
+14-10
+04-82
+12-78
+14-10
+04-82
+11-132
+14-10
+09-31
+11-132
+11-132
+14-10
+14-10
+14-10
+14-10
+15-83
 15-83
 12-78
 14-10
@@ -5067,6 +5209,98 @@ BAG-Fundstelle
 10-100
 04-82
 04-82
+
+51
+Element
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
+Titel T5
+Art. T5-1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 6
+
+860.111
+Beschluss
+20.10.2004
+20.10.2004
+21.09.2005
+21.09.2005
+04.06.2008
+04.06.2008
+02.11.2011
+02.11.2011
+23.10.2013
+23.10.2013
+27.04.2016
+27.04.2016
+02.11.2011
+02.11.2011
+23.10.2013
+16.09.2015
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2006
+01.01.2006
+01.07.2008
+01.07.2008
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2014
+01.05.2016
+01.05.2016
+01.01.2012
+01.01.2012
+01.01.2014
+01.12.2015
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
 04-82
 04-82
 05-110
@@ -5077,6 +5311,8 @@ BAG-Fundstelle
 11-132
 13-91
 13-91
+16-036
+16-036
 11-132
 11-132
 13-91
@@ -5084,22 +5320,6 @@ BAG-Fundstelle
 13-91
 13-92
 13-91
-
-51
-Element
-Anhang 6
-
-860.111
-Beschluss
-23.10.2013
-
-Inkrafttreten
-01.01.2014
-
-Änderung
-Inhalt geändert
-
-BAG-Fundstelle
 13-92
 
 1
