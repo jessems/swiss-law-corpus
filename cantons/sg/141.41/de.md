@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/79355/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/79357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2016)
+vom 4. Januar 2011 (Stand 1. Mai 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -159,6 +159,7 @@ Anhang 2
 Anhang 2
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 5
 Anhang 7
@@ -174,6 +175,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -183,6 +185,7 @@ nGS-Fundstelle
 2016-001
 2013-001
 2016-025
+2016-056
 2015-020
 2015-019
 2013-016
@@ -195,6 +198,7 @@ Erlassdatum
 08.12.2015
 11.06.2013
 15.12.2015
+19.04.2016
 03.02.2015
 27.01.2015
 08.10.2013
@@ -207,6 +211,7 @@ Vollzugsbeginn
 01.01.2016
 01.07.2013
 01.01.2016
+01.05.2016
 01.01.2015
 01.01.2015
 01.11.2013
@@ -222,6 +227,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -234,6 +240,7 @@ nGS-Fundstelle
 2015-020
 2016-001
 2016-025
+2016-056
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -247,6 +254,7 @@ Erlassdatum
 03.02.2015
 08.12.2015
 15.12.2015
+19.04.2016
 
 4
 
@@ -261,6 +269,7 @@ Vollzugsbeginn
 01.01.2015
 01.01.2016
 01.01.2016
+01.05.2016
 
 Bestimmung
 Erlass
@@ -272,6 +281,7 @@ Anhang 2
 Anhang 5
 Anhang 4
 Anhang 2
+Anhang 3
 Anhang 3
 
 141.41
@@ -2705,7 +2715,9 @@ DI.B.03.02 13 Amt für
 Soziales
 
 Erteilung und
-Verweigerung der
+Verweigerung
+der Eignungs­
+bescheinigung und
 Bewilligung zur
 Aufnahme von
 Adoptivkindern
@@ -2720,15 +2732,15 @@ eidgenössischen
 Verordnung über
 die Aufnahme von
 Pflegekindern;
-Art. 7 der kantonalen Verordnung
-über die Aufnahme
-von Pflege- und
-Tagespflegekindern
+Art. 4 und 7 der
+kantonalen Verordnung über die
+Aufnahme von
+Pflege- und Tagespflegekindern
 
-Leiterin oder Leiter
-der Abteilung
-Familie und
-Sozialhilfe
+Bereichsleiterin
+oder Bereichsleiter
+Adoptiv- und
+Pflegefamilien
 
 DI.B.03.03
 
@@ -2799,8 +2811,7 @@ Leiterin oder
 Leiter der
 Abteilung Alter
 
-13	Geändert durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflegekindern vom
-4. Dezember 2012, nGS 48–46 (sGS 912.3).
+13	Geändert durch VI. Nachtrag vom 19. April 2016, nGS 2016-056.
 14	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 15 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
