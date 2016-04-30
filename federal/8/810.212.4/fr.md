@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordonnance du 16 mars 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance sur l'attribution d'organes)"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20150601-fr-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20160501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur l’attribution d’organes destinés à une transplantation
 (Ordonnance sur l’attribution d’organes)
-du 16 mars 2007 (Etat le 1er juin 2015)
+du 16 mars 2007 (Etat le 1er mai 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 16, al. 2, 18, al. 3, 19, al. 4, 21, al. 1 et 4, 22, al. 1, et 50, al. 2, de la loi
@@ -122,11 +122,13 @@ pas inscrits sur la liste d’attente. Une double inscription dans le cadre d’
 
 Art. 4
 
-Conditions supplémentaires applicables aux personnes
-non domiciliées en Suisse
+Conditions supplémentaires applicables aux personnes non
+domiciliées en Suisse
 
-Les personnes non domiciliées en Suisse sont inscrites sur la liste d’attente si elles
-remplissent les conditions fixées à l’art. 3 et si: 3
+Les personnes non domiciliées en Suisse qui n’appartiennent pas à un des groupes
+visés à l’art. 17, al. 2, let. b et c, de la loi du 8 octobre 2004 sur la transplantation
+sont inscrites sur la liste d’attente si elles remplissent les conditions fixées à l’art. 3
+et si:3
 a.
 
 elles doivent subir une transplantation qui relève d’une urgence médicale
@@ -157,8 +159,8 @@ conditions visées aux art. 3 et 4.
 
 Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
 (RO 2008 4467).
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4467).
+Nouvelle teneur selon le ch. I 2 de l’O du 23 mars 2016 sur l’exécution de la législation
+relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
 RS 832.102
 
 O sur l’attribution d’organes
@@ -775,12 +777,17 @@ receveur en Suisse.
 
 transplantation, les accords visés à l’al. 1 peuvent être conclus pour tous les organes
 qui, en Suisse, ne trouvent pas de receveur correspondant à un degré de priorité
-identique ou supérieur à celui du receveur étranger.
+identique ou supérieur à celui du receveur étranger.10
 3 L’Office fédéral de la santé publique approuve ces accords s’il a la garantie que
 
 l’échange d’organes est conforme aux dispositions de l’art. 36.
 
 10
+
+10
+
+Nouvelle teneur selon le ch. I 2 de l’O du 23 mars 2016 sur l’exécution de la législation
+relative à la transplantation, en vigueur depuis le 1er mai 2016 (RO 2016 1171).
 
 O sur l’attribution d’organes
 
@@ -805,7 +812,7 @@ Art. 39
 Protection des données
 
 Le traitement des données personnelles et la sécurité des données sont régis par les
-art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation10.
+art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation11.
 
 Chapitre 6
 
@@ -814,7 +821,7 @@ Entrée en vigueur
 Art. 40
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-10
+11
 
 RS 810.211
 
