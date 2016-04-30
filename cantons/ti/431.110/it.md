@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2015-07-03"
-source: "https://www.lexfind.ch/tolv/130657/it"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/130664/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -25,8 +25,9 @@ Art. 1
 competente per l’applicazione della legge sugli aiuti allo studio del 23 febbraio 2015 (di seguito
 legge) e delle norme esecutive ad essa relative.
 2Le decisioni in materia di concessione, revoca, trasformazione e restituzione di aiuti allo studio,
-abbandono di crediti, accertamento e modalità di rimborso sono di competenza dell’Ufficio delle
-borse di studio e dei sussidi (di seguito ufficio).
+abbandono di crediti, accertamento e modalità di rimborso sono di competenza dell’Ufficio degli
+1
+aiuti allo studio (di seguito ufficio).
 Domicilio determinante
 1Fa stato quale domicilio determinante per la concessione di aiuti allo studio:
 Art. 2
@@ -63,6 +64,9 @@ Costi di formazione
 Art. 4
 I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
 fattori:
+1
+
+Denominazione modificata come da RG del 23 febbraio 2016; in vigore dal 1.5.2016.
 
 a)
 
@@ -139,8 +143,9 @@ dispongono di alcuna tassazione relativa al periodo fiscale determinante.
 che saranno alla base della decisione definitiva.
 
 Indipendenza economica dai genitori
-1
-Art. 7a Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
+2
+Art. 7a
+Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
 netti mensili per 12 mensilità).
 Reddito ipotetico
 Art. 8
@@ -195,7 +200,7 @@ Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive
 
 Capitolo quinto
 Procedura
-1
+2
 
 Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
 
