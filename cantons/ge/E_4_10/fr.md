@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2016-04-09"
-source: "https://www.lexfind.ch/tolv/170225/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/170226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ des mesures.
 5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services, à l’exception de celles prévues à
 l’alinéa 1, lettre d.
 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
-Art. 5A (9) Devoir d’information
+Art. 5A (10) Devoir d’information
 Coopération
 
 1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité et de l’économie et la direction de l’établissement d’exécution de la
@@ -280,7 +280,7 @@ i) les autres spécialistes dans un domaine déterminé auxquels la loi ou une d
 Chapitre V Mesures de contrainte
 Art. 26 Compétences de la police
 1 Tout fonctionnaire de police est compétent pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP).
-2 Toutefois, seuls le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour :
+2 Toutefois, seul le commandant de la police cantonale et les commissaires de police sont compétents pour : (9)
 a) ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un
 crime ou un délit (art. 217, al. 2, CPP);
 b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
@@ -681,6 +681,7 @@ Entrée en vigueur
 26.04.2013
 03.06.2013
 15.05.2014
+09.09.2014
 04.02.2016
 
 03.09.2012
@@ -690,6 +691,7 @@ Entrée en vigueur
 01.10.2013
 03.06.2013
 15.05.2014
+01.05.2016
 09.04.2016
 
 Modifications :
@@ -703,4 +705,5 @@ a. : 3/ze, 11/5
 6. n.t. : 25/a
 7. n.t. : rectification selon 7C/1, B 2 05 (49/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
-9. n. : 5A
+9. n.t. : 26/2 phr. 1
+10. n. : 5A
