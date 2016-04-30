@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.11"
 title: "Reglement über die amtliche Vermessung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22398/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/22399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5107"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 22 mars 2005
 
 sur la mensuration officielle (RMO)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 7 novembre 2003 sur la mensuration officielle (LMO) ;
 Sur la proposition de la Direction des finances,
@@ -29,11 +30,8 @@ officielle.
 SECTION 2
 Organes cantonaux
 Art. 2
-
 Service du cadastre et de la géomatique (art. 5 LMO)
-
 1 Le service spécialisé en matière de mensuration officielle est le Service du
-
 cadastre et de la géomatique (ci-après : le Service).
 2 Le Service peut, dans le cadre de ses pouvoirs de contrôle, exiger des
 géomètres la production de tous les documents techniques liés à la
@@ -46,11 +44,14 @@ vue de garantir la continuité de l’exploitation des données.
 
 Mensuration officielle – R
 
+Art. 3
+
 214.6.11
 
-Art. 3
 Commissions (art. 6 et 8 LMO)
+
 1 La Commission de recours en matière de nouvelle mensuration parcellaire
+
 et les Commissions de nomenclature ont leur siège à Fribourg, auprès du
 Service.
 2 Les membres et les secrétaires de la Commission de recours en matière de
@@ -59,14 +60,11 @@ indemnisés conformément à l’ordonnance concernant la rémunération des
 membres des commissions de l’Etat.
 3…
 4 Le paiement des indemnités dues est ordonnancé par le Service.
-
 SECTION 3
 Dispositions communes à la nouvelle mensuration et à la conservation
 1. Points fixes de mensuration
 Art. 4
-
 Mention de points fixes (art. 18 LMO)
-
 La mention prévue à l’article 18 LMO a le texte suivant : « Point(s) fixe(s)
 de mensuration ».
 2. Signes de démarcation
@@ -80,7 +78,6 @@ standardisés (bornes, chevilles, croix).
 démarcation dans les cas suivants :
 a) lorsqu’il s’agit de limites naturelles, notamment de cours d’eau ou de
 lacs ;
-
 b) lorsqu’il s’agit de limites qui suivent un ouvrage ;
 c) lorsqu’il s’agit de limites qui sont identiques aux bordures de routes et
 de chemins avec bordures spéciales ou qui se trouvent dans les régions
@@ -135,7 +132,6 @@ fédérale des mensurations, en vertu de l’article 7 de l'ordonnance fédéral
 du 18 novembre 1992 sur la mensuration officielle (OMO), sont
 applicables.
 3 Les prescriptions techniques du Service précisent :
-
 a) la manière dont sont représentés les servitudes visées par l’article 19 al.
 1 let. d LMO et les sentiers publics ;
 
@@ -181,11 +177,8 @@ incombe au Service. Les données sont produites automatiquement à partir
 de la couche de la couverture du sol. Chaque Registre foncier a libre accès
 à ces données au moyen d’une interface pour toute son activité.
 Art. 11
-
 b) Contenu des registres (art. 24 LMO)
-
 1 Le registre des biens-fonds comprend, pour chaque bien-fonds ou droit
-
 distinct et permanent immatriculé, l’état descriptif avec les éléments que
 contient l’article 65 de l'ordonnance technique du 10 juin 1994 sur la
 mensuration officielle (OTEMO) ainsi que les superficies des catégories du
@@ -203,13 +196,17 @@ b) en cas de propriété collective, la nature de celle-ci et, au besoin, le
 rapport juridique d’où résulte la communauté ;
 c) la liste des immeubles appartenant à chaque propriétaire.
 Art. 12
+
 Numérotation des immeubles (art. 24 LMO)
+
 Les numéros disponibles pour la numérotation des immeubles sont indiqués
 par les Registres fonciers en cas de mutation et par le Service à l’occasion
 des premiers relevés, renouvellements et numérisations.
 Art. 13
 
 Numérotation des bâtiments (art. 24 LMO)
+
+1
 
 La numérotation des bâtiments sur les documents de la mensuration
 parcellaire correspond en principe à l’adresse postale et à celle qu’utilise
@@ -218,14 +215,9 @@ l’Etablissement cantonal d’assurance des bâtiments.
 (adresse postale), elle prend préalablement contact avec le Service et un ou
 une géomètre. L’Etablissement cantonal d'assurance des bâtiments et le
 Registre foncier sont informés de la nouvelle numérotation.
-1
-
 Art. 14
-
 Noms locaux et noms de rues (art. 25 LMO)
-
 1 Lorsque, en application de la législation sur les routes, une commune
-
 requiert l’approbation de nouveaux noms de rues, la Direction de
 l’aménagement, de l’environnement et des constructions remet le dossier à
 la Commission de nomenclature concernée, pour préavis.
@@ -244,9 +236,7 @@ b) les numéros des immeubles et,
 c) lorsqu’il y a redondance dans leur numérotation, les adresses des
 bâtiments.
 Art. 16
-
 Accès aux immeubles (art. 28 LMO)
-
 L’avis prévu par l’article 28 al. 2 LMO peut être donné oralement.
 5
 
@@ -257,9 +247,7 @@ Mensuration officielle – R
 SECTION 4
 Actes authentiques
 Art. 17
-
 Equipement des bureaux des géomètres officiels (art. 32 LMO)
-
 Un bureau est suffisamment équipé, au sens de l’article 32 LMO, lorsqu’il
 comprend des ressources humaines, des locaux, du mobilier, des appareils
 et des logiciels permettant d’assurer dans des délais convenables la mise à
@@ -270,12 +258,9 @@ Nouvelle mensuration parcellaire
 SECTION 1
 Dispositions générales
 Art. 18
-
 Avis aux propriétaires (art. 44 LMO)
-
 1 L’avis aux intéressés a lieu par lettre personnelle.
 2 Il contient au moins des informations sur les points suivants :
-
 a) la décision d’exécution prise par le Conseil d’Etat ;
 b) les obligations visées à l’article 45 LMO.
 Art. 19
@@ -285,7 +270,6 @@ a) En général
 1 Lorsque la commune décide de convoquer une assemblée de propriétaires,
 la convocation a lieu au moins deux semaines à l’avance.
 2 Le Service donne les informations nécessaires.
-
 Art. 20
 
 b) En cas de remaniement parcellaire (art. 49 LMO)
@@ -311,22 +295,25 @@ Plan-inventaire du domaine et des passages publics
 (art. 50 LMO)
 1 Les instructions relatives à la forme du plan-inventaire du domaine et des
 passages publics sont établies en accord avec les services concernés.
-2 Le conseil communal et le Service des ponts et chaussées confirment, en
-contresignant le plan-inventaire, que la désignation du domaine et des
-passages publics de leur ressort est conforme au droit.
+2 Le conseil communal, le Service de l’environnement et le Service des
+ponts et chaussées confirment, en contresignant le plan-inventaire, que la
+désignation du domaine et des passages publics de leur ressort est conforme
+au droit.
 Art. 22
+
 Cadastre transitoire (art. 57 LMO)
-1 La forme du cadastre transitoire est standardisée pour toutes les
+
+1
+
+La forme du cadastre transitoire est standardisée pour toutes les
 entreprises de nouvelles mensurations ; le modèle est établi par le Service,
 d’entente avec les Registres fonciers.
 2 Le cadastre transitoire comprend en particulier :
-
 a) la correspondance entre les anciens et les nouveaux numéros des
 immeubles ;
 b) le libellé des servitudes et des charges foncières existantes et des
 propositions concernant le traitement des servitudes.
 3 Les géomètres ne reportent pas les droits de gages.
-
 Art. 23
 
 Enquête (art. 59 et 60 LMO)
@@ -334,7 +321,6 @@ Enquête (art. 59 et 60 LMO)
 1 Outre les documents visés par l’article 59 al. 1 LMO, le dossier d’enquête
 
 comprend :
-
 a) un rapport explicatif des géomètres ;
 b) les conventions relatives aux améliorations et régularisations de limites,
 munies de l’approbation prévue par l’article 33 al. 2 LMO ;
@@ -353,15 +339,19 @@ réels concernés.
 
 Mensuration officielle – R
 
+Art. 24
+
 214.6.11
 
-Art. 24
 Liquidation (art. 63 LMO)
+
 1 L’arrangement, qu’il prenne la forme du retrait de la réclamation ou d’une
+
 convention, fait l’objet d’un procès-verbal signé par les géomètres, les
 réclamants et les autres intéressés.
 2 Les procès-verbaux d’arrangement et les décisions des géomètres sont
 insérés dans le registre des réclamations.
+
 Art. 25
 Recours (art. 64 LMO)
 La Commission de recours en matière de nouvelle mensuration parcellaire
@@ -374,14 +364,11 @@ Clôture de l’enquête (art. 69 LMO)
 1 Lorsque les réclamations sont liquidées, les géomètres font rapport au
 
 conseil communal et au Service.
-Conformément à l'article 149 de la loi du 30 mai 1990 sur les
+2 Conformément à l'article 149 de la loi du 30 mai 1990 sur les
 améliorations foncières (LAF), les documents relatifs aux groupements
 parcellaires agricoles sont soumis à l’approbation du Service de
 l’agriculture et ceux qui sont relatifs aux groupements parcellaires
 forestiers, à celle du Service des forêts et de la faune.
-
-2
-
 Art. 27
 
 Mise en vigueur (art. 71 LMO)
@@ -402,9 +389,7 @@ Art. 28
 
 Répartition des frais (art. 72 LMO)
 a) Définitions
-
 1 Constituent des frais administratifs, au sens de l’article 72 al. 1 LMO :
-
 a) les frais des autorités et du personnel administratifs pour les tâches qui
 leur sont dévolues par la législation sur la mensuration officielle ;
 8
@@ -446,8 +431,11 @@ une tranche supplémentaire par surface de 1 à 1000 m2 supplémentaires.
 parcellaire préalable, seuls les critères propriétaires et parcelles sont pris en
 considération.
 Art. 31
+
 b) Pondération
+
 1 Les coefficients de pondération sont fixés à 4 pour la zone de contribution
+
 I (zones construites et à bâtir), 2 pour la zone de contribution II (régions
 intermédiaires) et 1 pour la zone de contribution III (régions agricoles et
 sylvicoles en zone de montagne et en zone d’estivage selon le cadastre de la
@@ -459,10 +447,12 @@ l’approbation par la Confédération.
 
 Mensuration officielle – R
 
+Art. 32
+
 214.6.11
 
-Art. 32
 c) Domaine public
+
 Les immeubles du domaine public de la commune et de l’Etat ne sont pas
 pris en compte pour la répartition des frais entre les particuliers.
 CHAPITRE 3
@@ -476,10 +466,9 @@ Modification de l’attribution du dépôt des documents
 a) Délai de dénonciation de la convention
 En règle générale, la convention peut être dénoncée moyennant un délai de
 six mois pour le 30 juin de chaque année civile.
-
 Art. 34
 b) Modifications sur invitation du Service
-Indépendamment des cas où une modification doit avoir lieu selon
+1 Indépendamment des cas où une modification doit avoir lieu selon
 l’article 78 al. 1 LMO, le Service invite la commune à modifier, lorsque
 cette mesure lui paraît opportune, l’attribution du dépôt des documents :
 a) en cas de fusion de communes attribuées à des géomètres dépositaires
@@ -490,8 +479,6 @@ provoqué un changement.
 Service désigne, au titre de mesure provisoire, le ou la géomètre dépositaire
 et en informe la commune, qui dispose d’un nouveau délai de trois mois
 pour désigner un ou une autre géomètre dépositaire.
-1
-
 Art. 35
 Transfert des documents (art. 79 LMO)
 1 Les documents à jour sont soumis au Service pour contrôle avant le
@@ -499,8 +486,12 @@ transfert.
 2 Le transfert a lieu en présence d’une personne représentant le Service ; un
 inventaire et un procès-verbal de remise sont dressés.
 Art. 36
+
 Entreprises en cours (art. 80 LMO)
-1 Lorsqu’une nouvelle mensuration ou un remaniement parcellaire sont
+
+1
+
+Lorsqu’une nouvelle mensuration ou un remaniement parcellaire sont
 attribués à des géomètres qui ne sont pas les géomètres dépositaires, ceux-
 
 10
@@ -539,8 +530,11 @@ Lorsqu’une modification de limites a pour but le transfert d'une partie d’un
 bien-fonds au fonds voisin, cette partie peut être désignée sur le verbal de
 mutation par un numéro provisoire (« numéro bleu »).
 Art. 39
+
 Contrôle par le Service (art. 81 LMO)
+
 1 En règle générale, les verbaux sont soumis au Service pour contrôle avant
+
 leur dépôt auprès du Registre foncier. Le Service, après avoir contrôlé leur
 conformité avec les prescriptions sur la mensuration officielle, y appose son
 visa.
@@ -571,11 +565,8 @@ adaptée sur l’autre, on privilégiera la couche qui résulte d’un levé.
 plus grande que 0,2√ S, la contenance doit être modifiée au registre foncier.
 2. Bâtiments
 Art. 41
-
 Avis de cadastration (art. 86 LMO)
-
 1 L’avis de l’Etablissement cantonal d’assurance des bâtiments contient :
-
 a) la description du bâtiment ;
 b) la tranche de 100 000 francs dans laquelle se trouve l’estimation du
 bâtiment ;
@@ -591,7 +582,9 @@ En règle générale, les verbaux de bâtiments sont établis dans les trois moi
 qui suivent la délivrance du mandat. Sur demande motivée, un délai
 supplémentaire peut être accordé par le Service.
 Art. 43
+
 Cas particuliers (art. 86 LMO)
+
 Lorsque, avec l’autorisation du Service, les géomètres procèdent à la
 cadastration d’un bâtiment à l’occasion de l’établissement d’un verbal de
 mutation, ils ne facturent pas à leur client ou cliente la part des frais liés à
@@ -600,10 +593,12 @@ la cadastration du bâtiment.
 
 Mensuration officielle – R
 
+Art. 44
+
 214.6.11
 
-Art. 44
 Empiétement (art. 86 LMO)
+
 Lorsque, à l’occasion d’une cadastration, les géomètres constatent qu’un
 bâtiment empiète sur un fonds voisin, ils en avisent les propriétaires
 concernés par lettre signature et attirent leur attention sur les dispositions
@@ -618,7 +613,6 @@ facture.
 3 La cadastration des bâtiments dont l’Etat est propriétaire n’est pas
 facturée.
 4 L’article 47 al. 2 est réservé.
-
 3. Autres éléments de la mensuration
 Art. 46
 Mandat de la commune (art. 89 LMO)
@@ -630,7 +624,7 @@ construire.
 soumis à autorisation ont été exécutés sans celle-ci.
 Art. 47
 Cadastration (art. 89 et 90 LMO)
-Lorsque les géomètres procèdent d’office à la cadastration des
+1 Lorsque les géomètres procèdent d’office à la cadastration des
 changements en vertu de l’article 89 al. 2 LMO, ils en avisent les
 collectivités concernées.
 2 Dans les cas prévus à l’article 90 al. 1 LMO, les frais de cadastration sont
@@ -638,8 +632,6 @@ inclus dans les frais d’établissement du verbal. Toutefois, lorsque la
 cadastration est réalisée à l’occasion d’un verbal de bâtiment, les frais y
 relatifs sont supportés par les propriétaires auxquels les géomètres
 adressent directement leurs factures.
-1
-
 Art. 48
 
 Mise à jour périodique (art. 91 LMO)
@@ -655,21 +647,20 @@ Mensuration officielle – R
 
 4. Mise à jour des documents
 Art. 49
-
 Cadastre des biens-fonds (art. 92 LMO)
-
 1 Les bases informatiques des données du cadastre des biens-fonds (art. 10
-
 du présent règlement) sont mises à jour :
-
 a) s’agissant de la propriété et des usufruits, par les Registres fonciers ;
 b) s’agissant de la partie descriptive des immeubles, par les géomètres ou
 par le Service.
 2 L’avis prévu à l’article 92 LMO a lieu sous forme de libre accès au sens
 de l’article 10 du présent règlement.
 Art. 50
+
 Verbaux de mutation non inscrits (art. 94 LMO)
+
 1 Lorsqu’un verbal n’a pas été inscrit au registre foncier dans les deux ans
+
 qui suivent son établissement, les géomètres qui l’ont établi rappellent à
 leurs mandants le délai prévu à l’article 94 LMO.
 2 La demande de prolongation de délai doit être faite au plus tard deux mois
@@ -678,7 +669,6 @@ Art. 51
 
 Rétablissement à l’occasion d’un verbal de mutation
 (art. 101 LMO)
-
 Le rétablissement des signes de démarcation s’impose notamment :
 a) de part et d’autre d’un nouveau point aligné ;
 b) aux limites des parcelles nouvellement formées, lorsqu’elles sont
@@ -698,7 +688,6 @@ Définitions
 
 de la mensuration officielle. Elle s’accompagne de la date d’émission et du
 numéro d’identification du diffuseur.
-
 14
 
 Mensuration officielle – R
@@ -743,11 +732,8 @@ droit d’extraire les données et de les diffuser.
 4 Les autorisations de la Direction fédérale des mensurations cadastrales
 sont réservées.
 Art. 56
-
 b) Consultation
-
 1 Les personnes qui consultent les documents de la mensuration auprès du
-
 Service, des Registres fonciers, des secrétariats communaux ou des
 géomètres peuvent s’en faire délivrer des copies ou des impressions ; ces
 documents doivent préciser qu’ils n’ont aucun caractère officiel et ne
@@ -759,20 +745,18 @@ Mensuration officielle – R
 
 214.6.11
 
+2
+
 La consultation n’autorise pas la confection des produits dérivés, à
 l’exception de plans de situation.
 3 Les restrictions imposées par la loi en matière de consultation du registre
 foncier (art. 970 CC) sont réservées.
-2
-
 Art. 57
 
 Emoluments
 a) Principes
-
 1 Un émolument est perçu pour la diffusion.
 2 Cet émolument comprend des frais de traitement et d’exploitation (art. 58
-
 al. 1) ainsi qu’une partie des frais d’investissement (art. 58 al. 2). Lorsque
 la diffusion a lieu sous forme graphique, seuls les frais de traitement et
 d’exploitation sont perçus.
@@ -781,10 +765,12 @@ calculé en fonction de la surface effective d’utilisation.
 4 L’émolument perçu auprès des géomètres consiste en un montant
 forfaitaire unique, payable annuellement (art. 59 al. 4).
 5 Aucun émolument n’est perçu pour la consultation.
-
 Art. 58
+
 b) Bases de calcul
+
 1 Les frais de traitement et d’exploitation sont arrêtés sur la base du tarif
+
 d’honoraires pour la conservation de la mensuration ; la Direction des
 finances est compétente pour fixer l’indice d’application.
 2 La part des frais d’investissement varie en fonction de la densité de
@@ -794,29 +780,17 @@ définis à l’article 3 OTEMO.
 mensuration, l’émolument est calculé par couches selon le système
 suivant :
 a) prix de base
-
 20 %
-
 b) couche des biens-fonds
-
 20 %
-
 c) couche de la couverture du sol
-
 20 %
-
 d) couche des points fixes
-
 10 %
-
 e) couche des objets divers et éléments linéaires
-
 10 %
-
 f) couche de la nomenclature, y compris les adresses
-
 10 %
-
 g) couches des conduites et des divisions administratives
 10 %
 4 La diffusion de la couche altimétrie fait l’objet d’une tarification dictée
@@ -825,11 +799,14 @@ par les instructions et tarifs de la Confédération.
 
 Mensuration officielle – R
 
+Art. 59
+
 214.6.11
 
-Art. 59
 Montant de l’émolument
+
 1 Sous réserve du prix des copies prévues à l’article 56 al. 1, le montant
+
 minimal perçu pour une diffusion est de 50 francs.
 2 Le montant de la part des frais d’investissement perçu pour une diffusion
 occasionnelle n’est dû que pour une diffusion de 50 hectares ou plus. Il est
@@ -851,8 +828,12 @@ pour le deuxième et de 2000 francs pour les suivants.
 5 Lorsque la diffusion porte sur le plan d’ensemble, l’émolument perçu est
 de 4 centimes par hectare.
 Art. 60
+
 Exonération
-1 Les utilisateurs et utilisatrices des données de la mensuration sont
+
+1
+
+Les utilisateurs et utilisatrices des données de la mensuration sont
 exonérés de l’émolument, lorsque la diffusion est utilisée à des fins
 scolaires ou scientifiques.
 2 Sous réserve des frais perçus en relation avec la diffusion de la couche
@@ -874,9 +855,7 @@ Dispositions transitoires et finales
 SECTION 1
 Dispositions transitoires
 Art. 61
-
 Plan du registre foncier (art. 23 LMO)
-
 La copie papier du plan est maintenue tant que les moyens techniques ne
 permettent pas son remplacement par des copies d’écran au sens de l’article
 8 al. 4 let. a.
@@ -890,16 +869,16 @@ Dans les mensurations cadastrales graphiques reconnues provisoirement ou
 définitivement, l’état descriptif géré par la base de données au sens de
 l’article 9 est repris à partir du cadastre des biens-fonds (DESCA).
 Art. 64
+
 Frais de mise à jour (art. 109 LMO)
+
 Pour les entreprises dont l’approbation technique a eu lieu avant l’entrée en
 vigueur de la LMO, le délai prévu à l’article 71 al. 3 LMO court à partir du
 1er février 2004.
 SECTION 2
 Dispositions finales
 Art. 65
-
 Abrogations
-
 Sont abrogés :
 a) le règlement du 20 décembre 1988 d’exécution de la loi sur la
 mensuration cadastrale (RSF 214.6.11) ;
