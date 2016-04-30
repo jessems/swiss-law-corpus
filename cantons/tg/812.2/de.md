@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "812.2"
 title: "Verordnung des Regierungsrates betreffend Heilmittel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.2/versions/601/show_as_json"
+version: "2016-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.2/versions/1246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17587"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates betreffend Heilmittel
 
 (Heilmittelverordnung)
 
-vom 11.12.2001 (Stand 01.01.2013)
+vom 11.12.2001 (Stand 01.05.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -96,6 +96,16 @@ vom 11.12.2001 (Stand 01.01.2013)
 <sup>5</sup> Arzneimittel der Listen A bis C dürfen nicht im direkten Zugriffsbereich des Publikums aufbewahrt werden. \*
 
 <sup>6</sup> Der Apotheker oder die Apothekerin hat während der Öffnungszeiten anwesend zu sein; bei Abwesenheit ist die Stellvertretung durch einen Apotheker oder eine Apothekerin oder einen Apotheker-Assistenten oder eine Apotheker-Assistentin sicherzustellen. \*
+
+###### § 11a \* Impfen in Apotheken
+
+<sup>1</sup> Apotheker und Apothekerinnen, welche über eine Impfbewilligung des Departementes für Finanzen und Soziales verfügen, dürfen nach Massgabe der Absätze 2 bis 4 Personen ab 16 Jahren gemäss dem jeweils aktuellen schweizerischen Impfplan impfen.
+
+<sup>2</sup> Eine Impfbewilligung wird erteilt, sofern der Apotheker oder die Apothekerin über den Fähigkeitsausweis FPH Impfen und Blutentnahme verfügt sowie die damit verbundene Fortbildung nachweist. Die Impfbewilligung ist jeweils auf zehn Jahre befristet.
+
+<sup>3</sup> Die Impfungen sind in den Räumlichkeiten der Apotheke durchzuführen, für welche der Inhaber oder die Inhaberin der Impfbewilligung tätig ist. Die Apotheke verfügt über eine Reanimationsausrüstung.
+
+<sup>4</sup> Folgeimpfungen dürfen nur vorgenommen werden, wenn die erste Impfung durch einen Arzt oder eine Ärztin erfolgt ist. Davon ausgenommen sind die Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME).
 
 ###### § 12 Betriebsvoraussetzungen für ärztliche Privatapotheken
 
@@ -179,6 +189,7 @@ keine Angabe
 | § 11 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 11 Abs. 5 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 11 Abs. 6 | 04.12.2012 | 01.01.2013 | eingefügt | 49/2012 |
+| § 11a | 15.03.2016 | 01.05.2016 | eingefügt | 11/2016 |
 | § 12 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 12 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 12 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
