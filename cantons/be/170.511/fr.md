@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/122566/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/122579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la gestion financière des communes (ODGFCo)
-du 23.02.2005 (état au 01.01.2013)
+du 23.02.2005 (état au 01.05.2016)
 
 La Direction de la justice, des affaires communales et des affaires
 ecclésiastiques du canton de Berne,
@@ -255,7 +255,7 @@ Classification fonctionnelle
 1
 La classification fonctionnelle du compte de résultats et du compte des
 investissements, ainsi que la désignation des fonctions sont fixées de manière
-contraignante à l’annexe 2. L’introduction d’autres fonctions est interdite.
+contraignante à l’annexe 2. *
 Art. 11 *
 Groupes de matières
 1
@@ -294,14 +294,15 @@ foyers au sens de l’alinéa 1. *
 …*
 
 Art. 14
-Placements sûrs
+Placements financiers sûrs *
 1
-L'organe communal compétent effectue les placements de manière sûre.
-Sauf disposition réglementaire contraire, la compétence en la matière
-appartient au conseil communal, sauf dans le cas des placements immobiliers.
+L'organe communal compétent effectue les placements financiers de manière
+sûre. Sauf disposition réglementaire contraire, la compétence en la matière
+appartient au conseil communal, sauf dans le cas des placements
+immobiliers. *
 2
 
-Sont réputés placements sûrs au sens de l'article 113 OCo 1)
+Sont réputés placements financiers sûrs au sens de l'article 113 OCo1) *
 
 a*
 b
@@ -313,17 +314,17 @@ les titres à intérêt fixe de débiteurs de premier ordre,
 les créances garanties en 1er rang par une cédule hypothécaire,
 les prêts octroyés à des collectivités de droit communal,
 les placements immobiliers du patrimoine financier, et
-les autres placements conformes à l’ordonnance fédérale du 18 avril 1984
-sur la prévoyance professionnelle vieillesse, survivants et invalidité
-(OPP)2).
+les autres placements financiers conformes à l’ordonnance fédérale du 18
+avril 1984 sur la prévoyance professionnelle vieillesse, survivants et
+invalidité (OPP)2).
 
 Art. 15
 Crédits d'engagement, arrêté de compte et contrôle
 1
-Un crédit d'engagement fait l'objet d'un arrêté de compte lorsque
+Un crédit d'engagement destiné à un investissement fait l'objet d'un arrêté de
+compte lorsque *
 a
 b
-c
 
 1)
 2)
@@ -331,8 +332,6 @@ c
 les dépenses et les recettes y relatives ont été comptabilisées;
 l'autorité qui accorde la subvention a approuvé le décompte et le montant
 définitif de cette dernière a été promis;
-les contributions éventuelles des propriétaires fonciers ont été fixées
-définitivement et valablement.
 
 RSB 170.111
 RS 831.441.1
@@ -341,8 +340,11 @@ RS 831.441.1
 
 6
 
-2
+c
 
+les contributions éventuelles des propriétaires fonciers ont été fixées
+définitivement et valablement.
+2
 Les crédits d'engagement destinés à des investissements sont inscrits dans
 un contrôle des crédits d'engagement qui fait partie intégrante des comptes
 annuels. Il mentionne au moins *
@@ -397,8 +399,8 @@ Art. 18
 Financements spéciaux
 1
 Les attributions aux financements spéciaux ont lieu par le biais des groupes
-de matières 3500/3510 (charges) et les prélèvements par le biais des groupes
-de matières 4500/4510 (revenus) exclusivement. *
+de matières 3510/3893 (charges) et les prélèvements par le biais des groupes
+de matières 4510/4893 (revenus) exclusivement. *
 
 7
 
@@ -436,8 +438,7 @@ b
 les investissements prévus, leurs répercussions sur l'équilibre des
 finances, la capacité de la commune à les supporter, les coûts induits et
 les modalités de financement;
-c
-l'évolution des charges et des revenus, des dépenses et des recettes
+c * l'évolution des charges et des revenus, des dépenses et des recettes
 ainsi que des éléments du bilan.
 2
 Il est adopté par l'organe compétent.
@@ -527,13 +528,14 @@ des «mesures d'assainissement».
 9
 2
 
+170.511
+Le tableau intitulé «mesures d'assainissement»
+
 a
 b
 c
 d
 
-170.511
-Le tableau intitulé «mesures d'assainissement»
 énumère les mesures d'assainissement prises ou planifiées par le conseil
 communal,
 désigne chaque mesure de manière univoque et la décrit brièvement,
@@ -546,14 +548,13 @@ Art. 29 *
 Contenu minimal
 1
 Le budget se compose au moins
-a
+a*
 
-du rapport préliminaire commentant son résultat, de précisions sur
-l'évolution probable de l’excédent ou du découvert du bilan, de l'indication
-des changements importants par rapport au budget précédent et aux
-derniers comptes annuels, de l'énumération des principaux
-investissements prévus pour l'exercice concerné ainsi que des
-propositions du conseil communal à l'organe compétent,
+du rapport commentant son résultat, l'évolution probable des capitaux
+propres, les changements importants par rapport au budget précédent et
+aux derniers comptes annuels ainsi que les principaux investissements
+prévus pour l'exercice concerné, et énonçant les propositions du conseil
+communal à l'organe compétent,
 b
 de l'aperçu du budget du compte de résultats et du compte des
 investissements selon les fonctions,
@@ -574,59 +575,70 @@ Les données du budget de l'exercice en cours et celles des comptes annuels
 de l'exercice précédent doivent figurer en regard des données du nouveau
 budget.
 
-170.511
-
-10
-
 5 Comptes annuels *
 Art. 30 *
 
-Positions et ordre
-1. Communes municipales et communes mixtes
+Postes et ordre
+1. Communes municipales et communes mixtes *
 1
 Les comptes annuels des communes municipales et des communes mixtes
 contiennent, dans l’ordre défini ci-après, les postes suivants:
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-l
-m
-n
 
 table des matières,
-rapport préliminaire avec les indicateurs financiers, pour le compte
-général et pour les domaines financés par des émoluments, séparément
-d’une part et ensemble d’autre part,
+
+170.511
+b*
+c*
+
+d*
+e*
+f*
+g*
+h*
+i*
+k*
+l*
+m
+n*
+
+10
+
+rapport traitant également des crédits supplémentaires et des
+financements spéciaux alimentés par des émoluments,
+données principales, à savoir une vue d’ensemble, l’indication de
+l’autofinancement ainsi qu’une présentation échelonnée des résultats du
+compte global, du compte général et de chacun des financements
+spéciaux alimentés par des émoluments qui sont imposés par le droit
+supérieur,
 aperçu du bilan,
-présentation échelonnée des résultats,
-aperçu du compte de résultats selon les fonctions,
-aperçu du compte de résultats selon les groupes de matières,
-aperçu du compte des investissements selon les groupes de matières,
-bilan,
-compte de résultats,
-compte des investissements,
+aperçu du compte de résultats et du compte des investissements selon
+les fonctions,
+aperçu du compte de résultats et du compte des investissements selon
+les groupes de matières,
 tableau des flux de trésorerie,
+indicateurs financiers pour le compte global, le compte général et chacun
+des financements spéciaux alimentés par des émoluments qui sont
+imposés par le droit supérieur,
+proposition de l’organe exécutif,
+rapport succinct de l'organe de vérification des comptes,
+approbation des comptes annuels,
 annexe,
-rapport succinct de l’organe de vérification des comptes.
+présentation détaillée des comptes, composés du bilan ainsi que du
+compte de résultats et du compte des investissements selon les fonctions
+d’une part et les matières d’autre part.
 
 Art. 31
 2. Autres collectivités de droit communal
 1
 Les autres collectivités de droit communal peuvent renoncer à faire figurer les
 postes suivants dans leurs comptes annuels: *
-a
+a*
 b*
 c*
 d*
 
-indicateurs financiers dans le rapport préliminaire,
+indicateurs financiers,
 …
 …
 aperçu du compte de résultats selon les fonctions (s’il n’y a qu’une
@@ -726,8 +738,7 @@ a
 
 les engagements envers les financements spéciaux ou les avances à de
 tels financements, ainsi que l’année de la première inscription au bilan,
-b
-les fondations non autonomes gérées par la collectivité,
+b* …
 c
 la réserve de revalorisation au sens de l’article 85a OCo,
 d
@@ -866,17 +877,15 @@ complémentaires.
 Les indications requises à l’alinéa 1 doivent être fournies pour chacune des
 catégories d’immobilisations suivantes:
 a
-b
-c
-d
-e
-f
-
 immobilisations corporelles,
+b
 immobilisations incorporelles,
+c
 immobilisations en cours de construction,
+d
 subventions d’investissement,
-stocks,
+e* …
+f
 patrimoine financier.
 3
 Les changements intervenus doivent être précisés comme suit:
@@ -1079,7 +1088,7 @@ l’OACOT et à la préfecture une copie de son rapport succinct contenant des
 réserves ou une proposition de renvoi. *
 Art. 46a * Attestation de la commune relative aux comptes annuels *
 1
-L’«attestation de la commune relative aux comptes annuelsl» des communes
+L’«attestation de la commune relative aux comptes annuels» des communes
 municipales et des communes mixtes contient les points suivants: *
 a
 b
@@ -1104,10 +1113,9 @@ f
 
 attestation de l’organisation de la révision et de la rédaction du rapport à
 ce sujet,
-g
-attestation de la comptabilisation correcte du financement de la valeur de
-remplacement dans les domaines de l’alimentation en eau et de
-l’assainissement,
+g * montant des amortissements supplémentaires, y compris le montant des
+amortissements ordinaires et des investissements nets à la base du calcul
+de celui-ci,
 h * état de l’excédent ou du découvert du bilan,
 i
 état des avances aux financements spéciaux,
@@ -1118,16 +1126,16 @@ m * remarques et
 n * signatures du conseil communal et de l’organe de vérification des
 comptes.
 2
-L’attestation des paroisses générales et des paroisses contient les données
-prévues à l’alinéa 1; différents postes extraits des comptes annuels remplacent
-cependant l’attestation au sens de la lettre g.
+L'attestation des paroisses générales et des paroisses contient en outre
+différents postes extraits des comptes annuels. *
 3
 
-L’attestation des autres collectivités de droit communal contient, outre les
-données prévues à l’alinéa 1, des commentaires sur la planification financière.
+L'attestation des autres collectivités de droit communal contient les données
+prévues à l'alinéa 1; des commentaires sur la planification financière
+remplacent cependant les données mentionnées à la lettre g. *
 4
 
-L’attestation est établie au moyen du formulaire officiel de l’OACOT.
+L’attestation est établie au moyen du formulaire officiel de l’OACOT. *
 
 8 Principes de nouvelle gestion publique et dérogation aux
 dispositions relatives aux finances
@@ -1285,11 +1293,12 @@ La présente ordonnance entre en vigueur le 1er mai 2005.
 
 T1 Dispositions transitoires de la modification du 18.10.2012 *
 Art. T1-1 * Indication des délais d'amortissement du patrimoine administratif
-existant selon les dispositions transitoires 4.1.2 et 4.1.4 OCo
+existant selon les dispositions transitoires T2-4, alinéa 1, chiffre 2
+et T2-4, alinéa 1, chiffre 4 OCo
 1
 Les délais applicables à l'amortissement du patrimoine administratif existant
-selon les dispositions transitoires 4.1.2 et 4.1.4 OCo doivent être indiqués dans
-l'annexe aux comptes annuels.
+selon les dispositions transitoires T2-4, alinéa 1, chiffre 2 et T2-4, alinéa 1,
+chiffre 4 OCo doivent être indiqués dans l'annexe aux comptes annuels.
 Art. T1-2 * Date d'introduction
 1
 La date de l'introduction du MCH2 dans les collectivités de droit communal
@@ -1764,15 +1773,55 @@ introduit
 
 170.511
 Décision
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
 
 24
+Elément
+
+Modification
+
+Référence ROB
+
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+
 Entrée en
 vigueur
 01.01.2013
@@ -1782,12 +1831,39 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 
 Titre T1
 Art. T1-1
@@ -1795,6 +1871,86 @@ Art. T1-2
 Annexe 1
 Annexe 2
 Annexe 3
+Annexe 4
+Art. 10 al. 1
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 2, e
+Art. 15 al. 1
+Art. 18 al. 1
+Art. 21 al. 1, c
+Art. 29 al. 1, a
+Art. 30
+Art. 30 al. 1, b
+Art. 30 al. 1, c
+Art. 30 al. 1, d
+Art. 30 al. 1, e
+Art. 30 al. 1, f
+Art. 30 al. 1, g
+Art. 30 al. 1, h
+Art. 30 al. 1, i
+Art. 30 al. 1, k
+Art. 30 al. 1, l
+Art. 30 al. 1, n
+Art. 31 al. 1, a
+Art. 32e al. 2, b
+Art. 32i al. 2, e
+Art. 46a
+Art. 46a al. 1
+Art. 46a al. 1, g
+Art. 46a al. 2
+Art. 46a al. 3
+Art. 46a al. 4
+Annexe 1
+Annexe 2
+Annexe 3
+
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+
+17.03.2016
+
+01.05.2016
+
 Annexe 4
 
 introduit
@@ -1804,14 +1960,44 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Titre et contenu
+modifiés
 
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
+16-028
 
 25
 
@@ -1842,27 +2028,27 @@ Art. 7 al. 3
 Art. 8 al. 3
 Art. 9 al. 1
 Art. 10
+Art. 10 al. 1
 Art. 11
 Art. 12
 Art. 12a
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 3
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 2
 Art. 14 al. 2, a
 Art. 14 al. 2, c
 Art. 14 al. 2, e
+Art. 14 al. 2, e
+Art. 15 al. 1
 Art. 15 al. 2
 Art. 15 al. 2, f
 Art. 15 al. 3
 Art. 17
 Art. 17 al. 1
 Art. 18 al. 1
-Art. 18 al. 2
-Art. 19
-Art. 20
-Art. 23 al. 1
-Art. 24 al. 1, b
-Art. 24 al. 1, c
 
 23.02.2005
 18.10.2012
@@ -1884,21 +2070,21 @@ Art. 24 al. 1, c
 26.08.2010
 18.10.2012
 18.10.2012
+17.03.2016
 18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
 26.08.2010
+17.03.2016
+17.03.2016
+17.03.2016
 18.10.2012
 26.08.2010
 18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
+17.03.2016
+17.03.2016
 18.10.2012
 18.10.2012
 18.10.2012
@@ -1928,21 +2114,21 @@ vigueur
 01.11.2010
 01.01.2013
 01.01.2013
+01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.11.2010
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2013
 01.11.2010
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.05.2016
+01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1976,10 +2162,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
 abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1987,12 +2179,6 @@ modifié
 modifié
 introduit
 titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
 modifié
 modifié
 
@@ -2016,21 +2202,21 @@ modifié
 10-69
 12-95
 12-95
+16-028
 12-95
 12-95
 12-95
 12-95
 12-95
 10-69
+16-028
+16-028
+16-028
 12-95
 10-69
 12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
+16-028
+16-028
 12-95
 12-95
 12-95
@@ -2046,14 +2232,36 @@ Elément
 
 Décision
 
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19
+Art. 20
+Art. 21 al. 1, c
+Art. 23 al. 1
+Art. 24 al. 1, b
+Art. 24 al. 1, c
 Art. 27 al. 1
 Art. 27 al. 1, b
 Art. 27 al. 2
 Titre 4
 Art. 29
+Art. 29 al. 1, a
 Titre 5
 Art. 30
+Art. 30
+Art. 30 al. 1, b
+Art. 30 al. 1, c
+Art. 30 al. 1, d
+Art. 30 al. 1, e
+Art. 30 al. 1, f
+Art. 30 al. 1, g
+Art. 30 al. 1, h
+Art. 30 al. 1, i
+Art. 30 al. 1, k
+Art. 30 al. 1, l
+Art. 30 al. 1, n
 Art. 31 al. 1
+Art. 31 al. 1, a
 Art. 31 al. 1, b
 Art. 31 al. 1, c
 Art. 31 al. 1, d
@@ -2063,10 +2271,207 @@ Art. 32b
 Art. 32c
 Art. 32d
 Art. 32e
+Art. 32e al. 2, b
 Art. 32f
 Art. 32g
 Art. 32h
 Art. 32i
+
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+
+Entrée en
+vigueur
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+
+16-028
+12-95
+12-95
+12-95
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+12-95
+12-95
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+16-028
+12-95
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+12-95
+12-95
+12-95
+12-95
+
+27
+
+170.511
+
+Elément
+
+Décision
+
+Art. 32i al. 2, e
 Art. 32k
 Titre 6
 Art. 33
@@ -2083,35 +2488,30 @@ Art. 46 al. 5
 Art. 46 al. 6
 Art. 46a
 Art. 46a
+Art. 46a
 Art. 46a al. 1
+Art. 46a al. 1
+Art. 46a al. 1, g
 Art. 46a al. 1, h
 Art. 46a al. 1, k
 Art. 46a al. 1, l
 Art. 46a al. 1, m
 Art. 46a al. 1, n
+Art. 46a al. 2
+Art. 46a al. 3
+Art. 46a al. 4
 Art. 55
+Titre T1
+Art. T1-1
+Art. T1-2
+Annexe 1
+Annexe 1
+Annexe 2
+Annexe 2
+Annexe 3
+Annexe 3
 
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
+17.03.2016
 18.10.2012
 18.10.2012
 18.10.2012
@@ -2128,37 +2528,32 @@ Art. 55
 26.08.2010
 26.08.2010
 18.10.2012
+17.03.2016
+18.10.2012
+17.03.2016
+17.03.2016
 18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
-18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
 26.08.2010
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+17.03.2016
+18.10.2012
+17.03.2016
 
 Entrée en
 vigueur
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2175,39 +2570,43 @@ vigueur
 01.11.2010
 01.11.2010
 01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
 01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+
+Annexe 4
+Annexe 4
+
+18.10.2012
+17.03.2016
+
+01.01.2013
+01.05.2016
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
-abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 introduit
 modifié
 modifié
@@ -2224,97 +2623,19 @@ modifié
 modifié
 introduit
 titre modifié
+titre modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 abrogé
-
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-10-69
-10-69
-10-69
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-10-69
-
-27
-
-170.511
-
-Elément
-
-Décision
-
-Titre T1
-Art. T1-1
-Art. T1-2
-Annexe 1
-Annexe 2
-Annexe 3
-Annexe 4
-
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-
-Entrée en
-vigueur
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Modification
-
-Référence ROB
-
 introduit
 introduit
 introduit
@@ -2322,7 +2643,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
+Titre et contenu
+modifiés
 
+16-028
 12-95
 12-95
 12-95
@@ -2330,66 +2658,64 @@ Contenu modifié
 12-95
 12-95
 12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+10-69
+10-69
+10-69
+12-95
+16-028
+12-95
+16-028
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+16-028
+16-028
+10-69
+12-95
+12-95
+12-95
+12-95
+16-028
+12-95
+16-028
+12-95
+16-028
+12-95
+16-028
 
 1
 
 170.511-A1
 
-Annexe 1: Plan comptable: bilan
-(état au 01.01.2013)
+Annexe 1
+(état au 01.05.2016)
 
+Plan comptable: bilan
+Structure des comptes: 5+2 chiffres; modèle: 99999.99
 Les groupes de matières de 1 à 4 chiffres ont une portée obligatoire générale.
 Les groupes de matières de 5 chiffres indiqués ci-dessous sont obligatoires.
-5e chiffre en général: 7 = monnaies étrangères, 8 = étranger
-5e/6e chiffre, entreprises communales: 0 = compte général, 1 = eau, 2 = assainissement, 3 = déchets, 4 = centrale électrique
+e
+5 chiffre en général: 7=monnaies étrangères, 8=étranger
+e e
+5 /6 chiffre, entreprises communales: 0=compte général, 1=eau, 2=eaux
+usées, 3=déchets, 4=électricité
 Sous-compte: 99 = rectification
-RC = rectification; RG = régularisation
+Composition des comptes: xxxxx.xx
 Compte
-
-Désignation
-
 1
-
-Actif
-
 10
 100
 1000
-
-Patrimoine financier
-Disponibilités et placements à court terme
-Liquidités
-Liquidités et avances de caisse en monnaies étrangères
-La Poste
-Comptes postaux en monnaies étrangères
-Comptes postaux à l’étranger
-Banque
-Comptes bancaires en monnaies étrangères
-Comptes bancaires à l’étranger
-Placements à court terme sur le marché monétaire
-Placements à court terme sur le marché monétaire en monnaies étrangères
-Placements à court terme sur le marché monétaire à l’étranger
-Cartes de débit et de crédit
-Autres liquidités
-Créances
-Créances résultant de livraisons et de prestations en faveur de tiers
-Comptes courants avec des tiers
-Comptes courants avec des tiers à l’étranger
-Créances fiscales
-Acomptes à des tiers
-Créances sur transferts
-Comptes courants internes
-Avances pour frais administratifs provisoires
-Autres créances
-Placements financiers à court terme
-Prêts à court terme
-Prêts à court terme PF à des destinataires à l’étranger
-Placements à intérêts
-Placements à intérêts à court terme PF en monnaies étrangères
-Placements à intérêts à court terme PF à l’étranger
-Dépôts à terme
-Dépôts en monnaies étrangères
-
+10000
 10007
 1001
 10017
@@ -2407,11 +2733,58 @@ Dépôts en monnaies étrangères
 1011
 10118
 1012
+10120
+10120.0
+10120.1
+10120.99
 1013
 1014
 1015
 1016
 1019
+10191
+
+Désignation
+Actif
+Patrimoine financier
+Disponibilités et placements à court terme
+Caisse
+Caisse
+Caisse et avances de caisse en monnaies étrangères
+La Poste
+Comptes postaux en monnaies étrangères
+Comptes postaux à l'étranger
+Banque
+Comptes bancaires en monnaies étrangères
+Comptes bancaires à l'étranger
+Placements à court terme sur le marché monétaire
+Placements à court terme sur le marché monétaire en monnaies étrangères
+Placements à court terme sur le marché monétaire à l'étranger
+Cartes de débit et de crédit
+Autres disponibilités
+Créances
+Créances résultant de livraisons et de prestations en faveur de tiers
+Comptes courants avec des tiers
+Comptes courants avec des tiers à l'étranger
+Créances fiscales
+Créances résultant des impôts communaux généraux
+Impôts à encaisser
+Compte de virement avec le canton
+Rectification de la valeur des créances résultant des impôts communaux généraux
+Acomptes à des tiers
+Créances sur transferts
+Comptes courants internes
+Avances pour frais administratifs provisoires
+Autres créances
+Avoirs auprès des assurances sociales
+
+2
+Compte
+10192
+10192.1
+10192.2
+10192.3
+10192.4
 102
 1020
 10208
@@ -2420,12 +2793,6 @@ Dépôts en monnaies étrangères
 10228
 1023
 10237
-
-2
-
-170.511-A1
-
-Compte
 10238
 1029
 10297
@@ -2433,23 +2800,29 @@ Compte
 104
 1040
 1041
-1042
 1043
 1044
 1045
 1046
-1049
 106
 1060
 10600
 10601
+10602
+10603
 10604
 1061
 10610
 10611
+10612
+10613
 10614
 1062
 10620
+10621
+10622
+10623
+10624
 1063
 10630
 10631
@@ -2459,6 +2832,64 @@ Compte
 1068
 10680
 10681
+
+170.511-A1
+Désignation
+Impôt préalable de la TVA
+Alimentation en eau (TVA)
+Traitement des eaux usées (TVA)
+Gestion des déchets (TVA)
+Electricité (TVA)
+Placements financiers à court terme
+Prêts à court terme
+Prêts à court terme PF à des destinataires à l'étranger
+Placements à intérêts
+Placements à intérêts à court terme PF en monnaies étrangères
+Placements à intérêts à court terme PF à l'étranger
+Dépôts à terme
+Dépôts en monnaies étrangères
+Dépôts à l'étranger
+Autres placements financiers à court terme
+Autres placements financiers à court terme PF en monnaies étrangères
+Autres placements financiers à court terme PF à l'étranger
+Actifs de régularisation
+Charges de personnel
+Charges de biens et services et autres charges d'exploitation
+Transferts du compte de résultats
+Charges financières / revenus financiers
+Autres revenus d'exploitation
+Actifs de régularisation, compte des investissements
+Stocks, fournitures et travaux en cours
+Articles de commerce
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Matières premières et auxiliaires
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Produits semi-finis et finis
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Travaux en cours
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Avances et acomptes versés
+Compte général
+Alimentation en eau
+
+3
+Compte
 10682
 10683
 10684
@@ -2478,71 +2909,12 @@ Compte
 1084
 1086
 1087
-
-Désignation
-Dépôts à l’étranger
-Autres placements financiers à court terme
-Autres placements financiers à court terme PF en monnaies étrangères
-Autres placements financiers à court terme PF à l’étranger
-Actifs de régularisation
-Charges de personnel
-Charges de biens et services et autres charges d’exploitation
-Impôts
-Transferts du compte de résultats
-Charges financières/revenus financiers
-Autres revenus d’exploitation
-Actifs de régularisation, compte des investissements
-Autres actifs de régularisation, compte de résultats
-Stocks, fournitures et travaux en cours
-Articles de commerce
-Compte général
-Station de pompage
-Centrale électrique
-Matières premières et auxiliaires
-Compte général
-Station de pompage
-Centrale électrique
-Produits semi-finis et finis
-Compte général
-Travaux en cours
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Avances et acomptes versés
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Placements financiers
-Actions et parts sociales
-Actions et parts sociales en monnaies étrangères
-Actions et parts sociales (étranger)
-Placements à intérêts
-Prêts et placements à intérêts à long terme PF en monnaies étrangères
-Prêts et placements à intérêts à long terme PF (étranger)
-Créances à long terme
-Autres placements financiers à long terme
-Autres placements financiers à long terme en monnaies étrangères
-Autres placements financiers à long terme à l’étranger
-Immobilisations corporelles PF
-Terrains PF
-Bâtiments PF
-Biens mobiliers PF
-Immobilisations en cours de construction PF
-
-3
-
-170.511-A1
-
-Compte
 1088
 1089
 109
 1090
 1091
+1092
 14
 140
 1400
@@ -2570,6 +2942,64 @@ Compte
 1405
 14050
 1406
+
+170.511-A1
+Désignation
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Placements financiers
+Actions et parts sociales
+Actions et parts sociales en monnaies étrangères
+Actions et parts sociales à l’étranger
+Placements à intérêts
+Prêts et placements à intérêts à long terme PF en monnaies étrangères
+Prêts et placements à intérêts à long terme PF (étranger)
+Créances à long terme
+Autres placements financiers à long terme
+Autres placements financiers à long terme en monnaies étrangères
+Autres placements financiers à long terme à l'étranger
+Immobilisations corporelles PF
+Terrains PF
+Bâtiments PF
+Biens mobiliers PF
+Immobilisations en cours de construction PF
+Avances PF
+Autres immobilisations corporelles PF
+Créances envers les financements spéciaux et fonds enregistrés comme capitaux de tiers
+Créances envers les financements spéciaux enregistrés comme capitaux de tiers
+Créances envers les fonds enregistrés comme capitaux de tiers
+Créances envers les legs et fondations enregistrés comme capitaux de tiers
+Patrimoine administratif
+Immobilisations corporelles PA
+Terrains PA non bâtis
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Routes / voies de communication
+Compte général
+Aménagement des eaux
+Compte général
+Autres ouvrages de génie civil
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Terrains bâtis
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Forêts
+Compte général
+Biens mobiliers PA
+
+4
+Compte
 14060
 14061
 14062
@@ -2588,67 +3018,10 @@ Compte
 14093
 14094
 14099
+14099.0
+14099.1
+14099.2
 142
-
-Désignation
-Avances PF
-Autres immobilisations corporelles PF
-Créances envers les financements spéciaux et fonds enregistrés comme capitaux de
-tiers
-Créances envers les financements spéciaux enregistrés comme capitaux de tiers
-Créances envers les fonds enregistrés comme capitaux de tiers
-Patrimoine administratif
-Immobilisations corporelles du PA
-Terrains PA non bâtis
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Routes/voies de communication
-Compte général
-Aménagement des eaux
-Compte général
-Autres ouvrages de génie civil
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Terrains bâtis
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Forêts
-Compte général
-Biens mobiliers PA
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Immobilisations en cours de construction PA
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Autres immobilisations corporelles
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Compte commun du patrimoine administratif existant lors de l’introduction du MCH2
-Immobilisations incorporelles
-
-4
-
-170.511-A1
-
-Compte
 1420
 14200
 1421
@@ -2658,8 +3031,6 @@ Compte
 1429
 14290
 144
-1440
-14400
 1441
 14410
 1442
@@ -2681,6 +3052,64 @@ Compte
 14520
 1454
 14540
+
+170.511-A1
+Désignation
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Immobilisations en cours de construction PA
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Autres immobilisations corporelles
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Compte commun du patrimoine administratif existant lors de l'introduction du MCH2
+PA existant du compte général
+PA existant financé par l'alimentation en eau
+PA existant financé par le traitement des eaux usées
+Immobilisations incorporelles / informatique
+Informatique
+Compte général
+Licences, droits d'utilisation, droits des marques
+Compte général
+Immobilisations incorporelles en cours
+Compte général
+Autres immobilisations incorporelles
+Compte général
+Prêts
+Prêts aux cantons et aux concordats
+Compte général
+Prêts aux communes et aux syndicats de communes
+Compte général
+Prêts aux assurances sociales publiques
+Compte général
+Prêts aux entreprises publiques
+Compte général
+Prêts aux entreprises privées
+Compte général
+Prêts aux organisations privées à but non lucratif
+Compte général
+Prêts aux ménages
+Compte général
+Prêts à l'étranger
+Compte général
+Participations, capital social
+Participations aux communes et aux syndicats de communes
+Compte général
+Participations aux entreprises publiques
+Compte général
+
+5
+Compte
 1455
 14550
 1456
@@ -2701,66 +3130,6 @@ Compte
 1463
 14630
 1464
-
-Désignation
-Logiciels
-Compte général
-Licences, droits d’utilisation, droits des marques
-Compte général
-Immobilisations incorporelles en cours
-Compte général
-Autres immobilisations incorporelles
-Compte général
-Prêts
-Prêts à la Confédération
-Compte général
-Prêts aux cantons et aux concordats
-Compte général
-Prêts aux communes et aux syndicats de communes
-Compte général
-Prêts aux assurances sociales publiques
-Compte général
-Prêts aux entreprises publiques
-Compte général
-Prêts aux entreprises privées
-Compte général
-Prêts aux organisations privées à but non lucratif
-Compte général
-Prêts aux ménages
-Compte général
-Prêts à l’étranger
-Compte général
-Participations, capital social
-Participations aux communes et aux syndicats de communes
-Compte général
-Participations aux entreprises publiques
-Compte général
-Participations aux entreprises privées
-Compte général
-Participations aux organisations privées à but non lucratif
-Compte général
-Participations à l’étranger
-Compte général
-Subventions d’investissement
-Subventions d’investissement à la Confédération
-Compte général
-Subventions d’investissement aux cantons et aux concordats
-Compte général
-Subventions d’investissement aux communes et aux syndicats de communes
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Subventions d’investissement aux assurances sociales publiques
-Compte général
-Subventions d’investissement aux entreprises publiques
-
-5
-
-170.511-A1
-
-Compte
 14640
 14641
 14642
@@ -2793,93 +3162,92 @@ Compte
 1469
 14690
 14691
+
+170.511-A1
+Désignation
+Participations aux entreprises privées
+Compte général
+Participations aux organisations privées à but non lucratif
+Compte général
+Participations à l'étranger
+Compte général
+Subventions d'investissement
+Subventions d'investissement à la Confédération
+Compte général
+Subventions d'investissement aux cantons et aux concordats
+Compte général
+Subventions d'investissement aux communes et aux syndicats de communes
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Subventions d'investissement aux assurances sociales publiques
+Compte général
+Subventions d'investissement aux entreprises publiques
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Subventions d'investissement aux entreprises privées
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Subventions d'investissement aux organisations privées à but non lucratif
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Subventions d'investissement aux ménages
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Subventions d'investissement à l'étranger
+Compte général
+Alimentation en eau
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Subventions d'investissement aux immobilisations en cours de construction
+Compte général
+Alimentation en eau
+
+6
+Compte
 14692
 14693
 14694
 148
 1489
 14890
-
-Désignation
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Subventions d’investissement aux entreprises privées
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Subventions d’investissement aux organisations privées à but non lucratif
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Subventions d’investissement aux ménages
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Subventions d’investissement à l’étranger
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Subventions d’investissement aux immobilisations en cours de construction
-Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Amortissements supplémentaires cumulés
-Amortissements supplémentaires cumulés, non attribués
-Amortissements supplémentaires cumulés, non attribués
-
 2
-
-Passif
-
 20
 200
 2000
-
-Capitaux de tiers
-Engagements courants
-Engagements courants provenant de livraisons et de prestations de tiers
-Engagements courants provenant de livraisons et de prestations de tiers
-Comptes courants avec des tiers
-Comptes courants avec des tiers, compte général
-Comptes courants avec les assurances sociales
-Engagements envers d’autres communes et des particuliers résultant de répartitions
-fiscales
-Comptes courants avec des tiers à l’étranger
-Impôts
-Acomptes reçus de tiers
-
 20000
+20001
 2001
 20010
 20011
 20012
 20018
 2002
+20022
+20022.1
+20022.2
+20022.3
+20022.4
 2003
-
-6
-
-170.511-A1
-
-Compte
 20030
 2004
 2005
 20050
-20051
 20052
 20053
 2006
@@ -2899,11 +3267,69 @@ Compte
 20130
 2014
 20140
-20141
 20142
 20143
 20144
+20148
 2015
+
+170.511-A1
+Désignation
+Traitement des eaux usées
+Gestion des déchets
+Electricité
+Amortissements supplémentaires cumulés
+Amortissements supplémentaires cumulés, non attribués
+Amortissements supplémentaires cumulés, non attribués
+Passif
+Capitaux de tiers
+Engagements courants
+Engagements courants provenant de livraisons et de prestations de tiers
+Créanciers
+Créanciers, assurances sociales et du personnel
+Comptes courants avec des tiers
+Comptes courants avec le canton
+Comptes courants avec d'autres communes et syndicats de communes
+Comptes courants avec d'autres tiers
+Comptes courants avec des tiers à l'étranger
+Impôts
+Dettes fiscales de la TVA
+Alimentation en eau (dettes fiscales de la TVA)
+Traitement des eaux usées (dettes fiscales de la TVA)
+Gestion des déchets (dettes fiscales de la TVA)
+Electricité (dettes fiscales de la TVA)
+Acomptes reçus de tiers
+Acomptes reçus de tiers
+Engagements de transfert
+Comptes courants internes
+Comptes courants avec entités consolidées
+Comptes de compensation, autres impôts
+Comptes de compensation, salaires
+Dépôts et cautions
+Autres engagements courants
+Engagements financiers à court terme
+Engagements envers des intermédiaires financiers
+Engagements à court terme envers La Poste
+Engagements à court terme envers des banques
+Engagements à court terme envers d'autres établissements de crédit
+Engagements à court terme envers des établissements de crédit en monnaies étrangères
+Engagements à court terme envers des établissements de crédit à l'étranger
+Engagements envers les collectivités et les syndicats de communes
+Engagements à court terme envers les collectivités et les syndicats de communes
+Engagements envers des entités consolidées
+Engagements à court terme envers des entités consolidées
+Engagements envers des entités indépendantes
+Engagements à court terme envers des entités indépendantes
+Part à court terme d'engagements à long terme
+Part à court terme d'hypothèques
+Part à court terme de bons de caisse
+Part à court terme d'emprunts
+Part à court terme de prêts à long terme
+Part à court terme d'engagements à long terme à l'étranger
+Part à court terme des dettes de leasing à long terme
+
+7
+Compte
 20150
 2016
 2019
@@ -2915,7 +3341,6 @@ Compte
 2044
 2045
 2046
-2049
 205
 2050
 2051
@@ -2926,84 +3351,23 @@ Compte
 2056
 2057
 2058
-
-Désignation
-Acomptes reçus de tiers
-Engagements de transfert
-Comptes courants internes
-Comptes courants avec entités à consolider
-Compte de compensation, impôts cantonaux et communaux ordinaires
-Comptes de compensation, autres impôts
-Compte de compensation, salaires
-Dépôts et cautions
-Autres engagements courants
-Engagements financiers à court terme
-Engagements envers des intermédiaires financiers
-Engagements à court terme envers La Poste
-Engagements à court terme envers des banques
-Engagements à court terme envers d’autres établissements de crédit
-Engagements à court terme envers des établissements de crédit en monnaies
-étrangères
-Engagements à court terme envers des établissements de crédit à l’étranger
-Engagements envers les collectivités et les syndicats de communes
-Engagements à court terme envers les collectivités et les syndicats de communes
-Engagements envers des entités consolidées
-Engagements à court terme envers des entités consolidées
-Engagements envers des entités indépendantes
-Engagements à court terme envers des entités indépendantes
-Part à court terme d’engagements à long terme
-Part à court terme d’hypothèques
-Part à court terme de reconnaissances de dettes
-Part à court terme de bons de caisse
-Part à court terme d’emprunts
-Part à court terme de prêts à long terme
-Part à court terme des dettes de leasing à long terme
-Part à court terme des dettes de leasing à long terme
-Instruments financiers dérivés
-Autres engagements financiers à court terme envers des tiers
-Passifs de régularisation
-Charges de personnel
-Charges de biens et services et autres charges d’exploitation
-Impôts
-Transferts du compte de résultats
-Charges financières/revenus financiers
-Autres revenus d’exploitation
-Passifs de régularisation, compte des investissements
-Autres passifs de régularisation, compte de résultats
-Provisions à court terme
-Provisions à court terme provenant de prestations supplémentaires du personnel
-Provisions à court terme pour autres droits du personnel
-Provisions à court terme pour procès
-Provisions à court terme pour les dommages non assurés
-Provisions à court terme pour cautions et garanties
-Provisions à court terme pour autre activité d’exploitation
-Provisions à court terme pour engagements de prévoyance
-Provisions à court terme pour charges financières
-Provisions à court terme du compte des investissements
-
-7
-
-170.511-A1
-
-Compte
 20580
 20581
 20582
 20586
 20588
 2059
+20590
 206
 2060
 20608
-2061
-20618
 2062
 20628
 2063
+20638
 2064
 20648
 2067
-20678
 2069
 208
 2081
@@ -3018,83 +3382,81 @@ Compte
 20881
 20882
 20886
+
+170.511-A1
+Désignation
+Part à court terme des dettes de leasing à long terme
+Instruments financiers dérivés
+Autres engagements financiers à court terme envers des tiers
+Passifs de régularisation
+Charges de personnel
+Charges de biens et services et autres charges d'exploitation
+Impôts
+Transferts du compte de résultats
+Charges financières / revenus financiers
+Autres revenus d'exploitation
+Passifs de régularisation, compte des investissements
+Provisions à court terme
+Provisions à court terme pour des prestations supplémentaires du personnel
+Provisions à court terme pour autres prétentions du personnel
+Provisions à court terme pour procès
+Provisions à court terme pour les dommages non assurés
+Provisions à court terme pour cautions et garanties
+Provisions à court terme pour d'autres activités d'exploitation
+Provisions à court terme pour engagements de prévoyance
+Provisions à court terme pour charges financières
+Provisions à court terme du compte des investissements
+Provisions à court terme pour des immobilisations corporelles du compte des investissements
+Provisions à court terme pour des investissements pour le compte de tiers
+Provisions à court terme pour des immobilisations incorporelles
+Provisions à court terme pour des subventions d'investissement
+Provisions à court terme pour des investissements extraordinaires
+Autres provisions à court terme
+Provisions à court terme pour répartitions fiscales
+Engagements financiers à long terme
+Hypothèques
+Hypothèques, créanciers étrangers
+Bons de caisse
+Bons de caisse, créanciers étrangers
+Emprunts
+Emprunts, créanciers étrangers
+Prêts, reconnaissances de dettes
+Prêts à long terme, créanciers étrangers
+Contrats de leasing
+Autres engagements financiers à long terme
+Provisions à long terme
+Provisions à long terme pour les prétentions du personnel
+Provisions à long terme pour procès
+Provisions à long terme pour les dommages non assurés
+Provisions à long terme pour cautions et garanties
+Provisions à long terme pour d'autres activités d'exploitation
+Provisions à long terme pour engagements de prévoyance
+Provisions à long terme pour charges financières
+Provisions à long terme du compte des investissements
+Provisions à long terme pour des immobilisations corporelles du compte des investissements
+Provisions à long terme pour des investissements pour le compte de tiers
+Provisions à long terme pour des immobilisations incorporelles
+Provisions à long terme pour des subventions d'investissement
+
+8
+Compte
 20888
 2089
+20890
 209
 2090
 2091
+20910
+2092
 29
 290
 2900
+29000
 29001
 29002
 29003
 29004
-291
-2910
-2911
-29110
 292
-
-Désignation
-Provisions à court terme pour des immobilisations corporelles du compte des
-investissements
-Provisions à court terme pour des investissements pour le compte de tiers
-Provisions à court terme pour des immobilisations incorporelles
-Provisions à court terme pour des subventions d’investissement
-Provisions à court terme pour des investissements extraordinaires
-Autres provisions à court terme
-Engagements financiers à long terme
-Hypothèques
-Hypothèques, créanciers étrangers
-Reconnaissances de dettes
-Reconnaissances de dettes, créanciers étrangers
-Bons de caisse
-Bons de caisse, créanciers étrangers
-Emprunts
-Prêts
-Prêts à long terme, créanciers étrangers
-Contrats de leasing
-Contrats de leasing à long terme avec l’étranger
-Autres engagements financiers à long terme
-Provisions à long terme
-Provisions pour les prétentions à long terme du personnel
-Provisions pour procès
-Provisions pour les dommages non assurés
-Provisions pour cautions et garanties
-Provisions provenant d’une autre activité d’exploitation
-Provisions pour engagements de prévoyance
-Provisions pour charges financières
-Provisions du compte des investissements
-Provisions à long terme pour des immobilisations corporelles du compte des
-investissements
-Provisions à long terme pour des investissements pour le compte de tiers
-Provisions à long terme pour des immobilisations incorporelles
-Provisions à long terme pour des subventions d’investissement
-Provisions à long terme pour des investissements extraordinaires
-Autres provisions à long terme du compte de résultats
-Engagements envers les financements spéciaux et les fonds enregistrés comme
-capitaux de tiers
-Engagements envers les financements spéciaux enregistrés comme capitaux de tiers
-Engagements envers les fonds enregistrés comme capitaux de tiers
-Capitaux propres
-Financements spéciaux, engagements (+) et avances (–)
-Financements spéciaux enregistrés comme capitaux propres
-Financement spécial, station de pompage
-Financement spécial, traitement des eaux usées
-Financement spécial, élimination des déchets
-Financement spécial, centrale électrique
-Fonds
-Fonds enregistrés comme capitaux propres
-Legs et fondations sans personnalité juridique enregistrés comme capitaux propres
-Libéralités affectées
-Réserves provenant de l’enveloppe budgétaire
-
-8
-
-170.511-A1
-
-Compte
 2920
 293
 2930
@@ -3103,28 +3465,60 @@ Compte
 29302
 29303
 29304
+294
+2940
+29400
 296
 2960
+29600
+29601
 2961
+298
+2980
 299
 2990
 2999
 
+170.511-A1
 Désignation
-Réserves provenant de l’enveloppe budgétaire
+Provisions à long terme pour des investissements extraordinaires
+Autres provisions à long terme du compte de résultats
+Provisions à long terme pour répartitions fiscales
+Engagements envers les financements spéciaux et les fonds enregistrés comme capitaux de
+tiers
+Engagements envers les financements spéciaux enregistrés comme capitaux de tiers
+Engagements envers les fonds enregistrés comme capitaux de tiers
+Contributions de remplacement pour abris
+Engagements envers les legs et fondations sans personnalité juridique propre enregistrés
+comme capitaux de tiers
+Capitaux propres
+Financements spéciaux, engagements (+) et avances (-)
+Financements spéciaux enregistrés comme capitaux propres
+Financement spécial, service du feu xy
+Financement spécial, alimentation en eau
+Financement spécial, traitement des eaux usées
+Financement spécial, gestion des déchets
+Financement spécial, électricité
+Réserves provenant de l'enveloppe budgétaire
+Réserves provenant de l'enveloppe budgétaire
 Préfinancements
 Préfinancements
 Compte général
-Station de pompage
-Traitement des eaux usées
-Elimination des déchets
-Centrale électrique
-Réserve liée à la réévaluation du patrimoine
-financier
-Réserve liée à la réévaluation du patrimoine
-financier
+Alimentation en eau, maintien de la valeur
+Traitement des eaux usées, maintien de la valeur
+Gestion des déchets, maintien de la valeur
+Electricité, maintien de la valeur
+Réserves
+Réserve de politique financière
+Amortissements supplémentaires
+Réserve liée à la réévaluation du patrimoine financier
+Réserve liée à la réévaluation du patrimoine financier
+Réserve liée à la réévaluation du patrimoine financier
+Réserve de fluctuation
 Réserve de valeur marchande sur instruments financiers
-Excédent/découvert du bilan
+Autres capitaux propres
+Autres capitaux propres
+Excédent / découvert du bilan
 Résultat annuel
 Résultats cumulés des années précédentes
 
@@ -3132,49 +3526,51 @@ Résultats cumulés des années précédentes
 
 170.511-A2
 
-Annexe 2: Plan comptable: classification fonctionnelle
-(état au 01.01.2013)
+Annexe 2
+(état au 01.05.2016)
 
-Annexe 2.1: plan comptable des collectivités de droit public au
-sens de l’article 2, alinéa 1, lettres a à i LCo
-Classification fonctionnelle: 4 chiffres; modèle: 9999
-Les groupes de matières de 1 à 3 chiffres sont obligatoires.
-Si le 4e chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4e position peuvent
-être librement définis (recommandation pour les organisations régionales: chiffres 6 à 9).
+Plan comptable: classification fonctionnelle
+Annexe 2.1: plan comptable des collectivités de droit public au sens de l’article
+2, alinéa 1, lettres a à i LCo
+Structure des comptes: 4 chiffres; modèle: 9999
+Les fonctions de 1 à 3 chiffres sont obligatoires.
+e
+e
+Si le 4 chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4 position peuvent
+être librement définis (recommandation pour les organisations régionales:
+chiffres 6 à 9).
+Composition des comptes (avec le groupe de matières): xxxx.xxxx.xx
 Fonction
-
-Désignation
-
 0
-
-Administration générale
-
 01
 011
 0110
 012
 0120
 02
+021
+0210
 022
 0220
 029
 0290
 
+Désignation
+Administration générale
 Législatif et exécutif
 Législatif
 Législatif
 Exécutif
 Exécutif
 Services généraux
+Administration des finances et registre des impôts
+Administration des finances et registre des impôts
 Services généraux
 Services généraux
 Immeubles administratifs
 Immeubles administratifs
 
 1
-
-Ordre et sécurité publics, défense
-
 11
 111
 1110
@@ -3186,16 +3582,13 @@ Ordre et sécurité publics, défense
 14
 140
 1400
+1402
 15
 150
 1500
 1506
-16
-161
-1610
-162
-1620
 
+Ordre et sécurité publics, défense
 Sécurité publique
 Police
 Police
@@ -3207,34 +3600,37 @@ Justice
 Questions juridiques
 Questions juridiques
 Questions juridiques
+Protection de l’enfant et de l’adulte
 Service du feu
 Service du feu
 Service du feu
 Service du feu, organisation régionale
-Défense
-Défense militaire
-Défense militaire
-Défense civile
-Protection civile
 
 2
 
 170.511-A2
 
 Fonction
+16
+161
+1610
+162
+1620
 1621
 1626
 1627
 
 Désignation
+Défense
+Défense militaire
+Défense militaire
+Défense civile
+Protection civile
 Etat-major communal de conduite
 Organisation régionale de protection civile
 Etat-major régional de conduite
 
 2
-
-Formation
-
 21
 211
 2110
@@ -3270,8 +3666,9 @@ Formation
 2990
 2991
 
+Formation
 Scolarité obligatoire
-Cycle d’entrée
+Cycle d'entrée
 Ecole enfantine
 Cycle élémentaire
 Degré primaire
@@ -3289,7 +3686,7 @@ Direction et administration des écoles
 Bibliothèque scolaire
 Manifestations scolaires
 Sport scolaire facultatif
-Transport d’élèves
+Transport d'élèves
 Participation des parents
 Service social scolaire
 Ecoles spécialisées
@@ -3306,35 +3703,28 @@ Formation, autres
 Formation des adultes
 
 3
-
-Culture, sport et loisirs, Eglises
-
 31
 311
 3110
 312
+3120
+32
 
+Culture, sports et loisirs, Eglises
 Héritage culturel
 Musées et arts plastiques
 Musées et arts plastiques
-Conservation des monuments historiques
-et protection du paysage
-Conservation des monuments historiques
-et protection du paysage
+Conservation des monuments historiques et protection du paysage
+Conservation des monuments historiques et protection du paysage
 Culture, autres
-Bibliothèques
-Bibliothèques
-
-3120
-32
-321
-3210
 
 3
 
 170.511-A2
 
 Fonction
+321
+3210
 322
 3220
 329
@@ -3353,15 +3743,10 @@ Fonction
 35
 350
 3500
-3501
-3502
-3503
-3504
-3505
-3506
-3507
 
 Désignation
+Bibliothèques
+Bibliothèques
 Concerts et théâtre
 Concerts et théâtre
 Culture
@@ -3380,18 +3765,8 @@ Loisirs
 Eglises et affaires religieuses
 Eglises et affaires religieuses
 Eglises et affaires religieuses
-Autorités paroissiales
-Administration paroissiale
-Biens immobiliers de l’Eglise
-Biens mobiliers de l’Eglise
-Services de l’Eglise
-Services de l’Eglise en faveur de la jeunesse
-Travail social de l’Eglise
 
 4
-
-Santé
-
 41
 411
 4110
@@ -3416,6 +3791,7 @@ Santé
 490
 4900
 
+Santé
 Hôpitaux, établissements médico-sociaux
 Hôpitaux
 Hôpitaux
@@ -3426,9 +3802,9 @@ Soins ambulatoires
 Soins ambulatoires
 Services de sauvetage
 Services de sauvetage
-Prévention de la santé
-Abus d’alcool et de drogues
-Abus d’alcool et de drogues
+Promotion de la santé
+Prévention de l'abus d'alcool et de drogues
+Prévention de l'abus d'alcool et de drogues
 Lutte contre les maladies, autres
 Lutte contre les maladies, autres
 Service médical scolaire
@@ -3440,68 +3816,23 @@ Santé publique
 Santé publique
 Santé publique
 
-4
-
-170.511-A2
-
-Fonction
-
-Désignation
-
 5
+52
+523
+5230
+524
+5240
 
 Sécurité sociale
+Invalidité
+Foyers pour invalides
+Foyers pour invalides
+Prestations aux invalides
+Prestations aux invalides
 
+4
+Fonction
 53
-
-Vieillesse et survivants
-Assurance-vieillesse et survivants (AVS)
-Assurance-vieillesse et survivants (AVS)
-Prestations complémentaires à l’AVS/AI
-Prestations complémentaires à l’AVS/AI
-Prestations aux retraités
-Prestations aux retraités
-Appartements pour personnes âgées
-Appartements pour personnes âgées
-Prestations de vieillesse
-Prestations de vieillesse
-Famille et jeunesse
-Avance et recouvrement des pensions alimentaires
-Avance et recouvrement des pensions alimentaires
-Protection de la jeunesse
-Protection de la jeunesse (en général)
-Foyers pour enfants et adolescents
-Animation de jeunesse
-Prestations aux familles
-Prestations aux familles (en général)
-Crèches et garderies
-Accueil familial de jour
-Chômage
-Prestations aux chômeurs
-Prestations aux chômeurs
-Chômage
-Chômage
-Construction de logements sociaux
-Construction de logements sociaux
-Construction de logements sociaux
-Aide sociale et asile
-Aides supplémentaires
-Aides supplémentaires
-Allocations selon décret
-Aide matérielle
-Aide matérielle légale
-Aide matérielle à bien plaire
-Asile
-Asile
-Aide sociale
-Aide sociale
-Service social régional
-Actions d’entraide sociale
-Actions d’entraide dans le pays
-Actions d’entraide dans le pays
-Actions d’entraide à l’étranger
-Actions d’entraide à l’étranger
-
 531
 5310
 532
@@ -3513,6 +3844,8 @@ Actions d’entraide à l’étranger
 535
 5350
 54
+541
+5410
 543
 5430
 544
@@ -3522,6 +3855,7 @@ Actions d’entraide à l’étranger
 545
 5450
 5451
+5452
 5458
 55
 552
@@ -3543,24 +3877,73 @@ Actions d’entraide à l’étranger
 579
 5790
 5796
+5799
 59
 592
 5920
 593
 5930
 
+170.511-A2
+Désignation
+Vieillesse et survivants
+Assurance-vieillesse et survivants (AVS)
+Assurance-vieillesse et survivants (AVS)
+Prestations complémentaires à l'AVS / AI
+Prestations complémentaires à l'AVS / AI
+Prestations aux retraités
+Prestations aux retraités
+Logements pour personnes âgées
+Logements pour personnes âgées
+Prestations de vieillesse
+Prestations de vieillesse
+Famille et jeunesse
+Allocations familiales
+Allocations familiales
+Avance et recouvrement des pensions alimentaires
+Avance et recouvrement des pensions alimentaires
+Protection de la jeunesse
+Protection de la jeunesse (en général)
+Foyers pour enfants et adolescents
+Animation de jeunesse
+Prestations aux familles
+Prestations aux familles (en général)
+Crèches et garderies
+Accueil familial de jour
+Association d'accueil familial de jour
+Chômage
+Prestations aux chômeurs
+Prestations aux chômeurs
+Chômage
+Chômage
+Logements sociaux
+Logements sociaux
+Logements sociaux
+Aide sociale et asile
+Aides supplémentaires
+Aides supplémentaires
+Allocations selon décret
+Aide matérielle
+Aide matérielle légale
+Aide matérielle à bien plaire
+Asile
+Asile
+Aide sociale
+Aide sociale
+Service social régional
+Compensation des charges de l'aide sociale
+Actions d’entraide sociale
+Actions d’entraide en Suisse
+Actions d’entraide en Suisse
+Actions d’entraide à l’étranger
+Actions d’entraide à l’étranger
+
 5
 
 170.511-A2
 
 Fonction
-
-Désignation
-
 6
-
-Transports
-
 61
 613
 6130
@@ -3595,6 +3978,8 @@ Transports
 640
 6400
 
+Désignation
+Transports et télécommunications
 Circulation routière
 Routes cantonales, autres
 Routes cantonales
@@ -3605,14 +3990,14 @@ Routes privées
 Routes privées
 Routes, autres
 Routes, autres
-Centre d’entretien
+Centre d'entretien
 Transports publics
 Infrastructures ferroviaires
 Infrastructures ferroviaires
 Trafic régional
 Trafic régional
-Trafic d’agglomération
-Trafic d’agglomération
+Trafic d'agglomération
+Trafic d'agglomération
 Transports publics
 Transports publics
 Transports publics, part de la commune
@@ -3630,10 +4015,6 @@ Télécommunications
 Télécommunications
 
 7
-
-Protection de l’environnement et aménagement du
-territoire
-
 71
 710
 7100
@@ -3647,7 +4028,11 @@ territoire
 7206
 7207
 73
+730
+7300
+7301
 
+Protection de l'environnement et aménagement du territoire
 Alimentation en eau
 Alimentation en eau
 Alimentation en eau (en général)
@@ -3657,19 +4042,19 @@ Traitement des eaux usées
 Traitement des eaux usées
 Traitement des eaux usées (en général)
 Traitement des eaux usées (entreprise communale)
-Stations d’épuration (entreprise communale)
-Equipements régionaux d’assainissement
-Station régionale d’épuration
+Station d'épuration (entreprise communale)
+Equipements régionaux d'assainissement
+Station régionale d'épuration
 Gestion des déchets
+Gestion des déchets
+Incinération des cadavres d'animaux
+Gestion des déchets (entreprise communale)
 
 6
 
 170.511-A2
 
 Fonction
-730
-7300
-7301
 7302
 7306
 7307
@@ -3678,10 +4063,11 @@ Fonction
 7410
 742
 7420
+745
+7450
 75
 750
 7500
-7501
 76
 761
 7610
@@ -3702,44 +4088,39 @@ Fonction
 7907
 
 Désignation
-Gestion des déchets
-Incinération des cadavres d’animaux
-Gestion des déchets (entreprise communale)
-Usines d’incinération des ordures ménagères (entreprise communale)
+Usines d'incinération des ordures ménagères (entreprise communale)
 Gestion régionale des déchets
-Usine régionale d’incinération des ordures ménagères
+Usine régionale d'incinération des ordures ménagères
 Aménagements
-Corrections de cours d’eau
-Corrections de cours d’eau
-Ouvrages paravalanches
-Ouvrages paravalanches
-Protection des espèces et du paysage
-Protection des espèces et du paysage
-Protection des espèces et du paysage
+Corrections de cours d'eau
+Corrections de cours d'eau
+Ouvrages de protection
+Ouvrages de protection
 Dangers naturels
+Dangers naturels
+Protection des espèces et du paysage
+Protection des espèces et du paysage
+Protection des espèces et du paysage
 Lutte contre la pollution de l’environnement
-Protection de l’air et du climat
-Protection de l’air et du climat
-Lutte contre la pollution de l’environnement
-Lutte contre la pollution de l’environnement
+Protection de l'air et du climat
+Protection de l'air et du climat
+Lutte contre la pollution de l'environnement
+Lutte contre la pollution de l'environnement
 Protection de l’environnement, autres
 Cimetières, crématoires
 Cimetières, crématoires (en général)
 Cimetières, organisations régionales
-Protection de l’environnement
-Protection de l’environnement
+Protection de l'environnement
+Protection de l'environnement
 Toilettes publiques
 Toilettes pour chiens
 Organisation du territoire
 Organisation du territoire
 Organisation du territoire (en général)
-Groupes régionaux d’aménagement
+Groupes régionaux d'aménagement
 Conférences régionales
 
 8
-
-Economie publique
-
 81
 811
 8110
@@ -3757,32 +4138,35 @@ Economie publique
 83
 830
 8300
+84
+840
 
+Économie publique
 Agriculture
 Administration, exécution et contrôle
 Administration, exécution et contrôle
 Améliorations structurelles
 Améliorations structurelles
-Améliorations de l’élevage
-Améliorations de l’élevage
+Améliorations de l'élevage
+Améliorations de l'élevage
 Améliorations de la production végétale
 Améliorations de la production végétale
-Economie alpestre
-Economie alpestre
+Agriculture de montagne
+Agriculture de montagne
 Sylviculture
 Sylviculture
 Sylviculture
 Chasse et pêche
 Chasse et pêche
 Chasse et pêche
+Tourisme
+Tourisme
 
 7
 
 170.511-A2
 
 Fonction
-84
-840
 8400
 8406
 85
@@ -3817,16 +4201,14 @@ Fonction
 
 Désignation
 Tourisme
-Tourisme
-Tourisme
 Tourisme régional
 Industrie, artisanat et commerce
 Industrie, artisanat et commerce
 Industrie, artisanat et commerce
 Promotion économique régionale
-Banques
-Banques
-Banques
+Banques et assurances
+Banques et assurances
+Banques et assurances
 Combustibles et énergie
 Electricité
 Electricité (en général)
@@ -3842,41 +4224,24 @@ Energie non électrique
 Energie non électrique (en général)
 Entreprises de chauffage à distance (entreprise communale)
 Entreprise régionale de chauffage à distance
-Combustibles
-Combustibles (en général)
-Entreprises de chauffage à distance, combustibles (entreprise communale)
-Entreprises régionales de chauffage à distance, combustibles
+Autres sources d'énergie
+Autres sources d'énergie (en général)
+Entreprises de chauffage à distance, autres sources d'énergie (entreprise communale)
+Entreprises régionales de chauffage à distance, autres sources d'énergie
 Autres exploitations artisanales
 Autres exploitations artisanales
 Autres exploitations artisanales
 
 9
-
-Finances et impôts
-
 91
-
-Impôts
-Impôts
-Impôts communaux généraux
-Impôts spéciaux
-Conventions fiscales
-Conventions fiscales
-Conventions fiscales
-Péréquation financière et compensation des charges
-Péréquation financière et compensation des charges
-Péréquation financière et compensation des charges
-Quotes-parts, autres
-Quotes-parts, autres
-Quotes-parts, autres
-Administration de la fortune et de la dette
-Intérêts
-Intérêts
-Frais d’émission
-
 910
 9100
 9101
+9102
+9103
+9104
+9105
+9106
 92
 920
 9200
@@ -3887,56 +4252,110 @@ Frais d’émission
 950
 9500
 96
+
+Finances et impôts
+Impôts
+Impôts
+Impôts communaux généraux
+Impôts spéciaux
+Taxes immobilières
+Taxes sur les chiens
+Taxes de séjour
+Taxes pour la promotion du tourisme
+Taxes des digues
+Conventions fiscales
+Conventions fiscales
+Conventions fiscales
+Péréquation financière et compensation des charges
+Péréquation financière et compensation des charges
+Péréquation financière et compensation des charges
+Quotes-parts, autres
+Quotes-parts, autres
+Quotes-parts, autres
+Administration de la fortune et de la dette
+
+8
+Fonction
 961
 9610
 962
-
-8
-
-170.511-A2
-
-Fonction
 9620
 963
 9630
+9635
 969
 9690
+9695
+97
+971
+9710
 99
 990
 9900
+9901
 995
 9950
 999
 9990
 
+170.511-A2
 Désignation
+Intérêts
+Intérêts
+Frais d’émission
 Frais d’émission
 Biens-fonds du patrimoine financier
 Biens-fonds du patrimoine financier
+Domaines
 Patrimoine financier
 Patrimoine financier
+Biens bourgeois
+Redistributions
+Redistributions liées à la taxe sur le CO2
+Redistributions liées à la taxe sur le CO2
 Postes non répartis
 Postes non répartis
-Postes non répartis
+Postes non répartis, article 84 OCo
+Amortissement du patrimoine administratif existant
 Charges et revenus neutres
 Charges et revenus neutres
 Clôture
 Clôture
 
-Annexe 2.2: plan comptable des conférences régionales au sens de
-l’article 2, alinéa 1, lettre k LCo
-Classification fonctionnelle: 4 chiffres; modèle: 9999
-Les groupes de matières de 1 à 3 chiffres sont obligatoires.
-Si le 4e chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4e position peuvent
-être librement définis (recommandation pour les organisations régionales: chiffres 6 à 9).
+Paroisses générales et paroisses
 Fonction
+3500
+3501-3599
 
 Désignation
+Eglises et affaires religieuses
+Classification fonctionnelle à la disposition des paroisses
 
+Groupe de
+matières
+3198
+
+Désignation
+Tâches des Eglises
+
+Pour le surplus, les directives de codification comptable générales sont applicables.
+
+9
+
+170.511-A2
+
+Annexe 2.2: plan comptable des conférences régionales au sens de l’article 2,
+alinéa 1, lettre k LCo
+Structure des comptes: 4 chiffres; modèle: 9999
+Les fonctions de 1 à 3 chiffres sont obligatoires.
+e
+e
+Si le 4 chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4 position peuvent
+être librement définis (recommandation pour les organisations régionales:
+chiffres 6 à 9).
+Composition des comptes (avec le groupe de matières): xxxx.xxxx.xx
+Fonction
 0
-
-Administration de la conférence régionale
-
 01
 013
 0130
@@ -3948,6 +4367,8 @@ Administration de la conférence régionale
 022
 0220
 
+Désignation
+Administration de la conférence régionale
 Organes de la conférence régionale
 Assemblée régionale
 Assemblée régionale
@@ -3960,9 +4381,6 @@ Secrétariat
 Secrétariat
 
 2
-
-Formation
-
 21
 210
 2100
@@ -3972,49 +4390,37 @@ Formation
 2140
 
 Formation
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (sous-région)
-Planification/développement (sous-région)
+Formation
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+Planification / développement (sous-région)
+Planification / développement (sous-région)
 
 3
-
-Culture
-
 32
 320
 3200
-
-Promotion des activités culturelles
-Coordination/administration
-Coordination/administration
-
-9
-
-170.511-A2
-
-Fonction
 323
 3230
 324
 3240
 325
-3225
+3250
 
-Désignation
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (sous-région)
-Planification/développement (sous-région)
-Projets régionaux d’encouragement des activités culturelles
-Projets régionaux d’encouragement des activités culturelles
+Culture
+Promotion des activités culturelles
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+Planification / développement (sous-région)
+Planification / développement (sous-région)
+Projets régionaux d'encouragement des activités culturelles
+Projets régionaux d'encouragement des activités culturelles
 
 5
-
-Domaine social
-
 57
 570
 5700
@@ -4023,18 +4429,21 @@ Domaine social
 574
 5740
 
+Domaine social
 Aide sociale
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (sous-région)
-Planification/développement (sous-région)
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+Planification / développement (sous-région)
+Planification / développement (sous-région)
 
+10
+
+170.511-A2
+
+Fonction
 6
-
-Transports et organistation du territoire
-
 65
 650
 6500
@@ -4062,69 +4471,56 @@ Transports et organistation du territoire
 6733
 6734
 6735
-
-Transports et urbanisation
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (sous-région)
-Planification/développement (sous-région)
-Organisation du territoire
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Extraction de matériaux, décharges et transports (EDT)
-Paysage
-Projets d’entretien du paysage
-Planification/développement (sous-région)
-Planification/développement (sous-région)
-Transports
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (région): transports en général
-Planification/développement (région): TP
-Planification/développement (région): TIM
-Planification/développement (région): mobilité douce
-Planification/développement (région): pistes
-cyclables et itinéraires VTT
-Planification/développement (sous-région)
-Planification/développement (sous-région)
-Planification/développement (sous-région): transports en général
-Planification/développement (sous-région): TP
-Planification/développement (sous-région): TIM
-
 674
 6740
 6741
 6742
 6743
-
-10
-
-170.511-A2
-
-Fonction
 6744
 6745
 675
 6750
 
 Désignation
-Planification/développement (sous-région):
-mobilité douce
-Planification/développement (sous-région):
-pistes cyclables et itinéraires VTT
+Transports et organisation du territoire
+Transports et urbanisation
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+Planification / développement (sous-région)
+Planification / développement (sous-région)
+Organisation du territoire
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+EDT
+Paysage
+Projets d'entretien du paysage
+Planification / développement (sous-région)
+Planification / développement (sous-région)
+Transports
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+Planification / développement (région): transports en général
+Planification / développement (région): TP
+Planification / développement (région): TIM
+Planification / développement (région): mobilité douce
+Planification / développement (région): pistes cyclables et itinéraires VTT
+Planification / développement (sous-région)
+Planification / développement (sous-région)
+Planification / développement (sous-région): transports en général
+Planification / développement (sous-région): TP
+Planification / développement (sous-région): TIM
+Planification / développement (sous-région): mobilité douce
+Planification / développement (sous-région): pistes cyclables et itinéraires VTT
 TP, offres complémentaires régionales
 TP, offres complémentaires régionales
 
 7
-
-Energie et environnement
-
 71
 716
 7160
@@ -4132,22 +4528,33 @@ Energie et environnement
 720
 7200
 
+Energie et environnement
 Energie
-Conseil en matière d’énergie
-Conseil en matière d’énergie
+Conseil en matière d'énergie
+Conseil en matière d'énergie
 Environnement
 Environnement
 Environnement
 
 8
-
-Economie publique
-
 84
 840
 8400
 843
 8430
+
+Économie publique
+Politique économique
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+
+11
+
+170.511-A2
+
+Fonction
 844
 8440
 88
@@ -4160,65 +4567,61 @@ Economie publique
 885
 8850
 
-Politique économique
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (sous-région)
-Planification/développement (sous-région)
+Désignation
+Planification / développement (sous-région)
+Planification / développement (sous-région)
 Politique régionale
-Coordination/administration
-Coordination/administration
-Planification/développement (région)
-Planification/développement (région)
-Planification/développement (sous-région)
-Planification/développement (sous-région)
-Développement de l’agglomération
-Développement de l’agglomération
+Coordination / administration
+Coordination / administration
+Planification / développement (région)
+Planification / développement (région)
+Planification / développement (sous-région)
+Planification / développement (sous-région)
+Développement de l'agglomération
+Développement de l'agglomération
+
+9
+99
+999
+9990
+
+Finances et impôts
+Postes non répartis
+Clôture
+Clôture
 
 1
 
 170.511-A3
 
-Annexe 3: Plan comptable: compte de résultats – groupes de matières
-(état au 01.01.2013)
+Annexe 3
+(état au 01.05.2016)
 
-Comptes détaillés: 4 + 2 chiffres; modèle: 9999.99
+Plan comptable: compte de résultats selon les groupes de matières
+Structure des comptes: 4 + 2 chiffres; modèle: 9999.99
 Les groupes de matières de 1 à 4 chiffres ont une portée obligatoire générale.
-Diminution de charges: chiffre 9 au niveau du sous-compte.
+Diminution de charges: chiffre x9 au niveau du sous-compte.
 Dans certains cas exceptionnels, un groupe de matières de 5 chiffres est impérativement prescrit.
+Composition des comptes (avec le groupe de matières): xxxx.xxxx.xx
 Groupe de matières
-
-Désignation
-
 3
-
-Charges
-
 30
 300
 3000
 3001
 301
 3010
-3010.0
 302
 3020
-3020.0
 303
 3030
-3030.0
 304
 3040
-3040.0
 3042
 3043
 3049
 305
 3050
-3050.0
-3051
 3052
 3053
 3054
@@ -4229,52 +4632,53 @@ Charges
 3060
 3061
 3062
-
-Charges de personnel
-Autorités et commissions
-Traitements, indemnités journalières et jetons de présence des membres des autorités
-et des commissions
-Paiements à des membres des autorités et des commissions (ne faisant pas partie du
-salaire déterminant)
-Traitements du personnel administratif et d’exploitation
-Traitements du personnel administratif et d’exploitation
-Traitements du personnel administratif et d’exploitation
-Traitements des enseignants
-Traitements des enseignants
-Traitements des enseignants
-Travailleurs temporaires
-Travailleurs temporaires
-Indemnités pour travailleurs temporaires
-Allocations
-Allocations pour enfants et allocations de formation
-Allocations pour enfants et allocations de formation
-Indemnités de repas
-Indemnités de logement
-Autres allocations
-Cotisations de l’employeur
-Cotisations AVS, AI, APG, AC de l’employeur, frais administratifs
-Cotisations AVS, AI, APG, AC de l’employeur, frais administratifs
-Cotisations de l’employeur aux caisses de pension propres
-Cotisations de l’employeur à d’autres caisses de pension
-Cotisations de l’employeur aux assurances-accidents
-Cotisations de l’employeur aux caisses de compensation pour allocations familiales
-Cotisations de l’employeur aux assurances d’indemnités journalières en cas de
-maladie
-Cotisations de l’employeur pour les primes des caisses-maladie
-Autres cotisations de l’employeur
-Prestations de l’employeur
-Pensions
-Rentes ou parts de rente
-Allocations de renchérissement sur rentes et parts de rentes
-
-2
-Groupe de matières
 3063
 3064
 3069
 309
 3090
 3091
+
+Désignation
+Charges
+Charges de personnel
+Autorités et commissions
+Traitements, indemnités journalières et jetons de présence des membres des
+autorités et des commissions
+Paiements à des membres des autorités et des commissions
+Traitements du personnel administratif et d'exploitation
+Traitements du personnel administratif et d'exploitation
+Traitements des enseignants
+Traitements des enseignants
+Travailleurs temporaires
+Travailleurs temporaires
+Allocations
+Allocations pour enfants et allocations de formation
+Indemnités de repas
+Indemnités de logement
+Autres allocations
+Cotisations de l'employeur
+Cotisations AVS, AI, APG, AC de l'employeur, frais administratifs
+Cotisations de l'employeur aux caisses de pension
+Cotisations de l'employeur aux assurances-accidents
+Cotisations de l'employeur à la caisse de compensation pour allocations familiales
+Cotisations de l'employeur aux assurances d'indemnités journalières en cas de
+maladie
+Cotisations de l'employeur pour les primes de caisses-maladie
+Autres cotisations de l'employeur
+Prestations de l'employeur
+Pensions
+Rentes ou parts de rente
+Allocations de renchérissement supportées par la collectivité
+Rentes d'accident et successions de rentes
+Rentes transitoires ou de raccordement
+Autres prestations de l’employeur
+Autres charges de personnel
+Formation et perfectionnement du personnel
+Recrutement du personnel
+
+2
+Groupe de matières
 3099
 31
 310
@@ -4321,70 +4725,70 @@ Groupe de matières
 3151
 3153
 3156
-
-170.511-A3
-Désignation
-Rentes d’accident et successions de rentes
-Rentes transitoires ou de raccordement
-Autres prestations de l’employeur
-Autres charges de personnel
-Formation et perfectionnement du personnel
-Recrutement du personnel
-Autres charges de personnel
-Charges de biens et services et autres charges d’exploitation
-Charges de matériel et de marchandises
-Matériel de bureau
-Matériel d’exploitation, fournitures
-Imprimés, publications
-Littérature spécialisée, magazines
-Matériel didactique
-Denrées alimentaires
-Matériel médical
-Autres charges de matériel et de marchandises
-Immobilisations ne pouvant être portées à l’actif
-Acquisition de meubles, machines et appareils de bureau
-Acquisition de machines, appareils, véhicules et outils
-Acquisition de vêtements, linge, rideaux
-Acquisition de matériel informatique
-Acquisition de bétail
-Acquisition d’appareils et d’instruments médicaux
-Immobilisations incorporelles
-Autres immobilisations ne pouvant être portées à l’actif
-Alimentation et élimination
-Alimentation et élimination
-Prestations de services et honoraires
-Prestations de services de tiers
-Planifications et projections de tiers
-Honoraires de conseillers externes, experts, spécialistes, etc.
-Charges d’utilisation pour l’informatique
-Primes d’assurance de choses
-Charges de prestations de services pour personnes en garde
-Honoraires pour l’activité médicale privée
-Impôts et taxes
-Cours, examens et conseils
-Examens de fin d’apprentissage
-Travaux de gros entretien
-Entretien des terrains
-Entretien des routes/voies de communication
-Entretien des ouvrages d’aménagement des eaux
-Entretien d’autres ouvrages de génie civil
-Entretien des terrains bâtis et bâtiments
-Entretien des forêts
-Entretien d’autres immobilisations corporelles
-Entretien des biens mobiliers et immobilisations incorporelles
-Entretien de meubles, machines et appareils de bureau
-Entretien de machines, appareils, véhicules et outils
-Entretien de matériel informatique
-Entretien d’appareils et d’instruments médicaux
-
-3
-Groupe de matières
 3158
 3159
 316
 3160
 3161
 3162
+
+170.511-A3
+Désignation
+Autres charges de personnel
+Charges de biens et services et autres charges d'exploitation
+Charges de matériel et de marchandises
+Matériel de bureau
+Matériel d'exploitation, fournitures
+Imprimés, publications
+Littérature spécialisée, magazines
+Matériel didactique
+Denrées alimentaires
+Matériel médical
+Autres charges de matériel et de marchandises
+Immobilisations ne pouvant être portées à l'actif
+Meubles et appareils de bureau
+Machines, appareils et véhicules
+Vêtements, linge, rideaux
+Matériel informatique
+Bétail
+Appareils médicaux
+Immobilisations incorporelles
+Autres immobilisations ne pouvant être portées à l'actif
+Alimentation et élimination, biens-fonds PA
+Alimentation et élimination, biens-fonds PA
+Prestations de services et honoraires
+Prestations de services de tiers
+Planifications et projections de tiers
+Honoraires de conseillers externes, experts, spécialistes, etc.
+Charges d'utilisation pour l'informatique
+Primes d'assurance de choses
+Charges de prestations de services pour personnes en garde
+Honoraires pour l'activité médicale privée
+Impôts et taxes
+Cours, examens et conseils
+Examens de fin d'apprentissage
+Gros entretien et entretien courant
+Entretien des terrains
+Entretien des routes / voies de communication
+Entretien des ouvrages d'aménagement des eaux
+Entretien d'autres ouvrages de génie civil
+Entretien des terrains bâtis et bâtiments
+Entretien des forêts
+Entretien des autres immobilisations corporelles
+Entretien des biens mobiliers et immobilisations incorporelles
+Entretien de meubles et d'appareils de bureau
+Entretien de machines, appareils, véhicules et outils
+Entretien de matériel informatique
+Entretien d'appareils médicaux
+Entretien des immobilisations incorporelles
+Entretien des autres biens mobiliers
+Loyers, leasing, fermages, taxes d'utilisation
+Loyers et fermages des biens-fonds
+Loyers, frais d'utilisation des immobilisations
+Mensualités de leasing opérationnel
+
+3
+Groupe de matières
 3169
 317
 3170
@@ -4425,37 +4829,37 @@ Groupe de matières
 3321.0
 3321.1
 3321.9
-339
-3390
 34
 340
 3400
 3401
+3406
+3409
+341
+3410
+3410.0
+3410.1
+3410.2
+3410.9
 
 170.511-A3
 Désignation
-Entretien des immobilisations incorporelles
-Entretien d’autres biens mobiliers
-Loyers, leasing, fermages, taxes d’utilisation
-Loyers et fermages des biens-fonds
-Loyers, frais d’utilisation des biens mobiliers
-Mensualités de leasing opérationnel
-Autres loyers et frais d’utilisation
+Autres loyers et frais d'utilisation
 Indemnisations
 Frais de déplacement et autres frais
 Excursions, voyages scolaires et camps
 Rectifications sur créances
 Rectifications sur créances
 Pertes sur créances effectives
-Diverses charges d’exploitation
+Diverses charges d'exploitation
 Prestations en dommages-intérêts
-Indemnisation de droits
-Autres charges d’exploitation
+Indemnisation de tiers bénéficiaires de droits
+Autres charges d'exploitation
 Amortissements du patrimoine administratif
-Immobilisations corporelles du PA
+Immobilisations corporelles PA
 Amortissements planifiés, immobilisations corporelles
-Amortissements planifiés, terrains PA
-Amortissements planifiés, routes/voies de communication PA
+Amortissements planifiés, terrains PA non bâtis
+Amortissements planifiés, routes / voies de communication PA
 Amortissements planifiés, aménagement des eaux PA
 Amortissements planifiés, autres ouvrages de génie civil PA
 Amortissements planifiés, terrains bâtis PA
@@ -4463,8 +4867,8 @@ Amortissements planifiés, forêts PA
 Amortissements planifiés, biens mobiliers PA
 Amortissements planifiés, autres immobilisations corporelles PA
 Amortissements non planifiés, immobilisations corporelles
-Amortissements non planifiés, terrains PA
-Amortissements non planifiés, routes/voies de communication PA
+Amortissements non planifiés, terrains PA non bâtis
+Amortissements non planifiés, routes / voies de communication PA
 Amortissements non planifiés, aménagement des eaux PA
 Amortissements non planifiés, autres ouvrages de génie civil PA
 Amortissements non planifiés, terrains bâtis PA
@@ -4474,29 +4878,27 @@ Amortissements non planifiés, autres immobilisations corporelles PA
 Amortissements des immobilisations incorporelles
 Amortissements planifiés, immobilisations incorporelles
 Amortissements planifiés, logiciels
-Amortissements planifiés, licences, droits d’utilisation, droits des marques
+Amortissements planifiés, licences, droits d'utilisation, droits des marques
 Amortissements planifiés, autres immobilisations incorporelles
 Amortissements non planifiés, immobilisations incorporelles
 Amortissements non planifiés, logiciels
-Amortissements non planifiés, licences, droits d’utilisation, droits des marques
+Amortissements non planifiés, licences, droits d'utilisation, droits des marques
 Amortissements non planifiés, autres immobilisations incorporelles
-Amortissement du découvert du bilan
-Amortissement du découvert du bilan
 Charges financières
-Charges d’intérêts
+Charges d'intérêts
 Intérêts passifs des engagements courants
 Intérêts passifs des engagements financiers à court terme
+Intérêts passifs des engagements financiers à long terme
+Autres intérêts passifs
+Pertes en capital
+Pertes en capital sur les placements financiers PF
+Pertes en capital sur les actions et les parts sociales PF
+Pertes en capital sur les placements à intérêts PF
+Pertes réalisées sur les créances à long terme PF
+Pertes en capital sur d'autres placements financiers à long terme
 
 4
 Groupe de matières
-3406
-3409
-341
-3410
-3410.0
-3410.1
-3410.2
-3410.9
 3411
 3411.0
 3411.4
@@ -4518,9 +4920,11 @@ Groupe de matières
 350
 3500
 3501
+3502
 351
 3510
-3511
+3510.1
+3510.5
 36
 360
 3600
@@ -4539,27 +4943,24 @@ Groupe de matières
 3621.5
 3621.6
 3622
+3622.7
+363
+3630
+3631
+3632
 
 170.511-A3
 Désignation
-Intérêts passifs des engagements financiers à long terme
-Autres intérêts passifs
-Pertes de change réalisées
-Pertes de change réalisées sur les placements financiers PF
-Pertes de change réalisées sur les actions et les parts sociales PF
-Pertes de change réalisées sur des placements à intérêts PF
-Pertes réalisées sur les créances à long terme PF
-Pertes de change réalisées sur d’autres placements financiers à long terme
 Pertes réalisées sur les immobilisations corporelles PF
 Pertes réalisées sur les terrains PF
 Pertes réalisées sur les bâtiments PF
 Pertes réalisées sur les biens mobiliers PF
 Pertes réalisées sur les autres immobilisations corporelles PF
 Pertes de change sur monnaies étrangères
-Frais d’acquisition de capitaux et frais administratifs
+Frais d'acquisition de capitaux et frais administratifs
 Acquisition et administration de capitaux
 Charges pour biens-fonds, patrimoine financier
-Travaux de gros entretien, biens-fonds PF
+Gros entretien, biens-fonds PF
 Entretien courant, biens-fonds PF
 Autres charges des biens-fonds PF
 Rectifications, immobilisations PF
@@ -4568,12 +4969,16 @@ Rectifications, immobilisations corporelles PF
 Différentes charges financières
 Autres charges financières
 Attributions aux fonds et financements spéciaux
-Attributions aux fonds et financements spéciaux enregistrés comme capitaux de tiers
+Attributions aux fonds et financements spéciaux enregistrés comme capitaux de
+tiers
 Attributions aux financements spéciaux enregistrés comme capitaux de tiers
 Attributions aux fonds enregistrés comme capitaux de tiers
-Attributions aux fonds et financements spéciaux enregistrés comme capitaux propres
+Attributions aux legs et fondations des capitaux de tiers
+Attributions aux fonds et financements spéciaux enregistrés comme capitaux
+propres
 Attributions aux financements spéciaux enregistrés comme capitaux propres
-Attributions aux fonds enregistrés comme capitaux propres
+Attributions aux financements spéciaux enregistrés comme capitaux propres
+Attributions aux financements spéciaux enregistrés comme capitaux propres
 Charges de transfert
 Quotes-parts de revenus destinées à des tiers
 Quotes-parts de revenus destinées à la Confédération
@@ -4593,20 +4998,14 @@ Contributions de la péréquation financière au canton
 Contributions de la compensation des charges au canton
 Péréquation financière et compensation des charges – communes et syndicats de
 communes
+Réduction des disparités
+Subventions à des collectivités et à des tiers
+Subventions à la Confédération
+Subventions aux cantons et aux concordats
+Subventions aux communes et aux syndicats de communes
 
 5
-
-170.511-A3
-
 Groupe de matières
-3622.7
-3622.8
-3624
-363
-3630
-3631
-3632
-3633
 3634
 3635
 3636
@@ -4614,7 +5013,6 @@ Groupe de matières
 3638
 364
 3640
-3640.0
 3640.1
 3640.2
 3640.3
@@ -4625,14 +5023,10 @@ Groupe de matières
 3640.8
 365
 3650
-3650.0
-3650.1
 3650.2
-3650.3
 3650.4
 3650.5
 3650.6
-3650.7
 3650.8
 366
 3660
@@ -4646,66 +5040,6 @@ Groupe de matières
 3660.7
 3660.8
 3661
-
-Désignation
-Contributions de la péréquation financière aux communes et aux syndicats de
-communes
-Contributions de la compensation des charges aux communes et aux syndicats de
-communes
-Contributions de la compensation des charges aux entreprises publiques
-Subventions à des collectivités et à des tiers
-Subventions à la Confédération
-Subventions aux cantons et aux concordats
-Subventions aux communes et aux syndicats de communes
-Subventions aux assurances sociales publiques
-Subventions aux entreprises publiques
-Subventions aux entreprises privées
-Subventions aux organisations privées à but non lucratif
-Subventions aux ménages
-Subventions à l’étranger
-Rectifications, prêts PA
-Rectifications, prêts PA
-Rectifications, prêts PA à la Confédération
-Rectifications, prêts PA aux cantons et aux concordats
-Rectifications, prêts PA aux communes et aux syndicats de communes
-Rectifications, prêts PA aux assurances sociales publiques
-Rectifications, prêts PA aux entreprises publiques
-Rectifications, prêts PA aux entreprises privées
-Rectifications, prêts PA aux organisations privées à but non lucratif
-Rectifications, prêts PA aux ménages
-Rectifications, prêts PA à l’étranger
-Rectifications, participations PA
-Rectifications, participations PA
-Rectifications, participations PA à la Confédération
-Rectifications, participations PA aux cantons et aux concordats
-Rectifications, participations PA aux communes et aux syndicats de communes
-Rectifications, participations PA aux assurances sociales publiques
-Rectifications, participations PA aux entreprises publiques
-Rectifications, participations PA aux entreprises privées
-Rectifications, participations PA aux organisations privées à but non lucratif
-Rectifications, participations PA aux ménages
-Rectifications, participations PA à l’étranger
-Amortissements, subventions d’investissement
-Amortissements planifiés, subventions d’investissement
-Amortissements planifiés, subventions d’investissement à la Confédération
-Amortissements planifiés, subventions d’investissement aux cantons et aux concordats
-Amortissements planifiés, subventions d’investissement aux communes et aux
-syndicats de communes
-Amortissements planifiés, subventions d’investissement aux assurances sociales
-publiques
-Amortissements planifiés, subventions d’investissement aux entreprises publiques
-Amortissements planifiés, subventions d’investissement aux entreprises privées
-Amortissements planifiés, subventions d’investissement aux organisations privées à
-but non lucratif
-Amortissements planifiés, subventions d’investissement aux ménages
-Amortissements planifiés, subventions d’investissement à l’étranger
-Amortissements non planifiés, subventions d’investissement
-
-6
-
-170.511-A3
-
-Groupe de matières
 3661.0
 3661.1
 3661.2
@@ -4715,8 +5049,70 @@ Groupe de matières
 3661.6
 3661.7
 3661.8
+
+170.511-A3
+Désignation
+Subventions aux entreprises publiques
+Subventions aux entreprises privées
+Subventions aux organisations privées à but non lucratif
+Subventions aux ménages
+Subventions à l'étranger
+Rectifications, prêts PA
+Rectifications, prêts PA
+Rectifications, prêts PA aux cantons et aux concordats
+Rectifications, prêts PA aux communes et aux syndicats de communes
+Rectifications, prêts PA aux assurances sociales publiques
+Rectifications, prêts PA aux entreprises publiques
+Rectifications, prêts PA aux entreprises privées
+Rectifications, prêts PA aux organisations privées à but non lucratif
+Rectifications, prêts PA aux ménages
+Rectifications, prêts PA à l'étranger
+Rectifications, participations PA
+Rectifications, participations PA
+Rectifications, participations PA aux communes et aux syndicats de communes
+Rectifications, participations PA aux entreprises publiques
+Rectifications, participations PA aux entreprises privées
+Rectifications, participations PA aux organisations privées à but non lucratif
+Rectifications, participations PA à l'étranger
+Amortissements, subventions d'investissement
+Amortissements planifiés, subventions d'investissement
+Amortissements planifiés, subventions d'investissement à la Confédération
+Amortissements planifiés, subventions d'investissement aux cantons et aux concordats
+Amortissements planifiés, subventions d'investissement aux communes et aux
+syndicats de communes
+Amortissements planifiés, subventions d'investissement aux assurances sociales
+publiques
+Amortissements planifiés, subventions d'investissement aux entreprises publiques
+Amortissements planifiés, subventions d'investissement aux entreprises privées
+Amortissements planifiés, subventions d'investissement aux organisations privées
+à but non lucratif
+Amortissements planifiés, subventions d'investissement aux ménages
+Amortissements planifiés, subventions d'investissement à l'étranger
+Amortissements non planifiés, subventions d'investissement
+Amortissements non planifiés, subventions d'investissement à la Confédération
+Amortissements non planifiés, subventions d'investissement aux cantons et aux
+concordats
+Amortissements non planifiés, subventions d'investissement aux communes et
+aux syndicats de communes
+Amortissements non planifiés, subventions d'investissement aux assurances
+sociales publiques
+Amortissements non planifiés, subventions d'investissement aux entreprises
+publiques
+Amortissements non planifiés, subventions d'investissement aux entreprises
+privées
+Amortissements non planifiés, subventions d'investissement aux organisations
+privées à but non lucratif
+Amortissements non planifiés, subventions d'investissement aux ménages
+Amortissements non planifiés, subventions d'investissement à l'étranger
+
+6
+
+170.511-A3
+
+Groupe de matières
 369
 3690
+3699
 37
 370
 3700
@@ -4729,193 +5125,17 @@ Groupe de matières
 3707
 3708
 38
-380
-3800
-381
-3810
-3811
 383
-3830
-3830.0
-3830.1
-3830.2
-3830.3
-3830.4
-3830.5
-3830.6
-3830.9
-3832
-3832.0
-3832.1
-3832.9
 3839
 384
-3840
 3841
-386
-
-Désignation
-Amortissements non planifiés, subventions d’investissement à la Confédération
-Amortissements non planifiés, subventions d’investissement aux cantons et aux
-concordats
-Amortissements non planifiés, subventions d’investissement aux communes et aux
-syndicats de communes
-Amortissements non planifiés, subventions d’investissement aux assurances sociales
-publiques
-Amortissements non planifiés, subventions d’investissement aux entreprises publiques
-Amortissements non planifiés, subventions d’investissement aux entreprises privées
-Amortissements non planifiés, subventions d’investissement aux organisations privées
-à but non lucratif
-Amortissements non planifiés, subventions d’investissement aux ménages
-Amortissements non planifiés, subventions d’investissement à l’étranger
-Différentes charges de transfert
-Autres charges de transfert
-Subventions à redistribuer
-Subventions à redistribuer
-Confédération
-Cantons et concordats
-Communes et syndicats de communes
-Assurances sociales publiques
-Entreprises publiques
-Entreprises privées
-Organisations privées à but non lucratif
-Ménages
-Etranger
-Charges extraordinaires
-Charges de personnel extraordinaires
-Charges de personnel extraordinaires
-Charges de biens et services et autres charges d’exploitation extraordinaires
-Charges de biens et services et autres charges d’exploitation extraordinaires
-Charges de biens et services et autres charges d’exploitation extraordinaires,
-rectifications
-Amortissements supplémentaires
-Amortissements supplémentaires, immobilisations corporelles PA
-Amortissements supplémentaires, terrains PA
-Amortissements supplémentaires, routes/voies de communication PA
-Amortissements supplémentaires, aménagement des eaux PA
-Amortissements supplémentaires, autres ouvrages de génie civil PA
-Amortissements supplémentaires, terrains bâtis PA
-Amortissements supplémentaires, forêts PA
-Amortissements supplémentaires, biens mobiliers PA
-Amortissements supplémentaires, autres immobilisations corporelles PA
-Amortissements supplémentaires, immobilisations incorporelles PA
-Amortissements supplémentaires, logiciels
-Amortissements supplémentaires, licences, droits d’utilisation, droits des marques
-Amortissements supplémentaires, autres immobilisations incorporelles
-Amortissements supplémentaires PA, non attribués
-Charges financières extraordinaires
-Charges financières extraordinaires
-Charges financières extraordinaires, rectifications extraordinaires
-Charges de transfert extraordinaires
-
-7
-
-170.511-A3
-
-Groupe de matières
-3860
-3861
-3862
-3863
-3864
-3865
-3866
-3867
-3868
-387
-3874
-3874.0
-3874.1
-3874.2
-3874.3
-3874.4
-3874.5
-3874.6
-3874.7
-3874.8
-3875
-3875.0
-3875.1
-3875.2
-3875.3
-3875.4
-3875.5
-3875.6
-3875.7
-3875.8
-3876
-3876.0
-3876.1
-3876.2
-3876.3
-3876.4
-3876.5
-
-Désignation
-Charges de transfert extraordinaires – Confédération
-Charges de transfert extraordinaires – cantons
-Charges de transfert extraordinaires – communes
-Charges de transfert extraordinaires – assurances sociales publiques
-Charges de transfert extraordinaires – entreprises publiques
-Charges de transfert extraordinaires – entreprises privées
-Charges de transfert extraordinaires – organisations privées à but non lucratif
-Charges de transfert extraordinaires – ménages
-Charges de transfert extraordinaires – étranger
-Charges de transfert extraordinaires; amortissements supplémentaires de prêts,
-participations et subventions d’investissement
-Amortissements supplémentaires, prêts PA
-Amortissements supplémentaires de prêts PA à la Confédération
-Amortissements supplémentaires de prêts PA aux cantons et aux concordats
-Amortissements supplémentaires de prêts PA aux communes et aux syndicats de
-communes
-Amortissements supplémentaires de prêts PA aux assurances sociales publiques
-Amortissements supplémentaires de prêts PA aux entreprises publiques
-Amortissements supplémentaires de prêts PA aux entreprises privées
-Amortissements supplémentaires de prêts PA aux organisations privées à but non
-lucratif
-Amortissements supplémentaires de prêts PA aux ménages
-Amortissements supplémentaires de prêts PA à l’étranger
-Amortissements supplémentaires, participations et capital social PA
-Amortissements supplémentaires de participations et de capital social PA –
-Confédération
-Amortissements supplémentaires de participations et de capital social PA – cantons et
-concordats
-Amortissements supplémentaires de participations et de capital social PA – communes
-et syndicats de communes
-Amortissements supplémentaires de participations et de capital social PA –
-assurances sociales publiques
-Amortissements supplémentaires de participations et de capital social PA – entreprises
-publiques
-Amortissements supplémentaires de participations et de capital social PA – entreprises
-privées
-Amortissements supplémentaires de participations et de capital social PA –
-organisations privées à but non lucratif
-Amortissements supplémentaires de participations et de capital social PA – ménages
-Amortissements supplémentaires de participations et de capital social PA – étranger
-Amortissements supplémentaires de subventions d’investissement PA
-Amortissements supplémentaires, subventions d’investissement à la Confédération
-Amortissements supplémentaires, subventions d’investissement aux cantons et aux
-concordats
-Amortissements supplémentaires, subventions d’investissement aux communes et aux
-syndicats de communes
-Amortissements supplémentaires, subventions d’investissement aux assurances
-sociales publiques
-Amortissements supplémentaires, subventions d’investissement aux entreprises
-publiques
-Amortissements supplémentaires, subventions d’investissement aux entreprises
-privées
-
-8
-
-170.511-A3
-
-Groupe de matières
-3876.6
-
 389
 3892
 3893
+3894
 3896
+3898
+3899
 39
 390
 3900
@@ -4935,23 +5155,41 @@ Groupe de matières
 3990
 
 Désignation
-Amortissements supplémentaires, subventions d’investissement aux organisations
-privées à but non lucratif
-Amortissements supplémentaires, subventions d’investissement aux ménages
-Amortissements supplémentaires, subventions d’investissement à l’étranger
+Différentes charges de transfert
+Autres charges de transfert
+Redistributions
+Subventions à redistribuer
+Subventions à redistribuer
+Confédération
+Cantons et concordats
+Communes et syndicats de communes
+Assurances sociales publiques
+Entreprises publiques
+Entreprises privées
+Organisations privées à but non lucratif
+Ménages
+Etranger
+Charges extraordinaires
+Amortissements supplémentaires
+Amortissements supplémentaires PA, non attribués
+Charges financières extraordinaires
+Charges financières extraordinaires, rectifications extraordinaires
 Attributions aux capitaux propres
-Attributions aux réserves provenant de l’enveloppe budgétaire
+Attributions aux réserves provenant de l'enveloppe budgétaire
 Attributions aux préfinancements des capitaux propres
+Attributions aux réserves de politique financière
 Attributions aux réserves liées à la réévaluation
+Attributions aux autres capitaux propres
+Amortissement du découvert du bilan
 Imputations internes
 Approvisionnement en matériel et en marchandises
 Imputations internes pour approvisionnement en matériel et en marchandises
 Prestations de services
 Imputations internes pour prestations de services
-Fermages, loyers, frais d’utilisation
-Imputations internes pour fermages, loyers, frais d’utilisation
-Frais administratifs et d’exploitation
-Imputations internes pour frais administratifs et d’exploitation
+Fermages, loyers, frais d'utilisation
+Imputations internes pour fermages, loyers, frais d'utilisation
+Frais administratifs et d'exploitation
+Imputations internes pour frais administratifs et d'exploitation
 Intérêts et charges financières standard
 Imputations internes pour intérêts et charges financières standard
 Amortissements planifiés et non planifiés
@@ -4962,96 +5200,62 @@ Autres imputations internes
 Autres imputations internes
 
 4
-
-Revenus
-
 40
 400
 4000
+4000.0
+4000.2
+4000.4
 
+Revenus
 Revenus fiscaux
 Impôts directs, personnes physiques
 Impôts sur le revenu, personnes physiques
-Impôts sur le revenu, personnes physiques – année fiscale
-Impôts sur le revenu, personnes physiques – années précédentes
-Rappels d’impôts sur le revenu, personnes physiques
-Répartitions fiscales, impôt sur le revenu de personnes physiques non domiciliées
-dans la commune
-Répartitions fiscales, impôt sur le revenu de personnes physiques domiciliées dans la
+Impôts sur le revenu
+Rappels d'impôts et amendes
+Répartitions fiscales, impôt sur le revenu de personnes non domiciliées dans la
 commune
-Imputation forfaitaire d’impôt, personnes physiques
-Impôts sur la fortune, personnes physiques
-Impôts sur la fortune, personnes physiques – année fiscale
-Impôts sur la fortune, personnes physiques – années précédentes
-Rappels d’impôts sur la fortune, personnes physiques
-Répartitions fiscales, impôt sur la fortune de personnes physiques non domiciliées
-dans la commune
-Répartitions fiscales, impôt sur la fortune de personnes physiques domiciliées dans la
-commune
-Impôts à la source, personnes physiques
-Taxes personnelles
-Autres impôts directs, personnes physiques
-Impôts directs, personnes morales
-Impôts sur le bénéfice, personnes morales
-Impôts sur le bénéfice, personnes morales – année fiscale
 
-3876.7
-3876.8
-
-4000.0
-4000.1
-4000.2
-4000.4
+7
+Groupe de matières
 4000.5
 4000.6
+4000.7
+4000.8
 4001
 4001.0
-4001.1
-4001.2
 4001.4
 4001.5
 4002
-4008
-4009
+4002.0
+4002.1
 401
 4010
 4010.0
-
-9
-
-170.511-A3
-
-Groupe de matières
-4010.1
 4010.2
 4010.4
 4010.5
 4010.6
+4010.7
 4011
 4011.0
-4011.1
-4011.2
 4011.4
 4011.5
 4012
 4019
 402
-4020
 4021
 4022
+4022.0
+4022.1
 4024
+4029
 403
-4030
-4031
-4032
 4033
 4039
 41
 410
 4100
-411
-4110
-4110.0
 412
 4120
 413
@@ -5060,6 +5264,63 @@ Groupe de matières
 420
 4200
 421
+
+170.511-A3
+Désignation
+Répartitions fiscales, impôt sur le revenu de personnes domiciliées dans la
+commune
+Imputation forfaitaire d'impôt, personnes physiques
+Provisions pour le partage intercommunal de l'impôt des personnes physiques
+Impôts sur les gains de loterie
+Impôts sur la fortune, personnes physiques
+Impôts sur la fortune
+Répartitions fiscales, impôt sur la fortune de personnes non domiciliées dans la
+commune
+Répartitions fiscales, impôt sur la fortune de personnes domiciliées dans la commune
+Impôts à la source, personnes physiques
+Impôts à la source
+Impôts à la source des frontaliers
+Impôts directs, personnes morales
+Impôts sur le bénéfice, personnes morales
+Impôts sur le bénéfice
+Rappels d'impôts et amendes
+Répartitions fiscales, impôt sur le bénéfice de personnes non domiciliées dans la
+commune
+Répartitions fiscales, impôt sur le bénéfice de personnes domiciliées dans la
+commune
+Imputation forfaitaire d'impôt, personnes morales
+Provisions pour le partage intercommunal de l'impôt des personnes morales
+Impôts sur le capital, personnes morales
+Impôts sur le capital
+Répartitions fiscales, impôt sur le capital de personnes non domiciliées dans la
+commune
+Répartitions fiscales, impôt sur le capital de personnes domiciliées dans la commune
+Impôts à la source, personnes morales
+Autres impôts directs, personnes morales
+Autres impôts directs
+Impôts fonciers
+Impôts sur les gains de fortune
+Impôts sur les gains immobiliers
+Taxations spéciales
+Impôts sur les successions et les donations
+Encaissement de créances fiscales amorties
+Impôts sur la possession et sur la dépense
+Taxes sur les chiens
+Autres impôts sur la propriété et sur les charges
+Revenus régaliens et de concessions
+Revenus régaliens
+Revenus régaliens
+Revenus de concessions
+Revenus de concessions
+Parts de revenus de loteries, du Sport-Toto et de paris
+Parts de revenus de loteries, du Sport-Toto et de paris
+Taxes
+Taxes d'exemption
+Taxes d'exemption
+Emoluments administratifs
+
+8
+Groupe de matières
 4210
 422
 4220
@@ -5069,64 +5330,8 @@ Groupe de matières
 4231
 424
 4240
+4240.5
 425
-
-Désignation
-Impôts sur le bénéfice, personnes morales – années précédentes
-Rappels d’impôts sur le bénéfice, personnes morales
-Répartitions fiscales, impôt sur le bénéfice de personnes morales non domiciliées dans
-la commune
-Répartitions fiscales, impôt sur le bénéfice de personnes morales domiciliées dans la
-commune
-Imputation forfaitaire d’impôt, personnes morales
-Impôts sur le capital, personnes morales
-Impôts sur le capital, personnes morales – année fiscale
-Impôts sur le capital, personnes morales – années précédentes
-Rappels d’impôts sur le capital, personnes morales
-Répartitions fiscales, impôt sur le capital de personnes morales non domiciliées dans
-la commune
-Répartitions fiscales, impôt sur le capital de personnes morales domiciliées dans la
-commune
-Impôts à la source, personnes morales
-Autres impôts directs, personnes morales
-Autres impôts directs
-Impôt anticipé (uniquement Confédération)
-Impôts fonciers
-Impôts sur les gains de fortune
-Impôts sur les successions et les donations
-Impôts sur la possession et sur la dépense
-Impôts sur les véhicules
-Impôts sur les bateaux
-Impôts sur les divertissements
-Taxes sur les chiens
-Autres impôts sur la possession et sur la dépense
-Revenus régaliens et de concessions
-Revenus régaliens
-Revenus régaliens
-Banque nationale suisse
-Part au bénéfice net de la BNS
-Part au bénéfice net de la BNS
-Revenus de concessions
-Revenus de concessions
-Parts de revenus de loteries, du Sport-Toto et de paris
-Parts de revenus de loteries, du Sport-Toto et de paris
-Taxes
-Taxes d’exemption
-Taxes d’exemption
-Emoluments administratifs
-Emoluments administratifs
-Taxes hospitalières et taxes d’EMS, pensions
-Taxes et pensions
-Paiements pour prestations particulières
-Ecolages et taxes de cours
-Ecolages
-Taxes de cours
-Taxes d’utilisation et taxes pour prestations de services
-Taxes d’utilisation et taxes pour prestations de services
-Recette sur ventes
-
-10
-Groupe de matières
 4250
 426
 4260
@@ -5168,36 +5373,36 @@ Groupe de matières
 4411.9
 4419
 442
-4420
-4429
-443
-4430
-4431
-4432
-4439
-444
-4440
-4441
-4442
 
 170.511-A3
 Désignation
+Emoluments administratifs
+Taxes hospitalières et taxes d'EMS, pensions
+Taxes et pensions
+Paiements pour prestations particulières
+Ecolages et taxes de cours
+Ecolages
+Taxes de cours
+Taxes d'utilisation et taxes pour prestations de services
+Taxes d'utilisation et taxes pour prestations de services
+Taxe de raccordement
+Recettes sur ventes
 Ventes
 Remboursements
-Remboursements de tiers
+Remboursements de tiers et participations de tiers aux frais
 Amendes
 Amendes
 Autres taxes
 Autres taxes
 Revenus divers
-Revenus d’exploitation divers
-Honoraires pour l’activité médicale privée
+Revenus d'exploitation divers
+Honoraires pour l'activité médicale privée
 Actifs saisis
-Autres revenus d’exploitation
-Inscription de prestations propres à l’actif
-Prestations propres sur immobilisations corporelles portées à l’actif
-Prestations propres sur immobilisations incorporelles portées à l’actif
-Frais de projets portés à l’actif
+Autres revenus d'exploitation
+Inscription de prestations propres à l'actif
+Prestations propres sur immobilisations corporelles portées à l'actif
+Prestations propres sur immobilisations incorporelles portées à l'actif
+Frais de projets portés à l'actif
 Variations de stocks
 Variations de stocks, produits semi-finis et finis
 Variations de stocks, travaux en cours (prestations de services)
@@ -5213,33 +5418,30 @@ Intérêts des placements financiers à long terme
 Autres intérêts du patrimoine financier
 Gains réalisés PF
 Gains provenant des ventes de placements financiers PF
-Gains provenant des ventes d’actions et de parts sociales PF
+Gains provenant des ventes d'actions et de parts sociales PF
 Gains provenant des ventes de placements à intérêts PF
-Gains provenant des ventes d’autres placements financiers à long terme PF
-Gains provenant des ventes d’immobilisations corporelles PF
+Gains provenant des ventes d'autres placements financiers à long terme PF
+Gains provenant des ventes d'immobilisations corporelles PF
 Gains provenant des ventes de terrains PF
 Gains provenant des ventes de bâtiments PF
 Gains provenant des ventes de biens mobiliers PF
-Gains provenant des ventes d’autres immobilisations corporelles PF
+Gains provenant des ventes d'autres immobilisations corporelles PF
 Autres gains réalisés à partir du patrimoine financier
 Revenus de participations PF
-Dividendes
-Autres revenus de participations
-Revenus des biens-fonds PF
-Loyers et fermages, biens-fonds PF
-Paiements pour logements de service PF
-Paiements pour utilisation des biens-fonds PF
-Autres revenus des biens-fonds PF
-Rectifications, immobilisations PF
-Adaptations des titres aux valeurs marchandes
-Adaptations des prêts aux valeurs marchandes
-Adaptations des participations aux valeurs marchandes
 
-11
-
-170.511-A3
-
+9
 Groupe de matières
+4420
+4429
+443
+4430
+4431
+4432
+4439
+444
+4440
+4441
+4442
 4443
 4449
 445
@@ -5250,7 +5452,6 @@ Groupe de matières
 4461
 4462
 4463
-4464
 4468
 4469
 447
@@ -5267,43 +5468,44 @@ Groupe de matières
 450
 4500
 4501
+4502
 451
 4510
-4511
 46
 460
 4600
 4601
 4601.0
-4601.1
 4601.2
 4601.9
 4602
 4603
-4604
-461
-4610
-4611
-4612
-4613
-4614
-462
-4620
 
+170.511-A3
 Désignation
+Dividendes
+Autres revenus de participations
+Revenus des biens-fonds PF
+Loyers et fermages, biens-fonds PF
+Paiements pour logements de service PF
+Paiements pour utilisation des biens-fonds PF
+Autres revenus des biens-fonds PF
+Rectifications, immobilisations PF
+Adaptations des titres aux valeurs marchandes
+Adaptations des prêts aux valeurs marchandes
+Adaptations des participations aux valeurs marchandes
 Adaptations des biens-fonds aux valeurs marchandes
 Adaptations aux valeurs marchandes, autres immobilisations corporelles
 Revenus financiers de prêts et de participations PA
 Revenus de prêts PA
 Revenus de participations PA
-Revenus financiers d’entreprises publiques
+Revenus financiers d'entreprises publiques
 Entreprises publiques de la Confédération
 Entreprises de droit public des cantons et des concordats
 Syndicats de communes, entreprises communales autonomes et non autonomes
 Entreprises publiques sous forme de sociétés anonymes ou sous une autre forme
-d’organisation de droit privé
-Banque nationale suisse
-Entreprises publiques à l’étranger
+d'organisation de droit privé
+Entreprises publiques à l'étranger
 Autres entreprises publiques
 Revenus des biens-fonds PA
 Loyers et fermages, biens-fonds PA
@@ -5316,51 +5518,40 @@ Autres revenus des biens-fonds loués
 Autres revenus financiers
 Revalorisations PA
 Prélèvements sur les fonds et financements spéciaux
-Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux de
-tiers
+Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux
+de tiers
 Prélèvements sur les financements spéciaux enregistrés comme capitaux de tiers
 Prélèvements sur les fonds enregistrés comme capitaux de tiers
+Prélèvements sur les legs et fondations enregistrés comme capitaux de tiers
 Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux
 propres
 Prélèvements sur les financements spéciaux enregistrés comme capitaux propres
-Prélèvements sur les fonds enregistrés comme capitaux propres
 Revenus de transfert
 Quotes-parts à des revenus
 Quotes-parts aux revenus de la Confédération
 Quotes-parts aux revenus des cantons et des concordats
-Quotes-parts au revenu des impôts cantonaux
-Quotes-parts aux revenus régaliens et de concessions
+Quotes-parts aux revenus des impôts cantonaux
 Quotes-parts aux émoluments cantonaux
 Quotes-parts aux autres revenus cantonaux
 Quotes-parts aux revenus des communes et des syndicats de communes
 Quotes-parts aux revenus des assurances sociales publiques
-Quotes-parts aux revenus des entreprises publiques
-Dédommagements de collectivités publiques
-Dédommagements de la Confédération
-Dédommagements des cantons et des concordats
-Dédommagements des communes et des syndicats de communes
-Dédommagements des assurances sociales publiques
-Dédommagements des entreprises publiques
-Péréquation financière et compensation des charges
-Péréquation financière et compensation des charges – Confédération
 
-12
-
-170.511-A3
-
+10
 Groupe de matières
+4604
+461
+4610
+4611
+4612
+4613
+4614
+462
 4621
-4621.1
-4621.2
-4621.3
-4621.4
 4621.5
 4621.6
 4621.9
 4622
 4622.7
-4622.8
-4624
 463
 4630
 4631
@@ -5373,6 +5564,8 @@ Groupe de matières
 4638
 469
 4690
+4699
+4699.1
 47
 470
 4700
@@ -5385,36 +5578,35 @@ Groupe de matières
 4707
 4708
 48
-480
-4800
-4801
-4802
-4803
-481
-4810
-4811
-482
-4820
 483
 4830
-484
-4840
+485
+4850
+489
+4892
+4893
+4894
+4896
+4898
+49
 
+170.511-A3
 Désignation
+Quotes-parts aux revenus des entreprises publiques
+Dédommagements de collectivités publiques
+Dédommagements de la Confédération
+Dédommagements des cantons et des concordats
+Dédommagements des communes et des syndicats de communes
+Dédommagements des assurances sociales publiques
+Dédommagements des entreprises publiques
+Péréquation financière et compensation des charges
 Péréquation financière et compensation des charges – cantons et concordats
-Quote-part à la péréquation des ressources du canton
-Quote-part à la compensation sociodémographique du canton
-Quote-part à la compensation géo-topographique du canton
-Quote-part à la compensation des cas de rigueur du canton
-Contributions de la péréquation financière du canton
-Contributions de la compensation des charges du canton
-Péréquation financière et compensation des charges (autres) – canton
+Péréquation financière verticale
+Compensation des charges verticale
+Péréquation financière et compensation des charges – autres
 Péréquation financière et compensation des charges – communes et syndicats de
 communes
-Contributions de la péréquation financière de communes et de syndicats de communes
-Contributions de la compensation des charges de communes et de syndicats de
-communes
-Compensation des charges des entreprises publiques
+Péréquation financière horizontale
 Subventions des collectivités publiques et des tiers
 Subventions de la Confédération
 Subventions des cantons et des concordats
@@ -5424,60 +5616,40 @@ Subventions des entreprises publiques
 Subventions des entreprises privées
 Subventions des organisations privées à but non lucratif
 Subventions des ménages
-Subventions de l’étranger
+Subventions de l'étranger
 Autres revenus de transfert
 Autres revenus de transfert
+Redistributions
+Redistributions provenant de la taxe sur le CO2
 Subventions à redistribuer
 Subventions à redistribuer
 Subventions à redistribuer de la Confédération
-Subventions à redistribuer de cantons et de concordats
-Subventions à redistribuer de communes et de syndicats de communes
-Subventions à redistribuer d’assurances sociales publiques
-Subventions à redistribuer d’entreprises publiques
-Subventions à redistribuer d’entreprises privées
-Subventions à redistribuer d’organisations privées à but non lucratif
-Subventions à redistribuer de ménages
-Subventions à redistribuer de l’étranger
+Subventions à redistribuer des cantons et concordats
+Subventions à redistribuer des communes et syndicats de communes
+Subventions à redistribuer des assurances sociales publiques
+Subventions à redistribuer des entreprises publiques
+Subventions à redistribuer des entreprises privées
+Subventions à redistribuer des organisations privées à but non lucratif
+Subventions à redistribuer des ménages
+Subventions à redistribuer de l'étranger
 Revenus extraordinaires
-Revenus fiscaux extraordinaires
-Impôts directs extraordinaires, personnes physiques
-Impôts directs extraordinaires, personnes morales
-Autres impôts directs extraordinaires
-Impôts extraordinaires sur la possession et sur la dépense
-Revenus régaliens extraordinaires et revenus extraordinaires de concessions
-Revenus régaliens extraordinaires
-Revenus extraordinaires de concessions
-Taxes extraordinaires
-Taxes extraordinaires
 Revenus divers extraordinaires
 Revenus divers extraordinaires
-Revenus financiers extraordinaires
-Revenus financiers extraordinaires
+Prélèvements extraordinaires sur les fonds et financements spéciaux
+Prélèvements extraordinaires sur les fonds et financements spéciaux
+Prélèvements sur les capitaux propres
+Prélèvements sur les réserves provenant de l'enveloppe budgétaire
+Prélèvements sur les préfinancements des capitaux propres
+Prélèvements sur les réserves de politique financière
+Prélèvements sur la réserve liée à la réévaluation
+Prélèvements sur les autres capitaux propres
+Imputations internes
 
-13
+11
 
 170.511-A3
 
 Groupe de matières
-485
-4850
-486
-4860
-4861
-4862
-4863
-4864
-4865
-4866
-4867
-4868
-489
-4892
-4893
-4895
-4896
-4899
-49
 490
 4900
 491
@@ -5494,48 +5666,16 @@ Groupe de matières
 4980
 499
 4990
-9
-900
-9000
-9000.0
-9001
-9001.0
-9010
-9010.0
-9011
-9011.0
-9020
-9020.0
-9021
 
 Désignation
-Prélèvements extraordinaires sur les fonds et financements spéciaux
-Prélèvements extraordinaires sur les fonds et financements spéciaux
-Revenus de transfert extraordinaires
-Revenus de transfert extraordinaires – Confédération
-Revenus de transfert extraordinaires – cantons
-Revenus de transfert extraordinaires – communes
-Revenus de transfert extraordinaires – assurances sociales publiques
-Revenus de transfert extraordinaires – entreprises publiques
-Revenus de transfert extraordinaires – entreprises privées
-Revenus de transfert extraordinaires – organisations privées à but non lucratif
-Revenus de transfert extraordinaires – ménages
-Revenus de transfert extraordinaires – étranger
-Prélèvements sur les capitaux propres
-Prélèvements sur les réserves provenant de l’enveloppe budgétaire
-Prélèvements sur les préfinancements des capitaux propres
-Prélèvements sur la réserve de revalorisation
-Prélèvements sur les réserve liée à la réévaluation
-Prélèvements sur les résultats cumulés des années précédentes
-Imputations internes
 Approvisionnement en matériel et en marchandises
 Imputations internes pour approvisionnement en matériel et en marchandises
 Prestations de services
 Imputations internes pour prestations de services
-Fermages, loyers, frais d’utilisation
-Imputations internes pour fermages, loyers, frais d’utilisation
-Frais administratifs et d’exploitation
-Imputations internes pour frais administratifs et d’exploitation
+Fermages, loyers, frais d'utilisation
+Imputations internes pour fermages, loyers, frais d'utilisation
+Frais administratifs et d'exploitation
+Imputations internes pour frais administratifs et d'exploitation
 Intérêts et charges financières standard
 Imputations internes pour intérêts et charges financières standard
 Amortissements planifiés et non planifiés
@@ -5544,91 +5684,52 @@ Reports
 Reports internes
 Autres imputations internes
 Autres imputations internes
+
+9
+90
+900
+9000
+9001
+901
+
 Comptes de clôture
 Clôture du compte de résultats
+Clôture du compte général
 Excédent de revenus
-Excédent de revenus du compte de résultats
 Excédent de charges
-Excédent de charges du compte de résultats
-Clôture des fonds enregistrés comme capitaux propres, excédent de revenus
-Clôture des fonds enregistrés comme capitaux propres, excédent de revenus
-Clôture des fonds enregistrés comme capitaux propres, excédent de charges
-Clôture des fonds enregistrés comme capitaux propres, excédent de charges
-Clôture des legs et fondations sans personnalité juridique enregistrés comme capitaux
+Clôture des financements spéciaux et des fonds enregistrés comme capitaux
+propres
+Clôture des financements spéciaux et des fonds enregistrés comme capitaux
 propres, excédent de revenus
-Clôture des legs et fondations sans personnalité juridique enregistrés comme capitaux
-propres, excédent de revenus
-Clôture des legs et fondations sans personnalité juridique enregistrés comme capitaux
+Clôture des financements spéciaux et des fonds enregistrés comme capitaux
 propres, excédent de charges
+Clôture des autres capitaux propres affectés
+Clôture des autres capitaux propres affectés, excédent de revenus
+Clôture des autres capitaux propres affectés, excédent de charges
 
-14
-Groupe de matières
-9021.0
-
-170.511-A3
-Désignation
-Clôture des legs et fondations sans personnalité juridique enregistrés comme capitaux
-propres, excédent de charges
+9010
+9011
+903
+9030
+9031
 
 1
 
 170.511-A4
 
-Annexe 4: Plan comptable: compte des investissements – groupes de
-matières
-(état au 01.01.2013)
+Annexe 4
+(état au 01.05.2016)
 
-Comptes détaillés: 4 + 2 chiffres; modèle: 9999.99
+Plan comptable: compte des investissements selon les groupes
+de matières
+Structure des comptes: 4 + 2 chiffres; modèle: 9999.99
 Les groupes de matières de 1 à 4 chiffres ont une portée obligatoire générale.
 Dans certains cas exceptionnels, un groupe de matières de 5 chiffres est impérativement prescrit.
+Composition des comptes (avec le groupe de matières): xxxx.xxxx.xx
 Groupe de matières
-
-Désignation
-
 5
-
-Dépenses d’investissement
-
 50
 500
-
-Immobilisations corporelles
-Terrains
-Terrains
-Routes/voies de communication
-Routes/voies de communication
-Aménagement des eaux
-Aménagement des eaux
-Autres ouvrages de génie civil
-Autres ouvrages de génie civil en général
-Ouvrages de génie civil de la station de pompage
-Ouvrages de génie civil du traitement des eaux usées
-Ouvrages de génie civil de l’élimination des déchets
-Ouvrages de génie civil de la centrale électrique
-Autres ouvrages de génie civil
-Terrains bâtis
-Terrains bâtis
-Forêts
-Forêts
-Biens mobiliers
-Biens mobiliers
-Autres immobilisations corporelles
-Autres immobilisations corporelles
-Investissements pour le compte de tiers
-Terrains
-Investissements en terrains pour le compte de tiers
-Routes/voies de communication
-Investissements en routes et voies de communication pour le compte de tiers
-Aménagement des eaux
-Investissements en ouvrages d’aménagement des eaux pour le compte de tiers
-Autres ouvrages de génie civil
-Investissements en autres ouvrages de génie civil pour le compte de tiers
-Terrains bâtis
-Investissements en terrains bâtis pour le compte de tiers
-Forêts
-Investissements en forêts pour le compte de tiers
-Biens mobiliers
-
 5000
 501
 5010
@@ -5640,7 +5741,6 @@ Biens mobiliers
 5032
 5033
 5034
-5035
 504
 5040
 505
@@ -5662,10 +5762,47 @@ Biens mobiliers
 5140
 515
 5150
-516
+
+Désignation
+Dépenses d’investissement
+Immobilisations corporelles
+Terrains
+Terrains
+Routes / voies de communication
+Routes / voies de communication
+Aménagement des eaux
+Aménagement des eaux
+Autres ouvrages de génie civil
+Autres ouvrages de génie civil en général
+Ouvrages de génie civil de l'alimentation en eau
+Ouvrages de génie civil du traitement des eaux usées
+Ouvrages de génie civil de la gestion des déchets
+Ouvrages de génie civil de l'approvisionnement en électricité
+Terrains bâtis
+Terrains bâtis
+Forêts
+Forêts
+Biens mobiliers
+Biens mobiliers
+Autres immobilisations corporelles
+Autres immobilisations corporelles
+Investissements pour le compte de tiers
+Terrains
+Investissements en terrains pour le compte de tiers
+Routes / voies de communication
+Investissements en routes et voies de communication pour le compte de tiers
+Aménagement des eaux
+Investissements en ouvrages d'aménagement des eaux pour le compte de tiers
+Autres ouvrages de génie civil
+Investissements en autres ouvrages de génie civil pour le compte de tiers
+Terrains bâtis
+Investissements en terrains bâtis pour le compte de tiers
+Forêts
+Investissements en forêts pour le compte de tiers
 
 2
 Groupe de matières
+516
 5160
 519
 5190
@@ -5676,6 +5813,8 @@ Groupe de matières
 5210
 529
 5290
+5291
+5292
 54
 541
 5410
@@ -5715,22 +5854,22 @@ Groupe de matières
 560
 5600
 561
-5610
-562
-5620
 
 170.511-A4
 Désignation
+Biens mobiliers
 Investissements en biens mobiliers pour le compte de tiers
 Autres immobilisations corporelles
 Investissements en autres immobilisations corporelles pour le compte de tiers
 Immobilisations incorporelles
 Logiciels
 Logiciels
-Brevets/licences
-Brevets/licences
+Brevets / licences
+Brevets / licences
 Autres immobilisations incorporelles
 Autres immobilisations incorporelles
+Alimentation en eau
+Traitement des eaux usées
 Prêts
 Cantons et concordats
 Prêts aux cantons et aux concordats
@@ -5746,9 +5885,9 @@ Organisations privées à but non lucratif
 Prêts aux organisations privées à but non lucratif
 Ménages
 Prêts aux ménages
-Prêts d’études
+Prêts d'études
 Etranger
-Prêts à l’étranger
+Prêts à l'étranger
 Participations et capital social
 Cantons et concordats
 Participations aux cantons et aux concordats
@@ -5765,20 +5904,17 @@ Participations aux organisations privées à but non lucratif
 Ménages
 Participations aux ménages
 Etranger
-Participations à l’étranger
-Subventions d’investissement propres
+Participations à l'étranger
+Subventions d'investissement propres
 Confédération
-Subventions d’investissement à la Confédération
+Subventions d'investissement à la Confédération
 Cantons et concordats
-Subventions d’investissement aux cantons et aux concordats
-Communes et syndicats de communes
-Subventions d’investissement aux communes et aux syndicats de communes
 
 3
-
-170.511-A4
-
 Groupe de matières
+5610
+562
+5620
 563
 5630
 564
@@ -5796,182 +5932,59 @@ Groupe de matières
 5710
 572
 5720
-573
-5730
-574
-5740
-575
-5750
-576
-5760
+
+170.511-A4
+
 577
 5770
 578
 5780
-58
-580
-5800
-5801
-5802
-5803
-5803.0
-5803.1
-5803.2
-5803.3
-5803.4
-5804
-5805
-5806
-5809
-582
-5820
-5821
-5829
-584
-
-Désignation
-Assurances sociales publiques
-Subventions d’investissement aux assurances sociales publiques
-Entreprises publiques
-Subventions d’investissement aux entreprises publiques
-Entreprises privées
-Subventions d’investissement aux entreprises privées
-Organisations privées à but non lucratif
-Subventions d’investissement aux organisations privées à but non lucratif
-Ménages
-Subventions d’investissement aux ménages
-Etranger
-Subventions d’investissement à l’étranger
-Subventions d’investissement à redistribuer
-Cantons et concordats
-Subventions d’investissement à redistribuer aux cantons et aux concordats
-Communes et syndicats de communes
-Subventions d’investissement à redistribuer aux communes et aux syndicats de
-communes
-Assurances sociales publiques
-Subventions d’investissement à redistribuer aux assurances sociales publiques
-Entreprises publiques
-Subventions d’investissement à redistribuer aux entreprises publiques
-Entreprises privées
-Subventions d’investissement à redistribuer aux entreprises privées
-Organisations privées à but non lucratif
-Subventions d’investissement à redistribuer aux organisations privées à but non lucratif
-Ménages
-Subventions d’investissement à redistribuer aux ménages
-Etranger
-Subventions d’investissement à redistribuer à l’étranger
-Investissements extraordinaires
-Investissements extraordinaires pour les immobilisations corporelles
-Investissements extraordinaires pour les terrains
-Investissements extraordinaires pour les routes/voies de communication
-Investissements extraordinaires pour l’aménagement des eaux
-Investissements extraordinaires pour les autres ouvrages de génie civil
-Investissements extraordinaires pour les autres ouvrages de génie civil en général
-Investissements extraordinaires pour les ouvrages de génie civil, station de pompage
-Investissements extraordinaires pour les ouvrages de génie civil, traitement des eaux
-usées
-Investissements extraordinaires pour les ouvrages de génie civil, élimination des
-déchets
-Investissements extraordinaires pour les ouvrages de génie civil, centrale électrique
-Investissements extraordinaires pour les terrains bâtis
-Investissements extraordinaires pour les forêts
-Investissements extraordinaires pour les biens mobiliers
-Investissements extraordinaires pour les autres immobilisations corporelles
-Investissements extraordinaires pour les immobilisations incorporelles
-Investissements extraordinaires pour les logiciels
-Investissements extraordinaires pour les brevets/licences
-Investissements extraordinaires pour les autres immobilisations incorporelles
-Investissements extraordinaires pour les prêts
-
-4
-
-170.511-A4
-
-Groupe de matières
-5840
-5841
-5842
-
-5867
-5868
-589
-5890
 59
 590
 5900
+5901
 
 Désignation
-Investissements extraordinaires pour les prêts à la Confédération
-Investissements extraordinaires pour les prêts aux cantons et aux concordats
-Investissements extraordinaires pour les prêts aux communes et aux syndicats de
+Subventions d'investissement aux cantons et aux concordats
+Communes et syndicats de communes
+Subventions d'investissement aux communes et aux syndicats de communes
+Assurances sociales publiques
+Subventions d'investissement aux assurances sociales publiques
+Entreprises publiques
+Subventions d'investissement aux entreprises publiques
+Entreprises privées
+Subventions d'investissement aux entreprises privées
+Organisations privées à but non lucratif
+Subventions d'investissement aux organisations privées à but non lucratif
+Ménages
+Subventions d'investissement aux ménages
+Etranger
+Subventions d'investissement à l'étranger
+Subventions d'investissement à redistribuer
+Cantons et concordats
+Subventions d'investissement à redistribuer aux cantons et aux concordats
+Communes et syndicats de communes
+Subventions d'investissement à redistribuer aux communes et aux syndicats de
 communes
-Investissements extraordinaires pour les prêts aux assurances sociales publiques
-Investissements extraordinaires pour les prêts aux entreprises publiques
-Investissements extraordinaires pour les prêts aux entreprises privées
-Investissements extraordinaires pour les prêts aux organisations privées à but non
+Assurances sociales publiques
+Subventions d'investissement à redistribuer aux assurances sociales publiques
+Entreprises publiques
+Subventions d'investissement à redistribuer aux entreprises publiques
+Entreprises privées
+Subventions d'investissement à redistribuer aux entreprises privées
+Organisations privées à but non lucratif
+Subventions d'investissement à redistribuer aux organisations privées à but non
 lucratif
-Investissements extraordinaires pour les prêts aux ménages
-Investissements extraordinaires pour les prêts à l’étranger
-Investissements extraordinaires pour les participations et le capital social
-Investissements extraordinaires pour les participations à la Confédération
-Investissements extraordinaires pour les participations aux cantons et aux concordats
-Investissements extraordinaires pour les participations aux communes et aux syndicats
-de communes
-Investissements extraordinaires pour les participations aux assurances sociales
-publiques
-Investissements extraordinaires pour les participations aux entreprises publiques
-Investissements extraordinaires pour les participations aux entreprises privées
-Investissements extraordinaires pour les participations aux organisations privées à but
-non lucratif
-Investissements extraordinaires pour les participations aux ménages
-Investissements extraordinaires pour les participations à l’étranger
-Subventions d’investissement extraordinaires
-Subventions d’investissement extraordinaires à la Confédération
-Subventions d’investissement extraordinaires aux cantons et aux concordats
-Subventions d’investissement extraordinaires aux communes et aux syndicats de
-communes
-Subventions d’investissement extraordinaires aux assurances sociales publiques
-Subventions d’investissement extraordinaires aux entreprises publiques
-Subventions d’investissement extraordinaires aux entreprises privées
-Subventions d’investissement extraordinaires aux organisations privées à but non
-lucratif
-Subventions d’investissement extraordinaires aux ménages
-Subventions d’investissement extraordinaires à l’étranger
-Autres investissements extraordinaires
-Autres investissements extraordinaires
+Ménages
+Subventions d'investissement à redistribuer aux ménages
+Etranger
+Subventions d'investissement à redistribuer à l'étranger
 Report au bilan
 Report de recettes au bilan
 Recettes reportées au bilan
+Excédent du CI
 
 6
-
-Recettes d’investissement
-
-5843
-5844
-5845
-5846
-5847
-5848
-585
-5850
-5851
-5852
-5853
-5854
-5855
-5856
-5857
-5858
-586
-5860
-5861
-5862
-5863
-5864
-5865
-5866
-
 60
 600
 6000
@@ -5981,25 +5994,35 @@ Recettes d’investissement
 6020
 603
 6030
-
-Report d’immobilisations corporelles dans le patrimoine financier
-Report de terrains
-Report de terrains dans le patrimoine financier
-Report de routes/voies de communication
-Report de routes/voies de communication dans le patrimoine financier
-Report d’ouvrages d’aménagement des eaux
-Report d’ouvrages d’aménagement des eaux dans le patrimoine financier
-Report d’autres ouvrages de génie civil
-Report d’autres ouvrages de génie civil dans le patrimoine financier
-
-5
-
-170.511-A4
-
-Groupe de matières
 604
 6040
 605
+
+Recettes d’investissement
+Report d'immobilisations corporelles dans le patrimoine financier
+Report de terrains
+Report de terrains dans le patrimoine financier
+Report de routes / voies de communication
+Report de routes / voies de communication dans le patrimoine financier
+Report d’ouvrages d'aménagement des eaux
+Report d’ouvrages d'aménagement des eaux dans le patrimoine financier
+Report d’autres ouvrages de génie civil
+Report d’autres ouvrages de génie civil dans le patrimoine financier
+Report de terrains bâtis
+Report de terrains bâtis dans le patrimoine financier
+Report de forêts
+
+573
+5730
+574
+5740
+575
+5750
+576
+5760
+
+4
+Groupe de matières
 6050
 606
 6060
@@ -6046,11 +6069,11 @@ Groupe de matières
 6360
 637
 6370
+638
+6380
 
+170.511-A4
 Désignation
-Report de terrains bâtis
-Report de terrains bâtis dans le patrimoine financier
-Report de forêts
 Report de forêts dans le patrimoine financier
 Report de biens mobiliers
 Report de biens mobiliers dans le patrimoine financier
@@ -6059,14 +6082,14 @@ Report d’autres immobilisations corporelles dans le patrimoine financier
 Remboursements
 Terrains
 Remboursements de tiers pour des investissements en terrains
-Routes/voies de communication
-Remboursements de tiers pour des investissements en routes et voies de
-communication
+Routes / voies de communication
+Remboursements de tiers pour des investissements en routes et voies de communication
 Aménagement des eaux
-Remboursements de tiers pour des investissements en ouvrages d’aménagement des
-eaux
+Remboursements de tiers pour des investissements en ouvrages d'aménagement
+des eaux
 Autres ouvrages de génie civil
-Remboursements de tiers pour des investissements en autres ouvrages de génie civil
+Remboursements de tiers pour des investissements en autres ouvrages de génie
+civil
 Terrains bâtis
 Remboursements de tiers pour des investissements en terrains bâtis
 Forêts
@@ -6076,38 +6099,35 @@ Remboursements de tiers pour des investissements en biens mobiliers
 Autres immobilisations corporelles
 Remboursements de tiers pour des investissements en autres immobilisations
 corporelles
-Report d’immobilisations incorporelles
+Report d'immobilisations incorporelles
 Logiciels
 Report de logiciels dans le patrimoine financier
-Brevets/licences
-Report de brevets/licences dans le patrimoine financier
+Brevets / licences
+Report de brevets / licences dans le patrimoine financier
 Autres immobilisations incorporelles
-Report d’autres immobilisations incorporelles dans le patrimoine financier
-Subventions d’investissement acquises
+Report d'autres immobilisations incorporelles dans le patrimoine financier
+Subventions d'investissement acquises
 Confédération
-Subventions d’investissement de la Confédération
+Subventions d'investissement de la Confédération
 Cantons et concordats
-Subventions d’investissement des cantons et des concordats
+Subventions d'investissement des cantons et des concordats
 Communes et syndicats de communes
-Subventions d’investissement des communes et des syndicats de communes
+Subventions d'investissement des communes et des syndicats de communes
 Assurances sociales publiques
-Subventions d’investissement des assurances sociales publiques
+Subventions d'investissement des assurances sociales publiques
 Entreprises publiques
-Subventions d’investissement des entreprises publiques
+Subventions d'investissement des entreprises publiques
 Entreprises privées
-Subventions d’investissement des entreprises privées
+Subventions d'investissement des entreprises privées
 Organisations privées à but non lucratif
-Subventions d’investissement d’organisations privées à but non lucratif
+Subventions d'investissement des organisations privées à but non lucratif
 Ménages
-Subventions d’investissement de ménages
+Subventions d'investissement des ménages
+Etranger
+Subventions d'investissement de l'étranger
 
-6
-
-170.511-A4
-
+5
 Groupe de matières
-638
-6380
 64
 641
 6410
@@ -6154,10 +6174,10 @@ Groupe de matières
 6630
 664
 6640
+665
 
+170.511-A4
 Désignation
-Etranger
-Subventions d’investissement de l’étranger
 Remboursement de prêts
 Cantons et concordats
 Remboursement de prêts aux cantons et aux concordats
@@ -6173,9 +6193,9 @@ Organisations privées à but non lucratif
 Remboursement de prêts aux organisations privées à but non lucratif
 Ménages
 Remboursement de prêts aux ménages
-Remboursement de prêts d’études
+Remboursement de prêts d'études
 Etranger
-Remboursement de prêts à l’étranger
+Remboursement de prêts à l'étranger
 Report de participations
 Cantons et concordats
 Report de participations aux cantons et aux concordats dans le patrimoine financier
@@ -6190,31 +6210,28 @@ Report de participations aux entreprises publiques dans le patrimoine financier
 Entreprises privées
 Report de participations aux entreprises privées dans le patrimoine financier
 Organisations privées à but non lucratif
-Report de participations aux organisations privées à but non lucratif dans le patrimoine
-financier
+Report de participations aux organisations privées à but non lucratif dans le
+patrimoine financier
 Ménages
 Report de participations aux ménages dans le patrimoine financier
 Etranger
-Report de participations à l’étranger dans le patrimoine financier
-Remboursement de subventions d’investissement propres
+Report de participations à l'étranger dans le patrimoine financier
+Remboursement de subventions d'investissement propres
 Confédération
-Remboursement de subventions d’investissement à la Confédération
+Remboursement de subventions d'investissement à la Confédération
 Cantons et concordats
-Remboursement de subventions d’investissement aux cantons et aux concordats
+Remboursement de subventions d'investissement aux cantons et aux concordats
 Communes et syndicats de communes
-Remboursement de subventions d’investissement aux communes et aux syndicats de
-communes
+Remboursement de subventions d'investissement aux communes et aux syndicats
+de communes
 Assurances sociales publiques
-Remboursement de subventions d’investissement aux assurances sociales publiques
+Remboursement de subventions d'investissement aux assurances sociales publiques
 Entreprises publiques
-Remboursement de subventions d’investissement aux entreprises publiques
+Remboursement de subventions d'investissement aux entreprises publiques
+Entreprises privées
 
-7
-
-170.511-A4
-
+6
 Groupe de matières
-665
 6650
 666
 6660
@@ -6239,172 +6256,38 @@ Groupe de matières
 6770
 678
 6780
-68
-680
-6800
-6801
-6802
-6803
-6804
-6805
-6806
-6809
-682
-6820
-6821
-6829
-683
-6830
-6831
-6832
-6833
-6834
-6835
-6836
-6837
-6838
-
-Désignation
-Entreprises privées
-Remboursement de subventions d’investissement aux entreprises privées
-Organisations privées à but non lucratif
-Remboursement de subventions d’investissement aux organisations privées à but non
-lucratif
-Ménages
-Remboursement de subventions d’investissement aux ménages
-Etranger
-Remboursement de subventions d’investissement à l’étranger
-Subventions d’investissement à redistribuer
-Cantons et concordats
-Subventions d’investissement des cantons et des concordats à redistribuer
-Communes et syndicats de communes
-Subventions d’investissement des communes et des syndicats de communes à
-redistribuer
-Assurances sociales publiques
-Subventions d’investissement des assurances sociales publiques à redistribuer
-Entreprises publiques
-Subventions d’investissement des entreprises publiques à redistribuer
-Entreprises privées
-Subventions d’investissement des entreprises privées à redistribuer
-Organisations privées à but non lucratif
-Subventions d’investissement des organisations privées à but non lucratif à redistribuer
-Ménages
-Subventions d’investissement des ménages à redistribuer
-Etranger
-Subventions d’investissement de l’étranger à redistribuer
-Recettes d’investissement extraordinaires
-Recettes d’investissement extraordinaires pour les immobilisations corporelles
-Recettes d’investissement extraordinaires pour les terrains
-Recettes d’investissement extraordinaires pour les routes/voies de communication
-Recettes d’investissement extraordinaires pour l’aménagement des eaux
-Recettes d’investissement extraordinaires pour les autres ouvrages de génie civil
-Recettes d’investissement extraordinaires pour les terrains bâtis
-Recettes d’investissement extraordinaires pour les forêts
-Recettes d’investissement extraordinaires pour les biens mobiliers
-Recettes d’investissement extraordinaires pour les autres immobilisations corporelles
-Recettes d’investissement extraordinaires pour les immobilisations incorporelles
-Recettes d’investissement extraordinaires pour les logiciels
-Recettes d’investissement extraordinaires pour les brevets/licences
-Recettes d’investissement extraordinaires pour les autres immobilisations incorporelles
-Subventions d’investissement extraordinaires acquises
-Subventions d’investissement extraordinaires de la Confédération
-Subventions d’investissement extraordinaires des cantons et des concordats
-Subventions d’investissement extraordinaires des communes et des syndicats de
-communes
-Subventions d’investissement extraordinaires des assurances sociales publiques
-Subventions d’investissement extraordinaires des entreprises publiques
-Subventions d’investissement extraordinaires des entreprises privées
-Subventions d’investissement extraordinaires d’organisations privées à but non lucratif
-Subventions d’investissement extraordinaires de ménages
-Subventions d’investissement extraordinaires de l’étranger
-
-8
-
-170.511-A4
-
-Groupe de matières
-684
-6840
-6841
-6842
-6843
-6844
-6845
-6846
-6847
-6848
-685
-6850
-6851
-6852
-6853
-6854
-6855
-6856
-6857
-6858
-686
-6860
-6861
-6862
-6863
-6864
-6865
-6866
-6867
-6868
-689
-6890
 69
 690
 6900
 
+170.511-A4
 Désignation
-Remboursements extraordinaires de prêts
-Remboursements extraordinaires de prêts à la Confédération
-Remboursements extraordinaires de prêts aux cantons et aux concordats
-Remboursements extraordinaires de prêts aux communes et aux syndicats de
-communes
-Remboursements extraordinaires de prêts aux assurances sociales publiques
-Remboursements extraordinaires de prêts aux entreprises publiques
-Remboursements extraordinaires de prêts aux entreprises privées
-Remboursements extraordinaires de prêts aux organisations privées à but non lucratif
-Remboursements extraordinaires de prêts aux ménages
-Remboursements extraordinaires de prêts à l’étranger
-Report extraordinaire de participations
-Report extraordinaire de participations à la Confédération dans le patrimoine financier
-Report extraordinaire de participations aux cantons et aux concordats dans le
-patrimoine financier
-Report extraordinaire de participations aux communes et aux syndicats de communes
-dans le patrimoine financier
-Report extraordinaire de participations aux assurances sociales publiques dans le
-patrimoine financier
-Report extraordinaire de participations aux entreprises publiques dans le patrimoine
-financier
-Report extraordinaire de participations aux entreprises privées dans le patrimoine
-financier
-Report extraordinaire de participations aux organisations privées à but non lucratif
-dans le patrimoine financier
-Report extraordinaire de participations aux ménages dans le patrimoine financier
-Report extraordinaire de participations à l’étranger dans le patrimoine financier
-Remboursement extraordinaire de subventions d’investissement propres
-Remboursement extraordinaire de subventions d’investissement à la Confédération
-Remboursement extraordinaire de subventions d’investissement aux cantons et aux
-concordats
-Remboursement extraordinaire de subventions d’investissement aux communes et aux
-syndicats de communes
-Remboursement extraordinaire de subventions d’investissement aux assurances
-sociales publiques
-Remboursement extraordinaire de subventions d’investissement aux entreprises
-publiques
-Remboursement extraordinaire de subventions d’investissement aux entreprises
-privées
-Remboursement extraordinaire de subventions d’investissement aux organisations
-privées à but non lucratif
-Remboursement extraordinaire de subventions d’investissement aux ménages
-Remboursement extraordinaire de subventions d’investissement à l’étranger
-Autres recettes d’investissement extraordinaires
-Autres recettes d’investissement extraordinaires
+Remboursement de subventions d'investissement aux entreprises privées
+Organisations privées à but non lucratif
+Remboursement de subventions d'investissement aux organisations privées à but
+non lucratif
+Ménages
+Remboursement de subventions d'investissement aux ménages
+Etranger
+Remboursement de subventions d'investissement à l'étranger
+Subventions d'investissement à redistribuer
+Cantons et concordats
+Subventions d'investissement des cantons et des concordats à redistribuer
+Communes et syndicats de communes
+Subventions d'investissement des communes et des syndicats de communes à
+redistribuer
+Assurances sociales publiques
+Subventions d'investissement des assurances sociales publiques à redistribuer
+Entreprises publiques
+Subventions d'investissement des entreprises publiques à redistribuer
+Entreprises privées
+Subventions d'investissement des entreprises privées à redistribuer
+Organisations privées à but non lucratif
+Subventions d'investissement des organisations privées à but non lucratif à redistribuer
+Ménages
+Subventions d'investissement des ménages à redistribuer
+Etranger
+Subventions d'investissement de l'étranger à redistribuer
 Report au bilan
 Report de dépenses au bilan
 Dépenses reportées au bilan
