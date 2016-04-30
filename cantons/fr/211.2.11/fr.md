@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/24882/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/24884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "pdf"
 ---
@@ -25,158 +25,221 @@ CHAPITRE PREMIER
 Dénomination et références
 Art. 1
 1 Dans le présent règlement sont dénommés :
-a) CCS, le code civil suisse ;
-b) OEC, l’ordonnance fédérale du 28 avril 2004 sur l’état civil ;
-c) OAdo, l’ordonnance fédérale du 29 juin 2011 sur l’adoption ;
-d) LEC, la loi du 14 septembre 2004 sur l’état civil ;
-e) LPart, la loi du 18 juin 2004 sur le partenariat enregistré.
+– CCS, le code civil suisse ;
+– LCo, la loi du 25 septembre 1980 sur les communes ;
+– LEC, la loi du 14 septembre 2004 sur l’état civil ;
+– LPart, la loi du 18 juin 2004 sur le partenariat enregistré ;
+– OAdo, l’ordonnance fédérale du 29 juin 2011 sur l’adoption ;
+– OEC, l’ordonnance fédérale du 28 avril 2004 sur l’état civil ;
+– OEEC, l’ordonnance fédérale du 27 octobre 1999 sur les émoluments
+en matière d’état civil.
 2 La Direction des institutions, de l’agriculture et des forêts, le Service des
-affaires institutionnelles, des naturalisations et de l’état civil (SAINEC),
-l’officier ou l’officière de l’état civil sont dénommés respectivement, dans
-le présent règlement, la Direction, le Service, l’officier ou l’officière.
-CHAPITRE 2
-Organisation et activités des offices
-Art. 2
-Arrondissements (art. 8 LEC)
-La délimitation des arrondissements et la désignation de la commune du
-siège font l’objet de l’annexe qui fait partie intégrante du présent
-règlement.
+affaires institutionnelles, des naturalisations et de l’état civil, l’officier ou
+l’officière de l’état civil (ordinaire ou spécialisé-e) sont dénommés
+respectivement, dans le présent règlement, la Direction, le Service,
+l’officier ou l’officière.
+
 1
+
+211.2.11
 
 Etat civil – R
 
+CHAPITRE 2
+Organisation et fonctionnement
+Art. 2
+Office de l’état civil (art. 5 et 8 LEC)
+1 L’Office de l’état civil du canton de Fribourg (ci-après : l’Office de l’état
+civil cantonal) est subordonné à l’autorité cantonale de surveillance de
+l’état civil.
+2 L’officier ou l’officière qui dirige l’Office de l’état civil cantonal (ciaprès : le ou la chef-fe de l’Office cantonal) répartit les activités entre les
+officiers et officières qui y sont incorporés, dans la mesure où cette
+répartition ne résulte pas de leur cahier des charges.
+3 Le Service désigne l’officier suppléant ou l’officière suppléante du ou de
+la chef-fe de l’Office cantonal.
 Art. 3
 
-211.2.11
-Assermentation des officiers et officières (art. 9 al. 2 LEC)
+Sites de l’état civil (art. 3 al. 2 LEC)
 
-Les officiers et officières sont assermentés par le conseiller d’EtatDirecteur ou la conseillère d’Etat-Directrice.
+1 L’Office de l’état civil cantonal dessert un site dans chaque district.
+2 Chaque site est placé sous la responsabilité d’un officier ou d’une
+officière désigné-e à cet effet (ci-après : chef-fe d’office régional). En
+principe, plusieurs sites sont simultanément confiés à un ou une chef-fe
+d’office régional.
+
 Art. 4
 
-Locaux de mariages et d’enregistrements de partenariats (art. 12
-al. 2 et 3 LEC)
+Tâches de l’officier ou de l’officière spécialisé-e
+(art. 2 al. 2 et 3, 23 al. 4 et 29 OEC ; art. 6 LEC)
+1 Les tâches suivantes, relevant des offices spécialisés au sens de l’article 2
+OEC, sont confiées à l’Office de l’état civil cantonal et sont exercées par
+des officiers ou officières de l’état civil formés à cet effet (ci-après :
+officiers ou officières spécialisés).
+2 L’officier ou l’officière spécialisé-e procède :
+a) à l’enregistrement des décisions ou des actes étrangers concernant l’état
+civil, en vertu des décisions de l’autorité cantonale de surveillance ;
+b) à l’enregistrement des jugements ou des décisions des tribunaux ou des
+autorités administratives du canton, à l’exception des jugements ou
+décisions rendus en matière de naturalisation ;
+c) à l’enregistrement des décisions administratives de la Confédération
+concernant des ressortissants du canton ou des jugements du Tribunal
+fédéral si la décision a été prise en première instance par un tribunal du
+canton ;
+
+2
+
+211.2.11
+
+Etat civil – R
+
+d) à la rectification et à la modification de données de l’état civil dans le
+registre informatisé de l’état civil, sur ordre de l’autorité de
+surveillance.
+3 Il ou elle informe immédiatement le Service des événements
+potentiellement révélateurs de cas d’abus en matière d’état civil.
+4 Pour le surplus, l’officier ou l’officière spécialisé-e exécute les tâches
+d’officier ou d’officière de l’état civil.
+Art. 5
+
+Locaux de célébration de mariages et de conclusion de
+partenariats (art. 9 LEC)
+a) Salles officielles (art. 1a al. 3 OEC ; art. 9 al. 1 LEC)
+L’arrondissement d’état civil dispose, dans chaque district, d’une salle
+officielle mise gratuitement à la disposition des couples pour la célébration
+des mariages et la conclusion des partenariats enregistrés.
+Art. 5a
+
+b) Salles agréées (art. 1a al. 4 OEC ; art. 9 al. 2 LEC)
+
 1
-Une salle peut être agréée comme salle officielle si elle remplit
-notamment les conditions suivantes :
+
+Le Service peut autoriser l’utilisation d’autres locaux que les salles
+officielles pour la célébration des mariages et la conclusion des partenariats
+enregistrés (ci-après : salles agréées). L’autorisation peut être octroyée si la
+salle remplit notamment les conditions suivantes :
 a) elle doit être adéquate et appropriée à l’usage prévu ;
 b) elle doit se trouver dans un bâtiment dont la sécurité est garantie ;
 c) elle doit avoir un caractère solennel ou présenter un intérêt particulier ;
 d) elle doit pouvoir accueillir au minimum vingt personnes.
-2 Le Service peut autoriser la célébration d’un mariage ou la conclusion
-d’un partenariat enregistré dans d’autres lieux si les fiancés ou les
-partenaires ne peuvent pas accéder à la salle de l’office de l’état civil ou les
-salles agréées, notamment pour cause de maladie, handicap ou exécution
-d’une peine privative de liberté.
-Art. 5
+2 Les frais liés à l’aménagement et à l’exploitation d’une salle agréée sont
+pris en charge par l’entité qui la met à disposition ou par les fiancés ou les
+futurs partenaires qui l’utilisent.
+3 L’entité qui met la salle à la disposition des fiancés ou des futurs
+partenaires peut exiger de leur part le versement d’une contribution
+raisonnable, dont le montant est fixé en accord avec le Service.
+L’utilisation de cette salle ne peut pas être subordonnée à la conclusion
+d’autres prestations.
+4 La célébration de mariages et l’enregistrement de partenariats dans les
+salles agréées sont possibles, si les circonstances le permettent, après
+entente entre les fiancés ou les partenaires et l’entité qui met la salle à leur
+disposition. Il n’existe pas de droit à l’utilisation de telles salles.
+5 Le ou la chef-fe de l’Office cantonal est compétent-e pour régler les
+détails. En cas de désaccord, le Service tranche définitivement.
 
-Locaux pour la conservation des registres, des pièces
-justificatives et autres documents et pour la numérisation (art.
-6a et 32 al. 2 OEC)
-1 Les offices de l’état civil conservent dans leurs locaux les registres sur
-papier.
-2 Le Service prend des mesures pour la conservation des microfilms.
-3 Il procède à la numérisation des registres.
-4 Il fixe les exigences minimales relatives à la sécurité.
+3
+
+Etat civil – R
+
+211.2.11
+
+6
+
+L’Office de l’état civil cantonal perçoit des émoluments et débours
+compris dans les limites fixées par le droit fédéral, en tenant compte en
+particulier du travail supplémentaire engendré par l’utilisation de telles
+salles.
+Art. 5b
+
+c) Autres lieux (art. 1a al. 4, 70 al. 2 et 75i al. 2 OEC ; art. 9 al.
+3 LEC)
+L’officier ou l’officière de l’état civil peut exceptionnellement autoriser la
+célébration d’un mariage ou la conclusion d’un partenariat enregistré dans
+d’autres lieux si les fiancés ou les partenaires ne peuvent pas accéder à une
+salle officielle ou une salle agréée, notamment pour cause de maladie, de
+handicap ou d’exécution d’une peine privative de liberté.
 Art. 6
 
-Temps pour la célébration des mariages et pour la conclusion
-des partenariats enregistrés (art. 72 al. 3 et 751 al. 2 OEC, art.
-28 LEC)
-1 Les jours fixés pour la célébration des mariages et la conclusion des
-partenariats enregistrés sont :
-a) pour l’arrondissement de la Sarine, les lundi, mercredi, jeudi et
-vendredi et chaque deuxième samedi du mois ;
-b) pour les autres arrondissements, les mercredi et vendredi et chaque
-deuxième samedi du mois.
-2 Les mariages sont célébrés et les partenariats enregistrés sont conclus dans
-chaque arrondissement de 9 h 30 à 11 h 45 et de 14 à 17 heures.
-2
-
-Etat civil – R
-
-211.2.11
-
-3
-
-Le Service peut, en coordination avec les offices, convenir d’autres
-horaires.
-4 Les mariages et les partenariats enregistrés peuvent cependant, avec le
-consentement de l’officier ou de l’officière et moyennant le paiement d’un
-émolument supplémentaire, être célébrés et conclus en dehors des jours et
-des heures prévus aux alinéas 1 et 2.
-5 Les fiancés ou les partenaires et l’officier ou l’officière s’entendent pour
-fixer la date du mariage ou de l’enregistrement du partenariat.
+Conservation et numérisation des documents (art. 6a, 32 al. 2 et
+82 OEC)
+1 Les registres sur papier sont conservés dans les locaux du site concerné
+ou, si nécessaire, au siège de l’Office de l’état civil cantonal ou dans un
+autre local agréé par l’Etat de Fribourg pour l’archivage.
+2 Le Service prend des mesures pour la conservation des microfilms et fait
+procéder à la numérisation des registres. Il fixe les exigences minimales
+relatives à la sécurité.
 Art. 7
 
-Mariage et partenariat enregistré de personnes étrangères
+Horaires et lieux des cérémonies (art. 72 al. 3 et 75 l al. 2 OEC ;
+art. 28 LEC)
+1 Les jours fixés pour la célébration des mariages et la conclusion des
+partenariats enregistrés sont :
+a) pour le site de la Sarine, le mercredi, le jeudi, le vendredi et le
+deuxième samedi du mois ;
+b) pour les sites de la Singine, de la Gruyère, du Lac, de la Glâne, de la
+Broye et de la Veveyse, le mercredi, le vendredi et le deuxième samedi
+du mois.
+2 Les mariages sont célébrés et les partenariats enregistrés sont conclus
+entre 8 h 30 et 17 h 30.
+3 Le ou la chef-fe de l’Office cantonal peut, moyennant l’accord préalable
+du Service, adopter d’autres horaires.
+4 Avec l’accord du ou de la chef-fe de l’Office cantonal, la cérémonie peut,
+pour des motifs justes et impératifs, avoir lieu en dehors des jours et des
+heures prévus aux alinéas 1 et 2. Un émolument supplémentaire peut être
+demandé en application de l’article 6 OEEC.
 
-1 Le
-
-Service examine tous les dossiers de la procédure préparatoire du
-mariage et du partenariat enregistré concernant des personnes étrangères.
-2 Le Service peut déléguer cet examen aux offices de l’état civil.
-Art. 8
-
-Partage des compétences entre officiers et officières (art. 7 LEC)
-a) Principe
-1 Les officiers cantonaux et officières cantonales sont compétents pour
-l’enregistrement :
-a) des décisions ou des actes étrangers concernant l’état civil en vertu des
-décisions de leur autorité de surveillance ;
-b) des décisions des autorités administratives du canton ;
-c) des décisions de naturalisation ;
-d) des décisions administratives de la Confédération concernant des
-ressortissants du canton ou des jugements du Tribunal fédéral si la
-décision a été prise en première instance par un tribunal du canton.
-2 Les officiers et officières sont compétents pour l’enregistrement des
-jugements ou des décisions des tribunaux du canton.
-Art. 9
-
-b) Abus liés à la législation sur les étrangers (art. 97a CCS, art.
-6 al. 2 LPart, art. 29a LEC)
-1 Le Service désigne les officiers et officières habilités à organiser les
-auditions et à établir les faits pour les procédures de mariage qui paraissent
-destinées à éluder les dispositions sur l’admission et le séjour des étrangers.
-2 Il peut surveiller, le cas échéant, le déroulement des procédures
-d’instruction.
-3 Les officiers et officières désignés sont compétents pour autoriser ou
-refuser la célébration du mariage ou la conclusion du partenariat enregistré.
-
-3
+4
 
 211.2.11
 
 Etat civil – R
 
+5 Les fiancés ou les partenaires et l’officier ou l’officière s’entendent pour
+
+fixer la date et le lieu de la cérémonie.
+Art. 8
+
+Cas comprenant un élément d’extranéité (art. 16 al. 6 OEC)
+
+Les documents étrangers sont en principe examinés par le Service. Celui-ci
+peut déléguer cette tâche à l’Office de l’état civil cantonal.
+Art. 8a
+
+Abus liés à la législation sur les étrangers (art. 97a CCS ; art. 6
+al. 2 et 3 LPart ; art. 74a OEC)
+1 La procédure au sens des articles 97a CCS et 6 al. 2 et 3 LPart est
+conduite au siège de l’Office de l’état civil cantonal par des officiers et
+officières désignés et formés par le Service.
+2 Le Service peut apporter son concours au déroulement de la procédure.
+Art. 9
+Langue officielle (art. 3 OEC)
+1 La langue officielle est le français pour les districts de la Sarine, de la
+Gruyère, de la Glâne, de la Broye et de la Veveyse et l’allemand pour les
+districts de la Singine et du Lac.
+2 Toutefois, la langue officielle est l’allemand pour la commune de Jaun et
+le français pour les communes de Barberêche, Courtepin, Cressier, MiseryCourtion, Mont-Vully, Villarepos et Wallenried.
 Art. 10
-
 Tenue des registres (art. 15a et 78 OEC)
-
 1 Le registre Infostar est tenu selon les dispositions du droit fédéral.
 2 La langue des éventuelles annotations ou mentions marginales à porter sur
 le registre tenu sur papier est celle de ce registre.
-3 La langue officielle est le français pour les arrondissements de la Sarine,
-de la Gruyère, de la Glâne, de la Broye et de la Veveyse et l’allemand pour
-les arrondissements de la Singine et du Lac.
-4 Toutefois, il est précisé que la langue officielle est l’allemand pour la
-commune de Jaun et le français pour les communes de Barberêche, BasVully, Courtepin, Cressier, Haut-Vully, Misery-Courtion, Villarepos et
-Wallenried.
-
 Art. 11
-Inspection et rapport (art. 85 al. 2 OEC, art. 4 al. 1 LEC)
-1 Le Service fait rapport à la Direction sur chaque inspection effectuée dans
-un office.
-2 Il adresse en outre au Département fédéral de justice et police, par
-l’intermédiaire de la Direction, le rapport prévu par le droit fédéral.
+Inspection et rapport (art. 85 al. 2 OEC)
+Le Service adresse à l’autorité fédérale compétente, par l’intermédiaire de
+la Direction, le rapport prévu par le droit fédéral.
 CHAPITRE 3
 Communications officielles et divulgation de données personnelles
 Art. 12
-
 Principe
-
 Indépendamment des communications prescrites par le droit fédéral,
 l’officier ou l’officière procède aux communications prévues par le présent
 règlement.
+
+5
+
+211.2.11
+
+Etat civil – R
+
 Art. 13
 
 Communications immédiates (art. 55 OEC, art. 37 LEC)
@@ -191,13 +254,6 @@ c) à la justice de paix, le décès de personnes domiciliées dans son
 arrondissement ;
 d) à la justice de paix, toutes les naissances hors mariage et les
 reconnaissances de paternité survenues dans son arrondissement.
-
-4
-
-211.2.11
-
-Etat civil – R
-
 Art. 14
 
 Communications mensuelles
@@ -214,15 +270,10 @@ survenus hors du canton pendant le mois précédent.
 chaque mois à la justice de paix tous les mariages survenus dans le canton
 subséquents de parents d’un enfant né hors mariage.
 Art. 15
-
 Communications de faits destinés à l’étranger (art. 54 OEC)
-
 1 Le Service reçoit les communications de faits d’état civil concernant des
-
 étrangers ; il les transmet au Service de la population et des migrants.
-
 2 Le Service et le Service de la population et des migrants procèdent aux
-
 échanges de vues utiles concernant des faits d’état civil.
 3 Les avis de décès pour les ressortissants étrangers doivent immédiatement
 être communiqués à la représentation étrangère concernée. Les documents
@@ -236,36 +287,43 @@ Divulgation de données personnelles (art. 44a et 45 OEC)
 1 La divulgation de données personnelles n’est autorisée qu’aux conditions
 
 et dans les formes prévues par le droit fédéral.
-2 En particulier, est interdite la communication à quiconque de listes de
-naissances, décès, mariages et enregistrements de partenariats, d’adresses
-ou d’autres données du même genre.
-CHAPITRE 4
-Emoluments
-Art. 17
 
-En général
-
-1 Les émoluments perçus par les officiers et officières, par le Service et par
-
-la Direction sont fixés par le droit fédéral, sous réserve de l’article 18 du
-présent règlement. Les émoluments perçus sont versés au Service financier
-cantonal.
-2 La personne qui demande la réduction ou la remise d’un émolument doit
-établir son indigence.
-5
+6
 
 211.2.11
 
 Etat civil – R
-3
 
-En cas de retrait, de renvoi ou de rejet de la demande d’adoption,
+2 En particulier, est interdite la communication à quiconque de listes de
+
+naissances, décès, mariages et enregistrements de partenariats, d’adresses
+ou d’autres données du même genre.
+Art 16a
+
+Actes d’origine
+
+1 L’acte d’origine est, sur commande, transmis à la personne titulaire du
+
+document ou à son représentant légal.
+2 L’acte d’origine est, sur commande, également transmis à l’administration
+communale du lieu du domicile de la personne titulaire du document, à la
+condition que cette dernière en ait préalablement été informée. Dans ce cas,
+l’émolument est perçu auprès de l’administration communale.
+CHAPITRE 4
+Emoluments
+Art. 17
+En général
+1 Les émoluments sont fixés par le droit fédéral, sous réserve de l’article 18
+du présent règlement. Ils sont versés au Service financier cantonal.
+2 La personne qui demande la réduction ou la remise d’un émolument doit
+établir son indigence.
+3 En cas de retrait, de renvoi ou de rejet de la demande d’adoption,
 l’émolument reste dû pour les étapes de la procédure effectuées.
 Art. 18
 
-Emoluments cantonaux perçus par le Service
+Emoluments cantonaux
 
-1 Le Service perçoit les émoluments suivants :
+1 Les émoluments cantonaux suivants sont perçus :
 
 Fr.
 
@@ -284,7 +342,16 @@ En général (art. 268a CCS, art. 29c LEC)
 
 compétente au sens de l’OAdo. Il procède à l’enquête prévue à l’article
 268a CCS qui précède tout placement en vue d’adoption.
-2 Le prononcé d’adoption ou le jugement d’annulation d’adoption est
+
+7
+
+Etat civil – R
+
+211.2.11
+
+2
+
+Le prononcé d’adoption ou le jugement d’annulation d’adoption est
 communiqué au Service, qui pourvoit aux communications prévues par le
 droit fédéral.
 Art. 20
@@ -306,13 +373,6 @@ Abstraction du consentement d’un des parents (art. 265c et
 1 Dans le cas où il est fait abstraction du consentement d’un des parents, la
 justice de paix lui notifie la décision.
 2 La décision indique le délai et l’autorité de recours.
-
-6
-
-211.2.11
-
-Etat civil – R
-
 Art. 22
 
 Procédure et prononcé d’adoption (art. 2 al. 2 OAdo)
@@ -329,11 +389,23 @@ l’étranger.
 3 Lorsque le dossier d’adoption est favorable et que les exigences fédérales
 sont remplies, la Direction prononce l’adoption.
 Art. 23
+
 b) Par le conjoint ou la conjointe (art. 264a al. 3 CCS)
+
+1
+
 Le conjoint ou la conjointe du parent de l’enfant dépose le dossier
 d’adoption auprès du Service, qui analyse si les exigences fédérales sont
 remplies.
+
+8
+
+Etat civil – R
+
+211.2.11
+
 2 Le Service de l’enfance et de la jeunesse procède à l’enquête sociale et
+
 émet un préavis concernant la possibilité de faire abstraction du
 consentement du parent biologique.
 3 Lorsque le dossier d’adoption est complet, le Service transfère le dossier
@@ -346,116 +418,41 @@ recourir contre ladite décision.
 abstraction de son consentement ou que cette question a fait l’objet d’une
 décision définitive, le Service établit un rapport sur la base duquel la
 Direction prononce l’adoption.
-1
-
 Art. 24
-
 c) De personnes majeures
-
-1
-
 Un couple marié ou une personne seule peut adopter une personne
 majeure lorsque les conditions du droit fédéral sont remplies.
 2 Le Service auditionne les intéressés, procède à l’enquête sociale et établit
 un rapport d’enquête.
 3 Le dossier est transféré au Service de l’enfance et de la jeunesse pour
 préavis.
-7
-
-211.2.11
-
-Etat civil – R
-
 4 Le Service finalise le dossier d’adoption et le transfère à la Direction pour
-
 le prononcé de l’adoption.
+1
+
 CHAPITRE 6
 Dispositions finales
 Art. 25
-
 Abrogation
-
 Le règlement du 2 décembre 1986 sur l’état civil (RSF 211.2.11) est
 abrogé.
 Art. 26
-
 Entrée en vigueur
-
 Le présent règlement entre en vigueur le 1er septembre 2013.
 
 Approbation
 Ce règlement a été approuvé par le Département fédéral de justice et police
 le 17.9.2013.
-
-8
-
-211.2.11
+9
 
 Etat civil – R
 
+211.2.11
+
+La modification du 12.4.2016 a été approuvée par le Département fédéral
+de justice et police le 22.6.2016.
+
 ANNEXE
-Arrondissements et sièges (art. 2)
-1. Arrondissement de la Sarine
-Communes
+…
 
-Commune du siège
-
-Les communes du district de la Sarine
-
-Fribourg
-
-2. Arrondissement de la Singine
-Communes
-
-Commune du siège
-
-Les communes du district de la Singine
-
-Tafers
-
-3. Arrondissement de la Gruyère
-Communes
-
-Commune du siège
-
-Les communes du district de la Gruyère
-
-Bulle
-
-4. Arrondissement du Lac
-Communes
-
-Commune du siège
-
-Les communes du district du Lac
-
-Morat
-
-5. Arrondissement de la Glâne
-Communes
-
-Commune du siège
-
-Les communes du district de la Glâne
-
-Romont
-
-6. Arrondissement de la Broye
-Communes
-
-Commune du siège
-
-Les communes du district de la Broye
-
-Estavayer-le-Lac
-
-7. Arrondissement de la Veveyse
-Communes
-
-Commune du siège
-
-Les communes du district de la Veveyse
-
-Châtel-Saint-Denis
-
-9
+10

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/24882/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/24884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "pdf"
 ---
@@ -22,19 +22,34 @@ beschliesst:
 ERSTES KAPITEL
 Bezeichnungen und Verweise
 Art. 1
-1 In diesem Reglement bedeutet:
-a) ZGB: Schweizerisches Zivilgesetzbuch;
-b) ZStV: Eidgenössische Verordnung vom 28. April 2004 über das
-Zivilstandswesen;
-c) AdoV: Eidgenössische Verordnung vom 29. Juni 2011 über die
+1 In diesem Reglement bedeuten:
+– AdoV: eidgenössische Verordnung vom 29. Juni 2011 über die
 Adoption;
-d) ZStG: Zivilstandsgesetz vom 14. September 2004;
-e) PartG: Bundesgesetz vom 18. Juni 2004 über die eingetragene
-Partnerschaft.
-2 Die Direktion der Institutionen und der Land- und Forstwirtschaft und das
+– GG: Gesetz vom 25. September 1980 über die Gemeinden;
+– PartG: Bundesgesetz vom 18. Juni 2004 über die eingetragene
+Partnerschaft;
+– ZGB: Schweizerisches Zivilgesetzbuch;
+– ZStG: Zivilstandsgesetz vom 14. September 2004;
+– ZStGV: eidgenössische Verordnung vom 27. Oktober 1999 über die
+Gebühren im Zivilstandswesen;
+– ZStV: eidgenössische Verordnung vom 28. April 2004 über das
+Zivilstandswesen.
+2 Die Direktion der Institutionen und der Land- und Forstwirtschaft, das
 Amt für institutionelle Angelegenheiten, Einbürgerungen und
-Zivilstandswesen (IAEZA) werden in diesem Reglement als Direktion bzw.
-Amt bezeichnet.
+Zivilstandswesen
+und
+die
+(ordentlichen
+und
+Sonder-)
+Zivilstandsbeamtinnen und Zivilstandsbeamten werden in diesem
+Reglement
+als
+Direktion,
+Amt,
+Zivilstandsbeamtinnen
+und
+Zivilstandsbeamten bezeichnet.
 
 1
 
@@ -43,93 +58,103 @@ Zivilstand – R
 211.2.11
 
 2. KAPITEL
-Organisation und Tätigkeiten der Zivilstandsämter
+Organisation und Arbeitsweise
 Art. 2
-Amtskreise (Art. 8 ZStG)
-Die Umschreibung der Amtskreise und die Bezeichnung der Sitzgemeinden
-sind Gegenstand des Anhangs, der integrierender Bestandteil dieses
-Reglements ist.
+Zivilstandsamt (Art. 5 und 8 ZStG)
+1 Das Zivilstandsamt des Kantons Freiburg (das kantonale Zivilstandsamt)
+ist der kantonalen Aufsichtsbehörde im Zivilstandswesen unterstellt.
+2 Die Leiterin oder der Leiter des kantonalen Zivilstandsamts verteilt die
+Tätigkeiten auf die Zivilstandsbeamtinnen und Zivilstandsbeamten des
+Amts, sofern diese Verteilung nicht aus ihrem Pflichtenheft hervorgeht.
+3 Das Amt ernennt die Stellvertreterin oder den Stellvertreter der Leiterin
+oder des Leiters des kantonalen Zivilstandsamts.
 Art. 3
 
-Vereidigung der Zivilstandsbeamtinnen und –beamten (Art. 9
-Abs. 2 ZStG)
-Die Zivilstandsbeamtinnen und -beamten werden von der Staatsrätin,
-Direktorin oder vom Staatsrat, Direktor vereidigt.
+Zivilstandsstandorte (Art. 3 Abs. 2 ZStG)
+
+1 Das kantonale Zivilstandsamt hat in jedem Bezirk einen Standort.
+2
+
+Jeder Standort steht unter der Verantwortung einer zu diesem Zweck
+bezeichneten Zivilstandsbeamtin oder eines zu diesem Zweck bezeichneten
+Zivilstandsbeamten (Leiterin oder Leiter des regionalen Zivilstandsamts).
+Grundsätzlich wird eine Leiterin oder ein Leiter des regionalen
+Zivilstandsamts mit der Verantwortung für mehrere Standorte gleichzeitig
+betraut.
 Art. 4
 
-Lokale für Trauungen und Eintragungen von Partnerschaften
-(Art. 12 Abs. 2 und 3 ZStG)
-1 Ein Raum kann als offizielles Lokal zugelassen werden, wenn namentlich
-folgende Voraussetzungen erfüllt sind:
-a) Er muss für die vorgesehene Nutzung geeignet und zweckmässig sein.
-b) Er muss sich in einem Gebäude befinden, dessen Sicherheit
-gewährleistet ist.
-c) Er muss feierlich oder von besonderem Interesse sein.
-d) Er muss mindestens 20 Personen Platz bieten.
-2 Das Amt kann Trauungen und Eintragungen von Partnerschaften an
-anderen Orten genehmigen, wenn sich die Brautleute oder die Partnerinnen
-und Partner namentlich aufgrund von Krankheit, Behinderung oder Vollzug
-einer Freiheitsstrafe nicht in den Raum des Zivilstandsamts oder die
-zugelassenen Lokale begeben können.
-Art. 5
-
-Räumlichkeiten zur Aufbewahrung von Registern, Belegen und
-anderen Dokumenten und zur Digitalisierung (Art. 6a und 32
-Abs. 2 ZStV)
-1 Die Zivilstandsämter bewahren in ihren Räumlichkeiten die Belege in
-Papierform auf.
-2 Das Amt trifft Massnahmen für die Aufbewahrung von Mikrofilmen.
-3 Es digitalisiert die Register.
-4 Es legt die Mindestanforderungen an die Sicherheit fest.
-
+Aufgaben der Sonderzivilstandsbeamtin oder des
+Sonderzivilstandsbeamten (Art. 2 Abs. 2 und 3, 23 Abs. 4 und
+29 ZStV; Art. 6 ZStG)
+1 Die folgenden Aufgaben der Sonderzivilstandsämter gemäss Artikel 2
+ZStV werden dem kantonalen Zivilstandsamt übertragen und von
+Zivilstandsbeamtinnen und Zivilstandsbeamten, die zu diesem Zweck
+ausgebildet
+sind
+(Sonderzivilstandsbeamtinnen
+und
+-beamten),
+wahrgenommen.
+2 Die Sonderzivilstandsbeamtinnen und -beamten:
+a) beurkunden ausländische Entscheide oder Urkunden über den
+Zivilstand aufgrund von Verfügungen der kantonalen Aufsichtsbehörde;
+b) beurkunden Urteile oder Verfügungen der Gerichte oder
+Verwaltungsbehörden des Kantons, mit Ausnahme der Urteile oder
+Verfügungen im Bereich der Einbürgerungen;
+c) beurkunden
+Verwaltungsverfügungen
+des
+Bundes,
+wenn
+Kantonsbürgerinnen oder Kantonsbürger betroffen sind, und
+Bundesgerichtsurteile, wenn erstinstanzlich ein Gericht des Kantons
+entschieden hat;
 2
 
 Zivilstand – R
 
 211.2.11
 
-Art. 6
+d) berichtigen und bereinigen Personenstandsdaten im informatisierten
+Standesregister auf Verfügung der Aufsichtsbehörde.
+3 Sie teilen dem Amt Vorkommnisse, die möglicherweise auf
+Missbrauchsfälle im Zivilstandsbereich hinweisen, unverzüglich mit.
+4 Im Übrigen nehmen die Sonderzivilstandsbeamtinnen und -beamten die
+Aufgaben der Zivilstandsbeamtinnen und Zivilstandsbeamten wahr.
+Art. 5
 
-Zeiten für Trauungen und die Begründung eingetragener
-Partnerschaften (Art. 72 Abs. 3 und 75l Abs. 2 ZStV, Art. 28
+Lokale für die Durchführung von Trauungen und die
+Begründung eingetragener Partnerschaften (Art. 9 ZStG)
+a) Amtsräume (Art. 1a Abs. 3 ZStV; Art. 9 Abs. 1 ZStG)
+Der Zivilstandskreis verfügt in jedem Bezirk über einen Amtsraum, der für
+die Durchführung von Trauungen und die Begründung eingetragener
+Partnerschaften kostenfrei zur Verfügung steht.
+Art. 5a
+
+b) Zugelassene Räume (Art. 1a Abs. 4 ZStV; Art. 9 Abs. 2
 ZStG)
-1 Für Trauungen und Begründungen eingetragener Partnerschaften werden
-folgende Tage festgelegt:
-a) im Amtskreis Saane: Montag, Mittwoch, Donnerstag, Freitag und jeder
-zweite Samstag des Monats;
-b) in den übrigen Amtskreisen: Mittwoch, Freitag und jeder zweite
-Samstag des Monats.
-2 Trauungen und Begründungen eingetragener Partnerschaften werden in
-jedem Amtskreis zwischen 9.30 und 11.45 Uhr und zwischen 14 und 17
-Uhr vorgenommen.
-3 Das Amt kann in Absprache mit den Zivilstandsämtern andere Zeiten
-vereinbaren.
-4 Mit Zustimmung der Zivilstandsbeamtin oder des Zivilstandsbeamten und
-gegen Bezahlung einer zusätzlichen Gebühr kann die Trauung oder die
-Begründung der eingetragenen Partnerschaft jedoch auch ausserhalb der
-Tage und Zeiten nach Absatz 1 und 2 vorgenommen werden.
-5 Die Brautleute oder die Partnerinnen oder Partner und die
-Zivilstandsbeamtin oder der Zivilstandsbeamte legen das Datum der
-Trauung oder der Begründung der eingetragenen Partnerschaft im
-gegenseitigen Einverständnis fest.
-Art. 7
-
-Eheschliessung und eingetragene Partnerschaft von
-Ausländerinnen und Ausländern
-1 Das Amt prüft alle Akten für die Vorbereitung der Eheschliessung oder
-der eingetragenen Partnerschaft von Ausländerinnen oder Ausländern.
-2 Das Amt kann diese Überprüfung den Zivilstandsämtern übertragen.
-Art. 8
-
-Kompetenzverteilung zwischen den Zivilstandsbeamtinnen oder
--beamten (Art. 7 ZStG)
-a) Grundsatz
-1 Die kantonalen Zivilstandsbeamtinnen oder -beamten sind zuständig für
-die Beurkundung:
-a) von ausländischen Entscheidungen oder Urkunden über den Zivilstand
-aufgrund von Verfügungen der eigenen Aufsichtsbehörde;
-b) von Verfügungen der Verwaltungsbehörden des Kantons;
-c) von Einbürgerungsentscheiden;
+1 Das Amt kann die Benutzung anderer Lokale für die Durchführung von
+Trauungen und die Begründung eingetragener Partnerschaften bewilligen
+(zugelassene Räume). Die Bewilligung kann erteilt werden, wenn der Raum
+namentlich folgende Voraussetzungen erfüllt:
+a) Er ist für die vorgesehene Nutzung geeignet und zweckmässig.
+b) Er befindet sich in einem Gebäude, dessen Sicherheit gewährleistet ist.
+c) Er ist feierlich oder von besonderem Interesse.
+d) Er bietet mindestens 20 Personen Platz.
+2 Die Kosten für die Einrichtung und den Betrieb eines zugelassenen
+Raums sind von der Einheit zu tragen, die ihn zur Verfügung stellt, oder
+von den Brautleuten oder den zukünftigen Partnerinnen oder Partnern, die
+ihn benutzen.
+3 Die Einheit, die den Raum zur Verfügung stellt, kann von den Brautleuten
+oder den zukünftigen Partnerinnen oder Partnern die Bezahlung eines
+angemessenen Beitrags verlangen, dessen Betrag zusammen mit dem Amt
+festgelegt wird. Die Benutzung des Raums darf nicht mit der Verpflichtung
+zur Nutzung weiterer Dienstleistungen verknüpft werden.
+4 Trauungen und Begründungen eingetragener Partnerschaften werden in
+den zugelassenen Räumen durchgeführt, wenn die Umstände dies erlauben,
+auf Vereinbarung zwischen den Brautleuten oder den Partnerinnen oder den
+Partnern und der Einheit, die den Raum zur Verfügung stellt. Es besteht
+kein Rechtsanspruch auf die Benutzung solcher Räume.
 
 3
 
@@ -137,51 +162,109 @@ Zivilstand – R
 
 211.2.11
 
-d) von Verwaltungsverfügungen des Bundes, wenn Kantonsbürgerinnen
-oder Kantonsbürger betroffen sind, oder von Bundesgerichtsurteilen,
-wenn erstinstanzlich ein Gericht des Kantons entschieden hat.
-2 Die Zivilstandsbeamtinnen und -beamten sind zuständig für die
-Beurkundung der Urteile und Verfügungen der kantonalen Gerichte.
+5 Die Leiterin oder der Leiter des kantonalen Zivilstandsamts regelt die
+
+Einzelheiten. Bei Uneinigkeit entscheidet das Amt endgültig.
+6 Das kantonale Zivilstandsamt erhebt Gebühren und verrechnet Auslagen
+innerhalb der im Bundesrecht festgelegten Grenzen. Dabei berücksichtigt
+es insbesondere den zusätzlichen Aufwand, der durch die Benutzung dieser
+Räume entsteht.
+Art. 5b
+
+c) Andere Orte (Art. 1a Abs. 4, 70 Abs. 2 und 75i Abs. 2 ZStV;
+Art. 9 Abs. 3 ZStG)
+Die Zivilstandsbeamtinnen und Zivilstandsbeamten können Trauungen und
+Eintragungen von Partnerschaften ausnahmsweise an anderen Orten
+genehmigen, wenn sich die Brautleute oder die Partnerinnen und Partner
+namentlich aufgrund von Krankheit, Behinderung oder Vollzug einer
+Freiheitsstrafe nicht in einen Amtsraum des Zivilstandsamts oder in einen
+zugelassenen Raum begeben können.
+Art. 6
+
+Aufbewahrung und Digitalisierung von Dokumenten (Art. 6a,
+32 Abs. 2 und 82 ZStV)
+1 Die Belege in Papierform werden in den Räumlichkeiten des betreffenden
+Standorts oder falls nötig am Amtssitz des kantonalen Zivilstandsamts oder
+in einem vom Staat Freiburg für die Archivierung zugelassenen Raum
+aufbewahrt.
+2 Das Amt trifft Massnahmen für die Aufbewahrung von Mikrofilmen und
+lässt die Register digitalisieren. Es legt die Mindestanforderungen an die
+Sicherheit fest.
+Art. 7
+
+Zeiten und Orte für Zeremonien (Art. 72 Abs. 3 und 75 l Abs. 2
+ZStV; Art. 28 ZStG)
+1 Für Trauungen und Begründungen eingetragener Partnerschaften werden
+folgende Tage festgelegt:
+a) am Standort Saane: Mittwoch, Donnerstag, Freitag und jeder zweite
+Samstag des Monats;
+b) an den Standorten Sense, Greyerz, See, Glane, Broye und Vivisbach:
+Mittwoch, Freitag und jeder zweite Samstag des Monats.
+2 Trauungen und Begründungen eingetragener Partnerschaften werden
+zwischen 8.30 und 17.30 Uhr vorgenommen.
+3 Die Leiterin oder der Leiter des kantonalen Zivilstandsamts kann mit dem
+Einverständnis des Amts andere Zeiten einführen.
+4 Mit dem Einverständnis der Leiterin oder des Leiters des kantonalen
+Zivilstandsamts kann die Zeremonie, wenn wichtige und zwingende
+4
+
+Zivilstand – R
+
+211.2.11
+
+Gründe vorliegen, ausserhalb der Tage und Zeiten nach den Absätzen 1 und
+2 stattfinden. Es kann eine zusätzliche Gebühr gemäss Artikel 6 ZStGV
+erhoben werden.
+5 Die Brautleute oder die Partnerinnen oder Partner und die
+Zivilstandsbeamtin oder der Zivilstandsbeamte legen das Datum und den
+Ort der Zeremonie einvernehmlich fest.
+Art. 8
+
+Fälle mit Auslandsbezug (Art. 16 Abs. 6 ZStV)
+
+Ausländische Dokumente werden grundsätzlich vom Amt geprüft. Es kann
+diese Aufgabe dem kantonalen Zivilstandsamt übertragen.
+Art. 8a
+
+Umgehung des Ausländerrechts (Art. 97a ZGB; Art. 6 Abs. 2
+und 3 PartG; Art. 74a ZStV)
+1 Das Verfahren gemäss den Artikeln 97a ZGB und 6 Abs. 2 und 3 PartG
+wird
+am
+Amtssitz
+des
+kantonalen
+Zivilstandsamts
+von
+Zivilstandsbeamtinnen und Zivilstandsbeamten, die vom Amt bezeichnet
+und ausgebildet worden sind, durchgeführt.
+2 Das Amt kann am Verfahrensablauf mitwirken.
 Art. 9
 
-Umgehung des Ausländerrechts (Art. 97a ZGB, Art. 6 Abs. 2
-PartG, Art. 29a ZStG)
-1 Das Amt bezeichnet die Zivilstandsbeamtinnen und -beamten, die
-berechtigt sind, bei Eheschliessungsverfahren, die darauf ausgerichtet zu
-sein scheinen, die Bestimmungen über Zulassung und Aufenthalt von
-Ausländerinnen und Ausländern zu umgehen, die Anhörungen zu
-organisieren und den Sachverhalt festzustellen.
-2 Es kann gegebenenfalls den Ablauf der Instruktionsverfahren
-überwachen.
-3 Die bezeichneten Zivilstandsbeamtinnen und -beamten sind dafür
-zuständig, die Trauung oder die eingetragene Partnerschaft zu bewilligen
-oder zu verweigern.
+Amtssprache (Art. 3 ZStV)
+
+1
+
+Die Amtssprache der Bezirke Saane, Greyerz, Glane, Broye und
+Vivisbach ist Französisch, diejenige der Bezirke Sense und See Deutsch.
+2 Die Amtssprache der Gemeinde Jaun ist jedoch Deutsch, diejenige der
+Gemeinden Barberêche, Courtepin, Cressier, Misery-Courtion, Mont-Vully,
+Villarepos und Wallenried Französisch.
 Art. 10
-
 Führen der Register (Art. 15a und 78 ZStV)
-
 1 Das Register Infostar wird gemäss den Bestimmungen des Bundesrechts
-
 geführt.
 2 Allfällige Anmerkungen oder Randbemerkungen, die auf dem in
 Papierform geführten Register einzutragen sind, werden in der Sprache des
 Registers eingetragen.
-3 Die Amtssprache der Amtskreise Saane, Greyerz, Glane, Broye und
-Vivisbach ist Französisch, diejenige der Amtskreise Sense und See
-Deutsch.
-4 Die Amtssprache der Gemeinde Jaun ist jedoch Deutsch, diejenige der
-Gemeinden Barberêche, Bas-Vully, Courtepin, Cressier, Haut-Vully,
-Misery-Courtion, Villarepos und Wallenried Französisch.
 Art. 11
 
-Inspektion und Berichterstattung (Art. 85 Abs. 2 ZStV, Art. 4
-Abs. 1 ZStG)
-1 Das Amt erstattet der Direktion Bericht über jede Inspektion eines
-Zivilstandsamtes.
-2 Ausserdem richtet es den Bericht nach Bundesrecht durch die Direktion
-an das Eidgenössische Justiz- und Polizeidepartement.
+Inspektion und Berichterstattung (Art. 85 Abs. 2 ZStV)
 
-4
+Das Amt richtet den Bericht nach Bundesrecht durch die Direktion an die
+zuständige Bundesbehörde.
+
+5
 
 Zivilstand – R
 
@@ -230,7 +313,7 @@ ZStV)
 1 Das Amt nimmt die Mitteilungen von Zivilstandsereignissen, die
 Ausländerinnen und Ausländer betreffen, entgegen; es leitet sie weiter an
 das Amt für Bevölkerung und Migration.
-5
+6
 
 Zivilstand – R
 
@@ -257,48 +340,56 @@ Daten gleicher Art an irgendwen ist untersagt.
 
 2
 
+Art. 16a Heimatscheine
+Der Heimatschein wird der Inhaberin oder dem Inhaber oder der
+gesetzlichen Vertretung auf Bestellung zugestellt.
+2 Der Heimatschein wird auf Bestellung auch der Gemeindeverwaltung des
+Wohnsitzes der Inhaberin oder des Inhabers zugestellt, sofern diese oder
+dieser informiert worden ist. In diesem Fall wird die Gebühr bei der
+Gemeindeverwaltung in Rechnung gestellt.
+1
+
 4. KAPITEL
 Gebühren
 Art. 17
 Allgemeines
-von den Zivilstandsbeamtinnen und -beamten, dem Amt und der
-Direktion erhobenen Gebühren sind im Bundesrecht geregelt; Artikel 18
-dieses Reglements bleibt vorbehalten. Die erhobenen Gebühren werden
-dem kantonalen Finanzdienst überwiesen.
+1 Die Gebühren sind im Bundesrecht geregelt; Artikel 18 dieses Reglements
+bleibt vorbehalten. Der Erlös aus den Gebühren wird dem kantonalen
+Finanzdienst überwiesen.
 2 Wer die Herabsetzung oder den Erlass einer Gebühr verlangt, muss den
 Nachweis seiner Bedürftigkeit erbringen.
 3 Wird ein Adoptionsgesuch zurückgezogen, ausgesetzt oder abgewiesen,
 so bleibt die Gebühr für die bereits durchgeführten Verfahrensschritte
 geschuldet.
-1 Die
-
 Art. 18
 
-Vom Amt erhobene kantonale Gebühren
+Kantonale Gebühren
 
-1 Das Amt erhebt die folgenden Gebühren:
+1 Folgende kantonalen Gebühren werden erhoben:
 
 Fr.
+
+7
+
+Zivilstand – R
 
 a) Entscheid über eine Adoption
 b) Entscheid über die Änderung
 eines Familiennamens oder eines Vornamens
 2 Im Übrigen gilt der Tarif der Verwaltungsgebühren.
 
-100.– bis 1000.–
-100.– bis 1000.–
-
-6
-
-Zivilstand – R
-
 211.2.11
+100.– bis 1000.–
+100.– bis 1000.–
 
 5. KAPITEL
 Bestimmungen über die Adoption
 Art. 19
+
 Allgemein (Art. 268a ZGB, Art. 29c ZStG)
+
 1 Das Jugendamt ist die zuständige zentrale Behörde des Kantons im Sinne
+
 der AdoV. Es führt die Untersuchung nach Artikel 268a ZGB durch, die
 jeder Aufnahme zur Adoption vorausgeht.
 2 Der Entscheid über eine Adoption oder das Urteil zur Aufhebung der
@@ -331,18 +422,17 @@ AdoV)
 a) Im Allgemeinen
 1 Nach den Grundsätzen der Bundesgesetzgebung über die Adoption ist das
 Jugendamt zuständig für das Bewilligungsverfahren zur Aufnahme von
-Kindern zur Adoption und die Begleitung und Beaufsichtigung des
-Pflegeverhältnisses bis zur Adoption.
-2 Es arbeitet namentlich mit dem Friedensgericht zusammen für die
-Ernennung einer Vormundin oder eines Vormunds oder einer Beiständin
-oder eines Beistands für das Kind sowie mit den Migrationsbehörden des
-
-7
+8
 
 Zivilstand – R
 
 211.2.11
 
+Kindern zur Adoption und die Begleitung und Beaufsichtigung des
+Pflegeverhältnisses bis zur Adoption.
+2 Es arbeitet namentlich mit dem Friedensgericht zusammen für die
+Ernennung einer Vormundin oder eines Vormunds oder einer Beiständin
+oder eines Beistands für das Kind sowie mit den Migrationsbehörden des
 Bundes und des Kantons für den Erhalt einer Aufenthaltsbewilligung für
 Kinder aus dem Ausland.
 3 Ist das Adoptionsdossier günstig und sind die Anforderungen des Bundes
@@ -380,20 +470,20 @@ vor und erstellt einen Untersuchungsbericht.
 3 Das Dossier wird dem Jugendamt zur Stellungnahme übermittelt.
 4 Das Amt schliesst das Adoptionsdossier ab und übermittelt es der
 Direktion für den Adoptionsentscheid.
+
+9
+
+Zivilstand – R
+
+211.2.11
+
 6. KAPITEL
 Schlussbestimmungen
 Art. 25
 Aufhebung bisherigen Rechts
 Das Zivilstandsreglement vom 2. Dezember 1986 (SGF 211.2.11) wird
 aufgehoben.
-
-8
-
-Zivilstand – R
-
 Art. 26
-
-211.2.11
 
 Inkrafttreten
 
@@ -402,76 +492,10 @@ Dieses Reglement tritt am 1. September 2013 in Kraft.
 Genehmigung
 Dieses Reglement ist vom Eidgenössischen Justiz- und Polizeidepartement
 am 17.9.2013 genehmigt worden.
-
-9
-
-211.2.11
-
-Zivilstand – R
+Die Änderung vom 12.4.2016 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 22.6.2016 genehmigt worden.
 
 ANHANG
-Amtskreise und Sitze (Art. 2)
-1. Amtskreis Saane
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Saanebezirks
-
-Freiburg
-
-2. Amtskreis Sense
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Sensebezirks
-
-Tafers
-
-3. Amtskreis Greyerz
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Greyerzbezirks
-
-Bulle
-
-4. Amtskreis See
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Seebezirks
-
-Murten
-
-5. Amtskreis Glane
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Glanebezirks
-
-Romont
-
-6. Amtskreis Broye
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Broyebezirks
-
-Estavayer-le-Lac
-
-7. Amtskreis Vivisbach
-Gemeinden
-
-Sitzgemeinde
-
-Die Gemeinden des Vivisbachbezirks
-
-Châtel-Saint-Denis
+…
 
 10
