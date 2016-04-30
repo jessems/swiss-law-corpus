@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/131784/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/131791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Besuch der 3. Klasse (11. Schuljahr) der zürcherischen Sekundarstufe
 oder eine gleichwertige Ausbildung voraus.
 2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die
 zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.7
-§ 1a.
+§ 1 a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai* des Eintrittsjahres das 18. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
@@ -44,7 +44,7 @@ Ausschluss der
 Öffentlichkeit
 
 * Der Stichtag im Jahr 2000 ist der 1. April.
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 1
 
@@ -55,8 +55,8 @@ Reglement für die Aufnahme in die Fachmittelschulen
 B. Aufnahme in die 1. Klasse
 Anforderungen
 
-§ 6.5 Für die Anforderungen, die an der Aufnahmeprüfung gestellt
-werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+§ 6.9 Für die Anforderungen, die an der Aufnahmeprüfung gestellt
+werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm massgebend.
 
 Prüfungsfächer
 
@@ -106,6 +106,7 @@ wird in zwei Dezimalstellen ausgedrückt.
 einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
 ausgedrückt.
+
 2
 
 Reglement für die Aufnahme in die Fachmittelschulen
@@ -118,8 +119,10 @@ Reglement für die Aufnahme in die Fachmittelschulen
 mündliche Prüfung ablegen.
 2 Wer in der mündlichen Prüfung eine Note von mindestens 4
 erreicht, wird aufgenommen. Die übrigen Kandidaten werden abgewiesen.
-§ 13 a. Schüler, welche die Aufnahmeprüfung bestanden haben, Berufserfüllen gleichzeitig die Aufnahmebedingungen für die an Fachmittel- maturitätslehrgänge
-schulen geführten Berufsmaturitätslehrgänge.
+§ 13 a.9 Schüler, die im Kalenderjahr des Eintritts in eine Fachmit- Eintritt nach
+telschule oder im vorangegangenen Kalenderjahr die Aufnahmeprü- bestandener
+fung an eine kantonalzürcherische oder andere eidgenössisch anerkannte Aufnahmeprüfung für eine
+Maturitätsschule bestanden haben, werden prüfungsfrei aufgenommen. Mittelschule
 § 14. 1 Schüler kantonalzürcherischer und eidgenössisch aner- Übertritt aus
 kannter Maturitätsschulen werden nach Abschluss des reglementari- Mittelschulen
 schen 9. Schuljahres prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die folgende Klasse übertreten könnten.
@@ -138,8 +141,7 @@ von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gem
 bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
 in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
 nicht überschritten haben.
-
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 3
 
@@ -221,7 +223,7 @@ G. Schlussbestimmungen
 § 25. Das vorliegende Reglement ersetzt das Reglement für die Gültigkeit
 Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 19873 in Kraft.
 
-1. 10. 14 - 86
+1. 7. 16 - 93
 
 5
 
@@ -249,6 +251,8 @@ Kraft seit 20. August 2012.
 Kraft seit 18. August 2014.
 8 Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In
 Kraft seit 18. August 2014.
+9 Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 95; ABl 2015-12-11). In
+Kraft seit 1. Mai 2016.
 2
 
 6
