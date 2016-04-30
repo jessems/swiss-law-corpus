@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "902.111"
 title: "Kantonale Verordnung über Investitionshilfe für Berggebiete"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/131393/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/131397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23373"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 cantonale sur l'aide aux investissements dans les régions de montagne
 (OCIM)
-du 16.04.2008 (état au 01.07.2008)
+du 16.04.2008 (état au 01.05.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4, 8 et 9 de la loi cantonale du 16 juin 1997 sur l’aide aux
@@ -40,8 +40,8 @@ Le même territoire d’impact concerne les subventions allouées aux
 infrastructures touristiques selon l’article 4a LCIM.
 3
 
-Aucun prêt ou aucune subvention ne sont octroyés pour des projets
-d’infrastructure dans les communes de Bienne et de Thoune.
+…*
+
 Art. 3
 Coûts déterminants
 1
@@ -207,10 +207,12 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 16.04.2008
+09.03.2016
 
 Entrée en
 vigueur
 01.07.2008
+01.05.2016
 
 Elément
 
@@ -219,10 +221,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 2 al. 3
 
 première version
+abrogé
 
 08-54
+16-024
 
 902.111
 
@@ -234,17 +239,22 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 3
 
 16.04.2008
+09.03.2016
 
 Entrée en
 vigueur
 01.07.2008
+01.05.2016
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
 
 08-54
+16-024
