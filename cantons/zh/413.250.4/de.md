@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2014-08-18"
-source: "https://zh.odat.ch/cc/413.250.4-086.html"
+version: "2016-05-01"
+source: "https://zh.odat.ch/cc/413.250.4-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -56,9 +56,9 @@ Die Prüfungen sind nicht öffentlich.
 
 # B. Aufnahme in die 1. Klasse
 
-###### § 6[^5] Anforderungen
+###### § 6[^6] Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm massgebend.
 
 ###### § 7 Prüfungsfächer
 
@@ -89,7 +89,7 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
 
-§§ 11 und 12.[^6]
+§§ 11 und 12.[^7]
 
 ###### § 13[^4] Aufnahmeentscheid
 
@@ -97,9 +97,9 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>2</sup> Wer in der mündlichen Prüfung eine Note von mindestens 4 erreicht, wird aufgenommen. Die übrigen Kandidaten werden abgewiesen.
 
-###### § 13a Berufsmaturitätslehrgänge
+###### § 13a[^6] Eintritt nach bestandener Aufnahmeprüfung für eine Mittelschule
 
-Schüler, welche die Aufnahmeprüfung bestanden haben, erfüllen gleichzeitig die Aufnahmebedingungen für die an Fachmittelschulen geführten Berufsmaturitätslehrgänge.
+Schüler, die im Kalenderjahr des Eintritts in eine Fachmittelschule oder im vorangegangenen Kalenderjahr die Aufnahmeprüfung an eine kantonalzürcherische oder andere eidgenössisch anerkannte Maturitätsschule bestanden haben, werden prüfungsfrei aufgenommen.
 
 ###### § 14 Übertritt aus Mittelschulen
 
@@ -119,7 +119,7 @@ Schüler, die sich an eine Maturitätsschule und an eine Fachmittelschule anmeld
 
 ###### § 17 Probezeit
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^7]
+<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^8]
 
 <sup>2</sup> Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2 nicht überschritten haben.
 
@@ -184,7 +184,7 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^8] in Kraft.
+Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^9] in Kraft.
 
 ###### § 26 Übergangsbestimmung
 
@@ -195,6 +195,7 @@ Bei Kandidaten, welche die Aufnahmeprüfung für den Eintritt in das Schuljahr 2
 [^3]: LS 413.21.
 [^4]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
 [^5]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^6]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
-[^7]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
-[^8]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
+[^6]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 95; ABl 2015-12-11). In Kraft seit 1. Mai 2016.
+[^7]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^8]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
+[^9]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
