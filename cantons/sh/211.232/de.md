@@ -1,177 +1,204 @@
 ---
 jurisdiction: "SH"
 number: "211.232"
-title: "Verordnung über die Gebühren im Erbschaftswesen"
+title: "Erbschaftsgebührenverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72377/de"
+version: "2016-05-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.232/versions/1746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14325"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.232
 
-Verordnung
-9)
-über die Gebühren im Erbschaftswesen
-vom 7. Juni 1983
+Erbschaftsgebührenverordnung
+
+Vom 16.02.2016 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung von Art. 163 des Gesetzes über die Einführung des
-1)
-Schweizerischen Zivilgesetzbuches vom 27. Juni 1911 ,
-verordnet:
-9)
 
-§ 1
-Für die Verrichtungen im Erbschaftswesen sowie für die Beurkundungen werden nachstehende Gebühren erhoben:
+in Ausführung von Art. 163 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 1911,
 
-A. 10)
-1. Für die Inventaraufnahme inklusive einer allfälligen güterrechtlichen Auseinandersetzung wird eine Gebühr erhoben, die sich
-wie folgt zusammensetzt:
-- Grundgebühr:
-600 Fr.
-- Zuschlag 2‰ vom inventierten Reinvermögen.
-Ist nur ein vereinfachtes Inventar gemäss § 26 der Vormund2)
-schafts- und Erbschaftsverordnung zu erstellen und wird der
-Nachlass als vermögenslos abgeschrieben, so wird eine Gebühr von 300 Fr. erhoben.
-2. Für die Erbteilung wird folgende Gebühr erhoben:
-- Bis zu einem inventierten Reinvermögen von 250'000 Fr.:
-2 ‰.
-- Zuschlag 1‰ für das 250'000 Fr. übersteigende inventierte
-Reinvermögen.
-3. Die Kanzleigebühr gemäss Ziff. 1 und Ziff. 2 darf den Betrag
-von 10'000 Fr. nicht übersteigen.
-Amtsblatt 1983, S. 485; Rechtsbuch 1964, Nr. 322.
-Schaffhauser Rechtsbuch 1997
+beschliesst:
 
-1/2013
+# 1 Allgemeine Bestimmungen
 
-1
+###### § 1 Geltungsbereich
 
-211.232
+<sup>1</sup> Diese Verordnung regelt die Gebühren im Erbschaftswesen, soweit nicht besondere eidgenössische oder kantonale Vorschriften in Gesetzen, Dekreten oder Verordnungen bestehen.
 
-Verordnung über die Gebühren im Erbschaftswesen
+###### § 2 Bemessung und Erlass
 
-4. Die Staatsgebühr für Erbschaftsfälle beträgt 1/3 der Kanzleigebühr.
-5. Siegelung im Nachlassverfahren
-pro Stunde mindestens
+<sup>1</sup> Innerhalb des Gebührenrahmens sind die Gebühren nach dem Zeit- und Arbeitsaufwand sowie nach der Bedeutung und Komplexität des Geschäftes zu bemessen.
 
-200 bis 500 Fr.
-Fr. 75.-- pro Amtsperson
+<sup>2</sup> In Härtefällen können die Gebühren durch die Behörde, welche die Gebühren festsetzt, ganz oder teilweise erlassen werden; sind Staatsgebühren betroffen, muss zusätzlich das Einverständnis des Amtes für Justiz und Gemeinden vorliegen.
 
-6. Anordnung und Durchführung des öffentlichen
-Inventars mit Rechnungsruf
-200 bis 1'000 Fr.
-7. Versteigerung durch die Erbschaftsbehörde
+<sup>3</sup> Können auch nach erfolgter Strafandrohung die Aktiven und Passiven für die Inventur nicht ermittelt werden, erfolgt die Festlegung der Gebühren im Sinne einer Einschätzung von Amtes wegen.
 
-250 bis 2'000 Fr.
+###### § 3 Barauslagen
 
-8. Ausfertigung von Erbenbescheinigungen
+<sup>1</sup> Barauslagen für übliche Telefon- und Portospesen, Fotokopien und Briefpapier sind in der Gebühr enthalten.
 
-100 bis 250 Fr.
+<sup>2</sup> Grössere Barauslagen wie die Kosten für eingeschriebene Briefe, Zivilstandsdokumente, Grundbuchauszüge, Reisespesen, die Auslagen für den Erbenruf wie auch die Kosten des Konkursamtes können in Rechnung gestellt werden.
 
-9. Nachlassliquidation auf Verlangen der Erben
-½ bis 3 Prozent des Nachlassvermögens,
-mindestens aber
+###### § 4 Zuweisung der Gebühren
 
-250 Fr.
+<sup>1</sup> Die von der Gemeinde erhobenen Staatsgebühren werden pro Kalenderjahr mit der Aufsichtsbehörde abgerechnet und gehen an die Staatskasse. Die übrigen von der Gemeinde erhobenen Gebühren gehen in die Gemeindekasse.
 
-10. Ausserordentliche Sitzungen der Erbschaftsbehörde und
-Erbenkonferenzen unter Leitung eines Behördenmitgliedes
-250 bis 500 Fr.
-11. Auszüge, pro Seite
-Bescheinigungen
-Fotokopien, pro Seite
+<sup>2</sup> Die durch die kantonalen Amtsstellen selbst vorgenommenen Beurkundungen fallen in die Staatskasse.
 
-10 bis 20 Fr.
-10 bis 50 Fr.
-1 Fr., mind. 10 Fr.
+# 2 Nachlassverfahren
 
-12. Für ausserordentliche Arbeiten wie zeitraubende Besprechungen oder Erbenermittlungen, Besorgung von Vermögensverwaltungen, ausserordentliche Korrespondenzen etc. wird die
-Gebühr nach Zeitaufwand festgesetzt.
-13. Im Weiteren werden die Barauslagen für Zivilstandsdokumente
-etc. verrechnet.
+###### § 5 Amtliches Inventar; Erbteilung
 
-B. 10)
-14.-17.
+<sup>1</sup> Für die Aufnahme des amtlichen Inventars inklusive einer allfälligen güterrechtlichen Auseinandersetzung wird folgende Gebühr erhoben:
 
-C.
+- a) Grundgebühr:
+- b) Zuschlag auf dem inventarisierten Reinvermögen:
 
-10)
+<sup>2</sup> Für die Erbteilung wird folgende Gebühr erhoben:
 
-10)
+- a) Grundgebühr:
+- b) Zuschlag auf dem inventarisierten Reinvermögen:
 
-18. Errichtung oder Aufhebung von Ehe- und Vermögensverträgen,
-Erbverträgen, Verpfründungsverträgen, öffentlichen letztwilligen
-Verfügungen; Prüfen solcher Verträge und Verfügungen oder
-8)
-Beratungen, je nach Zeitaufwand:
-100 bis 750 Fr.
-19. Beurkundung vorstehender Verträge und Verfügungen 250 Fr.
+<sup>3</sup> Die Gebühr darf den Betrag von Fr. 10'000.00 nicht übersteigen.
 
-2
+<sup>4</sup> Entfällt das Interesse an der Aufnahme eines amtlichen Inventars vor dessen Zustellung an die Erben zur Unterschrift, so kommen die Gebührenansätze nach § 7 zur Anwendung. Bereits getätigter Aufwand der Behörden wird im Rahmen der nachstehenden Gebühren in Rechnung gestellt.
 
-Schaffhauser Rechtsbuch 1997
+###### § 6 Amtliches Inventar zufolge Erbschaftssteuern
 
-Verordnung über die Gebühren im Erbschaftswesen
+<sup>1</sup> Bei der Aufnahme des amtlichen Inventars einzig zum Zweck der Erhebung von Erbschaftssteuern wird folgende Gebühr erhoben:
 
-211.232
+- a) Grundgebühr:
+- b) Zuschlag auf dem inventarisierten Reinvermögen:
 
-20. Depotgebühren für Ehe-, Vermögens- und Erbverträge, letztwillige Verfügungen und andere Urkunden
-8)
-(einmalige Gebühr):
-150 Fr.
+<sup>2</sup> Die Gebühr darf den Betrag von Fr. 2'000.00 nicht übersteigen.
 
-D. 10)
-10)
+###### § 7 Vereinfachtes Verfahren mit Inventarfragebogen
 
-21.
-4)
-22. - 25.
-§ 2
-1 Je nach der Regelung in den einzelnen Gemeinden fallen die
-Gebühren in die Gemeindekasse oder kommen als Arbeitsentschädigung dem beauftragten Funktionär zu.
-2 ... 4)
-§ 3
-1 In Härtefällen können die Gebühren ganz oder teilweise erlassen
-werden.
-2 Eine allfällige Reduktion hat auf allen Gebühren im gleichen Verhältnis zu geschehen.
-10)
-3
-…
-§ 4
-1
-Diese Verordnung tritt am 1. Juli 1983 in Kraft und ersetzt die
-gleichnamige Verordnung vom 21. Dezember 1976.
-2 Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
-3 Die Gebührenansätze dieser Verordnung sind auch auf die bei
-Inkrafttreten hängigen Verfahren anzuwenden.
+<sup>1</sup> Entfällt die Gebühr für die amtliche Inventaraufnahme, so wird eine Grundgebühr von Fr. 350.00 erhoben.
 
-Fussnoten:
-1) SHR 210.100.
-2) Fassung gemäss RRB vom 8. Dezember 1998, in Kraft getreten am
-1. Januar 1999 (Amtsblatt 1998, S. 1751).
-4) Aufgehoben durch RRB vom 13. September 1994, in Kraft getreten
-am 1. Januar 1995 (Amtsblatt 1994, S. 1639).
-5) Amtsblatt 1983, S. 485.
-8) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am
-1. Januar 2007 (Amtsblatt 2006, S. 1687).
-Schaffhauser Rechtsbuch 1997
+###### § 8 Staatsgebühr
 
-1/2013
+<sup>1</sup> Die Staatsgebühr beträgt 40% der Gebühr nach § 5–§ 7.
 
-3
+###### § 9 Siegelung
 
-211.232
+<sup>1</sup> Siegelung:
 
-Verordnung über die Gebühren im Erbschaftswesen
+- a) Erstmalige Siegelung:
+- b) Öffnung und Nachsiegelung:
+- c) zusätzlich pro Amtsperson und angefangene Stunde:
 
-9) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
-1. Januar 2013, (Amtsblatt 2012, S. 1817).
-10) Aufgehoben durch RRB vom 4. Dezember 2012, in Kraft getreten
-am 1. Januar 2013, (Amtsblatt 2012, S. 1817).
+###### § 10 Öffentliches Inventar
 
-4
+<sup>1</sup> Öffentliches Inventar:
 
-Schaffhauser Rechtsbuch 1997
+- a) Durchführung des öffentlichen Inventarsmit Rechnungsruf:
+- b) Publikationskosten gelten als Barauslagen
+
+###### § 11 Versteigerung
+
+<sup>1</sup> Versteigerung:
+
+- a) Pro Versteigerung:
+- b) Die Kosten der öffentlichen Versteigerung gelten als Barauslagen
+
+###### § 12 Amtliche Liquidation
+
+<sup>1</sup> Amtliche Liquidation:
+
+- a) Grundgebühr:
+- b) Zuschlag auf dem Nachlassvermögen:
+
+###### § 13 Verfügungen von Todes wegen und Eheverträge
+
+<sup>1</sup> Verfügungen von Todes wegen werden nur auf ausdrücklichen Wunsch der Berechtigten in deren Anwesenheit eröffnet. Sie erhalten in jedem Fall eine Abschrift. Dabei gelten folgende Gebühren:
+
+- a) Eröffnung (pro Verfügung):
+- b) Zustellung der Abschrift der eröffneten Verfügung:
+  -  pro Empfänger:
+  -  insgesamt maximal:
+
+<sup>2</sup> Dies gilt sinngemäss für die Bekanntgabe und die Mitteilung von Eheverträgen.
+
+###### § 14 Bescheinigungen, Ernennungsurkunden, Auszüge
+
+<sup>1</sup> Bescheinigungen, Ernennungsurkunden, Auszüge:
+
+- a) Erbenbescheinigung (erstmalig):
+- b) übrige Bescheinigungen und Ernennungsurkunden (erstmalig):
+- c) nochmalige Ausstellung zu einem späteren Zeitpunkt:
+- d) Auszüge an Dritte, pro Seite:
+
+###### § 15 Anmeldung in das Grundbuch
+
+<sup>1</sup> Anmeldung in das Grundbuch:
+
+- a) Anmeldung in das Grundbuch:
+- b) Die Gebühren des Grundbuchamtes gelten als Barauslagen
+
+###### § 16 Besonderer Aufwand
+
+<sup>1</sup> Besonderer Aufwand kann in Rechnung gestellt werden. Die Stundenansätze gelten pro angefangene Stunde. Es gelten folgende Ansätze:
+
+- a) Erbenkonferenzen:
+- b) Willensvollstreckermandate, Vermögensverwaltung: Fr. 100.00–Fr. 150.00, zuzüglich Zuschlag auf dem Nachlassvermögen: 1%–3%
+- c) Rechtsauskünfte auf Begehren der Erben:
+- d) Besonderer, nicht anderweitig abgedeckter Aufwand:
+
+###### § 17 Beschlüsse der Erbschaftsbehörde
+
+<sup>1</sup> Beschlüsse der Erbschaftsbehörde:
+
+- a) Beschlussgebühr:
+
+# 3 Beurkundungen
+
+###### § 18 Rechtsauskünfte, Vorbereiten der Urkunde
+
+<sup>1</sup> Die Beratung, Errichtung und Aufhebung von Ehe- und Vermögensverträgen, letztwilligen Verfügungen und Erbverträgen sowie die Prüfung eingereichter Verträge und Verfügungen ist kostenpflichtig.
+
+<sup>2</sup> Die Gebühr beträgt pro angefangene Stunde Fr. 250.00, wobei eine summarische Erstberatung am Telefon oder in den Amtsräumen kostenlos erteilt wird.
+
+<sup>3</sup> Die Kunden sind auf die ungefähren Kosten hinzuweisen. Wird der Betrag von Fr. 2'000.00 überschritten, sind die Kunden zu informieren.
+
+###### § 19 Beurkundung
+
+<sup>1</sup> Beurkundung vorstehender Verträge und Verfügungen: Fr. 350.00.
+
+<sup>2</sup> Zuschlag für Auswärtsberatungen und Auswärtsbeurkundungen (pro Gang): Fr. 150.00.
+
+###### § 20 Depotgebühren
+
+<sup>1</sup> Depotgebühren für Ehe-, Vermögens- und Erbverträge, letztwillige Verfügungen und andere Urkunden, pro Urkunde: Fr. 150.00.
+
+<sup>2</sup> Für Zweithinterlegung und Nachträge werden keine Gebühren verlangt.
+
+# 4 Schlussbestimmungen
+
+###### § 21 Schlussbestimmungen
+
+<sup>1</sup> Nachlässe von Todesfällen vor dem Inkrafttreten dieser Verordnung werden nach dem bisherigen Recht abgewickelt.
+
+<sup>2</sup> Gebühren im Zusammenhang mit Beurkundungen werden nach dem bisherigen Recht erhoben, sofern der Aufwand vor dem 1. Mai 2016 erfolgt ist.
+
+<sup>3</sup> Diese Verordnung tritt am 1. Mai 2016 in Kraft. Sie ersetzt die Verordnung über die Gebühren im Erbschaftswesen vom 7. Juni 1983.
+
+<sup>4</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2016, S. 299
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.02.2016 | 01.05.2016 | Erlass | Erstfassung | Abl. 2016, S. 299 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.02.2016 | 01.05.2016 | Erstfassung | Abl. 2016, S. 299 |
+
+[^1]: Amtsblatt 2016, S. 299.
