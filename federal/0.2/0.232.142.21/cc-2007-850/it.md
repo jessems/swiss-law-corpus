@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Regolamento di esecuzione del 7 dicembre 2006 della Convenzione sul brevetto europeo (RE CBE 2000) (con R sulle tasse)"
 short: "RE CBE 2000"
 lang: "it"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20150401-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ della Convenzione sul brevetto europeo
 Approvato dal Consiglio d’amministrazione il 7 dicembre 2006
 Entrato in vigore per la Svizzera il 13 dicembre 2007
 
-(Stato 1° aprile 2015)
+(Stato 1° maggio 2016)
 
 Parte prima:
 Disposizioni di applicazione della parte prima della Convenzione
@@ -106,7 +106,7 @@ procedura.
 
 2
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -223,7 +223,7 @@ momento in cui viene presentata la richiesta di esame.
 
 RS 0.232.143.1
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -320,7 +320,7 @@ dei brevetti il proprio consenso scritto a proseguire questa procedura. Tale con
 pubblicazione della domanda di brevetto europeo.
 6
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -423,7 +423,7 @@ il numero della domanda di brevetto europeo;
 Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 21 ott.
 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 b)
 
@@ -548,7 +548,7 @@ invenzioni biotecnologiche, le disposizioni pertinenti della Convenzione devono
 essere applicate e interpretate conformemente alle prescrizioni del presente capitolo.
 10
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -676,7 +676,7 @@ brevetti del 28 aprile 19778;
 
 RS 0.232.145.1
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -789,10 +789,11 @@ dei brevetti anche dopo la concessione di un brevetto europeo.
 (5) L’Ufficio europeo dei brevetti trasmette all’autorità di deposito, nonché al
 richiedente o al titolare del brevetto, una copia della richiesta munita della certificazione prevista al paragrafo 4.
 (6) L’Ufficio europeo dei brevetti pubblica nella sua Gazzetta ufficiale l’elenco
-delle autorità di deposito e degli esperti abilitati per l’applicazione delle regole 31–34.
+delle autorità di deposito e degli esperti abilitati per l’applicazione delle regole 31–
+34.
 14
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 34
 
@@ -901,7 +902,7 @@ Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione
 del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di
 detta mod. alla fine del presente testo.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 3812
 
@@ -1037,7 +1038,7 @@ h)
 
 la firma del richiedente o quella del suo mandatario;
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -1164,11 +1165,11 @@ siano oggetto di rivendicazioni separate o siano presentate come varianti nell�
 di un’unica rivendicazione.
 20
 
-0.232.142.21
-
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 45
+
+0.232.142.21
 
 Rivendicazioni soggette a tassa
 
@@ -1300,7 +1301,7 @@ caratterizzano meglio l’invenzione. Ciascuna delle caratteristiche principali 
 
 22
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -1430,7 +1431,7 @@ uniformi.
 Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 21 ott.
 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -1529,7 +1530,7 @@ deposito anteriore, lo Stato parte della Convenzione di Parigi o il membro dell�
 
 26
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -1633,7 +1634,7 @@ b)
 se non è redatta in una delle lingue ufficiali dell’Ufficio europeo dei brevetti,
 una traduzione di questa domanda in una delle lingue ufficiali, se essa non è
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -1761,7 +1762,7 @@ regola 19, l’Ufficio europeo dei brevetti invita il richiedente a rimediare al
 Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 21 ott.
 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -1865,7 +1866,7 @@ alla fine del presente testo.
 Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 25 mar.
 2009, in vigore dal 1° apr. 2010 (RU 2010 83).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 66
 
@@ -1964,7 +1965,7 @@ Introdotta dall’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 2
 in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine
 del presente testo.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -2076,7 +2077,7 @@ Introdotta dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 2
 vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine
 del presente testo.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -2184,7 +2185,7 @@ Sono applicabili le disposizioni della regola 14 paragrafi 2–4.
 (2) Se un terzo è subentrato, in virtù dell’articolo 99 paragrafo 4, al titolare precedente per uno o più Stati contraenti designati, il brevetto europeo mantenuto nella
 procedura di opposizione può contenere, per questi Stati contraenti, delle rivendica38
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -2244,7 +2245,10 @@ Proprietà industriale
 dell’opposizione può essere proseguito. Nel caso contrario, la divisione di opposizione, trascorso il termine di cui al paragrafo 1, invita il titolare del brevetto europeo
 a pagare entro il termine di tre mesi la tassa dovuta e a presentare una traduzione
 delle rivendicazioni modificate nelle due lingue dell’Ufficio europeo dei brevetti
-diverse da quella della procedura.35
+diverse da quella della procedura. Se in una procedura orale sono state prese decisioni ai sensi dell’articolo 106 paragrafo 2 o dell’articolo 111 paragrafo 2 sulla base
+di documenti non conformi alla regola 49 paragrafo 8, il titolare del brevetto è
+invitato a presentare la versione modificata entro il termine di tre mesi in una forma
+conforme alla regola 49 paragrafo 8.35
 (3) Se gli atti richiesti nel paragrafo 2 non sono adempiuti entro i termini fissati,
 possono esserlo ancora validamente entro un termine di due mesi a decorrere dalla
 notificazione relativa all’inosservanza del termine previsto, sempre che sia versata
@@ -2274,24 +2278,25 @@ Trasferimento del brevetto europeo
 
 Le disposizioni della regola 22 si applicano al trasferimento del brevetto europeo
 durante il termine di opposizione o durante la procedura di opposizione.
-Regola 86
-
-Documenti presentati nel corso della procedura di opposizione
-
-Le disposizioni della parte terza del regolamento d’esecuzione si applicano ai documenti presentati nel corso della procedura di opposizione.
 
 35
 
 40
 
-Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 26 ott.
-2010, in vigore dal 1° apr. 2012 (RU 2011 3303).
+Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in
+vigore dal 1° mag. 2016 (RU 2017 2095). Vedi anche le disp. trans. di detta mod. alla fine
+del presente testo.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
-Regola 87
+Regola 86
 
 0.232.142.21
+
+Documenti presentati nel corso della procedura di opposizione
+
+Le disposizioni della parte terza del regolamento d’esecuzione si applicano ai documenti presentati nel corso della procedura di opposizione.
+Regola 87
 
 Contenuto e forma del nuovo fascicolo del brevetto europeo
 
@@ -2333,7 +2338,6 @@ Oggetto della procedura
 Oggetto della procedura di limitazione o di revoca ai sensi dell’articolo 105a è il
 brevetto europeo nel testo in cui è stato concesso o in cui è stato modificato nella
 procedura di opposizione o di limitazione dinanzi all’Ufficio europeo dei brevetti.
-
 41
 
 0.232.142.21
@@ -2398,7 +2402,7 @@ periodo, viene ordinato il rimborso anche di tale tassa.
 Nuovo testo giusta l’art. 1 n. 13 della Dec. del Consiglio d’amministrazione
 del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 94
 
@@ -2506,7 +2510,7 @@ paragrafo 2, la domanda di brevetto europeo è considerata ritirata, fatto salvo
 decisione impugnata sia stata emanata dalla divisione giuridica.
 44
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 101
 
@@ -2656,7 +2660,7 @@ b)
 
 l’indicazione della decisione da riesaminare.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -2753,7 +2757,7 @@ nome dell’agente responsabile. Questo vale anche per le notificazioni e le com
 
 48
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -2864,7 +2868,7 @@ eseguire l’audizione, può richiedere a dette autorità di eseguire l’audizi
 giuramento o sotto un’altra forma egualmente vincolante e di autorizzare un membro
 50
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -2982,7 +2986,7 @@ o mediante altri accorgimenti adeguati.39
 Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 15 ott.
 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -3090,7 +3094,7 @@ Notifica al mandatario o al rappresentante
 Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 15 ott.
 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -3196,7 +3200,7 @@ Nuovo testo giusta l’art. 1 n. 8 della Dec. del Consiglio d’amministrazione 
 Nuovo testo giusta l’art. 1 n. 9 della Dec. del Consiglio d’amministrazione del 15 ott.
 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -3301,7 +3305,7 @@ Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione 
 2009, in vigore dal 1° gen. 2011 (RU 2010 4443). Vedi anche le disp. trans. di detta
 mod. alla fine del presente testo.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -3434,7 +3438,7 @@ a norma dell’articolo 61 paragrafo 1 lettera b), le indicazioni citate sotto l
 lettere a), b) e i) del presente paragrafo relative alla domanda di brevetto
 europeo anteriore;
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 l)
 
@@ -3580,7 +3584,7 @@ domande.
 
 62
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -3676,7 +3680,7 @@ debbano depositare una procura firmata dinanzi all’Ufficio europeo dei brevett
 invita a rimediare all’omissione entro un termine da stabilire. La procura è conferita
 64
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -3795,7 +3799,7 @@ decorrere dalla data di priorità.
 
 66
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 Regola 156
 
@@ -3919,7 +3923,7 @@ Nuovo testo giusta l’art. 1 n. 19 della Dec. del Consiglio d’amministrazione
 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod.
 alla fine del presente testo.
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -4014,7 +4018,7 @@ domanda si estingue.
 Nuovo testo giusta l’art. 1 n. 20 della Dec. del Consiglio d’amministrazione del 21 ott.
 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -4120,7 +4124,7 @@ notificazione prima del 1° aprile 2010 ai sensi della vigente regola 161.
 RU 2009 2539 art. 2
 RU 2010 83 art. 2
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
@@ -4202,8 +4206,7 @@ Disposizioni transitorie della modifica del 16 ottobre 201371
 (1) La regola 164 (1) CBE come modificata dall’articolo 1 della presente decisione
 si applica a tutte le notificazioni per le quali non è stato redatto il rapporto complementare di ricerca europea di cui all’articolo 153 (7) CBE al momento della sua
 entrata in vigore.
-(2) La regola 164 (2) CBE come modificata dall’articolo 1 si applica a tutte le
-domande per le quali non è stata emessa la prima notificazione secondo l’arti67
+67
 68
 69
 70
@@ -4217,17 +4220,25 @@ RU 2014 2405 art. 4
 RU 2014 2407 art. 2
 RU 2014 3275 art. 3
 
-Brevetto europeo. RE
+Convenzione sul brevetto europeo. RE
 
 0.232.142.21
 
-colo 94 (3) CBE e la regola 71 (1) e (2) CBE o eventualmente la regola 71 (3) CBE
+(2) La regola 164 (2) CBE come modificata dall’articolo 1 si applica a tutte le
+domande per le quali non è stata emessa la prima notificazione secondo l’articolo 94 (3) CBE e la regola 71 (1) e (2) CBE o eventualmente la regola 71 (3) CBE
 al momento della sua entrata in vigore.
 
-Campo d’applicazione del Regolamento d’esecuzione72
+Disposizioni transitorie della modifica del 14 ottobre 201572
+La disposizione di cui all’articolo 1 della presente decisione si applica a tutti i brevetti europei per i quali, il giorno dell’entrata in vigore di tale disposizione o dopo
+tale data, nell’ambito della procedura orale è presa una decisione secondo l’articolo
+106 paragrafo 2 o secondo l’articolo 111 paragrafo 2 CBE.
+
+Campo d’applicazione del Regolamento d’esecuzione73
 
 72
+73
 
+RU 2017 2095 art. 2
 Vedi il campo d’applicazione della Conv. sul brevetto europeo (RS 0.232.142.2).
 
 75
