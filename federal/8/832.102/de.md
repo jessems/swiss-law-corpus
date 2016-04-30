@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20160101-de-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20160501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.102
 
 (KVV)
-vom 27. Juni 1995 (Stand am 1. Januar 2016)
+vom 27. Juni 1995 (Stand am 1. Mai 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -5097,25 +5097,30 @@ licher Basis eine Fortdauer des Versicherungsschutzes nach dem 31. Dezember 1996
 anbieten. Der Vertrag kann bei der gleichen Krankenkasse oder bei einem anderen
 Versicherer nach Artikel 11 des Gesetzes abgeschlossen werden. Die Finanzierung
 von Leistungen, welche denjenigen der obligatorischen Krankenpflegeversicherung
+entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung.
+Die Versicherungsverhältnisse unterliegen dem Versicherungsvertragsgesetz344.345
 
 340
+341
+342
+343
+344
+
+78
 
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2911).
-341 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
-342 SR 172.041.0
-343 Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+SR 172.041.0
+Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-78
+SR 221.229.1
 
 Krankenversicherung. V
 
 832.102
 
-entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung.
-Die Versicherungsverhältnisse unterliegen dem Versicherungsvertragsgesetz344.345
 4 Läuft eine vor dem 1. Januar 1997 begonnene Behandlung nach diesem Datum
 
 weiter, so hat die Krankenkasse das Versicherungsverhältnis bis zum Abschluss dieser Behandlung nach altem Recht weiterzuführen.346
@@ -5154,7 +5159,6 @@ Qualitätssicherung
 Die Verträge nach Artikel 77 Absatz 1 der Verordnung sind bis zum 31. Dezember
 1997 abzuschliessen.
 
-344
 345
 346
 347
@@ -5162,7 +5166,6 @@ Die Verträge nach Artikel 77 Absatz 1 der Verordnung sind bis zum 31. Dezember
 349
 350
 
-SR 221.229.1
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3139).
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
@@ -5563,8 +5566,9 @@ beim BAG hängig sind.
 satz 2 Buchstabe c in der Fassung der Änderung vom 3. Dezember 2010389. Massgebend ist das Behandlungsdatum.
 
 Übergangsbestimmungen zur Änderung vom 29. April 2015390
-1 Die erste Überprüfung der Aufnahmebedingungen nach Artikel 65d wird im Jahr
-2016 durchgeführt.
+1 Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach Arti-
+
+kel 65d statt.391
 2 Die Bestimmungen der Änderung vom 29. April 2015 gelten auch für Gesuche, die
 
 beim Inkrafttreten dieser Änderung beim BAG hängig sind.
@@ -5586,6 +5590,7 @@ bisherigen Fassung beurteilt.
 388
 389
 390
+391
 
 Fassung gemäss Ziff. II der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4391, 2015 1177).
@@ -5593,6 +5598,8 @@ AS 2013 1353
 AS 2013 4523
 AS 2010 6161
 AS 2015 1255
+Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Mai 2016
+(AS 2016 1175).
 
 87
 
@@ -5600,7 +5607,7 @@ AS 2015 1255
 
 Kranken- und Unfallversicherung
 
-Anhang 1391
+Anhang 1392
 (Art. 70b)
 
 Gebühren für Eintragungen in der Spezialitätenliste
@@ -5620,7 +5627,7 @@ g. Wiedererwägung
 2. Jahresgebühr pro aufgenommenes Arzneimittel und aufgeführte
 Packung
 
-391
+392
 
 88
 
@@ -5639,12 +5646,11 @@ der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1255).
 Krankenversicherung. V
 
 832.102
-Anhang 2392
+Anhang 2393
 
 Aufhebung und Änderung von Verordnungen
 1. Es werden aufgehoben:
 
-392
 393
 394
 395
@@ -5653,47 +5659,53 @@ Aufhebung und Änderung von Verordnungen
 398
 399
 400
+401
+402
 
 a.
 
-Die Verordnung I vom 22. Dezember 1964393 über die Krankenversicherung
+Die Verordnung I vom 22. Dezember 1964394 über die Krankenversicherung
 betreffend das Rechnungswesen und die Kontrolle der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände sowie die Berechnung
 der Bundesbeiträge;
 
 b.
 
-die Verordnung II vom 22. Dezember 1964394 über die Krankenversicherung
+die Verordnung II vom 22. Dezember 1964395 über die Krankenversicherung
 betreffend die Kollektivversicherung bei den vom Bund anerkannten Krankenkassen;
 
 c.
 
-die Verordnung III vom 15. Januar 1965395 über die Krankenversicherung
+die Verordnung III vom 15. Januar 1965396 über die Krankenversicherung
 betreffend die Leistungen der vom Bund anerkannten Krankenkassen und
 Rückversicherungsverbände;
 
 d.
 
-die Verordnung IV vom 15. Januar 1965396 über die Krankenversicherung
+die Verordnung IV vom 15. Januar 1965397 über die Krankenversicherung
 betreffend die Anerkennung kantonaler Befähigungsausweise der Chiropraktoren für die Krankenversicherung;
 
 e.
 
-die Verordnung V vom 2. Februar 1965397 über die Krankenversicherung
+die Verordnung V vom 2. Februar 1965398 über die Krankenversicherung
 betreffend die Anerkennung von Krankenkassen und Rückversicherungsverbänden sowie ihre finanzielle Sicherheit;
 
 f.
 
-die Verordnung VI vom 11. März 1966398 über die Krankenversicherung betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung für
+die Verordnung VI vom 11. März 1966399 über die Krankenversicherung betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung für
 die Krankenversicherung;
 
 g.
 
-die Verordnung VII vom 29. März 1966399 über die Krankenversicherung
+die Verordnung VII vom 29. März 1966400 über die Krankenversicherung
 betreffend die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung;
 
 h.
 
-die Verordnung VIII vom 30. Oktober 1968400 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
+die Verordnung VIII vom 30. Oktober 1968401 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
+
+i
+
+die Verordnung vom 22. November 1989402 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
 
 Ursprünglich Anhang.
 [AS 1964 1289, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 Art. 18]
@@ -5706,23 +5718,19 @@ Art. 142, 1984 1485, 1986 85]
 [AS 1966 499, 1971 1185]
 [AS 1966 570]
 [AS 1968 1318, 1982 2178, 1984 1486, 1986 89, 1988 1563]
+[AS 1989 2430]
 
 89
 
 832.102
-i
 
 Kranken- und Unfallversicherung
 
-die Verordnung vom 22. November 1989401 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
-
 2.‒10.
-…402
+…403
 
-401
-402
+403
 
 90
 
-[AS 1989 2430]
 Die Änderungen können unter AS 1995 3867 konsultiert werden.

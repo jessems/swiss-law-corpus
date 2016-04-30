@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal)"
 short: "OAMal"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20160101-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione malattie
 832.102
 
 (OAMal)
-del 27 giugno 1995 (Stato 1° gennaio 2016)
+del 27 giugno 1995 (Stato 1° maggio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -1738,8 +1738,8 @@ l’ottenimento di un’autorizzazione cantonale.
 2 …132
 
 Sezione 6:
-Persone che dispensano cure previa prescrizione medica
-e organizzazioni che le occupano
+Persone che dispensano cure previa prescrizione medica e
+organizzazioni che le occupano
 Art. 46
 
 In generale
@@ -3451,8 +3451,8 @@ stabilisce l’importo della rimunerazione. Il prezzo iscritto nell’elenco del
 è considerato il prezzo massimo.
 Art. 71b236
 
-Assunzione dei costi di un medicamento non ammesso
-nell’elenco delle specialità
+Assunzione dei costi di un medicamento non ammesso nell’elenco
+delle specialità
 
 1 L’assicurazione obbligatoria delle cure medico-sanitarie assume i costi di un medi-
 
@@ -3807,8 +3807,8 @@ merito alla regione di premio alla quale attribuire il nuovo comune.
 Art. 92267
 
 Sezione 1a:268
-Premi degli assicurati residenti in uno Stato membro
-dell’Unione europea, in Islanda o in Norvegia269
+Premi degli assicurati residenti in uno Stato membro dell’Unione
+europea, in Islanda o in Norvegia269
 Art. 92a
 
 Riscossione dei premi
@@ -3819,8 +3819,8 @@ consenso dell’assicurato.
 Art. 92b e 92c270
 
 Sezione 1b:271
-Premi dei beneficiari del soccorso d’emergenza ai sensi
-dell’art. 82 LAsi272
+Premi dei beneficiari del soccorso d’emergenza ai sensi dell’art. 82
+LAsi272
 Art. 92d
 1 Ai
 
@@ -4573,8 +4573,8 @@ all’assicuratore tempestivamente, quest’ultimo deve informare l’interessat
 continua ad essere assicurato presso di lui e che può cambiare assicuratore soltanto
 al successivo termine previsto dall’articolo 7 capoversi 1 e 2 della legge. L’assicuratore informa il nuovo assicuratore entro 60 giorni che l’assicurato continua ad essere
 assicurato presso di lui.
-Art. 105m313 Assicurati che risiedono in uno Stato membro dell’Unione
-europea, in Islanda o in Norvegia
+Art. 105m313 Assicurati che risiedono in uno Stato membro dell’Unione europea,
+in Islanda o in Norvegia
 1 Se il diritto di uno Stato membro dell’Unione europea, dell’Islanda o della Norve-
 
 gia permette all’assicuratore svizzero di recuperare i premi e le partecipazioni ai
@@ -4621,8 +4621,8 @@ Capitolo 4: Riduzione dei premi da parte dei Cantoni
 Sezione 1: Aventi diritto314
 Art. 106315
 
-Riduzione dei premi da parte dei Cantoni per gli assicurati
-con un permesso di dimora valido per almeno tre mesi
+Riduzione dei premi da parte dei Cantoni per gli assicurati con un
+permesso di dimora valido per almeno tre mesi
 
 Hanno diritto alla riduzione dei premi anche le persone tenute ad assicurarsi ai sensi
 dell’articolo 1 capoverso 2 lettere a ed f, purché soddisfino le condizioni di diritto
@@ -4630,8 +4630,8 @@ del Cantone.
 Art. 106a
 
 Riduzione dei premi da parte dei Cantoni per gli assicurati che
-risiedono in uno Stato membro dell’Unione europea, in Islanda o
-in Norvegia316
+risiedono in uno Stato membro dell’Unione europea, in Islanda o in
+Norvegia316
 
 1 Per le seguenti persone la riduzione dei premi è praticata secondo l’articolo 65a
 
@@ -4834,8 +4834,8 @@ eventuali responsabili e assicurazioni interessate.
 Sezione 2: Obbligo di anticipare le prestazioni
 Art. 112
 
-In relazione con l’assicurazione contro gli infortuni e
-l’assicurazione militare
+In relazione con l’assicurazione contro gli infortuni e l’assicurazione
+militare
 
 1 Ove, in caso di malattia o d’infortunio, non è certo se l’obbligo di fornire presta-
 
@@ -5549,8 +5549,9 @@ Assicurazione malattie. O
 832.102
 
 Disposizioni transitorie della modifica del 29 aprile 2015387
-1 Il primo riesame delle condizioni di ammissione secondo l’articolo 65d si svolge
-nel 2016.
+1 Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo
+
+l’articolo 65d.388
 2 Le disposizioni della modifica del 29 aprile 2015 si applicano anche alle domande
 
 che al momento dell’entrata in vigore della presente modifica sono pendenti presso
@@ -5570,8 +5571,11 @@ nell’elenco delle specialità prima dell’entrata in vigore della modifica de
 valutata in occasione del successivo riesame triennale delle condizioni di ammissione secondo l’articolo 67 capoverso 2ter nel suo tenore previgente.
 
 387
+388
 
 RU 2015 1255
+Nuovo testo giusta il n. I dell’O del 23 mar. 2016, in vigore dal 1° mag. 2016
+(RU 2016 1175).
 
 85
 
@@ -5579,7 +5583,7 @@ RU 2015 1255
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 1388
+Allegato 1389
 (art. 70b)
 
 Tasse per l’iscrizione nell’elenco delle specialità
@@ -5597,8 +5601,6 @@ e. modifica delle dimensioni dell’imballaggio
 f. modifica del dosaggio
 g. riesame
 
-7500
-2500
 9000
 2500
 2500
@@ -5608,24 +5610,26 @@ g. riesame
 2. tassa annuale per ogni medicamento ammesso e per ogni imballaggio
 iscritto
 
-388
+40
+
+389
 
 86
+
+7500
+2500
 
 Introdotto dal n. II dell’O dell’8 mag. 2013 (RU 2013 1353). Nuovo testo giusta il n. II
 dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1255).
 
-40
-
 Assicurazione malattie. O
 
 832.102
-Allegato 2389
+Allegato 2390
 
 Abrogazione e modifica di ordinanze
 1. Sono abrogate:
 
-389
 390
 391
 392
@@ -5635,54 +5639,55 @@ Abrogazione e modifica di ordinanze
 396
 397
 398
+399
 
 a.
 
-l’ordinanza I del 22 dicembre 1964390 sull’assicurazione contro le malattie
+l’ordinanza I del 22 dicembre 1964391 sull’assicurazione contro le malattie
 concernente la contabilità e il controllo delle casse malati e delle federazioni
 di riassicurazione riconosciute dalla Confederazione, come pure il calcolo
 dei sussidi federali;
 
 b.
 
-l’ordinanza II del 22 dicembre 1964391 sull’assicurazione contro le malattie
+l’ordinanza II del 22 dicembre 1964392 sull’assicurazione contro le malattie
 concernente l’assicurazione collettiva esercitata dalle casse malati riconosciute dalla Confederazione;
 
 c.
 
-l’ordinanza III del 15 gennaio 1965392 sull’assicurazione contro le malattie
+l’ordinanza III del 15 gennaio 1965393 sull’assicurazione contro le malattie
 concernente le prestazioni delle casse malati e delle federazioni di riassicurazione riconosciute dalla Confederazione;
 
 d.
 
-l’ordinanza IV del 15 gennaio 1965393 sull’assicurazione contro le malattie
+l’ordinanza IV del 15 gennaio 1965394 sull’assicurazione contro le malattie
 concernente il riconoscimento, per la medesima, dei certificati cantonali
 d’idoneità rilasciati ai chiropratici;
 
 e.
 
-l’ordinanza V del 2 febbraio 1965394 sull’assicurazione contro le malattie
+l’ordinanza V del 2 febbraio 1965395 sull’assicurazione contro le malattie
 concernente il riconoscimento delle casse malati e delle federazioni di riassicurazione come pure la loro sicurezza finanziaria;
 
 f.
 
-l’ordinanza VI dell’11 marzo 1966395 sull’assicurazione contro le malattie
+l’ordinanza VI dell’11 marzo 1966396 sull’assicurazione contro le malattie
 concernente l’autorizzazione data al personale sanitario ausiliario di esercitare a carico dell’assicurazione contro le malattie;
 
 g.
 
-l’ordinanza VII del 29 marzo 1966396 sull’assicurazione contro le malattie
+l’ordinanza VII del 29 marzo 1966397 sull’assicurazione contro le malattie
 concernente l’autorizzazione data ai laboratori di eseguire analisi a carico
 dell’assicurazione contro le malattie;
 
 h.
 
-l’ordinanza VIII del 30 ottobre 1968397 sull’assicurazione contro le malattie
+l’ordinanza VIII del 30 ottobre 1968398 sull’assicurazione contro le malattie
 concernente la scelta dei medicamenti e delle analisi;
 
 i.
 
-l’ordinanza del 22 novembre 1989398 concernente l’esercizio di altri generi
+l’ordinanza del 22 novembre 1989399 concernente l’esercizio di altri generi
 d’assicurazione da parte delle casse malati riconosciute.
 
 Originario all.
@@ -5705,9 +5710,9 @@ Originario all.
 Assicurazione contro le malattie e gli infortuni
 
 2. a 10.
-...399
+...400
 
-399
+400
 
 88
 
