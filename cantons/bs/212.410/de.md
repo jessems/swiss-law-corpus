@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.410"
 title: "Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2014-09-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/3101/show_as_json"
+version: "2016-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.410/versions/3789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Kindes- und Erwachsenenschutzgesetz
 
 (VoKESG)
 
-Vom 16. April 2013 (Stand 21. September 2014)
+Vom 16. April 2013 (Stand 1. Mai 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Organisation
 
-<sup>1</sup> Die KESB ist eine eigene Dienststelle. Sie umfasst zwei im Entscheid unabhängige Spruchkammern zum Erlass der behördlichen Massnahmen und Anordnungen. Sie umfasst im Weiteren einen Abklärungsdienst, einen Finanzdienst und weitere zur Aufgabenerfüllung notwendige Dienste.
+<sup>1</sup> Die KESB ist eine eigene Dienststelle. Sie umfasst im Entscheid unabhängige Spruchkammern zum Erlass der behördlichen Massnahmen und Anordnungen. Sie umfasst im Weiteren einen Abklärungsdienst, einen Finanzdienst und weitere zur Aufgabenerfüllung notwendige Dienste. \*
 
 <sup>2</sup> Die Aufgaben der KESB sind die fachliche Vorbereitung der Entscheidungen von behördlichen Massnahmen, die Antragstellung, die Entscheidfassung, die Prüfung und Genehmigung von Rechtsgeschäften sowie die Prüfung und Genehmigung der Rechnungen und Berichte der Mandatsträgerinnen und Mandatsträger.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Eines der internen Mitglieder vertritt dasjenige Abklärungsteam, welches die fachliche Vorbereitung und Antragsstellung an die Spruchkammer durchgeführt hat.
 
-<sup>3</sup> Die internen Mitglieder sind in ihrer Funktion als Mitglieder der Spruchkammern unabhängig und nicht weisungsgebunden.
+<sup>3</sup> Die internen Mitglieder sind in ihrer Funktion als Mitglieder der Spruchkammern unabhängig und nicht weisungsgebunden. Sie werden in dieser Funktion vom Regierungsrat gewählt. \*
 
 <sup>4</sup> Interne Mitglieder sind die Leiterinnen und Leiter des Abklärungsdienstes und des Finanzdienstes sowie deren Stellvertretungen.
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### § 9 Ärztliche Unterbringung
 
-<sup>1</sup> Der zuständige kantonale Dienst für die ärztlich angeordnete fürsorgerische Unterbringung gemäss § 13 Abs. 1 KESG ist die Abteilung Medizinisch-pharmazeutische Dienste des Gesundheitsdepartements.
+<sup>1</sup> Der zuständige kantonale Dienst für die ärztlich angeordnete fürsorgerische Unterbringung gemäss § 13 Abs. 1 KESG ist die Abteilung Sozialmedizin des Gesundheitsdepartements. \*
 
 ###### § 10 Geschäftsordnung KESB
 
@@ -205,8 +205,8 @@ beschliesst:
 - 1.o. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB i.V.m. § 4 lit. p KESG)
 - 1.p. Antrag um Anordnung eines Erbschaftsinventars (Art. 553 ZGB i.V.m. § 4 lit. q KESG)
 - 2. Kollegialentscheide CHF 100 bis 2'000
-- 2.a. Anordnung, Änderung, Aufhebung einer Massnahme nach Kindes- oder Erwachsenenschutzrecht
-- 2.b. Vorsorgeauftrag: Feststellung der Wirksamkeit (Art. 363 Abs. 1 und 2), Instruktion beauftragte Person, Entscheid über Entschädigung und Spesen (Art. 366)
+- 2.a. \* Anordnung, Änderung, Aufhebung, Überprüfung einer Massnahme nach Kindes- oder Erwachsenenschutzrecht sowie die Einstellung eines entsprechenden Abklärungsverfahrens
+- 2.b. \* Vorsorgeauftrag: Feststellung der Wirksamkeit (Art. 363 Abs. 1 und 2), Entscheid über Entschädigung und Spesen (Art. 366)
 - 2.c. Entscheidungen im Zusammenhang mit der Patientenverfügung
 - 2.d. Entscheidungen im Zusammenhang mit der Vertretung bei medizinischen Massnahmen
 - 2.e. Entscheidungen im Zusammenhang mit dem Aufenthalt in Wohn- und Pflegeeinrichtungen, insbesondere bezüglich Einschränkung Bewegungsfreiheit
@@ -223,7 +223,7 @@ beschliesst:
 - 3.a. Die Höhe der Gebühr für die jährliche Berichts- und Rechnungsprüfung richtet sich nach dem für die Prüfung notwendigen Zeitaufwand und die Komplexität der Verhältnisse.
 - 3.b. Ist der Aufwand der KESB gering, so ist die Gebühr um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand zu verdoppeln, höchstens bis auf CHF 12'500.
 - 4. \* Sonstige Gebühren
-- 4.a. Ausstellung einer Urkunde für den Vorsorgeauftrag CHF 10 bis 500
+- 4.a. \* Ausstellung einer Urkunde für den Vorsorgeauftrag sowie Instruktion der beauftragten Person CHF 10 bis 500
 - 4.b. Ausstellung einer Urkunde für die Vertretung der Ehegattin bzw. des Ehegatten oder der eingetragenen Partnerin bzw. des eingetragenen Partners CHF 10 bis 500
 - 4.c. Bescheinigungen über gesetzliche Vertretungsbefugnisse CHF 10 bis 500
 - 4.d. Beratung in Bezug auf die Ausfertigung eines Vorsorgeauftrages und/oder Verurkundung eines Vorsorgeauftrags (§ 10a KESG) CHF 100 bis 1'000.
@@ -233,11 +233,11 @@ beschliesst:
 - 4.f. \* Hinterlegung eines Vorsorgeauftrages CHF 60
 - 4.g. \* Gebühr für die Ausstellung einer Rechtskraftbescheinigung CHF 10 bis 100
 - 4.h. \* Entgegennahme der Erklärung über die gemeinsame elterliche Sorge CHF 30
-- 4.i. \* Beratung in Bezug auf die gemeinsame elterliche Sorge CHF 0 bis 1'000
+- 4.i. \* Beratung in Bezug auf die gemeinsame elterliche Sorge CHF 50 bis 1'000
 
 <sup>2</sup> Ist der Aufwand der KESB gering, so ist die Gebühr gemäss Ziff. 1 lit. a – p um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand zu erhöhen, maximal aber bis auf CHF 1'000.
 
-<sup>3</sup> Ist der Aufwand der KESB gering, so ist die Gebühr gemäss Ziff. 2 lit. a – j um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand zu erhöhen, maximal aber bis auf CHF 4'000.
+<sup>3</sup> Ist der Aufwand der KESB gering, so ist die Gebühr gemäss Ziff. 2 lit. a – l um bis zur Hälfte zu ermässigen; bei einem grossen Aufwand zu erhöhen, maximal aber bis auf CHF 4'000. \*
 
 ###### § 24 Stundung und Erlass
 
@@ -273,7 +273,7 @@ beschliesst:
 
 <sup>1</sup> Die Mandatsträgerinnen und Mandatsträger haben Anspruch auf Entschädigung und Spesenersatz durch den Kanton, sofern das Vermögen der betroffenen Person unter dem eineinhalbfachen Betrag der Vermögensfreigrenzen der Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS) liegt.
 
-<sup>2</sup> Die Höhe der Entschädigung der Mandatsträgerin oder des Mandatsträger ist auf einen Betrag von CHF 1'300 pro jährliche Berichtsperiode und geführte Massnahme beschränkt. Vorbehalten bleiben die Fälle der Entschädigung nach Stundenaufwand gemäss § 26 der Verordnung.
+<sup>2</sup> Die Höhe der Entschädigung der Mandatsträgerin oder des Mandatsträgers ist auf einen Betrag von CHF 1'300 pro jährliche Berichtsperiode und geführte Massnahme beschränkt. Vorbehalten bleiben die Fälle der Entschädigung nach Stundenaufwand gemäss § 26 der Verordnung, soweit es sich nicht um eine Entschädigung für eine vorsorgebeauftragte Person gemäss § 32 der Verordnung handelt. \*
 
 <sup>3</sup> Ist die Mandatsträgerin oder der Mandatsträger Ehegattin bzw. Ehegatte, eingetragene Partnerin bzw. eingetragener Partner, Elternteil oder Nachkomme der betroffenen Person oder wird das Mandat durch eine berufliche Mandatsträgerin oder einen beruflichen Mandatsträger ausgeübt, besteht kein Anspruch auf Entschädigung zu Lasten des Kantons. Spesenersatz wird auf Gesuch hin gewährt.
 
@@ -291,7 +291,7 @@ beschliesst:
 
 <sup>1</sup> Die Voraussetzungen für die Unentgeltlichkeit einer Verfahrensvertretung gemäss Art. 449a ZGB und Art. 314a<sup>bis</sup> ZGB richten sich sinngemäss nach den Bestimmungen der ZPO über die unentgeltliche Rechtspflege (Art. 117 ff. ZPO).
 
-###### § 32 Entschädigung der vorsorgebeauftragten Person
+###### § 32 Entschädigung der vorsorgebeauftragten bzw. beauftragten Person \*
 
 <sup>1</sup> Die Bestimmungen von §§ 23 bis 29 dieser Verordnung gelten sinngemäss für die Entschädigung der vorsorgebeauftragten Person gemäss Art. 366 ZGB sowie für Personen, die von der KESB mit einem Auftrag gemäss Art. 392 Ziff. 2 und 3 ZGB betraut werden.
 
@@ -305,7 +305,7 @@ beschliesst:
 
 ###### § 34 Bericht und Rechnung
 
-<sup>1</sup> Die Mandatsträgerinnen und Mandatsträger haben jährlich auf die von der KESB festgesetzten Termine einen Bericht über die persönliche Situation der betroffenen Person und Ausübung des Mandats sowie eine Rechnung zur Genehmigung vorzulegen.
+<sup>1</sup> … \*
 
 ###### § 35 Anlage und Sicherung von Vermögenswerten
 
@@ -399,25 +399,47 @@ KB 20.04.2013
 | 16.09.2014 | 21.09.2014 | § 23 Abs. 1, lit. 4.g. | eingefügt | - |
 | 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 4.h. | eingefügt | - |
 | 16.09.2014 | 01.07.2014 | § 23 Abs. 1, lit. 4.i. | eingefügt | - |
+| 26.04.2016 | 01.05.2016 | § 2 Abs. 1 | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 4 Abs. 3 | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 9 Abs. 1 | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 23 Abs. 1, lit. 2.a. | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 23 Abs. 1, lit. 2.b. | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 23 Abs. 1, lit. 4.a. | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 23 Abs. 1, lit. 4.i. | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 23 Abs. 3 | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 29 Abs. 2 | geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 32 | Titel geändert | KB 04.05.2016 |
+| 26.04.2016 | 01.05.2016 | § 34 Abs. 1 | aufgehoben | KB 04.05.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.04.2013 | 01.01.2013 | Erstfassung | KB 20.04.2013 |
+| § 2 Abs. 1 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
+| § 4 Abs. 3 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 7 | 16.09.2014 | 01.01.2014 | totalrevidiert | - |
+| § 9 Abs. 1 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 23 Abs. 1, lit. 1.j., 1.ja. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 1.j., 1.jb. | 16.09.2014 | 01.07.2014 | geändert | - |
+| § 23 Abs. 1, lit. 2.a. | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
+| § 23 Abs. 1, lit. 2.b. | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 23 Abs. 1, lit. 2.i. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 2.j., 2.ja. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 2.j., 2.jb. | 16.09.2014 | 01.07.2014 | geändert | - |
 | § 23 Abs. 1, lit. 2.k. | 16.09.2014 | 01.07.2014 | eingefügt | - |
 | § 23 Abs. 1, lit. 2.l. | 16.09.2014 | 01.07.2014 | eingefügt | - |
 | § 23 Abs. 1, lit. 4. | 16.09.2014 | 21.09.2014 | geändert | - |
+| § 23 Abs. 1, lit. 4.a. | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
 | § 23 Abs. 1, lit. 4.f. | 16.09.2014 | 21.09.2014 | eingefügt | - |
 | § 23 Abs. 1, lit. 4.g. | 16.09.2014 | 21.09.2014 | eingefügt | - |
 | § 23 Abs. 1, lit. 4.h. | 16.09.2014 | 01.07.2014 | eingefügt | - |
 | § 23 Abs. 1, lit. 4.i. | 16.09.2014 | 01.07.2014 | eingefügt | - |
+| § 23 Abs. 1, lit. 4.i. | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
+| § 23 Abs. 3 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
+| § 29 Abs. 2 | 26.04.2016 | 01.05.2016 | geändert | KB 04.05.2016 |
+| § 32 | 26.04.2016 | 01.05.2016 | Titel geändert | KB 04.05.2016 |
+| § 34 Abs. 1 | 26.04.2016 | 01.05.2016 | aufgehoben | KB 04.05.2016 |
 
 [^1]: SG 212.400.
 [^2]: § 40 Abs. 2: Die Änderungen werden hier nicht abgedruckt.
