@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/169535/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/169536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -60,7 +60,8 @@ Art. 6 Nombre maximal de membres
 2 Font exception les commissions suivantes :
 a) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007; (8)
 b) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987; (8)
-c) la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006. (10)
+c) la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006; (11)
+d) l’inspection paritaire des entreprises, instituée par la loi sur l’inspection et les relations du travail, du 12 mars 2004. (10)
 Art. 7 Conditions de nomination
 Conditions et qualités
 
@@ -95,9 +96,9 @@ Art. 11 Secret de fonction
 d’Etat, qui peut déléguer cette compétence à l’un de ses membres.
 4 Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées.
 5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (3)
+
 6 Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les
 personnes auditionnées qui doivent en être informées au préalable.
-
 Art. 12 Récusation
 L’article 15 de la loi sur la procédure administrative, du 12 septembre 1985, s’applique à la récusation des membres des commissions.
 Art. 13 Exhortation
@@ -210,8 +211,10 @@ Entrée en vigueur
 01.01.2016
 19.12.2015
 
+13.11.2015
 29.01.2016
 
+01.05.2016
 30.03.2016
 
 Modifications :
@@ -226,4 +229,5 @@ Modifications :
 9. n. : 13A, 23/8, 23/9;
 n.t. : 2/1, 2/2;
 a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
-10. n. : 6/2c
+10. n. : 6/2d
+11. n. : 6/2c
