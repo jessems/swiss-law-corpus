@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "713.11"
 title: "Verordnung zum Massnahmenplan Luftreinhaltung"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/713.11-068.html"
+version: "2016-05-01"
+source: "https://zh.odat.ch/cc/713.11-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23062"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,13 +22,20 @@ beschliesst:
 
 # A. Zuständigkeiten
 
-###### § 1
+###### § 1[^4] Festsetzung des Massnahmenplans
 
-<sup>1</sup> Der Regierungsrat setzt den gemäss Art. 31 LRV erforderlichen Massnahmenplan für das gesamte Kantonsgebiet fest.
+<sup>1</sup> Der Regierungsrat setzt den Massnahmenplan gemäss Art. 31 LRV[^3] für das gesamte Kantonsgebiet fest.
 
 <sup>2</sup> Die Städte Zürich und Winterthur können für die auf ihrem Gebiet stehenden stationären Anlagen zusätzliche Massnahmen festsetzen. Die Massnahmen bedürfen der Genehmigung durch den Regierungsrat.
 
-<sup>3</sup> Diese Verordnung wird vom Amt für Abfall, Wasser, Energie und Luft (AWEL) der Baudirektion vollzogen. Für Anlagen und Betriebe, die in den Städten Zürich oder Winterthur stehen, sind die kommunalen Fachstellen für Luftreinhaltung zuständig.
+###### § 1a[^5] Vollzug
+
+<sup>1</sup> Für den Vollzug dieser Verordnung zuständig und Behörde im Sinne der nachfolgenden Bestimmungen sind:
+
+- a. das Amt für Landschaft und Natur für den Bereich Landwirtschaft,
+- b. das Amt für Abfall, Wasser, Energie und Luft für die übrigen Bereiche.
+
+<sup>2</sup> Für Anlagen und Betriebe, die in den Städten Zürich oder Winterthur stehen, sind die kommunalen Fachstellen für Luftreinhaltung zuständig.
 
 # B. Feuerungsanlagen
 
@@ -40,9 +47,9 @@ beschliesst:
 
 ###### § 3 b. Bei Heizmediumstemperaturen über 110 °C
 
-<sup>1</sup> Bei Feuerungsanlagen mit Heizmediumstemperaturen über 110 °C dürfen die Stickoxid-Emissionen bei Heizöl «extraleicht» höchstens 120 mg/m<sup>3</sup> und bei Gasbrennstoffen höchstens 80 mg/m<sup>3</sup> betragen (Anhang 3 Ziff. 411 Abs. 1 und Ziff. 61 LRV).
+<sup>1</sup> Bei Feuerungsanlagen mit Heizmediumstemperaturen über 110°C dürfen die Stickoxid-Emissionen bei Heizöl «extraleicht» höchstens 120 mg/m<sup>3</sup> und bei Gasbrennstoffen höchstens 80 mg/m<sup>3</sup> betragen (Anhang 3 Ziff. 411 Abs. 1 und Ziff. 61 LRV).
 
-<sup>2</sup> Erfordert eine Anlage aus technischen Gründen eine Heizmediumstemperatur über 110 °C, kann die Baudirektion die Grenzwerte bei Öl bis 150 mg/m<sup>3</sup> und bei Gas bis 110 mg/m<sup>3</sup> erhöhen.
+<sup>2</sup> Erfordert eine Anlage aus technischen Gründen eine Heizmediumstemperatur über 110°C, kann die Baudirektion die Grenzwerte bei Öl bis 150 mg/m<sup>3</sup> und bei Gas bis 110 mg/m<sup>3</sup> erhöhen.
 
 ###### § 4 Sanierungsfristen – a. Nach dem 30. Juni 1992 installierte Anlagen
 
@@ -71,24 +78,50 @@ Hält eine Feuerungsanlage für Öl oder Gas mit einer Feuerungswärmeleistung �
 
 <sup>3</sup> Die Behörde ordnet die Sanierung der Anlage an. Sie räumt dafür eine Frist von höchstens fünf Jahren ein.
 
-###### § 8 Feuerungen für feste Brennstoffe
+###### § 8[^4] Holzfeuerungen – a. Im Allgemeinen
 
-<sup>1</sup> In Holzfeuerungsanlagen mit einer Feuerungswärmeleistung bis 70 kW darf kein Restholz gemäss Anhang 5 Ziff. 31 Abs. 1 lit. c LRV verbrannt werden, das bemalt, beschichtet, verleimt, behandelt oder in anderer Weise belastet ist.
+<sup>1</sup> Holzfeuerungen dürfen in der Regel nur einmal täglich angefeuert werden.
 
-<sup>2</sup> Für Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW, in denen naturbelassenes Holz oder Restholz nach Anhang 5 Ziff. 31 Abs. 1 lit. a–c LRV verbrannt wird, gelten für die Einhaltung der in Anhang 3 Ziff. 522 LRV vorgeschriebenen Emissionsgrenzwerte folgende Sanierungsfristen:
+<sup>2</sup> Holzzentralheizungen mit automatischer Beschickung sind ohne Glutbettunterhalt zu betreiben, soweit dies technisch und betrieblich möglich ist. Andernfalls ist der Glutbettunterhaltsbetrieb auf vier Stunden pro Anfeuerung zu beschränken.
+
+<sup>3</sup> Holzzentralheizungen sind so auszurüsten, dass sie eine ausreichende Wärmeversorgung sicherstellen und der Anforderung gemäss Abs. 1 entsprechen.
+
+###### § 8a[^5] b. Holzfeuerungen bis 70 kW
+
+<sup>1</sup> Holzfeuerungen mit einer Feuerungswärmeleistung bis 70 kW dürfen nur mit trockenem Holzbrennstoff gemäss Anhang 5 Ziff. 31 Abs. 1 LRV betrieben werden.
+
+<sup>2</sup> Es darf kein Restholz gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. c LRV verbrannt werden, das bemalt, beschichtet, verleimt oder in anderer Weise belastet ist.
+
+<sup>3</sup> Es gelten folgende Emissionsgrenzwerte für Kohlenmonoxid:
+
+- a. 1000 mg/m <sup>3</sup> für Heizkessel mit automatischer Beschickung,
+- b. 2500 mg/m <sup>3</sup> für handbeschickte Heizkessel und Raumheizer,
+- c. 4000 mg/m <sup>3</sup> für Zentralheizungs- und Einzelherde.
+
+<sup>4</sup> Die Gemeinden kontrollieren bei Holzzentralheizungen alle zwei Jahre die Einhaltung der Grenzwerte gemäss Abs. 3.
+
+###### § 8b[^5] c. Holzfeuerungen über 70 kW und besondere Feuerungen
+
+<sup>1</sup> Die Ausrüstung und der Betrieb von Holzfeuerungen mit einer Feuerungswärmeleistung über 70 kW, die mit Brennstoffen gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. b und c LRV betrieben und automatisch beschickt werden, richten sich nach dem Stand der Technik, wie er insbesondere im Q-Leitfaden der Arbeitsgemeinschaft QM Holzheizwerke, Ausgabe 2011[^1], Anhänge Tabelle 20, zum Ausdruck kommt.
+
+<sup>2</sup> Für Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW, in denen naturbelassenes Holz oder Restholz gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. a–c LRV verbrannt wird, gelten für die Einhaltung der in Anhang 3 Ziff. 522 LRV vorgeschriebenen Emissionsgrenzwerte folgende Sanierungsfristen:
+
+<sup>1</sup> Bezugsquelle:
+
+www.qmholzheizwerke.ch . Einsehbar beim kantonalen Amt für Abfall, Wasser, Energie und Luft, Abteilung Lufthygiene.
 
 | Feuerungswärmeleistung \* | Sanierungsfristen Naturbelassenes Holz bis | Restholz bis |
 |---|---|---|
 | Über 70 kW bis 500 kW | 31. Dezember 2021 | 31. Dezember 2016 |
 | Über 500 kW | 31. Dezember 2017 | 31. Dezember 2012 |
 
-\*Maximale Feuerungswärmeleistung (FWL) = Brennstoffmenge × unterer Heizwert. Falls auf dem Typenschild nur die Nennwärmeleistung angegeben ist, gilt für das Maximum der FWL = Nennwärmeleistung × 1,2.
+\* Maximale Feuerungswärmeleistung (FWL) = Brennstoffmenge × unterer Heizwert. Falls auf dem Typenschild nur die Nennwärmeleistung angegeben ist, gilt für das Maximum der FWL = Nennwärmeleistung × 1,15.
 
 <sup>3</sup> Bei Feuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW, in denen Stoffe gemäss Anhang 2 Ziff. 721 Abs. 1 oder 741 Abs. 1 LRV oder Stoffe nach Anhang 5 Ziff. 2 oder 3 LRV verbrannt werden, ist die Einhaltung des Emissionsgrenzwertes für Feststoffe dauernd zu überwachen. Dies erfolgt mittels Messung und Auswertung der Feststoffemissionen oder einer anderen geeigneten Betriebsgrösse.
 
 <sup>4</sup> Für Anlagen gemäss Anhang 2 Ziff. 72 LRV gelten hinsichtlich Kohlenmonoxid, Staub und Stickoxide die Emissionsgrenzwerte von Anhang 2 Ziff. 714 LRV. Für Stickoxide gilt der betreffende Grenzwert bereits ab einem Massenstrom von 1500 g NO<sub>x</sub> /h der gesamten betrieblichen Einheit.
 
-<sup>5</sup> Bei Feuerungsanlagen mit Brennstoffen nach Anhang 2 Ziff. 741 oder nach Anhang 5 Ziff. 2 und 3 LRV und mit einem Massenstrom der gesamten betrieblichen Einheit von über 1500 g NO<sub>x</sub> /h dürfen die Stickoxid-Emissionen 150 mg/m<sup>3</sup> nicht überschreiten. Die Einhaltung des Emissionsgrenzwertes ist dauernd zu überwachen. Dies erfolgt mittels Messung und Auswertung der Stickoxidemissionen oder einer anderen geeigneten Betriebsgrösse.
+<sup>5</sup> Bei Feuerungsanlagen mit Brennstoffen nach Anhang 2 Ziff. 741 oder nach Anhang 5 Ziff. 2 und 3 LRV und mit einem Massenstrom der gesamten betrieblichen Einheit von über 1500 g NO<sub>x</sub> /h dürfen die Stickoxidemissionen 150 mg/m<sup>3</sup> nicht überschreiten. Die Einhaltung des Emissionsgrenzwertes ist dauernd zu überwachen. Dies erfolgt mittels Messung und Auswertung der Stickoxidemissionen oder einer anderen geeigneten Betriebsgrösse.
 
 # C. Stationäre Verbrennungsmotoren
 
@@ -102,11 +135,11 @@ Hält eine Feuerungsanlage für Öl oder Gas mit einer Feuerungswärmeleistung �
 
 # D. Lastwagentransporte
 
-###### § 10
+###### § 10[^4]
 
-Erzeugt die Baustelle einer Anlage, die der Pflicht zur Umweltverträglichkeitsprüfung untersteht, Strassentransportvolumen von mehr als 20 000 m³ , sind die Transporte von Massengütern mit Fahrzeugen auszuführen, die der Abgabekategorie 2 oder 3 gemäss Anhang 1 der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe vom 6. März 2000[^4]
+<sup>1</sup> Erzeugt die Baustelle einer Anlage, die der Pflicht zur Umweltverträglichkeitsprüfung untersteht, Strassentransportvolumen von mehr als 20 000 m³ , sind die Transporte von Massengütern mit Fahrzeugen auszuführen, die der Abgabekategorie 3 gemäss Anhang 1 der Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (SVAV)[^6] zugehören.
 
-zugehören.
+<sup>2</sup> Fahrzeuge der Abgabekategorie 2 gemäss Anhang 1 SVAV sind nur zugelassen, wenn sie mit einem Partikelfiltersystem nachgerüstet worden sind und zusätzlich die Anforderungen gemäss Anhang 1a SVAV erfüllen.
 
 # E. Anlagen der Industrie und des Gewerbes
 
@@ -142,11 +175,19 @@ zugehören.
 
 <sup>3</sup> Die Behörde ordnet die Sanierung der Anlage an. Sie räumt dafür eine Frist von höchstens zwei Jahren ein.
 
-###### § 14 Oberflächenbehandlung
+###### § 14[^4] Korrosionsschutzarbeiten – a. Meldepflicht
 
-<sup>1</sup> Bei Arbeiten zum Oberflächenschutz an Objekten im Freien mit einer Oberfläche über 50 m² sind die staubhaltigen Abgase zu erfassen und einer Entstaubungsanlage zuzuführen, falls die Stäube Schwermetalle, polychlorierte Biphenyle (PCB) oder polyzyklische aromatische Kohlenwasserstoffe (PAK) enthalten. Die Staubemissionen dürfen höchstens 1 mg/m<sup>3</sup> betragen.
+<sup>1</sup> Wer Korrosionsschutzarbeiten an Objekten im Freien vornimmt, die eine zu sanierende Oberfläche von mehr als 50 m² aufweisen, gibt der Behörde eine Emissionserklärung gemäss Art. 12 LRV ab.
 
-<sup>2</sup> Für die Neubeschichtung sind umweltverträgliche Beschichtungsmittel (lösemittelarm, schwermetallfrei und PAK-frei) einzusetzen. Neue feuerverzinkte Oberflächen sind mit einem schwermetallfreien Schutzanstrich gegen Abwitterung zu versehen, sofern das Objekt der Witterung ausgesetzt ist.
+<sup>2</sup> Das Korrosionsschutzunternehmen reicht die Emissionserklärung mindestens 30 Tage vor Beginn der Arbeiten bei der Behörde ein.
+
+###### § 14a[^5] b. Durchführung der Arbeiten
+
+<sup>1</sup> Bei meldepflichtigen Arbeiten ist die staubhaltige Abluft zu fassen und einer Entstaubungsanlage zuzuführen.
+
+<sup>2</sup> Enthalten die zu entfernenden Altbeschichtungen Schwermetalle, polychlorierte Biphenyle (PCB), polyzyklische aromatische Kohlenwasserstoffe (PAK) oder Asbest, darf die Abluft nach Behandlung in der Entstaubungsanlage nicht mehr als 1 mg/m<sup>3</sup> staubförmige Emissionen enthalten.
+
+<sup>3</sup> Für die Neubeschichtung sind umweltverträgliche Beschichtungsmittel (lösemittelarm, schwermetallfrei und PAK-frei) einzusetzen. Neue feuerverzinkte Oberflächen sind mit einem schwermetallfreien Schutzanstrich gegen Abwitterung zu versehen, sofern das Objekt der Witterung ausgesetzt ist.
 
 ###### § 15 Tankanlagen – a. Reinigung von Lagertanks
 
@@ -154,13 +195,15 @@ zugehören.
 
 <sup>2</sup> Reinigungsarbeiten an Benzinlagertanks ab 500 m³ sind der zuständigen Behörde zu melden.
 
-###### § 16 b. Benzintankstellen
+###### § 16[^4] b. Benzintankstellen
 
-<sup>1</sup> Benzintankstellen sind gemäss der Empfehlung Nr. 22 über den Vollzug der Gasrückführungssysteme bei Benzintankstellen (Fassung vom 9. Dezember 2003) der Schweizerischen Gesellschaft der Lufthygiene-Fachleute (Cercl’Air) zu warten.
+Die Ausrüstung und der Betrieb von Benzintankstellen richten sich nach dem Stand der Technik, wie er insbesondere in der Empfehlung Nr. 22 über den Vollzug bei Gasrückführungssystemen an Benzintankstellen der Schweizerischen Gesellschaft der Lufthygiene-Fachleute (Cercl’Air) zum Ausdruck kommt.
 
-<sup>2</sup> Wird die Benzintankstelle nicht gemäss Abs. 1 gewartet oder funktioniert das Gasrückführsystem nach Anhang 2 Ziff. 33 Abs. 3 LRV nicht einwandfrei, ordnet die Behörde die Nachrüstung mit einem selbstüberwachenden Gasrückführsystem an. Sie räumt dafür eine Frist von höchstens zwei Jahren ein.
+###### § 16a[^5] Anlagen zum Trocknen von Grünfutter
 
-<sup>3</sup> Neue oder ersetzte Benzintanksäulen sind mit einem selbstüberwachenden Gasrückführsystem auszurüsten.
+Bei Anlagen zum Trocknen von Grünfutter dürfen die staubförmigen Emissionen 75 mg/m<sup>3</sup>
+
+nicht überschreiten.
 
 # F. Verbrennung von Wald-, Feld- und Gartenabfällen im Freien
 
@@ -180,13 +223,45 @@ zugehören.
 - a. Verklausungsgefahr in Fliessgewässern,
 - b. Hecken- und Weidepflege in schwer zugänglichem Gebiet.
 
-# G. Inkrafttreten
+# G. Landwirtschaft[^5]
+
+###### § 17a[^5]
+
+<sup>1</sup> Neue Tierhaltungsanlagen für Schweine und Geflügel sind so zu betreiben, dass die Ammoniakemissionen aus geschlossenen Ställen mit kontrollierter Lüftung 650 kg/Jahr nicht überschreiten.
+
+<sup>2</sup> Bestehende Tierhaltungsanlagen für Schweine und Geflügel sind so zu betreiben, dass die Ammoniakemissionen aus geschlossenen Ställen mit kontrollierter Lüftung 1300 kg/Jahr nicht überschreiten.
+
+# H.[^4] Inkrafttreten
 
 ###### § 18
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
+# Übergangsbestimmungen zur Änderung vom 13. Januar 2016
+
+(OS 71, 100)
+
+###### § 1 Holzfeuerungen – a. Im Allgemeinen
+
+Bestehende Holzzentralheizungen, welche die Anforderungen von § 8 Abs. 3 nicht erfüllen, sind innert vier Jahren zu sanieren. Die Behörde kann im Einzelfall aus Gründen der Verhältnismässigkeit längere Sanierungsfristen gewähren.
+
+###### § 2 b. Holzfeuerungen bis 70 kW
+
+<sup>1</sup> Bestehende Holzfeuerungen bis 70 kW, welche die Emissionsgrenzwerte gemäss § 8 a Abs. 3 überschreiten, sind innert vier Jahren zu sanieren.
+
+<sup>2</sup> Die Frist beginnt mit dem Inkrafttreten der Verordnungsänderung, jedoch nicht vor Ablauf von 20 Jahren ab Inbetriebnahme der Holzfeuerung zu laufen.
+
+###### § 3 Benzintankstellen
+
+Bestehende Benzintankstellen, die den Anforderungen von § 16 nicht genügen, sind innert dreier Jahre zu sanieren.
+
+###### § 4 Landwirtschaft
+
+Bestehende Tierhaltungsanlagen, welche die Anforderungen von § 17 a Abs. 2 nicht erfüllen, sind innert vier Jahren zu sanieren.
+
 [^1]: OS 65, 10; Begründung siehe ABl 2010, 54.
 [^2]: SR 814.01.
 [^3]: SR 814.318.142.1.
-[^4]: SR 641.811.
+[^4]: Fassung gemäss RRB vom 13. Januar 2016 (OS 71, 100; ABl 2016-01-22). In Kraft seit 1. Mai 2016.
+[^5]: Eingefügt durch RRB vom 13. Januar 2016 (OS 71, 100; ABl 2016-01-22). In Kraft seit 1. Mai 2016.
+[^6]: SR 641.811.
