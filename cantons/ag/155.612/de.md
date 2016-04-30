@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/6109/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/6111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "pdf"
 ---
@@ -19,23 +19,12 @@ des Kindes- und Erwachsenenschutzes; Mitglieder der
 Schlichtungsbehörden für Miete und Pacht; Mitglieder der
 Schlichtungsbehörde für Gleichstellungsfragen;
 Friedensrichterinnen und Friedensrichter nach Kreisen)
-Vom 7. Juni 2012 (Stand 1. März 2016)
+Vom 7. Juni 2012 (Stand 1. Mai 2016)
 
 Die Justizleitung des Kantons Aargau,
 gestützt auf § 12 Abs. 4 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
 2011 1), *
 beschliesst:
-
-1)
-
-SAR 155.200
-
-* Änderungstabellen am Schluss des Erlasses
-AGS 2012/6-8
-
-1
-
-155.612
 
 1. Bezirksgerichte
 § 1
@@ -46,7 +35,8 @@ Bezirksrichterinnen beziehungsweise Bezirksrichter. Die Stellvertretung erfolgt
 innerhalb des jeweiligen Bezirksgerichts.
 Bezirk
 
-Anzahl Bezirksrichterinnen beziehungsweise Bezirksrichter
+Anzahl Bezirksrichterinnen beziehungsweise
+Bezirksrichter
 
 Aarau
 
@@ -59,6 +49,21 @@ Baden
 Bremgarten
 
 6
+
+1)
+
+SAR 155.200
+
+* Änderungstabellen am Schluss des Erlasses
+AGS 2012/6-8
+
+1
+
+155.612
+Bezirk
+
+Anzahl Bezirksrichterinnen beziehungsweise
+Bezirksrichter
 
 Brugg
 
@@ -95,14 +100,9 @@ Zurzach
 § 2
 Abteilung Arbeitsgericht
 1
-Die Arbeitsgerichte im Kanton Aargau verfügen gesamthaft über
-36 Fachrichterinnen beziehungsweise Fachrichter (18 Arbeitnehmer- und 18 Arbeitgebervertreterinnen beziehungsweise -vertreter). Die Stellvertretung erfolgt innerhalb der jeweiligen Region.
-
+Die Arbeitsgerichte im Kanton Aargau verfügen gesamthaft über 36 Fachrichterinnen beziehungsweise Fachrichter (18 Arbeitnehmer- und 18 Arbeitgebervertreterinnen beziehungsweise -vertreter). Die Stellvertretung erfolgt innerhalb der jeweiligen
+Region.
 2
-
-155.612
-2
-
 Die Anzahl Fachrichterinnen und Fachrichter verteilt sich auf die drei Regionen
 wie folgt:
 Region
@@ -117,22 +117,28 @@ Baden, Bremgarten, Muri
 
 12
 
-Brugg, Laufenburg, Rheinfelden, Zurzach
-
-12
-
+Brugg, Laufenburg, Rheinfelden, Zurzach 12
 § 3
 Abteilung Familiengericht
 1
 Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 17–25 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans 1). *
+1)
+
 2
+
+Die Zuständigkeit ausserhalb der normalen Arbeitszeit wird durch einen Pikettplan geregelt,
+der der Justizleitung zur Genehmigung vorgelegt wird.
+
+155.612
+2
+
 Sie verfügen gesamthaft über bis zu 14–18 nebenamtliche Fachrichterinnen beziehungsweise Fachrichter KESR. Der Einsatz der nebenamtlichen Fachrichterinnen
 und Fachrichter KESR erfolgt im Rahmen ihres Fachgebietes. Die Stellvertretung
 erfolgt im ganzen Kanton. *
 3
 Darüber hinaus verfügen die Familiengerichte im Kanton Aargau über 3–6 weitere
-Fachrichterinnen beziehungsweise Fachrichter KESR (auf 2,5 Jahre befristet) im
-Voll- und Teilzeitpensum. *
+Fachrichterinnen beziehungsweise Fachrichter KESR im Voll- und Teilzeitpensum,
+deren Einsatz befristet ist. *
 
 2. Schlichtungsstellen
 2.1. Schlichtungsbehörden für Miete und Pacht
@@ -143,15 +149,6 @@ Die Schlichtungsbehörden für Miete und Pacht verfügen über 7–13 Präsident
 beziehungsweise Präsidenten.
 2
 Die Stellvertretung erfolgt im ganzen Kanton.
-
-1)
-
-Die Zuständigkeit ausserhalb der normalen Arbeitszeit wird durch einen Pikettplan geregelt,
-der der Justizleitung zur Genehmigung vorgelegt wird.
-
-3
-
-155.612
 § 5
 Weitere Mitglieder der Schlichtungsbehörden für Miete und Pacht
 Die Anzahl der weiteren Mitglieder besteht je zur Hälfte aus Mieter- und Vermietervetretungen und bestimmt sich gemäss nachfolgender Tabelle.
@@ -206,6 +203,9 @@ Zurzach
 
 6
 
+3
+
+155.612
 2.2. Schlichtungsstelle für Gleichstellungsfragen
 § 6
 Schlichtungsstelle für Gleichstellungsfragen
@@ -222,12 +222,10 @@ Die Anzahl der Friedensrichterinnen beziehungsweise Friedensrichter bestimmt
 sich gemäss nachfolgender Tabelle.
 1
 
-4
-
-155.612
 Kreis
 
-Anzahl Friedensrichterinnen beziehungsweise Friedensrichter 1)
+Anzahl Friedensrichterinnen beziehungsweise
+Friedensrichter 1)
 
 Kreis I, Bezirk: Aarau
 
@@ -285,28 +283,30 @@ Kreis XIV, Bezirk: Rheinfelden
 
 3–6
 
+1)
+
+4
+
+Grundlage für die Anzahl pro Kreis bildet grundsätzlich die Annahme von 30–40 zu bearbeitenden Fällen pro Jahr je Friedensrichterin beziehungsweise Friedensrichter.
+
+155.612
+Kreis
+
+Anzahl Friedensrichterinnen beziehungsweise
+Friedensrichter 1)
+
 Kreis XV, Bezirk: Zofingen
 
 2–4 *
 
 Kreis XVI, Bezirk: Zofingen
-Kreis XVII, Bezirk: Zurzach
-
-1)
-
-2)
 
 3
-2)
+
+Kreis XVII, Bezirk: Zurzach 1)
 
 3–4
 
-Grundlage für die Anzahl pro Kreis bildet grundsätzlich die Annahme von 30–40 zu bearbeitenden Fällen pro Jahr je Friedensrichterin beziehungsweise Friedensrichter.
-Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-
-5
-
-155.612
 § 8
 Rücktritt beziehungsweise Verzicht auf Kandidatur zur Wiederwahl
 Im Zeitpunkt des Rücktritts beziehungsweise Verzichts auf Kandidatur zur Wiederwahl einer Friedensrichterin beziehungsweise eines Friedensrichters in einem
@@ -335,6 +335,13 @@ ausgeschriebenen Anzahl stellen. Die Justizleitung erlässt den entsprechenden B
 Die in diesem Reglement festgelegte Anzahl der übrigen Richterinnen und Richter
 kann bei Bedarf durch die Justizleitung geändert werden.
 
+1)
+
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+
+5
+
+155.612
 4. Übergangsrecht für die Mitglieder der Schlichtungsbehörden
 für Miete und Pacht sowie die Friedensrichterinnen und
 Friedensrichter
@@ -347,9 +354,6 @@ werden.
 Die Justizleitung legt die Ausnahmen mit separaten Beschlüssen im Einzelfall fest.
 1
 
-6
-
-155.612
 5. Inkrafttreten
 § 12
 Inkrafttreten
@@ -369,7 +373,7 @@ ARMIN KNECHT
 Leiter Justizverwaltung
 URS HODEL
 
-7
+6
 
 155.612
 
@@ -381,14 +385,16 @@ Beschluss
 26.08.2013
 11.01.2016
 
-8
-
 Inkrafttreten
 01.11.2013
 01.11.2013
 01.11.2013
 01.11.2013
 01.03.2016
+
+19.02.2016
+
+01.05.2016
 
 Element
 Ingress
@@ -401,6 +407,7 @@ Zofingen" / "Anzahl
 Friedensrichterinnen
 beziehungsweise
 Friedensrichter"
+§ 3 Abs. 3
 
 Änderung
 geändert
@@ -415,6 +422,12 @@ AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
 AGS 2016/1-10
+
+geändert
+
+AGS 2016/2-13
+
+7
 
 155.612
 
@@ -424,6 +437,7 @@ Ingress
 § 3 Abs. 1
 § 3 Abs. 2
 § 3 Abs. 3
+§ 3 Abs. 3
 § 7 Abs. 1, Tabelle,
 "Kreis XV, Bezirk:
 Zofingen" / "Anzahl
@@ -431,11 +445,14 @@ Friedensrichterinnen
 beziehungsweise
 Friedensrichter"
 
+8
+
 Beschluss
 26.08.2013
 26.08.2013
 26.08.2013
 26.08.2013
+19.02.2016
 11.01.2016
 
 Inkrafttreten
@@ -443,9 +460,11 @@ Inkrafttreten
 01.11.2013
 01.11.2013
 01.11.2013
+01.05.2016
 01.03.2016
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -457,6 +476,5 @@ AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
 AGS 2013/6-10
+AGS 2016/2-13
 AGS 2016/1-10
-
-9
