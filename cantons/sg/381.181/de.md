@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/181100/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/181105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. September 2015)
+vom 20. Dezember 2011 (Stand 1. Mai 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -99,9 +99,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -113,6 +115,7 @@ nGS-Fundstelle
 2015-036
 2015-048
 2016-011
+2016-066
 
 Erlassdatum
 20.12.2011
@@ -120,6 +123,7 @@ Erlassdatum
 09.12.2014
 27.01.2015
 08.09.2015
+05.04.2016
 
 Vollzugsbeginn
 01.01.2012
@@ -127,9 +131,11 @@ Vollzugsbeginn
 01.02.2015
 01.03.2015
 01.09.2015
+01.05.2016
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -141,6 +147,7 @@ nGS-Fundstelle
 2015-036
 2015-048
 2016-011
+2016-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -149,6 +156,7 @@ Erlassdatum
 09.12.2014
 27.01.2015
 08.09.2015
+05.04.2016
 
 Vollzugsbeginn
 01.01.2012
@@ -156,9 +164,11 @@ Vollzugsbeginn
 01.02.2015
 01.03.2015
 01.09.2015
+01.05.2016
 
 Bestimmung
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -186,9 +196,9 @@ Altersheim Abendruh
 Altersheim Espel
 1.052
 Betagtenzentrum Schwalbe
-1.06 3
+1.06 2
 VitaTertia
-1.074
+1.073
 Altersheim Rotmonten
 1.08
 Altersheim Singenberg
@@ -212,7 +222,7 @@ Evang. Pflegeheim Bruggen
 Evang. Pflegeheim Heiligkreuz
 1.18
 GHG Marthaheim
-1.192
+1.194
 Josefshaus Pflege- und Betagtenheim
 1.20
 Kursana Residenz
@@ -224,17 +234,11 @@ Pflegeheim St.Otmar
 Riederenholz, Wohnheim für Betagte
 1.241
 Verein Altersheime Sömmerli
-1.25
-Wienerberg Wohn- und Pflegehaus
-1.26
-Alterszentrum Kappelhof
-1.27 5
-Casa Solaris
+
 1
 2
 3
 4
-5
 
 Standort
 
@@ -265,8 +269,8 @@ St.Gallen
 25
 71
 49
-68
-50
+58
+80
 66
 60
 131
@@ -286,23 +290,16 @@ St.Gallen
 St.Gallen
 St.Gallen
 St.Gallen
-St.Gallen
-Wittenbach
-Gossau
 
 58
 85
 25
 117
-63
-100
-32
 
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
-Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
+Geändert durch VII. Nachtrag vom 5. April 2016, nGS 2016-066.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
-Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
+Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 
 381.181
 Nr.
@@ -313,6 +310,22 @@ Name der Einrichtung
 Standort
 
 Plätze
+
+1.25
+1.26
+1.27 1
+
+Wienerberg Wohn- und Pflegehaus
+Alterszentrum Kappelhof
+Casa Solaris
+
+St.Gallen
+Wittenbach
+Gossau
+
+63
+100
+32
 
 2 Wahlkreis Rorschach
 2.01
@@ -368,13 +381,13 @@ Thal
 3 Wahlkreis Rheintal
 3.01
 Alters- und Betreuungsheim Forst
-3.021
+3.022
 Haus Viva, Wohnen im Alter
-3.032
+3.033
 Haus Sonnengarten
 3.04
 Alters- und Pflegeheim Hof Haslach
-3.052
+3.053
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
@@ -384,7 +397,7 @@ Alters- und Pflegeheim Rheinauen
 Altersheim Feldhof
 3.09
 Altersheim Geserhus Rebstein-Marbach
-3.102
+3.103
 Alterswohnsitz Salvia
 3.11
 Alterszentrum Altensteig
@@ -423,7 +436,9 @@ Widnau
 
 1
 2
+3
 
+Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 
