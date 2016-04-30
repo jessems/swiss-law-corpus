@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160101-fr-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er janvier 2016)
+du 30 novembre 2012 (Etat le 1er mai 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -199,7 +199,7 @@ Exigences
 1 Des attestations sont délivrées pour des projets et des programmes de réduction des
 
 émissions réalisés en Suisse, si les exigences suivantes sont remplies:
-
+a.
 4
 5
 6
@@ -207,6 +207,7 @@ Exigences
 8
 9
 
+l’annexe 3 ne l’exclut pas;
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
@@ -223,10 +224,6 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 641.711
 
 Impôts
-
-a.
-
-l’annexe 3 ne l’exclut pas;
 
 b.
 
@@ -296,15 +293,14 @@ l’OFEV.
 2 Une description du projet ou du programme doit être remise à l’organisme de
 
 validation. Cette description doit comporter des informations concernant:
+a.
 4
+
+les mesures de réduction des émissions;
 
 641.711
 
 O sur le CO2
-
-a.
-
-les mesures de réduction des émissions;
 
 b.
 
@@ -381,18 +377,17 @@ du programme (période de crédit).
 3 Aucune attestation n’est délivrée pour des projets inclus dans des programmes
 
 lorsque:
+a.
+
+de par une modification des dispositions légales déterminantes, des mesures
+de réduction des émissions doivent être mises en œuvre pendant la période
+de crédit;
 
 5
 
 641.711
 
 Impôts
-
-a.
-
-de par une modification des dispositions légales déterminantes, des mesures
-de réduction des émissions doivent être mises en œuvre pendant la période
-de crédit;
 
 b.
 
@@ -451,6 +446,12 @@ d’émissions obtenues de manière probante jusqu’à la fin de la période de
 3 Dans le cas des programmes, des attestations sont délivrées à hauteur des réduc-
 
 tions d’émissions obtenues de manière probante jusqu’à dix ans tout au plus après
+l’échéance de la période de crédit du programme, dans la mesure où la mise en
+œuvre du projet concerné a débuté pendant la période de crédit.
+4 Des
+
+attestations pour des réductions d’émissions qui découlent de prestations
+pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les com-
 
 6
 
@@ -458,12 +459,7 @@ tions d’émissions obtenues de manière probante jusqu’à dix ans tout au pl
 
 O sur le CO2
 
-l’échéance de la période de crédit du programme, dans la mesure où la mise en
-œuvre du projet concerné a débuté pendant la période de crédit.
-4 Des
-
-attestations pour des réductions d’émissions qui découlent de prestations
-pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
+munes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
 la protection du climat, ne sont délivrées au requérant que s’il démontre que la
 collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions découlant de l’octroi de fonds provenant du supplément visé à l’art. 15b de la loi du 26 juin 1998 sur l’énergie10 ne donnent pas lieu
 à la délivrance d’attestations.
@@ -4761,10 +4757,15 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 1507 kg
 
+2015
+
+1532 kg
+
 142
 
-Mise à jour selon le ch. I des O du DETEC du 9 mai 2014 (RO 2014 1103) et
-du 25 mars 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1043).
+Mise à jour selon le ch. I des O du DETEC du 9 mai 2014 (RO 2014 1103), du
+25 mars 2015 (RO 2015 1043) et du 7 avr. 2016, en vigueur depuis le 1er mai 2016
+(RO 2016 1161).
 143 RS 741.41
 
 64
@@ -5631,8 +5632,8 @@ des douanes
 
 Désignation de la marchandise
 
-Montant de
-la taxe en francs
+Montant de la taxe
+en francs
 
 – – – – autres distillats et produits:
 par 1000 l
