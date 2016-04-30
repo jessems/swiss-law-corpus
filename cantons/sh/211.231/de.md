@@ -3,652 +3,410 @@ jurisdiction: "SH"
 number: "211.231"
 title: "Erbschaftsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/73207/de"
+version: "2016-05-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.231/versions/1466/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14477"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.231
 
-Erbschaftsverordnung 11)
-vom 6. September 1977
+Erbschaftsverordnung
+
+Vom 16.02.2016 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung der Bestimmungen des Schweizerischen Zivilge1)
-setzbuches und Art. 70 des Einführungsgesetzes zum Schweize2) 11)
-rischen Zivilgesetzbuches (EG zum ZGB) ,
-verordnet:
 
-A. 12)
-§ 1-3
+in Ausführung von Art. 70 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 27. Juni 1911,
 
-12)
+beschliesst:
 
-B. Erbrecht
-I.
+# 1 Behörden
 
-Behörden
-11)
-
-§ 4
-1 Die Erbschaftsbehörde versammelt sich auf Einladung ihres Prä- ErbschaftsArt. 70
-sidenten oder auf Verlangen von wenigstens zwei Mitgliedern zu behörde
-11)
-EG
-ihren Sitzungen.
-2 Zirkularbeschlüsse sind zulässig.
-§ 5
-1 Dem Präsidenten der Erbschaftsbehörde obliegt die Vorbereitung Präsident
-und Leitung der Sitzungen, der Vorsitz bei Inventuraufnahmen sowie die Durchführung von Verhandlungen und Aussprachen mit
-den Erben oder Erbenvertretern in Nachlassangelegenheiten. Er
-kann sich durch ein anderes Mitglied der Erbschaftsbehörde oder
-durch den Schreiber vertreten lassen.
-Amtsblatt 1977, S. 1337; Rechtsbuch 1964, Nr. 320.
-Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-1
-
-211.231
-
-Erbschaftsverordnung
-
-Der Präsident, gegebenenfalls der Schreiber, führt
- das Manual, in welches die bei der Erbschaftsbehörde eingehenden Geschäfte und deren Erledigung chronologisch einzutragen sind,
- das Verzeichnis über Inventuren, Teilungen und Vermögensherausgaben.
-2
-
-3)
-
-Schreiber
-
-§ 6
-Dem Schreiber der Erbschaftsbehörde obliegt die Führung
- des Protokolls der Sitzungen der Erbschaftsbehörde und über
-Erbenkonferenzen,
- des Verzeichnisses der Vermögensherausgaben (Erbvorbezüge und Schenkungen),
- des Verzeichnisses der Erbschaftsabgaben,
- des Verzeichnisses der Staatsgebühren in Nachlassfällen,
-– des Verzeichnisses der deponierten Testamente, Ehe-, Vermö10)
-gens- und Erbverträge.
-
-II.
-
-Zuständigkeit
-Art. 70 EG
-
-Wohnsitz
-
-Erbenermittlung
-(Erbenaufruf)
-Art. 76 EG
-
-2
-
-Allgemeines
-
-§ 7
-Die Erbschaftsbehörde am letzten Wohnort des Erblassers ist zuständig für alle Anordnungen, welche die Inventur und Teilung im
-Sinne von Art. 70 ff. EG zum ZGB betreffen.
-§ 8
-Der letzte Wohnsitz bestimmt sich nach Art. 23 ff. ZGB.
-§ 9
-1 Die Erbschaftsbehörde hat die gesetzlichen Erben in der Regel
-anhand von Familienscheinen der heimatlichen Zivilstandsämter
-11)
-zu ermitteln.
-2 Die amtlichen Zivilstandsauszüge sind den Originalakten beizulegen.
-3 Wenn keine oder ungenügende amtliche Unterlagen erhältlich
-sind und auch am Nachlass Beteiligte keine glaubhaften Erklärungen über Erbberechtigte abgeben können, ist ein Erbenaufruf anzuordnen (Art. 555 ZGB). Die Publikation kann in der Tagespresse
-der Heimat des Erblassers bzw. der mutmasslichen Erben oder am
-letzten bekannten Aufenthaltsort erlassen werden.
-
-Schaffhauser Rechtsbuch 1997
-
-Erbschaftsverordnung
-
-211.231
-
-11)
-
-§ 10
-Wenn der überlebende Ehegatte mit eigenen minderjährigen Kin- Vertretung der
-dern an der Erbschaft beteiligt ist oder wenn mutmassliche Erben Erben
-unbekannt abwesend sind, hat die Kindes- und Erwachsenenschutzbehörde eine Beistandschaft anzuordnen (Art. 306, 390
-ZGB).
-
-III.
-
-Verfügungen von Todes wegen
-
-§ 11
-1 Die Erbschaftsbehörde hat die bei ihr hinterlegten letztwilligen Letztwillige
-Verfügungen und Erbverträge an einem sicheren Ort aufzubewah- Verfügungen
-und Erbverträge
-ren (Schirmlade) und zu registrieren.
-2 Öffentliche letztwillige Verfügungen und Erbverträge sind am Ort
-der Beurkundung im Original aufzubewahren; an Berechtigte dürfen, auch bei einem Wohnsitzwechsel, nur Kopien herausgegeben
-werden.
-3
-Drittpersonen, Banken usw., welche letztwillige Verfügungen in
-Verwahrung haben, sind verpflichtet, diese nach dem Ableben des
-Erblassers unverzüglich der zuständigen Erbschaftsbehörde zu
-übergeben (Art. 556 ZGB).
-§ 12
-1 Die amtliche Eröffnung von letztwilligen Verfügungen und Erbver- Eröffnung
-trägen sowie die Bekanntgabe von Ehe- und Vermögensverträgen Art. 77 EG
-erfolgen durch den Präsidenten und den Schreiber oder durch zwei
-10)
-andere Beauftragte der Erbschaftsbehörde.
-2 Es ist darüber Protokoll zu führen.
-§ 13
-1 Alle gesetzlichen und eingesetzten Erben sowie der Willensvoll- Mitteilung
-77 EG,
-strecker erhalten auf Kosten der Erbschaft beglaubigte Kopien der Art.
-WillensVerfügungen von Todes wegen und der Ehe- und Vermögensver- vollstrecker
-träge. Die Auftragserteilung an den Willensvollstrecker erfolgt ge10)
-mäss Art. 517 Abs. 2 ZGB.
-2 Vermächtnisnehmer erhalten schriftliche Mitteilung, soweit es sie
-betrifft.
-3
-Letztwillige Verfügungen, Erbverträge, Ehe- und Vermögensverträge werden im Original dem amtlichen Inventar bzw. Teilungsver10)
-trag beigefügt.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-3
-
-211.231
-
-Erbschaftsverordnung
-
-IV. Sicherungsmassnahmen
-
-Sicherungsmassnahmen
-Art. 73 EG
-
-Inventarisation
-und Siegelung
-Art. 73, 74 EG
-
-Siegelung, Fälle
-Art. 74 EG
-
-Siegelung, Ort
-Art. 74 EG
-
-4
-
-§ 14
-1 Sobald die Erbschaftsbehörde vom Tode des Erblassers Kenntnis erhalten hat, trifft sie unverzüglich die zur Sicherung des Nachlasses notwendigen Vorkehrungen.
-2 Dazu gehört auch die erste Sicherung eines Nachlasses, für den
-eine auswärtige Behörde zuständig ist.
-§ 15
-1 Die Inventaraufnahme und die Siegelung der Erbschaft erfolgen
-durch eine Zweiervertretung der Erbschaftsbehörde, in der Regel
-durch den Präsidenten und den Schreiber.
-2 Befinden sich bewegliche Vermögenswerte des Erblassers in einer andern Gemeinde, so ist diese Erbschaftsbehörde um Aufnahme des Inventars zu ersuchen. Die für den Nachlass zuständige Behörde kann jedoch das Inventar in allen Gemeinden des
-Kantons Schaffhausen selbst aufnehmen.
-§ 16
-Die Siegelung hat zur Sicherung des Nachlasses zu geschehen
- wenn die Erben unbekannt sind,
- wenn das Erbe streitig ist,
- wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschaft werden,
- auf Verlangen eines Erben,
- auf Verlangen eines Gläubigers.
-§ 17
-Die Siegelung soll sich nach den örtlichen Verhältnissen richten.
-Ist die Wohnung des Erblassers unbewohnt, so kann die ganze
-Wohnung unter Siegel gelegt werden. Unter Umständen genügt
-die Versiegelung eines einzelnen Zimmers. Es können auch nur
-Behältnisse, welche aber verschliessbar sein müssen, versiegelt
-werden.
-2 Bares Geld, Sparhefte, Wertpapiere, Schmuck und andere wertvolle Gegenstände sind vor der Siegelung in amtliche Verwahrung
-zu nehmen.
-3
-Über die Siegelung ist ein Protokoll zu erstellen.
-4
-Die Erbschaftsbehörde hat sich so zu organisieren, dass Siegelungen jederzeit vorgenommen werden können.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-Erbschaftsverordnung
-
-V.
-
-211.231
-
-Inventaraufnahme
-
-§ 18
-1 Das Inventar ist in der Regel innerhalb zweier Wochen, längstens Frist
-jedoch innerhalb zweier Monate seit dem Tode des Erblassers Art. 73 EG
-aufzunehmen.
-2 In dringenden Fällen kann die Inventaraufnahme durch mündliche
-Abrede mit einzelnen Erben früher angesetzt werden.
-§ 19
-1 Die Erben, welche der Behörde bis dahin bekannt sind, bzw. de- Teilnahme der
-ren gesetzliche Vertreter, sind rechtzeitig zur Inventaraufnahme Erben
-einzuladen.
-2 Erscheinen die Erben nicht und lassen sie sich nicht vertreten, so
-kann das Inventar dennoch aufgenommen werden.
-§ 20
-1 Das Inventar soll die Aktiven und Passiven des Nachlasses voll- Umfang des
-Inventars
-ständig und abschliessend darstellen.
-2 Beim Tod eines Ehegatten und beim Tod eines eingetragenen
-Partners ist das gesamte eheliche oder partnerschaftlich relevante
-Vermögen aufzunehmen. Bei Gütertrennung ist nur das Vermögen
-10)
-des Erblassers aufzunehmen.
-3 Über das Grundeigentum sind beim zuständigen Grundbuchamt
-Auszüge aus dem Grundbuch anzufordern.
-4
-Können Aktiven und Passiven nicht oder nur unvollständig ermittelt werden, so soll die Erbschaftsbehörde von Amtes wegen alle
-notwendigen Erhebung vornehmen.
-§ 21
-1
-Die Vermögensgegenstände sind per Todestag zum Verkehrs- Schätzung
-wert, gegebenenfalls zum Ertrags- oder Nutzwert im Inventar aufzunehmen.
-2 Über die Wertansätze soll vor Abschluss des Inventars eine Verständigung mit den Erben gesucht werden.
-3 Wenn ein Erbe es verlangt oder wenn es die Erbschaftsbehörde
-als notwendig erachtet, sind zur Schätzung Sachverständige beizuziehen.
-4 Im Kanton Schaffhausen gelegene Grundstücke sind für Nachlässe, die einer Erbschaftssteuer unterliegen, durch das Amt für
-Grundstückschätzungen auf den Todestag zu schätzen. Das Ver-
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-5
-
-211.231
-
-Erbschaftsverordnung
-
-fahren richtet sich nach der Verordnung über die Bewertung der
-4) 3)
-Grundstücke .
-
-Form
-des Inventars
-
-6
-
-§ 22
-1
-Das Erbschaftsinventar gliedert sich in den Vorbericht und das
-eigentliche Inventar.
-2 Im Vorbericht sind aufzuführen:
-1. Die Namen der Inventarbeamten und der Erben, welche der Inventaraufnahme beigewohnt haben,
-2. der genaue Wortlaut oder eine inhaltliche Zusammenfassung
-von Ehe- und Vermögensverträgen und von letztwilligen Verfügungen und Erbverträgen, die beiden Letzteren mit dem Dat um
-10)
-der amtlichen Eröffnung,
-3. das Datum einer allfälligen Siegelung und Entsiegelung mit der
-Feststellung, ob das Siegel bei der Inventaraufnahme unversehrt war.
-3 Im Inventar sind aufzuführen:
-1. Aktiven:
-
-Grundeigentum,
-
-Wertschriften und sonstige Kapitalanlagen,
-
-Anteile am Vermögen von Kollektiv-, Kommandit- und einfachen Gesellschaften oder Gemeinderschaften; in eigenen Betrieben angelegtes bewegliches Vermögen,
-
-Barschaft, Banknoten, Gold und andere Edelmetalle, Guthaben,
-
-Hausrat,
-
-übrige Vermögensgegenstände (Fahrzeuge, Sammlungen, Schmuck, Kunstgegenstände),
-
-Lebens-, Renten- und Unfallversicherungspolicen,
-
-Anteile an unverteilten Erbschaften (Erbengemeinschaften und anderen Vermögensmassen),
-10)
-
-Vorempfänge und Schenkungen (pro memoria),
-
-Vermögen minderjähriger Kinder (pro memoria).
-2. Passiven:
-
-Grundpfandschulden,
-
-Geschäftsschulden,
-
-andere Schulden (auch Ansprüche Dritter, Nutzniessungsvermögen, Forderungen der Kinder und Grosskinder (Lidlohn),
-
-Todesfallkosten.
-3. Vermögensausscheidung:
-
-Festlegung der Güterrechtsansprüche der Ehegatten oder
-10)
-der eingetragenen Partner.
-
-Schaffhauser Rechtsbuch 1997
-
-Erbschaftsverordnung
-
-211.231
-
-§ 23
-1 Die Kanzlei der Erbschaftsbehörde erstellt das Erbschaftsinventar Abschluss des
-und
-aufgrund der Inventaraufnahme, der amtlichen Ermittlungen und Inventars
-Mitteilung an die
-der Schätzungsberichte.
-Erben
-2
-Das Erbschaftsinventar ist allen Erben schriftlich zuzustellen.
-Vorbehalten bleibt § 25. Ehegatten ohne Erbenstellung ist der Ent10)
-scheid über die güterrechtliche Auseinandersetzung zuzustellen.
-3 Allfällige nachträgliche Einwendungen und Vorbehalte, die nicht
-beseitigt werden können, sind unter Bekanntgabe an alle Erben im
-Inventar anzumerken.
-4 Im Falle des Verzichts auf die amtliche Mitwirkung bei der Teilung
-oder Zuweisung wird das von den Erben unterzeichnete Original Inventar von der Erbschaftsbehörde zur Kenntnis genommen und
-auf der Kanzlei registriert und aufbewahrt. Ein solches Inventar ist
-9)
-3)
-auch dem Volkswirtschaftsdepartement zu unterbreiten.
-§ 24
-Die dreimonatige Frist für die Ausschlagung der Erbschaft beginnt Frist für die
-für alle Erben mit dem Tage, an dem ihnen die Erbschaftsbehörde Ausschlagung
-der Erbschaft
-das Inventar mitgeteilt hat (Art. 568 ZGB).
-§ 25
-Sofern sämtliche Erben bei der Inventaraufnahme die Annahme Inventar und
-der Erbschaft erklären und auf die amtliche Mitwirkung bei der Tei- Teilungsvertrag
-ohne separate
-lung nicht verzichtet wird, kann die Zustellung des Inventars unter- Zustellung des
-bleiben. Die Erben erhalten in diesem Fall unmittelbar einen Ent- Inventars
-wurf eines Teilungsvertrages gemäss § 30.
-§ 26
-Hinterlässt der Erblasser kein Vermögen, schreibt die Erb- Vermögenslose
-schaftsbehörde den Nachlass wegen Vermögenslosigkeit ab. Die Nachlässe
-Abschreibung begründet keine Vermutung der Ausschlagung.
-2 Vermögenslosigkeit im Sinne dieser Bestimmung liegt vor, wenn
-die vorhandenen Aktiven die Todesfallkosten mit Einschluss der
-Rückstellungen für Grabstein und Grabpflege nicht oder nur unbedeutend übersteigen. Ist der Erblasser verheiratet oder lebt er in
-eingetragener Partnerschaft, ist zur Feststellung der Vermögenslosigkeit auch das Vermögen des Ehegatten respektive des eingetragenen Partners zu berücksichtigen, sofern der Feststellung des
-Nachlassvermögens eine güterrechtliche Auseinandersetzung vo11)
-rauszugehen hat.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-7
-
-211.231
-
-Erbschaftsverordnung
-
-3
-Gehören Grundstücke zum Nachlass oder zum ehelichen oder
-partnerschaftlichen Vermögen, so ist das Erbschaftsinventar zu
-10)
-erstellen.
-4
-Abschreibungsprotokoll ist von den nächsten Erben oder deren
-Vertretern sowie von der Erbschaftsbehörde zu unterzeichnen und
-3)
-9)
-dem Volkswirtschaftsdepartement zuzustellen.
-
-Mitteilung
-an die
-Steuerbehörde
-
-§ 27
-Die Steuerbehörde erhält von jedem Erbschaftsinventar und von
-jedem Abschreibungsprotokoll eine Ausfertigung.
-
-VI. Die Teilung
-
-Amtliche
-Mitwirkung
-bei der Teilung
-
-Versteigerung
-Art. 612 ZGB
-Art. 85 EG
-
-8
-
-§ 28
-1 Erfolgt innerhalb eines Monats nach Mitteilung des Inventars kein
-Verzicht sämtlicher Erben auf die amtliche Mitwirkung bei der Erbschaftsteilung, so wird durch die Kanzlei der Erbschaftsbehörde
-ein Teilungsvertrag ausgearbeitet.
-2 Massgebend für die Teilung sind die Anweisungen der Erben, die
-Verfügungen von Todes wegen, die erbrechtlichen Bestimmungen
-des ZGB und gegebenenfalls die Anordnung des Willensvollstreckers.
-3 Im Falle von Meinungsverschiedenheiten soll die Erbschaftsbehörde mit den Erben vermittelnd verhandeln, wenn nötig durch
-Einberufung von Erbenkonferenzen.
-§ 29
-1 Das Begehren um Versteigerung einer Erbschaftssache ist allen
-Erben unter Vorlage der Steigerungsbedingungen und der Steigerungsmöglichkeiten bekanntzugeben.
-2
-Können sich die Erben nicht einigen, so setzt die Erbschaftsbehörde die Bedingungen fest und entscheidet, ob die Versteigerung
-unter den Erben oder öffentlich stattzufinden habe.
-3
-Die Versteigerung wird durch den Präsidenten und den Schreiber
-der Erbschaftsbehörde bzw. durch die zuständige Versteigerungsbehörde am Ort der gelegenen Sache durchgeführt.
-4 Sind im Kanton Schaffhausen gelegene Grundstücke Gegenstand der Versteigerung, so hat die Versteigerungsbehörde nach
-Erfüllung der Steigerungsbedingungen dem Grundbuchamt den
-Zuschlag zum Eintrag anzuzeigen. Die amtliche Versteigerung tritt
-anstelle der öffentlichen Beurkundung.
-
-Schaffhauser Rechtsbuch 1997
-
-Erbschaftsverordnung
-
-211.231
-
-5
-Vorbehalten sind bei landwirtschaflichen Gewerben und
-Grundstücken die Bestimmungen des Bundesgesetzes über das
-5) 3)
-bäuerliche Bodenrecht .
-
-§ 30
-Teilungsvertrag
-Der Erbteilungsvertrag setzt sich zusammen aus:
-Darstellung
-11)
-1.
-Der Erbenbescheinigung, welche enthalten muss
-Art. 78 EG
- einen Hinweis auf die Zivilstandsdokumente,
- Angaben über Verfügungen von Todes wegen, soweit sie
-die Erbfolge betreffen, und deren Eröffnung, gegebenenfalls
-den Hinweis, dass keine Verfügungen von Todes wegen
-vorliegen,
- die genauen Personalien des Erblassers einschliesslich
-Wohnsitz und Zeitpunkt seines Todes,
- die genauen Personalien aller gesetzlichen und eingesetzten Erben,
-– die Feststellung, dass die aufgeführten Personen die einzigen Erben des Erblassers sind, unter Vorbehalt der Erbschaftsklage bei gesetzlichen Erben beziehungsweise der
-Erbschaftsklage, Ungültigkeitsklage und Herabsetzungsklage bei eingesetzten Erben.
-2. dem Vorbericht gemäss § 22, ergänzt mit
- der Erklärung, wer die Anmeldung zum Grundbucheintrag
-vornimmt,
- wichtigen Vereinbarungen der Erben;
-3. dem Inventar, bestehend aus Aktiven und Passiven und der
-Ermittlung des Reinvermögens;
-4. der Vermögensausscheidung, d.h. der güterrechtlichen Ausscheidung des ehelichen oder partnerschaftlichen Vermögens
-10)
-nach dem geltenden Güterstand;
-5. der Teilung
- nach den Vereinbarungen der Erben,
- gemäss den testamentarischen oder erbvertraglichen Bestimmungen,
- im Sinne der erbrechtlichen Bestimmungen des ZGB;
-6. der Veranlagung der Erbschaftssteuer;
-7. der Zuweisung der einzelnen Erbschaftssachen.
-§ 31
-Auf Verlangen können den Erben nach Ablauf der Ausschla- Separate
-gungsfrist von drei Monaten separate Erbenbescheinigungen aus- Erbenbescheinigungen
-gestellt werden.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-9
-
-211.231
-
-Erbschaftsverordnung
-
-2
-Dem Begehren um Ausstellung einer Bescheinigung vor Ablauf
-der Ausschlagungsfrist ist nur Folge zu geben, wenn Erklärungen
-über die Annahme der Erbschaft durch alle Erben vorliegen.
-3
-Für eingesetzte Erben gilt Art. 559 ZGB.
-
-Teilungsvertrag
-Anerkennung
-
-Einstellung
-des Teilungsverfahrens
-
-Grundbuchanmeldung
-Art. 84 Abs. 3
-EG
-
-Registrierung
-
-10
-
-§ 32
-1 Der Teilungsvertrag wird verbindlich mit der Unterzeichnung
-durch die Erben.
-2 Die Erbschaftsbehörde nimmt vom unterzeichneten Teilungsvertrag Kenntnis.
-3 Sind bevormundete oder verbeiständete Erben am Nachlass beteiligt, ist die Zustimmung der Erwachsenenschutzbehörde im Sin11)
-ne von Art. 416 Abs. 1 Ziff. 3 ZGB erforderlich.
-4 Der Teilungsvertrag ist dem Volkswirtschaftsdepartement 9)
-zu
-unterbreiten.
-§ 33
-Kommt ein Teilungsvertrag im Sinne von Art. 86 EG zum ZGB
-nicht zustande, beschliesst die Erbschaftsbehörde die Einstellung
-des Verfahrens. Den Erben und dem Volkswirtschaftsdeparte9)
-ment ist davon Mitteilung zu machen.
-§ 34
-1 Die Anmeldung für die Grundbucheintragung im Falle von Erbfolge und Erbteilung an im Kanton Schaffhausen gelegenem Grundeigentum erfolgt durch die Erbschaftsbehörde oder die Erben. Die
-Einzelheiten richten sich nach der Grundbuchverordnung des Bun13)
-14) 11)
-des und des Kantons Schaffhausen .
-2 Für die Eigentumsübertragung von nicht im Kanton Schaffhausen
-gelegenen Grundstücken haben die Erben selbst zu sorgen.
-§ 35
-1 Die Original-Teilungsverträge werden bei der Kanzlei der Erbschaftsbehörde registriert und aufbewahrt.
-2
-Die an der Erbschaft beteiligten Personen erhalten beglaubigte
-6)
-Kopien.
-3
-Auf der Kopie bescheinigt der Schreiber der Erbschaftsbehörde,
-3)
-dass die Kopie mit dem Original übereinstimmt.
-
-Schaffhauser Rechtsbuch 1997
-
-Erbschaftsverordnung
-
-211.231
-
-3)
-
-§ 36
-Nach Prüfung des Teilungsvertrages durch das Volkswirtschafts- Mitteilung an die
-9)
-departement
-stellt die Kanzlei der Erbschaftsbehörde der Steu- Steuerbehörde
-erbehörde Kopien der Vermögenszuweisungen zu.
-
-C. Volkswirtschaftsdepartement 9)
-11)
-
-§ 37
-Das Volkswirtschaftsdepartement hat folgende Kontrollen zu füh- Verzeichnisse
-ren:
- das Verzeichnis der Todesmitteilungen (mit der Erledigung der
-Nachlassfälle),
- das Verzeichnis der Staatsgebühren,
- das Verzeichnis der Erbschaftsabgaben.
-3)
-
-§ 38
-9)
-Kontrolle im
-Das Volkswirtschaftsdepartement überprüft:
-Erbschafts- und
-a) die Erbschaftsinventare ohne amtliche Mitwirkung bei der Erb- Erbschaftssteue
-rwesen
-teilung,
-b) die amtlich durchgeführten Erbteilungen.
-6)
-
-§ 39
-9)
-Das Volkswirtschaftsdepartement erstattet der kantonalen Steu- Abrechnungen
-erverwaltung in Zusammenarbeit mit den Kanzleien der Erb- und Berichte
-schaftsbehörden jährlich einen Bericht über die fälligen Staatsgebühren und Erbschaftsabgaben.
-§§ 40-43
-
-7)
-
-D. Inkrafttreten
-§ 44
-1 Diese Verordnung tritt nach der Genehmigung durch den Bun- Inkrafttreten
-desrat am 1. Januar 1978 in Kraft. Sie ist im Amtsblatt zu veröf8)
-fentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-2
-Sie ersetzt die Verordnung des Regierungsrates über die einheitliche Geschäftsführung bei den Waisenbehörden, deren Kanzleien
-und den Waisen- und Teilungsinspektoren vom 7. Oktober 1885.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-11
-
-211.231
-
-Erbschaftsverordnung
-
-Vom Bundesrat genehmigt am 11. Oktober 1977.
-
-Fussnoten:
-1) SR 210.
-2) SHR 210.100.
-3) Fassung gemäss RRB vom 13. September 1994, in Kraft getreten
-am 1. Januar 1995 (Amtsblatt 1994, S. 1639).
-4) SHR 641.301.
-5) SR 211.412.11.
-6) Fassung gemäss RRB vom 18. Dezember 1990, in Kraft getreten
-am 1. März 1991 (Amtsblatt 1991, S. 293).
-7) Aufgehoben durch RRB vom 13. September 1994, in Kraft getreten
-am 1. Januar 1995 (Amtsblatt 1994, S. 1639).
-8) Amtsblatt 1977, S. 1337.
-9) Fassung gemäss V vom 3. Januar 2001, in Kraft getreten am 1. Januar 2001 (Amtsblatt 2001, S. 68).
-10) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am
-1. Januar 2007 (Amtsblatt 2006, S. 1687).
-11) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2012, S. 1817).
-12) Aufgehoben durch RRB vom 4. Dezember 2012, in Kraft getreten
-am 1. Januar 2013 (Amtsblatt 2012, S. 1817).
-13) SR 211.432.1.
-14) SHR 211.431.
-
-12
-
-Schaffhauser Rechtsbuch 1997
+###### § 1 Erbschaftsbehörde
+
+<sup>1</sup> Die Erbschaftsbehörde am letzten Wohnsitz des Erblassers ist zuständig für alle Anordnungen, welche die Inventur und die Teilung im Sinne von Art. 70 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch betreffen. Der letzte Wohnsitz bestimmt sich nach Art. 23 ff. ZGB.
+
+<sup>2</sup> Sie versammelt sich auf Einladung des Präsidenten oder auf Verlangen von wenigstens zwei Mitgliedern, mindestens jedoch einmal jährlich zu ihren Sitzungen.
+
+<sup>3</sup> Zirkularbeschlüsse sind zulässig.
+
+###### § 2 Präsidium
+
+<sup>1</sup> Der Präsident der Erbschaftsbehörde bereitet die Sitzungen vor und leitet diese.
+
+<sup>2</sup> Zudem leitet er die Verhandlungen und Aussprachen mit den Erben oder Erbenvertretern, wobei er sich dabei auch durch ein Mitglied der Behörde oder einen Mitarbeitenden des Erbschaftsamtes vertreten lassen kann.
+
+###### § 3 Erbschaftsschreiber
+
+<sup>1</sup> Der Erbschaftsschreiber hat folgende Aufgaben:
+
+- a) Leitung des Erbschaftsamtes
+- b) Führung des Protokolls der Erbschaftsbehörde und bei Erbenkonferenzen
+- c) Beurkundungen gemäss Art. 21 Ziff. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
+
+<sup>2</sup> Zudem führt er das Manual, in welches die bei der Erbschaftsbehörde eingehenden Geschäfte und deren Erledigung chronologisch einzutragen sind, sowie folgende Verzeichnisse:
+
+- a) Verzeichnis über die Inventuren und Teilungen
+- b) Verzeichnis über die Vermögensherausgaben (Erbvorbezüge und Schenkungen)
+- c) Verzeichnis über die Staatsgebühren in Nachlassfällen
+- d) Verzeichnis der Urschriften (öffentliche letztwillige Verfügungen, Ehe-, Vermögens- und Erbverträge)
+- e) Verzeichnis der in der Schirmlade zur Eröffnung hinterlegten Urkunden (letztwillige Verfügungen, Ehe-, Vermögens- und Erbverträge)
+
+<sup>3</sup> Die Aufgaben des Erbschaftsschreibers können im Einvernehmen mit der Erbschaftsbehörde Mitarbeitenden des Erbschaftsamtes übertragen werden. Der Aufsichtsbehörde sind die Personen zu melden, welche Beurkundungen vornehmen.
+
+# 2 Allgemeine Bestimmungen
+
+###### § 4 Sicherungsmassnahmen
+
+<sup>1</sup> Sobald die Erbschaftsbehörde vom Tode des Erblassers Kenntnis erhalten hat, trifft sie unverzüglich die zur Sicherung des Nachlasses notwendigen Vorkehrungen.
+
+<sup>2</sup> Dazu gehört auch die erste Sicherung eines Nachlasses, für den eine auswärtige Behörde zuständig ist.
+
+<sup>3</sup> Befinden sich bewegliche Vermögenswerte des Erblassers in einer anderen Gemeinde, so ist die dort zuständige Erbschaftsbehörde um Aufnahme der Sicherungsmassnahmen zu ersuchen. Die für den Nachlass zuständige Behörde kann jedoch das Inventar in allen Gemeinden des Kantons Schaffhausen selbst aufnehmen.
+
+###### § 5 Erbenermittlung
+
+<sup>1</sup> Die Erbschaftsbehörde ermittelt die gesetzlichen Erben in der Regel anhand von Familienscheinen der heimatlichen Zivilstandsämter, Auszügen über den registrierten Familienstand sowie unter Beizug der Verfügungen von Todes wegen und der Ehe- und Erbverträge.
+
+<sup>2</sup> Die amtlichen Zivilstandsauszüge sind den Originalakten beizulegen.
+
+<sup>3</sup> Wenn keine oder ungenügende amtliche Unterlagen erhältlich sind und auch am Nachlass Beteiligte keine glaubhaften Erklärungen über Erbberechtigte abgeben können, ist unter Berücksichtigung des Verhältnismässigkeitsprinzips ein Erbenaufruf anzuordnen (Art. 555 ZGB). Die Publikation kann in der Tagespresse der Heimat des Erblassers beziehungsweise der mutmasslichen Erben oder am letzten bekannten Aufenthaltsort erfolgen.
+
+###### § 6 Vertretung der Erben
+
+<sup>1</sup> Wenn der überlebende Ehegatte mit eigenen minderjährigen Kindern an der Erbengemeinschaft beteiligt ist oder wenn mutmassliche Erben unbekannt abwesend sind, hat die Kindes- und Erwachsenenschutzbehörde eine Beistandschaft anzuordnen oder die Angelegenheit selber zu regeln (Art. 306, 390, 392 ZGB).
+
+###### § 7 Information der Erben
+
+<sup>1</sup> Das Erbschaftsamt informiert die Erben oder den Vertreter der Erben über die Abwicklung des Nachlasses, insbesondere auch über die Möglichkeit, innert angemessenem Zeitrahmen die Aufnahme eines amtlichen Inventars zu verlangen.
+
+###### § 8 Verwendung des Inventarfragebogens als steuerrechtliches Inventar
+
+<sup>1</sup> Der Inventarfragebogen gilt als steuerrechtliches Inventar.
+
+<sup>2</sup> Ist ein amtliches Inventar zu erstellen, so stellt das Erbschaftsamt der kommunalen Steuerverwaltung beim Abschluss des Inventars den vom Erbschaftsamt ausgefüllten Inventarfragebogen inklusive der Belege zu. Die kommunale Steuerverwaltung ergänzt die Angaben wenn erforderlich und leitet den Inventarfragebogen inklusive Belege der kantonalen Steuerverwaltung weiter, welche ebenfalls Ergänzungen vornehmen kann. Der bereinigte Inventarfragebogen wird danach dem Erbschaftsamt zurückgesandt. Das Erbschaftsamt nimmt, sofern die Steuerbehörden Korrekturen vorgenommen haben, soweit notwendig mit den Erben respektive der Ansprechperson des Nachlasses Kontakt auf zur Bereinigung der Angaben. Diesfalls revidiert das Erbschaftsamt im Rahmen des Verhältnismässigkeitsprinzips Inventar, Gebühren und Steuern.
+
+<sup>3</sup> Kommt das vereinfachte Verfahren zur Anwendung, so reicht das Erbschaftsamt den Inventarfragebogen mit den Belegen dem Amt für Justiz und Gemeinden zur Genehmigung ein. Nach erfolgter Genehmigung leitet das Erbschaftsamt eine Kopie des genehmigten Inventarfragebogens inklusive Belege an die Gemeindesteuerverwaltung zur Verwendung im Verfahren über die Bundes-, Kantons- und Gemeindesteuern weiter.
+
+###### § 9 Fehlende Unterschriften
+
+<sup>1</sup> Wird der Inventarfragebogen innert angesetzter Frist und trotz Mahnung nicht eingereicht, so wird er durch das Erbschaftsamt ausgefüllt, sofern dies möglich ist. Dies ist auf dem Inventarfragebogen zu vermerken.
+
+<sup>2</sup> Verweigern die Erben respektive der Erbenvertreter die Unterzeichnung des amtlichen Inventars, wird dies im Beschluss der Erbschaftsbehörde vermerkt.
+
+<sup>3</sup> Kommt der Teilungsvertrag im Sinne von Art. 86 EG ZGB nicht zustande, so beschliesst die Erbschaftsbehörde die Einstellung des Verfahrens.
+
+# 3 Siegelung
+
+###### § 10 Siegelung
+
+<sup>1</sup> Die Siegelung erfolgt durch den Präsidenten der Erbschaftsbehörde und den Erbschaftsschreiber oder durch zwei Mitglieder der Erbschaftsbehörde respektive des Erbschaftsamtes. Die Erbschaftsbehörde hat sich so zu organisieren, dass Siegelungen jederzeit erfolgen können.
+
+<sup>2</sup> Sie wird in folgenden Fällen vorgenommen:
+
+- a) wenn die Erben unbekannt sind
+- b) wenn das Erbe streitig ist
+- c) wenn Gefahr besteht, dass Nachlassgegenstände beiseitegeschafft werden
+- d) auf Verlangen eines Erben
+- e) auf Verlangen eines Gläubigers
+
+<sup>3</sup> Ist die Wohnung des Erblassers unbewohnt, so kann die ganze Wohnung unter Siegel gelegt werden; unter Umständen genügt die Versiegelung einzelner Zimmer. Einzelne Behältnisse können nur versiegelt werden, wenn sie abschliessbar sind. Bares Geld, Sparhefte, Wertpapiere, Schmuck und andere wertvolle Gegenstände sind vor der Siegelung in amtliche Verwahrung zu nehmen. Im Übrigen richtet sich die Siegelung nach den örtlichen Verhältnissen.
+
+<sup>4</sup> Über die Siegelung ist ein Protokoll zu erstellen.
+
+# 4 Verfügungen von Todes wegen
+
+###### § 11 Letztwillige Verfügungen und Erbverträge
+
+<sup>1</sup> Die Erbschaftsbehörde hat die bei ihr hinterlegten letztwilligen Verfügungen und Erbverträge an einem sicheren Ort aufzubewahren (Schirmlade) und zu registrieren.
+
+<sup>2</sup> Öffentliche letztwillige Verfügungen und Erbverträge sind am Ort der Beurkundung im Original aufzubewahren; an Berechtigte dürfen, auch bei einem Wohnsitzwechsel, nur Kopien herausgegeben werden.
+
+<sup>3</sup> Verlangt der Testator einer öffentlich letztwilligen Verfügung schriftlich um Herausgabe der Urschrift zur Vernichtung, ist ihm diese auszuhändigen und die Vernichtung zu überwachen. Bei Ehe- und Erbverträgen ist dies nur mit Zustimmung aller Beteiligten möglich und wenn die für die Aufhebung notwendige Form eingehalten ist. Ist die Erbschaftsbehörde über die Identität einer zustimmenden Person im Unklaren, ist die Herausgabe zu verweigern. Im Beurkundungsregister ist die Herausgabe zur Vernichtung zu vermerken und der wesentliche Inhalt der Urkunde anzumerken.
+
+<sup>4</sup> Drittpersonen, Banken usw., welche letztwillige Verfügungen in Verwahrung haben, sind verpflichtet, diese nach dem Ableben des Erblassers unverzüglich der zuständigen Erbschaftsbehörde zu übergeben (Art. 556 ZGB).
+
+###### § 12 Eröffnung
+
+<sup>1</sup> Die amtliche Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Bekanntgabe von Ehe- und Vermögensverträgen erfolgen für die Erbschaftsbehörde durch den Erbschaftsschreiber oder einen Mitarbeitenden des Erbschaftsamtes.
+
+<sup>2</sup> Über die Eröffnung ist Protokoll zu führen.
+
+###### § 13 Mitteilung
+
+<sup>1</sup> Alle gesetzlichen und eingesetzten Erben sowie der Willensvollstrecker erhalten auf Kosten der Erbschaft beglaubigte Kopien der Verfügungen von Todes wegen und der Ehe- und Vermögensverträge, soweit diese sie angehen. Die Auftragserteilung an den Willensvollstrecker erfolgt gemäss Art. 517 Abs. 2 ZGB.
+
+<sup>2</sup> Vermächtnisnehmer erhalten schriftlich Mitteilung, soweit es sie angeht.
+
+<sup>3</sup> Letztwillige Verfügungen, Erbverträge sowie Ehe- und Vermögensverträge werden im Original dem amtlichen Inventar, dem Teilungsvertrag respektive dem Inventarfragebogen beigefügt.
+
+# 5 Vereinfachtes Verfahren mit Inventarfragebogen
+
+###### § 14 Anwendungsbereich des vereinfachten Verfahrens
+
+<sup>1</sup> Entfallen die Voraussetzungen für die Aufnahme eines amtlichen Inventars, kommt das vereinfachte Verfahren mit Inventarfragebogen zur Anwendung.
+
+<sup>2</sup> Besteht der Anlass zur Erhebung einer Erbschaftssteuer lediglich aufgrund von auszurichtenden Vermächtnissen und sind der Wert der Vermächtnisse sowie die Empfänger bekannt, so kommt das vereinfachte Verfahren zur Anwendung, ausser das amtliche Verfahren ist aus anderem Grund notwendig.
+
+###### § 15 Inventarfragebogen
+
+<sup>1</sup> Das Erbschaftsamt stellt der Person, die sich um den Nachlass kümmert, den Inventarfragebogen zu. Es gilt der durch das Volkswirtschaftsdepartement erstellte Inventarfragebogen. Dieser enthält die Angaben zu den betroffenen Personen und zum Vermögen.
+
+<sup>2</sup> Beim Tod eines Ehegatten und beim Tod eines eingetragenen Partners ist das gesamte eheliche oder partnerschaftlich relevante Vermögen, inklusive das Vermögen der unter elterlichen Sorge stehender minderjährigen Kinder, aufzuführen.
+
+<sup>3</sup> Der Inventarfragebogen enthält folgende Angaben:
+
+- a) die Personalien des Erblassers
+- b) die Personalien des Ehegatten und der unter elterlicher Sorge stehenden Kinder
+- c) das Datum der Eheschliessung
+- d) den Güterstand
+- e) das Datum des Todestages
+- f) die Angaben über das Vorhandensein von Verfügungen von Todes wegen und Ehe-/ Erbverträgen sowie die Personalien der Erben und der Vermächtnisnehmer, soweit diese bekannt sind
+- g) die Aktiven:
+  -  Grundeigentum
+  -  Wertschriften und sonstige Kapitalanlagen
+  -  Anteile am Vermögen von in- und ausländischen Personengesellschaften wie Kollektiv-, Kommandit- und einfachen Gesellschaften oder Gemeinderschaften
+  -  Anteile an Einzelfirmen
+  -  Barschaft, Banknoten, Gold und andere Edelmetalle, Guthaben
+  -  übrige Vermögensgegenstände (Fahrzeuge, Sammlungen, Schmuck, Kunstgegenstände)
+  -  Lebens-, Renten- und Unfallversicherungspolicen
+  -  Anteile an unverteilten Erbschaften (Erbengemeinschaften und anderen Vermögensmassen)
+  -  Vorempfänge und Schenkungen
+  -  Vermögen minderjähriger Kinder
+- h) die Passiven:
+  -  Grundpfandschulden
+  -  Geschäftsschulden
+  -  andere Schulden (auch Ansprüche Dritter, Nutzniessungsvermögen, Forderungen der Kinder und Grosskinder (Lidlohn)
+  -  Todesfallkosten
+
+<sup>4</sup> Der Inventarfragebogen ist wahrheitsgetreu auszufüllen und zusammen mit den Beilagen dem Erbschaftsamt in der Regel innerhalb zweier Monate seit der Aufforderung zur Einreichung zurückzusenden.
+
+<sup>5</sup> Das Volkswirtschaftsdepartement kann mittels Kreisschreiben bei den laufenden Rechnungen und den Todesfallkosten Pauschalen festlegen. Diese gelten auch bei der amtlichen Inventaraufnahme.
+
+<sup>6</sup> Der Inventarfragebogen unterbricht die Ausschlagungsfrist gemäss ZGB nicht.
+
+###### § 16 Erstellung, Prüfung und Genehmigung des Inventarfragebogens
+
+<sup>1</sup> Im vereinfachten Verfahren wird der Inventarfragebogen durch die Erben, den Willensvollstrecker oder den Bevollmächtigten der Erben erstellt, sofern er nicht bereits durch das Erbschaftsamt ausgefüllt worden ist.
+
+<sup>2</sup> Das Erbschaftsamt überprüft die Angaben auf dem Inventarfragebogen mit den ihm bekannten Daten. Ergibt sich aufgrund des eingereichten Inventarfragebogens die Notwendigkeit eines amtlichen Inventars, so leitet es das entsprechende Verfahren ein.
+
+<sup>3</sup> Das Erbschaftsamt reicht den Inventarfragebogen mit allen Beilagen dem Amt für Justiz und Gemeinden zur Genehmigung ein.
+
+# 6 Amtliches Inventar
+
+###### § 17 Aufnahme des amtlichen Inventars
+
+<sup>1</sup> Das amtliche Inventar ist in der Regel innerhalb zweier Monate seit dem Tode des Erblassers durch das Erbschaftsamt aufzunehmen.
+
+<sup>2</sup> Das Erbschaftsamt teilt den bis dahin bekannten Erben respektive deren gesetzlichen Vertretern mit, ob deren Anwesenheit bei der Aufnahme des amtlichen Inventars erforderlich ist. Erscheinen die Erben trotz rechtzeitiger Einladung nicht, so kann die Inventaraufnahme trotzdem erfolgen.
+
+<sup>3</sup> In dringenden Fällen kann die Inventaraufnahme durch mündliche Vereinbarung mit einzelnen Erben früher angesetzt werden.
+
+###### § 18 Umfang des Inventars
+
+<sup>1</sup> Das Inventar soll die Aktiven und Passiven des Nachlasses vollständig und abschliessend darstellen.
+
+<sup>2</sup> Beim Tod eines Ehegatten und beim Tod eines eingetragenen Partners ist das gesamte eheliche oder partnerschaftlich relevante Vermögen aufzunehmen. Bei Gütertrennung ist nur das Vermögen des Erblassers aufzunehmen.
+
+<sup>3</sup> Über das Grundeigentum sind beim zuständigen Grundbuchamt Auszüge aus dem Grundbuch anzufordern.
+
+<sup>4</sup> Können Aktiven und Passiven nicht oder nur unvollständig ermittelt werden, so soll die Erbschaftsbehörde von Amtes wegen alle notwendigen Erhebungen vornehmen.
+
+###### § 19 Schätzung
+
+<sup>1</sup> Die Vermögensgegenstände sind per Todestag zum Steuer- respektive Repartitionswert, gegebenenfalls zum Ertrags- oder Nutzwert im Inventar aufzunehmen. Abs. 3 bleibt vorbehalten.
+
+<sup>2</sup> Über die Wertansätze soll vor Abschluss des Inventars eine Verständigung mit den Erben gesucht werden. Wenn ein Erbe es verlangt oder wenn es das Erbschaftsamt als notwendig erachtet, sind zur Schätzung Sachverständige beizuziehen.
+
+<sup>3</sup> Die im Kanton Schaffhausen gelegenen Grundstücke sind, wenn der Nachlass einer Erbschaftssteuer unterliegt, durch das Amt für Grundstückschätzungen gemäss Verordnung über die Bewertung von Grundstücken auf den Todestag zu schätzen.
+
+###### § 20 Grundbuchanmeldung
+
+<sup>1</sup> Die Anmeldung für die Grundbucheintragung im Falle von Erbfolge und Erbteilung an im Kanton Schaffhausen gelegenem Grundeigentum erfolgt durch das Erbschaftsamt oder die Erben. Die Einzelheiten richten sich nach der Grundbuchverordnung des Bundes und des Kantons Schaffhausen.
+
+<sup>2</sup> Für die Eigentumsübertragung von nicht im Kanton Schaffhausen gelegenen Grundstücken haben die Erben selbst zu sorgen.
+
+###### § 21 Form des Inventars
+
+<sup>1</sup> Das Erbschaftsinventar gliedert sich in den Vorbericht und das eigentliche Inventar.
+
+<sup>2</sup> Im Vorbericht sind aufzuführen:
+
+- 1. Die Namen der Inventarbeamten und der Erben, welche der Inventaraufnahme beigewohnt haben
+- 2. der genaue Wortlaut oder eine inhaltliche Zusammenfassung von Ehe- und Vermögensverträgen und von letztwilligen Verfügungen und Erbverträgen, die beiden Letzteren mit dem Datum der amtlichen Eröffnung
+- 3. das Datum einer allfälligen Siegelung und Entsiegelung mit der Feststellung, ob das Siegel bei der Inventaraufnahme unversehrt war
+
+<sup>3</sup> Im Inventar sind aufzuführen:
+
+- 1. Aktiven:
+  -  Grundeigentum
+  -  Wertschriften und sonstige Kapitalanlagen
+  -  Anteile am Vermögen von in- und ausländischen Personengesellschaften wie Kollektiv-, Kommandit- und einfachen Gesellschaften oder Gemeinderschaften
+  -  Anteile an Einzelfirmen
+  -  Barschaft, Banknoten, Gold und andere Edelmetalle, Guthaben
+  -  übrige Vermögensgegenstände (Fahrzeuge, Sammlungen, Schmuck, Kunstgegenstände)
+  -  Lebens-, Renten- und Unfallversicherungspolicen
+  -  Anteile an unverteilten Erbschaften (Erbengemeinschaften und anderen Vermögensmassen)
+  -  Vorempfänge und Schenkungen (pro memoria)
+  -  Vermögen minderjähriger Kinder (pro memoria)
+- 2. Passiven:
+  -  Grundpfandschulden
+  -  Geschäftsschulden
+  -  andere Schulden (auch Ansprüche Dritter, Nutzniessungsvermögen, Forderungen der Kinder und Grosskinder [Lidlohn])
+  -  Todesfallkosten
+- 3. Vermögensausscheidung:
+  -  Festlegung der Güterrechtsansprüche der Ehegatten oder der eingetragenen Partner
+
+###### § 22 Ausfertigung des Inventars und Mitteilung an die Erben
+
+<sup>1</sup> Das Erbschaftsamt erstellt das Erbschaftsinventar aufgrund der Inventaraufnahme, der amtlichen Ermittlungen und der Schätzungsberichte.
+
+<sup>2</sup> Das Erbschaftsinventar ist allen Erben schriftlich zuzustellen. Vorbehalten bleibt § 24. Ehegatten ohne Erbenstellung ist der Entscheid über die güterrechtliche Auseinandersetzung zuzustellen.
+
+<sup>3</sup> Allfällige nachträgliche Einwendungen und Vorbehalte, die nicht beseitigt werden können, sind unter Bekanntgabe an alle Erben im Inventar anzumerken.
+
+<sup>4</sup> Falls die amtliche Mitwirkung bei der Teilung oder Zuweisung nicht verlangt ist, wird das von den Erben unterzeichnete OriginalInventar von der Erbschaftsbehörde zur Kenntnis genommen und vom Erbschaftsamt registriert und aufbewahrt. Ein solches Inventar ist auch dem Amt für Justiz und Gemeinden zu unterbreiten.
+
+###### § 23 Frist für die Ausschlagung der Erbschaft
+
+<sup>1</sup> Die Frist für die Ausschlagung richtet sich nach dem ZGB.
+
+###### § 24 Inventar und Teilungsvertrag ohne separate Zustellung des Inventars
+
+<sup>1</sup> Sofern sämtliche Erben bei der Inventaraufnahme die Annahme der Erbschaft erklären und die amtliche Mitwirkung bei der Teilung verlangt wird, kann die Zustellung des Inventars unterbleiben. Die Erben erhalten in diesem Fall unmittelbar einen Entwurf eines Teilungsvertrages gemäss § 27.
+
+# 7 Teilung
+
+###### § 25 Amtliche Mitwirkung bei der Teilung
+
+<sup>1</sup> Ist ein Willensvollstrecker eingesetzt, so obliegt diesem die Teilung. Im Übrigen richtet sich die Teilung nach den erbrechtlichen Bestimmungen des ZGB, den Anweisungen der Erben und den Verfügungen von Todes wegen.
+
+<sup>2</sup> Im Falle von Meinungsverschiedenheiten soll das Erbschaftsamt mit den Erben vermittelnd verhandeln, wenn nötig durch Einberufung von Erbenkonferenzen.
+
+###### § 26 Versteigerung
+
+<sup>1</sup> Das Begehren um Versteigerung einer Erbschaftssache ist allen Erben unter Vorlage der Steigerungsbedingungen und der Steigerungsmöglichkeiten bekanntzugeben.
+
+<sup>2</sup> Können sich die Erben nicht einigen, so setzt die Erbschaftsbehörde die Bedingungen fest und entscheidet, ob die Versteigerung unter den Erben oder öffentlich stattzufinden habe.
+
+<sup>3</sup> Die Versteigerung wird durch das Konkursamt am Ort der gelegenen Sache durchgeführt.
+
+<sup>4</sup> Sind im Kanton Schaffhausen gelegene Grundstücke Gegenstand der Versteigerung, so hat das Konkursamt nach Erfüllung der Steigerungsbedingungen dem Grundbuchamt/Notariat den Zuschlag zum Eintrag anzuzeigen. Die amtliche Versteigerung tritt anstelle der öffentlichen Beurkundung.
+
+<sup>5</sup> Vorbehalten bleiben spezialgesetzliche Bestimmungen.
+
+###### § 27 Teilungsvertrag, Darstellung
+
+<sup>1</sup> Der Erbteilungsvertrag setzt sich zusammen aus:
+
+- 1. Der Erbenbescheinigung, welche enthalten muss:
+  -  einen Hinweis auf die Zivilstandsdokumente
+  -  Angaben über Verfügungen von Todes wegen, soweit sie die Erbfolge betreffen, und deren Eröffnung, gegebenenfalls den Hinweis, dass keine Verfügungen von Todes wegen vorliegen
+  -  die genauen Personalien des Erblassers einschliesslich Wohnsitz und Zeitpunkt seines Todes
+  -  die genauen Personalien aller gesetzlichen und eingesetzten Erben
+  -  die Feststellung, dass die aufgeführten Personen die einzigen Erben des Erblassers sind, unter Vorbehalt der Erbschaftsklage bei gesetzlichen Erben beziehungsweise der Erbschaftsklage, Ungültigkeitsklage und Herabsetzungsklage bei eingesetzten Erben
+- 2. dem Vorbericht gemäss § 21, ergänzt mit:
+  -  der Erklärung, wer die Anmeldung zum Grundbucheintrag vornimmt
+  -  wichtigen Vereinbarungen der Erben
+- 3. dem Inventar, bestehend aus Aktiven und Passiven und der Ermittlung des Reinvermögens
+- 4. der Vermögensausscheidung, d.h. der güterrechtlichen Ausscheidung des ehelichen oder partnerschaftlichen Vermögens nach dem geltenden Güterstand
+- 5. der Teilung:
+  -  nach den Vereinbarungen der Erben
+  -  gemäss den testamentarischen oder erbvertraglichen Bestimmungen
+  -  im Sinne der erbrechtlichen Bestimmungen des ZGB
+- 6. der Veranlagung der Erbschaftssteuer
+- 7. der Zuweisung der einzelnen Erbschaftssachen
+
+<sup>2</sup> Liegt im Sinne von Art. 84 Abs. 1 EG ZGB kein amtliches Inventar vor, so enthält der Teilungsvertrag die Angaben, die der Behörde bekannt sind.
+
+###### § 28 Separate Erbenbescheinigungen
+
+<sup>1</sup> Auf Verlangen können den Erben nach Ablauf der Ausschlagungsfrist von drei Monaten separate Erbenbescheinigungen ausgestellt werden.
+
+<sup>2</sup> Dem Begehren um Ausstellung einer Bescheinigung vor Ablauf der Ausschlagungsfrist ist nur Folge zu geben, wenn Erklärungen über die Annahme der Erbschaft durch alle Erben vorliegen.
+
+<sup>3</sup> Für eingesetzte Erben gilt Art. 559 ZGB.
+
+###### § 29 Teilungsvertrag, Anerkennung
+
+<sup>1</sup> Der Teilungsvertrag wird verbindlich mit der Unterzeichnung durch die Erben.
+
+<sup>2</sup> Die Erbschaftsbehörde nimmt vom unterzeichneten Teilungsvertrag Kenntnis.
+
+<sup>3</sup> Sind bevormundete oder verbeiständete Erben am Nachlass beteiligt, ist die Zustimmung der Erwachsenenschutzbehörde im Sinne von Art. 416 Abs. 1 Ziff. 3 ZGB erforderlich.
+
+<sup>4</sup> Der Teilungsvertrag ist dem Amt für Justiz und Gemeinden zu unterbreiten.
+
+###### § 30 Einstellung des Teilungsverfahrens
+
+<sup>1</sup> Kommt ein Teilungsvertrag im Sinne von Art. 86 EG zum ZGB nicht zustande, beschliesst die Erbschaftsbehörde die Einstellung des Verfahrens. Den Erben und dem Amt für Justiz und Gemeinden ist davon Mitteilung zu machen.
+
+###### § 31 Registrierung
+
+<sup>1</sup> Die Original-Teilungsverträge werden durch das Erbschaftsamt registriert und aufbewahrt.
+
+<sup>2</sup> Die an der Erbschaft beteiligten Personen erhalten beglaubigte Kopien.
+
+<sup>3</sup> Auf der Kopie bescheinigt der Schreiber der Erbschaftsbehörde, dass die Kopie mit dem Original übereinstimmt.
+
+###### § 32 Mitteilung an die Steuerbehörde
+
+<sup>1</sup> Nach Prüfung des Teilungsvertrages durch das Amt für Justiz und Gemeinden stellt das Erbschaftsamt der Steuerverwaltung Kopien der Vermögenszuweisungen zu.
+
+# 8 Zuständige kantonale Behörden
+
+###### § 33 Aufsichtsbehörde
+
+<sup>1</sup> Die Aufsicht über die Inventuren und Teilungen liegt beim Volkswirtschaftsdepartement.
+
+###### § 34 Kontrolle im Erbschafts- und Erbschaftssteuerwesen
+
+<sup>1</sup> Das Amt für Justiz und Gemeinden berät die Erbschaftsämter.
+
+<sup>2</sup> Es überprüft:
+
+- a) die amtlichen Erbschaftsinventare
+- b) die Inventarfragebogen
+- c) die amtlich durchgeführten Erbteilungen
+
+<sup>3</sup> Es führt folgende Verzeichnisse:
+
+- a) das Verzeichnis der Todesmitteilungen (mit der Erledigung der Nachlassfälle)
+- b) das Verzeichnis der Staatsgebühren
+- c) das Verzeichnis der Erbschaftssteuern
+
+###### § 35 Abrechnung und Berichte
+
+<sup>1</sup> Das Amt für Justiz und Gemeinden erstattet der kantonalen Steuerverwaltung in Zusammenarbeit mit den Erbschaftsämtern jährlich einen Bericht über die fälligen Staatsgebühren und Erbschaftssteuern.
+
+# 9 Schlussbestimmungen
+
+###### § 36 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung ersetzt die Erbschaftsverordnung vom 6. September 1977.
+
+<sup>2</sup> Nachlässe von Todesfällen vor dem Inkrafttreten dieser Verordnung werden nach dem bisherigen Recht abgewickelt.
+
+###### § 37 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2016 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2016, S. 285
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.02.2016 | 01.05.2016 | Erlass | Erstfassung | Abl. 2016, S. 285 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.02.2016 | 01.05.2016 | Erstfassung | Abl. 2016, S. 285 |
+
+[^1]: Amtsblatt 2016, S. 285.
