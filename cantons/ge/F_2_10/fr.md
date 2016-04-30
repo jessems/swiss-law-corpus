@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/175514/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/175517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -70,17 +70,17 @@ Art. 6A (4) Fouille et perquisition
 instance s'y trouve caché (art. 70, al. 2, de la loi fédérale).(13)
 Art. 7 (4) Autorités compétentes
 1 L'office cantonal de la population et des migrations (24) est compétent pour :
-a) proposer à l’officier de police d’ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
+a) proposer au commissaire de police (25) d’ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 b) demander au Tribunal administratif de première instance (20) de prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une
 région déterminée;
-c) proposer à l'officier de police d'ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue d'un renvoi ou expulsion, en cas de non-collaboration à
-l'obtention des documents de voyage ou pour insoumission (art. 73, 75 à 79 de la loi fédérale);
+c) proposer au commissaire de police(25) d'ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue d'un renvoi ou expulsion, en cas de noncollaboration à l'obtention des documents de voyage ou pour insoumission (art. 73, 75 à 79 de la loi fédérale);
 d) demander au Tribunal administratif de première instance (20) de prolonger au-delà de 3 mois la détention en vue de renvoi ou d'expulsion (art. 76, al. 3, de la loi fédérale);
 e) demander au Tribunal administratif de première instance (20) de prolonger de 2 mois, puis à nouveau de 2 mois tous les 2 mois la détention pour insoumission (art. 78, al. 2,
 de la loi fédérale);
 f) ordonner la mise en liberté d'un étranger retenu ou détenu en phase préparatoire, en vue de renvoi ou d'expulsion, pour non-collaboration à l'obtention des documents de
-voyage ou pour insoumission.(13)
-2 L'officier de police est compétent pour :
+voyage ou pour insoumission;(13)
+g) désigner la personne de confiance prévue par les articles 64, alinéa 4, de la loi fédérale et 17, alinéa 3, de la loi sur l’asile. (26)
+2 Le commissaire de police (25) est compétent pour :
 a) ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 b) ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue de renvoi ou d'expulsion pour non-collaboration à l'obtention des documents de voyage ou
 pour insoumission (art. 73, 75, 76, 77 et 78 de la loi fédérale);
@@ -89,8 +89,8 @@ d) demander au Tribunal administratif de première instance d’ordonner la foui
 loi sur l’asile) ou la perquisition d’un appartement ou d’autres locaux (art. 70, al. 2, de la loi fédérale). (23)
 3 Le Tribunal administratif de première instance est compétent pour ordonner la fouille, à son domicile, d’un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de
 la loi sur l’asile) ou la perquisition d’un appartement ou d’autres locaux (art. 70, al. 2, de la loi fédérale).(23)
-4 Le Tribunal administratif de première instance (20) est compétent pour :
 
+4 Le Tribunal administratif de première instance (20) est compétent pour :
 a) examiner sur opposition la légalité et l'adéquation de l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale);
 b) prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée;
 c) statuer sur les demandes de levée d'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée déposées par l'étranger;
@@ -99,22 +99,22 @@ e) prolonger la détention en vue de renvoi ou d'expulsion au-delà de 3 mois et
 78, al. 2, de la loi fédérale);
 f) contrôler sur requête, a posteriori, la légalité de la rétention (art. 73, al. 5, de la loi fédérale);
 g) statuer sur les demandes de levée de détention que l'étranger peut déposer en tout temps. (13)
-Art. 7A (4) Procédure devant l’officier de police
-1 Dès son interpellation, l'étranger est conduit devant un officier de police qui lui donne connaissance de la proposition de mise en rétention, d'assignation territoriale ou de mise en
-détention émanant de l'office cantonal de la population et des migrations (24) et lui donne l'occasion de s'exprimer à ce sujet. (13)
+Art. 7A (4) Procédure devant le commissaire de police (25)
+1 Dès son interpellation, l'étranger est conduit devant un commissaire de police (25) qui lui donne connaissance de la proposition de mise en rétention, d'assignation territoriale ou de
+mise en détention émanant de l'office cantonal de la population et des migrations(24) et lui donne l'occasion de s'exprimer à ce sujet. (13)
 2 Si l'audition ne conduit pas à la remise en liberté, la décision motivée de mise en rétention, d'assignation territoriale ou de mise en détention est communiquée séance tenante à
 l'intéressé.(13)
 3 En cas de décision de mise en rétention ou d'assignation territoriale, un formulaire d'opposition est remis à l'étranger, dans une langue qu'il comprend, au moment de la notification.
-Sans préjudice des possibilités prévues à l'article 8, alinéa 1, l'opposition peut être formulée immédiatement auprès de l'officier de police, qui la transmet sans délai au Tribunal
-administratif de première instance(20).(13)
+Sans préjudice des possibilités prévues à l'article 8, alinéa 1, l'opposition peut être formulée immédiatement auprès du commissaire de police(25), qui la transmet sans délai au Tribunal
+administratif de première instance(20).
 4 Si l’étranger disposait d’un mandataire dans une procédure d’asile ou de police des étrangers, celui-ci doit être informé immédiatement et dire s’il entend assister la personne
-concernée devant l’officier de police. A défaut, ou si le mandataire ne peut être atteint, les pièces du dossier sont communiquées à l’avocat de permanence. (8)
+concernée devant le commissaire de police(25). A défaut, ou si le mandataire ne peut être atteint, les pièces du dossier sont communiquées à l’avocat de permanence. (8)
 5 Dans tous les cas, la décision de mise en rétention ou de mise en détention est communiquée par le moyen le plus rapide au mandataire qui doit pouvoir s'entretenir librement et
 sans délai avec son mandant.(13)
 6 Un téléphone est mis à disposition de l’étranger pour qu’il puisse prévenir une personne de son choix habitant en Suisse (art. 13d, al. 1, de la loi fédérale). (8)
 Art. 7B (23) Procédure devant le Tribunal administratif de première instance
-1 Le Tribunal administratif de première instance est saisi par l’officier de police d’une demande écrite et sommairement motivée en vue d’une fouille, à son domicile, d’un étranger ou de
-ses biens, ou d’une perquisition d’un appartement ou d’autres locaux.
+1 Le Tribunal administratif de première instance est saisi par le commissaire de police (25) d’une demande écrite et sommairement motivée en vue d’une fouille, à son domicile, d’un
+étranger ou de ses biens, ou d’une perquisition d’un appartement ou d’autres locaux.
 2 Il statue sans délai.
 Art. 8 (4) Saisine du Tribunal administratif de première instance (20)
 1 Les interdictions de quitter un territoire assigné ou de pénétrer dans une région déterminée peuvent faire l'objet d'une opposition auprès du Tribunal administratif de première
@@ -122,8 +122,8 @@ instance(20), dans un délai de 10 jours à compter de leur notification, pour c
 de la légalité de la mise en rétention sont déposées dans un délai de 10 jours dès la notification de la décision.(13)
 2 S’il entend demander la prolongation de l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée, l'office cantonal de la population et des migrations (24)
 doit saisir le Tribunal administratif de première instance(20) d’une requête écrite et motivée, au plus tard 96 heures avant l’expiration des 6 mois d’interdiction.
-3 Les ordres de mise ou de maintien en détention de l’officier de police sont transmis sans délai au Tribunal administratif de première instance (20) pour contrôle de la légalité et de
-l’adéquation de la détention.
+3 Les ordres de mise ou de maintien en détention du commissaire de police (25) sont transmis sans délai au Tribunal administratif de première instance (20) pour contrôle de la légalité
+et de l’adéquation de la détention.
 4 S’il entend demander la prolongation de la détention en vue de renvoi ou d’expulsion, pour insoumission ou pour non collaboration à l’obtention des documents de voyage, l’office
 cantonal de la population et des migrations doit saisir le Tribunal administratif de première instance d’une requête écrite et motivée, au plus tard 8 jours ouvrables avant l’expiration de la
 détention.(23)
@@ -134,12 +134,12 @@ Art. 9 (4) Procédure devant le Tribunal administratif de première instance (20
 a) dans les 96 heures au plus après sa saisine en cas d'interdiction de quitter un territoire assigné; (13)
 b) dans les 20 jours au plus après sa saisine en cas d'interdiction de pénétrer dans une région déterminée, après convocation de l'étranger. Cette convocation est traduite dans
 une langue qu'il comprend et assortie d'un bon de transport.
-Le Tribunal administratif de première instance (20) peut confirmer, réformer ou annuler la décision de l'officier de police. (8)
+Le Tribunal administratif de première instance (20) peut confirmer, réformer ou annuler la décision du commissaire de police (25).
 2 Il statue dans les 96 heures au plus qui suivent sa saisine sur les requêtes de prolongation de l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée
 par l'office cantonal de la population et des migrations (24), sur les demandes de levée d'interdiction déposées par l'étranger et sur les requêtes du contrôle, a posteriori, de la légalité de
 la rétention.(13)
-3 Il dispose de 96 heures au plus après la mise en détention pour examiner la légalité et l'adéquation de la détention. Il peut confirmer, réformer ou annuler la décision de l'officier de
-police; le cas échéant, il ordonne la mise en liberté de l'étranger.(13)
+3 Il dispose de 96 heures au plus après la mise en détention pour examiner la légalité et l'adéquation de la détention. Il peut confirmer, réformer ou annuler la décision du commissaire
+de police(25); le cas échéant, il ordonne la mise en liberté de l'étranger. (13)
 4 Il statue dans les 8 jours ouvrables qui suivent sa saisine sur les requêtes de prolongation de détention de l’office cantonal de la population et des migrations ou sur les demandes de
 levée de détention faites par l’étranger. Le cas échéant, il ordonne la mise en liberté de l’étranger.(23)
 5 Il statue au terme d’une procédure orale.
@@ -168,8 +168,8 @@ Lorsqu'un étranger est remis en liberté, l'office cantonal de la population et
 voulues pour régler ses conditions de séjour jusqu'à l'exécution de son renvoi ou de son expulsion.
 
 Chapitre IIA(11) Dispositions pénales
-Art. 12C(13)
 
+Art. 12C(13)
 Art. 12D(11) Compétences
 1 Le département (24) prononce les sanctions pénales prévues par l'article 120 de la loi fédérale et ses ordonnances d'exécution. (13)
 2 (13)
@@ -258,6 +258,7 @@ vigueur
 03.09.2012
 28.03.2014
 01.09.2014
+09.09.2014
 
 01.01.2009
 01.01.2011
@@ -270,6 +271,7 @@ vigueur
 03.09.2012
 24.05.2014
 01.09.2014
+01.05.2016
 
 Modifications :
 1. n.t. : 6/2
@@ -303,3 +305,4 @@ a. : 12C, 12D/2
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 23. n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4
 24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3 phr. 1, 2/1, 2/2, 3/1, 3/2, 5/3, 7/1 phr. 1, 7A/1, 8/2, 9/2, 12B, 12D/1, 12D/3)
+25. n.t. : Remplacement de « officier de police » par « commissaire de police » : 7/1a, 7/1c, 7/2 phr. 1, 7A (note), 7A/1, 7A/3, 7A/4, 7B/1, 8/3, 9/1, 9/3
