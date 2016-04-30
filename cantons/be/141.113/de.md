@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128846/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/128851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Stimmregister
-vom 10.12.1980 (Stand 01.01.2014)
+vom 10.12.1980 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 168 des Gesetzes vom 5. Juni 2012 über die politischen
@@ -150,7 +150,7 @@ Auslandschweizer, welche die Gemeinde als ihre Stimmgemeinde bezeichnet haben;
 2. als in Gemeindeangelegenheiten stimmberechtigt: alle seit drei Monaten
 in der Gemeinde wohnhaften Schweizerbürgerinnen und Schweizerbürger, die in kantonalen Angelegenheiten stimmberechtigt sind.
 2
-Auslandschweizerinnen und Auslandschweizer haben ihre Stimmberechtigung mindestens alle vier Jahre bei der stimmregisterführenden Stelle zu erneuern. Die stimmregisterführende Stelle prüft diesen Umstand vor jedem Abschluss des Stimmregisters (Art. 18).
+…*
 Art. 11a *
 
 …
@@ -172,6 +172,7 @@ nicht im Stimmregister eingetragen ist.
 
 Die Vorschriften über die politischen Rechte der Auslandschweizer bleiben
 vorbehalten.1)
+
 1)
 
 Entspricht dem bisherigen Absatz 3
@@ -602,8 +603,25 @@ BAG-Fundstelle
 13-71
 
 9
+Beschluss
+16.03.2016
 
 141.113
+Inkrafttreten
+01.05.2016
+
+Element
+Art. 11 Abs. 2
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
+16-026
+
+141.113
+
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -625,6 +643,7 @@ Art. 10
 Art. 10 Abs. 1
 Art. 11
 Art. 11 Abs. 1, 1.
+Art. 11 Abs. 2
 Art. 11a
 Art. 12 Abs. 3
 Art. 13
@@ -648,7 +667,6 @@ Art. 21 Abs. 1, c
 Art. 22 Abs. 1
 Art. 24 Abs. 1
 Titel T1
-Art. T1-1
 
 Beschluss
 10.12.1980
@@ -669,6 +687,7 @@ Beschluss
 12.03.2008
 23.10.2002
 24.10.2012
+16.03.2016
 23.10.2002
 24.10.2012
 23.10.2002
@@ -692,7 +711,6 @@ Beschluss
 23.10.2002
 23.10.2002
 30.06.2010
-30.06.2010
 
 Inkrafttreten
 01.01.1981
@@ -713,6 +731,7 @@ Inkrafttreten
 01.06.2008
 01.01.2003
 01.01.2013
+01.05.2016
 01.01.2003
 01.01.2013
 01.01.2003
@@ -736,7 +755,6 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.09.2010
-01.09.2010
 
 Änderung
 Erstfassung
@@ -759,6 +777,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -779,7 +798,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -801,6 +819,7 @@ BAG-Fundstelle
 08-40
 02-80
 12-97
+16-026
 02-80
 12-97
 02-80
@@ -824,8 +843,20 @@ BAG-Fundstelle
 02-80
 02-80
 10-60
-10-60
+
+11
+Element
+Art. T1-1
 
 141.113
+Beschluss
+30.06.2010
 
-10
+Inkrafttreten
+01.09.2010
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+10-60
