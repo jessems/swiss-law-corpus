@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160101-en-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,14 @@ provided for information purposes only and has no legal force.
 Ordinance
 for the Reduction of CO2 Emissions
 (CO2 Ordinance)
-of 30 November 2012 (Status as of 1 January 2016)
-
-Please note: this translation does not yet include the amendments of 1.5.2016
+of 30 November 2012 (Status as of 1 May 2016)
 
 The Swiss Federal Council,
 on the basis of the CO2 Act of 23 December 20111 (CO2 Act),
 ordains:
 
-Chapter 1:
-Section 1:
+Chapter 1
+Section 1
 
 General Provisions
 Greenhouse Gases
@@ -66,12 +64,6 @@ Nitrogen trifluoride (NF3).
 
 alent quantity of CO2 (CO2eq). The values are listed in Annex 1.
 
-Section 2:
-
-Definitions
-
-Art. 2
-In this Ordinance:
 AS 2012 7005
 1
 SR 641.71
@@ -80,8 +72,14 @@ SR 641.71
 
 641.711
 
+Section 2
+
 Taxation
 
+Definitions
+
+Art. 2
+In this Ordinance:
 a.
 
 Passenger cars means passenger cars in accordance with Article 11 paragraph 2 letter a of the Ordinance of 19 June 19952 on Technical Requirements for Road Vehicles (VTS), for which the status on the definite date of
@@ -114,7 +112,7 @@ f.
 Overall efficiency means the ratio of total output to the rated thermal input of
 a fossil-thermal power plant in accordance with the manufacturer's specifications.
 
-Section 3:
+Section 3
 
 Sectoral Interim Targets
 
@@ -136,8 +134,6 @@ for the industry sector: no more than 93 percent of 1990 emissions.
 2 If a sector-specific interim target listed in paragraph 1 is not achieved, then the
 
 Federal Department of the Environment, Transport, Energy and Communications
-(DETEC), after hearing the cantons and affected parties, shall request the Federal
-Council for additional measures.
 
 2
 3
@@ -154,7 +150,10 @@ trailers, and of systems, components and separate technical units intended for s
 
 CO2 Ordinance
 
-Section 4:
+(DETEC), after hearing the cantons and affected parties, shall request the Federal
+Council for additional measures.
+
+Section 4
 
 Counting Emission Reductions achieved Abroad4
 
@@ -189,7 +188,7 @@ Protocol).
 
 letter b are met.
 
-Section 5:9
+Section 59
 Attestations for Domestic Emission-reduction Projects and
 Programmes
 Art. 5
@@ -207,16 +206,6 @@ issued if:
 8
 9
 
-a.
-
-Annex 3 does not preclude them;
-
-b.
-
-the project or programme’s planned component activities:
-1. would not be economically feasible without revenues from the sale of
-the attestations,
-
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -231,13 +220,20 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 3
 
 641.711
-2.
-3.
 
 Taxation
 
-meet(s) at least the current state of the art, and
-provide(s) for measures that lead to an increase in emission reductions
+a.
+
+Annex 3 does not preclude them;
+
+b.
+
+the project or programme’s planned component activities:
+1. would not be economically feasible without revenues from the sale of
+the attestations,
+2. meet(s) at least the current state of the art, and
+3. provide(s) for measures that lead to an increase in emission reductions
 as measured against the reference scenario defined in Article 6 paragraph 2 letter d;
 
 c.
@@ -297,8 +293,11 @@ approved by the FOEN.
 2 A description of the project or programme is to be submitted to the validator. This
 
 must include information about:
-
 4
+
+641.711
+
+CO2 Ordinance
 
 a.
 
@@ -311,10 +310,6 @@ the technologies applied;
 c.
 
 the delimitation from other climate and energy policy instruments;
-
-641.711
-
-CO2 Ordinance
 
 d.
 
@@ -390,18 +385,17 @@ b.
 
 the issuance of attestations is for claimed emission reductions attributable to
 the implementation of measures described in letter a; and
+5
 
+641.711
 c.
+
+Taxation
 
 implementation of the planned component activities had started after the
 coming into force of the change in legal provisions.
 
-5
-
-641.711
 Art. 8a
-
-Taxation
 
 Extension of the crediting period
 
@@ -456,19 +450,15 @@ started during the crediting period.
 Confederation, cantons or communes for promoting renewable energies, energy
 efficiency or climate protection are only attested to the applicant if it proves that the
 responsible public bodies have not otherwise claimed the emission reductions.
-Emission reductions that are attributable to surcharges obtained in accordance with
-Article 15b of the Energy Act of 26 June 199810 are not attested.
-
-10
 
 6
-
-SR 730.0
 
 641.711
 
 CO2 Ordinance
 
+Emission reductions that are attributable to surcharges obtained in accordance with
+Article 15b of the Energy Act of 26 June 199810 are not attested.
 5 The added ecological value of emission reductions is compensated with the issu-
 
 ance of attestations. If the added ecological value has already been compensated, no
@@ -508,31 +498,27 @@ b.
 
 three years if the crediting period has already been extended.
 
-Section 5a:
+Section 5a
 Attestations for Companies with Reduction Obligations and Companies
 with Emissions Targets for the Progression of Energy Consumption11
 Art. 1212
 
 Attestations for companies with reduction obligations
 
-1 Companies with reduction obligations under Article 66 paragraph 1 to which
+1 Companies with reduction obligations under Article 66 paragraph 1 to which an
 
-an
 emission target under Article 67 applies are issued attestations for domestic emission
 reductions upon application if:
+a.
 
+10
 11
 12
-
-a.
 
 the company can credibly report that its emissions target will be reached
 without counting emission-reduction certificates;
 
-b.
-
-the company’s greenhouse gas emissions in the relevant year have been reduced by more than 5 percent as compared with the reduction course determined in accordance with Article 67; and
-
+SR 730.0
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -541,9 +527,14 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 7
 
 641.711
-c.
 
 Taxation
+
+b.
+
+the company’s greenhouse gas emissions in the relevant year have been reduced by more than 5 percent as compared with the reduction course determined in accordance with Article 67; and
+
+c.
 
 for emission-reduction measures, the company has received no nonrefundable payments from the Confederation, cantons or communes for
 promoting renewable energies, energy efficiency or climate protection or
@@ -563,8 +554,8 @@ paragraph 2 count as the company’s greenhouse gas emissions and apply towards
 meeting the company’s greenhouse gas emissions target.
 Art. 12a14
 
-Attestations for companies with a target agreement regarding
-the progression of energy consumption
+Attestations for companies with a target agreement regarding the
+progression of energy consumption
 
 1 Companies that have agreed with the Confederation upon targets for the progres-
 
@@ -603,8 +594,6 @@ promoting renewable energies, energy efficiency or climate protection or
 from surcharges obtained in accordance with Article 15b of the Energy Act
 of 26 June 199815 for geothermal power, biomass and waste from biomass;
 excepted from this are companies that had already registered for the receipt
-of such funds before the coming into force of the amendment of 8 October
-2014.
 
 SR 730.0
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -616,6 +605,8 @@ SR 730.0
 
 CO2 Ordinance
 
+of such funds before the coming into force of the amendment of 8 October
+2014.
 2 The validated target agreement with emissions target must be submitted to the
 
 FOEN no later than 31 May of the year in which attestations are being applied for.
@@ -627,7 +618,10 @@ Article 78 must be reported to the FOEN. If necessary, the FOEN orders a revalid
 between the reduction course minus 5 percent and the greenhouse gas emissions in
 the relevant year, for the last time in 2020.
 
-Section 5b: Administration of Attestations and Data Protection16
+Section 5b
+
+Administration of Attestations and Data Protection16
+
 Art. 1317
 
 Administration of attestations and data
@@ -679,14 +673,6 @@ b.
 
 validation reports in accordance with Article 6 paragraph 4;
 
-c.
-
-monitoring reports in accordance with Article 9 paragraph 1;
-
-d.
-
-verification reports in accordance with Article 9 paragraph 4.
-
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -698,9 +684,17 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 641.711
 
-Section 6:
-
 Taxation
+
+c.
+
+monitoring reports in accordance with Article 9 paragraph 1;
+
+d.
+
+verification reports in accordance with Article 9 paragraph 4.
+
+Section 6
 
 Coordination of Adaptation Measures
 
@@ -711,7 +705,7 @@ CO2 Act.
 2 It thereby takes account of the cantons’ measures.
 3 The cantons regularly inform the FOEN about their measures.
 
-Chapter 2:
+Chapter 2
 Technical Measures for Reducing CO2 Emissions from Buildings
 Art. 16
 1 The cantons regularly report to the FOEN on technical measures for reducing
@@ -731,9 +725,10 @@ the progression of CO2 emissions from buildings within the canton.
 
 form the basis of the report.
 
-Chapter 3:
+Chapter 3
 Technical measures for reducing CO2 Emissions from Passenger Cars
-Section 1: First-time Registration
+Section 1
+First-time Registration
 Art. 17
 1 Passenger cars registered for the first time in Switzerland are deemed registered for
 
@@ -744,10 +739,6 @@ than six months before a customs declaration in Switzerland.
 Customs Act of 18 March 200519 and in Liechtenstein is deemed registration in
 Switzerland. Registration in a customs enclave in accordance with Article 3 paragraph 2 of the Customs Act of 18 March 2005, with the exception of Liechtenstein,
 is deemed registration abroad.
-3 Passenger cars may be registered for the first time only if the importer or manufac-
-
-turer has met the obligations specified in Articles 29 or 30.
-
 19
 
 10
@@ -758,6 +749,9 @@ SR 631.0
 
 CO2 Ordinance
 
+3 Passenger cars may be registered for the first time only if the importer or manufac-
+
+turer has met the obligations specified in Articles 29 or 30.
 4 Should the deadline specified in paragraph 1 lead to the significant unequal treat-
 
 ment of importers of passenger cars that have already been registered abroad before
@@ -771,7 +765,7 @@ b.
 
 define a required minimum number of kilometres covered.
 
-Section 2:
+Section 2
 
 Importer and Manufacturer
 
@@ -815,7 +809,6 @@ Small-scale importers
 
 An importer that has registered fewer than 50 passenger cars for the first time in the
 year before the reference year, and is not provisionally treated as a large-scale importer in the reference year, is deemed a small-scale importer in the reference year.
-
 11
 
 641.711
@@ -852,7 +845,7 @@ d.
 
 the average unladen weight of passenger cars registered for the first time.
 
-Section 3:
+Section 3
 
 Bases for Assessments
 
@@ -1011,7 +1004,7 @@ brand, depending on the number of passenger cars registered for the first time, 
 must account for the passenger cars as a separate large-scale importer (Arts. 20 and
 21) or as a separate small-scale importer (Art. 22).
 
-Section 4:
+Section 4
 
 Procedure and Reporting
 
@@ -1172,9 +1165,9 @@ the effectiveness of the penalty.
 SFOE annually informs the public in appropriate form about the targets
 achieved, the penalties imposed and administrative expenses.
 
-Section 5:
-Use of the Revenue from the Penalty in accordance with Article 13 of
-the CO2 Act
+Section 5
+Use of the Revenue from the Penalty in accordance with Article 13
+of the CO2 Act
 Art. 38
 
 Use
@@ -1209,8 +1202,8 @@ interest minus implementation costs.
 
 collection year.
 
-Chapter 4:
-Section 1:
+Chapter 4
+Section 1
 
 Emissions Trading Scheme
 Participation
@@ -1354,7 +1347,7 @@ Ruling
 The FOEN rules regarding the participation of companies in the ETS and regarding
 fixed installations not taken into account in accordance with Article 43.
 
-Section 2:
+Section 2
 
 Emission allowances and emission reduction certificates
 
@@ -1502,8 +1495,7 @@ price corresponding to the result of the auction simultaneously carried out.
 
 Art. 47a48
 
-Participation in the auction and the binding nature of
-auction bids
+Participation in the auction and the binding nature of auction bids
 
 1 ETS companies that participate in the auction must submit the following infor-
 
@@ -1542,12 +1534,23 @@ for the remaining fixed installations and greenhouse gas emissions:
 2 For fixed installations that in the years 2013–2020 have only been intermittently
 
 taken into account in the ETS, the maximum quantity of emission-reduction certificates is reduced according to the applicable duration.50
+Art. 4951
+
+Recalculation of the quantity of emission-reduction certificates
+
+1 The
+
+maximum quantity of emission-reduction certificates is recalculated with
+effect from the beginning of the following year if:
 
 48
 49
 50
+51
 
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -1557,16 +1560,9 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 21
 
 641.711
-Art. 4951
 
 Taxation
 
-Recalculation of the quantity of emission-reduction certificates
-
-1 The
-
-maximum quantity of emission-reduction certificates is recalculated with
-effect from the beginning of the following year if:
 a.
 
 a physical change in at least one fixed installation leads to a significant increase or reduction in a sub-installation’s installed capacity;
@@ -1586,7 +1582,7 @@ accordance with Article 48 paragraph 1 letter a is reduced to a maximum of
 8 percent of five times the average allowances allocated annually in the years 2008–
 2012 minus the emission-reduction certificates taken into account in this period.
 
-Section 3:
+Section 3
 
 Data Collection and Monitoring
 
@@ -1616,7 +1612,6 @@ submission of the application to participate specified in Article 42 paragraph 2
 2bis.52
 3 The monitoring plan must specify how the company ensures that:
 
-51
 52
 
 22
@@ -1631,18 +1626,16 @@ b.
 the greenhouse gas emissions are as completely, consistently and accurately
 recorded as is technically and operationally possible and economically feasible;
 
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
+c.
+
+the measurement, calculation and documentation of greenhouse gas emissions are traceable and transparent.
+
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
 641.711
 
 CO2 Ordinance
-
-c.
-
-the measurement, calculation and documentation of greenhouse gas emissions are traceable and transparent.
 
 4 An ETS company amends the monitoring plan if it no longer meets the require-
 
@@ -1721,7 +1714,7 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 Taxation
 
-Section 4:
+Section 4
 Obligation to Surrender Emission Allowances and Emission Reduction
 Certificates
 Art. 55
@@ -1810,7 +1803,7 @@ default interest at the rate of 5 percent per year is charged.
 certificates by 31 January of the following year, then they will be offset against the
 emission allowances allocated to the company free of charge for that year.
 
-Section 5:
+Section 5
 
 Emissions Trading Registry56
 
@@ -1997,8 +1990,8 @@ database.
 
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-Amended by Annex 1 No 8 of the Financial Market Infrastructure Ordinance of 25 Nov.
-2015, in force since 1 Jan. 2016 (AS 2015 5413).
+Amended by Annex 1 No 8 of the Financial Market Infrastructure Ordinance of
+25 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5413).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
@@ -2157,7 +2150,7 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 Taxation
 
-Chapter 5:
+Chapter 5
 
 Commitment to reduce greenhouse gas emissions
 
@@ -2601,7 +2594,7 @@ g.
 
 the quantity of attestations that have been issued to each company in accordance with Article 12.
 
-Chapter 6:
+Chapter 6
 Compensation of CO2 Emissions from Fossil-Thermal Power Plants
 Art. 80
 
@@ -2748,7 +2741,7 @@ b.
 
 without delay about the receipt of applications for licences to build and operate power plants.
 
-Chapter 7:
+Chapter 7
 
 Compensation of CO2 Emissions from Motor Fuels
 
@@ -2940,8 +2933,8 @@ default interest at the rate of 5 percent per year is charged.
 
 following year.
 
-Chapter 8:
-Section 1:
+Chapter 8
+Section 1
 
 CO2 Levy
 General Provisions
@@ -3010,7 +3003,7 @@ Declaration of payment of the levy
 Any company or person that trades in thermal fuels in accordance with Article 93
 must declare the applicable rate of the levy on invoices submitted to buyers.
 
-Section 2:
+Section 2
 
 Refund of the CO2 Levy
 
@@ -3045,8 +3038,7 @@ companies with reduction commitments (Art. 31, para. 1 letter b CO2 Act).
 
 Art. 97
 
-Application for refund by companies exempt from
-the CO2 levy
+Application for refund by companies exempt from the CO2 levy
 
 1 An application for refund must be submitted to the Swiss Federal Customs Admin-
 
@@ -3054,6 +3046,7 @@ istration (FCA) in the prescribed form.
 2 It must include:
 
 a.
+
 40
 
 a complete compilation of the CO2 levy paid;
@@ -3159,10 +3152,10 @@ If a company or person violates the obligation to cooperate in accordance with
 Article 96 of this Ordinance, then the FCA may, in agreement with the FOEN, defer
 refund of the CO2 levy.
 
-Chapter 9: Use of the Revenues from the CO2 Levy
-Section 1:
-Global Financial Assistance for the Energy-Efficient Renovation of
-Buildings
+Chapter 9 Use of the Revenues from the CO2 Levy
+Section 1
+Global Financial Assistance for the Energy-Efficient
+Renovation of Buildings
 Art. 104
 
 Qualification for a financial contribution
@@ -3383,9 +3376,9 @@ SR 616.1
 
 CO2 Ordinance
 
-Section 2:
-Promotion of Technologies for the Reduction of Greenhouse Gas
-Emissions
+Section 2
+Promotion of Technologies for the Reduction of Greenhouse
+Gas Emissions
 Art. 114
 
 Guarantee
@@ -3538,7 +3531,7 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 CO2 Ordinance
 
-Section 3:
+Section 3
 
 Distribution to the Public
 
@@ -3644,7 +3637,7 @@ For the expenses for implementation of this Ordinance as well as the Ordinance o
 12 November 1997109 on the Incentive Tax on Volatile Organic Compounds, insurers shall be compensated a total of 30 cents per insured person who, as of 1 January
 of the collection year, meets the requirements of Article 120 paragraph 3.
 
-Section 4:
+Section 4
 
 Distribution to the Private Sector
 
@@ -3716,7 +3709,7 @@ tion with the Federal Social Insurance Office.
 
 ployers with which the compensation offices concerned are required to settle.
 
-Chapter 10: Basic and Advanced Training and Information
+Chapter 10 Basic and Advanced Training and Information
 Art. 128
 
 Promotion of basic and advanced training
@@ -3763,7 +3756,7 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 Taxation
 
-Chapter 11: Implementation
+Chapter 11 Implementation
 Art. 130
 
 Implementation authorities
@@ -3908,8 +3901,9 @@ e.
 
 Annex 11: corresponding to increases in the rate of the levy (Art. 94, para. 1).
 
-Chapter 12: Final provisions
-Section 1: Repeal and changes to current legislation
+Chapter 12 Final provisions
+Section 1
+Repeal and changes to current legislation
 Art. 136
 
 Repeal of current legislation
@@ -3943,7 +3937,7 @@ Changes to current legislation
 
 …126
 
-Section 2:
+Section 2
 
 Transitional provisions
 
@@ -3971,8 +3965,8 @@ Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 2010/2/EU COMMISSION DECISION of 24 December 2009 determining, pursuant to
 Directive 2003/87/EC of the European Parliament and of the Council, a list of sectors and
 subsectors which are deemed to be exposed to a significant risk of carbon leakage,
-ABl. L 1 of 5.1.2010, p. 10; last amended by Decision 2014/9/EU,
-ABl. L 9 of 14.1.2014, p. 9.
+ABl. L 1 of 5.1.2010, p. 10; last amended by Decision 2014/9/EU, ABl. L 9 of 14.1.2014,
+p. 9.
 [AS 2005 3581, 2007 2915 Art. 33, 2012 1195]
 [AS 2007 2915, 2009 5945, 2010 953 2167, 2011 17 Art. 6 1945 3331 Annex 3 no. 15,
 2012 355 Art. 29]
@@ -4004,8 +3998,8 @@ reductions.
 its converted into attestations in accordance with paragraph 1 letter b.
 Art. 139
 
-Carry-over of unused emission-reduction certificates
-from the 2008–2012 period127
+Carry-over of unused emission-reduction certificates from
+the 2008-2012 period127
 
 1 ETS companies, companies with reduction obligations and power plant operators
 
@@ -4157,7 +4151,7 @@ its participation in the ETS from 2013.
 application for a determination of its reduction commitment is rejected, then it must
 fully repay the refunded amounts with interest.
 
-Section 2a:133
+Section 2a133
 Transitional Provisions to the Amendment of 8 October 2014
 Art. 146a
 
@@ -4167,8 +4161,8 @@ The FOEN must transfer attestations for domestic emission reductions that have
 been issued within the FOEN-administered database to the Emissions Trading Registry no later than 30 June 2015.
 Art. 146b
 
-Emission-reduction certificates that can no longer be
-entered into the Emissions Trading Registry
+Emission-reduction certificates that can no longer be entered into the
+Emissions Trading Registry
 
 1 Emission-reduction certificates under Article 60 paragraph 3 that are entered into
 
@@ -4201,7 +4195,7 @@ Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 641.711
 
-Section 3:
+Section 3
 
 Taxation
 
@@ -4442,8 +4436,8 @@ the replacement of fossil heating boilers with fossil heating boilers.
 
 137
 
-Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
-2014 (AS 2014 3293).
+Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
+1 Dec. 2014 (AS 2014 3293).
 138 SR 641.61
 
 59
@@ -4565,11 +4559,13 @@ In 2011 , 1465 kg
 In 2012 , 1493 kg
 In 2013, 1492 kg
 In 2014 , 1507 kg
+In 2015, 1532 kg
 
 141
 
-Revised by No I of the DETEC Ordinance of 9 May 2014 (AS 2014 1103) and
-5 March 2015, in force since 1 May 2015 (AS 2015 1043).
+Revised in accordance with No I of the DETEC Ordinance of 9 May 2014
+(AS 2014 1103), 5 March 2015 (AS 2015 1043) and 7 April 2016, in force since
+1 May 2016 (AS 2016 1161).
 142 SR 741.41
 
 61
@@ -4636,9 +4632,9 @@ day;
 
 143
 
-Revised in accordance with No II of the Ordinance of 8 Oct. 2014 (AS 2014 3293), and
-Annex 6 No 2 of the Waste Management Ordinance of 4 Dec. 2015, in force since 1 Jan.
-2016 (AS 2015 5699).
+Revised in accordance with No II of the Ordinance of 8 Oct. 2014 (AS 2014 3293) and
+Annex 6 No 2 of the Waste Management Ordinance of 4 Dec. 2015, in force since
+1 Jan. 2016 (AS 2015 5699).
 144 SR 814.600
 
 62
@@ -4741,8 +4737,8 @@ wires and cables;
 
 64
 
-Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
-2014 (AS 2014 3293).
+Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
+1 Dec. 2014 (AS 2014 3293).
 
 CO2 Ordinance
 
@@ -4796,8 +4792,8 @@ its needed heat from fossil fuels draws the heat for the first time from a fossi
 
 66
 
-Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
-2014 (AS 2014 3293).
+Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
+1 Dec. 2014 (AS 2014 3293).
 
 641.711
 
@@ -4820,9 +4816,8 @@ Product
 
 Product benchmark
 (number of emission
-allowances
-per tonne of manufactured
-products)
+allowances per tonne of
+manufactured products)
 
 Coke
 Iron ore sinter
@@ -4854,6 +4849,7 @@ Coated fine paper
 Tissue paper
 Test liner and fluting
 Uncoated paperboard
+Coated paperboard
 
 0.286
 0.171
@@ -4885,11 +4881,12 @@ Uncoated paperboard
 0.334
 0.248
 0.237
+0.273
 
 147
 
-Revised in accordance with No II of the Ordinance of 8 Oct 2014, in force since 1 Dec.
-2014 (AS 2014 3293).
+Revised in accordance with No II of the Ordinance of 8 Oct 2014, in force since
+1 Dec. 2014 (AS 2014 3293).
 
 67
 
@@ -4901,11 +4898,9 @@ Product
 
 Product benchmark
 (number of emission
-allowances
-per tonne of manufactured
-products)
+allowances per tonne of
+manufactured products)
 
-Coated paperboard
 Nitric acid
 Adipic acid
 Vinyl chloride monomer (VCM)
@@ -4928,7 +4923,6 @@ Hydrogen
 Synthetic gas
 Ethylene oxide and ethylene glycol
 
-0.273
 0.302
 2,79
 0.204
@@ -4955,10 +4949,12 @@ Ethylene oxide and ethylene glycol
 
 If no product benchmark applies, then the quantity of emission allowances to
 be allocated free of charge annually is calculated based on the heat benchmark as follows:
+62.3 emission allowances per TJ of measurable heat.
 
 1.3
 
 If neither a product benchmark nor a heat benchmark applies, then the quantity of emission allowances to be allocated free of charge annually is calculated on the basis on the following thermal-fuel benchmark:
+56.1 emission allowances per TJ heating value of the used thermal fuels.
 
 1.4
 
@@ -4975,10 +4971,6 @@ electricity.
 
 No emission allowances are allocated free of charge for heat resulting from
 the manufacture of nitric acid.
-
-62.3 emission allowances per TJ of measurable heat.
-
-56.1 emission allowances per TJ heating value of the used thermal fuels.
 
 68
 
@@ -5011,8 +5003,7 @@ Activity rate (referring to the relevant benchmark)
 
 AFi
 
-Adaptation factor in year i in accordance with Annex 9
-no. 3
+Adaptation factor in year i in accordance with Annex 9 no. 3
 
 SKFi
 
@@ -5047,21 +5038,24 @@ Adaptation factors
 For sectors and subsectors that are not listed in the Annex to Decision
 2010/2/EU148, the quantities calculated in accordance with numbers 2 and 4
 are multiplied by the following of adaptation factors:
+3.1.1
+for the year 2013: 0.8
+3.1.2
+for the year 2014: 0.7286
+3.1.3
+for the year 2015: 0.6571
 
 148
 
 2010/2/EU COMMISSION DECISION of 24 December 2009 determining, pursuant to
 Directive 2003/87/EC of the European Parliament and of the Council, a list of sectors and
 subsectors which are deemed to be exposed to a significant risk of carbon leakage,
-ABl. L 1 of 5.1.2010, p. 10; last amended by Decision 2014/9/EU,
-ABl. L 9 of 14.1.2014, p. 9.
+ABl. L 1 of 5.1.2010, p. 10; last amended by Decision 2014/9/EU, ABl. L 9 of 14.1.2014,
+p. 9.
 
 69
 
 641.711
-3.1.1
-3.1.2
-3.1.3
 3.1.4
 3.1.5
 3.1.6
@@ -5070,9 +5064,6 @@ ABl. L 9 of 14.1.2014, p. 9.
 
 Taxation
 
-for the year 2013: 0.8
-for the year 2014: 0.7286
-for the year 2015: 0.6571
 for the year 2016: 0.5857
 for the year 2017: 0.5143
 for the year 2018: 0.4429
@@ -5085,8 +5076,8 @@ If an ETS company delivers heat to a third party, then the customer’s adaptati
 
 4
 
-Special adaptation factors for thermal fuels and
-electricity operated production processes
+Special adaptation factors for thermal fuels and electricity
+operated production processes
 
 4.1
 
@@ -5108,16 +5099,16 @@ Allocation in year i
 
 Edirect
 
-Direct emissions from within the corresponding subinstallation with product benchmark in the selected reference period. These include emissions from heat consumed
-within the sub-installation that was obtained directly from
-other ETS companies.
+Direct emissions from within the corresponding subinstallation with product benchmark in the selected reference
+period. These include emissions from heat consumed within
+the sub-installation that was obtained directly from other
+ETS companies.
 
 Eindirect
 
 Indirect emissions from heat consumed within the corresponding sub-installation with product benchmark that was
 obtained from a third party outside the ETS, as well as the
-electricity consumed within the sub-installation in the
-selected reference period.
+electricity consumed within the sub-installation in the selected reference period.
 
 BM
 
@@ -5129,8 +5120,7 @@ Activity rate (referring to the relevant benchmark)
 
 AFi
 
-Adaptation factor in year i in accordance with Annex 9,
-no. 3
+Adaptation factor in year i in accordance with Annex 9, no. 3
 
 SKFi
 
@@ -5139,14 +5129,14 @@ Cross-sectoral correction factor in year i
 Production processes that are covered by the following product benchmarks
 can be operated either with thermal fuels or electricity:
 4.2.1 Refinery products
+4.2.2 Carbon steel obtained using the electric arc process
+4.2.3 High-alloy steel obtained using the electric arc process
+4.2.4 Cast iron
 
 CO2 Ordinance
 
 641.711
 
-4.2.2 Carbon steel obtained using the electric arc process
-4.2.3 High-alloy steel obtained using the electric arc process
-4.2.4 Cast iron
 4.2.5 Mineral wool
 4.2.6 Gypsum paperboard
 4.2.7 Industrial soot (“Carbon Black”)
@@ -5171,44 +5161,46 @@ Motor fuels for which CO2 emissions must be compensated
 Customs tariff
 number149
 
-2710. 1211
-
-ex 2710. 1211
+2710.1211
+ex 2710.1211
+2710.1911
+2710.1912
+2711.1110
+2711.2110
+ex 2711
 
 Description
 
-Petroleum spirit and 3.14
+Emissions factor
+Emissions factor
+t CO2 per 1000 kg t CO2 per TJ
+
+Emissions factor
+t CO2 per m3
+
+Petroleum spirit and
 fractions thereof,
 without aviation fuel
 Aviation fuel
-3.17
 
-2710. 1911
+3.14
 
 Petroleum oil, incl.
 aviation petrol
 
 3.15
 
-2710. 1912
-
 Diesel oil
 
 3.15
 
-2711. 1110
+Liquefied natural gas
+Natural gas in gaseous state
 
-Liquefied natural gas 2.56
+2.56
+2.56
 
-2711. 2110
-
-Natural gas in gaseous 2.56
-state
-
-ex 2711
-
-LPG (butane,
-propane)
+LPG (butane, propane) 3.01
 
 *
 **
@@ -5224,72 +5216,75 @@ SR 632.10 Annex
 
 72
 
-Emissions factor
-Emissions factor
-t CO2 per 1000 kg t CO2 per TJ
-
-3.01
-
-Emissions factor
-t CO2 per m3
+3.17
 
 73.90
 
 2.34
 
+at a calorific value
+(Hu) of 42.5 MJ/kg
+
+with a density*
+of 744 kg/m3
+
 72.50
 
 2. 27
+
+at a calorific value
+(Hu) of 43.7 MJ/kg
+
+with a density*
+of 715 kg/m3
 
 73.20
 
 2.52
 
+at a calorific value
+(Hu) of 43.0 MJ/kg
+
+with a density*
+of 800 kg/m3
+
 73.60
 
 2.63
+
+at a calorific value
+(Hu) from 42.8 MJ/kg
+
+with a density*
+of 835 kg/m3
 
 55.0
 
 1.15
 
+at a calorific value
+(Hu) of 46.5 MJ/kg
+
+with a density**
+of 451 kg/m3
+
 55.0
 
 0.002
+
+at a calorific value
+(Hu) from 46.5 MJ/kg
+
+with a density***
+of 0.793 kg/m3
 
 65.50
 
 1.63
 
 at a calorific value
-(Hu) of 42.5 MJ/kg
-
-at a calorific value
-(Hu) of 43.7 MJ/kg
-at a calorific value
-(Hu) of 43.0 MJ/kg
-at a calorific value
-(Hu) from 42.8 MJ/kg
-at a calorific value
-(Hu) of 46.5 MJ/kg
-at a calorific value
-(Hu) from 46.5 MJ/kg
-at a calorific value
 (Hu) of 46.0 MJ/kg
 
-with a density*
-of 744 kg/m3
-
-with a density*
-of 715 kg/m3
-with a density*
-of 800 kg/m3
-with a density*
-of 835 kg/m3
-with a density**
-of 451 kg/m3
-with a density***
-of 0.793 kg/m3
 with a density*
 of 540 kg/m3
 
@@ -5301,40 +5296,29 @@ Annex 11150
 (Art. 94 para. 2)
 
 Tariff of the CO2 levy for thermal fuels: 60 francs per tonne CO2
-Customs tariff
+Customs tariff Description
 number151
 
-Description
+levy
+Fr.
+per 1000 kg
 
 2701.
 
 Coal; briquettes, ovoids and similar solid fuels manufactured
 from coal:
 – black coal, whether pulverized or not, but not agglomerated:
-– – anthracite
-– – bituminous coal
-– – other coal
-– briquettes, ovoids and similar solid fuels manufactured from
+1100 – – anthracite
+1200 – – bituminous coal
+1900 – – other coal
+2000 – briquettes, ovoids and similar solid fuels manufactured from
 coal
-Lignite, whether agglomerated or not, excluding jet:
-– lignite, whether agglomerated or not, but not agglomerated
-– agglomerated lignite
-Coke and semi-coke of coal, of lignite or of peat, whether or
-not agglomerated; retort carbon
-
-levy
-Fr.
-per 1000 kg
-
-1100
-1200
-1900
-2000
 2702.
-
-1000
-2000
-2704. 0000
+Lignite, whether agglomerated or not, excluding jet:
+1000 – lignite, whether agglomerated or not, but not agglomerated
+2000 – agglomerated lignite
+2704. 0000 Coke and semi-coke of coal, of lignite or of peat, whether or not
+agglomerated; retort carbon
 
 198.20
 198.20
@@ -5348,31 +5332,23 @@ at 15 °C
 
 2710.
 
-1291
-1292
-1299
-1991
-1992
-
 Petroleum oils or oils obtained from bituminous minerals, other
 than crude; preparations not elsewhere specified or included,
-containing by weight 70% or more of oils or of oils obtained
-from bituminous minerals, these oils being the basic constituents of the preparations; waste oils:
-– petroleum oils or oils obtained from bituminous minerals
-(other than crude) and preparations not elsewhere specified
-or included, containing by weight 70% or more of petroleum
-oils or of oils obtained from bituminous minerals, these oils
-being the basic constituents of the preparations, other than
-those containing biodiesel and other waste oils:
+containing by weight 70% or more of oils or of oils obtained from
+bituminous minerals, these oils being the basic constituents of the
+preparations; waste oils:
+– petroleum oils or oils obtained from bituminous minerals (other than crude) and preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils
+being the basic constituents of the preparations, other than those
+containing biodiesel and other waste oils:
 – – light oils and preparations:
 – – – for use as fuel:
-– – – – petroleum spirit and fractions thereof
-– – – – white spirit
-– – – – other
+1291 – – – – petroleum spirit and fractions thereof
+1292 – – – – white spirit
+1299 – – – – other
 – – other:
 – – – for use as fuel:
-– – – – petroleum oil
-– – – – heating oils:
+1991 – – – – petroleum oil
+1992 – – – – heating oils:
 – – – – – extra light
 
 194.90
@@ -5382,10 +5358,8 @@ those containing biodiesel and other waste oils:
 222.60
 per 1000 kg
 
-1999
-
 – – – – – medium, having a sulphur content
-– – – – other distillates and products:
+1999 – – – – other distillates and products:
 
 266.30
 
@@ -5399,12 +5373,10 @@ Amended by No II of the DETEC Ordinance of 24 Sept. 2015, in force since 1 Jan. 
 
 641.711
 
-Customs tariff
-number
-
 Taxation
 
-Description
+Customs tariff Description
+number
 
 levy
 Fr.
@@ -5422,33 +5394,26 @@ per 1000 kg
 per 1000 l
 at 15 °C
 
-2090
-2711.
-1190
-1290
-1390
-1490
-1990
-
 – petroleum oils or oils obtained from bituminous minerals
-(other than crude) and preparations not elsewhere specified
-or included, containing by weight 70% or more of petroleum
-oils or of oils obtained from bituminous minerals, these oils
-being the basic constituents of the preparations, containing
-biodiesel, other than waste oils:
-– – for other uses (only fossil portion)
+(other than crude) and preparations not elsewhere specified or
+included, containing by weight 70% or more of petroleum oils
+or of oils obtained from bituminous minerals, these oils the
+basic constituents of the preparations, containing biodiesel,
+other than waste oils:
+2090 – – for other uses (only fossil portion)
+2711.
 Petroleum gases and other gaseous hydrocarbons:
 – liquefied:
 – – natural gas:
-– – – other
+1190 – – – other
 – – propane:
-– – – other
+1290 – – – other
 – – butane:
-– – – other
+1390 – – – other
 – – ethylene, propylene, butylene and butadiene:
-– – – other
+1490 – – – other
 – – other:
-– – – other
+1990 – – – other
 
 220.10
 
@@ -5459,22 +5424,16 @@ Petroleum gases and other gaseous hydrocarbons:
 163.80
 per 1000 kg
 
-2190
-2990
-2713.
-1100
-1200
-
 – in gaseous state:
 – – natural gas:
-– – – other
+2190 – – – other
 – – other:
-– – – other
-Petroleum coke, petroleum bitumen and other residues of
-petroleum oils or of oils obtained from bituminous minerals:
+2990 – – – other
+2713.
+Petroleum coke, petroleum bitumen and other residues of petroleum oils or of oils obtained from bituminous minerals:
 – petroleum coke:
-– – not calcined
-– – calcined
+1100 – – not calcined
+1200 – – calcined
 
 216.7
 243.60
@@ -5485,15 +5444,15 @@ per 1000 l
 at 15 °C
 
 3826.
-0090
+
 …
 
 74
 
-Biodiesel and mixtures thereof, not containing or containing
-less than 70 % by weight of petroleum oils or oils obtained
-from bituminous minerals:
-– other (only fossil portion)
+Biodiesel and mixtures thereof, not containing or containing less
+than 70 % by weight of petroleum oils or oils obtained from
+bituminous minerals:
+0090 – other (only fossil portion)
 thermal fuels from other fossil source materials
 
 220.10

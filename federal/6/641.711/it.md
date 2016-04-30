@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160101-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° gennaio 2016)
+del 30 novembre 2012 (Stato 1° maggio 2016)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -4524,11 +4524,12 @@ Il peso a vuoto medio era nel:
 2012 di 1493 kg
 2013 di 1492 kg
 2014 di 1507 kg
+2015 di 1532 kg
 
 140
 
-Aggiornato dai n. I delle O del DATEC del 9 mag. 2014 (RU 2014 1103) e del 25 mar.
-2015, in vigore dal 1° mag. 2015 (RU 2015 1043).
+Aggiornato dai n. I delle O del DATEC del 9 mag. 2014 (RU 2014 1103), del 25 mar.
+2015 (RU 2015 1043) e del 7 apr. 2016, in vigore dal 1° mag. 2016 (RU 2016 1161).
 141 RS 741.41
 
 62
