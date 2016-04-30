@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Ordinanza del 17 ottobre 2001 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160201-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti
 812.212.21
 
 (OM)
-del 17 ottobre 2001 (Stato 1° febbraio 2016)
+del 17 ottobre 2001 (Stato 1° maggio 2016)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
@@ -82,13 +82,11 @@ in relazione con l’entrata in vigore della legge sui prodotti chimici, con eff
 
 Sostanze terapeutiche
 
-1bis Essa si applica anche agli espianti standardizzati di cui all’articolo 3 lettera d
+1bis Essa si applica per analogia anche agli espianti standardizzati di cui all’articolo 2
+capoverso 1 lettera c dell’ordinanza del 16 marzo 20077 sui trapianti.8
+1ter L’articolo 19 non si applica agli espianti standardizzati di cui all’articolo 2
 
-della legge dell’8 ottobre 20047 sui trapianti.8
-1ter L’articolo 19 non si applica agli espianti standardizzati di cui all’articolo 3 let-
-
-tera d della legge dell’8 ottobre 2004 sui trapianti, fabbricati con organi, tessuti o
-cellule animali.9
+capoverso 1 lettera c numero 2 dell’ordinanza del 16 marzo 2007 sui trapianti.9
 2 Le definizioni sono riprese dall’articolo 2 dell’ordinanza del 17 ottobre 200110
 
 sulle autorizzazioni nel settore dei medicamenti.
@@ -118,9 +116,7 @@ Domanda di omologazione
 
 agenti terapeutici (Istituto) assieme ai dati e ai documenti necessari conformemente
 all’articolo 11 LATer.
-1bis La
-
-domanda di omologazione per un medicamento il cui sviluppo si basa
+1bis La domanda di omologazione per un medicamento il cui sviluppo si basa
 sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate
 deve inoltre contenere il numero di registro di cui all’articolo 4 capoverso 3 o 8
 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 201511.12
@@ -128,21 +124,24 @@ capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 201511.12
 3 Può concedere un termine di 120 giorni al massimo per la correzione di domande
 
 incomplete o lacunose.
-
 7
 8
+
 9
+
 10
 11
 12
 
 2
 
-RS 810.21
-Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RU 2007 1961).
-Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RU 2007 1961).
+RS 810.211
+Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti (RU 2007 1961). Nuovo
+testo giusta il n. I 4 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione
+sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti (RU 2007 1961). Nuovo
+testo giusta il n. I 4 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione
+sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
 RS 812.212.1
 RS 451.61
 Introdotto dal n. 1 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
