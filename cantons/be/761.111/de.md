@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/106667/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/106672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 761.111
 
 Strassenverkehrsverordnung (StrVV)
-vom 20.10.2004 (Stand 01.01.2012)
+vom 20.10.2004 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, Artikel 10 Absatz 3, Artikel 11 Absatz 5 und Artikel 19 des Kantonalen Strassenverkehrsgesetzes vom 27. März 2006
@@ -762,6 +762,14 @@ Art. 38b * Bekanntgabe von Daten an Betreibungs- und Konkursämter
 1
 Die Betreibungs- und Konkursämter des Kantons Bern erhalten zur Feststellung von verwertbaren Vermögenswerten von Schuldnerinnen und Schuldnern
 in Betreibungs- und Konkursverfahren im elektronischen Abrufverfahren Lesezugriff auf die Fahrzeugdaten der Strassenverkehrsbehörde.
+Art. 38c * Bekanntgabe von Daten an die Steuerverwaltung
+1
+Zur Durchführung der steuerrechtlichen Veranlagungsverfahren erhält die
+Steuerverwaltung des Kantons Bern Lesezugriff im elektronischen Abrufverfahren auf die Fahrzeugdaten der Strassenverkehrsbehörde.
+2
+
+Zugriff erhalten nur diejenigen Geschäftsbereiche, die zu ihrer Aufgabenerfüllung Kenntnis über die Fahrzeughaltereigenschaft benötigen. Die Zugriffe sind
+zu protokollieren. Die Protokolle werden nach sechs Monaten gelöscht.
 Art. 39
 Bekanntgabe von Daten zu Prüfungszwecken
 1
@@ -791,6 +799,13 @@ zu beurteilen sind:
 a
 b
 c
+
+Einvernehmlichkeit mit den politischen Zielsetzungen und Vorgaben,
+Einvernehmlichkeit mit den Aufgaben und Zielsetzungen der zuständigen
+Behörde,
+Auswirkungen auf das Ansehen der zuständigen Behörde und der öffentlichen Verwaltung in der Bevölkerung,
+
+761.111
 d
 e
 f
@@ -798,20 +813,14 @@ g
 h
 i
 
-Einvernehmlichkeit mit den politischen Zielsetzungen und Vorgaben,
-Einvernehmlichkeit mit den Aufgaben und Zielsetzungen der zuständigen
-Behörde,
-Auswirkungen auf das Ansehen der zuständigen Behörde und der öffentlichen Verwaltung in der Bevölkerung,
+18
+
 Einflussnahme auf Entscheidungsträger,
 Schaffung von Abhängigkeitsverhältnissen,
 Gefahr von Bestechlichkeits- und Vorteilsannahmetatbeständen,
 Wettbewerbsneutralität bei der Vergabe,
 Produktebindung oder Bindung im Hinblick auf Folgebeschaffungen,
 Folgekosten.
-
-761.111
-
-18
 
 Art. 42c * Vertragsinhalt
 1
@@ -853,6 +862,11 @@ Deichsel ausgerüstet sein.
 2
 
 Die Verkehrssicherheit gefährdende Tiere dürfen nicht bespannt werden. Bissige Tiere sind mit Maulkorb oder ähnlichen Vorrichtungen zu versehen.
+
+19
+
+761.111
+
 3
 
 Zur Lenkung der Zugtiere vom Wagen aus muss bei einspännigen Fuhrwerken ein Leitseil, bei mehrspännigen ein Kreuzzügel verwendet werden. Bei
@@ -862,11 +876,6 @@ Leitseil, wenn es sich um zuggewohnte Tiere handelt.
 
 Bei schneebedeckter Fahrbahn ist die Beschirrung mit Glocken oder Schellen
 zu versehen.
-
-19
-
-761.111
-
 Art. 44
 Tierschutz
 1
@@ -905,15 +914,15 @@ Gemeinden beizubringen.
 4
 
 Die Notwendigkeit zusätzlicher Bewilligungen durch andere Behörden aufgrund besonderer Rechtsgrundlage bleibt vorbehalten.
-5
-
-Es besteht kein Anspruch auf die Bewilligung von Veranstaltungen, Wettkämpfen und dergleichen auf öffentlichen oder ausserhalb öffentlicher
-Strassen.
 
 761.111
 
 20
 
+5
+
+Es besteht kein Anspruch auf die Bewilligung von Veranstaltungen, Wettkämpfen und dergleichen auf öffentlichen oder ausserhalb öffentlicher
+Strassen.
 Art. 45a * Verkehrskonzept
 1
 Ist durch die Veranstaltung mit einem erheblichen Verkehrsaufkommen zu
@@ -945,21 +954,19 @@ Beurteilungskriterien und Bewilligungsverfahren
 1
 Die Bewilligungsbehörde berücksichtigt neben den in Artikel 52 Absatz 3 des
 Bundesgesetzes über den Strassenverkehr (SVG 1)) genannten Voraussetzungen bei der Bewilligungserteilung namentlich die Belange des Natur-, Umweltund Heimatschutzes sowie der Gesundheit der Menschen.
-2
-
-Das Bewilligungsverfahren für motor-, rad-, lauf- und marschsportliche Veranstaltungen richtet sich nach Artikel 95 der Verkehrsregelnverordnung vom 13.
-November 1962 (VRV2)) und orientiert sich an den interkantonalen Richtlinien.
 
 1)
-2)
 
 SR 741.01
-SR 741.11
 
 21
 
 761.111
 
+2
+
+Das Bewilligungsverfahren für motor-, rad-, lauf- und marschsportliche Veranstaltungen richtet sich nach Artikel 95 der Verkehrsregelnverordnung vom 13.
+November 1962 (VRV2)) und orientiert sich an den interkantonalen Richtlinien.
 Art. 48
 Motorsportliche Veranstaltungen
 1
@@ -997,16 +1004,20 @@ von bewohnten Gebieten und auf speziell für diesen Zweck gebauten oder hergeric
 
 Der Betrieb von speziellen Outdoor-Kartbahnen ist bewilligungspflichtig. Die
 Strassenverkehrsbehörde legt die Grundsätze hinsichtlich Sicherheitsmassnahmen sowie die Betriebszeiten fest.
-3
 
-Nicht lizenzierte Führerinnen und Führer von Kartfahrzeugen müssen mindestens 10 Jahre alt sein und körperlich und geistig zur sicheren Bedienung der
-Karts in der Lage sein. Die Betreiberinnen und Betreiber der Kartbahnen haben
-die Überprüfung dieser Voraussetzungen sicherzustellen.
+2)
+
+SR 741.11
 
 761.111
 
 22
 
+3
+
+Nicht lizenzierte Führerinnen und Führer von Kartfahrzeugen müssen mindestens 10 Jahre alt sein und körperlich und geistig zur sicheren Bedienung der
+Karts in der Lage sein. Die Betreiberinnen und Betreiber der Kartbahnen haben
+die Überprüfung dieser Voraussetzungen sicherzustellen.
 4
 
 Die Führerinnen und Führer von Kartfahrzeugen dürfen nur mit der nötigen
@@ -1640,6 +1651,7 @@ Inkrafttreten
 21.09.2011
 21.09.2011
 21.09.2011
+16.03.2016
 
 01.01.2012
 01.01.2012
@@ -1653,6 +1665,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.05.2016
 
 Element
 Art. 12g Abs. 1
@@ -1685,6 +1698,7 @@ Art. 38b
 Art. 40
 Art. 41
 Art. 42
+Art. 38c
 
 Änderung
 geändert
@@ -1736,6 +1750,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 
 11-109
 11-109
@@ -1749,6 +1764,7 @@ aufgehoben
 11-109
 11-109
 11-109
+16-027
 
 761.111
 
@@ -1990,6 +2006,7 @@ Art. 36
 Art. 38 Abs. 1
 Art. 38a
 Art. 38b
+Art. 38c
 Art. 40
 Art. 41
 Art. 42
@@ -2023,6 +2040,7 @@ Beschluss
 04.04.2007
 18.06.2008
 21.09.2011
+16.03.2016
 21.09.2011
 21.09.2011
 21.09.2011
@@ -2055,6 +2073,7 @@ Inkrafttreten
 01.07.2007
 01.09.2008
 01.01.2012
+01.05.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2085,6 +2104,7 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -2119,6 +2139,7 @@ BAG-Fundstelle
 07-44
 08-77
 11-109
+16-027
 11-109
 11-109
 11-109
