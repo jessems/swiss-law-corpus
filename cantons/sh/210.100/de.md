@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "210.100"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/72939/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/72944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14429"
 format: "pdf"
 ---
@@ -452,7 +452,7 @@ Der Beamte bescheinigt auf der Urkunde, dass sie den ihm mitgeteilten Parteiwill
 gebracht worden sei. Er bezeichnet auf der Urkunde Ort und Tag
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 9
 
@@ -487,9 +487,7 @@ kantonalen Amtsblatt und, wo das Gesetz es verlangt, im schweizerischen Handelsa
 2bis Für freiwillige öffentliche Versteigerung von Grundstücken und
 Fahrnissen genügt die Auskündung durch den Ortsweibel, durch
 öffentlichen Anschlag oder durch Publikation in Lokalblättern. 92)
-2ter Die durch Art. 112c der eidgenössischen Verordnung über das
-Handelsregister vom 7. Juni 1937 vorgeschriebene Veröffentlichung der Eintragungen über die Gemeinderschaftsvertreter (Art.
-341 ZGB) erfolgt durch das kantonale Amtsblatt. 92), 106)
+2ter … 113)
 3
 Die zuständige Behörde bestimmt, wie oft die Veröffentlichung
 stattfinden und ob sie noch in andern Blättern erfolgen soll.
@@ -987,29 +985,32 @@ durch einen von ihr gewählten Vertreter besorgen lassen. 104)
 3 Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen 38).
 
 B. Erbrecht des Gemeinwesens
-Art. 71
+Art. 71 114)
 Hinterlässt der Erblasser keine erbberechtigten Personen, so fällt
-die Erbschaft unter Vorbehalt der Nutzniessungsrechte der Urgrosseltern und der Geschwister der Grosseltern zur einen Hälfte
-an den Kanton; die andere Hälfte fällt an die Einwohnergemeinde
-seines letzten Wohnsitzes 43).
+die Erbschaft zur einen Hälfte an den Kanton; die andere Hälfte
+fällt an die Einwohnergemeinde seines letzten Wohnsitzes.
 
 C. Erbgang
 I.
 
 Sicherungsmassregeln
 
-Art. 72 12)
-Der Zivilstandsbeamte hat der Erbschaftsbehörde der letzten
-Wohnsitzgemeinde des Erblassers und dem zuständigen Departement jeden Todesfall anzuzeigen.
-Art. 73
-1 Die Erbschaftsbehörde hat in allen Fällen, auch bei Nacherbeneinsetzung, über die Erbschaft ein amtliches Inventar aufzunehmen und alle zur Sicherung des Erbganges nötigen Massnahmen
-zu treffen.
-2 Die Inventuraufnahme ist in der Regel binnen zwei Monaten seit
-dem Tode des Erblassers durchzuführen.
-
+Art. 72 114)
+1 Das Zivilstandsamt teilt jeden Todesfall der Erbschaftsbehörde
+der letzten Wohnsitzgemeinde des Erblassers mit.
+2 Sofern bekannt, teilt es der Erbschaftsbehörde auch mit, wer sich
+voraussichtlich um den Nachlass kümmern wird.
+Art. 73 114)
+1 Die Erbschaftsbehörde informiert in allen Nachlassfällen über das
+Verfahren.
+2
+Sie trifft die zur Sicherung des Erbganges notwendigen Massnahmen.
+3
+In den vom Bundeszivilrecht vorgesehenen Fällen (Art. 490 Abs.
+1, Art. 553 Abs. 1 ZGB) sowie in den Fällen, die Anlass zur Erhebung einer Erbschaftssteuer geben, nimmt sie ein amtliches Inventar auf.
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 21
 
@@ -1017,9 +1018,9 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-3
-Die zur Inventur zugezogenen Personen sind auf die Straffolgen
-der Vermögensverheimlichung und des Steuerbetruges ausdrücklich aufmerksam zu machen.
+4
+Die Kosten werden von der Erbschaft getragen. Wird der Nachlass nicht angetreten, so werden sie von demjenigen getragen, der
+die Sicherungsmassnahme respektive das amtliche Inventar verlangt hat.
 
 Art. 74
 Die amtliche Siegelung der Erbschaft ist vorzunehmen, wenn sie
@@ -1067,6 +1068,8 @@ Das Begehren um Anordnung des öffentlichen Inventars ist innert
 Monatsfrist bei der Erbschaftsbehörde einzureichen (Art. 580, 570
 und 567 Abs. 2 ZGB).
 2 Der Rechnungsruf ist im kantonalen Amtsblatt und, soweit notwendig, in weiteren Publikationsorganen auszuschreiben.
+3 Das öffentliche Inventar wird nach den Bestimmungen über das
+amtliche Inventar errichtet. 115)
 Art. 81
 Über die Fortsetzung des Geschäftes des Erblassers durch einen
 Erben sowie über Sicherstellungsbegehren der Miterben entscheidet die Erbschaftsbehörde.
@@ -1075,33 +1078,42 @@ Die Kosten des öffentlichen Inventars werden von der Erbschaft
 und, wo diese nicht ausreicht, von den Erben getragen, die es verlangt haben.
 
 E. Amtliche Liquidation
-Art. 83
+Art. 83 114)
+1
 Zur Durchführung der amtlichen Liquidation sind die Erbschaftsbehörde oder der von ihr beauftragte Erbschaftsverwalter zuständig.
+2
+Es ist das amtliche Inventar aufzunehmen.
+3 Die Kosten werden von der Erbschaft und, wo diese nicht ausreicht, von demjenigen getragen, der die amtliche Liquidation verlangt hat.
 
 F.
 
 Erbteilung
 
 Art. 84
-1
-Die Erbteilung erfolgt unter Mitwirkung der Erbschaftsbehörde,
-falls die Erben nicht schriftlich darauf verzichten.
-2
-Die Mitwirkung geschieht im Sinne der Vermittlung, mit dem Ziel,
-einen rechtsverbindlichen Teilungsvertrag zu erwirken.
-3 Die Erbschaftsbehörde kann neben den Erben die Erbfolge sowie
-den Übergang der durch die Erbteilung zugewiesenen Rechte und
-Lasten an Grundstücken sowie Schuldübernahmen zum Grundbucheintrag anmelden.
+1 Sofern es ein Erbe verlangt, wirkt die Erbschaftsbehörde bei der
+Erbteilung mit. Sie erfolgt auf Wunsch des Erben aufgrund eines
+amtlichen Inventars oder bei dessen Fehlen aufgrund des von den
+Erben angegebenen Nachlassvermögens. 114)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 23
 
 210.100
 
 Einführungsgesetz zum ZGB
+
+Die Mitwirkung geschieht im Sinne der Vermittlung, mit dem Ziel,
+einen rechtsverbindlichen Teilungsvertrag zu erwirken.
+3
+Die Erbschaftsbehörde kann neben den Erben die Erbfolge sowie
+den Übergang der durch die Erbteilung zugewiesenen Rechte und
+Lasten an Grundstücken sowie Schuldübernahmen zum Grundbucheintrag anmelden.
+4 Die Kosten werden von der Erbschaft und, wo diese nicht ausreicht, von demjenigen getragen, der die Mitwirkung verlangt
+hat. 115)
+2
 
 Art. 85
 Bei Uneinigkeit über die Bildung von Teilen oder Losen hat die
@@ -1110,9 +1122,11 @@ Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über
 das bäuerliche Bodenrecht. 12)
 2 Die von einem Erben verlangte Versteigerung einer Erbschaftssache wird von der Erbschaftsbehörde angeordnet. Landwirtschaftliche Gewerbe und Grundstücke dürfen nicht freiwillig versteigert
 werden (Art. 69 des Bundesgesetzes über das bäuerliche Bodenrecht) 45). 12)
-3 Können sich die Erben über die Art und die Bedingungen der
+3
+Können sich die Erben über die Art und die Bedingungen der
 Versteigerung nicht einigen, so entscheidet die Erbschaftsbehörde.
-4 Die Erbschaftsbehörde ist zuständig für Entscheide gemäss Art.
+4
+Die Erbschaftsbehörde ist zuständig für Entscheide gemäss Art.
 613 ZGB.
 5 Die ordentlichen Gerichte sind zuständig für zivilrechtliche Klagen
 gemäss Art. 82 des Bundesgesetzes über das bäuerliche Bodenrecht 45). 12)
@@ -1121,19 +1135,11 @@ gemäss Art. 82 des Bundesgesetzes über das bäuerliche Bodenrecht 45). 12)
 Art. 86
 Kommt ein Teilungsvertrag nicht zustande und stellt keiner der Erben das Begehren um Losbildung, so wird das Erbteilungsverfahren eingestellt. In diesem Falle ist es Sache der Erben, die Teilungsklage einzureichen.
 Art. 87 12)
-1
-Die Beschränkungen, die für die Teilung von Grundstücken im
+1 Die Beschränkungen, die für die Teilung von Grundstücken im
 allgemeinen aufgestellt sind, gelten auch für die erbrechtliche Teilung.
-2 Ein Grundstück, das nicht weiter geteilt werden darf, ist einem
+2
+Ein Grundstück, das nicht weiter geteilt werden darf, ist einem
 Erben auf Anrechnung zuzuweisen oder zu veräussern.
-
-G. Rechtsmittel
-Art. 88 12)
-1 Wo das Gesetz nicht den Entscheid des Richters vorsieht, kann
-Beschwerde erhoben werden:
-a) bei der Erbschaftsbehörde gegen Verfügungen und Massnahmen des Erbschaftsverwalters (Art. 554 und 595 ZGB), des
-Willensvollstreckers (Art. 517 ff. ZGB) und des Vertreters der
-Erbengemeinschaft (Art. 602 ZGB);
 
 24
 
@@ -1143,14 +1149,23 @@ Einführungsgesetz zum ZGB
 
 210.100
 
+G. Rechtsmittel
+Art. 88 12)
+1
+Wo das Gesetz nicht den Entscheid des Richters vorsieht, kann
+Beschwerde erhoben werden:
+a) bei der Erbschaftsbehörde gegen Verfügungen und Massnahmen des Erbschaftsverwalters (Art. 554 und 595 ZGB), des
+Willensvollstreckers (Art. 517 ff. ZGB) und des Vertreters der
+Erbengemeinschaft (Art. 602 ZGB);
 b) beim zuständigen Departement gegen Anordnungen und Beschlüsse der Erbschaftsbehörde.
 2 Auf das Beschwerdeverfahren finden die Bestimmungen über das
 Rekursverfahren gemäss dem Gesetz über den Rechtsschutz in
 Verwaltungssachen 41) (Art. 16–29 VRG) entsprechende Anwendung.
 Art. 88a 37)
-1 Gegen Beschwerdeentscheide des Departements kann Verwaltungsgerichtsbeschwerde beim Obergericht erhoben werden.
+Gegen Beschwerdeentscheide des Departements kann Verwaltungsgerichtsbeschwerde beim Obergericht erhoben werden.
 2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Art. 34–50
 VRG).
+1
 
 Fünfter Abschnitt
 
@@ -1166,15 +1181,9 @@ Art. 90
 1 Das Bergwerksregal erstreckt sich auf alle metallischen Erze, die
 Salzarten 48) und Salzquellen und auf alle fossilen Brenn- und
 Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
-2 Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen und Torf.
-Art. 91
-1 Werden auf einem Grundstück Stoffe gefunden, auf die sich das
-Bergwerkregal erstreckt, so kann der Staat dem Finder die Berggerechtigkeit verleihen.
-2
-Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer
-nach den Umständen zu bemessenden, zeitlich und örtlich beSchaffhauser Rechtsbuch 1997
+Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 25
 
@@ -1182,27 +1191,33 @@ nach den Umständen zu bemessenden, zeitlich und örtlich beSchaffhauser Rechtsb
 
 Einführungsgesetz zum ZGB
 
-stimmten Ausdehnung, wobei auf Ermöglichung einer rationellen
+2
+Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen und Torf.
+
+Art. 91
+1
+Werden auf einem Grundstück Stoffe gefunden, auf die sich das
+Bergwerkregal erstreckt, so kann der Staat dem Finder die Berggerechtigkeit verleihen.
+2 Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer
+nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten Ausdehnung, wobei auf Ermöglichung einer rationellen
 Ausbeutung Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
-3
-Der Regierungsrat kann eine angemessene Konzessionsgebühr
+3 Der Regierungsrat kann eine angemessene Konzessionsgebühr
 festsetzen, die nach der nutzbaren Förderung und der örtlichen
 und zeitlichen Ausdehnung der Verleihung zu bemessen ist.
 4 Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle
 hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
 Art. 92
 1 Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
-2 Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechtes 49).
+2
+Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechtes 49).
 
 C. Beschränkungen des Grundeigentums
 Art. 93 50)
-1
-Bei Aufschüttungen oder Abgrabungen an der Grenze, welche die
+1 Bei Aufschüttungen oder Abgrabungen an der Grenze, welche die
 Oberfläche des Grundstückes verändern, ist ein Mindestabstand
 von der Grenze von 60 cm einzuhalten; der Erhöhung oder Tieferlegung ist eine Böschung zu geben, deren Neigung das Verhältnis
 2:3 (Höhe zu Tiefe) nicht überschreiten darf.
-2
-Werden geeignete Stabilisierungsmassnahmen getroffen, darf die
+2 Werden geeignete Stabilisierungsmassnahmen getroffen, darf die
 Böschung, je nach Haltbarkeit des Bodens, eine Neigung bis zum
 Verhältnis 3:2 aufweisen.
 Art. 93a 51)
@@ -1211,61 +1226,65 @@ Art. 93a 51)
 7,5 m
 2. grossen Zierbäumen
 7,5 m
-3. Nussbäumen
-7,5 m
-4. hochstämmigen Obstbäumen
-3,5 m
-5. kleinen Zier- und Nutzbäumen, Sträu- die Hälfte ihrer Höhe,
-chern sowie Hecken
-mindestens aber 0,6 m
-2 Grenzt ein Flurgrundstück an die Rebzone, so betragen die Mindestabstände gemäss Abs. 1 Ziff. 1–4 7,5 m.
-3 Gegenüber Waldgrundstücken ist für Anpflanzungen nach Abs. 1
-kein Mindestabstand einzuhalten.
-
 26
 
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
-
 210.100
 
-4
-Für neue Reb- und Intensivobstanlagen beträgt der Mindestabstand die Hälfte ihres Reihenabstandes, mindestens aber 60 cm
+Einführungsgesetz zum ZGB
+
+3. Nussbäumen
+4. hochstämmigen Obstbäumen
+5. kleinen Zier- und Nutzbäumen, Sträuchern sowie Hecken
+
+7,5 m
+3,5 m
+die Hälfte ihrer Höhe,
+mindestens aber 0,6 m
+
+Grenzt ein Flurgrundstück an die Rebzone, so betragen die Mindestabstände gemäss Abs. 1 Ziff. 1–4 7,5 m.
+3 Gegenüber Waldgrundstücken ist für Anpflanzungen nach Abs. 1
+kein Mindestabstand einzuhalten.
+4 Für neue Reb- und Intensivobstanlagen beträgt der Mindestabstand die Hälfte ihres Reihenabstandes, mindestens aber 60 cm
 für Reb- und 1 m für Intensivobstanlagen.
-5
-Zur Gewährleistung einer naturnahen Uferbestockung eines Gewässers können die Mindestabstände gemäss Abs. 1 unterschritten werden, wenn die Besonnung der Nachbargrundstücke nicht
+5 Zur Gewährleistung einer naturnahen Uferbestockung eines Gewässers können die Mindestabstände gemäss Abs. 1 unterschritten werden, wenn die Besonnung der Nachbargrundstücke nicht
 übermässig beeinträchtigt wird.
+2
 
 Art. 94
 1 Für die bei Bauten zu beobachtenden Abstände sind die Bestimmungen des Baugesetzes 52) und des Forstgesetzes 53) massgebend.
-2 Die im Baugesetz enthaltenen weiteren Bauvorschriften bleiben
+2
+Die im Baugesetz enthaltenen weiteren Bauvorschriften bleiben
 vorbehalten.
 Art. 94a 51)
-1 Grenzvorrichtungen dürfen an die Grenze gesetzt werden, wenn
+1
+Grenzvorrichtungen dürfen an die Grenze gesetzt werden, wenn
 sie die Höhe von 1,5 m nicht übersteigen. Für höhere Grenzvorrichtungen ist ein Abstand von der Hälfte der Höhe über 1,5 m einzuhalten.
 2 Für lebende Einfriedungen gelten die Mindestabstände für Sträucher und Hecken gemäss Art. 93 a Abs. 1 Ziff. 5. Sie sind regelmässig auf das nötige Mass zurückzuschneiden.
-3
-Vorrichtungen auf der Grenze können nur im Einverständnis mit
+3 Vorrichtungen auf der Grenze können nur im Einverständnis mit
 dem Nachbarn errichtet werden. An ihnen wird Miteigentum vermutet (Art. 670 ZGB).
 Art. 94b 51)
 Im Einverständnis mit dem Nachbarn dürfen die gesetzlichen Mindestabstände bei Aufschüttungen oder Abgrabungen, Anpflanzungen sowie Grenzvorrichtungen unterschritten werden.
-Art. 94c 51)
-1 Ansprüche aus der Unterschreitung von gesetzlichen Mindestabständen verjähren fünf Jahre nach Anpflanzung eines Baumes
-gemäss Art. 93 a Abs. 1 Ziff. 1–4.
-2 Der Anspruch auf das Zurückschneiden von kleinen Zier- und
-Nutzbäumen, Sträuchern sowie Hecken gemäss Art. 93 a Abs. 1
-Ziff. 5 und lebenden Einfriedungen (Art. 94 a Abs. 2) verjährt nicht.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 27
 
 210.100
 
 Einführungsgesetz zum ZGB
+
+Art. 94c 51)
+Ansprüche aus der Unterschreitung von gesetzlichen Mindestabständen verjähren fünf Jahre nach Anpflanzung eines Baumes
+gemäss Art. 93 a Abs. 1 Ziff. 1–4.
+2
+Der Anspruch auf das Zurückschneiden von kleinen Zier- und
+Nutzbäumen, Sträuchern sowie Hecken gemäss Art. 93 a Abs. 1
+Ziff. 5 und lebenden Einfriedungen (Art. 94 a Abs. 2) verjährt nicht.
+1
 
 Art. 94d 51)
 Gegenüber öffentlichen Strassen und Wegen ergeben sich die
@@ -1277,21 +1296,16 @@ angewiesen ist.
 2 Das Wegrecht ist nach rechtzeitiger Benachrichtigung des Nachbarn und mit möglichster Schonung auszuüben. Schaden ist zu ersetzen.
 Art. 95a 51)
 1 Wo Streckrechte noch üblich sind, dürfen landwirtschaftliche Maschinen an der Stirnseite des Feldes bis auf 4 m des Nachbargrundstückes gewendet werden.
-2 Entlang der Äcker kann ein Fahr- und Tretrecht beansprucht werden, wenn auf dem Nachbargrundstück weder Ackerfrüchte noch
+2
+Entlang der Äcker kann ein Fahr- und Tretrecht beansprucht werden, wenn auf dem Nachbargrundstück weder Ackerfrüchte noch
 Futterpflanzen wachsen.
 3 Streck-, Fahr- und Tretrechte sind nach rechtzeitiger Benachrichtigung des Nachbarn und mit möglichster Schonung auszuüben.
 Schaden ist zu ersetzen.
 Art. 96 78)
-1
-Scheidemauern zwischen Bauten oder zwischen Höfen und Gärten stehen, wenn nichts anderes vereinbart ist, im Miteigentum.
+1 Scheidemauern zwischen Bauten oder zwischen Höfen und Gärten stehen, wenn nichts anderes vereinbart ist, im Miteigentum.
 2 Wo das Anbaurecht besteht, hat jeder Grundeigentümer das
 Recht, eine Scheidemauer derart zu errichten, dass Mauermitte
-und Grenze zusammenfallen. Die Mauer ist nach aussen den veränderten Verhältnissen anzupassen, falls nicht gleichzeitig angebaut wird. Sie ist auch anzupassen, wenn die Scheidemauer zufolge baulicher Veränderungen nur noch einem Grundeigentümer
-dient, und es sind die Eigentumsverhältnisse neu zu regeln.
-3 Der Miteigentümer einer gemeinschaftlichen Mauer ist berechtigt,
-diese in ihrer ganzen Stärke zu unterfangen oder zu erhöhen, sofern dies ohne Gefahr für die Baute des Nachbarn möglich ist.
-4 Wird eine Mauer im Sinne von Abs. 3 ausgebaut, geht das neu
-erstellte Stück Mauer in das Miteigentum über. Der andere Mitei28
+und Grenze zusammenfallen. Die Mauer ist nach aussen den veränderten Verhältnissen anzupassen, falls nicht gleichzeitig ange28
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1299,10 +1313,15 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-gentümer hat sich an den Kosten des Ausbaus nur zu beteiligen,
+baut wird. Sie ist auch anzupassen, wenn die Scheidemauer zufolge baulicher Veränderungen nur noch einem Grundeigentümer
+dient, und es sind die Eigentumsverhältnisse neu zu regeln.
+3
+Der Miteigentümer einer gemeinschaftlichen Mauer ist berechtigt,
+diese in ihrer ganzen Stärke zu unterfangen oder zu erhöhen, sofern dies ohne Gefahr für die Baute des Nachbarn möglich ist.
+4 Wird eine Mauer im Sinne von Abs. 3 ausgebaut, geht das neu
+erstellte Stück Mauer in das Miteigentum über. Der andere Miteigentümer hat sich an den Kosten des Ausbaus nur zu beteiligen,
 wenn das neu erstellte Stück auch seiner Baute dient.
-5
-Ohne Zustimmung des Miteigentümers darf der Nachbar eine
+5 Ohne Zustimmung des Miteigentümers darf der Nachbar eine
 gemeinschaftliche Mauer weder aufbrechen noch irgendein Werk
 daran anlehnen oder darauf stützen.
 Art. 97-98 79)
@@ -1322,11 +1341,9 @@ Art. 112
 In dem Fusswegrecht ist das Recht enthalten, über das dienende
 Grundstück bzw. den dafür angewiesenen Fussweg zu gehen,
 nicht aber auch das Recht zu reiten, zu fahren oder Vieh zu treiben. Indessen ist, wenn nicht aus den Umständen auf ein ausgedehnteres Recht geschlossen werden muss, der belastete Eigentümer nicht verpflichtet, im Interesse des Fusswegberechtigten,
-der hohe Lasten tragen will, die Bäume längs des Fussweges höher als 2 m zu stutzen.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 29
 
@@ -1334,6 +1351,7 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
+der hohe Lasten tragen will, die Bäume längs des Fussweges höher als 2 m zu stutzen.
 Art. 113
 Gebahnter Wege durch offenes Feld und Wald darf jeder Fussgänger sich bedienen, wenn kein besonderes Verbot beim Wege
 angebracht ist.
@@ -1360,8 +1378,6 @@ den Berechtigten.
 Art. 118
 Erstreckt sich das Weiderecht über mehrere verbundene Grundstücke, die verschiedenen Eigentümern zugehören, so ist ein einzelner Grundeigentümer gegen den Willen der Mehrheit nur unter
 der Voraussetzung zur Ablösung berechtigt, dass er selber durch
-Umzäunung für den nötigen Abschluss seines Grundstückes gegen das weidende Vieh sorgt. Beschliesst aber die Mehrheit der
-
 30
 
 Schaffhauser Rechtsbuch 1997
@@ -1370,6 +1386,7 @@ Einführungsgesetz zum ZGB
 
 210.100
 
+Umzäunung für den nötigen Abschluss seines Grundstückes gegen das weidende Vieh sorgt. Beschliesst aber die Mehrheit der
 betreffenden Grundeigentümer die Ablösung, so hat sich die Minderheit ihr ebenfalls zu unterziehen.
 
 E. Grundpfandrecht
@@ -1385,7 +1402,8 @@ Prämien des laufenden und der vorangegangenen vier Jahre. 80)
 4 Vorbehalten bleibt der Schutz des gutgläubigen Dritten gemäss
 Art. 836 Abs. 2 ZGB. 111)
 Art. 120
-1 Ein Anspruch auf Errichtung eines gesetzlichen Grundpfandrechtes besteht zugunsten der Genossenschaften für Bodenverbesserungen hinsichtlich des in Art. 108 57) dieses Gesetzes erwähnten
+1
+Ein Anspruch auf Errichtung eines gesetzlichen Grundpfandrechtes besteht zugunsten der Genossenschaften für Bodenverbesserungen hinsichtlich des in Art. 108 57) dieses Gesetzes erwähnten
 Beitrages.
 2
 Die Eintragung des Pfandrechtes muss spätestens sechs Monate
@@ -1394,13 +1412,10 @@ eingetragenen Belastungen vor.
 Art. 121 26)
 Art. 122 112)
 Art. 123 26)
-Art. 124 28)
-Die Erbschaftsbehörde ist befugt, bei der Erbteilung die Feststellung des Anrechnungswertes von Grundstücken ebenfalls dem
-Amt für Grundstückschätzungen zu übertragen (Art. 618 ZGB).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 31
 
@@ -1408,6 +1423,9 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
+Art. 124 28)
+Die Erbschaftsbehörde ist befugt, bei der Erbteilung die Feststellung des Anrechnungswertes von Grundstücken ebenfalls dem
+Amt für Grundstückschätzungen zu übertragen (Art. 618 ZGB).
 Art. 125 112)
 
 F.
@@ -1435,10 +1453,6 @@ Die Aufsichtsbehörde über das Grundbuchwesen ist der Regierungsrat.
 Art. 130 111)
 Der Regierungsrat kann das öffentliche Bereinigungsverfahren
 (Art. 976c ZGB) einführen und regelt das Verfahren durch Verordnung. Er kann dabei gemäss Art. 976c Abs. 3 ZGB weitere Erleichterungen und Abweichungen vom Bundesrecht vorsehen.
-Art. 131-134 24)
-Art. 135 61)
-Die Angaben über die Eigentumsübertragungen an Grundstücken
-gemäss Art. 970 a ZGB werden monatlich im kantonalen Amtsblatt
 
 32
 
@@ -1448,11 +1462,14 @@ Einführungsgesetz zum ZGB
 
 210.100
 
+Art. 131-134 24)
+Art. 135 61)
+Die Angaben über die Eigentumsübertragungen an Grundstücken
+gemäss Art. 970 a ZGB werden monatlich im kantonalen Amtsblatt
 veröffentlicht. Das Nähere bestimmt der Regierungsrat auf dem
 Verordnungswege 62).
 Art. 136
-1
-Die Kosten des Grundbuchamtes trägt der Staat.
+1 Die Kosten des Grundbuchamtes trägt der Staat.
 2 Das Grundbuchamt erhebt für seine Amtshandlungen Beurkundungs-, Eintragungs- und Kanzleigebühren. 28)
 3 Für die Beurkundungs- und Eintragungsgebühren gelten die folgenden Ansätze: 63)
 a) Die Gebühr für die öffentliche Beurkundung von Handänderungsverträgen, Vorverträgen, Verträgen über Kaufs- und
@@ -1474,20 +1491,21 @@ c) das Verfahren der Gebührenerhebung; er kann in besonderen
 Fällen den Erlass oder die Reduktion der Gebühren vorsehen.
 5
 Die Beteiligten haften für Gebühren und Auslagenersatz solidarisch. 64)
-Art. 137
-Die nicht im Privateigentum stehenden und die dem öffentlichen
-Gebrauche dienenden Grundstücke sind von Amtes wegen in das
-Grundbuch aufzunehmen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 33
 
 210.100
 
 Einführungsgesetz zum ZGB
+
+Art. 137
+Die nicht im Privateigentum stehenden und die dem öffentlichen
+Gebrauche dienenden Grundstücke sind von Amtes wegen in das
+Grundbuch aufzunehmen.
 
 Sechster Abschnitt
 
@@ -1497,7 +1515,8 @@ Art. 138 26)
 
 B. Freiwillige öffentliche Versteigerungen
 Art. 139
-1 Freiwillige öffentliche Versteigerungen von Grundstücken dürfen
+1
+Freiwillige öffentliche Versteigerungen von Grundstücken dürfen
 nur unter Mitwirkung eines Mitgliedes des Gemeinderates stattfinden.
 2 Die Leitung freiwilliger öffentlicher Versteigerungen von Fahrnis
 kann vom Veräusserer einer vom Gemeinderat hiefür bezeichneten Amtsperson übertragen werden.
@@ -1506,22 +1525,12 @@ kann vom Veräusserer einer vom Gemeinderat hiefür bezeichneten Amtsperson übe
 Art. 140
 1 Eine freiwillige öffentliche Versteigerung von Grundstücken soll
 wenigstens drei Tage vor ihrer Abhaltung ausgekündet werden.
-2 Die Gantbedingungen sind bei allen öffentlichen Versteigerungen
+2
+Die Gantbedingungen sind bei allen öffentlichen Versteigerungen
 jeweils vor Beginn der Steigerung zu verlesen.
-3
-Die unentgeltliche Verabreichung von Getränken und Speisen
+3 Die unentgeltliche Verabreichung von Getränken und Speisen
 vor, während oder nach einer öffentlichen Steigerung ist verboten.
 
-C. Konsumkreditwesen 65)
-Art. 141 85)
-1 Die Gewährung und die Vermittlung von Konsumkrediten sind im
-Rahmen des Bundesrechts bewilligungspflichtig.
-2
-Der Regierungsrat regelt die Zuständigkeit sowie die näheren
-Bewilligungsvoraussetzungen.
-3
-Wer ohne Bewilligung Konsumkredite gewährt oder vermittelt,
-wird mit Busse bis zu 25'000 Franken bestraft.
 34
 
 Schaffhauser Rechtsbuch 1997
@@ -1530,6 +1539,16 @@ Einführungsgesetz zum ZGB
 
 210.100
 
+C. Konsumkreditwesen 65)
+Art. 141 85)
+1
+Die Gewährung und die Vermittlung von Konsumkrediten sind im
+Rahmen des Bundesrechts bewilligungspflichtig.
+2 Der Regierungsrat regelt die Zuständigkeit sowie die näheren
+Bewilligungsvoraussetzungen.
+3 Wer ohne Bewilligung Konsumkredite gewährt oder vermittelt,
+wird mit Busse bis zu 25'000 Franken bestraft.
+
 D. Miete und Pacht 92)
 Art. 142 91)
 Die Hinterlegung des Mietzinses gemäss Art. 259g OR kann bei
@@ -1537,7 +1556,8 @@ jeder im Kanton tätigen Bank erfolgen.
 Art. 142a 92)
 1 Formulare zur Mitteilung von Mietzinserhöhungen und anderer
 einseitiger Vertragsänderungen sowie zur Kündigung von Wohnoder Geschäftsräumen werden vom Kanton abgegeben. Sie können bei den Gemeindekanzleien bezogen werden.
-2 Es können andere Formulare verwendet werden, sofern diese
+2
+Es können andere Formulare verwendet werden, sofern diese
 vom Amt für Justiz und Gemeinden genehmigt worden sind.
 Art. 142b 92)
 Im Falle von Wohnungsmangel kann der Regierungsrat für das
@@ -1547,29 +1567,29 @@ E. Handelsregister, Geschäftsfirmen und
 kaufmännische Buchführung 92)
 Art. 143 91)
 1 Die Führung des Handelsregisters wird durch ein Handelsregisteramt besorgt.
-2
-Der elektronische Geschäftsverkehr mit dem Handelsregisteramt
+2 Der elektronische Geschäftsverkehr mit dem Handelsregisteramt
 ist nach Massgabe der bundesrechtlichen Vorgaben zugelassen.
 110)
 
-In Papierform eingereichte Anmeldungen und Belege können
-nach dem elektronischen Einlesen und Beglaubigen (Trägerwechsel) vernichtet werden. 110)
-4 Kantonale Aufsichtsbehörde über das Handelsregisteramt ist der
-Regierungsrat. 111)
-5 Zuständig zur vorsorglichen Untersagung einer Eintragung ins
-Handelsregister nach Art. 162 der Handelsregisterverordnung 100)
-ist der Einzelrichter des Kantonsgerichts. 111)
-3
-
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 35
 
 210.100
 
 Einführungsgesetz zum ZGB
+
+3
+In Papierform eingereichte Anmeldungen und Belege können
+nach dem elektronischen Einlesen und Beglaubigen (Trägerwechsel) vernichtet werden. 110)
+4
+Kantonale Aufsichtsbehörde über das Handelsregisteramt ist der
+Regierungsrat. 111)
+5 Zuständig zur vorsorglichen Untersagung einer Eintragung ins
+Handelsregister nach Art. 162 der Handelsregisterverordnung 100)
+ist der Einzelrichter des Kantonsgerichts. 111)
 
 F.
 
@@ -1587,7 +1607,8 @@ des Gesetzes über die Organisation der Regierungs- und Verwaltungstätigkeit. 8
 Art. 145
 1 Die Einsicht einer Privaturkunde kann jedermann verlangen, der
 nach dem Inhalt der Urkunde als Beteiligter erscheint und ein Interesse an der Einsichtnahme glaubhaft macht.
-2 Insbesondere gilt dies mit Bezug auf:
+2
+Insbesondere gilt dies mit Bezug auf:
 das Testament für alle darin bedachten Personen und die gesetzlichen Erben;
 die über ein Rechtsgeschäft vorhandenen Urkunden, Korrespondenzen, Empfangsscheine und Quittungen für die Vertragsparteien;
 die Rechnungen samt den Belegen für den Rechnungssteller
@@ -1595,13 +1616,6 @@ und den Rechnungsnehmer;
 die Zinsbücher der Gläubiger für die Schuldner;
 die Geschäftsbücher der nicht im Handelsregister eingetragenen Gewerbetreibenden und Handwerker für ihre Kunden,
 Angestellten, Gesellen und Arbeiter.
-Art. 146
-Wer ein Interesse an der Vorzeigung einer andern beweglichen
-Sache glaubhaft macht, darf vom Inhaber der Sache fordern, dass
-er sie zur Einsicht vorlege.
-Art. 147
-Gefahr und Kosten der Vorlegung trägt, wer diese begehrt.
-
 36
 
 Schaffhauser Rechtsbuch 1997
@@ -1610,6 +1624,12 @@ Einführungsgesetz zum ZGB
 
 210.100
 
+Art. 146
+Wer ein Interesse an der Vorzeigung einer andern beweglichen
+Sache glaubhaft macht, darf vom Inhaber der Sache fordern, dass
+er sie zur Einsicht vorlege.
+Art. 147
+Gefahr und Kosten der Vorlegung trägt, wer diese begehrt.
 Art. 148
 Der Editionspflichtige haftet für allen Schaden, wenn er die Vorlegung ohne zureichenden Grund verweigert oder auf arglistige Weise verunmöglicht.
 Art. 149
@@ -1630,18 +1650,9 @@ Art. 151–153 3)
 B. Vormundschaftsrecht
 Art. 154 68)
 
-C. Sachenrecht
-Art. 155
-In bezug auf die feste Pfandstelle gilt mit dem 1. Januar 1912 das
-neue Recht. (Schlusstitel Art. 30 ZGB)
-Art. 156
-1
-Die Pfandtitel des bisherigen Rechtes bleiben in Kraft, die Pfandverschreibungen mit ungewissem Gläubiger und ungewissem
-Zwecke (Realkautionsurkunden) jedoch nur in Verbindung mit den
-vor dem 1. Januar 1912 dem Gläubiger übergebenen Privaturkunden.
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 37
 
@@ -1649,12 +1660,17 @@ Schaffhauser Rechtsbuch 1997
 
 Einführungsgesetz zum ZGB
 
-2
-Von diesem Zeitpunkt an können mit den genannten Pfandverschreibungen neue Grundpfandrechtsverhältnisse nicht mehr begründet werden.
-3
-Die Pfandtitel des bisherigen Rechtes, die dem neuen Rechte
+C. Sachenrecht
+Art. 155
+In bezug auf die feste Pfandstelle gilt mit dem 1. Januar 1912 das
+neue Recht. (Schlusstitel Art. 30 ZGB)
+Art. 156
+1 Die Pfandtitel des bisherigen Rechtes bleiben in Kraft, die Pfandverschreibungen mit ungewissem Gläubiger und ungewissem
+Zwecke (Realkautionsurkunden) jedoch nur in Verbindung mit den
+vor dem 1. Januar 1912 dem Gläubiger übergebenen Privaturkunden.
+2 Von diesem Zeitpunkt an können mit den genannten Pfandverschreibungen neue Grundpfandrechtsverhältnisse nicht mehr begründet werden.
+3 Die Pfandtitel des bisherigen Rechtes, die dem neuen Rechte
 angepasst werden, sind gebührenfrei in das Grundbuch einzutragen.
-
 Art. 157 68)
 Art. 158
 1 Bis zur Einführung des neuen Grundbuches kommt im Sinne von
@@ -1666,22 +1682,15 @@ bisherigen Rechtes zu:
 Grundbuch III. Teil (Servitutenprotokoll);
 3. für Grundpfandrechte der Eintragung in das Hypothekenbuch
 (Pfandprotokoll).
-2 Nach dem 31. Dezember 1911 findet die gemeinderätliche Fertigung nicht mehr statt.
+2
+Nach dem 31. Dezember 1911 findet die gemeinderätliche Fertigung nicht mehr statt.
 Art. 159
-1 Das Tagebuch im Sinne von Art. 948 des Zivilgesetzbuches wird
+1
+Das Tagebuch im Sinne von Art. 948 des Zivilgesetzbuches wird
 mit dem 1. Januar 1912 beim Grundbuchamt eingeführt.
 2
 Vom gleichen Zeitpunkt an ist, soweit die bestehenden Einrichtungen es ermöglichen, die bundesrätliche Verordnung betreffend
 das Grundbuch in Anwendung zu bringen.
-Art. 160 71)
-1
-Die Einführung des eidgenössischen Grundbuches erfolgt auf
-Grund der amtlichen Vermessung. Der Zeitpunkt wird durch den
-Regierungsrat bestimmt.
-2 Die Kosten gehen zu Lasten der Grundeigentümer.
-3 Das Verfahren und die Grundsätze der Kostentragung werden
-durch Verordnung des Regierungsrates bestimmt.
-
 38
 
 Schaffhauser Rechtsbuch 1997
@@ -1690,25 +1699,32 @@ Einführungsgesetz zum ZGB
 
 210.100
 
-Art. 161 71)
-Die Durchführung der amtlichen Vermessung obliegt dem Kanton. Näheres wird durch Dekret des Kantonsrates 88) geregelt.
+Art. 160 71)
+Die Einführung des eidgenössischen Grundbuches erfolgt auf
+Grund der amtlichen Vermessung. Der Zeitpunkt wird durch den
+Regierungsrat bestimmt.
 2
-Die Datenherrschaft liegt beim Kanton. Die Verwaltung und Abgabe von Plänen, Daten, Auszügen und Auswertungen ist seine
+Die Kosten gehen zu Lasten der Grundeigentümer.
+3 Das Verfahren und die Grundsätze der Kostentragung werden
+durch Verordnung des Regierungsrates bestimmt.
+1
+
+Art. 161 71)
+1 Die Durchführung der amtlichen Vermessung obliegt dem Kanton. Näheres wird durch Dekret des Kantonsrates 88) geregelt.
+2 Die Datenherrschaft liegt beim Kanton. Die Verwaltung und Abgabe von Plänen, Daten, Auszügen und Auswertungen ist seine
 Sache. 109)
 3 Wer Daten, Pläne, Auszüge oder Auswertungen der amtlichen
 Vermessung bezieht, hat eine Gebühr an die Infrastrukturkosten
 sowie die Investitions- und Nachführungskosten zu bezahlen. 109)
-4 Die Einwohnergemeinden haben für den Bezug zwecks Erfüllung
+4
+Die Einwohnergemeinden haben für den Bezug zwecks Erfüllung
 ihrer Aufgaben keine Gebühr zu entrichten.
 5 Der Kanton betreibt, gestützt auf die Daten der amtlichen
 Vermessung, die kantonale Geodaten-Infrastruktur. 109)
-1
-
 Art. 161a 72)
 1 Von den Kosten der amtlichen Vermessung trägt der Kanton bei
 Ersterhebungen und Erneuerungen 15 - 25 %.
-2
-Zu Lasten des Kantons gehen:
+2 Zu Lasten des Kantons gehen:
 a) Die Kosten der von ihm angeordneten Mehranforderungen gegenüber dem Grunddatensatz des Bundes;
 b) die nach Abzug der Bundesbeiträge verbleibenden Kosten für
 die Fixpunkte, provisorische Nummerisierung, periodische
@@ -1716,23 +1732,27 @@ Nachführung, Erstellung des Übersichtsplanes und den Unterhalt der Bestandteil
 3 Der Kanton kann für Ersterhebung und Erneuerung mit den Unternehmen, die Grundstücke mit Leitungen für die Versorgung und
 Entsorgung sowie für Kommunikationsmedien erschliessen, Vereinbarungen über eine Kostenbeteiligung treffen.
 Art. 161b 72)
-1 Die Einwohnergemeinde trägt die nach Abzug der Kostenanteile
+1
+Die Einwohnergemeinde trägt die nach Abzug der Kostenanteile
 von Bund und Kanton verbleibenden Kosten der amtlichen
 Vermessung, soweit diese nicht einem anderen Kostenträger belastet werden können.
-2 Sie kann durch Reglement die ihr verbleibenden Kosten für die
-Vermarkung ganz oder teilweise den Grundeigentümerinnen und
-Grundeigentümern belasten.
-Art. 161c 72)
-Die Kosten der Nachführungsarbeiten werden den Verursacherinnen und Verursachern nach Aufwand zu den vom zuständigen Departement anerkannten Tarifen verrechnet.
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2017
 
 39
 
 210.100
 
 Einführungsgesetz zum ZGB
+
+2
+Sie kann durch Reglement die ihr verbleibenden Kosten für die
+Vermarkung ganz oder teilweise den Grundeigentümerinnen und
+Grundeigentümern belasten.
+
+Art. 161c 72)
+Die Kosten der Nachführungsarbeiten werden den Verursacherinnen und Verursachern nach Aufwand zu den vom zuständigen Departement anerkannten Tarifen verrechnet.
 
 D. Obligationenrecht
 Art. 162 101)
@@ -1741,15 +1761,28 @@ E. Gebühren
 Art. 163 12)
 1 Die Gebühren werden durch Verordnung des Regierungsrates
 festgelegt.
-2 Für die Gebühren im Erbschaftswesen gilt insbesondere:
-a) Für die Inventaraufnahme und Erbschaftsteilung wird von der
-Erbschaftsbehörde eine Grundgebühr sowie ein Zuschlag von
-höchstens 4 ‰ des inventierten Reinvermögens erhoben, wobei diese Gebühr den Betrag von 10'000 Fr. nicht übersteigen
-darf.
-b) Für Erbschaftsfälle wird weiter eine Staatsgebühr von höchstens 50 % der Gebühr nach lit. a erhoben.
-3 Die Gebühr für die Prüfung der Jahresrechnung einer Stiftung oder einer Vorsorgeeinrichtung durch die Aufsichtsbehörde bestimmt sich nach der Höhe der Bilanzsumme. Sie beträgt mindestens 150 Fr. und höchstens 5'000 Fr. 86)
+2 Für die Gebühren im Erbschaftswesen gilt insbesondere: 114)
+a) Für die Aufnahme des amtlichen Inventars und die Erbschaftsteilung erhebt die Erbschaftsbehörde eine Grundgebühr sowie
+einen Zuschlag von höchstens 4 ‰ des inventarisierten Reinvermögens. Diese Gebühr darf den Betrag von 10'000 Fr. nicht
+übersteigen; sie entfällt für die Aufnahme des amtlichen Inventars einzig zum Zweck der Erhebung von Erbschaftssteuern.
+b) In Nachlassfällen, in denen keine Gebühr für die amtliche Inventaraufnahme anfällt, erhebt die Erbschaftsbehörde für die
+Ermittlung der Erben eine Grundgebühr sowie einen Zuschlag
+von höchstens 1 ‰ des inventarisierten Reinvermögens. Diese
+Gebühr darf den Betrag von 2'000 Fr. nicht übersteigen.
+c) Zudem wird eine Staatsgebühr von höchstens 50 % der Gebühr nach lit. a respektive lit. b erhoben.
+3
+Die Gebühr für die Prüfung der Jahresrechnung einer Stiftung oder einer Vorsorgeeinrichtung durch die Aufsichtsbehörde bestimmt sich nach der Höhe der Bilanzsumme. Sie beträgt mindestens 150 Fr. und höchstens 5'000 Fr. 86)
 Art. 163a 86)
 1 Für die Errichtung einer Stiftung, die Gründung einer Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung sowie die
+
+40
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 Erhöhung oder Herabsetzung des Grund- oder Stammkapitals beträgt die Gebühr 2 o/oo des Stiftungsvermögens beziehungsweise
 des Gesellschaftskapitals beziehungsweise des Betrages, um den
 das Kapital verändert wird, mindestens aber 500 Fr. und höchstens
@@ -1758,21 +1791,12 @@ das Kapital verändert wird, mindestens aber 500 Fr. und höchstens
 regelt der Regierungsrat nach dem Arbeits- und Zeitaufwand, der
 Bedeutung sowie dem Schwierigkeitsgrad und dem Vermögenswert des zu beurkundenden Geschäfts, wobei die Gebühr im Einzelfall höchstens 20'000 Fr. beträgt.
 
-40
-
-Schaffhauser Rechtsbuch 1997
-
-Einführungsgesetz zum ZGB
-
 F.
-
-210.100
 
 Schlussbestimmungen
 
 Art. 164
-1
-Mit dem Inkrafttreten des Zivilgesetzbuches und dieses Einführungsgesetzes werden alle entgegenstehenden Vorschriften kantonaler Gesetze und Verordnungen aufgehoben.
+1 Mit dem Inkrafttreten des Zivilgesetzbuches und dieses Einführungsgesetzes werden alle entgegenstehenden Vorschriften kantonaler Gesetze und Verordnungen aufgehoben.
 2 Insbesondere treten ausser Kraft, soweit nicht durch das Zivilgesetzbuch oder dieses Gesetz etwas anderes vorgesehen ist:
 das privatrechtliche Gesetzbuch für den Kanton Schaffhausen;
 das Gesetz betreffend die Einführung der §§ 1–415 des Privatrechtlichen Gesetzbuches vom 20. Dezember 1864;
@@ -1790,6 +1814,16 @@ Art. 165
 Dieses Einführungsgesetz tritt mit der Annahme durch das Volk in
 Kraft und wird auf den 1. Januar 1912 in Vollzug gesetzt.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2017
+
+41
+
+210.100
+
+Einführungsgesetz zum ZGB
+
 Fussnoten:
 1) SR 210.
 2) Aufgehoben durch Art. 403 Ziff. 3 ZPO (SHR 273.100).
@@ -1801,17 +1835,6 @@ Fussnoten:
 6) Fassung gemäss G vom 5. Juni 1978, in Kraft getreten am 1. Januar
 1979 (Amtsblatt 1978, S. 751).
 7) Vgl. V betreffend die Aufsicht über die Stiftungen (SHR 211.121).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2016
-
-41
-
-210.100
-
-Einführungsgesetz zum ZGB
-
 8) Aufgehoben durch G vom 5. Juni 1978, in Kraft getreten am 1. Januar 1979 (Amtsblatt 1978, S. 751).
 11) Fassung gemäss G vom 5. Juni 1978, in Kraft getreten am 1. Januar
 1979 (Amtsblatt 1979, S. 751).
@@ -1838,15 +1861,6 @@ die VV des BR hiezu, SR 211.423.41.
 Übergangsbestimmung:
 Die durch den Gemeinderat als Urkundsbeamte im Grundbuchwesen gewählten und durch den Regierungsrat bestätigten Gemeinderatsschreiber bzw. Stellvertreter behalten ihre Befugnisse bis zum
 Ablauf der Amtsperiode 1993/96 oder ihrem vorzeitigen Ausscheiden aus dem Amt bei.
-25) Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991
-(SR 211.412.11).
-26) Aufgehoben durch G vom 20. März 1995, in Kraft getreten am
-1. August 1995 (Amtsblatt 1995, S. 408 und 946).
-27) Eingefügt durch G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
-28) Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
-29) Aufgehoben durch Art. 56 G über den Rechtsschutz in Verwaltungssachen vom 20. September 1971, SHR 172.200.
-30) SHR 211.112, 211.113.
-31) heute: das zuständige Departement.
 
 42
 
@@ -1856,13 +1870,21 @@ Einführungsgesetz zum ZGB
 
 210.100
 
+25) Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991
+(SR 211.412.11).
+26) Aufgehoben durch G vom 20. März 1995, in Kraft getreten am
+1. August 1995 (Amtsblatt 1995, S. 408 und 946).
+27) Eingefügt durch G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
+28) Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
+29) Aufgehoben durch Art. 56 G über den Rechtsschutz in Verwaltungssachen vom 20. September 1971, SHR 172.200.
+30) SHR 211.112, 211.113.
+31) heute: das zuständige Departement.
 32) SHR 211.222.
 33) Aufgehoben durch G vom 21. März 1994, in Kraft getreten am 1. Januar 1995 (Amtsblatt 1994, S. 409, 1090).
 37) Eingefügt durch G vom 21. März 1994, in Kraft getreten am 1. Januar 1995 (Amtsblatt 1994, S. 409, 1090).
 38) SHR 211.231.
 41) SHR 172.200.
 42) Fassung gemäss G vom 8. März 1976; in Kraft getreten am 1. Januar 1977 (Amtsblatt 1976, S. 2139).
-43) Vgl. Art. 466 ZGB.
 44) Vgl. Art. 552 ZGB.
 45) SR 211.412.11.
 46) SHR 725.100.
@@ -1886,7 +1908,18 @@ Einführungsgesetz zum ZGB
 60) SHR 952.001.
 61) Fassung gemäss G vom 22. November 1993, in Kraft getreten auf
 den 1. Januar 1994 (Amtsblatt 1993, S. 1271; 1994, S. 302).
-62) Siehe SHR 211.434.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2018
+
+43
+
+210.100
+
+Einführungsgesetz zum ZGB
+
+62) Siehe SHR 211.431.
 63) Abs. 3 eingefügt durch G vom 20. März 1995, in Kraft getreten am
 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
 64) Abs. 4 und 5 eingefügt durch G vom 20. März 1995, in Kraft getreten
@@ -1897,17 +1930,6 @@ am 1. August 1995 (Amtsblatt 1995, S. 408 und 946).
 1. März 1987 (Amtsblatt 1987, S. 87).
 68) Durch Zeitablauf hinfällig.
 69) SHR 211.440.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2016
-
-43
-
-210.100
-
-Einführungsgesetz zum ZGB
-
 71) Fassung gemäss G vom 31. August 1998, in Kraft getreten am
 1. April 1999 (Amtsblatt 1999, S. 480 f.).
 72) Eingefügt durch G vom 31. August 1998, in Kraft getreten am 1. April 1999 (Amtsblatt 1999, S. 480 f.).
@@ -1936,6 +1958,15 @@ Einführungsgesetz zum ZGB
 2007 (Amtsblatt 2006, S. 929, S. 1547).
 91) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am
 1. Juli 2007 (Amtsblatt 2007, S. 145, S. 900).
+
+44
+
+Schaffhauser Rechtsbuch 1997
+
+Einführungsgesetz zum ZGB
+
+210.100
+
 92) Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli
 2007 (Amtsblatt 2007, S. 145, S. 900).
 93) Aufgehoben durch G vom 22. Januar 2007, in Kraft getreten am
@@ -1948,66 +1979,53 @@ Regelung des EG zum Berufsbildungsgesetz (SHR 412.100) und die
 dazugehörige Verordnung (SHR 412.101) massgeblich.
 97) Fassung gemäss G vom 9. November 2009, in Kraft getreten am
 1. Januar 2011 (Amtsblatt S. 546, S. 549).
-
-44
+98) SR 220.
+99) SR 211.231.
+100) SR 221.411.
+101) Aufgehoben durch G vom 9. November 2009, in Kraft getreten am
+1. Januar 2011 (Amtsblatt S. 546, S. 549).
+102) Eingefügt durch G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591).
+103) Aufgehoben durch G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591).
+104) Fassung gemäss G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591).
+105) Gegenstandslos geworden infolge Aufhebung von Art. 378 ZGB
+(Neufassung des Kindes- und Erwachsenenschutzrechts; AS 2011,
+S. 725 ff.).
+107) Aufgehoben durch G vom 2. Juli 2012, in Kraft getreten am 1. Januar 2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
+108) Eingefügt durch G vom 2. Juli 2012, in Kraft getreten am 1. Januar
+2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
+109) Fassung gemäss G vom 2. Juli 2012, in Kraft getreten am 1. Januar
+2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
+110) Fassung gemäss G vom 12. Januar 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 55, S. 2012); vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 18. Februar
+2015.
+111) Eingefügt durch G vom 12. Januar 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 55, S. 2012); vom Eidgenössischen
+Justiz- und Polizeidepartement genehmigt am 18. Februar 2015.
+112) Aufgehoben durch G vom 12. Januar 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 55, S. 2012).
+113) Aufgehoben durch G vom 10. November 2014, in Kraft getreten am
+1. Mai 2016 (Amtsblatt 2014, S. 1655, Amtsblatt 2016, S. 283);
+Nachlässe von Todesfällen vor Inkrafttreten dieser Gesetzesänderung werden nach dem bisherigen Recht abgewickelt.
 
 Schaffhauser Rechtsbuch 1997
 
-Einführungsgesetz zum ZGB
+1/2017
 
-98)
-99)
-100)
-101)
-102)
-103)
-104)
-105)
-
-106)
-
-107)
-108)
-109)
-110)
-
-111)
-
-112)
+45
 
 210.100
 
-SR 220.
-SR 211.231.
-SR 221.411.
-Aufgehoben durch G vom 9. November 2009, in Kraft getreten am
-1. Januar 2011 (Amtsblatt S. 546, S. 549).
-Eingefügt durch G vom 21. November 2011, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2011, S. 1591).
-Aufgehoben durch G vom 21. November 2011, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2011, S. 1591).
-Fassung gemäss G vom 21. November 2011, in Kraft getreten am
-1. Januar 2013 (Amtsblatt 2011, S. 1591).
-Gegenstandslos geworden infolge Aufhebung von Art. 378 ZGB
-(Neufassung des Kindes- und Erwachsenenschutzrechts; AS 2011,
-S. 725 ff.).
-Gegenstandslos geworden infolge Aufhebung von Art. 112c HRegV
-durch die HRegV vom 17. Oktober 2007, in Kraft getreten am 1. Januar 2008.
-Aufgehoben durch G vom 2. Juli 2012, in Kraft getreten am 1. Januar 2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
-Eingefügt durch G vom 2. Juli 2012, in Kraft getreten am 1. Januar
-2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
-Fassung gemäss G vom 2. Juli 2012, in Kraft getreten am 1. Januar
-2014 (Amtsblatt 2012, S. 953, Amtsblatt 2013, S. 1800).
-Fassung gemäss G vom 12. Januar 2015, in Kraft getreten am
-1. Januar 2016 (Amtsblatt 2015, S. 55, S. 2012); vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 18. Februar
-2015.
-Eingefügt durch G vom 12. Januar 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 55, S. 2012); vom Eidgenössischen
-Justiz- und Polizeidepartement genehmigt am 18. Februar 2015.
-Aufgehoben durch G vom 12. Januar 2015, in Kraft getreten am
-1. Januar 2016 (Amtsblatt 2015, S. 55, S. 2012).
+Einführungsgesetz zum ZGB
+
+114) Fassung gemäss G vom 10. November 2014, in Kraft getreten am
+1. Mai 2016 (Amtsblatt 2014, S. 1655, Amtsblatt 2016, S. 283);
+Nachlässe von Todesfällen vor Inkrafttreten dieser Gesetzesänderung werden nach dem bisherigen Recht abgewickelt.
+115) Eingefügt durch G vom 10. November 2014, in Kraft getreten am
+1. Mai 2016 (Amtsblatt 2014, S. 1655, Amtsblatt 2016, S. 283);
+Nachlässe von Todesfällen vor Inkrafttreten dieser Gesetzesänderung werden nach dem bisherigen Recht abgewickelt.
+
+46
 
 Schaffhauser Rechtsbuch 1997
-
-1/2016
-
-45
