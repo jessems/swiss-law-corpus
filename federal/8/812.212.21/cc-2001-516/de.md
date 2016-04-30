@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Verordnung vom 17. Oktober 2001 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160201-de-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.21
 
 (Arzneimittelverordnung, VAM)
-vom 17. Oktober 2001 (Stand am 1. Februar 2016)
+vom 17. Oktober 2001 (Stand am 1. Mai 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Heilmittelgesetz vom 15. Dezember 20001 (HMG),
@@ -55,8 +55,7 @@ f.
 die Marktüberwachung und die Vigilance;
 
 g.6 …
-1bis Sie gilt sinngemäss auch für Transplantatprodukte nach Artikel 3 Buchstabe d
-des Transplantationsgesetzes vom 8. Oktober 20047.8
+1bis Sie gilt sinngemäss auch für Transplantatprodukte nach Artikel 2 Absatz 1 Buchstabe c der Transplantationsverordnung vom 16. März 20077.8
 
 AS 2001 3420
 1
@@ -75,10 +74,11 @@ Aufgehoben durch Ziff. II 6 der V vom 18. Mai 2005 über die Aufhebung und Ände
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
 mit Wirkung seit 1. Aug. 2005 (AS 2005 2695).
 7
-SR 810.21
+SR 810.211
 8
-Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007,
-in Kraft seit 1. Juli 2007 (AS 2007 1961).
+Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007
+(AS 2007 1961). Fassung gemäss Ziff. I 4 der V vom 23. März 2016 über den Vollzug
+der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
 
 1
 
@@ -86,9 +86,9 @@ in Kraft seit 1. Juli 2007 (AS 2007 1961).
 
 Heilmittel
 
-1ter Artikel 19 gilt nicht für Transplantatprodukte nach Artikel 3 Buchstabe d des
+1ter Artikel 19 gilt nicht für Transplantatprodukte nach Artikel 2 Absatz 1 Buchsta-
 
-Transplantationsgesetzes vom 8. Oktober 2004, die aus tierischen Organen, Geweben oder Zellen hergestellt wurden.9
+be c Ziffer 2 der Transplantationsverordnung vom 16. März 2007.9
 2 Die Begriffe richten sich nach Artikel 2 der Arzneimittel-Bewilligungsverordnung
 
 vom 17. Oktober 200110.
@@ -139,14 +139,16 @@ Gesuch für die Zulassung zum Inverkehrbringen eines Arzneimittels mit
 gentechnisch veränderten Organismen (GVO) muss zusätzlich zu den Anforderun-
 
 9
+
 10
 11
 12
 
 2
 
-Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007,
-in Kraft seit 1. Juli 2007 (AS 2007 1961).
+Eingefügt durch Anhang 7 Ziff. 2 der Transplantationsverordnung vom 16. März 2007
+(AS 2007 1961). Fassung gemäss Ziff. I 4 der V vom 23. März 2016 über den Vollzug
+der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
 SR 812.212.1
 SR 451.61
 Eingefügt durch Anhang Ziff. 1 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit
@@ -1513,7 +1515,7 @@ nicht oder nicht vollständig einhalten, so begründet sie das gegenüber dem In
 In begründeten Fällen bewertet das Institut die Qualität und Zuverlässigkeit der
 Prüfung sowie die Einhaltung der Anforderungen nach Absatz 1 und entscheidet
 über den Einbezug der entsprechenden nicht-klinischen Prüfungen zur Begutachtung.
-Art. 41–4253
+Art. 41 und 4253
 
 8. Kapitel: Vollzug
 Art. 43

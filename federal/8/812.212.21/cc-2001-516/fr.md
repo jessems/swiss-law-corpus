@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Ordonnance du 17 octobre 2001 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160201-fr-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20160501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments
 812.212.21
 
 (OMéd)
-du 17 octobre 2001 (Etat le 1er février 2016)
+du 17 octobre 2001 (Etat le 1er mai 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
@@ -60,8 +60,6 @@ f.
 la surveillance du marché et la vigilance;
 
 g.6 …
-1bis Elle s’applique également, par analogie, aux transplants standardisés au sens de
-l’art. 3, let. d, de la loi du 8 octobre 2004 sur la transplantation7.8
 
 RO 2001 3420
 1
@@ -79,11 +77,6 @@ Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
 Abrogée par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
 en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
 (RO 2005 2695).
-7
-RS 810.21
-8
-Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
-vigueur depuis le 1er juil. 2007 (RO 2007 1961).
 
 1
 
@@ -91,10 +84,11 @@ vigueur depuis le 1er juil. 2007 (RO 2007 1961).
 
 Substances thérapeutiques
 
-1ter L’art. 19 ne s’applique pas aux transplants standardisés au sens de l’art. 3, let. d,
+1bis Elle s’applique également, par analogie, aux transplants standardisés au sens de
+l’art. 2, al. 1, let. c, de l’ordonnance du 16 mars 2007 sur la transplantation7.8
+1ter L’art. 19 ne s’applique pas aux transplants standardisés au sens de l’art. 2, al. 1,
 
-de la loi du 8 octobre 2004 sur la transplantation qui sont issus d’organes, de tissus
-ou de cellules d’origine animale.9
+let. c, ch. 2, de l’ordonnance du 16 mars 2007 sur la transplantation.9
 2 La présente ordonnance reprend les définitions figurant à l’art. 2 de l’ordonnance
 
 du 17 octobre 2001 sur les autorisations dans le domaine des médicaments10.
@@ -127,20 +121,27 @@ suisse des produits thérapeutiques (institut).
 1bis La demande d’autorisation de mise sur le marché d’un médicament dont le
 développement repose sur l’utilisation de ressources génétiques ou de connaissances
 traditionnelles associées à celles-ci doit en outre contenir le numéro d’enregistrement au sens de l’art. 4, al. 3, ou 8, al. 5, de l’ordonnance de Nagoya du 11 décembre 201511.12
-2 L’institut n’entre pas en matière sur les dossiers incomplets ou insuffisants.
-3 Lorsque le dossier remis est incomplet ou insuffisant, l’institut peut impartir un
 
-délai de 120 jours au maximum pour remédier aux défauts.
+7
+8
 
 9
+
 10
 11
 12
 
 2
 
-Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
-vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+RS 810.211
+Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation
+(RO 2007 1961). Nouvelle teneur selon le ch. I 4 de l’O du 23 mars 2016 sur l’exécution
+de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016
+(RO 2016 1171).
+Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation
+(RO 2007 1961). Nouvelle teneur selon le ch. I 4 de l’O du 23 mars 2016 sur l’exécution
+de la législation relative à la transplantation, en vigueur depuis le 1er mai 2016
+(RO 2016 1171).
 RS 812.212.1
 RS 451.61
 Introduit par le ch. 1 de l’annexe à l’O de Nagoya du 11 déc. 2015, en vigueur depuis le
@@ -150,10 +151,14 @@ Introduit par le ch. 1 de l’annexe à l’O de Nagoya du 11 déc. 2015, en vig
 
 Médicaments. O
 
+2 L’institut n’entre pas en matière sur les dossiers incomplets ou insuffisants.
+3 Lorsque le dossier remis est incomplet ou insuffisant, l’institut peut impartir un
+
+délai de 120 jours au maximum pour remédier aux défauts.
 Art. 4
 
-Autorisation de mise sur le marché des médicaments
-contenant des organismes génétiquement modifiés
+Autorisation de mise sur le marché des médicaments contenant des
+organismes génétiquement modifiés
 
 1 La demande d’autorisation de mise sur le marché d’un médicament contenant des
 
@@ -186,24 +191,35 @@ si l’utilisation du nouveau médicament promet un bénéfice thérapeutique
 
 Art. 5a15
 
-Médicaments et procédés autorisés à la mise sur le marché
-à l’étranger (art. 13 LPTh)
+Médicaments et procédés autorisés à la mise sur le marché à
+l’étranger (art. 13 LPTh)
 
 1 Si le requérant dépose une demande d’autorisation de mise sur le marché ou de
 
 modification d’une autorisation pour un médicament ou un procédé pour lequel
 l’autorisation a déjà été délivrée dans un pays ayant institué un contrôle des médicaments équivalent, l’institut prend en considération les résultats des examens effectués en vue de l’octroi, lorsque les exigences suivantes sont remplies:
+a.
 
 13
 14
 15
 
-a.
-
 les documents présentés, tirés des documents utilisés pour la procédure
 menée à l’étranger, y compris toutes les annonces de modification, ont
 moins de cinq ans et correspondent à l’état de l’autorisation de mise sur le
 marché à l’étranger;
+
+RS 814.911
+Nouvelle teneur selon le ch. 1 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er juil. 2010
+(RO 2010 1295).
+
+3
+
+812.212.21
+
+Substances thérapeutiques
 
 b.
 
@@ -215,18 +231,7 @@ c.
 les documents contiennent toutes les données requises pour la Suisse,
 notamment en ce qui concerne l’information et l’étiquetage;
 
-RS 814.911
-Nouvelle teneur selon le ch. 1 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er juil. 2010
-(RO 2010 1295).
-
-3
-
-812.212.21
 d.
-
-Substances thérapeutiques
 
 les documents sont disponibles dans une langue officielle, en anglais, ou ont
 été traduits dans l’une de ces langues; si une traduction est nécessaire, le
@@ -246,8 +251,8 @@ l’UE ou de l’AELE, l’institut peut approuver la forme d’information vala
 équivalent.
 Art. 5b17
 
-Application à des procédés et des médicaments contenant
-des principes actifs connus
+Application à des procédés et des médicaments contenant des
+principes actifs connus
 
 1 Lorsque la demande d’autorisation de mise sur le marché concerne un procédé ou
 
@@ -267,10 +272,6 @@ Application à des médicaments contentant de nouveaux principes
 actifs et à leur extension d’indication
 
 En règle générale, l’institut soumet les demandes d’autorisation de mise sur le marché d’un médicament contenant un nouveau principe actif ou leur extension
-d’indication à un examen scientifique complet. Se fondant sur les résultats
-d’examens faits à l’étranger, il peut, sur demande ou d’office, limiter son examen de
-façon appropriée dans des cas dûment motivés.
-
 16
 17
 18
@@ -287,6 +288,9 @@ Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er juil. 
 
 Médicaments. O
 
+d’indication à un examen scientifique complet. Se fondant sur les résultats
+d’examens faits à l’étranger, il peut, sur demande ou d’office, limiter son examen de
+façon appropriée dans des cas dûment motivés.
 Art. 5d19
 
 Procédés parallèles en Suisse et à l’étranger
@@ -327,10 +331,6 @@ denrées alimentaires, l’institut délivre l’autorisation uniquement dans le
 médicaments sont tels que les aliments obtenus ne présentent pas de risques pour la
 santé humaine. Il consulte l’Office fédéral de la santé publique si les résidus des
 principes actifs en question ne font pas encore l’objet d’une réglementation.
-3 L’institut rejette la demande d’autorisation lorsque les conditions ne sont pas rem-
-
-plies ou que la dénomination de la préparation se révèle contraire à l’ordre public et
-aux bonnes moeurs, ou susceptible d’induire en erreur ou de prêter à confusion.
 
 19
 20
@@ -356,6 +356,10 @@ Introduit par le ch. 1 de l’annexe à l’O de Nagoya du 11 déc. 2015, en vig
 
 Substances thérapeutiques
 
+3 L’institut rejette la demande d’autorisation lorsque les conditions ne sont pas rem-
+
+plies ou que la dénomination de la préparation se révèle contraire à l’ordre public et
+aux bonnes moeurs, ou susceptible d’induire en erreur ou de prêter à confusion.
 4 L’avis de décision comprend notamment un document récapitulant les principaux
 
 aspects matériels et juridiques de l’autorisation (résumé des caractéristiques du produit).
@@ -368,8 +372,8 @@ Transmissibilité et utilisation
 
 Art. 8a25
 
-Annonce en cas de non-mise sur le marché ou d’arrêt
-de la distribution
+Annonce en cas de non-mise sur le marché ou d’arrêt de
+la distribution
 
 1 Si un médicament n’est pas mis sur le marché dans l’année suivant l’octroi de
 
@@ -399,6 +403,22 @@ prolongation doit être déposée avec les documents requis au plus tard six moi
 la date d’expiration de l’autorisation.
 3 et 4 … 27
 
+25
+26
+27
+
+6
+
+Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 4039).
+Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 4039).
+Abrogés par le ch. I de l’O du 8 sept. 2010, avec effet au 1er oct. 2010 (RO 2010 4039).
+
+812.212.21
+
+Médicaments. O
+
 Art. 9a28
 
 Révocation et suspension
@@ -409,25 +429,6 @@ conditions fixées dans la LPTh ne sont plus remplies.
 2 Il révoque l’autorisation de mise sur le marché lorsqu’un médicament n’est plus
 
 distribué.
-25
-26
-27
-28
-
-6
-
-Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 4039).
-Nouvelle teneur selon le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 4039).
-Abrogés par le ch. I de l’O du 8 sept. 2010, avec effet au 1er oct. 2010 (RO 2010 4039).
-Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 4039).
-
-812.212.21
-
-Médicaments. O
-
 3 L’autorisation de mise sur le marché des médicaments qui ont été autorisés uni-
 
 quement pour faire face à une situation d’urgence ou qui sont destinés exclusivement à l’exportation n’est pas révoquée à l’expiration des délais fixés à l’art. 16a,
@@ -467,7 +468,20 @@ cas, le médicament est considéré comme inchangé.
 
 3 L’institut peut préciser les modifications soumises à l’obligation d’annoncer.
 
+28
+29
+
+Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 4039).
+Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+7
+
+812.212.21
 Art. 12
+
+Substances thérapeutiques
 
 Modifications soumises à une nouvelle procédure d’autorisation
 
@@ -480,18 +494,7 @@ principes actifs ou à la forme galénique.
 3 Sont dans tous les cas considérées comme essentielles les modifications touchant à
 
 un organisme génétiquement modifié présent dans un médicament.
-
-29
-
-Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
-
-7
-
-812.212.21
 Art. 13
-
-Substances thérapeutiques
 
 Réexamen des médicaments autorisés
 
@@ -545,17 +548,6 @@ langue officielle ou en anglais si le médicament est exclusivement destiné à 
 administré dans les hôpitaux et qu’il est étiqueté en conséquence. Le requérant
 s’assure que l’utilisateur qui en fait la demande peut recevoir des informations
 complémentaires dans une langue officielle.30
-Art. 15
-
-Déclaration des organismes génétiquement modifiés
-
-1 Les médicaments qui sont des OGM ou qui en contiennent doivent être désignés
-
-comme tels.
-2 Le récipient destiné à la remise, l’emballage extérieur et la notice d’emballage
-
-(information destinée aux patients) doivent porter la remarque «contient du X génétiquement modifié» ou «produit à partir de X génétiquement modifié». Le type
-d’OGM et la modification génétique doivent être indiqués dans l’information professionnelle sur le médicament.
 
 30
 
@@ -568,6 +560,17 @@ Introduit par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2
 
 Médicaments. O
 
+Art. 15
+
+Déclaration des organismes génétiquement modifiés
+
+1 Les médicaments qui sont des OGM ou qui en contiennent doivent être désignés
+
+comme tels.
+2 Le récipient destiné à la remise, l’emballage extérieur et la notice d’emballage
+
+(information destinée aux patients) doivent porter la remarque «contient du X génétiquement modifié» ou «produit à partir de X génétiquement modifié». Le type
+d’OGM et la modification génétique doivent être indiqués dans l’information professionnelle sur le médicament.
 3 L’étiquetage des substances et des mélanges de substances pouvant entrer dans les
 
 médicaments et les denrées alimentaires est régi par les dispositions de l’ordonnance
@@ -601,21 +604,6 @@ Art. 17
 
 très proche d’un médicament déjà autorisé (préparation originale) et qui est destiné
 au même emploi, peut se référer aux résultats des essais pharmacologiques, toxicologiques et cliniques du requérant précédent, pour autant:
-a.
-
-que le titulaire de l’autorisation de la préparation originale l’y autorise par
-écrit; ou
-
-b.
-
-que l’autorisation de la préparation originale remonte à plus de dix ans.
-
-2 Si une nouvelle indication, un nouveau mode d’administration, une nouvelle forme
-
-galénique, un nouveau dosage ou l’application à une nouvelle espèce animale a été
-autorisée pour la préparation originale, la demande peut se baser sur les résultats des
-essais visés à l’al. 1, pour autant:
-
 31
 
 32
@@ -634,6 +622,20 @@ Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sep
 
 Substances thérapeutiques
 
+a.
+
+que le titulaire de l’autorisation de la préparation originale l’y autorise par
+écrit; ou
+
+b.
+
+que l’autorisation de la préparation originale remonte à plus de dix ans.
+
+2 Si une nouvelle indication, un nouveau mode d’administration, une nouvelle forme
+
+galénique, un nouveau dosage ou l’application à une nouvelle espèce animale a été
+autorisée pour la préparation originale, la demande peut se baser sur les résultats des
+essais visés à l’al. 1, pour autant:
 a.
 
 que le titulaire de l’autorisation de la préparation originale l’autorise par
@@ -673,6 +675,19 @@ les agents pathogènes et que ni l’efficacité, ni la sécurité, ni la qualit
 n’en sont affectées.
 3 Toute modification apportée au procédé doit être soumise au préalable à l’approbation de l’institut.
 
+33
+34
+
+10
+
+Abrogée par le ch. I de l’O du 29 mai 2009, avec effet au 1er juil. 2009 (RO 2009 2643).
+Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
+vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+
+812.212.21
+
+Médicaments. O
+
 Art. 19a35
 
 Procédure applicable aux transplants non standardisés
@@ -683,22 +698,6 @@ disé ne peuvent être mis sur le marché que si leur procédé de fabrication a
 2 L’institut délivre l’autorisation si le procédé satisfait aux exigences fixées par la
 
 législation sur les produits thérapeutiques.
-
-33
-34
-35
-
-10
-
-Abrogée par le ch. I de l’O du 29 mai 2009, avec effet au 1er juil. 2009 (RO 2009 2643).
-Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
-vigueur depuis le 1er juil. 2007 (RO 2007 1961).
-Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
-vigueur depuis le 1er juil. 2007 (RO 2007 1961).
-
-812.212.21
-
-Médicaments. O
 
 Section 636
 Médicaments non soumis à autorisation (art. 9, al. 2ter, LPTh)
@@ -743,6 +742,21 @@ justifient une plus longue période de stockage.
 
 façon au sens de l’art 9, al. 2bis, LPTh qu’en quantité limitée par année civile, correspondant au plus à 3000 emballages prêts à être distribués contenant au maximum
 90 000 doses individuelles.
+
+35
+36
+
+Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
+vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+Introduite par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
+(RO 2010 4039).
+
+11
+
+812.212.21
+
+Substances thérapeutiques
+
 3 La restriction visée à l’al. 2 ne s’applique pas lorsqu’aucun médicament de substi-
 
 tution équivalent admis en Suisse ou dans un pays pratiquant un contrôle des médicaments équivalent n’est disponible.
@@ -753,9 +767,6 @@ Principes actifs autorisés
 Seuls les principes actifs qui répondent à au moins une des conditions suivantes
 peuvent être utilisés pour la fabrication des médicaments visés à l’art. 9, al. 2, let. a
 à cbis, LPTh:
-
-36
-
 a.
 
 ils sont contenus dans un médicament autorisé par l’institut;
@@ -764,15 +775,6 @@ b.
 
 ils sont contenus dans un médicament autorisé dans un pays pratiquant un
 contrôle de médicaments équivalent;
-
-Introduite par le ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010
-(RO 2010 4039).
-
-11
-
-812.212.21
-
-Substances thérapeutiques
 
 c.
 
@@ -791,8 +793,8 @@ reconnue par l’institut.
 
 Art. 19e
 
-Textes et données devant figurer sur les récipients et
-le matériel d’emballage
+Textes et données devant figurer sur les récipients et le matériel
+d’emballage
 
 1 Les données et les textes devant figurer sur les récipients et les emballages des
 
@@ -830,12 +832,16 @@ Principes actifs
 1 L’institut classe les principes actifs en listes de substances auxquelles correspon-
 
 dent les catégories de remise définies aux art. 23 à 27.
-2 Pour classer les principes actifs dans les listes de substances, l’institut se base en
-
-particulier sur:
 
 12
 
+812.212.21
+
+Médicaments. O
+
+2 Pour classer les principes actifs dans les listes de substances, l’institut se base en
+
+particulier sur:
 a.
 
 l’effet pharmacologique;
@@ -861,10 +867,6 @@ f.
 
 la nécessité d’un diagnostic médical ou vétérinaire ou d’une surveillance du
 traitement.
-
-812.212.21
-
-Médicaments. O
 
 3 L’institut publie les listes de substances et les tient à jour en fonction de l’état des
 
@@ -897,6 +899,10 @@ Remise sur ordonnance médicale ou vétérinaire non renouvelable
 
 Un médicament sera classé dans la catégorie des médicaments soumis à ordonnance
 non renouvelable sans l’autorisation expresse du médecin (catégorie de remise A):
+
+37
+38
+
 a.
 
 s’il contient un principe actif qui figure dans la liste de substances A;
@@ -910,8 +916,16 @@ c.
 
 si son usage sans diagnostic ni surveillance médicale ou vétérinaire risque
 d’entraîner de graves atteintes à la santé;
+Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+RS 812.121.1
 
+13
+
+812.212.21
 d.
+
+Substances thérapeutiques
 
 si, du fait d’un usage erroné, le traitement ultérieur d’affections graves risque d’être compromis de manière décisive.
 
@@ -921,10 +935,6 @@ Remise sur ordonnance médicale ou vétérinaire
 
 Un médicament sera classé dans la catégorie des médicaments soumis à ordonnance
 (catégorie de remise B):
-
-37
-38
-
 a.
 
 s’il contient un principe actif qui figure dans la liste de substances B;
@@ -933,16 +943,6 @@ b.
 
 s’il est recommandé pour lutter contre des maladies dont le traitement
 requiert un diagnostic ou une surveillance médicale ou vétérinaire;
-
-Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
-RS 812.121.1
-
-13
-
-812.212.21
-
-Substances thérapeutiques
 
 c.
 
@@ -995,6 +995,18 @@ indésirables de médicaments sont connus ou prévisibles.
 3 Ces médicaments peuvent être remis par toute personne exerçant une profession
 
 médicale, sans ordonnance médicale ni vétérinaire.
+
+39
+
+14
+
+Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+812.212.21
+
+Médicaments. O
+
 Art. 25a40
 
 Remise par les professionnels de la médecine complémentaire
@@ -1008,23 +1020,6 @@ Elargissement du droit de remise pour les droguistes
 1 Les cantons dans lesquels des droguistes titulaires du diplôme fédéral étaient habi-
 
 lités, au 1er janvier 2002, à remettre des médicaments de la catégorie de remise C
-39
-40
-41
-
-14
-
-Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-
-812.212.21
-
-Médicaments. O
-
 peuvent autoriser les droguistes à remettre ces médicaments si les conditions prévues
 à l’art. 25, al. 4, LPTh sont satisfaites.42
 2 Une telle autorisation doit être limitée à deux ans. Elle peut être renouvelée sur
@@ -1064,7 +1059,30 @@ si son utilisation requiert un conseil spécialisé.
 
 médicaments peuvent être remis par les personnes habilitées en vertu de
 l’art. 25, al. 1, let. a, b et d, LPTh sans ordonnance médicale ou vétérinaire.
+
+40
+41
+42
+43
+44
+
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+(RO 2010 1295).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
+(RO 2010 1295).
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+
+15
+
+812.212.21
 Art. 27
+
+Substances thérapeutiques
 
 Remise sans conseil spécialisé
 
@@ -1086,23 +1104,6 @@ si son utilisation ne requiert aucun conseil spécialisé.
 2 Ces médicaments peuvent être remis par quiconque sans ordonnance médicale ou
 
 vétérinaire.
-
-42
-43
-44
-
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
-(RO 2010 1295).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 15 avril 2010
-(RO 2010 1295).
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-
-15
-
-812.212.21
-
-Substances thérapeutiques
 
 Chapitre 3a45
 Art. 27a
@@ -1151,6 +1152,17 @@ Médecins-dentistes au bénéfice d’une autorisation cantonale
 Le canton peut autoriser les médecins-dentistes au bénéfice d’une autorisation cantonale à utiliser les médicaments soumis à ordonnance qui sont nécessaires dans
 l’exercice de leur profession.
 
+45
+
+16
+
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+
+812.212.21
+
+Médicaments. O
+
 Chapitre 4
 
 Restrictions à la distribution
@@ -1169,17 +1181,6 @@ Conditions d’octroi
 
 caments doit être au bénéfice d’une autorisation cantonale l’habilitant à tenir une
 officine publique.
-45
-
-16
-
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-
-812.212.21
-
-Médicaments. O
-
 2 De surcroît, le requérant doit, à l’aide d’un système d’assurance-qualité, s’assurer
 
 que:
@@ -1221,7 +1222,20 @@ santé.
 
 vétérinaires doivent être respectées conformément à l’ordonnance du 18 août 2004
 sur les médicaments vétérinaires46.47
+
+46
+47
+
+RS 812.212.27
+Introduit par le ch. 1 de l’annexe 3 à l’O du 18 août 2004 sur les médicaments vétérinaires
+(RO 2004 4057).
+
+17
+
+812.212.21
 Art. 30
+
+Substances thérapeutiques
 
 Information de l’institut par les autorités cantonales
 
@@ -1247,19 +1261,8 @@ mis sur le marché relève de la compétence des cantons.
 
 remise respectent notamment:
 a.
-46
-47
 
 les prescriptions relatives aux droits de remise;
-RS 812.212.27
-Introduit par le ch. 1 de l’annexe 3 à l’O du 18 août 2004 sur les médicaments vétérinaires
-(RO 2004 4057).
-
-17
-
-812.212.21
-
-Substances thérapeutiques
 
 b.
 
@@ -1299,6 +1302,11 @@ si les charges et les conditions ordonnées par l’institut sont respectées.
 
 ments autorisés sont conformes à l’autorisation de mise sur le marché, notamment en
 ce qui concerne:
+
+48
+
+18
+
 a.
 
 la composition;
@@ -1306,6 +1314,13 @@ la composition;
 b.
 
 les spécifications;
+
+Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
+1er sept. 2004 (RO 2004 4037).
+
+812.212.21
+
+Médicaments. O
 
 c.
 
@@ -1336,18 +1351,6 @@ juge nécessaire.
 
 art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations dans
 le domaine des médicaments49.
-48
-49
-
-18
-
-Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
-RS 812.212.1
-
-812.212.21
-
-Médicaments. O
 
 Section 2
 
@@ -1364,12 +1367,15 @@ Vigilance
 
 Art. 35
 
-Obligation d’annoncer de la part du fabricant ou du titulaire
-de l’autorisation
+Obligation d’annoncer de la part du fabricant ou du titulaire de
+l’autorisation
 
 1 Le fabricant ou le titulaire de l’autorisation doivent annoncer tout risque présumé
 
 constaté en Suisse en relation avec l’emploi de médicaments, soit:
+
+49
+
 a.
 
 tout effet indésirable grave lié à l’emploi d’un médicament;
@@ -1391,6 +1397,14 @@ e.
 
 toute restriction inhabituelle de la distribution.
 
+RS 812.212.1
+
+19
+
+812.212.21
+
+Substances thérapeutiques
+
 2 Les cas visés à l’al. 1, let. a à c, doivent être communiqués sous forme d’annonces
 
 dépersonnalisées, comprenant toutes les données importantes à disposition et exposant en particulier si l’effet indésirable du médicament est connu et si des mesures
@@ -1401,9 +1415,6 @@ labiles est régie par l’art. 25 de l’ordonnance du 17 octobre 2001 sur les 
 4 Le fabricant ou le titulaire de l’autorisation doivent annoncer les risques constatés
 
 à l’étranger en relation avec l’emploi d’un médicament, soit:
-
-50
-
 a.
 
 tout effet indésirable encore inconnu, pour autant qu’il y ait lieu de prendre
@@ -1418,14 +1429,6 @@ compris les cas graves d’abus et d’intoxication;
 c.
 
 tout défaut de qualité concernant des lots mis sur le marché en Suisse.
-
-RS 812.212.1
-
-19
-
-812.212.21
-
-Substances thérapeutiques
 
 5 Les cas visés à l’al. 4 doivent être communiqués en bloc à l’institut sous forme de
 
@@ -1471,8 +1474,17 @@ par le biais de leur système international de vigilance, ils doivent respecter 
 d’annonce suivants:
 a.
 
+50
+
+20
+
 cinq jours pour tout risque lié à l’emploi d’un médicament, nécessitant à
 court terme des mesures visant à garantir la sécurité des médicaments;
+RS 812.212.1
+
+812.212.21
+
+Médicaments. O
 
 b.
 
@@ -1490,8 +1502,8 @@ six mois pour tout effet indésirable sans risque grave.
 
 Art. 37
 
-Obligation d’annoncer des personnes habilitées à remettre ou
-à utiliser des médicaments à titre professionnel
+Obligation d’annoncer des personnes habilitées à remettre ou à
+utiliser des médicaments à titre professionnel
 
 1 Les personnes qui remettent ou utilisent des médicaments à titre professionnel sont
 
@@ -1511,13 +1523,6 @@ tout défaut de qualité présumé.
 2 Ces informations doivent être communiquées aux services désignés par l’institut;
 
 elles doivent comprendre toutes les données importantes à disposition.
-
-20
-
-812.212.21
-
-Médicaments. O
-
 3 Les décès et les effets indésirables mortels liés à l’emploi d’un médicament, ou
 
 encore les défauts de qualité présumés susceptibles d’entraîner des effets indésirables doivent être annoncés immédiatement et en aucun cas au-delà de 15 jours suivant la constatation. Le délai d’annonce est de 15 jours pour les autres effets indésirables graves liés à l’emploi d’un médicament. Tous les autres événements soumis à
@@ -1547,22 +1552,18 @@ sur les risques liés à l’emploi des médicaments concernés.
 3 Le titulaire de l’autorisation ou le fabricant désigne un responsable technique qua-
 
 lifié chargé d’assumer l’obligation d’annoncer les effets indésirables de médicaments. Le titulaire de l’autorisation ou le fabricant peut déléguer cette tâche à une
+21
+
+812.212.21
+
+Substances thérapeutiques
+
 tierce personne compétente. Les exigences auxquelles doit satisfaire celle-ci sont
 définies à l’art. 7, al. 3, let. f, de l’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments51.
 4 Les établissements qui utilisent des produits sanguins labiles mettent en place à cet
 
 effet un système d’assurance-qualité conformément à l’état des connaissances techniques et scientifiques. Ils désignent un responsable chargé d’assumer l’obligation
 d’annoncer.
-
-51
-
-RS 812.212.1
-
-21
-
-812.212.21
-
-Substances thérapeutiques
 
 Chapitre 7
 
@@ -1589,6 +1590,32 @@ certains essais, il le justifie envers l’institut. Dans les cas dûment justif
 sont respectées; il décide de la prise en compte des essais non cliniques correspondants pour son examen.
 Art. 41 et 4255
 
+51
+52
+
+53
+54
+
+55
+
+22
+
+RS 812.212.1
+Abrogé par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
+en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
+(RO 2005 2695).
+RS 813.112.1
+Nouvelle teneur selon le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification
+du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
+1er août 2005 (RO 2005 2695).
+Abrogés par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
+en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
+(RO 2005 2695).
+
+812.212.21
+
+Médicaments. O
+
 Chapitre 8
 
 Exécution
@@ -1606,37 +1633,9 @@ Autorité compétente
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires56:
 a.
 
-52
-
-53
-54
-
-55
-
-56
-
-22
-
 exécute les dispositions de la présente ordonnance en ce qui concerne
 l’autorisation de mise sur le marché des médicaments immunologiques à
 usage vétérinaire;
-
-Abrogé par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
-en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
-(RO 2005 2695).
-RS 813.112.1
-Nouvelle teneur selon le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
-Abrogés par le ch. II 6 de l’O du 18 mai 2005 sur l’abrogation et la modification du droit
-en vigueur du fait de la loi sur les produits chimiques, avec effet au 1er août 2005
-(RO 2005 2695).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-
-812.212.21
-
-Médicaments. O
 
 b.
 
@@ -1670,6 +1669,32 @@ Traitement des données personnelles
 
 personnelles dont ils ont besoin pour accomplir toutes les tâches que leur confère la
 présente ordonnance. Ils peuvent aussi traiter:
+56
+57
+
+58
+
+59
+60
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+Introduit par le ch. I 3 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le
+ch. 1 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
+en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de
+l’Agence européenne des médicaments (EMEA) à l’adresse Internet:
+http://www.emea.europa.eu
+RS 814.911
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+
+23
+
+812.212.21
+
+Substances thérapeutiques
+
 a.
 
 les données relatives à la santé, recueillies dans le cadre de la surveillance
@@ -1685,31 +1710,6 @@ assumer les tâches qui lui incombent.
 2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
 
 sur la protection des données61.
-
-57
-
-58
-
-59
-60
-61
-
-Introduit par le ch. I 3 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le
-ch. 1 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
-en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de
-l’Agence européenne des médicaments (EMEA) à l’adresse Internet:
-http://www.emea.europa.eu
-RS 814.911
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-RS 235.1
-
-23
-
-812.212.21
-
-Substances thérapeutiques
 
 Chapitre 9
 
@@ -1750,10 +1750,30 @@ Quiconque a déjà mis en circulation des transplants standardisés, adresse à 
 une demande d’autorisation de mise sur le marché jusqu’au 31 décembre 2007. Il
 peut poursuivre la mise sur le marché des transplants standardisés jusqu’à ce que
 l’institut rende sa décision.
+
+61
+62
+63
+64
+
+24
+
+RS 235.1
+Anciennement avant art. 45. Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004,
+en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
+(RO 2004 4037).
+Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
+vigueur depuis le 1er juil. 2007 (RO 2007 1961).
+
+812.212.21
+
+Médicaments. O
+
 Art. 44e65
 
-Disposition transitoire relative à la modification
-du 8 septembre 2010
+Disposition transitoire relative à la modification du
+8 septembre 2010
 
 1 Si un médicament autorisé ne se trouve pas sur le marché le 1er octobre 2010, le
 
@@ -1763,35 +1783,17 @@ titulaire de l’autorisation doit le notifier à l’institut au plus tard le 3
 conditions fixées aux art. 19c à 19e peuvent être fabriqués et étiquetés selon l’ancien
 droit jusqu’au 31 décembre 2010. Ils peuvent être remis aux consommateurs jusqu’à
 épuisement des stocks.
-
-62
-63
-64
-65
-
-24
-
-Anciennement avant art. 45. Nouvelle teneur selon le ch. I 3 de l’O du 18 août 2004,
-en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
-Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-Introduit par le ch. 2 de l’annexe 7 à l’O du 16 mars 2007 sur la transplantation, en
-vigueur depuis le 1er juil. 2007 (RO 2007 1961).
-Introduit par le ch. I de l’O du 29 mai 2009 (RO 2009 2643). Nouvelle teneur selon le
-ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4039).
-
-812.212.21
-
-Médicaments. O
-
 Art. 45
 
 Entrée en vigueur66
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
+65
 66
 
+Introduit par le ch. I de l’O du 29 mai 2009 (RO 2009 2643). Nouvelle teneur selon le
+ch. I de l’O du 8 sept. 2010, en vigueur depuis le 1er oct. 2010 (RO 2010 4039).
 Introduit par le ch. I 3 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
 (RO 2004 4037).
 
