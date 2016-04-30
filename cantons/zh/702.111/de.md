@@ -3,19 +3,19 @@ jurisdiction: "ZH"
 number: "702.111"
 title: "Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/123821/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/123823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22270"
 format: "pdf"
 ---
 
-V über die Sachverständigenkommissionen gemäss § 216 PBG
+Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
 
 702.111
 
 Verordnung
 über die Sachverständigenkommissionen
-gemäss § 216 PBG3
+gemäss § 216 PBG3 (VSVK)7
 (vom 12. Januar 2005)1
 Der Regierungsrat beschliesst:
 
@@ -42,13 +42,13 @@ a. zu den Inventaren des Kantons,
 b. zur Schutzwürdigkeit von überkommunalen Schutzobjekten,
 c. zur Schutzwürdigkeit neu entdeckter oder nicht erforschter Schutzobjekte von hoher archäologischer Bedeutung,
 
-1. 1. 12 - 75
+1. 7. 16 - 93
 
 1
 
 702.111
 
-V über die Sachverständigenkommissionen gemäss § 216 PBG
+Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
 
 d. zu Projekten des Kantons und der Gemeinden für grössere Bauten
 und Anlagen im Bereich von Schutzobjekten von überkommunaler Bedeutung.
@@ -82,7 +82,7 @@ Kommissionen können sich gegenseitig zur Mitberichterstattung einladen.
 
 2
 
-V über die Sachverständigenkommissionen gemäss § 216 PBG
+Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
 
 702.111
 
@@ -116,13 +116,13 @@ der Kommisverordnung zum Personalgesetz2 entschädigt.
 
 sionsmitglieder
 
-1. 1. 12 - 75
+1. 7. 16 - 93
 
 3
 
 702.111
 
-V über die Sachverständigenkommissionen gemäss § 216 PBG
+Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
 
 3. Kostendeckung
 Grundsatz
@@ -141,14 +141,7 @@ weiterverrechnet werden können,
 4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
 5. von kantonalen Inventaren.
 b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes.
-2 Keine Kosten werden erhoben für die Begutachtung:
-a. von Schutzobjekten im Zusammenhang mit Schutzmassnahmen,
-namentlich Verträge, Verfügungen, Verordnungen oder Rettungsgrabungen,
-b. der Qualifizierung der Schutzobjekte als solche von kantonaler,
-regionaler oder kommunaler Bedeutung,
-c. im Zusammenhang mit der Leistung eines Staatsbeitrages an die
-Erhaltung, den Unterhalt, die Pflege, die Wiederherstellung, den
-Ersatz, die Restauration oder die Renovation von Schutzobjekten.
+2 . . .8
 
 Bemessung
 der Kosten
@@ -162,19 +155,20 @@ Architektur- und Ingenieuraufträgen, abzüglich 20%.
 ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz oder
 teilweise darauf verzichtet werden, die Kosten in Rechnung zu stellen.
 
-4
-
-V über die Sachverständigenkommissionen gemäss § 216 PBG
-
-702.111
-
-§ 13.6 Die verbleibenden Aufwendungen der Kommissionen wer- Belastung der
-den im Verhältnis der Zahl der kostenlos erstellten Gutachten den fol- verbleibenden
+Belastung der
+verbleibenden
 Aufwendungen
-genden Amtsstellen belastet:
+
+§ 13.6 Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den folgenden Amtsstellen belastet:
 a. Amt für Raumentwicklung für Gutachten in den Fachbereichen
 Denkmalpflege, Archäologie, Ortsbild- und Landschaftsschutz,
 b. Amt für Landschaft und Natur für Gutachten im Fachbereich Naturschutz.
+
+4
+
+Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
+
+702.111
 
 4. Schlussbestimmungen
 § 14. 1 Diese Verordnung tritt auf den 1. März 2005 in Kraft.
@@ -192,8 +186,12 @@ LS 177.111.
 seit 15. Mai 2006.
 6 Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
+7 Fassung gemäss RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29). In
+Kraft seit 1. Mai 2016.
+8 Aufgehoben durch RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29).
+In Kraft seit 1. Mai 2016.
 2
 
-1. 1. 12 - 75
+1. 7. 16 - 93
 
 5
