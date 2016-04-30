@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174238/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/174239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ décrète ce qui suit :
 Titre I Dispositions générales
 Art. 1 (17) Champ d’application
 1 La présente loi s’applique :
-a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (24)
-b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (25)
+b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (24)
 c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 d) aux membres du personnel du pouvoir judiciaire;
 e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services
@@ -35,7 +35,7 @@ médicaux adoptés par les établissements publics médicaux;
 f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général;
 g) au personnel de l'Institution de maintien, d'aide et de soins à domicile. (22)
 2 Les fonctions qui relèvent des lois :
-a) sur l’instruction publique, du 17 septembre 2015; (25)
+a) sur l’instruction publique, du 17 septembre 2015; (26)
 b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique;
 c) sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013, en tant qu’elles ne sont pas exercées par des membres du corps administratif et
 technique,(23)
@@ -171,8 +171,8 @@ personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de
 fonctionnaire.(12)
 Art. 18 Non-licenciement d’une femme enceinte
-1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
 
+1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
 2 Les cas de licenciement avec effet immédiat sont réservés.
 Art. 19 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour activité syndicale.
@@ -251,8 +251,8 @@ l'intéressé.(12)
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
-1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 
+1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
@@ -264,11 +264,11 @@ générale de l’établissement.
 Art. 31 Recours contre une décision de résiliation des rapports de service
 1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la
-réintégration.(26)
-3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (26)
+réintégration.(27)
+3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (27)
 4 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être
 inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant un employé, l’indemnité ne peut être supérieure à 6
-mois.(26)
+mois.(27)
 Art. 31A(1) Recours en matière de certificat de travail
 Tout membre du personnel peut recourir à la chambre administrative de la Cour de justice (21) contre les décisions relatives à un certificat de travail le concernant.
 Art. 32 Procédure
@@ -367,11 +367,13 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 18.03.2011
 23. n. : 1/2c
 29.08.2013
-24. n.t. : 1/1a
+24. n.t. : 1/1b
+09.09.2014
+25. n.t. : 1/1a
 23.01.2015
-25. n.t. : 1/2a
+26. n.t. : 1/2a
 17.09.2015
-26. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3
+27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3
 16.10.2015
 
 01.01.2000
@@ -401,6 +403,7 @@ Modifications :
 01.01.2011
 01.01.2012
 01.04.2014
+01.05.2016
 21.03.2015
 01.01.2016
 19.12.2015
