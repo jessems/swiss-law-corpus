@@ -1,146 +1,184 @@
 ---
 jurisdiction: "GE"
 number: "F 1 05.01"
-title: "Règlement d'application de la loi sur la police"
+title: "Règlement sur l’organisation de la police"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179328/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/179329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur la police
-(RPol)
+Règlement sur l’organisation de la police
+(ROPol)
 
 F 1 05.01
 
 Tableau historique
-du 25 juin 2008
-(Entrée en vigueur : 1 er octobre 2008)
+du 16 mars 2016
+(Entrée en vigueur : 1 er mai 2016)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 54 de la loi sur la police, du 26 octobre 1957 (ci-après : la loi),
+vu les articles 4, 6, 8 à 15, 16, alinéa 1, 18, alinéa 1, 19, alinéa 2, 22, 23, 44, 45, alinéa 2, 46, alinéa 1, 47 à 53, 55, 61 et 64 de la loi sur la police, du 9 septembre 2014,
 arrête :
 
-Chapitre I Délégation de compétences
-Art. 1 Délégation de compétences
-1 Le chef du département de la sécurité et de l’économie (9) (ci-après : département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C, alinéa 2, 35A,
-alinéa 2, 42, alinéa 3, et 43, alinéa 2, de la loi.
-2 La délégation de compétences de l’alinéa 1 ne s’étend pas aux fonctions de chef de la police, chef de la police adjoint, chef de la police judiciaire, commandant de la gendarmerie,
-chef de la police de la sécurité internationale, chef des services généraux.
+Chapitre I Organisation générale
+Art. 1 Suppléance du commandant
+Dans le domaine opérationnel, le chef de la direction des opérations (ci‑après : chef des opérations) supplée le commandant de la police (ci-après : commandant) lorsque celui-ci est
+absent. Dans le domaine administratif, le chef de la direction des services d’état-major (ci-après : chef d’état-major) assure cette suppléance.
+Art. 2 Etat-major
+1 Le commandant dispose d’un état-major composé des chefs des services mentionnés à l’article 6, lettres a et b, de la loi sur la police, du 9 septembre 2014 (ci-après : la loi).
+2 L'état-major fonctionne comme un conseil de direction et conseille utilement le commandant.
+Art. 3 Suppléance dans les services
+Le commandant désigne, au sein de l’état-major de chaque service opérationnel (art. 6, lettre b, de la loi), l'officier ou le cadre qui supplée le chef du service lorsque celui-ci est absent.
+Art. 4 Organisation et effectif des services
+Les effectifs cumulés optimaux de policiers et d’assistants de sécurité publique armés des services de la police sont les suivants :
+a) police-secours : 6 postes par tranche de 10 000 personnes constituant la population du Grand Genève;
+b) la police judiciaire : 3,5 postes par tranche de 10 000 personnes constituant la population du Grand Genève;
+c) la police de proximité : 8,5 postes par tranche de 10 000 personnes constituant la population résidante du canton;
+d) la police internationale : 8,5 postes par tranche de 10 000 personnes constituant la population résidante du canton;
+e) la police routière : 2,5 postes par tranche de 10 000 personnes constituant la population diurne du canton;
+f) la direction des opérations : 200 équivalents temps plein au maximum;
+g) les services d'appui : 60 équivalents temps plein au maximum.
+Art. 5 Grades
+1 Le commandant porte le grade de colonel.
+2 Le chef des opérations et le chef d’état-major portent le grade de lieutenant-colonel.
+3 Les chefs de police-secours, de la police judiciaire, de la police de proximité, de la police internationale, de la police routière, du centre opérations et planification et du service des
+commissaires de police portent le grade de major.
+4 Les commissaires de police portent le grade de capitaine.
+5 Les officiers supérieurs portent les grades de capitaine et premier-lieutenant.
+6 Les officiers portent les grades de lieutenant et adjudant.
+7 Les sous-officiers portent les grades de sergent-major, sergent-chef et sergent.
+8 Les collaborateurs portent les grades de caporal et inspecteur principal, appointé et inspecteur principal adjoint, gendarme et inspecteur.
+Art. 6 Port de l'uniforme
+1 Le commandant peut ordonner le port de l'uniforme dans d'autres services que ceux mentionnés à l'article 15 de la loi. Il ordonne les exceptions prévues par cette disposition.
+2 Tous les officiers supérieurs sont équipés au minimum de l'uniforme de représentation et le portent lors des cérémonies officielles et lorsqu'ils représentent la police dans le cadre
+d'une mission spécifique ou sur ordre.
+3 Le commandant peut ordonner le port de l'uniforme par les officiers supérieurs lors d'autres événements.
+4 Celui qui aura porté abusivement l’uniforme ou un accessoire de l'équipement, aura refusé de le porter malgré l’ordre reçu ou l’aura porté de façon non conforme aux prescriptions ou
+aux ordres reçus s'expose à une sanction disciplinaire au sens des articles 36 et suivants de la loi, sans préjudice d'une éventuelle sanction pénale.
+Art. 7 Organisation territoriale
+L’emplacement et le secteur des postes de police sont fixés par le Conseil d’Etat, sur proposition du département de la sécurité et de l'économie (ci‑après : département).
 
-Chapitre II(2) Durée du travail, horaires de service et heures supplémentaires
-Art. 2 (2) Durée du travail
-La durée normale du travail est, en moyenne, de 520 heures par trimestre.
-Art. 3 (2) Horaire de service
-1 Le chef de la police détermine les horaires de service dans le cadre de l'article 2.
-2 Les horaires de service doivent être approuvés par le département et l'office du personnel de l'Etat.
-Art. 4 (2) Heures supplémentaires
-Une heure supplémentaire est une heure effectuée en dépassement du temps de travail planifié.
-Art. 5 (2) Barème de majoration et modes de rémunération des heures supplémentaires
-1 Chaque heure supplémentaire est majorée de 25% en temps ou en francs.
-2 Chaque heure supplémentaire effectuée pendant un jour de liberté ou de repos est rétribuée avec une majoration de 100%.
-3 Les heures supplémentaires sont compensées prioritairement par des congés.
-4 Le fonctionnaire de police peut demander le paiement d'un maximum de 200 heures supplémentaires par année. La demande doit être formulée jusqu'au mois de novembre de
-l'année en cours. Le paiement est effectué le mois de décembre.
-5 Le solde des heures supplémentaires effectuées pendant une année doit être intégralement repris l'année suivante. Des exceptions sont possibles, notamment en cas de maladie,
-d'accident, ou de besoins du service.
+Chapitre II Obligations particulières
+Art. 8 Activités hors service
+1 Lorsqu'ils ont un doute sur la compatibilité d'une activité hors service avec la dignité de la fonction ou l’accomplissement des devoirs de service, les membres du personnel de la
+police sont tenus d'en informer le commandant.
+2 Dans le cas où le commandant juge une activité hors service incompatible avec l'exercice de la fonction, il saisit le chef du département.
+3 Lorsqu’une activité hors service est incompatible avec la dignité de la fonction ou peut porter préjudice à l’accomplissement des devoirs de service, le chef du département en interdit
+l’exercice.
+4 Les membres du personnel de la police doivent obtenir l'autorisation du chef du département pour exercer une activité hors service rémunérée.
+Art. 9 Interdiction temporaire d’exercer une activité
+1 Celui qui n’aura pas respecté l’interdiction prévue à l'article 44 de la loi sera condamné à une amende n'excédant pas 30 000 F.
+2 Le chef du département est compétent pour prononcer l’amende prévue à l’alinéa 1. Sa décision peut faire l’objet d’un recours devant la chambre administrative de la Cour de justice.
 
-Chapitre III Droits et devoirs des fonctionnaires de police
-Art. 6 Droits et devoirs des fonctionnaires de police
-Les droits et devoirs des fonctionnaires de police sont fixés par la loi et les règlements, ainsi que par le serment et les ordres de service.
+Chapitre III Interventions policières
+Art. 10 Clause générale de police
+La police prend, même sans base légale particulière, les mesures d'urgence indispensables pour rétablir l'ordre en cas de troubles graves ou pour écarter des dangers sérieux, directs
+ou imminents menaçant la sécurité et l'ordre publics.
+Art. 11 Numéro de matricule
+1 Les exceptions au port obligatoire du numéro de matricule par le personnel de la police en uniforme sont les suivantes :
+a) opérations de maintien de l’ordre;
+b) interventions lors de manifestations;
+c) engagement des unités d’intervention;
+d) grande tenue et tenue de représentation.
+2 Hors les cas visés à l’alinéa 1, si l’urgence et des motifs impérieux liés à la protection de la personnalité le justifient, le commandant peut, exceptionnellement et de façon limitée dans
+le temps, suspendre l’obligation du port du numéro de matricule par le personnel de la police servant en uniforme et engagé dans une mission particulière.
+Art. 12 Identification de la personne et fouilles
+1 Les policiers sont habilités à procéder à la vérification d’identité, aux mesures d’identification et aux fouilles prévues aux articles 47 à 50 de la loi.
+2 Au vu de leurs compétences particulières ou de leur appartenance à certaines unités déterminées, les assistants de sécurité publique armés et d’autres membres du personnel de la
+police peuvent être autorisés par le commandant à procéder à la vérification d’identité, aux mesures d’identification et aux fouilles prévues aux articles 47 à 50 de la loi.
+Art. 13 Rétention pour des motifs de police
+1 Le commandant fixe la procédure relative à la rétention dans les locaux de police en application de l'article 51 de la loi.
+2 En tous les cas, la rétention cesse après 3 heures au maximum, à moins que la personne concernée ne doive être retenue pour un autre motif que celui tiré de l’article 51 de la loi.
+Art. 14 Dépôt d’une demande d’asile à l’aéroport
 
-Chapitre IV Entretien d'évaluation et de développement et entretien de service à la demande du
-fonctionnaire de police
-Art. 7 Entretien d'évaluation et de développement
-1 En règle générale, le supérieur hiérarchique a un entretien individuel avec chacun de ses collaborateurs une fois tous les deux ans.
-2 Dans le cas particulier d’une promotion, le fonctionnaire de police est évalué, dans le cadre d’un entretien individuel, sur ses prestations, ses compétences et son comportement au
-plus tard deux ans après son changement de grade et dans l’année qui précède l’obtention d’un nouveau grade.
-3 L’entretien porte sur les tâches dévolues au collaborateur et sur leur réalisation en rapport avec les objectifs du service, ainsi que sur les besoins et moyens à disposition.
-4 La date de l'entretien est arrêtée au moins deux semaines à l'avance.
-5 Un protocole d’entretien est signé par les deux parties. Les divergences éventuelles peuvent y figurer ou faire l’objet d’une note rédigée par l’intéressé.
-6 Un recours auprès de l'autorité hiérarchique supérieure est ouvert. Le collaborateur peut se faire accompagner d'une personne de son choix.
-Art. 8 Entretien de service à la demande du fonctionnaire de police
-1 Le fonctionnaire de police peut demander en tout temps un entretien de service à son supérieur hiérarchique.
-2 Les modalités de cet entretien sont fixées par les ordres de service.
+1 Lorsqu’une personne étrangère demande l’asile, sous quelque forme que ce soit, à la frontière de l’Aéroport international de Genève, son cas est immédiatement signalé au Secrétariat
+d'Etat aux migrations.
+2 Si la personne qui demande l’asile n’est pas autorisée à entrer immédiatement en Suisse, elle est retenue dans la zone de transit international de l’Aéroport international de Genève
+dans l’attente d’une décision.
+3 La personne concernée est informée qu'elle a le droit de faire appel à un mandataire. Dans ce but, la police met à sa disposition une liste de mandataires ou avocats, un appareil
+téléphonique et, en cas de besoin, assure le concours d’un traducteur.
+4 Le mandataire pressenti ou confirmé doit pouvoir s’entretenir librement et sans délai avec son mandant, avec l’aide d’un traducteur lorsque cela est nécessaire.
+5 L’audition de la personne qui demande l’asile se fait en présence de son mandataire, dans une langue qu’elle comprend et dans laquelle elle est capable de s’exprimer, avec le
+concours d’un traducteur en cas de besoin.
+6 La personne concernée et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est réitérée
+que si les circonstances le justifient.
+7 Aucun renvoi ne peut intervenir sans une décision définitive du Secrétariat d'Etat aux migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé et à
+son mandataire.
+8 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
+Art. 15 Mesure d’éloignement – Principe
+Le type et la durée de la mesure d'éloignement dépendent de la gravité et de l’intensité du trouble qui la justifie (art. 53, al. 1, de la loi).
+Art. 16 Mesure d’éloignement – Procédure
+1 Les policiers sont habilités à prononcer une mesure d’éloignement pour une durée maximale de 24 heures (art. 53, al. 2, lettre a, de la loi). En pareil cas, le commissaire de police de
+permanence est immédiatement informé.
+2 Les commissaires de police sont habilités à prononcer une mesure d’éloignement pour une durée excédant 24 heures. En pareil cas, la personne qui fait l’objet de la mesure
+d’éloignement peut être conduite dans des locaux de police pour que la décision écrite afférente lui soit notifiée.
+3 La décision écrite est immédiatement exécutoire, nonobstant recours. L’article 66, alinéa 3, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
+4 La décision écrite fait mention :
+a) de l’identité de la personne qui fait l’objet de la mesure;
+b) de la durée de la mesure prononcée;
+c) de la désignation exacte du lieu ou du périmètre dont l’accès est interdit;
+d) des motifs sommairement décrits qui justifient la décision;
+e) de la menace de la peine prévue à l’article 292 du code pénal suisse en cas de non-respect de la mesure;
+f) de la possibilité de contester la mesure, dans les 30 jours, en déposant un recours à la chambre administrative de la Cour de justice;
+g) de l’indication que la mesure est immédiatement exécutoire, nonobstant recours.
+5 La personne qui fait l’objet d’une mesure d’éloignement, quelle que soit la durée de celle-ci, peut être immédiatement conduite hors du lieu ou du périmètre concerné.
+Art. 17 Usage de l’arme à feu
+1 Comme ultime moyen de permettre à la police d’accomplir ses missions, l’arme à feu peut être engagée de façon proportionnée aux circonstances dans les cas suivants :
+a) lorsque la police est attaquée ou menacée d'une attaque imminente;
+b) lorsqu'en présence de la police, un tiers est attaqué ou menacé d'une attaque imminente;
+c) lorsqu'une personne, ayant commis un crime grave et présentant un danger grave et imminent pour la vie ou l’intégrité corporelle d’autrui, tente de se soustraire par la fuite à
+l'arrestation ou à une détention en cours d'exécution et que l’usage de l’arme constitue l’unique moyen d’empêcher sa fuite;
+d) pour libérer un otage;
+e) pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et dont la destruction lui causerait un important préjudice.
+2 Les policiers peuvent engager l’arme à feu dans les cas prévus à l’alinéa 1, lettres a à e. Les autres membres armés du personnel de la police le peuvent dans les cas prévus à
+l’alinéa 1, lettres a et b.
+3 Si les circonstances le permettent, l'usage d'une arme à feu est précédé d'une sommation.
+4 Pour le surplus, le commandant précise les conditions de l’usage de l’arme à feu et la procédure à suivre lorsque celle-ci a été engagée.
 
-Chapitre V Reclassement et résiliation des rapports de service pour motif fondé
-Art. 9 Entretien de service à la demande de la hiérarchie
-1 Un entretien de service entre le fonctionnaire de police et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel, à l'exclusion des infractions
-disciplinaires.
-2 Le fonctionnaire de police peut se faire accompagner d'un représentant de son syndicat ou d'un membre du corps de police. Il peut demander qu'un responsable des ressources
-humaines soit présent.
-3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (7)
-4 La convocation précise la nature, le motif de l'entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
-5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
-membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(7)
-Procédure écrite
+Chapitre IV Vidéosurveillance
+Art. 18 Vidéosurveillance – Principe
+La police met en place et exploite un dispositif de vidéosurveillance.
+Art. 19 Vidéosurveillance – Conditions et restrictions
+1 L'utilisation d'un dispositif de vidéosurveillance est clairement signalée.
+2 L’utilisation de la vidéosurveillance aux fins de contrôle en temps réel des activités du personnel est interdite.
+3 En aucun cas, les locaux strictement réservés au personnel de la police ne peuvent être surveillés.
+4 Toutes les dispositions nécessaires sont prises afin que, dans l'accomplissement de leurs activités à leur poste de travail, les membres du personnel de la police, dans toute la
+mesure du possible, ne se trouvent pas de manière permanente dans le champ de prise de vue des caméras.
+Art. 20 Vidéosurveillance – Images enregistrées
+1 Le chef d’état-major fait fonction d’officier chargé de la vidéosurveillance.
+2 Le chef du service concerné sauvegarde systématiquement toutes les images enregistrées :
+a) lorsqu’un membre du personnel de la police est victime de violences;
+b) lors d’usage de la force par le personnel de la police, notamment avant ou durant un placement en cellule;
+c) sur requête du Ministère public ou de l'inspection générale des services;
+d) lorsqu’une allégation de mauvais traitement parvient à sa connaissance, notamment sous la forme d’un constat de lésions traumatiques ou d’un signalement par le lésé, par un
+membre du personnel de la police ou par un tiers;
+e) lors de rixes, de violences ou de toute autre situation analogue qui le requiert.
+3 Sauf dans le cas d'investigations entreprises en application du code de procédure pénale suisse, du 5 octobre 2007, seuls le commandant ou un membre de l’état-major qu'il désigne
+peuvent procéder au visionnement des images sauvegardées. Ils décident en outre des suites à donner.
+4 Le chef d’état-major tient, sous clé, un registre daté des enregistrements sauvegardés, toutes catégories confondues, ainsi que des visionnements effectués et des personnes
+concernées. Il rend compte mensuellement au commandant.
+5 Les enregistrements sont cotés et mention en est faite dans le rapport afférent à l’incident.
 
-6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas se dérouler dans les locaux de l'administration en raison, notamment,
-de la détention du membre du personnel, de sa disparition, de son absence pour cause de maladie ou d'accident, ou de sa non-comparution alors qu'il a été dûment convoqué.(7)
-7 Le supérieur hiérarchique transmet par écrit au membre du personnel les faits qui lui sont reprochés et lui impartit un délai de 30 jours pour faire ses observations. (7)
-Art. 10 Reclassement
-1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 21, alinéa 3, de la loi générale relative
-au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (6), du 4 décembre 1997, est proposé pour autant qu'un poste soit disponible au
-sein de l'administration et que l'intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour l'occuper.
-2 Dans la mesure du possible, le reclassement au sein du corps de police est favorisé.
-3 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
-4 L'intéressé est tenu de collaborer. Il peut faire des suggestions.
-5 L'intéressé bénéficie d'un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
-6 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction. Tout ce qui a trait à la prévoyance professionnelle est
-réglé conformément aux statuts de la caisse de prévoyance.
-7 Le service des ressources humaines du département, agissant d'entente avec l'office du personnel, est l'organe responsable; en cas de reclassement au sein du corps de police, il
-agit d'entente avec le chef de la police.
+Chapitre V Dispositions finales et transitoires
+Art. 21 Clause abrogatoire
+Sont abrogés :
+a) le règlement d’application de la loi sur la police, du 25 juin 2008;
+b) le règlement concernant l’écharpe du chef de la police, des commissaires et officiers de police, du 29 novembre 1993;
+c) le règlement relatif à la police de la sécurité internationale, du 16 février 2005.
+Art. 22 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er mai 2016.
+Art. 23 Dispositions transitoires
+Grades
 
-Art. 11 Résiliation des rapports de service
-En cas de refus, d'échec ou d'absence du reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
-Art. 12 Perte du statut de policier ou du pouvoir d'autorité
-1 Le fonctionnaire de police ou le fonctionnaire doté d'un pouvoir d'autorité peut perdre son statut de policier ou son pouvoir d'autorité lors de son reclassement.
-2 Dans la mesure du possible, le maintien du statut de fonctionnaire de police ou de fonctionnaire doté d'un pouvoir d'autorité est favorisé.
-3 Les mesures nécessaires au changement de statut de l'intéressé sont entreprises dans les plus brefs délais. Tout ce qui a trait à la prévoyance professionnelle est réglé
-conformément aux statuts de la caisse de prévoyance.
+1 Le département veille à ce que, d'ici au 31 décembre 2016 au plus tard, les grades prévus à l’article 5 deviennent effectifs.
+Vidéosurveillance
 
-Chapitre VI Mesure organisationnelle
-Art. 13 Définition
-1 La mesure organisationnelle est prise par le chef de service en vue d’améliorer le fonctionnement de son service.
-2 Tout manquement d’un fonctionnaire de police à ses devoirs peut faire l'objet d'une mesure organisationnelle.
-3 La mesure organisationnelle ne peut servir d'antécédent dans le cadre d'une procédure disciplinaire et n'est pas sujette à recours.
-Art. 14 Forme et procédure
-1 La mesure organisationnelle intervient sous la forme d’une annotation dans le dossier du fonctionnaire de police.
-2 La procédure est réglée par les ordres de service.
-
-Chapitre VII Peine disciplinaire
-Art. 15 Condition
-Le fonctionnaire de police qui manque à ses devoirs peut faire l'objet d'une sanction disciplinaire.
-Art. 16 Procédure
-La procédure est réglée par la loi et les ordres de service.
-
-Chapitre VIII Ressources informatiques
-Art. 17 Utilisation du téléphone et des ressources informatiques (4)
-1 Le fonctionnaire de police qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de communication
-électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(4)
-2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
-compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
-décence.
-3 Toute propagande politique ou religieuse est interdite.
-4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
-5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
-un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
-général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(4)
-6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (4)
-
-Chapitre IX(5) Equipement
-Art. 18(5) Principe et modalités d'exécution
-1 L'Etat fournit aux membres du corps de police l'équipement nécessaire à l'accomplissement de leurs missions.
-2 Les modalités d'exécution sont fixées par le département.
-
-Chapitre X(5) Agents de la PSI
-Art. 19(5) Agents de la PSI
-Le présent règlement s'applique également aux agents de la police de la sécurité internationale.
-
-Chapitre XI(5) Dispositions finales et transitoires
-Art. 20(5) Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er octobre 2008.
+2 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, les locaux fréquentés par les personnes placées sous la garde de la police soient équipés de caméras en nombre
+suffisant.
+3 Le département veille à ce que, d'ici au 30 juin 2018 au plus tard, la capacité du système soit suffisante pour garantir la conservation des images enregistrées pendant 100 jours au
+moins.
 
 RSG
 
@@ -148,43 +186,12 @@ Intitulé
 
 F 1 05.01
 
-R d’application de la loi sur la police
+R sur l’organisation de la police
+
+Modification : néant
 
 Date d'adoption
+16.03.2016
 
 Entrée en vigueur
-
-25.06.2008
-
-01.10.2008
-
-19.11.2008
-21.12.2009
-18.05.2010
-26.05.2010
-01.06.2010
-31.08.2010
-02.03.2011
-03.09.2012
-15.05.2014
-
-27.11.2008
-01.01.2010
-18.05.2010
-03.06.2010
-01.06.2010
-31.08.2010
-15.03.2011
-03.09.2012
-15.05.2014
-
-Modifications :
-1. n.t. : 17/5, 17/6
-2. n.t. : chap. II, 2, 3, 4, 5
-3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-4. n.t. : 17 (note), 17/1, 17/5, 17/6
-5. n. : (d. : chap. IX >> chap. XI) chap. IX, (d. : 18 >> 20) 18, chap. X, 19
-6. n.t. : rectification selon 7C/1, B 2 05 (10/1)
-7. n. : 9/6, 9/7; n.t. : 9/3, 9/5
-8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+01.05.2016
