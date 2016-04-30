@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/121397/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/121400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ verordnung vom 17. Oktober 200113 und im Sinne von Art. 2 Abs. 2 der
 Arzneimittelverordnung vom 17. Oktober 2001 (VAM)14, wenn die
 Gesuchstellerin oder der Gesuchsteller nachweist, dass
 a. die mit der Herstellung betrauten Personen die fachlichen Voraussetzungen erfüllen,
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 1
 
@@ -135,7 +135,7 @@ e. Art und Menge des abzugebenden Heilmittels.
 anderes verordnet ist oder sich aus den Umständen ergibt, längstens
 ein Jahr, Dauerrezepte längstens zwei Jahre gültig.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 3
 
@@ -221,7 +221,7 @@ kategorien A bis D getrennt von anderen Waren auf.
 2 Detailhandelsgeschäfte lagern keine Heilmittel, zu deren Abgabe
 oder Verarbeitung sie nicht befugt sind. Ausgenommen sind Rücknahmen von Heilmitteln zur fachgerechten Entsorgung.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 5
 
@@ -314,7 +314,7 @@ oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
 Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
 eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 7
 
@@ -382,7 +382,8 @@ tionsreglement. Es bedarf der Genehmigung der Gesundheitsdirek- und Gebührenord
 tion.
 2 Die Kantonale Ethikkommission erhebt für ihre Leistungen gemäss
 § 35 Gebühren. Diese richten sich nach dem Gebührenreglement von
-swissethics in der Fassung vom 19. August 2014.
+swissethics in der Fassung vom 19. August 2014, ergänzt am 26. August
+2015*.24
 
 5. Abschnitt: Strafbestimmung
 § 39. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
@@ -395,7 +396,8 @@ Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen verletzt.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 
-1. 7. 15 - 89
+*Abrufbar unter www.swissethics.ch/templates.html, Rubrik «Für Ethikkommissionen».
+1. 7. 16 - 93
 
 9
 
@@ -478,7 +480,7 @@ LS 810.1.
 3 SR 220.
 2
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 11
 
@@ -513,6 +515,8 @@ In Kraft seit 1. Mai 2012 (OS 67, 235; ABl 2012, 1152).
 Kraft seit 1. Mai 2015.
 23 Fassung gemäss RRB vom 11. Februar 2015 (OS 70, 100; ABl 2014-02-27). In
 Kraft seit 1. Mai 2015.
+24 Fassung gemäss RRB vom 19. Januar 2016 (OS 71, 119; ABl 2016-01-29). In
+Kraft seit 1. Mai 2016.
 5
 
 12
