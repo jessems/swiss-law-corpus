@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.411"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/5974/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/5975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1567"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Hundegesetz (Hundeverordnung, HuV)
-Vom 7. März 2012 (Stand 1. September 2014)
+Vom 7. März 2012 (Stand 1. Mai 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 2, 7 Abs. 3, 10 Abs. 4, 11 Abs. 2, 12 Abs. 3, 15 Abs. 3, 16
@@ -251,6 +251,7 @@ Ist das Bestehen der wiederholten Prüfung umstritten, entscheidet der kantonale
 Veterinärdienst. Die Prüfenden haben das Nichtbestehen zu begründen.
 § 17
 Ausbildende; Bewilligung; Voraussetzungen
+1
 Wer Erziehungskurse für Hunde mit erhöhtem Gefährdungspotenzial durchführt,
 benötigt eine Bewilligung des kantonalen Veterinärdienstes.
 2
@@ -274,7 +275,6 @@ Gesellschaft (SKG),
 Wesensrichterin oder Wesensrichter eines der SKG angehörenden Gebrauchshunderasseclubs, wenn die Rasse von der Féderation Cynologique International (FCI) anerkannt ist,
 5.
 Spezialistin oder Spezialist zur Abklärung von Verhaltensauffälligkeiten bei Hunden gemäss Art. 68 Abs. 2 lit. b TSchV.
-1
 
 5
 
@@ -317,7 +317,7 @@ Für das Halten eines mehr als drei Monate alten Hundes ist eine Hundetaxe zu
 entrichten. Für Hunde aus eigener Zucht ist diese ab dem sechsten Lebensmonat zu
 leisten.
 2
-Die Hundetaxe beträgt pro Jahr Fr. 115.–. Sie wird im Monat Mai erhoben. *
+Die Hundetaxe beträgt pro Jahr Fr. 120.–. Sie wird im Monat Mai erhoben. *
 3
 Für die nach dem 31. Oktober bis zum 30. April taxpflichtig werdenden Hunde ist
 die halbe Taxe zu entrichten.
@@ -366,7 +366,7 @@ Diensthunde: Bescheinigung der vorgesetzten Amtsstelle.
 § 23
 Abgabe an den Kanton
 1
-Die von den Gemeinden an den Kanton zu leistende Abgabe beträgt Fr. 15.– pro
+Die von den Gemeinden an den Kanton zu leistende Abgabe beträgt Fr. 20.– pro
 Hund. *
 2
 Die Gemeinden teilen dem kantonalen Veterinärdienst per 30. September die Anzahl taxpflichtiger Hunde mit. Gestützt darauf wird im November die Abgabe erhoben.
@@ -423,6 +423,8 @@ Beschluss
 19.02.2014
 19.02.2014
 25.06.2014
+09.12.2015
+09.12.2015
 
 Inkrafttreten
 01.05.2014
@@ -435,6 +437,8 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.09.2014
+01.05.2016
+01.05.2016
 
 Element
 § 4 Abs. 3
@@ -447,6 +451,8 @@ Element
 § 22 Abs. 2, lit. b)
 § 22 Abs. 2, lit. c)
 § 23 Abs. 1
+§ 21 Abs. 2
+§ 23 Abs. 1
 
 Änderung
 aufgehoben
@@ -455,6 +461,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -471,6 +479,8 @@ AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/4-8
+AGS 2016/2-9
+AGS 2016/2-9
 
 9
 
@@ -482,11 +492,13 @@ Element
 § 11 Abs. 1, lit. d)
 § 15 Abs. 1
 § 21 Abs. 2
+§ 21 Abs. 2
 § 22 Abs. 1, lit. a)
 § 22 Abs. 1, lit. abis)
 § 22 Abs. 2, lit. a)
 § 22 Abs. 2, lit. b)
 § 22 Abs. 2, lit. c)
+§ 23 Abs. 1
 § 23 Abs. 1
 
 10
@@ -496,24 +508,28 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
+09.12.2015
 19.02.2014
 19.02.2014
 19.02.2014
 19.02.2014
 19.02.2014
 25.06.2014
+09.12.2015
 
 Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
+01.05.2016
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
 01.09.2014
+01.05.2016
 
 Änderung
 aufgehoben
@@ -521,7 +537,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -532,12 +550,14 @@ AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
+AGS 2016/2-9
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/2-3
 AGS 2014/4-8
+AGS 2016/2-9
 
 SAR 393.411
 Anhang 1
