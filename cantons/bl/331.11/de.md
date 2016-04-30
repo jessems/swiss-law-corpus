@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9949/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/9953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2016)
+Vom 13. Dezember 2005 (Stand 1. Mai 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
@@ -150,7 +150,7 @@ Korrekturfaktor
 0.932
 0.988
 
-1) SGS 331, GS 25.427
+1) GS 25.427, SGS 331
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -279,12 +279,10 @@ Nachweis höherer Kosten bleibt vorbehalten.
 *
 3.
 Bei Benützung eines Motorrades oder eines Privatautos: die Auslagen, die bei Benützung eines öffentlichen Verkehrsmittels entstehen
-würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden (z.B. bei Gebrechlichkeit, bei mehr als 1,5 km Entfernung von der nächsten Haltestelle, bei einem täglichen Zeitaufwand von mehr als 21/2 Stunden), so ist pro Fahrkilometer ein Abzug bis zu CHF 0.40 für
-Motorräder mit weissem Kontrollschild und bis zu CHF 0.70 für Autos zulässig. Der Nachweis höherer Kosten bleibt vorbehalten. Für
-die Hin- und Rückfahrt über Mittag können aber höchstens die
-Kosten für auswärtige Verpflegung gemäss Buchstabe b (CHF
-15 pro Tag, jedoch höchstens CHF 3200 pro Jahr) geltend gemacht
-werden.
+würden. Steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden (z.B. bei Gebrechlichkeit, bei mehr als 1,5 km Entfernung von der nächsten Haltestelle, bei einem täglichen Zeitaufwand von mehr als 21/2 Stunden), so ist pro Fahrkilometer ein Abzug bis zu CHF 0.40 für Motorräder mit weissem Kontrollschild und bis zu CHF 0.70 für Autos zulässig. Der Nachweis höherer Kosten bleibt vorbehalten. Für die
+Hin- und Rückfahrt über Mittag können aber höchstens die Kosten
+für auswärtige Verpflegung gemäss Buchstabe b (CHF 15 pro Tag,
+jedoch höchstens CHF 3200 pro Jahr) geltend gemacht werden.
 Die Mehrkosten für auswärtige Verpflegung: CHF 15 für jede auswärtige
 Hauptmahlzeit (in der Regel nur für das Mittagessen), bei ständiger auswärtiger Verpflegung CHF 3200 pro Jahr. Wird die Hauptmahlzeit durch
 den Arbeitgeber verbilligt (Kantine, Personalrestaurant, Kostenbeitrag in
@@ -381,9 +379,7 @@ sich die Einkünfte auf weniger als CHF 800 pro Jahr, so kann nur dieser niedrig
 gilt auch nicht für Einkommen aus der Tätigkeit im Verwaltungsrat einer Kapitalgesellschaft oder Genossenschaft, da die damit verbundenen Auslagen in
 der Regel gesondert vergütet werden. *
 4
-Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig, so kann er den Betrag von CHF 500 (Pauschalabzug für weitere
-Berufsauslagen) nur abziehen, sofern der unselbständige Erwerb höher ist als
-der selbständige.
+Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig, so kann er den Betrag von CHF 500 (Pauschalabzug für weitere Berufsauslagen) nur abziehen, sofern der unselbständige Erwerb höher ist als der selbständige.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -408,8 +404,7 @@ und gesondert unter den Passiven auszuweisen und gelten, soweit sie steuerlich z
 3
 Rücklagen für Forschung sind zulässig, wenn tatsächlich Forschungsarbeiten
 (Grundlagenforschung und angewandte Forschung) betrieben werden. Im einzelnen Geschäftsjahr können Forschungsrücklagen bis höchstens 20% des
-steuerbaren Geschäftseinkommens bzw. Reingewinns (ohne Bildung von
-Rücklagen und Verluste aus den Vorjahren) gebildet werden. Die Forschungsrücklagen dürfen insgesamt 1/3 des Forschungsaufwandes der letzten 5 Jahre
+steuerbaren Geschäftseinkommens bzw. Reingewinns (ohne Bildung von Rücklagen und Verluste aus den Vorjahren) gebildet werden. Die Forschungsrücklagen dürfen insgesamt 1/3 des Forschungsaufwandes der letzten 5 Jahre
 nicht übersteigen. *
 4
 Die Höhe der steuerfreien Rücklagen für Betriebsumstellungen und Betriebsumstrukturierungen richtet sich nach den vorgesehenen notwendigen Massnahmen sowie nach der Ertragslage. Rücklagen für ein bestimmtes Vorhaben
@@ -497,7 +492,8 @@ StG)
 1
 Der Steuererklärung haben ferner beizufügen und wahrheitsgetreu zu beantworten:
 a.
-Steuerpflichtige, die ausserhalb ihres Wohnsitzkantons Grundstücke besitzen oder Inhaber bzw. Teilhaber auswärtiger Geschäftsbetriebe (Einzelunternehmungen, Kollektiv- oder Kommanditgesellschaften) sind, das
+Steuerpflichtige, die ausserhalb ihres Wohnsitzkantons Grundstücke
+besitzen oder Inhaber bzw. Teilhaber auswärtiger Geschäftsbetriebe (Einzelunternehmungen, Kollektiv- oder Kommanditgesellschaften) sind, das
 amtliche Ausscheidungsformular oder eine vergleichbare Aufstellung;
 
 * Änderungstabellen am Schluss des Erlasses
@@ -589,8 +585,8 @@ Gemeinderat angehören;
 g.
 die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung der Steuerverwaltung).
 3
-Die Nichterwerbstätigen sind als Unselbständigerwerbende und die Unselbständigerwerbenden mit einem selbständigen Nebenerwerb von CHF 5000
-und mehr als Selbständigerwerbende einzuschätzen.
+Die Nichterwerbstätigen sind als Unselbständigerwerbende und die Unselbständigerwerbenden mit einem selbständigen Nebenerwerb von CHF 5000 und
+mehr als Selbständigerwerbende einzuschätzen.
 4
 Die gesamthaft zu besteuernden Personengemeinschaften und Vermögensmassen ohne juristische Persönlichkeit sind gemäss § 7 Absatz 3 des Steuergesetzes von der kantonalen Steuerverwaltung zu veranlagen.
 5
@@ -630,8 +626,8 @@ von der Steuerverwaltung zu behandeln.
 b.
 Bei Härtefällen im Sinne von § 183 des Steuergesetzes sind die Steuererklärungen mit den Vorakten und einer kurzen Stellungnahme der kantonalen Taxationskommission zum Entscheid zu übergeben.
 c.
-Schenkungen, die den Gemeinden mit der Steuererklärung oder auf andere Weise zur Kenntnis gelangen, sind der kantonalen Steuerverwaltung
-zu melden.
+Schenkungen, die den Gemeinden mit der Steuererklärung oder auf
+andere Weise zur Kenntnis gelangen, sind der kantonalen Steuerverwaltung zu melden.
 2
 Für die selbstveranlagenden Gemeinden nimmt die kantonale Steuerverwaltung folgende Aufgaben wahr:
 a.
@@ -850,6 +846,9 @@ Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 Der Vergütungszins für das Kalenderjahr 2016 wird bei 0,2% belassen. *
 2
 Der Verzugszins für das Kalenderjahr 2016 wird bei 6,0% belassen. *
+3
+Die Berechnung der Zinsen gemäss den Absätzen 1 und 2 wird auf der Basis
+eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 § 20 *
 
 Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
@@ -1150,6 +1149,16 @@ geändert
 
 GS 2015.084
 
+26.04.2016
+
+01.05.2016
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 2016.010
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1398,6 +1407,16 @@ GS 2014.108
 geändert
 
 GS 2015.069
+
+§ 19 Abs. 3
+
+26.04.2016
+
+01.05.2016
+
+eingefügt
+
+GS 2016.010
 
 § 20
 
