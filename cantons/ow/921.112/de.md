@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.112"
 title: "Ausführungsbestimmungen über die Strukturverbesserungen mit Finanzhilfen"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.112/versions/818/show_as_json"
+version: "2016-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.112/versions/1061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Strukturverbesserungen mit Finanzhilfen
 
-vom 04.03.2008 (Stand 01.01.2014)
+vom 04.03.2008 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -103,12 +103,11 @@ beschliesst:
 
 <sup>1</sup> Für die Berechnung des erforderlichen Arbeitsbedarfs in Standardarbeitskräften (SAK) gelten die Faktoren gemäss Art. 3 der landwirtschaftlichen Begriffsverordnung (LBV)[^4] sowie Art. 3 Abs. 2 der Strukturverbesserungsverordnung (SVV)[^5]. Tiere, für welche Hofdüngerabnahmeverträge zur Erfüllung des ökologischen Leistungsnachweises notwendig sind, sowie kurzfristige Alpnutzungsrechte werden für die Berechnung des Arbeitsbedarfs nicht berücksichtigt. \*
 
-<sup>2</sup> Investitionshilfen für Milchviehställe (Raufutterlagerräume, Liege-, Lauf- und Fressbereiche) werden nur ausgerichtet, wenn auf dem Betrieb mindestens 20 Rindergrossvieheinheiten gehalten werden und folgender Arbeitsbedarf ausgewiesen wird: \*
-
-- a. Talzone:
-- b. Hügelzone, Bergzonen I bis IV:
+<sup>2</sup> Investitionshilfen (Strukturverbesserungsbeiträge an Neu- und Umbauten) für Milchviehställe (Raufutterlagerräume, Liege-, Lauf- und Fressbereiche) werden nur ausgerichtet, wenn auf dem Betrieb mindestens 20 Rindergrossvieheinheiten gehalten werden und ein Arbeitsbedarf von 1,35 SAK ausgewiesen wird. \*
 
 <sup>3–4</sup> … \*
+
+<sup>5</sup> Investitionshilfen (Strukturverbesserungsbeiträge an Neu- und Umbauten) für übrige Ökonomiegebäude werden nur ausgerichtet, wenn für den Betrieb ein Arbeitsbedarf von 1,15 SAK ausgewiesen wird. \*
 
 # 3. Ergänzende Bestimmungen für kantonale Beiträge an Wohnbausanierungen
 
@@ -179,7 +178,8 @@ Ursprüngliches Inkrafttreten: 1. März 2008
 geändert durch
 
 - Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 25)
-- Nachtrag vom 3. Dezember 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 49 und 50)
+- Nachtrag vom 3. Dezember 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 49 und 50),
+- Nachtrag vom 22. März 2016, in Kraft seit 1. Mai 2016 (OGS 2016, 20)
 
 OGS 2008, 23
 
@@ -204,6 +204,10 @@ OGS 2008, 23
 | 03.12.2013 | 01.01.2014 | Art. 8 Abs. 3 | aufgehoben | OGS 2013, 49 und 50 |
 | 03.12.2013 | 01.01.2014 | Art. 8 Abs. 4 | aufgehoben | OGS 2013, 49 und 50 |
 | 03.12.2013 | 01.01.2014 | Art. 15 Abs. 2 | eingefügt | OGS 2013, 49 und 50 |
+| 22.03.2016 | 01.05.2016 | Art. 8 Abs. 2 | geändert | OGS 2016, 20 |
+| 22.03.2016 | 01.05.2016 | Art. 8 Abs. 2, a. | aufgehoben | OGS 2016, 20 |
+| 22.03.2016 | 01.05.2016 | Art. 8 Abs. 2, b. | aufgehoben | OGS 2016, 20 |
+| 22.03.2016 | 01.05.2016 | Art. 8 Abs. 5 | eingefügt | OGS 2016, 20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -222,8 +226,12 @@ OGS 2008, 23
 | Art. 7 Abs. 4 | 03.12.2013 | 01.01.2014 | eingefügt | OGS 2013, 49 und 50 |
 | Art. 8 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | OGS 2013, 49 und 50 |
 | Art. 8 Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | OGS 2013, 49 und 50 |
+| Art. 8 Abs. 2 | 22.03.2016 | 01.05.2016 | geändert | OGS 2016, 20 |
+| Art. 8 Abs. 2, a. | 22.03.2016 | 01.05.2016 | aufgehoben | OGS 2016, 20 |
+| Art. 8 Abs. 2, b. | 22.03.2016 | 01.05.2016 | aufgehoben | OGS 2016, 20 |
 | Art. 8 Abs. 3 | 03.12.2013 | 01.01.2014 | aufgehoben | OGS 2013, 49 und 50 |
 | Art. 8 Abs. 4 | 03.12.2013 | 01.01.2014 | aufgehoben | OGS 2013, 49 und 50 |
+| Art. 8 Abs. 5 | 22.03.2016 | 01.05.2016 | eingefügt | OGS 2016, 20 |
 | Art. 11 | 27.04.2010 | 01.05.2010 | totalrevidiert | OGS 2010, 25 |
 | Art. 15 Abs. 2 | 03.12.2013 | 01.01.2014 | eingefügt | OGS 2013, 49 und 50 |
 
