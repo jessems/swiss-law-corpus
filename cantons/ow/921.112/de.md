@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.112"
 title: "Ausführungsbestimmungen über die Strukturverbesserungen mit Finanzhilfen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/65478/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/65479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.112
 Ausführungsbestimmungen
 über die Strukturverbesserungen mit Finanzhilfen
-vom 4. März 2008 (Stand 1. Januar 2014)
+vom 4. März 2008 (Stand 1. Mai 2016)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 3 Absatz 1 Buchstabe k und l des kantonalen Landwirtschaftsgesetzes vom 25. Januar 20081),
 beschliesst:
@@ -193,34 +193,36 @@ Erforderlicher Arbeitsbedarf
 
 1
 
-Für die Berechnung des erforderlichen Arbeitsbedarfs in Standardarbeitskräften (SAK) gelten die Faktoren gemäss Art. 3 der landwirtschaftlichen Begriffsverordnung (LBV) 4) sowie Art. 3 Abs. 2 der Strukturverbesserungsverordnung (SVV)5). Tiere, für welche Hofdüngerabnahmeverträge
-zur Erfüllung des ökologischen Leistungsnachweises notwendig sind, sowie kurzfristige Alpnutzungsrechte werden für die Berechnung des Arbeitsbedarfs nicht berücksichtigt. *
+Für die Berechnung des erforderlichen Arbeitsbedarfs in Standardarbeitskräften (SAK) gelten die Faktoren gemäss Art. 3 der landwirtschaftlichen Begriffsverordnung (LBV)4) sowie Art. 3 Abs. 2 der Strukturverbesserungsverordnung (SVV)5). Tiere, für welche Hofdüngerabnahmeverträge
+zur Erfüllung des ökologischen Leistungsnachweises notwendig sind, sowie kurzfristige Alpnutzungsrechte werden für die Berechnung des
+Arbeitsbedarfs nicht berücksichtigt. *
 2
 
-Investitionshilfen für Milchviehställe (Raufutterlagerräume, Liege-, Laufund Fressbereiche) werden nur ausgerichtet, wenn auf dem Betrieb mindestens 20 Rindergrossvieheinheiten gehalten werden und folgender Arbeitsbedarf ausgewiesen wird: *
-a.
-Talzone:
-mindestens 1,75 SAK;
-b.
-Hügelzone, Bergzonen I bis IV:
-mindestens 1,50 SAK.
+Investitionshilfen (Strukturverbesserungsbeiträge an Neu- und Umbauten) für Milchviehställe (Raufutterlagerräume, Liege-, Lauf- und Fressbereiche) werden nur ausgerichtet, wenn auf dem Betrieb mindestens 20
+Rindergrossvieheinheiten gehalten werden und ein Arbeitsbedarf von 1,35
+SAK ausgewiesen wird. *
+a. * …
+b. * …
 3
-
-…*
-
-4
-
-…*
 
 4)
 5)
 
 4
 
+…*
 SR 910.91
 SR 913.1
 
 921.112
+4
+
+…*
+
+5
+
+Investitionshilfen (Strukturverbesserungsbeiträge an Neu- und Umbauten) für übrige Ökonomiegebäude werden nur ausgerichtet, wenn für den
+Betrieb ein Arbeitsbedarf von 1,15 SAK ausgewiesen wird. *
 3. Ergänzende Bestimmungen für kantonale Beiträge an
 Wohnbausanierungen
 Art. 9
@@ -237,8 +239,9 @@ Beitragsberechtigung Pächterin/Pächter
 
 1
 
-Pächterinnen und Pächter können Beiträge erhalten, wenn ein selbstständiges und dauerndes Baurecht auf eine Dauer von mindestens 20
-Jahren errichtet wird und für die entsprechende Parzelle ein landwirtschaftlicher Pachtvertrag mit gleicher Dauer vorliegt.
+Pächterinnen und Pächter können Beiträge erhalten, wenn ein
+selbstständiges und dauerndes Baurecht auf eine Dauer von mindestens
+20 Jahren errichtet wird und für die entsprechende Parzelle ein landwirtschaftlicher Pachtvertrag mit gleicher Dauer vorliegt.
 Art. 11 *
 
 Beiträge
@@ -264,6 +267,10 @@ Mit Teilzahlungen werden höchstens 80 Prozent des zugesicherten Beitrags ausbez
 
 Die Schlusszahlung erfolgt nach Abnahme des unterstützten Bauobjekts
 durch das Amt für Landwirtschaft und Umwelt.
+
+5
+
+921.112
 Art. 13
 
 Weitere Bestimmungen
@@ -272,10 +279,6 @@ Weitere Bestimmungen
 
 Bei Zweckentfremdung sind die geleisteten Beiträge ganz oder teilweise
 zurückzuerstatten. In begründeten Fällen kann das Volkswirtschaftsdepartement ausnahmsweise eine Zweckentfremdung bewilligen.
-
-5
-
-921.112
 2
 
 Folgende Bestimmungen des Bundesrechts gelten sinngemäss:
@@ -308,16 +311,6 @@ Nutzungsplanung aufgezeigt werden.
 
 Strukturverbesserungsmassnahmen an Alpställen (ohne Wohnteil) mit
 einem Normalbesatz von weniger als 20 Normalstössen erhalten keine Finanzhilfen.
-
-6)
-7)
-
-6
-
-SR 913.1
-SR 910.1
-
-921.112
 5. Übergangs- und Schlussbestimmungen
 Art. 15
 
@@ -330,8 +323,17 @@ Gesuche werden, soweit mit dem Bundesrecht vereinbar, nach altem
 Recht beurteilt.
 2
 
+6)
+7)
+
+6
+
 Dies gilt auch in Bezug auf den Nachtrag vom 3. Dezember 2013. *
 
+SR 913.1
+SR 910.1
+
+921.112
 Art. 16
 
 Aufhebung bisherigen Rechts
@@ -355,7 +357,8 @@ Ursprüngliches Inkrafttreten: 1. März 2008
 geändert durch
 - Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 25)
 - Nachtrag vom 3. Dezember 2013, in Kraft seit 1. Januar 2014 (OGS
-2013, 49 und 50)
+2013, 49 und 50),
+- Nachtrag vom 22. März 2016, in Kraft seit 1. Mai 2016 (OGS 2016, 20)
 
 8)
 
@@ -503,6 +506,26 @@ Art. 15 Abs. 2
 
 eingefügt
 
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a.
+Art. 8 Abs. 2, b.
+Art. 8 Abs. 5
+
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+
 OGS 2008, 23
 OGS 2010, 25
 OGS 2013, 49
@@ -535,6 +558,10 @@ OGS 2013, 49
 und 50
 OGS 2013, 49
 und 50
+OGS 2016, 20
+OGS 2016, 20
+OGS 2016, 20
+OGS 2016, 20
 
 8
 
@@ -651,12 +678,24 @@ Art. 8 Abs. 2
 
 geändert
 
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a.
+Art. 8 Abs. 2, b.
 Art. 8 Abs. 3
 
+22.03.2016
+22.03.2016
+22.03.2016
 03.12.2013
 
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2014
 
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 
 Art. 8 Abs. 4
@@ -667,15 +706,19 @@ Art. 8 Abs. 4
 
 aufgehoben
 
+Art. 8 Abs. 5
 Art. 11
 Art. 15 Abs. 2
 
+22.03.2016
 27.04.2010
 03.12.2013
 
+01.05.2016
 01.05.2010
 01.01.2014
 
+eingefügt
 totalrevidiert
 eingefügt
 
@@ -704,10 +747,14 @@ OGS 2013, 49
 und 50
 OGS 2013, 49
 und 50
+OGS 2016, 20
+OGS 2016, 20
+OGS 2016, 20
 OGS 2013, 49
 und 50
 OGS 2013, 49
 und 50
+OGS 2016, 20
 OGS 2010, 25
 OGS 2013, 49
 und 50
