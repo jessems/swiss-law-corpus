@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.623"
 title: "Reglement der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau"
 lang: "de"
-version: "2013-11-25"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.623/versions/1932/show_as_json"
+version: "2016-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.623/versions/2232/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1619"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau
 
-Vom 21.12.2012 (Stand 25.11.2013)
+Vom 21.12.2012 (Stand 01.05.2016)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -172,7 +172,7 @@ beschliesst:
 
 <sup>1</sup> Allfällige Ansprüche ergeben sich aus den einschlägigen Bestimmungen der jeweiligen Rechtsgrundlagen.
 
-<sup>2</sup> Entscheide über Auskunfts-, Berichtigungs- und Sperrungsbegehren fällt die Abteilungspräsidentin beziehungsweise der Abteilungspräsident des Bezirksgerichts beziehungsweise des Spezialverwaltungsgerichts, beim Obergericht die Präsidentin beziehungsweise der Präsident des Spruchkörpers, bei dem das Verfahren durchgeführt wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der Präsident beziehungsweise die Präsidentin für die Schlichtungsbehörden je für ihr beziehungsweise sein Archiv. Für die Behandlung von Einsichtsgesuchen gilt das Reglement der Justizleitung über die Einsicht und die Herausgabe von Akten der Gerichte des Kantons Aargau sowie die Auflage von Entscheiden für die Öffentlichkeit (bisher: LKS.2005.2). \*
+<sup>2</sup> Entscheide über Auskunfts-, Berichtigungs- und Sperrungsbegehren fällt die Abteilungspräsidentin beziehungsweise der Abteilungspräsident des Bezirksgerichts beziehungsweise des Spezialverwaltungsgerichts, beim Obergericht die Präsidentin beziehungsweise der Präsident des Spruchkörpers, bei dem das Verfahren durchgeführt wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der Präsident beziehungsweise die Präsidentin für die Schlichtungsbehörden je für ihr beziehungsweise sein Archiv. \*
 
 <sup>3</sup> Im Kindes- und Erwachsenenschutzrecht werden Gesuche um Akteneinsicht ausschliesslich durch die zuständige Familiengerichtspräsidentin beziehungsweise den zuständigen Familiengerichtspräsidenten bewilligt, auch für die Einsicht in Akten, die bei den früheren Vormundschaftsbehörden (den Gemeinden) lagern. \*
 
@@ -285,6 +285,7 @@ Urs Hodel
 | 25.11.2013 | 25.11.2013 | § 22 Abs. 2, lit. v) | eingefügt | 2013/7-34 |
 | 25.11.2013 | 25.11.2013 | § 22 Abs. 3, lit. a) | geändert | 2013/7-34 |
 | 25.11.2013 | 25.11.2013 | § 22 Abs. 3, lit. e) | eingefügt | 2013/7-34 |
+| 19.02.2016 | 01.05.2016 | § 21 Abs. 2 | geändert | 2016/2-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -305,6 +306,7 @@ Urs Hodel
 | § 19 Abs. 1, lit. c) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
 | § 19 Abs. 1, lit. d) | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
 | § 21 Abs. 2 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
+| § 21 Abs. 2 | 19.02.2016 | 01.05.2016 | geändert | 2016/2-14 |
 | § 21 Abs. 3 | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
 | § 22 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
 | § 22 Abs. 2, lit. b) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
