@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/410.1-069.html"
+version: "2016-05-01"
+source: "https://zh.odat.ch/cc/410.1-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22181"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,9 +44,15 @@ Die staatlichen Schulen sind politisch und konfessionell neutral.
 
 Der Kanton fördert die Qualität im Bildungswesen. Er stellt Qualitätsvorgaben auf und kann staatliche und nichtstaatliche Bildungseinrichtungen und Angebote in der Aus- und Weiterbildung anerkennen oder zertifizieren.
 
-###### § 6[^3] Bildungsdaten
+###### § 6[^4] Bildungsdaten
 
-Die für das Bildungswesen zuständige Direktion erhebt die für die Planung und Führung notwendigen Personendaten sowie die Verwaltungsdaten der staatlichen und nichtstaatlichen Bildungseinrichtungen, die vom Bundesstatistikgesetz[^4] erfasst werden.
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion bearbeitet die für das Bildungsmonitoring sowie die Planung, Führung und Evaluation des Bildungswesens notwendigen Daten, einschliesslich Personendaten und besonderer Personendaten und Daten der staatlichen und nichtstaatlichen Bildungseinrichtungen.
+
+<sup>2</sup> Sie kann die für die Lehrpersonalstatistik notwendigen Daten durch direkten elektronischen Zugriff auf das Personalmanagement- und Lohnadministrationssystem des Kantons erheben.
+
+###### § 6a[^5] AHV-Versichertennummer
+
+Die für das Bildungswesen zuständige Direktion kann die Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^6] systematisch verwenden.
 
 ###### § 7[^3] Schuljahr
 
@@ -82,7 +88,7 @@ Die für das Bildungswesen zuständige Direktion setzt den Schuljahresbeginn fü
 
 # 4. Teil: Versuche
 
-###### § 11[^5] Allgemeines
+###### § 11[^7] Allgemeines
 
 <sup>1</sup> Der Regierungsrat kann zur Beschaffung von Entscheidungsgrundlagen für die Weiterentwicklung des Bildungswesens Versuche anordnen.
 
@@ -90,7 +96,7 @@ Die für das Bildungswesen zuständige Direktion setzt den Schuljahresbeginn fü
 
 <sup>3</sup> Der Kanton kann Versuche an nichtstaatlichen Schulen unterstützen.
 
-###### § 12[^5] Drittmittel
+###### § 12[^7] Drittmittel
 
 Die Unterstützung von Versuchen durch Dritte ist zulässig, soweit diese keinen Einfluss auf Ziele, Gegenstand und Durchführung nehmen können und ihr Ansehen und ihre Geschäftstätigkeit mit dem Bildungszweck vereinbar sind.
 
@@ -140,7 +146,7 @@ Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen i
 
 <sup>2</sup> In besonderen Fällen können auch Ausbildungsbeiträge für den Besuch anderer Schulen nach Abschluss der Volksschule gewährt werden.
 
-###### § 19[^6] Ausrichtung der Beiträge
+###### § 19[^8] Ausrichtung der Beiträge
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion entscheidet über die Ausrichtung und Rückforderung von Ausbildungsbeiträgen.
 
@@ -148,11 +154,11 @@ Der Kanton kann an allgemein zugängliche Aus- und Weiterbildungseinrichtungen i
 
 # 6. Teil: Bildungsrat
 
-###### § 20[^7] Stellung
+###### § 20[^9] Stellung
 
 Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben. Die Bestimmungen über die Geschäftsordnung des Regierungsrates gelten sinngemäss für den Bildungsrat.
 
-###### § 21[^7] Aufgaben
+###### § 21[^9] Aufgaben
 
 <sup>1</sup> Der Bildungsrat fördert das Bildungswesen und koordiniert zwischen den Bildungsbereichen.
 
@@ -160,7 +166,7 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 <sup>3</sup> Die Entscheidungskompetenzen des Bildungsrates in den einzelnen Bildungsbereichen werden durch die weiteren das Bildungswesen betreffenden Gesetze geregelt.
 
-###### § 22[^7] Zusammensetzung
+###### § 22[^9] Zusammensetzung
 
 <sup>1</sup> Der Bildungsrat besteht aus neun Mitgliedern. Es gehören ihm an:
 
@@ -187,7 +193,7 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 <sup>2</sup> Sie berät wesentliche Fragen des zürcherischen Bildungswesens und stellt Anträge an die Behörden. Sie nominiert die Vertretungen im Bildungsrat sowie in den bildungsrätlichen Kommissionen.
 
-<sup>3</sup> Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.[^8]
+<sup>3</sup> Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.[^10]
 
 # 8. Teil: Schlussbestimmungen
 
@@ -195,34 +201,37 @@ Der für das Bildungswesen zuständigen Direktion ist ein Bildungsrat beigegeben
 
 Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
 
-- a. [^9] das Unterrichtsgesetz vom 23. Dezember 1859,
-- b. [^5] das Gesetz über Schulversuche vom 7. September 1975.
+- a. [^11] das Unterrichtsgesetz vom 23. Dezember 1859,
+- b. [^7] das Gesetz über Schulversuche vom 7. September 1975.
 
 ###### § 26 Änderungen bisherigen Rechts
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^10][^7]
-- b. Das Mittelschulgesetz vom 13. Juni 1999: . . .[^10], 6 , 10
-- c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . .[^10][^11][^12]
-- d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .[^10][^13]
-- e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999: . . .[^10], 5
-- f. Das Fachhochschulgesetz vom 27. September 1998: . . .[^10][^7]
-- g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . .[^10][^14][^12][^9]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^12], 9
+- b. Das Mittelschulgesetz vom 13. Juni 1999: . . .[^12], 6 , 10
+- c. Das EG zum Berufsbildungsgesetz vom 21. Juni 1987: . . .[^12], 7 , 10
+- d. Das Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986: . . .[^12][^13]
+- e. Das Gesetz über die Pädagogische Hochschule vom 25. Oktober 1999: . . .[^12], 5
+- f. Das Fachhochschulgesetz vom 27. September 1998: . . .[^12], 9
+- g. Das Gesetz über die Universität Zürich vom 15. März 1998: . . .<sup>2, 8,</sup>[^14][^11]
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 58, 3.
 [^3]: In Kraft seit 1. Oktober 2004 (OS 59, 290).
-[^4]: SR 431.01.
-[^5]: .
-[^6]: In Kraft seit 1. Juli 2003 (OS 58, 77).
-[^7]: In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^8]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^9]: In Kraft seit 31. Dezember 2007 (OS 61, 220).
-[^10]: Text siehe OS 58,
-[^11]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
-[^12]: Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
+[^4]: Fassung gemäss Gesetz über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71, 115; ABl 2016-04-15).
+[^5]: Eingefügt durch Gesetz über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016 (OS 71, 115; ABl 2016-04-15).
+[^6]: SR 831.10.
+[^7]: .
+[^8]: In Kraft seit 1. Juli 2003 (OS 58, 77).
+[^9]: In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^10]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^11]: In Kraft seit 31. Dezember 2007 (OS 61, 220).
+[^12]: Text siehe OS 58,
 [^13]: In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^14]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
+[^14]: Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
 [^15]: In Kraft seit 1. Februar 2003 (OS 58,).
 [^16]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes (OS 58, 153).
+[^17]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
+[^18]: In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
+[^19]: Obsolet.
