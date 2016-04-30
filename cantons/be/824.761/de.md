@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "824.761"
 title: "Kantonale Lärmschutzverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/104312/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/104318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20026"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 824.761
 
 Kantonale Lärmschutzverordnung (KLSV)
-vom 14.10.2009 (Stand 01.01.2015)
+vom 14.10.2009 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)1), Artikel 45 der Lärmschutz-Verordnung des Bundes vom 15. Dezember 1986 (LSV) 2), Artikel 12 der Verordnung
@@ -27,8 +27,7 @@ beschliesst:
 Art. 1
 Gegenstand
 1
-Diese Verordnung regelt die Zuständigkeiten beim Vollzug des öffentlich-rechtlichen Lärmschutzes, des Schutzes vor Erschütterungen sowie des
-Schutzes vor Laserstrahlen nach
+Diese Verordnung regelt die Zuständigkeiten beim Vollzug des öffentlichrechtlichen Lärmschutzes, des Schutzes vor Erschütterungen sowie des Schutzes vor Laserstrahlen nach
 a
 b
 c
@@ -127,13 +126,17 @@ Die Delegation von Verfügungskompetenzen bedarf einer Grundlage im Gesetz.
 Baubewilligungen in lärmbelasteten Gebieten
 Art. 6
 1
-Das Amt für Gemeinden und Raumordnung
-a
-b
+Das Amt für Gemeinden und Raumordnung gestattet Ausnahmen für die
+Erschliessung kleiner Teile von Bauzonen nach Artikel 30 LSV. *
+a* …
+b* …
+2
+Die kantonalen Fachstellen nach Artikel 3 Absatz 2 erteilen in ihrem Zuständigkeitsbereich die Zustimmung zur Baubewilligung in lärmbelasteten Gebieten
+nach Artikel 31 Absatz 2 LSV. *
+3
 
-gestattet Ausnahmen für die Erschliessung kleiner Teile von Bauzonen im
-Sinne von Artikel 30 zweitem Satz LSV,
-erteilt Zustimmungen im Sinne von Artikel 31 Absatz 2 LSV.
+Das Amt für Gemeinden und Raumordnung erteilt die Zustimmung zur Baubewilligung in lärmbelasteten Gebieten nach Artikel 31 Absatz 2 LSV, wenn die
+Immissionsgrenzwerte von verschiedenen Lärmarten überschritten werden. *
 
 3.2 Strassenverkehrslärm
 Art. 7
@@ -152,24 +155,23 @@ die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom
 Lärm betroffenen Gebäuden zu treffen im Sinne von Artikel 10 Absatz 3
 und Artikel 15 Absatz 3 LSV.
 2
-Bei Kantonsstrassen holt das Tiefbauamt vor seinem Entscheid über Erleichterungen den Fachbericht des Fachausschusses Lärm ein.
+…*
 3
 
-Bei Bauvorhaben betreffend Kantonsstrassen, die der Umweltverträglichkeitsprüfung unterliegen, beurteilt der Fachausschuss Lärm, ob das Projekt den
-Vorschriften über den Lärm entspricht.
+…*
+
+824.761
+
+4
+
 Art. 8
 Ermittlung der Lärmimmissionen
 1
 Die Ermittlung des Strassenverkehrslärms und die Erstellung der Lärmbelastungskataster für Strassen im Sinne von Artikel 36 und 37 LSV obliegen
 a
-
-für Kantonsstrassen dem Tiefbauamt,
-
-824.761
 b
 
-4
-
+für Kantonsstrassen dem Tiefbauamt,
 für Gemeindestrassen und Privatstrassen im Gemeingebrauch den
 Gemeinden.
 
@@ -206,6 +208,10 @@ Art. 11
 Muss der Kanton für die Errichtung, Änderung oder Sanierung von Eisenbahnanlagen und Anlagen der zivilen Luftfahrt tätig werden, so obliegt dies
 dem Amt für öffentlichen Verkehr und Verkehrskoordination. *
 
+5
+
+824.761
+
 3.4 Industrie- und Gewerbelärm
 Art. 12
 Behördliches Tätigwerden bei Lärmimmissionen
@@ -213,20 +219,14 @@ Behördliches Tätigwerden bei Lärmimmissionen
 Müssen die Behörden aufgrund von Klagen über Industrie- und Gewerbelärm
 tätig werden, so obliegt dies
 a
-
-der nach der Baugesetzgebung zuständigen Behörde, sofern die Immissionen auf eine baubewilligungspflichtige Baute oder Anlage zurückzuführen sind,
-
-5
-
-824.761
-
 b
 
+c
+
+der nach der Baugesetzgebung zuständigen Behörde, sofern die Immissionen auf eine baubewilligungspflichtige Baute oder Anlage zurückzuführen sind,
 dem Amt für Berner Wirtschaft, sofern die Immissionen auf eine baubewilligungsfreie Baute oder Anlage zurückzuführen sind, die in einem Plangenehmigungs- oder Betriebsbewilligungsverfahren nach der Industrie- und
 Gewerbegesetzgebung bewilligt wurde,
 in allen übrigen Fällen der Gemeinde.
-
-c
 
 Art. 13
 Zuständigkeit in besonderen Fällen
@@ -252,20 +252,25 @@ Sanierungen und Schallschutzmassnahmen
 Verfügungen über die Sanierung von Anlagen, die nach Anhang 6 der LSV
 beurteilt werden, trifft
 a
+b
+c
 
 die nach der Baugesetzgebung zuständige Behörde im Rahmen eines
 Baubewilligungs- oder Baupolizeiverfahrens,
-b
 das Amt für Berner Wirtschaft im Rahmen eines Plangenehmigungs- oder
 Betriebsbewilligungsverfahrens gestützt auf die Industrie- und Gewerbegesetzgebung,
-c
 die Gemeinde, sofern kein Verfahren nach den Buchstaben a oder b stattfindet.
+
+824.761
 2
-Das Amt für Berner Wirtschaft ist jedoch in jedem Fall zuständig für
+
 a
 b
 c
 
+6
+
+Das Amt für Berner Wirtschaft ist jedoch in jedem Fall zuständig für
 die Gewährung von Erleichterungen im Sinne von Artikel 17 USG und Artikel 14 LSV,
 die Zustimmung zu anderen baulichen Massnahmen für den Schallschutz
 an den vom Lärm betroffenen Gebäuden im Sinne von Artikel 15 Absatz 2
@@ -273,10 +278,6 @@ LSV,
 die Entbindung von der Pflicht, Schallschutzmassnahmen an den vom
 Lärm betroffenen Gebäuden zu treffen im Sinne von Artikel 15 Absatz 3
 LSV.
-
-824.761
-
-6
 
 3.5 Schiessanlagen in kantonaler Zuständigkeit
 Art. 15
@@ -300,6 +301,10 @@ Art. 18
 1
 Die Kontrolle der Einhaltung der Vorschriften der Schall- und Laserverordnung des Bundes obliegt der Kantonspolizei.
 
+7
+
+824.761
+
 4 Rechtspflege
 Art. 19
 1
@@ -312,14 +317,6 @@ Verfügungen der Gemeindebehörden, die sich auf die Baugesetzgebung stützen, k
 
 Andere Verfügungen der Gemeindebehörden können bei der nach Artikel 3
 sachlich zuständigen Direktion angefochten werden.
-
-1)
-
-BSG 155.21
-
-7
-
-824.761
 
 5 Schlussbestimmungen
 Art. 20
@@ -340,6 +337,10 @@ Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 3. Dezember 2009.
 
+1)
+
+BSG 155.21
+
 824.761
 
 8
@@ -349,26 +350,61 @@ Beschluss
 14.10.2009
 29.10.2014
 29.10.2014
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
 
 Inkrafttreten
 01.01.2010
 01.01.2015
 01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 
 Element
 Erlass
 Art. 3 Abs. 2, b
 Art. 11 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 7 Abs. 2
+Art. 7 Abs. 3
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 09-116
 14-100
 14-100
+16-018
+16-018
+16-018
+16-018
+16-018
+16-018
+16-018
 
 9
 
@@ -378,24 +414,59 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 3 Abs. 2, b
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 7 Abs. 2
+Art. 7 Abs. 3
 Art. 11 Abs. 1
 
 Beschluss
 14.10.2009
 29.10.2014
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
+17.02.2016
 29.10.2014
 
 Inkrafttreten
 01.01.2010
 01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2015
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 
 BAG-Fundstelle
 09-116
 14-100
+16-018
+16-018
+16-018
+16-018
+16-018
+16-018
+16-018
 14-100
