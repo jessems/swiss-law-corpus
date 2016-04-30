@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2016-04-23"
-source: "https://www.lexfind.ch/tolv/175954/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/175956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Art. 1 (35) Champ d’application
 a) le personnel du pouvoir judiciaire;
 b) le personnel des établissements publics médicaux;
 c) les fonctions qui relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de
-Suisse occidentale – Genève, du 29 août 2013; (45)
-d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+Suisse occidentale – Genève, du 29 août 2013; (46)
+d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (43)
 e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
 
@@ -737,7 +737,7 @@ Art. 3 Traitements « hors classes »
 1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou
 comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums
 prévus à l’article 2.
-2 Il ne peut prendre une telle décision que sous réserve de l’article 96 de la constitution de la République et canton de Genève, du 14 octobre 2012. (43)
+2 Il ne peut prendre une telle décision que sous réserve de l’article 96 de la constitution de la République et canton de Genève, du 14 octobre 2012. (44)
 3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la
 présente loi.
 Art. 4 Classement des fonctions
@@ -874,8 +874,8 @@ complète de famille, reçoivent une allocation globale égale à 3 mois du dern
 Art. 23(41) Traitement doublé lors de la mise à la retraite
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
-Art. 23A(44)
-Art. 23B(44) Personnel médical
+Art. 23A(45)
+Art. 23B(45) Personnel médical
 Dès l'entrée en vigueur de la loi 11328, du 29 janvier 2015, et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions mais au plus tard jusqu'au 31 décembre 2017, les
 médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le
 traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste des
@@ -1036,8 +1036,8 @@ a. : 17/4, 19
 40. n. : 40; n.t. : 1/1c, titre V
 41. n.t. : 23
 42. n.t. : 9/3
-43. n.t. : 3/2
-44. n. : 23B; a. : 23A
+43. n.t. : 1/1d
+44. n.t. : 3/2
 
 27.06.1975
 
@@ -1125,8 +1125,8 @@ a. : 17/4, 19
 29.08.2013
 03.10.2013
 04.10.2013
+09.09.2014
 23.01.2015
-29.01.2015
 
 25.08.2009
 01.06.2010
@@ -1141,17 +1141,20 @@ a. : 17/4, 19
 01.04.2014
 01.01.2014
 01.01.2014
+01.05.2016
 21.03.2015
-28.03.2015
 
-45. n.t. : 1/1c
-46. n.t. : 2/4, 12
+45. n. : 23B; a. : 23A
+46. n.t. : 1/1c
+47. n.t. : 2/4, 12
 a. abrogation de la loi 11721 (ad 2/4, 12)
 
+29.01.2015
 17.09.2015
 17.12.2015
 26.02.2016
 
+28.03.2015
 01.01.2016
 01.01.2016
 23.04.2016
