@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/122722/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/122728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les communes (OCo)
-du 16.12.1998 (état au 01.01.2014)
+du 16.12.1998 (état au 01.05.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1),
@@ -825,13 +825,13 @@ Art. 63
 Principe du détail
 1
 Les recettes et les dépenses ainsi que les charges et les revenus sont
-imputés au compte objectivement correct.
+imputés au compte matériellement approprié. *
 
 8.2.2 Plan financier
 Art. 64
 Obligation et contenu
 1
-Les communes établissent un plan financier traité par l’organe compétent. *
+Les communes établissent un plan financier arrêté par l’organe compétent. *
 2
 
 Les communes municipales, les communes mixtes, les paroisses générales
@@ -866,10 +866,10 @@ collectivités sont allégées.
 2
 
 Sont réputés petites collectivités au sens de l’alinéa 1 les sections de
-communes, les communes et corporations bourgeoises, les syndicats de
-communes et les corporations de digues dont le total du bilan est inférieur à 1
-000 000 francs ou dont le total du roulement du compte de résultats n’atteint
-pas 100 000 francs. La moyenne des trois exercices précédents est
+commune, les communes et corporations bourgeoises, les syndicats de
+communes et les corporations de digues dont le total du bilan est inférieur à
+1'000'000 francs ou dont le total du roulement du compte de résultats n’atteint
+pas 100'000 francs. La moyenne des trois exercices précédents est
 déterminante à cet égard. *
 Art. 65
 Plan financier en cas de découvert du bilan
@@ -999,7 +999,7 @@ Les comptes annuels comprennent *
 a * le bilan,
 b * le compte de résultats,
 c * le compte des investissements,
-d * le tableau du flux de trésorerie et
+d * le tableau des flux de trésorerie et
 e * l’annexe.
 2
 La Direction de la justice, des affaires communales et des affaires
@@ -1022,7 +1022,7 @@ Art. 74
 Patrimoine financier
 1
 Le patrimoine financier comprend les valeurs qui peuvent être aliénées sans
-nuire à l'exécution des tâches publiques.
+que cela nuise à l'exécution des tâches publiques. *
 Art. 75
 Patrimoine administratif
 1
@@ -1087,8 +1087,9 @@ a
 b
 c
 d
-e
-f
+e*
+f*
+g*
 
 les attributions aux financements spéciaux et les prélèvements sur de tels
 financements qui visent un préfinancement et reposent sur une base
@@ -1099,10 +1100,11 @@ les prélèvements sur la réserve liée à la réévaluation du patrimoine
 financier;
 les attributions à la réserve de fluctuation et les prélèvements sur cette
 réserve;
-les amortissements supplémentaires et
+les amortissements supplémentaires;
 les attributions au financement spécial «transfert de patrimoine
-administratif» et prélèvements sur ce financement en application de
-l’article 85a.
+administratif» et les prélèvements sur ce financement en application de
+l’article 85a ainsi que
+l’amortissement du découvert du bilan.
 
 8.2.4.4 Compte des investissements *
 Art. 79
@@ -1112,23 +1114,24 @@ Le compte des investissements comptabilise les dépenses et les recettes qui
 créent ou augmentent le patrimoine administratif, dont la durée d'utilisation, en
 particulier pour les objets subventionnés propriété de tiers, s'étend sur
 plusieurs années. *
+
+19
+
+170.111
+
 2
 
 Le résultat du compte des investissements modifie le patrimoine administratif.
 
-19
 3
-
-170.111
 
 …*
 
 Art. 79a * Limites d’inscription à l’actif
 1
 Le conseil communal d’une commune municipale ou d’une commune mixte
-peut inscrire des dépenses d’investissement au compte de fonctionnement
-pour autant qu’elles ne dépassent pas les limites d’inscription à l’actif
-suivantes:
+peut inscrire des dépenses d’investissement au compte de résultats pour
+autant qu’elles ne dépassent pas les limites d’inscription à l’actif suivantes: *
 Nombre d'habitants et habitantes
 
 Limite d'inscription à l'actif
@@ -1315,8 +1318,8 @@ Une réévaluation en application de l’annexe 1 a lieu *
 
 a*
 
-tous les cinq ans ou en cas de modification de la valeur officielle pour les
-biens-fonds, droits de superficie exceptés,
+tous les cinq ans au moins ainsi qu’en cas de modification de la valeur
+officielle pour les biens-fonds, droits de superficie exceptés,
 b * annuellement pour toutes les autres valeurs patrimoniales.
 4
 Les valeurs inscrites au bilan doivent être immédiatement rectifiées en cas de
@@ -1362,7 +1365,7 @@ Les prêts et les participations ne sont amortis qu’en cas de dépréciation
 effective durable ou de perte. La rectification intervient immédiatement. *
 5
 
-Les prêts et les participations peuvent être réévalués à hauteur des
+Les prêts et les participations peuvent être revalorisés à hauteur des
 amortissements effectués précédemment et prouvés, mais jusqu’à
 concurrence du prix d’acquisition au plus, à condition que la valeur vénale soit
 au moins égale à la nouvelle valeur comptable. *
@@ -1376,11 +1379,16 @@ Art. 84
 Amortissements supplémentaires
 1 Principes *
 1
-Des amortissements supplémentaires sont comptabilisés lorsque, pour
-l’exercice considéré, *
+Les communes municipales, les communes mixtes, les paroisses générales
+et les paroisses comptabilisent des amortissements supplémentaires lorsque,
+pour l'exercice considéré, *
 a * le compte de résultats enregistre un excédent de revenus, et que
 b * les amortissements ordinaires sont inférieurs aux investissements nets.
+1a
+En cas de découvert de son bilan, la commune ou la paroisse l’amortit avant
+de comptabiliser des amortissements supplémentaires. *
 2
+
 Les amortissements supplémentaires ne sont pas admis dans le cas des
 financements spéciaux alimentés par des émoluments. *
 3
@@ -1396,17 +1404,39 @@ Art. 85
 2 Calcul et comptabilisation *
 1
 Les amortissements supplémentaires correspondent à la différence entre les
-investissements nets et les amortissements ordinaires, mais seulement jusqu’à
-concurrence de l’excédent de revenus. *
+investissements nets et les amortissements ordinaires, mais seulement jusqu'à
+concurrence de l'excédent de revenus. Seul le compte général est pris en
+considération. *
 2
 
-Ils sont comptabilisés dans les comptes communs de rectification. *
-
+Les amortissements supplémentaires sont inscrits au passif du bilan, dans le
+compte ad hoc. *
 3
 
-Les réserves de rectification sont dissoutes en faveur du compte
-«excédent/découvert du bilan» dans la mesure où leur montant est supérieur
-au patrimoine administratif. *
+La réserve ainsi constituée est dissoute en
+«excédent/découvert du bilan» dans la mesure où *
+a*
+b*
+
+faveur
+
+du
+
+compte
+
+l’exercice se solde par un excédent de charges du compte général et
+le rapport entre l’excédent du bilan d’une part, et la somme des rentrées
+fiscales et du montant versé ou reçu au titre de la péréquation financière
+d’autre part, se situe en-deçà d’une valeur donnée.
+4
+La formule de calcul, la valeur déterminante selon le type de commune et le
+montant maximal de la dissolution au sens de l’alinéa 3 sont fixés à l’annexe
+3. *
+
+170.111
+
+24
+
 Art. 85a * Transfert de patrimoine administratif
 1
 Le transfert de patrimoine administratif à un organisme responsable de
@@ -1426,11 +1456,6 @@ Lorsque des éléments du patrimoine financés par des émoluments sont
 transférés à une valeur supérieure à la valeur comptable, un financement
 spécial intitulé «transfert de patrimoine administratif» est créé pour chaque
 type de tâche. Ce financement spécial peut être crédité d’un intérêt. *
-
-170.111
-
-24
-
 4
 
 L’attribution aux financements spéciaux intervient au moment du transfert de
@@ -1461,6 +1486,10 @@ uniquement en faveur des personnes assujetties aux émoluments dans
 les domaines de l’alimentation en eau, de l’assainissement et de
 l’élimination des déchets.
 
+25
+
+170.111
+
 Art. 85b *
 
 Communes bourgeoises et autres collectivités
@@ -1487,20 +1516,13 @@ Conditions
 1
 Les financements spéciaux requièrent une base légale
 a
-
-dans le droit supérieur ou
-
-25
-
-170.111
-
 b
 
+dans le droit supérieur ou
 dans un règlement communal.
+2
 Le règlement fixe l'objet du financement spécial et la compétence pour
 effectuer les attributions et les prélèvements.
-2
-
 3
 
 Les financements spéciaux ne doivent pas être alimentés par des parts de
@@ -1519,6 +1541,10 @@ amorti conformément à l’annexe 2.
 
 Le montant de l’amortissement lié à l’objet est prélevé sur le financement
 spécial concerné.
+
+170.111
+
+26
 
 8.2.7 Facturation des activités et prestations de la commune
 Art. 89
@@ -1556,10 +1582,6 @@ En l'absence d'une réglementation de la commune, la taxe sur la valeur
 ajoutée est due, le cas échéant, en plus des émoluments, contributions et
 autres taxes fixés par la commune.
 
-170.111
-
-26
-
 8.2.8 Libéralités affectées (fondations dépendantes gérées par la
 collectivité) *
 Art. 92
@@ -1584,6 +1606,11 @@ poursuivre le but initial. *
 
 L'affectation des libéralités est modifiée selon la volonté présumée du
 fondateur ou de la fondatrice, interprétée dans le contexte actuel. *
+
+27
+
+170.111
+
 3
 
 Sur proposition de la commune, l'Office des affaires communales et de
@@ -1623,11 +1650,6 @@ Art. 95
 1
 Si l'accomplissement de tâches particulières exige une comptabilité séparée,
 la commune est autorisée à la tenir.
-
-27
-
-170.111
-
 2
 
 Les comptabilités séparées au sens de l’alinéa 1 sont intégrées au budget et
@@ -1648,6 +1670,10 @@ d’ordonnance. *
 Art. 96 *
 
 …
+
+170.111
+
+28
 
 Art. 97
 Registre public *
@@ -1680,10 +1706,6 @@ statistiques.
 Les résultats sont mis gratuitement à la disposition des communes qui le
 souhaitent.
 
-170.111
-
-28
-
 8.3 Compétences financières et types de crédits
 Art. 99
 Dispositions dérogatoires des communes
@@ -1701,18 +1723,24 @@ charge du compte de résultats et du compte des investissements. Elles servent
 Sont assimilés aux dépenses, pour déterminer la compétence,
 
 a*
+b
+c*
 
 l'octroi de prêts, exception faite des immobilisations du patrimoine
 financier,
-b
 les cautionnements et la fourniture d'autres sûretés,
-c * la participation à des personnes morales de droit privé, exception faite
+la participation à des personnes morales de droit privé, exception faite
 des immobilisations du patrimoine financier,
+
+29
+
+170.111
+
 d
+
 les actes juridiques relatifs à la propriété foncière et aux droits réels
 limités sur les immeubles,
-e
-les placements immobiliers,
+e * les placements immobiliers du patrimoine financier,
 f
 l'ouverture ou l'abandon de procès ou la transmission d'un procès à un
 tribunal arbitral,
@@ -1735,18 +1763,14 @@ Une dépense est liée si, pour ce qui est de son montant, de la date à laquell
 elle sera engagée ou d'autres modalités, l'organe compétent ne dispose
 d'aucune liberté d'action.
 2
-3
 
 Le conseil communal décide les dépenses liées.
+
+3
 
 La décision portant sur le crédit d'engagement d'une dépense liée est publiée
 en application de l'article 34 si son montant est supérieur aux compétences
 financières ordinaires du conseil communal pour une dépense nouvelle.
-
-29
-
-170.111
-
 Art. 102
 Interdiction de fractionner
 1
@@ -1766,6 +1790,10 @@ valeur vénale détermine la compétence financière.
 2
 
 Le transfert du bien est comptabilisé à la valeur comptable de ce dernier.
+
+170.111
+
+30
 
 Art. 105
 Contributions de tiers
@@ -1791,7 +1819,7 @@ b*
 c
 
 les investissements,
-les subventions d'investissements et
+les subventions d'investissement et
 les dépenses qui seront échues durant les exercices ultérieurs.
 
 Art. 108
@@ -1803,31 +1831,30 @@ distincts présentant un lien objectif entre eux.
 
 La décision portant sur un crédit-cadre précise l'organe compétent pour se
 prononcer sur les projets individuels.
-
-170.111
-
-30
-
 Art. 109
 Arrêté de compte
 1
-Chaque crédit d'engagement fait l'objet d'un arrêté de compte dès que
-l'exécution du projet est terminée.
+Chaque crédit d'engagement destiné à un investissement fait l'objet d'un
+arrêté de compte dès que l'exécution du projet est terminée. *
 2
 
 Cet arrêté de compte est porté à la connaissance de l'organe qui a décidé le
-crédit d'engagement.
+crédit d'engagement. *
 3
 
 Le conseil communal porte les arrêtés de compte des crédits d'engagement
-votés par le corps électoral à la connaissance du parlement dans les
-communes qui ont institué cet organe.
+destinés à des investissements votés par le corps électoral à la connaissance
+du parlement dans les communes qui ont institué cet organe. *
 Art. 110
 Crédit budgétaire *
 1
 Le montant attribué à un poste du compte de résultats ou du compte des
 investissements est un crédit budgétaire. *
+
+31
 2
+
+170.111
 
 Le budget est l'addition des crédits budgétaires. *
 
@@ -1861,17 +1888,13 @@ Si un crédit supplémentaire n'est demandé qu'une fois que la commune a
 déjà contracté des engagements, cette dernière peut faire examiner s'il y a eu
 violation du devoir de diligence et si des mesures doivent être prises. *
 Art. 113
-Immobilisations financières *
+Placements financiers *
 1
-Les immobilisations financières sont des opérations qui modifient la structure
-du patrimoine financier, mais pas son total. *
-
-31
+Les placements financiers sont des opérations qui modifient la structure du
+patrimoine financier, mais pas son total. *
 2
 
-170.111
-
-Les immobilisations financières doivent être sûres. *
+Ils doivent être sûrs. *
 
 8.4 Organisation et système de contrôle interne
 Art. 114
@@ -1880,6 +1903,10 @@ Le conseil communal veille à l'organisation opportune de la gestion financière
 et à l'instauration d'un système de contrôle interne efficace. La Direction de la
 justice, des affaires communales et des affaires ecclésiastiques édicte des
 prescriptions minimales en la matière. *
+
+170.111
+
+32
 
 8.5 Principes de nouvelle gestion publique
 Art. 115
@@ -1919,11 +1946,6 @@ produits peuvent être réunis en un groupe de produits. *
 
 Des objectifs d'effet ou des objectifs de prestation sont fixés pour les produits
 et les groupes de produits. *
-
-170.111
-
-32
-
 3
 
 La gestion publique et l'octroi de mandats à des tiers ont lieu par le biais de
@@ -1936,6 +1958,11 @@ crédit budgétaire ou de crédit d'engagement. Elle contient le solde des charg
 et des revenus ou des coûts et des rentrées financières d'un produit, d'un
 groupe de produits ou de tous les groupes de produits d'une unité
 d'organisation. *
+
+33
+
+170.111
+
 2
 
 Le corps électoral ou le parlement communal décident de l'enveloppe
@@ -1972,10 +1999,6 @@ l'évaluation des prestations et des effets. *
 
 Elle peut confier cette tâche à l'organe de vérification des comptes.
 
-33
-
-170.111
-
 8.6 Vérification des comptes
 Art. 122
 Organisation
@@ -2000,14 +2023,19 @@ que pour toutes les personnes qui procèdent à la vérification.
 
 La Direction de la justice, des affaires communales et des affaires
 ecclésiastiques édicte les modalités de détail de la vérification des comptes. *
+
+170.111
+
+34
+
 Art. 123
-Habilitation
+Qualification *
 1
-L'organe de vérification des comptes doit être habilité à accomplir sa tâche
-dans la commune qui le désigne.
+L'organe de vérification des comptes doit être qualifié pour accomplir sa tâche
+dans la commune qui le désigne. *
 2
 
-Une personne est habilitée à vérifier les comptes d’une commune si elle
+Une personne est qualifiée pour vérifier les comptes d’une commune si elle
 dispose de connaissances suffisantes en matière de gestion financière des
 communes, de comptabilité et de vérification de comptes communaux. *
 Art. 124
@@ -2029,11 +2057,6 @@ domaine des finances et de la comptabilité communales.
 Si la vérification des comptes est confiée à un organe composé de plusieurs
 membres, seule la personne qui dirige les travaux doit remplir les conditions de
 qualification particulières.
-
-170.111
-
-34
-
 4
 
 Les organes de vérification des comptes au sens de l'article 122, 1 er alinéa,
@@ -2051,7 +2074,7 @@ Il procède au moins une fois par année à une révision intermédiaire sans av
 préalable.
 3
 
-Le guide précise les tâches de l'organe de vérification des comptes.
+…*
 
 Art. 126
 Rapports
@@ -2059,6 +2082,11 @@ Rapports
 L'organe de vérification des comptes soumet un rapport assorti d'une
 proposition à l'organe communal compétent pour approuver les comptes
 annuels. *
+
+35
+
+170.111
+
 2
 
 S’il n’est pas l’organe d’approbation au sens de l’alinéa 1, le conseil
@@ -2072,25 +2100,20 @@ annuels». *
 2
 
 L’Office des affaires communales et de l’organisation du territoire examine,
-sur la base de ce rapport d’attestation, s’il doit engager une procédure portant
-sur des mesures de surveillance conformément à l’article 142, et se procure en
-outre des données financières et des informations générales qui lui permettent
-d’évaluer la situation financière des communes.
+sur la base de cette attestation, s’il doit engager une procédure portant sur des
+mesures de surveillance conformément à l’article 142, et se procure en outre
+des données financières et des informations générales qui lui permettent
+d’évaluer la situation financière des communes. *
 3
 
 Les communes remettent l’attestation à l’Office des affaires communales et
 de l’organisation du territoire et une copie à la préfecture compétente avant la
-fin de juillet.
+fin de juillet. *
 4
 
 La Direction de la justice, des affaires communales et des affaires
 ecclésiastiques édicte les modalités de détail sur le contenu de l’«attestation de
 la commune relative aux comptes annuels». *
-
-35
-
-170.111
-
 Art. 127
 Vérification spéciale
 1
@@ -2124,6 +2147,10 @@ Art. 131 *
 Art. 132 *
 
 …
+
+170.111
+
+36
 
 Art. 133 *
 
@@ -2164,10 +2191,6 @@ des communes.
 
 Il ou elle conseille et soutient les communes.
 
-170.111
-
-36
-
 Art. 140
 Obligation d'informer
 1
@@ -2182,13 +2205,17 @@ tous les quatre ans, dans les communes de son arrondissement administratif
 pour se rendre compte si elles sont administrées régulièrement et
 conformément au droit. *
 2
+3
 
 Il ou elle peut faire appel à des services cantonaux pour les visites.
 
-3
-
 Il ou elle rapporte par écrit à la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques les résultats de sa visite.
+
+37
+
+170.111
+
 Art. 142
 Surveillance financière
 1
@@ -2223,10 +2250,6 @@ Information en cas d'annulation d'une élection ou d'un arrêté
 Si le préfet ou la préfète annule une élection ou un arrêté du corps électoral,
 la commune veille à la publication immédiate de la décision préfectorale.
 
-37
-
-170.111
-
 11 Groupements de communes
 Art. 145
 
@@ -2237,6 +2260,11 @@ Lorsqu'un syndicat comprend des communes appartenant à plusieurs
 arrondissements administratifs, le service cantonal compétent désigne la
 préfecture compétente à l'égard du syndicat lors de l'approbation du règlement
 d'organisation. *
+
+170.111
+
+38
+
 Art. 146
 Syndicats comprenant des communes de plusieurs cantons
 1
@@ -2278,29 +2306,32 @@ Vérification des comptes
 Les organes de vérification des comptes en fonction au moment de l'entrée
 en vigueur de la présente ordonnance peuvent achever leur mandat même s'ils
 ne satisfont pas aux conditions prévues aux articles 123 et 124.
-1)
-
-RSB 170.11
-
-170.111
-
-38
-
 2
 
 La responsabilité des organes de vérification des comptes au bénéfice d'une
 dérogation au sens du 1er alinéa est régie par la loi du 20 mai 1973 sur les
-communes1).
+communes2).
 3
 
 Les organes de vérification des comptes qui entrent en fonction au 1 er janvier
 1999 ou à une date ultérieure doivent en tous les cas être habilités à la
 vérification des comptes conformément aux articles 123 et 124.
+
+1)
+2)
+
+RSB 170.11
+RSB 170.11
+
+39
+
+170.111
+
 Art. 148
 Découverts inscrits au bilan sous le régime de l'ancien droit
 1
 Le Conseil-exécutif fixe dans les plans d'assainissement au sens de l'article
-137, 2e alinéa LCo2) le délai d'amortissement des découverts inscrits au bilan
+137, 2e alinéa LCo1) le délai d'amortissement des découverts inscrits au bilan
 avant le 1er janvier 1999.
 2
 
@@ -2321,10 +2352,10 @@ Les actes législatifs suivants sont modifiés:
 3.
 
 Ordonnance du 18 juin 1986 sur l'établissement et le séjour des Suisses
-(OES) 3)
+(OES) 2)
 Ordonnance du 19 juillet 1972 concernant le séjour et l'établissement des
-étrangers 4)
-Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) 5)
+étrangers 3)
+Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) 4)
 
 Art. 151
 Abrogation d'actes législatifs
@@ -2333,26 +2364,10 @@ Les actes législatifs suivants sont abrogés:
 a
 b
 c
-1)
-2)
-3)
-4)
-
-5)
 
 ordonnance du 30 novembre 1977 sur les communes,
 ordonnance du 3 juillet 1991 sur la gestion financière des communes,
 ordonnance du 14 juin 1978 sur les archives communales.
-RSB 170.11
-RSB 170.11
-RSB 122.161
-Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l'asile et de la loi
-fédérale sur les étrangers (OiLFAE); RSB 122.201
-Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
-
-39
-
-170.111
 
 Art. 152
 Entrée en vigueur
@@ -2362,6 +2377,22 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (publication extraordinaire).
+
+1)
+2)
+3)
+
+4)
+
+RSB 170.11
+RSB 122.161
+Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l'asile et de la loi
+fédérale sur les étrangers (OiLFAE); RSB 122.201
+Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
+
+170.111
+
+40
 
 T1 Disposition transitoire de la modification du 23.02.2005 *
 Art. T1-1 *
@@ -2399,26 +2430,26 @@ MCH2 au 1er janvier 2014.
 2
 
 a
-b
 
 Lors de l'octroi des autorisations, l'OACOT veille en particulier à ce que
+
 les communes lui communiquent périodiquement les conclusions qu'elles
 tirent de la tenue de leurs comptes selon le MCH2;
+b
 les communes prouvent qu'elles disposeront des instruments et des
 ressources nécessaires au moment de l'introduction du MCH2;
-
-170.111
-
-40
-
 c
-d
-
 des communes de différentes tailles soient prises en considération;
+d
 des communes utilisant des logiciels différents participent au projet pilote.
 3
 Les communes intéressées adressent leur demande à l'OACOT. Aucun
 émolument n'est perçu pour leur traitement.
+
+41
+
+170.111
+
 Art. T2-3 * Réévaluation du patrimoine financier
 1
 Principes
@@ -2438,6 +2469,8 @@ Réserve liée à la réévaluation du patrimoine financier et dissolution
 5.
 
 6.
+
+7.
 
 Le gain résultant de la réévaluation est attribué à la réserve liée à la
 réévaluation du patrimoine financier.
@@ -2467,18 +2500,17 @@ Dès la sixième année suivant l'introduction du MCH2 dans la commune, la
 réserve liée à la réévaluation du patrimoine financier est dissoute de
 manière linéaire en faveur de l'excédent du bilan dans un délai de cinq
 ans.
-
-41
-
-170.111
-
-7.
-
 Les communes peuvent prévoir par voie de règlement le maintien de la
 réserve liée à la réévaluation du patrimoine financier, ou alors sa
 dissolution sur une plus longue période que celle qui est définie au chiffre
 6.
+
+170.111
+
+42
+
 3
+
 Exception: Au moment de l'introduction du MCH2, les communes bourgeoises
 et les autres collectivités de droit public soumises à l'impôt procèdent le cas
 échéant à des rectifications de valeur en application de la législation fiscale.
@@ -2509,26 +2541,25 @@ chiffre 2. en même temps que le budget au moment de l'introduction du
 MCH2.
 2
 Cas particuliers
-1.
-
-2.
-3.
-
-Dans les domaines de l'alimentation en eau et de l'assainissement, le
-patrimoine administratif est amorti de manière linéaire au moment de
-l'introduction du MCH2. Le montant des amortissements annuels
-correspond à celui des attributions au financement spécial «maintien de la
-valeur» de l'année précédant l'introduction.
-Les décisions accordant des dérogations au taux d'amortissement selon
+1. * Dans les domaines de l'alimentation en eau et de l'assainissement, le
+montant de l’amortissement annuel du patrimoine administratif existant au
+moment de l'introduction du MCH2 correspond à celui des attributions au
+financement spécial «maintien de la valeur» de l'année précédant
+l'introduction.
+1a * Si le montant du financement spécial «maintien de la valeur» devient
+négatif en raison de l’amortissement de nouveaux investissements,
+l’amortissement au sens de l’alinéa 1 est réduit en conséquence pour
+l’année concernée.
+2. Les décisions accordant des dérogations au taux d'amortissement selon
 l'ancien droit qui ne sont pas encore caduques au moment de
 l'introduction du MCH2 restent valables.
-Le maintien de la validité des dérogations ne s'applique qu'au patrimoine
+3. Le maintien de la validité des dérogations ne s'applique qu'au patrimoine
 administratif existant au moment de l'introduction du MCH2 et visé par la
 décision.
 
-170.111
+43
 
-42
+170.111
 
 3
 
@@ -2542,9 +2573,9 @@ Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-43
-
 170.111
+
+44
 
 Tableau des modifications par date de décision
 Décision
@@ -2766,7 +2797,7 @@ modifié
 05-22
 05-22
 
-170.111
+45
 Décision
 23.02.2005
 23.02.2005
@@ -2813,7 +2844,7 @@ Décision
 04.11.2009
 04.11.2009
 
-44
+170.111
 Entrée en
 vigueur
 01.05.2005
@@ -3002,7 +3033,7 @@ abrogé
 09-137
 09-137
 
-45
+170.111
 Décision
 04.11.2009
 04.11.2009
@@ -3049,7 +3080,7 @@ Décision
 17.10.2012
 17.10.2012
 
-170.111
+46
 Entrée en
 vigueur
 01.01.2010
@@ -3238,7 +3269,7 @@ introduit
 12-94
 12-94
 
-170.111
+47
 Décision
 17.10.2012
 17.10.2012
@@ -3285,7 +3316,7 @@ Décision
 17.10.2012
 17.10.2012
 
-46
+170.111
 Entrée en
 vigueur
 01.01.2013
@@ -3474,7 +3505,7 @@ modifié
 12-94
 12-94
 
-47
+170.111
 Décision
 17.10.2012
 17.10.2012
@@ -3521,7 +3552,7 @@ Décision
 17.10.2012
 17.10.2012
 
-170.111
+48
 Entrée en
 vigueur
 01.01.2013
@@ -3710,7 +3741,7 @@ modifié
 12-94
 12-94
 
-170.111
+49
 Décision
 17.10.2012
 17.10.2012
@@ -3757,7 +3788,7 @@ Décision
 17.10.2012
 17.10.2012
 
-48
+170.111
 Entrée en
 vigueur
 01.01.2013
@@ -3946,7 +3977,7 @@ modifié
 12-94
 12-94
 
-49
+170.111
 Décision
 17.10.2012
 17.10.2012
@@ -3986,8 +4017,14 @@ Décision
 16.10.2013
 16.10.2013
 16.10.2013
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
 
-170.111
+50
 Entrée en
 vigueur
 01.01.2013
@@ -4028,6 +4065,12 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 
 Elément
 
@@ -4073,6 +4116,12 @@ Art. 3 al. 3, a
 Art. 3 al. 3, c
 Art. 3 al. 4
 Art. 5 al. 1
+Art. 63 al. 1
+Art. 64 al. 1
+Art. 64a al. 2
+Art. 71 al. 1, d
+Art. 74 al. 1
+Art. 78 al. 4, e
 
 modifié
 titre modifié
@@ -4112,6 +4161,12 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 12-94
 12-94
@@ -4151,10 +4206,223 @@ modifié
 13-82
 13-82
 13-82
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+
+51
+Décision
+
+170.111
+Elément
+
+Modification
+
+Référence ROB
+
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+
+Entrée en
+vigueur
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+
+Art. 78 al. 4, f
+Art. 78 al. 4, g
+Art. 79a al. 1
+Art. 81 al. 3, a
+Art. 83 al. 5
+Art. 84 al. 1
+Art. 84 al. 1a
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 85 al. 3
+Art. 85 al. 3, a
+Art. 85 al. 3, b
+Art. 85 al. 4
+Art. 95
+Art. 97 al. 3
+Art. 100 al. 2, e
+Art. 107 al. 1, b
+Art. 109 al. 1
+Art. 109 al. 2
+Art. 109 al. 3
+Art. 113
+Art. 113 al. 1
+Art. 113 al. 2
+Art. 123
+Art. 123 al. 1
+Art. 123 al. 2
+Art. 125 al. 3
+Art. 126a
+Art. 126a al. 1
+Art. 126a al. 2
+Art. 126a al. 3
+Art. 126a al. 4
+Art. T2-4 al. 2, 1.
+Art. T2-4 al. 2, 1a
+Annexe 1
+
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+16-026
+
+16.03.2016
+16.03.2016
+
+01.05.2016
+01.05.2016
+
+Annexe 2
+Annexe 3
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+Titre et contenu
+modifiés
+Contenu modifié
+introduit
+
+16-026
+16-026
 
 170.111
 
-50
+52
 
 Tableau des modifications par disposition
 Elément
@@ -4377,7 +4645,7 @@ introduit
 12-94
 12-94
 
-51
+53
 
 170.111
 
@@ -4407,12 +4675,15 @@ Art. 60 al. 4
 Art. 60 al. 4
 Art. 61 al. 1
 Art. 61 al. 1
+Art. 63 al. 1
+Art. 64 al. 1
 Art. 64 al. 1
 Art. 64 al. 1
 Art. 64 al. 2
 Art. 64 al. 4
 Art. 64 al. 5
 Art. 64a
+Art. 64a al. 2
 Art. 64a al. 2
 Art. 65 al. 1
 Art. 65 al. 1
@@ -4426,9 +4697,6 @@ Art. 66 al. 4
 Art. 66 al. 5
 Titre 8.2.3
 Art. 67 al. 1
-Art. 67 al. 1
-Art. 67 al. 2
-Art. 67 al. 2
 
 23.02.2005
 17.10.2012
@@ -4452,13 +4720,16 @@ Art. 67 al. 2
 17.10.2012
 23.02.2005
 17.10.2012
+16.03.2016
 23.02.2005
 25.08.2010
+16.03.2016
 25.08.2010
 23.02.2005
 23.02.2005
 23.02.2005
 17.10.2012
+16.03.2016
 25.08.2010
 17.10.2012
 17.10.2012
@@ -4471,9 +4742,6 @@ Art. 67 al. 2
 23.02.2005
 17.10.2012
 23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
 
 Entrée en
 vigueur
@@ -4499,13 +4767,16 @@ vigueur
 01.01.2013
 01.05.2005
 01.01.2013
+01.05.2016
 01.05.2005
 01.11.2010
+01.05.2016
 01.11.2010
 01.05.2005
 01.05.2005
 01.05.2005
 01.01.2013
+01.05.2016
 01.11.2010
 01.01.2013
 01.01.2013
@@ -4518,9 +4789,6 @@ vigueur
 01.05.2005
 01.01.2013
 01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
 
 Modification
 
@@ -4550,16 +4818,14 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
@@ -4568,7 +4834,9 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 
 05-22
@@ -4593,13 +4861,16 @@ modifié
 12-94
 05-22
 12-94
+16-026
 05-22
 10-68
+16-026
 10-68
 05-22
 05-22
 05-22
 12-94
+16-026
 10-68
 12-94
 12-94
@@ -4612,18 +4883,18 @@ modifié
 05-22
 12-94
 05-22
-12-94
-05-22
-12-94
 
 170.111
 
-52
+54
 
 Elément
 
 Décision
 
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 2
 Art. 68 al. 1
 Art. 68 al. 1
 Art. 68 al. 2
@@ -4641,6 +4912,7 @@ Art. 71 al. 1, a
 Art. 71 al. 1, b
 Art. 71 al. 1, c
 Art. 71 al. 1, d
+Art. 71 al. 1, d
 Art. 71 al. 1, e
 Art. 71 al. 2
 Art. 71 al. 2
@@ -4649,6 +4921,7 @@ Art. 71 al. 3
 Titre 8.2.4.2
 Art. 72 al. 1
 Art. 73 al. 1
+Art. 74 al. 1
 Art. 75a
 Art. 76 al. 1
 Titre 8.2.4.3
@@ -4658,17 +4931,15 @@ Art. 78 al. 1
 Art. 78 al. 2
 Art. 78 al. 3
 Art. 78 al. 4
+Art. 78 al. 4, e
+Art. 78 al. 4, f
+Art. 78 al. 4, g
 Titre 8.2.4.4
 Art. 79 al. 1
-Art. 79 al. 3
-Art. 79a
-Titre 8.2.4.5
-Art. 79b
-Titre 8.2.4.6
-Art. 80
-Art. 80
-Art. 80a
 
+17.10.2012
+23.02.2005
+17.10.2012
 23.02.2005
 17.10.2012
 17.10.2012
@@ -4686,6 +4957,7 @@ Art. 80a
 17.10.2012
 17.10.2012
 17.10.2012
+16.03.2016
 17.10.2012
 23.02.2005
 17.10.2012
@@ -4694,6 +4966,7 @@ Art. 80a
 17.10.2012
 17.10.2012
 17.10.2012
+16.03.2016
 23.02.2005
 17.10.2012
 17.10.2012
@@ -4703,19 +4976,17 @@ Art. 80a
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
 17.10.2012
 23.02.2005
 
 Entrée en
 vigueur
+01.01.2013
+01.05.2005
+01.01.2013
 01.05.2005
 01.01.2013
 01.01.2013
@@ -4733,6 +5004,7 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.05.2016
 01.01.2013
 01.05.2005
 01.01.2013
@@ -4741,6 +5013,7 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.05.2016
 01.05.2005
 01.01.2013
 01.01.2013
@@ -4750,14 +5023,9 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2013
 01.05.2005
 
@@ -4766,6 +5034,9 @@ Modification
 Référence ROB
 
 modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4782,10 +5053,12 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -4799,17 +5072,15 @@ modifié
 modifié
 introduit
 introduit
-introduit
 modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-titre modifié
 modifié
 introduit
+introduit
+modifié
 
+12-94
+05-22
+12-94
 05-22
 12-94
 12-94
@@ -4827,6 +5098,7 @@ introduit
 12-94
 12-94
 12-94
+16-026
 12-94
 05-22
 12-94
@@ -4835,6 +5107,7 @@ introduit
 12-94
 12-94
 12-94
+16-026
 05-22
 12-94
 12-94
@@ -4844,18 +5117,13 @@ introduit
 12-94
 12-94
 12-94
-12-94
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
+16-026
+16-026
+16-026
 12-94
 05-22
 
-53
+55
 
 170.111
 
@@ -4863,6 +5131,15 @@ Elément
 
 Décision
 
+Art. 79 al. 3
+Art. 79a
+Art. 79a al. 1
+Titre 8.2.4.5
+Art. 79b
+Titre 8.2.4.6
+Art. 80
+Art. 80
+Art. 80a
 Art. 80a
 Art. 80a al. 1
 Art. 80b
@@ -4879,6 +5156,7 @@ Art. 81 al. 2
 Art. 81 al. 3
 Art. 81 al. 3
 Art. 81 al. 3, a
+Art. 81 al. 3, a
 Art. 81 al. 3, b
 Art. 81 al. 4
 Art. 81 al. 4
@@ -4890,47 +5168,17 @@ Art. 83 al. 2
 Art. 83 al. 3
 Art. 83 al. 4
 Art. 83 al. 5
+Art. 83 al. 5
 Art. 84
+Art. 84 al. 1
 Art. 84 al. 1
 Art. 84 al. 1
 Art. 84 al. 1, a
 Art. 84 al. 1, b
-Art. 84 al. 2
-Art. 84 al. 3
-Art. 84 al. 4
-Art. 85
-Art. 85 al. 1
-Art. 85 al. 2
-Art. 85 al. 3
-Art. 85 al. 3
-Art. 85a
-Art. 85a al. 2
-Art. 85a al. 3
-Art. 85a al. 4
 
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+16.03.2016
 17.10.2012
 17.10.2012
 17.10.2012
@@ -4946,10 +5194,30 @@ Art. 85a al. 4
 17.10.2012
 17.10.2012
 17.10.2012
-23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
 17.10.2012
 23.02.2005
 17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+23.02.2005
+17.10.2012
+16.03.2016
 17.10.2012
 17.10.2012
 
@@ -4957,27 +5225,7 @@ Entrée en
 vigueur
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -4993,10 +5241,30 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.05.2005
 01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2016
 01.01.2013
 01.01.2013
 
@@ -5004,6 +5272,15 @@ Modification
 
 Référence ROB
 
+abrogé
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+titre modifié
+introduit
 titre modifié
 modifié
 introduit
@@ -5020,6 +5297,7 @@ modifié
 introduit
 modifié
 introduit
+modifié
 introduit
 introduit
 modifié
@@ -5031,47 +5309,17 @@ modifié
 introduit
 introduit
 introduit
+modifié
 titre modifié
 modifié
 modifié
-introduit
-introduit
-modifié
 modifié
 introduit
-titre modifié
-modifié
-modifié
 introduit
-modifié
-introduit
-modifié
-modifié
-modifié
 
 12-94
 12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-05-22
-12-94
-12-94
-12-94
-05-22
-12-94
-12-94
-12-94
-12-94
-12-94
+16-026
 12-94
 12-94
 12-94
@@ -5087,21 +5335,60 @@ modifié
 12-94
 12-94
 12-94
-05-22
+12-94
+12-94
+12-94
 12-94
 05-22
 12-94
+12-94
+16-026
+12-94
+05-22
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+16-026
+12-94
+05-22
+12-94
+16-026
 12-94
 12-94
 
 170.111
 
-54
+56
 
 Elément
 
 Décision
 
+Art. 84 al. 1a
+Art. 84 al. 2
+Art. 84 al. 3
+Art. 84 al. 4
+Art. 85
+Art. 85 al. 1
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 85 al. 2
+Art. 85 al. 3
+Art. 85 al. 3
+Art. 85 al. 3
+Art. 85 al. 3, a
+Art. 85 al. 3, b
+Art. 85 al. 4
+Art. 85a
+Art. 85a al. 2
+Art. 85a al. 3
+Art. 85a al. 4
 Art. 85a al. 5
 Art. 85a al. 5, a
 Art. 85a al. 5, b
@@ -5124,29 +5411,29 @@ Art. 94 al. 2
 Art. 94 al. 2
 Titre 8.2.10
 Art. 95
+Art. 95
 Art. 95 al. 2
 Art. 95 al. 2
-Art. 95 al. 3
-Art. 95 al. 3
-Art. 95 al. 4
-Titre 8.2.11
-Art. 96
-Art. 97
-Art. 97
-Art. 97 al. 1
-Art. 97 al. 1
-Art. 97 al. 1, a
-Art. 97 al. 1, b
-Art. 97 al. 1, c
-Art. 97 al. 2
-Art. 97 al. 2
-Art. 97 al. 3
-Art. 97 al. 3
-Art. 99 al. 1
-Art. 99 al. 1
-Art. 100 al. 1
-Art. 100 al. 2, a
 
+16.03.2016
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+23.02.2005
+17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -5169,31 +5456,31 @@ Art. 100 al. 2, a
 17.10.2012
 17.10.2012
 17.10.2012
+16.03.2016
 23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-23.02.2005
-25.08.2010
-17.10.2012
 17.10.2012
 
 Entrée en
 vigueur
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2005
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5216,33 +5503,33 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.05.2016
 01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2005
-01.11.2010
-01.01.2013
 01.01.2013
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -5265,29 +5552,29 @@ introduit
 modifié
 modifié
 titre modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-abrogé
 titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 
+16-026
+12-94
+12-94
+12-94
+12-94
+12-94
+16-026
+12-94
+16-026
+05-22
+12-94
+16-026
+16-026
+16-026
+16-026
+05-22
+12-94
+12-94
+12-94
 12-94
 12-94
 12-94
@@ -5310,30 +5597,11 @@ modifié
 12-94
 12-94
 12-94
+16-026
 05-22
-12-94
-05-22
-12-94
-12-94
-12-94
-05-22
-05-22
-12-94
-05-22
-12-94
-12-94
-12-94
-12-94
-05-22
-12-94
-05-22
-12-94
-05-22
-10-68
-12-94
 12-94
 
-55
+57
 
 170.111
 
@@ -5341,12 +5609,38 @@ Elément
 
 Décision
 
+Art. 95 al. 3
+Art. 95 al. 3
+Art. 95 al. 4
+Titre 8.2.11
+Art. 96
+Art. 97
+Art. 97
+Art. 97 al. 1
+Art. 97 al. 1
+Art. 97 al. 1, a
+Art. 97 al. 1, b
+Art. 97 al. 1, c
+Art. 97 al. 2
+Art. 97 al. 2
+Art. 97 al. 3
+Art. 97 al. 3
+Art. 97 al. 3
+Art. 99 al. 1
+Art. 99 al. 1
+Art. 100 al. 1
+Art. 100 al. 2, a
 Art. 100 al. 2, c
+Art. 100 al. 2, e
 Art. 100 al. 3
 Art. 100 al. 4
 Art. 105a
 Art. 106 al. 1
 Art. 107 al. 1, b
+Art. 107 al. 1, b
+Art. 109 al. 1
+Art. 109 al. 2
+Art. 109 al. 3
 Art. 110
 Art. 110 al. 1
 Art. 110 al. 2
@@ -5358,7 +5652,205 @@ Art. 112 al. 1
 Art. 112 al. 2
 Art. 112 al. 3
 Art. 113
+Art. 113
+
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+23.02.2005
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+16.03.2016
+23.02.2005
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+23.02.2005
+23.02.2005
+23.02.2005
+17.10.2012
+17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+
+Entrée en
+vigueur
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2005
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2016
+01.05.2005
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+introduit
+modifié
+abrogé
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+
+05-22
+12-94
+12-94
+12-94
+05-22
+05-22
+12-94
+05-22
+12-94
+12-94
+12-94
+12-94
+05-22
+12-94
+05-22
+12-94
+16-026
+05-22
+10-68
+12-94
+12-94
+12-94
+16-026
+05-22
+05-22
+05-22
+12-94
+12-94
+16-026
+16-026
+16-026
+16-026
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+10-68
+12-94
+12-94
+12-94
+12-94
+16-026
+
+170.111
+
+58
+
+Elément
+
+Décision
+
 Art. 113 al. 1
+Art. 113 al. 1
+Art. 113 al. 2
 Art. 113 al. 2
 Art. 114 al. 1
 Art. 115 al. 2
@@ -5381,124 +5873,124 @@ Art. 119 al. 1
 Art. 120
 Art. 121 al. 1
 Art. 122 al. 4
+Art. 123
+Art. 123 al. 1
+Art. 123 al. 2
 Art. 123 al. 2
 Art. 124 al. 1
 Art. 125 al. 1
+Art. 125 al. 3
 Art. 126 al. 1
+Art. 126 al. 2
+Art. 126a
+Art. 126a
+Art. 126a
+Art. 126a al. 1
+Art. 126a al. 1
+Art. 126a al. 2
+Art. 126a al. 3
+Art. 126a al. 4
+Art. 126a al. 4
+Titre 9
 
 17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+23.02.2005
+25.06.2003
+17.10.2012
+25.06.2003
 23.02.2005
 23.02.2005
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+17.10.2012
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
 23.02.2005
+16.03.2016
+16.03.2016
+17.10.2012
+16.03.2016
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+16.03.2016
 17.10.2012
 25.08.2010
+25.08.2010
 17.10.2012
+16.03.2016
 17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-25.06.2003
-17.10.2012
-25.06.2003
-23.02.2005
-23.02.2005
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-17.10.2012
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+16.03.2016
+04.11.2009
 
 Entrée en
 vigueur
 01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2005
+01.09.2003
+01.01.2013
+01.09.2003
 01.05.2005
 01.05.2005
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.01.2013
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
 01.05.2005
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2016
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.05.2016
 01.01.2013
 01.11.2010
+01.11.2010
 01.01.2013
+01.05.2016
 01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.09.2003
-01.01.2013
-01.09.2003
-01.05.2005
-01.05.2005
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.01.2013
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.05.2016
+01.01.2010
 
 Modification
 
 Référence ROB
 
 modifié
-introduit
-introduit
-introduit
 modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 modifié
 modifié
@@ -5522,70 +6014,79 @@ modifié
 abrogé
 modifié
 introduit
+titre modifié
 modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 
 12-94
+16-026
+12-94
+16-026
+05-22
+03-70
+12-94
+03-70
 05-22
 05-22
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
+12-94
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
 05-22
+16-026
+16-026
+12-94
+16-026
 12-94
 12-94
-12-94
-12-94
-12-94
-12-94
-12-94
+16-026
 12-94
 10-68
+10-68
 12-94
+16-026
 12-94
+16-026
+16-026
+16-026
 12-94
-12-94
-12-94
-12-94
-05-22
-03-70
-12-94
-03-70
-05-22
-05-22
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-12-94
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-05-22
-12-94
-12-94
-12-94
-12-94
+16-026
+09-137
+
+59
 
 170.111
-
-56
 
 Elément
 
 Décision
 
-Art. 126 al. 2
-Art. 126a
-Art. 126a
-Art. 126a al. 1
-Art. 126a al. 4
-Titre 9
 Art. 128
 Art. 129
 Art. 130
@@ -5616,15 +6117,11 @@ Art. T2-1
 Art. T2-2
 Art. T2-3
 Art. T2-4
+Art. T2-4 al. 2, 1.
+Art. T2-4 al. 2, 1a
 Annexe 1
-Annexe 2
+Annexe 1
 
-25.08.2010
-25.08.2010
-17.10.2012
-17.10.2012
-17.10.2012
-04.11.2009
 04.11.2009
 04.11.2009
 25.10.2000
@@ -5655,17 +6152,13 @@ Annexe 2
 17.10.2012
 17.10.2012
 17.10.2012
+16.03.2016
+16.03.2016
 17.10.2012
-17.10.2012
+16.03.2016
 
 Entrée en
 vigueur
-01.11.2010
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2010
 01.01.2010
 01.01.2010
 01.01.2001
@@ -5696,19 +6189,27 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.05.2016
+01.05.2016
 01.01.2013
+01.05.2016
+
+Annexe 2
+Annexe 2
+Annexe 3
+
+17.10.2012
+16.03.2016
+16.03.2016
+
 01.01.2013
+01.05.2016
+01.05.2016
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-titre modifié
-modifié
-modifié
-abrogé
 abrogé
 abrogé
 modifié
@@ -5739,15 +6240,15 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
+introduit
+Titre et contenu
+modifiés
+introduit
+Contenu modifié
 introduit
 
-10-68
-10-68
-12-94
-12-94
-12-94
-09-137
 09-137
 09-137
 00-113
@@ -5778,15 +6279,20 @@ introduit
 12-94
 12-94
 12-94
+16-026
+16-026
 12-94
+16-026
 12-94
+16-026
+16-026
 
 1
 
 170.111-A1
 
-Annexe 1 ad article 81, alinéa 3 et chiffre 3 des dispositions transitoires
-(état au 01.01.2013)
+Annexe 1 à l'article 81, alinéa 3 et au chiffre 3 des dispositions transitoires
+(état au 01.05.2016)
 
 Réévaluation du patrimoine financier
 Chiffre
@@ -5813,7 +6319,7 @@ superficie
 
 7
 
-Valeurs cotées en bourse (titres)
+Titres cotés en bourse
 
 8
 
@@ -5824,7 +6330,7 @@ Titres non cotés en bourse
 11
 12
 
-Titres à intérêt fixe
+Titres à intérêt fixe5
 Disponibilités
 Avoirs
 Stocks
@@ -5836,15 +6342,22 @@ construction
 Inscription au bilan lors de l'introduction MCH2
 Valeur officielle × facteur de 1,4
 1re priorité: surface × prix au m2 1
-2e priorité: valeur officielle × facteur de 1,4
+e
+2 priorité: valeur officielle × facteur de 1,4
 Valeur officielle
-Valeur vénale2
-Surface × prix au m2 3
+Valeur vénale
+
+2
+2 3
+
+Surface × prix au m
 Capitalisation de la rente de droit de superficie
 - au taux effectif prévu par le contrat
 - à un taux de 4,5% en l'absence de disposition contractuelle
 Valeur boursière
-1re priorité: valeur fiscale brute4
+re
+4
+1 priorité: valeur fiscale brute
 2e priorité: valeur de rendement capitalisée à 8%
 Valeur nominale
 Valeur nominale
@@ -5852,7 +6365,8 @@ Valeur nominale, constitution d'un ducroire le cas échéant
 Prix d'acquisition/de production (tenir compte des pertes de valeur)
 Etat de l'investissement
 
-Les valeurs patrimoniales au sens des chiffres 1 à 3 peuvent aussi être évaluées à leur valeur vénale établie selon une méthode d'évaluation éprouvée.
+Les valeurs patrimoniales au sens des chiffres 1 à 3, 5 et 6 peuvent aussi être
+évaluées à leur valeur vénale établie selon une méthode d'évaluation éprouvée.
 Il convient d'examiner dans tous les cas si la valeur à inscrire au bilan a subi
 une dépréciation au sens de l'article 81, alinéa 4.
 
@@ -5863,21 +6377,24 @@ une dépréciation au sens de l'article 81, alinéa 4.
 
 4
 
+5
+
 Prix au m² lors de transactions portant sur des terrains situés au même endroit ou dans un endroit comparable
 Valeur vénale établie selon une méthode d'évaluation éprouvée
 Prix au m² lors de transactions portant sur des terrains situés au même endroit ou dans un endroit comparable
 Constitution: valeur d'acquisition de la première à la troisième année, valeur fiscale brute dès la
 quatrième année
+Pour autant qu’ils ne relèvent pas du chiffre 7.
 
 1
 
 170.111-A2
 
-Annexe 2 ad article 83, alinéa 2
-(état au 01.01.2013)
+Annexe 2 à l'article 83, alinéa 2
+(état au 01.05.2016)
 
 Tableau des catégories d’immobilisations et des durées
-d’utilisation (taux d’ammortissement)
+d’utilisation (taux d’amortissement)
 Compte MCH2
 
 Catégorie
@@ -5889,10 +6406,6 @@ Type (PA)
 Spécification
 détaillée (PA)
 
-Durée
-d’utilisation
-en années
-
 1400 Terrains PA
 (non bâtis)
 
@@ -5903,48 +6416,60 @@ Terrains (non bâtis)
 
 Pas de spécification
 
-Aucune
-
-Amortissement
-Taux,
-linéaire
-Aucun
-
-1401 Routes
-
-Ouvrages
-de génie civil
-Ouvrages
-de génie civil
-Ouvrages
-de génie civil
+1401 Routes/voies de Ouvrages
+communication de génie civil
 
 Routes
 
-Pas de spécification
+1402 Aménagement
+des eaux
 
-40
-
-2,5
+Ouvrages
+de génie civil
 
 Aménagement
 des eaux
-Ouvrages de génie
-civil (alimentation
-en eau)
 
-Pas de spécification
-
-50
-
-2
-
-1402 Aménagement
-des eaux
 1403 Ouvrages de
 génie civil
 (alimentation
 en eau)
+
+Ouvrages
+de génie civil
+
+Ouvrages de génie
+civil (alimentation
+en eau)
+
+Routes
+Chemins naturels
+Installations routières
+Ouvrages en pierre ou en
+béton
+50
+Ouvrages en bois ou
+stabilisation végétale
+20
+Captages
+50
+Stations de traitement
+de l’eau
+33 1/3
+Stations de pompage,
+chambres réductrices/
+de mesure
+50
+Conduites et hydrantes
+80
+Réservoirs
+66 2/3
+Installations de mesure,
+de commande et de
+régulation
+20
+Sommes des rachats à
+d’autres services des eaux 33 1/3
 
 1403 Ouvrages
 de génie civil
@@ -5960,47 +6485,42 @@ génie civil
 Ouvrages
 de génie civil
 
-Remarques
-
+Durée
+AmorRemard’utilisa- tisseques
+tion
+ment
+en années linéaire
+Taux en %
+Aucune
+Aucun
 Pas
 d’amortissement
-
-Captages
-50
-Stations de traitement
-33 1/3
-de l’eau
-Stations de pompage,
-50
-chambres réductrices/
-de mesure
-Conduites et hydrantes
-80
-Réservoirs
-66
-Installations de mesure,
+40
+2,5
+10
+10
 20
-de commande et de régulation
-Sommes des rachats à
-33 1/3
-d’autres services des eaux
-
+5
 2
+5
+2
+
+*
+
 3
 
 *
-*
 
 2
-
-*
-
 1,25
 1,5
-5
 
 *
 *
+*
+
+5
+
 *
 
 3
@@ -6050,10 +6570,15 @@ Stations d’épuration
 *
 *
 
-Pas de spécification
-
+Ouvrages spéciaux
+25
+Ouvrages d’aménagement 15
+des eaux
+Autres
 40
 
+4
+6,66
 2,5
 
 2
@@ -6079,27 +6604,23 @@ terrains bâtis
 Terrains bâtis
 
 Bâtiment scolaire
-25
 Bâtiment de l’école
-25
 enfantine
 Bâtiment polyvalent
-25
+Salle de gymnastique
 Piscine/patinoire
-25
 Piscine couverte
-25
 Toilettes publiques
-25
 Maison paroissiale
-25
 Maison communale
-33 1/3
-Installation de la protection 33 1/3
+Installation de la protection
 civile
+33 1/3
 Centre d’entretien
 40
 Local des pompiers
+40
+Garage souterrain
 40
 Abattoirs
 40
@@ -6110,97 +6631,91 @@ Déchetterie
 Eglise, cure
 40
 Bâtiments culturels,
-33 1/3
 monuments
+33 1/3
 Salles de concert, théâtres 25
 Funérarium, crématoire
-Autres
 40
+Autres
 25
 Pas de spécification
 40
+Meubles, machines,
+véhicules
+10
+Véhicules spéciaux et
+camion tonne-pompe
+20
+Pas de spécification
+Aucune
 
-1405 Forêts,
-alpages
+3
+2,5
+2,5
+2,5
+2,5
+2,5
+2,5
+2,5
+
+1405 Forêts
 1406 Biens
 mobiliers PA
 
 Forêts, alpages
-
 Forêts
-
-Meubles, machines,
+Meubles, machines, Meubles, machines,
 véhicules
-Informatique
+véhicules
+
+Durée
+AmorRemard’utilisa- tisseques
+tion
+ment
+en années linéaire
+Taux en %
+25
+4
+4
+25
+25
+4
+33 1/3
+3
+25
+4
+25
+4
+25
+4
+25
+4
+33 1/3
+3
+
+3
+4
+2,5
+4
+2,5
+10
+5
+Aucun
+
 1407 Immobilisations Immobilisations en
 en cours de
-cours de construcconstruction PA
-tion PA (nouveaux bâtiments)
+cours de construcconstruction PA tion PA
 
-Meubles, machines, Pas de spécification
-véhicules
-Logiciels, matériel
-Pas de spécification
 Immobilisations en
-Aucune
 cours de construction
-PA (nouveaux bâtiments)
+PA
 
 1409 Autres immobilisations
 corporelles
 
 Autres immobilisations corporelles
 
-Immobilisations
-incorporelles
-Autres immobilisations incorporelles
-
 Autres immobilisations corporelles
-
-1429 Immobilisations Immobilisations
-incorporelles
-incorporelles
-
-Durée
-d’utilisation
-en années
-
-Amortissement
-Taux,
-linéaire
-4
-4
-
-Remarques
-
-4
-4
-4
-4
-4
-3
-3
-2,5
-2,5
-2,5
-2,5
-2,5
-2,5
-3
-4
-2,5
-4
-2,5
-
-10
-
-10
-
-5
-Aucune
-
-20
-Aucun
 
 Divers
 
@@ -6208,46 +6723,143 @@ Divers
 
 10
 
-Aménagement local et
-régional, autres plans
+1420 Informatique
+1427 Immobilisations
+incorporelles en
+cours
+
+Informatique
+Immobilisations
+incorporelles en
+cours
+
+Logiciels, matériel
+Immobilisations
+incorporelles en
+cours
+
+Pas de spécification
 Pas de spécification
 
-10
-
-10
-
 5
+Aucune
 
 20
+Aucun
 
 Le début
 de la
 durée
 d’utilisation est
 déterminant pour
-les amortissements.
+l’amortissement.
 Sert à
 l’évaluation des
 postes
 non
-attribuables aux
+attribuables
+aux
 comptes
 du bilan
 1401 à
-1407
+1407.
+Le début
+de la
+durée
+d’utilisation est
+déterminant pour
+l’amortissement.
 
 3
+Compte MCH2
 
 170.111-A2
+Catégorie
+d’immobilisations
+du PA
+
+1429 Autres immobili- Autres immobilisasations incorpo- tions incorporelles
+relles
+
+Type (PA)
+
+Spécification
+détaillée (PA)
+
+Autres immobilisations incorporelles
+
+Aménagement local et
+régional, autres plans et
+études
+Autres immobilisations
+incorporelles
+
+Durée
+AmorRemard’utilisa- tisseques
+tion
+ment
+en années linéaire
+Taux en %
+10
+10
+PGEE et
+PGA
+compris
+5
+20
 
 Remarques:
-– Pour les subventions d’investissement, il convient de tenir compte de la durée d’utilisation de chacune des catégories d’immobilisations concernées.
+– Pour les subventions d’investissement, il convient de tenir compte de la
+durée d’utilisation de chacune des catégories d’immobilisations concernées.
 – En cas de disparition d’un élément du PA = amortissement immédiat.
 – En l’absence de dispositions fédérales ou cantonales supérieures, les règles
-spécifiques à la branche s’appliquent aux tâches des entreprises communales (approvisionnement en gaz, centrale électrique, entreprise de chauffage
-à distance, etc.) ainsi qu’aux homes pour personnes âgées et aux établissements médico-sociaux.
+spécifiques à la branche s’appliquent aux tâches des entreprises communales (approvisionnement en gaz, centrale électrique, entreprise de chauffage à distance, etc.) ainsi qu’aux homes pour personnes âgées et aux établissements médico-sociaux.
 Remarque concernant les astérisques (*)
-– Dans les domaines de l’alimentation en eau et de l’assainissement, il
-convient de se référer aux tableaux actualisés de la TTE sur les coûts de
-maintien de la valeur et les attributions au financement spécial «maintien de
-la valeur».
+– Dans les domaines de l’alimentation en eau et du traitement des eaux
+usées, il convient de se référer aux tableaux actualisés de la TTE sur les
+coûts de maintien de la valeur et les attributions au financement spécial
+«maintien de la valeur».
+
+1
+
+170.111-A3
+
+Annexe 3 à l'article 85, alinéas 3 et 4
+(état au 01.05.2016)
+
+Dissolution de la réserve constituée par les amortissements
+supplémentaires
+a) Conditions entraînant une dissolution
+La réserve constituée par les amortissements supplémentaires doit être dissoute lorsque
+- l’exercice se solde par un excédent de charges et que
+- le quotient de l’excédent du bilan (QEB) est,
+a. dans les communes municipales et les communes mixtes: < 30%,
+b. dans les paroisses générales et les paroisses: < 75%.
+
+b) Quotient de l’excédent du bilan
+Le QEB (excédent du bilan en pourcent des rentrées fiscales et du montant de
+la péréquation financière) est calculé comme suit:
+Excédent du bilan x 100
+1
+2
+3,4
+Impôts directs des PP et des PM + montant de la péréquation financière
+(montant reçu – montant versé au titre de la péréquation financière)
+
+c) Montant maximal de la dissolution
+La réserve constituée par les amortissements supplémentaires est dissoute à
+raison du montant de l’excédent de charges au plus, et seulement dans la mesure permettant d’atteindre le QEB selon la lettre a.
+
+1
+
+PP = personnes physiques (groupe de matières 400 du compte de résultats)
+PM = personnes morales (groupe de matières 401 du compte de résultats)
+3
+Montant de la péréquation financière (réduction des disparités, dotation minimale, indemnisation
+forfaitaire des charges de centre urbain, prestations complémentaires versées en raison des
+charges socio-démographiques et géo-topographiques) en vertu de la loi du 27 novembre 2000
+sur la péréquation financière et la compensation des charges (LPFC; RSB 631.1)
+4
+Montant de la péréquation financière en vertu du décret du 9 février 1982 sur la compensation
+financière entre les paroisses réformées évangéliques du canton de Berne (RSB 415.2)
+2
