@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179623/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/179624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 20 février 2009
 (Entrée en vigueur : 1 er janvier 2010)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 184, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, (5)
+vu l’article 184, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, (6)
 décrète ce qui suit :
 
 Chapitre I Agents de la police municipale
@@ -88,7 +88,7 @@ a) les prescriptions cantonales de police que les agents de la police municipale
 5° la police rurale,
 6° les mesures à prendre pour combattre les épizooties,
 7° la surveillance des chiens,
-8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement; (6)
+8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement; (7)
 b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
 Art. 10A(3) Tâches de police judiciaire
 1 En application de l’article 10A de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, les agents de la police municipale exercent les
@@ -112,8 +112,8 @@ b) qui sont inconscientes, en état de détresse ou décédées, si la fouille e
 c) lorsque des raisons de sécurité le justifient.
 4 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible.
 5 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe.
-6 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957.
-7 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie.
+6 Ils peuvent prononcer une mesure d’éloignement au sens de l’article 53 de la loi sur la police, du 9 septembre 2014. (5)
+7 L’article 60 de la loi sur la police, du 9 septembre 2014, s’applique par analogie. (5)
 Art. 11A(3) Contrôle des véhicules et des contenants
 Dans l'exercice de leurs fonctions au sens de l'article 1, les agents de la police municipale peuvent fouiller les véhicules et les contenants :
 a) aux fins d’identification de personnes retenues dans le cadre de l’article 11, alinéa 2, lettre a;
@@ -182,10 +182,12 @@ auxiliaires des communes
 01.09.2013
 
 23.01.2014
+09.09.2014
 23.01.2015
 19.03.2015
 
 23.01.2014
+01.05.2016
 21.03.2015
 01.01.2016
 
@@ -195,5 +197,6 @@ Modifications :
 3. n. : 10A, ( d. : 11/4-5 >> 11/5-6) 11/4, 11A;
 n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 4. n.t. : rectification selon 216A/3a, B 1 01 (11)
-5. n.t. : cons.
-6. n.t. : 10/a 8°; a. : 10/a 9°
+5. n.t. : 11/6, 11/7
+6. n.t. : cons.
+7. n.t. : 10/a 8°; a. : 10/a 9°
