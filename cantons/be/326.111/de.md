@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "326.111"
 title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119446/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/119449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 326.111
 
 Kantonale Opferhilfeverordnung (KOHV)
-vom 28.04.2010 (Stand 01.01.2011)
+vom 28.04.2010 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 3 und Artikel 8 Absatz 3 des Einführungsgesetzes
@@ -128,11 +128,7 @@ Expertenmeinung erteilt werden.
 Art. 7
 Materielle Hilfe
 1
-Die Bemessung des Überbrückungsgeldes richtet sich nach dem Kapitel B.2
-der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der
-Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) in der gemäss
-Artikel 8 der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe
-(Sozialhilfeverordnung, SHV1)) geltenden Fassung.2)
+Die Bemessung des Überbrückungsgeldes richtet sich nach Artikel 8 der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)1). *
 
 4 Übergangs- und Schlussbestimmungen
 Art. 8
@@ -158,14 +154,12 @@ Für hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttretendieser Änder
 Bern, 28. April 2010
 
 1)
-2)
+
+BSG 860.111
 
 Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-
-BSG 860.111
-Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.
 
 326.111
 
@@ -177,30 +171,35 @@ Beschluss
 20.10.2010
 20.10.2010
 20.10.2010
+27.04.2016
 
 Inkrafttreten
 28.04.2010
 01.01.2011
 01.01.2011
 01.01.2011
+01.05.2016
 
 Element
 Erlass
 Art. 4 Abs. 3
 Titel T1
 Art. T1-1
+Art. 7 Abs. 1
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 10-39
 10-81
 10-81
 10-81
+16-036
 
 5
 
@@ -210,23 +209,27 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 4 Abs. 3
+Art. 7 Abs. 1
 Titel T1
 Art. T1-1
 
 Beschluss
 28.04.2010
 20.10.2010
+27.04.2016
 20.10.2010
 20.10.2010
 
 Inkrafttreten
 28.04.2010
 01.01.2011
+01.05.2016
 01.01.2011
 01.01.2011
 
 Änderung
 Erstfassung
+geändert
 geändert
 eingefügt
 eingefügt
@@ -234,5 +237,6 @@ eingefügt
 BAG-Fundstelle
 10-39
 10-81
+16-036
 10-81
 10-81

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "326.111"
 title: "Kantonale Opferhilfeverordnung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119446/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/119449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l’aide aux victimes d’infractions (OCAVI)
-du 28.04.2010 (état au 01.01.2011)
+du 28.04.2010 (état au 01.05.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 7, alinéa 3 et l’article 8, alinéa 3 de la loi du 2 septembre 2009
@@ -146,10 +146,8 @@ peuvent être octroyées, après recours à une expertise.
 Art. 7
 Aide matérielle
 1
-L’étendue du dépannage financier est déterminée par les concepts et normes
-de calcul de l’aide sociale de la Conférence suisse des institutions d’action
-sociale (Normes CSIAS)1), dans la teneur indiquée par l’article 8 de
-l’ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)2).
+L’étendue du dépannage financier est régie par l’article 8 de l’ordonnance du
+24 octobre 2001 sur l’aide sociale (OASoc)1). *
 
 4 Dispositions transitoires et finales
 Art. 8
@@ -173,25 +171,19 @@ Art. T1-1 *
 L'ancien droit s'applique aux demandes pendantes de contributions aux frais
 déposées avant l'entrée en vigueur de la présente modification.
 
-1)
-
-2)
-
-Elles peuvent être commandées auprès de la Conférence suisse des institutions d’action
-sociale (CSIAS), Monbijoustrasse 22, case postale, 3000 Berne 14.
-RSB 860.111
-
-326.111
 Berne, le 28 avril 2010
 
-4
+1)
+
+RSB 860.111
+
 Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Nuspliger
 
-5
-
 326.111
+
+4
 
 Tableau des modifications par date de décision
 Décision
@@ -199,6 +191,7 @@ Décision
 20.10.2010
 20.10.2010
 20.10.2010
+27.04.2016
 
 Entrée en
 vigueur
@@ -206,6 +199,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+01.05.2016
 
 Elément
 
@@ -217,20 +211,23 @@ Texte législatif
 Art. 4 al. 3
 Titre T1
 Art. T1-1
+Art. 7 al. 1
 
 première version
 modifié
 introduit
 introduit
+modifié
 
 10-39
 10-81
 10-81
 10-81
+16-036
+
+5
 
 326.111
-
-6
 
 Tableau des modifications par disposition
 Elément
@@ -239,11 +236,13 @@ Décision
 
 Texte législatif
 Art. 4 al. 3
+Art. 7 al. 1
 Titre T1
 Art. T1-1
 
 28.04.2010
 20.10.2010
+27.04.2016
 20.10.2010
 20.10.2010
 
@@ -251,6 +250,7 @@ Entrée en
 vigueur
 28.04.2010
 01.01.2011
+01.05.2016
 01.01.2011
 01.01.2011
 
@@ -260,10 +260,12 @@ Référence ROB
 
 première version
 modifié
+modifié
 introduit
 introduit
 
 10-39
 10-81
+16-036
 10-81
 10-81
