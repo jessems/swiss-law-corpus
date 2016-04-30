@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/1757/show_as_json"
+version: "2016-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.08.2013)
+Vom 19.01.1993 (Stand 01.05.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -166,11 +166,11 @@ beschliesst:
 
 <sup>1</sup> Kommt eine Gemeinde ihrer Pflicht zum Erlass oder zur Änderung von Nutzungsplänen trotz Aufforderung nicht innert angemessener Frist nach, so legt der Regierungsrat die notwendigen Pläne öffentlich auf. Der Grosse Rat beschliesst über diese an Stelle der Gemeinde. Im Übrigen gelten sinngemäss die Vorschriften über das Verfahren bei der kommunalen Raumentwicklung.
 
-### 2.3.2. Allgemeine Nutzungsplanung (Zonenplanung)
+### 2.3.2. Allgemeine Nutzungsplanung \*
 
 ###### § 15 Ausscheidung von Nutzungszonen
 
-<sup>1</sup> Die Gemeinden erlassen allgemeine Nutzungspläne (Zonenpläne), die das Gemeindegebiet in verschiedene Nutzungszonen einteilen und Art und Mass der Nutzung regeln.
+<sup>1</sup> Die Gemeinden erlassen allgemeine Nutzungspläne, die das Gemeindegebiet in verschiedene Nutzungszonen einteilen und Art und Mass der Nutzung regeln. \*
 
 <sup>2</sup> Sie können insbesondere ausscheiden:
 
@@ -190,7 +190,7 @@ beschliesst:
 
 <sup>2</sup> Die bedingten Einzonungen und Umzonungen fallen entschädigungslos dahin, wenn die Bauten und Anlagen nicht innert der festgelegten Frist fertiggestellt werden. Der Gemeinderat kann die Sicherstellung der Kosten für die Wiederherstellung des ursprünglichen Zustands verlangen.
 
-<sup>3</sup> Der Gemeinderat erlässt einen Feststellungsentscheid über das Dahinfallen der Zonenplanänderung und publiziert diesen.
+<sup>3</sup> Der Gemeinderat erlässt einen Feststellungsentscheid über das Dahinfallen der Nutzungsplanänderung und publiziert diesen. \*
 
 ### 2.3.3. Sondernutzungsplanung (Erschliessungs- und Gestaltungsplanung)
 
@@ -324,7 +324,7 @@ beschliesst:
 
 <sup>1<sup>ter</sup></sup> Sie können mit den Grundeigentümern vereinbaren, einmalige Beiträge für verursacherbedingte Infrastrukturanlagen und Sonderleistungen des öffentlichen Verkehrs zu zahlen, soweit diese für die genügende Erschliessung erforderlich sind. \*
 
-<sup>2</sup> Die Gemeinden und Gemeindeverbände können von den Grundeigentümern Beiträge an die Kosten der Erstellung, Änderung und Erneuerung von Anlagen der Versorgung mit Wasser und elektrischer Energie sowie der Abwasserbeseitigung erheben. Soweit die Kosten dadurch nicht gedeckt werden, sowie für den Betrieb, sind sie verpflichtet, Gebühren zu erheben. Für Sanierungsmassnahmen, welche die Energieeffizienz oder die Nutzung erneuerbarer Energien verbessern, dürfen keine investitionsabhängigen Gebühren erhoben werden. \*
+<sup>2</sup> Die Gemeinden und Gemeindeverbände können von den Grundeigentümern Beiträge an die Kosten der Erstellung, Änderung und Erneuerung von Anlagen der Versorgung mit Wasser und Energie sowie der Abwasserbeseitigung erheben. Soweit die Kosten dadurch nicht gedeckt werden, sowie für den Betrieb, sind sie verpflichtet, Gebühren zu erheben. Für Sanierungsmassnahmen, welche die Energieeffizienz oder die Nutzung erneuerbarer Energien verbessern, dürfen keine investitionsabhängigen Gebühren erhoben werden. \*
 
 <sup>2<sup>bis</sup></sup> Die Beiträge und Gebühren werden von den Grundeigentümern nach Massgabe der wirtschaftlichen Sondervorteile erhoben. \*
 
@@ -458,15 +458,20 @@ beschliesst:
 
 ###### § 48 Waldabstand
 
-<sup>1</sup> Gegenüber Wäldern gelten folgende Abstände: \*
+<sup>1</sup> Der Waldabstand beträgt, ab Waldgrenze gemessen, mindestens \*
 
-- a) für Gebäude, gebäudeähnliche Bauten, Tankstellen, oberirdische Tanks und dergleichen mindestens 18 m;
-- b) \* für Kleinbauten, Kies- und andere Gruben, Steinbrüche, unterirdische Bauten, Anlagen und Bauteile, sowie Bauten, Anlagen und Bauteile, die höchstens 80 cm über das massgebende Terrain hinausragen, mindestens 8 m;
-- c) \* für Strassen 4 m; liegen zwischen Fahrbahn und Wald Geh- oder Radwege, beträgt der Abstand 3 m. In Sondernutzungsplänen und kantonalen Strassenbauprojekten können diese Abstände herabgesetzt werden. Für Flurwege sind Abstandsunterschreitungen direkt gestützt auf die waldgesetzlichen Bestimmungen zulässig.
+- a) \* 4 m für
+  -  Kleinstbauten, Einfriedungen, Anlagen der Garten- und Aussenraumgestaltung und dergleichen, wenn sie mehr als nur ein minimales Fundament benötigen,
+  -  Terrainveränderungen und Stützmauern bis 80 cm Höhe,
+  -  versiegelte Plätze und Strassen,
+- b) \* 8 m für
+  -  Klein- und Anbauten, unterirdische und Unterniveaubauten, Schwimmbäder und Materialabbaustellen,
+  -  Terrainveränderungen und Stützmauern über 80 cm bis 1,80 m Höhe,
+- c) \* 18 m für grössere Bauten und Anlagen.
 
-<sup>2</sup> Die Nutzungspläne können grössere, gegenüber einzelnen Waldparzellen innerhalb der Bauzonen auch kleinere Waldabstände vorsehen. \*
+<sup>2</sup> Das zuständige Departement kann für Strassen, Stützmauern und Terrainveränderungen im Einzelfall die Zustimmung zur Bewilligung einer Abstandsunterschreitung direkt gestützt auf die waldgesetzlichen Bestimmungen erteilen. \*
 
-<sup>3</sup> Die Waldabstände werden ab Waldgrenze gemessen und sind mit allen Bauteilen, ausgenommen denjenigen, welche die Baulinien überschreiten dürfen, einzuhalten. \*
+<sup>3</sup> Die Nutzungspläne können grössere, gegenüber einzelnen Waldparzellen innerhalb der Bauzonen auch kleinere Abstände vorsehen. \*
 
 <sup>4</sup> Im Bereich von Bauten und Anlagen, die bereits den gesetzlichen Waldabstand unterschreiten, kann der Gemeinderat mit Zustimmung des zuständigen Departements ausnahmsweise die Unterschreitung des Waldabstands bewilligen. Bei der Interessenabwägung sind namentlich die Siedlungs- und Freiraumqualität zu berücksichtigen. \*
 
@@ -615,11 +620,11 @@ beschliesst:
 
 ###### § 63 Zustimmung und Bewilligung anderer Behörden
 
-<sup>1</sup> Der Gemeinderat hat Gesuche vor seinem Entscheid dem zuständigen kantonalen Departement vorzulegen und darf sie nur mit dessen Zustimmung bewilligen, sofern sie zum Gegenstand haben:
+<sup>1</sup> Der Gemeinderat hat Gesuche vor seinem Entscheid dem zuständigen kantonalen Departement vorzulegen und darf sie nur mit dessen Zustimmung bewilligen, wenn sie zum Gegenstand haben: \*
 
 - a) Abbau von Materialien wie Kies, Sand, Steinen, Erden und dergleichen;
 - b) Bauten und Anlagen, welche die Verkehrsverhältnisse auf Kantons- oder Nationalstrassen wesentlich beeinflussen können oder die im Bereich projektierter Kantonsstrassen liegen;
-- c) Bauten und Anlagen, welche die Baulinien oder den gesetzlichen Abstand von Gewässern, Wäldern, Kantonsstrassen oder Nationalstrassen nicht einhalten;
+- c) \* Bauten und Anlagen, welche die Baulinien oder den gesetzlichen Abstand von Wäldern, Kantonsstrassen oder Nationalstrassen nicht einhalten oder den Gewässerraum beanspruchen;
 - d) Bauten und Anlagen an bestehenden oder projektierten Linien von Nebenbahnen;
 - e) Bauten und Anlagen ausserhalb von Bauzonen;
 - f) \* Bauten und Anlagen, die aus Gründen des Natur-, Landschafts- oder Ortsbildschutzes durch Dekret des Grossen Rates einer kantonalen Prüfung unterstellt werden;
@@ -1003,7 +1008,7 @@ beschliesst:
 
 <sup>1</sup> Bei Bau, Unterhalt und Benutzung öffentlicher Strassen ist auf die Interessen der Anstösser Rücksicht zu nehmen.
 
-<sup>2</sup> Die Anstösser dürfen die öffentlichen Strassen und den Verkehr auf ihnen weder durch Bauten, Anlagen, Einfriedigungen, Bäume, Sträucher und sonstige Objekte noch durch Zuleiten von Wasser oder andere Vorkehren beeinträchtigen. Der Regierungsrat kann in einer Verordnung die unzulässigen Tätigkeiten, Einrichtungen und Zustände näher umschreiben.
+<sup>2</sup> Die Anstösser dürfen die öffentlichen Strassen und den Verkehr auf ihnen weder durch Bauten, Anlagen, Einfriedungen, Bäume, Sträucher und sonstige Objekte noch durch Zuleiten von Wasser oder andere Vorkehren beeinträchtigen. Der Regierungsrat kann in einer Verordnung die unzulässigen Tätigkeiten, Einrichtungen und Zustände näher umschreiben. \*
 
 <sup>3</sup> Der Kanton leistet Beiträge an Investitionen von Anstössern für Wohn- und Gewerbebauten an stark belasteten Verkehrsachsen, wenn die Investitionen zu Einsparungen bei der gesetzlich vorgeschriebenen Lärmsanierung führen. Der Grosse Rat bestimmt durch Dekret Voraussetzungen und Höhe der Beitragsleistungen. \*
 
@@ -1018,7 +1023,7 @@ beschliesst:
 
 <sup>2</sup> Wo keine Strassenentwässerung besteht, müssen die anstossenden Grundstücke das Wasser von den öffentlichen Strassen abnehmen.
 
-<sup>3</sup> Zur Gewährleistung der Verkehrssicherheit kann das zuständige Departement bei Kantonsstrassen, der Gemeinderat bei Gemeindestrassen, im Bereich von Einmündungen und Kreuzungen anordnen, dass die anstossenden Grundstücke von sichtbehindernden Bauten, Anlagen, Pflanzen, Einfriedigungen und weiteren Vorrichtungen freizuhalten sind.
+<sup>3</sup> Zur Gewährleistung der Verkehrssicherheit kann das zuständige Departement bei Kantonsstrassen, der Gemeinderat bei Gemeindestrassen, im Bereich von Einmündungen und Kreuzungen anordnen, dass die anstossenden Grundstücke von sichtbehindernden Bauten, Anlagen, Pflanzen, Einfriedungen und weiteren Vorrichtungen freizuhalten sind. \*
 
 <sup>4</sup> Die Pflicht zum Ersatz des durch diese Eingriffe verursachten Schadens richtet sich nach den Vorschriften über die Enteignung.
 
@@ -1028,20 +1033,20 @@ beschliesst:
 
 - a) für Bauten und Anlagen gegenüber Kantonsstrassen 6 m, gegenüber Gemeindestrassen 4 m; die Gemeinden können für Stützmauern, Böschungen und Parkfelder gegenüber Gemeindestrassen andere Abstände festlegen,
 - b) \* …
-- c) für Einfriedigungen bis zu 80 cm Höhe gegenüber Kantonsstrassen 1 m; gegenüber Gemeindestrassen 60 cm, wenn die Gemeinden nichts anderes festlegen,
-- d) für Einfriedigungen von mehr als 80 cm bis zu 1.80 m Höhe und für einzelne Bäume gegenüber Kantonsstrassen 2 m; gegenüber Gemeindestrassen 60 cm, wenn die Gemeinden nichts anderes festlegen.
+- c) \* für Einfriedungen bis zu 80 cm Höhe gegenüber Kantonsstrassen 1 m; gegenüber Gemeindestrassen 60 cm, wenn die Gemeinden nichts anderes festlegen,
+- d) \* für Einfriedungen von mehr als 80 cm bis zu 1.80 m Höhe und für einzelne Bäume gegenüber Kantonsstrassen 2 m; gegenüber Gemeindestrassen 60 cm, wenn die Gemeinden nichts anderes festlegen.
 
 <sup>1<sup>bis</sup></sup> Die Abstände gegenüber Gemeindestrassen gelten ebenfalls gegenüber Privatstrassen im Gemeingebrauch. \*
 
 <sup>2</sup> Durch Sondernutzungspläne, kantonale Nutzungspläne sowie Sichtzonen können die Abstände erhöht oder, namentlich zum Schutz von Ortsbildern, herabgesetzt oder aufgehoben werden. \*
 
-<sup>3</sup> Die Strasseneigentümer haben auf Verlangen der Grundeigentümer den Unterhalt von Landstreifen zwischen Einfriedigungen und Strassengrenzen zu übernehmen.
+<sup>3</sup> Die Strasseneigentümer haben auf Verlangen der Grundeigentümer den Unterhalt von Landstreifen zwischen Einfriedungen und Strassengrenzen zu übernehmen. \*
 
-<sup>4</sup> Die für einzelne Bäume gegenüber Kantonsstrassen vorgeschriebenen Abstände ermässigen sich um 1 m und der Abstand für Einfriedigungen wird aufgehoben, wo neben der Fahrbahn Geh- und Radwege liegen. \*
+<sup>4</sup> Die für einzelne Bäume gegenüber Kantonsstrassen vorgeschriebenen Abstände ermässigen sich um 1 m und der Abstand für Einfriedungen wird aufgehoben, wo neben der Fahrbahn Geh- und Radwege liegen. \*
 
 ###### § 112 Bestehende Bauten und Anlagen
 
-<sup>1</sup> Wenn es die Verkehrssicherheit erfordert, kann der Strasseneigentümer, bei dem Gemeingebrauch zugänglichen Privatstrassen auch der Gemeinderat, verlangen, dass bereits bestehende Bauten, Anlagen, Einfriedigungen, Bäume und andere Pflanzen, die den Baulinien und Sichtzonen oder den Vorschriften über Abstände und dem Verbot der Beeinträchtigung widersprechen, innert angemessener Frist beseitigt oder angepasst werden.
+<sup>1</sup> Wenn es die Verkehrssicherheit erfordert, kann der Strasseneigentümer, bei dem Gemeingebrauch zugänglichen Privatstrassen auch der Gemeinderat, verlangen, dass bereits bestehende Bauten, Anlagen, Einfriedungen, Bäume und andere Pflanzen, die den Baulinien und Sichtzonen oder den Vorschriften über Abstände und dem Verbot der Beeinträchtigung widersprechen, innert angemessener Frist beseitigt oder angepasst werden. \*
 
 <sup>2</sup> Im Übrigen gelten die Bestimmungen über die Besitzstandsgarantie.
 
@@ -1157,7 +1162,7 @@ beschliesst:
 
 <sup>1</sup> Bei Bau, Unterhalt und Benutzung öffentlicher Gewässer ist auf die Interessen der Anstösser Rücksicht zu nehmen.
 
-<sup>2</sup> Die Anstösser dürfen die öffentlichen Gewässer und ihre Benutzung, den Wasserabfluss, die Uferwege und Gehölze weder durch Bauten, Anlagen, Einfriedigungen, Bäume, Sträucher und sonstige Objekte noch durch andere Vorkehren beeinträchtigen. Der Regierungsrat kann in einer Verordnung die unzulässigen Tätigkeiten, Einrichtungen und Zustände näher umschreiben.
+<sup>2</sup> Die Anstösser dürfen die öffentlichen Gewässer und ihre Benutzung, den Wasserabfluss, die Uferwege und Gehölze weder durch Bauten, Anlagen, Einfriedungen, Bäume, Sträucher und sonstige Objekte noch durch andere Vorkehren beeinträchtigen. Der Regierungsrat kann in einer Verordnung die unzulässigen Tätigkeiten, Einrichtungen und Zustände näher umschreiben. \*
 
 ###### § 126 Duldungspflichten der Anstösser
 
@@ -1172,23 +1177,36 @@ beschliesst:
 
 <sup>2</sup> Die Pflicht zum Ersatz des durch diese Eingriffe verursachten Schadens richtet sich nach den Vorschriften über die Enteignung.
 
-###### § 127 Abstände
+###### § 127 Gewässerraum[^14] \*
 
-<sup>1</sup> Der Gewässerabstand für Bauten und Anlagen beträgt gegenüber \*
+<sup>1</sup> Als Gewässerraum wird das Gewässer mit seinen Uferstreifen bezeichnet. Die Breite des Uferstreifens beträgt: \*
 
-- a) Flüssen 12 m,
-- b) unvermarkten Bächen 6 m,
-- c) vermarkten Bächen 4 m.
+- a) \* 15 m bei Rhein, Aare, Reuss und Limmat,
+- b) \* 6 m bei Fliessgewässern innerhalb Bauzonen mit einer Gerinnesohle von weniger als 2 m Breite; bei Fliessgewässern ausserhalb Bauzonen mit einer Gerinnesohle von weniger als 2 m Breite beträgt der Gewässerraum 11 m und der Mindestabstand für Bauten und Anlagen zum Rand der Gerinnesohle 6 m,
+- c) \* 6 m bei eingedolten Gewässern,
+- d) \* 15 m bei stehenden Gewässern mit einer Wasserfläche ab 0,5 ha; für kleinere Wasserflächen wird kein Gewässerraum festgelegt.
 
-<sup>2</sup> Die Abstände werden von der Grenze der Gewässer gemessen. Wenn diese nicht vermarkt sind, gelten die Uferlinien bei mittlerem Sommerwasserstand als Grenze.
+<sup>1<sup>bis</sup></sup> Für Fliessgewässer wird kein Gewässerraum festgelegt, wenn sie \*
 
-<sup>3</sup> Innerhalb von Bauzonen dürfen unversiegelte Wege und andere Anlagen der Garten- und Aussenraumgestaltung bis an die Grenze der Gewässerparzelle erstellt werden; die Anstösserpflichten (§§ 125 Abs. 2 und 126 Abs. 1) dürfen dadurch nicht verletzt und die Zutrittsrechte und der Gewässerunterhalt nicht erschwert werden. \*
+- a) künstlich angelegt und ohne besondere ökologische Bedeutung sind,
+- b) ausserhalb Bauzonen liegen und die bestehende Gerinnesohle nicht breiter ist als 50 cm; der Mindestabstand für Bauten und Anlagen zum Rand der Gerinnesohle beträgt 6 m.
 
-<sup>4</sup> Die Nutzungspläne können vorsehen, dass die Abstände vergrössert, verringert oder aufgehoben werden. \*
+<sup>2</sup> Die Breite des Uferstreifens wird bei Fliessgewässern und bei stehenden Gewässern ab Rand der Gerinnesohle und bei Eindolungen ab Innenkante des Eindolungsbauwerks gemessen. \*
+
+<sup>3</sup> Im Übrigen legt der Regierungsrat in einer behördenverbindlichen Gewässerraumkarte den Raumbedarf der Fliessgewässer aufgrund ihrer Ökomorphologie nach Massgabe der Gewässerschutzgesetzgebung des Bundes fest. Die Höchstbreite des Uferstreifens beträgt 15 m. \*
+
+<sup>3<sup>bis</sup></sup> Der Regierungsrat kann in der Gewässerraumkarte Gewässerräume abweichend von diesen gesetzlichen Bestimmungen festlegen, wenn das Bundesrecht dies erfordert. \*
+
+<sup>4</sup> Die zuständige Behörde setzt die Vorschriften zum Gewässerraum in ihren Nutzungsplänen und Wasserbauprojekten um. Sie darf den Gewässerraum abweichend von diesen gesetzlichen Bestimmungen und der Gewässerraumkarte festlegen: \*
+
+- a) \* aus Gründen des Hochwasserschutzes,
+- b) \* aus Gründen des Natur- und Landschaftsschutzes,
+- c) \* in dicht überbautem Gebiet, wenn raumplanerische Interessen dies rechtfertigen,
+- d) \* wenn weitere Gründe nach Massgabe der Gewässerschutzgesetzgebung des Bundes dies rechtfertigen.
 
 ###### § 128 Bestehende Bauten und Anlagen
 
-<sup>1</sup> Wenn die öffentlichen Interessen es erfordern, kann der Gewässereigentümer verlangen, dass bereits bestehende Bauten, Anlagen und Einfriedigungen, die den Vorschriften widersprechen, innert angemessener Frist beseitigt oder angepasst werden.
+<sup>1</sup> Wenn die öffentlichen Interessen es erfordern, kann der Gewässereigentümer verlangen, dass bereits bestehende Bauten, Anlagen und Einfriedungen, die den Vorschriften widersprechen, innert angemessener Frist beseitigt oder angepasst werden. \*
 
 <sup>2</sup> Im Übrigen gelten die Bestimmungen über die Besitzstandsgarantie.
 
@@ -1438,7 +1456,7 @@ beschliesst:
 
 <sup>1</sup> Wird durch die Errichtung von Bauten oder Anlagen ohne Bewilligung, unter Verletzung einer solchen oder auf andere Weise ein unrechtmässiger Zustand geschaffen, so können die Einstellung der Arbeiten, die Einreichung eines Baugesuches sowie die Herstellung des rechtmässigen Zustandes, insbesondere die Beseitigung oder Änderung der rechtswidrigen Bauten oder Anlagen angeordnet werden.
 
-<sup>2</sup> Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege[^14].
+<sup>2</sup> Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege[^15].
 
 ###### § 160 Verwaltungsstrafen
 
@@ -1456,7 +1474,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwanges angeordnet werden.
 
-<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^15] Anwendung.
+<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^16] Anwendung.
 
 ###### § 162 Strafverfahren
 
@@ -1480,11 +1498,11 @@ beschliesst:
 - c) \* durch den Enteigner: der Enteignungsbann.
 - d) \* …
 
-<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^16] weitere Anmerkungen im Grundbuch vorsehen. \*
+<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^17] weitere Anmerkungen im Grundbuch vorsehen. \*
 
 ###### § 164 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^17].
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^18].
 
 ###### § 164a \* Ausführungsbestimmungen
 
@@ -1492,34 +1510,34 @@ beschliesst:
 
 ###### § 165 Ausführung von Bundesrecht
 
-<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^18]
+<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^19]
 
 ###### § 166 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^19];
-- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^20];
-- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^21];
-- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^22];
-- e) die Normalbauordnung vom 21. März 1972[^23];
-- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^24];
-- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^25];
-- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^26].
+- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^20];
+- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^21];
+- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^22];
+- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^23];
+- e) die Normalbauordnung vom 21. März 1972[^24];
+- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^25];
+- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^26];
+- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^27].
 
 ###### § 167 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^27] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^28] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^28]
+*Text im betreffenden Erlass eingefügt.*[^29]
 
-<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^29], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^30], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^30]
+*Text im betreffenden Erlass eingefügt.*[^31]
 
-<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^31] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^32] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^32] \*
+*Text im betreffenden Erlass eingefügt.*[^33] \*
 
 ###### § 168 Wirkung auf bestehende Pläne
 
@@ -1549,7 +1567,7 @@ beschliesst:
 
 <sup>1</sup> Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 
-<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^33] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^34] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans (Zonenplans) eine Überprüfung der Zoneneinteilung verlangen.
+<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^34] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^35] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans eine Überprüfung der Zoneneinteilung verlangen. \*
 
 <sup>3</sup> Die bei Inkrafttreten dieses Gesetzes beim Grossen Rat hängigen Verfahren betreffend Genehmigung kommunaler Sondernutzungspläne werden nach bisherigem Recht zu Ende geführt.
 
@@ -1573,9 +1591,9 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 6. Juni 1993, 23. November 1997, 28. November 1999.*
 
-*Inkrafttreten: 1. April 1994*[^35] *(mit Ausnahme der §§ 34 und 35)*[^36]
+*Inkrafttreten: 1. April 1994*[^36] *(mit Ausnahme der §§ 34 und 35)*[^37]
 
-*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^37]
+*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^38]
 
 *§ 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.*
 
@@ -1772,6 +1790,48 @@ Bd. 14 S. 309
 | 13.12.2011 | 01.08.2012 | § 72 Abs. 3 | aufgehoben | 2012/4-03 |
 | 17.01.2012 | 01.09.2012 | § 61 Abs. 1 | geändert | 2012/5-03 |
 | 05.06.2012 | 01.08.2013 | § 7a Abs. 1 | geändert | 2013/1-09 |
+| 20.10.2015 | 01.05.2016 | Titel 2.3.2. | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 15 Abs. 1 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 15a Abs. 3 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 34 Abs. 2 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. a) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. a), 1. | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. a), 2. | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. a), 3. | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. b) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. b), 1. | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. b), 2. | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 1, lit. c) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 2 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 48 Abs. 3 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 63 Abs. 1 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 63 Abs. 1, lit. c) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 109 Abs. 2 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 110 Abs. 3 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 111 Abs. 1, lit. c) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 111 Abs. 1, lit. d) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 111 Abs. 3 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 111 Abs. 4 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 112 Abs. 1 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 125 Abs. 2 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 | Titel geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 1 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 1, lit. a) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 1, lit. b) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 1, lit. c) | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 1, lit. d) | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 1<sup>bis</sup> | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 2 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 3 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 3<sup>bis</sup> | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 4 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 4, lit. a) | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 4, lit. b) | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 4, lit. c) | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 127 Abs. 4, lit. d) | eingefügt | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 128 Abs. 1 | geändert | 2016/2-07 |
+| 20.10.2015 | 01.05.2016 | § 170 Abs. 2 | geändert | 2016/2-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1802,9 +1862,12 @@ Bd. 14 S. 309
 | § 10 Abs. 6 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 12a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 13 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
+| Titel 2.3.2. | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 15 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 15 Abs. 2, lit. g) | 19.09.2006 | 01.01.2008 | eingefügt | 2007 S. 172 |
 | § 15 Abs. 3 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 15a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 15a Abs. 3 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 18 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 19 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 20 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
@@ -1826,6 +1889,7 @@ Bd. 14 S. 309
 | § 34 Abs. 1<sup>bis</sup> | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 34 Abs. 1<sup>ter</sup> | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 34 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 34 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 34 Abs. 2<sup>bis</sup> | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 35 | 31.08.1999 | 01.01.2000 | totalrevidiert | 1999 S. 387 |
 | § 35 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
@@ -1844,10 +1908,21 @@ Bd. 14 S. 309
 | § 47 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 47 Abs. 3 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 48 Abs. 1 | 01.07.1997 | 01.03.1999 | geändert | 1999 S. 14 |
+| § 48 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 48 Abs. 1, lit. a) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 48 Abs. 1, lit. a), 1. | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 48 Abs. 1, lit. a), 2. | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 48 Abs. 1, lit. a), 3. | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
 | § 48 Abs. 1, lit. b) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 48 Abs. 1, lit. b) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 48 Abs. 1, lit. b), 1. | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 48 Abs. 1, lit. b), 2. | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
 | § 48 Abs. 1, lit. c) | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 48 Abs. 1, lit. c) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 48 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 48 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 48 Abs. 3 | 01.07.1997 | 01.03.1999 | geändert | 1999 S. 14 |
+| § 48 Abs. 3 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 48 Abs. 4 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 50 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 50a Abs. 1 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
@@ -1872,6 +1947,8 @@ Bd. 14 S. 309
 | § 58 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 60 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 61 Abs. 1 | 17.01.2012 | 01.09.2012 | geändert | 2012/5-03 |
+| § 63 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 63 Abs. 1, lit. c) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 63 Abs. 1, lit. f) | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 304 |
 | § 65 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
 | § 65 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
@@ -1903,19 +1980,43 @@ Bd. 14 S. 309
 | § 104 Abs. 2, lit. a) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 335 |
 | § 105 Abs. 3, lit. a) | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 335 |
 | § 108 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 109 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 109 Abs. 3 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 110 Abs. 3 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 111 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 111 Abs. 1, lit. b) | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
+| § 111 Abs. 1, lit. c) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 111 Abs. 1, lit. d) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 111 Abs. 1<sup>bis</sup> | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 111 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 111 Abs. 3 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 111 Abs. 4 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 111 Abs. 4 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 112 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 113 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 121 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 121 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 121 Abs. 4 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
+| § 125 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 | 20.10.2015 | 01.05.2016 | Titel geändert | 2016/2-07 |
 | § 127 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 127 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 Abs. 1, lit. a) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 Abs. 1, lit. b) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 Abs. 1, lit. c) | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 Abs. 1, lit. d) | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 127 Abs. 1<sup>bis</sup> | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 127 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 127 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 127 Abs. 3 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 Abs. 3<sup>bis</sup> | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
 | § 127 Abs. 4 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 127 Abs. 4 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
+| § 127 Abs. 4, lit. a) | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 127 Abs. 4, lit. b) | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 127 Abs. 4, lit. c) | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 127 Abs. 4, lit. d) | 20.10.2015 | 01.05.2016 | eingefügt | 2016/2-07 |
+| § 128 Abs. 1 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 132 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 134 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 135 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -1962,6 +2063,7 @@ Bd. 14 S. 309
 | § 169 Abs. 6 | 31.08.1999 | 01.01.2000 | geändert | 1999 S. 387 |
 | § 169 Abs. 7 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 169 Abs. 8 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 170 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 170 Abs. 5 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 171 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 335 |
 
@@ -1978,27 +2080,28 @@ Bd. 14 S. 309
 [^11]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 [^12]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 [^13]: SAR 495.200
-[^14]: SAR 271.200
-[^15]: SR 311.0
-[^16]: SR 210
-[^17]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
-[^18]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^19]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
-[^20]: SAR 751.100
-[^21]: AGS Bd. 9 S. 402
-[^22]: SAR 873.700
-[^23]: AGS Bd. 8 S. 227
-[^24]: AGS Bd. 8 S. 743
-[^25]: AGS Bd. 8 S. 250
-[^26]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^27]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^28]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^29]: SAR 873.700
-[^30]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^31]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^32]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^33]: SR 700
+[^14]: Inkrafttreten für Gebiete ausserhalb der Bauzonen: 1. Januar 2017 (AGS 2016/2-7)
+[^15]: SAR 271.200
+[^16]: SR 311.0
+[^17]: SR 210
+[^18]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
+[^19]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^20]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
+[^21]: SAR 751.100
+[^22]: AGS Bd. 9 S. 402
+[^23]: SAR 873.700
+[^24]: AGS Bd. 8 S. 227
+[^25]: AGS Bd. 8 S. 743
+[^26]: AGS Bd. 8 S. 250
+[^27]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^28]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^29]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^30]: SAR 873.700
+[^31]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^32]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^33]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
 [^34]: SR 700
-[^35]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
-[^36]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
-[^37]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+[^35]: SR 700
+[^36]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
+[^37]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
+[^38]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
