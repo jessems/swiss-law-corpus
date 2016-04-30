@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/519"
 title: "Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV)"
 short: "AWV"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160401-de-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/519/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-519-20160501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.5
 
 (Arzneimittel-Werbeverordnung, AWV)
-vom 17. Oktober 2001 (Stand am 1. April 2016)
+vom 17. Oktober 2001 (Stand am 1. Mai 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 31–33 des Heilmittelgesetzes vom 15. Dezember 20001
@@ -33,7 +33,8 @@ Gegenstand und Geltungsbereich2
 fertige Arzneimittel (Arzneimittel) der Human- und der Veterinärmedizin.
 1bis Sie gilt sinngemäss auch für die Fach- und die Publikumswerbung für Transplan-
 
-tatprodukte nach Artikel 3 Buchstabe d des Transplantationsgesetzes vom 8. Oktober 20043.4
+tatprodukte nach Artikel 2 Absatz 1 Buchstabe c der Transplantationsverordnung
+vom 16. März 20073.4
 2 Sie gilt nicht für:
 
 a.
@@ -68,10 +69,11 @@ SR 812.21
 Fassung gemäss Anhang 7 Ziff. 3 der Transplantationsverordnung vom 16. März 2007,
 in Kraft seit 1. Juli 2007 (AS 2007 1961).
 3
-SR 810.21
+SR 810.211
 4
-Eingefügt durch Anhang 7 Ziff. 3 der Transplantationsverordnung vom 16. März 2007,
-in Kraft seit 1. Juli 2007 (AS 2007 1961).
+Eingefügt durch Anhang 7 Ziff. 3 der Transplantationsverordnung vom 16. März 2007
+(AS 2007 1961). Fassung gemäss Ziff. I 5 der V vom 23. März 2016 über den Vollzug
+der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
 
 1
 
@@ -285,13 +287,14 @@ gekennzeichnet sein. Sie muss die erforderlichen Angaben und Texte auf
 Behälter und Packungsmaterial sowie eine genehmigte Packungsbeilage enthalten. Bei Arzneimitteln, die ohne Packungsbeilage in Verkehr gebracht
 werden dürfen, muss die Musterpackung die erforderlichen Angaben auf
 dem Behälter und dem Packungsmaterial enthalten.
-muss die vom Institut zuletzt genehmigte Arzneimittelinformation abgegeben
-werden. Ist letztere im Arzneimittel-Kompendium, im Tierarzneimittel-
+b.
 
 9
 10
 
 4
+
+Mit der Musterpackung muss die vom Institut zuletzt genehmigte Arzneimittelinformation abgegeben werden. Ist letztere im Arzneimittel-Kompendium, im Tierarzneimittel-Kompendium oder in einer vom Institut als
 
 Fassung gemäss Ziff. I 4 der V vom 18. Aug. 2004, in Kraft seit 1. Sept. 2004
 (AS 2004 4037).
@@ -302,7 +305,8 @@ Arzneimittel-Werbeverordnung
 
 812.212.5
 
-Kompendium oder in einer vom Institut als gleichwertig anerkannten Publikation bereits veröffentlicht, so genügt der Hinweis auf diese Publikation.
+gleichwertig anerkannten Publikation bereits veröffentlicht, so genügt der
+Hinweis auf diese Publikation.
 c.
 
 Musterpackungen dürfen nicht grösser sein als die kleinste im Handel befindliche Originalpackung.
