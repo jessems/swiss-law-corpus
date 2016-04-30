@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Verordnung vom 16. März 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung)"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20150601-de-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20160501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Transplantation
 810.212.4
 
 (Organzuteilungsverordnung)
-vom 16. März 2007 (Stand am 1. Juni 2015)
+vom 16. März 2007 (Stand am 1. Mai 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 2, 18 Absatz 3, 19 Absatz 4, 21 Absätze 1 und 4,
@@ -122,8 +122,8 @@ Art. 4
 Zusätzliche Voraussetzungen für Personen ohne Wohnsitz
 in der Schweiz
 
-Personen ohne Wohnsitz in der Schweiz werden in die Warteliste aufgenommen,
-wenn sie die Voraussetzungen nach Artikel 3 erfüllen und wenn:3
+Personen ohne Wohnsitz in der Schweiz, die keiner der Personengruppen nach
+Artikel 17 Absatz 2 Buchstaben b und c des Transplantationsgesetzes vom 8. Oktober 2004 angehören, werden in die Warteliste aufgenommen, wenn sie die Voraussetzungen nach Artikel 3 erfüllen und wenn:3
 
 2
 3
@@ -147,8 +147,7 @@ Spital längere Zeit medizinisch betreut worden sind.
 
 Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4467).
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4467).
+Fassung gemäss Ziff. I 2 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
 SR 832.102
 
 Organzuteilungsverordnung
@@ -750,10 +749,10 @@ Vereinbarungen über den internationalen Organaustausch
 
 Vereinbarungen über den Austausch von Organen abschliessen, für die in der
 Schweiz keine Empfängerin oder kein Empfänger ermittelt werden kann.
-2 Für Patientinnen und Patienten nach Artikel 18 Absatz 2 des Transplantations-
+2 Für Patientinnen und Patienten nach Artikel 18 Absatz 2 des Transplantationsge-
 
-gesetzes vom 8. Oktober 2004 können Vereinbarungen nach Absatz 1 für alle Organe abgeschlossen werden, für die in der Schweiz keine Empfängerin oder kein
-Empfänger mit der gleichen oder einer höheren Priorität ermittelt werden kann.
+setzes vom 8. Oktober 2004 können Vereinbarungen nach Absatz 1 für alle Organe
+abgeschlossen werden, für die in der Schweiz keine Empfängerin oder kein Empfänger mit der gleichen oder einer höheren Priorität ermittelt werden kann.10
 3 Das Bundesamt für Gesundheit genehmigt die Vereinbarungen, wenn gewährleistet
 
 ist, dass der Organaustausch nach den Voraussetzungen von Artikel 36 erfolgt.
@@ -775,18 +774,21 @@ Art. 39
 Datenschutz
 
 Für das Bearbeiten von Personendaten und die Datensicherheit gelten die Artikel 48
-und 49 der Transplantationsverordnung vom 16. März 200710.
+und 49 der Transplantationsverordnung vom 16. März 200711.
 
-6. Kapitel: Inkrafttreten
-Art. 40
-Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 10
+11
 
+Fassung gemäss Ziff. I 2 der V vom 23. März 2016 über den Vollzug der Transplantationsgesetzgebung, in Kraft seit 1. Mai 2016 (AS 2016 1171).
 SR 810.211
 
 11
 
 810.212.4
+
+6. Kapitel: Inkrafttreten
+Art. 40
+Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 12
 

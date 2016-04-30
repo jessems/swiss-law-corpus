@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordinanza del 16 marzo 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza sull'attribuzione di organi)"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20150601-it-pdf-a.pdf"
+version: "2016-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20160501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente l’attribuzione di organi per il trapianto
 (Ordinanza sull’attribuzione di organi)
-del 16 marzo 2007 (Stato 1° giugno 2015)
+del 16 marzo 2007 (Stato 1° maggio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 2, 18 capoverso 3, 19 capoverso 4, 21 capoversi 1 e 4,
@@ -108,13 +108,10 @@ c.
 non vi sono altre ragioni di ordine medico in grado di compromettere il successo del trapianto.
 
 2 L’iscrizione nella lista d’attesa presuppone il consenso scritto del paziente.
+2bis I pazienti che figurano in una lista d’attesa all’estero non vengono iscritti nella
 
-I pazienti che figurano in una lista d’attesa all’estero non vengono iscritti nella
 lista d’attesa. Una doppia iscrizione è tuttavia ammissibile nell’ambito di un accordo
 di reciprocità sullo scambio di organi.2
-
-2bis
-
 3 Il Dipartimento federale dell’interno (DFI) può disciplinare le indicazioni e con-
 
 troindicazioni mediche per un trapianto.
@@ -122,8 +119,9 @@ Art. 4
 
 Condizioni supplementari per le persone non domiciliate in Svizzera
 
-Le persone non domiciliate in Svizzera sono iscritte nella lista d’attesa se adempiono
-le condizioni di cui all’articolo 3 e se:3
+Le persone non domiciliate in Svizzera, che non rientrano nei gruppi di persone di
+cui all’articolo 17 capoverso 2 lettere b e c della legge dell’8 ottobre 2004 sui trapianti, sono iscritte nella lista d’attesa se adempiono le condizioni di cui all’articolo
+3 e se:3
 a.
 
 durante il loro soggiorno in Svizzera si rende necessario un trapianto in
@@ -145,7 +143,6 @@ Cancellazione dalla lista d’attesa
 
 I pazienti sono immediatamente cancellati dalla lista d’attesa se non adempiono più
 le condizioni di cui agli articoli 3 e 4.
-
 2
 3
 4
@@ -153,8 +150,8 @@ le condizioni di cui agli articoli 3 e 4.
 2
 
 Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
-Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4467).
+Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della
+legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
 RS 832.102
 
 O sull’attribuzione di organi
@@ -738,16 +735,22 @@ possibile selezionare un ricevente.
 
 trapianti, gli accordi secondo il capoverso 1 possono essere conclusi per tutti gli
 organi per i quali in Svizzera non è possibile selezionare un ricevente con un grado
-di priorità uguale o superiore a quello del ricevente estero.
-3 L’Ufficio federale della sanità pubblica approva questi accordi se è garantito che lo
-
-scambio di organi avviene secondo le condizioni dell’articolo 36.
+di priorità uguale o superiore a quello del ricevente estero.10
 
 10
+
+10
+
+Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della
+legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
 
 O sull’attribuzione di organi
 
 810.212.4
+
+3 L’Ufficio federale della sanità pubblica approva questi accordi se è garantito che lo
+
+scambio di organi avviene secondo le condizioni dell’articolo 36.
 
 Capitolo 5: Delega di compiti e protezione dei dati
 Art. 38
@@ -767,13 +770,13 @@ Art. 39
 Protezione dei dati
 
 Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48
-e 49 dell’ordinanza del 16 marzo 200710 sui trapianti.
+e 49 dell’ordinanza del 16 marzo 200711 sui trapianti.
 
 Capitolo 6: Entrata in vigore
 Art. 40
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-10
+11
 
 RS 810.211
 
