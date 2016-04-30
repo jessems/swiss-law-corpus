@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.221"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/121782/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/121783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21996"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'aide au recouvrement et les avances de contributions d'entretien
 (OARCE)
-du 29.10.2014 (état au 01.01.2015)
+du 29.10.2014 (état au 01.05.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4, alinéa 1, lettre c et 14, alinéa 1 de la loi du 6 février 1980 sur
@@ -262,13 +262,12 @@ Limite applicable au revenu lorsque les enfants sont mineurs
 1
 Il n'existe aucun droit à des avances lorsque le revenu imposable du parent
 dans le ménage duquel vit l'enfant est supérieur au triple du forfait pour
-l'entretien prévu par les concepts et normes de calcul de l'aide sociale de la
-Conférence suisse des institutions d'action sociale (normes CSIAS).
+l'entretien prévu par l’article 8, alinéa 2, lettres a à f de l’ordonnance du 24
+octobre 2001 sur l’aide sociale (OASoc)1). *
 2
 
-La version des normes CSIAS à laquelle l'ordonnance du 24 octobre 2001 sur
-l'aide sociale (OASoc)1) confère force obligatoire est applicable dans le canton
-de Berne.
+…*
+
 3
 
 Le revenu imposable du nouveau conjoint ou de la nouvelle conjointe du
@@ -305,7 +304,8 @@ seul son revenu est pris en compte.
 
 1)
 
-Au surplus, l'article 12, alinéas 2 et 5 est applicable.
+Au surplus, l'article 12, alinéa 5 est applicable. *
+
 RSB 860.111
 
 213.221
@@ -522,10 +522,16 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 29.10.2014
+27.04.2016
+27.04.2016
+27.04.2016
 
 Entrée en
 vigueur
 01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
 
 Elément
 
@@ -534,10 +540,19 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13 al. 5
 
 première version
+modifié
+abrogé
+modifié
 
 14-102
+16-036
+16-036
+16-036
 
 11
 
@@ -549,17 +564,32 @@ Elément
 Décision
 
 Texte législatif
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13 al. 5
 
 29.10.2014
+27.04.2016
+27.04.2016
+27.04.2016
 
 Entrée en
 vigueur
 01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+abrogé
+modifié
 
 14-102
+16-036
+16-036
+16-036

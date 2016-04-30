@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.221"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/121782/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/121783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21996"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen (IBV)
-vom 29.10.2014 (Stand 01.01.2015)
+vom 29.10.2014 (Stand 01.05.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 Absatz 1 Buchstabe c und Artikel 14 Absatz 1 des Gesetzes vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen1),
@@ -220,13 +220,11 @@ Einkommensgrenze minderjährige Kinder
 1
 Kein Anspruch auf Bevorschussung besteht, wenn das monatliche steuerbare
 Einkommen des Elternteils, in dessen Haushalt das Kind lebt, das Dreifache
-des Grundbedarfs für den Lebensunterhalt gemäss den Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für
-Sozialhilfe (SKOS-Richtlinien) übersteigt.
+des Grundbedarfs für den Lebensunterhalt gemäss Artikel 8 Absatz 2 Buchstaben a bis f der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)1) übersteigt. *
 2
 
-Die SKOS-Richtlinien werden gemäss der in der Verordnung vom 24. Oktober
-2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV) 1) für den
-Kanton Bern geltenden Fassung angewendet.
+…*
+
 3
 
 Für die Berechnung des steuerbaren Einkommens wird dasjenige der neuen
@@ -257,9 +255,11 @@ Massgebend für die Haushaltsgrösse ist Artikel 8.
 Bei nicht mehr im Haushalt eines Elternteils wohnenden volljährigen Kindern
 ist nur deren Einkommen massgebend.
 5
+
 1)
 
-Im Übrigen findet Artikel 12 Absätze 2 und 5 Anwendung.
+Im Übrigen findet Artikel 12 Absatz 5 Anwendung. *
+
 BSG 860.111
 
 213.221
@@ -450,18 +450,33 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 29.10.2014
+27.04.2016
+27.04.2016
+27.04.2016
 
 Inkrafttreten
 01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
 
 Element
 Erlass
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 5
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
 14-102
+16-036
+16-036
+16-036
 
 11
 
@@ -470,15 +485,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 5
 
 Beschluss
 29.10.2014
+27.04.2016
+27.04.2016
+27.04.2016
 
 Inkrafttreten
 01.01.2015
+01.05.2016
+01.05.2016
+01.05.2016
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
 14-102
+16-036
+16-036
+16-036
