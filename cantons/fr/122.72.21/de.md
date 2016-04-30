@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/20996/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/20998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -433,7 +433,7 @@ Adjunkt/in des Sektionschefs
 Adjunkt/in des Sektorchefs
 Adjunkt/in des Amtsvorstehers
 Zivilstandsbeamtin/Zivilstandsbeamter
-Leiter/in des Zivilstandsamts
+Leiter/in des regionalen Zivilstandsamts
 Oberamtsschreiber/in
 Verwaltungsadjunkt/in
 Sektionschef/in

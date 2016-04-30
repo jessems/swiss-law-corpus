@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/20996/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/20998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -405,7 +405,7 @@ Adjoint/e du chef de section
 Adjoint/e du chef de secteur
 Adjoint/e du préposé d’un office
 Officier/ière de l’état civil
-Chef/fe d’office de l’état civil
+Chef/fe d’office de l’état civil régional
 Secrétaire de préfecture
 Adjoint/e administratif/ive
 Chef de section
