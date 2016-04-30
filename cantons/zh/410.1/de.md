@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.1"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123220/de"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/123223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22181"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Bildungsgesetz (BiG)
 
 410.1
 
-Bildungsgesetz (BiG)15
+Bildungsgesetz (BiG)16
 (vom 1. Juli 2002)1
 1. Teil: Grundlagen
 § 1.11 1 Dieses Gesetz regelt Ziele, Grundsätze und Gliederung Gegenstand,
@@ -33,22 +33,32 @@ Trägerschaften im Bildungswesen zusammen.
 4 Schülerinnen und Schüler werden grundsätzlich gemeinsam unterrichtet.
 § 4.11 Die staatlichen Schulen sind politisch und konfessionell Neutralität
 neutral.
-§ 5.11 Der Kanton fördert die Qualität im Bildungswesen. Er Qualitätsstellt Qualitätsvorgaben auf und kann staatliche und nichtstaatliche sicherung
-Bildungseinrichtungen und Angebote in der Aus- und Weiterbildung
-anerkennen oder zertifizieren.
-§ 6.11 Die für das Bildungswesen zuständige Direktion erhebt die Bildungsdaten
-für die Planung und Führung notwendigen Personendaten sowie die
-Verwaltungsdaten der staatlichen und nichtstaatlichen Bildungseinrichtungen, die vom Bundesstatistikgesetz13 erfasst werden.
-§ 7.11 Die für das Bildungswesen zuständige Direktion setzt den Schuljahr
-Schuljahresbeginn für die Volksschule sowie die Berufs- und Mittelschulen fest. Sie legt die Weihnachtsferien im Kanton einheitlich fest.
+§ 5.11 Der Kanton fördert die Qualität im Bildungswesen. Er stellt QualitätsQualitätsvorgaben auf und kann staatliche und nichtstaatliche Bildungs- sicherung
+einrichtungen und Angebote in der Aus- und Weiterbildung anerkennen oder zertifizieren.
+§ 6.18 1 Die für das Bildungswesen zuständige Direktion bearbeitet Bildungsdaten
+die für das Bildungsmonitoring sowie die Planung, Führung und Evaluation des Bildungswesens notwendigen Daten, einschliesslich Personendaten und besonderer Personendaten und Daten der staatlichen
+und nichtstaatlichen Bildungseinrichtungen.
+2 Sie kann die für die Lehrpersonalstatistik notwendigen Daten
+durch direkten elektronischen Zugriff auf das Personalmanagementund Lohnadministrationssystem des Kantons erheben.
 
-1. 7. 10 - 69
+1. 7. 16 - 93
 
 1
 
 410.1
 
 Bildungsgesetz (BiG)
+
+AHV-Versichertennummer
+
+§ 6 a.17 Die für das Bildungswesen zuständige Direktion kann die
+Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946
+über die Alters- und Hinterlassenenversicherung14 systematisch verwenden.
+
+Schuljahr
+
+§ 7.11 Die für das Bildungswesen zuständige Direktion setzt den
+Schuljahresbeginn für die Volksschule sowie die Berufs- und Mittelschulen fest. Sie legt die Weihnachtsferien im Kanton einheitlich fest.
 
 2. Teil: Gliederung des Bildungswesens
 Bildungsstufen
@@ -80,15 +90,8 @@ Aufgaben
 
 § 10.11 1 Der Kanton führt einen Lehrmittelverlag in der Form
 einer unselbstständigen öffentlichrechtlichen Anstalt.
-2 Der Lehrmittelverlag produziert, erwirbt und vertreibt Lehrmittel für das Bildungswesen.
-
-4. Teil: Versuche
-Allgemeines
-
-§ 11.3 1 Der Regierungsrat kann zur Beschaffung von Entscheidungsgrundlagen für die Weiterentwicklung des Bildungswesens Versuche anordnen.
-2 Im Rahmen der Versuche kann von der ordentlichen Gesetzgebung abgewichen werden, soweit die Erreichung der Ziele des Bildungswesens gewährleistet bleibt. Die Versuche werden befristet und
-evaluiert.
-3 Der Kanton kann Versuche an nichtstaatlichen Schulen unterstützen.
+2 Der Lehrmittelverlag produziert, erwirbt und vertreibt Lehrmittel
+für das Bildungswesen.
 
 2
 
@@ -96,6 +99,12 @@ Bildungsgesetz (BiG)
 
 410.1
 
+4. Teil: Versuche
+§ 11.3 1 Der Regierungsrat kann zur Beschaffung von Entschei- Allgemeines
+dungsgrundlagen für die Weiterentwicklung des Bildungswesens Versuche anordnen.
+2 Im Rahmen der Versuche kann von der ordentlichen Gesetzgebung abgewichen werden, soweit die Erreichung der Ziele des Bildungswesens gewährleistet bleibt. Die Versuche werden befristet und
+evaluiert.
+3 Der Kanton kann Versuche an nichtstaatlichen Schulen unterstützen.
 § 12.3 Die Unterstützung von Versuchen durch Dritte ist zulässig, Drittmittel
 soweit diese keinen Einfluss auf Ziele, Gegenstand und Durchführung
 nehmen können und ihr Ansehen und ihre Geschäftstätigkeit mit dem
@@ -116,24 +125,25 @@ des anrechenbaren Betriebsaufwandes.
 3 Der Regierungsrat kann über die Leistung von Kostenanteilen
 Vereinbarungen abschliessen.
 
-B. Leistungen an Auszubildende
-§ 16.11 1 Der Kanton unterstützt in Ausbildung stehende Perso- Grundsatz
-nen mit Beiträgen, sofern ihre eigenen Mittel und diejenigen ihrer
-nächsten Angehörigen oder anderer Leistungspflichtiger nicht ausreichen.
-2 Die Beiträge werden für die Ausbildung auf den Sekundarstufen
-sowie bis zu einem ersten ordentlichen Abschluss auf der Tertiärstufe
-als Stipendien ausgerichtet.
-3 Für die Weiterbildung auf der Tertiärstufe werden Darlehen ausgerichtet.
-4 Bei der Bemessung der Rückforderung wird die finanzielle Leistungsfähigkeit der Darlehensnehmerin oder des Darlehensnehmers
-berücksichtigt.
-
-1. 7. 10 - 69
+1. 7. 16 - 93
 
 3
 
 410.1
 
 Bildungsgesetz (BiG)
+
+B. Leistungen an Auszubildende
+Grundsatz
+
+§ 16.11 1 Der Kanton unterstützt in Ausbildung stehende Personen
+mit Beiträgen, sofern ihre eigenen Mittel und diejenigen ihrer nächsten Angehörigen oder anderer Leistungspflichtiger nicht ausreichen.
+2 Die Beiträge werden für die Ausbildung auf den Sekundarstufen
+sowie bis zu einem ersten ordentlichen Abschluss auf der Tertiärstufe
+als Stipendien ausgerichtet.
+3 Für die Weiterbildung auf der Tertiärstufe werden Darlehen ausgerichtet.
+4 Bei der Bemessung der Rückforderung wird die finanzielle Leistungsfähigkeit der Darlehensnehmerin oder des Darlehensnehmers
+berücksichtigt.
 
 Beitragsberechtigte
 Personen
@@ -143,14 +153,15 @@ nach einem fünfjährigen ununterbrochenen Aufenthalt in der Schweiz
 und an anerkannte Flüchtlinge mit stipendienrechtlichem Wohnsitz im
 Kanton ausgerichtet.
 2 In besonderen Fällen können auch Ausbildungsbeiträge an Auslandschweizerinnen und -schweizer mit Zürcher Bürgerrecht ausgerichtet werden.
-3 Der Regierungsrat umschreibt den Begriff des stipendienrechtlichen Wohnsitzes. Er kann die für das Bildungswesen zuständige
-Direktion ermächtigen, weitere Einzelheiten, insbesondere die Bemessung der Ausbildungsbeiträge, zu regeln.
+3 Der Regierungsrat umschreibt den Begriff des stipendienrechtlichen Wohnsitzes. Er kann die für das Bildungswesen zuständige Direktion ermächtigen, weitere Einzelheiten, insbesondere die Bemessung
+der Ausbildungsbeiträge, zu regeln.
 
 Beitragsberechtigte
 Ausbildungen
 
 § 18.11 1 Beitragsberechtigt ist, wer in der Schweiz nach der Volksschule eine berufliche Grundbildung, eine Ausbildung an einer staatlichen Mittelschule oder an einer Schule auf der Tertiärstufe absolviert. Für Ausbildungen an nichtstaatlichen Schulen werden Beiträge
-gewährt, wenn deren Abschluss vom Kanton oder vom Bund anerkannt wird.
+gewährt, wenn deren Abschluss vom Kanton oder vom Bund anerkannt
+wird.
 2 In besonderen Fällen können auch Ausbildungsbeiträge für den
 Besuch anderer Schulen nach Abschluss der Volksschule gewährt werden.
 
@@ -162,28 +173,22 @@ der Beiträge
 der Gemeinden haben der zuständigen Behörde die zur Prüfung der
 Beitragsgesuche erforderlichen Auskünfte unentgeltlich zu erteilen.
 
-6. Teil: Bildungsrat
-Stellung
-
-§ 20.9 Der für das Bildungswesen zuständigen Direktion ist ein
-Bildungsrat beigegeben. Die Bestimmungen über die Geschäftsordnung des Regierungsrates gelten sinngemäss für den Bildungsrat.
-
-Aufgaben
-
-§ 21.9 1 Der Bildungsrat fördert das Bildungswesen und koordiniert zwischen den Bildungsbereichen.
-2 Er nimmt zu wesentlichen bildungspolitischen Fragen Stellung,
-sorgt für eine umfassende Information der Öffentlichkeit und erstattet
-über seine Tätigkeit Bericht.
-
 4
 
 Bildungsgesetz (BiG)
 
 410.1
 
+6. Teil: Bildungsrat
+§ 20.9 Der für das Bildungswesen zuständigen Direktion ist ein Stellung
+Bildungsrat beigegeben. Die Bestimmungen über die Geschäftsordnung des Regierungsrates gelten sinngemäss für den Bildungsrat.
+§ 21.9 1 Der Bildungsrat fördert das Bildungswesen und koordi- Aufgaben
+niert zwischen den Bildungsbereichen.
+2 Er nimmt zu wesentlichen bildungspolitischen Fragen Stellung,
+sorgt für eine umfassende Information der Öffentlichkeit und erstattet
+über seine Tätigkeit Bericht.
 3 Die Entscheidungskompetenzen des Bildungsrates in den einzelnen Bildungsbereichen werden durch die weiteren das Bildungswesen
 betreffenden Gesetze geregelt.
-
 § 22.9 1 Der Bildungsrat besteht aus neun Mitgliedern. Es gehö- Zusammensetzung
 ren ihm an:
 1. von Amtes wegen das für das Bildungswesen zuständige Mitglied
@@ -193,7 +198,8 @@ Persönlichkeiten aus den Bereichen Bildung, Wirtschaft, Kultur,
 Wissenschaft und Sozialwesen, davon je eine Vertretung aus der
 Lehrerschaft der Volksschule, der Mittelschulen und der Berufsschulen.
 2 Das für das Bildungswesen zuständige Mitglied des Regierungsrates führt den Vorsitz.
-3 Die Amtsdauer der gewählten Mitglieder des Bildungsrates beträgt vier Jahre. Wiederwahl ist zweimal möglich.
+3 Die Amtsdauer der gewählten Mitglieder des Bildungsrates beträgt
+vier Jahre. Wiederwahl ist zweimal möglich.
 4 Zu den Sitzungen können Vertretungen von Institutionen und
 Organisationen des Bildungswesens mit beratender Stimme beigezogen werden.
 
@@ -202,8 +208,17 @@ Organisationen des Bildungswesens mit beratender Stimme beigezogen werden.
 schule, der kantonalen Mittelschulen und der Berufsschulen.
 2 Die Schulsynode gliedert sich in die Lehrpersonenkonferenzen
 der Volksschule, der Mittelschulen und der Berufsschulen. Deren Präsidentinnen oder Präsidenten bilden den Vorstand der Schulsynode.
-§ 24.11 1 Die Schulsynode nimmt in Absprache mit den Stufen- Aufgaben
-organisationen das Mitspracherecht der Lehrerschaft in rechtlichen,
+
+1. 7. 16 - 93
+
+5
+
+410.1
+Aufgaben
+
+Bildungsgesetz (BiG)
+
+§ 24.11 1 Die Schulsynode nimmt in Absprache mit den Stufenorganisationen das Mitspracherecht der Lehrerschaft in rechtlichen,
 inhaltlichen und organisatorischen Belangen des Bildungswesens wahr.
 Sie gewährleistet den Informationsfluss zwischen der Lehrerschaft und
 der für das Bildungswesen zuständigen Direktion.
@@ -211,15 +226,7 @@ der für das Bildungswesen zuständigen Direktion.
 und stellt Anträge an die Behörden. Sie nominiert die Vertretungen im
 Bildungsrat sowie in den bildungsrätlichen Kommissionen.
 3 Anordnungen der Schulsynode und der Lehrpersonenkonferenzen der Volksschule, der Mittelschulen und der Berufsschulen können
-mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.14
-
-1. 7. 10 - 69
-
-5
-
-410.1
-
-Bildungsgesetz (BiG)
+mit Rekurs bei der für das Bildungswesen zuständigen Direktion angefochten werden.15
 
 8. Teil: Schlussbestimmungen
 Aufhebung
@@ -255,7 +262,17 @@ Text siehe OS 58, 3.
 3 In Kraft seit 1. Februar 2003 (OS 58, 12).
 4 In Kraft seit 1. Juli 2003 (OS 58, 77).
 5 In Kraft seit 1. Juli 2003 (OS 58, 153).
-6 In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes
+2
+
+6
+
+Bildungsgesetz (BiG)
+
+410.1
+
+6
+
+In Kraft seit 1. Juli 2003, ausser die Änderung von § 39 des Mittelschulgesetzes
 (OS 58, 153).
 7 In Kraft seit 1. Juli 2003, ausser die Änderung von § 34 des EG zum Berufsbildungsgesetz (OS 58, 153).
 8 In Kraft seit 1. Juli 2003, ausser die Änderung von § 46 des Universitätsgesetzes (OS 58, 153).
@@ -263,11 +280,19 @@ Text siehe OS 58, 3.
 10 Vollständig in Kraft seit 1. Januar 2004 (OS 58, 271).
 11 In Kraft seit 1. Oktober 2004 (OS 59, 290).
 12 In Kraft seit 31. Dezember 2007 (OS 61, 220).
-13 SR 431.01.
-14 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+13 Obsolet.
+14 SR 831.10.
+15 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-15 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+16 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-2
+17 Eingefügt durch Gesetz über die Anpassung der Gesetzgebung im Bereich
+der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai
+2016 (OS 71, 115; ABl 2016-04-15).
+18 Fassung gemäss Gesetz über die Anpassung der Gesetzgebung im Bereich der
+Bildungsdirektion an das Gesetz über die Information und den Datenschutz
+vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Mai 2016
+(OS 71, 115; ABl 2016-04-15).
+1. 7. 16 - 93
 
-6
+7
