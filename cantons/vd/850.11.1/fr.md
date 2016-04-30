@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/590d040d-b875-4d47-84e4-746e122d2d59/html"
+version: "2016-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/df178d7e-841f-43e9-8413-60ad53a91dc9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "portal-html"
 ---
@@ -282,15 +282,23 @@ arrête
 
 <sup>5</sup> L'octroi de l'autorisation d'exploiter est soumise à des émoluments fixés conformément au règlement fixant les émoluments en matière administrative.
 
+###### Art. 28a Conditions minimales de travail (art. 23 loi)[^32]
+
+<sup>1</sup> Le home applique à son personnel les dispositions de la convention collective de travail du secteur sanitaire parapublic vaudois (ci-après : CCT-San, dans son état au 1er janvier 2016) liées à la rémunération (chiffre 3 CCT-San), ainsi qu'à la formation continue et au développement des compétences (chiffre 5 CCT-San).
+
+<sup>2</sup> Le home peut déroger aux dispositions citées à l'alinéa premier en faveur du personnel.
+
+<sup>3</sup> Le SASH peut déléguer à un organe de révision le contrôle des conditions minimales de travail ; dans ce cas, les coûts du contrôle sont mis à la charge du home.
+
 ## Chapitre II Prestations
 
-###### Art. 29 Prestations socio-hôtelières (Art. 26 loi)[^32]
+###### Art. 29 Prestations socio-hôtelières (Art. 26 loi)[^33]
 
 <sup>1</sup> Les prestations socio-hôtelières fournies par les établissements médico-sociaux et les homes non médicalisés doivent répondre aux besoins physiques, psychiques et sociaux du résident. Elles sont comprises dans un standard socio-hôtelier qui concerne les secteurs d'activité des établissements relatifs à l'administration et aux frais généraux, à la buanderie, à la cuisine, au service et à l'intendance, aux services techniques ainsi qu'à l'animation.
 
 <sup>2</sup> Le standard socio-hôtelier des EMS est distinct de celui des homes non médicalisés; il constitue la base du tarif journalier. A cet effet, le SASH édicte une directive qui distingue les prestations comprises dans le standard socio-hôtelier et celles qui en sont exclues.
 
-###### Art. 30 Appui social (Art. 27 loi)[^33]
+###### Art. 30 Appui social (Art. 27 loi)[^34]
 
 <sup>1</sup> Au sens de l'article 27 de la loi le SASH est en particulier compétent pour :
 
@@ -304,13 +312,13 @@ arrête
 
 ### Section I Tarifs journaliers
 
-###### Art. 31 Tarifs journaliers en établissement médico-social (Art. 5 loi)[^34]
+###### Art. 31 Tarifs journaliers en établissement médico-social (Art. 5 loi)[^35]
 
 <sup>1</sup> Les tarifs journaliers des prestations socio-hôtelières fournies par les établissements médico-sociaux sont fixés dans le cadre de la convention socio-hôtelière, passée entre le département et les associations représentant les établissements.
 
 <sup>2</sup> Dans les établissements médico-sociaux non partie à la convention socio-hôtelière, les tarifs journaliers sont fixés par convention entre ceux-ci et le département, par l'intermédiaire du SASH, selon des règles identiques à celles appliquées dans le cadre de la convention socio-hôtelière.
 
-###### Art. 32 Tarifs journaliers en homes non médicalisés[^35]
+###### Art. 32 Tarifs journaliers en homes non médicalisés[^36]
 
 <sup>1</sup> Les tarifs journaliers des prestations socio-hôtelières fournies par les homes non médicalisés sont fixés par convention entre ceux-ci, ou leur association faîtière, et le département, par l'intermédiaire du SASH. Ces tarifs comprennent les coûts d'investissement et d'exploitation et sont calculés selon des règles analogues à celles appliquées dans le cadre de la convention socio-hôtelière.
 
@@ -324,7 +332,7 @@ arrête
 
 <sup>1</sup> Les montants des aides individuelles sont calculés sur la base des prix journaliers des établissements mentionnés aux articles 31 à 33. Le SASH publie la liste des tarifs journaliers des établissements.
 
-###### Art. 35 Montant affecté aux dépenses personnelles[^36]
+###### Art. 35 Montant affecté aux dépenses personnelles[^37]
 
 <sup>1</sup> Conformément à l'article 5 de la loi[^1] , un montant mensuel de Fr. 240.- pour les personnes seules et Fr. 480.- pour les couples est à prendre en compte dans le calcul du revenu déterminant des bénéficiaires séjournant dans un établissement, afin de leur permettre de faire face à leurs dépenses personnelles.
 
@@ -338,7 +346,7 @@ arrête
 
 <sup>4</sup> Dans les cas dignes d'intérêt ou pour des motifs d'équité, le calcul du revenu déterminant tient compte d'éléments financiers et personnels réels qui peuvent s'écarter des critères des alinéas 2 et 3.
 
-###### Art. 37 Aide individuelle couvrant les frais d'hébergement[^37]
+###### Art. 37 Aide individuelle couvrant les frais d'hébergement[^38]
 
 <sup>1</sup> L'aide individuelle est versée dans le but de couvrir les frais d'hébergement, subsidiairement à toutes autres prestations des assurances sociales ou des régimes sociaux, au sens de l'article 6 de la loi[^1] .
 
@@ -354,7 +362,7 @@ arrête
 
 <sup>1</sup> Les résidents ou leur représentant doivent affecter les prestations des assurances sociales et, en particulier des PC AVS/AI, au paiement de leurs frais d'hébergement.
 
-###### Art. 39 Aide individuelle sous forme de garantie particulière[^38]
+###### Art. 39 Aide individuelle sous forme de garantie particulière[^39]
 
 <sup>1</sup> Peuvent bénéficier d'une aide particulière, non comprise dans les frais journaliers de séjour, les personnes qui ne sont pas à même d'assumer les frais nécessaires à leur entretien personnel, à condition que leur montant pour dépenses personnelles au sens de l'article 35 soit insuffisant et que leur fortune nette soit inférieure à :
 
@@ -367,7 +375,7 @@ arrête
 
 <sup>1</sup> En cas de requête par un couple au sens de l'article 30 de la loi[^1] , dont l'un des membres demeure à domicile, le calcul du revenu déterminant tient compte dans une mesure raisonnable et par des références comparatives, du niveau de vie antérieur ainsi que du lieu de domicile de ce dernier. L'article 37 est applicable.
 
-###### Art. 41 Dessaisissement (Art. 31 loi)[^39]
+###### Art. 41 Dessaisissement (Art. 31 loi)[^40]
 
 <sup>1</sup> Le calcul du revenu déterminant prend en compte le montant de la fortune dessaisie conformément aux modalités de la législation sur les PC AVS/AI.
 
@@ -375,11 +383,11 @@ arrête
 
 <sup>3</sup> Dans les cas de rigueur, en tenant compte des principes de proportionnalité et d'égalité de traitement, une aide individuelle peut être accordée nonobstant l'absence de garantie au sens de l'alinéa 2. Cette aide est considérée comme avance et est remboursable par les héritiers du bénéficiaire pour autant qu'ils tirent profit de la succession.
 
-###### Art. 42 Avance en attente de prestations (Art. 32 loi)[^40]
+###### Art. 42 Avance en attente de prestations (Art. 32 loi)[^41]
 
 <sup>1</sup> L'avance accordée au titre de l'article 32 de la loi[^1] ne peut excéder le montant mensuel de la prestation d'assurance sociale attendue.
 
-###### Art. 43 Avance à des propriétaires d'avoirs non réalisables (Art. 33 loi)[^41]
+###### Art. 43 Avance à des propriétaires d'avoirs non réalisables (Art. 33 loi)[^42]
 
 <sup>1</sup> Conformément à l'article 33 de la loi[^1] , l'aide individuelle à des personnes propriétaires de biens immobiliers n'est octroyée que lorsqu'une personne, membre d'un couple au sens de l'article 30 de la loi, demeure dans l'immeuble ou, pour les personnes seules, lorsqu'il y a réelle possibilité de retour dans l'immeuble.
 
@@ -413,7 +421,7 @@ arrête
 
 <sup>1</sup> Le SASH prend pour chaque requérant une décision fixant l'aide individuelle, payable par mensualités aux établissements.
 
-###### Art. 48 Notification de la décision[^42]
+###### Art. 48 Notification de la décision[^43]
 
 <sup>1</sup> La décision est communiquée au requérant ou à son représentant légal en l'informant que faute de réclamation écrite adressée dans les 30 jours au SASH, sa décision sera définitive. La décision est également communiquée à l'établissement dans lequel séjourne le requérant.
 
@@ -425,7 +433,7 @@ arrête
 
 # Titre IV Recours et dispositions finales
 
-###### Art. 50 …[^43]
+###### Art. 50 …[^44]
 
 ###### Art. 51 Abrogation
 
@@ -466,19 +474,20 @@ arrête
 [^29]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011)
 [^30]: Historique: Modif. 6 du 27.06.2018 (Modification ; entrée en vigueur au 01.01.2018)
 [^31]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Modification Al. t,2,4; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^32]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^33]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1a; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^34]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Modification Al. t,1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^35]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Modification Al. t,1; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^36]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
-[^37]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 3; entrée en vigueur au 01.11.2011) / Modif. 7 du 16.12.2020 (Modification Al. 3, a-b; entrée en vigueur au 01.01.2021)
-[^38]: Historique: Modif. 9 du 18.11.2026 (Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027)
-[^39]: Historique: Modif. 4 du 07.05.2014 (Modification Art. 41; entrée en vigueur au 01.01.2014) / Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
-[^40]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^32]: Historique: Modif. 5 du 08.06.2016 (Introduction Art. 28a; entrée en vigueur au 01.05.2016) / Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Modification Al. 1-3; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^33]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^34]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1a; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^35]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 1; entrée en vigueur au 01.11.2011) / Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Modification Al. t,1,2; entrée en vigueur au 01.01.2018; Introduction Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^36]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Modification Al. t,1; entrée en vigueur au 01.01.2018; Introduction Art. 35, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^37]: Historique: Modif. 6 du 27.06.2018 (Introduction Art. 7, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 19a; entrée en vigueur au 01.01.2018; Introduction Art. 19b; entrée en vigueur au 01.01.2018; Introduction Art. 29, Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 29a; entrée en vigueur au 01.01.2018; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 39a; entrée en vigueur au 01.01.2018)
+[^38]: Historique: Modif. 2 du 12.10.2011 (Modification Al. 3; entrée en vigueur au 01.11.2011) / Modif. 7 du 16.12.2020 (Modification Al. 3, a-b; entrée en vigueur au 01.01.2021)
+[^39]: Historique: Modif. 9 du 18.11.2026 (Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2027; Modification Al. 2; entrée en vigueur au 01.01.2027; Introduction Al. 3; entrée en vigueur au 01.01.2027)
+[^40]: Historique: Modif. 4 du 07.05.2014 (Modification Art. 41; entrée en vigueur au 01.01.2014) / Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
 [^41]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^42]: Historique: Modif. 2 du 12.10.2011 (Modification Art. 48; entrée en vigueur au 01.11.2011)
-[^43]: Historique: Modif. 2 du 12.10.2011 (Abrogation Art. 50; entrée en vigueur au 01.11.2011)
-[^44]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^45]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
-[^46]: Voir l'organigramme de l'Etat de Vaud
-[^47]: Voir arrêté du 27.06.2018 fixant pour 2018 les tarifs socio-hôteliers mis à la charge des résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux, les homes non médicalisés et les pensions psycho-sociales (RI 810.00.270618.1)
+[^42]: Historique: Modif. 7 du 16.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^43]: Historique: Modif. 2 du 12.10.2011 (Modification Art. 48; entrée en vigueur au 01.11.2011)
+[^44]: Historique: Modif. 2 du 12.10.2011 (Abrogation Art. 50; entrée en vigueur au 01.11.2011)
+[^45]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^46]: Loi du 29.11.1965 sur les prestations complémentaires à l'AVS / AI (BLV 831.21)
+[^47]: Voir l'organigramme de l'Etat de Vaud
+[^48]: Voir arrêté du 27.06.2018 fixant pour 2018 les tarifs socio-hôteliers mis à la charge des résidents et des régimes sociaux, lors d'hébergement dans les établissements médico-sociaux, les homes non médicalisés et les pensions psycho-sociales (RI 810.00.270618.1)
