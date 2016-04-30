@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/128846/fr"
+version: "2016-05-01"
+source: "https://www.lexfind.ch/tolv/128851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 concernant le registre des électeurs (ORE)
-du 10.12.1980 (état au 01.01.2014)
+du 10.12.1980 (état au 01.05.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 168 de la loi du 5 juin 2012 sur les droits politiques (LDP) 1),
@@ -160,10 +160,7 @@ comme commune de vote;
 citoyennes suisses qui ont le droit de vote en matière cantonale, et qui
 sont domiciliés depuis trois mois dans la commune.
 2
-Les Suisses et les Suissesses de l'étranger doivent renouveler tous les quatre
-ans au moins leur inscription dans le registre des électeurs. Le service chargé
-de la tenue du registre des électeurs fait les contrôles nécessaires à cet égard
-avant chaque clôture du registre des électeurs (art. 18).
+…*
 Art. 11a *
 
 …
@@ -183,14 +180,18 @@ registre des électeurs du lieu où est déposé l'acte d'origine.
 
 …*
 
-141.113
-
-4
-
 4
 
 Les prescriptions concernant les droits politiques des Suisses de l'étranger
 sont réservées.1)
+1)
+
+Ancien alinéa 3
+
+141.113
+
+4
+
 Art. 13 *
 Début du délai de résidence
 1
@@ -219,10 +220,10 @@ cantonale et communale;
 g * le numéro GCP de la Gestion centrale des personnes de l'administration
 cantonale;
 h * les données figurant au chiffre 5 de l’annexe 1 de l’ordonnance du 12
-mars 2008 sur l’harmonisation des registres officiels2);
+mars 2008 sur l’harmonisation des registres officiels1);
 i
 en cas de radiation de l'inscription, la date et le motif de la radiation; en
-cas d'annotation, la durée de celle-ci.3)
+cas d'annotation, la durée de celle-ci.2)
 2
 En outre, le conseil communal peut exiger la mention de la profession. *
 Art. 15 *
@@ -232,25 +233,11 @@ Les ayants droit au vote peuvent, motifs à l'appui,
 a
 b
 
-1)
-2)
-3)
-
 demander leur inscription dans le registre des électeurs;
 former recours contre la radiation de leur inscription dans le registre des
 électeurs ou contre la mention de leur incapacité d'exercer une fonction
 ou une charge;
-
-Ancien alinéa 3
-RSB 152.051
-Ancienne lettre h
-
-5
-
-141.113
-
 c
-
 demander, dans les affaires dans lesquelles ils jouissent eux-mêmes du
 droit de vote, que l'inscription d'un tiers dans le registre des électeurs soit
 radiée, et que l'incapacité de tiers d'exercer une fonction ou une charge
@@ -259,6 +246,16 @@ soit mentionnée dans le registre des électeurs.
 Les ayants droit au vote ont le droit de demander la rectification du registre
 des électeurs jusqu'au cinquième jour précédant une votation ou une élection
 (art. 18).
+1)
+2)
+
+RSB 152.051
+Ancienne lettre h
+
+5
+
+141.113
+
 Art. 16
 Procédure
 1
@@ -308,10 +305,6 @@ Art. 19 *
 
 …
 
-141.113
-
-6
-
 Art. 20 *
 Information du bureau et des ayants droit au vote
 1
@@ -324,6 +317,11 @@ L'acte législatif communal peut prévoir que lors d'assemblées communales il
 est possible de consulter le registre des électeurs dans le local où se tient
 l'assemblée ou que les cartes de légitimation doivent être envoyées au
 préalable.
+
+141.113
+
+6
+
 Art. 21
 Droit de recours
 1
@@ -353,21 +351,6 @@ Bourgeoisies dans les communes mixtes
 En application de la présente ordonnance et par analogie, les communes
 mixtes établissent une liste de leurs ayants droit au vote en matière
 bourgeoisiale (art. 121 de la loi sur les communes4)). *
-
-1)
-2)
-3)
-4)
-
-RSB 141.1
-RSB 155.21
-Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
-RSB 170.11
-
-7
-
-141.113
-
 Art. 23
 Communes bourgeoises et corporations bourgeoises
 1
@@ -379,7 +362,25 @@ Communes paroissiales
 1
 La présente ordonnance est applicable par analogie aux registres des
 électeurs des communes paroissiales, dans la mesure où l'ordonnance du 8
-mai 1996 sur l'élection des ecclésiastiques2) ne prescrit rien d'autre. *
+mai 1996 sur l'élection des ecclésiastiques5) ne prescrit rien d'autre. *
+
+1)
+2)
+3)
+4)
+5)
+
+RSB 141.1
+RSB 155.21
+Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
+RSB 170.11
+Abrogée, actuellement O du 19. 10. 2011 sur les rapports de travail des titulaires de poste
+d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA); RSB 414.311
+
+7
+
+141.113
+
 Art. 25
 Entrée en vigueur
 1
@@ -404,11 +405,6 @@ le président: Favre
 le chancelier: Josi
 
 Approuvée par le Conseil fédéral le 20 mars 1981
-
-2)
-
-Abrogée, actuellement O du 19. 10. 2011 sur les rapports de travail des titulaires de poste
-d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA); RSB 414.311
 
 141.113
 
@@ -637,11 +633,13 @@ modifié
 9
 Décision
 04.09.2013
+16.03.2016
 
 141.113
 Entrée en
 vigueur
 01.01.2014
+01.05.2016
 
 Elément
 
@@ -650,10 +648,13 @@ Modification
 Référence ROB
 
 Art. 3 al. 1
+Art. 11 al. 2
 
 modifié
+abrogé
 
 13-71
+16-026
 
 141.113
 
@@ -682,6 +683,7 @@ Art. 10
 Art. 10 al. 1
 Art. 11
 Art. 11 al. 1, 1.
+Art. 11 al. 2
 Art. 11a
 Art. 12 al. 3
 Art. 13
@@ -704,7 +706,6 @@ Art. 21 al. 1, b
 Art. 21 al. 1, c
 Art. 22 al. 1
 Art. 24 al. 1
-Titre T1
 
 10.12.1980
 04.09.2013
@@ -724,6 +725,7 @@ Titre T1
 12.03.2008
 23.10.2002
 24.10.2012
+16.03.2016
 23.10.2002
 24.10.2012
 23.10.2002
@@ -746,7 +748,6 @@ Titre T1
 23.10.2002
 23.10.2002
 23.10.2002
-30.06.2010
 
 Entrée en
 vigueur
@@ -768,6 +769,7 @@ vigueur
 01.06.2008
 01.01.2003
 01.01.2013
+01.05.2016
 01.01.2003
 01.01.2013
 01.01.2003
@@ -790,7 +792,6 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2003
-01.09.2010
 
 Modification
 
@@ -816,6 +817,7 @@ modifié
 modifié
 abrogé
 abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -836,7 +838,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
 
 1980 d 332 | f 334
 13-71
@@ -856,6 +857,7 @@ introduit
 08-40
 02-80
 12-97
+16-026
 02-80
 12-97
 02-80
@@ -878,7 +880,6 @@ introduit
 02-80
 02-80
 02-80
-10-60
 
 11
 
@@ -888,12 +889,15 @@ Elément
 
 Décision
 
+Titre T1
 Art. T1-1
 
+30.06.2010
 30.06.2010
 
 Entrée en
 vigueur
+01.09.2010
 01.09.2010
 
 Modification
@@ -901,5 +905,7 @@ Modification
 Référence ROB
 
 introduit
+introduit
 
+10-60
 10-60
