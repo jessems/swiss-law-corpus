@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Ordinanza del DDPS del 3 agosto 2012 sulla Scuola universitaria federale dello sport di Macolin (Ordinanza SUFSM, O-SUFSM)"
 short: "O-SUFSM"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160401-it-pdf-a.pdf"
+version: "2016-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DDPS
 sulla Scuola universitaria federale dello sport di Macolin
 (Ordinanza SUFSM, O-SUFSM)
-del 3 agosto 2012 (Stato 1° aprile 2016)
+del 3 agosto 2012 (Stato 3 maggio 2016)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
@@ -611,29 +611,7 @@ mento. I contenuti sono stabiliti nell’allegato 1.
 2 Il corso di studio di master è suddiviso in uno studio di base e in un approfondi-
 
 mento. I contenuti sono stabiliti nell’allegato 2.
-Art. 25
-
-Durata degli studi ammessa
-
-1 Nel ciclo di studi di bachelor le verifiche delle competenze necessarie per la con-
-
-clusione degli studi di base devono essere svolte entro quattro semestri al massimo.
-Le verifiche delle competenze necessarie per terminare gli studi specialistici devono
-essere svolte entro otto semestri al massimo.
-2 Nel ciclo di studi di master le verifiche delle competenze necessarie per la conclu-
-
-sione degli studi devono essere svolte entro otto semestri al massimo.
-3 Su
-
-richiesta, la durata degli studi ammessa può essere prolungata per motivi
-importanti di quattro semestri al massimo e, se si tratta di sportivi di punta, di otto
-semestri al massimo.
-
-4 Le domande devono essere inoltrate per scritto alla direzione degli studi almeno tre
-
-mesi prima della scadenza del termine.
-5 Chi non rispetta i termini di cui ai capoversi 1 e 2 viene escluso dagli studi.
-
+Art. 2518
 Art. 26
 
 Prestazioni di studio fornite in altre scuole
@@ -650,11 +628,38 @@ nell’altra scuola.
 
 rio aver ottenuto presso la SUFSM almeno la metà dei crediti ECTS richiesti per la
 conclusione degli studi, fra cui quelli per il lavoro di bachelor di cui all’allegato 1
-lettera A numero 9 e per la tesi di master di cui all’allegato 2 lettera A numero 6.18
+lettera A numero 9 e per la tesi di master di cui all’allegato 2 lettera A numero 6.19
+Art. 2720
+Art. 2821
+
+Nota finale
+
+La nota finale del ciclo di studio risulta dalla media delle note dei moduli che compongono lo studio di base e dell’approfondimento scelto, ponderata sulla base dei
+crediti ECTS attribuiti ai moduli.
+Art. 2922
+
+Riuscita del ciclo di studio
+
+Il ciclo di studio è riuscito se:
+a.
 
 17
 18
+19
+20
+21
+22
 
+si sono superati tutti i moduli dello studio di base e dell’approfondimento
+scelto; e
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Abrogato dal n. I dell’O del DDPS del 12 mar. 2016, con effetto dal 1° apr. 2016
+(RU 2016 939). Correzione del 3 mag. 2016 (RU 2016 1281).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Abrogato dal n. I dell’O del DDPS del 12 mar. 2016, con effetto dal 1° apr. 2016
+(RU 2016 939).
 Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
 (RU 2016 939).
 Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
@@ -663,27 +668,9 @@ Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1°
 9
 
 415.012
+b.
 
 Sport e attività fisica
-
-Art. 2719
-Art. 2820
-
-Nota finale
-
-La nota finale del ciclo di studio risulta dalla media delle note dei moduli che compongono lo studio di base e dell’approfondimento scelto, ponderata sulla base dei
-crediti ECTS attribuiti ai moduli.
-Art. 2921
-
-Riuscita del ciclo di studio
-
-Il ciclo di studio è riuscito se:
-a.
-
-si sono superati tutti i moduli dello studio di base e dell’approfondimento
-scelto; e
-
-b.
 
 si sono frequentati e superati tutti i corsi obbligatori a scelta necessari per
 acquisire i crediti ECTS richiesti.
@@ -720,23 +707,6 @@ Ulteriori verifiche delle competenze
 Se uno studente ha totalizzato più crediti ECTS di quelli richiesti per l’ottenimento
 del diploma finale, questi vengono riportati separatamente nel compendio delle prestazioni.
 
-19
-20
-21
-
-10
-
-Abrogato dal n. I dell’O del DDPS del 12 mar. 2016, con effetto dal 1° apr. 2016
-(RU 2016 939).
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-
-Ordinanza SUFSM
-
-415.012
-
 Sezione 4: Cicli di studio di perfezionamento
 Art. 32
 I cicli di studio di perfezionamento consentono di ottenere i seguenti crediti ECTS:
@@ -753,11 +723,22 @@ c.
 almeno 60 crediti, per cicli di studio con diploma di master di perfezionamento (Master of Advanced Studies).
 
 Sezione 5: Verifiche delle competenze
-Art. 3322
+Art. 3323
 
 In generale
 
 1 Ogni corso si conclude con una verifica delle competenze.
+23
+
+10
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+Ordinanza SUFSM
+
+415.012
+
 2 Sono considerate verifiche delle competenze:
 
 a.
@@ -781,7 +762,7 @@ alla verifica delle competenze nel relativo corso presuppone il
 rispetto delle regole di frequenza stabilito nel manuale del modulo. Su domanda, la
 direzione degli studi può autorizzare uno studente che non ha rispettato le regole di
 frequenza a presentarsi alla verifica delle competenze se le sue assenze sono scusabili.
-Art. 3423
+Art. 3424
 
 Lingua
 
@@ -791,21 +772,7 @@ state impartite le lezioni.
 2 Se un corso si è tenuto tutto o in parte in inglese, la direzione degli studi può
 
 ammettere o imporre l’inglese come lingua di esame.
-
-22
-23
-
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-
-11
-
-415.012
 Art. 35
-
-Sport e attività fisica
 
 Esaminatori
 
@@ -843,12 +810,22 @@ Valutazione delle verifiche delle competenze; note dei corsi
 2 Tutte le note possono essere suddivise in ventesimi di punto.
 3 Scala delle note:
 
+24
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+11
+
+415.012
 Nota 5.75–6.00
 Nota 5.25–5.70
 Nota 4.75–5.20
 Nota 4.25–4.70
 Nota 4.00–4.20
 Nota 1.00–3.95
+
+Sport e attività fisica
 
 = eccellente
 = ottimo
@@ -880,13 +857,6 @@ Comportamento disonesto
 1 Chi, con mezzi disonesti, cerca di ottenere una valutazione migliore per sé o per
 
 un’altra persona, riceve la menzione «non superato» o la nota 1.
-
-12
-
-Ordinanza SUFSM
-
-415.012
-
 2 Gli esaminatori redigono un rapporto scritto sull’accaduto e ne informano la dire-
 
 zione degli studi affinché possa avviare un eventuale procedimento disciplinare nei
@@ -898,7 +868,7 @@ Nota del modulo
 1 Se un modulo si compone di diversi corsi, la nota del modulo risulta dalla media di
 
 tutte le note dei corsi che lo compongono, ponderata sulla base dei crediti ECTS. Per
-il calcolo si arrotonda a un centesimo di punto.24
+il calcolo si arrotonda a un centesimo di punto.25
 2 Se in un modulo lo studente frequenta più corsi di quelli necessari per ottenere il
 
 minimo necessario di crediti, si considerano i corsi in cui si sono ottenuti i risultati
@@ -913,7 +883,18 @@ e nessun corso è stato valutato con meno di 2.50.
 2 Se il modulo è superato, è assegnato il totale dei crediti ECTS attribuiti allo stesso.
 
 Se il modulo non è superato non è assegnato alcun credito.
+25
+
+12
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+Ordinanza SUFSM
+
 Art. 42
+
+415.012
 
 Documentazione
 
@@ -940,18 +921,7 @@ Ripetizione delle verifiche
 
 quella della prima verifica. Può avere luogo anche sotto forma di una rielaborazione
 della prima verifica delle competenze.
-
-24
-
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-
-13
-
-415.012
 Art. 45
-
-Sport e attività fisica
 
 Esclusione dagli studi
 
@@ -971,15 +941,21 @@ ma in ogni caso per almeno tre anni.
 relativa alla verifica delle competenze deve essere conservata fino allo scadere della
 durata massima degli studi, ma comunque per almeno tre anni.
 
-Capitolo 3: Formazione degli allenatori e altri cicli di formazione25
+13
+
+415.012
+
+Sport e attività fisica
+
+Capitolo 3: Formazione degli allenatori e altri cicli di formazione26
 Art. 47
 
-Formazione degli allenatori26
+Formazione degli allenatori27
 
 1 La SUFSM, in collaborazione con Swiss Olympic e l’Associazione professionale
 
 degli allenatori di sport di prestazione e di sport di punta, offre formazioni per le
-seguenti qualifiche professionali riconosciute dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione:27
+seguenti qualifiche professionali riconosciute dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione:28
 a.
 
 allenatore di sport di prestazione con attestato professionale federale;
@@ -992,38 +968,12 @@ allenatore di sport di punta diplomato.
 
 prestazione e di sport di punta, è l’organizzazione del mondo del lavoro competente
 per emanare i regolamenti di cui all’articolo 28 capoverso 2 della legge federale del
-13 dicembre 200228 sulla formazione professionale.29
-Art. 47a30
+13 dicembre 200229 sulla formazione professionale.30
+Art. 47a31
 
 Altri cicli di formazione
 
 La SUFSM può offrire gli ulteriori cicli di formazione seguenti:
-
-25
-26
-27
-28
-29
-30
-
-14
-
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-RS 412.10
-Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 939).
-
-Ordinanza SUFSM
-
-415.012
-
 a.
 
 formazione in singole discipline sportive per gli studenti delle alte scuole
@@ -1044,6 +994,31 @@ Art. 48
 1 Per i cicli di studio alla SUFSM e per i cicli di formazione destinati agli allenatori
 
 sono percepiti emolumenti.
+26
+27
+28
+29
+30
+31
+
+14
+
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+RS 412.10
+Nuovo testo giusta il n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 939).
+
+Ordinanza SUFSM
+
+415.012
+
 2 Il mancato pagamento o il pagamento ritardato di un emolumento dopo l’avvenuto
 
 richiamo comporta l’esclusione da tutte le attività didattiche e dalle verifiche delle
@@ -1056,41 +1031,25 @@ Art. 49
 Abrogazione del diritto vigente
 
 Sono abrogate:
-
-31
-32
-33
-34
-
 1.
 
-l’ordinanza del 1° giugno 197831 sull’educazione fisica nelle scuole professionali;
+l’ordinanza del 1° giugno 197832 sull’educazione fisica nelle scuole professionali;
 
 2.
 
-l’ordinanza dell’11 dicembre 198732 sulle esigenze minime degli esami di
+l’ordinanza dell’11 dicembre 198733 sulle esigenze minime degli esami di
 diploma federale I e II per maestri di ginnastica e sport;
 
 3.
 
-l’ordinanza del 21 gennaio 199233 che regola le indennità dei corsi di perfezionamento per l’insegnamento della ginnastica e dello sport;
+l’ordinanza del 21 gennaio 199234 che regola le indennità dei corsi di perfezionamento per l’insegnamento della ginnastica e dello sport;
 
 4.
 
-l’ordinanza del DDPS del 14 gennaio 200534 sui cicli di studio di bachelor e
+l’ordinanza del DDPS del 14 gennaio 200535 sui cicli di studio di bachelor e
 di master presso la Scuola universitaria federale dello sport.
 
-[RU 1978 1240, 1998 1833 art. 2 lett. p]
-[RU 1988 243 1063, 1996 3113]
-[RU 1992 492, 1996 3114]
-[RU 2005 487, 2006 4787 n. II, 2007 4299, 2010 3869]
-
-15
-
-415.012
 Art. 50
-
-Sport e attività fisica
 
 Diritto transitorio
 
@@ -1101,7 +1060,7 @@ sempre che siano in grado di dimostrare di aver frequentato un corso post-diplom
 livello universitario o di possedere un’esperienza professionale di almeno cinque
 anni in ambito sportivo. Esse sono autorizzate a utilizzare il titolo «Bachelor of
 Science in Sport della Scuola universitaria federale dello sport Macolin» o «Bachelor of Science in Sports della Scuola universitaria federale dello sport Macolin»
-2 Fino all’entrata in vigore della legge federale del 30 settembre 201135 sulla promo-
+2 Fino all’entrata in vigore della legge federale del 30 settembre 201136 sulla promo-
 
 zione e sul coordinamento del settore universitario svizzero, i diplomi dei cicli di
 studio sono rilasciati congiuntamente dalla SUFSM e dalla Scuola universitaria
@@ -1110,23 +1069,40 @@ professionale di Berna.
 
 momento dell’entrata in vigore della presente ordinanza; per quanti iniziano gli studi
 nel semestre invernale 2012/2013 vale in ogni caso la presente ordinanza.
+
+32
+33
+34
+35
+36
+
+[RU 1978 1240, 1998 1833 art. 2 lett. p]
+[RU 1988 243 1063, 1996 3113]
+[RU 1992 492, 1996 3114]
+[RU 2005 487, 2006 4787 n. II, 2007 4299, 2010 3869]
+FF 2011 6629
+
+15
+
+415.012
+
+Sport e attività fisica
+
 4 Alle persone che al momento dell’entrata in vigore della modifica del 12 marzo
 
-201636 della presente ordinanza hanno già iniziato un ciclo di studio si applica il
-diritto che era in vigore al momento dell’inizio di tale ciclo di studio.37
+201637 della presente ordinanza hanno già iniziato un ciclo di studio si applica il
+diritto che era in vigore al momento dell’inizio di tale ciclo di studio.38
 Art. 51
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-35
-36
 37
+38
 
 16
 
-FF 2011 6629
 RU 2016 939
 Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2016
 (RU 2016 939).
@@ -1135,7 +1111,7 @@ Introdotto dal n. I dell’O del DDPS del 12 mar. 2016, in vigore dal 1° apr. 2
 
 Ordinanza SUFSM
 
-Allegato 138
+Allegato 139
 (art. 24 cpv. 1)
 
 Contenuti del ciclo di studio di bachelor
@@ -1198,7 +1174,7 @@ C.
 Approfondimento nel management dello sport
 «Management dello sport», con corsi su direzione e organizzazione, marketing, eventi sportivi e impianti sportivi.
 
-38
+39
 
 Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
 1° apr. 2016 (RU 2016 939).
@@ -1209,7 +1185,7 @@ Nuovo testo giusta il n. II dell’O del DDPS del 12 mar. 2016, in vigore dal
 
 Sport e attività fisica
 
-Allegato 239
+Allegato 240
 (art. 24 cpv. 2)
 
 Contenuti del ciclo di studio di master
@@ -1281,7 +1257,7 @@ delle risorse, management delle innovazioni e metodi di ricerca nell’economia 
 
 «Periodo di tirocinio», dedicato alla pratica nel management dello sport.
 
-39
+40
 
 18
 

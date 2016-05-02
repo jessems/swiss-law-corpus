@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Ordonnance du DDPS du 3 août 2012 sur la Haute école fédérale de sport de Macolin (Ordonnance sur la HEFSM, O-HEFSM)"
 short: "O-HEFSM"
 lang: "fr"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160401-fr-pdf-a.pdf"
+version: "2016-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Haute école fédérale de sport de Macolin
 415.012
 
 (Ordonnance sur la HEFSM, O-HEFSM)
-du 3 août 2012 (Etat le 1er avril 2016)
+du 3 août 2012 (Etat le 3 mai 2016)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -642,28 +642,7 @@ nus sont définis à l’annexe 1.
 2 La filière master se compose d’études de base et d’une spécialisation. Les contenus
 
 sont définis à l’annexe 2.
-Art. 25
-
-Durée d’études autorisée
-
-1 Dans la filière bachelor, les attestations de compétences requises pour les études de
-
-base doivent être fournies après quatre semestres au maximum. Les attestations de
-compétences requises pour les études spécialisées doivent être fournies après huit
-semestres au maximum.
-2 Dans la filière master, les attestations de compétences requises pour le diplôme
-
-doivent être fournies après huit semestres au maximum.
-3 Dans des cas fondés, la durée d’études autorisée peut être prolongée, sur demande,
-
-de quatre semestres au maximum, et de huit semestres au maximum pour les sportifs
-d’élite en activité.
-4 Les demandes de prolongation doivent être adressées par écrit à la direction des
-
-études au moins trois mois avant l’expiration du délai.
-5 Est exclu des études tout étudiant qui n’a pas fourni les attestations de compétences
-
-dans les délais exigés selon les al. 1 et 2.
+Art. 2518
 Art. 26
 
 Prestations d’études fournies dans d’autres établissements
@@ -671,21 +650,6 @@ Prestations d’études fournies dans d’autres établissements
 1 La direction des études statue sur la reconnaissance des prestations d’études qui
 
 ont été fournies dans d’autres hautes écoles.
-
-16
-17
-
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-9
-
-415.012
-
-Sport et activité physique
-
 2 Les étudiants qui souhaitent suivre, dans le cadre de leurs études, des cours ou des
 
 modules dans une autre haute école doivent préalablement conclure avec la direction
@@ -695,16 +659,37 @@ fourniront.
 
 acquis au moins la moitié des points ECTS exigés à la HEFSM pour l’obtention du
 diplôme de fin d’études, dont ceux pour le travail de bachelor conformément à
-l’annexe 1, let. A, ch. 9, et ceux pour le travail de master conformément à l’annexe 2, let. A, ch. 6.18
-Art. 2719
-Art. 2820
+l’annexe 1, let. A, ch. 9, et ceux pour le travail de master conformément à l’annexe 2, let. A, ch. 6.19
+
+16
+17
+18
+19
+
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
+(RO 2016 939). Erratum du 3 mai 2016 (RO 2016 1281).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+9
+
+415.012
+
+Sport et activité physique
+
+Art. 2720
+Art. 2821
 
 Note finale
 
 La note finale de la filière est la moyenne des notes obtenues dans les modules des
 études de base et de la spécialisation, pondérée par les points ECTS associés à ces
 modules.
-Art. 2921
+Art. 2922
 
 Réussite de la filière d’études
 
@@ -727,13 +712,6 @@ Diplôme et certificat pour les prestations fournies
 diplôme ainsi qu’un certificat indiquant les prestations fournies.
 2 Le diplôme est délivré avec les appréciations suivantes:
 
-18
-19
-20
-21
-
-10
-
 Note 6,00
 
 = summa cum laude
@@ -754,8 +732,22 @@ Note 6,00
 
 = rite
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
+3 Quiconque ne remplit pas les conditions d’obtention du diplôme n’obtient qu’un
+
+relevé de prestations dans lequel figurent les prestations réalisées individuellement.
+Art. 31
+
+Evaluations de compétences supplémentaires
+
+Si un étudiant obtient plus de points ECTS que le nombre requis pour l’obtention du
+diplôme, ceux-ci sont notifiés séparément dans le relevé de prestations.
+
+20
+21
+22
+
+10
+
 Abrogé par le ch. I de l’O du DDPS du 12 mars 2016, avec effet au 1er avr. 2016
 (RO 2016 939).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
@@ -766,16 +758,6 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depu
 415.012
 
 O sur la HEFSM
-
-3 Quiconque ne remplit pas les conditions d’obtention du diplôme n’obtient qu’un
-
-relevé de prestations dans lequel figurent les prestations réalisées individuellement.
-Art. 31
-
-Evaluations de compétences supplémentaires
-
-Si un étudiant obtient plus de points ECTS que le nombre requis pour l’obtention du
-diplôme, ceux-ci sont notifiés séparément dans le relevé de prestations.
 
 Section 4
 
@@ -802,7 +784,7 @@ Section 5
 
 Evaluations de compétences
 
-Art. 3322
+Art. 3323
 
 Généralités
 
@@ -830,17 +812,7 @@ donnée au respect des règles d’assiduité définies dans le livret des modul
 direction des études peut, sur demande, autoriser un étudiant qui n’a pas respecté les
 règles d’assiduité à se présenter à l’évaluation de compétences si ses absences sont
 excusables.
-22
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-11
-
-415.012
-Art. 3423
-
-Sport et activité physique
+Art. 3424
 
 Langue
 
@@ -850,7 +822,20 @@ gnement.
 2 Lorsqu’un cours a été dispensé entièrement ou partiellement en anglais, la direc-
 
 tion des études peut autoriser ou ordonner que la langue d’examen soit l’anglais.
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+11
+
+415.012
 Art. 35
+
+Sport et activité physique
 
 Examinateurs
 
@@ -918,18 +903,6 @@ Note de 1,00 à 3,95
 4 Exceptionnellement, l’évaluation peut être exprimée sous forme des appréciations
 
 «réussi» (> suffisant) ou «non réussi» (< suffisant).
-
-23
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-415.012
-
-O sur la HEFSM
-
 Art. 38
 
 Absences et interruption
@@ -943,6 +916,12 @@ la note 1 ou l’appréciation «non réussi».
 une convocation, les maladies et accidents attestés par un certificat médical ainsi que
 le décès d’un proche.
 3 La direction des études peut accepter d’autres raisons fondées.
+
+12
+
+415.012
+
+O sur la HEFSM
 
 Art. 39
 
@@ -963,7 +942,7 @@ Note de module
 1 Si un module se compose de plusieurs cours, la note de module est la moyenne des
 
 notes obtenues dans tous les cours de ce module, pondérée par les points ECTS
-associés à ces cours. Le calcul est arrondi au centième de point.24
+associés à ces cours. Le calcul est arrondi au centième de point.25
 2 Si un étudiant suit plus de cours qu’il n’est nécessaire pour atteindre le nombre de
 
 points ECTS minimal dans un module, les cours pris en compte sont ceux où il
@@ -990,17 +969,6 @@ Notification des résultats et consultation des dossiers
 1 Les résultats des évaluations de compétences sont notifiés aux étudiants au plus
 
 tard deux mois après la fin de chaque session d’examen.
-24
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-13
-
-415.012
-
-Sport et activité physique
-
 2 Les étudiants ont le droit de consulter leurs dossiers d’examen après la notification
 
 des résultats.
@@ -1013,6 +981,18 @@ Répétition de l’examen
 3 La répétition de l’examen doit avoir lieu dans les limites de la durée totale prévue
 
 pour les études.
+
+25
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+13
+
+415.012
+
+Sport et activité physique
+
 4 Si l’évaluation de compétences est répétée, c’est la meilleure note qui est retenue.
 5 L’examinateur fixe la forme de l’examen à répéter. Celui-ci peut prendre une
 
@@ -1041,35 +1021,20 @@ au moins trois ans.
 
 Chapitre 3
 
-Formation des entraîneurs et autres filières de formation25
+Formation des entraîneurs et autres filières de formation26
 
 Art. 47
 
-Formation des entraîneurs26
+Formation des entraîneurs27
 
 1 La HEFSM propose, en collaboration avec Swiss Olympic et l’association profes-
 
 sionnelle des entraîneurs de sport de performance et de sport d’élite, des formations
 reconnues par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation,
-qui permettent d’obtenir les qualifications professionnelles suivantes:27
+qui permettent d’obtenir les qualifications professionnelles suivantes:28
 a.
-25
-26
-27
-
-14
 
 entraîneur de sport de performance avec brevet fédéral;
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-
-415.012
-
-O sur la HEFSM
 
 b.
 
@@ -1079,8 +1044,31 @@ entraîneur de sport d’élite diplômé.
 
 performance et de sport d’élite, l’organisation du monde du travail compétente pour
 l’édiction des règlements selon l’art. 28, al. 2, de la loi fédérale du 13 décembre
-2002 sur la formation professionnelle28.29
-Art. 47a30
+2002 sur la formation professionnelle29.30
+
+26
+27
+28
+29
+30
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
+1er avr. 2016 (RO 2016 939).
+
+415.012
+
+O sur la HEFSM
+
+Art. 47a31
 
 Autres filières de formation
 
@@ -1126,45 +1114,43 @@ Art. 49
 Abrogation du droit en vigueur
 
 Sont abrogées:
+
+31
+32
+33
+34
+
 1.
 
-28
-29
-30
-31
-
 l’ordonnance du 1er juin 1978 concernant l’éducation physique dans les
-écoles professionelles31;
-
-RS 412.10
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le
-1er avr. 2016 (RO 2016 939).
-Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
-(RO 2016 939).
-[RO 1978 1240, 1998 1833 art. 2 let. p]
-
-15
-
-415.012
-
-Sport et activité physique
+écoles professionelles32;
 
 2.
 
 l’ordonnance du 11 décembre 1987 concernant les exigences minimales des
-examens pour l’obtention des diplômes I et II de maître d’éducation physique32;
+examens pour l’obtention des diplômes I et II de maître d’éducation physique33;
 
 3.
 
-l’ordonnance du 21 janvier 1992 fixant les indemnités des cours de perfectionnement pour l’enseignement de la gymnastique et des sports33;
+l’ordonnance du 21 janvier 1992 fixant les indemnités des cours de perfectionnement pour l’enseignement de la gymnastique et des sports34;
 
+Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1er avr. 2016
+(RO 2016 939).
+[RO 1978 1240, 1998 1833 art. 2 let. p]
+[RO 1988 243, 1996 3113]
+[RO 1992 492, 1996 3114]
+
+15
+
+415.012
 4.
-
-l’ordonnance du DDPS du 14 janvier 2005 sur les filières d’études bachelor
-et master en sport de la haute école fédérale de sport34.
 
 Art. 50
 
+Sport et activité physique
+
+l’ordonnance du DDPS du 14 janvier 2005 sur les filières d’études bachelor
+et master en sport de la haute école fédérale de sport35.
 Droit transitoire
 
 1 Les personnes qui ont obtenu le diplôme de maître ou de maîtresse de sport EFSM
@@ -1177,7 +1163,7 @@ de Macolin in Sport» ou de «Bachelor of Science Haute école fédérale de spo
 Macolin in Sports».
 2 Jusqu’à l’entrée en vigueur de la loi du 30 septembre 2011 sur l’encouragement et
 
-la coordination des hautes écoles35, les diplômes des filières d’études sont délivrés
+la coordination des hautes écoles36, les diplômes des filières d’études sont délivrés
 conjointement par la HEFSM et par la Haute école spécialisée bernoise.
 3 Le droit actuel reste applicable aux personnes qui ont déjà commencé leurs études
 
@@ -1186,25 +1172,21 @@ s’applique dans tous les cas aux personnes qui commencent leurs études au sem
 d’hiver 2012/2013.
 4 Pour les personnes ayant déjà entamé une filière d’études lors de l’entrée en
 
-vigueur de la modification du 12 mars 201636 de la présente ordonnance, le droit
-applicable est le droit qui était en vigueur au début de leurs études dans ladite filière.37
+vigueur de la modification du 12 mars 201637 de la présente ordonnance, le droit
+applicable est le droit qui était en vigueur au début de leurs études dans ladite filière.38
 Art. 51
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
 
-32
-33
-34
 35
 36
 37
+38
 
 16
 
-[RO 1988 243, 1996 3113]
-[RO 1992 492, 1996 3114]
 [RO 2005 487, 2006 4787 ch. II, 2007 4299, 2010 3869]
 FF 2011 6863
 RO 2016 939
@@ -1214,7 +1196,7 @@ Introduit par le ch. I de l’O du DDPS du 12 mars 2016, en vigueur depuis le 1e
 O sur la HEFSM
 
 415.012
-Annexe 138
+Annexe 139
 (art. 24, al. 1)
 
 Contenu des études dans la filière bachelor
@@ -1280,7 +1262,7 @@ Spécialisation en management du sport
 «Management du sport», avec des cours sur la direction et l’organisation, le
 marketing, les événements sportifs et les installations sportives.
 
-38
+39
 
 Nouvelle teneur selon le ch. II de l’O du DDPS du 12 mars 2016, en vigueur depuis le
 1er avr. 2016 (RO 2016 939).
@@ -1291,7 +1273,7 @@ Nouvelle teneur selon le ch. II de l’O du DDPS du 12 mars 2016, en vigueur dep
 
 Sport et activité physique
 
-Annexe 239
+Annexe 240
 (art. 24, al. 2)
 
 Contenu des études dans la filière master
@@ -1359,7 +1341,7 @@ Spécialisation en management du sport
 fédérations sportives à l’échelle internationale, la politique du sport d’élite à
 l’échelle internationale et le management des événements sportifs internationaux.
 
-39
+40
 
 18
 

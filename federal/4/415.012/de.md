@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/566"
 title: "Verordnung des VBS vom 3. August 2012 über die Eidgenössische Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V)"
 short: "EHSM-V"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160401-de-pdf-a.pdf"
+version: "2016-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/566/20160503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-566-20160503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des VBS
 über die Eidgenössische Hochschule für Sport Magglingen
 (EHSM-Verordnung, EHSM-V)
-vom 3. August 2012 (Stand am 1. April 2016)
+vom 3. August 2012 (Stand am 3. Mai 2016)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -615,27 +615,7 @@ Die Inhalte sind in Anhang 1 festgelegt.
 2 Der Masterstudiengang teilt sich auf in ein Grundstudium und eine Vertiefung. Die
 
 Inhalte sind in Anhang 2 festgelegt.
-Art. 25
-
-Zulässige Studiendauer
-
-1 Im Bachelorstudiengang müssen die Kompetenznachweise, die für den Abschluss
-
-des Grundstudiums erforderlich sind, innerhalb von höchstens vier Semestern erbracht werden. Die Kompetenznachweise, die zum Abschluss des Fachstudiums
-erforderlich sind, müssen innerhalb von höchstens acht Semestern erbracht werden.
-2 Im Masterstudiengang müssen die Kompetenznachweise, die für den Abschluss
-
-erforderlich sind, innerhalb von höchstens acht Semestern erbracht werden.
-3 Die zulässige Studiendauer kann auf Gesuch hin aus wichtigen Gründen um ma-
-
-ximal vier Semester, bei aktiven Spitzensportlerinnen und Spitzensportlern um
-maximal acht Semester verlängert werden.
-4 Gesuche sind der Studienleitung mindestens drei Monate vor Ablauf der Frist
-
-schriftlich einzureichen.
-5 Wer die Frist nach den Absätzen 1 und 2 nicht einhält, wird vom Studium ausge-
-
-schlossen.
+Art. 2518
 Art. 26
 
 Anderweitige Studienleistungen
@@ -652,43 +632,50 @@ eine Vereinbarung über die Anerkennung der dort erbrachten Studienleistungen ab
 3 Zum Erwerb der Titel nach Artikel 62 Absatz 3 SpoFöV müssen mindestens die
 
 Hälfte der für den Studienabschluss erforderlichen ECTS-Punkte, darunter diejenigen für die «Bachelorarbeit» nach Anhang 1 Buchstabe A Ziffer 9 und für die «Masterthesis» nach Anhang 2 Buchstabe A Ziffer 6 an der EHSM erworben worden
-sein.18
-Art. 2719
-
-17
-18
-19
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
-1. April 2016 (AS 2016 939).
-
-9
-
-415.012
-Art. 2820
-
-Sport und Bewegung
+sein.19
+Art. 2720
+Art. 2821
 
 Abschlussnote
 
 Die Abschlussnote des Studiengangs errechnet sich aus dem nach ECTS-Punkten
 gewichteten Durchschnitt der Modulnoten des Grundstudiums und der gewählten
 Vertiefung.
-Art. 2921
+Art. 2922
 
 Bestehen des Studiengangs
 
 Den Studiengang hat bestanden, wer:
 a.
 
+17
+18
+19
+20
+21
+22
+
 alle Module des Grundstudiums und der gewählten Vertiefung bestanden
 hat; und
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
+1. April 2016 (AS 2016 939). Berichtigung vom 3. Mai 2016 (AS 2016 1281).
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Aufgehoben durch Ziff. I der V der VBS vom 12. März 2016, mit Wirkung seit
+1. April 2016 (AS 2016 939).
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
 
+9
+
+415.012
 b.
+
+Sport und Bewegung
 
 so viele Wahlpflichtkurse belegt und bestanden hat, wie zum Erwerb der
 notwendigen ECTS-Punkte erforderlich sind.
@@ -737,19 +724,8 @@ Studienabschluss erforderlich sind, so werden diese in der Leistungsübersicht s
 4. Abschnitt: Weiterbildungsstudiengänge
 Art. 32
 Die Weiterbildungsstudiengänge umfassen folgende ECTS-Punkte:
-20
-21
 
 10
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-EHSM-Verordnung
-
-415.012
 
 a.
 
@@ -765,8 +741,12 @@ c.
 Lehrgänge mit Weiterbildungsmasterdiplom (Master of Advanced Studies):
 mindestens 60 ECTS-Kreditpunkte.
 
+EHSM-Verordnung
+
+415.012
+
 5. Abschnitt: Kompetenznachweise
-Art. 3322
+Art. 3323
 
 Allgemeines
 
@@ -791,7 +771,7 @@ für die Zulassung zum Kompetenznachweis im entsprechenden
 Kurs ist die Einhaltung der im Modulhandbuch festgelegten Präsenzregel. Die
 Studienleitung kann Studierende auf Gesuch hin zum Kompetenznachweis zulassen,
 wenn entschuldbare Gründe für die Nichteinhaltung der Präsenzzeiten vorliegen.
-Art. 3423
+Art. 3424
 
 Sprache
 
@@ -810,19 +790,9 @@ Art. 36
 Information zu den Kompetenznachweisen
 
 Die Prüfenden geben den Studierenden rechtzeitig bekannt:
-22
+
 23
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-11
-
-415.012
-
-Sport und Bewegung
+24
 
 a.
 
@@ -844,7 +814,17 @@ e.
 
 wenn Kompetenznachweise öffentlich durchgeführt werden.
 
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+
+11
+
+415.012
 Art. 37
+
+Sport und Bewegung
 
 Bewertung der Kompetenznachweise; Kursnoten
 
@@ -886,26 +866,31 @@ tung zu erreichen versucht, erhält das Prädikat «nicht erfüllt» oder die No
 2 Die Prüfenden halten den Vorfall schriftlich fest und melden ihn der Studienleitung
 
 zur allfälligen Einleitung eines Disziplinarverfahrens gegen die fehlbare Person.
-
-12
-
-EHSM-Verordnung
-
 Art. 40
-
-415.012
 
 Modulnoten
 
 1 Besteht ein Modul aus mehreren Kursen, so errechnet sich die Modulnote aus dem
 
-nach ECTS-Punkten gewichteten Durchschnitt sämtlicher Kursnoten des betreffenden Moduls. Für die Berechnung wird auf 1/100 genau gerundet.24
+nach ECTS-Punkten gewichteten Durchschnitt sämtlicher Kursnoten des betreffenden Moduls. Für die Berechnung wird auf 1/100 genau gerundet.25
 2 Werden in einem Modul von einer oder einem Studierenden mehr Kurse belegt, als
 
 für die Erreichung der Mindestkreditpunkte erforderlich sind, so werden die Kurse
 mit den besten Ergebnissen berücksichtigt. Obligatorische Kurse werden immer
 berücksichtigt.
+
+25
+
+12
+
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+
+EHSM-Verordnung
+
 Art. 41
+
+415.012
 
 Bestehen eines Moduls
 
@@ -948,18 +933,7 @@ werden.
 
 ursprünglichen Form abweichen. Sie kann in Form einer Überarbeitung des ersten
 Kompetenznachweises erfolgen.
-
-24
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-13
-
-415.012
 Art. 45
-
-Sport und Bewegung
 
 Studienausschluss
 
@@ -977,15 +951,21 @@ in jedem Fall aber während mindestens drei Jahren.
 
 ab, so sind die Unterlagen der Kompetenznachweise bis zum Ablauf der Höchststudiendauer, mindestens aber während drei Jahren aufzubewahren.
 
-3. Kapitel: Trainerbildung und weitere Ausbildungsgänge25
+13
+
+415.012
+
+Sport und Bewegung
+
+3. Kapitel: Trainerbildung und weitere Ausbildungsgänge26
 Art. 47
 
-Trainerbildung26
+Trainerbildung27
 
 1 Die EHSM bietet in Zusammenarbeit mit Swiss Olympic und dem Berufsverband
 
 der Trainer im Leistungs- und Spitzensport Ausbildungen zu folgenden vom Staatssekretariat für Bildung, Forschung und Innovation anerkannten Berufsabschlüssen
-an:27
+an:28
 a.
 
 Trainerin und Trainer Leistungssport mit eidgenössischem Fachausweis;
@@ -998,38 +978,12 @@ diplomierte Trainerin und diplomierter Trainer Spitzensport.
 
 im Leistungs- und Spitzensport die zuständige Organisation der Arbeitswelt für den
 Erlass der Regelungen nach Artikel 28 Absatz 2 des Berufsbildungsgesetzes vom
-13. Dezember 200228.29
-Art. 47a30
+13. Dezember 200229.30
+Art. 47a31
 
 Weitere Ausbildungsgänge
 
 Die EHSM kann die folgenden weiteren Ausbildungsgänge anbieten:
-
-25
-26
-27
-28
-29
-30
-
-14
-
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-SR 412.10
-Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
-(AS 2016 939).
-
-EHSM-Verordnung
-
-415.012
-
 a.
 
 Ausbildung von Studierenden an pädagogischen Hochschulen oder von Studierenden eines sportwissenschaftlichen Studiengangs oder einer verwandten Disziplin an universitären Hochschulen in einzelnen Sportfächern;
@@ -1052,6 +1006,31 @@ Art. 48
 die Studiengänge an der EHSM sowie die Lehrgänge der Trainerbildung
 werden Gebühren erhoben.
 
+26
+27
+28
+29
+30
+31
+
+14
+
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+SR 412.10
+Fassung gemäss Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
+(AS 2016 939).
+
+EHSM-Verordnung
+
+415.012
+
 2 Die Nichtbezahlung oder die nach erfolgter Mahnung verspätete Bezahlung einer
 
 Gebühr, führt zum Ausschluss von sämtlichen Lehrveranstaltungen und Kompetenznachweisen im betreffenden Semester.
@@ -1065,41 +1044,25 @@ Art. 49
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-31
-32
-33
-34
-
 1.
 
-die Verordnung vom 1. Juni 197831 über Turnen und Sport an Berufsschulen;
+die Verordnung vom 1. Juni 197832 über Turnen und Sport an Berufsschulen;
 
 2.
 
-die Verordnung vom 11. Dezember 198732 über die Mindestanforderungen
+die Verordnung vom 11. Dezember 198733 über die Mindestanforderungen
 an Prüfungen für die eidgenössischen Turn- und Sportlehrerdiplome I und II;
 
 3.
 
-die Verordnung vom 21. Januar 199233 über Entschädigungen an Fortbildungskurse für Turn- und Sportunterricht.
+die Verordnung vom 21. Januar 199234 über Entschädigungen an Fortbildungskurse für Turn- und Sportunterricht.
 
 4.
 
-die Verordnung des VBS vom 14. Januar 200534 über die Bachelor- und
+die Verordnung des VBS vom 14. Januar 200535 über die Bachelor- und
 Masterstudiengänge Sport an der Eidgenössischen Hochschule für Sport.
 
-[AS 1978 1240, 1998 1833 Art. 2 Bst. p]
-[AS 1988 243, 1996 3113]
-[AS 1992 492, 1996 3114]
-[AS 2005 487, 2006 4787 Ziff. II, 2007 4299, 2010 3869]
-
-15
-
-415.012
 Art. 50
-
-Sport und Bewegung
 
 Übergangsrecht
 
@@ -1111,14 +1074,33 @@ Nachdiplomkurses auf Hochschulstufe oder über eine mindestens fünfjährige Ber
 zu führen.
 2 Bis zum Inkrafttreten des Hochschulförderungs- und Koordinationsgesetzes vom
 
-30. September 201135 werden die Diplome der Studiengänge gemeinsam durch die
+30. September 201136 werden die Diplome der Studiengänge gemeinsam durch die
 EHSM und die Berner Fachhochschule ausgestellt.
 3 Für Personen, die bei Inkrafttreten dieser Verordnung ihr Studium bereits auf-
 
 genommen haben, gilt das bisherige Recht; für Personen, die ihr Studium im Wintersemester 2012/2013 aufnehmen, gilt in jedem Fall die vorliegende Verordnung.
-4 Für Personen, die bei Inkrafttreten der Änderung vom 12. März 201636 dieser
+
+32
+33
+34
+35
+36
+
+[AS 1978 1240, 1998 1833 Art. 2 Bst. p]
+[AS 1988 243, 1996 3113]
+[AS 1992 492, 1996 3114]
+[AS 2005 487, 2006 4787 Ziff. II, 2007 4299, 2010 3869]
+BBl 2011 7455
+
+15
+
+415.012
+
+Sport und Bewegung
+
+4 Für Personen, die bei Inkrafttreten der Änderung vom 12. März 201637 dieser
 Verordnung bereits einen Studiengang begonnen haben, gilt für diesen Studiengang
-das Recht, das bei Beginn des Studiengangs Gültigkeit hatte.37
+das Recht, das bei Beginn des Studiengangs Gültigkeit hatte.38
 
 Art. 51
 
@@ -1126,13 +1108,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-35
-36
 37
+38
 
 16
 
-BBl 2011 7455
 AS 2016 939
 Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
 (AS 2016 939).
@@ -1140,7 +1120,7 @@ Eingefügt durch Ziff. I der V der VBS vom 12. März 2016, in Kraft seit 1. Apri
 EHSM-Verordnung
 
 415.012
-Anhang 138
+Anhang 139
 (Art. 24 Abs. 1)
 
 Studieninhalte des Bachelorstudiengangs
@@ -1203,7 +1183,7 @@ C.
 Vertiefung Sportmanagement
 «Sportmanagement» mit Kursen zu Führung und Organisation, zum Marketing, zu Sportevents und zu Sportanlagen.
 
-38
+39
 
 Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. April 2016
 (AS 2016 939).
@@ -1214,7 +1194,7 @@ Fassung gemäss Ziff. II der V der VBS vom 12. März 2016, in Kraft seit 1. Apri
 
 Sport und Bewegung
 
-Anhang 239
+Anhang 240
 (Art. 24 Abs. 2)
 
 Studieninhalte des Masterstudiengangs
@@ -1285,7 +1265,7 @@ Sporteventmanagement;
 
 «Praktikum» mit einem Praktikum in Sportmanagement.
 
-39
+40
 
 18
 
