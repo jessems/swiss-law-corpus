@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 30.12"
 title: "Règlement concernant la promotion de l'égalité entre femmes et hommes et la prévention des violences domestiques"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/174093/fr"
+version: "2016-05-04"
+source: "https://www.lexfind.ch/tolv/174094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31301"
 format: "pdf"
 ---
@@ -39,6 +39,7 @@ d) la famille;
 e) les assurances et les équipements sociaux;
 f) la sphère politique.
 3 Il œuvre à la prévention des violences, qu’elles soient domestiques, liées au sexe, à l'orientation sexuelle ou à l'identité de genre. (1)
+4 Il œuvre également pour la prévention des discriminations en raison de l'orientation sexuelle et de l'identité de genre. (2)
 Art. 2 (1) Moyens
 Pour mettre en œuvre la politique d'égalité intégrée et la prévention des violences domestiques, le Grand Conseil et le Conseil d'Etat s'appuient sur les organes suivants :
 a) le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques (ci-après : bureau);
@@ -94,11 +95,12 @@ c) d'une représentante ou d'un représentant de chaque parti siégeant au Grand
 d) de 2 représentantes et représentants des organisations professionnelles faîtières du canton, proposés par l'Union des associations patronales genevoises et la Communauté
 genevoise d'action syndicale;
 e) de 3 déléguées et délégués à l'égalité, de la Ville de Genève, de l'Université de Genève et des Hautes écoles du canton de Genève;
-f) d'une représentante ou d’un représentant de l'Association des communes genevoises.
+f) d'une représentante ou d’un représentant de l'Association des communes genevoises;
+g) d'une représentante ou d'un représentant de la Fédération genevoise des associations LGBT. (2)
+
 Art. 8 Mandat
 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition des départements, associations féminines, partis politiques et organisations professionnelles pour
 une période de 5 ans.
-
 Art. 9 Présidence et secrétariat
 1 La commission est présidée par la directrice ou le directeur du bureau. (1)
 2 Le secrétariat de la commission est assuré par le bureau.
@@ -137,6 +139,11 @@ Entrée en vigueur
 
 01.09.2015
 
+27.04.2016
+
+04.05.2016
+
 Modifications :
 1. n. : 3°cons., 4°cons.;
 n.t. : intitulé du règlement, 1/1, 1/3, 2, chap. II, 4, 9/1
+2. n. : 1/4, 7/g
