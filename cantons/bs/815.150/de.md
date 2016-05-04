@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.150"
 title: "Verordnung betreffend ergänzende Beiträge für die Kinderbetreuung in Spielgruppen mit Deutschförderung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.150/versions/2393/show_as_json"
+version: "2016-05-05"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.150/versions/3792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4737"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend ergänzende Beiträge für die Kinderbetreuung in Spielgru
 
 (Spielgruppenbeitragsverordnung; SBV)
 
-Vom 3. August 2010 (Stand 1. Januar 2013)
+Vom 3. August 2010 (Stand 5. Mai 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Anspruch auf ergänzende Beiträge
 
-<sup>1</sup> Erziehungsberechtigte in bescheidenen wirtschaftlichen Verhältnissen, deren Vorschulkind eine Spielgruppe mit qualifizierter spezieller Förderung in Deutsch besucht, erhalten einen ergänzenden Beitrag an die Kosten des Spielgruppenbesuchs.
+<sup>1</sup> Erziehungsberechtigte in bescheidenen wirtschaftlichen Verhältnissen, deren Vorschulkind eine Spielgruppe mit qualifizierter spezieller Förderung in Deutsch besucht, erhalten einen ergänzenden Beitrag an die Kosten des Spielgruppenbesuchs. Davon ausgenommen sind Erziehungsberechtigte, deren Kinder nach den Bestimmungen der Verordnung über die sprachliche Förderung in Deutsch vor der Einschulung zum Besuch einer Einrichtung mit integrierter Sprachförderung verpflichtet wurden. \*
 
 <sup>2</sup> Anspruch haben Erziehungsberechtigte mit Prämienbeiträgen gemäss § 22 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. November 2008.
 
@@ -45,7 +45,7 @@ beschliesst:
 | 10-12 | CHF 6 |
 | 13-18 | CHF 3 |
 
-<sup>2</sup> Die Beiträge für Bezügerinnen und Bezüger von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung werden gemäss der Prämiengruppe 1–2 berechnet.
+<sup>2</sup> Die Beiträge für Bezügerinnen und Bezüger von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung oder von Sozialhilfe werden gemäss der Prämiengruppe 1–2 berechnet. \*
 
 <sup>3</sup> Die Beiträge werden aufgrund des durchschnittlichen vorab vereinbarten monatlichen Spielgruppenbesuchs als Monatsbeiträge festgelegt.
 
@@ -81,12 +81,16 @@ KB 07.08.2010
 |---|---|---|---|---|
 | 03.08.2010 | 09.08.2010 | Erlass | Erstfassung | KB 07.08.2010 |
 | 04.12.2012 | 01.01.2013 | § 1 Abs. 3 | geändert | - |
+| 26.04.2016 | 05.05.2016 | § 1 Abs. 1 | geändert | KB 04.05.2016 |
+| 26.04.2016 | 05.05.2016 | § 2 Abs. 2 | geändert | KB 04.05.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.08.2010 | 09.08.2010 | Erstfassung | KB 07.08.2010 |
+| § 1 Abs. 1 | 26.04.2016 | 05.05.2016 | geändert | KB 04.05.2016 |
 | § 1 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | - |
+| § 2 Abs. 2 | 26.04.2016 | 05.05.2016 | geändert | KB 04.05.2016 |
 
 [^1]: SG 815.100.
