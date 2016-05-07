@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2016-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160126-it-pdf-a.pdf"
+version: "2016-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160508/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,44 +14,49 @@ Traduzione1
 0.732.031
 
 Convenzione
-sulla protezione fisica delle materie nucleari
+sulla protezione fisica delle materie nucleari e degli
+impianti nucleari2 3
 Conclusa a Vienna il 26 ottobre 1979
-Approvata dall’Assemblea federale il 30 settembre 19862
+Approvata dall’Assemblea federale il 30 settembre 19864
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 26 gennaio 2016)
+(Stato 8 maggio 2016)
 
 Gli Stati partecipanti alla presente Convenzione,
-riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi;
-convinti che occorre agevolare la cooperazione internazionale ai fini delle applicazioni pacifiche dell’energia nucleare;
-desiderosi di prevenire i possibili rischi d’ottenimento ed uso illeciti di materie
-nucleari;
-convinti che gli illeciti penali concernenti materie nucleari son motivo di grave
-preoccupazione, onde è urgente prendere appropriati ed efficaci provvedimenti volti
-ad assicurarne la prevenzione, la scoperta e la repressione;
-consapevoli della necessità della cooperazione internazionale per definire, giusta la
-legislazione nazionale di ciascun Partecipante, misure efficaci intese ad assicurare la
-protezione fisica delle materie nucleari;
-certi che la presente Convenzione varrà a facilitare il trasferimento, in piena sicurezza, delle materie nucleari;
-sottolineando parimente l’importanza della protezione fisica delle materie nucleari in
-fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale;
-riconoscendo l’importanza d’assicurare una protezione fisica efficace delle materie
-nucleari impiegate per fini militari, e nella certezza che tali materie sono, e continueranno ad essere, oggetto di una protezione fisica rigorosa,
-hanno convenuto quanto segue:
-
-Art. 1
-Ai fini della presente Convenzione:
-a)
-
-con «materie nucleari» si intende il plutonio, eccetto quello la cui concentrazione isotopica di plutonio 238 supera l’80%, l’uranio arricchito d’uranio
-235 o 233, l’uranio contenente la miscela d’isotopi che si trova in natura in
+riconoscendo il diritto di ogni Stato a sviluppare e a utilizzare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi;
+convinti che occorra agevolare la cooperazione internazionale e il trasferimento di
+tecnologie nucleari ai fini delle applicazioni pacifiche dell’energia nucleare;
+consapevoli del fatto che la protezione fisica riveste un’importanza vitale per la
+tutela della salute pubblica, dell’incolumità, dell’ambiente e della sicurezza nazionale e internazionale;
+consapevoli degli scopi e dei principi dello Statuto delle Nazioni Unite5 circa il
+mantenimento della pace e della sicurezza internazionale, l’impegno a favore di
+rapporti di buon vicinato e di amicizia, e la cooperazione tra gli Stati;
+considerando che, ai sensi del paragrafo 4 dell’articolo 2 dello Statuto delle Nazioni
+Unite, i «Membri devono astenersi nelle loro relazioni internazionali dalla minaccia
+o dall’uso della forza, sia contro l’integrità territoriale o l’indipendenza politica di
+qualsiasi Stato, sia in qualunque altra maniera incompatibile con i fini delle Nazioni
+Unite»;
+memori della Dichiarazione sulle misure intese a eliminare il terrorismo internazionale, allegata alla Risoluzione 49/60 adottata dall’Assemblea generale delle Nazioni
+Unite il 9 dicembre 1994;
+desiderosi di prevenire i possibili rischi di traffico, ottenimento e uso illeciti di
+materie nucleari oppure di sabotaggio di materie e impianti nucleari, e consapevoli
+del fatto che la protezione fisica di dette materie e impianti contro simili atti è divenuta motivo di forte preoccupazione a livello nazionale e internazionale;
 
 RU 1987 505; FF 1985 II 329
 1
 Dal testo originale francese.
 2
+Nuovo testo giusta il n. 1 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+3
+La mod. dell’8 lug. 2005 (RS 0.732.031.1; RU 2016 1487) é inserita nel presente testo ma
+é applicabile unicamente agli Stati che l’hanno ratificata, vedi dunque il relativo campo
+d’applicazione.
+4
 RU 1987 504
+5
+RS 0.120
 
 1
 
@@ -59,7 +64,42 @@ RU 1987 504
 
 Energia nucleare
 
+profondamente preoccupati dalla moltiplicazione nel mondo intero degli atti di
+terrorismo, in tutte le sue forme e manifestazioni, e dalla minaccia del terrorismo
+internazionale e del crimine organizzato;
+certi che la protezione fisica svolga un ruolo importante contro la non proliferazione
+nucleare e la lotta al terrorismo;
+desiderosi di contribuire con la presente Convenzione a rafforzare nel mondo intero
+la protezione fisica delle materie nucleari e degli impianti nucleari utilizzati a scopi
+pacifici;
+certi che i reati concernenti materie e impianti nucleari siano motivo di grave preoccupazione e che sia pertanto urgente prendere appropriati ed efficaci provvedimenti,
+o potenziare i provvedimenti esistenti, per assicurare la prevenzione, la scoperta e la
+repressione di tali reati;
+desiderosi di rafforzare la cooperazione internazionale per definire misure efficaci,
+conformi alla legislazione nazionale di ciascun Partecipante e alla presente Convenzione, per assicurare la protezione fisica delle materie e degli impianti nucleari;
+certi che la presente Convenzione ottimizzerà la sicurezza in materia di utilizzazione, di immagazzinamento e di trasporto delle materie nucleari nonché di gestione
+degli impianti nucleari;
+prendendo atto delle raccomandazioni elaborate a livello internazionale in materia di
+protezione fisica, aggiornate regolarmente e in grado di indicare come ottenere una
+protezione fisica effettiva con i mezzi attuali;
+riconoscendo che una efficace protezione fisica delle materie nucleari e degli impianti nucleari impiegati a fini militari è di competenza dello Stato che possiede tali
+materie e impianti, e nella certezza che tali materie e impianti sono, e continueranno
+a essere, oggetto di una protezione fisica rigorosa,
+hanno convenuto quanto segue:6
+
+Art. 1
+Ai fini della presente Convenzione:
+
+6
+
+2
+
+a)
+
+con «materie nucleari» si intende il plutonio, eccetto quello la cui concentrazione isotopica di plutonio 238 supera l’80%, l’uranio arricchito d’uranio
+235 o 233, l’uranio contenente la miscela d’isotopi che si trova in natura in
 forme diverse da quelle di minerale o residui di minerale, nonché ogni materia contenente uno o più dei detti elementi o isotopi;
+
 b)
 
 con «uranio arricchito in uranio 235 o 233» si intende l’uranio contenente sia
@@ -67,29 +107,226 @@ uranio 235, sia uranio 233, sia ambedue gli isotopi, in una quantità tale che i
 rapporto tra la somma di tali due isotopi e l’isotopo 238 risulti superiore al
 rapporto tra l’isotopo 235 e l’isotopo 238 nell’uranio naturale;
 
+Nuovo testo giusta il n. 2 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
+
 c)
+
+0.732.031
 
 con «trasporto nucleare internazionale» si intende il trasporto di materie nucleari, condizionate per un invio con qualunque modo di trasporto, allorchè
 esso deve valicare le frontiere dello Stato dal cui territorio parte, a contare
 dal punto in cui esce dall’impianto speditore in detto Stato sino al punto in
 cui entra nell’impianto destinatario sul territorio dello Stato di destinazione
-finale.
+finale;
 
-Art. 2
-1. La presente Convenzione si applica alle materie nucleari, destinate a scopi pacifici, in fase di trasporto internazionale.
-2. Eccetto gli articoli 3, 4 e 5 paragrafo 3, la presente Convenzione si applica parimente alle materie nucleari, destinate a scopi pacifici, in fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale.
-3. Prescindendo dagli impegni espressamente contratti dai Partecipanti giusta gli
-articoli elencati nel paragrafo 2 per quanto attiene alle materie nucleari, destinate a
-scopi pacifici, in fase di utilizzazione, immagazzinamento e trasporto sul territorio
-nazionale, nulla, nella presente Convenzione, può essere interpretato come limitativo
-dei diritti sovrani d’uno Stato di utilizzare, immagazzinare e trasportare dette materie
-nucleari sul territorio nazionale.
+d)7 con «impianto nucleare» si intende un impianto (inclusi edifici e attrezzatura) in cui sono fabbricate, elaborate, utilizzate, manipolate, immagazzinate o
+definitivamente smaltite materie nucleari, e in cui danni o malfunzionamenti
+possono causare un’emissione di notevoli quantità di radiazioni o materiali
+radioattivi;
+e)8 con «sabotaggio» si intende qualsiasi atto deliberato contro un impianto
+nucleare oppure contro materie nucleari in fase di utilizzazione, immagazzinamento o trasporto che, direttamente o indirettamente, possa mettere a
+repentaglio la salute e la sicurezza del personale o della collettività, ovvero
+dell’ambiente a causa di un’esposizione a radiazioni o di emissione di materiali radioattivi.
+Art. 1 A9
+Gli obiettivi della presente Convenzione consistono nell’instaurare e mantenere nel
+mondo intero una protezione fisica efficace delle materie nucleari e degli impianti
+nucleari utilizzati a scopi pacifici, nel prevenire e nel combattere ovunque i reati
+relativi a tali materie e impianti e nel facilitare la cooperazione tra gli Stati Partecipanti per raggiungere detti obiettivi.
+Art. 210
+1. La presente Convenzione si applica alle materie nucleari utilizzate a scopi pacifici durante il loro utilizzo, immagazzinamento e trasporto e agli impianti nucleari
+utilizzati a scopi pacifici, tuttavia a condizione che le disposizioni degli articoli 3 e 4
+e del paragrafo 4 dell’articolo 5 della presente Convenzione si applichino a dette
+materie nucleari soltanto durante il trasporto nucleare internazionale.
+2. La responsabilità dell’elaborazione, dell’applicazione e della manutenzione di un
+sistema di protezione fisica sul territorio di un Partecipante incombe interamente a
+questo Stato.
+3. Prescindendo dagli impegni espressamente contratti dai Partecipanti in virtù della
+presente Convenzione, nulla, nella presente Convenzione, dev’essere interpretato
+come limitativo dei diritti sovrani di uno Stato.
+7
+8
+9
+10
+
+Introdotta dal n. 3 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+Introdotta dal n. 3 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+Introdotto dal n. 4 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+Nuovo testo giusta il n. 5 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+3
+
+0.732.031
+
+Energia nucleare
+
+4. a)
+
+Nulla, nella presente Convenzione, modifica gli altri diritti, obblighi e le
+altre responsabilità dei Partecipanti risultanti dal diritto internazionale, in
+particolare dagli scopi e principi dello Statuto delle Nazioni Unite e dal diritto internazionale umanitario.
+
+b)
+
+Le attività delle forze armate durante i conflitti armati, secondo le definizioni
+date a questi termini dal diritto internazionale umanitario, non sono disciplinate dalla presente Convenzione se rientrano nel campo di applicazione del
+diritto internazionale umanitario; le attività svolte dalle forze armate di uno
+Stato nell’esercizio delle loro funzioni ufficiali non sono disciplinate dalla
+presente Convenzione se vigono altre norme del diritto internazionale.
+
+c)
+
+Nulla, nella presente Convenzione, va considerato come un’autorizzazione a
+ricorrere o a minacciare di ricorrere legittimamente alla forza contro materie
+o impianti nucleari utilizzati a scopi pacifici.
+
+d)
+
+Nulla, nella presente Convenzione, giustifica o legittima atti normalmente
+illeciti né preclude perseguimenti in virtù di altre legislazioni.
+
+5. La presente Convenzione non si applica a materie nucleari utilizzate o conservate
+a fini militari o a impianti nucleari contenenti dette materie.
+Art. 2 A11
+1. Ogni Partecipante elabora, applica e mantiene sotto la sua giurisdizione un sistema adeguato di protezione fisica delle materie e impianti nucleari al fine di:
+a)
+
+proteggere contro il furto o l’ottenimento illecito le materie nucleari in fase
+di utilizzazione, immagazzinamento e trasporto;
+
+b)
+
+assicurare l’attuazione di misure rapide e accurate per individuare e,
+all’occorrenza, recuperare materie nucleari mancanti o rubate; se tali materie
+si trovano al di fuori del suo territorio, il Partecipante agisce conformemente
+alle disposizioni di cui all’articolo 5;
+
+c)
+
+proteggere le materie e gli impianti nucleari contro sabotaggi;
+
+d)
+
+attenuare o ridurre il più possibile le conseguenze radiologiche causate da un
+sabotaggio.
+
+2. Per attuare le disposizioni di cui al paragrafo 1, ogni Partecipante:
+
+11
+
+4
+
+a)
+
+elabora e mantiene in vigore un quadro giuridico e normativo per regolamentare la protezione fisica;
+
+b)
+
+istituisce o designa una o più autorità competenti per attuare il suddetto quadro giuridico e normativo;
+
+c)
+
+adotta qualsiasi altro provvedimento necessario per assicurare la protezione
+fisica delle materie e degli impianti nucleari.
+
+Introdotto dal n. 6 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
+
+0.732.031
+
+3. Per adempiere gli obblighi di cui ai paragrafi 1 e 2, ogni Partecipante applica i
+principi di protezione fisica delle materie e degli impianti nucleari definiti qui di
+seguito, senza pregiudicare altre disposizioni della presente Convenzione e nei limiti
+del ragionevole e del possibile:
+Principio A: Responsabilità dello Stato
+La responsabilità dell’elaborazione, dell’applicazione e della manutenzione di un
+sistema di protezione fisica sul territorio di uno Stato incombe interamente a questo
+Stato.
+Principio B: Responsabilità durante il trasporto internazionale
+La responsabilità di uno Stato di assicurare una protezione adeguata delle materie
+nucleari si estende al trasporto internazionale di queste materie finché non è eventualmente trasferita, in buona e debita forma, a un altro Stato.
+Principio C: Quadro giuridico e normativo
+Ogni Stato elabora e mantiene in vigore un quadro giuridico e normativo per regolamentare la protezione fisica. Esso include la definizione di prescrizioni di protezione fisica e la realizzazione di un sistema di valutazione e rilascio di licenze ovvero prevedrà altre procedure per la concessione di autorizzazioni. Esso contempla
+inoltre un sistema di ispezione degli impianti nucleari e del trasporto di materie
+nucleari per garantire l’osservanza delle disposizioni pertinenti e delle condizioni
+d’autorizzazione o degli altri documenti d’autorizzazione e per stabilire i mezzi
+necessari per farle applicare, incluse sanzioni efficaci.
+Principio D: Autorità competente
+Ogni Stato istituisce o designa un’autorità competente per attuare il quadro giuridico
+e normativo e le conferisce le facoltà, le competenze e le risorse finanziarie e umane
+per svolgere i compiti che le sono stati affidati. Lo Stato adotta inoltre i provvedimenti necessari per garantire che le funzioni svolte dall’autorità nazionale competente siano indipendenti da quelle di qualsiasi altro organismo che promuove o utilizza
+energia nucleare.
+Principio E: Responsabilità dei titolari di licenze
+Le responsabilità in materia di attuazione delle varie componenti del sistema di
+protezione fisica sul territorio di uno Stato vanno definite in modo chiaro. Lo Stato
+assicura che la responsabilità dell’attuazione della protezione fisica delle materie e
+degli impianti nucleari ricada in primo luogo sui titolari di licenze o di altri documenti d’autorizzazione (per esempio gestori o speditori).
+Principio F: Cultura della sicurezza
+Tutti gli enti impegnati nell’attuazione della protezione fisica accordano la debita
+priorità allo sviluppo e al mantenimento di una cultura della sicurezza, necessaria
+per assicurare l’effettiva realizzazione della protezione fisica a tutti i livelli dell’ente
+stesso.
+
+5
+
+0.732.031
+
+Energia nucleare
+
+Principio G: Minaccia
+La protezione fisica in uno Stato si fonda sulla valutazione da parte di questo Stato
+della minaccia esistente.
+Principio H: Approccio graduale
+Le disposizioni in materia di protezione fisica vanno stabilite in modo graduale e
+valutando la minaccia esistente, i vantaggi relativi, la natura delle materie nucleari e
+le conseguenze che potrebbero risultare dalla sottrazione non autorizzata di tali
+materie o da un atto di sabotaggio contro materie o impianti nucleari.
+Principio I: Difesa in profondità
+Le disposizioni nazionali in materia di protezione fisica dovrebbero riflettere un
+concetto composto da più livelli e modalità di protezione (in termini strutturali,
+tecnici, di personale od organizzativi) che un eventuale aggressore sarebbe costretto
+a eludere o superare per raggiungere i suoi obiettivi.
+Principio J: Garanzia della qualità
+Per garantire l’osservanza delle disposizioni sulle attività rilevanti ai fini della protezione fisica, sono definiti e attuati una politica e programmi di garanzia della qualità.
+Principio K: Piani di emergenza
+I titolari di licenze e le autorità competenti preparano e testano in modo appropriato
+piani di emergenza per reagire a sottrazioni non autorizzate di materie nucleari o ad
+atti di sabotaggio contro impianti o materie nucleari ovvero a tentativi di compiere
+tali atti.
+Principio L: Riservatezza
+Ogni Stato definisce le disposizioni sulla tutela della riservatezza dei dati la cui
+divulgazione non autorizzata potrebbe compromettere la protezione fisica di materie
+e impianti nucleari.
+4. a)
+
+Il presente articolo non si applica alle materie nucleari che lo Stato decide a
+ragion veduta di non includere nel sistema di protezione fisica di cui al paragrafo 1 per la natura, quantità e vantaggi relativi di tali materie, per le potenziali conseguenze radiologiche o altre conseguenze causate da atti non autorizzati contro le materie e per la valutazione della minaccia esistente.
+
+b)
+
+Le materie nucleari non soggette alle disposizioni del presente articolo in
+virtù della lettera a) vanno protette seguendo i principi di una gestione prudente.
+
 Art. 3
 Ogni Partecipante prende, giusta la legislazione nazionale e il diritto internazionale,
 le necessarie disposizioni affinché, durante un trasporto nucleare internazionale, le
 materie nucleari trovantisi sul suo territorio (o a bordo d’una sua nave o aeromobile
 implicati nel trasporto verso o da quel territorio), vengano, quanto possibile, protette
 conformemente ai livelli definiti nell’allegato I.
+6
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
+
+0.732.031
+
 Art. 4
 1. Ogni Partecipante esporterà materie nucleari, o ne autorizzerà l’esportazione, solo
 dopo aver ricevuto l’assicurazione che dette materie verranno protette, durante il
@@ -100,12 +337,6 @@ verranno protette, durante il trasporto nucleare internazionale, conformemente a
 livelli definiti nell’allegato I.
 3. Ogni Partecipante autorizzerà il transito, sul suo territorio, di materie nucleari
 trasportate, tra Stati impartecipi, per terra o per acqua (oppure sul territorio dei porti
-2
-
-Protezione fisica delle materie nucleari. Conv.
-
-0.732.031
-
 aerei o marittimi) solo dopo aver ricevuto, quanto possibile, l’assicurazione che dette
 materie verranno protette, durante il trasporto nucleare internazionale, conformemente ai livelli definiti nell’allegato I.
 4. Ogni Partecipante, giusta la legislazione nazionale, applicherà i livelli di protezione definiti nell’allegato I alle materie nucleari trasportate, da un punto all’altro
@@ -119,97 +350,178 @@ importatore.
 7. Nulla, nel presente articolo, può venir interpretato come limitativo, in qualunque
 modo, della sovranità e giurisdizione territoriale d’uno Stato, segnatamente quanto al
 suo spazio aereo o al suo mare territoriale.
-Art. 5
-1. I Partecipanti designano, e si comunicano direttamente o tramite l’AIEA, i servizi
-incaricati di assicurare la protezione fisica delle materie nucleari e di coordinare le
-operazioni di ricupero ed intervento in caso di prelievo, impiego o alterazione illeciti
-di materie nucleari o in caso di minaccia credibile di tali atti.
+Art. 512
+1. I Partecipanti designano e si comunicano, direttamente o tramite l’Agenzia internazionale dell’energia atomica, gli organi di collegamento per le questioni concernenti la presente Convenzione.
 2. In caso di furto, furto qualificato o altra illecita forma d’ottenimento di materie
-nucleari, o dì minaccia credibile di tali atti, i Partecipanti, giusta le rispettive legislazioni nazionali, aiuteranno quanto possibile ogni Stato che lo richiedesse a ricuperare e proteggere dette materie. In particolare:
+nucleari, o di minaccia credibile di tali atti, i Partecipanti, conformemente alle rispettive legislazioni nazionali, aiutano per quanto possibile ogni Stato che lo richiede a
+ricuperare e proteggere dette materie. In particolare:
 a)
 
-il Partecipante prenderà le misure necessarie per informare immediatamente
-gli altri Stati, presumibilmente interessati, circa ogni furto, furto qualificato
-od altro illecito ottenimento di materie nucleari, come anche circa ogni credibile minaccia d’un tale atto, nonché per informare del caso le organizzazioni internazionali;
+12
 
-b)
+il Partecipante prende le misure necessarie per informare immediatamente
+gli altri Stati, presumibilmente interessati, di ogni furto, furto qualificato o
+altro illecito ottenimento di materie nucleari, oppure di ogni credibile minac-
 
-i Partecipanti interessati, se del caso, scambieranno informazioni, tra loro o
-con le organizzazioni internazionali, per proteggere le materie nucleari minacciate, verificare l’integrità dei contenitori di spedizione o ricuperare le
-materie nucleari illecitamente prelevate; essi:
-i) coordineranno gli sforzi per via diplomatica od altra via convenuta;
-ii) si presteranno assistenza qualora venisse domandata;
-iii) assicureranno la restituzione delle materie nucleari rubate o prelevate,
-in seguito agli avvenimenti summenzionati.
+Nuovo testo giusta il n. 7 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 
-Le modalità concrete di questa cooperazione verranno definite dai Partecipanti
-interessati.
-
-3
+7
 
 0.732.031
 
 Energia nucleare
 
-3. I Partecipanti si coadiuvano e consultano, ove occorra, direttamente o tramite le
-organizzazioni internazionali, onde ottenere pareri sulla concezione, la manutenzione e il perfezionamento dei sistemi di protezione fisica delle materie nucleari nella
-fase di trasporto internazionale.
-Art. 6
+cia d’un tale atto, nonché per informare, all’occorrenza, l’Agenzia internazionale dell’energia atomica e le organizzazioni internazionali competenti;
+b)
+
+i Partecipanti interessati scambiano informazioni, tra loro o con l’Agenzia
+internazionale dell’energia atomica e le altre organizzazioni internazionali
+competenti, per proteggere le materie nucleari minacciate, per verificare
+l’integrità dei contenitori di spedizione o ricuperare le materie nucleari illecitamente prelevate; essi:
+i) coordinano gli sforzi per via diplomatica o altra via convenuta,
+ii) si prestano assistenza, su richiesta,
+iii) assicurano la restituzione delle materie nucleari rubate o mancanti che
+sono state ricuperate in seguito a uno degli eventi summenzionati.
+
+Le modalità di attuazione di questa cooperazione sono definite dai Partecipanti
+interessati.
+3. In caso di sabotaggio di materie nucleari o di un impianto nucleare, o di minaccia
+credibile di un tale atto, i Partecipanti cooperano in ogni modo possibile, in conformità con la legislazione nazionale e con gli obblighi imposti dal diritto internazionale, secondo le seguenti modalità:
+a)
+
+se un Partecipante è a conoscenza di una credibile minaccia di sabotaggio di
+materie o di un impianto nucleare in un altro Stato, decide le misure da
+prendere per informare immediatamente quest’ultimo e, all’occorrenza,
+l’Agenzia internazionale dell’energia atomica e le altre organizzazioni internazionali competenti, al fine di impedire il sabotaggio;
+
+b)
+
+in caso di sabotaggio di materie o di un impianto nucleari in un Partecipante
+e qualora questi ritenesse che altri Stati rischiano di essere danneggiati da un
+evento di natura radiologica, il Partecipante, senza pregiudicare altri obblighi
+derivanti dal diritto internazionale, prende le misure necessarie per informare
+immediatamente l’altro o gli altri Stati che rischiano di essere danneggiati da
+un evento di natura radiologica e, all’occorrenza, l’Agenzia internazionale
+dell’energia atomica e le altre organizzazioni internazionali competenti, al
+fine di ridurre il più possibile o attenuare le conseguenze radiologiche del
+sabotaggio;
+
+c)
+
+se, in considerazione delle lettere a) e b), un Partecipante chiede assistenza,
+ogni Partecipante a cui è rivolta tale richiesta determina rapidamente e comunica allo Stato richiedente, direttamente o tramite l’Agenzia internazionale dell’energia atomica, se è in grado di fornire l’assistenza richiesta, in che
+misura e a che condizioni;
+
+d)
+
+le attività di cooperazione di cui alle lettere a), b) e c) sono coordinate per
+via diplomatica o altra via convenuta. I Partecipanti interessati decidono
+bilateralmente o multilateralmente come attuare tale cooperazione.
+
+4. I Partecipanti cooperano e si consultano, ove occorra, direttamente o tramite
+l’Agenzia internazionale dell’energia atomica e le altre organizzazioni internazionali
+competenti, onde ottenere pareri sulla concezione, la manutenzione e il perfezionamento dei sistemi di protezione fisica delle materie nucleari nella fase di trasporto
+internazionale.
+8
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
+
+0.732.031
+
+5. Un Partecipante può consultare gli altri Partecipanti e cooperare con essi, ove
+occorra, direttamente o tramite l’Agenzia internazionale dell’energia atomica e le
+altre organizzazioni internazionali competenti, onde ottenere pareri sulla concezione,
+la manutenzione e il perfezionamento del proprio sistema nazionale di protezione
+fisica degli impianti nucleari e delle materie nucleari in fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale e degli impianti nucleari.
+Art. 613
 1. Ogni Partecipante prende le adeguate misure, compatibili con la legislazione
 nazionale, per proteggere il carattere riservato d’ogni informazione ricevuta a titolo
 confidenziale, nel quadro della presente Convenzione, da un altro Partecipante,
 oppure ottenuta durante un’operazione fatta nel quadro della presente Convenzione.
-Allorché i Partecipanti comunicano confidenzialmente informazioni ad enti internazionali, vanno presi adeguati provvedimenti per proteggere la riservatezza.
-2. In virtù della presente Convenzione, i Partecipanti non sono tenuti a fornire
-informazioni che la rispettiva legislazione nazionale non consente di comunicare o
-che pregiudicassero la sicurezza nazionale o la protezione fisica d’altre materie
+Allorché i Partecipanti comunicano confidenzialmente informazioni a organizzazioni internazionali o a Stati che non partecipano alla presente Convenzione, vanno
+presi adeguati provvedimenti per proteggere la riservatezza. Ogni Partecipante
+comunica a terzi informazioni riservate fornite da un altro Partecipante soltanto
+previo consenso di quest’ultimo.
+2. I Partecipanti non sono vincolati dalla presente Convenzione a fornire informazioni che la rispettiva legislazione nazionale non consente di comunicare o che
+pregiudicano la sicurezza nazionale o la protezione fisica di materie o impianti
 nucleari.
 Art. 7
-1. L’esecuzione intenzionale d’uno dei seguenti atti:
+1. L’esecuzione intenzionale di uno dei seguenti atti:
+
+13
+
 a)
 
-ricettazione, detenzione, utilizzazione, cessione, alterazione, alienazione o
-dispersione di materie nucleari, senza averne facoltà e in modo che cagionino, o possano cagionare, morte o lesione grave d’altre persone oppure considerevoli danni ai beni;
+la ricettazione, la detenzione, l’utilizzo, il trasferimento, l’alterazione, la cessione, l’alienazione o la dispersione di materie nucleari, senza la necessaria
+autorizzazione e in modo che cagionino, o possano cagionare, la morte o lesioni gravi di altre persone oppure danni sostanziali a beni o all’ambiente;
 
 b)
 
-furto semplice o qualificato di materie nucleari;
+il furto semplice o qualificato di materie nucleari;
 
 c)
 
-sottrazione, od altra indebita appropriazione, di materie nucleari;
+la sottrazione, o altra indebita appropriazione, di materie nucleari;
 
 d)
 
-estorsione di materie nucleari mediante minacce, ricorso alla forza o altra
-forma d’intimidazione;
+un atto volto a trasportare, inviare o trasferire materie nucleari verso o da
+uno Stato senza l’autorizzazione necessaria;
 
 e)
 
-minaccia:
-i) d’impiegare materie nucleari per uccidere o ferire gravemente altre persone o cagionare danni considerevoli ai beni;
-ii) di commettere un reato di cui al comma b) per costringere una persona
-fisica o giuridica, un ente internazionale o uno Stato a fare o non fare un
-atto;
+un atto diretto contro un impianto nucleare, o volto ad alterare il funzionamento di un impianto nucleare per provocare intenzionalmente la morte o lesioni gravi di altre persone o danni sostanziali a beni o all’ambiente per
+l’esposizione a radiazioni o per la fuoriuscita di sostanze radioattive, eccetto
+che un tale atto non venga eseguito in conformità con il diritto nazionale del
+Partecipante sul cui territorio è situato l’impianto nucleare;
 
 f)
 
-tentativo di commettere un reato di cui nei commi a), b) o c);
+l’estorsione di materie nucleari mediante minacce, ricorso alla forza o altra
+forma d’intimidazione;
+Nuovo testo giusta il n. 8 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 
-g)
-
-partecipazione ad un reato dei commi da a) ad f)
-
-è considerata, da ogni Partecipante, come un illecito punibile in virtù del diritto
-nazionale.
-2. Ogni Partecipante applicherà, ai reati previsti nel presente articolo, pene adeguate, proporzionate alla gravità dei medesimi.
-
-4
-
-Protezione fisica delle materie nucleari. Conv.
+9
 
 0.732.031
 
+Energia nucleare
+
+g)
+
+la minaccia:
+i) di impiegare materie nucleari per causare la morte o lesioni gravi ad altre persone o danni sostanziali a beni o all’ambiente, o commettere un
+reato di cui alla lettera e),
+ii) di commettere un reato di cui alle lettere b) ed e) per costringere una
+persona fisica o giuridica, un’organizzazione internazionale o uno Stato
+a compiere o non compiere un atto;
+
+h)
+
+un tentativo di commettere un reato di cui alle lettere a)–e);
+
+i)
+
+la partecipazione a un reato di cui alle lettere a)–h);
+
+j)
+
+l’organizzazione o l’istigazione di uno dei reati di cui alle lettere a)–h);
+
+k)
+
+un atto che concorre alla commissione di uno dei reati di cui alle lettere a)–
+h) da parte di un gruppo di persone con obiettivi comuni. L’atto è compiuto
+intenzionalmente:
+i) al fine di facilitare l’attività criminale o assecondare gli scopi criminali
+del gruppo, laddove tale attività e scopi implicano la commissione di un
+reato di cui alle lettere a)–g),
+ii) sapendo che il suddetto gruppo intende compiere un reato di cui alle lettere a)–g);
+
+è considerata da ogni Partecipante come un reato punibile in virtù del diritto nazionale.14
+2. Ogni Partecipante applicherà, ai reati previsti nel presente articolo, pene adeguate, proporzionate alla gravità dei medesimi.
 Art. 8
 1. Ogni Partecipante prende le misure eventualmente necessarie per stabilire la
 propria competenza di perseguire i reati, di cui nell’articolo 7, nei seguenti casi:
@@ -231,6 +543,17 @@ qualunque degli Stati competenti giusta il paragrafo I.
 il diritto internazionale, stabilire la propria competenza di perseguire i reati, di cui in
 articolo 7, allorchè, nel trasporto nucleare internazionale, ha il ruolo di esportatore o
 importatore di materie nucleari.
+14
+
+10
+
+Nuovo testo giusta il n. 9 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
+
+0.732.031
+
 Art. 9
 Il Partecipante sul cui territorio trovasi l’autore presunto del reato ricorre, se lo
 ritiene giustificato dalle circostanze, alle misure appropriate consone alla sua legislazione nazionale, detenzione compresa, per assicurare la presenza di detto autore ai
@@ -250,19 +573,38 @@ se riceve un’istanza d’estradizione da un altro Partecipante col quale non a
 stipulato un tale trattato, potrà considerare la presente Convenzione come una base
 giuridica dell’estradizione relativamente ai reati suddetti. L’estradizione resterà
 sottoposta alle altre condizioni previste dalla legislazione dello Stato richiesto.
-
-5
-
-0.732.031
-
-Energia nucleare
-
 3. I Partecipanti che non subordineranno l’estradizione all’esistenza d’un pertinente
 trattato riconosceranno i suddetti reati come motivi d’estradizione tra loro, alle
 condizioni previste dalla legislazione dello Stato richiesto.
 4. Tra i Partecipanti, ognuno dei detti reati va considerato, ai fini dell’estradizione,
 come commesso sia sul luogo d’attuazione sia sul territorio dei Partecipanti tenuti,
 secondo l’articolo 8 paragrafo 1, a stabilire la propria competenza.
+Art. 11 A15
+Ai fini dell’estradizione o dell’assistenza giudiziaria tra Partecipanti, nessuno dei
+reati di cui all’articolo 7 è considerato come reato politico, reato connesso a un reato
+politico o reato ispirato da moventi politici. Pertanto, una richiesta di estradizione o
+di assistenza giudiziaria fondata su un tale reato non può essere respinta per il solo
+motivo che essa riguarda un reato politico, un reato connesso con un reato politico o
+un reato ispirato da moventi politici.
+
+15
+
+Introdotto dal n. 10 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+11
+
+0.732.031
+
+Energia nucleare
+
+Art. 11 B16
+Nessuna disposizione della presente Convenzione dev’essere interpretata nel senso
+di comportare un obbligo di estradizione o di assistenza giudiziaria se il Partecipante
+richiesto ha seri motivi per ritenere che la richiesta di estradizione o di assistenza
+giudiziaria per i reati di cui all’articolo 7 sia stata presentata al fine di perseguire o di
+punire una persona per considerazioni di razza, di religione, di cittadinanza, di
+origine etnica o di opinioni politiche, o che dare seguito a tale richiesta pregiudicherebbe la situazione di quella persona per uno qualsiasi di questi motivi.
 Art. 12
 Ogni persona oggetto d’una procedura, promossa per un reato di cui in articolo 7,
 dovrà beneficiare d’un trattamento equo in tutte le fasi procedurali.
@@ -272,33 +614,43 @@ prova di cui dispongono, necessari all’istruzione. In ogni caso si applicherà
 domande d’assistenza la legge dello Stato richiesto.
 2. Il paragrafo 1 non tocca gli obblighi derivanti da qualunque altro trattato, bi o
 multilaterale, che già regga, o reggerà, totalmente o parzialmente, l’assistenza giudiziaria in materia penale.
+Art. 13 A17
+Nulla, nella presente Convenzione, pregiudica il trasferimento di tecnologia nucleare
+a scopi pacifici, effettuato per potenziare la protezione fisica di materie e impianti
+nucleari.
 Art. 14
 1. Ogni Partecipante informa il depositario circa le leggi e i regolamenti volti ad
 applicare la presente Convenzione. Il depositario trasmette periodicamente queste
 informazioni a tutti i Partecipanti.
 2. Il Partecipante nel cui territorio viene perseguito il presunto autore d’un reato
 comunica, quanto possibile, il risultato agli Stati direttamente interessati. Lo comunicherà, in secondo luogo, anche al depositario, il quale ne informerà tutti i Partecipanti.
-3. Allorché il reato è commesso su materie nucleari, destinate a scopi pacifici, in
-fase di impiego, immagazzinamento o trasporto all’interno del territorio d’un Partecipante, ed allorchè il presunto autore del reato e le materie nucleari rimangono in
-detto territorio, nulla, nella presente Convenzione, può essere interpretato come
-facente obbligo a detto Partecipante di fornire informazioni nelle relative procedure
-penali.
-Art. 15
-Gli allegati della presente Convenzione ne costituiscono parte integrante.
-Art. 16
-1. Cinque anni dopo l’entrata in vigore della presente Convenzione, il depositario
-convocherà una conferenza dei Partecipanti onde esaminarne l’applicazione e valu-
+3. Allorché il reato concerne materie nucleari in fase di utilizzazione, immagazzinamento o di trasporto sul territorio nazionale e sia il presunto autore del reato sia le
+materie nucleari rimangono sul territorio del Partecipante dove il reato è stato com16
+17
 
-6
+12
 
-Protezione fisica delle materie nucleari. Conv.
+Introdotto dal n. 10 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+Introdotto dal n. 11 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008 ed in
+vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
 0.732.031
 
-tare l’efficacia del preambolo, del corpo normativo e degli allegati al lume della
-situazione in atto.
+messo, ovvero allorché un reato concerne un impianto nucleare e il presunto autore
+del reato rimane sul territorio del Partecipante in cui il reato è stato commesso, nulla,
+nella presente Convenzione, può essere interpretato come facente obbligo a detto
+Partecipante di fornire informazioni sulle procedure penali relative a tale reato.18
+Art. 15
+Gli allegati della presente Convenzione ne costituiscono parte integrante.
+Art. 1619
+1. Cinque anni dopo l’entrata in vigore della modifica adottata l’8 luglio 2005, il
+depositario convocherà una conferenza dei Partecipanti per esaminare l’applicazione
+della presente Convenzione e valutare l’efficacia del preambolo, del corpo normativo e degli allegati tenendo conto della situazione a quel momento.
 2. Successivamente, ogni quinquennio almeno, la maggioranza dei Partecipanti
-potrà ottenere la convocazione d’analoghe conferenze, facendone istanza al depositario.
+potrà ottenere la convocazione di analoghe conferenze, facendone istanza al depositario.
 Art. 17
 1. In caso di vertenza tra due o più Partecipanti circa l’interpretazione o l’applicazione della Convenzione, i contendenti si consulteranno per comporre la controversia mediante negoziato o altro mezzo pacifico accettabile da tutte le controparti.
 2. La vertenza, ove non fosse così composta, verrà, a domanda di qualsiasi controparte, convenuta in arbitri o deferita alla Corte internazionale di giustizia per decisione. Qualora, entro i sei mesi successivi alla domanda d’arbitrato, le parti non
@@ -311,6 +663,21 @@ adesione, può dichiarare di non considerarsi vincolato dall’una o dall’altr
 ambedue le procedure di composizione descritte nel paragrafo 2. Gli altri Partecipanti vengono allora svincolati dalla procedura compositiva di cui in paragrafo 2, rispetto al Partecipante che, su di essa, ha formulato la riserva.
 4. Ogni Partecipante che ha formulato una riserva, giusta il paragrafo 3, può in ogni
 momento revocarla mediante notificazione al depositario.
+
+18
+19
+
+Nuovo testo giusta il n. 12 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+Nuovo testo giusta il n. 13 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+13
+
+0.732.031
+
+Energia nucleare
+
 Art. 18
 1. La presente Convenzione è aperta alla firma di tutti gli Stati presso la sede
 dell’AIEA, in Vienna, e presso la sede dell’ONU, in Nuova York, a contare dal 3
@@ -332,12 +699,6 @@ b)
 Dette organizzazioni, nell’ambito della loro competenza e in proprio nome,
 esercitano i diritti e assumono le responsabilità che la presente Convenzione
 assegna ai Partecipanti.
-
-7
-
-0.732.031
-
-Energia nucleare
 
 c)
 
@@ -366,6 +727,12 @@ invitando tutti i Partecipanti ad assistervi, la aprirà trenta giorni almeno do
 di questi inviti. Ogni emendamento adottato in conferenza da una maggioranza dei
 due terzi di tutti i Partecipanti, va comunicato ai medesimi dal depositario, senza
 indugio.
+14
+
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
+
+0.732.031
+
 2. Per ogni Stato che deposita il proprio strumento di ratifica, accettazione o approvazione dell’emendamento, questo entra in vigore il trentesimo giorno dopo la data
 in cui i due terzi dei partecipanti abbiano fatto tale deposito presso il depositario.
 Successivamente l’emendamento entra in vigore, per qualunque altro Partecipante, il
@@ -376,13 +743,6 @@ Art. 21
 iscritto al depositario.
 2. La denuncia prende effetto 180 giorni dopo che il depositario ha ricevuto la
 notifica.
-
-8
-
-Protezione fisica delle materie nucleari. Conv.
-
-0.732.031
-
 Art. 22
 Il depositario notifica senza indugio a tutti i Partecipanti:
 a)
@@ -421,7 +781,7 @@ dell’AIEA, che ne trasmetterà copie certificate a tutti gli Stati.
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione aperta alla firma in Vienna e Nuova York il 3 marzo 1980.
 (Seguono le firme)
 
-9
+15
 
 0.732.031
 
@@ -452,7 +812,7 @@ intrusione o ogni prelievo di materie, non autorizzati.
 
 2. In fase di trasporto nucleare internazionale, vanno applicati i livelli seguenti:
 
-10
+16
 
 a)
 
@@ -474,9 +834,9 @@ ora d’arrivo, nonché la conferma che le materie sono state recapitate in ordi
 
 0.732.031
 
-Protezione fisica delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
-Allegato II
+Allegato II20
 
 Tavola della distribuzione in categorie delle materie nucleari
 Materia
@@ -558,33 +918,37 @@ meno ma
 500 g
 più di 15 g
 Uranio impoverito
-o naturale, torio
-o combustibile
-debolmente arricchito (meno
-del 10% in materie
+o naturale, torio o
+combustibile
+debolmente arricchito (meno del
+10% in materie
 fissili) d) e)
 
 a)
 
 Tutto il plutonio tranne se in concentrazione isotopica superante 80 per cento di plutonio
 238.
-Materie non irradiate in un reattore o materie irradiate in un reattore con livello
-d’irraggiamento uguale o inferiore a 100 rads/h a 1 metro di distanza e senza schermo.
+Materie non irradiate in un reattore o materie irradiate in un reattore con livello d’irraggiamento uguale o inferiore a 1 gray/ora (100 rads/ora) a 1 metro di distanza e senza schermo.
 c) Le quantità non rientranti sotto cat. III e l’uranio naturale dovrebbero venir protetti conformemente ad una prudente pratica gestionale.
 d) Si raccomanda questo livello di protezione, nondimeno gli Stati sono liberi d’assegnare una
 categoria diversa dopo aver valutato circostanze particolari.
 e) Gli altri combustibili che, dato il loro tenore originario in materie fissili, sono classificati in
-categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 100 rads/h a 1 metro
-di distanza e senza schermo.
+categoria I o II prima dell’irradiazione possono passare nella categoria immediatamente inferiore qualora il livello d’irraggiamento del combustibile non superi 1 gray/ora (100
+rads/ora) a 1 metro di distanza e senza schermo.
 b)
 
-11
+20
+
+Aggiornato dai n. 14 e 15 della mod. dell’8 lug. 2005, approvata dall’AF il 13 giu. 2008
+ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
+
+17
 
 0.732.031
 
 Energia nucleare
 
-Campo d’applicazione il 26 gennaio 20163
+Campo d’applicazione il 26 gennaio 201621
 Stati partecipanti
 
 Ratifica
@@ -783,9 +1147,9 @@ Costa d’Avorio
 1987
 2012
 
-3
+21
 
-12
+18
 
 Entrata in vigore
 
@@ -794,9 +1158,7 @@ e 2016 503.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-0.732.031
-
-Protezione fisica delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
 Stati partecipanti
 
@@ -894,6 +1256,8 @@ Lesotho
 23 aprile
 29 settembre
 29 settembre
+
+0.732.031
 
 Entrata in vigore
 
@@ -1031,7 +1395,7 @@ Entrata in vigore
 2004
 2010
 2010
-13
+19
 
 0.732.031
 
@@ -1134,7 +1498,7 @@ Ruanda
 23 novembre
 28 giugno
 
-14
+20
 
 Entrata in vigore
 
@@ -1273,9 +1637,7 @@ Entrata in vigore
 1993
 2002
 
-0.732.031
-
-Protezione fisica delle materie nucleari. Conv.
+Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
 Stati partecipanti
 
@@ -1349,6 +1711,8 @@ Yemen
 9 febbraio
 4 ottobre
 31 maggio
+
+0.732.031
 
 Entrata in vigore
 
@@ -1458,7 +1822,7 @@ Svizzera. Il testo, in inglese, può essere consultato sul sito Internet dell’
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
 
-15
+21
 
 0.732.031
 
@@ -1478,4 +1842,4 @@ Questa obiezione non esclude l’entrata in vigore della Convenzione tra la Sviz
 la Repubblica islamica del Pakistan. La Convenzione entra in vigore integralmente
 tra i due Stati, senza che la Repubblica islamica del Pakistan profitti della riserva.
 
-16
+22

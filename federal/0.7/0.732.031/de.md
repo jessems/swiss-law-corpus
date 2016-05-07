@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2016-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160126-de-pdf-a.pdf"
+version: "2016-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160508/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,39 +15,46 @@ format: "pdf"
 
 Übereinkommen
 über den physischen Schutz von Kernmaterial
+und Kernanlagen2 3
 Abgeschlossen in Wien am 3. März 1980
-Von der Bundesversammlung genehmigt am 30. September 19862
+Von der Bundesversammlung genehmigt am 30. September 19864
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 26. Januar 2016)
+(Stand am 8. Mai 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
 Kernenergie für friedliche Zwecke und ihres berechtigten Interesses an den möglichen Vorteilen der friedlichen Anwendung der Kernenergie,
-überzeugt von der Notwendigkeit, die internationale Zusammenarbeit bei der friedlichen Anwendung der Kernenergie zu erleichtern,
-in dem Wunsch, die möglichen Gefahren der rechtswidrigen Aneignung und Verwendung von Kernmaterial abzuwenden,
-überzeugt, dass Straftaten, die Kernmaterial betreffen, Anlass zu ernster Besorgnis
-geben und dass es dringend notwendig ist, angemessene und wirksame Massnahmen
-zur Verhütung, Aufdeckung und Ahndung solcher Straftaten zu ergreifen,
-im Bewusstsein der Notwendigkeit einer Internationalen Zusammenarbeit zur Festlegung wirksamer Massnahmen zum physischen Schutz von Kernmaterial im Einklang mit dem innerstaatlichen Recht eines jeden Vertragsstaats und mit diesem
-Übereinkommen,
-überzeugt, dass dieses Übereinkommen die sichere Weitergabe von Kernmaterial
-erleichtern sollte,
-unter Hervorhebung auch der Bedeutung des physischen Schutzes von Kernmaterial
-während der innerstaatlichen Nutzung Lagerung und Beförderung,
-in Anerkennung der Bedeutung eines wirksamen physischen Schutzes des für militärische Zwecke genutzten Kernmaterials und davon ausgehend, dass solches Material
-heute und künftig unter strengen physischen Schutz gestellt wird,
-sind wie folgt übereingekommen:
-
-Art. 1
-Im Sinne dieses Übereinkommens bedeutet:
+überzeugt von der Notwendigkeit, die internationale Zusammenarbeit und die Weitergabe von Kerntechnologie für die friedliche Anwendung der Kernenergie zu
+erleichtern,
+eingedenk dessen, dass der physische Schutz für den Schutz der öffentlichen Gesundheit und Sicherheit, den Umweltschutz und die nationale und internationale
+Sicherheit von entscheidender Bedeutung ist,
+eingedenk der Ziele und Grundsätze der Charta5 der Vereinten Nationen betreffend
+die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die Förderung guter Nachbarschaft, freundschaftlicher Beziehungen und der Zusammenarbeit
+zwischen den Staaten,
+in der Erwägung, dass nach Artikel 2 Absatz 4 der Charta der Vereinten Nationen
+«alle Mitglieder in ihren internationalen Beziehungen jede gegen die territoriale
+Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder
+sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder Anwendung von Gewalt» unterlassen,
+unter Hinweis auf die Erklärung über Massnahmen zur Beseitigung des internationalen Terrorismus in der Anlage zu der Resolution der Generalversammlung 49/60
+vom 9. Dezember 1994,
 
 AS 1987 505; BBl 1985 II 361
 1
 Übersetzung des französischen Originaltextes.
 2
+Fassung gemäss Ziff. 1 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+3
+Die Änd. vom 8. Juli 2005 (SR 0.732.031.1; AS 2016 1487) ist im vorliegenden Text
+eingebaut, gilt aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe
+deshalb ihren eigenen Geltungsbereich.
+4
 AS 1987 504
+5
+SR 0.120, A: «Satzung».
 
 1
 
@@ -55,6 +62,50 @@ AS 1987 504
 
 Kernenergie
 
+in dem Wunsch, die möglichen Gefahren des unerlaubten Handels6 mit Kernmaterial, der rechtswidrigen Aneignung und Verwendung solchen Materials und von
+Sabotageakten gegen Kernmaterial und Kernanlagen abzuwenden, und in Anbetracht dessen, dass der physische Schutz gegen solche Handlungen ein immer grösseres nationales und internationales Anliegen ist,
+tief besorgt über die weltweite Eskalation aller Arten und Erscheinungsformen
+terroristischer Handlungen und über die Bedrohungen, die vom internationalen
+Terrorismus und von der organisierten Kriminalität ausgehen,
+überzeugt, dass dem physischen Schutz bei der Unterstützung der Ziele der Nichtverbreitung von Kernwaffen und der Terrorismusbekämpfung grosse Bedeutung
+zukommt,
+in dem Wunsch, durch dieses Übereinkommen einen Beitrag zur weltweiten Stärkung des physischen Schutzes von Kernmaterial und Kernanlagen zu leisten, die für
+friedliche Zwecke genutzt werden,
+überzeugt, dass Straftaten, die Kernmaterial und Kernanlagen betreffen, Anlass zu
+ernster Besorgnis geben und dass es dringend notwendig ist, angemessene und
+wirksame Massnahmen zur Verhütung, Aufdeckung und Ahndung solcher Straftaten
+zu ergreifen oder bereits bestehende derartige Massnahmen zu verstärken,
+in dem Wunsch, die weitere internationale Zusammenarbeit zur Festlegung wirksamer Massnahmen für den physischen Schutz von Kernmaterial und Kernanlagen im
+Einklang mit dem innerstaatlichen Recht eines jeden Vertragsstaats und mit diesem
+Übereinkommen zu verstärken,
+überzeugt, dass dieses Übereinkommen die sichere Nutzung, Lagerung und Beförderung von Kernmaterial und den sicheren Betrieb von Kernanlagen ergänzen sollte7,
+in Anerkennung dessen, dass es auf internationaler Ebene ausgearbeitete Empfehlungen für den physischen Schutz gibt, die von Zeit zu Zeit auf den neuesten Stand
+gebracht werden und richtungweisend darin sein können, wie mit gegenwärtigen
+Möglichkeiten ein wirksamer physischer Schutz erreicht werden kann,
+ebenfalls in Anerkennung dessen, dass der wirksame physische Schutz von militärischen Zwecken dienendem Kernmaterial und Kernanlagen in der Verantwortung des
+Staates liegt, der solches Kernmaterial und solche Kernanlagen besitzt und davon
+ausgehend, dass solches Material und solche Anlagen einem strikten physischen
+Schutz untersteht und weiterhin unterstehen wird,
+sind wie folgt übereingekommen:8
+
+6
+7
+8
+
+2
+
+A: «rechtswidrigen Handels».
+A, D: «soll».
+Fassung gemäss Ziff. 2 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
+
+0.732.031
+
+Art. 1
+Im Sinne dieses Übereinkommens bedeutet:
 a)
 
 «Kernmaterial» Plutonium mit Ausnahme von Plutonium mit einer mehr als
@@ -73,19 +124,235 @@ c)
 «Internationaler Nukleartransport» die Beförderung einer Sendung von
 Kernmaterial mit jeder Art von Transportmittel, die über das Hoheitsgebiet
 des Staates hinausgehen soll, aus dem die Sendung stammt, vom Verlassen
-einer Anlage des Absenders in dem betreffenden Staat bis zur Ankunft in
-einer Anlage des Empfängers im Staat der endgültigen Bestimmung.
+einer Anlage des Absenders in dem betreffenden Staat bis zur Ankunft in einer Anlage des Empfängers im Staat der endgültigen Bestimmung;
 
-Art. 2
+d)9 «Kernanlage» eine Anlage (einschliesslich dazugehöriger Gebäude und Ausrüstung), in der die Herstellung, Verarbeitung, Verwendung, Handhabung,
+Lagerung oder die endgültige Entsorgung von Kernmaterial stattfindet, wenn
+eine Beschädigung der Anlage oder Einwirkungen auf die Anlage zu einer
+erheblichen Strahlenbelastung oder zur Freisetzung erheblicher Mengen
+radioaktiver Stoffe führen könnten;
+e)10 «Sabotageakt» jede gegen eine Kernanlage oder gegen Kernmaterial, das
+genutzt, gelagert oder befördert wird, gerichtete vorsätzliche Handlung, welche die Gesundheit und Sicherheit des Personals oder der Öffentlichkeit oder
+welche die Umwelt durch Strahlenbelastung oder Freisetzung radioaktiver
+Stoffe unmittelbar oder mittelbar gefährden könnte.
+Art. 1 A11
+Die Ziele dieses Übereinkommens sind die Erreichung und Aufrechterhaltung eines
+weltweiten wirksamen physischen Schutzes von für friedliche Zwecke genutztem
+Kernmaterial und für friedliche Zwecke genutzten Kernanlagen, die weltweite
+Verhütung und Bekämpfung von Straftaten im Zusammenhang mit solchem Material und solchen Anlagen sowie die Erleichterung der Zusammenarbeit zwischen den
+Vertragsstaaten für diese Zwecke.
+9
+
+10
+
+11
+
+Eingefügt durch Ziff. 3 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+Eingefügt durch Ziff. 3 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+Eingefügt durch Ziff. 4 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+3
+
+0.732.031
+
+Kernenergie
+
+Art. 212
 1. Dieses Übereinkommen findet auf für friedliche Zwecke genutztes Kernmaterial
-während des internationalen Nukleartransports Anwendung.
-2. Mit Ausnahme der Artikel 3 und 4 und des Artikels 5 Absatz 3 findet dieses
-Übereinkommen auch auf für friedliche Zwecke genutztes Kernmaterial während
-der innerstaatlichen Nutzung, Lagerung und Beförderung Anwendung.
-3. Abgesehen von den nach Massgabe des Absatzes 2, von den Vertragsstaaten
-ausdrücklich übernommenen Verpflichtungen in Bezug auf für friedliche Zwecke
-genutztes Kernmaterial während der innerstaatlichen Nutzung, Lagerung und Beförderung ist dieses Übereinkommen nicht so auszulegen, als berühre es die souveränen
-Rechte eines Staates hinsichtlich der innerstaatlichen Nutzung, Lagerung und Beförderung solchen Kernmaterials.
+während der Nutzung, Lagerung und Beförderung sowie auf für friedliche Zwecke
+genutzte Kernanlagen Anwendung, jedoch unter der Voraussetzung, dass die Artikel 3 und 4 sowie Artikel 5 Absatz 4 des Übereinkommens auf solches Kernmaterial
+nur während des internationalen Nukleartransports Anwendung finden.
+2. Die Verantwortung für die Schaffung, Durchführung und Aufrechterhaltung eines
+Systems des physischen Schutzes innerhalb eines Vertragsstaats liegt allein bei
+diesem Staat.
+3. Abgesehen von den aufgrund dieses Übereinkommens von den Vertragsstaaten
+ausdrücklich übernommenen Verpflichtungen ist dieses Übereinkommen nicht so
+auszulegen, als berühre es die souveränen Rechte eines Staates.
+4. a)
+
+Dieses Übereinkommen berührt nicht die sonstigen Rechte, Verpflichtungen
+und Verantwortlichkeiten, die sich für Vertragsstaaten aus dem Völkerrecht,
+insbesondere den Zielen und Grundsätzen der Charta der Vereinten Nationen
+und dem humanitären Völkerrecht, ergeben.
+
+b)
+
+Die Tätigkeiten von Streitkräften während eines bewaffneten Konflikts im
+Sinne des humanitären Völkerrechts, die von jenem Recht erfasst werden,
+sind von diesem Übereinkommen nicht erfasst; die Tätigkeiten, welche die
+Streitkräfte eines Staates in Erfüllung ihrer dienstlichen Pflichten ausüben,
+sind von diesem Übereinkommen ebenfalls nicht erfasst, soweit sie von anderen Regeln des Völkerrechts erfasst sind.
+
+c)
+
+Dieses Übereinkommen ist nicht so auszulegen, als beinhalte es eine rechtmässige Befugnis zur Anwendung oder Androhung von Gewalt gegen für
+friedliche Zwecke genutztes Kernmaterial oder für friedliche Zwecke genutzte Kernanlagen.
+
+d)
+
+Durch dieses Übereinkommen werden weder ansonsten rechtswidrige Handlungen entschuldigt oder rechtmässig noch wird dadurch die strafrechtliche
+Verfolgung nach anderen Gesetzen verhindert.
+
+5. Dieses Übereinkommen findet keine Anwendung auf für militärische Zwecke
+genutztes oder vorbehaltenes Kernmaterial oder eine dieses Material enthaltende
+Kernanlage.
+Art. 2 A13
+1. Jeder Vertragsstaat wird ein geeignetes System des physischen Schutzes von
+Kernmaterial und Kernanlagen unter seiner Hoheitsgewalt schaffen, durchführen
+und aufrechterhalten mit dem Ziel:
+12
+
+13
+
+4
+
+Fassung gemäss Ziff. 5 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+Eingefügt durch Ziff. 6 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
+
+0.732.031
+
+a)
+
+Kernmaterial während der Nutzung, Lagerung und Beförderung vor Diebstahl oder sonstiger rechtswidriger Aneignung zu schützen;
+
+b)
+
+die Ergreifung umgehender und umfassender Massnahmen zur Lokalisierung und gegebenenfalls Wiederbeschaffung von abhanden gekommenem
+oder gestohlenem Kernmaterial zu gewährleisten; befindet sich das Material
+ausserhalb seines Hoheitsgebiets, so verfährt der betreffende Vertragsstaat in
+Übereinstimmung mit Artikel 5;
+
+c)
+
+Kernmaterial und Kernanlagen vor Sabotageakten zu schützen und
+
+d)
+
+die radiologischen Folgen von Sabotageakten zu mildern oder auf ein Mindestmass zu beschränken.
+
+2. Bei der Durchführung des Absatzes 1 wird jeder Vertragsstaat:
+a)
+
+einen Rahmen für Gesetzgebung und Vollzug14 zur Regelung des physischen Schutzes schaffen und aufrechterhalten;
+
+b)
+
+eine zuständige Behörde oder zuständige Behörden einrichten oder bestimmen, die für die Durchführung des Rahmens für Gesetzgebung und Vollzug
+verantwortlich ist beziehungsweise sind; und
+
+c)
+
+sonstige geeignete Massnahmen treffen, die für den physischen Schutz von
+Kernmaterial und Kernanlagen erforderlich sind.
+
+3. Bei der Erfüllung der Verpflichtungen nach den Absätzen 1 und 2 wendet jeder
+Vertragsstaat unbeschadet anderer Bestimmungen dieses Übereinkommens die
+folgenden Grundsätze des physischen Schutzes von Kernmaterial und Kernanlagen
+an, soweit dies sinnvoll und durchführbar ist:
+Grundsatz A: Verantwortung des Staates
+Die Verantwortung für die Schaffung, Durchführung und Aufrechterhaltung eines
+Systems des physischen Schutzes innerhalb eines Staates liegt allein bei diesem
+Staat.
+Grundsatz B: Verantwortung während des internationalen Transports
+Die Verantwortung eines Staates für die Gewährleistung eines ausreichenden Schutzes von Kernmaterial erstreckt sich so lange auf den internationalen Transport dieses
+Materials, bis die Verantwortung gegebenenfalls einem anderen Staat ordnungsgemäss übertragen wird.
+Grundsatz C: Rahmen für Gesetzgebung und Vollzug
+Der Staat ist verantwortlich für die Schaffung und Aufrechterhaltung eines Rahmens
+für Gesetzgebung und Vollzug zur Regelung des physischen Schutzes. Dieser Rahmen soll die Schaffung anzuwendender Vorschriften für den physischen Schutz
+vorsehen und ein System zur Bewertung und Bewilligung15 oder sonstige Verfahren
+zur Erteilung von Ermächtigungen enthalten. Dieser Rahmen soll ein System zur
+Überprüfung von Kernanlagen und des Nukleartransports enthalten, um feststellen
+14
+15
+
+A: «Vollziehung».
+D: «Genehmigung».
+
+5
+
+0.732.031
+
+Kernenergie
+
+zu können, ob anzuwendende Vorschriften und die Bestimmungen der Bewilligung
+oder des sonstigen Ermächtigungsdokuments eingehalten werden und um Massnahmen zur Durchsetzung der anzuwendenden Vorschriften und Bestimmungen, einschliesslich wirksamer Sanktionen, festzulegen.
+Grundsatz D: Zuständige Behörde
+Der Staat soll eine zuständige Behörde errichten oder bestimmen, die für die Durchführung des Rahmens für Gesetzgebung und Vollzug verantwortlich ist und mit
+entsprechenden Befugnissen, Zuständigkeiten, Finanzmitteln und Personal ausgestattet ist, um die ihr übertragenen Aufgaben zu erfüllen. Der Staat soll Massnahmen
+treffen, um die tatsächliche Unabhängigkeit zwischen den Aufgaben der zuständigen
+Behörde des Staates und den Aufgaben anderer Stellen, die für die Förderung oder
+Nutzung von Kernenergie verantwortlich sind, zu gewährleisten.
+Grundsatz E: Verantwortung des Bewilligungsinhabers16
+Die Verantwortlichkeiten für die Durchführung der verschiedenen Elemente des
+physischen Schutzes innerhalb eines Staates sollen klar festgelegt werden. Der Staat
+soll sicherstellen, dass die Verantwortung für die Durchführung des physischen
+Schutzes von Kernmaterial oder Kernanlagen in erster Linie bei den jeweiligen
+Bewilligungsinhabern oder Inhabern anderer Ermächtigungsdokumente (zum Beispiel Betreibern oder Versendern) liegt.
+Grundsatz F: Sicherungskultur
+Alle an der Durchführung des physischen Schutzes beteiligten Organisationen sollen
+der Sicherungskultur, ihrer Entwicklung und Aufrechterhaltung, welche für die
+wirksame Durchführung des physischen Schutzes in der gesamten Organisation
+erforderlich sind, den gebührenden Vorrang einräumen.
+Grundsatz G: Bedrohung
+Der physische Schutz in einem Staat soll auf der Grundlage der gegenwärtigen
+Bedrohungsbewertung des Staates durchgeführt werden.
+Grundsatz H: Abgestufter Ansatz
+Die Anforderungen des physischen Schutzes sollen auf einem abgestuften Ansatz
+gegründet sein, der die gegenwärtige Bedrohungsbewertung, die relative Attraktivität, die Beschaffenheit des Materials und die mit der unbefugten Verbringung von
+Kernmaterial und mit Sabotageakten gegen Kernmaterial oder Kernanlagen verbundenen möglichen Folgen berücksichtigt.
+Grundsatz I: Verteidigung in der Tiefe
+Die Anforderungen des Staates bezüglich des physischen Schutzes sollen ein Konzept zum Ausdruck bringen, das aus mehreren Ebenen und Methoden (baulichen
+oder sonstigen technischen, personellen und organisatorischen) des Schutzes besteht,
+
+16
+
+6
+
+D: «Genehmigungsinhabers».
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
+
+0.732.031
+
+die von einem Täter zum Erreichen seiner Ziele überwunden oder umgangen werden
+müssen.
+Grundsatz J: Qualitätssicherung
+Eine Qualitätssicherungspolitik und Programme zur Qualitätssicherung sollen erstellt und durchgeführt werden mit dem Ziel, Vertrauen zu vermitteln, dass festgelegte Anforderungen an alle für den physischen Schutz bedeutsamen Tätigkeiten
+erfüllt werden.
+Grundsatz K: Notfallpläne
+Von allen Bewilligungsinhabern und betroffenen Behörden sollen Notfallpläne
+erarbeitet und auf geeignete Weise geübt werden, um auf die unbefugte Verbringung
+von Kernmaterial oder auf Sabotageakte gegen Kernanlagen oder Kernmaterial oder
+Versuche dieser Handlungen reagieren zu können.
+Grundsatz L: Vertraulichkeit
+Der Staat soll Anforderungen zum Schutz der Vertraulichkeit von Informationen
+aufstellen, deren unbefugte Offenlegung den physischen Schutz von Kernmaterial
+und Kernanlagen gefährden könnte.
+4. a)
+
+Dieser Artikel findet keine Anwendung auf Kernmaterial, das nach der
+angemessenen Entscheidung des Vertragsstaats nicht dem nach Absatz 1 geschaffenen System des physischen Schutzes zu unterliegen braucht, wobei
+Beschaffenheit, Menge und relative Attraktivität des Materials sowie die
+möglichen radiologischen und sonstigen Folgen einer gegen das Kernmaterial gerichteten unerlaubten Handlung sowie die gegenwärtige Bewertung der
+in Bezug auf das Material bestehenden Bedrohung berücksichtigt werden.
+
+b)
+
+Kernmaterial, das nach Buchstabe a nicht diesem Artikel unterliegt, soll entsprechend den Grundsätzen einer umsichtigen Betriebsführung geschützt
+werden.
+
 Art. 3
 Jeder Vertragsstaat unternimmt im Rahmen seines innerstaatlichen Rechts und im
 Einklang mit dem Völkerrecht geeignete Schritte, um – soweit praktisch möglich –
@@ -99,11 +366,11 @@ Art. 4
 Kernmaterial nur genehmigen, wenn er die Zusicherung erhalten hat, dass dieses
 Material während des internationalen Nukleartransports in dem in Anhang I beschriebenen Umfang geschützt werden wird.
 
-2
-
-Physischer Schutz von Kernmaterial. Übereink.
+7
 
 0.732.031
+
+Kernenergie
 
 2. Jeder Vertragsstaat wird Kernmaterial aus einem Nichtvertragsstaat nur einführen
 oder eine solche Einfuhr nur genehmigen, wenn er die Zusicherung erhalten hat,
@@ -124,93 +391,183 @@ als Einfuhrstaat an dem Transport beteiligt ist.
 7. Dieser Artikel ist nicht so auszulegen, als berühre er in irgendeiner Weise die
 territoriale Souveränität und Hoheitsgewalt eines Staates einschliesslich derjenigen
 über seinen Luftraum und seine Hoheitsgewässer.
-Art. 5
-1. Die Vertragsstaaten bestimmen ihre zentrale Behörde und Verbindungsstelle, die
-für den physischen Schutz von Kernmaterial sowie für die Koordinierung von Wiederbeschaffungs- und Gegenmassnahmen bei unbefugter Verbringung, Verwendung
-oder Veränderung von Kernmaterial oder im Fall der glaubhaften Androhung einer
-solchen Tat zuständig ist, und geben sie einander unmittelbar oder über die Internationale Atomenergie-Organisation bekannt.
+Art. 517
+1. Die Vertragsstaaten bestimmen ihre Verbindungsstelle für in den Geltungsbereich dieses Übereinkommens fallende Angelegenheiten und geben sie einander
+unmittelbar oder über die Internationale Atomenergie-Organisation bekannt.
 2. Bei Diebstahl, Raub oder sonstiger rechtswidriger Aneignung von Kernmaterial
 oder im Fall der glaubhaften Androhung einer solchen Tat gewähren die Vertragsstaaten in Übereinstimmung mit ihrem innerstaatlichen Recht jedem Staat, der
 darum ersucht, im weitestmöglichen Umfang Zusammenarbeit und Unterstützung
-bei der Wiederbeschaffung und beim Schutz dieses Materials. Insbesondere
+bei der Wiederbeschaffung und beim Schutz dieses Materials. Insbesondere:
 a)
 
-unternimmt jeder Vertragsstaat geeignete Schritte, um andere Staaten, die
-ihm betroffen erscheinen, so bald wie möglich von dem Diebstahl, dem
-Raub oder der sonstigen rechtswidrigen Aneignung von Kernmaterial oder
-der glaubhaften Androhung einer solchen Tat zu unterrichten und gegebenenfalls internationale Organisationen zu unterrichten;
+17
 
-3
+8
+
+unternimmt jeder Vertragsstaat geeignete Massnahmen, um andere Staaten,
+die ihm betroffen erscheinen, so bald wie möglich von dem Diebstahl, dem
+Raub oder der sonstigen rechtswidrigen Aneignung von Kernmaterial oder
+der glaubhaften Androhung einer solchen Tat zu unterrichten und gegebe-
+
+Fassung gemäss Ziff. 7 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
 0.732.031
+
+nenfalls die Internationale Atomenergie-Organisation und andere einschlägige internationale Organisationen zu unterrichten;
 b)
+
+tauschen die betroffenen Vertragsstaaten dabei gegebenenfalls untereinander, mit der Internationalen Atomenergie-Organisation und mit anderen einschlägigen internationalen Organisationen Informationen aus, um bedrohtes
+Kernmaterial zu schützen, die Unversehrtheit von Versandbehältern zu prüfen oder rechtswidrig angeeignetes Kernmaterial wiederzubeschaffen, und:
+i) koordinieren ihre Massnahmen auf diplomatischem und anderem vereinbarten Weg,
+ii) leisten auf Ersuchen Unterstützung,
+iii) sorgen für die Rückgabe wiederbeschafften Kernmaterials, das gestohlen worden oder als Folge der oben genannten Ereignisse abhanden gekommen war.
+
+Die Art der Durchführung dieser Zusammenarbeit wird von den betroffenen Vertragsstaaten bestimmt.
+3. Bei Sabotageakten gegen Kernmaterial oder gegen eine Kernanlage oder im Fall
+der glaubhaften Androhung einer solchen Tat arbeiten die Vertragsstaaten in Übereinstimmung mit ihrem innerstaatlichen Recht und im Einklang mit ihren einschlägigen Verpflichtungen nach dem Völkerrecht im weitestmöglichen Umfang wie
+folgt zusammen:
+a)
+
+Hat ein Vertragsstaat Kenntnis von einer glaubhaften Androhung eines
+Sabotageakts gegen Kernmaterial oder gegen eine Kernanlage in einem anderen Staat, so beschliesst er geeignete Massnahmen, die zu treffen sind, um
+den betreffenden Staat so bald wie möglich und gegebenenfalls auch die
+Internationale Atomenergie-Organisation und andere einschlägige internationale Organisationen von dieser Androhung zu unterrichten, mit dem Ziel,
+den Sabotageakt zu verhindern;
+
+b)
+
+ist im Fall eines Sabotageakts gegen Kernmaterial oder gegen eine Kernanlage in einem Vertragsstaat dieser Staat der Ansicht, dass andere Staaten
+wahrscheinlich radiologisch betroffen sind, so trifft er unbeschadet seiner
+sonstigen Verpflichtungen nach dem Völkerrecht geeignete Massnahmen,
+um den Staat oder die Staaten, die wahrscheinlich radiologisch betroffen
+sind, so bald wie möglich und gegebenenfalls auch die Internationale Atomenergie-Organisation und andere einschlägige internationale Organisationen
+zu unterrichten, mit dem Ziel, die radiologischen Folgen eines solchen Sabotageakts auf ein Mindestmass zu beschränken oder zu mildern;
+
+c)
+
+ersucht ein Vertragsstaat im Zusammenhang mit den Buchstaben a und b um
+Unterstützung, so trifft jeder Vertragsstaat, an den ein solches Unterstützungsersuchen gerichtet wird, umgehend eine Entscheidung und teilt dem
+ersuchenden Vertragsstaat unmittelbar oder über die Internationale Atomenergie-Organisation mit, ob er in der Lage ist, die erbetene Unterstützung
+zu leisten, und in welchem Umfang und zu welchen Bedingungen die Unterstützung geleistet werden kann;
+
+9
+
+0.732.031
+d)
 
 Kernenergie
 
-tauschen die betroffenen Vertragsstaaten gegebenenfalls untereinander oder
-mit internationalen Organisationen Informationen aus, um bedrohtes Kernmaterial zu schützen, die Unversehrtheit von Versandbehältern zu prüfen
-oder rechtswidrig angeeignetes Kernmaterial wiederzubeschaffen, und
-i) koordinieren ihre Massnahmen auf diplomatischem und anderem vereinbarten Weg;
-ii) leisten auf Ersuchen Unterstützung;
-iii) sorgen für die Rückgabe gestohlenen oder als Folge der oben genannten
-Ereignisse abhanden gekommenen Kernmaterials.
+die Koordinierung der Zusammenarbeit nach den Buchstaben a–c erfolgt auf
+diplomatischem oder anderem vereinbarten Weg. Die Art der Durchführung
+dieser Zusammenarbeit wird von den betroffenen Vertragsstaaten auf zweioder mehrseitiger Grundlage bestimmt.
 
-Die Art der Durchführung dieser Zusammenarbeit wird von den betroffenen Vertragsstaaten bestimmt.
-3. Die Vertragsstaaten arbeiten zusammen und konsultieren einander gegebenenfalls
-unmittelbar oder über internationale Organisationen, um Anleitungen für die Ausgestaltung, Aufrechterhaltung und Verbesserung von Systemen des physischen Schutzes von Kernmaterial während des internationalen Transports zu erhalten.
-Art. 6
-1. Die Vertragsstaaten treffen im Einklang mit ihrem innerstaatlichen Recht geeignete Massnahmen, um die Vertraulichkeit aller Informationen zu schützen, die sie
+4. Die Vertragsstaaten arbeiten zusammen und konsultieren einander, soweit erforderlich, unmittelbar oder über die Internationale Atomenergie-Organisation oder
+andere einschlägige internationale Organisationen, um Anleitungen für die Ausgestaltung, Aufrechterhaltung und Verbesserung von Systemen des physischen Schutzes von Kernmaterial während des internationalen Transports zu erhalten.
+5. Ein Vertragsstaat kann, soweit erforderlich, andere Vertragsstaaten unmittelbar
+oder über die Internationale Atomenergie-Organisation oder andere einschlägige
+internationale Organisationen konsultieren und mit ihnen zusammenarbeiten, um
+von ihnen Anleitungen für die Ausgestaltung, Aufrechterhaltung und Verbesserung
+seines nationalen Systems des physischen Schutzes von Kernmaterial bei der innerstaatlichen Nutzung, Lagerung und Beförderung und von Kernanlagen zu erhalten.
+Art. 618
+1. Die Vertragsstaaten treffen im Einklang mit ihrem innerstaatlichen Recht geeignete Massnahmen, um die Vertraulichkeit aller Informationen zu wahren, die sie
 aufgrund dieses Übereinkommens vertraulich von einem anderen Vertragsstaat oder
 durch die Teilnahme an einer zur Durchführung dieses Übereinkommens vollzogenen Massnahme erhalten. Stellen Vertragsstaaten internationalen Organisationen
-Informationen vertraulich zur Verfügung, so werden Schritte unternommen, damit
-die Vertraulichkeit solcher Informationen gewahrt wird.
+oder Staaten, die nicht Vertragspartei dieses Übereinkommens sind, Informationen
+vertraulich zur Verfügung, so werden Massnahmen unternommen, damit die Vertraulichkeit solcher Informationen gewahrt wird. Ein Vertragsstaat, der von einem
+anderen Vertragsstaat vertraulich Informationen erhalten hat, darf diese Informationen Dritten nur mit Zustimmung des anderen Vertragsstaats zur Verfügung stellen.
 2. Die Vertragsstaaten sind durch dieses Übereinkommen nicht verpflichtet, Informationen zur Verfügung zu stellen, welche sie aufgrund innerstaatlichen Rechts
 nicht mitteilen dürfen oder welche die Sicherheit des betreffenden Staates oder den
-physischen Schutz von Kernmaterial gefährden würden.
+physischen Schutz von Kernmaterial oder von Kernanlagen gefährden würden.
 Art. 7
-1. Die vorsätzliche Begehung
+1. Die vorsätzliche Begehung:
 
-4
+18
+
+10
 
 a)
 
 einer Handlung ohne rechtmässige Befugnis, die in dem Empfang, dem Besitz, der Verwendung, der Weitergabe, der Veränderung, der Beseitigung
 oder der Verbreitung von Kernmaterial besteht und die den Tod oder eine
-schwere Körperverletzung eines anderen oder bedeutenden Sachschaden
-verursacht oder geeignet ist, diese Folgen zu verursachen.
+schwere Körperverletzung eines anderen oder bedeutende Sach- oder Umweltschäden verursacht oder geeignet ist, diese Folgen zu verursachen;
 
 b)
 
-eines Diebstahls oder Raubes von Kernmaterial,
+eines Diebstahls oder Raubes von Kernmaterial;
 
-c)
+Fassung gemäss Ziff. 8 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
 
-einer Unterschlagung, einer Veruntreuung oder eines betrügerischen Erlangens von Kernmaterial,
-
-d)
-
-einer Handlung, die in einem Fordern von Kernmaterial durch Androhung
-oder Anwendung von Gewalt oder durch eine andere Form der Einschüchterung besteht,
-
-Physischer Schutz von Kernmaterial. Übereink.
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
 0.732.031
 
+c)
+
+einer Unterschlagung, einer Veruntreuung oder eines betrügerischen Erlangens von Kernmaterial;
+
+d)
+
+einer Handlung, die in dem Befördern, Versenden oder Verbringen von
+Kernmaterial in einen Staat beziehungsweise aus einem Staat ohne rechtmässige Befugnis besteht;
+
 e)
 
-einer Drohung,
-i) Kernmaterial dazu zu verwenden, den Tod oder eine schwere Körperverletzung eines anderen oder bedeutenden Sachschaden zu verursachen, oder
-ii) eine unter Buchstabe b beschriebene Straftat zu begehen, um eine natürliche oder juristische Person, eine internationale Organisation oder einen Staat zu einer Handlung oder Unterlassung zu zwingen,
+einer gegen eine Kernanlage gerichteten oder auf den Betrieb einer Kernanlage einwirkenden Handlung, bei welcher der Täter vorsätzlich den Tod oder
+eine schwere Körperverletzung eines anderen oder bedeutende Sach- oder
+Umweltschäden durch Strahlenbelastung oder Freisetzung radioaktiver Stoffe verursacht oder bei der er Kenntnis davon hat, dass sie geeignet ist, diese
+Folgen zu verursachen, es sei denn, die Handlung wird im Einklang mit dem
+innerstaatlichen Recht des Vertragsstaats vorgenommen, in dessen Hoheitsgebiet sich die Kernanlage befindet;
 
 f)
 
-eines Versuchs einer unter Buchstabe a, b oder c beschriebenen Straftat und
+einer Handlung, die in einem Fordern von Kernmaterial durch Androhung
+oder Anwendung von Gewalt oder durch eine andere Form der Einschüchterung besteht;
 
 g)
 
-einer Teilnahmehandlung an einer unter den Buchstaben a-f beschriebenen
-Straftat
-wird von jedem Vertragsstaat nach innerstaatlichem Recht mit Strafe bedroht.
+einer Drohung:
+i) Kernmaterial dazu zu verwenden, den Tod oder eine schwere Körperverletzung eines anderen oder bedeutende Sach- oder Umweltschäden
+zu verursachen oder die unter Buchstabe e beschriebene Straftat zu begehen, oder
+ii) eine unter den Buchstaben b und e beschriebene Straftat zu begehen,
+um eine natürliche oder juristische Person, eine internationale Organisation oder einen Staat zu einer Handlung oder Unterlassung zu zwingen;
+
+h)
+
+eines Versuchs einer unter den Buchstaben a–e beschriebenen Straftat;
+
+i)
+
+einer Teilnahmehandlung an einer unter den Buchstaben a–h beschriebenen
+Straftat;
+
+j)
+
+einer Handlung einer Person, die eine unter den Buchstaben a–h beschriebene Straftat organisiert oder andere Personen anweist, eine solche Straftat zu
+begehen; und
+
+k)
+
+einer Handlung, die zur Begehung einer unter den Buchstaben a–h beschriebenen Straftat durch eine Gruppe von mit einem gemeinsamen Ziel handelnden Personen beiträgt; eine derartige Handlung muss vorsätzlich sein und
+entweder:
+i) zu dem Zweck vorgenommen werden, die kriminelle Tätigkeit oder das
+kriminelle Ziel der Gruppe zu fördern, sofern diese Tätigkeit oder dieses Ziel die Begehung einer unter den Buchstaben a bis g beschriebenen
+Straftat beinhaltet; oder
+ii) in Kenntnis des Vorsatzes der Gruppe, eine unter den Buchstaben a–g
+beschriebene Straftat zu begehen, vorgenommen werden;
+
+11
+
+0.732.031
+
+Kernenergie
+
+wird von jedem Vertragsstaat nach innerstaatlichem Recht mit Strafe bedroht.19
 2. Jeder Vertragsstaat bedroht die in diesem Artikel beschriebenen Straftaten mit
 angemessenen Strafen, welche die Schwere der Tat berücksichtigen.
 Art. 8
@@ -236,18 +593,24 @@ Anbetracht der Umstände für gerechtfertigt, so trifft er nach seinem innerstaa
 Recht geeignete Massnahmen einschliesslich der Verhaftung, um die Anwesenheit
 des Verdächtigen zum Zweck der Strafverfolgung oder der Auslieferung sicherzustellen.
 Die nach diesem Artikel getroffenen Massnahmen werden den Staaten, die verpflichtet sind, ihre Gerichtsbarkeit nach Artikel 8 zu begründen, und soweit angebracht allen anderen betroffenen Staaten unverzüglich notifiziert.
-
-5
-
-0.732.031
-
-Kernenergie
-
 Art. 10
 Der Vertragsstaat, in dessen Hoheitsgebiet sich der Verdächtige befindet, hat, wenn
 er ihn nicht ausliefert, den Fall ohne irgendeine Ausnahme und ohne unangemessene
 Verzögerung seinen zuständigen Behörden zum Zweck der Strafverfolgung in einem
 Verfahren nach seinem Recht zu unterbreiten.
+
+19
+
+12
+
+Fassung gemäss Ziff. 9 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
+
+0.732.031
+
 Art. 11
 1. Die in Artikel 7 genannten Straftaten gelten als in Jeden zwischen Vertragsstaaten bestehenden Auslieferungsvertrag aufgenommene, der Auslieferung unterliegende Straftaten. Die Vertragsstaaten verpflichten sich, diese Straftaten als der Auslieferung unterliegende Straftaten in jeden künftig zwischen ihnen zu schliessenden
 Auslieferungsvertrag aufzunehmen.
@@ -262,6 +625,37 @@ Bedingungen an.
 4. Diese Straftaten werden für die Zwecke der Auslieferung zwischen Vertragsstaaten so behandelt, als seien sie nicht nur an dem Ort, an dem sie sich ereignet haben,
 sondern auch in den Hoheitsgebieten der Vertragsstaaten begangen worden, die
 verpflichtet sind, ihre Gerichtsbarkeit nach Artikel 8 Absatz 1 zu begründen.
+Art. 11 A20
+Für die Zwecke der Auslieferung oder der Rechtshilfe wird keine der in Artikel 7
+genannten Straftaten als politische Straftat, als eine mit einer politischen Straftat
+zusammenhängende oder als eine auf politischen Beweggründen beruhende Straftat
+angesehen. Folglich darf ein Ersuchen um Auslieferung oder Rechtshilfe, das auf
+einer solchen Straftat beruht, nicht allein mit der Begründung abgelehnt werden,
+dass es sich um eine politische Straftat, um eine mit einer politischen Straftat zusammenhängende oder um eine auf politischen Beweggründen beruhende Straftat
+handle.
+Art. 11 B21
+Dieses Übereinkommen ist nicht so auszulegen, als enthalte es eine Verpflichtung
+zur Auslieferung oder Rechtshilfe, wenn der ersuchte Vertragsstaat ernstliche Gründe für die Annahme hat, dass das Auslieferungsersuchen wegen in Artikel 7 genannter Straftaten oder das Ersuchen um Rechtshilfe in Bezug auf solche Straftaten
+gestellt worden ist, um eine Person wegen ihrer Rasse, ihrer Religion, ihrer Staatsangehörigkeit, ihrer ethnischen Herkunft oder ihrer politischen Anschauungen zu
+20
+
+21
+
+Eingefügt durch Ziff. 10 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+Eingefügt durch Ziff. 10 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+13
+
+0.732.031
+
+Kernenergie
+
+verfolgen oder zu bestrafen, oder dass die Lage dieser Person aus einem dieser
+Gründe erschwert werden könnte, wenn dem Ersuchen stattgegeben würde.
 Art. 12
 Jedem, gegen den ein Verfahren wegen einer der in Artikel 7 genannten Straftaten
 durchgeführt wird, ist während des gesamten Verfahrens eine gerechte Behandlung
@@ -273,13 +667,9 @@ ersuchten Staates anzuwenden.
 2. Absatz 1 lässt Verpflichtungen aufgrund eines anderen zwei- oder mehrseitigen
 Vertrags unberührt, der ganz oder teilweise die Rechtshilfe in Strafsachen regelt
 oder regeln wird.
-
-6
-
-Physischer Schutz von Kernmaterial. Übereink.
-
-0.732.031
-
+Art. 13 A22
+Dieses Übereinkommen lässt die Weitergabe von Kerntechnologie für friedliche
+Zwecke, die zur Stärkung des physischen Schutzes von Kernmaterial und Kernanlagen erfolgt, unberührt.
 Art. 14
 1. Jeder Vertragsstaat unterrichtet den Depositar von seinen Gesetzen und sonstigen
 Vorschriften, die diesem Übereinkommen Wirksamkeit verleihen. Der Depositar
@@ -288,17 +678,33 @@ Vorschriften, die diesem Übereinkommen Wirksamkeit verleihen. Der Depositar
 Möglichkeit den Ausgang des Verfahrens zunächst den unmittelbar betroffenen
 Staaten mit. Der Vertragsstaat teilt den Ausgang des Verfahrens auch dem Depositar
 mit, und dieser unterrichtet alle Staaten.
-3. Bezieht sich eine Straftat auf für friedliche Zwecke genutztes Kernmaterial
-während der innerstaatlichen Nutzung, Lagerung oder Beförderung und bleiben
-sowohl der Verdächtige als auch das Kernmaterial im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen wurde, so ist dieses Übereinkommen nicht so
-auszulegen, als sei dieser Vertragsstaat genötigt, Informationen über das sich aus
-einer solchen Straftat ergebende Strafverfahren zur Verfügung zu stellen.
+3. Bezieht sich eine Straftat auf Kernmaterial während der innerstaatlichen Nutzung, Lagerung oder Beförderung und bleiben sowohl der Verdächtige als auch das
+Kernmaterial im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen
+wurde, oder bezieht sich eine Straftat auf eine Kernanlage und der Verdächtige
+bleibt im Hoheitsgebiet des Vertragsstaats, in dem die Straftat begangen wurde, so
+ist dieses Übereinkommen nicht so auszulegen, als sei dieser Vertragsstaat genötigt,
+
+22
+
+14
+
+Eingefügt durch Ziff. 11 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
+
+0.732.031
+
+Informationen über das sich aus einer solchen Straftat ergebende Strafverfahren zur
+Verfügung zu stellen.23
 Art. 15
 Die Anhänge sind Bestandteil dieses Übereinkommens.
-Art. 16
-1. Der Depositar beruft fünf Jahre nach Inkrafttreten dieses Übereinkommens eine
-Konferenz der Vertragsstaaten zur Überprüfung der Durchführung des Übereinkommens und seiner Zweckdienlichkeit im Hinblick auf die Präambel, den gesamten
-operativen Teil und die Anhänge im Licht der dann herrschenden Umstände ein.
+Art. 1624
+1. Der Depositar25 beruft fünf Jahre nach Inkrafttreten der am 8. Juli 2005 angenommenen Änderung eine Konferenz der Vertragsstaaten zur Überprüfung der
+Durchführung des Übereinkommens und seiner Zweckdienlichkeit im Hinblick auf
+die Präambel, den gesamten operativen Teil und die Anhänge im Licht der dann
+herrschenden Umstände ein.
 2. In der Folge kann die Mehrheit der Vertragsstaaten in Zeitabständen von mindestens fünf Jahren die Einberufung weiterer Konferenzen zu demselben Zweck durch
 Vorlage eines entsprechenden Vorschlags beim Depositar erwirken.
 Art. 17
@@ -312,18 +718,31 @@ Wird die Streitigkeit einem Schiedsverfahren unterworfen und können sich die
 Streitparteien binnen sechs Monaten nach dem Zeitpunkt der Beantragung über die
 Ausgestaltung des Schiedsverfahrens nicht einigen, so kann eine Partei den Präsidenten des Internationalen Gerichtshofs oder den Generalsekretär der Vereinten
 Nationen ersuchen, einen oder mehrere Schiedsrichter zu bestellen. Stellen die
-
-7
-
-0.732.031
-
-Kernenergie
-
 Streitparteien Anträge an beide, so hat der an den Generalsekretär der Vereinten
 Nationen gerichtete Antrag Vorrang.
 3. Jeder Vertragsstaat kann bei der Unterzeichnung, der Ratifikation, der Annahme
 oder der Genehmigung dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er sich durch eines oder durch beide der in Absatz 2 vorgesehenen Verfahren zur Beilegung von Streitigkeiten nicht als gebunden betrachtet. Die anderen
 Vertragsstaaten sind gegenüber einem Vertragsstaat, der einen Vorbehalt zu einem
+23
+
+24
+
+25
+
+Fassung gemäss Ziff. 12 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+Fassung gemäss Ziff. 13 der Änd. vom 8. Juli 2005, von der BVers genehmigt am
+13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
+A, D: «Verwahrer».
+
+15
+
+0.732.031
+
+Kernenergie
+
 in Absatz 2 vorgesehenen Verfahren zur Beilegung von Streitigkeiten gemacht hat,
 durch das Verfahren nicht gebunden.
 4. Ein Vertragsstaat, der einen Vorbehalt nach Absatz 3 gemacht hat, kann diesen
@@ -360,13 +779,6 @@ ihrer Mitgliedstaaten.
 
 5. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
 beim Depositar hinterlegt.
-
-8
-
-Physischer Schutz von Kernmaterial. Übereink.
-
-0.732.031
-
 Art. 19
 1. Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der einundzwanzigsten Ratifikations-, Annahme- oder Genehmigungsurkunde beim Depositar
 in Kraft.
@@ -374,6 +786,13 @@ in Kraft.
 genehmigt oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung der
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch diesen Staat
 in Kraft.
+
+16
+
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
+
+0.732.031
+
 Art. 20
 1. Unbeschadet des Artikels 16 kann ein Vertragsstaat Änderungen dieses Übereinkommens vorschlagen. Der Änderungsvorschlag wird dem Depositar vorgelegt, der
 ihn unverzüglich an alle Vertragsstaaten verteilt. Beantragt eine Mehrheit der Vertragsstaaten beim Depositar die Einberufung einer Konferenz zur Prüfung der Änderungsvorschläge, so lädt der Depositar alle Vertragsstaaten zur Teilnahme an der
@@ -409,9 +828,6 @@ d)
 
 jede Mitteilung einer Organisation nach Artikel 18 Absatz 4 Buchstabe c;
 
-9
-
-0.732.031
 e)
 
 das Inkrafttreten dieses Übereinkommens;
@@ -424,21 +840,26 @@ g)
 
 jede nach Artikel 21 vorgenommene Kündigung.
 
-Kernenergie
-
 Art. 23
 Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
 wird beim Generaldirektor der Internationalen Atomenergie-Organisation hinterlegt;
 dieser übermittelt allen Staaten beglaubigte Abschriften.
+
+17
+
+0.732.031
+
+Kernenergie
+
 Zu Urkund dessen haben die gehörig befugten Unterzeichneten dieses Übereinkommen, das am 3. März 1980 in Wien und in New York zur Unterzeichnung aufgelegt
 wurde, unterschrieben.
 
 (Es folgen die Unterschriften)
 
-10
+18
 
-Physischer Schutz von Kernmaterial. Übereink.
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
 0.732.031
 Anhang I
@@ -486,29 +907,22 @@ c)
 
 Bei Natururan, sofern es sich nicht um Erz oder Erzrückstände handelt, umfasst der Transportschutz für Mengen über 500 kg Uran die vorherige Ankündigung der Sendung, unter Angabe des Transportmittels und der voraussichtlichen Ankunftszeit, sowie die Bestätigung des Empfangs der Sendung.
 
-11
+19
 
 0.732.031
 
 Kernenergie
 
-Anhang II
+Anhang II26
 
 Tabelle: Kategorisierung von Kernmaterial
 Material
 
 Form
 
-1. Plutoniuma)
-
-Unbestrahltb)
+1. Plutoniuma) Unbestrahltb)
 
 2. Uran 235
-
-Unbestrahltb)
-– Uran angereichert
-auf 20 % 235 U und
-mehr
 
 3. Uran 233
 
@@ -516,12 +930,25 @@ mehr
 Brennstoff
 
 Kategorie
-I
 
-II
+2 kg und
+mehr
 
-IIIc)
-
+Unbestrahltb)
+5 kg und
+– Uran angereichert
+auf 20 % 235 U und mehr mehr
+– Uran angereichert
+–
+auf 10 % 235 U und
+mehr, jedoch weniger als
+20 %
+– Uran angereichert auf
+–
+mehr als den natürlichen
+Gehalt, jedoch weniger
+als 10 % 235 U
+Unbestrahltb)
 2 kg und
 mehr
 
@@ -534,38 +961,20 @@ weniger,
 jedoch mehr als
 15 g
 
-5 kg und
-mehr
-
 Weniger als 5 kg
 jedoch mehr als
 1 kg
+10 kg und mehr
 
-1 kg und
-weniger,
-jedoch mehr als
-15 g
+1 kg und weniger, jedoch
+mehr als 15 g
 weniger als
 10 kg, jedoch
 mehr als 1 kg
 
-– Uran angereichert
-–
-auf 10 % 235 U und
-mehr, jedoch weniger
-als 20 %
-– Uran angereichert auf –
-mehr als den natürlichen Gehalt, jedoch
-weniger als 10 % 235
-U
-
-10 kg und mehr
-
 –
 
 10 kg und mehr
-
-Unbestrahltb)
 
 weniger als 2 kg
 jedoch mehr als
@@ -575,9 +984,6 @@ jedoch mehr als
 weniger,
 jedoch mehr als
 15 g
-
-2 kg und
-mehr
 
 Abgereichertes
 Uran oder Natururan, Thorium oder
@@ -594,13 +1000,15 @@ d)
 
 e)
 
-12
+26
+
+20
 
 Plutonium mit Ausnahme von Plutonium mit einer mehr als 80-prozentigen Konzentration
 des Isotops Plutonium 238.
 Material, das nicht in einem Reaktor bestrahlt wurde, oder in einem Reaktor bestrahltes
-Material, dessen Strahlung unabgeschirmt in einem Meter Abstand 100 rad/h oder weniger
-beträgt.
+Material, dessen Strahlung unabgeschirmt in einem Meter Abstand 1 Gray/Stunde (100
+rad/h) oder weniger beträgt.
 Mengen, die nicht in die Kategorie III fallen, und Natururan sollen entsprechend den
 Grundsätzen einer umsichtigen Betriebsführung geschützt werden.
 Ungeachtet dieser Empfehlung zum Umfang des Schutzes steht es den Staaten frei, unter
@@ -609,13 +1017,17 @@ anzuwenden.
 Sonstiger Brennstoff, der aufgrund seines ursprünglichen Gehalts an spaltbarem Material
 unbestrahlt in Kategorie I oder II eingestuft wurde, kann um eine Kategorie heruntergestuft
 werden, wenn die Strahlung des Brennstoffs unabgeschirmt in einem Meter Abstand mehr
-als 100 rad/h beträgt.
+als 1 Gray/Stunde (100 rad/h) beträgt.
+
+Bereinigt gemäss Ziff. 14 und 15 der Änd. vom 8. Juli 2005, von der BVers genehmigt
+am 13. Juni 2008 und in Kraft für die Schweiz seit 8. Mai 2016 (AS 2016 1487;
+BBl 2008 1153).
 
 0.732.031
 
-Physischer Schutz von Kernmaterial. Übereink.
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
-Geltungsbereich am 26. Januar 20163
+Geltungsbereich am 26. Januar 201627
 Vertragsstaaten
 
 Ratifikation
@@ -793,7 +1205,7 @@ Frankreich* **
 22. Oktober
 6. Oktober
 
-3
+27
 
 1991
 2008
@@ -801,10 +1213,10 @@ Frankreich* **
 1991
 
 AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123,
-2015 5985 und 2016 503. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA www.eda.admin.ch/vertraege).
+2015 5985, 2016 503. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA: www.eda.admin.ch/vertraege).
 
-13
+21
 
 0.732.031
 
@@ -1012,11 +1424,11 @@ Luxemburg**
 6. Oktober
 1991
 
-14
+22
 
 0.732.031
 
-Physischer Schutz von Kernmaterial. Übereink.
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
 Vertragsstaaten
 
@@ -1225,7 +1637,7 @@ Singapur*
 12. September 2003
 22. Oktober
 2014
-15
+23
 
 0.732.031
 
@@ -1385,14 +1797,16 @@ Zypern*
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen, mit Ausnahme jene der Schweiz werden
-in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der International Atomic Energy Agency (IAEA)
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der International Atomic Energy Agency (IAEA)
 www.iaea.org/publications/documents/conventions/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Die Änderung gilt nicht für Grönland und die Färöer.
+b Für den europäischen Teil der Niederlande.
 
-16
+24
 
-Physischer Schutz von Kernmaterial. Übereink.
+Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
 0.732.031
 
@@ -1412,10 +1826,10 @@ und der Islamischen Republik Pakistan nicht entgegen. Das Übereinkommen tritt
 somit zwischen den beiden Staaten in seiner Gesamtheit in Kraft, ohne dass die
 Islamische Republik Pakistan aus ihrem Vorbehalt Nutzen ziehen kann.
 
-17
+25
 
 0.732.031
 
-18
+26
 
 Kernenergie
