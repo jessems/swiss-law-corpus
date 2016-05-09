@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20160101-it-pdf-a.pdf"
+version: "2016-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20160510/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20160510-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle banche e dei commercianti di valori mobiliari
 952.03
 
 (Ordinanza sui fondi propri, OFoP)
-del 1° giugno 2012 (Stato 1° gennaio 2016)
+del 1° giugno 2012 (Stato 10 maggio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 3g, 4 capoversi 2 e 4, 4bis capoverso 2 e 56
@@ -2700,6 +2700,12 @@ capoverso 1.
 in modo aggregato al limite massimo ordinario del 25 per cento dei fondi propri
 computabili corretti conformemente agli articoli 31–40.
 
+37
+
+952.03
+
+Banche e casse di risparmio
+
 Sezione 3: Obblighi di comunicazione in relazione ai grandi rischi
 Art. 100
 
@@ -2708,12 +2714,6 @@ Comunicazione dei grandi rischi
 1 La banca deve comunicare trimestralmente al suo organo competente per la dire-
 
 zione generale, la vigilanza e il controllo, nonché, entro un mese, alla società di
-37
-
-952.03
-
-Banche e casse di risparmio
-
 audit ai sensi della legislazione sulle banche, per mezzo di un formulario stabilito
 dalla FINMA, un elenco di tutti i grandi rischi esistenti di caso in caso alle scadenze
 scelte.
@@ -2762,20 +2762,20 @@ Impegni fissi di sottoscrizione di emissioni
 
 Le posizioni specifiche agli emittenti per impegni fissi di sottoscrizione di emissioni
 sono calcolate come segue:
-a.
-
 38
+
+O sui fondi propri
+
+952.03
+
+a.
 
 dagli impegni fissi di sottoscrizione di emissioni di titoli di credito e di titoli
 di partecipazione possono essere dedotte le sottopartecipazioni cedute e le
 sottoscrizioni fisse, sempreché eliminino il relativo rischio di mercato della
 banca;
 
-O sui fondi propri
-
 b.
-
-952.03
 
 l’importo risultante deve essere moltiplicato per uno dei seguenti fattori di
 conversione del credito:
@@ -2818,6 +2818,13 @@ Compensazione
 
 La compensazione legale e contrattuale di crediti con impegni nei confronti di
 controparti è ammessa nella medesima misura applicata al calcolo dei fondi propri.
+
+39
+
+952.03
+
+Banche e casse di risparmio
+
 Art. 109
 
 Gruppo di controparti associate
@@ -2828,13 +2835,6 @@ dalla somma delle posizioni complessive delle singole controparti.
 2 Due o più persone fisiche o giuridiche sono considerate gruppo di controparti
 
 associate e vanno trattate come singola unità se:
-
-39
-
-952.03
-
-Banche e casse di risparmio
-
 a.
 
 una di esse partecipa direttamente o indirettamente all’altra con oltre la metà
@@ -2896,18 +2896,18 @@ funzione della loro quota.
 
 fronti del consorziato la cui solvibilità è stata classificata al massimo rango
 nell’ambito della decisione di erogazione del credito.
+40
+
+O sui fondi propri
+
 Art. 111
+
+952.03
 
 Posizioni delle società del gruppo
 
 Le società del gruppo costituiscono un gruppo di controparti associate nell’ottica di
 ogni banca del gruppo finanziario o del conglomerato finanziario.
-
-40
-
-O sui fondi propri
-
-952.03
 
 Sezione 5: Allentamenti e inasprimenti
 Art. 112
@@ -2974,6 +2974,12 @@ c.
 le operazioni fuori bilancio convertite nel loro equivalente di credito
 (art. 119);
 
+41
+
+952.03
+
+Banche e casse di risparmio
+
 d.
 
 le posizioni di operazioni di mutuo, pronti contro termine e analoghe con
@@ -2986,13 +2992,6 @@ le posizioni lunghe nette in valori mobiliari (art. 123).
 2 Nel calcolo della posizione complessiva vanno inclusi almeno i limiti di credito
 
 irrevocabili comunicati alla controparte.
-
-41
-
-952.03
-
-Banche e casse di risparmio
-
 Art. 114
 
 Eccezioni alla posizione complessiva
@@ -3051,26 +3050,25 @@ commercianti di valori mobiliari
 In deroga all’articolo 97, il limite massimo per i singoli grandi rischi nei confronti di
 banche e di commercianti di valori mobiliari, sempreché non si tratti di banche o di
 gruppi finanziari considerati di rilevanza sistemica a livello nazionale o internazionale, ammonta:
+a.
 
 42
-
-a.
 
 al 100 per cento dei fondi propri computabili corretti conformemente agli
 articoli 31–40, sempre che tali fondi propri siano inferiori a 250 milioni di
 franchi svizzeri;
 
+O sui fondi propri
+
 b.
+
+952.03
 
 a 250 milioni di franchi svizzeri, sempre che i fondi propri computabili
 corretti conformemente agli articoli 31–40 siano compresi tra 250 e 1000
 milioni di franchi svizzeri.
 
-O sui fondi propri
-
 Art. 117
-
-952.03
 
 Posizioni collateralizzate
 
@@ -3131,7 +3129,6 @@ capoverso 1.
 
 effettua test periodici di resistenza («stress tests») in merito alle proprie concentrazioni di rischio di credito, compresi i valori realizzabili di tutte le garanzie destinate
 a questo scopo.
-
 43
 
 952.03
@@ -4013,19 +4010,14 @@ Impegni di versamento o di versamento suppletivo
 
 Su titoli di partecipazione non iscritti a bilancio tra le partecipazioni
 
-1,00
-
-4.2
-
-Su titoli di partecipazione se si tratta di partecipazioni da non consolidare
-
-1,00
-
 41
 
 56
 
-Aggiornato dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269).
+1,00
+
+Aggiornato dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal 1° gen. 2015 (RU 2014 1269). La correzione del 10 mag. 2016 concerne
+soltanto il testo francese (RU 2016 1359).
 
 952.03
 
@@ -4037,6 +4029,12 @@ Impegni eventuali e impegni irrevocabili
 
 Fattori di conversione del credito
 AS-BRI
+
+4.2
+
+Su titoli di partecipazione se si tratta di partecipazioni da non consolidare
+
+1,00
 
 4.3
 
@@ -4087,13 +4085,20 @@ Osservazioni:
 – operazioni di acquisto di attività a termine, gli impegni di deposito a termine e le parti non pagate di azioni e titoli sottoscritti, che rappresentano impegni a
 utilizzo certo [§84 (i) degli standard minimi di Basilea];
 
-2. Nel caso in cui vi sia un obbligo a fornire un impegno su una posta fuori bilancio, le banche possono applicare il minore fra i due fattori di
-conversione del credito applicabili [§86 degli standard minimi di Basilea].
 57
+
+Credito
 
 952.03
 
-Credito
+2. Nel caso in cui vi sia un obbligo a fornire un impegno su una posta fuori bilancio, le banche possono applicare il minore fra i due fattori di
+conversione del credito applicabili [§86 degli standard minimi di Basilea].
+
+58
+
+952.03
+
+O sui fondi propri
 
 Allegato 242
 (art. 66 cpv. 1)
@@ -4135,7 +4140,7 @@ Banche multilaterali di sviluppo
 
 42
 
-58
+59
 
 Classi di rating
 1
@@ -4250,7 +4255,7 @@ Aggiornato dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vig
 
 952.03
 
-O sui fondi propri
+Credito
 
 Numero
 
@@ -4294,7 +4299,7 @@ in borsa o fuori borsa (segnatamente derivati, operazioni
 pronti contro termine o analoghe dove la controparte centrale garantisce l’adempimento degli obblighi per l’intera
 durata).
 
-59
+60
 
 Classi di rating
 1
@@ -4425,7 +4430,7 @@ fisse
 
 952.03
 
-Credito
+O sui fondi propri
 
 Numero
 
@@ -4444,7 +4449,7 @@ controparte centrale garantisce unicamente lo svolgimento
 
 Imprese
 
-60
+61
 
 Classi di rating
 1
@@ -4503,7 +4508,7 @@ fisse
 
 952.03
 
-O sui fondi propri
+Credito
 
 Allegato 3
 (art. 66 cpv. 2)
@@ -4548,7 +4553,7 @@ Immobili d’abitazione in Svizzera e all’estero, oltre i due terzi e fino all
 Immobili d’abitazione in Svizzera e all’estero, oltre l’80 % del valore venale
 Altri immobili e oggetti
 
-61
+62
 
 75 %
 100 %
@@ -4562,7 +4567,7 @@ Altri immobili e oggetti
 
 952.03
 
-Credito
+O sui fondi propri
 
 Classi di posizioni (AS-BRI) senza rating esterni
 
@@ -4606,11 +4611,10 @@ Liquidità, senza le posizioni di cui al numero 6.2 dell’allegato 2
 Equivalente di credito da impegni di versamento o di versamento suppletivo
 Altre posizioni (comprese le posizioni di limitazione dei conti)
 
-62
+63
 
-Sono ponderate
-come le posizioni
-non postergate
+Sono ponderate come le
+posizioni non postergate
 
 100 %
 100 %
@@ -4622,7 +4626,7 @@ non postergate
 
 952.03
 
-O sui fondi propri
+Credito
 
 Allegato 4
 (art. 66 cpv. 3)
@@ -4663,15 +4667,12 @@ No
 
 Quote di fondi immobiliari
 
+100 %
+150 %
+
 Sì
 No
 –
-
-1.5
-
-63
-
-Partecipazioni estranee al settore bancario, finanziario e assicurativo
 
 100 %
 150 %
@@ -4683,8 +4684,11 @@ Sì
 No
 1.4
 
-100 %
-150 %
+1.5
+
+64
+
+Partecipazioni estranee al settore bancario, finanziario e assicurativo
 
 100 %
 150 %
@@ -4702,7 +4706,7 @@ qualità primaria o dai fondi propri di base supplementari o ponderati al 250 pe
 
 952.03
 
-Credito
+O sui fondi propri
 
 Allegato 5
 (art. 84 cpv. 1)
@@ -4733,16 +4737,16 @@ banche centrali
 5o6
 7
 Senza rating
-
-0.25 % (durata residua < 6 mesi)
-1.00 % (durata residua > 6 mesi e < 24 mesi)
-1.60 % (durata residua > 24 mesi)
-
 Strumenti qualificati su saggi di
 interesse (art. 4 lett.
 g)
 Altri
 
+65
+
+0.25 % (durata residua < 6 mesi)
+1.00 % (durata residua > 6 mesi e < 24 mesi)
+1.60 % (durata residua > 24 mesi)
 5
 6o7
 Senza rating
@@ -4751,12 +4755,9 @@ Senza rating
 12.00 %
 8.00 %
 
-64
-
-O sui fondi propri
+Credito
 
 952.03
-
 Allegato 6
 (art. 150)
 
@@ -4765,13 +4766,13 @@ Modifica del diritto vigente
 
 43
 
-65
-
 Le mod. possono essere consultate alla RU 2012 5441.
 
-952.03
+66
 
-Credito
+O sui fondi propri
+
+952.03
 
 Allegato 744
 (art. 44 cpv. 2)
@@ -4779,6 +4780,8 @@ Allegato 744
 Cuscinetto anticiclico
 
 44
+
+67
 
 1.
 
@@ -4794,4 +4797,8 @@ funzione del rischio.
 Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 693). Nuovo testo giusta il n. I
 dell’O del 22 gen. 2014, in vigore dal 30 giu. 2014 (RU 2014 437).
 
-66
+Credito
+
+952.03
+
+68
