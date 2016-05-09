@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 short: "MWSTG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160101-de-pdf-a.pdf"
+version: "2016-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.20
 
 (Mehrwertsteuergesetz, MWSTG)
-vom 12. Juni 2009 (Stand am 1. Januar 2016)
+vom 12. Juni 2009 (Stand am 10. Mai 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 130 der Bundesverfassung1,
@@ -684,8 +684,8 @@ die Lieferung von menschlichen Organen durch medizinisch anerkannte Institutione
 Inhaberinnen einer hiezu erforderlichen Bewilligung;
 
 [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
-2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute (AS 2012 4993): Art. 18 des
-Postgesetzes vom 17. Dez. 2010 (SR 783.0).
+2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: Art. 18 des Postgesetzes vom 17.
+Dez. 2010 (SR 783.0).
 
 Mehrwertsteuergesetz
 
@@ -1963,12 +1963,9 @@ Mehrwertsteuergesetz
 641.20
 
 bracht worden sind und an den Absender oder die Absenderin im Inland zurückgesandt werden;
-g.
-
-auf dem Marktwert in den übrigen Fällen; als Marktwert gilt, was der Importeur oder die Importeurin auf der Stufe, auf der die Einfuhr bewirkt wird, an
+g.31 auf dem Marktwert in den übrigen Fällen; als Marktwert gilt, was der Importeur oder die Importeurin auf der Stufe, auf der die Einfuhr bewirkt wird, an
 einen selbstständigen Lieferanten oder eine selbständige Lieferantin im Herkunftsland der Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 unter den Bedingungen des freien Wettbewerbs
 zahlen müsste, um die gleichen Gegenstände zu erhalten.
-
 2 Richtet sich die Steuerberechnung nach dem Entgelt, so ist das vom Importeur oder
 
 der Importeurin oder an seiner oder ihrer Stelle von einer Drittperson entrichtete
@@ -1983,10 +1980,7 @@ a.
 die ausserhalb des Inlands sowie aufgrund der Einfuhr geschuldeten Steuern,
 Zölle und sonstigen Abgaben, mit Ausnahme der zu erhebenden Mehrwertsteuer;
 
-b.
-
-die Kosten für das Befördern oder Versenden und alle damit zusammenhängenden Leistungen bis zum Bestimmungsort im Inland, an den die Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 zu befördern sind; ist dieser Ort unbekannt, so gilt als Bestimmungsort der Ort, an dem das Umladen nach Entstehung der Einfuhrsteuerschuld im Inland erfolgt.
-
+b.32 die Kosten für das Befördern oder Versenden und alle damit zusammenhängenden Leistungen bis zum Bestimmungsort im Inland, an den die Gegenstände zum Zeitpunkt der Entstehung der Einfuhrsteuerschuld nach Artikel 56 zu befördern sind; ist dieser Ort unbekannt, so gilt als Bestimmungsort der Ort, an dem das Umladen nach Entstehung der Einfuhrsteuerschuld im Inland erfolgt.
 4 Bestehen Zweifel an der Richtigkeit der Zollanmeldung oder fehlen Wertangaben,
 
 so kann die EZV die Steuerbemessungsgrundlage nach pflichtgemässem Ermessen
@@ -1995,7 +1989,7 @@ schätzen.
 
 angaben in ausländischer Währung sind nach dem am letzten Börsentag vor der
 Entstehung der Einfuhrsteuerschuld nach Artikel 56 notierten Devisenkurs (Verkauf) in Schweizerfranken umzurechnen.
-Art. 5531
+Art. 5533
 
 Steuersätze
 
@@ -2005,9 +1999,14 @@ Absatz 2.
 2 Auf der Einfuhr von Gegenständen nach Artikel 25 Absatz 2 Buchstabe a beträgt
 
 die Steuer 2,5 Prozent.
-
 31
+32
+33
 
+Die Berichtigung der RedK der BVers vom 28. April 2016, veröffentlicht am
+10. Mai 2016, betrifft nur den französischen Text (AS 2016 1357).
+Die Berichtigung der RedK der BVers vom 28. April 2016, veröffentlicht am
+10. Mai 2016, betrifft nur den französischen Text (AS 2016 1357).
 Fassung gemäss Ziff. I der V vom 21. April 2010 über die Anhebung der Mehrwertsteuersätze zur befristeten Zusatzfinanzierung der Invalidenversicherung, in Kraft von
 1. Jan. 2011 bis 31. Dez. 2017 (AS 2010 2055).
 
@@ -2023,7 +2022,7 @@ Entstehung, Verjährung und Entrichtung der Einfuhrsteuerschuld
 
 1 Die Einfuhrsteuerschuld entsteht zur gleichen Zeit wie die Zollschuld (Art. 69
 
-ZG32).
+ZG34).
 2 Der steuerpflichtigen Person nach Artikel 51, welche die Einfuhrsteuerschuld über
 
 das ZAZ begleicht, steht für die Bezahlung eine Frist von 60 Tagen nach Ausstellung der Rechnung zu; ausgenommen sind Einfuhren im Reiseverkehr, die mündlich
@@ -2078,24 +2077,21 @@ Art. 58
 Ausnahmen von der Verzugszinspflicht
 
 Kein Verzugszins wird erhoben, wenn:
+a.
+34
 
 32
 
-32
-
+die Einfuhrsteuerschuld durch Barhinterlage sichergestellt wurde;
 SR 631.0
 
 Mehrwertsteuergesetz
 
 641.20
 
-a.
-
-die Einfuhrsteuerschuld durch Barhinterlage sichergestellt wurde;
-
 b.
 
-in den zollrechtlich freien Verkehr übergeführte Gegenstände (Art. 48 ZG33)
+in den zollrechtlich freien Verkehr übergeführte Gegenstände (Art. 48 ZG35)
 vorerst provisorisch veranlagt werden (Art. 39 ZG) und der Importeur oder
 die Importeurin im Zeitpunkt der Annahme der Zollanmeldung im Inland als
 steuerpflichtige Person eingetragen war;
@@ -2130,7 +2126,7 @@ Rückerstattung.
 2 Nicht zurückerstattet werden zu viel erhobene, nicht geschuldete sowie wegen
 
 nachträglicher Veranlagung der Gegenstände nach den Artikeln 34 und 51 Absatz 3
-ZG34 oder wegen deren Wiederausfuhr nach den Artikeln 49 Absatz 4, 51 Absatz 3,
+ZG36 oder wegen deren Wiederausfuhr nach den Artikeln 49 Absatz 4, 51 Absatz 3,
 58 Absatz 3 und 59 Absatz 4 ZG nicht mehr geschuldete Steuern, wenn der Importeur oder die Importeurin im Inland als steuerpflichtige Person eingetragen ist und
 die der EZV zu entrichtende oder entrichtete Steuer als Vorsteuer nach Artikel 28
 abziehen kann.
@@ -2149,8 +2145,8 @@ fahren hängig ist.
 
 ern verjährt in jedem Fall 15 Jahre nach Ablauf des Kalenderjahres, in dem er entstanden ist.
 
-33
-34
+35
+36
 
 SR 631.0
 SR 631.0
@@ -2198,7 +2194,7 @@ Einfuhrland abhängig gemacht werden.
 4 Die Anträge auf Rückerstattung sind bei der Anmeldung zum Ausfuhrverfahren zu
 
 stellen. Nachträgliche Rückerstattungsanträge können berücksichtigt werden, wenn
-sie innert 60 Tagen seit Ausstellung des Ausfuhrdokuments, mit dem die Gegenstände nach dem Ausfuhrverfahren (Art. 61 ZG35) veranlagt worden sind, schriftlich
+sie innert 60 Tagen seit Ausstellung des Ausfuhrdokuments, mit dem die Gegenstände nach dem Ausfuhrverfahren (Art. 61 ZG37) veranlagt worden sind, schriftlich
 bei der EZV eingereicht werden.
 Art. 61
 
@@ -2218,15 +2214,15 @@ bei Rückerstattung der Steuer wegen Wiederausfuhr nach Artikel 60: ab dem
 
 c.
 
-bei Verfahren mit bedingter Zahlungspflicht (Art. 49, 51, 58 und 59 ZG36):
+bei Verfahren mit bedingter Zahlungspflicht (Art. 49, 51, 58 und 59 ZG38):
 ab dem 61. Tag nach ordnungsgemässem Abschluss des Verfahrens.
 
 2 Die zinslose Frist von 60 Tagen beginnt erst zu laufen, wenn:
 
 a.
 
-35
-36
+37
+38
 
 34
 
@@ -2242,7 +2238,7 @@ Mehrwertsteuergesetz
 b.
 
 die Beschwerde gegen die Veranlagungsverfügung den Anforderungen von
-Artikel 52 des Bundesgesetzes vom 20. Dezember 196837 über das Verwaltungsverfahren (VwVG) genügt;
+Artikel 52 des Bundesgesetzes vom 20. Dezember 196839 über das Verwaltungsverfahren (VwVG) genügt;
 
 c.
 
@@ -2284,13 +2280,13 @@ Steuererlass
 
 1 Die Einfuhrsteuer kann ganz oder teilweise erlassen werden, wenn:
 
-37
-38
+39
+40
 
 a.
 
 im Gewahrsam der EZV stehende oder in ein Transitverfahren (Art. 49
-ZG38), ein Zolllagerverfahren (Art. 50–57 ZG), ein Verfahren der vorübergehenden Verwendung (Art. 58 ZG) oder ein Verfahren der aktiven Veredelung (Art. 59 ZG) übergeführte Gegenstände durch Zufall, höhere Gewalt
+ZG40), ein Zolllagerverfahren (Art. 50–57 ZG), ein Verfahren der vorübergehenden Verwendung (Art. 58 ZG) oder ein Verfahren der aktiven Veredelung (Art. 59 ZG) übergeführte Gegenstände durch Zufall, höhere Gewalt
 oder mit amtlicher Einwilligung ganz oder teilweise vernichtet werden;
 
 b.
@@ -2367,8 +2363,8 @@ Mehrwertsteuergesetz
 
 641.20
 
-Bundesgesetzes vom 18. Juni 201039 über die Unternehmens-Identifikationsnummer
-zu, die registriert wird.40
+Bundesgesetzes vom 18. Juni 201041 über die Unternehmens-Identifikationsnummer
+zu, die registriert wird.42
 2 Endet die Steuerpflicht nach Artikel 14 Absatz 2, so hat sich die steuerpflichtige
 
 Person innert 30 Tagen nach der Beendigung der unternehmerischen Tätigkeit,
@@ -2414,8 +2410,8 @@ Auskunftsrecht
 Auf schriftliche Anfrage der steuerpflichtigen Person zu den mehrwertsteuerlichen
 Konsequenzen eines konkret umschriebenen Sachverhalts erteilt die ESTV innert
 angemessener Frist Auskunft. Die Auskunft ist für die anfragende steuerpflichtige
-39
-40
+41
+42
 
 SR 431.03
 Fassung des zweiten Satzes gemäss Anhang Ziff. 2 des BG vom 18. Juni 2010 über die
@@ -2440,7 +2436,7 @@ den handelsrechtlichen Grundsätzen zu führen. Die ESTV kann ausnahmsweise
 darüber hinausgehende Aufzeichnungspflichten erlassen, wenn dies für die ordnungsgemässe Erhebung der Mehrwertsteuer unerlässlich ist.
 2 Die steuerpflichtige Person hat ihre Geschäftsbücher, Belege, Geschäftspapiere
 
-und sonstigen Aufzeichnungen bis zum Eintritt der absoluten Verjährung der Steuerforderung (Art. 42 Abs. 6) ordnungsgemäss aufzubewahren. Artikel 958f des Obligationenrechts41 bleibt vorbehalten.42
+und sonstigen Aufzeichnungen bis zum Eintritt der absoluten Verjährung der Steuerforderung (Art. 42 Abs. 6) ordnungsgemäss aufzubewahren. Artikel 958f des Obligationenrechts43 bleibt vorbehalten.44
 3 Geschäftsunterlagen, die im Zusammenhang mit der Berechnung der Einlageent-
 
 steuerung und des Eigenverbrauchs von unbeweglichen Gegenständen benötigt
@@ -2476,8 +2472,8 @@ vorgeschriebenen Form zu erfolgen.
 
 pflichtigen Person eine Erleichterung nach Artikel 80 gewähren.
 
-41
-42
+43
+44
 
 38
 
@@ -2555,7 +2551,7 @@ der ESTV;
 
 Steuern
 
-d.43 für die folgenden im Register der steuerpflichtigen Personen enthaltenen Informationen: Nummer, unter der er oder sie eingetragen ist, Adresse und
+d.45 für die folgenden im Register der steuerpflichtigen Personen enthaltenen Informationen: Nummer, unter der er oder sie eingetragen ist, Adresse und
 wirtschaftliche Tätigkeit sowie Beginn und Ende der Steuerpflicht.
 Art. 75
 
@@ -2578,13 +2574,13 @@ Interessen entgegenstehen oder die Auskunft die angefragte Behörde in der Durch
 4 Über Streitigkeiten betreffend die Auskunftspflicht von Verwaltungsbehörden des
 
 Bundes entscheidet der Bundesrat. Über Streitigkeiten betreffend die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden entscheidet das
-Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 200544), sofern
+Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 200546), sofern
 die kantonale Regierung das Auskunftsbegehren abgelehnt hat.
 5 Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen haben im Rah-
 
 men dieser Aufgaben die gleiche Auskunftspflicht wie die Behörden; Absatz 4 gilt
 sinngemäss.
-Art. 75a45
+Art. 75a47
 
 Internationale Amtshilfe
 
@@ -2593,12 +2589,12 @@ Internationale Amtshilfe
 Ersuchen Amtshilfe bei der Erfüllung ihrer Aufgaben leisten, namentlich bei der
 Sicherstellung der ordnungsgemässen Anwendung des Mehrwertsteuerrechts und bei
 der Verhütung, Aufdeckung und Verfolgung von Widerhandlungen gegen das Mehrwertsteuerrecht, sofern ein völkerrechtlicher Vertrag dies vorsieht.
-2 Sie vollzieht die Amtshilfe in analoger Anwendung der Artikel 115a–115i ZG46.
+2 Sie vollzieht die Amtshilfe in analoger Anwendung der Artikel 115a–115i ZG48.
 
-43
-44
 45
 46
+47
+48
 
 40
 
@@ -2660,9 +2656,9 @@ einer Kontrolle verlangen. Die Kontrolle ist innerhalb von zwei Jahren durchzuf�
 teilung abzuschliessen; diese hält den Umfang der Steuerforderung in der kontrollierten Periode fest.
 6 Die anlässlich einer Kontrolle nach den Absätzen 1–4 bei einer Bank oder Spar-
 
-kasse im Sinne des Bankengesetzes vom 8. November 193447, bei der Schweizerischen Nationalbank, bei einer Pfandbriefzentrale, bei einem Effektenhändler im
+kasse im Sinne des Bankengesetzes vom 8. November 193449, bei der Schweizerischen Nationalbank, bei einer Pfandbriefzentrale, bei einem Effektenhändler im
 
-47
+49
 
 SR 952.0
 
@@ -2672,8 +2668,8 @@ SR 952.0
 
 Steuern
 
-Sinne des Börsengesetzes vom 24. März 199548 oder bei einer Finanzmarktinfrastruktur im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201549 gemachten Feststellungen betreffend Dritte dürfen ausschliesslich für die Durchführung der Mehrwertsteuer verwendet werden. Die Berufsgeheimnisse des Bankengesetzes, des Börsengesetzes und des Finanzmarktinfrastrukturgesetzes sind zu
-wahren.50
+Sinne des Börsengesetzes vom 24. März 199550 oder bei einer Finanzmarktinfrastruktur im Sinne des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201551 gemachten Feststellungen betreffend Dritte dürfen ausschliesslich für die Durchführung der Mehrwertsteuer verwendet werden. Die Berufsgeheimnisse des Bankengesetzes, des Börsengesetzes und des Finanzmarktinfrastrukturgesetzes sind zu
+wahren.52
 Art. 79
 
 Ermessenseinschätzung
@@ -2699,7 +2695,7 @@ Art. 81
 
 Grundsätze
 
-1 Die Vorschriften des VwVG51 sind anwendbar. Artikel 2 Absatz 1 VwVG findet
+1 Die Vorschriften des VwVG53 sind anwendbar. Artikel 2 Absatz 1 VwVG findet
 
 auf das Mehrwertsteuerverfahren keine Anwendung.
 2 Die Behörden stellen den rechtserheblichen Sachverhalt von Amtes wegen fest.
@@ -2715,10 +2711,10 @@ Verfügungen der ESTV
 alle für die Steuererhebung erforderlichen Verfügungen, insbesondere wenn:
 a.
 
-48
-49
 50
 51
+52
+53
 
 42
 
@@ -2807,7 +2803,7 @@ Steuern
 Revision, Erläuterung und Berichtigung
 
 Auf die Revision, Erläuterung und Berichtigung von Einschätzungsmitteilungen,
-Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG52
+Verfügungen und Einspracheentscheiden der ESTV sind die Artikel 66–69 VwVG54
 anwendbar.
 
 6. Kapitel: Bezug
@@ -2841,7 +2837,7 @@ nach pflichtgemässem Ermessen bestimmt, so kann gegen den Einspracheentscheid
 beim Bundesverwaltungsgericht Beschwerde geführt werden. Die Beschwerde hat
 keine aufschiebende Wirkung, es sei denn, das Gericht ordne diese auf begründetes
 Ersuchen hin an. Das Bundesverwaltungsgericht entscheidet endgültig.
-6 Artikel 85a des Bundesgesetzes vom 11. April 188953 über Schuldbetreibung und
+6 Artikel 85a des Bundesgesetzes vom 11. April 188955 über Schuldbetreibung und
 
 Konkurs (SchKG) ist nicht anwendbar.
 7 Der Einzug eines Steuerbetrags nach Absatz 2 berührt die Festsetzung der endgül-
@@ -2860,8 +2856,8 @@ Verzugszins
 
 1 Bei verspäteter Zahlung wird ohne Mahnung ein Verzugszins geschuldet.
 
-52
-53
+54
+55
 
 44
 
@@ -2924,7 +2920,7 @@ ist die ESTV zuständig.
 4 Rechtskräftige Verfügungen und Einspracheentscheide der ESTV über Steuern,
 
 Zinsen, Kosten und Bussen stehen vollstreckbaren gerichtlichen Urteilen nach
-Artikel 80 SchKG54 gleich.
+Artikel 80 SchKG56 gleich.
 5 Die Steuerforderung besteht unabhängig davon, ob sie in öffentliche Inventare oder
 
 auf Rechnungsrufe eingegeben wird.
@@ -2932,7 +2928,7 @@ auf Rechnungsrufe eingegeben wird.
 
 Verwertungskosten dar.
 
-54
+56
 
 SR 281.1
 
@@ -2988,7 +2984,7 @@ nen.
 der Anspruch rechtskräftig geworden ist.
 6 Wird über eine Steuerforderung ein Verlustschein ausgestellt, so richtet sich die
 
-Bezugsverjährung nach den Bestimmungen des SchKG55.
+Bezugsverjährung nach den Bestimmungen des SchKG57.
 Art. 92
 
 Steuererlass
@@ -2997,7 +2993,7 @@ Steuererlass
 
 wenn die steuerpflichtige Person:
 
-55
+57
 
 46
 
@@ -3091,7 +3087,7 @@ Steuern
 
 3 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
 
-zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG56. Die Einsprache
+zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 SchKG58. Die Einsprache
 gegen die Sicherstellungsverfügung ist ausgeschlossen.
 4 Gegen die Verfügung kann beim Bundesverwaltungsgericht Beschwerde geführt
 
@@ -3144,7 +3140,7 @@ Löschung im Handelsregister
 Eine juristische Person oder eine Betriebsstätte eines ausländischen Unternehmens
 darf im schweizerischen Handelsregister erst dann gelöscht werden, wenn die ESTV
 
-56
+58
 
 48
 
@@ -3216,7 +3212,7 @@ Art. 97
 
 Strafzumessung und qualifizierte Steuerhinterziehung
 
-1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches57
+1 Die Busse wird in Anwendung von Artikel 106 Absatz 3 des Strafgesetzbuches59
 (StGB) bemessen; dabei kann Artikel 34 StGB sinngemäss herangezogen werden.
 Sofern der durch die Tat erzielte Steuervorteil höher ist als die Strafdrohung, kann
 die Busse bei vorsätzlicher Begehung bis zum Doppelten des Steuervorteils erhöht
@@ -3285,7 +3281,7 @@ Wer Gegenstände, von denen er weiss oder annehmen muss, dass die darauf geschul
 lässt, zu Pfand oder sonst wie in Gewahrsam nimmt, verheimlicht, absetzen hilft
 oder in Verkehr bringt, wird nach der Strafandrohung, die auf den Täter oder die
 Täterin Anwendung findet, bestraft.
-57
+59
 
 50
 
@@ -3299,7 +3295,7 @@ Art. 100
 
 Widerhandlung im Geschäftsbetrieb
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR58 strafbaren Personen Untersuchungsmassnahmen
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR60 strafbaren Personen Untersuchungsmassnahmen
 bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so
 kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle
 den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
@@ -3307,7 +3303,7 @@ Art. 101
 
 Konkurrenz
 
-1 Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR59 sind nicht anwendbar.
+1 Die Artikel 7, 9, 11 und 12 Absatz 4 und 13 VStrR61 sind nicht anwendbar.
 2 Eine Bestrafung nach Artikel 98 Buchstabe a dieses Gesetzes schliesst eine Bestra-
 
 fung nach den Artikeln 96 und 97 nicht aus.
@@ -3345,13 +3341,13 @@ Gesetz begangen oder an einer solchen teilgenommen hat, die Widerhandlung an, so
 wird von einer Strafverfolgung abgesehen.
 3 Die Selbstanzeige einer juristischen Person erfolgt durch ihre Organe oder Vertre-
 
-ter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR60 der
+ter und Vertreterinnen. Die Solidarhaftung gemäss Artikel 12 Absatz 3 VStrR62 der
 Organe oder der Vertreter und Vertreterinnen wird aufgehoben und von einer Strafverfolgung wird abgesehen.
 4 Eine Korrektur der Abrechnung nach Artikel 72 Absatz 2 gilt als Selbstanzeige.
 
-58
-59
 60
+61
+62
 
 SR 313.0
 SR 313.0
@@ -3369,7 +3365,7 @@ Strafverfolgung
 
 1 Auf die Strafverfolgung ist mit Ausnahme der Artikel 63 Absätze 1 und 2, 69
 
-Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR61 anwendbar.
+Absatz 2, 73 Absatz 1 letzter Satz sowie 77 Absatz 4 das VStrR63 anwendbar.
 2 Die
 
 Strafverfolgung obliegt bei der Inlandsteuer und bei der Bezugsteuer der
@@ -3381,7 +3377,7 @@ der ESTV als auch die der EZV gegeben ist, kann die ESTV im Einvernehmen mit
 der EZV die Vereinigung der Strafverfolgung bei einer der beiden Behörden beschliessen.
 4 Die Strafverfolgung kann unterbleiben, wenn Schuld und Tatfolgen gering sind
 
-(Art. 52 StGB62). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
+(Art. 52 StGB64). In diesen Fällen wird eine Nichtanhandnahme- oder Einstellungsverfügung erlassen.
 5 Hat die zuständige Behörde auch andere strafbare Handlungen, für welche das
 
 VStrR anwendbar ist, zu untersuchen oder zu beurteilen, so gilt Absatz 1 für alle
@@ -3411,8 +3407,8 @@ Verfolgungsverjährung
 
 1 Das Recht, eine Strafuntersuchung einzuleiten, verjährt:
 
-61
-62
+63
+64
 
 52
 
@@ -3441,7 +3437,7 @@ Mehrwertsteuergesetz
 
 641.20
 
-bei Straftaten nach Artikel 99 und nach den Artikeln 14–17 VStrR63: sieben
+bei Straftaten nach Artikel 99 und nach den Artikeln 14–17 VStrR65: sieben
 Jahre nach Ablauf der betreffenden Steuerperiode.
 
 e.
@@ -3470,7 +3466,7 @@ Bezug und Verjährung der Bussen und Kosten
 
 1 Die im Steuerstrafverfahren auferlegten Bussen und Kosten werden im Verfahren
 
-nach den Artikeln 86–90 bezogen. Artikel 36 StGB64 ist anwendbar.
+nach den Artikeln 86–90 bezogen. Artikel 36 StGB66 ist anwendbar.
 2 Die Bezugsverjährung richtet sich nach Artikel 91.
 
 7. Titel: Schlussbestimmungen
@@ -3484,7 +3480,7 @@ Bundesrat
 a.
 
 regelt die Entlastung von der Mehrwertsteuer für Begünstigte nach Artikel 2
-des Gaststaatgesetzes vom 22. Juni 200765, die von der Steuerpflicht befreit
+des Gaststaatgesetzes vom 22. Juni 200767, die von der Steuerpflicht befreit
 sind;
 
 b.
@@ -3501,9 +3497,9 @@ Besteuerung der Umsätze und der Einfuhr von Münz- und Feingold erlassen.
 
 3 Der Bundesrat erlässt die Vollzugsvorschriften.
 
-63
-64
 65
+66
+67
 
 SR 313.0
 SR 311.0
@@ -3553,13 +3549,13 @@ Art. 110
 
 Aufhebung bisherigen Rechts
 
-Das Mehrwertsteuergesetz vom 2. September 199966 wird aufgehoben.
+Das Mehrwertsteuergesetz vom 2. September 199968 wird aufgehoben.
 Art. 111
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…67
+…69
 
 3. Kapitel: Übergangsbestimmungen
 Art. 112
@@ -3570,9 +3566,9 @@ Anwendung bisherigen Rechts
 
 Vorschriften bleiben, unter Vorbehalt von Artikel 113, weiterhin auf alle während
 ihrer Geltungsdauer eingetretenen Tatsachen und entstandenen Rechtsverhältnisse
-66
+68
 
-67
+69
 
 54
 
@@ -3644,24 +3640,24 @@ Steuern
 
 4. Kapitel: Referendum und Inkrafttreten
 Art. 116
-1 Dieses Gesetz untersteht dem fakultativen Referendum.68
+1 Dieses Gesetz untersteht dem fakultativen Referendum.70
 2 Es tritt unter Vorbehalt von Absatz 3 am 1. Januar 2010 in Kraft. Der Bundesrat
 
-bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.69
+bestimmt das Inkrafttreten der Artikel 34 Absatz 3 und 78 Absatz 4.71
 3 Wird das Referendum ergriffen und wird das Gesetz in der Volksabstimmung
 
 angenommen, so bestimmt der Bundesrat das Inkrafttreten.
 
-Übergangsbestimmung zur Änderung vom 19. März 201070
+Übergangsbestimmung zur Änderung vom 19. März 201072
 Bis zum Inkrafttreten einer entsprechenden Bestimmung im Mehrwertsteuergesetz
 sind von der Mehrwertsteuer ausgenommen Leistungen von Durchführungsorganen
 der Arbeitslosenversicherung untereinander sowie Leistungen, die diese Durchführungsorgane aufgrund der ihnen gesetzlich übertragenen Aufgaben erbringen
 oder die der beruflichen und sozialen Vorsorge sowie der beruflichen Aus- und
 Weiterbildung dienen.
 
-68
-69
 70
+71
+72
 
 56
 
