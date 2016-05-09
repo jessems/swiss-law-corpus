@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20160101-de-pdf-a.pdf"
+version: "2016-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20160510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20160510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Eigenmittel und Risikoverteilung für Banken
 und Effektenhändler
 (Eigenmittelverordnung, ERV)
-vom 1. Juni 2012 (Stand am 1. Januar 2016)
+vom 1. Juni 2012 (Stand am 10. Mai 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis
@@ -142,11 +142,8 @@ h.
 952.03
 
 ohne Rating einer anerkannten Ratingagentur (externes Rating), aber
-mit einem bankinternen Rating (internes Rating) entsprechend den
-Ratingklassen 1–4, sofern Titel des Emittenten an einer regulierten
-Börse oder an einem Markt, an welchem mindestens drei voneinander
-unabhängige Market-Maker normalerweise täglich Kurse stellen, die
-regelmässig publiziert werden, gehandelt werden;
+mit einem bankinternen Rating (internes Rating) entsprechend den Ratingklassen 1–4, sofern Titel des Emittenten an einer regulierten Börse
+oder an einem Markt, an welchem mindestens drei voneinander unabhängige Market-Maker normalerweise täglich Kurse stellen, die regelmässig publiziert werden, gehandelt werden;
 
 Basler Mindeststandards: diejenigen Dokumente des Basler Ausschusses für
 Bankenaufsicht, welche für die Berechnung der Eigenmittelanforderungen
@@ -333,8 +330,7 @@ Quote der Bank beschränkt ist; und
 
 b.
 
-die übrigen Aktionärinnen und Aktionäre oder Gesellschafterinnen und
-Gesellschafter im Umfang ihrer Quote zum Beistand verpflichtet sind sowie
+die übrigen Aktionärinnen und Aktionäre oder Gesellschafterinnen und Gesellschafter im Umfang ihrer Quote zum Beistand verpflichtet sind sowie
 rechtlich und finanziell in der Lage sind, diese Pflicht zu erfüllen.
 
 3 Nach Absatz 1 nicht zu konsolidierende Beteiligungen unterliegen dem entspre-
@@ -414,9 +410,7 @@ Effekten für die normale Dauer eines Emissionsgeschäfts übernommen werden; od
 
 c.
 
-die Differenz zwischen dem Buchwert und den für diese Beteiligungen
-geltenden Obergrenzen vollständig durch freie anrechenbare Eigenmittel
-gedeckt ist.
+die Differenz zwischen dem Buchwert und den für diese Beteiligungen geltenden Obergrenzen vollständig durch freie anrechenbare Eigenmittel gedeckt ist.
 
 3. Kapitel: Nachweis und Offenlegung angemessener Eigenmittel
 Art. 14
@@ -862,8 +856,7 @@ das vertraglich definierte Ereignis von Absatz 3; und
 
 b.
 
-in welchem Rahmen ein Anspruch auf Beteiligung an einer Besserung
-gemäss Absatz 4 zulässig ist.
+in welchem Rahmen ein Anspruch auf Beteiligung an einer Besserung gemäss Absatz 4 zulässig ist.
 
 6 Artikel 21 Absatz 2 betreffend die Anrechnung von Kapitalanteilen von Minder-
 
@@ -1064,31 +1057,25 @@ Erträge aus dem Verkauf von Forderungen im Zusammenhang mit Verbriefungstransak
 
 g.
 
-bilanzierte Forderungen gegenüber leistungsorientierten Pensionsfonds
-(«defined benefit pension fund assets») gemäss den entsprechenden Vorgaben der Basler Mindeststandards;
+bilanzierte Forderungen gegenüber leistungsorientierten Pensionsfonds («defined benefit pension fund assets») gemäss den entsprechenden Vorgaben
+der Basler Mindeststandards;
 
 h.
 
 die Netto-Longpositionen nach Artikel 52 in eigenen Beteiligungstiteln, die
-Bestandteil des harten Kernkapitals bilden, in direktem oder indirektem
-Eigenbesitz, innerhalb und ausserhalb des Handelsbuchs, soweit sie nicht
-bereits zulasten der Erfolgsrechnung verbucht wurden;
+Bestandteil des harten Kernkapitals bilden, in direktem oder indirektem Eigenbesitz, innerhalb und ausserhalb des Handelsbuchs, soweit sie nicht bereits zulasten der Erfolgsrechnung verbucht wurden;
 
 i.
 
-qualifizierte Beteiligungen am Kapital eines anderen Unternehmens des
-Finanzbereichs, soweit dieses am Kapital der Bank auch beteiligt ist
-(«reciprocal holdings»);
+qualifizierte Beteiligungen am Kapital eines anderen Unternehmens des Finanzbereichs, soweit dieses am Kapital der Bank auch beteiligt ist («reciprocal holdings»);
 
 j.
 
-im Rahmen der Einzelinstitutsberechnung: die Netto-Longpositionen der
-direkt gehaltenen Beteiligungen an im Finanzbereich tätigen zu konsolidierenden Unternehmungen, die nach Artikel 52 berechnet werden;
+im Rahmen der Einzelinstitutsberechnung: die Netto-Longpositionen der direkt gehaltenen Beteiligungen an im Finanzbereich tätigen zu konsolidierenden Unternehmungen, die nach Artikel 52 berechnet werden;
 
 k.
 
-Abzüge als Folge einer von der Bank gewählten Abzugsoption im Rahmen der Konsolidierungsbestimmungen nach den Artikeln 7 Absatz 4, 8
-Absätze 2 und 3 sowie 9 Absätze 1 und 3.
+Abzüge als Folge einer von der Bank gewählten Abzugsoption im Rahmen der Konsolidierungsbestimmungen nach den Artikeln 7 Absatz 4, 8 Absätze 2 und 3 sowie 9 Absätze 1 und 3.
 
 Art. 33
 
@@ -1685,8 +1672,7 @@ genmittel in Abhängigkeit von den gewählten Berechnungsmethoden für die Kredi
 Basler Mindeststandards.
 3 Sie stellt für Banken, die weder einen Modellansatz nach Artikel 56 noch einen
 
-Modellansatz nach Artikel 82 gewählt haben, eine konservative, vereinfachte
-Berechnungsmethode zur Verfügung.
+Modellansatz nach Artikel 82 gewählt haben, eine konservative, vereinfachte Berechnungsmethode zur Verfügung.
 
 23
 
@@ -1913,10 +1899,9 @@ Verwendung externer Ratings
 1 Banken können im SA-BIZ Positionen mit Ratings von Ratingagenturen gewich-
 
 ten, sofern diese von der FINMA zu diesem Zweck anerkannt sind.
-2 Die
+2 Die FINMA ordnet die Ratings der anerkannten Ratingagenturen einzelnen Ra-
 
-FINMA ordnet die Ratings der anerkannten Ratingagenturen einzelnen
-Ratingklassen zu und legt die Risikogewichtung der einzelnen Klassen fest.
+tingklassen zu und legt die Risikogewichtung der einzelnen Klassen fest.
 3 Der Verwendung externer Ratings muss ein konkretes, institutsspezifisches Kon-
 
 zept zugrunde gelegt werden. Dieses ist konsequent zu befolgen.
@@ -2030,11 +2015,10 @@ c.
 
 unerwartete Verluste abgesichert sind.
 
-4 Die
+4 Die FINMA regelt die zusätzlichen Kriterien für zentrale Gegenparteien im Zu-
 
-FINMA regelt die zusätzlichen Kriterien für zentrale Gegenparteien im
-Zusammenhang mit Derivaten und Repo- oder repoähnlichen Geschäften gemäss
-den Basler Mindeststandards.
+sammenhang mit Derivaten und Repo- oder repoähnlichen Geschäften gemäss den
+Basler Mindeststandards.
 Art. 70
 
 Kreditrisiken und Garantieverpflichtungen gegenüber
@@ -2910,8 +2894,7 @@ Eigenmittelverordnung
 
 d.
 
-den Positionen aus Darlehens-, Repo- und repoähnlichen Geschäften mit
-Effekten (Art. 122);
+den Positionen aus Darlehens-, Repo- und repoähnlichen Geschäften mit Effekten (Art. 122);
 
 e.
 
@@ -2991,9 +2974,7 @@ Banken und Sparkassen
 
 a.
 
-100 Prozent der nach den Artikeln 31–40 korrigierten anrechenbaren
-Eigenmittel, sofern diese weniger als 250 Millionen Schweizer Franken
-betragen;
+100 Prozent der nach den Artikeln 31–40 korrigierten anrechenbaren Eigenmittel, sofern diese weniger als 250 Millionen Schweizer Franken betragen;
 
 b.
 
@@ -3166,8 +3147,7 @@ auf Stufe Finanzgruppe erhöhen; und
 
 b.
 
-die Bank auf Stufe der Finanzgruppe zur Vermeidung der Erhöhung der
-Anforderungen die Massnahmen ergriffen hat, die ihr zumutbar sind.
+die Bank auf Stufe der Finanzgruppe zur Vermeidung der Erhöhung der Anforderungen die Massnahmen ergriffen hat, die ihr zumutbar sind.
 
 2 Als nicht zumutbar gelten Massnahmen, welche die Umsetzung einer konkreten
 
@@ -3915,13 +3895,14 @@ im Versicherungsbereich handelt
 
 40
 
-Bereinigt gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft seit 1. Jan. 2015 (AS 2014 1269).
-
 54
 
 1,00
 1,00
 1,00
+
+Bereinigt gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft seit 1. Jan. 2015 (AS 2014 1269). Die Berichtigung vom 10. Mai 2016
+betrifft nur den französischen Text (AS 2016 1359).
 
 952.03
 
