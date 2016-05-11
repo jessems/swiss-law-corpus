@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/3657/show_as_json"
+version: "2016-05-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/3796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 1. Januar 2016)
+Vom 6. Dezember 2011 (Stand 12. Mai 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -579,6 +579,20 @@ beschliesst:
 
 ###### § 53 \* …
 
+## X.9. Krebsregister \*
+
+###### § 53a \* Bekanntgabe von Daten an Früherkennungsprogramme
+
+<sup>1</sup> Das kantonale Krebsregister gibt den Früherkennungsprogrammen auf Anfrage folgende für die Qualitätssicherung erforderliche Daten bekannt:
+
+- a) Name und Vorname der in der Zeitspanne zwischen zwei Screening-Zeitpunkten erkrankten Personen;
+- b) Geburtsdatum;
+- c) diagnostische Daten zur Krebserkrankung;
+- d) Daten zur Erstbehandlung;
+- e) Versichertennummer nach Art. 50c des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung.
+
+<sup>2</sup> Die Bekanntgabe der Daten gemäss Abs. 1 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und einer Bekanntgabe ausdrücklich zugestimmt hat.
+
 # XI. Übergangs- und Schlussbestimmungen
 
 ## XI.1. Gebühren
@@ -698,6 +712,8 @@ KB 10.12.2011
 | 22.12.2015 | 01.01.2016 | § 52 Abs. 1<sup>bis</sup> | geändert | KB 22.12.2015 |
 | 22.12.2015 | 01.01.2016 | Titel XI.5. | eingefügt | KB 22.12.2015 |
 | 22.12.2015 | 01.01.2016 | § 61 | eingefügt | KB 22.12.2015 |
+| 03.05.2016 | 12.05.2016 | Titel X.9. | eingefügt | KB 11.05.2016 |
+| 03.05.2016 | 12.05.2016 | § 53a | eingefügt | KB 11.05.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -742,6 +758,8 @@ KB 10.12.2011
 | § 52 Abs. 3 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 52 Abs. 4 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 53 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| Titel X.9. | 03.05.2016 | 12.05.2016 | eingefügt | KB 11.05.2016 |
+| § 53a | 03.05.2016 | 12.05.2016 | eingefügt | KB 11.05.2016 |
 | § 54 | 22.10.2013 | 27.10.2013 | aufgehoben | - |
 | § 55 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 56 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
