@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/18870/de"
+version: "2016-05-12"
+source: "https://www.lexfind.ch/tolv/18872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bewilligungsverordnung
 
 Verordnung über die Fachpersonen und Betriebe im
 Gesundheitswesen (Bewilligungsverordnung)
-Vom 6. Dezember 2011 (Stand 1. Januar 2016)
+Vom 6. Dezember 2011 (Stand 12. Mai 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 21 bis 49 und § 65 des Gesundheitsgesetzes
 (GesG) vom 21. September 2011 1) und Art. 34ff. des Bundesgesetzes
@@ -830,8 +830,11 @@ Bewilligungsverordnung
 
 IX.3. Spitäler und Pflegeheime
 § 38.
-Die zweckentsprechende pharmazeutische Versorgung ist gewährleistet, wenn der Heilmittelbedarf des Spital- oder Pflegeheimbetriebs
-gedeckt ist und die massgeblichen Vorschriften der Heilmittelgesetzgebung erfüllt werden.
+Die
+zweckentsprechende
+pharmazeutische Versorgung
+ist
+gewährleistet, wenn der Heilmittelbedarf des Spital- oder Pflegeheimbetriebs gedeckt ist und die massgeblichen Vorschriften der Heilmittelgesetzgebung erfüllt werden.
 2
 Die fachliche Verantwortung für die pharmazeutische Versorgung
 trägt eine Apothekerin oder ein Apotheker, die oder der die Voraussetzungen zur selbstständigen Berufsausübung erfüllt.
@@ -1039,9 +1042,18 @@ und über genügende Fähigkeitsnachweise im Sinne von Abs. 1 verfügt. 37)
 Kantonale Prüfung in nicht ärztlicher Alternativ- und
 Komplementärmedizin
 
-XI. Übergangs- und Schlussbestimmungen
-XI.1. Gebühren
-§ 54. 42)
+X.9. Krebsregister 42)
+§ 53a. 43)
+
+Bekanntgabe von Daten an Früherkennungsprogramme
+
+Das kantonale Krebsregister gibt den Früherkennungsprogrammen
+auf Anfrage folgende für die Qualitätssicherung erforderliche Daten
+bekannt:
+a)
+Name und Vorname der in der Zeitspanne zwischen zwei
+Screening-Zeitpunkten erkrankten Personen;
+1
 
 Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 Fassung vom 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB
@@ -1055,8 +1067,9 @@ Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 41)
 Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 42)
-§ 54 aufgehoben durch § 17 Abs. 1 lit. a der Verordnung über die Gebühren
-im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
+Eingefügt am 3. Mai 2016, wirksam seit 12. Mai 2016 (KB 11.05.2016)
+43)
+Eingefügt am 3. Mai 2016, wirksam seit 12. Mai 2016 (KB 11.05.2016)
 36)
 37)
 
@@ -1066,11 +1079,30 @@ Bewilligungsverordnung
 
 310.120
 
+b)
+c)
+d)
+e)
+
+Geburtsdatum;
+diagnostische Daten zur Krebserkrankung;
+Daten zur Erstbehandlung;
+Versichertennummer nach Art. 50c des Bundesgesetzes vom
+20. Dezember 1946 über die Alters- und Hinterlassenenversicherung.
+2
+Die Bekanntgabe der Daten gemäss Abs. 1 setzt voraus, dass die
+betroffene Person am Früherkennungsprogramm teilgenommen und
+einer Bekanntgabe ausdrücklich zugestimmt hat.
+
+XI. Übergangs- und Schlussbestimmungen
+XI.1. Gebühren
+§ 54. 44)
+
 XI.2. Stellvertretung Drogerie
 § 55.
 Während sechs Jahren nach Wirksamkeit dieses Erlasses können
 Stellvertretungen in Drogerien während 40% der allgemein üblichen
-Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. 43)
+Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. 45)
 2
 Während dieser Zeit muss die fachliche Rücksprache mit der Bewilligungsinhaberin oder dem Bewilligungsinhaber, der fachlichen Leitung oder einer Stellvertretung gemäss § 29 gewährleistet werden.
 3
@@ -1078,16 +1110,33 @@ Die Stellvertretung gemäss Abs. 1 ist bewilligungspflichtig.
 1
 
 XI.3. Psychotherapie
-§ 56. 44)
-§ 57. 45)
+§ 56. 46)
+§ 57. 47)
 
 Fachkommission Psychotherapie
 
-§ 58. 46)
+§ 54 aufgehoben durch § 17 Abs. 1 lit. a der Verordnung über die Gebühren
+im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+46)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+47)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+44)
+
+45)
+
+19
+
+310.120
+
+Medizinalpersonen / Komplementärmedizin
+
+§ 58. 48)
 
 Zertifikat und Kenntnisse
 
-§ 59. 47)
+§ 59. 49)
 
 Bewilligungserteilung
 
@@ -1097,62 +1146,55 @@ XI.4. Änderung und Aufhebung bisheriger Erlasse
 
 Folgende Erlasse werden geändert oder aufgehoben:
 a)
-§§ 1 bis 5 der Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexverordnung) vom 1. Februar 1994 48);
+§§ 1 bis 5 der Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexverordnung) vom 1. Februar 1994 50);
 b)
 Verordnung betreffend das Verfahren bei Erteilung von Bewilligungen zur selbstständigen Tätigkeit als Ärztin oder Arzt
 (Ärztliche Berufsausübungs-Verordnung) vom 27. März 2001;
-
-Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
-Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
-Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
-46)
-Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
-47)
-Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
-48)
-SG 329.110.
-43)
-44)
-45)
-
-19
-
-310.120
 c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-
-Medizinalpersonen / Komplementärmedizin
-
 Verordnung über die Ausübung nicht-ärztlicher Medizinalberufe (Nicht-ärztliche Medizinalberufe-Verordnung) vom 5. Januar 1999;
+d)
 Verordnung über die Ausübung der nicht-ärztlichen Komplementärmedizin (Komplementärmedizin-Verordnung) vom 22.
 Juni 1999;
+e)
 Verordnung betreffend die Zahnärzte vom 27. Juni 1945;
+f)
 Verordnung betreffend die Chiropraktik vom 29. Juli 1975;
+g)
 Verordnung betreffend die selbständige Berufsausübung der
 Psychotherapeuten vom 22. November 1977;
+h)
 Verordnung betreffend Prüfärztinnen und Prüfärzte bei der
 Durchführung von klinischen Studien mit Arzneimitteln vom
 22. Juni 1999;
+i)
 Verordnung betreffend Betrieb medizinisch-chemischer, hämatologischer und ähnlicher Laboratorien vom 15. November
 1960;
+j)
 Verordnung betreffend den Betrieb von Alters- und Pflegeheimen (Alters- und Pflegeheimverordnung) vom 11. Dezember 1990;
+k)
 Verordnung zum Spitalgesetz vom 4. Mai 1982;
+l)
 Verordnung über die Apotheken (Apothekenverordnung)
 vom 18. Mai 1982;
+m)
 Verordnung über die Drogerien (Drogerieverordnung) vom 7.
 September 2004.
 
-XI.5. Übergangsbestimmung zur Änderung vom 22.12.2015 49) 50)
-§ 61. 51)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+50)
+SG 329.110.
+48)
+49)
+
+20
+
+Bewilligungsverordnung
+
+310.120
+
+XI.5. Übergangsbestimmung zur Änderung vom 22.12.2015 51) 52)
+§ 61. 53)
 
 Nicht ärztliche Alternativ- und Komplementärmedizin
 
@@ -1168,31 +1210,24 @@ Fachgebiet (200 Stunden).
 2
 Der Nachweis der medizinischen Grundlagenprüfung gilt als erbracht bei erfolgreichem Abschluss eines eidgenössischen oder eidgenössisch anerkannten universitären Medizinalberufes sowie bei Vorweisen eines Zertifikats im Gebiet der Physiotherapie gemäss § 34
 Abs. 1 lit. c) oder im Gebiet der Gesundheits- und Krankenpflege gemäss § 34 Abs.1 lit. e).
-1
-
-Erlassdatum redaktionell ergänzt.
-Eingefügt am 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB
-22.12.2015)
-51)
-Eingefügt am 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB
-22.12.2015)
-49)
-50)
-
-20
-
-Bewilligungsverordnung
-
-310.120
-
+3
 Auf die Nachweise gemäss Abs. 1 kann verzichtet werden, wenn eine
 Registrierung im entsprechenden Fach bei einer von den Medizinischen Diensten diesbezüglich anerkannten Institution vorliegt.
 4
 Diese Übergangsbestimmung gilt nicht für die Tätigkeit im Bereich
 Osteopathie.
-3
+1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2012 wirksam.
+
+Erlassdatum redaktionell ergänzt.
+Eingefügt am 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB
+22.12.2015)
+53)
+Eingefügt am 22. Dezember 2015, wirksam seit 1. Januar 2016 (KB
+22.12.2015)
+51)
+52)
 
 21
