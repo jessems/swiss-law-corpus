@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/178816/fr"
+version: "2016-05-14"
+source: "https://www.lexfind.ch/tolv/178817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -430,14 +430,19 @@ Un professionnel de la santé ne peut porter un titre ou se référer à une for
 département.
 
 Section 2 Droit de pratique
-Art. 74 Principe
-Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratique délivrée par le département.
+Art. 74(17) Principe
+1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratique délivrée par le département ou a suivi le processus
+d’annonce, prévu par la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.
+2 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la
+vérification de ces qualifications, du 14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une
+période maximale de 90 jours civils doivent s’annoncer.
 Art. 75 Autorisation de pratique
-1 L’autorisation de pratique est délivrée au professionnel de la santé qui :
-a) possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
-b) ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession; (15)
-c) n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle
-grave ou répétée ou pour un comportement indigne de sa profession.(15)
+1 L’autorisation de pratique est délivrée au professionnel de la santé :
+a) qui possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
+b) qui ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
+c) qui, en Suisse ou à l’étranger, n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait pas l’objet de sanction administrative ou de condamnation pénale
+pour une faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession;
+d) dont la pratique, en Suisse ou à l’étranger, n’engendre pas un risque sérieux de mise en danger de la santé ou de la vie des patients. (17)
 2 Lorsque le professionnel de la santé est au bénéfice d’une autorisation de pratiquer dans un autre canton, le département peut lui demander de lui fournir une copie conforme et
 actuelle de cette autorisation.(4)
 3 Le Conseil d’Etat établit la liste des documents à joindre à la demande d’autorisation de pratiquer. (15)
@@ -446,7 +451,7 @@ Art. 78(4) Durée du droit de pratique
 Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit
 de pratiquer peut être prolongé pour 3 ans, puis tous les 2 ans.(15)
 Art. 79 Inscription dans les registres
-1 Le département tient, par profession, un registre dans lequel sont inscrites les autorisations délivrées.
+1 Le département tient un registre dans lequel sont inscrites, par profession, les autorisations délivrées, ainsi que les annonces et déclarations enregistrées. (17)
 2 Les registres sont publics.
 3 Les professionnels de la santé inscrits dans les registres sont tenus d’informer le département de tout fait pouvant entraîner une modification de leur inscription.
 4 L’exercice d’une profession médicale universitaire est exclusif de toute autre profession régie par la présente loi, à l’exception du médecin qui est également dentiste. Il en va de
@@ -483,11 +488,11 @@ Art. 85(4) Assurance responsabilité civile
 1 Les professionnels de la santé qui entendent exercer à titre indépendant ou dépendant sous leur propre responsabilité doivent être couverts par une assurance responsabilité civile
 professionnelle.
 2 L’assurance responsabilité civile professionnelle doit offrir une couverture adaptée à la nature et à l’étendue des risques liés aux activités développées.
+
 Art. 86 Formation continue
 1 Tout professionnel de la santé doit suivre régulièrement une formation continue.
 2 Le Conseil d’Etat encourage les professionnels de la santé à compléter leur formation.
 3 Le Conseil d’Etat règle les modalités de la formation continue en concertation avec les associations professionnelles concernées dans la mesure où celles-ci ne sont pas réglées par
-
 une disposition fédérale.
 Art. 87 Secret professionnel – Principe
 1 Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel.
@@ -564,10 +569,10 @@ procéder aux contrôles nécessaires afin de s’assurer du respect des exigenc
 
 Chapitre VIII Institutions de santé
 Art. 100 Définition et champ d’application
+
 1 Par institution de santé, on entend tout établissement, organisation, institut ou service qui a, parmi ses missions, celle de fournir des soins.
 2 Le Conseil d’Etat détermine les catégories d’institutions de santé. (15)
 3 Les cabinets individuels ou de groupe ne sont pas soumis au présent chapitre.
-
 Art. 101 Autorisation d’exploitation
 1 Afin de protéger la santé des patients et de la population et de garantir des soins appropriés de qualité, la création, l’extension, la transformation et l’exploitation de toute institution de
 santé sont soumises à autorisation.
@@ -585,10 +590,10 @@ de cette matière.
 5 L'autorisation d'exploitation relative aux établissements médico-sociaux mentionnés par l'article 100, alinéa 2, lettre b, est accordée par l'autorité compétente en vertu de la loi sur la
 gestion des établissements pour personnes âgées, du 4 décembre 2009, sur la base du préavis du département attestant du respect des exigences découlant de la présente loi.(5)
 Art. 102 Autorisation d’assistance pharmaceutique
-1 Les institutions de santé visées à l’article 100, alinéa 2, lettre a, doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des
-médicaments, adapté à ses besoins. Une autorisation particulière d’assistance pharmaceutique lui est alors délivrée par le département.
+1 Les établissements médicaux privés et publics doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des médicaments, adapté à
+leurs besoins. Une autorisation d’assistance pharmaceutique leur est alors délivrée par le département.(17)
 2 Les médicaments que le pharmacien responsable commande sont destinés exclusivement aux patients hospitalisés.
-3 L’institution peut demander à être exemptée de cette obligation si elle ne traite qu’un volume restreint de médicaments.
+3 Le département peut exempter de cette obligation les institutions ne dispensant pas de soins stationnaires si elles ne traitent qu’un volume restreint de médicaments. (17)
 Art. 103 Durée
 1 L’autorisation d’exploiter une institution de santé est accordée en principe pour une durée indéterminée.
 2 Pour de justes motifs, l’autorisation d’exploiter une institution de santé est accordée pour une durée déterminée. Son renouvellement fait alors l’objet d’une procédure simplifiée.
@@ -643,11 +648,11 @@ renouvelable des médicaments à leurs patients dans les cas d’urgence.(4)
 Art. 115 Vente par correspondance
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la législation fédérale en la matière.
 Art. 116 Autorisation du commerce de détail
+
 1 La remise des médicaments doit se faire en pharmacie ou dans les lieux ou par les autres personnes désignées par ordonnance du Conseil fédéral.
 2 Les institutions de santé remettant des médicaments doivent posséder une autorisation délivrée par le département.
 3 Cette autorisation n’est accordée qu’aux institutions disposant du personnel, des locaux et des équipements tels que fixés par le Conseil d’Etat, les compétences de l’autorité fédérale
 compétente étant réservées.
-
 4 La remise des médicaments rangés par l’Institut suisse des produits thérapeutiques dans la catégorie des médicaments en vente libre n’est pas soumise à autorisation.
 Art. 117 Publicité
 Les dispositions de l’article 89 concernant la publicité s’appliquent par analogie au titulaire d’une autorisation de commerce de détail.
@@ -736,7 +741,6 @@ b) le médecin cantonal et le pharmacien cantonal, s’agissant des amendes n’
 Dispositions particulières
 
 5 L’amende peut être prononcée en plus de l’interdiction de pratiquer.
-
 6 Les sanctions administratives peuvent être accompagnées de l’injonction de suivre une formation complémentaire ou de procéder aux aménagements nécessaires pour se mettre en
 conformité avec les conditions de pratique ou d’exploitation.
 7 A titre de mesure provisionnelle, pendant toute procédure disciplinaire, le département ou, sur délégation, le médecin cantonal ou le pharmacien cantonal peuvent limiter l’autorisation
@@ -818,11 +822,11 @@ c) la loi sur les prélèvements et les transplantations d’organes et de tissu
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
 Art. 137 Entrée en vigueur
+
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 138 Dispositions transitoires
 1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci
 dès l'entrée en vigueur de la présente loi.
-
 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux
 médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants
 continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession.
@@ -886,8 +890,10 @@ L sur la santé
 10.05.2014
 
 29.01.2016
+18.03.2016
 
 30.03.2016
+14.05.2016
 
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
@@ -912,3 +918,4 @@ n.t. : 58/1, 58/3
 n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 a. : 41
 16. n.t. : 61, 62, 63, 64
+17. n.t. : 74, 75/1, 79/1, 102/1, 102/3
