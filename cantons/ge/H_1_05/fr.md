@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/173917/fr"
+version: "2016-05-15"
+source: "https://www.lexfind.ch/tolv/173918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -21,13 +21,13 @@ du 18 décembre 1987
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu les articles 3 et 106 de la loi fédérale sur la circulation routière, du 19 décembre 1958;
-vu la loi fédérale sur les amendes d’ordre infligées aux usagers de la route, du 24 juin 1970,
+vu la loi fédérale sur les amendes d’ordre (31), du 24 juin 1970,
 décrète ce qui suit :
 
 Chapitre I Champ d’application
 Art. 1 Législation fédérale
-La présente loi régit l’application de la loi fédérale sur la circulation routière, du 19 décembre 1958, de la loi fédérale sur les amendes d’ordre infligées aux usagers de la route, du 24
-juin 1970, ainsi que de leurs dispositions d’exécution.
+La présente loi régit l’application de la loi fédérale sur la circulation routière, du 19 décembre 1958, de la loi fédérale sur les amendes d’ordre (31), du 24 juin 1970, ainsi que de leurs
+dispositions d’exécution.
 
 Chapitre II Réglementation et restriction de la circulation
 Section 1 Généralités
@@ -94,8 +94,8 @@ denses est celle de 2011. Le nombre de places est précisé dans le règlement;
 b) le taux d’occupation maximal de 80% n’est pas dépassé plus de 20 jours par année. (30)
 3 Le principe de compensation est appliqué de manière impérative dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses. (30)
 4 La compensation s’effectue dans le périmètre d’influence concerné, si possible à moins de 500 mètres de rayon, mais au maximum à 750 mètres.
-5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
 
+5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
 Art. 7C (21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des voitures automobiles.
 2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
@@ -177,8 +177,8 @@ Le groupe de travail interdépartemental émet un préavis sur les projets de r�
 
 Section 2(12) Conseil des déplacements
 Art. 15(12) Composition
-Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 
+Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 désigne le président.
 Art. 16(12) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
@@ -291,6 +291,7 @@ Entrée en vigueur
 16.04.2015
 27.08.2015
 28.01.2016
+15.05.2016
 
 03.09.2012
 04.03.2013
@@ -301,6 +302,7 @@ Entrée en vigueur
 01.08.2015
 31.10.2015
 30.03.2016
+15.05.2016
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -335,3 +337,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 28. n. : 8B, 8C, 8D
 29. n.t. : 9
 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3
+31. n.t. : rectification selon 7C/1, B 2 05 (cons., 1)
