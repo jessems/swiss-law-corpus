@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20160101-de-pdf-a.pdf"
+version: "2016-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20160516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20160516-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. Januar 2016)
+vom 24. Oktober 2007 (Stand am 16. Mai 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -131,7 +131,7 @@ Person noch im Ausland, so ermächtigt die zuständige Behörde die Auslandvertr
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6273, 2009 349).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 
@@ -185,8 +185,7 @@ Ausweis bezeichnete Gebiet berechtigt ist;
 c.
 
 andere Ausweise, die Gewähr dafür bieten, dass die Inhaberin oder der Inhaber damit jederzeit ein genügendes Ausweispapier erhalten kann, das zur
-Einreise in den ausstellenden Staat oder in das im Ausweis bezeichnete
-Gebiet berechtigt.
+Einreise in den ausstellenden Staat oder in das im Ausweis bezeichnete Gebiet berechtigt.
 
 2 Bei der Anmeldung muss kein gültiges ausländisches Ausweispapier vorgelegt
 
@@ -689,8 +688,9 @@ Voraussetzungen für die vorgesehene Aus- oder Weiterbildung erfüllt sind.
 test verlangen.
 
 3. Abschnitt: Rentnerinnen und Rentner
-Art. 25
 (Art. 28 AuG)
+
+Art. 25
 1 Das Mindestalter für die Zulassung von Rentnerinnen und Rentnern beträgt
 55 Jahre.
 2 Besondere persönliche Beziehungen zur Schweiz liegen insbesondere vor, wenn:
@@ -2663,8 +2663,7 @@ oder Behandlung erforderlich sind
 
 rigen der Gesundheitsberufe oder Personen, die einem entsprechenden Berufsgeheimnis unterliegen, und nur mit ausdrücklicher Einwilligung der betroffenen Person oder ihres Vertreters oder ihrer Vertreterin übermittelt werden. Ist die betroffene
 Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung zu
-geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der
-betroffenen Person oder einer Drittperson erfordert.
+geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der betroffenen Person oder einer Drittperson erfordert.
 3 Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der
 
 Verordnung (EU) Nr. 604/201381 und nach den Artikeln 8 Absatz 3 und 15a der
@@ -2749,15 +2748,10 @@ Anerkennung von ausländischen Wegweisungsverfügungen
 1 Ausländerinnen und Ausländer können von den kantonalen Ausländerbehörden
 
 nach den Voraussetzungen der Richtlinie 2001/40/EG83 in ihren Heimat- oder Herkunftsstaat ausgeschafft werden, wenn ein rechtskräftiger Wegweisungsentscheid
-eines Staats, der durch eines der Schengen-Assoziierungsabkommen84 gebunden ist,
-feststellt, dass die Einreisevoraussetzungen nach Artikel 5 Absatz 1 des Schengener
-Grenzkodex85 nicht erfüllt sind.
+
 82
 
 83
-
-84
-85
 
 40
 
@@ -2767,22 +2761,20 @@ von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzsta
 Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkennung
 von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss
 ABl. L 149 vom 2.6.2001, S. 34.
-Die Schengen-Assoziierungsabkommen sind in Anhang 3 aufgeführt.
-Verordnung (EG) Nr. 562/2006 des Europäischen Parlaments und des Rates vom
-15. März 2006 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch
-Personen (Schengener Grenzkodex), ABl. L 105 vom 13.4.2006, S. 1; zuletzt geändert
-durch Verordnung (EU) Nr. 1051/2013, ABl. L 295 vom 6.11.2013, S. 1.
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
 
+eines Staats, der durch eines der Schengen-Assoziierungsabkommen84 gebunden ist,
+feststellt, dass die Einreisevoraussetzungen nach Artikel 6 Absatz 1 des Schengener
+Grenzkodex85 nicht erfüllt sind.86
 2 Die Kantone prüfen, ob der Vollzug der Wegweisung in den Heimat- oder Her-
 
 kunftsstaat weiterhin zulässig, zumutbar und möglich ist, und erlassen eine Verfügung.
 3 Die Kosten für den Wegweisungsvollzug werden nach Artikel 7 der Richtlinie
 
-2001/40/EG und nach der Entscheidung 2004/191/EG86 zurückerstattet. Das SEM
+2001/40/EG und nach der Entscheidung 2004/191/EG87 zurückerstattet. Das SEM
 ist die Kontaktstelle im Sinne dieser Entscheidung.
 Art. 84
 
@@ -2790,66 +2782,55 @@ Gültigkeit der arbeitsmarktlichen Vorentscheide
 
 Die Gültigkeitsdauer arbeitsmarktlicher Vorentscheide beträgt sechs Monate. Sie
 kann aus wichtigen Gründen verlängert werden.
-Art. 85
+Art. 8588
 
 Zustimmungspflichtige Bewilligungen und Vorentscheide
-(Art. 99 AuG)
+(Art. 30 Abs. 2 und 99 AuG)
 
-1 Das SEM ist zuständig für die Zustimmung zur Erteilung der Kurzaufenthalts-,
+1 Das SEM ist zuständig für die Zustimmung zur Erteilung und Erneuerung der
 
-Aufenthalts- oder Niederlassungsbewilligung sowie zur Verlängerung der Aufenthaltsbewilligung, wenn:
-a.
+Kurzaufenthalts- und Aufenthaltsbewilligung, zur Erteilung der Niederlassungsbewilligung sowie zu den Vorentscheiden der kantonalen Arbeitsmarktbehörden
+(Art. 83).
+2 Das Eidgenössische Justiz- und Polizeidepartement legt in einer Verordnung fest,
 
-es ein Zustimmungsverfahren zur Koordination der Praxis im Rahmen des
-Gesetzesvollzugs für bestimmte Personen- und Gesuchskategorien als notwendig erachtet;
+in welchen Fällen die Kurzaufenthalts-, Aufenthalts- oder Niederlassungsbewilligung sowie die Vorentscheide der kantonalen Arbeitsmarktbehörden dem Zustimmungsverfahren unterliegen.
+3 Die kantonale Ausländerbehörde (Art. 88 Abs. 1) kann dem SEM für die Über-
 
-b.
-
-es die Unterbreitung zur Zustimmung in einem Einzelfall verlangt;
-
-c.
-
-eine vorzeitige Erteilung der Niederlassungsbewilligung nach Artikel 34
-Absätze 3 und 4 AuG erfolgen soll;
-
-d.
-
-Bewilligungen zur Erwerbstätigkeit bis zu längstens vier Monaten nach Artikel 19 Absatz 4 Buchstabe a erteilt werden.
-
-2 Vor
-
-der Erteilung einer Kurzaufenthaltsbewilligung (Art. 32 AuG) oder einer
-Aufenthaltsbewilligung (Art. 33 AuG) mit Erwerbstätigkeit sind die arbeitsmarktlichen Vorentscheide (Art. 83) dem SEM zur Zustimmung zu unterbreiten. Ausgenommen sind Vorentscheide für Kurzaufenthaltsbewilligungen nach Artikel 19
-Absatz 4. 87
-
-3 Die kantonale Ausländerbehörde (Art. 88 Abs. 1) kann dem SEM zudem einen
-
-kantonalen Entscheid für die Überprüfung der bundesrechtlichen Voraussetzungen
-zur Zustimmung unterbreiten.
+prüfung der bundesrechtlichen Voraussetzungen einen kantonalen Entscheid zur
+Zustimmung unterbreiten.
 Art. 86
 
 Zustimmungsverfahren
 
 1 Das SEM kann die Zustimmung verweigern oder mit Bedingungen verbinden.
+2 Es verweigert die Zustimmung zur:
+84
+85
 
 86
-
 87
 
+88
+
+Diese Abkommen sind in Anhang 3 aufgeführt.
+Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom
+9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch
+Personen (Schengener Grenzkodex) (kodifizierte Fassung), Fassung gemäss ABl. L 77
+vom 23.3.2016, S. 1.
+Fassung gemäss Ziff. II der V vom 4. Mai 2016, in Kraft seit 16. Mai 2016
+(AS 2016 1283).
 Entscheidung 2004/191/EG des Rates vom 23. Februar 2004 zur Festlegung der Kriterien
 und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der
 Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 60
 vom 27.2.2004, S. 55.
-Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2016
-(AS 2014 3541).
+Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2739).
 
 41
 
 142.201
 
 Migration
-
-2 Es verweigert die Zustimmung zur:
 
 a.
 
@@ -2896,7 +2877,7 @@ Fotos;
 
 c.
 
-DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 200488
+DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 200489
 über genetische Untersuchungen beim Menschen.
 
 1bis Die Fingerabdrücke und Fotos nach Absatz 1 Buchstaben a und b können
@@ -2904,7 +2885,7 @@ zwecks Aufnahme in das automatisierte Fingerabdruck-Identifikationssystem
 (AFIS) des Bundesamtes für Polizei abgenommen oder erstellt werden, sofern die
 betroffene Person:
 
-88
+89
 
 42
 
@@ -2917,15 +2898,14 @@ b.
 
 das vorgewiesene Identitäts- oder Reisedokument nicht rechtmässig besitzt;
 
+c.
+
+sich weigert oder nicht in der Lage ist, die Identität zu belegen;
 SR 810.12
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
-
-c.
-
-sich weigert oder nicht in der Lage ist, die Identität zu belegen;
 
 d.
 
@@ -2934,32 +2914,33 @@ gefälschte oder verfälschte Belege einreicht;
 e.
 
 rechtswidrig in die Schweiz ein- oder aus der Schweiz ausreist oder sich
-rechtswidrig in der Schweiz aufhält.89
+rechtswidrig in der Schweiz aufhält.90
 
 1ter Zur Feststellung und Sicherung der Identität der betroffenen Person können die
 
 Behörden nach Artikel 4 Absatz 1 Buchstabe e der Verordnung vom 6. Dezember
-201390 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.91
+201391 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.92
 1quater Das SEM kann einer Behörde nach Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (auftraggebende Behörde) gestatten, im AFIS Datenabgleiche
 vorzunehmen. Die auftraggebende Behörde stellt dem SEM vorgängig einen schriftlichen Antrag, in dem sie darlegt, dass die Datenabgleiche für die Erfüllung ihrer
-Tätigkeit erforderlich sind.92
+Tätigkeit erforderlich sind.93
 1quinquies Es bereitet das Ergebnis eines Abgleichs nach Absatz 1quater, das ihm der für
-die Führung des AFIS zuständige Dienst übermittelt hat, auf und leitet es der auftraggebenden Behörde zu.93
+die Führung des AFIS zuständige Dienst übermittelt hat, auf und leitet es der auftraggebenden Behörde zu.94
 1sexies Die biometrischen erkennungsdienstlichen Daten, die von den Behörden nach
 Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die
 Bearbeitung biometrischer erkennungsdienstlicher Daten erhoben worden sind,
-werden nicht in das AFIS aufgenommen.94
+werden nicht in das AFIS aufgenommen.95
 2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
 
 zugehörigen Personendaten richten sich nach der Verordnung vom 6. Dezember
 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten. Die ZweiFinger-Abdrücke werden zwei Jahre nach der erkennungsdienstlichen Erfassung
-gelöscht.95
+gelöscht.96
 3 Für die Bearbeitung, Bekanntgabe und Speicherung der Daten und für die Daten-
 
 sicherheit gelten die massgebenden Bestimmungen der Verordnung vom 12. April
-200696 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung), insbesondere die Artikel 2, 4, 9, 11 sowie 16–19 ZEMIS-Verordnung.
+200697 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung), insbesondere die Artikel 2, 4, 9, 11 sowie 16–19 ZEMIS-Verordnung.
+4 Das Gesichtsbild und die zwei Fingerabdrücke nach Artikel 71c zur Ausstellung
+eines Ausländerausweises werden nach Massgabe der Verordnung (EG)
 
-89
 90
 91
 92
@@ -2967,6 +2948,7 @@ sicherheit gelten die massgebenden Bestimmungen der Verordnung vom 12. April
 94
 95
 96
+97
 
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 SR 361.3
@@ -2983,12 +2965,10 @@ SR 142.513
 
 Migration
 
-4 Das Gesichtsbild und die zwei Fingerabdrücke nach Artikel 71c zur Ausstellung
-eines Ausländerausweises werden nach Massgabe der Verordnung (EG)
-Nr. 1030/200297 verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der
-ZEMIS-Verordnung geregelt.98
+Nr. 1030/200298 verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der
+ZEMIS-Verordnung geregelt.99
 
-10a. Kapitel:99 Eurodac
+10a. Kapitel:100 Eurodac
 Art. 87a
 
 Fingerabdruckspezialistinnen und -spezialisten
@@ -3000,7 +2980,7 @@ fung der Fingerabdrücke Fingerabdruckspezialistinnen und -spezialisten der
 AFIS/DNA-Services des Bundesamtes für Polizei nach Artikel 102ater AsylG eingesetzt.
 2 Das Verfahren richtet sich nach Artikel 11 der Asylverordnung 3 vom 11. August
 
-1999100 (AsylV 3). Die Spezialistin oder der Spezialist übermittelt das Ergebnis der
+1999101 (AsylV 3). Die Spezialistin oder der Spezialist übermittelt das Ergebnis der
 Überprüfung an das SEM sowie an die Stellen, die den Abgleich im Eurodac vorgenommen haben (Grenzwachtkorps, kantonale und kommunale Polizeibehörden).
 Art. 87b
 
@@ -3008,43 +2988,49 @@ Recht auf Auskunft und Recht auf Berichtigung oder Löschung
 von Daten im Eurodac
 
 Das Verfahren zur Ausübung des Rechts auf Auskunft und des Rechts auf Berichtigung oder Löschung von Daten im Eurodac richtet sich nach Artikel 11a AsylV
-3101.
+3102.
 Art. 87c
 
 Haftung in Zusammenhang mit dem Betrieb des Eurodac
 
 Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet
-sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958102, insbesondere nach
+sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958103, insbesondere nach
 dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
+Art. 87d
 
-97
+Aufsicht über die Bearbeitung von Daten im Eurodac
+und Datensicherheit
+
+Die Artikel 11c und 12 AsylV 3104 gelten sinngemäss für die Aufsicht über die
+Bearbeitung von Daten im Eurodac und für die Datensicherheit.
+
 98
+99
+
+100
+
+101
+102
+103
+104
+
+44
 
 Siehe Fussnote zu Art. 71c.
 Eingefügt durch Ziff. I der V vom 17. Dez. 2010 (AS 2011 99). Fassung gemäss Ziff. I 1
 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015
 (AS 2015 1849).
-99
 Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 20. Juli 2015 (AS 2015 1849).
-100 SR 142.314
-101 SR 142.314
-102 SR 170.32
-
-44
+SR 142.314
+SR 142.314
+SR 170.32
+SR 142.314
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Art. 87d
-
 142.201
-
-Aufsicht über die Bearbeitung von Daten im Eurodac
-und Datensicherheit
-
-Die Artikel 11c und 12 AsylV 3103 gelten sinngemäss für die Aufsicht über die
-Bearbeitung von Daten im Eurodac und für die Datensicherheit.
 
 11. Kapitel: Zuständigkeiten, Mitteilungen und Fristen
 Art. 88
@@ -3057,7 +3043,7 @@ Vollzug des AuG und der Ausführungsverordnungen zuständig sind.
 2 Das SEM ist für alle Vollzugsaufgaben des AuG und der Ausführungsverordnun-
 
 gen zuständig, die nicht einer kantonalen Behörde oder einer anderen Bundesbehörde zugewiesen wurden.
-Art. 88a104
+Art. 88a105
 
 Spezielle Situation von unbegleiteten Minderjährigen
 (Art. 64 Abs. 4 und 5 und Art. 64a Abs. 3bis AuG)
@@ -3094,10 +3080,13 @@ des Gesundheitswesens.
 
 5 Die zuständige kantonale Behörde teilt den weiteren am Verfahren beteiligten
 
-kantonalen und eidgenössischen Behörden sowie der minderjährigen Person unver103
-104
+kantonalen und eidgenössischen Behörden sowie der minderjährigen Person unverzüglich mit, wenn eine Vertrauensperson bestimmt worden ist oder wenn vormundschaftliche Massnahmen angeordnet worden sind.
+6 Personen, die minderjährige Personen anhören, tragen den besonderen Aspekten
 
-SR 142.314
+der Minderjährigkeit Rechnung.
+
+105
+
 Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 20. Juli 2015 (AS 2015 1849).
@@ -3105,19 +3094,14 @@ aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft sei
 45
 
 142.201
+Art. 89
 
 Migration
-
-züglich mit, wenn eine Vertrauensperson bestimmt worden ist oder wenn vormundschaftliche Massnahmen angeordnet worden sind.
-6 Personen, die minderjährige Personen anhören, tragen den besonderen Aspekten
-
-der Minderjährigkeit Rechnung.
-Art. 89
 
 Weisungen des SEM
 
 Das SEM erlässt die für den Vollzug dieser Verordnung erforderlichen Weisungen.
-Art. 89a105
+Art. 89a106
 
 Bekanntgabe von Personendaten an einen Staat, der durch keines
 der Schengen-Assoziierungsabkommen gebunden ist
@@ -3178,7 +3162,7 @@ Fristenberechnung
 
 Bei der Berechnung von Anmeldefristen wird der Tag der Einreise mitgezählt.
 
-105
+106
 
 46
 
@@ -3189,10 +3173,10 @@ Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
 
-11a. Kapitel:106 Strafbestimmungen
-Art. 90a
+11a. Kapitel:107 Strafbestimmungen
 (Art. 120 Abs. 2 AuG)
 
+Art. 90a
 Mit Busse bis zu 1000 Franken wird bestraft, wer vorsätzlich oder fahrlässig die
 Pflicht zur Vorlage oder Abgabe des Ausländerausweises nach Artikel 63 oder 72
 verletzt.
@@ -3205,25 +3189,25 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Vollziehungsverordnung vom 1. März 1949107 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
+Vollziehungsverordnung vom 1. März 1949108 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
 
 2.
 
-Verordnung vom 20. April 1983108 über das Zustimmungsverfahren im Ausländerrecht;
+Verordnung vom 20. April 1983109 über das Zustimmungsverfahren im Ausländerrecht;
 
 3.
 
-Verordnung vom 20. Januar 1971109 über die Meldung wegziehender Ausländer;
+Verordnung vom 20. Januar 1971110 über die Meldung wegziehender Ausländer;
 
 4.
 
-Verordnung vom 19. Januar 1965110 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
+Verordnung vom 19. Januar 1965111 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
 
 5.
 
-Verordnung vom 6. Oktober 1986111 über die Begrenzung der Zahl der Ausländer.
+Verordnung vom 6. Oktober 1986112 über die Begrenzung der Zahl der Ausländer.
 
-Art. 91a112
+Art. 91a113
 
 Übergangsbestimmung zu den autonomen Vorauskontingenten
 für Staatsangehörige von Kroatien
@@ -3233,15 +3217,15 @@ für Staatsangehörige von Kroatien
 mens auf Kroatien werden für die Erteilung von Kurzaufenthaltsbewilligungen nach
 Artikel 19 und Aufenthaltsbewilligungen nach Artikel 20 an Staatsangehörige von
 Kroatien zusätzliche jährliche Kontingente für den Bund reserviert.
-106
 107
-
 108
+
 109
 110
 111
-
 112
+
+113
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6273).
@@ -3288,7 +3272,7 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Anhang 1113
+Anhang 1114
 (Art. 19 und 19a)
 
 Höchstzahlen für Kurzaufenthaltsbewilligungen
@@ -3358,7 +3342,7 @@ Höchstzahl für den Bund: 2000
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2016 bis zum 31. Dezember
 2016.
-3. Die durch die Änderung vom 28. November 2014114 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 28. November 2014115 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19a werden insgesamt auf 2000 festgesetzt:
 1. Januar–31. März
@@ -3381,11 +3365,11 @@ werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 2016 und werden quartalsweise freigegeben.
 6. Die durch die Änderung vom 28. November 2014 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
-113
+114
 
 Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4737).
-114 AS 2014 4441
+115 AS 2014 4441
 
 49
 
@@ -3393,7 +3377,7 @@ Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
 
 Migration
 
-Anhang 2115
+Anhang 2116
 (Art. 20 und 20a)
 
 Höchstzahlen für Aufenthaltsbewilligungen
@@ -3463,7 +3447,7 @@ Höchstzahl für den Bund: 1250
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2016 bis zum 31. Dezember
 2016.
-3. Die durch die Änderung vom 28. November 2014116 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 28. November 2014117 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20a
 werden insgesamt auf 250 festgesetzt:
@@ -3487,11 +3471,11 @@ werden insgesamt auf 250 festgesetzt:
 2016 und werden quartalsweise freigegeben.
 6. Die durch die Änderung vom 28. November 2014 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
-115
+116
 
 Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4737).
-116 AS 2014 4441
+117 AS 2014 4441
 
 50
 
@@ -3499,58 +3483,57 @@ Fassung gemäss Ziff. I der V vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Anhang 3117
+Anhang 3118
 (Art. 1 Abs. 2)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-117
-
 118
+
 119
 120
 121
 122
 123
+124
 
 a.
 
-Abkommen vom 26. Oktober 2004118 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+Abkommen vom 26. Oktober 2004119 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
 über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
 Entwicklung des Schengen-Besitzstands;
 
 b.
 
-Abkommen vom 26. Oktober 2004119 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004120 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Vereinbarung vom 22. September 2011120 zwischen der Europäischen Union
+Vereinbarung vom 22. September 2011121 zwischen der Europäischen Union
 sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
 Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
 dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
-bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die
-Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-unterstützen;
+bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
 
 d.
 
-Übereinkommen vom 17. Dezember 2004121 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004122 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 e.
 
-Abkommen vom 28. April 2005122 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005123 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 f.
 
-Protokoll vom 28. Februar 2008123 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft
-und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen EidgenossenEingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
+Protokoll vom 28. Februar 2008124 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft
+und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über
+Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
 (AS 2008 5421). Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit
 15. Okt. 2015 (AS 2015 3721).
 SR 0.362.31
@@ -3566,7 +3549,6 @@ SR 0.362.311
 
 Migration
 
-schaft, der Europäischen Union und der Europäischen Gemeinschaft über
 die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 52
@@ -3574,41 +3556,40 @@ die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwend
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
-Anhang 4124
+Anhang 4125
 (Art. 1 Abs. 3)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-124
-
 125
+
 126
 127
 128
+129
 
 a.
 
-Abkommen vom 26. Oktober 2004125 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004126 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004126 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004127 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008127 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
-Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+Protokoll vom 28. Februar 2008128 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008128 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008129 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
