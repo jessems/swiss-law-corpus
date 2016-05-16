@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/175029/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/175030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -175,17 +175,17 @@ g) de coordonner les contrôles dans les entreprises avec ceux prescrits par d�
 h) de fournir sur demande à la population les renseignements demandés, dans les limites de l’article 24, alinéa 5, OUC.
 
 Section 2 Dissémination dans l’environnement
-Art. 17 Autorité compétente
-La direction générale de l’agriculture (7) est l’autorité cantonale compétente pour l’exécution de l’ODE.
+Art. 17(16) Autorité compétente
+La direction générale de l’agriculture et de la nature est l’autorité cantonale compétente pour l’exécution de l’ODE.
 Art. 18 Attributions
-1 La direction générale de l’agriculture (7) est chargée :
+1 La direction générale de l’agriculture et de la nature est chargée : (16)
 a) de surveiller l’observation du devoir de diligence relatif à l’utilisation d’organismes dans l’environnement, au sens de l’article 26, ODE;
 b) le cas échéant, de représenter le canton dans le cadre du groupe fédéral de suivi, au sens de l’article 27, ODE;
 c) d’assurer le contrôle ultérieur (surveillance du marché) dans les cas où le service du pharmacien cantonal ou le service de la consommation et des affaires vétérinaires ne
 l’effectuent pas déjà en vertu d’autres prescriptions(art. 28 et 29, ODE);
 d) sur demande, de fournir à la population les renseignements disponibles (art. 34, ODE);
 e) elle est également compétente pour lutter contre les organismes nuisibles pour l’environnement et d’en informer l’Office fédéral de l’environnement (art. 32, al. 1 et 2, ODE). (3)
-2 La direction générale de l’agriculture (7) fournit son préavis aux autorités fédérales compétentes :
+2 La direction générale de l’agriculture et de la nature fournit son préavis aux autorités fédérales compétentes : (16)
 a) lors des demandes d’autorisation de dissémination expérimentales (art. 14 et 18, al. 4, lettre c, ODE);
 
 b) lors de l’octroi des autorisations de dissémination expérimentales (art. 19, al. 1, ODE).
@@ -315,9 +315,11 @@ vigueur
 
 15.05.2014
 29.10.2014
+25.11.2015
 
 15.05.2014
 05.11.2014
+17.05.2016
 
 Modifications :
 1. n.t. : 11/1a
@@ -339,3 +341,4 @@ a. : 4/1g (d. : 4/1h >> 4/1g),
 n.t. : 4/1c, 9/b, 11, 20
 14. n.t. : rectification selon 7C/1, B 2 05 (12/2)
 15. n.t. : 14/1
+16. n.t. : 17, 18/1 phr. 1, 18/2 phr. 1
