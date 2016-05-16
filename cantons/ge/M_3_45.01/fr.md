@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2013-12-25"
-source: "https://www.lexfind.ch/tolv/169728/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/169729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -26,12 +26,11 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
 1 Le service de la consommation et des affaires vétérinaires (ci-après : service) est compétent pour l'application de la loi et du présent règlement.
-2 Il collabore avec les autres départements intéressés, les communes, la direction générale de l'agriculture, la direction générale de la nature et du paysage, la police cantonale et les
-agents de la police municipale.
+2 Il collabore avec les autres départements intéressés, les communes, la direction générale de l'agriculture et de la nature, la police cantonale et les agents de la police municipale. (3)
 Art. 2 Commission consultative en matière de gestion des chiens
 1 La commission consultative en matière de gestion des chiens, prévue à l'article 3, alinéa 2, de la loi (ci-après : la commission), est composée de 12 membres et comprend :
 a) 1 collaborateur du service;
-b) 1 représentant de la direction générale de la nature et du paysage;
+b) 1 représentant de la direction générale de l'agriculture et de la nature; (3)
 c) 1 représentant de la brigade des chiens de la police;
 d) 1 représentant de l'Association des communes genevoises;
 e) 1 représentant de la Ville de Genève;
@@ -95,8 +94,8 @@ Art. 10 Conditions de l'autorisation pour promeneurs de chiens
 1 La demande d'octroi d'une autorisation pour promeneurs de chiens doit être formulée par écrit, dûment motivée et adressée au service.
 2 L'autorisation délivrée par le service est personnelle, intransmissible et est octroyée si les conditions cumulatives suivantes sont réalisées :
 a) disposer de connaissances suffisantes en matière de besoins comportementaux des chiens;
-
 b) être majeur et n'avoir fait l'objet d'aucune sanction ou mesure administrative relative aux animaux sur le territoire suisse;
+
 c) disposer d'un véhicule agréé par le service;
 d) ne pas conduire plus de 5 chiens sous sa responsabilité lors de la promenade, y compris ses propres canidés;
 e) faire des trajets, entre le départ et le retour des chiens, les plus courts possibles;
@@ -125,13 +124,13 @@ communes;
 k) les réserves naturelles sauf dérogations fixées dans les plans de gestion, les réserves forestières, ainsi que les secteurs mis à ban;
 l) sur les berges et dans l'eau, pendant les mois d'octobre à mars, pour ne pas déranger les oiseaux d'eau, dans le périmètre de la réserve d'oiseaux d'eau et de migrateurs
 d'importance internationale, comprenant la rade et le cours du Rhône, ainsi que dans les vallons de la Laire et de l'Allondon, conformément à la signalisation mise en place par la
-direction générale de la nature et du paysage. Dans la mesure où les objectifs de protection ne sont pas remis en cause, la direction générale de la nature et du paysage peut
-lever ces restrictions en tout ou partie;
+direction générale de l'agriculture et de la nature. Dans la mesure où les objectifs de protection ne sont pas remis en cause, la direction générale de l'agriculture et de la nature
+peut lever ces restrictions en tout ou partie;(3)
 m) dans toutes les cultures.
 2 Ces interdictions ne s'appliquent pas aux personnes dont le déplacement nécessite l'utilisation d'un chien d'aveugle ou de personne handicapée.
 3 L'interdiction visée à l'alinéa 1, lettre g, concernant les lieux voués à la consommation de denrées alimentaires ne s'applique pas non plus aux personnes accompagnées d'un chien
 dont l'accès à la salle à manger de l'établissement est autorisé par la personne responsable.(1)
-4 Des dérogations peuvent être accordées, à titre exceptionnel, par le service, sous réserve de la compétence de la direction générale de la nature et du paysage. (1)
+4 Des dérogations peuvent être accordées, à titre exceptionnel, par le service, sous réserve de la compétence de la direction générale de l'agriculture et de la nature. (3)
 Art. 14 Accès autorisés sous condition
 Les chiens doivent être tenus en laisse :
 a) dans les localités ainsi que sur les voies publiques ouvertes à la circulation;
@@ -139,14 +138,14 @@ b) dans les promenades et quais promenades, jardins et parcs publics, ainsi que 
 c) à l'Aéroport international de Genève;
 d) sur les chemins autorisés dans le site protégé du Moulin-de-Vert;
 e) à l'intérieur du périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale, mentionnée à l'article 13, alinéa 1, lettre l; dans la mesure où les objectifs
-de protection ne sont pas remis en cause, la direction générale de la nature et du paysage peut lever ces restrictions en tout ou partie;
-f) en forêt, du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne possède pas la stricte maîtrise de son animal. La direction générale de la nature et du paysage peut désigner
-des secteurs et fixer des conditions, en vue d'assouplir cette obligation;
+de protection ne sont pas remis en cause, la direction générale de l'agriculture et de la nature peut lever ces restrictions en tout ou partie;(3)
+f) en forêt, du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne possède pas la stricte maîtrise de son animal. La direction générale de l'agriculture et de la nature peut
+désigner des secteurs et fixer des conditions, en vue d'assouplir cette obligation;(3)
 g) dans les installations de camping.
 Art. 15 Accès libres
 1 Les chiens peuvent être laissés en liberté, sous la maîtrise et la responsabilité de leur détenteur, dans tous les espaces identifiés par le département.
-2 Ces espaces sont représentés sur un plan mis à disposition du public auprès du service, de la direction générale de la nature et du paysage, de la direction générale de l'agriculture,
-ainsi que des administrations communales.
+2 Ces espaces sont représentés sur un plan mis à disposition du public auprès du service, de la direction générale de l'agriculture et de la nature, ainsi que des administrations
+communales.(3)
 3 Les frais d'installation et d'entretien des espaces mis à disposition par des particuliers peuvent être pris en charge par le canton et les communes concernées.
 
 Chapitre V Chiens dangereux
@@ -257,10 +256,13 @@ Entrée en vigueur
 
 28.11.2012
 18.12.2013
+25.11.2015
 
 05.12.2012
 25.12.2013
+17.05.2016
 
 Modifications :
 1. n. : (d. : 13/3 >> 13/4) 13/3; n.t. : 13/1g
 2. n. : 24/2
+3. n.t. : 1/2, 2/1b, 13/1l, 13/4, 14/e, 14/f, 15/2
