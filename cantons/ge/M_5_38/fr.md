@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/178312/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/178313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31691"
 format: "pdf"
 ---
@@ -64,8 +64,8 @@ h) 1 représentant des pêcheurs, proposé par la commission de la pêche.
 Art. 5 Vice-présidence et secrétariat
 1 La commission désigne un vice-président, choisi parmi ses membres, qui supplée le président en l’absence de ce dernier.
 2 Elle organise librement son bureau, dont elle fixe les attributions.
-3 La direction générale de la nature et du paysage (2) assiste aux séances de la commission et des sous-commissions avec voix consultative. Elle assure le secrétariat de la
-commission.
+3 La direction générale de l'agriculture et de la nature assiste aux séances de la commission et des sous-commissions avec voix consultative. Elle assure le secrétariat de la
+commission. (7)
 Art. 6 Fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais, en principe, 5 fois par an, sur convocation de son président.
 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal.
@@ -115,6 +115,7 @@ Entrée en vigueur
 14.09.2012
 24.01.2014
 23.01.2015
+18.03.2016
 
 30.05.2006
 11.11.2008
@@ -122,6 +123,7 @@ Entrée en vigueur
 10.11.2012
 04.02.2015
 21.03.2015
+17.05.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
@@ -130,3 +132,4 @@ Modifications :
 4. n. : 3/1d
 5. n. : 3/5
 6. n.t. : 4/3a, 4/3f, 6/4
+7. n.t. : 5/3
