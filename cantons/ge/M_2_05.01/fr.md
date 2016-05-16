@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/178248/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/178250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -24,9 +24,9 @@ vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : la 
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 (12) Autorité compétente
-Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture (ci-après : la direction générale), est chargé de l'exécution de la loi et du présent règlement,
-sous réserve des attributions expressément conférées aux commissions instituées par la loi.
+Art. 1 (14) Autorité compétente
+Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est chargé de l'exécution de la loi et du présent
+règlement, sous réserve des attributions expressément conférées aux commissions instituées par la loi.
 Art. 2 (4) Commission d'attribution du fonds de promotion agricole
 Missions
 
@@ -41,7 +41,7 @@ e) de faire toute proposition utile s'inscrivant dans le cadre de la souverainet
 Composition et fonctionnement
 
 3 La commission de promotion est composée de 11 membres, nommés par le Conseil d'Etat pour une période de 5 ans, avant le 1 er décembre de l'année suivant le début de la
-législature et comprend :(14)
+législature et comprend :(15)
 a) 1 représentant d'AgriGenève;
 b) 1 représentant de la grande culture;
 c) 1 représentant de la viticulture;
@@ -137,10 +137,10 @@ dans le respect des principes énoncés par la loi.
 Chapitre IV Crédits d'investissements et désendettement
 Section 1 Dispositions générales
 Art. 11 Principe
-1 Les prêts ressortant du présent chapitre sont octroyés conformément aux prescriptions de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre 1998
-(OAS), de l'ordonnance sur les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OMAS), et de l'ordonnance de l'Office fédéral de l'agriculture sur les aides
-à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OIMAS), à moins que, s'agissant des mesures exclusivement financées par le
-canton, le présent règlement ou les directives édictées par la commission de compensation n'en disposent autrement.(5)
+1 Les prêts ressortant du présent chapitre sont octroyés conformément aux prescriptions de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre 1998, de
+l'ordonnance sur les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003, et de l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et
+les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003, à moins que, s'agissant des mesures exclusivement financées par le canton, le présent règlement ou
+les directives édictées par la commission de compensation n'en disposent autrement.(5)
 2 Ces prêts sont versés soit pour des mesures propres à la Confédération, soit en complément des aides fédérales, sous forme d'une majoration des forfaits prévus par la
 Confédération, soit pour des mesures propres au canton.
 Art. 12 Ayants droit
@@ -543,5 +543,7 @@ n.t. : 1, 3/1, 3/2, 3/3, 3/4, 12/1, 19/a, 19/f, 21/1, chap. V, section 4 du chap
 a. : 4/3 (d. : 4/4 >> 4/3), 21/2 ( d. : 21/3 >> 21/2)
 13. n.t. : rectification selon 7C/1, B 2 05 (35/5)
 15.02.2014 15.02.2014
-14. n.t. : 2/3 phr. 1
+14. n.t. : 1
+25.11.2015 17.05.2016
+15. n.t. : 2/3 phr. 1
 16.12.2015 19.12.2015
