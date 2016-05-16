@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172033/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/172034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -30,9 +30,9 @@ Chapitre I Autorités d'exécution et procédure
 Art. 1 Autorités compétentes
 1 Le département de l'emploi, des affaires sociales et de la santé (6), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi fédérale et des
 ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.
-2 La direction générale de l’agriculture (1) du département de l'environnement, des transports et de l’agriculture (6) est l'autorité compétente pour le contrôle des dispositions relatives à
-l'application des produits phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce
-dernier prenne les mesures prévues par la loi fédérale.
+2 La direction générale de l’agriculture et de la nature du département de l'environnement, des transports et de l’agriculture est l'autorité compétente pour le contrôle des dispositions
+relatives à l'application des produits phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin
+que ce dernier prenne les mesures prévues par la loi fédérale. (7)
 3 Le service de toxicologie de l'environnement bâti du département de l'environnement, des transports et de l’agriculture (6) est l'autorité compétente pour l'application de l'article 87,
 alinéa 5, de l'ordonnance fédérale sur les produits chimiques.(3)
 4 L'office cantonal de l'inspection et des relations du travail du département de la sécurité et de l’économie (6) est l'autorité compétente pour le contrôle des dispositions relatives à la
@@ -83,6 +83,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 15.05.2014
+25.11.2015
 
 11.11.2008
 18.05.2010
@@ -90,6 +91,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 15.05.2014
+17.05.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
@@ -98,3 +100,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (5, 6 (note), 6)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4)
+7. n.t. : 1/2
