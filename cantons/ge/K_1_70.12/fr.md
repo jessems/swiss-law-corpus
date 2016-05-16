@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2015-04-22"
-source: "https://www.lexfind.ch/tolv/171640/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/171641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -32,10 +32,10 @@ Art. 1 Autorités
 2 Le service de toxicologie de l’environnement bâti (2) est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance fédérale en relation avec les bâtiments.
 3 Le service de géologie, sols et déchets est l’autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l’annexe 2.6 de l’ordonnance
 fédérale.(1)
-Art. 2 Autorisations
-1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance fédérale, une fois qu'il a obtenu le préavis favorable de la direction générale de l’agriculture (2) ou
-de la direction générale de la nature et du paysage (2) selon le domaine d'application.
-2 La direction générale de la nature et du paysage (2) délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale. (8)
+Art. 2 (9) Autorisations
+1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance fédérale, une fois qu'il a obtenu le préavis favorable de la direction générale de l’agriculture et de la
+nature.
+2 La direction générale de l’agriculture et de la nature délivre les autorisations exceptionnelles mentionnées au chapitre 1.2, alinéa 3, de l'annexe 2.5 de l'ordonnance fédérale.
 Art. 3 Prélèvements d'échantillons
 1 A titre d'expertise, les autorités visées à l'article 1 peuvent prélever des échantillons.
 2 Les analyses requises sont confiées au service de toxicologie de l’environnement bâti (2), qui est consulté au préalable sur le choix des campagnes d'analyses.
@@ -43,9 +43,9 @@ Art. 3 Prélèvements d'échantillons
 Art. 4 Collaboration et échange de données
 1 Les autorités visées à l'article 1 peuvent requérir de toute autre autorité cantonale les informations, préavis ou expertises qui leur sont nécessaires pour exécuter leurs tâches.
 2 Les autorités citées aux articles 1 et 2 veillent à échanger les données nécessaires à l'accomplissement de leurs tâches, en respect de l'article 21 de l'ordonnance fédérale.
-Art. 5 Conseil technique pour l'emploi d'engrais et de produits phytosanitaires
+Art. 5 (9) Conseil technique pour l'emploi d'engrais et de produits phytosanitaires
 En application de l'ordonnance fédérale sur la vulgarisation agricole, du 26 novembre 2003, le conseil technique, au sens de l'article 20 de l'ordonnance fédérale, est assuré par la
-direction générale de l’agriculture(2), laquelle peut déléguer certaines tâches à des tiers.
+direction générale de l’agriculture et de la nature, laquelle peut déléguer certaines tâches à des tiers.
 Art. 6 Emoluments
 Les autorités visées à l'article 1 peuvent percevoir des émoluments pour les inspections et contrôles qu'elles effectuent, en cas de non-respect réitéré des dispositions légales, ainsi que
 pour la délivrance des autorisations citées à l'article 2. Ces émoluments figurent dans les règlements propres à chaque autorité.
@@ -53,9 +53,9 @@ Art. 7 Mesures, sanctions et voie de recours
 1 Les autorités visées à l'article 1 sont compétentes pour prendre les mesures prévues à l'article 42 de la loi sur les produits chimiques.
 2 Le pharmacien cantonal est l'autorité compétente pour prendre les sanctions prévues à l'article 11 de l'ordonnance fédérale.
 3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès de la
-chambre administrative de la Cour de justice, à l'exception de celles prises par le service de toxicologie de l'environnement bâti et par la direction générale de la nature et du paysage,
-qui peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance. Le recours auprès de la chambre administrative de la Cour de justice est régi par l'article 132
-de la loi sur l'organisation judiciaire, du 26 septembre 2010, et par la loi sur la procédure administrative, du 12 septembre 1985.(6)
+chambre administrative de la Cour de justice, à l'exception de celles prises par le service de toxicologie de l'environnement bâti et par la direction générale de l'agriculture et de la
+nature, qui peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance. Le recours auprès de la chambre administrative de la Cour de justice est régi par
+l'article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010, et par la loi sur la procédure administrative, du 12 septembre 1985.(9)
 
 Chapitre II Dispositions finales et transitoires
 Art. 8 Clause abrogatoire
@@ -87,6 +87,7 @@ Entrée en vigueur
 17.04.2013
 29.10.2014
 15.04.2015
+25.11.2015
 
 01.01.2008
 11.11.2008
@@ -96,6 +97,7 @@ Entrée en vigueur
 24.04.2013
 05.11.2014
 22.04.2015
+17.05.2016
 
 Modifications :
 1. n.t. : 1/3
@@ -106,3 +108,4 @@ Modifications :
 6. n.t. : 7/3
 7. n.t. : 2/2a
 8. a. : 2/2 (d. : 2/3 >> 2/2)
+9. n.t. : 2, 5, 7/3
