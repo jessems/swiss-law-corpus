@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/172440/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/172441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -390,17 +390,18 @@ Zone viticole protégée
 2 La zone viticole protégée est comprise dans la zone agricole, conformément aux dispositions de la loi sur la viticulture, du 17 mars 2000. Elle est destinée à l’exploitation de la vigne, à
 l’exclusion de toute autre culture pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.(29)
 3 Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient
-pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de la direction générale de l'agriculture(46), prend les mesures de sauvegarde à cet effet.
+pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de la direction générale de l'agriculture et de la nature, prend les mesures de sauvegarde à cet
+effet.(69)
 Plans localisés agricoles
 
 4 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
-5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 
-16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
-plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
-suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(57)
+5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
+16a, alinéa 3, de la loi fédérale, le département s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le plan
+directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture et de la nature, le département est tenu d’élaborer, dans les meilleurs
+délais suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder. (69)
 6 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(57)
 7 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
@@ -483,8 +484,8 @@ Hors des zones à bâtir, en dérogation à l’article 20, une autorisation ne 
 a) si l’emplacement de la construction prévue est imposé par sa destination, et,
 b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de la protection de la nature et des sites et du maintien de la surface agricole utile pour l’entreprise
 agricole.
-Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 
+Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
@@ -574,9 +575,9 @@ de 60 jours ne commence à courir qu’après réception de cet avis et de la co
 suivant cette notification, notifie à son tour aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
+
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
-
 1933.
 Remboursement des frais
 
@@ -656,9 +657,9 @@ Les restrictions au droit de propriété instituées par l’article 19, alinéa
 département(43) dès l’approbation des plans d’affectation par le Grand Conseil.
 
 Titre V(3) Dispositions finales et voies de recours
+
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
-
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
@@ -901,6 +902,7 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 66. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 67. n.t. : 19/2b
 68. n.t. : 4
+69. n.t. : 20/3, 20/5
 
 03.04.2009
 
@@ -946,10 +948,12 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 15.05.2014
 05.06.2015
 15.10.2015
+18.03.2016
 
 01.01.2014
 15.05.2014
 29.08.2015
 19.12.2015
+17.05.2016
 
 Modifications et commentaire :
