@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.11"
 title: "Règlement sur la protection du paysage, des milieux naturels et de la flore"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178987/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/178988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31756"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ f) de sensibiliser la population à l'état et à l'importance du paysage, des m
 2 Il a également pour but de promouvoir l'établissement de grands ensembles paysagers mettant en valeur, en particulier, les intérêts de la nature et de l'agriculture, et de s'assurer de
 leur reconnaissance auprès de la Confédération.
 Art. 2 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (5) (ci‑après : département), soit pour lui la direction générale de la nature et du paysage (1) (ci-après : la
-direction générale(1)), est l'autorité compétente pour l'application du présent règlement.
+1 Le département de l’environnement, des transports et de l’agriculture (ci‑après : département), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction
+générale), est l'autorité compétente pour l'application du présent règlement.(6)
 2 Il agit par l'intermédiaire du conservateur de la nature et du paysage, dont les compétences sont précisées dans le règlement d'application de la loi cantonale et qui est le répondant
 de la Confédération, au sens de l'article 26, alinéa 1, de l'ordonnance fédérale.
 3 Conformément à la loi instituant une commission consultative de la diversité biologique, du 20 mai 1999, ladite commission assiste la direction générale (1) dans sa tâche.
@@ -273,17 +273,16 @@ Art. 30 Lutte contre les néophytes
 de mise en culture, y compris dans la zone à bâtir.
 2 Il appartient aux propriétaires fonciers et exploitants de prendre les mesures nécessaires pour lutter contre les néophytes, en application du plan d'action.
 
-3 Au besoin, la direction générale (1) peut ordonner les mesures nécessaires, en collaboration avec la direction générale de l'agriculture (1) et les communes.
+3 Au besoin, la direction générale peut ordonner les mesures nécessaires, en collaboration avec les communes. (6)
 4 En principe, les frais de lutte sont à la charge des propriétaires fonciers et des exploitants. Le département peut néanmoins, en fonction de l'historique, des connaissances relatives
 aux néophytes et de l'intérêt des propriétaires, prendre à sa charge tout ou partie des frais de lutte.
 Art. 31 Surveillance
 1 Un groupe d'experts réunissant les partenaires concernés par la problématique des néophytes assiste la direction générale et est notamment constitué par :
-a) 1 représentant de la direction générale de l’agriculture;
-b) 1 représentant de la direction générale;
-c) 1 représentant de la direction générale du génie civil;
-d) 1 représentant des Hôpitaux universitaires de Genève;
-e) 1 représentant des Conservatoire et Jardin botaniques de la Ville de Genève;
-f) 1 représentant de l'Ecole d'ingénieurs de Lullier. (4)
+a) 2 représentants de la direction générale; (6)
+b) 1 représentant de la direction générale du génie civil; (6)
+c) 1 représentant des Hôpitaux universitaires de Genève; (6)
+d) 1 représentant des Conservatoire et Jardin botaniques de la Ville de Genève; (6)
+e) 1 représentant de l'Ecole d'ingénieurs de Lullier. (6)
 2 Il a notamment pour tâche :
 a) d'élaborer le plan d'action;
 b) de surveiller l’évolution des stations observées;
@@ -338,3 +337,6 @@ Modifications :
 24.07.2013 31.07.2013
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 15.05.2014 15.05.2014
+6. n.t. : 2/1, 30/3, 31/1a;
+25.11.2015 17.05.2016
+a. : 31/1b (d. : 31/1c-f >> 31/1b-e)
