@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 25.03"
 title: "Règlement sur la police rurale"
 lang: "fr"
-version: "2011-07-07"
-source: "https://www.lexfind.ch/tolv/170102/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/170103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30911"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 20 décembre 1955
 (Entrée en vigueur : 30 décembre 1955)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 1 de la loi sur l’organisation de la direction générale de la nature et du paysage, du 22 avril 1977, (1)
+vu l’article 1 de la loi sur l'organisation des directions générales chargées de l'agriculture, de l'eau et de la nature, du 22 avril 1977, (2)
 arrête :
 Art. 1 Interdictions générales
 Il est interdit à ceux qui ne sont ni propriétaires, ni usufruitiers, ni fermiers, ni jouissants d’un terrain ou d’un droit de passage, ni agents préposés ou représentants d’aucune de ces
@@ -67,8 +67,11 @@ Entrée en vigueur
 30.12.1955
 
 29.06.2011
+25.11.2015
 
 07.07.2011
+17.05.2016
 
 Modifications :
 1. n.t. : cons., 6 (note), 6/1
+2. n.t. : cons.
