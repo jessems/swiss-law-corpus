@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2015-05-15"
-source: "https://www.lexfind.ch/tolv/170251/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/170252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -92,8 +92,8 @@ Art. 21A(20) Annonce
 1 Chaque introduction ou déplacement de colonies, d'essaims, de ruchettes de fécondation ou de reines doit être annoncé par le propriétaire à l'inspecteur en charge du cercle
 d'inspection concerné.
 2 Ces données doivent être conservées pendant 2 ans.
-Art. 22(23) Recensement
-Une fois par année, à chaque printemps, le service recense les colonies d'abeilles en collaboration avec la direction générale de l'agriculture.
+Art. 22(32) Recensement
+Une fois par année, à chaque printemps, le service recense les colonies d'abeilles en collaboration avec la direction générale de l'agriculture et de la nature.
 
 Chapitre IV Trafic des animaux et des matières animales
 Section 1 Identification
@@ -466,7 +466,7 @@ n.t. : 71/2c
 n.t. : 14 phr. 1, 25;
 a. : 4/b, section 2 du chap. II, 5-13, 107G/3, 107H
 19. n.t. : 25/2
-20. n.t. : intitulé du règlement, 1° cons., 17-20, 21A, 22
+20. n.t. : intitulé du règlement, 1°cons., 17-20, 21A, 22
 21. n.t. : rectification selon 7C/1, B 2 05 (1, 27, 32, 104)
 22. n.t. : rectification selon 7C/1, B 2 05 (107E)
 23. n. : (d. : 25/2-3 >> 25/4-5) 25/2-3, 110/2;
@@ -484,6 +484,7 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 29. n.t. : rectification selon 7C/1, B 2 05 (31/2)
 30. n.t. : 31/2
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
+32. n.t. : 22
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -520,3 +521,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 04.03.2013 04.03.2013
 16.04.2014 23.04.2014
 15.05.2014 15.05.2014
+25.11.2015 17.05.2016
