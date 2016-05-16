@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/180163/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/180164/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 La direction générale de la nature et du paysage (ci-après : la direction générale) est chargée de l’application de la loi et assure les coordinations nécessaires dans ce but.
+1 La direction générale de l'agriculture et de la nature (ci-après : la direction générale) est chargée de l’application de la loi et assure les coordinations nécessaires dans ce but. (2)
 2 La commission consultative de la diversité biologique (ci-après : la commission) assiste la direction générale, notamment pour l’élaboration de la stratégie cantonale de la
 biodiversité.
 Art. 2 Champ d’activités
@@ -179,8 +179,11 @@ Entrée en vigueur
 15.05.2013
 
 15.05.2014
+25.11.2015
 
 15.05.2014
+17.05.2016
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/4)
+2. n.t. : 1/1
