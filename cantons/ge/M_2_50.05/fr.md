@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/179472/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/179473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -32,13 +32,13 @@ Art. 2 Champ d'application
 1 Le présent règlement s'applique à toute production issue de vignes à vocation vinicole situées sur le territoire du canton et recensées dans le cadastre viticole.
 2 Sous réserve du titre II, la récolte des exploitants possédant moins de 200 m 2 , destinée à leur consommation personnelle, n'est pas soumise au présent règlement.
 Art. 3 Autorités compétentes
-1 Le département chargé de l'agriculture (ci-après : département), soit pour lui la direction générale de l'agriculture (ci-après : la direction générale), est chargé de l'application du
-présent règlement, sous réserve des compétences du département chargé du service de la consommation et des affaires vétérinaires.
+1 Le département chargé de l'agriculture (ci-après : département), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est chargé de
+l'application du présent règlement, sous réserve des compétences du département chargé du service de la consommation et des affaires vétérinaires.(5)
 2 Les autorités cantonales compétentes peuvent, le cas échéant, collaborer avec le contrôle suisse du commerce des vins (CSCV) et d'autres organismes.
 Art. 4 Interprofession
-1 (5)
+1 (6)
 2 L’Interprofession du vignoble et des vins de Genève (ci-après : l'Interprofession) est consultée pour donner des avis et peut formuler des propositions sur toutes les questions
-relatives à la viti-viniculture, ainsi que sur tous les projets de modification de la législation et de la réglementation en la matière.(5)
+relatives à la viti-viniculture, ainsi que sur tous les projets de modification de la législation et de la réglementation en la matière.(6)
 3 Lorsqu'elle est saisie de tâches spécifiques par le département, un représentant de la direction générale assiste à ses travaux et tient un procès-verbal de ses séances. En fonction
 des objets traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la consommation et des affaires vétérinaires, lesquels
 sont habilités également à assister aux séances.
@@ -47,7 +47,7 @@ Art. 5 Commission consultative d'experts du cadastre viticole
 a) 5 viticulteurs répartis par région, soit 2 dont l'exploitation se situe sur la rive droite, 1 dans la région Arve-Lac et 2 dans la région Arve-Rhône;
 b) 1 représentant de la direction générale qui la préside;
 c) 1 représentant de l’office de l’urbanisme (3).
-2 Un représentant de la direction générale de la nature et du paysage assiste, en cas de besoin, aux séances de la commission du cadastre.
+2 (5)
 3 La commission du cadastre préavise :
 a) les requêtes relatives aux nouvelles plantations et celles visant à modifier le cadastre viticole;
 b) les dossiers portant sur l'introduction d'une parcelle dans la zone viticole protégée;
@@ -95,8 +95,8 @@ Art. 10 Registre des vignes
 1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution, sises sur le territoire du canton de Genève et sur les
 parcelles en France pouvant prétendre à l'AOC Genève. Il est mis à jour annuellement. (2)
 2 A cette fin, chaque exploitant doit fournir à la direction générale, sur une formule ad hoc, les données suivantes :
-a) son nom et celui du propriétaire foncier;
 
+a) son nom et celui du propriétaire foncier;
 b) les indications cadastrales (numéro de la parcelle, surface totale en ares, commune, lieu-dit);
 c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
 d) l'année de plantation ou d'arrachage;
@@ -171,13 +171,13 @@ Art. 24 Mise à ban – Interdiction de pénétrer dans les vignes
 2 L'arrêté de mise à ban est publié dans la Feuille d'avis officielle et fait l'objet d'affichage dans les communes.
 3 Des panneaux d'information sont placés par les communes sur les principaux accès aux vignes.
 4 Durant la période de mise à ban, l'accès aux vignes est interdit sans autorisation écrite de l'exploitant.
-5 La surveillance est assurée par les agents de la direction générale de la nature et du paysage; le concours des agents municipaux, ainsi que celui des gardes-récoltes peut également
-être requis.
+5 La surveillance est assurée par les agents de la direction générale; le concours des agents de la police municipale, ainsi que celui des gardes auxiliaires des communes, peut
+également être requis.(5)
 
 Titre III Appellations et désignations des vins
 Chapitre I Dispositions générales
-Art. 25 Classement des vins
 
+Art. 25 Classement des vins
 1 Les vins sont classés de la manière suivante :
 a) vins d'appellation d'origine contrôlée (AOC);
 b) vins de pays;
@@ -269,8 +269,8 @@ cette période supplémentaire est nécessaire pour l'évaluation des résultats
 liste cantonale des cépages autorisés en AOC.
 Art. 34 Méthodes de culture autorisées
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit permettre d'obtenir un rapport feuille/fruit correspondant au minimum à 1 m 2
-de surface folière exposée (SFE) par kilo de raisin produit.
 
+de surface folière exposée (SFE) par kilo de raisin produit.
 2 La vigne doit être plantée et cultivée uniformément sur l'ensemble de la surface.
 Art. 35 Méthodes de vinification autorisées
 Seules les pratiques et traitements œnologiques figurant à l'annexe 1 de l'ordonnance du DFI sur les boissons alcooliques, du 23 novembre 2005, selon état au 1 er janvier 2009, sont
@@ -462,8 +462,6 @@ dornfelder, dunkelfelder, galotta
 autres cépages blancs
 autres cépages rouges
 
-2° vins mousseux
-
 15,2%
 
 62,0°
@@ -488,6 +486,7 @@ autres cépages rouges
 
 75,0°
 
+2° vins mousseux
 a)
 b)
 
@@ -682,8 +681,8 @@ a) anhydride sulfureux total;
 b) métaux (fer et cuivre);
 c) polyphénols totaux, intensité colorante et anthocyanes;
 d) recherche de l'origine des troubles;
-e) mise en culture, comptage des germes totaux;
 
+e) mise en culture, comptage des germes totaux;
 f) tests de stabilité;
 g) essais de collage.
 Art. 82 Analyses spécifiques
@@ -760,8 +759,8 @@ commission de contre-expertise afin qu'elle procède à une nouvelle dégustatio
 Titre VII Emoluments
 Art. 98 Perception
 La direction générale est autorisée à percevoir des émoluments conformément aux dispositions du présent règlement.
-Art. 99 Programme d'analyses de vin
 
+Art. 99 Programme d'analyses de vin
 L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
 générale, à :
 a)
@@ -939,10 +938,12 @@ Entrée en vigueur
 
 03.09.2012
 24.07.2013
+25.11.2015
 16.12.2015
 
 03.09.2012
 31.07.2013
+17.05.2016
 19.12.2015
 
 Modifications :
@@ -951,4 +952,5 @@ Modifications :
 n.t. : 10/1, 10/4, 57, 58/1, 59/1
 3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
 4. n. : 111/4
-5. n.t. : 4/2; a. : 4/1, 4/4
+5. n.t. : 3/1, 24/5; a. : 5/2
+6. n.t. : 4/2; a. : 4/1, 4/4
