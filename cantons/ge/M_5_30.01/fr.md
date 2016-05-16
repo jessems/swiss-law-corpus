@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 30.01"
 title: "Règlement d'application de la loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/174393/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/174394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31326"
 format: "pdf"
 ---
@@ -27,9 +27,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture (ci-après : la direction générale) est chargé de l'exécution de la loi et du présent règlement.
-2 La direction générale collabore avec la direction générale de la nature et du paysage, en particulier pour l'examen des demandes et les contrôles relatifs aux contributions pour la
-mise en réseau allouées en application de l'ordonnance fédérale sur les paiements directs versés dans l'agriculture, du 23 octobre 2013 (ci-après : l'ordonnance fédérale).
+1 Le département chargé de l'agriculture, soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction générale), est chargé de l'exécution de la loi et du
+présent règlement.(1)
+2 (1)
 3 La direction générale établit des directives d'application du présent règlement (ci-après : directives).
 Art. 2 Bénéficiaires
 Les exploitants agricoles (ci-après : exploitants) qui désirent bénéficier des contributions doivent répondre aux définitions et critères fixés par les ordonnances fédérales en la matière.
@@ -141,6 +141,11 @@ du paysage en agriculture
 
 14.01.2015
 
-Modification : néant
-
 01.01.2015
+
+25.11.2015
+
+17.05.2016
+
+Modifications :
+1. n.t. : 1/1; a. : 1/2
