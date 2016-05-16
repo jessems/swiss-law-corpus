@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.08"
 title: "Règlement concernant la circulation des véhicules automobiles et des cyclomoteurs dans les forêts, sites protégés, secteurs mis à ban et les cultures"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172578/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/172579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31155"
 format: "pdf"
 ---
@@ -44,8 +44,8 @@ Art. 4 Stationnement
 Le stationnement n’est admis que sur les emplacements réservés à cet effet.
 Art. 5 Chemins fermés à la circulation
 Les chemins barrés par un portail sont interdits à la circulation.
-Art. 6 Contrôle
-Les agents de la direction générale de la nature et du paysage (5), indépendamment de la gendarmerie, contrôlent l’application du présent règlement. Ils dénoncent toute violation de
+Art. 6 (10) Contrôle
+Les agents de la direction générale de l'agriculture et de la nature, indépendamment de la gendarmerie, contrôlent l’application du présent règlement. Ils dénoncent toute violation de
 ses dispositions.
 Art. 7 Sanctions
 Les articles 50 à 61 de la loi sont applicables.
@@ -80,6 +80,7 @@ vigueur
 29.06.2011
 03.09.2012
 15.05.2014
+25.11.2015
 
 30.12.1989
 01.01.1994
@@ -90,6 +91,7 @@ vigueur
 07.07.2011
 03.09.2012
 15.05.2014
+17.05.2016
 
 Modifications :
 1. n.t. : dénomination du département (2)
@@ -101,3 +103,4 @@ Modifications :
 7. a. : 1°cons.
 8. n.t. : rectification selon 7C/1, B 2 05 (2)
 9. n.t. : rectification selon 7C/1, B 2 05 (2)
+10. n.t. : 6
