@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170740/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/170741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
@@ -68,8 +68,8 @@ Art. 8 Terres agricoles
 Sauf dérogation accordée par le département de l’environnement, des transports et de l’agriculture (8) ou convention particulière conclue entre ce département et les exploitants, les
 terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une
 agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
-Art. 9 Frondaisons
-Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de la nature et du paysage (2) peut demander qu'il soit adapté ou complété par des plantations d'essences
+Art. 9 (9) Frondaisons
+Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature peut demander qu'il soit adapté ou complété par des plantations d'essences
 locales.
 Art. 10 Zones alluviales
 1 La zone alluviale située dans les secteurs N os 3, 4 et 5 est régie par les dispositions de l'ordonnance sur la protection des zones alluviales d'importance nationale, du 28 octobre
@@ -124,6 +124,7 @@ Entrée en vigueur
 11.10.2012
 04.03.2013
 15.05.2014
+18.03.2016
 
 30.05.2006
 11.11.2008
@@ -133,6 +134,7 @@ Entrée en vigueur
 01.01.2013
 04.03.2013
 15.05.2014
+17.05.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13/1, 13/2)
@@ -143,3 +145,4 @@ Modifications :
 6. n.t. : 11/2
 7. n.t. : rectification selon 7C/1, B 2 05 (15)
 8. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2)
+9. n.t. : 9
