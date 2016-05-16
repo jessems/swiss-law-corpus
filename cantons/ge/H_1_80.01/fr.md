@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 80.01"
 title: "Règlement sur la mobilité douce"
 lang: "fr"
-version: "2014-05-28"
-source: "https://www.lexfind.ch/tolv/180198/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/180199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31939"
 format: "pdf"
 ---
@@ -54,8 +54,8 @@ de la direction générale du génie civil.
 4 Un crédit cadre complémentaire est intégré, en fonction des possibilités financières de l'Etat, dans les plans financiers pluriannuels pour permettre la mise en œuvre des objectifs
 décrits à l'article 3, alinéa 2, du présent règlement.
 Art. 5 Organisation
-1 Un comité de pilotage « mobilité douce » est créé. Il est présidé par le directeur général des transports (1) et est composé des représentants de la direction générale des transports (1),
-de la direction générale du génie civil, de la direction générale de la nature et du paysage et de l'office de l’urbanisme.
+1 Un comité de pilotage « mobilité douce » est créé. Il est présidé par le directeur général de la direction générale des transports et est composé des représentants de la direction
+générale des transports, de la direction générale du génie civil, de la direction générale de l'agriculture et de la nature et de l'office de l’urbanisme.(3)
 2 Le comité de pilotage a pour mission de surveiller l’élaboration, la mise en œuvre et l’évaluation du plan directeur et du plan d’actions, et d’en assurer la coordination avec les autres
 instruments de planification cantonale.
 3 Un coordinateur « mobilité douce », rattaché à la direction générale des transports (1), est désigné. Il a pour mission d’élaborer le plan directeur ainsi que son plan d’actions et de
@@ -88,17 +88,18 @@ Entrée en vigueur
 
 04.12.2013
 
-1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5/1, 5/3, 7/1)
-
 15.02.2014
-
-15.02.2014
-
-2. n.t. : 6/2;
-a. : chap. II (d. : chap. III >> chap. II), 7, 8, 9, 10 ( d. : 11-12 >> 7-8)
-
 21.05.2014
 
+15.02.2014
 28.05.2014
 
+25.11.2015
+
+17.05.2016
+
 Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5/1, 5/3, 7/1)
+2. n.t. : 6/2;
+a. : chap. II (d. : chap. III >> chap. II), 7, 8, 9, 10 ( d. : 11-12 >> 7-8)
+3. n.t. : 5/1
