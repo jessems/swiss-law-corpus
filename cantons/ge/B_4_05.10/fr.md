@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/169800/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/169801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -311,15 +311,12 @@ f) la direction générale de l’eau, qui comprend :
 
 1° le service de la planification de l’eau,
 2° le service de l’écologie de l’eau,
-3° le service de la renaturation des cours d’eau;
-g) la direction générale de la nature et du paysage, qui comprend :
-1° la direction de la biodiversité,
-2° la direction des espaces naturels,
-3° la direction du paysage;
-h) la direction générale de l’agriculture, qui comprend :
-1° le service de l’espace rural,
-2° le service de la production et du développement agricoles,
-3° le service des contributions et des structures.
+3° le service du lac, de la renaturation des cours d'eau et de la pêche; (13)
+g) la direction générale de l'agriculture et de la nature, qui comprend :
+1° le service de l'espace rural,
+2° le service de l'agronomie,
+3° le service du paysage et des forêts,
+4° le service de la biodiversité. (13)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
@@ -441,6 +438,7 @@ Entrée en vigueur
 28.10.2015
 
 01.01.2016
+17.05.2016
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -462,4 +460,5 @@ a. : 5/1a 10°
 11. n.t. : 3/1a, 3/1c 6°, 3/1f, 3/1g, 6/1b 4°
 12. n.t. : 2/1b 4°;
 a. : 5/1a 8° (d. : 5/1a 9° >> 5/1a 8°)
-13. a. : 7/1e 4° (d. : 7/1e 5° >> 7/1e 4°)
+13. a. : 7/1e 4° (d. : 7/1e 5° >> 7/1e 4°;
+n.t. : 7/1f 3°, 7/1g; a. : 7/1h
