@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175638/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/175639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -26,7 +26,9 @@ Chapitre I Dispositions générales
 Art. 1 Autorité compétente
 1 Le département de l’environnement, des transports et de l’agriculture (12) (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre
 1994, et du présent règlement.(11)
-2 Il agit par l'intermédiaire de la direction générale de la nature et du paysage à laquelle est rattaché le service de la faune et de la pêche (ci-après : service). (11)
+2 Il agit par l'intermédiaire de la direction générale de l'eau à laquelle est rattaché le service du lac, de la renaturation des cours d'eau et de la pêche (ci‑après : service). (13)
+3 Le service collabore avec les gardes de l'environnement, lesquels exercent la fonction de garde-pêche au sens de l'article 6, alinéa 2, du règlement d'application de la loi sur
+l'organisation des directions générales chargées de l'agriculture, de l'eau et de la nature, du 11 septembre 2013.(13)
 Art. 2 Champ d’application
 1 Le présent règlement s’applique aux cours d’eau, retenues et étangs du canton, publics et privés.
 2 Pour le lac Léman, ces dispositions ne s’appliquent que dans la mesure où elles ne sont pas contraires aux conventions internationales et intercantonales conclues.
@@ -90,9 +92,9 @@ Dans les eaux privées sans possibilité de communication pour le poisson avec d
 peut être exercée sans permis. Il appartient au détenteur du fonds de fixer les conditions de cet exercice. Toute immersion de poissons ou écrevisses est soumise aux conditions de
 l’article 2, alinéa 3, du présent règlement.
 Art. 12 Procédure de délégation
+
 1 Les conventions visées à l’article 7A de la loi sont élaborées par le département qui les soumet pour accord à la commission de la pêche.
 2 Le département fait paraître dans la Feuille d’avis officielle des avis visant à informer le public de la mise au concours, en vue de leur gestion, d’étangs destinés à la pêche, aménagés
-
 par l’Etat ou à sa demande, de certains secteurs de rivières ou d’installations d’élevage de poissons destinés au repeuplement.
 3 Un délai de 30 jours est imparti aux intéressés pour faire valoir leur candidature.
 4 Les candidatures doivent être adressées à la commission de la pêche, qui choisit le gestionnaire de l’objet.
@@ -130,8 +132,8 @@ a) la pêche à partir d’un bateau sauf dans le Rhône :
 b) tous procédés, ainsi que l’usage de tous engins destinés à capturer le poisson autrement que par la bouche. Toutefois, l’emploi de l’épuisette ou de la gaffe est autorisé pour
 retirer de l’eau le poisson déjà ferré; cette mesure ne s’applique pas à la capture des amorces au moyen d’engins autorisés;
 c) les hameçons liés ou soudés ensemble, dont l’ouverture, de la hampe à la pointe, est supérieure à 15 mm;
-d) l'usage de courant électrique dans l'eau, à l'exception des pêches effectuées par le service ou autorisées par celui-ci. Le service fixe les conditions de réalisation de ces
-pêches;(2)
+d) l'usage de courant électrique dans l'eau, à l'exception des pêches effectuées par les gardes de l'environnement, le service ou autorisées par celui-ci. Le service fixe les
+conditions de réalisation de ces pêches;(13)
 e) les engins téléguidés.
 5 Aucun pêcheur ne peut se trouver à moins de 50 m d’un cours d’eau ou d’un lac, à l’exception du Léman, avec :
 a) un engin de pêche qui ne correspond pas aux dispositions applicables dans cette eau;
@@ -287,11 +289,11 @@ dans le tunnel de l’Aire, du pont Rouge à l’embouchure dans l’Arve;
 e) divers :
 dans les canaux et bassins d’élevage, ainsi que dans les ruisseaux ou dérivations de rivières aménagés pour la reproduction naturelle. (6)
 2 Le département peut faire poser des écriteaux restreignant ou interdisant la pêche dans des secteurs de rivières.
+
 3 Les engins de pêche, en particulier les lignes, ne doivent pas pénétrer dans des lieux où la pêche est interdite. (2)
 Art. 24 Vidange de Verbois
 1 Pendant la vidange de Verbois, toute pêche et ramassage de poissons sont interdits dans le Rhône, du pont Butin à la sortie du territoire genevois à Chancy, ainsi qu’aux
 embouchures du nant d’Avril, de l’Allondon jusqu’au pont des CFF, de la Laire sur un secteur de 200 mètres depuis le fleuve, et du Longet.
-
 2 Un arrêté du Conseil d’Etat fixe les dates de ces interdictions.
 Art. 25 Libre passage
 1 Seul le détenteur d’un permis de pêche est autorisé à passer, les jours et heures où la pêche est autorisée, sur des fonds privés sis le long des rivières, à l’exclusion d’autres
@@ -408,6 +410,7 @@ R d’application de la loi sur la pêche
 03.09.2012
 11.09.2013
 15.05.2014
+25.11.2015
 
 18.05.2010
 01.12.2010
@@ -415,6 +418,7 @@ R d’application de la loi sur la pêche
 03.09.2012
 18.09.2013
 15.05.2014
+17.05.2016
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -435,3 +439,4 @@ a. : 23/1e (d. : 23/1f >> 23/1e)
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 11. n.t. : 1/1, 1/2
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+13. n. : 1/3; n.t. : 1/2, 13/4d
