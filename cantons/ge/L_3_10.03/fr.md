@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171975/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/171976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
@@ -234,9 +234,9 @@ pierreuses indésirables ou qui auraient été délibérément moins bien triés
 6 La couche terminale du remblayage, d’un mètre d’épaisseur minimum, doit être constituée par des matériaux de terrassement semi-perméables.
 7 Le remblayage est arrêté aux niveaux définis dans le plan d'extraction, après tassement et mise en place de la sous-couche arable et de la terre végétale. La pose de gabarits est
 nécessaire avant le remblayage final. Les exigences particulières figurant dans l'autorisation d'exploiter sont réservées.(7)
-8 Avant chaque phase de remblayage, l’exploitant demande à la direction générale de la nature et du paysage (4) de s’assurer qu’aucune espèce méritant protection n’est menacée par
-le remblayage. Cas échéant, la direction générale de la nature et du paysage (4) prend les mesures conservatoires qui s’imposent, notamment en faisant déplacer les espèces
-concernées.
+8 Avant chaque phase de remblayage, l’exploitant demande à la direction générale de l'agriculture et de la nature de s’assurer qu’aucune espèce méritant protection n’est menacée par
+le remblayage. Cas échéant, la direction générale de l'agriculture et de la nature prend les mesures conservatoires qui s’imposent, notamment en faisant déplacer les espèces
+concernées.(9)
 Art. 40 Remise en état des lieux
 1 A l’achèvement du remblayage, l’exploitant avise le département (7) qui fixe les mesures à prendre avant les travaux de remise en état.
 2 Les frais de remise en état des lieux, y compris les amendements nécessaires et les mesures de compensation écologiques, sont à la charge de l’exploitant.
@@ -323,8 +323,10 @@ R d’application de la loi sur les gravières et exploitations assimilées
 07.11.2012
 
 15.05.2014
+25.11.2015
 
 15.05.2014
+17.05.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 26, 36, 37)
@@ -337,3 +339,4 @@ Modifications :
 n.t. : 1, 7/b, 14, 16/5b, 16/5d, 30/1, 30/2, 32/2, 32/4, 35, 39/7, 40/4, 40/5, 41 phr. 1, 42/2, 46;
 Remplacement de « service » par « département » : 5, 6/1, 6/2, 16/1, 16/4, 18, 21/1, 22/1, 23/1, 23/2, 32/3, 33/1, 34/2, 40/1, 42/3, 45/1, 45/2, 45/3
 8. n.t. : rectification selon 7C/1, B 2 05 (26)
+9. n.t. : 39/8
