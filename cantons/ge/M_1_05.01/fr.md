@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/178451/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/178453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -29,9 +29,9 @@ et du présent règlement (ci-après : règlement).(2)
 Autorité de surveillance
 
 2 Il a qualité d’autorité de surveillance.
-Direction générale de l’agriculture(4)
+Direction générale de l’agriculture et de la nature
 
-3 Il délègue cette autorité à la direction générale de l'agriculture (4) (ci-après : la direction générale (4)).
+3 Il délègue cette autorité à la direction générale de l'agriculture et de la nature (ci-après : la direction générale). (13)
 Directives
 
 4 La direction générale (4) édicte les directives et les normes nécessaires destinées à assurer le bon fonctionnement des opérations.
@@ -39,8 +39,7 @@ Art. 2 Contrôle
 1 La direction générale (4) contrôle tous les travaux d’améliorations foncières ainsi que leurs incidences financières.
 Coordination
 
-2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement l'office du registre foncier et de la mensuration
-officielle(12).(10)
+2 Elle assure la liaison entre le syndicat, constitué selon les articles 23 à 27, et les services de l’Etat, plus particulièrement l'office du registre foncier et de la mensuration officielle (12).
 3 Elle coordonne, dans la mesure du possible, les travaux effectués par les administrations et les services publics qui sont en relation avec les travaux d’améliorations foncières.
 Art. 3 Information
 1 La direction générale (4) doit être informée de tous les travaux d’améliorations foncières effectués en zone agricole, qu’ils soient ou non subventionnés.
@@ -97,6 +96,7 @@ Art. 16 Surveillance
 de l’Etat
 
 1 La direction générale (4) s’assure que les travaux sont effectués conformément aux plans et aux devis sur la base desquels les subventions ont été allouées.
+
 du syndicat
 
 2 Le syndicat surveille les travaux en tant que maître de l’ouvrage.
@@ -342,7 +342,6 @@ Art. 67 Dissolution du syndicat
 Lors de l’assemblée générale convoquée pour procéder à la dissolution du syndicat, le comité présente :
 a) le rapport final sur l’exécution des travaux;
 b) le rapport final sur les comptes;
-
 c) l’attribution des soldes éventuels.
 
 Section 5(2) Emolument
@@ -424,6 +423,8 @@ a. : section 1 du chap. VIII, section 2 du chap. VIII, 75, 76, 77, 78, 79
 24.07.2013
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2, 22 (note), 22 phr. 1, 45, 59, 66)
 15.02.2014
+13. n.t. : 1/3
+25.11.2015
 
 30.12.1989
 07.01.1995
@@ -440,3 +441,4 @@ Modifications :
 05.06.2013
 01.01.2014
 15.02.2014
+17.05.2016
