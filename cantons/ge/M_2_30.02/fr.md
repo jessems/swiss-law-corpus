@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 30.02"
 title: "Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/175565/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/175566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31436"
 format: "pdf"
 ---
@@ -29,14 +29,14 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (2) (ci‑après : département), soit pour lui la direction générale de l'agriculture (ci‑après : la direction générale), est
-l'autorité compétente au sens des ordonnances fédérales.
+1 Le département de l’environnement, des transports et de l’agriculture (ci‑après : département), soit pour lui la direction générale de l'agriculture et de la nature (ci-après : la direction
+générale), est l'autorité compétente au sens des ordonnances fédérales. (4)
 2 La direction générale détermine en particulier le droit aux contributions, fixe le montant de celles-ci et gère la coordination des contrôles.
 3 Pour accomplir ses tâches, la direction générale tient compte des contrôles réalisés par :
 a) les experts cantonaux à la culture des champs;
 b) les organes d'inspection accrédités;
-c) les autorités cantonales chargées d'appliquer les législations sur la protection des animaux, sur les épizooties, ainsi que celles sur la protection des eaux, de l'environnement,
-de la nature et du paysage.
+c) les autorités cantonales chargées d'appliquer les législations sur la protection des animaux, sur les épizooties, ainsi que celles sur la protection des eaux et de
+l'environnement.(4)
 Art. 2 Experts cantonaux à la culture des champs
 1 Le département, sur préavis de la direction générale, nomme des experts cantonaux à la culture des champs (ci-après : experts cantonaux).
 2 Les experts cantonaux doivent exécuter les tâches qui leur sont confiées par la direction générale, notamment en application du règlement d'application de la loi visant à promouvoir
@@ -124,12 +124,15 @@ des champs
 03.09.2012
 15.05.2014
 14.01.2015
+25.11.2015
 
 03.09.2012
 15.05.2014
 01.01.2015
+17.05.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 3. n.t. : 2/2
+4. n.t. : 1/1, 1/3c
