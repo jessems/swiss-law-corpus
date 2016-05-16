@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur la mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/171930/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/171931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -519,18 +519,16 @@ Canton – DETA – Service de géologie, sols et déchets
 Limite de la forêt
 
 art. 13
-Loi fédérale
-sur les forêts
+Loi fédérale sur les forêts
 
-Canton – DETA – Direction des espaces naturels
+Canton – DALE –
 
 Distance par rapport à la forêt
 
 art. 17
-Loi fédérale
-sur les forêts
+Loi fédérale sur les forêts
 
-Canton – DETA – Direction des espaces naturels
+Canton – DETA –
 
 Degré de sensibilité au bruit
 
@@ -538,6 +536,9 @@ art. 43
 Ordonnance sur la protection contre le bruit
 
 Canton – DETA – Service de l'air, du bruit et des rayonnements non ionisants
+
+Office de l’urbanisme(1)
+Service du paysage et des forêts (1)
 
 RSG
 
@@ -556,4 +557,9 @@ du sous-sol et 3D
 
 01.07.2015
 
-Modification : néant
+25.11.2015
+
+17.05.2016
+
+Modifications :
+1. n.t. : annexe (15 e et 16e lignes)
