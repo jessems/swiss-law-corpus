@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.18"
 title: "Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/172868/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/172869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31182"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 (9) Champ d’application
 médicaux, du 4 décembre 1997, et exerçant des fonctions manuelles (groupe VI du catalogue des définitions de fonctions) :
 a) à la direction de l’entretien des routes (12) de la direction générale du génie civil;
 b) au service de l’écologie de l’eau de la direction générale de l’eau;
-c) à la direction générale de la nature et du paysage;
+c) au service du paysage et des forêts et au service de la biodiversité de la direction générale de l'agriculture et de la nature; (13)
 d) à l’usine des Cheneviers (ci-après : membres du personnel),
 sont soumis, à titre de dispositions spéciales au présent règlement. (11)
 2 Les membres du personnel dont la fonction est située au-dessus de la classe 13 de l’échelle des traitements ne sont pas soumis aux dispositions du chapitre III du présent règlement.
@@ -149,8 +149,8 @@ Art. 7 Vêtements de travail et uniforme
 1 Le département intéressé détermine le type de vêtements de travail ou de protection appropriés qu’il fournit aux membres de son personnel et fixe la périodicité des renouvellements.
 2 Il peut prescrire le port d’un uniforme, d’une pièce d’uniforme ou d’un insigne qu’il fournit.
 3 Les membres du personnel sont tenus de porter pendant leur travail les vêtements fournis par le département compétent.
-Art. 8 Vestiaires
 
+Art. 8 Vestiaires
 1 Les membres du personnel disposent de vestiaires et de locaux aménagés de façon à leur permettre la préparation de leurs repas.
 2 Ces locaux sont entretenus par les membres du personnel, pendant les heures de travail.
 
@@ -170,7 +170,7 @@ département de l’aménagement, du logement et de l’énergie(12); le présid
 Art. 12 Congé
 Les membres de la commission paritaire sont mis au bénéfice d’un congé pour l’exercice de leur mandat.
 Art. 13 Durée – Désignation – Election
-1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er décembre suivant.(13)
+1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er décembre suivant.(14)
 2 Le Conseil d’Etat nomme par arrêté les membres titulaires de la commission paritaire et leurs suppléants. (3)
 3 La nomination des représentants du personnel est faite sur proposition du Cartel intersyndical du personnel de l’Etat, qui veille à une représentation équitable des divers
 groupements.
@@ -236,9 +236,11 @@ Entrée en vigueur
 31.07.2013
 
 15.05.2014
+25.11.2015
 16.12.2015
 
 15.05.2014
+17.05.2016
 19.12.2015
 
 Modifications :
@@ -255,4 +257,5 @@ Modifications :
 11. n. : 1/3, 1/4;
 n.t. : intitulé du règlement, 1/1, 11/3, 16/1 (sous-note)
 12. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 1/3, 1/4, 11/3, 16/1 (sous-note)
-13. n.t. : 13/1
+13. n.t. : 1/1c
+14. n.t. : 13/1
