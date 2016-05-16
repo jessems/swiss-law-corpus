@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05.01"
 title: "Règlement d’application de la loi sur la faune"
 lang: "fr"
-version: "2009-12-08"
-source: "https://www.lexfind.ch/tolv/178214/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/178215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31683"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 13 avril 1994
 (Entrée en vigueur : 21 avril 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la faune, du 7 octobre 1993,
 arrête :
 
@@ -27,8 +27,8 @@ Art. 1 Définitions
 1 Par équilibre naturel, il faut entendre le respect des populations animales sauvages, soit les unes par rapport aux autres, soit par rapport à elles-mêmes, soit par rapport à leur
 environnement.
 2 La protection de la faune ne doit pas mettre en danger les personnes et les biens.
-Art. 2 (1) Autorité compétente
-La direction générale de la nature et du paysage (7) (ci-après : direction générale (7)) est chargée de l’exécution du présent règlement.
+Art. 2 (9) Autorité compétente
+La direction générale de l'agriculture et de la nature (ci-après : la direction générale) est chargée de l’exécution du présent règlement.
 Art. 3 Statistiques, inventaires, marques
 1 Il est tenu une statistique des animaux tués ou capturés.
 2 La direction générale (7) peut confier des mandats à des bureaux spécialisés ou à des groupements compétents pour dresser les inventaires de populations animales.
@@ -170,105 +170,79 @@ Art. 27 Tarif des dommages-intérêts
 Les dommages-intérêts pour les animaux de la faune sauvage illicitement tués ou appropriés sont les suivants :
 castors
 
-3 000 F
+3 000 F rapaces diurnes et nocturnes
 
-rapaces diurnes et nocturnes
+1 000 F
 
 lynx
 
-3 000 F
-
-perdrix
+3 000 F perdrix
 
 300 F
 
 chevreuils
 
-1 000 F
-
-hérons
+1 000 F hérons
 
 300 F
 
 cerfs
 
-1 000 F
-
-canards
+1 000 F canards
 
 200 F
 
 chamois
 
-1 000 F
-
-autres oiseaux protégés
+1 000 F autres oiseaux protégés
 
 200 F
 
-1000 F
-
 sangliers
 
-500 F
-
-faisans
+500 F faisans
 
 200 F
 
 blaireaux
 
-500 F
-
-pigeons
+500 F pigeons
 
 100 F
 
 putois
 
-500 F
-
-autres oiseaux
+500 F autres oiseaux
 
 100 F
 
 martres
 
-300 F
-
-reptiles
+300 F reptiles
 
 100 F
 
 lièvres
 
-200 F
-
-batraciens
+200 F batraciens
 
 50 F
 
 renards
 
-200 F
-
-escargots
+200 F escargots
 
 5F
 
 chauves-souris
 
-200 F
-
-œufs
+200 F œufs
 
 5 à 500 F
 
 lapins de garenne
 
-100 F
-
-autres
+100 F autres
 
 5F
 
@@ -342,8 +316,10 @@ R d’application de la loi sur la faune
 11.11.2008
 
 30.11.2009
+25.11.2015
 
 08.12.2009
+17.05.2016
 
 Modifications :
 1. n.t. : 2; a. : chap. VI, 29
@@ -355,3 +331,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (2, 3/2, 3/3, 6/1, 8/1, 8/2, 9/1, 9/3, 9/5, 13/1, 14/b, 14/c, 14/e, 17/3, 18/1, 19/1, 19/2, 19/4, 19/7, 20, 21/1, 22/1, 22/2, 22/3,
 24 (note), 24, 25, 28, 30, 30A, 31)
 8. n.t. : 25
+9. n.t. : 2
