@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05"
 title: "Loi sur la faune"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/177179/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/177180/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31577"
 format: "pdf"
 ---
@@ -117,9 +117,9 @@ Art. 19 Taxidermistes
 2 Le service de la consommation et des affaires vétérinaires assure leur surveillance en matière de police des épizooties.
 Art. 20 Prélèvements
 Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
-Art. 21(2) Animaux blessés ou tués
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de la nature et du
-paysage(8) ou au service de la consommation et des affaires vétérinaires.
+Art. 21(14) Animaux blessés ou tués
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de l'agriculture et de la
+nature ou au service de la consommation et des affaires vétérinaires.
 
 Chapitre V Dégâts à la propriété
 Art. 22 Prévention
@@ -156,7 +156,7 @@ pour les dommages causés ou subis.
 
 Chapitre VI Surveillance
 Art. 28 Agents
-1 Les agents de la direction générale de la nature et du paysage (8) sont chargés de la surveillance.
+1 Les agents de la direction générale de l'agriculture et de la nature sont chargés de la surveillance. (14)
 2 Les agents de la force publique peuvent être requis.
 Art. 29 Contrôle
 1 Les propriétaires, usufruitiers ou locataires sont tenus de laisser les agents accéder à leurs terrains pour y effectuer les interventions requises et de leur fournir tous renseignements
@@ -173,8 +173,8 @@ Art. 33 Dommages-intérêts
 Celui qui tue illicitement un gibier ou un animal protégé est tenu au paiement de dommages-intérêts.
 
 Chapitre VII Commissions
-
 Art. 34(2) Commission consultative de la diversité biologique
+
 1 La commission consultative de la diversité biologique assiste le département dans l’application de la présente loi.
 2 Elle propose toute mesure utile appropriée à l’équilibre et au maintien de la faune indigène.
 3 Elle préavise les mesures régulatrices jugées nécessaires, notamment en cas de dommages à la propriété, et examine leur exécution.
@@ -187,8 +187,8 @@ Compétence et composition
 chargée de donner au Conseil d’Etat tous préavis utiles quant aux mesures de régulation de la faune. (13)
 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont
 également membres de droit de la commission consultative de la diversité biologique.(2)
-3 Un représentant de la direction générale de la nature et du paysage (8) assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au
-vétérinaire cantonal.(2)
+3 Un représentant de la direction générale de l'agriculture et de la nature assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au
+vétérinaire cantonal.(14)
 Art. 38 Rapport de gestion
 1 Le rapport rédigé par la commission consultative de la diversité biologique conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est
 transmis par le Conseil d’Etat au Grand Conseil.(10)
@@ -255,6 +255,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 23.01.2015
+18.03.2016
 
 25.06.1994
 01.01.2000
@@ -269,6 +270,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 21.03.2015
+17.05.2016
 
 Modifications :
 1. n.t. : dénomination du département (5/2)
@@ -284,3 +286,4 @@ Modifications :
 11. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 12. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 13. n.t. : 8, 16 (note), 16/1, 37 (note), 37/1
+14. n.t. : 21, 28/1, 37/3
