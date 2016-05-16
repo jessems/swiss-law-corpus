@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/175178/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/175181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
 1 Le département de l’environnement, des transports et de l’agriculture (14) (ci‑après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999
 (ci-après : la loi).
-2 Il agit par l’intermédiaire de l’inspecteur cantonal des forêts (ci-après : l’inspecteur), rattaché à la direction générale de la nature et du paysage (7) (ci‑après : la direction générale (7)).
+2 Il agit par l’intermédiaire de l’inspecteur cantonal des forêts (ci-après : l’inspecteur), rattaché à la direction générale de l'agriculture et de la nature (ci-après : la direction générale). (16)
 3 Le département est assisté dans sa tâche par la commission consultative de la diversité biologique, instituée par la loi instituant une commission consultative de la diversité
 biologique, du 20 mai 1999 (ci-après : la commission).
 Art. 2 Secteurs forestiers
@@ -45,7 +45,7 @@ Art. 4 Délimitation de la forêt
 Art. 5 Cadastre des forêts
 1 Le cadastre des forêts, établi par la direction générale (7), indique les aires de nature boisée ou non, qui constituent la forêt. Il en précise la situation et les limites.
 2 La mise à jour du cadastre s’effectue lors de chaque constatation de nature forestière, ainsi que lors de la révision des plans de zones.
-3 Le cadastre, qui n’a qu’une valeur indicative, constitue une couche du système d’information du territoire genevois (SITG) et peut être, notamment, consulté auprès de la direction
+3 Le cadastre, qui n’a qu’une valeur indicative, constitue une couche du système d’information du territoire à Genève (SITG) et peut être, notamment, consulté auprès de la direction
 générale(7).
 
 Chapitre II Procédures
@@ -150,7 +150,7 @@ Art. 25 Feux
 4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
 (µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de l’air, du bruit et des rayonnements non
 ionisants(11), qu'une situation météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur
-le territoire d'au moins un autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département (10).(8)
+le territoire d'au moins un autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département (10).
 Art. 26 Substances dangereuses
 La formation et les examens en vue de l’utilisation de substances dangereuses sont organisés de manière intercantonale dans les centres de formation forestière.
 
@@ -318,6 +318,7 @@ R d'application de la loi sur les forêts
 11.09.2013
 15.05.2014
 28.01.2015
+25.11.2015
 
 11.06.2009
 18.05.2010
@@ -327,6 +328,7 @@ R d'application de la loi sur les forêts
 18.09.2013
 15.05.2014
 04.02.2015
+17.05.2016
 
 Modifications :
 1. n.t. : 40/2
@@ -345,3 +347,4 @@ Modifications :
 13. n.t. : section 3 du chap. V, 46
 14. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16)
 15. n. : (d. : 9/2 >> 9/3) 9/2; n.t. : 7
+16. n.t. : 1/2
