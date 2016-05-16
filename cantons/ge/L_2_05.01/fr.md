@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/175009/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/175010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -352,12 +352,13 @@ b) 4 représentants des utilisateurs économiques du Rhône et de l’Arve;
 c) 4 représentants des milieux de la pêche et de protection de la nature.
 d) 1 à 2 représentants des exploitants bénéficiaires des concessions des barrages;
 e) le chef du service de l’écologie de l’eau;
-f) le responsable du service de la faune et de la pêche de la direction générale de la nature et du paysage.
+f) 1 représentant du service du lac, de la renaturation des cours d'eau et de la pêche; (9)
+g) 1 représentant du service de la biodiversité de la direction générale de l'agriculture et de la nature. (9)
 Art. 47(3) Organisation et fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais au minimum une fois par an. Elle est présidée par un représentant de l’administration cantonale.
 2 La direction générale de l’eau assure le secrétariat de la commission.
-Art. 48(3) Rôle des exploitants des barrages
 
+Art. 48(3) Rôle des exploitants des barrages
 Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la compréhension des problématiques. Ils tiennent en particulier à jour un
 tableau de bord avec des indicateurs couvrant tous les domaines du développement durable.
 Art. 49(3) Rémunération
@@ -411,6 +412,8 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 15.05.2014
 8. n. : 5/4; n.t. : 5/2
 28.01.2015
+9. n. : 46/g; n.t. : 46/f
+25.11.2015
 
 01.10.2007
 06.05.2010
@@ -422,3 +425,4 @@ a. : 1/2 (d. : 1/3 >> 1/2)
 
 15.05.2014
 04.02.2015
+17.05.2016
