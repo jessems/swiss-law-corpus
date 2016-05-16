@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176130/fr"
+version: "2016-05-17"
+source: "https://www.lexfind.ch/tolv/176131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31479"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus part
 au sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 Art. 4 Alignements
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
-Art. 5 Requêtes en autorisation de construire
+Art. 5 (7) Requêtes en autorisation de construire
 Les requêtes en autorisation de construire font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant
-de la direction générale de la nature et du paysage (3) et de la commission consultative de la diversité biologique. (1)
+de la direction générale de l'agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique.
 Art. 6 Secteurs inconstructibles
 1 La rénovation, la transformation, l’agrandissement de peu d’importance, ou la reconstruction de bâtiments et d’installations existants, peuvent être autorisés.
 2 Sous réserve de constructions ou aménagement d’intérêt général dont l’emplacement est imposé par leur destination, aucune construction ou installation nouvelle, aucune route ou
@@ -49,9 +49,9 @@ délimités par le plan visé à l’article 2.
 pas atteinte au site. L’article 20 de la loi d’application de la loi fédérale sur l’aménagement du territoire est applicable pour le surplus.
 4 L’aménagement de chemins pédestres et d’emplacements pour les promeneurs ainsi que la réalisation de certains ouvrages utiles à la protection contre l’érosion peuvent être
 autorisés.
-Art. 7 Frondaisons
-Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de la nature et du paysage (3) et la commission consultative de la diversité biologique peuvent demander qu’il
-soit adapté. (1) Les plantations nouvelles, d’essences locales, doivent s’intégrer au site tout en ménageant les vues. Un plan des aménagements paysagers doit être joint à la requête
+Art. 7 (7) Frondaisons
+Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature et la commission consultative de la diversité biologique peuvent demander qu’il
+soit adapté. Les plantations nouvelles, d’essences locales, doivent s’intégrer au site tout en ménageant les vues. Un plan des aménagements paysagers doit être joint à la requête
 d’autorisation en cas de modification de l’état extérieur des lieux.
 Art. 8 Mesures particulières
 Le Conseil d’Etat, assisté de la commission consultative de la diversité biologique, est habilité à prendre des mesures de protection localisées visant à préserver des biotopes ou la
@@ -97,6 +97,7 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 15.05.2014
+18.03.2016
 
 01.01.2000
 30.05.2006
@@ -104,6 +105,7 @@ Entrée en vigueur
 03.09.2012
 04.03.2013
 15.05.2014
+17.05.2016
 
 Modifications :
 1. n.t. : 5, 7 phr. 2, 8
@@ -112,3 +114,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (12)
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2)
+7. n.t. : 5, 7
