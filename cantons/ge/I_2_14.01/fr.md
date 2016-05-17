@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/177108/fr"
+version: "2016-05-18"
+source: "https://www.lexfind.ch/tolv/177109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -28,7 +28,12 @@ arrête :
 Chapitre I Champ d’application et autorités compétentes
 Art. 1 Champ d’application
 Le présent règlement arrête les dispositions d’application du concordat et de la loi.
-Art. 2 Département
+Art. 2 (14) Extension
+1 Les employeurs visés par l’article 5, alinéa 3, lettre a, du concordat doivent obtenir une autorisation pour engager, sous contrat de travail, des employés chargés de tâches de
+protection et de surveillance dans les stades ou autres lieux où sont exercées des activités sportives, conformément aux articles 9 et 10A du concordat.
+2 Les dispositions des articles 10A, 10B, 11, alinéa 1, 11A, 12, 12A, alinéas 1 à 3, 13, 14, 14A, 15, 15A, 16, alinéas 1 et 2, 17, 18, 22, 23 et 24 du concordat s’appliquent par analogie
+aux employeurs et aux employés visés par le présent article.
+Art. 3 (14) Département
 1 Le département de la sécurité et de l’économie (12) (ci-après : département) est chargé de l’application du concordat et de la loi.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
 a) délivrer les autorisations d’exploiter et les autorisations d’engager du personnel (art. 8 et 9 du concordat);
@@ -36,7 +41,6 @@ b) nommer les membres de la commission d’examens pour les entreprises de sécu
 c) nommer les membres de la commission d’examens pour les tests d’aptitude des conducteurs de chiens (art. 10A, al. 2 et 3, du concordat);
 d) prendre les mesures administratives (art. 13 du concordat) et infliger les amendes administratives (art. 4 de la loi);
 e) communiquer les décisions de refus et de retraits d’autorisations aux autorités compétentes des autres cantons concordataires (art. 14, al. 1 bis, du concordat). (3)
-Art. 3 (3)
 Art. 4 (3) Police cantonale
 La police cantonale, soit pour elle, le service des armes, explosifs et autorisations, est compétente pour :
 a) donner son préavis au département sur les demandes d’autorisations d’exploiter et les demandes d’autorisation d’engager du personnel (art. 8 et 9 du concordat);
@@ -90,10 +94,10 @@ Art. 9 (4) Perte, vol, détérioration ou destruction de la carte de légitimati
 1 La perte, le vol, la détérioration ou la destruction de la carte de légitimation sont annoncés sans délai au service des armes, explosifs et autorisations au moyen de la formule
 officielle.
 2 Le titulaire de la carte de légitimation doit en outre avoir préalablement saisi, au for de l'événement, les organes compétents pour traiter la perte, le vol, la détérioration ou la
+
 destruction de la carte.
 3 Les frais d'établissement d'une nouvelle carte de légitimation sont à la charge de l'entreprise.
 Art. 10 Examen pour les chefs d’entreprises et de succursales
-
 1 L’examen est organisé par le service des armes, explosifs et autorisations selon les besoins, en principe au moins une fois par année.
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit être inscrit à l’examen par l’entreprise de sécurité au moyen de la formule d’inscription adéquate.
 3 Le contenu, le barème et les conditions de réussite de l’examen sont réglés par une directive de la commission concordataire (art. 8, al. 2, du concordat).
@@ -183,6 +187,9 @@ Art. 14 Clause abrogatoire
 Le règlement d’exécution de la loi sur la profession d’agent de sécurité privé, du 10 juillet 1985, est abrogé.
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er mai 2000.
+Art. 16(14) Disposition transitoire
+Les employeurs visés à l'article 5, alinéa 3, lettre a, du concordat disposent d’un délai de 6 mois dès l’entrée en vigueur de la modification du 11 mai 2016 pour se conformer aux
+exigences de l’article 2 du présent règlement.
 
 RSG
 
@@ -216,6 +223,7 @@ Entrée en vigueur
 12.03.2014
 15.05.2014
 16.12.2015
+11.05.2016
 
 30.05.2006
 12.10.2006
@@ -229,6 +237,7 @@ Entrée en vigueur
 01.04.2014
 15.05.2014
 19.12.2015
+18.05.2016
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -246,3 +255,4 @@ a. : chap. II, 6, 8-9, 11
 11. n.t. : 4/i, 4/j, 4/k, 4/l, 4/n, 7, 8/1, 13/1f
 12. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 13. n.t. : 5/1
+14. n. : (d. : 2 >> 3) 2, 16
