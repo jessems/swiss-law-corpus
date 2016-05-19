@@ -4,324 +4,156 @@ sr: "0.360.514.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/322"
 title: "Vertrag vom 15. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Rahmen der schweizerischen Informationssysteme für Fingerabdrücke und DNA-Profile (mit Anlage)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-322-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/322/20160520/de/xml/fedlex-data-admin-ch-eli-cc-2006-322-20160520-de-xml-2.xml"
+format: "akn"
 ---
 
 0.360.514.1
 
+AS **2006** 2031; BBl **2005** 2911
+
 Originaltext
 
-Vertrag
-zwischen der Schweizerischen Eidgenossenschaft und
-dem Fürstentum Liechtenstein über die Zusammenarbeit
-im Rahmen der schweizerischen Informationssysteme
-für Fingerabdrücke und DNA-Profile
-Abgeschlossen am 15. Dezember 2004
-Von der Bundesversammlung genehmigt am 16. Dezember 20051
-Ratifikationsurkunden ausgetauscht am 30. April 2006
-In Kraft getreten am 1. Mai 2006
+Vertrag<br>zwischen der Schweizerischen Eidgenossenschaft und <br>dem Fürstentum Liechtenstein über die Zusammenarbeit <br>im Rahmen der schweizerischen Informationssysteme <br>für Fingerabdrücke und DNA-Profile
 
-(Stand am 1. Januar 2011)
+Abgeschlossen am 15. Dezember 2004 <br>Von der Bundesversammlung genehmigt am 16. Dezember 2005[^1] <br>Ratifikationsurkunden ausgetauscht am 30. April 2006 <br>In Kraft getreten am 1. Mai 2006
 
-Die Schweizerische Eidgenossenschaft
-und
-das Fürstentum Liechtenstein,
+(Stand am 20. Mai 2016)
+
+Die Schweizerische Eidgenossenschaft <br>und <br>das Fürstentum Liechtenstein,
+
 nachfolgend die Vertragsstaaten genannt,
+
 eingedenk der althergebrachten Freundschaft zwischen den beiden Staaten,
+
 in der Absicht, zur Wahrnehmung gemeinsamer Sicherheitsinteressen zusammenzuarbeiten,
-in der Absicht, die polizeiliche Zusammenarbeit im Sinne des Vertrages zwischen der
-Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum
-Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und
-Zollbehörden vom 27. April 19992, in Kraft seit 1. Juli 2001, weiterzuentwickeln,
-in der Absicht, insbesondere im Bereich der polizeilichen Informationssysteme enger
-zusammenzuarbeiten,
+
+in der Absicht, die polizeiliche Zusammenarbeit im Sinne des Vertrages zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und Zollbehörden vom 27. April 1999[^2], in Kraft seit 1. Juli 2001, weiterzuentwickeln,
+
+in der Absicht, insbesondere im Bereich der polizeilichen Informationssysteme enger zusammenzuarbeiten,
+
 im Bestreben, den grenzüberschreitenden Gefahren durch eine enge Sicherheitskooperation wirksam zu begegnen,
+
 sind wie folgt übereingekommen:
 
-Kapitel I: Allgemeine Bestimmungen
-Art. 1
+# Kapitel I: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-(1) Dieser Vertrag regelt die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein in den Bereichen des automatisierten Fingerabdruck-Identifikationssystems (AFIS) und des DNA-Profil-Informationssystems.
+<sup>(1)</sup> Dieser Vertrag regelt die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein in den Bereichen des automatisierten Fingerabdruck-Identifikationssystems (AFIS) und des DNA-Profil-Informationssystems.
 
-AS 2006 2031; BBl 2005 2911
-1
-AS 2006 2029
-2
-SR 0.360.163.1
+<sup>(2)</sup> Er bezweckt eine Verbesserung der Effizienz der Strafverfolgung unter Wahrung des Datenschutzes und dient im Besonderen der Erkennung von Tatzusammenhängen sowie der Identifikation von lebenden, toten und vermissten Personen.
 
-1
+###### Art. 2 Vertragsprinzip
 
-0.360.514.1
+<sup>(1)</sup> Das Fürstentum Liechtenstein übernimmt, im Sinne der nachstehenden Bestimmungen, die in der Anlage zu diesem Vertrag aufgeführten materiellen Vorschriften der schweizerischen Bundesgesetzgebung in sein Landesrecht. Zudem beachten die im Fürstentum Liechtenstein zuständigen Behörden die diesbezüglich von den schweizerischen Bundesbehörden erlassenen Weisungen und Reglemente. Änderungen und Ergänzungen der Anlage erfolgen nach dem Verfahren gemäss den Absätzen 2 und 3.
 
-Zusammenarbeit der Polizeibehörden
+<sup>(2)</sup> Die Anlage bildet einen integrierenden Bestandteil des Vertrages. Sie kann auf diplomatischem Weg geändert werden.
 
-(2) Er bezweckt eine Verbesserung der Effizienz der Strafverfolgung unter Wahrung
-des Datenschutzes und dient im Besonderen der Erkennung von Tatzusammenhängen
-sowie der Identifikation von lebenden, toten und vermissten Personen.
-Art. 2
+<sup>(3)</sup> Die Schweizerische Eidgenossenschaft teilt dem Fürstentum Liechtenstein rechtzeitig geplante Änderungen des Rechtes bezüglich der Bestimmungen in der Anlage und seiner Anwendung im Hinblick auf die Übernahme durch das Fürstentum Liechtenstein mit. Bei möglichen Interessenkollisionen bemühen sich die Vertragsstaaten, gemeinsame Lösungen zu finden.
 
-Vertragsprinzip
+###### Art. 3 Grundsatz der Zusammenarbeit
 
-(1) Das Fürstentum Liechtenstein übernimmt, im Sinne der nachstehenden Bestimmungen, die in der Anlage zu diesem Vertrag aufgeführten materiellen Vorschriften
-der schweizerischen Bundesgesetzgebung in sein Landesrecht. Zudem beachten die
-im Fürstentum Liechtenstein zuständigen Behörden die diesbezüglich von den
-schweizerischen Bundesbehörden erlassenen Weisungen und Reglemente. Änderungen und Ergänzungen der Anlage erfolgen nach dem Verfahren gemäss den
-Absätzen 2 und 3.
-(2) Die Anlage bildet einen integrierenden Bestandteil des Vertrages. Sie kann auf
-diplomatischem Weg geändert werden.
-(3) Die Schweizerische Eidgenossenschaft teilt dem Fürstentum Liechtenstein
-rechtzeitig geplante Änderungen des Rechtes bezüglich der Bestimmungen in der
-Anlage und seiner Anwendung im Hinblick auf die Übernahme durch das Fürstentum
-Liechtenstein mit. Bei möglichen Interessenkollisionen bemühen sich die Vertragsstaaten, gemeinsame Lösungen zu finden.
-Art. 3
+Sofern in diesem Vertrag nichts anderes bestimmt ist, kommen bei der grenzüberschreitenden Zusammenarbeit im Rahmen dieses Vertrages den zuständigen Behörden des Fürstentums Liechtenstein die gleichen Rechte und Pflichten zu wie den entsprechenden kantonalen Behörden der Schweizerischen Eidgenossenschaft. Die schweizerischen Bundesbehörden nehmen gegenüber dem Fürstentum Liechtenstein dieselben Rechte und Pflichten wahr wie gegenüber den kantonalen Behörden.
 
-Grundsatz der Zusammenarbeit
+###### Art. 4 Zuständige Behörden
 
-Sofern in diesem Vertrag nichts anderes bestimmt ist, kommen bei der grenzüberschreitenden Zusammenarbeit im Rahmen dieses Vertrages den zuständigen Behörden des Fürstentums Liechtenstein die gleichen Rechte und Pflichten zu wie den
-entsprechenden kantonalen Behörden der Schweizerischen Eidgenossenschaft. Die
-schweizerischen Bundesbehörden nehmen gegenüber dem Fürstentum Liechtenstein
-dieselben Rechte und Pflichten wahr wie gegenüber den kantonalen Behörden.
-Art. 4
+Zuständig für den Vollzug dieses Vertrages und das Verfahren gemäss Artikel 2 Absätze 2 und 3 sind in der Schweizerischen Eidgenossenschaft das Bundesamt für Polizei im Eidgenössischen Justiz- und Polizeidepartement und im Fürstentum Liechtenstein die Landespolizei.
 
-Zuständige Behörden
+###### Art. 5 Gemischte Kommission
 
-Zuständig für den Vollzug dieses Vertrages und das Verfahren gemäss Artikel 2
-Absätze 2 und 3 sind in der Schweizerischen Eidgenossenschaft das Bundesamt für
-Polizei im Eidgenössischen Justiz- und Polizeidepartement und im Fürstentum
-Liechtenstein die Landespolizei.
-Art. 5
+Die beiden Vertragsstaaten setzen eine Gemischte Kommission ein. Diese behandelt die mit der Auslegung und der Anwendung dieses Vertrages zusammenhängenden Fragen. Sie handelt im gegenseitigen Einvernehmen.
 
-Gemischte Kommission
+###### Art. 6 Datenschutz
 
-Die beiden Vertragsstaaten setzen eine Gemischte Kommission ein. Diese behandelt
-die mit der Auslegung und der Anwendung dieses Vertrages zusammenhängenden
-Fragen. Sie handelt im gegenseitigen Einvernehmen.
-Art. 6
+Sofern in diesem Vertrag nichts anderes bestimmt ist, gelten für die Zusammenarbeit im Rahmen dieses Vertrages die jeweiligen nationalen Datenschutzbestimmungen.
 
-Datenschutz
+###### Art. 7 Weitergabe an Drittstaaten
 
-Sofern in diesem Vertrag nichts anderes bestimmt ist, gelten für die Zusammenarbeit
-im Rahmen dieses Vertrages die jeweiligen nationalen Datenschutzbestimmungen.
+Die im Rahmen dieses Vertrages übermittelten Daten dürfen nur mit vorgängiger schriftlicher Zustimmung des Vertragsstaates, der die Daten erhoben und übermittelt hat, an Drittstaaten weitergegeben werden.
 
-2
+###### Art. 8 Auskunftsrecht
 
-Zusammenarbeit im Rahmen der schweizerischen Informationssysteme
-für Fingerabdrücke und DNA-Profile. Vertrag mit Liechtenstein
+<sup>(1)</sup> Jede Person hat das Recht, darüber Auskunft zu verlangen, ob unter ihrem Namen ein DNA-Profil oder biometrische erkennungsdienstliche Daten in den Informationssystemen gespeichert sind.[^3]
 
-Art. 7
+<sup>(2)</sup> Die liechtensteinischen Behörden leiten an sie gerichtete Ersuchen direkt an das Bundesamt für Polizei weiter.
 
-0.360.514.1
+<sup>(3)</sup>
 
-Weitergabe an Drittstaaten
+Für Gesuchstellerinnen und Gesuchsteller, deren Daten durch liechtensteinische Behörden erhoben wurden, beantwortet das Bundesamt für Polizei das Gesuch in der Regel schriftlich und kostenlos nach vorgängiger Rücksprache mit der Landespolizei des Fürstentums Liechtenstein. Das Fürstentum Liechtenstein kann die Auskunftserteilung durch das Bundesamt für Polizei verhindern, einschränken oder aufschieben, wenn:
 
-Die im Rahmen dieses Vertrages übermittelten Daten dürfen nur mit vorgängiger
-schriftlicher Zustimmung des Vertragsstaates, der die Daten erhoben und übermittelt
-hat, an Drittstaaten weitergegeben werden.
-Art. 8
+- a) es ein Gesetz des Fürstentums Liechtenstein vorsieht;
+- b) es wegen überwiegender Interessen eines Dritten erforderlich ist;
+- c) es wegen überwiegender öffentlicher Interessen, insbesondere der inneren oder äusseren Sicherheit, des Fürstentums Liechtenstein erforderlich ist;
+- d) die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt.
 
-Auskunftsrecht
+###### Art. 9[^4] Datenbearbeitung in anderen Systemen
 
-(1) Jede Person hat das Recht, darüber Auskunft zu verlangen, ob unter ihrem Namen
-ein DNA-Profil oder ein Finger- oder Handballenabdruck in den Informationssystemen gespeichert ist.
-(2) Die liechtensteinischen Behörden leiten an sie gerichtete Ersuchen direkt an das
-Bundesamt für Polizei weiter.
-(3) Für Gesuchstellerinnen und Gesuchsteller, deren Daten durch liechtensteinische
-Behörden erhoben wurden, beantwortet das Bundesamt für Polizei das Gesuch in der
-Regel schriftlich und kostenlos nach vorgängiger Rücksprache mit der Landespolizei
-des Fürstentums Liechtenstein. Das Fürstentum Liechtenstein kann die Auskunftserteilung durch das Bundesamt für Polizei verhindern, einschränken oder aufschieben, wenn:
-a)
+Die von den liechtensteinischen Behörden im Rahmen dieses Vertrages übermittelten Daten können hinsichtlich der Prozesskontrollnummer und der entsprechenden Personendaten oder Tatortangaben im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) oder im Zentralen Migrationsinformationssystem (ZEMIS) bearbeitet werden.
 
-es ein Gesetz des Fürstentums Liechtenstein vorsieht;
+###### Art. 10 Archivierung von Daten
 
-b)
+Sofern die zuständigen schweizerischen Behörden dem schweizerischen Bundesarchiv Daten anbieten und auch abliefern, ist in Bezug auf Daten, die von den liechtensteinischen Behörden abgenommen und im Rahmen dieses Vertrages übermittelt wurden, vorgängig die Bewilligung der Regierung des Fürstentums Liechtenstein einzuholen.
 
-es wegen überwiegender Interessen eines Dritten erforderlich ist;
+###### Art. 11 Haftung
 
-c)
+<sup>(1)</sup> Wird einer Person durch den Vollzug dieses Vertrages widerrechtlich ein Schaden zugefügt, so haften die Vertragsstaaten nach Massgabe ihres nationalen Rechts.
 
-es wegen überwiegender öffentlicher Interessen, insbesondere der inneren
-oder äusseren Sicherheit, des Fürstentums Liechtenstein erforderlich ist;
+<sup>(2)</sup> Für den an die Geschädigten oder ihre Rechtsnachfolger geleisteten Schadenersatz kann der ersuchte Vertragsstaat nach Massgabe des Verschuldens des anderen Vertragsstaates auf diesen teilweise oder gänzlich Regress nehmen.
 
-d)
+###### Art. 12 Kosten
 
-die Auskunft den Zweck einer Strafuntersuchung oder eines anderen Untersuchungsverfahrens in Frage stellt.
+<sup>(1)</sup> Für die Bereitstellung der Infrastruktur, des Personals, der Datenübermittlung, der Organisation von Aus- und Weiterbildung, die Gewährleistung des Unterhalts und des Supports des automatisierten Fingerabdruck-Identifikationssystems (AFIS) und des DNA-Profil-Informationssystems sowie für den administrativen Aufwand bei der Bearbeitung von Schriftverkehr bezahlt das Fürstentum Liechtenstein der Schweizerischen Eidgenossenschaft eine Jahrespauschale von 30 000 Franken. Die Pauschale kann auf diplomatischem Weg geändert werden.
 
-Art. 93
+<sup>(2)</sup> Weitere Kosten für Leistungen anderer Dienstleister sind nicht Gegenstand dieses Vertrages.
 
-Datenbearbeitung in anderen Systemen
+# Kapitel II: Besondere Bestimmungen
 
-Die von den liechtensteinischen Behörden im Rahmen dieses Vertrages übermittelten
-Daten können hinsichtlich der Prozesskontrollnummer und der entsprechenden
-Personendaten oder Tatortangaben im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) oder im Zentralen Migrationsinformationssystem (ZEMIS) bearbeitet werden.
-Art. 10
+## A. DNA-Profile
 
-Archivierung von Daten
+###### Art. 13[^5] Probenahme, Übermittlung und Bearbeitung
 
-Sofern die zuständigen schweizerischen Behörden dem schweizerischen Bundesarchiv Daten anbieten und auch abliefern, ist in Bezug auf Daten, die von den liechtensteinischen Behörden abgenommen und im Rahmen dieses Vertrages übermittelt
-wurden, vorgängig die Bewilligung der Regierung des Fürstentums Liechtenstein
-einzuholen.
+In Bezug auf Proben, die von liechtensteinischen Behörden abgenommen wurden und zur Bearbeitung in den schweizerischen Informationssystemen übermittelt werden, sind die Bedingungen für die Probenahme und Profilerstellung nach den diesbezüglichen Bestimmungen der schweizerischen Bundesgesetzgebung gemäss Anlage zu erfüllen sowie die Vergleichbarkeit der DNA-Profile sicherzustellen.
 
-3
+## B.[^6] Biometrische erkennungsdienstliche Daten (AFIS)
 
-Fassung gemäss Notenaustauch vom 10. März 2011, in Kraft seit 1. Jan. 2011
-(AS 2011 2293).
+###### Art. 14 Abnahme, Übermittlung und Bearbeitung im Asylwesen
 
-3
+Für die Abnahme von biometrischen erkennungsdienstlichen Daten, die bei Asylsuchenden und Schutzbedürftigen durch liechtensteinische Behörden vorgenommen wurden und zur Bearbeitung in den schweizerischen Informationssystemen übermittelt werden, gelten die diesbezüglichen Bestimmungen der schweizerischen Bundesgesetzgebung.
 
-0.360.514.1
-Art. 11
+# Kapitel III: Schlussbestimmungen
 
-Zusammenarbeit der Polizeibehörden
+###### Art. 15 Inkrafttreten und Kündigung
 
-Haftung
+<sup>(1)</sup> Dieser Vertrag bedarf der Ratifikation. Er tritt am Tag nach dem Austausch der Ratifikationsurkunden in Kraft.
 
-(1) Wird einer Person durch den Vollzug dieses Vertrages widerrechtlich ein Schaden zugefügt, so haften die Vertragsstaaten nach Massgabe ihres nationalen Rechts.
-(2) Für den an die Geschädigten oder ihre Rechtsnachfolger geleisteten Schadenersatz kann der ersuchte Vertragsstaat nach Massgabe des Verschuldens des anderen
-Vertragsstaates auf diesen teilweise oder gänzlich Regress nehmen.
-Art. 12
+<sup>(2)</sup> Dieser Vertrag wird auf unbestimmte Zeit geschlossen. Er kann von jedem Vertragsstaat auf diplomatischem Weg schriftlich gekündigt werden. Er tritt sechs Monate nach Erhalt der Kündigung ausser Kraft.
 
-Kosten
+<sup>(3)</sup> Die Registrierung des Vertrags beim Generalsekretariat der Vereinten Nationen nach Artikel 102 der Charta der Vereinten Nationen[^7] wird von schweizerischer Seite wahrgenommen.
 
-(1) Für die Bereitstellung der Infrastruktur, des Personals, der Datenübermittlung,
-der Organisation von Aus- und Weiterbildung, die Gewährleistung des Unterhalts und
-des Supports des automatisierten Fingerabdruck-Identifikationssystems (AFIS) und
-des DNA-Profil-Informationssystems sowie für den administrativen Aufwand bei der
-Bearbeitung von Schriftverkehr bezahlt das Fürstentum Liechtenstein der Schweizerischen Eidgenossenschaft eine Jahrespauschale von 30 000 Franken. Die Pauschale
-kann auf diplomatischem Weg geändert werden.
-(2) Weitere Kosten für Leistungen anderer Dienstleister sind nicht Gegenstand dieses
-Vertrages.
+*Zu Urkund dessen* haben die Bevollmächtigten diesen Vertrag mit ihren Unterschriften versehen.
 
-Kapitel II: Besondere Bestimmungen
-A. DNA-Profile
-Art. 13
-
-Probenahme, Übermittlung und Bearbeitung
-
-In Bezug auf Proben, die von liechtensteinischen Behörden abgenommen wurden und
-zur Bearbeitung in den schweizerischen Informationssystemen übermittelt werden,
-sind die Bedingungen für die Probenahme nach den diesbezüglichen Bestimmungen
-der schweizerischen Bundesgesetzgebung gemäss Anlage zu erfüllen sowie die
-Vergleichbarkeit der DNA-Profile sicherzustellen.
-
-B. Fingerabdrücke (AFIS)
-Art. 14
-
-Abnahme, Übermittlung und Bearbeitung im Asylwesen
-
-Für die Abnahme von Fingerabdrücken, die bei Asylsuchenden und Schutzbedürftigen durch liechtensteinische Behörden vorgenommen wurden und zur Bearbeitung
-in den schweizerischen Informationssystemen übermittelt werden, gelten die diesbezüglichen Bestimmungen der schweizerischen Bundesgesetzgebung.
-
-4
-
-Zusammenarbeit im Rahmen der schweizerischen Informationssysteme
-für Fingerabdrücke und DNA-Profile. Vertrag mit Liechtenstein
-
-0.360.514.1
-
-Kapitel III: Schlussbestimmungen
-Art. 15
-
-Inkrafttreten und Kündigung
-
-(1) Dieser Vertrag bedarf der Ratifikation. Er tritt am Tag nach dem Austausch der
-Ratifikationsurkunden in Kraft.
-(2) Dieser Vertrag wird auf unbestimmte Zeit geschlossen. Er kann von jedem
-Vertragsstaat auf diplomatischem Weg schriftlich gekündigt werden. Er tritt sechs
-Monate nach Erhalt der Kündigung ausser Kraft.
-(3) Die Registrierung des Vertrags beim Generalsekretariat der Vereinten Nationen
-nach Artikel 102 der Charta der Vereinten Nationen4 wird von schweizerischer Seite
-wahrgenommen.
-Zu Urkund dessen haben die Bevollmächtigten diesen Vertrag mit ihren Unterschriften versehen.
 Geschehen in Vaduz, in doppelter Ausführung in deutscher Sprache, am 15. Dezember 2004.
 
-Für die
-Schweizerische Eidgenossenschaft:
+| Für die <br>Schweizerische Eidgenossenschaft: Jean-Luc Vez | Für das <br>Fürstentum Liechtenstein: Adrian Hasler |
+|---|---|
 
-Für das
-Fürstentum Liechtenstein:
+Anlage
 
-Jean-Luc Vez
+# Liste der schweizerischen Rechtsvorschriften, die nach Artikel 2 dieses Vertrages im Fürstentum Liechtenstein zur Anwendung gelangen:
 
-Adrian Hasler
+| SR Nr. | Erlass | AS |
+|---|---|---|
+| 312.0 | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) *anwendbar* sind Art. 255–259 zur DNA-Analyse betr. die Probenahme und die Profilerstellung im Rahmen eines Strafverfahrens im Hinblick auf eine Übermittlung an die schweizerischen Behörden zur weiteren Bearbeitung | *2010* 1881 *2014*2055 |
+| 363 | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) *anwendbar* sind Art. 1*a*, 2, 6, 8, 9, 11 Abs. 1, 2 und 4, Art. 13 Abs. 2, Art. 14, 15 Abs. 1, Art. 16 Abs. 1 Bst. a–f und Abs. 2–4, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2 und Art. 23 Abs. 1 | *2004* 5269 *2010* 1573 *2014*2055 |
+| 363.1 | Verordnung vom 3. Dezember 2004 über die Verwendung<br>von DNA-Profilen im Strafverfahren und zur Identifizierung<br>von unbekannten oder vermissten Personen <br>(DNA-Profil-Verordnung) *anwendbar* sind Art. 1, 2 Abs. 1, Art. 6, 6*a*, 8, 9, 10, 11, 12 <br>Abs. 1 und 2, Art. 14–15*a* und 19 | *2004* 5279 *2005* 3337 *2008* 4943 *2014*3467 |
+| 361.3 | Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten *anwendbar* sind Art. 2, 8 Abs. 1 Bst. a–c und e, Art. 9, 10, 14, 16 Abs. 1, 17–22 und Art. 26 | *2014* 4479 |
 
-4
-
-SR 0.120
-
-5
-
-0.360.514.1
-
-Zusammenarbeit der Polizeibehörden
-
-Anlage5
-
-Liste der schweizerischen Rechtsvorschriften,
-die nach Artikel 2 dieses Vertrages im Fürstentum Liechtenstein
-zur Anwendung gelangen:
-SR Nr.
-
-Erlass
-
-AS
-
-312.0
-
-Schweizerische Strafprozessordnung vom 5. Oktober 2007
-(Strafprozessordnung, StPO)
-
-2010 1881
-
-anwendbar sind Art. 255–259 zur DNA-Analyse betr. die
-Probenahme und die Profilerstellung im Rahmen eines
-Strafverfahrens im Hinblick auf eine Übermittlung an die
-schweizerischen Behörden zur weiteren Bearbeitung
-363
-
-Bundesgesetz vom 20. Juni 2003 über die Verwendung von
-DNA-Profilen im Strafverfahren und zur Identifizierung von
-unbekannten oder vermissten Personen (DNA-Profil-Gesetz)
-
-2004 5269
-2010 1573
-
-anwendbar sind Art. 1a, 2, 6, 8, 9, 11 Abs. 1, 2 und 4,
-Art. 13 Abs. 2, Art. 14, 15 Abs. 1, Art. 16 Abs. 1 Bst. a–f
-und Abs. 2–4, Art. 17 Abs. 1, Art. 18, 19, 20 Abs. 2 und
-Art. 23 Abs. 1
-363.1
-
-Verordnung vom 3. Dezember 2004 über die Verwendung
-von DNA-Profilen im Strafverfahren und zur Identifizierung
-von unbekannten oder vermissten Personen
-(DNA-Profil-Verordnung)
-
-2004 5279
-2005 3337
-2008 4943
-
-anwendbar sind Art. 1, 2 Abs. 1, Art. 6, 8–11, 12 Abs. 1
-und 2, Art. 14, 15 und 19
-361.3
-
-Verordnung vom 21. November 2001 über die Bearbeitung
-biometrischer erkennungsdienstlicher Daten
-anwendbar sind Art. 2, 8 Bst. a–c und e, Art. 8a, Art. 13
-Abs. 1, Art. 14–16 und 17 Abs. 2
-
-5
-
-6
-
-Fassung gemäss Notenaustauch vom 10. März 2011, in Kraft seit 1. Jan. 2011
-(AS 2011 2293).
-
-2002 171
-2004 2577
-2006 957
-2006 1945
-2008 4943
+[^1]: AS 2006 2029
+[^2]: SR 0.360.163.1
+[^3]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
+[^4]: Fassung gemäss Notenaustauch vom 10. März 2011, in Kraft seit 1. Jan. 2011 (AS 2011 2293).
+[^5]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
+[^6]: Fassung gemäss Notenaustausch vom 20. Mai 2016, in Kraft getreten am 20. Mai 2016 (AS 2016 1613).
+[^7]: SR 0.120
