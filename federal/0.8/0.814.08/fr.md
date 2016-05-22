@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocole du 21 mai 2003 sur les registres des rejets et transferts de polluants (avec annexes)"
 lang: "fr"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20120306-fr-pdf-a.pdf"
+version: "2016-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20160523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20160523-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclu à Kiev le 21 mai 2003
 Instrument de ratification déposé par la Suisse le 27 avril 2007
 Entré en vigueur pour la Suisse le 8 octobre 2009
 
-(Etat le 6 mars 2012)
+(Etat le 23 mai 2016)
 
 Les Parties au présent Protocole,
 rappelant le par. 9 de l’art. 5 et le par. 2 de l’art. 10 de la Convention de 1998 sur
@@ -70,8 +70,7 @@ consacrée dans le principe 15 de la Déclaration de Rio sur l’environnement e
 développement (1992),
 reconnaissant que l’exercice des droits énoncés dans la Convention d’Aarhus est lié
 à la mise en place de systèmes d’information sur l’environnement adéquats,
-notant qu’il est nécessaire de coopérer avec d’autres initiatives internationales
-concernant les polluants et les déchets, en particulier la Convention de Stockholm de
+notant qu’il est nécessaire de coopérer avec d’autres initiatives internationales concernant les polluants et les déchets, en particulier la Convention de Stockholm de
 2001 sur les polluants organiques persistants1 et la Convention de Bâle de 1989 sur
 le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination2,
 reconnaissant qu’une approche intégrée pour réduire au minimum la pollution et
@@ -89,7 +88,7 @@ les progrès accomplis dans le cadre des politiques et programmes relatifs à l�
 estimant que l’établissement de registres des rejets et transferts de polluants peut être
 réellement bénéfique pour l’industrie en rendant possible une meilleure gestion des
 polluants,
-notant que les données consignées dans les registres des rejets et transferts de polluants permettent, une fois combinées avec les données sanitaires, environnementales, démographiques et économiques ou avec d’autres types d’informations pertinen1
+notant que les données consignées dans les registres des rejets et transferts de polluants permettent, une fois combinées avec les données sanitaires, environnementales, démographiques et économiques ou avec d’autres types d’informations perti1
 2
 
 2
@@ -97,13 +96,13 @@ notant que les données consignées dans les registres des rejets et transferts 
 RS 0.814.03
 RS 0.814.05
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 0.814.08
 
-tes, de mieux comprendre les problèmes qui peuvent se poser, de repérer les «points
-noirs», de prendre des mesures de prévention et d’atténuation et de fixer les priorités
-en matière de gestion de l’environnement,
+nentes, de mieux comprendre les problèmes qui peuvent se poser, de repérer les
+«points noirs», de prendre des mesures de prévention et d’atténuation et de fixer les
+priorités en matière de gestion de l’environnement,
 reconnaissant qu’il est important de protéger la vie privée des personnes physiques
 identifiées ou identifiables lors du traitement des informations communiquées aux
 registres des rejets et transferts de polluants, conformément aux normes internationales applicables qui concernent la protection des données,
@@ -122,6 +121,7 @@ demandant instamment aussi que des liens soient établis entre les registres nat
 des rejets et transferts de polluants et les systèmes d’information sur d’autres rejets
 d’intérêt public,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Objet
@@ -140,15 +140,16 @@ Aux fins du présent Protocole,
 1. le terme «Partie» désigne, sauf indication contraire, un Etat ou une organisation
 d’intégration économique régionale visé à l’art. 24 qui a accepté d’être lié par le
 présent Protocole et pour lequel le Protocole est en vigueur;
-2. le terme «Convention» désigne la Convention sur l’accès à l’information, la
-participation du public au processus décisionnel et l’accès à la justice en matière
-d’environnement signée à Aarhus (Danemark) le 25 juin 1998;
+
 3
 
 0.814.08
 
 Protection de l’équilibre écologique
 
+2. le terme «Convention» désigne la Convention sur l’accès à l’information, la
+participation du public au processus décisionnel et l’accès à la justice en matière
+d’environnement signée à Aarhus (Danemark) le 25 juin 1998;
 3. le terme «public» désigne une ou plusieurs personnes physiques ou morales et,
 conformément à la législation ou à la pratique nationale, les associations, organisations ou groupes constitués par ces personnes;
 4. le terme «établissement» désigne une ou plusieurs installations érigées sur le
@@ -179,7 +180,7 @@ sauf indication contraire, comme s’appliquant à la région considérée;
 11. le terme «déchets» désigne les substances ou objets qui sont:
 a)
 
-éliminés ou récupérés,
+éliminés ou récupérés;
 
 b)
 
@@ -194,16 +195,16 @@ national;
 par les dispositions du droit national;
 13. l’expression «autres déchets» désigne les déchets qui ne sont pas des déchets
 dangereux;
-14. l’expression «eaux usées» désigne les eaux contenant des substances ou objets,
-qui sont soumises à une réglementation en droit national.
 
 4
 
-Registre des rejets et transferts de polluants
-
-Art. 3
+Registre des rejets et transferts de polluants. Prot.
 
 0.814.08
+
+14. l’expression «eaux usées» désigne les eaux contenant des substances ou objets,
+qui sont soumises à une réglementation en droit national.
+Art. 3
 
 Dispositions générales
 
@@ -226,8 +227,8 @@ que possible aux sources d’information existantes, comme les mécanismes de no
 rejets et transferts de polluants.
 Art. 4
 
-Eléments essentiels d’un système de registres
-des rejets et transferts de polluants
+Eléments essentiels d’un système de registres des rejets et
+transferts de polluants
 
 Conformément au présent Protocole, chaque Partie établit et tient un registre national des rejets et transferts de polluants accessible au public:
 a)
@@ -260,7 +261,12 @@ g)
 qui comprend des données normalisées et à jour, fixe un nombre restreint de
 seuils de notification normalisés et ne prévoit, s’il y a lieu, qu’une confidentialité limitée des données;
 
+5
+
+0.814.08
 h)
+
+Protection de l’équilibre écologique
 
 qui est cohérent et est conçu de manière à être convivial et accessible au
 public, y compris sous forme électronique;
@@ -269,17 +275,13 @@ i)
 
 qui habilite le public à participer à sa mise en place et à sa modification; et
 
-5
-
-0.814.08
 j)
-
-Art. 5
-
-Protection de l’équilibre écologique
 
 qui se compose d’une base de données ou de plusieurs bases de données
 reliées entre elles, structurées et informatisées et tenues par l’autorité compétente.
+
+Art. 5
+
 Conception et structure
 
 1. Chaque Partie veille à ce que les données consignées dans le registre visé à
@@ -340,14 +342,14 @@ b)
 les transferts hors du site soumis à notification en vertu du par. 2 de l’art. 7;
 et
 
+Registre des rejets et transferts de polluants. Prot.
+
 c)
+
+0.814.08
 
 les rejets de polluants de sources diffuses soumis à notification en vertu du
 par. 4 de l’art. 7.
-
-Registre des rejets et transferts de polluants
-
-0.814.08
 
 2. Ayant évalué les données d’expérience acquises lors de l’élaboration de registres
 nationaux des rejets et transferts de polluants ainsi que dans le cadre de l’application
@@ -364,7 +366,7 @@ révision des polluants indiqués à l’annexe II;
 
 c)
 
-révision des seuils indiqués aux annexes I et II; et
+révision des seuils indiqués aux annexes I et II, et
 
 d)
 
@@ -400,15 +402,13 @@ b)
 fait obligation au propriétaire ou à l’exploitant des différents établissements
 relevant de sa juridiction où se déroulent une ou plusieurs des activités indiquées à l’annexe I au niveau ou au-dessus des seuils fondés sur le nombre
 d’employés qui sont indiqués dans l’annexe I, colonne 2 et qui fabriquent,
-transforment ou utilisent tout polluant indiqué à l’annexe II dans des quantités supérieures au seuil applicable fixé à l’annexe II, colonne 3, de se
-conformer aux dispositions que ledit propriétaire ou exploitant est tenu de
-prendre conformément au par. 2.
-7
+transforment ou utilisent tout polluant indiqué à l’annexe II dans des quantités supérieures au seuil applicable fixé à l’annexe II, colonne 3, de se con7
 
 0.814.08
 
 Protection de l’équilibre écologique
 
+former aux dispositions que ledit propriétaire ou exploitant est tenu de prendre conformément au par. 2.
 2. Chaque Partie fait obligation au propriétaire ou exploitant d’un établissement visé
 au par. 1 de soumettre les informations indiquées aux par. 5 et 6, conformément aux
 prescriptions qui y sont énoncées, en ce qui concerne les polluants et déchets dont
@@ -459,16 +459,16 @@ qui procède à la récupération ou à l’élimination des déchets et ceux du
 site de récupération ou d’élimination qui reçoit effectivement les
 déchets transférés;
 
+Registre des rejets et transferts de polluants. Prot.
+
+0.814.08
+
 e)
 
 la quantité de chaque polluant contenu dans les eaux usées, soumis à notification en vertu du par. 2, qui est transférée hors du site au cours de l’année
 de notification; et
 
-Registre des rejets et transferts de polluants
-
 f)
-
-0.814.08
 
 la méthode utilisée pour obtenir les données visées aux al. c à e conformément au par. 2 de l’art. 9, en indiquant si ces données sont fondées sur des
 mesures, des calculs ou des estimations.
@@ -511,15 +511,14 @@ Collecte des données et tenue d’archives
 tombant sous le coup des dispositions de l’art. 7 de recueillir les données nécessaires
 pour déterminer, conformément au par. 2 du présent article et avec une fréquence
 suffisante, les rejets de l’établissement et ses transferts hors du site soumis à notification en vertu de l’art. 7 et de conserver à l’intention des autorités compétentes les
-archives sur les données à partir desquelles ont été obtenues les informations notifiées, pendant une période de cinq ans à compter de la fin de la période de notification considérée. Dans ces archives sera également consignée la méthode utilisée
-pour rassembler les données.
-
-9
+archives sur les données à partir desquelles ont été obtenues les informations noti9
 
 0.814.08
 
 Protection de l’équilibre écologique
 
+fiées, pendant une période de cinq ans à compter de la fin de la période de notification considérée. Dans ces archives sera également consignée la méthode utilisée
+pour rassembler les données.
 2. Chaque Partie fait obligation aux propriétaires ou exploitants des établissements
 soumis à notification en vertu de l’art. 7 d’utiliser les meilleures informations disponibles soit, notamment, des données de surveillance, des coefficients d’émission, des
 équations du bilan matière, une surveillance indirecte ou d’autres calculs, des appréciations techniques ou d’autres méthodes. Le cas échéant, ces données ou opérations
@@ -557,19 +556,20 @@ registre par des moyens électroniques, chaque Partie fait en sorte que son regi
 puisse être consulté, par des moyens électroniques, dans des lieux accessibles au
 public, par exemple dans les bibliothèques publiques, les bureaux des autorités
 locales ou d’autres lieux appropriés.
+
+10
+
+Registre des rejets et transferts de polluants. Prot.
+
 Art. 12
+
+0.814.08
 
 Confidentialité
 
 1. Chaque Partie peut autoriser l’autorité compétente à préserver la confidentialité
 d’informations consignées dans le registre dans les cas où la divulgation de ces
 informations aurait des incidences défavorables sur:
-10
-
-Registre des rejets et transferts de polluants
-
-0.814.08
-
 a)
 
 les relations internationales, la défense nationale ou la sécurité publique;
@@ -587,7 +587,7 @@ de défendre un intérêt économique légitime;
 
 d)
 
-les droits de propriété intellectuelle; ou
+les droits de propriété intellectuelle, ou
 
 e)
 
@@ -604,8 +604,8 @@ données génériques sur les produits chimiques, et pour quelle raison elle n�
 divulguée.
 Art. 13
 
-Participation du public à l’élaboration
-de registres nationaux des rejets et transferts de polluants
+Participation du public à l’élaboration de registres nationaux des
+rejets et transferts de polluants
 
 1. Chaque Partie assure des possibilités appropriées de participation du public à
 l’élaboration de son registre national des rejets et transferts de polluants, dans le
@@ -617,7 +617,13 @@ décisionnel, et l’autorité compétente tient dûment compte de sa contributi
 3. Chaque Partie veille à ce que, une fois que la décision de créer ou de modifier
 sensiblement son registre a été prise, le public soit informé en temps voulu de cette
 décision et des considérations qui la motivent.
+
+11
+
+0.814.08
 Art. 14
+
+Protection de l’équilibre écologique
 
 Accès à la justice
 
@@ -625,12 +631,6 @@ Accès à la justice
 personne qui estime que sa demande d’information en vertu du par. 2 de l’art. 11 a
 été ignorée, rejetée abusivement, en totalité ou en partie, ou qu’elle a reçu une
 réponse insuffisante, ou encore que de toute autre manière elle n’a pas été traitée
-11
-
-0.814.08
-
-Protection de l’équilibre écologique
-
 conformément aux dispositions dudit paragraphe, ait la possibilité de former un
 recours devant une instance judiciaire ou un autre organe indépendant et impartial
 établi par la loi.
@@ -662,13 +662,11 @@ sur la base d’un accord mutuel entre les parties concernées, pour mettre en
 
 c)
 
-pour échanger des informations au titre du présent Protocole en ce qui
-concerne les rejets et transferts dans les zones frontalières; et
+pour échanger des informations au titre du présent Protocole en ce qui concerne les rejets et transferts dans les zones frontalières, et
 
 d)
 
-pour échanger des informations au titre du présent Protocole en ce qui
-concerne les transferts entre les Parties.
+pour échanger des informations au titre du présent Protocole en ce qui concerne les transferts entre les Parties.
 
 2. Les Parties s’emploient à coopérer entre elles et encouragent la coopération avec
 les organisations internationales compétentes, selon le cas, en vue de promouvoir:
@@ -678,7 +676,7 @@ la sensibilisation du public au niveau international;
 
 b)
 
-le transfert de technologies; et
+le transfert de technologies, et
 
 c)
 
@@ -692,16 +690,15 @@ Réunion des parties
 1. Une Réunion des Parties est instituée par le présent paragraphe. Sa première
 session est convoquée deux ans au plus tard après la date d’entrée en vigueur du
 présent Protocole. Par la suite, sauf si les Parties au présent Protocole en décident
-autrement, la Réunion des Parties tient ses sessions ordinaires juste après les
-réunions ordinaires des Parties à la Convention ou en parallèle avec elles. La
-Réunion des Parties peut tenir une session extraordinaire si elle en décide ainsi lors
-
 12
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 0.814.08
 
+autrement, la Réunion des Parties tient ses sessions ordinaires juste après les
+réunions ordinaires des Parties à la Convention ou en parallèle avec elles. La
+Réunion des Parties peut tenir une session extraordinaire si elle en décide ainsi lors
 d’une session ordinaire ou à la demande écrite d’une Partie, sous réserve que cette
 demande soit communiquée à l’ensemble des Parties par le Secrétaire exécutif de la
 Commission économique pour l’Europe et appuyée par au moins un tiers de ces
@@ -753,7 +750,7 @@ Protocole;
 i)
 
 sollicite, lorsqu’il y a lieu, l’appui des autres organismes internationaux qui
-concourent aux objectifs du présent Protocole; et
+concourent aux objectifs du présent Protocole, et
 
 j)
 
@@ -767,13 +764,13 @@ deux approches compte tenu de l’intérêt que présente l’information pour l
 conformément à l’art. 1, et de l’efficacité générale des registres nationaux des rejets
 et transferts de polluants.
 4. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat ou organisation d’intégration
-économique régionale qui est habilité en vertu de l’art. 24 à signer le présent Protocole mais qui n’est pas Partie audit Protocole, et toute organisation intergouvernementale qui possède des compétences dans des domaines ayant un rapport avec le
 13
 
 0.814.08
 
 Protection de l’équilibre écologique
 
+économique régionale qui est habilité en vertu de l’art. 24 à signer le présent Protocole mais qui n’est pas Partie audit Protocole, et toute organisation intergouvernementale qui possède des compétences dans des domaines ayant un rapport avec le
 Protocole sont autorisés à participer en qualité d’observateurs aux sessions de la
 Réunion des Parties. Leur admission et leur participation sont régies par le règlement
 intérieur adopté par la Réunion des Parties.
@@ -815,15 +812,14 @@ Signataires.
 tout amendement qu’il est proposé d’apporter au présent Protocole. Si tous les
 efforts en ce sens sont demeurés vains et si aucun accord ne s’est dégagé, l’amendement est adopté en dernier ressort par un vote à la majorité des trois quarts des
 Parties présentes et votantes.
-5. Aux fins du présent article, l’expression «Parties présentes et votantes» désigne
-les Parties présentes à la réunion qui émettent un vote affirmatif ou négatif.
-
 14
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 0.814.08
 
+5. Aux fins du présent article, l’expression «Parties présentes et votantes» désigne
+les Parties présentes à la réunion qui émettent un vote affirmatif ou négatif.
 6. Les amendements au présent Protocole adoptés conformément au par. 4 sont
 soumis par le secrétariat au Dépositaire qui les distribue à toutes les Parties, aux
 autres Etats et organisations d’intégration économique régionale qui ont accepté
@@ -869,19 +865,18 @@ d)
 il s’acquitte des autres fonctions que la Réunion des Parties peut lui assigner,
 en fonction des ressources disponibles.
 
+15
+
+0.814.08
 Art. 22
+
+Protection de l’équilibre écologique
 
 Examen du respect des dispositions
 
 A sa première session, la Réunion des Parties établit, par consensus, des procédures
 et des mécanismes institutionnels de coopération à caractère non judiciaire, non
 conflictuel et consultatif en vue d’évaluer et de promouvoir le respect des dispositions du présent Protocole et de traiter les cas de non-respect. Lorsqu’elle établit ces
-15
-
-0.814.08
-
-Protection de l’équilibre écologique
-
 procédures et mécanismes, la Réunion des Parties se pose, entre autres, la question
 de savoir si elle autorise les membres du public à communiquer des informations sur
 des questions en rapport avec le présent Protocole.
@@ -928,20 +923,20 @@ Dépositaire
 
 Le Secrétaire général de l’Organisation des Nations Unies remplit les fonctions de
 Dépositaire du présent Protocole.
+
+16
+
+Registre des rejets et transferts de polluants. Prot.
+
 Art. 26
+
+0.814.08
 
 Ratification, acceptation, approbation et adhésion
 
 1. Le présent Protocole est soumis à la ratification, l’acceptation ou l’approbation
 des Etats et des organisations d’intégration économique régionale signataires visés à
 l’art. 24.
-
-16
-
-Registre des rejets et transferts de polluants
-
-0.814.08
-
 2. Le présent Protocole est ouvert à l’adhésion des Etats et organisations d’intégration économique régionale visés à l’art. 24 à compter du 1er janvier 2004.
 3. Toute organisation d’intégration économique régionale visée à l’art. 24 qui
 devient Partie au présent Protocole sans qu’aucun de ses Etats membres n’y soit
@@ -980,7 +975,6 @@ A tout moment après l’expiration d’un délai de trois ans commençant à co
 date d’entrée en vigueur du présent Protocole à l’égard d’une Partie, cette Partie peut
 dénoncer l’instrument par notification écrite adressée au Dépositaire. Cette dénonciation prend effet le quatre-vingt-dixième jour qui suit la date de réception de sa
 notification par le Dépositaire.
-
 17
 
 0.814.08
@@ -1000,7 +994,7 @@ Fait à Kiev, le 21 mai 2003.
 
 0.814.08
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 Annexe I
 
@@ -1013,32 +1007,23 @@ Seuil d’activité
 (colonne 1)
 
 1.
-a)
-b)
-c)
-
-d)
-e)
-f)
-
-2.
-a)
-b)
-c)
-
-Seuil fondé
-sur le nombre
-d’employés
-(colonne 2)
 
 Secteur de l’énergie
+
+a)
+b)
+c)
+
 Raffineries de pétrole et de gaz
 Installations de gazéification et de liquéfaction
 Centrales thermiques et autres installations de
 combustion
 
+d)
+e)
+f)
+
 *
-10 employés
 *
 Avec un apport
 thermique de
@@ -1047,13 +1032,19 @@ thermique de
 Cokeries
 *
 Broyeurs à charbon
-Avec une capacité d’une tonne
-par heure
+Avec une
+capacité d’une
+tonne par heure
 Installations pour la fabrication des produits à base *
 de charbon et de combustibles non fumigènes
 solides
 
+2.
+
 Production et transformation des métaux
+
+a)
+
 Installations de grillage ou de frittage de minerai
 métallique (y compris de minerai sulfuré)
 Installations pour la production de fonte ou d’acier
@@ -1063,21 +1054,33 @@ Installations destinées à la transformation des
 métaux ferreux:
 i) Par laminage à chaud
 
+b)
+c)
+
 ii) Par forgeage à l’aide de marteaux
 
-iii)Application de couches de protection de métal
+iii) Application de couches de protection de métal
 en fusion
 
 *
 
+Seuil fondé
+sur le nombre
+d’employés
+(colonne 2)
+
 10 employés
 
-Avec une capacité de 2,5 tonnes
-par heure
+10 employés
 
-Avec une capacité de 20 tonnes
-d’acier brut par
-heure
+Avec une
+capacité de 2,5
+tonnes par heure
+
+Avec une
+capacité de 20
+tonnes d’acier
+brut par heure
 Avec une énergie
 de frappe de
 50 kilojoules par
@@ -1087,10 +1090,11 @@ calorifique mise
 en œuvre est
 supérieure à
 20 MW
-Avec une capacité de traitement
-de 2 tonnes
-d’acier brut par
-heure
+Avec une
+capacité de
+traitement de 2
+tonnes d’acier
+brut par heure
 
 19
 
@@ -1129,10 +1133,12 @@ matières plastiques utilisant un procédé
 électrolytique ou chimique
 
 3.
+
+Industrie minérale
+
 a)
 b)
 
-Industrie minérale
 Extraction souterraine et opérations connexes
 Extraction à ciel ouvert
 
@@ -1142,7 +1148,6 @@ Installations destinées à la production:
 i) De clinker (ciment) dans des fours rotatifs
 
 d)
-e)
 
 20
 
@@ -1151,11 +1156,14 @@ sur le nombre
 d’employés
 (colonne 2)
 
-Avec une capacité de production de 20 tonnes
-par jour
+Avec une capacité de
+production de 20
+tonnes par jour
 *
 
-Avec une capacité de fusion de
+Avec une
+capacité de
+fusion de
 4 tonnes par jour
 pour le plomb et
 le cadmium ou
@@ -1167,43 +1175,48 @@ volume des
 cuves affecté au
 traitement est
 égal à 30 m3
+
 *
 10 employés
 Lorsque la superficie du site est
 égale à
 25 hectares
 
-Avec une capacité de production
-de 500 tonnes
-par jour
+Avec une
+capacité de
+production de
+500 tonnes par
+jour
 ii) De chaux dans des fours rotatifs
-Avec une capacité de production
+Avec une
+capacité de
+production
 supérieure à
 50 tonnes par
 jour
-iii)De clinker ou de chaux dans d’autres types de
-Avec une capacifours
-té de production
-de 50 tonnes par
-jour
+iii) De clinker ou de chaux dans d’autres types de Avec une
+fours
+capacité de
+production de 50
+tonnes par jour
 Installations destinées à la production d’amiante et *
 à la fabrication de produits à base d’amiante
-Installations destinées à la fabrication du verre, y
-Avec une
-compris celles destinées à la fabrication de fibres
-capacité de
-de verre
-fusion de
-20 tonnes par
-jour
 
 0.814.08
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 No
 
 Activité
+
+Seuil d’activité
+
+e)
+
+Installations destinées à la fabrication du verre, y
+compris celles destinées à la fabrication de fibres
+de verre
 
 f)
 
@@ -1218,12 +1231,36 @@ céramiques par cuisson, notamment de tuiles, de
 briques (simples ou réfractaires), de carrelages, de
 grès ou de porcelaines
 
+Avec une
+capacité de
+fusion de
+20 tonnes par
+jour
+Avec une
+capacité de
+fusion de
+20 tonnes par
+jour
+Avec une
+capacité de
+production de 75
+tonnes par jour,
+ou une capacité
+de four de 4 m3
+et avec une
+densité
+d’empilage de
+300 kg/m3 par
+four
+
 4.
-a)
 
 Industrie chimique
-*
+
+a)
+
 Installations chimiques destinées à la fabrication
+*
 industrielle de produits chimiques organiques de
 base, tels que:
 i) Hydrocarbures simples (linéaires ou
@@ -1236,27 +1273,20 @@ esters, acétates, éthers, peroxydes, résines
 iii) Hydrocarbures sulfurés
 iv) Hydrocarbures azotés, notamment amines,
 amides, composés nitreux, nitrés ou nitratés,
-nitriles,
-cyanates, isocyanates
+nitriles, cyanates, isocyanates
 v) Hydrocarbures phosphorés
 vi) Hydrocarbures halogénés
-vii) Composés organométalliques
+vii)Composés organométalliques
 viii) Matières plastiques de base (polymères, fibres
 synthétiques, fibres à base de cellulose)
 ix) Caoutchoucs synthétiques
 x) Colorants et pigments
 xi) Tensioactifs et agents de surface
-Installations chimiques destinées à la fabrication
 *
+Installations chimiques destinées à la fabrication
 industrielle de produits chimiques inorganiques de
 base, tels que:
-i) Gaz, notamment ammoniac, chlore ou chlorure
-d’hydrogène, fluor ou fluorure d’hydrogène,
-oxydes de carbone, composés soufrés, oxydes
-d’azote, hydrogène, dioxyde de soufre,
-dichlorure de carbonyle
 
-Seuil d’activité
 (colonne 1)
 
 b)
@@ -1266,20 +1296,6 @@ sur le nombre
 d’employés
 (colonne 2)
 
-Avec une
-capacité de
-fusion de
-20 tonnes par
-jour
-Avec une capacité de production
-de 75 tonnes par
-jour, ou une
-capacité de four
-de 4 m3 et avec
-une densité
-d’empilage de
-300 kg/m3 par
-four
 10 employés
 
 21
@@ -1300,19 +1316,20 @@ c)
 d)
 e)
 f)
-5.
-a)
-b)
 
+i) Gaz, notamment ammoniac, chlore ou chlorure
+d’hydrogène, fluor ou fluorure d’hydrogène,
+oxydes de carbone, composés soufrés, oxydes
+d’azote, hydrogène, dioxyde de soufre, dichlorure de carbonyle
 ii) Acides, notamment acide chromique, acide
-fluorhydrique, acide phosphorique, acide
-nitrique, acide chlorhydrique, acide sulfurique,
+fluorhydrique, acide phosphorique, acide nitrique, acide chlorhydrique, acide sulfurique,
 oléum, acides sulfurés
-iii)Bases, notamment hydroxyde d’ammonium,
+iii) Bases, notamment hydroxyde d’ammonium,
 hydroxyde de potassium, hydroxyde de sodium
 iv) Sels, notamment chlorure d’ammonium,
 chlorate de potassium, carbonate de potassium,
-carbonate de sodium, perborate, nitrate d’argent
+carbonate de sodium, perborate, nitrate
+d’argent
 v) Non-métaux, oxydes métalliques ou autres
 composés inorganiques, tels que carbure de
 calcium, silicium, carbure de silicium
@@ -1327,12 +1344,20 @@ biologique pour la fabrication industrielle de
 produits pharmaceutiques de base
 Installations destinées à la fabrication industrielle
 d’explosifs et de produits pyrotechniques
+
+5.
+
 Gestion des déchets et eaux usées
+
+a)
+
 Installations destinées à l’incinération, la pyrolyse,
 la valorisation, le traitement chimique ou la mise
 en décharge des déchets dangereux
 Installations pour l’incinération des déchets
 municipaux
+
+b)
 
 c)
 
@@ -1343,16 +1368,6 @@ d)
 
 Décharges (à l’exclusion des décharges de déchets
 inertes)
-
-e)
-
-Installations destinées à l’élimination ou au
-recyclage de carcasses et de déchets d’animaux
-
-f)
-
-Installations municipales d’épuration des eaux
-usées
 
 22
 
@@ -1370,24 +1385,23 @@ Recevant
 10 employés
 10 tonnes par
 jour
-Avec une capacité de 3 tonnes
-par heure
-Avec une capacité de 50 tonnes
-par jour
+Avec une
+capacité de
+3 tonnes par
+heure
+Avec une
+capacité de
+50 tonnes par
+jour
 Recevant
 10 tonnes par
 jour ou avec une
 capacité totale de
 25 000 tonnes
-Avec une capacité de traitement
-de 10 tonnes par
-jour
-Avec une capacité de 100 000
-équivalentshabitants
 
 0.814.08
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 No
 
@@ -1395,32 +1409,49 @@ Activité
 
 Seuil d’activité
 
+e)
+
+Installations destinées à l’élimination ou au
+recyclage de carcasses et de déchets d’animaux
+
+f)
+
+Installations municipales d’épuration des eaux
+usées
+
 g)
 
 Installations industrielles autonomes d’épuration
 des eaux usées issues de l’une ou de plusieurs des
 activités figurant dans la présente annexe
 
-Avec une capacité de 10 000 m3
-par jour
+Avec une
+capacité de
+traitement de
+10 tonnes par
+jour
+Avec une
+capacité de
+100 000
+équivalentshabitants
+Avec une
+capacité de
+10 000 m3 par
+jour
 
 6.
-a)
 
 Fabrication et transformation du papier et du bois
-Installations industrielles destinées à la fabrication *
-10 employés
+
+a)
+
+Installations industrielles destinées à la fabrication
 de pâte à papier à partir de bois ou d’autres
 matières fibreuses
-Installations industrielles destinées à la fabrication Avec une capade papier et de carton et d’autres produits dérivés
-cité de producdu bois (tels que l’aggloméré, le panneau de fibres tion de 20 tonnes
-par jour
+Installations industrielles destinées à la fabrication
+de papier et de carton et d’autres produits dérivés
+du bois (tels que l’aggloméré, le panneau de fibres
 ou le contreplaqué)
-Avec une capaInstallations industrielles destinées à la
-cité de 50 m3 par
-conservation du bois et des produits dérivés du
-bois au moyen de substances chimiques
-jour
 
 (colonne 1)
 
@@ -1428,15 +1459,16 @@ b)
 
 c)
 
-Seuil fondé
-sur le nombre
-d’employés
-(colonne 2)
+Installations industrielles destinées à la
+conservation du bois et des produits dérivés du
+bois au moyen de substances chimiques
 
 7.
-a)
 
 Elevage intensif et aquaculture
+
+a)
+
 Installations destinées à l’élevage intensif de
 volailles ou de porcs
 
@@ -1444,40 +1476,43 @@ b)
 
 Aquaculture intensive
 
-8.
+*
 
-Produits d’origine animale et végétale issus de l’industrie alimentaire et
-des boissons
-Abattoirs
-Avec une capa10 employés
-cité de production de carcasses
-de 50 tonnes par
+Seuil fondé
+sur le nombre
+d’employés
+(colonne 2)
+
+10 employés
+
+Avec une
+capacité de
+production de
+20 tonnes par
 jour
-Traitement et transformation destinés à la
-fabrication de produits alimentaires et de boissons
-à partir de:
-i) Matières premières animales (autres que le lait) Avec une capacité de production
-de produits finis
-de 75 tonnes par
-jour
+Avec une
+capacité de
+50 m3 par jour
 
-a)
-
-b)
-
-i) Disposant de 10 employés
-40 000 emplacements pour
+i) Disposant de
+40 000
+emplacements pour
 la volaille
 ii) Disposant de
-2000 emplacements pour
-porcs de production (plus
-de 30 kg)
-iii)Disposant de
+2000
+emplacements pour
+porcs de
+production
+(plus de 30
+kg)
+iii) Disposant de
 750 emplacements pour
 truies
 1000 tonnes de
 poissons et de
 crustacés par an
+
+10 employés
 
 23
 
@@ -1493,16 +1528,50 @@ Activité
 
 (colonne 1)
 
+Seuil fondé
+sur le nombre
+d’employés
+(colonne 2)
+
+8.
+
+Produits d’origine animale et végétale issus de l’industrie alimentaire et des boissons
+
+a)
+
+Abattoirs
+
+b)
+
+Traitement et transformation destinés à la fabrication de produits alimentaires et de boissons à partir
+de:
+i) Matières premières animales (autres que le lait) Avec une capacité de production
+de produits finis
+de 75 tonnes par
+jour
 ii) Matières premières végétales
+Avec une capacité de production de produits
+finis de
+300 tonnes par
+jour (valeur
+moyenne sur une
+base trimestrielle)
+Traitement et transformation du lait
+Avec une quantité de lait reçue
+égale à
+200 tonnes par
+jour (valeur
+moyenne sur une
+base annuelle)
 
 c)
 
-Traitement et transformation du lait
-
 9.
-a)
 
 Autres activités
+
+a)
+
 Installations destinées au traitement (opérations de
 lavage, blanchiment, mercerisage) ou à la teinture
 de fibres ou de textiles
@@ -1520,37 +1589,15 @@ pour les opérations d’apprêt, d’impression, de
 revêtement, de dégraissage, d’imperméabilisation,
 de collage, de peinture, de nettoyage ou
 d’imprégnation
-Installations destinées à la fabrication de carbone
-(charbon dur) ou d’électrographite par combustion
-ou graphitisation
-Installations destinées à la construction,
-à la peinture ou au décapage de bateaux
-
-d)
-e)
 
 24
 
-Seuil fondé
-sur le nombre
-d’employés
-(colonne 2)
+Avec une capacité de production de carcasses
+de 50 tonnes par
+jour
 
-Avec une
-capacité de
-production de
-produits finis de
-300 tonnes par
-jour (valeur
-moyenne sur une
-base trimestrielle)
-Avec une
-quantité de lait
-reçue égale à
-200 tonnes par
-jour (valeur
-moyenne sur une
-base annuelle)
+10 employés
+
 10 employés
 Avec une capacité de traitement
 de 10 tonnes par
@@ -1563,14 +1610,39 @@ Avec une capacité de consommation de 150 kg
 par heure ou de
 200 tonnes par
 an
+
+0.814.08
+
+Registre des rejets et transferts de polluants. Prot.
+
+No
+
+Activité
+
+Seuil d’activité
+
+d)
+
+Installations destinées à la fabrication de carbone
+(charbon dur) ou d’électrographite par combustion
+ou graphitisation
+Installations destinées à la construction, à la
+peinture ou au décapage de bateaux
+
 *
+
+(colonne 1)
+
+e)
+
+Seuil fondé
+sur le nombre
+d’employés
+(colonne 2)
+
 Avec une capacité d’accueil de
 bateaux de 100 m
 de long
-
-Registre des rejets et transferts de polluants
-
-0.814.08
 
 Notes explicatives:
 La colonne 1 indique les seuils d’activités visés au par. 1 a) de l’art. 7.
@@ -2457,37 +2529,17 @@ c
 1582-09-8
 1330-20-7
 
-1332-21-4
-
-74-90-8
-
 Tributylétain et composés
 Triphénylétain et composés
 Carbone organique total (en C total, ou DCO/3)
 Trifluraline
 Xylènes
-Chlorures (en Cl total)
-Chlore et composés inorganiques (en HCl)
-Amiante
-Cyanures (en CN total)
-Fluorures (en F total)
-Fluor et composés inorganiques (en HF)
-Acide cyanhydrique (HCN)
-Particules (MP10)
 
 –
 –
 –
 –
 –
-–
-10 000
-1
-–
-–
-5 000
-200
-50 000
 
 Dans l’eau
 
@@ -2523,65 +2575,80 @@ ou d’utilisation
 1
 200
 
+(en BTEX)a
+
 1
 1
 –
 1
 200
 
+(en BTEX)a
+
 5
 5
 –
 5
 2 000
+
+(en BTEX)a
 
 10 000
 10 000
 **
 10 000
 10 000
+
+Chlorures (en Cl total)
+–
+2 Mios.
+2 Mios.
+2 Mios.
 10 000c
+Chlore et composés inorganiques (en HCl)
 10 000
-10 000
-10 000
-10 000c
-10 000
-10 000
-*
-
-(en BTEX)a
-
-(en BTEX)a
-
-(en BTEX)a
-
-2 Mios.
 –
+–
+–
+10 000
+1332-21-4
+Amiante
 1
-50
-2 000
-–
-–
-–
-
-2 Mios.
-–
 1
-50
-2 000
-–
-–
-–
-
-2 Mios.
-–
+1
 10
+10 000
+Cyanures (en CN total)
+–
+50
+50
 500
 10 000
+Fluorures (en F total)
+–
+2 000
+2 000
+10 000
+10 000c
+Fluor et composés inorganiques (en HF)
+5 000
 –
 –
 –
-
+10 000
+74-90-8
+Acide cyanhydrique (HCN)
+200
+–
+–
+–
+10 000
+Particules (MP10)
+50 000
+–
+–
+–
+*
 Chacun des polluants est soumis à notification si le seuil fixé pour les substances BTEX (somme des rejets de benzène, toluène, éthylbenzène et xylène) est
 dépassé.
 Les hydrocarbures aromatiques polycycliques (HAP) à mesurer sont le benzo(a)pyrène (50-32-8), le benzo(b)fluoranthène (205-99-2),
@@ -2701,11 +2768,7 @@ autre moyen de produire de l’énergie.
 
 Récupération ou régénération des solvants.
 
-Registre des rejets et transferts de polluants
-
 –
-
-0.814.08
 
 Recyclage ou récupération de substances organiques qui ne sont pas utilisées
 comme solvants.
@@ -2713,6 +2776,10 @@ comme solvants.
 –
 
 Recyclage ou récupération des métaux ou des composés métalliques.
+
+Registre des rejets et transferts de polluants. Prot.
+
+0.814.08
 
 –
 
@@ -2805,7 +2872,7 @@ b)
 lui permettent, s’il y a lieu, de convoquer des témoins ou des experts et de
 recueillir leurs témoignages.
 
-Registre des rejets et transferts de polluants
+Registre des rejets et transferts de polluants. Prot.
 
 0.814.08
 
@@ -2846,7 +2913,7 @@ tribunal constitué à cet effet de la même façon que le premier.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 6 mars 20123
+Champ d’application le 23 mai 20163
 Etats parties
 
 Ratification
@@ -2857,6 +2924,7 @@ Allemagne
 Autriche
 Belgique*
 Bulgarie
+Chypre
 Croatie
 Danemark* a
 Espagne
@@ -2864,12 +2932,17 @@ Estonie
 Finlande
 France*
 Hongrie
+Irlande
+Israël*
 Lettonie
 Lituanie
 Luxembourg
 Macédoine
+Malte
+Moldova
 Norvège
 Pays-Bas
+Pologne
 Portugal
 République tchèque
 Roumanie
@@ -2879,6 +2952,7 @@ Slovaquie
 Slovénie
 Suède
 Suisse
+Ukraine
 Union européenne*
 
 16 juin
@@ -2886,6 +2960,7 @@ Union européenne*
 23 mars
 12 mars
 15 janvier
+5 novembre
 14 juillet
 13 octobre
 24 septembre
@@ -2893,12 +2968,17 @@ Union européenne*
 21 avril
 10 juillet
 13 juillet
+20 juin
+14 janvier
 24 avril
 5 mars
 7 février
 2 novembre
+20 mai
+23 décembre
 27 juin
 11 février
+25 septembre
 8 octobre
 12 août
 26 août
@@ -2908,11 +2988,8 @@ Union européenne*
 23 avril
 15 octobre
 27 avril
+2 mai
 21 février
-
-*
-
-a
 
 3
 
@@ -2925,6 +3002,7 @@ Entrée en vigueur
 2010
 2009
 2010
+2012
 2008
 2008
 2009
@@ -2932,12 +3010,17 @@ Entrée en vigueur
 2009
 2009
 2009
+2012
+2013 A
 2008
 2009
 2006
 2010
+2016 A
+2013
 2008
 2008
+2012
 2009
 2009
 2009
@@ -2947,6 +3030,7 @@ Entrée en vigueur
 2010
 2008
 2007
+2016
 2006
 
 8 octobre
@@ -2954,6 +3038,7 @@ Entrée en vigueur
 21 juin
 8 octobre
 15 avril
+3 février
 8 octobre
 8 octobre
 23 décembre
@@ -2961,12 +3046,17 @@ Entrée en vigueur
 8 octobre
 8 octobre
 11 octobre
+18 septembre
+14 avril
 8 octobre
 8 octobre
 8 octobre
 31 janvier
+18 août
+23 mars
 8 octobre
 8 octobre
+24 décembre
 6 janvier
 10 novembre
 24 novembre
@@ -2976,6 +3066,7 @@ Entrée en vigueur
 22 juillet
 8 octobre
 8 octobre
+31 juillet
 8 octobre
 
 2009
@@ -2983,6 +3074,7 @@ Entrée en vigueur
 2010
 2009
 2010
+2012
 2009
 2009
 2009
@@ -2990,12 +3082,17 @@ Entrée en vigueur
 2009
 2009
 2009
+2012
+2013
 2009
 2009
 2009
 2011
+2016
+2014
 2009
 2009
+2012
 2010
 2009
 2009
@@ -3005,14 +3102,34 @@ Entrée en vigueur
 2010
 2009
 2009
+2016
 2009
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+RO 2009 5168, 2012 1665, 2016 1659.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-RO 2009 5168 et 2012 1665. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (www.dfae.admin.ch/traites).
+Registre des rejets et transferts de polluants. Prot.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+0.814.08
+
+Entrée en vigueur
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+
+37
+
+0.814.08
+
+38
+
+Protection de l’équilibre écologique

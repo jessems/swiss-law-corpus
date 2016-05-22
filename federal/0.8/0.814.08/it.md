@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocollo del 21 maggio 2003 sui registri delle emissioni e dei trasferimenti di sostanze inquinanti (con all.)"
 lang: "it"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20120306-it-pdf-a.pdf"
+version: "2016-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20160523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20160523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Firmato a Kiev il 21 maggio 2003
 Strumento di ratifica depositato dalla Svizzera il 27 aprile 2007
 Entrato in vigore per la Svizzera l’8 ottobre 2009
 
-(Stato 6 marzo 2012)
+(Stato 23 maggio 2016)
 
 Le Parti del presente Protocollo,
 rammentando l’articolo 5, paragrafo 9 e l’articolo 10, paragrafo 2 della Convenzione
@@ -31,12 +31,12 @@ riconoscendo che i registri delle emissioni e dei trasferimenti di sostanze inqu
 rappresentano un meccanismo importante per accrescere la responsabilità delle
 imprese, ridurre l’inquinamento e promuovere lo sviluppo sostenibile, come affermato nella dichiarazione di Lucca adottata nella prima riunione delle Parti della
 convenzione di Aarhus,
-visto il principio n. 10 della dichiarazione di Rio sull’ambiente e lo sviluppo del
-1992,
+visto il principio n. 10 della dichiarazione di Rio sull’ambiente e lo sviluppo
+del 1992,
 visti inoltre i principi e gli impegni concordati nel 1992 alla conferenza delle
 Nazioni Unite sull’ambiente e lo sviluppo, in particolare le disposizioni del capitolo 19 di Agenda 21,
-prendendo atto del programma per l’ulteriore attuazione di Agenda 21, adottato nel
-1997 dall’Assemblea generale delle Nazioni Unite nella sua diciannovesima sessione straordinaria, che chiede tra l’altro l’aumento delle capacità e delle risorse
+prendendo atto del programma per l’ulteriore attuazione di Agenda 21, adottato
+nel 1997 dall’Assemblea generale delle Nazioni Unite nella sua diciannovesima sessione straordinaria, che chiede tra l’altro l’aumento delle capacità e delle risorse
 nazionali per la raccolta, l’elaborazione e la diffusione delle informazioni onde
 facilitare l’accesso del pubblico alle informazioni sulle tematiche ambientali di
 rilevanza mondiale mediante strumenti adeguati,
@@ -49,16 +49,16 @@ chimiche, in particolare la dichiarazione di Bahia del 2000 sulla sicurezza dell
 sostanze chimiche, le priorità d’intervento dopo il 2000 e il piano d’azione per la
 creazione di registri delle emissioni e dei trasferimenti di sostanze inquinanti e la
 realizzazione di inventari delle emissioni,
+
 RU 2009 5133
 1
-Traduzione dai testi originali francese e inglese. Il testo originale francese é pubblicato
-sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Dai testi originali francese ed inglese.
 
 1
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 tenendo inoltre conto delle attività intraprese nel quadro del Programma interorganizzazioni per la corretta gestione delle sostanze chimiche,
 tenendo conto altresì dell’attività dell’Organizzazione per la cooperazione e lo
@@ -72,8 +72,8 @@ al suo benessere garantendo l’elaborazione di sistemi di informazione ambienta
 accessibili al pubblico,
 desiderose altresì di garantire che l’elaborazione di siffatti sistemi tenga conto di
 principi che concorrono allo sviluppo sostenibile, quali l’approccio precauzionale
-sancito nel principio n. 15 della dichiarazione di Rio sull’ambiente e lo sviluppo del
-1992,
+sancito nel principio n. 15 della dichiarazione di Rio sull’ambiente e lo sviluppo
+del 1992,
 riconoscendo il collegamento tra sistemi adeguati di informazione ambientale e
 l’esercizio dei diritti sanciti dalla convenzione di Aarhus,
 constatando la necessità di cooperare con altre iniziative internazionali in materia di
@@ -105,7 +105,7 @@ trasferimenti di sostanze inquinanti, unitamente alle pertinenti informazioni sa
 RS 0.814.03
 RS 0.814.05
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -131,6 +131,7 @@ trasferimenti di sostanze inquinanti,
 sollecitando inoltre l’istituzione di collegamenti tra i registri nazionali delle emissioni e dei trasferimenti di sostanze inquinanti e i sistemi informativi riguardanti
 altre emissioni di interesse pubblico,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Scopo
@@ -150,12 +151,11 @@ regionale d’integrazione economica di cui all’articolo 24 che abbia convenut
 essere vincolato/a dal presente Protocollo e per il/la quale il Protocollo sia in vigore;
 2. per «Convenzione» si intende la Convenzione sull’accesso alle informazioni, la
 partecipazione del pubblico ai processi decisionali e l’accesso alla giustizia in materia ambientale, conclusa ad Aarhus (Danimarca) il 25 giugno 1998;
-
 3
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3. per «pubblico» si intende una o più persone fisiche o giuridiche e, ai sensi della
 legislazione o prassi nazionale, le associazioni, organizzazioni o gruppi costituiti da
@@ -208,7 +208,7 @@ altra natura e le pertinenti misure di esecuzione al fine di attuare il presente
 
 4
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -222,8 +222,8 @@ nazionale di attuazione del presente Protocollo da parte di un impianto non sian
 danneggiati, perseguitati o molestati dai responsabili dell’impianto o dalle autorità
 pubbliche per avere denunciato la violazione.
 4. Nell’attuare il presente Protocollo ciascuna Parte segue l’approccio precauzionale
-sancito nel principio n. 15 della dichiarazione di Rio sull’ambiente e lo sviluppo del
-1992.
+sancito nel principio n. 15 della dichiarazione di Rio sull’ambiente e lo sviluppo
+del 1992.
 5. Per limitare la duplicazione delle relazioni, i sistemi di registri delle emissioni e
 dei trasferimenti di sostanze inquinanti possono essere integrati, nella misura del
 possibile, con fonti d’informazione esistenti, quali meccanismi di notificazione
@@ -232,8 +232,8 @@ coperti da licenza o autorizzazione di esercizio.
 emissioni e dei trasferimenti di sostanze inquinanti.
 Art. 4
 
-Elementi fondamentali di un sistema di registri delle emissioni
-e dei trasferimenti di sostanze inquinanti
+Elementi fondamentali di un sistema di registri delle emissioni e dei
+trasferimenti di sostanze inquinanti
 
 Ai sensi del presente Protocollo, ciascuna Parte istituisce e mantiene un registro
 nazionale delle emissioni e dei trasferimenti di sostanze inquinanti accessibile al
@@ -288,7 +288,7 @@ j)
 0.814.08
 Art. 5
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Concezione e struttura
 
@@ -360,7 +360,7 @@ la riunione delle Parti riesamina le esigenze relative alla comunicazione dei da
 
 6
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -399,9 +399,9 @@ ii) procede al trasferimento fuori sito di qualsiasi sostanza inquinante di
 cui all’allegato II in quantità superiori alla relativa soglia di cui all’allegato II, colonna 2, laddove la Parte abbia optato per la presentazione dei
 dati in funzione della sostanza inquinante oggetto del trasferimento ai
 sensi del paragrafo 5, lettera d);
-iii) procede al trasferimento fuori sito di rifiuti pericolosi per oltre 2 tonnellate l’anno o di altri rifiuti per oltre 2000 tonnellate l’anno, laddove la
-Parte abbia optato per la presentazione dei dati in funzione dei rifiuti
-oggetto del trasferimento ai sensi del paragrafo 5, lettera d); oppure
+iii) procede al trasferimento fuori sito di rifiuti pericolosi per oltre
+2 tonnellate l’anno o di altri rifiuti per oltre 2000 tonnellate l’anno, laddove la Parte abbia optato per la presentazione dei dati in funzione dei
+rifiuti oggetto del trasferimento ai sensi del paragrafo 5, lettera d); oppure
 iv) procede al trasferimento fuori sito, in acque reflue destinate al trattamento, di qualsiasi sostanza inquinante indicata nell’allegato II in quantità superiori alla relativa soglia di cui all’allegato II, colonna 1b;
 di assolvere l’obbligo imposto a tale proprietario o gestore ai sensi del paragrafo 2; oppure
 
@@ -416,12 +416,11 @@ sensi del paragrafo 2.
 2. Ciascuna Parte impone al proprietario o al gestore di un impianto di cui al paragrafo 1 di presentare le informazioni di cui ai paragrafi 5 e 6 come prescritto nei
 paragrafi medesimi in relazione alle sostanze inquinanti e ai rifiuti per i quali è
 avvenuto il superamento delle soglie.
-
 7
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3. Per conseguire lo scopo del presente Protocollo una Parte può stabilire, in relazione a una particolare sostanza inquinante, di applicare una soglia di emissione
 oppure una soglia di produzione, lavorazione o utilizzo, purché ciò aumenti le pertinenti informazioni disponibili nel proprio registro riguardo alle emissioni o ai trasferimenti.
@@ -480,7 +479,7 @@ tipo di metodologia utilizzata per ricavare le informazioni di cui alle lettere
 da c) ad e) ai sensi dell’articolo 9, paragrafo 2, precisando se le informazioni
 sono frutto di misurazioni, calcoli o stime.
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -502,10 +501,10 @@ riferimento è l’anno civile cui si riferiscono le informazioni. Per ciascuna 
 primo anno di riferimento è l’anno civile successivo all’entrata in vigore del protocollo per la Parte medesima. La comunicazione delle informazioni di cui all’articolo 7 ha frequenza annua. Il secondo anno di riferimento, tuttavia, può essere il
 secondo anno civile successivo al primo anno di riferimento.
 2. Ciascuna Parte che non è un’organizzazione regionale d’integrazione economica
-garantisce che l’inserimento delle informazioni nel proprio registro avvenga entro 15
-mesi dalla fine di ogni anno di riferimento. Le informazioni relative al primo anno di
-riferimento, tuttavia, sono inserite nel registro entro due anni dalla fine dell’anno di
-riferimento.
+garantisce che l’inserimento delle informazioni nel proprio registro avvenga entro
+15 mesi dalla fine di ogni anno di riferimento. Le informazioni relative al primo
+anno di riferimento, tuttavia, sono inserite nel registro entro due anni dalla fine
+dell’anno di riferimento.
 3. Ciascuna Parte che è un’organizzazione regionale d’integrazione economica
 garantisce che l’inserimento nel proprio registro delle informazioni relative a un dato
 anno di riferimento avvenga entro sei mesi dal termine stabilito per le Parti che non
@@ -528,7 +527,7 @@ di bilancio di massa, monitoraggio indiretto ed altri calcoli, valutazioni ingeg
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 che ed altri metodi. Ove opportuno ciò va fatto seguendo metodologie riconosciute a
 livello internazionale.
@@ -582,7 +581,7 @@ lo svolgimento di procedimenti giudiziari, la possibilità per qualsiasi persona
 di avere un processo equo o la possibilità per l’autorità pubblica di svolgere
 indagini di carattere penale o disciplinare;
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -638,7 +637,7 @@ modo conforme alle disposizioni di tale paragrafo, possa ricorrere dinanzi all�
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2. Le disposizioni del paragrafo 1 lasciano impregiudicati i diritti e gli obblighi
 delle Parti previsti dai trattati relativi all’oggetto del presente articolo applicabili tra
@@ -706,7 +705,7 @@ lo decide nel corso di una sessione ordinaria oppure su richiesta scritta di qua
 Parte purché, entro sei mesi dalla data in cui il segretario esecutivo della Commissione economica per l’Europa ne abbia dato comunicazione a tutte le Parti, la richiesta ottenga il sostegno di almeno un terzo delle Parti.
 12
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -774,7 +773,7 @@ riferisce il presente Protocollo ed abbia espresso al segretario esecutivo della
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 missione economica per l’Europa il desiderio di essere rappresentata in una sessione
 della riunione delle Parti, viene ammessa a parteciparvi in qualità di osservatrice
@@ -823,7 +822,7 @@ entrato in vigore e ai firmatari.
 
 14
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -885,7 +884,7 @@ informazioni trasmesse dal pubblico su questioni connesse al presente Protocollo
 0.814.08
 Art. 23
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Risoluzione delle controversie
 
@@ -938,7 +937,7 @@ regionali di integrazione economica di cui all’articolo 24 a decorrere dal 1°
 
 16
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
@@ -989,16 +988,15 @@ Unite.
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Kiev il ventuno maggio duemilatré.
-
 (Seguono le firme)
 
 18
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 Allegato I
@@ -1031,10 +1029,6 @@ f)
 
 Impianti per la produzione di prodotti a base di
 carbone e di combustibili solidi non fumogeni
-
-2.
-a)
-
 Produzione e trasformazione dei metalli
 Impianti di arrostimento o sinterizzazione di
 minerali metallici compresi i minerali solforati
@@ -1045,15 +1039,29 @@ Impianti per la trasformazione dei metalli ferrosi
 mediante:
 i) laminazione a caldo
 
+2.
+a)
 b)
 c)
 
+ii) forgiatura con magli
+
+iii) applicazione di strati protettivi di metallo fuso
+
 d)
+
+Fonderie di metalli ferrosi
 
 e)
 
-Soglia
-di dipendenti
+Impianti:
+i) per la produzione di metalli grezzi non ferrosi
+da minerali, concentrati o materie prime
+secondarie mediante processi metallurgici,
+chimici o elettrolitici
+
+Soglia di
+dipendenti
 (colonna 2)
 
 *
@@ -1079,59 +1087,44 @@ Capacità di
 20 tonnellate di
 acciaio grezzo
 l’ora
-ii) forgiatura con magli
 Energia di
 50 chilojoule per
 maglio e potenza
 calorifica superiore a 20 MW
-iii) applicazione di strati protettivi di metallo fuso Capacità di
+Capacità di
 trattamento di
 2 tonnellate di
 acciaio grezzo
 l’ora
-Fonderie di metalli ferrosi
 Capacità di
 produzione di
 20 tonnellate al
 giorno
-Impianti:
-i) per la produzione di metalli grezzi non ferrosi
 *
-da minerali, concentrati o materie prime
-secondarie mediante processi metallurgici,
-chimici o elettrolitici
 
 19
 
 0.814.08
 
+Protezione dell’equilibrio ecologico
+
 N°
 
-Protezione dell'equilibrio ecologico
+Soglia di capacità
 
 Attività
 
-Soglia di capacità
 (colonna 1)
+
+ii) per la fusione, comprese le leghe, di metalli
+non ferrosi, inclusi i prodotti di recupero
+(affinazione, formatura in fonderia ecc.)
 
 f)
 
-ii) per la fusione, comprese le leghe, di metalli non Capacità di
-ferrosi, inclusi i prodotti di recupero
-fusione di
-(affinazione, formatura in fonderia ecc.)
-4 tonnellate al
-giorno per il
-piombo e il
-cadmio o di
-20 tonnellate al
-giorno per tutti
-gli altri metalli
-Impianti per il trattamento superficiale di metalli e Volume delle
+Impianti per il trattamento superficiale di metalli e
 materie plastiche mediante processi elettrolitici o
-vasche di trattachimici
-mento pari a
-30 m3
+chimici
 
 3.
 a)
@@ -1146,9 +1139,7 @@ c)
 Impianti per la produzione di:
 i) clinker (cemento) in forni rotativi
 
-ii)
-
-calce viva in forni rotativi
+ii) calce viva in forni rotativi
 
 iii) clinker (cemento) o calce viva in altri forni
 
@@ -1173,10 +1164,22 @@ mattoni refrattari, piastrelle, gres, porcellane
 
 20
 
-Soglia
-di dipendenti
+Soglia di
+dipendenti
 (colonna 2)
 
+Capacità di
+fusione di
+4 tonnellate al
+giorno per il
+piombo e il
+cadmio o di
+20 tonnellate al
+giorno per tutti
+gli altri metalli
+Volume delle
+vasche di trattamento pari a
+30 m3
 *
 Sito di 25 ettari
 superficie
@@ -1213,7 +1216,7 @@ di 300 kg/m3
 
 10 dipendenti
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 N°
 
@@ -1228,7 +1231,7 @@ e)
 
 Attività
 
-Chemische Industrie
+Industria chimica
 Impianti chimici per la produzione su scala industriale di prodotti chimici organici di base quali:
 i) idrocarburi semplici (lineari o ciclici, saturi o
 insaturi, alifatici o aromatici)
@@ -1266,8 +1269,8 @@ v) metalloidi, ossidi metallici o altri composti
 inorganici, quali carburo di calcio, silicio,
 carburo di silicio
 Impianti chimici per la produzione su scala
-industriale di fertilizzanti a base di fosforo, azoto o
-potassio (fertilizzanti semplici o composti)
+industriale di fertilizzanti a base di fosforo, azoto
+o potassio (fertilizzanti semplici o composti)
 Impianti chimici per la produzione su scala industriale di prodotti fitosanitari di base e di biocidi
 Impianti che utilizzano un processo chimico o
 biologico per la fabbricazione su scala industriale
@@ -1279,8 +1282,8 @@ Soglia di capacità
 
 (colonna 1)
 
-Soglia
-di dipendenti
+Soglia di
+dipendenti
 (colonna 2)
 
 *
@@ -1297,133 +1300,109 @@ di dipendenti
 
 0.814.08
 
+Protezione dell’equilibrio ecologico
+
 N°
+
+Soglia di capacità
 
 Attività
 
-Protezione dell'equilibrio ecologico
-
-Soglia di capacità
 (colonna 1)
 
 f)
-
-Impianti per la fabbricazione su scala industriale
-di esplosivi e prodotti pirotecnici
-
 5.
 a)
-
-Gestione dei rifiuti e delle acque reflue
-Impianti di incenerimento, pirolisi, recupero,
-trattamento chimico o discarica di rifiuti
-pericolosi
-Impianti di incenerimento dei rifiuti urbani
-
 b)
 c)
-
-Impianti per lo smaltimento di rifiuti non
-pericolosi
-
 d)
-
-Discariche (escluse le discariche di rifiuti inerti)
 
 e)
 
-Impianti per lo smaltimento o il recupero di
-carcasse e di residui di animali
-
 f)
-
-Impianti di trattamento delle acque reflue urbane
-
 g)
-
-Impianti a gestione indipendente per il
-trattamento delle acque reflue industriali risultanti
-da una o più delle attività del presente allegato
-
 6.
 a)
-
-Produzione e lavorazione della carta e del legno
-Impianti industriali per la fabbricazione di pasta
-per carta a partire da legno o altre materie fibrose
-Impianti industriali per la fabbricazione di carta
-e cartone e altri prodotti primari del legno (come
-truciolati, pannelli di fibre e compensati)
-
 b)
 
 c)
-
-Impianti industriali per la conservazione del legno
-e dei prodotti del legno mediante sostanze
-chimiche
-
 7.
 a)
 
-Allevamento intensivo e acquacoltura
-Impianti per l’allevamento intensivo di pollame o
-suini
-
 22
 
-Soglia
-di dipendenti
+Soglia di
+dipendenti
 (colonna 2)
 
 *
-
-Ricezione di
+Impianti per la fabbricazione su scala industriale
+di esplosivi e prodotti pirotecnici
+Gestione dei rifiuti e delle acque reflue
 10 dipendenti
-10 tonnellate
+Impianti di incenerimento, pirolisi, recupero,
+Ricezione di
+trattamento chimico o discarica di rifiuti pericolosi 10 tonnellate
 al giorno
+Impianti di incenerimento dei rifiuti urbani
 Capacità di
 3 tonnellate l’ora
+Impianti per lo smaltimento di rifiuti non
 Capacità di
+pericolosi
 50 tonnellate
 al giorno
+Discariche (escluse le discariche di rifiuti inerti)
 Ricezione di
 10 tonnellate al
 giorno o capacità
 totale di 25 000
 tonnellate
+Impianti per lo smaltimento o il recupero di
 Capacità di
+carcasse e di residui di animali
 trattamento di
 10 tonnellate
 al giorno
+Impianti di trattamento delle acque reflue urbane
 Capacità di
 100 000 abitanti
 equivalenti
-Capacità di
-10 000 m3 al
-giorno
+Impianti a gestione indipendente per il trattamento Capacità di
+delle acque reflue industriali risultanti da una o più 10 000 m3
+delle attività del presente allegato
+al giorno
+Produzione e lavorazione della carta e del legno
 *
-
 10 dipendenti
-
+Impianti industriali per la fabbricazione di pasta
+per carta a partire da legno o altre materie fibrose
+Impianti industriali per la fabbricazione di carta
 Capacità di
+e cartone e altri prodotti primari del legno (come
 produzione di
+truciolati, pannelli di fibre e compensati)
 20 tonnellate
 al giorno
-Capacità di
+Impianti industriali per la conservazione del legno Capacità di
+e dei prodotti del legno mediante sostanze
 produzione di
+chimiche
 50 m3 al giorno
-i)
-
-40 000 posti 10 dipendenti
-per il pollame
+Allevamento intensivo e acquacoltura
+Impianti per l’allevamento intensivo di pollame
+i) 40 000 posti 10 dipendenti
+o suini
+per il
+pollame
 ii) 2000 posti
 per i suini
-da produzione (di oltre 30 kg)
-iii) 750 posti
-per le scrofe
+da produzione (di
+oltre 30 kg)
+iii) 750 posti per
+le scrofe
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 N°
 
@@ -1433,12 +1412,24 @@ Soglia di capacità
 (colonna 1)
 
 b)
-
-Acquacoltura intensiva
-
 8.
 a)
 
+b)
+
+c)
+
+9.
+a)
+
+b)
+
+c)
+
+d)
+
+1000 tonnellate
+di pesci e molluschi l’anno
 Prodotti animali e vegetali del settore alimentare e delle bevande
 Mattatoi
 Capacità di
@@ -1470,29 +1461,6 @@ ricezione di
 latte al giorno
 (valore medio su
 base annuale)
-
-b)
-
-c)
-
-9.
-a)
-
-b)
-
-c)
-
-d)
-
-0.814.08
-
-Soglia
-di dipendenti
-(colonna 2)
-
-1000 tonnellate
-di pesci e molluschi l’anno
-
 Altre attività
 Impianti di pretrattamento (operazioni di lavaggio, Capacità di
 imbianchimento, mercerizzazione) o tintura di
@@ -1516,8 +1484,16 @@ pulire o impregnare
 200 tonnellate
 l’anno
 Impianti per la fabbricazione di carbonio (carbone *
-duro) o grafite artificiale mediante incenerimento o
-grafitizzazione
+duro) o grafite artificiale mediante incenerimento
+o grafitizzazione
+
+0.814.08
+
+Soglia di
+dipendenti
+(colonna 2)
+
+Acquacoltura intensiva
 
 10 dipendenti
 
@@ -1527,13 +1503,14 @@ grafitizzazione
 
 0.814.08
 
+Protezione dell’equilibrio ecologico
+
 N°
+
+Soglia di capacità
 
 Attività
 
-Protezione dell'equilibrio ecologico
-
-Soglia di capacità
 (colonna 1)
 
 e)
@@ -1541,14 +1518,14 @@ e)
 Impianti per la costruzione e la verniciatura o la
 sverniciatura delle navi
 
-Soglia
-di dipendenti
+Soglia di
+dipendenti
 (colonna 2)
 
 Capacità di
 lavorare su
-navi di 100 m di
-lunghezza
+navi di 100 m
+di lunghezza
 
 Note esplicative:
 La colonna 1 contiene le soglie di capacità di cui all’articolo 7, paragrafo 1, lettera a).
@@ -1619,11 +1596,16 @@ Nell’aria
 
 Nell’acqua
 
+Nel suolo
+
 (colonna 1a)
+(kg/anno)
 
 (colonna 1b)
+(kg/anno)
 
 (colonna 1c)
+(kg/anno)
 
 Soglia di
 trasferimento
@@ -1631,25 +1613,14 @@ fuori sito delle
 sostanze
 inquinanti
 (colonna 2)
-
 (kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-Nel suolo
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
-
-(kg/anno)
-
 (colonna 3)
+(kg/anno)
 
 100 000
 500 000
@@ -1733,7 +1704,7 @@ utilizzo
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 N°
 
@@ -1755,7 +1726,6 @@ N°
 30
 31
 32
-33
 
 26
 
@@ -1777,7 +1747,6 @@ Numero CAS
 470-90-6
 85535-84-8
 2921-88-2
-50-29-3
 
 Sostanza inquinante
 
@@ -1799,7 +1768,6 @@ Clordecone
 Clorfenvinfos
 Cloroalcani, C10-C13
 Clorpirifos
-DDT
 
 Soglia di emissione
 (colonna 1)
@@ -1807,11 +1775,54 @@ Nell’aria
 
 Nell’acqua
 
+Nel suolo
+
 (colonna 1a)
+(kg/anno)
 
 (colonna 1b)
+(kg/anno)
 
 (colonna 1c)
+(kg/anno)
+
+1
+1
+20
+10
+100
+100
+10
+50
+200
+200
+–
+1
+–
+1
+1
+–
+–
+–
+
+–
+–
+5
+5
+50
+50
+1
+20
+20
+100
+1
+1
+1
+1
+1
+1
+1
+1
 
 Soglia di
 trasferimento
@@ -1819,36 +1830,7 @@ fuori sito delle
 sostanze
 inquinanti
 (colonna 2)
-
 (kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-1
-1
-20
-10
-100
-100
-10
-50
-200
-200
-–
-1
-–
-1
-1
-–
-–
-–
-1
-
-Nel suolo
 
 –
 –
@@ -1860,27 +1842,6 @@ Nel suolo
 20
 20
 100
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-–
-–
-5
-5
-50
-50
-1
-20
-20
-100
-1
 1
 1
 1
@@ -1908,17 +1869,14 @@ Nel suolo
 5
 10
 5
-1
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
-
+(colonna 3)
 (kg/anno)
 
-(colonna 3)
-
 10 000
 10 000
 50
@@ -1937,7 +1895,6 @@ utilizzo
 10 000
 10 000
 10 000
-1
 
 0.814.08
 
@@ -1945,6 +1902,7 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 N°
 
+33
 34
 35
 36
@@ -1962,13 +1920,12 @@ N°
 48
 49
 50
-51
-52
 
 27
 
 Numero CAS
 
+50-29-3
 107-06-2
 75-09-2
 60-57-1
@@ -1984,11 +1941,10 @@ Numero CAS
 608-93-5
 87-86-5
 1336-36-3
-122-34-9
-127-18-4
 
 Sostanza inquinante
 
+DDT
 1,2-dicloroetano (EDC)
 Diclorometano (DCM)
 Dieldrin
@@ -2006,8 +1962,6 @@ PCDD +PCDF (diossine + furani) (espressi come TEQ)
 Pentaclorobenzene
 Pentaclorofenolo (PCP)
 Bifenili policlorurati (PCB)
-Simazina
-Tetracloroetilene (PER)
 
 Soglia di emissione
 (colonna 1)
@@ -2015,11 +1969,73 @@ Nell’aria
 
 Nell’acqua
 
+Nel suolo
+
 (colonna 1a)
+(kg/anno)
 
 (colonna 1b)
+(kg/anno)
 
 (colonna 1c)
+(kg/anno)
+
+1
+5 000
+5 000
+1
+–
+–
+1
+–
+1
+10
+–
+10
+1
+1
+0,001
+1
+10
+0,1
+
+1
+10
+10
+1
+1
+1
+1
+5 000
+1
+1
+1
+1
+1
+1
+0,001
+1
+1
+0,1
+
+1
+10
+10
+1
+1
+1
+1
+5 000
+1
+1
+1
+1
+1
+1
+0,001
+1
+1
+0,1
 
 Soglia di
 trasferimento
@@ -2027,77 +2043,9 @@ fuori sito delle
 sostanze
 inquinanti
 (colonna 2)
-
 (kg/anno)
 
-(kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-5 000
-5 000
 1
-–
-–
-1
-–
-1
-10
-–
-10
-1
-1
-0,001
-1
-10
-0,1
-–
-2 000
-
-10
-10
-1
-1
-1
-1
-5 000
-1
-1
-1
-1
-1
-1
-0,001
-1
-1
-0,1
-1
-–
-
-Nel suolo
-
-10
-10
-1
-1
-1
-1
-5 000
-1
-1
-1
-1
-1
-1
-0,001
-1
-1
-0,1
-1
-–
-
 100
 100
 1
@@ -2115,18 +2063,15 @@ Nel suolo
 5
 5
 1
-5
-5 000
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
-
+(colonna 3)
 (kg/anno)
 
-(colonna 3)
-
+1
 10 000
 10 000
 1
@@ -2144,15 +2089,15 @@ utilizzo
 50
 10 000
 50
-10 000
-10 000
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 N°
 
+51
+52
 53
 54
 55
@@ -2164,10 +2109,18 @@ N°
 61
 62
 
+63
+64
+65
+
+28
+
 Numero CAS
 
 Sostanza inquinante
 
+122-34-9
+127-18-4
 56-23-5
 12002-48-1
 71-55-6
@@ -2179,6 +2132,8 @@ Sostanza inquinante
 120-12-7
 71-43-2
 
+Simazina
+Tetracloroetilene (PER)
 Tetraclorometano (TCM)
 Triclorobenzeni (TCB)
 1,1,1-tricloroetano
@@ -2190,26 +2145,11 @@ Cloruro di vinile
 Antracene
 Benzene
 
-63
-64
-65
-
 100-41-4
 
 Eteri di difenile polibromurati (PBDE)
 Etossilati di nonilfenolo (NP/NPE) e sostanze connesse
 Etilbenzene
-
-66
-67
-
-75-21-8
-34123-59-6
-
-Ossido di etilene
-Isoproturon
-
-28
 
 Soglia di emissione
 (colonna 1)
@@ -2217,27 +2157,19 @@ Nell’aria
 
 Nell’acqua
 
+Nel suolo
+
 (colonna 1a)
+(kg/anno)
 
 (colonna 1b)
+(kg/anno)
 
 (colonna 1c)
-
-Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
-
 (kg/anno)
 
-(kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
+–
+2 000
 100
 10
 100
@@ -2253,9 +2185,8 @@ inquinanti
 –
 –
 
-1 000
+1
 –
-
 –
 –
 –
@@ -2275,11 +2206,9 @@ BTEX)a
 (espresso
 come
 BTEX)a
-10
+
 1
-
-Nel suolo
-
+–
 –
 –
 –
@@ -2299,9 +2228,17 @@ BTEX)a
 (espresso
 come
 BTEX)a
-10
-1
 
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
+(kg/anno)
+
+5
+5 000
 5 000
 5 000
 5 000
@@ -2321,18 +2258,16 @@ BTEX)a
 (espresso
 come
 BTEX)a
-100
-5
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
-
+(colonna 3)
 (kg/anno)
 
-(colonna 3)
-
+10 000
+10 000
 10 000
 10 000
 10 000
@@ -2345,9 +2280,6 @@ utilizzo
 10 000
 
 10 000
-10 000
-10 000
-
 10 000
 10 000
 
@@ -2357,6 +2289,8 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 N°
 
+66
+67
 68
 69
 70
@@ -2366,10 +2300,14 @@ N°
 
 Numero CAS
 
+75-21-8
+34123-59-6
 91-20-3
 
 108-88-3
 
+Ossido di etilene
+Isoproturon
 Naftalene
 Composti organostannici (espressi come Sn totale)
 Ftalato di bis(2-etilesile) (DEHP)
@@ -2387,12 +2325,6 @@ o COD/3)
 Trifluralina
 Xileni
 
-1332-21-4
-
-Cloruri (espressi come Cl totale)
-Cloro e composti inorganici (espressi come HCl)
-Amianto
-
 117-81-7
 108-95-2
 
@@ -2401,10 +2333,6 @@ Amianto
 76
 77
 78
-
-79
-80
-81
 
 29
 
@@ -2416,27 +2344,19 @@ Nell’aria
 
 Nell’acqua
 
+Nel suolo
+
 (colonna 1a)
+(kg/anno)
 
 (colonna 1b)
+(kg/anno)
 
 (colonna 1c)
-
-Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
-
 (kg/anno)
 
-(kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
+1 000
+–
 100
 –
 10
@@ -2450,21 +2370,23 @@ inquinanti
 –
 –
 
-–
-10 000
-1
-
-Nel suolo
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
+(kg/anno)
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
-
+(colonna 3)
 (kg/anno)
 
-(colonna 3)
-
+10
+1
 10
 50
 1
@@ -2479,6 +2401,8 @@ BTEX)a
 50 000
 
 10
+1
+10
 50
 1
 20
@@ -2492,6 +2416,8 @@ BTEX)a
 –
 
 100
+5
+100
 50
 100
 200
@@ -2508,6 +2434,8 @@ BTEX)a
 10 000
 10 000
 10 000
+10 000
+10 000
 50
 10 000
 
@@ -2516,27 +2444,18 @@ BTEX)a
 (espresso
 come
 BTEX)a
-2 milioni
-–
-1
 
 1
 200
 (espresso
 come
 BTEX)a
-2 milioni
-–
-1
 
 5
 2 000
 (espresso
 come
 BTEX)a
-2 milioni
-–
-10
 
 10 000
 10 000
@@ -2545,16 +2464,15 @@ BTEX)a
 10 000
 **
 
-10 000c
-10 000
-10 000
-
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 N°
 
+79
+80
+81
 82
 83
 84
@@ -2567,15 +2485,7 @@ c
 
 Numero CAS
 
-74-90-8
-
 Sostanza inquinante
-
-Cianuri (espressi come CN totale)
-Fluoruri (espressi come F totale)
-Fluoro e composti inorganici (espressi come HF)
-Acido cianidrico (HCN)
-Particolato (PM10)
 
 Soglia di emissione
 (colonna 1)
@@ -2583,11 +2493,16 @@ Nell’aria
 
 Nell’acqua
 
+Nel suolo
+
 (colonna 1a)
+(kg/anno)
 
 (colonna 1b)
+(kg/anno)
 
 (colonna 1c)
+(kg/anno)
 
 Soglia di
 trasferimento
@@ -2595,61 +2510,70 @@ fuori sito delle
 sostanze
 inquinanti
 (colonna 2)
-
 (kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-(kg/anno)
-
-–
-–
-5 000
-200
-50 000
-
-50
-2 000
-–
-–
-–
-
-Nel suolo
-
-50
-2 000
-–
-–
-–
-
-500
-10 000
-–
-–
-–
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
-
+(colonna 3)
 (kg/anno)
 
-(colonna 3)
-
+Cloruri (espressi come Cl totale)
+–
+2 milioni
+2 milioni
+2 milioni
+10 000c
+Cloro e composti inorganici (espressi come HCl)
+10 000
+–
+–
+–
+10 000
+1332-21-4
+Amianto
+1
+1
+1
+10
+10 000
+Cianuri (espressi come CN totale)
+–
+50
+50
+500
+10 000
+Fluoruri (espressi come F totale)
+–
+2 000
+2 000
 10 000
 10 000c
+Fluoro e composti inorganici (espressi come HF)
+5 000
+–
+–
+–
 10 000
+74-90-8
+Acido cianidrico (HCN)
+200
+–
+–
+–
 10 000
+Particolato (PM10)
+50 000
+–
+–
+–
 *
-
 Occorre comunicare i dati relativi alle singole sostanze inquinanti se viene superata la soglia per i BTEX (parametro globale che fa riferimento a benzene,
 toluene, etilbenzene e xilene).
 Per quanto riguarda gli idrocarburi policiclici aromatici (IPA), vanno misurati il benzo(a)pirene (50-32-8), il benzo(b)fluorantene (205-99-2),
-il benzo(k)fluorantene (207-08-9) e l’indeno(1,2,3-cd)pirene (193-39-5) (ai sensi del Protocollo sugli inquinanti organici persistenti alla Convenzione
-sull’inquinamento atmosferico transfrontaliero a grande distanza).
+il benzo(k)fluorantene (207-08-9) e l’indeno(1,2,3-cd)pirene (193-39-5) (ai sensi del Protocollo sugli inquinanti organici persistenti alla
+Convenzione sull’inquinamento atmosferico transfrontaliero a grande distanza).
 Espressi come composti inorganici.
 
 Note esplicative:
@@ -2657,15 +2581,16 @@ Per «numero CAS» della sostanza inquinante si intende l’identificatore del C
 La colonna 1 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera a), punti i) e iv). Se viene superata la soglia stabilita per uno dei tre comparti (aria, acqua o suolo), le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera a) hanno
 l’obbligo di comunicare le informazioni relative alle emissioni o, per le sostanze inquinanti immesse nelle acque reflue destinate al trattamento, i
 trasferimenti nell’ambiente relativi a quel comparto effettuati dall’impianto in questione.
-La colonna 2 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera a), punto ii). Se viene superata la soglia indicata in tale colonna per una
-determinata sostanza inquinante, le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera a),
-punto ii) hanno l’obbligo di comunicare le informazioni relative ai trasferimenti fuori sito di tale sostanza effettuati dall’impianto in questione.
+
 30
 
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
 
+La colonna 2 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera a), punto ii). Se viene superata la soglia indicata in tale colonna per una
+determinata sostanza inquinante, le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera a),
+punto ii) hanno l’obbligo di comunicare le informazioni relative ai trasferimenti fuori sito di tale sostanza effettuati dall’impianto in questione.
 La colonna 3 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera b). Se viene superata la soglia indicata in tale colonna per una determinata
 sostanza inquinante, le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera b) hanno
 l’obbligo di comunicare le informazioni relative alle emissioni e ai trasferimenti fuori sito di tale sostanza effettuati dall’impianto in questione.
@@ -2679,7 +2604,7 @@ che a una soglia di produzione, lavorazione o utilizzo.
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato III
 
@@ -2769,13 +2694,11 @@ mezzo per produrre energia
 
 Rigenerazione/recupero dei solventi
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
-
-0.814.08
-
 –
 
 Riciclaggio/recupero delle sostanze organiche non utilizzate come solventi
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 –
 
@@ -2801,6 +2724,8 @@ Recupero dei prodotti provenienti dai catalizzatori
 
 Rigenerazione o altri reimpieghi degli oli
 
+0.814.08
+
 –
 
 Spandimento sul suolo a beneficio dell’agricoltura o dell’ecologia
@@ -2823,7 +2748,7 @@ presente parte
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato IV
 
@@ -2904,9 +2829,9 @@ l’ha emessa, o se questo non può essere investito della questione, ad un altr
 
 0.814.08
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 6 marzo 20124
+Campo d’applicazione il 23 maggio 20164
 Stati partecipanti
 
 Ratifica
@@ -2917,18 +2842,24 @@ Austria
 Belgio*
 Bulgaria
 Ceca, Repubblica
+Cipro
 Croazia
 Danimarca* a
 Estonia
 Finlandia
 Francia*
 Germania
+Irlanda
+Israele*
 Lettonia
 Lituania
 Lussemburgo
 Macedonia
+Malta
+Moldova
 Norvegia
 Paesi Bassi
+Polonia
 Portogallo
 Regno Unito
 Romania
@@ -2938,26 +2869,31 @@ Slovenia
 Spagna
 Svezia
 Svizzera
-Ungheria
-Unione europea*
+Ucraina
 
 16 giugno
 23 marzo
 12 marzo
 15 gennaio
 12 agosto
+5 novembre
 14 luglio
 13 ottobre
 15 agosto
 21 aprile
 10 luglio
 28 agosto
+20 giugno
+14 gennaio
 24 aprile
 5 marzo
 7 febbraio
 2 novembre
+20 maggio
+23 dicembre
 27 giugno
 11 febbraio
+25 settembre
 8 ottobre
 31 luglio
 26 agosto
@@ -2967,12 +2903,7 @@ Unione europea*
 24 settembre
 15 ottobre
 27 aprile
-13 luglio
-21 febbraio
-
-*
-
-a
+2 maggio
 
 4
 
@@ -2985,18 +2916,24 @@ Entrata in vigore
 2009
 2010
 2009
+2012
 2008
 2008
 2007
 2009
 2009
 2007
+2012
+2013 A
 2008
 2009
 2006
 2010
+2016 A
+2013
 2008
 2008
+2012
 2009
 2009
 2009
@@ -3006,26 +2943,31 @@ Entrata in vigore
 2009
 2008
 2007
-2009
-2006
+2016
 
 8 ottobre
 21 giugno
 8 ottobre
 15 aprile
 10 novembre
+3 febbraio
 8 ottobre
 8 ottobre
 8 ottobre
 8 ottobre
 8 ottobre
 8 ottobre
+18 settembre
+14 aprile
 8 ottobre
 8 ottobre
 8 ottobre
 31 gennaio
+18 agosto
+23 marzo
 8 ottobre
 8 ottobre
+24 dicembre
 6 gennaio
 29 ottobre
 24 novembre
@@ -3035,26 +2977,35 @@ Entrata in vigore
 23 dicembre
 8 ottobre
 8 ottobre
-11 ottobre
-8 ottobre
+31 luglio
+
+RU 2009 5133, 2012 1665 e 2016 1659.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2009
 2010
 2009
 2010
 2009
+2012
 2009
 2009
 2009
 2009
 2009
 2009
+2012
+2013
 2009
 2009
 2009
 2011
+2016
+2014
 2009
 2009
+2012
 2010
 2009
 2009
@@ -3064,16 +3015,45 @@ Entrata in vigore
 2009
 2009
 2009
+2016
+
+0.814.08
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Unione europea*
+
+13 luglio
+21 febbraio
+
+Entrata in vigore
+
+2009
+2006
+
+11 ottobre
+8 ottobre
+
 2009
 2009
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 
-RU 2009 5167 e 2012 1665.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+37
+
+0.814.08
+
+38
+
+Protezione dell’equilibrio ecologico

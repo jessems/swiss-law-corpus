@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protokoll vom 21. Mai 2003 über Schadstofffreisetzungs- und -transferregister (mit Anhängen)"
 lang: "de"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20120306-de-pdf-a.pdf"
+version: "2016-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20160523/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20160523-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Protokoll
 Abgeschlossen in Kiew am 21. Mai 2003
 Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 In Kraft getreten für die Schweiz am 8. Oktober 2009
-(Stand am 6. März 2012)
+(Stand am 23. Mai 2016)
 
 Die Vertragsparteien dieses Protokolls,
 unter Hinweis auf Artikel 5 Absatz 9 und Artikel 10 Absatz 2 des Übereinkommens
@@ -56,7 +56,7 @@ in Abweichung von der abgestimmten Übersetzung durchgehend «Transfer» bzw.
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 aus dem Jahr 2000, der Massnahmenprioritäten für den Zeitraum nach dem Jahr
 2000 und des Aktionsplans zu Schadstofffreisetzungs- und -transferregistern/Emissionsinventaren,
@@ -124,6 +124,7 @@ mit der nachdrücklichen Aufforderung, schrittweise nationale Schadstofffreisetz
 des Weiteren mit der nachdrücklichen Aufforderung, Verknüpfungen zwischen den
 nationalen Schadstofffreisetzungs- und -transferregistern und den Informationssystemen zu sonstigen Freisetzungen von öffentlichem Interesse einzurichten,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Ziel
@@ -134,13 +135,12 @@ Transfer Registers) nach Massgabe dieses Protokolls, wodurch die Beteiligung der
 Öffentlichkeit an umweltbezogenen Entscheidungsverfahren erleichtert und ein
 Beitrag zur Vermeidung und Verminderung der Umweltbelastung geleistet werden
 könnte.
-
 3
 
 0.814.08
 Art. 2
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Begriffsbestimmungen
 
@@ -240,7 +240,7 @@ ist hinsichtlich der Meldungen zu Punktquellen betriebsspezifisch;
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 b)
 
@@ -389,7 +389,7 @@ Transfermeldungen nach Absatz 5 Buchstabe d entschieden hat,
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 iii) jährlich gefährliche Abfälle in einer Menge von über 2 Tonnen oder
 sonstige Abfälle in einer Menge von über 2000 Tonnen aus dem Betrieb hinaus transferiert, sofern sich die Vertragspartei für abfallspezifische Transfermeldungen nach Absatz 5 Buchstabe d entschieden
@@ -491,7 +491,7 @@ ist, stellt sicher, dass die Daten binnen 15 Monaten nach Ende eines jeden Erheb
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 3. Jede Vertragspartei, die eine Organisation der regionalen Wirtschaftsintegration
 ist, stellt sicher, dass die Daten eines bestimmten Erhebungsjahrs sechs Monate nach
@@ -588,7 +588,7 @@ welchem Grund sie vorenthalten wird.
 0.814.08
 Art. 13
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Beteiligung der Öffentlichkeit an der Entwicklung nationaler
 Schadstofffreisetzungs- und -transferregister
@@ -708,7 +708,7 @@ prüft sie und trifft gegebenenfalls Massnahmen zur Stärkung der internationale
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 e)
 
@@ -745,8 +745,7 @@ von seiner Durchführung förderlichen Richtlinien und Empfehlungen.
 schadstoffspezifischen und des abfallspezifischen Ansatzes gewonnen werden, und
 überprüft diese Erfahrungen, um die Möglichkeit einer Konvergenz zwischen den
 beiden Ansätzen zu untersuchen; dabei berücksichtigt sie das öffentliche Interesse
-an Informationen nach Artikel 1 und die generelle Effizienz der nationalen
-Schadstofffreisetzungs- und -transferregister.
+an Informationen nach Artikel 1 und die generelle Effizienz der nationalen Schadstofffreisetzungs- und -transferregister.
 4. Die Vereinten Nationen, deren Sonderorganisationen und die Internationale
 Atomenergie-Organisation sowie alle nach Artikel 24 zur Unterzeichnung dieses
 Protokolls berechtigten Staaten oder Organisationen der regionalen Wirtschaftsintegration, die nicht Vertragsparteien des Protokolls sind, und alle zwischenstaatlichen Organisationen, die in den Bereichen, auf die sich das Protokoll bezieht, sachkundig sind, haben die Berechtigung, als Beobachter an den Treffen der Tagung der
@@ -818,7 +817,7 @@ der Beschlussfassung Vertragsparteien waren, beim Verwahrer in Kraft. Danach
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 treten sie für jede andere Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in
 Kraft, zu dem diese Vertragspartei ihre Urkunde über die Ratifikation, Annahme
@@ -924,7 +923,7 @@ in Artikel 24 genannten Staaten und Organisationen der regionalen Wirtschaftsint
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 2. Dieses Protokoll steht vom 1. Januar 2004 an für die in Artikel 24 genannten
 Staaten und Organisationen der regionalen Wirtschaftsintegration zum Beitritt offen.
@@ -986,7 +985,7 @@ Geschehen zu Kiew am 21. Mai 2003.
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Anhang I
 
@@ -1032,7 +1031,7 @@ c)
 
 ii) Schmieden mit Hämmern
 
-iii)Aufbringen von schmelzflüssigen metallischen
+iii) Aufbringen von schmelzflüssigen metallischen
 Schutzschichten
 d)
 
@@ -1091,9 +1090,11 @@ e)
 
 Anlagen
 i) zur Gewinnung von Nichteisenrohmetallen aus
-Erzen, Konzentraten oder sekundären Rohstoffen durch metallurgische, chemische oder elektrolytische Verfahren
+Erzen, Konzentraten oder sekundären Rohstoffen durch metallurgische, chemische oder
+elektrolytische Verfahren
 ii) zum Schmelzen, einschliesslich Legieren, von
-Nichteisenmetallen, darunter auch Wiedergewinnungsprodukten (Raffination, Giessen usw.)
+Nichteisenmetallen, darunter auch Wiedergewinnungsprodukten (Raffination, Giessen
+usw.)
 
 f)
 
@@ -1111,7 +1112,7 @@ Tagebau
 Anlagen zur Herstellung von
 i) Zementklinkern in Drehrohröfen
 
-iii)Zementklinkern oder Kalk in anderen Öfen
+iii) Zementklinkern oder Kalk in anderen Öfen
 
 e)
 f)
@@ -1175,7 +1176,7 @@ von 20 t pro Tag
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Nr.
 
@@ -1214,12 +1215,11 @@ Ketonen, Carbonsäuren, Estern, Acetaten,
 Ethern, Peroxiden, Epoxidharzen
 iii) schwefelhaltigen Kohlenwasserstoffen
 iv) stickstoffhaltigen Kohlenwasserstoffen,
-insbesondere Aminen, Amiden, Nitroso-,
-Nitro- oder Nitratverbindungen, Nitrilen,
+insbesondere Aminen, Amiden, Nitroso-, Nitro- oder Nitratverbindungen, Nitrilen,
 Cyanaten, Isocyanaten
 v) phosphorhaltigen Kohlenwasserstoffen
 vi) halogenhaltigen Kohlenwasserstoffen
-vii) metallorganischen Verbindungen
+vii)metallorganischen Verbindungen
 viii) Basiskunststoffen (Polymeren, Chemiefasern,
 Fasern auf Zellstoffbasis)
 ix) synthetischen Kautschuken
@@ -1235,8 +1235,9 @@ Phosgen
 ii) von Säuren wie Chromsäure, Flusssäure,
 Phosphorsäure, Salpetersäure, Salzsäure,
 Schwefelsäure, Oleum, schwefeligen Säuren
-iii)von Basen wie Ammoniumhydroxid, Kaliumhydroxid, Natriumhydroxid
-iv) von Salzen wie Ammoniumchlorid, Kaliumchlorat, Kaliumkarbonat, Natriumkarbonat, Perborat, Silbernitrat
+iii) von Basen wie Ammoniumhydroxid, Kaliumhydroxid, Natriumhydroxid
+iv) von Salzen wie Ammoniumchlorid, Kaliumchlorat, Kaliumkarbonat, Natriumkarbonat,
+Perborat, Silbernitrat
 
 b)
 
@@ -1263,8 +1264,7 @@ a)
 
 Tätigkeit
 
-v) von Nichtmetallen, Metalloxiden oder sonstigen
-anorganischen Verbindungen wie Kalziumkarbid, Silicium, Siliciumkarbid
+v) von Nichtmetallen, Metalloxiden oder sonstigen anorganischen Verbindungen wie Kalziumkarbid, Silicium, Siliciumkarbid
 Chemieanlagen zur industriellen Herstellung von
 phosphor-, stickstoff- oder kaliumhaltigen
 Düngemitteln (Einnährstoff- oder Mehrnährstoffdünger)
@@ -1357,7 +1357,7 @@ Tag
 
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Nr.
 
@@ -1429,20 +1429,21 @@ c)
 
 24
 
-10 Mitarbeiter
 i) mit 40 000
 Plätzen für
 Geflügel
 ii) mit 2000
 Plätzen für
-Mastschweine
-(über 30 kg)
-iii)mit 750
+Mastschweine (über 30
+kg)
+iii) mit 750
 Plätzen für
 Sauen
 1000 t Fisch und
 Schalentiere pro
 Jahr
+
+10 Mitarbeiter
 
 0.814.08
 
@@ -1491,8 +1492,8 @@ von 10 t pro Tag
 mit einer Verarbeitungskapazität
 von 12 t Fertigerzeugnissen pro
 Tag
-mit einer
-Verbrauchskapazität von 150 kg
+mit einer Verbrauchskapazität
+von 150 kg
 Lösungsmitteln
 pro Stunde oder
 200 t pro Jahr
@@ -1683,7 +1684,7 @@ kg/Jahr
 
 0.814.08
 
-Protokoll der Schadstofffreisetzungs- und transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Nr.
 
@@ -2109,7 +2110,7 @@ kg/Jahr
 
 0.814.08
 
-Protokoll der Schadstofffreisetzungs- und transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Nr.
 
@@ -2521,7 +2522,7 @@ kg/Jahr
 
 0.814.08
 
-Protokoll der Schadstofffreisetzungs- und transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 Nr.
 
@@ -2607,7 +2608,7 @@ Schwellenwert für die Herstellung, Verarbeitung oder Verwendung.
 
 32
 
-Schadstofffreisetzungs- und transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 0.814.08
 Anhang III
@@ -2750,7 +2751,7 @@ Austausch von Abfällen, um sie einem der vorgenannten Verwertungsverfahren nach
 
 Ansammlung von Stoffen, die für eines der Verfahren nach diesem Abschnitt vorgesehen sind.
 
-Schadstofffreisetzungs- und transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
 0.814.08
 Anhang IV
@@ -2836,9 +2837,9 @@ unterbreitet werden.
 
 0.814.08
 
-Schadstofffreisetzungs- und transferregister
+Schadstofffreisetzungs- und -transferregister. Prot.
 
-Geltungsbereich am 6. März 20128
+Geltungsbereich am 23. Mai 20168
 Vertragsstaaten
 
 Ratifikation
@@ -2855,14 +2856,19 @@ Estland
 Europäische Union*
 Finnland
 Frankreich*
+Irland
+Israel*
 Kroatien
 Lettland
 Litauen
 Luxemburg
+Malta
 Mazedonien
+Moldau
 Niederlande
 Norwegen
 Österreich
+Polen
 Portugal
 Rumänien
 Schweden
@@ -2872,8 +2878,10 @@ Slowakei
 Slowenien
 Spanien
 Tschechische Republik
+Ukraine
 Ungarn
 Vereinigtes Königreich
+Zypern
 
 16. Juni
 2009 B
@@ -2893,6 +2901,10 @@ Vereinigtes Königreich
 2009
 10. Juli
 2009
+20. Juni
+2012
+14. Januar
+2013 B
 14. Juli
 2008
 24. April
@@ -2901,13 +2913,17 @@ Vereinigtes Königreich
 2009
 7. Februar
 2006
+20. Mai
+2016 B
 2. November 2010
+23. Dezember 2013
 11. Februar
 2008
 27. Juni
 2008
 23. März
 2010
+25. September 2012
 8. Oktober
 2009
 26. August
@@ -2924,10 +2940,13 @@ Vereinigtes Königreich
 24. September 2009
 12. August
 2009
+2. Mai
+2016
 13. Juli
 2009
 31. Juli
 2009
+5. November 2012
 
 8. Oktober
 2009
@@ -2947,6 +2966,9 @@ Vereinigtes Königreich
 2009
 8. Oktober
 2009
+18. September 2012
+14. April
+2013
 8. Oktober
 2009
 8. Oktober
@@ -2955,14 +2977,19 @@ Vereinigtes Königreich
 2009
 8. Oktober
 2009
+18. August
+2016
 31. Januar
 2011
+23. März
+2014
 8. Oktober
 2009
 8. Oktober
 2009
 21. Juni
 2010
+24. Dezember 2012
 6. Januar
 2010
 24. November 2009
@@ -2978,26 +3005,23 @@ Vereinigtes Königreich
 2010
 23. Dezember 2009
 10. November 2009
+31. Juli
+2016
 11. Oktober
 2009
 29. Oktober
 2009
+3. Februar
+2012
 
-*
-
-a
-
-8
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für die Färöer und Grönland.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll gilt nicht für die Föröer und Grönland.
+8
 
-AS 2009 5169 und 2012 1665. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 5133, 2012 1665 und 2016 1659. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 37
 
