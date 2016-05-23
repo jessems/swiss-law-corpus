@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/38159/de"
+version: "2016-05-24"
+source: "https://www.lexfind.ch/tolv/38163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7506"
 format: "pdf"
 ---
@@ -13,176 +13,71 @@ III B/7/1
 Verordnung mit Gebührentarif zum Schweizerischen
 Zivilgesetzbuch und zum Schweizerischen
 Obligationenrecht *
-Vom 16. Februar 1949 (Stand 1. Januar 2016)
+Vom 16. Februar 1949 (Stand 24. Mai 2016)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 (Genehmigt vom Bundesrat am 6. April 1949)
 
 1. Öffentliche Beurkundung und Beglaubigung
 1.1. Allgemeine Bestimmungen
-Art. 1
+Art. 1 *
 
-Zuständigkeit
+……
 
-1
+Art. 2 *
 
-Die sachliche Zuständigkeit der mit der öffentlichen Beurkundung und der
-Beglaubigung betrauten Personen richtet sich nach den Artikeln 19 und 25
-des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB).
-Art. 2
+……
 
-Aufsicht
+Art. 3 *
 
-1
+……
 
-Die Geschäftsführung der mit der öffentlichen Beurkundung und der Beglaubigung betrauten Personen steht unter der Aufsicht des Regierungsrates. Er kann persönliche Prüfungen vor nehmen.
-Art. 3
+Art. 4 *
 
-Ausstand
+……
 
-1
+Art. 5 *
 
-Die Urkundspersonen sowie die mit der Beglaubigung beauftragten Personen befinden sich im Ausstand, wenn sie selbst oder ihr Ehegatte am
-Rechtsgeschäft beteiligt sind, oder wenn ihre Blutsverwandten in gerader
-Linie, ihre Geschwister oder deren Ehegatten beteiligt sind, oder wenn sie in
-Vertretung einer Partei die betreffende Urkunde unterzeichnet haben.
-Art. 4
+……
 
-Haftbarkeit
+1.2. Öffentliche Beurkundung
+Art. 6 *
 
-1
+……
 
-Die Urkundspersonen sind für die Richtigkeit der von ihnen beurkundeten
-Tatsachen und für die Beobachtung der gesetzlichen Formen verantwortlich.
-2
-Die Haftbarkeit der mit der Beglaubigung betrauten Personen erstreckt
-sich lediglich auf die Richtigkeit der Abschrift oder des Auszuges und die
-Echtheit der Unterschriften.
+Art. 7 *
+
+……
+
+Art. 8 *
+
+……
+
+Art. 9 *
+
+……
+
+Art. 10 *
+
+……
+
+Art. 11 *
+
+……
 
 N 13 772
 
 1
 
 III B/7/1
-Art. 5
-
-Verhinderung am persönlichen Erscheinen
-
-1
-
-Im Falle der Verhinderung am persönlichen Erscheinen hat sich die Urkundsperson oder die mit der Beglaubigung betraute Person auf Verlangen
-in die Wohnung derjenigen Person zu begeben, deren Willensäusserung zu
-beurkunden oder deren Unterschrift zu beglaubigen ist und hat hier die Beurkundung bzw. die Beglaubigung vorzunehmen.
-
-1.2. Öffentliche Beurkundung
-Art. 6
-
-Protokoll
-
-1
-
-Die allgemeine Form für das Protokoll, das über die nach dem Schweizerischen Zivilgesetzbuch (ZGB) und Obligationenrecht (OR) erforderlichen Beurkundungen gemäss Artikel 23 EG ZGB zu führen ist, bestimmt der Regierungsrat. Er lässt das Protokoll den nach Artikel 19 EG ZGB zuständigen Urkundspersonen zum Selbstkostenpreis abgeben.
-Art. 7
-
-Erfordernis der öffentlichen Urkunde
-
-1
-
-Die öffentliche Urkunde muss auf ganzen Bogen deutlich ausgefertigt sein,
-Ort und Tag der Verhandlung, die genaue und ausreichende Bezeichnung
-der Parteien, der für sie handelnden Vertreter und der bei der Verhandlung
-mitwirkenden Personen sowie Erklärungen der Parteien oder ihrer Vertreter
-enthalten.
-2
-Wird in der Erklärung auf ein Schriftstück Bezug genommen und dieses der
-Urkunde beigeheftet, so bildet es einen Teil der Urkunde.
-Art. 8
-
-Form der Schrift
-
-1
-
-Die Schrift kann in Handschrift, Maschinenschrift oder Druckschrift bestehen; nur die Unterschriften müssen in jedem Falle eigenhändig in Handschrift beigesetzt werden.
-2
-Von den mit Schreibmaschine hergestellten Urkunden dürfen ausser dem
-Original nur ganz deutliche und haltbare Durchschläge öffentlich beurkundet
-und in amtliche Verwahrung genommen werden.
-Art. 9
-1
-
-Formmängel
-
-Die Urkundsperson hat nach bestem Wissen die Parteien über den rechtlichen Inhalt und die Bedeutung der Urkunde zu belehren und sie auf Mängel
-in der Fassung, tatsächliche Unrichtigkeiten und Widersprüche mit gesetzlichen Bestimmungen aufmerksam zu machen (vgl. Art. 520 ZGB und Art. 21
-Schlusssatz EG ZGB).
-
-2
-
-III B/7/1
-Art. 10
-
-Voraussetzungen der öffentlichen Beurkundung
-
-1
-
-Die öffentliche Beurkundung darf erst erfolgen, wenn die Urkundsperson
-sich davon überzeugt hat und alle rechtlichen Ausweise dafür erbracht sind,
-dass alle Berechtigten mitgewirkt, dass sie vom Inhalt der Urkunde Kenntnis
-genommen und darin eigenhändig unterschrieben haben.
-2
-Kann eine Person nicht schreiben, so ist es gestattet, die Unterschrift
-durch ein beglaubigtes Handzeichen zu ersetzen (vgl. Art. 15 OR). Die Urkundsperson hat, vorbehältlich des eidgenössischen Rechts, die Urkunde
-zuletzt zu unterzeichnen unter Angabe von Ort, Jahr, Monat und Tag sowie
-mit der Bescheinigung, dass die Urkunde den ihr mitgeteilten Parteiwillen
-enthalte, den Parteien zur Kenntnis gebracht und von ihnen eigenhändig unterzeichnet worden sei.
-Art. 11
-
-Geschäftsführung
-
-1
-
-Die Beurkundungsprotokolle sind von den Urkundspersonen an sicherem
-Orte aufzubewahren.
-2
-Beim Aufhören des Beurkundungsrechtes, z. B. Amtswechsel, Entzug, Verzicht oder Todesfall sind die Protokolle der Urkundspersonen ihren Amtsoder Geschäftsnachfolgern abzugeben und im Übrigen nach den Weisungen
-des Regierungsrates in das Landesarchiv abzuliefern.
-
 1.3. Beglaubigung
-Art. 12
+Art. 12 *
 
-Voraussetzungen der Beglaubigung
+……
 
-1
+Art. 13 *
 
-Wer eine Beglaubigung nachsucht, hat sein Begehren bei einer der nach
-Artikel 25 EG ZGB zuständigen Beamtung persönlich zu stellen und auf deren Verlangen die Identität seiner Person nachzuweisen.
-2
-Für die Beglaubigung von Abschriften und Buchauszügen sind die Original-Urkunden und -Bücher zur Vergleichung vorzulegen. Ohne persönliches
-Erscheinen dürfen von der Staatskanzlei beglaubigt werden:
-a.
-Firma-Unterschriften, die beim kantonalen Handelsregisteramt niedergelegt sind;
-b.
-Unterschriften von Gemeindebeamten, die in amtlicher Stellung bestimmte Tatsachen bezeugen.
-Art. 13
-
-Form der Beglaubigung
-
-1
-
-Wenn die Zweckbestimmung eines Aktenstückes nicht etwas anderes erfordert, soll die Beglaubigung lauten:
-a.
-in Fällen, in denen die Unterschrift in Gegenwart des Beamten angebracht wird: «Dass N. N. seine Unterschrift in meiner Gegenwart hier
-beigesetzt hat, bescheinigt: Datum, Amtssiegel oder Stempel, Unterschrift des Beamten.»
-3
-
-III B/7/1
-b.
-
-c.
-
-in Fällen, in denen die Unterschrift auf dem Aktenstück schon angebracht ist: «Dass N. N. dem Unterzeichneten erklärt hat, seine Unterschrift sei von ihm eigenhändig angebracht worden, bescheinigt: Datum, Amtssiegel oder Stempel, Unterschrift des Beamten.»
-in Fällen von Artikel 12 Absatz 2 Buchstaben a und b wird bescheinigt:
-«Gesehen zur Beglaubigung der Unterschrift von N. N. Datum, Amtssiegel oder Stempel, Unterschrift des Beamten.»
+……
 
 2. Einführung des Grundbuches
 2.1. Vorläufige Grundbuchführung
@@ -190,23 +85,23 @@ Art. 14
 
 Allgemeiner Gesetzesvorbehalt
 
-1
-
 Die bestehenden Grundbücher sind nach Massgabe des Schweizerischen
 Zivilgesetzbuches, der bundesrätlichen Verordnung vom 22. Februar 1910
 betreffend das Grundbuch und des kantonalen Einführungsgesetzes
 (Art. 250) weiter zu führen.
+1
+
 Art. 15
 
 Aufnahme der Grundstücke in die bestehenden Bücher
 
-1
-
 Durch die jetzigen Grundbücher des Grundbuchamtes ist die Aufnahme
 der Grundstücke nach den Artikeln 1–10 der bundesrätlichen Verordnung
 betreffend das Grundbuch in der Hauptsache hergestellt. Diese Bücher sind
-gemeindeweise einer Revision zu unterziehen, durch die Aufnahme der
-dinglichen Rechte zu ergänzen und dann in das einheitliche Hauptbuchformular umzuschreiben.
+gemeindeweise einer Revision zu unterziehen, durch die Aufnahme der dinglichen Rechte zu ergänzen und dann in das einheitliche Hauptbuchformular
+umzuschreiben.
+1
+
 Art. 16 *
 
 ……
@@ -215,19 +110,17 @@ Art. 17
 
 Tagebuch
 
-1
-
 Das Grundbuchamt hat ein Tagebuch zu führen, in das alle Anmeldungen
 für das Grundbuch einzutragen sind. Dieses Tagebuch tritt an Stelle der
 Handänderungs- und Pfandprotokolle.
+1
 
 2.2. Eintragung des Grundpfandes
 Art. 18 *
+Die gesetzlichen Grundpfandrechte werden im laufenden Rang in der Abteilung Grundpfandrechte eingetragen.
 1
 
-Die gesetzlichen Grundpfandrechte werden im laufenden Rang in der Abteilung Grundpfandrechte eingetragen.
-
-4
+2
 
 III B/7/1
 2.3. Titelumwandlung
@@ -247,28 +140,26 @@ Art. 22
 
 Fertigung neuer Titel
 
-1
-
 Undeutliche, schadhafte oder vollbeschriebene Titel sind zu löschen und
 neu zu fertigen.
 2
 Für Grundpfandverschreibungen tritt an Stelle des alten Titels ein Auszug
 aus dem Grundbuch über den Eintrag dieser Grundpfandart (Art. 825 Abs. 2
 ZGB).
+1
 
 2.4. Grundbuchbereinigung
 Art. 23
 
 Allgemeines
 
+Die Grundbücher sind in der vom Regierungsrat zu bestimmenden Reihenfolge ortsgemeindeweise einer genauen Durchsicht und Ergänzung zu unterziehen, durch Feststellung der Liegenschaftsbeschreibung (Grundeigentum)
+für jedes Grundstück und der damit verbundenen dinglichen Rechte.
 1
 
-Die Grundbücher sind in der vom Regierungsrat zu bestimmenden Reihenfolge ortsgemeindeweise einer genauen Durchsicht und Ergänzung zu unterziehen, durch Feststellung der Liegenschaftsbeschreibung (Grundeigentum) für jedes Grundstück und der damit verbundenen dinglichen Rechte.
 Art. 24 *
 
 Auskündigung
-
-1
 
 Die Bereinigung wird für jede Gemeinde im Amtsblatt ausgekündigt. Damit
 verbunden ist die Aufforderung zur Anmeldung aller dinglichen Rechte, die
@@ -276,8 +167,8 @@ vor dem Jahre 1912 entstanden und deshalb zur Gültigkeit der Aufnahme in
 das Grundbuch bedürfen, unter Beilage der entsprechenden altrechtlichen
 Urkunden in beglaubigter Abschrift bzw. Fotokopie oder mit der Angabe,
 dass es sich um alte Übung handle. Die Frist hiefür beträgt sechs Monate. In
-begründeten Fällen kann das Grundbuchamt eine Fristverlängerung
-gewähren.
+begründeten Fällen kann das Grundbuchamt eine Fristverlängerung gewähren.
+1
 
 1)
 
@@ -295,14 +186,12 @@ Als Folge des durch die Landsgemeinde am 6. Mai 1962 revidierten Art. 249 EG
 ZGB sind die Bestimmungen über die Titelumwandlung mit Ausnahme von Art. 22
 gegenstandslos geworden. Bereinigt durch LBK
 
-5
+3
 
 III B/7/1
 Art. 25 *
 
 Bereinigung und Sühneverfahren an Ort und Stelle
-
-1
 
 Die angemeldeten Rechte werden dem Eigentümer des zu belastenden
 Grundstückes schriftlich mitgeteilt mit der Aufforderung, allfällige Bestreitungen oder Abänderungsbegehren innert dreier Monate beim Grundbuchamt einzureichen.
@@ -316,34 +205,33 @@ Soweit eine Einigung nicht gelingt, wird dem Ansprecher eine Frist von
 sechs Monaten zur gütlichen Regelung oder zur Einleitung einer Klage nach
 Zivilprozessordnung gesetzt. Nach unbenutztem Ablauf der Frist wird das
 angemeldete Recht gegenstandslos.
+1
+
 Art. 26 *
 
 Umschreibung auf das Bundesformular
 
-1
-
 Nach Ablauf des in Artikel 25 vorgesehenen Verfahrens werden die bereinigten Einträge auf das Hauptbuchblatt nach eidgenössischem Formular
 umgeschrieben.
+1
+
 Art. 27 *
 
 Auflage des Hauptbuches
 
-1
-
 Das neue Grundbuch wird sodann nach Auskündigung im Amtsblatt zur
 Einsichtnahme für jedermann aufgelegt. Für Abänderungsbegehren, welche
 sich jedoch nur noch auf Urkunden stützen können, die im Verfahren nach
-Artikel 25 nicht zur Verfügung standen, wird eine letzte, zerstörliche Frist
-von sechs Monaten zur Geltendmachung angesetzt. Für das anzuwendende
-Verfahren gelten dabei die Bestimmungen von Artikel 25 Absätze 2 und 3.
+Artikel 25 nicht zur Verfügung standen, wird eine letzte, zerstörliche Frist von
+sechs Monaten zur Geltendmachung angesetzt. Für das anzuwendende Verfahren gelten dabei die Bestimmungen von Artikel 25 Absätze 2 und 3.
 2
 Sodann wird im Amtsblatt als für jedermann rechtsverbindlich erklärt, dass
 das Grundbuch der betreffenden Gemeinde in allen Teilen nach Massgabe
 des Schweizerischen Zivilgesetzbuches hergestellt sei und dass keine anderen dinglichen Rechte mehr bestehen als die im Grundbuch eingetragenen.
+1
 
 2.5. Planaufnahme und Vermessung
 Art. 28
-1
 
 Vorarbeiten zur Vermessung
 
@@ -352,15 +240,14 @@ die Triangulation IV. Ordnung durch.
 2
 Ist diese hergestellt, so folgt die Parzellar-Vermessung und gleichzeitig mit
 ihr die Vermarkung, alles gemäss den Bundeserlassen über die Grundbuchvermessungen. Bei der Vermarkung haben ein Geometer und die Grundeigentümer mitzuwirken. *
+1
 
-6
+4
 
 III B/7/1
 Art. 29
 
 Vermessung
-
-1
 
 Die Vermessung wird gemeindeweise durchgeführt. Der Regierungsrat bestimmt die Reihenfolge, vereinbart mit den Gemeinden die nähern Anordnungen und erlässt an die Grundeigentümer die Aufforderung, bei der Vermarkung ihres Eigentums mitzuwirken und alle ungenauen oder unbestimmten Grenzen zu bereinigen.
 2
@@ -370,29 +257,29 @@ Wenn eine Einigung nicht erzielt werden kann, setzt das Grundbuchamt
 eine zerstörliche Frist von sechs Monaten an, binnen welcher die Beteiligten
 den Rechtsstreit vertraglich zu regeln oder nach der Zivilprozessordnung
 anhängig zu machen haben.
+1
+
 Art. 30
 
 Bestrittene Grenzen
 
-1
-
 Bestrittene Grenzen sind im Plan vorläufig entweder offen zulassen oder
 nach vorhandenen Grenzmerkmalen aufzunehmen und erst nach der Bereinigung endgültig einzuzeichnen.
+1
+
 Art. 31
 
 Planauflage
-
-1
 
 Ist die Vermessung in einer Gemeinde durchgeführt, so werden die bereinigten Pläne auf der Gemeindekanzlei zur Einsicht für jedermann aufgelegt.
 2
 Die Auflegung wird durch Auskündung im Amtsblatt bekannt gegeben, unter Ansetzung einer zerstörlichen Frist von sechs Monaten, innerhalb welcher Ansprüche und Abänderungsbegehren schriftlich beim Grundbuchamt
 anzumelden sind.
+1
+
 Art. 32
 
 Plangenehmigung
-
-1
 
 Das Grundbuchamt prüft die Eingaben, nimmt gemeinsam mit dem Geometer den Nachuntersuch vor und weist, wenn dieser zu keiner Einigung
 führt, die Beteiligten an, die Streitsache binnen einer zerstörlichen Frist von
@@ -400,8 +287,9 @@ sechs Monaten vertraglich zu regeln oder nach der Zivilprozessordnung anhängig 
 2
 Nach Erledigung aller Anstände wird der bereinigte Plan, wie das Grundbuch (Art. 27), durch Beschluss des Regierungsrates als für jedermann
 rechtsverbindlich erklärt und jeder derartige Beschluss im Amtsblatt veröffentlicht.
+1
 
-7
+5
 
 III B/7/1
 3. Gebührentarif
@@ -409,21 +297,22 @@ Art. 33 *
 
 Allgemeiner Vorbehalt
 
-1
-
 Soweit in den folgenden Artikeln 34–45 und im EG ZGB1) nicht etwas anderes bestimmt ist, sind für Gebühren, Taggelder und Reiseentschädigungen
 die Kostenverordnung2) sowie das Reglement über die Taggelder und Reiseentschädigungen der kantonalen Angestellten 3) massgebend.
+1
+
 Art. 34
 
 Ersatz der Barauslagen
 
-1
-
-Zusätzlich zu den in den Artikeln 36–45 bestimmten Gebühren sind von
-den Beteiligten Kanzleigebühren für Porti, Telefongespräche und Telegramme zu entrichten sowie Barauslagen für Fahrkosten und dergleichen zu entschädigen. *
+Zusätzlich zu den in den Artikeln 36–45 bestimmten Gebühren sind von den
+Beteiligten Kanzleigebühren für Porti, Telefongespräche und Telegramme zu
+entrichten sowie Barauslagen für Fahrkosten und dergleichen zu entschädigen. *
 2
 In den Fällen von Artikel 5 ist ausser den Reisespesen und dergleichen
 eine angemessene Entschädigung für Zeitaufwand zu entrichten.
+1
+
 Art. 35 *
 
 ……
@@ -444,8 +333,6 @@ Art. 39 *
 
 Zivilstandswesen; Gebühren anderer kantonaler Behörden *
 
-1
-
 Für Amtshandlungen in Personenstands- und Bürgerrechtssachen werden
 folgende Gebühren erhoben (Kantonale Behörde; Fr.): *
 a.
@@ -454,13 +341,15 @@ b.
 Adoptionen (Art. 264ff. ZGB) 200.– bis 1000.–
 2
 Falls ein Geschäft einen besonders hohen Zeit- oder Kostenaufwand erfordert, können diese Gebühren bis auf das Doppelte erhöht werden; der Entscheid darüber ist zu begründen.
+1
+
 Art. 40 *
 
 1)
 2)
 3)
 
-8
+6
 
 ……
 
@@ -470,8 +359,6 @@ GS II C/2/2; nun Personalverordnung, GS II A/6/2
 
 III B/7/1
 Art. 40a * Kindes- und Erwachsenenschutzrecht und Erbrecht
-1
-
 Die Kosten der Kindes- und Erwachsenenschutzbehörde (KESB) bestehen
 aus den Gebühren für die amtliche Tätigkeit und allfälligen Barauslagen:
 a.
@@ -509,50 +396,50 @@ Amtes wegen, namentlich auf Grund der wirtschaftlichen Verhältnisse der
 Betroffenen, auf die Erhebung einer Gebühr ganz oder teilweise verzichten.
 3
 Im Übrigen gilt die Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege.
+1
+
 Art. 41 *
 
 Grundbuchwesen
 
-1
-
 Dem Grundbuchamt sind zuhanden der Staatskasse zu bezahlen:
 Eintragungen Grundeigentum1)
 0
-(Ist kein Erwerbspreis vereinbart oder liegt er deutlich unter dem Steuerwert, ist dieser massgebend.)
+(Ist kein Erwerbspreis vereinbart oder liegt er deutlich unter dem Steu erwert, ist dieser massgebend.)
 1
 Übertragung von Grundeigentum: 5 Promille des Erwerbspreises (Ausnahmen: Nrn. 2–5), mindestens 100 Franken
 2
 Erwerb von Grundeigentum infolge Erbgang 100 Franken
 3
 Erwerb von Grundeigentum infolge Erbteilung, Vermächtnis, Erbanteilsabtretung: 3 Promille des Steuerwertes, mindestens 100 Franken
+1
+
 1a
 
 1)
 
 Ziff. 4 geändert und 4.1 neu (per 01.01.2012)
 
-9
+7
 
 III B/7/1
 Fusion 100–500 Franken
 4.1. Spaltung und Vermögensübertragung nach Fusionsgesetz: 1
 Promille des Erwerbpreises oder des allfälligen höheren Steuerwerts 100–5000 Franken (mindestens bis maximal)
 5
-Eintragung einer Änderung im Grundeigentum, die nach ehelichem
-Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen
-Steuerwertes, mindestens aber 100 Franken
+Eintragung einer Änderung im Grundeigentum, die nach ehelichem Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen Steuerwertes, mindestens aber 100 Franken
 6
 Erwerb von Grundeigentum infolge Sacheinlage/Sachübernahme:
 5 Promille des Buchwertes; mindestens aber 100 Franken
 7
-Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern
-einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen auf die anwachsende Anteilsberechtigung, mindestens aber
-100 Franken
+Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen
+auf die anwachsende Anteilsberechtigung, mindestens aber 100 Franken
 8
 Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei
 Eigentumsübertragungen gilt Nr. 1) 100 Franken
 9
-Begründung, Änderung oder Aufhebung von gewöhnlichem und subjektiv-dinglichem Miteigentum durch den Eigentümer je Stammgrundstück 100 Franken
+Begründung, Änderung oder Aufhebung von gewöhnlichem und
+subjektiv-dinglichem Miteigentum durch den Eigentümer je Stammgrundstück 100 Franken
 10 Begründung, Änderung oder Aufhebung von Stockwerkeigentum, je
 Gemeinschaft 100 Franken
 11 Aufnahme neuer Grundstücke (auch bei Teilung oder Vereinigung von
@@ -579,9 +466,9 @@ Pfandrecht 20 Franken
 
 1)
 
-10
+8
 
-14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher auf gehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
+14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher aufgehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
 
 III B/7/1
 Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
@@ -634,7 +521,7 @@ Franken
 40 bisher zu 35, 35.1 neu, 41–43 bisher zu 36–38, 44 bisher aufgehoben, 45 und 46
 bisher zu 39 und 40; neue Nrn. 35, 38 und 40 zudem geändert (per 01.01.2012)
 
-11
+9
 
 III B/7/1
 Abweisung einer Anmeldung oder andere Verfügung 100 bis 300 Franken
@@ -652,8 +539,7 @@ Die Gebühren können ganz oder teilweise erlassen werden, wo besondere
 Umstände dies rechtfertigen, namentlich wenn der Gebührenpflichtige sich
 in einer Notlage befindet oder die Bezahlung der Gebühr für ihn eine grosse
 Härte bedeuten würde. Das Gesuch um Gebührenerlass muss schriftlich
-beim Departement Volkswirtschaft und Inneres eingereicht werden, das
-darüber entscheidet.
+beim Departement Volkswirtschaft und Inneres eingereicht werden, das darüber entscheidet.
 38
 
 Art. 42 *
@@ -664,20 +550,19 @@ Art. 43 *
 
 Güterrechtsregister
 
-1
-
 Die bei der Führung des Güterrechtsregisters zu beziehenden Gebühren
 richten sich nach den Bestimmungen des Bundesrechts (derzeit Gebührentarif für das Güterrechtsregister vom 18. März 1960) und fallen in die Staatskasse.
+1
+
 Art. 44 *
 
 Eintragung der Eigentumsvorbehalte
 
-1
-
 Die für die Verrichtungen des Betreibungs- und Konkursamtes bei Eintragung von Eigentumsvorbehalten (Art. 715 ZGB) zu entrichtenden Gebühren
 richten sich nach dem Gebührentarif zum Bundesgesetz über Schuldbetreibung und Konkurs.
-Art. 45 *
 1
+
+Art. 45 *
 
 Staatskanzlei
 
@@ -687,7 +572,9 @@ Privaten, Gemeinden oder Korporationen zuhanden der Staatskasse folgende Gebühr
 für die Ausstellung einer Apostille für geschäftliche Zwecke 25 Franken;
 2. * für die Ausstellung einer Apostille für private Zwecke 20 Franken;
 3. * ……
-12
+1
+
+10
 
 III B/7/1
 für andere Bescheinigungen, Bestätigungen und dergleichen 20-100
@@ -712,7 +599,7 @@ Vollzug
 
 Der Regierungsrat ist mit dem Vollzug beauftragt.
 
-13
+11
 
 III B/7/1
 
@@ -1097,7 +984,7 @@ totalrevidiert
 
 SBE VIII/8 482
 
-14
+12
 
 III B/7/1
 Beschluss
@@ -1330,7 +1217,137 @@ aufgehoben
 
 SBE 2015 42
 
-15
+24.05.2016
+
+24.05.2016
+
+Art. 1
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 2
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 3
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 4
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 5
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 6
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 7
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 8
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 9
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 10
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 11
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 12
+
+aufgehoben
+
+SBE 2016 11
+
+24.05.2016
+
+24.05.2016
+
+Art. 13
+
+aufgehoben
+
+SBE 2016 11
+
+13
 
 III B/7/1
 
@@ -1364,6 +1381,136 @@ Erlasstitel
 geändert
 
 SBE IX/6 285
+
+Art. 1
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 2
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 3
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 4
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 5
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 6
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 7
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 8
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 9
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 10
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 11
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 12
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
+
+Art. 13
+
+24.05.2016
+
+24.05.2016
+
+aufgehoben
+
+SBE 2016 11
 
 Art. 16
 
@@ -1585,6 +1732,19 @@ totalrevidiert
 
 N 27 1768
 
+14
+
+III B/7/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 38
 
 01.02.1967
@@ -1714,19 +1874,6 @@ Art. 40
 totalrevidiert
 
 SBE III/4 316
-
-16
-
-III B/7/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 40
 
@@ -1948,4 +2095,4 @@ aufgehoben
 
 SBE 2015 42
 
-17
+15
