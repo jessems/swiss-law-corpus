@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Verordnung des BBL vom 10. September 2014 über die Bezeichnung von europäischen Durchführungsrechtsakten und delegierten Rechtsakten betreffend Bauprodukte"
 lang: "de"
-version: "2015-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20151215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20151215-de-pdf-a.pdf"
+version: "2016-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20160524/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20160524-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BBL
 über die Bezeichnung von europäischen
 Durchführungsrechtsakten und delegierten Rechtsakten
 betreffend Bauprodukte
-vom 10. September 2014 (Stand am 15. Dezember 2015)
+vom 10. September 2014 (Stand am 24. Mai 2016)
 
 Das Bundesamt für Bauten und Logistik (BBL),
 nach Anhörung des Staatssekretariats für Wirtschaft (SECO)
@@ -93,6 +93,14 @@ Kategorie
 
 Erlass der Europäischen Union
 
+Festlegung von Leistungsklassen Delegierte Verordnung (EU) 2016/364 der Kommission vom
+in Bezug auf die wesentlichen
+1. Juli 2015 über die Klassifizierung des Brandverhaltens
+Merkmale eines Bauproduktes
+von Bauprodukten im Einklang mit der Verordnung (EU)
+Nr. 305/2011 des Europäischen Parlaments und Rates;
+(Art. 3 Bst. a BauPV)
+ABl L 68 vom 15.3.2016, S. 4
 Einordnung von Bauprodukten
 ohne Prüfung in bestimmte
 Leistungsstufen oder -klassen
@@ -124,28 +132,26 @@ Leistungsstufen oder -klassen
 
 Delegierte Verordnung (EU) Nr. 1291/2014 der Kommission
 vom 16. Juli 2014 über die Bedingungen für eine ohne
-weitere Prüfungen vorgenommene Einstufung von Holzwerkstoffen gemäss der Norm EN 13986 sowie von Innen- und
-Aussenbekleidungen aus Massivholz gemäss der Norm EN
-14915 im Hinblick auf ihr Brandschutzvermögen, wenn sie
-für Wand- und Deckenbekleidungen verwendet werden;
+weitere Prüfungen vorgenommene Einstufung von Holzwerkstoffen gemäss der Norm EN 13986 sowie von Innenund Aussenbekleidungen aus Massivholz gemäss der Norm
+EN 14915 im Hinblick auf ihr Brandschutzvermögen, wenn
+sie für Wand- und Deckenbekleidungen verwendet werden;
 ABl. L 349 vom 5.12.2014, S. 25
 
 Festlegung der für Bauprodukte Delegierter Beschluss (EU) 2015/1959 der Kommission vom
-bzw. Familien von Baupro1. Juli 2015 über die anwendbaren Systeme zur Bewertung
-dukten oder für ein bestimmtes und Überprüfung der Leistungsbeständigkeit von Produkten
-wesentliches Merkmal anzufür die Abwasserentsorgung und -behandlung im Einklang
-wendenden Systeme zur Bewer- mit der Verordnung (EU) Nr. 305/2011 des Europäischen
-tung und Überprüfung
-Parlaments und des Rates; ABl. L 284 vom 30.10.2015,
-der Leistungsbeständigkeit
+bzw. Familien von Bauproduk- 1. Juli 2015 über die anwendbaren Systeme zur Bewertung
+ten oder für ein bestimmtes
+und Überprüfung der Leistungsbeständigkeit von Produkten
+wesentliches Merkmal anzuwen- für die Abwasserentsorgung und -behandlung im Einklang
+denden Systeme zur Bewertung mit der Verordnung (EU) Nr. 305/2011 des Europäischen
+und Überprüfung der Leistungs- Parlaments und des Rates; ABl L 284 vom 30.10.2015,
+beständigkeit
 S. 184
 (Art. 4 Abs. 2 BauPV)
-
 9
 10
 
-Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 30. Nov. 2015, in
-Kraft seit 15. Dez. 2015 (AS 2015 4993).
+Ursprünglich: Anhang. Fassung gemäss Ziff. I der V des BBL vom 4. Mai 2016, in Kraft
+seit 24. Mai 2016 (AS 2016 1413).
 SR 933.0
 
 3
@@ -161,34 +167,29 @@ Erlass der Europäischen Union
 Festlegung der für Bauprodukte Delegierter Beschluss (EU) 2015/1958 der Kommission vom
 bzw. Familien von Bauproduk- 1. Juli 2015 über die anwendbaren Systeme zur Bewertung
 ten oder für ein bestimmtes
-und Überprüfung der Leistungsbeständigkeit von Geosynthewesentliches Merkmal anzutics und verwandten Produkten im Einklang mit der Verordwendenden Systeme zur Bewer- nung (EU) Nr. 305/2011 des Europäischen Parlaments und
-tung und Überprüfung
-des Rates; ABl. L 284 vom 30.10.2015, S. 181
-der Leistungsbeständigkeit
+und Überprüfung der Leistungsbeständigkeit von Geosynthewesentliches Merkmal anzuwen- tics und verwandten Produkten im Einklang mit der Verorddenden Systeme zur Bewertung nung (EU) Nr. 305/2011 des Europäischen Parlaments und
+und Überprüfung der Leistungs- des Rates; ABl L 284 vom 30.10.2015, S. 181
+beständigkeit
 (Art. 4 Abs. 2 BauPV)
 Festlegung der für Bauprodukte Delegierter Beschluss (EU) 2015/1936 der Kommission vom
 bzw. Familien von Bauproduk- 8. Juli 2015 über die anwendbaren Systeme zur Bewertung
 ten oder für ein bestimmtes
-und Überprüfung der Leistungsbeständigkeit von Belüftungswesentliches Merkmal anzukanälen und -rohren zur Belüftung im Einklang mit der
-wendenden Systeme zur Bewer- Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments
-tung und Überprüfung
-und des Rates; ABl. L 282 vom 28.10.2015, S. 34
-der Leistungsbeständigkeit
+und Überprüfung der Leistungsbeständigkeit von Belüfwesentliches Merkmal anzuwen- tungskanälen und -rohren zur Belüftung im Einklang mit der
+denden Systeme zur Bewertung Verordnung (EU) Nr. 305/2011 des Europäischen Parlaund Überprüfung der Leistungs- ments und des Rates; ABl. L 282 vom 28.10.2015, S. 34
+beständigkeit
 (Art. 4 Abs. 2 BauPV)
-Bedingungen für die Zurverfügungstellung einer Leistungserklärung von Bauprodukten
-auf einer Webseite
+Bedingungen für die ZurverDelegierte Verordnung (EU) Nr. 157/2014 der Kommission
+fügungstellung einer Leistungs- vom 30. Oktober 2013 über die Bedingungen für die Zurvererklärung von Bauprodukten auf fügungstellung einer Leistungserklärung
+einer Webseite
+von Bauprodukten auf einer Website, ABl. L 52 vom
 (Art. 9 Abs. 4 Bst. a BauPV)
-
-Delegierte Verordnung (EU) Nr. 157/2014 der Kommission
-vom 30. Oktober 2013 über die Bedingungen für die Zurverfügungstellung einer Leistungserklärung von Bauprodukten
-auf einer Website; ABl. L 52 vom 21.2.2014, S. 1
-
+21.2.2014, S. 1
 Festlegung des Formates von
 Europäischen Technischen
-Bewertungen (Art. 20 Abs. 2
-BauPV)
-
-Durchführungsverordnung (EU) Nr. 1062/2013 der Kommission vom 30. Oktober 2013 über das Format der Europäischen Technischen Bewertung für Bauprodukte; ABl. L 289
-vom 31.10.2013, S. 42
+Bewertungen
+(Art. 20 Abs. 2 BauPV)
 
 4
+
+Durchführungsverordnung (EU) Nr. 1062/2013 der Kommission vom 30. Oktober 2013 über das Format der Europäischen Technischen Bewertung für Bauprodukte, ABl. L 289
+vom 31.10.2013, S. 42
