@@ -3,424 +3,309 @@ jurisdiction: "AI"
 number: "811.001"
 title: "Standeskommissionsbeschluss über die medizinischen Berufe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2896/de"
+version: "2016-05-24"
+source: "https://ai.clex.ch/api/de/texts_of_law/811.001/versions/1471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/926"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-1
-
 811.001
 
-Standeskommissionsbeschluss
-über die medizinischen Berufe
-vom 27. Juni 20001
+Standeskommissionsbeschluss über die medizinischen Berufe
+
+vom 27.06.2000 (Stand 24.05.2016)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 1 Abs. 3 der Verordnung zum Gesundheitsgesetz vom 27. März
-2000,2
+
+gestützt auf Art. 1 Abs. 3 der Verordnung zum Gesundheitsgesetz vom 27. März 2000, \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
+# I. Allgemeine Bestimmungen
 
-Art. 1
-Dieser Beschluss regelt:
-a. die selbstständige Ausübung der medizinischen Berufe;
-b. Zulassung von Stellvertretern* und Assistenten;
-c. die Führung einer Privatapotheke;
-d. die Übertragung von Befugnissen auf den Kantonsarzt, den Kantonstierarzt und
-den Kantonsapotheker.
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieser Beschluss regelt:
 
-Art. 23
-Eröffnung, Verlegung und Aufgabe der Praxen und Apotheken sind dem Gesundheits- und Sozialdepartement (nachfolgend Departement genannt) mitzuteilen.
-Art. 34
+- a) die selbstständige Ausübung der medizinischen Berufe;
+- b) Zulassung von Stellvertretern[^1] und Assistenten;
+- c) die Führung einer Privatapotheke;
+- d) die Übertragung von Befugnissen auf den Kantonsarzt, den Kantonstierarzt und den Kantonsapotheker.
 
-1 Mit Revisionen vom 16. August 2004 und 16. Dezember 2008.
-2 Ingress abgeändert durch StKB vom 16. August 2004.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-3 Abgeändert durch StKB vom 16. August 2004.
-4 Abgeändert (Abs. 1 und Marginalie) durch StKB vom 16. August 2004. aufgehoben durch StKB vom
-16. Dezember 2008 (Inkrafttreten: 1. Januar 2009)
+###### Art. 2 \* Mitteilungspflicht
 
-Mitteilungspflicht
+<sup>1</sup> Eröffnung, Verlegung und Aufgabe der Praxen und Apotheken sind dem Gesundheits- und Sozialdepartement (nachfolgend Departement genannt) mitzuteilen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+###### Art. 3 \* … \*
 
-811.001
+# II. Ärzte
 
-2
+###### Art. 4 Praxisführung
 
-II. Ärzte
+<sup>1</sup> Der Arzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und vorwiegend selber in der Praxis arbeitet. Ausgenommen sind Betriebe von Kranken- und Kuranstalten. \*
 
-Art. 41
-Praxisführung
+<sup>2</sup> Die Auskündigung darf zu keinen Täuschungen Anlass geben.
 
-1
+###### Art. 5 \* Meldungen
 
-Der Arzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig sein,
-wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und vorwiegend selber in der Praxis arbeitet. Ausgenommen sind Betriebe von Krankenund Kuranstalten.
-2
+<sup>1</sup> Der Arzt meldet dem Kantonsarzt unverzüglich übertragbare Krankheiten im Rahmen der Verordnung des EDI über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen vom 1. Dezember 2015 sowie weitere Feststellungen von besonderem gesundheitspolizeilichen Interesse.
 
-Die Auskündigung darf zu keinen Täuschungen Anlass geben.
-Art. 52
+###### Art. 6 Krankengeschichte
 
-Meldungen
+<sup>1</sup> Der Arzt führt über die Patienten eine Krankengeschichte, welche Auskunft über die Diagnose, die Behandlung und die verordneten Heilmittel gibt.
 
-Der Arzt meldet dem Kantonsarzt unverzüglich übertragbare Krankheiten im Rahmen der Verordnung über die Meldung übertragbarer Krankheiten des Menschen
-vom 13. Januar 1999 (Melde-Verordnung) sowie weitere Feststellungen von besonderem gesundheitspolizeilichen Interesse.
-Art. 63
+<sup>2</sup> Sie muss während mindestens zehn Jahren aufbewahrt werden. In begründeten Fällen kann der Kantonsarzt im Einvernehmen mit dem Departement und gegen Übernahme der Kosten die amtliche Aufbewahrung verfügen.
 
-Krankengeschichte
+<sup>3</sup> Vorbehalten bleiben bundesrechtliche Bestimmungen betreffend die Aufbewahrung von medizinischen Daten. \*
 
-1
+###### Art. 7 Stellvertreter \*
 
-Der Arzt führt über die Patienten eine Krankengeschichte, welche Auskunft über
-die Diagnose, die Behandlung und die verordneten Heilmittel gibt.
-2
+<sup>1</sup> Ist ein praktizierender Arzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert, seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement auf seine Verantwortung vertreten zu lassen.
 
-Sie muss während mindestens zehn Jahren aufbewahrt werden. In begründeten
-Fällen kann der Kantonsarzt im Einvernehmen mit dem Departement und gegen
-Übernahme der Kosten die amtliche Aufbewahrung verfügen.
-3
+<sup>2</sup> Der Stellvertreter wird zugelassen, wenn er:
 
-Vorbehalten bleiben bundesrechtliche Bestimmungen betreffend die Aufbewahrung
-von medizinischen Daten.
-Art. 74
-Stellvertreter
+- a) die Voraussetzungen für die selbstständige Berufsausübung erfüllt, oder
+- b) an einer schweizerischen medizinischen Fakultät immatrikuliert ist und wenigstens die Hälfte des Wahlstudienjahres abgeschlossen hat. In diesem Fall wird die Zulassung für längstens drei Monate erteilt.
 
-1
+<sup>3</sup> Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des Departementes einzuholen.
 
-Ist ein praktizierender Arzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst,
-Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert, seinen
-Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement auf seine Verantwortung vertreten zu lassen.
-2
+###### Art. 8 \* Assistenten
 
-Der Stellvertreter wird zugelassen, wenn er:
-a. die Voraussetzungen für die selbstständige Berufsausübung erfüllt, oder
-b. an einer schweizerischen medizinischen Fakultät immatrikuliert ist und wenigstens die Hälfte des Wahlstudienjahres abgeschlossen hat. In diesem Fall wird
-die Zulassung für längstens drei Monate erteilt.
+<sup>1</sup> Praxisberechtigte Ärzte sind befugt, unter Meldung an das Departement auf ihre Verantwortung Assistenten anzustellen, sofern diese die an einen Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesundheitsgesetzes vom 26. April 1998 (nachfolgend Gesetz genannt) erfüllen.
 
-1 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
-2 Abgeändert durch StKB vom 16. August 2004.
-3 Abgeändert (Abs. 3) durch StKB vom 16. August 2004.
-4 Abgeändert (Marginalie) durch StKB vom 16. August 2004.
+###### Art. 9 Verweigerung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-3
+<sup>1</sup> Die Zulassung oder Bewilligung kann verweigert werden, wenn der Arzt wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern im Sinne von Art. 7 Abs. 2 lit. b dieses Beschlusses oder Assistenten verletzt hat.
 
-811.001
+###### Art. 10 Fortführung der Praxis im Todesfall
 
-3
+<sup>1</sup> Die Erben eines verstorbenen Arztes sind berechtigt, dessen Praxis mit Bewilligung des Departementes durch einen gemäss Art. 10 und 11 des Gesetzes zur Vertretung berechtigten Arztes während sechs Monaten weiterführen zu lassen. Diese Frist kann aus wichtigen Gründen verlängert werden.
 
-Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des Departementes einzuholen.
-Art. 81
-Praxisberechtigte Ärzte sind befugt, unter Meldung an das Departement auf ihre
-Verantwortung Assistenten anzustellen, sofern diese die an einen Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesundheitsgesetzes vom 26. April
-1998 (nachfolgend Gesetz genannt) erfüllen.
+# III. Tierärzte
 
-Assistenten
+###### Art. 11 Praxisführung
 
-Art. 9
-Die Zulassung oder Bewilligung kann verweigert werden, wenn der Arzt wiederholt
-oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern im Sinne
-von Art. 7 Abs. 2 lit. b dieses Beschlusses oder Assistenten verletzt hat.
+<sup>1</sup> Der Tierarzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und vorwiegend selber in der Praxis arbeitet. \*
 
-Verweigerung
+<sup>2</sup> Die Auskündigung darf zu keinen Täuschungen Anlass geben.
 
-Art. 10
-Die Erben eines verstorbenen Arztes sind berechtigt, dessen Praxis mit Bewilligung
-des Departementes durch einen gemäss Art. 10 und 11 des Gesetzes zur Vertretung berechtigten Arztes während sechs Monaten weiterführen zu lassen. Diese
-Frist kann aus wichtigen Gründen verlängert werden.
+###### Art. 12 Stellvertreter \*
 
-Fortführung der
-Praxis im Todesfall
+<sup>1</sup> Ist ein praktizierender Tierarzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert, seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement auf seine Verantwortung vertreten zu lassen.
 
-III. Tierärzte
+<sup>2</sup> Als Stellvertreter wird zugelassen, wer die Voraussetzungen für die selbstständige Berufsausübung erfüllt.
 
-Art. 112
-1
+<sup>3</sup> Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des Departementes einzuholen.
 
-Der Tierarzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig sein,
-wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und vorwiegend selber in der Praxis arbeitet.
+###### Art. 13 Assistenten
 
-Praxisführung
+<sup>1</sup> Praxisberechtigte Tierärzte sind befugt, unter Meldung an das Departement auf ihre Verantwortung Assistenten anzustellen, sofern diese die an einen Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesetzes erfüllen.
 
-2
+<sup>2</sup> Assistenten und Praxisvertreter dürfen nur mit Bewilligung des Kantonstierarztes amtliche Tätigkeiten ausüben.
 
-Die Auskündigung darf zu keinen Täuschungen Anlass geben.
-Art. 123
+###### Art. 14 Verweigerung
 
-1
+<sup>1</sup> Die Zulassung oder Bewilligung kann verweigert werden, wenn der Tierarzt wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern oder Assistenten verletzt hat.
 
-Ist ein praktizierender Tierarzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert,
-seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement
-auf seine Verantwortung vertreten zu lassen.
-2
+###### Art. 15 Fortführung der Praxis im Todesfall
 
-Als Stellvertreter wird zugelassen, wer die Voraussetzungen für die selbstständige
-Berufsausübung erfüllt.
+<sup>1</sup> Die Erben eines verstorbenen Tierarztes sind berechtigt, dessen Praxis mit Bewilligung des Departementes durch einen gemäss Art. 10 und 11 des Gesetzes berechtigten Tierarzt während sechs Monaten weiterführen zu lassen. Diese Frist kann aus wichtigen Gründen verlängert werden.
 
-1 Abgeändert durch StKB vom 16. August 2004.
-2 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
-3 Abgeändert (Marginalie) durch StKB vom 16. August 2004.
+# IV. Zahnärzte
 
-Stellvertreter
+###### Art. 16 Praxisführung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+<sup>1</sup> Der Zahnarzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und vorwiegend selber in der Praxis arbeitet. \*
 
-811.001
+<sup>2</sup> Die Auskündigung darf zu keinen Täuschungen Anlass geben.
 
-4
+###### Art. 17 Krankengeschichte
 
-3
+<sup>1</sup> Der Zahnarzt führt über die Patienten eine Krankengeschichte. Sie gibt Auskunft über die Diagnose, Behandlung und verordnete Heilmittel. Sie muss während mindestens zehn Jahren aufbewahrt werden. In begründeten Fällen kann der Kantonsarzt im Einvernehmen mit dem Departement und gegen Übernahme der Kosten die amtliche Aufbewahrung verfügen.
 
-Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des Departementes einzuholen.
-Art. 13
-Assistenten
+###### Art. 18 Stellvertreter \*
 
-1
+<sup>1</sup> Ist ein praktizierender Zahnarzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert, seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement auf seine Verantwortung vertreten zu lassen.
 
-Praxisberechtigte Tierärzte sind befugt, unter Meldung an das Departement auf
-ihre Verantwortung Assistenten anzustellen, sofern diese die an einen Vertreter
-gestellten Anforderungen gemäss Art. 10 und 11 des Gesetzes erfüllen.
-2
+<sup>2</sup> Als Stellvertreter wird zugelassen, wer die Voraussetzungen für die selbstständige Berufsausübung erfüllt.
 
-Assistenten und Praxisvertreter dürfen nur mit Bewilligung des Kantonstierarztes
-amtliche Tätigkeiten ausüben.
-Art. 14
-Verweigerung
+<sup>3</sup> Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des Departementes einzuholen.
 
-Die Zulassung oder Bewilligung kann verweigert werden, wenn der Tierarzt wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern oder
-Assistenten verletzt hat.
-Art. 15
+###### Art. 19 Assistenten
 
-Fortführung der
-Praxis im Todesfall
+<sup>1</sup> Praxisberechtigte Zahnärzte können unter Meldung an das Departement auf ihre Verantwortung Assistenten anstellen, sofern diese die an einen Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesetzes erfüllen.
 
-Die Erben eines verstorbenen Tierarztes sind berechtigt, dessen Praxis mit Bewilligung des Departementes durch einen gemäss Art. 10 und 11 des Gesetzes berechtigten Tierarzt während sechs Monaten weiterführen zu lassen. Diese Frist kann aus
-wichtigen Gründen verlängert werden.
-IV. Zahnärzte
+<sup>2</sup> Studierende der Zahnheilkunde dürfen höchstens auf die Dauer von sechs Monaten angestellt werden.
 
-Art. 161
-Praxisführung
+###### Art. 20 Verweigerung
 
-1
+<sup>1</sup> Die Zulassung oder Bewilligung kann verweigert werden, wenn der Zahnarzt wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern oder Assistenten verletzt hat.
 
-Der Zahnarzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig
-sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und
-vorwiegend selber in der Praxis arbeitet.
-2
+###### Art. 21 \* …
 
-Die Auskündigung darf zu keinen Täuschungen Anlass geben.
-Art. 17
+###### Art. 22 Fortführung der Praxis im Todesfall
 
-Krankengeschichte
+<sup>1</sup> Die Erben eines verstorbenen Zahnarztes sind berechtigt, dessen Praxis mit Bewilligung des Departementes durch eine gemäss Art. 10 und 11 des Gesetzes zur Vertretung befugte Person während sechs Monaten weiterführen zu lassen. Diese Frist kann aus wichtigen Gründen verlängert werden, sofern der Vertreter ein eidgenössisch diplomierter oder gleichgestellter Zahnarzt ist.
 
-Der Zahnarzt führt über die Patienten eine Krankengeschichte. Sie gibt Auskunft
-über die Diagnose, Behandlung und verordnete Heilmittel. Sie muss während mindestens zehn Jahren aufbewahrt werden. In begründeten Fällen kann der Kantonsarzt im Einvernehmen mit dem Departement und gegen Übernahme der Kosten die
-amtliche Aufbewahrung verfügen.
+# V. Apotheker
 
-1 Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
+###### Art. 23 \* …
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
+###### Art. 24 \* …
 
-811.001
+###### Art. 25 Stellvertreter \*
 
-Art. 181
-1
+<sup>1</sup> Als Stellvertreter wird zugelassen, wer:
 
-Ist ein praktizierender Zahnarzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert,
-seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement
-auf seine Verantwortung vertreten zu lassen.
+- a) die Voraussetzungen für die selbstständige Berufsausübung erfüllt;
+- b) \* …
+- c) \* …
 
-Stellvertreter
+<sup>2</sup> Der Stellvertreter nimmt die gleiche fachliche Verantwortung wie der Apotheker wahr.
 
-2
+###### Art. 26 Verweigerung
 
-Als Stellvertreter wird zugelassen, wer die Voraussetzungen für die selbstständige
-Berufsausübung erfüllt.
-3
+<sup>1</sup> Die Zulassung kann verweigert werden, wenn der Apotheker wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern verletzt hat.
 
-Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des Departementes einzuholen.
-Art. 19
-1
+###### Art. 27 \* …
 
-Praxisberechtigte Zahnärzte können unter Meldung an das Departement auf ihre
-Verantwortung Assistenten anstellen, sofern diese die an einen Vertreter gestellten
-Anforderungen gemäss Art. 10 und 11 des Gesetzes erfüllen.
+###### Art. 28 Einbezug einer Drogerie
 
-Assistenten
+<sup>1</sup> Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie geführt werden.
 
-2
+###### Art. 29 Anwesenheit
 
-Studierende der Zahnheilkunde dürfen höchstens auf die Dauer von sechs Monaten angestellt werden.
-Art. 20
-Die Zulassung oder Bewilligung kann verweigert werden, wenn der Zahnarzt wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern
-oder Assistenten verletzt hat.
+<sup>1</sup> Der verantwortliche Apotheker oder sein Stellvertreter hat in der Regel während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu sein.
 
-Verweigerung
+###### Art. 30 Überwachung
 
-Art. 212
-Art. 22
-Die Erben eines verstorbenen Zahnarztes sind berechtigt, dessen Praxis mit Bewilligung des Departementes durch eine gemäss Art. 10 und 11 des Gesetzes zur
-Vertretung befugte Person während sechs Monaten weiterführen zu lassen. Diese
-Frist kann aus wichtigen Gründen verlängert werden, sofern der Vertreter ein eidgenössisch diplomierter oder gleichgestellter Zahnarzt ist.
+<sup>1</sup> Der Apotheker überwacht:
 
-1 Abgeändert (Marginalie) durch StKB vom 16. August 2004.
-2 Aufgehoben durch StKB vom 16. August 2004.
+- a) Herstellung und Abgabe von Arzneimitteln im Bereich der Rezeptur;
+- b) Abgabe apothekenpflichtiger Arzneimittel;
+- c) Beratung über Arzneimittel.
 
-Fortführung der
-Praxis im Todesfall
+###### Art. 31 Rezept Ausführung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+<sup>1</sup> Ärztliche, zahnärztliche und tierärztliche Rezepte dürfen nur von Apotheken ausgeführt werden. Besondere Bestimmungen des Tierarzneimittelrechts des Bundes bleiben vorbehalten. \*
 
-811.001
+<sup>2</sup> Das Rezept bedarf folgender Angaben:
 
-6
+- a) Name, Praxisadresse und eigenhändige Unterschrift des Arztes oder Zahnarztes;
+- b) Name und Jahrgang des Patienten;
+- c) Art und Menge sowie Dosierungsvorschriften des verordneten Arzneimittels;
+- d) Datum.
 
-V. Apotheker
+###### Art. 32 Etikettierung
 
-Art. 231
-Art. 242
-Art. 253
-Stellvertreter
+<sup>1</sup> Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen des Arztes nicht in der Originalpackung abgegeben, so ist die Verpackung mit folgenden Angaben zu versehen:
 
-1
+- a) Name und Adresse der Apotheke;
+- b) Name des Patienten;
+- c) ärztliche Gebrauchsanweisung;
+- d) Rezeptnummer oder Chargennummer;
+- e) soweit notwendig Verfalldatum und Aufbewahrungshinweise;
+- f) Abgabedatum.
 
-Als Stellvertreter wird zugelassen, wer:
-a.
-die Voraussetzungen für die selbstständige Berufsausübung erfüllt;
-2
+###### Art. 33 Wiederholung
 
-Der Stellvertreter nimmt die gleiche fachliche Verantwortung wie der Apotheker
-wahr.
-Art. 26
-Verweigerung
+<sup>1</sup> Das Rezept kann wiederholt ausgeführt werden. Der Apotheker gibt bei jeder Ausführung an:
 
-Die Zulassung kann verweigert werden, wenn der Apotheker wiederholt oder in
-schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern verletzt hat.
-Art. 274
-Art. 28
+- a) Name und Adresse der Apotheke;
+- b) Menge des Arzneimittels;
+- c) Datum.
 
-Einbezug einer
-Drogerie
+<sup>2</sup> Die Wiederholung ist unzulässig, wenn:
 
-Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie geführt
-werden.
-Art. 29
+- a) der Arzt die Wiederholung durch schriftlichen Vermerk ausschliesst;
+- b) Betäubungsmittel oder verschärft rezeptpflichtige Arzneimittel abgegeben werden.
 
-Anwesenheit
+<sup>3</sup> Lassen Wiederholungen auf Missbrauch schliessen, so setzt der Apotheker den Arzt in Kenntnis.
 
-Der verantwortliche Apotheker oder sein Stellvertreter hat in der Regel während der
-Öffnungszeiten des Betriebes oder der Praxis anwesend zu sein.
-Art. 30
+###### Art. 34 Sicherheitsmassnahme
 
-Überwachung
+<sup>1</sup> Rezepte für Mittel, die der verschärften Rezeptpflicht unterstehen oder nach Anordnung des Arztes nicht wiederholt abgegeben werden dürfen, sind zurückzubehalten oder zu entwerten.
 
-Der Apotheker überwacht:
-a. Herstellung und Abgabe von Arzneimitteln im Bereich der Rezeptur;
-b. Abgabe apothekenpflichtiger Arzneimittel;
-c. Beratung über Arzneimittel.
+<sup>2</sup> Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
 
-1 Aufgehoben durch StKB vom 16. August 2004.
-2 Aufgehoben durch StKB vom 16. Dezember 2008 (Inkrafttreten: 1. Januar 2009)
-3 Abgeändert (Abs. 1 lit. c und Marginalie) durch StKB vom 16. August 2004. Abs. 1 lit. b und c aufgehoben durch StKB vom 16. Dezember 2008 (Inkrafttreten: 1. Januar 2009).
-4 Aufgehoben durch StKB vom 16. Dezember 2008 (Inkrafttreten: 1. Januar 2009).
+# VI. Gesundheitspolizeiliche Organe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-7
+###### Art. 35 Kantonsarzt / Kantonsapotheker / Kantonstierarzt / Kantonschemiker
 
-811.001
+<sup>1</sup> Die Aufgaben und Kompetenzen des Kantonsarztes, Kantonsapothekers, Kantonstierarztes und des Kantonschemikers werden in einem separaten Beschluss geregelt.
 
-Art. 311
-1
+<sup>2</sup> Das Departement kann im Rahmen seiner Zuständigkeit den Organen der Gesundheitspolizei selbstständige Befugnisse übertragen.
 
-Ärztliche, zahnärztliche und tierärztliche Rezepte dürfen nur von Apotheken ausgeführt werden. Besondere Bestimmungen des Tierarzneimittelrechts des Bundes
-bleiben vorbehalten.
+# VII. Schlussbestimmung
 
-Rezept Ausführung
+###### Art. 36 \* …
 
-2
+###### Art. 37 Inkrafttreten
 
-Das Rezept bedarf folgender Angaben:
-a. Name, Praxisadresse und eigenhändige Unterschrift des Arztes oder Zahnarztes;
-b. Name und Jahrgang des Patienten;
-c. Art und Menge sowie Dosierungsvorschriften des verordneten Arzneimittels;
-d. Datum.
-Art. 32
-Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen des Arztes nicht in
-der Originalpackung abgegeben, so ist die Verpackung mit folgenden Angaben zu
-versehen:
-a. Name und Adresse der Apotheke;
-b. Name des Patienten;
-c. ärztliche Gebrauchsanweisung;
-d. Rezeptnummer oder Chargennummer;
-e. soweit notwendig Verfalldatum und Aufbewahrungshinweise;
-f. Abgabedatum.
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Etikettierung
+cGS -
 
-Art. 33
-1
+# Änderungstabelle – Nach Beschluss
 
-Das Rezept kann wiederholt ausgeführt werden. Der Apotheker gibt bei jeder Ausführung an:
-a. Name und Adresse der Apotheke;
-b. Menge des Arzneimittels;
-c. Datum.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 27.06.2000 | 27.06.2000 | Erlass | Erstfassung | - |
+| 16.08.2004 | 16.08.2004 | Ingress | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 2 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 3 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 3 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 4 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 5 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 6 Abs. 3 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 7 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 8 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 11 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 12 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 16 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 18 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 21 | aufgehoben | - |
+| 16.08.2004 | 16.08.2004 | Art. 23 | aufgehoben | - |
+| 16.08.2004 | 16.08.2004 | Art. 25 | Titel geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 25 Abs. 1, c) | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 36 | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 3 | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 24 | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 25 Abs. 1, b) | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 25 Abs. 1, c) | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 27 | aufgehoben | - |
+| 16.12.2008 | 01.01.2009 | Art. 31 Abs. 1 | geändert | - |
+| 24.05.2016 | 24.05.2016 | Art. 5 | geändert | - |
 
-Wiederholung
+# Änderungstabelle – Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 27.06.2000 | 27.06.2000 | Erstfassung | - |
+| Ingress | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 2 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 3 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 3 | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 3 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 4 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 5 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 5 | 24.05.2016 | 24.05.2016 | geändert | - |
+| Art. 6 Abs. 3 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 7 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 8 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 11 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 12 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 16 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 18 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 21 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
+| Art. 23 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
+| Art. 24 | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 25 | 16.08.2004 | 16.08.2004 | Titel geändert | - |
+| Art. 25 Abs. 1, b) | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 25 Abs. 1, c) | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 25 Abs. 1, c) | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 27 | 16.12.2008 | 01.01.2009 | aufgehoben | - |
+| Art. 31 Abs. 1 | 16.12.2008 | 01.01.2009 | geändert | - |
+| Art. 36 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
 
-Die Wiederholung ist unzulässig, wenn:
-a. der Arzt die Wiederholung durch schriftlichen Vermerk ausschliesst;
-b. Betäubungsmittel oder verschärft rezeptpflichtige Arzneimittel abgegeben werden.
-3
-
-Lassen Wiederholungen auf Missbrauch schliessen, so setzt der Apotheker den
-Arzt in Kenntnis.
-Art. 34
-1
-
-Rezepte für Mittel, die der verschärften Rezeptpflicht unterstehen oder nach Anordnung des Arztes nicht wiederholt abgegeben werden dürfen, sind zurückzubehalten oder zu entwerten.
-1 Ergänzt Abs. 1 durch StKB vom 16. Dezember 2008 (Inkrafttreten: 1. Januar 2009).
-
-Sicherheitsmassnahme
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-811.001
-
-8
-
-2
-
-Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
-VI. Gesundheitspolizeiliche Organe
-
-Art. 35
-Kantonsarzt/Kantonsapot
-heker/
-Kantostierarzt/
-Kantonschemiker
-
-1
-
-Die Aufgaben und Kompetenzen des Kantonsarztes, Kantonsapothekers, Kantonstierarztes und des Kantonschemikers werden in einem separaten Beschluss geregelt.
-2
-
-Das Departement kann im Rahmen seiner Zuständigkeit den Organen der Gesundheitspolizei selbstständige Befugnisse übertragen.
-VII. Schlussbestimmung
-
-Art. 361
-Art. 37
-Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
-
-1 Aufgehoben durch StKB vom 16. August 2004.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
