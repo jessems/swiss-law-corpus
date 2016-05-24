@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45.05"
 title: "Règlement sur les activités admissibles en zone industrielle ou de développement industriel, respectivement en zone de développement d'activités mixtes"
 lang: "fr"
-version: "2014-12-17"
-source: "https://www.lexfind.ch/tolv/180182/fr"
+version: "2016-05-25"
+source: "https://www.lexfind.ch/tolv/180183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31934"
 format: "pdf"
 ---
@@ -52,6 +52,15 @@ disposition par les zones de développement d’activités mixtes. Aucune dérog
 industriel ainsi que les surfaces brutes de plancher industrielles des zones de développement d’activités mixtes.
 4 Des logements ne peuvent être aménagés dans les zones de développement d’activités mixtes que s’ils sont nécessaires à assurer la garde ou la surveillance des bâtiments pour des
 raisons de sécurité ou de salubrité.
+Art. 2A (2) Bâtiments destinés à des tâches publiques de caractère industriel ou artisanal
+1 Sont admissibles en zone industrielle, de développement industriel ou d’activités mixtes les bâtiments et aménagements destinés à des activités publiques fortement gênantes, au
+sens de l’article 43, alinéa 1, lettre d, de l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986, pour autant :
+a) que ces activités présentent un caractère industriel ou artisanal dans leurs modalités d’exploitation;
+b) que les bâtiments et aménagements les abritant soient compatibles avec les entreprises admises dans la zone, voire permettent de développer des synergies avec ces
+entreprises quant à l’utilisation du sol, de l’énergie ou la valorisation des déchets.
+2 En particulier, sont admissibles à ce titre les centres de voirie communaux ou intercommunaux.
+3 Dans les zones de développement industriel ou d’activités mixtes, un pourcentage maximum de surfaces brutes de plancher admissible pour ce type d’affectation est fixé par le plan
+directeur de zone de développement industriel ou d’activités mixtes.
 
 Chapitre II Secteur de haute technologie
 Art. 3 Admissibilité des activités relevant du secteur de haute technologie dans les zones industrielles ou de développement industriel en conformité avec ces zones
@@ -89,6 +98,7 @@ industrielles des zones de développement d’activités mixtes.
 Chapitre IV Dispositions de procédure
 Art. 7 Préavis de la fondation
 Chaque procédure qui requiert la vérification du respect des dispositions prévues par le présent règlement donne lieu à un préavis y relatif de la fondation, laquelle atteste en particulier
+
 à l'autorité chargée de la délivrance des autorisations de construire le respect des quotas de surfaces brutes de plancher fixés aux articles 1 et 2.
 Art. 8 Préavis en matière d'activités tertiaires admissibles dans les zones industrielles ou de développement industriel
 1 Lorsqu'il s'agit de conférer un régime d'exception à des entreprises du secteur tertiaire destinées à offrir divers services aux utilisateurs des zones industrielles, qui nécessite qu'un
@@ -97,7 +107,6 @@ intérêt économique ou social soit établi, la fondation instruit le dossier e
 Art. 9 Gestion des zones de développement d’activités mixtes
 1 La fondation est compétente pour gérer et s'assurer de la répartition des surfaces brutes de plancher dévolues aux activités du secteur secondaire, respectivement aux activités du
 secteur tertiaire, telle que prévue par le plan directeur de zone de développement d'activités mixtes; ledit plan fixe l'échelle de l'application et les modalités de cette répartition. A cette
-
 fin, la fondation est notamment autorisée à exiger de chaque propriétaire ou superficiaire la production d'un état locatif annuel de toutes les surfaces brutes de plancher qu'il exploite en
 sa qualité de bailleur.
 2 Les compétences du département chargé des autorisations de construire demeurent réservées.
@@ -134,8 +143,11 @@ vigueur
 28.08.2013
 
 10.12.2014
+18.05.2016
 
 17.12.2014
+25.05.2016
 
 Modifications :
 1. n. : 3°cons., 9A, 11
+2. n. : 2A
