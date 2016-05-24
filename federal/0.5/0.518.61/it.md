@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2016-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160115-it-pdf-a.pdf"
+version: "2016-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire 
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 15 gennaio 2016)
+(Stato 25 maggio 2016)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
@@ -724,7 +724,7 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 15 gennaio 20167
+Campo d’applicazione il 25 maggio 20167
 Stati partecipanti
 
 Ratifica
@@ -745,29 +745,31 @@ Burkina Faso
 Ceca, Repubblica
 Centrafricana, Repubblica
 Ciad
+Cipro
 Costa d’Avorio
 Costa Rica
 Croazia
-Danimarcaa
+Danimarca a
 Dominica
 Dominicana, Repubblica
 El Salvador
 Estonia
 Finlandia
 Francia
+Georgia
 Germania
 Ghana
 Giamaica
 Giappone
+Grecia
 Grenada
 Guinea
 Guyana
 Irlanda
 Islanda
 Italia
+Lesotho
 Lettonia
-Liberia
-Liechtenstein*
 
 19 marzo
 12 agosto
@@ -784,6 +786,7 @@ Liechtenstein*
 25 settembre
 7 ottobre
 25 marzo
+10 maggio
 26 febbraio
 25 settembre
 2 aprile
@@ -794,19 +797,20 @@ Liechtenstein*
 2 aprile
 2 aprile
 2 aprile
+23 maggio
 2 aprile
 22 dicembre
 3 giugno
 9 maggio
+29 febbraio
 21 ottobre
 21 ottobre
 4 luglio
 2 aprile
 2 luglio
 2 aprile
+25 gennaio
 2 aprile
-21 aprile
-16 dicembre
 
 7
 
@@ -829,6 +833,7 @@ Entrata in vigore
 2014
 2015 A
 2015
+2016
 2015
 2013
 2014
@@ -839,18 +844,19 @@ Entrata in vigore
 2014
 2014
 2014
+2016
 2014
 2015
 2014
 2014
+2016
 2013
 2014
 2013
 2014
 2013
 2014
-2014
-2015
+2016
 2014
 
 24 dicembre
@@ -868,6 +874,7 @@ Entrata in vigore
 24 dicembre
 5 gennaio
 23 giugno
+18 agosto
 27 maggio
 24 dicembre
 24 dicembre
@@ -878,21 +885,22 @@ Entrata in vigore
 24 dicembre
 2 aprile
 24 dicembre
+21 agosto
 24 dicembre
 21 marzo
 24 dicembre
 24 dicembre
+29 maggio
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
-24 dicembre
-20 luglio
+24 aprile
 24 dicembre
 
-RU 2015 595 1291 2733 e 2016 423.
+RU 2015 595 1291 2733, 2016 423 e 1747.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -911,6 +919,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2016
 2015
+2016
 2015
 2014
 2014
@@ -920,6 +929,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
+2014
+2016
+2014
+2016
 2014
 2014
 2016
@@ -929,10 +942,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
-2014
-2014
-2014
-2015
+2016
 2014
 
 0.518.61
@@ -946,6 +956,8 @@ Adesione
 
 Entrata in vigore
 
+Liberia
+Liechtenstein*
 Lituania
 Lussemburgo
 Macedonia
@@ -965,6 +977,7 @@ Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Panama
 Paraguay
+Perù
 Polonia
 Portogallo
 Regno Unito
@@ -988,6 +1001,8 @@ Togo
 Trinidad e Tobago
 Tuvalu
 
+21 aprile
+16 dicembre
 18 dicembre
 3 giugno
 6 marzo
@@ -1004,6 +1019,8 @@ Tuvalu
 2 settembre
 18 dicembre
 
+2015
+2014
 2014
 2014
 2014
@@ -1020,6 +1037,8 @@ Tuvalu
 2014
 2014
 
+20 luglio
+24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
@@ -1036,6 +1055,8 @@ Tuvalu
 24 dicembre
 14 dicembre
 
+2015
+2014
 2014
 2014
 2014
@@ -1055,6 +1076,7 @@ Tuvalu
 18 dicembre
 11 febbraio
 9 aprile
+16 febbraio
 17 dicembre
 25 settembre
 2 aprile
@@ -1081,6 +1103,7 @@ Tuvalu
 2014
 2014
 2015
+2016
 2014
 2014
 2014
@@ -1107,6 +1130,7 @@ Tuvalu
 24 dicembre
 24 dicembre
 8 luglio
+16 maggio
 24 dicembre
 24 dicembre
 24 dicembre
@@ -1133,6 +1157,7 @@ Tuvalu
 2014
 2014
 2015
+2016
 2014
 2014
 2014
@@ -1169,9 +1194,11 @@ Adesione
 
 Ungheria
 Uruguay
+Zambia
 
 2 aprile
 25 settembre
+20 maggio
 
 *
 
@@ -1182,12 +1209,15 @@ Entrata in vigore
 
 2014
 2014
+2016
 
 24 dicembre
 24 dicembre
+18 agosto
 
 2014
 2014
+2016
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
@@ -1218,23 +1248,21 @@ dell’articolo 6 paragrafo 3 si riferisce ad atti commessi sia in conflitti arm
 gravi di cui all’articolo 3 comune alle Convenzioni di Ginevra del 1949 e i crimini di
 guerra descritti come tali da altri accordi di cui gli Stati sono parte: la Convenzione
 IV dell’Aja del 19078 e il relativo regolamento, i protocolli aggiuntivi del 19779 alle
-Convenzioni di Ginevra e lo Statuto di Roma della Corte penale internazionale del
-199810.
 
 8
 9
-10
 
 16
 
 RS 0.515.112
 RS 0.518.521; 0.518.522; 0.518.523
-RS 0.312.1
 
 Commercio delle armi. Tratt.
 
 0.518.61
 
+Convenzioni di Ginevra e lo Statuto di Roma della Corte penale internazionale del
+199810.
 Dichiarazione ad art. 6 par. 3
 La Svizzera ritiene che il termine «conoscenza» dell’articolo 6 paragrafo 3 – tenuto
 conto dell’oggetto e dell’obiettivo del presente Trattato e secondo il significato
@@ -1255,8 +1283,10 @@ ogni Stato Parte indipendentemente dagli obblighi derivanti da un eventuale acco
 di cooperazione in materia di difesa, conformemente alla Convenzione di Vienna del
 196911 sul diritto dei trattati.
 
+10
 11
 
+RS 0.312.1
 RS 0.111
 
 17
