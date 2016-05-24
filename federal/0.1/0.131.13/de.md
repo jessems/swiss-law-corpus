@@ -4,8 +4,8 @@ sr: "0.131.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/120"
 title: "Protokoll Nr. 3 vom 16. November 2009 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder Behörden betreffend Verbünde für euroregionale Zusammenarbeit (VEZ)"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20130301-de-pdf-a.pdf"
+version: "2016-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20160525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20160525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 17. Juni 20112
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 2011
 In Kraft getreten für die Schweiz am 1. März 2013
 
-(Stand am 1. März 2013)
+(Stand am 25. Mai 2016)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Protokoll Nr. 3 zum Europäischen
@@ -46,7 +46,7 @@ in dem Wunsch, den Bedürfnissen der Mitgliedstaaten zu entsprechen, die zur wei
 
 AS 2013 659; BBl 2010 8227
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2013 657
 3
@@ -106,14 +106,7 @@ Umsetzung.
 
 Verbund kann Verträge schliessen, Personal einstellen, bewegliches und
 unbewegliches Vermögen erwerben und vor Gericht stehen.
-
-2
-
-Verbünde für euroregionale Zusammenarbeit (VEZ). Prot. Nr. 3
-
 Art. 3
-
-0.131.13
 
 Mitgliedschaft
 
@@ -121,6 +114,14 @@ Mitgliedschaft
 
 parteien; zu ihnen können auch die betreffenden Mitgliedstaaten des Europarats
 gehören.
+
+2
+
+Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder
+Behörden betreffend VEZ. Prot. Nr. 3
+
+0.131.13
+
 Alle juristischen Personen, die ausdrücklich zur Befriedigung von im öffentlichen
 Interesse liegenden Bedürfnissen errichtet wurden und keinen industriellen oder
 gewerblichen Charakter haben, können Mitglieder werden, sofern:
@@ -166,15 +167,16 @@ die Genehmigung ein, je nachdem, was erforderlich ist.
 5 Die Genehmigung kann verweigert werden, wenn die Mitgliedschaft in dem Ver-
 
 bund eine Verletzung dieses Protokolls oder des innerstaatlichen Rechtes, einschliesslich der Befugnisse und Verantwortlichkeiten der voraussichtlichen Mitglieder, darstellt oder die Mitgliedschaft aus Gründen des öffentlichen Interesses oder
+der öffentlichen Ordnung der betreffenden Vertragspartei nicht gerechtfertigt ist. In
+diesem Fall gibt die Vertragspartei ihre Gründe für die Versagung der Genehmigung
+an.
+
 3
 
 0.131.13
 
 Grenzüberschreitende Zusammenarbeit
 
-der öffentlichen Ordnung der betreffenden Vertragspartei nicht gerechtfertigt ist. In
-diesem Fall gibt die Vertragspartei ihre Gründe für die Versagung der Genehmigung
-an.
 6 Jeder Staat kann durch eine bei der Ratifikation oder zu einem beliebigen späteren
 
 Zeitpunkt zu hinterlegende Erklärung auf das Erfordernis der Information, Notifikation oder Genehmigung nach Absatz 4 im Allgemeinen oder für bestimmte Arten
@@ -219,20 +221,21 @@ Jede Änderung der in Artikel 4 genannten Vereinbarung und jede wesentliche Änd
 Form, wie sie in diesen Artikeln jeweils vorgesehen sind. Wesentliche Satzungsänderungen sind solche, die direkt oder indirekt eine Änderung der Vereinbarung zur
 Folge haben. Die zur Annahme derartiger Änderungen erforderliche Mehrheit wird
 in der Satzung festgelegt.
-
-4
-
-Verbünde für euroregionale Zusammenarbeit (VEZ). Prot. Nr. 3
-
 Art. 7
-
-0.131.13
 
 Aufgaben und Tätigkeitsbereich
 
 1 Der Verbund erfüllt die Aufgaben, die ihm seine Mitglieder übertragen. Diese
 
 Aufgaben stehen im Einklang mit den Zuständigkeiten der Mitglieder nach dem für
+
+4
+
+Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder
+Behörden betreffend VEZ. Prot. Nr. 3
+
+0.131.13
+
 sie geltenden innerstaatlichen Recht und werden sowohl in der Vereinbarung als
 auch in der Satzung aufgeführt.
 2 Der
@@ -287,17 +290,15 @@ liegt, nur beschränkt haftet, können die anderen Mitglieder ihre Haftung in de
 Satzung ebenfalls beschränken.
 5 Ein Staat, in dessen Hoheitsgebiet der Sitz eines Verbunds errichtet werden soll,
 
-kann die Registrierung oder die Veröffentlichung der Gründungsakte eines Ver-
+kann die Registrierung oder die Veröffentlichung der Gründungsakte eines Verbunds untersagen, wenn eines oder mehrere der voraussichtlichen Mitglieder nur
+beschränkt haften.
 
 5
 
 0.131.13
+Art. 10
 
 Grenzüberschreitende Zusammenarbeit
-
-bunds untersagen, wenn eines oder mehrere der voraussichtlichen Mitglieder nur
-beschränkt haften.
-Art. 10
 
 Beilegung von Streitigkeiten
 
@@ -346,14 +347,15 @@ deren Hoheitsgewalt die genannten Körperschaften oder Behörden unterstehen.
 
 öffentliche Ordnung, die öffentliche Sicherheit, die öffentliche Gesundheit oder die
 öffentliche Moral der Staaten, denen seine Mitglieder angehören, oder gegen das
-öffentliche Interesse der genannten Staaten verstossen, so kann die zuständige Be6
+öffentliche Interesse der genannten Staaten verstossen, so kann die zuständige Behörde oder Einrichtung dieser Staaten diese Tätigkeit in ihrem Hoheitsgebiet untersagen oder von den Mitgliedern, die ihrer Hoheitsgewalt unterstehen, den Austritt
+aus dem Verbund verlangen, sofern der Verbund die betreffende Tätigkeit nicht
+6
 
-Verbünde für euroregionale Zusammenarbeit (VEZ). Prot. Nr. 3
+Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder
+Behörden betreffend VEZ. Prot. Nr. 3
 
 0.131.13
 
-hörde oder Einrichtung dieser Staaten diese Tätigkeit in ihrem Hoheitsgebiet untersagen oder von den Mitgliedern, die ihrer Hoheitsgewalt unterstehen, den Austritt
-aus dem Verbund verlangen, sofern der Verbund die betreffende Tätigkeit nicht
 einstellt. Verbote dieser Art dürfen nicht als Mittel zur willkürlichen oder verdeckten Beschränkung der Zusammenarbeit zwischen den Mitgliedern dienen. Die gerichtliche Überprüfung der Entscheidung der zuständigen Behörde oder Einrichtung
 muss möglich sein.
 5 Ungeachtet der Vorschriften über die Auflösung des Verbunds nach Massgabe
@@ -396,6 +398,7 @@ tun.
 3 Der Anhang kann in der vorliegenden Form übernommen oder den Bedürfnissen
 
 der betreffenden Vertragsparteien angepasst werden.
+
 7
 
 0.131.13
@@ -456,7 +459,8 @@ Vorbehalte zu diesem Protokoll sind nicht zulässig.
 
 8
 
-Verbünde für euroregionale Zusammenarbeit (VEZ). Prot. Nr. 3
+Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder
+Behörden betreffend VEZ. Prot. Nr. 3
 
 Art. 18
 
@@ -473,9 +477,9 @@ Art. 19
 
 Unterzeichnung und Inkrafttreten des Protokolls
 
-1 Dieses Protokoll liegt für die Unterzeichnerstaaten des Europäischen Rahmenüber-
+1 Dieses Protokoll liegt für die Unterzeichnerstaaten des Europäischen Rahmen-
 
-einkommens über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder Behörden zur Unterzeichnung auf. Es bedarf der Ratifikation,
+übereinkommens über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder Behörden zur Unterzeichnung auf. Es bedarf der Ratifikation,
 Annahme oder Genehmigung. Ein Unterzeichner dieses Protokolls kann nicht das
 Protokoll ratifizieren, annehmen oder genehmigen, wenn er nicht vorher oder
 gleichzeitig das Europäische Rahmenübereinkommen ratifiziert, angenommen oder
@@ -512,7 +516,6 @@ Eingang der Notifikation beim Generalsekretär folgt.
 
 Rechts- und Geschäftsfähigkeit der Verbünde, die vor der Kündigung errichtet
 wurden, unberührt.
-
 9
 
 0.131.13
@@ -564,11 +567,12 @@ beigetreten ist, beglaubigte Abschriften.
 
 10
 
+Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder
+Behörden betreffend VEZ. Prot. Nr. 3
+
 0.131.13
 
-Verbünde für euroregionale Zusammenarbeit (VEZ). Prot. Nr. 3
-
-Geltungsbereich am 29. Januar 20136
+Geltungsbereich am 25. Mai 20166
 Vertragsstaaten
 
 Ratifikation
@@ -580,6 +584,7 @@ Frankreich
 Schweiz
 Slowenien*
 Ukraine
+Zypern*
 
 8. November 2012
 29. Januar
@@ -589,31 +594,33 @@ Ukraine
 6. September 2011
 20. August
 2012
+17. April
+2014
 
 1. März
 1. Mai
 1. März
 1. März
 1. März
+1. August
 
 2013
 2013
 2013
 2013
 2013
+2014
 
-*
-
-Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2013 659 und 2016 1745. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 11
 
