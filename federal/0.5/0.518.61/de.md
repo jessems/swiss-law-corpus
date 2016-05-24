@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2016-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160115-de-pdf-a.pdf"
+version: "2016-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160525-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 15. Januar 2016)
+(Stand am 25. Mai 2016)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
@@ -767,7 +767,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 15. Januar 201615
+Geltungsbereich am 25. Mai 201615
 Vertragsstaaten
 
 Ratifikation
@@ -787,7 +787,7 @@ Bulgarien
 Burkina Faso
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark a
 Deutschland
 Dominica
 Dominikanische Republik
@@ -795,8 +795,10 @@ El Salvador
 Estland
 Finnland
 Frankreich
+Georgien
 Ghana
 Grenada
+Griechenland
 Guinea
 Guyana
 Irland
@@ -805,14 +807,12 @@ Italien
 Jamaika
 Japan
 Kroatien
+Lesotho
 Lettland
 Liberia
 Liechtenstein*
 Litauen
 Luxemburg
-Mali
-Malta
-Mauretanien
 
 19. März
 2014
@@ -852,9 +852,13 @@ Mauretanien
 2014
 2. April
 2014
+23. Mai
+2016
 22. Dezember 2015
 21. Oktober
 2013
+29. Februar
+2016
 21. Oktober
 2014
 4. Juli
@@ -871,6 +875,8 @@ Mauretanien
 2014
 2. April
 2014
+25. Januar
+2016
 2. April
 2014
 21. April
@@ -879,10 +885,6 @@ Mauretanien
 18. Dezember 2014
 3. Juni
 2014
-3. Dezember 2013
-2. April
-2014
-23. September 2015
 
 24. Dezember 2014
 24. Dezember 2014
@@ -910,7 +912,12 @@ Mauretanien
 2. April
 2014
 24. Dezember 2014
+21. August
+2016
 21. März
+2016
+24. Dezember 2014
+29. Mai
 2016
 24. Dezember 2014
 24. Dezember 2014
@@ -920,23 +927,20 @@ Mauretanien
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-24. Dezember 2014
+24. April
+2016
 24. Dezember 2014
 20. Juli
 2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-22. Dezember 2015
 
 15
 
 16
 
-AS 2015 595 1291 2733 und 2016 423. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 595 1291 2733, 2016 423 und 1747. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.518.61
 
@@ -948,6 +952,9 @@ Ratifikation
 
 Inkrafttreten
 
+Mali
+Malta
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
@@ -963,9 +970,11 @@ Norwegen
 Österreich
 Panama
 Paraguay
+Peru
 Polen
 Portugal
 Rumänien
+Sambia
 Samoa
 San Marino
 Schweden
@@ -988,7 +997,12 @@ Tschechische Republik
 Tuvalu
 Ungarn
 Uruguay
+Vereinigtes Königreich
 
+3. Dezember 2013
+2. April
+2014
+23. September 2015
 23. Juli
 2015
 6. März
@@ -1000,6 +1014,9 @@ Uruguay
 2. September 2014
 18. Dezember 2014
 
+24. Dezember 2014
+24. Dezember 2014
+22. Dezember 2015
 21. Oktober
 2015
 24. Dezember 2014
@@ -1022,10 +1039,14 @@ Uruguay
 2014
 9. April
 2015
+16. Februar
+2016
 17. Dezember 2014
 25. September 2014
 2. April
 2014
+20. Mai
+2016
 3. Juni
 2014
 29. Juli
@@ -1060,6 +1081,8 @@ Uruguay
 2. April
 2014
 25. September 2014
+2. April
+2014
 
 24. Dezember 2014
 22. Oktober
@@ -1070,9 +1093,13 @@ Uruguay
 24. Dezember 2014
 8. Juli
 2015
+16. Mai
+2016
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+18. August
+2016
 24. Dezember 2014
 27. Oktober
 2015
@@ -1100,7 +1127,7 @@ Uruguay
 3. Dezember 2015
 24. Dezember 2014
 24. Dezember 2014
-
+24. Dezember 2014
 17
 
 0.518.61
@@ -1111,19 +1138,21 @@ Vertragsstaaten
 
 Ratifikation
 
-Vereinigtes Königreich
 Zentralafrikanische Republik
+Zypern
 
-2. April
 7. Oktober
+10. Mai
 
 Inkrafttreten
 
-2014
 2015 B
+2016
 
-24. Dezember 2014
 5. Januar
+18. August
+
+2016
 2016
 
 * Vorbehalte und Erklärungen.

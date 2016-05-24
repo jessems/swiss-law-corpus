@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2016-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160115-fr-pdf-a.pdf"
+version: "2016-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20160525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20160525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Instrument de ratification déposé par la Suisse le 30 janvier 2015
 Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 15 janvier 2016)
+(Etat le 25 mai 2016)
 
 Préambule
 Les Etats Parties au présent Traité,
@@ -728,7 +728,7 @@ Fait à New York, le deux avril deux mil treize.
 
 Protection des victimes de la guerre
 
-Champ d’application le 15 janvier 20166
+Champ d’application le 25 mai 20166
 Etats parties
 
 Ratification
@@ -747,17 +747,20 @@ Belize
 Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
+Chypre
 Costa Rica
 Côte d’Ivoire
 Croatie
-Danemarka
+Danemark a
 Dominique
 El Salvador
 Espagne
 Estonie
 Finlande
 France
+Géorgie
 Ghana
+Grèce
 Grenade
 Guinée
 Guyana
@@ -767,12 +770,9 @@ Islande
 Italie
 Jamaïque
 Japon
+Lesotho
 Lettonie
 Libéria
-Liechtenstein*
-Lituanie
-Luxembourg
-Macédoine
 
 22 décembre
 19 mars
@@ -788,6 +788,7 @@ Macédoine
 25 septembre
 2 avril
 3 juin
+10 mai
 25 septembre
 26 février
 2 avril
@@ -798,7 +799,9 @@ Macédoine
 2 avril
 2 avril
 2 avril
+23 mai
 22 décembre
+29 février
 21 octobre
 21 octobre
 4 juillet
@@ -808,12 +811,9 @@ Macédoine
 2 avril
 3 juin
 9 mai
+25 janvier
 2 avril
 21 avril
-16 décembre
-18 décembre
-3 juin
-6 mars
 
 6
 
@@ -835,6 +835,7 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2013
 2015
 2014
@@ -845,7 +846,9 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2015
+2016
 2013
 2014
 2013
@@ -855,12 +858,9 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2014
 2015
-2014
-2014
-2014
-2014
 
 24 décembre
 24 décembre
@@ -876,6 +876,7 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
+18 août
 24 décembre
 27 mai
 24 décembre
@@ -886,7 +887,9 @@ Entrée en vigueur
 24 décembre
 2 avril
 24 décembre
+21 août
 21 mars
+29 mai
 24 décembre
 24 décembre
 24 décembre
@@ -896,12 +899,9 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
+24 avril
 24 décembre
 20 juillet
-24 décembre
-24 décembre
-24 décembre
-24 décembre
 
 2014
 2014
@@ -917,6 +917,7 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2014
 2015
 2014
@@ -928,6 +929,8 @@ Entrée en vigueur
 2014
 2014
 2016
+2016
+2016
 2014
 2014
 2014
@@ -937,14 +940,11 @@ Entrée en vigueur
 2014
 2014
 2014
+2016
 2014
 2015
-2014
-2014
-2014
-2014
 
-RO 2015 595 1291 2733, 2016 423.
+RO 2015 595 1291 2733, 2016 423 1747.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -958,6 +958,10 @@ Ratification
 
 Entrée en vigueur
 
+Liechtenstein*
+Lituanie
+Luxembourg
+Macédoine
 Mali
 Malte
 Maurice
@@ -974,6 +978,7 @@ Paraguay
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
+Pérou
 Pologne
 Portugal
 Roumanie
@@ -998,8 +1003,11 @@ Tchad
 Togo
 Trinité-et-Tobago
 Tuvalu
-Uruguay
 
+16 décembre
+18 décembre
+3 juin
+6 mars
 3 décembre
 2 avril
 23 juillet
@@ -1015,6 +1023,10 @@ Uruguay
 9 avril
 18 décembre
 
+2014
+2014
+2014
+2014
 2013
 2014
 2015
@@ -1030,6 +1042,10 @@ Uruguay
 2015
 2014
 
+24 décembre
+24 décembre
+24 décembre
+24 décembre
 24 décembre
 24 décembre
 21 octobre
@@ -1047,6 +1063,10 @@ Uruguay
 
 2014
 2014
+2014
+2014
+2014
+2014
 2015
 2015
 2014
@@ -1061,6 +1081,7 @@ Uruguay
 2014
 
 18 décembre
+16 février
 17 décembre
 25 septembre
 2 avril
@@ -1085,9 +1106,9 @@ Uruguay
 8 octobre
 25 septembre
 4 septembre
-25 septembre
 
 2014
+2016
 2014
 2014
 2014
@@ -1112,9 +1133,9 @@ Uruguay
 2015
 2013
 2015
-2014
 
 24 décembre
+16 mai
 24 décembre
 24 décembre
 24 décembre
@@ -1139,9 +1160,9 @@ Uruguay
 6 janvier
 24 décembre
 3 décembre
-24 décembre
 
 2014
+2016
 2014
 2014
 2014
@@ -1166,32 +1187,40 @@ Uruguay
 2016
 2014
 2015
+15
+
+0.518.61
+
+Protection des victimes de la guerre
+
+Etats parties
+
+Ratification
+
+Entrée en vigueur
+
+Uruguay
+Zambie
+
+25 septembre 2014
+20 mai
+2016
+
+24 décembre
+18 août
+
 2014
+2016
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
 Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
 Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-
-15
-
-0.518.61
-
-Etats parties
-a
-b
+a Le Traité ne s’applique pas aux îles Féroé et au Groenland.
+b Le Traité ne s’applique pas au Tokélaou.
 
 16
-
-Protection des victimes de la guerre
-
-Ratification
-
-Le Traité ne s’applique pas aux îles Féroé et au Groenland.
-Le Traité ne s’applique pas au Tokélaou.
-
-Entrée en vigueur
 
 Commerce des armes. Tr.
 
