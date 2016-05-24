@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et ses services"
 lang: "fr"
-version: "2016-03-23"
-source: "https://www.lexfind.ch/tolv/178791/fr"
+version: "2016-05-25"
+source: "https://www.lexfind.ch/tolv/178792/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ÉTAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 4, alinéa 6, de la loi sur la santé, du 7 avril 2006, (16)
 arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
@@ -179,8 +180,7 @@ a) autorisation de pratiquer une profession de la santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (15)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
-100 à
-400 F (4)
+100 à 400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -198,10 +198,10 @@ b) autorisation d'exploiter une institution de santé :
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
 2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
 
-200 à
-500 F (1)
+200 à 500 F (1)
 
-c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin 2007 :
+c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin
+2007 :
 1° délivrance de l'autorisation
 
 300 F
@@ -219,8 +219,8 @@ d) autorisation relative à l'utilisation de fluides frigorigènes dans les inst
 100 F (2)
 
 e) médicaments, sang et produits sanguins :
-1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le
-règlement sur les produits thérapeutiques du 22 août 2006
+1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins
+selon le règlement sur les produits thérapeutiques du 22 août 2006
 2° pour le renouvellement ou la modification de l'autorisation précitée
 
 200 F
@@ -259,12 +259,14 @@ h) spécialités de comptoir :
 
 i) inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
 1° par heure d'inspection et par inspecteur
-2° par heure de préparation et de rédaction du rapport
-j) inspections diverses :
 
 250 F
+
+2° par heure de préparation et de rédaction du rapport
+
 250 F (4)
 
+j) inspections diverses :
 par heure d'inspection et par inspecteur
 
 250 F (2)
@@ -353,54 +355,62 @@ et le barème horaire (lettre g)
 2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré
 aux analyses et expertises
 f) affaires vétérinaires :
-1° autorisation de détention d'animaux domestiques ou sauvages
-2° autorisation, décision, test de maîtrise et de comportement canin effectué par le service de la consommation et des affaires vétérinaires, évaluation,
-dispense et intervention prévus par la loi sur les chiens, du 18 mars 2011
+1° test de maîtrise et de comportement et évaluation du comportement des chiens
 
 100 F
-100 F à 5 000 F (8)
 
-3° autorisation, décision et intervention conformément à la loi fédérale sur les épizooties, du 1 er juillet 1966
-
-100 F à 5 000 F
-
-4° autorisation, décision et intervention conformément à la loi fédérale sur la protection des animaux, du 16 décembre 2005
-
-100 F à 5 000 F
-
-5° autorisation de commerce d'animaux, d'exhibition et publicité y relative
-6° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de certificat
-
-100 F à 200 F
-30 F à 90 F
-
-7° retrait d'une autorisation selon le barême horaire (lettre g), mais au minimum
+2° dispense en lien avec les affaires canines
 
 200 F
 
-8° carnet d'attestation de réussite concernant la formation théorique et pratique pour les chiens
+3° autorisation de détention de chiens listés
 
+200 F (+ 30 F pour
+la carte)
+
+4° autorisation en lien avec la loi fédérale sur les épizooties, du 1 er juillet 1966
+
+200 F à 400 F
+
+5° autorisation en lien avec la détention d'animaux domestiques ou sauvages
+
+100 F à 300 F
+
+6° autorisation d'exhibition d'animaux
+
+100 F à 1 000 F
+
+7° décision en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la protection des animaux, du
+
+200 F à 500 F
+
+16 décembre 2005
+8° intervention du service et enquête en lien avec les affaires canines, la loi fédérale sur les épizooties, du 1 er juillet 1966, et/ou la loi fédérale sur la
+
+220 F
+
+protection des animaux, du 16 décembre 2005, au-delà de 2 heures d'intervention, taxation selon le barème horaire (lettre g)
+9° inspection en lien avec la législation sur la protection des animaux selon le barème horaire (lettre g)
+10° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de certificat
+11° carnet d'attestation de réussite concernant la formation théorique et pratique pour les chiens
+
+30 F à 90 F
 25 F
 
-9° contrôle, intervention et décision en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacie vétérinaire, de remise de
+12° contrôle, intervention et décision en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacie vétérinaire, de remise de
 médicament vétérinaire, de pratique interdite ou d'hygiène de la production primaire, examen particulier, épidémiosurveillance, frais de dossiers ou autre
 prestation effectuée à la demande de tiers : selon le barème horaire (lettre g)
-10° autorisation et décision pour la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un commerce
+13° autorisation et décision pour la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un commerce
 zoologique
 
 350 F
 
-11° modification de l'autorisation concernant la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un
+14° modification de l'autorisation concernant la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un
 commerce zoologique
 
 100 F
 
-12° autorisation, préavis, inspection, intervention et mesure conformément à l'ordonnance concernant l'élimination des sous-produits animaux, du 25 mai
-2011
-
-200 F à 2 000 F (10)
-
-13° fourrière cantonale :
+15° fourrière cantonale :
 – taxe d’entrée administrative (séquestre, mesure, levée de corps, etc.)
 40 F
 – taxe de garde de jour
@@ -409,16 +419,16 @@ commerce zoologique
 
 – taxe de transport
 
-50 F
+50 F(16)
 
-les frais vétérinaires, s’il y a lieu, sont facturés à part (6)
 g) le temps consacré, y compris le temps nécessaire au déplacement, à toutes prestations, interventions et contrôles spéciaux, non effectués d'office et ayant
 occasionné plus de travail que les contrôles habituels, ou à des interventions non prévues par le tarif pour le contrôle officiel des denrées alimentaires établi
 par l'Association des chimistes cantonaux de Suisse ou effectuées à la demande de tiers ou aux tâches administratives, est facturé selon le barème horaire
 suivant :(10)
-1° intervention du chimiste cantonal, de son adjoint, du vétérinaire cantonal, du vétérinaire cantonal délégué ou du vétérinaire désigné
+1° intervention du chimiste cantonal, du chimiste cantonal adjoint, du chimiste cantonal délégué, du vétérinaire cantonal, du vétérinaire cantonal délégué ou
+du vétérinaire désigné
 
-200 F (6)
+200 F (16)
 
 2° intervention d’un chef de section ou d'un vétérinaire
 
@@ -447,6 +457,10 @@ suivant :(10)
 8° intervention d'un collaborateur non vétérinaire du secteur affaires vétérinaires
 
 110 F (10)
+
+9° intervention spécifique d’un juriste du département
+
+135 F (16)
 
 h) émoluments divers :
 1° attestations diverses (autres que certificats), par document
@@ -615,10 +629,12 @@ ses services
 22.04.2015
 28.10.2015
 16.03.2016
+18.05.2016
 
 29.04.2015
 01.01.2016
 23.03.2016
+25.05.2016
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -643,3 +659,4 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 13. n.t. : 3A/1
 14. n. : 1/n
 15. n.t. : 1/a 2°, 2/1a 2°
+16. n. : cons., 3/1g 9°; n.t. : 3/1f, 3/1g 1°
