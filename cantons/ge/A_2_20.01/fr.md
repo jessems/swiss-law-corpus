@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/179773/fr"
+version: "2016-05-25"
+source: "https://www.lexfind.ch/tolv/179774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ r) la commission consultative en matière de bourses et prêts d’études;
 s) le conseil consultatif de la culture.
 Art. 4 (23) Département de la sécurité et de l’économie
 Dépendent du département de la sécurité et de l’économie :
-a) (34)
+a) le conseil consultatif de sécurité; (35)
 b) la commission de préavis en matière de médiation civile et pénale;
 c) la commission consultative de sécurité municipale;
 d) la commission d'évaluation de la dangerosité;
@@ -378,6 +378,7 @@ Entrée en vigueur
 17.06.2015
 28.10.2015
 16.12.2015
+18.05.2016
 
 29.08.2012
 01.01.2013
@@ -401,6 +402,7 @@ Entrée en vigueur
 24.06.2015
 01.01.2016
 19.12.2015
+25.05.2016
 
 Modifications :
 1. n. : 7/k
@@ -441,3 +443,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 32. n. : 6/v
 33. n. : 4/hh; n.t. : 4/s
 34. n.t. : 1, 3; a. : 2/d, 4/a, 4/e, 4/m, 5/f, 6/b, 6/s
+35. n. : 4/a
