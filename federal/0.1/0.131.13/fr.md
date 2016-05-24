@@ -4,8 +4,8 @@ sr: "0.131.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/120"
 title: "Protocole n<sup>o</sup> 3 du 16 novembre 2009 à la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales relatif aux Groupements eurorégionaux de coopération (GEC)"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20130301-fr-pdf-a.pdf"
+version: "2016-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20160525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20160525-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,18 +22,18 @@ Approuvé par l’Assemblée fédérale le 17 juin 20111
 Instrument de ratification déposé par la Suisse le 25 octobre 2011
 Entré en vigueur pour la Suisse le 1er mars 2013
 
-(Etat le 1er mars 2013)
+(Etat le 25 mai 2016)
 
 Préambule
-Les Etats membres du Conseil de l’Europe, signataires du présent Protocole no 3 à la
-Convention-cadre européenne sur la coopération transfrontalière des collectivités ou
-autorités territoriales2 (STE no 106),
+Les Etats membres du Conseil de l’Europe, signataires du présent Protocole no 3 à
+la Convention-cadre européenne sur la coopération transfrontalière des collectivités
+ou autorités territoriales2 (STE no 106),
 désireux de faciliter la coopération des collectivités ou autorités territoriales relevant
 d’Etats distincts, dans le respect des structures politiques et administratives des
 Etats, et de leurs engagements internationaux;
 décidés à compléter à cet effet le cadre juridique offert par la Convention-cadre
-européenne sur la coopération transfrontalière des collectivités et autorités territoriales et par ses protocoles du 9 novembre 19953 (STE no 159) et du 5 mai 19984 (STE
-no 169);
+européenne sur la coopération transfrontalière des collectivités et autorités territoriales et par ses protocoles du 9 novembre 19953 (STE no 159) et du 5 mai 19984
+(STE no 169);
 considérant la Déclaration du Troisième Sommet des chefs d’Etat et de gouvernement du Conseil de l’Europe (Varsovie, 16 et 17 mai 2005) et le Plan d’action
 adopté lors du Sommet, qui prévoit le «développement de la coopération transfrontalière, en tant que de besoin»;
 conscients de la différence existant entre les Etats en matière d’organisation politique et administrative des collectivités et autorités territoriales;
@@ -49,7 +49,7 @@ RS 0.131.1
 3
 RS 0.131.11; Prot. add.
 4
-RS 0.131.12; Prot. n° 2.
+RS 0.131.12; Prot. no 2.
 
 1
 
@@ -85,9 +85,9 @@ Personnalité juridique, capacité juridique et droit applicable
 1 Le GEC est doté de la personnalité juridique. Il est régi par le droit de la Partie,
 
 Etat membre du Conseil de l’Europe, dans lequel il a son siège.
-2 Le GEC possède la capacité juridique la plus large reconnue aux personnes mora-
+2 Le GEC possède la capacité juridique la plus large reconnue aux personnes mo-
 
-les par la législation nationale de l’Etat dans lequel il est établi.
+rales par la législation nationale de l’Etat dans lequel il est établi.
 3 Le droit applicable à la personne morale choisie pour le GEC par les membres est
 
 précisé dans l’accord instituant le GEC, sans préjudice des dispositions du présent
@@ -106,16 +106,15 @@ aussi comprendre les Etats membres du Conseil de l’Europe dont relèvent les c
 Peut aussi être membre d’un GEC tout établissement doté de la personnalité morale
 créé pour satisfaire spécifiquement des besoins d’intérêt général ayant un caractère
 autre qu’industriel ou commercial et dont:
+–
 
 2
 
-Groupements eurorégionaux de coopération (GEC). Prot. n° 3
+soit l’activité est financée en majorité par l’Etat, des collectivités ou autorités territoriales, ou de tels établissements;
 
-–
+Groupements eurorégionaux de coopération. Prot. n° 3
 
 0.131.13
-
-soit l’activité est financée en majorité par l’Etat, des collectivités ou autorités territoriales, ou de tels établissements;
 
 –
 
@@ -168,6 +167,9 @@ de coopération.
 7 Cet accord est enregistré ou publié dans l’Etat où le GEC a son siège ainsi que
 
 dans tous les Etats dont relèvent ses membres, conformément aux législations nationales applicables.
+8 Les collectivités ou autorités territoriales membres du GEC informent leurs autori-
+
+tés nationales de la constitution officielle du GEC.
 
 3
 
@@ -175,9 +177,6 @@ dans tous les Etats dont relèvent ses membres, conformément aux législations 
 
 Coopération transfrontalière
 
-8 Les collectivités ou autorités territoriales membres du GEC informent leurs autori-
-
-tés nationales de la constitution officielle du GEC.
 9 L’accord est rédigé dans la(les) langue(s) de l’Etat où le GEC a son siège et dans
 
 les langues des membres, toutes les versions faisant également foi.
@@ -224,23 +223,23 @@ physiques et des personnes morales sous la juridiction des Etats dont ses membre
 relèvent, et dans leur intérêt. Les membres adoptent ou facilitent toutes les mesures
 nécessaires relevant de leurs compétences en vue de garantir la mise en œuvre des
 décisions du GEC.
-3 La mission confiée à un GEC ne concerne pas l’exercice de pouvoirs réglementai-
+3 La mission confiée à un GEC ne concerne pas l’exercice de pouvoirs réglemen-
 
-res. Le GEC ne peut avoir compétence pour prendre des mesures susceptibles
+taires. Le GEC ne peut avoir compétence pour prendre des mesures susceptibles
 d’affecter les droits et libertés des personnes ou pour décider de prélèvements de
 nature fiscale.
 4 Le GEC ne peut pas exercer les compétences des collectivités ou autorités territo-
 
 riales en tant qu’agents de l’Etat dont elles relèvent, sauf lorsqu’il y est dûment
-4
-
-Groupements eurorégionaux de coopération (GEC). Prot. n° 3
-
-0.131.13
-
 autorisé par ce dernier. Il peut exercer les compétences que les Etats membres du
 GEC lui ont confiées.
+4
+
+Groupements eurorégionaux de coopération. Prot. n° 3
+
 Art. 8
+
+0.131.13
 
 Durée
 
@@ -293,6 +292,10 @@ parties peuvent conclure un accord d’arbitrage. Lorsqu’une tierce partie ne 
 pas ou n’a pas son siège sur le territoire d’un Etat membre du Conseil de l’Europe, le
 GEC est tenu de conclure un accord d’arbitrage portant sur l’ensemble des activités
 qu’il exerce avec ladite partie.
+4 Les tierces parties conservent, vis-à-vis des collectivités ou autorités territoriales
+
+pour le compte desquelles le GEC exerce certaines tâches, tous les droits dont elles
+jouiraient si ces tâches n’étaient pas remplies par le GEC.
 
 5
 
@@ -300,10 +303,6 @@ qu’il exerce avec ladite partie.
 
 Coopération transfrontalière
 
-4 Les tierces parties conservent, vis-à-vis des collectivités ou autorités territoriales
-
-pour le compte desquelles le GEC exerce certaines tâches, tous les droits dont elles
-jouiraient si ces tâches n’étaient pas remplies par le GEC.
 5 Dans tous les cas, les droits des personnes physiques et morales incluent le droit de
 
 saisir tous les organes et tribunaux compétents, y compris le droit d’avoir accès à des
@@ -351,18 +350,17 @@ Audit financier
 
 1 La gestion et l’exécution budgétaire du GEC font l’objet d’un audit financier,
 
-conformément à la législation nationale de la Partie où il a son siège. Cet Etat informe sans délai les autres Etats dont relèvent des collectivités ou autorités territoriales
-membres du GEC des résultats de l’audit et des mesures prises à propos du GEC.
+conformément à la législation nationale de la Partie où il a son siège. Cet Etat informe sans délai les autres Etats dont relèvent des collectivités ou autorités territoriales membres du GEC des résultats de l’audit et des mesures prises à propos du
+GEC.
+2 Tout autre Etat impliqué, soit par la participation directe à un GEC, soit par la
 
-6
+participation de ses collectivités ou autorités territoriales ou autres personnes morales mentionnées à l’art. 3, par. 1, peut, sur son territoire uniquement et conformé6
 
-Groupements eurorégionaux de coopération (GEC). Prot. n° 3
+Groupements eurorégionaux de coopération. Prot. n° 3
 
 0.131.13
 
-2 Tout autre Etat impliqué, soit par la participation directe à un GEC, soit par la
-
-participation de ses collectivités ou autorités territoriales ou autres personnes morales mentionnées à l’art. 3, par. 1, peut, sur son territoire uniquement et conformément au droit national applicable, conduire un audit financier du GEC. Le GEC et
+ment au droit national applicable, conduire un audit financier du GEC. Le GEC et
 l’Etat (les Etats) dont relèvent les membres en sont préalablement informés.
 
 Partie II
@@ -410,24 +408,24 @@ Applicabilité d’autres traités
 
 Le présent Protocole n’affecte ni l’applicabilité des traités existant entre les Parties
 dans le domaine de la coopération transfrontalière ou interterritoriale, ni la possibilité pour les Parties qui le souhaitent de conclure de nouveaux traités sur la question.
-
-7
-
-0.131.13
 Art. 16
-
-Coopération transfrontalière
 
 Champ d’application
 
 1 Chaque Etat désigne, dans une déclaration déposée auprès du Secrétaire Général
 
-du Conseil de l’Europe, au moment de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, les catégories de collectivités ou autorités territoriales, et de
+du Conseil de l’Europe, au moment de la ratification, de l’acceptation, de l’appro7
+
+0.131.13
+
+Coopération transfrontalière
+
+bation ou de l’adhésion, les catégories de collectivités ou autorités territoriales, et de
 personnes morales mentionnées à l’art. 3, par. 1, qu’il envisage d’exclure du champ
 du présent Protocole.
-2 Aux fins de l’application du présent Protocole, les collectivités ou autorités publi-
+2 Aux fins de l’application du présent Protocole, les collectivités ou autorités pu-
 
-ques autonomes investies d’un pouvoir législatif propre en vertu de la législation
+bliques autonomes investies d’un pouvoir législatif propre en vertu de la législation
 nationale de la Partie dont elles relèvent sont considérées comme des «collectivités
 ou autorités territoriales», sans préjudice des dispositions du par. 1.
 3 Toute déclaration faite en vertu du par. 1 pourra être modifiée au moyen d’une
@@ -467,20 +465,19 @@ ratification, d’acceptation ou d’approbation.
 par le Protocole, ce dernier entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date de dépôt de son instrument de
 ratification, d’acceptation ou d’approbation.
-
-8
-
-Groupements eurorégionaux de coopération (GEC). Prot. n° 3
-
 Art. 20
-
-0.131.13
 
 Adhésion
 
 1 Après l’entrée en vigueur du présent Protocole, tout Etat qui a adhéré à la Conven-
 
 tion-cadre pourra adhérer également au présent Protocole.
+8
+
+Groupements eurorégionaux de coopération. Prot. n° 3
+
+0.131.13
+
 2 L’adhésion s’effectuera par le dépôt, près le Secrétaire Général du Conseil de
 
 l’Europe, d’un instrument d’adhésion qui prendra effet le premier jour du mois qui
@@ -500,8 +497,7 @@ Art. 22
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe et à tout autre Etat ayant adhéré au Protocole:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe et à tout autre Etat ayant adhéré au Protocole:
 a)
 
 toute signature;
@@ -534,12 +530,6 @@ g)
 
 tout autre acte, notification ou communication ayant trait au présent Protocole.
 
-9
-
-0.131.13
-
-Coopération transfrontalière
-
 En foi de quoi les soussignés, dûment autorisés à cet effet, ont signé le présent
 Protocole.
 Fait à Utrecht, le 16 novembre 2009, en français et en anglais, les deux textes faisant
@@ -548,62 +538,64 @@ l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera co
 certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à tout Etat
 ayant adhéré au présent Protocole.
 (Suivent les signatures)
-
-10
+9
 
 0.131.13
 
-Groupements eurorégionaux de coopération (GEC). Prot. n° 3
+Coopération transfrontalière
 
-Champ d’application le 29 janvier 2013
+Champ d’application le 25 mai 20165
 Etats parties
 
 Ratification
 
 Allemagne
+Chypre*
 France
 Slovénie*
 Suisse
 Ukraine
 
 8 novembre
+17 avril
 29 janvier
 6 septembre
 25 octobre
 20 août
 
-*
-
 Entrée en vigueur
 
 2012
+2014
 2013
 2011
 2011
 2012
 
 1er mars
+1er août
 1er mai
 1er mars
 1er mars
 1er mars
 
 2013
+2014
 2013
 2013
 2013
 2013
 
-Déclarations.
-Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent
-être consultés à l’adresse du site Internet du Conseil de l’Europe:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
-11
+5
 
-0.131.13
+10
 
-12
-
-Coopération transfrontalière
+RO 2013 659, 2016 1745.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).

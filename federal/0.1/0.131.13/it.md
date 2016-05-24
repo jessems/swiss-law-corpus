@@ -4,8 +4,8 @@ sr: "0.131.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/120"
 title: "Protocollo n. 3 del 16 novembre 2009 alla Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali relativo ai gruppi euroregionali di cooperazione (GEC)"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20130301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20130301-it-pdf-a.pdf"
+version: "2016-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/120/20160525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-120-20160525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 17 giugno 20112
 Strumento di ratifica depositato dalla Svizzera il 25 ottobre 2011
 Entrato in vigore per la Svizzera il 1° marzo 2013
 
-(Stato 1° marzo 2013)
+(Stato 25 maggio 2016)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo n. 3 alla
@@ -45,8 +45,7 @@ auspicando di soddisfare le esigenze degli Stati membri che sono risoluti a cons
 
 RU 2013 659; FF 2010 7257
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2013 657
 3
@@ -68,7 +67,7 @@ situazione legislativa, che integra le disposizioni pertinenti del diritto comun
 adottate dalle istituzioni competenti dell’Unione europea,
 hanno convenuto quanto segue:
 
-Parte I
+Parte I:
 Art. 1
 
 Gruppi euroregionali di cooperazione
@@ -357,7 +356,7 @@ Gruppi euroregionali di cooperazione. Prot. n. 3
 
 0.131.13
 
-Parte II
+Parte II:
 Art. 13
 
 Applicazione del Protocollo
@@ -441,7 +440,7 @@ I termini e le definizioni utilizzati nel presente Protocollo hanno lo stesso si
 e le stesse finalità di quelli contenuti nella Convenzione-quadro europea sulla cooperazione transfrontaliera delle collettività o autorità territoriali, nonché nel Protocollo
 addizionale e nel Protocollo n. 2 alla suddetta Convenzione.
 
-Parte III
+Parte III:
 Art. 19
 
 Firma e entrata in vigore del Protocollo
@@ -547,49 +546,58 @@ che abbia aderito al presente Protocollo.
 
 Cooperazione transfrontaliera
 
-Campo d’applicazione il 29 gennaio 2013
-Stati parte
+Campo d’applicazione il 25 maggio 20166
+Stati partecipanti
 
 Ratifica
 
+Cipro*
 Francia
 Germania
 Slovenia*
 Svizzera
 Ucraina
 
+17 aprile
 29 gennaio
 8 novembre
 6 settembre
 25 ottobre
 20 agosto
 
-*
-
-10
-
 Entrata in vigore
 
+2014
 2013
 2013
 2011
 2011
 2012
 
+1° agosto
 1° maggio
 1° marzo
 1° marzo
 1° marzo
 1° marzo
 
-Dichiarazioni.
-Le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+2014
+2013
+2013
+2013
+2013
+2013
 
-2013
-2013
-2013
-2013
-2013
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+
+6
+
+10
+
+RU 2013 659 e 2016 1745.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
