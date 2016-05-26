@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/55/3"
 title: "Organisationsreglement zum Linthkonkordat"
 lang: "de"
-version: "2004-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/55/3/versions/1241/show_as_json"
+version: "2016-05-27"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/55/3/versions/1875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7454"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ VII B/55/3
 
 Organisationsreglement zum Linthkonkordat
 
-Vom 20.11.2003 (Stand 01.01.2004)
+Vom 20.11.2003 (Stand 27.05.2016)
 
 Die Linthkommission,
 
-gestützt auf Artikel 10 Buchstabe c der Interkantonalen Vereinbarung vom 23. November 2000 über das Linthwerk (Linthkonkordat),[^1]
+gestützt auf Artikel 10 Buchstabe b der Interkantonalen Vereinbarung vom 23. Oktober 2000 über das Linthwerk (Linthkonkordat),[^1] \*
 
 verordnet:
 
@@ -32,7 +32,7 @@ verordnet:
 <sup>1</sup> Die Geschäftsführung obliegt den folgenden Organen:
 
 - a. der Linthkommission;
-- b. dem Linthingenieur als Chef der Linthverwaltung.
+- b. \* dem Linthingenieur als operativer Leiter der Linthverwaltung.
 
 # 2. Linthkommission
 
@@ -64,17 +64,25 @@ verordnet:
 
 - 1. Wahl des Präsidenten und des Vizepräsidenten sowie eines Protokollführers;
 - 2. Bezeichnung der Linthverwaltung und Wahl des Linthingenieurs;
-- 3. Genehmigung des Voranschlages, des Investitionsplanes und der Finanzplanung;
-- 4. Verabschiedung des Jahresberichtes und der Jahresrechnung zur Genehmigung durch die Vertragskantone;
+- 3. \* Genehmigung des Voranschlags, des Investitionsplans und der Finanzplanung;
+- 4. \* Verabschiedung des Geschäftsberichts (Jahresbericht, Bilanz und Anhang, Erfolgsrechnung, Prüfbericht der Kontrollstelle) zur Genehmigung durch die Vereinbarungskantone;
+- 4a. \* Verabschiedung des Jahressicherheitsberichts;
 - 5. Erlass von Vorschriften über die Entnahme von Wasser, Kies und Sand sowie von Regeln über die Schifffahrt und die Stationierung von Booten;
 - 6. Erlass einer Gebührenordnung;
-- 7. Entscheid über die Beteiligung des Linthwerks an anderen Unternehmen oder über längerfristige Verbindungen mit anderen Unternehmen;
-- 8. Beschlussfassung über einmalige Ausgaben von mehr als 100'000 Franken oder wiederkehrende Ausgaben von mehr als 5000 Franken;
+- 7. \* Entscheid über die Beteiligung des Linthwerks an öffentlich-rechtlichen Körperschaften, Anstalten, Stiftungen oder Vereine;
+- 8. \* Beschlussfassung über einmalige Ausgaben von mehr als 100 000 Franken oder wiederkehrende Ausgaben von mehr als 10 000 Franken;
 - 9. Abschluss von Verträgen, soweit diese von den Richtlinien abweichen, welche die Linthkommission erlassen hat;
 - 10. Erlass eines Organisationsreglementes;
 - 11. Erlass von Richtlinien im Finanz- und Rechnungswesen sowie im Controlling;
 - 12. Erlass von Richtlinien zur Erteilung von Bewilligungen und Konzessionen (Art. 24 und 25 des Konkordats);
 - 13. Erlass einer Unterschriftenordnung.
+
+<sup>3</sup> Sie hat im Folgenden weitere Aufgaben: \*
+
+- 1. Einbringung in die Siedlungs- und Landschaftsplanung;
+- 2. Einsetzen verschiedener Arbeitsgruppen nach Bedarf;
+- 3. Pflege der institutionellen Verbindung zu den Gemeinden;
+- 4. Öffentlichkeitsarbeit.
 
 ###### Art. 6 Präsidium
 
@@ -88,20 +96,23 @@ verordnet:
 
 ###### Art. 7 Aufgaben und Kompetenzen
 
-<sup>1</sup> Der Linthingenieur führt die Geschäfte und vertritt das Linthwerk nach aussen. Er untersteht der Linthkommission und nimmt an deren Sitzungen mit beratender Stimme teil. Er hat das Recht zur Antragstellung.
+<sup>1</sup> Der Linthingenieur führt die Geschäfte. Er untersteht der Linthkommission und nimmt an deren Sitzungen mit beratender Stimme teil. Er hat das Recht zur Antragstellung. \*
 
 <sup>2</sup> Der Linthingenieur entscheidet über alle Geschäfte, die nicht durch das Konkordat oder die von der Linthkommission erlassenen Reglemente anderen Organen übertragen sind. Er hat insbesondere folgende Pflichten und Befugnisse:
 
 - 1. Gesamtleitung des Linthwerks;
 - 2. Führung des Personals im Rahmen der Personalvorschriften;
 - 3. Vollzug der Beschlüsse der Linthkommission;
-- 4. Ausarbeitung des Voranschlages, der Jahresrechnung und des Jahresberichts;
+- 4. \* Ausarbeitung des Voranschlags und des Geschäftsberichts (Jahresbericht, Bilanz und Anhang, Erfolgsrechnung, Prüfbericht der Kontrollstelle);
+- 4a. \* Ausarbeitung des Jahressicherheitsberichts in Zusammenarbeit mit externen Experten;
 - 5. Öffentlichkeitsarbeit;
-- 6. Erteilung von Bewilligungen und Konzessionen im Rahmen der Richtlinien der Linthkommission;
+- 6. \* Erteilung von Bewilligungen im Rahmen der Richtlinien der Linthkommission;
 - 7. Orientierung der Linthkommission über den Geschäftsgang;
 - 8. Antragstellung für Geschäfte der Linthkommission;
-- 9. Beschlussfassung über einmalige Ausgaben bis 100'000 Franken oder wiederkehrende Ausgaben bis 5000 Franken;
-- 10. Anstellung des Personals im Rahmen der von der Linthkommission erteilten Vorgaben.
+- 9. \* Beschlussfassung über einmalige budgetierte Ausgaben bis 100 000 Franken oder wiederkehrende budgetierte Ausgaben bis 10 000 Franken;
+- 10. \* Anstellung des Personals im Rahmen der von der Linthkommission erteilten Vorgaben;
+- 11. \* Leitung und Schulung der Linthwerkführer;
+- 12. \* Leitung der von der Linthkommission eingesetzten Arbeitsgruppen.
 
 <sup>3</sup> Über ausserordentliche Vorkommnisse hat der Linthingenieur den Präsidenten der Linthkommission unverzüglich zu orientieren.
 
@@ -134,11 +145,43 @@ SBE IX/2 45
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 45 |
+| 17.03.2016 | 27.05.2016 | Ingress | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 2 Abs. 1, b. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 5 Abs. 2, 3. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 5 Abs. 2, 4. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 5 Abs. 2, 4a. | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 5 Abs. 2, 7. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 5 Abs. 2, 8. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 5 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 1 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 4. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 4a. | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 6. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 9. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 10. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 11. | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 2, 12. | eingefügt | SBE 2016 10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2003 | 01.01.2004 | Erstfassung | SBE IX/2 45 |
+| Ingress | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 2 Abs. 1, b. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 5 Abs. 2, 3. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 5 Abs. 2, 4. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 5 Abs. 2, 4a. | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 5 Abs. 2, 7. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 5 Abs. 2, 8. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 5 Abs. 3 | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 7 Abs. 1 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 7 Abs. 2, 4. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 7 Abs. 2, 4a. | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 7 Abs. 2, 6. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 7 Abs. 2, 9. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 7 Abs. 2, 10. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 7 Abs. 2, 11. | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 7 Abs. 2, 12. | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
 
 [^1]: GS VII B/55/2
