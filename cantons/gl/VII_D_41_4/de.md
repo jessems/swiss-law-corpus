@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/41/4"
 title: "Verordnung über die Schifffahrt auf dem Linthkanal"
 lang: "de"
-version: "2004-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/41/4/versions/1243/show_as_json"
+version: "2016-05-27"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/41/4/versions/1873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6986"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/41/4
 
 Verordnung über die Schifffahrt auf dem Linthkanal
 
-Vom 20.11.2003 (Stand 01.01.2004)
+Vom 20.11.2003 (Stand 27.05.2016)
 
 Die Linthkommission,
 
@@ -57,7 +57,7 @@ verordnet:
 
 <sup>1</sup> Die Bewilligungsgebühr beträgt 100 Franken.
 
-# 3. Besondere Verkehrsregeln
+# 3. Besondere Verkehrsregeln für Motorschiffe \*
 
 ###### Art. 6 Höchstgeschwindigkeit
 
@@ -102,7 +102,9 @@ verordnet:
 
 <sup>1</sup> Die zuständigen Polizeiorgane und der Linthingenieur vollziehen diese Verordnung und kontrollieren die Schifffahrt auf dem Linthkanal.
 
-<sup>2</sup> Der Linthingenieur sowie die Schifffahrtskontrolle des zuständigen Uferkantons sind über die Erledigung von Strafverfahren gegen Schiffsführerinnen und Schiffsführer zu orientieren.
+<sup>2</sup> Der Linthingenieur sowie die Schifffahrtskontrolle des zuständigen Uferkantons sind über die Erledigung von Strafverfahren gegen Schiffsführer zu orientieren. \*
+
+<sup>3</sup> Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird verzeigt. \*
 
 ###### Art. 13 Inkrafttreten
 
@@ -115,12 +117,18 @@ SBE IX/2 56
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 56 |
+| 17.03.2016 | 27.05.2016 | Titel 3. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 12 Abs. 2 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 12 Abs. 3 | eingefügt | SBE 2016 10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2003 | 01.01.2004 | Erstfassung | SBE IX/2 56 |
+| Titel 3. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 12 Abs. 2 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 12 Abs. 3 | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
 
 [^1]: GS VII B/55/2
 [^2]: GS VII B/55/4
