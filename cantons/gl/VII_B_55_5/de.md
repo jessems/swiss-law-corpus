@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/55/5"
 title: "Verordnung über die Benutzung der Strassen des Linthwerkes"
 lang: "de"
-version: "2004-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/55/5/versions/1286/show_as_json"
+version: "2016-05-27"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/55/5/versions/1872/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7455"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII B/55/5
 
 Verordnung über die Benutzung der Strassen des Linthwerkes
 
-Vom 20.11.2003 (Stand 01.01.2004)
+Vom 20.11.2003 (Stand 27.05.2016)
 
 Die Linthkommission,
 
@@ -23,7 +23,7 @@ verordnet:
 
 ###### Art. 1 Fahrverbote
 
-<sup>1</sup> Auf den Damm- und Flurstrassen des Linthwerks besteht ein generelles Fahrverbot für Motorfahrzeuge. Ausgenommen davon ist die Gäsistrasse, von Flechsen bis Parkplatz Gäsi (Gemeinde Filzbach).
+<sup>1</sup> Auf den Damm- und Flurstrassen des Linthwerks besteht ein generelles Fahrverbot für Motorfahrzeuge. Ausgenommen davon ist die Gäsistrasse, von Flechsen bis Parkplatz Gäsi (Gemeinde Glarus Nord). \*
 
 <sup>2</sup> Diese Fahrverbote sind entsprechend signalisiert.
 
@@ -35,7 +35,8 @@ verordnet:
 - b. Dienstfahrten von Polizei, Sanität und Schadendiensten;
 - c. Fahrten im Rahmen von Notstandshandlungen;
 - d. Fahrten von Ärzten und Tierärzten in Erfüllung ihrer beruflichen Tätigkeit;
-- e. Dienstfahrten der Pächter und deren Hilfspersonen als Zufahrt zu den land- und forstwirtschaftlichen Grundstücken.
+- e. \* Dienstfahrten der Pächter und deren Hilfspersonen als Zufahrt zu den land- und forstwirtschaftlichen Grundstücken;
+- f. \* Dienstfahrten der Wildhüter, Jagdaufseher, Fischereiaufseher und Förster.
 
 ###### Art. 3 Ausnahmen für bewilligungspflichtige Benützung
 
@@ -65,6 +66,8 @@ verordnet:
 
 <sup>2</sup> Diese Reitverbote sind entsprechend signalisiert.
 
+<sup>3</sup> Der Linthingenieur kann bei ungünstigen Strassenverhältnissen das Reiten für bestimmte Zeiten verbieten oder einschränken. \*
+
 ###### Art. 7 Haftung
 
 <sup>1</sup> Das Linthwerk haftet nicht für Schäden, die bei der Benutzung der Strassen entstanden sind.
@@ -75,9 +78,9 @@ verordnet:
 
 <sup>2</sup> Der Linthingenieur veranlasst die notwendigen Verkehrsbeschränkungen. Die Signalisation erfolgt in Zusammenarbeit mit den Polizeiorganen.
 
-###### Art. 9 Übergangsbestimmung
+<sup>3</sup> Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird verzeigt. \*
 
-<sup>1</sup> Bestehende Fahrbewilligungen behalten ihre Gültigkeit bis 31. Dezember 2004.
+###### Art. 9 \* …
 
 ###### Art. 10 Inkrafttreten
 
@@ -90,12 +93,24 @@ SBE IX/2 59
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 59 |
+| 17.03.2016 | 27.05.2016 | Art. 1 Abs. 1 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 2 Abs. 1, e. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 2 Abs. 1, f. | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 6 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 8 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 9 | aufgehoben | SBE 2016 10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2003 | 01.01.2004 | Erstfassung | SBE IX/2 59 |
+| Art. 1 Abs. 1 | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 2 Abs. 1, e. | 17.03.2016 | 27.05.2016 | geändert | SBE 2016 10 |
+| Art. 2 Abs. 1, f. | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 6 Abs. 3 | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 8 Abs. 3 | 17.03.2016 | 27.05.2016 | eingefügt | SBE 2016 10 |
+| Art. 9 | 17.03.2016 | 27.05.2016 | aufgehoben | SBE 2016 10 |
 
 [^1]: GS VII B/55/2
 [^2]: GS VII B/55/4
