@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.22"
 title: "Gesetz über das Zentrum für Labormedizin"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83710/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/83714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16950"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über das Zentrum für Labormedizin
-vom 26. Januar 2010 (Stand 1. Januar 2011)
+vom 26. Januar 2010 (Stand 1. Juni 2016)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 5. Mai 20091 Kenntnis genommen und
@@ -82,16 +82,16 @@ c) Revisionsstelle.
 Art. 4
 
 Verwaltungsrat
-a) Zusammensetzung
+a) Zusammensetzung und Wahl*
 
 Der Verwaltungsrat setzt sich zusammen aus:
-a) höchstens sechs nach fachlichen Kriterien gewählten Mitgliedern und
-b) einer Vertreterin oder einem Vertreter des zuständigen Departementes.
+a)* höchstens sechs nach fachlichen Kriterien gewählten Mitgliedern. Mitglieder
+anderer Organe des Zentrums für Labormedizin sind nicht wählbar;
+b)* einer Vertreterin oder einem Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher.
 1
 
+Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.*
 2
-
-Der Verwaltungsrat konstituiert sich selbst.
 
 Art. 5
 
@@ -116,22 +116,22 @@ j) erlässt Leistungsbericht und Geschäftsbericht;
 k) schliesst Vereinbarungen mit Dritten ab, soweit nicht nach dem Statut die Geschäftsleitung zuständig ist.
 1
 
+2
+
+320.22
 Art. 6
 
 Geschäftsleitung
 
 Die Geschäftsleitung:
 a) stellt die operative Führung nach Massgabe des Statuts sicher;
-1
-
-2
-
-320.22
 b) erfüllt die Aufgaben, die ihr durch das Statut und ergänzende Anordnungen
 des Verwaltungsrates übertragen sind;
 c) wählt die Mitarbeitenden, soweit nicht nach dem Statut der Verwaltungsrat
 zuständig ist;
 d) erfüllt alle weiteren Aufgaben, die nicht dem Verwaltungsrat zugewiesen sind.
+1
+
 Art. 7
 1
 
@@ -150,9 +150,9 @@ Die Regierung:
 a) legt den Leistungsauftrag fest;
 b) genehmigt das Statut des Zentrums;
 c) übt die Aufsicht über das Zentrum aus;
-d) wählt den Verwaltungsrat;
-e) kann Mitglieder des Verwaltungsrates aus wichtigen Gründen während der
-Amtsdauer abberufen;
+d)* wählt den Verwaltungsrat und bestimmt den Vorsitz;
+e)* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e
+des Personalgesetzes vom 25. Januar 20113 werden sachgemäss angewendet;
 f) bestimmt die Entschädigung der Mitglieder des Verwaltungsrates;
 g) legt Vorgaben über Qualitätssicherung und Controlling fest;
 h) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
@@ -161,6 +161,9 @@ j) legt Vorgaben über die Erstattung des Leistungsberichts fest;
 k) genehmigt den Leistungsbericht.
 1
 
+Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.*
+2
+
 Art. 9
 
 Kantonsrat
@@ -168,21 +171,22 @@ Kantonsrat
 Der Kantonsrat:
 a) übt die Oberaufsicht aus;
 b) genehmigt den Leistungsauftrag;
-c) legt im Rahmen des Staatsvoranschlags Vorgaben für die Erwirtschaftung von
-Überschüssen fest;
-d) nimmt Kenntnis vom Leistungsbericht und vom Geschäftsbericht.
 1
-
-Der Kantonsrat kann anstelle der Festlegung von Vorgaben für die Erwirtschaftung von Überschüssen im Rahmen des Staatsvoranschlags einen Globalkredit beschliessen. Die Bestimmungen des Gesetzes über die Spitalverbunde vom 22. September 20023 über den Globalkredit werden sachgemäss angewendet.
-2
 
 3
 
-sGS 320.2.
+sGS 143.1.
 
 3
 
 320.22
+c)
+
+legt im Rahmen des Staatsvoranschlags Vorgaben für die Erwirtschaftung von
+Überschüssen fest;
+d) nimmt Kenntnis vom Leistungsbericht und vom Geschäftsbericht.
+Der Kantonsrat kann anstelle der Festlegung von Vorgaben für die Erwirtschaftung von Überschüssen im Rahmen des Staatsvoranschlags einen Globalkredit beschliessen. Die Bestimmungen des Gesetzes über die Spitalverbunde vom 22. September 20024 über den Globalkredit werden sachgemäss angewendet.
+2
 
 III. Betrieb
 Art. 10
@@ -227,6 +231,13 @@ betriebswirtschaftlichen Kostenrechnung.
 Verwaltungsrat und zuständiges Departement vereinbaren die Höhe der Abgeltung. Die Regierung entscheidet bei Uneinigkeit.
 3
 
+4
+
+4
+
+sGS 320.2.
+
+320.22
 Art. 13
 1
 
@@ -238,14 +249,10 @@ Die Unterhaltskosten werden bei der Bemessung des Globalkredits angemessen
 berücksichtigt.
 2
 
-4
-
-320.22
-
 IV. Schlussbestimmungen
 Art. 14
 
-4
+5
 
 Art. 15
 
@@ -293,7 +300,7 @@ Das zuständige Departement regelt den Übergang.
 Art. 18
 1
 
-4
+5
 
 Vollzugsbeginn
 
@@ -308,29 +315,106 @@ Die Regierung legt den Vollzugsbeginn dieses Erlasses fest.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 4
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 2
+Art. 8, Abs. 1, d)
+Art. 8, Abs. 1, e)
+Art. 8, Abs. 2
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 45–88
+2016-048
 
 Erlassdatum Vollzugsbeginn
 26.01.2010
 01.01.2011
+04.08.2015
+01.06.2016
+
+2016-048
+2016-048
+2016-048
+2016-048
+2016-048
+2016-048
+
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Änderungstyp
+Grunderlass
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+45–88
+2016-048
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 26.01.2010
 01.01.2011
-
-6
+04.08.2015
+01.06.2016
 
 Bestimmung
 Erlass
+Art. 4
 
-Änderungstyp
-Grunderlass
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
 
-nGS-Fundstelle
-45–88
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 2
+Art. 8, Abs. 1, d)
+Art. 8, Abs. 1, e)
+Art. 8, Abs. 2
+
+6
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+2016-048
+2016-048
+2016-048
+2016-048
+2016-048
+2016-048
