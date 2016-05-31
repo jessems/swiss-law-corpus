@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/99975/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/99979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 400.120
 -1-
 
-Reglement über die Übernahme der Fahrkosten im
+Reglement
+über die Übernahme der Fahrkosten im
 öffentlichen Verkehr der Lernenden und Schüler
 der Sekundarstufe II
 vom 6. Juni 2012
@@ -57,13 +58,13 @@ Ausweise verleihen:
 a) eidgenössisches Berufsattest (EBA);
 b) eidgenössisches Fähigkeitszeugnis (EFZ);
 c) Berufsmaturitätszeugnis;
-d) Fachmittelschulausweis;
 1
 
 In diesem Reglement gilt jede Bezeichnung der Person oder des Status in gleicher Weise für Mann oder Frau.
 
 400.120
--2e) Fachmaturität, für die es eine Ausbildung an einer Vollzeitschule braucht;
+-2d) Fachmittelschulausweis;
+e) Fachmaturität, für die es eine Ausbildung an einer Vollzeitschule braucht;
 f) gymnasiale Maturitätsausweise;
 g) sowie die Vorbereitungs- oder Übergangsjahre der Sekundarstufe II, die
 vom Departement, das für Bildung zuständig ist, bewilligt werden.1
@@ -119,10 +120,10 @@ Schülerlisten fristgerecht. Sie bestätigen die Richtigkeit der Angaben.1
 3
 Die jeweiligen Dienststellen des für Bildung zuständigen Departements
 leiten die Listen mit den Lernenden und Schülern, die eine der unter Art. 3
-Bst. b des vorliegenden Reglements aufgeführten Schulen besuchen, zur
 
 400.120
--3Validierung des Wohnsitzes an die Gemeinden weiter. Für die Überprüfung
+-3Bst. b des vorliegenden Reglements aufgeführten Schulen besuchen, zur
+Validierung des Wohnsitzes an die Gemeinden weiter. Für die Überprüfung
 der Daten gilt als Stichdatum der 31. März des Kalenderjahres.1
 4
 Die jeweiligen Dienststellen des für Bildung zuständigen Departements
@@ -130,10 +131,15 @@ leiten die von den Gemeinden validierten Listen an die für den Verkehr
 zuständige Dienststelle weiter.1
 5
 Die für den Verkehr zuständige Dienststelle überprüft, ob die auf der Liste
-aufgeführten Lernenden und Schüler die in Art. 3 Bst. c des vorliegenden
-Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie berechnet
-die Höhe des Rail-Checks und gibt die Checks in Zusammenarbeit mit den
-Transportunternehmen aus.1
+aufgeführten Lernenden und Schüler, die in Art. 3 Bst. C des vorliegenden
+Reglements beschriebenen Anspruchsvoraussetzungen, erfüllen. Sie erstellt
+einen Gutschein (nachstehend «rail-check») in Zusammenarbeit mit der SBB,
+auf welchem der Wohnort und der Schulort der Berechtigten aufgeführt
+werden.1,4
+6
+Die Berechtigten melden sich an einer Ausgabestelle eines
+Transportunternehmens, welches anschliessend die Berechnung des
+Rail-Checks-Betrag vornimmt.4
 Art. 5
 
 Fahrkosten der Lehrlinge, die überbetriebliche Kurse (üK)
@@ -173,16 +179,16 @@ an die Berechtigten versandt wird. Grundsätzlich kann mit dem Rail-Check
 ein persönliches und nicht-übertragbares Streckenabonnement erworben
 werden.1
 1bis
-Grundsätzlich entspricht die Höhe des Rail-Checks der Hälfte des Betrags
-eines Streckenabonnements 2. Klasse zwischen dem Wohnort und dem
-Schulort, je nach Strecke und öffentlicher Haltestelle, die von der zuständigen
-Dienststelle der Sektion Verkehr berücksichtigt wird. In jedem Fall wird
-maximal die Hälfte eines Generalabonnements 2. Klasse übernommen (Preis
-je nach Altersklasse). Der Restbetrag des Abonnements geht zu Lasten der
-Eltern.1, 2
+Die Höhe des Rail-Checks, berechnet vom Transportunternehmen,
+entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2.
+Klasse zwischen dem Wohnort und dem Schulort. In jedem Fall entspricht der
 
 400.120
--4Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder
+-4Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des
+Berechtigten, einen Generalabonnements 2. Klasse. Die Differenz des
+gewählten Abonnements geht zu Lasten der Eltern.1,2,4
+1ter
+Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder
 zwei – drei Mal pro Jahr einen Blockkurs sowie für Studenten, die während
 der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen,
 können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem
@@ -204,8 +210,9 @@ Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund der
 beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus anderen
 Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten,
 muss der Betrag des Rail-Checks nicht vollständig verwendet werden.1
-1ter
-
+5
+Wird der Rail-Check im Januar ausgestellt, reduziert sich die Höhe des
+Betrags um die Hälfte.4
 Art. 8
 Ausgabedaten der Rail-Checks
 1
@@ -236,7 +243,9 @@ Teilen vom Kanton Wallis und von der Wohnsitzgemeinde des Berechtigten
 Die Gemeinden erhalten von den Transportunternehmen direkt die
 Rechnungen, die nach Schulstufe sortiert sind und die Namen der
 Berechtigten, die aufgewendeten Beträge und die Kaufdaten enthalten. Die
-Gemeinden müssen diese Rechnungen fristgerecht bezahlen und senden ihre
+
+400.120
+-5Gemeinden müssen diese Rechnungen fristgerecht bezahlen und senden ihre
 Anträge auf Überweisung des Kantonsanteils anschliessend an das für
 Bildung zuständige Departement.1
 2bis
@@ -248,9 +257,7 @@ sämtliche
 Rechnungen
 an
 die
-
-400.120
--5Transportunternehmen innerhalb der gegebenen Frist zu bezahlen.
+Transportunternehmen innerhalb der gegebenen Frist zu bezahlen.
 Anfechtungen zum Wohnsitz von Berechtigten müssen nachträglich von den
 betroffenen Gemeinden selbstständig geregelt werden.1
 2ter
@@ -300,14 +307,14 @@ Aufhebung bisherigen Rechts
 Mit diesem Reglement wird der Artikel 30 der Verordnung zum
 Einführungsgesetz des Bundesgesetzes über die Berufsbildung (VOEGBBG)
 aufgehoben.
-Art. 15
+
+400.120
+-6Art. 15
 Rechtsmittel
 Der Entscheid über den Anspruch auf einen Rail-Check kann gemäss den
 Bestimmungen des Gesetzes vom 6. Oktober 1976 über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege mit Beschwerde beim
-
-400.120
--6Staatsrat angefochten werden; dieser entscheidet endgültig.
+Staatsrat angefochten werden; dieser entscheidet endgültig.
 So beschlossen im Staatsrat zu Sitten, den 6. Juni 2012.
 Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
 Der Staatskanzler: Philipp Spörri
@@ -323,6 +330,8 @@ Neuer Titel durch Änderung vom 19.06.2013
 Änderungen vom 28. Mai 2014
 3
 Änderung vom 27. Mai 2015
+4
+Änderung vom 22. Juni 2016
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -336,8 +345,10 @@ Abl. Nr. 26/2013
 Abl. Nr. 26/2013
 Abl. Nr. 23/2014
 Abl. Nr. 23/2015
+Abl. Nr. 27/2016
 
 1.06.2013
 1.06.2013
 01.06.2014
 01.06.2015
+01.06.2016
