@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1987/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-vom 18.09.2001 (Stand 01.01.2016)
+vom 18.09.2001 (Stand 01.06.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -37,21 +37,19 @@ als Verordnung:[^2]
 
 <sup>3</sup> Für das Personal der Gebäudeversicherung gelten die Vorschriften des Personalgesetzes vom 25. Januar 2011.[^3]\*
 
-###### Art. 3 b) Verwaltungskommssion
+###### Art. 3 b) Verwaltungsrat\*
 
-<sup>1</sup> Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern.
+<sup>1</sup> Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern.\*
 
-<sup>2</sup> Sie wählt, mit Ausnahme der Direktion, die Mitarbeitenden mit Leitung eines Sachbereichs und setzt deren Gehalt fest. Sie regelt die Stellvertretung in der Direktion.
+<sup>1<sup>bis</sup></sup> Er kann für bestimmte Aufgaben Ausschüsse einsetzen.\*
 
-###### Art. 4 c) Kontrollstelle
+<sup>2</sup> …\*
 
-<sup>1</sup> Kontrollstelle ist die kantonale Finanzkontrolle.[^4]
+###### Art. 4 c) Revisionsstelle\*
 
-###### Art. 5 d) Regierung
+<sup>1</sup> Revisionsstelle ist die kantonale Finanzkontrolle.[^4]\*
 
-<sup>1</sup> Die Regierung wählt auf Vorschlag der Verwaltungskommission die Direktion und setzt das Gehalt fest.
-
-<sup>2</sup> Sie bestimmt die Entschädigungen der Mitglieder der Verwaltungskommission.
+###### Art. 5\* …
 
 ###### Art. 6 Entschädigung an Staat und Gemeinden\*
 
@@ -395,7 +393,7 @@ als Verordnung:[^2]
 
 ###### Art. 51 Verkehrswertentschädigung\*
 
-<sup>1</sup> Ist ein Gebäude mehr als zur Hälfte zerstört oder beträgt die Schadensumme mehr als Fr. 150 000.–-, wird der anteilige, bei der Gebäudeschätzung festgelegte Verkehrswert entschädigt.\*
+<sup>1</sup> Ist ein Gebäude mehr als zur Hälfte zerstört oder beträgt die Schadensumme mehr als Fr. 150 000.–, wird der anteilige, bei der Gebäudeschätzung festgelegte Verkehrswert entschädigt.\*
 
 <sup>2</sup> …\*
 
@@ -608,6 +606,13 @@ nGS 36–94
 | Art. 1, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 2, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 2, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 3 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.06.2016 |
+| Art. 3, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.06.2016 |
+| Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.06.2016 |
+| Art. 3, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.06.2016 |
+| Art. 4 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.06.2016 |
+| Art. 4, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.06.2016 |
+| Art. 5 | aufgehoben | 2016-021 | 10.11.2015 | 01.06.2016 |
 | Art. 6 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 6, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 7 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
@@ -744,6 +749,13 @@ nGS 36–94
 | 10.11.2015 | 01.01.2016 | Art. 1, Abs. 1 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 2, Abs. 2 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 2, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 3 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 3, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 3, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 4 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 4, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.06.2016 | Art. 5 | aufgehoben | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 6 | Artikeltitel geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 6, Abs. 1 | geändert | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 7 | aufgehoben | 2016-021 |
