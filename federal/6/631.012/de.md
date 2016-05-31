@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160501-de-pdf-a.pdf"
+version: "2016-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2016)
+vom 4. April 2007 (Stand am 1. Juni 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -773,8 +773,8 @@ brutto
 —.10
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093).
-Bereinigt gemäss Ziff. I der V der OZD vom 19. April 2016, in Kraft seit 1. Mai 2016
-(AS 2016 1217).
+Bereinigt gemäss Ziff. I der V der OZD vom 25. Mai 2016, in Kraft seit 1. Juni 2016
+(AS 2016 1605).
 
 2.40
 
@@ -1150,10 +1150,10 @@ frei
 1.50
 frei
 1.50
-7.50
-7.50
 8.––
-7.50
+8.––
+8.––
+8.––
 
 13
 
@@ -1240,21 +1240,17 @@ Grütze und Griess von Mais
 
 4.50
 
-Grütze und Griess von Roggen,
-Mengkorn oder Triticale
+zur menschlichen Ernährung ohne Futtermittelanfall
+Grütze und Griess von Roggen, Meng- zur menschlichen Ernähkorn oder Triticale
+rung ohne Futtermittelanfall
 Grütze und Griess von Hafer
+zur menschlichen Ernährung ohne Futtermittelanfall
 Grütze und Griess von Reis
-Grütze und Griess von anderem
-Getreide
-
 zur menschlichen Ernährung ohne Futtermittelanfall
-zur menschlichen Ernährung ohne Futtermittelanfall
-zur menschlichen Ernährung ohne Futtermittelanfall
-zur menschlichen Ernährung ohne Futtermittelanfall
-zur menschlichen Ernährung ohne Futtermittelanfall
-zu technischen Zwecken
-
+Grütze und Griess von anderem Getrei- zur menschlichen Ernähde
+rung ohne Futtermittelanfall
 Agglomerate in Form von Pellets
+zu technischen Zwecken
 von Weizen
 Agglomerate in Form von Pellets von zu technischen Zwecken
 Roggen, Mengkorn oder Triticale
@@ -1361,7 +1357,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-10.––
+10.60
 —.60
 
 10.—
@@ -1380,10 +1376,8 @@ Anders bearbeitete Körner von Hirse zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
 Anders bearbeitete Körner von Hirse zur menschlichen Ernährung ohne Futtermittelanfall
-Anders bearbeitete Körner,
-zur Herstellung von
+Anders bearbeitete Körner, von Gerste zur Herstellung von
 Nahrungsmitteln mit
-von Gerste
 Futtermittelanfall
 
 40.—
@@ -1407,7 +1401,7 @@ Malz, nicht geröstet, nicht zerkleinert zur menschlichen Ernährung ohne Futter
 40.—
 —.35
 10.—
-13.20
+13.80
 
 10.—
 10.—
@@ -1969,11 +1963,8 @@ Materialien einen Fabrikationsprozess
 durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
 bestimmte Formen für den Einzelverkauf genügt nicht.
 zur Herstellung von
-Fraktionen von Palmöl, nicht
-Speiseölen und -fetten
-chemisch modifiziert, mit einem
-Schmelzpunkt, der über demjenigen
-des Palmöls liegt, raffiniert
+Fraktionen von Palmöl, nicht chemisch modifiziert, mit einem Schmelz- Speiseölen und -fetten
+punkt, der über demjenigen des Palmöls liegt, raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
 Vermischen mit andern Rohstoffen und
@@ -2608,23 +2599,29 @@ Produkten der Tarifnummer 2007
 
 —.10
 
-Aloe Vera
-
 zur Herstellung von
 Grundstoffen zur Weiterverarbeitung
+Traubensaft, nicht eingedickt, nicht
 zur Herstellung von
+gegoren, ohne Zusatz von Alkohol,
 alkoholfreiem Traubensaft
-oder alkoholfreien Mischungen von Traubensaft
+in Behältnissen mit einem Fassungs- oder alkoholfreien Mivermögen von mehr als 3 l
+schungen von Traubensaft
 mit anderen Fruchtsäften
-zur Herstellung von
-Produkten der Tarifnummer 2007
-zur industriellen Weiterverarbeitung
-
-10.—
-
+Andere Säfte als von tropischen Früch- zur Herstellung von
+Produkten der Tarifnumte, ohne Zusatz von Zucker omer 2007
+der anderen Süssstoffen
+zur industriellen WeiterSäfte von tropischen Früchte, ohne
+verarbeitung
+Zusatz von Zucker oder anderen
+Süssstoffen
+Sojasauce
 zur Weiterverarbeitung
 
 10.—
+
+Gewürzsaucen
+
 10.—
 
 Sojaproteinkonzentrat
@@ -2638,33 +2635,6 @@ Sojaproteinkonzentrat
 zu Futterzwecken
 
 —.10
-
-Eiweisshydrolysate und
-Hefeautolysate
-
-zur Weiterverarbeitung
-(Herstellung von Suppenwürzen usw.)
-zur Herstellung
-von Kaugummi
-
-20.—
-
-Verarbeitungsweine, weisse oder rote zur Weiterverarbeitung,
-andere als Herstellung
-von alkoholhaltigen
-Getränken
-Ethylalkohol, nicht denaturiert, mit
-zur Denaturierung durch
-einem Alkoholgehalt von 80 % Vol
-alcosuisse, Profitcenter
-oder mehr
-der Eidg. Alkoholverwaltung
-Weizenkleie
-zu diätetischen Zwecken
-für die menschliche
-Ernährung
-
-4.—
 
 2008.
 2009.
@@ -2713,19 +2683,7 @@ Ernährung
 
 30 10
 
-Traubensaft, nicht eingedickt, nicht
-gegoren, ohne Zusatz von Alkohol,
-in Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-Andere Säfte als von tropischen
-Früchte, ohne Zusatz von Zucker
-oder anderen Süssstoffen
-Säfte von tropischen Früchte, ohne
-Zusatz von Zucker oder anderen
-Süssstoffen
-Sojasauce
-Gewürzsaucen
-
-Nahrungsmittelzubereitungen
+Aloe Vera
 
 Zollansatz
 Fr. je 100 kg
@@ -2735,8 +2693,35 @@ brutto
 
 —.10
 —.10
+10.—
 
 —.10
+
+Eiweisshydrolysate und Hefeautolysa- zur Weiterverarbeitung
+te
+(Herstellung von Suppenwürzen usw.)
+Nahrungsmittelzubereitungen
+zur Herstellung
+von Kaugummi
+
+20.—
+
+Verarbeitungsweine, weisse oder rote zur Weiterverarbeitung,
+andere als Herstellung
+von alkoholhaltigen
+Getränken
+Ethylalkohol, nicht denaturiert, mit
+zur Denaturierung durch
+einem Alkoholgehalt von 80 % Vol
+alcosuisse, Profitcenter
+oder mehr
+der Eidg. Alkoholverwaltung
+Weizenkleie
+zu diätetischen Zwecken
+für die menschliche
+Ernährung
+
+4.—
 
 —.10
 
@@ -2811,8 +2796,7 @@ Windeln und dgl.
 
 —.03
 
-Sulfat-Holzzellstoff, anderer als
-solcher zum Auflösen
+Sulfat-Holzzellstoff, anderer als solcher zum Auflösen
 
 —.10
 
@@ -2908,11 +2892,8 @@ Zuschnitten, sog. hinge lid
 Kraftpappe, einseitig gestrichen
 zur Herstellung von
 Verpackungen
-zum Färben oder BedruHonan- und andere ähnliche
-cken
-ostasiatische Gewebe, ganz aus
-Wildseide, roh, abgekocht oder
-gebleicht
+Honan- und andere ähnliche ostasiati- zum Färben oder Bedrusche Gewebe, ganz aus Wildseide, roh, cken
+abgekocht oder gebleicht
 Kammgarne aus Wolle
 zur Herstellung von
 Kautschukfäden und
@@ -2958,7 +2939,6 @@ Anteil an Baumwolle von
 
 4810.
 5007.
-
 5107.
 
 5205.
@@ -2979,7 +2959,6 @@ Anteil an Baumwolle von
 
 39 10
 20 10
-
 20 92
 
 12 90
@@ -3008,7 +2987,6 @@ brutto
 
 frei
 200.—
-
 —.10
 
 —.10
@@ -3308,10 +3286,9 @@ Heizvorrichtung) der
 Tarifnummer 6301 oder
 von Bettwäsche der
 Tarifnummer 6302
-zur Verwendung in
-Bekleidung aus Vliesstoff aus
+Bekleidung aus Vliesstoff aus Polypro- zur Verwendung in
 Spitälern und Kliniken
-Polypropylen oder Polyethylen,
+pylen oder Polyethylen,
 für den Einmalgebrauch
 zur Verwendung in
 Andere konfektionierte Waren aus
@@ -3323,8 +3300,8 @@ zur Pandemievorsorge
 Masken vom Typ II bzw. Typ IIR
 (Europäische Norm EN14683)
 zum Reissen oder
-Altwaren aus Spinnstoffen, mit
-beträchtlichen Gebrauchsspuren, lose zur Herstellung
+Altwaren aus Spinnstoffen, mit bezur Herstellung
+trächtlichen Gebrauchsspuren, lose
 oder in Ballen, Säcken oder ähnlichen von Putzlappen
 Aufmachungen
 Schuhe
@@ -3365,9 +3342,8 @@ Gold- und Silberschmiedewaren und zum Einschmelzen und
 Teile davon, aus anderen Edelmetal- zur Wiedergewinnung
 len
 von Edelmetallen
-Andere Waren aus Silber, auch
-zum Einschmelzen und
-vergoldet oder platiniert
+Andere Waren aus Silber, auch vergol- zum Einschmelzen und
+det oder platiniert
 zur Wiedergewinnung
 von Edelmetallen
 
