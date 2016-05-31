@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "512.11"
 title: "Verordnung zur eidgenössischen Entsendegesetzgebung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/75434/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/185487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15020"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zur eidgenössischen Entsendegesetzgebung
-vom 16. Dezember 2003 (Stand 1. Januar 2013)
+vom 16. Dezember 2003 (Stand 1. Juni 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -27,8 +27,8 @@ Art. 1
 Tripartite Kommission
 a) Zusammensetzung
 
-Die tripartite Kommission 4 setzt sich aus je drei Vertreterinnen oder Vertretern
-der Arbeitnehmerschaft, der Arbeitgeberschaft und des Kantons zusammen.
+Die tripartite Kommission 4 setzt sich aus je vier Vertreterinnen oder Vertretern
+der Arbeitnehmerschaft, der Arbeitgeberschaft und des Kantons zusammen.*
 1
 
 Art. 2*
@@ -54,8 +54,7 @@ c) Einberufung und Beschlussfähigkeit
 
 Die tripartite Kommission tagt, so oft es die Geschäfte verlangen.
 
-Sie wird durch die Vorsitzende oder den Vorsitzenden oder wenn es wenigstens
-drei Mitglieder verlangen einberufen.
+Sie wird durch die Vorsitzende oder den Vorsitzenden oder wenn es wenigstens vier Mitglieder verlangen einberufen.*
 2
 
 1
@@ -129,27 +128,26 @@ Die Entschädigung der Mitglieder der tripartiten Kommission richtet sich nach
 der Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung vom 10. Februar 1970.8
 1
 
+Art. 9
+
 5
 6
 7
 8
+9
 
 2
+
+9
 
 SR 823.20.
 Art. 360b des BG vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR 220.
 Art. 74 StP, sGS 962.1.
 sGS 145.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 512.11
-Art. 9
-
-9
-
 Art. 10
-
-b) Übergangsbestimmung
-
 1
 
 Die erste Amtsdauer der tripartiten Kommission beginnt am 1. Januar 2004.
@@ -157,13 +155,11 @@ Die erste Amtsdauer der tripartiten Kommission beginnt am 1. Januar 2004.
 Art. 11
 1
 
-9
+b) Übergangsbestimmung
 
 c) Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2004 angewendet.
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 3
 
@@ -172,7 +168,9 @@ Dieser Erlass wird ab 1. Januar 2004 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1
 Art. 2
+Art. 3, Abs. 2
 Art. 5
 Art. 6
 Art. 6, Abs. 1
@@ -185,10 +183,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 39–21
+2016-067
 48–60
+2016-067
 48–60
 43–153
 48–60
@@ -196,7 +198,9 @@ nGS-Fundstelle
 
 Erlassdatum
 16.12.2003
+03.05.2016
 22.01.2013
+03.05.2016
 22.01.2013
 07.10.2008
 22.01.2013
@@ -204,7 +208,9 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2004
+01.06.2016
 01.01.2013
+01.06.2016
 01.01.2013
 keine Angabe
 01.01.2013
@@ -217,6 +223,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 39–21
@@ -225,6 +233,8 @@ nGS-Fundstelle
 48–60
 48–60
 48–60
+2016-067
+2016-067
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -234,6 +244,8 @@ Erlassdatum
 22.01.2013
 22.01.2013
 22.01.2013
+03.05.2016
+03.05.2016
 
 4
 
@@ -244,6 +256,8 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2016
+01.06.2016
 
 Bestimmung
 Erlass
@@ -252,3 +266,5 @@ Art. 2
 Art. 5
 Art. 6, Abs. 1
 Art. 7
+Art. 1, Abs. 1
+Art. 3, Abs. 2
