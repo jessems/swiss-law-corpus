@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/108360/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/108361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. Juni 2015)
+Vom 9. Dezember 1998 (Stand 1. Juni 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19981),
@@ -65,7 +65,8 @@ Amt für Sport
 6.
 Amt für Kultur
 2
-Administrativ zugeteilt ist der Direktion für Bildung und Kultur die Pädagogische Hochschule Zug. *
+Administrativ zugeteilt ist der Direktion für Bildung und Kultur die
+Pädagogische Hochschule Zug. *
 § 4
 Volkswirtschaftsdirektion
 1
@@ -88,7 +89,7 @@ Arbeitslosenkasse
 Amt für Wohnungswesen
 10. Amt für öffentlichen Verkehr
 11. Handelsregisteramt
-12. Amt für wirtschaftliche Landesversorgung
+12. * …
 13. * …
 14. * Amt für Brückenangebote
 2
@@ -220,6 +221,7 @@ Beschluss
 12.05.2015
 12.05.2015
 12.05.2015
+10.05.2016
 
 Inkrafttreten
 01.01.1999
@@ -256,6 +258,7 @@ Inkrafttreten
 01.06.2015
 01.06.2015
 01.06.2015
+01.06.2016
 
 Element
 Erlass
@@ -292,6 +295,7 @@ Erlass
 § 6 Abs. 1, 4.
 § 6 Abs. 1, 5.
 § 6 Abs. 1, 10.
+§ 4 Abs. 1, 12.
 
 Änderung
 Erstfassung
@@ -328,6 +332,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 26, 251
@@ -364,6 +369,7 @@ GS 2014/009
 GS 2015/013
 GS 2015/013
 GS 2015/013
+GS 2016/014
 
 5
 
@@ -383,6 +389,7 @@ Erlass
 § 3 Abs. 2
 § 4 Abs. 1, 5.
 § 4 Abs. 1, 6.
+§ 4 Abs. 1, 12.
 § 4 Abs. 1, 13.
 § 4 Abs. 1, 13.
 § 4 Abs. 1, 14.
@@ -421,6 +428,7 @@ Beschluss
 12.03.2013
 17.12.2002
 17.12.2002
+10.05.2016
 08.06.2004
 30.04.2013
 26.08.2008
@@ -457,6 +465,7 @@ Inkrafttreten
 01.08.2013
 01.01.2003
 01.01.2003
+01.06.2016
 01.01.2004
 04.05.2013
 01.08.2009
@@ -493,6 +502,7 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -529,6 +539,7 @@ GS 2013/009
 GS 2013/009
 GS 27, 611
 GS 27, 611
+GS 2016/014
 GS 28, 107
 GS 2013/014
 GS 29, 899
