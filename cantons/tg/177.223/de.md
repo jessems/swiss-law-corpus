@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/90951/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/90953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung
-vom 21. September 1999 (Stand 1. Januar 2015)
+vom 21. September 1999 (Stand 1. Juni 2016)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -48,8 +48,7 @@ Besoldungsverordnung (RRV BesVO)
 Zuständigkeit, Definitionen
 1 Die Zuständigkeit im Besoldungsbereich richtet sich nach den Bestimmungen der
 Verordnung über die Rechtsstellung des Staatspersonals1), soweit die Besoldungsverordnung2) keine besonderen Regelungen enthält. *
-2 Als Verwaltungseinheiten gelten Departemente, Staatskanzlei, Ämter, Anstalten,
-Kreisämter sowie Gerichte. *
+2 Als Verwaltungseinheiten gelten Departemente, Staatskanzlei, Ämter, Anstalten sowie Gerichte. *
 § 3*
 Personalamt
 1 Das Personalamt berät und erlässt Weisungen zum Vollzug.
@@ -805,7 +804,7 @@ massgebend. Der Regierungsrat legt die Entschädigung auf Antrag des Departement
 …
 
 2. Zentrale Justizinstanzen, Rekurskommissionen,
-Bezirksgerichte und Kreisämter *
+Bezirksgerichte, Friedensrichter- und Betreibungsämter *
 2.1. Allgemeine Bestimmungen
 § 70
 Geschäftslast, Stundenansätze
@@ -818,25 +817,19 @@ gemäss dem altersabhängigen Stundenteiler festgelegt. *
 Weiteres Personal
 1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Berücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
 2 Die entsprechenden Stellen werden in den Stellenplan aufgenommen und zugeordnet.
+§ 72 *
+
+…
+
+§ 73 *
+
+…
 
 21
 
 177.223
 
 Besoldungsverordnung (RRV BesVO)
-
-§ 72
-Besoldung während der Einführung in das Amt
-1 Die persönliche Besoldung gewählter Kreisbeamtinnen und -beamter, die vor ihrem Amtsantritt auf einem Kreisamt eingeführt werden, wird vom Departement für
-Justiz und Sicherheit festgesetzt. Sie darf 94 % des Minimums der für das Amt
-massgebenden Besoldungsklasse nicht überschreiten.
-2 Erfolgt die Einführung nach dem Amtsantritt nicht auf dem eigenen Kreisamt der
-Amtsinhaberin oder des -inhabers, besteht nur Anspruch auf die Besoldung gemäss
-Absatz 1.
-§ 73
-Kombinationsämter
-1 Bei Kombinationsämtern darf die Summe der Besoldungsteile aus den einzelnen
-Ämtern die höchstmögliche Besoldung eines Einzelamtes nicht überschreiten.
 
 2.2. Bezirksgerichte
 § 74 *
@@ -866,24 +859,14 @@ Richtern festgesetzt.
 
 …
 
-22
-
-Besoldungsverordnung (RRV BesVO)
-
-177.223
-
 2.4. Grundbuchämter und Notariate
-§ 80
-Zuordnung
-1 Grundbuchverwalterinnen und -verwalter, Notarinnen und Notare werden vom Departement für Justiz und Sicherheit im Rahmen der Richtpositionskette «Abteilungsleiter» eingereiht.
-§ 81
-Personal
-1 Das Personal der Grundbuchämter und Notariate wird den einzelnen Ämtern vom
-Inspektorat zugeteilt und nach den gleichen Grundsätzen wie das Personal der
-Zentralverwaltung zugeordnet.
-2 Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des Grossen
-Rates1) werden auf Vorschlag der leitenden Amtspersonen der Grundbuchämter und
-Notariate vom Inspektorat vorgenommen.
+§ 80 *
+
+…
+
+§ 81 *
+
+…
 
 2.5. Friedensrichter- und Betreibungsämter
 § 82
@@ -892,41 +875,39 @@ Zuordnung Betreibungsamt
 2 … *
 § 83
 Zuordnung Friedensrichteramt
-1 Die Besoldung der Friedensrichterinnen und -richter erfolgt nach der Anzahl der
-eingegangenen Vorstandsbegehren.
-2 Die Grundbesoldung beträgt jährlich Fr. 4 200.– und umfasst die Erledigung von
-20 Begehren. Für jedes weitere erledigte Begehren wird ein Betrag von Fr. 210.–
-ausgerichtet. *
-3 Die Grundbesoldung wird jeweils Ende Januar oder am Ende des auf den Stellenantritt folgenden Monats ausbezahlt. Die Auszahlung der von den weiteren Vorstandsbegehren abhängigen Besoldung erfolgt nach Abrechnung im Folgemonat. *
+1 Friedensrichterinnen und Friedensrichter werden vom Departement für Justiz und
+Sicherheit im Rahmen der Richtpositionskette «Fachexperte» eingereiht. *
 
-1)
-
-177.22
-
-23
-
-177.223
+22
 
 Besoldungsverordnung (RRV BesVO)
 
-§ 84
-Konkursentschädigung
-1 Die Konkursarbeiten der Betreibungsbeamtinnen und -beamten werden entsprechend dem zeitlichen Aufwand im Stundenlohn nach dem Ansatz von 145 % der Besoldungsklasse 17 entschädigt. Bei Personen mit einem Beschäftigungsgrad von
-100 % kommt der Stundenteiler für Überstunden zur Anwendung.
-§ 85
-Gebühren und Auslagen
-1 Die von den Friedensrichter- und Betreibungsämtern erhobenen Gebühren und in
-Rechnung gestellten Auslagen, insbesondere für die Zustellung von Zahlungsbefehlen und anderen Urkunden an Schuldner, Gläubiger und weitere Adressaten, sowie
-die Telefon- und Wegentschädigungen sind dem Kanton abzuliefern.
-2 Betreibungsbeamtinnen und -beamten, Friedensrichterinnen und -richter und deren
-Angestellte haben Anspruch auf Ersatz ihrer Auslagen gemäss dieser Verordnung.
+177.223
+
+Die Geschäftslast der Friedensrichterinnen und Friedensrichter richtet sich nach der
+Anzahl der Schlichtungsverfahren. Grundlage bildet der Jahresdurchschnitt der letzten Legislaturperiode. 475 Schlichtungsverfahren entsprechen 100 Stellenprozenten.
+Das Ergebnis wird auf 5 % auf- oder abgerundet. Die Geschäftslast wird alle vier
+Jahre zu Beginn einer neuen Legislaturperiode aufgrund der Durchschnittszahlen der
+letzten Legislaturperiode neu festgelegt. *
+3 … *
+2
+
+§ 84 *
+
+…
+
+§ 85 *
+
+…
+
 § 86
 Personal
 1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Konkursamt
-zugeteilt und nach den gleichen Grundsätzen wie das Personal der Zentralverwal tung zugeordnet.
+und Betreibungsinspektorat zugeteilt und nach den gleichen Grundsätzen wie das
+Personal der Zentralverwaltung zugeordnet. *
 2 Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des Grossen
 Rates1) werden auf Vorschlag der leitenden Amtspersonen der Betreibungsämter
-vom Konkursamt vorgenommen.
+vom Inspektorat vorgenommen. *
 
 3. Übergangs- und Schlussbestimmungen
 § 87
@@ -940,34 +921,54 @@ vom Konkursamt vorgenommen.
 § 89
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates zur Besoldungsverordnung vom 4. Dezember 1990 wird aufgehoben.
-
-1)
-2)
-
-24
-
-177.22
-Änderung bisherigen Rechtes, ABl. 2008, Seite 2732, in Kraft gesetzt auf den 1. Januar
-2009.
-
-Besoldungsverordnung (RRV BesVO)
-
-177.223
-
 § 90 *
 Übergangsrecht
 1 Allfällige in Anstellungsentscheiden und Arbeitsverträgen zugesicherte Ansprüche
 im Zusammenhang mit Entschädigungen für Auslagen zu dienstlichen Zwecken
 werden unter Wahrung der entsprechenden Kündigungsfristen den ab 1. Dezember 2006 geltenden Entschädigungsregelungen angepasst.
+1)
+2)
+
+177.22
+Änderung bisherigen Rechtes, ABl. 2008, Seite 2732, in Kraft gesetzt auf den 1. Januar
+2009.
+
+23
+
+177.223
+
+Besoldungsverordnung (RRV BesVO)
+
 § 90a * Übergangsrecht
 1 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
 dem 1. Juli 2005 antreten, richtet sich der Anspruch während der ganzen Dauer des
 Urlaubes nach bisherigem Recht.
+§ 90b * Übergangsrecht Grundbuchämter und Notariate
+1 Für die Grundbuchverwalterinnen und -verwalter sowie die Notarinnen und Notare,
+die vor dem 1. Juni 2016 ein Grundbuchamt und Notariat geleitet haben, wird die
+bisherige Besoldung bis zum 31. Dezember 2016 als Besitzstand per 1. Januar 2016
+gewährleistet.
+2 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 keine Leitung
+eines Grundbuchamtes und Notariates übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 21 bei 148 % eingereiht.
+3 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
+Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
+4 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
+Funktion und der allgemein gültigen Regelung.
+§ 90c *
+Übergangsrecht Friedensrichter- und Betreibungsämter
+1 Für die Betreibungsbeamtinnen und -beamten sowie die Friedensrichterinnen und
+-richter, die vor dem 1. Juni 2016 ein Betreibungsamt oder ein Friedensrichter- und
+Betreibungsamt geleitet haben, wird die bisherige Besoldung bis zum 31. Dezember 2021 als Besitzstand per 1. Januar 2016 gewährleistet, sofern sie ab dem
+1. Juni 2016 keine Leitung eines Betreibungsamtes oder die Funktion als Friedensrichterin oder -richter übernehmen.
+2 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
+Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
+3 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
+Funktion und der allgemein gültigen Regelung.
 § 91
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-25
+24
 
 177.223
 
@@ -982,6 +983,7 @@ Erlass
 § 1a Abs. 1
 §2
 § 2 Abs. 1
+§ 2 Abs. 2
 § 2 Abs. 2
 §3
 § 7 Abs. 3
@@ -1017,9 +1019,6 @@ Titel 1.2.4.
 § 43 Abs. 2
 § 47 Abs. 1, 1.
 § 47 Abs. 1, 2.
-§ 47 Abs. 1, 3.
-
-26
 
 Beschluss
 21.09.1999
@@ -1030,6 +1029,7 @@ Beschluss
 05.12.2000
 25.05.2004
 23.11.2010
+12.01.2016
 25.05.2004
 25.09.2012
 09.11.1999
@@ -1064,7 +1064,6 @@ Beschluss
 25.05.2004
 27.11.2007
 27.11.2007
-27.11.2007
 
 Inkrafttreten
 01.01.2000
@@ -1075,6 +1074,7 @@ Inkrafttreten
 01.01.2001
 01.06.2004
 01.01.2011
+01.06.2016
 01.06.2004
 01.01.2013
 01.01.2000
@@ -1109,7 +1109,6 @@ Inkrafttreten
 01.06.2004
 01.01.2008
 01.01.2008
-01.01.2008
 
 Änderung
 Erstfassung
@@ -1129,6 +1128,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1148,7 +1148,6 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1164,6 +1163,7 @@ ABl. 39/1999
 49/2000
 21/2004
 47/2010
+2/2016
 21/2004
 40/2012
 45/1999
@@ -1198,13 +1198,12 @@ ABl. 39/1999
 21/2004
 48/2007
 48/2007
-48/2007
+
+25
 
 177.223
-
-Besoldungsverordnung (RRV BesVO)
-
 Element
+§ 47 Abs. 1, 3.
 § 47 Abs. 2
 § 48 Abs. 2
 § 48 Abs. 3
@@ -1231,21 +1230,31 @@ Titel 1.5.3.
 § 65
 § 69
 Titel 2.
+Titel 2.
 § 70 Abs. 2
 § 70 Abs. 3
+§ 72
+§ 73
 § 74
 § 75
 § 77
 § 78
 § 79
+§ 80
+§ 81
 § 82 Abs. 2
+§ 83 Abs. 1
+§ 83 Abs. 2
 § 83 Abs. 2
 § 83 Abs. 3
-§ 88
-§ 90
-§ 90a
+§ 83 Abs. 3
+
+26
+
+Besoldungsverordnung (RRV BesVO)
 
 Beschluss
+27.11.2007
 16.01.2006
 18.11.2008
 23.11.2010
@@ -1272,21 +1281,27 @@ Beschluss
 25.05.2004
 06.12.2005
 23.11.2010
+12.01.2016
 23.11.2010
 05.12.2000
+12.01.2016
+12.01.2016
 23.11.2010
 23.11.2010
 23.11.2010
 23.11.2010
 23.11.2010
+12.01.2016
+12.01.2016
 23.11.2010
+12.01.2016
 23.11.2010
+12.01.2016
 05.12.2000
-25.05.2004
-28.11.2006
-28.06.2005
+12.01.2016
 
 Inkrafttreten
+01.01.2008
 01.01.2006
 01.01.2009
 01.01.2011
@@ -1313,21 +1328,27 @@ Inkrafttreten
 01.06.2004
 01.01.2006
 01.01.2011
+01.06.2016
 01.01.2011
 01.01.2001
+01.06.2016
+01.06.2016
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.06.2016
+01.06.2016
 01.01.2011
+01.06.2016
 01.01.2011
+01.06.2016
 01.01.2001
-01.06.2004
-01.12.2006
-01.07.2005
+01.06.2016
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1354,6 +1375,11 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1363,11 +1389,12 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 aufgehoben
-wieder in Kraft
-eingefügt
 
 Amtsblatt
+48/2007
 3/2006
 47/2008
 47/2010
@@ -1394,25 +1421,94 @@ Amtsblatt
 21/2004
 49/2005
 47/2010
+2/2016
 47/2010
 49/2000
+2/2016
+2/2016
 47/2010
 47/2010
 47/2010
 47/2010
 47/2010
+2/2016
+2/2016
 47/2010
+2/2016
 47/2010
+2/2016
 49/2000
+2/2016
+
+177.223
+
+Besoldungsverordnung (RRV BesVO)
+
+Element
+§ 84
+§ 85
+§ 86 Abs. 1
+§ 86 Abs. 2
+§ 88
+§ 90
+§ 90a
+§ 90b
+§ 90c
+Anhang 1
+
+Beschluss
+12.01.2016
+12.01.2016
+12.01.2016
+12.01.2016
+25.05.2004
+28.11.2006
+28.06.2005
+12.01.2016
+12.01.2016
+12.01.2016
+
+Inkrafttreten
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2004
+01.12.2006
+01.07.2005
+01.06.2016
+01.06.2016
+01.06.2016
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+wieder in Kraft
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+
+Amtsblatt
+2/2016
+2/2016
+2/2016
+2/2016
 21/2004
 48/2006
 26/2005
+2/2016
+2/2016
+2/2016
 
 27
 
 177.223
 
-Anhang:
+Anhang1)
 Umschreibung der Richtpositionen gemäss § 4 Absatz 3
 Administration
 Hauptabteilungsleiterinnen und Hauptabteilungsleiter
@@ -1433,6 +1529,8 @@ Akademische oder für die Erfüllung der Funktion gleich zu wertende höhere Aus
 Selbständiges Bearbeiten komplexer Aufgaben und Führen schwieriger Verhandlungen. Abfassen anspruchsvoller Berichte usw.
 Mitarbeitendenführung, Stellvertretung der Hauptabteilungsleitung, Projektleitung
 und/oder -mitarbeit.
+
+1) Fassung gemäss RRV vom 12. Januar 2016, in Kraft gesetzt auf den 1. Juni 2016.
 
 1
 
@@ -1523,8 +1621,8 @@ Erkennen und Bewältigen von Entwicklungstendenzen.
 Fällen und Ausarbeiten von Entscheiden von erheblicher Bedeutung und/oder massgebliche Einflussnahme auf grosse Bereiche, oft verbunden mit sehr qualifizierter
 Sachbearbeitung. Konzipieren, Abfassen und Redigieren von Botschaften, anspruchsvollen Berichten und Stellungnahmen. Anspruchsvolle interne und externe
 Einzel- und Gruppenkontakte.
-Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das Amt
-/ die Anstalt.
+Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung für das
+Amt/die Anstalt.
 Abteilungsleiterinnen und Abteilungsleiter
 Klassen 19–25
 Leiterin oder Leiter eines anspruchsvollen technischen Bereiches mit verschiedenartigen Aufgaben und qualifizierten Mitarbeiterinnen und Mitarbeitern.
@@ -1739,8 +1837,7 @@ Arbeitsvermögen unter oft erschwerten Umweltbedingungen.
 Sachbearbeiterinnen und Sachbearbeiter
 Klassen 12–16
 Ausführende bzw. Kontrollfunktion.
-Landwirtschaftliche Berufsprüfung, auch Ausbildung als Berufsfischerin/
-Berufsfischer; vertiefte Fachkenntnisse, eventuell auch Meisterprüfung und Erfahrung.
+Landwirtschaftliche Berufsprüfung, auch Ausbildung als Berufsfischerin/Berufsfischer; vertiefte Fachkenntnisse, eventuell auch Meisterprüfung und Erfahrung.
 Beraten in nur einem Fachgebiet (z.B. Milchqualität oder Baufragen) allenfalls verbunden mit Kontrollen. Mithilfe beim landwirtschaftlichen Unterricht bzw. Leiten
 von mehr praktisch orientierten Ausbildungskursen im Fachgebiet.
 Selbständiges Betreuen eines Viehstandes inklusive Zuchtbuchführung oder ähnliche anspruchsvolle Aufgaben in anderen Betriebszweigen. Führen von Arbeitsgruppen mit Dispositionen vor allem am Arbeitsplatz. Selbständiges Warten von Maschinen und Geräten sowie Erledigen einfacher administrativer Arbeiten.
@@ -1830,7 +1927,8 @@ Ressortleiterinnen und Ressortleiter
 Klassen 15–19
 Leiten eines medizinisch-technischen/therapeutischen Dienstes mit zahlreichen zum
 Teil qualifizierten Mitarbeiterinnen und Mitarbeitern.
-Entsprechende Berufslehre, vertiefte Fach- und Spezialkenntnisse, even¬tuell höhere Zusatzausbildung und entsprechende Erfahrung.
+Entsprechende Berufslehre, vertiefte Fach- und Spezialkenntnisse, eventuell höhere
+Zusatzausbildung und entsprechende Erfahrung.
 Bearbeiten eines komplexen Sachgebietes und Weiterentwicklung. Führen und Fördern von Mitarbeiterinnen und Mitarbeitern, Planungsarbeiten, Qualitätsmanagement.
 Sozialassistentinnen und Sozialassistenten
 Klassen 15–19
@@ -1864,8 +1962,8 @@ Betreuen und Anleiten der Patientinnen/Patienten. Grundpflege, selbständiges Au
 Reinigen und Bereitstellen von Pflegeutensilien.
 Ausführen einfacher Arbeiten wie z.B. Reinigungen, Aushilfe im Materialversand.
 
-Erziehung (ohne Lehrkräfte; vgl. § 3 Besoldungsverordnung für
-Lehrkräfte)
+Erziehung (ohne Lehrpersonen; vgl. § 3 Besoldungsverordnung
+für Lehrpersonen)
 Hauptabteilungsleiterinnen und Hauptabteilungsleiter
 Klassen 22–27
 Leiterin oder Leiter eines bedeutenden Amtes oder einer grossen Anstalt.
@@ -1941,18 +2039,12 @@ Pädagogik und Psychologie, erworben an einer Schule für soziale Arbeit oder f�
 Heimerziehung.
 Betreuen, Führen und Resozialisieren asozialer Menschen.
 
-Justiz und Polizei 1)
-(Fassung gemäss RRV vom 23. November 2010; in Kraft gesetzt auf den 1. Januar 2011)
-
+Justiz und Polizei
 Generalstaatsanwältin oder Generalstaatsanwalt
-Polizei-Kommandantin oder Polizei-Kommandant
+Polizeikommandantin oder Polizeikommandant (Oberst)
 
 Klassen 26–27
 Klassen 26–27
-
-1) Siehe Einreihungsplan in Anhang zu 177.22 (Änderung vom 12. Juni 2013; in Kraft gesetzt
-
-auf den 1. August 2013).
 
 17
 
@@ -1983,7 +2075,8 @@ Berufsrichterinnen und Berufsrichter der Bezirksgerichte
 Klasse 25
 Nebenamtliche Mitglieder des Zwangsmassnahmengerichtes
 Klasse 25
-Polizei-Hauptmann
+Stv. Polizeikommandantin oder Polizeikommandant
+(Polizei-Oberstleutnant)
 Klassen 24–25
 Abteilungsleiterinnen und Abteilungsleiter
 Klassen 19–25
@@ -2009,11 +2102,20 @@ Präsidentinnen und Präsidenten der Rekurskommissionen
 Klasse 24
 Präsidentin oder Präsident der Enteignungskommission
 Klasse 24
-Polizei-Oberleutnant
+Präsidentinnen oder Präsidenten der Kindes- und
+Erwachsenenschutzbehörden
+Klasse 24
+Polizei-Major
+Klassen 22–23
+Polizei-Hauptmann
 Klassen 22–23
 Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte Klasse 22
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
 Klasse 22
+Mitglieder der Kindes- und Erwachsenenschutzbehörden
+Klasse 22
+Polizei-Oberleutnant
+Klassen 20–21
 Polizei-Leutnant
 Klassen 20–21
 Polizei-Adjutant
