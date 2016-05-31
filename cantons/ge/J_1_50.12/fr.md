@@ -1,16 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.12"
-title: "Contrat-type de travail des travailleurs au pair"
+title: "Contrat-type de travail des jeunes gens au pair majeurs"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174163/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/174166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
 
-Contrat-type de travail des travailleurs au pair
-(CTT-TP)
+Contrat-type de travail des jeunes gens au pair
+majeurs(2)
+(CTT-TPMaj)
 
 J 1 50.12
 
@@ -18,7 +19,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2016
+Etat au 1 er janvier 2018
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -66,12 +67,9 @@ Chapitre IV Obligations de l’employeur
 Art. 9 Salaire (art. 322 et 322c CO)
 1 Le salaire du travailleur est de 800 F par mois. S’y ajoutent les prestations en nature, calculées au minimum selon les normes AVS en vigueur rappelées en annexe au présent
 contrat-type, ainsi que le blanchissage.
-2 Si le travailleur est seulement nourri, il reçoit en espèces la valeur du logement selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type. La règle s’applique
-par analogie si le travailleur est seulement logé.
-3 En cas de travail à temps partiel, le salaire est calculé prorata temporis
-4 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent.
-5 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la
-source) est remis chaque mois au travailleur.
+2 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent. (2)
+3 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la
+source) est remis chaque mois au travailleur. (2)
 Art. 10 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée par la lumière naturelle (et par l’artificielle), bien chauffée et disposant
 des meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
@@ -92,13 +90,14 @@ b) 1 mois, après 1 an de service chez le même employeur;
 c) 2 mois, après 2 ans de service chez le même employeur;
 d) 3 mois, après 5 ans de service chez le même employeur;
 e) 4 mois, après 10 ans de service chez le même employeur.
-
 3 L'employeur qui a conclu l'assurance perte de gain est libéré des obligations prévues à l'alinéa 2.
 4 L’employeur veille à ce que son personnel soit assuré pour les frais médicaux et pharmaceutiques; il n’est pas responsable du défaut d’assurance.
+
 Art. 13 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents non professionnels à la charge de l’employé.
-Art. 14 Service militaire, service civil et protection civile (art. 324b CO)
+Art. 14 Service militaire, service civil et protection civile
+(art. 324b CO)
 En cas de service militaire, civil ou dans la protection civile en Suisse, l’employeur ne doit, à titre de salaire, que la différence entre les prestations d’assurance et les 4/5 du salaire,
 pendant 3 semaines au cours de la première année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service et 4 mois après 10 ans de
 service.
@@ -163,7 +162,7 @@ Art. 25 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p12.html
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
@@ -199,18 +198,22 @@ vigueur
 
 J 1 50.12
 
-CTT des travailleurs au pair
+CTT des jeunes gens au pair majeurs
 
 13.12.2011
 
 01.01.2012
 
 18.12.2012
+13.05.2016
 
 01.01.2013
+01.06.2016
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 17/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification :
+Modifications :
 1. n.t. : 12/1
+2. n.t. : intitulé du CTT;
+a. : 9/2, 9/3 ( d. : 9/4-5 >> 9/2-3)
