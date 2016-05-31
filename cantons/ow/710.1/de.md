@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/68331/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/68336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "pdf"
 ---
 
 710.1
 Baugesetz
-vom 12. Juni 1994 (Stand 1. Januar 2016)
+vom 12. Juni 1994 (Stand 1. Juni 2016)
 Das Volk des Kantons Obwalden erlässt,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 1) sowie Artikel 31 und Artikel 35 Absatz 4 der
 Kantonsverfassung vom 19. Mai 19682),
@@ -409,8 +409,8 @@ mehr als vier Vollgeschosse vorgesehen sind;
 d.
 die Gebäudelänge von 36.0 m bei zwei- und mehrgeschossigen
 Bauten überschritten wird;
-e.
-Baulinien geändert werden.
+e. * Baulinien gemäss Art. 23 Abs. 1 dieses Gesetzes begründet oder
+geändert werden.
 10
 
 Für Quartierpläne in reinen Industriezonen besteht die Genehmigungspflicht nur, wenn die Gesamthöhe von 20.0 m überschritten wird. *
@@ -997,22 +997,16 @@ a.
 710.1
 b.
 c.
-d.
-e.
-f.
-g.
 
 4.0 m bei allen übrigen öffentlichen Strassen;
 gegenüber Nationalstrassen gelten die bundesrechtlichen Bestimmungen;
+d.
 4.0 m bei Fliessgewässern;
+e.
 10.0 m bei Seen;
+f.
 4.0 m bei geschützten Hecken und Ufergehölzen;
-20.0 m bei Wäldern; die Gemeinden können mit Baulinien kleinere
-oder auch grössere Waldabstände vorschreiben oder in begründeten Fällen für ein- bis zweigeschossige Bauten unter Vorbehalt der
-Genehmigung des zuständigen Departementes einen verminderten
-Waldabstand bewilligen. Der bundesrechtliche Mindestabstand ist in
-jedem Fall einzuhalten12).
-
+g. * 15.0 m bei Wäldern für Bauten und Anlagen.
 2
 
 Die Strassenabstandsbestimmungen gehen den Bestimmungen über die
@@ -1042,13 +1036,6 @@ Grenzabstandes verlangen.
 Bauten können zusammengebaut werden, sofern sie auf dem gleichen
 Grundstück erstellt werden oder eine entsprechende nachbarrechtliche
 Dienstbarkeit im Grundbuch eingetragen ist. Die zulässigen Gebäudemasse bleiben vorbehalten.
-
-12)
-
-Waldgesetz, SR 921.0
-19
-
-710.1
 5
 
 Durch nachbarrechtliche Dienstbarkeit können die Grenzabstände bei
@@ -1057,9 +1044,13 @@ Grundstücke ungleich verteilt werden.
 6
 
 Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlich-rechtlichen Abstandsbestimmungen vor.
+
+19
+
+710.1
 7
 
-Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts 13).
+Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts 12).
 Art. 42
 
 e. Berechnung einzelner Abstände *
@@ -1070,8 +1061,10 @@ Der Strassenabstand wird senkrecht zum bestehenden oder projektierten Strassenra
 Strasse. *
 2
 
-Der Waldabstand wird von den äussersten Stämmen des geschlossenen
-Waldes zur Mitte der nächstliegenden Fassade eines Gebäudes gemessen. *
+Der Waldabstand wird, sofern keine Waldfeststellung erfolgt ist, von der
+Waldgrenze zum nächstliegenden Punkt der projizierten Fassadenlinie
+oder der Anlage gemessen, wobei die Waldgrenze 2 m ausserhalb der
+äussersten Stämme des geschlossenen Waldes liegt. *
 3
 
 Der Heckenabstand wird vom Stock der Hecke bis zum nächstliegenden
@@ -1096,7 +1089,8 @@ Der Mehrhöhenzuschlag bezeichnet bei Gebäuden, welche eine traufseitige Fassad
 9
 
 Der Zuschlag beträgt das Ausmass der Mehrhöhe über 14.0 m traufseitiger Fassadenhöhe. *
-13)
+
+12)
 
 20
 
@@ -1397,13 +1391,13 @@ Bauten und Anlagen ausserhalb der Bauzone
 1
 
 Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der
-Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften14).
+Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften13).
 2
 
 Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn
 dies mit den wichtigen Anliegen der Raumplanung vereinbar ist.
 
-14)
+13)
 
 26
 
@@ -1505,9 +1499,9 @@ Dem Regierungsrat kommt die volle Überprüfungsbefugnis zu.
 5
 
 Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an
-das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz15). *
+das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz14). *
 
-15)
+14)
 
 28
 
@@ -1531,7 +1525,7 @@ In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit
 der Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden. *
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung16).
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung15).
 4
 
 Anstiftung und Gehilfenschaft sind strafbar.
@@ -1566,7 +1560,7 @@ Bestehende Quartierpläne sind auf die Bestimmungen dieses Gesetzes
 hin zu überprüfen und soweit nötig anzupassen. Der Gemeinderat kann
 im Einzelfall Fristen ansetzen.
 
-16)
+15)
 
 SR 312.0
 29
@@ -1619,14 +1613,20 @@ betreffenden Gemeinden die bisherigen kantonalen und kommunalen Bestimmungen in 
 3
 
 Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag
-vom 29. Januar 2015 anwendbar.
+vom 29. Januar 2015 anwendbar.16)
+
+16)
+
+30
+
+Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der
+betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
+
+710.1
 4
 
 Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar
 sind und abweichenden kommunalen Vorschriften vorgehen.
-30
-
-710.1
 Art. 65
 1
 
@@ -1710,12 +1710,20 @@ Kraft seit 1. Juni 2011 (OGS 2011, 25 und 31),
 - Nachtrag vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und
 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18.
 Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS
-2015, 55)
+2015, 55),
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales
+Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage
+des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom
+28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS
+2016, 22)
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im
 Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009
+32
+
+710.1
 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
-32
+33
 
 710.1
 
@@ -1916,7 +1924,7 @@ aufgehoben
 
 OGS 2015, 7
 
-33
+34
 
 710.1
 
@@ -2144,8 +2152,7 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
-
-34
+35
 
 710.1
 
@@ -2181,6 +2188,7 @@ Fundstelle
 29.01.2015
 29.01.2015
 29.01.2015
+10.03.2016
 
 01.01.2016
 01.01.2016
@@ -2204,6 +2212,67 @@ Fundstelle
 01.01.2016
 01.01.2016
 01.01.2016
+01.06.2016
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2016, 16
+
+10.03.2016
+
+01.06.2016
+
+geändert
+
+OGS 2016, 16
+
+10.03.2016
+
+01.06.2016
 
 Art. 42 Abs. 3
 Art. 42 Abs. 4
@@ -2227,54 +2296,17 @@ Art. 45 Abs. 8
 Art. 45 Abs. 9
 Art. 64b
 Art. 66a
+Art. 18 Abs. 9,
+e.
+Art. 40 Abs. 1,
+g.
+Art. 42 Abs. 2
 
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
+OGS 2016, 16
 
-35
+36
 
 710.1
 
@@ -2306,6 +2338,8 @@ Art. 18 Abs. 9,
 a.
 Art. 18 Abs. 9,
 b.
+Art. 18 Abs. 9,
+e.
 Art. 18 Abs. 10
 Art. 19 Abs. 2,
 c.
@@ -2325,8 +2359,6 @@ Art. 23 Abs. 2,
 a.
 Art. 23 Abs. 2,
 b.
-Art. 23 Abs. 2,
-c.
 
 12.06.1994
 14.04.2011
@@ -2396,6 +2428,14 @@ geändert
 
 OGS 2015, 7
 
+10.03.2016
+
+01.06.2016
+
+geändert
+
+OGS 2016, 16
+
 29.01.2015
 29.01.2015
 
@@ -2472,15 +2512,7 @@ eingefügt
 
 OGS 2015, 7
 
-29.01.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 7
-
-36
+37
 
 710.1
 
@@ -2494,6 +2526,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 23 Abs. 2,
+c.
 Art. 23 Abs. 2,
 d.
 Art. 23 Abs. 2,
@@ -2524,17 +2558,23 @@ Art. 38 Abs. 4
 Art. 39
 Art. 39 Abs. 1
 Art. 39 Abs. 2
+Art. 40 Abs. 1,
+g.
 Art. 41 Abs. 1
 Art. 41 Abs. 2
 Art. 42
 Art. 42 Abs. 1
 Art. 42 Abs. 2
+Art. 42 Abs. 2
 Art. 42 Abs. 3
-Art. 42 Abs. 4
-Art. 42 Abs. 5
-Art. 42 Abs. 6
-Art. 42 Abs. 7
-Art. 42 Abs. 8
+
+29.01.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 7
 
 29.01.2015
 
@@ -2578,17 +2618,7 @@ OGS 2015, 7
 29.01.2015
 29.01.2015
 29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
+10.03.2016
 
 01.01.2016
 01.01.2016
@@ -2616,17 +2646,7 @@ OGS 2015, 7
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.06.2016
 
 geändert
 geändert
@@ -2652,16 +2672,6 @@ geändert
 geändert
 eingefügt
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2692,18 +2702,41 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
+OGS 2016, 16
+
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+10.03.2016
+29.01.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2016
+01.01.2016
+
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
+OGS 2016, 16
 OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-37
+
+38
 
 710.1
 
@@ -2717,6 +2750,11 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 42 Abs. 4
+Art. 42 Abs. 5
+Art. 42 Abs. 6
+Art. 42 Abs. 7
+Art. 42 Abs. 8
 Art. 42 Abs. 9
 Art. 42 Abs. 10
 Art. 42 Abs. 11
@@ -2754,6 +2792,11 @@ Art. 66a
 29.01.2015
 29.01.2015
 29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
 14.04.2011
 25.11.2008
 21.05.2010
@@ -2777,6 +2820,11 @@ Art. 66a
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.06.2011
 01.01.2009
 01.01.2011
@@ -2786,6 +2834,11 @@ Art. 66a
 01.01.2016
 01.01.2016
 
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2823,6 +2876,11 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
 OGS 2011, 25
 OGS 2008, 98
 OGS 2010, 33
@@ -2832,4 +2890,4 @@ OGS 2011, 25
 OGS 2015, 7
 OGS 2015, 7
 
-38
+39
