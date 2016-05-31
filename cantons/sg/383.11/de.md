@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "383.11"
 title: "Vollzugsverordnung zum Gesetz über die Kantonshilfskasse für nichtversicherbare Elementarschäden"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/78602/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/185115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15777"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zum Gesetz über die Kantonshilfskasse für nichtversicherbare
 Elementarschäden
-vom 18. Januar 1977 (Stand 5. Dezember 2000)
+vom 18. Januar 1977 (Stand 1. Juni 2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -49,6 +49,7 @@ Schadenobjekte (Art. 1 des Gesetzes)5
 Beiträge werden gewährt bei Schäden an:
 a) Kulturboden, Kulturen (Gras, Acker- und Baumfrüchte usw.), Obstbäumen,
 Reben, Fischteichen einschliesslich ihres Inhalts;
+b) Hausumschwung, Strassen, Wegen, Brücken, Durchlässen, Uferbauten, Stützmauern, Einfriedungen;
 1
 
 1
@@ -66,7 +67,6 @@ G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383
 nGS 12–2
 
 383.11
-b) Hausumschwung, Strassen, Wegen, Brücken, Durchlässen, Uferbauten, Stützmauern, Einfriedungen;
 c) Leitungen ausserhalb von Gebäuden (Wasser- und Drainageleitungen usw.);
 d) Wäldern, wenn die Schäden nicht durch Schneedruck und Hagel verursacht
 wurden.
@@ -105,14 +105,6 @@ f) allgemeine Wertverminderung bei Grundstücken;
 g) Lohn- und Verdienstausfall.
 1
 
-6
-
-2
-
-G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
-
-383.11
-
 III. Beiträge
 Art. 5
 
@@ -125,18 +117,26 @@ den wirtschaftlichen Verhältnissen des Geschädigten und dem Umfang allfällige
 weiterer Beihilfen.
 1
 
+6
+7
+
+2
+
+G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
+G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
+
+383.11
 Art. 6
 
 Anrechenbarer Schaden
 
 Als anrechenbarer Schaden gilt:
-a) bei einem steuerbaren Einkommen8 von weniger als Fr. 20 000.– und einem
+a) bei einem steuerbaren Einkommen 8 von weniger als Fr. 20 000.– und einem
 steuerbaren Vermögen9 von weniger als Fr. 70 000.– der anerkannte Schaden;
-b) bei einem steuerbaren Einkommen 10 zwischen Fr. 20 000.– und Fr. 35 000.–
+b) bei einem steuerbaren Einkommen10 zwischen Fr. 20 000.– und Fr. 35 000.–
 der anerkannte Schaden vermindert um 30 Prozent des Fr. 20 000.– übersteigenden Einkommens;
-c) bei einem steuerbaren Vermögen 11 zwischen Fr. 70 000.– und Fr. 150 000.– der
-anerkannte Schaden vermindert um 5 Prozent des Fr. 70 000.– übersteigenden
-Vermögens.
+c) bei einem steuerbaren Vermögen 11 zwischen Fr. 70 000.– und Fr. 150 000.–
+der anerkannte Schaden vermindert um 5 Prozent des Fr. 70 000.– übersteigenden Vermögens.
 1
 
 Übersteigt das steuerbare Einkommen 12 Fr. 35 000.– oder das steuerbare Vermögen13 Fr. 150 000.–, so werden keine Beiträge gewährt.
@@ -157,26 +157,6 @@ beitragsberechtigt.
 2
 
 Vorbehalten bleiben drückende Verhältnisse zufolge Krankheit, Invalidität usw.
-
-7
-8
-9
-10
-11
-12
-13
-
-G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
-Art. 20 ff. StG, sGS 811.1.
-Art. 60 ff. StG, sGS 811.1.
-Art. 20 ff. StG, sGS 811.1.
-Art. 60 ff. StG, sGS 811.1.
-Art. 20 ff. StG, sGS 811.1.
-Art. 60 ff. StG, sGS 811.1.
-
-3
-
-383.11
 
 IV. Verfahren
 Art. 8
@@ -200,6 +180,23 @@ Schaden betroffene Grundstück liegt.
 
 Verspätete Gesuche werden nicht berücksichtigt.
 
+8
+9
+10
+11
+12
+13
+
+Art. 20 ff. StG, sGS 811.1.
+Art. 60 ff. StG, sGS 811.1.
+Art. 20 ff. StG, sGS 811.1.
+Art. 60 ff. StG, sGS 811.1.
+Art. 20 ff. StG, sGS 811.1.
+Art. 60 ff. StG, sGS 811.1.
+
+3
+
+383.11
 Art. 9
 
 Gemeindammann (Art. 7 Abs. 1 des Gesetzes)14
@@ -239,15 +236,6 @@ c) wenn eine Überprüfung der Schätzung der ordentlichen Schätzer notwendig
 erscheint.
 1
 
-14
-15
-
-4
-
-G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
-Vgl. Art. 5 Abs. 2 VGS, sGS 814.11.
-
-383.11
 Art. 12
 
 c) Kosten (Art. 7 Abs. 2 des Gesetzes)16
@@ -276,6 +264,17 @@ Wenn eine Leistung des Schweizerischen Fonds für Hilfe bei nichtversicherbaren
 Elementarschäden in Frage kommt, leitet das Finanzdepartement die bei ihm eingehenden Beitragsgesuche samt den Schätzungsprotokollen an diesen Fonds weiter.
 3
 
+14
+15
+16
+
+4
+
+G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
+Vgl. Art. 5 Abs. 2 VGS, sGS 814.11.
+G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
+
+383.11
 Art. 14
 1
 
@@ -293,21 +292,11 @@ Art. 15
 
 Festsetzung der Beiträge (Art. 6 Abs. 2 des Gesetzes)17
 
-Massgebend für die Festsetzung der Beiträge im Voranschlag von Staat und Gebäudeversicherungsanstalt ist der Bestand der Kantonshilfskasse gemäss letzter abgeschlossener Staatsrechnung.
+Massgebend für die Festsetzung der Beiträge im Voranschlag von Staat und Gebäudeversicherung ist der Bestand der Kantonshilfskasse gemäss letzter abgeschlossener Staatsrechnung.*
 1
 
 Bedarf es zur Äufnung nicht eines vollen Jahresbeitrages, so wird die Beitragsleistung gleichmässig auf weniger als Fr. 125 000.– herabgesetzt.
 2
-
-16
-17
-
-G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
-G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
-
-5
-
-383.11
 
 VI. Schlussbestimmungen
 Art. 16
@@ -322,15 +311,17 @@ Die Verordnung über die Unterstützung aus der Kantonshilfskasse vom 28. Dezemb
 Art. 17
 1
 
-Diese Verordnung wird ab 1. März 1977 angewendet.
-
-18
-
-6
-
 Vollzugsbeginn
 
+Diese Verordnung wird ab 1. März 1977 angewendet.
+
+17
+18
+
+G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1.
 bGS 2, 274, und nGS 3, 555.
+
+5
 
 383.11
 
@@ -338,38 +329,52 @@ bGS 2, 274, und nGS 3, 555.
 Bestimmung
 Erlass
 Art. 10
+Art. 15, Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 
 nGS-Fundstelle
 12–2
 36–23
+2016-055
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 18.01.1977
-01.03.1977
 05.12.2000
+17.05.2016
+
+Vollzugsbeginn
+01.03.1977
 keine Angabe
+01.06.2016
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+nGS-Fundstelle
+12–2
+36–23
+2016-055
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 18.01.1977
-01.03.1977
 05.12.2000
+17.05.2016
+
+6
+
+Vollzugsbeginn
+01.03.1977
 keine Angabe
+01.06.2016
 
 Bestimmung
 Erlass
 Art. 10
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-12–2
-36–23
-
-7
+Art. 15, Abs. 1
