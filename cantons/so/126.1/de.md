@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4515/show_as_json"
+version: "2016-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4527/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.01.2016)
+Vom 27.09.1992 (Stand 01.06.2016)
 
 Der Kantonsrat von Solothurn
 
@@ -444,22 +444,72 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>2</sup> Der Kantonsrat ordnet auf Antrag der Finanzkommission die berufliche Alters-, Invaliden- und Hinterlassenenfürsorge für die Mitglieder des Regierungsrates.\*
 
-###### § 47 Fürsorge bei Krankheit und Unfall
+###### § 47 Anspruch auf Lohnfortzahlung\*
 
-<sup>1</sup> Staatsbedienstete haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2 Anspruch auf die volle Besoldung\*
+<sup>1</sup> Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2 Anspruch auf den vollen Lohn\*
 
 - a) während der Probezeit für die Dauer von sechs Monaten;
 - b) nach Ablauf der Probezeit für die Dauer von zwölf Monaten.
 
-<sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten und Sondereinsätze. Der Anspruch auf die restliche Besoldung kann gekürzt werden, wenn der Staatsbedienstete die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
+<sup>2</sup> Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.\*
 
-<sup>3</sup> Nach Ablauf der Lohnfortzahlung nach Absatz 1 Buchstabe b haben die Staatsbediensteten während zwölf Monaten Anspruch auf ein Krankentaggeld in der Höhe von 80 Prozent der im letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatsbesoldung inkl. Anteil 13. Monatsgehalt ohne Leistungsbonus. Absatz 2 ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen. Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und die Gesamtheit der dem Gesamtarbeitsvertrag unterstellten Staatsbediensteten zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Personen auf den Kanton und die Einwohnergemeinden aufzuteilen.\*
+<sup>3</sup> Der Regierungsrat regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.\*
 
-<sup>4</sup> Im Umfang der Fortzahlung der Besoldung nach den Absätzen 1 und 5 sowie im Umfang der Taggeldleistungen nach Absatz 3 gehen die Ansprüche der Staatsbediensteten gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Kanton über.\*
+<sup>4</sup> …\*
 
-<sup>5</sup> Der Regierungsrat regelt den Besoldungsanspruch für das befristet angestellte Personal.
+<sup>5</sup> …\*
 
-<sup>6</sup> Der Regierungsrat kann eine Taggeldversicherung abschliessen, welche die gesetzlich vorgesehenen Leistungen im Krankheitsfall erbringt.
+<sup>6</sup> …\*
+
+###### § 47<sup>bis</sup>\* Anspruch auf Taggeldleistungen
+
+<sup>1</sup> Nach Ablauf der Lohnfortzahlung nach § 47 Absatz 1 Buchstabe b haben Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis Anspruch auf Taggeldleistungen in der Höhe von 80 Prozent des im letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne Leistungsbonus. § 47 Absatz 2 ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.
+
+Der Anspruch auf Taggeld besteht:
+
+- a) bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
+- b) bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn einer Rente.
+
+<sup>2</sup> Der Regierungsrat regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.
+
+###### § 47<sup>ter</sup>\* Verrechnung
+
+<sup>1</sup> Im Umfang der Lohnfortzahlung nach § 47 Absätze 1 und 3 sowie im Umfang der Taggeldleistungen nach § 47<sup>bis</sup> gehen die Ansprüche der Arbeitnehmer und Arbeitnehmerinnen gegenüber einer staatlichen Sozialversicherung, einer vom Arbeitgeber mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Arbeitgeber über.
+
+###### § 47<sup>quater</sup>\* Krankentaggeldversicherung
+
+<sup>1</sup> Der Regierungsrat kann eine Krankentaggeldversicherung abschliessen, welche im Krankheitsfall mindestens die Leistungen gemäss § 47<sup>bis</sup> erbringt.
+
+<sup>2</sup> Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und die versicherten Arbeitnehmer und Arbeitnehmerinnen zu finanzieren. Der Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die Einwohnergemeinden aufzuteilen.
+
+###### § 47<sup>quinquies</sup>\* Mitwirkungspflicht bei Krankheit und Unfall
+
+<sup>1</sup> Die Arbeitnehmer und Arbeitnehmerinnen sind zur Zusammenarbeit mit dem Arbeitgeber beziehungsweise mit dem Unfall- oder Krankentaggeldversicherer verpflichtet. Sie sind insbesondere verpflichtet, sich von einem Vertrauensarzt oder einer Vertrauensärztin untersuchen zu lassen beziehungsweise ihren Arzt oder ihre Ärztin im Einzelfall zu ermächtigen, dem Vertrauensarzt oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind.
+
+<sup>2</sup> Bei schuldhafter Verletzung der Mitwirkungspflicht nach Absatz 1, welche das Ausmass oder die Feststellung der Arbeitsunfähigkeit nachteilig beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise Taggeldleistungen gekürzt werden.
+
+###### § 47<sup>sexies</sup>\* Case Management bei Krankheit und Unfall
+
+<sup>1</sup> Der Arbeitgeber kann gesundheitlich beeinträchtigten Arbeitnehmer und Arbeitnehmerinnen ein Case Management (Fallbegleitung) anbieten.
+
+<sup>2</sup> Ziele des Case Managements sind die rasche Rückkehr an den bisherigen oder an einen neuen Arbeitsplatz und die Verhinderung einer ganzen oder teilweisen Invalidität.
+
+###### § 47<sup>septies</sup>\* Voraussetzungen für Case Management
+
+<sup>1</sup> Ein Case Management wird insbesondere bei Arbeitnehmern und Arbeitnehmerinnen geprüft, die
+
+- a) voraussichtlich längere Zeit ganz oder teilweise arbeitsunfähig sind oder;
+- b) wegen Krankheit oder Unfall möglicherweise über längere Zeit vermindert leistungsfähig sind.
+
+###### § 47<sup>octies</sup>\* Datenschutz im Case Management
+
+<sup>1</sup> Die mit dem Case Management betraute Person bearbeitet Personendaten der oder des betroffenen Arbeitnehmers und Arbeitnehmerin, soweit dies zur Durchführung des Case Managements notwendig ist.
+
+<sup>2</sup> Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt, ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin ausdrücklich eingewilligt hat.
+
+###### § 47<sup>novies</sup>\* Übertragung des Case Managements
+
+<sup>1</sup> Der Arbeitgeber kann die Durchführung des Case Managements dem Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle übertragen.
 
 ###### § 48 Mutterschaftsurlaub
 
@@ -705,6 +755,21 @@ GS 92, 594
 | 03.07.2013 | 01.01.2014 | § 47 Abs. 3 | geändert | GS 2013, 29 |
 | 18.03.2014 | 01.07.2014 | § 43 Abs. 1 | geändert | GS 2014, 12 |
 | 08.12.2015 | 01.01.2016 | § 45 Abs. 5 | aufgehoben | GS 2015, 58 |
+| 27.01.2016 | 01.06.2016 | § 47 | Sachüberschrift geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 1 | geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 2 | geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 3 | geändert | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 4 | aufgehoben | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 5 | aufgehoben | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47 Abs. 6 | aufgehoben | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>bis</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>ter</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>quater</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>quinquies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>sexies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>septies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>octies</sup> | eingefügt | GS 2016, 3 |
+| 27.01.2016 | 01.06.2016 | § 47<sup>novies</sup> | eingefügt | GS 2016, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -778,11 +843,26 @@ GS 92, 594
 | § 45<sup>quater</sup> | 21.02.2001 | 01.01.2005 | eingefügt | - |
 | § 46 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 46 Abs. 2 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 47 | 27.01.2016 | 01.06.2016 | Sachüberschrift geändert | GS 2016, 3 |
 | § 47 Abs. 1 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 47 Abs. 1 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
 | § 47 Abs. 2 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 47 Abs. 2 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
 | § 47 Abs. 3 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 47 Abs. 3 | 03.07.2013 | 01.01.2014 | geändert | GS 2013, 29 |
+| § 47 Abs. 3 | 27.01.2016 | 01.06.2016 | geändert | GS 2016, 3 |
 | § 47 Abs. 4 | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 47 Abs. 4 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
+| § 47 Abs. 5 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
+| § 47 Abs. 6 | 27.01.2016 | 01.06.2016 | aufgehoben | GS 2016, 3 |
+| § 47<sup>bis</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>ter</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>quater</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>quinquies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>sexies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>septies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>octies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
+| § 47<sup>novies</sup> | 27.01.2016 | 01.06.2016 | eingefügt | GS 2016, 3 |
 | § 48 Abs. 1 | 23.06.2004 | 01.01.2005 | geändert | - |
 | § 50 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 50<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
