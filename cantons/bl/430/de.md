@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "430"
 title: "Strassengesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/8852/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/8855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2444"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 430
 
 Strassengesetz
-Vom 24. März 1986 (Stand 1. Januar 2015)
+Vom 24. März 1986 (Stand 1. Juni 2016)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -110,11 +110,11 @@ GS 29.252
 
 2
 
-Für die Kantonsstrassen sind die Bestimmungen des vorliegenden Strassengesetzes und des Raumplanungs- und Baugesetzes vom 8. Januar 19981)
+Für die Kantonsstrassen sind die Bestimmungen des vorliegenden Strassengesetzes und des Raumplanungs- und Baugesetzes vom 8. Januar 19982)
 massgebend. *
 3
 Für die Gemeindestrassen erlassen die Gemeinden Vorschriften im Rahmen
-des vorliegenden Strassengesetzes sowie des Raumplanungs- und Baugesetzes vom 8. Januar 19982). *
+des vorliegenden Strassengesetzes sowie des Raumplanungs- und Baugesetzes vom 8. Januar 19983). *
 § 8
 Hoheit und Eigentum
 1
@@ -125,13 +125,14 @@ Die Gemeindestrassen stehen unter der Hoheit und im Eigentum der Gemeinden. Vorb
 § 9
 Brücken, Unter- und Überführungen
 1
-Brücken, Unter- und Überführungen sind Eigentum desjenigen Verkehrswegeigentümers, dessen Verkehrsweg sie tragen, sofern nicht Vereinbarungen andere Rechte begründen.
+Brücken, Unter- und Überführungen sind Eigentum desjenigen Verkehrswegeigentümers, dessen Verkehrsweg sie tragen, sofern nicht Vereinbarungen
+andere Rechte begründen.
 § 10
 Übertragung von Hoheit und Eigentum
 1
 Ihrer Verkehrsbedeutung entsprechend können Gemeindestrassen in Hoheit
-und Eigentum des Kantons, Kantonsstrassen in Hoheit und Eigentum der Gemeinden überführt werden. Der Landrat fasst die entsprechenden Beschlüsse
-in Anwendung von § 13.
+und Eigentum des Kantons, Kantonsstrassen in Hoheit und Eigentum der
+Gemeinden überführt werden. Der Landrat fasst die entsprechenden Beschlüsse in Anwendung von § 13.
 2
 Der Übergang erfolgt in der Regel entschädigungslos. Aufwendungen des
 bisherigen Eigentümers, die den Rahmen des normalen Strassenunterhaltes
@@ -144,8 +145,8 @@ der öffentlichen Verkehrsmittel, Gehwege, Radstreifen, Grünstreifen, Nebenund 
 2
 Ausnahmsweise können Benutzungsrechte auch durch Dienstbarkeiten gesichert werden.
 
-1) GS 20.169, SGS 410
-2) GS 20.169, SGS 410
+2) GS 33.0289, SGS 400
+3) GS 33.0289, SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -194,7 +195,7 @@ Die Bauprojekte (Kantonale Nutzungspläne) legen die genaue Lage der bestehenden
 alle für die Planauflage notwendigen Angaben. *
 2
 Die Bauprojekte werden von der Bau- und Umweltschutzdirektion beschlossen. Wo sich diese nicht auf die kantonale Richtplanung oder auf ein Generelles Projekt stützen, sind sie vom Landrat zu beschliessen. *
-1) GS 20.169, SGS 410
+1) GS 33.0289, SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -207,12 +208,12 @@ GS 29.252
 3
 
 Das Auflage- und Einspracheverfahren richtet sich nach den Bestimmungen
-des Raumplanungs- und Baugesetzes vom 8. Januar 1998 2). *
+des Raumplanungs- und Baugesetzes vom 8. Januar 1998 1). *
 4
 Zur vorsorglichen Freihaltung des Strassenraumes oder in anderen speziellen
 Fällen können auch lediglich Bau- und Strassenlinienpläne erlassen werden.
 Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und
-Baugesetzes vom 8. Januar 1998 über die kantonale Nutzungsplanung. *
+Baugesetzes vom 8. Januar 19982) über die kantonale Nutzungsplanung. *
 5
 Der Landrat erteilt die notwendigen Baukredite und das Enteignungsrecht, soweit es nicht schon gemäss § 14 Absatz 5 dieses Gesetzes erteilt worden ist.
 § 16
@@ -247,7 +248,8 @@ zweckmässige Erschliessung. Er regelt aufgrund der übermässigen Beanspruchung
 2
 Den Gemeinden steht das gleiche Recht für ihr Strassennetz zu.
 
-2) GS 20.169, SGS 410
+1) GS 33.0289, SGS 400
+2) GS 33.0289, SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -260,8 +262,10 @@ GS 29.252
 § 20
 Radrouten
 1
-Der Landrat beschliesst nach Anhören der Gemeinden ein zusammenhängendes Netz regionaler Radrouten. Eine regionale Radroute ist vorzusehen, wo Strassen regelmässig von einer grösseren Zahl von Velofahrern benutzt werden, wo es sich um besonders förderungswürdige Verbindungen handelt oder wo es die Sicherheit der Velo- und Mofafahrer sonst erfordert. Neu
-anzulegende regionale Radrouten werden vom Kanton erstellt. Nach der Fertigstellung sind sie Bestandteil des Gemeindestrassennetzes gemäss § 6 Absatz 2.
+Der Landrat beschliesst nach Anhören der Gemeinden ein zusammenhängendes Netz regionaler Radrouten. Eine regionale Radroute ist vorzusehen, wo
+Strassen regelmässig von einer grösseren Zahl von Velofahrern benutzt werden, wo es sich um besonders förderungswürdige Verbindungen handelt oder
+wo es die Sicherheit der Velo- und Mofafahrer sonst erfordert. Neu anzulegende regionale Radrouten werden vom Kanton erstellt. Nach der Fertigstellung
+sind sie Bestandteil des Gemeindestrassennetzes gemäss § 6 Absatz 2.
 § 21
 Fuss- und Wanderwege
 1
@@ -269,7 +273,8 @@ Der Kanton fördert und koordiniert in Zusammenarbeit mit privaten Organisatione
 Er nimmt in Erfüllung seiner Aufgaben auf Fuss- und Wanderwege Rücksicht
 und ersetzt Wege, die er aufheben muss.
 2
-Planung, Bau und Unterhalt der Fuss- und Wanderwege obliegen den Gemeinden.
+Planung, Bau und Unterhalt der Fuss- und Wanderwege obliegen den
+Gemeinden.
 
 3 Landerwerb
 § 22
@@ -293,6 +298,7 @@ b.
 die Gemeinden für Gemeindestrassen, besondere Regelungen vorbehalten.
 2
 Ausnahmsweise kann die Zuständigkeit vertraglich geregelt werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
@@ -308,9 +314,11 @@ von Gemeinde- und Privatstrassen in Kantonsstrassen müssen sich auf einen
 rechtskräftigen kommunalen Strassennetzplan oder Quartierplan abstützen
 können. Sie bedürfen der Genehmigung der Bau- und Umweltschutzdirektion. *
 4
-Der Bau und Ausbau öffentlicher Parkplätze ist grundsätzlich Sache der Gemeinden.
+Der Bau und Ausbau öffentlicher Parkplätze ist grundsätzlich Sache der
+Gemeinden.
 5
-Parkplätze von regionaler Bedeutung können im Einvernehmen mit der Gemeinde vom Kanton erstellt werden.
+Parkplätze von regionaler Bedeutung können im Einvernehmen mit der
+Gemeinde vom Kanton erstellt werden.
 § 24
 Beleuchtung
 1
@@ -388,7 +396,7 @@ Der bauliche und betriebliche Unterhalt von Über- und Unterführungen ist Sache
 Winterdienst
 1
 Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe
-der vorhandenen technischen und Personellen Möglichkeiten und soweit es
+der vorhandenen technischen und Personellen Möglichkeiten, und soweit es
 wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen
 Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten.
 2
@@ -417,7 +425,8 @@ Gemeinden, die über geeignete Fahrzeuge und Einrichtungen verfügen, übertrage
 § 31
 Finanzierung der Strassen
 1
-Als Ausbaukosten gelten die Kosten für den Bau, den Ausbau und die Korrektion von Strassen. Sie umfassen alle Aufwendungen für Projektierung, Landerwerb, Bauarbeiten, Bauleitung sowie Vermarkung und Vermessung der Strassen einschliesslich der Nebenanlagen.
+Als Ausbaukosten gelten die Kosten für den Bau, den Ausbau und die Korrektion von Strassen. Sie umfassen alle Aufwendungen für Projektierung, Landerwerb, Bauarbeiten, Bauleitung sowie Vermarkung und Vermessung der
+Strassen einschliesslich der Nebenanlagen.
 2
 Als Strassenunterhaltskosten gelten die Kosten für die Aufwendungen, welche zur dauernden Aufrechterhaltung der Betriebssicherheit der Strassen notwendig sind.
 § 32
@@ -449,7 +458,8 @@ Strassenkreuzungen, Über- und Unterführungen, Signalanlagen
 Die Kosten für den Bau, den Ausbau und die Korrektion von Strassenkreuzungen und -anschlüssen, von Strassenüber- und -unterführungen, von Vorsortier- und Verzögerungsspuren sowie von Signalanlagen gehen zulasten des
 öffentlichen oder privaten Verursachers.
 2
-An die Kosten von Personenüber- und -unterführungen sowie Fussgängersignalanlagen bei Kantonsstrassen innerhalb des Baugebietes hat die Gemeinde einen Beitrag nach Massgabe der Interessenlage zu leisten. Kanton und
+An die Kosten von Personenüber- und -unterführungen sowie Fussgängersignalanlagen bei Kantonsstrassen innerhalb des Baugebietes hat die Gemeinde
+einen Beitrag nach Massgabe der Interessenlage zu leisten. Kanton und
 Gemeinden verständigen sich im Einzelfall über die Höhe dieses Beitrages.
 3
 Die Kosten von Strassenanpassungen für Zufahrten, Zugänge und Einmündungen gehen zulasten der öffentlichen und privaten Verursacher.
@@ -529,9 +539,9 @@ muss ein Schild hinter die Fahrzeugscheibe gelegt werden.
 
 GS 29.252
 
-430
-
 12
+
+430
 
 § 37e * Parkierberechtigungen
 1
@@ -562,13 +572,12 @@ auf die Dauer des Arbeitseinsatzes beschränkt.
 Die Gewerbeparkkarte ist von aussen gut sichtbar hinter der Frontscheibe anzubringen.
 § 37f * Gebühren
 1
-Die Gebühr für die Gewerbeparkkarte beträgt 100 Franken pro Jahr.
+Die Gebühr für die Gewerbeparkkarte beträgt CHF 100 pro Jahr.
 § 37g * Einnahmenverteilung
 1
-Der Kanton erhält 30 Franken für jede ausgestellte Gewerbeparkkarte.
+Der Kanton erhält CHF 30 für jede ausgestellte Gewerbeparkkarte.
 2
-70 Franken werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner
-unter den Gemeinden aufgeteilt.
+CHF 70 werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner unter den Gemeinden aufgeteilt.
 § 37h * Gewerbeparkkarten der Gemeinden
 1
 Die Gemeinden können für ihr Gebiet eigene Gewerbeparkkarten vorsehen.
@@ -577,7 +586,7 @@ Sie regeln den Bezug, die Berechtigungen und die Gebühren selbst.
 3
 Einschränkungen für ortsfremde Gewerbetreibende sind unzulässig.
 
-1) Artikel 48 Absatz 2 Buchstabe a Strassensignalisationsverordnung (SR 741.21)
+1) Artikel 48 Absatz 2 Buchstabe a Signalisationsverordnung (SR 741.21)
 2) Verkehrsregelnverordnung vom 13. November 1962 (VRV; SR 741.11)
 
 * Änderungstabellen am Schluss des Erlasses
@@ -602,18 +611,16 @@ Ein Staatsvertrag darf abgeschlossen werden, sofern folgende Voraussetzungen erf
 a.
 Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet
 mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern
-gewährleistet; es gibt keine weitergehenden Ausnahmen.
+gewährleistet; es gibt keine weitergehenden Ausnahmen;
 b.
-Die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die
-Summe der einzelnen Gewerbeparkkarten.
+die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die
+Summe der einzelnen Gewerbeparkkarten;
 c.
-Der Gebührenanteil der Gemeinden von mindestens 70 Franken muss
-gewahrt bleiben.
+der Gebührenanteil der Gemeinden von mindestens CHF 70 muss gewahrt bleiben;
 d.
-Einnahmenverteilung: Nach Abzug von 30 Franken zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren
-der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2.
+Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
 e.
-Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
+der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
 § 37j *
 Strafbestimmungen
 1
@@ -630,7 +637,7 @@ Verwaltung der Strassen
 1
 Die Verwaltung der Kantonsstrassen obliegt der Bau- und Umweltschutzdirektion. Die Verwaltung der Gemeindestrassen obliegt dem Gemeinderat. *
 
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 2) SR 741.031
 3) SR 741.03
 
@@ -772,18 +779,49 @@ Bei allen 3 Röhren sind die Einrichtungen für Verkehrssicherheit, Brandschutz 
 2
 Der Regierungsrat erstattet der Öffentlichkeit über die eingeleiteten Schritte
 und über den Sachstand mindestens halbjährlich Bericht.
+§ 43c * Umfahrungsstrasse Allschwil
+1
+Zur Entlastung von übergrossem Strassenverkehr plant, projektiert und baut
+der Kanton die Umfahrung der Gemeinde Allschwil mit besonderer Dringlichkeit.
+2
+Planung und Projektierung sind unter Berücksichtigung der raumplanerischen
+Anforderungen der Agglomeration Basel so zu treffen, dass die errichtete
+Strasse als Teil des kantonalen oder nationalen Strassennetzes (Hochleistungsstrasse, Hauptverkehrsstrasse) betrieben werden kann. Der Anschluss
+an die Nationalstrasse A3 (Nordtangente Basel) ist sicherzustellen.
+1) Im Initiativtext § 43a; aus gesetzestechnischen Gründen in § 43b umbenannt (Belchentunnel-Initiative).
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+17
+
+430
+
+3
+
+Bei der Anwendung von Gesetzen, die zusätzlich zum Strassengesetz zu beachten sind, ist die Vorgabe der Realisierung der Umfahrungsstrasse Allschwil
+zu beachten.
+4
+Der Kanton stellt die Finanzierung der Gesamtkosten durch Investitionskredite sicher. Er kann sich um Bundesbeiträge oder die Kostenübernahme durch
+den Bund bemühen.
+5
+Planung, Projektierung, Landerwerb und Bauarbeiten sind unverzüglich an
+die Hand zu nehmen. Sie sind beförderlich voranzutreiben.
+6
+Der Regierungsrat erstattet dem Landrat über die eingeleiteten Schritte und
+über den Sachstand mindestens halbjährlich Bericht.
 § 44
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 30. November 1916 2) über das Strassenwesen wird aufgehoben.
+Das Gesetz vom 30. November 1916 1) über das Strassenwesen wird aufgehoben.
 § 45
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten3) dieses Gesetzes.
+Der Regierungsrat beschliesst das Inkrafttreten2) dieses Gesetzes.
 
-1) Im Initiativtext § 43a; aus gesetzestechnischen Gründen in § 43b umbenannt (Belchentunnel-Initiative).
-2) GS 16.335
-3) Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
+1) GS 16.335
+2) Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -791,7 +829,7 @@ GS 29.252
 
 430
 
-17
+18
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1190,7 +1228,7 @@ GS 29.252
 
 430
 
-18
+19
 Beschluss
 
 Inkraft seit
@@ -1221,13 +1259,33 @@ Name und Inhalt geändert
 
 GS 2014.067
 
+02.10.2014
+
+01.06.2016
+
+§ 43c
+
+eingefügt
+
+GS 2016.014
+
+02.10.2014
+
+01.06.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.014
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
 
 430
 
-19
+20
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1626,7 +1684,7 @@ GS 29.252
 
 430
 
-20
+21
 Element
 
 Beschluss
@@ -1647,6 +1705,16 @@ eingefügt
 
 GS 34.1267
 
+§ 43c
+
+02.10.2014
+
+01.06.2016
+
+eingefügt
+
+GS 2016.014
+
 Anhang 1
 
 13.02.2014
@@ -1656,6 +1724,16 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.067
+
+Anhang 1
+
+02.10.2014
+
+01.06.2016
+
+Inhalt geändert
+
+GS 2016.014
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1690,6 +1768,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+02.10.2014
+
+2016.014
+
+01.06.2016
+
+LRV 2014-119
 
 13.02.2014
 
