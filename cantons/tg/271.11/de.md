@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271.11"
 title: "Verordnung des Obergerichts über die Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.11/versions/620/show_as_json"
+version: "2016-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/271.11/versions/2092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18510"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung des Obergerichts über die Zivil- und Strafrechtspflege
 
-(Zivil- und Strafrechtspflegeverordnung, ZSRV)
+(ZSRV)
 
-vom 27.05.2010 (Stand 01.01.2013)
+vom 27.05.2010 (Stand 01.06.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -53,7 +53,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 4 Überprüfungen
 
-<sup>1</sup> Das Präsidium des Bezirksgerichts prüft jährlich die Amtsführung der Friedensrichterämter seines Bezirks. Es erstattet dem Obergericht jährlich Bericht.
+<sup>1</sup> Das Präsidium des Bezirksgerichts prüft jährlich die Amtsführung des Friedensrichteramts seines Bezirks. Es erstattet dem Obergericht jährlich Bericht. \*
 
 <sup>2</sup> Das Präsidium des Obergerichts prüft jährlich die Amtsführung des Zwangsmassnahmengerichts und der Bezirksgerichte sowie des Konkursamts und Betreibungsinspektorats mindestens im Rahmen einer Visitation und erstattet dem Obergericht Bericht.
 
@@ -73,13 +73,13 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>3</sup> Die Präsidien der Gerichte sorgen für eine geeignete Weiterbildung der nebenamtlichen Mitglieder und der Ersatzmitglieder ihres Gerichts.
 
-<sup>4</sup> Die Präsidien der Bezirksgerichte und des Zwangsmassnahmengerichts ordnen in ihrem Zuständigkeitsbereich obligatorische Weiterbildung an und bewilligen freiwillige Weiterbildung. Bei einem Arbeitsausfall von mehr als fünf Tagen oder bei Kosten von über Fr. 2000.– pro Person und Jahr ist eine Bewilligung des Obergerichtspräsidiums einzuholen.
+<sup>4</sup> Die Präsidien der Bezirksgerichte und des Zwangsmassnahmengerichts ordnen in ihrem Zuständigkeitsbereich obligatorische Weiterbildung an und bewilligen freiwillige Weiterbildung. Bei einem Arbeitsausfall von mehr als fünf Tagen oder bei Kosten von über Fr. 2'000 pro Person und Jahr ist eine Bewilligung des Obergerichtspräsidiums einzuholen.
 
 <sup>5</sup> Das Präsidium des Obergerichts ist zuständig zur Anordnung obligatorischer und zur Bewilligung freiwilliger Weiterbildung bezüglich der Mitarbeiterinnen und Mitarbeiter des Obergerichts.
 
 ###### § 7 Weiterbildung der übrigen Behörden
 
-<sup>1</sup> Das Präsidium des Bezirksgerichts sorgt für eine geeignete Weiterbildung der Friedensrichterinnen und Friedensrichter sowie der Schlichtungsbehörden in Mietsachen in seinem Bezirk.
+<sup>1</sup> Das Präsidium des Bezirksgerichts sorgt für eine geeignete Weiterbildung der Friedensrichterin oder des Friedensrichters sowie der Schlichtungsbehörden in Mietsachen in seinem Bezirk. \*
 
 <sup>2</sup> Das Obergerichtspräsidium unterstützt den Verband Thurgauer Friedensrichter und Betreibungsbeamter bei der allgemeinen Weiterbildung der Friedensrichter- und Betreibungsämter.
 
@@ -99,9 +99,9 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Die Kanzlei des Zwangsmassnahmengerichts bescheinigt die Rechtskraft bei den Entscheiden, in welchen das Gericht endgültig entschieden hat.
 
-<sup>2</sup> Die Schlichtungsbehörden und Friedensrichterämter bescheinigen die Rechtskraft bei angenommenen Urteilsvorschlägen. In den Fällen von Artikel 211 Absatz 3 der Zivilprozessordnung (ZPO)[^3] wird die Rechtskraftbescheinigung durch die Bezirksgerichtskanzlei ausgestellt.
+<sup>2</sup> Die Schlichtungsbehörden und Friedensrichterämter bescheinigen die Rechtskraft bei angenommenen Urteilsvorschlägen. In den Fällen von Art. 211 Abs. 3 der Zivilprozessordnung (ZPO)[^3] wird die Rechtskraftbescheinigung durch die Bezirksgerichtskanzlei ausgestellt.
 
-<sup>3</sup> Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die Entscheide des Obergerichts sowie für erstinstanzliche Entscheide aus, welche der Berufung oder der Beschwerde unterliegen. Vorbehalten bleibt Absatz 4. \*
+<sup>3</sup> Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die Entscheide des Obergerichts sowie für erstinstanzliche Entscheide aus, welche der Berufung oder der Beschwerde unterliegen. Vorbehalten bleibt Abs. 4. \*
 
 <sup>4</sup> Wird bei einem Entscheid keine schriftliche Begründung verlangt oder keine Berufung angemeldet, wird die Rechtskraftbescheinigung seitens der Behörde ausgestellt, welche den Entscheid erlassen hat. \*
 
@@ -139,7 +139,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>2</sup> Die Rechtsmittelinstanz regelt in ihrem Entscheid, welche Kosten durch welche Instanz bezogen werden.
 
-###### § 12a \* Inkasso von Gebühren und Bussen in Straf-sachen
+###### § 12a \* Inkasso von Gebühren und Bussen in Strafsachen
 
 <sup>1</sup> Das Inkasso im Bereich der Strafrechtspflege erfolgt grundsätzlich durch die zuständige Staatsanwaltschaft, auch hinsichtlich der von den Gerichten verhängten Ordnungsbussen. Die Gerichte halten im Dispositiv der Entscheide für die Staatsanwaltschaft gegebenenfalls ausdrücklich fest, welche Kosten durch Verrechnung mit den erhobenen Kostenvorschüssen bereits bezahlt sind.
 
@@ -157,7 +157,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> In Strafsachen entscheidet die zuständige Staatsanwaltschaft über Stundung, Reduktion und Erlass von Verfahrenskosten.
 
-<sup>2</sup> In Zivilsachen sowie in den Fällen von § 12a Absatz 2 entscheidet der oder die Vorsitzende des Gerichts, das kantonal letztinstanzlich mit der Sache befasst war, über die Stundung und den Erlass der Verfahrenskosten. Der Entscheid wird von der leitenden Gerichtsschreiberin oder vom leitenden Gerichtsschreiber getroffen, soweit der Betrag von Fr. 500.– nicht überschritten wird.
+<sup>2</sup> In Zivilsachen sowie in den Fällen von § 12a Abs. 2 entscheidet der oder die Vorsitzende des Gerichts, das kantonal letztinstanzlich mit der Sache befasst war, über die Stundung und den Erlass der Verfahrenskosten. Der Entscheid wird von der leitenden Gerichtsschreiberin oder vom leitenden Gerichtsschreiber getroffen, soweit der Betrag von Fr. 500 nicht überschritten wird.
 
 <sup>3</sup> Über die Stundung und den Erlass der von ihnen gesprochenen Gebühren entscheiden die Friedensrichterämter und die Schlichtungsbehörden je für ihren Bereich.
 
@@ -197,13 +197,17 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ## 2.1. Friedensrichterämter
 
-###### § 17 Stellvertretung der Friedensrichterämter und Ausstand
+###### § 17 Stellvertretung der Friedensrichterämter sowie Ausstand \*
 
-<sup>1</sup> Das Obergericht regelt die Stellvertretung der Friedensrichterämter durch Beschluss.
+<sup>1</sup> Das Friedensrichteramt Frauenfeld ist Stellvertretung für das Friedensrichteramt Münchwilen, das Friedensrichteramt Münchwilen für das Friedensrichteramt Weinfelden, das Friedensrichteramt Weinfelden für das Friedensrichteramt Arbon, das Friedensrichteramt Arbon für das Friedensrichteramt Kreuzlingen und das Friedensrichteramt Kreuzlingen für das Friedensrichteramt Frauenfeld. \*
 
-<sup>2</sup> Die Stellvertretungsregelung wird auf der Webseite des Obergerichts im Internet publiziert.
+<sup>2</sup> Das Obergerichtspräsidium kann im Einzelfall eine abweichende Regelung treffen. \*
 
-<sup>3</sup> Das Präsidium des Bezirksgerichts entscheidet über strittige Ausstandsbegehren gegen Friedensrichterinnen und Friedensrichter.
+<sup>3</sup> Das Obergerichtspräsidium entscheidet über strittige Ausstandsbegehren gegen die Friedensrichterinnen oder Friedensrichter. Es bezeichnet nötigenfalls ein Ersatz-Friedensrichteramt. \*
+
+###### § 17a \* Ausbildung
+
+<sup>1</sup> Neu gewählte Friedensrichterinnen und Friedensrichter haben nach Absprache mit dem Obergerichtspräsidium innert drei Jahren nach Amtsantritt einen zertifizierten Lehrgang (CAS Friedensrichter) zu absolvieren. Von diesem Kurs sind Friedensrichterinnen und Friedensrichter befreit, welche im Zeitpunkt der Wahl bereits ein Friedensrichteramt führen oder über einen rechtswissenschaftlichen Masterabschluss einer schweizerischen Hochschule verfügen.
 
 ## 2.2. Schlichtungsbehörden
 
@@ -323,7 +327,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Wo die kantonale Gesetzgebung in Angelegenheiten des Zivilgesetzbuchs und des Obligationenrechts die zuständige Behörde nicht bezeichnet, ist die Einzelrichterin oder der Einzelrichter des Bezirksgerichts zuständig.
 
-###### § 34 Ausserordent-liche Gerichtsschreiberinnen und Gerichtsschreiber
+###### § 34 Ausserordentliche Gerichtsschreiberinnen und Gerichtsschreiber
 
 <sup>1</sup> Die Bezirksgerichte können bei personellen Engpässen sowie zur Vermeidung von Ausstandsproblemen für eine gewisse Dauer oder für einzelne Verfahren ausserordentliche Gerichtsschreiberinnen oder Gerichtsschreiber anstellen.
 
@@ -339,7 +343,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Das Bezirksgericht Frauenfeld ist in der Regel Ersatzgericht für das Bezirksgericht Münchwilen, das Bezirksgericht Münchwilen für das Bezirksgericht Weinfelden, das Bezirksgericht Weinfelden für das Bezirksgericht Arbon, das Bezirksgericht Arbon für das Bezirksgericht Kreuzlingen und das Bezirksgericht Kreuzlingen für das Bezirksgericht Frauenfeld.
 
-<sup>2</sup> Bestehen offenkundig triftige Gründe für den Einsatz des Ersatzgerichts, kann er vom Obergerichtspräsidium bewilligt werden. In den übrigen Fällen entscheidet das Obergericht. Ebenso entscheidet das Obergericht, wenn im Einzelfall auf Antrag einer Partei von der Regelung in Absatz 1 abgewichen werden soll.
+<sup>2</sup> Bestehen offenkundig triftige Gründe für den Einsatz des Ersatzgerichts, kann er vom Obergerichtspräsidium bewilligt werden. In den übrigen Fällen entscheidet das Obergericht. Ebenso entscheidet das Obergericht, wenn im Einzelfall auf Antrag einer Partei von der Regelung in Abs. 1 abgewichen werden soll.
 
 <sup>3</sup> Diese Regeln gelten sinngemäss auch, wenn für eine besondere Zusammensetzung ein Mitglied eines Bezirksgerichts als ausserordentliches Ersatzmitglied eines anderen Bezirksgerichts bezeichnet werden muss. Die Reihenfolge des Einsatzes von solchen Ersatzmitgliedern richtet sich nach dem Dienstalter.
 
@@ -353,7 +357,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Ersatzgericht für das Zwangsmassnahmengericht ist das Präsidium des Bezirksgerichts Frauenfeld.
 
-<sup>2</sup> Bestehen offenkundig triftige Gründe für den Einsatz des Ersatzgerichts, kann er vom Obergerichtspräsidium bewilligt werden. In den übrigen Fällen entscheidet das Obergericht. Ebenso entscheidet das Obergericht, wenn im Einzelfall auf Antrag einer Partei von der Regelung in Absatz 1 abgewichen werden soll.
+<sup>2</sup> Bestehen offenkundig triftige Gründe für den Einsatz des Ersatzgerichts, kann er vom Obergerichtspräsidium bewilligt werden. In den übrigen Fällen entscheidet das Obergericht. Ebenso entscheidet das Obergericht, wenn im Einzelfall auf Antrag einer Partei von der Regelung in Abs. 1 abgewichen werden soll.
 
 ###### § 38a \* Notsuche
 
@@ -363,7 +367,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 39 Plenum
 
-<sup>1</sup> Das Obergericht entscheidet im Plenum über den jährlichen Rechenschaftsbericht an das Parlament, über seine Geschäftsordnung und über die Genehmigung der Geschäftsordnungen der Bezirksgerichte und des Zwangsmassnahmengerichts sowie über den Erlass und die Änderung von Verordnungen, den Erlass von wichtigen Weisungen und über Stellungnahmen zu wichtigen Gesetzesvorhaben. § 29 Absatz 2 bleibt vorbehalten.
+<sup>1</sup> Das Obergericht entscheidet im Plenum über den jährlichen Rechenschaftsbericht an das Parlament, über seine Geschäftsordnung und über die Genehmigung der Geschäftsordnungen der Bezirksgerichte und des Zwangsmassnahmengerichts sowie über den Erlass und die Änderung von Verordnungen, den Erlass von wichtigen Weisungen und über Stellungnahmen zu wichtigen Gesetzesvorhaben. § 29 Abs. 2 bleibt vorbehalten.
 
 ###### § 40 Abteilungen
 
@@ -415,7 +419,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>2</sup> Die Sammlung der Vorstandsprotokolle ist mit einem alphabetischen Namensregister zu versehen und gemäss den Weisungen des Staatsarchivs zu binden.
 
-<sup>3</sup> Für die Archivierung der Unterlagen der Friedensrichterämter gilt § 55 Absätze 2 und 3 sinngemäss. Die Abgabe von Unterlagen an das Staatsarchiv erfolgt aufgrund des Registraturplans und der entsprechenden Ablieferungsvereinbarung.
+<sup>3</sup> Für die Archivierung der Unterlagen der Friedensrichterämter gilt § 55 Abs. 2 und Abs. 3 sinngemäss. Die Abgabe von Unterlagen an das Staatsarchiv erfolgt aufgrund des Registraturplans und der entsprechenden Ablieferungsvereinbarung.
 
 ###### § 45a \* Verfahrensdauer
 
@@ -433,7 +437,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 45d \* Ordnungsbussen
 
-<sup>1</sup> Für allfällige Ordnungsbussen gilt Artikel 128 ZPO[^10].
+<sup>1</sup> Für allfällige Ordnungsbussen gilt Art. 128 ZPO[^10].
 
 ## 3.2. Schlichtungsbehörden
 
@@ -441,7 +445,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Die Schlichtungsbehörde hat über die bei ihr eingehenden Begehren und die Art der Erledigung eine Kontrolle zu führen.
 
-<sup>2</sup> Für die Archivierung der Unterlagen der Schlichtungsbehörde nach Gleichstellungsgesetz[^11] gilt § 55 Absätze 2 und 3 sinngemäss. Die Abgabe von Unterlagen an das Staatsarchiv erfolgt aufgrund der entsprechenden Ablieferungsvereinbarung.
+<sup>2</sup> Für die Archivierung der Unterlagen der Schlichtungsbehörde nach Gleichstellungsgesetz[^11] gilt § 55 Abs. 2 und Abs. 3 sinngemäss. Die Abgabe von Unterlagen an das Staatsarchiv erfolgt aufgrund der entsprechenden Ablieferungsvereinbarung.
 
 <sup>3</sup> Die Schlichtungsbehörden in Mietsachen archivieren ihre Kontrollen und Akten im Archiv der Politischen Gemeinde.
 
@@ -457,7 +461,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 47a \* Verfahrensdauer und unentgeltliche Prozess-führung
 
-<sup>1</sup> Die §§ 45a, 45b, 45c und 45d finden für das Schlichtungsverfahren in Mietsachen sinngemäss Anwendung.
+<sup>1</sup> § 45a, § 45b, § 45c und § 45d finden für das Schlichtungsverfahren in Mietsachen sinngemäss Anwendung.
 
 ###### § 47b \* Streitigkeiten aus Pacht
 
@@ -543,11 +547,11 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Schutzschriften sind nach Ablauf von sechs Monaten samt den damit eingereichten Akten der betroffenen Partei zurückzugeben.
 
-<sup>2</sup> Für die Entgegennahme und die Aufbewahrung der Schutzschrift werden keine Kosten erhoben.
+<sup>2</sup> Für die Entgegennahme und die Aufbewahrung der Schutzschrift beträgt die Gebühr Fr. 100 bis Fr. 500. \*
 
 ###### § 59 Erlass von dauernden Verkehrsanordnungen
 
-<sup>1</sup> Zum Erlass von dauernden Verkehrsanordnungen auf öffentlichen Strassen und Plätzen im Sinn von Artikel 1 des Strassenverkehrsgesetzes[^13] ist das Departement für Bau und Umwelt zuständig, auch wenn sich diese Verkehrsflächen im Privatbesitz befinden. Die Gerichte sind nur für diejenigen Fälle zuständig, in denen eine Anordnung für ein Grundstück zu treffen ist, dessen Verkehrsflächen nicht unter das Strassenverkehrsgesetz fallen.
+<sup>1</sup> Zum Erlass von dauernden Verkehrsanordnungen auf öffentlichen Strassen und Plätzen im Sinn von Art. 1 des Strassenverkehrsgesetzes[^13] ist das Departement für Bau und Umwelt zuständig, auch wenn sich diese Verkehrsflächen im Privatbesitz befinden. Die Gerichte sind nur für diejenigen Fälle zuständig, in denen eine Anordnung für ein Grundstück zu treffen ist, dessen Verkehrsflächen nicht unter das Strassenverkehrsgesetz fallen.
 
 ## 3.4. Verfahren vor den Gerichten
 
@@ -555,7 +559,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 60 Entschädigung von Zeuginnen und Zeugen sowie weiteren Personen
 
-<sup>1</sup> Zeuginnen und Zeugen erhalten bis zu einer Beanspruchung von einem halben Tag in der Regel ein pauschales Zeugengeld von Fr. 50.– bis Fr. 100.– zuzüglich Barauslagen. Hat die Inanspruchnahme einen Erwerbsausfall zur Folge, kann die Entschädigung auf höchstens Fr. 100.– pro Stunde zuzüglich Fahrtkosten und allfällige Übernachtungsspesen erhöht werden. Die pauschale Entschädigung kann ausserdem erhöht werden, wenn mit der Aussage für die befragte Person besondere Umtriebe verbunden waren, wie für das Zusammenstellen von Unterlagen.
+<sup>1</sup> Zeuginnen und Zeugen erhalten bis zu einer Beanspruchung von einem halben Tag in der Regel ein pauschales Zeugengeld von Fr. 50 bis Fr. 100 zuzüglich Barauslagen. Hat die Inanspruchnahme einen Erwerbsausfall zur Folge, kann die Entschädigung auf höchstens Fr. 100 pro Stunde zuzüglich Fahrtkosten und allfällige Übernachtungsspesen erhöht werden. Die pauschale Entschädigung kann ausserdem erhöht werden, wenn mit der Aussage für die befragte Person besondere Umtriebe verbunden waren, wie für das Zusammenstellen von Unterlagen.
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter von öffentlichrechtlichen Körperschaften und Anstalten, die über im Amt wahrgenommene Vorgänge berichten müssen, haben in der Regel keinen Anspruch auf Zeugengeld.
 
@@ -589,7 +593,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 63 Praktikantinnen und Praktikanten
 
-<sup>1</sup> Praktikantinnen und Praktikanten der Staatsanwaltschaft sind im gerichtlichen Verfahren nur unterschriftsberechtigt, wenn die Eingabe zusätzlich von der zuständigen Staatsanwältin oder vom zuständigen Staatsanwalt visiert wird. Die Staatsanwaltschaft kann sich an Gerichtsverhandlungen durch die Praktikantin oder den Praktikanten vertreten lassen; vorbehalten bleiben die Fälle von Absatz 3.
+<sup>1</sup> Praktikantinnen und Praktikanten der Staatsanwaltschaft sind im gerichtlichen Verfahren nur unterschriftsberechtigt, wenn die Eingabe zusätzlich von der zuständigen Staatsanwältin oder vom zuständigen Staatsanwalt visiert wird. Die Staatsanwaltschaft kann sich an Gerichtsverhandlungen durch die Praktikantin oder den Praktikanten vertreten lassen; vorbehalten bleiben die Fälle von Abs. 3.
 
 <sup>2</sup> Anwaltspraktikantinnen und Anwaltspraktikanten, die über eine entsprechende Bewilligung der Anwaltskommission verfügen, sind im gerichtlichen Verfahren vertretungsberechtigt, sofern seitens des verantwortlichen Anwalts oder der verantwortlichen Anwältin eine schriftliche Vollmacht mit Substitutionsbefugnis vorliegt. \*
 
@@ -603,7 +607,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>2</sup> Die Nummerierung der Parteiakten hat fortlaufend zu erfolgen, auch über allfällige Zwischen- oder Rechtsmittelverfahren hinweg.
 
-<sup>3</sup> Parteiakten, welche den Anforderungen von Absatz 1 und 2 nicht entsprechen, werden den betroffenen Parteien oder ihrer Vertretung zur Verbesserung zurückgegeben. Im Übrigen werden allfällige Mängel der eingereichten Parteiakten durch die Gerichtskanzlei beseitigt.
+<sup>3</sup> Parteiakten, welche den Anforderungen von Abs. 1 und Abs. 2 nicht entsprechen, werden den betroffenen Parteien oder ihrer Vertretung zur Verbesserung zurückgegeben. Im Übrigen werden allfällige Mängel der eingereichten Parteiakten durch die Gerichtskanzlei beseitigt.
 
 <sup>4</sup> Die Parteiakten dürfen den Parteien in allen Verfahren erst nach Ablauf der Rechtsmittelfrist zuzüglich 14 Tagen zurückgegeben werden. \*
 
@@ -711,7 +715,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>5</sup> In jedem Entscheid ist das Datum der Spedition anzugeben.
 
-<sup>6</sup> Die Entscheide werden von der oder dem Gerichtsvorsitzenden und von der Gerichtsschreiberin oder vom Gerichtsschreiber unterzeichnet. Die Unterzeichnung kann vertretungsweise durch ein anderes Gerichtsmitglied, das an der Entscheidfällung beteiligt war, und durch eine andere Gerichtschreiberin oder einen anderen Gerichtsschreiber erfolgen.
+<sup>6</sup> Die Entscheide werden von der oder dem Gerichtsvorsitzenden und von der Gerichtsschreiberin oder vom Gerichtsschreiber unterzeichnet. Die Unterzeichnung kann vertretungsweise durch ein anderes Gerichtsmitglied, das an der Entscheidfällung beteiligt war, und durch eine andere Gerichtsschreiberin oder einen anderen Gerichtsschreiber erfolgen. Prozesserledigende einzelrichterliche Entscheide werden vom urteilenden Gerichtsmitglied und, soweit sie an der Beratung des Entscheids teilnahmen, vom Gerichtsschreiber oder von der Gerichtsschreiberin unterzeichnet. Im Verhinderungsfall unterzeichnet das durch die Geschäftsordnung oder durch das urteilende Gerichtsmitglied als Stellvertretung bezeichnete Mitglied des Gerichts. \*
 
 <sup>7</sup> Entscheidet eine Behörde endgültig, hat sie im Rechtsmittelvermerk auf die Möglichkeit der Verfassungsbeschwerde hinzuweisen.
 
@@ -733,7 +737,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>4</sup> Bei Urteilen in Zivilsachen kann die Publikation des Urteilsdispositivs mit Rücksicht auf die Interessen der Gegenpartei, insbesondere in Familiensachen, in abgekürzter Form erfolgen. Alsdann ist in der Publikation zu vermerken, dass der vollständige Wortlaut des Dispositivs bei der Gerichtskanzlei eingesehen oder von der betroffenen Partei angefordert werden kann, und dass die Rechtskraft des Urteilsspruchs eintritt, wenn innert zehn Tagen nach Publikation kein schriftlich begründetes Urteil verlangt wird.
 
-<sup>5</sup> Die Publikation von Urteilen in Strafsachen kann aus triftigen Gründen in abgekürzter Form erfolgen; Absatz 4 findet sinngemäss Anwendung. In jedem Fall sind die Namen der Opfer zu anonymisieren. \*
+<sup>5</sup> Die Publikation von Urteilen in Strafsachen kann aus triftigen Gründen in abgekürzter Form erfolgen; Abs. 4 findet sinngemäss Anwendung. In jedem Fall sind die Namen der Opfer zu anonymisieren. \*
 
 <sup>6</sup> Die Mitteilung rechtskräftiger Strafentscheide an die Strafvollzugsbehörde erfolgt durch die zuständige Staatsanwaltschaft.
 
@@ -839,9 +843,9 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 ###### § 91 Stellvertretung der Betreibungsämter
 
-<sup>1</sup> Das Obergericht regelt die Stellvertretung der Betreibungsämter durch Beschluss.
+<sup>1</sup> Die Betreibungsämter regeln die Stellvertretung amtsintern. \*
 
-<sup>2</sup> Die Stellvertretungsregelung wird auf der Webseite des Obergerichts im Internet publiziert.
+<sup>2</sup> Kann die amtsinterne Stellvertretungsregelung nicht greifen, bezeichnet das Obergericht für die Stellvertretung ein anderes Betreibungsamt. \*
 
 ###### § 92 Praktikanten
 
@@ -861,9 +865,7 @@ vom 27.05.2010 (Stand 01.01.2013)
 
 <sup>1</sup> Weisungen, welche das Obergericht zur Sicherung einer einheitlichen Rechtsanwendung im Bereich der Prozessordnungen erlässt, werden auf der Webseite des Obergerichts im Internet publiziert.
 
-###### § 95a \* Nicht kombinierte Ämter
-
-<sup>1</sup> Die Präsidien der Bezirksgerichte visieren die Statistik der Geschäftsfälle der Friedensrichterämter, welche nicht mit einem Betreibungsamt kombiniert sind.
+###### § 95a \* …
 
 ###### § 96 ...[^16]
 
@@ -879,6 +881,8 @@ ABl. 24/2010
 |---|---|---|---|---|
 | Erlass | 27.05.2010 | 01.01.2011 | Erstfassung | ABl. 24/2010 |
 | § 1a | 07.05.2012 | 01.06.2012 | eingefügt | ABl. 21/2012 |
+| § 4 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
+| § 7 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 8a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 9 Abs. 3 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 9 Abs. 4 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
@@ -890,6 +894,11 @@ ABl. 24/2010
 | § 12b | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 12c | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 14 Abs. 3 | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
+| § 17 | 21.04.2016 | 01.06.2016 | Titel geändert | ABl. 20/2016 |
+| § 17 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
+| § 17 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
+| § 17 Abs. 3 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
+| § 17a | 21.04.2016 | 01.06.2016 | eingefügt | ABl. 20/2016 |
 | § 27 Abs. 2 | 23.11.2011 | 01.01.2012 | aufgehoben | ABl. 50/2011 |
 | § 31a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 38a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
@@ -905,29 +914,34 @@ ABl. 24/2010
 | § 47b | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
 | § 53 Abs. 1 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 54 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
+| § 58 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 62 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 63 Abs. 2 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 64 Abs. 4 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 65 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 65 Abs. 2 | 22.10.2012 | 01.01.2013 | geändert | ABl. 45/2012 |
 | § 67 Abs. 6 | 22.10.2012 | 01.01.2013 | eingefügt | ABl. 45/2012 |
+| § 74 Abs. 6 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 77 Abs. 5 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
 | § 79 Abs. 2 | 23.11.2011 | 01.01.2012 | geändert | ABl. 50/2011 |
+| § 91 Abs. 1 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
+| § 91 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | ABl. 20/2016 |
 | § 95a | 23.11.2011 | 01.01.2012 | eingefügt | ABl. 50/2011 |
+| § 95a | 21.04.2016 | 01.06.2016 | aufgehoben | ABl. 20/2016 |
 
 [^1]: SR 151.1
 [^2]: SR 151.1
 [^3]: SR 272
-[^4]: 631.11
+[^4]: RB 631.11
 [^5]: SR 272
 [^6]: SR 272
 [^7]: SR 151.1
 [^8]: SR 312.0
-[^9]: SR 0.275.11
+[^9]: SR 0.275.12
 [^10]: SR 272
 [^11]: SR 151.1
-[^12]: 638.1
-[^13]: SR 741.1
-[^14]: 271.1
+[^12]: RB 638.1
+[^13]: SR 741.01
+[^14]: RB 271.1
 [^15]: SR 151.1
 [^16]: Aufhebung bisherigen Rechtes, ABl. 2010, Seite 1494 und ABl. 2011, Seite 3000.
