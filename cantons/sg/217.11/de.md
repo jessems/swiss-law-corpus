@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.11/versions/1968/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.11/versions/2076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Universität St.Gallen\*
 
 (UG)
 
-vom 26.05.1988 (Stand 01.01.2016)
+vom 26.05.1988 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -87,7 +87,10 @@ als Gesetz:[^3]
 - c) Genehmigung des Universitätsstatuts[^7], der Habilitationsvorschriften[^8] sowie der Satzungen der wissenschaftlichen Institute und Forschungsstellen;[^9]
 - d) Genehmigung von Wahl und Entlassung des Rektors, der Prorektoren, der ordentlichen und ausserordentlichen Professoren sowie der Leiter der wissenschaftlichen Institute und Forschungsstellen;
 - f)\* …
-- g) Genehmigung der Gebührenordnung.[^10]
+- g)\* Genehmigung der Gebührenordnung;[^10]
+- h)\* Festlegung der Entschädigung des Universitätsrates.
+
+<sup>3</sup> Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.\*
 
 ###### Art. 7<sup>bis</sup>\* Steuerung a) Kantonsrat
 
@@ -118,7 +121,14 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Universitätsrat ist das oberste Organ der Universität.
 
-<sup>2</sup> Er besteht aus elf Mitgliedern. Präsident ist der Vorsteher des zuständigen Departementes.[^11]
+<sup>2</sup> Er besteht aus:\*
+
+- a)\* der Vorsteherin oder dem Vorsteher des zuständigen Departementes als Präsidentin oder Präsident;
+- b)\* zehn weiteren Mitgliedern. Mitglieder anderer Organe der Universität sind nicht wählbar.
+
+<sup>3</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Universitätsrat selbst.\*
+
+<sup>4</sup> Die Regierung kann Mitglieder des Universitätsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^11] werden sachgemäss angewendet.\*
 
 ###### Art. 9 Aufgaben
 
@@ -558,11 +568,19 @@ nGS 30–94
 | Art. 6, Abs. 3, b) | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 7 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 7, Abs. 2, f) | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 7, Abs. 2, g) | geändert | 2016-044 | 04.08.2015 | 01.06.2016 |
+| Art. 7, Abs. 2, h) | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
+| Art. 7, Abs. 3 | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
 | Art. 7<sup>bis</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 7<sup>ter</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Gliederungstitel 3. | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Gliederungstitel 3.1. | geändert | 30-74 | 06.04.1995 | *keine Angabe* |
 | Art. 8 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 8, Abs. 2 | geändert | 2016-044 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 2, a) | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 2, b) | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 3 | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 4 | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
 | Art. 9, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1, a) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1, c) | geändert | 30-74 | 06.04.1995 | *keine Angabe* |
@@ -727,6 +745,14 @@ nGS 30–94
 | 28.04.2015 | 01.01.2016 | Art. 49 | aufgehoben | 2015-081 |
 | 28.04.2015 | 01.01.2016 | Art. 50 | aufgehoben | 2015-081 |
 | 28.04.2015 | 01.01.2016 | Art. 56 | eingefügt | 2015-081 |
+| 04.08.2015 | 01.06.2016 | Art. 7, Abs. 2, g) | geändert | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 7, Abs. 2, h) | eingefügt | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 7, Abs. 3 | eingefügt | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2 | geändert | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2, a) | eingefügt | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2, b) | eingefügt | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 3 | eingefügt | 2016-044 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 4 | eingefügt | 2016-044 |
 
 [^1]: ABl 1987, 1861.
 [^2]: nGS 25–61 (sGS 111.1).
@@ -738,7 +764,7 @@ nGS 30–94
 [^8]: sGS 217.17.
 [^9]: sGS 217.5 und 217.6.
 [^10]: sGS 217.43.
-[^11]: Erziehungsdepartement; vgl. Art. 23 lit. a GeschR, sGS 141.3.
+[^11]: sGS 143.1.
 [^12]: sGS 217.15.
 [^13]: sGS 217.17.
 [^14]: sGS 217.5 und 217.6.
