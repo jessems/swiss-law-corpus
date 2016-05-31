@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45862/it"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/45863/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sull'igiene pubblica
-del 16 dicembre 2008 (stato 1 gennaio 2016)
+del 16 dicembre 2008 (stato 1 giugno 2016)
 
 emanata dal Governo il 16 dicembre 2008
 visto l'art. 45 della Costituzione cantonale del 18 maggio / 14 settembre 2003 1)
@@ -459,6 +459,33 @@ Art. 25 *
 
 …
 
+Art. 25a *
+Farmacisti
+1
+I farmacisti possono procedere a vaccinazioni in assenza di una prescrizione medi ca alle seguenti condizioni:
+a)
+i farmacisti sono in possesso di un'autorizzazione all'esercizio della professio ne;
+b)
+i farmacisti devono aver svolto una formazione specifica in materia di vaccinazioni riconosciuta a livello svizzero;
+c)
+l'assicurazione responsabilità civile del farmacista copre il rischio specifico legato all'attività di vaccinazione;
+d)
+le persone da vaccinare devono avere almeno 16 anni;
+e)
+le persone da vaccinare non devono presentare un particolare rischio derivante
+dalla vaccinazione.
+2
+Essi possono procedere alle vaccinazioni seguenti:
+a)
+vaccinazione contro l'influenza;
+b)
+vaccinazione contro la meningoencefalite verno-estiva (MEVE);
+c)
+richiamo dei vaccini contro l'epatite A, l'epatite B e del vaccino combinato
+contro l'epatite A e B, se la prima vaccinazione è stata effettuata da un medico.
+3
+I farmacisti che desiderano effettuare vaccinazioni devono previamente annunciarsi
+al farmacista cantonale utilizzando il modulo previsto a tale scopo.
 Art. 26
 Levatrice/ostetrico; obblighi professionali *
 1
@@ -468,6 +495,9 @@ ha l'obbligo di chiamare a consulto un medico.
 Gli stati anomali riscontrati nella madre e nel bambino devono essere immediata mente notificati a un medico.
 3
 In caso di bambini nati morti la levatrice è tenuta a informare il medico delegato. *
+10
+
+500.010
 Art. 27
 
 Terapeuta naturalista
@@ -483,10 +513,6 @@ per il settore medicina tradizionale cinese: una registrazione presso il Registr
 di medicina empirica o il superamento dell'esame presso l'Organizzazione professionale svizzera della medicina tradizionale cinese;
 c)
 per il settore naturopatia tradizionale europea: una registrazione presso il Registro di medicina empirica o il superamento dell'esame presso la Commissio ne d'esame e di certificazione dell'Associazione svizzera dei naturopati.
-
-10
-
-500.010
 Art. 28
 2. Rilascio dell'autorizzazione
 1
@@ -519,12 +545,17 @@ b)
 utilizzare sostanze e altri mezzi fisici che minacciano la salute;
 c)
 eseguire interventi medici, nonché operazioni chirurgiche e di ostetricia;
+11
+
+500.010
 d)
-trattare malattie trasmissibili soggette all'obbligo di notifica, incluse le malattie veneree;
 e)
-procedere a manipolazioni alla colonna vertebrale e all'apparato motorio;
 f)
+
+trattare malattie trasmissibili soggette all'obbligo di notifica, incluse le malattie veneree;
+procedere a manipolazioni alla colonna vertebrale e all'apparato motorio;
 stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali.
+
 Art. 31 *
 
 …
@@ -537,12 +568,7 @@ Art. 33
 Osteopatia
 1
 L'attività di osteopata necessita di un'autorizzazione.
-
-11
-
-500.010
 2
-
 L'autorizzazione all'esercizio della professione di osteopata viene rilasciata se il
 candidato è in possesso del diploma intercantonale e se soddisfa gli altri presupposti
 secondo l'articolo 30 della legge sull'igiene pubblica1).
@@ -570,6 +596,14 @@ Art. 35
 Consegna di medicamenti da parte di medici
 1
 La confezione originale più piccola è determinata dal Compendio svizzero dei me dicamenti®.
+
+1)
+
+12
+
+CSC 500.000
+
+500.010
 Art. 36
 Servizio di pronto soccorso delle farmacie
 1
@@ -585,15 +619,7 @@ Disposizioni transitorie
 1
 L'esercizio della professione che si basa su un'autorizzazione concessa prima
 dell'entrata in vigore della presente ordinanza rimane consentito nei limiti dell'autorizzazione concessa.
-1)
-
-12
-
-CSC 500.000
-
-500.010
 2
-
 Le offerte per la cura e l'assistenza stazionarie di pazienti lungodegenti e persone
 anziane, nonché le offerte di servizi per la cura e l'assistenza a domicilio devono
 soddisfare i presupposti per l'autorizzazione conformemente all'articolo 14 segg., rispettivamente all'articolo 19 segg. entro il 31 dicembre 2010.
@@ -883,18 +909,23 @@ Rimando AGS
 500.010
 Decisione
 23.06.2015
+17.05.2016
 
 Entrata in vigore
 01.01.2016
+01.06.2016
 
 Elemento
 Art. 26 cpv. 3
+Art. 25a
 
 Cambiamento
 modifica
+introduzione
 
 Rimando AGS
 2015-019
+2016-009
 
 15
 
@@ -956,13 +987,13 @@ Titolo 4.
 Art. 23a
 Art. 24
 Art. 25
+Art. 25a
 Art. 26
 Art. 26 cpv. 3
 Art. 31
 Art. 32
 Art. 33a
 Titolo 5.
-Art. 37
 
 16
 
@@ -1021,12 +1052,12 @@ Decisione
 21.12.2010
 21.12.2010
 21.12.2010
+17.05.2016
 21.12.2010
 23.06.2015
 21.05.2013
 21.12.2010
 17.12.2013
-18.12.2012
 18.12.2012
 
 Entrata in vigore
@@ -1084,12 +1115,12 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.06.2016
 01.01.2011
 01.01.2016
 01.06.2013
 01.01.2011
 01.01.2014
-01.01.2013
 01.01.2013
 
 Cambiamento
@@ -1147,29 +1178,34 @@ modifica
 introduzione
 abrogazione
 abrogazione
+introduzione
 modifica titolo
 modifica
 abrogazione
 abrogazione
 introduzione
 modifica
-modifica titolo
 
 Rimando AGS
+2016-009
 2015-019
 -
 
 500.010
 Elemento
+Art. 37
 Art. 38a
 
 Decisione
 18.12.2012
+18.12.2012
 
 Entrata in vigore
 01.01.2013
+01.01.2013
 
 Cambiamento
+modifica titolo
 revisione totale
 
 Rimando AGS

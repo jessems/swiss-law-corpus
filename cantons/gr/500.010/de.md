@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45862/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/45863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Verordnung zum Gesundheitsgesetz
-Vom 16. Dezember 2008 (Stand 1. Januar 2016)
+Vom 16. Dezember 2008 (Stand 1. Juni 2016)
 
 Gestützt auf Art. 45 der Kantonsverfassung vom 18. Mai / 14. September 20031)
 von der Regierung erlassen am 16. Dezember 2008
@@ -96,12 +96,10 @@ Art. 5
 a) Voraussetzungen *
 1
 Das für den Polizeibereich zuständige Mitglied des Gemeindevorstandes beziehungsweise die von der Gemeinde mit den polizeilichen Aufgaben betrauten Dritten
-sind befugt, Übertretungen der Bestimmungen zum Schutz der Nichtrauchenden
-gemäss Artikel 15a Absatz 1 des Gesetzes mit einer Ordnungsbusse von 50 Franken
-zu ahnden.
+sind befugt, Übertretungen der Bestimmungen zum Schutz der Nichtrauchenden gemäss Artikel 15a Absatz 1 des Gesetzes mit einer Ordnungsbusse von 50 Franken zu
+ahnden.
 2
-Auf der Stelle darf die Ordnungsbusse nur erhoben werden, wenn die Widerhandlung vom Polizeiorgan selber beobachtet wurde, der Sachverhalt rechtlich und
-tatsächlich eindeutig ist sowie die fehlbare Person den ihr zur Last gelegten Sachverhalt anerkennt und sich schuldig bekennt.
+Auf der Stelle darf die Ordnungsbusse nur erhoben werden, wenn die Widerhandlung vom Polizeiorgan selber beobachtet wurde, der Sachverhalt rechtlich und tatsächlich eindeutig ist sowie die fehlbare Person den ihr zur Last gelegten Sachver halt anerkennt und sich schuldig bekennt.
 Art. 6
 b) Verfahren
 1
@@ -474,6 +472,33 @@ Art. 25 *
 
 …
 
+Art. 25a *
+Apothekerinnen und Apotheker
+1
+Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung unter folgenden Voraussetzungen impfen:
+a)
+die Apothekerinnen und Apotheker verfügen über eine Bewilligung zur Berufsausübung;
+b)
+die Apothekerinnen und Apotheker müssen eine schweizerisch anerkannte
+spezifische Impfausbildung absolviert haben;
+c)
+die Haftpflichtversicherung der Apothekerin beziehungsweise des Apothekers
+deckt das spezifische Risiko der Impftätigkeit;
+d)
+die zu impfenden Personen müssen mindestens 16 Jahre alt sein;
+e)
+die zu impfenden Personen dürfen kein besonderes Impfrisiko aufweisen.
+2
+Sie dürfen folgende Impfungen vornehmen:
+a)
+Impfung gegen Grippe;
+b)
+Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+c)
+Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch eine Ärztin oder einen Arzt erfolgt ist.
+3
+Apothekerinnen und Apotheker, die impfen möchten, müssen sich vorgängig mit
+dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker melden.
 Art. 26
 Hebamme/Entbindungspfleger; Berufspflichten *
 1
@@ -493,12 +518,19 @@ Naturheilpraktiker wird Personen erteilt, die sich ausweisen:
 a)
 für den Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register, die erfolgreiche Absolvierung der Prüfung beim Verein Schweizerische Homöopathie Prüfung oder den Wieterbildungstitel der
 Foederatio Pharmaceutica Helvetiae in Klassischer Homöopathie;
+
+11
+
+500.010
 b)
+
+c)
+
 für den Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle
 Chinesische Medizin;
-c)
 für den Fachbereich Traditionelle Europäische Naturheilkunde: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schulprüfungs- und Anerkennungskommission
 der Naturärztevereinigung der Schweiz.
+
 Art. 28
 2. Bewilligungserteilung
 1
@@ -512,12 +544,7 @@ a)
 im Fachbereich Homöopathie für homöopathische Arzneimittel;
 b)
 im Fachbereich Traditionelle Chinesische Medizin für Arzneimittel der Traditionellen Chinesischen Medizin;
-
-11
-
-500.010
 c)
-
 im Fachbereich Traditionelle Europäische Naturheilkunde für alternativmedizinische Arzneimittel, ausgenommen jene der Fachbereiche Homöopathie und
 Traditionelle Chinesische Medizin.
 2
@@ -538,8 +565,13 @@ d)
 übertragbare meldepflichtige Krankheiten, einschliesslich Geschlechtskrankheiten, zu behandeln;
 e)
 Manipulationen an der Wirbelsäule und am Bewegungsapparat vorzunehmen;
+12
+
+500.010
 f)
+
 amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
+
 Art. 31 *
 
 …
@@ -563,13 +595,6 @@ Die Tätigkeit als Optometristin oder als Optometrist bedarf einer Bewilligung.
 Die Berufsausübungsbewilligung als Optometristin beziehungsweise Optometrist
 wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber die Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes erfüllt.
 
-1)
-
-12
-
-BR 500.000
-
-500.010
 4.3. STELLVERTRETUNG
 Art. 34
 Dauer
@@ -586,6 +611,14 @@ Arzneimittelabgabe durch Ärztinnen und Ärzte
 1
 Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkompendium
 der Schweiz.
+
+1)
+
+BR 500.000
+
+13
+
+500.010
 Art. 36
 Notfalldienst der Apotheken
 1
@@ -600,19 +633,19 @@ Die Berufsausübung, welche sich auf eine vor Inkrafttreten dieser Verordnung er
 2
 Angebote zur stationären Pflege und Betreuung von Langzeitpatienten und von betagten Personen sowie von Diensten der häuslichen Pflege und Betreuung haben bis
 spätestens 31. Dezember 2010 die Bewilligungsvoraussetzungen gemäss Artikel 14 ff. beziehungsweise Artikel 19 ff. zu erfüllen.
+
+14
+
+500.010
 Art. 38
 Naturheilkunde
 1
 Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des
-shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen
-gemäss Artikel 27 erteilt.
+shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
 Art. 38a *
 Dienste der häuslichen Pflege und Betreuung
 1
 Die Vorgabe von Artikel 13a ist bis 31. Dezember 2013 zu erfüllen.
-13
-
-500.010
 Art. 39
 Aufhebung bisherigen Rechts, Inkrafttreten
 1
@@ -622,9 +655,9 @@ Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 1)
 
-14
-
 AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
+
+15
 
 500.010
 
@@ -692,6 +725,8 @@ Beschluss
 17.12.2013
 17.12.2013
 
+16
+
 Inkrafttreten
 01.01.2009
 01.05.2010
@@ -884,25 +919,28 @@ eingefügt
 AGS Fundstelle
 -
 
-15
-
 500.010
 Beschluss
 23.06.2015
-
-16
+17.05.2016
 
 Inkrafttreten
 01.01.2016
+01.06.2016
 
 Element
 Art. 26 Abs. 3
+Art. 25a
 
 Änderung
 geändert
+eingefügt
 
 AGS Fundstelle
 2015-019
+2016-009
+
+17
 
 500.010
 
@@ -962,13 +1000,15 @@ Titel 4.
 Art. 23a
 Art. 24
 Art. 25
+Art. 25a
 Art. 26
 Art. 26 Abs. 3
 Art. 31
 Art. 32
 Art. 33a
 Titel 5.
-Art. 37
+
+18
 
 Beschluss
 16.12.2008
@@ -1025,12 +1065,12 @@ Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
+17.05.2016
 21.12.2010
 23.06.2015
 21.05.2013
 21.12.2010
 17.12.2013
-18.12.2012
 18.12.2012
 
 Inkrafttreten
@@ -1088,12 +1128,12 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.06.2016
 01.01.2011
 01.01.2016
 01.06.2013
 01.01.2011
 01.01.2014
-01.01.2013
 01.01.2013
 
 Änderung
@@ -1151,34 +1191,37 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
 Titel geändert
 geändert
 aufgehoben
 aufgehoben
 eingefügt
 geändert
-Titel geändert
 
 AGS Fundstelle
+2016-009
 2015-019
 -
 
-17
-
 500.010
 Element
+Art. 37
 Art. 38a
 
-18
-
 Beschluss
+18.12.2012
 18.12.2012
 
 Inkrafttreten
 01.01.2013
+01.01.2013
 
 Änderung
+Titel geändert
 totalrevidiert
 
 AGS Fundstelle
 -
+
+19
