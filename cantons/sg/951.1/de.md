@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/74057/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/74062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Verwaltungsrechtspflege
-vom 16. Mai 1965 (Stand 1. April 2016)
+vom 16. Mai 1965 (Stand 1. Juni 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrats vom 26. April 19631 Kenntnis genommen
@@ -932,9 +932,9 @@ Art. 43bis*
 e) Departement
 
 Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicherungsgericht oder an die Regierung offensteht, können mit Rekurs beim zuständigen Departement angefochten werden:
-a) Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen
-Anstalt, ausgenommen der Verwaltungskommission der Gebäudeversicherungsanstalt;
-b) Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule des Kantons St.Gallen, des Verwaltungsrates der Spitalverbunde und des Gesundheitsrates.
+a)* Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen
+Anstalt, ausgenommen des Verwaltungsrates der Gebäudeversicherung;
+b)* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
 1
 
 Art. 43ter*
@@ -1070,7 +1070,7 @@ Gründen die Vollstreckbarkeit anordnet.
 1
 
 Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Für die Regierung
-verfügt das zuständige Departement, für die übrigen Kollegialbehörden der Vorsitzende. Die Verfügung ist endgültig.
+verfügt das zuständige Departement, für die übrigen Kollegialbehörden der Vorsitzende.*
 2
 
 19
@@ -1204,7 +1204,7 @@ b) gegen Verwaltungsbehörden
 
 Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen
 und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule,
-des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule des Kantons St.Gallen, der Verwaltungskommission der Gebäudeversicherungsanstalt, des Verwaltungsrates der Spitalverbunde und des Gesundheitsrates.
+des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, des Verwaltungsrates der Gebäudeversicherung und des Gesundheitsrates.*
 1
 
 Die Beschwerde ist unzulässig:
@@ -1212,11 +1212,9 @@ a) in folgenden Angelegenheiten:
 1. Staatsaufsicht, wenn nicht Verletzung der Autonomie geltend gemacht
 wird;
 2. ...;
-3. Finanzausgleich;
-3bis. Beiträge zur Förderung der Vereinigung von Gemeinden und Inkorporation von Schulgemeinden;
-4. Wahlen und Ernennungen. Zulässig ist die Beschwerde gegen Verfügungen und Entscheide im öffentlich-rechtlichen Dienstverhältnis und gegen
-Disziplinarmassnahmen, unzulässig jedoch bei der erstmaligen Begründung des Dienstverhältnisses und bei einer Beförderung, es sei denn, eine
-Verletzung der Gleichstellung der Geschlechter werde geltend gemacht;
+3.* …
+3bis.*…
+4.* Wahlen und Ernennungen mit vorwiegend politischem Charakter;
 5. ...;
 6. ...;
 7. ...;
@@ -1225,7 +1223,7 @@ b) gegen Entscheide über:
 Angelegenheiten nach Art. 109 Abs. 2 der Kantonsverfassung;
 2. ...;
 3. ...;
-4. des zuständigen Departementes und der Regierung nach dem Gemeindevereinigungsgesetz.
+4.* …
 2
 
 Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen Verfügungen des zuständigen Departementes über die unentgeltliche Rechtspflege und
@@ -1236,12 +1234,11 @@ Art. 60*
 
 c) vorsorgliche und Vollstreckungsmassnahmen
 
-Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen vorsorgliche Massnahmen und gegen Vollstreckungsmassnahmen, eingeschlossen die Androhung des Vollstreckungszwangs des Versicherungsgerichtes, der Verwaltungsrekurskommission sowie der Regierung und der Departemente, wenn die Hauptsache beim Verwaltungsgericht anfechtbar ist.
+Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen vorsorgliche Massnahmen und gegen Vollstreckungsmassnahmen, eingeschlossen die
+Androhung des Vollstreckungszwangs des Versicherungsgerichtes, der Verwaltungsrekurskommission sowie der Regierung und der Departemente, wenn die
+Hauptsache beim Verwaltungsgericht anfechtbar ist.
 1
 
-21
-
-951.1
 Art. 60bis*
 
 Beschwerdeberechtigung der Regierung
@@ -1250,6 +1247,9 @@ Die Regierung ist zur Erhebung der Beschwerde berechtigt, wenn eine Verfügung
 oder ein Entscheid einer Verwaltungsbehörde des Staates aufgehoben oder geändert wurde.*
 1
 
+21
+
+951.1
 Art. 61
 
 Beschwerdegründe
@@ -1299,15 +1299,17 @@ Klagefälle
 Das Versicherungsgericht beurteilt:
 a) Streitigkeiten nach Art. 57 Abs. 3 und 6 sowie Art. 59 und 89 des Bundesgesetzes über die Krankenversicherung;
 abis) Streitigkeiten nach Art. 55 und 57 des Bundesgesetzes über die Unfallversicherung;
+b) Streitigkeiten nach Art. 26 Abs. 4 des Bundesgesetzes über die Invalidenversicherung;
+c) Streitigkeiten nach Art. 27 des Bundesgesetzes über die Militärversicherung;
+d) Streitigkeiten zwischen Familienausgleichskassen;
 1
 
 22
 
 951.1
-b) Streitigkeiten nach Art. 26 Abs. 4 des Bundesgesetzes über die Invalidenversicherung;
-c) Streitigkeiten nach Art. 27 des Bundesgesetzes über die Militärversicherung;
-d) Streitigkeiten zwischen Familienausgleichskassen;
-e) Streitigkeiten aus öffentlich-rechtlichen Versicherungen für Behördenmitglieder und öffentliche Angestellte;
+e)
+
+Streitigkeiten aus öffentlich-rechtlichen Versicherungen für Behördenmitglieder und öffentliche Angestellte;
 ebis) Streitigkeiten nach Art. 73 des Bundesgesetzes über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge;
 f) weitere Streitigkeiten, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit der
@@ -1356,13 +1358,8 @@ Entscheide des Versicherungsgerichtes können innert vierzehn Tagen mit Beschwer
 1bis.Klage vor der Verwaltungsrekurskommission*
 Art. 71a*
 
-(3.4.1bis.)
-
 …
 
-23
-
-951.1
 Art. 71b*
 
 …
@@ -1371,6 +1368,11 @@ Art. 71c*
 
 …
 
+(3.4.1bis.)
+
+23
+
+951.1
 Art. 71d*
 
 …
@@ -1418,6 +1420,14 @@ b) öffentlich-rechtliche Streitigkeiten in anderen Angelegenheiten, in denen we
 werden kann.
 1
 
+Art. 77
+
+Massgebliche Vorschriften
+
+Die Klage vor der Regierung richtet sich sachgemäss nach den Vorschriften über
+den Rekurs.*
+1
+
 21
 22
 
@@ -1427,14 +1437,6 @@ SR 272.
 sGS 961.2.
 
 951.1
-Art. 77
-
-Massgebliche Vorschriften
-
-Die Klage vor der Regierung richtet sich sachgemäss nach den Vorschriften über
-den Rekurs.*
-1
-
 Richtet sich der Anspruch gegen ein Gemeinwesen, so kann die Klage erst erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde des
 Gemeinwesens den Anspruch abgelehnt hat.
 2
@@ -1480,9 +1482,6 @@ Verfügung begründeten Angestelltenverhältnis in Gemeinden; ausgenommen sind
 Ansprüche von Angestellten aus öffentlich-rechtlichen Versicherungen.
 1
 
-25
-
-951.1
 Art. 79ter*
 
 c) Gestaltung des Arbeitsvertrags
@@ -1491,6 +1490,13 @@ Das Verwaltungsgericht beurteilt Klagen auf Gestaltung des Arbeitsvertrags nach
 Art. 16 Abs. 3 des Personalgesetzes vom 25. Januar 2011.23
 1
 
+23
+
+sGS 143.1.
+
+25
+
+951.1
 Art. 80*
 
 Massgebliche Vorschriften
@@ -1538,13 +1544,11 @@ Ihr Entscheid kann innert vierzehn Tagen an die zuständige Rechtsmittelinstanz
 weitergezogen werden.
 2
 
-23
 24
 25
 
 26
 
-sGS 143.1.
 sGS 941.1.
 sGS 962.1.
 
@@ -2449,6 +2453,8 @@ Art. 41ter
 Art. 42
 Art. 43
 Art. 43bis
+Art. 43bis, Abs. 1, a)
+Art. 43bis, Abs. 1, b)
 Art. 43ter
 Art. 44
 Art. 45
@@ -2456,6 +2462,7 @@ Art. 46, Abs. 2
 Art. 47, Abs. 3
 Art. 49
 Art. 51
+Art. 51, Abs. 2
 Art. 51bis
 Art. 53
 Art. 55
@@ -2465,6 +2472,11 @@ Art. 57
 Art. 58
 Art. 59
 Art. 59bis
+Art. 59bis, Abs. 1
+Art. 59bis, Abs. 2, a), 3.
+Art. 59bis, Abs. 2, a), 3bis.
+Art. 59bis, Abs. 2, a), 4.
+Art. 59bis, Abs. 2, b), 4.
 Art. 60
 Art. 60bis
 Art. 60bis
@@ -2475,14 +2487,6 @@ Art. 65
 Art. 69
 Art. 70
 Art. 71
-Gliederungstitel 3.4.1bis.
-Art. 71a
-Art. 71b
-Art. 71c
-Art. 71d
-Gliederungstitel 3.4.2.
-Art. 72
-Art. 73
 
 Änderungstyp
 eingefügt
@@ -2494,22 +2498,6 @@ eingefügt
 geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -2518,16 +2506,32 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
+geändert
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 nGS-Fundstelle
 45–99
@@ -2539,6 +2543,8 @@ nGS-Fundstelle
 42–55
 42–55
 42–55
+2016-053
+2016-053
 31–27
 47–149
 42–99
@@ -2546,6 +2552,7 @@ nGS-Fundstelle
 31–27
 42–55
 42–55
+2016-053
 42–55
 42–55
 45–99
@@ -2555,6 +2562,11 @@ nGS-Fundstelle
 45–99
 47–149
 47–85
+2016-053
+2016-053
+2016-053
+2016-053
+2016-053
 47–149
 31–27
 35–35
@@ -2565,14 +2577,6 @@ nGS-Fundstelle
 42–55
 29–44
 42–55
-44–52
-47–149
-47–149
-47–149
-47–149
-35–35
-35–35
-35–35
 
 Erlassdatum
 15.06.2010
@@ -2584,6 +2588,8 @@ Erlassdatum
 23.01.2007
 23.01.2007
 23.01.2007
+04.08.2015
+04.08.2015
 09.11.1995
 24.04.2012
 17.06.2007
@@ -2591,6 +2597,7 @@ Erlassdatum
 09.11.1995
 23.01.2007
 23.01.2007
+04.08.2015
 23.01.2007
 23.01.2007
 15.06.2010
@@ -2600,6 +2607,11 @@ Erlassdatum
 15.06.2000
 24.04.2012
 26.06.2012
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
 24.04.2012
 09.11.1995
 26.05.2000
@@ -2610,14 +2622,6 @@ Erlassdatum
 23.01.2007
 11.11.1993
 23.01.2007
-01.06.2008
-24.04.2012
-24.04.2012
-24.04.2012
-24.04.2012
-26.05.2000
-26.05.2000
-26.05.2000
 
 Vollzugsbeginn
 keine Angabe
@@ -2629,6 +2633,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
 keine Angabe
 01.01.2013
 keine Angabe
@@ -2636,6 +2642,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2645,6 +2652,11 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.09.2012
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2013
 keine Angabe
 keine Angabe
@@ -2652,14 +2664,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2668,6 +2672,14 @@ keine Angabe
 
 951.1
 Bestimmung
+Gliederungstitel 3.4.1bis.
+Art. 71a
+Art. 71b
+Art. 71c
+Art. 71d
+Gliederungstitel 3.4.2.
+Art. 72
+Art. 73
 Art. 74
 Art. 75
 Gliederungstitel 3.4.3.
@@ -2703,17 +2715,18 @@ Art. 100, Abs. 1
 Art. 100, Abs. 2
 Art. 107
 Art. 110
-Art. 113
-Art. 115
-Art. 124
-Art. 125
-Art. 126
-Art. 133, Abs. 3
-Art. 134, Abs. 1
 
 40
 
 Änderungstyp
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -2749,15 +2762,16 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
 
 nGS-Fundstelle
+44–52
+47–149
+47–149
+47–149
+47–149
+35–35
+35–35
+35–35
 45–99
 35–35
 31–27
@@ -2793,15 +2807,16 @@ nGS-Fundstelle
 31–27
 45–99
 7, 559
-4, 421
-23–24
-33–116
-33–116
-5, 511
-19–91
-31–27
 
 Erlassdatum
+01.06.2008
+24.04.2012
+24.04.2012
+24.04.2012
+24.04.2012
+26.05.2000
+26.05.2000
+26.05.2000
 15.06.2010
 26.05.2000
 09.11.1995
@@ -2837,15 +2852,16 @@ Erlassdatum
 09.11.1995
 15.06.2010
 25.04.1971
-16.10.1966
-20.03.1966
-09.04.1998
-09.04.1998
-18.06.1968
-31.05.1984
-09.11.1995
 
 Vollzugsbeginn
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2881,6 +2897,45 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+
+951.1
+Bestimmung
+Art. 113
+Art. 115
+Art. 124
+Art. 125
+Art. 126
+Art. 133, Abs. 3
+Art. 134, Abs. 1
+
+Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+
+nGS-Fundstelle
+4, 421
+23–24
+33–116
+33–116
+5, 511
+19–91
+31–27
+
+Erlassdatum
+16.10.1966
+20.03.1966
+09.04.1998
+09.04.1998
+18.06.1968
+31.05.1984
+09.11.1995
+
+Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2889,7 +2944,72 @@ keine Angabe
 keine Angabe
 keine Angabe
 
-951.1
+Änderungstyp
+Grunderlass
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+3, 477
+23–24
+4, 421
+5, 511
+7, 559
+19–91
+19–91
+19–91
+23–81
+25–92
+29–44
+29–44
+29–68
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+31–27
+33–116
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 16.05.1965
@@ -2923,29 +3043,9 @@ Erlassdatum
 09.11.1995
 09.11.1995
 09.04.1998
-09.04.1998
-09.04.1998
-01.04.1999
-01.04.1999
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-26.05.2000
-15.06.2000
 
 Vollzugsbeginn
 01.07.1966
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3009,107 +3109,21 @@ Art. 100, Abs. 1
 Art. 100, Abs. 2
 Art. 134, Abs. 1
 Art. 16, Abs. 3
-Art. 124
-Art. 125
-Gliederungstitel 3.7.
-Art. 95, Abs. 3
-Art. 60bis
-Gliederungstitel 3.4.2.
-Art. 72
-Art. 73
-Art. 75
-Art. 58
-
-Änderungstyp
-Grunderlass
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-nGS-Fundstelle
-3, 477
-23–24
-4, 421
-5, 511
-7, 559
-19–91
-19–91
-19–91
-23–81
-25–92
-29–44
-29–44
-29–68
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-31–27
-33–116
-33–116
-33–116
-34–54
-34–54
-35–35
-35–35
-35–35
-35–35
-35–35
-45–99
 
 41
 
 951.1
 Erlassdatum
+09.04.1998
+09.04.1998
+01.04.1999
+01.04.1999
+26.05.2000
+26.05.2000
+26.05.2000
+26.05.2000
+26.05.2000
+15.06.2000
 23.01.2007
 23.01.2007
 23.01.2007
@@ -3143,20 +3157,20 @@ Erlassdatum
 15.06.2010
 15.06.2010
 15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
 
 42
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3190,18 +3204,18 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
+Art. 124
+Art. 125
+Gliederungstitel 3.7.
+Art. 95, Abs. 3
+Art. 60bis
+Gliederungstitel 3.4.2.
+Art. 72
+Art. 73
+Art. 75
+Art. 58
 Art. 2
 Art. 4
 Art. 26
@@ -3235,18 +3249,18 @@ Art. 30ter
 Art. 31
 Art. 31bis
 Gliederungstitel 3.1bis.
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 39ter
-Art. 39quater
-Art. 41bis
 
 Änderungstyp
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -3280,18 +3294,18 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
+33–116
+33–116
+34–54
+34–54
+35–35
+35–35
+35–35
+35–35
+35–35
+45–99
 42–55
 42–55
 42–55
@@ -3325,19 +3339,19 @@ nGS-Fundstelle
 45–99
 45–99
 45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
 
 951.1
 Erlassdatum
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
 15.06.2010
 15.06.2010
 15.06.2010
@@ -3371,13 +3385,6 @@ Erlassdatum
 24.04.2012
 24.04.2012
 24.04.2012
-24.04.2012
-24.04.2012
-26.06.2012
-18.11.2014
-04.08.2015
-04.08.2015
-04.08.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -3403,6 +3410,16 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3413,15 +3430,18 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.09.2012
-01.04.2016
-01.01.2016
-01.01.2016
-01.01.2016
 
 Bestimmung
+Art. 33
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 39ter
+Art. 39quater
+Art. 41bis
 Art. 55
 Art. 55bis
 Art. 56
@@ -3455,17 +3475,20 @@ Art. 60
 Art. 71a
 Art. 71b
 Art. 71c
-Art. 71d
-Art. 97bis
-Art. 59bis
-Art. 41, Abs. 1, f)
-Art. 30, Abs. 2, d)
-Art. 30, Abs. 2, e)
-Art. 30, Abs. 3
 
 Änderungstyp
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3497,15 +3520,18 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
 45–99
 45–99
 45–99
@@ -3539,6 +3565,81 @@ nGS-Fundstelle
 47–149
 47–149
 47–149
+
+43
+
+951.1
+Erlassdatum
+24.04.2012
+24.04.2012
+26.06.2012
+18.11.2014
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+
+44
+
+Vollzugsbeginn
+01.01.2013
+01.01.2013
+01.09.2012
+01.04.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Bestimmung
+Art. 71d
+Art. 97bis
+Art. 59bis
+Art. 41, Abs. 1, f)
+Art. 30, Abs. 2, d)
+Art. 30, Abs. 2, e)
+Art. 30, Abs. 3
+Art. 43bis, Abs. 1, a)
+Art. 43bis, Abs. 1, b)
+Art. 51, Abs. 2
+Art. 59bis, Abs. 1
+Art. 59bis, Abs. 2, a), 3.
+Art. 59bis, Abs. 2, a), 3bis.
+Art. 59bis, Abs. 2, a), 4.
+Art. 59bis, Abs. 2, b), 4.
+
+Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+
+nGS-Fundstelle
 47–149
 47–149
 47–85
@@ -3546,5 +3647,11 @@ nGS-Fundstelle
 2015-089
 2015-089
 2015-089
-
-43
+2016-053
+2016-053
+2016-053
+2016-053
+2016-053
+2016-053
+2016-053
+2016-053
