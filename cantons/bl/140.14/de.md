@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.14"
 title: "Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/16567/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/16572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3836"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 betreffend Pflichtenheft des Planungs- und
 Strategieausschusses
-Vom 21. Dezember 2010 (Stand 1. Juli 2013)
-
+Vom 21. Dezember 2010 (Stand 1. Juni 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 38 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831),
 beschliesst:
@@ -45,10 +44,11 @@ einer kohärenten und nachhaltigen Politik im Rahmen der Legislaturplanung;
 d.
 unterstützt den Regierungsrat bei der Kommunikation einer kohärenten
 und nachhaltigen Politik;
+*
 e.
-entwickelt das strategische politische Steuerungssystem weiter.
-f. * kann Fachgruppen zu direktionsübergreifenden Fragen bilden.
-1) SGS 140, GS 28.436
+entwickelt das strategische politische Steuerungssystem weiter;
+f. * kann Fachgruppen zu direktionsübergreifenden Fragen bilden;
+1) GS 28.436, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -58,26 +58,29 @@ GS 37.0348
 
 140.14
 
+g. *
+
+unterstützt im Rahmen seiner Möglichkeiten die Umsetzung der im Zusammenhang mit der Standortförderung ergangenen Entscheide in den
+Direktionen.
 2
-
 Die Aufgaben und die Verantwortungen werden in einem Handbuch geregelt.
-
 § 3
 Mitglieder und Leitung
 1
 Der Ausschuss setzt sich zusammen aus: *
 a.
-den 5 Generalsekretärinnen bzw. den Generalsekretären
+den 5 Generalsekretärinnen bzw. den Generalsekretären,
 b.
-einer Vertretung der Landeskanzlei,
+1 Vertretung der Landeskanzlei,
 c.
 der für die Finanzplanung verantwortlichen Person (FKD).
 2
-Der Regierungsrat regelt die Leitung wie folgt: Die Co-Leitung wird wahrgenommen durch *
+Der Regierungsrat regelt die Leitung wie folgt:
+Die Co-Leitung wird wahrgenommen durch: *
 a.
 die Finanzverwalterin bzw. durch den Finanzverwalter (FKD) und
 b.
-einer Vertretung der FKD-Generalsekretärin bzw. dem FKD-Generalsekretär.
+1 Vertretung der FKD-Generalsekretärin bzw. dem FKD-Generalsekretär.
 3
 Die Mitglieder bestimmen ihre Stellvertretungen.
 4
@@ -105,10 +108,7 @@ Kommunikation
 Der Planungs- und Strategieausschuss wird durch die Arbeitsgruppe «Kommunikation 2012 - 2015» unterstützt. Diese beantragt und entwickelt die Kommunikationsmassnahmen, die im Zusammenhang mit den Planungsinstrumenten und dem Berichtswesens sowie der Umsetzung der strategischen Planung
 des Regierungsrates stehen. Die Arbeitsgruppe «Kommunikation 2012 - 2015»
 wird vom Regierungsrat eingesetzt.
-§ 7*
-Schlussbestimmungen
-1
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0348
@@ -117,8 +117,11 @@ GS 37.0348
 
 140.14
 
+§ 7*
+Schlussbestimmungen
+1
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 2
-
 Organisation und Verankerung des Planungs- und Strategieausschusses innerhalb der kantonalen Verwaltung werden nach Ablauf jeder Legislatur überprüft und bei Bedarf angepasst.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -200,6 +203,36 @@ totalrevidiert
 
 GS 38.190
 
+24.05.2016
+
+01.06.2016
+
+§ 2 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.013
+
+24.05.2016
+
+01.06.2016
+
+§ 2 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.013
+
+24.05.2016
+
+01.06.2016
+
+§ 2 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2016.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0348
@@ -229,6 +262,16 @@ Erstfassung
 
 GS 37.0348
 
+§ 2 Abs. 1, lit. e.
+
+24.05.2016
+
+01.06.2016
+
+geändert
+
+GS 2016.013
+
 § 2 Abs. 1, lit. f.
 
 18.06.2013
@@ -238,6 +281,26 @@ GS 37.0348
 eingefügt
 
 GS 38.190
+
+§ 2 Abs. 1, lit. f.
+
+24.05.2016
+
+01.06.2016
+
+geändert
+
+GS 2016.013
+
+§ 2 Abs. 1, lit. g.
+
+24.05.2016
+
+01.06.2016
+
+eingefügt
+
+GS 2016.013
 
 § 3 Abs. 1
 
