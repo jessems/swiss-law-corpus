@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/212/4"
 title: "Verordnung über den Nachweis der Treffsicherheit"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/4/versions/1825/show_as_json"
+version: "2016-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/4/versions/1868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Nachweis der Treffsicherheit
 
 (Treffsicherheitsnachweisverordnung, TsNwV)
 
-Vom 20.10.2015 (Stand 01.01.2016)
+Vom 20.10.2015 (Stand 01.06.2016)
 
 Der Regierungsrat,
 
@@ -61,9 +61,9 @@ verordnet:
 
 <sup>1</sup> Nachweise können nur auf Schiessanlagen erfüllt werden, die auf der Liste der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt sind.
 
-<sup>2</sup> Im Kanton Glarus können Nachweise nur auf den Schiessanlagen «Klöntal» und «Äschen Oberseetal» erfüllt werden.
+<sup>2</sup> Die Abteilung Jagd und Fischerei bestimmt die Schiessanlagen im Kanton Glarus, welche auf der Liste der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt werden. Sie berücksichtigt hierbei die Eignung der Anlagen. \*
 
-<sup>3</sup> Die Abteilung Jagd und Fischerei kann in besonderen Fällen weitere Schiessanlagen anerkennen. Die Anerkennung ist zu befristen, gilt längstens jedoch für das laufende Kalenderjahr.
+<sup>3</sup> … \*
 
 ###### Art. 6 Ausweispflicht
 
@@ -82,11 +82,15 @@ SBE 2015 44
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.10.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 44 |
+| 10.05.2016 | 01.06.2016 | Art. 5 Abs. 2 | geändert | SBE 2016 08 |
+| 10.05.2016 | 01.06.2016 | Art. 5 Abs. 3 | aufgehoben | SBE 2016 08 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.10.2015 | 01.01.2016 | Erstfassung | SBE 2015 44 |
+| Art. 5 Abs. 2 | 10.05.2016 | 01.06.2016 | geändert | SBE 2016 08 |
+| Art. 5 Abs. 3 | 10.05.2016 | 01.06.2016 | aufgehoben | SBE 2016 08 |
 
 [^1]: GS VI E/211/2
