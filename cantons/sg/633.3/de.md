@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "633.3"
 title: "Gesetz über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos"
 lang: "de"
-version: "2012-01-31"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.3/versions/1879/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/633.3/versions/2082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14374"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos
 
-vom 21.12.1941 (Stand 31.01.2012)
+vom 21.12.1941 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons St.Gallen,
 
@@ -73,11 +73,11 @@ erlässt als Gesetz:[^3]
 
 <sup>2</sup> …
 
-<sup>3</sup> Die Mitglieder dieser Kommissionen, ihre Präsidenten und deren Stellvertreter werden von der Regierung gewählt.
+<sup>3</sup> Die Mitglieder dieser Kommissionen, ihre Präsidenten und deren Stellvertreter werden von der Regierung nach fachlichen Kriterien gewählt.\*
 
 ###### Art. 10\*
 
-<sup>1</sup> Die Meliorationskommission ist das oberste Organ des Werkes. Sie besteht aus 13 Mitgliedern, von denen in der Regel der Präsident dem Regierungsrat angehören soll. Die Perimeterpflichtigen sollen in der Meliorationskommission angemessen vertreten sein.
+<sup>1</sup> Die Meliorationskommission ist das oberste Organ des Werkes. Sie besteht aus 13 Mitgliedern. Die Vorsteherin oder der Vorsteher des zuständigen Departementes nimmt nicht in die Meliorationskommission Einsitz. Die Perimeterpflichtigen sollen in der Meliorationskommission angemessen vertreten sein. Im Übrigen konstituiert sich die Kommission selbst.\*
 
 ###### Art. 11\*
 
@@ -93,23 +93,27 @@ erlässt als Gesetz:[^3]
 
 <sup>1</sup> Aus der Mitte der Meliorationskommission wird eine Vollzugskommission von höchstens fünf Mitgliedern bestellt, in welcher der Präsident der Meliorationskommission den Vorsitz führt. Sie vergibt die Arbeiten und vollzieht die Beschlüsse der Meliorationskommission.
 
+###### Art. 12a\*
+
+<sup>1</sup> Die Regierung kann Mitglieder der Meliorationskommission und der Vollzugskommission bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^7] werden sachgemäss angewendet.
+
 ###### Art. 13
 
 <sup>1</sup> Die Schätzungskommission besteht aus drei Mitgliedern und drei Ersatzmännern. Die Mitglieder und Ersatzmänner dürfen nicht Grundeigentümer oder Grundpfandgläubiger im Meliorationsgebiete sein. Nötigenfalls kann der Regierungsrat mehr als eine Schätzungskommission bestellen.
 
-<sup>2</sup> Die Schätzungskommission setzt die Perimetergrenze fest, bewertet die in den Perimeter einbezogenen Grundstücke und bestimmt den Kostenverteiler sowie die Auslösungssummen für den Wegfall bisheriger dinglicher Lasten. Ebenso ist sie zuständig für die Neuregelung der Unterhaltspflichten an bisherigen Wegen, Gräben und Kanälen, die im Perimetergebiete bestehen bleiben.[^7]
+<sup>2</sup> Die Schätzungskommission setzt die Perimetergrenze fest, bewertet die in den Perimeter einbezogenen Grundstücke und bestimmt den Kostenverteiler sowie die Auslösungssummen für den Wegfall bisheriger dinglicher Lasten. Ebenso ist sie zuständig für die Neuregelung der Unterhaltspflichten an bisherigen Wegen, Gräben und Kanälen, die im Perimetergebiete bestehen bleiben.[^8]
 
 <sup>3</sup> Die Schätzungskommission kann über Streitfragen, die für die Beurteilung der Beitragspflicht oder des Kostenverteilers von Bedeutung sind, entscheiden,
 
-<sup>4</sup> auch wenn sie an sich in die Zuständigkeit der ordentlichen Gerichte gehören würden (Bestand von Dienstbarkeiten und dergleichen). Sie hat den Beteiligten Gelegenheit zu geben, ihre Interessen zu vertreten.[^8]
+<sup>4</sup> auch wenn sie an sich in die Zuständigkeit der ordentlichen Gerichte gehören würden (Bestand von Dienstbarkeiten und dergleichen). Sie hat den Beteiligten Gelegenheit zu geben, ihre Interessen zu vertreten.[^9]
 
 ###### Art. 14\*
 
-<sup>1</sup> Die Verwaltungsrekurskommission entscheidet über die Rekurse gegen Verfügungen und Entscheide der Schätzungskommission.[^9]
+<sup>1</sup> Die Verwaltungsrekurskommission entscheidet über die Rekurse gegen Verfügungen und Entscheide der Schätzungskommission.[^10]
 
 ###### Art. 15
 
-<sup>1</sup> Das Schätzungsprotokoll[^10] und der Kostenverteilungsplan werden von der Schätzungskommission während 20 Tagen zur Einsicht der Beteiligten aufgelegt. Zeit und Ort der Auflage sind den Beteiligten der Auflage vorgängig durch eingeschriebenen Brief zur Kenntnis zu bringen; damit ist die Mitteilung zu verbinden, dass innert der Auflagefrist an die Verwaltungsrekurskommission schriftlich rekurriert werden kann. Das Rekursrecht steht auch der Meliorationskommission zu.\*
+<sup>1</sup> Das Schätzungsprotokoll[^11] und der Kostenverteilungsplan werden von der Schätzungskommission während 20 Tagen zur Einsicht der Beteiligten aufgelegt. Zeit und Ort der Auflage sind den Beteiligten der Auflage vorgängig durch eingeschriebenen Brief zur Kenntnis zu bringen; damit ist die Mitteilung zu verbinden, dass innert der Auflagefrist an die Verwaltungsrekurskommission schriftlich rekurriert werden kann. Das Rekursrecht steht auch der Meliorationskommission zu.\*
 
 <sup>2</sup> Die Verwaltungsrekurskommission hat den Parteien und denjenigen Grundeigentümern, gegen die sich der Rekurs richtet, Gelegenheit zu geben, ihre Interessen zu vertreten.\*
 
@@ -125,16 +129,16 @@ erlässt als Gesetz:[^3]
 
 ###### Art. 17
 
-<sup>1</sup> Dem Meliorationswerk steht für die Durchführung der in Art. 2 vorgesehenen Massnahmen das Recht der Enteignung zu. Die Enteignung richtet sich nach dem Enteignungsgesetz.[^11] Die Schätzung obliegt der Schätzungskommission nach Art. 13 dieses Gesetzes.\*
+<sup>1</sup> Dem Meliorationswerk steht für die Durchführung der in Art. 2 vorgesehenen Massnahmen das Recht der Enteignung zu. Die Enteignung richtet sich nach dem Enteignungsgesetz.[^12] Die Schätzung obliegt der Schätzungskommission nach Art. 13 dieses Gesetzes.\*
 
 - 1. An Stelle einer vom Kantonsgerichte zu wählenden Kommission tritt die in Art. 13 genannte Schätzungskommission;
 - 2.\* die Entscheide der Schätzungskommission können an die Verwaltungsrekurskommission weitergezogen werden.
 
 ###### Art. 18
 
-<sup>1</sup> Die Amtsdauer der Mitglieder der in Art. 10 bis 14 genannten Kommissionen beträgt vier Jahre.
+<sup>1</sup> Die Amtsdauer der in Art. 10 bis 14 genannten Kommissionen beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres.\*
 
-<sup>2</sup> Der Regierungsrat setzt die Entschädigung für die Tätigkeit der Kommissionsmitglieder durch ein Reglement[^12] fest.
+<sup>2</sup> Die Regierung setzt die Entschädigung für die Tätigkeit der Kommissionsmitglieder fest.\*
 
 ###### Art. 19\*
 
@@ -202,15 +206,20 @@ nGS 20–102
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20–102 | 21.12.1941 | 22.12.1941 |
 | Art. 9 | geändert | 47–58 | 23.01.2007 | *keine Angabe* |
+| Art. 9, Abs. 3 | geändert | 2016-050 | 04.08.2015 | 01.06.2016 |
 | Art. 10 | geändert | 37–91 | 21.06.2002 | *keine Angabe* |
+| Art. 10, Abs. 1 | geändert | 2016-050 | 04.08.2015 | 01.06.2016 |
 | Art. 11 | geändert | 37–91 | 21.06.2002 | *keine Angabe* |
 | Art. 12 | geändert | 37–91 | 21.06.2002 | *keine Angabe* |
+| Art. 12a | eingefügt | 2016-050 | 04.08.2015 | 01.06.2016 |
 | Art. 14 | geändert | 3, 477 | 16.05.1965 | *keine Angabe* |
 | Art. 15, Abs. 1 | geändert | 3, 477 | 16.05.1965 | *keine Angabe* |
 | Art. 15, Abs. 2 | geändert | 3, 477 | 16.05.1965 | *keine Angabe* |
 | Art. 15, Abs. 3 | geändert | 3, 477 | 16.05.1965 | *keine Angabe* |
 | Art. 17, Abs. 1 | geändert | 19–91 | 31.05.1984 | *keine Angabe* |
 | Art. 17, Abs. 1, 2. | geändert | 3, 477 | 16.05.1965 | *keine Angabe* |
+| Art. 18, Abs. 1 | geändert | 2016-050 | 04.08.2015 | 01.06.2016 |
+| Art. 18, Abs. 2 | geändert | 2016-050 | 04.08.2015 | 01.06.2016 |
 | Art. 19 | geändert | 37–91 | 21.06.2002 | *keine Angabe* |
 | Art. 20 | geändert | 47–58 | 31.01.2012 | *keine Angabe* |
 
@@ -231,6 +240,11 @@ nGS 20–102
 | 21.06.2002 | *keine Angabe* | Art. 19 | geändert | 37–91 |
 | 23.01.2007 | *keine Angabe* | Art. 9 | geändert | 47–58 |
 | 31.01.2012 | *keine Angabe* | Art. 20 | geändert | 47–58 |
+| 04.08.2015 | 01.06.2016 | Art. 9, Abs. 3 | geändert | 2016-050 |
+| 04.08.2015 | 01.06.2016 | Art. 10, Abs. 1 | geändert | 2016-050 |
+| 04.08.2015 | 01.06.2016 | Art. 12a | eingefügt | 2016-050 |
+| 04.08.2015 | 01.06.2016 | Art. 18, Abs. 1 | geändert | 2016-050 |
+| 04.08.2015 | 01.06.2016 | Art. 18, Abs. 2 | geändert | 2016-050 |
 
 [^1]: ABl 1941, 805.
 [^2]: BB über die Zusicherung eines Bundesbeitrages an den Kanton St.Gallen für die Melioration der Rheinebene vom 25. September 1941, SR 723.3 (aufgehoben).
@@ -238,12 +252,12 @@ nGS 20–102
 [^4]: Siehe Art. 1 und 2 des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
 [^5]: Vgl. GRB über die Gewährung eines Nachtragskredites für die Melioration der Rheinebene, GS 19, 430.
 [^6]: Siehe Art. 3 lit. a des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
-[^7]: Siehe Art. 10 Abs. 1 des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
-[^8]: Siehe Art. 10 Abs. 1 lit. e des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
-[^9]: Siehe Art. 41 lit. c Ziff. 5 VRP.
-[^10]: Siehe Art. 10 Abs. 3 des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
-[^11]: sGS 735.1.
-[^12]: Siehe nunmehr V über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung, sGS 145.1.
+[^7]: sGS 143.1.
+[^8]: Siehe Art. 10 Abs. 1 des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
+[^9]: Siehe Art. 10 Abs. 1 lit. e des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
+[^10]: Siehe Art. 41 lit. c Ziff. 5 VRP.
+[^11]: Siehe Art. 10 Abs. 3 des R über die Organisation und Geschäftsordnung der Melioration der Rheinebene, sGS 633.31.
+[^12]: sGS 735.1.
 [^13]: Siehe Art. 167 Abs. 2 Ziff. 3 und Abs. 3 EG-ZGB, sGS 911.1; Art. 108 ff. EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
 [^14]: Art. 18 ff. des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451; Art. 23 ff. der eidgVV zum NHG, SR 451.1 (aufgehoben), siehe nunmehr eidgV über den Natur- und Heimatschutz vom 16. Januar 1991, SR 451.1; Art. 50FV, sGS 854.11; Art. 1 ff. NSV, sGS 671.1.
 [^15]: Siehe Art. 80 des BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; Art. 28 EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1.
