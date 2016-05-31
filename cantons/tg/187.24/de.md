@@ -1,141 +1,134 @@
 ---
 jurisdiction: "TG"
 number: "187.24"
-title: "Richtlinien des Evangelischen Kirchenrates für den Predigtdienst von Laien in Gottesdiensten"
+title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zur Gottesdienstleitung durch Laien"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/85524/de"
+version: "2016-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.24/versions/2450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17390"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.24
 
-Richtlinien des Evangelischen Kirchenrates für den
-Predigtdienst von Laien in Gottesdiensten
-vom 6. März 2002 (Stand 1. April 2002)
+Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zur Gottesdienstleitung durch Laien
 
-1. Allgemeine Bestimmungen
-§ 1
-Grundlage
-1 Es ist Aufgabe aller Christen, Zeugnis von ihrem Glauben abzulegen. Der Kirchenrat der Evangelischen Landeskirche des Kantons Thurgau erlässt die folgenden
-Richtlinien zur Ausbildung und generellen Zulassung von Laien zum Predigtdienst.
-§ 2
-Geltungsbereich
-1 Die Richtlinien gelten für Personen, denen gemäss § 3 Absatz 1 litera a der von der
-Synode am 28. Februar 2000 erlassenen Verordnung zur Kirchenordnung 1) aufgrund
-einer entsprechenden Ausbildung die Predigterlaubnis erteilt wird.
-2 Zu einer gemäss § 3 Absatz 1 litera b der Verordnung zur Kirchenordnung aufgrund langjähriger qualifizierter kirchlicher Tätigkeit erteilten Predigterlaubnis kann
-der Kirchenrat sinngemässe Auflagen und Bedingungen festlegen.
-§ 3
-Berechtigung
-1 Die Predigterlaubnis für Laien berechtigt, im Gebiet der Evangelischen Landeskir che des Kantons Thurgau, im Rahmen von Stellvertretungen die Verantwortung zur
-Leitung und Gestaltung von ordentlichen Sonntagsgottesdiensten zu übernehmen.
-Davon ausgenommen sind die in der Kirchenordnung 2) aufgeführten heiligen und
-kirchlichen Handlungen.
-2 Mit der Berechtigung wird kein Anspruch auf Predigteinsätze begründet.
-§ 4
-Einsatz
-1 Für den Einsatz eines Laienpredigers oder einer Laienpredigerin ist die Kirchenvorsteherschaft des Einsatzortes zuständig.
+vom 02.03.2016 (Stand 01.06.2016)
 
-1)
-2)
+# 1. Grundsatz
 
-187.121
-187.12
+###### § 1 Gesetzliche Grundlage
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Die Kirchenverfassung[^1] vom 27. November 2000 hält in § 72 Ziff. 18 fest: Der Kirchenrat kann auf Antrag einer Kirchenvorsteherschaft oder von sich aus einem geeigneten Mitglied der Landeskirche ausnahmsweise die Predigterlaubnis erteilen und die Leitung von Gottesdiensten übertragen.
 
-1
+<sup>2</sup> Die Kirchenordnung[^2] vom 17. Februar 2014 hält in § 26 fest: Der Kirchenrat kann geeigneten Personen aufgrund einer entsprechenden Ausbildung die Erlaubnis zur Gottesdienstleitung erteilen. Die Einzelheiten regelt eine Verordnung.
 
-187.24
+###### § 2 Geltungsbereich
 
-Richtlinien des Evang. Kirchenrates - Predigtdienst von Laien
+<sup>1</sup> Diese Verordnung gilt für Personen, die im Besitz einer Erlaubnis zur Gottesdienstleitung durch Laien im Sinn von § 26 Abs. 4 oder zur Leitung von Abendmahlsfeiern im Sinn von § 55 Abs. 2 und Abs. 3 der Kirchenordnung sind oder diese erwerben wollen.
 
-§ 5
-Begleitkommission
-1 Der Kirchenrat setzt eine Begleitkommission für die Belange des Laienpredigtdienstes ein. Diese umfasst mindestens drei Mitglieder, organisiert die Grundausbildung, Fortbildung und Mentorate und ist Ansprechpartnerin für die Laienprediger
-oder Laienpredigerinnen.
-§ 6
-Aufsicht
-1 Die Begleitkommission ist unmittelbares Aufsichtsorgan; die Oberaufsicht obliegt
-dem Kirchenrat.
+# 2. Berechtigung und Einsatz
 
-2. Zulassung zum Predigtdienst
-§ 7
-Gesuch
-1 Für die Zulassung zu einem Ausbildungsgang für Laienprediger oder Laienpredigerinnen ist ein Gesuch an den Kirchenrat zu richten. Dieses enthält die Personalien
-und zeigt die Beweggründe für den Predigtdienst auf. Dem Gesuch ist eine Bestäti gung über die Teilnahme an Theologie-, Bibel- oder Katechetikkursen sowie eine
-Empfehlung der örtlichen Kirchenvorsteherschaft und eines Pfarrers oder einer Pfarrerin beizulegen. Der Kirchenrat entscheidet auf Antrag der Begleitkommission über
-die Zulassung zur Ausbildung.
-§ 8
-Ausbildung
-1 Die Landeskirche bietet nach ihrem Bedarf Kurse für die Grundausbildung und
-Fortbildungsveranstaltungen für Laienprediger oder Laienpredigerinnen an. Die
-Grundausbildung schliesst mit einem Kolloquium vor der Begleitkommission.
-§ 9
-Provisorium
-1 Nach erfolgreich besuchtem Grundkurs kann der Kirchenrat auf Antrag der Begleitkommission befähigte Personen zu Laienpredigern oder Laienpredigerinnen ernennen. Diese Ernennung erfolgt provisorisch auf zwei Jahre.
-2 Der Kirchenrat wählt auf Vorschlag des Laienpredigers oder der Laienpredigerin
-einen Mentor oder eine Mentorin als persönliche Begleitung während der Zeit des
-Provisoriums.
-§ 10
-Definitive Ernennung
-1 Auf Antrag des Laienpredigers oder der Laienpredigerin und einer Empfehlung der
-Begleitkommission sowie des Mentors oder der Mentorin kann der Kirchenrat die
-definitive Zulassung zum Dienst erteilen.
+###### § 3 Ordentliche Sonntagsgottesdienste
 
-2
+<sup>1</sup> Die Erlaubnis zur Gottesdienstleitung berechtigt, im Gebiet der Evangelischen Landeskirche des Kantons Thurgau im Rahmen von Stellvertretungen die Verantwortung zur Leitung und Gestaltung von ordentlichen Sonntagsgottesdiensten zu übernehmen.
 
-Richtlinien des Evang. Kirchenrates - Predigtdienst von Laien
+<sup>2</sup> Die Erlaubnis zur Gottesdienstleitung berechtigt nicht zur Durchführung von Taufen, Trauungen und Abdankungen.
 
-187.24
+###### § 4 Abendmahlsfeiern
 
-§ 11
-Dauer
-1 Die definitive Ernennung gilt vier Jahre. Die Predigterlaubnis kann vom Kirchenrat
-nach Rücksprache mit der Begleitkommission je um vier weitere Jahre verlängert
-werden. Die Erlaubnis wird insbesondere nicht erneuert, wenn während Jahren keine
-Einsätze mehr erfolgten oder der Einladung zur Weiterbildung unbegründet keine
-Folge geleistet wurde.
-§ 12
-Weiterbildung
-1 Wer als Laie zum Predigtdienst zugelassen ist, verpflichtet sich, regelmässig an den
-vom Kirchenrat angebotenen Fortbildungsveranstaltungen teilzunehmen.
-§ 13
-Berichterstattung
-1 Laienprediger und Laienpredigerinnen berichten der Begleitkommission jährlich
-über ihre Einsätze, Erfahrungen und besuchte Fortbildungsveranstaltungen. Die Begleitkommission erstellt ihrerseits einen zusammenfassenden Bericht zu Handen des
-Kirchenrates.
+<sup>1</sup> Die Erlaubnis zur Leitung von Abendmahlsfeiern berechtigt, im Gebiet der Evangelischen Landeskirche des Kantons Thurgau die Leitung und Gestaltung von Abendmahlsfeiern unter besonderen Umständen zu übernehmen.
 
-3. Schlussbestimmungen
-§ 14
-Übergangsbestimmung
-1 Die im Zeitpunkt des Inkrafttretens dieser Richtlinien bereits ernannten Laienprediger oder Laienpredigerinnen sind definitiv zum Predigtdienst zugelassen.
-§ 15
-Inkrafttreten
-1 Diese Richtlinien treten auf den 1. April 2002 in Kraft.
+<sup>2</sup> Zu den Abendmahlsfeiern unter besonderen Umständen gehören namentlich:
 
-3
+- 1. Öffentliche oder nicht-öffentliche Feiern in Heimen und Institutionen;
+- 2. Nicht-öffentliche Feiern in Lagern und Gemeindegruppen.
 
-187.24
+###### § 5 Einsatz
 
-Richtlinien des Evang. Kirchenrates - Predigtdienst von Laien
+<sup>1</sup> Für den gottesdienstlichen Einsatz von ausgebildeten Laien ist die Kirchenvorsteherschaft des Einsatzortes zuständig.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+# 3. Ausbildung
 
-4
+## 3a. Erwerb der Erlaubnis zur Gottesdienstleitung
 
-Beschluss
-06.03.2002
+###### § 6 Ausbildung
 
-Inkrafttreten
-01.04.2002
+<sup>1</sup> Der Kirchenrat schreibt regelmässig oder nach Bedarf Ausbildungsgänge zum Erwerb der Erlaubnis zur Gottesdienstleitung aus.
 
-Änderung
-Erstfassung
+###### § 7 Aufnahme
 
-Amtsblatt
-11/2002
+<sup>1</sup> In den Ausbildungsgang zur Leitung von Gottesdiensten aufgenommen werden kann, wer
+
+- a) ein Gesuch an die vom Kirchenrat bezeichnete Stelle einreicht, unter Beilage einer Empfehlung eines Pfarramtes oder einer Kirchenvorsteherschaft der Evangelischen Landeskirche des Kantons Thurgau;
+- b) ausreichende biblische und theologische Grundkenntnisse mitbringt;
+- c) ein Aufnahmegespräch mit der Leitung des Ausbildungsgangs bestanden hat.
+
+###### § 8 Umfang und Inhalt
+
+<sup>1</sup> Umfang und Inhalt des Ausbildungsgangs legt der Kirchenrat auf Antrag der Fachkommission fest.
+
+<sup>2</sup> Der Ausbildungsgang schliesst mit einem Kolloquium ab.
+
+<sup>3</sup> Die Berechtigung zur Gottesdienstleitung wird nach bestandenem Kolloquium mit einer Urkunde dokumentiert.
+
+###### § 9 ausserordentliche Zulassung
+
+<sup>1</sup> Aufgrund besonderer Kompetenzen oder anderswo durchlaufener Ausbildungen kann der Kirchenrat auch Personen die Erlaubnis zur Gottesdienstleitung zuerkennen, die nicht am kantonalkirchlichen Ausbildungsgang teilgenommen haben.
+
+## 3b. Erwerb der Erlaubnis zur Leitung von Abendmahlsfeiern
+
+###### § 10 Ausbildung
+
+<sup>1</sup> Der Kirchenrat schreibt regelmässig oder nach Bedarf Ausbildungen zur Leitung von Abendmahlsfeiern aus.
+
+<sup>2</sup> Die Erlaubnis zur Leitung von Abendmahlsfeiern wird nach bestandener Ausbildung mit einer Urkunde dokumentiert.
+
+###### § 11 Teilnahme
+
+<sup>1</sup> An der Ausbildung teilnehmen können Inhaber oder Inhaberinnen der Erlaubnis zur Gottesdienstleitung sowie Leiter oder Leiterinnen von Lagern und Gemeindegruppen, in denen Abendmahl gefeiert wird.
+
+# 4. Weiterbildung und Fachkommission
+
+###### § 12 Fachkommission
+
+<sup>1</sup> Der Kirchenrat setzt eine Fachkommission von 3 – 5 Mitgliedern ein.
+
+###### § 13 Weiterbildung
+
+<sup>1</sup> Die Fachkommission organisiert jährlich mindestens eine Weiterbildung für Inhaber oder Inhaberinnen der Erlaubnis zur Gottesdienstleitung oder zur Leitung von Abendmahlsfeiern.
+
+<sup>2</sup> Die Teilnahme an den Weiterbildungen ist obligatorisch.
+
+###### § 14 Verzeichnis
+
+<sup>1</sup> Der Kirchenrat führt ein Verzeichnis mit den Namen der aktuell zur Leitung von Gottesdiensten und Abendmahlsfeiern Berechtigten.
+
+<sup>2</sup> Wer während drei aufeinanderfolgenden Jahren keine Einsätze mehr wahrnimmt oder mindestens dreimal hintereinander der Einladung zur Weiterbildung unbegründet keine Folge leistet, wird von diesem Verzeichnis gestrichen.
+
+<sup>3</sup> Bis zu einer Wiederaufnahme in das Verzeichnis bleibt die Berechtigung sistiert.
+
+###### § 15 Aberkennung
+
+<sup>1</sup> In begründeten Fällen kann der Kirchenrat einzelnen Inhabern oder Inhaberinnen der Erlaubnis zur Gottesdienstgestaltung oder zur Leitung von Abendmahlsfeiern diese aberkennen.
+
+# 5. Schlussbestimmungen
+
+###### § 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Verordnung ersetzt die Richtlinien des Evangelischen Kirchenrates für den Predigtdienst von Laien in Gottesdiensten vom 6. März 2002.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juni 2016 in Kraft.
+
+10/2016
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 02.03.2016 | 01.06.2016 | Erstfassung | 10/2016 |
+
+[^1]: RB 187.11
+[^2]: RB 187.12
