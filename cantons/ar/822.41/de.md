@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.41"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/818/show_as_json"
+version: "2016-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.41/versions/951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1863"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Familienzulagen
 
 (EG zum FamZG)
 
-vom 01.12.2008 (Stand 01.07.2013)
+vom 01.12.2008 (Stand 01.06.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -128,6 +128,8 @@ beschliesst:
 
 <sup>2</sup> Die Führung der kantonalen Familienausgleichskasse ist der Ausgleichskasse Appenzell Ausserrhoden übertragen.
 
+<sup>3</sup> Die für die Ausgleichskasse Appenzell Ausserrhoden zuständigen Organe handeln bei der Erfüllung der Aufgaben aus diesem Gesetz als Organe und unter dem Namen der kantonalen Familienausgleichskasse. \*
+
 ###### Art. 14 Anmeldung
 
 <sup>1</sup> Die von AHV-Ausgleichskassen geführten Familienausgleichskassen gemäss Art. 10 Abs. 1 lit. c melden sich beim zuständigen Departement an.
@@ -158,7 +160,7 @@ beschliesst:
 
 ###### Art. 19 Aufsicht
 
-<sup>1</sup> Das zuständige Departement übt die Aufsicht über die Durchführung dieses Gesetzes aus.
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Durchführung dieses Gesetzes aus. \*
 
 <sup>2</sup> Die Familienausgleichskassen, die Arbeitgebenden sowie die dem Gesetz unterstellten Selbständigerwerbenden haben alle Auskünfte zu erteilen, welche für die Wahrnehmung der Aufsicht erforderlich sind.
 
@@ -241,6 +243,8 @@ Lf. Nr. / Abl. 1098
 | 11.02.2013 | 01.07.2013 | Art. 6 Abs. 1, b) | eingefügt | 1255 / 2013, S. 553 |
 | 11.02.2013 | 01.07.2013 | Art. 6 Abs. 2 | geändert | 1255 / 2013, S. 553 |
 | 11.02.2013 | 01.07.2013 | Art. 8 Abs. 1 | geändert | 1255 / 2013, S. 553 |
+| 21.09.2015 | 01.06.2016 | Art. 13 Abs. 3 | eingefügt | 1291 / 2015, S. 1105 |
+| 21.09.2015 | 01.06.2016 | Art. 19 Abs. 1 | geändert | 1291 / 2015, S. 1105 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -254,6 +258,8 @@ Lf. Nr. / Abl. 1098
 | Art. 6 Abs. 1, b) | 11.02.2013 | 01.07.2013 | eingefügt | 1255 / 2013, S. 553 |
 | Art. 6 Abs. 2 | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
 | Art. 8 Abs. 1 | 11.02.2013 | 01.07.2013 | geändert | 1255 / 2013, S. 553 |
+| Art. 13 Abs. 3 | 21.09.2015 | 01.06.2016 | eingefügt | 1291 / 2015, S. 1105 |
+| Art. 19 Abs. 1 | 21.09.2015 | 01.06.2016 | geändert | 1291 / 2015, S. 1105 |
 
 [^1]: Familienzulagengesetz (FamZG; SR 836.2)
 [^2]: KV (bGS 111.1)
