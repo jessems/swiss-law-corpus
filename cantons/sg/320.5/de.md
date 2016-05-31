@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.5"
 title: "Gesetz über die Psychiatrieverbunde"
 lang: "de"
-version: "2012-01-31"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.5/versions/796/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.5/versions/2081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17022"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Psychiatrieverbunde
 
 (GPV)
 
-vom 25.01.2011 (Stand 31.01.2012)
+vom 25.01.2011 (Stand 01.06.2016)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -61,11 +61,14 @@ als Gesetz:[^2]
 - b) Geschäftsleitung;
 - c) Revisionsstelle.
 
-###### Art. 6 Verwaltungsrat a) Zusammensetzung
+###### Art. 6 Verwaltungsrat a) Zusammensetzung und Wahl\*
 
-<sup>1</sup> Der Verwaltungsrat setzt sich aus höchstens sechs nach fachlichen Kriterien gewählten Mitgliedern und einer Vertretung des zuständigen Departementes zusammen.
+<sup>1</sup> Dem Verwaltungsrat gehören an:\*
 
-<sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
+- a)\* eine Vertreterin oder ein Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher;
+- b)\* höchstens sechs weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe der Psychiatrieverbunde sind nicht wählbar.
+
+<sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
 
 ###### Art. 7 b) Zuständigkeit
 
@@ -112,12 +115,14 @@ als Gesetz:[^2]
 - b) schliesst die Grundvereinbarung ab;
 - c) genehmigt das Statut;
 - d) übt die Aufsicht über den Psychiatrieverbund aus;
-- e) wählt den für beide Psychiatrieverbunde handelnden Verwaltungsrat;
-- f) kann Mitglieder des Verwaltungsrates aus wichtigen Gründen während der Amtsdauer abberufen;
+- e)\* wählt den für beide Psychiatrieverbunde handelnden Verwaltungsrat und bestimmt den Vorsitz;
+- f)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^4] werden sachgemäss angewendet;
 - g) bestimmt die Entschädigung der Mitglieder des Verwaltungsrates;
 - h) legt Vorgaben über Qualitätssicherung und Controlling fest;
 - i) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
 - k) genehmigt den Geschäftsbericht.
+
+<sup>2</sup> Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.\*
 
 ###### Art. 11\* …
 
@@ -155,9 +160,9 @@ als Gesetz:[^2]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 19 [^4]
+###### Art. 19 [^5]
 
-###### Art. 20 [^5]
+###### Art. 20 [^6]
 
 ###### Art. 21 Übergangsbestimmungen a) Errichtung der Psychiatrieverbunde
 
@@ -196,6 +201,14 @@ nGS 46–108
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–108 | 25.01.2011 | 01.01.2012 |
 | Art. 2 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 6 | Artikeltitel geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 1 | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 1, a) | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 1, b) | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 2 | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 10, Abs. 1, e) | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 10, Abs. 1, f) | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 10, Abs. 2 | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 11 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 12 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 13 | aufgehoben | 47–44 | 31.01.2012 | *keine Angabe* |
@@ -213,9 +226,18 @@ nGS 46–108
 | 31.01.2012 | *keine Angabe* | Art. 13 | aufgehoben | 47–44 |
 | 31.01.2012 | *keine Angabe* | Art. 14 | aufgehoben | 47–44 |
 | 31.01.2012 | *keine Angabe* | Art. 18 | geändert | 47–44 |
+| 04.08.2015 | 01.06.2016 | Art. 6 | Artikeltitel geändert | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 6, Abs. 1 | geändert | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 6, Abs. 1, a) | eingefügt | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 6, Abs. 1, b) | eingefügt | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 6, Abs. 2 | geändert | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 10, Abs. 1, e) | geändert | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 10, Abs. 1, f) | geändert | 2016-049 |
+| 04.08.2015 | 01.06.2016 | Art. 10, Abs. 2 | eingefügt | 2016-049 |
 
 [^1]: ABl 2010, 1749 ff.
 [^2]: Abgekürzt GPV. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; in Vollzug ab 1. Januar 2012.
 [^3]: sGS 140.1.
-[^4]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^4]: sGS 143.1.
 [^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
