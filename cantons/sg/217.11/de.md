@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/71436/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/71441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Universität St.Gallen*
-vom 26. Mai 1988 (Stand 1. Januar 2016)
+vom 26. Mai 1988 (Stand 1. Juni 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 8. September 19871 Kenntnis genommen
@@ -61,7 +61,8 @@ Referendumsfrist rechtsgültig geworden am 26. Mai 1988; in Vollzug ab 1. Januar
 nGS 30–94
 
 217.11
-Sie fördert das Verantwortungsbewusstsein der Universitätsangehörigen gegenüber Mensch und Umwelt und bereitet den Studenten darauf vor, in Wirtschaft, Öffentlichkeit, Schule und Forschung nach wissenschaftlichen Methoden und Erkenntnissen sowie nach ethischen Grundsätzen zu handeln.
+Sie fördert das Verantwortungsbewusstsein der Universitätsangehörigen gegenüber Mensch und Umwelt und bereitet den Studenten darauf vor, in Wirtschaft,
+Öffentlichkeit, Schule und Forschung nach wissenschaftlichen Methoden und Erkenntnissen sowie nach ethischen Grundsätzen zu handeln.
 2
 
 Sie erfüllt Aufgaben der Weiterbildung, führt öffentliche kulturelle und wissenschaftliche Veranstaltungen durch und arbeitet mit anderen Universitäten und
@@ -142,8 +143,12 @@ c) Genehmigung des Universitätsstatuts 7, der Habilitationsvorschriften 8 sowie
 der Satzungen der wissenschaftlichen Institute und Forschungsstellen; 9
 d) Genehmigung von Wahl und Entlassung des Rektors, der Prorektoren, der ordentlichen und ausserordentlichen Professoren sowie der Leiter der wissenschaftlichen Institute und Forschungsstellen;
 f)* …
-g) Genehmigung der Gebührenordnung. 10
+g)* Genehmigung der Gebührenordnung;10
+h)* Festlegung der Entschädigung des Universitätsrates.
 2
+
+Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.*
+3
 
 Art. 7bis*
 
@@ -166,10 +171,6 @@ Die Regierung:
 a) erteilt den Leistungsauftrag;
 b) beantragt den Staatsbeitrag;
 c) genehmigt den Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Staatsbeitrags;
-d) erlässt Vorschriften über:
-1. Rechnungslegung und -konsolidierung;
-2. Bildung und Verwendung von Eigenkapital;
-3. Berichterstattung.
 1
 
 6
@@ -187,6 +188,10 @@ sGS 217.43.
 3
 
 217.11
+d) erlässt Vorschriften über:
+1. Rechnungslegung und -konsolidierung;
+2. Bildung und Verwendung von Eigenkapital;
+3. Berichterstattung.
 
 III. Universitätsorgane*
 1. Universitätsrat*
@@ -200,8 +205,19 @@ Stellung und Zusammensetzung
 
 Der Universitätsrat ist das oberste Organ der Universität.
 
-Er besteht aus elf Mitgliedern. Präsident ist der Vorsteher des zuständigen Departementes.11
+Er besteht aus:*
+a)* der Vorsteherin oder dem Vorsteher des zuständigen Departementes als Präsidentin oder Präsident;
+b)* zehn weiteren Mitgliedern. Mitglieder anderer Organe der Universität sind
+nicht wählbar.
 2
+
+Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Universitätsrat selbst.*
+3
+
+Die Regierung kann Mitglieder des Universitätsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21
+Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 201111 werden sachgemäss
+angewendet.*
+4
 
 Art. 9
 
@@ -210,6 +226,21 @@ Aufgaben
 Dem Universitätsrat obliegen insbesondere:*
 a)* Erlass des Universitätsstatuts 12, der Habilitationsordnung13, der Promotionsund der Prüfungsvorschriften sowie der Satzungen der wissenschaftlichen Institute und Forschungsstellen;14
 b) Erlass von Vorschriften über das Dienstverhältnis der vollamtlichen Dozenten;
+1
+
+11
+12
+13
+14
+
+4
+
+sGS 143.1.
+sGS 217.15.
+sGS 217.17.
+sGS 217.5 und 217.6.
+
+217.11
 c)* auf Antrag des Senates Wahl und Entlassung des Rektors, der Prorektoren, der
 ordentlichen und der ausserordentlichen Professoren, der übrigen Dozenten,
 des Verwaltungsdirektors sowie der Leiter der wissenschaftlichen Institute und
@@ -224,27 +255,10 @@ g) Aufsicht über die anderen Universitätsorgane;
 h) Festsetzung der Gebühren;15
 i) Erlass der Besoldungsrichtlinien der wissenschaftlichen Assistenten;
 k) Genehmigung der Entwicklungsplanung.
-1
-
 Dem Universitätsrat obliegt der Erlass weiterer Vorschriften, soweit nicht andere
 Organe zuständig sind.*
 2
 
-11
-12
-13
-14
-15
-
-4
-
-Erziehungsdepartement; vgl. Art. 23 lit. a GeschR, sGS 141.3.
-sGS 217.15.
-sGS 217.17.
-sGS 217.5 und 217.6.
-sGS 217.43.
-
-217.11
 Art. 10*
 1
 
@@ -278,6 +292,15 @@ a) die ordentlichen und die ausserordentlichen Professoren;
 b)* Angehörige von Mittelbau und Studentenschaft nach Universitätsstatut.16
 2
 
+15
+16
+
+sGS 217.43.
+sGS 217.15.
+
+5
+
+217.11
 Art. 12
 
 b) Aufgaben
@@ -306,18 +329,9 @@ a) der Rektor;
 b) die Prorektoren;
 c) die Abteilungsvorstände;
 d) der Verwaltungsdirektor;
+e)* Angehörige von Mittelbau und Studentenschaft nach Universitätsstatut.18
 1
 
-16
-17
-
-sGS 217.15.
-sGS 217.15.
-
-5
-
-217.11
-e)* Angehörige von Mittelbau und Studentenschaft nach Universitätsstatut.18
 Art. 15*
 
 b) Aufgaben
@@ -343,6 +357,19 @@ d) Vertretung der Universität nach aussen;
 e)* Aufsicht über die Universitätsverwaltung.
 2
 
+17
+18
+19
+20
+
+6
+
+sGS 217.15.
+sGS 217.15.
+sGS 217.15.
+sGS 217.15.
+
+217.11
 Art. 17
 
 Prorektoren
@@ -365,21 +392,10 @@ vor.
 Art. 19
 1
 
-Die Abteilungen werden nach Fachbereichen gebildet.
-
-18
-19
-20
-
-6
-
 Abteilungen
 
-sGS 217.15.
-sGS 217.15.
-sGS 217.15.
+Die Abteilungen werden nach Fachbereichen gebildet.
 
-217.11
 Sie erfüllen die ihnen durch Universitätsstatut 21 und weitere Erlasse übertragenen
 Aufgaben und organisieren den Lehrbetrieb.*
 2
@@ -403,6 +419,13 @@ eines nicht an der Universität tätig ist;
 e) je ein Vertreter von Mittelbau und Studentenschaft.
 2
 
+21
+
+sGS 217.15.
+
+7
+
+217.11
 3. Universitätsverwaltung*
 Art. 20
 
@@ -435,17 +458,6 @@ Studentenschaf
 
 Die immatrikulierten Studenten bilden die Studentenschaft.
 
-21
-22
-23
-
-sGS 217.15.
-sGS 217.15.
-sGS 217.15.
-
-7
-
-217.11
 Art. 23*
 
 Organisation
@@ -480,6 +492,15 @@ Mittelbau und Studentenschaft können in den Statuten Mitgliederbeiträge zur Er
 
 Der Beitrag darf einen Fünfzehntel des Kolleggeldes nicht übersteigen.
 
+22
+23
+
+8
+
+sGS 217.15.
+sGS 217.15.
+
+217.11
 5. Revisionsstelle*
 Art. 27
 1
@@ -501,6 +522,8 @@ gesetzlichen Vorschriften.25*
 IV. Dozenten
 Art. 28
 
+(4.)
+
 Begriff und Aufgaben
 
 Dozenten sind:
@@ -508,19 +531,6 @@ a) ordentliche und ausserordentliche Professoren;
 b)* weitere Personen nach Universitätsstatut; 26
 1
 
-24
-25
-26
-
-8
-
-Art. 42a ff. StVG, sGS 140.1.
-Art. 42k StVG, sGS 140.1.
-sGS 217.15.
-
-(4.)
-
-217.11
 Sie erfüllen eine Lehr- und Forschungsaufgabe und wirken in der Selbstverwaltung mit.
 2
 
@@ -548,6 +558,25 @@ a) immatrikulierte Studenten;
 b) weitere Teilnehmer nach Universitätsstatut.30
 1
 
+24
+25
+26
+27
+28
+29
+30
+
+Art. 42a ff. StVG, sGS 140.1.
+Art. 42k StVG, sGS 140.1.
+sGS 217.15.
+sGS 217.15.
+sGS 161.1.
+sGS 161.3
+sGS 217.15.
+
+9
+
+217.11
 Art. 30bis*
 
 b) Beschränkung
@@ -570,23 +599,10 @@ Immatrikulation
 Als Student wird immatrikuliert, wer:
 a) ein durch den Bund oder durch einen Kanton anerkanntes Maturitätszeugnis
 oder einen gleichwertigen Ausweis besitzt;
-1
-
-27
-28
-29
-30
-
-sGS 217.15.
-sGS 161.1.
-sGS 161.3
-sGS 217.15.
-
-9
-
-217.11
 b)* als Bewerber mit Wohnsitz im Ausland die vom Universitätsrat bestimmten
 Voraussetzungen erfüllt.
+1
+
 2
 
 …*
@@ -613,35 +629,31 @@ Gebühren nach Abs. 1 Bst. b dieser Bestimmung erreichen höchstens:
 1. für Schweizer Studenten einen Drittel des Betrags nach Art. 12 oder, wenn sie
 höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15
 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997;31
-2. für ausländische Studenten, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises 32 Wohnsitz in der Schweiz
-oder im Fürstentum Liechtenstein hatten, einen Drittel des Betrags nach
-Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15 der Interkantonalen Universitätsvereinbarung vom
-20. Februar 1997;33
-3. für ausländische Studenten, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises 34 Wohnsitz ausserhalb der
-Schweiz oder des Fürstentums Liechtenstein hatten oder einen damaligen
-Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein nicht nachweisen
-können, den Beitrag nach Art. 12 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997.35
 2
 
-Gebühren nach Abs. 1 Bst. c und d dieser Bestimmung können kostendeckend
-bemessen werden.
-3
-
 31
-32
-33
-34
-35
 
 10
 
 sGS 217.81.
-Art. 31 Abs. 1 Bst. a dieses Erlasses.
-sGS 217.81.
-Art. 31 Abs. 1 Bst. a dieses Erlasses.
-sGS 217.81.
 
 217.11
+2.
+
+3.
+
+für ausländische Studenten, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises 32 Wohnsitz in der Schweiz
+oder im Fürstentum Liechtenstein hatten, einen Drittel des Betrags nach
+Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15 der Interkantonalen Universitätsvereinbarung vom
+20. Februar 1997;33
+für ausländische Studenten, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises 34 Wohnsitz ausserhalb der
+Schweiz oder des Fürstentums Liechtenstein hatten oder einen damaligen
+Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein nicht nachweisen
+können, den Beitrag nach Art. 12 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997.35
+
+Gebühren nach Abs. 1 Bst. c und d dieser Bestimmung können kostendeckend
+bemessen werden.
+3
 
 VI. Disziplinarrecht
 Art. 34*
@@ -672,10 +684,27 @@ Disziplinarfehler
 
 Disziplinarfehler sind schuldhafte Verstösse gegen die Ordnung an der Universität, insbesondere:
 a) Behinderung von Personen an der Erfüllung ihrer Aufgaben an der Universität;
-b) Stören von Veranstaltungen an der Universität;
-c) Unehrlichkeit an Prüfungen.
 1
 
+32
+33
+34
+35
+36
+37
+
+Art. 31 Abs. 1 Bst. a dieses Erlasses.
+sGS 217.81.
+Art. 31 Abs. 1 Bst. a dieses Erlasses.
+sGS 217.81.
+sGS 217.15.
+sGS 217.15.
+
+11
+
+217.11
+b) Stören von Veranstaltungen an der Universität;
+c) Unehrlichkeit an Prüfungen.
 Art. 37
 
 Disziplinarmassnahmen
@@ -694,15 +723,6 @@ g)* Ausschluss von der Universität für längstens drei Jahre.
 
 Disziplinarmassnahmen können verbunden werden.
 
-36
-37
-
-sGS 217.15.
-sGS 217.15.
-
-11
-
-217.11
 Art. 38
 
 Disziplinarverfahren
@@ -735,6 +755,17 @@ Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die
 Verwaltungsrechtspflege40, soweit dieses Gesetz nichts anderes bestimmt.
 1
 
+38
+39
+40
+
+12
+
+sGS 217.15.
+sGS 161.3.
+sGS 951.1.
+
+217.11
 Art. 41*
 
 Zuständigkeit
@@ -757,17 +788,6 @@ a) drei bis fünf vom Senat gewählte ordentliche oder ausserordentliche Profess
 b) je ein Vertreter des Mittelbaus und der Studentenschaft.
 2
 
-38
-39
-40
-
-12
-
-sGS 217.15.
-sGS 161.3.
-sGS 951.1.
-
-217.11
 Art. 43
 
 c) Rekursinstanz der Teilkörperschaf
@@ -806,6 +826,9 @@ Stellung
 Wissenschaftliche Institute und Forschungsstellen sind der Universität angegliedert. Sie werden gesondert geleitet und verwaltet. Sie haben keine eigene Rechtspersönlichkeit.*
 1
 
+13
+
+217.11
 2
 
 Sie regeln Bestand, Organisation und Aufgaben durch Satzung. 41
@@ -824,17 +847,6 @@ Der Leistungsauftrag konkretisiert die Aufgaben der Universität nach Art. 2 die
 Forschung und Dienstleistungen von hoher Qualität und Wettbewerbsfähigkeit. 43
 1
 
-41
-42
-43
-
-sGS 217.5 und 217.6.
-sGS 217.15.
-Art. 1 Abs. 1 und Art. 27 HFKG, SR 414.20.
-
-13
-
-217.11
 Im Leistungsauftrag werden insbesondere festgelegt:
 a) Entwicklungsschwerpunkte;
 b) zu erbringende Leistungen (Programm-Portfolio);
@@ -861,6 +873,27 @@ der laufenden Rechnung47. Der Anteil der Löhne passt sich einer Änderung der
 Löhne für das Staatspersonal48 an.
 3
 
+41
+42
+43
+44
+45
+46
+47
+48
+
+14
+
+sGS 217.5 und 217.6.
+sGS 217.15.
+Art. 1 Abs. 1 und Art. 27 HFKG, SR 414.20.
+Art. 1 ADG, sGS 117.1.
+Art. 1 ADG, sGS 117.1.
+Art. 52 Abs. 3 und Art. 65 Bst. b StVG, sGS 140.1.
+Art. 47 und Art. 48 StVG, sGS 140.1.
+Art. 37 und Art. 38 PersG, sGS 143.1.
+
+217.11
 Art. 46quater* Umsetzungsautonomie der Universität
 a) Grundsatz
 Die Universität erfüllt den Leistungsauftrag und verwendet den Staatsbeitrag sowie die weiteren Mittel autonom.
@@ -883,21 +916,6 @@ Stellen unvorhersehbare Entwicklungen oder ausserordentliche Umstände die Erfü
 des Leistungsauftrags oder des Staatsbeitrags.
 3
 
-44
-45
-46
-47
-48
-
-14
-
-Art. 1 ADG, sGS 117.1.
-Art. 1 ADG, sGS 117.1.
-Art. 52 Abs. 3 und Art. 65 Bst. b StVG, sGS 140.1.
-Art. 47 und Art. 48 StVG, sGS 140.1.
-Art. 37 und Art. 38 PersG, sGS 143.1.
-
-217.11
 Art. 46sexies* c) Kontrolle und Berichterstattung
 Die Universität verfügt über ein den Risiken angemessenes internes Kontrollsystem und Risikomanagement.
 1
@@ -921,6 +939,13 @@ Die Universität entrichtet eine Abgeltung für die Nutzung auf der Grundlage ei
 
 Sie sorgt für den kleinen Unterhalt.
 
+49
+
+Art. 46bis Abs. 2 Bst. d dieses Erlasses.
+
+15
+
+217.11
 Art. 46octies* b) Ausnahme
 Soweit die vom Staat zur Verfügung gestellten Immobilien den Bedarf nach dem
 Leistungsauftrag nicht abdecken, kann die Universität Mietverträge abschliessen.
@@ -953,14 +978,6 @@ Der Staat kann interkantonalen Vereinbarungen über universitäre Koordination
 beitreten.
 1
 
-49
-
-Art. 46bis Abs. 2 Bst. d dieses Erlasses.
-
-15
-
-217.11
-
 X. Verhältnis zur Pädagogischen Hochschule
 Art. 51
 
@@ -977,6 +994,14 @@ Sie nutzen Einrichtungen soweit möglich gemeinsam.
 
 Der Rektor der Universität vertritt in interkantonalen, nationalen und internationalen Universitätsorganisationen in der Regel auch die Pädagogische Hochschule.*
 3
+
+50
+
+16
+
+Vgl. PHG, sGS 215.2.
+
+217.11
 
 XI. Schlussbestimmungen
 Art. 52
@@ -1015,21 +1040,19 @@ auf Beginn des Jahres 2016 erteilt und beschlossen. Sie gelten für die Jahre 20
 2018.
 1
 
-50
 51
 52
 53
 54
 55
 
-16
-
-Vgl. PHG, sGS 215.2.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 12–67 (sGS 217.11).
 nGS 11–47 (sGS 217.12).
 nGS 2015-081.
+
+17
 
 217.11
 
@@ -1051,11 +1074,19 @@ Art. 6, Abs. 3, a)
 Art. 6, Abs. 3, b)
 Art. 7
 Art. 7, Abs. 2, f)
+Art. 7, Abs. 2, g)
+Art. 7, Abs. 2, h)
+Art. 7, Abs. 3
 Art. 7bis
 Art. 7ter
 Gliederungstitel 3.
 Gliederungstitel 3.1.
 Art. 8
+Art. 8, Abs. 2
+Art. 8, Abs. 2, a)
+Art. 8, Abs. 2, b)
+Art. 8, Abs. 3
+Art. 8, Abs. 4
 Art. 9, Abs. 1
 Art. 9, Abs. 1, a)
 Art. 9, Abs. 1, c)
@@ -1065,14 +1096,8 @@ Art. 10
 Art. 10bis
 Art. 11, Abs. 1
 Art. 11, Abs. 2, b)
-Art. 12, Abs. 1
-Art. 13
-Art. 14, Abs. 1, e)
-Art. 15
-Art. 16, Abs. 2
-Art. 16, Abs. 2, b)
-Art. 16, Abs. 2, bbis)
-Art. 16, Abs. 2, e)
+
+18
 
 Änderungstyp
 Grunderlass
@@ -1082,8 +1107,7 @@ geändert
 geändert
 geändert
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 eingefügt
@@ -1092,11 +1116,19 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1105,14 +1137,6 @@ geändert
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
@@ -1153,11 +1177,19 @@ keine Angabe
 2015-081
 30–74
 2015-081
+2016-044
+2016-044
+2016-044
 2015-081
 2015-081
 30–74
 30-74
 30–74
+2016-044
+2016-044
+2016-044
+2016-044
+2016-044
 30–74
 30–74
 30-74
@@ -1167,14 +1199,6 @@ keine Angabe
 2015-081
 30–74
 30–74
-30–74
-30–74
-30–74
-30–74
-30–74
-30–74
-2015-081
-30–74
 
 06.04.1995
 28.04.2015
@@ -1184,11 +1208,19 @@ keine Angabe
 28.04.2015
 06.04.1995
 28.04.2015
+04.08.2015
+04.08.2015
+04.08.2015
 28.04.2015
 28.04.2015
 06.04.1995
 06.04.1995
 06.04.1995
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1197,14 +1229,6 @@ keine Angabe
 06.04.1995
 28.04.2015
 06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-28.04.2015
 06.04.1995
 
 keine Angabe
@@ -1215,11 +1239,19 @@ keine Angabe
 01.01.2016
 keine Angabe
 01.01.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2016
 01.01.2016
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1229,19 +1261,17 @@ keine Angabe
 01.01.2016
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2016
-keine Angabe
-
-17
 
 217.11
 Bestimmung
+Art. 12, Abs. 1
+Art. 13
+Art. 14, Abs. 1, e)
+Art. 15
+Art. 16, Abs. 2
+Art. 16, Abs. 2, b)
+Art. 16, Abs. 2, bbis)
+Art. 16, Abs. 2, e)
 Art. 19, Abs. 2
 Art. 19bis
 Gliederungstitel 3.3.
@@ -1277,19 +1307,17 @@ Gliederungstitel 9.
 Art. 46bis
 Art. 46ter
 Art. 46quater
-Art. 46quinquies
-Art. 46sexies
-Art. 46septies
-Art. 46octies
-Art. 47
-Art. 47, Abs. 1
-Art. 48
-Art. 49
-
-18
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1324,16 +1352,16 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
 
 nGS-Fundstelle
+30–74
+30–74
+30–74
+30–74
+30–74
+30–74
+2015-081
+30–74
 30–74
 30–74
 30-74
@@ -1369,16 +1397,16 @@ nGS-Fundstelle
 2015-081
 2015-081
 2015-081
-2015-081
-2015-081
-2015-081
-2015-081
-2015-081
-30–74
-2015-081
-30–74
 
 Erlassdatum
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+28.04.2015
+06.04.1995
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1414,14 +1442,6 @@ Erlassdatum
 28.04.2015
 28.04.2015
 28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-06.04.1995
-28.04.2015
-06.04.1995
 
 Vollzugsbeginn
 keine Angabe
@@ -1431,23 +1451,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2016
-01.01.2016
-keine Angabe
-01.01.2016
-01.01.2016
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1457,19 +1460,46 @@ keine Angabe
 keine Angabe
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+keine Angabe
 01.01.2016
 01.01.2016
 keine Angabe
-01.01.2016
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+19
 
 217.11
 Bestimmung
+Art. 46quinquies
+Art. 46sexies
+Art. 46septies
+Art. 46octies
+Art. 47
+Art. 47, Abs. 1
+Art. 48
+Art. 49
 Art. 49
 Art. 50
 Art. 50
@@ -1481,6 +1511,14 @@ Art. 55
 Art. 56
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1493,6 +1531,14 @@ eingefügt
 
 nGS-Fundstelle
 2015-081
+2015-081
+2015-081
+2015-081
+2015-081
+30–74
+2015-081
+30–74
+2015-081
 30–74
 2015-081
 35-54
@@ -1504,6 +1550,14 @@ nGS-Fundstelle
 
 Erlassdatum
 28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+06.04.1995
+28.04.2015
+06.04.1995
+28.04.2015
 06.04.1995
 28.04.2015
 09.11.2000
@@ -1514,6 +1568,14 @@ Erlassdatum
 28.04.2015
 
 Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+keine Angabe
+01.01.2016
+keine Angabe
 01.01.2016
 keine Angabe
 01.01.2016
@@ -1546,14 +1608,6 @@ geändert
 geändert
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 30–94
@@ -1574,14 +1628,6 @@ nGS-Fundstelle
 30–74
 30–74
 30-74
-30–74
-30–74
-30–74
-30–74
-30–74
-30–74
-30–74
-30–74
 30–74
 30–74
 30–74
@@ -1609,25 +1655,11 @@ Erlassdatum
 06.04.1995
 06.04.1995
 06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
-06.04.1995
+
+20
 
 Vollzugsbeginn
 01.01.1989
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1671,19 +1703,17 @@ Art. 9, Abs. 1, c)
 Art. 9, Abs. 2
 Art. 10
 Art. 11, Abs. 1
-Art. 11, Abs. 2, b)
-Art. 12, Abs. 1
-Art. 13
-Art. 14, Abs. 1, e)
-Art. 15
-Art. 16, Abs. 2
-Art. 16, Abs. 2, b)
-Art. 16, Abs. 2, e)
-
-19
 
 217.11
 Erlassdatum
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
+06.04.1995
 06.04.1995
 06.04.1995
 06.04.1995
@@ -1719,7 +1749,6 @@ Erlassdatum
 09.11.2000
 23.01.2007
 31.01.2012
-28.04.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -1757,9 +1786,24 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 11, Abs. 2, b)
+Art. 12, Abs. 1
+Art. 13
+Art. 14, Abs. 1, e)
+Art. 15
+Art. 16, Abs. 2
+Art. 16, Abs. 2, b)
+Art. 16, Abs. 2, e)
 Art. 19, Abs. 2
 Art. 19bis
 Gliederungstitel 3.3.
@@ -1795,33 +1839,17 @@ Gliederungstitel 9bis.
 Art. 50bis
 Art. 44
 Art. 33
-Art. 6
-
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Art. 6, Abs. 1
-Art. 6, Abs. 3, b)
-Art. 7, Abs. 2, f)
-Art. 7bis
-Art. 7ter
-Art. 9, Abs. 1, f)
-
-20
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1856,16 +1884,16 @@ eingefügt
 eingefügt
 geändert
 geändert
-Artikeltitel
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
+30–74
+30–74
+30–74
+30–74
+30–74
+30–74
+30–74
+30–74
 30–74
 30–74
 30-74
@@ -1901,58 +1929,57 @@ nGS-Fundstelle
 35–54
 42–55
 47-42
-2015-081
-2015-081
-2015-081
-2015-081
-2015-081
-2015-081
-2015-081
+
+21
 
 217.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-28.04.2015
-
-Vollzugsbeginn
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 
 Bestimmung
+Art. 6
+
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+
+Art. 6, Abs. 1
+Art. 6, Abs. 3, b)
+Art. 7, Abs. 2, f)
+Art. 7bis
+Art. 7ter
+Art. 9, Abs. 1, f)
 Art. 10bis
 Art. 16, Abs. 2, bbis)
 Gliederungstitel 3.5.
@@ -1972,8 +1999,59 @@ Art. 48
 Art. 49
 Art. 50
 Art. 56
+Art. 7, Abs. 2, g)
+Art. 7, Abs. 2, h)
+Art. 7, Abs. 3
+Art. 8, Abs. 2
+Art. 8, Abs. 2, a)
+Art. 8, Abs. 2, b)
+Art. 8, Abs. 3
+Art. 8, Abs. 4
+
+22
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -1992,6 +2070,14 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -2014,5 +2100,18 @@ nGS-Fundstelle
 2015-081
 2015-081
 2015-081
-
-21
+2015-081
+2015-081
+2015-081
+2015-081
+2015-081
+2015-081
+2015-081
+2016-044
+2016-044
+2016-044
+2016-044
+2016-044
+2016-044
+2016-044
+2016-044
