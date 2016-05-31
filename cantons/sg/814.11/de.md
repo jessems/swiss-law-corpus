@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "814.11"
 title: "Verordnung über die Durchführung der Grundstückschätzung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/79950/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/79954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Durchführung der Grundstückschätzung
-vom 5. Dezember 2000 (Stand 1. Januar 2001)
+vom 5. Dezember 2000 (Stand 1. Juni 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,7 +33,7 @@ Art. 1
 Schätzungsobjekt
 
 Als Schätzungsobjekt nach Art. 2 lit. b des Gesetzes über die Durchführung der
-Grundstückschätzung vom 9. November 2000 5 gelten auch die bei der Gebäudeversicherungsanstalt freiwillig versicherten Gebäude. 6
+Grundstückschätzung vom 9. November 2000 5 gelten auch die bei der Gebäudeversicherung freiwillig versicherten Gebäude. 6*
 1
 
 Art. 2
@@ -74,12 +74,12 @@ Art. 3
 
 (2.)
 
-Gebäudeversicherungsanstalt
+Gebäudeversicherung*
 
-Die Gebäudeversicherungsanstalt führt die Grundstückschätzung durch. 9
+Die Gebäudeversicherung führt die Grundstückschätzung durch. 9*
 
-Das Finanzdepartement schliesst mit der Gebäudeversicherungsanstalt eine Vereinbarung ab, welche die zu erbringenden Leistungen bezeichnet sowie die Rechte
-und Pflichten der beteiligten staatlichen Stellen regelt.
+Das Finanzdepartement schliesst mit der Gebäudeversicherung eine Vereinbarung ab, welche die zu erbringenden Leistungen bezeichnet sowie die Rechte und
+Pflichten der beteiligten staatlichen Stellen regelt.*
 2
 
 Art. 4
@@ -97,11 +97,11 @@ c) Schulung der Schätzer und Grundbuchverwalter;
 d) Vertretung der Schätzer in besonderen Fällen;
 e) Regelung der Freigabe der Schätzungswerte an die eröffnende Stelle;
 f) Erteilung von Fachauskünften;
-g) Unterstützung von Steueramt und Gebäudeversicherungsanstalt in Rechtsmittelverfahren betreffend Schätzungswerte.
+g)* Unterstützung von Steueramt und Gebäudeversicherung in Rechtsmittelverfahren betreffend Schätzungswerte.
 2
 
-Die Gebäudeversicherungsanstalt stellt das Fachdienstpersonal an. Die Wahl des
-Leiters bedarf der Genehmigung des Finanzdepartementes.
+Die Gebäudeversicherung stellt das Fachdienstpersonal an. Die Wahl des Leiters
+bedarf der Genehmigung des Finanzdepartementes.*
 3
 
 Art. 5
@@ -123,7 +123,7 @@ für landwirtschaftliche Schätzungen beigezogen, die teilzeitlich und nach Priv
 
 2
 
-Die Gebäudeversicherungsanstalt stellt die Schätzer an.
+Die Gebäudeversicherung stellt die Schätzer an.*
 
 Art. 2 Abs. 3 des BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 Art. 3 Abs. 3 GGS, sGS 814.1.
@@ -150,7 +150,7 @@ e) Teilnahme an der Besichtigung der Schätzungsobjekte;
 f) Führung des Schätzungsprotokolls;
 g) Übermittlung der erforderlichen Angaben zur Grundstückschätzung an den
 Fachdienst für Grundstückschätzung;
-h) Eröffnung der Versicherungswerte 11 im Auftrag der Gebäudeversicherungsanstalt;
+h)* Eröffnung der Versicherungswerte11 im Auftrag der Gebäudeversicherung;
 i) Auskunftserteilung an den Eigentümer in Absprache mit dem Schätzer.
 2
 
@@ -234,9 +234,7 @@ Art. 13
 
 Staat
 
-Die Gebäudeversicherungsanstalt führt über den ihr im Zusammenhang mit der
-Durchführung der Grundstückschätzung entstehenden Aufwand eine separate
-Rechnung.
+Die Gebäudeversicherung führt über den ihr im Zusammenhang mit der Durchführung der Grundstückschätzung entstehenden Aufwand eine separate Rechnung.*
 1
 
 13
@@ -258,12 +256,15 @@ Art. 14
 
 Politische Gemeinde
 
-Die jährliche Entschädigung der Gebäudeversicherungsanstalt 16 an die politischen Gemeinden richtet sich nach dem Aufwand, der den Gemeinden für die Erfüllung der Aufgaben nach Art. 6 dieser Verordnung entsteht. Der anteilmässige
-Nutzen aus der Verwendung der Schätzungswerte für eigene Zwecke kann berücksichtigt werden.
+Die jährliche Entschädigung der Gebäudeversicherung 16 an die politischen
+Gemeinden richtet sich nach dem Aufwand, der den Gemeinden für die Erfüllung
+der Aufgaben nach Art. 6 dieser Verordnung entsteht. Der anteilmässige Nutzen
+aus der Verwendung der Schätzungswerte für eigene Zwecke kann berücksichtigt
+werden.*
 1
 
 Ausgerichtet wird eine Pauschalentschädigung nach Massgabe der Anzahl geschätzter Grundstücke. Ausnahmsweise kann eine Entschädigung nach Aufwand
-ausgerichtet werden. Die Regierung legt die Ansätze auf Antrag der Gebäudeversicherungsanstalt fest.
+ausgerichtet werden. Die Regierung legt die Ansätze auf Antrag der Gebäudeversicherung fest.*
 2
 
 Art. 15
@@ -373,29 +374,150 @@ Diese Verordnung wird ab 1. Januar 2001 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1
+Art. 3
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 4, Abs. 2, g)
+Art. 4, Abs. 3
+Art. 5, Abs. 3
+Art. 6, Abs. 2, h)
+Art. 13, Abs. 1
+Art. 14, Abs. 1
+Art. 14, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 36–23
+2016-055
+2016-055
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 05.12.2000
+17.05.2016
+17.05.2016
+
+Vollzugsbeginn
 01.01.2001
+01.06.2016
+01.06.2016
+
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Änderungstyp
+Grunderlass
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+36–23
+2016-055
+2016-055
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 05.12.2000
+17.05.2016
+17.05.2016
+
+Vollzugsbeginn
 01.01.2001
+01.06.2016
+01.06.2016
 
 Bestimmung
 Erlass
+Art. 1, Abs. 1
+Art. 3
 
-Änderungstyp
-Grunderlass
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
+17.05.2016
 
-nGS-Fundstelle
-36–23
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 4, Abs. 2, g)
+Art. 4, Abs. 3
+Art. 5, Abs. 3
+Art. 6, Abs. 2, h)
+Art. 13, Abs. 1
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
+2016-055
 
 7
