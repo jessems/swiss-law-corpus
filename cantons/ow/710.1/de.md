@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1004/show_as_json"
+version: "2016-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Baugesetz
 
-vom 12.06.1994 (Stand 01.01.2016)
+vom 12.06.1994 (Stand 01.06.2016)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -197,7 +197,7 @@ als Gesetz:
 - b. \* die traufseitige Fassadenhöhe von 15.0 m überschritten wird;
 - c. mehr als vier Vollgeschosse vorgesehen sind;
 - d. die Gebäudelänge von 36.0 m bei zwei- und mehrgeschossigen Bauten überschritten wird;
-- e. Baulinien geändert werden.
+- e. \* Baulinien gemäss Art. 23 Abs. 1 dieses Gesetzes begründet oder geändert werden.
 
 <sup>10</sup> Für Quartierpläne in reinen Industriezonen besteht die Genehmigungspflicht nur, wenn die Gesamthöhe von 20.0 m überschritten wird. \*
 
@@ -471,7 +471,7 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 - d. 4.0 m bei Fliessgewässern;
 - e. 10.0 m bei Seen;
 - f. 4.0 m bei geschützten Hecken und Ufergehölzen;
-- g. 20.0 m bei Wäldern; die Gemeinden können mit Baulinien kleinere oder auch grössere Waldabstände vorschreiben oder in begründeten Fällen für ein- bis zweigeschossige Bauten unter Vorbehalt der Genehmigung des zuständigen Departementes einen verminderten Waldabstand bewilligen. Der bundesrechtliche Mindestabstand ist in jedem Fall einzuhalten[^12].
+- g. \* 15.0 m bei Wäldern für Bauten und Anlagen.
 
 <sup>2</sup> Die Strassenabstandsbestimmungen gehen den Bestimmungen über die Grenzabstände vor.
 
@@ -489,13 +489,13 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>6</sup> Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlich-rechtlichen Abstandsbestimmungen vor.
 
-<sup>7</sup> Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts[^13].
+<sup>7</sup> Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts[^12].
 
 ###### Art. 42 e. Berechnung einzelner Abstände \*
 
 <sup>1</sup> Der Strassenabstand wird senkrecht zum bestehenden oder projektierten Strassenrand gemessen. Das Trottoir ist nicht Bestandteil der Strasse. \*
 
-<sup>2</sup> Der Waldabstand wird von den äussersten Stämmen des geschlossenen Waldes zur Mitte der nächstliegenden Fassade eines Gebäudes gemessen. \*
+<sup>2</sup> Der Waldabstand wird, sofern keine Waldfeststellung erfolgt ist, von der Waldgrenze zum nächstliegenden Punkt der projizierten Fassadenlinie oder der Anlage gemessen, wobei die Waldgrenze 2 m ausserhalb der äussersten Stämme des geschlossenen Waldes liegt. \*
 
 <sup>3</sup> Der Heckenabstand wird vom Stock der Hecke bis zum nächstliegenden Gebäudeteil gemessen. \*
 
@@ -635,7 +635,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 ###### Art. 56 Bauten und Anlagen ausserhalb der Bauzone
 
-<sup>1</sup> Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften[^14].
+<sup>1</sup> Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften[^13].
 
 <sup>2</sup> Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn dies mit den wichtigen Anliegen der Raumplanung vereinbar ist.
 
@@ -683,7 +683,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>4</sup> Dem Regierungsrat kommt die volle Überprüfungsbefugnis zu.
 
-<sup>5</sup> Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz[^15]. \*
+<sup>5</sup> Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz[^14]. \*
 
 # 5. Strafbestimmungen
 
@@ -693,7 +693,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>2</sup> In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit der Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden. \*
 
-<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^16].
+<sup>3</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^15].
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -731,7 +731,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>2</sup> Bis zum Inkrafttreten der angepassten Ortsplanungen bleiben für die betreffenden Gemeinden die bisherigen kantonalen und kommunalen Bestimmungen in Kraft.
 
-<sup>3</sup> Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag vom 29. Januar 2015 anwendbar.
+<sup>3</sup> Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag vom 29. Januar 2015 anwendbar.[^16]
 
 <sup>4</sup> Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar sind und abweichenden kommunalen Vorschriften vorgehen.
 
@@ -772,7 +772,8 @@ geändert durch:
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. I. 13. und OGS 2010, 41),
 - den Nachtrag vom 14. April 2011 (Umsetzung Energiekonzept 2009), in Kraft seit 1. Juni 2011 (OGS 2011, 25 und 31),
 - den Nachtrag vom 14. April 2011 (Zonen für Arbeitsgebiete von kantonalem Interesse), in Kraft seit 1. Juni 2011 (OGS 2011, 26 und 31),
-- Nachtrag vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55)
+- Nachtrag vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22)
 
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
@@ -870,6 +871,9 @@ OGS 1995, 22
 | 29.01.2015 | 01.01.2016 | Art. 45 Abs. 9 | eingefügt | OGS 2015, 7 |
 | 29.01.2015 | 01.01.2016 | Art. 64b | eingefügt | OGS 2015, 7 |
 | 29.01.2015 | 01.01.2016 | Art. 66a | eingefügt | OGS 2015, 7 |
+| 10.03.2016 | 01.06.2016 | Art. 18 Abs. 9, e. | geändert | OGS 2016, 16 |
+| 10.03.2016 | 01.06.2016 | Art. 40 Abs. 1, g. | geändert | OGS 2016, 16 |
+| 10.03.2016 | 01.06.2016 | Art. 42 Abs. 2 | geändert | OGS 2016, 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -890,6 +894,7 @@ OGS 1995, 22
 | Art. 18 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 18 Abs. 9, a. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 18 Abs. 9, b. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 18 Abs. 9, e. | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
 | Art. 18 Abs. 10 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 19 Abs. 2, c. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 23 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
@@ -930,11 +935,13 @@ OGS 1995, 22
 | Art. 39 | 29.01.2015 | 01.01.2016 | Titel geändert | OGS 2015, 7 |
 | Art. 39 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 39 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 40 Abs. 1, g. | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
 | Art. 41 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 41 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 42 | 29.01.2015 | 01.01.2016 | Titel geändert | OGS 2015, 7 |
 | Art. 42 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 42 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 42 Abs. 2 | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
 | Art. 42 Abs. 3 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 42 Abs. 4 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 42 Abs. 5 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
@@ -975,11 +982,11 @@ OGS 1995, 22
 [^9]: GDB 210.1
 [^10]: Art. 19 Abs. 2 RPG (SR 700)
 [^11]: SR 843 und 843.1
-[^12]: Waldgesetz, SR 921.0
-[^13]: SR 742.141.1, SR 734
-[^14]: SR 700 und 700.1
-[^15]: GDB 134.1
-[^16]: SR 312.0
+[^12]: SR 742.141.1, SR 734
+[^13]: SR 700 und 700.1
+[^14]: GDB 134.1
+[^15]: SR 312.0
+[^16]: Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
 [^17]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 22 konsultiert werden
 [^18]: OGS 1973, 14
 [^19]: Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
