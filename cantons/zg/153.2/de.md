@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2015-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1424/show_as_json"
+version: "2016-06-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. Juni 2015)
+Vom 9. Dezember 1998 (Stand 1. Juni 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -67,7 +67,7 @@ beschliesst:
 - 9. Amt für Wohnungswesen
 - 10. Amt für öffentlichen Verkehr
 - 11. Handelsregisteramt
-- 12. Amt für wirtschaftliche Landesversorgung
+- 12. \* …
 - 13. \* …
 - 14. \* Amt für Brückenangebote
 
@@ -180,6 +180,7 @@ GS 26, 251
 | 12.05.2015 | 01.06.2015 | § 6 Abs. 1, 4. | aufgehoben | GS 2015/013 |
 | 12.05.2015 | 01.06.2015 | § 6 Abs. 1, 5. | aufgehoben | GS 2015/013 |
 | 12.05.2015 | 01.06.2015 | § 6 Abs. 1, 10. | eingefügt | GS 2015/013 |
+| 10.05.2016 | 01.06.2016 | § 4 Abs. 1, 12. | aufgehoben | GS 2016/014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -197,6 +198,7 @@ GS 26, 251
 | § 3 Abs. 2 | 12.03.2013 | 01.08.2013 | eingefügt | GS 2013/009 |
 | § 4 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 4 Abs. 1, 6. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
+| § 4 Abs. 1, 12. | 10.05.2016 | 01.06.2016 | aufgehoben | GS 2016/014 |
 | § 4 Abs. 1, 13. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
 | § 4 Abs. 1, 13. | 30.04.2013 | 04.05.2013 | aufgehoben | GS 2013/014 |
 | § 4 Abs. 1, 14. | 26.08.2008 | 01.08.2009 | geändert | GS 29, 899 |
