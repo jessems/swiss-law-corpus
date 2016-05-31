@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160501-fr-pdf-a.pdf"
+version: "2016-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2016)
+du 4 avril 2007 (Etat le 1er juin 2016)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -817,8 +817,8 @@ brut
 2.40
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
-jour selon le ch. I de l’O de la DGD du 19 avr. 2016, en vigueur depuis le 1er mai 2016
-(RO 2016 1217).
+jour selon le ch. I de l’O de la DGD du 25 mai 2016, en vigueur depuis le 1er juin 2016
+(RO 2016 1605).
 
 11
 
@@ -1237,9 +1237,9 @@ exempt
 
 1.50
 
-7.50
+8. —
 
-7.50
+8. —
 
 631.012
 
@@ -1367,7 +1367,7 @@ brut
 
 8.––
 
-7.50
+8. —
 
 20.—
 20.—
@@ -1530,7 +1530,7 @@ Germes de froment (blé)
 
 10.—
 10.—
-10.––
+10.60
 
 —.60
 
@@ -1539,7 +1539,7 @@ Germes de froment (blé)
 1.—
 
 10.—
-13.20
+13.80
 
 10.—
 10.—
