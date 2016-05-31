@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "211.58"
-title: "Verordnung über Geoinformation"
+title: "Kantonale Verordnung über Geoinformation"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/10835/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/10838/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -13,9 +13,8 @@ format: "pdf"
 
 211.58
 
-Verordnung
-über Geoinformation (GeoVO)
-Vom 17. Juni 2008 (Stand 1. April 2010)
+Kantonale Verordnung über Geoinformation * (KGeoIV)
+Vom 17. Juni 2008 (Stand 1. Juni 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) und
@@ -47,8 +46,8 @@ Sie sorgen für einen einfachen gegenseitigen Zugang zu den Geobasisdaten
 und Geoinformationen und verständigen sich insbesondere auf gemeinsame
 Datenschnittstellen. Sie vernetzen ihre Geodienste.
 
-1) SGS 100, GS 29.276
-2) SGS 211, GS 36.153
+1) GS 29.276, SGS 100
+2) GS 36.153, SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -63,31 +62,35 @@ Begriffe
 1
 In dieser Verordnung bedeuten:
 a.
-Geodaten: raumbezogene, digitale Daten, die mit einem bestimmten Zeitbezug die Ausdehnung und Eigenschaften bestimmter Räume und Objekte beschreiben, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung
-und Rechtsverhältnissen;
+«Geodaten»: raumbezogene, digitale Daten, die mit einem bestimmten
+Zeitbezug die Ausdehnung und Eigenschaften bestimmter Räume und
+Objekte beschreiben, insbesondere hinsichtlich Lage, Beschaffenheit,
+Nutzung und Rechtsverhältnissen;
 b.
-Geoinformationen: raumbezogene Informationen, die durch die Verknüpfung von Geodaten gewonnen werden;
+«Geoinformationen»: raumbezogene Informationen, die durch die Verknüpfung von Geodaten gewonnen werden;
 c.
-Geobasisdaten: Geodaten, die auf einem rechtsetzenden Erlass des Bundes, eines Kantons oder einer Gemeinde beruhen;
+«Geobasisdaten»: Geodaten, die auf einem rechtsetzenden Erlass des
+Bundes, eines Kantons oder einer Gemeinde beruhen;
 d.
-Georeferenzdaten: Geobasisdaten, die für weitere Geodaten als geometrische Grundlage dienen, insbesondere Daten der amtlichen Vermessung, Landeskarten und Orthofotos;
+«Georeferenzdaten»: Geobasisdaten, die für weitere Geodaten als geometrische Grundlage dienen, insbesondere Daten der amtlichen Vermessung, Landeskarten und Orthofotos;
 e.
-Geometadaten: formale Beschreibungen der Merkmale von Geodaten,
+«Geometadaten»: formale Beschreibungen der Merkmale von Geodaten,
 beispielsweise von Herkunft, Inhalt, Struktur, Gültigkeit, Aktualität, Genauigkeit, Nutzungsrechten, Zugriffsmöglichkeiten oder Bearbeitungsmethoden;
 f.
-Geodatenmodelle: Abbildungen der Wirklichkeit, welche Struktur und Inhalt von Geodaten systemunabhängig festlegen;
+«Geodatenmodelle»: Abbildungen der Wirklichkeit, welche Struktur und
+Inhalt von Geodaten systemunabhängig festlegen;
 g.
-Geodienste: vernetzbare Anwendungen, welche die Nutzung von elektronischen Dienstleistungen im Bereich der Geodaten vereinfachen und
+«Geodienste»: vernetzbare Anwendungen, welche die Nutzung von elektronischen Dienstleistungen im Bereich der Geodaten vereinfachen und
 Geodaten in strukturierter Form zugänglich machen;
 h.
-Geoinformationssystem (GIS): rechnergestütztes Informationssystem mit
-dem Geodaten erfasst, redigiert, gespeichert, modelliert, analysiert und in
-grafischer und beschreibender Art dargestellt werden können;
+«Geoinformationssystem» (GIS): rechnergestütztes Informationssystem,
+mit dem Geodaten erfasst, redigiert, gespeichert, modelliert, analysiert
+und in grafischer und beschreibender Art dargestellt werden können;
 i.
-kantonale Geodatenbank: zentrale Sammlung von Geodaten und Geoinformationen des Kantons;
+«kantonale Geodatenbank»: zentrale Sammlung von Geodaten und Geoinformationen des Kantons;
 j.
-Geoportal: Einstiegsknoten im öffentlichen Datennetz für den Zugang zu
-Geodaten und Geoinformationen des Kantons.
+«Geoportal»: Einstiegsknoten im öffentlichen Datennetz für den Zugang
+zu Geodaten und Geoinformationen des Kantons.
 § 4
 Datenqualität
 1
@@ -263,8 +266,7 @@ GS 36.0694
 Nachführung der Geobasisdaten
 1
 Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt und Art der Nachführung, so gibt diejenige Stelle, der die Aufsicht über
-den Sachbereich obliegt, ein minimales Nachführungskonzept vor. Dieses
-berücksichtigt:
+den Sachbereich obliegt, ein minimales Nachführungskonzept vor. Dieses berücksichtigt:
 a.
 die fachlichen Anforderungen;
 b.
@@ -298,9 +300,7 @@ Geometadaten
 Zu den Geobasisdaten des Kantons und der Gemeinden müssen Geometadaten geführt werden.
 2
 Zuständig für die Erhebung und Nachführung der Geometadaten ist die Stelle,
-die für die Erhebung und Nachführung der entsprechenden Geobasisdaten
-zuständig ist. Die GIS-Fachstelle sorgt für die Verwaltung, Publizierung und
-Vernetzung der Geometadaten.
+die für die Erhebung und Nachführung der entsprechenden Geobasisdaten zuständig ist. Die GIS-Fachstelle sorgt für die Verwaltung, Publizierung und Vernetzung der Geometadaten.
 3
 Für die Geometadaten ist das Metadatenmodell GM03 gemäss Schweizer
 Norm SN 612050 verbindlich. Die GIS-Fachstelle legt die zwingend zu erfassenden Attribute fest. Vorbehalten bleiben abweichende Vorschriften des Bundes.
@@ -373,8 +373,7 @@ GS 36.0694
 § 22
 Zugang der kantonalen und kommunalen Behörden
 1
-Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen
-Behörden frei zugänglich.
+Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen Behörden frei zugänglich.
 2
 Für Geobasisdaten, der Zugangsberechtigungsstufe B und C, ist der Zugang
 auf Mitarbeiterinnen und Mitarbeiter zu beschränken, welche diese zur Erfüllung ihres gesetzlichen Auftrages benötigen.
@@ -613,6 +612,36 @@ geändert
 
 GS 37.3
 
+03.05.2016
+
+01.06.2016
+
+Erlasstitel
+
+geändert
+
+GS 2016.012
+
+03.05.2016
+
+01.06.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.012
+
+03.05.2016
+
+01.06.2016
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2016.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
@@ -641,6 +670,16 @@ Erlass
 Erstfassung
 
 GS 36.0694
+
+Erlasstitel
+
+03.05.2016
+
+01.06.2016
+
+geändert
+
+GS 2016.012
 
 § 6 Abs. 1
 
@@ -712,64 +751,76 @@ geändert
 
 GS 37.3
 
+Anhang 1
+
+03.05.2016
+
+01.06.2016
+
+Inhalt geändert
+
+GS 2016.012
+
+Anhang 2
+
+03.05.2016
+
+01.06.2016
+
+Inhalt geändert
+
+GS 2016.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
 
 Anhang I - Katalog der Geobasisdaten nach Bundesrecht
-Identifikator
+ID
+
 Bezeichnung
-GeoIV
-SR
-510.620
-Anhang 1
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+[3] Bund
+[4] Kanton
+
+[1]
 7
-Grundbuch: öffentlich zugängliche Informationen
-8
 
-Grundbuch: übrige Daten gemäss eGRISDM
+[2]
+Grundbuch: Grundstücksbezeichnung,
+Grundstücksbeschreibung, Eigentümer,
+Eigentumsform, Erwerbsdatum
 
-Rechtsgrundlage
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
 
-Bund
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+[6] Bund
+[7] Kanton
+[8] Gemeinde
 
-Zuständige Stelle [Aufsichtsbehörde]
+[3]
 
-Zugangsberechtigungsstufe
+[4]
 
-Kanton
+[6]
 
-Bund
-
-Kanton
-
-Gemeinde
-
-SR 210 Art. 949a Abs. 3; Art. 970
-
-SGS 211 §§ 154-157, 159
+[7]
 
 [BJ]
 
-Bezirksschreibereien
-
-—
+Zivilrechtsverwaltung
 
 A
 
-SR 211.432.1 Art. 106a
-
-SGS 211.61
-
-SR 210 Art. 949a Abs. 3; Art. 970
-
-§§ 154-158, 159
-
 [BJ]
 
-Bezirksschreibereien
-
-—
+Zivilrechtsverwaltung
 
 B
 
@@ -777,17 +828,19 @@ B
 
 TBA
 
-—
-
 A
-
-SGS 406.1 §§ 7, 8, 9 Abs. 3
 
 [ASTRA]
 
 ARP
 
-—
+A
+
+SGS 790 §§ 4, 6, 12
+
+[BAFU]
+
+LZE
 
 A
 
@@ -795,435 +848,490 @@ SGS 790 §§ 4, 6, 12
 
 [BAFU]
 
-ARP
-
-—
+LZE
 
 A
 
-SR 211.432.1 Art. 6ff.
-14
-17
+SGS 790 §§ 4, 6, 12
 
-Strassenverkehrszählung regionales und lokales Netz
-Inventar der historischen Verkehrswege der Schweiz regional und lokal
+[BAFU]
+
+LZE
+
+A
+
+SGS 790 §§ 4, 6, 12
+
+[BAFU]
+
+LZE
+
+A
+
+SGS 790 §§ 4, 6, 12
+
+[BAFU]
+
+LZE
+
+A
+
+[V+D]
+
+[AGI]
+
+[V+D]
+
+AGI
+
+SR 210 Art. 949a Abs. 3; Art. 970 Abs. 2
+
+SGS 211 §§ 154-157, 159
+
+SR 211.432.1 Art. 26 Abs. 1 lit. a, Art. 27
+
+SGS 211.61
+
+[8]
+
+[12]
+
+[13]
+
+[14]
+
+SR 210 Art. 949a Abs. 3; Art. 970
+8
+
+Grundbuch: übrige Daten gemäss eGRISDM
+
+SGS 211 §§ 154-158, 159
+SR 211.432.1 Art. 26 Abs. 1 lit. b, c, Art. 98, 101 ff.
+
+14
+
+Strassenverkehrszählung regionales und lokales
+Netz
 
 SR 431.012.1 Anhang
 SR 451 Art. 5
+
+17
+
+Inventar der historischen Verkehrswege der
+Schweiz regional und lokal
+
+23
+
+Übrige Biotope von regionaler und lokaler
+Bedeutung
+
+26
+
+Kantonales Inventar der Auengebiete von
+nationaler, regionaler und lokaler Bedeutung
+
 SR 451.1 Art. 23 Abs. 1 lit. c
 SR 172.217.1 Art. 10 Abs. 3 lit. a
 
-23
-26
 27
+
 28
+
 29
-30
+
 51
 
-Biotope von regionaler und lokaler Bedeutung (in BL in Wald-,
-Reptilien- und ornithologischen Inventar enthalten)
+Kantonales Inventar der Hoch- und
+Übergangsmoore von nationaler, regionaler und
+lokaler Bedeutung
+Kantonales Inventar der Flachmoore von
+nationaler, regionaler und lokaler Bedeutung
+
+Kantonales Inventar der Amphibienlaichgebiete
+von nationaler, regionaler und lokaler Bedeutung
 
 SR 451 Art. 18b
+SR 451 Art. 18a, 18b
+SR 451.31 Art. 3
+SR 451 Art. 18a, 18b
+SR 451.32 Art. 3
+SR 451 Art. 18a, 18b
+SR 451.33 Art. 3
+SR 451 Art. 18a, 18b
+SR 451.34 Art. 5
+SR 510.62 Art. 29 ff.
 
-Kantonales Inventar der Auengebiete von nationaler Bedeutung
-Kantonales Inventar der Hoch- und Übergangsmoore von nationaler
-und regionaler Bedeutung
-Kantonales Inventar der Flachmoore von nationaler und regionaler
-Bedeutung
-Kantonales Inventar der Amphibienlaichgebiete von nationaler
-Bedeutung (Teil der geschützten Naturobjekte)
-Kantonales Inventar der Moorlandschaften von besonderer Schönheit
-und von nationaler Bedeutung
+SGS 211 § 171 Abs. 1 lit. a
+
+SR 211.432.2 Art. 5
+
+SGS 211.53 § 1
+
 Plan für das Grundbuch (amtliche Vermessung)
 
-SR 451.31 Art. 3
+Gemeinden
 
-SGS 790 §§ 4, 6, 12
-
-[BAFU]
-
-ARP
-
-—
+•
 
 A
 
-SR 451.32 Art. 3
-
-SGS 790 §§ 4, 6, 12
-
-[BAFU]
-
-ARP
-
-—
+•
 
 A
 
-SR 451.33 Art. 3
-
-SGS 790 §§ 4, 6, 12
-
-[BAFU]
-
-ARP
-
-—
-
-A
-
-SR 451.34 Art. 5
-
-SGS 790 §§ 4, 6, 12
-
-[BAFU]
-
-ARP
-
-—
-
-A
-
-SR 451.35 Art. 3
-
-SGS 790 §§ 4-6, 12
-
-[BAFU]
-
-ARP
-
-—
-
-A
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. d
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-SR 211.432.2 Art. 5
-
-SGS 211 § 171 Abs. 1 lit. a
-SGS 211.53 § 5
-
-[V+D]
-
-VMA
-
-—
-
-A
-
-[V+D]
-
-VMA
-
-—
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-VMA
-
-Gemeinde
-
-A
-
-[V+D]
-
-VMA
-
-Gemeinde
-
-A
-
-[V+D]
-
-VMA
-
-Gemeinde
-
-A
-
-SR 451.1 Art. 18
-
+SR 510.62 Art. 29 ff.
 52
 
-Basisplan BP-AV-CH (amtliche Vermessung)
+Basisplan-AV-CH (amtliche Vermessung)
 
-SR 510.62 Art. 29ff.
-
-54A
-
-Fixpunkte LFP2, HFP2 (amtliche Vermessung)
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 1, § 42
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. b
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. a, § 43
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a
-
-SR 510.62 Art. 29
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a, c
-
+SGS 211.53 § 44
 SR 211.432.2 Art. 5
-
-54B
-
-Fixpunkte LFP3, HFP3 (amtliche Vermessung)
-
-55
-
-Bodenbedeckung (amtliche Vermessung)
-
-56
-
-Einzelobjekte (amtliche Vermessung)
-
-57
-
-Höhen (amtliche Vermessung)
 
 Katalog der Geobasisdaten BL nach Bundesrecht
 
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a, c
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a, c
-
 Seite 1
 
-Identifikator
+ID
+
 Bezeichnung
-GeoIV
-SR
-510.620
-Anhang 1
-58
-Nomenklatur (amtliche Vermessung)
+(GeoIG Art. 3)
 
-Rechtsgrundlage
+Rechtsgrundlagen
+(GeoIG Art. 3)
 
-Bund
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
 
-Zuständige Stelle [Aufsichtsbehörde]
+[3] Bund
+[4] Kanton
 
-Kanton
+[1]
 
-SR 510.62 Art. 29ff.
+[2]
 
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c, §§ 52-53
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
+[4]
+
+SR 510.62 Art. 29 ff.
+
+SGS 211 § 171 Abs. 1 lit. b
 
 SR 211.432.2 Art. 6
+
+SGS 211.53 § 27 Abs. 1
+
+SR 510.62 Art. 29 ff.
+
+SGS 211 § 171 Abs. 1 lit. a
+
+SR 211.432.2 Art. 6
+
+SGS 211.53 § 27 Abs. 2
+
+SR 510.62 Art. 29 ff.
 
 SGS 211 § 171 Abs. 1 lit. a, c
 
-Zugangsberechtigungsstufe
+SR 211.432.2 Art. 6
 
-Bund
+SGS 211.53 § 27 Abs. 2
 
-Kanton
+SR 510.62 Art. 29 ff.
 
-Gemeinde
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-VMA
-
-—
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-[V+D]
-
-[VMA]
-
-Gemeinde
-
-A
-
-SGS 145.91
-59
-
-Liegenschaften (amtliche Vermessung)
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
+SGS 211 § 171 Abs. 1 lit. a, c
 
 SR 211.432.2 Art. 6
 
+SGS 211.53 § 27 Abs. 2
+
+SR 510.62 Art. 29 ff.
+
+SGS 211 § 171 Abs. 1 lit. a, c
+
+SR 211.432.2 Art. 6
+
+SGS 211.53 § 27 Abs. 2
+
+SR 510.62 Art. 29 ff.
+
 SGS 211 § 171 Abs. 1 lit. a
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
+
+54A Fixpunkte LFP2, HFP2 (amtliche Vermessung)
+
+54B Fixpunkte LFP3, HFP3 (amtliche Vermessung)
+
+55
+
+56
+
+57
+
+58
+
+Bodenbedeckung (amtliche Vermessung)
+
+Einzelobjekte (amtliche Vermessung)
+
+Höhen (amtliche Vermessung)
+
+Nomenklatur (amtliche Vermessung)
+
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
+
+SGS 145.91 §§ 15-17
+
+[6]
+
+[7]
+
+[V+D]
+
+AGI
+
+[V+D]
+
+[AGI]
+
+[V+D]
+
+[8]
+
+[12]
+
+[13]
+
+[14]
+
+•
+
+A
+
+Gemeinden
+
+•
+
+A
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+AGI
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+•
+
+A
+
+SR 211.432.2 Art. 6
+SGS 211.53 § 1
+
+59
 
 60
 
-Gebäudeadressen (amtliche Vermessung)
-
-SR 510.62 Art. 29ff.
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a
-
 61
 
-Dauernde Bodenverschiebungen (amtliche Vermessung)
+SR 510.62 Art. 29 ff.
 
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 31, 32, 33, 35 Abs. 2 lit. c
+SGS 211 § 171 Abs. 1 lit. a
 
 SR 211.432.2 Art. 6
 
-SGS 211 § 171 Abs. 1 lit. A
+SGS 211.53 § 27 Abs. 2
 
-62A
+SR 510.62 Art. 29 ff.
 
-Kantonsgrenzen (amtliche Vermessung)
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 1, § 42
+SGS 211 § 171 Abs. 1 lit. a
 
 SR 211.432.2 Art. 6
+
+SGS 145.91 §§ 8-14
+
+SR 510.62 Art. 29 ff.
+
+SGS 211 § 171 Abs. 1 lit. a
+
+SR 211.432.2 Art. 6
+
+SGS 211.53 §§ 35-38
+
+SR 510.62 Art. 29 ff.
 
 SGS 211 § 171 Abs. 1 lit. b
-SGS 211.53 §§ 33, 35 Abs. 2 lit. b, § 43
 
-62B
-
-Gemeindegrenzen (amtliche Vermessung)
-
-SR 510.62 Art. 29ff.
 SR 211.432.2 Art. 6
+
+SGS 211.53 § 27 Abs. 1
+
+SR 510.62 Art. 29 ff.
 
 SGS 211 § 171 Abs. 1 lit. a
 
+SR 211.432.2 Art. 6
+
+SGS 211.53 § 27 Abs. 2
+
+Liegenschaften (amtliche Vermessung)
+
+Gebäudeadressen (amtliche Vermessung)
+
+Dauernde Bodenverschiebungen (amtliche
+Vermessung)
+
+62A Kantonsgrenzen (amtliche Vermessung)
+
+62B Gemeindegrenzen (amtliche Vermessung)
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+Gemeinden
+
+Seite 2
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+[3] Bund
+[4] Kanton
+
+[1]
 63
-
-Administrative Einteilungen (amtliche Vermessung)
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a
-
-SR 510.62 Art. 29ff.
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-SR 211.432.2 Art. 6
-
-SGS 211 § 171 Abs. 1 lit. a, c
 
 64
 
+[2]
+Administrative Einteilungen (amtliche
+Vermessung)
+
 Rohrleitungen (amtliche Vermessung)
 
-SR 746.1 Art. 1
-66
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
 
-Inventar Trinkwasserversorgung in Notlagen
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
 
-67A
+[4]
 
-Velowegnetze regional
+[6]
 
-SR 531.32 Art. 8
+[7]
+
+[8]
+
+[12]
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[V+D]
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
 
 SGS 455.11 § 11 Abs. 3
 
@@ -1231,215 +1339,215 @@ SGS 455.11 § 11 Abs. 3
 
 [AUE]
 
-Gemeinde
+Gemeinden
+
+SGS 430 § 20
+
+[ASTRA]
+
+TBA
+
+SGS 430 § 34
+
+[ASTRA]
+
+[ARP]
+
+[ARE]
+
+ARP
+
+A
+
+[ARE]
+
+ARP
+
+A
+
+SR 510.62 Art. 29 ff.
+
+SGS 211 § 171 Abs. 1 lit. a
+
+SR 211.432.2 Art. 6
+
+SGS 211.53 § 1, § 27 Abs. 2
+
+SR 510.62 Art. 29 ff.
+
+SGS 211 § 171 Abs. 1 lit. a, c
+
+SR 211.432.2 Art. 6
+
+[13]
+
+[14]
+
+SGS 211.53 § 27 Abs. 2
+SR 746.1 Art. 1
+66
+
+Inventar Trinkwasserversorgung in Notlagen
+
+SR 531.32 Art. 8
 
 C
 
 SR 700 Art. 3 Abs. 3 lit. c, Art. 6 Abs. 3
-
-SGS 430 § 6 Abs. 2, § 20
-
-[ASTRA]
-
-TBA
-
-—
-
-A
-
-SGS 430 § 6 Abs. 2, § 20
-
-[BAFU]
-
-[ARP]
-
-Gemeinde
-
-A
-
-[ARE]
-
-ARP
-
-—
-
-A
-
-[ARE]
-
-ARP
-
-—
-
-A
-
-[ARE]
-
-ARP
-
-—
-
-A
-
-[ARE]
-
-[ARP]
-
-Gemeinde
-
-A
-
-[ARE]
-
-[ARP]
-
-Gemeinde
-
-A
-
-[ARE]
-
-[VMA]
-
-Gemeinde
+67A Velowegnetze kantonal
 
 A
 
 SR 172.217.1 Art. 10 Abs. 3 lit. a
-67B
+SR 700 Art. 3 Abs. 3 lit. c, Art. 6 Abs. 3
+67B Velowegnetze kommunal
 
-Velowegnetze lokal
+Gemeinden
 
-SR 451.34 Art. 5
+A
 
+SR 172.217.1 Art. 10 Abs. 3 lit. a
+SR 700 Art. 6 Abs. 2 lit. a
 68
 
 Fruchtfolgeflächen gemäss Sachplan FFF
-
-SR 700 Art. 6 Abs. 2 lit. a
-SR 700.1 Art. 26ff., 28 Abs. 2
+SR 700.1 Art. 26 ff., 28 Abs. 2
 
 69
 
-Richtpläne der Kantone
-
-SR 700 Art. 6ff.
+SR 700 Art. 6 ff.
 
 SGS 400 §§ 8-11
 
-SR 700.1 Art. 4ff.
+SR 700.1 Art. 4 ff.
 
 SGS 400.11 § 4
 
-73A
+Richtpläne der Kantone
 
-Nutzungsplanung kantonal
+SGS 400 §§ 12-13
+73A Nutzungsplanung kantonal
 
 SR 700 Art. 14, 26
 
-SGS 400 §§ 12, 13
+ARP
+[ARE]
+
+TBA
+
+•
+
+A
+
+•
+
+A
+
 SGS 400.11 §§ 5-6
-
-73B
-
-Nutzungsplanung kommunal
+HBA
+SGS 400 §§ 18-32
+73B Nutzungsplanung kommunal
 
 SR 700 Art. 14, 26
 
-SGS 400 §§ 18-32
-SGS 400.11 §§ 7-19
+[ARE]
 
+[ARP]
+
+Gemeinden
+
+[ARE]
+
+[ARP]
+
+Gemeinden
+
+SGS 400.11 §§ 7-19
+SR 700 Art. 19
 74
 
 Stand der Erschliessung
 
-75
-
-Landumlegungsperimeter (BLU-Perimeter)
-
-SR 700 Art. 19
-
-SGS 400 §§ 33-36
+A
 
 SR 700.1 Art. 31f
 
-SGS 400.11 § 20
-
-SR 700 Art. 20
-
-SGS 400 §§ 59
-SGS 400.11 § 26
-
 Katalog der Geobasisdaten BL nach Bundesrecht
 
-Seite 2
+Seite 3
 
-Identifikator
-GeoIV
-SR
-510.620
-Anhang 1
-76A
-Planungszonen kantonal
+ID
 
 Bezeichnung
+(GeoIG Art. 3)
 
-Rechtsgrundlage
+Rechtsgrundlagen
+(GeoIG Art. 3)
 
-Bund
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
 
-Zuständige Stelle [Aufsichtsbehörde]
+[3] Bund
+[4] Kanton
 
-Bund
+[1]
 
-Kanton
+[2]
+
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
+[4]
+
+[6]
+
+[7]
+
+[8]
+
+[12]
+
+[13]
+
+[14]
+
+ARP
+76A Planungszonen kantonal
 
 SR 700 Art. 27
 
-§ 53
-
-Kanton
+SGS 400 § 53
 
 [ARE]
 
-ARP
-
-Zugangsberechtigungsstufe
-
-Gemeinde
-—
-
 A
 
-76B
+TBA
+HBA
 
-Planungszonen kommunal (Rahmennutzungsplan)
+76B Planungszonen kommunal (Rahmennutzungsplan) SR 700 Art. 27
 
-SR 700 Art. 27
-
-§ 53
+SGS 400 § 53
 
 [ARE]
 
 [ARP]
 
-Gemeinde
+Gemeinden
 
 A
-
-79A
-
-Fusswegnetze
-
-SR 704 Art. 4, 16
-
-SGS 406.1 § 9 Abs. 3-6
 
 [ASTRA]
 
 [ARP]
 
-Gemeinde
+Gemeinden
 
 A
 
@@ -1447,227 +1555,176 @@ A
 
 ARP
 
-—
-
 A
 
-SGS 445 §§ 10-11
+SGS 445 §§ 10-11, § 13
 
 [BAFU]
 
 TBA
 
-—
-
 A
 
-SGS 430 § 6 Abs. 2, § 21
-SGS 406.11 § 3
-79B
+SR 747.201 Art. 3
 
-Wanderwegnetze
-
-SR 704 Art. 4, 16
-
-SGS 406.1 § 9 Abs. 3-6
-SGS 430 § 6 Abs. 2, § 21
-SGS 406.11 § 2
-
-81
-
-Hochwasserschutz und -sicherheit (weitere Erhebungen)
-
-SR 721.100 Art. 14
-
-83
-
-Übersicht Wasserentnahmen (Konzessionen)
-
-SR 721.80 Art. 29a
-
-SGS 445 § 29 Abs. 1 lit. b
-
-[BFE]
-
-AUE
-
-—
-
-A
-
-84
-
-Wasserrechtsverzeichnis
-
-SR 721.80 Art. 31
-
-SGS 445 §§ 9, 29
-
-[BFE]
-
-AUE
-
-—
-
-B
-
-100
-
-Schifffahrts-Gewässernetz
-
-SR 747.201 Art. 3, 5
-
-SGS 445 § 9
+SGS 487 § 9
 
 [BAV]
 
-SRH
-
-—
+VGD
 
 A
-
-113
-
-Risikokataster (Erhebungen der Kantone)
 
 SR 814.01 Art. 10
 
 SGS 780 §§ 4-6
-
 [BAFU]
 
 SIT
 
-—
-
-C*
+B
 
 SR 814.012 Art. 16
 
 SGS 780.11 §§ 2, 3
 
-114
-
-Abfallanlagen
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-LHA
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-[AUE]
-
-Gemeinde
-
-A
-
-SR 721.100.1 Art. 27
-
-SGS 454 §§ 39, 41
-
-115
-
-Deponieverzeichnis
-
 SR 814.01 Art. 31
 
-SGS 780 §§ 27, 28, 30
+SGS 780 §§ 27-31
+[BAFU]
 
-SR 814.600 Art. 17, 18
+AUE
+
+A
+
+SR 814.600 Art. 4, 6
 
 SGS 780.11 §§ 21, 22
 
-SR 814.01 Art. 31
-
-SGS 780 §§ 27-29
-
-SR 814.600 Art. 23
-
-SGS 780.11 §§ 23-24
-SGS 780 § 39
-
-116
-
-Kataster der belasteten Standorte
-
 SR 814.01 Art. 32c
-SR 814.600 Art. 5
+
+SGS 780 § 39
+[BAFU]
+
+AUE
+
+SR 814.680 Art. 5
 
 SGS 780.11 § 38
-
-122
-
-Kantonale Erhebungen der Luftbelastung (Messnetze)
 
 SR 814.01 Art. 44
 
 SGS 780 §§ 7-8
+[BAFU]
+
+LHA
+
+A
 
 SR 814.318.142.1 Art. 27
 
 SGS 780.11 §§ 4-6
 
-SR 814.01 Art. 44
+SR 814.12 Art. 4
 
 SGS 780 § 37
+[BAFU]
 
-SR 814.12 Art. 4.
+AUE
+
+A
+
+SR 814.01 Art. 44
 
 SGS 780.11 §§ 25-28
 
+SGS 400 § 34
+79A Fusswegnetze
+
+SR 704 Art. 4, 16
+
+SGS 430 § 6 Abs. 1, § 21
+SGS 406.12 § 3
+SGS 430 § 6 Abs.2, § 21
+
+79B Wanderwegnetze
+
+SR 704 Art. 4, 16
+SGS 406.12 §§ 1-2
+
+81
+
+Hochwasserschutz und -sicherheit (weitere
+Erhebungen)
+
+100
+
+Einschränkungen für die Binnenschifffahrt
+
+113
+
+Risikokataster (Erhebungen der Kantone)
+
+114
+
+116
+
+122
+
 125
+
+SR 721.100 Art. 14
+SR 721.100.1 Art. 27
+
+Abfallanlagen
+
+Kataster der belasteten Standorte
+
+Kantonale Erhebungen der Luftbelastung
+(Messnetze)
+
+Ergebnisse Kantonale Überwachung
+Bodenbelastung
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+•
+
+A
+
+Seite 4
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+[3] Bund
+[4] Kanton
+
+[1]
 128
+
 129
 
-Ergebnisse Kantonale Beobachtung Bodenbelastung (FABO)
-Regionale Entwässerungsplanung REP
-Kommunale Entwässerungsplanung GEP
+[2]
+
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
+[4]
 
 SR 814.20 Art. 7
 
@@ -1684,33 +1741,107 @@ SGS 782 § 3 Abs. 2-4
 SR 814.201 Art. 5
 
 SGS 782.2
-SGS 455.11 § 32
+
+Regionale Entwässerungsplanung REP
+
+Kommunale Entwässerungsplanung GEP
+
+[6]
+
+[7]
+
+[8]
+
+[12]
+
+[13]
+
+[14]
 
 [BAFU]
 
 AUE
 
-—
+[BAFU]
+
+[AUE]
+
+[BAFU]
+
+AUE
+
+[BAFU]
+
+AUE
+
+•
 
 A
 
 [BAFU]
 
-[AUE]
+AUE
 
-Gemeinde
+•
 
 A
 
+[BAFU]
+
+AUE
+
+B
+
+[BAFU]
+
+AUE
+
+A
+
+[BAFU]
+
+AUE
+
+B
+
+[BAFU]
+
+AUE
+
+A
+
+[BAFU]
+
+AUE
+
+A
+
+[BAFU]
+
+AUE
+
+A
+
+A
+
+Gemeinden
+
+A
+
+SR 814.20 Art. 19
 130
 
 Gewässerschutzbereiche
 
-SR 814.20 Art. 19
+SGS 455.11 § 18
+
+A
+
+SR 814.201 Art. 29, 30, Anhang 4
 
 131
 
-Grundwasserschutzzonen
+132
 
 SR 814.20 Art. 20
 
@@ -1720,105 +1851,27 @@ SR 814.201 Art. 29, 30, Anhang 4
 
 SGS 455.11 § 32
 
+SR 814.20 Art. 21
+
+SGS 454 § 29
+
 SR 814.201 Art. 29, 30, Anhang 4
 
-Katalog der Geobasisdaten BL nach Bundesrecht
+SGS 455.11 § 18 Abs.1 lit.b, § 32 Abs.3-4
 
-Seite 3
+Grundwasserschutzzonen
 
-Identifikator
-GeoIV
-SR
-510.620
-Anhang 1
-132
 Grundwasserschutzareale
 
-Bezeichnung
-
-Rechtsgrundlage
-
-Bund
-
-Zuständige Stelle [Aufsichtsbehörde]
-
-Kanton
-
-Zugangsberechtigungsstufe
-
-Bund
-
-Kanton
-
-Gemeinde
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-B
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-B
-
-SGS 455.11 § 7
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-[BAFU]
-
-AUE
-
-—
-
-A
-
-SR 814.20 Art. 21
-SR 814.201 Art. 29, 30, Anhang 4
-
+SGS 455 § 2 Abs. 2 lit.a
 134
 
 Wasserqualität (weitere Erhebungen)
 
 SR 814.20 Art. 58
-
-SGS 455 § 2 Abs. 2 lit.a
 SGS 455.11 § 18
 
 136
-138
-
-Hydrologische Verhältnisse (weitere Erhebungen)
-Trinkwasserversorgung (weitere Erhebungen)
 
 SR 814.20 Art. 58
 
@@ -1828,56 +1881,104 @@ SR 721.100 Art. 14
 
 SGS 455.11 § 18
 
-SR 814.20 Art. 58
+Hydrologische Verhältnisse (weitere Erhebungen)
 
-SGS 455 § 2 Abs. 3
+SGS 455 § 2 Abs. 1
+138
+
+Trinkwasserversorgung (weitere Erhebungen)
+
+SR 814.20 Art. 58
 SGS 455.11 § 18
 
 139
-140
 
-141
-144
+140
 
 Inventar über Grundwasservorkommen und
 Wasserversorgungsanlagen
+
 Inventar der bestehenden Wasserentnahmen
-Grundwasseraustritte, -fassungen und -anreicherungsanlagen
-(Wasserkataster)
-Lärmbelastungskataster für Haupt- und übrige Strassen
 
 SR 814.20 Art. 58
-SR 814.20 Art. 82
+
+SGS 455.11 § 7
+
+SR 721.80 Art. 29a
 
 SGS 445 §§ 9, 29
 
+SR 814.20 Art. 82
+SGS 454 § 39
 SR 814.201 Art. 36, 40
 
-SGS 454 §§ 39, 41
+141
 
+Grundwasseraustritte, -fassungen und anreicherungsanlagen (Wasserkataster)
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+SGS 454 § 39
 SR 814.201 Art. 30
+SGS 455 § 2 Abs. 2 lit. c
 
-SGS 455.11 §§ 39, 40
+Seite 5
 
-[BAFU]
+ID
 
-AUE
+Bezeichnung
+(GeoIG Art. 3)
 
-—
+Rechtsgrundlagen
+(GeoIG Art. 3)
 
-A
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
 
-SR 814.41 Art. 37, 45
+[3] Bund
+[4] Kanton
 
-SGS 780 § 14
+[1]
+144
+
+[2]
+Lärmbelastungskataster für Haupt- und übrige
+Strassen
+
+145
+
+Lärmempfindlichkeitsstufen (in Nutzungszonen)
+
+151
+
+Rebbaukataster
+
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
+[4]
+
+[6]
+
+[7]
+
+[8]
+
+[12]
+
+[13]
+
+[14]
 
 [BAFU]
 
 ARP
-
-—
-
-A
 
 SGS 780 § 12
 
@@ -1885,80 +1986,19 @@ SGS 780 § 12
 
 [ARP]
 
-Gemeinde
-
-A
-
-[BAFU]
-
-LHA
-
-—
-
-B
-
-[BLW]
-
-LZE
-
-—
-
-A
-
-SR 814.01 Art. 44
-145
-146
-151
-
-Lärmempfindlichkeitsstufen (in Nutzungszonen)
-Standortdatenblätter für Basisstationen öffentlicher Mobilfunknetze
-(Planungsdaten)
-Rebbaukataster
-
-SR 814.41 Art. 43
-SR 814.710 Art. 11
-SR 910.1 Art. 61, 63
-
 SGS 516.31 § 8
 
-SR 916.140 Art. 11, 13
-152
+[BLW]
 
-Hang- und Steillagen
+LZE
 
-SR 910.13 Art. 36, 38, 39
-
-SGS 790.31 § 19 Abs. 1 lit. a
+A
 
 [BLW]
 
 LZE
 
-—
-
 A
-
-153
-
-Landwirtschaftliche Kulturflächen (u. a. ökologische Ausgleichsflächen)
-
-SR 910.13 Art. 40, Anhang 1.2
-
-SGS 790.31 § 19 Abs. 1 lit. a
-
-[BLW]
-
-LZE
-
-—
-
-A
-
-154
-
-Gebietsüberwachung Schadorganismen
-
-SR 916.20 Art. 28, Anhang 2
 
 SGS 516.31 § 2
 
@@ -1966,66 +2006,19 @@ SGS 516.31 § 2
 
 LZE
 
-—
-
-C
-
-156
-
-Waldfeststellungen
-
-SR 921.0 Art. 10
+A
 
 SGS 570.11 §§ 8, 9
 
 [BAFU]
 
-FBB
-
-—
-
-A
-
-SGS 570 § 4
-
-[BAFU]
-
-[FBB]
-
-Gemeinde
+AfW
 
 A
 
 [BAFU]
 
-VGD
-
-—
-
-A
-
-SR 921.01 Art. 12
-157
-
-Waldgrenzen (in Bauzonen)
-
-SR 921.0 Art. 13
-
-SGS 570.11 §§ 10-13
-158
-
-Waldgebiete mit eingeschränkter Zugänglichkeit (Schongebiete),
-Wildruhegebiete
-
-SR 921.0 Art. 14
-
-SGS 520 § 32
-
-159
-
-Waldabstandslinien
-
-SR 921.0 Art. 17
+AfW
 
 SGS 400 §§ 95-97
 
@@ -2033,55 +2026,95 @@ SGS 400 §§ 95-97
 
 [ARP]
 
-Gemeinde
+SGS 570 § 21
+
+[BAFU]
+
+LZE
 
 A
+
+[BAFU]
+
+AfW
+
+A
+
+[BAFU]
+
+AfW
+
+A
+
+SR 814.41 Art. 37, 45
+A
+
+SR 814.01 Art. 44
+SR 814.41 Art. 43
+
+Gemeinden
+
+•
+
+A
+
+SR 910.1 Art. 61, Art. 178 Abs. 5
+SR 916.140 Art. 4
+SR 910.1 Art. 178 Abs. 5
+153
+
+Landwirtschaftliche Kulturflächen
+
+SR 910.13 Art. 38, 45, 55, 56, 58-60, 63, 64, 113, Anhang 1-4
+SR 910.91 Art. 6, 9, 13, 14, 16, 24
+
+154
+
+Gebietsüberwachung Schadorganismen
+
+156
+
+Waldfeststellungen
+
+SR 916.20 Art. 41
+SR 921.0 Art. 10
+SR 921.01 Art. 12
+
+SGS 570 § 4
+157
+
+Waldgrenzen (in Bauzonen)
+
+SR 921.0 Art. 13
+
+•
+
+A
+
+•
+
+A
+
+SGS 570.11 §§ 10-13
+159
+
+Waldabstandslinien
 
 160
 
 Waldreservate
 
+SR 921.0 Art. 17
+
+Gemeinden
+
 SR 921.0 Art. 20 Abs. 4
-
-SGS 570 § 21
-
-[BAFU]
-
-ARP
-
-—
-
-A
+SR 921.01 Art. 41
 
 161
 
-Forstliche Planung (Standortverhältnisse, Waldfunktionen)
-
-[BAFU]
-
-FBB
-
-—
-
-A
-
-[BAFU]
-
-FBB
-
-—
-
-A
-
-SGS 520.11 § 23
-
-SR 921.01 Art. 41
-
-162
-
-Kantonale Walderhebungen (Grundlagendaten)
-
-Katalog der Geobasisdaten BL nach Bundesrecht
+Forstliche Planung (Standortverhältnisse,
+Waldfunktionen)
 
 SR 921.0 Art. 20
 
@@ -2089,98 +2122,97 @@ SGS 570 §§ 15-20
 
 SR 921.01 Art. 18 Abs. 2
 
-SGS 570.11 §§ 24, 26-29
-
-SR 921.0 Art. 33, 34
-
-SGS 570.11 § 25
-
-Seite 4
-
-Identifikator
-Bezeichnung
-GeoIV
-SR
-510.620
-Anhang 1
-166
-Gefahrenkarten (Gefahrenhinweiskarte, Naturgefahrenkarte)
-
-Rechtsgrundlage
-
-Bund
-
-Zuständige Stelle [Aufsichtsbehörde]
-
-Kanton
+SGS 570.11 §§ 24-29
 
 SR 921.0 Art. 36
 
 SGS 570 § 13 Abs. 3
 
 SR 721.100 Art. 6
+166
+
+Gefahrenkarten
+SR 921.01 Art. 15 ff.
 
 SGS 570.11 § 20 Abs. 2
 
-Zugangsberechtigungsstufe
-
-Bund
-
-Kanton
-
-Gemeinde
-
-[BAFU]
-
-FBB
-
-—
-
-A
-
-[BAFU]
-
-FBB
-
-—
-
-A
-
-[BAFU]
-
-[VGD]
-
-Gemeinde
-
-A
-
-SR 921.01 Art. 15ff.
 SR 721.100.1 Art. 21, 27
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+Seite 6
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
+
+[3] Bund
+[4] Kanton
+
+[1]
+
+[2]
+
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
+
+SR 921.0 Art. 36
+
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
+
+[4]
+
+[6]
+
+[7]
+
+[BAFU]
+
+AfW
+
+[8]
+
+[12]
+
+[13]
+
+[14]
+
+SGS 570 § 13 Abs. 3
+
+SR 721.100 Art. 6
 167
 
-Gefahrenkataster (Ereigniskataster)
+Gefahrenkataster
+SR 921.01 Art. 15 ff.
 
-SR 921.0 Art. 36
-
-SGS 570 § 13 Abs. 3
-
-SR 721.100 Art. 6
+A
 
 SGS 570.11 § 20 Abs. 2
 
-SR 921.01 Art. 15ff.
 SR 721.100.1 Art. 21, 27
-168A
-
-Jagdreviere
+168A Jagdreviere
 
 SR 922.0 Art. 3, 11
 
 SGS 520 § 3
 
-168B
+[BAFU]
 
-Jagdbanngebiete kantonal
+[AfW]
+
+168B Jagdbanngebiete kantonal
 
 SR 922.0 Art. 3, 11
 
@@ -2188,15 +2220,9 @@ SGS 520 § 31 Abs. 1
 
 [BAFU]
 
-VGD
+AfW
 
-—
-
-A
-
-168C
-
-Jagdbanngebiete kommunal
+168C Jagdbanngebiete kommunal
 
 SR 922.0 Art. 3, 11
 
@@ -2204,11 +2230,7 @@ SGS 520 § 31 Abs. 2
 
 [BAFU]
 
-[VGD]
-
-Gemeinde
-
-A
+[AfW]
 
 172
 
@@ -2216,855 +2238,1022 @@ Vogelreservate kantonal
 
 SR 922.0 Art. 11 Abs. 4
 
-SGS 520 § 31
+SGS 520 § 31 Abs. 1
 
 [BAFU]
 
-ARP
-
-—
+LZE
 
 A
 
-173
-
-Gebiete Selbsthilfemassnahmen Wildschaden
-
-SR 922.0 Art. 12
-
-SGS 520 §§ 41
-
-[BAFU]
-
-[VGD]
-
-Gemeinde
-
-A
-
-SGS 530.11 § 17 Abs. 1
-
-[BAFU]
-
-VGD
-
-—
-
-A
-
-SR 922.01 Art. 9
 174
 
 Fischschongebiete
 
 SR 923.0 Art. 4 Abs. 3
 
-* Der Teil "Verzeichnis der Gefahrenquellen" des Risikokatasters hat im Kanton Basel-Landschaft die Zugangsberechtigungsstufe A.
-Stand: 9. Juni 2008
+SGS 530.11 § 17 Abs. 1
+
+[BAFU]
+
+AfW
+
+A
+
+182
+
+Radondatenbank
+
+SR 814.501 Art. 118a
+
+SGS 972.11 § 2
+
+[BAG]
+
+ALV
+
+B
+
+183
+
+Stromversorgungssicherheit: Netzgebiete
+
+SR 734.7 Art. 5 Abs. 1
+
+SGS 490 §§ 12a-12f
+
+[ElCom]
+
+AUE
+
+A
+
+184
+
+Kantonale Ausnahmetransportrouten
+
+SR 741.11 Art. 78 ff.
+
+SGS 435
+
+[ASTRA]
+
+TBA
+
+A
+
+SR 921.0 Art. 5, 7
+
+SGS 570 § 3
+
+185
+
+Rodungen und Rodungsersatz
+
+[BAFU]
+
+AfW
+
+A
+
+SR 921.01 Art. 7, 8
+
+SGS 570.11 §§ 3-7
+[BAFU]
+
+LZE
+
+A
+
+SGS 731.11 §§ 33-34
+
+[BABS]
+
+AMB
+
+A
+
+SGS 790 §§ 12, 26
+
+[BAFU]
+
+LZE
+
+A
+
+SGS 400 § 12a
+
+[BAFU]
+
+ARP
+
+A
+
+SGS 445 §§ 10-11
+
+[BAFU]
+
+TBA
+
+A
+
+187
+
+Pärke von nationaler Bedeutung
+
+188
+
+Kantonales Inventar der Kulturgüter von regionaler
+SR 520.31 Art. 2
+und lokaler Bedeutung
+
+SR 451 Art. 23e-23h
+
+189
+
+Kantonales Inventar der Trockenwiesen und weiden von nationaler, regionaler und lokaler
+Bedeutung
+
+Gemeinden
+
+A
+A
+
+Gemeinden
+
+A
+
+SR 451 Art. 18a, 18b
+SR 451.37 Art. 4
+SR 814.20 Art. 36a
+
+190
+
+Gewässerraum
+SR 814.201 Art. 41a, 41b
+SR 814.20 Art. 38a
+
+191
+
+Planung der Revitalisierung von Gewässern
+SR 814.201 Art. 41d
 
 Katalog der Geobasisdaten BL nach Bundesrecht
 
-Seite 5
+Seite 7
 
-Anhang II - Katalog der Geobasisdaten nach kantonalem Recht
-Identifikator
-
-(Gültig ab 1. Januar 2014 (GS 37.1037)
+ID
 
 Bezeichnung
+(GeoIG Art. 3)
 
-Rechtsgrundlage
-Kanton
+Rechtsgrundlagen
+(GeoIG Art. 3)
 
-1-BL
+Zuständige Stellen
+[Fachstelle Bund/Kanton]
+(GeoIG Art. 8 Abs. 1)
 
-Bezirksschreibereibezirke
+[3] Bund
+[4] Kanton
 
-SGS 140 § 45
+[1]
 
-Zuständige Stelle (Aufsichtsbehörde)
-Kanton
+[2]
 
-Gemeinde
+Georefe- OEREB Zugangsrenzdaten
+berechtigung
 
-Bezirksschreibereien
+[6] Bund
+[7] Kanton
+[8] Gemeinde
+[3]
 
-—
+[4]
 
-Zugangsberechtigungsstufen
+[6]
+
+[7]
+
+[8]
+
+[12]
+
+[13]
+
+[14]
+
+[BAFU]
+
+AUE
+
 A
 
-SGS 140.1 § 11
-2-BL
+[BFE]
 
-Forstkreise
-
-SGS 143.22 § 4
-
-FBB
-
-—
+TBA
 
 A
 
-3-BL
+[BAFU]
 
-Gerichtsbezirke
+AfW
+
+A
+
+SR 814.20 Art. 83b
+192
+
+Planung und Berichterstattung der Sanierung
+Wasserkraft
+
+SR 814.201 Art. 41f, 42b
+SR 923.01 Art. 9b
+
+194
+
+Stauanlagen unter kantonaler Aufsicht
+
+SR 721.101 Art. 2, 23, 24
+
+195
+
+Ruhezonen für Wildtiere (inkl. Routennetz)
+
+SR 922.01 Art. 4bis
+
+SGS 520 §§ 1 Abs. 2 lit. c, 32
+SGS 520.11 § 23
+
+Katalog der Geobasisdaten BL nach Bundesrecht
+
+Seite 8
+
+Anhang II - Katalog der Geobasisdaten nach kantonalem Recht
+Bezeichnung
+(GeoIG Art. 3)
+
+ID
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[12]
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
+
+3-BL Zivilgerichtskreise
 
 SGS 170 § 16
 
 Kantonsgericht
 
-—
-
 A
 
-4-BL
-
-Friedensrichterkreise
+4-BL Friedensrichterkreise
 
 SGS 170 § 18
 
 Kantonsgericht
 
-—
-
 A
 
-5-BL
-
-Verwaltungsbezirke
+5-BL Bezirke
 
 SGS 180 § 35
 
 FKD
 
-—
-
-A
-
-6-BL
-
-Evangelisch-reformierte Kirchgemeinden
-
-SGS 191 § 6
-
-FKD
-
-—
-
 A
 
 FKD
 
-—
-
 A
 
-FKD
-
-—
-
-A
+SGS 191 § 1 Abs. 1-2, § 6 Abs. 1
+SGS 191.2 § 5
+6-BL Kirchgemeinden und Landeskirche
 
 SGS 194 Art. 4
-SGS 191.2 § 5
-7-BL
-
-Römisch-katholische Kirchgemeinden
-
-SGS 191 § 6
 SGS 196 § 28
-
-8-BL
-
-Christkatholische Kirchgemeinden
-
-SGS 191 § 6
+SGS 197 § Art.1 Abs. 3,4
 
 9-BL
 
-Plan für das Grundbuch (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. d
-
-[VMA]
-
-Gemeinde
-
-A
-
-10-BL
-
-Basisplan BP-AV-BL (amtliche Vermessung)
-
-SGS 211.53 § 5
-
-VMA
-
-—
-
-A
-
 11-BL
-
-Fixpunkte LFP3, HFP3 (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. a, § 43
-
-[VMA]
-
-Gemeinde
-
-A
 
 12-BL
 
-Bodenbedeckung (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
+Plan für das Grundbuch (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
 
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
+Fixpunkte LFP3, HFP3 (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
 
-VMA
+Bodenbedeckung (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
 
-Gemeinde
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
+SGS 211 § 171 Abs. 1 lit. a
+[AGI]
+
+Gemeinden
+
+•
 
 A
 
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+SGS 211.53 § 1
+SGS 211 § 171 Abs. 1 lit. a
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 § 171 Abs. 1 lit. a, c
+SGS 211.53 § 6, § 27 Abs. 2
+
+Seite 1
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[4] Kanton
+
+[1]
 13-BL
-
-Einzelobjekte (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-VMA
-
-Gemeinde
-
-A
 
 14-BL
 
-Nomenklatur (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c, §§ 52-53
-
-[VMA]
-
-Gemeinde
-
-A
-
 15-BL
-
-Liegenschaften (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35
-
-[VMA]
-
-Gemeinde
-
-A
 
 16-BL
 
-Gebäudeadressen (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
-
-[VMA]
-
-Gemeinde
-
-A
-
 17-BL
-
-Gemeindegrenzen (amtliche Vermessung), Erweiterungen und Mehranforderungen gemäss DM01AVBL
-
-SGS 211.53 §§ 33, 35 Abs. 2 lit. b, § 43
-
-[VMA]
-
-Gemeinde
-
-A
 
 18-BL
 
-Wegrechte (amtliche Vermessung BL)
+[2]
+Einzelobjekte (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
 
-SGS 211.53 §§ 33, 35 Abs. 2 lit. c
+Nomenklatur (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
 
-[VMA]
+Liegenschaften (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
 
-Gemeinde
+Gebäudeadressen (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
+
+Gemeindegrenzen (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
+
+Wegrechte (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
+
+19-BL Bergbau-Regale
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
+
+[12]
+
+[AGI]
+
+Gemeinden
+
+•
 
 A
 
-19-BL
+[AGI]
 
-Bergbau-Regale
+Gemeinden
 
+•
+
+A
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[AGI]
+
+Gemeinden
+
+•
+
+A
+
+[AGI]
+
+Gemeinden
+
+SGS 211 § 171 Abs. 1 lit. a, c
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 § 171 Abs. 1 lit. a
+SGS 145.91 §§ 15-17
+SGS 211 § 171 Abs. 1 lit. a
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 § 171 Abs. 1 lit. a
+SGS 145.91 §§ 8-14
+SGS 211 § 171 Abs. 1 lit. a
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 §§ 161, 171 Abs. 1 lit. a
+A
+
+SGS 211.53 § 6 Abs. 1 lit. a, § 27 Abs. 2
 SGS 381 § 3 Abs. 1
 
 FKD
 
-—
-
 A
-
-20-BL
-
-Konzessionsgebiet Salzlager und Solen
-
-SGS 381.2 § 2
 
 FKD
 
-—
-
 A
 
-21-BL
-
-Kantonale Spezialrichtpläne
-
-SGS 400 § 10
-
-ARP
-
-—
-
-A
-
-22-BL
-
-Baulinienpläne kantonal (kantonale Nutzungsplanung)
-
-SGS 400 § 12 Abs. 2 lit. b-d
-
-TBA
-
-—
-
-A
-
-23-BL
-
-Kommunaler Richtplan
-
-SGS 400 § 14
-
-[ARP]
-
-Gemeinde
-
-A
-
-24-BL
-
-Kommunaler Strassennetzplan
-
-SGS 400 § 34
-
-[ARP]
-
-Gemeinde
-
-A
-
-25-BL
-
-Baulinienpläne kommunal (kommunale Nutzungsplanung)
-
-SGS 400 §§ 35, 49
-
-[ARP]
-
-Gemeinde
-
-A
-
-26-BL
-
-Sondernutzungspläne (Quartierpläne)
-
-SGS 400 §§ 37-47
-
-[ARP]
-
-Gemeinde
-
-A
-
-SGS 197 Art. 1 Abs. 3, 4
-
-SGS 211 §§ 161, 171 Abs. 1 lit. a
-
+SGS 381.2 § 2
+20-BL Konzessionsgebiet Salzlager und Solen
 SGS 381.4
-
-Katalog der Geobasisdaten BL nach Kantonsrecht
-
-Seite 1
-
-Identifikator
-
-Bezeichnung
-
-Rechtsgrundlage
-
-Zuständige Stelle (Aufsichtsbehörde)
-Kanton
-
-Gemeinde
-
-BIT
-
-—
-
-Zugangsberechtigungsstufen
-A
-
-SGS 400.21
-
-ARP
-
-—
-
-A
-
-Werkplan Enteignung Strassenbau kantonal (Genereller Projektplan)
-
-SGS 410 §§ 36, 37
-
-TBA
-
-—
-
-A
-
-30-BL
-
-Werkplan Enteignung Strassenbau kommunal
-
-SGS 410 §§ 36, 38
-
-[TBA]
-
-Gemeinde
-
-A
-
-31-BL
-
-Werkplan Planerische Enteignung kantonal (Genereller Projektplan)
-
-SGS 410 §§ 36, 37
-
-ARP
-
-—
-
-A
-
-32-BL
-
-Werkplan Planerische Enteignung kommunal
-
-SGS 410 §§ 36, 38
-
-[ARP]
-
-Gemeinde
-
-A
-
-33-BL
-
-Regionalplan Siedlung
-
-SGS 413
-
-ARP
-
-—
-
-A
-
-34-BL
-
-Hafengebiete Basel-Landschaft
-
-SGS 421.13 § 3
-
-SRH
-
-—
-
-A
-
-35-BL
-
-Kantonsstrassennetz
-
-SGS 430 § 5
-
-TBA
-
-—
-
-A
-
-36-BL
-
-Versorgungsrouten
-
-SGS 430 § 18
-
-TBA
-
-—
-
-A
-A
-
-Kanton
-27-BL
-
-Baugesuche
-
-SGS 400 § 124
-
-28-BL
-
-Regionalplan Landschaft
-
-29-BL
-
-SGS 400.11 § 87 Abs. 2-6
-
-SGS 435
-37-BL
-
-Strassenkreise
-
-SGS 430 § 27
-
-TBA
-
-—
-
-38-BL
-
-Gewässerinventar
-
-SGS 445 § 9
-
-TBA
-
-—
-
-A
-
-39-BL
-
-Wasserbaukonzept
-
-SGS 445 § 10
-
-TBA
-
-—
-
-A
-
-40-BL
-
-Bohrkataster inkl. Erdsondenkataster
-
-SGS 455.11 §§ 19, 20
-
-AUE
-
-—
-
-A
-
-41-BL
-
-OeV-Netz und Haltestellen
-
-SGS 483.1
-
-ARP
-
-—
-
-A
-
-43-BL
-
-Leitungskataster
-
-SGS 489.11 §§ 1, 2, 12 Abs. 4
-
-[VMA]
-
-Gemeinde, Werke
-
-B
-
-44-BL
-
-Festlegung der Weinbauproduktionsgebiete hinsichtlich der Ursprungsbezeichnung
-
-SGS 516.31 § 12
-
-LZE
-
-—
-
-A
-
-45-BL
-
-Hanfanbauflächen
-
-SGS 517 § 3 Abs. 2 lit. d
-
-—
-
-C
-
-46-BL
-
-Fischpachtreviere
-
-SGS 530 § 7
-
-[VGD]
-
-Gemeinde
-
-A
-
-47-BL
-
-Forstreviere und Forstkreise
-
-SGS 570 § 31, 32
-
-FBB
-
-—
-
-A
-
-48-BL
-
-Betriebsplanung (Forstliche Planung)
-
-SGS 570 §§ 15, 18
-
-FBB
-
-—
-
-B
-
-[AMB]
-
-Gemeinde
-
-C
-
-SGS 570.11 §§ 30-34
-49-BL
-
-Verzeichnisse der Kulturgüter regionaler und lokaler Bedeutung
-
-SGS 731 § 29 Abs. 1 lit. g
-
-50-BL
-
-Kaminfegekreise
-
-SGS 761.11 § 12
-
-BGV
-
-—
-
-A
-
-51-BL
-
-Bodenkarte und Auswertungskarten zu Böden
-
-SGS 780 § 33
-
-LZE
-
-—
-
-A
-
-52-BL
-
-Wärmeverbundkataster
-
-SGS 780.11 § 8
-
-[AUE]
-
-Gemeinde, Werke
-
-A
-
-53-BL
-
-Industrie- und Gewerbeabwasserkataster
-
-SGS 782 § 3 Abs. 3
-
-AUE
-
-—
-
-B
-
-54-BL
-
-Abwasserreinigungsanlagen
-
-SGS 782.11 § 4
-
-AIB
-
-—
-
-A
-
-55-BL
-
-Inventar der geschützten Naturobjekte kantonal
-
-SGS 790 § 12
-
-ARP
-
-—
-
-A
-
-56-BL
-
-Ornithologisches Inventar beider Basel
-
-SGS 790.11 §§ 2, 4 Abs. 1
-
-ARP
-
-—
-
-A
-
-57-BL
-
-Reptilieninventar beider Basel
-
-SGS 790.11 §§ 2, 4 Abs. 1
-
-ARP
-
-—
-
-A
-
-SGS 731.11 §§ 33, 34
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
 Seite 2
 
-Identifikator
+ID
 
 Bezeichnung
+(GeoIG Art. 3)
 
-Rechtsgrundlage
+Rechtsgrundlagen
+(GeoIG Art. 3)
 
-Zuständige Stelle (Aufsichtsbehörde)
-Kanton
+[4] Kanton
 
-Gemeinde
+[1]
 
-58-BL
+[2]
 
-Hinweisinventar BIB (Bauinventar)
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[12]
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
+
+21-BL Kantonale Spezialrichtpläne
+
+SGS 400 § 10
+
+ARP
+
+A
+
+22-BL Baulinienpläne kantonal (kantonale Nutzungsplanung)
+
+SGS 400 § 12 Abs. 2 lit. b-d
+
+TBA
+
+A
+
+23-BL Kommunaler Richtplan
+
+SGS 400 § 14
+
+[ARP]
+
+Gemeinden
+
+A
+
+24-BL Kommunaler Strassennetzplan
+
+SGS 400 § 34
+
+[ARP]
+
+Gemeinden
+
+A
+
+25-BL Baulinienpläne kommunal (kommunale Nutzungsplanung)
+
+SGS 400 §§ 35, 49
+
+[ARP]
+
+Gemeinden
+
+A
+
+26-BL Sondernutzungspläne (Quartierpläne)
+
+SGS 400 §§ 37-47
+
+[ARP]
+
+Gemeinden
+
+A
+
+SGS 400 § 124, 126
+27-BL Baugesuche
+
+BIT
+
+A
+
+SGS 400.11 § 87 Abs. 2-6
+34-BL Hafengebiete Basel-Landschaft
+
+SGS 421.13 § 3
+
+VGD
+
+A
+
+35-BL Kantonsstrassennetz
+
+SGS 430 § 5
+
+TBA
+
+A
+
+TBA
+
+A
+
+TBA
+
+A
+
+TBA
+
+A
+
+SGS 430 § 18
+36-BL Versorgungsrouten
+SGS 435
+SGS 430 § 27
+37-BL Strassenkreise
+SGS 144.12 § 27 Abs. 3 lit. c
+38-BL Gewässerinventar
+
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
+SGS 445 § 9
+
+Seite 3
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[12]
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
+
+39-BL Wasserbaukonzept
+
+SGS 445 § 10
+
+TBA
+
+A
+
+40-BL Bohrkataster inkl. Erdsondenkataster und Erdwärmenutzungskarte
+
+SGS 455.11 §§ 19, 20
+
+AUE
+
+A
+
+41-BL OeV-Netz und Haltestellen
+
+SGS 483.1 §§ 6-9
+
+BUD
+
+A
+
+42-BL Nicht eidgenössisch konzessionierte Seilbahnen und Skilifte
+
+SGS 400.11 § 79a
+
+BIT
+
+A
+
+43-BL Leitungskataster
+
+SGS 489.11
+
+[AGI]
+
+SGS 516.31 §§ 12-13
+
+LZE
+
+SGS 530 § 7
+
+[AfW]
+
+44-BL
+
+Festlegung der Weinbauproduktionsgebiete hinsichtlich der
+Ursprungsbezeichnung
+
+46-BL Fischpachtreviere
+
+Gemeinden
+
+B
+A
+
+Gemeinden
+
+A
+
+SGS 570 § 31, 32
+47-BL Forstreviere und Forstkreise
+
+AfW
+
+A
+
+AfW
+
+B
+
+SGS 570.11 § 56
+SGS 570 §§ 15, 18
+48-BL Betriebsplanung (Forstliche Planung)
+SGS 570.11 §§ 30-34
+50-BL Kaminfegekreise
+
+SGS 761.11 § 12
+
+BGV
+
+A
+
+51-BL Bodenkarte und Auswertungskarten zu Böden
+
+SGS 780 § 33
+
+LZE
+
+A
+
+52-BL Wärmeverbundkataster
+
+SGS 780.11 § 8
+
+[AUE]
+
+53-BL Industrie- und Gewerbeabwasserkataster
+
+SGS 782 § 3 Abs. 3
+
+AUE
+
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
+Gemeinden
+
+A
+B
+
+Seite 4
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[12]
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
+
+54-BL Abwasserreinigungsanlagen
+
+SGS 782.11 § 4
+
+AIB
+
+A
+
+55-BL Inventar der geschützten Naturobjekte kantonal
+
+SGS 790 § 12
+
+LZE
+
+A
+
+56-BL Ornithologisches Inventar beider Basel
+
+SGS 790.11 §§ 2, 4 Abs. 1
+
+LZE
+
+A
+
+57-BL Reptilieninventar beider Basel
+
+SGS 790.11 §§ 2, 4 Abs. 1
+
+LZE
+
+A
+
+58-BL Hinweisinventar BIB (Bauinventar)
 
 SGS 791 § 4
 
 ARP
 
-—
-
-Zugangsberechtigungsstufen
 B
-
-59-BL
-
-Inventar der geschützten Kulturdenkmäler
-
-SGS 791 §§ 4, 5, 8
 
 ARP
 
-—
-
 A
+
+SGS 791 §§ 4, 5, 8
+59-BL Inventar der geschützten Kulturdenkmäler
+SGS 400.11 § 18
+60-BL Inventar der geschützten archäologischen Stätten und Zonen
+
+SGS 793 §§ 6-8
 
 AFK
 
-—
-
 A
 
-Kanton
-
-SGS 400.11 § 18
-60-BL
-
-Inventar der geschützten archäologischen Stätten und Zonen
-
-SGS 793 §§ 7-8
-
-61-BL
-
-Archäologische Grabungen und Fundstellen
+61-BL Archäologische Grabungen und Fundstellen
 
 SGS 793 §§ 9-12
 
 AFK
 
-—
-
 B
 
-62-BL
-
-Gebiet Römerstadt Augusta Raurica
+62-BL Gebiet Römerstadt Augusta Raurica
 
 SGS 793.11 § 1, Anhang
 
 AFK
 
-—
+A
+
+63-BL Solarkataster
+
+SGS 490.11 § 3a
+
+AUE
 
 A
 
-Stand: 9. Juni 2008
+64-BL Klimafunktionskarten (Planungshinweiskarten)
+
+SGS 780 § 43
+
+LHA
+
+A
+
+AUE
+
+B
+
+StaFö
+
+A
+
+SR 814.20 Art. 22
+65-BL Tankanlagen
+SR 814.201 Art. 31, 32, 32a
+66-BL Arealentwicklung (Perimeter)
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
-Seite 3
+SGS 501 § 2
+
+Seite 5
+
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[12]
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
+
+67-BL Gewässerzustand
+
+SGS 445 § 9
+
+AUE
+
+A
+
+68-BL Fahrbahnzustand Kantonsstrassen mit Fotodokumentation
+
+SGS 144.12 § 28 Abs .2 lit. d
+
+TBA
+
+B
+
+69-BL Sekundarschulkreise und Sekundarschulstandorte
+
+SGS 640 § 29, § 89
+
+AVS
+
+A
+
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
+Seite 6
