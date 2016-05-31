@@ -3,123 +3,94 @@ jurisdiction: "GL"
 number: "VI E/212/4"
 title: "Verordnung über den Nachweis der Treffsicherheit"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39054/de"
+version: "2016-06-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/212/4/versions/1868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7662"
-format: "pdf"
+format: "lexwork"
 ---
 
 VI E/212/4
+
 Verordnung über den Nachweis der Treffsicherheit
+
 (Treffsicherheitsnachweisverordnung, TsNwV)
-Vom 20. Oktober 2015 (Stand 1. Januar 2016)
+
+Vom 20.10.2015 (Stand 01.06.2016)
 
 Der Regierungsrat,
-gestützt auf Artikel 2 Absatz 1 Buchstaben e und Artikel 5a der Verordnung
-zum kantonalen Jagdgesetz1),
+
+gestützt auf Artikel 2 Absatz 1 Buchstaben e und Artikel 5a der Verordnung zum kantonalen Jagdgesetz[^1],
+
 verordnet:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Der Nachweis der Treffsicherheit über die Schiessprogramme «Kugel» und «Schrot» ist Voraussetzung für den Bezug des Jagdpatents.
 
-Der Nachweis der Treffsicherheit über die Schiessprogramme «Kugel» und
-«Schrot» ist Voraussetzung für den Bezug des Jagdpatents.
-2
-lm Kalenderjahr, in dem die Jagdprüfung im Kanton abgelegt wurde, muss
-kein Nachweis der Treffsicherheit erbracht werden.
-Art. 2
+<sup>2</sup> lm Kalenderjahr, in dem die Jagdprüfung im Kanton abgelegt wurde, muss kein Nachweis der Treffsicherheit erbracht werden.
 
-Waffe und Zeitraum
+###### Art. 2 Waffe und Zeitraum
 
-1
+<sup>1</sup> Der Nachweis der Treffsicherheit ist mit einer im Kanton zugelassenen Jagdwaffe zu erfüllen.
 
-Der Nachweis der Treffsicherheit ist mit einer im Kanton zugelassenen
-Jagdwaffe zu erfüllen.
-2
-Der Nachweis der Treffsicherheit ist im gleichen Kalenderjahr zu erfüllen, in
-welchem das Jagdpatent beantragt wird.
-Art. 3
+<sup>2</sup> Der Nachweis der Treffsicherheit ist im gleichen Kalenderjahr zu erfüllen, in welchem das Jagdpatent beantragt wird.
 
-Schiessprogramm
+###### Art. 3 Schiessprogramm
 
-1
+<sup>1</sup> Das Schiessprogramm umfasst zwei Teile:
 
-Das Schiessprogramm umfasst zwei Teile:
-a.
-«Kugel»: Mindestkaliber sieben Millimeter; Mindestschussdistanz
-100 Meter; freie Schiessposition; Ziel stehende Gamsscheibe; keine
-Probeschüsse;
-b.
-«Schrot»: Mindestkaliber 20; Schussdistanz 30–35 Meter; freie
-Schiessposition; Ziel laufender, abwechslungsweise von rechts oder
-links erscheinender dreiteiliger Kipphase, Rollhase oder Tontaube; keine Probeschüsse.
-2
-Die Anforderungen sind erfüllt mit:
-a.
-«Kugel»: Vier Treffer in Folge im Achter-, Neuner- oder Zehnerring
-(oder Trefferfeld);
-b.
-«Schrot»: Vier Treffer in Folge (dreiteiliger Kipphase: mittlere oder vorderste Klappe).
-3
-Beide Teile des Schiessprogramms können beliebig oft bis zu ihrer Erfüllung geschossen werden.
-4
-Für den Nachweis der Treffsicherheit ist das Bestehen des gesamten
-Schiessprogramms «Kugel» und «Schrot» erforderlich.
+- a. «Kugel»: Mindestkaliber sieben Millimeter; Mindestschussdistanz 100 Meter; freie Schiessposition; Ziel stehende Gamsscheibe; keine Probeschüsse;
+- b. «Schrot»: Mindestkaliber 20; Schussdistanz 30–35 Meter; freie Schiessposition; Ziel laufender, abwechslungsweise von rechts oder links erscheinender dreiteiliger Kipphase, Rollhase oder Tontaube; keine Probeschüsse.
 
-1)
+<sup>2</sup> Die Anforderungen sind erfüllt mit:
 
-GS VI E/211/2
+- a. «Kugel»: Vier Treffer in Folge im Achter-, Neuner- oder Zehnerring (oder Trefferfeld);
+- b. «Schrot»: Vier Treffer in Folge (dreiteiliger Kipphase: mittlere oder vorderste Klappe).
+
+<sup>3</sup> Beide Teile des Schiessprogramms können beliebig oft bis zu ihrer Erfüllung geschossen werden.
+
+<sup>4</sup> Für den Nachweis der Treffsicherheit ist das Bestehen des gesamten Schiessprogramms «Kugel» und «Schrot» erforderlich.
+
+###### Art. 4 Nachweise für Gastpatente
+
+<sup>1</sup> Für ein Gastpatent für die Hochwildjagd und die Herbstjagd ist der Nachweis über das Bestehen des Schiessprogramms «Kugel» zu erbringen.
+
+<sup>2</sup> Für ein Gastpatent für alle übrigen Jagden sind die Nachweise über das Bestehen beider Schiessprogramme «Kugel» und «Schrot» zu erbringen.
+
+###### Art. 5 Anerkannte Schiessanlagen
+
+<sup>1</sup> Nachweise können nur auf Schiessanlagen erfüllt werden, die auf der Liste der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt sind.
+
+<sup>2</sup> Die Abteilung Jagd und Fischerei bestimmt die Schiessanlagen im Kanton Glarus, welche auf der Liste der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt werden. Sie berücksichtigt hierbei die Eignung der Anlagen. \*
+
+<sup>3</sup> … \*
+
+###### Art. 6 Ausweispflicht
+
+<sup>1</sup> Jägerinnen und Jäger müssen den Schiessverantwortlichen der Schiessanlagen zur Überprüfung ihrer Identität auf Verlangen einen amtlichen Ausweis vorweisen.
+
+###### Art. 7 Anerkennung von Nachweisen
+
+<sup>1</sup> Nachweise der Treffsicherheit anderer Kantone oder dem Ausland werden anerkannt, sofern diese mindestens den Anforderungen des Kantons Glarus entsprechen.
+
+<sup>2</sup> Im Zweifelsfall entscheidet die Abteilung Jagd und Fischerei über die Anerkennung des Nachweises.
 
 SBE 2015 44
 
-1
+# Änderungstabelle - Nach Beschluss
 
-VI E/212/4
-Art. 4
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 20.10.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 44 |
+| 10.05.2016 | 01.06.2016 | Art. 5 Abs. 2 | geändert | SBE 2016 08 |
+| 10.05.2016 | 01.06.2016 | Art. 5 Abs. 3 | aufgehoben | SBE 2016 08 |
 
-Nachweise für Gastpatente
+# Änderungstabelle - Nach Artikel
 
-1
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.10.2015 | 01.01.2016 | Erstfassung | SBE 2015 44 |
+| Art. 5 Abs. 2 | 10.05.2016 | 01.06.2016 | geändert | SBE 2016 08 |
+| Art. 5 Abs. 3 | 10.05.2016 | 01.06.2016 | aufgehoben | SBE 2016 08 |
 
-Für ein Gastpatent für die Hochwildjagd und die Herbstjagd ist der Nachweis über das Bestehen des Schiessprogramms «Kugel» zu erbringen.
-2
-Für ein Gastpatent für alle übrigen Jagden sind die Nachweise über das
-Bestehen beider Schiessprogramme «Kugel» und «Schrot» zu erbringen.
-Art. 5
-
-Anerkannte Schiessanlagen
-
-1
-
-Nachweise können nur auf Schiessanlagen erfüllt werden, die auf der Liste
-der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt
-sind.
-2
-Im Kanton Glarus können Nachweise nur auf den Schiessanlagen «Klöntal»
-und «Äschen Oberseetal» erfüllt werden.
-3
-Die Abteilung Jagd und Fischerei kann in besonderen Fällen weitere
-Schiessanlagen anerkennen. Die Anerkennung ist zu befristen, gilt längstens
-jedoch für das laufende Kalenderjahr.
-Art. 6
-
-Ausweispflicht
-
-1
-
-Jägerinnen und Jäger müssen den Schiessverantwortlichen der Schiessanlagen zur Überprüfung ihrer Identität auf Verlangen einen amtlichen Ausweis
-vorweisen.
-Art. 7
-1
-
-Anerkennung von Nachweisen
-
-Nachweise der Treffsicherheit anderer Kantone oder dem Ausland werden
-anerkannt, sofern diese mindestens den Anforderungen des Kantons Glarus
-entsprechen.
-2
-Im Zweifelsfall entscheidet die Abteilung Jagd und Fischerei über die Anerkennung des Nachweises.
-
-2
+[^1]: GS VI E/211/2
