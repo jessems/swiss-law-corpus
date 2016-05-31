@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/78167/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/78169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 314.3
 
 Heilmittelverordnung
-vom 21. Juni 2011 (Stand 1. Januar 2014)
+vom 21. Juni 2011 (Stand 1. Juni 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -296,10 +296,6 @@ b) ausserhalb der Geschäftsräumlichkeiten eines Detailhandelsbetriebs in Verke
 2. Tierärztinnen und Tierärzte bei Bestandes- oder Betriebsbesuchen.
 1
 
-2
-
-Die Vollzugsbehörde kann die Abgabe an Messen und Ausstellungen bewilligen.
-
 15
 16
 
@@ -309,6 +305,10 @@ Art. 26 VAM, SR 812.212.21.
 5
 
 314.3
+2
+
+Die Vollzugsbehörde kann die Abgabe an Messen und Ausstellungen bewilligen.
+
 Art. 15
 1
 
@@ -608,79 +608,30 @@ Arzneimitteln, wenn gegen die Bestimmungen dieses Erlasses über den Detailhande
 3
 
 V. Kantonale Ethikkommission
-Art. 33
+Art. 33*
 
-(5.)
+…
 
-Wahl und Zusammensetzung
+Art. 34*
 
-Das Gesundheitsdepartement wählt die aus mindestens elf Mitgliedern bestehende kantonale Ethikkommission sowie deren Präsidentin oder Präsidenten.
-1
+…
 
-Die Zusammensetzung der kantonalen Ethikkommission und Anforderungenan
-deren Mitglieder richten sich nach Art. 1 und 2 der Organisationsverordnung zum
-Humanforschungsgesetz vom 20. September 201327.*
-2
+Art. 35*
 
-Art. 34
+…
 
-Aufgaben
+Art. 36*
 
-Die kantonale Ethikkommission beurteilt und bewilligt die Durchführung von:
-a)* Forschung am Menschen nach dem eidgenössischen Humanforschungsgesetz
-vom 30. September 201128;
-b)* Weiterverwendung von biologischem Material oder gesundheitsbezogenen
-Personendaten zu Forschungszwecken bei fehlender Einwilligung oder Information über das Widerspruchsrecht nach dem eidgenössischen Humanforschungsgesetz vom 30. September 201129;
-c)* …
-d)* Forschung mit embryonalen Stammzellen nach dem Stammzellenforschungsgesetz vom 19. Dezember 200330.
-1
+…
 
-Art. 35
+Art. 37*
 
-Rechtsgrundlagen
-
-Die Ethikkommission berücksichtigt bei ihrer Entscheidung insbesondere das
-geltende Völker- und Bundesrecht zur Forschung am Menschen sowie ergänzend
-die anerkannten Standesregeln der jeweiligen Forschungsdisziplin.
-1
-
-Art. 36
-
-Berichterstattung
-
-Die kantonale Ethikkommission erstattet dem Gesundheitsdepartementund dem
-Bundesamt für Gesundheit jährlich Bericht über ihre Tätigkeit, insbesondere über
-Art und Anzahl der beurteilten Forschungsprojekte und die Bearbeitungszeiten.*
-1
-
-27
-28
-29
-30
-
-SR 810.308.
-SR 810.30.
-SR 810.30.
-SR 810.31.
-
-11
-
-314.3
-Sie unterrichtet das Gesundheitsdepartement über schwerwiegende unerwünschte Ereignisse bei bewilligten Forschungsprojekten.*
-2
-
-Art. 37
-
-Reglement und Gebührentarif
-
-Die kantonale Ethikkommission erlässt ein Geschäftsreglement und einen Gebührentarif.*
-1
-
-Reglement und Gebührentarif bedürfen der Genehmigung des Gesundheitsdepartementes und werden angemessen veröffentlicht.
-2
+…
 
 VI. Verfahren und Vollzug
 Art. 38
+
+(5.)
 
 (6.)
 
@@ -713,6 +664,9 @@ Die Vollzugsbehörde entzieht die Bewilligung, wenn die Voraussetzungen zur
 Herstellung oder Abgabe von Heilmitteln nicht mehr gegeben sind.
 1
 
+11
+
+314.3
 Sie kann bei Verstössen gegen die Vorschriften der Heilmittelgesetzgebung oder
 dieses Erlasses, insbesondere bei mangelnder Qualitätssicherung, vorschriftswidriger Lagerung, Überwachung oder Abgabe von Arzneimitteln, die Bewilligung zur
 Herstellung oder Abgabe einschränken oder entziehen.
@@ -723,16 +677,13 @@ einer angemessenen Frist zur Behebung der Mängel oder der Einreichung eines
 Massnahmenplans an.
 3
 
-12
-
-314.3
 Art. 41
 
 Kontrollen und Massnahmen der Vollzugsbehörde
 
 Die Vollzugsbehörde kann zum Vollzug des Erlasses nach Art. 58 Abs. 1 und 4
 sowie Art. 66 Abs. 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte
-(Heilmittelgesetz, HMG) vom 15. Dezember 200031 und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:32
+(Heilmittelgesetz, HMG) vom 15. Dezember 200027 und nach Art. 43 der Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) vom 17. Oktober 2001:28
 a) Kontrollen durchführen;
 b) Massnahmen trefffen.
 1
@@ -744,7 +695,7 @@ b) Massnahmen trefffen.
 VII. Schlussbestimmungen
 Art. 42
 
-33
+29
 
 Art. 43
 
@@ -754,7 +705,7 @@ Aufhebung bisherigen Rechts
 
 (7.)
 
-Die Heilmittelverordnung vom 10. November 198134 wird aufgehoben.
+Die Heilmittelverordnung vom 10. November 198130 wird aufgehoben.
 
 Art. 44
 
@@ -775,17 +726,17 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
-31
-32
-33
-34
+27
+28
+29
+30
+
+12
 
 SR 812.21.
 SR 812.212.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 16–83 (sGS 314.3).
-
-13
 
 314.3
 
@@ -793,61 +744,86 @@ nGS 16–83 (sGS 314.3).
 Bestimmung
 Erlass
 Art. 2a
+Art. 33
 Art. 33, Abs. 2
+Art. 34
 Art. 34, Abs. 1, a)
 Art. 34, Abs. 1, b)
 Art. 34, Abs. 1, c)
 Art. 34, Abs. 1, d)
+Art. 35
+Art. 36
 Art. 36, Abs. 1
 Art. 36, Abs. 2
+Art. 37
 Art. 37, Abs. 1
 
 Änderungstyp
 Grunderlass
 eingefügt
-geändert
-geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
 geändert
 
 nGS-Fundstelle
 46–93
 47–47
+2016-046
+2014-013
+2016-046
 2014-013
 2014-013
 2014-013
 2014-013
+2016-046
+2016-046
 2014-013
 2014-013
-2014-013
+2016-046
 2014-013
 
 Erlassdatum
 21.06.2011
 24.01.2012
+30.06.2015
+01.01.2014
+30.06.2015
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+30.06.2015
+30.06.2015
 01.01.2014
 01.01.2014
-01.01.2014
+30.06.2015
 01.01.2014
 
 Vollzugsbeginn
 01.09.2011
 keine Angabe
+01.06.2016
+01.01.2014
+01.06.2016
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.06.2016
+01.06.2016
 01.01.2014
 01.01.2014
-01.01.2014
+01.06.2016
 01.01.2014
 
 Änderungstyp
@@ -861,6 +837,11 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 46–93
@@ -873,6 +854,11 @@ nGS-Fundstelle
 2014-013
 2014-013
 2014-013
+2016-046
+2016-046
+2016-046
+2016-046
+2016-046
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -886,8 +872,11 @@ Erlassdatum
 01.01.2014
 01.01.2014
 01.01.2014
-
-14
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 Vollzugsbeginn
 01.09.2011
@@ -900,6 +889,11 @@ keine Angabe
 01.01.2014
 01.01.2014
 01.01.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Bestimmung
 Erlass
@@ -912,3 +906,10 @@ Art. 34, Abs. 1, d)
 Art. 36, Abs. 1
 Art. 36, Abs. 2
 Art. 37, Abs. 1
+Art. 33
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+
+13
