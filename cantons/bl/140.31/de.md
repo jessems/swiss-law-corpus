@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2014-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.31/versions/1394/show_as_json"
+version: "2016-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.31/versions/1913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Mitberichtsverfahren und das Vernehmlassungsverfahren
 
-Vom 16.05.2006 (Stand 01.09.2014)
+Vom 16.05.2006 (Stand 01.06.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Durchführung
+<sup>1</sup> Diese Verordnung regelt die Durchführung:
 
 - a. des Mitberichtsverfahrens zur Einholung verwaltungsinterner Stellungnahmen;
 - b. des Vernehmlassungsverfahrens im Sinne von § 34 Absatz 2 der Kantonsverfassung zur Einholung verwaltungsexterner Stellungnahmen.
@@ -42,18 +42,19 @@ beschliesst:
 
 - a. für alle Entwürfe zu Erlassen aller Rechtsetzungsstufen (Verfassung, Gesetze, Dekrete, Verordnungen):
   -  beim Rechtsdienst des Regierungsrates (rechtliche Prüfung) und
-  -  bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung)
+  -  bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung).
   -  Auf die rechtliche Prüfung kann bei unproblematischen Erlassen und Erlassänderungen verzichtet werden.
 - b. für Entwürfe öffentlichrechtlicher Verträge (Staatsverträge, Verwaltungsvereinbarungen und verwaltungsrechtliche Verträge):
-  -  beim Rechtsdienst des Regierungsrates
+  -  beim Rechtsdienst des Regierungsrates.
   -  Für verwaltungsrechtliche Standardverträge ist nur vor dem erstmaligen Abschluss oder bei wesentlichen Abweichungen ein Mitbericht einzuholen.
-- c. für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates
-- d. für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung)
-- e. für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion
-- f. für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion
-- g. für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion
-- g<sup>bis</sup> \* für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volkswirtschafts- und Sanitätsdirektion
-- h. für Geschäfte, die den Aufgabenbereich von anderen Direktionen berühren: bei den betroffenen Direktionen
+- c. für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates;
+- d. für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung);
+- e. für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion;
+- f. für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion;
+- g. für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion;
+- g<sup>bis</sup> \* für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volkswirtschafts- und Sanitätsdirektion;
+- g.<sup>ter</sup> \* für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im Bereich Standortförderung: bei der Standortförderung;
+- h. für Geschäfte, die den Aufgabenbereich von anderen Direktionen berühren: bei den betroffenen Direktionen.
 
 <sup>2</sup> Weitere Geschäfte können von der Landeskanzlei im Einzelfall nach Rücksprache mit der Antrag stellenden Direktion dem Mitberichtsverfahren unterstellt werden.
 
@@ -129,7 +130,7 @@ beschliesst:
 
 <sup>2</sup> Die Vernehmlassungsfrist beträgt in der Regel 3 Monate.
 
-<sup>3</sup> Eine kürzere Frist kann insbesondere bei Dringlichkeit oder wenn sich nur einzelne Grundsatzfragen stellen, angesetzt werden.
+<sup>3</sup> Eine kürzere Frist kann insbesondere bei Dringlichkeit, oder wenn sich nur einzelne Grundsatzfragen stellen, angesetzt werden.
 
 <sup>4</sup> Die Stellungnahme erfolgt schriftlich.
 
@@ -167,6 +168,7 @@ GS 35.0929
 | 24.09.2013 | 01.11.2013 | § 4 Abs. 1<sup>bis</sup> | eingefügt | GS 38.260 |
 | 19.08.2014 | 01.09.2014 | § 4a | eingefügt | GS 2014.086 |
 | 19.08.2014 | 01.09.2014 | § 5 | totalrevidiert | GS 2014.086 |
+| 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. g.<sup>ter</sup> | eingefügt | GS 2016.013 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -174,13 +176,14 @@ GS 35.0929
 |---|---|---|---|---|
 | Erlass | 16.05.2006 | 01.07.2006 | Erstfassung | GS 35.0929 |
 | § 2 Abs. 1, Bst. g<sup>bis</sup> | 26.09.2006 | 01.10.2006 | eingefügt | GS 35.1000 |
+| § 2 Abs. 1, Bst. g.<sup>ter</sup> | 24.05.2016 | 01.06.2016 | eingefügt | GS 2016.013 |
 | § 3 Abs. 3 | 24.09.2013 | 01.11.2013 | geändert | GS 38.260 |
 | § 4 Abs. 1<sup>bis</sup> | 24.09.2013 | 01.11.2013 | eingefügt | GS 38.260 |
 | § 4a | 19.08.2014 | 01.09.2014 | eingefügt | GS 2014.086 |
 | § 5 | 19.08.2014 | 01.09.2014 | totalrevidiert | GS 2014.086 |
 
-[^1]: SGS 100, GS 29.276
-[^2]: SGS 140.32, GS 34.1111
-[^3]: SGS 140.32, GS 34.1111
+[^1]: GS 29.276, SGS 100
+[^2]: GS 34.1111, SGS 140.32
+[^3]: GS 34.1111, SGS 140.32
 [^4]: GS 35.932
 [^5]: GS 32.235, SGS 140.31
