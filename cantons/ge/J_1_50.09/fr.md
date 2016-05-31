@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail de l’agriculture"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/176525/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/190592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
@@ -15,10 +15,8 @@ Contrat-type de travail de l’agriculture
 J 1 50.09
 
 Tableau historique
-du 13 décembre 2011 (a)
-(Entrée en vigueur : 1 er janvier 2012)
-
-Etat au 1 er janvier 2016
+du 13 décembre 2011(a)
+(Entrée en vigueur : 1er janvier 2012)
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -72,19 +70,19 @@ Art. 8 Salaires (art. 322 et 322c CO)
 a) Personnel qualifié porteur d'un CFC ou d'un titre
 équivalent
 
-3 830 F
+3 830 fr.
 
 b) Personnel au bénéfice d'une attestation fédérale de formation professionnelle
 
-3 500 F
+3 500 fr.
 
 c) Personnel sans qualification particulière
 
-3 300 F
+3 300 fr.
 
 d) Personnel engagé à l'heure, quelle que soit la catégorie
 
-17,50 F/heure
+17,50 fr./heure
 
 2 La pause du matin est incluse dans le salaire mensuel; la pause de midi et la pause de l’après-midi ne sont pas payées. La pause du matin est payée à part au personnel engagé à
 l’heure.
@@ -92,17 +90,18 @@ l’heure.
 4 Les montants ci-dessus comprennent le salaire en nature pour le logement et pour la nourriture. S’il est logé ou nourri par l’employeur, le travailleur reçoit en espèces la différence
 entre ces montants et la valeur du logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
 5 En outre, l’employeur verse à ses travailleurs une augmentation s’élevant au minimum à :
-60 F par mois après 1 année dans l’entreprise;
-100 F par mois après 2 années dans l’entreprise;
-150 F par mois après 3 années dans l’entreprise;
-180 F par mois après 4 années dans l’entreprise;
-200 F par mois après 5 années dans l’entreprise.
+60 francs par mois après 1 année dans l’entreprise;
+100 francs par mois après 2 années dans l’entreprise;
+150 francs par mois après 3 années dans l’entreprise;
+180 francs par mois après 4 années dans l’entreprise;
+200 francs par mois après 5 années dans l’entreprise.
 6 Une saison d’au moins 8 mois et demi équivaut à une année dans l’entreprise.
 7 En cas de travail à temps partiel, le salaire est calculé prorata temporis.
 8 Le salaire est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent.
-9 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, primes d’ancienneté, heures supplémentaires), ainsi que les retenues (notamment AVS,
-assurances, impôt à la source) est remis chaque mois au travailleur.
 
+9 Lorsque l’employeur est tenu de payer la prime d’assurance-maladie de l’employé résident dans un pays tiers, le montant de la prime peut être déduit du salaire brut. (2)
+10 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, primes d’ancienneté, heures supplémentaires), ainsi que les retenues (notamment AVS,
+assurances, impôt à la source) est remis chaque mois au travailleur.(2)
 Art. 9 Logement
 1 Le travailleur logé par l’employeur jouit d’une chambre particulière pouvant être fermée à clé, bien éclairée par la lumière naturelle (et par l’artificielle), bien chauffée et disposant des
 meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
@@ -121,7 +120,8 @@ mois. Cette assurance couvre 80% de la perte de gain pendant 720 jours dans une 
 Art. 12 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents non professionnels à la charge de l’employé.
-Art. 13 Service militaire, service civil et protection civile (art. 324b CO)
+Art. 13 Service militaire, service civil et protection civile
+(art. 324b CO)
 En cas de service militaire, civil ou dans la protection civile en Suisse, l’employeur ne doit, à titre de salaire, que la différence entre les prestations d’assurance et les 4/5 du salaire,
 pendant 3 semaines au cours de la première année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service et 4 mois après 10 ans de
 service.
@@ -177,6 +177,7 @@ Les deux premiers mois de service sont considérés comme temps d’essai, duran
 Art. 20 Après le temps d’essai (art. 335c CO)
 1 Après le temps d’essai, le contrat peut être dénoncé de part et d’autre moyennant un délai de congé d’un mois pour la fin d’un mois durant la première année de service; de deux
 mois pour la fin d’un mois de la deuxième à la neuvième année de service; de trois mois pour la fin d’un mois ultérieurement.
+
 2 Le congé doit être donné par écrit. Il est néanmoins valable si l’auteur prouve que le destinataire en a effectivement pris connaissance.
 3 La libération du travailleur a lieu au plus tard le dernier jour du délai de congé à 16 h. Si celui-ci tombe un dimanche ou un jour férié, la libération du travailleur est avancée au jour
 ouvrable précédent.
@@ -185,7 +186,6 @@ Chapitre VI Autorités
 Art. 21 Surveillance
 1 L'office cantonal de l'inspection et des relations du travail est l'organe de surveillance.
 2 Il est chargé notamment de contrôler les conditions de travail des jeunes gens et des personnes en formation ainsi que la sécurité des installations et les conditions de logement du
-
 personnel.
 Art. 22 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type.
@@ -197,26 +197,26 @@ Art. 24 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p09.html
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
-3,50 F
+3,50 fr.
 
 – repas de midi
 
-10,00 F
+10,00 fr.
 
 – repas du soir
 
-8,00 F
-logement 11,50 F
+8,00 fr.
+logement 11,50 fr.
 
 Total journalier
 
-33,00 F
+33,00 fr.
 
 Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
 (suivre le lien « Contrats-types de travail »).
@@ -240,11 +240,14 @@ CTT de l’agriculture
 01.01.2012
 
 18.12.2012
+13.05.2016
 
 01.01.2013
+01.06.2016
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 16/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 5/1, 5/2, 18/1d
+2. n. : (d. : 8/9 >> 8/10) 8/9
