@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "J 1 50.15"
 title: "Contrat-type de travail des jeunes gens au pair mineurs"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/177589/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/177592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31617"
 format: "pdf"
 ---
 
 Contrat-type de travail des jeunes gens au pair
 mineurs
-(CTT-TPM)
+(CTT-TPMin)(3)
 
 J 1 50.15
 
@@ -19,7 +19,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2016
+Etat au 1 er janvier 2018
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -84,16 +84,13 @@ renoncé à toute prétention.
 Chapitre IV Obligations de l’employeur
 Art. 12 Salaire (art. 322 et 322c CO)
 1 Le salaire minimum est de 650 F par mois en espèces. S’y ajoutent le salaire en nature, à savoir le logement, la nourriture et le blanchissage.
-2 Si le travailleur est seulement nourri, il reçoit en espèces la valeur du logement selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type. La règle s’applique
-par analogie si le travailleur est seulement logé.
-3 En cas de travail à temps partiel, le salaire est calculé prorata temporis.
-4 Le salaire est versé pendant les heures de travail, au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent.
-5 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la
-source) est remis chaque mois au travailleur.
-
+2 Le salaire est versé pendant les heures de travail, au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent. (3)
+3 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la
+source) est remis chaque mois au travailleur. (3)
 Art. 13 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée, par la lumière naturelle (et par l’artificielle), bien chauffée et disposant
 des meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
+
 2 Le travailleur dispose d’installations de toilettes et de bains convenables.
 3 Sauf accord contraire, il incombe au travailleur de mettre régulièrement en ordre la chambre et le lit, ainsi que de nettoyer le local.
 4 La chambre est un logement de fonction. Elle sera évacuée au plus tard le lendemain de la fin des rapports de travail.
@@ -173,13 +170,13 @@ Le Tribunal des prud'hommes est compétent pour statuer sur les différends indi
 
 Chapitre VII Dispositions finales
 Art. 26 Clause abrogatoire
-
 Le contrat-type de travail pour les jeunes gens au pair mineurs, du 18 janvier 2000, est abrogé.
 Art. 27 Entrée en vigueur
+
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
 Annexe
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p15.html
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
 Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
@@ -223,9 +220,11 @@ CTT des jeunes gens au pair mineurs
 
 18.12.2012
 24.04.2013
+13.05.2016
 
 01.01.2013
 01.05.2013
+01.06.2016
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 19/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
@@ -233,3 +232,5 @@ et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 15/1
 2. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 6/2
+3. n.t. : abréviation du CTT;
+a. : 12/2, 12/3 (d. : 12/4-5 >> 12/2-3)
