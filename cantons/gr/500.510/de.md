@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.510"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52168/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/52169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9831"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über Arzneimittel und Medizinprodukte (Verordnung zum
 Einführungsgesetz zum Heilmittelgesetz; VOzEGzHMG)
-Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+Vom 21. Dezember 2010 (Stand 1. Juni 2016)
 
 Gestützt auf Art. 45 der Kantonsverfassung vom 18. Mai / 14. September 20031)
 von der Regierung beschlossen am 21. Dezember 2010
@@ -99,6 +99,13 @@ Art. 9
 Fachlich verantwortliche Person
 1
 Der Name der fachlich verantwortlichen Person muss am Eingang des Betriebs an gebracht sein.
+Art. 9a *
+Voraussetzungen für die Durchführung von Impfungen
+1
+Die Apotheke muss über einen zur Durchführung von Impfungen räumlich und
+akustisch abgetrennten, nicht einsehbaren Bereich mit einer Liege oder einem liegeähnlichem Stuhl verfügen. Die allgemein anerkannten Regeln der Hygiene sind einzuhalten.
+2
+Die Apotheke muss zudem über ein Notfallkonzept und eine Notfallausrüstung verfügen.
 
 3. Klinische Versuche mit Heilmitteln
 Art. 10
@@ -111,71 +118,83 @@ Die Kommission besteht aus sieben bis maximal elf Personen. Ihre Zusammensetzung
 Art. 11
 Ausserkantonale Ethikkommission
 1
-Das Departement kann auch eine Ethikkommission eines andern Kantons als
-zuständig erklären.
+Das Departement kann auch eine Ethikkommission eines andern Kantons als zuständig erklären.
 
+1)
+
+SR 812.214.2
+
+3
+
+500.510
 4. Schlussbestimmungen
 Art. 12
 
-Aufhebung und Änderung bisherigen Rechts2)
+Aufhebung und Änderung bisherigen Rechts1)
 
 Art. 13
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Einführungsgesetz zum Bundesgesetz
-über Arzneimittel und Medizinprodukte3) in Kraft4).
+über Arzneimittel und Medizinprodukte2) in Kraft3).
 
 1)
 2)
 3)
-4)
 
-SR 812.214.2
+4
+
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 BR 500.500
 1. Januar 2011
-
-3
 
 500.510
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 21.12.2010
-
-4
+17.05.2016
 
 Inkrafttreten
 01.01.2011
+01.06.2016
 
 Element
 Erlass
+Art. 9a
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
--
+2016-009
+
+5
 
 500.510
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 9a
+
+6
 
 Beschluss
 21.12.2010
+17.05.2016
 
 Inkrafttreten
 01.01.2011
+01.06.2016
 
 Änderung
 Erstfassung
+eingefügt
 
 AGS Fundstelle
--
-
-5
+2016-009
 
 500.510-A1
 
