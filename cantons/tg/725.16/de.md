@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "725.16"
 title: "Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte"
 lang: "de"
-version: "1997-11-18"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.16/versions/972/show_as_json"
+version: "2016-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/725.16/versions/1256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17829"
 format: "lexwork"
 ---
@@ -13,27 +13,28 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte
 
-vom 09.10.1973 (Stand 18.11.1997)
+vom 09.10.1973 (Stand 01.06.2016)
 
 ###### § 1 Pflicht zur Offenhaltung
 
-<sup>1</sup> Die thurgauischen Staats- und Gemeindestrassen, die zu dem in dieser Verordnung angeführten Netz der Versorgungsrouten für Ausnahmetransporte von unteilbaren Lasten gehören, sind entsprechend den Vorschriften dieser Verordnung offenzuhalten.
+<sup>1</sup> Die thurgauischen Kantons- und Gemeindestrassen, die zu dem in dieser Verordnung angeführten Netz der Versorgungsrouten für Ausnahmetransporte von unteilbaren Lasten gehören, sind entsprechend den Vorschriften dieser Verordnung offenzuhalten. \*
 
 ###### § 2 Tragfähigkeit und Höhenmasse des Versorgungsnetzes
 
-<sup>1</sup> Versorgungsrouten sind folgende Strassenstrecken mit den nachgenannt geforderten besondern Massen:
+<sup>1</sup> Versorgungsrouten sind folgende Strassenstrecken mit den nachgenannt geforderten besonderen Massen: \*
 
 - 1. Lichte Höhe 5,20 m, Tragfähigkeit 240 t:
-  -  Staatsstrassen: Kantonsgrenze Zürich – Basadingen – Schlattingen – Nussbaumen – Herdern – Müllheim – Weinfelden – Amriswil – Roggwil.
-  -  Gemeindestrassen: Gemeinden Basadingen und Schlattingen: Verbindungsstrasse zwischen den beiden Staatsstrassen.
+  -  Kantonsstrassen: Kantonsgrenze Zürich – Basadingen – Schlattingen – Nussbaumen – Herdern – Müllheim – Weinfelden – Amriswil – Roggwil – Kantonsgrenze St. Gallen.
+  -  Gemeindestrassen: Arbon: Landquartstrasse. Weinfelden: Freiestrasse.
 - 2. Lichte Höhe 4,80 m, Tragfähigkeit 240 t:
-  -  Staatsstrassen: Kantonsgrenze Zürich – Frauenfeld – Weinfelden. Roggwil – Kantonsgrenze St. Gallen. Müllheim – Kreuzlingen. Kantonsgrenze Zürich – Balterswil – Eschlikon – Wil (Kantonsgrenze). Kantonsgrenze Zürich – Aadorf – Eschlikon. Aadorf – Wittenwil – N1. Aadorf – Wilhof (Wängi). Weinfelden: Rathausstrasse.
-  -  Gemeindestrassen: Gemeinden Wängi und Wittenwil: Zufahrt zum UW Wittenwil. Gemeinde Weinfelden: Deucherstrasse, Freiestrasse, Schützenstrasse, Walkestrasse.
+  -  Kantonsstrassen: Kantonsgrenze Zürich – Frauenfeld – Weinfelden. Kantonsgrenze Zürich – Balterswil – Eschlikon – Kantonsgrenze St. Gallen. Kantonsgrenze Zürich – Aadorf – Eschlikon. Aadorf – Wilhof (Wängi).
+  -  Gemeindestrassen: Weinfelden: Dunantstrasse, Zelglistrasse. Aadorf, Basadingen-Schlattingen, Wängi, Weinfelden: Zufahrt zu den UW.
 - 3. Lichte Höhe 5,20 m, Tragfähigkeit 90 t:
-  -  Staatsstrassen: Amriswil – Bischofszell.
+  -  Kantonsstrassen: Amriswil – Bischofszell.
 - 4. Lichte Höhe 4,80 m, Tragfähigkeit 90 t:
-  -  Staatsstrassen: Amriswil – Romanshorn. Bischofszell – Sulgen. Pfyn – Steckborn. Engwilen – Tägerwilen – Landesgrenze. Eschlikon – Münchwilen – Rosental (Wängi).
-  -  Gemeindestrassen: Frauenfeld: Laubgasse, Kurzfeldstrasse, Kurzenerchingerstrasse, Waffenplatzstrasse, Militärstrasse, Langfeldstrasse. Wellhausen: Bahnhofstrasse. Steckborn: Ackerstrasse, Rankstrasse. Amriswil: Alpenstrasse, Verbindungsstrasse Romanshornerstrasse – untere Bahnhofstrasse.
+  -  Kantonsstrassen: Bischofszell – Sulgen. Engwilen – Tägerwilen – Kreuzlingen. Eschlikon – Münchwilen – Wängi. Hüttwilen – Weiningen – Frauenfeld. Langrickenbach – Scherzingen – Bottighofen – Lengwil. Müllheim – Hasli (Wigoltingen). Pfyn – Steckborn. Amriswil: Romanshornerstrasse, Fehlwiesenstrasse. Horn: Seestrasse. Rickenbach: Umfahrungsstrasse.
+  -  Gemeindestrassen: Arbon: St. Gallerstrasse, Bahnhofstrasse Süd, Zufahrt zum UW. Frauenfeld: Oststrasse, Langfeldstrasse, Hummelstrasse, Neuhofstrasse, Galgenholzstrasse. Kradolf-Schönenberg, Kreuzlingen, Müllheim, Münchwilen, Zihlschlacht-Sitterdorf, Steckborn, Sulgen, Tägerwilen, Wängi: Zufahrt zu den UW.
+  -  Militärstrassen: Frauenfeld: Haubitzenstrasse, Waffenplatzstrasse.
 
 ###### § 3 Zulässige Gesamtgewichte
 
@@ -79,7 +80,7 @@ vom 09.10.1973 (Stand 18.11.1997)
 
 ###### § 12 Haftpflicht
 
-<sup>1</sup> Werden als Folge von bewilligten Ausnahmetransporten Gemeindestrassen beschädigt, so haftet der Staat für den Schaden.
+<sup>1</sup> Werden als Folge von bewilligten Ausnahmetransporten Gemeindestrassen beschädigt, so haftet der Kanton für den Schaden. \*
 
 ###### § 13 Inkrafttreten
 
@@ -92,8 +93,19 @@ keine Angabe
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 09.10.1973 | 01.11.1973 | Erstfassung | keine Angabe |
+| § 1 Abs. 1 | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1 | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 1., 1.1. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 1., 1.2. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 2., 2.1. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 2., 2.2. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 3., 3.1. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 4., 4.1. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 4., 4.2. | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
+| § 2 Abs. 1, 4., 4.3. | 03.05.2016 | 01.06.2016 | eingefügt | 19/2016 |
 | § 5 Abs. 1 | 18.11.1997 | 01.01.1998 | geändert | - |
 | § 6 Abs. 2 | 18.11.1997 | 01.01.1998 | geändert | - |
 | § 6 Abs. 3 | 18.11.1997 | 01.01.1998 | geändert | - |
 | § 7 Abs. 1 | 18.11.1997 | 01.01.1998 | geändert | - |
 | § 11 Abs. 1 | 18.11.1997 | 01.01.1998 | geändert | - |
+| § 12 Abs. 1 | 03.05.2016 | 01.06.2016 | geändert | 19/2016 |
