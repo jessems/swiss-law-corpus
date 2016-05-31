@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.14"
 title: "Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses"
 lang: "de"
-version: "2013-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.14/versions/1489/show_as_json"
+version: "2016-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.14/versions/2070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3836"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend Pflichtenheft des Planungs- und Strategieausschusses
 
-Vom 21.12.2010 (Stand 01.07.2013)
+Vom 21.12.2010 (Stand 01.06.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -35,8 +35,9 @@ beschliesst:
 - b. bereitet die strategischen Informationen aus den Erkenntnissen der Analyseinstrumente zuhanden des Regierungsrates auf, integriert die strategischen Ziele in die mittel- und langfristigen Planungsdokumente (Grundsatzpapier «Auf lange Sicht», Regierungsprogramm) und ist zuständig für die Darstellung des Bezugs zur strategischen Planung in der Jahresplanung und im Berichtswesen (Jahresbericht);
 - c. unterstützt den Regierungsrat bei der strategischen politischen Steuerung einer kohärenten und nachhaltigen Politik im Rahmen der Legislaturplanung;
 - d. unterstützt den Regierungsrat bei der Kommunikation einer kohärenten und nachhaltigen Politik;
-- e. entwickelt das strategische politische Steuerungssystem weiter.
-- f. \* kann Fachgruppen zu direktionsübergreifenden Fragen bilden.
+- e. \* entwickelt das strategische politische Steuerungssystem weiter;
+- f. \* kann Fachgruppen zu direktionsübergreifenden Fragen bilden;
+- g. \* unterstützt im Rahmen seiner Möglichkeiten die Umsetzung der im Zusammenhang mit der Standortförderung ergangenen Entscheide in den Direktionen.
 
 <sup>2</sup> Die Aufgaben und die Verantwortungen werden in einem Handbuch geregelt.
 
@@ -44,14 +45,16 @@ beschliesst:
 
 <sup>1</sup> Der Ausschuss setzt sich zusammen aus: \*
 
-- a. den 5 Generalsekretärinnen bzw. den Generalsekretären
-- b. einer Vertretung der Landeskanzlei,
+- a. den 5 Generalsekretärinnen bzw. den Generalsekretären,
+- b. 1 Vertretung der Landeskanzlei,
 - c. der für die Finanzplanung verantwortlichen Person (FKD).
 
-<sup>2</sup> Der Regierungsrat regelt die Leitung wie folgt: Die Co-Leitung wird wahrgenommen durch \*
+<sup>2</sup> Der Regierungsrat regelt die Leitung wie folgt:
+
+Die Co-Leitung wird wahrgenommen durch: \*
 
 - a. die Finanzverwalterin bzw. durch den Finanzverwalter (FKD) und
-- b. einer Vertretung der FKD-Generalsekretärin bzw. dem FKD-Generalsekretär.
+- b. 1 Vertretung der FKD-Generalsekretärin bzw. dem FKD-Generalsekretär.
 
 <sup>3</sup> Die Mitglieder bestimmen ihre Stellvertretungen.
 
@@ -95,16 +98,22 @@ GS 37.0348
 | 18.06.2013 | 01.07.2013 | § 3 Abs. 2 | geändert | GS 38.190 |
 | 18.06.2013 | 01.07.2013 | § 4 | totalrevidiert | GS 38.190 |
 | 18.06.2013 | 01.07.2013 | § 7 | totalrevidiert | GS 38.190 |
+| 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. e. | geändert | GS 2016.013 |
+| 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. f. | geändert | GS 2016.013 |
+| 24.05.2016 | 01.06.2016 | § 2 Abs. 1, Bst. g. | eingefügt | GS 2016.013 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | GS 37.0348 |
+| § 2 Abs. 1, Bst. e. | 24.05.2016 | 01.06.2016 | geändert | GS 2016.013 |
 | § 2 Abs. 1, Bst. f. | 18.06.2013 | 01.07.2013 | eingefügt | GS 38.190 |
+| § 2 Abs. 1, Bst. f. | 24.05.2016 | 01.06.2016 | geändert | GS 2016.013 |
+| § 2 Abs. 1, Bst. g. | 24.05.2016 | 01.06.2016 | eingefügt | GS 2016.013 |
 | § 3 Abs. 1 | 18.06.2013 | 01.07.2013 | geändert | GS 38.190 |
 | § 3 Abs. 2 | 18.06.2013 | 01.07.2013 | geändert | GS 38.190 |
 | § 4 | 18.06.2013 | 01.07.2013 | totalrevidiert | GS 38.190 |
 | § 7 | 18.06.2013 | 01.07.2013 | totalrevidiert | GS 38.190 |
 
-[^1]: SGS 140, GS 28.436
+[^1]: GS 28.436, SGS 140
