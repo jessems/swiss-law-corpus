@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "720.71"
 title: "Vollziehungsverordnung zum Bundesgesetz über Fuss- und Wanderwege"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67952/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/236867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13245"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 720.71
 Vollziehungsverordnung
 zum Bundesgesetz über Fuss- und Wanderwege
-vom 19. Oktober 1989 (Stand 1. August 2007)
+(VV FWG)
+vom 19. Oktober 1989 (Stand 1. Juni 2016)
 Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf Artikel 4 ff. des Bundesgesetzes über Fuss- und
-Wanderwege (FWG) vom 4. Oktober 19851) sowie auf Artikel 44 und
-72 Ziffer 2 der Kantonsverfassung vom 19. Mai 19682),
+gestützt auf Artikel 4 ff. des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 19851) sowie auf Artikel 44 und 72 Ziffer 2 der
+Kantonsverfassung vom 19. Mai 19682),
 als Verordnung:
 1. Planung
 Art. 1
@@ -25,17 +25,9 @@ Zweck
 
 1
 
-Diese Vollziehungsverordnung regelt das Verfahren der Planung,
-Anlage, Erhaltung und des Ersatzes zusammenhängender Fuss- und
-Wanderwegnetze
-im
-Interesse
-der
-Bevölkerung
-und
-des
-Fremdenverkehrs sowie die Beitragsleistung des Kantons an die mit
-diesen Aufgaben betrauten Fachorganisationen.
+Diese Vollziehungsverordnung regelt das Verfahren der Planung, Anlage, Erhaltung und des Ersatzes zusammenhängender Fuss- und Wanderwegnetze im Interesse der Bevölkerung und des Fremdenverkehrs sowie
+die Beitragsleistung des Kantons an die mit diesen Aufgaben betrauten
+Fachorganisationen.
 2
 
 Als Fuss- und Wanderwege im Sinne dieser Verordnung gelten Wege,
@@ -53,22 +45,15 @@ Art. 3
 
 Wanderwegnetz
 
-Der Regierungsrat erlässt einen kantonalen
-Wanderwegnetz im Sinne von Art. 3 FWG.
+Der Regierungsrat erlässt einen kantonalen Richtplan für das Wanderwegnetz im Sinne von Art. 3 FWG.
 
-1
-2
+1)
+2)
 
 SR 704
 GDB 101.0
 
 OGS 1989, 133
-
-Richtplan
-
-für
-
-das
 
 720.71
 Art. 4
@@ -77,32 +62,22 @@ Verfahren
 
 1
 
-Die Betroffenen sowie die interessierten Organisationen
-Bundesstellen sind bei der Richtplanung anzuhören.
-
-und
-
+Die Betroffenen sowie die interessierten Organisationen und Bundesstellen sind bei der Richtplanung anzuhören.
 2
 
-Die zuständige Behörde verabschiedet den Entwurf des Richtplanes
-zuhanden der öffentlichen Planauflage. Der Planentwurf ist sodann unter
+Die zuständige Behörde verabschiedet den Entwurf des Richtplanes zuhanden der öffentlichen Planauflage. Der Planentwurf ist sodann unter
 Bekanntgabe im Amtsblatt während 90 Tagen öffentlich aufzulegen. Die
 zuständige Behörde sorgt während der ersten 60 Tage der Auflagefrist für
-eine zweckmässige Information der Öffentlichkeit über den
-Richtplanentwurf. Sie lädt die privaten Fachorganisationen, die
-kantonalen Amtsstellen, welche raumwirksame Aufgaben erfüllen, die
-Nachbargemeinden, die Nachbarkantone (für die Wanderwege) und den
-Bund zur Vernehmlassung ein.
+eine zweckmässige Information der Öffentlichkeit über den Richtplanentwurf. Sie lädt die privaten Fachorganisationen, die kantonalen Amtsstellen, welche raumwirksame Aufgaben erfüllen, die Nachbargemeinden, die
+Nachbarkantone (für die Wanderwege) und den Bund zur Vernehmlassung ein.
 3
 
-Während der Auflagefrist kann jedermann zu den FusswegRichtplanentwürfen beim Einwohnergemeinderat und zu den WanderwegRichtplanentwürfen beim Regierungsrat schriftlich Einwendungen
-erheben. Die zuständige Behörde nimmt zu diesen Einwendungen
-Stellung und bestimmt dafür das Verfahren. *
+Während der Auflagefrist kann jedermann zu den Fussweg-Richtplanentwürfen beim Einwohnergemeinderat und zu den Wanderweg-Richtplanentwürfen beim Regierungsrat schriftlich Einwendungen erheben. Die
+zuständige Behörde nimmt zu diesen Einwendungen Stellung und bestimmt dafür das Verfahren. *
 4
 
 Nach erfolgter Bereinigung wird der Richtplan für das Fusswegnetz vom
-Einwohnergemeinderat, der Richtplan für das Wanderwegnetz vom
-Regierungsrat erlassen. *
+Einwohnergemeinderat, der Richtplan für das Wanderwegnetz vom Regierungsrat erlassen. *
 Art. 5
 
 Koordination
@@ -114,26 +89,22 @@ Nachbargemeinden sowie mit den raumwirksamen Tätigkeiten der
 Gemeinden, des Kantons und des Bundes. *
 2
 
-Die kantonale Fachstelle koordiniert das Wanderwegnetz mit den
-Nachbarkantonen sowie mit den raumwirksamen Tätigkeiten der Kantone
-und des Bundes.
+Die kantonale Fachstelle koordiniert das Wanderwegnetz mit den Nachbarkantonen sowie mit den raumwirksamen Tätigkeiten der Kantone und
+des Bundes.
 Art. 6
 
 Genehmigung und Verbindlichkeit
 
 1
 
-Der Richtplan für das Fusswegnetz bedarf der Genehmigung des
-Regierungsrates, der im Genehmigungsentscheid nach vorheriger
-Anhörung der Einwohnergemeinde Änderungen vornehmen kann. *
+Der Richtplan für das Fusswegnetz bedarf der Genehmigung des Regierungsrates, der im Genehmigungsentscheid nach vorheriger Anhörung
+der Einwohnergemeinde Änderungen vornehmen kann. *
 2
 
-Der Richtplan für das Wanderwegnetz bedarf der abschliessenden
-Genehmigung des Kantonsrates.
+Der Richtplan für das Wanderwegnetz bedarf der abschliessenden Genehmigung des Kantonsrates.
 3
 
-Mit der Genehmigung werden die Richtpläne für die Behörden
-verbindlich.
+Mit der Genehmigung werden die Richtpläne für die Behörden verbindlich.
 2
 
 720.71
@@ -163,17 +134,14 @@ Anlage, Unterhalt und Kennzeichnung der in den Plänen bezeichneten
 Fuss- und Wanderwege ist Sache der Einwohnergemeinden. *
 2
 
-Die Einwohnergemeinden sorgen für die freie und gefahrlose
-Begehbarkeit der Wege. Sie sichern den öffentlichen Zugang der Wege
-rechtlich ab. *
+Die Einwohnergemeinden sorgen für die freie und gefahrlose Begehbarkeit der Wege. Sie sichern den öffentlichen Zugang der Wege rechtlich
+ab. *
 3
 
-Die Kennzeichnung und das Aufstellen von Signalen hat nach den
-Richtlinien des Bundes und des Kantons zu erfolgen.
+Die Kennzeichnung und das Aufstellen von Signalen hat nach den Richtlinien des Bundes und des Kantons zu erfolgen.
 4
 
-Die Einwohnergemeinden nehmen bei der Erfüllung ihrer übrigen
-Aufgaben auf die Fuss- und Wanderwege Rücksicht. *
+Die Einwohnergemeinden nehmen bei der Erfüllung ihrer übrigen Aufgaben auf die Fuss- und Wanderwege Rücksicht. *
 5
 
 Die Einwohnergemeinden berücksichtigen die Anliegen der Land- und
@@ -181,13 +149,8 @@ Forstwirtschaft, des Natur- und Heimatschutzes, der Raumplanung, der
 Landesverteidigung und weiterer öffentlicher Interessen. *
 6
 
-Die Einwohnergemeinden können die Arbeiten
-Körperschaften oder Organisationen übertragen. *
+Die Einwohnergemeinden können die Arbeiten an interessierte Körperschaften oder Organisationen übertragen. *
 Art. 9
-
-an
-
-interessierte
 
 Grundeigentümerverbindliche Pläne
 
@@ -197,10 +160,9 @@ Für die in den Richtplänen enthaltenen Fuss- und Wanderwege können
 Pläne mit allgemeiner Verbindlichkeit aufgestellt werden.
 2
 
-Die Pläne sind auf den zuständigen Gemeindekanzleien während
-20 Tagen aufzulegen. Innerhalb dieser Zeit müssen die Einsprachen
-schriftlich beim zuständigen Gemeinderat eingereicht werden. Die
-Bekanntmachung der Auflage erfolgt im Amtsblatt.
+Die Pläne sind auf den zuständigen Gemeindekanzleien während 20 Tagen aufzulegen. Innerhalb dieser Zeit müssen die Einsprachen schriftlich
+beim zuständigen Gemeinderat eingereicht werden. Die Bekanntmachung
+der Auflage erfolgt im Amtsblatt.
 
 3
 
@@ -208,11 +170,8 @@ Bekanntmachung der Auflage erfolgt im Amtsblatt.
 3
 
 Die Einsprachen werden, soweit sie gegen die Erstellung der geplanten
-Wege gerichtet sind oder sich auf die Art der Ausführung, die
-Linienführung usw. der geplanten Wege beziehen, vom Regierungsrat
-erledigt. Hinsichtlich der Abtretungspflicht und der Festsetzung der
-Abtretungsentschädigung ist das Gesetz über die Zwangsenteignung 3)
-massgebend.
+Wege gerichtet sind oder sich auf die Art der Ausführung, die Linienführung usw. der geplanten Wege beziehen, vom Regierungsrat erledigt.
+Hinsichtlich der Abtretungspflicht und der Festsetzung der Abtretungsentschädigung ist das Gesetz über die Zwangsenteignung3) massgebend.
 Art. 10
 
 Zugangssicherung
@@ -232,10 +191,15 @@ Gemeingebrauch
 
 1
 
-Die öffentlichen Fuss- und Wanderwege dürfen im Rahmen ihrer
-Zweckbestimmung, ihrer Gestaltung, der örtlichen Verhältnisse und der
-geltenden Vorschriften von jedermann unentgeltlich und ohne besondere
-Bewilligung benützt werden.
+Die öffentlichen Fuss- und Wanderwege dürfen im Rahmen ihrer Zweckbestimmung, ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften von jedermann unentgeltlich und ohne besondere Bewilligung benützt werden.
+Art. 11a *
+
+Mitbenützung
+
+1
+
+Der Regierungsrat regelt die Mitbenützung von signalisierten Fuss- und
+Wanderwegen durch Velofahrer, Mountainbiker und Reiter in Ausführungsbestimmungen.
 Art. 12
 1
 
@@ -250,12 +214,11 @@ Ersatz
 1
 
 Müssen die in den Plänen enthaltenen Fuss- und Wanderwegnetze oder
-Teile davon aufgehoben werden, so ist unter Berücksichtigung der
-örtlichen Verhältnisse für angemessenen Realersatz durch vorhandene
-oder neuzuschaffende Wege zu sorgen.
+Teile davon aufgehoben werden, so ist unter Berücksichtigung der örtlichen Verhältnisse für angemessenen Realersatz durch vorhandene oder
+neuzuschaffende Wege zu sorgen.
 2
 
-3
+3)
 
 4
 
@@ -285,61 +248,32 @@ anerkannte private Fachorganisationen zu übertragen. *
 Art. 15
 1
 
-Private Fachorganisationen
-
 Der Regierungsrat kann private Fachorganisationen anerkennen.
 
 Art. 16
+1
 
 Kantonsbeiträge
 
-1
-
 Die Einwohnergemeinden tragen die Kosten für die Wanderwege. *
 
-2
-
-…*
-
-3
-
-…*
-
-4
-
-…*
-
+2–4
 5
+
+Private Fachorganisationen
+
+…*
 
 Die Kosten für die Fusswege tragen die Einwohnergemeinden. *
 
 6
 
-Der Kanton leistet an die ausgewiesenen Planungs-, Beratungs- und
-Koordinationskosten von anerkannten, von ihm mit Aufgaben betrauten
-Fachorganisationen einen Beitrag. *
+Der Kanton leistet an die ausgewiesenen Planungs-, Beratungs- und Koordinationskosten von anerkannten, von ihm mit Aufgaben betrauten Fachorganisationen einen Beitrag. *
 7
 
 Der Regierungsrat regelt die Entschädigung der Fachorganisationen in
 Ausführungsbestimmungen. *
-Art. 17 *
-
-…
-
-Art. 18 *
-
-…
-
-Art. 19 *
-
-…
-
-Art. 20 *
-
-…
-5
-
-720.71
+Art. 17–20 * …
 Art. 21
 
 Anstösser- und Interessentenbeiträge
@@ -347,10 +281,12 @@ Anstösser- und Interessentenbeiträge
 1
 
 Bei öffentlichen Fuss- und Wanderwegen kann die Einwohnergemeinde
-einen angemessenen Beitrag an den Neubau-, Ausbau- und
-Unterhaltskosten den interessierten Liegenschaftseigentümern nach
-einem Perimeterverfahren überbinden, falls die Liegenschaftseigentümer
-einen wirtschaftlichen Sondervorteil erlangen. *
+einen angemessenen Beitrag an den Neubau-, Ausbau- und Unterhaltskosten den interessierten Liegenschaftseigentümern nach einem Perimeterverfahren überbinden, falls die Liegenschaftseigentümer einen
+wirtschaftlichen Sondervorteil erlangen. *
+
+5
+
+720.71
 4. Schlussbestimmungen
 Art. 22
 
@@ -358,11 +294,9 @@ Art. 22
 
 1
 
-Bis zum Erlass der endgültigen Richtpläne legt der Regierungsrat
-anhand der Obwaldner Wanderkarte im Massstab 1:50 000, Ausgabe
-1987, bzw. der Wanderkarte Engelberg im Massstab 1:25 000, Ausgabe
-1985, den vorläufigen Richtplan der Fuss- und Wanderwege des Kantons
-Obwalden im Sinne von Art. 16 Abs. 1 FWG fest.
+Bis zum Erlass der endgültigen Richtpläne legt der Regierungsrat anhand der Obwaldner Wanderkarte im Massstab 1:50 000, Ausgabe 1987,
+bzw. der Wanderkarte Engelberg im Massstab 1:25 000, Ausgabe 1985,
+den vorläufigen Richtplan der Fuss- und Wanderwege des Kantons Obwalden im Sinne von Art. 16 Abs. 1 FWG fest.
 2
 
 In diesem vorläufigen Richtplan dürfen Verbindungsstücke zwischen und
@@ -377,13 +311,10 @@ mit einem Hartbelag versehen werden.
 Art. 23
 1
 
-6
-
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. Januar 1990 in Kraft.
 
-720.71
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1989, 133
 geändert durch
@@ -394,9 +325,14 @@ geändert durch
 (OGS 2001, 83),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
 (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007
-(OGS 2007, 13)
+(OGS 2007, 13),
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales
+Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage
+des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom
+28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS
+2016, 22)
 
-7
+6
 
 720.71
 
@@ -443,6 +379,7 @@ Fundstelle
 15.03.2007
 15.03.2007
 15.03.2007
+10.03.2016
 
 01.01.1990
 01.10.1998
@@ -476,6 +413,7 @@ Fundstelle
 01.08.2007
 01.08.2007
 01.08.2007
+01.06.2016
 
 Erlass
 Art. 16 Abs. 3
@@ -509,6 +447,7 @@ Art. 14 Abs. 3
 Art. 16 Abs. 1
 Art. 16 Abs. 5
 Art. 21 Abs. 1
+Art. 11a
 
 Erstfassung
 geändert
@@ -542,6 +481,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 OGS 1989, 133
 OGS 1999, 56
@@ -575,8 +515,9 @@ OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
+OGS 2016, 16
 
-8
+7
 
 720.71
 
@@ -604,6 +545,7 @@ Art. 8 Abs. 5
 Art. 8 Abs. 6
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 11a
 Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 3
@@ -637,6 +579,7 @@ Art. 21 Abs. 1
 15.03.2007
 15.03.2007
 15.03.2007
+10.03.2016
 15.03.2007
 15.03.2007
 15.03.2007
@@ -670,6 +613,7 @@ Art. 21 Abs. 1
 01.08.2007
 01.08.2007
 01.08.2007
+01.06.2016
 01.08.2007
 01.08.2007
 01.08.2007
@@ -703,6 +647,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -736,6 +681,7 @@ OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
+OGS 2016, 16
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
@@ -756,4 +702,4 @@ OGS 1999, 56
 OGS 1999, 56
 OGS 2007, 13
 
-9
+8
