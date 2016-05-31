@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/128203/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/128208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 152.04
 
 Datenschutzgesetz * (KDSG)
-vom 19.02.1986 (Stand 01.06.2013)
+vom 19.02.1986 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -228,18 +228,17 @@ Wegzuges sowie Jahrgang einer Einzelperson bekannt, wenn der Gesuchsteller ein s
 2
 
 Das Gemeindereglement kann unter den gleichen Voraussetzungen zudem
-die Bekanntgabe von zivilrechtlicher Handlungsfähigkeit, Titel sowie Sprache
-einer Einzelperson gestatten.
-
-5
-
-152.04
-
+die Bekanntgabe von Titel und Sprache einer Einzelperson gestatten. *
 3
 
 Das Gemeindereglement kann die systematisch geordnete Bekanntgabe der
 Daten gemäss Absatz 1 in allgemeiner Weise oder zu näher umschriebenen
 Zwecken gestatten.
+
+5
+
+152.04
+
 Art. 13
 3. Recht auf Sperrung
 1
@@ -278,24 +277,24 @@ Trotz fehlender Gesetzgebung, die einen angemessenen Schutz gewährleistet, kön
 a
 b
 c
+d
+e
 
 hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten,
 die betroffene Person im Einzelfall eingewilligt hat,
 die Bearbeitung in unmittelbarem Zusammenhang mit dem Abschluss
 oder der Abwicklung eines Vertrags steht und es sich um Personendaten
 des Vertragspartners handelt,
+die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder
+Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist,
+die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen oder
 
 152.04
 
 6
 
-d
-
-die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder
-Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist,
-e
-die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen oder
 f
+
 die Bekanntgabe innerhalb derselben juristischen Person oder Gesellschaft oder zwischen juristischen Personen oder Gesellschaften, die einer
 einheitlichen Leitung unterstehen, stattfindet, sofern die Beteiligten Datenschutzregeln unterstehen, welche einen angemessenen Schutz
 gewährleisten.
@@ -332,21 +331,22 @@ Art. 17
 Datensicherung
 1
 Wer Personendaten bearbeitet, sorgt für ihre Sicherung.
-
-7
-
-152.04
-
 Art. 17a * Vorabkontrolle
 1
 Beabsichtigt eine Behörde, Personendaten einer grösseren Anzahl von Personen elektronisch zu bearbeiten, unterbreitet sie die beabsichtigte Datenbearbeitung vor deren Beginn der Aufsichtsstelle zur Stellungnahme, wenn
 a
 b
-c
-d
 
 zweifelhaft ist, ob eine genügende Rechtsgrundlage besteht,
 besonders schützenswerte Personendaten bearbeitet werden,
+
+7
+
+152.04
+
+c
+d
+
 eine besondere Geheimhaltungspflicht besteht oder
 technische Mittel mit besonderen Risiken für die Rechte und Freiheiten
 der betroffenen Personen eingesetzt werden.
@@ -394,11 +394,6 @@ rechtmässig veröffentlicht sind.
 Die verantwortliche Behörde erstellt den ihre Datensammlungen betreffenden
 Teil des Registers nach den Vorgaben der Aufsichtsstelle und führt diesen
 nach. *
-
-152.04
-
-8
-
 5
 
 Die Gemeinden und die anderen gemeinderechtlichen Körperschaften können *
@@ -412,6 +407,11 @@ Art. 19
 Vernichtung und Archivierung
 1
 Nicht mehr benötigte Daten sind zu vernichten.
+
+152.04
+
+8
+
 2
 
 Die verantwortliche Behörde legt für jede Datensammlung fest, wann die Personendaten zu vernichten sind.
@@ -450,11 +450,6 @@ Die Auskunft wird in allgemeinverständlicher Form und auf Verlangen schriftlich
 
 Die betroffene Person erhält auf Verlangen Einsicht in ihre Daten, wenn nicht
 wichtige und überwiegende öffentliche Interessen oder besonders schützenswerte Interessen Dritter entgegenstehen.
-
-9
-
-152.04
-
 Art. 22
 b Einschränkungen
 1
@@ -468,6 +463,11 @@ Art. 23
 Berichtigung
 1
 Jede Person hat Anspruch darauf, dass unrichtige oder nicht notwendige Personendaten über sie berichtigt oder vernichtet werden.
+
+9
+
+152.04
+
 2
 
 Bestreitet die verantwortliche Behörde die Unrichtigkeit, so hat sie die Richtigkeit der Personendaten zu beweisen. Die betroffene Person hat im Rahmen
@@ -499,10 +499,6 @@ Sofern es die Schwere der Verletzung rechtfertigt und diese nicht anders wieder 
 Wurde der Schaden vorsätzlich oder grobfahrlässig verursacht, steht dem
 Ersatzpflichtigen der Rückgriff zu.
 
-152.04
-
-10
-
 5 Verfahren und Rechtsschutz
 Art. 26 *
 Anwendbare Bestimmungen
@@ -518,6 +514,11 @@ Anfechtungsobjekte
 1
 Anfechtbar sind Verfügungen der verantwortlichen Behörde, insbesondere
 Bescheide über Gesuche nach Artikel 21–24 sowie deren Verweigern und Verzögern.
+
+152.04
+
+10
+
 Art. 29
 Behördenbeschwerde
 1
@@ -551,14 +552,7 @@ b Gemeinden und andere gemeinderechtliche Körperschaften
 1
 Gemeinden und andere gemeinderechtliche Körperschaften bezeichnen für
 ihren Bereich eine eigene Aufsichtsstelle.
-1)
-
-Von der Redaktionskommission nach der Schlussabstimmung bereinigter Text
-
-11
 2
-
-152.04
 
 Die kantonale Aufsichtsstelle übt die Oberaufsicht aus.
 
@@ -571,6 +565,15 @@ unabhängig. Sie ist nur der Verfassung und dem Gesetz verpflichtet.
 Für die Haushaltführung, die Ausgaben und Ausgabenbewilligungen sowie die
 Steuerung von Finanzen und Leistungen der kantonalen Aufsichtsstelle gilt die
 Gesetzgebung über die Steuerung von Finanzen und Leistungen, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+
+1)
+
+Von der Redaktionskommission nach der Schlussabstimmung bereinigter Text
+
+11
+
+152.04
+
 3
 
 Die kantonale Aufsichtsstelle legt jährlich ihre Leistungsziele fest und leitet
@@ -600,32 +603,33 @@ Die Aufsichtsstelle
 a
 b
 c
+d
+e
+f
+g
+h
+i
+
 1)
 
 führt im Sinn von Artikel 18 das Register der Datensammlungen;
 überwacht die Anwendung der Vorschriften über den Datenschutz;
 nimmt die Vorabkontrollen nach Artikel 17a vor;
+behandelt Eingaben von Betroffenen betreffend die Missachtung von Vorschriften dieses Gesetzes als aufsichtsrechtliche Anzeigen;
+berät die betroffenen Personen über ihre Rechte;
+vermittelt zwischen betroffenen Personen und verantwortlichen Behörden;
+berät die verantwortlichen Behörden in Fragen des Datenschutzes und
+macht Vorschläge zur Verbesserung;
+überwacht die Datensicherung;
+wahrt die Interessen von Personen, denen keine oder nur eine beschränkte Auskunft erteilt werden kann;
 BSG 620.0
 
 152.04
 
 12
 
-d
-
-behandelt Eingaben von Betroffenen betreffend die Missachtung von Vorschriften dieses Gesetzes als aufsichtsrechtliche Anzeigen;
-e
-berät die betroffenen Personen über ihre Rechte;
-f
-vermittelt zwischen betroffenen Personen und verantwortlichen Behörden;
-g
-berät die verantwortlichen Behörden in Fragen des Datenschutzes und
-macht Vorschläge zur Verbesserung;
-h
-überwacht die Datensicherung;
-i
-wahrt die Interessen von Personen, denen keine oder nur eine beschränkte Auskunft erteilt werden kann;
 k
+
 nimmt Stellung zu Vorlagen über Erlasse und andere Massnahmen, soweit sie für den Datenschutz erheblich sind;
 l
 reicht auf Ersuchen von Verfügungs- und Rechtsmittelbehörden Vernehmlassungen zu Datenschutzfragen ein;
@@ -656,11 +660,6 @@ entsprechende Verfügung oder einen entsprechenden Beschluss. *
 5
 
 Die Aufsichtsstelle kann die Verfügung oder den Beschluss nach Absatz 4 anfechten. Verfahren und Zuständigkeit richten sich nach Artikel 26. *
-
-13
-
-152.04
-
 6
 
 Werden schutzwürdige Interessen einer betroffenen Person offensichtlich gefährdet oder verletzt, fordert die Aufsichtsstelle die verantwortliche oder deren
@@ -672,6 +671,11 @@ Die Aufsichtsstelle ist hinsichtlich der Personendaten zur gleichen Verschwiegen
 2
 
 Im übrigen ist sie zur Verschwiegenheit verpflichtet, wenn die Natur der Angelegenheit oder besondere Vorschriften die Geheimhaltung erfordern.
+
+13
+
+152.04
+
 Art. 36a * Zusammenarbeit mit andern Körperschaften
 1
 Die kantonale Aufsichtsstelle kann zur Erfüllung ihrer Aufgaben gemäss Artikel 34 mit Datenschutzaufsichtsorganen anderer öffentlich-rechtlicher Körperschaften zusammenarbeiten.
@@ -700,10 +704,6 @@ des Staatsschreibers.
 Die Gemeinden und andern gemeinderechtlichen Körperschaften regeln die
 Berichterstattung ihrer Aufsichtsstellen.
 
-152.04
-
-14
-
 7 Schlussbestimmungen
 Art. 38 *
 Ausführungsbestimmungen
@@ -718,6 +718,10 @@ die Direktionen zum Erlass solcher Bestimmungen ermächtigen, soweit
 der Gegenstand der Regelung stark technischen Charakter hat oder rasch
 wechselnden Verhältnissen unterworfen oder von untergeordneter Bedeutung ist;
 die zuständige Stelle der Finanzdirektion zum Erlass von Verwaltungsverordnungen ermächtigen.
+
+152.04
+
+14
 
 Art. 39
 Inkrafttreten
@@ -769,6 +773,7 @@ Beschluss
 11.06.2009
 12.06.2009
 20.11.2012
+25.11.2015
 
 Inkrafttreten
 01.01.1988
@@ -799,6 +804,7 @@ Inkrafttreten
 01.04.2011
 01.08.2009
 01.06.2013
+01.06.2016
 
 Element
 Erlass
@@ -829,6 +835,7 @@ Art. 15 Abs. 1
 Art. 33b
 Art. 2 Abs. 7
 Art. 26
+Art. 12 Abs. 2
 
 Änderung
 Erstfassung
@@ -857,6 +864,7 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 
@@ -889,6 +897,7 @@ BAG-Fundstelle
 09-147
 09-61
 13-23
+16-035
 
 152.04
 
@@ -901,6 +910,7 @@ Erlasstitel
 Art. 2 Abs. 3
 Art. 2 Abs. 7
 Art. 4 Abs. 2, c
+Art. 12 Abs. 2
 Art. 14a
 Art. 15
 Art. 15 Abs. 1
@@ -931,6 +941,7 @@ Beschluss
 31.03.2008
 12.06.2009
 31.03.2008
+25.11.2015
 31.03.2008
 31.03.2009
 31.03.2009
@@ -961,6 +972,7 @@ Inkrafttreten
 01.12.2008
 01.08.2009
 01.12.2008
+01.06.2016
 01.12.2008
 01.01.2010
 01.01.2010
@@ -987,6 +999,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1021,6 +1034,7 @@ BAG-Fundstelle
 08-102
 09-61
 08-102
+16-035
 08-102
 09-146
 09-146
