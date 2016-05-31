@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "872.3"
 title: "Verordnung über Beiträge aus dem Feuerschutzfonds"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/872.3/versions/511/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/872.3/versions/2107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14596"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Beiträge aus dem Feuerschutzfonds
 
-vom 21.11.2006 (Stand 01.01.2007)
+vom 21.11.2006 (Stand 01.06.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -27,13 +27,13 @@ als Verordnung:[^2]
 
 ###### Art. 1 Investitionsbeiträge a) Grundsatz
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt fördert durch Investitionsbeiträge aus dem Feuerschutzfonds Massnahmen zur Brandverhütung und zur Schadenbekämpfung.
+<sup>1</sup> Die Gebäudeversicherung fördert durch Investitionsbeiträge aus dem Feuerschutzfonds Massnahmen zur Brandverhütung und zur Schadenbekämpfung.\*
 
 ###### Art. 2 b) Voraussetzung
 
 <sup>1</sup> Investitionsbeiträge werden ausgerichtet, wenn Anlagen, Einrichtungen oder Geräte dem bedarfsgerechten Feuerschutz der Gebäude sowie der wirkungsvollen Schadenbekämpfung dienen und in technischer Hinsicht den Vorschriften entsprechen.
 
-<sup>2</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann Beiträge an politische Gemeinden und Korporationen davon abhängig machen, dass diese zusammenarbeiten.
+<sup>2</sup> Der Verwaltungsrat der Gebäudeversicherung kann Beiträge an politische Gemeinden und Korporationen davon abhängig machen, dass diese zusammenarbeiten.\*
 
 ###### Art. 3 c) Bemessung
 
@@ -54,7 +54,7 @@ als Verordnung:[^2]
 
 ###### Art. 5 e) Kontrolle
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt oder das Amt für Feuerschutz können Anlagen, Einrichtungen und Geräte, für die Beiträge geleistet wurden, jederzeit kontrollieren.
+<sup>1</sup> Die Gebäudeversicherung oder das Amt für Feuerschutz können Anlagen, Einrichtungen und Geräte, für die Beiträge geleistet wurden, jederzeit kontrollieren.\*
 
 ###### Art. 6 f) Rückforderung
 
@@ -74,7 +74,7 @@ als Verordnung:[^2]
 
 ###### Art. 8 Sonderregelungen
 
-<sup>1</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann Personal- und Betriebsbeiträge an Feuerwehren ausrichten. Diese richten sich nach:
+<sup>1</sup> Der Verwaltungsrat der Gebäudeversicherung kann Personal- und Betriebsbeiträge an Feuerwehren ausrichten. Diese richten sich nach:\*
 
 - a) Massgabe des zu schützenden Versicherungskapitals und des Ausschöpfungsgrades der Feuerwehrabgabe;
 - b) der Bedeutung besonderer Aufgaben, die in kantonalem oder regionalem Interesse erfüllt werden.
@@ -87,7 +87,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Beitragsberechtigt sind die Kosten für Erstellung und Beschaffung von Anlagen und Einrichtungen, die eine für die Brandbekämpfung ausreichende zonengerechte Erschliessung mit Löschwasser unter genügendem Druck sicherstellen.
 
-<sup>2</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt legt die Anforderungen fest.
+<sup>2</sup> Der Verwaltungsrat der Gebäudeversicherung legt die Anforderungen fest.\*
 
 <sup>3</sup> Bei Anlagen zur gleichzeitigen Trink-, Brauch- und Löschwasserversorgung sind die gesamten Baukosten beitragsberechtigt.
 
@@ -114,7 +114,7 @@ als Verordnung:[^2]
 - 4. Verbesserungen von Reservoiren, Pumpwerken und Wassergewinnungsanlagen, die der Versorgungssicherheit dienen;
 - 5. Erarbeitung genereller Wasserversorgungsprojekte für Gesamt- und Verbundanlagen sowie Übersichtspläne für die Feuerwehr.
 
-<sup>3</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann für Anlagen und Einrichtungen, die überwiegend dem Feuerschutz dienen, die Beiträge um höchstens weitere 5 Prozent erhöhen. An weitere Massnahmen zur Verbesserung des Feuerschutzes kann sie Pauschalbeiträge ausrichten. Diese betragen höchstens 15 Prozent der anrechenbaren Kosten.
+<sup>3</sup> Der Verwaltungsrat der Gebäudeversicherung kann für Anlagen und Einrichtungen, die überwiegend dem Feuerschutz dienen, die Beiträge um höchstens weitere 5 Prozent erhöhen. An weitere Massnahmen zur Verbesserung des Feuerschutzes kann sie Pauschalbeiträge ausrichten. Diese betragen höchstens 15 Prozent der anrechenbaren Kosten.\*
 
 ###### Art. 11 Kürzung
 
@@ -145,7 +145,7 @@ als Verordnung:[^2]
 - 1. automatische stationäre Löschanlagen einschliesslich Zuleitung sowie automatische Brand- und Gasmeldeanlagen, wenn sie als Teilschutz oder Teilüberwachung ausgeführt sind;
 - 2. manuelle Brandmeldeanlagen mit direkter Alarmübermittlung zur Feuerwehr.
 
-<sup>3</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann für Einzelfälle Pauschalbeiträge festlegen.
+<sup>3</sup> Der Verwaltungsrat der Gebäudeversicherung kann für Einzelfälle Pauschalbeiträge festlegen.\*
 
 ## (2.3.) 3. Feuerwehrbauten
 
@@ -155,7 +155,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Zum Feuerwehrdepot gehören je nach Bedarf Einstellboxen für die Fahrzeuge, Atemschutzraum, Werkstatt, Kommando- und Mannschaftspikettraum, Theorieraum sowie Retablier- und Lagergelegenheiten für allgemeines Feuerwehrmaterial. Landkäufe und Umgebungsarbeiten sowie Unterhalts- und Reparaturkosten sind nicht beitragsberechtigt.
 
-<sup>3</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt legt anhand der Baukostenentwicklung jährlich den Höchstpreis je nutzbaren Quadratmeter fest.
+<sup>3</sup> Der Verwaltungsrat der Gebäudeversicherung legt anhand der Baukostenentwicklung jährlich den Höchstpreis je nutzbaren Quadratmeter fest.\*
 
 <sup>4</sup> Wird das Feuerwehrdepot in ein Mehrzweckgebäude eingegliedert, ist der Feuerwehranteil beitragsberechtigt.
 
@@ -165,7 +165,7 @@ als Verordnung:[^2]
 
 ###### Art. 16 Gemeinsames Depot
 
-<sup>1</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann den Beitrag um höchstens 50 Prozent erhöhen, wenn mehrere politische Gemeinden ein Feuerwehrdepot für den gemeinsamen Betrieb erstellen.
+<sup>1</sup> Der Verwaltungsrat der Gebäudeversicherung kann den Beitrag um höchstens 50 Prozent erhöhen, wenn mehrere politische Gemeinden ein Feuerwehrdepot für den gemeinsamen Betrieb erstellen.\*
 
 <sup>2</sup> Sie kann den Beitrag um höchstens 50 Prozent herabsetzen, wenn eine Gemeinde ein eigenes Feuerwehrdepot erstellt, obwohl ein gemeinsamer Betrieb des Depots zusammen mit anderen politischen Gemeinden zweckmässig wäre. Die gesuchstellende Gemeinde hat nachzuweisen, dass der Betrieb eines gemeinsamen Depots nicht zweckmässig ist.
 
@@ -183,7 +183,7 @@ als Verordnung:[^2]
 
 ###### Art. 19 Gemeinsame Anlage
 
-<sup>1</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann den Beitrag um höchstens 50 Prozent erhöhen, wenn mehrere politische Gemeinden Anlagen oder Einrichtungen für den gemeinsamen Betrieb erstellen oder beschaffen.
+<sup>1</sup> Der Verwaltungsrat der Gebäudeversicherung kann den Beitrag um höchstens 50 Prozent erhöhen, wenn mehrere politische Gemeinden Anlagen oder Einrichtungen für den gemeinsamen Betrieb erstellen oder beschaffen.\*
 
 <sup>2</sup> Sie kann den Beitrag um höchstens 50 Prozent herabsetzen, wenn eine Gemeinde eigene Anlagen erstellt oder eigene Einrichtungen beschafft, obwohl ein gemeinsamer Betrieb der Anlagen oder Einrichtungen zusammen mit anderen politischen Gemeinden zweckmässig wäre. Die gesuchstellende politische Gemeinde hat nachzuweisen, dass der Betrieb gemeinsamer Anlagen oder Einrichtungen nicht zweckmässig ist.
 
@@ -191,9 +191,9 @@ als Verordnung:[^2]
 
 ###### Art. 20 Berechtigung
 
-<sup>1</sup> Beitragsberechtigt sind die Kosten für die Beschaffung von Feuerwehrfahrzeugen, die dem von der Verwaltungskommission der Gebäudeversicherungsanstalt erlassenen Konzept «Handbuch Feuerwehrfahrzeuge» entsprechen. Darin werden Fahrzeugtypen, Gewichtsklassen, Motorisierung, technische Ausstattung und Feuerwehrausrüstung standardisiert.
+<sup>1</sup> Beitragsberechtigt sind die Kosten für die Beschaffung von Feuerwehrfahrzeugen, die dem vom Verwaltungsrat der Gebäudeversicherung erlassenen Konzept «Handbuch Feuerwehrfahrzeuge» entsprechen. Darin werden Fahrzeugtypen, Gewichtsklassen, Motorisierung, technische Ausstattung und Feuerwehrausrüstung standardisiert.\*
 
-<sup>2</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt legt jährlich je Fahrzeugtyp den für die Beitragsberechtigung anrechenbaren Höchstpreis fest.
+<sup>2</sup> Der Verwaltungsrat der Gebäudeversicherung legt jährlich je Fahrzeugtyp den für die Beitragsberechtigung anrechenbaren Höchstpreis fest.\*
 
 <sup>3</sup> An Betriebs-, Unterhalts- und individuelle Nachrüstungskosten werden keine Beiträge ausgerichtet.
 
@@ -216,7 +216,7 @@ als Verordnung:[^2]
 
 ###### Art. 22 Gemeinsame Beschaffung
 
-<sup>1</sup> Die Verwaltungskommission der Gebäudeversicherungsanstalt kann die Beiträge um höchstens 50 Prozent erhöhen, wenn mehrere politische Gemeinden ein Fahrzeug für den gemeinsamen Einsatz anschaffen.
+<sup>1</sup> Der Verwaltungsrat der Gebäudeversicherung kann die Beiträge um höchstens 50 Prozent erhöhen, wenn mehrere politische Gemeinden ein Fahrzeug für den gemeinsamen Einsatz anschaffen.\*
 
 <sup>2</sup> Sie kann den Beitrag um höchstens 50 Prozent herabsetzen, wenn eine politische Gemeinde ein eigenes Fahrzeug beschafft, obwohl ein gemeinsamer Einsatz des Fahrzeuges zusammen mit anderen politischen Gemeinden zweckmässig wäre. Die gesuchstellende politische Gemeinde hat nachzuweisen, dass die Beschaffung eines gemeinsamen Fahrzeuges nicht zweckmässig ist.
 
@@ -250,13 +250,13 @@ als Verordnung:[^2]
 
 ###### Art. 26 Gesuch
 
-<sup>1</sup> Beitragsgesuche sind vor Bestellung, Auftragserteilung oder Arbeitsbeginn der Gebäudeversicherungsanstalt einzureichen.
+<sup>1</sup> Beitragsgesuche sind vor Bestellung, Auftragserteilung oder Arbeitsbeginn der Gebäudeversicherung einzureichen.\*
 
 <sup>2</sup> Dem Gesuch sind die notwendigen Angaben über die technischen Grundlagen sowie ein Kostenvoranschlag beizulegen.
 
 ###### Art. 27 Zusicherung
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt stellt die beitragsberechtigten Kosten fest und sichert Beiträge nach Massgabe der verfügbaren Mittel zu.
+<sup>1</sup> Die Gebäudeversicherung stellt die beitragsberechtigten Kosten fest und sichert Beiträge nach Massgabe der verfügbaren Mittel zu.\*
 
 <sup>2</sup> Die Zusicherung wird befristet. Auf Antrag kann sie verlängert werden.
 
@@ -276,7 +276,7 @@ als Verordnung:[^2]
 
 ###### Art. 30 Übergangsbestimmung
 
-<sup>1</sup> Beitragsgesuche, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses bei der Gebäudeversicherungsanstalt hängig sind, werden nach bisherigem Recht abgeschlossen.
+<sup>1</sup> Beitragsgesuche, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses bei der Gebäudeversicherung hängig sind, werden nach bisherigem Recht abgeschlossen.\*
 
 ###### Art. 31 Vollzugsbeginn
 
@@ -289,12 +289,44 @@ nGS 42–27
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42–27 | 21.11.2006 | 01.01.2007 |
+| Art. 1, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 2, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 5, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 8, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 9, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 10, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 13, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 14, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 16, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 19, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 20, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 20, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 22, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 26, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 27, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 30, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 21.11.2006 | 01.01.2007 | Erlass | Grunderlass | 42–27 |
+| 17.05.2016 | 01.06.2016 | Art. 1, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 2, Abs. 2 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 5, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 8, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 9, Abs. 2 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 10, Abs. 3 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 13, Abs. 3 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 14, Abs. 3 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 16, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 19, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 20, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 20, Abs. 2 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 22, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 26, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 27, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 30, Abs. 1 | geändert | 2016-055 |
 
 [^1]: sGS 873.1.
 [^2]: In Vollzug ab 1. Januar 2007.
