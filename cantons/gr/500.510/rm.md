@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.510"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über Arzneimittel und Medizinprodukte"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52168/rm"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/52169/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9831"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinaziun tar la lescha introductiva tar la lescha federala
 davart ils medicaments ed ils products medicinals
 (ordinaziun tar la lescha introductiva tar la lescha davart
 ils products terapeutics; OtLItLPTer)
-dals 21-12-2010 (versiun dals 01-01-2011)
+dals 21-12-2010 (versiun dals 01-06-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala dals 18 da matg/14 da settember
 20031)
@@ -111,6 +111,16 @@ Persuna che ha la responsabladad professiunala
 1
 Il num da la persuna che ha la responsabladad professiunala sto esser inditgà a
 l'entrada dal manaschi.
+Art. 9a *
+Premissas per far vaccinaziuns
+1
+Per far vaccinaziuns sto l'apoteca avair in sectur separà localmain ed acusticamain,
+al qual ins n'ha nagina vista da l'exteriur ed il qual cuntegna in giaschaditsch u ina
+sutga da giaschair. Las reglas enconuschentas generalmain da l'igiena ston vegnir
+observadas.
+2
+Ultra da quai sto l'apoteca avair in concept per cas d'urgenza ed in equipament per
+cas d'urgenza.
 
 3. Experiments clinics cun medicaments
 Art. 10
@@ -128,68 +138,81 @@ Cumissiun extrachantunala d'etica
 Il departament po er declerar ina cumissiun d'etica d'in auter chantun sco
 cumpetenta per il Grischun.
 
+1)
+
+CS 812.214.2
+
+3
+
+500.510
 4. Disposiziuns finalas
 Art. 12
 
-Aboliziun e midada dal dretg vertent 2)
+Aboliziun e midada dal dretg vertent 1)
 
 Art. 13
 Entrada en vigur
 1
-Questa ordinaziun entra en vigur 3) ensemen cun la lescha introductiva tar la lescha
-federala davart ils medicaments ed ils products medicinals 4).
+Questa ordinaziun entra en vigur 2) ensemen cun la lescha introductiva tar la lescha
+federala davart ils medicaments ed ils products medicinals 3).
 
 1)
 2)
 3)
-4)
 
-CS 812.214.2
+4
+
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 1. da schaner 2011
 DG 500.500
-
-3
 
 500.510
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 21-12-2010
-
-4
+17-05-2016
 
 Entrada en vigur
 01-01-2011
+01-06-2016
 
 Element
 relasch
+Art. 9a
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
--
+2016-009
+
+5
 
 500.510
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 9a
+
+6
 
 Conclus
 21-12-2010
+17-05-2016
 
 Entrada en vigur
 01-01-2011
+01-06-2016
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
--
-
-5
+2016-009
 
 500.510-A1
 
