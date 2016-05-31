@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211.1"
 title: "Direktionsverordnung über die Verwaltung und Archivierung von Unterlagen der Staatskanzlei"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/133437/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/242717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23781"
 format: "pdf"
 ---
@@ -16,41 +16,34 @@ format: "pdf"
 Ordonnance de Direction
 sur la gestion et l’archivage des documents à la Chancellerie d’Etat
 (ODArch CHA)
-du 12.11.2012 (état au 01.07.2015)
+du 12.11.2012 (état au 01.06.2016)
 
 La Chancellerie d’Etat du canton de Berne,
-vu l’article 9, alinéa 2 de la loi du 31 mars 2009 sur l’archivage (LArch) 1) et
-l’article 12 de l’ordonnance du 4 novembre 2009 sur l’archivage (OArch) 2),
+vu l’article 9, alinéa 2 de la loi du 31 mars 2009 sur l’archivage (LArch) 1) et l’article 12 de l’ordonnance du 4 novembre 2009 sur l’archivage (OArch)2),
 arrête:
 
 1 Généralités
 Art. 1
 Objet et champ d’application
 1
-La présente ordonnance règle la gestion et l'archivage des documents des
-offices et des services de la Chancellerie d'Etat. *
+La présente ordonnance règle la gestion et l'archivage des documents des offices et des services de la Chancellerie d'Etat. *
 2
 
-Elle s’applique aux documents sur support papier et aux documents
-électroniques. Les règles spécifiques aux différents supports de données sont
-expressément mentionnées.
+Elle s’applique aux documents sur support papier et aux documents électroniques. Les règles spécifiques aux différents supports de données sont expressément mentionnées.
 Art. 2
 Définitions
 1
-La gestion des dossiers désigne l’ensemble des processus de création,
-d’enregistrement, d’utilisation, d’administration, d’exploitation, d’élimination et
-de conservation des documents pertinents pour les affaires ainsi que des
-règles organisationnelles et techniques que cela implique.
+La gestion des dossiers désigne l’ensemble des processus de création, d’enregistrement, d’utilisation, d’administration, d’exploitation, d’élimination et de
+conservation des documents pertinents pour les affaires ainsi que des règles
+organisationnelles et techniques que cela implique.
 2
 
-Le cycle de vie des documents comprend le classement, la gestion,
-l’élimination, la conservation et l’archivage des documents d’après un schéma
-de conservation et d’élimination.
+Le cycle de vie des documents comprend le classement, la gestion, l’élimination, la conservation et l’archivage des documents d’après un schéma de
+conservation et d’élimination.
 3
 
 Les tâches administratives d’un office et d’un service sont traitées sous forme
-d’affaires. Les affaires comprennent tous les documents qui s’y rapportent
-(documents pertinents pour les affaires) et les métadonnées.
+d’affaires. Les affaires comprennent tous les documents qui s’y rapportent (documents pertinents pour les affaires) et les métadonnées.
 4
 
 1)
@@ -70,13 +63,10 @@ RSB 108.111
 Art. 3
 Documents pertinents pour une affaire
 1
-Les documents pertinents pour une affaire renferment des informations
-nécessaires à la compréhension, au traitement et à la vérifiabilité d’une affaire.
+Les documents pertinents pour une affaire renferment des informations nécessaires à la compréhension, au traitement et à la vérifiabilité d’une affaire.
 2
 
-Ils sont la propriété du canton et doivent être classés dans le dossier
-correspondant à l’affaire. Les dossiers sont gérés par l’office ou le service
-compétent.
+Ils sont la propriété du canton et doivent être classés dans le dossier correspondant à l’affaire. Les dossiers sont gérés par l’office ou le service compétent.
 3
 
 Ils sont conservés aussi longtemps que les délais légaux et l’activité l’exigent.
@@ -105,12 +95,10 @@ Art. 6
 2. Chefs et cheffes d’office
 1
 Les chefs et cheffes d’office garantissent que les documents élaborés dans le
-cadre des activités officielles ou dont ils s’occupent sont créés, gérés et
-archivés de manière structurée.
+cadre des activités officielles ou dont ils s’occupent sont créés, gérés et archivés de manière structurée.
 2
 
-Ils et elles peuvent édicter des directives d’organisation internes dans le
-règlement de l’office pour régler les tâches, les compétences, les procédures et
+Ils et elles peuvent édicter des directives d’organisation internes dans le règlement de l’office pour régler les tâches, les compétences, les procédures et
 les moyens disponibles dans leur domaine.
 Art. 7
 3. Responsables des archives courantes
@@ -121,8 +109,7 @@ Art. 8
 4. Responsables des affaires
 1
 Les responsables des affaires veillent à décrire complètement leurs affaires
-dans les instruments de recherche et à documenter minutieusement les
-affaires qui leur sont attribuées.
+dans les instruments de recherche et à documenter minutieusement les affaires qui leur sont attribuées.
 
 3
 
@@ -136,18 +123,14 @@ et l’archivage à la Chancellerie d’Etat. A ce titre, elles encadrent les of
 les services.
 2
 
-Elles mettent à disposition une personne responsable de la tenue des
-dossiers à la Chancellerie d’Etat (responsable de la tenue des dossiers).
+Elles mettent à disposition une personne responsable de la tenue des dossiers à la Chancellerie d’Etat (responsable de la tenue des dossiers).
 3
 
-Elles fixent les exigences et les normes auxquelles les systèmes
-informatiques doivent répondre pour la gestion des dossiers et l’archivage.
-Elles définissent les formats adaptés à l’archivage des données électroniques
-et des métadonnées.
+Elles fixent les exigences et les normes auxquelles les systèmes informatiques doivent répondre pour la gestion des dossiers et l’archivage. Elles définissent les formats adaptés à l’archivage des données électroniques et des
+métadonnées.
 4
 
-La mise en œuvre technique et l’exploitation des systèmes incombent au
-service informatique de la Chancellerie d’Etat ou aux tiers auxquels il fait appel.
+La mise en œuvre technique et l’exploitation des systèmes incombent au service informatique de la Chancellerie d’Etat ou aux tiers auxquels il fait appel.
 Art. 10
 Responsable de la gestion des dossiers
 1
@@ -155,17 +138,14 @@ Le ou la responsable de la tenue des dossiers gère le plan de classement et
 coordonne son développement avec les responsables des archives courantes.
 2
 
-Il ou elle examine et approuve les demandes de modification du plan de
-classement.
+Il ou elle examine et approuve les demandes de modification du plan de classement.
 3
 
-Il ou elle élabore et met à jour des directives sur la gestion des dossiers et
-vérifie leur mise en œuvre.
+Il ou elle élabore et met à jour des directives sur la gestion des dossiers et vérifie leur mise en œuvre.
 4
 
-Il ou elle veille à ce que les instruments de recherche et le plan de
-classement soient gérés et utilisés de façon uniforme au sein de la
-Chancellerie d’Etat.
+Il ou elle veille à ce que les instruments de recherche et le plan de classement soient gérés et utilisés de façon uniforme au sein de la Chancellerie
+d’Etat.
 5
 
 Il ou elle est chargé d’administrer les instruments de recherche.
@@ -177,12 +157,10 @@ Plan d’archivage
 1. Généralités
 1
 Le plan de classement utilisé à la Chancellerie d’Etat est le plan d’archivage
-harmonisé, obligatoire pour toute la Chancellerie d’Etat. Il s’applique aux
-documents papier comme aux documents électroniques.
+harmonisé, obligatoire pour toute la Chancellerie d’Etat. Il s’applique aux documents papier comme aux documents électroniques.
 2
 
-Il sert de base au classement et à l’organisation des documents. C’est
-également un instrument de conduite pour la gestion des affaires.
+Il sert de base au classement et à l’organisation des documents. C’est également un instrument de conduite pour la gestion des affaires.
 
 152.211.1
 
@@ -203,16 +181,13 @@ simple, univoque, adéquate, stable et extensible que possible.
 2
 
 Le plan de classement est périodiquement adapté aux nouvelles réalités.
-Seuls le ou la responsable de la gestion des dossiers peut procéder aux
-modifications.
+Seuls le ou la responsable de la gestion des dossiers peut procéder aux modifications.
 Art. 13
 Instruments de recherche
 1
 Pour l’enregistrement de ses documents, la Chancellerie d’Etat utilise deux
 instruments de recherche électroniques:
-a*
-
-le logiciel de contrôle électronique des affaires «Konsul» pour la gestion
+a * le logiciel de contrôle électronique des affaires «Konsul» pour la gestion
 des affaires du Conseil-exécutif et du Grand Conseil et
 b
 le système de gestion des documents et des dossiers «eDOCS».
@@ -230,18 +205,14 @@ de recherche électronique.
 Art. 14
 Interfaces d’exportation
 1
-Les services versants préparent les données qui présentent une valeur
-archivistique à leur reprise par les Archives de l’Etat et assurent la réalisation
-des interfaces d’exportation qui permettront de transférer les documents et les
-métadonnées des instruments de recherche dans la banque de données
-«scopeArchiv».
+Les services versants préparent les données qui présentent une valeur archivistique à leur reprise par les Archives de l’Etat et assurent la réalisation des
+interfaces d’exportation qui permettront de transférer les documents et les métadonnées des instruments de recherche dans la banque de données «scopeArchiv».
 
 3 Gestion des documents
 Art. 15
 Constitution des dossiers
 1
-Chaque affaire donne naissance à un dossier, qui, au besoin, peut être
-subdivisé en sous-dossiers.
+Chaque affaire donne naissance à un dossier, qui, au besoin, peut être subdivisé en sous-dossiers.
 
 5
 
@@ -254,9 +225,7 @@ Tous les documents pertinents pour les affaires doivent être déposés au fur e
 sa forme, en fait partie.
 3
 
-Grâce à des précautions organisationnelles et techniques, les documents
-pertinents pour les affaires sont classés sans ambigüité dans le plan de
-classement et enregistrés une seule fois dans le contexte de production.
+Grâce à des précautions organisationnelles et techniques, les documents pertinents pour les affaires sont classés sans ambigüité dans le plan de classement et enregistrés une seule fois dans le contexte de production.
 Art. 16
 
 Clôture des dossiers
@@ -272,15 +241,12 @@ La clôture d’un dossier peut être déclenchée automatiquement par le systè
 au bout d’un certain temps.
 3
 
-Les dossiers clos et les documents qu’ils renferment sont authentiques,
-complets, fiables, vérifiables, non modifiables et accessibles aux personnes
-autorisées.
+Les dossiers clos et les documents qu’ils renferment sont authentiques, complets, fiables, vérifiables, non modifiables et accessibles aux personnes autorisées.
 Art. 17
 2. Documents électroniques
 1
 A la clôture du dossier, le responsable des affaires convertit les documents
-électroniques dans un format adapté à l’archivage conformément aux
-directives des Archives de l’Etat.
+électroniques dans un format adapté à l’archivage conformément aux directives des Archives de l’Etat.
 2
 
 Lorsque les dossiers sont remis au dépôt de l’office ou du service, le dossier
@@ -293,15 +259,14 @@ dans un dépôt, à l’exception de l’Office des services centraux, dont chaq
 service gère son propre dépôt d’archives courantes.
 2
 
-Chaque dépôt a un ou une responsable (responsable des archives
-courantes).
+Chaque dépôt a un ou une responsable (responsable des archives courantes).
 3
 4
 
 …*
 
-Le Secrétariat général veille à la gestion et à l’archivage des documents du
-Conseil-exécutif.
+Le Secrétariat d'état-major veille à la gestion et à l’archivage des documents
+du Conseil-exécutif. *
 
 152.211.1
 
@@ -312,7 +277,6 @@ Responsables des archives courantes
 1
 Les responsables des archives courantes assurent les tâches suivantes:
 a
-
 b
 
 c
@@ -321,13 +285,9 @@ e
 f
 
 ils contrôlent que les affaires en suspens sont bien inventoriées et veillent
-à ce que les instruments de recherche soient gérés de manière
-systématique et uniforme conformément aux directives des Archives de
-l’Etat;
-ils organisent et supervisent la collecte régulière des dossiers et des
-documents des affaires terminées dans le dépôt de leur office ou de leur
-service, et indiquent précisément où se trouvent ces dossiers et
-documents;
+à ce que les instruments de recherche soient gérés de manière systématique et uniforme conformément aux directives des Archives de l’Etat;
+ils organisent et supervisent la collecte régulière des dossiers et des documents des affaires terminées dans le dépôt de leur office ou de leur
+service, et indiquent précisément où se trouvent ces dossiers et documents;
 ils enregistrent les prêts;
 ils veillent à ce que les dossiers et les documents soient classés selon le
 plan de classement de la Chancellerie d’Etat;
@@ -348,19 +308,15 @@ dix ans. Les Archives de l’Etat peuvent adopter des dispositions divergentes
 dans des cas particuliers.
 2
 
-Les documents électroniques destinés à la conservation définitive sont
-proposés aux Archives de l’Etat au plus tard cinq ans après la clôture du
-dossier.
+Les documents électroniques destinés à la conservation définitive sont proposés aux Archives de l’Etat au plus tard cinq ans après la clôture du dossier.
 Art. 21
 2. Volume et forme
 1
 Les dossiers livrés aux Archives de l’Etat sont complets et forment un bloc
-chronologique. Les documents sont proposés aux Archives de l’Etat
-accompagnés de leurs instruments de recherche et d’autres outils éventuels.
+chronologique. Les documents sont proposés aux Archives de l’Etat accompagnés de leurs instruments de recherche et d’autres outils éventuels.
 2
 
-Avant de remettre les dossiers, le service versant garantit qu’ils ont été
-nettoyés comme prévu aux articles 17 et 18.
+Avant de remettre les dossiers, le service versant garantit qu’ils ont été nettoyés comme prévu aux articles 17 et 18.
 
 7
 
@@ -370,14 +326,12 @@ Art. 22
 2. Documents papier
 1
 Les documents papier destinés à la conservation définitive sont imprimés sur
-des matériaux résistant au temps répondant à la norme ISO 9706 1).
+des matériaux résistant au temps répondant à la norme ISO 97063).
 Art. 23
 3. Responsables des archives courantes
 1
 Les responsables des archives courantes assurent le transfert des données
-de leurs archives aux Archives de l’Etat. Ils signent préalablement une
-convention de versement avec les Archives de l’Etat et concluent les accords
-nécessaires au versement.
+de leurs archives aux Archives de l’Etat. Ils signent préalablement une convention de versement avec les Archives de l’Etat et concluent les accords nécessaires au versement.
 Art. 24
 Elimination
 1
@@ -385,18 +339,14 @@ L’élimination de documents pertinents pour les affaires requiert l’autorisa
 des Archives de l’Etat.
 2
 
-Les documents qui ne sont pas destinés à la conservation définitive sont
-détruits à l’expiration des délais prévus.
+Les documents qui ne sont pas destinés à la conservation définitive sont détruits à l’expiration des délais prévus.
 3
 
-Lorsque des documents pertinents pour les affaires sont éliminés, les
-responsables des archives courantes rédigent un rapport qui contient, outre la
-date de l’élimination, des informations sur le contenu, le volume et la période
-des documents détruits.
+Lorsque des documents pertinents pour les affaires sont éliminés, les responsables des archives courantes rédigent un rapport qui contient, outre la date de
+l’élimination, des informations sur le contenu, le volume et la période des documents détruits.
 4
 
-Le rapport sur l’élimination de documents empêche la reconstitution de
-données personnelles.
+Le rapport sur l’élimination de documents empêche la reconstitution de données personnelles.
 Art. 25
 Supports d’archivage
 1
@@ -409,13 +359,11 @@ règlent les exceptions.
 Art. 26
 Archivage de documents électroniques
 1
-Les documents issus de domaines d’activité traités complètement
-électroniquement sont archivés de manière durable sur support électronique
-dans la mesure où les documents et les instruments de recherche répondent
-aux standards techniques et aux exigences minimales de la gestion et de
-l’archivage des documents.
+Les documents issus de domaines d’activité traités complètement électroniquement sont archivés de manière durable sur support électronique dans la
+mesure où les documents et les instruments de recherche répondent aux standards techniques et aux exigences minimales de la gestion et de l’archivage
+des documents.
 
-1)
+3)
 
 http://www.iso.org
 
@@ -431,8 +379,7 @@ papier ou sur support électronique.
 3
 
 Le service versant conserve les dossiers et les documents ayant une valeur
-archivistique dans les systèmes de gestion électronique des documents
-jusqu’à ce que les Archives de l’Etat confirment que la collecte a réussi.
+archivistique dans les systèmes de gestion électronique des documents jusqu’à ce que les Archives de l’Etat confirment que la collecte a réussi.
 4
 
 L’apparition de nouvelles technologies n’altère pas l’archivage des dossiers et
@@ -445,9 +392,8 @@ Art. 27
 Vérification
 1
 Le ou la responsable de la gestion des dossiers veille à ce que le respect des
-processus de gestion et d’archivage des dossiers et des documents soit
-régulièrement contrôlé et s’assure que les prescriptions et les instructions y
-référant soient constamment mises à jour.
+processus de gestion et d’archivage des dossiers et des documents soit régulièrement contrôlé et s’assure que les prescriptions et les instructions y référant
+soient constamment mises à jour.
 
 5 Entrée en vigueur
 Art. 28
@@ -468,13 +414,14 @@ Décision
 13.05.2015
 13.05.2015
 13.05.2015
+13.04.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.07.2015
 01.07.2015
 01.07.2015
+01.06.2016
 
 Elément
 
@@ -486,16 +433,19 @@ Texte législatif
 Art. 1 al. 1
 Art. 13 al. 1, a
 Art. 18 al. 3
+Art. 18 al. 4
 
 première version
 modifié
 modifié
 abrogé
+modifié
 
 12-106
 15-43
 15-43
 15-43
+16-031
 
 152.211.1
 
@@ -510,18 +460,20 @@ Texte législatif
 Art. 1 al. 1
 Art. 13 al. 1, a
 Art. 18 al. 3
+Art. 18 al. 4
 
 12.11.2012
 13.05.2015
 13.05.2015
 13.05.2015
+13.04.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.07.2015
 01.07.2015
 01.07.2015
+01.06.2016
 
 Modification
 
@@ -531,8 +483,10 @@ première version
 modifié
 modifié
 abrogé
+modifié
 
 12-106
 15-43
 15-43
 15-43
+16-031

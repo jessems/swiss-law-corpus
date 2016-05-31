@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211.1"
 title: "Direktionsverordnung über die Verwaltung und Archivierung von Unterlagen der Staatskanzlei"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/133437/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/242717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23781"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Verwaltung und Archivierung von Unterlagen der Staatskanzlei
 (ArchDV STA)
-vom 12.11.2012 (Stand 01.07.2015)
+vom 12.11.2012 (Stand 01.06.2016)
 
 Die Staatskanzlei des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2 des Gesetzes vom 31. März 2009 über die Archivierung (ArchG)1) und Artikel 12 der Verordnung vom 4. November 2009
@@ -187,9 +187,7 @@ Art. 13
 Findmittel
 1
 Die Staatskanzlei benützt für die Registratur ihrer Unterlagen zwei elektronische Findmittel:
-a*
-
-die elektronische Geschäftskontrolle «Konsul» für die Verwaltung der Regierungsrats- und Grossratsgeschäfte und
+a * die elektronische Geschäftskontrolle «Konsul» für die Verwaltung der Regierungsrats- und Grossratsgeschäfte und
 b
 das Dokumenten- und Records-Managementsystem «eDOCS».
 2
@@ -244,7 +242,8 @@ Art. 17
 2. Elektronische Unterlagen
 1
 Elektronische Unterlagen werden beim Abschluss oder Abbruch des Dossiers
-durch die Geschäftsverantwortlichen in die gemäss den Weisungen des Staatsarchivs archivtauglichen Formate konvertiert.
+durch die Geschäftsverantwortlichen in die gemäss den Weisungen des
+Staatsarchivs archivtauglichen Formate konvertiert.
 2
 
 Mit der Übergabe der Dossiers an die Ablage des Amtes oder der Dienststelle
@@ -268,7 +267,7 @@ oder Registraturverantwortlicher) zu bezeichnen.
 
 4
 
-Das Generalsekretariat sorgt für die Verwaltung und die Archivierung der Unterlagen des Regierungsrates.
+Die Stabsabteilung sorgt für die Verwaltung und die Archivierung der Unterlagen des Regierungsrates. *
 Art. 19
 Registraturverantwortliche
 1
@@ -313,12 +312,12 @@ Die Dossiers sind dem Staatsarchiv vollständig und in zeitlich abgeschlossenen 
 
 2
 
-Vor der Übergabe stellt die abliefernde Stelle sicher, dass die in Artikel 16 und
-17 vorgesehene Bereinigung vorgenommen worden ist.
+Vor der Übergabe stellt die abliefernde Stelle sicher, dass die in Artikel 16
+und 17 vorgesehene Bereinigung vorgenommen worden ist.
 Art. 22
 2. Papierunterlagen
 1
-Für Unterlagen auf Papier, die dauernd archiviert werden müssen, sind alterungsbeständige Beschreibstoffe gemäss Norm ISO 97061) zu verwenden.
+Für Unterlagen auf Papier, die dauernd archiviert werden müssen, sind alterungsbeständige Beschreibstoffe gemäss Norm ISO 97063) zu verwenden.
 Art. 23
 3. Registraturverantwortliche
 1
@@ -354,7 +353,7 @@ Archivierung von elektronischen Unterlagen
 1
 Unterlagen aus vollständig elektronisch geführten Geschäftsbereichen werden auch elektronisch dauerhaft archiviert, sofern die Unterlagen und die Findmittel die fachlichen Standards und Minimalanforderungen zur Verwaltung und
 Archivierung von Unterlagen erfüllen.
-1)
+3)
 
 http://www.iso.org
 
@@ -404,30 +403,35 @@ Beschluss
 13.05.2015
 13.05.2015
 13.05.2015
+13.04.2016
 
 Inkrafttreten
 01.01.2013
 01.07.2015
 01.07.2015
 01.07.2015
+01.06.2016
 
 Element
 Erlass
 Art. 1 Abs. 1
 Art. 13 Abs. 1, a
 Art. 18 Abs. 3
+Art. 18 Abs. 4
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 12-106
 15-43
 15-43
 15-43
+16-031
 
 152.211.1
 
@@ -439,27 +443,32 @@ Erlass
 Art. 1 Abs. 1
 Art. 13 Abs. 1, a
 Art. 18 Abs. 3
+Art. 18 Abs. 4
 
 Beschluss
 12.11.2012
 13.05.2015
 13.05.2015
 13.05.2015
+13.04.2016
 
 Inkrafttreten
 01.01.2013
 01.07.2015
 01.07.2015
 01.07.2015
+01.06.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 12-106
 15-43
 15-43
 15-43
+16-031
