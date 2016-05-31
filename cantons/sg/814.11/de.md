@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "814.11"
 title: "Verordnung über die Durchführung der Grundstückschätzung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/814.11/versions/1195/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/814.11/versions/2105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16136"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Durchführung der Grundstückschätzung
 
 (VGS)
 
-vom 05.12.2000 (Stand 01.01.2001)
+vom 05.12.2000 (Stand 01.06.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -29,7 +29,7 @@ als Verordnung:[^4]
 
 ###### Art. 1 Schätzungsobjekt
 
-<sup>1</sup> Als Schätzungsobjekt nach Art. 2 lit. b des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 2000[^5] gelten auch die bei der Gebäudeversicherungsanstalt freiwillig versicherten Gebäude.[^6]
+<sup>1</sup> Als Schätzungsobjekt nach Art. 2 lit. b des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 2000[^5] gelten auch die bei der Gebäudeversicherung freiwillig versicherten Gebäude.[^6]\*
 
 ###### Art. 2 Einteilung der Grundstücke
 
@@ -39,11 +39,11 @@ als Verordnung:[^4]
 
 # (2.) II. Organisation
 
-###### Art. 3 Gebäudeversicherungsanstalt
+###### Art. 3 Gebäudeversicherung\*
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt führt die Grundstückschätzung durch.[^9]
+<sup>1</sup> Die Gebäudeversicherung führt die Grundstückschätzung durch.[^9]\*
 
-<sup>2</sup> Das Finanzdepartement schliesst mit der Gebäudeversicherungsanstalt eine Vereinbarung ab, welche die zu erbringenden Leistungen bezeichnet sowie die Rechte und Pflichten der beteiligten staatlichen Stellen regelt.
+<sup>2</sup> Das Finanzdepartement schliesst mit der Gebäudeversicherung eine Vereinbarung ab, welche die zu erbringenden Leistungen bezeichnet sowie die Rechte und Pflichten der beteiligten staatlichen Stellen regelt.\*
 
 ###### Art. 4 Fachdienst für Grundstückschätzung
 
@@ -57,9 +57,9 @@ als Verordnung:[^4]
 - d) Vertretung der Schätzer in besonderen Fällen;
 - e) Regelung der Freigabe der Schätzungswerte an die eröffnende Stelle;
 - f) Erteilung von Fachauskünften;
-- g) Unterstützung von Steueramt und Gebäudeversicherungsanstalt in Rechtsmittelverfahren betreffend Schätzungswerte.
+- g)\* Unterstützung von Steueramt und Gebäudeversicherung in Rechtsmittelverfahren betreffend Schätzungswerte.
 
-<sup>3</sup> Die Gebäudeversicherungsanstalt stellt das Fachdienstpersonal an. Die Wahl des Leiters bedarf der Genehmigung des Finanzdepartementes.
+<sup>3</sup> Die Gebäudeversicherung stellt das Fachdienstpersonal an. Die Wahl des Leiters bedarf der Genehmigung des Finanzdepartementes.\*
 
 ###### Art. 5 Schätzer
 
@@ -67,7 +67,7 @@ als Verordnung:[^4]
 
 <sup>2</sup> Für die Schätzung eines landwirtschaftlichen Grundstücks wird eine Fachperson für landwirtschaftliche Schätzungen beigezogen, die teilzeitlich und nach Privatrecht angestellt wird.
 
-<sup>3</sup> Die Gebäudeversicherungsanstalt stellt die Schätzer an.
+<sup>3</sup> Die Gebäudeversicherung stellt die Schätzer an.\*
 
 ###### Art. 6 Grundbuchverwalter
 
@@ -82,7 +82,7 @@ als Verordnung:[^4]
 - e) Teilnahme an der Besichtigung der Schätzungsobjekte;
 - f) Führung des Schätzungsprotokolls;
 - g) Übermittlung der erforderlichen Angaben zur Grundstückschätzung an den Fachdienst für Grundstückschätzung;
-- h) Eröffnung der Versicherungswerte[^11] im Auftrag der Gebäudeversicherungsanstalt;
+- h)\* Eröffnung der Versicherungswerte[^11] im Auftrag der Gebäudeversicherung;
 - i) Auskunftserteilung an den Eigentümer in Absprache mit dem Schätzer.
 
 # (3.) III. Verfahren
@@ -125,15 +125,15 @@ als Verordnung:[^4]
 
 ###### Art. 13 Staat
 
-<sup>1</sup> Die Gebäudeversicherungsanstalt führt über den ihr im Zusammenhang mit der Durchführung der Grundstückschätzung entstehenden Aufwand eine separate Rechnung.
+<sup>1</sup> Die Gebäudeversicherung führt über den ihr im Zusammenhang mit der Durchführung der Grundstückschätzung entstehenden Aufwand eine separate Rechnung.\*
 
 <sup>2</sup> Der Staat trägt die anteilmässigen Kosten für die Schätzung der Steuerwerte[^15]. Hierzu leistet er eine jährliche Pauschalentschädigung im Rahmen des mit dem Staatsvoranschlag zur Verfügung gestellten Kredites.
 
 ###### Art. 14 Politische Gemeinde
 
-<sup>1</sup> Die jährliche Entschädigung der Gebäudeversicherungsanstalt[^16] an die politischen Gemeinden richtet sich nach dem Aufwand, der den Gemeinden für die Erfüllung der Aufgaben nach Art. 6 dieser Verordnung entsteht. Der anteilmässige Nutzen aus der Verwendung der Schätzungswerte für eigene Zwecke kann berücksichtigt werden.
+<sup>1</sup> Die jährliche Entschädigung der Gebäudeversicherung[^16] an die politischen Gemeinden richtet sich nach dem Aufwand, der den Gemeinden für die Erfüllung der Aufgaben nach Art. 6 dieser Verordnung entsteht. Der anteilmässige Nutzen aus der Verwendung der Schätzungswerte für eigene Zwecke kann berücksichtigt werden.\*
 
-<sup>2</sup> Ausgerichtet wird eine Pauschalentschädigung nach Massgabe der Anzahl geschätzter Grundstücke. Ausnahmsweise kann eine Entschädigung nach Aufwand ausgerichtet werden. Die Regierung legt die Ansätze auf Antrag der Gebäudeversicherungsanstalt fest.
+<sup>2</sup> Ausgerichtet wird eine Pauschalentschädigung nach Massgabe der Anzahl geschätzter Grundstücke. Ausnahmsweise kann eine Entschädigung nach Aufwand ausgerichtet werden. Die Regierung legt die Ansätze auf Antrag der Gebäudeversicherung fest.\*
 
 ###### Art. 15 Gebühren
 
@@ -177,12 +177,34 @@ nGS 36–23
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 36–23 | 05.12.2000 | 01.01.2001 |
+| Art. 1, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 3 | Artikeltitel geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 3, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 3, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 4, Abs. 2, g) | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 4, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 5, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 6, Abs. 2, h) | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 13, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 14, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 14, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 05.12.2000 | 01.01.2001 | Erlass | Grunderlass | 36–23 |
+| 17.05.2016 | 01.06.2016 | Art. 1, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 3 | Artikeltitel geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 3, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 3, Abs. 2 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 4, Abs. 2, g) | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 4, Abs. 3 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 5, Abs. 3 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 6, Abs. 2, h) | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 13, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 14, Abs. 1 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 14, Abs. 2 | geändert | 2016-055 |
 
 [^1]: sGS 814.1.
 [^2]: sGS 811.1.
