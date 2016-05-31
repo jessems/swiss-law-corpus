@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.13"
 title: "Verordnung über die Blitzschutzkontrolle"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.13/versions/506/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.13/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16373"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Blitzschutzkontrolle
 
-vom 21.12.2010 (Stand 01.01.2011)
+vom 21.12.2010 (Stand 01.06.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -57,7 +57,7 @@ als Verordnung:[^2]
 - b) die Vor- und Nachbereitung von Prüfung und Begutachtung;
 - c) der Arbeitsweg.
 
-<sup>3</sup> Das Finanzdepartement legt die Stundenansätze fest.
+<sup>3</sup> Der Verwaltungsrat der Gebäudeversicherung legt die Stundenansätze fest.\*
 
 ###### Art. 5 b) nach Pauschale
 
@@ -67,7 +67,7 @@ als Verordnung:[^2]
 - b) Abendsitzungen;
 - c) die Benützung von privater Büroinfrastruktur, soweit sie zur Ausübung der Tätigkeiten der Blitzschutzkontrolle benötigt wird.
 
-<sup>2</sup> Das Finanzdepartement legt die Ansätze fest.
+<sup>2</sup> Der Verwaltungsrat der Gebäudeversicherung legt die Ansätze fest.\*
 
 ###### Art. 6 c) Spesenvergütung
 
@@ -100,12 +100,16 @@ nGS 46–35
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–35 | 21.12.2010 | 01.01.2011 |
+| Art. 4, Abs. 3 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 5, Abs. 2 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 21.12.2010 | 01.01.2011 | Erlass | Grunderlass | 46–35 |
+| 17.05.2016 | 01.06.2016 | Art. 4, Abs. 3 | geändert | 2016-055 |
+| 17.05.2016 | 01.06.2016 | Art. 5, Abs. 2 | geändert | 2016-055 |
 
 [^1]: sGS 871.1.
 [^2]: In Vollzug ab 1. Januar 2011.
