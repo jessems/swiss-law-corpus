@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.13"
 title: "Verordnung über die Blitzschutzkontrolle"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80882/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/185075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16373"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Blitzschutzkontrolle
-vom 21. Dezember 2010 (Stand 1. Januar 2011)
+vom 21. Dezember 2010 (Stand 1. Juni 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -71,8 +71,9 @@ Art. 3
 b) Beschaffung der Geräte
 
 Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure beschaffen die für die
-Prüfung und die Begutachtung erforderlichen Geräte selber und auf eigene Kosten,
-soweit ihnen diese nicht vom Amt für Feuerschutz zur Verfügung gestellt werden.
+Prüfung und die Begutachtung erforderlichen Geräte selber und auf eigene
+Kosten, soweit ihnen diese nicht vom Amt für Feuerschutz zur Verfügung gestellt
+werden.
 1
 
 Art. 4
@@ -92,7 +93,7 @@ c) der Arbeitsweg.
 
 3
 
-Das Finanzdepartement legt die Stundenansätze fest.
+Der Verwaltungsrat der Gebäudeversicherung legt die Stundenansätze fest.*
 
 Art. 5
 
@@ -107,13 +108,13 @@ Tätigkeiten der Blitzschutzkontrolle benötigt wird.
 
 2
 
-Das Finanzdepartement legt die Ansätze fest.
+Der Verwaltungsrat der Gebäudeversicherung legt die Ansätze fest.*
 
 Art. 6
 
 c) Spesenvergütung
 
-Die Entschädigung der Spesen richtet sich nach den für das Staatspersonal geltenden Bestimmungen über die Spesenvergütung.5
+Die Entschädigung der Spesen richtet sich nach den für das Staatspersonal geltenden Bestimmungen über die Spesenvergütung. 5
 1
 
 Art. 7
@@ -127,17 +128,18 @@ Feuerschutz in der Regel vierteljährlich Rechnung.
 Blitzschutzkontrolleurinnen und Blitzschutzkontrolleure stellen für Arbeitsleistungen von Hilfspersonen dem Amt für Feuerschutz gesondert Rechnung.
 2
 
+Art. 8
 5
+6
 
 2
 
-Spesenverordnung, sGS 143.6.
-
-871.13
-Art. 8
-
 6
 
+Spesenverordnung, sGS 143.6.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+871.13
 Art. 9
 
 b) Aufhebung bisherigen Rechts
@@ -157,7 +159,6 @@ Blitzschutzkontrolleure vom 21. April 19708 entschädigt.
 Art. 11
 1
 
-6
 7
 8
 
@@ -165,7 +166,6 @@ d) Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 37–18 (sGS 871.13).
 nGS 37–18 (sGS 871.13).
 
@@ -176,29 +176,53 @@ nGS 37–18 (sGS 871.13).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 4, Abs. 3
+Art. 5, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 nGS-Fundstelle
 46–35
+2016-055
+2016-055
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 21.12.2010
+17.05.2016
+17.05.2016
+
+Vollzugsbeginn
 01.01.2011
+01.06.2016
+01.06.2016
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+nGS-Fundstelle
+46–35
+2016-055
+2016-055
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 21.12.2010
-01.01.2011
+17.05.2016
+17.05.2016
 
 4
 
+Vollzugsbeginn
+01.01.2011
+01.06.2016
+01.06.2016
+
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–35
+Art. 4, Abs. 3
+Art. 5, Abs. 2
