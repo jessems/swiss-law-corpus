@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2014-11-26"
-source: "https://www.lexfind.ch/tolv/76891/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/76902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 131.11
 
 Geschäftsreglement des Kantonsrates*
-vom 24. Oktober 1979 (Stand 26. November 2014)
+vom 24. Oktober 1979 (Stand 1. Juni 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat den Bericht des Büros und der Fraktionspräsidenten 1 vom 21. April 19772 und
@@ -76,8 +76,8 @@ d) …
 e) dem Finanzreferendum unterstehende Kantonsratsbeschlüsse;
 f)* Genehmigung von Erlassen sowie von Regierungsbeschlüssen über Abschluss
 und Kündigung von zwischenstaatlichen Vereinbarungen mit Verfassungsund Gesetzesrang;
-g) einfache Kantonsratsbeschlüsse über Voranschlag und Rechnung des Staates
-sowie über andere Gegenstände, für die der Kantonsrat abschliessend zuständig ist;
+g)* einfache Kantonsratsbeschlüsse über Budget und Rechnung des Staates sowie
+über andere Gegenstände, für die der Kantonsrat abschliessend zuständig ist;
 h) übrige Beschlüsse, insbesondere über:
 1. Gültigkeit der Kantonsratswahlen,
 2. Stellungnahme zu Berichten der Regierung, der selbständigen Anstalten
@@ -152,33 +152,37 @@ b) setzt das Geschäftsverzeichnis der Sessionen nach Anhören der Regierung
 fest;
 c) wählt Mitglieder und Präsidenten der Kommissionen, soweit sie nicht vom
 Kantonsrat gewählt werden;
-cbis) genehmigt die Wahl des Leiters des parlamentarischen Kommissionsdienstes;
+cbis)* wählt auf Antrag des Staatssekretärs die Leiterin oder den Leiter der Parlamentsdienste und legt vorgängig das entsprechende Wahlverfahren fest;
 cter) bezeichnet bei vom Kantonsrat eingereichten Standesinitiativen die Vertretung für die Anhörung durch die zuständige Kommission der eidgenössischen
 Räte;8
-quater
-c *genehmigt die Wahl der Leiterin oder des Leiters der kantonalen Fachstelle
+cquater*genehmigt die Wahl der Leiterin oder des Leiters der kantonalen Fachstelle
 für Datenschutz bzw. die Auflösung des Dienstverhältnisses;
 d) legt das Reglement aus und überwacht dessen Anwendung;
 e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
-g) bereitet den Abschnitt «Kantonsrat» des Staatsvoranschlags vor und überwacht diese Ausgaben.
+g)* bereitet den Abschnitt «Kantonsrat» des Budgets vor und überwacht diese
+Ausgaben;
+h)* vereinbart mit dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
 1
 
 2
 
-Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden.
-
-Das Präsidium erlässt unter Zuzug des Präsidenten der vorberatenden Kommission die erläuternden Berichte für Volksabstimmungen, soweit der Kantonsrat im
-Einzelfall nichts anderes beschliesst.
-3
-
 8
 
+Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden.
 Art. 116 Abs. 4 des BG über die Bundesversammlung vom 13. Dezember 2002, SR 171.10.
 
 3
 
 131.11
+Das Präsidium erlässt unter Zuzug des Präsidenten der vorberatenden Kommission die erläuternden Berichte für Volksabstimmungen, soweit der Kantonsrat im
+Einzelfall nichts anderes beschliesst.
+3
+
+Das Präsidium beantragt dem Kantonsrat Grösse und Zusammensetzung der
+Vertretungen in interkantonalen und internationalen parlamentarischen Gremien.*
+4
+
 Art. 8*
 1
 
@@ -231,6 +235,9 @@ Sind in einer Session zeitraubende geheime Wahlen durchzuführen, so kann das
 Präsidium zusätzliche Stimmenzählergruppen einsetzen. Nach Möglichkeit werden frühere Stimmenzähler beigezogen.
 3
 
+4
+
+131.11
 3. Kommissionen
 a) ständige Kommissionen
 Art. 12*
@@ -243,16 +250,13 @@ Bestand
 Der Kantonsrat wählt zu Beginn der Amtsdauer folgende ständige Kommissionen:
 a) …
 b) Rechtspflegekommission;
-1
-
-4
-
-131.11
 c) Staatswirtschaftliche Kommission;
 d) Finanzkommission;
-dbis) Kommission für Aussenbeziehungen;
+dbis)* …
 e) …
 f) Redaktionskommission.
+1
+
 Art. 13*
 
 …
@@ -286,6 +290,9 @@ des Kantonsrates und allfällige Kassationsbeschwerden zu treffen, tritt die Rec
 Fraktionsvorschläge zur provisorischen Behandlung zusammen.
 1
 
+5
+
+131.11
 Bei Ersatzwahlen während der Amtsdauer tritt sie nur zusammen, wenn ihr Präsident es anordnet oder wenn es vom Präsidium oder aus der Mitte des Rates ver langt wird. Im Übrigen prüft der Kommissionspräsident, ob die Ersatzwahl rechtmässig ist.
 2
 
@@ -293,9 +300,6 @@ Art. 14ter*
 
 …
 
-5
-
-131.11
 Art. 15*
 
 Staatswirtschaftliche Kommission
@@ -304,6 +308,7 @@ Die Staatswirtschaftliche Kommission prüft aufgrund der Berichte und durch
 eigene Kontrollen:
 a) die Amtsführung der Regierung, der ihr unterstellten Verwaltung und der
 selbständigen öffentlich-rechtlichen Anstalten;
+abis)* die Umsetzung von zwischenstaatlichen Vereinbarungen;
 b) die Planung der Staatstätigkeit;
 bbis) das Ergebnis des Regierungscontrollings;
 c) die Erfüllung der vom Kantonsrat der Regierung erteilten Aufträge.
@@ -316,7 +321,7 @@ Sie berät Berichte und Anträge der Regierung über Fristverlängerungen zur Be
 3
 
 Vorbehalten bleiben die Befugnisse:
-1. der Rechtspflege und der Finanzkommission sowie der Kommission für Aussenbeziehungen;
+1.* der Rechtspflege- und der Finanzkommission;
 2. einer ausnahmsweise bestellten besonderen Kommission.
 4
 
@@ -326,7 +331,7 @@ Finanzkommission
 
 Die Finanzkommission berät vor:
 a) Aufgaben- und Finanzplan;
-b) Voranschlag;
+b)* Budget;
 c) Staatsrechnung.
 1
 
@@ -335,7 +340,8 @@ kann auch zum Finanzgebaren der selbständigen öffentlich-rechtlichen Anstalten
 Stellung nehmen.
 2
 
-Sie berät andere Finanzgeschäfte vor, soweit nicht die Kommission für Aussenbeziehungen zuständig ist oder der Kantonsrat eine besondere Kommission einsetzt.
+Sie berät andere Finanzgeschäfte vor, soweit nicht der Kantonsrat eine besondere
+Kommission einsetzt.*
 3
 
 Besoldungsvorlagen werden in der Regel der Finanzkommission zugewiesen. Sie
@@ -344,52 +350,16 @@ kann hierfür erweitert werden.
 
 Art. 16bis*
 
-Kommission für Aussenbeziehungen
-a) Aufgaben
-
-Die Kommission für Aussenbeziehungen berät Vorlagen vor über:
-a) die Ausgestaltung der Ziele der Aussenbeziehungen;
-b) die Genehmigung von Abschluss, Änderung oder Kündigung einer zwischenstaatlichen Vereinbarung mit Gesetzes- oder Verfassungsrang;
-c) dem Finanzreferendum unterstehende Ausgaben aufgrund von zwischenstaatlichen Vereinbarungen;
-1
-
 6
 
+…
+
 131.11
-d) Gesetze und Berichte, welche die Aussenbeziehungen betreffen.
-2
-
-Der Kantonsrat kann ausnahmsweise eine besondere Kommission bestellen.
-
-Die Kommission für Aussenbeziehungen prüft aufgrund der Berichte und durch
-eigene Kontrollen die Amtsführung der Regierung, der ihr unterstellten Verwaltung und der selbständigen öffentlich-rechtlichen Anstalten im Bereich der Aussenbeziehungen.
-3
-
-Sie unterbreitet dem Kantonsrat Vorschläge für die Wahl seiner Vertretungen in
-interkantonalen und internationalen parlamentarischen Gremien.
-4
-
 Art. 16ter*
 
-b) Information
+…
 
-Die Kommission für Aussenbeziehungen lässt sich von der Regierung informieren über:
-a) Entwicklung und wichtige Fragen der Aussenbeziehungen;
-b) laufende Verhandlungen zu wichtigen zwischenstaatlichen Vereinbarungen.
-1
-
-Sie informiert den Kantonsrat, soweit nicht die Regierung die der Kommission
-vermittelten Informationen mit Rücksicht auf laufende Verhandlungen als vertraulich bezeichnet hat.
-2
-
-Art. 16quater* c) Anhörung
-Die Regierung hört die Kommission für Aussenbeziehungen im Hinblick auf den
-Abschluss oder die Änderung einer zwischenstaatlichen Vereinbarung mit Gesetzes- oder Verfassungsrang an.
-1
-
-Die Kommission für Aussenbeziehungen kann zuhanden der Regierung Empfehlungen abgeben.
-2
-
+Art. 16quater* …
 Art. 17*
 
 …
@@ -405,16 +375,16 @@ Dringlichkeit sofort in Vollzug setzt;
 c) Vorlagen, die ihr der Kantonsrat zur Prüfung überweist.
 1
 
-7
+2
 
-131.11
+Sie setzt sich aus einem Mitglied je Fraktion zusammen.*
+
 Art. 19*
 
 Zusammenwirken
 a) Aussprachen
 
-Die Präsidenten der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission sowie der Kommission für Aussenbeziehungen besprechen Abgrenzung und gegenseitige Ergänzung der Kommissionstätigkeit. Der Präsident des
-Kantonsrates lädt sie bei Bedarf zu einer Aussprache ein.
+Die Präsidenten der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission besprechen Abgrenzung und gegenseitige Ergänzung der Kommissionstätigkeit. Der Präsident des Kantonsrates lädt sie bei Bedarf zu einer Aussprache ein.*
 1
 
 Das Präsidium kann die Präsidenten der ständigen Kommissionen zur Besprechung gemeinsamer Fragen zusammenrufen.
@@ -441,6 +411,9 @@ Soweit dieses Reglement ein Geschäft nicht ausdrücklich einer ständigen Kommi
 mehrere Kommissionen für die Behandlung des Geschäfts in Frage kommen.
 1
 
+7
+
+131.11
 Art. 20
 
 Erneuerung
@@ -460,9 +433,6 @@ Diese Beschränkungen gelten nicht für die Redaktionskommission.
 
 …*
 
-8
-
-131.11
 b) nichtständige Kommissionen
 Art. 21*
 
@@ -501,6 +471,13 @@ d) sachverständige Dritte befragen und Gutachten einholen;
 e) Interessenvertreter anhören.
 1
 
+9
+
+8
+
+Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+
+131.11
 Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,10 so kann die Kommission Auskunftspersonen einvernehmen.
 2
 
@@ -511,16 +488,6 @@ Ergeben sich aus Vorladungen und Gutachten erhebliche Kosten, so ist die Zustimm
 
 Die Kommission ist an die Grundsätze der Gewaltentrennung gebunden.
 
-9
-10
-
-Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-Siehe auch Art. 12 Abs. 3 DG, sGS 161.3; Art. 19 Abs. 2 und 3 StP, sGS 962.1; Art. 10 Abs. 2
-VG, sGS 161.1.
-
-9
-
-131.11
 Art. 23bis*
 
 Fraktionsbeobachter
@@ -554,13 +521,20 @@ Art. 23quater* Bestellung und Erneuerung
 
 Der Kantonsrat wählt die Vertretungen zu Beginn der Amtsdauer.
 
-Er legt auf Antrag der Kommission für Aussenbeziehungen Grösse und Zusammensetzung der Vertretungen fest. Dabei berücksichtigt er Ziel und Zweck der
-Gremien.
+Er legt auf Antrag des Präsidiums Grösse und Zusammensetzung der Vertretun gen fest. Dabei berücksichtigt er Ziel und Zweck der Gremien.*
 2
 
 Die ununterbrochene Zugehörigkeit zu einer Vertretung ist auf sechs Jahre beschränkt.
 3
 
+10
+
+Siehe auch Art. 12 Abs. 3 DG, sGS 161.3; Art. 19 Abs. 2 und 3 StP, sGS 962.1; Art. 10 Abs. 2
+VG, sGS 161.1.
+
+9
+
+131.11
 4. Fraktionen
 Art. 24*
 
@@ -587,9 +561,6 @@ Der Kantonsrat legt auf Antrag des Präsidiums den Schlüssel für die Zuteilung
 der Kommissionssitze an die Fraktionen fest.
 2
 
-10
-
-131.11
 Der Präsident der vorberatenden Kommission soll in der Regel einer anderen
 Fraktion angehören als der Vorsteher des zuständigen Departementes.
 3
@@ -629,9 +600,11 @@ Gott und Eurem Gewissen verantworten möget.»
 Nach Vorlesen der Eidesformel ist bei erhobenen Schwurfingern die Schwurformel nachzusprechen: «Was mir vorgelesen wurde, schwöre ich zu tun und zu halten, so wahr mir Gott helfe.»
 2
 
+10
+
+131.11
 Der Pflichteid wird zu Beginn der Amtsdauer dem gesamten Kantonsrat unter
-dem Geläute aller Glocken der Kathedrale und der St.Laurenzen-Kirche vom Ratsmitglied, das die erste Sitzung des Kantonsrates nach einer Gesamterneuerung
-eröffnet, abgenommen.
+dem Geläute aller Glocken der Kathedrale und der St.Laurenzen-Kirche vom Ratsmitglied, das die erste Sitzung des Kantonsrates nach einer Gesamterneuerung eröffnet, abgenommen.
 3
 
 Mitglieder, die bei dieser Eidesleistung abwesend sind oder durch eine Ersatzwahl
@@ -651,9 +624,6 @@ meinen Kräften zu fördern.»
 Mitglieder, die das Gelübde leisten, haben es unterzeichnet dem Präsidenten einzureichen. Dieser gibt dem Rat davon Kenntnis.
 2
 
-11
-
-131.11
 Art. 30
 
 c) Verweigerung
@@ -688,6 +658,9 @@ e) Ausübung wichtiger politischer Ämter.
 
 Das Mitglied meldet Veränderungen laufend.
 
+11
+
+131.11
 Bevor sich das Mitglied zu Geschäften äussert, die seine Interessen unmittelbar
 berühren oder jene Dritter, zu denen es eine wesentliche persönliche oder rechtliche Beziehung hat, gibt es seine Interessenbindung bekannt.
 3
@@ -698,7 +671,7 @@ b) Register
 
 1
 
-Die Staatskanzlei führt ein Register über die Angaben der Ratsmitglieder.
+Die Parlamentsdienste führen ein Register über die Angaben der Ratsmitglieder.*
 
 2
 
@@ -715,9 +688,6 @@ nicht allgemeinverbindlichen Beschluss des Kantonsrates ein unmittelbares
 privates Interesse hat.
 1
 
-12
-
-131.11
 Art. 33
 
 Rechte
@@ -742,11 +712,7 @@ notwendig sind.
 
 Art. 35*
 
-Einführung
-
-Das Präsidium sorgt für die allgemeine Einführung neuer Mitglieder des
-Kantonsrates in die Amtstätigkeit.
-1
+…
 
 Art. 36*
 
@@ -755,6 +721,14 @@ Verantwortlichkeit
 Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. 11
 1
 
+11
+
+12
+
+Art. 366 Abs. 2 lit. a des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR
+311.0.
+
+131.11
 Der Präsident des Kantonsrates mahnt mündlich oder schriftlich Mitglieder zur
 Ordnung, die:
 a) Vorschriften des Reglementes missachten;
@@ -768,14 +742,6 @@ Verstoss eine Rüge erteilen oder das Wort entziehen. Bei besonders schwerer Ver
 Kantonsrat.
 3
 
-11
-
-Art. 366 Abs. 2 lit. a des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR
-311.0.
-
-13
-
-131.11
 6. Regierung und Verwaltung*
 Art. 37*
 
@@ -804,6 +770,9 @@ die Schwurformel nachzusprechen: «Was mir vorgelesen wurde, schwöre ich zu
 tun und zu halten, so wahr mir Gott helfe.»
 2
 
+13
+
+131.11
 Die Handgelübde-Formel lautet: «Ihr werdet geloben: die Verfassung und Gesetze
 getreulich zu halten, die Pflichten Eures Amtes mit aller Gewissenhaftigkeit, ohne
 Ansehen der Person, zu erfüllen, dafür weder Geld noch Gabe, sei es mittelbar
@@ -831,23 +800,9 @@ Die Regierung vollzieht die Beschlüsse des Kantonsrates, soweit dieses Reglemen
 nichts anderes bestimmt.
 1
 
-14
-
-131.11
 Art. 41*
 
-Departement
-
-Das zuständige Departement stellt der vorberatenden Kommission den Sekretär
-zur Verfügung.
-1
-
-Es beschafft der Kommission die verlangten Unterlagen und ist bei der Ausarbeitung von Kommissionsanträgen behilflich.
-2
-
-3
-
-Es erteilt Auskünfte an Mitglieder des Kantonsrates.
+…
 
 Art. 42*
 
@@ -871,16 +826,23 @@ Art. 43*
 Staatssekretär
 a) Aufgaben
 
-Der Staatssekretär steht dem Kantonsrat unmittelbar zur Verfügung.
+…*
 
-Er nimmt an den Sitzungen des Kantonsrates teil, steht dem Präsidenten in der
-Amtsführung zur Seite und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.12
+Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil, steht dem Präsidenten in der Amtsführung zur Seite und hat das Recht, sich in Angelegenheiten
+der Staatskanzlei an der Diskussion zu beteiligen. 12*
 2
 
 3
 
 Er hat im Präsidium beratende Stimme.
 
+12
+
+14
+
+Art. 8 Abs. 3 dieses Erlasses.
+
+131.11
 Art. 44*
 
 b) Pflichteid
@@ -889,61 +851,69 @@ Der Staatssekretär leistet den Pflichteid oder das Handgelübde vor dem Kantons
 1
 
 Art. 45*
-1
-
-Protokollführer
 
 …
 
-Die Protokollführer stehen unter unmittelbarer Aufsicht und Leitung des Staatssekretärs.
+Art. 45bis*
+
+Leiterin oder Leiter der Parlamentsdienste
+
+Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt.
+1
+
+Die Leiterin oder der Leiter der Parlamentsdienste:
+a) steht dem Kantonsrat unmittelbar zur Verfügung;
+b) ist für die Protokollführung im Kantonsrat verantwortlich;
+c) führt Geschäfte und Protokoll des Präsidiums.
 2
 
 3
 
-Der erste Protokollführer vertritt den Staatssekretär im Verhinderungsfall.
+Das Präsidium regelt die Stellvertretung.
 
-12
+Art. 45ter*
 
-Art. 8 Abs. 3 dieses Erlasses.
+Ratsdienst
+
+Der Ratsdienst stellt den Betrieb des Kantonsrates sicher, indem er insbesondere:
+a) den Ratsbetrieb plant und organisiert;
+b) Protokolle und Beschlüsse ausfertigt und zustellt;
+c) Beratungsunterlagen und weitere Dokumente vervielfältigt und zustellt;
+d) Unterlagen vermittelt, die der Dokumentation dienen;
+e) Projekte durchführt oder begleitet sowie Vorlagen und Geschäfte im Geschäftskreis des Präsidiums ausarbeitet;
+f) Dokumente und Daten in elektronischer Form verfügbar macht und die elektronische Kommunikation zwischen den Organen und den Mitgliedern des
+Kantonsrates fördert;
+g) Abklärungen vornimmt und über das Ergebnis berichtet;
+h) Verfahrens-, Rechts- und Sachauskünfte unmittelbar erteilt oder Anfragen an
+das zuständige Departement weiterleitet;
+i) das Register über die Angaben der Ratsmitglieder führt;
+j) neue Mitglieder des Kantonsrates in die Amtstätigkeit einführt;
+k) den Weibeldienst sicherstellt;
+l) die Öffentlichkeit über Angelegenheiten von Kantonsrat und Präsidium informiert;
+m) den Besuch der Kantonsratsverhandlungen durch geführte Gruppen organisiert.
+1
+
+Art. 46*
+
+…
 
 15
 
 131.11
-Art. 46*
-
-Staatskanzlei
-
-Die Staatskanzlei besorgt unter Leitung des Staatssekretärs die Sekretariats- und
-Kanzleigeschäfte des Kantonsrates, indem sie insbesondere:
-a) Protokolle und Beschlüsse des Kantonsrates ausfertigt und zustellt;
-b) die Medien im Auftrag des Kantonsrates und seiner Kommissionen informiert;
-c) den Kantonsrat mit den Beratungsunterlagen bedient;
-d) Unterlagen vermittelt, die der Dokumentation dienen;
-e) …
-f) …
-g) Sach- und Rechtsauskünfte an Mitglieder des Kantonsrates unmittelbar erteilt
-oder Anfragen an das zuständige Departement weiterleitet;
-h) den Besuch der Kantonsratsverhandlungen durch geführte Gruppen organisiert.
-1
-
-2
-
-Der Staatskanzlei untersteht der Weibeldienst des Kantonsrates.
-
-Sie stellt dem Kantonsrat Dokumente und Daten in elektronischer Form zur Verfügung. Sie unterstützt die elektronische Kommunikation zwischen den Organen
-und den Mitgliedern des Kantonsrates.
-3
-
 Art. 46bis*
 
 Parlamentarischer Kommissionsdienst
 
-Der parlamentarische Kommissionsdienst unterstützt die ständigen Kommissionen und die Vertretungen des Kantonsrates, indem er insbesondere:
+Der parlamentarische Kommissionsdienst unterstützt die Kommissionen und die
+Vertretungen des Kantonsrates, indem er insbesondere:*
 a) die Geschäftsführung besorgt;
 b) Protokolle und Beschlüsse ausfertigt und zustellt;
+bbis)* Beratungsunterlagen und weitere Dokumente zustellt;
 c) Unterlagen vermittelt, die der Dokumentation dienen;
 d) Abklärungen vornimmt und über das Ergebnis berichtet;
-e) Sach- und Rechtsauskünfte unmittelbar erteilt oder Anfragen an das zuständige Departement weiterleitet;
+e)* Verfahrens-, Rechts- und Sachauskünfte unmittelbar erteilt oder Anfragen an
+das zuständige Departement weiterleitet;
+ebis)* die Öffentlichkeit über Angelegenheiten von Kommissionen und Vertretungen informiert;
 f) weitere ihm vom Präsidium und im Einzelfall vom Kommissionspräsidenten
 übertragene Aufgaben erfüllt.
 1
@@ -962,9 +932,6 @@ Sie unterstützt die Finanzkommission. Insbesondere stellt sie ihre Revisionsber
 
 Anderen Kommissionen vermittelt sie Unterlagen und Auskünfte auf Verlangen.
 
-16
-
-131.11
 8. Sitzungs- und Arbeitsräume
 Art. 48*
 1
@@ -996,6 +963,9 @@ Der Kommissionspräsident setzt nach Anhören des zuständigen Departementes
 Ort und Zeit der Kommissionssitzung fest.
 1
 
+16
+
+131.11
 2
 
 Über weitere Kommissionssitzungen entscheidet die Kommission.*
@@ -1005,16 +975,18 @@ Art. 51*
 Sekretär
 
 Ein Mitarbeiter des parlamentarischen Kommissionsdienstes ist Sekretär der
-ständigen Kommission.
+ständigen Kommission, ausgenommen die Finanzkommission.*
 1
 
-Der Kommissionspräsident bezeichnet im Einvernehmen mit dem zuständigen
-Departement in der Regel einen Mitarbeiter des Departementes als Sekretär der
-nichtständigen Kommission.
+Der Kommissionspräsident bezeichnet als Sekretär einer nichtständigen Kommission:*
+a)* im Einvernehmen mit der Leiterin oder dem Leiter der Parlamentsdienste
+einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
+b)* im Einvernehmen mit der Vorsteherin oder dem Vorsteher einen Mitarbeiter
+des zuständigen Departementes.
 2
 
 Der Sekretär führt unter Aufsicht des Kommissionspräsidenten das Protokoll,
-steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt der Staatskanzlei die erforderlichen Angaben und Mitteilungen.
+steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.*
 3
 
 Art. 52
@@ -1026,12 +998,9 @@ Der Kommissionspräsident bezeichnet nach Anhören des zuständigen Departemente
 1
 
 Die Kommission beschliesst über die Einladung von Sachverständigen und Interessenvertretern. Entstehen erhebliche Kosten, so holt der Kommissionspräsident
-über den Staatssekretär die Zustimmung des Präsidiums ein.*
+über die Leiterin oder den Leiter der Parlamentsdienste die Zustimmung des Präsidiums ein.*
 2
 
-17
-
-131.11
 Art. 53
 
 b) Mitwirkung
@@ -1045,28 +1014,22 @@ von Sachverständigen und von Interessenvertretern auf die Befragung.*
 
 Art. 54*
 
-Einladung
-
-Die Einladung stellt zu:
-a) der parlamentarische Kommissionsdienst zur Sitzung der ständigen Kommission;
-b) in der Regel das zuständige Departement zur Sitzung der nicht ständigen
-Kommission.
-1
-
-2
-
-Organisatorische Mitteilungen obliegen dem Sekretär.
+…
 
 Art. 55
-1
 
 Anwesenheit, Abwesenheit und Rücktritt*
+
+1
 
 Die Kommissionsmitglieder nehmen an den Kommissionssitzungen teil.*
 
 Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, so entschuldigt es sich rechtzeitig beim Präsidenten.*
 2
 
+17
+
+131.11
 Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen
 teilnehmen, so reicht es dem Fraktionspräsidenten seinen Rücktritt ein. Dieser
 macht dem Präsidenten einen Vorschlag für die Ersatzwahl.*
@@ -1099,9 +1062,6 @@ Die Kommission kann nur beraten, wenn die Mehrheit der Mitglieder anwesend
 ist.
 1
 
-18
-
-131.11
 Art. 57
 
 Zirkulationsbeschluss
@@ -1139,6 +1099,9 @@ Die Kommissionsmitglieder dürfen zum gleichen Gegenstand mehr als zweimal
 sprechen.
 4
 
+18
+
+131.11
 Art. 59
 1
 
@@ -1162,19 +1125,12 @@ Am Ende der Kommissionsberatungen wird gesamthaft abgestimmt, ob dem
 Kantonsrat Eintreten auf die bereinigte Vorlage beantragt wird.
 1
 
-13
-
-Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-
-19
-
-131.11
 Art. 61*
 
 Anträge
 
 Der Sekretär übermittelt die Kommissionsanträge unmittelbar nach Abschluss
-der Beratungen der Staatskanzlei zur Weiterleitung an den Kantonsrat.
+der Beratungen der Leiterin oder dem Leiter der Parlamentsdienste zur Weiterleitung an den Kantonsrat und dem Staatssekretär zur Weiterleitung an die Regierung.*
 1
 
 Wesentlichen Anträgen lässt die Kommission eine kurze Erläuterung und Begründung zuhanden des Kantonsrates und der Medien beigeben.
@@ -1197,10 +1153,17 @@ sie beantragt, auf eine Vorlage nicht einzutreten oder diese in den Grundzügen 
 ändern.
 2
 
-Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die Finanzkommission sowie die Kommission für Aussenbeziehungen erstatten dem
-Kantonsrat über das Ergebnis ihrer Prüfung in der Regel schriftlich Bericht.
+Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die Finanzkommission erstatten dem Kantonsrat über das Ergebnis ihrer Prüfung in der
+Regel schriftlich Bericht.*
 3
 
+13
+
+Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+
+19
+
+131.11
 Art. 63*
 
 b) mündlich
@@ -1220,16 +1183,14 @@ Art. 64*
 
 Medienorientierung
 
-Die Kommission kann über das Ergebnis ihrer Beratungen durch die Staatskanzlei eine Medienmitteilung veröffentlichen oder in geeigneten Fällen eine Medienkonferenz organisieren lassen.*
+Die Kommission kann über das Ergebnis ihrer Beratungen eine Medienmitteilung veröffentlichen oder in geeigneten Fällen eine Medienkonferenz organisieren
+lassen.*
 1
 
 2
 
 Minderheitsmeinungen und -anträge sind angemessen zu berücksichtigen.*
 
-20
-
-131.11
 4. Protokoll
 Art. 65
 
@@ -1267,6 +1228,9 @@ Ausfertigung
 Der Sekretär legt den Protokollentwurf dem Kommissionspräsidenten innert Wochenfrist zur Genehmigung und Unterzeichnung vor.
 1
 
+20
+
+131.11
 2
 
 Er lässt das genehmigte und unterzeichnete Protokoll verzugslos zustellen.
@@ -1283,17 +1247,14 @@ c) den Fraktionspräsidenten;
 d) der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 1
 
-Die Protokolle der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission sowie der Kommission für Aussenbeziehungen werden den Präsidenten
-der ständigen Kommissionen zugestellt.
+Die Protokolle der ständigen Kommissionen werden zugestellt:*
+a)* den Präsidenten der anderen ständigen Kommissionen;
+b)* den Fraktionspräsidenten.
 2
 
-21
-
-131.11
-Die Staatskanzlei kann nach Abschluss der Beratungen des Kantonsrates Dritten
-Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der
-parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft
-gemacht wird. Bei Anständen entscheidet das Präsidium.
+Die Leiterin oder der Leiter der Parlamentsdienste kann nach Abschluss der Beratungen des Kantonsrates Dritten Einsicht in Kommissionsprotokolle gewähren,
+soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet
+das Präsidium.*
 3
 
 4
@@ -1313,7 +1274,7 @@ Sessionen
 a) ordentliche
 
 Der Kantonsrat versammelt sich zu ordentlichen Sessionen in der Regel im Juni,
-im September, im November und im Februar.
+im September, im November, im Februar und im April.*
 1
 
 Das Präsidium legt auf wenigstens vier Jahre fest, wann die ordentlichen Sessionen beginnen.
@@ -1329,6 +1290,9 @@ Der Kantonsrat kann ausserordentliche Sessionen beschliessen.
 Ausserdem versammelt er sich, wenn das Präsidium oder die Regierung es anordnet oder wenn es der Kantonsrat auf Antrag aus seiner Mitte beschliesst.
 2
 
+21
+
+131.11
 Art. 70*
 
 c) Geschäftsverzeichnis
@@ -1355,9 +1319,6 @@ d) Sitzungstage
 
 Die Session dauert höchstens drei Tage.
 
-22
-
-131.11
 Das Präsidium gibt die Sessionsdauer frühzeitig, spätestens mit dem Geschäftsverzeichnis bekannt.
 2
 
@@ -1397,6 +1358,9 @@ Die Tagesordnung der weiteren Sitzungstage wird am Vortag im Ratssaal ausgeteilt
 
 Der Präsident bestimmt die Tagesordnung.
 
+22
+
+131.11
 Art. 74
 
 Entschuldigung
@@ -1424,9 +1388,6 @@ Die Abwesenden werden im Protokoll als entschuldigt oder unentschuldigt aufgefü
 Anträge stellen, sich an der Diskussion beteiligen sowie an Wahlen und Abstimmungen teilnehmen kann, wer an seinem Platz ist.
 4
 
-23
-
-131.11
 Art. 76*
 
 Beratungsfähigkeit
@@ -1455,25 +1416,25 @@ Zuhörer
 
 Zuhörer werden auf der Tribüne zugelassen, soweit Platz vorhanden ist.
 
-Für geführte Gruppen kann Platz reserviert werden. Die Staatskanzlei vermittelt
-ihnen eine Einführung in die Ratsverhandlungen.
+Für geführte Gruppen kann Platz reserviert werden. Die Parlamentsdienste vermitteln ihnen eine Einführung in die Ratsverhandlungen.*
 2
 
-Zuhörer, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung
-stören, werden weggewiesen.
+Zuhörer, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stören, werden weggewiesen.
 3
 
 Art. 79*
+1
 
 Medien
 
-1
-
 Den Vertretern der Medien werden soweit möglich besondere Plätze angewiesen.
 
+23
+
+131.11
 2
 
-Sie haben sich bei der Staatskanzlei zu melden.
+Sie haben sich bei den Parlamentsdiensten zu melden.*
 
 Medienvertreter, die regelmässig über die Kantonsratsverhandlungen berichten,
 erhalten die Beratungsunterlagen und die organisatorischen Mitteilungen gleichzeitig mit den Mitgliedern des Kantonsrates.
@@ -1497,9 +1458,6 @@ Die Öffentlichkeit kann bereits während der Beratung, ob die Sitzung geschloss
 sein soll, aufgehoben werden.
 3
 
-24
-
-131.11
 Art. 81
 
 b) Räumung der Tribüne
@@ -1528,9 +1486,13 @@ Vorstösse, die den gleichen Gegenstand betreffen, können miteinander beraten
 werden.
 2
 
-Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen, persönliche Erklärungen von Ratsmitgliedern, die sich auf höchstens drei Minuten beschränken, und Richtigstellungen zulässig.*
+Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen, persönliche Erklärungen von Ratsmitgliedern, die sich auf höchstens drei Minuten beschränken, und Richtigstellungen
+zulässig.*
 3
 
+24
+
+131.11
 Art. 83*
 
 Beratungsunterlagen*
@@ -1553,13 +1515,10 @@ Anträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratun
 so rasch als möglich in elektronischer Form zur Verfügung gestellt und in gedruckter Form vor Sessionsbeginn zugestellt oder verteilt.*
 1
 
-25
-
-131.11
 Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie
-rechtzeitig der Staatskanzlei übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Der
-Staatskanzlei und dem Ratspräsidenten schriftlich eingereichte Anträge bedürfen
-der Bestätigung des Antragstellers bei der Beratung.
+rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie dem
+Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den
+Parlamentsdiensten und dem Ratspräsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.*
 2
 
 Art. 85
@@ -1596,6 +1555,9 @@ a) Zulassung
 
 Wer sprechen will, hat sich beim Präsidenten anzumelden.
 
+25
+
+131.11
 Der Präsident erteilt das Wort in der Reihenfolge der Anmeldungen. Der Kommissionsberichterstatter und der Vorsteher des zuständigen Departementes haben
 jedoch Vorrang.
 2
@@ -1616,9 +1578,6 @@ Weicht ein Redner von dem zur Beratung stehenden Gegenstand ab, so ermahnt
 ihn der Präsident, zur Sache zu sprechen.
 2
 
-26
-
-131.11
 Das Präsidium kann in geeigneten Fällen ausnahmsweise die für eine Vorlage zur
 Verfügung stehende Redezeit beschränken. Es teilt den Fraktionen und den keiner
 Fraktion angehörenden Mitgliedern zusammen einen Anteil an der gesamten Redezeit zu.
@@ -1659,6 +1618,9 @@ Haben die angemeldeten Redner gesprochen oder ist Schluss der Diskussion beschlo
 
 Nachher darf niemand mehr das Wort über den Gegenstand ergreifen.
 
+26
+
+131.11
 b) Vorlagen
 Art. 91*
 
@@ -1681,13 +1643,6 @@ Die vorberatende Kommission hat nach Möglichkeit auf die folgende Session zur
 Vorlage Stellung zu nehmen.
 1
 
-14
-
-Art. 41 RIG, sGS 125.1.
-
-27
-
-131.11
 Grundlage der Ratsverhandlung bildet die Fassung gemäss den Anträgen der vorberatenden Kommission.
 2
 
@@ -1723,6 +1678,13 @@ Dem Eintreten folgt die Spezialdiskussion.
 
 In der Spezialdiskussion werden die Bestimmungen der Vorlage einzeln beraten.
 
+14
+
+Art. 41 RIG, sGS 125.1.
+
+27
+
+131.11
 Art. 95
 
 Aufträge
@@ -1748,9 +1710,6 @@ Erledigung
 Eine Vorlage kann nur durch Beratung und Verabschiedung, durch Nichteintreten oder durch Ablehnung vom Geschäftsverzeichnis abgesetzt werden.
 1
 
-28
-
-131.11
 Art. 98*
 
 Zweimalige Beratung
@@ -1782,6 +1741,9 @@ Lesung entgegennehmen.
 Nach der ersten Lesung geht die Vorlage zur weiteren Prüfung an die vorberatende Kommission.
 4
 
+28
+
+131.11
 Art. 100
 
 c) zweite Lesung
@@ -1813,9 +1775,6 @@ Nach der zweiten Lesung bereinigt die Redaktionskommission ihre Anträge und
 lässt sie so bald als möglich dem Kantonsrat austeilen.
 2
 
-29
-
-131.11
 Stellt die Redaktionskommission Widersprüche, Unklarheiten oder offensichtliche Lücken fest, so kann sie dem Rat die Wiederaufnahme der zweiten Lesung
 über diese Punkte beantragen.
 3
@@ -1844,11 +1803,14 @@ Die Gesamtabstimmung wird nach Erledigung von Rückkommensanträgen
 durchgeführt.
 2
 
+29
+
+131.11
 Art. 104*
 
-b) Aufgaben- und Finanzplan, Voranschlag, Staatsrechnung
+b) Aufgaben- und Finanzplan, Budget, Staatsrechnung*
 
-Aufgaben- und Finanzplan sowie Voranschlag werden abschnittweise, die Staatsrechnung departementsweise durchberaten.
+Aufgaben- und Finanzplan sowie Budget werden abschnittweise, die Staatsrechnung departementsweise durchberaten.*
 1
 
 Am Ende der Beratung wird über die mit der Vorlage verbundenen Anträge abgestimmt.
@@ -1879,9 +1841,6 @@ Berichte, insbesondere Amtsberichte der vom Kantonsrat beaufsichtigten Behörden
 
 Nach der Spezialdiskussion stellt der Präsident Kenntnisnahme des Berichts fest.
 
-30
-
-131.11
 c) parlamentarische Vorstösse
 Art. 107*
 
@@ -1911,6 +1870,9 @@ b) Dringlichkeit
 Der Rat kann die Behandlung einer Motion, eines Postulats oder einer Interpellation dringlich erklären, wenn der Antrag am ersten Sessionstag innert zweier Stunden nach Sitzungsbeginn gestellt wird.
 1
 
+30
+
+131.11
 In diesem Fall wird die Motion, das Postulat oder die Interpellation in der gleichen Session behandelt.
 2
 
@@ -1942,9 +1904,6 @@ Wird von der Regierung, vom Präsidium oder aus der Mitte des Rates die Zulässi
 kurzen Bericht und einen Antrag.*
 1
 
-31
-
-131.11
 Der Vorstoss kann nicht behandelt werden, bevor der Rat über die Zulassung beschlossen hat.
 2
 
@@ -1953,8 +1912,8 @@ Art. 111*
 Motion und Postulat
 a) Motion
 
-Mit der Motion erhält die Regierung den Auftrag, den Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. Der
-Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.
+Mit der Motion erhält die Regierung den Auftrag, innerhalb von drei Jahren den
+Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.*
 1
 
 2
@@ -1965,11 +1924,14 @@ Art. 112*
 
 b) Postulat
 
-Das Postulat enthält den Auftrag an die Regierung:
+Das Postulat enthält den Auftrag an die Regierung, innerhalb von drei Jahren:*
 a) über einen in die Zuständigkeit des Kantonsrates fallenden Gegenstand Bericht zu erstatten und allenfalls Antrag zu stellen;
 b) über einen unter die Aufsicht des Kantonsrates fallenden wichtigen Gegenstand Bericht zu erstatten.
 1
 
+31
+
+131.11
 Art. 113
 1
 
@@ -2005,9 +1967,6 @@ oder das Postulat bekämpfen oder eine besondere Erklärung abgeben, erhält ihr
 Vertreter für höchstens 15 Minuten das Wort.
 3
 
-32
-
-131.11
 Der Kantonsrat kann eine Motion unter Anpassung des Wortlauts in ein Postulat
 umwandeln. Zuerst wird über Umwandlung, dann über Eintreten abgestimmt.
 4
@@ -2033,9 +1992,13 @@ Art. 118*
 h) Weiterbehandlung
 
 Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen
-Motionen und Postulate.
+Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist von drei Jahren für die Bearbeitung von einzelnen Motionen und
+Postulaten stellen.*
 1
 
+32
+
+131.11
 Der Kantonsrat kann eine Motion abschreiben, wenn:
 a) die Regierung dem Kantonsrat den Entwurf unterbreitet hat;
 b) die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden
@@ -2069,9 +2032,6 @@ Die Interpellation soll die Fragen kurz und klar umschreiben.
 Der Präsident weist weitschweifige Interpellationen zur Kürzung an den Erstunterzeichner zurück.*
 3
 
-33
-
-131.11
 Art. 120*
 1
 
@@ -2102,6 +2062,9 @@ Minuten Dauer zu.
 
 Der Kantonsrat kann Diskussion beschliessen.
 
+33
+
+131.11
 Art. 123*
 
 Einfache Anfrage
@@ -2139,9 +2102,6 @@ Das Standesbegehren bedarf der Begründung, insbesondere der Zielsetzungen
 des Erlasses, der mit der Standesinitiative erwirkt werden will.*
 3
 
-34
-
-131.11
 Art. 124ter* Einreichung der Standesinitiative
 Hat der Kantonsrat das Standesbegehren gutgeheissen, reicht das Präsidium die
 Standesinitiative der Bundesversammlung ein.
@@ -2160,10 +2120,13 @@ Art. 126*
 
 …
 
-e) Eingaben
-Art. 127*
+34
 
 (3.2.4.)
+
+131.11
+e) Eingaben
+Art. 127*
 
 (3.2.5.)
 
@@ -2201,9 +2164,6 @@ Eingaben mündlich Bericht, soweit sie diese nicht von sich aus erledigen konnte
 In besonderen Fällen unterbreitet sie dem Kantonsrat schriftlich Bericht und Antrag.
 2
 
-35
-
-131.11
 3. Abstimmungen
 a) allgemein*
 Art. 129
@@ -2220,6 +2180,9 @@ Abstimmung.
 Über Einwendungen gegen den Gang der Abstimmung entscheidet der Rat, bevor über die Sache abgestimmt wird.
 2
 
+35
+
+131.11
 Art. 130
 
 Gegenüberstellen von Anträgen
@@ -2265,9 +2228,6 @@ c) ein Sechstel (20) der Mitglieder des Kantonsrates, um:
 2. eine Abstimmung durch Namensaufruf zu beschliessen.
 2
 
-36
-
-131.11
 Art. 133
 
 Stimme des Präsidenten
@@ -2281,14 +2241,16 @@ Der Präsident stimmt nur, wenn Stimmengleichheit festgestellt ist.
 Er kann stimmen, wenn eine bestimmte Stimmenzahl vorgeschrieben ist.
 
 b) Abstimmung mit elektronischer Abstimmungsanlage*
-
-(3.3.2.)
-
 Art. 133bis* Stimmabgabe
 1
 
 Abgestimmt wird mit der elektronischen Abstimmungsanlage.
 
+36
+
+(3.3.2.)
+
+131.11
 2
 
 Das Präsidium kann Richtlinien erlassen.
@@ -2333,13 +2295,6 @@ Durch Handerheben wird abgestimmt, soweit dieses Reglement nichts anderes
 vorsieht.
 1
 
-15
-
-Siehe Art. 133quinquies ff. dieses Erlasses.
-
-37
-
-131.11
 Wenn die Stimmenzähler nicht einstimmig erklären, dass die Mehrheit unzweifelhaft vorhanden sei, wird die Abstimmung wiederholt.
 2
 
@@ -2351,11 +2306,18 @@ Durch Aufstehen zum Zweck des Abzählens wird abgestimmt:*
 a) wenn nach Wiederholung der Abstimmung die Stimmenzähler das Handmehr
 nicht unzweifelhaft feststellen;
 abis)* wenn ein Ratsmitglied es verlangt;
+1
+
+15
+
+Siehe Art. 133quinquies ff. dieses Erlasses.
+
+37
+
+131.11
 b)* zur Festlegung der nach Art. 132 Abs. 2 dieses Reglementes erforderlichen
 Stimmenanteile;
 c)* …
-1
-
 Art. 136*
 
 c) Namensaufruf
@@ -2371,7 +2333,7 @@ Art. 137*
 Wahlvorschläge
 
 Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge. Vorbehalten bleibt
-die Zuständigkeit der Kommission für Aussenbeziehungen.
+die Zuständigkeit des Präsidiums.*
 1
 
 Die Wahlvorschläge werden den Ratsmitgliedern spätestens zu Beginn der Sitzung zugestellt.
@@ -2399,9 +2361,6 @@ Vom dritten Wahlgang an kann für den Kandidaten, der im vorhergehenden
 Wahlgang die geringste Stimmenzahl erhalten hat, sowie für einen neuen Kandidaten keine gültige Stimme mehr abgegeben werden.
 2
 
-38
-
-131.11
 Art. 140*
 
 Ofene Wahl
@@ -2414,6 +2373,9 @@ Stimmenzähler und Kommissionen werden gesamthaft gewählt, wenn der Rat
 nicht Einzelwahl beschliesst.
 2
 
+38
+
+131.11
 Art. 141
 
 Geheime Wahl
@@ -2464,9 +2426,6 @@ einen gültigen Namen enthalten.
 wird nur einmal gezählt.
 3
 
-39
-
-131.11
 Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt der Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit zieht
 der Präsident das Los.
 4
@@ -2476,6 +2435,9 @@ Die vom Kantonsrat gewählten Behördemitglieder leisten bei Amtsantritt vor
 dem Kantonsrat den Pflichteid oder das Handgelübde.
 1
 
+39
+
+131.11
 5. Protokoll und Aufzeichnung*
 Art. 144*
 
@@ -2483,7 +2445,8 @@ Art. 144*
 
 Kurzprotokoll
 
-Die Staatskanzlei veröffentlicht nach Sessionsschluss im Amtsblatt 16 ein Kurzprotokoll über die Verhandlungen des Kantonsrates.
+Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt 16 ein
+Kurzprotokoll über die Verhandlungen des Kantonsrates.*
 1
 
 Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das
@@ -2515,23 +2478,14 @@ Art. 146*
 
 b) Form
 
-Die Staatskanzlei erstellt das Protokoll in elektronischer Form ohne Verzug und
-teilt mit, ab wann es zur Verfügung steht.
+Die Parlamentsdienste erstellen das Protokoll in elektronischer Form ohne Verzug und teilen mit, ab wann es zur Verfügung steht.*
 1
 
 Über geschlossene Sitzungen nach Art. 80 dieses Reglementes wird eine Kurzfassung ohne Namensnennung erstellt.
 2
 
-16
-
-40
-
-Art. 7 GGA, sGS 0.1.
-
-131.11
+Gedruckte Auszüge des Protokolls werden von den Parlamentsdiensten auf Verlangen zugestellt.*
 3
-
-Gedruckte Auszüge des Protokolls werden auf Verlangen zugestellt.
 
 Art. 147*
 
@@ -2540,7 +2494,14 @@ c) Berichtigungen
 Über die Berichtigung von Fehlern im Protokoll entscheidet das Präsidium aufgrund einer Einsprache oder von Amtes wegen.
 1
 
-Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung gestellt wurde, der Staatskanzlei schriftlich eingereicht werden.
+16
+
+40
+
+Art. 7 GGA, sGS 0.1.
+
+131.11
+Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung gestellt wurde, den Parlamentsdiensten schriftlich eingereicht werden.*
 2
 
 3
@@ -2593,14 +2554,14 @@ wenn jede Sitzung mindestens zwei Stunden dauert.
 
 Wer wenigstens an der Hälfte der Sitzung teilnimmt, erhält ein halbes Taggeld.
 
-41
-
-131.11
 Mitglieder, die ausserhalb des Sitzungsorts wohnen, erhalten je Sitzungstag einen
 Entfernungszuschlag je Strassenkilometer der Hin- und der Rückfahrt von und zu
 ihrem Wohnort.
 4
 
+41
+
+131.11
 Art. 150bis* Infrastruktur
 1
 
@@ -2624,8 +2585,8 @@ Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der Anwesen
 1
 
 Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge
-werden aufgrund der vom Kommissionspräsidenten, vom Sekretär oder von der
-Staatskanzlei geprüften Listen ausgerichtet.
+werden aufgrund der vom Kommissionspräsidenten, vom Sekretär oder von den
+Parlamentsdiensten geprüften Listen ausgerichtet.*
 2
 
 Art. 153
@@ -2653,13 +2614,13 @@ ausgerichtet.
 Die Ausrichtung der zusätzlichen Entschädigung ordnet der Präsident der Fraktion an, der das Mitglied angehört.
 2
 
-42
-
-131.11
 Art. 154bis* Mitglieder der Vertretungen
 Die Mitglieder des Kantonsrates werden für ihre Tätigkeit in Vertretungen entschädigt.
 1
 
+42
+
+131.11
 Die Entschädigung richtet sich nach den Bestimmungen dieses Reglementes über
 die Entschädigung der Mitglieder des Kantonsrates.
 2
@@ -2716,13 +2677,13 @@ Sie werden für eine Fort- und Weiterbildung der Fraktion von einem Tag je Jahr
 entschädigt.
 2
 
-43
-
-131.11
 Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das Präsidium die
 Ausrichtung der Entschädigung für eine zusätzliche Fraktionssitzung beschliessen.
 3
 
+43
+
+131.11
 Art. 158bis* b) Präsidenten
 Die Fraktionspräsidenten erhalten für die von ihnen geleiteten Fraktionssitzungen das doppelte Taggeld.
 1
@@ -2775,17 +2736,18 @@ Zuschlag für jedes Fraktionsmitglied.
 Mitglieder des Kantonsrates, die keiner Fraktion angehören, erhalten eine jährliche Vergütung in der Höhe des Zuschlags für jedes Fraktionsmitglied.
 2
 
+Art. 161*
+
 17
 
 44
+
+…
 
 Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des
 Kantonsrates, sGS 131.12.
 
 131.11
-Art. 161*
-
-…
 
 V. Schlussbestimmungen
 Art. 162
@@ -2804,6 +2766,14 @@ Vollzugsbeginn
 
 Dieses Reglement wird ab 1. Mai 1980 angewendet.
 
+Art. 164*
+
+Übergangsbestimmung des XVI. Nachtrags vom 26. April 2016
+
+Für die vor Vollzugsbeginn dieses Erlasses gutgeheissenen Motionen und Postulate beginnt die Frist von drei Jahren für die Bearbeitung ab Vollzugsbeginn dieses
+Erlasses zu laufen.
+1
+
 18
 
 nGS 11–11 (sGS 131.11).
@@ -2820,39 +2790,39 @@ Gliederungstitel 1.1.
 Art. 1
 Art. 2
 Art. 2, Abs. 1, f)
+Art. 2, Abs. 1, g)
 Art. 3
 Art. 4
 Art. 5
 Art. 7
+Art. 7, Abs. 1, cbis)
 Art. 7, Abs. 1, cquater
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, h)
+Art. 7, Abs. 4
 Art. 8
 Art. 10
 Art. 11
 Art. 12
+Art. 12, Abs. 1, dbis)
 Art. 13
 Art. 14
 Art. 14, Abs. 1, d)
 Art. 14bis
 Art. 14ter
 Art. 15
+Art. 15, Abs. 1, abis)
+Art. 15, Abs. 4, 1.
 Art. 16
+Art. 16, Abs. 1, b)
+Art. 16, Abs. 3
+Art. 16bis
 Art. 16bis
 Art. 16ter
+Art. 16ter
 Art. 16quater
-Art. 17
-Art. 18
-Art. 19
-Art. 19bis
-Art. 19ter
-Art. 20, Abs. 4
-Art. 21
-Art. 22
-Art. 23, Abs. 1, b)
-Art. 23bis
-Gliederungstitel 1.3bis.
-Art. 23ter
-Art. 23quater
-Art. 24
+Art. 16quater
 
 46
 
@@ -2867,35 +2837,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 aufgehoben
 geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 aufgehoben
-geändert
-geändert
-eingefügt
 eingefügt
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 14–85
@@ -2904,28 +2874,219 @@ nGS-Fundstelle
 37–76
 45–83
 2015-002
+2016-054
 37–76
 37–76
 41–35
 45–83
+2016-036
 2015-002
+2016-036
+2016-054
+2016-036
+2016-054
 37–76
 37–76
 37–76
 43–82
+2016-054
 30–2
 45–83
 2015-002
 37–76
 37–76
 46–50
+2016-054
+2016-054
 43–82
+2016-054
+2016-054
 37–76
+2016-054
 43–82
+2016-054
 43–82
+2016-054
+
+Erlassdatum
+24.10.1979
+16.04.2008
+25.09.2002
+25.09.2002
+22.09.2010
+26.11.2014
+26.04.2016
+25.09.2002
+25.09.2002
+04.04.2006
+22.09.2010
+03.06.2015
+26.11.2014
+03.06.2015
+26.04.2016
+03.06.2015
+26.04.2016
+25.09.2002
+25.09.2002
+25.09.2002
+16.04.2008
+26.04.2016
+01.12.1994
+22.09.2010
+26.11.2014
+25.09.2002
+25.09.2002
+14.02.2011
+26.04.2016
+26.04.2016
+16.04.2008
+26.04.2016
+26.04.2016
+25.09.2002
+26.04.2016
+16.04.2008
+26.04.2016
+16.04.2008
+26.04.2016
+
+Vollzugsbeginn
+01.05.1980
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+26.11.2014
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+26.11.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+26.11.2014
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+01.06.2016
+keine Angabe
+01.06.2016
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+
+131.11
+Bestimmung
+Art. 17
+Art. 18
+Art. 18, Abs. 2
+Art. 19
+Art. 19, Abs. 1
+Art. 19bis
+Art. 19ter
+Art. 20, Abs. 4
+Art. 21
+Art. 22
+Art. 23, Abs. 1, b)
+Art. 23bis
+Gliederungstitel 1.3bis.
+Art. 23ter
+Art. 23quater
+Art. 23quater, Abs. 2
+Art. 24
+Art. 25
+Art. 26
+Art. 28
+Art. 31bis
+Art. 31ter
+Art. 31ter, Abs. 1
+Art. 32
+Art. 35
+Art. 35
+Art. 36
+Gliederungstitel 1.6.
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 41
+Art. 42
+Art. 43
+Art. 43, Abs. 1
+Art. 43, Abs. 2
+Art. 44
+Art. 45
+Art. 45
+Art. 45bis
+Art. 45ter
+
+Änderungstyp
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+
+nGS-Fundstelle
 30–2
 45–83
+2016-054
 43–82
+2016-054
 43–82
 43–82
 34–1
@@ -2936,37 +3097,41 @@ nGS-Fundstelle
 39–98
 43–82
 43–82
+2016-054
 37–76
+39–98
+37–76
+37–76
+45–83
+37–76
+2016-036
+37–76
+37–76
+2016-036
+37–76
+34–1
+37–76
+37–76
+37–76
+37–76
+37–76
+2016-036
+37–76
+37–76
+2016-036
+2016-036
+37–76
+45–83
+2016-036
+2016-036
+2016-036
 
 Erlassdatum
-24.10.1979
-16.04.2008
-25.09.2002
-25.09.2002
-22.09.2010
-26.11.2014
-25.09.2002
-25.09.2002
-04.04.2006
-22.09.2010
-26.11.2014
-25.09.2002
-25.09.2002
-25.09.2002
-16.04.2008
 01.12.1994
 22.09.2010
-26.11.2014
-25.09.2002
-25.09.2002
-14.02.2011
+26.04.2016
 16.04.2008
-25.09.2002
-16.04.2008
-16.04.2008
-01.12.1994
-22.09.2010
-16.04.2008
+26.04.2016
 16.04.2008
 16.04.2008
 03.12.1998
@@ -2977,27 +3142,41 @@ Erlassdatum
 21.09.2004
 16.04.2008
 16.04.2008
+26.04.2016
 25.09.2002
+21.09.2004
+25.09.2002
+25.09.2002
+22.09.2010
+25.09.2002
+03.06.2015
+25.09.2002
+25.09.2002
+03.06.2015
+25.09.2002
+03.12.1998
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+03.06.2015
+25.09.2002
+25.09.2002
+03.06.2015
+03.06.2015
+25.09.2002
+22.09.2010
+03.06.2015
+03.06.2015
+03.06.2015
 
 Vollzugsbeginn
-01.05.1980
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
-keine Angabe
-26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-26.11.2014
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3008,6 +3187,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3015,40 +3205,42 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+
+47
 
 131.11
 Bestimmung
-Art. 25
-Art. 26
-Art. 28
-Art. 31bis
-Art. 31ter
-Art. 32
-Art. 35
-Art. 36
-Gliederungstitel 1.6.
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 45
+Art. 46
 Art. 46
 Art. 46bis
+Art. 46bis, Abs. 1
+Art. 46bis, Abs. 1, bbis)
+Art. 46bis, Abs. 1, e)
+Art. 46bis, Abs. 1, ebis)
 Art. 48
 Art. 49
 Art. 50, Abs. 2
 Art. 51
+Art. 51, Abs. 1
+Art. 51, Abs. 2
+Art. 51, Abs. 2, a)
+Art. 51, Abs. 2, b)
+Art. 51, Abs. 3
 Art. 52, Abs. 1
 Art. 52, Abs. 2
+Art. 52, Abs. 2
 Art. 53, Abs. 2
+Art. 54
 Art. 54
 Art. 55
 Art. 55
@@ -3063,11 +3255,21 @@ Art. 59, Abs. 2
 Gliederungstitel 2.3.
 Art. 60
 Art. 61
+Art. 61, Abs. 1
+Art. 62
+Art. 62, Abs. 3
+Art. 63
+Art. 64
+Art. 64, Abs. 1
+
+48
 
 Änderungstyp
 geändert
+aufgehoben
+eingefügt
 geändert
-geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -3076,14 +3278,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3091,17 +3286,20 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-Artikeltitel
-geändert
-Artikeltitel
-geändert
+aufgehoben
+Artikeltitel geändert
+Artikeltitel geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3110,96 +3308,78 @@ geändert
 geändert
 
 nGS-Fundstelle
-39–98
-37–76
-37–76
-45–83
-37–76
-37–76
-37–76
-37–76
-34–1
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-45–83
 43–82
+2016-036
 43–82
+2016-036
+2016-036
+2016-036
+2016-036
 37–76
 37–76
 34–1
 43–82
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
 34–1
 34–1
+2016-036
 34–1
 43–82
+2016-054
 22–1
 
 Erlassdatum
-21.09.2004
-25.09.2002
-25.09.2002
-22.09.2010
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-03.12.1998
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-22.09.2010
 16.04.2008
+03.06.2015
 16.04.2008
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
 25.09.2002
 25.09.2002
 03.12.1998
 16.04.2008
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
 03.12.1998
 03.12.1998
+03.06.2015
 03.12.1998
 16.04.2008
+26.04.2016
 27.11.1986
 
 Vollzugsbeginn
 keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2016
 keine Angabe
 
 2015-002
@@ -3219,6 +3399,12 @@ keine Angabe
 37–76
 37–76
 37–76
+2016-036
+43–82
+2016-054
+43–82
+34–1
+22–1
 
 26.11.2014
 26.11.2014
@@ -3231,6 +3417,12 @@ keine Angabe
 25.09.2002
 25.09.2002
 25.09.2002
+03.06.2015
+16.04.2008
+26.04.2016
+16.04.2008
+03.12.1998
+27.11.1986
 
 26.11.2014
 26.11.2014
@@ -3243,14 +3435,15 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-
-47
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
 
 131.11
 Bestimmung
-Art. 62
-Art. 63
-Art. 64
 Art. 64, Abs. 1
 Art. 64, Abs. 1
 Art. 64, Abs. 2
@@ -3268,8 +3461,13 @@ Art. 66
 Art. 66, Abs. 1
 Art. 66bis
 Art. 67
+Art. 67, Abs. 2
+Art. 67, Abs. 2, a)
+Art. 67, Abs. 2, b)
+Art. 67, Abs. 3
 Gliederungstitel 3.
 Art. 68
+Art. 68, Abs. 1
 Art. 69
 Art. 70
 Art. 71
@@ -3278,27 +3476,20 @@ Art. 73
 Art. 75
 Art. 76
 Art. 77
+Art. 78, Abs. 2
 Art. 79
+Art. 79, Abs. 2
 Art. 80
 Art. 82
 Art. 82, Abs. 3
 Art. 83
 Art. 83
-Art. 84
-Art. 84
-Art. 84, Abs. 1
-
-48
 
 Änderungstyp
 geändert
 geändert
-geändert
-geändert
-geändert
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -3308,10 +3499,16 @@ eingefügt
 geändert
 eingefügt
 geändert
-Artikeltitel
+Artikeltitel geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3328,37 +3525,23 @@ aufgehoben
 geändert
 geändert
 geändert
-Artikeltitel
-geändert
-geändert
-Artikeltitel
-geändert
-geändert
+Artikeltitel geändert
 
 nGS-Fundstelle
-43–82
-43–82
 34–1
-22–1
-34–1
+2016-036
 26–30
 2015-002
 
 Erlassdatum
-16.04.2008
-16.04.2008
 03.12.1998
-27.11.1986
-03.12.1998
+03.06.2015
 20.02.1991
 26.11.2014
 
 Vollzugsbeginn
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2016
 keine Angabe
 26.11.2014
 
@@ -3398,8 +3581,13 @@ keine Angabe
 2015-002
 2015-002
 43–82
+2016-036
+2016-036
+2016-036
+2016-036
 37–76
 46–99
+2016-054
 43–82
 45–83
 39–98
@@ -3408,7 +3596,9 @@ keine Angabe
 37–1
 37–76
 37–76
+2016-036
 37–76
+2016-036
 37–76
 37–76
 2015-002
@@ -3418,8 +3608,13 @@ keine Angabe
 26.11.2014
 26.11.2014
 16.04.2008
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
 25.09.2002
 28.09.2011
+26.04.2016
 16.04.2008
 22.09.2010
 21.09.2004
@@ -3428,7 +3623,9 @@ keine Angabe
 29.11.2001
 25.09.2002
 25.09.2002
+03.06.2015
 25.09.2002
+03.06.2015
 25.09.2002
 25.09.2002
 26.11.2014
@@ -3438,8 +3635,13 @@ keine Angabe
 26.11.2014
 26.11.2014
 keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 keine Angabe
 01.06.2012
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3448,30 +3650,23 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 26.11.2014
 keine Angabe
 26.11.2014
 
-41–35
-2015-002
-
-04.04.2006
-26.11.2014
-
-keine Angabe
-26.11.2014
-
-2015-002
-
-26.11.2014
-
-26.11.2014
+49
 
 131.11
 Bestimmung
+Art. 84
+Art. 84
+Art. 84, Abs. 1
+Art. 84, Abs. 2
 Art. 85
 Art. 85, Abs. 1
 Art. 85, Abs. 1bis
@@ -3489,6 +3684,8 @@ Art. 99, Abs. 2
 Art. 100, Abs. 1
 Art. 101
 Art. 104
+Art. 104
+Art. 104, Abs. 1
 Art. 105
 Art. 106
 Art. 107
@@ -3497,14 +3694,197 @@ Art. 109, Abs. 1, a)
 Art. 109, Abs. 1, b)
 Art. 110, Abs. 1
 Art. 111
+Art. 111, Abs. 1
 Art. 112
+Art. 112, Abs. 1
 Art. 113, Abs. 2
 Art. 114
 Art. 114
 Art. 114, Abs. 1
 Art. 115
 Art. 117
+
+50
+
+Änderungstyp
+geändert
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+41–35
+2015-002
+
+Erlassdatum Vollzugsbeginn
+04.04.2006
+keine Angabe
+26.11.2014
+26.11.2014
+
+2015-002
+2016-036
+2015-002
+
+26.11.2014
+03.06.2015
+26.11.2014
+
+26.11.2014
+01.06.2016
+26.11.2014
+
+2015-002
+2015-002
+2015-002
+45–83
+34–1
+41–65
+37–76
+37–76
+2015-002
+41–65
+34–1
+43–82
+34–1
+34–1
+37–76
+43–82
+2016-054
+
+26.11.2014
+26.11.2014
+26.11.2014
+22.09.2010
+03.12.1998
+26.09.2006
+25.09.2002
+25.09.2002
+26.11.2014
+26.09.2006
+03.12.1998
+16.04.2008
+03.12.1998
+03.12.1998
+25.09.2002
+16.04.2008
+26.04.2016
+
+26.11.2014
+26.11.2014
+26.11.2014
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+26.11.2014
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+
+2016-054
+37–76
+46–50
+41–35
+41–65
+26–30
+26–30
+34–1
+37–76
+2016-054
+37–76
+2016-054
+30–2
+22–1
+34–1
+34–1
+41–65
+30–2
+
+26.04.2016
+25.09.2002
+14.02.2011
+04.04.2006
+26.09.2006
+20.02.1991
+20.02.1991
+03.12.1998
+25.09.2002
+26.04.2016
+25.09.2002
+26.04.2016
+01.12.1994
+27.11.1986
+03.12.1998
+03.12.1998
+26.09.2006
+01.12.1994
+
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+131.11
+Bestimmung
 Art. 118
+Art. 118, Abs. 1
 Art. 119, Abs. 1
 Art. 119, Abs. 3
 Art. 120
@@ -3514,189 +3894,6 @@ Art. 120, Abs. 3
 Art. 121
 Art. 121
 Art. 122
-
-Änderungstyp
-Artikeltitel
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-
-nGS-Fundstelle
-2015-002
-
-Erlassdatum Vollzugsbeginn
-26.11.2014
-26.11.2014
-
-2015-002
-2015-002
-2015-002
-45–83
-34–1
-41–65
-37–76
-37–76
-2015-002
-41–65
-34–1
-43–82
-34–1
-34–1
-37–76
-43–82
-37–76
-46–50
-41–35
-41–65
-26–30
-26–30
-34–1
-37–76
-37–76
-30–2
-22–1
-34–1
-34–1
-41–65
-30–2
-45–83
-26–30
-30–2
-26–30
-26–30
-34–1
-30–2
-26–30
-26–30
-41–65
-
-26.11.2014
-26.11.2014
-26.11.2014
-22.09.2010
-03.12.1998
-26.09.2006
-25.09.2002
-25.09.2002
-26.11.2014
-26.09.2006
-03.12.1998
-16.04.2008
-03.12.1998
-03.12.1998
-25.09.2002
-16.04.2008
-25.09.2002
-14.02.2011
-04.04.2006
-26.09.2006
-20.02.1991
-20.02.1991
-03.12.1998
-25.09.2002
-25.09.2002
-01.12.1994
-27.11.1986
-03.12.1998
-03.12.1998
-26.09.2006
-01.12.1994
-22.09.2010
-20.02.1991
-01.12.1994
-20.02.1991
-20.02.1991
-03.12.1998
-01.12.1994
-20.02.1991
-20.02.1991
-26.09.2006
-
-26.11.2014
-26.11.2014
-26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-49
-
-131.11
-Bestimmung
 Art. 123
 Art. 124, Abs. 1
 Art. 124bis
@@ -3724,209 +3921,218 @@ Art. 135, Abs. 1, b)
 Art. 135, Abs. 1, c)
 Art. 136
 Art. 137
+Art. 137, Abs. 1
 Art. 138
 Art. 140
 Art. 141, Abs. 1
 Art. 143bis
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+45–83
+2016-054
+26–30
+30–2
+26–30
+26–30
+34–1
+30–2
+26–30
+26–30
+41–65
+37–76
+34–1
+45–83
+2015-002
+45–83
+2015-002
+26–30
+26–30
+37–76
+37–76
+37–76
+37–76
+37–1
+34–1
+43–82
+37–1
+37–1
+37–1
+41–35
+37–1
+37–1
+22–1
+22–1
+30–2
+30–2
+37–1
+43–82
+2016-054
+43–82
+45–83
+34–1
+37–76
+
+Erlassdatum
+22.09.2010
+26.04.2016
+20.02.1991
+01.12.1994
+20.02.1991
+20.02.1991
+03.12.1998
+01.12.1994
+20.02.1991
+20.02.1991
+26.09.2006
+25.09.2002
+03.12.1998
+22.09.2010
+26.11.2014
+22.09.2010
+26.11.2014
+20.02.1991
+20.02.1991
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+29.11.2001
+03.12.1998
+16.04.2008
+29.11.2001
+29.11.2001
+29.11.2001
+04.04.2006
+29.11.2001
+29.11.2001
+27.11.1986
+27.11.1986
+01.12.1994
+01.12.1994
+29.11.2001
+16.04.2008
+26.04.2016
+16.04.2008
+22.09.2010
+03.12.1998
+25.09.2002
+
+Vollzugsbeginn
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+26.11.2014
+keine Angabe
+26.11.2014
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+51
+
+131.11
+Bestimmung
 Gliederungstitel 3.5.
 Art. 144
+Art. 144, Abs. 1
 Art. 145
 Art. 146
+Art. 146, Abs. 1
+Art. 146, Abs. 3
 Art. 147
+Art. 147, Abs. 2
 Art. 147bis
 Art. 148
 Art. 149
 Art. 149, Abs. 1
 Art. 149bis
 Art. 149bis
-
-50
-
-Änderungstyp
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Artikeltitel
-geändert
-
-nGS-Fundstelle
-37–76
-34–1
-45–83
-2015-002
-45–83
-2015-002
-26–30
-26–30
-37–76
-37–76
-37–76
-37–76
-37–1
-34–1
-43–82
-37–1
-37–1
-37–1
-41–35
-37–1
-37–1
-22–1
-22–1
-30–2
-30–2
-37–1
-43–82
-43–82
-45–83
-34–1
-37–76
-37–1
-37–76
-41–65
-41–35
-41–65
-41–35
-37–76
-41–35
-2015-002
-37–76
-2015-002
-
-Erlassdatum
-25.09.2002
-03.12.1998
-22.09.2010
-26.11.2014
-22.09.2010
-26.11.2014
-20.02.1991
-20.02.1991
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-29.11.2001
-03.12.1998
-16.04.2008
-29.11.2001
-29.11.2001
-29.11.2001
-04.04.2006
-29.11.2001
-29.11.2001
-27.11.1986
-27.11.1986
-01.12.1994
-01.12.1994
-29.11.2001
-16.04.2008
-16.04.2008
-22.09.2010
-03.12.1998
-25.09.2002
-29.11.2001
-25.09.2002
-26.09.2006
-04.04.2006
-26.09.2006
-04.04.2006
-25.09.2002
-04.04.2006
-26.11.2014
-25.09.2002
-26.11.2014
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-26.11.2014
-keine Angabe
-26.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-26.11.2014
-keine Angabe
-26.11.2014
-
-131.11
-Bestimmung
 Art. 149bis, Abs. 1
 Gliederungstitel 4.1.
 Art. 150
 Art. 150bis
 Art. 151
 Art. 152
+Art. 152, Abs. 2
 Art. 154
 Art. 154bis
 Art. 155
@@ -3936,8 +4142,25 @@ Art. 158bis
 Art. 158ter
 Art. 160
 Art. 161
+Art. 164
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
 geändert
 geändert
 geändert
@@ -3953,14 +4176,66 @@ geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
+37–1
+37–76
+2016-036
+41–65
+41–35
+2016-036
+2016-036
+41–65
+2016-036
+41–35
+37–76
+41–35
+2015-002
+37–76
+2015-002
+
+Erlassdatum
+29.11.2001
+25.09.2002
+03.06.2015
+26.09.2006
+04.04.2006
+03.06.2015
+03.06.2015
+26.09.2006
+03.06.2015
+04.04.2006
+25.09.2002
+04.04.2006
+26.11.2014
+25.09.2002
+26.11.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+01.06.2016
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+26.11.2014
+keine Angabe
+26.11.2014
+
 2015-002
 37–76
 37–76
 41–65
 37–76
 37–76
+2016-036
 37–76
 39–98
 37–76
@@ -3970,14 +4245,15 @@ nGS-Fundstelle
 41–65
 37–76
 22–1
+2016-054
 
-Erlassdatum
 26.11.2014
 25.09.2002
 25.09.2002
 26.09.2006
 25.09.2002
 25.09.2002
+03.06.2015
 25.09.2002
 21.09.2004
 25.09.2002
@@ -3987,14 +4263,15 @@ Erlassdatum
 26.09.2006
 26.09.2002
 27.11.1986
+26.04.2016
 
-Vollzugsbeginn
 26.11.2014
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4004,31 +4281,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 
 Änderungstyp
 Grunderlass
 geändert
-Artikeltitel
+Artikeltitel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 14–85
@@ -4052,89 +4311,33 @@ Art. 22
 Art. 55
 
 27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-27.11.1986
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-20.02.1991
-01.12.1994
-01.12.1994
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 
 Art. 59, Abs. 2
-Art. 59, Abs. 2
-Art. 64, Abs. 1
-Art. 114
-Art. 135, Abs. 1
-Art. 135, Abs. 1, abis)
-Art. 161
-Art. 64, Abs. 2
-Art. 109, Abs. 1, a)
-Art. 109, Abs. 1, b)
-Art. 119, Abs. 1
-Art. 120
-Art. 120
-Art. 121
-Art. 121
-Art. 125
-Art. 126
-Art. 13
-Art. 17
+
+52
 
 22–1
-22–1
-22–1
-22–1
-22–1
-22–1
-22–1
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-26–30
-30–2
-30–2
-
-51
 
 131.11
 Erlassdatum
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+27.11.1986
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
+20.02.1991
 01.12.1994
 01.12.1994
 01.12.1994
@@ -4142,6 +4345,8 @@ Erlassdatum
 01.12.1994
 01.12.1994
 01.12.1994
+01.12.1994
+01.12.1994
 03.12.1998
 03.12.1998
 03.12.1998
@@ -4160,26 +4365,6 @@ Erlassdatum
 03.12.1998
 03.12.1998
 03.12.1998
-03.12.1998
-03.12.1998
-03.12.1998
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-29.11.2001
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-
-52
 
 Vollzugsbeginn
 keine Angabe
@@ -4227,6 +4412,24 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 59, Abs. 2
+Art. 64, Abs. 1
+Art. 114
+Art. 135, Abs. 1
+Art. 135, Abs. 1, abis)
+Art. 161
+Art. 64, Abs. 2
+Art. 109, Abs. 1, a)
+Art. 109, Abs. 1, b)
+Art. 119, Abs. 1
+Art. 120
+Art. 120
+Art. 121
+Art. 121
+Art. 125
+Art. 126
+Art. 13
+Art. 17
 Art. 65, Abs. 2
 Art. 113, Abs. 2
 Art. 117
@@ -4252,28 +4455,28 @@ Art. 110, Abs. 1
 Art. 114
 Art. 114, Abs. 1
 Art. 120, Abs. 1
-Art. 124, Abs. 1
-Art. 130, Abs. 2
-Art. 141, Abs. 1
-Art. 75
-Gliederungstitel 3.3.1.
-Gliederungstitel 3.3.2.
-Art. 133bis
-Art. 133ter
-Gliederungstitel 3.3.3.
-Art. 133quinquies
-Art. 136
-Gliederungstitel 3.5.
-Gliederungstitel 1.1.
-Art. 1
-Art. 3
-Art. 4
-Art. 8
-Art. 10
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -4289,24 +4492,6 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -4317,6 +4502,22 @@ geändert
 geändert
 
 nGS-Fundstelle
+22–1
+22–1
+22–1
+22–1
+22–1
+22–1
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
+26–30
 30–2
 30–2
 30–2
@@ -4324,6 +4525,8 @@ nGS-Fundstelle
 30–2
 30–2
 30–2
+30–2
+30–2
 34–1
 34–1
 34–1
@@ -4342,255 +4545,23 @@ nGS-Fundstelle
 34–1
 34–1
 34–1
-34–1
-34–1
-34–1
-37–1
-37–1
-37–1
-37–1
-37–1
-37–1
-37–1
-37–1
-37–1
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-
-131.11
-Erlassdatum
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-25.09.2002
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Art. 11
-Art. 14bis
-Art. 14ter
-Art. 16bis
-Art. 21
-Art. 23bis
-Art. 24
-Art. 26
-Art. 28
-Art. 31ter
-Art. 32
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 42
-Art. 43
-Art. 44
-Art. 48
-Art. 49
-Gliederungstitel 2.3.
-Art. 60
-Art. 61
-Gliederungstitel 3.
-Art. 72
-Art. 76
-Art. 77
-Art. 79
-Art. 80
-Art. 82
-Art. 91
-Art. 93
-Art. 101
-Art. 105
-Art. 111
-Art. 112
-Art. 123
-Art. 127
-Art. 127bis
-Art. 127ter
-
-Änderungstyp
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
-37–76
 
 53
 
 131.11
 Erlassdatum
+03.12.1998
+03.12.1998
+03.12.1998
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
+29.11.2001
 25.09.2002
 25.09.2002
 25.09.2002
@@ -4602,38 +4573,26 @@ Erlassdatum
 25.09.2002
 25.09.2002
 25.09.2002
-26.09.2002
-21.09.2004
-21.09.2004
-21.09.2004
-21.09.2004
-21.09.2004
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-04.04.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-26.09.2006
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
 
 54
 
@@ -4683,53 +4642,61 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 128
-Art. 143bis
-Art. 144
-Art. 148
-Art. 149bis
-Gliederungstitel 4.1.
-Art. 150
-Art. 151
-Art. 152
-Art. 154
-Art. 155
-Art. 160
-Gliederungstitel 1.3bis.
-Art. 25
-Art. 71
-Art. 73
-Art. 154bis
-Art. 5
-Art. 83
-Art. 84
-Art. 107
-Art. 133quater
-Art. 146
-Art. 147bis
-Art. 149
-Art. 89
-Art. 94
-Art. 108
-Art. 115
-Art. 122
-Art. 145
-Art. 147
-Art. 150bis
-Art. 156
-Art. 158
-Art. 158bis
-Art. 158ter
-Erlasstitel
-Art. 12
-Art. 16
-Art. 16ter
-Art. 16quater
-Art. 19
+Art. 124, Abs. 1
+Art. 130, Abs. 2
+Art. 141, Abs. 1
+Art. 75
+Gliederungstitel 3.3.1.
+Gliederungstitel 3.3.2.
+Art. 133bis
+Art. 133ter
+Gliederungstitel 3.3.3.
+Art. 133quinquies
+Art. 136
+Gliederungstitel 3.5.
+Gliederungstitel 1.1.
+Art. 1
+Art. 3
+Art. 4
+Art. 8
+Art. 10
+Art. 11
+Art. 14bis
+Art. 14ter
+Art. 16bis
+Art. 21
+Art. 23bis
+Art. 24
+Art. 26
+Art. 28
+Art. 31ter
+Art. 32
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 48
+Art. 49
+Gliederungstitel 2.3.
+Art. 60
 
 Änderungstyp
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -4739,25 +4706,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4768,11 +4718,32 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
+34–1
+34–1
+34–1
+37–1
+37–1
+37–1
+37–1
+37–1
+37–1
+37–1
+37–1
+37–1
 37–76
 37–76
 37–76
@@ -4785,78 +4756,71 @@ nGS-Fundstelle
 37–76
 37–76
 37–76
-39–98
-39–98
-39–98
-39–98
-39–98
-41–35
-41–35
-41–35
-41–35
-41–35
-41–35
-41–35
-41–35
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-41–65
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
 
 131.11
 Erlassdatum
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-16.04.2008
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-22.09.2010
-14.02.2011
-14.02.2011
-28.09.2011
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+25.09.2002
+26.09.2002
+21.09.2004
+21.09.2004
+21.09.2004
+21.09.2004
+21.09.2004
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
+04.04.2006
 
 Vollzugsbeginn
 keine Angabe
@@ -4892,13 +4856,266 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.06.2012
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 61
+Gliederungstitel 3.
+Art. 72
+Art. 76
+Art. 77
+Art. 79
+Art. 80
+Art. 82
+Art. 91
+Art. 93
+Art. 101
+Art. 105
+Art. 111
+Art. 112
+Art. 123
+Art. 127
+Art. 127bis
+Art. 127ter
+Art. 128
+Art. 143bis
+Art. 144
+Art. 148
+Art. 149bis
+Gliederungstitel 4.1.
+Art. 150
+Art. 151
+Art. 152
+Art. 154
+Art. 155
+Art. 160
+Gliederungstitel 1.3bis.
+Art. 25
+Art. 71
+Art. 73
+Art. 154bis
+Art. 5
+Art. 83
+Art. 84
+Art. 107
+Art. 133quater
+Art. 146
+Art. 147bis
+Art. 149
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+37–76
+39–98
+39–98
+39–98
+39–98
+39–98
+41–35
+41–35
+41–35
+41–35
+41–35
+41–35
+41–35
+41–35
+
+55
+
+131.11
+Erlassdatum
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+26.09.2006
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+16.04.2008
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+
+56
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 89
+Art. 94
+Art. 108
+Art. 115
+Art. 122
+Art. 145
+Art. 147
+Art. 150bis
+Art. 156
+Art. 158
+Art. 158bis
+Art. 158ter
+Erlasstitel
+Art. 12
+Art. 16
+Art. 16ter
+Art. 16quater
+Art. 19
 Art. 19bis
 Art. 19ter
 Art. 23ter
@@ -4924,6 +5141,129 @@ Art. 31bis
 Art. 45
 Art. 58
 Art. 66
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+41–65
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+43–82
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+
+131.11
+Erlassdatum
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+22.09.2010
+14.02.2011
+14.02.2011
+28.09.2011
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2012
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+
+Bestimmung
 Art. 70
 Art. 87
 Art. 118
@@ -4942,7 +5282,9 @@ Art. 55
 26.11.2014
 26.11.2014
 26.11.2014
+26.11.2014
 
+26.11.2014
 26.11.2014
 26.11.2014
 26.11.2014
@@ -4952,104 +5294,6 @@ Art. 55, Abs. 1
 Art. 55, Abs. 2
 Art. 55, Abs. 3
 Art. 55, Abs. 4
-
-Änderungstyp
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-43–82
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-45–83
-46–50
-46–50
-46–99
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-
-55
-
-131.11
-Erlassdatum Vollzugsbeginn
-26.11.2014
-26.11.2014
-
-Bestimmung
 Art. 65
 
 26.11.2014
@@ -5113,15 +5357,7 @@ Art. 85
 26.11.2014
 26.11.2014
 26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
 
-26.11.2014
-26.11.2014
-26.11.2014
-26.11.2014
 26.11.2014
 26.11.2014
 26.11.2014
@@ -5131,49 +5367,266 @@ Art. 85, Abs. 1
 Art. 85, Abs. 1bis
 Art. 85bis
 Art. 93, Abs. 2
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+nGS-Fundstelle
+45–83
+45–83
+45–83
+45–83
+45–83
+45–83
+46–50
+46–50
+46–99
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+2015-002
+
+57
+
+131.11
+Erlassdatum
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+
+Vollzugsbeginn
+26.11.2014
+26.11.2014
+26.11.2014
+26.11.2014
+
+Bestimmung
 Art. 124bis, Abs. 3
 Art. 124ter, Abs. 2
 Art. 149, Abs. 1
 Art. 149bis
 
 26.11.2014
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+03.06.2015
+26.04.2016
 
 26.11.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Art. 149bis, Abs. 1
+Art. 7, Abs. 1, cbis)
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 1, h)
+Art. 31ter, Abs. 1
+Art. 35
+Art. 41
+Art. 43, Abs. 1
+Art. 43, Abs. 2
+Art. 45
+Art. 45bis
+Art. 45ter
+Art. 46
+Art. 46bis, Abs. 1
+Art. 46bis, Abs. 1, bbis)
+Art. 46bis, Abs. 1, e)
+Art. 46bis, Abs. 1, ebis)
+Art. 51, Abs. 1
+Art. 51, Abs. 2
+Art. 51, Abs. 2, a)
+Art. 51, Abs. 2, b)
+Art. 51, Abs. 3
+Art. 52, Abs. 2
+Art. 61, Abs. 1
+Art. 64, Abs. 1
+Art. 67, Abs. 2
+Art. 67, Abs. 2, a)
+Art. 67, Abs. 2, b)
+Art. 67, Abs. 3
+Art. 78, Abs. 2
+Art. 79, Abs. 2
+Art. 84, Abs. 2
+Art. 144, Abs. 1
+Art. 146, Abs. 1
+Art. 146, Abs. 3
+Art. 147, Abs. 2
+Art. 152, Abs. 2
+Art. 2, Abs. 1, g)
 
-56
+58
 
 Änderungstyp
-Artikeltitel
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-Artikeltitel
 geändert
 geändert
-eingefügt
-geändert
-Artikeltitel
-geändert
-Artikeltitel
 geändert
 geändert
-Artikeltitel
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
-Artikeltitel
 geändert
 geändert
 
@@ -5183,23 +5636,171 @@ nGS-Fundstelle
 2015-002
 2015-002
 2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
-2015-002
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-036
+2016-054
+
+131.11
+Erlassdatum
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Bestimmung
+Art. 7, Abs. 1, g)
+Art. 7, Abs. 4
+Art. 12, Abs. 1, dbis)
+Art. 15, Abs. 1, abis)
+Art. 15, Abs. 4, 1.
+Art. 16, Abs. 1, b)
+Art. 16, Abs. 3
+Art. 16bis
+Art. 16ter
+Art. 16quater
+Art. 18, Abs. 2
+Art. 19, Abs. 1
+Art. 23quater, Abs. 2
+Art. 54
+Art. 62, Abs. 3
+Art. 68, Abs. 1
+Art. 104
+
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+26.04.2016
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Art. 104, Abs. 1
+Art. 111, Abs. 1
+Art. 112, Abs. 1
+Art. 118, Abs. 1
+Art. 137, Abs. 1
+Art. 164
+
+Änderungstyp
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+2016-054
+
+59
