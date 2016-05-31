@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2036/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 01.01.2016)
+vom 16.06.1994 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -88,46 +88,73 @@ als Gesetz:[^4]
 
 <sup>3</sup> Der Kantonsrat nimmt vom Geschäftsbericht Kenntnis.
 
-###### Art. 6\* Übrige Staatsverwaltung
+###### Art. 6\* …
 
-<sup>1</sup> Die Regierung lässt der zuständigen Kommission des Kantonsrates durch die Staatsverwaltung:
+###### Art. 6a\* Parlamentsdienste a) Stellung
 
-- a) Sekretariats- und im Einzelfall Sachbearbeiterdienste leisten;
-- b) Sachauskünfte erteilen.
-
-<sup>2</sup> Vorbehalten bleibt die Zuständigkeit des parlamentarischen Kommissionsdienstes.
-
-<sup>3</sup> Die Kommission kann im Rahmen ihres Auftrags vom zuständigen Departement die Anhörung von Mitarbeiterinnen und Mitarbeitern sowie die Einsichtnahme in Akten verlangen. Das Departement hat das Recht, sich zum Ergebnis einer Befragung zu äussern. In Akten, die unter das Amtsgeheimnis fallen, nimmt die Kommission durch eine Abordnung Einblick.
-
-###### Art. 7\* Parlamentsdienste
-
-<sup>1</sup> Parlamentsdienste sind:
-
-- a) Dienststellen der Staatskanzlei, soweit sie Aufgaben für den Kantonsrat erfüllen;
-- b) der parlamentarische Kommissionsdienst;
-- c) das von der Finanzkontrolle geführte Sekretariat für die zuständige Kommission des Kantonsrates.
+<sup>1</sup> Die Parlamentsdienste umfassen den Ratsdienst und den parlamentarischen Kommissionsdienst.
 
 <sup>2</sup> Die Parlamentsdienste sind dem ihnen vorgesetzten Organ des Kantonsrates unmittelbar verantwortlich.
 
-###### Art. 7a\* Parlamentarischer Kommissionsdienst a) Aufgaben
+<sup>3</sup> Sie sind administrativ der Staatskanzlei zugeordnet.
 
-<sup>1</sup> Der parlamentarische Kommissionsdienst unterstützt die ständigen Kommissionen sowie die Vertretungen in interkantonalen und internationalen parlamentarischen Gremien insbesondere durch:
+###### Art. 6b\* b) Aufgaben
+
+<sup>1</sup> Die Parlamentsdienste erfüllen insbesondere folgende Aufgaben:
+
+- a) Sicherstellung des Ratsbetriebs;
+- b) Geschäfts- und Protokollführung für:
+  -  das Präsidium des Kantonsrates;
+  -  die Kommissionen und Vertretungen.
+- c) Erteilung von Verfahrens-, Rechts- und Sachauskünften an die Organe und Mitglieder des Kantonsrates;
+- d) Zustellung der Beratungsunterlagen an die Mitglieder der Regierung und den Staatssekretär;
+- e) Information der Öffentlichkeit über Angelegenheiten von Kantonsrat, Präsidium, Kommissionen und Vertretungen.
+
+###### Art. 6c\* c) Ratsdienst
+
+<sup>1</sup> Der Ratsdienst erfüllt die den Parlamentsdiensten übertragenen Aufgaben, soweit nicht nach diesem Erlass oder dem Geschäftsreglement des Kantonsrates der parlamentarische Kommissionsdienst zuständig ist.
+
+<sup>2</sup> Der Ratsdienst handelt nach Weisung sowie unter Aufsicht des Präsidiums des Kantonsrates.
+
+###### Art. 7\* …
+
+###### Art. 7a\* d) Parlamentarischer Kommissionsdienst\*
+
+<sup>1</sup> Der parlamentarische Kommissionsdienst unterstützt die Kommissionen sowie die Vertretungen in interkantonalen und internationalen parlamentarischen Gremien insbesondere durch:\*
 
 - a) Geschäftsführung;
 - b) Protokollführung;
-- c) Beratung in Verfahrensfragen sowie Erteilung von Sach- und Rechtsauskünften;
+- c)\* Erteilung von Verfahrens-, Rechts- und Sachauskünften;
 - d) Bereitstellung von Dokumentationen.
 
-###### Art. 7b\* b) Stellung
+<sup>2</sup> Der parlamentarische Kommissionsdienst handelt nach Weisung sowie unter Aufsicht des zuständigen Kommissionspräsidenten.\*
 
-<sup>1</sup> Der parlamentarische Kommissionsdienst ist administrativ der Staatskanzlei zugeordnet. Der Staatssekretär wählt den Leiter und das weitere Personal.
+###### Art. 7b\* …
 
-<sup>2</sup> Der parlamentarische Kommissionsdienst handelt nach Weisung sowie unter Aufsicht des Kommissionspräsidenten.
+###### Art. 7c\* e) Personal
 
-<sup>3</sup> Das Präsidium des Kantonsrates:
+<sup>1</sup> Für Begründung und Beendigung sowie Gestaltung des Arbeitsverhältnisses sind zuständig:
 
-- a) übt die Oberaufsicht aus;
-- b) genehmigt die Wahl des Leiters.
+- a) das Präsidium des Kantonsrates für die Leiterin oder den Leiter der Parlamentsdienste. Der Staatssekretär stellt Antrag;
+- b) die Leiterin oder der Leiter der Parlamentsdienste für die weiteren Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste.
+
+###### Art. 7d\* f) Leistungen der Staatskanzlei
+
+<sup>1</sup> Das Präsidium des Kantonsrates und der Staatssekretär vereinbaren vor Erstellung des Budgets, welche unterstützenden Leistungen die Staatskanzlei im Aufgabenbereich der Parlamentsdienste erbringt.
+
+<sup>2</sup> Die Staatskanzlei stellt den Parlamentsdiensten die zur Erfüllung ihrer Aufgaben erforderlichen Dokumente und Daten in elektronischer Form zur Verfügung.
+
+###### Art. 7e\* g) Mitwirkung der Finanzkontrolle
+
+<sup>1</sup> Die Finanzkontrolle besorgt die Geschäfts- und Protokollführung für die nach dem Geschäftsreglement des Kantonsrates für die Behandlung von Geschäften des Finanzhaushalts zuständige Kommission.
+
+###### Art. 7f\* h) Mitwirkung der übrigen Staatsverwaltung
+
+<sup>1</sup> Die Geschäfts- und Protokollführung für eine nichtständige Kommission kann vom Präsidium des Kantonsrates im Einvernehmen mit der Vorsteherin oder dem Vorsteher einer Mitarbeiterin oder einem Mitarbeiter des zuständigen Departementes übertragen werden.
+
+<sup>2</sup> Das zuständige Departement erteilt Auskünfte an Mitglieder des Kantonsrates.
+
+<sup>3</sup> Die Kommission kann im Rahmen ihres Auftrags vom zuständigen Departement die Anhörung von Mitarbeiterinnen und Mitarbeitern sowie die Einsichtnahme in Akten verlangen. Das Departement hat das Recht, sich zum Ergebnis einer Befragung zu äussern. In Akten, die unter das Amtsgeheimnis fallen, nimmt die Kommission durch eine Abordnung Einblick.
 
 ## (1.3.) 3. Datenschutz[^5]
 
@@ -274,7 +301,7 @@ als Gesetz:[^4]
 - c) sorgt für die Öffentlichkeitsarbeit;
 - d) leitet die Staatskanzlei.
 
-<sup>2</sup> Die Regierung regelt die Stellvertretung.
+<sup>2</sup> Die Regierung regelt im Einvernehmen mit dem Präsidium die Stellvertretung.\*
 
 ## (2.2.) 2. Departemente
 
@@ -496,9 +523,9 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die zuständige Kommission des Kantonsrates, die Regierung und die Departemente können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie in Fragen der Finanzaufsicht als beratendes Organ beiziehen.
 
-<sup>2</sup> Die Finanzkontrolle führt das Sekretariat der zuständigen Kommission des Kantonsrates.
+<sup>2</sup> …\*
 
-<sup>3</sup> Sie kann von der Regierung und den Departementen beratend beigezogen werden:
+<sup>3</sup> Die Finanzkontrolle kann von der Regierung und den Departementen beratend beigezogen werden:\*
 
 - a) bei Fragen der Rechnungslegung und der Organisation des Rechnungswesens;
 - b) bei der Einführung von Systemen des Personal- und Rechnungswesens;
@@ -789,6 +816,11 @@ als Gesetz:[^4]
   -  einziger oder bedeutender Anteilseigner ist oder
   -  im obersten Leitungsorgan vertreten ist.
 
+<sup>3</sup> Nicht als Organisationen mit kantonaler Beteiligung gelten unabhängig von ihrer Rechtsform:\*
+
+- a) interkantonale Direktorenkonferenzen;
+- b) internationale, interkantonale und kantonale Fachgremien wie Kommissionen, Ausschüsse und Arbeitsgruppen.
+
 ###### Art. 94b\* Veröffentlichung
 
 <sup>1</sup> Die Regierung veröffentlicht periodisch, wenigstens einmal je Amtsdauer, eine Übersicht über die Organisationen mit kantonaler Beteiligung.
@@ -832,6 +864,28 @@ als Gesetz:[^4]
 
 <sup>3</sup> Die Regierung oder die von ihr beauftragte Stelle bezeichnet die von den Organisationen mit kantonaler Beteiligung einzureichenden Unterlagen. Vorbehalten bleiben besondere gesetzliche Bestimmungen und zwischenstaatliche Vereinbarungen.
 
+###### Art. 94i\* Einsitznahme von Mitgliedern der Regierung in oberste strategische Leitungsorgane a) Voraussetzungen
+
+<sup>1</sup> Die Einsitznahme von Mitgliedern der Regierung in ein oberstes strategisches Leitungsorgan einer Organisation mit kantonaler Beteiligung bedarf:
+
+- a) einer gesetzlichen Grundlage oder
+- b) der Genehmigung durch den Kantonsrat.
+
+<sup>2</sup> Die Genehmigung nach Abs. 1 Bst. b dieser Bestimmung gilt unbefristet, wenn eine Befristung nicht ausdrücklich vorgesehen wird.
+
+###### Art. 94j\* b) Ausnahme
+
+<sup>1</sup> Ein Mitglied der Regierung kann ohne das Vorliegen der Voraussetzungen nach Art. 94i Abs. 1 dieses Erlasses Einsitz in das oberste strategische Leitungsorgan nehmen, wenn:
+
+- a) der Kanton sich neu an einer Organisation beteiligt oder
+- b) die Organisation einen dringlichen politischen Steuerungsbedarf aufweist.
+
+<sup>2</sup> Die Regierung legt dem Kantonsrat eine Einsitznahme nach Abs. 1 dieser Bestimmung zur Genehmigung vor, wenn sie länger als zwei Jahre dauert und in dieser Frist keine gesetzliche Grundlage für die Einsitznahme geschaffen wird.
+
+###### Art. 94k\* c) Ausstand
+
+<sup>1</sup> Art. 7 Abs. 1 Bst. b des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^21] findet keine Anwendung, wenn die Einsitznahme von Mitgliedern der Regierung in ein oberstes strategisches Leitungsorgan nach Art. 94i Abs. 1 dieses Erlasses erfolgt.
+
 # (5.) V. Schlussbestimmungen
 
 ###### Art. 95\* Verordnungen
@@ -846,37 +900,41 @@ als Gesetz:[^4]
 - f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
 - g) …
 
-###### Art. 96 [^21]
+###### Art. 96 [^22]
 
-###### Art. 97 [^22]
+###### Art. 97 [^23]
 
-###### Art. 98 [^23]
+###### Art. 98 [^24]
 
-###### Art. 99 [^24]
+###### Art. 99 [^25]
 
-###### Art. 100 [^25]
+###### Art. 100 [^26]
 
-###### Art. 101 [^26]
+###### Art. 101 [^27]
 
-###### Art. 102 [^27]
+###### Art. 102 [^28]
 
-###### Art. 103 [^28]
+###### Art. 103 [^29]
 
-###### Art. 104 [^29]
+###### Art. 104 [^30]
 
-###### Art. 105 [^30]
+###### Art. 105 [^31]
 
 ###### Art. 106\* Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^31];
-- b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929[^32];
-- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975[^33].
+- a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^32];
+- b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 1929[^33];
+- c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975[^34].
 
 ###### Art. 107 Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+
+###### Art. 108\* Übergangsbestimmung des IX. Nachtrags vom 17. November 2015
+
+<sup>1</sup> Arbeitsverträge von Mitarbeitenden der Parlamentsdienste, die vor Vollzugsbeginn dieses Erlasses abgeschlossen worden sind, werden nach den Bestimmungen dieses Erlasses weitergeführt.
 
 nGS 29–68
 
@@ -892,9 +950,23 @@ nGS 29–68
 | Art. 5 | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
 | Art. 5a | geändert | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 6 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 6 | aufgehoben | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 6a | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 6b | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 6c | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 7 | geändert | 43–109 | 10.06.2008 | *keine Angabe* |
+| Art. 7 | aufgehoben | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 7a | eingefügt | 43–109 | 10.06.2008 | *keine Angabe* |
+| Art. 7a | Artikeltitel geändert | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7a, Abs. 1 | geändert | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7a, Abs. 1, c) | geändert | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7a, Abs. 2 | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 7b | eingefügt | 43–109 | 10.06.2008 | *keine Angabe* |
+| Art. 7b | aufgehoben | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7c | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7d | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7e | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 7f | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 8 | aufgehoben | 44–37 | 20.01.2009 | *keine Angabe* |
 | Art. 9 | aufgehoben | 44–37 | 20.01.2009 | *keine Angabe* |
 | Art. 10 | aufgehoben | 44–37 | 20.01.2009 | *keine Angabe* |
@@ -929,6 +1001,7 @@ nGS 29–68
 | Art. 17 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 18 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 20 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 20, Abs. 2 | geändert | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 23, Abs. 1, b) | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 27 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 28 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
@@ -961,6 +1034,8 @@ nGS 29–68
 | Art. 42i | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42j | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42k | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
+| Art. 42k, Abs. 2 | aufgehoben | 2016-037 | 17.11.2015 | 01.06.2016 |
+| Art. 42k, Abs. 3 | geändert | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Gliederungstitel 2<sup>bis</sup>.3. | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42l | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42l, Abs. 5 | eingefügt | 2015-003 | 18.11.2014 | 18.11.2014 |
@@ -1027,6 +1102,7 @@ nGS 29–68
 | Gliederungstitel 4<sup>bis</sup>. | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
 | Gliederungstitel 4<sup>bis</sup>.1. | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 94a | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
+| Art. 94a, Abs. 3 | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
 | Art. 94b | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 94c | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 94d | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
@@ -1036,8 +1112,12 @@ nGS 29–68
 | Art. 94f | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 94g | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
 | Art. 94h | eingefügt | 47–79 | 26.06.2012 | *keine Angabe* |
+| Art. 94i | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
+| Art. 94j | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
+| Art. 94k | eingefügt | 2016-038 | 02.02.2016 | 01.06.2016 |
 | Art. 95 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 106 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 108 | eingefügt | 2016-037 | 17.11.2015 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1158,6 +1238,24 @@ nGS 29–68
 | 26.06.2012 | *keine Angabe* | Art. 94h | eingefügt | 47–79 |
 | 18.11.2014 | 18.11.2014 | Art. 3 | aufgehoben | 2015-003 |
 | 18.11.2014 | 18.11.2014 | Art. 42l, Abs. 5 | eingefügt | 2015-003 |
+| 17.11.2015 | 01.06.2016 | Art. 6 | aufgehoben | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 6a | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 6b | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 6c | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7 | aufgehoben | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7a | Artikeltitel geändert | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7a, Abs. 1 | geändert | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7a, Abs. 1, c) | geändert | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7a, Abs. 2 | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7b | aufgehoben | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7c | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7d | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7e | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 7f | eingefügt | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 20, Abs. 2 | geändert | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 42k, Abs. 2 | aufgehoben | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 42k, Abs. 3 | geändert | 2016-037 |
+| 17.11.2015 | 01.06.2016 | Art. 108 | eingefügt | 2016-037 |
 | 02.02.2016 | 01.01.2016 | Art. 16b, Abs. 1 | geändert | 2016-022 |
 | 02.02.2016 | 01.01.2016 | Art. 16b, Abs. 2 | geändert | 2016-022 |
 | 02.02.2016 | 01.01.2016 | Art. 16d, Abs. 1 | geändert | 2016-022 |
@@ -1197,6 +1295,10 @@ nGS 29–68
 | 02.02.2016 | 01.01.2016 | Art. 65, Abs. 1, a) | geändert | 2016-022 |
 | 02.02.2016 | 01.01.2016 | Art. 65, Abs. 1, d) | geändert | 2016-022 |
 | 02.02.2016 | 01.01.2016 | Art. 66, Abs. 3, 1. | geändert | 2016-022 |
+| 02.02.2016 | 01.06.2016 | Art. 94a, Abs. 3 | eingefügt | 2016-038 |
+| 02.02.2016 | 01.06.2016 | Art. 94i | eingefügt | 2016-038 |
+| 02.02.2016 | 01.06.2016 | Art. 94j | eingefügt | 2016-038 |
+| 02.02.2016 | 01.06.2016 | Art. 94k | eingefügt | 2016-038 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
@@ -1218,7 +1320,7 @@ nGS 29–68
 [^18]: In Vollzug ab 1. Januar 1997.
 [^19]: Art. 7 Abs. 1 RIG, sGS 125.1.
 [^20]: Personalgesetz, sGS 143.1.
-[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: sGS 951.1.
 [^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1228,6 +1330,7 @@ nGS 29–68
 [^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^31]: nGS 16–52 (sGS 151.1).
-[^32]: nGS 11–105 (sGS 831.1).
-[^33]: nGS 22–50 (sGS 831.5).
+[^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^32]: nGS 16–52 (sGS 151.1).
+[^33]: nGS 11–105 (sGS 831.1).
+[^34]: nGS 22–50 (sGS 831.5).
