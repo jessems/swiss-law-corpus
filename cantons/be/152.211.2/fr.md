@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Staatskanzlei"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133607/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/133609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23823"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la délégation de compétences de la Chancellerie d’Etat (ODDél CHA)
-du 24.04.2014 (état au 01.01.2015)
+du 24.04.2014 (état au 01.06.2016)
 
 La Chancellerie d'Etat du canton de Berne,
 vu l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
@@ -67,20 +67,17 @@ RSB 621.11
 2
 
 Art. 3
-2. Secrétariat général, offices et Service du personnel
+2. Secrétariat d'état-major, offices et Service du personnel *
 1
-Les vice-chanceliers et vice-chancelières, le secrétaire général ou la
-secrétaire générale, les chefs et cheffes d’office ainsi que le chef ou la cheffe
-du Service du personnel engagent leurs collaborateurs et collaboratrices sous
-réserve de l’alinéa 2.
+Les vice-chanceliers et vice-chancelières, le chef ou la cheffe du Secrétariat
+d'état-major, les chefs et cheffes d’office ainsi que le chef ou la cheffe du
+Service du personnel engagent leurs collaborateurs et collaboratrices sous
+réserve de l’alinéa 2. *
 2
 
 L’engagement des personnes suivantes nécessite l’approbation préalable du
 chancelier ou de la chancelière:
-a
-
-suppléant ou suppléante du secrétaire général ou de la secrétaire
-générale,
+a * chef suppléant ou cheffe suppléante du Secrétariat d'état-major,
 b
 suppléants et suppléantes des chefs et cheffes d’office,
 c
@@ -93,9 +90,9 @@ Autorisations et instructions en droit du personnel
 1
 La compétence d’accorder les autorisations et de donner les instructions
 relevant du droit du personnel au sens de l’OPers revient, sous réserve de
-l’alinéa 2, aux vice-chanceliers et vice-chancelières, au secrétaire général ou à
-la secrétaire générale, au chef ou à la cheffe d’office et au chef ou à la cheffe
-du Service du personnel.
+l’alinéa 2, aux vice-chanceliers et vice-chancelières, au chef ou à la cheffe du
+Secrétariat d'état-major, au chef ou à la cheffe d’office ainsi qu'au chef ou à la
+cheffe du Service du personnel. *
 2
 
 a
@@ -148,11 +145,11 @@ dépenses liées périodiques: jusqu'à 100 000 francs.
 
 Art. 7
 
-Secrétaire général ou secrétaire générale, chefs et cheffes
-d’office
+Chef ou cheffe du Secrétariat d'état-major, chefs et cheffes
+d’office *
 1
-Le secrétaire général ou la secrétaire générale et les chefs et cheffes d’office
-autorisent les dépenses suivantes:
+Le chef ou la cheffe du Secrétariat d'état-major et les chefs et cheffes d’office
+autorisent les dépenses suivantes: *
 a
 b
 c
@@ -190,12 +187,24 @@ Décision
 24.04.2014
 13.11.2014
 13.11.2014
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
 
 Entrée en
 vigueur
 01.06.2014
 01.01.2015
 01.01.2015
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Elément
 
@@ -206,14 +215,32 @@ Référence ROB
 Texte législatif
 Art. 5
 Art. 6 al. 1
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2, a
+Art. 4 al. 1
+Art. 7
+Art. 7 al. 1
 
 première version
 modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 
 14-43
 14-112
 14-112
+16-031
+16-031
+16-031
+16-031
+16-031
+16-031
 
 5
 
@@ -225,27 +252,57 @@ Elément
 Décision
 
 Texte législatif
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2, a
+Art. 4 al. 1
 Art. 5
 Art. 6 al. 1
+Art. 7
+Art. 7 al. 1
 
 24.04.2014
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
 13.11.2014
 13.11.2014
+13.04.2016
+13.04.2016
 
 Entrée en
 vigueur
 01.06.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2015
 01.01.2015
+01.06.2016
+01.06.2016
 
 Modification
 
 Référence ROB
 
 première version
+titre modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 
 14-43
+16-031
+16-031
+16-031
+16-031
 14-112
 14-112
+16-031
+16-031

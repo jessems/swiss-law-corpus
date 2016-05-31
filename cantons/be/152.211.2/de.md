@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Staatskanzlei"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133607/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/133609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23823"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Delegation von Befugnissen der Staatskanzlei (DelDV STA)
-vom 24.04.2014 (Stand 01.01.2015)
+vom 24.04.2014 (Stand 01.06.2016)
 
 Die Staatskanzlei des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
@@ -64,22 +64,19 @@ BSG 621.11
 2
 
 Art. 3
-2. Generalsekretariat, Ämter und Personaldienst
+2. Stabsabteilung, Ämter und Personaldienst *
 1
-Die Vizestaatsschreiberinnen und Vizestaatsschreiber, die Generalsekretärin
-oder der Generalsekretär, die Amtsvorsteherinnen und Amtsvorsteher und die
-Leiterin oder der Leiter des Personaldienstes sind unter Vorbehalt von Absatz 2
-zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter.
+Die Vizestaatsschreiberinnen und Vizestaatsschreiber, die Leiterin oder der
+Leiter der Stabsabteilung, die Amtsvorsteherinnen und Amtsvorsteher sowie
+die Leiterin oder der Leiter des Personaldienstes sind unter Vorbehalt von Absatz 2 zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter. *
 2
 
 Die Anstellung folgender Personen bedarf der vorgängigen Zustimmung der
 Staatsschreiberin oder des Staatsschreibers:
-a
+a * stellvertretende Leiterin oder stellvertretender Leiter der Stabsabteilung,
 b
-c
-
-Generalsekretärin-Stellvertreterin oder Generalsekretär-Stellvertreter,
 Amtsvorsteher-Stellvertreterinnen und -Stellvertreter,
+c
 Abteilungsvorsteherinnen und Abteilungsvorsteher.
 3
 Der Entscheid über die Besetzung oder Wiederbesetzung einer Stelle obliegt
@@ -87,8 +84,8 @@ in jedem Fall der Staatsschreiberin oder dem Staatsschreiber.
 Art. 4
 Personalrechtliche Bewilligungen und Anordnungen
 1
-Die Befugnis zur Erteilung von personalrechtlichen Bewilligungen und Anordnungen im Sinne der PV steht unter Vorbehalt von Absatz 2 den Vizestaatsschreiberinnen und Vizestaatsschreiber, der Generalsekretärin oder dem Generalsekretär, den Amtsvorsteherinnen und Amtsvorstehern und der Leiterin
-oder dem Leiter des Personaldienstes zu.
+Die Befugnis zur Erteilung von personalrechtlichen Bewilligungen und Anordnungen im Sinne der PV steht unter Vorbehalt von Absatz 2 den Vizestaatsschreiberinnen und Vizestaatsschreiber, der Leiterin oder dem Leiter der
+Stabsabteilung, den Amtsvorsteherinnen und Amtsvorstehern sowie der Leiterin oder dem Leiter des Personaldienstes zu. *
 2
 
 a
@@ -141,10 +138,11 @@ gebundene wiederkehrende Ausgaben: bis 100 000 Franken.
 
 Art. 7
 
-Generalsekretärin oder Generalsekretär, Amtsvorsteherinnen und
-Amtsvorsteher
+Leiterin oder Leiter der Stabsabteilung, Amtsvorsteherinnen und
+Amtsvorsteher *
 1
-Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen und Amtsvorsteher bewilligen folgende Ausgaben:
+Die Leiterin oder der Leiter der Stabsabteilung sowie die Amtsvorsteherinnen
+und Amtsvorsteher bewilligen folgende Ausgaben: *
 a
 b
 c
@@ -181,26 +179,56 @@ Beschluss
 24.04.2014
 13.11.2014
 13.11.2014
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
 
 Inkrafttreten
 01.06.2014
 01.01.2015
 01.01.2015
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Element
 Erlass
 Art. 5
 Art. 6 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2, a
+Art. 4 Abs. 1
+Art. 7
+Art. 7 Abs. 1
 
 Änderung
 Erstfassung
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
 14-43
 14-112
 14-112
+16-031
+16-031
+16-031
+16-031
+16-031
+16-031
 
 5
 
@@ -209,25 +237,55 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2, a
+Art. 4 Abs. 1
 Art. 5
 Art. 6 Abs. 1
+Art. 7
+Art. 7 Abs. 1
 
 Beschluss
 24.04.2014
+13.04.2016
+13.04.2016
+13.04.2016
+13.04.2016
 13.11.2014
 13.11.2014
+13.04.2016
+13.04.2016
 
 Inkrafttreten
 01.06.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2015
 01.01.2015
+01.06.2016
+01.06.2016
 
 Änderung
 Erstfassung
+Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
 14-43
+16-031
+16-031
+16-031
+16-031
 14-112
 14-112
+16-031
+16-031
