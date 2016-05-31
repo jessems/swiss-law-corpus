@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.22"
 title: "Gesetz über das Zentrum für Labormedizin"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.22/versions/629/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.22/versions/2080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Zentrum für Labormedizin
 
 (GZL)
 
-vom 26.01.2010 (Stand 01.01.2011)
+vom 26.01.2010 (Stand 01.06.2016)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -56,14 +56,14 @@ als Gesetz:[^2]
 - b) Geschäftsleitung;
 - c) Revisionsstelle.
 
-###### Art. 4 Verwaltungsrat a) Zusammensetzung
+###### Art. 4 Verwaltungsrat a) Zusammensetzung und Wahl\*
 
 <sup>1</sup> Der Verwaltungsrat setzt sich zusammen aus:
 
-- a) höchstens sechs nach fachlichen Kriterien gewählten Mitgliedern und
-- b) einer Vertreterin oder einem Vertreter des zuständigen Departementes.
+- a)\* höchstens sechs nach fachlichen Kriterien gewählten Mitgliedern. Mitglieder anderer Organe des Zentrums für Labormedizin sind nicht wählbar;
+- b)\* einer Vertreterin oder einem Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher.
 
-<sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
+<sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
 
 ###### Art. 5 b) Zuständigkeit
 
@@ -105,14 +105,16 @@ als Gesetz:[^2]
 - a) legt den Leistungsauftrag fest;
 - b) genehmigt das Statut des Zentrums;
 - c) übt die Aufsicht über das Zentrum aus;
-- d) wählt den Verwaltungsrat;
-- e) kann Mitglieder des Verwaltungsrates aus wichtigen Gründen während der Amtsdauer abberufen;
+- d)\* wählt den Verwaltungsrat und bestimmt den Vorsitz;
+- e)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^3] werden sachgemäss angewendet;
 - f) bestimmt die Entschädigung der Mitglieder des Verwaltungsrates;
 - g) legt Vorgaben über Qualitätssicherung und Controlling fest;
 - h) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
 - i) genehmigt den Geschäftsbericht;
 - j) legt Vorgaben über die Erstattung des Leistungsberichts fest;
 - k) genehmigt den Leistungsbericht.
+
+<sup>2</sup> Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.\*
 
 ###### Art. 9 Kantonsrat
 
@@ -123,7 +125,7 @@ als Gesetz:[^2]
 - c) legt im Rahmen des Staatsvoranschlags Vorgaben für die Erwirtschaftung von Überschüssen fest;
 - d) nimmt Kenntnis vom Leistungsbericht und vom Geschäftsbericht.
 
-<sup>2</sup> Der Kantonsrat kann anstelle der Festlegung von Vorgaben für die Erwirtschaftung von Überschüssen im Rahmen des Staatsvoranschlags einen Globalkredit beschliessen. Die Bestimmungen des Gesetzes über die Spitalverbunde vom 22. September 2002[^3] über den Globalkredit werden sachgemäss angewendet.
+<sup>2</sup> Der Kantonsrat kann anstelle der Festlegung von Vorgaben für die Erwirtschaftung von Überschüssen im Rahmen des Staatsvoranschlags einen Globalkredit beschliessen. Die Bestimmungen des Gesetzes über die Spitalverbunde vom 22. September 2002[^4] über den Globalkredit werden sachgemäss angewendet.
 
 # (3.) III. Betrieb
 
@@ -158,7 +160,7 @@ als Gesetz:[^2]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 14 [^4]
+###### Art. 14 [^5]
 
 ###### Art. 15 Übergangsbestimmungen a) Errichtung des Zentrums
 
@@ -194,14 +196,29 @@ nGS 45–88
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–88 | 26.01.2010 | 01.01.2011 |
+| Art. 4 | Artikeltitel geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 4, Abs. 1, a) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 4, Abs. 1, b) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 4, Abs. 2 | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 1, d) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 1, e) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 2 | eingefügt | 2016-048 | 04.08.2015 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 26.01.2010 | 01.01.2011 | Erlass | Grunderlass | 45–88 |
+| 04.08.2015 | 01.06.2016 | Art. 4 | Artikeltitel geändert | 2016-048 |
+| 04.08.2015 | 01.06.2016 | Art. 4, Abs. 1, a) | geändert | 2016-048 |
+| 04.08.2015 | 01.06.2016 | Art. 4, Abs. 1, b) | geändert | 2016-048 |
+| 04.08.2015 | 01.06.2016 | Art. 4, Abs. 2 | geändert | 2016-048 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 1, d) | geändert | 2016-048 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 1, e) | geändert | 2016-048 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2 | eingefügt | 2016-048 |
 
 [^1]: ABl 2009, 1649 ff.
 [^2]: Abgekürzt GZL. Vom Kantonsrat erlassen am 1. Dezember 2009; nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Januar 2010; in Vollzug ab 1. Januar 2011.
-[^3]: sGS 320.2.
-[^4]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^3]: sGS 143.1.
+[^4]: sGS 320.2.
+[^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
