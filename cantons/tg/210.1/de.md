@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/92967/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/92975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.1
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-vom 3. Juli 1991 (Stand 1. April 2016)
+vom 3. Juli 1991 (Stand 1. Juni 2016)
 
 1. Sachliche Zuständigkeit
 § 1
@@ -249,7 +249,9 @@ Klage auf Ungültigkeit einer Ehe (Artikel 106 Absatz 1 ZGB);
 3.3.
 Mitwirkung bei Abklärung und Aufsicht über die Vermittlung von
 Kindern zur Adoption (Artikel 269c Absatz 3 ZGB);
-
+3.4.
+Erteilung von Bewilligungen und Ausübung der Aufsicht im Bereich
+der ausserfamiliären Kinderbetreuung (Artikel 316 Absatz 1 ZGB;
 1)
 2)
 3)
@@ -264,23 +266,20 @@ SR 831.40
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
-3.4.
-
-Erteilung von Bewilligungen und Ausübung der Aufsicht im Bereich
-der ausserfamiliären Kinderbetreuung (Artikel 316 Absatz 1 ZGB4));
 3.5.
+
 Aufgaben und Entscheide im Zusammenhang mit Adoptionsplatzierungen (Artikel 316 Absatz 1bis ZGB);
 3.6.
 Aufgaben, die gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum
-Schutz von Kindern und Erwachsenen (BG-KKE2)) der für das
-HKsÜ3) und das HEsÜ4) zuständigen Zentralen Behörde des Kantons
+Schutz von Kindern und Erwachsenen (BG-KKE1)) der für das
+HKsÜ2) und das HEsÜ3) zuständigen Zentralen Behörde des Kantons
 obliegen.
 4.
 Ermächtigung von Geldinstituten und Genossenschaften zur Viehverpfändung
 (Artikel 885 Absatz 1 ZGB);
 5.
-Vollziehung von Schenkungsauflagen (Artikel 246 Absatz 2 OR5));
-5a. * Bewilligung und Aufsicht betreffend die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen im Ausland (Artikel 406c Absatz 1 OR)6) 7);
+Vollziehung von Schenkungsauflagen (Artikel 246 Absatz 2 OR4));
+5a. * Bewilligung und Aufsicht betreffend die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen im Ausland (Artikel 406c Absatz 1 OR)5) 6);
 6.
 Bewilligung zur Ausgabe von Warenpapieren (Artikel 482 Absatz 1 OR);
 7.
@@ -301,32 +300,31 @@ Vermittlung von geeigneten Plätzen zur ausserfamiliären Kinderbetreuung, sowei
 3.
 fachliche Begutachtung und Beratung in allen Fragen der ausserfamiliären
 Kinderbetreuung;
-4)
+4.
+Begleitung und Krisenintervention bei ausserfamiliärer Kinderbetreuung, soweit diese Aufgaben nicht von Dritten wahrgenommen werden;
+
+1)
 2)
 3)
 4)
 5)
-6)
 
-SR 210
 SR 211.222.32
 SR 0.211.231.011
 SR 0.211.232.1
 SR 220
 Gemäss RRB vom 7. Dezember 1999 ist das Departement für Justiz und Sicherheit zuständig.
-7)
+6)
 Vom Bund genehmigt am 13. Juli 1999.
 
 6
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
-4.
 5.
 
 210.1
 
-Begleitung und Krisenintervention bei ausserfamiliärer Kinderbetreuung, soweit diese Aufgaben nicht von Dritten wahrgenommen werden;
 Sicherstellung der Aus- und Weiterbildung von Personen, welche im Bereich
 der ausserfamiliären Kinderbetreuung tätig sind.
 
@@ -356,6 +354,9 @@ die Notariate;
 Regierungsrat
 1 Der Regierungsrat ist zuständig für:
 1. * ...
+2. * ...
+3.
+Bewilligung für das Pfandleihgewerbe (Artikel 907 Absatz 1 ZGB);
 1)
 2)
 3)
@@ -371,14 +372,10 @@ Vom Bund genehmigt am 13. Juli 1999.
 7
 
 210.1
-2. *
-3.
 4.
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
-...
-Bewilligung für das Pfandleihgewerbe (Artikel 907 Absatz 1 ZGB);
 Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR1)).
 
 § 15 *
@@ -410,6 +407,7 @@ Mitglieder und der Sekretariate der Kindes- und Erwachsenenschutzbehörden.
 3 Jede Kindes- und Erwachsenenschutzbehörde regelt in einer Geschäftsordnung die
 Aufgabenteilung und die interne Organisation. Diese Geschäftsordnung bedarf der
 Genehmigung durch das Obergericht.
+
 1)
 2)
 
@@ -471,35 +469,34 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 2.2. Grundbuchamt und Notariat
 § 18 *
-Amtsgebiet1)
-1 Jeder Kreis hat einen Grundbuchverwalter und einen Notar. Ausnahmsweise kann
-der Grundbuchverwalter oder der Notar in mehreren Kreisen tätig sein.
-2 Die örtliche Zuständigkeit richtet sich nach dem Anhang zu diesem Gesetz.
+Amtsgebiet, Sitz *
+1 Jeder Bezirk hat ein Grundbuchamt und Notariat. *
+2 Der Regierungsrat legt den Sitz der Grundbuchämter und Notariate fest. *
+3 Die Grundbuchämter und Notariate können Aussenstellen führen. Der Regierungsrat bestimmt die Aussenstellen und deren Kompetenzen. *
 § 19
-Amtsführung
-1 Grundbuchamt und Notariat werden in der Regel vom gleichen Amtsinhaber geführt.
-2 Der Regierungsrat kann nach Anhören der Gemeinderäte des Kreises die Ämter aus
-wichtigen Gründen trennen.
-§ 20
-Stellvertretung
-1 Der Regierungsrat bezeichnet für jedes Grundbuchamt und Notariat ein stellvertretendes Amt. Aus wichtigen Gründen können ausserordentliche Stellvertreter eingesetzt werden.
-§ 21
-Fähigkeitsausweis, Substituten
-1 Für die Führung eines Grundbuchamtes oder Notariates sowie für die Tätigkeit als
-Substitut ist ein Fähigkeitsausweis erforderlich. Der Regierungsrat regelt die fachlichen Voraussetzungen.
-2 Substituten haben die gleichen Amtsbefugnisse wie der Amtsinhaber.
+Amtsführung, Urkundspersonen *
+1 Das Grundbuchamt und Notariat wird von einem Grundbuchverwalter und Notar
+geführt. *
+2 Das Grundbuchamt und Notariat kann auch getrennt geführt werden. *
+3 Für das Grundbuchamt und Notariat sind weitere Grundbuchverwalter und Notare
+als Urkundspersonen tätig. *
+§ 20 *
 
-1)
+…
+
+§ 21
+Fähigkeitsausweis *
+1 Für die Führung eines Grundbuchamtes und Notariates sowie für die Tätigkeit als
+Grundbuchverwalter und Notar ist ein Fähigkeitsausweis erforderlich. Der Regierungsrat regelt die fachlichen Voraussetzungen. *
+2 … *
 
 10
-
-Vom Bund genehmigt am 14. August 2000.
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
 210.1
 
-2.3. Zivilstandsamt2)
+2.3. Zivilstandsamt1)
 § 22 *
 Amtsgebiet
 1 Jeder Bezirk hat ein Zivilstandsamt.
@@ -509,7 +506,8 @@ Amtssitz, Traulokal
 2 Das zuständige Departement kann pro Bezirk mehrere amtliche Traulokale bewilligen, sofern die damit verbundenen Kosten vom Gesuchsteller getragen werden.
 § 23a * Anstellung
 1 Das zuständige Departement ernennt den leitenden Zivilstandsbeamten.
-2 Das weitere Personal wird vom Amt für Handelsregister und Zivilstandswesen angestellt.
+2 Das weitere Personal wird vom Amt für Handelsregister und Zivilstandswesen
+angestellt.
 § 23b * Kosten, Gebühren
 1 Der Kanton stellt die Einrichtung des Zivilstandsamtes zur Verfügung und trägt die
 Kosten für den Betrieb.
@@ -527,7 +525,7 @@ Vorverfahren
 1 Die Identität der an der Beurkundung beteiligten Personen ist festzustellen. Ihre
 Urteils- oder Handlungsfähigkeit ist zu überprüfen.
 
-2)
+1)
 
 Vom Bund genehmigt am 16. Juni 2004.
 
@@ -979,10 +977,9 @@ Zusätzlich aufzunehmende Grundstücke
 aufzunehmen (Artikel 944 Absatz 1 ZGB1)).
 § 71
 Führung des Grundbuches
-1 Innerhalb des Grundbuchkreises wird das Grundbuch nach Gemeinden oder deren
-Vermessungswerken geführt.
-2 Das Grundbuch kann mit elektronischer Datenverarbeitung geführt werden 2). *
-§ 71a * Veröffentlichung3)
+1 Innerhalb des Bezirkes wird das Grundbuch nach Gemeinden geführt. *
+2 Das Grundbuch wird elektronisch geführt (informatisiertes Grundbuch). *
+§ 71a * Veröffentlichung2)
 1 Beim Erwerb von Eigentum an Grundstücken werden die in Artikel 970a Absatz 2
 ZGB vorgeschriebenen Angaben veröffentlicht. Die Veröffentlichung unterbleibt bei
 kleinen Flächen sowie bei geringfügigen Anteilen oder Wertquoten.
@@ -994,17 +991,19 @@ Kantonales Grundbuch
 1 Bis zum Inkrafttreten des eidgenössischen Grundbuches gilt das bestehende kantonale Grundbuch.
 2 Die Eintragungen und Löschungen haben in bezug auf Entstehung, Änderung oder
 Untergang von dinglichen Rechten an Grundstücken Grundbuchwirkung.
-3 Die Vorschriften der eidgenössischen Grundbuchverordnung 4) sind auf das kantonale Grundbuch sinngemäss anzuwenden.
+3 Die Vorschriften der eidgenössischen Grundbuchverordnung 3) sind auf das kantonale Grundbuch sinngemäss anzuwenden.
+§ 73
+Einführung des Grundbuches
+1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB an. Das Grundbuch kann
+auch für Teile einer Gemeinde eingeführt werden.
 
 1)
 2)
 3)
-4)
 
 22
 
 SR 210
-Vom Bund genehmigt am 27. Januar 1994.
 Vom Bund genehmigt am 27. Januar 1994.
 SR 211.432.1
 
@@ -1012,10 +1011,6 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 210.1
 
-§ 73
-Einführung des Grundbuches
-1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB1) an. Das Grundbuch kann
-auch für Teile einer Gemeinde eingeführt werden.
 § 74
 Übertragung, nicht eingetragene Rechte
 1 Die im kantonalen Grundbuch eingetragenen Rechtsverhältnisse werden von Amtes
@@ -1046,10 +1041,10 @@ Altrechtliche Pfandtitel
 1 Die unter dem kantonalen Recht errichteten Pfandtitel sind vor der Anlage des
 Grundbuches in Grundpfandrechte des Zivilgesetzbuches umzuschreiben und neu
 auszufertigen.
-
-1)
-
-SR 210
+§ 78
+Inkraftsetzung des Grundbuches, Wirkung
+1 Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
+2 Hängige Rechtsstreite über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
 
 23
 
@@ -1057,12 +1052,9 @@ SR 210
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
-§ 78
-Inkraftsetzung des Grundbuches, Wirkung
-1 Nach Anlage des Grundbuches durch das Grundbuchamt bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
-2 Hängige Rechtsstreite über Rechtsverhältnisse an Grundstücken schliessen die Inkraftsetzung nicht aus, sofern eine Sicherung durch vorläufige Eintragung stattgefunden hat.
-3 Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
+Zwei Jahre nach Veröffentlichung des Inkrafttretens erlöschen alle im Grundbuch
 nicht eingetragenen dinglichen Rechte.
+3
 
 8. Freiwillige öffentliche Versteigerung
 § 79
@@ -1072,9 +1064,8 @@ Durchführung öffentlich bekanntgemacht werden.
 § 80
 Mitwirkung
 1 Die freiwillige öffentliche Versteigerung hat in Anwesenheit eines Mitgliedes des
-Gemeinderates oder des Gemeinderatsschreibers stattzufinden. Werden Grundstücke
-versteigert, hat die Versteigerung am Ort der gelegenen Sache unter Mitwirkung des
-Grundbuchverwalters zu erfolgen.
+Gemeinderates oder des Gemeindeschreibers stattzufinden. Werden Grundstücke
+versteigert, hat die Versteigerung am Ort der gelegenen Sache unter Mitwirkung ei nes Grundbuchverwalters des Bezirkes zu erfolgen. *
 § 81
 Protokoll
 1 Über die Versteigerung ist ein Protokoll aufzunehmen. Bei der Versteigerung von
@@ -1085,64 +1076,38 @@ Zuschlag erfolgt ist.
 § 82
 Hängige Verfahren
 1 Unter Vorbehalt von Artikel 14 und 14a des Schlusstitels zum Schweizerischen Zivilgesetzbuch1) werden Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig gemacht worden sind, nach altem Recht von der nach neuem Recht zuständigen Behörde zu Ende geführt. *
+§ 83
+Ergänzende Anordnungen
+1 Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB
+ist im Zusammenhang mit der Zivilrechtspflege 2) das Obergericht, im übrigen der
+Regierungsrat zuständig.
+§ 83a *
 
 1)
+2)
 
 24
 
 SR 210
+SR 272
+
+…
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
-210.1
+§ 83b *
 
-§ 83
-Ergänzende Anordnungen
-1 Für ergänzende Anordnungen im Sinne von Artikel 52 des Schlusstitels zum ZGB 1)
-ist im Zusammenhang mit der Zivilrechtspflege 2) das Obergericht, im übrigen der
-Regierungsrat zuständig.
-§ 83a * Kreise für Grundbuchämter und Notariate3)
-1 Die Bildung der Kreise für die Grundbuchämter und die Notariate gemäss Anhang
-hat bis zum 1. Januar 2008 zu erfolgen. Bis zur gesetzlichen Neuordnung regelt der
-Regierungsrat bei Rücktritt eines Amtsinhabers die jeweiligen örtlichen Zuständigkeiten.4)
-2 Der Regierungsrat kann befristete Ausnahmen vom Wohnsitzerfordernis gemäss
-§ 4 des Gesetzes über das Stimm- und Wahlrecht 5) bis längstens 1. Januar 2012 bewilligen.
-§ 83b * Zivilstandsämter
-1 Die Bildung der neuen Zivilstandsämter hat innert 30 Tagen nach Inkrafttreten dieses Gesetzes zu erfolgen.
-2 Die Zivilstandsämter nach bisherigem Recht haben dem Amt für Handelsregister
-und Zivilstandswesen innert der Frist gemäss Absatz 1 sämtliche Register und Belege abzuliefern.
+…
+
 § 84 *
 
-Wahl der Kindes- und Erwachsenenschutzbehörden, Übergangsmodalitäten
-1 Die Wahl der Kindes- und Erwachsenenschutzbehörden erfolgt ein halbes Jahr vor
-dem Inkrafttreten der Änderung des Schweizerischen Zivilgesetzbuches vom
-19. Dezember 2008.
-2 Die Vormundschaftsbehörden sind verpflichtet, den neu zuständigen Kindes- und
-Erwachsenenschutzbehörden sämtliche Akten und Belege zu übergeben.
-3 Der Regierungsrat regelt die Übergangsmodalitäten.
+…
 
-1)
-2)
-3)
-4)
-
-SR 210
-SR 272
-Vom Bund genehmigt am 14. August 2000.
-RRB vom 30. Oktober 2001, ABl. 2001, Seiten 2365-2368; RRB vom 19. März 2002, ABl.
-2002, Seiten 652-654; RRB vom 25. November 2003, ABl. 2003, Seiten 2510-2513; RRB
-vom 4. Mai 2004, ABl. 2004, Seiten 1094-1097.
-5)
-161.1
-
-25
-
-210.1
 § 85
 
-Einführungsgesetz zum ZGB (EG ZGB)
-
 ...1)
+
+210.1
 
 § 86
 Inkrafttreten
@@ -1151,10 +1116,10 @@ Inkrafttreten
 1)
 2)
 
-26
-
 Änderung bisherigen Rechtes, ABl. 1991, Seiten 1047-1050.
 In Kraft gesetzt auf den 1. Juni 1992, vom Bund genehmigt am 27. August 1991.
+
+25
 
 210.1
 
@@ -1203,8 +1168,10 @@ Titel 2.1bis.
 § 17
 § 17a
 § 18
-§ 22
-§ 23
+§ 18
+§ 18 Abs. 1
+
+26
 
 Beschluss
 03.07.1991
@@ -1248,8 +1215,8 @@ Beschluss
 29.02.2012
 29.02.2012
 10.05.2000
-05.05.2004
-05.05.2004
+22.04.2015
+22.04.2015
 
 Inkrafttreten
 01.06.1992
@@ -1293,8 +1260,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2001
-01.06.2005
-01.06.2005
+01.06.2016
+01.06.2016
 
 Änderung
 Erstfassung
@@ -1338,7 +1305,7 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
-geändert
+Titel geändert
 geändert
 
 Amtsblatt
@@ -1383,13 +1350,26 @@ ABl. 20/2000
 ABl. 10/2012
 ABl. 10/2012
 ABl. 20/2000
-ABl. 19/2004
-ABl. 19/2004
-
-27
+ABl. 18/2015
+ABl. 18/2015
 
 210.1
+
+Einführungsgesetz zum ZGB (EG ZGB)
+
 Element
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 20
+§ 21
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 22
+§ 23
 § 23a
 § 23b
 § 23c
@@ -1423,24 +1403,20 @@ Titel 5.6.
 § 59b
 § 59b
 § 60
-§ 60
-§ 61
-§ 63
-§ 65 Abs. 1
-§ 65 Abs. 3
-§ 66
-§ 67
-§ 68 Abs. 1, 2.
-§ 68 Abs. 1, 5.
-§ 68 Abs. 1, 6.
-§ 68 Abs. 1, 6a.
-§ 68 Abs. 1, 7.
-
-28
-
-Einführungsgesetz zum ZGB (EG ZGB)
 
 Beschluss
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
+05.05.2004
+05.05.2004
 05.05.2004
 05.05.2004
 05.05.2004
@@ -1474,20 +1450,20 @@ Beschluss
 26.06.1996
 29.02.2012
 17.06.2009
-29.02.2012
-17.06.2009
-10.05.2000
-10.05.2000
-10.05.2000
-15.12.1993
-29.06.2011
-29.04.2003
-15.12.1993
-04.07.2007
-27.03.2013
-25.08.1999
 
 Inkrafttreten
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2005
+01.06.2005
 01.06.2005
 01.06.2005
 01.06.2005
@@ -1521,20 +1497,20 @@ Inkrafttreten
 01.01.1997
 01.01.2013
 01.01.2011
-01.01.2013
-01.01.2011
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.1994
-01.01.2012
-01.10.2003
-01.01.1994
-01.01.2008
-01.08.2013
-01.01.2000
 
 Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1567,21 +1543,21 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 geändert
 
 Amtsblatt
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 19/2004
+ABl. 19/2004
 ABl. 19/2004
 ABl. 19/2004
 ABl. 19/2004
@@ -1615,6 +1591,143 @@ ABl. 10/2012
 ABl. 27/1996
 ABl. 10/2012
 ABl. 26/2009
+
+27
+
+210.1
+Element
+§ 60
+§ 61
+§ 63
+§ 65 Abs. 1
+§ 65 Abs. 3
+§ 66
+§ 67
+§ 68 Abs. 1, 2.
+§ 68 Abs. 1, 5.
+§ 68 Abs. 1, 6.
+§ 68 Abs. 1, 6a.
+§ 68 Abs. 1, 7.
+§ 68 Abs. 1, 7.
+§ 68 Abs. 1, 8.
+§ 68 Abs. 2
+§ 69
+§ 71 Abs. 1
+§ 71 Abs. 2
+§ 71 Abs. 2
+§ 71a
+§ 71b
+§ 80 Abs. 1
+§ 82 Abs. 1
+§ 83a
+§ 83a
+§ 83b
+§ 83b
+§ 84
+§ 84
+Anhang 1
+
+28
+
+Einführungsgesetz zum ZGB (EG ZGB)
+
+Beschluss
+29.02.2012
+17.06.2009
+10.05.2000
+10.05.2000
+10.05.2000
+15.12.1993
+29.06.2011
+29.04.2003
+15.12.1993
+04.07.2007
+27.03.2013
+25.08.1999
+18.11.2015
+21.12.2011
+15.12.1993
+29.02.2012
+22.04.2015
+15.12.1993
+22.04.2015
+15.12.1993
+29.02.2012
+22.04.2015
+29.02.2012
+10.05.2000
+22.04.2015
+05.05.2004
+22.04.2015
+29.02.2012
+22.04.2015
+22.04.2015
+
+Inkrafttreten
+01.01.2013
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.1994
+01.01.2012
+01.10.2003
+01.01.1994
+01.01.2008
+01.08.2013
+01.01.2000
+01.04.2016
+01.01.2013
+01.01.1994
+01.01.2013
+01.06.2016
+01.01.1994
+01.06.2016
+01.01.1994
+01.01.2013
+01.06.2016
+01.01.2013
+01.01.2001
+01.06.2016
+01.06.2005
+01.06.2016
+30.06.2012
+01.06.2016
+01.06.2016
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+
+Amtsblatt
 ABl. 10/2012
 ABl. 26/2009
 ABl. 20/2000
@@ -1627,243 +1740,21 @@ ABl. 50/1993
 ABl. 28/2007
 ABl. 14/2013
 ABl. 35/1999
-
-210.1
-
-Einführungsgesetz zum ZGB (EG ZGB)
-
-Element
-§ 68 Abs. 1, 7.
-§ 68 Abs. 1, 8.
-§ 68 Abs. 2
-§ 69
-§ 71 Abs. 2
-§ 71a
-§ 71b
-§ 82 Abs. 1
-§ 83a
-§ 83b
-§ 84
-
-Beschluss
-18.11.2015
-21.12.2011
-15.12.1993
-29.02.2012
-15.12.1993
-15.12.1993
-29.02.2012
-29.02.2012
-10.05.2000
-05.05.2004
-29.02.2012
-
-Inkrafttreten
-01.04.2016
-01.01.2013
-01.01.1994
-01.01.2013
-01.01.1994
-01.01.1994
-01.01.2013
-01.01.2013
-01.01.2001
-01.06.2005
-30.06.2012
-
-Änderung
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-
-Amtsblatt
 ABl. 48/2015
 ABl. 1/2011
 ABl. 50/1993
 ABl. 10/2012
+ABl. 18/2015
 ABl. 50/1993
+ABl. 18/2015
 ABl. 50/1993
 ABl. 10/2012
+ABl. 18/2015
 ABl. 10/2012
 ABl. 20/2000
+ABl. 18/2015
 ABl. 19/2004
+ABl. 18/2015
 ABl. 10/2012
-
-29
-
-210.1
-
-Anhang: Kreise für Grundbuchämter und Notariate
-(Fassung gemäss G vom 17. Juni 2009, vom Bund genehmigt am 20. Juli 2009, in
-Kraft gesetzt auf den 1. Januar 2011.)
-Kreise
-Aadorf
-
-Politische Gemeinde
-Aadorf
-Matzingen
-Stettfurt
-
-Affeltrangen
-
-Affeltrangen
-Tobel-Tägerschen
-Wuppenau
-Bettwiesen
-Lommis
-Schönholzerswilen
-Braunau
-
-Amriswil
-
-Amriswil
-Zihlschlacht-Sitterdorf
-
-Arbon
-
-Arbon
-Egnach
-Roggwil
-Horn
-
-Bischofszell
-
-Bischofszell
-Hauptwil-Gottshaus
-Hohentannen
-
-Bürglen
-
-Bürglen
-Berg
-Birwinken
-
-1
-
-210.1
-
-Kreise
-Diessenhofen
-
-Politische Gemeinde
-Diessenhofen
-Basadingen-Schlattingen
-Schlatt
-
-Felben-Wellhausen
-
-Felben-Wellhausen
-Thundorf
-Warth-Weiningen
-Uesslingen-Buch
-Neunforn
-Hüttlingen
-
-Frauenfeld
-
-Frauenfeld
-Gachnang
-
-Kemmental
-
-Kemmental
-Altnau
-Güttingen
-Lengwil
-Langrickenbach
-
-Kreuzlingen
-
-Kreuzlingen
-Münsterlingen
-Bottighofen
-
-Märstetten
-
-Märstetten
-Bussnang
-Wigoltingen
-Amlikon-Bissegg
-
-2
-
-210.1
-
-Kreise
-Müllheim
-
-Politische Gemeinde
-Müllheim
-Pfyn
-Hüttwilen
-Herdern
-Raperswilen
-
-Münchwilen
-
-Münchwilen
-Wängi
-Eschlikon
-Bichelsee-Balterswil
-
-Romanshorn
-
-Romanshorn
-Uttwil
-Salmsach
-Hefenhofen
-Kesswil
-Dozwil
-Sommeri
-
-Sirnach
-
-Sirnach
-Fischingen
-Rickenbach
-Wilen
-
-Steckborn
-
-Steckborn
-Eschenz
-Wagenhausen
-Salenstein
-Homburg
-Berlingen
-Mammern
-
-3
-
-210.1
-
-Kreise
-
-Politische Gemeinde
-
-Sulgen
-
-Sulgen
-Kradolf-Schönenberg
-Erlen
-
-Tägerwilen
-
-Tägerwilen
-Ermatingen
-Wäldi
-Gottlieben
-
-Weinfelden
-
-Weinfelden
-
-4
+ABl. 18/2015
+ABl. 18/2015
