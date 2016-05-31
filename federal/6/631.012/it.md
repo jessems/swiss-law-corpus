@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160501-it-pdf-a.pdf"
+version: "2016-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2016)
+del 4 aprile 2007 (Stato 1° giugno 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -788,7 +788,7 @@ peso lordo
 —.10
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
-dal n. I dell’O della DGD del 19 apr. 2016, in vigore dal 1° mag. 2016 (RU 2016 1217).
+dal n. I dell’O della DGD del 25 mag. 2016, in vigore dal 1° giu. 2016 (RU 2016 1605).
 
 11
 
@@ -967,7 +967,6 @@ per la fabbricazione
 di boulgour
 
 —.10
-11.—
 
 per la fabbricazione
 di grano duro precotto
@@ -1035,6 +1034,7 @@ Dazio di favore
 Fr. / 100 kg
 peso lordo
 
+11.—
 6.37
 
 13
@@ -1292,13 +1292,13 @@ peso lordo
 
 1.50
 
-7.50
-
-7.50
+8.––
 
 8.––
 
-7.50
+8.––
+
+8.––
 
 20.—
 20.—
@@ -1421,27 +1421,47 @@ Altri cereali lavorati di avena
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-Altri cereali lavorati di avena
+Altri cereali lavorati,
 per la fabbricazione
-di derrate alimentari, con
-residui per il foraggiamento
-Avena per farina, mondata, contenen- per la fabbricazione di
-te ancora circa 10 per cento di grani
-prodotti finiti di avena per
+di avena
+di derrate alimentari,
+con residui per il
+foraggiamento
+Avena per farina, mondata, contenente ancora circa 10 per cento di grani
 non mondati
-l’alimentazione umana
-per l’alimentazione
 Altri cereali lavorati di granoturco
-umana, senza residui
-per il foraggiamento
 Cosiddetto tritello di granoturco,
-per la fabbricazione
 cioè chicchi di granoturco spezzati
-di corn flakes
 grossolanamente, degerminati e
 mondati
-per usi tecnici
 Cereali di granoturco spezzati
+
+Dazio di favore
+Fr. / 100 kg
+peso lordo
+
+10.—
+10.—
+10.—
+10.—
+10.—
+10.60
+
+per la fabbricazione di
+prodotti finiti di avena per
+l’alimentazione umana
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per la fabbricazione
+di corn flakes
+
+—.60
+
+per usi tecnici
+
+1.—
+
 Altri cereali lavorati di spelta, monda- per usi tecnici
 ti o perlati
 Altri cereali lavorati di frumento
@@ -1456,22 +1476,9 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 
-Dazio di favore
-Fr. / 100 kg
-peso lordo
-
-10.—
-10.—
-10.—
-10.—
-10.—
-10.––
-
-—.60
 10.—
 —.20
 
-1.—
 40.—
 40.—
 —.35
@@ -1490,7 +1497,8 @@ Impiego
 
 1104.
 
-Altri cereali lavorati, di orzo
+Altri cereali lavorati,
+di orzo
 
 per la fabbricazione
 di derrate alimentari,
@@ -1598,7 +1606,7 @@ Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-13.20
+13.80
 
 10.—
 10.—
@@ -2791,6 +2799,26 @@ industriale
 
 10.—
 
+per l’ulteriore lavorazione
+
+10.—
+
+per la fabbricazione
+industriale di prodotti
+della voce di tariffa
+2103.9000
+per l’alimentazione
+di animali
+per l’alimentazione
+di animali
+per l’ulteriore lavorazione
+(preparazione
+di condimenti per minestrone ecc.)
+per la fabbricazione
+di gomme da masticare
+
+10.—
+
 2008.
 
 2008.
@@ -2865,26 +2893,6 @@ peso lordo
 
 —.10
 —.10
-
-per l’ulteriore lavorazione
-
-10.—
-
-per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-per l’alimentazione
-di animali
-per l’alimentazione
-di animali
-per l’ulteriore lavorazione
-(preparazione
-di condimenti per minestrone ecc.)
-per la fabbricazione
-di gomme da masticare
-
-10.—
 
 —.10
 —.10
