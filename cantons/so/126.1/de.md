@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/79416/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/79417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. Januar 2016)
+Vom 27. September 1992 (Stand 1. Juni 2016)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -660,33 +660,97 @@ Anstaltsorgane übertragen werden.
 Der Kantonsrat ordnet auf Antrag der Finanzkommission die berufliche
 Alters-, Invaliden- und Hinterlassenenfürsorge für die Mitglieder des Regierungsrates.*
 § 47
-Fürsorge bei Krankheit und Unfall
+Anspruch auf Lohnfortzahlung*
 1
-Staatsbedienstete haben bei Krankheit und Unfall unter Vorbehalt von
-Absatz 2 Anspruch auf die volle Besoldung*
+Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2 Anspruch auf den vollen Lohn*
 a)
 während der Probezeit für die Dauer von sechs Monaten;
 b)
 nach Ablauf der Probezeit für die Dauer von zwölf Monaten.
 2
-Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten und Sondereinsätze. Der Anspruch
-auf die restliche Besoldung kann gekürzt werden, wenn der Staatsbedienstete die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
+Während krankheits- oder unfallbedingten Absenzen besteht kein Anspruch auf die Ausrichtung von Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch
+auf Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder
+die Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
 3
-Nach Ablauf der Lohnfortzahlung nach Absatz 1 Buchstabe b haben die
-Staatsbediensteten während zwölf Monaten Anspruch auf ein Krankentaggeld in der Höhe von 80 Prozent der im letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatsbesoldung inkl. Anteil 13. Monatsgehalt ohne Leistungsbonus. Absatz 2 ist anwendbar. Leistungen der
-Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen. Die Versicherungsprämien sind je zur
-Hälfte durch die Arbeitgeber und die Gesamtheit der dem Gesamtarbeitsvertrag unterstellten Staatsbediensteten zu finanzieren. Der Anteil der
-Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten Personen
-auf den Kanton und die Einwohnergemeinden aufzuteilen.*
+Der Regierungsrat regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
 4
-Im Umfang der Fortzahlung der Besoldung nach den Absätzen 1 und 5 sowie im Umfang der Taggeldleistungen nach Absatz 3 gehen die Ansprüche
-der Staatsbediensteten gegenüber einer staatlichen Sozialversicherung, einer vom Kanton mitfinanzierten Kranken- und Unfallversicherung sowie
-gegenüber haftpflichtigen Dritten auf den Kanton über.*
+…*
 5
-Der Regierungsrat regelt den Besoldungsanspruch für das befristet angestellte Personal.
+…*
 6
-Der Regierungsrat kann eine Taggeldversicherung abschliessen, welche
-die gesetzlich vorgesehenen Leistungen im Krankheitsfall erbringt.
+…*
+§ 47bis* Anspruch auf Taggeldleistungen
+1
+Nach Ablauf der Lohnfortzahlung nach § 47 Absatz 1 Buchstabe b haben
+Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis Anspruch auf Taggeldleistungen in der Höhe von 80 Prozent des im
+letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne Leistungsbonus. § 47 Absatz 2
+ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.
+Der Anspruch auf Taggeld besteht:
+a)
+bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
+b)
+bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn einer Rente.
+2
+Der Regierungsrat regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.
+§ 47ter* Verrechnung
+1
+Im Umfang der Lohnfortzahlung nach § 47 Absätze 1 und 3 sowie im Um fang der Taggeldleistungen nach § 47 bis gehen die Ansprüche der Arbeitnehmer und Arbeitnehmerinnen gegenüber einer staatlichen Sozialversicherung, einer vom Arbeitgeber mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Arbeitgeber
+über.
+13
+
+126.1
+§ 47quater* Krankentaggeldversicherung
+1
+Der Regierungsrat kann eine Krankentaggeldversicherung abschliessen,
+welche im Krankheitsfall mindestens die Leistungen gemäss § 47 bis erbringt.
+2
+Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und
+die versicherten Arbeitnehmer und Arbeitnehmerinnen zu finanzieren. Der
+Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten
+Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die
+Einwohnergemeinden aufzuteilen.
+§ 47quinquies* Mitwirkungspflicht bei Krankheit und Unfall
+1
+Die Arbeitnehmer und Arbeitnehmerinnen sind zur Zusammenarbeit mit
+dem Arbeitgeber beziehungsweise mit dem Unfall- oder Krankentaggeldversicherer verpflichtet. Sie sind insbesondere verpflichtet, sich von einem
+Vertrauensarzt oder einer Vertrauensärztin untersuchen zu lassen beziehungsweise ihren Arzt oder ihre Ärztin im Einzelfall zu ermächtigen, dem
+Vertrauensarzt oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind.
+2
+Bei schuldhafter Verletzung der Mitwirkungspflicht nach Absatz 1, welche das Ausmass oder die Feststellung der Arbeitsunfähigkeit nachteilig
+beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise Taggeldleistungen gekürzt werden.
+§ 47sexies*
+Case Management bei Krankheit und Unfall
+1
+Der Arbeitgeber kann gesundheitlich beeinträchtigten Arbeitnehmer und
+Arbeitnehmerinnen ein Case Management (Fallbegleitung) anbieten.
+2
+Ziele des Case Managements sind die rasche Rückkehr an den bisherigen
+oder an einen neuen Arbeitsplatz und die Verhinderung einer ganzen oder
+teilweisen Invalidität.
+§ 47septies* Voraussetzungen für Case Management
+1
+Ein Case Management wird insbesondere bei Arbeitnehmern und Arbeitnehmerinnen geprüft, die
+a)
+voraussichtlich längere Zeit ganz oder teilweise arbeitsunfähig sind
+oder;
+b)
+wegen Krankheit oder Unfall möglicherweise über längere Zeit vermindert leistungsfähig sind.
+§ 47octies*
+Datenschutz im Case Management
+1
+Die mit dem Case Management betraute Person bearbeitet Personendaten der oder des betroffenen Arbeitnehmers und Arbeitnehmerin, soweit
+dies zur Durchführung des Case Managements notwendig ist.
+2
+Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt,
+ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin
+ausdrücklich eingewilligt hat.
+
+14
+
+126.1
+§ 47novies* Übertragung des Case Managements
+1
+Der Arbeitgeber kann die Durchführung des Case Managements dem Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle übertragen.
 § 48
 Mutterschaftsurlaub
 1
@@ -695,10 +759,6 @@ Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlau
 Der Regierungsrat kann den Anspruch auf Mutterschaftsurlaub erweitern,
 wenn im privaten oder öffentlichen Dienstverhältnis ein höherer Anspruch
 als 16 Wochen üblich ist.
-
-13
-
-126.1
 § 49
 Besoldungsnachgenuss
 1
@@ -735,16 +795,16 @@ Der Regierungsrat kann die familienergänzende Betreuung von Kindern
 unterstützen.
 2
 Der Kantonsrat bewilligt die dafür nötigen Mittel.
+
+15
+
+126.1
 2.3.3. Sozialpartnerschaft*
 § 51* Personalverbände
 1
 Die Staatsbediensteten haben ein Mitspracherecht zu allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände oder persönlich wahr.
 2
 Die Personalverbände sind das Bindeglied zwischen den Staatsbediensteten und dem Regierungsrat. Sie haben das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen und dem Regierungsrat Anträge über Erlass oder Vollzug solcher Bestimmungen zu stellen.
-
-14
-
-126.1
 § 51bis* Kommission für Besoldungs- und Personalfragen
 1
 Der Regierungsrat wählt auf Vorschlag der Personalverbände eine Kommission zur Vorberatung von Besoldungs- und Personalfragen grundsätzlicher Art. Der Vorsteher oder die Vorsteherin des Finanzdepartementes
@@ -779,7 +839,12 @@ Das erstinstanzliche Verfahren und das Beschwerdeverfahren vor dem Regierungsrat
 Der Rechtsschutz zivilrechtlicher Anstellungsverhältnisse richtet sich nach
 dem Zivilrecht.
 
+16
+
 3. Schluss- und Übergangsbestimmungen
+
+126.1
+
 § 54* Vollzug
 1
 Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt, soweit
@@ -794,9 +859,6 @@ Praktikanten, insbesondere Rechtspraktikanten
 Das zuständige Departement kann Praktikanten auf beschränkte Zeit in
 staatliche Stellen zur Ausbildung oder zur Vorbereitung auf staatliche Prüfungen aufnehmen. Der Regierungsrat regelt die Voraussetzungen und die
 Entschädigung.
-15
-
-126.1
 § 57*
 
 …
@@ -834,6 +896,15 @@ Inkrafttreten
 Das Gesetz tritt nach Annahme durch das Volk in dem vom Regierungsrat
 zu bestimmenden Zeitpunkt in Kraft.
 
+1)
+2)
+
+GS 75, 337; 80, 102; 82, 138; 85, 138.
+GS 64, 484; 77, 61.
+
+17
+
+126.1
 3.1. Schluss- und Übergangsbestimmungen der
 Teilrevision vom 8. November 2000
 § 64
@@ -846,15 +917,6 @@ Das Dienstverhältnis von Beamten oder Beamtinnen, welche gestützt auf
 die vor dem 1. August 2001 geltenden Gesetzesvorschriften für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind, wird am 1. August 2001 in ein Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens drei Monate. Die
 Anstellungsbehörde kann diese im Sinne von § 18bis um drei Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach
 §18bis Absatz 4 dieses Gesetzes. § 28 dieses Gesetzes bleibt vorbehalten.
-1)
-2)
-
-16
-
-GS 75, 337; 80, 102; 82, 138; 85, 138.
-GS 64, 484; 77, 61.
-
-126.1
 § 65
 
 Anrechnung der Dauer der Befristung laufender befristeter Anstellungsverhältnisse
@@ -885,9 +947,13 @@ Juni 2006
 1
 Das Ausschlussverhältnis der faktischen Lebensgemeinschaft ist erst bei
 der vollständigen oder teilweisen Neubestellung von Behörden zu beachten.
+
+18
+
+126.1
 Inkrafttreten am 1. August 1993.
 
-17
+19
 
 126.1
 * Änderungstabelle - Nach Beschluss
@@ -1044,7 +1110,7 @@ Titel 2.3.3.
 § 46
 § 50
 
-18
+20
 
 Änderung
 geändert
@@ -1217,6 +1283,7 @@ abis)
 03.07.2013
 18.03.2014
 08.12.2015
+27.01.2016
 
 01.09.2011
 01.09.2011
@@ -1226,6 +1293,7 @@ abis)
 01.01.2014
 01.07.2014
 01.01.2016
+01.06.2016
 
 § 26 Abs. 1
 § 26bis
@@ -1235,6 +1303,37 @@ abis)
 § 47 Abs. 3
 § 43 Abs. 1
 § 45 Abs. 5
+§ 47
+
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+§ 47 Abs. 1
+§ 47 Abs. 2
+§ 47 Abs. 3
+§ 47 Abs. 4
+§ 47 Abs. 5
+§ 47 Abs. 6
+§ 47bis
+§ 47ter
+§ 47quater
 
 Änderung
 totalrevidiert
@@ -1283,6 +1382,17 @@ geändert
 geändert
 geändert
 aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 GS 9, 2011
 GS 9, 2011
@@ -1293,8 +1403,56 @@ GS 2012, 5
 GS 2013, 29
 GS 2014, 12
 GS 2015, 58
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
 
-19
+21
+
+126.1
+Beschluss
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+
+22
+
+Inkrafttreten
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Element
+§ 47quinquies
+§ 47sexies
+§ 47septies
+§ 47octies
+§ 47novies
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
 
 126.1
 * Änderungstabelle - Nach Artikel
@@ -1370,73 +1528,6 @@ Inkrafttreten
 01.08.2005
 01.08.2001
 
-§ 21
-§ 22
-§ 22
-§ 23
-
-08.11.2000
-08.11.2000
-31.01.2007
-31.01.2007
-
-01.08.2001
-01.08.2001
-25.05.2007
-25.05.2007
-
-§ 23 Abs. 4
-Titel 2.2.
-§ 24
-§ 25
-§ 26
-§ 26
-
-28.06.2006
-08.11.2000
-23.06.2004
-23.06.2004
-08.11.2000
-22.03.2011
-
-01.01.2007
-01.08.2001
-01.01.2005
-01.01.2005
-01.08.2001
-01.09.2011
-
-§ 26 Abs. 1
-§ 26bis
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 27bis
-§ 27ter
-§ 28
-§ 28 Abs. 4,
-abis)
-§ 29
-§ 30
-§ 31
-§ 32
-
-22.03.2011
-22.03.2011
-08.11.2000
-22.03.2011
-22.03.2011
-08.11.2000
-08.11.2000
-08.11.2000
-23.06.2004
-08.11.2000
-08.11.2000
-21.02.2001
-08.11.2000
-
-20
-
 GS Fundstelle
 GS 2012, 5
 -
@@ -1497,11 +1588,80 @@ eingefügt
 totalrevidiert
 eingefügt
 
+§ 21
+§ 22
+§ 22
+§ 23
+
+08.11.2000
+08.11.2000
+31.01.2007
+31.01.2007
+
+01.08.2001
+01.08.2001
+25.05.2007
+25.05.2007
+
+§ 23 Abs. 4
+Titel 2.2.
+§ 24
+§ 25
+§ 26
+§ 26
+
+28.06.2006
+08.11.2000
+23.06.2004
+23.06.2004
+08.11.2000
+22.03.2011
+
+01.01.2007
+01.08.2001
+01.01.2005
+01.01.2005
+01.08.2001
+01.09.2011
+
+§ 26 Abs. 1
+§ 26bis
+§ 27
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27bis
+§ 27ter
+§ 28
+§ 28 Abs. 4,
+abis)
+§ 29
+§ 30
+§ 31
+§ 32
+§ 33
+
+22.03.2011
+22.03.2011
+08.11.2000
+22.03.2011
+22.03.2011
+08.11.2000
+08.11.2000
+08.11.2000
+23.06.2004
+08.11.2000
+08.11.2000
+21.02.2001
+08.11.2000
+08.11.2000
+
 01.08.2001
 01.08.2001
 01.01.2005
 01.08.2001
+01.08.2001
 
+totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -1515,10 +1675,11 @@ GS 9, 2011
 GS 9, 2011
 GS 9, 2011
 -
+
+23
 
 126.1
 Element
-§ 33
 § 34
 § 35 Abs. 1
 § 36
@@ -1540,30 +1701,9 @@ Element
 § 45quater
 § 46
 § 46 Abs. 2
-§ 47 Abs. 1
-§ 47 Abs. 2
-§ 47 Abs. 3
-§ 47 Abs. 3
-§ 47 Abs. 4
-§ 48 Abs. 1
-§ 50
-§ 50bis
-§ 50bis Abs. 3
-§ 50ter
-§ 50quater
-Titel 2.3.3.
-§ 51
-§ 51bis
-§ 53
-§ 53 Abs. 1
-§ 53 Abs. 1bis
-§ 53 Abs. 2
-§ 54
-§ 55
-§ 57
+§ 47
 
 Beschluss
-08.11.2000
 08.11.2000
 08.11.2000
 21.02.2001
@@ -1585,30 +1725,9 @@ Beschluss
 21.02.2001
 21.02.2001
 31.01.2007
-08.11.2000
-08.11.2000
-23.06.2004
-03.07.2013
-23.06.2004
-23.06.2004
-21.02.2001
-08.11.2000
-23.06.2004
-08.11.2000
-28.06.2006
-08.11.2000
-08.11.2000
-08.11.2000
-08.11.2000
-29.10.2008
-23.06.2004
-29.10.2008
-21.02.2001
-08.11.2000
-08.11.2000
+27.01.2016
 
 Inkrafttreten
-01.08.2001
 01.08.2001
 01.08.2001
 01.01.2004
@@ -1630,11 +1749,89 @@ Inkrafttreten
 01.01.2005
 01.01.2003
 25.05.2007
+01.06.2016
+
+§ 47 Abs. 1
+§ 47 Abs. 1
+§ 47 Abs. 2
+§ 47 Abs. 2
+§ 47 Abs. 3
+§ 47 Abs. 3
+§ 47 Abs. 3
+§ 47 Abs. 4
+§ 47 Abs. 4
+§ 47 Abs. 5
+§ 47 Abs. 6
+§ 47bis
+§ 47ter
+§ 47quater
+§ 47quinquies
+§ 47sexies
+§ 47septies
+§ 47octies
+§ 47novies
+§ 48 Abs. 1
+§ 50
+§ 50bis
+§ 50bis Abs. 3
+§ 50ter
+§ 50quater
+Titel 2.3.3.
+§ 51
+§ 51bis
+§ 53
+§ 53 Abs. 1
+
+08.11.2000
+27.01.2016
+08.11.2000
+27.01.2016
+23.06.2004
+03.07.2013
+27.01.2016
+23.06.2004
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+27.01.2016
+23.06.2004
+21.02.2001
+08.11.2000
+23.06.2004
+08.11.2000
+28.06.2006
+08.11.2000
+08.11.2000
+08.11.2000
+08.11.2000
+29.10.2008
+
 01.08.2001
+01.06.2016
 01.08.2001
+01.06.2016
 01.01.2005
 01.01.2014
+01.06.2016
 01.01.2005
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2005
 01.01.2003
 01.08.2001
@@ -1646,6 +1843,101 @@ Inkrafttreten
 01.08.2001
 01.08.2001
 01.01.2009
+
+24
+
+Änderung
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+eingefügt
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+totalrevidiert
+geändert
+
+GS Fundstelle
+GS 2014, 12
+GS 2015, 58
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2013, 29
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+GS 2016, 3
+-
+
+126.1
+Element
+§ 53 Abs. 1bis
+§ 53 Abs. 2
+§ 54
+§ 55
+§ 57
+
+Beschluss
+23.06.2004
+29.10.2008
+21.02.2001
+08.11.2000
+08.11.2000
+
+Inkrafttreten
 01.08.2005
 01.01.2009
 01.01.2005
@@ -1653,44 +1945,6 @@ Inkrafttreten
 01.08.2001
 
 Änderung
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
 eingefügt
 geändert
 totalrevidiert
@@ -1698,9 +1952,6 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
-GS 2014, 12
-GS 2015, 58
-GS 2013, 29
 -
 
-21
+25
