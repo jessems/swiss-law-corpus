@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/99975/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/99979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -12,10 +12,11 @@ format: "pdf"
 400.120
 -1-
 
-Règlement concernant les modalités de prise en
-charge des frais de déplacement en transport
-public pour les apprentis et étudiants du
-secondaire du deuxième degré général
+Règlement
+concernant les modalités de prise en charge des
+frais de déplacement en transport public pour les
+apprentis et étudiants du secondaire du deuxième
+degré général
 du 6 juin 2012
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais du 8 mars 1907;
@@ -56,14 +57,14 @@ a) attestation fédérale de formation professionnelle (AFP);
 b) certificat fédéral de capacité (CFC);
 c) certificat de maturité professionnelle;
 d) certificat de culture générale;
-e) certificat de maturité spécialisée nécessitant une formation à l’école à plein
-temps;
 1
 
 Dans le présent règlement, toute désignation de personne ou de statut vise indifférement l'homme ou la femme
 
 400.120
--2f) certificat de maturité gymnasiale;
+-2e) certificat de maturité spécialisée nécessitant une formation à l’école à plein
+temps;
+f) certificat de maturité gymnasiale;
 g) ainsi que les années propédeutiques ou passerelles du secondaire du
 deuxième degré autorisées par le Département en charge de la formation.1
 5
@@ -118,20 +119,23 @@ l'exactitude des données.1
 Les services concernés du département en charge de la formation
 transmettent aux communes pour validation du domicile les listes des
 apprentis et des étudiants fréquentant un établissement défini à l'article 3 lettre
-b du présent règlement. La date de référence pour le contrôle des données est
-le 31 mars de l'année en cours.1
 
 400.120
--3Les services concernés du département en charge de la formation
+-3b du présent règlement. La date de référence pour le contrôle des données est
+le 31 mars de l'année en cours.1
+4
+Les services concernés du département en charge de la formation
 transmettent les listes validées par les communes au service en charge des
 transports.1
 5
 Le service en charge des transports vérifie que les apprentis et les étudiants
 figurant sur les listes remplissent la condition d'octroi prévue à l'article 3 lettre
-c du présent règlement. Il calcule le montant des bons (ci-après «rail-check»)
-et les émet en collaboration avec les CFF.1
-4
-
+c du présent règlement. Il émet les bons (ci-après «rail-check») en
+collaboration avec les CFF sur lesquels figurent les lieux de domicile et de
+cours de l'ayant droit.1,4
+6
+Les ayants droit se rendent aux guichets des entreprises de transport qui
+effectuent directement le calcul du montant du rail-check.4
 Art. 5
 
 Frais de déplacement pour les apprentis suivant des cours
@@ -170,25 +174,21 @@ La prise en charge des frais de déplacement en transport public se fait sous la
 forme d'un rail-check envoyé aux ayants droit. Le rail-check permet, en
 principe, d'acquérir un abonnement de parcours personnel et intransmissible.1
 1bis
-Le montant du rail-check correspond en principe à la moitié de
-l'abonnement de parcours deuxième classe entre les lieux de domicile et de
-cours, selon le trajet et l’arrêt de transport public déterminés et pris en compte
-par le service en charge de la section des transports. En tous les cas, le
-montant maximum du rail-check s’élève à la moitié du prix, déterminé selon
-l'âge de l’ayant droit, de l'abonnement général deuxième classe, le solde du
-prix de l'abonnement choisi étant à la charge des parents.1, 2
-1ter
-Pour les apprentis qui n'ont qu'un seul jour de cours par semaine ou des
+Le montant du rail-check, calculé par les entreprises de transport,
+correspond en principe à la moitié de l'abonnement de parcours deuxième
+classe entre les lieux de domicile et de cours. En tous les cas, le montant
+maximum du rail-check s'élève à la moitié du prix, déterminé selon l'âge de
+l'ayant droit, de l'abonnement général deuxième classe, le solde du prix de
+l'abonnement choisi étant à la charge des parents.1, 2,4
+
+400.120
+-4Pour les apprentis qui n'ont qu'un seul jour de cours par semaine ou des
 cours-blocs deux ou trois fois l'an, ainsi que pour les étudiants résidant en
 semaine dans un internat agréé, situé en Valais, l'acquisition d'un maximum de
 13 cartes multicourses demi-tarif couverte par le rail-check reste possible.
 Dans ce cas, l'abonnement demi-tarif obligatoire couvrant également la partie
 «loisir» est à la charge des parents et doit être présenté au guichet lors de
-
-400.120
--41, 2
-
-l'achat de cartes multicourses.
+l'achat de cartes multicourses.1, 2
 2
 Le rail-check doit être utilisé pour acheter un abonnement répondant le
 mieux aux besoins de mobilité de l’ayant droit. Les surcoûts éventuels
@@ -204,6 +204,11 @@ Selon le type d'abonnement choisi et pour les jeunes qui bénéficient de
 réductions sur les tarifs des entreprises de transport de par l'activité
 professionnelle, la détention d'un abonnement général des parents ou autres, le
 montant du rail-check peut ne pas être totalement utilisé.1
+5
+En cas d'émission de rail-check durant le mois de janvier, son montant est
+réduit de moitié.4
+1ter
+
 Art. 8
 Dates d’émission des rail-check
 1
@@ -236,8 +241,9 @@ par degré avec notamment le nom des ayants droit, les montants utilisés ainsi
 que les dates d'achat. Les communes sont tenues de payer les factures dans les
 délais impartis et de transmettre ensuite les demandes de versement de la
 participation cantonale au Département en charge de la formation.1
-2bis
-En cas de contestation relative au domicile des ayants droit, les communes
+
+400.120
+-5En cas de contestation relative au domicile des ayants droit, les communes
 sont tenues de régler la totalité des factures aux entreprises de transport dans
 les délais requis. Les contestations liées au domicile des ayants droit doivent
 être réglées ensuite entre les communes concernées.1
@@ -247,9 +253,7 @@ En cas de litige, le domicile fiscal des parents fait foi.3
 Les communes reçoivent les éventuelles demandes de remboursement de la
 part des ayants droit qui auraient acquis préalablement un titre de transport
 avant la réception du rail-check. Elles effectuent le remboursement sur la base
-
-400.120
--5des justificatifs requis et transmettent ensuite les demandes de versement de la
+des justificatifs requis et transmettent ensuite les demandes de versement de la
 participation cantonale au Département en charge de la formation.1
 4
 Pour les apprentis et les étudiants arrivant dans le canton en cours d'année,
@@ -258,6 +262,8 @@ de l'annonce d'arrivée dans la commune. La commune de domicile est tenue
 de payer les factures dans les délais impartis et de transmettre ensuite les
 demandes de versement de la participation cantonale au Département en
 charge de la formation.1
+2bis
+
 Art. 10
 
 Remises consenties par les entreprises de transport
@@ -294,24 +300,26 @@ La décision d’octroi d’un rail-check peut faire l’objet d’un recours au
 d’Etat, selon les dispositions de la loi sur la procédure et la juridiction
 administratives du 6 octobre 1976, qui statue de manière définitive.
 Ainsi adopté en Conseil d’Etat, le 6 juin 2012.
-La présidente du Conseil d’Etat: Esther Waeber-Kalbermatten
-Le chancelier d'Etat: Philipp Spörri
 
 400.120
--6Intitulé et modifications
+-6La présidente du Conseil d’Etat: Esther Waeber-Kalbermatten
+Le chancelier d'Etat: Philipp Spörri
+Intitulé et modifications
 Règlement concernant les modalités de prise
 en charge des frais de déplacement en
 transport public pour les apprentis et
 étudiants du secondaire du deuxième degré
 général du 6 juin 2012
 1
-Modification du 19.06.2013
+Modification du 19 juin 2013
 Nouveau titre selon modification du
 19.06.2013
 2
 Modification du 28 mai 2014
 3
 Modification du 27 mai 2015
+4
+Modification du 22 juin 2016
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -330,6 +338,8 @@ BO No 26/2013
 
 BO No 23/2014
 BO No 23/2015
+BO No 27/2016
 
 01.06.2014
 01.06.2015
+01.06.2016
