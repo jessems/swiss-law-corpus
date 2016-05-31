@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/48778/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/48779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -324,7 +324,7 @@ Art. 28a70) 1 Le Service de la consommation et des affaires vétérinaires a les
 attributions suivantes :
 a) contrôle des denrées alimentaires;
 b) exécution de la législation sur les denrées alimentaires;
-c) direction et gestion du Laboratoire cantonal;
+c) …97)
 d) traitement des affaires vétérinaires confiées par la législation;
 e) traitement des affaires relatives aux épizooties, à la lutte contre les
 maladies du bétail, à l'hygiène des viandes et au commerce du bétail;
@@ -1443,7 +1443,7 @@ matière de remise d'impôt;
 mter)78) consignation des loyers;
 n)
 toute autre attribution conférée par la législation.
-3 Le Gouvernement édicte les dispositions d'application nécessaires.78)
+3 Le Gouvernement édicte les dispositions d'application nécessaires. 78)
 
 SECTION 4 : Contrôle des finances
 Statut
@@ -2079,11 +2079,11 @@ RSJU 172.11
 RSJU 175.1
 3 Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1 er juillet
 1992
-4) Abrogés par le ch. III du décret du 20 mai 1992, en vigueur depuis le 1 er juillet 1992
+4) Abrogés par le ch. III du décret du 20 mai 1992, en vigueur depuis le 1er juillet 1992
 5) Nouvelle teneur selon le ch. II de la loi du 21 octobre 1998 sur le tourisme, en vigueur
 depuis le 1er janvier 1999
 6) Abrogé par l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation professionnelle
-en agriculture et en économie familiale, en vigueur depuis le 1 er janvier 1998 (RSJU
+en agriculture et en économie familiale, en vigueur depuis le 1er janvier 1998 (RSJU
 915.11)
 7) Nouvelle teneur selon l'art. 43, al. 2, de la loi du 19 décembre 1997 sur la formation
 professionnelle en agriculture et en économie familiale, en vigueur depuis le 1 er janvier
@@ -2097,9 +2097,9 @@ armes, en vigueur depuis le 1er septembre 2000
 11) RSJU 611
 12) Nouvelle teneur selon le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1 er
 janvier 2000
-13) Titre introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1 er janvier
+13) Titre introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier
 2000
-14) Abrogé par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000
+14) Abrogé par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000
 15) Nouvelle teneur selon le ch. II du décret sur le service de l'état civil du 13 décembre1995,
 en vigueur depuis le 1er janvier 1996
 16) Introduite par l'art. 7 du décret du 21 juin 2000 portant exécution de la loi fédérale sur les
@@ -2113,7 +2113,7 @@ janvier 1997
 172.111
 
 18) RSJU 190.11
-19) Introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1er janvier 2000.
+19) Introduit par le ch. I du décret du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000.
 
 Abrogé par le ch. l du décret du 16 mai 2001
 20) 15 janvier 1991
@@ -2129,7 +2129,7 @@ Abrogé par le ch. l du décret du 16 mai 2001
 le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. l du décret du 16 mai 2001,
 en vigueur depuis le 1er août 2001
 25) Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er décembre 2001
-26) Abrogé(e) par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
+26) Abrogé(e) par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janvier 2002
 27) Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
 28) Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le 1 er juillet
 1992. Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juin
@@ -2152,7 +2152,7 @@ en vigueur depuis le 1er janvier 1996. Nouvelle teneur selon l'art. 23 du décre
 selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le 1 er janvier 2007
 37) Nouvelle teneur selon le ch. l du décret du 28 août 2002, en vigueur depuis le 1 er janvier
 2003
-38) Abrogé(e)s par le ch. l du décret du 28 août 2002, en vigueur depuis le 1 er janvier 2003
+38) Abrogé(e)s par le ch. l du décret du 28 août 2002, en vigueur depuis le 1er janvier 2003
 39) Nouvelle dénomination selon le ch. l du décret du 16 mai 2001, en vigueur depuis le
 1er juillet 2003
 40) Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er juillet
@@ -2175,10 +2175,10 @@ de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1 e
 172.111
 46) Introduit(e) par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement et
 
-de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
+de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1 er septembre
 2006 (RSJU 412.01)
 47) Titre introduit par l'article 22 de la loi du 24 mai 2006 sur l'organisation de l'enseignement
-et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1 er septembre
+et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
 2006 (RSJU 412.01)
 48) Nouvelle teneur selon le ch. l du décret du 22 novembre 2006, en vigueur depuis le
 1er janvier 2007
@@ -2203,8 +2203,8 @@ d'Etat, en vigueur depuis le 1er août 2015
 58) Titre abrogé par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
 59) Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis le
 1er janvier 2008
-60) Nouvelle teneur selon le ch. I du décret du 21 mai 2008, en vigueur depuis le 1 er août 2008
-61) Introduit(e) par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er avril 2009
+60) Nouvelle teneur selon le ch. I du décret du 21 mai 2008, en vigueur depuis le 1er août 2008
+61) Introduit(e) par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1 er avril 2009
 62) Abrogé(e)s par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1 er avril 2009
 63) Abrogée par le ch. I du décret du 18 février 2009, en vigueur depuis le 1 er septembre 2009
 64) Nouvelle teneur selon le ch. I du décret du 18 février 2009, en vigueur depuis le
@@ -2216,7 +2216,7 @@ d'Etat, en vigueur depuis le 1er août 2015
 1er septembre 2009
 68) Introduite par l'article 31 de la loi du 20 octobre 2010 sur l'archivage, en vigueur depuis le
 1er janvier 2011 (RSJU 441.21)
-69) Nouvelle teneur selon le ch. I du décret du 27 avril 2011, en vigueur depuis le 1 er août 2011
+69) Nouvelle teneur selon le ch. I du décret du 27 avril 2011, en vigueur depuis le 1er août 2011
 70) Introduit(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1 er août 2011
 71) Abrogé(e) par le ch. I du décret du 27 avril 2011, en vigueur depuis le 1 er août 2011
 72) Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1 er janvier
@@ -2243,7 +2243,7 @@ vigueur depuis le 1er août 2012
 80) Nouvelle teneur selon le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er juillet
 
 2013
-81) Introduit par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er juillet 2013
+81) Introduit par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er juillet 2013
 82) Titre abrogé par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1 er juillet 2013
 83) Nouvelle teneur selon le ch. IV de la loi du 1 er octobre 2014 portant modification des actes
 
@@ -2257,7 +2257,7 @@ des actes législatifs liés au changement de statut des magistrats, fonctionnai
 de l’Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
 86) Nouvelle teneur selon le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1 er juin
 2015
-87) Abrogé(e)s le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1 er juin 2015
+87) Abrogé(e)s le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1er juin 2015
 88) Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
 actes législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1 er août
 2015
@@ -2280,6 +2280,7 @@ depuis le 1er janvier 2016 (RSJU 551.1)
 vigueur depuis le 1er janvier 2016 (RSJU 551.1)
 96) Nouvelle teneur selon le ch. I du décret du 9 décembre 2015, en vigueur depuis le
 1er mars 2016
+97) Abrogée par le ch. I du décret du 17 décembre 2014, en vigueur depuis le 1 er juin 2016
 
 40
 
