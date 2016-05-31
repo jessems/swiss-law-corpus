@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.0"
 title: "Gesetz über die Pädagogische Hochschule St.Gallen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.0/versions/1964/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.0/versions/2075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16682"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pädagogische Hochschule St.Gallen\*
 
 (GPHSG)
 
-vom 19.04.2006 (Stand 01.01.2016)
+vom 19.04.2006 (Stand 01.06.2016)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -114,7 +114,10 @@ als Gesetz:[^2]
   -  Rechnungslegung und -konsolidierung;
   -  Bildung und Verwendung von Eigenkapital;
   -  Berichterstattung;
-- d) Genehmigung der Wahl der Rektorin oder des Rektors.
+- d)\* Genehmigung der Wahl der Rektorin oder des Rektors;
+- e)\* Festlegung der Entschädigung des Rates der Hochschule.
+
+<sup>3</sup> Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.\*
 
 ###### Art. 9 Finanzkontrolle
 
@@ -194,7 +197,11 @@ als Gesetz:[^2]
 <sup>1</sup> Dem Rat der Hochschule gehören an:
 
 - a) die Vorsteherin oder der Vorsteher des zuständigen Departementes als Präsidentin oder Präsident;
-- b) sechs weitere Mitglieder.
+- b)\* sechs weitere Mitglieder. Mitglieder anderer Organe der Hochschule sind nicht wählbar.
+
+<sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Rat der Hochschule selbst.\*
+
+<sup>3</sup> Die Regierung kann Mitglieder des Rates der Hochschule bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^11] werden sachgemäss angewendet.\*
 
 ###### Art. 14 b) Aufgaben
 
@@ -315,13 +322,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Rechte und Pflichten der Studierenden richten sich nach Statut, Studienordnung und Gebührentarif.
 
-<sup>2</sup> Für das Disziplinarrecht gilt sachgemäss das Gesetz über die Universität St.Gallen vom 26. Mai 1988.[^11]
+<sup>2</sup> Für das Disziplinarrecht gilt sachgemäss das Gesetz über die Universität St.Gallen vom 26. Mai 1988.[^12]
 
 # (9.) IX. Rechtspflege
 
 ###### Art. 26 Gesetz über die Verwaltungsrechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^12], soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^13], soweit dieser Erlass nichts anderes bestimmt.
 
 ###### Art. 27 Rekurskommission
 
@@ -347,18 +354,18 @@ als Gesetz:[^2]
 
 # (10.) X. Schlussbestimmungen
 
-###### Art. 30 [^13]
+###### Art. 30 [^14]
 
-###### Art. 31 [^14]
+###### Art. 31 [^15]
 
-###### Art. 32 [^15]
+###### Art. 32 [^16]
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) Gesetz über die Pädagogische Hochschule vom 12. Juni 1980;[^16]
-- b) Gesetz über die Pädagogische Hochschule Rorschach vom 17. Juni 1999.[^17]
+- a) Gesetz über die Pädagogische Hochschule vom 12. Juni 1980;[^17]
+- b) Gesetz über die Pädagogische Hochschule Rorschach vom 17. Juni 1999.[^18]
 
 ###### Art. 34 Übergangsbestimmung
 
@@ -371,7 +378,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
-###### Art. 36\* Übergangsbestimmung des II. Nachtrags vom 28. April 2015[^18]
+###### Art. 36\* Übergangsbestimmung des II. Nachtrags vom 28. April 2015[^19]
 
 <sup>1</sup> Der erste Leistungsauftrag und der erste Kantonsbeitrag nach diesem Erlass werden auf Beginn des Jahres 2016 erteilt und beschlossen. Sie gelten für die Jahre 2016 bis 2018.
 
@@ -395,6 +402,9 @@ nGS 41–39
 | Art. 8, Abs. 2, c<sup>bis</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 8, Abs. 2, c<sup>ter</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 8, Abs. 2, c<sup>quater</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 8, Abs. 2, d) | geändert | 2016-043 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 2, e) | eingefügt | 2016-043 | 04.08.2015 | 01.06.2016 |
+| Art. 8, Abs. 3 | eingefügt | 2016-043 | 04.08.2015 | 01.06.2016 |
 | Art. 9, Abs. 1 | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 9, Abs. 2 | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Gliederungstitel 4. | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
@@ -411,6 +421,9 @@ nGS 41–39
 | Art. 12d | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 12e | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 12f | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 13, Abs. 1, b) | geändert | 2016-043 | 04.08.2015 | 01.06.2016 |
+| Art. 13, Abs. 2 | eingefügt | 2016-043 | 04.08.2015 | 01.06.2016 |
+| Art. 13, Abs. 3 | eingefügt | 2016-043 | 04.08.2015 | 01.06.2016 |
 | Art. 14, Abs. 2, b) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 14, Abs. 2, b<sup>bis</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 | Art. 14, Abs. 2, c) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
@@ -456,6 +469,12 @@ nGS 41–39
 | 28.04.2015 | 01.01.2016 | Art. 14, Abs. 2, c) | geändert | 2015-077 |
 | 28.04.2015 | 01.01.2016 | Art. 19, Abs. 2, a<sup>bis</sup>) | eingefügt | 2015-077 |
 | 28.04.2015 | 01.01.2016 | Art. 36 | eingefügt | 2015-077 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2, d) | geändert | 2016-043 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2, e) | eingefügt | 2016-043 |
+| 04.08.2015 | 01.06.2016 | Art. 8, Abs. 3 | eingefügt | 2016-043 |
+| 04.08.2015 | 01.06.2016 | Art. 13, Abs. 1, b) | geändert | 2016-043 |
+| 04.08.2015 | 01.06.2016 | Art. 13, Abs. 2 | eingefügt | 2016-043 |
+| 04.08.2015 | 01.06.2016 | Art. 13, Abs. 3 | eingefügt | 2016-043 |
 
 [^1]: ABl 2005, 1469 ff.
 [^2]: Abgekürzt GPHSG. Vom Kantonsrat erlassen am 22. Februar 2006; nach unbenützter Referendumsfrist rechtsgültig geworden am 19. April 2006; in Vollzug ab 1. April 2006.
@@ -467,11 +486,12 @@ nGS 41–39
 [^8]: Art. 52 Abs. 3 und Art. 65 Bst. b StVG, sGS 140.1.
 [^9]: Art. 47 und Art. 48 StVG, sGS 140.1.
 [^10]: Art. 37 und Art. 38 PersG, sGS 143.1.
-[^11]: sGS 217.11.
-[^12]: sGS 951.1.
-[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: sGS 143.1.
+[^12]: sGS 217.11.
+[^13]: sGS 951.1.
 [^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: sGS 215.2.
-[^17]: sGS 216.1.
-[^18]: nGS 2015-077.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: sGS 215.2.
+[^18]: sGS 216.1.
+[^19]: nGS 2015-077.
