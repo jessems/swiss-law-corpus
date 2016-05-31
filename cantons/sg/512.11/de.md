@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "512.11"
 title: "Verordnung zur eidgenössischen Entsendegesetzgebung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/512.11/versions/2066/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/512.11/versions/2112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15020"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur eidgenössischen Entsendegesetzgebung
 
-vom 16.12.2003 (Stand 01.01.2013)
+vom 16.12.2003 (Stand 01.06.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -25,7 +25,7 @@ als Verordnung:[^3]
 
 ###### Art. 1 Tripartite Kommission a) Zusammensetzung
 
-<sup>1</sup> Die tripartite Kommission[^4] setzt sich aus je drei Vertreterinnen oder Vertretern der Arbeitnehmerschaft, der Arbeitgeberschaft und des Kantons zusammen.
+<sup>1</sup> Die tripartite Kommission[^4] setzt sich aus je vier Vertreterinnen oder Vertretern der Arbeitnehmerschaft, der Arbeitgeberschaft und des Kantons zusammen.\*
 
 ###### Art. 2\* b) Wahl, Amtsdauer und Vorsitz
 
@@ -39,7 +39,7 @@ als Verordnung:[^3]
 
 <sup>1</sup> Die tripartite Kommission tagt, so oft es die Geschäfte verlangen.
 
-<sup>2</sup> Sie wird durch die Vorsitzende oder den Vorsitzenden oder wenn es wenigstens drei Mitglieder verlangen einberufen.
+<sup>2</sup> Sie wird durch die Vorsitzende oder den Vorsitzenden oder wenn es wenigstens vier Mitglieder verlangen einberufen.\*
 
 <sup>3</sup> Sie ist beschlussfähig, wenn wenigstens je zwei Vertreterinnen oder Vertreter der Arbeitnehmerschaft, der Arbeitgeberschaft sowie des Kantons anwesend sind.
 
@@ -86,7 +86,9 @@ nGS 39–21
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 39–21 | 16.12.2003 | 01.01.2004 |
+| Art. 1, Abs. 1 | geändert | 2016-067 | 03.05.2016 | 01.06.2016 |
 | Art. 2 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
+| Art. 3, Abs. 2 | geändert | 2016-067 | 03.05.2016 | 01.06.2016 |
 | Art. 5 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
 | Art. 6 | geändert | 43–153 | 07.10.2008 | *keine Angabe* |
 | Art. 6, Abs. 1 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
@@ -102,6 +104,8 @@ nGS 39–21
 | 22.01.2013 | 01.01.2013 | Art. 5 | geändert | 48–60 |
 | 22.01.2013 | 01.01.2013 | Art. 6, Abs. 1 | geändert | 48–60 |
 | 22.01.2013 | 01.01.2013 | Art. 7 | geändert | 48–60 |
+| 03.05.2016 | 01.06.2016 | Art. 1, Abs. 1 | geändert | 2016-067 |
+| 03.05.2016 | 01.06.2016 | Art. 3, Abs. 2 | geändert | 2016-067 |
 
 [^1]: SR 823.20 und 823.201.
 [^2]: BG vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht), SR 220.
