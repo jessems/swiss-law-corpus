@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.11"
 title: "Verordnung über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/786.11/versions/967/show_as_json"
+version: "2016-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/786.11/versions/1076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Natur- und Landschaftsschutz
 
 (Naturschutzverordnung)
 
-vom 30.03.1990 (Stand 01.01.2008)
+vom 30.03.1990 (Stand 01.06.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -186,7 +186,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 20 \* Schutzmassnahmen im Waldareal
 
-<sup>1</sup> Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal gemäss Waldgesetzgebung[^10] werden im Rahmen der Waldentwicklungspläne geregelt und über Betriebspläne umgesetzt.
+<sup>1</sup> Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal gemäss Waldgesetzgebung[^10] werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. \*
 
 ###### Art. 21 \* Beiträge a. Grundsatz
 
@@ -364,7 +364,8 @@ geändert durch:
 - den Nachtrag vom 6. Juni 1997, in Kraft seit 1. August 1997 (OGS 1997, 81),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
 - den Nachtrag vom 25. Oktober 2007, in Kraft seit 15. Dezember 2007 (OGS 2007, 69),
-- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38)
+- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22)
 
 OGS 1991, 4
 
@@ -406,6 +407,7 @@ OGS 1991, 4
 | 25.10.2007 | 15.12.2007 | Art. 28 Abs. 4 | geändert | OGs 2007, 69 |
 | 25.10.2007 | 15.12.2007 | Art. 35 | totalrevidiert | OGs 2007, 69 |
 | 25.10.2007 | 15.12.2007 | Art. 37 Abs. 1 | aufgehoben | OGs 2007, 69 |
+| 10.03.2016 | 01.06.2016 | Art. 20 Abs. 1 | geändert | OGS 2016, 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -428,6 +430,7 @@ OGS 1991, 4
 | Art. 19 Abs. 2 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
 | Art. 19 Abs. 3 | 07.07.1994 | 01.09.1994 | geändert | OGs 1995, 23 |
 | Art. 20 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 69 |
+| Art. 20 Abs. 1 | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
 | Art. 21 | 29.06.2007 | 01.01.2008 | totalrevidiert | OGS 2007, 38 |
 | Art. 21 Abs. 2 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 21 Abs. 5 | 25.10.2007 | 15.12.2007 | eingefügt | OGS 2007, 69 |
