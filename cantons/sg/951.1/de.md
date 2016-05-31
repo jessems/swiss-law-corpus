@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2033/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.04.2016)
+vom 16.05.1965 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -473,8 +473,8 @@ als Gesetz:[^2]
 
 <sup>1</sup> Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicherungsgericht oder an die Regierung offensteht, können mit Rekurs beim zuständigen Departement angefochten werden:
 
-- a) Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt, ausgenommen der Verwaltungskommission der Gebäudeversicherungsanstalt;
-- b) Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule des Kantons St.Gallen, des Verwaltungsrates der Spitalverbunde und des Gesundheitsrates.
+- a)\* Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt, ausgenommen des Verwaltungsrates der Gebäudeversicherung;
+- b)\* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
 
 ###### Art. 43<sup>ter</sup>\* f) Sprungbeschwerde
 
@@ -532,7 +532,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Der Rekurs hat aufschiebende Wirkung, wenn die Vorinstanz nicht aus wichtigen Gründen die Vollstreckbarkeit anordnet.
 
-<sup>2</sup> Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Für die Regierung verfügt das zuständige Departement, für die übrigen Kollegialbehörden der Vorsitzende. Die Verfügung ist endgültig.
+<sup>2</sup> Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Für die Regierung verfügt das zuständige Departement, für die übrigen Kollegialbehörden der Vorsitzende.\*
 
 ###### Art. 51<sup>bis</sup>\* Teilrechtskraft
 
@@ -597,16 +597,16 @@ als Gesetz:[^2]
 
 ###### Art. 59<sup>bis</sup>\* b) gegen Verwaltungsbehörden
 
-<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule des Kantons St.Gallen, der Verwaltungskommission der Gebäudeversicherungsanstalt, des Verwaltungsrates der Spitalverbunde und des Gesundheitsrates.
+<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, des Verwaltungsrates der Gebäudeversicherung und des Gesundheitsrates.\*
 
 <sup>2</sup> Die Beschwerde ist unzulässig:
 
 - a) in folgenden Angelegenheiten:
   -  Staatsaufsicht, wenn nicht Verletzung der Autonomie geltend gemacht wird;
   -  ...;
-  -  Finanzausgleich;
-  -  Beiträge zur Förderung der Vereinigung von Gemeinden und Inkorporation von Schulgemeinden;
-  -  Wahlen und Ernennungen. Zulässig ist die Beschwerde gegen Verfügungen und Entscheide im öffentlich-rechtlichen Dienstverhältnis und gegen Disziplinarmassnahmen, unzulässig jedoch bei der erstmaligen Begründung des Dienstverhältnisses und bei einer Beförderung, es sei denn, eine Verletzung der Gleichstellung der Geschlechter werde geltend gemacht;
+  -  …
+  -  …
+  -  Wahlen und Ernennungen mit vorwiegend politischem Charakter;
   -  ...;
   -  ...;
   -  ...;
@@ -614,7 +614,7 @@ als Gesetz:[^2]
   -  Beschwerden gegen die konfessionellen Oberbehörden in rein kirchlichen Angelegenheiten nach Art. 109 Abs. 2 der Kantonsverfassung;
   -  ...;
   -  ...;
-  -  des zuständigen Departementes und der Regierung nach dem Gemeindevereinigungsgesetz.
+  -  …
 
 <sup>3</sup> Der Präsident des Verwaltungsgerichtes beurteilt Beschwerden gegen Verfügungen des zuständigen Departementes über die unentgeltliche Rechtspflege und Rechtsverbeiständung sowie die notwendige und die amtliche Verteidigung.
 
@@ -1139,6 +1139,8 @@ nGS 3, 477
 | Art. 42 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 43 | aufgehoben | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 43<sup>bis</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 43<sup>ter</sup> | eingefügt | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 44 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 45 | geändert | 42–99 | 17.06.2007 | *keine Angabe* |
@@ -1146,6 +1148,7 @@ nGS 3, 477
 | Art. 47, Abs. 3 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 49 | aufgehoben | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 51 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 51, Abs. 2 | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 51<sup>bis</sup> | eingefügt | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 53 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 55 | geändert | 45–99 | 15.06.2010 | *keine Angabe* |
@@ -1155,6 +1158,11 @@ nGS 3, 477
 | Art. 58 | geändert | 45–99 | 15.06.2000 | *keine Angabe* |
 | Art. 59 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 59<sup>bis</sup> | geändert | 47–85 | 26.06.2012 | 01.09.2012 |
+| Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 59<sup>bis</sup>, Abs. 2, a), 3. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 59<sup>bis</sup>, Abs. 2, a), 3<sup>bis</sup>. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 59<sup>bis</sup>, Abs. 2, a), 4. | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 59<sup>bis</sup>, Abs. 2, b), 4. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 60 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 60<sup>bis</sup> | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 60<sup>bis</sup> | eingefügt | 35–35 | 26.05.2000 | *keine Angabe* |
@@ -1344,6 +1352,14 @@ nGS 3, 477
 | 04.08.2015 | 01.01.2016 | Art. 30, Abs. 2, d) | geändert | 2015-089 |
 | 04.08.2015 | 01.01.2016 | Art. 30, Abs. 2, e) | eingefügt | 2015-089 |
 | 04.08.2015 | 01.01.2016 | Art. 30, Abs. 3 | geändert | 2015-089 |
+| 04.08.2015 | 01.06.2016 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 51, Abs. 2 | geändert | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 59<sup>bis</sup>, Abs. 2, a), 3. | aufgehoben | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 59<sup>bis</sup>, Abs. 2, a), 3<sup>bis</sup>. | aufgehoben | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 59<sup>bis</sup>, Abs. 2, a), 4. | geändert | 2016-053 |
+| 04.08.2015 | 01.06.2016 | Art. 59<sup>bis</sup>, Abs. 2, b), 4. | aufgehoben | 2016-053 |
 
 [^1]: ABl 1963, 429.
 [^2]: Abgekürzt VRP. nGS 3, 477; nGS 9, 141; nGS 16–35; nGS 19–117; nGS 22–51; nGS 29–43; nGS 32–63; nGS 39–64; nGS 42–56. Vom Grossen Rat erlassen am 3. Februar 1965; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 16. Mai 1965; vom Bundesrat genehmigt am 18. Januar 1966; in Vollzug ab 1. Juli 1966.
