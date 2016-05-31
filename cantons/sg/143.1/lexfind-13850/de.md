@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2014-11-18"
-source: "https://www.lexfind.ch/tolv/70186/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/70193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.1
 
 Personalgesetz
-vom 25. Januar 2011 (Stand 18. November 2014)
+vom 25. Januar 2011 (Stand 1. Juni 2016)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 27. April 20101 Kenntnis genommen und
@@ -772,6 +772,11 @@ Die Regierung erlässt durch Verordnung ergänzende Bestimmungen über Lohn,
 Lohnfortzahlung und weitere Entschädigungen.
 1
 
+Die Regierung regelt durch Verordnung die Pflicht der Mitarbeiterin oder des
+Mitarbeiters zur Ablieferung von nicht im Lohn enthaltenen finanziellen Abgeltungen von Tätigkeiten, die nach Vereinbarung mit der Arbeitgeberin oder dem
+Arbeitgeber in der Arbeitszeit ausgeübt werden können.*
+2
+
 Art. 53
 
 Berufliche Vorsorge
@@ -998,7 +1003,9 @@ Art. 69
 
 Streikrecht
 
-Die Mitarbeiterin oder der Mitarbeiter darf weder selbst in Streik treten noch andere Mitarbeiterinnen und Mitarbeiter dazu veranlassen, wenn durch die Arbeitsniederlegung:
+Die Mitarbeiterin oder der Mitarbeiter darf weder selbst in Streik treten noch
+andere Mitarbeiterinnen und Mitarbeiter dazu veranlassen, wenn durch die
+Arbeitsniederlegung:
 a) die Sicherstellung der für Leben, Gesundheit und Sicherheit der Bevölkerung
 unerlässlichen Dienstleistungen gefährdet würden;
 b) grundlegende Sicherheitsaufgaben nicht oder nicht rechtzeitig erfüllt würden.
@@ -1013,6 +1020,10 @@ Die Mitarbeiterin oder der Mitarbeiter verzichtet auf die Rechte an Erfindungen
 und an urheberrechtlich geschützten Werken, die sie oder er bei Ausübung der Tätigkeit im Rahmen des Arbeitsverhältnisses schafft. Die Rechte gehören unabhängig von ihrer Schutzfähigkeit dem Kanton.
 1
 
+Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem
+Arbeitsverhältnis entstanden sind.
+2
+
 12
 13
 
@@ -1022,12 +1033,11 @@ Vgl. Art. 322octies des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937,
 17
 
 143.1
-Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem
-Arbeitsverhältnis entstanden sind.Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und urheberrechtlich geschützten Werken, die nicht in
-Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese von erheblicher wirtschaftlicher Bedeutung sind.
-Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 191114 wird
-sachgemäss angewendet.
-2
+Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und
+urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus dem
+Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese
+von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 191114 wird sachgemäss angewendet.
+3
 
 2. Vorgehen bei Pflichtverletzungen
 Art. 71
@@ -1072,6 +1082,10 @@ aus dem Arbeitsverhältnis verletzt hat, kann zur Klärung des Sachverhalts eine
 Die Mitarbeiterin oder der Mitarbeiter kann die Einleitung einer Administrativuntersuchung gegen sich selbst beantragen.
 2
 
+Mit der Durchführung der Administrativuntersuchung kann eine aussenstehende
+Person beauftragt werden.
+3
+
 14
 
 18
@@ -1079,10 +1093,6 @@ Die Mitarbeiterin oder der Mitarbeiter kann die Einleitung einer Administrativun
 SR 220.
 
 143.1
-Mit der Durchführung der Administrativuntersuchung kann eine aussenstehende
-Person beauftragt werden.
-3
-
 Art. 74
 
 b) Zuständigkeit
@@ -1513,30 +1523,35 @@ Bestimmung
 Erlass
 Ingress
 Art. 10
+Art. 52, Abs. 2
 Art. 67, Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+eingefügt
 geändert
 
 nGS-Fundstelle
 47–31
 2015-003
 47-44
+2016-039
 2015-003
 
 Erlassdatum
 25.01.2011
 18.11.2014
 31.01.2012
+04.08.2015
 18.11.2014
 
 Vollzugsbeginn
 25.01.2011
 18.11.2014
 keine Angabe
+01.06.2016
 18.11.2014
 
 Änderungstyp
@@ -1544,12 +1559,14 @@ Grunderlass
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 47–31
 47-44
 2015-003
 2015-003
+2016-039
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1557,6 +1574,7 @@ Erlassdatum
 31.01.2012
 18.11.2014
 18.11.2014
+04.08.2015
 
 26
 
@@ -1565,9 +1583,11 @@ Vollzugsbeginn
 keine Angabe
 18.11.2014
 18.11.2014
+01.06.2016
 
 Bestimmung
 Erlass
 Art. 10
 Ingress
 Art. 67, Abs. 1
+Art. 52, Abs. 2
