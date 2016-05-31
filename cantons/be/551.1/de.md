@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/111714/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/111728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 551.1
 
 Polizeigesetz (PolG)
-vom 08.06.1997 (Stand 01.01.2013)
+vom 08.06.1997 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1195,9 +1195,10 @@ Er trifft die für den Datenschutz und die Datensicherheit erforderlichen Massna
 
 7.2 Polizeiliche Berichte zur Person
 Art. 54
-Handlungsfähigkeitszeugnis
+Handlungsfähigkeits- und Leumundszeugnis *
 1
-Auf Gesuch hin erstellen die Gemeinden Handlungsfähigkeitszeugnisse *
+Auf Gesuch hin erstellen die Kindes- und Erwachsenenschutzbehörden
+Handlungsfähigkeitszeugnisse *
 a
 b
 
@@ -1214,8 +1215,8 @@ Dauer des Wohnsitzes in der Gemeinde,
 c
 zivilrechtliche Handlungsfähigkeit.
 3
-In den vom Gesetz vorgesehenen Fällen wird ein Leumundszeugnis mit den
-gesetzlich umschriebenen zusätzlichen Informationen ausgestellt.
+In den vom Gesetz vorgesehenen Fällen stellen die Gemeinden ein Leumundszeugnis mit den gesetzlich umschriebenen zusätzlichen Informationen
+aus. *
 Art. 55
 Polizeilicher Informationsbericht
 1
@@ -2242,6 +2243,9 @@ Beschluss
 04.04.2011
 04.04.2011
 01.02.2012
+25.11.2015
+25.11.2015
+25.11.2015
 
 551.1
 Inkrafttreten
@@ -2268,6 +2272,9 @@ Inkrafttreten
 15.09.2011
 15.09.2011
 01.01.2013
+01.06.2016
+01.06.2016
+01.06.2016
 
 Element
 Art. 7 Abs. 2
@@ -2293,6 +2300,9 @@ Art. 51e Abs. 4
 Art. 35a
 Art. 35b
 Art. 31
+Art. 54
+Art. 54 Abs. 1
+Art. 54 Abs. 3
 
 Änderung
 eingefügt
@@ -2318,6 +2328,9 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
+Titel geändert
+geändert
+geändert
 
 BAG-Fundstelle
 09-24
@@ -2343,6 +2356,9 @@ BAG-Fundstelle
 11-93
 11-93
 12-47
+16-035
+16-035
+16-035
 
 551.1
 
@@ -3049,7 +3065,10 @@ Art. 51f
 Art. 52 Abs. 4
 Art. 52 Abs. 4, c
 Art. 52 Abs. 6
+Art. 54
 Art. 54 Abs. 1
+Art. 54 Abs. 1
+Art. 54 Abs. 3
 Titel 7a
 Art. 55a
 Art. 55b
@@ -3075,7 +3094,10 @@ Beschluss
 11.03.2007
 11.03.2007
 31.03.2008
+25.11.2015
 11.03.2007
+25.11.2015
+25.11.2015
 11.03.2007
 11.03.2007
 11.03.2007
@@ -3100,7 +3122,10 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.12.2008
+01.06.2016
 01.01.2008
+01.06.2016
+01.06.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -3125,6 +3150,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -3150,7 +3178,10 @@ BAG-Fundstelle
 07-91
 07-91
 08-102
+16-035
 07-91
+16-035
+16-035
 07-91
 07-91
 07-91
