@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.11"
 title: "Vollzugsverordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/78397/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/78404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zum Gesetz über den Feuerschutz
-vom 9. Dezember 1969 (Stand 1. Dezember 2015)
+vom 9. Dezember 1969 (Stand 1. Juni 2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -90,23 +90,23 @@ Art. 4
 
 (1.2.)
 
-Finanzdepartement
+Sicherheits- und Justizdepartement*
 
-Zuständiges Departement ist das Finanzdepartement.
+Zuständiges Departement ist das Sicherheits- und Justizdepartement.*
 
 Art. 5*
 
 Kantonales Amt für Feuerschutz
 
-Das kantonale Amt für Feuerschutz steht unter der Aufsicht des Finanzdepartementes. Es ist der Gebäudeversicherungsanstalt des Kantons St.Gallen angegliedert.
+Das kantonale Amt für Feuerschutz steht unter der Aufsicht des Sicherheits- und
+Justizdepartementes. Es ist der Gebäudeversicherung des Kantons St.Gallen angegliedert.*
 1
 
 Soweit Gesetze und Verordnungen nichts anderes bestimmen, findet für das Amt
-für Feuerschutz das Geschäftsreglement der Gebäudeversicherungsanstalt Anwendung. Die Wahl des Vorstehers des Amtes für Feuerschutz bleibt der Regierung
-vorbehalten.
+für Feuerschutz das Geschäftsreglement der Gebäudeversicherung Anwendung.*
 2
 
-Die Kosten des kantonalen Amtes für Feuerschutz gehen zulasten der Feuerschutzrechnung der Gebäudeversicherungsanstalt.
+Die Kosten des kantonalen Amtes für Feuerschutz gehen zulasten der Feuerschutzrechnung der Gebäudeversicherung.*
 3
 
 Art. 6
@@ -514,7 +514,7 @@ Art. 39*
 
 Blitzschutzkontrolleure
 
-Der Leiter des kantonalen Amtes für Feuerschutz ernennt für das Finanzdepartement Gemeindekontrolleure und Regionalaufseher für Blitzschutz.
+Der Leiter des kantonalen Amtes für Feuerschutz ernennt für das Sicherheitsund Justizdepartement Gemeindekontrolleure und Regionalaufseher für Blitzschutz.*
 1
 
 Art. 40*
@@ -539,8 +539,7 @@ Art. 42*
 Neuanlagen
 a) Projektprüfung
 
-Für neue oder in wesentlichen Teilen zu ändernde Blitzschutzanlagen holt der Ersteller vor Baubeginn mit den erforderlichen Unterlagen die Begutachtung des
-zuständigen Regionalaufsehers ein.
+Für neue oder in wesentlichen Teilen zu ändernde Blitzschutzanlagen holt der Ersteller vor Baubeginn mit den erforderlichen Unterlagen die Begutachtung des zuständigen Regionalaufsehers ein.
 1
 
 Der Regionalaufseher tritt für Begutachtungen und Abnahmen von Anlagen, die
@@ -944,10 +943,11 @@ Art. 59
 
 Inspektoren
 
-Auf Vorschlag des kantonalen Amtes für Feuerschutz kann die Verwaltungskommission der Gebäudeversicherungsanstalt Feuerwehrinspektoren ernennen.
+Auf Vorschlag des kantonalen Amtes für Feuerschutz kann der Verwaltungsrat
+der Gebäudeversicherung Feuerwehrinspektoren ernennen.*
 1
 
-Sie kann ihnen höhere als die in Art. 79 dieser Verordnung erwähnten Dienstgrade verleihen.
+Er kann ihnen höhere als die in Art. 79 dieser Verordnung erwähnten Dienstgrade verleihen.*
 2
 
 18
@@ -976,7 +976,7 @@ Art. 61
 
 Reglement über Inspektionen und Kurse
 
-Das Finanzdepartement erlässt ein Reglement über die Durchführung von Feuerwehrinspektionen und Feuerwehrkursen.
+Das Sicherheits- und Justizdepartement erlässt ein Reglement über die Durchführung von Feuerwehrinspektionen und Feuerwehrkursen.*
 1
 
 Art. 62
@@ -990,7 +990,7 @@ Art. 63
 
 Beitragsgesuche
 
-Das kantonale Amt für Feuerschutz begutachtet die Beitragsgesuche für Feuerwehrgeräte und -bauten der Gemeinden, Betriebe und Privaten zuhanden der Verwaltung der Gebäudeversicherungsanstalt.
+Das kantonale Amt für Feuerschutz begutachtet die Beitragsgesuche für Feuerwehrgeräte und -bauten der Gemeinden, Betriebe und Privaten zuhanden der Verwaltung der Gebäudeversicherung.*
 1
 
 d) Feuerwehrpflicht
@@ -1127,8 +1127,7 @@ f) die Aufsicht über das Material, die Löschmittel, das Alarmwesen und die Aus
 g) der Vollzug der von der Feuerschutzkommission beschlossenen Neuanschaffungen und Reparaturen;
 h) die Aufgebote zu Wachtdiensten, Rapporten und weiteren Diensten;
 i) die Vertretung der Feuerwehr nach aussen;
-k)* die Festlegung der brandschutztechnischen Massnahmen, soweit er dazu
-zuständig ist.
+k)* die Festlegung der brandschutztechnischen Massnahmen, soweit er dazu zuständig ist.
 1
 
 Art. 73
@@ -1177,7 +1176,8 @@ Gliederung
 
 Die Gemeindefeuerwehr gliedert sich in der Regel in:
 a) Stab: Kommandant, Kommandant-Stellvertreter, Offiziere mit Führungsaufgaben, Fachberater und Spezialisten nach Bedarf;
-b) Ersteinsatzelement: erforderliche Anzahl Offiziere, Unteroffiziere und Mannschaft, insgesamt rund 30 bis 50 Personen, darunter Angehörige des Atemschutzes und Spezialisten, wie Maschinisten, Sanitäter, Elektriker und Angehörige des Verkehrsdienstes. Das Ersteinsatzelement kann in Züge gegliedert werden. Grössere Gemeinden können mehrere Ersteinsatzelemente bilden;
+b) Ersteinsatzelement: erforderliche Anzahl Offiziere, Unteroffiziere und Mannschaft, insgesamt rund 30 bis 50 Personen, darunter Angehörige des Atemschutzes und Spezialisten, wie Maschinisten, Sanitäter, Elektriker und Angehörige des Verkehrsdienstes. Das Ersteinsatzelement kann in Züge gegliedert
+werden. Grössere Gemeinden können mehrere Ersteinsatzelemente bilden;
 c) Feuerwehrzüge mit je rund 20 Mann;
 d) Löschgruppen mit je rund 12 Mann.
 1
@@ -1262,7 +1262,7 @@ Art. 81
 
 Kurskosten
 
-Der Feuerschutzrechnung der Gebäudeversicherungsanstalt werden belastet:*
+Der Feuerschutzrechnung der Gebäudeversicherung werden belastet:*
 a) Kosten der Organisation und Durchführung der vom kantonalen Amt für
 Feuerschutz durchgeführten Kurse;24
 b) Kosten von Kursen25, deren Organisation und Durchführung das kantonale
@@ -1295,7 +1295,7 @@ Zur Aus- und Weiterbildung von Instruktoren veranstaltet das kantonale Amt für
 Feuerschutz besondere Kurse.
 1
 
-Die Ausgaben für Verpflegung, Unterkunft, Sold und Reiseentschädigung für Instruktoren und Kursteilnehmer gehen zulasten der Feuerschutzrechnung der Gebäudeversicherungsanstalt.*
+Die Ausgaben für Verpflegung, Unterkunft, Sold und Reiseentschädigung für Instruktoren und Kursteilnehmer gehen zulasten der Feuerschutzrechnung der Gebäudeversicherung.*
 2
 
 f) Ausbildung
@@ -1501,8 +1501,7 @@ Atemschutzgeräte
 Als Atemschutzgeräte sind nur Geräte anzuschaffen, die den Träger von der Aussenluft unabhängig machen.
 1
 
-Die Anzahl Atemschutzgeräte bestimmt sich nach dem Gefahrenpotential,
-beträgt jedoch mindestens sechs.*
+Die Anzahl Atemschutzgeräte bestimmt sich nach dem Gefahrenpotential, beträgt jedoch mindestens sechs.*
 2
 
 In Gemeinden mit grossräumigen Bauten sind Langzeit-Atemschutzgeräte anzuschaffen.*
@@ -1553,8 +1552,8 @@ Das Material, das auf dem Schadenplatz gebraucht wird, muss verladen sein, sowei
 
 24
 
-Technische Information für die Herstellung, Typenprüfung, Abnahme von Feuerwehr-Motorspritzen und Pumpen von Tanklöschfahrzeugen (TLF) vom Oktober 1989; zu
-beziehen beim Schweizerischen Feuerwehrverband, Bern.
+Technische Information für die Herstellung, Typenprüfung, Abnahme von FeuerwehrMotorspritzen und Pumpen von Tanklöschfahrzeugen (TLF) vom Oktober 1989; zu beziehen
+beim Schweizerischen Feuerwehrverband, Bern.
 
 871.11
 Art. 102
@@ -1594,7 +1593,8 @@ Die Alarmierung der Feuerwehren wird über ein vom kantonalen Amt für Feuerschu
 Das kantonale Amt für Feuerschutz erlässt Weisungen über die Alarmstufen.
 
 Art. 104bis* Kosten
-Die Aufwendungen für die kantonale Notrufzentrale und für das System zur Feuerwehralarmierung werden der Feuerschutzrechnung der Gebäudeversicherungsanstalt belastet.
+Die Aufwendungen für die kantonale Notrufzentrale und für das System zur Feuerwehralarmierung werden der Feuerschutzrechnung der Gebäudeversicherung
+belastet.*
 1
 
 i) Einsatz im Ernstfall
@@ -1611,9 +1611,7 @@ Art. 106
 
 Anforderung von Hilfe
 
-Vermag in Ernstfällen die örtliche Feuerwehr voraussichtlich allein nicht zu
-genügen, so hat der Schadenplatz-Kommandant rechtzeitig weitere Feuerwehren
-beizuziehen.
+Vermag in Ernstfällen die örtliche Feuerwehr voraussichtlich allein nicht zu genügen, so hat der Schadenplatz-Kommandant rechtzeitig weitere Feuerwehren beizuziehen.
 1
 
 25
@@ -1634,7 +1632,8 @@ Die Feuerwehr hat auf dem Schadenplatz in erster Linie bedrohten Personen
 Hilfe zu leisten.
 1
 
-Sie hat sodann eine weitere Ausdehnung des Schadenfeuers zu verhindern, Gefahren zu beseitigen sowie das Schadenfeuer möglichst rasch und sorgfältig zu löschen.
+Sie hat sodann eine weitere Ausdehnung des Schadenfeuers zu verhindern, Gefahren zu beseitigen sowie das Schadenfeuer möglichst rasch und sorgfältig zu
+löschen.
 2
 
 Art. 108
@@ -1664,7 +1663,7 @@ Art. 110
 
 Weitere Aufräumungsarbeiten
 
-Auf besondere Weisung der Gebäudeversicherungsanstalt hat die Feuerwehr gegen Entschädigung weitere Aufräumungsarbeiten vorzunehmen.
+Auf besondere Weisung der Gebäudeversicherung hat die Feuerwehr gegen Entschädigung weitere Aufräumungsarbeiten vorzunehmen.*
 1
 
 Art. 111
@@ -1696,8 +1695,7 @@ Berichterstattung
 Über den Verlauf eines Feuerwehreinsatzes hat der Kommandant innert zehn Tagen den zuständigen Gemeindebehörden und dem kantonalen Amt für Feuerschutz den Einsatzrapport zu erstatten.
 1
 
-Das kantonale Amt für Feuerschutz leitet den Rapport im Bedarfsfall an die
-zuständigen Stellen weiter.
+Das kantonale Amt für Feuerschutz leitet den Rapport im Bedarfsfall an die zuständigen Stellen weiter.
 2
 
 k) Verschiedene Vorschriften
@@ -1763,7 +1761,7 @@ In den ständig bewohnten Gebieten einer Gemeinde oder für besonders brandgefä
 1
 
 In besiedelten Gebieten sind dem Brandrisiko angepasste Hydrantenanlagen oder
-zentrale Löschwasserversorgungsanlagen zu erstellen. Dabei ist auf eine zonengerechte Erschliessung zu achten. Die Gebäudeversicherungsanstalt erlässt Richtlinien.*
+zentrale Löschwasserversorgungsanlagen zu erstellen. Dabei ist auf eine zonengerechte Erschliessung zu achten. Die Gebäudeversicherung erlässt Richtlinien.*
 2
 
 Wo in schwach besiedelten Gebieten der hohen Kosten wegen weder der
@@ -1788,12 +1786,12 @@ Feuerweiher und die Leistungsfähigkeit anderer Wasserbezugsorte sind dem gröss
 jedoch für eine Dauer von zwei Stunden zu gewährleisten.*
 1
 
-28
-
-871.11
 Die Mindestgrösse für neue Löschbehälter und Feuerweiher beträgt 100 m³. Ausnahmen bedürfen der Bewilligung des kantonalen Amtes für Feuerschutz.*
 2
 
+28
+
+871.11
 Der Löschwasservorrat darf nur für den Löscheinsatz der Feuerwehr verwendet
 werden. Müssen Löschwasserbehälter oder Feuerweiher aus anderen Gründen entleert werden, so sind das Gemeindamt und der Feuerwehrkommandant vorgängig
 zu orientieren.
@@ -1950,7 +1948,7 @@ Art. 126a*
 
 …
 
-IIIbis.Feuerschutzabgabe*
+IIIbis. Feuerschutzabgabe*
 Art. 126b*
 
 (3.3.)
@@ -1963,8 +1961,9 @@ Die Feuerschutzabgabe beträgt 10 Rappen je tausend Franken des versicherten
 Gebäudewertes.
 1
 
-Sie wird durch die Gebäudeversicherungsanstalt mit dem Prämienbetreffnis erhoben.
 2
+
+Sie wird durch die Gebäudeversicherung mit dem Prämienbetreffnis erhoben.*
 
 35
 
@@ -2007,8 +2006,9 @@ Bestehende Bauten, Anlagen und Einrichtungen, die den Vorschriften dieser Verord
 insbesondere wenn sie unter Art. 14 dieser Verordnung fallen, so kann die Anpassung an die Vorschriften dieser Verordnung verfügt werden.
 1
 
-Werden bestehende Bauten, Anlagen und Einrichtungen geändert oder einem anderen Zweck zugeführt, so sind sie den neuen Vorschriften anzupassen, soweit dies
-zumutbar ist.
+Werden bestehende Bauten, Anlagen und Einrichtungen geändert oder einem
+anderen Zweck zugeführt, so sind sie den neuen Vorschriften anzupassen, soweit
+dies zumutbar ist.
 2
 
 Art. 130
@@ -2046,7 +2046,12 @@ Erlass
 Art. 1
 Art. 2
 Art. 3
+Art. 4
+Art. 4, Abs. 1
 Art. 5
+Art. 5, Abs. 1
+Art. 5, Abs. 2
+Art. 5, Abs. 3
 Art. 7
 Art. 8
 Art. 9
@@ -2075,18 +2080,17 @@ Art. 29
 Art. 29bis
 Art. 30
 Art. 31
-Art. 32
-Art. 33
-Art. 34
-Art. 34bis
-Art. 35
-Art. 38
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -2116,19 +2120,33 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 6, 353
 45-22
 42-141
 42-141
+2016-021
+
+Erlassdatum
+09.12.1969
+15.12.2009
+30.10.2007
+30.10.2007
+10.11.2015
+
+Vollzugsbeginn
+01.01.1970
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+
+2016-021
 45-22
+2016-021
+2016-021
+2016-021
 42-141
 42-141
 42-141
@@ -2157,19 +2175,12 @@ nGS-Fundstelle
 38-26
 26–149
 26–149
-26–149
-26–149
-42-141
-32-110
-42-141
-42-141
 
-Erlassdatum
-09.12.1969
+10.11.2015
 15.12.2009
-30.10.2007
-30.10.2007
-15.12.2009
+10.11.2015
+10.11.2015
+10.11.2015
 30.10.2007
 30.10.2007
 30.10.2007
@@ -2198,25 +2209,12 @@ Erlassdatum
 17.12.2002
 19.11.1991
 19.11.1991
-19.11.1991
-19.11.1991
-30.10.2007
-18.11.1997
-30.10.2007
-30.10.2007
 
-Vollzugsbeginn
-01.01.1970
+01.06.2016
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2250,7 +2248,14 @@ keine Angabe
 
 871.11
 Bestimmung
+Art. 32
+Art. 33
+Art. 34
+Art. 34bis
+Art. 35
+Art. 38
 Art. 39
+Art. 39, Abs. 1
 Art. 40
 Art. 41
 Art. 42
@@ -2286,13 +2291,6 @@ Art. 57f
 Art. 57g
 Art. 57g, Abs. 1
 Art. 57g, Abs. 1, a)
-Art. 57g, Abs. 1, b)
-Art. 57g, Abs. 1, c)
-Art. 57g, Abs. 1, d)
-Art. 57g, Abs. 1, e)
-Art. 57g, Abs. 1, f)
-Art. 57g, Abs. 1, g)
-Art. 57g, Abs. 2
 
 34
 
@@ -2300,6 +2298,13 @@ Art. 57g, Abs. 2
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2333,16 +2338,16 @@ eingefügt
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 nGS-Fundstelle
+26–149
+26–149
+42-141
+32-110
+42-141
+42-141
 46-35
+2016-021
 46-35
 42-141
 42-141
@@ -2378,16 +2383,16 @@ nGS-Fundstelle
 42-101
 2015-090
 2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
 
 Erlassdatum
+19.11.1991
+19.11.1991
+30.10.2007
+18.11.1997
+30.10.2007
+30.10.2007
 21.12.2010
+10.11.2015
 21.12.2010
 30.10.2007
 30.10.2007
@@ -2421,13 +2426,6 @@ Erlassdatum
 19.11.1991
 19.11.1991
 30.10.2007
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
 16.02.2015
 16.02.2015
 
@@ -2439,6 +2437,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2466,22 +2471,26 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
 01.12.2015
 01.12.2015
 
 871.11
 Bestimmung
+Art. 57g, Abs. 1, b)
+Art. 57g, Abs. 1, c)
+Art. 57g, Abs. 1, d)
+Art. 57g, Abs. 1, e)
+Art. 57g, Abs. 1, f)
+Art. 57g, Abs. 1, g)
+Art. 57g, Abs. 2
 Art. 57h
 Art. 57i
+Art. 59, Abs. 1
+Art. 59, Abs. 2
 Art. 60, Abs. 1
+Art. 61, Abs. 1
 Art. 62, Abs. 1
+Art. 63, Abs. 1
 Art. 64, Abs. 1
 Art. 64, Abs. 2
 Art. 64, Abs. 3
@@ -2502,29 +2511,29 @@ Art. 77
 Art. 78, Abs. 1
 Art. 79
 Art. 81, Abs. 1
+Art. 81, Abs. 1
+Art. 82, Abs. 2
 Art. 82, Abs. 2
 Art. 83, Abs. 2
 Art. 83, Abs. 3
 Art. 84, Abs. 1
 Art. 85
 Art. 86
-Art. 87
-Art. 88
-Art. 91, Abs. 3
-Art. 91a
-Art. 92, Abs. 2
-Art. 93, Abs. 1
-Art. 95
-Art. 96, Abs. 2
-Art. 97, Abs. 2
-Art. 97, Abs. 3
-Art. 98
-Art. 102, Abs. 1
-Art. 102, Abs. 3
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2548,30 +2557,30 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-aufgehoben
 geändert
 geändert
 eingefügt
-geändert
-geändert
 eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
 26–149
 26–149
+2016-021
+2016-021
 26–149
+2016-021
 26–149
+2016-021
 26–149
 26–149
 26–149
@@ -2592,20 +2601,9 @@ nGS-Fundstelle
 32-110
 26–149
 26-149
+2016-021
 26-149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
+2016-021
 26–149
 26–149
 26–149
@@ -2613,10 +2611,21 @@ nGS-Fundstelle
 26–149
 
 Erlassdatum
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
 19.11.1991
 19.11.1991
+10.11.2015
+10.11.2015
 19.11.1991
+10.11.2015
 19.11.1991
+10.11.2015
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2637,20 +2646,9 @@ Erlassdatum
 18.11.1997
 19.11.1991
 19.11.1991
+10.11.2015
 19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
+10.11.2015
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2658,6 +2656,21 @@ Erlassdatum
 19.11.1991
 
 Vollzugsbeginn
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+keine Angabe
+keine Angabe
+01.06.2016
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2678,24 +2691,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2706,14 +2704,30 @@ keine Angabe
 
 871.11
 Bestimmung
+Art. 87
+Art. 88
+Art. 91, Abs. 3
+Art. 91a
+Art. 92, Abs. 2
+Art. 93, Abs. 1
+Art. 95
+Art. 96, Abs. 2
+Art. 97, Abs. 2
+Art. 97, Abs. 3
+Art. 98
+Art. 102, Abs. 1
+Art. 102, Abs. 3
 Gliederungstitel 3.1.8.
 Art. 103
 Art. 104
 Art. 104bis
+Art. 104bis, Abs. 1
 Art. 105
+Art. 110, Abs. 1
 Art. 113
 Art. 115
 Gliederungstitel 3.2.
+Art. 118, Abs. 2
 Art. 118, Abs. 2
 Art. 118, Abs. 3
 Art. 119, Abs. 1
@@ -2730,16 +2744,33 @@ Art. 125d
 Gliederungstitel 3.3.
 Art. 126a
 Gliederungstitel 3bis.
+Gliederungstitel 3bis.
 Art. 126b
-Art. 128
-Anhang 1
-Anhang 2
+Art. 126b, Abs. 2
+
+36
 
 Änderungstyp
 geändert
 geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2761,20 +2792,35 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-aufgehoben
-aufgehoben
-Inhalt geändert
+geändert
+geändert
 
 nGS-Fundstelle
-42–141
-42–141
-42–141
-42–141
 26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+42–141
+42–141
+42–141
+42–141
+2016-021
+26–149
+2016-021
 42-32
 26–149
 26–149
 26–149
+2016-021
 26–149
 26–149
 26–149
@@ -2790,21 +2836,36 @@ nGS-Fundstelle
 26–149
 28-100
 31-131
+2016-021
 35-65
-26-149
-2015-090
-26–147
+2016-021
 
 Erlassdatum
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
 19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+10.11.2015
+19.11.1991
+10.11.2015
 12.12.2006
 19.11.1991
 19.11.1991
 19.11.1991
+10.11.2015
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2820,10 +2881,9 @@ Erlassdatum
 19.11.1991
 23.11.1993
 27.08.1996
+10.11.2015
 07.11.2000
-19.11.1991
-16.02.2015
-08.11.1990
+10.11.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -2843,6 +2903,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2851,6 +2919,39 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+keine Angabe
+01.06.2016
+
+871.11
+Bestimmung
+Art. 128
+Anhang 1
+Anhang 2
+
+Änderungstyp
+aufgehoben
+aufgehoben
+Inhalt geändert
+
+nGS-Fundstelle
+26-149
+2015-090
+26–147
+
+Erlassdatum
+19.11.1991
+16.02.2015
+08.11.1990
+
+Vollzugsbeginn
 keine Angabe
 01.12.2015
 keine Angabe
@@ -2866,6 +2967,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 nGS-Fundstelle
 6, 353
@@ -2878,6 +3004,31 @@ nGS-Fundstelle
 26–149
 26-149
 26-149
+26-149
+26-149
+26-149
+26-149
+26-149
+26-149
+26-149
+26-149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -2891,11 +3042,59 @@ Erlassdatum
 19.11.1991
 19.11.1991
 19.11.1991
-
-36
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
 
 Vollzugsbeginn
 01.01.1970
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2917,99 +3116,6 @@ Art. 32
 Art. 33
 Gliederungstitel 3.
 Art. 54, Abs. 2
-
-871.11
-Erlassdatum
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 56
 Art. 56a
 Gliederungstitel 3.1.2bis.
@@ -3035,114 +3141,6 @@ Art. 74, Abs. 2
 Art. 74, Abs. 3
 Art. 76
 Art. 77
-Art. 79
-Art. 81, Abs. 1
-Art. 82, Abs. 2
-Art. 83, Abs. 2
-Art. 83, Abs. 3
-Art. 84, Abs. 1
-Art. 85
-Art. 86
-Art. 87
-Art. 88
-Art. 91, Abs. 3
-Art. 91a
-Art. 92, Abs. 2
-Art. 93, Abs. 1
-Art. 95
-Art. 96, Abs. 2
-Art. 97, Abs. 2
-Art. 97, Abs. 3
-
-Änderungstyp
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26-149
-26-149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
 
 37
 
@@ -3169,28 +3167,28 @@ Erlassdatum
 19.11.1991
 19.11.1991
 19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
 23.11.1993
 27.08.1996
 18.11.1997
 18.11.1997
-18.11.1997
-18.11.1997
-07.11.2000
-17.12.2002
-17.12.2002
-12.12.2006
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
 
 38
 
@@ -3240,6 +3238,24 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 79
+Art. 81, Abs. 1
+Art. 82, Abs. 2
+Art. 83, Abs. 2
+Art. 83, Abs. 3
+Art. 84, Abs. 1
+Art. 85
+Art. 86
+Art. 87
+Art. 88
+Art. 91, Abs. 3
+Art. 91a
+Art. 92, Abs. 2
+Art. 93, Abs. 1
+Art. 95
+Art. 96, Abs. 2
+Art. 97, Abs. 2
+Art. 97, Abs. 3
 Art. 98
 Art. 102, Abs. 1
 Art. 102, Abs. 3
@@ -3265,28 +3281,28 @@ Art. 126a
 Gliederungstitel 3bis.
 Art. 27
 Art. 28
-Art. 34bis
-Art. 78, Abs. 1
-Art. 126b
-Art. 29
-Art. 29bis
-Art. 113
-Art. 2
-Art. 3
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 13a
-Art. 14
-Art. 14bis
 
 Änderungstyp
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3310,26 +3326,26 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
 
 nGS-Fundstelle
+26–149
+26-149
+26-149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
 26–149
 26–149
 26–149
@@ -3355,27 +3371,15 @@ nGS-Fundstelle
 31-131
 32-110
 32-110
-32-110
-32-110
-35-65
-38-26
-38-26
-42-32
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
 
 871.11
 Erlassdatum
+18.11.1997
+18.11.1997
+07.11.2000
+17.12.2002
+17.12.2002
+12.12.2006
 30.10.2007
 30.10.2007
 30.10.2007
@@ -3408,17 +3412,11 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2009
-21.12.2010
-21.12.2010
-21.12.2010
-21.12.2010
-16.02.2015
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
 
 Vollzugsbeginn
 keine Angabe
@@ -3463,9 +3461,27 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.12.2015
+keine Angabe
 
 Bestimmung
+Art. 34bis
+Art. 78, Abs. 1
+Art. 126b
+Art. 29
+Art. 29bis
+Art. 113
+Art. 2
+Art. 3
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 13a
+Art. 14
+Art. 14bis
 Art. 15
 Art. 17
 Art. 18
@@ -3491,6 +3507,171 @@ Art. 50
 Art. 56b
 Art. 57g
 Art. 66
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+32-110
+32-110
+35-65
+38-26
+38-26
+42-32
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-101
+42-101
+42-141
+
+39
+
+871.11
+Erlassdatum
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+15.12.2009
+15.12.2009
+15.12.2009
+15.12.2009
+15.12.2009
+15.12.2009
+21.12.2010
+21.12.2010
+21.12.2010
+21.12.2010
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+10.11.2015
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.06.2016
+
+Bestimmung
 Art. 69
 Art. 70
 Art. 71
@@ -3509,135 +3690,6 @@ Art. 40
 Art. 44
 Art. 47
 Art. 57, Abs. 1, e)
-
-Änderungstyp
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-nGS-Fundstelle
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-101
-42-101
-42-141
-42-141
-42-141
-42-141
-42–141
-42–141
-42–141
-42–141
-45-22
-45-22
-45-22
-45-22
-45-22
-45-22
-46-35
-46-35
-46-35
-46-35
-2015-090
-
-39
-
-871.11
-Erlassdatum
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-16.02.2015
-
-40
-
-Vollzugsbeginn
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-
-Bestimmung
 Art. 57, Abs. 2
 Art. 57, Abs. 3
 Art. 57b, Abs. 1
@@ -3652,6 +3704,155 @@ Art. 57g, Abs. 1, f)
 Art. 57g, Abs. 1, g)
 Art. 57g, Abs. 2
 Anhang 1
+Art. 4
+
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Art. 4, Abs. 1
+Art. 5, Abs. 1
+Art. 5, Abs. 2
+Art. 5, Abs. 3
+Art. 39, Abs. 1
+Art. 59, Abs. 1
+Art. 59, Abs. 2
+Art. 61, Abs. 1
+Art. 63, Abs. 1
+
+40
+
+Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+42-141
+42-141
+42-141
+42–141
+42–141
+42–141
+42–141
+45-22
+45-22
+45-22
+45-22
+45-22
+45-22
+46-35
+46-35
+46-35
+46-35
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+
+871.11
+Erlassdatum
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+
+Vollzugsbeginn
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Bestimmung
+Art. 81, Abs. 1
+Art. 82, Abs. 2
+Art. 104bis, Abs. 1
+Art. 110, Abs. 1
+Art. 118, Abs. 2
+Gliederungstitel 3bis.
+Art. 126b, Abs. 2
 
 Änderungstyp
 geändert
@@ -3659,31 +3860,19 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
-aufgehoben
+geändert
 
 nGS-Fundstelle
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
-2015-090
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+2016-021
+
+41
 
 871.11
 Anhang 21
