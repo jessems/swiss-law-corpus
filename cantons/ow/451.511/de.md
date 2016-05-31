@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "451.511"
 title: "Ausführungsbestimmungen über die Kantonsbibliothek"
 lang: "de"
-version: "2009-12-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/451.511/versions/582/show_as_json"
+version: "2016-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/451.511/versions/1062/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13475"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Kantonsbibliothek
 
-vom 27.10.2009 (Stand 01.12.2009)
+vom 27.10.2009 (Stand 01.06.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -27,25 +27,21 @@ beschliesst:
 
 ###### Art. 1 Aufgaben
 
-<sup>1</sup> Die Kantonsbibliothek hat folgende Aufgaben:
+<sup>1</sup> Die Kantonsbibliothek hat folgende Aufgaben: Sie \*
 
-- a. sie ist eine der Öffentlichkeit zugängliche Studien- und Bildungsbibliothek;
-- b. sie dokumentiert das Obwaldner Schrifttum;
-- c. sie ist die Schul- und Gemeindebibliothek der Gemeinde Sarnen.
+- a. \* ist eine der Öffentlichkeit zugängliche Studien- und Bildungsbibliothek;
+- b. \* sammelt, erschliesst, erhält und vermittelt Dokumente und Medien, die den Kanton Obwalden thematisieren und/oder die von Obwaldnerinnen und Obwaldnern geschaffen wurden (Obwaldensia);
+- c. \* sammelt Publiziertes aus den Gebieten der Staats- und Gemeindeverwaltung;
+- d. \* ist die Schul- und Gemeindebibliothek der Gemeinde Sarnen.
 
-###### Art. 2 Sammelgebiete
-
-<sup>1</sup> Die Kantonsbibliothek enthält und sammelt:
-
-- a. Dokumente und Medien, die den Kanton Obwalden thematisieren und die von Obwaldnerinnen und Obwaldnern verfasst wurden;
-- b. Publiziertes aus den Gebieten der Staats- und Gemeindeverwaltung.
+###### Art. 2 \* …
 
 ###### Art. 3 Tätigkeitsbereich
 
 <sup>1</sup> Die Kantonsbibliothek erfüllt ihren Zweck durch:
 
 - a. Ausleihe ihrer Bestände im Rahmen der Benutzungsbestimmungen;
-- b. Vermittlung von Büchern im inländischen interbibliothekarischen Leihverkehr;
+- b. \* Vermittlung von Büchern im interbibliothekarischen Leihverkehr;
 - c. Führung eines entsprechenden Kataloges;
 - d. Informationsdienste;
 - e. Zusammenarbeit mit den Gemeinde- und Schulbibliotheken, namentlich deren Unterstützung bei bibliothekarischen und bibliothekstechnischen Belangen sowie im Rahmen von Weiterbildungsanlässen.
@@ -107,19 +103,24 @@ beschliesst:
 
 <sup>2</sup> Die Kantonsbibliothek erhebt folgende Gebühren:
 
-- a. Fr. 5.– für den Bibliotheksausweis und Fr. 10.– für den Ersatz eines verlorenen Benutzungsausweises;
-- b. Fr. 20.– für die Bibliotheksbenützung pro Jahr für Erwachsene;
-- c. für die Ausleihe von DVD, Videos, pro Film: Fr. 1.– für Kinder- und Jugendfilme und Fr. 2.– für Erwachsenenfilme;
-- d. für die Mahnung von Medien, welche die Ausleihfrist überschritten haben:
+- a. \* Bibliotheksausweis: Fr. 5.– und für den Ersatz eines verlorenen Bibliotheksausweises Fr. 10.–;
+- b. \* Jahresgebühren für Erwachsene (für Kinder und Jugendliche wird keine Jahresgebühr erhoben):
+  -  Fr. 30.– für die Ausleihe von physischen Medien (beispielsweise die Ausleihe von Büchern, Videos, CDs) und
+  -  Fr. 20.– für die Benützung der Digitalen Bibliothek Zentralschweiz (DiBiZentral);
+- c. \* Ausleihe von DVDs und Videos: Fr. 2.– pro Medium;
+- d. \* Mahnung von Medien, welche die Ausleihfrist überschritten haben:
   -  erste Mahnung (zwei Tage nach Ablauf der Leihfrist) Fr. 5.–,
   -  zweite Mahnung (14 Tage nach Ablauf der Leihfrist) Fr. 10.–,
   -  dritte Mahnung (25 Tage nach Ablauf der Leihfrist) Fr. 15.–;
-- e. für nicht zurückgebrachte oder beschädigte Medien eine Bearbeitungsgebühr von Fr. 10.– sowie die Ersatzkosten des Mediums;
-- f. für die Reservation ausgeliehener Medien (eingeschlossen die schriftliche Mitteilung) Fr. 1.50;
-- g. für den interbibliothekarischen Leihverkehr Fr. 10.– pro Dokument (eingeschlossen die schriftliche Mitteilung) sowie weitere allfällige Gebühren der ausleihenden Bibliothek. Für Kopien von Zeitschriftenartikeln bis 20 Seiten Fr. 8.–;
-- h. für Fotokopien pro Kopie A4 Fr. –.20 sowie pro Kopie A3 Fr. –.40 bei Selbstbedienung. Für Kopieraufträge eine Bearbeitungsgebühr von Fr. 10.– und Fr. –.50 pro Kopie.
+- e. \* nicht zurückgebrachte oder beschädigte Medien: Bearbeitungsgebühr von Fr. 10.– sowie die Ersatzkosten des Mediums;
+- f. \* Reservation ausgeliehener Medien (eingeschlossen die schriftliche Mitteilung): Fr. 2.–;
+- g. \* interbibliothekarischer Leihverkehr: Fr. 12.– pro Medium (eingeschlossen die schriftliche Mitteilung) sowie weitere allfällige Gebühren der ausleihenden Bibliothek; Fr. 5.– pro 20 Seiten bei Kopienbestellungen; bei Bestellungen aus dem Ausland werden die effektiven Kosten der ausleihenden Bibliothek, aber mindestens Fr. 20.- verrechnet;
+- h. \* Fotokopien bei Selbstkopieren:
+  -  Schwarz/weiss Kopien: A4 Fr. –.20, A3 Fr. –.40;
+  -  Farbkopien: A4 Fr. –.50, A3 Fr. 1.–;
+- i. \* Kopieraufträge: Bearbeitungsgebühr von Fr. 10.– und Betrag pro Kopie gemäss Buchstabe h.
 
-<sup>3</sup> In Härtefällen kann von einer Gebühr für den Bibliotheksausweis und die Bibliotheksbenützung abgesehen werden.
+<sup>3</sup> In Härtefällen kann die Gebühr für den Bibliotheksausweis und die Jahresgebühr gemäss Absatz 2 Buchstabe a und b dieses Artikels erlassen werden. \*
 
 # 3. Schlussbestimmungen
 
@@ -133,6 +134,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Dezember 2009 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2016, 49
+
+Ursprüngliches Inkrafttreten: 1. Dezember 2009
+
+Geändert durch:
+
+- Nachtrag vom 5. April 2016, in Kraft seit 1. Juni 2016 (OGS 2016, 21)
+
 OGS 2009, 49
 
 # Änderungstabelle - Nach Beschluss
@@ -140,12 +151,54 @@ OGS 2009, 49
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.10.2009 | 01.12.2009 | Erlass | Erstfassung | OGS 2009, 49 |
+| 05.04.2016 | 01.06.2016 | Art. 1 Abs. 1 | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 1 Abs. 1, a. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 1 Abs. 1, b. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 1 Abs. 1, c. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 1 Abs. 1, d. | eingefügt | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 2 | aufgehoben | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 3 Abs. 1, b. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, a. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, b. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, b., 1. | eingefügt | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, b., 2. | eingefügt | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, c. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, d. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, e. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, f. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, g. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, h. | geändert | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, h., 1. | eingefügt | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, h., 2. | eingefügt | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 2, i. | eingefügt | OGS 2006, 21 |
+| 05.04.2016 | 01.06.2016 | Art. 12 Abs. 3 | geändert | OGS 2006, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.10.2009 | 01.12.2009 | Erstfassung | OGS 2009, 49 |
+| Art. 1 Abs. 1 | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 1 Abs. 1, a. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 1 Abs. 1, b. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 1 Abs. 1, c. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 1 Abs. 1, d. | 05.04.2016 | 01.06.2016 | eingefügt | OGS 2006, 21 |
+| Art. 2 | 05.04.2016 | 01.06.2016 | aufgehoben | OGS 2006, 21 |
+| Art. 3 Abs. 1, b. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, a. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, b. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, b., 1. | 05.04.2016 | 01.06.2016 | eingefügt | OGS 2006, 21 |
+| Art. 12 Abs. 2, b., 2. | 05.04.2016 | 01.06.2016 | eingefügt | OGS 2006, 21 |
+| Art. 12 Abs. 2, c. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, d. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, e. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, f. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, g. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, h. | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
+| Art. 12 Abs. 2, h., 1. | 05.04.2016 | 01.06.2016 | eingefügt | OGS 2006, 21 |
+| Art. 12 Abs. 2, h., 2. | 05.04.2016 | 01.06.2016 | eingefügt | OGS 2006, 21 |
+| Art. 12 Abs. 2, i. | 05.04.2016 | 01.06.2016 | eingefügt | OGS 2006, 21 |
+| Art. 12 Abs. 3 | 05.04.2016 | 01.06.2016 | geändert | OGS 2006, 21 |
 
 [^1]: GDB 410.1
 [^2]: GDB 410.1
