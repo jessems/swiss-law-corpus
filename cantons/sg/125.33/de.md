@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.33"
 title: "Verordnung über die Zahl der Mitglieder des Kantonsrates im Wahlkreis"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/76312/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/76314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15270"
 format: "pdf"
 ---
@@ -15,195 +15,191 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Zahl der Mitglieder des Kantonsrates im Wahlkreis
-vom 23. November 2010 (Stand 1. Juni 2012)
-
+vom 21. Oktober 2014 (Stand 1. Juni 2016)
 Die Regierung des Kantons St.Gallen
 erlässt
 in Ausführung von Art. 53 des Gesetzes über die Urnenabstimmungen vom 4. Juli
 19711
 als Verordnung:2
-Art. 1
+Ziff. 1
 1
 
 In den Kantonsrat werden gewählt:
 
-Wahlkreise
+Wahlkreis
 
-Gemeinden
-
-St.Gallen
+Gemeinde
 
 St.Gallen
-Eggersriet
-Wittenbach
-Häggenschwil
-Muolen
-Waldkirch
-Andwil
-Gossau
-Gaiserwald
-
-72 642
-2 164
-9 125
-1 164
-1 128
-3 297
-1 863
-17 477
-8 147 117 007
-
-30
-
-Mörschwil
-Goldach
-Steinach
-Berg
-Tübach
-Untereggen
-Rorschacherberg
-Rorschach
-Thal
-
-3 462
-9 026
-3 289
-868
-1 193
-1 005
-6 913
-8 817
-6 267
-
-10
 
 Rorschach
 
 Wohnbevölkerung
 
-40 840
+Mandate
 
-Mitglieder
+Andwil
+Eggersriet
+Gaiserwald
+Gossau
+Häggenschwil
+Muolen
+St.Gallen
+Waldkirch
+Wittenbach
+Insgesamt
+
+1 925
+2 243
+8 033
+18 087
+1 223
+1 167
+74 581
+3 483
+9 588
+120 330
+
+29
+
+Berg
+Goldach
+Mörschwil
+Rorschach
+Rorschacherberg
+Steinach
+Thal
+Tübach
+Untereggen
+Insgesamt
+
+838
+9 267
+3 586
+8 988
+6 965
+3 486
+6 433
+1 316
+1 031
+41 910
+
+10
 
 1
 sGS 125.3.
-2	Im Amtsblatt veröffentlicht am 29. November 2010, ABl 2010, 3671 ff.; in Vollzug für die
-Amtsdauer 2012 / 2016.
+2	Im Amtsblatt veröffentlicht am 3. November 2014, ABl 2014, 2880; in Vollzug für die Amtsdauer 2016/2020.
 
-nGS 47–30
+nGS 2015-001
 
 125.33
-Wahlkreise
+Wahlkreis
 
-Gemeinden
+Gemeinde
+
+Wohnbevölkerung
+
+Mandate
 
 Rheintal
 
-Rheineck
-St.Margrethen
-Au
-Berneck
-Balgach
-Diepoldsau
-Widnau
-Rebstein
-Marbach
 Altstätten
+Au
+Balgach
+Berneck
+Diepoldsau
 Eichberg
+Marbach
 Oberriet
-Rüthi
+Rebstein
+Rheineck
+Rüthi (Rheintal)
+St. Margrethen
+Widnau
+Insgesamt
 
-3 294
-5 526
-6 918
-3 576
-4 305
-5 807
-8 620
-4 241
-1 941
-10 777
-1 379
-8 113
-2 025
-
-66 522
+11 168
+7 228
+4 536
+3 798
+6 066
+1 507
+2 103
+8 533
+4 425
+3 250
+2 154
+5 728
+9 116
+69 612
 
 17
 
-Werdenberg
-
-Sennwald
-Gams
-Grabs
-Buchs
-Sevelen
-Wartau
-
-4 821
-3 080
-6 756
-10 972
-4 561
-5 051
-
-35 241
-
-9
-
-Sarganserland
-
+Sarganserland Bad Ragaz
+Flums
+Mels
+Pfäfers
+Quarten
 Sargans
 Vilters-Wangs
-Bad Ragaz
-Pfäfers
-Mels
-Flums
 Walenstadt
-Quarten
+Insgesamt
 
-5 206
-4 197
-5 276
-1 576
-8 262
-4 858
-5 141
-2 739
+5 681
+4 876
+8 580
+1 533
+2 854
+5 964
+4 538
+5 481
+39 507
 
-37 255
+10
+
+Werdenberg
+
+Buchs
+Gams
+Grabs
+Sennwald
+Sevelen
+Wartau
+Insgesamt
+
+11 938
+3 215
+6 982
+5 038
+4 679
+5 220
+37 072
 
 9
 
 Amden
-Weesen
-Schänis
 Benken
-Kaltbrunn
-Rieden
-Gommiswald
-Ernetschwil
-Uznach
-Schmerikon
-Rapperswil-Jona
 Eschenbach
-Goldingen
-St.Gallenkappel
+Gommiswald
+Kaltbrunn
+Rapperswil-Jona
+Schänis
+Schmerikon
+Uznach
+Weesen
+Insgesamt
 
-1 650
-1 529
-3 508
-2 522
-4 075
-698
-2 823
-1 422
-5 765
-3 514
-26 177
-5 539
-1 101
-1 792 62 115
+1 750
+2 803
+8 903
+4 979
+4 621
+26 542
+3 692
+3 471
+6 144
+1 583
+64 488
 
 16
 
@@ -211,104 +207,95 @@ See-Gaster
 
 2
 
-Wohnbevölkerung
-
-Mitglieder
-
 125.33
-Wahlkreise
+Wahlkreis
 
-Gemeinden
+Gemeinde
 
 Toggenburg
 
-Wildhaus-Alt St.Johann
-Stein
-Nesslau-Krummenau
+Bütschwil-Ganterschwil
 Ebnat-Kappel
-Wattwil
-Lichtensteig
-Oberhelfenschwil
-Neckertal
 Hemberg
-Krinau
-Bütschwil
+Kirchberg
+Lichtensteig
 Lütisburg
 Mosnang
-Kirchberg
-Ganterschwil
+Neckertal
+Nesslau
+Oberhelfenschwil
+Wattwil
+Wildhaus-Alt St.Johann
+Insgesamt
 
-2 671
-379
-3 307
-4 870
-8 188
-1 875
-1 338
-4 147
-919
-252
-3 380
-1 402
-2 885
-8 067
-1 195
-
-44 875
+4 541
+4 977
+924
+8 522
+1 949
+1 443
+2 829
+4 036
+3 628
+1 319
+8 425
+2 668
+45 261
 
 11
 
-Jonschwil
-Oberuzwil
-Uzwil
-Flawil
 Degersheim
-Wil
-Bronschhofen
-Zuzwil
-Oberbüren
+Flawil
+Jonschwil
 Niederbüren
 Niederhelfenschwil
+Oberbüren
+Oberuzwil
+Uzwil
+Wil
+Zuzwil
+Insgesamt
 
-3 452
-5 795
-12 538
-9 876
-3 905
-17 734
-4 539
-4 599
-4 127
-1 416
-2 840
-
-70 821
+3 973
+10 279
+3 736
+1 499
+2 918
+4 190
+6 193
+12 698
+23 292
+4 741
+73 519
 
 18
 
-Insgesamt Kanton		 474 676
+Insgesamt
+
+491 699
 
 120
 
 Wil
 
+Kanton
+
 Wohnbevölkerung
 
-Mitglieder
+Mandate
 
-Art. 2
+Ziff. 2
 1
 
 Die Verordnung über die Zahl der in jedem Wahlkreis zu wählenden Mitglieder
-des Kantonsrates vom 3. April 20073 wird aufgehoben.
-Art. 3
-
+des Kantonsrates vom 23. November 20103 wird aufgehoben.
+Ziff. 3
 1
 
 3
 
-Diese Verordnung wird für die Amtsdauer 2012 / 2016 angewendet.
+Dieser Erlass wird für die Amtsdauer 2016 / 2020 angewendet.
 
-nGS 43–46 (sGS 125.33).
+nGS 47–30 (sGS 125.33).
 
 3
