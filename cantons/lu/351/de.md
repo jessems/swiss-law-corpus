@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/54455/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/54457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. September 2014)
+vom 6. April 2004 (Stand 1. Juni 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über
@@ -89,13 +89,22 @@ Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 20099 wahr, soweit diese Aufgaben
 nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. *
 5
 
-Die Luzerner Polizei führt in der Stadt Luzern gegen entsprechende Entschädigung die
-Aufgabe des Polizei-Löschpiketts aus. *
+…*
 
 § 3
 
 Information
 Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Luzerner Polizei erlassen.
+1
+
+2 Dienstrechtliche Vorschriften
+§ 4
+
+Aufnahmebedingungen Polizeikorps
+In das Korps der Luzerner Polizei kann aufgenommen werden, wer
+a.
+das Schweizer Bürgerrecht besitzt und
+b. * in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
 1
 
 6
@@ -112,18 +121,10 @@ Nr. 351
 
 3
 
-2 Dienstrechtliche Vorschriften
-§ 4
-
-Aufnahmebedingungen Polizeikorps
-In das Korps der Luzerner Polizei kann aufgenommen werden, wer
-a.
-das Schweizer Bürgerrecht besitzt und
-b. * in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
 2
+
 Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche
 Vollzugsmassnahmen anzuordnen oder auszuführen.
-1
 
 § 5*
 
@@ -163,16 +164,16 @@ Staatspersonal vom 24. September 200210.
 
 Abteilungen
 Die Luzerner Polizei besteht aus den Abteilungen
-a.
-Kommando-Dienste,
+a. * Operationen,
 b.
 Kriminalpolizei,
-c.
-Sicherheitspolizei Land,
-d.
-Sicherheitspolizei Stadt,
-e.
-Verkehrspolizei.
+c. * Sicherheits- und Verkehrspolizei,
+d. * Technik und Logistik,
+e. * Stab.
+2
+Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
+Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder
+stellvertretende Kommandantin. *
 1
 
 10
@@ -182,12 +183,6 @@ SRL Nr. 73a
 4
 
 Nr. 351
-
-2
-
-Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
-Leiterin der Kommando-Dienste ist gleichzeitig stellvertretender Kommandant oder
-stellvertretende Kommandantin.
 
 § 8a *
 
@@ -201,8 +196,7 @@ Antrag des Kommandanten oder der Kommandantin die Leiterinnen und Leiter der Abt
 Polizeiregionen und Postenkreise
 Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt:
 a. * Polizeiregion Stadt Luzern
-b.
-Polizeiregion Luzern Ost mit folgenden Postenkreisen und zugeteilten Gemeinden:
+b. * Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Adligenswil: Adligenswil, Meierskappel, Udligenswil
 2.
@@ -213,15 +207,14 @@ Meggen: Meggen
 Root: Root, Gisikon, Honau
 5.
 Weggis: Weggis, Greppen, Vitznau
-c.
-Polizeiregion Luzern Nord mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
+c. * Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
+und Gemeindeteilen:
 1.
 Reussbühl: Ortsteil Littau von Luzern
 2.
 Emmenbrücke: Emmen
-3. * Rothenburg: Rothenburg, Rain
-d.
-Polizeiregion Luzern West mit folgenden Postenkreisen und zugeteilten Gemeinden:
+3. * Rothenburg: Rothenburg
+d. * Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Horw: Horw
 2.
@@ -230,10 +223,8 @@ Kriens: Kriens
 Malters: Malters, Schwarzenberg
 e.
 Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
-1.
-Hochdorf: Hochdorf, Hohenrain, Römerswil
-2.
-Eschenbach: Eschenbach, Ballwil, Inwil
+1. * Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
+2. * Eschenbach: Eschenbach, Inwil, Rain
 3. * Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
 f.
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
@@ -247,15 +238,7 @@ Triengen: Triengen, Büron, Schlierbach
 5.
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
-1
-
-Nr. 351
 g.
-
-h.
-
-5
-
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Willisau: Willisau, Gettnau, Hergiswil, Menznau
@@ -264,6 +247,14 @@ Pfaffnau: Pfaffnau, Roggliswil
 3. * Schötz: Schötz, Alberswil, Ebersecken, Egolzwil, Ettiswil, Nebikon, Wauwil
 4.
 Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
+1
+
+Nr. 351
+
+h.
+
+5
+
 5.
 Ruswil: Ruswil, Buttisholz, Grosswangen
 6. * Wolhusen: Wolhusen, Werthenstein
@@ -327,10 +318,6 @@ Dienstgrade zuständig.
 Zuordnung der Dienstgrade
 Den einzelnen Funktionen werden in der Regel folgende Grade zugeordnet:
 
-6
-
-Nr. 351
-
 Funktionen
 
 Dienstgrade
@@ -341,10 +328,21 @@ Leitung Dienst- oder Fachgruppe:
 Anwärter, Polizist, Gefreiter, Korporal
 Korporal, Wachtmeister, Wachtmeister
 mbV
-Spezialisierter Polizeidienst:
 Korporal, Wachtmeister, Wachtmeister
 mbV
+
+Spezialisierter Polizeidienst:
+
+6
+
+Nr. 351
+
+Funktionen
+
+Dienstgrade
+
 Leitung Teilbereich Polizei:
+
 Wachtmeister mbV, Feldweibel, Feldweibel mbV, Adjutant, Leutnant
 Leitung spezialisierter Fachbereich:
 Oberleutnant, Hauptmann, Major, Oberstleutnant
@@ -443,12 +441,24 @@ Ingress
 § 2 Abs. 3
 § 2 Abs. 4
 § 2 Abs. 5
+§ 2 Abs. 5
 § 4 Abs. 1, b.
 §5
 §8
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, c.
+§ 8 Abs. 1, d.
+§ 8 Abs. 1, e.
+§ 8 Abs. 2
 § 8a
 § 9 Abs. 1, a.
+§ 9 Abs. 1, b.
+§ 9 Abs. 1, c.
 § 9 Abs. 1, c., 3.
+§ 9 Abs. 1, c., 3.
+§ 9 Abs. 1, d.
+§ 9 Abs. 1, e., 1.
+§ 9 Abs. 1, e., 2.
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, f., 2.
 § 9 Abs. 1, f., 6.
@@ -470,12 +480,24 @@ Beschlussdatum
 22.01.2013
 21.01.2011
 10.11.2009
+22.03.2016
 20.11.2007
 20.11.2007
 07.04.2014
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
 07.04.2014
 10.11.2009
+22.03.2016
+22.03.2016
 15.12.2009
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
 09.12.2008
 04.12.2012
 09.12.2008
@@ -497,12 +519,24 @@ Inkrafttreten
 10.01.2013
 01.02.2011
 01.01.2010
+01.06.2016
 01.01.2008
 01.01.2008
 01.09.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.09.2014
 01.01.2010
+01.06.2016
+01.06.2016
 01.01.2010
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2009
 01.01.2013
 01.01.2009
@@ -524,11 +558,23 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -551,12 +597,24 @@ G 2013 34
 G 2013 34
 G 2011 47
 G 2009 369
+G 2016 69
 G 2007 378
 G 2007 378
 G 2014 194
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
 G 2014 194
 G 2009 369
+G 2016 69
+G 2016 69
 G 2009 460
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
 G 2008 476
 G 2012 349
 G 2008 476
@@ -598,6 +656,18 @@ Beschlussdatum
 22.01.2013
 07.04.2014
 07.04.2014
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
+22.03.2016
 
 Inkrafttreten
 01.05.2004
@@ -625,6 +695,18 @@ Inkrafttreten
 10.01.2013
 01.09.2014
 01.09.2014
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Element
 Erlass
@@ -652,6 +734,18 @@ Ingress
 § 2 Abs. 3
 §8
 § 8a
+§ 2 Abs. 5
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, c.
+§ 8 Abs. 1, d.
+§ 8 Abs. 1, e.
+§ 8 Abs. 2
+§ 9 Abs. 1, b.
+§ 9 Abs. 1, c.
+§ 9 Abs. 1, c., 3.
+§ 9 Abs. 1, d.
+§ 9 Abs. 1, e., 1.
+§ 9 Abs. 1, e., 2.
 
 Änderung
 Erstfassung
@@ -679,6 +773,18 @@ geändert
 eingefügt
 geändert
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2004 293
@@ -706,3 +812,15 @@ G 2013 34
 G 2013 34
 G 2014 194
 G 2014 194
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
+G 2016 69
