@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62712/fr"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/62714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les droits politiques (LDP)
 
 Etat au
 er
-1 janvier 2016
+1 juin 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -2166,9 +2166,12 @@ s'appliquent par analogie à l'élection du Conseil communal selon le système
 de la représentation proportionnelle.
 2
 
-L'article 65, alinéa 1, de la présente loi n'est toutefois pas applicable. En cas
-de vacance de siège pendant la législature, lorsqu'il n'y a pas de suppléant, il
-est toujours procédé à une élection complémentaire.
+L'article 65, alinéa 1, de la présente loi n'est toutefois pas applicable.
+
+3
+
+Les communes restent libres d'appliquer ou non l'article 64, alinéa 1, en cas
+de vacance de siège pendant la législature.
 Système
 majoritaire à deux
 tours
@@ -2214,16 +2217,15 @@ manifestant leur volonté dans la convention de fusion.
 
 Toutefois, l'ancienne commune dans laquelle il n'y a aucun candidat à
 l'élection au Conseil général ne bénéficie pas de cette garantie.
-3
 
-La garantie devient caduque à la fin de la législature au cours de laquelle la
-fusion prend effet. Elle peut toutefois être prolongée par la convention de
-fusion jusqu'à la fin de la législature suivante.
 96)
 
 er
 
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et modifié par L
+er
+du 21 mars 2016 (FO 2016 N° 14) avec effet au 1 juin 2016
+97)
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 98)
@@ -2234,11 +2236,15 @@ Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 févri
 2007 N° 18)
 100)
 Introduit par L du 30 août 2005 (FO 2005 N° 70)
-97)
 
 25
 
 141
+3
+
+La garantie devient caduque à la fin de la législature au cours de laquelle la
+fusion prend effet. Elle peut toutefois être prolongée par la convention de
+fusion jusqu'à la fin de la législature suivante.
 Attribution des
 sièges garantis
 1. Système de la
@@ -2287,13 +2293,10 @@ commune, c'est la personne élue qui la précède immédiatement qui cède sa
 place, pour autant que celle-ci ne soit pas la seule représentante d'une
 ancienne commune. L'opération est répétée jusqu'à attribution du siège
 garanti.
-Vacance dans les Art. 95j104)
+Vacance dans les Art. 95j104) 1Dans le système de la représentation proportionnelle, si une
 deux systèmes
-
-1
-
-Dans le système de la représentation proportionnelle, si une
 vacance entraîne la perte du siège garanti à une ancienne commune, est
+
 proclamé élu le premier des suppléants de la même liste qui réside sur le
 territoire de cette commune. A défaut, ou si ce dernier refuse le siège, le
 premier des suppléants de la même liste prend sa place.
@@ -2309,7 +2312,6 @@ Dans les deux systèmes, s'il n'y a plus de suppléant pouvant prétendre au
 siège garanti, il est procédé à une élection complémentaire, conformément aux
 règles générales de l'article 95 mais également aux règles particulières des
 articles 95g à 95i.
-
 101)
 
 Introduit par L du 30 août 2005 (FO 2005 N° 70)
@@ -3206,7 +3208,7 @@ soutien de l'Etat
 Publicité des
 comptes
 
-Art.°133a141) 1Les partis représentés au Grand Conseil sont tenus de publier
+Art. 133a141) 1Les partis représentés au Grand Conseil sont tenus de publier
 chaque année dans la Feuille officielle de la République et Canton de
 137)
 
