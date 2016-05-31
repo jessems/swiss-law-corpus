@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/45862/rm"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/45863/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinaziun tar la lescha da sanadad
-dals 16-12-2008 (versiun dals 01-01-2016)
+dals 16-12-2008 (versiun dals 01-06-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala dals 18 da matg / 14 da
 settember 20031)
@@ -564,6 +564,36 @@ Art. 25 *
 
 …
 
+Art. 25a *
+Apotecras ed apotechers
+1
+Las apotecras ed ils apotechers dastgan vaccinar senza in recept da la media u dal
+medi sut las suandantas premissas:
+a)
+las apotecras ed ils apotechers han ina permissiun da pratitgar la professiun;
+b)
+las apotecras ed ils apotechers ston avair fatg ina scolaziun da vaccinaziun
+specifica ch'è renconuschida en Svizra;
+c)
+l'assicuranza da responsabladad da l'apotecra u da l'apotecher cuvra la ristga
+specifica da l'activitad da vaccinar;
+d)
+las persunas che duain vegnir vaccinadas ston avair almain 16 onns;
+e)
+las persunas che duain vegnir vaccinadas na dastgan avair naginas ristgas da
+vaccinaziun spezialas.
+2
+Ellas ed els dastgan far las suandantas vaccinaziuns:
+a)
+vaccinaziuns cunter la grippa;
+b)
+vaccinaziuns cunter l'encefalitis da zeccas;
+c)
+vaccinaziuns consecutivas cunter hepatitis A, hepatitis B e hepatitis A e B,
+sche l'emprima vaccinaziun è vegnida fatga d'ina media u d'in medi.
+3
+Las apotecras ed ils apotechers che vulessan vaccinar, ston s'annunziar ordavant
+cun il formular previs per quai tar l'apotecra chantunala u tar l'apotecher chantunal.
 Art. 26
 Spendrera u spendrer; obligaziuns professiunalas *
 1
@@ -575,6 +605,10 @@ immediatamain a la media u al medi.
 3
 En cas da naschientschas d'in uffant mort è la spendrera u il spendrer obligà
 d'infurmar la media uffiziala u il medi uffizial. *
+
+11
+
+500.010
 Art. 27
 
 Naturopata u naturopat
@@ -605,9 +639,6 @@ en la dimensiun, en la quala la naturopata u il naturopat è registrà en il reg
 medischina empirica, u en la dimensiun da la metoda u da la gruppa da metodas ch'è
 vegnida examinada d'expertas e d'experts da l'organisaziun professiunala
 correspundenta.
-11
-
-500.010
 Art. 29
 3. applicaziun da medicaments
 1
@@ -1009,20 +1040,25 @@ Publicaziun en la CUL
 500.010
 Conclus
 23-06-2015
+17-05-2016
 
 16
 
 Entrada en vigur
 01-01-2016
+01-06-2016
 
 Element
 Art. 26 al. 3
+Art. 25a
 
 Modificaziun
 midada
+integraziun
 
 Publicaziun en la CUL
 2015-019
+2016-009
 
 500.010
 
@@ -1082,13 +1118,13 @@ Titel 4.
 Art. 23a
 Art. 24
 Art. 25
+Art. 25a
 Art. 26
 Art. 26 al. 3
 Art. 31
 Art. 32
 Art. 33a
 Titel 5.
-Art. 37
 
 Conclus
 16-12-2008
@@ -1145,12 +1181,12 @@ Conclus
 21-12-2010
 21-12-2010
 21-12-2010
+17-05-2016
 21-12-2010
 23-06-2015
 21-05-2013
 21-12-2010
 17-12-2013
-18-12-2012
 18-12-2012
 
 Entrada en vigur
@@ -1208,12 +1244,12 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-06-2016
 01-01-2011
 01-01-2016
 01-06-2013
 01-01-2011
 01-01-2014
-01-01-2013
 01-01-2013
 
 Modificaziun
@@ -1271,15 +1307,16 @@ midada
 integraziun
 aboliziun
 aboliziun
+integraziun
 midada dal titel
 midada
 aboliziun
 aboliziun
 integraziun
 midada
-midada dal titel
 
 Publicaziun en la CUL
+2016-009
 2015-019
 -
 
@@ -1287,17 +1324,21 @@ Publicaziun en la CUL
 
 500.010
 Element
+Art. 37
 Art. 38a
 
 18
 
 Conclus
 18-12-2012
+18-12-2012
 
 Entrada en vigur
 01-01-2013
+01-01-2013
 
 Modificaziun
+midada dal titel
 revisiun totala
 
 Publicaziun en la CUL
