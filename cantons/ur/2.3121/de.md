@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "2.3121"
 title: "GESCHÄFTSORDNUNG DES LANDRATS"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/88601/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/88604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17929"
 format: "pdf"
 ---
 
 2.3121
 GESCHÄFTSORDNUNG DES LANDRATS (GO)
-(vom 4. April 2012 1 ; Stand am 1. Januar 2015)
+(vom 4. April 2012 1 ; Stand am 1. Juni 2016)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 89 Absatz 2 der Verfassung des Kantons Uri 2 ,
@@ -752,21 +752,23 @@ Auskunftsrecht
 
 Die Kommissionen haben Anspruch darauf, vom zuständigen Regierungsratsmitglied periodisch, mindestens aber zweimal pro Jahr, orientiert zu
 werden.
-Artikel 44
+Artikel 44 21
 
 Konkordatsgeschäfte
 
 1 Das
 
 zuständige Regierungsmitglied informiert die zuständige Sachkommission regelmässig über wichtige interkantonale Entwicklungen.
-2 Beabsichtigt der Regierungsrat, mit einem oder mehreren Kantonen formelle Vertragsverhandlungen aufzunehmen, hört er die zuständige Sachkommission vorher an.
+2 Beabsichtigt der Regierungsrat, mit einem oder mehreren Kantonen formelle Vertragsverhandlungen aufzunehmen oder eine entsprechende Anfrage eines anderen Kantons abzulehnen, hört er die zuständige Sachkommission vorher an.
 3 Ersuchen ein oder mehrere Kantone den Regierungsrat um Vertragsverhandlungen, hört dieser die zuständige Sachkommission an, sobald er zum
 ersten Mal zu einem ausformulierten Entwurf oder zu zentralen Einzelfragen
-Stellung nimmt. Verzichtet der Regierungsrat von sich aus auf Vertragsverhandlungen, entfällt die Anhörungspflicht.
+Stellung nimmt.
 4 Darüber hinaus hört der Regierungsrat die zuständige Sachkommission
-vor wichtigen Verhandlungen und Entscheidungen zum interkantonalen Vertrag an.
-5 Bei jeder Anhörung hat die zuständige Sachkommission das Recht, dem
-Regierungsrat Empfehlungen zu erteilen.
+vor wichtigen Verhandlungen und Entscheidungen zu interkantonalen Verträgen an.
+5 Die zuständige Sachkommission hat das Recht, dem Regierungsrat auch
+ausserhalb einer Anhörung Empfehlungen zu interkantonalen Verträgen zu
+erteilen. Der Regierungsrat informiert die zuständige Kommission über das
+Ergebnis ihrer Empfehlungen.
 6 Diese Bestimmung gilt nur für rechtsetzende interkantonale Verträge.
 Artikel 45
 
@@ -782,13 +784,19 @@ den. Ausnahmsweise kann das Kommissionspräsidium darüber entscheiden; es hat d
 4 Die Kommissionsmitglieder sind berechtigt, ihre Fraktion oder ihre Gruppierung über den Gang der Verhandlungen im Allgemeinen und über die
 Beschlüsse der Kommission zu orientieren.
 
+___________
+21
+
+Fassung gemäss LRB vom 25. Mai 2016, in Kraft gesetzt auf den 1. Juni 2016 (AB vom
+3. Juni 2016).
+
 16
 
 2.3121
 5 Soweit das Amtsgeheimnis betroffen ist, richtet sich die Geheimhaltungs-
 
-pflicht nach der Verordnung über den Landrat 21 . Diese lautet dazu wie
-folgt 22 :
+pflicht nach der Verordnung über den Landrat 22 . Diese lautet dazu wie
+folgt 23 :
 1 Soweit die Kommissionsmitglieder und die übrigen Teilnehmenden an
 Kommissionssitzungen Kenntnis von Tatsachen, Akten oder Auskünftenerhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits zur
 Geheimhaltung verpflichtet.
@@ -807,7 +815,7 @@ Zusammenwirken
 1 Die
 
 Präsidien der ständigen Kommissionen besprechen Abgrenzungen
-und gegenseitige Ergänzungen der Kommissionstätigkeit. 23
+und gegenseitige Ergänzungen der Kommissionstätigkeit. 24
 2 Das Landratspräsidium lädt die Kommissionspräsidien bei Bedarf zu einer
 Sitzung ein, jährlich jedoch mindestens einmal.
 3 Das Ratspräsidium führt den Vorsitz und entscheidet allfällige Streitigkeiten nach Absatz 1. Es sorgt für die Koordination der Aufgaben, die den
@@ -824,15 +832,15 @@ Stimme teil.
 zuständigen Regierungsratsmitglied hiefür nicht das Sekretariat der sachbezogenen Direktion beansprucht.
 
 ___________
-21
+22
 
 RB 2.3111
 Massgeblich bleibt die Landratsverordnung (RB 2.3111). Die hier abgebildeten Informationsrechte sind deshalb in der GO nicht eigenständigen Rechts, sondern dienen nur der
 Übersichtlichkeit und der besseren Lesbarkeit.
-23
+24
 Fassung gemäss LRB vom 18. März 2015, in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 27. März 2015).
-22
+23
 
 17
 
@@ -924,11 +932,11 @@ Landrat als zuständig erklärt;
 g) überwacht die Geschäftsführung des Kantonsspitals;
 h) bearbeitet weitere Geschäfte, die mit der allgemeinen Oberaufsicht des
 Landrats zusammenhängen;
-i) prüft den Antrag zur Wahl des Bankrats. 24
+i) prüft den Antrag zur Wahl des Bankrats. 25
 2 Zudem übernimmt die Staatspolitische Kommission die Aufgaben der
 Sachkommission für das Landammannamt.
 ___________
-24
+25
 
 Eingefügt durch LRB vom 18. März 2015, in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 27. März 2015).
@@ -948,7 +956,7 @@ c) prüft sämtliche Vorschuss- und Nachtragskreditbegehren;
 d) prüft den Finanzhaushalt des Kantonsspitals:
 e) berät den Finanzplan;
 f) prüft alle Geschäfte, die sich auf die Gesetzgebung über die Urner Kantonalbank stützen und für die nicht ausdrücklich eine andere Kommission
-als zuständig bezeichnet wird. 25
+als zuständig bezeichnet wird. 26
 2 Zudem übernimmt die Finanzkommission die Aufgaben der Sachkommission für die Finanzdirektion.
 Artikel 55
 
@@ -978,7 +986,7 @@ c) den Rechenschaftsbericht und
 d) die Jahresrechnung.
 
 ___________
-25
+26
 
 Eingefügt durch LRB vom 18. März 2015, in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 27. März 2015).
@@ -986,7 +994,7 @@ Eingefügt durch LRB vom 18. März 2015, in Kraft gesetzt auf den 1. Januar 2015
 20
 
 2.3121
-Artikel 57 26
+Artikel 57 27
 4. Unterabschnitt:
 Artikel 58
 
@@ -1031,7 +1039,7 @@ Vertretungen für die Dauer der laufenden Amtsperiode des Landrats gewählt.
 erstattet dem Landrat nach Bedarf, mindestens aber einmal im Jahr, schriftlich Bericht über ihre Tätigkeit. Sie bestimmt die Form und die Art der Berichterstattung.
 4 Die Berichte der Vertretungen werden zur Diskussion im Landrat traktandiert.
 ___________
-26
+27
 
 Aufgehoben durch LRB vom 18. März 2015, in Kraft gesetzt auf den 1. Januar 2015 (AB
 vom 27. März 2015).
@@ -1047,7 +1055,7 @@ Parlamentarische Untersuchungskommission
 
 Parlamentarische Untersuchungskommission (PUK)
 
-Der Landrat kann nach den Bestimmungen der Landratsverordnung 27 eine
+Der Landrat kann nach den Bestimmungen der Landratsverordnung 28 eine
 parlamentarische Untersuchungskommission einsetzen.
 5. Abschnitt:
 
@@ -1060,11 +1068,11 @@ Ratssekretariat
 
 Wahl und Unterstellung
 
-1 Der Landrat wählt auf Antrag der Ratsleitung das Ratssekretariat 28 , das
+1 Der Landrat wählt auf Antrag der Ratsleitung das Ratssekretariat 29 , das
 
 ausschliesslich dem Landrat, der Ratsleitung, dem Landratspräsidium und
 den Kommissionen zur Verfügung steht.
-2 Das Ratssekretariat wird im Auftragsverhältnis nach der Nebenamtsverordnung 29 beschäftigt oder nach der Personalverordnung 30 angestellt.
+2 Das Ratssekretariat wird im Auftragsverhältnis nach der Nebenamtsverordnung 30 beschäftigt oder nach der Personalverordnung 31 angestellt.
 3 Das Ratssekretariat ist fachlich dem Landratspräsidium unterstellt. Administrativ ist es der Standeskanzlei angegliedert.
 Artikel 63
 
@@ -1082,15 +1090,15 @@ d) Dokumentationsaufträge und weitere Aufträge des Landratspräsidiums,
 der Ratsleitung oder einzelner Kommissionspräsidien zu erfüllen. Umfangreiche Aufträge einzelner Kommissionspräsidien sind vorgängig vom
 Landratspräsidium zu genehmigen;
 ___________
-27
+28
 
 RB 2.3111
 Vom Landrat gewählt wird „Ratssekretärin bzw. Ratssekretär“; Beschluss der GO-Kommission vom 15. Mai 2012.
-29
-RB 2.2251
 30
+RB 2.2251
+31
 RB 2.4211
-28
+29
 
 22
 
@@ -1140,17 +1148,23 @@ Semesters des Vorjahres fest. Sie berücksichtigt dabei ihre Geschäftsplanung. 
 3 Das Ratssekretariat teilt diese Termine den Ratsmitgliedern mit und veröffentlicht sie anschliessend im Amtsblatt.
 Artikel 67
 
-Ort und Dauer der Sessionen, Sitzungen der Fraktionen
+Ort und Dauer der Sessionen 32
 
 1 Die Sitzungen des Landrats finden in der Regel im Landratssaal zu Altdorf
 
 statt.
-2 Jede Session beginnt in der Regel um 8.00 Uhr und endigt um 18.00 Uhr.
+___________
+32
 
-In besonderen Fällen kann das Landratspräsidium davon abweichen.
+Fassung gemäss LRB vom 25. Mai 2016, in Kraft gesetzt auf den 1. Juni 2016 (AB vom
+3. Juni 2016).
+
 23
 
 2.3121
+2 Jede Session beginnt in der Regel um 8.00 Uhr und endigt um 18.00 Uhr.
+
+In besonderen Fällen kann das Landratspräsidium davon abweichen.
 Artikel 68
 
 Einberufung zur einzelnen Session
@@ -1197,24 +1211,25 @@ Geschäftsverzeichnis
 
 hängig sind. Das Geschäftsverzeichnis ist in geeigneter Weise zu veröffentlichen.
 2 Es arbeitet dabei mit der Standeskanzlei zusammen.
-
 24
 
 2.3121
-Artikel 71
+Artikel 71 33
 
 Unterlagen
-a) im Allgemeinen
+a) Im Allgemeinen
 
-1 Die Beratungsunterlagen sind den Ratsmitgliedern so frühzeitig zuzustel-
+1 Die Beratungsunterlagen sind den Ratsmitgliedern so frühzeitig zugänglich
 
-len, dass die Zeit für die Kommissionsberatungen ausreicht.
+zu machen, dass die Zeit für die Kommissionsberatungen ausreicht.
 2 Botschaften und Berichte des Regierungsrats sollen den Mitgliedern des
 
 Landrats spätestens drei Wochen, umfangreiche Geschäfte spätestens
 sechs Wochen, Anträge der Kommissionen spätestens zwei Wochen vor
-Sessionsbeginn zugestellt werden.
-3 Die Standeskanzlei bedient den Landrat mit diesen Unterlagen.
+Sessionsbeginn zugänglich gemacht werden.
+3 Die Standeskanzlei bedient den Landrat mit diesen Unterlagen, indem sie
+diese den Ratsmitgliedern auf einem geschützten Informatiksystem zugänglich macht. Die Ratsleitung bestimmt die Fälle, in denen Unterlagen zusätzlich in Papierform zugestellt werden. Jedes Ratsmitglied kann zudem jeweils
+auf Beginn eines Amtsjahrs verlangen, dass ihm die Unterlagen in Papierform zugestellt werden. Eine Genehmigung der Ratsleitung ist nicht erforderlich.
 Artikel 72
 
 b) Bei Rechtserlassen
@@ -1237,6 +1252,16 @@ des Landrats.
 2 Jede Landratskommission hat zu diesem Zweck dokumentarisch bedeutsame Akten abzuliefern.
 3 Jedes Ratsmitglied kann seine persönlichen Ratsakten der Standeskanzlei
 zur Entsorgung übergeben.
+
+___________
+33
+
+Fassung gemäss LRB vom 25. Mai 2016, in Kraft gesetzt auf den 1. Juni 2016 (AB vom
+3. Juni 2016).
+
+25
+
+2.3121
 3. Abschnitt:
 
 Kleidung, Sitzordnung, Teilnehmende, Öffentlichkeit
@@ -1254,12 +1279,7 @@ Sitzordnung
 
 1 Das Ratspräsidium, das Vizepräsidium, die Stimmenzähler oder Stimmen-
 
-zählerinnen, das jeweilige Kommissionspräsidium, die Mitglieder des Regie-
-
-25
-
-2.3121
-rungsrats und der Protokollführer oder die Protokollführerin nehmen die für
+zählerinnen, das jeweilige Kommissionspräsidium, die Mitglieder des Regierungsrats und der Protokollführer oder die Protokollführerin nehmen die für
 sie bestimmten Sitzplätze ein.
 2 Die übrigen Ratsmitglieder sitzen entsprechend ihrer Fraktionszugehörigkeit und innerhalb des Fraktionsblocks nach der verfassungsmässigen Reihenfolge der Gemeinden. In diesem Rahmen legt die Ratsleitung auf Vorschlag des Ratssekretariats die Sitzordnung jährlich für die der Juni-Session
 folgende Session fest.
@@ -1290,10 +1310,16 @@ Artikel 78
 ordnung nichts anderes bestimmt.
 werden stets unter Ausschluss der Öffentlichkeit
 behandelt.
-3 Aus wichtigen Gründen kann der Landrat die Öffentlichkeit auch in anderen Fällen ausschliessen. Derartige Anträge werden unter Ausschluss der
-Öffentlichkeit beraten und beschlossen.
+
 2 Begnadigungsgesuche
 
+26
+
+2.3121
+3 Aus wichtigen Gründen kann der Landrat die Öffentlichkeit auch in ande-
+
+ren Fällen ausschliessen. Derartige Anträge werden unter Ausschluss der
+Öffentlichkeit beraten und beschlossen.
 Artikel 79
 
 Besucherinnen und Besucher
@@ -1306,10 +1332,6 @@ und haben sich jeder Äusserung zu enthalten.
 Landratspräsidiums aus dem Saal gewiesen.
 3 Bei allgemeiner Unordnung auf der Tribüne oder bei beharrlicher Störung
 kann das Landratspräsidium die Tribüne gänzlich räumen lassen.
-
-26
-
-2.3121
 Artikel 80
 
 Medien
@@ -1325,7 +1347,7 @@ Artikel 81
 Bild- und Tonaufnahmen
 
 1 Bildaufnahmen sind nur mit Bewilligung des Landratspräsidiums zulässig.
-2 Tonaufnahmen sind grundsätzlich gestattet. Das Landratspräsidium kann-
+2 Tonaufnahmen sind grundsätzlich gestattet. Das Landratspräsidium kann
 
 Tonaufnahmen ausnahmsweise untersagen.
 4. Abschnitt:
@@ -1344,13 +1366,17 @@ Traktandenliste
 der Eröffnung der Sitzung unterbreitet das Landratspräsidium dem
 Landrat die Traktandenliste zur Genehmigung.
 2 Die Aufnahme neuer Geschäfte vor erfolgter Genehmigung und die Veränderung der Traktandenliste nach der Genehmigung bedürfen des absoluten Mehrs.
+
+27
+
+2.3121
 Artikel 83
 
 Beschlussfähigkeit
 
 1 Der Landrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder
 
-anwesend ist 31 .
+anwesend ist 34 .
 2 Das Landratspräsidium und die Stimmenzähler oder Stimmenzählerinnen
 wachen darüber, dass die Beschlussfähigkeit gegeben ist.
 2. Unterabschnitt:
@@ -1362,15 +1388,6 @@ Einleitung
 
 Das Landratspräsidium erklärt die Behandlung des zur Beratung stehenden
 Ratsgeschäftes als eröffnet. Es erteilt das Wort zur Eintretensfrage.
-
-___________
-31
-
-Art. 80 Abs. 1 Kantonsverfassung (RB 1.1101)
-
-27
-
-2.3121
 Artikel 85
 
 Eintretensfrage
@@ -1401,6 +1418,16 @@ Worterteilung
 1 Das Wort wird vom Landratspräsidium erteilt, und zwar nach der Reihen-
 
 folge der Anmeldungen.
+___________
+34
+
+Art. 80 Abs. 1 Kantonsverfassung (RB 1.1101)
+
+28
+
+2.3121
+2 Mit
+
 Ausnahme der Kommissionsberichterstatter oder –berichterstatterinnen und der Mitglieder des Regierungsrats darf niemand mehr als zweimal
 zum selben Gegenstand sprechen. Das Landratspräsidium kann ausnahmsweise erneut das Wort erteilen.
 3 Kein Redner und keine Rednerin darf unterbrochen werden. Vorbehalten
@@ -1408,8 +1435,6 @@ bleibt das Recht des Landratspräsidiums, nach der Bestimmung über die
 Rededisziplin einzugreifen.
 4 Will sich das Landratspräsidium an der Beratung beteiligen oder einen
 Antrag stellen, so führt während dieser Zeit das Vizepräsidium den Vorsitz.
-2 Mit
-
 Artikel 88
 
 Rededisziplin
@@ -1420,20 +1445,14 @@ gen ab, hat das Landratspräsidium es zur Sache zu mahnen.
 ein sprechendes Ratsmitglied den parlamentarischen Anstand,
 insbesondere durch beleidigende Äusserungen, ruft das Landratspräsidium
 es zur Ordnung.
-
-2 Verletzt
-
-28
-
-2.3121
-3 Fruchtet die Mahnung nichts, entzieht das Landratspräsidium dem fehlba-
-
-ren Ratsmitglied das Wort. Über Einsprachen gegen den Entzug entscheidet der Landrat.
+3 Fruchtet die Mahnung nichts, entzieht das Landratspräsidium dem fehlbaren Ratsmitglied das Wort. Über Einsprachen gegen den Entzug entscheidet der Landrat.
 4 In besonders schweren Fällen, z. B. bei fortgesetzten Schmähungen, Zwischenrufen, Unruhe und Tätlichkeiten, kann das Landratspräsidium die
 Wegweisung des fehlbaren Ratsmitgliedes beantragen. Der Landrat stimmt
 über diesen Antrag sofort ohne Diskussion ab.
 5 Weigert sich das weggewiesene Ratsmitglied, den Saal zu verlassen, so
 unterbricht das Landratspräsidium die Sitzung und verschafft dem Beschluss auf geeignete Weise Nachachtung.
+2 Verletzt
+
 Artikel 89
 
 Form der Voten
@@ -1455,6 +1474,9 @@ träge und Anfragen zu stellen.
 Bei Unklarheit oder bei schwierigen Anträgen kann das Landratspräsidium
 anordnen, dass der Antrag schriftlich eingereicht wird.
 3 Ist ein Antrag vom Antragsteller oder von der Antragstellerin zurückgezogen worden, so kann er von einem anderen Ratsmitglied wieder aufgenommen werden.
+29
+
+2.3121
 Artikel 91
 
 Schluss der Beratung
@@ -1474,15 +1496,11 @@ Antragsteller oder die Antragstellerin hat den Rückkommensantrag
 kurz zu erläutern. Eine Diskussion findet nicht statt.
 3 Erforderlich ist die Zweidrittelsmehrheit sowohl für den Beschluss auf
 Rückkommen als auch für den Beschluss, einen bereits getroffenen Entscheid in der Sache zu ändern.
+4 Nicht als Rückkommen im Sinne dieser Vorschrift gilt das Rückkommen im
+Rahmen der Detailberatung.
 2 Der
 
-29
-
-2.3121
-4 Nicht als Rückkommen im Sinne dieser Vorschrift gilt das Rückkommen im
-
-Rahmen der Detailberatung.
-Artikel 93 32
+Artikel 93 35
 
 Zweite Lesung
 
@@ -1512,7 +1530,17 @@ die getrennte Abstimmung zu verlangen.
 3 Vor der Abstimmung wiederholt das Landratspräsidium die eingegangenen Anträge und nennt deren Antragsteller oder Antragstellerin. Alsdann
 erläutert es die Art und Reihenfolge der Abstimmung. Über Einwendungen
 entscheidet der Landrat, bevor zur Abstimmung geschritten wird.
+___________
+35
+
+Fassung gemäss LRB vom 26. März 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
+4. April 2014).
+
+30
+
+2.3121
 4 Nach erfolgter Abstimmung hält das Landratspräsidium den Antrag fest,
+
 den der Landrat beschlossen hat.
 Artikel 95
 
@@ -1525,15 +1553,6 @@ träge, welche als Abänderungsanträge zu Hauptanträgen und gegebenenfalls wel
 a) Unterabänderungsanträge sind vor den Abänderungsanträgen und diese
 vor den Hauptanträgen zur Abstimmung zu bringen;
 b) stehen sich dabei auf der Stufe der Unterabänderungsanträge, der Abänderungsanträge oder der Hauptanträge je mehr als zwei Anträge gegenüber, so sind jeweils nur zwei Anträge in eine Abstimmung zu nehmen, und zwar so:
-___________
-32
-
-Fassung gemäss LRB vom 26. März 2014, in Kraft gesetzt auf den 1. Juli 2014 (AB vom
-4. April 2014).
-
-30
-
-2.3121
 1. zuerst werden die Anträge einzelner Ratsmitglieder, je zu zweien,
 einander gegenübergestellt;
 2. der obsiegende Antrag wird dem Antrag der Kommissionsminderheit
@@ -1560,6 +1579,10 @@ b) durch geheime Abstimmung in den vorgeschriebenen Fällen oder wenn
 ausgeteilten und eingegangenen Stimmzettel, ermitteln das erforderliche
 Mehr und teilen das Ergebnis dem Landratspräsidium mit, das es dem
 Rat zur Kenntnis bringt;
+
+31
+
+2.3121
 c) durch Namensaufruf, wenn 15 Mitglieder einem solchen Antrag zustimmen, jedoch nur in Sachgeschäften und sofern nicht geheime Abstimmung stattfindet. Dabei gilt Folgendes:
 1. das Landratspräsidium setzt den Wortlaut der Stimmabgabe fest;
 2. die Stimmabgabe oder Stimmenthaltung der einzelnen Mitglieder wird
@@ -1567,10 +1590,6 @@ in das Protokoll eingetragen;
 3. als Stimmende dürfen nur diejenigen Mitglieder gezählt werden, welche die Stimme unmittelbar nach dem Aufruf ihres Namens abgegeben haben.
 2 Bei Wahlen ist der Namensaufruf unzulässig.
 3 Über Begnadigungsgesuche wird stets geheim abgestimmt.
-
-31
-
-2.3121
 4. Unterabschnitt:
 Artikel 97
 
@@ -1605,6 +1624,9 @@ Stimme des Landratspräsidiums
 1 Bei offenen Abstimmungen stimmt das Landratspräsidium nicht. Stattdes-
 
 sen gibt es bei Stimmengleichheit den Stichentscheid.
+32
+
+2.3121
 2 Bei Wahlen und bei geheimen Abstimmungen stimmt das Landratspräsidi-
 
 um mit. Seine Stimme wird zur Berechnung des Mehrs mitgezählt. Bei
@@ -1621,10 +1643,6 @@ Abstimmungen elektronisch ausgezählt.
 Landratsmitglieder aufgezeigt. Bei geheimen Abstimmungen dagegen wird
 das Abstimmungsergebnis nur als Summe dargestellt.
 3 Abstimmungen mit Namensaufruf werden nicht elektronisch ausgezählt.
-
-32
-
-2.3121
 5. Unterabschnitt:
 Artikel 101
 
@@ -1656,6 +1674,10 @@ zu beschränken.
 Beratung sofort zur Abstimmung gebracht. Zur Annahme ist die Zweidrittelsmehrheit erforderlich. Ist der Antrag angenommen, darf das Wort nicht
 mehr erteilt werden.
 4 Über Anträge auf geheime Verhandlung wird geheim abgestimmt.
+
+33
+
+2.3121
 6. Unterabschnitt:
 Artikel 103
 
@@ -1670,10 +1692,6 @@ Regierungsrat kann die Ratsleitung auf Mitarbeitende der Standeskanzlei
 zurückgreifen.
 2 Die Ratsleitung genehmigt das Protokoll der Session so rasch als möglich.
 3 Das Protokoll wird periodisch dem Staatsarchiv abgeliefert.
-
-33
-
-2.3121
 Artikel 104
 
 Einwendungen
@@ -1704,6 +1722,9 @@ ihr Votum;
 h) die Handhabung der Ausstandspflicht;
 i) die Erklärungen zu Protokoll, sofern sie unmittelbar bei der Behandlung
 des betreffenden Geschäftes, spätestens unmittelbar nach Fassung eines Beschlusses abgegeben werden;
+34
+
+2.3121
 j) sonstige durch die Geschäftsordnung oder anderweitige Vorschrift verlangte oder durch Ratsbeschluss angeordnete Angaben;
 k) Anregungen einzelner Ratsmitglieder im Zusammenhang mit Rückweisungsanträgen oder mit einer zweiten Lesung;
 l) die Unterschrift des Landratspräsidiums und des Protokollführers oder
@@ -1712,9 +1733,6 @@ der Protokollführerin.
 a) die Anträge des Regierungsrats und der Kommissionen sowie die Botschaften und Berichte zu jedem Geschäft;
 b) die schriftlich abgegebenen Anträge;
 c) die schriftliche Begründung parlamentarischer Vorstösse;
-34
-
-2.3121
 d) allfällige weitere Dokumente.
 Artikel 106
 
@@ -1757,7 +1775,11 @@ einreichen.
 unterzeichnen. Bei Vorstössen einer landrätlichen Kommission oder einer
 Fraktion gilt deren Präsidium oder Stellvertretung als erstunterzeichnetes
 Ratsmitglied. Es handelt im Namen der Kommission oder der Fraktion.
+35
+
+2.3121
 3 Das Landratspräsidium gibt dem Rat die eingereichten Vorstösse bekannt.
+
 Vorbehalten bleibt die Regelung der Kleinen Anfrage.
 Artikel 109
 
@@ -1770,14 +1792,7 @@ der Sitzung dem Präsidium.
 
 Landrat. Dabei hat es sich kurz und klar zu fassen. Ist die Begründung weitschweifig, ermahnt das Landratspräsidium das vortragende Ratsmitglied zu
 Kürze. Hält sich dieses nicht daran, wird ihm das Wort entzogen.
-
-35
-
-2.3121
-3 Das
-
-Ratsmitglied kann eine schriftliche Zusammenfassung der Begründung zuhanden des Protokolls abgeben.
-
+3 Das Ratsmitglied kann eine schriftliche Zusammenfassung der Begründung zuhanden des Protokolls abgeben.
 Artikel 110
 
 Beantwortung durch den Regierungsrat
@@ -1795,8 +1810,8 @@ Artikel 111
 
 Vorstoss zur Änderung der Geschäftsordnung
 
-ein Vorstoss beantragt, die Geschäftsordnung des Landrats 33 zu
-ändern, übernimmt die Ratsleitung die Aufgaben, die die Geschäftsordnung 34 dem Regierungsrat zuweist.
+ein Vorstoss beantragt, die Geschäftsordnung des Landrats 36 zu
+ändern, übernimmt die Ratsleitung die Aufgaben, die die Geschäftsordnung 37 dem Regierungsrat zuweist.
 2 Es gelten folgende Verfahrensregeln:
 a) der Vorstoss geht an die Ratsleitung, die dem Rat dazu eine Botschaft
 vorlegt, nachdem sie den Regierungsrat angehört hat;
@@ -1806,6 +1821,16 @@ geht es wieder an die Ratsleitung, die eine Vorlage ausarbeitet und dem
 Landrat zum Beschluss vorlegt, nachdem sie den Regierungsrat angehört hat.
 1 Wenn
 
+___________
+36
+37
+
+R b2.3121
+RB 2.3121
+
+36
+
+2.3121
 Artikel 112
 
 Abweichungen im Einzelfall
@@ -1824,20 +1849,10 @@ Gegenstand und Anzahl nötiger Unterschriften
 
 1 Eine Initiative kann ergriffen werden, um:
 
-___________
-33
-34
-
-R b2.3121
-RB 2.3121
-
-36
-
-2.3121
 a) eine formulierte Vorlage einzureichen für einen Rechtserlass der Verfassungs-, Gesetzes- oder Verordnungsstufe;
 b) den Entscheid des Landrats darüber zu erwirken, ob die den Kantonen
-in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte ausgeübt werden sollen 35 , namentlich das Recht, ein fakultatives
-Gesetzesreferendum zu unterstützen 36 oder eine Standesinitiative einzureichen 37 .
+in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte ausgeübt werden sollen 38 , namentlich das Recht, ein fakultatives
+Gesetzesreferendum zu unterstützen 39 oder eine Standesinitiative einzureichen 40 .
 2 Die Initiative muss von mindestens 15 Ratsmitgliedern unterzeichnet sein.
 Artikel 114
 
@@ -1862,6 +1877,18 @@ Begriff
 
 Mit der Erheblicherklärung der Motion wird der Regierungsrat verpflichtet,
 dem Landrat einen Entwurf zu einem Rechtserlass des Landrats oder des
+___________
+38
+39
+40
+
+Siehe dazu Art. 93 Buchstabe c Kantonsverfassung (RB 1.1101).
+Siehe dazu Art. 141 der Bundesverfassung (BV, SR 101).
+Siehe dazu Art. 160 der Bundesverfassung (BV, SR 101).
+
+37
+
+2.3121
 Volks oder zu einem Beschluss vorzulegen, zu dem der Landrat zuständig
 ist.
 Artikel 116
@@ -1876,18 +1903,6 @@ Absatz 2 zu beachten.
 deren Begründung sofort nach der Behandlung dieses Geschäfts.
 3 Zur Behandlung der Motion erhält das erstunterzeichnete Ratsmitglied
 oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die
-___________
-35
-36
-37
-
-Siehe dazu Art. 93 Buchstabe c Kantonsverfassung (RB 1.1101).
-Siehe dazu Art. 141 der Bundesverfassung (BV, SR 101).
-Siehe dazu Art. 160 der Bundesverfassung (BV, SR 101).
-
-37
-
-2.3121
 allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er
 die Motion ganz oder teilweise erheblich erklären will.
 4 Ist die Motion inhaltlich teilbar, kann über die einzelnen Punkte getrennt
@@ -1922,6 +1937,10 @@ Mit der Überweisung eines Postulates wird der Regierungsrat verpflichtet:
 a) Bericht zu erstatten, ob dem Landrat ein Entwurf zu einem Rechtserlass
 des Landrats oder des Volkes oder zu einem Beschluss, zu dem der
 Landrat zuständig ist, vorgelegt werden soll;
+
+38
+
+2.3121
 b) einen bestimmt umschriebenen Gegenstand zu prüfen und dem Rat darüber Bericht zu erstatten sowie zutreffendenfalls Antrag zu stellen oder
 eine Vorlage zu unterbreiten.
 Artikel 120
@@ -1936,9 +1955,6 @@ Absatz 2 zu beachten.
 dessen Begründung sofort nach der Behandlung dieses Geschäfts.
 3 Zur Behandlung des Postulats erhält das erstunterzeichnete Ratsmitglied
 oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach kann der
-38
-
-2.3121
 Rat Diskussion beschliessen. Anschliessend stimmt der Landrat darüber ab,
 ob er das Postulat ganz oder teilweise überweisen will.
 4 Ist das Postulat inhaltlich teilbar, kann über die einzelnen Punkte getrennt
@@ -1972,7 +1988,12 @@ Einreichung und Behandlung
 
 das Recht, eine parlamentarische Empfehlung einzureichen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
 2 Wenn eine Kommission mit ihrem Antrag eine parlamentarische Empfehlung verbindet, erfolgt deren Begründung sofort nach der Behandlung dieses Geschäfts.
-3 Zur Behandlung der parlamentarischen Empfehlung erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende,
+39
+
+2.3121
+3 Zur Behandlung der parlamentarischen Empfehlung erhält das erstunter-
+
+zeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende,
 das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach kann der Rat Diskussion beschliessen. Anschliessend stimmt
 der Landrat darüber ab, ob er die parlamentarische Empfehlung ganz oder
 teilweise überweisen will.
@@ -1982,9 +2003,6 @@ Artikel 125
 Rückzugsverbot
 
 Die eingereichte parlamentarische Empfehlung kann weder ganz noch teilweise zurückgezogen werden.
-39
-
-2.3121
 Artikel 126
 
 Abschreibung
@@ -2020,12 +2038,16 @@ Dringliche Interpellation
 1 Ist eine Interpellation als dringlich bezeichnet, befindet der Rat am Tag der
 
 Begründung über die Dringlichkeit des Vorstosses.
+
+40
+
+2.3121
+2 Dringlich
+
 erklärte Interpellationen beantwortet der Regierungsrat innert
 fünf Arbeitstagen. In begründeten Ausnahmefällen kann das Landratspräsidium diese Frist geringfügig erstrecken.
 3 Die schriftlich beantwortete Interpellation wird für die folgende Session
 traktandiert.
-2 Dringlich
-
 6. Unterabschnitt:
 Artikel 130
 
@@ -2034,10 +2056,6 @@ Kleine Anfrage
 Begriff
 
 Mit der Kleinen Anfrage wird der Regierungsrat ersucht, dem Landrat Aufschluss zu erteilen über irgendeinen Gegenstand, der unter der verfassungsmässigen Oberaufsicht des Landrats steht.
-
-40
-
-2.3121
 Artikel 131
 
 Einreichung und Behandlung
@@ -2075,7 +2093,11 @@ einer Kopie zu bedienen.
 3 Die Fragen sind kurz und klar zu formulieren. Das Landratspräsidium kann
 zu umfangreiche oder zu weitschweifige Fragen zur Verbesserung bzw. zur
 Kürzung zurückweisen.
+41
+
+2.3121
 4 Das zuständige Regierungsratsmitglied beantwortet die gestellten Fragen
+
 mündlich und kurz während der Fragestunde. Diskussion, Beratung und
 Abstimmung sind ausgeschlossen.
 7. Kapitel:
@@ -2091,10 +2113,6 @@ Schriftliche Berichte des Regierungsrats
 Postulat oder von sich aus vorlegt, werden zur Diskussion im Rat traktandiert.
 2 Die zuständige Kommission hat den Bericht vorzuberaten. Sie beantragt
 dem Rat, den Bericht «zustimmend», «ablehnend» oder «ohne Wertung»
-
-41
-
-2.3121
 zur Kenntnis zu nehmen. Sie kann damit einen sachbezogenen parlamentarischen Vorstoss verbinden.
 Artikel 135
 
@@ -2128,6 +2146,10 @@ Vorgehen bei geheimen Wahlen
 
 teilten und der eingegangenen Zettel fest, ermitteln das Resultat des Wahlganges, halten es schriftlich fest und bringen es dem Landratspräsidium,
 das es dem Rat zur Kenntnis bringt.
+
+42
+
+2.3121
 Artikel 138
 
 Massgebliches Mehr
@@ -2145,9 +2167,6 @@ absoluten Mehrs mitgezählt.
 nicht zustande, so fällt jedes Mal jene kandidierende Person aus der Wahl,
 die die wenigsten Stimmen auf sich vereinigt. Stehen sich nur noch zwei
 Kandidaten oder Kandidatinnen gegenüber, entscheidet das einfache Mehr.
-42
-
-2.3121
 Artikel 139
 
 Wahl von Angestellten und Beauftragten
@@ -2174,7 +2193,12 @@ Das gezogene Los bestimmt die gewählte Person. Die Losziehung erfolgt durch das
 e) das Resultat eines jeden Wahlganges ist im Protokoll festzuhalten.
 3 Das Ratssekretariat stellt dem oder der Gewählten eine Wahlanzeige zu,
 die den Namen, die Funktion und die Amtsdauer nennt.
-4 Für die Wahl der Angestellten bleibt im Übrigen das geltende Personalrecht vorbehalten.
+43
+
+2.3121
+4 Für die Wahl der Angestellten bleibt im Übrigen das geltende Personal-
+
+recht vorbehalten.
 Artikel 140
 
 Behördenwahl
@@ -2192,12 +2216,7 @@ Name wird nur einmal gezählt.
 
 der Kandidat oder die Kandidatin mit der geringsten Stimmenzahl aus der
 Wahl. Bei Stimmengleichheit entscheidet das Los. Das gezogene Los bestimmt die gewählte Person.
-
-43
-
-2.3121
 5 Ist nur ein Behördenmitglied zu wählen (Ersatz oder Nachwahl), gelten der
-
 Grundsatz der geheimen Wahl sowie die allgemeinen Regeln für Einzelwahlen.
 9. Kapitel:
 
@@ -2225,7 +2244,15 @@ Diese prüft die Anzeige und stellt dem Landrat Antrag.
 2 Der Anzeiger oder die Anzeigerin hat nicht die Rechte eines oder einer
 Beteiligten. Er oder sie hat jedoch Anspruch darauf, dass ihm oder ihr die
 Art der Erledigung mitgeteilt wird, sofern die Anzeige nicht haltlos oder mutwillig ist.
-3 Im Übrigen ist die Verordnung über die Verwaltungsrechtspflege 38 sinngemäss anzuwenden.
+3 Im Übrigen ist die Verordnung über die Verwaltungsrechtspflege 41 sinngemäss anzuwenden.
+___________
+41
+
+RB 2.2345
+
+44
+
+2.3121
 2. Abschnitt:
 
 Petitionen
@@ -2248,18 +2275,10 @@ Vorgehen
 1 Der Regierungsrat hat dem Landrat zum Begnadigungsgesuch eine Bot-
 
 schaft vorzulegen.
-___________
-38
-
-RB 2.2345
-
-44
-
-2.3121
-2 Gestützt
-
 darauf hat die Justizkommission das Begnadigungsgesuch zu
 prüfen und dem Landrat Antrag zu stellen.
+
+2 Gestützt
 
 10. Kapitel:
 
@@ -2282,13 +2301,20 @@ Veröffentlichung von Verordnungen und Reglementen
 
 Verordnungen und Reglemente sind durch den Abdruck im Amtsblatt gültig
 veröffentlicht.
-Artikel 147
-
-Urner Rechtsbuch
-
+Artikel 147 42 Urner Rechtsbuch
 Die in Rechtskraft erwachsenden Gesetze, Verordnungen und Reglemente
 sowie die sonstigen Erlasse allgemeiner verbindlicher Natur werden vom
-Regierungsrat im Urner Rechtsbuch zusammengefasst und gedruckt herausgegeben.
+Regierungsrat im Urner Rechtsbuch zusammengefasst sowie auf der Homepage veröffentlicht.
+
+___________
+42
+
+Fassung gemäss LRB vom 25. Mai 2016, in Kraft gesetzt auf den 1. Juni 2016 (AB vom
+3. Juni 2016).
+
+45
+
+2.3121
 11. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -2297,7 +2323,7 @@ Artikel 148
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung des Landrats vom 22. April 1998 39 wird aufgehoben.
+Die Geschäftsordnung des Landrats vom 22. April 1998 43 wird aufgehoben.
 Artikel 149
 
 Inkrafttreten
@@ -2308,8 +2334,8 @@ Der Präsident: Josef Schuler
 Die Ratssekretärin: Kristin Arnold Thalmann
 
 ___________
-39
+43
 
 RB 2.3121
 
-45
+46
