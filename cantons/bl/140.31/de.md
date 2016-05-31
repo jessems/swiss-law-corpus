@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/12922/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/12924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über das Mitberichtsverfahren und das
 Vernehmlassungsverfahren
-Vom 16. Mai 2006 (Stand 1. September 2014)
-
+Vom 16. Mai 2006 (Stand 1. Juni 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -27,7 +26,7 @@ beschliesst:
 § 1
 Gegenstand
 1
-Diese Verordnung regelt die Durchführung
+Diese Verordnung regelt die Durchführung:
 a.
 des Mitberichtsverfahrens zur Einholung verwaltungsinterner Stellungnahmen;
 b.
@@ -50,8 +49,8 @@ für alle Entwürfe zu Erlassen aller Rechtsetzungsstufen (Verfassung, Gesetze, 
 1.
 beim Rechtsdienst des Regierungsrates (rechtliche Prüfung) und
 
-1) SGS 100, GS 29.276
-2) SGS 140.32, GS 34.1111
+1) GS 29.276, SGS 100
+2) GS 34.1111, SGS 140.32
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -62,31 +61,33 @@ GS 35.0929
 2
 2.
 
-bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung)
+bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung).
 3.
 Auf die rechtliche Prüfung kann bei unproblematischen Erlassen und
 Erlassänderungen verzichtet werden.
 b.
 für Entwürfe öffentlichrechtlicher Verträge (Staatsverträge, Verwaltungsvereinbarungen und verwaltungsrechtliche Verträge):
 1.
-beim Rechtsdienst des Regierungsrates
+beim Rechtsdienst des Regierungsrates.
 2.
 Für verwaltungsrechtliche Standardverträge ist nur vor dem erstmaligen Abschluss oder bei wesentlichen Abweichungen ein Mitbericht
 einzuholen.
 c.
-für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates
+für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates;
 d.
-für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung)
+für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung);
 e.
-für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion
+für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion;
 f.
-für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion;
 g.
-für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion
-gbis * für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volkswirtschafts- und Sanitätsdirektion
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion;
+gbis * für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volks wirtschafts- und Sanitätsdirektion;
+ter *
+g.
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im Bereich Standortförderung: bei der Standortförderung;
 h.
-für Geschäfte, die den Aufgabenbereich von anderen Direktionen
-berühren: bei den betroffenen Direktionen
+für Geschäfte, die den Aufgabenbereich von anderen Direktionen berühren: bei den betroffenen Direktionen.
 2
 Weitere Geschäfte können von der Landeskanzlei im Einzelfall nach Rücksprache mit der Antrag stellenden Direktion dem Mitberichtsverfahren unterstellt werden.
 3
@@ -109,8 +110,6 @@ GS 35.0929
 
 140.31
 
-2
-
 Der Mitberichtsvorlage sind Erläuterungen beizulegen, die eine fundierte Beurteilung des Vorhabens ermöglichen; sie enthalten insbesondere einen kurzen
 Überblick über die Ziele, die Grundzüge und die finanziellen Auswirkungen des
 Vorhabens.
@@ -120,12 +119,14 @@ Direktion zu erstatten. Bei umfangreichen oder komplexen Geschäften setzt die
 Antrag stellende Direktion eine angemessene verlängerte Frist. *
 4
 Der Mitbericht kann auch im Vernehmlassungsverfahren abschliessend erfolgen, wenn der Vernehmlassungsentwurf Zustimmung findet und nicht verändert wird oder wenn er im Sinne des Mitberichts verändert wird.
+2
+
 § 4
 Erstattung des Mitberichts
 1
 Der Mitbericht ist kurz und klar zu fassen.
 1.1
-Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen und der Antrag stellenden Direktion werden vor Verfassen eines schriftlichen Mitberichts im direkten Kontakt geklärt. *
+Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen und der Antrag stellenden Direktion werden vor Verfassen eines schriftli chen Mitberichts im direkten Kontakt geklärt. *
 2
 Wird der Antrag abgelehnt, ist anzugeben, in welcher modifizierten Form er
 allenfalls gutgeheissen werden kann.
@@ -155,9 +156,9 @@ GS 35.0929
 
 140.31
 
+Die Antrag stellende Direktion fügt das Ergebnis der finanzrechtlichen Prüfung am Schluss des Kapitels zu den finanziellen Auswirkungen in die Landratsvorlage ein.
 5
 
-Die Antrag stellende Direktion fügt das Ergebnis der finanzrechtlichen Prüfung am Schluss des Kapitels zu den finanziellen Auswirkungen in die Landratsvorlage ein.
 § 5*
 Antrag an den Regierungsrat
 1
@@ -215,7 +216,7 @@ der Regierungsrat die Antrag stellende Direktion mit der Durchführung des Verne
 2
 Die Vernehmlassungsfrist beträgt in der Regel 3 Monate.
 3
-Eine kürzere Frist kann insbesondere bei Dringlichkeit oder wenn sich nur
+Eine kürzere Frist kann insbesondere bei Dringlichkeit, oder wenn sich nur
 einzelne Grundsatzfragen stellen, angesetzt werden.
 4
 Die Stellungnahme erfolgt schriftlich.
@@ -238,14 +239,14 @@ wie folgt geändert: ...2)
 § 11
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 15. August 19953) über das Mitberichtsverfahren wird
+Die Verordnung vom 15. August 1995 3) über das Mitberichtsverfahren wird
 aufgehoben.
 § 12
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
-1) SGS 140.32, GS 34.1111
+1) GS 34.1111, SGS 140.32
 2) GS 35.932
 3) GS 32.235, SGS 140.31
 
@@ -328,6 +329,16 @@ totalrevidiert
 
 GS 2014.086
 
+24.05.2016
+
+01.06.2016
+
+§ 2 Abs. 1, lit. g.ter
+
+eingefügt
+
+GS 2016.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0929
@@ -366,6 +377,16 @@ GS 35.0929
 eingefügt
 
 GS 35.1000
+
+§ 2 Abs. 1, lit. g.ter
+
+24.05.2016
+
+01.06.2016
+
+eingefügt
+
+GS 2016.013
 
 § 3 Abs. 3
 
