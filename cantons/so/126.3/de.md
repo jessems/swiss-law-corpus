@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/77994/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/77995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Januar 2016)
+vom 25. Oktober 2004 (Stand 1. Juni 2016)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2304,25 +2304,27 @@ Der Amtschef oder die Amtschefin meldet die Auszahlung der Anstellungsbehörde.
 d. Leistungen bei Krankheit, Unfall, Militärdienst und
 Mutterschaft
 1. Krankheit und Unfall
-§ 173. Vorgehen bei Krankheit und Unfall
+§ 173.1) Vorgehen bei Krankheit und Unfall
 1
 Bei Arbeitsverhinderung ist der oder die Vorgesetzte unverzüglich zu
 benachrichtigen.
 2
-Spätestens nach 5 Arbeitstagen nach Eintritt der Arbeitsunfähigkeit ist
-die Verhinderung durch ein ärztliches Zeugnis zu bescheinigen. Die Anstellungsbehörde kann jedoch die Abgabe eines ärztlichen Zeugnisses bereits
-vorher verlangen.
+Spätestens 5 Kalendertage nach Eintritt der Arbeitsunfähigkeit ist die
+Verhinderung durch ein ärztliches Zeugnis zu bescheinigen. Der oder die
+
+1
+
+) § 173 Absatz 2-4 Fassung vom 9. Mai 2016.
 
 47
 
 126.3
+Vorgesetzte kann jedoch bereits vorher die Abgabe eines ärztlichen Zeugnisses verlangen.
 3
-
-Die Anstellungsbehörde kann zur genauen Abklärung von Ursache und
-Tragweite der Arbeitsverhinderung eine Untersuchung durch einen Vertrauensarzt oder eine Vertrauensärztin anordnen.
+Die Anstellungsbehörde kann zur Überprüfung der medizinischen Gründe und des Umfangs der Arbeitsunfähigkeit eine Untersuchung durch einen Vertrauensarzt oder eine Vertrauensärztin anordnen.
 4
-Bei längerer Krankheit muss monatlich ein Zeugnis beigebracht werden,
-wenn in einem Zeugnis nicht ein präziser Endtermin genannt wird.
+Bei längerer Krankheit muss dem oder der Vorgesetzten monatlich ein
+Zeugnis beigebracht werden.
 § 174. Lohnfortzahlung im unbefristeten Anstellungsverhältnis (§ 47 StPG)
 Die Arbeitnehmenden haben bei Krankheit und Unfall unter Vorbehalt
 von Absatz 3 Anspruch auf den vollen Lohn:
@@ -2407,18 +2409,15 @@ werden.
 
 § 177.5) Anspruch auf Krankentaggeld (§ 47 StPG)
 1
-Nach Ablauf der Lohnfortzahlung im Fall andauernder krankheitsbedingter Arbeitsunfähigkeit haben die Arbeitnehmenden, welche sich nicht
-mehr in der Probezeit befinden, Anspruch auf ein Krankentaggeld in der
-Höhe von 80 Prozent des im letzten Jahr der Anstellung ausgerichteten
-durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne
-Leistungsbonus. Die §§ 174 Absatz 3 und 176 Absatz 3bis gelangen zur
-Anwendung. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen sind anzurechnen.
+Nach Ablauf der Lohnfortzahlung im Fall andauernder krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent haben die Arbeitnehmenden, welche sich nicht mehr in der Probezeit befinden, Anspruch auf
+ein Krankentaggeld in der Höhe von 80 Prozent des im letzten Jahr der
+Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl.
+Anteil 13. Monatslohn ohne Leistungsbonus. Die §§ 174 Absatz 3 und 176
+Absatz 3bis gelangen zur Anwendung. Leistungen der Invalidenversicherung, der Kantonalen Pensionskasse Solothurn und anderer Pensionskassen
+sind anzurechnen.6)
 2
 Für die unbefristet angestellten Arbeitnehmenden beginnt der Anspruch
-auf das Krankentaggeld nach Ablauf der Lohnfortzahlung nach § 174 Absatz 1 Buchstabe b und besteht während maximal 12 Monaten.
-3
-Für die befristet angestellten Arbeitnehmenden beginnt der Anspruch
-1
+auf das Krankentaggeld nach Ablauf der Lohnfortzahlung nach § 174 Ab1
 
 )
 )
@@ -2428,6 +2427,8 @@ Für die befristet angestellten Arbeitnehmenden beginnt der Anspruch
 )
 5
 )
+6
+)
 2
 
 § 176 Absatz 1 Buchstabe d angefügt am 8. Juni 2010.
@@ -2435,10 +2436,14 @@ Für die befristet angestellten Arbeitnehmenden beginnt der Anspruch
 § 176 Absatz 3bis eingefügt am 29. Oktober 2013.
 § 176 Absatz 4 Fassung vom 29. Oktober 2013.
 § 177 Fassung vom 29. Oktober 2013.
+§ 177 Absatz 1 Fassung vom 9. Mai 2016.
 
 49
 
 126.3
+satz 1 Buchstabe b und besteht während maximal 12 Monaten.
+3
+Für die befristet angestellten Arbeitnehmenden beginnt der Anspruch
 auf das Krankentaggeld nach Ablauf der Lohnfortzahlung nach § 176 Absatz 1 Buchstaben a–c.
 Falls die Lohnfortzahlung wegen Beendigung des Anstellungsverhältnisses
 nicht voll beansprucht werden kann, beginnt der Anspruch auf das Krankentaggeld nach Ablauf der Karenzfrist, die der Dauer der maximal für das
@@ -2450,56 +2455,53 @@ c) bei einer Karenzfrist von 12 Monaten maximal während 12 Monaten.
 4
 Der Anspruch auf Leistungen der Krankentaggeldversicherung ist unabhängig vom Weiterbestehen des Anstellungsverhältnisses und kann direkt
 bei der Versicherung geltend gemacht werden.
-§ 178.1) Versicherungsprämien Krankentaggeld
-Die Versicherungsprämien werden je hälftig vom Arbeitgeber und den
-versicherten Personen getragen.
-
+§ 177bis.1) Mitwirkungspflicht bei Krankheit und Unfall (§ 47quinquies StPG)
+Die Arbeitnehmenden sind zur Zusammenarbeit mit dem Arbeitgeber
+beziehungsweise mit dem Unfall- oder Krankentaggeldversicherer verpflichtet. Sie sind insbesondere verpflichtet, sich von einem Vertrauensarzt
+oder einer Vertrauensärztin untersuchen zu lassen beziehungsweise ihren
+Arzt oder ihre Ärztin im Einzelfall zu ermächtigen, dem Vertrauensarzt
+oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers
+Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen
+erforderlich sind.
+2
+Bei schuldhafter Verletzung der Mitwirkungspflicht nach Absatz 1, welche das Ausmass oder die Feststellung der Arbeitsunfähigkeit nachteilig
+beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise
+Taggeldleistungen gekürzt werden.
 1
 
-§ 179.2) Abschluss Krankentaggeldversicherung
+§ 178.2) Krankentaggeldversicherung
+1
 Das Personalamt schliesst eine Krankentaggeldversicherung für alle dem
 GAV unterstellten Arbeitnehmenden ab.
-
-1
-
-§ 179bis.3) Zusammenarbeit Krankentaggeldversicherung
-Für die Zusammenarbeit mit dem Krankentaggeldversicherer sind die
-Solothurner Spitäler AG für das Spitalpersonal sowie das Personalamt für
-alle übrigen dem GAV unterstellten Arbeitnehmenden zuständig.
 2
-Das Personalamt bzw. die Solothurner Spitäler AG sind verpflichtet, dem
-Krankentaggeldversicherer sämtliche Krankheitsfälle ab dem mit diesem
-vertraglich vereinbarten Zeitpunkt zu melden.
+Die Versicherungsprämien werden je hälftig vom Arbeitgeber und den
+versicherten Personen getragen.
 3
-Die Arbeitnehmenden sind zur Zusammenarbeit mit dem Krankentaggeldversicherer verpflichtet. Sie haben insbesondere Ärzte im Einzelfall zu
-ermächtigen, die Auskünfte dem Vertrauensarzt des Krankentaggeldversicherers zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind, und sind verpflichtet, sich gegebenenfalls von einem Vertrauensarzt des Krankentaggeldversicherers untersuchen zu lassen.
+Das Personalamt vollzieht das Inkasso der Prämien.
 4
-Der Krankentaggeldversicherer kann den Anspruch auf Krankentaggeld
-gemäss § 177 bei schuldhafter Verletzung der Mitwirkungspflicht kürzen,
-wenn diese das Ausmass oder die Feststellung der Krankheitsfolgen nachteilig beeinflusst.
-1
+Die Solothurner Spitäler AG nimmt das Inkasso für ihr Personal selbst vor.
+§ 179. …3)
+§ 179bis. …4)
 
 1
 
 )
 )
 3
+)
+4
 )
 2
 
 50
 
-§ 178 Fassung vom 29. Oktober 2013.
-§ 179 Fassung vom 29. Oktober 2013.
-§ 179bis eingefügt am 29. Oktober 2013.
+§ 177bis eingefügt am 9. Mai 2016.
+§ 178 Fassung vom 9. Mai 2016.
+§ 179 wird aufgehoben am 9. Mai 2016.
+§ 179bis wird aufgehoben am 9. Mai 2016.
 
 126.3
-§ 180.1) Inkasso der Krankentaggeldprämien
-Das Personalamt vollzieht das Inkasso der Prämien bei den Dienststellen.
-2
-Die Solothurner Spitäler AG nimmt das Inkasso für ihr Personal selbst vor.
-1
-
+§ 180. …1)
 § 181.-182. …2)
 § 183.3) Übergangsbestimmung zur Änderung vom 29. Oktober 2013
 1
@@ -2534,7 +2536,7 @@ Lohn abgezogen.4)
 )
 2
 
-§ 180 Fassung vom 29. Oktober 2013.
+§ 180 wird aufgehoben am 9. Mai 2016.
 §§ 181 und 182 aufgehoben am 29. Oktober 2013.
 § 183 Fassung vom 29. Oktober 2013.
 § 185 Absatz 4 angefügt am 3. Dezember 2007.
@@ -8968,6 +8970,7 @@ Bst. d);
 - 11. August 2015 am 1. August 2015;
 - 18. August 2015 am 1. August 2015;
 - 25. Januar 2016 am 1. November 2015;
-- 12. Januar 2016 am 1. Januar 2016.
+- 12. Januar 2016 am 1. Januar 2016;
+- 9. Mai 2016 am 1. Juni 2016.
 
 151
