@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "383.11"
 title: "Vollzugsverordnung zum Gesetz über die Kantonshilfskasse für nichtversicherbare Elementarschäden"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/383.11/versions/678/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/383.11/versions/2104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15777"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Gesetz über die Kantonshilfskasse für nichtversicherbare Elementarschäden
 
-vom 18.01.1977 (Stand 05.12.2000)
+vom 18.01.1977 (Stand 01.06.2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -147,7 +147,7 @@ als Verordnung:[^2]
 
 ###### Art. 15 Festsetzung der Beiträge (Art. 6 Abs. 2 des Gesetzes)[^17]
 
-<sup>1</sup> Massgebend für die Festsetzung der Beiträge im Voranschlag von Staat und Gebäudeversicherungsanstalt ist der Bestand der Kantonshilfskasse gemäss letzter abgeschlossener Staatsrechnung.
+<sup>1</sup> Massgebend für die Festsetzung der Beiträge im Voranschlag von Staat und Gebäudeversicherung ist der Bestand der Kantonshilfskasse gemäss letzter abgeschlossener Staatsrechnung.\*
 
 <sup>2</sup> Bedarf es zur Äufnung nicht eines vollen Jahresbeitrages, so wird die Beitragsleistung gleichmässig auf weniger als Fr. 125 000.– herabgesetzt.
 
@@ -169,6 +169,7 @@ nGS 12–2
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12–2 | 18.01.1977 | 01.03.1977 |
 | Art. 10 | geändert | 36–23 | 05.12.2000 | *keine Angabe* |
+| Art. 15, Abs. 1 | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -176,6 +177,7 @@ nGS 12–2
 |---|---|---|---|---|
 | 18.01.1977 | 01.03.1977 | Erlass | Grunderlass | 12–2 |
 | 05.12.2000 | *keine Angabe* | Art. 10 | geändert | 36–23 |
+| 17.05.2016 | 01.06.2016 | Art. 15, Abs. 1 | geändert | 2016-055 |
 
 [^1]: sGS 383.1.
 [^2]: In Vollzug ab 1. März 1977.
