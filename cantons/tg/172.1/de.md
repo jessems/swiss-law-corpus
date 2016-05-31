@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/87329/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/87336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Januar 2016)
+vom 19. Dezember 1989 (Stand 1. Juni 2016)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -287,14 +287,17 @@ Inkrafttreten
 01.06.2014
 
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 
 31.03.2015
+23.03.2016
 10.12.2013
 29.04.2014
 
 01.06.2015
+01.06.2016
 01.01.2014
 01.06.2014
 
@@ -337,6 +340,7 @@ Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -370,6 +374,7 @@ ABl. 22/2012
 ABl. 22/2012
 ABl. 19/2014
 ABl. 14/2015
+ABl. 13/2016
 ABl. 50/2013
 ABl. 19/2014
 ABl. 50/2015
@@ -384,7 +389,7 @@ Departement für Inneres und Volkswirtschaft (DIV)
 Chef:
 Stellvertreterin:
 
-Kaspar Schläpfer, Dr. iur.
+Walter Schönholzer
 Monika Knill
 
 Departement für Erziehung und Kultur (DEK)
@@ -406,7 +411,7 @@ Chefin:
 Stellvertreter:
 
 Carmen Haag
-Kaspar Schläpfer, Dr. iur.
+Walter Schönholzer
 
 Departement für Finanzen und Soziales (DFS)
 Chef:
@@ -415,7 +420,7 @@ Stellvertreterin:
 Jakob Stark, Dr. phil.
 Cornelia Komposch
 
-1) Fassung gemäss RRB vom 31. März 2015, in Kraft gesetzt auf den 1. Juni 2015.
+1) Fassung gemäss RRB vom 23. März 2016, in Kraft gesetzt auf den 1. Juni 2016.
 
 1
 
