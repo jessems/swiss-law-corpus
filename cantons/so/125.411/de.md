@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.411"
 title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Solothurn-Lebern"
 lang: "de"
-version: "2011-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.411/versions/3811/show_as_json"
+version: "2016-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.411/versions/4538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16358"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Geschäftsführung und Organisation des Richteramtes Solothurn-Lebern
 
-Vom 29.08.2006 (Stand 01.07.2011)
+Vom 01.07.2015 (Stand 01.06.2016)
 
 Die Geschäftsleitung des Richteramtes Solothurn-Lebern
 
@@ -31,147 +31,180 @@ beschliesst:
 
 ###### § 2 Die Abteilungen
 
-<sup>1</sup> Das Richteramt besteht aus einer Zivil- und einer Strafabteilung, deren Zuständigkeiten sich nach dem Gesetz über die Gerichtsorganisation vom 13. März 1977[^2] richten.
+<sup>1</sup> Das Richteramt besteht aus einer Zivil- und einer Strafabteilung, deren Zuständigkeiten sich nach dem Gesetz über die Gerichtsorganisation richten.
 
 ###### § 3 Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder den Amtsgerichtspräsidentinnen und den Amtsgerichtsschreibern oder den Amtsgerichtsschreiberinnen. Im Verhinderungsfall werden die Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen von ihren Stellvertretern oder Stellvertreterinnen vertreten.
+<sup>1</sup> Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder den Amtsgerichtspräsidentinnen, dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin und dem Stellvertreter oder der Stellvertreterin. Bei längerer Abwesenheit eines Mitglieds der Geschäftsleitung können die übrigen Mitglieder einen Ersatz bestimmen.
 
 <sup>2</sup> Die Geschäftsleitungssitzungen werden vom geschäftsleitenden Amtsgerichtspräsidenten oder von der geschäftsleitenden Amtsgerichtspräsidentin von sich aus oder auf Antrag eines Mitgliedes der Geschäftsleitung einberufen.
 
-<sup>3</sup> Zur Beschlussfassung ist die Anwesenheit von mindestens drei Mitgliedern erforderlich. Es gilt das relative Mehr. Bei Stimmengleichheit gibt der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin den Stichentscheid.
+<sup>3</sup> Zur Beschlussfassung ist die Anwesenheit von mindestens drei Mitgliedern erforderlich. Massgebend ist die Mehrheit der Anwesenden; Enthaltungen sind nicht möglich. Bei Stimmengleichheit gibt der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin den Stichentscheid.
 
-<sup>4</sup> Einstimmige Beschlussfassung auf dem Zirkulationsweg ist möglich.
+<sup>4</sup> Zur Festlegung der einheitlichen Rechtsprechung ist die Anwesenheit beider Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen erforderlich.
+
+<sup>5</sup> Einstimmige Beschlussfassung auf dem Zirkulationsweg ist möglich.
+
+<sup>6</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin oder der Stellvertreter oder die Stellvertreterin führt das Protokoll.
 
 ###### § 4 Aufgaben
 
 <sup>1</sup> Die Geschäftsleitung erlässt das Geschäftsreglement.
 
-<sup>2</sup> Sie stellt eine einheitliche Rechtsprechung sicher.
+<sup>2</sup> Sie wählt in ordentlicher Besetzung den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin.
 
-<sup>3</sup> Sie teilt die abteilungsübergreifenden Aufgaben zu.
+<sup>3</sup> Sie ist verantwortlich für die Erstellung des Voranschlags.
 
-<sup>4</sup> Sie berät und unterstützt den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin in dessen oder deren Aufgabenbereich.
+<sup>4</sup> Sie erstellt den Stellenplan und legt die Stellenbeschreibungen für die Mitarbeitenden fest.
+
+<sup>5</sup> Sie bereitet die Wahlvorschläge an die Gerichtsverwaltungskommission vor für den Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin, den Stellvertreter oder die Stellvertreterin, die Gerichtsschreiber und Gerichtsschreiberinnen und das Kanzleipersonal.
+
+<sup>6</sup> Sie stellt Antrag an die Gerichtsverwaltungskommission für die Anstellung von Aushilfen (a.o. Gerichtspräsident oder Gerichtspräsidentin, Gerichtsschreiber oder Gerichtsschreiberinnen und Kanzleipersonal).
+
+<sup>7</sup> Sie stellt Antrag an die Gerichtsverwaltungskommission in Sachen Disziplinarmassnahmen und Kündigungen.
+
+<sup>8</sup> Sie stellt eine einheitliche Rechtsprechung sicher.
+
+<sup>9</sup> Sie teilt die abteilungsübergreifenden Aufgaben zu.
+
+<sup>10</sup> Sie berät und unterstützt den geschäftsleitenden Amtsgerichtpräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin in dessen oder deren Aufgabenbereich.
+
+<sup>11</sup> Sie regelt die generelle Prozesszuweisung an die Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen und deren Vertretung.
+
+<sup>12</sup> Sie kann einen Gerichtsschreiber oder eine Gerichtsschreiberin mit Sonderaufgaben betrauen.
 
 ###### § 5 Geschäftsleitender Amtsgerichtspräsident oder geschäftsleitende Amtsgerichtspräsidentin
 
-<sup>1</sup> Der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin trägt die Gesamtverantwortung für das gesetzmässige, wirtschaftliche und bürgerfreundliche Handeln des Richteramtes. Er oder sie leitet die Verwaltung des Richteramtes und ist Amtschef oder Amtschefin im Sinn der Personalgesetzgebung.
+<sup>1</sup> Der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin trägt die Gesamtverantwortung für das gesetzmässige, wirtschaftliche und bürgerfreundliche Handeln des Richteramtes. Er oder sie leitet die Verwaltung des Richteramtes und ist Amtschef oder Amtschefin im Sinne der Personalgesetzgebung.
 
-<sup>2</sup> Er oder sie vertritt das Richteramt gegen aussen sowie gegenüber der Gerichtsverwaltungskommission, sofern diese Kompetenz im Geschäftsreglement nicht delegiert ist.
+<sup>2</sup> Er oder sie vertritt das Richteramt gegen aussen und gegenüber der Gerichtsverwaltungskommission, sofern diese Kompetenz im Geschäftsreglement nicht delegiert ist.
 
 <sup>3</sup> Er oder sie leitet die Geschäftsleitungssitzungen.
 
-<sup>4</sup> Er oder sie ist Vorgesetzter oder Vorgesetzte der Amtsgerichtsschreiber oder der Amtsgerichtsschreiberinnen und übt die Oberaufsicht über das gesamte Personal sowie alle Verwaltungsangelegenheiten aus.
+<sup>4</sup> Er oder sie vereidigt die Amtsrichter und Amtsrichterinnen des Richteramts.
 
-<sup>5</sup> Er oder sie vertritt gegenüber der Gerichtsverwaltungskommission sämtliche Anträge (Voranschlag, Auslösung von Voranschlagskrediten, Rechnung, Anstellung und Kündigung von Mitarbeitenden und Aushilfen, Informatik und Informatikbetreuung) und stellt die Information gegenüber der Gerichtsverwaltungskommission sicher.
+<sup>5</sup> Er oder sie ist dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin vorgesetzt und übt die Oberaufsicht über das gesamte Personal sowie alle Verwaltungsangelegenheiten aus.
 
-<sup>6</sup> Er oder sie teilt die Mittel den Abteilungen zu und kontrolliert die Erfüllung abteilungsübergreifender Aufgaben.
+<sup>6</sup> Er oder sie vertritt gegenüber der Gerichtsverwaltungskommission sämtliche Anträge (Voranschlag, Auslösung von Voranschlagskrediten, Rechnung, Anstellung und Kündigung von Mitarbeitenden und Aushilfen, Informatik und Informatikbetreuung) und stellt die Information gegenüber der Gerichtsverwaltungskommission und dem Richteramt sicher.
 
-<sup>7</sup> Er oder sie ist Aufsichtsbehörde der Friedensrichter und Friedensrichterinnen der Amtei Solothurn-Lebern.
+<sup>7</sup> Er oder sie teilt die Mittel den Abteilungen zu und kontrolliert die Erfüllung abteilungsübergreifender Aufgaben.
 
-<sup>8</sup> Er oder sie nimmt den Laienrichtern und Laienrichterinnen (Amtsrichter, Arbeitsrichter) des Richteramtes der Amtei Solothurn-Lebern das Amtsgelübde ab.
+<sup>8</sup> Er oder sie ist für Dritte Anlaufstelle des Richteramts in den die Verwaltung betreffenden Angelegenheiten.
 
-<sup>9</sup> Er oder sie wird durch den anderen Amtsgerichtspräsidenten oder die andere Amtsgerichtspräsidentin vertreten.
+<sup>9</sup> Er oder sie entscheidet in allen Angelegenheiten, soweit sie nicht im Zuständigkeitsbereich anderer Gremien oder von Einzelpersonen liegen.
 
-###### § 6 Die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen
+<sup>10</sup> Er oder sie wird durch den anderen Amtsgerichtspräsidenten oder die andere Amtsgerichtspräsidentin vertreten.
 
-<sup>1</sup> Die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen sowie ihre Stellvertreter und Stellvertreterinnen entscheiden und verfügen als Einzelrichter und Einzelrichterinnen in allen Fällen, in denen sie nach der Gesetzgebung einzig zuständig sind, amten als Instruktionsrichter und Instruktionsrichterinnen in Zivil- und Strafsachen und sind Vorsitzende des Amtsgerichtes.
+###### § 6 Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen
 
-<sup>2</sup> Sie sind im einzelnen Prozessfall gegebenenfalls zusammen mit dem Amtsgericht gegenüber den Gerichtsschreibern und den Gerichtsschreiberinnen sowie dem Kanzleipersonal weisungsbefugt.
+<sup>1</sup> Die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen sowie ihre Stellvertreter und Stellvertreterinnen entscheiden und verfügen als Einzelrichter und Einzelrichterinnen in allen Fällen, in denen sie nach der Gesetzgebung einzig zuständig sind, amten als Instruktionsrichter oder Instruktionsrichterinnen in Zivil- und Strafverfahren und sind Vorsitzende des Amtsgerichtes.
 
-###### § 7 Die Amtsgerichtsschreiber oder die Amtsgerichtsschreiberinnen
+<sup>2</sup> Sie sind in Zivil- und Strafverfahren gegenüber dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin, dem Stellvertreter oder der Stellvertreterin, den Gerichtsschreibern und Gerichtsschreiberinnen sowie dem Kanzleipersonal weisungsbefugt.
 
-<sup>1</sup> Die Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen sind
+<sup>3</sup> Sie sind Aufsichtsbehörde der Friedensrichter und Friedensrichterinnen der Amtei Solothurn-Lebern.
 
-- a) zuständig für die ihnen durch die Gesetzgebung und dieses Reglement zugewiesenen Aufgaben;
-- b) Leiter oder Leiterinnen der ihnen zugeteilten Abteilung ;
-- c) Informationsbeauftragte für die ihnen zugeteilte Abteilung und stellen die Information gegenüber dem geschäftsleitenden Amtsgerichtspräsidenten oder der geschäftsleitenden Amtsgerichtspräsidentin sowie den anderen Mitarbeitenden sicher;
-- d) Vorgesetzte der Gerichtsschreiber und der Gerichtsschreiberinnen, des Kanzleipersonals sowie der Rechtspraktikanten und Rechtspraktikantinnen für die ihnen zugeteilte Abteilung;
-- e) zuständig für die Zeiterfassung und Zeiterfassungskontrolle;
-- f) zuständig für die Ausstellung von Arbeitszeugnissen.
+<sup>4</sup> Sie führen mit dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin, dem Stellvertreter oder der Stellvertreterin sowie den Gerichtsschreibern und Gerichtsschreiberinnen die Beurteilungs- und Entwicklungsgespräche durch.
 
-<sup>2</sup> Sie leiten die ihnen zugeteilte Abteilung in personeller und administrativer Hinsicht.
+###### § 7 Amtsgerichtsschreiber oder Amtsgerichtsschreiberin
 
-<sup>3</sup> Sie erstellen zuhanden des geschäftsleitenden Amtsgerichtspräsidenten oder der geschäftsleitenden Amtsgerichtspräsidentin
+<sup>1</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin leitet die Zivil- und Strafabteilung in personeller und administrativer Hinsicht.
 
-- a) die Stellenpläne und Stellenbeschreibungen;
-- b) die Anträge für Neueinstellungen, Aushilfen und Kündigungen von Mitarbeitenden;
-- c) die Budgeteingaben.
+<sup>2</sup> Er oder sie leitet die ihm oder ihr zugeteilte Abteilung in fachlicher Hinsicht.
 
-<sup>4</sup> Sie führen die Kontrolle über die Voranschlagskredite, das Rechnungswesen und beantragen dem geschäftsleitenden Amtsgerichtspräsidenten oder der geschäftsleitenden Amtsgerichtspräsidentin zuhanden der Gerichtsverwaltung Nachtragskredite.
+<sup>3</sup> Er oder sie ist Vorgesetzter oder Vorgesetzte der Gerichtsschreiber und Gerichtsschreiberinnen, des Kanzleipersonals und der Rechtspraktikanten und Rechtspraktikantinnen für die ihm oder ihr zugeteilte Abteilung.
 
-<sup>5</sup> Sie sind verantwortlich für
+<sup>4</sup> Er oder sie erstellt zuhanden der Geschäftsleitung die Stellenpläne und die Stellenbeschreibungen, Anträge für Neueinstellungen, Aushilfen und Kündigungen von Mitarbeitenden sowie die Budgeteingaben.
 
-- a) die Zuweisung der einzelnen Verfahren an die Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen und ihre Stellvertreter;
-- b) die Führung der Geschäftskontrollen und der Registratur;
-- c) die Bewirtschaftung der Bibliothek im Rahmen des Voranschlages;
-- d) die Arbeitszuteilung an die Kanzleimitarbeiter und Kanzleimitarbeiterinnen sowie die Gerichtsschreiber und Gerichtsschreiberinnen;
-- e) die Protokollierung an den gerichtlichen Verhandlungen und für die Koordination der Protokollierungen und der Redaktion der Urteilsbegründungen;
-- f) die Prozessabrechnungen;
-- g) die Mitteilung der Urteile und Verfügungen;
-- h) die Bewirtschaftung der Dokumentenvorlagen in der Informatik;
-- i) die Schriftgutverwaltung nach den gesetzlichen Weisungen (Registraturplan, Aufbewahrung, Amtsarchivierung, Aktenvernichtung, Ablieferung zur Archivierung im Staatsarchiv);
-- j) die auf den Abteilungen geführten Kassen;
-- k) die Beschaffung von Material und Informatikmittel im Rahmen des Voranschlages.
+<sup>5</sup> Er oder sie ist verantwortlich für:
 
-<sup>6</sup> Sie unterzeichnen alle nach aussen gehenden Schriftstücke (Vorladungen, prozessleitende Verfügungen, allgemeine Korrespondenz). Die Unterschriftsberechtigung weiterer Personen regelt die Geschäftsleitung in einer internen Weisung.
+- a) die Kontrolle der Zeiterfassung;
+- b) die Ausstellung von Arbeitszeugnissen;
+- c) die Bewirtschaftung der Bibliothek im Rahmen des Voranschlags;
+- d) die Kontrolle über die Voranschlagskredite und das Rechnungswesen;
+- e) die Beantragung von Nachtragskrediten an den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin zuhanden der Gerichtsverwaltung.
 
-<sup>7</sup> Sie beglaubigen die Auszüge aus den Protokollen und den Akten.
+<sup>6</sup> Er oder sie ist auf der ihm oder ihr zugeteilten Abteilung verantwortlich für:
 
-<sup>8</sup> Sie vertreten sich in besonderen Fällen gegenseitig.
+- a) die Unterzeichnung aller nach aussen gehenden Schriftstücke (Vorladungen, prozessleitende Verfügungen, allgemeine Korrespondenz);
+- b) den Erlass von fachlichen Arbeitsanweisungen;
+- c) die Führung der Geschäftskontrollen und der Registratur;
+- d) die Arbeitszuteilung an die Gerichtsschreiber und Gerichtsschreiberinnen sowie das Kanzleipersonal;
+- e) die Prozessabrechnungen;
+- f) die Mitteilung der Urteile und Verfügungen;
+- g) die Bewirtschaftung der Dokumentenvorlagen in der Informatik;
+- h) die Schriftgutverwaltung nach den gesetzlichen Weisungen;
+- i) die auf der Abteilung geführte Kasse.
+
+<sup>7</sup> Er oder sie wird durch den Stellvertreter oder die Stellvertreterin vertreten.
+
+###### § 8 Stellvertretender Amtsgerichtsschreiber oder stellvertretende Amtsgerichtsschreiberin
+
+<sup>1</sup> Der stellvertretende Amtsgerichtsschreiber oder die stellvertretende Amtsgerichtsschreiberin leitet die ihm oder ihr zugeteilte andere Abteilung in fachlicher Hinsicht.
+
+<sup>2</sup> Er oder sie ist Vorgesetzter oder Vorgesetzte der Gerichtsschreiber und Gerichtsschreiberinnen, des Kanzleipersonals und der Rechtspraktikanten und Rechtspraktikantinnen für die ihm oder ihr zugeteilte andere Abteilung.
+
+<sup>3</sup> Er oder sie ist auf der ihm oder ihr zugeteilten anderen Abteilung verantwortlich für:
+
+- a) die Unterzeichnung aller nach aussen gehenden Schriftstücke (Vorladungen, prozessleitende Verfügungen, allgemeine Korrespondenz);
+- b) den Erlass von fachlichen Arbeitsanweisungen;
+- c) die Führung der Geschäftskontrollen und der Registratur;
+- d) die Arbeitszuteilung an die Gerichtsschreiber und Gerichtsschreiberinnen sowie das Kanzleipersonal;
+- e) die Prozessabrechnungen;
+- f) die Mitteilung der Urteile und Verfügungen;
+- g) die Bewirtschaftung der Dokumentenvorlagen in der Informatik;
+- h) die Schriftgutverwaltung nach den gesetzlichen Weisungen;
+- i) die auf der Abteilung geführte Kasse.
+
+<sup>4</sup> Er oder sie wird durch den Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin vertreten.
 
 # 3. Finanzkompetenzen
 
-###### § 8
-
-<sup>1</sup> Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Gerichtspräsident oder die zuständige Gerichtspräsidentin.\*
-
-<sup>2</sup> Andere Verpflichtungen bis zum Wert von Fr. 300.- begründet der leitende Gerichtspräsident oder die leitende Gerichtspräsidentin, über diesen Wert hinausgehende Verpflichtungen die Geschäftsleitung.\*
-
-<sup>3</sup> Visa auf Rechnungen für Gutachten und andere Beweismassnahmen leistet der zuständige Gerichtsschreiber oder der Amtsgerichtsschreiber mit dem zuständigen Präsidenten, beziehungsweise deren Stellvertreter, Visa auf den übrigen Rechnungen und Buchungsbelegen ein Kanzleimitarbeiter oder Gerichtsschreiber mit dem Amtsgerichtsschreiber oder dem leitendem Gerichtspräsidenten, beziehungsweise deren Stellvertreter.\*
-
-<sup>4</sup> Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege, Zulagen- und Abzugsmeldungen sowie für deren Freigabe, mitsamt Unterschriftsmustern.\*
-
-# 4. Information
-
 ###### § 9
 
-<sup>1</sup> Der im Prozess zuständige Vorsitzende oder die Vorsitzende und die Einzelrichter oder Einzelrichterinnen entscheiden über die Information der Medien und der Öffentlichkeit.
+<sup>1</sup> Verpflichtungen im Zusammenhang mit Fällen (wie Expertisen, Zeugengelder, Übersetzungshonorare) begründet der zuständige Amtsgerichtspräsident oder die zuständige Amtsgerichtspräsidentin.
 
-<sup>2</sup> Der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin ist Informationsstelle im Sinne von § 9 des Informations- und Datenschutzgesetzes vom 21. Februar 2001[^3].
+<sup>2</sup> Andere Verpflichtungen bis zum Wert von CHF 300.-- begründet der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin, über diesen Wert hinausgehende Verpflichtungen die Geschäftsleitung.
 
-# 5. Inkrafttreten
+<sup>3</sup> Visa auf Rechnungen für Gutachten und andere Beweismassnahmen leistet der zuständige Gerichtsschreiber oder die zuständige Gerichtsschreiberin oder der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin mit dem zuständigen Amtsgerichtspräsidenten oder der zuständigen Amtsgerichtspräsidentin, beziehungsweise deren Stellvertreter oder Stellvertreterinnen.
 
-###### § 10 Inkrafttreten
+<sup>4</sup> Visa auf den übrigen Rechnungen und Buchungsbelegen leistet ein Kanzleimitarbeiter oder eine Kanzleimitarbeiterin oder ein Gerichtsschreiber oder eine Gerichtsschreiberin mit dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin oder dem geschäftsleitenden Amtsgerichtspräsidenten oder der geschäftsleitenden Amtsgerichtspräsidentin, beziehungsweise deren Stellvertreter oder Stellvertreterinnen.
 
-<sup>1</sup> Dieses Reglement wurde von der Gerichtsverwaltungskommission am 29. August 2006 definitiv genehmigt und tritt am 1. Oktober 2006 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
+<sup>5</sup> Die Geschäftsleitung erlässt zuhanden der Gerichtskasse jeweils aktuelle Listen der Zeichnungsberechtigten für Kreditoren- und Buchungsbelege, Zulagen- und Abzugsmeldungen sowie für deren Freigabe, mitsamt Unterschriftsmustern.
 
-Die Einspruchsfrist ist am 30. November 2005 unbenutzt abgelaufen.
+###### § 10
 
-Publiziert im Amtsblatt vom 8. Dezember 2006.
+<sup>1</sup> Über die Verteilung des LEBO entscheidet der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin nach Rücksprache mit dem anderen Amtsgerichtspräsidenten oder der anderen Amtsgerichtspräsidentin und dem Amtsgerichtsschreiber oder der Amtsgerichtsschreiberin.
 
-GS 101, 127
+# 4. Information der Medien und der Öffentlichkeit
+
+###### § 11
+
+<sup>1</sup> Der im Prozess zuständige Amtsgerichtspräsident oder die zuständige Amtsgerichtspräsidentin entscheidet über die Art und Weise der Information der Medien und der Öffentlichkeit.
+
+<sup>2</sup> Anlaufstelle für Anfragen ist der Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin und der Stellvertreter oder die Stellvertreterin.
+
+<sup>3</sup> Über anderweitige Medieninformationen entscheidet der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin. Er oder sie ist auch Informationsstelle im Sinne des Informations- und Datenschutzgesetzes vom 21. Februar 2011 und stellt die Information gegenüber der Gerichtsverwaltungskommission und gegen innen sicher. Einzelheiten regelt das Richteramt in Richtlinien.
+
+Von der Gerichtsverwaltungskommission am 8. März 2016 genehmigt.
+
+Die Einspruchsfrist ist am 13. Juni 2016 unbenutzt abgelaufen.
+
+Inkrafttreten am 1. Juni 2016.
+
+Publiziert im Amtsblatt vom 17. Juni 2016.
+
+GS 2016, 5
 
 # \* Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 29.08.2006 | 01.10.2006 | Erlass | Erstfassung | GS 101, 127 |
-| 26.04.2011 | 01.07.2011 | § 8 Abs. 1 | geändert | GS 2011,15 |
-| 26.04.2011 | 01.07.2011 | § 8 Abs. 2 | geändert | GS 2011,15 |
-| 26.04.2011 | 01.07.2011 | § 8 Abs. 3 | geändert | GS 2011,15 |
-| 26.04.2011 | 01.07.2011 | § 8 Abs. 4 | eingefügt | GS 2011,15 |
+| 01.07.2015 | 01.06.2016 | Erlass | Erstfassung | GS 2016, 5 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 29.08.2006 | 01.10.2006 | Erstfassung | GS 101, 127 |
-| § 8 Abs. 1 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
-| § 8 Abs. 2 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
-| § 8 Abs. 3 | 26.04.2011 | 01.07.2011 | geändert | GS 2011,15 |
-| § 8 Abs. 4 | 26.04.2011 | 01.07.2011 | eingefügt | GS 2011,15 |
+| Erlass | 01.07.2015 | 01.06.2016 | Erstfassung | GS 2016, 5 |
 
 [^1]: BGS 125.12.
-[^2]: BGS 125.12.
-[^3]: BGS 114.1.
