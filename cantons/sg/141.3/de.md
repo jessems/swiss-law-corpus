@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/80021/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/80028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Februar 2016)
+vom 7. Dezember 1951 (Stand 1. Juni 2016)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -246,12 +246,8 @@ und der Spezialverwaltungen sowie der Staatsschulden;
 4
 
 141.3
-e)
-f)
-
-Salzverwaltung, Stempelverwaltung;
-kantonale Gebäudeversicherungsanstalt, Feuerpolizei und Löschwesen,
-Durchführung der Grundstückschätzung;
+e) Salzverwaltung, Stempelverwaltung;
+f)* Durchführung der Grundstückschätzung;
 g) Personalamt, Versicherungen für das Staatspersonal;
 gbis) Aufsicht über berufliche Vorsorge und Stiftungen;
 h) …
@@ -293,14 +289,14 @@ Sicherheits- und Justizdepartement
 In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
 a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
 abis) …
+b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
+Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
+zugunsten des Staates);
 1
 
 5
 
 141.3
-b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
-Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
-zugunsten des Staates);
 bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
 c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
 d) Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
@@ -319,6 +315,7 @@ hbis) Entschädigungen und Genugtuung nach Opferhilfegesetz;
 hter) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
 i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und Gefängnisse, Bewährungshilfe);
 k) …
+l)* kantonale Gebäudeversicherung, Feuerschutz und Feuerwehrwesen.
 Art. 26bis*
 
 Gesundheitsdepartement
@@ -339,14 +336,14 @@ i) Vorkehren gegen Gesundheitsschädigungen;
 ibis) Veterinärwesen;
 iter) Tierschutz;
 iquater) Hundepolizei;
+k) Forschung im Dienst der Gesundheit;
+l) Heilmittel, Betäubungsmittel und Gifte;
+m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 1
 
 6
 
 141.3
-k) Forschung im Dienst der Gesundheit;
-l) Heilmittel, Betäubungsmittel und Gifte;
-m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 n) Gerichtsmedizin;
 o) Krankenversicherung.
 Art. 27*
@@ -385,10 +382,6 @@ Art. 33*
 
 …
 
-7
-
-141.3
-
 IV. Staatskanzlei
 Art. 34*
 
@@ -412,6 +405,15 @@ b) im Besonderen
 
 Der Staatskanzlei obliegt insbesondere:
 a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrund der Departementalanträge;
+1
+
+5
+
+Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
+
+7
+
+141.3
 b) die Ausfertigung der Protokolle der Regierungssitzungen;
 c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen und
 Medienorientierungen sowie über den Internet-Auftritt des Kantons;
@@ -426,8 +428,6 @@ equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
 f) die Drucksachen- und Büromaterialverwaltung;
 g) die Beglaubigung von Unterschriften;
 h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
-1
-
 Art. 36*
 
 Materialzentrale
@@ -442,25 +442,22 @@ Politische Rechte
 Die Staatskanzlei vollzieht die eidgenössische und kantonale Gesetzgebung über
 die politischen Rechte. Ihr obliegt insbesondere:
 a) die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
-1
-
-5
-
-8
-
-Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
-
-141.3
 b) die Führung des kantonalen Stimmregisters für Auslandschweizerinnen und
 Auslandschweizer;
 c) die Entgegennahme und Prüfung des Zustandekommens von kantonalen Referendums- und Initiativbegehren;
 d) die Beratung und Wissensvermittlung im Bereich politischer Rechte.
+1
+
 Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewiesenen Aufgaben. Ausgenommen sind Beschwerdeverfahren.
 2
 
 Art. 37*
 
+8
+
 …
+
+141.3
 
 V. Schlussbestimmung
 Art. 38
@@ -515,12 +512,12 @@ Art. 23
 Art. 23bis
 Art. 23bis
 Art. 24
+Art. 24, Abs. 1, f)
 Art. 25
 Art. 25, Abs. 1, e)
 Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
 Art. 26
-Art. 26bis
 
 10
 
@@ -561,8 +558,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 
 nGS-Fundstelle
@@ -592,19 +589,19 @@ GS 20, 74
 42–101
 42–101
 46–8
-48–38
 48–47
+48–38
 2014-045
 42–101
 7, 57
 33–1
 42–101
+2016-055
 42–101
 2016-033
 2016-033
 2016-033
 46–46
-46–95
 
 Erlassdatum
 07.12.1951
@@ -640,12 +637,12 @@ Erlassdatum
 01.04.1970
 16.12.1997
 30.10.2007
+17.05.2016
 30.10.2007
 15.12.2015
 15.12.2015
 15.12.2015
 23.11.2010
-21.06.2011
 
 Vollzugsbeginn
 01.01.1952
@@ -681,15 +678,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 keine Angabe
 01.02.2016
 01.02.2016
 01.02.2016
-keine Angabe
 keine Angabe
 
 141.3
 Bestimmung
+Art. 26, Abs. 1, l)
+Art. 26bis
 Art. 27
 Art. 28
 Art. 29
@@ -704,6 +703,8 @@ Art. 36bis
 Art. 37
 
 Änderungstyp
+eingefügt
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -718,6 +719,8 @@ eingefügt
 aufgehoben
 
 nGS-Fundstelle
+2016-055
+46–95
 9, 881
 42–101
 32–38
@@ -732,6 +735,8 @@ nGS-Fundstelle
 32-38
 
 Erlassdatum
+17.05.2016
+21.06.2011
 17.12.1974
 30.10.2007
 05.05.1997
@@ -746,6 +751,8 @@ Erlassdatum
 05.05.1997
 
 Vollzugsbeginn
+01.06.2016
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -784,15 +791,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
 7, 57
 9, 881
-32–38
-32–38
 32–38
 32–38
 32–38
@@ -841,13 +844,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -897,13 +896,13 @@ Art. 18
 Art. 19
 Art. 29
 Art. 30
-Art. 31
-Art. 32
 
 11
 
 141.3
 Erlassdatum
+05.05.1997
+05.05.1997
 05.05.1997
 05.05.1997
 16.12.1997
@@ -929,6 +928,8 @@ Erlassdatum
 15.12.2015
 15.12.2015
 15.12.2015
+17.05.2016
+17.05.2016
 
 12
 
@@ -946,6 +947,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
@@ -958,8 +961,12 @@ keine Angabe
 01.02.2016
 01.02.2016
 01.02.2016
+01.06.2016
+01.06.2016
 
 Bestimmung
+Art. 31
+Art. 32
 Art. 33
 Art. 37
 Erlasstitel
@@ -985,10 +992,14 @@ Art. 36bis
 Art. 25, Abs. 1, e)
 Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
+Art. 24, Abs. 1, f)
+Art. 26, Abs. 1, l)
 
 Änderungstyp
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1012,8 +1023,12 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 
 nGS-Fundstelle
+32–38
+32–38
 32–38
 32-38
 33–1
@@ -1032,10 +1047,12 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–38
 48–47
+48–38
 2014-045
 2014-045
 2016-033
 2016-033
 2016-033
+2016-055
+2016-055
