@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.11"
 title: "Verordnung über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65997/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/65999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12790"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den Natur- und Landschaftsschutz
 (Naturschutzverordnung)
-vom 30. März 1990 (Stand 1. Januar 2008)
+vom 30. März 1990 (Stand 1. Juni 2016)
 Der Kantonsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 18 bis 23 und Artikel 25 des Bundesgesetzes über den
 Natur- und Heimatschutz (NHG) vom 1. Juli 19661), Artikel 31 und Artikel 72 der Kantonsverfassung vom 19. Mai 19682) sowie auf Artikel 132
@@ -399,7 +399,7 @@ Schutzmassnahmen im Waldareal
 1
 
 Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal
-gemäss Waldgesetzgebung10) werden im Rahmen der Waldentwicklungspläne geregelt und über Betriebspläne umgesetzt.
+gemäss Waldgesetzgebung10) werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. *
 Art. 21 *
 
 Beiträge
@@ -787,7 +787,12 @@ September 1994 (OGS 1995, 23),
 - den Nachtrag vom 25. Oktober 2007, in Kraft seit 15. Dezember 2007
 (OGS 2007, 69),
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA)
-vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38)
+vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales
+Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage
+des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom
+28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS
+2016, 22)
 
 15
 
@@ -838,6 +843,7 @@ Fundstelle
 25.10.2007
 25.10.2007
 25.10.2007
+10.03.2016
 
 01.01.1991
 01.09.1994
@@ -873,6 +879,7 @@ Fundstelle
 15.12.2007
 15.12.2007
 15.12.2007
+01.06.2016
 
 Erlass
 Art. 19
@@ -908,6 +915,7 @@ Art. 22
 Art. 28 Abs. 4
 Art. 35
 Art. 37 Abs. 1
+Art. 20 Abs. 1
 
 Erstfassung
 Titel geändert
@@ -943,6 +951,7 @@ totalrevidiert
 geändert
 totalrevidiert
 aufgehoben
+geändert
 
 OGS 1991, 4
 OGS 1995, 23
@@ -978,6 +987,7 @@ OGs 2007, 69
 OGs 2007, 69
 OGs 2007, 69
 OGs 2007, 69
+OGS 2016, 16
 
 16
 
@@ -1011,6 +1021,7 @@ Art. 19 Abs. 1
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20
+Art. 20 Abs. 1
 Art. 21
 Art. 21 Abs. 2
 Art. 21 Abs. 5
@@ -1046,6 +1057,7 @@ Art. 38
 07.07.1994
 07.07.1994
 25.10.2007
+10.03.2016
 29.06.2007
 25.10.2007
 25.10.2007
@@ -1081,6 +1093,7 @@ Art. 38
 01.09.1994
 01.09.1994
 15.12.2007
+01.06.2016
 01.01.2008
 15.12.2007
 15.12.2007
@@ -1116,6 +1129,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 geändert
 eingefügt
@@ -1151,6 +1165,7 @@ OGS 1995, 23
 OGS 1995, 23
 OGs 1995, 23
 OGS 2007, 69
+OGS 2016, 16
 OGS 2007, 38
 OGS 2007, 69
 OGS 2007, 69
