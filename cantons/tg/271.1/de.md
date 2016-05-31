@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271.1"
 title: "Gesetz über die Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/92868/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/184496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18516"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 271.1
 
 Gesetz über die Zivil- und Strafrechtspflege (ZSRG)
-vom 17. Juni 2009 (Stand 1. Januar 2013)
+vom 17. Juni 2009 (Stand 1. Juni 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -35,7 +35,7 @@ aus. Regierungsrat und Obergericht erstatten ihm jährlich Bericht.
 Nebenamtliche Tätigkeit
 1 Mit Ausnahme der Ersatzmitglieder des Obergerichtes, der nebenamtlichen Mitglieder des Zwangsmassnahmengerichtes und der Mitglieder, Ersatzmitglieder sowie
 Mitarbeiterinnen und Mitarbeiter der Schlichtungsbehörden dürfen Mitglieder und
-Ersatzmitglieder sowie Mitarbeiterinnen und Mitarbeiter der in diesem Gesetz ge nannten Behörden keine berufsmässige Tätigkeit als Anwältin oder Anwalt ausüben.
+Ersatzmitglieder sowie Mitarbeiterinnen und Mitarbeiter der in diesem Gesetz genannten Behörden keine berufsmässige Tätigkeit als Anwältin oder Anwalt ausüben.
 2 Den nebenamtlichen Mitgliedern des Zwangsmassnahmengerichtes ist die Vertretung von Parteien in Verfahren, welche in die Zuständigkeit der Strafverfolgungsbehörden und der Strafgerichte des Kantons fallen, untersagt.
 3 Den Mitarbeiterinnen und Mitarbeitern des Betreibungs- und Konkurswesens ist
 jede private Geschäftsführung für Schuldnerinnen oder Schuldner oder deren Gläubigerinnen oder Gläubiger untersagt.
@@ -45,15 +45,18 @@ jede private Geschäftsführung für Schuldnerinnen oder Schuldner oder deren Gl
 1
 
 271.1
+§ 4
 
 Zivil- und Strafrechtspflege (ZSRG)
 
-§ 4
 Nebenbeschäftigung
-1 Die Nebenbeschäftigung von Berufsrichterinnen und Berufsrichtern bedarf einer
+
+Die Nebenbeschäftigung von Berufsrichterinnen und Berufsrichtern bedarf einer
 Bewilligung des Obergerichtes, wenn damit ein wesentlicher Nebenerwerb erzielt
 wird. Nebenbeschäftigungen dürfen die Aufgabenerfüllung nicht beeinträchtigen
 und keine Interessenkollision zur Folge haben.
+1
+
 § 5
 Besetzung der Gerichte und Beratung
 1 Mit Ausnahme des Zwangsmassnahmengerichtes wählt jedes Gericht eine Vizepräsidentin oder einen Vizepräsidenten und stellt die Gerichtsschreiberinnen oder Gerichtsschreiber an.
@@ -69,8 +72,8 @@ Stillschweigen zu bewahren.
 Besondere Zusammensetzung
 1 Bei der Beurteilung von Straftaten gegen die sexuelle Integrität müssen in einem
 Kollegialgericht beide Geschlechter vertreten sein.
-2 Bei der Beurteilung familienrechtlicher Streitigkeiten müssen in einem Kollegial gericht auf Verlangen einer Partei beide Geschlechter vertreten sein.
-3 Nötigenfalls bestimmt das Obergericht ein Mitglied aus einem anderen Bezirksge richt als ausserordentliches Ersatzmitglied. Das Obergericht wird bei Bedarf durch
+2 Bei der Beurteilung familienrechtlicher Streitigkeiten müssen in einem Kollegialgericht auf Verlangen einer Partei beide Geschlechter vertreten sein.
+3 Nötigenfalls bestimmt das Obergericht ein Mitglied aus einem anderen Bezirksgericht als ausserordentliches Ersatzmitglied. Das Obergericht wird bei Bedarf durch
 ein Mitglied eines Bezirksgerichtes ergänzt.
 § 7
 Gerichtsschreiberin oder Gerichtsschreiber
@@ -83,11 +86,15 @@ Stimme. Sie können auch im summarischen Verfahren beigezogen werden.
 
 Zivil- und Strafrechtspflege (ZSRG)
 
+§ 8
+
 271.1
 
-§ 8
 Personal
-1 Das Präsidium jedes Gerichtes stellt in Absprache mit dem Personalamt die Mitarbeiterinnen oder Mitarbeiter an und ordnet deren Funktionen.
+
+Das Präsidium jedes Gerichtes stellt in Absprache mit dem Personalamt die Mitarbeiterinnen oder Mitarbeiter an und ordnet deren Funktionen.
+1
+
 § 9
 Abschreibungsentscheide
 1 Ist für die Beurteilung ein Kollegialgericht zuständig, trifft die oder der Vorsitzende den prozesserledigenden Entscheid bei Rückzug oder Anerkennung der Klage,
@@ -126,10 +133,10 @@ Zivil- und Strafrechtspflege (ZSRG)
 2.1. Schlichtungsbehörden
 § 15
 Friedensrichterin oder Friedensrichter
-1 Die Bezirke sind in Friedensrichterkreise eingeteilt. Jeder Kreis hat eine Friedensrichterin oder einen Friedensrichter. Die Friedensrichterin oder der Friedensrichter
-kann in mehreren Kreisen tätig sein.
-2 Die örtliche Zuständigkeit richtet sich nach dem Anhang zu diesem Gesetz.
-3 Das Obergericht regelt die Stellvertretung.
+1 Jeder Bezirk hat eine Friedensrichterin oder einen Friedensrichter. Sie oder er kann
+in mehreren Bezirken tätig sein und ist administrativ dem Betreibungsamt angegliedert. *
+2 … *
+3 Das Obergericht regelt die Stellvertretung und die Wählbarkeitsvoraussetzungen. *
 4 Ein Mitglied oder Ersatzmitglied eines Bezirksgerichtes oder des Obergerichtes
 kann nicht Friedensrichterin oder Friedensrichter sein.
 5 Die Friedensrichterinnen und Friedensrichter stehen unter der Aufsicht der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten und der Oberaufsicht
@@ -142,14 +149,15 @@ Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO)1).
 § 17
 Schlichtungsbehörde in Mietsachen
 1 Die Politischen Gemeinden bezeichnen eine Schlichtungsbehörde im Sinne von
-Artikel 274a des Obligationenrechts (OR)2) und tragen deren Kosten. Mehrere Gemeinden innerhalb des Bezirks können sich zur Führung einer gemeinsamen
+Artikel 274a des Obligationenrechts (OR)2) und tragen deren Kosten. Mehrere
+Gemeinden innerhalb des Bezirks können sich zur Führung einer gemeinsamen
 Schlichtungsbehörde zusammenschliessen.
 2 Die Schlichtungsbehörde besteht aus einer Präsidentin oder einem Präsidenten,
 zwei weiteren Mitgliedern, zwei Ersatzmitgliedern und einer Aktuarin oder einem
 Aktuar, wobei auf eine paritätische Vertretung im Sinne der ZPO zu achten ist.
 3 Die Schlichtungsbehörde steht unter der Aufsicht der Bezirksgerichtspräsidentin
 oder des Bezirksgerichtspräsidenten und der Oberaufsicht des Obergerichtes.
-4 Das Obergericht regelt Organisation und Verfahren durch Verordnung. Der Regie rungsrat bezeichnet das für die Formulargenehmigung im Sinne von Artikel 266l Absatz 2 und 269d Absatz 1 OR zuständige Departement.
+4 Das Obergericht regelt Organisation und Verfahren durch Verordnung. Der Regierungsrat bezeichnet das für die Formulargenehmigung im Sinne von Artikel 266l Absatz 2 und 269d Absatz 1 OR zuständige Departement.
 
 1)
 2)
@@ -161,11 +169,13 @@ SR 220
 
 Zivil- und Strafrechtspflege (ZSRG)
 
+§ 18
+
 271.1
 
-§ 18
 Schlichtungsbehörde gemäss Gleichstellungsgesetz
-1 Der Regierungsrat wählt eine kantonale Schlichtungsstelle gemäss Bundesgesetz
+
+Der Regierungsrat wählt eine kantonale Schlichtungsstelle gemäss Bundesgesetz
 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) 3).
 2 Die Schlichtungsbehörde besteht aus einer Präsidentin oder einem Präsidenten,
 zwei weiteren Mitgliedern und zwei Ersatzmitgliedern, wobei auf eine paritätische
@@ -173,12 +183,15 @@ Vertretung im Sinne der ZPO zu achten ist. Auf Gesuch der klagenden Partei tagt 
 bei Diskriminierung durch sexuelle Belästigung in Einerbesetzung. Im Einverständnis der Parteien kann sie auch in den übrigen Fällen in Einerbesetzung tagen.
 3 Die Schlichtungsbehörde steht unter der Aufsicht des Obergerichtes. Dieses regelt
 Organisation und Verfahren durch Verordnung.
+1
 
 2.2. Bezirksgerichte
 § 19
 Zusammensetzung, Organisation
 1 Jedes Bezirksgericht besteht aus einer Berufsrichterin als Präsidentin oder einem
-Berufsrichter als Präsident, einer Berufsrichterin als Vizepräsidentin oder einem Berufsrichter als Vizepräsident und mindestens einer weiteren Berufsrichterin oder einem weiteren Berufsrichter sowie nebenamtlichen Mitgliedern und Ersatzmitgliedern.
+Berufsrichter als Präsident, einer Berufsrichterin als Vizepräsidentin oder einem
+Berufsrichter als Vizepräsident und mindestens einer weiteren Berufsrichterin oder
+einem weiteren Berufsrichter sowie nebenamtlichen Mitgliedern und Ersatzmitgliedern.
 2 Das Obergericht legt die Zahl der Berufsrichterinnen oder Berufsrichter sowie der
 nebenamtlichen Mitglieder und Ersatzmitglieder der Bezirksgerichte durch Verordnung fest.
 3 Die einzelnen Behördenmitglieder werden mit Ausnahme der Vizepräsidentin oder
@@ -207,7 +220,7 @@ Vollstreckungsrichter, entscheiden über vorsorgliche Massnahmen, leisten Rechts
 
 § 21
 Kollegialgericht
-1 Die Bezirksgerichte entscheiden in Fünferbesetzung in allen Strafsachen, in wel chen die zuständige Staatsanwaltschaft eine Freiheitsstrafe von über drei Jahren,
+1 Die Bezirksgerichte entscheiden in Fünferbesetzung in allen Strafsachen, in welchen die zuständige Staatsanwaltschaft eine Freiheitsstrafe von über drei Jahren,
 eine Verwahrung nach Artikel 64 StGB1), eine Behandlung nach Artikel 59 Absatz 3
 StGB oder bei gleichzeitig zu widerrufenden bedingten Sanktionen einen Freiheitsentzug von mehr als drei Jahren beantragt.
 2 In allen übrigen Fällen entscheiden die Bezirksgerichte in einer Dreierbesetzung.
@@ -225,7 +238,7 @@ Ausstand wahren, dass eine genügende Besetzung auch unter Zuzug der Ersatzmitgl
 § 23
 Zusammensetzung, Ersatzgericht
 1 Das Zwangsmassnahmengericht besteht aus einer Berufsrichterin als Präsidentin
-oder einem Berufsrichter als Präsident sowie zwei bis drei nebenamtlichen Mitglie dern, die als Einzelrichterin oder Einzelrichter tätig sind.
+oder einem Berufsrichter als Präsident sowie zwei bis drei nebenamtlichen Mitgliedern, die als Einzelrichterin oder Einzelrichter tätig sind.
 
 1)
 2)
@@ -250,8 +263,9 @@ Geschäftsordnung
 2.4. Obergericht
 § 25
 Zusammensetzung, Organisation
-1 Das Obergericht besteht aus einer Berufsrichterin als Präsidentin oder einem Berufsrichter als Präsident, einer Berufsrichterin als Vizepräsidentin oder einem Berufsrichter als Vizepräsident und drei bis vier Berufsrichterinnen oder Berufsrichtern
-sowie drei bis vier Ersatzmitgliedern.
+1 Das Obergericht besteht aus einer Berufsrichterin als Präsidentin oder einem
+Berufsrichter als Präsident, einer Berufsrichterin als Vizepräsidentin oder einem
+Berufsrichter als Vizepräsident und drei bis vier Berufsrichterinnen oder Berufsrichtern sowie drei bis vier Ersatzmitgliedern.
 2 Müssen so viele Mitglieder oder Ersatzmitglieder den Ausstand wahren, dass eine
 genügende Besetzung des Gerichtes nicht mehr möglich ist, werden unbeteiligte Präsidentinnen oder Präsidenten oder Vizepräsidentinnen oder Vizepräsidenten der Bezirksgerichte zugezogen.
 3 Das Obergericht regelt in einer Geschäftsordnung die Aufgabenverteilung und die
@@ -318,7 +332,8 @@ der Strafverfolgung und vertritt die Strafverfolgungsbehörden nach aussen.
 § 31
 Zuständigkeiten
 1 Die Generalstaatsanwaltschaft behandelt interkantonale sowie internationale Gerichtsstandskonflikte. Sie ist zuständig für die internationale Rechtshilfe.
-2 Die Generalstaatsanwaltschaft führt in der Regel die Strafuntersuchung bei Wirtschaftsstraftaten und organisierter Kriminalität.
+2 Die Generalstaatsanwaltschaft führt in der Regel die Strafuntersuchung bei
+Wirtschaftsstraftaten und organisierter Kriminalität.
 
 3.3. Staatsanwaltschaften
 § 32
@@ -359,7 +374,9 @@ Nachzahlung
 1 Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig,
 ob Parteien, denen die unentgeltliche Rechtspflege bewilligt worden ist, zur Nachzahlung im Sinne von Artikel 123 ZPO verpflichtet werden können. Die Zivilgerichte und die Kindes- und Erwachsenenschutzbehörden (KESB) teilen entsprechende
 rechtskräftige Entscheide dieser Stelle mit.
-2 Die Parteien haben ihre Einkommens- und Vermögensverhältnisse umfassend darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung erforderlich ist.
+2 Die Parteien haben ihre Einkommens- und Vermögensverhältnisse umfassend darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der
+Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung
+erforderlich ist.
 3 Leistet eine Person die entsprechende Nachzahlung nicht freiwillig, erlässt die besondere, der Finanzverwaltung angegliederte Stelle nach Anhörung der Partei einen
 Nachzahlungsentscheid.
 § 37
@@ -372,12 +389,15 @@ Ersatzvornahmen zur Urteilsvollstreckung sowie für die Durchsetzung von Beweisa
 
 Zivil- und Strafrechtspflege (ZSRG)
 
+§ 38
+
 271.1
 
-§ 38
 Gerichtliches Verbot
-1 Bei Widerhandlungen gegen ein gerichtliches Verbot werden die Bussen durch die
+
+Bei Widerhandlungen gegen ein gerichtliches Verbot werden die Bussen durch die
 zuständige Staatsanwaltschaft verhängt.
+1
 
 5. Besondere Bestimmungen für den Strafprozess
 § 39
@@ -385,17 +405,17 @@ Kantonales Strafrecht
 1 Die Vorschriften der Strafprozessordnung, der Jugendstrafprozessordnung und dieses Gesetzes sind auch auf das kantonale Strafrecht anwendbar.
 § 40
 Anzeigepflichten
-1 Behörden und Mitarbeiterinnen oder Mitarbeiter, denen im Amt eine schwerwiegende Straftat bekannt wird, sind zur Anzeige verpflichtet. Bei Kindsmisshandlun gen ist statt der Anzeige die Benachrichtigung der zuständigen Fachstelle zulässig.
+1 Behörden und Mitarbeiterinnen oder Mitarbeiter, denen im Amt eine schwerwiegende Straftat bekannt wird, sind zur Anzeige verpflichtet. Bei Kindsmisshandlungen ist statt der Anzeige die Benachrichtigung der zuständigen Fachstelle zulässig.
 Diese entscheidet, ob und zu welchem Zeitpunkt Anzeige erstattet wird.
 2 Die Angehörigen des Polizeikorps, mit Ausnahme jener, die in der Fachstelle für
 Häusliche Gewalt arbeiten, sind zur Anzeige aller Straftaten verpflichtet. Kindsmisshandlungen sind anzuzeigen oder der zuständigen Fachstelle zu melden.
 3 Weitergehende Anzeigepflichten aufgrund anderer Gesetze bleiben vorbehalten.
 4 Die Anzeigepflicht entfällt, wenn der Amtsperson im Strafverfahren gegen die Täterin oder den Täter gestützt auf die Schweizerische Strafprozessordnung (Strafprozessordnung, StPO)1) ein Zeugnisverweigerungsrecht zusteht.
-§ 41 *
+§ 41
 Antragsrecht der Behörden
 1 Beim Tatbestand der Vernachlässigung von Unterhaltspflichten nach Artikel 217
 des Schweizerischen Strafgesetzbuches (StGB) 2) steht das Antragsrecht auch den
-Kindes- und Erwachsenenschutzbehörden sowie den Fürsorgebehörden zu.
+Kindes- und Erwachsenenschutzbehörden sowie den Fürsorgebehörden zu. *
 § 42
 Mitteilung an eine Behörde
 1 Ergibt ein Strafverfahren, dass andere als strafrechtliche Massnahmen notwendig
@@ -410,14 +430,17 @@ SR 311.0
 11
 
 271.1
+§ 43
 
 Zivil- und Strafrechtspflege (ZSRG)
 
-§ 43
 Rechte und Pflichten einer inhaftierten Person
-1 Die Rechte und Pflichten einer inhaftierten Person richten sich nach den Vorschriften des Konkordates der ostschweizerischen Kantone über den Vollzug von Strafen
-und Massnahmen (Strafvollzugskonkordat) 1), dem Einführungsgesetz zum Schweizerischen Strafrecht (EG StGB) 2) und den Ausführungsbestimmungen über den Justizvollzug.
+
+Die Rechte und Pflichten einer inhaftierten Person richten sich nach den Vorschriften des Konkordates der ostschweizerischen Kantone über den Vollzug von Strafen
+und Massnahmen (Strafvollzugskonkordat)1), dem Einführungsgesetz zum Schweizerischen Strafrecht (EG StGB)2) und den Ausführungsbestimmungen über den Justizvollzug.
 2 Der vorzeitige Straf- oder Massnahmenvollzug bedarf der Zustimmung der Strafvollzugsbehörden.
+1
+
 § 44
 Belohnung
 1 Die Generalstaatsanwaltschaft kann für die Mithilfe der Öffentlichkeit bei der
@@ -449,17 +472,23 @@ Schutz des Berufsgeheimnisses
 
 Zivil- und Strafrechtspflege (ZSRG)
 
+§ 49 *
+
 271.1
 
-§ 49 *
 Rückerstattung von Entschädigungen
-1 Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig,
+
+Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig,
 ob Parteien, denen als beschuldigte Person die amtliche Verteidigung oder als Privatklägerschaft die unentgeltliche Rechtspflege bewilligt worden ist, zur Rückerstattung im Sinne von Artikel 135 Absatz 4 Buchstabe a und Artikel 138 Absatz 1 StPO
 verpflichtet werden können. Die Strafbehörden teilen entsprechende rechtskräftige
 Entscheide dieser Stelle mit.
-2 Die Parteien haben ihre Einkommens- und Vermögensverhältnisse umfassend darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung erforderlich ist.
+2 Die Parteien haben ihre Einkommens- und Vermögensverhältnisse umfassend darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der
+Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung
+erforderlich ist.
 3 Leistet eine Partei die entsprechende Nachzahlung nicht freiwillig, erlässt die besondere, der Finanzverwaltung angegliederte Stelle nach Anhörung der Partei einen
 Entscheid über die Rückerstattung von Entschädigungen.
+1
+
 § 50
 Entschädigung von Sachverständigen
 1 Über die Entschädigung einer oder eines Sachverständigen entscheidet jene Behörde, welche den Auftrag erteilt hat.
@@ -485,15 +514,18 @@ SR 312.5
 13
 
 271.1
+§ 53
 
 Zivil- und Strafrechtspflege (ZSRG)
 
-§ 53
 Richterliche Zuständigkeit
-1 Das zuständige Strafgericht beurteilt Entschädigungs- und Genugtuungsansprüche
+
+Das zuständige Strafgericht beurteilt Entschädigungs- und Genugtuungsansprüche
 gemäss Artikel 19 bis 23 OHG. Es ist zuständig für den Entscheid nach Artikel 73 Absatz 3 StGB. Ist in der Strafsache eine Staatsanwaltschaft oder die Jugendanwaltschaft zuständig, entscheidet die Einzelrichterin oder der Einzelrichter des
 Bezirksgerichtes.
 2 Über Ansprüche nach Artikel 21 OHG entscheidet die Einzelrichterin oder der Einzelrichter des Bezirksgerichtes nach den Bestimmungen über das summarische Verfahren gemäss ZPO.
+1
+
 § 54
 Departementale Zuständigkeit
 1 Das zuständige Departement beurteilt Begehren um Soforthilfe und längerfristige
@@ -505,7 +537,8 @@ Zuständigkeit
 1 Der Grosse Rat und seine Justizkommission sind Begnadigungsbehörden.
 § 56
 Begnadigungsverfahren
-1 Die Begnadigungsgesuche sind beim zuständigen Departement zuhanden des Grossen Rates einzureichen.
+1 Die Begnadigungsgesuche sind beim zuständigen Departement zuhanden des
+Grossen Rates einzureichen.
 2 Das Gesuch hemmt den Vollzug des rechtskräftigen Urteils nicht. Das Departement kann aus wichtigen Gründen den Vollzug aufschieben oder unterbrechen.
 3 Das Departement macht die erforderlichen Erhebungen und überweist das Gesuch
 der Justizkommission. Diese stellt bei Freiheitsstrafen von über fünf Jahren Antrag
@@ -515,8 +548,8 @@ an den Grossen Rat; bei anderen Strafen entscheidet sie selbst.
 8. Betreibungs- und Konkurswesen
 § 57
 Betreibungsamt
-1 Die Friedensrichterin oder der Friedensrichter führt das Betreibungsamt.
-2 Der Regierungsrat regelt nach Anhörung des Obergerichtes die fachlichen Voraussetzungen. Das Obergericht regelt die Stellvertretung.
+1 Jeder Bezirk hat ein Betreibungsamt. Die Betreibungsämter können Aussenstellen
+führen. *
 
 14
 
@@ -524,9 +557,15 @@ Zivil- und Strafrechtspflege (ZSRG)
 
 271.1
 
+Der Regierungsrat regelt nach Anhörung des Obergerichtes die fachlichen Voraussetzungen für die Führung eines Betreibungsamtes und bestimmt die Aussenstellen
+sowie deren Kompetenzen. *
+3 Das Obergericht regelt die Stellvertretung. *
+2
+
 § 58
 Konkursamt, Betreibungsinspektorat
-1 Das kantonale Konkursamt und Betreibungsinspektorat ist zuständig für die Durchführung der Konkurse. Die Amtsleiterin oder der Amtsleiter wird vom Regierungsrat nach Anhörung des Obergerichtes angestellt.
+1 Das kantonale Konkursamt und Betreibungsinspektorat ist zuständig für die Durchführung der Konkurse. Die Amtsleiterin oder der Amtsleiter wird vom Regierungsrat
+nach Anhörung des Obergerichtes angestellt.
 § 59
 Fachaufsicht
 1 Die Einzelrichterinnen oder Einzelrichter des Bezirksgerichtes sind untere Aufsichtsbehörde in Schuldbetreibungssachen.
@@ -547,7 +586,6 @@ Neue Zuständigkeiten bei Strafuntersuchungen
 Kantonalen Untersuchungsrichteramt und der Jugendanwaltschaft oder der Staatsanwaltschaft hängigen Verfahren werden von den nach diesem Gesetz zuständigen Behörden übernommen. Die Generalstaatsanwaltschaft regelt die Einzelheiten.
 2 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes beim Präsidium der Anklagekammer hängigen Verfahren werden vom Zwangsmassnahmengericht weitergeführt.
 3 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bei der Anklagekammer hängigen Beschwerdeverfahren werden vom Obergericht weitergeführt.
-4 Bei der Anklagekammer pendente Entschädigungsbegehren werden dem zuständigen Bezirksgericht zugewiesen.
 
 1)
 
@@ -558,6 +596,9 @@ SR 281.1
 271.1
 
 Zivil- und Strafrechtspflege (ZSRG)
+
+Bei der Anklagekammer pendente Entschädigungsbegehren werden dem zuständigen Bezirksgericht zugewiesen.
+4
 
 § 63
 Neue Zuständigkeiten bei Gerichtsverfahren
@@ -606,207 +647,73 @@ Zivil- und Strafrechtspflege (ZSRG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 15 Abs. 3
 § 36
 § 37 Abs. 2
-§ 41
+§ 41 Abs. 1
 § 49
+§ 57 Abs. 1
+§ 57 Abs. 2
+§ 57 Abs. 3
+Anhang 1
 
 Beschluss
+17.06.2009
+22.04.2015
+22.04.2015
+22.04.2015
 29.08.2012
 29.02.2012
 29.02.2012
 29.08.2012
+22.04.2015
+22.04.2015
+22.04.2015
+22.04.2015
 
 Inkrafttreten
+01.01.2011
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 
 Änderung
+Erstfassung
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Amtsblatt
+keine Angabe
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
 ABl. 36/2012
 ABl. 10/2012
 ABl. 10/2012
 ABl. 36/2012
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
+ABl. 18/2015
 
 17
-
-271.1
-
-Anhang: Friedensrichter- und Betreibungskreise
-
-Bezirk
-
-Kreise
-
-Politische Gemeinden
-
-Arbon
-
-Arbon
-
-Arbon
-Egnach
-Roggwil
-Horn
-
-Romanshorn
-
-Romanshorn
-Uttwil
-Salmsach
-Hefenhofen
-Kesswil
-Dozwil
-Sommeri
-
-Amriswil
-
-Amriswil
-
-Frauenfeld
-
-Frauenfeld
-Gachnang
-Matzingen
-Stettfurt
-
-Steckborn
-
-Steckborn
-Eschenz
-Wagenhausen
-Homburg
-Berlingen
-Mammern
-
-Felben-Wellhausen
-
-Felben-Wellhausen
-Thundorf
-Warth-Weiningen
-Uesslingen-Buch
-Neunforn
-Hüttlingen
-
-Frauenfeld
-
-1
-
-271.1
-Bezirk
-
-Kreuzlingen
-
-Münchwilen
-
-2
-
-Kreise
-
-Politische Gemeinden
-
-Müllheim
-
-Müllheim
-Pfyn
-Hüttwilen
-Herdern
-
-Diessenhofen
-
-Diessenhofen
-Basadingen-Schlattingen
-Schlatt
-
-Kreuzlingen
-
-Kreuzlingen
-Münsterlingen
-Bottighofen
-
-Tägerwilen
-
-Tägerwilen
-Ermatingen
-Salenstein
-Wäldi
-Raperswilen
-Gottlieben
-
-Kemmental
-
-Kemmental
-Altnau
-Güttingen
-Lengwil
-Langrickenbach
-
-Aadorf
-
-Aadorf
-Münchwilen
-Wängi
-Tobel-Tägerschen
-Bichelsee-Balterswil
-Lommis
-Bettwiesen
-Braunau
-
-Sirnach
-
-Sirnach
-Eschlikon
-Fischingen
-Rickenbach
-Wilen
-
-271.1
-Bezirk
-
-Kreise
-
-Politische Gemeinden
-
-Weinfelden
-
-Märstetten
-
-Märstetten
-Affeltrangen
-Wigoltingen
-Bussnang
-Amlikon-Bissegg
-
-Bischofszell
-
-Bischofszell
-Zihlschlacht-Sitterdorf
-Hauptwil-Gottshaus
-Hohentannen
-
-Weinfelden
-
-Weinfelden
-
-Sulgen
-
-Sulgen
-Kradolf-Schönenberg
-Erlen
-
-Bürglen
-
-Bürglen
-Berg
-Birwinken
-Wuppenau
-Schönholzerswilen
-
-3
