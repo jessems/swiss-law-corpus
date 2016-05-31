@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/79357/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/79364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Mai 2016)
+vom 4. Januar 2011 (Stand 1. Juni 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -162,6 +162,8 @@ Anhang 3
 Anhang 3
 Anhang 4
 Anhang 5
+Anhang 5
+Anhang 7
 Anhang 7
 
 Änderungstyp
@@ -176,6 +178,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -188,7 +192,9 @@ nGS-Fundstelle
 2016-056
 2015-020
 2015-019
+2016-055
 2013-016
+2016-055
 
 Erlassdatum
 04.01.2011
@@ -201,7 +207,9 @@ Erlassdatum
 19.04.2016
 03.02.2015
 27.01.2015
+17.05.2016
 08.10.2013
+17.05.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -214,7 +222,9 @@ Vollzugsbeginn
 01.05.2016
 01.01.2015
 01.01.2015
+01.06.2016
 01.11.2013
+01.06.2016
 
 Änderungstyp
 Grunderlass
@@ -228,6 +238,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -241,6 +253,8 @@ nGS-Fundstelle
 2016-001
 2016-025
 2016-056
+2016-055
+2016-055
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -255,6 +269,8 @@ Erlassdatum
 08.12.2015
 15.12.2015
 19.04.2016
+17.05.2016
+17.05.2016
 
 4
 
@@ -270,6 +286,8 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.05.2016
+01.06.2016
+01.06.2016
 
 Bestimmung
 Erlass
@@ -283,6 +301,8 @@ Anhang 4
 Anhang 2
 Anhang 3
 Anhang 3
+Anhang 5
+Anhang 7
 
 141.41
 Anhang
@@ -4148,51 +4168,29 @@ Schenkungssteuern, Fachfrau
 oder Fachmann für
 Inventarisationen
 
-FD.B.03.01
+FD.B.03.01 14 …
 
-Amt für
-Feuerschutz
+…
 
-Brandschutztechnische Bewilligungen (Bauten,
-Nutzungsänderungen, Grossanlässe,
-Betriebsbewilligungen)
+…
 
-Art. 16 Abs. 1
-und Art. 18 des
-Gesetzes über
-den Feuerschutz;
-Art. 14 und 14bis
-der Vollzugsverordnung zum
-Gesetz über
-den Feuerschutz
+…
 
-Leiterin oder Leiter
-der Abteilung
-Brandschutz oder
-Bereichsleiterin
-oder Bereichsleiter
-technischer
-Brandschutz
+FD.B.03.02 15
 
-FD.B.03.02
+…
 
-Amt für
-Feuerschutz
+…
 
-Aufforderung zur
-Mängelbehebung
-im Zusammenhang
-mit brandschutztechnischen
-Bewilligungen
+…
 
-Art. 21 der Vollzugsverordnung
-zum Gesetz über
-den Feuerschutz
+14
+15
 
-Leiterin oder
-Leiter der Abteilung Brandschutz
-oder Bereichsleiterin oder Bereichsleiter technischer
-Brandschutz
+…
+
+Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
@@ -6184,6 +6182,70 @@ Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+SJD.B.05.01 17 Amt für
+Feuerschutz
+
+Brandschutztech­Art. 16 Abs. 1
+nische Bewilligungen und Art. 18 des
+(Bauten, Nutzungs­ Gesetzes über
+änderungen, Gross- den Feuerschutz;
+­anlässe, Betriebs­
+Art. 14 und 14bis
+bewilligungen)
+der Vollzugsverordnung
+zum Gesetz über
+den Feuerschutz
+
+Leiterin oder Leiter
+der Abteilung
+Brandschutz oder
+Bereichsleiterin
+oder Bereichsleiter
+technischer
+Brandschutz
+
+SJD.B.05.02 18 Amt für
+Feuerschutz
+
+Aufforderung zur
+Mängelbehebung
+im Zusammenhang
+mit brandschutztechnischen Bewilligungen
+
+Leiterin oder Leiter
+der Abteilung
+Brandschutz oder
+Bereichsleiterin
+oder Bereichsleiter
+technischer
+Brandschutz
+
+17
+18
+
+Art. 21 der
+Vollzugsverordnung
+zum Gesetz über
+den Feuerschutz
+
+Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
