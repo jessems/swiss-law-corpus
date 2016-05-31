@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.5"
 title: "Gesetz über die Psychiatrieverbunde"
 lang: "de"
-version: "2012-01-31"
-source: "https://www.lexfind.ch/tolv/84066/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/185147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17022"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Psychiatrieverbunde
-vom 25. Januar 2011 (Stand 31. Januar 2012)
+vom 25. Januar 2011 (Stand 1. Juni 2016)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 18. Mai 20101 Kenntnis genommen und
@@ -29,8 +29,8 @@ Art. 1
 
 Rechtsnatur und Sitz
 
-Der Psychiatrieverbund Nord mit Sitz in Wil und der Psychiatrieverbund Süd mit
-Sitz in Pfäfers sind selbständige öffentlich-rechtliche Anstalten des Kantons
+Der Psychiatrieverbund Nord mit Sitz in Wil und der Psychiatrieverbund Süd
+mit Sitz in Pfäfers sind selbständige öffentlich-rechtliche Anstalten des Kantons
 St.Gallen.
 1
 
@@ -93,15 +93,15 @@ c) Revisionsstelle.
 Art. 6
 
 Verwaltungsrat
-a) Zusammensetzung
+a) Zusammensetzung und Wahl*
 
-Der Verwaltungsrat setzt sich aus höchstens sechs nach fachlichen Kriterien
-gewählten Mitgliedern und einer Vertretung des zuständigen Departementes zusammen.
+Dem Verwaltungsrat gehören an:*
+a)* eine Vertreterin oder ein Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher;
+b)* höchstens sechs weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe der Psychiatrieverbunde sind nicht wählbar.
 1
 
+Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.*
 2
-
-Der Verwaltungsrat konstituiert sich selbst.
 
 Art. 7
 
@@ -119,14 +119,14 @@ e) wählt die Geschäftsleitung und deren Vorsitzende oder Vorsitzenden;
 f beaufsichtigt die Geschäftsleitung;
 g) schliesst Vereinbarungen mit Dritten ab, soweit nicht nach dem Statut die Geschäftsleitung zuständig ist;
 h) erlässt Weisungen über die Leitung des Psychiatrieverbundes;
-i) sorgt für Qualitätssicherung und Controlling;
-k) sorgt für die Finanzplanung;
-l) beschliesst über Voranschlag und Jahresrechnung;
 1
 
 2
 
 320.5
+i) sorgt für Qualitätssicherung und Controlling;
+k) sorgt für die Finanzplanung;
+l) beschliesst über Voranschlag und Jahresrechnung;
 m) beantragt der Regierung Gewinn- und Verlustverteilung und beschliesst über
 die Verwendung eines dem Psychiatrieverbund verbleibenden Gewinns;
 n) beschliesst über den Geschäftsbericht.
@@ -164,26 +164,33 @@ a) legt den Leistungsauftrag fest;
 b) schliesst die Grundvereinbarung ab;
 c) genehmigt das Statut;
 d) übt die Aufsicht über den Psychiatrieverbund aus;
-e) wählt den für beide Psychiatrieverbunde handelnden Verwaltungsrat;
-f) kann Mitglieder des Verwaltungsrates aus wichtigen Gründen während der
-Amtsdauer abberufen;
+e)* wählt den für beide Psychiatrieverbunde handelnden Verwaltungsrat und bestimmt den Vorsitz;
+f)* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden
+sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b
+bis e des Personalgesetzes vom 25. Januar 20114 werden sachgemäss angewendet;
 g) bestimmt die Entschädigung der Mitglieder des Verwaltungsrates;
 h) legt Vorgaben über Qualitätssicherung und Controlling fest;
-i) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
-k) genehmigt den Geschäftsbericht.
 1
 
-Art. 11*
-
 3
-
-…
+4
 
 sGS 140.1.
+sGS 143.1.
 
 3
 
 320.5
+i)
+
+genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
+k) genehmigt den Geschäftsbericht.
+Regierung und zuständiges Departement können im Rahmen ihrer Zuständigkeiten die das Geschäft betreffenden Akten einsehen.*
+2
+
+Art. 11*
+
+…
 
 III. Betrieb
 
@@ -209,8 +216,8 @@ Die Verwendung des Gewinns ist auf Zwecke beschränkt, die der Erfüllung des
 Leistungsauftrags dienen.
 1
 
-Ein Verlust kann vorgetragen werden, sofern die Pflichtreserven noch nicht einen
-Fünftel des Dotationskapitals erreichen.
+Ein Verlust kann vorgetragen werden, sofern die Pflichtreserven noch nicht
+einen Fünftel des Dotationskapitals erreichen.
 2
 
 Art. 16
@@ -240,26 +247,25 @@ auf der Grundlage einer betriebswirtschaftlichen Vollkostenrechnung.
 Verwaltungsrat und zuständiges Departement vereinbaren die Höhe der Abgeltung. Die Regierung entscheidet bei Uneinigkeit.
 3
 
+4
+
+320.5
 Art. 18*
 1
-
-4
 
 Immobilien
 b) Unterhalt
 
 Der Psychiatrieverbund sorgt für den Unterhalt der Immobilien.
 
-320.5
-
 IV. Schlussbestimmungen
 Art. 19
 
-4
+5
 
 Art. 20
 
-5
+6
 
 Art. 21
 
@@ -298,13 +304,23 @@ Art. 23
 
 c) Personal
 
-Das bei den St.Gallischen Kantonalen Psychiatrischen Diensten angestellte Personal tritt mit Errichtung der Psychiatrieverbunde in das Arbeitsverhältnis mit diesen über.
+Das bei den St.Gallischen Kantonalen Psychiatrischen Diensten angestellte Personal tritt mit Errichtung der Psychiatrieverbunde in das Arbeitsverhältnis mit
+diesen über.
 1
 
 2
 
+5
+6
+
 Die Anstellungsverhältnisse bleiben unverändert.
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+5
+
+320.5
 3
 
 Das zuständige Departement regelt den Übergang.
@@ -312,16 +328,11 @@ Das zuständige Departement regelt den Übergang.
 Art. 24
 1
 
-4
-5
+6
 
 Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-5
 
 320.5
 
@@ -329,6 +340,14 @@ Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 Bestimmung
 Erlass
 Art. 2
+Art. 6
+Art. 6, Abs. 1
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 2
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 1, f)
+Art. 10, Abs. 2
 Art. 11
 Art. 12
 Art. 13
@@ -338,6 +357,14 @@ Art. 18
 Änderungstyp
 Grunderlass
 geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -347,24 +374,51 @@ geändert
 nGS-Fundstelle
 46–108
 47–44
-47–44
-47–44
-47–44
-47–44
-47–44
+2016-049
 
 Erlassdatum
 25.01.2011
 31.01.2012
+04.08.2015
+
+Vollzugsbeginn
+01.01.2012
+keine Angabe
+01.06.2016
+
+2016-049
+2016-049
+2016-049
+2016-049
+2016-049
+2016-049
+2016-049
+47–44
+47–44
+47–44
+47–44
+47–44
+
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
 31.01.2012
 31.01.2012
 31.01.2012
 31.01.2012
 31.01.2012
 
-Vollzugsbeginn
-01.01.2012
-keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -379,6 +433,14 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 46–108
@@ -388,6 +450,7 @@ nGS-Fundstelle
 47–44
 47–44
 47–44
+2016-049
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -398,8 +461,7 @@ Erlassdatum
 31.01.2012
 31.01.2012
 31.01.2012
-
-6
+04.08.2015
 
 Vollzugsbeginn
 01.01.2012
@@ -409,6 +471,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2016
 
 Bestimmung
 Erlass
@@ -418,3 +481,38 @@ Art. 12
 Art. 13
 Art. 14
 Art. 18
+Art. 6
+
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+04.08.2015
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+
+Art. 6, Abs. 1
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 6, Abs. 2
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 1, f)
+Art. 10, Abs. 2
+
+2016-049
+2016-049
+2016-049
+2016-049
+2016-049
+2016-049
+2016-049
+
+7
