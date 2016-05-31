@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2014-11-26"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/1914/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/2100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 26.11.2014)
+vom 24.10.1979 (Stand 01.06.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -47,7 +47,7 @@ als Reglement:[^7]
 - d) …
 - e) dem Finanzreferendum unterstehende Kantonsratsbeschlüsse;
 - f)\* Genehmigung von Erlassen sowie von Regierungsbeschlüssen über Abschluss und Kündigung von zwischenstaatlichen Vereinbarungen mit Verfassungs- und Gesetzesrang;
-- g) einfache Kantonsratsbeschlüsse über Voranschlag und Rechnung des Staates sowie über andere Gegenstände, für die der Kantonsrat abschliessend zuständig ist;
+- g)\* einfache Kantonsratsbeschlüsse über Budget und Rechnung des Staates sowie über andere Gegenstände, für die der Kantonsrat abschliessend zuständig ist;
 - h) übrige Beschlüsse, insbesondere über:
   -  Gültigkeit der Kantonsratswahlen,
   -  Stellungnahme zu Berichten der Regierung, der selbständigen Anstalten und der obersten kantonalen Gerichte sowie zu Plänen der Staatstätigkeit,
@@ -88,17 +88,20 @@ als Reglement:[^7]
 - a) plant die Ratstätigkeit auf wenigstens vier Jahre und legt darin die Daten der ordentlichen Sessionen fest;
 - b) setzt das Geschäftsverzeichnis der Sessionen nach Anhören der Regierung fest;
 - c) wählt Mitglieder und Präsidenten der Kommissionen, soweit sie nicht vom Kantonsrat gewählt werden;
-- c<sup>bis</sup>) genehmigt die Wahl des Leiters des parlamentarischen Kommissionsdienstes;
+- c<sup>bis</sup>)\* wählt auf Antrag des Staatssekretärs die Leiterin oder den Leiter der Parlamentsdienste und legt vorgängig das entsprechende Wahlverfahren fest;
 - c<sup>ter</sup>) bezeichnet bei vom Kantonsrat eingereichten Standesinitiativen die Vertretung für die Anhörung durch die zuständige Kommission der eidgenössischen Räte;[^8]
 - c<sup>quater</sup>\* genehmigt die Wahl der Leiterin oder des Leiters der kantonalen Fachstelle für Datenschutz bzw. die Auflösung des Dienstverhältnisses;
 - d) legt das Reglement aus und überwacht dessen Anwendung;
 - e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 - f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
-- g) bereitet den Abschnitt «Kantonsrat» des Staatsvoranschlags vor und überwacht diese Ausgaben.
+- g)\* bereitet den Abschnitt «Kantonsrat» des Budgets vor und überwacht diese Ausgaben;
+- h)\* vereinbart mit dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
 
 <sup>2</sup> Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden.
 
 <sup>3</sup> Das Präsidium erlässt unter Zuzug des Präsidenten der vorberatenden Kommission die erläuternden Berichte für Volksabstimmungen, soweit der Kantonsrat im Einzelfall nichts anderes beschliesst.
+
+<sup>4</sup> Das Präsidium beantragt dem Kantonsrat Grösse und Zusammensetzung der Vertretungen in interkantonalen und internationalen parlamentarischen Gremien.\*
 
 ###### Art. 8\* Präsident
 
@@ -140,7 +143,7 @@ als Reglement:[^7]
 - b) Rechtspflegekommission;
 - c) Staatswirtschaftliche Kommission;
 - d) Finanzkommission;
-- d<sup>bis</sup>) Kommission für Aussenbeziehungen;
+- d<sup>bis</sup>)\* …
 - e) …
 - f) Redaktionskommission.
 
@@ -174,6 +177,7 @@ als Reglement:[^7]
 <sup>1</sup> Die Staatswirtschaftliche Kommission prüft aufgrund der Berichte und durch eigene Kontrollen:
 
 - a) die Amtsführung der Regierung, der ihr unterstellten Verwaltung und der selbständigen öffentlich-rechtlichen Anstalten;
+- a<sup>bis</sup>)\* die Umsetzung von zwischenstaatlichen Vereinbarungen;
 - b) die Planung der Staatstätigkeit;
 - b<sup>bis</sup>) das Ergebnis des Regierungscontrollings;
 - c) die Erfüllung der vom Kantonsrat der Regierung erteilten Aufträge.
@@ -184,7 +188,7 @@ als Reglement:[^7]
 
 <sup>4</sup> Vorbehalten bleiben die Befugnisse:
 
-- 1. der Rechtspflege und der Finanzkommission sowie der Kommission für Aussenbeziehungen;
+- 1.\* der Rechtspflege- und der Finanzkommission;
 - 2. einer ausnahmsweise bestellten besonderen Kommission.
 
 ###### Art. 16\* Finanzkommission
@@ -192,44 +196,20 @@ als Reglement:[^7]
 <sup>1</sup> Die Finanzkommission berät vor:
 
 - a) Aufgaben- und Finanzplan;
-- b) Voranschlag;
+- b)\* Budget;
 - c) Staatsrechnung.
 
 <sup>2</sup> Sie prüft durch eigene Kontrollen den gesamten Finanzhaushalt des Staates. Sie kann auch zum Finanzgebaren der selbständigen öffentlich-rechtlichen Anstalten Stellung nehmen.
 
-<sup>3</sup> Sie berät andere Finanzgeschäfte vor, soweit nicht die Kommission für Aussenbeziehungen zuständig ist oder der Kantonsrat eine besondere Kommission einsetzt.
+<sup>3</sup> Sie berät andere Finanzgeschäfte vor, soweit nicht der Kantonsrat eine besondere Kommission einsetzt.\*
 
 <sup>4</sup> Besoldungsvorlagen werden in der Regel der Finanzkommission zugewiesen. Sie kann hierfür erweitert werden.
 
-###### Art. 16<sup>bis</sup>\* Kommission für Aussenbeziehungen a) Aufgaben
+###### Art. 16<sup>bis</sup>\* …
 
-<sup>1</sup> Die Kommission für Aussenbeziehungen berät Vorlagen vor über:
+###### Art. 16<sup>ter</sup>\* …
 
-- a) die Ausgestaltung der Ziele der Aussenbeziehungen;
-- b) die Genehmigung von Abschluss, Änderung oder Kündigung einer zwischenstaatlichen Vereinbarung mit Gesetzes- oder Verfassungsrang;
-- c) dem Finanzreferendum unterstehende Ausgaben aufgrund von zwischenstaatlichen Vereinbarungen;
-- d) Gesetze und Berichte, welche die Aussenbeziehungen betreffen.
-
-<sup>2</sup> Der Kantonsrat kann ausnahmsweise eine besondere Kommission bestellen.
-
-<sup>3</sup> Die Kommission für Aussenbeziehungen prüft aufgrund der Berichte und durch eigene Kontrollen die Amtsführung der Regierung, der ihr unterstellten Verwaltung und der selbständigen öffentlich-rechtlichen Anstalten im Bereich der Aussenbeziehungen.
-
-<sup>4</sup> Sie unterbreitet dem Kantonsrat Vorschläge für die Wahl seiner Vertretungen in interkantonalen und internationalen parlamentarischen Gremien.
-
-###### Art. 16<sup>ter</sup>\* b) Information
-
-<sup>1</sup> Die Kommission für Aussenbeziehungen lässt sich von der Regierung informieren über:
-
-- a) Entwicklung und wichtige Fragen der Aussenbeziehungen;
-- b) laufende Verhandlungen zu wichtigen zwischenstaatlichen Vereinbarungen.
-
-<sup>2</sup> Sie informiert den Kantonsrat, soweit nicht die Regierung die der Kommission vermittelten Informationen mit Rücksicht auf laufende Verhandlungen als vertraulich bezeichnet hat.
-
-###### Art. 16<sup>quater</sup>\* c) Anhörung
-
-<sup>1</sup> Die Regierung hört die Kommission für Aussenbeziehungen im Hinblick auf den Abschluss oder die Änderung einer zwischenstaatlichen Vereinbarung mit Gesetzes- oder Verfassungsrang an.
-
-<sup>2</sup> Die Kommission für Aussenbeziehungen kann zuhanden der Regierung Empfehlungen abgeben.
+###### Art. 16<sup>quater</sup>\* …
 
 ###### Art. 17\* …
 
@@ -241,9 +221,11 @@ als Reglement:[^7]
 - b) Gesetze und Finanzbeschlüsse, die der Kantonsrat aus Gründen zeitlicher Dringlichkeit sofort in Vollzug setzt;
 - c) Vorlagen, die ihr der Kantonsrat zur Prüfung überweist.
 
+<sup>2</sup> Sie setzt sich aus einem Mitglied je Fraktion zusammen.\*
+
 ###### Art. 19\* Zusammenwirken a) Aussprachen
 
-<sup>1</sup> Die Präsidenten der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission sowie der Kommission für Aussenbeziehungen besprechen Abgrenzung und gegenseitige Ergänzung der Kommissionstätigkeit. Der Präsident des Kantonsrates lädt sie bei Bedarf zu einer Aussprache ein.
+<sup>1</sup> Die Präsidenten der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission besprechen Abgrenzung und gegenseitige Ergänzung der Kommissionstätigkeit. Der Präsident des Kantonsrates lädt sie bei Bedarf zu einer Aussprache ein.\*
 
 <sup>2</sup> Das Präsidium kann die Präsidenten der ständigen Kommissionen zur Besprechung gemeinsamer Fragen zusammenrufen.
 
@@ -321,7 +303,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Der Kantonsrat wählt die Vertretungen zu Beginn der Amtsdauer.
 
-<sup>2</sup> Er legt auf Antrag der Kommission für Aussenbeziehungen Grösse und Zusammensetzung der Vertretungen fest. Dabei berücksichtigt er Ziel und Zweck der Gremien.
+<sup>2</sup> Er legt auf Antrag des Präsidiums Grösse und Zusammensetzung der Vertretungen fest. Dabei berücksichtigt er Ziel und Zweck der Gremien.\*
 
 <sup>3</sup> Die ununterbrochene Zugehörigkeit zu einer Vertretung ist auf sechs Jahre beschränkt.
 
@@ -393,7 +375,7 @@ als Reglement:[^7]
 
 ###### Art. 31<sup>ter</sup>\* b) Register
 
-<sup>1</sup> Die Staatskanzlei führt ein Register über die Angaben der Ratsmitglieder.
+<sup>1</sup> Die Parlamentsdienste führen ein Register über die Angaben der Ratsmitglieder.\*
 
 <sup>2</sup> Das Register ist öffentlich.
 
@@ -419,9 +401,7 @@ als Reglement:[^7]
 - a) die staatlichen Veröffentlichungen, die zur Ausübung ihres Amtes erforderlich sind;
 - b) mündliche oder schriftliche Auskünfte über Sach- und einfache Rechtsfragen, wenn die Auskünfte für die Abklärung eines Antrages oder eines Vorstosses notwendig sind.
 
-###### Art. 35\* Einführung
-
-<sup>1</sup> Das Präsidium sorgt für die allgemeine Einführung neuer Mitglieder des Kantonsrates in die Amtstätigkeit.
+###### Art. 35\* …
 
 ###### Art. 36\* Verantwortlichkeit
 
@@ -461,13 +441,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Regierung vollzieht die Beschlüsse des Kantonsrates, soweit dieses Reglement nichts anderes bestimmt.
 
-###### Art. 41\* Departement
-
-<sup>1</sup> Das zuständige Departement stellt der vorberatenden Kommission den Sekretär zur Verfügung.
-
-<sup>2</sup> Es beschafft der Kommission die verlangten Unterlagen und ist bei der Ausarbeitung von Kommissionsanträgen behilflich.
-
-<sup>3</sup> Es erteilt Auskünfte an Mitglieder des Kantonsrates.
+###### Art. 41\* …
 
 ###### Art. 42\* Beamte und Angestellte
 
@@ -479,9 +453,9 @@ als Reglement:[^7]
 
 ###### Art. 43\* Staatssekretär a) Aufgaben
 
-<sup>1</sup> Der Staatssekretär steht dem Kantonsrat unmittelbar zur Verfügung.
+<sup>1</sup> …\*
 
-<sup>2</sup> Er nimmt an den Sitzungen des Kantonsrates teil, steht dem Präsidenten in der Amtsführung zur Seite und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.[^12]
+<sup>2</sup> Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil, steht dem Präsidenten in der Amtsführung zur Seite und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.[^12]\*
 
 <sup>3</sup> Er hat im Präsidium beratende Stimme.
 
@@ -489,40 +463,51 @@ als Reglement:[^7]
 
 <sup>1</sup> Der Staatssekretär leistet den Pflichteid oder das Handgelübde vor dem Kantonsrat zusammen mit den Mitgliedern der Regierung.
 
-###### Art. 45\* Protokollführer
+###### Art. 45\* …
 
-<sup>1</sup> …
+###### Art. 45<sup>bis</sup>\* Leiterin oder Leiter der Parlamentsdienste
 
-<sup>2</sup> Die Protokollführer stehen unter unmittelbarer Aufsicht und Leitung des Staatssekretärs.
+<sup>1</sup> Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt.
 
-<sup>3</sup> Der erste Protokollführer vertritt den Staatssekretär im Verhinderungsfall.
+<sup>2</sup> Die Leiterin oder der Leiter der Parlamentsdienste:
 
-###### Art. 46\* Staatskanzlei
+- a) steht dem Kantonsrat unmittelbar zur Verfügung;
+- b) ist für die Protokollführung im Kantonsrat verantwortlich;
+- c) führt Geschäfte und Protokoll des Präsidiums.
 
-<sup>1</sup> Die Staatskanzlei besorgt unter Leitung des Staatssekretärs die Sekretariats- und Kanzleigeschäfte des Kantonsrates, indem sie insbesondere:
+<sup>3</sup> Das Präsidium regelt die Stellvertretung.
 
-- a) Protokolle und Beschlüsse des Kantonsrates ausfertigt und zustellt;
-- b) die Medien im Auftrag des Kantonsrates und seiner Kommissionen informiert;
-- c) den Kantonsrat mit den Beratungsunterlagen bedient;
+###### Art. 45<sup>ter</sup>\* Ratsdienst
+
+<sup>1</sup> Der Ratsdienst stellt den Betrieb des Kantonsrates sicher, indem er insbesondere:
+
+- a) den Ratsbetrieb plant und organisiert;
+- b) Protokolle und Beschlüsse ausfertigt und zustellt;
+- c) Beratungsunterlagen und weitere Dokumente vervielfältigt und zustellt;
 - d) Unterlagen vermittelt, die der Dokumentation dienen;
-- e) …
-- f) …
-- g) Sach- und Rechtsauskünfte an Mitglieder des Kantonsrates unmittelbar erteilt oder Anfragen an das zuständige Departement weiterleitet;
-- h) den Besuch der Kantonsratsverhandlungen durch geführte Gruppen organisiert.
+- e) Projekte durchführt oder begleitet sowie Vorlagen und Geschäfte im Geschäftskreis des Präsidiums ausarbeitet;
+- f) Dokumente und Daten in elektronischer Form verfügbar macht und die elektronische Kommunikation zwischen den Organen und den Mitgliedern des Kantonsrates fördert;
+- g) Abklärungen vornimmt und über das Ergebnis berichtet;
+- h) Verfahrens-, Rechts- und Sachauskünfte unmittelbar erteilt oder Anfragen an das zuständige Departement weiterleitet;
+- i) das Register über die Angaben der Ratsmitglieder führt;
+- j) neue Mitglieder des Kantonsrates in die Amtstätigkeit einführt;
+- k) den Weibeldienst sicherstellt;
+- l) die Öffentlichkeit über Angelegenheiten von Kantonsrat und Präsidium informiert;
+- m) den Besuch der Kantonsratsverhandlungen durch geführte Gruppen organisiert.
 
-<sup>2</sup> Der Staatskanzlei untersteht der Weibeldienst des Kantonsrates.
-
-<sup>3</sup> Sie stellt dem Kantonsrat Dokumente und Daten in elektronischer Form zur Verfügung. Sie unterstützt die elektronische Kommunikation zwischen den Organen und den Mitgliedern des Kantonsrates.
+###### Art. 46\* …
 
 ###### Art. 46<sup>bis</sup>\* Parlamentarischer Kommissionsdienst
 
-<sup>1</sup> Der parlamentarische Kommissionsdienst unterstützt die ständigen Kommissionen und die Vertretungen des Kantonsrates, indem er insbesondere:
+<sup>1</sup> Der parlamentarische Kommissionsdienst unterstützt die Kommissionen und die Vertretungen des Kantonsrates, indem er insbesondere:\*
 
 - a) die Geschäftsführung besorgt;
 - b) Protokolle und Beschlüsse ausfertigt und zustellt;
+- b<sup>bis</sup>)\* Beratungsunterlagen und weitere Dokumente zustellt;
 - c) Unterlagen vermittelt, die der Dokumentation dienen;
 - d) Abklärungen vornimmt und über das Ergebnis berichtet;
-- e) Sach- und Rechtsauskünfte unmittelbar erteilt oder Anfragen an das zuständige Departement weiterleitet;
+- e)\* Verfahrens-, Rechts- und Sachauskünfte unmittelbar erteilt oder Anfragen an das zuständige Departement weiterleitet;
+- e<sup>bis</sup>)\* die Öffentlichkeit über Angelegenheiten von Kommissionen und Vertretungen informiert;
 - f) weitere ihm vom Präsidium und im Einzelfall vom Kommissionspräsidenten übertragene Aufgaben erfüllt.
 
 ###### Art. 47 Finanzkontrolle
@@ -555,17 +540,20 @@ als Reglement:[^7]
 
 ###### Art. 51\* Sekretär
 
-<sup>1</sup> Ein Mitarbeiter des parlamentarischen Kommissionsdienstes ist Sekretär der ständigen Kommission.
+<sup>1</sup> Ein Mitarbeiter des parlamentarischen Kommissionsdienstes ist Sekretär der ständigen Kommission, ausgenommen die Finanzkommission.\*
 
-<sup>2</sup> Der Kommissionspräsident bezeichnet im Einvernehmen mit dem zuständigen Departement in der Regel einen Mitarbeiter des Departementes als Sekretär der nichtständigen Kommission.
+<sup>2</sup> Der Kommissionspräsident bezeichnet als Sekretär einer nichtständigen Kommission:\*
 
-<sup>3</sup> Der Sekretär führt unter Aufsicht des Kommissionspräsidenten das Protokoll, steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt der Staatskanzlei die erforderlichen Angaben und Mitteilungen.
+- a)\* im Einvernehmen mit der Leiterin oder dem Leiter der Parlamentsdienste einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
+- b)\* im Einvernehmen mit der Vorsteherin oder dem Vorsteher einen Mitarbeiter des zuständigen Departementes.
+
+<sup>3</sup> Der Sekretär führt unter Aufsicht des Kommissionspräsidenten das Protokoll, steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.\*
 
 ###### Art. 52 Weitere Teilnehmer a) Beizug
 
 <sup>1</sup> Der Kommissionspräsident bezeichnet nach Anhören des zuständigen Departementes die Mitarbeiter der Staatsverwaltung, die zur Kommissionssitzung beigezogen werden.\*
 
-<sup>2</sup> Die Kommission beschliesst über die Einladung von Sachverständigen und Interessenvertretern. Entstehen erhebliche Kosten, so holt der Kommissionspräsident über den Staatssekretär die Zustimmung des Präsidiums ein.\*
+<sup>2</sup> Die Kommission beschliesst über die Einladung von Sachverständigen und Interessenvertretern. Entstehen erhebliche Kosten, so holt der Kommissionspräsident über die Leiterin oder den Leiter der Parlamentsdienste die Zustimmung des Präsidiums ein.\*
 
 ###### Art. 53 b) Mitwirkung
 
@@ -573,14 +561,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Im Übrigen beschränkt sich der Beizug von Mitarbeitern der Staatsverwaltung, von Sachverständigen und von Interessenvertretern auf die Befragung.\*
 
-###### Art. 54\* Einladung
-
-<sup>1</sup> Die Einladung stellt zu:
-
-- a) der parlamentarische Kommissionsdienst zur Sitzung der ständigen Kommission;
-- b) in der Regel das zuständige Departement zur Sitzung der nicht ständigen Kommission.
-
-<sup>2</sup> Organisatorische Mitteilungen obliegen dem Sekretär.
+###### Art. 54\* …
 
 ###### Art. 55 Anwesenheit, Abwesenheit und Rücktritt\*
 
@@ -642,7 +623,7 @@ als Reglement:[^7]
 
 ###### Art. 61\* Anträge
 
-<sup>1</sup> Der Sekretär übermittelt die Kommissionsanträge unmittelbar nach Abschluss der Beratungen der Staatskanzlei zur Weiterleitung an den Kantonsrat.
+<sup>1</sup> Der Sekretär übermittelt die Kommissionsanträge unmittelbar nach Abschluss der Beratungen der Leiterin oder dem Leiter der Parlamentsdienste zur Weiterleitung an den Kantonsrat und dem Staatssekretär zur Weiterleitung an die Regierung.\*
 
 <sup>2</sup> Wesentlichen Anträgen lässt die Kommission eine kurze Erläuterung und Begründung zuhanden des Kantonsrates und der Medien beigeben.
 
@@ -654,7 +635,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Kommission unterbreitet dem Kantonsrat einen schriftlichen Bericht, wenn sie beantragt, auf eine Vorlage nicht einzutreten oder diese in den Grundzügen zu ändern.
 
-<sup>3</sup> Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die Finanzkommission sowie die Kommission für Aussenbeziehungen erstatten dem Kantonsrat über das Ergebnis ihrer Prüfung in der Regel schriftlich Bericht.
+<sup>3</sup> Die Rechtspflegekommission, die Staatswirtschaftliche Kommission und die Finanzkommission erstatten dem Kantonsrat über das Ergebnis ihrer Prüfung in der Regel schriftlich Bericht.\*
 
 ###### Art. 63\* b) mündlich
 
@@ -666,7 +647,7 @@ als Reglement:[^7]
 
 ###### Art. 64\* Medienorientierung
 
-<sup>1</sup> Die Kommission kann über das Ergebnis ihrer Beratungen durch die Staatskanzlei eine Medienmitteilung veröffentlichen oder in geeigneten Fällen eine Medienkonferenz organisieren lassen.\*
+<sup>1</sup> Die Kommission kann über das Ergebnis ihrer Beratungen eine Medienmitteilung veröffentlichen oder in geeigneten Fällen eine Medienkonferenz organisieren lassen.\*
 
 <sup>2</sup> Minderheitsmeinungen und -anträge sind angemessen zu berücksichtigen.\*
 
@@ -705,9 +686,12 @@ als Reglement:[^7]
 - c) den Fraktionspräsidenten;
 - d) der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
 
-<sup>2</sup> Die Protokolle der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission sowie der Kommission für Aussenbeziehungen werden den Präsidenten der ständigen Kommissionen zugestellt.
+<sup>2</sup> Die Protokolle der ständigen Kommissionen werden zugestellt:\*
 
-<sup>3</sup> Die Staatskanzlei kann nach Abschluss der Beratungen des Kantonsrates Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet das Präsidium.
+- a)\* den Präsidenten der anderen ständigen Kommissionen;
+- b)\* den Fraktionspräsidenten.
+
+<sup>3</sup> Die Leiterin oder der Leiter der Parlamentsdienste kann nach Abschluss der Beratungen des Kantonsrates Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet das Präsidium.\*
 
 <sup>4</sup> Mit der Rechtsgültigkeit rechtsetzender Erlasse entfällt die Vertraulichkeit.
 
@@ -719,7 +703,7 @@ als Reglement:[^7]
 
 ###### Art. 68\* Sessionen a) ordentliche
 
-<sup>1</sup> Der Kantonsrat versammelt sich zu ordentlichen Sessionen in der Regel im Juni, im September, im November und im Februar.
+<sup>1</sup> Der Kantonsrat versammelt sich zu ordentlichen Sessionen in der Regel im Juni, im September, im November, im Februar und im April.\*
 
 <sup>2</sup> Das Präsidium legt auf wenigstens vier Jahre fest, wann die ordentlichen Sessionen beginnen.
 
@@ -795,7 +779,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Zuhörer werden auf der Tribüne zugelassen, soweit Platz vorhanden ist.
 
-<sup>2</sup> Für geführte Gruppen kann Platz reserviert werden. Die Staatskanzlei vermittelt ihnen eine Einführung in die Ratsverhandlungen.
+<sup>2</sup> Für geführte Gruppen kann Platz reserviert werden. Die Parlamentsdienste vermitteln ihnen eine Einführung in die Ratsverhandlungen.\*
 
 <sup>3</sup> Zuhörer, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stören, werden weggewiesen.
 
@@ -803,7 +787,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Den Vertretern der Medien werden soweit möglich besondere Plätze angewiesen.
 
-<sup>2</sup> Sie haben sich bei der Staatskanzlei zu melden.
+<sup>2</sup> Sie haben sich bei den Parlamentsdiensten zu melden.\*
 
 <sup>3</sup> Medienvertreter, die regelmässig über die Kantonsratsverhandlungen berichten, erhalten die Beratungsunterlagen und die organisatorischen Mitteilungen gleichzeitig mit den Mitgliedern des Kantonsrates.
 
@@ -846,7 +830,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Anträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratungsunterlagen zur Verfügung gestellt oder zugestellt werden können, werden so rasch als möglich in elektronischer Form zur Verfügung gestellt und in gedruckter Form vor Sessionsbeginn zugestellt oder verteilt.\*
 
-<sup>2</sup> Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie rechtzeitig der Staatskanzlei übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Der Staatskanzlei und dem Ratspräsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.
+<sup>2</sup> Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den Parlamentsdiensten und dem Ratspräsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.\*
 
 ###### Art. 85 b) Ordnungsanträge\*
 
@@ -984,9 +968,9 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Gesamtabstimmung wird nach Erledigung von Rückkommensanträgen durchgeführt.
 
-###### Art. 104\* b) Aufgaben- und Finanzplan, Voranschlag, Staatsrechnung
+###### Art. 104\* b) Aufgaben- und Finanzplan, Budget, Staatsrechnung\*
 
-<sup>1</sup> Aufgaben- und Finanzplan sowie Voranschlag werden abschnittweise, die Staatsrechnung departementsweise durchberaten.
+<sup>1</sup> Aufgaben- und Finanzplan sowie Budget werden abschnittweise, die Staatsrechnung departementsweise durchberaten.\*
 
 <sup>2</sup> Am Ende der Beratung wird über die mit der Vorlage verbundenen Anträge abgestimmt.
 
@@ -1040,13 +1024,13 @@ als Reglement:[^7]
 
 ###### Art. 111\* Motion und Postulat a) Motion
 
-<sup>1</sup> Mit der Motion erhält die Regierung den Auftrag, den Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.
+<sup>1</sup> Mit der Motion erhält die Regierung den Auftrag, innerhalb von drei Jahren den Entwurf einer Verfassungsrevision, eines Gesetzes oder eines Kantonsratsbeschlusses vorzulegen. Der Auftrag kann Richtlinien über den Inhalt des Entwurfs umfassen.\*
 
 <sup>2</sup> Die Motion kann mit einer kurzen schriftlichen Begründung versehen werden.
 
 ###### Art. 112\* b) Postulat
 
-<sup>1</sup> Das Postulat enthält den Auftrag an die Regierung:
+<sup>1</sup> Das Postulat enthält den Auftrag an die Regierung, innerhalb von drei Jahren:\*
 
 - a) über einen in die Zuständigkeit des Kantonsrates fallenden Gegenstand Bericht zu erstatten und allenfalls Antrag zu stellen;
 - b) über einen unter die Aufsicht des Kantonsrates fallenden wichtigen Gegenstand Bericht zu erstatten.
@@ -1081,7 +1065,7 @@ als Reglement:[^7]
 
 ###### Art. 118\* h) Weiterbehandlung
 
-<sup>1</sup> Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen Motionen und Postulate.
+<sup>1</sup> Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist von drei Jahren für die Bearbeitung von einzelnen Motionen und Postulaten stellen.\*
 
 <sup>2</sup> Der Kantonsrat kann eine Motion abschreiben, wenn:
 
@@ -1274,7 +1258,7 @@ als Reglement:[^7]
 
 ###### Art. 137\* Wahlvorschläge
 
-<sup>1</sup> Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge. Vorbehalten bleibt die Zuständigkeit der Kommission für Aussenbeziehungen.
+<sup>1</sup> Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge. Vorbehalten bleibt die Zuständigkeit des Präsidiums.\*
 
 <sup>2</sup> Die Wahlvorschläge werden den Ratsmitgliedern spätestens zu Beginn der Sitzung zugestellt.
 
@@ -1335,7 +1319,7 @@ als Reglement:[^7]
 
 ###### Art. 144\* Kurzprotokoll
 
-<sup>1</sup> Die Staatskanzlei veröffentlicht nach Sessionsschluss im Amtsblatt[^16] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.
+<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^16] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
 
 <sup>2</sup> Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das Kurzprotokoll massgebend.
 
@@ -1353,17 +1337,17 @@ als Reglement:[^7]
 
 ###### Art. 146\* b) Form
 
-<sup>1</sup> Die Staatskanzlei erstellt das Protokoll in elektronischer Form ohne Verzug und teilt mit, ab wann es zur Verfügung steht.
+<sup>1</sup> Die Parlamentsdienste erstellen das Protokoll in elektronischer Form ohne Verzug und teilen mit, ab wann es zur Verfügung steht.\*
 
 <sup>2</sup> Über geschlossene Sitzungen nach Art. 80 dieses Reglementes wird eine Kurzfassung ohne Namensnennung erstellt.
 
-<sup>3</sup> Gedruckte Auszüge des Protokolls werden auf Verlangen zugestellt.
+<sup>3</sup> Gedruckte Auszüge des Protokolls werden von den Parlamentsdiensten auf Verlangen zugestellt.\*
 
 ###### Art. 147\* c) Berichtigungen
 
 <sup>1</sup> Über die Berichtigung von Fehlern im Protokoll entscheidet das Präsidium aufgrund einer Einsprache oder von Amtes wegen.
 
-<sup>2</sup> Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung gestellt wurde, der Staatskanzlei schriftlich eingereicht werden.
+<sup>2</sup> Einsprachen können innert vierzehn Tagen, nachdem das Protokoll zur Verfügung gestellt wurde, den Parlamentsdiensten schriftlich eingereicht werden.\*
 
 <sup>3</sup> Die Berichtigung wird ohne Verzug im Protokoll vorgenommen.
 
@@ -1411,7 +1395,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der Anwesenheitskontrolle ausgerichtet.
 
-<sup>2</sup> Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge werden aufgrund der vom Kommissionspräsidenten, vom Sekretär oder von der Staatskanzlei geprüften Listen ausgerichtet.
+<sup>2</sup> Die Entschädigungen für Kommissionssitzungen und für besondere Aufträge werden aufgrund der vom Kommissionspräsidenten, vom Sekretär oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
 
 ###### Art. 153 Verpflegung und Unterkunft
 
@@ -1506,6 +1490,10 @@ als Reglement:[^7]
 
 <sup>1</sup> Dieses Reglement wird ab 1. Mai 1980 angewendet.
 
+###### Art. 164\* Übergangsbestimmung des XVI. Nachtrags vom 26. April 2016
+
+<sup>1</sup> Für die vor Vollzugsbeginn dieses Erlasses gutgeheissenen Motionen und Postulate beginnt die Frist von drei Jahren für die Bearbeitung ab Vollzugsbeginn dieses Erlasses zu laufen.
+
 nGS 14–85
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -1518,28 +1506,44 @@ nGS 14–85
 | Art. 1 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 2 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 2, Abs. 1, f) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 2, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 3 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 4 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 5 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 7 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 1, c<sup>quater</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 7, Abs. 1, g) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 7, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 7, Abs. 1, h) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 7, Abs. 4 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 8 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 10 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 11 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 12 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 12, Abs. 1, d<sup>bis</sup>) | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 13 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 14 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 14, Abs. 1, d) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 14<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 14<sup>ter</sup> | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 15 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
+| Art. 15, Abs. 1, a<sup>bis</sup>) | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 15, Abs. 4, 1. | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 16 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 16, Abs. 1, b) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 16, Abs. 3 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 16<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 16<sup>bis</sup> | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 16<sup>ter</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 16<sup>ter</sup> | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 16<sup>quater</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 16<sup>quater</sup> | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 17 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 18 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 18, Abs. 2 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 19 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 19, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 19<sup>bis</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 19<sup>ter</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 20, Abs. 4 | aufgehoben | 34–1 | 03.12.1998 | *keine Angabe* |
@@ -1550,14 +1554,17 @@ nGS 14–85
 | Gliederungstitel 1.3<sup>bis</sup>. | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 23<sup>ter</sup> | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 23<sup>quater</sup> | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 23<sup>quater</sup>, Abs. 2 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 24 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 25 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 26 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 28 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 31<sup>ter</sup> | eingefügt | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 31<sup>ter</sup>, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 32 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 35 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 35 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 36 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 1.6. | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 37 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1565,20 +1572,38 @@ nGS 14–85
 | Art. 39 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 40 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 41 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 41 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 42 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 43 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 43, Abs. 1 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 43, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 44 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 45 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 45 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 45<sup>bis</sup> | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 45<sup>ter</sup> | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 46 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 46 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 46<sup>bis</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 46<sup>bis</sup>, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 46<sup>bis</sup>, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 46<sup>bis</sup>, Abs. 1, e) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 46<sup>bis</sup>, Abs. 1, e<sup>bis</sup>) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 48 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 49 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 50, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 51 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 51, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 2, a) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 2, b) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 51, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 52, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 52, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 52, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 53, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 54 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 54 | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 55 | Artikeltitel geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 55 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -1592,11 +1617,14 @@ nGS 14–85
 | Gliederungstitel 2.3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 60 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 61 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 61, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 62 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 62, Abs. 3 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 63 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 64 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 64, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 64, Abs. 2 | eingefügt | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 65 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 65, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -1612,8 +1640,13 @@ nGS 14–85
 | Art. 66, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 66<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 67 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 67, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 2, a) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 2, b) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Gliederungstitel 3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 68 | geändert | 46–99 | 28.09.2011 | 01.06.2012 |
+| Art. 68, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 69 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 70 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 71 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
@@ -1622,7 +1655,9 @@ nGS 14–85
 | Art. 75 | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 76 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 77 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 78, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 79 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 79, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 80 | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 82 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 82, Abs. 3 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -1631,6 +1666,7 @@ nGS 14–85
 | Art. 84 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 84 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 84, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 84, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 85 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85, Abs. 1<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -1648,6 +1684,8 @@ nGS 14–85
 | Art. 100, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 101 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 104 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 104 | Artikeltitel geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 104, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 105 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 106 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
 | Art. 107 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
@@ -1656,7 +1694,9 @@ nGS 14–85
 | Art. 109, Abs. 1, b) | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 110, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 111 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 111, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 112 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 112, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 113, Abs. 2 | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 114 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 114 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
@@ -1664,6 +1704,7 @@ nGS 14–85
 | Art. 115 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 117 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 118 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 118, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 119, Abs. 1 | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 119, Abs. 3 | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 120 | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
@@ -1700,15 +1741,20 @@ nGS 14–85
 | Art. 135, Abs. 1, c) | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 136 | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 137 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 137, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 138 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 140 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 141, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 143<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 3.5. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 144 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 144, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 145 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 146 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 146, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 146, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 147 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 147, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 147<sup>bis</sup> | aufgehoben | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 148 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 149 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
@@ -1721,6 +1767,7 @@ nGS 14–85
 | Art. 150<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 151 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 152 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 152, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 154 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 154<sup>bis</sup> | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 155 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1730,6 +1777,7 @@ nGS 14–85
 | Art. 158<sup>ter</sup> | eingefügt | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 160 | geändert | 37–76 | 26.09.2002 | *keine Angabe* |
 | Art. 161 | aufgehoben | 22–1 | 27.11.1986 | *keine Angabe* |
+| Art. 164 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1953,6 +2001,66 @@ nGS 14–85
 | 26.11.2014 | 26.11.2014 | Art. 149, Abs. 1 | geändert | 2015-002 |
 | 26.11.2014 | 26.11.2014 | Art. 149<sup>bis</sup> | Artikeltitel geändert | 2015-002 |
 | 26.11.2014 | 26.11.2014 | Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2015-002 |
+| 03.06.2015 | 01.06.2016 | Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 7, Abs. 1, g) | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 7, Abs. 1, h) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 31<sup>ter</sup>, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 35 | aufgehoben | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 41 | aufgehoben | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 43, Abs. 1 | aufgehoben | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 43, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 45 | aufgehoben | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 45<sup>bis</sup> | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 45<sup>ter</sup> | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 46 | aufgehoben | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 46<sup>bis</sup>, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 46<sup>bis</sup>, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 46<sup>bis</sup>, Abs. 1, e) | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 46<sup>bis</sup>, Abs. 1, e<sup>bis</sup>) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 51, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 51, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 51, Abs. 2, a) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 51, Abs. 2, b) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 51, Abs. 3 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 52, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 61, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 64, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 67, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 67, Abs. 2, a) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 67, Abs. 2, b) | eingefügt | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 67, Abs. 3 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 78, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 79, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 84, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 144, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 146, Abs. 1 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 146, Abs. 3 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 147, Abs. 2 | geändert | 2016-036 |
+| 03.06.2015 | 01.06.2016 | Art. 152, Abs. 2 | geändert | 2016-036 |
+| 26.04.2016 | 01.06.2016 | Art. 2, Abs. 1, g) | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 7, Abs. 1, g) | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 7, Abs. 4 | eingefügt | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 12, Abs. 1, d<sup>bis</sup>) | aufgehoben | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 15, Abs. 1, a<sup>bis</sup>) | eingefügt | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 15, Abs. 4, 1. | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 16, Abs. 1, b) | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 16, Abs. 3 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 16<sup>bis</sup> | aufgehoben | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 16<sup>ter</sup> | aufgehoben | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 16<sup>quater</sup> | aufgehoben | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 18, Abs. 2 | eingefügt | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 19, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 23<sup>quater</sup>, Abs. 2 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 54 | aufgehoben | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 62, Abs. 3 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 68, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 104 | Artikeltitel geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 104, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 111, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 112, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 118, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 137, Abs. 1 | geändert | 2016-054 |
+| 26.04.2016 | 01.06.2016 | Art. 164 | eingefügt | 2016-054 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
