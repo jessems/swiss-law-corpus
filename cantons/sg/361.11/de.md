@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "361.11"
 title: "Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77359/de"
+version: "2016-06-01"
+source: "https://www.lexfind.ch/tolv/77365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15518"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Arbeitslosenversicherung und Arbeitsvermittlung
-vom 29. September 2009 (Stand 1. Januar 2013)
+vom 29. September 2009 (Stand 1. Juni 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -111,9 +111,9 @@ Kommission.7
 1
 
 Der Kommission gehören an:
-a) drei Vertreter der Arbeitgeberorganisationen;
-b) drei Vertreter der Arbeitnehmerorganisationen;
-c) drei Vertreter der Arbeitsmarktbehörden;
+a)* vier Vertreter der Arbeitgeberorganisationen;
+b)* vier Vertreter der Arbeitnehmerorganisationen;
+c)* vier Vertreter des Kantons;
 d) je ein Vertreter der öffentlichen Arbeitslosenkasse und der kantonalen Berufsbildungsbehörde mit beratender Stimme.
 2
 
@@ -241,6 +241,9 @@ Bestimmung
 Erlass
 Art. 1
 Art. 2
+Art. 5, Abs. 2, a)
+Art. 5, Abs. 2, b)
+Art. 5, Abs. 2, c)
 Art. 5, Abs. 3
 Art. 6
 Art. 9
@@ -252,11 +255,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 44–110
 48–60
 48–60
+2016-067
+2016-067
+2016-067
 48–60
 48–60
 48–60
@@ -265,6 +274,9 @@ Erlassdatum
 29.09.2009
 22.01.2013
 22.01.2013
+03.05.2016
+03.05.2016
+03.05.2016
 22.01.2013
 22.01.2013
 22.01.2013
@@ -273,6 +285,9 @@ Vollzugsbeginn
 01.11.2009
 01.01.2013
 01.01.2013
+01.06.2016
+01.06.2016
+01.06.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -284,6 +299,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 44–110
@@ -292,6 +310,9 @@ nGS-Fundstelle
 48–60
 48–60
 48–60
+2016-067
+2016-067
+2016-067
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -301,6 +322,9 @@ Erlassdatum
 22.01.2013
 22.01.2013
 22.01.2013
+03.05.2016
+03.05.2016
+03.05.2016
 
 Vollzugsbeginn
 01.11.2009
@@ -309,6 +333,9 @@ Vollzugsbeginn
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2016
+01.06.2016
+01.06.2016
 
 Bestimmung
 Erlass
@@ -317,6 +344,9 @@ Art. 2
 Art. 5, Abs. 3
 Art. 6
 Art. 9
+Art. 5, Abs. 2, a)
+Art. 5, Abs. 2, b)
+Art. 5, Abs. 2, c)
 
 5
 
