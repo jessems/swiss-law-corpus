@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2014-11-18"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/1797/show_as_json"
+version: "2016-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/2123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PersG)
 
-vom 25.01.2011 (Stand 18.11.2014)
+vom 25.01.2011 (Stand 01.06.2016)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -441,6 +441,8 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Regierung erlässt durch Verordnung ergänzende Bestimmungen über Lohn, Lohnfortzahlung und weitere Entschädigungen.
 
+<sup>2</sup> Die Regierung regelt durch Verordnung die Pflicht der Mitarbeiterin oder des Mitarbeiters zur Ablieferung von nicht im Lohn enthaltenen finanziellen Abgeltungen von Tätigkeiten, die nach Vereinbarung mit der Arbeitgeberin oder dem Arbeitgeber in der Arbeitszeit ausgeübt werden können.\*
+
 ###### Art. 53 Berufliche Vorsorge
 
 <sup>1</sup> Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
@@ -562,7 +564,9 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter verzichtet auf die Rechte an Erfindungen und an urheberrechtlich geschützten Werken, die sie oder er bei Ausübung der Tätigkeit im Rahmen des Arbeitsverhältnisses schafft. Die Rechte gehören unabhängig von ihrer Schutzfähigkeit dem Kanton.
 
-<sup>2</sup> Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind.Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 1911[^14] wird sachgemäss angewendet.
+<sup>2</sup> Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind.
+
+<sup>3</sup> Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 1911[^14] wird sachgemäss angewendet.
 
 ## (5.2.) 2. Vorgehen bei Pflichtverletzungen
 
@@ -816,6 +820,7 @@ nGS 47–31
 | Erlass | Grunderlass | 47–31 | 25.01.2011 | 25.01.2011 |
 | Ingress | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
 | Art. 10 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
+| Art. 52, Abs. 2 | eingefügt | 2016-039 | 04.08.2015 | 01.06.2016 |
 | Art. 67, Abs. 1 | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -826,6 +831,7 @@ nGS 47–31
 | 31.01.2012 | *keine Angabe* | Art. 10 | geändert | 47-44 |
 | 18.11.2014 | 18.11.2014 | Ingress | geändert | 2015-003 |
 | 18.11.2014 | 18.11.2014 | Art. 67, Abs. 1 | geändert | 2015-003 |
+| 04.08.2015 | 01.06.2016 | Art. 52, Abs. 2 | eingefügt | 2016-039 |
 
 [^1]: ABl 2010, 1585 ff.
 [^2]: Abgekürzt PersG. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; die Änderung von Art. 28 des Gemeindegesetzes in Art. 93 in Vollzug ab 1. Januar 2011, Art. 47 in Vollzug ab 1. Januar 2013, übrige Bestimmungen in Vollzug ab 1. Juni 2012.
