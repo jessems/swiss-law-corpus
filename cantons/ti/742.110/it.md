@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "742.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sull’approvvigionamento elettrico del 23 marzo 2007"
 lang: "it"
-version: "2016-03-25"
-source: "https://www.lexfind.ch/tolv/130225/it"
+version: "2016-06-03"
+source: "https://www.lexfind.ch/tolv/130229/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23150"
 format: "pdf"
 ---
@@ -227,10 +227,10 @@ Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389.
 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 389; precedente modifica: BU 2013,
 587.
 13
-Entrata in vigore: 30 novembre 2010; BU 2010, 499.
+Entrata in vigore: 30 novembre 2010; BU 2016, 499.
 14
-Allegato modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 185; precedenti modifiche: BU
-2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93.
+Allegato modificato dal R 31.5.2016; in vigore dal 3.6.2016 - BU 2016, 266; precedenti modifiche: BU
+2013, 587; BU 2014, 38; BU 2014, 464; BU 2016, 93; 185.
 9
 
 Aziende Industriali Lugano Ail SA
@@ -278,14 +278,12 @@ Verzasca, Brissago, Campo V.M., Cavigliano,
 Centovalli, Cerentino, Cevio, Claro, Corippo,
 Cresciano, Cugnasco-Gerra, Dalpe, Frasco,
 Gambarogno (esclusa frazione di Contone),
-Giornico, Gordola, Gresso, Gudo, Iragna, Isorno,
-Lavertezzo, Lavizzara, Linescio, Locarno, Lodrino,
-Losone, Maggia, Mergoscia, Minusio, Moleno,
-Mosogno, Muralto, Onsernone, Orselina, Osogna,
-Personico, Pollegio, Prato Leventina, Preonzo,
-Quinto, Ronco s/Ascona, Serravalle, Sobrio,
-Sonogno, Tegna, Tenero-Contra, Terre di
-Pedemonte, Vergeletto, Verscio, Vogorno
+Giornico, Gordola, Gudo, Iragna, Lavertezzo,
+Lavizzara, Linescio, Locarno, Lodrino, Losone,
+Maggia, Mergoscia, Minusio, Moleno, Muralto,
+Onsernone, Orselina, Osogna, Personico, Pollegio,
+Prato Leventina, Preonzo, Quinto, Ronco s/Ascona,
+Serravalle, Sobrio, Sonogno, Tegna, TeneroContra, Terre di Pedemonte, Verscio, Vogorno
 Azienda Elettrica Ticinese AET
 
 Pubblicato nel BU 2010, 497.
@@ -299,6 +297,6 @@ opere proprie del Cantone
 • rete PTL (Piano Trasporti Luganese)
 • rete Alptransit
 • rete impianto zona industriale a Bodio gestita da
-AET al 31.12.2008
+AET al 31 dicembre 2008
 • rete impianto di termovalorizzazione ACR
 • impianti propri e sistemi ausiliari AET
