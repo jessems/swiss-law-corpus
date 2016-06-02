@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.711"
 title: "Verordnung über den Weinbau"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82106/de"
+version: "2016-06-03"
+source: "https://www.lexfind.ch/tolv/82110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16659"
 format: "pdf"
 ---
@@ -18,10 +18,11 @@ Verordnung über den Weinbau (WBV)
 
 Der Regierungsrat des Kantons Schwyz,
 in Ausführung der Art. 60 ff. des Bundesgesetzes über die Landwirtschaft (LwG)
-vom 29. April 1998 2 sowie der Verordnung über den Rebbau und die Einfuhr
-von Wein (Weinverordnung) vom 14. November 2007, 3
+vom 29. April 19982 sowie der Verordnung über den Rebbau und die Einfuhr
+von Wein (Weinverordnung) vom 14. November 2007,3
 
 beschliesst:
+
 I. Zuständigkeiten
 §1
 
@@ -57,12 +58,11 @@ II. Rebpflanzungen
 
 Bewilligungspflicht
 
+1
 Neuanpflanzungen, die der Weinerzeugung dienen, sind bewilligungspflichtig
 (Art. 60 Abs. 1 LwG).
 
-1
-
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 1
 
@@ -71,6 +71,7 @@ Ausgenommen sind Neuanpflanzungen auf einer Fläche von höchstens
 400 m², deren Produkte ausschliesslich dem Eigengebrauch dienen, sofern
 die Bewirtschafterin bzw. der Bewirtschafter innerhalb des Rebbaukatasters
 keine anderen Reben besitzt oder bewirtschaftet (Art. 2 Abs. 4 Weinverordnung).
+
 2
 
 §4
@@ -99,124 +100,49 @@ Kriterien abgewichen werden.
 
 Verfahren
 
+1
 Das Bewilligungsgesuch ist dem Amt für Landwirtschaft, unter Beilage eines
 Grundbuchplanes, bis 30. September des dem Pflanzjahr vorangehenden Jahres
 einzureichen.
 2
 Dieses entscheidet über das Bewilligungsgesuch nach Anhörung des Amtes für
 Natur, Jagd und Fischerei (Art. 2 Abs. 5 Weinverordnung).
-1
 
 III. Weine mit kontrollierter Ursprungsbezeichnung
-§7
+§7 4
 
 Kontrollierte Ursprungsbezeichnung
 
-1
-Die Bezeichnungen „Kontrollierte Ursprungsbezeichnung“ (KUB) und „Appellation d’ Origine Controlée“ (AOC) dürfen nur für die Kennzeichnung von Weinen
-verwendet werden, welche die Voraussetzungen der §§ 8 - 14 erfüllen.
+Die Bezeichnungen „Kontrollierte Ursprungsbezeichnung“ (KUB) und „Appellation d’Origine Controlée“ (AOC) dürfen nur unter den vom Amt für Landwirtschaft festgelegten Anforderungen für die Kennzeichnung von Weinen verwendet
+werden.
 2
-Die kontrollierten Ursprungsbezeichnungen sind im Anhang 1 dieser Verordnung aufgeführt.
+Im Kanton Schwyz dürfen folgende kontrollierte Ursprungsbezeichnungen
+verwendet werden:
+a) AOC Schwyz;
+b) AOC Zürichsee.
 3
-AOC-Weine mit dem Zusatz „Spätlese“ müssen Wein aus Trauben, die frühestens sieben Tage nach dem für die Bezeichnung und die Rebsorte üblichen
-Erntedatum gelesen worden sind, enthalten. Der natürliche Zuckergehalt muss
-mindestens 3°Oe über dem kantonalen Jahresdurchschnitt liegen.
+Bei der „AOC Zürichsee“ handelt es sich um eine der „AOC Schwyz“ untergeordnete (regionale) AOC.
+1
 
 2
 
 312.711
-§8
-
-Produktionsgebiet
-
-Das Produktionsgebiet umfasst den Kanton Schwyz gemäss Anhang 1.
-§9
-
-Mischverhältnis
-
-1
-Der nach dem Namen des Kantons bezeichnete und in Verkehr gebrachte AOCWein muss aus Trauben des Kantons Schwyz hergestellt sein.
-2
-Wird die Lage als Zusatzbezeichnung aufgeführt, müssen die Trauben aus der
-betreffenden Lage stammen.
-3
-Wird der Name der Gemeinde als zusätzliche Bezeichnung aufgeführt, muss
-mindestens 60% des Weines aus Trauben der entsprechenden Gemeinde stammen.
-4
-Vorbehalten bleibt der deklarationsfreie Verschnitt nach Lebensmittelrecht.
-
-§ 10
-
-Rebsortenliste
-
-Für die Herstellung von Weinen mit kontrollierter Ursprungsbezeichnung dürfen
-nur die im Anhang 2 aufgeführten Rebsorten angebaut werden.
-§ 11
-
-Methoden des Anbaus und der Weinbereitung
-
-Die Rebberge müssen nach der guten fachlichen Praxis bewirtschaftet werden.
-Sie umfasst die Anbauformen Draht- und Stickelbau in der Falllinie oder auf
-Kleinterrassen.
-2
-Die Weinbereitung muss nach den Methoden der guten önologischen Praxis
-sowie gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke 4
-erfolgen.
-1
-
-§ 12
-
-Mindestzuckergehalte
-
-Es gelten die Mindestzuckergehalte gemäss Art. 21 Abs. 5 der Weinverordnung.
-§ 13
-
-Höchsterträge pro Flächeneinheit
-
-Es gelten die Höchsterträge pro Flächeneinheit gemäss Art. 21 Abs. 6 der Weinverordnung.
-§ 14
-
-Analyse und sensorische Prüfung, Resultate, Ausschluss
-
-Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden
-beim Inverkehrbringen stichprobenweise einer Analyse und sensorischen Prü-
-
-1
-
-SRSZ 1.1.2015
-
-3
-
-312.711
-fung unterzogen. Analyse und Prüfung erfolgen am verkaufsfertigen Wein und
-gelten für das betreffende Los.
-2
-Die Analyse umfasst mindestens den Alkoholgehalt und die gesamte schweflige
-Säure.
-3
-Die sensorische Prüfung umfasst Aussehen, Geruch, Geschmack und Gesamteindruck.
-4
-Das Amt für Landwirtschaft erlässt Weisungen zur Durchführung der Analyse
-und sensorischen Prüfung.
-5
-Die Produzentinnen und Produzenten sind verpflichtet, die Proben gemäss
-Weisungen unentgeltlich zur Verfügung zu stellen und tragen die Kosten der
-Analyse und sensorischen Prüfung.
-6
-Das Untersuchungslabor oder das Amt für Landwirtschaft orientiert die Produzentinnen und Produzenten über die Resultate der Analyse und sensorischen
-Prüfung.
-7
-Genügt ein Los Wein den Anforderungen nicht, wird es von der Verwendung der
-kontrollierten Ursprungsbezeichnung ausgeschlossen.
+§8 5
+§9 6
+§ 10 7
+§ 11 8
+§ 12 9
+§ 13 10
+§ 14 11
 
 IV. Schlussbestimmungen
-§ 15 5
+§ 15 12
 
 Verfahren und Gebühren
 
-Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz. 6
+Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz. 13
 Die Gebühren werden nach der Gebührenordnung für die Verwaltung und der
-Rechtspflege 7 erhoben.
+Rechtspflege 14 erhoben.
 1
 2
 
@@ -224,168 +150,69 @@ Rechtspflege 7 erhoben.
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über den Weinbau vom 19. September 2001 8 wird aufgehoben.
+Die Verordnung über den Weinbau vom 19. September 2001 15 wird aufgehoben.
+§ 16a 16
+
+Übergangsbestimmung zur Änderung vom 31. Mai 2016
+
+Erträge aus der Weinernte 2015 dürfen für die Weinerzeugung unter der Bezeichnung „AOC Zürichsee“ verwendet werden, sofern sie den vom Amt für
+Landwirtschaft festgelegten Anforderungen genügen.
 § 17
 
 Inkrafttreten
 
+1
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft. 9
-1
+Sie tritt rückwirkend auf den 1. Juli 2009 in Kraft. 17
 
-4
+Anhang 1 18
+Anhang 2 19
 
-312.711
-Anhang 1
-Kontrollierte Ursprungsbezeichnungen
-Kontrollierte Ursprungsbezeichnung
+SRSZ 1.2.2017
 
-Betroffenes Produktionsgebiet
-
-Zusatzbezeichnungen
-
-AOC Schwyz
-
-Gesamter Kanton Schwyz
-
-Roter Schwyzer
-Weisser Schwyzer
-Altendorf*
-- Schloss
-* Weine der Gemeinde Altendorf
-dürfen den Namen St. Johann tragen.
-
-Wangen SZ
-
-- Eggenbüel
-- Sonnenrain (Rüteli, Nuolen)
-
-Schübelbach
-
-- Buttikon
-
-Tuggen
-- Bürg
-
-Freienbach**
-
-- Leutschen Klostergut
-- Insel Ufnau / Insel Ufenau
-- Joch
-- Tal
-
-Wollerau**
-
-- Studenbühl
-
-** Die Weine der Gemeinden
-Freienbach und Wollerau dürfen die
-Namen Leutschen oder Leutschner
-tragen.
-
-Küssnacht
-
-- Immensee „Sunnehof“
-Chiemer Gold, Chiemer Rubin
-
-Steinen
-
-SRSZ 1.1.2015
-
-5
+3
 
 312.711
-Anhang 2
-
-Zugelassene Rebsorten für AOC-Weine*
-Rotweine
-
-Blauburgunder
-
-Weissweine
-
-Chardonnay
-
-Blaufränkisch
-
-Chasselas
-
-Cabernet Dorsa
-
-Elbling
-
-Cabernet Jura
-
-Freisamer
-
-Cabernet Sauvignon
-
-Johanniter
-
-Cabertin
-
-Muscat Oliver
-
-DeChaunac
-
-Muscat Ottonel
-
-Diolinoir
-
-Pinot gris
-
-Dornfelder
-
-Räuschling
-
-Dunkelfelder
-
-Rheinriesling
-
-Galotta
-
-Riesling-Silvaner
-
-Gamaret
-
-Sauvignon blanc
-
-Garanoir
-
-Scheurebe
-
-Pinotin
-
-Seyval blanc
-
-Regent
-
-Solaris
-
-Zweigelt
-* Die Verwendung von international gängigen Synonyma ist möglich.
 1
-
-GS 22-96 mit Änderung vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
-GS 23-97).
+GS 22-96 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 31. Mai 2016 (GS 24-70).
 2
 SR 910.1.
 3
 SR 916.140.
 4
-SR 817.022.110.
+Fassung vom 31. Mai 2016.
 5
-Abs. 1 in der Fassung vom 17. Dezember 2013.
+Aufgehoben am 31. Mai 2016.
 6
-SRSZ 234.110.
+Aufgehoben am 31. Mai 2016.
 7
-SRSZ 173.111.
+Aufgehoben am 31. Mai 2016.
 8
-SRSZ 312.711; GS 20-161.
+Aufgehoben am 31. Mai 2016.
 9
-Abl 2010 517; Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
-Kraft getreten.
+Aufgehoben am 31. Mai 2016.
+10
+Aufgehoben am 31. Mai 2016.
+11
+Aufgehoben am 31. Mai 2016.
+12
+Abs. 1 in der Fassung vom 17. Dezember 2013.
+13
+SRSZ 234.110.
+14
+SRSZ 173.111.
+15
+SRSZ 312.711; GS 20-161.
+16
+Neu eingefügt am 31. Mai 2016.
+17
+Abl 2010 517; Änderung vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und
+vom 31. Mai 2016 am 3. Juni 2016 (Abl 2016 1250) in Kraft getreten.
+18
+Aufgehoben am 31. Mai 2016.
+19
+Aufgehoben am 31. Mai 2016.
 
-6
+4
