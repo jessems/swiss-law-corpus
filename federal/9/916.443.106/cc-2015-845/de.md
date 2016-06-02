@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2016-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160426-de-pdf-a.pdf"
+version: "2016-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 26. April 2016)
+vom 18. November 2015 (Stand am 3. Juni 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -186,7 +186,8 @@ Massgebende Erlasse der EU über die harmonisierten Ein- und
 Durchfuhrbedingungen
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 1.
 
@@ -250,8 +251,8 @@ ABl. L 232 vom 5.8.2014, S. 5.
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 29. Jan. 2016 (AS 2016 475), vom 30. März 2016
 (AS 2016 1045), vom 31. März 2016 (AS 2016 1047), vom 21. April 2016
-(AS 2016 1203), vom 8. April 2016 (AS 2016 1179) und vom 19. April 2016, in Kraft
-seit 26. April 2016 (AS 2016 1201).
+(AS 2016 1203), vom 8. April 2016 (AS 2016 1179), vom 19. April 2016 (AS 2016 1201)
+und vom 27. Mai 2016, in Kraft seit 3. Juni 2016 (AS 2016 1661).
 
 4
 
@@ -262,7 +263,8 @@ mit Drittstaaten. V des EDI
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 6.
 
@@ -346,7 +348,8 @@ Landwirtschaftliche Produktion
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 13. Verordnung (EG)
 Nr. 999/2001
@@ -406,14 +409,7 @@ für die Einfuhr von Tierdärmen aus Drittländern, ABl. L 285 vom
 1.11.2003, S. 38; zuletzt geändert durch Entscheidung 2004/414/EG,
 ABl. L 151 vom 30.4.2004, S. 65.
 
-21. Entscheidung
-2003/812/EG
-
-Entscheidung 2003/812/EG der Kommission vom 17. November 2003
-zur Festlegung der Listen von Drittländern, aus denen die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen der Richtlinie
-92/118/EWG des Rates zum menschlichen Verzehr zulassen,
-ABl. L 305 vom 22.11.2003, S. 17; zuletzt geändert durch Entscheidung 2006/696/EG, ABl. L 295 vom 25.10.2006, S. 1.
-
+21. …
 22. Verordnung (EG)
 Nr. 2160/2003
 
@@ -421,17 +417,6 @@ Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und
 des Rates vom 17. November 2003 zur Bekämpfung von Salmonellen
 und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern, ABl. L 325 vom 12.12.2003, S. 1; zuletzt geändert durch
 Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
-
-6
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
 
 23. Entscheidung
 2003/845/EG
@@ -442,6 +427,18 @@ Sperma, Eizellen und Embryonen dieser Tiere aus Albanien, der
 ehemaligen jugoslawischen Republik Mazedonien sowie Serbien und
 Montenegro angesichts von Ausbrüchen der Blauzungenkrankheit,
 Fassung gemäss ABl. L 321 vom 6.12.2003, S. 61.
+
+6
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 24. Entscheidung
 2004/211/EG
@@ -506,6 +503,14 @@ die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen t
 S. 206; zuletzt geändert durch Verordnung (EU) Nr. 517/2013,
 ABl. L 158 vom 10.6.2013, S. 1.
 
+30a.Verordnung (EG)
+Nr. 1/2005
+
+Verordnung (EG) Nr. 1/2005 des Rates vom 22. Dezember 2004 über
+den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und
+93/119/EG und der Verordnung (EG) Nr. 1255/97, Fassung gemäss
+ABl. L 3 vom 5.1.2005, S. 1.
+
 7
 
 916.443.106
@@ -514,15 +519,8 @@ Landwirtschaftliche Produktion
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
-
-30a.Verordnung (EG)
-Nr. 1/2005
-
-Verordnung (EG) Nr. 1/2005 des Rates vom 22. Dezember 2004 über
-den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und
-93/119/EG und der Verordnung (EG) Nr. 1255/97, Fassung gemäss
-ABl. L 3 vom 5.1.2005, S. 1.
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 31. Entscheidung
 2005/64/EG
@@ -562,8 +560,8 @@ des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von
 der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und
 des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004
 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27; zuletzt
-geändert durch Durchführungsverordnung (EU) 2015/2295,
-ABl. L 324 vom 10.12.2015, S. 5.
+geändert durch Durchführungsverordnung (EU) 2016/759, ABl. L 126
+vom 14.5.2016, S. 13.
 
 35. Entscheidung
 2006/168/EG
@@ -591,6 +589,14 @@ Entscheidung 2006/146/EG der Kommission vom 21. Februar 2006
 mit Herkunft aus Malaysia (Halbinsel) und Australien, Fassung
 gemäss ABl. L 55 vom 25.2.2006, S. 44.
 
+38. Entscheidung
+2006/199/EG
+
+Entscheidung 2006/199/EG der Kommission vom 22. Februar 2006
+mit Sonderbedingungen für die Einfuhr von Fischereierzeugnissen aus
+den Vereinigten Staaten von Amerika, Fassung gemäss ABl. L 71
+vom 10.3.2006, S. 17.
+
 8
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
@@ -600,15 +606,8 @@ mit Drittstaaten. V des EDI
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
-
-38. Entscheidung
-2006/199/EG
-
-Entscheidung 2006/199/EG der Kommission vom 22. Februar 2006
-mit Sonderbedingungen für die Einfuhr von Fischereierzeugnissen aus
-den Vereinigten Staaten von Amerika, Fassung gemäss ABl. L 71
-vom 10.3.2006, S. 17.
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 39. Richtlinie
 2006/88/EG
@@ -650,8 +649,8 @@ Fassung gemäss ABl. L 28 vom 3.2.2007, S. 25.
 Entscheidung 2007/453/EG der Kommission vom 29. Juni 2007 zur
 Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder
 Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007,
-S. 84; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/600,
-ABl. L 103 vom 19.4.2016, S. 41.
+S. 84; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/701,
+ABl. L 121 vom 11.5.2016, S. 22.
 
 44. Entscheidung
 2007/642/EG
@@ -679,6 +678,8 @@ Festlegung der Liste von Drittländern, aus denen die Mitgliedstaaten
 Einfuhren von Eizellen und Embryonen von Schweinen zulassen,
 Fassung gemäss ABl. L 206 vom 2.8.2008, S. 32.
 
+47. …
+
 9
 
 916.443.106
@@ -687,9 +688,9 @@ Landwirtschaftliche Produktion
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
-47. …
 48. Entscheidung
 2008/698/EG
 
@@ -756,17 +757,6 @@ Gemeinschaft sowie zur Festlegung der diesbezüglichen Veterinärbescheinigungen
 Durchführungsverordnung (EU) Nr. 191/2013, ABl. L 62 vom
 6.3.2013, S. 22.
 
-10
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
-
 55. Verordnung (EG)
 Nr. 1069/2009
 
@@ -777,6 +767,18 @@ zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung
 über tierische Nebenprodukte), ABl. L 300 vom 14.11.2009, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 1385/2013, ABl. L 354
 vom 28.12.2013, S. 86.
+
+10
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 56. Richtlinie
 2009/156/EG
@@ -845,6 +847,14 @@ bezüglich der Bescheinigungsanforderungen, ABl. L 228 vom
 31.8.2010, S. 52; zuletzt geändert durch Durchführungsbeschluss
 (EU) 2015/261, ABl. L 52 vom 24.2.2015, S. 1.
 
+63. Beschluss
+2010/472/EU
+
+Beschluss 2010/472/EU der Kommission vom 26. August 2010 über
+die Einfuhr von Samen, Eizellen und Embryonen von Schafen und
+Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss 2014/802/EU, ABl. L 331 vom
+18.11.2014, S. 28.
+
 11
 
 916.443.106
@@ -853,15 +863,8 @@ Landwirtschaftliche Produktion
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
-
-63. Beschluss
-2010/472/EU
-
-Beschluss 2010/472/EU der Kommission vom 26. August 2010 über
-die Einfuhr von Samen, Eizellen und Embryonen von Schafen und
-Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss 2014/802/EU, ABl. L 331 vom
-18.11.2014, S. 28.
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 64. Verordnung (EU)
 Nr. 142/2011
@@ -927,6 +930,14 @@ Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des Europäischen Parlament
 zuletzt geändert durch Durchführungsverordnung (EU)
 Nr. 1219/2014, ABl. L 329 vom 14.11.2014, S. 23.
 
+71. Durchführungsverordnung (EU)
+Nr. 743/2013
+
+Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom
+31. Juli 2013 mit Schutzmassnahmen in Bezug auf die Einfuhr von
+zum menschlichen Verzehr bestimmten Muscheln aus der Türkei,
+ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2015/1205, ABl. L 196 vom 24.7.2015, S. 2.
+
 12
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
@@ -936,15 +947,8 @@ mit Drittstaaten. V des EDI
 
 EU-Grunderlass
 
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
-
-71. Durchführungsverordnung (EU)
-Nr. 743/2013
-
-Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom
-31. Juli 2013 mit Schutzmassnahmen in Bezug auf die Einfuhr von
-zum menschlichen Verzehr bestimmten Muscheln aus der Türkei,
-ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2015/1205, ABl. L 196 vom 24.7.2015, S. 2.
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 72. Durchführungsbeschluss
 2013/503/EU
@@ -1004,17 +1008,6 @@ schluss (EU)
 2015/2217
 die Einschleppung des Maul- und Klauenseuche-Virus aus Libyen und
 Marokko, Fassung gemäss ABl. L 314 vom 1.12.2015, S. 60.
-
-13
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten
-
 81. Durchführungsverordnung
 (EU) 2016/6
 
@@ -1024,6 +1017,26 @@ Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist,
 nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
 der Durchführungsverordnung (EU) Nr. 322/2014, Fassung gemäss
 ABl. L 3 vom 6.1.2016, S. 5.
+
+13
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
+
+82. Durchführungsverordnung (EU)
+2016/759
+
+Durchführungsverordnung (EU) 2016/759 der Kommission vom
+28. April 2016 zur Erstellung der Listen der Drittländer, Teile von
+Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den menschlichen Verzehr in die Union zulassen, zur Festlegung der Bescheinigungsanforderungen, zur Änderung der Verordnung (EG)
+Nr. 2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
+Fassung gemäss ABl. L 126 vom 14.5.2016, S. 13.
 
 14
 

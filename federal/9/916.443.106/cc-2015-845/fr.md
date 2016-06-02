@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2016-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160426-fr-pdf-a.pdf"
+version: "2016-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit et
 d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 26 avril 2016)
+du 18 novembre 2015 (Etat le 3 juin 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -274,8 +274,8 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939), du
 14 janv. 2016 (RO 2016 55), du 29 janv. 2016 (RO 2016 475), du 30 mars 2016
 (RO 2016 1045), du 31 mars 2016 (RO 2016 1047), du 21 avr. 2016 (RO 2016 1203), du
-8 avr. 2016 (RO 2016 1179) et du 19 avr. 2016, en vigueur depuis le 26 avr. 2016
-(RO 2016 1201).
+8 avr. 2016 (RO 2016 1179), du 19 avr. 2016 (RO 2016 1201) et du 27 mai 2016, en
+vigueur depuis le 3 juin 2016 (RO 2016 1661).
 
 4
 
@@ -415,16 +415,7 @@ l’importation de boyaux d’animaux en provenance de pays tiers,
 JO L 285 du 1.11.2003, p. 38; modifiée en dernier lieu par la décision
 2004/414/CE, JO L 151 du 30.4.2004, p. 65
 
-21. Décision
-2003/812/CE
-
-Décision 2003/812/CE de la Commission du 17 novembre 2003
-établissant des listes de pays tiers en provenance desquels les Etats
-membres doivent autoriser l’importation de certains produits destinés
-à la consommation humaine visés par la directive 92/118/CEE du
-Conseil, JO L 305 du 22.11.2003, p. 17; modifiée en dernier lieu par
-la décision 2006/696/CE, JO L 295 du 25.10.2006, p. 1
-
+21. …
 22. Règlement (CE)
 no 2160/2003
 
@@ -574,8 +565,8 @@ règlements (CE) no 854/2004 du Parlement européen et du Conseil et
 dérogation au règlement (CE) no 852/2004 du Parlement européen et
 du Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu
-par le règlement d’exécution (UE) 2015/2295, JO L 324 du
-10.12.2015, p. 5.
+par le règlement d’exécution (UE) 2016/759, JO L 126 du 14.5.2016,
+p. 13.
 
 35. Décision
 2006/168/CE
@@ -664,7 +655,7 @@ Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant
 le statut au regard de l’ESB des Etats membres ou des pays tiers, ou de
 leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 30.6.2007, p. 84; modifiée en dernier lieu par la décision d’exécution
-(UE) 2016/600, JO L 103 du 19.4.2016, p. 41
+(UE) 2016/701, JO L 121 du 11.5.2016, p. 22.
 
 44. Décision
 2007/642/CE
@@ -1044,6 +1035,19 @@ denrées alimentaires et d’aliments pour animaux originaires ou en
 provenance du Japon à la suite de l’accident survenu à la centrale
 nucléaire de Fukushima, et abrogeant le règlement d’exécution (UE)
 no 322/2014, version du JO L 3 du 6.1.2016, p. 5.
+
+82. Règlement
+d’exécution
+(UE) 2016/759
+
+Règlement d’exécution (UE) 2016/759 de la Commission du
+28 avril 2016 établissant les listes des pays tiers, parties de pays tiers
+et territoires en provenance desquels les États membres doivent
+autoriser l’introduction dans l’Union de certains produits d’origine
+animale destinés à la consommation humaine, fixant les exigences en
+matière de certification, modifiant le règlement (CE) no 2074/2005 et
+abrogeant la décision 2003/812/CE, version du JO L 126 du
+14.5.2016, p. 13.
 
 13
 

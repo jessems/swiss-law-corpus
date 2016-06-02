@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2016-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160426-it-pdf-a.pdf"
+version: "2016-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20160603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20160603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 26 aprile 2016)
+del 18 novembre 2015 (Stato 3 giugno 2016)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -267,8 +267,8 @@ della GU L 195 del 2.6.2004, pag. 12.
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 29 gen. 2016 (RU 2016 475), del 30 mar. 2016
 (RU 2016 1045), del 31 mar. 2016 (RU 2016 1047), del 21 apr. 2016 (RU 2016 1203),
-dell’8 apr. 2016 (RU 2016 1179) e del 19 apr. 2016, in vigore dal 26 apr. 2016 (RU 2016
-1201).
+dell’8 apr. 2016 (RU 2016 1179), del 19 apr. 2016 (RU 2016 1201) e del 27 mag. 2016, in
+vigore dal 3 giu. 2016 (RU 2016 1661).
 
 4
 
@@ -390,7 +390,7 @@ animale importati dalla Cina, GU L 348 del 21.12.2002, pag. 154;
 modificata da ultimo dalla decisione di esecuzione (UE) 2015/1068,
 GU L 174 del 3.7.2015, pag. 30.
 
-18. …
+18. ...
 19. Decisione
 2003/459/CE
 
@@ -407,15 +407,7 @@ per l’importazione di involucri di origine animale da paesi terzi,
 GU L 285 del 1.11.2003, pag. 38; modificata dalla decisione
 2004/414/CE, GU L 151 del 30.4.2004, pag. 65.
 
-21. Decisione
-2003/812/CE
-
-Decisione 2003/812/CE della Commissione, del 17 novembre 2003,
-che stabilisce elenchi di paesi terzi dai quali gli Stati membri autorizzano l’importazione di determinati prodotti destinati al consumo
-umano disciplinati dalla direttiva 92/118/CEE del Consiglio,
-GU L 305 del 22.11.2003; modificata da ultimo dalla decisione
-2006/696/CE, GU L 295 del 25.10.2006, pag. 1.
-
+21. ...
 22. Regolamento (CE) Regolamento (CE) n. 2160/2003 del Parlamento europeo e del Consin. 2160/2003
 glio, del 17 novembre 2003, sul controllo della salmonella e di altri
 agenti zoonotici specifici presenti negli alimenti, GU L 325 del
@@ -536,10 +528,10 @@ n. 2074/2005
 prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento
 europeo e del Consiglio e all’organizzazione di controlli ufficiali a
 norma dei regolamenti del Parlamento europeo e del Consiglio (CE)
-n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n.
-852/2004 del Parlamento europeo e del Consiglio e modifica dei
+n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE)
+n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei
 regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del
-22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2015/2295, GU L 324 del 10.12.2015, pag. 5.
+22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2016/759, GU L 126 del 14.5.2016, pag. 13.
 35. Decisione
 2006/168/CE
 
@@ -629,8 +621,8 @@ Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che
 fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro,
 di un paese terzo o di una delle loro regioni sulla base del loro rischio
 di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla
-decisione di esecuzione (UE) 2016/600, GU L 103 del 19.4.2016,
-pag. 41.
+decisione di esecuzione (UE) 2016/701, GU L 121 dell’11.5.2016,
+pag. 22.
 
 44. Decisione
 2007/642/CE
@@ -657,7 +649,7 @@ Decisione 2008/636/CE della Commissione, del 22 luglio 2008, che
 stabilisce l’elenco dei paesi terzi dai quali gli Stati membri autorizzano l’importazione di ovuli ed embrioni della specie suina, versione
 della GU L 206 del 2.8.2008, pag. 32.
 
-47. …
+47. ...
 48. Decisione
 2008/698/CE
 
@@ -949,7 +941,7 @@ sanitaria per l’introduzione nell’Unione di animali della specie suina,
 GU L 203 del 11.7.2014, pag. 91; modificato da ultimo dal regolamento di esecuzione (UE) 2015/1746, GU L 256 del 1.10.2015,
 pag. 5.
 
-77. …
+77. ...
 78. Regolamento di
 esecuzione (UE)
 2015/262
@@ -990,6 +982,19 @@ alimenti per animali e prodotti alimentari originari del Giappone o da
 esso provenienti, a seguito dell’incidente alla centrale nucleare di
 Fukushima e che abroga il regolamento di esecuzione (UE)
 n. 322/2014, versione della GU L 3 del 6.1.2016, pag. 5.
+
+82. Regolamento di
+esecuzione
+(UE) 2016/759
+
+Regolamento di esecuzione (UE) 2016/759 della Commissione, del
+28 aprile 2016, relativo alla definizione di elenchi di paesi terzi, parti
+di paesi terzi e territori dai quali gli Stati membri autorizzano
+l’introduzione nell’Unione di determinati prodotti di origine animale
+destinati al consumo umano e alla determinazione delle specifiche dei
+certificati, recante modifica del regolamento (CE) n. 2074/2005 e
+abrogazione della decisione 2003/812/CE GU L 126 del 14.5.2016,
+pag. 13.
 
 13
 
