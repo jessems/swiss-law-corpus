@@ -1,164 +1,194 @@
 ---
 jurisdiction: "UR"
 number: "2.2221"
-title: "GESETZ über den Amtszwang"
+title: "GESETZ zur Besetzung von Behörden"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/87318/de"
+version: "2016-06-06"
+source: "https://www.lexfind.ch/tolv/87322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17719"
 format: "pdf"
 ---
 
 2.2221
 GESETZ
-über den Amtszwang
-(LGB vom 4. Mai 18901; Stand am 1. Januar 2007)
+zur Besetzung von Behörden (GBB)
+(vom 5. Juni 2016 1 ; Stand am 6. Juni 2016)
 
-Die Landsgemeinde des Kantons Uri,
-in Vollziehung des Artikels 24 der Verfassung, auf Antrag des Landrates,
+Das Volk des Kantons Uri,
+gestützt auf Artikel 85 und 90 Absatz 1 der Verfassung des Kantons Uri 2 ,
 beschliesst:
+1. Kapitel:
+
+Zweck, Geltungsbereich
+
 Artikel 1
-1 Jeder
 
-wahlfähige Einwohner des Kantons ist gemäss Artikel 24 der
-Verfassung pflichtig, eine Beamtung, welche ihm von der Landsgemeinde2,
-einer Gemeindeversammlung oder der Korporationsgemeinde3 übertragen
-wird, zwei Amtsdauern4 zu besorgen. Zu einer spätern nochmaligen Übernahme der gleichen Beamtung kann niemand mehr verpflichtet werden.
-2 Eine freiwillig übernommene Wiederwahl steht für die betreffende Amtsdauer ebenfalls unter dem Amtszwange.
+Zweck
+
+Dieses Gesetz bezweckt, die Besetzung von Behörden sicherzustellen,
+wenn dieses Ziel nicht im ordentlichen Wahlverfahren erreicht werden kann.
 Artikel 2
-Ersatzwahlen, die im Laufe einer Amtsdauer getroffen werden, fallen in Berechnung.
+
+Geltungsbereich
+
+Dieses Gesetz gilt:
+a) für den Landrat und alle Behörden des Kantons, die das Volk zu wählen
+hat;
+b) für alle verfassungsmässigen Behörden der Einwohnergemeinden;
+c) für alle Behörden, die die Gemeindeversammlung zu wählen hat;
+d) für alle Behörden, die die Volksversammlung der Korporationen zu wählen hat;
+e) für alle Behörden, die das Volk der Landeskirchen zu wählen hat.
+2. Kapitel:
+
+Pflicht zur Übernahme eines Amts
+
 Artikel 3
-Bei Behörden, in welchen einzelne Mitglieder von Amts wegen mit besondern Verrichtungen betraut sind, wie Präsident, Verwalter, Waisenvogt und
-Kassier gilt der Umstand, schon einfaches Mitglied gewesen zu sein oder
-eine der erwähnten besondern Stellen bekleidet zu haben, nicht als Grund,
-eine andere Stelle der nämlichen Behörde ablehnen zu können.
-Artikel 4
-1 Eine untere Wahlbehörde kann niemanden zu einem Amte wählen, das
 
-unvereinbar mit dem von einer höhern Wahlbehörde verliehen ist.
+Grundsatz
+
+Wer wahlfähig ist, ist verpflichtet, ein Amt nach Artikel 2 zu übernehmen,
+sofern es sich nicht um ein Vollamt handelt.
+
 ___________
-
 1
-
-in Kraft getreten mit Annahme an der Landsgemeinde vom 4. Mai 1890
-(AB vom 15. Mai 1890)
 2
-Jetzt muss es heissen: «vom Volke...» (Revision der Verfassung von 1929)
-3
-Fassung gemäss LGB vom 3.5.1891
-4
-Fassung gemäss LGB vom 3.5.1891
+
+AB vom 9. Oktober 2015
+RB 1.1101
 
 1
 
 2.2221
-2 Die Unvereinbarkeit von Beamtungen wird durch Artikel 14 der Verfassung
+Artikel 4
 
-geregelt.
+Dauer
 
-3 Staatsangestellte, welche zu einem Amte gewählt werden, das mit ihrer
+1 Wer
 
-Anstellung unvereinbar ist, haben im Falle der Annahme5 des Amtes alsbald
-die Entlassung von der Anstellung einzureichen.
+verpflichtet ist, ein Amt zu übernehmen, hat dieses während zwei
+Amtsdauern auszuüben.
+2 Wer ein Amt freiwillig übernommen hat, muss es während der betreffenden Amtsdauer ausüben.
+3 Der Amtsantritt während einer Amtsdauer wird als volle Amtsdauer angerechnet.
 Artikel 5
 
-1 Den
+Ausschlussgründe
 
-Gemeinden bleibt überlassen, angemessene Beschränkungen in
-Übertragung von Gemeindebeschwerden eintreten zu lassen.
-2 Für die bezüglichen Beschlüsse ist die Genehmigung des Landrates einzuholen.
+Wenn die Wahl in eine Behörde Unvereinbarkeiten nach Artikel 76 Verfassung des Kantons Uri herbeiführte oder Gründe des Verwandtenausschlusses nach Artikel 77 Verfassung des Kantons Uri erzeugte, entfällt die Pflicht,
+ein Amt zu übernehmen.
 Artikel 6
-1 Der Amtszwang findet keine Anwendung:
 
-a) auf Personen, welche zur Zeit der Wahl das 65. Altersjahr bereits erreicht haben; mit dieser Altersgrenze hört auch die Verpflichtung zur
-Übernahme jedweder Vogtei oder Verwaltung auf;
-b) auf Staatsangestellte mit bestimmten Dienststunden.6
-2 Im Falle sie freiwillig ein Amt übernehmen, entscheidet über die Zulässigkeit der Landrat auf Antrag der Aufsichtsbehörde.
+Ablehnungsgründe
+
+Von der Pflicht, ein Amt zu übernehmen, ist befreit:
+a) wer mehr als 65 Jahre alt ist;
+b) wer bereits ein Amt ausübt, das der Übernahmepflicht unterliegt;
+c) wer bereits während zwei Amtsdauern der Behörde angehörte, in die er
+gewählt wurde;
+d) wer insgesamt während dreier Amtsperioden einer Behörde im Sinne
+dieses Gesetzes angehört hat;
+e) wem die Ausübung des Amts aus anderen wichtigen Gründen nicht zumutbar ist.
 Artikel 7
-1 Vom Amtszwange können im fernern nachstehende Gründe befreien, so
 
-lange sie vorhanden sind:
-a) körperliche Gebrechen und andauernde Krankheiten, welche die Erfüllung der Amtspflichten wesentlich erschweren;
-b) anderweitige Beamtungen oder Staatsanstellungen, deren Verpflichtungen beeinträchtigt werden könnten, sowie Ämterüberhäufung;
-c) wesentlicher Nachteil in der Gesundheit oder bedeutende Schädigung
-der ökonomischen Lage.
-2 Diesen Entlastungsgründen sind beizuzählen: langjährige, wichtige, dem
-Vaterland geleistete Dienste, verbunden mit vorgerücktem Alter.
+Gründe für den vorzeitigen Rücktritt
+
+Die Ausschluss- und Ablehnungsgründe sind sinngemäss anwendbar, wenn
+die gewählte Person vorzeitig vom Amt zurücktreten will.
 Artikel 8
-1 Glaubt jemand, gestützt auf die Bestimmungen des Artikels 7 eine Wahl
 
-ablehnen zu können, so hat er dies innert 14 Tagen nach erfolgter Wahlanzeige der Wahlbehörde anzuzeigen. Will ein Amt während der Amtsdauer
-___________
+Wechsel des Wohnsitzes
 
-5
-
-Änderung durch LGB vom 1. Mai 1892: «Die Landsgemeinde des Kantons Uri ...
-beschliesst, dass Staatsangestellte nicht Beamtungen versehen dürfen.»
-6
-Änderung durch LGB vom 1. Mai 1892: «Die Landsgemeinde des Kantons Uri ...
-beschliesst, dass Staatsangestellte nicht Beamtungen versehen dürfen.»
+Wer während der Amtsdauer aus dem Kanton, aus dem betreffenden Gerichtskreis, aus der betreffenden Gemeinde oder aus dem betreffenden
+Korporationsgebiet wegzieht, ist ohne Weiteres von der Pflicht entbunden,
+das Amt weiter auszuüben.
 
 2
 
 2.2221
-niedergelegt werden, so ist hievon die Wahlbehörde in Kenntnis zu setzen,
-bzw. bei ihrem nächsten Zusammentritte ein Entlassungsbegehren zu stellen.
-2 In besondern Fällen kann der Regierungsrat die ausserordentliche Einberufung einer Gemeindeversammlung anordnen.
-Artikel 97
-Findet eine Entlassung des Gewählten durch die Wahlbehörde nicht statt,
-entscheidet der Regierungsrat nach Massgabe des Gesetzes.
+3. Kapitel:
+
+Verfahren
+
+Artikel 9
+
+Ablehnung der Wahl
+
+1 Wer einen Ausschluss- oder Ablehnungsgrund für sich geltend macht, hat
+
+das innert zehn Tagen seit der Wahl der zuständigen Behörde gegenüber
+schriftlich zu erklären. Die behaupteten Ausschluss- und Ablehnungsgründe
+sind darzulegen.
+2 Zuständig zur Beurteilung des Ablehnungsgesuchs ist:
+a) bei der Wahl in eine Behörde des Kantons der Regierungsrat;
+b) bei der Wahl in eine Behörde der Einwohnergemeinde der Gemeinderat;
+c) bei der Wahl in eine Behörde der Korporation der Engere Rat und
+d) bei der Wahl in eine Behörde der Landeskirche der Kleine Landeskirchenrat beziehungsweise der Kirchenrat.
+3 Solange der Entscheid nicht rechtskräftig ist, hat die betreffende Person
+das fragliche Amt nicht auszuüben.
 Artikel 10
-Entlassungsbegehren als Mitglied des Landrates sind direkt an diesen zu
-richten und von ihm zu entscheiden.
+
+Vorzeitiger Rücktritt
+
+Wer vorzeitig vom Amt zurücktreten will, hat das der zuständigen Behörde
+gegenüber zu erklären. Artikel 9 ist sinngemäss anzuwenden. Das Amt ist
+jedoch bis zum rechtskräftigen Entscheid weiter auszuüben.
 Artikel 11
-Ein Gewählter, der um Entlassung von seinem Amte einkommt, hat dasselbe zu besorgen und ist dafür verantwortlich, bis der Entscheid letztinstanzlich getroffen ist.
+
+Rechtsmittel
+
+1 Entscheidungen der zuständigen Behörde sind nach den Bestimmungen
+
+der Verordnung über die Verwaltungsrechtspflege 3 anfechtbar.
+2 Der Entscheid des Regierungsrats kann mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
+3 Die Gemeinden, Korporationen und Landeskirchen sind, soweit es um
+Gemeinde-, Korporations- oder Landeskirchenämter geht, zur Verwaltungsgerichtsbeschwerde berechtigt.
+4. Kapitel:
+
+Strafbestimmung
+
 Artikel 12
-1 Wer die Annahme eines der in Artikel 1 erwähnten Ämter, zu dessen Tra-
+1 Wer sich zu Unrecht weigert, ein Amt nach diesem Gesetz auszuüben,
 
-gung er verpflichtet worden ist, verweigert, oder durch Vernachlässigung der
-Amtspflichten zu erkennen gibt, sein Amt nicht besorgen zu wollen, macht
-sich der Amtsverweigerung schuldig.
-2 Die Anzeige derselben hat beim Regierungsrat zu erfolgen.8
-3 Zur Erstattung dieser Anzeigen sind verpflichtet: für die von der Landsgemeinde oder dem Landrate übertragenen administrativen Ämter der Regierungs- bzw. der Erziehungsrat; für die Gerichtsstellen das Obergericht und
-für die von der Gemeindeversammlung getroffenen Wahlen der Gemeinderat.
-Artikel 139
-Das Obergericht ist zuständig, auf Anzeige hin eine allfällige Strafe für die
-Amtsverweigerung auszusprechen.
+wird mit einer Busse bis zu 5 000 Franken bestraft.
+2 Der Regierungsrat, die betroffene Gemeinde, Korporation oder Landeskir-
 
-___________
-7
-8
-9
+che hat die ungerechtfertigte Amtsverweigerung der Staatsanwaltschaft mit___________
+3
 
-Fassung gemäss VA vom 17. Mai 1992, in Kraft seit 1. Juni 1995
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
+VRPV; RB 2.2345
 
 3
 
 2.2221
-Artikel 14
-1 Die Strafe für die Amtsverweigerung beträgt Fr. 200.— bis 1 000.—. Die
+zuteilen. Diese entscheidet im Strafbefehlsverfahren nach den Bestimmungen der Schweizerischen Strafprozessordnung 4 .
+5. Kapitel:
 
-betreffende Summe fällt in die Kasse des Kantons, wenn es eine kantonale
-Beamtung, dagegen in diejenige der betreffenden Gemeinde, wenn es eine
-Gemeindebeamtung betrifft.10
-2 Das Obergericht hat bei Ansetzung der Strafe Rücksicht zu nehmen auf
-die Wichtigkeit des Amtes. Die geschwächte Gesundheit, ungünstige Vermögens- und Erwerbsverhältnisse, die angestrengte private oder amtliche
-Beschäftigung und bereits erfüllte Dienste des Beklagten sind als Milderungsgründe in Betracht zu ziehen.
+Schlussbestimmungen
+
+Artikel 13
+
+Aufhebung bisherigen Rechts
+
+Das Gesetz vom 4. Mai 1890 über den Amtszwang 5 wird aufgehoben.
+Artikel 14
+
+Übergangsbestimmung
+
+Für die laufende Amtsdauer gilt das bisherige Recht.
 Artikel 15
-Eine Bestrafung tritt nicht ein, wenn der Gewählte während der Amtsdauer
-den Kanton, bzw. den Gerichtskreis oder die Gemeinde verlässt und auswärts ein festes Domizil gründet.
-Artikel 16
-Beschwerden über die Verweigerung der Übernahme von Stellen, welche
-gestützt auf staatlich genehmigte Statuten zu besetzen sind, entscheidet der
-Regierungsrat. (Siehe auf Artikel 62, lit. n, der Verfassung).
+
+Inkrafttreten
+
+Dieses Gesetz tritt mit der Annahme in der Volksabstimmung in Kraft.
+
+Im Namen des Volkes
+Frau Landammann: Dr. Heidi Z’graggen
+Der Kanzleidirektor: Roman Balli
 
 ___________
-10
+4
+5
 
-Die Textwiedergabe in Ldb. Bd. I S. 175 hat - offenbar in redaktioneller Anpassung an
-die Änderung des Art. 1 durch den LGB vom 3.5.1891 - folgende Fassung des Schlusses
-dieses Satzes: « ..., in diejenige der betreffenden Gemeinde, wenn es eine Gemeindebeamtung und in diejenige der betreffenden Korporation, wenn es eine Korporationsbeamtung betrifft.»
+StPO; SR 312.0
+RB 2.2221
 
 4
