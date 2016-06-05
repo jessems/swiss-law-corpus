@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2016-04-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3783/show_as_json"
+version: "2016-06-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 24. April 2016)
+Vom 29. Juni 2006 (Stand 6. Juni 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -684,7 +684,7 @@ erlässt folgendes Gesetz:
 
 - a) Kommission für Denkmalsubventionen;
 - b) Erziehungsrat;
-- c) Bankrat der Basler Kantonalbank;
+- c) \* …
 - d) Verwaltungsrat der Industriellen Werke Basel;
 - e) Verwaltungsrat der Basler Verkehrs-Betriebe.
 
@@ -778,6 +778,7 @@ KB 05.07.2006
 | 09.09.2015 | 25.10.2015 | § 52 Abs. 2 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 60 Abs. 3 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 74 Abs. 1 | geändert | KB 12.09.2015 |
+| 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. c) | aufgehoben | KB 12.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -836,6 +837,7 @@ KB 05.07.2006
 | § 82 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 85 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
+| § 85 Abs. 1, lit. c) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 12.12.2015 |
 | § 88 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 
 [^1]: SG 111.100.
