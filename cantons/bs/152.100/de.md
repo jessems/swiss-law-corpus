@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2016-04-24"
-source: "https://www.lexfind.ch/tolv/10782/de"
+version: "2016-06-06"
+source: "https://www.lexfind.ch/tolv/10783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Geschäftsordnung des Grossen Rates
 152.100
 
 Gesetz über die Geschäftsordnung des Grossen Rates (GO)
-Vom 29. Juni 2006 (Stand 24. April 2016)
+Vom 29. Juni 2006 (Stand 6. Juni 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 99 der Verfassung des Kantons Basel-Stadt vom 23.
 März 2005 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02 vom 23.
@@ -1528,8 +1528,7 @@ a)
 Kommission für Denkmalsubventionen;
 b)
 Erziehungsrat;
-c)
-Bankrat der Basler Kantonalbank;
+c) 56) …
 d)
 Verwaltungsrat der Industriellen Werke Basel;
 e)
@@ -1556,7 +1555,7 @@ a)
 b)
 c)
 
-Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert: 56)
+Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert: 57)
 Das Reglement zu den §§ 40 und 43 des Gesetzes über die
 Geschäftsordnung des Grossen Rates vom 29. Juni 1983 wird
 aufgehoben.
@@ -1567,6 +1566,8 @@ Titel vor § 85 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
 2013; Geschäftsnr. 12.5238.)
 § 85 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013; Ge schäftsnr. 12.5238.)
 56)
+Aufgehoben am 9. Dezember 2015, wirksam seit 6. Juni 2016 (KB 12.12.2015)
+57)
 § 87: Diese Änderung wird hier nicht abgedruckt.
 54)
 
@@ -1579,7 +1580,7 @@ Geschäftsordnung des Grossen Rates
 152.100
 
 (5.)III. Übergangs- und Schlussbestimmung
-§ 88. 57)
+§ 88. 58)
 
 Übergangsrecht
 
@@ -1592,7 +1593,7 @@ wird nach Eintritt der Rechtskraft am 9. September 2006 (Kunigundentag) wirksam.
 Begnadigung wird am 1. Februar 2009 wirksam.
 1
 
-57)
+58)
 
 § 88 aufgehoben durch GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013; Geschäftsnr. 12.5238.)
 
