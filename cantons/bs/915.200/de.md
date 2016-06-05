@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "915.200"
 title: "Gesetz über die Basler Kantonalbank"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/915.200/versions/3559/show_as_json"
+version: "2016-06-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/915.200/versions/6216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3719"
 format: "lexwork"
 ---
@@ -13,230 +13,279 @@ format: "lexwork"
 
 Gesetz über die Basler Kantonalbank
 
-Vom 30. Juni 1994 (Stand 1. Januar 1995)
+Vom 9. Dezember 2015 (Stand 6. Juni 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-auf Antrag des Regierungsrates,
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 13.0287.01 vom 14. Oktober 2013 sowie in die Berichte der Finanzkommission Nr. 13.0287.02 vom 23. September 2015 und Nr. 13.0287.03 vom 10. November 2015,
 
 beschliesst:
 
-# I. Allgemeines
+# I. Rechtsform und Zweck
 
-###### § 1 Rechtsform/Firma/Sitz
+###### § 1 Firma, Rechtsform, Sitz
 
-<sup>1</sup> Unter der Firma «Basler Kantonalbank» (Banque Cantonale de Bâle/Cantonal Bank of Basel) besteht mit Sitz in Basel-Stadt ein kantonales, staatliches Bankinstitut.
+<sup>1</sup> Unter der Firma «Basler Kantonalbank» (Banque Cantonale de Bâle / Banca Cantonale di Basilea / Banca Chantunala Basilaisa / Cantonal Bank of Basel) besteht eine selbständige, öffentlich-rechtliche Anstalt mit Sitz in Basel.
 
-<sup>2</sup> Die Bank ist eine selbständige, von der Staatsverwaltung getrennte öffentlich-rechtliche Anstalt mit eigener juristischer Persönlichkeit.
+###### § 2 Zweck
 
-<sup>3</sup> Die Bank betreibt auf dem Gebiete des Kantons Basel-Stadt Geschäftsstellen.
+<sup>1</sup> Die Basler Kantonalbank betätigt sich als Universalbank. Sie ermöglicht ihrer Kundschaft die sichere und zinstragende Anlage ihrer Ersparnisse und anderer Gelder.
 
-<sup>4</sup> Die Bank kann in der ausländischen Grenzregion Tochtergesellschaften, als Bank oder Finanzgesellschaften, gründen und betreiben.
+<sup>2</sup> Sie ermöglicht nach Massgabe ihrer Mittel und den Verhältnissen am Geld- und Kapitalmarkt zunächst der Bevölkerung und der Volkswirtschaft des Kantons Basel-Stadt die Befriedigung ihrer Kredit- und Geldbedürfnisse.
 
-###### § 2 Staatsgarantie
+<sup>3</sup> Sie trägt unter besonderer Berücksichtigung der Bedürfnisse der gegenwärtigen Bevölkerung, der Wirtschaft und der öffentlichen Hand zu einer ausgewogenen sowie ökologisch, wirtschaftlich und sozial nachhaltigen Entwicklung des Kantons Basel-Stadt bei, die zugleich die Fähigkeit künftiger Generationen nicht gefährdet, ihre eigene Bedürfnisse zu befriedigen.
 
-<sup>1</sup> Für die Verbindlichkeiten der Bank haften in erster Linie ihre eigenen Mittel, in zweiter Linie der Kanton Basel-Stadt.
+<sup>4</sup> Sie fördert die Chancengleichheit und die Gleichberechtigung.
 
-<sup>2</sup> Keine Staatsgarantie besteht für das Partizipationskapital.
+<sup>5</sup> Sie ist nach kaufmännischen Grundsätzen zu führen und strebt einen ihrem Zweck angemessenen Gewinn an.
 
-###### § 3 Zweck/Aufgabe
+# II. Geschäftskreis
 
-<sup>1</sup> Die Bank betätigt sich als Universalbank. Die Bank ermöglicht ihrer Kundschaft die sichere und zinstragende Anlage ihrer Ersparnisse und anderer Gelder.
+###### § 3 Sachlicher Geschäftskreis
 
-<sup>2</sup> Die Bank ermöglicht nach Massgabe ihrer Mittel und den Verhältnissen am Geld- und Kapitalmarkt zunächst der Bevölkerung und der Volkswirtschaft des Kantons Basel-Stadt die Befriedigung ihrer Kredit- und Geldbedürfnisse.
+<sup>1</sup> Die Basler Kantonalbank betreibt im Rahmen ihres Zwecks alle Bankgeschäfte.
 
-# II. Grundkapital und Betriebsmittel
+<sup>2</sup> Sie beachtet die anerkannten Regeln des Risikomanagements und betreibt eine der Grösse der Bank, insbesondere ihrer Ertragskraft, ihrem Eigenkapital und ihren liquiden Mitteln angepasste Risikopolitik.
 
-###### § 4 Grundkapital
+<sup>3</sup> Besonders riskante Geschäftsarten sind der Basler Kantonalbank untersagt. Der Handel im eigenen Namen und auf eigene Rechnung ist zulässig, wenn er primär für die Befriedigung von Bedürfnissen der Kundinnen und Kunden notwendig ist. Die Basler Kantonalbank verfolgt eine vorsichtige Kreditvergabe.
 
-<sup>1</sup> Das Grundkapital besteht aus dem Dotationskapital und dem Partizipationskapital.
+<sup>4</sup> Die Basler Kantonalbank trifft die erforderlichen angemessenen Vorkehrungen, um die Entgegennahme von unversteuerten Vermögenswerten zu verhindern.
 
-<sup>2</sup> Das Dotationskapital wird vom Kanton zur Verfügung gestellt und durch Beschluss des Grossen Rates festgelegt. Es wird dem Kanton zu dessen Selbstkosten aus dem Reingewinn verzinst.
+###### § 4 Geografischer Geschäftskreis
 
-<sup>3</sup> Das Partizipationskapital kann von der Bank durch Ausgabe von Partizipationsscheinen geschaffen werden; es darf die Höhe des ausstehenden Dotationskapitals nicht übersteigen. Die Partizipationsscheine geben Anrecht auf eine Dividende. Das Nähere wird durch den Bankrat in einem Reglement bestimmt.
+<sup>1</sup> Die Basler Kantonalbank ist in erster Linie in der Region Basel tätig. Sie betreibt auf dem Gebiet des Kantons Basel-Stadt Geschäftsstellen und kann in der Schweiz Zweigstellen errichten.
 
-###### § 5 Weitere Betriebsmittel
+<sup>2</sup> Geschäfte in der übrigen Schweiz und im Ausland sind zulässig, soweit sie dem Zweck entsprechen und der Basler Kantonalbank daraus keine unverhältnismässigen Risiken erwachsen sowie dadurch die Befriedigung der Geld- und Kreditbedürfnisse im Kanton nicht beeinträchtigt wird.
 
-<sup>1</sup> Die Bank beschafft sich die übrigen Betriebsmittel durch Aufnahme von Fremdgeldern in allen banküblichen Formen.
+###### § 5 Tochtergesellschaften, kontrollierte Unternehmen, Beteiligungen und Zusammenarbeit
 
-###### § 6 Besteuerung
+<sup>1</sup> Die Basler Kantonalbank kann in der Schweiz und in der ausländischen Grenzregion Tochtergesellschaften gründen, sich an anderen Unternehmen beteiligen oder mit anderen Banken strategische Kooperationen eingehen, soweit dies mit ihrem Zweck übereinstimmt sowie entweder im öffentlichen Interesse oder im Interesse der Basler Kantonalbank selbst liegt.
 
-<sup>1</sup> Die Bank ist von direkten kantonalen Steuern befreit.
+<sup>2</sup> Sie wirkt darauf hin, dass von ihr kontrollierte Unternehmen die Auflagen gemäss § 3 Abs. 2 bis 4 und § 4 Abs. 2 erfüllen.
 
-# III. Geschäftskreis
+###### § 6 Einzelheiten der Geschäftstätigkeit
 
-###### § 7 Umfang
+<sup>1</sup> Die Einzelheiten der Geschäftstätigkeit gemäss §§ 3 bis 5 werden im Geschäfts- und Organisationsreglement geregelt.
 
-<sup>1</sup> Die Bank tätigt im In- und Ausland alle Bankgeschäfte, die der Betrieb einer Universalbank üblicherweise mit sich bringen kann.
+# III. Finanzierung und Staatsgarantie
 
-<sup>2</sup> Besonders riskante Geschäftsarten sind der Bank untersagt.
+###### § 7 Eigenmittel
 
-<sup>3</sup> Die Bank ist ermächtigt, sich an Unternehmen zu beteiligen, wenn dies entweder im öffentlichen Interesse des Kantons oder der Schweiz oder im Interesse der baselstädtischen oder der regionalen Volkswirtschaft oder im Interesse der Bank selbst liegt.
+<sup>1</sup> Die Eigenmittel bestehen aus dem Dotationskapital und dem Partizipationskapital sowie aus Reserven. Weitere eigene Mittel können durch die Aufnahme von nachrangigen Verbindlichkeiten gebildet werden.
 
-###### § 8 Beteiligungen und Zusammenarbeit
+<sup>2</sup> Das Dotationskapital wird vom Kanton unbefristet zur Verfügung gestellt. Es wird dem Kanton nach Möglichkeit aus dem Jahresgewinn entschädigt.
 
-<sup>1</sup> Die Bank kann mit anderen Banken zusammenarbeiten und sich an Gemeinschaftswerken des Kantonalbankenverbandes, anderer Kantonalbanken, Banken oder Standesorganisationen beteiligen.
+<sup>3</sup> Das Partizipationskapital kann von der Basler Kantonalbank durch Ausgabe von Partizipationsscheinen geschaffen werden; es darf die Höhe des ausstehenden Dotationskapitals nicht übersteigen. Die Partizipationsscheine geben Anrecht auf eine Dividende.
+
+<sup>4</sup> Die Basler Kantonalbank verfügt über eine angemessene Eigenmittelausstattung, welche die Grundlage für weitere Wertschöpfungen bildet und zur Risikoreduktion sowie zur Wahrung der strategischen Handlungsfähigkeit beiträgt.
+
+###### § 8 Fremdmittel
+
+<sup>1</sup> Die Basler Kantonalbank beschafft sich die übrigen Betriebsmittel durch Aufnahme von Fremdgeldern in allen banküblichen Formen.
+
+###### § 9 Staatsgarantie
+
+<sup>1</sup> Für die Verbindlichkeiten der Basler Kantonalbank haften in erster Linie ihre eigenen Mittel, in zweiter Linie der Kanton Basel-Stadt.
+
+<sup>2</sup> Keine Staatsgarantie besteht
+
+- a) für das Partizipationskapital,
+- b) für nachrangige Verbindlichkeiten der Basler Kantonalbank,
+- c) für Verbindlichkeiten der Basler Kantonalbank gegenüber Tochtergesellschaften und kontrollierten Unternehmen und deren Gläubiger oder Gesellschafter,
+- d) für Verbindlichkeiten der Tochtergesellschaften und kontrollierten Unternehmen selbst.
+
+<sup>3</sup> Die Basler Kantonalbank entschädigt den Kanton für die Staatsgarantie.
 
 # IV. Organisation
 
-###### § 9 Organe
+###### § 10 Organe
 
-<sup>1</sup> Die Organe der Bank sind:[^1]
+<sup>1</sup> Die Organe der Basler Kantonalbank sind:
 
 - a) der Bankrat,
-- b) der Bankratsausschuss,
-- c) die Geschäftsleitung.
+- b) die Geschäftsleitung,
+- c) die Prüfgesellschaft.
 
-###### § 10 Bankrat
+###### § 11 Bankrat
 
-<sup>1</sup> Der Bankrat besteht aus der Bankratspräsidentin oder dem Bankratspräsidenten und zwölf Mitgliedern. Die Präsidentin oder der Präsident und die übrigen Mitglieder des Bankrates werden alle vier Jahre vom Grossen Rat gewählt und können auf Antrag des Regierungsrates vom Grossen Rat abberufen werden.
+<sup>1</sup> Der Bankrat besteht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und zwischen fünf und neun weiteren Mitgliedern. Der Bankrat konstituiert sich im Übrigen selbst.
 
-<sup>2</sup> Der Bankrat ist beschlussfähig, wenn ausser der Präsidentin oder dem Präsidenten oder der Vizepräsidentin oder dem Vizepräsidenten wenigstens noch sechs weitere Mitglieder anwesend sind.
+<sup>2</sup> Die Amtsdauer beträgt vorbehältlich einer Abberufung durch den Regierungsrat vier Jahre. Insgesamt darf die Amtszeit eines Mitglieds 16 Jahre nicht überschreiten.
 
-<sup>3</sup> Der Bankrat entscheidet mit Stimmenmehrheit. Die oder der Vorsitzende gibt bei Stimmengleichheit den Ausschlag.
+<sup>3</sup> Der Bankrat ist ausgewogen zusammen zu setzen, so dass er in seiner Gesamtheit alle für die Basler Kantonalbank wesentlichen Kompetenzen abdeckt. Die Mitglieder des Bankrats müssen für ihre Tätigkeit bei der Basler Kantonalbank qualifiziert und in der Lage sein, die Aktivitäten der Basler Kantonalbank selbständig zu beurteilen. Darüber hinaus müssen sie ein genügend grosses Mass an Verständnis für den Leistungsauftrag und die öffentliche Aufgabe der Basler Kantonalbank aufweisen. Sie müssen berufliche Qualifikationen aufweisen oder Erfahrung haben vor allem in einem der folgenden Bereiche:
 
-<sup>4</sup> Der Bankrat fasst seine Beschlüsse und erledigt die Wahlgeschäfte in offener Abstimmung, wenn nicht dessen Mehrheit das schriftliche Verfahren verlangt. Für Wahlgeschäfte kann jedes Mitglied des Bankrates das schriftliche Verfahren verlangen.
+- a) abgeschlossenes Studium zweckmässigerweise in Wirtschaftswissenschaften, Jurisprudenz, Finanz- und Rechnungswesen oder Revision oder
+- b) mehrjährige Erfahrung in der Unternehmensführung oder
+- c) mehrjährige berufliche Erfahrung im Finanzsektor oder in der Revision.
 
-###### § 11 Aufgaben und Befugnisse
+<sup>4</sup> Die Mehrheit der Mitglieder muss im Kanton Basel-Stadt wohnhaft sein.
 
-<sup>1</sup> Der Bankrat ist das oberste Organ der Bank. Er übt die ihm durch den Gesetzgeber zugewiesenen sowie insbesondere folgende Aufgaben aus:
+<sup>5</sup> In den Bankrat nicht wählbar sind:
 
-- a) Wahl der Vizepräsidentin oder des Vizepräsidenten des Bankrates und der Mitglieder des Bankratsausschusses.
-- b) Wahl und Entlassung der Direktionspräsidentin oder des Direktionspräsidenten, der übrigen Mitglieder der Geschäftsleitung und der Mitglieder der Direktion.
-- c) Wahl und Entlassung der Chefinspektorin oder des Chefinspektors unter Vorbehalt der Genehmigung durch den Regierungsrat.
-- d) Antragsstellung an den Regierungsrat bezüglich Wahl der bankengesetzlichen Revisionsstelle.
-- e) Festlegen und Durchsetzung der Unternehmens- einschliesslich der Personalpolitik und der Leitlinien der Geschäftstätigkeit.
-- f) Erlass des Geschäftsreglementes und allfälliger anderer Reglemente für die einzelnen Geschäftszweige sowie für Personalangelegenheiten. Für Personalfragen ist die angemessene Mitsprache des Personals zu regeln.
-- g) Entscheid über Eröffnung und Schliessung von Geschäftsstellen sowie die Gründung von Tochtergesellschaften in der ausländischen Grenzregion.
-- h) Festsetzung der Entschädigung an die Mitglieder des Bankrates unter Vorbehalt der Genehmigung durch den Regierungsrat.
-- i) Festsetzung der Basiszinssätze der Hypotheken im 1. Rang für Wohnbauten und der gewöhnlichen Sparhefte und Sparkonten. Das Geschäftsreglement regelt die Einzelheiten.
-- k) Beschlussfassung über Jahresbericht und -rechnung zuhanden des Regierungsrates.
-- l) Entscheid über das jährliche Budget und den mehrjährigen Finanzplan.
-- m) Beschlussfassung über die Schaffung, Erhöhung und Reduktion des Partizipationskapitals und die Ausgabe von Partizipationsscheinen sowie Festsetzung der Dividende auf das Partizipationskapital unter Vorbehalt der Genehmigung durch den Regierungsrat.
-- n) Behandlung aller Geschäfte gemäss Geschäftsreglement.
+- a) Mitglieder des Grossen Rates, des Regierungsrates und weitere Magistratspersonen;
+- b) Mitarbeitende der kantonalen Verwaltung, denen Aufgaben im Zusammenhang mit der Basler Kantonalbank übertragen sind sowie
+- c) Mitglieder von Strategie- und Aufsichtsorganen von öffentlich-rechtlichen Anstalten, die vollumfänglich von öffentlichen Organen des Kantons bestellt werden.
 
-###### § 12 Bankratsausschuss
+<sup>6</sup> Kein Mitglied des Bankrats darf der Geschäftsleitung angehören oder in anderer Funktion (insbesondere Aufträge, Mandate, Anstellungen) für die Basler Kantonalbank tätig sein. Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft oder in einem gefestigten Konkubinat leben, im ersten oder zweiten Grad verwandt oder verschwägert sind, dürfen nicht gleichzeitig den Bankorganen angehören.
 
-<sup>1</sup> Der Bankratsausschuss besteht aus der Bankratspräsidentin oder dem Bankratspräsidenten, der Vizepräsidentin oder dem Vizepräsidenten sowie drei weiteren Mitgliedern des Bankrates. Die übrigen Mitglieder des Bankrates fungieren im Turnus als Ersatz der ordentlichen Bankratsausschussmitglieder. Der Bankratsausschuss ist beschlussfähig, wenn ausser der Präsidentin oder dem Präsidenten oder der Vizepräsidentin oder dem Vizepräsidenten zwei weitere Mitglieder anwesend sind.
+<sup>7</sup> Der Bankrat regelt die weiteren Einzelheiten wie Geschäftsführung, Organisation, Beschlussfähigkeit und Beschlussfassung im Organisations- und Geschäftsreglement.
 
-<sup>2</sup> Die Vizepräsidentin oder der Vizepräsident wird auf vier, die übrigen Mitglieder werden auf zwei Jahre gewählt.
+###### § 12 Aufgaben und Befugnisse des Bankrates
 
-<sup>3</sup> Für Wahlen und Abstimmungen gilt das Verfahren nach § 10 Abs. 3 und 4 dieses Gesetzes sinngemäss.
+<sup>1</sup> Der Bankrat ist das oberste Organ der Basler Kantonalbank. Ihm steht die Oberleitung, Aufsicht und Kontrolle der Geschäftsführung zu. Er besorgt alle Angelegenheiten und kann in allen Angelegenheiten Beschluss fassen, die nicht nach Gesetz oder Reglement einem anderen Organ übertragen sind.
 
-<sup>4</sup> Der Bankratsausschuss kann in dringenden Fällen Geschäfte, für welche der Bankrat zuständig ist, von sich aus erledigen. Der Bankrat ist in der nächsten Sitzung über die getroffenen Entscheidungen zu orientieren.
+<sup>2</sup> Dem Bankrat obliegen folgende unübertragbare und unentziehbare Oberleitungs-, Aufsichts- und Kontrollaufgaben:
 
-<sup>5</sup> Im Übrigen werden die Befugnisse des Bankratsausschusses und der Bankratspräsidentin oder des Bankratspräsidenten im Geschäftsreglement umschrieben.
+- a) Festlegung der Organisation, Erlass des Geschäfts- und Organisationsreglements unter Vorbehalt der Genehmigung durch den Regierungsrat und weiterer Spezialreglemente der Basler Kantonalbank sowie Erteilung der dafür notwendigen Weisungen;
+- b) Beschlussfassung über die Unternehmensstrategie im Rahmen des Gesetzes und der Eignerstrategie sowie über die Risikopolitik;
+- c) Ernennung und Abberufung der Mitglieder der Geschäftsleitung und der zweiten Führungsebene, Aufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen sowie Entgegennahme der periodischen Berichterstattung der Geschäftsleitung über die Lage der Basler Kantonalbank und den laufenden Geschäftsgang;
+- d) Ernennung und Abberufung der Leiterin oder des Leiters des Inspektorates sowie Entgegennahme der Berichte des Inspektorates und die Aufsicht über die Umsetzung der Verbesserungsvorschläge des Inspektorates;
+- e) Antragsstellung an den Regierungsrat bezüglich Wahl der Prüfgesellschaft sowie Entgegennahme und Besprechung der Berichte der Prüfgesellschaft über die Aufsichts- und Rechnungsprüfung, Weiterleitung derselben an den Regierungsrat unter Beachtung des Bankkundengeheimnisses und die Aufsicht über die Umsetzung ihrer Verbesserungsvorschläge;
+- f) Entscheid über Eröffnung und Schliessung von Geschäfts- und Zweigstellen, über Gründung, Erwerb und Veräusserung von Tochtergesellschaften und anderen wesentlichen Beteiligungen sowie über Errichtung von Stiftungen;
+- g) Verantwortung für die Errichtung und Aufrechterhaltung einer den Erfordernissen der Basler Kantonalbank und den gesetzlichen Bestimmungen genügende Rechnungslegung und Finanzplanung sowie für ein den gesetzlichen Anforderungen genügendes Risikomanagement und internes Kontrollsystem (IKS);
+- h) die Festlegung des Entschädigungsmodells für den Bankrat unter Vorbehalt der Genehmigung durch den Regierungsrat;
+- i) Verabschiedung des Geschäftsberichtes (Jahresbericht und -rechnung) unter Vorbehalt der Genehmigung durch den Regierungsrat;
+- j) die Beschlussfassung über die Schaffung, Erhöhung und Reduktion des Partizipationskapitals und die Ausgabe von Partizipationsscheinen sowie Festsetzung der Dividende auf das Partizipationskapital unter Vorbehalt der Genehmigung durch den Regierungsrat.
 
-###### § 13 Geschäftsleitung
+<sup>3</sup> Der Bankrat hat zusätzlich die ihm im Geschäfts- und Organisationsreglement zugewiesenen weiteren Oberleitungs-, Aufsichts- und Kontrollaufgaben und Kompetenzen.
 
-<sup>1</sup> Die Geschäftsleitung besteht aus der Direktionspräsidentin oder dem Direktionspräsidenten sowie den Bereichsleiterinnen oder Bereichsleitern.
+###### § 13 Bankratsausschüsse
 
-<sup>2</sup> Die Direktionspräsidentin oder der Direktionspräsident ist gegenüber den weiteren Geschäftsleitungsmitgliedern weisungsbefugt. Das Geschäftsreglement regelt die Kompetenzaufteilung zwischen der Direktionspräsidentin oder dem Direktionspräsidenten und der Geschäftsleitung sowie die Arbeitsteilung der Geschäftsleitung.
+<sup>1</sup> Der Bankrat kann die Vorbereitung und die Ausführung seiner Beschlüsse oder die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er bildet aus seiner Mitte mindestens einen Prüfungsausschuss (Audit Committee) und einen Entschädigungsausschuss.
 
-<sup>3</sup> Die Wahl und die Entlassung der Mitglieder der Geschäftsleitung und ihrer Stellvertreter unterliegen der Genehmigung des Regierungsrates.
+###### § 14 Geschäftsleitung
 
-###### § 14 Aufgabe der Geschäftsleitung
+<sup>1</sup> Der Geschäftsleitung obliegt die Geschäftsführung der Basler Kantonalbank.
 
-<sup>1</sup> Der Direktionspräsidentin oder dem Direktionspräsidenten sowie den übrigen Mitgliedern der Geschäftsleitung obliegt die Geschäftsführung der Bank nach Massgabe der bankgeschäftswesentlichen Bundesgesetzgebung, dieses Gesetzes und aller Reglemente. Die Geschäftsleitung stellt dem Bankratsausschuss Antrag über die zu behandelnden Geschäfte und führt Beschlüsse des Bankrates und des Bankratsausschusses aus. Ihre Mitglieder nehmen auf Wunsch des Bankrates oder des Bankratsausschusses mit beratender Stimme Einsitz in diese Gremien. Bei Verhinderung nehmen ihre Stellvertreterinnen oder Stellvertreter deren Aufgaben wahr.
+<sup>2</sup> Die Zusammensetzung und Organisation der Geschäftsleitung sowie deren Aufgaben und Kompetenzen legt der Bankrat im Geschäfts- und Organisationsreglement fest.
 
-<sup>2</sup> Die Direktionspräsidentin oder der Direktionspräsident ist für eine umfassende Orientierung der vorgesetzten Organe verantwortlich.
+###### § 15 Prüfgesellschaft
 
-###### § 15 Eidgenössische Bankenkommission
+<sup>1</sup> Als Prüfgesellschaft im Sinne des Bundesgesetzes über die Banken und Sparkassen ist eine zugelassene Prüfgesellschaft zu bestimmen, die der Eidgenössischen Finanzmarktaufsicht (FINMA) zu melden ist.
 
-<sup>1</sup> Die Bank untersteht unter Vorbehalt der Aufsichtskompetenzen des Regierungsrates im Sinne von § 17 der umfassenden Aufsicht der Eidgenössischen Bankenkommission, gemäss dem Bundesgesetz über die Banken und Sparkassen.
+<sup>2</sup> Die Amtsdauer der Prüfgesellschaft beträgt ein Jahr. Wiederwahl ist möglich.
 
-# V. Mitwirkungsrechte des Grossen Rates und des Regierungsrates
+<sup>3</sup> Die Prüfgesellschaft arbeitet mit dem Inspektorat zusammen. Der Prüfungsausschuss des Bankrates koordiniert die Arbeiten zwischen Prüfgesellschaft und Inspektorat, um Doppelspurigkeiten bei der Prüfung zu vermeiden.
 
-###### § 16 Mitwirkungsrechte des Grossen Rates
+<sup>4</sup> Sie unterbreitet dem Bankrat Bericht zur Aufsichts- und Rechnungsprüfung; sie gibt zuhanden des Regierungsrats eine Empfehlung ab, ob die Jahresrechnung mit oder ohne Einschränkung zu genehmigen oder zurückzuweisen ist.
 
-<sup>1</sup> Dem Grossen Rat stehen folgende Befugnisse zu:
+###### § 16 Inspektorat
 
-- a) Festlegung der Höhe des Dotationskapitals (§ 4 Abs. 2);
-- b) Wahl der Präsidentin oder des Präsidenten sowie der übrigen Mitglieder des Bankrates und deren allfällige Abberufung (§ 10 Abs. 1);
-- c) Kenntnisnahme von Jahresbericht und -rechnung (§§ 11 lit. k und 17 Abs. 3 lit. d).
+<sup>1</sup> Das Inspektorat ist eine von der Geschäftsleitung unabhängige, interne Revisionsstelle.
 
-###### § 17 Aufsichts- und Mitwirkungsrechte des Regierungsrates
+<sup>2</sup> Es ist direkt dem Bankrat verantwortlich.
 
-<sup>1</sup> Der Regierungsrat überwacht die Einhaltung der kantonalrechtlichen Vorschriften über die Kantonalbank und leistet der Eidgenössischen Bankenkommission in ihrer Eigenschaft als Aufsichtsbehörde Rechtshilfe in der Vollstreckung der in Rechtskraft erwachsenen Anordnungen und Auflagen gegenüber der Basler Kantonalbank. Er kann Empfehlungen der Eidgenössischen Bankenkommission gegenüber dem Bankrat und der Geschäftsleitung der Basler Kantonalbank durchsetzen.
+<sup>3</sup> Einzelheiten bestimmt das Geschäfts- und Organisationsreglement.
 
-<sup>2</sup> Der Regierungsrat kann der Kantonalbank die Bewilligung zur Ausübung der Geschäftstätigkeit entziehen, wenn die rechtlichen und wirtschaftlichen Voraussetzungen für die Bewilligung des Bankbetriebes nicht mehr erfüllt sind oder die Bank ihre gesetzlichen Verpflichtungen grob verletzt. Bei der Ausübung dieser Kompetenz handelt der Regierungsrat nach Anhörung der Empfehlungen der Eidgenössischen Bankenkommission. Der Regierungsrat überwacht zusammen mit der Eidgenössischen Bankenkommission die Liquidation der Bank.
+# V. Aufsicht und Oberaufsicht
 
-<sup>3</sup> Dem Regierungsrat, welcher auch den Verkehr zwischen Bankrat und Grossem Rat vermittelt, stehen weiter folgende Befugnisse zu:
+###### § 17 Eidgenössische Finanzmarktaufsicht (FINMA)
 
-- a) Wahl der bankengesetzlichen Revisionsstelle auf Antrag des Bankrates (§ 11 lit. d);
-- b) Genehmigung der Entschädigungen der Bankbehörde (§ 11 lit. h);
-- c) Genehmigung der Bankratsbeschlüsse bezüglich Schaffung, Erhöhung und Reduktion des Partizipationskapitals und der Ausgabe von Partizipationsscheinen sowie der Dividende auf das Partizipationskapital (§ 11 lit. m);
-- d) Genehmigung von Jahresbericht und -rechnung und deren Weiterleitung an den Grossen Rat zur Kenntnisnahme (§ 16 lit. c);
-- e) Genehmigung der Wahl und Entlassung der Geschäftsleitungsmitglieder und ihrer Stellvertreter (§ 13 Abs. 3);
-- f) Genehmigung der Wahl der Chefinspektorin oder des Chefinspektors (§ 11 lit. c);
-- g) Beurteilung von Haftungsansprüchen gegenüber dem Bankrat (§ 22 Abs. 2).
+<sup>1</sup> Die Basler Kantonalbank untersteht der umfassenden Aufsicht der Eidgenössischen Finanzmarktaufsicht (FINMA) gemäss den aufsichtsrechtlichen Bestimmungen.
 
-<sup>4</sup> Das vom Regierungsrat als zuständig bezeichnete Departement vermittelt den Verkehr zwischen Regierungsrat und Bankrat. Dessen Vorsteherin oder Vorsteher kann mit beratender Stimme an den Sitzungen des Bankrates teilnehmen. Sie oder er hat das Recht, jederzeit über den Stand der Geschäfte im allgemeinen oder in bezug auf einzelne Angelegenheiten Auskunft zu verlangen.
+###### § 18 Aufsichts- und Mitwirkungsrechte des Regierungsrates
 
-# VI. Kontrolle
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Basler Kantonalbank aus, soweit sie nicht der Eidgenössischen Finanzmarktaufsicht (FINMA) untersteht. Er hat insbesondere folgende Rechte und Pflichten:
 
-###### § 18 Bankengesetzliche Revisionsstelle
+- a) Genehmigung des Geschäfts- und Organisationsreglements;
+- b) Wahl der Präsidentin oder des Präsidenten, der Vizepräsidentin oder des Vizepräsidenten sowie der übrigen Mitglieder des Bankrates;
+- c) Abberufung von Mitgliedern des Bankrates;
+- d) Wahl und Abberufung der Prüfgesellschaft auf Antrag des Bankrates;
+- e) Festlegung der Entschädigung für die gewährte Staatsgarantie;
+- f) Entscheid über die Gewinnverwendung im Rahmen von § 21 und auf Antrag des Bankrates;
+- g) Genehmigung des Geschäftsberichts (Jahresbericht und Jahresrechnung) und dessen Weiterleitung an den Grossen Rat zur Kenntnisnahme;
+- h) Entgegennahme der Berichte der Prüfgesellschaft über die Aufsichts- und Rechnungsprüfung unter Beachtung des Bankkundengeheimnisses;
+- i) Entlastung des Bankrates und der Geschäftsleitung;
+- j) Beurteilung von Haftungsansprüchen gegenüber dem Bankrat;
+- k) Genehmigung der Entschädigungen des Bankrates;
+- l) Genehmigung der Bankratsbeschlüsse bezüglich Schaffung, Erhöhung und Reduktion des Partizipationskapitals und der Ausgabe von Partizipationsscheinen sowie der Dividende auf das Partizipationskapital;
+- m) Festlegung der maximalen Höhe des Dotationskapitals unter Vorbehalt der Genehmigung durch den Grossen Rat.
 
-<sup>1</sup> Die bankengesetzliche Revisionsstelle muss über die besonderen fachlichen Voraussetzungen verfügen, wie sie in Art. 20 des Bankengesetzes und der zugehörigen Verordnung umschrieben sind.
+<sup>2</sup> Das vom Regierungsrat als zuständig bezeichnete Departement vermittelt den Verkehr zwischen Regierungsrat und Bankrat. Die zuständige Departementsvorsteherin oder der zuständige Departementsvorsteher hat das Recht, jederzeit über den Stand der Geschäfte im Allgemeinen oder in Bezug auf einzelne Angelegenheiten unter Beachtung des Bankkundengeheimnisses Auskunft zu verlangen.
 
-<sup>2</sup> Die bankengesetzliche Revisionsstelle prüft die Jahresrechnung und den Jahresbericht der Basler Kantonalbank und unterbreitet ihren Bericht dem Bankrat. Weiter erstattet sie nach Abschluss der Jahresrechnung den von der Eidgenössischen Bankengesetzgebung geforderten detaillierten Bericht an die Eidgenössische Bankenkommission.
+###### § 19 Eignerstrategie und Mandatierung
 
-<sup>3</sup> Der Bankrat leitet nach der Beschlussfassung über die Jahresrechnung und den Jahresbericht (§ 11 lit. k) den Revisionsbericht an den Regierungsrat weiter.
+<sup>1</sup> Der Regierungsrat legt jeweils für vier Jahre fest, welche strategischen Ziele der Kanton als Eigner der Basler Kantonalbank erreichen will, und bringt diese dem Grossen Rat zur Kenntnis.
 
-###### § 19 Inspektorat
+<sup>2</sup> Er schliesst mit den Mitgliedern des Bankrats Mandatsvereinbarungen ab. Das Mandat umfasst die Verpflichtung auf die Eignerstrategie des Kantons sowie Regeln zur Berichterstattung an den Kanton.
 
-<sup>1</sup> Das Inspektorat ist eine von der Geschäftsleitung unabhängige, nach Weisungen der Bankratspräsidentin oder des Bankratspräsidenten handelnde interne Kontrollstelle der Bank. Es ist direkt der Bankratspräsidentin oder dem Bankratspräsidenten unterstellt. Es wird geleitet durch die Chefinspektorin oder den Chefinspektor.
+<sup>3</sup> Der Bankrat sorgt für die Umsetzung der strategischen Ziele, erstattet dem Regierungsrat Bericht über deren Erreichung und stellt ihm die dafür notwendigen Informationen zur Verfügung.
 
-<sup>2</sup> Einzelheiten bestimmt das Geschäftsreglement.
+###### § 20 Oberaufsichts- und Mitwirkungsrechte des Grossen Rates
 
-# VII. Jahresrechnung und Gewinnverteilung
+<sup>1</sup> Dem Grossen Rat obliegt die Oberaufsicht.
 
-###### § 20 Rechnungsabschluss
+<sup>2</sup> Die zuständigen Oberaufsichtskommissionen haben alle für die Oberaufsicht notwendigen Einsichts- und Informationsrechte, sofern diesen nicht schwerwiegende private oder öffentliche Interessen entgegenstehen.
 
-<sup>1</sup> Der Rechnungsabschluss erfolgt auf Ende des Kalenderjahres. Bei der Aufstellung der Bilanz sind die einschlägigen Vorschriften des Schweizerischen Obligationenrechts und des Bundesgesetzes über die Banken und Sparkassen sowie des vorliegenden Gesetzes zu beachten; die Bildung stiller Reserven ist im üblichen Rahmen zulässig.
+<sup>3</sup> Im Weiteren stehen dem Grossen Rat folgende Mitwirkungsrechte zu:
 
-###### § 21 Gewinnverteilung
+- a) Genehmigung der maximalen Höhe des Dotationskapitals auf Antrag des Regierungsrates;
+- b) Kenntnisnahme von Eignerstrategie, Jahresbericht und Jahresrechnung.
 
-<sup>1</sup> Aus dem Reingewinn, der sich nach Verbuchung der Geschäftsunkosten und Verluste sowie nach Vornahme der erforderlichen Abschreibungen und Rückstellungen ergibt, ist zunächst das Dotationskapital zu verzinsen und eine Dividende auf den Partizipationsscheinen – im Verhältnis zum Nennwert – auszuschütten. Soweit der Rest nicht auf neue Rechnung vorgetragen wird, sind davon 1/4 dem Reservefonds der Bank und 3/4 dem Kanton Basel-Stadt zuzuweisen.
+# VI. Jahresrechnung und Gewinnverwendung
 
-<sup>2</sup> Sind offene Reserven beansprucht worden, so sind diese aus dem Reingewinn der folgenden Jahre auf die frühere Höhe zu ergänzen, bevor Zuweisungen an die Staatskasse erfolgen.
+###### § 21 Jahresrechnung
 
-# VIII. Haftung
+<sup>1</sup> Die Erstellung der Jahresrechnung richtet sich nach dem Obligationenrecht und nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen.
 
-###### § 22
+###### § 22 Jahresgewinn und Gewinnverwendung
 
-<sup>1</sup> Die Haftung der Bank gegenüber Dritten richtet sich nach den Vorschriften des Zivilrechtes.
+<sup>1</sup> Der ausgewiesene Jahresgewinn ist nach Berücksichtigung eines angemessenen Gewinnvortrages wie folgt zu verwenden:
 
-<sup>2</sup> Die Mitglieder des Bankrates haften der Bank und dem Kanton für Schaden, den sie durch absichtliche oder grobfahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche aus dieser Haftung werden vom Regierungsrat nach Massgabe des Beamtengesetzes beurteilt und verfolgt; der Entscheid des Regierungsrates ist an das Verwaltungsgericht weiterziehbar.
+- 1. Zuweisung an die allgemeinen gesetzlichen Reserven der Basler Kantonalbank;
+- 2. Zuweisung an andere Reserven der Basler Kantonalbank;
+- 3. Entschädigung für das zur Verfügung gestellte Dotationskapital;
+- 4. Dividende auf die Partizipationsscheine im Verhältnis zum Nennwert;
+- 5. Ausschüttung des restlichen Jahresgewinns an den Kanton.
 
-<sup>3</sup> Haftungsansprüche gegen das Personal werden von der Geschäftsleitung, Haftungsansprüche gegen Mitglieder der Direktion und der Geschäftsleitung werden vom Bankratsausschuss verfolgt. Solche Haftungsansprüche der Bank werden nach den Vorschriften des Zivilrechts geltend gemacht.
+# VII. Verantwortlichkeit und Schweigepflicht
 
-# IX. Bankgeheimnis
+###### § 23 Geheimniswahrung
 
-###### § 23
+<sup>1</sup> Die Mitglieder der Aufsichtsbehörden, der Organe und die Angestellten der Basler Kantonalbank sind zur Verschwiegenheit über die Geschäfte der Basler Kantonalbank und über deren Geschäftsbeziehungen zu den Kundinnen und Kunden verpflichtet.
 
-<sup>1</sup> Die Mitglieder der Aufsichtsbehörde, der Bankorgane, der Revisionsstelle und die Mitarbeiterinnen und Mitarbeiter der Bank sind zur Verschwiegenheit über die Geschäfte der Bank verpflichtet. Die Schweigepflicht ist zeitlich unbegrenzt. Insbesondere gelten die bundesrechtlichen Bestimmungen über das Bankgeheimnis.
+<sup>2</sup> Die Schweigepflicht ist zeitlich unbegrenzt.
 
-# X. Schlussbestimmungen
+###### § 24 Meldung von Missständen (Whistleblowing)
 
-###### § 24
+<sup>1</sup> Angestellte der Basler Kantonalbank sind berechtigt, einer internen Meldestelle Missstände zu melden. Zulässig sind nur Meldungen, die in guten Glauben erfolgen.
 
-<sup>1</sup> Das Gesetz über die Basler Kantonalbank vom 20. November 1947 wird aufgehoben.
+<sup>2</sup> Zulässige Meldungen an die interne Meldestelle verstossen nicht gegen das Geschäfts- und Bankgeheimnis.
 
-<sup>2</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird am 1. Januar 1995 wirksam.
+<sup>3</sup> Angestellte dürfen aufgrund von zulässigen Meldungen im Anstellungsverhältnis nicht benachteiligt werden.
 
-KB 02.07.1994
+<sup>4</sup> Der Bankrat regelt in seinem Geschäfts- und Organisationsreglement die Einzelheiten.
+
+###### § 25 Haftung
+
+<sup>1</sup> Die Haftung der Basler Kantonalbank, ihrer Organe und Angestellten richtet sich nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen und des übrigen Bundesrechts.
+
+# VIII. Übergangs- und Schlussbestimmungen
+
+###### § 26 Bankrat
+
+<sup>1</sup> Nach Wirksamwerden dieses Gesetzes endet die Amtsdauer des Bankrats auf einen vom Regierungsrat festzusetzenden Zeitpunkt; der Regierungsrat wählt auf diesen Zeitpunkt den Bankrat neu nach den Bestimmungen dieses Gesetzes.
+
+# IX. Änderung anderer Erlasse[^1]
+
+Schlussbestimmung
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum[^2] und wird nach Eintritt der Rechtskraft sofort wirksam.[^3] Auf den gleichen Zeitpunkt wird das Gesetz über die Basler Kantonalbank vom 30. Juni 1994 aufgehoben.
+
+KB 12.12.2015
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 30.06.1994 | 01.01.1995 | Erlass | Erstfassung | KB 02.07.1994 |
+| 09.12.2015 | 06.06.2016 | Erlass | Erstfassung | KB 12.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 30.06.1994 | 01.01.1995 | Erstfassung | KB 02.07.1994 |
+| Erlass | 09.12.2015 | 06.06.2016 | Erstfassung | KB 12.12.2015 |
 
-[^1]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^1]: Die Änderung anderer Erlasse wird hier nicht abgedruckt.
+[^2]: Angenommen in der Volksabstimmung vom 5. 6. 2016.
+[^3]: Wirksam seit 6. 6. 2016.
