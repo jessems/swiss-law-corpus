@@ -4,14 +4,14 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20141001-it-pdf-a.pdf"
+version: "2016-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20160607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20160607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione dai testi originali francese e inglese 1
-
 0.142.40
+
+Traduzione1
 
 Convenzione sullo statuto degli apolidi
 Conchiusa a Nuova York il 28 settembre 1954
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 1° ottobre 2014)
+(Stato 7 giugno 2016)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -51,7 +51,7 @@ da parte di un organismo o di un’istituzione delle Nazioni Unite che non sia
 
 RU 1972 2150; FF 1971 II 181
 1
-Dall’originale francese.
+Dai testi originali francese ed inglese.
 2
 Cpv. 1 del DF del 27 apr. 1972 (RU 1992 2317).
 3
@@ -670,9 +670,6 @@ loro Governi.
 prorogare la validità dei titoli di viaggio, o di rilasciarne dei nuovi, agli apolidi che
 non risiedono più regolarmente sul loro territorio, se quest’ultimi non possono
 ottenere un titolo di viaggio dal Paese della loro residenza regolare.
-Paragrafo 7
-Gli Stati contraenti riconoscono la validità dei titoli rilasciati conformemente alle
-disposizioni dell’articolo 28 della presente Convenzione.
 
 13
 
@@ -680,6 +677,9 @@ disposizioni dell’articolo 28 della presente Convenzione.
 
 Migrazione
 
+Paragrafo 7
+Gli Stati contraenti riconoscono la validità dei titoli rilasciati conformemente alle
+disposizioni dell’articolo 28 della presente Convenzione.
 Paragrafo 8
 Le autorità competenti del paese nel quale l’apolide desidera recarsi devono, se sono
 disposte a permettergli l’entrata, apporre il loro visto sul titolo di viaggio, sempreché
@@ -708,6 +708,13 @@ territorio dello Stato che l’ha rilasciato in qualunque momento del periodo di
 di tale titolo. Tuttavia, il periodo durante il quale il titolare potrà rientrare sul territorio del paese che ha rilasciato il titolo di viaggio non potrà essere inferiore a tre
 mesi, salvo il caso in cui il paese nel quale l’apolide desidera recarsi non esige che il
 titolo di viaggio implichi il diritto di rientro.
+
+14
+
+Statuto degli apolidi. Conv.
+
+0.142.40
+
 2. Con riserva delle disposizioni del capoverso precedente, uno Stato contraente può
 esigere che il titolare del documento si sottoponga a tutte le condizioni che possono
 essere imposte alle persone che escono dal paese o che vi rientrano.
@@ -716,13 +723,6 @@ Con la sola riserva delle prescrizioni del paragrafo 13, le disposizioni del pre
 allegato non pregiudicano in nessun modo le leggi ed i regolamenti che disciplinano,
 nei territori degli Stati contraenti, le condizioni di entrata, di transito, di soggiorno,
 di domicilio e d’uscita.
-
-14
-
-Statuto degli apolidi. Conv.
-
-0.142.40
-
 Paragrafo 15
 Il rilascio del titolo, come pure le iscrizioni che vi sono contenute, non determinano
 né pregiudicano lo statuto del titolare, in particolare per quanto concerne la cittadinanza.
@@ -981,7 +981,7 @@ Iscrivere in ogni visto il nome del titolare.
 
 Migrazione
 
-Campo d’applicazione il 1° ottobre 20146
+Campo d’applicazione il 7 giugno 20166
 Stati partecipanti
 
 Ratifica
@@ -1017,6 +1017,7 @@ Costa Rica
 Croazia
 Danimarca*
 Ecuador
+El Salvador*
 Figi*
 Filippine
 Finlandia*
@@ -1025,7 +1026,6 @@ Gambia
 Georgia
 Germania*
 Grecia
-Guatemala*
 
 23 giugno
 15 luglio
@@ -1109,6 +1109,7 @@ Guatemala*
 12 ottobre
 17 gennaio
 2 ottobre
+9 febbraio
 12 giugno
 22 settembre
 10 ottobre
@@ -1117,7 +1118,6 @@ Guatemala*
 23 dicembre
 2 agosto
 4 novembre
-28 novembre
 
 1997
 1962 A
@@ -1126,6 +1126,7 @@ Guatemala*
 1992 S
 1956
 1970
+2015
 1972
 2011
 1968 A
@@ -1134,7 +1135,6 @@ Guatemala*
 2011 A
 1976
 1975 A
-2000
 
 1° luglio
 20 novembre
@@ -1143,6 +1143,7 @@ Guatemala*
 8 ottobre
 16 aprile
 31 dicembre
+10 maggio
 10 ottobre
 21 dicembre
 8 gennaio
@@ -1151,7 +1152,6 @@ Guatemala*
 22 marzo
 24 gennaio
 2 febbraio
-26 febbraio
 
 6
 
@@ -1166,6 +1166,7 @@ Entrata in vigore
 1991
 1956
 1970
+2015
 1970
 2011
 1969
@@ -1174,10 +1175,9 @@ Entrata in vigore
 2012
 1977
 1976
-2001
 
 RU 1972 2150, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271 e 2014 3271.
+3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271 e 2016 2217.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1192,6 +1192,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guatemala*
 Guinea
 Honduras
 Irlanda*
@@ -1207,11 +1208,13 @@ Lituania
 Lussemburgo
 Macedonia
 Malawi
+Mali
 Messico*
 Moldova*
 Montenegro
 Mozambico
 Nicaragua*
+Niger
 Nigeria
 Norvegia
 Paesi Bassi*
@@ -1225,6 +1228,7 @@ Ruanda
 Saint Vincent e Grenadine*
 Senegal
 Serbia
+Sierra Leone
 Slovacchia*
 Slovenia
 Spagna*
@@ -1232,11 +1236,8 @@ Svezia*
 Svizzera
 Swaziland
 Trinidad e Tobago
-Tunisia
-Turkmenistan
-Ucraina
-Uganda
 
+28 novembre
 21 marzo
 1° ottobre
 17 dicembre
@@ -1252,11 +1253,13 @@ Uganda
 27 giugno
 18 gennaio
 7 ottobre
+27 maggio
 7 giugno
 19 aprile
 23 ottobre
 1° ottobre
 15 luglio
+7 novembre
 20 settembre
 19 novembre
 12 aprile
@@ -1270,6 +1273,7 @@ Uganda
 27 aprile
 21 settembre
 12 marzo
+9 maggio
 3 aprile
 6 luglio
 12 maggio
@@ -1277,13 +1281,10 @@ Uganda
 3 luglio
 16 novembre
 11 aprile
-29 luglio
-7 dicembre
-25 marzo
-15 aprile
 
 Entrata in vigore
 
+2000
 1962 A
 2012
 1962 A
@@ -1299,11 +1300,13 @@ Entrata in vigore
 1960
 1994 S
 2009 A
+2016 A
 2000 A
 2012 A
 2006 S
 2014 A
 2013 A
+2014 A
 2011 A
 1956
 1962
@@ -1317,6 +1320,7 @@ Entrata in vigore
 1999 S
 2005 A
 2001 S
+2016 A
 2000 A
 1992 S
 1997 A
@@ -1324,11 +1328,8 @@ Entrata in vigore
 1972
 1999 A
 1966
-1969 A
-2011 A
-2013 A
-1965 A
 
+26 febbraio
 19 giugno
 30 dicembre
 17 marzo
@@ -1344,11 +1345,13 @@ Entrata in vigore
 25 settembre
 17 novembre
 5 gennaio
+25 agosto
 5 settembre
 18 luglio
 3 giugno
 30 dicembre
 13 ottobre
+5 febbraio
 19 dicembre
 17 febbraio
 11 luglio
@@ -1362,6 +1365,7 @@ Entrata in vigore
 27 ottobre
 20 dicembre
 27 aprile
+7 agosto
 2 luglio
 25 giugno
 10 agosto
@@ -1369,11 +1373,8 @@ Entrata in vigore
 1° ottobre
 14 febbraio
 31 agosto
-27 ottobre
-6 marzo
-23 giugno
-14 luglio
 
+2001
 1962
 2012
 1963
@@ -1389,11 +1390,13 @@ Entrata in vigore
 1960
 1991
 2010
+2016
 2000
 2012
 2006
 2014
 2013
+2015
 2011
 1957
 1962
@@ -1407,6 +1410,7 @@ Entrata in vigore
 1979
 2005
 1992
+2016
 2000
 1991
 1997
@@ -1414,10 +1418,6 @@ Entrata in vigore
 1972
 2000
 1962
-1969
-2012
-2013
-1965
 23
 
 0.142.40
@@ -1433,37 +1433,59 @@ successione (S)
 
 Entrata in vigore
 
+Tunisia
+Turchia
+Turkmenistan
+Ucraina
+Uganda
 Ungheria*
 Uruguay
 Zambia*
 Zimbabwe
 
+29 luglio
+1969 A
+26 marzo
+2015 A
+7 dicembre 2011 A
+25 marzo
+2013 A
+15 aprile
+1965 A
 21 novembre 2001 A
 2 aprile
 2004 A
 1° novembre 1974
 1° dicembre 1998 S
 
+27 ottobre
+24 giugno
+6 marzo
+23 giugno
+14 luglio
 19 febbraio
 1° luglio
 24 ottobre
 18 aprile
 
-* Riserve e dichiarazioni.
-
+1969
+2015
+2012
+2013
+1965
 2002
 2004
 1964
 1980
 
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a
-una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
-è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong
-Kong dal 1° lug. 1997.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
 
 24

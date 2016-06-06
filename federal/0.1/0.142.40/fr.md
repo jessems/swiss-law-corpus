@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20141001-fr-pdf-a.pdf"
+version: "2016-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20160607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20160607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 1er octobre 2014)
+(Etat le 7 juin 2016)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -39,7 +39,10 @@ considérant qu’il est désirable de régler et d’améliorer la condition de
 un accord international,
 sont convenues des dispositions ci-après:
 
-Chapitre 1: Dispositions générales
+Chapitre I
+
+Dispositions générales
+
 Art. 1
 
 Définition du terme «apatride»
@@ -183,7 +186,7 @@ bord d’un navire battant pavillon d’un Etat contractant, cet Etat examinera 
 bienveillance la possibilité d’autoriser lesdits apatrides à s’établir sur son territoire et
 de leur délivrer des titres de voyage ou de les admettre à titre temporaire sur son territoire, afin notamment de faciliter leur établissement dans un autre pays.
 
-Chapitre II: Condition juridique
+Chapitre II Condition juridique
 Art. 12
 
 Statut personnel
@@ -240,7 +243,7 @@ compris l’assistance judiciaire et l’exemption de la caution judicatum solvi
 qui concerne les questions visées au par. 2, tout apatride jouira du même traitement
 qu’un ressortissant du pays dans lequel il a sa résidence habituelle.
 
-Chapitre III: Emplois lucratifs
+Chapitre III Emplois lucratifs
 Art. 17
 
 Professions salariées
@@ -275,7 +278,7 @@ Tout Etat contractant accordera aux apatrides résidant régulièrement sur son 
 Etat et qui sont désireux d’exercer une profession libérale, un traitement aussi favorable que possible et, de toute façon, un traitement qui ne soit pas moins favorable
 que celui qui est accordé, dans les mêmes circonstances, aux étrangers en général.
 
-Chapitre IV: Avantages sociaux
+Chapitre IV Avantages sociaux
 Art. 20
 
 Rationnement
@@ -358,7 +361,7 @@ en question.
 dans toute la mesure du possible, aux apatrides le bénéfice d’accords similaires qui
 sont ou seront en vigueur entre ces Etats contractants et des Etats non contractants.
 
-Chapitre V: Mesures administratives
+Chapitre V Mesures administratives
 Art. 25
 
 Aide administrative
@@ -454,7 +457,7 @@ la naturalisation des apatrides. Ils s’efforceront notamment d’accélérer l
 de naturalisation et de réduire, dans toute la mesure du possible, les taxes et les frais
 de cette procédure.
 
-Chapitre VI: Clauses finales
+Chapitre VI Clauses finales
 Art. 33
 
 Renseignements portant sur les lois et règlements nationaux
@@ -668,9 +671,6 @@ délivrés par leurs gouvernements respectifs.
 ou de prolonger la validité des titres de voyage ou d’en délivrer de nouveaux à des
 apatrides qui ne sont plus des résidents réguliers dans leur territoire dans les cas où
 ces apatrides ne sont pas en mesure d’obtenir un titre de voyage du pays de leur résidence régulière.
-Par. 7
-Les Etats contractants reconnaîtront la validité des titres délivrés conformément aux
-dispositions de l’art. 28 de cette Convention.
 
 13
 
@@ -678,6 +678,9 @@ dispositions de l’art. 28 de cette Convention.
 
 Migration
 
+Par. 7
+Les Etats contractants reconnaîtront la validité des titres délivrés conformément aux
+dispositions de l’art. 28 de cette Convention.
 Par. 8
 Les autorités compétentes du pays dans lequel l’apatride désire se rendre apposeront,
 si elles sont disposées à l’admettre, un visa sur le titre dont il est titulaire, si un tel
@@ -705,11 +708,6 @@ Toutefois, la période pendant laquelle le titulaire pourra rentrer dans le pays
 délivré le titre de voyage ne pourra être inférieure à trois mois, sauf lorsque le pays
 où l’apatride désire se rendre n’exige pas que le titre de voyage comporte le droit de
 rentrée.
-2. Sous réserve des dispositions de l’alinéa précédent, un Etat contractant peut exiger que le titulaire de ce titre se soumette à toutes les formalités qui peuvent être
-imposées à ceux qui sortent du pays ou à ceux qui y rentrent.
-Par. 14
-Sous la seule réserve des stipulations du paragraphe 13, les dispositions de la présente annexe n’affectent en rien les lois et règlements régissant, dans les territoires
-des Etats contractants, les conditions d’admission, de transit, de séjour, d’établissement et de sortie.
 
 14
 
@@ -717,6 +715,11 @@ Statut des apatrides. Conv.
 
 0.142.40
 
+2. Sous réserve des dispositions de l’alinéa précédent, un Etat contractant peut exiger que le titulaire de ce titre se soumette à toutes les formalités qui peuvent être
+imposées à ceux qui sortent du pays ou à ceux qui y rentrent.
+Par. 14
+Sous la seule réserve des stipulations du paragraphe 13, les dispositions de la présente annexe n’affectent en rien les lois et règlements régissant, dans les territoires
+des Etats contractants, les conditions d’admission, de transit, de séjour, d’établissement et de sortie.
 Par. 15
 La délivrance du titre, pas plus que les mentions y apposées, ne détermine ni n’affecte le statut du titulaire, notamment en ce qui concerne la nationalité.
 Par. 16
@@ -980,7 +983,7 @@ Reproduire dans chaque visa le nom du titulaire.
 
 Migration
 
-Champ d’application le 1er octobre 20145
+Champ d’application le 7 juin 20165
 Etats parties
 
 Ratification
@@ -1014,6 +1017,7 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Danemark*
+El Salvador*
 Equateur
 Espagne*
 Fidji*
@@ -1023,8 +1027,6 @@ Gambie
 Géorgie
 Grèce
 Guatemala*
-Guinée
-Honduras
 
 23 juin
 15 juillet
@@ -1112,6 +1114,7 @@ Honduras
 3 octobre
 12 octobre
 17 janvier
+9 février
 2 octobre
 12 mai
 12 juin
@@ -1121,8 +1124,6 @@ Honduras
 23 décembre
 4 novembre
 28 novembre
-21 mars
-1er octobre
 
 1997
 1962 A
@@ -1130,6 +1131,7 @@ Honduras
 2013 A
 1992 S
 1956
+2015
 1970
 1997 A
 1972
@@ -1139,8 +1141,6 @@ Honduras
 2011 A
 1975 A
 2000
-1962 A
-2012
 
 1er juillet
 20 novembre
@@ -1148,6 +1148,7 @@ Honduras
 1er janvier
 8 octobre
 16 avril
+10 mai
 31 décembre
 10 août
 10 octobre
@@ -1157,8 +1158,6 @@ Honduras
 22 mars
 2 février
 26 février
-19 juin
-30 décembre
 
 1997
 1962
@@ -1166,6 +1165,7 @@ Honduras
 2014
 1991
 1956
+2015
 1970
 1997
 1970
@@ -1175,8 +1175,6 @@ Honduras
 2012
 1976
 2001
-1962
-2012
 
 5
 
@@ -1184,8 +1182,9 @@ Honduras
 
 Entrée en vigueur
 
-RO 1972 2395, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
-2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271.
+RO 1972 2374, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271,
+2016 2217.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1200,6 +1199,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guinée
+Honduras
 Hongrie*
 Irlande*
 Israël
@@ -1213,11 +1214,13 @@ Liechtenstein
 Luxembourg
 Macédoine
 Malawi
+Mali
 Mexique*
 Moldova*
 Monténégro
 Mozambique
 Nicaragua*
+Niger
 Nigéria
 Norvège
 Ouganda
@@ -1235,16 +1238,14 @@ Rwanda
 Saint-Vincent-et-les Grenadines*
 Sénégal
 Serbie
+Sierra Leone
 Slovaquie*
 Slovénie
 Suède*
 Suisse
-Swaziland
-Tchad
-Trinité-et-Tobago
-Tunisie
-Turkménistan
 
+21 mars
+1er octobre
 21 novembre
 17 décembre
 23 décembre
@@ -1258,11 +1259,13 @@ Turkménistan
 27 juin
 18 janvier
 7 octobre
+27 mai
 7 juin
 19 avril
 23 octobre
 1er octobre
 15 juillet
+7 novembre
 20 septembre
 19 novembre
 15 avril
@@ -1280,18 +1283,16 @@ Turkménistan
 27 avril
 21 septembre
 12 mars
+9 mai
 3 avril
 6 juillet
 2 avril
 3 juillet
-16 novembre
-12 août
-11 avril
-29 juillet
-7 décembre
 
 Entrée en vigueur
 
+1962 A
+2012
 2001 A
 1962 A
 1958
@@ -1305,11 +1306,13 @@ Entrée en vigueur
 1960
 1994 S
 2009 A
+2016 A
 2000 A
 2012 A
 2006 S
 2014 A
 2013 A
+2014 A
 2011 A
 1956
 1965 A
@@ -1327,16 +1330,14 @@ Entrée en vigueur
 1999 S
 2005 A
 2001 S
+2016 A
 2000 A
 1992 S
 1965
 1972
-1999 A
-1999 A
-1966
-1969 A
-2011 A
 
+19 juin
+30 décembre
 19 février
 17 mars
 23 mars
@@ -1350,11 +1351,13 @@ Entrée en vigueur
 25 septembre
 17 novembre
 5 janvier
+25 août
 5 septembre
 18 juillet
 3 juin
 30 décembre
 13 octobre
+5 février
 19 décembre
 17 février
 14 juillet
@@ -1372,16 +1375,14 @@ Entrée en vigueur
 27 octobre
 20 décembre
 27 avril
+7 août
 2 juillet
 25 juin
 1er juillet
 1er octobre
-14 février
-10 novembre
-31 août
-27 octobre
-6 mars
 
+1962
+2012
 2002
 1963
 1959
@@ -1395,11 +1396,13 @@ Entrée en vigueur
 1960
 1991
 2010
+2016
 2000
 2012
 2006
 2014
 2013
+2015
 2011
 1957
 1965
@@ -1417,15 +1420,11 @@ Entrée en vigueur
 1979
 2005
 1992
+2016
 2000
 1991
 1965
 1972
-2000
-1999
-1962
-1969
-2012
 25
 
 0.142.40
@@ -1439,11 +1438,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Swaziland
+Tchad
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
 Ukraine
 Uruguay
 Zambie*
 Zimbabwe
 
+16 novembre
+12 août
+11 avril
+29 juillet
+7 décembre
+26 mars
 25 mars
 2 avril
 1er novembre
@@ -1457,28 +1468,46 @@ a
 
 Entrée en vigueur
 
+1999 A
+1999 A
+1966
+1969 A
+2011 A
+2015 A
 2013 A
 2004 A
 1974
 1998 S
 
+14 février
+10 novembre
+31 août
+27 octobre
+6 mars
+24 juin
 23 juin
 1er juillet
 24 octobre
 18 avril
 
+2000
+1999
+1962
+1969
+2012
+2015
 2013
 2004
 1964
 1980
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 Du 19 mars 1963 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention
-est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.

@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20141001-de-pdf-a.pdf"
+version: "2016-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20160607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20160607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 1. Oktober 2014)
+(Stand am 7. Juni 2016)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -44,11 +44,11 @@ Definition des Begriffs «Staatenloser»
 
 1. «Staatenlos» im Sinne dieses Übereinkommens ist eine Person, die kein Staat auf
 Grund seiner Gesetzgebung als seinen Angehörigen betrachtet.
+2. Dieses Übereinkommen ist nicht anwendbar:
 
 AS 1972 2320; BBl 1971 II 424
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Abs. 1 des BB vom 27. April 1972 (AS 1972 2317)
 3
@@ -62,7 +62,6 @@ SR 0.142.30
 
 Migration
 
-2. Dieses Übereinkommen ist nicht anwendbar:
 i)
 
 auf Personen, die zurzeit durch eine andere Organisation oder Institution der
@@ -676,16 +675,17 @@ Gültigkeitsdauer der von ihrer Regierung ausgestellten Ausweise um höchstens
 sechs Monate zu verlängern.
 3. Die vertragschliessenden Staaten prüfen wohlwollend, ob Staatenlosen, die sich
 nicht mehr rechtmässig auf ihrem Gebiet aufhalten und die vom Land
-ihres rechtmässigen Aufenthalts keinen Reiseausweis erhalten können, ein solcher
-ausgestellt, erneuert oder verlängert werden kann.
-Paragraph 7
-Die vertragschliessenden Staaten anerkennen die gemäss Artikel 28 dieses Übereinkommens abgegebenen Ausweise.
+
 14
 
 Rechtsstellung der Staatenlosen. Übereink.
 
 0.142.40
 
+ihres rechtmässigen Aufenthalts keinen Reiseausweis erhalten können, ein solcher
+ausgestellt, erneuert oder verlängert werden kann.
+Paragraph 7
+Die vertragschliessenden Staaten anerkennen die gemäss Artikel 28 dieses Übereinkommens abgegebenen Ausweise.
 Paragraph 8
 Die zuständigen Behörden des Landes, in das der Staatenlose reisen will, tragen,
 wenn sie bereit sind, ihn aufzunehmen, in seinen Reiseausweis ein Visum ein, sofern
@@ -711,6 +711,13 @@ Paragraph 13
 1. Ein nach Artikel 28 des Übereinkommens ausgestellter Reiseausweis berechtigt
 den Inhaber, vorbehältlich eines anders lautenden Vermerks, jederzeit während der
 Gültigkeitsdauer des Ausweises in das Gebiet des ausstellenden Staates zurückzukehren. Die Frist zur Rückkehr darf aber nicht weniger als drei Monate betragen,
+
+15
+
+0.142.40
+
+Migration
+
 ausser wenn das Land, in welches der Staatenlose reisen will, keine Rückkehrgarantie im Reiseausweis verlangt.
 2. Unter Vorbehalt von Absatz 1 kann jeder vertragschliessende Staat verlangen,
 dass sich der Inhaber des Ausweises allen Formalitäten unterwirft, die in Bezug auf
@@ -719,13 +726,6 @@ Paragraph 14
 Die Bestimmungen dieses Anhanges, mit Ausnahme von Paragraph 13, berühren in
 keiner Weise die Gesetze und Verordnungen, die auf dem Gebiete der vertragschliessenden Staaten die Bedingungen für die Zulassung, die Durchreise, den
 Aufenthalt, die Niederlassung und die Ausreise regeln.
-
-15
-
-0.142.40
-
-Migration
-
 Paragraph 15
 Weder die Abgabe des Ausweises noch die eingetragenen Vermerke bestimmen
 oder berühren den Status des Inhabers, insbesondere was die Staatsangehörigkeit
@@ -932,7 +932,7 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 Rechtsstellung der Staatenlosen. Übereink.
 
-Geltungsbereich am 1. Oktober 20146
+Geltungsbereich am 7. Juni 20166
 Inkrafttreten
 
 Vertragsstaaten
@@ -965,6 +965,7 @@ Côte d’Ivoire
 Dänemark*
 Deutschland*
 Ecuador
+El Salvador*
 Fidschi*
 Finnland*
 Frankreich*
@@ -1056,6 +1057,7 @@ Italien*
 17. Januar
 2. August
 2. Oktober
+9. Februar
 12. Juni
 10. Oktober
 8. März
@@ -1075,6 +1077,7 @@ Italien*
 1956
 1976
 1970
+2015
 1972
 1968 B
 1960
@@ -1094,6 +1097,7 @@ Italien*
 16. April
 24. Januar
 31. Dezember
+10. Mai
 10. Oktober
 8. Januar
 6. Juni
@@ -1113,6 +1117,7 @@ Italien*
 1956
 1977
 1970
+2015
 1970
 1969
 1960
@@ -1129,9 +1134,8 @@ Italien*
 6
 
 AS 1972 2320, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
-2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271 und 2014 3271.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+2004 3219, 2006 4391, 2009 3181, 2011 3289, 2012 1551, 2013 271, 2014 3271 und
+2016 2217. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1145,6 +1149,8 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
 Kiribati*
 Korea (Süd-)
 Kroatien
@@ -1156,6 +1162,7 @@ Liechtenstein
 Litauen
 Luxemburg
 Malawi
+Mali
 Mazedonien
 Mexiko*
 Moldau*
@@ -1163,6 +1170,7 @@ Montenegro
 Mosambik
 Nicaragua*
 Niederlande*
+Niger
 Nigeria
 Norwegen
 Österreich*
@@ -1178,6 +1186,7 @@ Schweden*
 Schweiz
 Senegal
 Serbien
+Sierra Leone
 Simbabwe
 Slowakei*
 Slowenien
@@ -1185,101 +1194,80 @@ Spanien*
 St. Vincent und die Grenadinen*
 Swasiland
 Trinidad und Tobago
-Tschad
-Tschechische Republik*
-Tunesien
 
-29. November
+29. November 1983 N
 22. August
-12. Oktober
-4. November
-5. November
-11. September
-16. Mai
-25. September
-7. Februar
-27. Juni
-7. Oktober
-18. Januar
-7. Juni
-19. April
-23. Oktober
-1. Oktober
-15. Juli
-12. April
-20. September
-19. November
-8. Februar
-2. Juni
-1. Juli
-23. Januar
-22. September
-1. Oktober
-4. Oktober
-27. Januar
-1. November
-2. April
-3. Juli
-21. September
-12. März
-1. Dezember
-3. April
-6. Juli
-12. Mai
-27. April
-16. November
-11. April
-12. August
-19. Juli
-29. Juli
-
-24
-
-Inkrafttreten
-
-1983 N
 1962 B
+12. Oktober
 1992 N
-1974
-1999 B
-1964 B
+4. November 1974
+5. November 1999 B
+11. September 1964 B
+16. Mai
 1989 B
-2009
+25. September 2009
+7. Februar
 2000 B
+27. Juni
 1960
+7. Oktober
 2011 B
+27. Mai
+2016 B
+18. Januar
 1994 N
+7. Juni
 2000 B
+19. April
 2012 B
+23. Oktober
 2006 N
+1. Oktober
 2014 B
+15. Juli
 2013 B
+12. April
 1962
-2011 B
-1956
+7. November 2014 B
+20. September 2011 B
+19. November 1956
+8. Februar
 2008 B
+2. Juni
 2011 B
+1. Juli
 2014 B
+23. Januar
 2014 B
-2011
+22. September 2011
+1. Oktober
 2012 B
+4. Oktober
 2006 B
+27. Januar
 2006 B
-1974
+1. November 1974
+2. April
 1965
+3. Juli
 1972
-2005 B
+21. September 2005 B
+12. März
 2001 N
-1998 N
+9. Mai
+2016 B
+1. Dezember 1998 N
+3. April
 2000 B
+6. Juli
 1992 N
+12. Mai
 1997 B
+27. April
 1999 N
-1999 B
+16. November 1999 B
+11. April
 1966
-1999 B
-2004 B
-1969 B
 
 12. Juli
 20. November
@@ -1292,6 +1280,7 @@ Inkrafttreten
 7. Mai
 25. September
 5. Januar
+25. August
 17. November
 5. September
 18. Juli
@@ -1299,6 +1288,7 @@ Inkrafttreten
 30. Dezember
 13. Oktober
 11. Juli
+5. Februar
 19. Dezember
 17. Februar
 8. Mai
@@ -1314,6 +1304,7 @@ Inkrafttreten
 1. Oktober
 20. Dezember
 27. April
+7. August
 18. April
 2. Juli
 25. Juni
@@ -1321,9 +1312,8 @@ Inkrafttreten
 27. Oktober
 14. Februar
 31. August
-10. November
-17. Oktober
-27. Oktober
+
+24
 
 1979
 1962
@@ -1336,6 +1326,7 @@ Inkrafttreten
 2000
 1960
 2011
+2016
 1991
 2000
 2012
@@ -1343,6 +1334,7 @@ Inkrafttreten
 2014
 2013
 1962
+2015
 2011
 1957
 2008
@@ -1358,6 +1350,7 @@ Inkrafttreten
 1972
 2005
 1992
+2016
 1980
 2000
 1991
@@ -1365,9 +1358,6 @@ Inkrafttreten
 1979
 2000
 1962
-1999
-2004
-1969
 
 0.142.40
 
@@ -1379,6 +1369,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Tschad
+Tschechische Republik*
+Tunesien
+Türkei
 Turkmenistan
 Uganda
 Ukraine
@@ -1386,6 +1380,10 @@ Ungarn*
 Uruguay
 Vereinigtes Königreich*
 
+12. August
+19. Juli
+29. Juli
+26. März
 7. Dezember
 15. April
 25. März
@@ -1393,12 +1391,12 @@ Vereinigtes Königreich*
 2. April
 16. April
 
-*
-
-a
-
 Inkrafttreten
 
+1999 B
+2004 B
+1969 B
+2015 B
 2011 B
 1965 B
 2013 B
@@ -1406,6 +1404,10 @@ Inkrafttreten
 2004 B
 1959
 
+10. November
+17. Oktober
+27. Oktober
+24. Juni
 6. März
 14. Juli
 23. Juni
@@ -1413,6 +1415,10 @@ Inkrafttreten
 1. Juli
 15. Juli
 
+1999
+2004
+1969
+2015
 2012
 1965
 2013
@@ -1420,11 +1426,11 @@ Inkrafttreten
 2004
 1959
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+a Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
