@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 35.01"
 title: "Règlement d’exécution de la loi concernant les Rentes genevoises – Assurance pour la vieillesse"
 lang: "fr"
-version: "2013-05-22"
-source: "https://www.lexfind.ch/tolv/171435/fr"
+version: "2016-06-08"
+source: "https://www.lexfind.ch/tolv/171436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31036"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Champ d’application et règles générales
 Art. 1 Département compétent
-Le département des finances (1) (ci-après : département) est chargé de l’exécution de la loi concernant les Rentes genevoises – Assurance pour la vieillesse, du 3 décembre 1992 (ciaprès : loi), et du présent règlement.
+Le département des finances (1) (ci-après : département) est chargé de l’exécution de la loi concernant les Rentes genevoises – Assurance pour la vieillesse, du 3 décembre 1992 (ciaprès : la loi), et du présent règlement.
 Art. 2 (5) Types de contrats de rentes
 1 Les contrats de rentes mentionnés à l'article 2, alinéa 2, de la loi comprennent notamment :
 a) des rentes immédiates et différées, avec ou sans restitution;
@@ -94,7 +94,9 @@ Art. 11 Rapports annuels
 Les comptes annuels dont l’article 14, alinéa 2, de la loi fait mention comprennent, outre les comptes proprement dits, le rapport du conseil d’administration, le rapport de contrôle
 fiduciaire des comptes et du bilan et le rapport de contrôle actuariel. Ces rapports doivent être déposés au département avant le 30 juin de l’année suivante.
 Art. 12(6) Mission du département
-La surveillance prévue à l’article 15, alinéa 1, de la loi est assurée par le département. Dans le cadre de sa mission, il se fait assister par toute personne ou institution de son choix.
+1 La surveillance prévue à l’article 15, alinéa 1, de la loi est assurée par le département. Dans le cadre de sa mission, il se fait assister par toute personne ou institution de son choix.
+2 Demeurent réservées les éventuelles décisions rendues par l'autorité cantonale de surveillance des fondations et des institutions de prévoyance, notamment en matière de
+prestations de prévoyance professionnelle fournies par les Rentes genevoises en substitution d'une institution de prévoyance professionnelle dissoute.(7)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 13 Entrée en vigueur
@@ -122,6 +124,7 @@ Entrée en vigueur
 27.08.2003
 26.08.2009
 15.05.2013
+01.06.2016
 
 01.01.1994
 11.07.1996
@@ -129,6 +132,7 @@ Entrée en vigueur
 04.09.2003
 03.09.2009
 22.05.2013
+08.06.2016
 
 Modifications :
 1. n.t. : dénomination du département (1)
@@ -137,3 +141,4 @@ Modifications :
 4. n. : 9/3; n.t. : 9A/1
 5. n. : 9A/3; n.t. : 2, 4 (note), 5, 10/1
 6. n. : cons.; n.t. : 12
+7. n. : 12/2
