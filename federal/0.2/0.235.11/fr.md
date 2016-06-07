@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocole additionnel du 8 novembre 2001 à la Convention pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel concernant les autorités de contrôle et les flux transfrontières de données"
 lang: "fr"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20120125-fr-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20160608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20160608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,21 +23,22 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 20 décembre 2007
 Entré en vigueur pour la Suisse le 1er avril 2008
 
-(Etat le 25
+(Etat le 8
 
-janvier 2012)
+juin 2016)
 
 Préambule
 Les Parties au présent Protocole additionnel à la Convention pour la protection des
 personnes à l’égard du traitement automatisé des données à caractère personnel2,
-ouverte à la signature à Strasbourg, le 28 janvier 1981, (ci-après dénommée «la
-Convention»),
+ouverte à la signature à Strasbourg, le 28 janvier 1981,
+(ci-après dénommée «la Convention»),
 convaincues que des autorités de contrôle exerçant leurs fonctions en toute indépendance sont un élément de la protection effective des personnes à l’égard du traitement des données à caractère personnel,
 considérant l’importance de la circulation de l’information entre les peuples,
 considérant que, avec l’intensification des échanges de données à caractère personnel à travers les frontières, il est nécessaire d’assurer la protection effective des
 droits de l’homme et des libertés fondamentales, et, notamment du droit au respect
 de la vie privée, en relation avec de tels échanges,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Autorités de contrôle
@@ -178,12 +179,6 @@ d.
 
 tout autre acte, notification ou communication ayant trait au présent Protocole.
 
-3
-
-0.235.11
-
-Protection des données
-
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 Protocole.
 Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux textes
@@ -191,31 +186,33 @@ faisant également foi, en un seul exemplaire qui sera déposé dans les archive
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux
 Communautés européennes et à tout Etat invité à adhérer à la Convention.
 (Suivent les signatures)
-
-4
+3
 
 0.235.11
 
-Traitement automatisé des données à caractère personnel
-concernant les autorités de contrôle et flux transfrontières
-de données. Prot. add.
+Protection des données
 
-Champ d’application le 25 janvier 20123
+Champ d’application le 8 juin 20163
 Etats parties
 
 Ratification
+Adhésion (A)
 
 Albanie
 Allemagne*
 Andorre
+Arménie
 Autriche
 Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
+Danemark a
 Espagne*
 Estonie
+Finlande
 France
+Géorgie
 Hongrie
 Irlande
 Lettonie
@@ -226,7 +223,7 @@ Macédoine
 Moldova
 Monaco
 Monténégro
-Pays-Bas a
+Pays-Bas b
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pologne
@@ -238,18 +235,23 @@ Slovaquie
 Suède
 Suisse
 Ukraine
+Uruguay
 
 14 février
 12 mars
 6 mai
+9 mai
 4 avril
 31 mars
 8 juillet
 17 mars
 21 juin
+16 mars
 3 juin
 28 juillet
+11 juillet
 22 mai
+10 janvier
 4 mai
 5 mai
 21 novembre
@@ -265,14 +267,18 @@ Ukraine
 2005
 2003
 2008
+2012
 2008
 2006
 2010
 2004
 2005
+2015
 2010
 2009
+2012
 2007
+2014
 2005
 2009
 2007
@@ -288,14 +294,18 @@ Ukraine
 1er juin
 1er juillet
 1er septembre
+1er septembre
 1er août
 1er juillet
 1er novembre
 1er juillet
 1er octobre
+1er juillet
 1er octobre
 1er novembre
+1er novembre
 1er septembre
+10 mai
 1er septembre
 1er septembre
 1er mars
@@ -304,21 +314,25 @@ Ukraine
 1er mai
 1er janvier
 1er janvier
-1er janvier
+1er avril
 1er juillet
 1er janvier
 
 2005
 2004
 2008
+2012
 2008
 2006
 2010
 2004
 2005
+2015
 2010
 2009
+2012
 2007
+2014
 2005
 2009
 2008
@@ -341,6 +355,7 @@ Ukraine
 8 novembre
 20 décembre
 30 septembre
+10 avril
 
 2010
 2005
@@ -352,6 +367,7 @@ Ukraine
 2001
 2007
 2010
+2013 A
 
 10 octobre
 1er novembre
@@ -363,6 +379,7 @@ Ukraine
 1er juillet
 1er avril
 1er janvier
+1er août
 
 2010
 2005
@@ -374,24 +391,38 @@ Ukraine
 2004
 2008
 2011
-
-*
-
-a
+2013
 
 3
 
+4
+
 Entrée en vigueur
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe :
+RO 2008 731, 2010 597, 2012 619, 2016 2219. Une version du champ d’application mise
+à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+
+Traitement automatisé des données à caractère personnel
+concernant les autorités de contrôle et flux transfrontières
+de données. Prot. add.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+0.235.11
+
+Entrée en vigueur
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe :
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
-
-RO 2008 735, 2010 597, 2012 619. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+a Le Protocole additionnel ne s’applique pas aux îles Féroé et au Groenland our le Royaume
+en Europe.
+b Pour le Royaume en Europe.
 
 5
 
