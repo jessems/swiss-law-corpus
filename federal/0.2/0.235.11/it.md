@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocollo aggiuntivo dell' 8 novembre 2001 alla Convenzione per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale concernente le autorità di controllo e i flussi internazionali di dati"
 lang: "it"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20120125-it-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20160608/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20160608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,12 +23,12 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 20 dicembre 2007
 Entrato in vigore per la Svizzera il 1o aprile 2008
 
-(Stato 25 gennaio 2012)
+(Stato 8 giugno 2016)
 
 Preambolo
 Le Parti al presente Protocollo aggiuntivo alla Convenzione per la protezione delle
-persone in relazione all’elaborazione automatica dei dati a carattere personale, aperta
-alla firma a Strasburgo, il 28 gennaio 19813 (in seguito detta «la Convenzione»),
+persone in relazione all’elaborazione automatica dei dati a carattere personale,
+aperta alla firma a Strasburgo, il 28 gennaio 19813 (in seguito detta «la Convenzione»),
 convinte che le autorità di controllo, esercitando le loro funzioni in assoluta indipendenza, sono un elemento della protezione effettiva delle persone in relazione al
 trattamento dei dati a carattere personale;
 considerando l’importanza della circolazione dell’informazione fra i popoli;
@@ -37,6 +37,7 @@ personale, è necessario assicurare la protezione effettiva dei diritti dell’u
 libertà fondamentali, e, segnatamente del diritto al rispetto della vita privata, in
 relazione con tali scambi,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Autorità di controllo
@@ -48,12 +49,10 @@ capitoli II e III della Convenzione e nel presente Protocollo.
 
 A tal fine, dette autorità dispongono segnatamente di poteri d’indagine e
 d’intervento così come di quello di stare in giudizio o di portare alla conoscenza della competente autorità giudiziaria le violazioni alle disposizioni
-del diritto interno che danno effetto ai principi di cui al paragrafo 1 dell’articolo 1 del presente Protocollo.
 
 RU 2008 731; FF 2003 1885
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2008 729
 3
@@ -62,9 +61,11 @@ RS 0.235.1
 1
 
 0.235.11
-b.
 
 Protezione dei dati
+
+del diritto interno che danno effetto ai principi di cui al paragrafo 1 dell’articolo 1 del presente Protocollo.
+b.
 
 Ogni autorità di controllo può essere adita da chiunque con una domanda
 relativa alla protezione dei suoi diritti e libertà fondamentali in relazione al
@@ -114,20 +115,19 @@ Comunità europea può firmare il presente Protocollo. Un Firmatario del present
 Protocollo non può ratificarlo, accettarlo o approvarlo, se precedentemente o simultaneamente non ha ratificato, accettato o approvato la Convenzione oppure non vi ha
 aderito. Gli strumenti di ratifica, di accettazione o di approvazione del presente
 Protocollo vanno depositati presso il Segretario Generale del Consiglio d’Europa.
-3. a.
-
 2
 
-Il presente Protocollo entra in vigore il primo giorno del mese che segue la
-scadenza di un periodo di tre mesi a contare dalla data in cui cinque dei suoi
-
-Protezione delle persone in relazione all’elaborazione
-automatica dei datia carattere personale. Prot. addizionale
+Autorità di controllo e flussi internazionali di dati. Prot. addizionale
 
 0.235.11
 
+3. a.
+
+Il presente Protocollo entra in vigore il primo giorno del mese che segue la
+scadenza di un periodo di tre mesi a contare dalla data in cui cinque dei suoi
 Firmatari hanno espresso il loro consenso a essere vincolati dal presente
 Protocollo conformemente alle disposizioni del suo articolo 3 paragrafo 2.
+
 b.
 
 Per ogni Firmatario del presente Protocollo che esprime ulteriormente il suo
@@ -194,21 +194,26 @@ Comunità europea e a ogni Stato invitato ad aderire alla Convenzione.
 
 Protezione dei dati
 
-Campo di applicazione il 25 gennaio 20124
+Campo d’applicazione l’8 giugno 20164
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
 Andorra
+Armenia
 Austria
 Bosnia e Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro
 Croazia
+Danimarca a
 Estonia
+Finlandia
 Francia
+Georgia
 Germania*
 Irlanda
 Lettonia
@@ -219,7 +224,7 @@ Macedonia
 Moldova
 Monaco
 Montenegro
-Paesi Bassia
+Paesi Bassib
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Polonia
@@ -231,18 +236,21 @@ Spagna*
 Svezia
 Svizzera
 Ucraina
-Ungheria
 
 14 febbraio
 6 maggio
+9 maggio
 4 aprile
 31 marzo
 8 luglio
 24 settembre
 17 marzo
 21 giugno
+16 marzo
 28 luglio
+11 luglio
 22 maggio
+10 gennaio
 12 marzo
 5 maggio
 21 novembre
@@ -257,14 +265,18 @@ Ungheria
 
 2005
 2008
+2012
 2008
 2006
 2010
 2003
 2004
 2005
+2015
 2009
+2012
 2007
+2014
 2003
 2009
 2007
@@ -280,6 +292,7 @@ Ungheria
 1° giugno
 2005
 1° settembre 2008
+1° settembre 2012
 1° agosto
 2008
 1° luglio
@@ -291,8 +304,13 @@ Ungheria
 2004
 1° ottobre
 2005
+1° luglio
+2015
 1° novembre 2009
+1° novembre 2012
 1° settembre 2007
+10 maggio
+2014
 1° luglio
 2004
 1° settembre 2009
@@ -306,7 +324,8 @@ Ungheria
 2007
 1° gennaio 2009
 1° gennaio 2012
-1° gennaio 2009
+1° aprile
+2009
 1° luglio
 2010
 1° gennaio 2005
@@ -321,7 +340,6 @@ Ungheria
 8 novembre
 20 dicembre
 30 settembre
-4 maggio
 
 2010
 2005
@@ -333,7 +351,6 @@ Ungheria
 2001
 2007
 2010
-2005
 
 10 ottobre
 2010
@@ -353,11 +370,6 @@ Ungheria
 1° aprile
 2008
 1° gennaio 2011
-1° settembre 2005
-
-*
-
-a
 
 4
 
@@ -365,13 +377,46 @@ a
 
 Entrata in vigore
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
-Per il Regno in Europa.
-
-RU 2008 734, 2010 597 e 2012 619.
+RU 2008 731, 2010 597, 2012 619 e 2016 2219.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
+
+0.235.11
+
+Autorità di controllo e flussi internazionali di dati. Prot. addizionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Uruguay
+
+4 maggio
+10 aprile
+
+Entrata in vigore
+
+2005
+2013 A
+
+1° settembre 2005
+1° agosto
+2013
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Prot. aggiuntivo non si applica alle Isole Faeröer e alla Groenlandia.
+b Per il Regno in Europa.
+
+5
+
+0.235.11
+
+6
+
+Protezione dei dati

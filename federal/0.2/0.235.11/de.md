@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Zusatzprotokoll vom 8. November 2001 zum Übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten bezüglich Aufsichtsbehörden und grenzüberschreitende Datenübermittlung"
 lang: "de"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20120125-de-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20160608/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20160608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 20. Dezember 2007
 Inkrafttreten für die Schweiz am 1. April 2008
 
-(Stand am 25. Januar 2012)
+(Stand am 8. Juni 2016)
 
 Präambel
 Die Vertragsparteien dieses Zusatzprotokolls zum Übereinkommen zum Schutz des
@@ -37,6 +37,7 @@ in der Erwägung, dass es angesichts des zunehmenden grenzüberschreitenden Aust
 solchen Austausch personenbezogener Daten den wirksamen Schutz der Menschenrechte und grundlegenden Freiheiten und insbesondere des Rechtes auf Schutz der
 Privatsphäre zu gewährleisten,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Aufsichtsbehörden
@@ -48,8 +49,7 @@ Grundsätze umgesetzt werden.
 
 AS 2008 731; BBl 2003 2101
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltexts
 2
 AS 2008 729
 3
@@ -106,9 +106,8 @@ Klauseln ergeben können, von dem für die Übermittlung Verantwortlichen
 getroffen werden und diese nach Auffassung der zuständigen Behörde und
 in Übereinstimmung mit dem innerstaatlichen Recht angemessen sind.
 
-Bei der automatischen Verarbeitung personenbezogener Daten
-bezüglich Aufsichtsbehörden und grenzüberschreitende
-Datenübermittlung. Zusatzprotokoll
+Bei der automatischen Verarbeitung personenbezogener Daten bezüglich
+Aufsichtsbehörden und grenzüberschreitende Datenübermittlung. Zusatzprot.
 
 Art. 3
 
@@ -165,17 +164,16 @@ b.
 
 jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
 
-3
-
-0.235.11
-
-Datenschutz
-
 c.
 
 jeden Zeitpunkt des Inkrafttretens dieses Protokolls gemäss Artikel 3;
 
+3
+
+0.235.11
 d.
+
+Datenschutz
 
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
@@ -190,26 +188,30 @@ allen zum Beitritt zum Übereinkommen eingeladenen Staaten beglaubigte Abschrift
 
 4
 
+Bei der automatischen Verarbeitung personenbezogener Daten bezüglich
+Aufsichtsbehörden und grenzüberschreitende Datenübermittlung. Zusatzprot.
+
 0.235.11
 
-Bei der automatischen Verarbeitung personenbezogener Daten
-bezüglich Aufsichtsbehörden und grenzüberschreitende
-Datenübermittlung. Zusatzprotokoll
-
-Geltungsbereich am 25. Januar 20124
+Geltungsbereich am 8. Juni 20164
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
 Albanien
 Andorra
+Armenien
 Bosnien und Herzegowina
 Bulgarien
+Dänemark a
 Deutschland*
 Estland
+Finnland
 Frankreich
+Georgien
 Irland
 Kroatien
 Lettland
@@ -220,7 +222,7 @@ Mazedonien
 Moldau
 Monaco
 Montenegro
-Niederlandea
+Niederlande b
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Österreich
@@ -233,21 +235,31 @@ Serbien
 Slowakei
 Spanien*
 Tschechische Republik
+Ukraine
+Ungarn
 
 14. Februar
 2005
 6. Mai
 2008
+9. Mai
+2012
 31. März
 2006
 8. Juli
 2010
+16. März
+2015
 12. März
 2003
 28. Juli
 2009
+11. Juli
+2012
 22. Mai
 2007
+10. Januar
+2014
 5. Mai
 2009
 21. Juni
@@ -269,13 +281,19 @@ Tschechische Republik
 1. Juni
 2005
 1. September 2008
+1. September 2012
 1. Juli
 2006
 1. November 2010
 1. Juli
+2015
+1. Juli
 2004
 1. November 2009
+1. November 2012
 1. September 2007
+10. Mai
+2014
 1. September 2009
 1. Oktober
 2005
@@ -291,7 +309,7 @@ Tschechische Republik
 2009
 1. Januar
 2012
-1. Januar
+1. April
 2009
 1. Juli
 2010
@@ -316,6 +334,9 @@ Tschechische Republik
 3. Juni
 2010
 24. September 2003
+30. September 2010
+4. Mai
+2005
 
 10. Oktober
 2010
@@ -338,11 +359,14 @@ Tschechische Republik
 2010
 1. Juli
 2004
+1. Januar
+2011
+1. September 2005
 
 4
 
-AS 2008 735, 2010 597 und 2012 619. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 2008 731, 2010 597, 2012 619 und
+2016 2219. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -353,34 +377,31 @@ Datenschutz
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
+
+Uruguay
+Zypern
+
+10. April
+17. März
 
 Inkrafttreten
 
-Ukraine
-Ungarn
-Zypern
-
-30. September 2010
-4. Mai
-2005
-17. März
+2013 B
 2004
 
-1. Januar
-2011
-1. September 2005
+1. August
 1. Juli
+
+2013
 2004
 
-*
-
-a
-
-6
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich in Europa.
+a Das Zusatzprotokoll findet keine Anwendung auf die Färöer und Grönland.
+b Für das Königreich in Europa.
+
+6
