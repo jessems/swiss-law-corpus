@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-04-11"
-source: "https://www.lexfind.ch/tolv/123937/it"
+version: "2016-06-08"
+source: "https://www.lexfind.ch/tolv/123942/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -182,9 +182,9 @@ assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 200
 DE conc. la convenzione sottoscritta tra l’Associazione bellinzonese per l’assistenza e cura a
 domicilio (ABAD), Bellinzona e santésuisse per la retribuzione delle prestazioni di assistenza e
 cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 331).
+
 DE conc. la convenzione sottoscritta tra l’Associazione per l’assistenza e la cura a domicilio del
 comprensorio Malcantone Vedeggio MAGGIO, Agno e santésuisse per la retribuzione delle
-
 prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU
 2007, 343).
 DE conc. la convenzione sottoscritta tra il Servizio cure a domicilio del luganese SCuDO, Lugano
@@ -535,8 +535,6 @@ assicuratori malattie, per degenze presso la Clinica psichiatrica cantonale - 6 
 DE conc. la convenzione tra l’Istituto EAHA di prevenzione e riabilitazione delle malattie vascolari
 e cardiache, Vezia e tarifsuisse, per la riabilitazione ambulatoriale in caso di diabete mellito di tipo
 II secondo il capitolo 11 dell’allegato 1 OPre - 6 maggio 2015 (BU 2015, 304).
-DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
-malattie - 6 maggio 2015 (BU 2015, 305).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 6 maggio 2015 (BU 2015, 305).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
 - 20 maggio 2015 (BU 2015, 375).
@@ -545,9 +543,9 @@ retribuzione delle prestazioni per cure ambulatoriali ospedaliere ad eccezione d
 nel TarMed - 20 maggio 2015 (BU 2015, 376).
 DE conc. le convenzioni sottoscritte tra la Clinica Luganese, Lugano e gli assicuratori malattie - 20
 maggio 2015 (BU 2015, 377).
-
 DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle prestazioni
 ambulatoriali presso istituti ospedalieri privati - 20 maggio 2015 (BU 2015, 378).
+
 DE conc. gli accordi tariffali sottoscritti tra l’Ente ospedaliero cantonale e gli assicuratori malattie
 per la riabilitazione stazionaria - 20 maggio 2015 (BU 2015, 378).
 DE conc. l’accordo tariffale sul valore del punto per le prestazioni dei fisioterapisti rappresentati da
@@ -590,9 +588,9 @@ Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e il gruppo CSS Assicurazion
 2016 (BU 2016, 223).
 DE conc. l’accordo tariffale sottoscritto tra la Clinica Hildebrand, Brissago e tarifsuisse - 22 marzo
 2016 (BU 2016, 224).
-
-DE concernente la convenzione e i relativi allegati stipulati tra la Clinica Sant’Anna, Sorengo e gli
+DE conc. la convenzione e i relativi allegati stipulati tra la Clinica Sant’Anna, Sorengo e gli
 assicuratori malattie - 11 aprile 2016 (BU 2016, 277).
+
 DE conc. le convenzioni e i relativi allegati sottoscritti tra l’Istituto di prevenzione e riabilitazione
 cardiocircolatoria ambulatoriale (IRCAm), sedi di Muralto e Vezia, e la Cooperativa di acquisti
 Helsana, Sanitas, CPT (HSK), per la riabilitazione cardiaca ambulatoriale e la riabilitazione
@@ -607,6 +605,36 @@ remunerazione di trasporti indicati dal profilo medico conformemente alla legge 
 sull’assicurazione malattie (LAMal) - 11 aprile 2016 (BU 2016, 280).
 DE conc. la convenzione e i relativi allegati stipulati tra la Clinica Ars Medica, Gravesano e gli
 assicuratori malattie - 11 aprile 2016 (BU 2016, 281).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra l’Organizzazione sociopsichiatrica
+cantonale, Mendrisio e gli assicuratori malattie, per quanto attiene al valore del punto TarMed per
+le prestazioni ambulatoriali - 18 maggio 2016 (BU 2016, 355).
+DE conc. le convenzioni e i relativi allegati stipulati tra la Clinica Fondazione Varini, Orselina e gli
+assicuratori malattie - 18 maggio 2016 (BU 2016, 356).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Fondazione Cardiocentro Ticino e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per la riabilitazione cardiaca ambulatoriale
+ai sensi dell’allegato 1, capitolo 11 dell’Ordinanza sulle prestazioni (OPre) - 18 maggio 2016 (BU
+2016, 356).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Federazione Cantonale Ticinese
+Servizi Ambulanze (FCTSA) e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), riguardanti
+la remunerazione di trasporti e salvataggi indicati dal profilo medico conformemente alla legge
+federale sull’assicurazione malattie (LAMal) - 18 maggio 2016 (BU 2016, 357).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra la Fondazione Cardiocentro Ticino e gli
+assicuratori malattie - 18 maggio 2016 (BU 2016, 358).
+DE conc. le convenzioni e i relativi allegati stipulati tra l’Ospedale Malcantonese, Castelrotto e gli
+assicuratori malattie - 18 maggio 2016 (BU 2016, 359).
+DE conc. le convenzioni e i relativi allegati stipulati tra la Clinica Viarnetto, Pregassona e gli
+assicuratori malattie - 18 maggio 2016 (BU 2016, 360).
+DE conc. la modifica dell’allegato tariffale riguardante il valore del punto per prestazioni
+fisioterapiche sottoscritta tra l’Associazione svizzera dei fisioterapisti indipendenti (ASPI), la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e la CSS Assicurazione - 8 giugno 2016 (BU
+2016, 361).
+DE conc. la convenzione e il relativo allegato sottoscritti tra Ingrado Servizi per le dipendenze e
+tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per pazienti
+dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) - 8 giugno 2016 (BU 2016,
+362).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra l’Ente ospedaliero cantonale e gli
+assicuratori malattie, per quanto attiene al valore del punto TarMed per le prestazioni ambulatoriali
+- 8 giugno 2016 (BU 2016, 362).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
 091/814.30.10.
