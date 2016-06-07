@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convenzione internazionale del 21 dicembre 1965 sull'eliminazione di ogni forma di discriminazione razziale"
 lang: "it"
-version: "2013-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20130208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20130208-it-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20160608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20160608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 marzo 19932
 Istrumento di adesione depositato dalla Svizzera il 29 novembre 1994
 Entrata in vigore per la Svizzera il 29 dicembre 1994
 
-(Stato 8 febbraio 2013)
+(Stato 8 giugno 2016)
 
 Gli Stati Parti della presente Convenzione,
 Considerando che lo Statuto delle Nazioni Unite3 è basato sui principi della dignità e
@@ -48,15 +48,15 @@ forma di discriminazione razziale del 20 novembre 1963 (Risoluzione n. 1904
 rapidamente tutte le forme e tutte le manifestazioni di discriminazione razziale in ogni
 parte del mondo, nonché di assicurare la comprensione ed il rispetto della dignità della
 persona umana,
-
-RU 1995 1164; FF 1992 III 217
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
-2
+Convinti che qualsiasi dottrina di superiorità fondata sulla distinzione tra le razze è
+falsa scientificamente, condannabile moralmente ed ingiusta e pericolosa socialRU 1995 1164; FF 1992 III 217
+Il testo originale francese.
 RU 1995 1163
-3
 RS 0.120
+
+1
+2
+3
 
 1
 
@@ -64,8 +64,7 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
-Convinti che qualsiasi dottrina di superiorità fondata sulla distinzione tra le razze è
-falsa scientificamente, condannabile moralmente ed ingiusta e pericolosa socialmente, e che nulla potrebbe giustificare la discriminazione razziale, né in teoria né in
+mente, e che nulla potrebbe giustificare la discriminazione razziale, né in teoria né in
 pratica,
 Riaffermando che la discriminazione tra gli esseri umani per motivi fondati sulla
 razza, il colore o l’origine etnica costituisce un ostacolo alle amichevoli e pacifiche
@@ -96,6 +95,9 @@ Art. 1
 l’ascendenza o l’origine nazionale o etnica, che abbia lo scopo o l’effetto di distruggere o di compromettere il riconoscimento, il godimento o l’esercizio, in condizioni di
 parità, dei diritti dell’uomo e delle libertà fondamentali in campo politico, economico,
 sociale e culturale o in ogni altro settore della vita pubblica.
+2. La presente Convenzione non si applica alle distinzioni, esclusioni, restrizioni o
+trattamenti preferenziali stabiliti da uno Stato parte della Convenzione a seconda che
+si tratti dei propri cittadini o dei non-cittadini.
 
 4
 
@@ -103,13 +105,10 @@ sociale e culturale o in ogni altro settore della vita pubblica.
 
 RS 0.822.721.1
 
-Eliminazione d'ogni di discriminazione razziale
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
 
 0.104
 
-2. La presente Convenzione non si applica alle distinzioni, esclusioni, restrizioni o
-trattamenti preferenziali stabiliti da uno Stato parte della Convenzione a seconda che
-si tratti dei propri cittadini o dei non-cittadini.
 3. Nessuna disposizione della presente Convenzione può essere interpretata come
 contrastante con le disposizioni legislative degli Stati parti della Convenzione e che si
 riferiscono alla nazionalità, alla cittadinanza o alla naturalizzazione, a condizione che
@@ -157,6 +156,8 @@ la separazione razziale.
 concrete misure in campo sociale, economico, culturale o altro, allo scopo di assicurare nel modo dovuto, lo sviluppo o la protezione di alcuni gruppi razziali o di
 individui appartenenti a tali gruppi per garantire loro, in condizioni di parità, il pieno
 esercizio dei diritti dell’uomo e delle libertà fondamentali. Tali misure non potranno
+avere, in alcun caso, il risultato di mante nere i diritti disuguali o distinti per speciali
+gruppi razziali, una volta che siano stati raggiunti gli obiettivi che si erano prefissi.
 
 3
 
@@ -164,8 +165,6 @@ esercizio dei diritti dell’uomo e delle libertà fondamentali. Tali misure non
 
 Diritti dell’uomo e libertà fondamentali
 
-avere, in alcun caso, il risultato di mante nere i diritti disuguali o distinti per speciali
-gruppi razziali, una volta che siano stati raggiunti gli obiettivi che si erano prefissi.
 Art. 3
 Gli Stati contraenti condannano in particolar modo la segregazione razziale e
 l’«apartheid» e si impegnano a prevenire, vietare ed eliminare sui territori sottoposti
@@ -217,17 +216,18 @@ b)
 diritto alla sicurezza personale ed alla protezione dello Stato contro le violenze o le sevizie da parte sia di funzionari governativi, sia di ogni individuo,
 gruppo od istituzione;
 
-Eliminazione d'ogni di discriminazione razziale
-
-0.104
-
 c)
 
 diritti politici, ed in particolare il diritto di partecipare alle elezioni, di votare e
 di presentarsi candidato in base al sistema dei suffragio universale ed eguale
-per tutti, il diritto di partecipare al governo ed alla direzione degli affari pubblici, a tutti i livelli, nonché il diritto di accedere, a condizioni di parità, alle
-cariche pubbliche;
+per tutti, il diritto di partecipare al governo ed alla direzione degli affari pub-
 
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
+
+0.104
+
+blici, a tutti i livelli, nonché il diritto di accedere, a condizioni di parità, alle
+cariche pubbliche;
 d)
 
 altri diritti civili quali:
@@ -269,15 +269,14 @@ che, contrariamente alla presente Convenzione, ne violerebbero i diritti individ
 le libertà fondamentali nonché il diritto di chiedere a tali tribunali soddisfazione o una
 giusta ed adeguata riparazione per qualsiasi danno di cui potrebbe essere stata vittima
 a seguito di una tale discriminazione.
-
+Art. 7
+Gli Stati contraenti si impegnano ad adottare immediate ed efficaci misure, in particolare nei campi dell’insegnamento, dell’educazione, della cultura e dell’informazione, per lottare contro i pregiudizi che portano alla discriminazione razziale e a
 5
 
 0.104
 
 Diritti dell’uomo e libertà fondamentali
 
-Art. 7
-Gli Stati contraenti si impegnano ad adottare immediate ed efficaci misure, in particolare nei campi dell’insegnamento, dell’educazione, della cultura e dell’informazione, per lottare contro i pregiudizi che portano alla discriminazione razziale e a
 favorire la comprensione, la tolleranza e l’amicizia tra le Nazioni ed i gruppi razziali
 ed etnici, nonché a promuovere gli scopi ed i principi dello Statuto delle Nazioni
 Unite, della Dichiarazione universale dei diritti dell’uomo, della Dichiarazione delle
@@ -314,14 +313,15 @@ Per colmare le casuali vacanze, lo Stato contraente il cui esperto abbia cessato
 di esercitare le proprie funzioni di Membro del Comitato nominerà un altro
 esperto tra i propri concittadini, con riserva dell’approvazione del Comitato.
 
+6. Le spese dei membri del Comitato, per il periodo in cui assolvono le loro funzioni
+in seno al Comitato sono a carico degli Stati contraenti.
+
 6
 
-Eliminazione d'ogni di discriminazione razziale
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
 
 0.104
 
-6. Le spese dei membri del Comitato, per il periodo in cui assolvono le loro funzioni
-in seno al Comitato sono a carico degli Stati contraenti.
 Art. 9
 1. Gli Stati contraenti s’impegnano a presentare al Segretario generale dell’Organizzazione delle Nazioni Unite, perché venga esaminato dal Comitato, un rapporto
 sulle misure di carattere legislativo, giudiziario, amministrativo o di altro genere che
@@ -361,15 +361,15 @@ con soddisfazione di entrambi gli Stati, sia mediante negoziati bilaterali che m
 qualsiasi altra procedura di cui potranno disporre, sia l’uno che l’altro avranno il
 diritto di sottoporre nuovamente il problema al Comitato inviandone notifica al
 Comitato stesso nonché all’altro Stato interessato.
-7
+3. Il Comitato non può occuparsi di una questione che gli è sottoposta in conformità
+del paragrafo 2 del presente articolo che dopo essersi accertato che tutti i ricorsi
+interni a disposizione sono stati utilizzati o esperiti conformemente ai principi gene7
 
 0.104
 
 Diritti dell’uomo e libertà fondamentali
 
-3. Il Comitato non può occuparsi di una questione che gli è sottoposta in conformità
-del paragrafo 2 del presente articolo che dopo essersi accertato che tutti i ricorsi
-interni a disposizione sono stati utilizzati o esperiti conformemente ai principi generalmente riconosciuti del diritto internazionale. Tale regola non viene applicata
+ralmente riconosciuti del diritto internazionale. Tale regola non viene applicata
 quando le procedure di ricorso superano dei termini ragionevoli.
 4. Il Comitato può rivolgersi direttamente agli Stati contraenti per chiedere loro tutte
 le informazioni supplementari relative alla questione che gli viene sottoposta.
@@ -412,16 +412,15 @@ Segretario generale dell’Organizzazione delle Nazioni Unite.
 7. Il Segretario generale sarà autorizzato, ove occorra, a rimborsare ai Membri della
 Commissione le spese sostenute, prima ancora che il rimborso sia stato effettuato
 dagli Stati parti nella controversia in conformità del paragrafo 6 del presente articolo.
-
-8
-
-Eliminazione d'ogni di discriminazione razziale
-
-0.104
-
 8. Le informazioni ricevute ed esaminate dal Comitato sono poste a disposizione
 della Commissione, e la Commissione può chiedere agli Stati interessati di fornirle
 ogni informazione supplementare al riguardo.
+8
+
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
+
+0.104
+
 Art. 13
 1. Dopo aver studiato il problema in tutti i suoi aspetti, la Commissione prepara e
 sottopone al Presidente del Comitato un rapporto con le sue conclusioni su tutte le
@@ -456,6 +455,9 @@ delle quali il Comitato è già investito.
 articolo dovrà tenere un registro delle petizioni e copie del registro certificate conformi saranno depositate ogni anno presso il Segretario generale per il tramite dei
 competenti canali, restando inteso che il contenuto delle dette copie non verrà reso
 pubblico.
+5. Chi abbia rivolto una petizione e non riesca ad avere soddisfazione dell’Organismo
+istituito o designato conformemente al paragrafo 2 del presente articolo, ha il diritto di
+inviare in merito, entro sei mesi, una comunicazione al Comitato.
 
 9
 
@@ -463,9 +465,6 @@ pubblico.
 
 Diritti dell’uomo e libertà fondamentali
 
-5. Chi abbia rivolto una petizione e non riesca ad avere soddisfazione dell’Organismo
-istituito o designato conformemente al paragrafo 2 del presente articolo, ha il diritto di
-inviare in merito, entro sei mesi, una comunicazione al Comitato.
 6. a)
 
 Il Comitato, sottopone a titolo confidenziale qualsiasi comunicazione che gli
@@ -516,14 +515,14 @@ abbiano rapporto diretto con i principi e gli obiettivi della presente Convenzio
 petizioni ricevute al momento dell’esame delle petizioni provenienti dagli
 abitanti di territori sotto amministrazione fiduciaria o non autonomi o di ogni
 altro territorio al quale si applichi la Risoluzione 1514 (XV) dell’Assemblea
-
-Eliminazione d'ogni di discriminazione razziale
-
-0.104
-
 generale, e che riguardino questioni previste dalla presente Convenzione,
 delle quali i summenzionati organi sono investiti.
+
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
+
 b)
+
+0.104
 
 Il Comitato riceve dagli organi competenti dell’Organizzazione delle Nazioni
 Unite, copie dei rapporti concernenti le misure di ordine legislativo, giudiziario, amministrativo o altro riguardanti direttamente i principi e gli obiettivi
@@ -554,6 +553,8 @@ nonché di ogni altro Stato invitato dall’Assemblea generale dell’Organizzaz
 Nazioni Unite a divenire parte della presente Convenzione.
 2. La presente Convenzione è sottoposta a ratifica e gli strumenti di ratifica saranno
 depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+Art. 18
+1. La presente Convenzione resterà aperta all’adesione di ogni Stato citato al paragrafo 1 dell’articolo 17 della Convenzione.
 
 5
 
@@ -565,8 +566,6 @@ RS 0.193.501
 
 Diritti dell’uomo e libertà fondamentali
 
-Art. 18
-1. La presente Convenzione resterà aperta all’adesione di ogni Stato citato al paragrafo 1 dell’articolo 17 della Convenzione.
 2. L’adesione avverrà mediante il deposito di uno strumento di adesione presso il
 Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. 19
@@ -598,9 +597,10 @@ all’applicazione della presente Convenzione, che non sia stata definita median
 negoziati o a mezzo di procedure espressamente previste dalla detta Convenzione,
 sarà portata, a richiesta di una qualsiasi delle parti in controversia, dinanzi alla Corte
 internazionale dì giustizia perché essa decida in merito, a meno che le parti in controversia non convengano di definire la questione altrimenti.
+
 12
 
-Eliminazione d'ogni di discriminazione razziale
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
 
 0.104
 
@@ -651,7 +651,7 @@ Fatto a New York, il ventun dicembre millenovecentosessantacinque.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo di applicazione l'8 febbraio 20136
+Campo di applicazione l’8 giugno 20166
 Stati partecipanti
 
 Ratifica
@@ -687,7 +687,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada**
+Canada* **
 Capo Verde
 Ceca, Repubblica
 Ciad
@@ -845,13 +845,11 @@ Entrata in vigore
 2 ottobre
 1981
 
-RU 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711 e 2013 695
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711, 2013 695 e 2016 2215. Una
+versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
-0.104
-
-Eliminazione d'ogni di discriminazione razziale
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
 
 Stati partecipanti
 
@@ -893,10 +891,11 @@ Giappone*
 Gibuti
 Giordania
 Grecia
+Grenada*
 Guatemala
 Guinea
-Guinea-Bissau
 Guinea equatoriale*
+Guinea-Bissau
 Guyana*
 Haiti
 Honduras
@@ -905,7 +904,6 @@ Indonesia*
 Iran
 Iraq*
 Irlanda*
-Islanda
 
 27 settembre 2004
 11 luglio
@@ -959,13 +957,15 @@ Islanda
 1974 A
 18 giugno
 1970
+10 maggio
+2013
 18 gennaio
 1983
 14 marzo
 1977
-1° novembre 2010
 8 ottobre
 2002 A
+1° novembre 2010
 15 febbraio
 1977
 19 dicembre 1972
@@ -979,8 +979,6 @@ Islanda
 14 gennaio
 1970
 29 dicembre 2000
-13 marzo
-1967
 
 27 ottobre
 10 agosto
@@ -1013,10 +1011,11 @@ Islanda
 30 ottobre
 29 giugno
 18 luglio
+9 giugno
 17 febbraio
 13 aprile
-1° dicembre
 7 novembre
+1° dicembre
 17 marzo
 18 gennaio
 9 novembre
@@ -1025,7 +1024,8 @@ Islanda
 4 gennaio
 13 febbraio
 28 gennaio
-4 gennaio
+
+0.104
 
 2004
 1988
@@ -1058,10 +1058,11 @@ Islanda
 2011
 1974
 1970
+2013
 1983
 1977
-2010
 2002
+2010
 1977
 1973
 2002
@@ -1070,7 +1071,6 @@ Islanda
 1969
 1970
 2001
-1969
 15
 
 0.104
@@ -1084,6 +1084,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda
 Israele*
 Italia* **
 Kazakstan
@@ -1124,11 +1125,11 @@ Nuova Zelanda**
 Oman
 Paesi Bassi**
 Pakistan
+Palestina
 Panama
 Papua Nuova Guinea*
-Paraguay
-Perù
 
+13 marzo
 3 gennaio
 5 gennaio
 26 agosto
@@ -1169,15 +1170,15 @@ Perù
 2 gennaio
 10 dicembre
 21 settembre
+2 aprile
 16 agosto
 27 gennaio
-18 agosto
-29 settembre
 
 16
 
 Entrata in vigore
 
+1967
 1979
 1976
 1998 A
@@ -1218,11 +1219,11 @@ Entrata in vigore
 2003 A
 1971
 1966
+2014 A
 1967
 1982 A
-2003
-1971
 
+4 gennaio
 2 febbraio
 4 febbraio
 25 settembre
@@ -1263,11 +1264,11 @@ Entrata in vigore
 1° febbraio
 9 gennaio
 4 gennaio
+2 maggio
 4 gennaio
 26 febbraio
-17 settembre
-29 ottobre
 
+1969
 1979
 1976
 1998
@@ -1308,14 +1309,11 @@ Entrata in vigore
 2003
 1972
 1969
+2014
 1969
 1982
-2003
-1971
 
-0.104
-
-Eliminazione d'ogni di discriminazione razziale
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
 
 Stati partecipanti
 
@@ -1324,6 +1322,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paraguay
+Perù
 Polonia*
 Portogallo
 Qatar
@@ -1366,9 +1366,9 @@ Trinidad e Tobago
 Tunisia
 Turchia*
 Turkmenistan
-Ucraina*
-Uganda
 
+18 agosto
+29 settembre
 5 dicembre
 24 agosto
 22 luglio
@@ -1411,11 +1411,13 @@ Uganda
 13 gennaio
 16 settembre
 29 settembre
-7 marzo
-21 novembre
+
+0.104
 
 Entrata in vigore
 
+2003
+1971
 1968
 1982 A
 1976 A
@@ -1458,9 +1460,9 @@ Entrata in vigore
 1967
 2002 A
 1994 A
-1969
-1980 A
 
+17 settembre
+29 ottobre
 4 gennaio
 23 settembre
 21 agosto
@@ -1503,9 +1505,9 @@ Entrata in vigore
 4 gennaio
 16 ottobre
 29 ottobre
-6 aprile
-21 dicembre
 
+2003
+1971
 1969
 1982
 1976
@@ -1548,8 +1550,6 @@ Entrata in vigore
 1969
 2002
 1994
-1969
-1980
 17
 
 0.104
@@ -1563,6 +1563,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina*
+Uganda
 Ungheria*
 Uruguay
 Uzbekistan
@@ -1572,6 +1574,8 @@ Yemen*
 Zambia
 Zimbabwe
 
+7 marzo
+21 novembre
 4 maggio
 30 agosto
 28 settembre
@@ -1581,8 +1585,13 @@ Zimbabwe
 4 febbraio
 13 maggio
 
+*
+**
+
 Entrata in vigore
 
+1969
+1980 A
 1967
 1968
 1995 A
@@ -1592,6 +1601,8 @@ Entrata in vigore
 1972
 1991 A
 
+6 aprile
+21 dicembre
 4 gennaio
 4 gennaio
 28 ottobre
@@ -1602,6 +1613,8 @@ Entrata in vigore
 12 giugno
 
 1969
+1980
+1969
 1969
 1995
 1969
@@ -1610,11 +1623,12 @@ Entrata in vigore
 1972
 1991
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/
-od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera7
@@ -1639,13 +1653,13 @@ d’inchiesta o di conciliazione internazionale.
 Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del
 6 mar. 2003 (RU 2005 87; FF 2001 5307).
 
-Eliminazione d'ogni di discriminazione razziale
+Eiminazione di ogni forma di discriminazione razziale. Conv. internazionale
 
 0.104
 
 Stati che hanno riconosciuto la competenza del Comitato per
 l’eliminazione della discriminazione razziale in virtù dell’articolo 14
-della Convenzione
+della Convenzione8
 Algeria
 Andorra
 Argentina
@@ -1661,6 +1675,7 @@ Cipro
 Costa Rica
 Danimarca
 Ecuador
+El Salvador
 Estonia
 Finlandia
 Francia
@@ -1673,8 +1688,10 @@ Kazakstan
 Liechtenstein
 Lussemburgo
 Macedonia
-Malta
 
+8
+
+Malta
 Marocco
 Messico
 Monaco
@@ -1697,10 +1714,13 @@ Spagna
 Sudafrica
 Svezia
 Svizzera
+Togo
 Ucraina
 Ungheria
 Uruguay
 Venezuela
+
+RU 2007 1323, 2010 711, 2013 695 e 2016 2215.
 
 19
 

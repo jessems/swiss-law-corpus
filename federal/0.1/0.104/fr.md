@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale"
 lang: "fr"
-version: "2013-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20130208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20130208-fr-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20160608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20160608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 19931
 Instrument d’adhésion déposé par la Suisse le 29 novembre 1994
 Entrée en vigueur pour la Suisse le 29 décembre 1994
 
-(Etat le 8
-
-février 2013)
+(Etat le 8 juin 2016)
 
 Les Etats parties à la présente Convention,
 considérant que la Charte des Nations Unies2 est fondée sur les principes de la
@@ -98,13 +96,14 @@ détruire ou de compromettre la reconnaissance, la jouissance ou l’exercice, d
 conditions d’égalité, des droits de l’homme et des libertés fondamentales dans les
 domaines politique, économique, social et culturel ou dans tout autre domaine de la
 vie publique.
+
 3
 
 2
 
 RS 0.822.721.1
 
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 0.104
 
@@ -216,7 +215,7 @@ a)
 
 Droit à un traitement égal devant les tribunaux et tout autre organe administrant la justice;
 
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 0.104
 
@@ -311,7 +310,7 @@ neuf des membres élus lors de la première élection prendra fin au bout de
 deux ans; immédiatement après la première élection, le nom de ces neuf
 membres sera tiré au sort par le Président du Comité.
 
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 b)
 
@@ -409,7 +408,7 @@ les Etats parties au différend conformément au par. 6 du présent article.
 
 8
 
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 0.104
 
@@ -508,7 +507,7 @@ des pétitions émanant des habitants de territoires sous tutelle ou non autonom
 de l’Assemblée générale, et ayant trait à des questions visées par la présente
 Convention, dont sont saisis lesdits organes.
 
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 b)
 
@@ -588,7 +587,7 @@ Justice pour qu’elle statue à son sujet, à moins que les parties au différe
 
 12
 
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 0.104
 
@@ -635,7 +634,7 @@ Fait à New York, le vingt et un décembre mil neuf cent soixante-cinq.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 8 février 20135
+Champ d’application le 8 juin 20165
 Etats parties
 
 Ratification
@@ -673,7 +672,7 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada**
+Canada* **
 Cap-Vert
 Chili
 Chine*
@@ -844,13 +843,11 @@ Entrée en vigueur
 1969
 1981
 
-RO 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711, 2013 695.
+RO 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711, 2013 695, 2016 2215.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-0.104
-
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 Etats parties
 
@@ -886,6 +883,7 @@ Gambie
 Géorgie
 Ghana
 Grèce
+Grenade*
 Guatemala
 Guinée
 Guinée-Bissau
@@ -902,7 +900,6 @@ Irlande*
 Islande
 Israël*
 Italie* **
-Jamaïque*
 
 27 septembre
 11 juillet
@@ -931,6 +928,7 @@ Jamaïque*
 2 juin
 8 septembre
 18 juin
+10 mai
 18 janvier
 14 mars
 1er novembre
@@ -947,7 +945,8 @@ Jamaïque*
 13 mars
 3 janvier
 5 janvier
-4 juin
+
+0.104
 
 Entrée en vigueur
 
@@ -978,6 +977,7 @@ Entrée en vigueur
 1999 A
 1966
 1970
+2013
 1983
 1977
 2010
@@ -994,7 +994,6 @@ Entrée en vigueur
 1967
 1979
 1976
-1971
 
 27 octobre
 10 août
@@ -1023,6 +1022,7 @@ Entrée en vigueur
 2 juillet
 4 janvier
 18 juillet
+9 juin
 17 février
 13 avril
 1er décembre
@@ -1039,7 +1039,6 @@ Entrée en vigueur
 4 janvier
 2 février
 4 février
-4 juillet
 
 2004
 1988
@@ -1068,6 +1067,7 @@ Entrée en vigueur
 1999
 1969
 1970
+2013
 1983
 1977
 2010
@@ -1084,7 +1084,6 @@ Entrée en vigueur
 1969
 1979
 1976
-1971
 15
 
 0.104
@@ -1098,6 +1097,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jamaïque*
 Japon*
 Jordanie
 Kazakhstan
@@ -1139,10 +1139,10 @@ Oman
 Ouganda
 Ouzbékistan
 Pakistan
+Palestine
 Panama
-Papouasie-Nouvelle-Guinée*
-Paraguay
 
+4 juin
 15 décembre
 30 mai
 26 août
@@ -1184,14 +1184,14 @@ Paraguay
 21 novembre
 28 septembre
 21 septembre
+2 avril
 16 août
-27 janvier
-18 août
 
 16
 
 Entrée en vigueur
 
+1971
 1995 A
 1974 A
 1998 A
@@ -1233,10 +1233,10 @@ Entrée en vigueur
 1980 A
 1995 A
 1966
+2014 A
 1967
-1982 A
-2003
 
+4 juillet
 14 janvier
 29 juin
 25 septembre
@@ -1278,10 +1278,10 @@ Entrée en vigueur
 21 décembre
 28 octobre
 4 janvier
+2 mai
 4 janvier
-26 février
-17 septembre
 
+1971
 1996
 1974
 1998
@@ -1323,13 +1323,10 @@ Entrée en vigueur
 1980
 1995
 1969
+2014
 1969
-1982
-2003
 
-0.104
-
-Elimination de toutes les formes de discrimination raciale
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 Etats parties
 
@@ -1338,6 +1335,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Papouasie-Nouvelle-Guinée*
+Paraguay
 Pays-Bas**
 Pérou
 Philippines
@@ -1380,9 +1379,9 @@ Timor-Leste
 Togo
 Tonga*
 Trinité-et-Tobago
-Tunisie
-Turkménistan
 
+27 janvier
+18 août
 10 décembre
 29 septembre
 15 septembre
@@ -1425,11 +1424,13 @@ Turkménistan
 1er septembre
 16 février
 4 octobre
-13 janvier
-29 septembre
+
+0.104
 
 Entrée en vigueur
 
+1982 A
+2003
 1971
 1971
 1967
@@ -1472,9 +1473,9 @@ Entrée en vigueur
 1972 A
 1972 A
 1973
-1967
-1994 A
 
+26 février
+17 septembre
 9 janvier
 29 octobre
 4 janvier
@@ -1517,9 +1518,9 @@ Entrée en vigueur
 1er octobre
 17 mars
 3 novembre
-4 janvier
-29 octobre
 
+1982
+2003
 1972
 1971
 1969
@@ -1562,8 +1563,6 @@ Entrée en vigueur
 1972
 1972
 1973
-1969
-1994
 17
 
 0.104
@@ -1577,6 +1576,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tunisie
+Turkménistan
 Turquie*
 Ukraine*
 Uruguay
@@ -1586,6 +1587,8 @@ Yémen*
 Zambie
 Zimbabwe
 
+13 janvier
+29 septembre
 16 septembre
 7 mars
 30 août
@@ -1595,13 +1598,10 @@ Zimbabwe
 4 février
 13 mai
 
-*
-**
-
-18
-
 Entrée en vigueur
 
+1967
+1994 A
 2002 A
 1969
 1968
@@ -1611,6 +1611,8 @@ Entrée en vigueur
 1972
 1991 A
 
+4 janvier
+29 octobre
 16 octobre
 6 avril
 4 janvier
@@ -1620,6 +1622,8 @@ Entrée en vigueur
 5 mars
 12 juin
 
+1969
+1994
 2002
 1969
 1969
@@ -1629,19 +1633,49 @@ Entrée en vigueur
 1972
 1991
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
 site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Elimination de toutes les formes de discrimination raciale
+18
+
+Elimination de toutes les formes de discrimination raciale. Conv. internationale
 
 0.104
 
-Etats ayant reconnu la compétence du Comité pour l’élimination
-de la discrimination raciale en vertu de l’art. 14 de la convention
+Réserves et déclarations
+Suisse6
+a) Réserve portant sur l’art. 4:
+La Suisse se réserve le droit de prendre les mesures législatives nécessaires à la mise
+en oeuvre de l’art. 4, en tenant dûment compte de la liberté d’opinion et de la liberté
+d’association, qui sont notamment inscrites dans la Déclaration universelle des droits
+de l’homme.
+b) Réserve portant sur l’art. 2, al. 1, let. a:
+La Suisse se réserve le droit d’appliquer ses dispositions légales relatives à
+l’admission des étrangères et des étrangers sur le marché du travail suisse.
+Déclaration en vertu de l’art. 14, par. 1
+La Suisse reconnaît, en application de l’art. 14, par. 1, de la convention la compétence du Comité pour l’élimination de la discrimination raciale (CERD) pour recevoir et examiner les communications au sens de la disposition précitée, sous réserve
+que le Comité n’examine pas les communications émanant d’une personne ou d’un
+groupe de personnes sans s’être assuré que la même affaire n’est pas examinée ou
+n’a pas été examinée dans le cadre d’une autre procédure d’enquête ou de règlement
+international.
+
+6
+
+Art. 1 al. 1 let. a et b de l’AF du 9 mars 1993 (RO 1995 1163; FF 1992 III 262) et AF du
+6 mars 2003 (RO 2005 87; FF 2001 5649).
+
+19
+
+0.104
+
+Droits de l’homme et libertés fondamentales
+
+Etats ayant reconnu la compétence du Comité pour l’élimination de la
+discrimination raciale en vertu de l’art. 14 de la convention7
 Afrique du Sud
 Algérie
 Allemagne
@@ -1659,6 +1693,7 @@ Chypre
 Corée (Sud)
 Costa Rica
 Danemark
+El Salvador
 Espagne
 Estonie
 Equateur
@@ -1669,6 +1704,10 @@ Hongrie
 Irlande
 Islande
 Italie
+
+7
+
+20
 
 Kazakhstan
 Liechtenstein
@@ -1694,37 +1733,9 @@ Slovaquie
 Slovénie
 Suède
 Suisse
+Togo
 Ukraine
 Uruguay
 Venezuela
 
-19
-
-0.104
-
-Droits de l’homme et libertés fondamentales
-
-Réserves et déclarations
-Suisse6
-a) Réserve portant sur l’art. 4:
-La Suisse se réserve le droit de prendre les mesures législatives nécessaires à la mise
-en oeuvre de l’art. 4, en tenant dûment compte de la liberté d’opinion et de la liberté
-d’association, qui sont notamment inscrites dans la Déclaration universelle des droits
-de l’homme.
-b) Réserve portant sur l’art. 2, al. 1, let. a:
-La Suisse se réserve le droit d’appliquer ses dispositions légales relatives à
-l’admission des étrangères et des étrangers sur le marché du travail suisse.
-Déclaration en vertu de l’art. 14, par. 1
-La Suisse reconnaît, en application de l’art. 14, par. 1, de la convention la compétence du Comité pour l’élimination de la discrimination raciale (CERD) pour recevoir
-et examiner les communications au sens de la disposition précitée, sous réserve que
-le Comité n’examine pas les communications émanant d’une personne ou d’un
-groupe de personnes sans s’être assuré que la même affaire n’est pas examinée ou
-n’a pas été examinée dans le cadre d’une autre procédure d’enquête ou de règlement
-international.
-
-6
-
-20
-
-Art. 1 al. 1 let. a et b de l’AF du 9 mars 1993 (RO 1995 1163; FF 1992 III 262) et
-AF du 6 mars 2003 (RO 2005 87; FF 2001 5649).
+RO 2007 1323, 2010 711, 2013 695, 2016 2215.

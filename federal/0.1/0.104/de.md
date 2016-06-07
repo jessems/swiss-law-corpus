@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Internationales Übereinkommen vom 21. Dezember 1965 zur Beseitigung jeder Form von Rassendiskriminierung"
 lang: "de"
-version: "2013-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20130208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20130208-de-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20160608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20160608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. März 19932
 Schweizerische Beitrittsurkunde hinterlegt am 29. November 1994
 In Kraft getreten für die Schweiz am 29. Dezember 1994
 
-(Stand am 8. Februar 2013)
+(Stand am 8. Juni 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Tatsache, dass die Charta der Vereinten Nationen3 auf dem Grundsatz
@@ -49,8 +49,7 @@ Würde der menschlichen Person;
 
 AS 1995 1164; BBl 1992 III 269
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts
 2
 AS 1995 1163
 3
@@ -94,13 +93,14 @@ Bevorzugung, die zum Ziel oder zur Folge hat, dass dadurch ein gleichberechtigte
 Anerkennen, Geniessen oder Ausüben von Menschenrechten und Grundfreiheiten
 im politischen, wirtschaftlichen, sozialen, kulturellen oder jedem sonstigen Bereich
 des öffentlichen Lebens vereitelt oder beeinträchtigt wird.
+
 4
 
 2
 
 SR 0.822.721.1
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
@@ -138,8 +138,7 @@ Rassendiskriminierung – oder dort, wo eine solche bereits besteht, ihre Fortse
 
 d)
 
-verbietet und beendigt jeder Vertragsstaat jede durch Personen, Gruppen
-oder Organisationen ausgeübte Rassendiskriminierung mit allen geeigneten
+verbietet und beendigt jeder Vertragsstaat jede durch Personen, Gruppen oder Organisationen ausgeübte Rassendiskriminierung mit allen geeigneten
 Mitteln einschliesslich der durch die Umstände erforderlichen Rechtsvorschriften,
 
 e)
@@ -192,7 +191,7 @@ Im Einklang mit den in Artikel 2 niedergelegten grundsätzlichen Verpflichtungen
 werden die Vertragsstaaten die Rassendiskriminierung in jeder Form verbieten und
 beseitigen und das Recht jedes einzelnen, ohne Unterschied der Rasse, der Haut4
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
@@ -286,7 +285,7 @@ Sitzung, die verhandlungs- und beschlussfähig ist, wenn zwei Drittel der Vertra
 
 6
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
@@ -377,7 +376,7 @@ nicht Staatsangehörige der am Streit beteiligten Staaten oder eines Nichtvertra
 
 8
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
@@ -470,7 +469,7 @@ Vereinten Nationen, die sich bei der Beratung von Petitionen der Einwohner
 von Treuhandgebieten, Hoheitsgebieten ohne Selbstregierung und allen
 sonstigen unter Entschliessung 1514 (XV) der Generalversammlung fallenden Hoheitsgebieten mit den unmittelbar mit den Grundsätzen und Zielen
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
@@ -543,7 +542,7 @@ beigelegt werden kann, so wird sie auf Verlangen einer Streitpartei dem Internat
 
 12
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
@@ -590,7 +589,7 @@ Geschehen in New York, am 21. Dezember 1965.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 8. Februar 20136
+Geltungsbereich am 8. Juni 20166
 Vertragsstaaten
 
 Ratifikation
@@ -772,13 +771,13 @@ Dschibuti
 
 14
 
-AS 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711 und 2013 695.
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+AS 1995 1164, 2003 2380, 2005 87, 2007 1323, 2010 711, 2013 695 und 2016 2215. Eine
+aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (www.eda.admin.ch/vertraege).
 
-0.104
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
-Beseitigung jeder Form von Rassendiskriminierung
+0.104
 
 Vertragsstaaten
 
@@ -799,6 +798,7 @@ Gabun
 Gambia
 Georgien
 Ghana
+Grenada*
 Griechenland
 Guatemala
 Guinea
@@ -821,7 +821,7 @@ Jemen*
 Jordanien
 Kambodscha
 Kamerun
-Kanada**
+Kanada* **
 Kap Verde
 Kasachstan
 Katar
@@ -831,7 +831,6 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)
 
 22. September 1966 B
 30. November 1979 B
@@ -851,6 +850,8 @@ Korea (Süd-)
 2. Juni
 1999 B
 8. September 1966
+10. Mai
+2013
 18. Juni
 1970
 18. Januar
@@ -905,7 +906,6 @@ Korea (Süd-)
 1988 B
 21. April
 1976 B
-5. Dezember 1978
 
 4. Januar
 1969
@@ -927,6 +927,8 @@ Korea (Süd-)
 1999
 4. Januar
 1969
+9. Juni
+2013
 18. Juli
 1970
 17. Februar
@@ -984,8 +986,6 @@ Korea (Süd-)
 1988
 21. Mai
 1976
-4. Januar
-1979
 15
 
 0.104
@@ -1000,6 +1000,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait*
@@ -1038,13 +1039,13 @@ Norwegen**
 Oman
 Österreich* **
 Pakistan
+Palästina
 Panama
 Papua-Neuguinea*
 Paraguay
 Peru
-Philippinen
-Polen*
 
+5. Dezember 1978
 12. Oktober
 1992 N
 15. Februar
@@ -1110,6 +1111,8 @@ Polen*
 9. Mai
 1972
 21. September 1966
+2. April
+2014 B
 16. August
 1967
 27. Januar
@@ -1117,9 +1120,9 @@ Polen*
 18. August
 2003
 29. September 1971
-15. September 1967
-5. Dezember 1968
 
+4. Januar
+1979
 8. Oktober
 1991
 16. März
@@ -1188,6 +1191,8 @@ Polen*
 1972
 4. Januar
 1969
+2. Mai
+2014
 4. Januar
 1969
 26. Februar
@@ -1195,16 +1200,12 @@ Polen*
 17. September 2003
 29. Oktober
 1971
-4. Januar
-1969
-4. Januar
-1969
 
 16
 
-0.104
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
-Beseitigung jeder Form von Rassendiskriminierung
+0.104
 
 Vertragsstaaten
 
@@ -1214,6 +1215,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Philippinen
+Polen*
 Portugal
 Ruanda
 Rumänien* **
@@ -1256,9 +1259,9 @@ Türkei*
 Turkmenistan
 Uganda
 Ukraine*
-Ungarn*
-Uruguay
 
+15. September 1967
+5. Dezember 1968
 24. August
 1982 B
 16. April
@@ -1332,11 +1335,11 @@ Uruguay
 21. November 1980 B
 7. März
 1969
-4. Mai
-1967
-30. August
-1968
 
+4. Januar
+1969
+4. Januar
+1969
 23. September 1982
 16. Mai
 1975
@@ -1411,10 +1414,6 @@ Uruguay
 21. Dezember 1980
 6. April
 1969
-4. Januar
-1969
-4. Januar
-1969
 17
 
 0.104
@@ -1429,6 +1428,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ungarn*
+Uruguay
 Usbekistan
 Venezuela
 Vereinigte Arabische Emirate
@@ -1439,6 +1440,10 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
+4. Mai
+1967
+30. August
+1968
 28. September 1995 B
 10. Oktober
 1967
@@ -1457,6 +1462,10 @@ Zypern**
 21. April
 1967
 
+4. Januar
+1969
+4. Januar
+1969
 28. Oktober
 1995
 4. Januar
@@ -1475,15 +1484,11 @@ Zypern**
 4. Januar
 1969
 
-*
-**
-
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+* Vorbehalte und Erklärungen
+** Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz7
@@ -1499,7 +1504,6 @@ Sinne der genannten Bestimmung unter dem Vorbehalt, dass sich der Ausschuss mit
 Mitteilungen einzelner Personen oder Personengruppen nur dann befasst, wenn er
 sich vergewissert hat, dass dieselbe Angelegenheit nicht gemäss einem anderen
 internationalen Untersuchungs- oder Vergleichsverfahren geprüft wird oder wurde.
-
 7
 
 18
@@ -1507,13 +1511,13 @@ internationalen Untersuchungs- oder Vergleichsverfahren geprüft wird oder wurde
 Art. 1 Abs. 1 Bst. a und b des BB vom 9. März 1993 (AS 1995 1163; BBl 1992 III 269)
 und BB vom 6. März 2003 (AS 2005 87; BBl 2001 5927).
 
-Beseitigung jeder Form von Rassendiskriminierung
+Beseitigung jeder Form von Rassendiskriminierung. Internationales Übereink.
 
 0.104
 
 Staaten, die nach Artikel 14 des Übereinkommens erklärt haben,
 die Zuständigkeit des Ausschusses zur Beseitigung
-der Rassendiskriminierung anzuerkennen
+der Rassendiskriminierung anzuerkennen8
 Algerien
 Andorra
 Argentinien
@@ -1528,6 +1532,7 @@ Costa Rica
 Dänemark
 Deutschland
 Ecuador
+El Salvador
 Estland
 Finnland
 Frankreich
@@ -1541,6 +1546,8 @@ Liechtenstein
 Luxemburg
 Malta
 Mazedonien
+
+8
 
 Mexiko
 Monaco
@@ -1563,12 +1570,16 @@ Slowakei
 Slowenien
 Spanien
 Südafrika
+Togo
 Tschechische Republik
 Ukraine
 Ungarn
 Uruguay
 Venezuela
 Zypern
+
+Diese Veröffentlichung ergänzt die früheren in AS 2007 1323, 2010 711, 2013 695 und
+2016 2215.
 
 19
 
