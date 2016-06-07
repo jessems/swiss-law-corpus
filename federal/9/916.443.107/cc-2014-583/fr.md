@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2016-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160407-fr-pdf-a.pdf"
+version: "2016-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20160608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20160608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 7 avril 2016)
+du 21 octobre 2014 (Etat le 8 juin 2016)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -65,8 +65,8 @@ membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.
 p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2016/464, JO L 80 du
 31.3.2016, p. 36.
 6
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 avr. 2016, en vigueur depuis le 7
-avr. 2016 (RO 2016 1079).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 avr. 2016, en vigueur depuis le
+7 avr. 2016 (RO 2016 1079).
 
 1
 
@@ -196,8 +196,8 @@ Etats membres et zones concernés
 1
 1.1
 
-Risque découlant d’une proximité relative avec la population de
-porcs sauvages contaminés par la peste porcine africaine
+Risque découlant d’une proximité relative avec la population
+de porcs sauvages contaminés par la peste porcine africaine
 Estonie
 
 Les zones suivantes en Estonie:
@@ -299,8 +299,8 @@ la commune (vald) de Saku;
 –
 
 la commune (vald) de Saue;
-Nouvelle teneur selon le ch. II de l’O de l’OSAV du 5 avr. 2016, en vigueur depuis le 7
-avr. 2016 (RO 2016 1079).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 6 juin 2016, en vigueur depuis le
+8 juin 2016 (RO 2016 1765).
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -342,16 +342,22 @@ Lettonie
 Les zones suivantes en Lettonie:
 –
 
-dans la municipalité (novads) d’Ogre, les communes rurales (pagasti) de
-Suntažu et d’Ogresgala;
+dans la municipalité (novads) de Ķeguma, les communes rurales (pagasti) de
+Birzgales et de Tomes;
+
+–
+
+dans la municipalité (novads) de Ķekavas, la commune rurale (pagasts) de
+Daugmales;
+
+–
+
+dans la municipalité (novads) de Siguldas, les communes rurales (pagasti)
+d'Allažu et Siguldas;
 
 –
 
 la municipalité (novads) d’Ādaži;
-
-–
-
-la municipalité (novads) d’Amata;
 
 –
 
@@ -375,15 +381,7 @@ la municipalité (novads) de Jaunjelgava;
 
 –
 
-la municipalité (novads) de Ķegums;
-
-–
-
 la municipalité (novads) de Līgatne;
-
-–
-
-la municipalité (novads) de Mālpils;
 
 –
 
@@ -399,7 +397,11 @@ la municipalité (novads) de Sala;
 
 –
 
-la municipalité (novads) de Sigulda;
+la municipalité (novads) de Salaspils;
+
+–
+
+la municipalité (novads) de Stopiņu;
 
 –
 
@@ -407,9 +409,19 @@ la municipalité (novads) de Vecumnieki;
 
 –
 
-la municipalité (novads) de Viesīte.
+la municipalité (novads) de Viesīte;
+
+–
+
+la municipalité (novads) de Sigulda.
+
+5
+
+916.443.107
 
 1.3
+
+Production agricole
 
 Lituanie
 
@@ -419,11 +431,6 @@ Les zones suivantes en Lituanie:
 dans la commune (rajono savivaldybė, municipalité de district) de Jurbarkas,
 les conseils des seniors (seniūnija) de Raudonė, de Veliuona, de Seredžius et
 de Juodaičiai;
-5
-
-916.443.107
-
-Production agricole
 
 –
 
@@ -503,7 +510,12 @@ Cerkiewne, de Kleszczele et de Czeremcha;
 dans le district (powiat) de Siemiatycze, les communes (gminy) de Grodzisk,
 de Dziadkowice et de Milejczyce;
 
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
 –
+
+916.443.107
 
 dans le district (powiat) de Wysokie Mazowieckie, les communes (gminy) de
 Kobylin-Borzymy, de Kulesze Kościelne, de Sokoły, de Wysokie Mazowieckie avec la ville de Wysokie Mazowieckie, de Nowe Piekuty, de Szepietowo, de Klukowo et de Ciechanowiec;
@@ -511,11 +523,6 @@ Kobylin-Borzymy, de Kulesze Kościelne, de Sokoły, de Wysokie Mazowieckie avec 
 –
 
 le district (powiat) de Sejny;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-916.443.107
 
 –
 
@@ -577,7 +584,7 @@ la ville (linn) de Viljandi;
 
 –
 
-la région (maakond) d’Ida-Virumaa;
+la région (maakond) d’IDA-Virumaa;
 
 –
 
@@ -607,6 +614,14 @@ chemin de fer Tallinn–Tartu;
 la partie de la commune (vald) de Pärsti située à l’Ouest de la route
 no 24126;
 
+7
+
+916.443.107
+
+8
+
+Production agricole
+
 –
 
 la partie de la commune (vald) de Suure-Jaani située à l’Ouest de la route
@@ -620,13 +635,6 @@ la partie de la commune (vald) de Tabivere située à l’Est de la ligne de che
 
 la partie de la commune (vald) de Tamsalu située au Nord-Est de la ligne de
 chemin de fer Tallinn–Tartu;
-7
-
-916.443.107
-
-8
-
-Production agricole
 
 –
 
@@ -656,6 +664,10 @@ la commune (vald) d’Alatskivi;
 –
 
 la commune (vald) d’Anija;
+
+–
+
+la commune (vald) d’Are;
 
 –
 
@@ -729,6 +741,9 @@ la commune (vald) de Pala;
 
 la commune (vald) de Peipsiääre;
 
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
 –
 
 la commune (vald) de Piirissaare;
@@ -752,9 +767,6 @@ la commune (vald) de Rakvere;
 –
 
 la commune (vald) de Saarde;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -813,7 +825,8 @@ Lettonie
 Les zones suivantes en Lettonie:
 –
 
-la municipalité (novads) de Krimulda;
+dans la municipalité (novads) de Ķeguma, la commune rurale (pagasts) de
+Remates;
 
 –
 
@@ -822,18 +835,13 @@ Skulte, de Vidridži, de Limbaži et d’Umurga;
 
 –
 
-dans la municipalité (novads) d’Ogre, les communes rurales (pagasti) de
-Krape, de Ķeipene, de Laubere, de Madliena, de Mazozoli, de Menģele et de
-Taurupe;
-
-–
-
-la municipalité (novads) de Priekuļi;
-
-–
-
-dans la municipalité (novads) de Salacgrīva, la commune rurale (pagasts) de
+dans la municipalité (novads) de Salacrīva, la commune rurale (pagasts) de
 Liepupe;
+
+–
+
+dans la municipalité (novads) de Siguldas, la commune rurale (pagasts) de
+Mores;
 
 –
 
@@ -849,7 +857,17 @@ la municipalité (novads) d’Alūksne;
 
 –
 
+la municipalité (novads) d’Amata;
+
+–
+
 la municipalité (novads) d’Ape;
+
+9
+
+916.443.107
+
+10
 
 –
 
@@ -875,9 +893,6 @@ la municipalité (novads) d’Ērgļi;
 
 la municipalité (novads) de Gulbene;
 
-9
-
-916.443.107
 –
 
 la municipalité (novads) d’Ilūkste;
@@ -897,6 +912,10 @@ la municipalité (novads) de Kocēni;
 –
 
 la municipalité (novads) de Koknese;
+
+–
+
+la municipalité (novads) de Krimuldas;
 
 –
 
@@ -920,11 +939,23 @@ la municipalité (novads) de Madona;
 
 –
 
+la municipalité (novads) de Mālpils;
+
+–
+
+la municipalité (novads) d’Ogre;
+
+–
+
 la municipalité (novads) de Pārgauja;
 
 –
 
 la municipalité (novads) de Pļaviņi;
+
+–
+
+la municipalité (novads) de Priekuļu;
 
 –
 
@@ -968,22 +999,32 @@ la ville républicaine (republikas pilsēta) de Jēkabpils;
 
 –
 
-la ville républicaine (republikas pilsēta) de Valmiera.
+la ville républicaine (republikas pilsēta) de Valmiera;
+
+–
+
+la ville (pilsēta) de Ķegums;
+
+Production agricole
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+–
 
 2.3
 
-Production agricole
+916.443.107
+
+la ville (pilsēta) de Limbaži.
 
 Lituanie
 
 Les zones suivantes en Lituanie:
-
-10
-
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) d’Anykščiai,
-les conseils des seniors (seniūnija) d’Andrioniškis, d’Anykščiai, de Debei¬kiai, de Kavarskas, de Kurkliai, de Skiemonys, de Traupis, de Troškūnai
+les conseils des seniors (seniūnija) d’Andrioniškis, d’Anykščiai, de Debeikiai, de Kavarskas, de Kurkliai, de Skiemonys, de Traupis, de Troškūnai
 et la partie de Svėdasai située au Sud de la route no 118;
 
 –
@@ -992,11 +1033,6 @@ dans la commune (rajono savivaldybė, municipalité de district) de Jonava,
 les conseils des seniors (seniūnija) de Šilų, Bukonių et, dans les conseils des
 seniors (seniūnija) de Žeimių, les villages (kaimas) de Biliuškiai, de Drobiškiai, de Normainiai II, de Normainėliai, de Juškonys, de Pauliukai, de
 Mitėniškiai, de Zofijauka, de Naujokai;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-916.443.107
 
 –
 
@@ -1031,7 +1067,7 @@ seniors (seniūnija) de Krekenavos située à l’est de la rivière Nevėžis;
 
 dans la commune (rajono savivaldybė, municipalité de district) de
 Šalčininkai, les conseils des seniors (seniūnija) de Jašiūnų, Turgelių,
-Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių
+Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių;
 
 –
 
@@ -1045,6 +1081,11 @@ la commune (miesto savivaldybė, municipalité urbaine) d’Alytus;
 –
 
 la commune (miesto savivaldybė, municipalité urbaine) de Kaišiadorys;
+11
+
+916.443.107
+
+Production agricole
 
 –
 
@@ -1072,7 +1113,7 @@ la commune (rajono savivaldybė, municipalité de district) de Druskininkai;
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) de Ignalina;
+la commune (rajono savivaldybė, municipalité de district) d’Ignalina;
 
 –
 
@@ -1089,11 +1130,6 @@ la commune (rajono savivaldybė, municipalité de district) de Prienai;
 –
 
 la commune (rajono savivaldybė, municipalité de district) de Rokiškis;
-11
-
-916.443.107
-
-Production agricole
 
 –
 
@@ -1125,7 +1161,7 @@ la commune (savivaldybė, municipalité simple) de Birštonas;
 
 –
 
-la commune (savivaldybė, municipalité simple) d’Elektrėnai.
+la commune (savivaldybė, municipalité simple) d’Elektrėnai;
 
 –
 
@@ -1136,10 +1172,13 @@ la commune (savivaldybė, municipalité simple) de Visaginas.
 Pologne
 
 Les zones suivantes en Pologne, situées dans la voïvodie (województwo) de Podlachie:
+
+12
+
 –
 
 dans le district (powiat) de Białystok, les communes (gminy) de Czarna
-Białostocka, de Gródek, de Michałowo, de Supraśl, de Wasilków ainsi de
+Białostocka, de Gródek, de Michałowo, de Supraśl, de Wasilków et de
 Zabłudów;
 
 –
@@ -1157,8 +1196,13 @@ dans le district (powiat) d’Augustów, la commune (gminy) de Lipsk;
 dans le district (powiat) d’Hajnówka, les communes (gminy) de Czyże, de
 Białowieża et d’Hajnówka avec la ville d’Hajnówka, de Narew, de Narewka.
 
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
 3
 3.1
+
+916.443.107
 
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine
@@ -1166,9 +1210,6 @@ africaine: zones où la situation épidémiologique est instable
 Estonie
 
 Les zones suivantes en Estonie:
-
-12
-
 –
 
 la ville (linn) d’Elva;
@@ -1196,11 +1237,6 @@ la région (maakond) de Valgamaa;
 –
 
 la région (maakond) de Võrumaa;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-916.443.107
 
 –
 
@@ -1273,7 +1309,9 @@ la commune (vald) de Pajusi;
 –
 
 la commune (vald) de Põltsamaa;
+13
 
+916.443.107
 –
 
 la commune (vald) de Puhja;
@@ -1317,9 +1355,6 @@ la commune (vald) de Ülenurme;
 –
 
 la commune (vald) de Väike-Maarja.
-13
-
-916.443.107
 
 3.2
 
@@ -1405,6 +1440,9 @@ la municipalité (novads) de Riebiņi;
 
 la municipalité (novads) de Rūjiena;
 
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
 –
 
 la municipalité (novads) de Streņči;
@@ -1431,10 +1469,15 @@ la ville républicaine de Daugavpils;
 
 –
 
-la ville républicaine de Rēzekne.
+la ville républicaine de Rēzekne;
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
+–
+
+la ville (pilsēta) d'Ainaži;
+
+–
+
+la ville (pilsēta) de Salacgrīva.
 
 3.3
 
@@ -1443,9 +1486,6 @@ présente dans certains Etats membres de l’UE. O de l’OSAV
 Lituanie
 
 Les zones suivantes en Lituanie:
-
-4
-
 –
 
 dans la commune (rajono savivaldybė, municipalité de district) d’Anykščiai,
@@ -1489,6 +1529,11 @@ Pabarės, de Dainavos et de Kalesninkų;
 dans la commune (rajono savivaldybė, municipalité de district) de Varėna,
 les conseils des seniors (seniūnija) de Valkininkų, de Jakėnų, de Matuizų, de
 Varėnos et de Vydenių;
+15
+
+916.443.107
+
+4
 
 –
 
@@ -1496,15 +1541,11 @@ la commune (miesto savivaldybė, municipalité urbaine) de Jonava;
 
 –
 
-la commune (rajono savivaldybė, municipalité de district) d’Ignalina;
-
-–
-
 la commune (rajono savivaldybė, municipalité de district) de Kupiškis;
 
 –
 
-la municipalité du district de Trakai;
+la municipalité du district de Trakai.
 
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine
@@ -1512,10 +1553,6 @@ africaine: zones où la maladie est endémique
 
 Les zones suivantes en Italie:
 Toutes les zones de la Sardaigne.
-
-15
-
-916.443.107
 
 16
 
