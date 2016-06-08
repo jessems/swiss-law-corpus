@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Accord international sur le cacao, 2010 du 25 juin 2010 (avec annexes)"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-690-20121001-fr-pdf-a.pdf"
+version: "2016-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20160609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-690-20160609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l’Assemblée fédérale le 8 mars 20111
 Instrument de ratification suisse déposé le 12 mai 2011
 Entré en vigueur pour la Suisse à titre provisoire le 1er octobre 2012
 
-(Etat le 1er octobre 2012)
+(Etat le 9 juin 2016)
 
 Préambule
 Les Parties au présent Accord,
@@ -69,7 +69,7 @@ RO 2012 5857
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 g)
 
@@ -140,6 +140,11 @@ promouvoir la transparence de l’économie cacaoyère mondiale, et en
 particulier du négoce de cacao, par la collecte, l’analyse et la diffusion de
 statistiques pertinentes et la réalisation d’études appropriées, ainsi que promouvoir l’élimination des obstacles au commerce;
 
+h)
+
+promouvoir et encourager la consommation de chocolat et de produits à base
+de cacao, afin d’accroître la demande de cacao, notamment en promouvant
+
 RO 1973 1405
 RO 1976 2221
 RO 1981 1532
@@ -151,12 +156,7 @@ Ac. international sur le cacao, 2010
 
 0.916.118.1
 
-h)
-
-promouvoir et encourager la consommation de chocolat et de produits à base
-de cacao, afin d’accroître la demande de cacao, notamment en promouvant
 les vertus du cacao, y compris les effets bénéfiques pour la santé, en coopération étroite avec le secteur privé;
-
 i)
 
 encourager les Membres à promouvoir la qualité du cacao et à développer
@@ -223,15 +223,16 @@ Le terme Organisation désigne l’Organisation internationale du cacao mentionn
 Le terme Conseil désigne le Conseil international du cacao mentionné à
 l’art. 6.
 
-3
-
-0.916.118.1
 9.
-
-Agriculture
 
 L’expression Partie contractante désigne un gouvernement, l’Union européenne ou une organisation intergouvernementale visée à l’art. 4, qui a
 accepté d’être lié par le présent Accord à titre provisoire ou définitif.
+
+3
+
+0.916.118.1
+
+Production agricole
 
 10. Le terme Membre désigne une Partie contractante selon la définition donnée
 ci-dessus.
@@ -248,12 +249,10 @@ désigne tout cacao qui entre dans le territoire douanier d’un pays quelconque
 dans le cas d’un Membre qui comprend plus d’un territoire douanier, est
 réputé viser l’ensemble des territoires douaniers de ce Membre.
 14. Une économie cacaoyère durable implique une chaîne de valeur intégrée
-dans laquelle tous les acteurs élaborent et promeuvent des politiques appropriées pour atteindre des niveaux de production, de transformation et de
-consommation qui sont économiquement viables, écologiquement rationnels
-et socialement responsables, dans l’intérêt des générations présentes et
-futures, dans le but d’améliorer la productivité et la rentabilité dans la chaîne
-de valeur du cacao pour tous les acteurs concernés, en particulier les petits
-producteurs.
+dans laquelle tous les acteurs élaborent et promeuvent des politiques appropriées pour atteindre des niveaux de production, de transformation et de consommation qui sont économiquement viables, écologiquement rationnels et
+socialement responsables, dans l’intérêt des générations présentes et futures,
+dans le but d’améliorer la productivité et la rentabilité dans la chaîne de
+valeur du cacao pour tous les acteurs concernés, en particulier les petits producteurs.
 15. Le secteur privé désigne toutes les entités privées dont les principales activités relèvent du secteur du cacao. Il comprend les agriculteurs, les négociants,
 les transformateurs, les fabricants et les instituts de recherche. Dans le cadre
 du présent Accord, le secteur privé comprend également les entreprises,
@@ -262,6 +261,9 @@ des entités privées dans d’autres pays.
 16. L’expression prix indicateur désigne l’indicateur représentatif du prix international du cacao utilisé aux fins du présent Accord et calculé selon les dispositions de l’art. 33.
 17. L’expression droits de tirage spéciaux (DTS) désigne les droits de tirage
 spéciaux du Fonds monétaire international.
+18. Le terme tonne désigne une masse de 1000 kilogrammes, soit 2204,6 livres
+avoirdupois, et le terme livre désigne la livre avoirdupois, soit 453,597
+grammes.
 
 8
 
@@ -274,9 +276,6 @@ Ac. international sur le cacao, 2010
 
 0.916.118.1
 
-18. Le terme tonne désigne une masse de 1000 kilogrammes, soit 2204,6 livres
-avoirdupois, et le terme livre désigne la livre avoirdupois, soit 453,597
-grammes.
 19. L’expression majorité répartie simple signifie la majorité des suffrages
 exprimés par les Membres exportateurs et la majorité des suffrages exprimés
 par les Membres importateurs, comptés séparément.
@@ -301,7 +300,8 @@ L’Organisation internationale du cacao créée par l’Accord international de
 
 2.
 
-Le siège de l’Organisation est toujours situé sur le territoire d’un pays Membre.
+Le siège de l’Organisation est toujours situé sur le territoire d’un pays
+Membre.
 
 3.
 
@@ -331,9 +331,6 @@ Il est institué deux catégories de Membres de l’Organisation, à savoir:
 a) les Membres exportateurs;
 b) les Membres importateurs.
 
-5
-
-0.916.118.1
 3.
 
 Un Membre peut changer de catégorie aux conditions que le Conseil peut
@@ -343,9 +340,14 @@ Un Membre peut changer de catégorie aux conditions que le Conseil peut
 
 Deux Parties contractantes ou plus peuvent, par une notification appropriée
 au Conseil et au dépositaire, qui prendra effet à la date précisée par les
+5
+
+0.916.118.1
+
+Production agricole
+
 Parties contractantes concernées et aux conditions convenues par le Conseil,
 déclarer qu’elles participent à l’Organisation en tant que groupe Membre.
-
 5.
 
 Toute référence dans le présent Accord à «un gouvernement» ou «des gouvernements» est réputée valoir aussi pour l’Union européenne et pour toute
@@ -368,8 +370,6 @@ peuvent exercer leurs droits de vote individuels.
 Art. 5
 
 6
-
-Agriculture
 
 Privilèges et immunités
 
@@ -434,8 +434,7 @@ n’entrant pas dans le champ d’application du présent Accord, et ne peut êt
 réputé y avoir été autorisé par les Membres; en particulier, il n’a pas qualité
 pour emprunter de l’argent. Dans l’exercice de sa faculté de contracter, le
 Conseil insère dans ses contrats les conditions de la présente disposition et
-de l’art. 23 de façon à les porter à la connaissance des autres parties aux
-contrats; toutefois, si ces conditions ne sont pas insérées, le contrat n’est pas
+de l’art. 23 de façon à les porter à la connaissance des autres parties aux contrats; toutefois, si ces conditions ne sont pas insérées, le contrat n’est pas
 pour autant frappé de nullité et le Conseil n’est pas réputé avoir outrepassé
 les pouvoirs à lui conférés.
 
@@ -482,7 +481,7 @@ peut élire, parmi les représentants des Membres exportateurs ou parmi les
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 représentants des Membres importateurs, selon qu’il convient, de nouveaux
 titulaires de ces fonctions, temporaires ou permanents suivant le cas.
@@ -513,10 +512,8 @@ sauf en cas d’urgence, où le préavis est d’au moins 15 jours.
 4.
 
 Les sessions se tiennent normalement au siège de l’Organisation à moins que
-le Conseil n’en décide autrement. Si, sur l’invitation d’un Membre, le
-Conseil décide de se réunir ailleurs qu’au siège de l’Organisation, ce
-Membre prend à sa charge, conformément aux règles administratives de
-l’Organisation, les frais supplémentaires qui en résultent.
+le Conseil n’en décide autrement. Si, sur l’invitation d’un Membre, le Conseil décide de se réunir ailleurs qu’au siège de l’Organisation, ce Membre
+prend à sa charge, conformément aux règles administratives de l’Organisation, les frais supplémentaires qui en résultent.
 
 Art. 10
 
@@ -558,12 +555,9 @@ Ac. international sur le cacao, 2010
 0.916.118.1
 
 cette fin, les importations sont calculées en ajoutant aux importations nettes
-de cacao en fèves les importations brutes de produits dérivés du cacao,
-converties en équivalent fèves au moyen des coefficients de conversion
-indiqués à l’art. 34. Aucun pays Membre ne détient moins de cinq voix. Par
-conséquent, les droits de vote des pays Membres ayant un nombre de voix
-supérieur au minimum sont redistribués entre les Membres ayant un nombre
-de voix inférieur au minimum.
+de cacao en fèves les importations brutes de produits dérivés du cacao, converties en équivalent fèves au moyen des coefficients de conversion indiqués
+à l’art. 34. Aucun pays Membre ne détient moins de cinq voix. Par conséquent, les droits de vote des pays Membres ayant un nombre de voix supérieur au minimum sont redistribués entre les Membres ayant un nombre de
+voix inférieur au minimum.
 4.
 
 Si, pour une raison quelconque, des difficultés surgissent concernant la
@@ -582,8 +576,7 @@ les autres Membres selon les dispositions desdits paragraphes.
 
 Quand la composition de l’Organisation change ou quand le droit de vote
 d’un Membre est suspendu ou rétabli en application d’une disposition du
-présent Accord, le Conseil procède à une nouvelle répartition des voix
-conformément au présent article. L’Union européenne ou toute organisation
+présent Accord, le Conseil procède à une nouvelle répartition des voix conformément au présent article. L’Union européenne ou toute organisation
 intergouvernementale telle que définie à l’art. 4 détient des voix en qualité
 de Membre unique, selon la procédure visée aux par. 2 ou 3 du présent
 article.
@@ -688,7 +681,7 @@ Art. 14
 
 10
 
-Agriculture
+Production agricole
 
 Invitation et admission d’observateurs
 
@@ -714,8 +707,7 @@ du secteur du cacao.
 4.
 
 Pour chacune de ses sessions, le Conseil décide de la participation d’observateurs, y compris, au cas par cas, d’organisations non gouvernementales
-dotées de l’expertise requise dans des domaines du secteur du cacao,
-conformément aux conditions établies dans le règlement administratif de
+dotées de l’expertise requise dans des domaines du secteur du cacao, conformément aux conditions établies dans le règlement administratif de
 l’Organisation.
 
 Art. 15
@@ -783,7 +775,7 @@ ceux qui s’appliquent au personnel d’organisations intergouvernementales
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 similaires. Les fonctionnaires sont, autant que possible, choisis parmi les
 ressortissants des Membres exportateurs et des Membres importateurs.
@@ -858,14 +850,12 @@ b)
 superviser, sur la base d’une proposition de budget présentée par le
 Directeur exécutif, l’élaboration du projet de budget administratif à
 soumettre au Conseil;
-s’acquitter de toute autre tâche administrative et financière que lui
-confie le Conseil, y compris le suivi des recettes et des dépenses ainsi
-que des questions ayant trait à l’administration de l’Organisation.
+s’acquitter de toute autre tâche administrative et financière que lui confie le Conseil, y compris le suivi des recettes et des dépenses ainsi que
+des questions ayant trait à l’administration de l’Organisation.
 
 2.
 
-Le Comité administratif et financier présente ses recommandations au
-Conseil sur les questions susmentionnées.
+Le Comité administratif et financier présente ses recommandations au Conseil sur les questions susmentionnées.
 
 3.
 
@@ -928,16 +918,15 @@ annuelles des Membres, fixées conformément à l’art. 24. Toutefois, si un
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 Membre demande des services particuliers, le Conseil peut décider
 d’approuver cette demande et réclame audit Membre le paiement de ces
 services.
 2.
 
-Le Conseil peut établir des comptes distincts à des fins particulières,
-conformément aux objectifs du présent Accord. Ces comptes sont financés
-par des contributions volontaires des Membres et d’autres organismes.
+Le Conseil peut établir des comptes distincts à des fins particulières, conformément aux objectifs du présent Accord. Ces comptes sont financés par
+des contributions volontaires des Membres et d’autres organismes.
 
 3.
 
@@ -961,9 +950,8 @@ Responsabilités des Membres
 
 Les responsabilités d’un Membre à l’égard du Conseil et des autres Membres se
 limitent à ses obligations concernant les contributions expressément prévues dans le
-présent Accord. Les tierces parties traitant avec le Conseil sont censées avoir
-connaissance des dispositions du présent Accord relatives aux pouvoirs du Conseil
-et aux obligations des Membres, en particulier du par. 2 de l’art. 7 et de la première
+présent Accord. Les tierces parties traitant avec le Conseil sont censées avoir connaissance des dispositions du présent Accord relatives aux pouvoirs du Conseil et
+aux obligations des Membres, en particulier du par. 2 de l’art. 7 et de la première
 phrase du présent article.
 Art. 24
 
@@ -989,7 +977,8 @@ répartition des voix qui en résulte.
 Le Conseil fixe la contribution initiale de tout Membre qui entre dans
 l’Organisation après l’entrée en vigueur du présent Accord, en fonction du
 nombre des voix qui lui sont attribuées et de la fraction non écoulée de
-l’exercice en cours. Toutefois, les contributions assignées aux autres Membres pour l’exercice en cours restent inchangées.
+l’exercice en cours. Toutefois, les contributions assignées aux autres
+Membres pour l’exercice en cours restent inchangées.
 
 4.
 
@@ -1072,7 +1061,7 @@ reconnue ainsi que les intentions et les buts de la vérification sont énoncés
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 dans le règlement financier de l’Organisation. Le relevé des comptes et le
 bilan vérifiés de l’Organisation sont soumis au Conseil pour approbation à sa
@@ -1083,42 +1072,32 @@ Il est publié un résumé des comptes et du bilan ainsi vérifiés.
 
 Chapitre VIII
 Art. 27
-1.
-
-Le Comité économique
 
 Établissement du Comité économique
+
+1.
+
 Un Comité économique est établi. Le Comité économique est chargé de:
 a) l’examen des statistiques sur le cacao et l’analyse statistique de la production, de la consommation, des stocks, des broyages, du commerce
 international et des prix du cacao;
-b)
-
-c)
-
-d)
-e)
-f)
-g)
-h)
-
-l’examen des analyses des tendances du marché et d’autres facteurs
+b) l’examen des analyses des tendances du marché et d’autres facteurs
 influant sur ces tendances, en particulier l’offre et la demande de cacao,
 y compris l’effet de l’utilisation de produits de remplacement du beurre
 de cacao sur la consommation et le commerce international de cacao;
-l’analyse des informations sur l’accès au marché du cacao et des produits dérivés du cacao dans les pays producteurs et consommateurs, y
+c) l’analyse des informations sur l’accès au marché du cacao et des produits dérivés du cacao dans les pays producteurs et consommateurs, y
 compris les informations sur les obstacles tarifaires et non tarifaires
 ainsi que les activités entreprises par les Membres en vue de favoriser
 l’élimination des obstacles au commerce;
-l’examen et la recommandation au Conseil des projets destinés à être
+d) l’examen et la recommandation au Conseil des projets destinés à être
 financés par le Fonds commun pour les produits de base (FCPB) ou
 d’autres organismes donateurs;
-l’examen des questions relatives aux aspects économiques du développement durable de l’économie cacaoyère;
-l’examen du projet de programme de travail annuel de l’Organisation,
+e) l’examen des questions relatives aux aspects économiques du développement durable de l’économie cacaoyère;
+f) l’examen du projet de programme de travail annuel de l’Organisation,
 en collaboration avec le Comité administratif et financier le cas
 échéant;
-la préparation de conférences et séminaires internationaux sur le cacao,
+g) la préparation de conférences et séminaires internationaux sur le cacao,
 à la demande du Conseil;
-l’examen de toute autre question approuvée par le Conseil.
+h) l’examen de toute autre question approuvée par le Conseil.
 
 2.
 
@@ -1131,9 +1110,11 @@ Le Conseil établit le règlement du Comité économique.
 
 Art. 28
 
-Composition du Comité économique
-
 16
+
+Le Comité économique
+
+Composition du Comité économique
 
 1.
 
@@ -1208,14 +1189,13 @@ peut offrir l’appui voulu pour surmonter les difficultés rencontrées.
 Le Conseil publie, à des dates appropriées, mais au moins deux fois par
 année cacaoyère, des projections de la production et des broyages de cacao.
 Le Conseil peut utiliser des informations pertinentes d’autres sources afin de
-suivre l’évolution du marché et évaluer les niveaux de production et de
-17
+suivre l’évolution du marché et évaluer les niveaux de production et de con17
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
-consommation de cacao actuels et potentiels. Cependant, le Conseil ne peut
+sommation de cacao actuels et potentiels. Cependant, le Conseil ne peut
 publier aucune information susceptible de révéler l’activité de personnes
 physiques ou d’entités commerciales qui produisent, transforment ou distribuent du cacao.
 Art. 31
@@ -1398,7 +1378,7 @@ Art. 38
 
 20
 
-Agriculture
+Production agricole
 
 Études, enquêtes et rapports
 Afin d’aider ses Membres, le Conseil encourage l’élaboration d’études,
@@ -1484,7 +1464,7 @@ recommandations au Conseil, conformément aux mécanismes et aux procédures de 
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 selon qu’il convient, établir les mécanismes et procédures pour la mise en
 œuvre et le suivi de projets, ainsi que pour la diffusion la plus large de leurs
@@ -1504,8 +1484,8 @@ projets doivent être inclus dans le coût total desdits projets. Ces frais gén
 
 Art. 41
 
-Relations avec le Fonds commun pour les produits de base et
-avec d’autres donateurs multilatéraux et bilatéraux
+Relations avec le Fonds commun pour les produits de base et avec
+d’autres donateurs multilatéraux et bilatéraux
 
 1.
 
@@ -1586,8 +1566,8 @@ Chapitre XIV
 La Commission consultative sur l’économie cacaoyère mondiale
 Art. 44
 
-Établissement de la Commission consultative sur
-l’économie cacaoyère mondiale
+Établissement de la Commission consultative sur l’économie
+cacaoyère mondiale
 
 1.
 
@@ -1610,6 +1590,8 @@ e) l’élaboration de modalités et de cadres de promotion de la consommation;
 
 0.916.118.1
 f)
+
+Production agricole
 
 toute autre question relative au cacao relevant du présent Accord.
 
@@ -1635,8 +1617,8 @@ recommande leur adoption au Conseil.
 
 Art. 45
 
-Composition de la Commission consultative sur
-l’économie cacaoyère mondiale
+Composition de la Commission consultative sur l’économie
+cacaoyère mondiale
 
 1.
 
@@ -1675,8 +1657,6 @@ Art. 46
 
 24
 
-Agriculture
-
 Réunions de la Commission consultative sur l’économie cacaoyère
 mondiale
 La Commission consultative sur l’économie cacaoyère mondiale se réunit
@@ -1703,9 +1683,8 @@ d’observateurs.
 4.
 
 La Commission peut également inviter à participer à ses travaux et réunions
-d’éminents experts ou des personnalités réputées dans un domaine spécifique, issus du secteur privé ou du secteur public, y compris des organisations
-non gouvernementales compétentes, dotées de l’expertise requise dans des
-domaines du secteur du cacao.
+d’éminents experts ou des personnalités réputées dans un domaine spécifique, issus du secteur privé ou du secteur public, y compris des organisations non gouvernementales compétentes, dotées de l’expertise requise dans
+des domaines du secteur du cacao.
 
 Chapitre XV
 Dispense d’obligations et mesures différenciées et correctives
@@ -1751,7 +1730,7 @@ Nations Unies sur le commerce et le développement.
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 Chapitre XVI Consultations, différends et plaintes
 Art. 49
@@ -1943,7 +1922,7 @@ Art. 57
 
 28
 
-Agriculture
+Production agricole
 
 Entrée en vigueur
 Le présent Accord entrera en vigueur à titre définitif le 1er octobre 2012, ou
@@ -1983,9 +1962,9 @@ toute autre disposition qu’ils jugeront nécessaire.
 
 Pour tout gouvernement au nom duquel un instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion ou une notification d’application
-à titre provisoire est déposé après l’entrée en vigueur du présent Accord
-conformément au par. 1, au par. 2 ou au par. 3 du présent article, l’instrument ou la notification prend effet à la date du dépôt, et en ce qui concerne
-la notification d’application à titre provisoire, conformément aux dispositions du par. 1 de l’art. 56.
+à titre provisoire est déposé après l’entrée en vigueur du présent Accord conformément au par. 1, au par. 2 ou au par. 3 du présent article, l’instrument ou
+la notification prend effet à la date du dépôt, et en ce qui concerne la notification d’application à titre provisoire, conformément aux dispositions du
+par. 1 de l’art. 56.
 
 Art. 58
 
@@ -2011,7 +1990,7 @@ l’entrée en vigueur du présent Accord, le Conseil se réunit en session extr
 0.916.118.1
 Art. 60
 
-Agriculture
+Production agricole
 
 Exclusion
 
@@ -2068,8 +2047,8 @@ notifie cette prorogation au dépositaire.
 
 Le Conseil peut à tout moment décider de mettre fin au présent Accord,
 lequel prend alors fin à la date fixée par le Conseil, étant entendu que les
-obligations assumées par les Membres en vertu de l’art. 25 subsistent jusqu’à ce que les engagements financiers relatifs au fonctionnement du présent
-Accord aient été remplis. Le Conseil notifie cette décision au dépositaire.
+obligations assumées par les Membres en vertu de l’art. 25 subsistent
+jusqu’à ce que les engagements financiers relatifs au fonctionnement du présent Accord aient été remplis. Le Conseil notifie cette décision au dépositaire.
 
 6.
 
@@ -2148,7 +2127,7 @@ par le Conseil en fonction du nombre de voix que celui-ci détient.
 0.916.118.1
 Art. 65
 
-Agriculture
+Production agricole
 
 Autres dispositions supplémentaires et transitoires
 
@@ -2176,9 +2155,10 @@ chinois, en espagnol, en français et en russe faisant également foi.
 Ac. international sur le cacao, 2010
 
 Annexes
-
 Annexe A
-Exportations de cacaoa calculées aux fins de l’art. 57 (Entrée en vigueur)
+
+Exportations de cacaoa calculées aux fins de l’art. 57
+(Entrée en vigueur)
 Pays
 
 b
@@ -2205,18 +2185,17 @@ Cameroun
 m
 Équateur
 m
-m
 Togo
-Papouasie-Nouvelle-Guinée m
-République dominicaine
 m
+Papouasie-Nouvelle-Guinée m
+m
+République dominicaine
 Guinée
 Pérou
 Brésil
 m
-République bolivarienne
-m
-du Venezuela
+République bolivarienne du m
+Venezuela
 Sierra Leone
 Ouganda
 République-Unie de Tanzanie
@@ -2228,14 +2207,16 @@ Libéria
 Guinée équatoriale
 Vanuatu
 Nicaragua
-République démocratique
-du Congo
+République démocratique du
+Congo
 Honduras
 Congo
 Panama
 Viet Nam
 Grenade
 Gabon
+m
+Trinité-et-Tobago
 m
 
 (Part)
@@ -2281,10 +2262,10 @@ m
 11 931
 11 178
 12 841 0,40 %
-57 518
-10 558
 –32 512
 11 855 0,37 %
+57 518
+10 558
 11 488
 12 540
 4 688
@@ -2360,6 +2341,7 @@ m
 240
 80
 160
+193
 
 806
 300
@@ -2367,6 +2349,7 @@ m
 70
 218
 99
+195
 
 –100
 1 400
@@ -2374,6 +2357,7 @@ m
 460
 343
 160
+–15
 
 645
 597
@@ -2381,6 +2365,7 @@ m
 257
 214
 140
+124
 
 0,02 %
 0,02 %
@@ -2388,6 +2373,7 @@ m
 0,01 %
 0,01 %
 –
+−
 
 33
 
@@ -2395,7 +2381,7 @@ m
 
 Pays
 
-Agriculture
+Production agricole
 
 b
 
@@ -2410,40 +2396,30 @@ Moyenne sur trois ans
 
 (Tonnes)
 
-Trinité-et-Tobago
 Belize
 Dominique
 Fidji
-
-m
-
 Total
 
-c
-
-193
 60
 60
 20
+c
 
 (Part)
 
-195
 30
 20
 10
 
-–15
 20
 0
 10
 
-124
 37
 27
 13
 
-−
 −
 −
 −
@@ -2466,8 +2442,16 @@ Les chiffres étant arrondis, leur total ne représente pas toujours la somme ex
 m Membre de l’Accord international de 2001 sur le cacao, au 9 novembre 2009.
 − Quantité nulle, négligeable ou inférieure à l’unité utilisée.
 
+34
+
+0.916.118.1
+
+Ac. international sur le cacao, 2010
+
 Annexe B
-Importations de cacaoa calculées aux fins de l’art. 57 (Entrée en vigueur)
+
+Importations de cacaoa calculées aux fins de l’art. 57
+(Entrée en vigueur)
 Pays
 
 b
@@ -2475,6 +2459,9 @@ b
 2005/06
 
 2006/07
+
+2007/08
+
 (Tonnes)
 
 Union européenne:
@@ -2490,12 +2477,37 @@ Finlande
 France
 Grèce
 Hongrie
-
-34
+Irlande
+Italie
+Lettonie
+Lituanie
+Malte
+Pays-Bas
+Pologne
+Portugal
+République slovaque
+République tchèque
+Roumanie
+Royaume-Uni
+Slovénie
+Suède
+Etats-Unis
+Malaisie
+Fédération de Russie
+Canada
+Japon
+Singapour
+Chine
+Suisse
 
 m
 
-2007/08
+c
+
+m
+m
+
+m
 
 Moyenne sur trois ans
 2005/06–2007/08
@@ -2550,10 +2562,104 @@ Moyenne sur trois ans
 10 814
 10 496
 10 625 0,22 %
+22 172
+19 383
+17 218
+19 591 0,40 %
+126 949
+142 128
+156 277
+141 785 2,88 %
+2 286
+2 540
+2 434
+2 420 0,05 %
+5 396
+4 326
+4 522
+4 748 0,10 %
+34
+46
+81
+54
+−
+581 459
+653 451
+681 693
+638 868 12,97 %
+103 382
+108 275
+113 175
+108 277 2,20 %
+3 643
+4 179
+3 926
+3 916 0,08 %
+15 282
+16 200
+13 592
+15 025 0,30 %
+12 762
+14 880
+16 907
+14 850 0,30 %
+11 791
+13 337
+12 494
+12 541 0,25 %
+232 857
+234 379
+236 635
+234 624 4,76 %
+1 802
+2 353
+2 185
+2 113 0,04 %
+15 761
+13 517
+14 579
+14 619 0,30 %
+822 314
+290 623
+163 637
+159 783
+112 823
+88 536
+77 942
+74 272
+
+686 939
+327 825
+176 700
+135 164
+145 512
+110 130
+72 532
+81 135
+
+648 711
+341 462
+197 720
+136 967
+88 403
+113 145
+101 671
+90 411
+
+719 321 14,60 %
+319 970 6,49 %
+179 352 3,64 %
+143 971 2,92 %
+115 579 2,35 %
+103 937 2,11 %
+84 048 1,71 %
+81 939 1,66 %
+
+35
 
 0.916.118.1
 
-Ac. international sur le cacao, 2010
+Production agricole
 
 Pays
 
@@ -2570,28 +2676,6 @@ Moyenne sur trois ans
 
 (Tonnes)
 
-Irlande
-Italie
-Lettonie
-Lituanie
-Malte
-Pays-Bas
-Pologne
-Portugal
-République slovaque
-République tchèque
-Roumanie
-Royaume-Uni
-Slovénie
-Suède
-Etats-Unis
-Malaisie
-Fédération de Russie
-Canada
-Japon
-Singapour
-Chine
-Suisse
 Turquie
 Ukraine
 Australie
@@ -2610,218 +2694,6 @@ Israël
 Nouvelle-Zélande
 Serbie
 Norvège
-
-c
-
-m
-m
-
-m
-
-c
-
-c
-
-(Part)
-
-22 172
-126 949
-2 286
-5 396
-34
-581 459
-103 382
-3 643
-15 282
-12 762
-11 791
-232 857
-1 802
-15 761
-
-19 383
-142 128
-2 540
-4 326
-46
-653 451
-108 275
-4 179
-16 200
-14 880
-13 337
-234 379
-2 353
-13 517
-
-17 218
-156 277
-2 434
-4 522
-81
-681 693
-113 175
-3 926
-13 592
-16 907
-12 494
-236 635
-2 185
-14 579
-
-19 591 0,40 %
-141 785 2,88 %
-2 420 0,05 %
-4 748 0,10 %
-54
-−
-638 868 12,97 %
-108 277 2,20 %
-3 916 0,08 %
-15 025 0,30 %
-14 850 0,30 %
-12 541 0,25 %
-234 624 4,76 %
-2 113 0,04 %
-14 619 0,30 %
-
-822 314
-290 623
-163 637
-159 783
-112 823
-88 536
-77 942
-74 272
-73 112
-63 408
-52 950
-33 793
-26 737
-18 549
-19 229
-17 079
-15 056
-10 666
-
-686 939
-327 825
-176 700
-135 164
-145 512
-110 130
-72 532
-81 135
-84 262
-74 344
-55 133
-38 793
-31 246
-21 260
-15 434
-24 454
-17 605
-14 920
-
-648 711
-341 462
-197 720
-136 967
-88 403
-113 145
-101 671
-90 411
-87 921
-86 741
-52 202
-39 531
-29 432
-21 906
-25 049
-15 972
-16 651
-22 056
-
-719 321 14,60 %
-319 970 6,49 %
-179 352 3,64 %
-143 971 2,92 %
-115 579 2,35 %
-103 937 2,11 %
-84 048 1,71 %
-81 939 1,66 %
-81 765 1,66 %
-74 831 1,52 %
-53 428 1,08 %
-37 372 0,76 %
-29 138 0,59 %
-20 572 0,42 %
-19 904 0,40 %
-19 168 0,39 %
-16 437 0,33 %
-15 881 0,32 %
-
-16 828
-13 518
-9 410
-11 437
-11 372
-10 864
-10 694
-
-19 306
-15 287
-10 632
-11 908
-12 388
-11 640
-11 512
-
-9 806
-15 338
-17 475
-13 721
-11 821
-12 505
-12 238
-
-15 313
-14 714
-12 506
-12 355
-11 860
-11 670
-11 481
-
-0,31 %
-0,30 %
-0,25 %
-0,25 %
-0,24 %
-0,24 %
-0,23 %
-
-35
-
-0.916.118.1
-
-Pays
-
-Agriculture
-
-b
-
-2005/06
-
-2006/07
-
-2007/08
-
-Moyenne sur trois ans
-2005/06–2007/08
-
-(Tonnes)
-
 Égypte
 Algérie
 Croatie
@@ -2838,59 +2710,133 @@ Uruguay
 Liban
 Guatemala
 Bolivie
-c/
 Sri Lanka
 El Salvador
 Azerbaïdjan
 Jordanie
 Kenya
 Ouzbékistan
-Hong Kong (Chine)
-République de Moldova
-Islande
-ex-République
-yougoslave de Macédoine
-Bosnie-Herzégovine
-Cuba
-c
-Koweït
-Sénégal
-Jamahiriya arabe libyenne
-Paraguay
-Albanie
-Jamaïque
-c
-Oman
-Zambie
-Zimbabwe
-Sainte-Lucie
-c
-Samoa
 
 36
 
+c
+
+c
+
+c/
+
 (Part)
 
+73 112
+63 408
+52 950
+33 793
+26 737
+18 549
+19 229
+17 079
+15 056
+10 666
+
+84 262
+74 344
+55 133
+38 793
+31 246
+21 260
+15 434
+24 454
+17 605
+14 920
+
+87 921
+86 741
+52 202
+39 531
+29 432
+21 906
+25 049
+15 972
+16 651
+22 056
+
+81 765
+74 831
+53 428
+37 372
+29 138
+20 572
+19 904
+19 168
+16 437
+15 881
+
+1,66 %
+1,52 %
+1,08 %
+0,76 %
+0,59 %
+0,42 %
+0,40 %
+0,39 %
+0,33 %
+0,32 %
+
+16 828
+13 518
+9 410
+11 437
+11 372
+10 864
+10 694
 6 026
 9 062
 8 846
 7 334
 
+19 306
+15 287
+10 632
+11 908
+12 388
+11 640
+11 512
 10 085
 7 475
 8 904
 7 229
 
+9 806
+15 338
+17 475
+13 721
+11 821
+12 505
+12 238
 14 036
 12 631
 8 974
 8 056
 
+15 313
+14 714
+12 506
+12 355
+11 860
+11 670
+11 481
 10 049
 9 723
 8 908
 7 540
 
+0,31 %
+0,30 %
+0,25 %
+0,25 %
+0,24 %
+0,24 %
+0,23 %
 0,20 %
 0,20 %
 0,18 %
@@ -2913,10 +2859,6 @@ Samoa
 1 263
 1 073
 684
-2 018
-700
-863
-628
 
 7 596
 7 848
@@ -2935,10 +2877,6 @@ Samoa
 1 203
 1 254
 1 228
-870
-1 043
-1 045
-961
 
 8 167
 7 154
@@ -2957,10 +2895,6 @@ Samoa
 1 339
 1 385
 1 605
-613
-1 298
-1 061
-1 065
 
 7 261
 7 218
@@ -2979,10 +2913,6 @@ Samoa
 1 268
 1 237
 1 172
-1 167
-1 014
-990
-885
 
 0,15 %
 0,15 %
@@ -3001,80 +2931,6 @@ Samoa
 0,03 %
 0,03 %
 0,02 %
-0,02 %
-0,02 %
-0,02 %
-0,02 %
-
-841
-2 162
-427
-248
-224
-128
-170
-479
-176
-95
-111
-26
-48
-
-832
-170
-684
-685
-814
-214
-217
-–67
-118
-60
-86
-20
-15
-
-947
-107
-631
-767
-248
-248
-196
-89
-118
-118
-62
-25
-0
-
-873
-700
-581
-567
-429
-197
-194
-167
-137
-91
-86
-24
-21
-
-0,02 %
-0,01 %
-0,01 %
-0,01 %
-0,01 %
-−
-−
-−
-−
-−
-−
-−
-−
 
 0.916.118.1
 
@@ -3095,21 +2951,133 @@ Moyenne sur trois ans
 
 (Tonnes)
 
+Hong Kong (Chine)
+République de Moldova
+Islande
+ex-République
+yougoslave de Macédoine
+Bosnie-Herzégovine
+Cuba
+c
+Koweït
+Sénégal
+Jamahiriya arabe libyenne
+Paraguay
+Albanie
+Jamaïque
+c
+Oman
+Zambie
+Zimbabwe
+Sainte-Lucie
+c
+Samoa
 Saint-Vincent-et-les
 Grenadines
 Total
 
-6
 d
 
 (Part)
 
+2 018
+700
+863
+628
+
+870
+1 043
+1 045
+961
+
+613
+1 298
+1 061
+1 065
+
+1 167
+1 014
+990
+885
+
+0,02 %
+0,02 %
+0,02 %
+0,02 %
+
+841
+2 162
+427
+248
+224
+128
+170
+479
+176
+95
+111
+26
+48
+6
+
+832
+170
+684
+685
+814
+214
+217
+–67
+118
+60
+86
+20
+15
 0
 
+947
+107
+631
+767
+248
+248
+196
+89
+118
+118
+62
+25
+0
 0
 
+873
+700
+581
+567
+429
+197
+194
+167
+137
+91
+86
+24
+21
 2
 
+0,02 %
+0,01 %
+0,01 %
+0,01 %
+0,01 %
+−
+−
+−
+−
+−
+−
+−
+−
 −
 
 4 778 943 5 000 088 5 000 976 4 926 669 100,00 %
@@ -3135,11 +3103,12 @@ m Membre de l’Accord international de 2001 sur le cacao, au 9 novembre 2009.
 
 0.916.118.1
 
-Agriculture
+Production agricole
 
 Annexe C
-Pays producteurs exportant exclusivement ou en partie du cacao fin
-(«fine» ou «flavour»)
+
+Pays producteurs exportant exclusivement ou en partie du cacao
+fin («fine» ou «flavour»)
 Colombie
 
 Madagascar
@@ -3156,7 +3125,7 @@ République dominicaine
 
 Sainte-Lucie
 
-Équateur
+Equateur
 
 Sao Tomé-et-Principe
 
@@ -3170,26 +3139,52 @@ République bolivarienne du Venezuela
 
 Jamaïque
 
-Champ d’application de l’accord le 23 octobre 20129
-Lors d’une réunion convoquée le 19 septembre 2012 à Londres par le Conseil international du cacao, les Etats, et l’Union européenne suivants ont décidé, conformément au par. 3 de l’art. 57, de mettre l’accord en vigueur à titre provisoire entre eux
-et en totalité, à compter du 1er octobre 2012:
+38
+
+0.916.118.1
+
+Ac. international sur le cacao, 2010
+
+Champ d’application le 9 juin 20169
+L’Accord international sur le cacao, 2010 est entré en vigueur à titre provisoire et en
+totalité conformément à son art. 57, par. 3 entre certains Etats et l’Union européenne
+à compter du 1er octobre 2012. Conformément à l’art. 57, par 4 de l’accord, celui-ci
+est également entré en vigueur pour certains autres Etats à titre provisoire entre eux
+et en totalité.10
 Membres exportateurs:
 
 Membres importateurs:
 
+Cameroun
 Côte d’Ivoire
+Equateur
+Gabon
+Ghana
+Guinée
+Indonésie
+Madagascar
+Malaisie
+Nicaragua
+Pérou
 République démocratique du Congo
 République dominicaine
-Gabon
-Guinée
 Togo
 
-Union européenne
+Russie
 Suisse
+Union européenne
 
 9
+10
 
-38
-
+RO 2012 5859, 2016 2303.
 Le champ d’application détaillé sera publié au moment de l’entrée en vigueur à titre
 définitif de l’accord.
+
+39
+
+0.916.118.1
+
+40
+
+Production agricole
