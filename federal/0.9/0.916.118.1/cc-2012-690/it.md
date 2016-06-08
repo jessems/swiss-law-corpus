@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/690"
 title: "Accordo internazionale del 2010 sul cacao del 25 giugno 2010 (con allegati)"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-690-20121001-it-pdf-a.pdf"
+version: "2016-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/690/20160609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-690-20160609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale l’8 marzo 20112
 Strumento di ratifica depositato il 12 maggio 2011
 Entrato in vigore provvisoriamente per la Svizzera il 1° ottobre 2012
 
-(Stato 1° ottobre 2012)
+(Stato 9 giugno 2016)
 
 Preambolo
 Le Parti dell’Accordo,
@@ -40,32 +40,22 @@ dell’economia mondiale del cacao;
 (e) consapevoli dell’importanza dei partenariati strategici tra esportatori e
 importatori ai fini della concretizzazione di un’economia del cacao sostenibile;
 (f) consapevoli della necessità di garantire la trasparenza del mercato internazionale del cacao nell’interesse sia dei produttori sia dei consumatori;
-(g) consapevoli del contributo fornito dai precedenti accordi internazionali sul
-cacao del 19723, 19754, 19805, 19866, 19937 e 20018 a favore dello sviluppo
-dell’economia mondiale del cacao;
+
 RU 2012 5859; FF 2011 1275
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2012 5857
-3
-RU 1973 1405
-4
-RU 1976 2221
-5
-RU 1981 1532
-6
-RU 1987 1817
-7
-RU 1996 61
 
 1
 
 0.916.118.1
 
-Agricultura
+Produzione agricola
 
+(g) consapevoli del contributo fornito dai precedenti accordi internazionali sul
+cacao del 19723, 19754, 19805, 19866, 19937 e 20018 a favore dello sviluppo
+dell’economia mondiale del cacao;
 convengono quanto segue:
 
 Capitolo I: Obiettivi
@@ -96,13 +86,29 @@ le tecnologie rilevanti per il cacao;
 (g) promuovere la trasparenza nel settore dell’economia del cacao e, in particolare, nel commercio dello stesso, mediante la raccolta, l’analisi e la divulgazione di statistiche rilevanti e la realizzazione di appositi studi nonché promuovere l’eliminazione di ostacoli al commercio;
 (h) incoraggiare il consumo di cioccolata e di prodotti a base di cacao, tra l’altro
 promuovendo le sue qualità positive, compresi i benefici per la salute, al fine
-di incrementare la domanda di cacao in stretta collaborazione con il settore
-privato;
 
+3
+4
+5
+6
+7
 8
 
 2
 
+RU 1973 1405
+RU 1976 2221
+RU 1981 1532
+RU 1987 1817
+RU 1996 61
+RU 2004 1311
+
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
+di incrementare la domanda di cacao in stretta collaborazione con il settore
+privato;
 (i)
 
 incoraggiare i membri a promuovere la qualità del cacao e a sviluppare adeguate procedure di sicurezza alimentare nel settore del cacao;
@@ -110,14 +116,8 @@ incoraggiare i membri a promuovere la qualità del cacao e a sviluppare adeguate
 (j)
 
 incoraggiare i membri a sviluppare e implementare strategie tese a incrementare la capacità delle comunità locali e delle piccole aziende agricole di
-
-RU 2004 1311
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
-
 trarre benefici dalla produzione di cacao, contribuendo in tal modo alla riduzione della povertà;
+
 (k) facilitare l’accesso alle informazioni concernenti gli strumenti e i servizi
 finanziari capaci di assistere i produttori di cacao, compreso l’accesso a fonti
 di finanziamento e metodi di gestione dei rischi.
@@ -175,6 +175,12 @@ per Consiglio s’intende il Consiglio internazionale del cacao di cui all’art
 per Parte contraente si intendono un governo, l’Unione europea o un’organizzazione intergovernativa ai sensi dell’articolo 4, che abbiano accettato di
 essere vincolati dal presente Accordo a titolo provvisorio o definitivo;
 
+3
+
+0.916.118.1
+
+Produzione agricola
+
 10. per membro s’intende una Parte contraente secondo la definizione di cui
 sopra;
 11. per Paese importatore o membro importatore si intendono, rispettivamente,
@@ -182,15 +188,10 @@ un Paese o un membro le cui importazioni di cacao, espresse in termini di
 grani, superano le sue esportazioni;
 12. per Paese esportatore o membro esportatore s’intende, rispettivamente, un
 Paese o un membro le cui esportazioni di cacao, espresso in termini di grani,
-3
-
-0.916.118.1
-
-Agricultura
-
 superano le sue importazioni. Tuttavia, un Paese produttore di cacao le cui
 importazioni di cacao, espresse in equivalenti di grani di cacao, superano le
-sue esportazioni, ma la cui produzione di grani di cacao supera le sue importazioni o la cui produzione supera il suo apparente consumo interno di cacao9, può, se lo desidera, essere membro esportatore;
+sue esportazioni, ma la cui produzione di grani di cacao supera le sue importazioni o la cui produzione supera il suo apparente consumo interno di
+cacao9, può, se lo desidera, essere membro esportatore;
 13. per esportazioni di cacao s’intende tutto il cacao che esce dal territorio
 doganale di un Paese, mentre per importazioni di cacao s’intende tutto il
 cacao che entra nel territorio doganale di un Paese, rimanendo inteso che, ai
@@ -209,11 +210,6 @@ del Fondo monetario internazionale;
 18. per tonnellata s’intende una massa di 1000 chilogrammi, pari a 2204,6 libbre
 avoirdupois, e per libbra s’intende la libbra avoirdupois, pari a 453,597
 grammi;
-19. per maggioranza semplice ripartita s’intende la maggioranza dei voti dei
-membri esportatori e la maggioranza dei voti dei membri importatori, conteggiati separatamente;
-20. per votazione speciale si intendono i due terzi dei voti dei membri esportatori e i due terzi dei voti dei membri importatori, conteggiati separatamente,
-purché siano presenti almeno cinque membri esportatori e una maggioranza
-di membri importatori;
 9
 
 4
@@ -226,11 +222,15 @@ Acc. internazionale del 2010 sul cacao
 
 0.916.118.1
 
+19. per maggioranza semplice ripartita s’intende la maggioranza dei voti dei
+membri esportatori e la maggioranza dei voti dei membri importatori, conteggiati separatamente;
+20. per votazione speciale si intendono i due terzi dei voti dei membri esportatori e i due terzi dei voti dei membri importatori, conteggiati separatamente,
+purché siano presenti almeno cinque membri esportatori e una maggioranza
+di membri importatori;
 21. per entrata in vigore s’intende, salvo precisazione contraria, la data in cui il
 presente Accordo entra in vigore a titolo provvisorio o definitivo.
 
-Capitolo III:
-Organizzazione internazionale del cacao
+Capitolo III: Organizzazione internazionale del cacao
 Art. 3
 
 Sede e struttura dell’Organizzazione internazionale del cacao
@@ -282,6 +282,12 @@ Consiglio e al depositario, la quale ha effetto dalla data indicata dalle Parti
 contraenti interessate e alle condizioni fissate dal Consiglio, che esse sono
 membri dell’Organizzazione come gruppo.
 
+5
+
+0.916.118.1
+
+Produzione agricola
+
 5.
 
 Ogni riferimento nel presente Accordo a un «governo» o più «governi» vale
@@ -292,19 +298,16 @@ base. Di conseguenza, ogni riferimento nel presente Accordo alla firma, alla
 ratifica, all’accettazione o all’approvazione, alla notifica dell’applicazione
 provvisoria o all’adesione, vale anche per la firma, la ratifica, l’accettazione
 o l’approvazione, per la notifica dell’applicazione provvisoria o dell’adesione di tali organizzazioni intergovernative.
-5
 
-0.916.118.1
 6.
-
-Art. 5
-
-Agricultura
 
 In caso di votazione su questioni di loro competenza, tali organizzazioni
 intergovernative dispongono di un numero di voti pari al numero complessivo dei voti attribuibile ai loro Stati membri conformemente all’articolo 10.
 In tal caso, gli Stati membri di queste organizzazioni intergovernative non
 possono esercitare il loro diritto di voto individuale.
+
+Art. 5
+
 Privilegi e immunità
 
 1.
@@ -339,6 +342,11 @@ Accordo; tali accordi devono essere approvati dal Consiglio.
 
 Capitolo IV: Il Consiglio internazionale del cacao
 Art. 6
+
+6
+
+Composizione del Consiglio internazionale del cacao
+
 1.
 
 Il Consiglio internazionale del cacao è composto da tutti i membri dell’Organizzazione.
@@ -347,11 +355,11 @@ Il Consiglio internazionale del cacao è composto da tutti i membri dell’Organ
 
 Nelle riunioni del Consiglio i membri sono rappresentati da delegati debitamente accreditati.
 
+Acc. internazionale del 2010 sul cacao
+
 Art. 7
 
-6
-
-Composizione del Consiglio internazionale del cacao
+0.916.118.1
 
 Poteri e funzioni del Consiglio
 
@@ -366,16 +374,12 @@ l’espletamento.
 Il Consiglio non è abilitato a contrarre obblighi che esulano dal campo di
 applicazione del presente Accordo, né si può considerare che vi sia stato
 autorizzato dai membri; in particolare, esso non ha la facoltà di contrarre
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
-
 prestiti. Nell’esercitare la sua capacità contrattuale, il Consiglio inserisce nei
 contratti le condizioni della presente disposizione e dell’articolo 23 al fine di
 informarne le altre Parti contraenti; il mancato inserimento di tali condizioni,
 tuttavia, non rende nullo il contratto né si considera che il Consiglio abbia
 oltrepassato i poteri conferitigli.
+
 3.
 
 Il Consiglio adotta le prescrizioni e i regolamenti necessari per l’applicazione del presente accordo e compatibili con le sue disposizioni, in particolare il suo regolamento interno e quello dei suoi comitati, il regolamento
@@ -417,6 +421,9 @@ Né il Presidente né un altro membro dell’Ufficio che presiede le riunioni de
 Consiglio prendono parte alle votazioni. I supplenti possono esercitare il
 diritto di voto dei membri che rappresentano.
 
+7
+
+0.916.118.1
 Art. 9
 
 Sessioni del Consiglio
@@ -437,22 +444,21 @@ richiesto:
 
 Le sessioni del Consiglio vengono annunciate con un anticipo di almeno
 30 giorni civili, salvo nei casi urgenti in cui l’annuncio avviene con un anticipo di almeno 15 giorni.
-7
 
-0.916.118.1
 4.
-
-Art. 10
-
-8
-
-Agricultura
 
 Le sessioni si svolgono di norma presso la sede dell’Organizzazione, salvo
 che il Consiglio non decida diversamente. Se, su invito di un membro, il
 Consiglio decide di riunirsi in un luogo diverso dalla sede dell’Organizzazione, le spese supplementari che ne derivano sono a carico del suddetto
 membro, conformemente a quanto stabilito nel regolamento amministrativo
 dell’Organizzazione.
+
+Art. 10
+
+8
+
+Produzione agricola
+
 Ripartizione dei voti
 
 1.
@@ -483,6 +489,10 @@ di conversione di cui all’articolo 34. Nessun Paese membro detiene meno di
 cinque voti. Di conseguenza, i diritti di voto dei Paesi membri con un numero di voti superiore al minimo vengono ridistribuiti tra i membri con un
 numero di voti inferiore al minimo.
 
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
 4.
 
 Se, per un motivo qualunque, dovessero sorgere difficoltà nella determinazione o nell’aggiornamento delle basi statistiche per il calcolo dei voti
@@ -501,18 +511,16 @@ gli altri membri secondo le disposizioni dei suddetti paragrafi.
 Quando viene modificata la composizione dell’Organizzazione o quando il
 diritto di voto di un membro è revocato o ripristinato in applicazione di una
 disposizione del presente Accordo, il Consiglio procede ad una nuova ripartizione dei voti conformemente al presente articolo. L’Unione europea o
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
-
 ogni organizzazione intergovernativa di cui all’articolo 4 dispone in qualità
 di singolo membro dei voti stabiliti conformemente alla procedura definita
 nei paragrafi 2 e 3 del presente articolo.
+
 7.
-Art. 11
 
 I voti non possono essere frazionati.
+
+Art. 11
+
 Procedura di votazione del Consiglio
 
 1.
@@ -535,11 +543,9 @@ Un membro autorizzato da un altro membro a utilizzare i voti detenuti da
 quest’ultimo a norma dell’articolo 10 ne dispone conformemente alle istruzioni del membro suddetto.
 
 Art. 12
-
-Decisioni del Consiglio
-
 1.
 
+Decisioni del Consiglio
 Il Consiglio si sforza di prendere tutte le sue decisioni e di formulare tutte le
 sue raccomandazioni su base consensuale. Se non vi è consenso, il Consiglio
 prende le sue decisioni e formula le sue raccomandazioni mediante
@@ -547,11 +553,17 @@ votazione speciale, conformemente alle seguenti procedure:
 (a) se la proposta non ottiene la maggioranza richiesta dalla votazione speciale a causa del voto negativo di oltre tre membri esportatori o di oltre
 tre membri importatori, essa viene considerata respinta;
 (b) se la proposta non ottiene la maggioranza richiesta dalla votazione speciale a causa del voto negativo di al massimo tre membri esportatori o
+
+9
+
+0.916.118.1
+
+Produzione agricola
+
 di al massimo tre membri importatori, essa viene rimessa ai voti entro
 48 ore; e
 (c) se al secondo scrutinio la proposta non ottiene la maggioranza richiesta
 dalla votazione speciale, essa viene considerata respinta.
-
 2.
 
 Nel computo dei voti necessari per una decisione o una raccomandazione del
@@ -563,20 +575,13 @@ I membri si impegnano a considerare vincolanti tutte le decisioni prese dal
 Consiglio in applicazione delle disposizioni del presente Accordo.
 
 Art. 13
-1.
 
-Cooperazione con altre organizzazioni
 Il Consiglio adotta tutti i provvedimenti necessari per avviare consultazioni
 o cooperare con l’Organizzazione delle Nazioni Unite e con i suoi organi,
 segnatamente la Conferenza delle Nazioni Unite per il commercio e lo
-9
-
-0.916.118.1
-
-Agricultura
-
 sviluppo, l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura e altre organizzazioni speciali delle Nazioni Unite, nonché con le
 organizzazioni intergovernative appropriate.
+
 2.
 
 In considerazione del particolare ruolo che la Conferenza delle Nazioni
@@ -600,6 +605,16 @@ materia di cacao.
 
 Art. 14
 
+10
+
+Cooperazione con altre organizzazioni
+
+1.
+
+Invito e ammissione di osservatori
+
+1.
+
 Il Consiglio può invitare qualsiasi Stato non membro a partecipare alle sue
 riunioni in veste di osservatore.
 
@@ -617,13 +632,11 @@ forte delle necessarie competenze nel settore del cacao in veste di osservatore.
 Per ognuna delle sue riunioni, il Consiglio può decidere in merito alla partecipazione di osservatori, comprese, su base ad hoc, le organizzazioni non
 governative forti delle necessarie competenze nel settore del cacao, in conformità con le condizioni definite nel regolamento amministrativo dell’Organizzazione.
 
+Acc. internazionale del 2010 sul cacao
+
 Art. 15
 
-10
-
-Invito e ammissione di osservatori
-
-1.
+0.916.118.1
 
 Quorum
 
@@ -639,10 +652,6 @@ Se il quorum di cui al paragrafo 1 del presente articolo non viene raggiunto
 il giorno stabilito per la seduta di apertura della sessione, a decorrere dal
 secondo giorno e per tutta la durata della sessione esso si considera raggiunto con la presenza dei membri esportatori e importatori che detengono la
 maggioranza semplice dei voti in ciascuna categoria.
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
 
 3.
 
@@ -698,21 +707,20 @@ chiedono né accettano istruzioni da nessun membro né da alcuna autorità
 estranea all’Organizzazione. Essi si astengono da tutti gli atti incompatibili
 con la loro situazione di funzionari internazionali responsabili unicamente
 nei confronti dell’Organizzazione. Ciascun membro si impegna a rispettare
-il carattere esclusivamente internazionale delle funzioni del Direttore esecutivo e del personale e a non cercare di influenzarli nell’esercizio delle loro
-funzioni.
-
-8.
-
-Né il Direttore esecutivo né il personale dell’Organizzazione devono divulgare alcuna informazione sul funzionamento o sulla gestione del presente
-Accordo, salvo che il Consiglio non li autorizzi o che non lo richieda il corretto espletamento delle loro funzioni conformemente al presente Accordo.
-
 11
 
 0.916.118.1
+
+Produzione agricola
+
+il carattere esclusivamente internazionale delle funzioni del Direttore esecutivo e del personale e a non cercare di influenzarli nell’esercizio delle loro
+funzioni.
+8.
+
 Art. 17
 
-Agricultura
-
+Né il Direttore esecutivo né il personale dell’Organizzazione devono divulgare alcuna informazione sul funzionamento o sulla gestione del presente
+Accordo, salvo che il Consiglio non li autorizzi o che non lo richieda il corretto espletamento delle loro funzioni conformemente al presente Accordo.
 Programma di lavoro
 
 1.
@@ -746,6 +754,12 @@ Il Consiglio pubblica una relazione annuale.
 Capitolo VI: Il Comitato amministrativo e finanziario
 Art. 19
 
+12
+
+Istituzione di un Comitato amministrativo e finanziario
+
+1.
+
 È istituito un Comitato amministrativo e finanziario. Il Comitato ha i
 seguenti compiti:
 (a) sorvegliare, sulla base di una proposta di bilancio presentata dal Direttore esecutivo, la preparazione del progetto di bilancio amministrativo,
@@ -757,26 +771,21 @@ dal Consiglio, compresi il controllo delle entrate e delle spese e le questioni 
 
 Il Comitato amministrativo e finanziario sottopone al Consiglio raccomandazioni in merito alle suddette questioni.
 
+Acc. internazionale del 2010 sul cacao
+
 3.
+
+Art. 20
+
+0.916.118.1
 
 Il Consiglio stabilisce le norme e i regolamenti del Comitato amministrativo
 e finanziario.
-
-Art. 20
-1.
-
-12
-
-Istituzione di un Comitato amministrativo e finanziario
-
-1.
-
 Composizione del Comitato amministrativo e finanziario
+
+1.
+
 Il Comitato amministrativo e finanziario è composto da sei membri esportatori su base rotazionale e da sei membri importatori.
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
 
 2.
 
@@ -838,20 +847,19 @@ L’esercizio finanziario dell’Organizzazione coincide con l’anno cacao.
 
 Le spese delle delegazioni presso il Consiglio, il Comitato amministrativo e
 finanziario, il Comitato economico e qualsiasi altro Comitato del Consiglio,
-nonché del Comitato amministrativo e finanziario e del Comitato economico
-sono a carico dei membri interessati.
-
-5.
-
-Se le finanze dell’Organizzazione sono o sembrano insufficienti per finanziare le spese del resto dell’anno cacao, il Direttore esecutivo indice una sessione straordinaria del Consiglio entro 15 giorni, salvo che non sia già prevista una riunione entro 30 giorni civili.
-
 13
 
 0.916.118.1
+
+Produzione agricola
+
+nonché del Comitato amministrativo e finanziario e del Comitato economico
+sono a carico dei membri interessati.
+5.
+
 Art. 23
 
-Agricultura
-
+Se le finanze dell’Organizzazione sono o sembrano insufficienti per finanziare le spese del resto dell’anno cacao, il Direttore esecutivo indice una sessione straordinaria del Consiglio entro 15 giorni, salvo che non sia già prevista una riunione entro 30 giorni civili.
 Responsabilità dei membri
 
 La responsabilità di un membro nei confronti del Consiglio e degli altri membri si
@@ -886,6 +894,7 @@ Se il presente Accordo entra in vigore prima dell’inizio del primo esercizio
 intero, il Consiglio adotta, nella sua prima sessione, un bilancio amministrativo per il periodo che va fino all’inizio di questo primo esercizio intero.
 
 Art. 25
+1.
 
 14
 
@@ -893,11 +902,12 @@ Adozione del bilancio amministrativo e determinazione
 dei contributi
 
 Versamento dei contributi al bilancio amministrativo
-
-1.
-
 I contributi al bilancio amministrativo di ciascun esercizio finanziario possono essere versati in valute liberamente convertibili, non sono soggetti a
 restrizioni di cambio e sono esigibili sin dal primo giorno d’esercizio. I contributi dei membri per l’esercizio durante il quale aderiscono all’Organizzazione, sono esigibili alla data dell’adesione.
+
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
 
 2.
 
@@ -911,14 +921,10 @@ Se al termine dei primi quattro mesi d’esercizio o, per i nuovi membri, tre
 mesi dopo che il Consiglio ha fissato la loro quota, un membro non ha versato integralmente il suo contributo al bilancio amministrativo, il Direttore
 esecutivo lo sollecita ad effettuare il pagamento al più presto. Se, trascorsi
 due mesi dalla data della richiesta del Direttore esecutivo, il contributo non è
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
-
 stato versato dal membro in questione, i diritti di voto di quest’ultimo in
 seno al Consiglio, al Comitato amministrativo e finanziario e al Comitato
 economico vengono sospesi fino al versamento integrale del contributo.
+
 4.
 
 Un membro i cui diritti di voto sono stati sospesi conformemente al paragrafo 3 del presente articolo non viene privato di altri diritti né dispensato
@@ -956,22 +962,20 @@ dell’Organizzazione verificati vengono sottoposti al Consiglio per approvazion
 
 Viene pubblicata una sintesi dei conti e del bilancio verificati.
 
+15
+
+0.916.118.1
+
+Produzione agricola
+
 Capitolo VIII: Il Comitato economico
 Art. 27
-1.
 
-Istituzione del Comitato economico
 È istituito un Comitato economico. Il Comitato ha i seguenti compiti:
 (a) esaminare le statistiche sul cacao, le analisi statistiche sulla produzione
 e sul consumo di cacao, sulle scorte e sulle frantumazioni, sul commercio internazionale e sui prezzi del cacao;
 (b) esaminare le analisi sui trend di mercato e su altri fattori d’influenza, in
 particolare per quanto concerne la domanda e l’offerta di cacao, comprese le conseguenze dell’uso di succedanei del burro di cacao sul consumo e sul commercio internazionale di cacao;
-15
-
-0.916.118.1
-
-Agricultura
-
 (c) analizzare le informazioni sull’accesso al mercato per il cacao e i suoi
 derivati nei Paesi produttori e consumatori, comprese le informazioni
 sulle barriere tariffarie e non tariffarie come pure le iniziative intraprese
@@ -984,6 +988,7 @@ sostenibile nell’economica del cacao;
 (g) preparare conferenze e seminari internazionali sul cacao su richiesta del
 Consiglio; e
 (h) trattare ogni altra questione approvata dal Consiglio.
+
 2.
 
 Il Comitato economico sottopone al Consiglio raccomandazioni in merito
@@ -995,6 +1000,10 @@ Il Consiglio stabilisce le norme e i regolamenti del Comitato economico.
 
 Art. 28
 
+Composizione del Comitato economico
+
+1.
+
 Tutti i membri dell’Organizzazione possono partecipare al Comitato economico.
 
 2.
@@ -1004,27 +1013,26 @@ membri per un periodo di due anni. La presidenza e la vicepresidenza si
 alternano tra membri esportatori e membri importatori.
 
 Art. 29
+1.
 
 16
 
-Composizione del Comitato economico
+Istituzione del Comitato economico
 
 1.
 
 Riunioni del Comitato economico
-
-1.
-
 Il Comitato economico si riunisce di norma presso la sede dell’Organizzazione, salvo se decide altrimenti. Se, su invito di un membro qualsiasi, il
-Comitato economico si riunisce in un luogo diverso dalla sede dell’Organizzazione, le spese supplementari che ne derivano sono a carico del suddetto membro, conformemente a quanto stabilito nel regolamento amministrativo dell’Organizzazione.
-
-2.
-
-Il Comitato economico si riunisce di norma due volte all’anno in concomitanza con le sessioni del Consiglio. Il Comitato economico riferisce al Consiglio in merito alle sue attività.
+Comitato economico si riunisce in un luogo diverso dalla sede dell’Organizzazione, le spese supplementari che ne derivano sono a carico del sud-
 
 Acc. internazionale del 2010 sul cacao
 
 0.916.118.1
+
+detto membro, conformemente a quanto stabilito nel regolamento amministrativo dell’Organizzazione.
+2.
+
+Il Comitato economico si riunisce di norma due volte all’anno in concomitanza con le sessioni del Consiglio. Il Comitato economico riferisce al Consiglio in merito alle sue attività.
 
 Capitolo IX: Trasparenza del mercato
 Art. 30
@@ -1071,6 +1079,9 @@ Consiglio può valersi di informazioni rilevanti tratte da altre fonti al fine d
 seguire l’evoluzione del mercato e di valutare i livelli di produzione e consumo di cacao correnti e futuri. Tuttavia, il Consiglio non può pubblicare
 informazioni suscettibili di rivelare le attività di individui o entità commerciali che producono, trasformano o distribuiscono il cacao.
 
+17
+
+0.916.118.1
 Art. 31
 
 Scorte
@@ -1086,15 +1097,14 @@ Direttore esecutivo, su base annua ed entro la fine del mese di maggio, informaz
 Il Direttore esecutivo adotta le misure necessarie affinché il settore privato
 collabori pienamente a tale compito, garantendo nel contempo che terrà in
 considerazione senza restrizioni le questioni relative alla confidenzialità delle informazioni commerciali fornite.
-17
 
-0.916.118.1
 3.
-
-Art. 32
 
 In base a tali informazioni, il Direttore esecutivo sottopone al Comitato economico una relazione annuale sulle informazioni ricevute relative alle scorte
 mondiali di cacao in grani e ai prodotti derivati.
+
+Art. 32
+
 Succedanei del cacao
 
 1.
@@ -1111,6 +1121,10 @@ Il Direttore esecutivo presenta periodicamente al Comitato economico rapporti su
 economico fa il punto della situazione e, se necessario, presenta raccomandazioni al Consiglio in vista dell’adozione di decisioni adeguate.
 
 Art. 33
+
+18
+
+Produzione agricola
 
 Prezzo indice
 
@@ -1132,39 +1146,38 @@ sei mesi stabilito a Londra alla chiusura della borsa. La media delle quotazioni
 di Londra alla chiusura e nell’equivalente DSP al tasso di cambio ufficiale
 giornaliero dollaro statunitense/DSP, pubblicato dal Fondo monetario internazionale. Il Consiglio stabilisce quale metodo di calcolo debba applicarsi
 qualora siano disponibili soltanto le quotazioni di uno dei due mercati del
-cacao o qualora la borsa di Londra sia chiusa. Il passaggio al trimestre successivo avviene il 15 del mese immediatamente precedente al mese attivo
-più vicino in cui scadono i contratti.
-
-3.
-
-Il Consiglio può decidere di utilizzare un qualsiasi altro metodo per calcolare
-il prezzo indice ICCO se lo ritiene più adeguato di quello descritto nel presente articolo.
-
-Art. 34
-1.
-
-18
-
-Agricultura
-
-Coefficienti di conversione
-Per determinare l’equivalente di cacao in grani dei prodotti derivati dal
-cacao, si applicano i seguenti coefficienti di conversione: 1,33 per il burro di
-cacao; 1,18 per i panelli e la polvere di cacao; 1,25 per la pasta e il liquore di
+cacao o qualora la borsa di Londra sia chiusa. Il passaggio al trimestre suc-
 
 Acc. internazionale del 2010 sul cacao
 
 0.916.118.1
 
+cessivo avviene il 15 del mese immediatamente precedente al mese attivo
+più vicino in cui scadono i contratti.
+3.
+
+Art. 34
+
+Il Consiglio può decidere di utilizzare un qualsiasi altro metodo per calcolare
+il prezzo indice ICCO se lo ritiene più adeguato di quello descritto nel presente articolo.
+Coefficienti di conversione
+
+1.
+
+Per determinare l’equivalente di cacao in grani dei prodotti derivati dal
+cacao, si applicano i seguenti coefficienti di conversione: 1,33 per il burro di
+cacao; 1,18 per i panelli e la polvere di cacao; 1,25 per la pasta e il liquore di
 cacao e per le mandorle decorticate. Il Consiglio può decidere, all’occorrenza, che altri prodotti contenenti cacao debbano considerarsi prodotti derivati dal cacao. I coefficienti di conversione applicabili ai prodotti derivati
 dal cacao, diversi da quelli i cui coefficienti di conversione sono indicati nel
 presente articolo, vengono fissati dal Consiglio.
-2.
 
-Art. 35
+2.
 
 Il Consiglio può rivedere i coefficienti di conversione di cui al paragrafo 1
 del presente articolo.
+
+Art. 35
+
 Ricerca scientifica e sviluppo
 
 Il Consiglio incoraggia e favorisce la ricerca e lo sviluppo scientifici nei settori della
@@ -1194,14 +1207,16 @@ della situazione generale, valutando in particolare l’andamento dell’offerta
 della domanda mondiali. Il Consiglio può presentare raccomandazioni ai
 suoi membri sulla base di detta valutazione.
 
+19
+
+0.916.118.1
 4.
+
+Art. 37
 
 In base a tali previsioni e al fine di ovviare agli squilibri di mercato a lungo e
 a medio termine, i membri esportatori possono impegnarsi a coordinare le
 loro politiche di produzione nazionale.
-
-Art. 37
-
 Promozione del consumo
 
 1.
@@ -1216,13 +1231,8 @@ responsabile dei mezzi e dei metodi che utilizza a tal fine.
 Tutti i membri cercano in particolare di eliminare o di ridurre notevolmente
 gli ostacoli interni alla crescita del consumo di cacao. A questo proposito, i
 membri forniscono periodicamente al Direttore esecutivo informazioni sulle
-19
-
-0.916.118.1
-
-Agricultura
-
 normative nazionali e sulle misure pertinenti nonché altre informazioni relative al consumo di cacao, comprese le tasse nazionali e i dazi doganali.
+
 3.
 
 Il Comitato economico elabora un programma per le attività di promozione
@@ -1238,6 +1248,10 @@ dell’Organizzazione e possono essere finanziate mediante risorse promesse
 da membri, non membri, altre organizzazioni e dal settore privato.
 
 Art. 38
+
+20
+
+Produzione agricola
 
 Studi, indagini e rapporti
 
@@ -1265,26 +1279,26 @@ lavoro annuale in conformità con le disposizioni dell’articolo 17 del present
 Accordo. Queste attività possono essere finanziate mediante accantonamenti
 previsti nel bilancio amministrativo o mediante altre fonti.
 
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
 Capitolo XI: Cacao fine («fine» o «flavour»)
 Art. 39
-1.
-
-20
 
 Cacao fine («fine» o «flavour»)
+
+1.
+
 Nella prima sessione successiva all’entrata in vigore del presente Accordo, il
 Consiglio passa in rassegna l’allegato C del presente Accordo e, se del caso, lo
 rivede determinando in quale proporzione i Paesi ivi elencati producono ed
 esportano esclusivamente o parzialmente cacao fine. Il Consiglio può in
 seguito, in qualsiasi momento dell’applicazione del presente Accordo, riesaminare e, all’occorrenza, modificare l’allegato C. Se opportuno, il Consiglio
 può consultare esperti in materia. Il tal caso, la composizione del collegio di
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
-
 esperti deve, nei limiti del possibile, garantire un equilibrio tra esperti provenienti da, rispettivamente, Paesi importatori e Paesi esportatori. Il Consiglio
 delibera sulla composizione del collegio di esperti e sulle procedure da seguire.
+
 2.
 
 Il Comitato economico presenta all’Organizzazione proposte di sviluppo e
@@ -1325,9 +1339,15 @@ dell’articolo 27.
 
 Di norma, l’Organizzazione funge da organo di sorveglianza durante l’esecuzione dei progetti. Le spese generali da essa sostenute per la preparazione,
 la gestione, la sorveglianza e la valutazione di progetti sono imputate ai costi
+
+21
+
+0.916.118.1
+
+Produzione agricola
+
 di progetto totali. Queste spese generali non devono superare il 10 per cento
 del totale dei costi di ciascun progetto.
-
 Art. 41
 
 Relazioni con il Fondo comune per i prodotti di base e con altri
@@ -1344,12 +1364,8 @@ finanziamento dei progetti d’interesse per l’economia del cacao.
 L’Organizzazione si sforza di cooperare con altre organizzazioni internazionali nonché con istituti di finanziamento multilaterali e bilaterali al fine di
 ottenere, ove opportuno, risorse per il finanziamento di programmi e progetti
 d’interesse per l’economia del cacao.
-21
 
-0.916.118.1
 3.
-
-Agricultura
 
 In nessun caso l’Organizzazione assume obblighi finanziari legati a progetti,
 né a nome proprio né a nome dei suoi membri. Nessun membro dell’Organizzazione può essere considerato responsabile, in virtù della sua appartenenza alla stessa, di debiti contratti o prestiti concessi da un altro membro o
@@ -1387,6 +1403,10 @@ sull’Agenda di Doha per lo sviluppo.
 L’Organizzazione può, su richiesta, assistere i suoi membri nell’adempimento dei loro obiettivi di sviluppo di un’economia del cacao sostenibile in
 conformità con la lettera e dell’articolo 1 e con il paragrafo 14 dell’articolo 2.
 
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
 3.
 
 L’Organizzazione funge da organo di contatto centrale per un dialogo permanente tra tutti gli attori al fine di favorire lo sviluppo di un’economia del
@@ -1407,10 +1427,6 @@ a un’economia del cacao sostenibile, tenuto conto del paragrafo 1 del presente
 L’Organizzazione ricerca attivamente l’assistenza e il supporto di donatori
 multilaterali e bilaterali per l’esecuzione di programmi, progetti e attività
 finalizzati al raggiungimento di un’economia del cacao sostenibile.
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
 
 Capitolo XIV:
 La Commissione consultiva sull’economia mondiale del cacao
@@ -1450,6 +1466,12 @@ produzione, sul consumo e sulle scorte.
 La Commissione sottopone all’esame del Consiglio le sue raccomandazioni
 sulle questioni di cui sopra.
 
+23
+
+0.916.118.1
+
+Produzione agricola
+
 5.
 
 La Commissione può istituire gruppi di lavoro ad hoc che la assistano
@@ -1475,14 +1497,9 @@ da esperti di tutti i settori dell’economia del cacao, vale a dire da:
 pubblico e privato;
 (c) organizzazioni nazionali di esportatori e produttori di cacao;
 (d) istituti di ricerca sul cacao; e
-23
-
-0.916.118.1
-
-Agricultura
-
 (e) altre associazioni o istituti del settore privato che hanno un interesse
 nell’economia del cacao.
+
 2.
 
 Tali esperti agiscono a titolo personale o per conto delle loro rispettive associazioni.
@@ -1518,6 +1535,12 @@ a quanto stabilito nel regolamento amministrativo dell’Organizzazione.
 La Commissione si riunisce di norma due volte all’anno in concomitanza
 con le sessioni ordinarie del Consiglio. La Commissione riferisce regolarmente al Consiglio in merito alle sue attività.
 
+24
+
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
 3.
 
 Tutti i membri dell’Organizzazione possono partecipare, in veste di osservatori, alle riunioni della Commissione consultiva sull’economia mondiale del
@@ -1529,20 +1552,15 @@ La Commissione può anche invitare a partecipare ai suoi lavori e alle sue
 riunioni personalità o esperti rinomati del settore pubblico e privato, comprese le organizzazioni non governative, forti delle necessarie competenze
 nel settore del cacao.
 
-Capitolo XV:
-Esonero da obblighi e misure differenziate e correttive
+Capitolo XV: Esonero da obblighi e misure differenziate e correttive
 Art. 47
-1.
-
-24
 
 Esonero dagli obblighi in circostanze eccezionali
+
+1.
+
 Il Consiglio può esonerare un membro da un obbligo in presenza di circostanze eccezionali o situazioni d’emergenza, di un caso di forza maggiore o
 di obblighi internazionali previsti dalla Carta delle Nazioni Unite per i territori in amministrazione fiduciaria.
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
 
 2.
 
@@ -1580,14 +1598,17 @@ Consultazioni
 Ogni membro tiene pienamente conto delle osservazioni formulate da un altro membro in merito all’interpretazione o applicazione del presente Accordo e gli concede
 adeguate possibilità di consultazione. Durante dette consultazioni, su richiesta di una
 delle Parti e con l’assenso dell’altra, il Direttore esecutivo stabilisce una procedura
+25
+
+0.916.118.1
+
+Produzione agricola
+
 di conciliazione appropriata, le cui spese non sono imputabili all’Organizzazione. Se
 una simile procedura conduce a una soluzione, se ne informa il Direttore esecutivo.
 In caso contrario, la questione può essere deferita al Consiglio, su richiesta di una
 delle Parti, conformemente all’articolo 50.
 Art. 50
-
-Vertenze
-
 1.
 
 Le vertenze relative all’interpretazione o all’applicazione del presente
@@ -1602,9 +1623,6 @@ detenga almeno un terzo del totale dei voti o cinque membri qualsiasi possono ch
 punti controversi, di un gruppo consultivo ad hoc costituito conformemente
 al paragrafo 3 del presente articolo.
 
-25
-
-0.916.118.1
 3.
 
 (a) Salvo che il Consiglio non decida diversamente, il gruppo consultivo ad
@@ -1631,7 +1649,7 @@ Art. 51
 
 26
 
-Agricultura
+Vertenze
 
 Azione del Consiglio in caso di reclami
 
@@ -1646,6 +1664,10 @@ deferiti al Consiglio, che li esamina e delibera in merito.
 La decisione mediante la quale il Consiglio conclude che un membro viene
 meno agli obblighi previsti dal presente Accordo viene presa a maggioranza
 semplice ripartita e deve specificare la natura dell’infrazione.
+
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
 
 3.
 
@@ -1662,10 +1684,6 @@ a quando non avrà adempiuto i suoi obblighi.
 
 Un membro i cui diritti di voto siano stati sospesi temporaneamente conformemente al paragrafo 3 del presente articolo rimane obbligato ad adempiere
 i suoi obblighi finanziari e di altra natura previsti dal presente Accordo.
-
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
 
 Capitolo XVII: Disposizioni finali
 Art. 52
@@ -1702,14 +1720,15 @@ Al momento del deposito dello strumento di ratifica, accettazione o approvazione
 esportatore o importatore.
 
 Art. 55
-
-Adesione
-
 1.
 
+Adesione
 Al presente Accordo possono aderire i governi di tutti gli Stati abilitati a
 firmarlo.
 
+27
+
+0.916.118.1
 2.
 
 Il Consiglio designa l’allegato del presente Accordo in cui deve considerarsi
@@ -1721,33 +1740,33 @@ L’adesione avviene con il deposito di uno strumento di adesione presso il
 depositario.
 
 Art. 56
-1.
 
 Notifica di applicazione a titolo provvisorio
+
+1.
+
 Un governo firmatario che intende ratificare, accettare o approvare il presente Accordo o un governo che ha l’intenzione di aderirvi, ma che non ha
 ancora potuto depositare il suo strumento, può notificare in qualsiasi
 momento al depositario che, conformemente alla sua procedura costituzionale e/o alle sue leggi e normative nazionali, applicherà il presente Accordo
 a titolo provvisorio quando quest’ultimo entrerà in vigore conformemente
 all’articolo 57 oppure, se è già in vigore, a una data specificata. Ogni
 governo che effettua una tale notifica comunica al Segretario generale, al
-27
-
-0.916.118.1
-
-Agricultura
-
 momento della stessa o immediatamente dopo, se è membro esportatore o
 importatore.
+
 2.
-
-Art. 57
-
-28
 
 Un governo che abbia notificato, in conformità con il paragrafo 1 del presente articolo, che applicherà il presente Accordo quando entrerà in vigore
 oppure a una data specificata, è membro a titolo provvisorio e lo rimane fino
 alla data di deposito del suo strumento di ratifica, accettazione, approvazione
 o adesione.
+
+Art. 57
+
+28
+
+Produzione agricola
+
 Entrata in vigore
 
 1.
@@ -1770,6 +1789,10 @@ almeno il 60 per cento delle importazioni totali indicate nell’allegato B,
 oppure se i medesimi hanno notificato al depositario che applicano il presente Accordo a titolo provvisorio quando entra in vigore. Questi governi
 divengono membri a titolo provvisorio.
 
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
 3.
 
 Se le condizioni di entrata in vigore di cui al paragrafo 1 o al paragrafo 2 del
@@ -1790,11 +1813,7 @@ vale a decorrere dalla data del deposito e, per quanto concerne la notifica di
 applicazione provvisoria, conformemente alle disposizioni del paragrafo 1
 dell’articolo 56.
 
-Acc. internazionale del 2010 sul cacao
-
 Art. 58
-
-0.916.118.1
 
 Riserve
 
@@ -1830,13 +1849,16 @@ Liquidazione dei conti in caso di recesso o di esclusione
 
 In caso di recesso o di esclusione di un membro, il Consiglio procede alla liquidazione dei conti del medesimo. L’Organizzazione conserva le somme già versate da
 detto membro, il quale rimane inoltre obbligato a versare alla stessa tutte le somme
+29
+
+0.916.118.1
+
+Produzione agricola
+
 dovute alla data effettiva del recesso o dell’esclusione; nondimeno, se si tratta di una
 Parte contraente che non può accettare una modifica e che cessa quindi di partecipare all’Accordo a norma del paragrafo 2 dell’articolo 63, il Consiglio può liquidare
 i conti nel modo che gli sembra più appropriato.
 Art. 62
-
-Durata, proroga e cessazione
-
 1.
 
 Il presente Accordo rimane in vigore fino al termine del decimo anno cacao
@@ -1856,9 +1878,6 @@ affinché l’Accordo rinegoziato possa entrare in vigore alla fine del decimo
 anno cacao di cui al paragrafo 1 del presente articolo, o alla fine dell’eventuale periodo di proroga deciso dal Consiglio conformemente al paragrafo 4
 del presente articolo.
 
-29
-
-0.916.118.1
 4.
 
 Il Consiglio può prorogare totalmente o parzialmente il presente Accordo
@@ -1887,25 +1906,28 @@ Tale membro cessa di far parte del presente Accordo a decorrere dall’inizio
 del periodo di proroga.
 
 Art. 63
+1.
 
 30
 
-Agricultura
+Durata, proroga e cessazione
 
 Emendamenti
-
-1.
-
 Il Consiglio può raccomandare alle Parti contraenti una modifica del presente Accordo. La modifica entra in vigore 100 giorni dopo che il depositario ha
 ricevuto le notifiche di accettazione di Parti contraenti che rappresentano
 almeno il 75 per cento dei membri esportatori che detengono almeno
-l’85 per cento dei voti dei membri esportatori e di Parti contraenti che rappresentano almeno il 75 per cento dei membri importatori che detengono
+l’85 per cento dei voti dei membri esportatori e di Parti contraenti che rap-
+
+Acc. internazionale del 2010 sul cacao
+
+0.916.118.1
+
+presentano almeno il 75 per cento dei membri importatori che detengono
 almeno l’85 per cento dei voti dei membri importatori, oppure a una data
 successiva fissata dal Consiglio. Il Consiglio può stabilire un termine entro il
 quale le Parti contraenti devono notificare al depositario l’accettazione della
 modifica. Se, allo scadere del termine, la modifica non è entrata in vigore,
 essa si considera revocata.
-
 2.
 
 I membri a nome dei quali non è stata presentata alcuna notifica di accettazione di una modifica alla data di entrata in vigore della suddetta cessano,
@@ -1920,12 +1942,7 @@ Immediatamente dopo l’adozione di una raccomandazione di modifica, il
 Consiglio trasmette copie della stessa al depositario, a cui fornisce anche le
 informazioni necessarie per stabilire se il numero delle notifiche di accettazione ricevute è sufficiente per l’entrata in vigore della modifica.
 
-Acc. internazionale del 2010 sul cacao
-
-0.916.118.1
-
-Capitolo XVIII:
-Disposizioni supplementari e transitorie
+Capitolo XVIII: Disposizioni supplementari e transitorie
 Art. 64
 
 Fondo di riserva speciale
@@ -1964,20 +1981,27 @@ sono in vigore alla data di entrata in vigore del presente Accordo e per le
 quali non sia precisato che scadono a tale data, rimarranno applicabili salvo
 che non vengano modificate dalle disposizioni del presente Accordo.
 
-Fatto a Ginevra il 25 giugno 2010 nelle lingue araba, cinese, inglese, francese, russa
-e spagnola, tutti i testi facenti ugualmente fede.
-(Seguono le firme)
-
 31
 
 0.916.118.1
 
-Agricultura
+Produzione agricola
+
+Fatto a Ginevra il 25 giugno 2010 nelle lingue araba, cinese, inglese, francese, russa
+e spagnola, tutti i testi facenti ugualmente fede.
+(Seguono le firme)
+
+32
+
+0.916.118.1
+
+Acc. internazionale del 2010 sul cacao
 
 Allegati
-
 Allegato A
-Esportazioni di cacaoa/ calcolate ai fini dell’articolo 57 (entrata in vigore)
+
+Esportazioni di cacaoa/ calcolate ai fini dell’articolo 57
+(entrata in vigore)
 Paese
 
 b/
@@ -2004,12 +2028,12 @@ Camerun
 m
 Ecuador
 m
-m
 Togo
+m
 Papua Nuova Guinea
 m
-Repubblica Dominicana
 m
+Repubblica Dominicana
 Guinea
 Perù
 Brasile
@@ -2038,8 +2062,7 @@ Gabon
 m
 Trinidad e Tobago
 m
-
-32
+Belize
 
 (quota)
 
@@ -2084,10 +2107,10 @@ m
 11 931
 11 178
 12 841 0.40 %
-57 518
-10 558
 –32 512
 11 855 0.37 %
+57 518
+10 558
 11 488
 12 540
 4 688
@@ -2147,6 +2170,7 @@ m
 80
 160
 193
+60
 
 806
 300
@@ -2155,6 +2179,7 @@ m
 218
 99
 195
+30
 
 –100
 1 400
@@ -2163,6 +2188,7 @@ m
 343
 160
 –15
+20
 
 645
 597
@@ -2171,6 +2197,7 @@ m
 214
 140
 124
+37
 
 0.02 %
 0.02 %
@@ -2179,12 +2206,15 @@ m
 0.01 %
 –
 –
+–
+
+33
 
 0.916.118.1
 
-Acc. internazionale del 2010 sul cacao
-
 Paese
+
+Produzione agricola
 
 b/
 
@@ -2199,31 +2229,25 @@ Media su tre anni
 
 (tonnellate)
 
-Belize
 Dominica
 Figi, Isole
 Totale
 
 60
-60
 20
 c/
 
-30
 20
 10
 
 (quota)
 
-20
 0
 10
 
-37
 27
 13
 
-–
 –
 –
 
@@ -2239,6 +2263,8 @@ c/
 m
 –
 
+34
+
 Media su tre anni, 2005/06–2007/08, delle esportazioni nette di cacao in grani, più le
 esportazioni nette di prodotti derivati dal cacao convertite in equivalente di grani di
 cacao per mezzo dei fattori di conversione seguenti: 1,33 per il burro di cacao, 1,18 per
@@ -2251,8 +2277,14 @@ esatta degli elementi.
 Membro dell’Accordo internazionale del 2001 sul cacao, al 9 novembre 2009.
 Quantità nulla, trascurabile o inferiore all’unità utilizzata
 
+0.916.118.1
+
+Acc. internazionale del 2010 sul cacao
+
 Allegato B
-Importazioni di cacaoa/ calcolate ai fini dell’articolo 57 (entrata in vigore)
+
+Importazioni di cacaoa/ calcolate ai fini dell’articolo 57
+(entrata in vigore)
 Paese
 
 b/
@@ -2260,6 +2292,9 @@ b/
 2005/06
 
 2006/07
+
+2007/08
+
 (tonnellate)
 
 Unione europea
@@ -2275,10 +2310,37 @@ Francia
 Germania
 Grecia
 Ungheria
+Irlanda
+Italia
+Lettonia
+Lituania
+Malta
+Olanda
+Polonia
+Portogallo
+Romania
+Slovacchia
+Slovenia
+Spagna
+Svezia
+Regno Unito
+Stati Uniti d’America
+Malaysia
+Russia
+Canada
+Giappone
+Singapore
+Cina
+Svizzera
 
 m
 
-2007/08
+c/
+
+m
+m
+
+m
 
 Media su tre anni
 2005/06–2007/08
@@ -2333,143 +2395,63 @@ Media su tre anni
 10 814
 10 496
 10 625 0.22 %
-
-33
-
-0.916.118.1
-
-Agricultura
-
-Paese
-
-b/
-
-2005/06
-
-2006/07
-
-2007/08
-
-(tonnellate)
-
-Irlanda
-Italia
-Lettonia
-Lituania
-Malta
-Olanda
-Polonia
-Portogallo
-Romania
-Slovacchia
-Slovenia
-Spagna
-Svezia
-Regno Unito
-Stati Uniti d’America
-Malaysia
-Russia
-Canada
-Giappone
-Singapore
-Cina
-Svizzera
-Turchia
-Ucraina
-Australia
-Argentina
-Thailandia
-Filippine
-Messico
-Repubblica di Corea
-Sudafrica
-Iran
-Colombia
-Cile
-India
-Israele
-Nuova Zelanda
-Serbia
-Norvegia
-
-34
-
-c/
-
-m
-m
-
-m
-
-c/
-
-c/
-
-Media su tre anni
-2005/06–2007/08
-(quota)
-
 22 172
-126 949
-2 286
-5 396
-34
-581 459
-103 382
-3 643
-11 791
-15 282
-1 802
-150 239
-15 761
-232 857
-
 19 383
-142 128
-2 540
-4 326
-46
-653 451
-108 275
-4 179
-13 337
-16 200
-2 353
-153 367
-13 517
-234 379
-
 17 218
-156 277
-2 434
-4 522
-81
-681 693
-113 175
-3 926
-12 494
-13 592
-2 185
-172 619
-14 579
-236 635
-
 19 591 0.40 %
+126 949
+142 128
+156 277
 141 785 2.88 %
+2 286
+2 540
+2 434
 2 420 0.05 %
+5 396
+4 326
+4 522
 4 748 0.10 %
+34
+46
+81
 54
 –
+581 459
+653 451
+681 693
 638 868 12.97 %
+103 382
+108 275
+113 175
 108 277 2.20 %
+3 643
+4 179
+3 926
 3 916 0.08 %
+11 791
+13 337
+12 494
 12 541 0.25 %
+15 282
+16 200
+13 592
 15 025 0.30 %
+1 802
+2 353
+2 185
 2 113 0.04 %
+150 239
+153 367
+172 619
 158 742 3.22 %
+15 761
+13 517
+14 579
 14 619 0.30 %
+232 857
+234 379
+236 635
 234 624 4.76 %
-
 822 314
 290 623
 163 637
@@ -2478,23 +2460,6 @@ Media su tre anni
 88 536
 77 942
 74 272
-73 112
-63 408
-52 950
-33 793
-26 737
-18 549
-19 229
-17 079
-15 056
-10 666
-16 828
-13 518
-9 410
-11 437
-11 372
-10 864
-10 694
 
 686 939
 327 825
@@ -2504,23 +2469,6 @@ Media su tre anni
 110 130
 72 532
 81 135
-84 262
-74 344
-55 133
-38 793
-31 246
-21 260
-15 434
-24 454
-17 605
-14 920
-19 306
-15 287
-10 632
-11 908
-12 388
-11 640
-11 512
 
 648 711
 341 462
@@ -2530,23 +2478,6 @@ Media su tre anni
 113 145
 101 671
 90 411
-87 921
-86 741
-52 202
-39 531
-29 432
-21 906
-25 049
-15 972
-16 651
-22 056
-9 806
-15 338
-17 475
-13 721
-11 821
-12 505
-12 238
 
 719 321 14.60 %
 319 970 6.49 %
@@ -2556,29 +2487,14 @@ Media su tre anni
 103 937 2.11 %
 84 048 1.71 %
 81 939 1.66 %
-81 765 1.66 %
-74 831 1.52 %
-53 428 1.08 %
-37 372 0.76 %
-29 138 0.59 %
-20 572 0.42 %
-19 904 0.40 %
-19 168 0.39 %
-16 437 0.33 %
-15 881 0.32 %
-15 313 0.31 %
-14 714 0.30 %
-12 506 0.25 %
-12 355 0.25 %
-11 860 0.24 %
-11 670 0.24 %
-11 481 0.23 %
+
+35
 
 0.916.118.1
 
-Acc. internazionale del 2010 sul cacao
-
 Paese
+
+Produzione agricola
 
 b/
 
@@ -2593,6 +2509,25 @@ Media su tre anni
 
 (tonnellate)
 
+Turchia
+Ucraina
+Australia
+Argentina
+Thailandia
+Filippine
+Messico
+c/
+Repubblica di Corea
+Sudafrica
+Iran
+Colombia
+c/
+Cile
+India
+Israele
+Nuova Zelanda
+Serbia
+Norvegia
 Egitto
 Algeria
 Croazia
@@ -2617,28 +2552,26 @@ Kenia
 Uzbekistan
 Hong Kong, Cina
 Repubblica di Moldavia
-Islanda
-Ex Rep. Jugoslava di
-Macedonia
-Bosnia e Erzegovina
-Cuba
-c/
-Kuwait
-Senegal
-Jamahiriya Araba Libica
-Paraguay
-Albania
-Giamaica
-c/
-Oman
-Zambia
-Zimbabwe
-Santa Lucia
-c/
-Samoa
 
-(quota)
+36
 
+73 112
+63 408
+52 950
+33 793
+26 737
+18 549
+19 229
+17 079
+15 056
+10 666
+16 828
+13 518
+9 410
+11 437
+11 372
+10 864
+10 694
 6 026
 9 062
 8 846
@@ -2662,9 +2595,24 @@ Samoa
 684
 2 018
 700
-863
-628
 
+84 262
+74 344
+55 133
+38 793
+31 246
+21 260
+15 434
+24 454
+17 605
+14 920
+19 306
+15 287
+10 632
+11 908
+12 388
+11 640
+11 512
 10 085
 7 475
 8 904
@@ -2688,9 +2636,26 @@ Samoa
 1 228
 870
 1 043
-1 045
-961
 
+(quota)
+
+87 921
+86 741
+52 202
+39 531
+29 432
+21 906
+25 049
+15 972
+16 651
+22 056
+9 806
+15 338
+17 475
+13 721
+11 821
+12 505
+12 238
 14 036
 12 631
 8 974
@@ -2714,9 +2679,24 @@ Samoa
 1 605
 613
 1 298
-1 061
-1 065
 
+81 765
+74 831
+53 428
+37 372
+29 138
+20 572
+19 904
+19 168
+16 437
+15 881
+15 313
+14 714
+12 506
+12 355
+11 860
+11 670
+11 481
 10 049
 9 723
 8 908
@@ -2740,9 +2720,24 @@ Samoa
 1 172
 1 167
 1 014
-990
-885
 
+1.66 %
+1.52 %
+1.08 %
+0.76 %
+0.59 %
+0.42 %
+0.40 %
+0.39 %
+0.33 %
+0.32 %
+0.31 %
+0.30 %
+0.25 %
+0.25 %
+0.24 %
+0.24 %
+0.23 %
 0.20 %
 0.20 %
 0.18 %
@@ -2766,6 +2761,64 @@ Samoa
 0.02 %
 0.02 %
 0.02 %
+
+0.916.118.1
+
+Acc. internazionale del 2010 sul cacao
+
+Paese
+
+b/
+
+2005/06
+
+2006/07
+
+2007/08
+
+Media su tre anni
+2005/06–2007/08
+
+(tonnellate)
+
+Islanda
+Ex Rep. Jugoslava di
+Macedonia
+Bosnia e Erzegovina
+Cuba
+c/
+Kuwait
+Senegal
+Jamahiriya Araba Libica
+Paraguay
+Albania
+Giamaica
+c/
+Oman
+Zambia
+Zimbabwe
+Santa Lucia
+c/
+Samoa
+Saint Vincent e Grenadine
+Totale
+
+d/
+
+(quota)
+
+863
+628
+
+1 045
+961
+
+1 061
+1 065
+
+990
+885
+
 0.02 %
 0.02 %
 
@@ -2782,6 +2835,7 @@ Samoa
 111
 26
 48
+6
 
 832
 –170
@@ -2796,6 +2850,7 @@ Samoa
 86
 20
 15
+0
 
 947
 107
@@ -2809,6 +2864,7 @@ Samoa
 118
 62
 25
+0
 0
 
 873
@@ -2824,6 +2880,7 @@ Samoa
 86
 24
 21
+2
 
 0.02 %
 0.01 %
@@ -2838,42 +2895,6 @@ Samoa
 –
 –
 –
-
-35
-
-0.916.118.1
-
-Paese
-
-Agricultura
-
-b/
-
-2005/06
-
-2006/07
-
-2007/08
-
-Media su tre anni
-2005/06–2007/08
-
-(tonnellate)
-
-Saint Vincent e Grenadine
-Totale
-
-6
-d/
-
-(quota)
-
-0
-
-0
-
-2
-
 –
 
 4 778 943 5 000 088 5 000 976 4 926 669 100.00 %
@@ -2889,8 +2910,6 @@ d/
 m
 –
 
-36
-
 Media su tre anni, 2005/06–2007/08, delle importazioni nette di cacao in grani, più le
 importazioni nette di prodotti derivati dal cacao convertite in equivalente di grani di
 cacao per mezzo dei fattori di conversione seguenti: 1,33 per il burro di cacao, 1,18 per
@@ -2904,13 +2923,16 @@ esatta degli elementi.
 Membro dell’Accordo internazionale del 2001 sul cacao, al 9 novembre 2009.
 Quantità nulla, trascurabile o inferiore all’unità utilizzata
 
+37
+
 0.916.118.1
 
-Acc. internazionale del 2010 sul cacao
+Produzione agricola
 
 Allegato C
-Paesi produttori che esportano esclusivamente o parzialmente cacao fine
-(«fine» o «flavour»)
+
+Paesi produttori che esportano esclusivamente o parzialmente
+cacao fine («fine» o «flavour»)
 Colombia
 
 Madagascar
@@ -2933,7 +2955,7 @@ São Tomé e Príncipe
 
 Grenada
 
-Trinidad e Tobago
+Trinidad und Tobago
 
 Indonesia
 
@@ -2941,33 +2963,51 @@ Venezuela
 
 Giamaica
 
-Campo d’applicazione dell’Accordo il 23 ottobre 201210
+38
+
+0.916.118.1
+
+Acc. internazionale del 2010 sul cacao
+
+Campo d’applicazione il 9 giugno 201610
 In occasione di una riunione convocata il 19 settembre 2012 a Londra dal Consiglio
 internazionale del cacao, gli Stati e l’Unione europea hanno deciso, conformemente
-all’articolo 57 paragrafo 3, di porre in vigore l’Accordo totalmente e provvisoriamente tra di loro a partire dal 1° ottobre 2012.
+all’articolo 57 paragrafo 3, di porre in vigore l’Accordo totalmente e provvisoriamente tra di loro a partire dal 1° ottobre 2012. È parimenti entrato in vigore interamente e a titolo provvisorio, conformemente all’articolo 57 paragrafo 4, tra ulteriori
+Stati:11
 Membri esportatori:
 
 Membri importatori:
 
+Camerun
 Costa d’Avorio
+Ecuador
+Gabon
+Ghana
+Guinea
+Indonesia
+Madagascar
+Malaysia
+Nicaragua
+Perù
 Repubblica Democratica del Congo
 Repubblica Dominicana
-Gabon
-Guinea
 Togo
 
 Unione europea
 Svizzera
+Russia
 
 10
+11
 
+RU 2012 5859 e 2016 2303.
 Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore
 definitiva dell’Acc.
 
-37
+39
 
 0.916.118.1
 
-38
+40
 
-Agricultura
+Produzione agricola
