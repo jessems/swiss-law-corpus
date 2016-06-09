@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160303-de-pdf-a.pdf"
+version: "2016-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 3. März 2016)
+(Stand am 10. Juni 2016)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
@@ -1304,14 +1304,13 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 3. März 20166
+Geltungsbereich am 10. Juni 20166
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
-
-Beitritt (B)
 
 Ägypten
 Albanien
@@ -1322,12 +1321,15 @@ Bhutan
 Botsuana
 Burkina Faso
 Burundi
+China a
 Côte d’Ivoire
-Dänemarka
+Dänemark b
+Deutschland
 Dominikanische Republik
 Dschibuti
 Europäische Union*
 Fidschi
+Finnland
 Gabun
 Gambia
 Guatemala
@@ -1350,9 +1352,6 @@ Kuba
 Laos
 Lesotho
 Liberia
-Madagaskar
-Malawi
-6
 
 28. Oktober
 2013
@@ -1370,9 +1369,13 @@ Malawi
 2014
 3. Juli
 2014 B
+8. Juni
+2016 B
 24. September 2013
 1. Mai
 2014
+21. April
+2016
 13. November 2014
 1. Oktober
 2015
@@ -1380,6 +1383,8 @@ Malawi
 2014
 24. Oktober
 2012 B
+3. Juni
+2016
 11. November 2011
 3. Juli
 2014 B
@@ -1417,10 +1422,6 @@ Malawi
 12. November 2014 B
 17. August
 2015 B
-3. Juli
-2014
-26. August
-2014 B
 
 12. Oktober
 2014
@@ -1440,10 +1441,13 @@ Malawi
 2014
 12. Oktober
 2014
+6. September 2016
 12. Oktober
 2014
 12. Oktober
 2014
+20. Juli
+2016
 11. Februar
 2015
 30. Dezember 2015
@@ -1451,6 +1455,7 @@ Malawi
 2014
 12. Oktober
 2014
+1. September 2016
 12. Oktober
 2014
 12. Oktober
@@ -1490,26 +1495,26 @@ Malawi
 10. Februar
 2015
 15. November 2015
-12. Oktober
-2014
-24. November 2014
 
-AS 2014 3141 2015 695 3839 und 2016 987. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+6
+
+AS 2014 3141 2015 695 3839, 2016 987 2291. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 25
 
 0.451.432
 
-Vertragsstaaten
-
 Natur- und Heimatschutz
 
+Vertragsstaaten
+
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
-Beitritt (B)
-
+Madagaskar
+Malawi
 Marshallinseln
 Mauretanien
 Mauritius
@@ -1526,8 +1531,10 @@ Panama
 Peru
 Philippinen
 Ruanda
+Sambia
 Samoa
 Schweiz
+Senegal
 Seychellen
 Slowakei
 Spanien
@@ -1536,6 +1543,7 @@ Syrien
 Südafrika
 Tadschikistan
 Togo
+Tschechische Republik
 Uganda
 Ungarn
 Uruguay
@@ -1544,6 +1552,10 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
 
+3. Juli
+2014
+26. August
+2014 B
 10. Oktober
 2014 B
 18. August
@@ -1573,9 +1585,13 @@ Vietnam
 20. März
 2012
 20. Mai
+2016 B
+20. Mai
 2014 B
 11. Juli
 2014
+3. März
+2016
 20. April
 2012
 29. Dezember 2015 B
@@ -1589,6 +1605,8 @@ Vietnam
 2013
 12. September 2013
 10. Februar
+2016
+6. Mai
 2016
 25. Juni
 2014 B
@@ -1604,6 +1622,9 @@ Vietnam
 23. April
 2014 B
 
+12. Oktober
+2014
+24. November 2014
 8. Januar
 2015
 16. November 2015
@@ -1634,10 +1655,14 @@ Vietnam
 28. Dezember 2015
 12. Oktober
 2014
+18. August
+2016
 12. Oktober
 2014
 12. Oktober
 2014
+1. Juni
+2016
 12. Oktober
 2014
 28. März
@@ -1653,6 +1678,8 @@ Vietnam
 12. Oktober
 2014
 10. Mai
+2016
+4. August
 2016
 12. Oktober
 2014
@@ -1672,6 +1699,7 @@ Vietnam
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-a Das Protokoll gilt nicht für Grönland und die Färöer.
+a Das Protokoll gilt nicht für Hongkong und Macao.
+b Das Protokoll gilt nicht für Grönland und die Färöer.
 
 26

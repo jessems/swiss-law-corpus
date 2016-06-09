@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160303-it-pdf-a.pdf"
+version: "2016-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20160610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20160610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20142
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 3 marzo 2016)
+(Stato 10 giugno 2016)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
@@ -1269,7 +1269,7 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 3 marzo 20166
+Campo d’applicazione il 10 giugno 20166
 Stati partecipanti
 
 Ratifica
@@ -1283,21 +1283,25 @@ Botswana
 Burkina Faso
 Burundi
 Cambogia
+Ceca, Repubblica
+Cina a
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa d’Avorio
 Croazia
 Cuba
-Danimarca a
+Danimarca b
 Dominicana, Repubblica
 Egitto
 Emirati Arabi Uniti
 Etiopia
 Figi
 Filippine
+Finlandia
 Gabon
 Gambia
+Germania
 Gibuti
 Giordania
 Guatemala
@@ -1311,10 +1315,6 @@ Kazakistan
 Kenya
 Kirghizistan
 Laos
-Lesotho
-Liberia
-Madagascar
-Malawi
 
 29 gennaio
 22 gennaio
@@ -1324,6 +1324,8 @@ Malawi
 10 gennaio
 3 luglio
 19 gennaio
+6 maggio
+8 giugno
 28 maggio
 14 maggio
 4 febbraio
@@ -1337,8 +1339,10 @@ Malawi
 16 novembre
 24 ottobre
 29 settembre
+3 giugno
 11 novembre
 3 luglio
+21 aprile
 1° ottobre
 10 gennaio
 18 giugno
@@ -1352,10 +1356,6 @@ Malawi
 7 aprile
 15 giugno
 26 settembre
-12 novembre
-17 agosto
-3 luglio
-26 agosto
 
 6
 
@@ -1371,6 +1371,8 @@ Entrata in vigore
 2014
 2014 A
 2015
+2016
+2016 A
 2013 A
 2015
 2015
@@ -1384,8 +1386,10 @@ Entrata in vigore
 2012 A
 2012 A
 2015 A
+2016
 2011
 2014 A
+2016
 2015
 2012
 2014
@@ -1399,10 +1403,6 @@ Entrata in vigore
 2014
 2015 A
 2012 A
-2014 A
-2015 A
-2014
-2014 A
 
 12 ottobre
 12 ottobre
@@ -1412,6 +1412,8 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 19 aprile
+4 agosto
+6 settembre
 12 ottobre
 12 agosto
 5 maggio
@@ -1425,8 +1427,10 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 28 dicembre
+1° settembre
 12 ottobre
 12 ottobre
+20 luglio
 30 dicembre
 12 ottobre
 12 ottobre
@@ -1440,12 +1444,8 @@ Entrata in vigore
 12 ottobre
 13 settembre
 12 ottobre
-10 febbraio
-15 novembre
-12 ottobre
-24 novembre
 
-RU 2014 3141, 2015 695 3839 e 2016 987.
+RU 2014 3141, 2015 695 3839, 2016 987 e 2291.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1457,6 +1457,8 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2015
+2016
+2016
 2014
 2015
 2015
@@ -1470,8 +1472,10 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2015
+2016
 2014
 2014
+2016
 2015
 2014
 2014
@@ -1484,10 +1488,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2015
 2014
 2015
-2014
-2015
-2015
-2014
 2014
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
@@ -1498,6 +1498,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Lesotho
+Liberia
+Madagascar
+Malawi
 Marshall, Isole
 Mauritania
 Maurizio
@@ -1516,6 +1520,7 @@ Regno Unito
 Ruanda
 Samoa
 Seicelle
+Senegal
 Siria
 Slovacchia
 Spagna
@@ -1531,6 +1536,10 @@ Uruguay
 Vanuatu
 Vietnam
 
+12 novembre
+17 agosto
+3 luglio
+26 agosto
 10 ottobre
 18 agosto
 17 dicembre
@@ -1549,6 +1558,7 @@ Vietnam
 20 marzo
 20 maggio
 20 aprile
+3 marzo
 5 aprile
 29 dicembre
 3 giugno
@@ -1569,6 +1579,10 @@ Vietnam
 Entrata in vigore
 
 2014 A
+2015 A
+2014
+2014 A
+2014 A
 2015
 2012 A
 2012
@@ -1586,6 +1600,7 @@ Entrata in vigore
 2012
 2014 A
 2012
+2016
 2013 A
 2015 A
 2014
@@ -1601,6 +1616,10 @@ Entrata in vigore
 2014
 2014 A
 
+10 febbraio
+15 novembre
+12 ottobre
+24 novembre
 8 gennaio
 16 novembre
 12 ottobre
@@ -1619,6 +1638,7 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+1° giugno
 12 ottobre
 28 marzo
 12 ottobre
@@ -1638,22 +1658,12 @@ Entrata in vigore
 2015
 2014
 2014
+2015
+2015
 2014
 2014
 2014
 2014
-2014
-2014
-2014
-2016
-2014
-2014
-2016
-2014
-2014
-2014
-2014
-2016
 2014
 2014
 2014
@@ -1662,22 +1672,55 @@ Entrata in vigore
 2016
 2014
 2014
+2016
+2014
+2014
+2014
+2016
+2014
+2016
 2014
 2014
 2014
 2014
+2014
+2016
+2014
+2014
+2014
+2014
+2014
+2014
+
+25
+
+0.451.432
+
+Protezione della natura e del paesaggio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Zambia
+
+20 maggio
+
+Entrata in vigore
+
+2016 A
+
+18 agosto
+
+2016
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
 possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.
-
-25
-
-0.451.432
+a Il Prot. non si applica a Hong Kong e Macao.
+b Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.
 
 26
-
-Protezione della natura e del paesaggio
