@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2016-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160119-de-pdf-a.pdf"
+version: "2016-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160610-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 19. Januar 2016)
+vom 8. Juni 2012 (Stand am 10. Juni 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -710,7 +710,7 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
 (AS 2015 639).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Massnahmen gegenüber Syrien. V
 
@@ -806,10 +806,13 @@ Anhang 1
 (Art. 2 Abs. 2)
 
 Güter, die zur internen Repression verwendet werden können
+
+26
+27
+
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199826 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199727 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199826 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199727 (GKV) erfasst werden.
 
 2
 
@@ -831,29 +834,19 @@ Barrikaden;
 
 Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
 und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen
-von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich
+Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
 Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
 3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
-a.
-Amatol;
-b.
-Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-c.
-Nitroglykol;
-d.
-Pentaerythrittetranitrat (PETN);
-e.
-Pikrylchlorid;
-f.
-2,4,6-Trinitrotoluol (TNT).
-
-26
-27
-
+a. Amatol;
+b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+c. Nitroglykol;
+d. Pentaerythrittetranitrat (PETN);
+e. Pikrylchlorid;
+f. 2,4,6-Trinitrotoluol (TNT).
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
-www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
 
 13
 
@@ -864,21 +857,22 @@ Aussenhandel
 4
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
-noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
-wie folgt:
+noch besonders konstruiert ist für den Sport oder als Arbeitsschutz, wie
+folgt:
 4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
 4.2 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme,
 Schutzschilde und ballistische Schutzschilde.
 
 5
 
-Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten für
-das Training im Gebrauch von Feuerwaffen und besonders entwickelte Software hierfür.
+Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten
+für das Training im Gebrauch von Feuerwaffen und besonders entwickelte
+Software hierfür.
 
 6
 
-Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren als
-die von den Anhängen 3 und 5 GKV erfassten.
+Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren
+als die von den Anhängen 3 und 5 GKV erfassten.
 
 7
 
@@ -886,71 +880,52 @@ Bandstacheldraht.
 
 8
 
-Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von mehr
-als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von
+mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 
 9
 
 Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
 9.1 Galgen und Fallbeile;
 9.2 elektrische Stühle;
-9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus Stahl
-oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von tödlichen Gasen oder Substanzen;
+9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
+Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung von tödlichen Gasen oder Substanzen;
 9.4 automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen durch Verabreichung einer letalen chemischen Substanz.
 
-10
-
-Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks
-mit einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang
-auszuüben.
-
-11
-
-Güter, konstruiert zur Fesselung von Menschen, wie folgt:
+10 Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks mit
+einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang auszuüben.
+11 Güter, konstruiert zur Fesselung von Menschen, wie folgt:
 11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für
 behinderte Personen konstruiert sind;
-11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand
-einer Schelle zum Aussenrand der anderen Schelle, zwischen 150 und
-280 mm beträgt und die nicht verändert wurden, um körperliche
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle, zwischen 150
+und 280 mm beträgt und die nicht verändert wurden, um körperliche
 Schmerzen oder Leiden zu verursachen.
-11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
-
-12
-
-Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
+Daumenschellen.
+12 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen
-Schutz mitgeführt werden.
-
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
 14
 
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
-13
-
-Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
+13 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
 Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
 wie folgt:
-13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen oder zum Selbstschutz durch Verabreichung oder Verbreitung einer handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1
-des Anhangs 5 GKV erfasst werden.
+13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
+oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
+handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
 Substanz, wenn diese zum persönlichen Schutz mitgeführt werden.
-13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
-(CAS-Nr. 2444-46-4);
+13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA) (CAS-Nr. 2444-46-4);
 13.3 Oleoresin Capsicum (OC) (CAS-Nr. 8023-77-6).
-
-14
-
-Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste
+14 Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste
 aufgeführten Güter.
-
-15
-
-Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
-in dieser Liste aufgeführten Güter.
+15 Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung
+der in dieser Liste aufgeführten Güter.
 
 15
 
@@ -1317,144 +1292,127 @@ Leistung von mehr als 3 MW oder 5000 kVA
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 5
+Anhang 528
 (Art. 6 Abs. 1)
 
-Ausrüstung, Technologie und Software
-zu Überwachungszwecken
-Allgemeiner Hinweis
-Ungeachtet seines Inhalts gilt dieser Anhang nicht für:
-a)
+Ausrüstung, Technologie und Software zu
+Überwachungszwecken
+1. Ausrüstungen
 
-Software, die dazu entwickelt ist, um vom Benutzer ohne umfangreiche Unterstützung durch den Lieferanten installiert zu werden, und die frei erhältlich ist und im Einzelhandel ohne Einschränkungen mittels einer der folgenden Geschäftspraktiken verkauft wird:
-i) Barverkauf,
-ii) Versandverkauf,
-iii) Verkauf über elektronische Medien oder
-iv) Telefonverkauf;
+28
 
-b)
-
-Software, die allgemein zugänglich ist.
-
-«Ausrüstung, Technologie und Software zu Überwachungszwecken» umfasst Folgendes:
-
-A. Liste der Ausrüstungen
 –
 
-Ausrüstung für tiefe Paketinspektion
+Ausrüstung für tiefe Paketinspektion.
 
 –
 
 Netzüberwachungsausrüstung einschliesslich Abhörmanagementausrüstung
-(IMS) und Intelligence-Ausrüstung für Datenverbindungsvorratsspeicherung
+(IMS) und Intelligence-Ausrüstung für Datenverbindungsvorratsspeicherung.
 
 –
 
-Funkfrequenz-Überwachungsausrüstung
+Funkfrequenz-Überwachungsausrüstung.
 
 –
 
-Ausrüstung zum Stören von Funknetzen und der Satellitenkommunikation
+Ausrüstung zum Stören von Funknetzen und der Satellitenkommunikation.
 
 –
 
-Ausrüstung für die Ferneinbringung von Computerviren
+Ausrüstung für die Ferneinbringung von Computerviren.
 
 –
 
-Sprechererkennungs- und Sprecherverarbeitungsausrüstung
+Sprechererkennungs- und Sprecherverarbeitungsausrüstung.
+
+–
+
+Ausrüstung zum Überwachen und Abhören von:
+– IMSI (International Mobile Subscriber Identity): International Mobile
+Subscriber Identity. Eindeutiger Identifizierungscode für jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der SIM-Karte über GSM- und UMTS-Netze ermöglicht.
+– MSISDN (Mobile Subscriber Integrated Services Digital Network
+Number): Nummer zur eindeutigen Identifizierung eines GSM- oder
+UMTS-Netzteilnehmers. Dies ist die Telefonnummer, die der SIMKarte eines Mobiltelefons zugeordnet ist und daher – genauso wie eine
+IMSI – die Identifizierung eines Mobilfunkteilnehmers ermöglicht, aber
+auch der Anrufvermittlung an den Teilnehmer dient.
+– IMEI (International Mobile Equipment Identity): International Mobile
+Equipment Identity. In der Regel eindeutige Nummer zur Identifizierung von GSM-, WCDMA- und IDEN- Mobiltelefonen sowie einiger
+Satellitentelefone. Die Nummer ist zumeist im Batteriefach des Telefons aufgedruckt. Die Überwachung (Abhören) kann mit Hilfe der
+IMEI-Nummer sowie der IMSI und MSISDN erfolgen.
+– TMSI (Temporary Mobile Subscriber Identity): Temporary Mobile
+Subscriber Identity. Kennung, die in der Regel zwischen dem Mobilfunkgerät und dem Netz übertragen wird.
+
+–
+
+Taktische Ausrüstung zum Überwachen und Abhören von SMS (Short Message System), GSM (Global System for Mobile Communications), GPS
+(Global Positioning System), GPRS (General Package Radio Service),
+UMTS (Universal Mobile Telecommunication System), CDMA (Code Division Multiple Access), PSTN (Public Switch Telephone Networks).
+Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 9. Juni 2016, in Kraft seit
+10. Juni 2016 (AS 2016 1779).
 
 25
 
 946.231.172.7
-–
-–
-–
-–
-–
-–
-–
-–
 
 Aussenhandel
 
-IMSI28, MSISDN29, IMEI30 und TMSI31 Abhör- und Überwachungsausrüstung
-Taktische Ausrüstung zum Abhören und zur Überwachung von
-SMS32/GSM33/GPS34/GPRS35/UMTS36/ CDMA37/PSTN38
-Ausrüstung zum Abhören und zur Überwachung von DHCP39/SMTP40 und
-GTP41-Informationen
-Ausrüstung für die Mustererkennung und die Erstellung von Musterprofilen
-Ferngesteuerte Forensikausrüstung
-Ausrüstung für die semantische Verarbeitung
-Entschlüsselungsausrüstung für WEP- und WPA-Schlüssel
-Abhörausrüstung für geschützte und standardisierte Protokolle für die
-Sprachübermittlung über das Internet (VoIP)
+–
 
-B. Software für die Entwicklung, Herstellung oder Verwendung der
-oben in Buchstabe A beschriebenen Ausrüstung.
-C. Technologie für die Entwicklung, Herstellung oder Verwendung der
-oben in Buchstabe A beschriebenen Ausrüstung.
+Ausrüstung zum Überwachen und Abhören von DHCP (Dynamic Host Configuration Protocol), SMTP (Simple Mail Transfer Protocol) und GTP
+(GPRS Tunneling Protocol).
+
+–
+
+Ausrüstung für die Mustererkennung und die Erstellung von Musterprofilen.
+
+–
+
+Ferngesteuerte Forensikausrüstung.
+
+–
+
+Ausrüstung für die semantische Verarbeitung.
+
+–
+
+Entschlüsselungsausrüstung für WEP- und WPA-Schlüssel.
+
+–
+
+Abhörausrüstung für geschützte und standardisierte Protokolle für die
+Sprachübermittlung über das Internet (VoIP).
+
+2. Software für die Entwicklung, Herstellung oder Verwendung der
+Ausrüstung nach Ziffer 1
+3. Technologie für die Entwicklung, Herstellung oder Verwendung der
+Ausrüstung nach Ziffer 1
 Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
 insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
 Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
+Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
+von Gesprächsinhalten oder Netzdaten.
 
-28
-
-29
-
-30
-
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
+4. Ausnahmen
+Ausgenommen von den Ziffern 1–3 ist:
 
 26
 
-IMSI: International Mobile Subscriber Identity. Eindeutiger Identifizierungscode für
-jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der
-SIM-Karte über GSM- und UMTS-Netze ermöglicht.
-MSISDN: Mobile Subscriber Integrated Services Digital Network Number. Nummer zur
-eindeutigen Identifizierung eines GSM- oder UMTS-Netzteilnehmers. Dies ist die Telefonnummer, die der SIM-Karte eines Mobiltelefons zugeordnet ist und daher – genauso
-wie eine IMSI – die Identifizierung eines Mobilfunkteilnehmers ermöglicht, aber auch der
-Anrufvermittlung an den Teilnehmer dient.
-IMEI: International Mobile Equipment Identity. In der Regel eindeutige Nummer zur
-Identifizierung von GSM-, WCDMA- und IDEN- Mobiltelefonen sowie einiger Satellitentelefone. Die Nummer ist zumeist im Batteriefach des Telefons aufgedruckt. Die
-Überwachung (Abhören) kann mit Hilfe der IMEI-Nummer sowie der IMSI und
-MSISDN erfolgen.
-TMSI: Temporary Mobile Subscriber Identity. Kennung, die in der Regel zwischen dem
-Mobilfunkgerät und dem Netz übertragen wird.
-SMS: Short Message System
-GSM: Global System for Mobile Communications
-GPS: Global Positioning System
-GPRS: General Package Radio Service
-UMTS: Universal Mobile Telecommunication System
-CDMA: Code Division Multiple Access
-PSTN: Public Switch Telephone Networks
-DHCP: Dynamic Host Configuration Protocol
-SMTP: Simple Mail Transfer Protocol
-GTP: GPRS Tunneling Protocol
+a.
+
+Software, die dazu entwickelt ist, um vom Benutzer ohne umfangreiche Unterstützung durch den Lieferanten installiert zu werden, und die frei erhältlich ist und im Einzelhandel ohne Einschränkungen mittels einer der folgenden Geschäftspraktiken verkauft wird:
+1. Barverkauf,
+2. Versandverkauf,
+3. Verkauf über elektronische Medien, oder
+4. Telefonverkauf; oder
+
+b.
+
+Software, die allgemein zugänglich ist.
 
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-
-Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
-von Gesprächsinhalten oder Netzdaten.
-
-27
-
-946.231.172.7
-
-Aussenhandel
-
 Anhang 6
 (Art. 8)
 
@@ -1498,12 +1456,13 @@ Abfälle und Schrott, von Edelmetallen oder Edelmetallplattierungen; andere Abf�
 Edelmetallverbindungen enthaltend, wie sie hauptsächlich
 zur Wiedergewinnung von Edelmetallen verwendet werden.
 
-28
-
-Massnahmen gegenüber Syrien. V
+27
 
 946.231.172.7
-Anhang 742
+
+Aussenhandel
+
+Anhang 729
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -1511,20 +1470,19 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-42
-
-Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2013 255 583
-1369 3675, 2014 1891 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267).
-Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
-
 29
 
+28
+
+Der Anhang wird in der AS nicht veröffentlicht (AS 2013 255 583 1369 3675, 2014 1891
+2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779). Der Text kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+
+Massnahmen gegenüber Syrien. V
+
 946.231.172.7
-
-Aussenhandel
-
-Anhang 843
+Anhang 830
 (Art. 9)
 
 Luxusgüter
@@ -1577,9 +1535,9 @@ ex 7118 90
 7114, ex 7115,
 ex 8214, ex 8215,
 ex 9370
-
-43
-
+6911 10 00,
+ex 6912 00 30,
+ex 6912 00 50
 30
 
 Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
@@ -1596,23 +1554,20 @@ Perlen, Edel- und Schmucksteine, Artikel aus Perlen, Gold- und Silberschmiedewar
 Münzen und Banknoten, ausgenommen gesetzliche Zahlungsmittel
 Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder
 plattierte Bestecke
+Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 16. Juli 2012, in Kraft seit
 18. Juli 2012 (AS 2012 4061).
 
-Massnahmen gegenüber Syrien. V
+29
 
 946.231.172.7
+
+Aussenhandel
 
 Zolltarif-Nr.
 
 Bezeichnung
-
-6911 10 00,
-ex 6912 00 30,
-ex 6912 00 50
-
-Geschirr aus Porzellan, Steingut oder feinen Erden mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
 ex 7009 91 00,
 ex 7009 92 00,
@@ -1658,10 +1613,6 @@ Fr. 250.–/Stück
 
 97
 
-Kunstgegenstände, Sammlungsstücke und Antiquitäten
-Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
-Verkaufspreis von mehr als Fr. 600.–/Stück
-
 ex 4015 19 00,
 ex 4015 90 00,
 ex 6112 20 00,
@@ -1675,6 +1626,11 @@ ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
 ex 6210 50 00,
+ex 6211 11 00,
+ex 6211 12 00,
+ex 6211 20,
+
+30
 
 Fahrzeuge für Luft-, Strassen- oder Wasserverkehr sowie Teile und
 Zubehör dazu; im Falle neuer Fahrzeuge: mit einem Verkaufspreis von
@@ -1684,15 +1640,14 @@ Verkaufspreis von mehr als Fr. 20 000.–
 Uhren und Teile davon mit einem Verkaufspreis von mehr als
 Fr. 1000.–/Stück
 
-31
+Kunstgegenstände, Sammlungsstücke und Antiquitäten
+Sportartikel und -ausrüstung für Ski-, Golf- und Wassersport mit einem
+Verkaufspreis von mehr als Fr. 600.–/Stück
 
-946.231.172.7
+Massnahmen gegenüber Syrien. V
 
 Zolltarif-Nr.
 
-ex 6211 11 00,
-ex 6211 12 00,
-ex 6211 20,
 ex 6211 32 90,
 ex 6211 33 90,
 ex 6211 39 00,
@@ -1719,9 +1674,7 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-32
-
-Aussenhandel
+946.231.172.7
 
 Bezeichnung
 
@@ -1729,10 +1682,13 @@ Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen
 (z.B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten
 betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
-Massnahmen gegenüber Syrien. V
+31
 
 946.231.172.7
-Anhang 944
+
+Aussenhandel
+
+Anhang 931
 (Art. 9a Abs. 1)
 
 Kulturgüter
@@ -1802,20 +1758,21 @@ gedruckte Landkarten, die älter als 200 Jahre sind;
 Archive aller Art, mit Archivalien, die älter als 50 Jahre sind, auf allen
 Trägern;
 
-44
+31
+
+32
 
 Eingefügt durch Ziff. II der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
 (AS 2015 45).
 
-33
+Massnahmen gegenüber Syrien. V
 
-946.231.172.7
 13.
 
 a.
 b.
 
-Aussenhandel
+946.231.172.7
 
 Sammlungen und Einzelexemplare aus zoologischen, botanischen,
 mineralogischen oder anatomischen Sammlungen,
@@ -1845,12 +1802,13 @@ a. zwischen 50 und 100 Jahre alte Antiquitäten:
 – Waffen
 b. mehr als 100 Jahre alte Antiquitäten.
 
-34
-
-Massnahmen gegenüber Syrien. V
+33
 
 946.231.172.7
-Anhang 1045
+
+Aussenhandel
+
+Anhang 1032
 (Art. 4a)
 
 Flugturbinenkraftstoffe und Kraftstoffzusätze
@@ -1896,7 +1854,9 @@ Mineralien von mindestens 70 GHT).
 3811 29 00
 3811 90 90
 
-45
+32
+
+34
 
 Antioxidationsmittel
 Antioxidationsmittel, die in Kraftstoffzusätzen für Schmieröle
@@ -1921,9 +1881,7 @@ Mineralöle verwendete Flüssigkeiten.
 Eingefügt durch Ziff. II der V vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
 (AS 2015 639).
 
-35
-
-946.231.172.7
+Massnahmen gegenüber Syrien. V
 
 Ziff.
 
@@ -1947,9 +1905,7 @@ Zolltarifnummer
 3811 29 00
 3811 90 90
 
-36
-
-Aussenhandel
+946.231.172.7
 
 Beschreibung
 
@@ -1978,3 +1934,11 @@ Schmierölen:
 – Erdöl enthaltend;
 – andere;
 Frostschutzmittel für Treibstoffanlagen für andere, zu denselben Zwecken wie Mineralöle verwendete Flüssigkeiten.
+
+35
+
+946.231.172.7
+
+36
+
+Aussenhandel

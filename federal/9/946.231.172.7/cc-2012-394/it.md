@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2016-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160119-it-pdf-a.pdf"
+version: "2016-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 19 gennaio 2016)
+dell’8 giugno 2012 (Stato 10 giugno 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -703,8 +703,8 @@ averi e delle risorse economiche bloccati.
 10
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
-gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
 (RU 2015 45).
 
@@ -803,8 +803,9 @@ f. 2,4,6 trinitrotoluene (TNT).
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
-www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
-Prodotti industriali > Leggi ed elenchi dei beni)
+www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
+all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
+dei beni.
 
 12
 
@@ -1274,168 +1275,143 @@ o 5 000 kVA
 
 Commercio con l’estero
 
-Allegato 5
+Allegato 528
 (art. 6 cpv. 1)
 
-Attrezzature, tecnologie e software impiegati a scopo di
-sorveglianza
-Nota generale
-Nonostante il disposto del presente allegato, quest’ultimo non si applica a:
-a)
+Attrezzature, tecnologie e software impiegati a scopo
+di sorveglianza
+1. Elenco delle apparecchiature
 
-software che sono progettati per essere installati dall’utilizzatore senza ulteriore significativa assistenza da parte del fornitore e che sono generalmente
-disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei
-punti di vendita al dettaglio, in uno dei seguenti modi:
-i) in contanti;
-ii) per corrispondenza;
-iii) per transazione elettronica; o
-iv) su ordinazione telefonica; o
-
-b)
-
-software che sono di pubblico dominio.
-
-Per «apparecchiature, tecnologie e software» impiegati a scopo di sorveglianza si
-intende quanto segue:
-
-A. Elenco delle apparecchiature
+28
 
 24
 
 –
 
-apparecchiature per l’ispezione approfondita di pacchetti;
+Apparecchiature per l’ispezione approfondita di pacchetti.
 
 –
 
-apparecchiature per la sorveglianza delle reti, incluse le apparecchiature per
-la gestione delle intercettazioni (IMS) e le apparecchiature di link intelligence per la conservazione dei dati;
+Apparecchiature per la sorveglianza delle reti, incluse le apparecchiature per
+la gestione delle intercettazioni (IMS) e le apparecchiature di link intelligence per la conservazione dei dati.
 
 –
 
-apparecchiature per la sorveglianza delle radiofrequenze;
+Apparecchiature per la sorveglianza delle radiofrequenze.
 
 –
 
-apparecchiature per interferenza nelle reti radio e nelle comunicazioni satellitari;
+Apparecchiature per interferenza nelle reti radio e nelle comunicazioni
+satellitari.
 
 –
 
-apparecchiature per la propagazione a distanza di virus informatici;
+Apparecchiature per la propagazione a distanza di virus informatici.
 
 –
 
-apparecchiature per riconoscimento/trattamento vocale;
+Apparecchiature per riconoscimento/trattamento vocale.
+
+–
+
+Apparecchiature per intercettazione e controllo di:
+– IMSI (International Mobile Subscriber Identity): identità utente mobile
+internazionale. Codice di identificazione unico per ciascun dispositivo
+di telefonia mobile, integrato nella carta SIM, che consente di identificare quest’ultima tramite le reti GSM e UMTS.
+– MSISDN (Mobile Subscriber Integrated Services Digital Network
+Number): numero di rete digitale integrata nei servizi dell’abbonato
+mobile. Numero unico per l’identificazione di un abbonamento ad una
+rete mobile GSM o UMTS. In altri termini, è il numero di telefono
+attribuito alla carta SIM di un telefono mobile e pertanto identifica un
+abbonato mobile nonché l’IMSI, ma per instradare le chiamate tramite
+l’abbonato.
+– IMEI (International Mobile Equipment Identity): identificatore internazionale apparecchiature mobili). Numero, solitamente unico, che permette di identificare i telefoni mobili GSM, WCDMA e IDEN- e alcuni
+telefoni satellitari. Di solito si trova stampato all’interno dello scomparto della batteria del telefono. L’intercettazione (telefonica) può essere
+specificata mediante il suo numero IMEI nonché l’IMSI e l’MSISDN.
+– TMSI (Temporary Mobile Subscriber Identity): identità utente mobile
+temporanea. Identità più comunemente trasmessa tra telefono mobile e
+rete.
+
+–
+
+Apparecchiature per intercettazione e controllo tattici SMS (Short Message
+System: servizio di messaggi brevi), GSM (Global System for Mobile
+Communications: sistema mondiale di comunicazioni mobili, GPS (Global
+Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 9 giu. 2016, in vigore dal
+10 giu. 2016 (RU 2016 1779).
 
 Provvedimenti nei confronti della Siria. O
 
-28
-
-29
-
-30
-
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-
 946.231.172.7
 
+Positioning System: sistema di localizzazione globale via satellite), GPRS
+(General Package Radio Service: sistema di trasmissione radio a pacchetto),
+UMTS (Universal Mobile Telecommunication System: sistema universale di
+comunicazioni mobili), CDMA (Code Division Multiple Access: accesso
+multiplo a divisione di codice), PSTN (Public Switch Telephone Networks:
+rete telefonica pubblica commutata).
 –
 
-apparecchiature per intercettazione e controllo IMSI28, MSISDN29, IMEI30
-und TMSI31;
-
-–
-
-apparecchiature per intercettazione e controllo tattici SMS32/GSM33/
-GPS34/GPRS35/UMTS36/ CDMA37/PSTN38;
-
-–
-
-apparecchiature per intercettazione e controllo di informazioni DHCP39/
-SMTP40 und GTP41;
+Apparecchiature per intercettazione e controllo di informazioni DHCP
+(Dinamyc Host Configuration Protocol: protocollo di configurazione dinamica tramite host), SMTP (Simple Mail Transfer Protocol: protocollo semplice per il trasferimento di posta) und GTP (GPRS Tunneling Protocol:
+protocollo di tunneling per il GPRS).
 
 –
 
-apparecchiature per riconoscimento e analisi morfologici;
+Apparecchiature per riconoscimento e analisi morfologici.
 
 –
 
-apparecchiature telecomandate per indagini forensi;
+Apparecchiature telecomandate per indagini forensi.
 
 –
 
-apparecchiature per motori di trattamento semantico;
+Apparecchiature per motori di trattamento semantico.
 
 –
 
-apparecchiature per la violazione di codici WEP e WPA;
+Apparecchiature per la violazione di codici WEP e WPA.
 
 –
 
-apparecchiature per l’intercettazione di protocollo VoIP proprietario e standard.
+Apparecchiature per l’intercettazione di protocollo VoIP proprietario e
+standard.
 
-IMSI è la sigla di «International Mobile Subscriber Identity» (identità utente mobile
-internazionale). Si tratta di un codice di identificazione unico per ciascun dispositivo di
-telefonia mobile, che è integrato nella carta SIM e consente di identificare quest’ultima
-tramite le reti GSM e UMTS.
-MSISDN è la sigla di «Mobile Subscriber Integrated Services Digital Network Number»
-(numero di rete digitale integrata nei servizi dell’abbonato mobile). È un numero unico
-per l’identificazione di un abbonamento ad una rete mobile GSM o UMTS. In altri
-termini, è il numero di telefono attribuito alla carta SIM di un telefono mobile e pertanto
-identifica un abbonato mobile nonché l’IMSI, ma per instradare le chiamate tramite
-l’abbonato.
-IMEI è la sigla di «International Mobile Equipment Identity» (identificatore internazionale apparecchiature mobili). È un numero, solitamente unico, che permette di identificare i telefoni mobili GSM, WCDMA e IDEN- e alcuni telefoni satellitari. Di solito si
-trova stampato all’interno dello scomparto della batteria del telefono. L’intercettazione
-(telefonica) può essere specificata mediante il suo numero IMEI nonché l’IMSI e
-l’MSISDN.
-TMSI è la sigla di «Temporary Mobile Subscriber Identity» (identità utente mobile
-temporanea). Si tratta dell’identità più comunemente trasmessa tra telefono mobile e rete.
-SMS è la sigla di «Short Message System» (servizio di messaggi brevi).
-GSM è la sigla di «Global System for Mobile Communications» (sistema mondiale di
-comunicazioni mobili).
-GPS è la sigla di «Global Positioning System» (sistema di localizzazione globale via
-satellite).
-GPRS è la sigla di «General Package Radio Service» (sistema di trasmissione radio a
-pacchetto).
-UMTS è la sigla di «Universal Mobile Telecommunication System» (sistema universale
-di comunicazioni mobili).
-CDMA è la sigla di «Code Division Multiple Access» (accesso multiplo a divisione di
-codice).
-PSTN è la sigla di «Public Switch Telephone Networks» (rete telefonica pubblica
-commutata).
-DHCP è la sigla di «Dinamyc Host Configuration Protocol» (protocollo di configurazione dinamica tramite host).
-SMTP è la sigla di «Simple Mail Transfer Protocol» (protocollo semplice per il trasferimento di posta).
-GTP è la sigla di «GPRS Tunneling Protocol» (protocollo di tunneling per il GPRS).
-
-25
-
-946.231.172.7
-
-Commercio con l’estero
-
-B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
-delle apparecchiature specificate sopra in A.
-C. «Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione»
-delle apparecchiature specificate sopra in A.
-Le apparecchiature, tecnologie e i software di queste categorie rientrano nell’ambito
-di applicazione del presente allegato nella misura in cui rispondono alla descrizione
-generale di «sistemi di intercettazione e controllo di Internet e delle comunicazioni
-telefoniche e satellitari».
+2. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
+delle apparecchiature di cui al numero 1
+3. «Tecnologie» per lo «sviluppo», la «produzione» o l’«utilizzazione»
+delle apparecchiature di cui al numero 1
+Le apparecchiature, le tecnologie e i software di queste categorie rientrano
+nell’ambito di applicazione del presente allegato nella misura in cui rispondono alla
+descrizione generale di «sistemi di intercettazione e controllo di Internet e delle
+comunicazioni telefoniche e satellitari».
 Ai fini del presente allegato, per «controllo» si intende l’acquisizione, l’estrazione,
 la decodificazione, la registrazione, il trattamento, l’analisi e l’archiviazione del
 contenuto di una chiamata o dei dati della rete.
 
+4. Eccezioni
+Sono esclusi dalle disposizioni dei numeri 1–3:
+a.
+
+software che sono progettati per essere installati dall’utilizzatore senza
+ulteriore significativa assistenza da parte del fornitore e che sono generalmente disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei punti di vendita al dettaglio, in uno dei seguenti modi:
+1. in contanti,
+2. per corrispondenza,
+25
+
+946.231.172.7
+3.
+4.
+b.
+
 26
+
+per transazione elettronica, o
+su ordinazione telefonica; o
+
+software che sono di pubblico dominio.
+
+Commercio con l’estero
 
 Provvedimenti nei confronti della Siria. O
 
@@ -1489,27 +1465,28 @@ principalmente per il recupero dei metalli preziosi.
 
 Commercio con l’estero
 
-Allegato 742
+Allegato 729
 (art. 10 cpv. 1, 17 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di entrata e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-42
+29
 
 28
 
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2013 255 583 1369 3675, 2014
-1891 2477 2941 4699, 2015 807 987 1681 2081 2227 e 2016 267). È possibile ordinare il
-contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni/Embarghi.
+L’all. non é pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
+4699, 2015 807 987 1681 2081 2227, 2016 267 e 1779). È possibile ordinare il contenuto
+dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
+all’esportazione e sanzioni > Sanzioni/Embarghi.
 
 Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-Allegato 843
+Allegato 830
 (art. 9)
 
 Beni di lusso
@@ -1519,13 +1496,27 @@ doganale:
 Designazione delle merci
 
 0101 21 00
+
+Cavalli di razza pura
+
 ex 1604 31 00,
 ex 1604 32 00
+
+Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i
+prezzi di vendita sono superiori a 25 CHF per 100 grammi
+
 2003 90 10
+
+Tartufi
+
 ex 2204 21 bis
 ex 2204 29,
 ex 2208, ex 2205
 ex 2402 10 00
+
+Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
+prezzo di vendita è superiore a 65 CHF per litro
+
 ex 3303 00 10,
 ex 3303 00 90,
 ex 3304,
@@ -1541,8 +1532,8 @@ ex 6403, ex 6404,
 ex 6405, ex 6504,
 ex 6605 00,
 ex 6506 99,
-ex 6601 91 00
-ex 6601 99,,
+ex 6601 91 00,
+ex 6601 99,
 ex 6602 00 00
 7101, 7102, 7103,
 7104 20, 7104 90,
@@ -1556,18 +1547,8 @@ ex 7118 90
 7114, ex 7115,
 ex 8214, ex 8215,
 ex 9370
-6911 10 00,
-ex 6912 00 30,
-ex 6912 00 50
 
-Cavalli di razza pura
-Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i
-prezzi di vendita sono superiori a 25 CHF per 100 grammi
-Tartufi
-Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
-prezzo di vendita è superiore a 65 CHF per litro
-
-43
+30
 
 Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
 Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a
@@ -1584,8 +1565,6 @@ oreficeria
 Monete e banconote non aventi corso legale
 Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli
 preziosi
-Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
-unitario di vendita è superiore a 600 CHF
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal
 18 lug. 2012 (RU 2012 4061).
@@ -1600,6 +1579,13 @@ Voce di tariffa
 doganale:
 
 Designazione delle merci
+
+6911 10 00,
+ex 6912 00 30,
+ex 6912 00 50
+
+Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
+unitario di vendita è superiore a 600 CHF
 
 ex 7009 91 00,
 ex 7009 92 00,
@@ -1642,7 +1628,17 @@ ex 9113, ex 9114
 
 Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a 250 CHF
 
+Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
+loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
+superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
+sono superiori a 20 000 CHF
+
+Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
+1000 CHF
+
 97
+
+Oggetti d’arte, da collezione o di antichità
 
 ex 4015 19 00,
 ex 4015 90 00,
@@ -1655,29 +1651,20 @@ ex 6113 00,
 ex 6114,
 ex 6210 20 00,
 ex 6210 30 00,
-ex 6210 40 00,
-ex 6210 50 00,
-ex 6211 11 00,
-ex 6211 12 00,
+
+Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
 
 30
-
-Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
-loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
-superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
-sono superiori a 20 000 CHF
-
-Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
-1000 CHF
-
-Oggetti d’arte, da collezione o di antichità
-Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
 
 Provvedimenti nei confronti della Siria. O
 
 Voce di tariffa
 doganale:
 
+ex 6210 40 00,
+ex 6210 50 00,
+ex 6211 11 00,
+ex 6211 12 00,
 ex 6211 20,
 ex 6211 32 90,
 ex 6211 33 90,
@@ -1719,7 +1706,7 @@ di vendita è superiore a 600 CHF
 
 Commercio con l’estero
 
-Allegato 944
+Allegato 931
 (art. 9a cpv. 1)
 
 Beni culturali
@@ -1791,7 +1778,7 @@ Archivi di qualsiasi natura e supporto, comprendenti elementi aventi più di
 a.
 b.
 
-44
+31
 
 32
 
@@ -1835,7 +1822,7 @@ b. aventi più di 100 anni.
 
 Commercio con l’estero
 
-Allegato 1045
+Allegato 1032
 (art. 4a)
 
 Carboturbi e additivi per carburanti
@@ -1882,7 +1869,7 @@ di minerali bituminosi).
 3811 29 00
 3811 90 90
 
-45
+32
 
 34
 
