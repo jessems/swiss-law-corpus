@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2016-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160119-fr-pdf-a.pdf"
+version: "2016-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20160610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20160610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 19 janvier 2016)
+du 8 juin 2012 (Etat le 10 juin 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -723,7 +723,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 2
 Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015
 (RO 2015 639).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 Mesures à l’encontre de la Syrie. O
@@ -888,8 +888,9 @@ f. 2,4,6-trinitrotoluène (TNT).
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels > Bases légales et listes des biens.
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases
+légales et listes des biens.
 
 13
 
@@ -1386,31 +1387,15 @@ Tous moteurs et machines génératrices électriques d’une puissance excédant
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 5
+Annexe 528
 (art. 6, al. 1)
 
 Equipements, technologies et logiciels destinés à être utilisés
 pour la surveillance
-Note générale
-Nonobstant son contenu, la présente annexe ne s’applique pas aux:
-a)
+1. Liste des équipements
 
-logiciels qui sont conçus pour être installés par l’utilisateur sans assistance
-ultérieure importante de la part du fournisseur et qui sont couramment à la
-disposition du public en étant vendus directement sur stock à des points de
-vente au détail, sans restriction, que cette vente soit effectuée:
-i) en magasin,
-ii) par correspondance,
-iii) par transaction électronique, ou
-iv) par téléphone;
+28
 
-b)
-
-logiciels qui se trouvent dans le domaine public.
-
-Les «équipements, technologies et logiciels» visés à l’art. 6 sont les suivants:
-
-A. Liste des équipements
 –
 
 Equipements d’inspection approfondie des paquets.
@@ -1435,47 +1420,50 @@ Equipements d’infection à distance.
 
 Equipements de reconnaissance et de traitement de la voix.
 
+–
+
+Equipements d’interception et de surveillance de:
+– IMSI (International Mobile Subscriber Identity): identité internationale
+d’abonné mobile. C’est le code d’identification unique de chaque appareil téléphonique mobile, qui est intégré dans la carte SIM et permet
+d’identifier celle-ci via les réseaux GSM et UMTS.
+– MSISDN (Mobile Subscriber Integrated Services Digital Network
+Number): numéro de réseau numérique à intégration de services de
+l’abonné mobile. C’est un numéro identifiant de façon unique un abonnement à un réseau mobile GSM ou UMTS. Pour simplifier, c’est le
+numéro de téléphone attribué à la carte SIM d’un téléphone mobile, qui
+identifie donc un abonné mobile aussi bien que l’IMSI, mais dont le but
+est de permettre l’acheminement des appels.
+– IMEI (International Mobile Equipment Identity): identité internationale
+de l’équipement mobile. C’est un numéro, d’ordinaire unique, permettant d’identifier les téléphones mobiles GSM, WCDMA et IDEN, ainsi
+que certains téléphones satellitaires. Il est généralement imprimé à
+l’intérieur du compartiment de la batterie du téléphone. L’interception
+(écoute téléphonique) peut être spécifiée au moyen du numéro IMEI,
+ainsi que par l’IMSI et le MSISDN.
+– TMSI (Temporary Mobile Subscriber Identity): identité temporaire
+d’abonné mobile. C’est l’identité qui est la plus communément transmise entre le téléphone mobile et le réseau.
+
+–
+
+Equipements tactiques d’interception et de surveillancede: SMS (Short Message System; service de messages courts), GSM (Global System for Mobile
+Communications; système mondial de communications mobiles), GPS (Global Positioning System; système de positionnement à capacité globale),
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 9 juin 2016, en vigueur depuis le
+10 juin 2016 (RO 2016 1779).
+
 25
 
 946.231.172.7
 
-28
-
-29
-
-30
-
-31
-
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-
-26
-
 Commerce extérieur
 
+GPRS (General Package Radio Service; service général de radiocommunication par paquets), UMTS (Universal Mobile Telecommunication System;
+système universel de télécommunications mobiles), CDMA (Code Division
+Multiple Access; accès multiple par différence de code), PSTN (Public
+Switch Telephone Network; réseau téléphonique public commuté).
 –
 
-Equipements d’interception et de surveillance IMSI28, MSISDN29, IMEI30 et
-TMSI31.
-
-–
-
-Equipements tactiques d’interception et de surveillance
-SMS32/GSM33/GPS34/GPRS35/UMTS36/CDMA37/PSTN38.
-
-–
-
-Equipements d’interception et de surveillance de données DHCP39/SMTP40
-et GTP41.
+Equipements d’interception et de surveillance de données de DHCP (Dynamic Host Configuration Protocol; protocole de configuration dynamique
+d’hôte), SMTP (Simple Mail Transfer Protocol; protocole de transfert de
+courrier simple) et GTP (GPRS Tunneling Protocol; protocole tunnel
+GPRS).
 
 –
 
@@ -1497,52 +1485,39 @@ Equipements de violation de codes WEP et WPA.
 
 Equipements d’interception pour les protocoles VoIP propriétaires ou standard.
 
-IMSI est le sigle de «International Mobile Subscriber Identity» (identité internationale
-d’abonné mobile). C’est le code d’identification unique de chaque appareil téléphonique
-mobile, qui est intégré dans la carte SIM et permet d’identifier celle-ci via les réseaux
-GSM et UMTS.
-MSISDN est le sigle de «Mobile Subscriber Integrated Services Digital Network Number» (numéro de réseau numérique à intégration de services de l’abonné mobile). C’est un
-numéro identifiant de façon unique un abonnement à un réseau mobile GSM ou UMTS.
-Pour simplifier, c’est le numéro de téléphone attribué à la carte SIM d’un téléphone mobile, qui identifie donc un abonné mobile aussi bien que l’IMSI, mais dont le but est de
-permettre l’acheminement des appels.
-IMEI est le sigle de «International Mobile Equipment Identity» (identité internationale de
-l’équipement mobile). C’est un numéro, d’ordinaire unique, permettant d’identifier les téléphones mobiles GSM, WCDMA et IDEN, ainsi que certains téléphones satellitaires. Il
-est généralement imprimé à l’intérieur du compartiment de la batterie du téléphone.
-L’interception (écoute téléphonique) peut être spécifiée au moyen du numéro IMEI, ainsi
-que par l’IMSI et le MSISDN.
-TMSI est le sigle de «Temporary Mobile Subscriber Identity» (identité temporaire
-d’abonné mobile). C’est l’identité qui est la plus communément transmise entre le téléphone mobile et le réseau.
-SMS est le sigle de «Short Message System» (service de messages courts).
-GSM est le sigle de «Global System for Mobile Communications » (système mondial de
-communications mobiles).
-GPS est le sigle de «Global Positioning System» (système de positionnement à capacité
-globale).
-GPRS est le sigle de «General Package Radio Service» (service général de radiocommunication par paquets).
-UMTS est le sigle de «Universal Mobile Telecommunication System» (système universel
-de télécommunications mobiles).
-CDMA est le sigle de «Code Division Multiple Access» (accès multiple par différence de
-code).
-PSTN est le sigle de «Public Switch Telephone Network» (réseau téléphonique public
-commuté).
-DHCP est le sigle de «Dynamic Host Configuration Protocol» (protocole de configuration dynamique d’hôte).
-SMTP est le sigle de «Simple Mail Transfer Protocol» (protocole de transfert de courrier
-simple).
-GTP est le sigle de «GPRS Tunneling Protocol» (protocole tunnel GPRS).
-
-Mesures à l’encontre de la Syrie. O
-
-946.231.172.7
-
-B. «Logiciels» pour le «développement», la «production» ou
-l’«utilisation» de l’équipement spécifié au point A.
-C. «Technologies» pour le «développement», la «production» ou
-l’«utilisation» de l’équipement spécifié au point A.
+2. Logiciels pour le développement, la production ou l’utilisation des
+équipements selon ch. 1
+3. Technologies pour le développement, la production ou l’utilisation
+des équipements selon ch. 1
 Les équipements, technologies et logiciels figurant dans ces catégories entrent dans
 le champ d’application de la présente annexe uniquement s’ils sont couverts par la
 description générale des «systèmes d’interception et de surveillance des communications téléphoniques, satellitaires et par Internet».
-Aux fins de la présente annexe, on entend par «surveillance», l’acquisition,
-l’extraction, le décodage, l’enregistrement, le traitement, l’analyse et l’archivage du
-contenu d’appels ou de données relatives à un réseau.
+Aux fins de la présente annexe, on entend par «surveillance», l’acquisition, l’extraction, le décodage, l’enregistrement, le traitement, l’analyse et l’archivage du contenu
+d’appels ou de données relatives à un réseau.
+
+4. Exceptions
+Les ch. 1 à 3 ne s’appliquent pas:
+a.
+
+26
+
+aux logiciels qui sont conçus pour être installés par l’utilisateur sans assistance ultérieure importante de la part du fournisseur et qui sont couramment
+à la disposition du public en étant vendus directement sur stock à des points
+de vente au détail, sans restriction, que cette vente soit effectuée:
+1. en magasin,
+2. par correspondance,
+3. par transaction électronique, ou
+
+Mesures à l’encontre de la Syrie. O
+
+4.
+b.
+
+946.231.172.7
+
+par téléphone;
+
+aux logiciels qui se trouvent dans le domaine public.
 
 27
 
@@ -1598,20 +1573,20 @@ ou des composés de métaux précieux du type de ceux utilisés principalement p
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 742
+Annexe 729
 (art. 10, al. 1 et 17, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-42
+29
 
-Cette annexe et ses mod. ne sont pas publiées au RO (RO 2013 255 583 1369 3675,
-2014 1891 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267).
+Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
+2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779).
 L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
-extérieure > Sanctions / Embargos.
+3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
+économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
 
 29
 
@@ -1619,7 +1594,7 @@ extérieure > Sanctions / Embargos.
 
 Commerce extérieur
 
-Annexe 843
+Annexe 830
 (art. 9)
 
 Articles de luxe
@@ -1676,7 +1651,7 @@ ex 9370
 6911 10 00,
 ex 6912 00 30,
 ex 6912 00 50
-43
+30
 
 30
 
@@ -1826,7 +1801,7 @@ prix de vente unitaire est supérieur à 600 CHF
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 944
+Annexe 931
 (art. 9a, al. 1)
 
 Biens culturels
@@ -1901,7 +1876,7 @@ tout support;
 
 a.
 
-44
+31
 
 collections et spécimens provenant de collections de zoologie, de botanique, de minéralogie ou d’anatomie;
 
@@ -1945,7 +1920,7 @@ b. ayant plus de 100 ans.
 Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
-Annexe 1045
+Annexe 1032
 (art. 4a)
 
 Carburéacteurs et additifs pour carburants
@@ -1991,7 +1966,7 @@ d’huiles de pétrole ou de minéraux bitumineux).
 3811 29 00
 3811 90 90
 
-45
+32
 
 Inhibiteurs d’oxydation
 Inhibiteurs d’oxydation utilisés dans les additifs pour huiles
