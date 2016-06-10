@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/106865/de"
+version: "2016-06-11"
+source: "https://www.lexfind.ch/tolv/106872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Kanton Zug
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches für den Kanton Zug
-Vom 17. August 1911 (Stand 1. April 2015)
+Vom 17. August 1911 (Stand 11. Juni 2016)
 
-Der Kantonsrat,
+Der Kantonsrat des Kantons Zug,
 in Vollziehung des Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch1),
 beschliesst:
 
@@ -1001,209 +1001,153 @@ ZGB im Grundbuch angemerkt wird, soll dies auf Grund einer vom Betreibungsamt un
 geschehen.
 
 2.5.3. Beschränkung des Grundeigentums
-§ 94
-Bauten – Art. 686
-1
-Insoweit nicht durch das Baugesetz für die Stadt Zug 2) und das Gesetz über
-das Strassenwesen im Kanton Zug3) besondere Bestimmungen aufgestellt
-sind, gelten nachfolgende Grundsätze:
+§ 94 *
+
+…
 
 2.5.3.1. Nachbarrecht
-§ 95
-Grenzabstand4)
-1
-Für Schweineställe, Misthaufen und ähnliche nachteilige Anlagen ist eine
-Distanz von mindestens vier Metern einzuhalten. *
+§ 95 *
+
+…
+
+§ 96 *
+
+…
+
+§ 97 *
+
+…
+
+§ 98 *
+
+…
+
+§ 99 *
+
+…
+
+§ 100 *
+
+…
+
 1)
 
-2)
-
-3)
-
-4)
-
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
-Baugesetz für die Stadt Zug vom 19. Aug. 1897 (GS 8, 115); ersetzt durch das Baugesetz
-für die Stadtgemeinde Zug vom 27. Nov. 1923 (GS 11, 421), das seinerseits aufgehoben
-wurde durch den RRB vom 24. Juni 1975 betr. die Ersatz-Bauvorschriften für die Gemeinden Zug, Oberägeri, Unterägeri, Baar und Cham (ABl 1975, 816, Ziff. 1468).
-G vom 10. Nov. 1886 betr. das Strassenwesen (GS 7, 49); ersetzt durch das G vom 1. Juli
-1920 über das Strassenwesen im Kanton Zug (GS 11, 73); ersetzt durch G über Strassen
-und Wege vom 30. Mai 1996 (GS 25, 319; BGS 751.14).
 Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
 fehlt (SH III, 13).
 
 23
 
 211.1
-§ 96 *
-
-…
-
-§ 97
-Beeinträchtigung
-1
-Der Eigentümer eines Gebäudes ist befugt, dem Nachbar einen projektierten Bau zu untersagen, wenn durch letzteren jenem Gebäude das Tageslicht
-entzogen würde. Bei nur teilweisem, eine erhebliche Wertverminderung bewirkenden Entzug der Tageshelle kann zwar der Bau nicht gehindert werden, jedoch ist der bauende Nachbar dem benachteiligten Eigentümer zu
-billiger Entschädigung verpflichtet, vorausgesetzt, dass letzterer innert fünf
-Jahren nach der äussern Erstellung des Baues eingeklagt wird.
-2
-Ebenso hat der Eigentümer eines Gartens, dem durch einen projektierten
-Bau das Sonnenlicht entzogen wird, in gleicher Weise wie der Eigentümer
-eines Gebäudes Anspruch auf billige Entschädigung.
-3
-Auf Gebäulichkeiten in zusammenhängenden Häuserreihen finden diese
-Bestimmungen nur mit Rücksicht auf den Höherbau Anwendung.
-4
-Als Neubau (oder projektierter Bau im Sinne vorstehender Bestimmungen)
-ist jedoch die Wiederherstellung einer zerstörten Gebäulichkeit nicht anzusehen, wenn solche innert fünf Jahren nach der stattgefundenen Zerstörung
-erfolgt; ebenso ist ein solcher Eigentümer berechtigt, während der ersten
-fünf Jahre gegenüber von Neubauten seiner Nachbarn Einsprache zu erheben.
-§ 98 *
-
-…
-
-§ 99
-Doppelhäuser
-1
-Bei Doppelhäusern kann jedes ohne Rücksicht auf das andere erhöht werden, nur hat der Höherbauende dem Nachbar allfällige Kosten, die dem
-Letzteren durch diese Bauveränderung entstehen, zu vergüten.
-2
-Die Anbringung von Fensteröffnungen an der Anschlussseite ist dem Höherbauenden jedoch nur unter Zustimmung des Nachbars, bzw. mit dem
-Vorbehalt gestattet, dass dadurch auch dem andern Nachbar das Recht des
-Höherbauens nicht beeinträchtigt wird.
-§ 100
-Gemeinsame Scheidemauer
-1
-In eine zweien Gebäuden gemeinschaftliche Scheidemauer darf jeder Miteigentümer nach vorheriger Anzeige bis auf die Hälfte der Mauerdicke Balken einlassen oder Vertiefungen anbringen, vorausgesetzt jedoch, dass dieselbe hiedurch nicht erheblich geschwächt werde.
-24
-
-211.1
-2
-
-Jedoch dürfen derartige Vertiefungen ohne des Nachbars Zustimmung
-nicht unmittelbar auf bestehende ähnliche Anlagen stossen.
-3
-Scheidemauern zweier Gebäude werden im Zweifel als gemeinschaftlich
-vermutet.
-4
-Brandmauern dürfen in ihrer Mitte auf die Grenzlinie gesetzt werden. Der
-Nachbar ist, wenn er an die Brandmauer anbaut, verpflichtet, die Hälfte der
-Erstellungskosten der Mauer zu ersetzen. Die Mauer geht durch diese Bezahlung in das Miteigentum der beiden Anstösser über. – Das Recht zur Erstellung einer Brandmauer auf der Grenzlinie zwischen zwei bereits bestehenden Gebäuden besteht auch dann, wenn die Scheidewand den bau- und
-feuerpolizeilichen Vorschriften nicht genügt. Der Nachbar hat auch hier die
-Hälfte der Erstellungskosten zu bezahlen.
 § 101
 Abgrabungen – Art. 685/686
 1
-Sofern bei Abgrabungen die Böschung nicht durch Mauerwerk, Felsen
-oder festes Kiesmaterial gesichert ist, so gelten folgende Bestimmungen:
+…*
 2
-Keine Abgrabung darf näher als einen halben Meter von der Grenze beginnen. Bei solchen ist eine einfüssige Böschung zu erstellen.
+Sofern Erdreich nicht durch Mauerwerk, Felsen oder andere Vorrichtungen
+gesichert ist, ist bei Terrainveränderungen und Bauten ein Mindestabstand
+von 0,5 Meter zur Grenze einzuhalten. *
 3
-Bei einem grössern Abstand von der nachbarlichen Grenze kann eine entsprechend steilere Böschung gestattet werden.
+…*
 § 102
-Anpflanzungen – Art. 688
+Pflanzungen, lebendige Einfriedungen und Waldungen *
 1
-Für Anpflanzungen gelten folgende Vorschriften: Gegen den Willen des
-Nachbars dürfen hochstämmige Bäume jeder Art (Waldbäume oder grosse
-Zierbäume, wie Platanen, Pappeln, wilde Kastanien, Nuss- und Kirschbäume und dergleichen) nicht näher als acht Meter, gewöhnliche Kulturobstbäume, wie Apfel- und Birnbäume, nicht näher als vier Meter, Zwergobst-,
-Zwetschgen-, Pflaumenbäume usw. nicht näher als zwei Meter, niedere bis
-auf drei Meter unter der Schere zu haltende Gartenbäume und Ziersträucher
-nicht näher als 50 Zentimeter an das nachbarliche Grundstück gesetzt werden.
+Pflanzungen dürfen, unter Vorbehalt abweichender Vereinbarungen, nie
+höher gehalten werden als das Doppelte ihres Grenzabstands. Ab einem
+Grenzabstand von 8,0 Meter besteht keine Höhenbeschränkung. *
+1a
+Für lebendige Einfriedungen gilt ein Grenzabstand von mindestens 0,5
+Meter. *
+1aa
+Bis zu einem Grenzabstand von 0,9 Meter gilt für lebendige Einfriedungen eine maximale Höhe von 1,8 Meter, danach gilt die Höhenbeschränkung gemäss Abs. 1. *
 2
-Bei Anlagen neuer Waldungen auf nicht bereits bestehendem Waldboden
-ist, sofern das nachbarliche Grundstück nicht ebenfalls aus Waldboden besteht, ein Abstand von mindestens zehn Metern zu beobachten. Soweit Wald
-an Wald grenzt, gilt diese Vorschrift nicht.
-
-25
-
-211.1
-§ 103
-Einspruchsrecht1)
-1
-Das Einspruchsrecht gegen das zu nahe Pflanzen von Bäumen erlischt
-nach fünf Jahren, nachdem die Pflanzungen vorgenommen worden sind.
-§ 104
-Anries2)
-1
-Das Recht des Nachbars auf eindringende Wurzeln und überragende Äste
-und auf die an letztern wachsenden Früchte (Anries) wird durch Art. 687
-ZGB geregelt.
-2
-Sogenannte Grenzbäume gelten im Zweifel als beiden Nachbarn gemeinsam.
-§ 105
-Einfriedigungen – Art. 697
-1
-Mauern und Holzwände, welche auf der Grenze zweier Grundstücke erstellt werden, dürfen ohne beidseitiges Einverständnis die Höhe von 1,5
-Metern, Grünhäge die Höhe von 1,2 Metern nicht übersteigen; letztere sollen, wenn der Anstösser es verlangt, jährlich ordentlich beschnitten werden.
-2
-Überdies dürfen inskünftig Grünhecken gegen den Willen des nachbarlichen Grundeigentümers nicht näher als die Hälfte ihrer Höhe, jedenfalls
-nicht näher als 50 Zentimeter an die Grenze gesetzt werden; andere Einfriedigungen, wie tote Hecken, Holzwände oder Mauern, sollen, sofern sie die
-Höhe von 1,5 Metern überschreiten, je um die Hälfte dieser Überschreitung
-von der Grenze gehalten werden. Diese letztere Bestimmung gilt auch für
-feste Einfriedigungen an Fusswegen entlang.
+Bei Anlage neuer Waldungen auf nicht bereits bestehendem Waldboden ist,
+sofern das nachbarliche Grundstück unbewaldet ist, ein Mindestabstand von
+12,0 Meter einzuhalten. *
 3
-Von dieser Bestimmung sind ausgenommen Grünhecken auf Streulandan
-der Reuss, sofern das Holz derselben zu Reusswuhren Verwendung findet.
-§ 106
-Grenzeinfriedigungen
+Der Grenzabstand bemisst sich ab Stockmitte. *
+§ 102a * Tote Einfriedungen
 1
-Hecken, Mauern und andere Einfriedigungen, die zum Schutze zweier zusammenstossender Grundstücke an deren beidseitiger Grenze notwendig
-sind, sollen, sofern nicht durch Urteil, Vertrag oder Übung anderes festgestellt ist, von den Anstössern je zur Hälfte erstellt und unterhalten werden.
+Tote Einfriedungen mit bis zu 1.8 Meter Höhe dürfen an die Grenze gestellt werden. Bis 0,9 Meter Grenzabstand gilt eine maximale Höhe von 1,8
+Meter.
+2
+Überschreitet die tote Einfriedung die Höhe von 1.8 Meter, gilt der Grenzabstand gemäss § 102 Abs. 1.
+§ 102b * Wiederherstellung des rechtmässigen Zustands
+1
+Bei Pflanzungen, die den Abstandsvorschriften widersprechen, kann die
+Eigentümerschaft des betroffenen Nachbargrundstücks die Wiederherstellung des rechtmässigen Zustands verlangen, wobei auf die Vegetationsperiode Rücksicht zu nehmen ist.
+2
+Das Recht auf Wiederherstellung des rechtmässigen Zustands besteht auch
+bei toten Einfriedungen, die keinen baurechtlichen Vorschriften unterliegen.
 
-1)
-
-2)
-
-26
-
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
+24
 
 211.1
-§ 107
-Betretungsrecht
+§ 102c * Abweichende Vereinbarungen
 1
-Um Grenzhecken zuzuschneiden und Grenzmauern zu reparieren, darf der
-Eigentümer nötigenfalls den Boden des Nachbars betreten, nachdem er diesem davon Kenntnis gegeben hat. Für daraus entstehenden Schaden hat er
-Ersatz zu leisten.
-§ 108
-Nichterfüllen der Einfriedigungspflicht1)
-1
-Wer durch Nichterfüllung der ihm obliegenden Einfriedigungspflicht (z.B.
-Hagpflicht) eine Schädigung des Nachbarn, z.B. durch weidendes Vieh, veranlasst, ist gehalten, letzterem den daraus entstehenden Schaden zu ersetzen.
+Sind Abweichungen von Abstandsvorschriften vereinbart worden, kann lediglich die Herstellung des vereinbarungsgemässen Zustands verlangt werden.
+2
+Rechtsnachfolgende sind nur an Vereinbarungen gebunden, die als Dienstbarkeit im Grundbuch eingetragen sind.
+§ 103 *
+
+…
+
+§ 104 *
+
+…
+
+§ 105 *
+
+…
+
+§ 106 *
+
+…
+
+§ 107 *
+
+…
+
+§ 108 *
+
+…
+
 § 109
-Wegrechte – Art. 695
+Reist- und Rückerechte – Art. 695 *
 1
-Der Eigentümer einer Bergwaldung (bzw. der Besitzer des darin geschlagenen Holzes), welcher nicht bereits ausgewiesene Reistrechte besitzt, ist
-befugt, von den Eigentümern der unterhalb gelegenen Grundstücke an geeigneter Stelle den Durchlass des Holzes nötigenfalls mittels Reistens gegen
-volle Entschädigung zu verlangen.
+Die Eigentümerschaft eines Waldes ist befugt, von den Eigentümerinnen
+und Eigentümern der unterhalb gelegenen Grundstücke an geeigneter Stelle
+den Durchlass des Holzes mittels Reistens oder Rückens gegen volle Entschädigung zu verlangen. *
+1bis
+Das gleiche Recht steht denjenigen zu, die über das geschlagene
+Holz verfügen dürfen. *
 2
-Das Reisten hat im Winter und zwar von Martini bis 15. März mit möglichster Schonung der pflichtigen Grundstücke zu geschehen.
-§ 110
-Tretrecht
-1
-Bei noch übungsgemäss bestehenden Tretrechten ist der Pflüger bei der
-Feldbestellung berechtigt, auf das nichtbepflanzte Land des Nachbars drei
-Meter weit hinauszufahren.
-2
-Tretrechte sind analog den Bestimmungen von § 127 ablösbar.
+Die Ausübung dieser Rechte hat während der Vegetationspause unter möglichster Schonung der betroffenen Grundstücke zu erfolgen. *
+§ 110 *
+
+…
+
 § 111
 Betretungsrecht – Art. 695
 1
-Das Betreten fremden Bodens zur Ausbesserung und Wiederherstellung einer Einfriedigung oder Gebäulichkeit, sowie zur Reinigung oder Wiederherstellung bereits bestehender Kloaken, Gräben, Abtrittgruben und Brunnen
-und Wiederherstellung defekter Leitungen ist, soweit solches zu diesem Behufe unerlässlich ist, von dem Nachbar gegen Ersatz des Schadens zu gestatten. *
-
-1)
-
-Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt (SH III, 13).
-
-27
+Das Betreten fremden Bodens zur Erstellung, Bewirtschaftung und zum
+Unterhalt von Einfriedungen, Bauten und Anlagen ist der nachbarlichen
+Grundeigentümerschaft oder einer von ihr beauftragten Person gestattet. Die
+Grundeigentümerschaft ist zum Ersatz des dadurch verursachten Schadens
+verpflichtet. *
+25
 
 211.1
+2
+
+In dringenden Fällen kann die nachbarliche Grundeigentümerin oder der
+nachbarliche Grundeigentümer auf eine vorgängige Benachrichtigung der
+betroffenen Grundeigentümerschaft verzichten. *
+
+2.5.3.1a Schlussbestimmung *
+§ 111a * Übergangsbestimmung
+1
+Hochstämmige Bäume, die im Zeitpunkt des Inkrafttretens dieser Bestimmung die Maximalhöhe gemäss § 102 Abs. 1 überschreiten, bleiben in ihrem Bestand geschützt, wenn sie fünf Jahre vor Inkrafttreten dieser Bestimmung gepflanzt worden sind.
+
 2.5.3.2. Öffentlich-rechtliche Beschränkungen des Grundeigentums
 § 112
 Heimatschutz – Art. 702
@@ -1216,44 +1160,27 @@ Schutze von Heilquellen ist bis zum Erlass eines Spezialgesetzes der Regierungsr
 Ordnung der Wohnungsverhältnisse1)
 1
 Die Einwohnergemeinden sind bis zum Erlass eines Spezialgesetzes ermächtigt, über die Wohnungsverhältnisse im Gebiet ihrer Gemeinde mit Genehmigung des Regierungsrates Reglemente und Strafbestimmungen aufzustellen.
-§ 114
-Art. 702
-1
-Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen 2),
-Baugesetz der Stadt Zug3), Gesetz über das Forstwesen 4), Jagd- und Fischereigesetz5), Gesetz betreffend Stacheldrahtzäune 6), Wasserbaupolizeigesetz7)
-und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen
-des Grundeigentums bleiben vorbehalten.
-§ 115
-Dahinfallen der Beschränkungen8)
-1
-Die Beschränkungen in der freien Verfügung über das Grundeigentum
-durch Eintragung von projektierten Strassenzügen und Plätzen in den Bebauungsplänen fallen dahin, wenn die Projekte nicht innert zehn Jahren ausgeführt werden.
 
 1)
 
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-28
+26
 
 Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21)
 fehlt (SH III, 13).
-BGS 751.14
-obsolet
-BGS 931.1
-BGS 932.1
-obsolet
-SR 721.10
-Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai
-1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21)
-fehlt.
 
 211.1
+§ 114
+Art. 702
+1
+Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen 1),
+Baugesetz der Stadt Zug2), Gesetz über das Forstwesen 3), Jagd- und Fischereigesetz4), Gesetz betreffend Stacheldrahtzäune 5), Wasserbaupolizeigesetz6)
+und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen
+des Grundeigentums bleiben vorbehalten.
+§ 115
+Dahinfallen der Beschränkungen7)
+1
+Die Beschränkungen in der freien Verfügung über das Grundeigentum
+durch Eintragung von projektierten Strassenzügen und Plätzen in den Bebauungsplänen fallen dahin, wenn die Projekte nicht innert zehn Jahren ausgeführt werden.
 § 116 *
 
 …
@@ -1265,17 +1192,42 @@ ist, zunächst auf denjenigen Liegenschaften, welche unmittelbar an jenes
 Gewässer anstossen.
 2
 Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an
-der Reuss.1)
+der Reuss.8)
 3
-An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.2)
+An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.9)
 4
 Bis zum Erlass eines Spezialgesetzes ist bei Flüssen und Bächen, die an
 ihren Ufern die Liegenschaften verschiedener Eigentümer bespülen, jeder
 Ufereigentümer, vorbehältlich § 86 Abs. 2, berechtigt, für gewerbliche
 Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht
 wohlerworbene Rechte eine andere Verteilung bedingen.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
-2.5.4. Grunddienstbarkeiten3)
+8)
+9)
+
+BGS 751.14
+obsolet
+BGS 931.1
+BGS 932.1
+obsolet
+SR 721.10
+Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai
+1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21)
+fehlt.
+BGS 731.1
+BGS 731.1
+
+27
+
+211.1
+2.5.4. Grunddienstbarkeiten10)
 2.5.4.1. Wegrechte
 § 118
 Fusswegrecht – Art. 740
@@ -1291,18 +1243,6 @@ Gebahnter Weg
 1
 Gebahnter Wege durch offenes Feld und Wald darf sich, wenn kein besonderes Verbot entgegensteht, jeder Fussgänger bedienen; jedoch ist daraus
 nicht ohne weiteres auf die Existenz einer Dienstbarkeit zu schliessen.
-
-1)
-2)
-3)
-
-BGS 731.1
-BGS 731.1
-Vgl. Art. 21 SchlT ZGB.
-
-29
-
-211.1
 § 120
 Viehfahrweg
 1
@@ -1326,6 +1266,14 @@ Wo nicht vertragliche Bestimmungen, feste Vorrichtungen oder langjährige
 Übung entgegenstehen, beträgt die Breite des Fahrweges 2,6 Meter. Der
 Luftraum soll in der angegebenen Breite auf 3,5 Meter Höhe freigehalten
 werden.
+
+10)
+
+28
+
+Vgl. Art. 21 SchlT ZGB.
+
+211.1
 § 122
 Winterwege
 1
@@ -1348,9 +1296,6 @@ benutzen.
 sind nach Massgabe der Übergangsbestimmungen durch die Gemeinderäte
 festzustellen und ins Grundbuch eintragen zu lassen.
 
-30
-
-211.1
 2.5.4.2. … *
 § 126 *
 
@@ -1375,6 +1320,13 @@ Ableitung von Quellen – Art. 705
 1
 In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz
 vom 27. Oktober 19041).
+1)
+
+G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
+
+29
+
+211.1
 § 131
 Benützung der Bäche
 1
@@ -1392,15 +1344,7 @@ wird, nicht zulässig.
 Einsprachen
 1
 Besitzer älterer Wasserwerke an privaten Bächen können gegen die Errichtung eines neuen Wasserwerks an dem nämlichen Gewässer Einsprache erheben, wenn sie durch jenes an der bisherigen Benutzung des Wassers verhindert oder in erheblichem Masse benachteiligt würden.
-1)
-
-G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
-
-31
-
-211.1
 2
-
 Zum Schaden vorhandener Etablissemente darf das Wasser oberhalb nicht
 abgeleitet oder zurückgehalten und unterhalb nicht durch neue Vorrichtungen gestaut werden; auch sind ältere Wasserwerke bei ihren hergebrachten
 Befugnissen zu schützen, ohne Rücksicht darauf, ob letztere für das betriebene Gewerbe als unumgänglich nötig erscheinen.
@@ -1416,6 +1360,10 @@ Ebenso sind Einsprachen gegen künstliche Veränderungen des Bachlaufes
 (Stauungen, Ableitungen und Erstellung von Anlagen usw.) nicht zu schützen, wenn und soweit durch diese Veränderungen eine rationellere Ausnützung der Gewässer oder eine Entwässerung von Grundstücken möglich
 wird; in diesem Falle haben die benachteiligten Mitberechtigten Anspruch
 auf Ersatz des Schadens bzw. auf entsprechenden Mitgenuss an der Anlage.
+
+30
+
+211.1
 § 134
 Wasserwerkanlagen an öffentlichen Gewässern
 1
@@ -1438,9 +1386,6 @@ Ein Anspruch auf ein gesetzliches Grundpfandrecht besteht in den gesetzlich vorg
 a) * …
 b) * …
 c) * …
-32
-
-211.1
 d) * …
 e) * …
 2
@@ -1455,7 +1400,12 @@ Gesetzliche Grundpfandrechte mit Grundbucheintragung *
 Das gesetzliche Grundpfandrecht entsteht mit der Eintragung im Grundbuch. *
 a) * …
 b) * …
+
+31
+
+211.1
 2
+
 Gesetzliche Grundpfandrechte gehen allen privatrechtlichen Belastungen
 vor und stehen unter sich im gleichen Rang. *
 § 138a * Öffentlich-rechtliche Grundlasten – Art. 784
@@ -1480,9 +1430,7 @@ Die Schätzungskosten sind vom Grundeigentümer zu tragen.
 § 141 *
 
 …
-33
 
-211.1
 § 142 *
 
 …
@@ -1501,7 +1449,16 @@ Zuger Kantonalbank oder beim Betreibungsamt am Wohnsitz des Schuldners oder am f
 § 144bis * Entkräftete Pfandtitel
 1
 Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes1) archiviert. *
+
+1)
+
+32
+
+BGS 152.4
+
+211.1
 2
+
 Entkräftete neurechtliche Pfandtitel werden vom Grundbuch- und Vermessungsamt vernichtet, sofern eine Aufbewahrung mit den Grundbuchbelegen
 rechtlich nicht erforderlich ist. *
 § 144ter * Löschung von Grundpfandverschreibungen
@@ -1511,7 +1468,7 @@ noch ein Zahlungsnachweis beigebracht werden kann, wird vom Kantonsgerichtspräs
 
 2.5.7. Fahrnispfandrecht
 § 145
-Viehverschreibung – Art. 8852)
+Viehverschreibung – Art. 8851)
 1
 Die Geldinstitute und Genossenschaften, welche das Recht zum Abschluss
 von Viehverschreibungen erhalten, werden vom Regierungsrat bezeichnet.
@@ -1520,16 +1477,6 @@ Die einschlägigen Statuten und Reglemente dieser Institute bedürfen der
 Genehmigung des Regierungsrates.
 3
 Für den ganzen Kanton wird ein Verschreibungsprotokoll durch das Konkursamt geführt.
-
-1)
-2)
-
-34
-
-BGS 152.4
-Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
-
-211.1
 § 146
 Pfandleihgewerbe – Art. 907
 1
@@ -1550,7 +1497,15 @@ Gebühren wird eine regierungsrätliche Verordnung die erforderlichen Bestimmung
 Grundbuchführung *
 1
 Der Kanton bildet einen einheitlichen Grundbuchkreis. *
+1)
+
+Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
+
+33
+
+211.1
 2
+
 Die Führung des Grundbuches obliegt dem Grundbuch- und Vermessungsamt. *
 § 149a * Veröffentlichung und Sperrung von Personendaten
 1
@@ -1578,15 +1533,6 @@ macht der zuständigen Direktion Mitteilung. *
 Der Regierungsrat erlässt die für die Bereinigung der dinglichen Rechte
 und die Einführung des Grundbuches erforderlichen Vorschriften auf dem
 Verordnungsweg. *
-1)
-2)
-
-SR 210
-SR 211.432.1
-
-35
-
-211.1
 § 151 *
 Aufsicht
 1
@@ -1604,6 +1550,16 @@ Rechtsschutz – Art. 956a *
 Gegen eine vom Grundbuch- und Vermessungsamt erlassene Verfügung
 oder das unrechtmässige Verweigern oder Verzögern einer Amtshandlung
 kann beim Regierungsrat Beschwerde geführt werden. *
+
+1)
+2)
+
+34
+
+SR 210
+SR 211.432.1
+
+211.1
 § 153 *
 Grundstücke von Kanton und Gemeinden – Art. 944 *
 1
@@ -1624,16 +1580,7 @@ Die Kosten der Bereinigung zur Einführung des Grundbuches sowie des
 2
 Erbringt das Grundbuch- und Vermessungsamt im Rahmen einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche
 Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif1).
-
-1)
-
-36
-
-BGS 215.35
-
-211.1
 3
-
 Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen
 Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher
 aufzuerlegen.
@@ -1649,6 +1596,14 @@ Erstreckt sich die Bereinigung auf eine grössere Zahl von Dienstbarkeiten
 oder Grundstücken, teilt das Grundbuch- und Vermessungsamt der zuständigen Direktion den örtlichen und sachlichen Umfang der Bereinigung mit.
 3
 Die Anordnung der Bereinigung ist im Amtsblatt zu veröffentlichen.
+
+1)
+
+BGS 215.35
+
+35
+
+211.1
 § 153d * Durchführung der Bereinigung
 1
 Die Durchführung des öffentlichen Bereinigungsverfahrens ist auf allen
@@ -1669,9 +1624,6 @@ Der Bereinigungsvorschlag ist den Berechtigten, soweit er von diesen
 nicht schriftlich genehmigt worden ist, durch Verfügung zu eröffnen.
 2
 Ist eine schriftliche Eröffnung nicht möglich, ist die Verfügung im Amtsblatt zu publizieren.
-37
-
-211.1
 § 153g * Rechtsschutz
 1
 Gegen die Verfügung kann Einsprache beim Grundbuch- und Vermessungsamt erhoben werden.
@@ -1690,10 +1642,10 @@ zu löschen.
 Der gebietsweise Abschluss des öffentlichen Bereinigungsverfahrens ist
 im Amtsblatt zu publizieren.
 
+36
+
+211.1
 2.5.9. Amtliche Vermessung
-
-38
-
 § 154 *
 
 …
@@ -1734,7 +1686,6 @@ im Amtsblatt zu publizieren.
 
 …
 
-211.1
 § 164 *
 
 …
@@ -1755,6 +1706,9 @@ im Amtsblatt zu publizieren.
 
 …
 
+37
+
+211.1
 3. … *
 3.1. Eheliches Güterrecht
 § 169 *
@@ -1781,11 +1735,11 @@ nehmen, bleibt gewahrt.
 
 …
 
-39
-
-211.1
 3.4. Sachenrecht
 3.4.1. Grundpfandrecht
+
+38
+
 § 173 *
 
 …
@@ -1798,6 +1752,7 @@ nehmen, bleibt gewahrt.
 
 …
 
+211.1
 § 176
 
 1)
@@ -1839,18 +1794,6 @@ Gebühren3)
 
 …
 
-1)
-2)
-3)
-
-40
-
-Gegenstandslose UeB.
-Gegenstandslose UeB.
-Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im
-Grundbuchwesen (BGS 215.35).
-
-211.1
 § 186 *
 
 …
@@ -1871,6 +1814,18 @@ Grundbuchwesen (BGS 215.35).
 
 …
 
+1)
+2)
+3)
+
+Gegenstandslose UeB.
+Gegenstandslose UeB.
+Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im
+Grundbuchwesen (BGS 215.35).
+
+39
+
+211.1
 3.4.3. Amtliche Vermessung *
 § 190bis
 1
@@ -1898,16 +1853,14 @@ Ausnahme gegenüber gutgläubigen Dritten (Art. 48 SchlT ZGB). *
 a) * …
 b) * …
 c) * …
-41
-
-211.1
 2
-
 …*
+3
 …*
 4
 …*
-3
+
+40
 
 § 192 *
 
@@ -1917,6 +1870,7 @@ c) * …
 
 …
 
+211.1
 § 194
 Schlussbestimmung1)
 1
@@ -1925,1454 +1879,2011 @@ Dieses Gesetz tritt vorbehältlich § 34 der Kantonsverfassung mit dem
 
 1)
 
-42
-
 Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21) fehlt.
+
+41
 
 211.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+17.08.1911
+30.06.1938
+30.06.1938
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+08.10.1942
+08.10.1942
+03.06.1946
+03.06.1946
+03.06.1946
+03.06.1946
+18.05.1967
+18.05.1967
+18.05.1967
+22.12.1969
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+
+42
 
 Inkrafttreten
-
-17.08.1911
-
 01.01.1912
-
 30.06.1938
-
 30.06.1938
-
-30.06.1938
-
-30.06.1938
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
 07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
-07.03.1940
-
 08.10.1942
-
 08.10.1942
-
-08.10.1942
-
-08.10.1942
-
-03.06.1946
-
 01.01.1947
-
-03.06.1946
-
 01.01.1947
-
-03.06.1946
-
 01.01.1947
-
-03.06.1946
-
 01.01.1947
-
-18.05.1967
-
 01.01.1968
-
-18.05.1967
-
 01.01.1968
-
-18.05.1967
-
 01.01.1968
-
-22.12.1969
-
 01.01.1970
-
-11.05.1978
-
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
 01.08.1978
 
+Element
+Erlass
+§ 167
+§ 168
+§ 154
+§ 156
+§ 180
+§ 181
+§ 182
+§ 183
+§ 184
+§ 185
+§ 186
+§ 187
+§ 188
+§ 189
+§ 190
+§ 190ter
+§ 190quater
+§ 190quinquies
+§ 192
+§ 89
+§ 90
+§ 20
+§ 21
+§ 153
+§ 190ter Abs. 2
+§ 95 Abs. 1
+§ 96
+§ 98
+§ 87
+§ 1 Abs. 2
+§ 4 Abs. 1, 1.
+§ 4 Abs. 1, 2.
+§ 17bis
+§ 19
+§ 32bis
+
+Änderung
+Erstfassung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+
+GS Fundstelle
+GS 10, 21 (SH III, 13)
+GS 13, 577
+GS 13. 577
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 555
+GS 14, 555
+GS 15, 387
+GS 15, 387
+GS 15, 387
+GS 15, 387
+GS 19, 349
+GS 19, 349
+GS 19, 349
+GS 19, 637
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+
+211.1
+Beschluss
 11.05.1978
-
-01.08.1978
-
 11.05.1978
-
-01.08.1978
-
 11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+11.05.1978
+27.04.1989
+27.04.1989
+26.08.1993
+26.08.1993
+26.08.1993
+26.08.1993
+26.08.1993
+26.08.1993
+28.10.1993
+28.10.1993
+28.10.1993
+28.10.1993
+28.10.1993
+17.12.1998
+25.11.1999
+16.12.1999
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
 
+Inkrafttreten
 01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+01.08.1978
+22.09.1989
+22.09.1989
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.1994
+01.04.1999
+01.05.2000
+01.01.2000
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+
+Element
+§ 32ter
+§ 32quater
+§ 35
+§ 37
+§ 37bis
+§ 38
+§ 40
+§ 41
+§ 42
+§ 53
+§ 55
+§ 56
+§ 57
+§ 59
+§ 60
+§ 61
+§ 139 Abs. 1
+§ 175
+§ 116
+§ 135
+§ 141
+§ 143
+§ 144bis
+§ 144ter
+§ 83
+§ 84 Abs. 2
+§ 139
+§ 139 Abs. 2
+§ 139 Abs. 3
+§ 137 Abs. 1, b)
+§ 137 Abs. 1, c)
+§ 144ter Abs. 1
+Titel 1.
+Titel 1.1.
+§2
+§3
+§4
+§5
+§7
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+totalrevidiert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+
+GS Fundstelle
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 21, 131
+GS 23, 353
+GS 23, 353
+GS 24, 301
+GS 24, 301
+GS 24, 301
+GS 24, 301
+GS 24, 301
+GS 24, 301
+GS 24, 329
+GS 24, 329
+GS 24, 329
+GS 24, 329
+GS 24, 329
+GS 26, 311
+GS 26, 591
+GS 26, 549
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
 
 43
 
 211.1
+Beschluss
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
 
 44
 
-Beschluss
-
 Inkrafttreten
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-11.05.1978
-
-01.08.1978
-
-27.04.1989
-
-22.09.1989
-
-27.04.1989
-
-22.09.1989
-
-26.08.1993
-
-01.01.1994
-
-26.08.1993
-
-01.01.1994
-
-26.08.1993
-
-01.01.1994
-
-26.08.1993
-
-01.01.1994
-
-26.08.1993
-
-01.01.1994
-
-26.08.1993
-
-01.01.1994
-
-28.10.1993
-
-01.01.1994
-
-28.10.1993
-
-01.01.1994
-
-28.10.1993
-
-01.01.1994
-
-28.10.1993
-
-01.01.1994
-
-28.10.1993
-
-01.01.1994
-
-17.12.1998
-
-01.04.1999
-
-25.11.1999
-
-01.05.2000
-
-16.12.1999
-
-01.01.2000
-
-30.08.2001
-
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
+17.11.2001
 17.11.2001
 
-30.08.2001
+Element
+§8
+§9
+§ 10
+§ 11
+§ 12
+§ 13
+§ 14
+§ 15
+§ 16
+§ 17
+§ 17bis
+§ 18
+§ 22 Abs. 2
+§ 23
+§ 24
+§ 25
+§ 26
+§ 27
+§ 28
+§ 29
+§ 30
+Titel 2.3.
+§ 32
+§ 32bis
+§ 32ter
+§ 32quater
+§ 33
+§ 34
+§ 36
+§ 39
+§ 43
+§ 44
+§ 45
+§ 46
+§ 47
+§ 48
+§ 49
+§ 50
+§ 51
 
-17.11.2001
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
-30.08.2001
-
-17.11.2001
+GS Fundstelle
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
 
 211.1
 Beschluss
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+30.08.2001
+29.01.2004
+19.04.2004
+19.04.2004
+16.12.2004
+16.12.2004
+16.12.2004
 
 Inkrafttreten
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
-
-30.08.2001
-
 17.11.2001
+09.04.2004
+01.01.2006
+01.01.2006
+26.02.2005
+26.02.2005
+26.02.2005
 
-30.08.2001
+Element
+§ 52
+§ 54
+§ 58
+§ 62
+§ 63
+§ 64
+§ 66
+§ 67
+§ 68
+§ 69
+§ 70
+§ 71
+§ 72 Abs. 2
+§ 73
+§ 74
+§ 75
+§ 76
+§ 77
+§ 78 Abs. 1
+§ 79
+§ 80
+§ 81
+§ 82
+§ 84
+§ 85
+§ 85bis
+§ 139
+§ 140
+Titel 3.
+§ 169
+§ 170
+§ 171
+§ 172
+§ 144bis
+§ 5 Abs. 1, 3.
+§6
+§ 153
+§ 154
+§ 155
 
-17.11.2001
+Änderung
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
 
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
+GS Fundstelle
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 27, 203
+GS 28, 55
+GS 28, 421
+GS 28, 421
+GS 28, 303
+GS 28, 303
+GS 28, 303
 
 45
 
 211.1
+Beschluss
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+16.12.2004
+06.07.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+29.08.2006
+05.07.2007
+26.08.2010
+26.08.2010
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
 
 46
 
-Beschluss
-
 Inkrafttreten
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+26.02.2005
+04.08.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+§ 156
+§ 157
+§ 158
+§ 159
+§ 160
+§ 161
+§ 162
+§ 163
+§ 164
+§ 165
+§ 166
+Titel 3.4.3.
+§ 193
+§ 4 Abs. 1, 6.
+§ 3 Abs. 4
+§7
+§ 7 Abs. 1
+§ 144bis Abs. 2
+§ 150
+§ 150 Abs. 1
+§ 152 Abs. 1
+§ 156 Abs. 1
+§ 163 Abs. 3
+§ 179 Abs. 2
+§ 191 Abs. 3
+§ 155 Abs. 1, f)
+§1
+§ 129
+§ 3 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 1, d)
+§ 7 Abs. 1, e)
+§ 7 Abs. 1, f)
+§ 7 Abs. 1, g)
+§ 7 Abs. 1, h)
+§ 7 Abs. 1, i)
+
+Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 303
+GS 28, 791
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 28, 779
+GS 29, 331
+GS 30, 619
+GS 30, 619
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
 
 211.1
 Beschluss
-
-Inkrafttreten
-
-30.08.2001
-
-17.11.2001
-
-30.08.2001
-
-17.11.2001
-
-29.01.2004
-
-09.04.2004
-
-19.04.2004
-
-01.01.2006
-
-19.04.2004
-
-01.01.2006
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-16.12.2004
-
-26.02.2005
-
-06.07.2006
-
-04.08.2006
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-29.08.2006
-
-01.01.2007
-
-05.07.2007
-
-01.01.2008
-
-26.08.2010
-
-01.01.2011
-
-26.08.2010
-
-01.01.2011
-
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
 27.10.2011
 
+Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+§ 7 Abs. 1, j)
+§ 7 Abs. 1, k)
+§ 11 Abs. 1
+§ 78 Abs. 2
+§ 111 Abs. 1
+§ 123
+§ 124
+Titel 2.5.4.2.
+§ 126
+§ 127
+§ 128
+§ 136
+§ 137
+§ 137 Abs. 1
+§ 137 Abs. 1, a)
+§ 137 Abs. 1, d)
+§ 137 Abs. 1, e)
+§ 137 Abs. 2
+§ 138
+§ 138 Abs. 1
+§ 138 Abs. 1, a)
+§ 138 Abs. 1, b)
+§ 138 Abs. 2
+§ 138a
+§ 139
+§ 139 Abs. 1
+§ 139 Abs. 2
+§ 139 Abs. 3
+§ 141
+§ 142
+§ 144
+§ 144 Abs. 1
+§ 144bis Abs. 1
+§ 144bis Abs. 2
+§ 147
+§ 148
+§ 149
+§ 149 Abs. 1
+§ 149 Abs. 2
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
 
 47
 
 211.1
+Beschluss
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
 
 48
 
-Beschluss
-
 Inkrafttreten
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
-
-27.10.2011
-
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
-27.10.2011
+Element
+§ 150
+§ 150 Abs. 1
+§ 150 Abs. 2
+§ 150 Abs. 3
+§ 151
+§ 151 Abs. 1
+§ 151 Abs. 2
+§ 152
+§ 152 Abs. 1
+§ 153
+§ 153 Abs. 1
+§ 153a
+§ 153b
+Titel 2.5.8a.
+§ 153c
+§ 153d
+§ 153e
+§ 153f
+§ 153g
+§ 153h
+§ 173
+§ 174
+§ 179
+§ 190ter
+§ 190quater
+§ 190quinquies
+§ 190a
+§ 191
+§ 191 Abs. 1
+§ 191 Abs. 1, a)
+§ 191 Abs. 1, b)
+§ 191 Abs. 1, c)
+§ 191 Abs. 2
+§ 191 Abs. 3
+§ 191 Abs. 4
+§ 4 Abs. 1, 1.
+§ 5 Abs. 1, 5.
+§ 5 Abs. 1, 8.
+§ 5a
 
-01.01.2012
+Änderung
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
-27.10.2011
-
-01.01.2012
+GS Fundstelle
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
 
 211.1
 Beschluss
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
 
 Inkrafttreten
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 8 Abs. 1
+§ 8 Abs. 1, 1.
+§ 8 Abs. 1, 2.
+§ 8 Abs. 1, 3.
+§ 8 Abs. 1, 4.
+§ 8 Abs. 1, 5.
+§ 8 Abs. 2
+§ 9 Abs. 1
+§ 9 Abs. 1, 1.
+§ 12 Abs. 1
+§ 12 Abs. 1, 1.
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 3.
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 30a
+Titel 2.3.
+Titel 2.3.1.
+§ 32
+§ 33
+§ 34
+§ 35
+§ 36
+§ 37
+§ 37bis
+§ 38
+§ 39
+§ 40
+§ 41
+§ 42
+§ 43
+§ 44
+§ 45
+Titel 2.3.2.
+§ 46
+§ 47
+§ 48
+Titel 2.3.3.
+Titel 2.3.3.1.
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+totalrevidiert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
 
 49
 
 211.1
+Beschluss
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+26.01.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+29.03.2012
+11.12.2014
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
 
 50
 
-Beschluss
-
 Inkrafttreten
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-27.10.2011
-
-01.01.2012
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
-
-26.01.2012
-
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.04.2015
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+
+Element
+§ 49
+§ 50
+Titel 2.3.3.2.
+§ 51
+§ 52
+§ 53
+Titel 2.3.3.3.
+§ 54
+Titel 2.3.4.
+§ 55
+Titel 2.3.5.
+§ 56
+§ 57
+§ 58
+§ 59
+§ 62
+§ 65
+§ 149a
+§ 154
+§ 155
+§ 156
+§ 157
+§ 158
+§ 159
+§ 160
+§ 161
+§ 162
+§ 163
+§ 164
+§ 165
+§ 166
+Titel 3.
+§ 151a
+§ 94
+§ 95
+§ 97
+§ 99
+§ 100
+§ 101 Abs. 1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 441
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 31, 507
+GS 2015/006
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
 
 211.1
 Beschluss
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
 
 Inkrafttreten
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-26.01.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+
+Element
+§ 101 Abs. 2
+§ 101 Abs. 3
+§ 102
+§ 102 Abs. 1
+§ 102 Abs. 1a
+§ 102 Abs. 1aa
+§ 102 Abs. 2
+§ 102 Abs. 3
+§ 102a
+§ 102b
+§ 102c
+§ 103
+§ 104
+§ 105
+§ 106
+§ 107
+§ 108
+§ 109
+§ 109 Abs. 1
+§ 109 Abs. 1bis
+§ 109 Abs. 2
+§ 110
+§ 111 Abs. 1
+§ 111 Abs. 2
+Titel 2.5.3.1a
+§ 111a
+
+Änderung
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
 
 51
-
-211.1
-
-52
-
-Beschluss
-
-Inkrafttreten
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-29.03.2012
-
-01.01.2013
-
-11.12.2014
-
-01.04.2015
 
 211.1
 
@@ -3414,6 +3925,8 @@ Titel 1.1.
 § 7 Abs. 1, j)
 § 7 Abs. 1, k)
 §8
+
+52
 
 Beschluss
 17.08.1911
@@ -3567,8 +4080,6 @@ GS 31, 377
 GS 31, 377
 GS 27, 203
 
-53
-
 211.1
 Element
 § 8 Abs. 1
@@ -3610,8 +4121,6 @@ Element
 § 27
 § 28
 § 29
-
-54
 
 Beschluss
 26.01.2012
@@ -3776,6 +4285,8 @@ GS 27, 203
 GS 27, 203
 GS 27, 203
 GS 27, 203
+
+53
 
 211.1
 Element
@@ -3819,6 +4330,8 @@ Titel 2.3.1.
 § 44
 § 44
 
+54
+
 Beschluss
 30.08.2001
 26.01.2012
@@ -3982,8 +4495,6 @@ GS 27, 203
 GS 31, 441
 GS 27, 203
 GS 31, 441
-
-55
 
 211.1
 Element
@@ -4027,8 +4538,6 @@ Titel 2.3.5.
 § 60
 § 61
 
-56
-
 Beschluss
 30.08.2001
 26.01.2012
@@ -4193,6 +4702,8 @@ GS 31, 441
 GS 21, 131
 GS 21, 131
 
+55
+
 211.1
 Element
 § 62
@@ -4226,14 +4737,16 @@ Element
 § 87
 § 89
 § 90
+§ 94
+§ 95
 § 95 Abs. 1
 § 96
+§ 97
 § 98
-§ 111 Abs. 1
-§ 116
-§ 123
-§ 124
-Titel 2.5.4.2.
+§ 99
+§ 100
+
+56
 
 Beschluss
 30.08.2001
@@ -4267,14 +4780,14 @@ Beschluss
 22.12.1969
 08.10.1942
 08.10.1942
+31.03.2016
+31.03.2016
 18.05.1967
 18.05.1967
+31.03.2016
 18.05.1967
-27.10.2011
-26.08.1993
-27.10.2011
-27.10.2011
-27.10.2011
+31.03.2016
+31.03.2016
 
 Inkrafttreten
 17.11.2001
@@ -4308,14 +4821,14 @@ Inkrafttreten
 01.01.1970
 08.10.1942
 08.10.1942
+11.06.2016
+11.06.2016
 01.01.1968
 01.01.1968
+11.06.2016
 01.01.1968
-01.01.2012
-01.01.1994
-01.01.2012
-01.01.2012
-01.01.2012
+11.06.2016
+11.06.2016
 
 Änderung
 totalrevidiert
@@ -4349,10 +4862,10 @@ totalrevidiert
 aufgehoben
 totalrevidiert
 totalrevidiert
-geändert
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4390,19 +4903,49 @@ GS 27, 203
 GS 19, 637
 GS 14, 555
 GS 14, 555
+GS 2016/018
+GS 2016/018
 GS 19, 349
 GS 19, 349
+GS 2016/018
 GS 19, 349
-GS 31, 377
-GS 24, 301
-GS 31, 377
-GS 31, 377
-GS 31, 377
-
-57
+GS 2016/018
+GS 2016/018
 
 211.1
 Element
+§ 101 Abs. 1
+§ 101 Abs. 2
+§ 101 Abs. 3
+§ 102
+§ 102 Abs. 1
+§ 102 Abs. 1a
+§ 102 Abs. 1aa
+§ 102 Abs. 2
+§ 102 Abs. 3
+§ 102a
+§ 102b
+§ 102c
+§ 103
+§ 104
+§ 105
+§ 106
+§ 107
+§ 108
+§ 109
+§ 109 Abs. 1
+§ 109 Abs. 1bis
+§ 109 Abs. 2
+§ 110
+§ 111 Abs. 1
+§ 111 Abs. 1
+§ 111 Abs. 2
+Titel 2.5.3.1a
+§ 111a
+§ 116
+§ 123
+§ 124
+Titel 2.5.4.2.
 § 126
 § 127
 § 128
@@ -4410,6 +4953,175 @@ Element
 § 135
 § 136
 § 137
+
+Beschluss
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+27.10.2011
+31.03.2016
+31.03.2016
+31.03.2016
+31.03.2016
+26.08.1993
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+27.10.2011
+26.08.2010
+26.08.1993
+27.10.2011
+27.10.2011
+
+Inkrafttreten
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+01.01.2012
+11.06.2016
+11.06.2016
+11.06.2016
+11.06.2016
+01.01.1994
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2011
+01.01.1994
+01.01.2012
+01.01.2012
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+
+GS Fundstelle
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 31, 377
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 2016/018
+GS 24, 301
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 31, 377
+GS 30, 619
+GS 24, 301
+GS 31, 377
+GS 31, 377
+
+57
+
+211.1
+Element
 § 137 Abs. 1
 § 137 Abs. 1, a)
 § 137 Abs. 1, b)
@@ -4442,17 +5154,17 @@ Element
 § 144bis
 § 144bis
 § 144bis Abs. 1
+§ 144bis Abs. 2
+§ 144bis Abs. 2
+§ 144ter
+§ 144ter Abs. 1
+§ 147
+§ 148
+§ 149
 
 58
 
 Beschluss
-27.10.2011
-27.10.2011
-27.10.2011
-26.08.2010
-26.08.1993
-27.10.2011
-27.10.2011
 27.10.2011
 27.10.2011
 17.12.1998
@@ -4485,15 +5197,15 @@ Beschluss
 26.08.1993
 29.01.2004
 27.10.2011
+29.08.2006
+27.10.2011
+26.08.1993
+16.12.1999
+27.10.2011
+27.10.2011
+27.10.2011
 
 Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2011
-01.01.1994
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.04.1999
@@ -4526,15 +5238,15 @@ Inkrafttreten
 01.01.1994
 09.04.2004
 01.01.2012
+01.01.2007
+01.01.2012
+01.01.1994
+01.01.2000
+01.01.2012
+01.01.2012
+01.01.2012
 
 Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
 geändert
 aufgehoben
 aufgehoben
@@ -4567,15 +5279,15 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
 
 GS Fundstelle
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 30, 619
-GS 24, 301
-GS 31, 377
-GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 26, 311
@@ -4608,16 +5320,16 @@ GS 31, 377
 GS 24, 301
 GS 28, 55
 GS 31, 377
+GS 28, 779
+GS 31, 377
+GS 24, 301
+GS 26, 549
+GS 31, 377
+GS 31, 377
+GS 31, 377
 
 211.1
 Element
-§ 144bis Abs. 2
-§ 144bis Abs. 2
-§ 144ter
-§ 144ter Abs. 1
-§ 147
-§ 148
-§ 149
 § 149 Abs. 1
 § 149 Abs. 2
 § 149a
@@ -4650,15 +5362,15 @@ Titel 2.5.8a.
 § 154
 § 154
 § 154
+§ 155
+§ 155
+§ 155 Abs. 1, f)
+§ 156
+§ 156
+§ 156
+§ 156 Abs. 1
 
 Beschluss
-29.08.2006
-27.10.2011
-26.08.1993
-16.12.1999
-27.10.2011
-27.10.2011
-27.10.2011
 27.10.2011
 27.10.2011
 29.03.2012
@@ -4691,15 +5403,15 @@ Beschluss
 07.03.1940
 16.12.2004
 29.03.2012
+16.12.2004
+29.03.2012
+05.07.2007
+07.03.1940
+16.12.2004
+29.03.2012
+29.08.2006
 
 Inkrafttreten
-01.01.2007
-01.01.2012
-01.01.1994
-01.01.2000
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2013
@@ -4732,16 +5444,16 @@ Inkrafttreten
 07.03.1940
 26.02.2005
 01.01.2013
+26.02.2005
+01.01.2013
+01.01.2008
+07.03.1940
+26.02.2005
+01.01.2013
+01.01.2007
 
 Änderung
 geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -4773,15 +5485,15 @@ eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+aufgehoben
+geändert
 
 GS Fundstelle
-GS 28, 779
-GS 31, 377
-GS 24, 301
-GS 26, 549
-GS 31, 377
-GS 31, 377
-GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 507
@@ -4814,18 +5526,18 @@ GS 31, 377
 GS 14, 145
 GS 28, 303
 GS 31, 507
+GS 28, 303
+GS 31, 507
+GS 29, 331
+GS 14, 145
+GS 28, 303
+GS 31, 507
+GS 28, 779
 
 59
 
 211.1
 Element
-§ 155
-§ 155
-§ 155 Abs. 1, f)
-§ 156
-§ 156
-§ 156
-§ 156 Abs. 1
 § 157
 § 157
 § 158
@@ -4858,17 +5570,17 @@ Titel 3.
 § 173
 § 174
 § 175
+§ 179
+§ 179 Abs. 2
+§ 180
+§ 181
+§ 182
+§ 183
+§ 184
 
 60
 
 Beschluss
-16.12.2004
-29.03.2012
-05.07.2007
-07.03.1940
-16.12.2004
-29.03.2012
-29.08.2006
 16.12.2004
 29.03.2012
 16.12.2004
@@ -4901,15 +5613,15 @@ Beschluss
 27.10.2011
 27.10.2011
 27.04.1989
+27.10.2011
+29.08.2006
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
 
 Inkrafttreten
-26.02.2005
-01.01.2013
-01.01.2008
-07.03.1940
-26.02.2005
-01.01.2013
-01.01.2007
 26.02.2005
 01.01.2013
 26.02.2005
@@ -4942,15 +5654,15 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 22.09.1989
+01.01.2012
+01.01.2007
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
+07.03.1940
 
 Änderung
-totalrevidiert
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -4983,15 +5695,15 @@ aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
-GS 28, 303
-GS 31, 507
-GS 29, 331
-GS 14, 145
-GS 28, 303
-GS 31, 507
-GS 28, 779
 GS 28, 303
 GS 31, 507
 GS 28, 303
@@ -5024,16 +5736,16 @@ GS 27, 203
 GS 31, 377
 GS 31, 377
 GS 23, 353
+GS 31, 377
+GS 28, 779
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
+GS 14, 145
 
 211.1
 Element
-§ 179
-§ 179 Abs. 2
-§ 180
-§ 181
-§ 182
-§ 183
-§ 184
 § 185
 § 186
 § 187
@@ -5062,13 +5774,6 @@ Titel 3.4.3.
 § 193
 
 Beschluss
-27.10.2011
-29.08.2006
-07.03.1940
-07.03.1940
-07.03.1940
-07.03.1940
-07.03.1940
 07.03.1940
 07.03.1940
 07.03.1940
@@ -5097,13 +5802,6 @@ Beschluss
 16.12.2004
 
 Inkrafttreten
-01.01.2012
-01.01.2007
-07.03.1940
-07.03.1940
-07.03.1940
-07.03.1940
-07.03.1940
 07.03.1940
 07.03.1940
 07.03.1940
@@ -5133,13 +5831,6 @@ Inkrafttreten
 
 Änderung
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5167,13 +5858,6 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
-GS 31, 377
-GS 28, 779
-GS 14, 145
-GS 14, 145
-GS 14, 145
-GS 14, 145
-GS 14, 145
 GS 14, 145
 GS 14, 145
 GS 14, 145
