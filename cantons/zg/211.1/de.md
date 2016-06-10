@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug"
 lang: "de"
-version: "2015-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/1411/show_as_json"
+version: "2016-06-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/211.1/versions/1547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20280"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug
 
-Vom 17. August 1911 (Stand 1. April 2015)
+Vom 17. August 1911 (Stand 11. Juni 2016)
 
-Der Kantonsrat,
+Der Kantonsrat des Kantons Zug,
 
 in Vollziehung des Art. 52 der Übergangsbestimmungen zum Schweizerischen Zivilgesetzbuch[^1],
 
@@ -631,105 +631,93 @@ beschliesst:
 
 ### 2.5.3. Beschränkung des Grundeigentums
 
-###### § 94 Bauten – Art. 686
-
-<sup>1</sup> Insoweit nicht durch das Baugesetz für die Stadt Zug[^18] und das Gesetz über das Strassenwesen im Kanton Zug[^19] besondere Bestimmungen aufgestellt sind, gelten nachfolgende Grundsätze:
+###### § 94 \* …
 
 #### 2.5.3.1. Nachbarrecht
 
-###### § 95 Grenzabstand[^20]
-
-<sup>1</sup> Für Schweineställe, Misthaufen und ähnliche nachteilige Anlagen ist eine Distanz von mindestens vier Metern einzuhalten. \*
+###### § 95 \* …
 
 ###### § 96 \* …
 
-###### § 97 Beeinträchtigung
-
-<sup>1</sup> Der Eigentümer eines Gebäudes ist befugt, dem Nachbar einen projektierten Bau zu untersagen, wenn durch letzteren jenem Gebäude das Tageslicht entzogen würde. Bei nur teilweisem, eine erhebliche Wertverminderung bewirkenden Entzug der Tageshelle kann zwar der Bau nicht gehindert werden, jedoch ist der bauende Nachbar dem benachteiligten Eigentümer zu billiger Entschädigung verpflichtet, vorausgesetzt, dass letzterer innert fünf Jahren nach der äussern Erstellung des Baues eingeklagt wird.
-
-<sup>2</sup> Ebenso hat der Eigentümer eines Gartens, dem durch einen projektierten Bau das Sonnenlicht entzogen wird, in gleicher Weise wie der Eigentümer eines Gebäudes Anspruch auf billige Entschädigung.
-
-<sup>3</sup> Auf Gebäulichkeiten in zusammenhängenden Häuserreihen finden diese Bestimmungen nur mit Rücksicht auf den Höherbau Anwendung.
-
-<sup>4</sup> Als Neubau (oder projektierter Bau im Sinne vorstehender Bestimmungen) ist jedoch die Wiederherstellung einer zerstörten Gebäulichkeit nicht anzusehen, wenn solche innert fünf Jahren nach der stattgefundenen Zerstörung erfolgt; ebenso ist ein solcher Eigentümer berechtigt, während der ersten fünf Jahre gegenüber von Neubauten seiner Nachbarn Einsprache zu erheben.
+###### § 97 \* …
 
 ###### § 98 \* …
 
-###### § 99 Doppelhäuser
+###### § 99 \* …
 
-<sup>1</sup> Bei Doppelhäusern kann jedes ohne Rücksicht auf das andere erhöht werden, nur hat der Höherbauende dem Nachbar allfällige Kosten, die dem Letzteren durch diese Bauveränderung entstehen, zu vergüten.
-
-<sup>2</sup> Die Anbringung von Fensteröffnungen an der Anschlussseite ist dem Höherbauenden jedoch nur unter Zustimmung des Nachbars, bzw. mit dem Vorbehalt gestattet, dass dadurch auch dem andern Nachbar das Recht des Höherbauens nicht beeinträchtigt wird.
-
-###### § 100 Gemeinsame Scheidemauer
-
-<sup>1</sup> In eine zweien Gebäuden gemeinschaftliche Scheidemauer darf jeder Miteigentümer nach vorheriger Anzeige bis auf die Hälfte der Mauerdicke Balken einlassen oder Vertiefungen anbringen, vorausgesetzt jedoch, dass dieselbe hiedurch nicht erheblich geschwächt werde.
-
-<sup>2</sup> Jedoch dürfen derartige Vertiefungen ohne des Nachbars Zustimmung nicht unmittelbar auf bestehende ähnliche Anlagen stossen.
-
-<sup>3</sup> Scheidemauern zweier Gebäude werden im Zweifel als gemeinschaftlich vermutet.
-
-<sup>4</sup> Brandmauern dürfen in ihrer Mitte auf die Grenzlinie gesetzt werden. Der Nachbar ist, wenn er an die Brandmauer anbaut, verpflichtet, die Hälfte der Erstellungskosten der Mauer zu ersetzen. Die Mauer geht durch diese Bezahlung in das Miteigentum der beiden Anstösser über. – Das Recht zur Erstellung einer Brandmauer auf der Grenzlinie zwischen zwei bereits bestehenden Gebäuden besteht auch dann, wenn die Scheidewand den bau- und feuerpolizeilichen Vorschriften nicht genügt. Der Nachbar hat auch hier die Hälfte der Erstellungskosten zu bezahlen.
+###### § 100 \* …
 
 ###### § 101 Abgrabungen – Art. 685/686
 
-<sup>1</sup> Sofern bei Abgrabungen die Böschung nicht durch Mauerwerk, Felsen oder festes Kiesmaterial gesichert ist, so gelten folgende Bestimmungen:
+<sup>1</sup> … \*
 
-<sup>2</sup> Keine Abgrabung darf näher als einen halben Meter von der Grenze beginnen. Bei solchen ist eine einfüssige Böschung zu erstellen.
+<sup>2</sup> Sofern Erdreich nicht durch Mauerwerk, Felsen oder andere Vorrichtungen gesichert ist, ist bei Terrainveränderungen und Bauten ein Mindestabstand von 0,5 Meter zur Grenze einzuhalten. \*
 
-<sup>3</sup> Bei einem grössern Abstand von der nachbarlichen Grenze kann eine entsprechend steilere Böschung gestattet werden.
+<sup>3</sup> … \*
 
-###### § 102 Anpflanzungen – Art. 688
+###### § 102 Pflanzungen, lebendige Einfriedungen und Waldungen \*
 
-<sup>1</sup> Für Anpflanzungen gelten folgende Vorschriften: Gegen den Willen des Nachbars dürfen hochstämmige Bäume jeder Art (Waldbäume oder grosse Zierbäume, wie Platanen, Pappeln, wilde Kastanien, Nuss- und Kirschbäume und dergleichen) nicht näher als acht Meter, gewöhnliche Kulturobstbäume, wie Apfel- und Birnbäume, nicht näher als vier Meter, Zwergobst-, Zwetschgen-, Pflaumenbäume usw. nicht näher als zwei Meter, niedere bis auf drei Meter unter der Schere zu haltende Gartenbäume und Ziersträucher nicht näher als 50 Zentimeter an das nachbarliche Grundstück gesetzt werden.
+<sup>1</sup> Pflanzungen dürfen, unter Vorbehalt abweichender Vereinbarungen, nie höher gehalten werden als das Doppelte ihres Grenzabstands. Ab einem Grenzabstand von 8,0 Meter besteht keine Höhenbeschränkung. \*
 
-<sup>2</sup> Bei Anlagen neuer Waldungen auf nicht bereits bestehendem Waldboden ist, sofern das nachbarliche Grundstück nicht ebenfalls aus Waldboden besteht, ein Abstand von mindestens zehn Metern zu beobachten. Soweit Wald an Wald grenzt, gilt diese Vorschrift nicht.
+<sup>1a</sup> Für lebendige Einfriedungen gilt ein Grenzabstand von mindestens 0,5 Meter. \*
 
-###### § 103 Einspruchsrecht[^21]
+<sup>1aa</sup> Bis zu einem Grenzabstand von 0,9 Meter gilt für lebendige Einfriedungen eine maximale Höhe von 1,8 Meter, danach gilt die Höhenbeschränkung gemäss Abs. 1. \*
 
-<sup>1</sup> Das Einspruchsrecht gegen das zu nahe Pflanzen von Bäumen erlischt nach fünf Jahren, nachdem die Pflanzungen vorgenommen worden sind.
+<sup>2</sup> Bei Anlage neuer Waldungen auf nicht bereits bestehendem Waldboden ist, sofern das nachbarliche Grundstück unbewaldet ist, ein Mindestabstand von 12,0 Meter einzuhalten. \*
 
-###### § 104 Anries[^22]
+<sup>3</sup> Der Grenzabstand bemisst sich ab Stockmitte. \*
 
-<sup>1</sup> Das Recht des Nachbars auf eindringende Wurzeln und überragende Äste und auf die an letztern wachsenden Früchte (Anries) wird durch Art. 687 ZGB geregelt.
+###### § 102a \* Tote Einfriedungen
 
-<sup>2</sup> Sogenannte Grenzbäume gelten im Zweifel als beiden Nachbarn gemeinsam.
+<sup>1</sup> Tote Einfriedungen mit bis zu 1.8 Meter Höhe dürfen an die Grenze gestellt werden. Bis 0,9 Meter Grenzabstand gilt eine maximale Höhe von 1,8 Meter.
 
-###### § 105 Einfriedigungen – Art. 697
+<sup>2</sup> Überschreitet die tote Einfriedung die Höhe von 1.8 Meter, gilt der Grenzabstand gemäss § 102 Abs. 1.
 
-<sup>1</sup> Mauern und Holzwände, welche auf der Grenze zweier Grundstücke erstellt werden, dürfen ohne beidseitiges Einverständnis die Höhe von 1,5 Metern, Grünhäge die Höhe von 1,2 Metern nicht übersteigen; letztere sollen, wenn der Anstösser es verlangt, jährlich ordentlich beschnitten werden.
+###### § 102b \* Wiederherstellung des rechtmässigen Zustands
 
-<sup>2</sup> Überdies dürfen inskünftig Grünhecken gegen den Willen des nachbarlichen Grundeigentümers nicht näher als die Hälfte ihrer Höhe, jedenfalls nicht näher als 50 Zentimeter an die Grenze gesetzt werden; andere Einfriedigungen, wie tote Hecken, Holzwände oder Mauern, sollen, sofern sie die Höhe von 1,5 Metern überschreiten, je um die Hälfte dieser Überschreitung von der Grenze gehalten werden. Diese letztere Bestimmung gilt auch für feste Einfriedigungen an Fusswegen entlang.
+<sup>1</sup> Bei Pflanzungen, die den Abstandsvorschriften widersprechen, kann die Eigentümerschaft des betroffenen Nachbargrundstücks die Wiederherstellung des rechtmässigen Zustands verlangen, wobei auf die Vegetationsperiode Rücksicht zu nehmen ist.
 
-<sup>3</sup> Von dieser Bestimmung sind ausgenommen Grünhecken auf Streulandan der Reuss, sofern das Holz derselben zu Reusswuhren Verwendung findet.
+<sup>2</sup> Das Recht auf Wiederherstellung des rechtmässigen Zustands besteht auch bei toten Einfriedungen, die keinen baurechtlichen Vorschriften unterliegen.
 
-###### § 106 Grenzeinfriedigungen
+###### § 102c \* Abweichende Vereinbarungen
 
-<sup>1</sup> Hecken, Mauern und andere Einfriedigungen, die zum Schutze zweier zusammenstossender Grundstücke an deren beidseitiger Grenze notwendig sind, sollen, sofern nicht durch Urteil, Vertrag oder Übung anderes festgestellt ist, von den Anstössern je zur Hälfte erstellt und unterhalten werden.
+<sup>1</sup> Sind Abweichungen von Abstandsvorschriften vereinbart worden, kann lediglich die Herstellung des vereinbarungsgemässen Zustands verlangt werden.
 
-###### § 107 Betretungsrecht
+<sup>2</sup> Rechtsnachfolgende sind nur an Vereinbarungen gebunden, die als Dienstbarkeit im Grundbuch eingetragen sind.
 
-<sup>1</sup> Um Grenzhecken zuzuschneiden und Grenzmauern zu reparieren, darf der Eigentümer nötigenfalls den Boden des Nachbars betreten, nachdem er diesem davon Kenntnis gegeben hat. Für daraus entstehenden Schaden hat er Ersatz zu leisten.
+###### § 103 \* …
 
-###### § 108 Nichterfüllen der Einfriedigungspflicht[^23]
+###### § 104 \* …
 
-<sup>1</sup> Wer durch Nichterfüllung der ihm obliegenden Einfriedigungspflicht (z.B. Hagpflicht) eine Schädigung des Nachbarn, z.B. durch weidendes Vieh, veranlasst, ist gehalten, letzterem den daraus entstehenden Schaden zu ersetzen.
+###### § 105 \* …
 
-###### § 109 Wegrechte – Art. 695
+###### § 106 \* …
 
-<sup>1</sup> Der Eigentümer einer Bergwaldung (bzw. der Besitzer des darin geschlagenen Holzes), welcher nicht bereits ausgewiesene Reistrechte besitzt, ist befugt, von den Eigentümern der unterhalb gelegenen Grundstücke an geeigneter Stelle den Durchlass des Holzes nötigenfalls mittels Reistens gegen volle Entschädigung zu verlangen.
+###### § 107 \* …
 
-<sup>2</sup> Das Reisten hat im Winter und zwar von Martini bis 15. März mit möglichster Schonung der pflichtigen Grundstücke zu geschehen.
+###### § 108 \* …
 
-###### § 110 Tretrecht
+###### § 109 Reist- und Rückerechte – Art. 695 \*
 
-<sup>1</sup> Bei noch übungsgemäss bestehenden Tretrechten ist der Pflüger bei der Feldbestellung berechtigt, auf das nichtbepflanzte Land des Nachbars drei Meter weit hinauszufahren.
+<sup>1</sup> Die Eigentümerschaft eines Waldes ist befugt, von den Eigentümerinnen und Eigentümern der unterhalb gelegenen Grundstücke an geeigneter Stelle den Durchlass des Holzes mittels Reistens oder Rückens gegen volle Entschädigung zu verlangen. \*
 
-<sup>2</sup> Tretrechte sind analog den Bestimmungen von § 127 ablösbar.
+<sup>1<sup>bis</sup></sup> Das gleiche Recht steht denjenigen zu, die über das geschlagene Holz verfügen dürfen. \*
+
+<sup>2</sup> Die Ausübung dieser Rechte hat während der Vegetationspause unter möglichster Schonung der betroffenen Grundstücke zu erfolgen. \*
+
+###### § 110 \* …
 
 ###### § 111 Betretungsrecht – Art. 695
 
-<sup>1</sup> Das Betreten fremden Bodens zur Ausbesserung und Wiederherstellung einer Einfriedigung oder Gebäulichkeit, sowie zur Reinigung oder Wiederherstellung bereits bestehender Kloaken, Gräben, Abtrittgruben und Brunnen und Wiederherstellung defekter Leitungen ist, soweit solches zu diesem Behufe unerlässlich ist, von dem Nachbar gegen Ersatz des Schadens zu gestatten. \*
+<sup>1</sup> Das Betreten fremden Bodens zur Erstellung, Bewirtschaftung und zum Unterhalt von Einfriedungen, Bauten und Anlagen ist der nachbarlichen Grundeigentümerschaft oder einer von ihr beauftragten Person gestattet. Die Grundeigentümerschaft ist zum Ersatz des dadurch verursachten Schadens verpflichtet. \*
+
+<sup>2</sup> In dringenden Fällen kann die nachbarliche Grundeigentümerin oder der nachbarliche Grundeigentümer auf eine vorgängige Benachrichtigung der betroffenen Grundeigentümerschaft verzichten. \*
+
+#### 2.5.3.1a Schlussbestimmung \*
+
+###### § 111a \* Übergangsbestimmung
+
+<sup>1</sup> Hochstämmige Bäume, die im Zeitpunkt des Inkrafttretens dieser Bestimmung die Maximalhöhe gemäss § 102 Abs. 1 überschreiten, bleiben in ihrem Bestand geschützt, wenn sie fünf Jahre vor Inkrafttreten dieser Bestimmung gepflanzt worden sind.
 
 #### 2.5.3.2. Öffentlich-rechtliche Beschränkungen des Grundeigentums
 
@@ -737,15 +725,15 @@ beschliesst:
 
 <sup>1</sup> Zur Verhütung baulicher Verunstaltung, sowie Erhaltung von Altertümern, Naturdenkmälern, seltener Pflanzen, zur Sicherung der landschaftlichen Schönheit, Ortschaftsbilder und Aussichtspunkte vor Verunstaltung und zum Schutze von Heilquellen ist bis zum Erlass eines Spezialgesetzes der Regierungsrat ermächtigt, die nötigen Verfügungen zu treffen und Strafbestimmungen aufzustellen.
 
-###### § 113 Ordnung der Wohnungsverhältnisse[^24]
+###### § 113 Ordnung der Wohnungsverhältnisse[^18]
 
 <sup>1</sup> Die Einwohnergemeinden sind bis zum Erlass eines Spezialgesetzes ermächtigt, über die Wohnungsverhältnisse im Gebiet ihrer Gemeinde mit Genehmigung des Regierungsrates Reglemente und Strafbestimmungen aufzustellen.
 
 ###### § 114 Art. 702
 
-<sup>1</sup> Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen[^25], Baugesetz der Stadt Zug[^26], Gesetz über das Forstwesen[^27], Jagd- und Fischereigesetz[^28], Gesetz betreffend Stacheldrahtzäune[^29], Wasserbaupolizeigesetz[^30] und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen des Grundeigentums bleiben vorbehalten.
+<sup>1</sup> Alle in Spezialgesetzen, wie z.B. im Gesetz über das Strassenwesen[^19], Baugesetz der Stadt Zug[^20], Gesetz über das Forstwesen[^21], Jagd- und Fischereigesetz[^22], Gesetz betreffend Stacheldrahtzäune[^23], Wasserbaupolizeigesetz[^24] und dergleichen, im allgemeinen Interesse niedergelegten Beschränkungen des Grundeigentums bleiben vorbehalten.
 
-###### § 115 Dahinfallen der Beschränkungen[^31]
+###### § 115 Dahinfallen der Beschränkungen[^25]
 
 <sup>1</sup> Die Beschränkungen in der freien Verfügung über das Grundeigentum durch Eintragung von projektierten Strassenzügen und Plätzen in den Bebauungsplänen fallen dahin, wenn die Projekte nicht innert zehn Jahren ausgeführt werden.
 
@@ -755,13 +743,13 @@ beschliesst:
 
 <sup>1</sup> Die Wuhrpflicht an Flüssen, Bächen und Runsen liegt auf dem Grundeigentum und zwar, wenn nicht durch Urteil oder Vertrag anders festgestellt ist, zunächst auf denjenigen Liegenschaften, welche unmittelbar an jenes Gewässer anstossen.
 
-<sup>2</sup> Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an der Reuss.[^32]
+<sup>2</sup> Vorbehalten bleiben die speziellen Bestimmungen über die Wuhrpflicht an der Reuss.[^26]
 
-<sup>3</sup> An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.[^33]
+<sup>3</sup> An öffentlichen Gewässern ist die Wuhrpflicht zu Handen des Staats abzulösen. Das Nähere bestimmt ein Spezialgesetz.[^27]
 
 <sup>4</sup> Bis zum Erlass eines Spezialgesetzes ist bei Flüssen und Bächen, die an ihren Ufern die Liegenschaften verschiedener Eigentümer bespülen, jeder Ufereigentümer, vorbehältlich § 86 Abs. 2, berechtigt, für gewerbliche Zwecke die vorhandene Wasserkraft zur Hälfte zu benützen, sofern nicht wohlerworbene Rechte eine andere Verteilung bedingen.
 
-### 2.5.4. Grunddienstbarkeiten[^34]
+### 2.5.4. Grunddienstbarkeiten[^28]
 
 #### 2.5.4.1. Wegrechte
 
@@ -817,7 +805,7 @@ beschliesst:
 
 ###### § 130 Ableitung von Quellen – Art. 705
 
-<sup>1</sup> In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz vom 27. Oktober 1904[^35].
+<sup>1</sup> In Bezug auf die Fortleitung von Quellen aus dem Kanton gilt das Gesetz vom 27. Oktober 1904[^29].
 
 ###### § 131 Benützung der Bäche
 
@@ -903,7 +891,7 @@ beschliesst:
 
 ###### § 144<sup>bis</sup> \* Entkräftete Pfandtitel
 
-<sup>1</sup> Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes[^36] archiviert. \*
+<sup>1</sup> Entkräftete altrechtliche Pfandtitel werden vom Staatsarchiv nach den Bestimmungen des Archivgesetzes[^30] archiviert. \*
 
 <sup>2</sup> Entkräftete neurechtliche Pfandtitel werden vom Grundbuch- und Vermessungsamt vernichtet, sofern eine Aufbewahrung mit den Grundbuchbelegen rechtlich nicht erforderlich ist. \*
 
@@ -913,7 +901,7 @@ beschliesst:
 
 ### 2.5.7. Fahrnispfandrecht
 
-###### § 145 Viehverschreibung – Art. 885[^37]
+###### § 145 Viehverschreibung – Art. 885[^31]
 
 <sup>1</sup> Die Geldinstitute und Genossenschaften, welche das Recht zum Abschluss von Viehverschreibungen erhalten, werden vom Regierungsrat bezeichnet.
 
@@ -941,7 +929,7 @@ beschliesst:
 
 ###### § 149a \* Veröffentlichung und Sperrung von Personendaten
 
-<sup>1</sup> Die nach Art. 970 Abs. 2 ZGB[^38] und Art. 26 Abs. 1 Bst. a GBV[^39] ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet veröffentlicht (Art. 27 Abs. 1 GBV).
+<sup>1</sup> Die nach Art. 970 Abs. 2 ZGB[^32] und Art. 26 Abs. 1 Bst. a GBV[^33] ohne Interessennachweis einsehbaren Daten des Hauptbuches werden im Internet veröffentlicht (Art. 27 Abs. 1 GBV).
 
 <sup>2</sup> Die Veröffentlichung von Personendaten im Sinne von Art. 26 Abs. 1 Bst. a GBV im Internet ist auf Antrag der betroffenen Person zu sperren.
 
@@ -983,7 +971,7 @@ beschliesst:
 
 <sup>1</sup> Die Kosten der Bereinigung zur Einführung des Grundbuches sowie des öffentlichen Bereinigungsverfahrens (§ 153c ff.) trägt der Kanton.
 
-<sup>2</sup> Erbringt das Grundbuch- und Vermessungsamt im Rahmen einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif[^40].
+<sup>2</sup> Erbringt das Grundbuch- und Vermessungsamt im Rahmen einer Bereinigung auf Wunsch der Auftraggeberin oder des Auftraggebers zusätzliche Dienstleistungen, erhebt es Gebühren gemäss Grundbuchgebührentarif[^34].
 
 <sup>3</sup> Dasselbe gilt, wenn durch das Verhalten mitwirkungspflichtiger Personen Mehrkosten entstehen. Diese sind der Verursacherin oder dem Verursacher aufzuerlegen.
 
@@ -1091,11 +1079,11 @@ beschliesst:
 
 ###### § 175 \* …
 
-###### § 176 [^41]
+###### § 176 [^35]
 
-###### § 177 [^42]
+###### § 177 [^36]
 
-###### § 178 Gebühren[^43]
+###### § 178 Gebühren[^37]
 
 ###### § 179 \* …
 
@@ -1159,7 +1147,7 @@ beschliesst:
 
 ###### § 193 \* …
 
-###### § 194 Schlussbestimmung[^44]
+###### § 194 Schlussbestimmung[^38]
 
 <sup>1</sup> Dieses Gesetz tritt vorbehältlich § 34 der Kantonsverfassung mit dem 1. Januar 1912 in Kraft. Der Regierungsrat ist mit der Vollziehung beauftragt.
 
@@ -1511,6 +1499,38 @@ GS 10, 21 (SH III, 13)
 | 29.03.2012 | 01.01.2013 | § 166 | aufgehoben | GS 31, 507 |
 | 29.03.2012 | 01.01.2013 | Titel 3. | aufgehoben | GS 31, 507 |
 | 11.12.2014 | 01.04.2015 | § 151a | eingefügt | GS 2015/006 |
+| 31.03.2016 | 11.06.2016 | § 94 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 95 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 97 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 99 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 100 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 101 Abs. 1 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 101 Abs. 2 | geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 101 Abs. 3 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102 | Titel geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102 Abs. 1 | geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102 Abs. 1a | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102 Abs. 1aa | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102 Abs. 2 | geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102 Abs. 3 | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102a | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102b | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 102c | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 103 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 104 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 105 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 106 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 107 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 108 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 109 | Titel geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 109 Abs. 1 | geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 109 Abs. 1<sup>bis</sup> | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 109 Abs. 2 | geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 110 | aufgehoben | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 111 Abs. 1 | geändert | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 111 Abs. 2 | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | Titel 2.5.3.1a | eingefügt | GS 2016/018 |
+| 31.03.2016 | 11.06.2016 | § 111a | eingefügt | GS 2016/018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1700,10 +1720,42 @@ GS 10, 21 (SH III, 13)
 | § 87 | 22.12.1969 | 01.01.1970 | aufgehoben | GS 19, 637 |
 | § 89 | 08.10.1942 | 08.10.1942 | totalrevidiert | GS 14, 555 |
 | § 90 | 08.10.1942 | 08.10.1942 | totalrevidiert | GS 14, 555 |
+| § 94 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 95 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
 | § 95 Abs. 1 | 18.05.1967 | 01.01.1968 | geändert | GS 19, 349 |
 | § 96 | 18.05.1967 | 01.01.1968 | aufgehoben | GS 19, 349 |
+| § 97 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
 | § 98 | 18.05.1967 | 01.01.1968 | aufgehoben | GS 19, 349 |
+| § 99 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 100 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 101 Abs. 1 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 101 Abs. 2 | 31.03.2016 | 11.06.2016 | geändert | GS 2016/018 |
+| § 101 Abs. 3 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 102 | 31.03.2016 | 11.06.2016 | Titel geändert | GS 2016/018 |
+| § 102 Abs. 1 | 31.03.2016 | 11.06.2016 | geändert | GS 2016/018 |
+| § 102 Abs. 1a | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 102 Abs. 1aa | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 102 Abs. 2 | 31.03.2016 | 11.06.2016 | geändert | GS 2016/018 |
+| § 102 Abs. 3 | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 102a | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 102b | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 102c | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 103 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 104 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 105 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 106 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 107 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 108 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
+| § 109 | 31.03.2016 | 11.06.2016 | Titel geändert | GS 2016/018 |
+| § 109 Abs. 1 | 31.03.2016 | 11.06.2016 | geändert | GS 2016/018 |
+| § 109 Abs. 1<sup>bis</sup> | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 109 Abs. 2 | 31.03.2016 | 11.06.2016 | geändert | GS 2016/018 |
+| § 110 | 31.03.2016 | 11.06.2016 | aufgehoben | GS 2016/018 |
 | § 111 Abs. 1 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
+| § 111 Abs. 1 | 31.03.2016 | 11.06.2016 | geändert | GS 2016/018 |
+| § 111 Abs. 2 | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| Titel 2.5.3.1a | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
+| § 111a | 31.03.2016 | 11.06.2016 | eingefügt | GS 2016/018 |
 | § 116 | 26.08.1993 | 01.01.1994 | aufgehoben | GS 24, 301 |
 | § 123 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 124 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
@@ -1876,30 +1928,24 @@ GS 10, 21 (SH III, 13)
 [^15]: BGS 641.1
 [^16]: vgl. Anhang zu BGS 731.1
 [^17]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^18]: Baugesetz für die Stadt Zug vom 19. Aug. 1897 (GS 8, 115); ersetzt durch das Baugesetz für die Stadtgemeinde Zug vom 27. Nov. 1923 (GS 11, 421), das seinerseits aufgehoben wurde durch den RRB vom 24. Juni 1975 betr. die Ersatz-Bauvorschriften für die Gemeinden Zug, Oberägeri, Unterägeri, Baar und Cham (ABl 1975, 816, Ziff. 1468).
-[^19]: G vom 10. Nov. 1886 betr. das Strassenwesen (GS 7, 49); ersetzt durch das G vom 1. Juli 1920 über das Strassenwesen im Kanton Zug (GS 11, 73); ersetzt durch G über Strassen und Wege vom 30. Mai 1996 (GS 25, 319; BGS 751.14).
-[^20]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^21]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^22]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^23]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^24]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
-[^25]: BGS 751.14
-[^26]: obsolet
-[^27]: BGS 931.1
-[^28]: BGS 932.1
-[^29]: obsolet
-[^30]: SR 721.10
-[^31]: Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai 1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
-[^32]: BGS 731.1
-[^33]: BGS 731.1
-[^34]: Vgl. Art. 21 SchlT ZGB.
-[^35]: G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
-[^36]: BGS 152.4
-[^37]: Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
-[^38]: SR 210
-[^39]: SR 211.432.1
-[^40]: BGS 215.35
-[^41]: Gegenstandslose UeB.
-[^42]: Gegenstandslose UeB.
-[^43]: Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im Grundbuchwesen (BGS 215.35).
-[^44]: Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21) fehlt.
+[^18]: Dieser Randtitel ist von J. Hildebrand ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt (SH III, 13).
+[^19]: BGS 751.14
+[^20]: obsolet
+[^21]: BGS 931.1
+[^22]: BGS 932.1
+[^23]: obsolet
+[^24]: SR 721.10
+[^25]: Materiell aufgehoben durch die §§ 25 ff. des Baugesetzes für den Kanton Zug vom 18. Mai 1967 (GS 19, 349); der Randtitel ist ergänzt worden, da er im amtlichen Text (GS 10, 21) fehlt.
+[^26]: BGS 731.1
+[^27]: BGS 731.1
+[^28]: Vgl. Art. 21 SchlT ZGB.
+[^29]: G vom 27. Okt. 1904 betr. Ableitung von Wasser ausser den Kanton (GS 9, 216); aufgehoben durch § 144 Abs. 1 Ziff. 16 des G vom 22. Dez. 1969 über die Gewässer (GS 19, 637).
+[^30]: BGS 152.4
+[^31]: Siehe V vom 3. Jan. 1912 betr. die Viehverpfändung (BGS 215.23).
+[^32]: SR 210
+[^33]: SR 211.432.1
+[^34]: BGS 215.35
+[^35]: Gegenstandslose UeB.
+[^36]: Gegenstandslose UeB.
+[^37]: Gegenstandslose UeB; siehe § 18 ff. des KRB vom 6. Nov. 1941 über den Gebührentarif im Grundbuchwesen (BGS 215.35).
+[^38]: Diese Sachüberschrift ist ergänzt worden, da sie im amtlichen Text (GS 10, 21) fehlt.
