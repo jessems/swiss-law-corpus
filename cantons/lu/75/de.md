@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/59837/de"
+version: "2016-06-12"
+source: "https://www.lexfind.ch/tolv/59842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. Februar 2016)
+vom 17. Juni 2005 (Stand 12. Juni 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom
@@ -330,10 +330,7 @@ Juli 2012 entspricht.
 
 § 12b *
 
-Festsetzung der Besoldung per 1. August 2015
-Diejenigen Lehrpersonen in einem unbefristeten Arbeitsverhältnis, die aufgrund der
-Rechtsänderung per 1. August 2015 in eine tiefere Lohnklasse eingereiht werden, erhalten bei gleichem Beschäftigungsgrad mindestens den Lohn, der ihrer Besoldungseinreihung des Monats Juli 2015 entspricht. Eine Änderung der individuellen Unterrichtsverpflichtung bleibt vorbehalten.
-1
+…
 
 § 13
 
@@ -347,24 +344,22 @@ im Schuljahr 2007/2008: minus 2,46 Prozent,
 c.
 ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung
 für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
+2
+Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen
+der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
 1
 
+§ 14 *
+
 5
+
+…
 
 SRL Nr. 74. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 75
 
 7
-
-2
-
-Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen
-der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
-
-§ 14 *
-
-…
 
 § 15
 
@@ -415,7 +410,9 @@ Ingress
 § 11
 § 12a
 § 12b
+§ 12b
 § 14
+Anhang 1
 Anhang 1
 Anhang 2
 
@@ -446,8 +443,10 @@ Beschlussdatum
 21.05.2013
 03.04.2012
 06.01.2015
+14.04.2016
 10.06.2008
 06.01.2015
+14.04.2016
 04.12.2012
 
 Inkrafttreten
@@ -477,8 +476,10 @@ Inkrafttreten
 01.01.2014
 01.08.2012
 01.08.2015
+12.06.2016
 01.08.2008
 01.08.2015
+12.06.2016
 01.08.2015
 
 Änderung
@@ -509,6 +510,8 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -539,8 +542,10 @@ G 2012 91
 G 2013 256
 G 2012 91
 G 2015 18
+G 2016 113
 G 2008 229
 G 2015 18
+G 2016 113
 G 2012 382
 
 Nr. 75
@@ -578,6 +583,8 @@ Beschlussdatum
 22.09.2015
 22.09.2015
 22.09.2015
+14.04.2016
+14.04.2016
 
 Inkrafttreten
 01.08.2006
@@ -609,6 +616,8 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
+12.06.2016
+12.06.2016
 
 Element
 Erlass
@@ -640,6 +649,8 @@ Anhang 1
 § 7 Abs. 3
 § 7 Abs. 4
 § 8 Abs. 2
+§ 12b
+Anhang 1
 
 Änderung
 Erstfassung
@@ -671,6 +682,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+Inhalt geändert
 
 Fundstelle G
 G 2005 153
@@ -702,12 +715,14 @@ G 2015 235
 G 2015 235
 G 2015 235
 G 2015 235
+G 2016 113
+G 2016 113
 
 Nr. 75-A1
 
 1
 Anhang 1
-(Stand 01.08.2015)
+(Stand 12.06.2016)
 
 Umschreibung der Funktionen
 Lehrperson für den Kindergarten
@@ -1286,7 +1301,7 @@ und
 berufspädagogische Bildung
 Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und
 Fachmittelschulen
-Funktionsgruppe D; Lohnklasse 20
+Funktionsgruppe C/D; Lohnklasse 21
 Aufgaben:
 Unterrichten in den Fächern Instrumentalunterricht und Sologesang
 – Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
