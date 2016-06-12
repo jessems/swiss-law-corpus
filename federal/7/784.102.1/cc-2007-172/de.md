@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Verordnung vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160420-de-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160613-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 9. März 2007 (Stand am 20. April 2016)
+vom 9. März 2007 (Stand am 13. Juni 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13a Absatz 3, 22 Absatz 3, 24 Absätze 1bis und 2,
@@ -257,9 +257,7 @@ stellen-Anforderungen nach Artikel 3 Absatz 1 der Verordnung vom 14. Juni 200217
 über Fernmeldeanlagen erstellt und betrieben werden.
 2 Programmierbare Funkanlagen dürfen nur für diejenigen Frequenzen programmiert
 
-werden, die in der Konzession beschrieben oder deren Gebrauch von der Konzessi-
-
-13
+werden, die in der Konzession beschrieben oder deren Gebrauch von der Konzessi13
 14
 15
 16
@@ -275,7 +273,9 @@ Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6569).
 Eingefügt durch Ziff. I der V vom 16. April 2008, in Kraft seit 15. Mai 2008
 (AS 2008 1913).
-SR 784.101.2
+[AS 2002 2086, 2003 4771, 2005 677, 2007 995 7085 Ziff. II, 2008 1903, 2009 5837
+6243 Anhang 3 Ziff. II 7, 2012 6561, 2014 4169, 2016 119 Art. 30 Abs. 2 Bst. e]. Siehe
+heute: die V vom 25. November 2015 (SR 784.101.2).
 
 Frequenzmanagement und Funkkonzessionen. V
 
@@ -1047,10 +1047,11 @@ Art. 49
 
 Bewilligungspflicht und -entzug
 
-1 Fernmeldeanlagen nach Artikel 6 Absatz 4 der Verordnung vom 14. Juni 200248
+1 Fernmeldeanlagen
 
-über Fernmeldeanlagen (FAV) dürfen nur mit einer Bewilligung des BAKOM in
-Betrieb genommen, erstellt und betrieben werden.
+nach Artikel 6 Absatz 2 der Verordnung vom 25. November 201548 über Fernmeldeanlagen dürfen nur in Betrieb genommen, erstellt und
+betrieben werden, wenn eine Bewilligung des BAKOM ausgestellt worden ist.49
+
 2 Bei Nichteinhalten der Bewilligung kann das BAKOM diese entschädigungslos
 
 entziehen.
@@ -1095,10 +1096,13 @@ Betrieb von nicht den Vorschriften entsprechenden Ortungs- und Überwachungssyst
 entsprechenden Anlagen erhältlich sind, die den gleichen Zweck erfüllen.
 
 48
+49
 
 16
 
 SR 784.101.2
+Fassung gemäss Art. 43 Abs. 2 der V vom 25. Nov. 2015 über Fernmeldeanlagen, in
+Kraft seit 13. Juni 2016 (AS 2016 179).
 
 Frequenzmanagement und Funkkonzessionen. V
 
@@ -1213,7 +1217,7 @@ Art. 60
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199749 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+Die Verordnung vom 6. Oktober 199750 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
 Art. 61
 
 Konzessionen nach bisherigem Recht
@@ -1225,13 +1229,8 @@ ohne Erbringen von Fernmeldediensten, welche nach bisherigem Recht erteilt worde
 
 107 Absätze 1, 3 und 4 RTVG verbunden sind, bleiben gleich lang bestehen wie
 diese Konzessionen.
-Art. 62
 
-Nationaler Frequenzzuweisungsplan
-
-1 Der nationale Frequenzzuweisungsplan bleibt unverändert in Kraft.
-
-49
+50
 
 18
 
@@ -1239,8 +1238,13 @@ Nationaler Frequenzzuweisungsplan
 
 Frequenzmanagement und Funkkonzessionen. V
 
+Art. 62
+
 784.102.1
 
+Nationaler Frequenzzuweisungsplan
+
+1 Der nationale Frequenzzuweisungsplan bleibt unverändert in Kraft.
 2 Innert zwei Jahren ab Inkrafttreten dieser Verordnung unterbreitet das BAKOM
 
 dem Bundesrat den Frequenzzuweisungsplan zur Genehmigung.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordinanza del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC)"
 short: "OGC"
 lang: "it"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160420-it-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 784.102.1
 
 (OGC)
-del 9 marzo 2007 (Stato 20 aprile 2016)
+del 9 marzo 2007 (Stato 13 giugno 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13a capoverso 3, 22 capoverso 3, 24 capoversi 1bis e 2,
@@ -266,13 +266,12 @@ radiocomunicazione
 1 Gli impianti di radiocomunicazione possono essere installati ed esercitati unica-
 
 mente se rispettano le prescrizioni tecniche applicabili alle interfacce secondo
-l’articolo 3 capoverso 1 dell’ordinanza del 14 giugno 200217 sugli impianti di telecomunicazione.
+
 12
 13
 14
 15
 16
-17
 
 4
 
@@ -284,12 +283,12 @@ Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6569).
 Introdotto dal n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008 (RU 2008 1913).
-RS 784.101.2
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
 
 784.102.1
 
+l’articolo 3 capoverso 1 dell’ordinanza del 14 giugno 200217 sugli impianti di telecomunicazione.
 2 Gli impianti di radiocomunicazione programmabili possono essere programmati
 
 soltanto con le frequenze prescritte dalla concessione o con quelle il cui utilizzo non
@@ -335,18 +334,16 @@ pubblica mobile da o verso aeromobili ai sensi del Regolamento delle radiocomuni
 bordo di aeromobili.
 2 L’UFCOM disciplina le eccezioni.
 
-Art. 13
-
-Interferenze nel traffico delle telecomunicazioni o della
-radiodiffusione
-
-1 L’UFCOM cerca, su richiesta, di determinare la causa di un’interferenza.
+17
 
 18
 19
 20
 21
 
+[RU 2002 2086, 2003 4771, 2005 677, 2007 995 7085 n. II, 2008 1903, 2009 5837 6243
+all. 3 n. II 7, 2012 6561, 2014 4169, 2016 119 art. 30 cpv. 2 lett. e. RU 2016 179 art. 42].
+Vedi ora l’O del 25 nov. 2015 (RS 784.101.2).
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6569).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
@@ -358,9 +355,14 @@ RS 0.784.403.1
 5
 
 784.102.1
+Art. 13
 
 Telecomunicazioni
 
+Interferenze nel traffico delle telecomunicazioni o della
+radiodiffusione
+
+1 L’UFCOM cerca, su richiesta, di determinare la causa di un’interferenza.
 2 L’UFCOM decide i provvedimenti volti a far cessare l’interferenza, nonché la
 
 ripartizione dei costi risultanti da questi provvedimenti.22
@@ -406,15 +408,11 @@ concedente nella forma da lei richiesta.
 2 Il richiedente fornisce tutte le informazioni necessarie all’esame della sua domanda
 
 e delle condizioni di rilascio della concessione, nonché alla definizione del contenuto di quest’ultima. Su richiesta designa un responsabile tecnico.
-2bis I richiedenti stabiliti all’estero devono indicare un indirizzo di corrispondenza in
-Svizzera presso cui possono essere notificate validamente in particolare le comunicazioni, le citazioni e le decisioni ad essi destinate.26
-
 22
 23
 
 24
 25
-26
 
 6
 
@@ -425,12 +423,13 @@ dell’O del 25 nov. 2015 sulla compatibilità elettromagnetica, con effetto dal
 (RU 2016 119).
 Nuovo testo giusta l’art. 30 cpv. 3 dell’O del 25 nov. 2015 sulla compatibilità elettromagnetica, in vigore dal 20 apr. 2016 (RU 2016 119).
 Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4425).
-Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6569).
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
 
 784.102.1
 
+2bis I richiedenti stabiliti all’estero devono indicare un indirizzo di corrispondenza in
+Svizzera presso cui possono essere notificate validamente in particolare le comunicazioni, le citazioni e le decisioni ad essi destinate.26
 3 Il richiedente può utilizzare lo spettro di frequenze soltanto dopo aver ricevuto la
 
 concessione da parte dell’autorità concedente.
@@ -480,17 +479,10 @@ Rinnovo e proroga della concessione
 si giustifica una pubblica gara ai sensi dell’articolo 24 capoverso 1 LTC.
 2 La concessione può prevedere la proroga o il rinnovo automatici.
 
-Sezione 2: Pubblica gara delle concessioni di radiocomunicazione
-Art. 20
-
-Requisiti formali
-
-1 La pubblica gara indetta per il rilascio di una concessione secondo l’articolo 24
-
-LTC è pubblicata nel Foglio federale con l’indicazione del termine per l’inoltro delle
-
+26
 27
 
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6569).
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6569).
 
@@ -500,6 +492,14 @@ Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 201
 
 Telecomunicazioni
 
+Sezione 2: Pubblica gara delle concessioni di radiocomunicazione
+Art. 20
+
+Requisiti formali
+
+1 La pubblica gara indetta per il rilascio di una concessione secondo l’articolo 24
+
+LTC è pubblicata nel Foglio federale con l’indicazione del termine per l’inoltro delle
 offerte. I documenti relativi alla pubblica gara indicano i criteri di aggiudicazione e
 la loro ponderazione.
 2 Se l’offerta è incompleta o lacunosa, l’autorità concedente può fissare un termine
@@ -545,6 +545,9 @@ Rilascio della concessione al miglior offerente
 
 vendita deve essere appropriato. L’autorità concedente fissa a tale scopo una posta
 minima. Il limite inferiore della posta minima equivale alla somma:
+
+8
+
 a.
 
 delle tasse di concessione per tutta la durata della concessione, aggiornate in
@@ -555,6 +558,10 @@ b.
 delle tasse amministrative riscosse per la pubblica gara e il rilascio della
 concessione.
 
+Gestione delle frequenze e concessioni di radiocomunicazione. O
+
+784.102.1
+
 2 L’autorità concedente può esigere dai candidati che forniscano cauzioni a garanzia
 
 del pagamento dell’importo offerto. L’importo dell’aggiudicazione è pagabile in una
@@ -562,13 +569,7 @@ volta sola, subito dopo il rilascio della concessione. Non può essere rimborsat
 concessione è limitata, sospesa, revocata, ritirata o restituita prima della sua scadenza.
 3 È applicabile per analogia l’articolo 22 capoversi 3 e 4.
 
-8
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O
-
 Art. 24
-
-784.102.1
 
 Modifica, sospensione e interruzione della procedura di pubblica
 gara
@@ -613,14 +614,6 @@ programmi con diritto d’accesso.
 2 Se le condizioni di cui al capoverso 1 non sono soddisfatte, le concessioni di radio-
 
 comunicazione ai sensi dell’articolo 25 sono di regola rilasciate mediante una pubblica gara.
-Art. 27
-
-Trasferimento
-
-Se il titolare di una concessione di radiocomunicazione ai sensi dell’articolo 25 vi
-rinuncia o non è in grado di adempiere il suo obbligo d’esercizio, previa consultazione delle emittenti di programmi con diritto d’accesso direttamente toccate,
-l’autorità concedente può trasferire la concessione di radiocomunicazione a una di
-queste emittenti.
 28
 
 RS 784.401
@@ -628,9 +621,17 @@ RS 784.401
 9
 
 784.102.1
-Art. 28
+Art. 27
 
 Telecomunicazioni
+
+Trasferimento
+
+Se il titolare di una concessione di radiocomunicazione ai sensi dell’articolo 25 vi
+rinuncia o non è in grado di adempiere il suo obbligo d’esercizio, previa consultazione delle emittenti di programmi con diritto d’accesso direttamente toccate,
+l’autorità concedente può trasferire la concessione di radiocomunicazione a una di
+queste emittenti.
+Art. 28
 
 Durata
 
@@ -679,13 +680,6 @@ digitale di programmi e servizi di telecomunicazione.
 5 L’autorità concedente disciplina i dettagli per l’utilizzazione delle frequenze OUC
 
 in digitale nella concessione di radiocomunicazione.
-Art. 29
-
-Ripresa del segnale del programma
-
-In caso di diffusione digitale, il concessionario di radiocomunicazione riprende il
-segnale di un programma con diritto d’accesso all’entrata della miscelazione del
-segnale (multiplexer).
 
 29
 
@@ -695,7 +689,15 @@ Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 20
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
 
+Art. 29
+
 784.102.1
+
+Ripresa del segnale del programma
+
+In caso di diffusione digitale, il concessionario di radiocomunicazione riprende il
+segnale di un programma con diritto d’accesso all’entrata della miscelazione del
+segnale (multiplexer).
 
 Sezione 4: Radioamatori
 Art. 3030
@@ -739,17 +741,7 @@ per la concessione per radioamatori 3:
 4. del certificato di radioamatore principiante.
 3 La concessione per l’utilizzazione di impianti di radiocomunicazione incustoditi è
 accordata soltanto alle associazioni di radioamatori.
-Art. 32
-Bande di frequenze e aggiunte all’indicativo di chiamata
-L’UFCOM definisce le bande di frequenze, i modi d’utilizzazione e le aggiunte
-all’indicativo di chiamata a disposizione dei radioamatori.
-Art. 33
 
-Utilizzazione dell’impianto di radiocomunicazione
-
-1 Il titolare di una concessione per radioamatori può utilizzare l’impianto di radio-
-
-comunicazione solo per trasmettere informazioni di carattere tecnico sulle prove di
 30
 
 Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
@@ -761,6 +753,17 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
 
 Telecomunicazioni
 
+Art. 32
+Bande di frequenze e aggiunte all’indicativo di chiamata
+L’UFCOM definisce le bande di frequenze, i modi d’utilizzazione e le aggiunte
+all’indicativo di chiamata a disposizione dei radioamatori.
+Art. 33
+
+Utilizzazione dell’impianto di radiocomunicazione
+
+1 Il titolare di una concessione per radioamatori può utilizzare l’impianto di radio-
+
+comunicazione solo per trasmettere informazioni di carattere tecnico sulle prove di
 trasmissione e di ricezione, per messaggi personali e per messaggi in casi di emergenza.
 2 Non sono ammessi in particolare:
 
@@ -814,7 +817,6 @@ Art. 36
 Impianti di radiocomunicazione di un’associazione di radioamatori
 
 Chi vuole utilizzare gli impianti di radiocomunicazione di un’associazione di radioamatori deve essere titolare del corrispondente certificato di capacità.
-
 12
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
@@ -1075,10 +1077,10 @@ Art. 49
 
 Obbligo e revoca dell’autorizzazione
 
-1 Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4 dell’ordinanza
+1 Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 2 dell’ordinanza
 
-del 14 giugno 200248 sugli impianti di telecomunicazione (OIT) possono essere
-messi in servizio, installati ed esercitati solo con un’autorizzazione dell’UFCOM.
+del 25 novembre 201548 sugli impianti di telecomunicazione possono essere messi in
+servizio, installati ed esercitati solo con un’autorizzazione dell’UFCOM.49
 2 In caso di violazione dell’autorizzazione, l’UFCOM può revocarla senza inden-
 
 nizzo.
@@ -1093,22 +1095,24 @@ tecnici compresi lo scopo e il luogo precisi dell’impiego dell’impianto. La 
 per l’esercizio di impianti di telecomunicazione fissi che provocano interferenze
 deve inoltre contenere indicazioni precise in merito al tipo e al luogo di installazione.
 
-2 Nella domanda occorre designare un dirigente tecnico e un servizio di contatto
-
-sempre disponibili durante l’impiego. Sono riconosciute come dirigenti tecnici le
-persone menzionate all’articolo 39 capoverso 2.
 47
 48
+49
 
 16
 
 Non pubblicato nella RU.
 RS 784.101.2
+Nuovo testo giusta l’art. 43 cpv. 2 dell’O del 25 nov. 2015 sugli impianti di telecomunicazione, in vigore dal 13 giu. 2016 (RU 2016 179).
 
 Gestione delle frequenze e concessioni di radiocomunicazione. O
 
 784.102.1
 
+2 Nella domanda occorre designare un dirigente tecnico e un servizio di contatto
+
+sempre disponibili durante l’impiego. Sono riconosciute come dirigenti tecnici le
+persone menzionate all’articolo 39 capoverso 2.
 3 L’articolo 39 capoverso 3 è applicabile per analogia.
 
 Art. 51
@@ -1160,7 +1164,13 @@ Esercizio di prova di impianti fissi che provocano interferenze
 
 zioni in merito alla modalità di esecuzione, al decorso, ai risultati e all’inizio e al
 termine delle prove.
+
+17
+
+784.102.1
 Art 54
+
+Telecomunicazioni
 
 Eliminazione delle interferenze su impianti di telecomunicazione
 fissi che provocano interferenze e sistemi di localizzazione e di
@@ -1168,12 +1178,6 @@ sorveglianza
 
 Le interferenze che sono comunicate al servizio di contatto di cui all’articolo 50
 capoverso 2 vanno prontamente eliminate. Se l’interferenza non può essere eliminata
-17
-
-784.102.1
-
-Telecomunicazioni
-
 entro un’ora, l’impianto o il sistema va disattivato immediatamente. L’impianto o il
 sistema può essere rimesso in esercizio solo dopo l’eliminazione dell’interferenza.
 L’UFCOM deve essere informato sulla causa dell’interferenza e sulle misure adottate per eliminarla.
@@ -1233,20 +1237,20 @@ disposizioni d’esecuzione tecniche ed amministrative.
 
 amministrative che rientrano nel campo d’applicazione della presente ordinanza.
 Collabora con le autorità delle telecomunicazioni estere.
+
+18
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O
+
 Art. 59
+
+784.102.1
 
 Collaborazione con altri organi
 
 1 Se ciò è necessario e opportuno, gli organi civili competenti collaborano tra loro o
 
 con gli organi militari, in particolare per l’identificazione delle fonti di interferenze.
-
-18
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O
-
-784.102.1
-
 2 La gamma dello spettro delle frequenze utilizzata esclusivamente dall’esercito per
 
 le utilizzazioni militari è controllata dagli organi militari.
@@ -1254,7 +1258,7 @@ Art. 60
 
 Diritto previgente: abrogazione
 
-È abrogata l’ordinanza del 6 ottobre 199749 sulla gestione delle frequenze e sulle
+È abrogata l’ordinanza del 6 ottobre 199750 sulla gestione delle frequenze e sulle
 concessioni di radiocomunicazione.
 Art. 61
 
@@ -1282,7 +1286,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-49
+50
 
 [RU 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
 
