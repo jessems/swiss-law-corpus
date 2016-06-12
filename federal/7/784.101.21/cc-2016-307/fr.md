@@ -1,0 +1,672 @@
+---
+jurisdiction: "CH"
+sr: "784.101.21"
+eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
+title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
+short: "OOIT"
+lang: "fr"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20160613-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance de l’OFCOM
+sur les installations de télécommunication
+
+784.101.21
+
+(OOIT)
+du 26 mai 2016 (Etat le 13 juin 2016)
+
+L’Office fédéral de la communication (OFCOM),
+vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
+vu les art. 3, 7, al. 3, 8, al. 2, 17, al. 3, 26, al. 5, 27, al. 1, 33, al. 1 et 3, et 35 de
+l’ordonnance du 25 novembre 2015 sur les installations de télécommunication
+(OIT)2,
+arrête:
+
+Art. 1
+
+Exigences essentielles additionnelles
+
+Les exigences essentielles additionnelles applicables visées à l’art. 7, al. 3, OIT et
+les installations de radiocommunication concernées figurent à l’annexe 1.
+Art. 2
+
+Interfaces
+
+1 Les prescriptions techniques applicables aux interfaces, conformément à l’art. 3,
+
+al. 1, OIT, figurent à l’annexe 2.
+2 Les prescriptions concernant l’emplacement des interfaces prescrites figurent à
+
+l’annexe 1, ch. 4, de l’ordonnance de l’Office fédéral de la communication du
+9 décembre 1997 sur les services de télécommunication et les ressources d’adressage3.
+Art. 3
+
+Obligation des organismes d’évaluation de la conformité
+
+Les organismes d’évaluation de la conformité doivent participer aux activités de
+réglementation en matière d’installations de radiocommunication et de planification
+des fréquences des entités suivantes:
+a.
+
+comité des communications électroniques (Electronic Communications
+Committee, ECC);
+
+b.
+
+sous-groupes de l’ECC pertinents pour les domaines couverts par l’accréditation ou la désignation.
+
+RO 2016 1673
+1
+RS 784.10
+2
+RS 784.101.2
+3
+RS 784.101.113
+
+1
+
+784.101.21
+Art. 4
+
+Télécommunications
+
+Homologation d’installations de radiocommunication destinées
+à être exploitées pour assurer la sécurité publique par des autorités
+
+1 La procédure d’homologation visée à l’art. 26 OIT figure à l’annexe 4.
+2 Les prescriptions techniques et administratives applicables aux installations de
+radiocommunication destinées à être exploitées pour assurer la sécurité publique par
+les autorités énoncées à l’art. 27, al. 4, OIT figurent à l’annexe 5.
+
+Art. 5
+
+Autorisation de mise à disposition sur le marché d’installations
+de radiocommunication destinées à être exploitées pour assurer
+la sécurité publique par des autorités
+
+1 Pour obtenir une autorisation de mettre à disposition sur le marché des installations
+
+de radiocommunication destinées à être exploitées pour assurer la sécurité publique
+par des autorités (art. 27 OIT), le requérant doit disposer d’un chef technique au sens
+de l’art. 39, al. 2, de l’ordonnance du 9 mars 2007 sur la gestion des fréquences et
+les concessions de radiocommunication (OGC)4.
+2 L’art. 39, al. 3, OGC s’applique par analogie.
+
+Art. 6
+
+Installations de télécommunication filaires utilisant
+la technologie CPL
+
+Les prescriptions techniques et administratives sur la mise en place et l’exploitation
+d’installations de télécommunication filaires utilisant la technologie des courants
+porteurs en ligne (CPL), conformément à l’art. 33, al. 1, OIT, figurent à l’annexe 5.
+Art. 7
+
+Remise d’installations de radiocommunication
+
+1 Les installations de radiocommunication visées à l’art. 25, al. 1, let. a, OIT ne
+
+peuvent être remises qu’à des autorités militaires, à des organismes de la protection
+civile ou à d’autres organismes agissant dans des situations extraordinaires. La
+remise doit se faire contre quittance.
+2 Les installations émettrices pour radioamateurs disponibles dans le commerce,
+
+neuves ou usagées, peuvent être remises uniquement:
+a.
+
+aux titulaires d’une concession de radioamateur au sens de l’art. 30 OGC5
+contre quittance et présentation de ladite concession;
+
+b.
+
+aux opérateurs économiques, contre quittance.
+
+3 La quittance doit comporter le nombre, la marque et le type des installations de
+
+radiocommunication remises, l’adresse et la signature de la personne à qui les installations ont été remises et, le cas échéant, le numéro de la concession présentée. Elle
+ne doit pas être signée lorsque les installations sont envoyées par la poste.
+4 Quiconque remet une installation de radiocommunication, conformément à l’al. 2,
+
+let. a, doit conserver la quittance pendant deux ans.
+4
+5
+
+2
+
+RS 784.102.1
+RS 784.102.1
+
+Installations de télécommunication. O de l’OFCOM
+
+784.101.21
+
+5 Quiconque remet des installations, conformément aux art. 6, al. 2, et 25, al. 1,
+
+let. a, OIT doit conserver pendant cinq ans les pièces justificatives concernant la
+mise à disposition sur le marché, en particulier le bulletin de livraison et la facture.
+Art. 8
+
+Mise en place et exploitation d’installations de télécommunication
+usagées
+
+Les installations de télécommunication usagées pour lesquelles les normes techniques applicables ont été modifiées de manière substantielle (art. 35 OIT) ainsi que
+les prescriptions sur leur mise en place et leur exploitation figurent à l’annexe 3.
+Art. 9
+
+Modification des normes techniques désignées par l’OFCOM
+
+En cas de modification d’une norme technique désignée, l’OFCOM publie dans la
+Feuille fédérale la date à partir de laquelle la présomption de conformité cesse pour
+les installations de radiocommunication conformes à la version précédente.
+Art. 10
+
+Abrogation d’un autre acte
+
+L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur les
+installations de télécommunication6 est abrogée.
+Art. 11
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 13 juin 2016.
+
+6
+
+[RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
+6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
+4129, 2014 919 4357, 2015 2771 4977]
+
+3
+
+784.101.21
+
+Télécommunications
+
+Annexe 1
+(art. 1)
+
+Exigences essentielles additionnelles applicables visées à l’art. 7,
+al. 3, OIT et installations de radiocommunication concernées
+Installations de radiocommunication
+concernées
+
+Exigence(s) essenRéférence/source
+tielle(s) additionnelle(s)
+applicable(s)
+
+Installations de radiocommunication soumises à
+l’arrangement régional relatif
+au service radiotéléphonique
+sur les voies de navigation
+intérieure
+
+art. 7, al. 3, let. g,
+OIT
+
+Décision 2000/637/CE de la Commission du 22 septembre 2000 relative à
+l’application de l’art. 3, par. 3, point e),
+de la directive 1999/5/CE
+aux équipements hertziens soumis à
+l’accord régional relatif aux services
+radiotéléphoniques dans la navigation
+intérieure
+Version du JO L 269 du 21.10.2000,
+p. 50
+
+Installations de radiocomart. 7, al. 3, let. g,
+munications marines destinées
+OIT
+à être utilisées à bord des
+navires non soumis à la
+Convention internationale du
+1er novembre 1974 pour la
+sauvegarde de la vie humaine en
+mer (convention SOLAS)7, en
+vue de participer au système
+mondial de détresse et de
+sécurité en mer (SMDSM)
+
+Décision 2013/638/UE de la Commission du 12 août 2013 concernant les
+exigences essentielles relatives aux
+équipements hertziens marins destinés
+à être utilisés à bord des navires non
+soumis à la convention SOLAS en vue
+de participer au système mondial de
+détresse et de sécurité en mer
+(SMDSM)
+Version du JO L 296 du 7.11.2013,
+p. 22
+
+Balises d’avalanche avec une
+fréquence de travail de 457 kHz
+
+art. 7, al. 3, let. g,
+OIT
+
+Décision 2001/148/CE de la Commission du 21 février 2001 concernant
+l’application de l’art. 3, par. 3, point e),
+de la directive 1999/5/CE sur les
+balises d’avalanche
+Version du JO L 55 du 24.2.2001, p. 65
+
+Equipements hertziens destinés
+à équiper des navires nonSOLAS et à participer
+au système d’identification
+automatique (AIS)
+
+art. 7, al. 3, let. g,
+OIT
+
+Décision 2003/213/CE de la Commission du 25 mars 2003 relative à
+l’application de l’art. 3, par. 3, point e),
+de la directive 1999/5/CE du Parlement
+européen et du Conseil aux équipements hertziens destinés à équiper des
+navires non-SOLAS et à participer au
+système d’identification automatique
+(Automatic Identification System: AIS)
+Version du JO L81 du 28.3.2003, p. 46
+
+7
+
+4
+
+RS 0.747.363.33
+
+784.101.21
+
+Installations de télécommunication. O de l’OFCOM
+
+Installations de radiocommunication
+concernées
+
+Exigence(s) essenRéférence/source
+tielle(s) additionnelle(s)
+applicable(s)
+
+Balises de localisation CospasSarsat (406 MHz)
+
+art. 7, al. 3, let. g,
+OIT
+
+Décision 2005/631/CE de la Commission du 29 août 2005 concernant les
+exigences essentielles visées par la
+directive 1999/5/CE du Parlement
+européen et du Conseil assurant l’accès
+des services d’urgence aux balises de
+localisation Cospas-Sarsat
+Version du JO L 225 du 31.8.2005,
+p. 28
+
+5
+
+784.101.21
+
+Télécommunications
+
+Annexe 2
+(art. 2, al. 1)
+
+Prescriptions techniques applicables aux interfaces,
+conformément à l’art. 3, al. 1, OIT8
+Nº
+
+Titre du document
+
+RIR0000
+RIR0101
+RIR0102
+RIR0103
+RIR0104
+RIR0201
+RIR0203
+RIR0301
+RIR0302
+RIR0501
+RIR0503
+RIR0504
+RIR0506
+RIR0507
+RIR0510
+RIR0601
+RIR0603
+RIR0604
+RIR0702
+RIR0703
+RIR0705
+RIR0806
+RIR0808
+RIR0809
+RIR1001
+RIR1002
+RIR1003
+RIR1004
+RIR1005
+RIR1006
+RIR1007
+
+Prescription technique d’interface: document de base
+Communication aéronautique
+Navigation aéronautique
+Surveillance aéronautique
+Systèmes de détresse aéronautique
+Emetteurs de radiodiffusion terrestre
+Installations auxiliaires à la radiodiffusion (SAP/SAB et ENG/OB)
+Faisceaux hertziens point à multipoint
+Faisceaux hertziens point à point
+Téléphonie digitale cellulaire
+Téléphones sans fil
+Equipements radio pour services d’urgence
+Installations de recherche de personnes (pager)
+Installations de radiocommunication PMR/PAMR
+Systèmes intelligents de transport (ITS)
+Terminaux pour le système global de détresse et de sûreté maritime
+Communication maritime
+Radionavigation maritime
+Sondes météorologiques
+Radars météorologiques
+Wind-Profiler
+Stations terriennes fixes de communication par satellite (FSS)
+Stations terriennes mobiles de communication par satellite (MSS)
+Systèmes de radionavigation par satellite (RNSS)
+Systèmes d’alarme
+Applications ferroviaires
+Recherche, suivi et acquisition de données
+Radiorepérage
+Applications inductives
+Applications sans fil dans le domaine de la santé
+Télécommandes de modèles réduits
+
+8
+
+6
+
+Edition
+
+8
+6
+6
+5
+2
+11
+16
+8
+22
+14
+6
+7
+7
+15
+4
+7
+7
+8
+4
+5
+4
+10
+12
+2
+10
+9
+11
+12
+10
+12
+7
+
+Les prescriptions applicables aux interfaces peuvent être obtenues auprès de l’Office
+fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne, ou
+consultées sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales
+> Pratique en matière d’exécution > Appareils et installations > Prescriptions techniques
+d’interface (RIR).
+
+Installations de télécommunication. O de l’OFCOM
+
+784.101.21
+
+Nº
+
+Titre du document
+
+RIR1008
+RIR1009
+RIR1010
+RIR1011
+RIR1012
+RIR1013
+RIR1021
+RIR1023
+RIR1101
+RIR1102
+RIR1108
+
+Applications à courte portée non spécifiques
+Microphones sans fil
+Systèmes de transmission de données à large bande
+Identification par fréquence radio (RFID)
+Télématique des transports et du trafic (TTT)
+Applications audio sans fil
+Télécommande, transmission de données et télémétrie à puissance élevée
+Applications à bande ultra large (UWB)
+Equipements radioamateurs
+Equipements radio CB
+Radiolocalisation (civil)
+
+Edition
+
+15
+19
+13
+9
+9
+13
+10
+8
+9
+7
+6
+
+7
+
+784.101.21
+
+Télécommunications
+
+Annexe 3
+(art. 8)
+
+Mise en place et exploitation d’installations de
+télécommunication usagées, conformément à l’art. 35 OIT
+Installations/types d’installations
+
+Prescription
+
+UHF PMR avec une largeur de bande
+de 25 kHz
+
+Sous réserve d’une concession appropriée, l’exploitation n’est plus autorisée
+depuis le 1er janvier 2008.
+
+(Suppression de la largeur de bande de
+25 kHz dans les fréquences UHF suite
+à la modification de la RIR 05079)
+
+9
+
+8
+
+Voir annexe 2.
+
+Installations de télécommunication. O de l’OFCOM
+
+784.101.21
+Annexe 4
+(art. 4, al. 1)
+
+Procédure d’homologation d’installations de
+radiocommunication destinées à être exploitées pour
+assurer la sécurité publique par des autorités
+1
+
+Demande d’homologation
+
+1.1
+
+Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique
+par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc10, accompagnée de la documentation technique prévue à
+l’art. 14 OIT.
+
+1.2
+
+Les rapports d’essais (art. 14, al. 4, let. h, OIT) doivent être établis par un
+laboratoire d’essai reconnu conformément à l’art. 17 OIT.
+
+1.3
+
+Si le requérant se fonde sur un rapport d’essai ou un certificat d’homologation établi pour un tiers, il doit fournir la preuve que son installation de
+radiocommunication est en tous points identique à celle qui a été essayée ou
+homologuée initialement.
+
+2
+
+Homologation
+
+2.1
+
+Le certificat d’homologation est délivré au nom du requérant et est intransmissible. Il ne confère pas un droit exclusif à son titulaire.
+
+2.2
+
+Si l’installation de radiocommunication homologuée est le modèle d’une
+série, le certificat d’homologation est valable pour les autres installations de
+son titulaire à condition qu’elles soient en tous points identiques à l’installation qui a été homologuée.
+
+3
+
+Obligation d’aviser
+
+3.1
+
+Le titulaire du certificat d’homologation est tenu d’aviser préalablement
+l’OFCOM lorsqu’il veut modifier la caractérisation (art. 18, al. 4, OIT) ou
+changer de raison sociale ou d’adresse, ou, dans le cas d’une personne
+morale, lorsqu’elle va être dissoute.
+
+3.2
+
+Il doit également aviser l’OFCOM de toute modification technique qu’il
+envisage d’apporter à l’installation au moyen de la formule ad hoc11.
+L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
+
+10
+11
+
+Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
+l’Avenir, case postale, 2501 Bienne.
+Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
+l’Avenir, case postale, 2501 Bienne.
+
+9
+
+784.101.21
+
+Télécommunications
+
+4
+
+Durée de l’homologation
+
+4.1
+
+En règle générale, l’homologation est accordée pour une durée indéterminée.
+
+4.2
+
+Elle prend fin notamment au décès de son titulaire ou, s’il s’agit d’une
+personne morale, à la dissolution de celle-ci.
+
+4.3
+
+L’OFCOM détermine si l’extinction d’une homologation a des effets sur les
+installations de radiocommunication qui sont déjà mises sur le marché.
+
+5
+
+Numéro d’homologation
+
+5.1
+
+La représentation graphique du numéro d’homologation est la suivante:
+CH.yy.iiii
+
+5.2
+
+Dans les représentations graphiques mentionnées au ch. 5.1, les chiffres et
+lettres ont la signification suivante:
+a) yy: les deux derniers chiffres de l’année où le certificat d’homologation
+a été délivré;
+b) iiii: numéro individuel à quatre chiffres.
+
+10
+
+Installations de télécommunication. O de l’OFCOM
+
+784.101.21
+Annexe 5
+(art. 4, al. 2, et 6)
+
+Prescriptions techniques et administratives diverses
+No
+
+Titre du document12
+
+PTA 5.1
+(art. 6)
+
+Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des
+courants porteurs en ligne (CPL) dans le cadre de services de télécommunication et de réseaux privés s’étendant sur plusieurs bâtiments non contigus
+Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
+la sécurité publique par des autorités: installations perturbatrices dans
+les établissements d’exécution des peines.
+Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
+la sécurité publique par des autorités: installations perturbatrices
+mobiles pour les autorités de police et d’exécution des peines.
+Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer
+la sécurité publique par des autorités: installations de localisation, de
+surveillance et de communication exploitées par les autorités de
+police et de poursuite pénale.
+
+PTA 5.2
+(art. 4, al. 2)
+PTA 5.3
+(art. 4, al. 2)
+PTA 5.4
+(art. 4, al. 2)
+
+12
+
+Edition
+
+3
+
+1
+
+1
+
+1
+
+Ces prescriptions techniques et administratives peuvent être obtenues auprès de l’Office
+fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou consultées
+sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique
+en matière d’exécution > Appareils et installations > Autres prescriptions.
+
+11
+
+784.101.21
+
+12
+
+Télécommunications
