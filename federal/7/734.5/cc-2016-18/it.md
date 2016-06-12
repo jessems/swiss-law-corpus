@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordinanza del 25 novembre 2015 sulla compatibilità elettromagnetica (OCEM)"
 short: "OCEM"
 lang: "it"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-18-20160420-it-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-18-20160613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla compatibilità elettromagnetica
 734.5
 
 (OCEM)
-del 25 novembre 2015 (Stato 20 aprile 2016)
+del 25 novembre 2015 (Stato 13 giugno 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 capoverso 2 lettera d della legge del 24 giugno 19021 sugli impianti
@@ -195,6 +195,7 @@ La presente ordinanza non si applica:
 4
 5
 6
+7
 
 a.
 
@@ -212,7 +213,7 @@ inaccettabili;
 c.
 
 agli impianti di radiocomunicazione ai sensi dell’articolo 2 capoverso 1
-lettera a dell’ordinanza del 14 giugno 20024 sugli impianti di telecomunicazione utilizzati dai radioamatori, ad eccezione di impianti messi a disposizione sul mercato;
+lettera a dell’ordinanza del 25 novembre 20154 sugli impianti di telecomunicazione5 utilizzati dai radioamatori, ad eccezione di impianti messi a disposizione sul mercato;
 
 d.
 
@@ -225,10 +226,10 @@ ai moduli di prova confezionati utilizzati da specialisti unicamente in struttur
 
 f.
 
-agli apparecchi utilizzati esclusivamente dalle autorità competenti per adempiere i compiti previsti dalla legge militare del 3 febbraio 19955, dalla legge
-federale del 21 marzo 19976 sulle misure per la salvaguardia della sicurezza
-
-RS 784.101.2
+agli apparecchi utilizzati esclusivamente dalle autorità competenti per adempiere i compiti previsti dalla legge militare del 3 febbraio 19956, dalla legge
+federale del 21 marzo 19977 sulle misure per la salvaguardia della sicurezza
+RS 784.101.2.
+Nuova espr. giusta l’art. 43 cpv. 1 lett. d dell’O del 25 nov. 2015 sugli impianti di telecomunicazione, in vigore dal 13 giu. 2016 (RU 2016 179).
 RS 510.10
 RS 120
 
@@ -238,7 +239,7 @@ RS 120
 
 Impianti elettrici
 
-interna e dalla legge federale del 3 ottobre 20087 sul servizio informazioni
+interna e dalla legge federale del 3 ottobre 20088 sul servizio informazioni
 civile.
 Art. 4
 
@@ -270,7 +271,7 @@ Stato dell’economia, designa le norme tecniche atte a concretizzare i requisit
 rare norme tecniche o può farlo direttamente.
 4 L’UFCOM pubblica le norme tecniche designate nel Foglio federale mediante
 
-rinvio8.
+rinvio9.
 Art. 6
 
 Adempimento dei requisiti essenziali per le apparecchiature
@@ -290,20 +291,25 @@ Laboratori di prova e organismi di valutazione della conformità
 1 I laboratori di prova e gli organismi di valutazione della conformità che redigono
 
 rapporti o rilasciano dichiarazioni devono essere:
-a.
 
-7
 8
+9
 
 4
 
-accreditati secondo l’ordinanza del 17 giungo 19969 sull’accreditamento e
-sulla designazione;
 RS 121
-Le norme tecniche designate possono essere consultate od ottenute dietro pagamento
-presso l'Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur o all’indirizzo Internet: www.snv.ch
+Le norme tecniche designate possono essere consultate gratuitamente od ottenute a
+pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70,
+8404 Winterthur; www.snv.ch.
 
 Compatibilità elettromagnetica. O
+
+734.5
+
+a.
+
+accreditati secondo l’ordinanza del 17 giungo 199610 sull’accreditamento e
+sulla designazione;
 
 b.
 
@@ -312,8 +318,6 @@ riconosciuti in Svizzera in virtù di accordi internazionali; oppure
 c.
 
 autorizzati in altro modo dal diritto svizzero.
-
-734.5
 
 2 Chi si fonda su documenti di un organismo diverso da quelli citati nel capoverso 1
 
@@ -354,6 +358,9 @@ Documentazione tecnica
 1 Il fabbricante allestisce la documentazione tecnica prima dell’immissione in com-
 
 mercio dell’apparecchio e la tiene aggiornata. La documentazione tecnica deve:
+
+10
+
 a.
 
 permettere la valutazione della conformità dell’apparecchio ai requisiti
@@ -363,12 +370,6 @@ b.
 
 dimostrare la conformità dell’apparecchio a detti requisiti.
 
-2 La documentazione tecnica elenca le esigenze applicabili e contiene i progetti, la
-
-fabbricazione e il funzionamento dell’apparecchio, sempre che ciò sia importante ai
-fini della valutazione.
-9
-
 RS 946.512
 
 5
@@ -377,6 +378,9 @@ RS 946.512
 
 Impianti elettrici
 
+2 La documentazione tecnica elenca le esigenze applicabili e contiene i progetti, la
+fabbricazione e il funzionamento dell’apparecchio, sempre che ciò sia importante ai
+fini della valutazione.
 3 Se il fabbricante applica la procedura di cui all’articolo 9 capoverso 1 lettera b, la
 documentazione tecnica deve contenere un’analisi e una valutazione dei rischi
 adeguate.
@@ -440,17 +444,16 @@ documentazione tecnica
 
 zera, l’importatore devono poter presentare una copia della dichiarazione di conformità e della documentazione tecnica durante dieci anni a decorrere dalla data
 dell’immissione in commercio dell’apparecchio.
-2 In caso di immissione in commercio di serie di apparecchi, il termine decorre dalla
-
-data dell’immissione in commercio dell’ultimo esemplare della serie in questione.
-
 6
 
 Compatibilità elettromagnetica. O
 
-Art. 13
-
 734.5
+
+2 In caso di immissione in commercio di serie di apparecchi, il termine decorre dalla
+
+data dell’immissione in commercio dell’ultimo esemplare della serie in questione.
+Art. 13
 
 Marchio di conformità, informazioni di identificazione e
 rintracciabilità
@@ -502,16 +505,17 @@ anche sull’imballaggio.
 3 Le informazioni necessarie per consentire un utilizzo dell’apparecchio conforme
 
 allo scopo previsto devono figurare nelle istruzioni allegate all’apparecchio.
-4 Le informazioni devono essere redatte in modo comprensibile per gli utilizzatori
-
-finali e in una lingua ufficiale del luogo di vendita. In località bilingui devono essere
-redatte nelle due lingue ufficiali.
 
 7
 
 734.5
 
 Impianti elettrici
+
+4 Le informazioni devono essere redatte in modo comprensibile per gli utilizzatori
+
+finali e in una lingua ufficiale del luogo di vendita. In località bilingui devono essere
+redatte nelle due lingue ufficiali.
 
 Sezione 3:
 Apparecchi destinati a essere incorporati in un impianto fisso
@@ -564,19 +568,20 @@ Obblighi in materia di trasporto e stoccaggio
 Fintanto che un apparecchio è sotto la responsabilità degli importatori e dei distributori, questi ultimi devono garantire che le condizioni del suo stoccaggio o del suo
 trasporto non compromettano la sua conformità ai requisiti essenziali della presente
 ordinanza.
+
+8
+
+Compatibilità elettromagnetica. O
+
 Art. 18
+
+734.5
 
 Obblighi di controllo
 
 1 I fabbricanti e gli importatori, che ritengono o hanno motivo di supporre che un
 
 apparecchio da essi immesso in commercio non sia conforme alla presente ordinanza, devono adottare senza indugio le misure correttive necessarie per renderlo conforme o, se necessario, per ritirarlo o richiamarlo.
-8
-
-Compatibilità elettromagnetica. O
-
-734.5
-
 2 I distributori, che ritengono o hanno motivo di supporre che un apparecchio da essi
 
 messo a disposizione sul mercato non sia conforme alla presente ordinanza, devono
@@ -617,6 +622,12 @@ eseguito il montaggio. Questi documenti sono consegnati al proprietario degli im
 proprietario deve conservare questa documentazione finché l’impianto è in
 servizio. Deve fornirla all’UFCOM su sua richiesta.
 
+9
+
+734.5
+
+Impianti elettrici
+
 Capitolo 4: Messa in servizio e utilizzo delle apparecchiature
 Art. 21
 1 Le apparecchiature messe in servizio devono essere conformi alla presente ordi-
@@ -626,12 +637,6 @@ conformemente all’impiego previsto.
 2 La messa in servizio e l’utilizzo di un’apparecchiatura devono essere conformi alle
 
 istruzioni del fabbricante.
-9
-
-734.5
-
-Impianti elettrici
-
 3 Se un fornitore di servizi mette in servizio un’apparecchiatura, deve rispettare le
 
 regole tecniche riconosciute.
@@ -669,6 +674,13 @@ Principi
 1 L’UFCOM controlla che le apparecchiature messe a disposizione sul mercato,
 
 messe in servizio, installate o utilizzate siano conformi alla presente ordinanza.
+
+10
+
+Compatibilità elettromagnetica. O
+
+734.5
+
 2 A tal fine l’UFCOM effettua prove per campionatura. Procede anche a controlli se
 
 ha motivo di supporre che un’apparecchiatura non adempia le prescrizioni della
@@ -683,12 +695,6 @@ fornisca, per un periodo determinato, informazioni sull’importazione di appare
 5 Se, nel quadro delle sue attività ordinarie, l’AFD scopre apparecchi dei quali, in
 
 base a una lista di controllo allestita dall’UFCOM, sospetta che non adempiono le
-10
-
-Compatibilità elettromagnetica. O
-
-734.5
-
 prescrizioni della presente ordinanza, ne preleva un campione e lo trasmette
 all’UFCOM senza indugio.
 Art. 25
@@ -740,6 +746,12 @@ sente il proprietario dello stesso.
 sabile della messa a disposizione sul mercato dell’apparecchio o del proprietario
 dell’impianto fisso, qualora le prove dimostrino che l’apparecchio o l’impianto fisso
 non soddisfa i requisiti richiesti.
+11
+
+734.5
+
+Impianti elettrici
+
 4 L’UFCOM può far eseguire la prova da un laboratorio, se non può effettuarla esso
 
 stesso. In questo caso, alla persona responsabile della messa a disposizione sul
@@ -754,12 +766,6 @@ Misure
 1 Se dal controllo risulta una violazione delle prescrizioni della presente ordinanza,
 
 l’UFCOM ordina le misure adeguate dopo aver sentito la persona responsabile della
-11
-
-734.5
-
-Impianti elettrici
-
 messa a disposizione sul mercato dell’apparecchio, l’utilizzatore o il proprietario
 dell’apparecchiatura.
 2 Se
@@ -821,22 +827,22 @@ gratuito a tutte le apparecchiature.
 
 la ripartizione dei costi risultanti da queste misure.
 
+12
+
+Compatibilità elettromagnetica. O
+
+734.5
+
 Capitolo 9: Tasse
 Art. 29
 1 L’UFCOM percepisce una tassa per:
 
 a.
 
-12
-
 le decisioni prese in adempimento dei suoi compiti di controllo, se constata
 che le disposizioni della presente ordinanza non sono state rispettate;
 
-Compatibilità elettromagnetica. O
-
 b.
-
-734.5
 
 le spese dovute alla localizzazione dell’origine di un’interferenza presso il
 gestore dell’apparecchiatura che genera un’interferenza o ne è disturbata, se
@@ -852,7 +858,7 @@ oraria di 210 franchi.
 3 La tassa riscossa per determinare l’origine di un’interferenza ammonta ad almeno
 
 175 franchi. Essa non comprende il tempo necessario per recarsi sul posto.
-4 Si applicano inoltre le disposizioni dell’ordinanza generale dell’8 settembre 200410
+4 Si applicano inoltre le disposizioni dell’ordinanza generale dell’8 settembre 200411
 
 sugli emolumenti.
 
@@ -861,10 +867,10 @@ Art. 30
 
 Abrogazione e modifica di altri atti
 
-1 L’ordinanza del 18 novembre 200911 sulla compatibilità elettromagnetica è abro-
+1 L’ordinanza del 18 novembre 200912 sulla compatibilità elettromagnetica è abro-
 
 gata.
-2 e 3 …12
+2 e 3 …13
 
 Art. 31
 
@@ -872,12 +878,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 aprile 2016.
 
-10
 11
 12
+13
 
 RS 172.041.1
-[RU 2009 6243, 2010 3619 e 2014 4159]
+[RU 2009 6243, 2010 3619, 2014 4159]
 Le mod. possono essere consultate alla RU 2016 119.
 
 13
@@ -923,14 +929,14 @@ Marchio di conformità estero
 2.1
 
 È ammesso il marchio di conformità definito nell’allegato 2 del regolamento
-(CE) n. 765/200813. L’illustrazione ha carattere informativo.
+(CE) n. 765/200814. L’illustrazione ha carattere informativo.
 
 2.2
 
 L’apposizione di questo marchio di conformità deve rispettare i principi
 generali definiti nell’articolo 30 del regolamento (CE) n. 765/2008.
 
-13
+14
 
 14
 
@@ -1006,12 +1012,6 @@ conforme alle prescrizioni della presente ordinanza ad esso applicabili.
 Il fabbricante compila una dichiarazione scritta di conformità per ogni
 modello di apparecchio.
 
-15
-
-734.5
-
-Impianti elettrici
-
 6
 
 Mandatario
@@ -1021,13 +1021,17 @@ Mandatario
 Gli obblighi del fabbricante previsti nel numero 5 possono essere adempiuti
 dal suo mandatario, a suo nome e sotto la sua responsabilità, purché siano
 specificati nel mandato.
+15
 
+734.5
 6.2
+
+16
+
+Impianti elettrici
 
 La progettazione e la produzione di apparecchi, nonché la redazione della
 documentazione tecnica non possono essere delegate al mandatario.
-
-16
 
 734.5
 
@@ -1293,9 +1297,9 @@ Firmato a nome e per conto di:
 2 La dichiarazione di conformità per un apparecchio con il marchio di conformità
 
 estero secondo l’allegato 1 numero 2 va redatta in base al modello di cui all’allegato
-IV della direttiva 2014/30/UE14.
+IV della direttiva 2014/30/UE15.
 
-14
+15
 
 20
 

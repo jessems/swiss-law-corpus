@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique (OCEM)"
 short: "OCEM"
 lang: "fr"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-18-20160420-fr-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-18-20160613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la compatibilité électromagnétique
 734.5
 
 (OCEM)
-du 25 novembre 2015 (Etat le 20 avril 2016)
+du 25 novembre 2015 (Etat le 13 juin 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 3, al. 2, let. d, de la loi du 24 juin 1902 sur les installations électriques1,
@@ -150,8 +150,7 @@ m. importateur: toute personne physique ou morale établie en Suisse qui effectu
 n.
 
 distributeur: toute personne physique ou morale faisant partie de la chaîne
-d’approvisionnement, autre que le fabricant ou l’importateur, qui met un
-appareil à disposition sur le marché;
+d’approvisionnement, autre que le fabricant ou l’importateur, qui met un appareil à disposition sur le marché;
 
 o.
 
@@ -210,8 +209,8 @@ prévue;
 c.
 
 aux installations de radiocommunication au sens de l’art. 2, al. 1, let. a, de
-l’ordonnance du 14 juin 2002 sur les installations de télécommunication4 utilisées par les radioamateurs, à moins que ces installations ne soient mises à
-disposition sur le marché;
+l’ordonnance du 25 novembre 2015 sur les installations de télécommunication4 utilisées par les radioamateurs, à moins que ces installations ne soient
+mises à disposition sur le marché;
 
 d.
 
@@ -224,7 +223,8 @@ e.
 aux kits d’évaluation sur mesure destinés à être utilisés par des professionnels seulement dans des installations de recherche et de développement à de
 telles fins;
 
-RS 784.101.2
+RS 784.101.2. Nouvelle expression selon l’art. 43 al. 1 let. d de l’O du 25 nov. 2015 sur
+les installations de télécommunication, en vigueur depuis le 13 juin 2016 (RO 2016 179).
 
 3
 
@@ -246,8 +246,7 @@ Exigences essentielles
 Les équipements doivent être conçus et fabriqués conformément à l’état de la technique, de façon à garantir:
 a.
 
-que les perturbations électromagnétiques produites ne dépassent pas le
-niveau au-delà duquel les installations de télécommunication au sens de
+que les perturbations électromagnétiques produites ne dépassent pas le niveau au-delà duquel les installations de télécommunication au sens de
 l’art. 3, let. d, LTC et les autres équipements ne peuvent pas fonctionner
 comme prévu;
 
@@ -293,8 +292,9 @@ partir de quel moment la présomption de conformité énoncée à l’al. 1 cess
 RS 510.10
 RS 120
 RS 121
-Les normes peuvent être consultées ou obtenues contre paiement auprès de l’Association
-suisse de normalisation, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de
+l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour,
+www.snv.ch.
 
 Compatibilité électromagnétique. O
 
@@ -352,8 +352,7 @@ le contrôle interne de la fabrication (annexe 2);
 
 b.
 
-l’examen de type suivi par la conformité au type sur la base du contrôle
-interne de la fabrication (annexe 3).
+l’examen de type suivi par la conformité au type sur la base du contrôle interne de la fabrication (annexe 3).
 
 2 Le fabricant peut choisir de restreindre l’application de la procédure visée à l’al. 1,
 
@@ -415,8 +414,7 @@ d.
 une liste des normes techniques visées à l’art. 5, appliquées entièrement ou
 en partie et, lorsque ces normes n’ont pas été appliquées, la description des
 solutions adoptées pour satisfaire aux exigences essentielles de la présente
-ordonnance, y compris une liste des autres spécifications techniques pertinentes appliquées; en cas d’application partielle des normes techniques
-visées à l’art. 5, la documentation technique précise les parties appliquées;
+ordonnance, y compris une liste des autres spécifications techniques pertinentes appliquées; en cas d’application partielle des normes techniques visées à l’art. 5, la documentation technique précise les parties appliquées;
 
 e.
 
@@ -549,8 +547,7 @@ caractéristiques de cette dernière en termes de compatibilité électromagnét
 b.
 
 les dispositions qui doivent être prises au moment de l’incorporation de
-l’appareil dans ladite installation pour éviter que sa conformité n’en soit
-affectée.
+l’appareil dans ladite installation pour éviter que sa conformité n’en soit affectée.
 
 Section 4
 
@@ -1159,8 +1156,7 @@ et/ou des compléments qu’il a refusés, suspendus ou soumis à d’autres res
 8.2
 
 Chaque organisme d’évaluation de la conformité informe les autres organismes d’évaluation de la conformité des attestations d’examen de type et/ou
-des compléments qu’il a refusés, retirés, suspendus ou soumis à d’autres restrictions et, sur demande, des attestations et/ou des compléments qu’il a
-délivrés.
+des compléments qu’il a refusés, retirés, suspendus ou soumis à d’autres restrictions et, sur demande, des attestations et/ou des compléments qu’il a délivrés.
 
 8.3
 
@@ -1197,9 +1193,9 @@ de la fabrication (module C)
 
 La conformité au type sur la base du contrôle interne de la fabrication est la
 partie de la procédure d’évaluation de la conformité par laquelle le fabricant
-remplit les obligations définies aux ch. 2 et 3 et assure et déclare que les
-appareils concernés sont conformes au type décrit dans l’attestation d’examen de type et satisfont aux exigences de la présente ordonnance qui leur
-sont applicables.
+remplit les obligations définies aux ch. 2 et 3 et assure et déclare que les appareils concernés sont conformes au type décrit dans l’attestation d’examen
+de type et satisfont aux exigences de la présente ordonnance qui leur sont
+applicables.
 
 2.
 
