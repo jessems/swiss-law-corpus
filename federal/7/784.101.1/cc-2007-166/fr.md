@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20150701-fr-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-166-20160613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les services de télécommunication
 784.101.1
 
 (OST)
-du 9 mars 2007 (Etat le 1er juillet 2015)
+du 9 mars 2007 (Etat le 13 juin 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2 et 3, 11, al. 3, 12a, al. 1 et 2, 12b, 12c, al. 4, 12d, al. 2, 13a, al. 3,
@@ -155,7 +155,8 @@ Droit de raccorder une installation terminale de télécommunication
 
 d’une installation terminale de télécommunication aux interfaces appropriées pour
 des raisons techniques lorsqu’elle est conforme aux exigences figurant à l’art. 7 de
-l’ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)6.
+l’ordonnance du 25 novembre 2015 sur les installations de télécommunication
+(OIT)6.
 2 L’OFCOM
 
 peut autoriser un fournisseur de services de télécommunication à
@@ -200,11 +201,11 @@ Places d’apprentissage
 services de télécommunication doivent fournir au moins 3 % des postes de travail
 sous la forme de places d’apprentissage. Les postes à temps partiel sont comptés
 selon le degré d’activité.
-
 6
 7
 
-RS 784.101.2
+RS 784.101.2. Nouvelle expression selon l’art. 43 al. 1 let. a de l’O du 25 nov. 2015 sur
+les installations de télécommunication, en vigueur depuis le 13 juin 2016 (RO 2016 179).
 RS 784.102.1
 
 3
@@ -1000,8 +1001,8 @@ peut édicter des prescriptions techniques et administratives sur
 l’acheminement des appels d’urgence et sur leur localisation.
 Art. 31
 
-Collecte et mise à disposition des données d’annuaire relevant
-du service universel
+Collecte et mise à disposition des données d’annuaire relevant du
+service universel
 
 1 Les fournisseurs de prestations relevant du service universel sont responsables de
 
@@ -1674,8 +1675,8 @@ Services de télécommunication. O
 784.101.1
 
 Chapitre 7
-Accès aux ressources et aux services des fournisseurs occupant
-une position dominante sur le marché
+Accès aux ressources et aux services des fournisseurs occupant une
+position dominante sur le marché
 Section 1
 Dispositions générales
 Art. 51
@@ -2579,8 +2580,8 @@ service à valeur ajoutée, le fournisseur de services de télécommunication pe
 des sommes dues.
 Art. 82
 
-Communication des données en cas de communications abusives
-et de publicité de masse déloyale
+Communication des données en cas de communications abusives et
+de publicité de masse déloyale
 
 1 Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il reçoit des com-
 
