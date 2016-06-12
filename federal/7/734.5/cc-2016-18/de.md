@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Verordnung vom 25. November 2015 über die elektromagnetische Verträglichkeit (VEMV)"
 short: "VEMV"
 lang: "de"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-18-20160420-de-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20160613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-18-20160613-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.5
 
 (VEMV)
-vom 25. November 2015 (Stand am 20. April 2016)
+vom 25. November 2015 (Stand am 13. Juni 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 Absatz 2 Buchstabe d des Elektrizitätsgesetzes
@@ -191,6 +191,7 @@ Ausnahmen
 Diese Verordnung gilt nicht für:
 
 4
+5
 
 a.
 
@@ -208,9 +209,8 @@ Störungen ohne unzumutbare Beeinträchtigung benutzt werden können;
 
 c.
 
-Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom
-14. Juni 20024 über Fernmeldeanlagen für die Teilnahme am Amateurfunk,
-mit Ausnahme der auf dem Markt bereitgestellten Anlagen;
+Funkanlagen nach Artikel 2 Absatz 1 Buchstabe a der Verordnung vom 25.
+November 20154 über Fernmeldeanlagen5 für die Teilnahme am Amateurfunk, mit Ausnahme der auf dem Markt bereitgestellten Anlagen;
 
 d.
 
@@ -218,24 +218,26 @@ Bausätze, die von Funkamateurinnen und -amateuren zusammenzubauen
 sind, und auf dem Markt bereitgestellte Anlagen, die von solchen Personen
 und für solche Personen umgebaut werden;
 
+SR 784.101.2
+Bezeichnung gemäss Art. 43 Abs. 1 Bst. d der V vom 25. Nov. 2015 über Fernmeldeanlagen, in Kraft seit 13. Juni 2016 (AS 2016 179).
+
+3
+
+734.5
+
+Elektrische Anlagen
+
 e.
 
 massgefertigte Erprobungsmodule, die von Fachleuten ausschliesslich in
 Forschungs- und Entwicklungseinrichtungen für solche Zwecke verwendet
 werden;
 
-SR 784.101.2
-
-3
-
-734.5
 f
 
-Elektrische Anlagen
-
 Geräte, die ausschliesslich zur Aufgabenerfüllung nach dem Militärgesetz
-vom 3. Februar 19955, dem Bundesgesetz vom 21. März 19976 über Massnahmen zur Wahrung der inneren Sicherheit oder dem Bundesgesetz vom 3.
-Oktober 20087 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes durch die zuständigen Behörden verwendet werden.
+vom 3. Februar 19956, dem Bundesgesetz vom 21. März 19977 über Massnahmen zur Wahrung der inneren Sicherheit oder dem Bundesgesetz vom 3.
+Oktober 20088 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes durch die zuständigen Behörden verwendet werden.
 
 Art. 4
 
@@ -268,7 +270,7 @@ technische Normen zu schaffen, oder dies selbst tun.
 
 4 Es
 
-veröffentlicht die bezeichneten technischen Normen im Bundesblatt8 durch
+veröffentlicht die bezeichneten technischen Normen im Bundesblatt9 durch
 Verweis.
 Art. 6
 
@@ -279,29 +281,30 @@ Erfüllung der grundlegenden Anforderungen an Betriebsmittel
 übereinstimmen, wird die Konformität mit den grundlegenden Anforderungen an die
 Aspekte vermutet, die von den betreffenden Normen oder Teilen davon abgedeckt
 sind.
-2 Wird eine bezeichnete technische Norm geändert, so gibt das BAKOM bekannt, ab
 
-welchem Zeitpunkt die Vermutung nach Absatz 1 für konforme Betriebsmittel nach
-der vorangehenden Fassung dahinfällt.
-
-5
 6
 7
 8
+9
 
 4
 
 SR 510.10
 SR 120
 SR 121
-Die Normen können bei der Schweizerischen Normenvereinigung, Bürglistrasse 29,
-8400 Winterthur, www.snv.ch, eingesehen oder gegen Entgelt bezogen werden.
+Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der
+Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 Elektromagnetische Verträglichkeit. V
 
-Art. 7
-
 734.5
+
+2 Wird eine bezeichnete technische Norm geändert, so gibt das BAKOM bekannt, ab
+
+welchem Zeitpunkt die Vermutung nach Absatz 1 für konforme Betriebsmittel nach
+der vorangehenden Fassung dahinfällt.
+Art. 7
 
 Prüf- und Konformitätsbewertungsstellen
 
@@ -311,7 +314,7 @@ Erklärungen ausstellen, müssen:
 a.
 
 entsprechend der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 19969 akkreditiert sein;
+17. Juni 199610 akkreditiert sein;
 
 b.
 
@@ -353,8 +356,7 @@ Bauart auf der Grundlage einer internen Fertigungskontrolle (Anhang 3).
 2 Die Herstellerin kann entscheiden, die Anwendung des Verfahrens nach Absatz 1
 
 Buchstabe b auf einige Aspekte der grundlegenden Anforderungen dieser Verordnung zu beschränken, sofern für die anderen Aspekte der grundlegenden Anforderungen das Verfahren nach Absatz 1 Buchstabe a durchgeführt wird.
-
-9
+10
 
 SR 946.512
 
@@ -536,9 +538,6 @@ und anderweitig nicht auf dem Markt bereitgestellt werden, sind von den Artikeln
 3 Die einem Gerät nach Absatz 2 beigefügten Unterlagen müssen neben den Anga-
 
 ben nach Artikel 10 Absatz 2–4 folgende weitere Angaben enthalten:
-
-8
-
 a.
 
 die Bezeichnung der ortsfesten Anlage, in die es eingebaut werden soll, und
@@ -548,16 +547,14 @@ b.
 
 die Vorkehrungen, die bei dessen Einbau in die Anlage zu treffen sind, damit deren Konformität nicht beeinträchtigt wird.
 
-Elektromagnetische Verträglichkeit. V
-
-734.5
-
 4. Abschnitt: Allgemeine Pflichten der Wirtschaftsakteurinnen
 Art. 16
 
 Identifikationspflichten
 
 1 Auf Verlangen des BAKOM nennen die Wirtschaftsakteurinnen:
+
+8
 
 a.
 
@@ -566,6 +563,10 @@ alle Wirtschaftsakteurinnen, von denen sie ein Gerät bezogen haben;
 b.
 
 alle Wirtschaftsakteurinnen, denen sie ein Gerät abgegeben haben.
+
+Elektromagnetische Verträglichkeit. V
+
+734.5
 
 2 Sie müssen die Informationen nach Absatz 1 während zehn Jahren nach dem
 
@@ -613,13 +614,13 @@ elektronischem Wege in einer Sprache, die für das BAKOM leicht verständlich is
 3 Auf Verlangen des BAKOM wirken die Wirtschaftsakteurinnen bei der Umsetzung
 
 aller Massnahmen zur Abwendung von Risiken mit, die mit den von ihnen auf dem
+Markt bereitgestellten Geräten verbunden sind. Diese Pflicht gilt auch für die bevollmächtige Person für die Geräte, die von ihrer Vollmacht betroffen sind.
+
 9
 
 734.5
 
 Elektrische Anlagen
-
-Markt bereitgestellten Geräten verbunden sind. Diese Pflicht gilt auch für die bevollmächtige Person für die Geräte, die von ihrer Vollmacht betroffen sind.
 
 3. Kapitel: Ortsfeste Anlagen
 Art. 20
@@ -722,6 +723,7 @@ b.
 
 Informationen zur Identifizierung der für die Bereitstellung auf dem Markt
 verantwortlichen Person, der Eigentümerin, des Eigentümers, der Betreiberin oder des Betreibers.
+
 11
 
 734.5
@@ -864,7 +866,7 @@ Elektrische Anlagen
 
 tens 175 Franken. Die Zeit, die benötigt wird, um sich vor Ort zu begeben, wird
 nicht berücksichtigt.
-4 Im Übrigen ist die Allgemeine Gebührenverordnung vom 8. September 200410
+4 Im Übrigen ist die Allgemeine Gebührenverordnung vom 8. September 200411
 
 anwendbar.
 
@@ -873,10 +875,10 @@ Art. 30
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 18. November 200911 über die elektromagnetische Verträg-
+1 Die Verordnung vom 18. November 200912 über die elektromagnetische Verträg-
 
 lichkeit wird aufgehoben.
-2 und 3 …12
+2 und 3 …13
 
 Art. 31
 
@@ -884,9 +886,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 20. April 2016 in Kraft.
 
-10
 11
 12
+13
 
 14
 
@@ -932,7 +934,7 @@ Ausländisches Konformitätskennzeichen
 
 2.1
 
-Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/200813 festgelegt ist. Die Illustration dient Informationszwecken.
+Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/200814 festgelegt ist. Die Illustration dient Informationszwecken.
 
 2.2
 
@@ -940,7 +942,7 @@ Beim Anbringen dieses Konformitätskennzeichens müssen die allgemeinen
 Grundsätze, die in Artikel 30 der Verordnung (EG) Nr. 765/2008 definiert
 werden, respektiert werden.
 
-13
+14
 
 Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom
 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung
@@ -1013,12 +1015,6 @@ Gerät an, das die anwendbaren Anforderungen dieser Verordnung erfüllt.
 
 Die Herstellerin stellt für jeden Gerätetypen eine schriftliche Konformitätserklärung aus.
 
-16
-
-Elektromagnetische Verträglichkeit. V
-
-734.5
-
 6
 
 Bevollmächtigte Person
@@ -1028,7 +1024,13 @@ Bevollmächtigte Person
 Die in Ziffer 5 genannten Pflichten der Herstellerin können von der von ihr
 bevollmächtigten Person in ihrem Auftrag und unter ihrer Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
 
+16
+
+Elektromagnetische Verträglichkeit. V
+
 6.2
+
+734.5
 
 Der Entwurf und die Herstellung von Geräten sowie die Erstellung der
 technischen Unterlagen können nicht an die bevollmächtige Person delegiert
@@ -1099,7 +1101,7 @@ Baumusterprüfungsbescheinigung
 
 Entspricht das Baumuster den auf das betreffende Gerät anwendbaren Anforderungen dieser Verordnung, stellt die Konformitätsbewertungsstelle der
 Herstellerin eine Baumusterprüfbescheinigung aus. Diese Bescheinigung
-enthält den Namen und die Adresse der Herstellerin, die Ergebnisse der Prü-
+enthält den Namen und die Adresse der Herstellerin, die Ergebnisse der Prüfung, die Aspekte der grundlegenden Anforderungen dieser Verordnung, auf
 
 18
 
@@ -1107,7 +1109,6 @@ Elektromagnetische Verträglichkeit. V
 
 734.5
 
-fung, die Aspekte der grundlegenden Anforderungen dieser Verordnung, auf
 die sich die Prüfung bezieht, allfällige Bedingungen für ihre Gültigkeit und
 die für die Identifizierung des genehmigten Baumusters erforderlichen Angaben. Der Baumusterprüfbescheinigung können einer oder mehrere Anhänge beigefügt werden.
 6.2
@@ -1160,13 +1161,13 @@ andere Weise eingeschränkt hat, und teilt ihnen auf Verlangen alle derartigen v
 
 Wenn sie dies verlangen, erhalten das BAKOM und die anderen Konformitätsbewertungsstellen eine Kopie der Baumusterprüfbescheinigungen
 und/oder ihrer Ergänzungen. Das BAKOM erhält auf Verlangen eine Kopie
-der technischen Unterlagen und der Ergebnisse der durch die Konformitäts19
+der technischen Unterlagen und der Ergebnisse der durch die Konformitätsbewertungsstelle vorgenommenen Prüfungen. Die Konformitätsbewertungsstelle bewahrt eine Kopie der Baumusterprüfbescheinigung samt Anhängen
+19
 
 734.5
 
 Elektrische Anlagen
 
-bewertungsstelle vorgenommenen Prüfungen. Die Konformitätsbewertungsstelle bewahrt eine Kopie der Baumusterprüfbescheinigung samt Anhängen
 und Ergänzungen sowie des technischen Dossiers einschliesslich der von der
 Herstellerin eingereichten Unterlagen bis zum Ende der Gültigkeitsdauer
 dieser Bescheinigung auf.
@@ -1222,12 +1223,6 @@ Bauart übereinstimmt und die anwendbaren Anforderungen dieser Verordnung erfül
 
 Die Herstellerin stellt für jeden Gerätetypen eine schriftliche Konformitätserklärung aus.
 
-20
-
-Elektromagnetische Verträglichkeit. V
-
-734.5
-
 4
 
 Bevollmächtigte Person
@@ -1236,7 +1231,13 @@ Bevollmächtigte Person
 
 Die in Ziffer 3 genannten Pflichten der Herstellerin können von ihrer bevollmächtigten Person in ihrem Auftrag und unter ihrer Verantwortung erfüllt werden, falls sie im Auftrag festgelegt sind.
 
+20
+
+Elektromagnetische Verträglichkeit. V
+
 4.2
+
+734.5
 
 Der Entwurf und die Herstellung von Geräten sowie die Erstellung der
 technischen Unterlagen können nicht an die bevollmächtige Person delegiert
@@ -1298,9 +1299,9 @@ Unterzeichnet für und im Namen von:
 2 Die Konformitätserklärung für ein Gerät, das das ausländische Konformitätskenn-
 
 zeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang IV
-der Richtlinie 2014/30/EU14 ausgestellt werden.
+der Richtlinie 2014/30/EU15 ausgestellt werden.
 
-14
+15
 
 22
 
