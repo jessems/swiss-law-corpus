@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20160101-fr-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20160613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à l’étude de l’impact sur l’environnement
 814.011
 
 (OEIE)
-du 19 octobre 1988 (Etat le 1er janvier 2016)
+du 19 octobre 1988 (Etat le 13 juin 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 10a, al. 3, 10c, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -826,8 +826,9 @@ l’art. 71 ch. 2 de l’O du 21 déc. 2006 sur les installations à câbles (RO
 de l’O du 19 sept. 2008 (RO 2008 4621), le ch. III 1 de l’O du 13 mai 2009
 (RO 2009 2525), le ch. 6 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée
 (RO 2012 2777), le ch. III 1 de l’O du 29 avr. 2015 (RO 2015 1337), le ch. II de l’O du
-12 août 2015 (RO 2015 2903) et le ch. 5 de l’annexe 6 de l’O du 4 déc. 2015 sur les
-déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+12 août 2015 (RO 2015 2903), le ch. 5 de l’annexe 6 de l’O du 4 déc. 2015 sur les
+déchets (RO 2015 5699) et l’art. 43 al. 1 let. b de l’O du 25 nov. 2015 sur les installations
+de télécommunication, en vigueur depuis le 13 juin 2016 (RO 2016 179).
 RS 725.11
 
 814.011
@@ -1151,10 +1152,15 @@ puissance supérieure à 5 MWth
 
 *) Raffineries de pétrole et de gaz
 
+A déterminer par le droit cantonal
+
 21.7
 
-Installations destinées à l’extraction A déterminer par le droit cantonal
-du pétrole, du gaz naturel ou du charbon
+Installations destinées à l’extraction
+du pétrole, du gaz naturel ou du
+charbon
+
+A déterminer par le droit cantonal
 
 21.8
 
@@ -1162,15 +1168,13 @@ Installations d’exploitation de
 l’énergie éolienne d’une puissance
 installée supérieure à 5 MW
 
+A déterminer par le droit cantonal
+
 53
 
 16
 
 RS 721.80
-
-A déterminer par le droit cantonal
-
-A déterminer par le droit cantonal
 
 814.011
 
@@ -1499,9 +1503,9 @@ sports d’hiver
 
 60.4
 
-Canons à neige, si la surface destinée A déterminer par le droit cantonal
-à être enneigée est supérieure à 50 000
-m2
+Canons à neige, si la surface
+destinée à être enneigée est
+supérieure à 50 000 m2
 
 60.5
 
@@ -1533,6 +1537,8 @@ RS 743.01
 
 A déterminer par le droit cantonal
 
+A déterminer par le droit cantonal
+
 814.011
 
 Etude de l’impact sur l’environnement. O
@@ -1557,6 +1563,8 @@ Aciéries
 
 A déterminer par le droit cantonal
 
+Procédure décisive
+
 70.3
 
 Usines de métaux non ferreux
@@ -1565,9 +1573,10 @@ A déterminer par le droit cantonal
 
 70.4
 
-Installations destinées au prétraitementA déterminer par le droit cantonal
-et à la fonte de ferraille et de vieux
-métaux
+Installations destinées au prétraitement et à la fonte de ferraille et de
+vieux métaux
+
+A déterminer par le droit cantonal
 
 70.5
 
@@ -1576,6 +1585,8 @@ d’exploitation supérieure à 5000 m2
 ou d’une capacité de production
 supérieure à 1000 t par an pour la
 synthèse de produits chimiques
+
+A déterminer par le droit cantonal
 
 70.5a
 
@@ -1635,10 +1646,6 @@ du verre, y compris celles destinées à
 la fabrication de fibres de verre, avec
 une capacité de fusion supérieure à 20
 t par jour
-
-Procédure décisive
-
-A déterminer par le droit cantonal
 
 A déterminer par le droit cantonal
 
@@ -1790,8 +1797,6 @@ No
 
 Type d’installation
 
-Procédure décisive
-
 80.1
 
 A déterminer par le droit cantonal
@@ -1804,8 +1809,7 @@ terres agricoles d’une superficie
 supérieure à 20 ha, ou
 modifications de terrain
 supérieures à 5 ha
-c.
-projets généraux de desserte
+c. projets généraux de desserte
 agricole concernant une zone
 supérieure à 400 ha
 
@@ -1815,11 +1819,18 @@ Projets de desserte forestière
 concernant une zone supérieure à
 400 ha
 
+A déterminer par le droit cantonal
+
 80.3
 
-Gravières, sablières, carrières et autres A déterminer par le droit cantonal
-exploitations d’extraction de matériaux non utilisés à des productions
-d’énergie, d’un volume global d’exploitation supérieur à 300 000 m3
+Gravières, sablières, carrières et
+autres exploitations d’extraction de
+matériaux non utilisés à des
+productions d’énergie, d’un volume
+global d’exploitation supérieur à
+300 000 m3
+
+A déterminer par le droit cantonal
 
 80.4
 
@@ -1848,7 +1859,7 @@ supérieure à 7500 m2
 
 RS 910.91
 
-A déterminer par le droit cantonal
+Procédure décisive
 
 A déterminer par le droit cantonal
 
@@ -1872,10 +1883,10 @@ stockage supérieurà 120 000 m3
 
 80.7
 
-Installations fixes de radiocommuni- A déterminer par le droit cantonal
-cation59 (uniquement les équipements
-de transmission) d’une puissance de
-500 kW ou plus
+Installations fixes de
+radiocommunication59 (uniquement
+les équipements de transmission)
+d’une puissance de 500 kW ou plus
 
 80.8
 
@@ -1893,8 +1904,9 @@ ou dépasse 10 millions de m3
 
 Procédure décisive
 
-Pour les définitions, voir l’art. 2 de l’O du 14 juin 2002 sur les installations de
-télécommunication (RS 784.101.2).
+A déterminer par le droit cantonal
+
+Pour les définitions, voir l’art. 2 de l’O du 25 nov. 2015 sur les installations de télécommunication (RS 784.101.2).
 
 25
 

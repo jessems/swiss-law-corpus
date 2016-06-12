@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20160101-it-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20160613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 1° gennaio 2016)
+del 19 ottobre 1988 (Stato 13 giugno 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10a capoverso 3, 10c e 39 capoverso 1 della legge del
@@ -743,8 +743,9 @@ piani (RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’ener
 39), dal n. II dell’O del 19 set. 2008 (RU 2008 4621), dal n. III 1 dell’O del 13 mag. 2009
 (RU 2009 2525), dal n. 6 all’all. 5 all’O del 9 mag. 2012 sull’impiego confinato (RU 2012
 2777), dal n. III 1 dell’O del 29 apr. 2015 (RU 2015 1337), dal n. II dell’O del 12 ago.
-2015 (RU 2015 2903) e dal n. 5 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
-1° gen. 2016 (RU 2015 5699).
+2015 (RU 2015 2903), dal n. 5 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015 5699) e
+dall’art. 43 cpv. 1 lett. a dell’O del 25 nov. 2015 sugli impianti di telecomunicazione, in
+vigore dal 13 giu. 2016 (RU 2016 179).
 RS 725.11
 
 11
@@ -1830,7 +1831,7 @@ estratta o alimentata pari o superiore a 10 milioni di m3
 Determinata dal diritto cantonale
 
 RS 910.91
-Per le definizioni vedi l’art. 2 dell’O del 14 giu. 2002 sugli impianti di telecomunicazione
+Per le definizioni vedi l’art. 2 dell’O del 25 nov. 2015 sugli impianti di telecomunicazione
 (RS 784.101.2).
 
 23
