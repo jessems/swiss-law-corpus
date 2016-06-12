@@ -5,28 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20160101-it-pdf-a.pdf"
+version: "2016-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20160613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-dell’Ufficio federale delle comunicazioni
-sulla gestione delle frequenze e sulle concessioni
-di radiocomunicazione
-
 784.102.11
-
-del 9 marzo 2007 (Stato 1° gennaio 2016)
+Ordinanza dell’UFCOM
+sulla gestione delle frequenze e sulle concessioni di radiocommunicazione
+(OOGC)1
+del 9 marzo 2007 (Stato 13 giugno 2016)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
-56 capoverso 2 dell’ordinanza del 9 marzo 20071 sulla gestione delle frequenze
+56 capoverso 2 dell’ordinanza del 9 marzo 20072 sulla gestione delle frequenze
 e sulle concessioni di radiocomunicazione (OGC),
 ordina:
 
 Capitolo 1: Utilizzazione delle frequenze
-Art. 12
+Art. 13
 
 Eccezioni all’obbligo di concessione
 
@@ -38,8 +35,8 @@ d OGC sono disciplinate nell’allegato 1 della presente ordinanza.
 all’obbligo di concessione.
 Art. 2
 
-Utilizzazione di impianti di radiocomunicazione a bordo
-di aeromobili
+Utilizzazione di impianti di radiocomunicazione a bordo di
+aeromobili
 
 1 A bordo di aeromobili gli impianti di radiocomunicazione possono essere esercitati
 a condizione che:
@@ -62,8 +59,11 @@ all’obbligo di concessione sono disciplinati nelle disposizioni contenute nell
 
 RU 2007 1023
 1
-RS 784.102.1
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 26 mag. 2016, in vigore dal
+13 giu. 2016 (RU 2016 1685).
 2
+RS 784.102.1
+3
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 nov. 2011, in vigore dal
 1° gen. 2012 (RU 2011 5267).
 
@@ -115,9 +115,9 @@ Art. 6
 Bande di frequenze
 
 Per le radiocomunicazioni dei radioamatori sono previste le seguenti bande di frequenze:
-a.3 titolari di una concessione per radioamatori CEPT o di una concessione per
+a.4 titolari di una concessione per radioamatori CEPT o di una concessione per
 radioamatori 1 o 2:
-3
+4
 
 2
 
@@ -320,7 +320,7 @@ primaria
 
 Telecomunicazioni
 
-b.4 titolari di una concessione per radioamatori 3:
+b.5 titolari di una concessione per radioamatori 3:
 Banda di frequenze
 
 144,000–
@@ -438,7 +438,7 @@ se sono separate dall’indicativo di chiamata con un trattino o una barra.
 
 il concessionario titolare di una concessione per radioamatori CEPT o di una con-
 
-4
+5
 
 4
 
@@ -477,15 +477,15 @@ Condizioni di ammissione
 
 1 Sono ammessi i candidati che hanno pagato le tasse entro il termine stabilito
 
-all’articolo 16 capoverso 1.5
-2 ...6
+all’articolo 16 capoverso 1.6
+2 ...7
 
 Art. 10
 
 Svolgimento degli esami
 
 1 Gli esami si svolgono, a scelta del candidato, in tedesco, francese o italiano.
-2 Il luogo e l’ora degli esami sono stabiliti dall’UFCOM.7
+2 Il luogo e l’ora degli esami sono stabiliti dall’UFCOM.8
 3 Gli apparecchi o i simulatori necessari per effettuare gli esami pratici per l’otteni-
 
 mento dei certificati di capacità di cui all’articolo 56 lettere a e b OGC sono messi a
@@ -500,9 +500,9 @@ Mezzi ausiliari
 I mezzi ausiliari ammessi sono elencati nelle prescrizioni d’esame. Chi utilizza
 mezzi ausiliari non ammessi è escluso dall’esame.
 
-5
 6
 7
+8
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 26 nov. 2012, in vigore dal
 1° gen. 2013 (RU 2012 6573).
@@ -548,10 +548,10 @@ Art. 16
 
 Riscossione delle tasse
 
-1 Le tasse di cui agli articoli 24–27 dell’ordinanza del DATEC del 7 dicembre 20078
+1 Le tasse di cui agli articoli 24–27 dell’ordinanza del DATEC del 7 dicembre 20079
 
 sulle tariffe per le tasse amministrative nel settore delle telecomunicazioni devono
-essere versate al più tardi 8 giorni prima dell’esame.9
+essere versate al più tardi 8 giorni prima dell’esame.10
 2 I candidati che non si presentano all’esame devono pagare la tassa di base se non
 
 comunicano per iscritto il loro ritiro al più tardi 8 giorni prima dell’esame.
@@ -564,12 +564,12 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199710 sulla
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199711 sulla
 gestione delle frequenze e sulle concessioni di radiocomunicazione è abrogata.
 
-8
 9
 10
+11
 
 6
 
@@ -596,7 +596,7 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 Telecomunicazioni
 
-Allegato 111
+Allegato 112
 (art. 1 cpv. 1)
 
 Lista delle eccezioni all’obbligo di concessione secondo
@@ -655,13 +655,13 @@ Transportable Earth Stations
 Transmit Power Control
 Ultra WideBand
 
-11
+12
 
 8
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM dell’11 ago. 2015 (RU 2015 2775).
-Aggiornato dal n. I dell’O dell’UFCOM del 23 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4979).
+Aggiornato dal n. I dell’O dell’UFCOM del 23 nov. 2015 (RU 2015 4979) e dal n. II
+dell’O dell’UFCOM del 26 mag. 2016, in vigore dal 13 giu. 2016 (RU 2016 1685).
 
 784.102.11
 
@@ -670,7 +670,7 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
 2. Eccezioni all’obbligo di concessione
 Gamma di frequenze (frequenze collettive)
 
-12
+13
 
 9
 
@@ -686,7 +686,7 @@ o valore di campo massimo
 
 Utilizzo
 
-RIR12
+RIR13
 
 Applicazioni induttive
 
@@ -1623,6 +1623,8 @@ Impianti di radiocomunicazione per il canale E
 
 500
 
+mW ERP
+
 Applicazioni non specifiche a corta portata
 
 1008-32
@@ -1643,18 +1645,6 @@ Sistemi di lettura dei contatori
 
 169,4750 MHz
 
-10
-
-mW ERP
-
-Apparecchi auditivi personali
-
-1009-07
-
-169,4000 –
-
-169,4750 MHz
-
 500
 
 mW ERP
@@ -1663,7 +1653,17 @@ Apparecchi auditivi per i non udenti
 
 1009-14
 
+169,4000 –
+
+169,4875 MHz
+
+10
+
 mW ERP
+
+Applicazioni non specifiche a corta portata
+
+1008-33
 
 784.102.11
 
@@ -1678,18 +1678,6 @@ Utilizzo
 
 RIR
 
-169,4000 –
-
-169,4875 MHz
-
-10
-
-mW ERP
-
-Applicazioni non specifiche a corta portata
-
-1008-33
-
 169,4875 –
 
 169,5875 MHz
@@ -1701,18 +1689,6 @@ mW ERP
 Applicazioni non specifiche a corta portata
 
 1008-34
-
-169,4875 –
-
-169,5875 MHz
-
-10
-
-mW ERP
-
-Apparecchi auditivi personali
-
-1009-08
 
 169,4875 –
 
@@ -1758,6 +1734,38 @@ Sistemi d’allarme
 
 173,3625* MHz
 
+174,000
+
+–
+
+216,000
+
+174,000
+
+–
+
+223,000
+
+174,000
+
+–
+
+223,000
+
+174,000
+
+–
+
+230,000
+
+242,950
+
+–
+
+401,000
+
+13
+
 Telecomando, trasmissione di dati e telemetria
 
 1021-09
@@ -1771,12 +1779,6 @@ Telecomando, trasmissione di dati e telemetria
 
 1021-04
 
-174,000
-
-–
-
-216,000
-
 MHz
 
 1
@@ -1786,12 +1788,6 @@ mW ERP
 Telemetria medica
 
 1006-06
-
-174,000
-
-–
-
-223,000
 
 MHz
 
@@ -1803,12 +1799,6 @@ Apparecchi auditivi personali
 
 1009-12
 
-174,000
-
-–
-
-223,000
-
 MHz
 
 50
@@ -1819,12 +1809,6 @@ Microfoni senza filo
 
 1009-02
 
-174,000
-
-–
-
-230,000
-
 MHz
 
 –12,15 dBm/1.536 MHz
@@ -1833,10 +1817,6 @@ Ripetitori T-DAB a bassa potenza all’interno
 di edifici
 
 0201-35
-
-242,950
-
-–
 
 243,050
 
@@ -1851,8 +1831,6 @@ di emergenza
 0504-02
 0601-16
 0601-20
-
-401,000
 
 –
 
@@ -1899,7 +1877,20 @@ Dispositivi medici impiantati
 
 1006-02
 
-13
+405,000
+
+–
+
+406,000
+
+MHz
+
+0,25 µW ERP
+
+Dispositivi medici impiantati
+(Duty Cycle max 0,1 %)
+
+1006-08
 
 mW ERP
 
@@ -1915,21 +1906,6 @@ o valore di campo massimo
 Utilizzo
 
 RIR
-
-1006-08
-
-–
-
-406,000
-
-MHz
-
-0,25 µW ERP
-
-Dispositivi medici impiantati
-(Duty Cycle max 0,1 %)
-
-405,000
 
 –
 
@@ -2080,29 +2056,17 @@ Impianti di ricerca di persona
 
 MHz
 
+–17
+
+dBm EIRP/1250 kHz
+
 Stazioni di base MCA esercitate a partire da
 un’altitudine di 3000 metri al di sopra del suolo
 a bordo di aeronavi per il trasporto di persone
 
 0501-10
 
-2,5 W ERP
-–17
-
-dBm EIRP/1250 kHz
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
+470,000
 
 –
 
@@ -2118,7 +2082,20 @@ Microfoni senza filo
 
 1009-10
 
-477,000
+2,5 W ERP
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
 
 –
 
@@ -2178,6 +2155,10 @@ a bordo di aeronavi per il trasporto di persone
 
 0501-10
 
+15
+
+477,000
+
 823,000
 
 –
@@ -2187,6 +2168,8 @@ a bordo di aeronavi per il trasporto di persone
 MHz
 
 20
+
+mW ERP
 
 Microfoni senza filo
 
@@ -2337,24 +2320,7 @@ Applicazioni non specifiche a corta portata
 
 1008-21
 
-15
-
-470,000
-
-mW ERP
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
+865,000
 
 –
 
@@ -2369,7 +2335,24 @@ Applicazioni non specifiche a corta portata
 
 1008-25
 
-865,000
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
+Applicazioni non specifiche a corta portata
+(esclusi audio e video analogici, voce autorizzata
+a certe condizioni)
+
+1008-30
 
 –
 
@@ -2378,12 +2361,6 @@ Applicazioni non specifiche a corta portata
 MHz
 
 25
-
-Applicazioni non specifiche a corta portata
-(esclusi audio e video analogici, voce autorizzata
-a certe condizioni)
-
-1008-30
 
 865,000
 
@@ -2574,18 +2551,7 @@ Applicazioni non specifiche a corta portata
 
 1008-06
 
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
+868,600
 
 –
 
@@ -2601,22 +2567,28 @@ Sistemi d’allarme
 
 1001-02
 
-868,700
+784.102.11
 
-–
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
 
-869,200
+Gamma di frequenze (frequenze collettive)
 
-MHz
+Utilizzo
+
+RIR
 
 25
-
-mW ERP
 
 Applicazioni non specifiche a corta portata
 (video analogici esclusi)
 
 1008-07
+
+868,700
+
+–
+
+869,200
 
 869,200
 
@@ -2814,23 +2786,6 @@ Applicazioni non specifiche a corta portata
 
 1008-39
 
-17
-
-868,600
-
-784.102.11
-
-Telecomunicazioni
-
-Gamma di frequenze (frequenze collettive)
-
-Potenza massima o densità massima
-o valore di campo massimo
-
-Utilizzo
-
-RIR
-
 915,200
 
 –
@@ -2847,6 +2802,35 @@ Applicazioni non specifiche a corta portata
 
 1008-40
 
+17
+
+MHz
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+mW ERP
+
+784.102.11
+
+Telecomunicazioni
+
+Gamma di frequenze (frequenze collettive)
+
+Potenza massima o densità massima
+o valore di campo massimo
+
+Utilizzo
+
+RIR
+
+–10
+–18
+
+RFID-Tag
+
+1011-08
+
 915,500
 
 –
@@ -2854,16 +2838,6 @@ Applicazioni non specifiche a corta portata
 917,100
 
 MHz
-
-–10
-–18
-
-dBm ERP
-dBm/100 kHz ERP
-
-RFID-Tag
-
-1011-08
 
 916,100
 
@@ -3017,7 +2991,6 @@ Applicazioni UWB per utilizzo all’interno
 dei veicoli stradali e per ferrovia
 
 1023-03
-1009-09
 
 1785,000
 
@@ -3032,6 +3005,8 @@ MHz
 mW EIRP
 
 Microfoni senza filo
+
+1009-09
 
 1785,000
 
@@ -3062,6 +3037,9 @@ mW EIRP
 Impianti audio e multimediali senza filo
 
 18
+
+dBm ERP
+dBm/100 kHz ERP
 
 1013-18
 
@@ -4760,46 +4738,44 @@ O dell’UFCOM
 
 784.102.11
 
-Allegato 213
+Allegato 214
 (art. 13)
 
-Elenco delle prescrizioni d’esame14
+Elenco delle prescrizioni d’esame15
 N.
 
 Titolo delle prescrizioni d’esame
 
-Edizione
-
 01
 
-Certificato limitato per la navigazione da diporto
-(Short Range Certificate)
-Certificato generale per la navigazione da diporto
-(Long Range Certificate)
-Certificato di radiotelefonista OUC per le radiocomunicazioni
-della navigazione interna
-Certificato di capacità per radioamatori e certificato per
-radioamatori principianti
-
+Certificato limitato per la navigazione da diporto (Short Range
+Certificate)
 1
+Certificato generale per la navigazione da diporto (Long Range
+Certificate)
+2
+Certificato di radiotelefonista OUC per le radiocomunicazioni della
+navigazione interna
+1
+Certificato di capacità per radioamatori e certificato per radioamatori
+principianti
+2
 
 02
 03
 04
 
-13
-
 14
 
-2
-1
-2
+15
+
+Edizione
 
 Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFCOM del 18 mar. 2009 (RU 2009 1089).
-Aggiornato dal n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2009
-(RU 2009 4231).
+Aggiornato dal n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2009 (RU
+2009 4231).
 Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44,
-Casella postale, 2501 Bienne, oppure sul sito Internet: www.ufcom.ch, alla rubrica «Frequenze e antenne», e in seguito «Esami di radiocomunicazione»
+Casella postale, 2501 Bienne, oppure sul sito Internet: www.ufcom.ch, alla rubrica «Frequenze e antenne», e in seguito «Esami di radiocomunicazione».
 
 27
 
