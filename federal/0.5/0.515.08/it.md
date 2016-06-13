@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Convenzione del 13 gennaio 1993 sulla proibizione dello sviluppo, produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione (Convenzione sulle armi chimiche, CAC) (con allegati)"
 short: "CAC"
 lang: "it"
-version: "2013-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20130606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20130606-it-pdf-a.pdf"
+version: "2016-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20160614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20160614-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvata dall’Assemblea federale il 7 ottobre 19942
 Ratificata dalla Svizzera con strumento depositato il 10 marzo 1995
 Entrata in vigore per la Svizzera il 29 aprile 1997
 
-(Stato 6 giugno 2013)
+(Stato 14 giugno 2016)
 
 Preambolo
 Gli Stati Parti alla presente Convenzione,
@@ -48,8 +48,7 @@ Convenzione, integrando in tal modo gli obblighi assunti in base al Protocollo d
 Ginevra del 1925;
 RU 1998 335; FF 1994 III 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente raccolta.
+Dal testo originale francese.
 2
 RU 1998 334
 3
@@ -75,6 +74,7 @@ convinti che la completa ed effettiva proibizione dello sviluppo, produzione, ac
 distruzione, rappresenta un passo necessario verso il conseguimento di tali obiettivi
 comuni,
 hanno convenuto quanto segue:
+
 Art. I
 
 Obblighi generali
@@ -100,9 +100,8 @@ d)
 assistere, incoraggiare o indurre, in qualsiasi maniera, qualunque attività
 proibita da uno Stato Parte in base alla presente Convenzione.
 
-2. Ciascuno Stato Parte s’impegna a distruggere le armi chimiche di cui è il
-proprietario o il detentore, o che si trovano in luoghi messi sotto la sua giurisdizione
-o il suo controllo, conformemente alle disposizioni della presente Convenzione.
+2. Ciascuno Stato Parte s’impegna a distruggere le armi chimiche di cui è il proprietario o il detentore, o che si trovano in luoghi messi sotto la sua giurisdizione o il
+suo controllo, conformemente alle disposizioni della presente Convenzione.
 3. Ciascuno Stato Parte s’impegna a distruggere tutte le armi chimiche che ha
 abbandonato sul territorio di un altro Stato Parte, in conformità con le disposizioni
 della presente Convenzione.
@@ -112,18 +111,19 @@ sotto la sua giurisdizione o il suo controllo, in conformità con le disposizion
 presente Convenzione.
 5. Ciascuno Stato Parte s’impegna a non usare agenti chimici di ordine pubblico
 quale metodo di guerra.
+
+2
+
+Conv. sulle armi chimiche
+
 Art. II
+
+0.515.08
 
 Definizioni e criteri
 
 Ai fini della presente Convenzione:
 1. Per «armi chimiche» s’intende quanto segue, insieme, o separatamente:
-2
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 a)
 
 composti chimici e loro precursori, salvo se intesi per scopi non proibiti dalla presente Convenzione, sempre che i tipi ed i quantitativi siano compatibili
@@ -169,10 +169,6 @@ le armi chimiche prodotte nel periodo tra il 1925 ed il 1946 che si sono deterio
 6. Per «armi chimiche abbandonate» s’intendono:
 le armi chimiche, incluse le armi chimiche obsolete, abbandonate da uno Stato dopo
 il 1° gennaio 1925 sul territorio di un altro Stato senza il consenso di quest’ultimo.
-7. Per «agente per il controllo dell’ordine pubblico» s’intende:
-ogni composto chimico non elencato in una Tabella che può produrre rapidamente
-negli esseri umani irritazione sensoria o effetti fisici inabilitanti che scompaiono
-dopo un breve periodo di tempo a seguito della cessazione dell’esposizione.
 
 3
 
@@ -180,6 +176,10 @@ dopo un breve periodo di tempo a seguito della cessazione dell’esposizione.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+7. Per «agente per il controllo dell’ordine pubblico» s’intende:
+ogni composto chimico non elencato in una Tabella che può produrre rapidamente
+negli esseri umani irritazione sensoria o effetti fisici inabilitanti che scompaiono
+dopo un breve periodo di tempo a seguito della cessazione dell’esposizione.
 8. Per «impianto di produzione di armi chimiche» s’intende:
 a)
 
@@ -208,32 +208,28 @@ non significa:
 i) qualsiasi impianto avente una capacità di produzione, inferiore ad
 1 tonnellata, per la sintesi di composti chimici specificati nel capoverso a) i);
 ii) ogni impianto nel quale un composto chimico specificato nel capoverso
-a) i) è o è stato prodotto in quanto composto collaterale derivante
-inevitabilmente da attività per scopi non proibiti in base alla presente
-Convenzione, a patto che il composto chimico non superi il 3 per cento
-del prodotto totale e che l’impianto sia sottoposto a dichiarazioni e ad
-ispezioni secondo l’Annesso sull’Attuazione e la verifica (in appresso
+a) i) è o è stato prodotto in quanto composto collaterale derivante inevitabilmente da attività per scopi non proibiti in base alla presente Convenzione, a patto che il composto chimico non superi il 3 per cento del
+prodotto totale e che l’impianto sia sottoposto a dichiarazioni e ad ispezioni secondo l’Annesso sull’Attuazione e la verifica (in appresso
 denominato come «Annesso sulla Verifica»); oppure
 iii) un impianto singolo su scala ridotta per la produzione dei composti
 chimici elencati nella Tabella 1 per scopi non proibiti in base alla presente Convenzione come riferito nella Parte VI dell’Annesso sulla Verifica.
 
 9. Per «scopi non proibiti in base alla presente Convenzione» s’intendono:
+a)
 
 4
 
-a)
-
 gli scopi industriali, agricoli, di ricerca, medici, farmaceutici o altri scopi
 pacifici;
+
+Conv. sulle armi chimiche
+
+0.515.08
 
 b)
 
 gli scopi di protezione, in particolare quegli scopi direttamente collegati alla
 protezione contro i composti chimici tossici e le armi chimiche;
-
-Conv. sulle armi chimiche
-
-0.515.08
 
 c)
 
@@ -326,9 +322,8 @@ chimiche in proprietà o a titolo di possesso, o se tale impianto è o è stato 
 qualunque momento dal 1° gennaio 1946;
 ii) specifica ogni impianto di produzione di armi chimiche che ha o ha
 avuto in proprietà o a titolo di possesso, o se tale impianto è o è stato
-ubicato in qualunque luogo sotto la sua giurisdizione o controllo in qualunque momento dal 1° gennaio 1946, in conformità con la Parte V,
-paragrafo 1 dell’Annesso sulla Verifica, tranne per quegli impianti di
-cui al capoverso iii);
+ubicato in qualunque luogo sotto la sua giurisdizione o controllo in qualunque momento dal 1° gennaio 1946, in conformità con la Parte V, paragrafo 1 dell’Annesso sulla Verifica, tranne per quegli impianti di cui
+al capoverso iii);
 iii) notificherà qualunque impianto di produzione di armi chimiche sul suo
 territorio che un altro Stato ha o ha avuto in proprietà o a titolo di possesso, o che è o è stato ubicato in qualunque luogo sotto la giurisdizione
 o controllo di un altro Stato in qualunque momento dal 1° gennaio
@@ -414,8 +409,7 @@ a)
 
 presenterà piani dettagliati per la distruzione delle armi chimiche specificate
 al paragrafo 1 non oltre 60 giorni prima dell’inizio di ciascun periodo di
-distruzione annuale, in conformità con la Parte IV (A), paragrafo 29
-dell’Annesso sulla Verifica; i piani dettagliati includeranno tutti gli stock da
+distruzione annuale, in conformità con la Parte IV (A), paragrafo 29 dell’Annesso sulla Verifica; i piani dettagliati includeranno tutti gli stock da
 distruggere durante il successivo piano annuale di distruzione;
 
 b)
@@ -431,9 +425,7 @@ completato, che tutte le armi chimiche specificate al paragrafo 1 sono state
 distrutte.
 
 8. Se uno Stato ratifica o aderisce alla presente Convenzione dopo il periodo
-decennale previsto per la distruzione al paragrafo 6, esso distruggerà, il prima
-possibile, le armi chimiche specificate al paragrafo 1. L’ordine di distruzione e le
-procedure per una rigorosa verifica per tale Stato Parte saranno determinate dal
+decennale previsto per la distruzione al paragrafo 6, esso distruggerà, il prima possibile, le armi chimiche specificate al paragrafo 1. L’ordine di distruzione e le procedure per una rigorosa verifica per tale Stato Parte saranno determinate dal
 Consiglio Esecutivo.
 9. Tutte le armi chimiche rinvenute da uno Stato Parte dopo la dichiarazione iniziale
 di armi chimiche saranno notificate, conservate al sicuro e distrutte in conformità
@@ -507,8 +499,7 @@ Impianti di produzione di armi chimiche
 
 1. Le disposizioni del presente Articolo e le procedure dettagliate per la sua attuazione si applicheranno a qualsiasi, ed a tutti gli impianti di produzione di armi chimiche di proprietà o in possesso di uno Stato Parte, che sono ubicati in qualsiasi
 luogo sotto la sua giurisdizione o il suo controllo.
-2. Procedure dettagliate per l’attuazione del presente Articolo sono stabilite
-nell’Annesso sulla Verifica.
+2. Procedure dettagliate per l’attuazione del presente Articolo sono stabilite nell’Annesso sulla Verifica.
 3. Tutti gli impianti di produzione di armi chimiche specificate al paragrafo 1
 saranno soggetti ad una verifica sistematica per mezzo di ispezioni in loco e di
 monitoraggio con strumenti in loco in conformità con la Parte V, paragrafo 1
@@ -539,22 +530,20 @@ distrutto.
 8. Ciascuno Stato Parte distruggerà tutti gli impianti di produzione di armi chimiche
 specificati al paragrafo 1, e connessi servizi ed equipaggiamenti, in conformità con
 l’Annesso sulla Verifica e secondo un tasso ed una sequenza di distruzione convenuti (in appresso riferito come «ordine di distruzione»). Tale distruzione avrà inizio
-non oltre un anno dopo che la presente Convenzione entra in vigore nei suoi
-confronti, e terminerà non oltre 10 anni dopo l’entrata in vigore della presente
-Convenzione. Nulla vieta ad uno Stato Parte di distruggere tali impianti ad un ritmo
-più rapido.
-9. Ciascuno Stato Parte:
+non oltre un anno dopo che la presente Convenzione entra in vigore nei suoi confronti, e terminerà non oltre 10 anni dopo l’entrata in vigore della presente Convenzione. Nulla vieta ad uno Stato Parte di distruggere tali impianti ad un ritmo più
+rapido.
+
 10
 
 Conv. sulle armi chimiche
 
 0.515.08
 
+9. Ciascuno Stato Parte:
 a)
 
 presenterà piani dettagliati per la distruzione degli impianti di produzione di
-armi chimiche specificati al paragrafo 1 non oltre 180 giorni prima
-dell’inizio della distruzione di ciascun impianto;
+armi chimiche specificati al paragrafo 1 non oltre 180 giorni prima dell’inizio della distruzione di ciascun impianto;
 
 b)
 
@@ -574,17 +563,13 @@ di distruzione e le procedure per una rigorosa verifica per tale Stato Parte sar
 determinate dal Consiglio Esecutivo.
 11. Ciascuno Stato Parte, durante la distruzione degli impianti di produzione di armi
 chimiche accorderà la massima priorità ad assicurare la sicurezza delle persone e la
-protezione dell’ambiente. Ciascuno Stato Parte distruggerà gli impianti di
-produzione di armi chimiche secondo le sue norme nazionali per la sicurezza e le
-emissioni.
+protezione dell’ambiente. Ciascuno Stato Parte distruggerà gli impianti di produzione di armi chimiche secondo le sue norme nazionali per la sicurezza e le emissioni.
 12. Gli impianti di produzione di armi chimiche specificate al paragrafo 1 possono
-essere temporaneamente trasformati per la distruzione delle armi chimiche in
-conformità con la Parte V, paragrafo 18 e 25 dell’Annesso sulla Verifica. Tali
-impianti trasformati dovranno essere distrutti non appena non sono più in funzione
-per la distruzione delle armi chimiche ma in ogni caso non oltre 10 anni dopo
-l’entrata in vigore della presente Convenzione.
-13. Uno Stato Parte può chiedere, in casi eccezionali di urgente necessità, il
-permesso di utilizzare l’impianto di distruzione di armi chimiche come specificato al
+essere temporaneamente trasformati per la distruzione delle armi chimiche in conformità con la Parte V, paragrafo 18 e 25 dell’Annesso sulla Verifica. Tali impianti
+trasformati dovranno essere distrutti non appena non sono più in funzione per la
+distruzione delle armi chimiche ma in ogni caso non oltre 10 anni dopo l’entrata in
+vigore della presente Convenzione.
+13. Uno Stato Parte può chiedere, in casi eccezionali di urgente necessità, il permesso di utilizzare l’impianto di distruzione di armi chimiche come specificato al
 paragrafo 1 per scopi non proibiti dalla presente Convenzione. Dietro raccomandazione del Consiglio Esecutivo, la Conferenza degli Stati Parti deciderà se approvare
 o meno la richiesta e stabilirà le condizioni alle quali l’approvazione è condizionata
 in conformità con la Parte V Sezione D dell’Annesso sulla Verifica.
@@ -596,7 +581,7 @@ comprende i composti chimici elencati alla Tabella 1.
 mezzo di un’ispezione in loco e di un monitoraggio con strumentazione in loco, in
 conformità con la Parte V Sezione D, dell’Annesso sulla Verifica.
 16. Nello svolgere le attività di verifica in conformità con il presente Articolo e con
-la Parte V dell’Annesso sulla Verifica, l’Organizzazione dovrà considerare di adottare provvedimenti al fine di evitare una duplicata superflua di accordi bilaterali o
+la Parte V dell’Annesso sulla Verifica, l’Organizzazione dovrà considerare di adot-
 
 11
 
@@ -604,6 +589,7 @@ la Parte V dell’Annesso sulla Verifica, l’Organizzazione dovrà considerare 
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+tare provvedimenti al fine di evitare una duplicata superflua di accordi bilaterali o
 multilaterali concernenti la verifica degli impianti di produzione di armi chimiche e
 la loro distruzione da parte degli Stati Parti.
 A tal fine il Consiglio Esecutivo deciderà di limitare la verifica a misure complementari a quelle intraprese in conformità a tale accordo bilaterale o multilaterale,
@@ -658,9 +644,9 @@ Conv. sulle armi chimiche
 3. Ogni Stato Parte assoggetta i composti chimici previsti alla Tabella 1 (qui di
 seguito «composti chimici della Tabella 1») ai divieti in materia di produzione,
 acquisizione, conservazione, trasferimento ed uso, come specificato nella parte VI
-dell’Annesso sulla verifica. Sottopone detti composti e gli impianti di cui alla
-parte VI dell’Annesso sulla verifica ad una verifica sistematica mediante ispezione
-in loco e ad un monitoraggio per mezzo di strumenti installati in loco, conformemente a quanto previsto da detta parte dell’Annesso.
+dell’Annesso sulla verifica. Sottopone detti composti e gli impianti di cui alla parte VI dell’Annesso sulla verifica ad una verifica sistematica mediante ispezione in
+loco e ad un monitoraggio per mezzo di strumenti installati in loco, conformemente
+a quanto previsto da detta parte dell’Annesso.
 4. Ogni Stato Parte sottopone i composti chimici di cui alla Tabella 2 (qui di seguito
 «composti chimici della Tabella 2») e gli impianti di cui nella parte VII dell’Annesso sulla verifica al controllo dei dati e alla verifica in loco, conformemente a tale
 parte dell’Annesso sulla verifica.
@@ -758,8 +744,7 @@ proibizione delle armi chimiche per conseguire l’oggetto e lo scopo della pres
 Convenzione, assicurare l’attuazione delle sue disposizioni, comprese quelle relative
 ad una verifica internazionale ai fini della sua conformità, e rappresentare un’istanza
 per la consultazione e la cooperazione tra gli Stati Parti.
-2. Tutti gli Stati Parti alla presente Convenzione saranno membri dell’Organizzazione. Nessun Stato Parte potrà essere privato della sua qualità di membro
-dell’Organizzazione.
+2. Tutti gli Stati Parti alla presente Convenzione saranno membri dell’Organizzazione. Nessun Stato Parte potrà essere privato della sua qualità di membro dell’Organizzazione.
 3. La sede del Quartiere generale dell’Organizzazione sarà all’Aja, Regno dei Paesi
 Bassi.
 4. Vengono qui istituiti gli organi dell’Organizzazione: la Conferenza degli Stati
@@ -769,8 +754,7 @@ ed efficiente degli obiettivi relativi. Essa richiederà unicamente le informazi
 dati necessari per adempiere alle sue responsabilità in base alla presente Convenzione. Essa adotterà ogni precauzione per proteggere la riservatezza delle informazioni sulle attività civili e militari e sugli impianti di cui viene a conoscenza
 nell’attuazione della presente Convenzione e, in particolare, si atterrà alle disposizioni stabilite nell’Annesso sulla Confidenzialità.
 6. Nell’intraprendere le attività di verifica l’Organizzazione prenderà in considerazione provvedimenti per sfruttare i ritrovamenti scientifici e tecnologici.
-7. I costi delle attività dell’Organizzazione saranno pagati dagli Stati Parte in
-conformità con le tabelle di valutazione delle Nazioni Unite adeguate in maniera da
+7. I costi delle attività dell’Organizzazione saranno pagati dagli Stati Parte in conformità con le tabelle di valutazione delle Nazioni Unite adeguate in maniera da
 tener conto delle differenze di quote tra le Nazioni Unite e la presente Organizzazione, con riserva delle disposizioni degli Articoli IV e V. I contributi finanziari degli
 Stati Parti alla Commissione preparatoria saranno scalati in maniera appropriata dai
 loro contributi al bilancio regolare. Il bilancio dell’Organizzazione comprenderà due
@@ -778,16 +762,17 @@ capitoli separati, uno relativo ai costi amministrativi e di altra natura ed uno
 ai costi di verifica.
 8. Un membro dell’Organizzazione che è in arretrato nel pagamento del suo contributo finanziario all’Organizzazione non avrà diritto a nessun voto nell’Organizzazione se l’importo dei suoi arretrati è pari o eccedente all’importo del contributo dovuto per i precedenti due anni completi. La Conferenza degli Stati Parti, tuttavia potrà consentire a tale membro di votare se ritiene che l’inadempimento dei
 pagamenti è dovuto a circostanze indipendenti dalla volontà del membro.
-B. Conferenza degli Stati Parti
-Composizione, procedura e processi decisionali
-9. La Conferenza degli Stati Parti (in appresso denominata come «la Conferenza»)
-sarà composta da tutti i membri della presente Organizzazione. Ciascun membro
+
 15
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+B. Conferenza degli Stati Parti
+Composizione, procedura e processi decisionali
+9. La Conferenza degli Stati Parti (in appresso denominata come «la Conferenza»)
+sarà composta da tutti i membri della presente Organizzazione. Ciascun membro
 avrà un rappresentante nella Conferenza, che potrà essere accompagnato da supplenti e da consiglieri.
 10. La prima sessione della Conferenza sarà convocata dal depositario non oltre
 30 giorni dopo l’entrata in vigore della presente Convenzione.
@@ -830,16 +815,17 @@ stato possibile pervenire ad un consenso al termine delle 24 ore, la Conferenza
 adotterà le decisioni con una maggioranza dei due terzi dei membri presenti e votanti
 salvo se diversamente specificato nella presente Convenzione. Qualora il problema
 sia di sapere se la questione concerne il merito o meno, la questione sarà trattata
-come sostanziale, salvo se diversamente deciso dalla Conferenza, con la maggioranza prevista per le decisioni su questioni sostanziali.
-Poteri e funzioni
-19. La Conferenza è l’organo principale dell’Organizzazione. Essa considererà tutte
-le questioni, problemi o decisioni che rientrano nella portata della presente Conven16
+
+16
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-zione, compresi quelli relativi ai poteri ed alle funzioni del Consiglio Esecutivo e del
+come sostanziale, salvo se diversamente deciso dalla Conferenza, con la maggioranza prevista per le decisioni su questioni sostanziali.
+Poteri e funzioni
+19. La Conferenza è l’organo principale dell’Organizzazione. Essa considererà tutte
+le questioni, problemi o decisioni che rientrano nella portata della presente Convenzione, compresi quelli relativi ai poteri ed alle funzioni del Consiglio Esecutivo e del
 Segretariato Tecnico. Essa può fare raccomandazioni ed adottare decisioni su qualsiasi questione, problema o decisione connessa alla presente Convenzione sollevata
 da uno Stato Parte o portata alla sua attenzione dal Consiglio Esecutivo.
 20. La Conferenza vigilerà sull’attuazione della presente Convenzione e agirà al
@@ -895,10 +881,15 @@ i)
 esamina ed approva nella sua prima sessione ogni progetto di accordo,
 disposizioni e direttive sviluppate dalla Commissione preparatoria;
 
+17
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 j)
 
-istituisce nella sua prima sessione il Fondo volontario di assistenza in
-conformità con l’Articolo X;
+istituisce nella sua prima sessione il Fondo volontario di assistenza in conformità con l’Articolo X;
 
 k)
 
@@ -906,17 +897,12 @@ prende i provvedimenti necessari per garantire l’osservanza della presente
 Convenzione e risanare e risolvere ogni situazione che contravviene alle
 disposizioni della presente Convenzione, in conformità con l’Articolo XII.
 
-17
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 22. La Conferenza, non oltre un anno dopo lo scadere del quinto e del decimo anno
 dopo l’entrata in vigore della presente Convenzione, ed in ogni altro momento entro
 tale periodo di tempo che potrà essere stabilito, conviene, nel corso di sessioni speciali, di effettuare revisioni del funzionamento della presente Convenzione. Tali
 revisioni terranno conto di ogni sviluppo scientifico e tecnico pertinente. Ad intervalli quinquennali successivi, salvo se diversamente deciso, saranno convocate
 ulteriori sessioni della Conferenza con lo stesso obiettivo.
+
 C. Il Consiglio Esecutivo
 Composizione, procedure e processi decisionali
 23. Il Consiglio Esecutivo è composto da 41 membri. Ciascuno Stato Parte avrà
@@ -953,6 +939,10 @@ Stato Parte avente l’industria chimica nazionale più significativa nella
 regione, come determinato da dati riportati e pubblicati a livello internazionale; inoltre, il gruppo regionale converrà di tener conto di altri fattori
 regionali nella designazione di questo singolo membro;
 
+Conv. sulle armi chimiche
+
+0.515.08
+
 d)
 
 sette Stati Parti d’America Latina e dei Caraibi saranno designati dagli Stati
@@ -961,10 +951,6 @@ inteso che, di questi sette Stati Parti, tre membri saranno, di regola, costitui
 da Stati Parti aventi l’industria chimica nazionale più significativa nella
 regione, come determinato da dati riportati e pubblicati a livello internazionale; inoltre, il gruppo regionale converrà di tener conto di altri fattori
 regionali nella designazione di questi tre membri;
-
-Conv. sulle armi chimiche
-
-0.515.08
 
 e)
 
@@ -985,8 +971,7 @@ regioni.
 24. Per la prima elezione del Consiglio Esecutivo, 20 membri, specificati al paragrafo 1 in debita considerazione delle proporzioni numeriche di cui al paragrafo 23,
 saranno eletti per un mandato di un anno.
 25. Successivamente alla completa attuazione degli Articoli IV e V, la Conferenza,
-su richiesta della maggioranza dei membri del Consiglio Esecutivo, passerà in rassegna la composizione del Consiglio Esecutivo in considerazione degli sviluppi
-connessi ai principi specificati al paragrafo 23 che disciplinano la sua composizione.
+su richiesta della maggioranza dei membri del Consiglio Esecutivo, passerà in rassegna la composizione del Consiglio Esecutivo in considerazione degli sviluppi connessi ai principi specificati al paragrafo 23 che disciplinano la sua composizione.
 26. Il Consiglio Esecutivo elaborerà il proprio regolamento interno e lo sottoporrà
 alla Conferenza per approvazione.
 27. Il Consiglio Esecutivo eleggerà, tra i suoi membri, il proprio Presidente.
@@ -1000,19 +985,16 @@ se diversamente deciso dal Consiglio Esecutivo con la maggioranza prevista per l
 decisioni su questioni sostanziali.
 Poteri e funzioni
 30. Il Consiglio Esecutivo è l’organo esecutivo dell’Organizzazione. Esso è responsabile nei confronti della Conferenza. Il Consiglio Esecutivo eserciterà i poteri e le
-funzioni che gli sono demandate in base alla presente Convenzione, nonché le funzioni che gli vengono delegate dalla Conferenza. Ciò facendo, esso agirà in conformità con le raccomandazioni, decisioni e direttive della Conferenza e garantirà una
-loro adeguata e continua attuazione.
-31. Il Consiglio Esecutivo promuoverà l’attuazione effettiva nonché l’osservanza
-della presente Convenzione. Esso farà opera di supervisione sulle attività del Segre-
-
 19
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-tariato Tecnico, coopererà con l’Autorità nazionale di ciascuno Stato Parte ed
-agevolerà le consultazioni e la cooperazione tra gli Stati Parti dietro loro richiesta.
+funzioni che gli sono demandate in base alla presente Convenzione, nonché le funzioni che gli vengono delegate dalla Conferenza. Ciò facendo, esso agirà in conformità con le raccomandazioni, decisioni e direttive della Conferenza e garantirà una
+loro adeguata e continua attuazione.
+31. Il Consiglio Esecutivo promuoverà l’attuazione effettiva nonché l’osservanza
+della presente Convenzione. Esso farà opera di supervisione sulle attività del Segretariato Tecnico, coopererà con l’Autorità nazionale di ciascuno Stato Parte ed agevolerà le consultazioni e la cooperazione tra gli Stati Parti dietro loro richiesta.
 32. Il Consiglio Esecutivo:
 a)
 
@@ -1020,8 +1002,7 @@ esaminerà e sottoporrà alla Conferenza il progetto di programma ed il bilancio
 
 b)
 
-esaminerà e sottoporrà alla Conferenza il progetto di rapporto dell’Organizzazione sull’attuazione della presente Convenzione, il rapporto sullo svolgimento delle sue attività ed ogni eventuale rapporto speciale o che la
-Conferenza potrebbe richiedere;
+esaminerà e sottoporrà alla Conferenza il progetto di rapporto dell’Organizzazione sull’attuazione della presente Convenzione, il rapporto sullo svolgimento delle sue attività ed ogni eventuale rapporto speciale o che la Conferenza potrebbe richiedere;
 
 c)
 
@@ -1033,8 +1014,7 @@ della Conferenza.
 a)
 
 stipulerà accordi o intese con gli Stati e le Organizzazioni internazionali per
-conto dell’Organizzazione, con riserva dell’approvazione preliminare da
-parte della Conferenza;
+conto dell’Organizzazione, con riserva dell’approvazione preliminare da parte della Conferenza;
 
 b)
 
@@ -1055,6 +1035,9 @@ e, se del caso, chiederà allo Stato Parte di adottare provvedimenti per risanar
 situazione entro un termine specificato. Se il Consiglio Esecutivo ritiene che vi sia
 necessità di un’ulteriore azione, esso adotterà, tra l’altro, una o più delle seguenti
 misure:
+
+20
+
 a)
 
 informerà tutti gli Stati Parti del problema o della questione;
@@ -1063,27 +1046,23 @@ b)
 
 sottoporrà il problema o la questione all’attenzione della Conferenza;
 
+Conv. sulle armi chimiche
+
 c)
+
+0.515.08
 
 formulerà raccomandazioni alla Conferenza sulle misure per risanare la
 situazione ed assicurare la conformità alla Convenzione.
 
 Il Consiglio Esecutivo, in casi di particolare gravità ed urgenza, sottoporrà il problema o la questione, comprese le informazioni e le conclusioni pertinenti, direttamente all’attenzione dell’Assemblea generale delle Nazioni Unite ed al Consiglio di
-
-20
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 sicurezza delle Nazioni Unite, ed informerà contestualmente tutti gli Stati Parti di
 tale passo.
+
 D. Il Segretariato Tecnico
-37. Il Segretariato Tecnico assisterà la Conferenza ed il Consiglio Esecutivo
-nell’esercizio delle loro funzioni. Il Segretariato Tecnico effettuerà le misure di
-verifica disposte dalla presente Convenzione. Esso svolgerà le altre funzioni che gli
-sono demandate in base alla presente Convenzione, nonché le funzioni che gli sono
-delegate dalla Conferenza e dal Consiglio Esecutivo.
+37. Il Segretariato Tecnico assisterà la Conferenza ed il Consiglio Esecutivo nell’esercizio delle loro funzioni. Il Segretariato Tecnico effettuerà le misure di verifica
+disposte dalla presente Convenzione. Esso svolgerà le altre funzioni che gli sono
+demandate in base alla presente Convenzione, nonché le funzioni che gli sono delegate dalla Conferenza e dal Consiglio Esecutivo.
 38. Il Segretariato Tecnico:
 a)
 
@@ -1092,8 +1071,7 @@ bilancio preventivo dell’Organizzazione;
 
 b)
 
-preparerà e sottoporrà al Consiglio Esecutivo un progetto di rapporto
-dell’Organizzazione sull’attuazione della presente Convenzione ed ogni altro
+preparerà e sottoporrà al Consiglio Esecutivo un progetto di rapporto dell’Organizzazione sull’attuazione della presente Convenzione ed ogni altro
 rapporto che la Conferenza o il Consiglio Esecutivo possono richiedere;
 
 c)
@@ -1104,8 +1082,7 @@ Esecutivo ed agli organi sussidiari;
 d)
 
 inoltrerà comunicazioni per conto dell’Organizzazione agli Stati Parti e le
-riceverà da loro, in relazione a questioni pertinenti all’attuazione della
-presente Convenzione;
+riceverà da loro, in relazione a questioni pertinenti all’attuazione della presente Convenzione;
 
 e)
 
@@ -1127,15 +1104,8 @@ dalla Conferenza secondo il paragrafo 21 i) sopra;
 
 c)
 
-amministrerà il Fondo volontario di cui all’Articolo X, raccoglierà le dichiarazioni rese dagli Stati Parti e registrerà, se richiesto, accordi bilaterali
-conclusi tra gli Stati Parti o tra uno Stato Parte e l’Organizzazione ai fini
+amministrerà il Fondo volontario di cui all’Articolo X, raccoglierà le dichiarazioni rese dagli Stati Parti e registrerà, se richiesto, accordi bilaterali conclusi tra gli Stati Parti o tra uno Stato Parte e l’Organizzazione ai fini
 dell’Articolo X.
-
-40. Il Segretariato Tecnico informerà il Consiglio Esecutivo di qualsiasi problema
-sorto per quanto riguarda l’adempimento delle sue funzioni, compresi dubbi,
-ambiguità o incertezze riguardo alla conformità con la presente Convenzione di cui
-sia venuto a conoscenza nell’esercizio delle attività di verifica e che non sia stato in
-grado di risolvere o di chiarire attraverso consultazioni con lo Stato Parte interessato.
 
 21
 
@@ -1143,9 +1113,13 @@ grado di risolvere o di chiarire attraverso consultazioni con lo Stato Parte int
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+40. Il Segretariato Tecnico informerà il Consiglio Esecutivo di qualsiasi problema
+sorto per quanto riguarda l’adempimento delle sue funzioni, compresi dubbi,
+ambiguità o incertezze riguardo alla conformità con la presente Convenzione di cui
+sia venuto a conoscenza nell’esercizio delle attività di verifica e che non sia stato in
+grado di risolvere o di chiarire attraverso consultazioni con lo Stato Parte interessato.
 41. Il Segretariato Tecnico includerà un Direttore Generale che ne sarà il capo ed il
-principale funzionario amministrativo, gli ispettori ed il personale scientifico,
-tecnico e di altra natura che potrebbe essere richiesto.
+principale funzionario amministrativo, gli ispettori ed il personale scientifico, tecnico e di altra natura che potrebbe essere richiesto.
 42. L’Ispettorato sarà una unità del Segretariato Tecnico e agirà sotto la supervisione del Direttore Generale.
 43. Il Direttore Generale sarà nominato dalla Conferenza dietro raccomandazione
 del Consiglio Esecutivo per un mandato di quattro anni, rinnovabile per un ulteriore
@@ -1176,10 +1150,6 @@ alla Conferenza ed al Consiglio Esecutivo.
 47. Ciascuno Stato Parte rispetterà il carattere esclusivamente internazionale delle
 responsabilità conferite al Direttore Generale, agli ispettori e agli altri membri del
 personale e non tenterà di influenzarli nell’adempimento delle loro funzioni.
-E. Privilegi e immunità
-48. L’Organizzazione godrà, sul territorio ed in ogni altro luogo sotto la giurisdizione o il controllo di uno Stato Parte di quella capacità giuridica e di quei privilegi
-ed immunità necessari all’esercizio delle sue funzioni.
-49. I delegati degli Stati Parti, assieme ai loro supplenti e consiglieri, i rappresentanti designati presso il Consiglio Esecutivo assieme ai loro supplenti e consiglieri, il
 
 22
 
@@ -1187,6 +1157,10 @@ Conv. sulle armi chimiche
 
 0.515.08
 
+E. Privilegi e immunità
+48. L’Organizzazione godrà, sul territorio ed in ogni altro luogo sotto la giurisdizione o il controllo di uno Stato Parte di quella capacità giuridica e di quei privilegi
+ed immunità necessari all’esercizio delle sue funzioni.
+49. I delegati degli Stati Parti, assieme ai loro supplenti e consiglieri, i rappresentanti designati presso il Consiglio Esecutivo assieme ai loro supplenti e consiglieri, il
 Direttore Generale, ed il personale dell’Organizzazione, godranno dei privilegi e
 delle immunità necessari per l’esercizio indipendente delle loro funzioni in connessione con l’Organizzazione.
 50. La capacità giuridica, i privilegi e le immunità di cui nel presente Articolo
@@ -1219,17 +1193,18 @@ questione la quale possa suscitare dubbi circa la conformità alla Convenzione o
 sorgere preoccupazioni circa una questione connessa che potrebbe essere considerata
 ambigua. Tali provvedimenti non dovranno pregiudicare i diritti e gli obblighi di
 ogni Stato Parte in base alle altre disposizioni della presente Convenzione.
-Procedura per richiedere un chiarimento
-3. Uno Stato Parte avrà il diritto di chiedere al Consiglio Esecutivo di fornire assistenza per chiarire qualunque questione che possa essere considerata ambigua o che
-possa far sorgere preoccupazioni riguardo alla eventuale inosservanza della Convenzione di un altro Stato Parte. Il Consiglio Esecutivo fornirà appropriate informazioni
-in suo possesso relative a tale preoccupazione.
-4. Uno Stato Parte avrà il diritto di chiedere al Consiglio Esecutivo di ottenere chiarimenti da un altro Stato Parte su qualunque situazione che possa essere considerata
+
 23
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+Procedura per richiedere un chiarimento
+3. Uno Stato Parte avrà il diritto di chiedere al Consiglio Esecutivo di fornire assistenza per chiarire qualunque questione che possa essere considerata ambigua o che
+possa far sorgere preoccupazioni riguardo alla eventuale inosservanza della Convenzione di un altro Stato Parte. Il Consiglio Esecutivo fornirà appropriate informazioni
+in suo possesso relative a tale preoccupazione.
+4. Uno Stato Parte avrà il diritto di chiedere al Consiglio Esecutivo di ottenere chiarimenti da un altro Stato Parte su qualunque situazione che possa essere considerata
 ambigua o che possa far sorgere preoccupazioni riguardo alla eventuale inosservanza
 della Convenzione. In tal caso, è disposto quanto segue:
 a)
@@ -1275,18 +1250,15 @@ qualunque situazione che è stata considerata ambigua o che ha fatto sorgere pre
 Esecutivo risponderà fornendo tutta l’assistenza appropriata.
 6. Il Consiglio Esecutivo informerà gli Stati Parti circa qualsiasi richiesta di chiarimento fornita nel presente Articolo.
 7. Se i dubbi o la preoccupazione di uno Stato Parte circa un’eventuale non-conformità non sono stati risolti entro 60 giorni dopo la presentazione della domanda di
-chiarimenti al Consiglio Esecutivo, o se tale Stato Parte ritiene che i suoi dubbi giustificano un’immediata considerazione del problema, fermo restando il suo diritto di
-richiedere un’ispezione su sfida, esso può richiedere una sessione speciale della
-Conferenza in conformità con l’Articolo VIII, paragrafo 12 c). In tale sessione
-speciale, la Conferenza esaminerà la situazione e potrà raccomandare qualsiasi
-provvedimento che ritiene appropriato per risolvere la situazione.
-
 24
 
 Conv. sulle armi chimiche
 
 0.515.08
 
+chiarimenti al Consiglio Esecutivo, o se tale Stato Parte ritiene che i suoi dubbi giustificano un’immediata considerazione del problema, fermo restando il suo diritto di
+richiedere un’ispezione su sfida, esso può richiedere una sessione speciale della
+Conferenza in conformità con l’Articolo VIII, paragrafo 12 c). In tale sessione speciale, la Conferenza esaminerà la situazione e potrà raccomandare qualsiasi provvedimento che ritiene appropriato per risolvere la situazione.
 Procedure per le ispezioni su sfida
 8. Ciascuno Stato Parte ha il diritto di chiedere un’ispezione su sfida in loco di
 qualsiasi impianto o localizzazione sul territorio o in ogni altro luogo sotto la giurisdizione o il controllo di ogni altro Stato Parte, unicamente al fine di chiarire e di
@@ -1327,8 +1299,13 @@ a)
 
 lo Stato Parte richiedente può, con riserva dell’accordo dello Stato Parte
 ispezionato, inviare un rappresentante il quale può essere un cittadino sia
-dello Stato Parte richiedente o di uno Stato Parte terzo, per osservare la
-conduzione dell’ispezione su sfida;
+dello Stato Parte richiedente o di uno Stato Parte terzo, per osservare la conduzione dell’ispezione su sfida;
+
+25
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 b)
 
@@ -1340,12 +1317,6 @@ c)
 lo Stato Parte ispezionato, di regola, dovrà accettare l’osservatore proposto;
 qualora lo Stato Parte ispezionato manifestasse un rifiuto, tale fatto dovrà
 essere segnalato nel rapporto finale.
-
-25
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 13. Lo Stato Parte richiedente presenterà una richiesta d’ispezione per un’ispezione
 su sfida in loco al Consiglio Esecutivo e contestualmente al Direttore Generale per
@@ -1380,18 +1351,20 @@ missione.
 su sfida ed agevolerà il suo compito. Se lo Stato Parte ispezionato propone, secondo
 la Parte X, Sezione C dell’Annesso sulla Verifica, intese per dimostrare l’osservanza
 della Convenzione, in alternativa ad un accesso completo e globale, esso dovrà fare
-ogni ragionevole sforzo, attraverso consultazioni con la squadra ispettiva, per raggiungere un accordo sulle modalità per determinare i fatti, al fine di dimostrare la
-sua osservanza.
-21. Il rapporto finale dovrà contenere i risultati delle investigazioni nonché una
-valutazione da parte della squadra ispettiva del grado e della natura dell’accesso e
-della cooperazione concessi per una soddisfacente attuazione dell’ispezione su sfida.
-Il Direttore Generale trasmetterà prontamente il rapporto finale della squadra ispetti26
+ogni ragionevole sforzo, attraverso consultazioni con la squadra ispettiva, per rag-
+
+26
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-va allo Stato Parte richiedente, allo Stato Parte ispezionato, al Consiglio Esecutivo
+giungere un accordo sulle modalità per determinare i fatti, al fine di dimostrare la
+sua osservanza.
+21. Il rapporto finale dovrà contenere i risultati delle investigazioni nonché una
+valutazione da parte della squadra ispettiva del grado e della natura dell’accesso e
+della cooperazione concessi per una soddisfacente attuazione dell’ispezione su sfida.
+Il Direttore Generale trasmetterà prontamente il rapporto finale della squadra ispettiva allo Stato Parte richiedente, allo Stato Parte ispezionato, al Consiglio Esecutivo
 ed a tutti gli altri Stati Parti. Il Direttore Generale inoltre trasmetterà prontamente al
 Consiglio Esecutivo le valutazioni dello Stato Parte richiedente e dello Stato Parte
 ispezionato, nonché le opinioni degli altri Stati Parti che potranno essere inoltrate al
@@ -1433,17 +1406,16 @@ secondo la presente Convenzione.
 3. Ciascuno Stato Parte s’impegna ad agevolare, ed avrà diritto di parteciparvi, lo
 scambio più completo possibile di equipaggiamento, di materiale e di informazioni
 scientifiche e tecnologiche sui mezzi di protezione contro le armi chimiche.
-4. Per accrescere la trasparenza dei programmi nazionali relativi a fini di protezione,
-ciascuno Stato Parte fornirà annualmente al Segretariato Tecnico informazioni sul
-suo programma, secondo procedure che dovranno essere esaminate ed approvate
-dalla Conferenza secondo l’Articolo VIII, paragrafo 21 i).
-
 27
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+4. Per accrescere la trasparenza dei programmi nazionali relativi a fini di protezione,
+ciascuno Stato Parte fornirà annualmente al Segretariato Tecnico informazioni sul
+suo programma, secondo procedure che dovranno essere esaminate ed approvate
+dalla Conferenza secondo l’Articolo VIII, paragrafo 21 i).
 5. Il Segretariato Tecnico istituirà, non oltre 180 giorni dopo l’entrata in vigore della
 presente Convenzione, e manterrà, per l’uso di ogni Stato Parte richiedente, una
 banca dati contenente informazioni liberamente disponibili sui vari mezzi di protezione contro le armi chimiche nonché ogni altra informazione che potrà essere
@@ -1464,13 +1436,12 @@ Conferenza nella sua prima sessione;
 
 b)
 
-stipulare, se possibile non oltre 180 giorni dopo l’entrata in vigore della
-presente Convenzione nei suoi confronti, accordi con l’Organizzazione riguardo alla fornitura, su richiesta, di assistenza;
+stipulare, se possibile non oltre 180 giorni dopo l’entrata in vigore della presente Convenzione nei suoi confronti, accordi con l’Organizzazione riguardo
+alla fornitura, su richiesta, di assistenza;
 
 c)
 
-dichiarare, non oltre 180 giorni dopo l’entrata in vigore della presente
-Convenzione nei suoi confronti, il tipo di assistenza che potrebbe fornire in
+dichiarare, non oltre 180 giorni dopo l’entrata in vigore della presente Convenzione nei suoi confronti, il tipo di assistenza che potrebbe fornire in
 risposta ad un appello da parte dell’Organizzazione. Se, tuttavia, uno Stato
 Parte non è successivamente in grado di fornire l’assistenza prevista nella
 sua dichiarazione, gli corre sempre l’obbligo di fornire assistenza secondo il
@@ -1494,16 +1465,16 @@ dall’Articolo I.
 9. La richiesta, accompagnata dalle informazioni pertinenti, sarà sottoposta al Direttore Generale, il quale la trasmetterà immediatamente al Consiglio Esecutivo ed a
 tutti gli Stati Parti. Il Direttore Generale inoltrerà immediatamente la richiesta agli
 Stati Parti che si sono offerti, in conformità con i paragrafi 7 b) e c), di inviare un’assistenza di emergenza in caso di uso di armi chimiche e di uso di agenti di controllo
-dei disordini come metodo di guerra o un’assistenza umanitaria in caso di grave
-minaccia di uso di armi chimiche o in caso di grave minaccia di uso di agenti di
-controllo dei disordini come metodo di guerra, e che sono suscettibili di fornire tale
-assistenza allo Stato Parte interessato non oltre 12 ore dopo la ricezione della richie28
+28
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-sta. Il Direttore Generale, non oltre 24 ore dopo aver ricevuto la richiesta, aprirà
+dei disordini come metodo di guerra o un’assistenza umanitaria in caso di grave
+minaccia di uso di armi chimiche o in caso di grave minaccia di uso di agenti di
+controllo dei disordini come metodo di guerra, e che sono suscettibili di fornire tale
+assistenza allo Stato Parte interessato non oltre 12 ore dopo la ricezione della richiesta. Il Direttore Generale, non oltre 24 ore dopo aver ricevuto la richiesta, aprirà
 un’inchiesta al fine di fornire fondate evidenze per ulteriori provvedimenti. Dovrà
 completare l’inchiesta entro 72 ore ed inoltrare un rapporto al Consiglio Esecutivo.
 Qualora occorrano tempi supplementari per completare l’inchiesta, entro lo stesso
@@ -1542,17 +1513,17 @@ a)
 avranno il diritto, individualmente o collettivamente, di condurre ricerca su
 composti chimici, di svilupparli, produrli, acquistarli, conservarli, trasferirli
 ed usarli;
+29
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 b)
 
 agevoleranno, ed avranno diritto di instaurare tra di loro lo scambio più completo possibile di composti chimici, attrezzature ed informazioni scientifiche
 e tecniche relative allo sviluppo e all’applicazione della chimica per scopi
 non proibiti dalla presente Convenzione;
-29
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 c)
 
@@ -1576,8 +1547,8 @@ con l’oggetto e lo scopo della presente Convenzione.
 
 Art. XII
 
-Provvedimenti per risolvere i problemi ed assicurare
-l’osservanza, comprese le sanzioni
+Provvedimenti per risolvere i problemi ed assicurare l’osservanza,
+comprese le sanzioni
 
 1. La Conferenza adotterà le necessarie misure stabilite ai paragrafi 2, 3 e 4 per
 assicurare l’osservanza della presente Convenzione e risolvere e portare rimedio ad
@@ -1586,9 +1557,7 @@ considerare i provvedimenti da adottare in conformità con il presente paragrafo
 Conferenza terrà conto di tutte le informazioni e raccomandazioni sui problemi presentati dal Consiglio Esecutivo.
 2. Nei casi in cui a uno Stato Parte sia stato richiesto dal Consiglio Esecutivo di
 adottare provvedimenti per risolvere una situazione che presenta problemi per quanto riguarda l’osservanza della Convenzione, e qualora lo Stato Parte manchi di
-eseguire la richiesta entro il termine specificato, la Conferenza potrà, inter alia,
-dietro raccomandazione del Consiglio Esecutivo, limitare o sospendere i diritti ed i
-privilegi dello Stato Parte in base alla presente Convenzione fino a quando non avrà
+eseguire la richiesta entro il termine specificato, la Conferenza potrà, inter alia, dietro raccomandazione del Consiglio Esecutivo, limitare o sospendere i diritti ed i privilegi dello Stato Parte in base alla presente Convenzione fino a quando non avrà
 intrapreso l’azione necessaria per adempiere ai suoi obblighi in base alla presente
 Convenzione.
 3. Qualora gravi danni all’oggetto ed allo scopo della presente Convenzione derivino da attività proibite in base alla presente Convenzione, in particolare
@@ -1597,20 +1566,20 @@ conformità con il diritto internazionale.
 4. La Conferenza, in casi di particolare gravità, sottoporrà la questione, comprese le
 informazioni e le conclusioni pertinenti, all’attenzione dell’Assemblea Generale
 delle Nazioni Unite e del Consiglio di sicurezza della Nazioni Unite.
+
+30
+
+Conv. sulle armi chimiche
+
 Art. XIII
+
+0.515.08
 
 Corrispondenza con altri accordi internazionali
 
 Nulla nella presente Convenzione sarà interpretato nel senso di limitare in qualsiasi
 maniera o di diminuire gli obblighi assunti da ogni Stato in base al Protocollo per la
 proibizione dell’uso in guerra di gas asfissianti, velenosi o di altri gas, e di metodi
-
-30
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 batteriologici di guerra, firmato a Ginevra il 17 giugno 19256, ed in base alla Convenzione sulla proibizione dello sviluppo, produzione e immagazzinaggio di armi
 batteriologiche (biologiche) e tossiche e sulla loro distruzione, firmata a Londra,
 Mosca e Washington il 10 aprile 19727.
@@ -1639,15 +1608,8 @@ alla Corte Internazionale di Giustizia di fornire un parere consultivo su qualsi
 questione giuridica che sorga nell’ambito delle attività dell’Organizzazione. Un
 accordo tra l’Organizzazione e le Nazioni Unite sarà concluso a tal fine in conformità con l’Articolo VIII, paragrafo 34 a).
 6. Il presente Articolo non pregiudica l’Articolo IX o le disposizioni relative a
-misure volte a risolvere determinati problemi ed assicurare l’osservanza della
-Convenzione, comprese le sanzioni.
-Art. XV
+misure volte a risolvere determinati problemi ed assicurare l’osservanza della Convenzione, comprese le sanzioni.
 
-Emendamenti
-
-1. Ogni Stato Parte può proporre emendamenti alla presente Convenzione. Ogni
-Stato Parte può anche proporre cambiamenti, come specificato al paragrafo 4, negli
-Annessi alla presente Convenzione. Le proposte di emendamenti saranno soggette
 6
 7
 
@@ -1657,9 +1619,15 @@ RS 0.515.07
 31
 
 0.515.08
+Art. XV
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+Emendamenti
+
+1. Ogni Stato Parte può proporre emendamenti alla presente Convenzione. Ogni
+Stato Parte può anche proporre cambiamenti, come specificato al paragrafo 4, negli
+Annessi alla presente Convenzione. Le proposte di emendamenti saranno soggette
 alle procedure previste ai paragrafi 2 e 3. Le proposte di modifiche, come specificate
 al paragrafo 4, saranno soggette alle procedure del paragrafo 5.
 2. Il testo di una proposta d’emendamento sarà sottoposto al Direttore Generale per
@@ -1710,22 +1678,20 @@ non oltre 60 giorni dopo aver ricevuto la proposta, il Direttore Generale la
 valuterà per determinare tutte le sue possibili conseguenze sulle disposizioni
 e sull’attuazione della presente Convenzione e comunicherà tali informazioni a tutti gli Stati Parti ed al Consiglio Esecutivo;
 
-c)
-
-il Consiglio Esecutivo esaminerà la proposta alla luce delle informazioni di
-cui dispone, ivi compreso se la proposta è conforme ai criteri del paragrafo
-4. Non oltre 90 giorni dopo averla ricevuta, il Consiglio Esecutivo notifi-
-
 Conv. sulle armi chimiche
 
 0.515.08
 
-cherà la sua raccomandazione con adeguate spiegazioni a tutti gli Stati Parti,
+c)
+
+il Consiglio Esecutivo esaminerà la proposta alla luce delle informazioni di
+cui dispone, ivi compreso se la proposta è conforme ai criteri del paragrafo
+4. Non oltre 90 giorni dopo averla ricevuta, il Consiglio Esecutivo notificherà la sua raccomandazione con adeguate spiegazioni a tutti gli Stati Parti,
 per considerazione. Gli Stati Parti ne accuseranno ricevuta entro 10 giorni;
+
 d)
 
-se il Consiglio Esecutivo raccomanda a tutti gli Stati Parti di adottare la
-proposta, essa sarà considerata come approvata se nessun Stato Parte solleva
+se il Consiglio Esecutivo raccomanda a tutti gli Stati Parti di adottare la proposta, essa sarà considerata come approvata se nessun Stato Parte solleva
 obiezioni entro 90 giorni dopo aver ricevuto la raccomandazione. Se il Consiglio Esecutivo raccomanda di respingere la proposta, essa sarà considerata
 respinta se nessun Stato Parte solleva obiezioni entro 90 giorni dopo aver
 ricevuto la raccomandazione;
@@ -1739,8 +1705,7 @@ questione sostanziale dalla Conferenza nella sua seduta successiva;
 
 f)
 
-il Direttore Generale notificherà a tutti gli Stati Parti ed al Depositario
-qualunque decisione in base al presente paragrafo;
+il Direttore Generale notificherà a tutti gli Stati Parti ed al Depositario qualunque decisione in base al presente paragrafo;
 
 g)
 
@@ -1771,19 +1736,19 @@ Statuto degli Annessi
 
 Gli Annessi formano parte integrante della presente Convenzione. Ogni riferimento
 alla presente Convenzione include gli Annessi.
+
+33
+
+0.515.08
 Art. XVIII
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Firma
 
 La presente Convenzione sarà aperta alla firma di tutti gli Stati prima della sua
 entrata in vigore.
-
-33
-
-0.515.08
 Art. XIX
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Ratifica
 
@@ -1817,11 +1782,12 @@ Depositario
 
 Il Segretario Generale delle Nazioni Unite è dal presente strumento designato come
 il Depositario della Convenzione e dovrà, tra l’altro:
+
+34
+
 a)
 
-informare sollecitamente tutti gli Stati firmatari ed aderenti della data di
-ciascuna firma, della data di deposito di ciascun strumento di ratifica o di
-adesione e della data di entrata in vigore della presente Convenzione e della
+informare sollecitamente tutti gli Stati firmatari ed aderenti della data di ciascuna firma, della data di deposito di ciascun strumento di ratifica o di adesione e della data di entrata in vigore della presente Convenzione e della
 ricevuta di altre notifiche;
 
 b)
@@ -1834,20 +1800,17 @@ c)
 registrare la presente Convenzione in conformità con l’Articolo 102 della
 Carta delle Nazioni Unite.
 
+Conv. sulle armi chimiche
+
 Art. XXIV
+
+0.515.08
 
 Testi autentici
 
 La presente Convenzione, i cui testi in lingua araba, cinese, francese, inglese, russa e
 spagnola sono parimenti autentici, sarà depositata presso il Segretario Generale delle
 Nazioni Unite.
-
-34
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 In fede di che i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Parigi, il 13 gennaio 1993.
 (Seguono le firme)
@@ -1878,15 +1841,13 @@ i) possiede una struttura chimica strettamente legata a quella degli altri
 composti chimici tossici elencati alla Tabella 1 ed ha, o si può presumere che abbia, proprietà affini;
 ii) presenta una tossicità letale o incapacitante nonché altre proprietà che
 gli consentirebbero di essere utilizzato come arma chimica;
-iii) può essere utilizzato come precursore nella fase finale individuale
-tecnologica di produzione di un composto chimico elencato alla Tabella
-1, a prescindere se tale fase è realizzata negli impianti, nelle munizioni
-o altrove;
+iii) può essere utilizzato come precursore nella fase finale individuale tecnologica di produzione di un composto chimico elencato alla Tabella 1,
+a prescindere se tale fase è realizzata negli impianti, nelle munizioni o
+altrove;
 
 c)
 
-il suo uso per scopi non proibiti dalla presente Convenzione è pressoché
-nullo o totalmente inesistente.
+il suo uso per scopi non proibiti dalla presente Convenzione è pressoché nullo o totalmente inesistente.
 
 Direttive per la Tabella 2
 2. I seguenti criteri saranno adottati per decidere se un composto chimico non elencato alla Tabella 1 o un precursore ad un composto chimico della Tabella 1 o ad un
@@ -1898,8 +1859,7 @@ Tabella 2:
 a)
 
 il composto chimico o precursore costituisce un rischio significativo per
-l’oggetto ed il fine della presente Convenzione in quanto presenta una tossicità letale o incapacitante nonché altre caratteristiche che potrebbero
-consentirgli di essere usato come arma chimica;
+l’oggetto ed il fine della presente Convenzione in quanto presenta una tossicità letale o incapacitante nonché altre caratteristiche che potrebbero consentirgli di essere usato come arma chimica;
 
 b)
 
@@ -1933,8 +1893,7 @@ b)
 
 esso costituisce in ogni caso un forte rischio per l’oggetto e lo scopo della
 presente Convenzione in quanto presenta una tossicità letale o incapacitante
-nonché altre proprietà per le quali potrebbe essere utilizzato come arma
-chimica;
+nonché altre proprietà per le quali potrebbe essere utilizzato come arma chimica;
 
 c)
 
@@ -1985,8 +1944,8 @@ Alchile (Me, Et, n-Pr o i-Pr) fosfonofluoridati di O-alchile
 ( C10, compreso il cicloalchile)
 es. Sarin: metilfosfonofluoridato di O-isopropile
 Soman: metilfosfonofluoridato di O-pinacolile
-N, N-dialchile (Me, Et, n-Pr o i-Pr) fosforamidocianidati
-di O-alchile ( C10, compreso il cicloalchile)
+N, N-dialchile (Me, Et, n-Pr o i-Pr) fosforamidocianidati di O-alchile
+( C10, compreso il cicloalchile)
 es. Tabun: N, N-dimetilfosforamidocinati di O-etile
 Alchile (Me, Et, n-Pr o i-Pr) fosfonothioati di O-alchile
 (H o  C10, compreso il cicloalchile e di S-2-dialchile
@@ -2107,8 +2066,8 @@ Pr o i Pr)
 Tricloruro di arsenico
 Acido 2,2 difenile 2 idrossiacetico
 Quinuclidin-3-ol
-Cloruri di N, N-2 dialchile (Me, Et, n-Pr o i-Pr) aminoetile
-e sali protonati corrispondenti
+Cloruri di N, N-2 dialchile (Me, Et, n-Pr o i-Pr) aminoetile e sali protonati
+corrispondenti
 N, N-dialchile (Me, Et, n-Pr o i-Pr) aminoetanolo e sali protonati
 corrispondenti
 Salvo: N, N-Dimetilaminoetanolo e sali protonati corrispondenti
@@ -2132,12 +2091,18 @@ Alcol pinacolico: 3,3-dimetilbutano-2-ol
 (111-48-8)
 (464-07-3)
 
+39
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Tabella 3
 A. Composti chimici tossici
 1)
 2)
 3)
-4).
+4)
 
 Fosgene: Dicloruro di carbonile
 Cloruro di cianogeno
@@ -2153,30 +2118,11 @@ Cloropicrina: tricloronitrometano
 
 B. Precursori
 5)
-6).
+6)
 7)
 8)
 9)
 10)
-
-Ossicloruro di fosforo
-Tricloruro di fosforo
-Pentacloruro di fosforo
-Fosfito di trimetile
-Fosfito di trietile
-Fosfito di dimetile
-
-(10025-87-3)
-(7719-12-2)
-(10026-13-8)
-(121-45-9)
-(122-52-1)
-(868-85-9)
-
-39
-
-0.515.08
-
 11)
 12)
 13)
@@ -2187,8 +2133,12 @@ Fosfito di dimetile
 
 40
 
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
+Ossicloruro di fosforo
+Tricloruro di fosforo
+Pentacloruro di fosforo
+Fosfito di trimetile
+Fosfito di trietile
+Fosfito di dimetile
 Fosfito di dietile
 Monocloruro di zolfo
 Dicloruro di zolfo
@@ -2197,6 +2147,12 @@ Etildietanolamina
 Metildietanolamina
 Trietanolamina
 
+(10025-87-3)
+(7719-12-2)
+(10026-13-8)
+(121-45-9)
+(122-52-1)
+(868-85-9)
 (762-04-9)
 (10025-67-9)
 (10545-99-0)
@@ -2205,14 +2161,13 @@ Trietanolamina
 (105-59-9)
 (102-71-6)
 
-0.515.08
-
 Conv. sulle armi chimiche
 
+0.515.08
 Annesso 28
 
-Annesso sull’applicazione della Convenzione e la verifica
-(«Annesso sulla verifica»)
+Annesso sull’Attuazione e la verifica
+(Annesso sulla verifica)
 Parte I
 Definizioni
 1. Per «attrezzature approvate» si intendono gli apparecchi e gli strumenti necessari
@@ -2221,9 +2176,8 @@ Segretariato Tecnico conformemente al regolamento da esso definito in virtù del
 Parte II paragrafo 27 del presente Annesso. Il termine designa parimenti le dotazioni
 amministrative o gli apparecchi di registrazione che potrebbero essere utilizzati dalla
 squadra ispettiva.
-2. Gli «edifici» menzionati nella definizione di impianto di produzione di armi
-chimiche di cui all’articolo II comprendono gli edifici specializzati e gli edifici di
-tipo corrente.
+2. Gli «edifici» menzionati nella definizione di impianto di produzione di armi chimiche di cui all’articolo II comprendono gli edifici specializzati e gli edifici di tipo
+corrente.
 a)
 
 Per «edificio specializzato» si intende:
@@ -2249,8 +2203,8 @@ il numero di registro del Chemical Abstracts Service, se attribuito.
 
 8
 
-Aggiornato dalle modificche entrate in vigore il 9 mar. 2000 (RU 2002 3836) e
-31 gen. 2005 (RU 2006 1879).
+Aggiornato dalle mod. entrate in vigore il 9 mar. 2000 (RU 2002 3836) e il 31 gen. 2005
+(RU 2006 1879).
 
 41
 
@@ -2322,8 +2276,7 @@ struttura o un edificio relativamente autonomi che custodiscono una o più
 unità con l’infrastruttura ausiliaria e associata che può comprendere, fra
 l’altro:
 i) una piccola sezione amministrativa;
-ii) una zona di stoccaggio/manipolazione dei materiali di base e dei
-composti;
+ii) una zona di stoccaggio/manipolazione dei materiali di base e dei composti;
 iii) una stazione di manipolazione/trattamento degli effluenti/rifiuti;
 iv) un laboratorio di controllo e di analisi;
 v) un servizio di primi soccorsi/una sezione sanitaria connessa;
@@ -2375,9 +2328,8 @@ domanda, nel mandato ispettivo o nella domanda d’ispezione ampliata del perime
 alternativo o finale.
 17. Per «squadra ispettiva» si intende il gruppo degli ispettori e degli assistenti di
 ispezione designati dal Direttore Generale per effettuare una data ispezione.
-18. Per «ispettore» si intende una persona designata dal Segretariato Tecnico
-conformemente alla procedura esposta nella Parte II Sezione A del presente Annesso
-per effettuare un’ispezione o una visita conformemente alla presente Convenzione.
+18. Per «ispettore» si intende una persona designata dal Segretariato Tecnico conformemente alla procedura esposta nella Parte II Sezione A del presente Annesso per
+effettuare un’ispezione o una visita conformemente alla presente Convenzione.
 19. Per «accordo tipo» si intende un documento nel quale sono specificati la forma e
 il tenore generali di un accordo concluso fra uno Stato Parte e l’Organizzazione
 alfine di applicare le disposizioni in materia di verifica esposte nel presente
@@ -2387,9 +2339,6 @@ uno Stato Parte terzo, incaricato di osservare un’ispezione su sfida.
 21. Per «perimentro», nel caso di un’ispezione su sfida, si intende il confine esterno
 del sito da ispezionare, definito mediante coordinate geografiche o tracciato su una
 mappa:
-
-44
-
 a)
 
 per «perimetro richiesto» si intende il perimetro del sito da ispezionare specificato conformemente al paragrafo 8 della Parte X del presente Annesso:
@@ -2410,12 +2359,15 @@ d)
 
 per «perimetro dichiarato» si intende il limite esterno dell’impianto dichiarato conformemente agli Articoli III, VI, V e VI.
 
+22. Ai fini dell’articolo IX, per «periodo d’ispezione» si intende il periodo di tempo
+fra il momento in cui la squadra ispettiva arriva sul sito d’ispezione e il momento in
+
+44
+
 Conv. sulle armi chimiche
 
 0.515.08
 
-22. Ai fini dell’articolo IX, per «periodo d’ispezione» si intende il periodo di tempo
-fra il momento in cui la squadra ispettiva arriva sul sito d’ispezione e il momento in
 cui parte, ad eccezione del tempo dedicato alle riunioni informative precedenti o
 seguenti le attività di verifica.
 24. Per «luogo d’ingresso/d’uscita» si intende un luogo designato per l’arrivo nel
@@ -2449,6 +2401,9 @@ iscritto, indicando eventualmente il motivo dell’obiezione. Tali obiezioni avr
 effetto 30 giorni dopo il loro ricevimento da parte del Segretariato Tecnico. Il
 Segretariato Tecnico informerà immediatamente lo Stato Parte interessato del ritiro
 della nomina dell’ispettore o dell’assistente d’ispezione.
+5. Uno Stato Parte che è stato notificato di un’ispezione non tenterà di far rimuovere
+dalla squadra ispettiva per quell’ispezione qualunque ispettore o assistente
+d’ispezione, designato nella lista della squadra ispettiva.
 
 45
 
@@ -2456,9 +2411,6 @@ della nomina dell’ispettore o dell’assistente d’ispezione.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-5. Uno Stato Parte che è stato notificato di un’ispezione non tenterà di far rimuovere
-dalla squadra ispettiva per quell’ispezione qualunque ispettore o assistente
-d’ispezione, designato nella lista della squadra ispettiva.
 6. Il numero di ispettori o di assistenti d’ispezione approvati e designati presso uno
 Stato Parte deve essere sufficiente da consentire la disponibilità e la turnazione di un
 numero appropriato di ispettori e di assistenti d’ispezione.
@@ -2471,12 +2423,13 @@ di ispettori o di assistenti d’ispezione, gli ispettori o gli assistenti d’i
 9. I membri della squadra ispettiva che svolgono un’ispezione nell’impianto di uno
 Stato Parte ubicato nel territorio di un altro Stato Parte saranno designati in conformità con le procedure stabilite in questo Annesso applicabili sia allo Stato Parte
 ispezionato che allo Stato Parte ospite.
+
 B. Privilegi ed immunità
 10. Ciascuno Stato Parte, non oltre 30 giorni dopo aver accusato ricevuta della lista
 degli ispettori o assistenti d’ispezione o di eventuali modifiche di tale lista, fornirà
-visti multipli di entrata/uscita e/o transito ed ogni altro analogo documento per
-consentire a ciascun ispettore o assistente d’ispezione di entrare e rimanere nel
-territorio di tale Stato Parte al fine di svolgervi attività d’ispezione. Questi documenti saranno validi per almeno due anni dopo essere stati forniti al Segretariato Tecnico.
+visti multipli di entrata/uscita e/o transito ed ogni altro analogo documento per consentire a ciascun ispettore o assistente d’ispezione di entrare e rimanere nel territorio
+di tale Stato Parte al fine di svolgervi attività d’ispezione. Questi documenti saranno
+validi per almeno due anni dopo essere stati forniti al Segretariato Tecnico.
 11. Affinché possano svolgere con efficienza le loro mansioni, agli ispettori o assistenti d’ispezione saranno concessi i privilegi e le immunità stabilite nei capoversi a)
 ad i). I privilegi e le immunità saranno concessi ai membri della squadra ispettiva in
 virtù della presente Convenzione e non a vantaggio personale dei singoli membri.
@@ -2499,6 +2452,12 @@ b)
 Agli alloggi ed ai locali per uffici occupati dalla squadra ispettiva che svolge
 attività d’ispezione secondo la presente Convenzione sarà concessa la stessa
 inviolabilità e protezione di quella concessa ai locali degli agenti diplomatici
+secondo l’Articolo 30, paragrafo 1 della Convenzione di Vienna sulle Relazioni diplomatiche.
+
+c)
+
+I documenti e la corrispondenza, compresi gli atti ufficiali della squadra
+ispettiva, godranno dell’inviolabilità concessa a tutti i documenti ed alla corrispondenza degli agenti diplomatici, in conformità con l’Articolo 30, para-
 
 RS 0.191.01
 
@@ -2506,15 +2465,8 @@ Conv. sulle armi chimiche
 
 0.515.08
 
-secondo l’Articolo 30, paragrafo 1 della Convenzione di Vienna sulle Relazioni diplomatiche.
-c)
-
-I documenti e la corrispondenza, compresi gli atti ufficiali della squadra
-ispettiva, godranno dell’inviolabilità concessa a tutti i documenti ed alla
-corrispondenza degli agenti diplomatici, in conformità con l’Articolo 30,
-paragrafo 2 della Convenzione di Vienna sulle Relazioni diplomatiche. La
-squadra ispettiva avrà il diritto di avvalersi di codici per le sue comunicazioni con il Segretariato Tecnico.
-
+grafo 2 della Convenzione di Vienna sulle Relazioni diplomatiche. La squadra ispettiva avrà il diritto di avvalersi di codici per le sue comunicazioni
+con il Segretariato Tecnico.
 d)
 
 I campioni e le attrezzature approvate trasportate dai membri della squadra
@@ -2561,19 +2513,20 @@ ispezionato o lo Stato Parte ospite ritiene che vi è stato abuso dei privilegi 
 immunità specificate nel presente Annesso, avranno luogo consultazioni tra lo Stato
 Parte ed il Direttore Generale, al fine di determinare se vi sono stati effettivamente
 degli abusi e, in tal caso, di impedire che si ripetano.
+14. L’immunità dalla giurisdizione dei membri della squadra ispettiva può essere
+abrogata dal Direttore Generale in tutti i casi in cui il Direttore Generale ritenga che
+l’immunità frapporrebbe ostacoli al corso della giustizia e qualora tale abrogazione
+non pregiudichi l’attuazione delle disposizioni della presente Convenzione. L’abrogazione deve sempre essere formale.
 47
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-14. L’immunità dalla giurisdizione dei membri della squadra ispettiva può essere
-abrogata dal Direttore Generale in tutti i casi in cui il Direttore Generale ritenga che
-l’immunità frapporrebbe ostacoli al corso della giustizia e qualora tale abrogazione
-non pregiudichi l’attuazione delle disposizioni della presente Convenzione. L’abrogazione deve sempre essere formale.
 15. Agli osservatori saranno sempre concessi gli stessi privilegi e le stesse immunità
 concessi agli ispettori secondo la presente sezione, salvo per quanto riguarda quelli
 concessi in base al paragrafo 11 d).
+
 C. Accordi permanenti
 Luoghi d’ingresso
 16. Ciascuno Stato Parte designerà i luoghi d’ingresso e fornirà le informazioni
@@ -2603,17 +2556,17 @@ Uno Stato Parte che ha uno o più impianti o zone sul territorio di uno Stato ch
 Parte alla presente Convenzione adotterà ogni necessario provvedimento per ottenere l’accettazione da parte dello Stato Ospite degli ispettori e degli assistenti
 d’ispezione designati presso tale Stato Parte. Se uno Stato Parte ispezionato non è in
 grado di fornire l’accesso, esso dovrà dimostrare che erano stati presi tutti i provvedimenti necessari a tal fine.
+21. Se gli impianti o le zone da ispezionare sono localizzati nel territorio di uno
+Stato Parte, ma in un luogo posto sotto la giurisdizione o il controllo di uno Stato
+non Parte alla presente Convenzione, lo Stato Parte dovrà adottare tutti i necessari
+provvedimenti eventualmente richiesti ad uno Stato Parte ispezionato ed ad uno
+Stato Parte ospite per garantire che le ispezioni di tali impianti o zone possano essere
 48
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-21. Se gli impianti o le zone da ispezionare sono localizzati nel territorio di uno
-Stato Parte, ma in un luogo posto sotto la giurisdizione o il controllo di uno Stato
-non Parte alla presente Convenzione, lo Stato Parte dovrà adottare tutti i necessari
-provvedimenti eventualmente richiesti ad uno Stato Parte ispezionato ed ad uno
-Stato Parte ospite per garantire che le ispezioni di tali impianti o zone possano essere
 svolte in conformità con le disposizioni del presente Annesso. Se lo Stato Parte non
 è in grado di fornire l’accesso a tali impianti o zone, esso dovrà dimostrare che erano
 stati presi tutti i provvedimenti a tal fine. Questo paragrafo non si applicherà se gli
@@ -2648,6 +2601,10 @@ squadra ispettiva nel luogo d’ingresso quando questo aereo è di proprietà o 
 dal Segretariato Tecnico. Tale aereo non potrà essere caricato di spese di atterraggio,
 tassa di partenza e simili oneri. Il Segretariato Tecnico prenderà a carico il costo del
 carburante, della protezione di sicurezza e della manutenzione.
+Intese amministrative
+26. Lo Stato Parte ispezionato fornirà o prenderà provvedimenti affinché la squadra
+ispettiva possa beneficiare dei servizi necessari come mezzi di comunicazione e servizi d’interpretazione nella misura necessaria per effettuare le interviste ed altre
+mansioni, trasporto, spazio lavorativo, alloggio, pasti e cure mediche. Al riguardo, lo
 
 49
 
@@ -2655,10 +2612,6 @@ carburante, della protezione di sicurezza e della manutenzione.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Intese amministrative
-26. Lo Stato Parte ispezionato fornirà o prenderà provvedimenti affinché la squadra
-ispettiva possa beneficiare dei servizi necessari come mezzi di comunicazione e servizi d’interpretazione nella misura necessaria per effettuare le interviste ed altre
-mansioni, trasporto, spazio lavorativo, alloggio, pasti e cure mediche. Al riguardo, lo
 Stato Parte ispezionato sarà rimborsato dall’Organizzazione per i costi sostenuti
 dalla squadra ispettiva.
 Attrezzature approvate
@@ -2690,17 +2643,17 @@ l’Articolo VIII, paragrafo 21 i).
 Stato Parte ispezionato di essere autorizzata ad utilizzare queste attrezzature, lo Stato
 Parte ispezionato dovrà soddisfare la richiesta in tutta la misura del possibile.
 
+D. Attività pre-ispezioni
+Notifiche
+31. Il Direttore Generale notificherà allo Stato Parte prima dell’arrivo previsto della
+squadra ispettiva sul luogo d’ingresso e nell’ambito dei tempi previsti, qualora specificati, la sua intenzione di svolgere un’ispezione.
+
 50
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-D. Attività pre-ispezioni
-Notifiche
-31. Il Direttore Generale notificherà allo Stato Parte prima dell’arrivo previsto della
-squadra ispettiva sul luogo d’ingresso e nell’ambito dei tempi previsti, qualora
-specificati, la sua intenzione di svolgere un’ispezione.
 32. Le notifiche effettuate dal Direttore Generale includeranno le seguenti informazioni:
 a)
 
@@ -2734,8 +2687,8 @@ se del caso, autorizzazione diplomatica per voli speciali.
 Tecnico del suo intento di condurre un’ispezione, non oltre un’ora dopo aver ricevuto tale notifica.
 34. In caso di ispezione di un impianto di uno Stato Parte ubicato nel territorio di un
 altro Stato Parte, entrambi gli Stati Parti saranno contestualmente notificati in conformità con i paragrafi 31 e 32.
-Entrata nel territorio dello Stato Parte ispezionato o dello Stato Ospite
-e trasferimento sul sito d’ispezione
+Entrata nel territorio dello Stato Parte ispezionato o dello Stato Ospite e
+trasferimento sul sito d’ispezione
 35. Lo Stato Parte ispezionato o lo Stato Parte ospite che è stato notificato dell’arrivo di una squadra ispettiva provvederà a farla immediatamente entrare nel suo
 territorio e farà tutto quanto in suo potere, grazie anche ad una scorta che
 accompagnerà la squadra ispettiva nel Paese o altri mezzi, per assicurare il trasporto
@@ -2751,17 +2704,18 @@ documentazione, come appropriato, riguardo all’impianto e alle attività ivi s
 alle misure di sicurezza ed amministrative ed alle intese logistiche necessarie per
 l’ispezione. La durata del colloquio informativo non sarà superiore al minimo necessario e non dovrà in ogni caso superare tre ore.
 
+E. Svolgimento delle ispezioni
+Regole generali
+38. I membri della squadra ispettiva dovranno adempiere alle loro funzioni in conformità con le disposizioni della presente Convenzione, con i regolamenti stabiliti
+dal Direttore Generale e con gli accordi d’impianto conclusi tra gli Stati Parti e
+l’Organizzazione.
+
 51
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-E. Svolgimento delle ispezioni
-Regole generali
-38. I membri della squadra ispettiva dovranno adempiere alle loro funzioni in conformità con le disposizioni della presente Convenzione, con i regolamenti stabiliti
-dal Direttore Generale e con gli accordi d’impianto conclusi tra gli Stati Parti e
-l’Organizzazione.
 39. La squadra ispettiva dovrà attenersi rigorosamente al mandato ispettivo rilasciato dal Direttore Generale. Essa si asterrà da attività che esulano da codesto mandato.
 40. Le attività della squadra ispettiva saranno ripartite in maniera tale da consentirle
 di esercitare in maniera sollecita ed efficace le sue funzioni, arrecando il minor
@@ -2791,17 +2745,18 @@ attrezzature approvate, debitamente certificate e chiedere che lo Stato Parte is
 squadra ispettiva avrà diritto di usare il proprio sistema binario di comunicazioni
 radio tra il personale di pattuglia sul perimetro e gli altri membri della squadra
 ispettiva.
+Diritti della squadra ispettiva e dello Stato Parte ispezionato
+45. La squadra ispettiva, in conformità con gli Articoli pertinenti e gli Annessi della
+presente Convenzione nonché con gli accordi d’impianto e le procedure stabilite nel
+manuale d’ispezione avrà diritto ad un accesso senza ostacoli al sito d’ispezione. Le
+parti da ispezionare saranno selezionate dagli ispettori.
+
 52
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-Diritti della squadra ispettiva e dello Stato Parte ispezionato
-45. La squadra ispettiva, in conformità con gli Articoli pertinenti e gli Annessi della
-presente Convenzione nonché con gli accordi d’impianto e le procedure stabilite nel
-manuale d’ispezione avrà diritto ad un accesso senza ostacoli al sito d’ispezione. Le
-parti da ispezionare saranno selezionate dagli ispettori.
 46. Gli ispettori avranno diritto di intervistare qualsiasi personale d’impianto alla
 presenza di rappresentanti dello Stato Parte ispezionato allo scopo di stabilire i fatti
 rilevanti. Gli ispettori richiederanno unicamente le informazioni ed i dati necessari
@@ -2828,9 +2783,13 @@ dello Stato Parte ispezionato dovrà fornire alla squadra ispettiva, durante l�
 i chiarimenti che potranno essere necessari per eliminare tali ambiguità. Qualora non
 potessero essere risolti i problemi relativi ad un oggetto o ad un edificio ubicato
 nell’ambito del sito d’ispezione, l’oggetto o l’edificio saranno, se necessario, fotografati al fine di chiarire la sua natura o funzione. Se l’ambiguità non può essere
-eliminata durante l’ispezione, gli ispettori notificheranno immediatamente il Segretariato Tecnico. Gli ispettori includeranno nel rapporto d’ispezione ogni altra
-questione irrisolta del genere, nonché i chiarimenti pertinenti ed una copia di ogni
+eliminata durante l’ispezione, gli ispettori notificheranno immediatamente il Segretariato Tecnico. Gli ispettori includeranno nel rapporto d’ispezione ogni altra questione irrisolta del genere, nonché i chiarimenti pertinenti ed una copia di ogni
 fotografia presa.
+Prelievo, manipolazione ed analisi dei campioni
+52. I rappresentanti dello Stato Parte ispezionato o dell’impianto ispezionato
+dovranno prelevare campioni su richiesta della squadra ispettiva alla presenza di
+ispettori. Qualora convenuto in anticipo con i rappresentanti dello Stato Parte ispezionato o dell’impianto ispezionato, la squadra ispettiva stessa potrà raccogliere
+campioni.
 
 53
 
@@ -2838,11 +2797,6 @@ fotografia presa.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Prelievo, manipolazione ed analisi dei campioni
-52. I rappresentanti dello Stato Parte ispezionato o dell’impianto ispezionato
-dovranno prelevare campioni su richiesta della squadra ispettiva alla presenza di
-ispettori. Qualora convenuto in anticipo con i rappresentanti dello Stato Parte ispezionato o dell’impianto ispezionato, la squadra ispettiva stessa potrà raccogliere
-campioni.
 53. Laddove possibile, l’analisi dei campioni sarà effettuata in loco. La squadra
 ispettiva ha il diritto di analizzare in loco i campioni mediante le attrezzature approvate recate con sé. Su domanda della squadra ispettiva, lo Stato Parte ispezionato
 fornisce, conformemente alle procedure convenute, un’assistenza per l’analisi dei
@@ -2877,30 +2831,30 @@ selezionare tra i laboratori designati quelli che svolgeranno funzioni analitich
 57. Qualora debba essere effettuata un’analisi fuori dal sito, i campioni dovranno
 essere analizzati in almeno due laboratori designati. Il Segretariato Tecnico assicurerà un rapido processo di analisi. La responsabilità dei campioni sarà del Segretariato Tecnico ed ogni loro parte o porzione inutilizzata sarà rinviata al Segretariato
 Tecnico.
-58. Il Segretariato Tecnico compilerà i risultati dell’analisi di laboratorio dei
-campioni pertinenti in conformità con la presente Convenzione e li includerà nel rapporto d’ispezione finale. Il Segretariato Tecnico includerà nel rapporto un’informazione dettagliata relativa alle attrezzature ed alle metodologie utilizzate dai laboratori designati.
+58. Il Segretariato Tecnico compilerà i risultati dell’analisi di laboratorio dei campioni pertinenti in conformità con la presente Convenzione e li includerà nel rapporto d’ispezione finale. Il Segretariato Tecnico includerà nel rapporto un’informazione dettagliata relativa alle attrezzature ed alle metodologie utilizzate dai laboratori designati.
+Proroga della durata dell’ispezione
+59. I periodi di ispezione possono essere prorogati mediante accordo con il rappresentante dello Stato Parte ispezionato.
+
 54
 
 Conv. sulle armi chimiche
 
 0.515.08
 
-Proroga della durata dell’ispezione
-59. I periodi di ispezione possono essere prorogati mediante accordo con il rappresentante dello Stato Parte ispezionato.
 Colloquio informativo finale
-60. Al completamento di un’ispezione, la squadra ispettiva si incontrerà con i
-rappresentanti dello Stato Parte ispezionato e con il personale responsabile del sito
+60. Al completamento di un’ispezione, la squadra ispettiva si incontrerà con i rappresentanti dello Stato Parte ispezionato e con il personale responsabile del sito
 d’ispezione per esaminare le risultanze preliminari della squadra ispettiva e chiarire
 ogni ambiguità. La squadra ispettiva fornirà ai rappresentanti dello Stato Parte ispezionato, per iscritto, i suoi risultati preliminari secondo un formato standardizzato,
 assieme ad una lista dei campioni e delle copie delle informazioni scritte e dei dati
-raccolti ed altro materiale da portare fuori dal sito. Il documento dovrà essere
-firmato dal Capo della squadra ispettiva. Al fine di indicare che ha preso nota del
-contenuto del documento, il rappresentante dello Stato Parte ispezionato controfirmerà il documento. La riunione dovrà essere terminata non oltre 24 ore dopo la fine
+raccolti ed altro materiale da portare fuori dal sito. Il documento dovrà essere firmato dal Capo della squadra ispettiva. Al fine di indicare che ha preso nota del contenuto del documento, il rappresentante dello Stato Parte ispezionato controfirmerà il
+documento. La riunione dovrà essere terminata non oltre 24 ore dopo la fine
 dell’ispezione.
+
 F. Partenza
 61. Al completamento delle procedure post-ispettive, la squadra ispettiva dovrà
 lasciare, il prima possibile, il territorio dello Stato Parte ispezionato o dello Stato
 ospite.
+
 G. Rapporti
 62. Non oltre 10 giorni dopo l’ispezione, gli ispettori prepareranno un rapporto
 finale sui fatti e le attività da essi svolti, nonché sui loro risultati. Esso dovrà contenere unicamente i fatti pertinenti all’osservanza della presente Convenzione, come
@@ -2919,22 +2873,21 @@ chiederà chiarimenti allo Stato Parte.
 suggerire che gli obblighi contratti in virtù della presente Convenzione non sono
 stati adempiuti, il Direttore Generale ne informa senza indugio il Consiglio Esecutivo.
 
-55
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 H. Attuazione delle disposizioni generali
 66. Le disposizioni della presente Parte si applicheranno a tutte le ispezioni condotte
 in conformità con la presente Convenzione salvo se le disposizioni della presente
 parte differiscono dalle disposizioni stabilite per i specifici tipi d’ispezioni nelle
 Parti III a XI del presente Annesso, nel qual caso tali ultime disposizioni avranno la
 precedenza.
+55
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Parte III
-Disposizioni generali per le misure di verifica in conformità
-con gli Articoli IV, V e VI, paragrafo 3
+Disposizioni generali per le misure di verifica in conformità con gli
+Articoli IV, V e VI, paragrafo 3
 A. Ispezioni iniziali ed accordi d’impianto
 1. Ciascun impianto dichiarato, soggetto ad ispezioni in loco in conformità con gli
 Articoli IV, V e VI, paragrafo 3, sarà oggetto di un’ispezione iniziale non appena
@@ -2961,6 +2914,12 @@ Stato Parte, salvo se il Consiglio Esecutivo decide che gli accordi transitori d
 compreso un accordo d’impianto provvisorio, le disposizioni per la verifica per
 mezzo di ispezioni in loco, il monitoraggio con strumenti in loco, ed i tempi di
 applicazione di tali provvedimenti sono sufficienti.
+7. Il Consiglio Esecutivo può decidere che i provvedimenti di verifica provvisori,
+approvati in conformità con la Parte IV (A), paragrafo 51 del presente Annesso e
+comprendenti un accordo d’impianto provvisorio, disposizioni per la verifica per
+mezzo di ispezioni in loco, monitoraggio con strumentazione in loco, nonché i tempi
+per l’attuazione dell’accordo, sono sufficienti nel caso di un impianto di cui al paragrafo 6, le cui operazioni si prevede che cessino non oltre due anni dopo l’entrata in
+vigore della presente Convenzione nei confronti dello Stato Parte.
 
 56
 
@@ -2968,12 +2927,6 @@ Conv. sulle armi chimiche
 
 0.515.08
 
-7. Il Consiglio Esecutivo può decidere che i provvedimenti di verifica provvisori,
-approvati in conformità con la Parte IV (A), paragrafo 51 del presente Annesso e
-comprendenti un accordo d’impianto provvisorio, disposizioni per la verifica per
-mezzo di ispezioni in loco, monitoraggio con strumentazione in loco, nonché i tempi
-per l’attuazione dell’accordo, sono sufficienti nel caso di un impianto di cui al paragrafo 6, le cui operazioni si prevede che cessino non oltre due anni dopo l’entrata in
-vigore della presente Convenzione nei confronti dello Stato Parte.
 8. Gli accordi d’impianto saranno basati sui modelli per tali accordi e prevederanno
 provvedimenti dettagliati che regolamenteranno le ispezioni in ciascun impianto. Gli
 accordi-modello dovranno includere disposizioni che tengano conto di futuri sviluppi tecnologici e saranno considerati ed approvati dalla Conferenza secondo
@@ -2981,6 +2934,7 @@ l’Articolo VIII, paragrafo 21 i).
 9. Il Segretariato Tecnico può conservare in ciascun sito un contenitore sigillato per
 fotografie, carte ed altre informazioni cui fare eventualmente riferimento nel corso di
 successive ispezioni.
+
 B. Accordi permanenti
 10. Laddove applicabile, il Segretariato Tecnico avrà diritto di fare installare strumenti, sistemi e sigilli per un monitoraggio continuo e di utilizzarli secondo le
 disposizioni pertinenti della presente Convenzione e gli accordi d’impianto tra gli
@@ -3004,6 +2958,11 @@ con il Segretariato Tecnico in vista di ripristinare il funzionamento del sistem
 monitoraggio e di provvedimenti ad interim, se necessario, il prima possibile.
 15. Nel corso di ogni ispezione, la squadra ispettiva accerta che il sistema di monitoraggio funzioni a dovere e che non vi sia stata alcuna manipolazione dei sigilli
 posti. Se del caso, verranno effettuate ulteriori visite per garantire la manutenzione
+del sistema di monitoraggio, sostituire attrezzature o modificare il campo d’azione
+del sistema.
+16. Se il sistema di monitoraggio segnala un’anomalia, il Segretariato Tecnico
+interviene immediatamente per determinare se sia dovuta ad un funzionamento difettoso del materiale o ad attività condotte nell’impianto. Se, dopo tale esame, il problema rimane irrisolto, il Segretariato Tecnico accerta senza indugio i fatti, se del
+caso mediante un’ispezione in loco o una visita dell’impianto. Non appena individua
 
 57
 
@@ -3011,13 +2970,9 @@ posti. Se del caso, verranno effettuate ulteriori visite per garantire la manute
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-del sistema di monitoraggio, sostituire attrezzature o modificare il campo d’azione
-del sistema.
-16. Se il sistema di monitoraggio segnala un’anomalia, il Segretariato Tecnico
-interviene immediatamente per determinare se sia dovuta ad un funzionamento difettoso del materiale o ad attività condotte nell’impianto. Se, dopo tale esame, il problema rimane irrisolto, il Segretariato Tecnico accerta senza indugio i fatti, se del
-caso mediante un’ispezione in loco o una visita dell’impianto. Non appena individua
 il problema, il Segretariato Tecnico lo comunica allo Stato Parte ispezionato, che
 collabora alla soluzione.
+
 C. Attività pre-ispezioni
 17. Fatto salvo il caso specificato al paragrafo 18, l’ispezione è notificata allo Stato
 Parte in questione almeno 24 ore prima dell’arrivo previsto della squadra ispettiva
@@ -3026,15 +2981,12 @@ nel luogo d’ingresso.
 prima dell’ora prevista dell’arrivo della squadra ispettiva nel luogo d’ingresso.
 
 Parte IV (A)
-Distruzione delle armi chimiche e verifica della loro distruzione
-in conformità dell’Articolo IV
+Distruzione delle armi chimiche e verifica della loro distruzione in
+conformità dell’Articolo IV
 A. Dichiarazioni
 Armi chimiche
 1. La dichiarazione di armi chimiche presentata da uno Stato Parte in conformità
 con l’Articolo III, paragrafo 1 a) ii) contiene le seguenti informazioni:
-
-58
-
 a)
 
 quantità globale di ciascun composto chimico dichiarato;
@@ -3045,8 +2997,7 @@ ubicazione precisa di ogni impianto di stoccaggio delle armi chimiche, indicata 
 i) la sua denominazione;
 ii) dati geografici;
 iii) un diagramma preciso del sito, con una mappa dei limiti di recinzione
-dell’impianto e l’ubicazione di silos/aree di stoccaggio all’interno
-dell’impianto;
+dell’impianto e l’ubicazione di silos/aree di stoccaggio all’interno dell’impianto;
 
 c)
 
@@ -3056,20 +3007,20 @@ i) i composti chimici definiti come armi chimiche secondo l’Articolo II;
 ii) munizioni e sotto munizioni, nonché dispositivi e materiali non carichi
 definiti come armi chimiche;
 iii) equipaggiamento specificamente concepito per essere utilizzato direttamente in connessione con l’utilizzazione delle munizioni, sotto munizioni, dispositivi e materiali di cui al punto ii);
-
-Conv. sulle armi chimiche
-
-0.515.08
-
-iv) composti chimici specificamente concepiti per essere utilizzati in
-connessione diretta con l’utilizzazione di munizioni, sotto munizioni,
+iv) composti chimici specificamente concepiti per essere utilizzati in connessione diretta con l’utilizzazione di munizioni, sotto munizioni,
 dispositivi o equipaggiamenti di cui al punto ii).
+
 2. Per la dichiarazione dei composti chimici di cui al paragrafo 1 c) i) è previsto
 quanto segue:
 a)
 
-i composti chimici sono dichiarati in conformità con le tabelle figuranti
-nell’Annesso sui composti chimici;
+58
+
+i composti chimici sono dichiarati in conformità con le tabelle figuranti nell’Annesso sui composti chimici;
+
+Conv. sulle armi chimiche
+
+0.515.08
 
 b)
 
@@ -3105,32 +3056,29 @@ i) denominazione chimica del prodotto finale tossico;
 ii) composizione chimica e quantitativo di ciascun componente;
 iii) rapporto ponderato effettivo tra i componenti;
 iv) indicazione del componente considerato come il componente-chiave;
-v) quantità prevista del prodotto finale tossico, calcolato su una base
-stechiometrica a partire dal componente chiave, ponendo un rendimento
-del 100 per cento. Una quantità dichiarata (in tonnellate) del componente chiave destinato ad un prodotto finale tossico specifico è considerata come equivalente alla quantità (in tonnellate) di detto prodotto
-finale calcolata su una base stechiometrica, ponendo un rendimento del
+v) quantità prevista del prodotto finale tossico, calcolato su una base stechiometrica a partire dal componente chiave, ponendo un rendimento
+del 100 per cento. Una quantità dichiarata (in tonnellate) del componente chiave destinato ad un prodotto finale tossico specifico è considerata come equivalente alla quantità (in tonnellate) di detto prodotto finale calcolata su una base stechiometrica, ponendo un rendimento del
 100 per cento;
 
 f)
 
 per quanto concerne le armi chimiche a componenti multiple, la dichiarazione è analoga a quella prevista per le armi chimiche binarie;
 
+g)
+
+per ciascun composto chimico, deve essere dichiarato il tipo di stoccaggio
+(munizioni, sottomunizioni, dispositivi, materiali o contenitori per prodotti
+alla rinfusa o di altro tipo). Per ciascun tipo di stoccaggio, deve essere specificato quanto segue:
+i) tipo;
+ii) dimensioni o calibro;
+iii) numero degli elementi;
+iv) peso nominale della carica chimica per elemento;
+
 59
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-g)
-
-per ciascun composto chimico, deve essere dichiarato il tipo di stoccaggio
-(munizioni, sottomunizioni, dispositivi, materiali o contenitori per prodotti
-alla rinfusa o di altro tipo). Per ciascun tipo di stoccaggio, deve essere
-specificato quanto segue:
-i) tipo;
-ii) dimensioni o calibro;
-iii) numero degli elementi;
-iv) peso nominale della carica chimica per elemento;
 
 h)
 
@@ -3164,8 +3112,7 @@ Stato per garantire che le dichiarazioni siano effettuate. Se lo Stato Parte sul
 territorio le armi chimiche sono localizzate non è in grado di adempiere ai suoi
 obblighi in base al presente paragrafo, esso dovrà darne spiegazioni.
 Dichiarazioni di quantitativi trasferiti o ricevuti anteriormente
-5. Uno Stato Parte che ha trasferito o ricevuto armi chimiche a partire dal
-1° gennaio 1946 deve dichiarare questi trasferimenti o quantitativi ricevuti secondo
+5. Uno Stato Parte che ha trasferito o ricevuto armi chimiche a partire dal 1° gennaio 1946 deve dichiarare questi trasferimenti o quantitativi ricevuti secondo
 l’Articolo III, paragrafo 1 a) iv) a condizione che il quantitativo trasferito o ricevuto
 superi una tonnellata annua di composti chimici alla rinfusa e/o sotto forma di munizioni. Tale dichiarazione sarà effettuata secondo le modalità d’inventario specificate
 ai paragrafi 1 e 2. Tale dichiarazione deve altresì indicare i Paesi fornitori, i Paesi
@@ -3174,22 +3121,21 @@ possibile, la localizzazione attuale degli elementi trasferiti. Se non tutte le 
 ricevuti durante il periodo intercorrente tra il 1° gennaio 1946 ed il 1° gennaio 1970,
 lo Stato Parte dovrà fornire ogni informazione ancora in suo possesso e dichiarare i
 motivi per i quali non può presentare una dichiarazione completa.
-
-60
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 Presentazione del piano generale di distruzione delle armi chimiche
 6. Il piano generale di distruzione delle armi chimiche presentato secondo l’Articolo III, paragrafo 1 a) v) fornisce un panorama del programma nazionale di distruzione delle armi chimiche dello Stato Parte, nonché informazioni sugli sforzi di tale
 Stato Parte per conseguire gli obiettivi di distruzione stabiliti nella Convenzione. Il
 piano prevede:
 a)
 
+60
+
 un programma generale di distruzione, indicante i tipi e le quantità approssimative di armi chimiche da distruggere durante ciascun periodo annuale di
 distruzione in ogni impianto di distruzione esistente e, se possibile, per ogni
 impianto di distruzione di armi chimiche previsto;
+
+Conv. sulle armi chimiche
+
+0.515.08
 
 b)
 
@@ -3225,24 +3171,17 @@ h)
 
 ogni questione tale da avere un impatto negativo sul programma di distruzione nazionale.
 
-B. Provvedimenti di chiusura e di preparazione degli impianti di stoccaggio
-7. Al più tardi al momento della presentazione della sua dichiarazione di armi
-chimiche, uno Stato Parte adotta i provvedimenti che ritiene opportuni per chiudere i
+B. Provvedimenti di chiusura e di preparazione degli impianti di
+stoccaggio
+7. Al più tardi al momento della presentazione della sua dichiarazione di armi chimiche, uno Stato Parte adotta i provvedimenti che ritiene opportuni per chiudere i
 suoi impianti di stoccaggio, ed impedisce ogni trasporto delle armi chimiche al di
 fuori degli impianti, salvo ai fini della loro distruzione.
 8. Lo Stato Parte vigila affinché le armi chimiche degli impianti di stoccaggio siano
 configurate in modo tale che sia possibile accedervi agevolmente ai fini della verifica secondo i paragrafi 37 a 49.
-9. Per tutto il tempo in cui un impianto di stoccaggio rimane chiusa ad ogni
-trasporto di armi chimiche fuori dall’impianto, salvo che per fini di distruzione, lo
+9. Per tutto il tempo in cui un impianto di stoccaggio rimane chiusa ad ogni trasporto di armi chimiche fuori dall’impianto, salvo che per fini di distruzione, lo
 Stato Parte può proseguire, nell’impianto, le attività di manutenzione corrente, compresa la manutenzione corrente delle armi chimiche; i controlli di sicurezza e le attività collegate alla sicurezza fisica; nonché la preparazione delle armi chimiche ai fini
 della loro distruzione.
 10. Non fanno parte delle attività di manutenzione delle armi chimiche:
-61
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 a)
 
 la sostituzione di agenti o di corpi di munizione;
@@ -3254,6 +3193,13 @@ componenti.
 
 11. Tutte le attività di manutenzione sono soggette al monitoraggio del Segretariato
 Tecnico.
+
+61
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 C. Distruzione
 Principi e metodi di distruzione delle armi chimiche
 12. Per «distruzione di armi chimiche» si intende un processo con il quale i composti chimici sono trasformati in maniera essenzialmente irreversibile in una forma che
@@ -3263,16 +3209,12 @@ irreversibile, le munizioni ed altri dispositivi inutilizzabili in quanto tali.
 restando che i seguenti metodi non potranno essere utilizzati: riversamento in qualunque tipo di acque, infossamento o combustione all’aria aperta. Le armi chimiche
 saranno distrutte unicamente in impianti specificamente designati ed adeguatamente
 concepiti ed equipaggiati.
-14. Ciascuno Stato Parte si accerterà che i suoi impianti di distruzione di armi
-chimiche siano costruiti e gestiti in maniera da garantire la distruzione delle armi
-chimiche e farà in modo che il processo di distruzione possa essere verificato
-conformemente alle disposizioni della presente Convenzione.
+14. Ciascuno Stato Parte si accerterà che i suoi impianti di distruzione di armi chimiche siano costruiti e gestiti in maniera da garantire la distruzione delle armi chimiche e farà in modo che il processo di distruzione possa essere verificato conformemente alle disposizioni della presente Convenzione.
 Ordine di distruzione
 15. L’ordine di distruzione delle armi chimiche è basato sugli obblighi specificati
 nell’Articolo I e negli altri Articoli della presente Convenzione, in particolare gli
 obblighi relativi alla verifica sistematica in loco. Esso tiene conto dell’interesse degli
-Stati Parti a poter beneficiare di una sicurezza non diminuita nel periodo di distruzione; di un rafforzamento della fiducia all’inizio della fase di distruzione; della
-graduale acquisizione di esperienza nel corso della distruzione delle armi chimiche,
+Stati Parti a poter beneficiare di una sicurezza non diminuita nel periodo di distruzione; di un rafforzamento della fiducia all’inizio della fase di distruzione; della graduale acquisizione di esperienza nel corso della distruzione delle armi chimiche,
 nonché del principio di applicabilità a prescindere dalla composizione effettiva degli
 arsenali e dei metodi scelti per la distruzione delle armi chimiche. L’ordine di distruzione è basato su un principio di livellamento.
 16. Ai fini della distruzione, le armi chimiche dichiarate da ogni Stato Parte saranno
@@ -3284,15 +3226,10 @@ e componenti;
 Categoria 3: munizioni e sotto-munizioni non cariche, e materiale specificamente
 concepito per essere utilizzato direttamente in connessione con
 l’utilizzazione di armi chimiche.
-
-62
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 17. Lo Stato Parte:
 a)
+
+62
 
 intraprende la distruzione delle armi chimiche della categoria 1 non oltre due
 anni dopo l’entrata in vigore della presente Convenzione nei suoi confronti e
@@ -3300,6 +3237,11 @@ completa tale distruzione non oltre 10 anni dopo l’entrata in vigore della pre
 con le seguenti scadenze di distruzione:
 i) Fase 1: non oltre due anni dopo l’entrata in vigore della presente Convenzione, dovranno essere terminate le prove del primo impianto di
 distruzione. Almeno l’1 per cento delle armi chimiche della Categoria 1
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 dovrà essere distrutto non oltre tre anni dopo l’entrata in vigore della
 presente Convenzione;
 ii) Fase 2: almeno il 20 per cento delle armi chimiche della Categoria 1
@@ -3308,7 +3250,6 @@ iii) Fase 3: almeno il 45 per cento delle armi chimiche della Categoria 1
 dovrà essere distrutto non oltre sette anni dopo l’entrata in vigore della
 presente Convenzione;
 iv) Fase 4: tutte le armi chimiche della Categoria 1 dovranno essere distrutte non oltre dieci anni dopo l’entrata in vigore della Convenzione;
-
 b)
 
 intraprende la distruzione delle armi chimiche della Categoria 2 non oltre un
@@ -3331,15 +3272,9 @@ numero di elementi.
 a)
 
 ai fini dell’ordine di distruzione, la quantità dichiarata (in tonnellate) del
-componente chiave destinato ad uno specifico prodotto tossico finale è
-considerata come equivalente alla quantità (in tonnellate) di tale prodotto
-finale tossico calcolato su una base stechiometrica, nell’ipotesi di un rendimento del 100 per cento;
-
-63
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+componente chiave destinato ad uno specifico prodotto tossico finale è considerata come equivalente alla quantità (in tonnellate) di tale prodotto finale
+tossico calcolato su una base stechiometrica, nell’ipotesi di un rendimento
+del 100 per cento;
 
 b)
 
@@ -3359,6 +3294,11 @@ alla fine di ogni successivo anno operativo, lo Stato Parte può conservare la
 quantità dell’altro componente dichiarato, determinata in base al rapporto di
 peso effettivo tra i componenti presenti nel tipo considerato di munizione/
 dispositivo chimico binario.
+63
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 19. Per quanto concerne le armi chimiche a componenti multipli, l’ordine di distruzione è analogo a quello previsto per le armi chimiche binarie.
 Modifiche delle scadenze intermedie di distruzione
@@ -3387,13 +3327,6 @@ successivo termine di distruzione.
 conseguire il livello cumulativo fissato per la fase di distruzione successiva entro il
 termine stabilito per questa fase. Le proroghe concesse in conformità con la presente
 sezione non modificano in alcun modo l’obbligo dello Stato Parte di completare la
-
-64
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 distruzione di tutte le armi chimiche della Categoria 1 non oltre dieci anni dopo
 l’entrata in vigore della presente Convenzione.
 Proroga del termine ultimo per il completamento della distruzione
@@ -3403,6 +3336,9 @@ del termine ultimo di completamento della distruzione di tali armi chimiche. Tal
 richiesta dovrà essere effettuata non oltre nove anni dopo l’entrata in vigore della
 presente Convenzione.
 25. La richiesta dovrà contenere:
+
+64
+
 a)
 
 la durata della proroga richiesta;
@@ -3411,7 +3347,11 @@ b)
 
 un esposto dettagliato delle ragioni per le quali si richiede una proroga;
 
+Conv. sulle armi chimiche
+
 c)
+
+0.515.08
 
 un piano di distruzione dettagliato per il periodo corrispondente alla proroga
 proposta e per il resto del periodo di distruzione iniziale di 10 anni.
@@ -3437,18 +3377,9 @@ Piani di distruzione annuali dettagliati
 29. I piani di distruzione annuali dettagliati che saranno presentati al Segretariato
 Tecnico non oltre 60 giorni prima dell’inizio di ciascun periodo di distruzione
 annuale, in conformità con l’Articolo IV, paragrafo 7 a), dovranno specificare:
-
-65
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 a)
 
-la quantità di ciascun tipo specifico di arma chimica da distruggere in
-ciascun impianto di distruzione e le date alle quali la distruzione di ciascun
-specifico tipo di composti chimici deve essere terminata;
+la quantità di ciascun tipo specifico di arma chimica da distruggere in ciascun impianto di distruzione e le date alle quali la distruzione di ciascun specifico tipo di composti chimici deve essere terminata;
 
 b)
 
@@ -3459,17 +3390,20 @@ forniti;
 c)
 
 un programma dettagliato delle attività in ciascun impianto di distruzione di
-armi chimiche per l’anno successivo, indicando i tempi previsti per la
-progettazione, la costruzione o la modificazione dell’impianto, la sistemazione ed il controllo dell’attrezzatura, la formazione degli operatori, nonché
-le operazioni di distruzione per ogni particolare tipo di armi chimiche, specificando i periodi di inattività previsti.
+armi chimiche per l’anno successivo, indicando i tempi previsti per la progettazione, la costruzione o la modificazione dell’impianto, la sistemazione
+ed il controllo dell’attrezzatura, la formazione degli operatori, nonché le operazioni di distruzione per ogni particolare tipo di armi chimiche, specificando i periodi di inattività previsti.
 
 30. Lo Stato Parte fornisce informazioni dettagliate riguardo a ciascuno dei suoi
 impianti di distruzione di armi chimiche, al fine di aiutare il Segretariato Tecnico ad
 elaborare procedure d’ispezione preliminari da utilizzare nell’impianto.
+
+65
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 31. Le informazioni dettagliate su ciascuno degli impianti di distruzione comportano i seguenti elementi:
-
-66
-
 a)
 
 denominazione, indirizzo e localizzazione;
@@ -3512,17 +3446,12 @@ una descrizione tecnica dettagliata delle misure volte ad agevolare le ispezioni
 i)
 
 descrizione dettagliata di ogni zona di stoccaggio provvisorio nell’impianto
-di distruzione che sarà utilizzata per il passaggio delle armi chimiche direttamente nell’impianto di distruzione, compresi gli schemi del sito e
-dell’impianto nonché le informazioni sulla capacità di stoccaggio per ciascun
+di distruzione che sarà utilizzata per il passaggio delle armi chimiche direttamente nell’impianto di distruzione, compresi gli schemi del sito e dell’impianto nonché le informazioni sulla capacità di stoccaggio per ciascun
 tipo specifico di arma chimica da distruggere nell’impianto;
 
 j)
 
 descrizione dettagliata delle misure sanitarie e di sicurezza in vigore nell’impianto;
-
-Conv. sulle armi chimiche
-
-0.515.08
 
 k)
 
@@ -3540,6 +3469,12 @@ se questo materiale è già stato fornito in precedenza.
 34. I termini per la presentazione delle informazioni specificate nei paragrafi 30 a
 32, saranno esaminati ed approvati dalla Conferenza secondo l’Articolo VIII, paragrafo 21 i).
 35. Dopo aver esaminato le informazioni dettagliate in ciascun impianto di distruzione dello Stato Parte, il Segretariato Tecnico inizia, se del caso, consultazioni con
+66
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 lo Stato Parte interessato al fine di accertarsi che gli impianti di distruzione di armi
 chimiche di detto Stato sono stati progettati in modo da effettuare la distruzione
 delle armi chimiche e da consentire una pianificazione anticipata delle misure di
@@ -3552,24 +3487,17 @@ distruzione, informazioni relative all’attuazione di piani per la distruzione 
 chimiche, che specificheranno gli importi attuali di armi chimiche distrutte durante
 l’anno precedente in ciascun impianto di distruzione. Se del caso, dovranno essere
 indicate le ragioni per le quali gli obiettivi di distruzione non sono stati raggiunti.
+
 D. Verifica
 Verifica delle dichiarazioni di armi chimiche mediante un’ispezione in loco
 37. La verifica delle dichiarazioni di armi chimiche ha come scopo di confermare
 mediante un’ispezione in loco l’esattezza delle dichiarazioni pertinenti effettuate in
 conformità con l’Articolo III.
-38. Gli ispettori effettueranno tale verifica sollecitamente dopo che una dichiarazione sia stata presentata. In particolare essi dovranno verificare la quantità e la
-natura dei composti chimici, il tipo ed il numero di munizioni, di dispositivi e di
-altro materiale.
+38. Gli ispettori effettueranno tale verifica sollecitamente dopo che una dichiarazione sia stata presentata. In particolare essi dovranno verificare la quantità e la natura dei composti chimici, il tipo ed il numero di munizioni, di dispositivi e di altro
+materiale.
 39. Gli ispettori utilizzeranno, se del caso, sigilli e contrassegni regolamentari, o
 altre procedure convenute di controllo degli stocks al fine di agevolare un accurato
 inventario delle armi chimiche in ciascuna installazione di stoccaggio.
-
-67
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 40. Mano a mano che l’inventario progredisce, gli ispettori appongono i sigilli del
 tipo convenuto nella misura necessaria per indicare chiaramente l’eventuale rimozione di stock e per assicurare la chiusura dell’impianto di stoccaggio durante
 l’inventario. Tali sigilli saranno tolti dopo il completamento dell’inventario, salvo se
@@ -3585,10 +3513,15 @@ in conformità con l’accordo di impianto, l’ispezione in loco ed il monitora
 strumentazione fissa.
 43. Quando tutte le armi chimiche saranno state rimosse dall’impianto di stoccaggio, il Segretariato Tecnico confermerà la dichiarazione dello Stato Parte a tal fine.
 Dopo questa conferma, il Segretariato Tecnico porrà fine alla verifica sistematica
+67
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 dell’impianto di stoccaggio ed eliminerà con sollecitudine ogni strumento di monitoraggio installato dagli ispettori.
 Ispezioni e visite
-44. L’impianto di stoccaggio da ispezionare sarà selezionato dal Segretariato
-Tecnico in modo tale che non sia possibile prevedere esattamente quando l’impianto
+44. L’impianto di stoccaggio da ispezionare sarà selezionato dal Segretariato Tecnico in modo tale che non sia possibile prevedere esattamente quando l’impianto
 deve essere ispezionato. Le direttive per determinare la frequenza delle ispezioni
 sistematiche in loco saranno elaborate dal Segretariato Tecnico, in considerazione
 delle raccomandazioni che dovranno essere considerate ed approvate dalla Conferenza secondo l’Articolo VIII, paragrafo 21 i).
@@ -3602,9 +3535,6 @@ di stoccaggio. L’accordo di impianto specificherà le misure amministrative pe
 ispettori.
 47. All’arrivo della squadra ispettiva nell’impianto di stoccaggio per provvedere
 all’ispezione, lo Stato Parte ispezionato fornisce i seguenti dati sull’impianto:
-
-68
-
 a)
 
 il numero degli edifici di stoccaggio e dei luoghi di stoccaggio;
@@ -3613,24 +3543,18 @@ b)
 
 per ciascun edificio e luogo di stoccaggio, il tipo ed il numero di identificazione o designazione con cui è indicato nello schema del sito;
 
-Conv. sulle armi chimiche
-
 c)
 
-0.515.08
-
-per ciascun edificio e luogo di stoccaggio nell’impianto, il numero di
-elementi di ciascun tipo specifico di arma chimica, e, per i contenitori che
-non sono parti di munizioni binarie, la quantità effettiva di carica chimica in
-ogni contenitore.
+per ciascun edificio e luogo di stoccaggio nell’impianto, il numero di elementi di ciascun tipo specifico di arma chimica, e, per i contenitori che non
+sono parti di munizioni binarie, la quantità effettiva di carica chimica in ogni
+contenitore.
 
 48. Nel procedere ad un inventario, entro il periodo di tempo disponibile, gli ispettori hanno diritto:
 a)
 
 di utilizzare qualunque dei seguenti mezzi d’ispezione:
 i) inventario di tutte le armi chimiche immagazzinate nell’impianto;
-ii) inventario di tutte le armi chimiche immagazzinate in determinati
-edifici o luoghi dell’impianto, a discrezione degli ispettori;
+ii) inventario di tutte le armi chimiche immagazzinate in determinati edifici o luoghi dell’impianto, a discrezione degli ispettori;
 iii) inventario di tutte le armi chimiche di uno o più tipi specifici immagazzinate nell’impianto a discrezione degli ispettori;
 
 b)
@@ -3641,11 +3565,17 @@ d’ufficio approvati.
 49. In conformità con gli accordi di impianto, gli ispettori:
 a)
 
+68
+
 hanno liberamente accesso a tutte le parti degli impianti di stoccaggio, comprese le munizioni, i dispositivi, i contenitori alla rinfusa o altri contenitori.
 Nello svolgere la loro attività, gli ispettori dovranno attenersi ai regolamenti
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 di sicurezza nell’impianto. Gli elementi da ispezionare saranno prescelti
 dagli ispettori;
-
 b)
 
 hanno diritto, durante la prima ispezione e ad ogni successiva ispezione di
@@ -3672,33 +3602,31 @@ di confermare che questi stocks sono stati distrutti.
 successivi all’entrata in vigore della presente Convenzione sono regolamentate da
 provvedimenti di verifica transitori. Tali provvedimenti di verifica, che comportano
 un accordo d’impianto transitorio, disposizioni relative alla verifica mediante
-un’ispezione in loco ed un monitoraggio con strumentazione fissa, nonché uno
-scadenzario per l’applicazione delle misure, sono convenuti tra l’Organizzazione e
-lo Stato Parte ispezionato. Tali provvedimenti saranno approvati dal Consiglio
+un’ispezione in loco ed un monitoraggio con strumentazione fissa, nonché uno scadenzario per l’applicazione delle misure, sono convenuti tra l’Organizzazione e lo
+Stato Parte ispezionato. Tali provvedimenti saranno approvati dal Consiglio Esecutivo non oltre 60 giorni dopo l’entrata in vigore della Convenzione nei confronti
+dello Stato Parte, in considerazione delle raccomandazioni del Segretariato Tecnico
+basate su una valutazione delle informazioni dettagliate relative all’impianto fornite
+in conformità con il paragrafo 31 ed una visita all’impianto. Il Consiglio Esecutivo,
+nella sua prima sessione, istituirà le direttive per tali provvedimenti transitori di
+verifica, basati su raccomandazioni da considerare e da approvare da parte della
+Conferenza secondo l’Articolo VIII, paragrafo 21 i). I provvedimenti di verifica
+transitori hanno come scopo di garantire, in tutto il periodo di transizione, la verifica
+della distruzione delle armi chimiche secondo gli obiettivi enunciati al paragrafo 50
+e di evitare che siano intralciate le operazioni di distruzione in corso.
+52. Le disposizioni dei paragrafi 53 a 61 si applicano alle operazioni di distruzione
+delle armi chimiche che avranno inizio non prima di 390 giorni dopo l’entrata in
+vigore della Convenzione.
+53. Il Segretariato Tecnico stabilisce, in base alla presente Convenzione, informazioni dettagliate relative all’impianto di distruzione e, a seconda dei casi, all’esperienza acquisita in precedenti ispezioni, un progetto di piano d’ispezione delle operazioni di distruzione delle armi chimiche in ciascuno degli impianti di distruzione.
+Il piano sarà completato e presentato allo Stato Parte ispezionato per osservazioni,
+almeno 270 giorni prima che le operazioni di distruzione abbiano inizio nell’impianto secondo la presente Convenzione. Ogni divergenza tra il Segretariato Tecnico
 69
 
 0.515.08
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Esecutivo non oltre 60 giorni dopo l’entrata in vigore della Convenzione nei
-confronti dello Stato Parte, in considerazione delle raccomandazioni del Segretariato
-Tecnico basate su una valutazione delle informazioni dettagliate relative
-all’impianto fornite in conformità con il paragrafo 31 ed una visita all’impianto. Il
-Consiglio Esecutivo, nella sua prima sessione, istituirà le direttive per tali provvedimenti transitori di verifica, basati su raccomandazioni da considerare e da approvare
-da parte della Conferenza secondo l’Articolo VIII, paragrafo 21 i). I provvedimenti
-di verifica transitori hanno come scopo di garantire, in tutto il periodo di transizione,
-la verifica della distruzione delle armi chimiche secondo gli obiettivi enunciati al
-paragrafo 50 e di evitare che siano intralciate le operazioni di distruzione in corso.
-52. Le disposizioni dei paragrafi 53 a 61 si applicano alle operazioni di distruzione
-delle armi chimiche che avranno inizio non prima di 390 giorni dopo l’entrata in
-vigore della Convenzione.
-53. Il Segretariato Tecnico stabilisce, in base alla presente Convenzione, informazioni dettagliate relative all’impianto di distruzione e, a seconda dei casi, all’esperienza acquisita in precedenti ispezioni, un progetto di piano d’ispezione delle
-operazioni di distruzione delle armi chimiche in ciascuno degli impianti di distruzione. Il piano sarà completato e presentato allo Stato Parte ispezionato per osservazioni, almeno 270 giorni prima che le operazioni di distruzione abbiano inizio nell’impianto secondo la presente Convenzione. Ogni divergenza tra il Segretariato
-Tecnico e lo Stato Parte ispezionato dovrà essere regolata per via di consultazioni. Il
-Consiglio Esecutivo sarà investito di ogni questione irrisolta e dovrà prendere
-misure appropriate in vista di agevolare la completa ed intera applicazione della
-Convenzione.
+e lo Stato Parte ispezionato dovrà essere regolata per via di consultazioni. Il Consiglio Esecutivo sarà investito di ogni questione irrisolta e dovrà prendere misure
+appropriate in vista di agevolare la completa ed intera applicazione della Convenzione.
 54. Il Segretariato Tecnico effettuerà una visita preliminare in ciascun impianto di
 distruzione di armi chimiche dello Stato Parte ispezionato almeno 240 giorni prima
 che le operazioni di distruzione abbiano inizio nell’impianto, secondo la presente
@@ -3715,13 +3643,6 @@ periodo di distruzione.
 57. Ciascun membro del Consiglio Esecutivo può consultare il Segretariato Tecnico
 a proposito di ogni problema relativo alla pertinenza del piano di verifica. Se nessun
 membro del Consiglio Esecutivo solleva obiezioni, il piano sarà eseguito.
-
-70
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 58. Se vi sono difficoltà, il Consiglio Esecutivo inizierà consultazioni con lo Stato
 Parte in vista di risolverle. Qualora permangano difficoltà irrisolte, esse saranno
 deferite alla Conferenza.
@@ -3745,17 +3666,21 @@ armi chimiche hanno già iniziato, queste operazioni saranno interrotte ai fini 
 sistemazione e delle prove delle attrezzature d’ispezione; l’interruzione sarà del
 tempo minimo necessario e al massimo 60 giorni. In base ai risultati delle prove e
 dell’esame, lo Stato Parte ed il Segretariato Tecnico possono convenire di completare l’accordo di impianto dettagliato o apportarvi modifiche.
+70
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 61. Lo Stato Parte ispezionato notifica per iscritto, al capo della squadra ispettiva
 presso l’impianto di distruzione di armi chimiche, la partenza di una spedizione di
 armi chimiche da un impianto di stoccaggio di tali armi a destinazione di un impianto di distruzione, almeno quattro ore prima di tale partenza. Nella notifica sono
 specificati la denominazione dell’impianto di stoccaggio, l’ora di partenza e di arrivo
 previste, i tipi specifici e le quantità di armi chimiche trasportate, indicando se
-elementi contrassegnati con il cartellino sono stati spostati, nonché il mezzo di
-trasporto. Tale notifica può includere una o più spedizioni. Il capo della squadra
-ispettiva dovrà essere immediatamente notificato, per iscritto, di qualsiasi modifica
-di questi dati.
-Impianti di stoccaggio di armi chimiche situate negli impianti di distruzione
-delle armi chimiche
+elementi contrassegnati con il cartellino sono stati spostati, nonché il mezzo di trasporto. Tale notifica può includere una o più spedizioni. Il capo della squadra ispettiva dovrà essere immediatamente notificato, per iscritto, di qualsiasi modifica di
+questi dati.
+Impianti di stoccaggio di armi chimiche situate negli impianti di distruzione delle
+armi chimiche
 62. Gli ispettori si accertano dell’arrivo delle armi chimiche nell’impianto di distruzione e del loro immagazzinaggio. Essi controllano l’inventario di ciascun invio
 seguendo procedure convenute compatibili con i regolamenti di sicurezza in vigore
 nell’impianto, prima che le operazioni di distruzione abbiano inizio. Essi utilizzano,
@@ -3765,13 +3690,6 @@ distruzione.
 63. Dal momento in cui le armi chimiche vengono immagazzinate negli impianti di
 stoccaggio situati negli impianti di distruzione e per tutto il tempo in cui vi rimarranno, tali impianti di stoccaggio saranno soggetti ad una verifica sistematica, in
 conformità ad accordi di impianto pertinenti.
-
-71
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 64. Al termine di una fase di distruzione attiva, gli ispettori effettueranno un inventario delle armi chimiche rimosse dall’impianto di stoccaggio per essere distrutte.
 Essi verificheranno l’esattezza dell’inventario delle armi chimiche rimanenti, avvalendosi delle procedure di controllo degli inventari di cui al paragrafo 62.
 Misure di verifica sistematica in loco negli impianti di distruzione di armi chimiche
@@ -3805,8 +3723,12 @@ il prodotto finale della distruzione;
 f)
 
 l’asportazione delle parti metalliche;
+71
 
+0.515.08
 g)
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 l’integrità del processo di distruzione e dell’impianto nel suo insieme.
 
@@ -3816,13 +3738,9 @@ impianti di distruzione di armi chimiche.
 68. I dati derivanti dalla gestione corrente dell’impianto, debitamente autenticati,
 sono utilizzati per le esigenze dell’ispezione nella misura in cui corrispondono a tali
 esigenze.
-69. Dopo il completamento di ciascun periodo di distruzione, il Segretariato
-Tecnico conferma la dichiarazione dello Stato Parte che riporta il completamento
-della distruzione della quantità designata di armi chimiche.
+69. Dopo il completamento di ciascun periodo di distruzione, il Segretariato Tecnico conferma la dichiarazione dello Stato Parte che riporta il completamento della
+distruzione della quantità designata di armi chimiche.
 70. Gli ispettori, in conformità con gli accordi di impianto:
-
-72
-
 a)
 
 hanno liberamente accesso a tutte le parti degli impianti di distruzione e dei
@@ -3839,10 +3757,6 @@ c)
 
 ricevono, se necessario, campioni prelevati a loro richiesta da ogni dispositivo, contenitore alla rinfusa ed altri contenitori presso l’impianto di distruzione o l’impianto di stoccaggio ivi contenuto.
 
-Conv. sulle armi chimiche
-
-0.515.08
-
 Parte IV (B)
 Armi chimiche obsolete e armi chimiche abbandonate
 A. Disposizioni generali
@@ -3851,6 +3765,7 @@ sezione B.
 2. Le armi chimiche abbandonate, comprese quelle che corrispondono anche alla
 definizione dell’Articolo II, paragrafo 5 b), saranno distrutte come previsto alla
 sezione C.
+
 B. Regime applicabile alle armi chimiche obsolete
 3. Lo Stato Parte che ha sul suo territorio armi chimiche obsolete così come definite
 all’Articolo II, paragrafo 5 a) fornisce al Segretariato Tecnico, non oltre 30 giorni
@@ -3860,6 +3775,12 @@ obsolete.
 Trattandosi di armi chimiche obsolete come definite nell’Articolo II, paragrafo 5 b),
 lo Stato Parte presenterà al Segretariato Tecnico un dichiarazione secondo l’Articolo III, paragrafo 1 b) i), comprese, per quanto possibile, le informazioni specificate
 nella Parte IV (A), paragrafi 1 a 3, del presente Annesso.
+72
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 4. Uno Stato Parte che rinviene armi chimiche obsolete dopo l’entrata in vigore
 della presente Convenzione nei suoi confronti fornisce al Segretariato Tecnico le
 informazioni specificate al paragrafo 3 non oltre 180 giorni dopo la scoperta delle
@@ -3878,20 +3799,16 @@ come detriti tossici, in conformità con la sua legislazione nazionale.
 7. Con riserva dei paragrafi 3 a 5, lo Stato Parte distruggerà le armi chimiche obsolete per le quali il Segretario Tecnico ha stabilito che corrispondevano alla definizione di cui nell’Articolo II, paragrafo 5 b) in conformità con l’Articolo 4 e con la
 Parte IV (A) del presente Annesso. Su richiesta di uno Stato Parte, il Consiglio Esecutivo può, tuttavia, modificare le disposizioni relative alle scadenze ed all’ordine di
 distruzione di tali vecchie armi chimiche obsolete, qualora determini che ciò non
-costituisce un rischio per l’oggetto e per i fini della presente Convenzione. La richie73
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-sta dovrà contenere specifiche proposte per la modifica delle scadenze e dell’ordine
+costituisce un rischio per l’oggetto e per i fini della presente Convenzione. La richiesta dovrà contenere specifiche proposte per la modifica delle scadenze e dell’ordine
 di distruzione, nonché spiegazioni dettagliate dei motivi di tale proposte di modifica.
+
 C. Regime applicabile alle armi chimiche abbandonate
-8. Lo Stato Parte sul di cui territorio si trovano armi chimiche abbandonate
-(in appresso denominato «Stato Parte territoriale») fornisce al Segretariato Tecnico,
-non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti,
-tutte le informazioni pertinenti di cui dispone concernenti tali armi chimiche abbandonate. Tali informazioni dovranno includere, nella misura del possibile, la localizzazione, il tipo, la quantità e le condizioni attuali delle armi chimiche abbandonate,
-nonché informazioni sulle circostanze dell’abbandono.
+8. Lo Stato Parte sul di cui territorio si trovano armi chimiche abbandonate (in
+appresso denominato «Stato Parte territoriale») fornisce al Segretariato Tecnico, non
+oltre 30 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti, tutte le
+informazioni pertinenti di cui dispone concernenti tali armi chimiche abbandonate.
+Tali informazioni dovranno includere, nella misura del possibile, la localizzazione, il
+tipo, la quantità e le condizioni attuali delle armi chimiche abbandonate, nonché informazioni sulle circostanze dell’abbandono.
 9. Lo Stato Parte che scopre armi chimiche abbandonate dopo l’entrata in vigore
 della Convenzione nei suoi confronti fornisce al Segretariato Tecnico, non oltre 180
 giorni dopo la loro scoperta, tutte le informazioni pertinenti di cui dispone in merito
@@ -3901,6 +3818,12 @@ la quantità e le condizioni attuali delle armi chimiche abbandonate nonché inf
 Parte (in appresso denominato come «Stato Parte autore dell’abbandono») fornisce
 al Segretariato Tecnico, non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti, tutte le informazioni pertinenti di cui dispone in merito a
 tali armi chimiche abbandonate. Nella misura del possibile, indicherà in particolare
+73
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 la localizzazione, il tipo, e la quantità di queste armi e fornirà precisioni sulle circostanze dell’abbandono e sulle condizioni delle armi chimiche abbandonate.
 11. Il Segretariato Tecnico procede ad una ispezione preliminare e ad ogni ulteriore
 ispezione eventualmente necessaria per verificare l’esattezza di tutte le informazioni
@@ -3920,17 +3843,10 @@ dell’autore dell’abbandono secondo i paragrafi 8 a 12 di iniziare consultazi
 cooperazione alla distruzione delle armi chimiche abbandonate. Esso informerà
 immediatamente il Segretariato Tecnico della sua richiesta.
 14. Le consultazioni tra lo Stato Parte territoriale e lo Stato Parte autore dell’abbandono, in vista di decidere di comune accordo un piano di distruzione, avranno
-74
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 inizio non oltre 30 giorni dopo che il Segretariato Tecnico è stato informato della
 richiesta di cui al paragrafo 13. Il piano di distruzione convenuto è comunicato al
 Segretariato Tecnico non oltre 180 giorni dopo che quest’ultimo è stato informato
-della richiesta di cui al paragrafo 13. A richiesta dello Stato Parte autore dell’abbandono e dello Stato Parte territoriale, il Consiglio Esecutivo può prorogare il
-termine di comunicazione del piano di distruzione convenuto.
+della richiesta di cui al paragrafo 13. A richiesta dello Stato Parte autore dell’abbandono e dello Stato Parte territoriale, il Consiglio Esecutivo può prorogare il termine di comunicazione del piano di distruzione convenuto.
 15. Lo Stato Parte autore dell’abbandono fornisce tutte le risorse necessarie per la
 distruzione di armi chimiche abbandonate, e cioè mezzi finanziari e tecnici, servizi
 di esperti, impianti ed altre risorse. Lo Stato Parte territoriale fornirà un’adeguata
@@ -3946,6 +3862,12 @@ delle armi chimiche obsolete di cui all’Articolo II, paragrafo 5 b), il Consig
 Stato Parte autore dell’abbandono, può modificare o in casi eccezionali sospendere
 l’attuazione delle disposizioni relative alla distruzione, qualora determini che ciò
 non rappresenta un pericolo per gli scopi e l’obiettivo della presente Convenzione.
+74
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 In caso di armi chimiche abbandonate che non corrispondono alla definizione delle
 armi chimiche obsolete all’Articolo II, paragrafo 5 b), il Consiglio Esecutivo, a
 richiesta dello Stato Parte territoriale, individualmente o assieme allo Stato Parte
@@ -3957,27 +3879,17 @@ l’adeguamento o la sospensione delle disposizioni relative alla distruzione, n
 spiegazioni dettagliate dei motivi di tale proposte.
 18. Gli Stati Parti possono concludere tra di loro accordi o intese relativi alla distruzione delle armi chimiche abbandonate. Il Consiglio Esecutivo può, su richiesta
 dello Stato Parte territoriale, individualmente o insieme allo Stato Parte autore
-dell’abbandono, decidere che determinate disposizioni di tali accordi o intese
-prevalgano rispetto a quelle della presente sezione, se ritiene che l’accordo o l’intesa
+dell’abbandono, decidere che determinate disposizioni di tali accordi o intese prevalgano rispetto a quelle della presente sezione, se ritiene che l’accordo o l’intesa
 garantiscono la distruzione delle armi chimiche abbandonate secondo il paragrafo 17.
 
-75
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 Parte V
-Distruzione degli impianti di produzione di armi chimiche
-e verifica della loro distruzione secondo l’Articolo V
+Distruzione degli impianti di produzione di armi chimiche e verifica
+della loro distruzione secondo l’Articolo V
 A. Dichiarazione
 Dichiarazione di impianti di produzione di armi chimiche
 1. La dichiarazione di impianti di produzione di armi chimiche presentata da uno
 Stato Parte secondo l’Articolo III, paragrafo 1 c) ii) conterrà per ogni impianto le
 seguenti informazioni:
-
-76
-
 a)
 
 denominazione dell’impianto, nomi dei proprietari e nome delle società o
@@ -4006,16 +3918,27 @@ e)
 informazioni sui composti chimici definiti come armi chimiche, fabbricati
 nell’impianto; munizioni, dispositivi e contenitori che sono stati caricati
 nell’impianto, date alle quali le attività di produzione o di carica hanno iniziato e cessato:
-i) per i composti chimici definiti come armi chimiche, che sono stati
-prodotti nell’impianto, deve essere precisato il tipo specifico di ciascun
+
+75
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+i)
+
+per i composti chimici definiti come armi chimiche, che sono stati prodotti nell’impianto, deve essere precisato il tipo specifico di ciascun
 composto prodotto, la sua denominazione chimica secondo la nomenclatura in vigore dell’Unione internazionale di chimica pura e applicata
-(UICPA), la sua formula strutturale, il suo numero di registro del
-Chemical Abstracts Services se attribuito, nonché la quantità di ciascun
+(UICPA), la sua formula strutturale, il suo numero di registro del Chemical Abstracts Services se attribuito, nonché la quantità di ciascun
 composto chimico espresso mediante il peso del composto chimico in
 tonnellate;
-ii) per le munizioni, i dispositivi ed i contenitori che sono stati caricati
+per le munizioni, i dispositivi ed i contenitori che sono stati caricati
 nell’impianto, si precisa il tipo specifico delle armi chimiche cariche ed
 il peso della carica chimica per unità;
+
+ii)
+
+76
 
 f)
 
@@ -4025,17 +3948,9 @@ produzione sarà espressa in termini del potenziale annuo quantitativo di
 una determinata sostanza che potrebbe essere annualmente prodotto
 grazie ad un procedimento tecnico effettivamente utilizzato nell’impianto, o che comunque – se non è stato effettivamente utilizzato – si
 prevedeva di utilizzare nell’impianto;
-
-Conv. sulle armi chimiche
-
-ii)
-
-0.515.08
-
-per un impianto dove sono state caricate armi chimiche, la capacità di
+ii) per un impianto dove sono state caricate armi chimiche, la capacità di
 produzione è espressa in termini del quantitativo di prodotto chimico
-che può essere utilizzato ogni anno nell’impianto per caricare ogni
-specifico tipo di arma chimica;
+che può essere utilizzato ogni anno nell’impianto per caricare ogni specifico tipo di arma chimica;
 
 g)
 
@@ -4054,14 +3969,17 @@ distruzione;
 iii) se l’impianto è stato utilizzato o trasformato prima della data di entrata
 in vigore della Convenzione in vista di un’attività non connessa con la
 produzione di armi chimiche e, se del caso, i dati sulle modificazioni
-effettuate, la data alla quale l’attività non connessa con le armi chimiche ha iniziato la natura di questa attività e la natura del prodotto
-qualora esso sia pertinente;
+effettuate, la data alla quale l’attività non connessa con le armi chimiche ha iniziato la natura di questa attività e la natura del prodotto qualora esso sia pertinente;
 
 i)
 
 specifica delle misure adottate dallo Stato Parte per la chiusura dell’impianto
 e descrizione delle misure adottate o che saranno adottate per disattivare
 l’impianto;
+
+Conv. sulle armi chimiche
+
+0.515.08
 
 j)
 
@@ -4085,12 +4003,6 @@ esporne le ragioni.
 Dichiarazioni di trasferimenti e di equipaggiamenti ricevuti precedentemente
 3. Lo Stato Parte che ha trasferito o ricevuto equipaggiamenti per la produzione di
 armi chimiche dal 1° gennaio 1946 dovrà dichiarare tali trasferimenti e quantitativi
-77
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 ricevuti in conformità con l’Articolo III, paragrafo 1 c) iv) e con il paragrafo 5 in
 appresso. Se non tutte le informazioni specificate sono disponibili per i trasferimenti
 ed i quantitativi ricevuti durante il periodo compreso tra il 1° gennaio 1946 ed il
@@ -4105,8 +4017,7 @@ gli equipaggiamenti specializzati;
 b)
 
 gli equipaggiamenti per la produzione di materiale specificamente progettato
-per essere utilizzato in diretta connessione con l’utilizzazione di armi
-chimiche;
+per essere utilizzato in diretta connessione con l’utilizzazione di armi chimiche;
 
 c)
 
@@ -4134,6 +4045,12 @@ e)
 
 situazione attuale, qualora sia nota.
 
+77
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Presentazione di piani di distruzione generali
 6. Lo Stato Parte fornisce le seguenti informazioni per ogni impianto di produzione
 di armi chimiche:
@@ -4147,9 +4064,6 @@ metodi di distruzione.
 
 7. Per ogni impianto di produzione di armi chimiche che uno Stato intende trasformare temporaneamente in un impianto di distruzione di armi chimiche, lo Stato
 Parte fornirà le seguenti informazioni:
-
-78
-
 a)
 
 scadenzario previsto della trasformazione in impianto di distruzione;
@@ -4175,12 +4089,8 @@ f)
 
 metodi di distruzione dell’impianto trasformato.
 
-Conv. sulle armi chimiche
-
-0.515.08
-
-Presentazione dei piani di distruzione annuali e dei rapporti annuali
-sulla distruzione
+Presentazione dei piani di distruzione annuali e dei rapporti annuali sulla
+distruzione
 8. Lo Stato Parte deve presentare un piano di distruzione annuale almeno 90 giorni
 prima dell’inizio del successivo anno di distruzione. Questo piano contiene le
 seguenti informazioni:
@@ -4226,9 +4136,17 @@ metodi di distruzione.
 10. Trattandosi di un impianto di produzione di armi chimiche dichiarato secondo
 l’Articolo III, paragrafo 1 c) iii), è responsabile lo Stato Parte sul di cui territorio
 l’impianto è o è stato localizzato di adottare i provvedimenti richiesti affinché le
+
+78
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 dichiarazioni specificate nei paragrafi 6 a 9 siano effettuate. Se lo Stato Parte sul di
 cui territorio l’impianto è o è stato localizzato non può adempiere a tale obbligo,
 deve esporne le ragioni.
+
 B. Distruzione
 Principi generali per la distruzione di impianti di produzione di armi chimiche
 11. Ciascuno Stato Parte decide riguardo ai metodi che intende utilizzare per
@@ -4243,12 +4161,6 @@ a)
 
 il divieto di occupare gli edifici specializzati e gli edifici di tipo corrente
 nell’ambito dell’impianto, salvo per attività autorizzate;
-
-79
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 b)
 
@@ -4265,8 +4177,7 @@ d)
 il montaggio di paratoie piene e di altri dispositivi su tutti gli equipaggiamenti utilizzati per la sintesi, la separazione o la purificazione dei composti
 definiti come armi chimiche, al fine di impedire che tali composti chimici vi
 siano introdotti o ne siano estratti e che tali equipaggiamenti, serbatoi di
-stoccaggio o strumenti per caricare le armi chimiche siano riscaldati,
-raffreddati o alimentati in energia elettrica o di altra natura;
+stoccaggio o strumenti per caricare le armi chimiche siano riscaldati, raffreddati o alimentati in energia elettrica o di altra natura;
 
 e)
 
@@ -4276,11 +4187,18 @@ salvo le vie necessarie per le attività autorizzate.
 
 14. Fintantoché l’impianto di produzione di armi chimiche rimane chiuso, lo Stato
 Parte può proseguire nell’impianto le attività connesse alla sicurezza fisica e materiale.
-Manutenzione tecnica degli impianti di produzione di armi chimiche
-prima della loro distruzione
+Manutenzione tecnica degli impianti di produzione di armi chimiche prima della
+loro distruzione
 15. Lo Stato Parte può effettuare attività di manutenzione corrente negli impianti di
 produzione di armi chimiche solo per ragioni di sicurezza, compresa l’ispezione
 visiva, la manutenzione preventiva e le riparazioni correnti.
+
+79
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 16. Tutte le attività di manutenzione previste sono specificate nei piani di distruzione generali e dettagliati. Non fanno parte delle attività di manutenzione:
 a)
 
@@ -4297,20 +4215,13 @@ la produzione di composti chimici di qualsiasi tipo.
 
 17. Tutte le attività di manutenzione sono soggette al monitoraggio del Segretariato
 Tecnico.
-Principi e metodi per la conversione temporanea degli impianti di produzione
-di armi chimiche in impianti di distruzione di armi chimiche
+Principi e metodi per la conversione temporanea degli impianti di produzione di
+armi chimiche in impianti di distruzione di armi chimiche
 18. Le misure relative alla conversione temporanea di impianti di produzione di
 armi chimiche in impianti di distruzione di armi chimiche garantiscono che il regime
 adottato per gli impianti temporaneamente trasformati sia almeno altrettanto rigoroso del regime adottato per quelli che non sono stati trasformati.
 19. Gli impianti di produzione di armi chimiche trasformati in impianti di distruzione prima dell’entrata in vigore della presente Convenzione sono dichiarati nella
 categoria degli impianti di produzione di armi chimiche.
-
-80
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 Essi saranno oggetto di una visita iniziale degli ispettori, che dovranno confermare
 l’esattezza delle informazioni fornite riguardo a questi impianti. Sarà inoltre necessario verificare che la conversione di tali impianti sia stata effettuata in maniera tale
 da renderli inutilizzabili come impianti di produzione di armi chimiche: tale misura
@@ -4318,21 +4229,25 @@ rientra nel quadro delle misure previste per gli impianti che devono essere resi
 20. Lo Stato Parte che ha intenzione di trasformare impianti di produzione di armi
 chimiche presenta al Segretariato Tecnico, non oltre 30 giorni dopo l’entrata in
 vigore della presente Convenzione nei suoi confronti, o al massimo 30 giorni dopo
-aver deciso di procedere a tale conversione temporanea, un piano generale di
-conversione degli impianti e presenta successivamente piani annuali.
+aver deciso di procedere a tale conversione temporanea, un piano generale di conversione degli impianti e presenta successivamente piani annuali.
 21. Se lo Stato Parte deve trasformare in impianto di distruzione di armi chimiche
-un altro impianto di produzione di armi chimiche che è stato chiuso dopo che la
-presente Convenzione è entrata in vigore nei suoi confronti, esso ne informa il
-Segretariato Tecnico almeno 150 giorni prima della trasformazione. Il Segretariato
-Tecnico, di concerto con lo Stato Parte, si accerta che vengano presi i provvedimenti
-necessari affinché, dopo la sua conversione, tale impianto sia reso inutilizzabile
-come impianto di produzione di armi chimiche.
+un altro impianto di produzione di armi chimiche che è stato chiuso dopo che la presente Convenzione è entrata in vigore nei suoi confronti, esso ne informa il Segretariato Tecnico almeno 150 giorni prima della trasformazione. Il Segretariato Tecnico,
+di concerto con lo Stato Parte, si accerta che vengano presi i provvedimenti necessari
+affinché, dopo la sua conversione, tale impianto sia reso inutilizzabile come
+impianto di produzione di armi chimiche.
 22. Un impianto trasformato per la distruzione di armi chimiche non dovrà più
 essere adatto a riprendere la produzione di armi chimiche di quanto non lo sia un impianto che è stato chiuso e che è soggetto a manutenzione. Per la riattivazione di tale
 impianto, sarà necessario altrettanto tempo di quello richiesto per un impianto di
 produzione di armi chimiche che è stato chiuso e che è soggetto a manutenzione.
 23. Gli impianti di produzione di armi chimiche trasformati saranno distrutti non
 oltre 10 anni dopo l’entrata in vigore della presente Convenzione.
+
+80
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 24. Ogni misura adottata per la conversione di un determinato impianto di produzione di armi chimiche sarà specifica per tale impianto e dipenderà dalle sue caratteristiche proprie.
 25. I provvedimenti adottati per la conversione di un impianto di produzione di armi
 chimiche in impianto di distruzione non saranno meno importanti dei provvedimenti
@@ -4353,13 +4268,6 @@ tutti gli edifici specializzati e gli edifici di tipo corrente saranno materialm
 
 27. Lo Stato Parte dovrà distruggere gli impianti di produzione di armi chimiche
 non cariche e gli equipaggiamenti per l’utilizzazione di armi chimiche come segue:
-
-81
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 a)
 
 gli impianti utilizzati esclusivamente per la produzione di parti non chimiche
@@ -4380,8 +4288,7 @@ un luogo particolare per la loro distruzione;
 c)
 
 tutti gli edifici e gli equipaggiamenti standard utilizzati per tali attività di
-produzione saranno distrutti o trasformati per scopi non proibiti dalla
-presente Convenzione: la loro distruzione o conversione dovrà essere confermata, se del caso, per mezzo di consultazioni e d’ispezioni, come previsto
+produzione saranno distrutti o trasformati per scopi non proibiti dalla presente Convenzione: la loro distruzione o conversione dovrà essere confermata, se del caso, per mezzo di consultazioni e d’ispezioni, come previsto
 all’Articolo IX;
 
 d)
@@ -4392,6 +4299,12 @@ Ordine di distruzione
 28. L’ordine di distruzione degli impianti di produzione di armi chimiche è fondato
 sugli obblighi enunciati all’Articolo I ed agli altri articoli della presente Convenzione, in particolare gli obblighi relativi alla verifica sistematica in loco. Esso tiene
 conto dell’interesse degli Stati Parti a poter beneficiare di una sicurezza non diminuita nel periodo di distruzione; di un rafforzamento della fiducia all’inizio della
+81
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 fase di distruzione; della graduale acquisizione di esperienza nel corso della distruzione degli impianti di produzione di armi chimiche, nonché del principio di applicabilità a prescindere dalle caratteristiche reali degli impianti e dei metodi adottati
 per la loro distruzione. L’ordine di distruzione è basato su un principio di livellamento.
 29. Per ciascun periodo di distruzione, lo Stato Parte determina quali sono gli
@@ -4402,17 +4315,11 @@ i suoi impianti ad un ritmo più rapido.
 30. Le seguenti disposizioni si applicano agli impianti di produzione di armi chimiche che producono le sostanze chimiche di cui alla Tabella 1:
 a)
 
-82
-
 Lo Stato Parte intraprende la distruzione di tali impianti non oltre un anno a
 decorrere dalla data di entrata in vigore della Convenzione nei suoi confronti
 e la completa non oltre dieci anni dopo l’entrata in vigore della Convenzione, tale periodo globale essendo diviso in tre distinti periodi di distruzione, cioè 2–5 anni, 6–8 anni, 9–10 anni. Per gli Stati che divengono Parti
 dopo l’entrata in vigore della presente Convenzione, i periodi di distruzione
 saranno adattati in considerazione dei paragrafi 28 e 29;
-
-Conv. sulle armi chimiche
-
-0.515.08
 
 b)
 
@@ -4440,16 +4347,18 @@ gli impianti di produzione di armi chimiche che sono stati temporaneamente
 trasformati ai fini della distruzione di armi chimiche continuano ad essere
 sottoposti al regime di distruzione della loro capacità stabilito dalle disposizioni del presente paragrafo.
 
-31. Lo Stato Parte inizierà la distruzione degli impianti di produzione di armi
-chimiche non previsti al paragrafo 30 non oltre un anno dopo che la presente
-Convenzione sarà entrata in vigore nei suoi confronti e la completerà non oltre
-cinque anni dopo l’entrata in vigore della presente Convenzione.
+31. Lo Stato Parte inizierà la distruzione degli impianti di produzione di armi chimiche non previsti al paragrafo 30 non oltre un anno dopo che la presente Convenzione sarà entrata in vigore nei suoi confronti e la completerà non oltre cinque anni
+dopo l’entrata in vigore della presente Convenzione.
 Piani di distruzione dettagliati
-32. Almeno 180 giorni prima di intraprendere la distruzione di un impianto di
-produzione di armi chimiche, lo Stato Parte dovrà presentare al Segretariato Tecnico
-i piani dettagliati per la distruzione dell’impianto, nei quali saranno enunciati in
-particolare i provvedimenti che detto Stato Parte prevede di adottare per la verifica
-della distruzione ai sensi del paragrafo 33 f), indicando tra l’altro:
+32. Almeno 180 giorni prima di intraprendere la distruzione di un impianto di produzione di armi chimiche, lo Stato Parte dovrà presentare al Segretariato Tecnico i
+piani dettagliati per la distruzione dell’impianto, nei quali saranno enunciati in parti82
+
+Conv. sulle armi chimiche
+
+0.515.08
+
+colare i provvedimenti che detto Stato Parte prevede di adottare per la verifica della
+distruzione ai sensi del paragrafo 33 f), indicando tra l’altro:
 a)
 
 il programma della permanenza degli ispettori nell’impianto da distruggere;
@@ -4487,22 +4396,15 @@ misure che si propone di adottare in vista della verifica;
 
 g)
 
-misure di ordine pubblico/sicurezza da applicare durante la distruzione
-dell’impianto;
+misure di ordine pubblico/sicurezza da applicare durante la distruzione dell’impianto;
 
-83
-
-0.515.08
 h)
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 condizioni di lavoro e di mantenimento per gli ispettori.
 
 34. Lo Stato Parte che ha intenzione di convertire provvisoriamente un impianto di
 produzione di armi chimiche in impianto di distruzione di armi chimiche ne informa
-il Segretariato Tecnico almeno 150 giorni prima di intraprendere ogni attività di
-trasformazione. Questa notifica dovrà:
+il Segretariato Tecnico almeno 150 giorni prima di intraprendere ogni attività di trasformazione. Questa notifica dovrà:
 a)
 
 specificare la denominazione, l’indirizzo e l’ubicazione dell’impianto;
@@ -4510,8 +4412,7 @@ specificare la denominazione, l’indirizzo e l’ubicazione dell’impianto;
 b)
 
 fornire un diagramma del sito indicante tutte le strutture e le aree implicate
-nella distruzione delle armi chimiche ed individuare tutte le strutture
-dell’impianto di produzione di armi chimiche che dovranno essere provvisoriamente trasformate;
+nella distruzione delle armi chimiche ed individuare tutte le strutture dell’impianto di produzione di armi chimiche che dovranno essere provvisoriamente trasformate;
 
 c)
 
@@ -4537,6 +4438,12 @@ g)
 fornire uno scadenzario con i termini previsti per: i lavori di progettazione,
 la trasformazione temporanea dell’impianto, la sistemazione delle attrezzature, il controllo delle attrezzature, le operazioni di distruzione e la chiusura.
 
+83
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 35. Per quanto riguarda la distruzione di un impianto che è stato temporaneamente
 trasformato ai fini della distruzione di armi chimiche, devono essere fornite informazioni in conformità con i paragrafi 32 e 33.
 Esame dei piani dettagliati
@@ -4552,13 +4459,6 @@ Parte piani di distruzione e di verifica. Questo accordo dovrà essere raggiunto
 Tecnico su qualsiasi questione relativa all’adeguatezza del piano combinato di
 distruzione e di verifica. Se non vi sono obiezioni da parte di nessun membro del
 Consiglio Esecutivo, il piano sarà attuato.
-
-84
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 39. In caso di difficoltà, il Consiglio Esecutivo si consulterà con lo Stato Parte in
 vista di risolverle. Eventuali difficoltà irrisolte saranno deferite alla Conferenza. La
 soluzione di ogni controversia relativa a metodi di distruzione non ritarderà l’attuazione di altre parti del piano di distruzione che siano accettabili.
@@ -4570,13 +4470,21 @@ installati in loco ed in presenza personalmente di ispettori.
 La verifica non dovrà indebitamente intralciare il processo di distruzione e dovrà
 essere effettuata alla presenza di ispettori giunti per assistere alla distruzione.
 42. Se le misure di verifica o di distruzione previste non sono adottate come necessario, tutti gli Stati Parti ne saranno informati.
+
 C. Verifica
-Verifica delle dichiarazioni di impianti di produzione di armi chimiche
-mediante un’ispezione in loco
+Verifica delle dichiarazioni di impianti di produzione di armi chimiche mediante
+un’ispezione in loco
 43. Il Segretariato Tecnico procederà ad una ispezione iniziale di ciascun impianto
 di produzione di armi chimiche entro il novantesimo ed il centoventesimo giorno
 dopo l’entrata in vigore della Convenzione nei confronti dello Stato Parte.
 44. L’ispezione iniziale ha come scopo:
+
+84
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 a)
 
 di confermare che la produzione di armi chimiche ha cessato e che
@@ -4604,22 +4512,13 @@ di altri dispositivi convenuti, in conformità con l’accordo d’impianto dett
 
 f)
 
-di procedere a discussioni preliminari riguardo ad un accordo dettagliato
-sulle procedure d’ispezione da seguire nell’impianto.
+di procedere a discussioni preliminari riguardo ad un accordo dettagliato sulle procedure d’ispezione da seguire nell’impianto.
 
-45. Gli ispettori utilizzeranno, a seconda dei casi, sigilli, contrassegni o altre
-procedure di controllo approvate degli stocks per agevolare un accurato inventario
-degli elementi dichiarati che si trovano in ciascun impianto di produzione di armi
-chimiche.
+45. Gli ispettori utilizzeranno, a seconda dei casi, sigilli, contrassegni o altre procedure di controllo approvate degli stocks per agevolare un accurato inventario degli
+elementi dichiarati che si trovano in ciascun impianto di produzione di armi chimiche.
 46. Gli ispettori installeranno i dispositivi convenuti eventualmente necessari per
 indicare se vi è stata una ripresa della produzione di armi chimiche o se un elemento
 dichiarato è stato rimosso. Essi faranno uso delle necessarie precauzioni per non
-85
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 intralciare le attività di chiusura svolte dallo Stato Parte ispezionato. Gli ispettori
 potranno ritornare sul posto per la manutenzione dei dispositivi e per verificarne
 l’integrità.
@@ -4631,8 +4530,8 @@ entrata in vigore nei confronti di detto Stato Parte. Tale Stato può soddisfare
 richiesta qualora lo ritenga opportuno. Se ritiene di non dover soddisfare la richiesta,
 lo Stato Parte ispezionato si consulterà con il Direttore Generale al fine di dirimere
 la questione.
-Verifica sistematica degli impianti di produzione di armi chimiche
-e cessazione delle loro attività
+Verifica sistematica degli impianti di produzione di armi chimiche e cessazione delle
+loro attività
 48. Gli scopi della verifica sistematica di un impianto di produzione di armi chimiche sono di garantire che ogni ripresa di produzione di armi chimiche o di trasporto
 di elementi dichiarati siano individuati nell’impianto.
 49. L’accordo dettagliato d’impianto, per ciascun impianto di produzione di armi
@@ -4641,9 +4540,14 @@ a)
 
 dettagliate procedure d’ispezione in loco che possono comportare:
 i) esami visivi;
+85
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 ii) il controllo e la manutenzione dei sigilli e di altri dispositivi convenuti;
 iii) il prelievo e l’analisi di campioni;
-
 b)
 
 procedure per l’uso di sigilli antifrode ed altri dispositivi approvati al fine di
@@ -4667,13 +4571,6 @@ o di visitare un impianto di produzione di armi chimiche 48 ore prima dell’arr
 previsto della squadra ispettiva nell’impianto per ispezioni sistematiche o visite. In
 caso di ispezioni o di visite per risolvere problemi urgenti, tale termine può essere
 abbreviato. Il Direttore Generale specifica lo scopo dell’ispezione o della visita.
-
-86
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 53. In conformità con gli accordi d’impianto, gli ispettori hanno liberamente accesso a tutte le parti degli impianti di produzione di armi chimiche. Saranno scelti dagli
 ispettori gli elementi da ispezionare che compaiono sull’inventario dichiarato.
 54. Le direttive per determinare la frequenza di ispezioni sistematiche in loco
@@ -4688,8 +4585,15 @@ il Segretariato Tecnico terminerà la verifica sistematica dell’impianto di pr
 di armi chimiche e toglierà senza indugio tutti i dispositivi e tutti gli strumenti di
 monitoraggio installati dagli ispettori.
 57. Dopo questa conferma, lo Stato Parte dichiara che l’impianto è stato distrutto.
-Verifica della conversione temporanea di un impianto di produzione
-di armi chimiche in un impianto di distruzione di armi chimiche.
+
+86
+
+Conv. sulle armi chimiche
+
+0.515.08
+
+Verifica della conversione temporanea di un impianto di produzione di armi
+chimiche in un impianto di distruzione di armi chimiche.
 58. Non oltre 90 giorni dopo aver ricevuto la notifica iniziale con la quale lo Stato
 Parte fa conoscere il suo intento di trasformare temporaneamente un impianto di
 produzione, gli ispettori avranno il diritto di visitare l’impianto per prendere conoscenza della progettata conversione temporanea e per esaminare le varie misure
@@ -4707,13 +4611,6 @@ transitorio non è stato concluso.
 61. Dal momento in cui le operazioni di distruzione hanno inizio nell’impianto,
 quest’ultimo è soggetto alle disposizioni della Parte IV (A) del presente Annesso che
 si applicano agli impianti di produzione di armi chimiche. Le intese relative al
-
-87
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 periodo precedente all’entrata in funzione dell’impianto a tal fine sono regolamentate dall’accordo transitorio.
 62. Durante le operazioni di distruzione, gli ispettori hanno accesso a tutte le parti
 degli impianti di produzione temporaneamente trasformati, compresi quelli che non
@@ -4723,22 +4620,25 @@ temporanea ai fini della distruzione di armi chimiche, e dopo che l’impianto a
 cessato di funzionare come impianto per la distruzione di armi chimiche, detto
 impianto sarà soggetto alle disposizioni della presente Parte applicabili agli impianti
 di produzione di armi chimiche.
-D. Conversione di un impianto di produzione di armi chimiche
-a scopi non proibiti dalla Convenzione
+
+D. Conversione di un impianto di produzione di armi chimiche a scopi
+non proibiti dalla Convenzione
 Procedure per la domanda di conversione
 64. Lo Stato Parte può presentare una domanda di utilizzazione di un impianto di
 produzione di armi chimiche a scopi non proibiti dalla presente Convenzione per
-ogni impianto che utilizza a tali fini, ancor prima dell’entrata in vigore della
-Convenzione nei suoi confronti, o che ha intenzione di utilizzare a tali fini.
+ogni impianto che utilizza a tali fini, ancor prima dell’entrata in vigore della Convenzione nei suoi confronti, o che ha intenzione di utilizzare a tali fini.
 65. Trattandosi di un impianto di produzione di armi chimiche già utilizzato a scopi
 non proibiti dalla presente Convenzione nel momento in cui questa entra in vigore
 nei confronti dello Stato Parte, la domanda è presentata al Direttore Generale non
 oltre 30 giorni dopo l’entrata in vigore della Convenzione nei confronti di detto
+87
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Stato. La domanda dovrà contenere, oltre ai dati presentati in conformità con il
 paragrafo 1 h) iii), le seguenti informazioni:
-
-88
-
 a)
 
 una motivazione dettagliata della domanda;
@@ -4747,10 +4647,8 @@ b)
 
 un piano generale di conversione dell’impianto che specifichi:
 i) la natura delle attività che devono essere svolte nell’impianto;
-ii) se l’attività pianificata include la produzione, la lavorazione o il
-consumo di prodotti chimici: denominazione di ciascuno dei prodotti
-chimici, diagramma delle operazioni dell’impianto e delle quantità che
-si prevede di produrre, lavorare o consumare annualmente;
+ii) se l’attività pianificata include la produzione, la lavorazione o il consumo di prodotti chimici: denominazione di ciascuno dei prodotti chimici, diagramma delle operazioni dell’impianto e delle quantità che si
+prevede di produrre, lavorare o consumare annualmente;
 iii) quali edifici o strutture si prevede di utilizzare e quali modifiche sono
 proposte, se del caso;
 iv) quali edifici o strutture sono stati distrutti o si prevede di distruggere ed
@@ -4763,23 +4661,20 @@ viii) la natura dell’attività di ogni altro impianto gestito nel sito.
 c)
 
 una spiegazione dettagliata del modo con cui i provvedimenti adottati al
-capoverso b) ed ogni altro provvedimento proposto dallo Stato Parte impedi-
+capoverso b) ed ogni altro provvedimento proposto dallo Stato Parte impediscono effettivamente che vi sia nell’impianto una capacità potenziale di produzione di armi chimiche.
 
-Conv. sulle armi chimiche
-
-0.515.08
-
-scono effettivamente che vi sia nell’impianto una capacità potenziale di produzione di armi chimiche.
 66. Qualora si tratti di un impianto di produzione di armi chimiche che, sino al
 momento dell’entrata in vigore della presente Convenzione nei confronti dello Stato
 Parte, non è mai stato utilizzato a scopi non proibiti dalla presente Convenzione, la
 domanda è presentata entro 30 giorni dal momento in cui è stata presa la decisione di
 convertire l’impianto e in ogni caso non oltre quattro anni dopo che la Convenzione
 è entrata in vigore nei confronti di detto Stato Parte. La domanda contiene:
+
+88
+
 a)
 
-una giustificazione dettagliata della richiesta, compreso un esposto dei
-motivi economici;
+una giustificazione dettagliata della richiesta, compreso un esposto dei motivi economici;
 
 b)
 
@@ -4792,11 +4687,15 @@ modifiche sono proposte;
 iv) quali edifici o strutture sono stati distrutti o si prevede di distruggere e
 piani di distruzione;
 v) quali equipaggiamenti si propone di utilizzare nell’impianto;
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 vi) quali equipaggiamenti si propone di asportare e di distruggere e piani di
 distruzione;
 vii) il programma previsto di conversione;
 viii) natura dell’attività di ogni altro impianto gestito nel sito;
-
 c)
 
 una spiegazione dettagliata del modo con cui i provvedimenti adottati al
@@ -4805,20 +4704,11 @@ capoverso b) ed ogni altro provvedimento proposto dallo Stato Parte impediscono 
 67. Lo Stato Parte può proporre nella sua domanda ogni altra misura che ritiene
 idonea ad instaurare la fiducia.
 Attività autorizzate in attesa di una decisione
-68. In attesa delle decisioni della Conferenza, lo Stato Parte può continuare ad
-utilizzare a scopi non proibiti dalla presente Convenzione un impianto che era utilizzato a tali fini anteriormente all’entrata in vigore della Convenzione nei suoi
+68. In attesa delle decisioni della Conferenza, lo Stato Parte può continuare ad utilizzare a scopi non proibiti dalla presente Convenzione un impianto che era utilizzato a tali fini anteriormente all’entrata in vigore della Convenzione nei suoi
 confronti, a patto che lo Stato Parte certifichi nella sua richiesta che nessun equipaggiamento specializzato e nessun edificio specializzato sono utilizzati, e che gli equipaggiamenti e gli edifici specializzati sono stati disattivati con i metodi specificati al
 paragrafo 13.
 69. Se l’impianto che è oggetto della domanda non era utilizzato per scopi non
-proibiti dalla presente Convenzione prima dell’entrata in vigore di questa nei
-confronti dello Stato Parte o se non è stata fornita la certificazione di cui al paragrafo
-
-89
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
+proibiti dalla presente Convenzione prima dell’entrata in vigore di questa nei confronti dello Stato Parte o se non è stata fornita la certificazione di cui al paragrafo
 68, lo Stato Parte cessa immediatamente ogni attività, secondo le disposizioni del
 paragrafo 4 dell’Articolo V. Lo Stato Parte chiude l’impianto in conformità con il
 paragrafo 13 non oltre 90 giorni dopo l’entrata in vigore della Convenzione nei suoi
@@ -4837,15 +4727,19 @@ un composto chimico della Tabella 1 o della Tabella 2;
 b)
 
 la produzione di qualsiasi composto chimico fortemente tossico, compreso
-qualsiasi composto chimico organo-fosforato fortemente tossico, o per
-qualsiasi altra attività che necessiti equipaggiamenti speciali per la manipolazione di tali composti fortemente tossici o corrosivi, a meno che il Consiglio
+qualsiasi composto chimico organo-fosforato fortemente tossico, o per qualsiasi altra attività che necessiti equipaggiamenti speciali per la manipolazione di tali composti fortemente tossici o corrosivi, a meno che il Consiglio
 Esecutivo non decida che tale produzione o attività non rappresentino un
 rischio ai fini dell’oggetto e dello scopo della Convenzione, in considerazioni di criteri di tossicità e di corrosività e, se del caso, di altri fattori tecnici
+
+89
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 che dovranno essere esaminati ed approvati dalla Conferenza, secondo
 l’Articolo VIII, paragrafo 21 i).
-
-72. La conversione dell’impianto di produzione di armi chimiche dovrà essere
-terminata non oltre sei anni dopo l’entrata in vigore della presente Convenzione.
+72. La conversione dell’impianto di produzione di armi chimiche dovrà essere terminata non oltre sei anni dopo l’entrata in vigore della presente Convenzione.
 72bis. Se uno Stato ratifica la presente Convenzione o vi aderisce dopo il periodo di
 sei anni previsto per la conversione ai sensi del paragrafo 72, il Consiglio, in occasione della sua seconda seduta ordinaria seguente, fissa una data limite per la presentazione di una domanda di conversione di un impianto di produzione di armi chimiche a scopi non proibiti dalla presente Convenzione. La Convenzione, nella
 decisione di approvazione di una tale domanda, conformemente al paragrafo 75,
@@ -4859,13 +4753,6 @@ Segretariato Tecnico procede ad una ispezione iniziale dell’impianto. Lo scopo
 questa ispezione è di verificare l’esattezza delle informazioni fornite nella richiesta,
 di ottenere informazioni sulle caratteristiche tecniche dell’impianto che lo Stato
 Parte si propone di trasformare e di determinare le condizioni in cui la sua utilizzazione può essere autorizzata per scopi non proibiti dalla presente Convenzione. Il
-
-90
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 Direttore Generale presenterà senza indugio al Consiglio Esecutivo, alla Conferenza
 ed a tutti gli Stati Parti un rapporto nel quale formula raccomandazioni riguardo alle
 misure necessarie per trasformare l’impianto ai fini di attività non vietate dalla Convenzione e fornisce assicurazioni che l’impianto trasformato sarà utilizzato esclusivamente a tali fini.
@@ -4883,6 +4770,12 @@ Conferenza, dietro raccomandazione dal Consiglio Esecutivo, decide – in consid
 la richiesta, e determina le condizioni alle quali subordina la sua accettazione. Se
 qualunque Stato Parte oppone obiezioni all’accettazione delle domande ed alle sue
 condizioni inerenti, saranno intraprese consultazioni tra gli Stati Parti aventi una
+90
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 durata non superiore a 90 giorni, al fine di ricercare una soluzione accettabile di
 comune accordo. Al termine del suddetto periodo di consultazione, sarà adottata, il
 prima possibile, una decisione di merito riguardo alla richiesta, alle sue condizioni
@@ -4912,20 +4805,13 @@ a)
 
 programma dettagliato del processo di conversione;
 
-91
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 b)
 
 tracciato dell’impianto prima e dopo la conversione;
 
 c)
 
-diagramma delle operazioni dell’impianto prima e, se del caso, dopo la
-conversione;
+diagramma delle operazioni dell’impianto prima e, se del caso, dopo la conversione;
 
 d)
 
@@ -4952,12 +4838,16 @@ condizioni di lavoro e di mantenimento degli ispettori.
 Esame dei piani dettagliati
 79. Sulla base del piano dettagliato di conversione e delle previste misure di verifica
 presentate dallo Stato Parte, nonché dell’esperienza acquisita in precedenti ispezioni,
-il Segretariato Tecnico preparerà un piano per verificare la conversione
-dell’impianto, in stretta consultazione con lo Stato Parte. Ogni controversia tra il
-Segretariato Tecnico e lo Stato Parte sui provvedimenti da adottare sarà risolta
-mediante consultazioni. Ogni questione irrisolta sarà deferita al Consiglio Esecutivo
-per appropriata azione, in vista di agevolare la completa attuazione della presente
-Convenzione.
+il Segretariato Tecnico preparerà un piano per verificare la conversione dell’impianto, in stretta consultazione con lo Stato Parte. Ogni controversia tra il Segretariato Tecnico e lo Stato Parte sui provvedimenti da adottare sarà risolta mediante
+consultazioni. Ogni questione irrisolta sarà deferita al Consiglio Esecutivo per
+appropriata azione, in vista di agevolare la completa attuazione della presente Convenzione.
+
+91
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 80. Al fine di garantire che le disposizioni dell’Articolo V e della presente Parte
 siano attuate, saranno stabiliti di comune accordo piani combinati di conversione e
 di verifica tra il Consiglio Esecutivo e lo Stato Parte. La relativa approvazione dovrà
@@ -4978,12 +4868,6 @@ La verifica non deve intralciare indebitamente il processo di conversione e sar�
 effettuata in presenza di ispettori giunti ad assistere alla conversione.
 85. Dopo che il Direttore Generale avrà certificato che la conversione è stata completata, lo Stato Parte consentirà agli ispettori di accedere liberamente all’impianto
 in qualsiasi tempo, per 10 anni. Gli ispettori hanno diritto di ispezionare tutte le aree,
-92
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 tutte le attività e tutti gli elementi delle attrezzature dell’impianto. Gli ispettori
 hanno diritto di verificare che le attività dell’impianto siano compatibili con ogni
 condizione stabilita in base alla presente Sezione, dal Consiglio Esecutivo e dalla
@@ -5003,14 +4887,19 @@ Segretariato Tecnico, quali misure di verifica convenga continuare ad applicare.
 86. I costi della verifica dell’impianto trasformato saranno ripartiti in conformità
 con il paragrafo 19 dell’Articolo V.
 
+92
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 Parte VI
-Attività non vietate in base alla presente Convenzione
-in conformità con l’Articolo VI
-Regime applicabile ai composti chimici della Tabella 1
-ed agli impianti connessi a tali composti
+Attività non vietate in base alla presente Convenzione in conformità
+con l’Articolo VI
+Regime applicabile ai composti chimici della Tabella 1 ed agli impianti
+connessi a tali composti
 A. Disposizioni generali
-1. Uno Stato Parte non potrà produrre, né acquistare, conservare o utilizzare
-composti chimici della Tabella 1 al di fuori del territorio degli Stati Parti e non dovrà
+1. Uno Stato Parte non potrà produrre, né acquistare, conservare o utilizzare composti chimici della Tabella 1 al di fuori del territorio degli Stati Parti e non dovrà
 trasferire tali composti chimici al di fuori del suo territorio tranne in un altro Stato
 Parte.
 2. Uno Stato Parte non dovrà produrre, acquistare, conservare, trasferire o utilizzare
@@ -5026,20 +4915,13 @@ possono giustificare tali fini;
 
 c)
 
-la quantità globale dei composti chimici utilizzati in ogni tempo per tali
-scopi è pari o inferiore ad una tonnellata;
+la quantità globale dei composti chimici utilizzati in ogni tempo per tali scopi è pari o inferiore ad una tonnellata;
 
 d)
 
 la quantità globale acquisita a tali fini da uno Stato Parte nel corso di un
 anno per mezzo della produzione, del ritiro di stock di armi chimiche e di
 trasferimenti è pari o inferiore ad una tonnellata.
-
-93
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 B. Trasferimenti
 3. Uno Stato Parte può trasferire i composti chimici della Tabella 1 all’esterno del
@@ -5050,20 +4932,21 @@ medici o farmaceutici o a fini di protezione, secondo il paragrafo 2.
 almeno 30 giorni prima che questo avvenga.
 5bis. Per le quantità pari o inferiori a 5 milligrammi, la saxotossina, prodotto chimico di cui alla tabella 1, non sottostà al termine di notificazione specificato nel paragrafo 5 se il trasferimento è effettuato a fini medici o diagnostici. In tal caso, la
 notificazione avviene prima del trasferimento.
-6. Ciascuno Stato Parte effettua una dichiarazione annuale dettagliata relativa a
-trasferimenti effettuati durante l’anno precedente. La dichiarazione è presentata non
+6. Ciascuno Stato Parte effettua una dichiarazione annuale dettagliata relativa a trasferimenti effettuati durante l’anno precedente. La dichiarazione è presentata non
 oltre 90 giorni dopo la fine di quell’anno e contiene le seguenti informazioni per
 ciascun composto chimico della Tabella 1 che è stato trasferito:
 a)
 
-denominazione chimica, formula di struttura e numero di registro del
-Chemical Abstracts Service, se è stato attribuito;
+denominazione chimica, formula di struttura e numero di registro del Chemical Abstracts Service, se è stato attribuito;
 
 b)
 
-la quantità acquisita presso altri Stati o trasferita ad altri Stati Parti. Per
-ciascun trasferimento sono indicati la quantità, il destinatario e lo scopo di
-ciascun trasferimento.
+la quantità acquisita presso altri Stati o trasferita ad altri Stati Parti. Per ciascun trasferimento sono indicati la quantità, il destinatario e lo scopo di ciascun trasferimento.
+93
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 C. Produzione
 Principi generali di produzione
@@ -5084,13 +4967,6 @@ Altri impianti
 superiori a 10 kg l’anno può essere effettuata a fini di protezione in un solo impianto
 diverso dall’impianto singolo su scala ridotta. Tale impianto deve essere approvato
 dallo Stato Parte.
-
-94
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 11. La produzione di composti chimici della Tabella 1 in quantità superiori a 100 g
 l’anno può essere effettuata a fini di ricerca o a fini medici o farmaceutici al di fuori
 di un impianto singolo su scala ridotta in quantità globali non superiori a 10 kg annui
@@ -5099,22 +4975,29 @@ e per impianto. Tali impianti devono essere approvati dallo Stato Parte.
 farmaceutici – ma non a fini di protezione – può essere effettuata in laboratori, in
 quantità globali inferiori a 100 g annui e per impianto. Tali laboratori non sono soggetti ad alcuna delle disposizioni relative alla dichiarazione ed alla verifica di cui
 alle sezioni D ed E.
+
 D. Dichiarazioni
 Impianto singolo su scala ridotta
 13. Ciascuno Stato Parte che ha intenzione di gestire un impianto singolo su scala
 ridotta ne indica la precisa ubicazione al Segretariato Tecnico, fornendogli una
 descrizione tecnica dettagliata, ivi compreso un inventario degli equipaggiamenti e
 diagrammi dettagliati. Per gli impianti esistenti, questa dichiarazione iniziale sarà
-presentata non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei
-confronti dello Stato Parte. Trattandosi di un nuovo impianto, la dichiarazione
-iniziale è presentata almeno 180 giorni prima della sua entrata in funzione.
+presentata non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei confronti dello Stato Parte. Trattandosi di un nuovo impianto, la dichiarazione iniziale è
+presentata almeno 180 giorni prima della sua entrata in funzione.
 14. Ciascuno Stato Parte notifica in anticipo il Segretariato Tecnico riguardo alle
 modifiche che prevede di apportare in relazione alla dichiarazione iniziale. Tale
+
+94
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 notifica dovrà essere presentata almeno 180 giorni prima che le modifiche siano
 effettuate.
-15. Lo Stato Parte che produce prodotti chimici della Tabella 1 in un impianto
-singolo su scala ridotta dovrà effettuare una dichiarazione annuale dettagliata relativa alle attività svolte nell’impianto durante l’anno trascorso. Tale dichiarazione
-dovrà essere presentata non oltre 90 giorni dopo la fine dell’anno in corso, e contenere:
+15. Lo Stato Parte che produce prodotti chimici della Tabella 1 in un impianto singolo su scala ridotta dovrà effettuare una dichiarazione annuale dettagliata relativa
+alle attività svolte nell’impianto durante l’anno trascorso. Tale dichiarazione dovrà
+essere presentata non oltre 90 giorni dopo la fine dell’anno in corso, e contenere:
 a)
 
 l’identificazione dell’impianto;
@@ -5134,16 +5017,9 @@ destinatario e lo scopo di ciascuna spedizione;
 vi) quantità massima immagazzinata in ogni momento durante l’anno;
 vii) quantità immagazzinata alla fine dell’anno;
 
-95
-
-0.515.08
 c)
 
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-informazioni su ogni modifica apportata all’impianto durante l’anno,
-rapportate a descrizione tecniche dettagliate dell’impianto precedentemente
-fornite, compresi gli inventari del materiale e gli schemi dettagliati.
+informazioni su ogni modifica apportata all’impianto durante l’anno, rapportate a descrizione tecniche dettagliate dell’impianto precedentemente fornite, compresi gli inventari del materiale e gli schemi dettagliati.
 
 16. Ciascuno Stato Parte che produce composti chimici della Tabella 1 in un
 impianto singolo su scala ridotta deve fare una dichiarazione annua dettagliata
@@ -5171,6 +5047,13 @@ dettagliati.
 Altri impianti di cui ai paragrafi 10 e 11
 17. Lo Stato Parte fornisce al Segretariato Tecnico, dietro richiesta di quest’ultimo,
 la denominazione, l’ubicazione ed una descrizione dettagliata di ciascun impianto o
+
+95
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 di una sua parte (o di sue parti) pertinenti. L’impianto di produzione di composti
 chimici della Tabella 1 a fini di protezione è identificato in quanto tale. Per un
 impianto esistente, questa dichiarazione iniziale viene presentata non oltre 30 giorni
@@ -5184,9 +5067,6 @@ effettuate.
 annuale dettagliata relativa alle attività svolte nell’impianto durante l’anno trascorso.
 Tale dichiarazione dovrà essere presentata non oltre 90 giorni dopo la fine dell’anno
 in corso e contenere:
-
-96
-
 a)
 
 l’identificazione dell’impianto;
@@ -5198,11 +5078,6 @@ i) la denominazione chimica, formula strutturale e numero di registro del
 Chemical Abstracts Service, se attribuito;
 ii) quantità prodotta e, nel caso di una produzione a fini di protezione, i
 metodi utilizzati;
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 iii) denominazione e quantità dei precursori della Tabella 1, 2 o 3 utilizzati
 per la produzione del composto chimico della Tabella 1;
 iv) quantitativi consumati nell’impianto e scopo del consumo;
@@ -5211,6 +5086,7 @@ Parte. Dovrebbero essere indicati i quantitativi, il destinatario e lo scopo
 di ciascuna consegna;
 vi) quantità massima immagazzinata in ogni momento durante l’anno;
 vii) quantità immagazzinata alla fine dell’anno;
+
 c)
 
 informazioni su ogni modifica apportata all’impianto o a sue parti pertinenti
@@ -5221,6 +5097,9 @@ precedentemente fornite.
 dettagliata relativa alle attività ed alla produzione previste nell’impianto per l’anno
 successivo. La dichiarazione dovrà essere presentata almeno 90 giorni prima
 dell’inizio di quest’anno e contenere:
+
+96
+
 a)
 
 l’identificazione dell’impianto;
@@ -5232,7 +5111,11 @@ i) la denominazione chimica, formula strutturale e numero di registro del
 Chemical Abstracts Service, se attribuito;
 ii) i quantitativi di produzione previsti ed il fine della produzione;
 
+Conv. sulle armi chimiche
+
 c)
+
+0.515.08
 
 informazioni su ogni modifica che si prevede di effettuare nell’impianto o in
 sue parti pertinenti durante l’anno, in relazione a descrizioni tecniche dettagliate dell’impianto precedentemente fornite.
@@ -5252,13 +5135,6 @@ dell’impianto e sulla natura delle attività che vi sono svolte. La Conferenza
 paragrafo 21 i).
 24. Lo scopo dell’ispezione iniziale è di verificare le informazioni fornite in relazione all’impianto, in particolare di verificare che i limiti fissati al paragrafo 9 per i
 reattori siano applicati.
-
-97
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 25. Non oltre 180 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti, lo Stato Parte stipula con l’Organizzazione un accordo d’impianto basato su
 un modello di accordo tipo, che stabilisce procedure d’ispezione dettagliate per l’impianto.
 26. Ciascuno Stato Parte che intende installare un impianto singolo su scala ridotta
@@ -5284,6 +5160,11 @@ c)
 
 i composti chimici della Tabella 1 non vengano deviati o utilizzati ad altri
 fini.
+97
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 29. L’impianto è sottoposto ad una verifica sistematica mediante una ispezione in
 loco e ad un monitoraggio per mezzo di strumenti installati in loco.
@@ -5299,17 +5180,11 @@ impianto.
 l’entrata in vigore della presente Convenzione stipulerà un accordo d’impianto con
 l’Organizzazione prima che l’impianto entri in funzione o sia utilizzato.
 
-98
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 Parte VII
-Attività non proibite in base alla presente Convenzione
-in conformità con l’Articolo VI
-Regime applicabile ai composti chimici della Tabella 2
-ed agli impianti connessi a tali prodotti
+Attività non proibite in base alla presente Convenzione in conformità
+con l’Articolo VI
+Regime applicabile ai composti chimici della Tabella 2 ed agli impianti
+connessi a tali prodotti
 A. Dichiarazioni
 Dichiarazioni di dati nazionali globali
 1. Le dichiarazioni iniziali e le dichiarazioni annuali presentate da ciascuno Stato
@@ -5328,12 +5203,19 @@ b)
 a decorrere dall’anno civile successivo, dichiarazioni annuali, non oltre
 90 giorni dopo la fine dell’anno civile trascorso.
 
-Dichiarazioni di siti di impianti che producono, lavorano
-o consumano composti chimici della Tabella 2
+Dichiarazioni di siti di impianti che producono, lavorano o consumano composti
+chimici della Tabella 2
 3. Dichiarazioni iniziali e dichiarazioni annuali sono richieste per tutti i siti di
 impianti comprendenti una o più officine che hanno prodotto, trattato o consumato,
 durante uno qualsiasi dei tre anni civili precedenti o che, in base alle previsioni,
 produrranno, tratteranno o consumeranno durante il successivo anno civile oltre:
+
+98
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 a)
 
 1 kg di un composto chimico seguito dal segno «*» nella parte A della
@@ -5366,13 +5248,7 @@ prevista dopo la presentazione della dichiarazione annuale è dichiarata al più
 tardi cinque giorni prima del suo inizio.
 
 5. In linea generale, non sono richieste dichiarazioni a titolo del paragrafo 3 per le
-miscele che contengono solo una debole concentrazione di un composto della Tabel99
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-la 2. Tali dichiarazioni sono richieste, secondo le direttive, solo qualora si ritenga
+miscele che contengono solo una debole concentrazione di un composto della Tabella 2. Tali dichiarazioni sono richieste, secondo le direttive, solo qualora si ritenga
 che la facilità di ricuperare il composto della Tabella 2 dalla miscela e la sua massa
 totale costituiscano un rischio per l’oggetto ed il fine della presente Convenzione. Le
 summenzionate direttive saranno esaminate ed approvate dalla Conferenza, in conformità con l’Articolo VIII, paragrafo 21 i).
@@ -5411,13 +5287,18 @@ principali attività dell’officina;
 d)
 
 tipo d’officina:
-i) officina che produce, lavora o consuma il composto o i composti
-chimici della Tabella 2 che sono stati dichiarati;
+i) officina che produce, lavora o consuma il composto o i composti chimici della Tabella 2 che sono stati dichiarati;
 ii) officina specializzata in tali attività o officina polivalente;
+
+99
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 iii) officina nel quale vengono svolte altre attività per quanto riguarda il
 composto o i composti chimici della Tabella 2 che sono stati dichiarati
 – specificare, tra l’altro, la natura di tali altre attività (ad es., stoccaggio);
-
 e)
 
 capacità di produzione dell’officina per ciascun composto chimico della
@@ -5439,12 +5320,6 @@ trattandosi della dichiarazione iniziale: quantitativo totale prodotto, lavorato
 consumato, importato e riesportato dal sito di impianti durante ciascuno dei
 tre anni civili precedenti;
 
-100
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 c)
 
 trattandosi della dichiarazione annuale di attività pregresse: quantitativo totale prodotto, lavorato, consumato, importato ed esportato dal sito di impianti
@@ -5458,8 +5333,7 @@ durante il successivo anno civile, compresi i periodi di produzione, di lavorazi
 
 e)
 
-fini per i quali il composto chimico è stato o sarà prodotto, lavorato o
-consumato:
+fini per i quali il composto chimico è stato o sarà prodotto, lavorato o consumato:
 i) lavorazione e consumo in loco –specificare i tipi di composti chimici;
 ii) vendita o trasferimento sul territorio o a destinazione di ogni altro luogo
 posto sotto la giurisdizione o il controllo dello Stato Parte –precisare se
@@ -5468,8 +5342,8 @@ indicando, se possibile, i tipi di prodotti finali;
 iii) esportazione diretta –indicare gli Stati in questione; oppure
 iv) altri fini –precisare quali.
 
-Dichiarazione sulla produzione pregressa di composti chimici della Tabella 2
-a fini di armi chimiche
+Dichiarazione sulla produzione pregressa di composti chimici della Tabella 2 a fini
+di armi chimiche
 9. Non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti,
 ciascuno Stato Parte dovrà dichiarare tutti i siti comprendenti officine che hanno
 prodotto in qualunque momento dal 1° gennaio 1946, un composto chimico della
@@ -5478,8 +5352,14 @@ Tabella 2 a fini di armi chimiche.
 includere i seguenti dati:
 a)
 
+100
+
 denominazione del sito di impianti e nome del proprietario, della società o
 dell’impresa che lo gestisce;
+
+Conv. sulle armi chimiche
+
+0.515.08
 
 b)
 
@@ -5500,17 +5380,12 @@ ii) date di produzione del composto chimico e quantità prodotta;
 iii) luogo dove il composto chimico è stato consegnato ed il prodotto finale
 che è stato prodotto, se è noto.
 
-101
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 Informazioni da trasmettere agli Stati Parti
 11. Un elenco dei siti di impianti dichiarati in conformità con la presente Sezione
 nonché delle informazioni da fornire in conformità con i paragrafi 6, 7 a), 7 c),
 7 d) i), 7 d) iii), 8 a) e 10, saranno trasmessi dal Segretariato Tecnico a tutte le Parti
 che ne fanno domanda.
+
 B. Verifica
 Disposizioni generali
 12. La verifica prevista all’Articolo VI, paragrafo 4, sarà effettuata per mezzo di
@@ -5542,6 +5417,12 @@ L’ammontare stanziato sarà successivamente riesaminato sulla base dell’espe
 acquisita.
 14. Il Segretariato Tecnico effettua le ispezioni iniziali e le ispezioni successive in
 conformità con i paragrafi 15–22.
+101
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Obiettivi dell’ispezione
 15. In linea generale, l’ispezione ha come scopo di verificare che le attività dei siti
 di impianti siano conformi agli obblighi derivanti dalla presente Convenzione e
@@ -5562,12 +5443,6 @@ c)
 
 che i composti chimici della tabella 2 non siano deviati per attività vietate
 dalla presente Convenzione.
-
-102
-
-Conv. sulle armi chimiche
-
-0.515.08
 
 Ispezioni iniziali
 16. Ciascun sito d’impianti da ispezionare conformemente al paragrafo 12 dovrà
@@ -5610,6 +5485,12 @@ e)
 potenziale capacità degli impianti per iniziare la produzione, lo stoccaggio e
 la carica di composti chimici tossici nel sito ispezionato e possibilità di conversione a tal fine.
 
+102
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 Ispezioni
 19. Dopo l’ispezione iniziale, ciascun sito di impianti da ispezionare, in conformità
 con il paragrafo 12 sarà oggetto di ulteriori ispezioni.
@@ -5624,13 +5505,6 @@ che non sia possibile prevedere esattamente quando l’ispezione avverrà.
 22. Nessun sito di impianti potrà essere oggetto di più di due ispezioni per un anno
 civile ai sensi della presente sezione. Tuttavia, tale disposizione non limita il numero
 di ispezioni effettuate in conformità all’Articolo IX.
-
-103
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 Procedure di ispezione
 23. Oltre alle direttive convenute, saranno applicabili altre disposizioni pertinenti
 del presente Annesso e dell’Annesso sulla Confidenzialità, nonché i paragrafi 24–30
@@ -5656,13 +5530,17 @@ compaiano composti chimici non dichiarati.
 28. Le zone da ispezionare possono includere:
 a)
 
-zone dove sono consegnate o immagazzinate materie di base chimiche
-(reagenti);
+zone dove sono consegnate o immagazzinate materie di base chimiche (reagenti);
 
 b)
 
 zone dove i reagenti chimici sono manipolati prima di essere introdotti nei
 reattori;
+103
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 c)
 
@@ -5691,17 +5569,12 @@ h)
 l’equipaggiamento e le zone per l’eliminazione dei composti chimici non
 conformi.
 
-104
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 29. La durata dell’ispezione non è superiore a 96 ore; tuttavia la squadra ispettiva e
 lo Stato Parte ispezionato possono decidere di comune accordo di prolungarla.
 Notifica delle ispezioni
 30. Il Segretariato Tecnico notifica l’ispezione allo Stato Parte almeno 48 ore prima
 dell’arrivo della squadra ispettiva sul sito di impianti da ispezionare.
+
 C. Trasferimenti a Stati che non sono Parti alla presente Convenzione
 31. I composti chimici della Tabella 2 possono essere trasferiti solo a Stati Parti o
 essere ricevuti solo da tali Stati. Quest’obbligo diviene effettivo tre anni dopo l’entrata in vigore della presente Convenzione.
@@ -5730,11 +5603,17 @@ e)
 
 nome(i) e indirizzo(i) dell’utilizzatore(i) finale(i).
 
+104
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 Parte VIII
-Attività non proibite dalla Convenzione svolte in conformità
-con l’Articolo VI
-Regime applicabile ai composti chimici della Tabella 3
-ed agli impianti connessi a tali prodotti
+Attività non proibite dalla Convenzione svolte in conformità con
+l’Articolo VI
+Regime applicabile ai composti chimici della Tabella 3 ed agli impianti
+connessi a tali prodotti
 A. Dichiarazioni
 Dichiarazioni di dati nazionali globali
 1. Le dichiarazioni iniziali e le dichiarazioni annuali che devono essere presentate
@@ -5747,12 +5626,8 @@ interessati.
 a)
 
 le dichiarazioni iniziali di cui al paragrafo 1, non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti;
-105
 
-0.515.08
 b)
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 a decorrere dall’anno civile successivo le dichiarazioni annuali non oltre
 90 giorni dopo la fine dell’anno civile precedente.
@@ -5775,8 +5650,7 @@ pregresse, non oltre 90 giorni dopo la fine del precedente anno civile;
 
 c)
 
-le dichiarazioni annuali sulle attività previste, non oltre 60 giorni prima
-dell’inizio dell’anno civile successivo. Ogni attività supplementare di questo
+le dichiarazioni annuali sulle attività previste, non oltre 60 giorni prima dell’inizio dell’anno civile successivo. Ogni attività supplementare di questo
 tipo, prevista dopo la presentazione della dichiarazione annuale, sarà
 dichiarata almeno cinque giorni prima del suo inizio.
 
@@ -5787,6 +5661,12 @@ nei casi in cui si ritenga che la facilità di ricupero del composto chimico del
 fine della presente Convenzione. Queste direttive saranno considerate ed approvate
 dalla Conferenza secondo l’Articolo VIII, paragrafo 21 i).
 6. Le dichiarazioni relative ad un sito di impianto, presentate ai sensi del paragrafo 3, devono contenere le seguenti informazioni:
+105
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 a)
 
 nome del sito di impianti e nome del proprietario, della società o dell’impresa che lo gestisce;
@@ -5819,12 +5699,6 @@ le sue principali attività.
 8. Le dichiarazioni di un sito di impianti in conformità al paragrafo 3 dovranno
 altresì includere le seguenti informazioni su ciascun composto chimico della Tabella
 3 prodotto in quantità superiori alla soglia stabilita nella dichiarazione:
-106
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 a)
 
 denominazione chimica, denominazione comune o commerciale utilizzata
@@ -5842,8 +5716,8 @@ c)
 
 fini per i quali il composto chimico è stato o sarà prodotto.
 
-Dichiarazione di produzione pregressa di composti chimici della Tabella 3
-per armi chimiche
+Dichiarazione di produzione pregressa di composti chimici della Tabella 3 per armi
+chimiche
 9. Non oltre 30 giorni dopo l’entrata in vigore della Convenzione nei suoi confronti,
 ciascuno Stato Parte dichiara tutti i siti di impianti comprendenti officine che hanno
 in qualsiasi momento, a decorrere dal 1° gennaio 1946, prodotto composti chimici
@@ -5867,37 +5741,37 @@ specifiche stabilite al paragrafo 9, devono essere fornite le stesse informazion
 d)
 
 per ciascun composto chimico della Tabella 3 prodotto per armi chimiche:
-i) a) denominazione chimica, denominazione comune o commerciale
+
+106
+
+Conv. sulle armi chimiche
+
+0.515.08
+
+i)
+
+a) denominazione chimica, denominazione comune o commerciale
 utilizzata nel sito di impianti per scopi di produzione di armi chimiche,
-formula di struttura e numero di registro del Chemical Abstracts
-Service, se attribuito;
+formula di struttura e numero di registro del Chemical Abstracts Service, se attribuito;
 ii) date di produzione del composto chimico e quantitativo prodotto;
 iii) luogo dove il composto chimico è stato consegnato ed il composto finale è stato prodotto, se è noto.
-
 Informazioni da trasmettere agli Stati Parti
 11. Un elenco dei siti di impianti dichiarati in virtù della presente sezione, nonché le
 informazioni fornite in conformità con i paragrafi 6, 7 a), 7 c), 8 a) e 10 dovrà essere
 trasmesso dal Segretariato Tecnico agli Stati Parti che ne fanno richiesta.
+
 B. Verifica
 Disposizioni generali
 12. Le verifiche previste al paragrafo 5 dell’Articolo VI saranno effettuate mediante
 ispezioni in loco nei siti di impianti dichiarati che hanno prodotto globalmente, nel
 corso dell’anno civile precedente, o che si prevede producano nel successivo anno
-107
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 civile, oltre 200 tonnellate di composti chimici della Tabella 3, oltrepassando il
 limite di 30 tonnellate stabilito nella dichiarazione.
 13. Il bilancio-programma dell’Organizzazione che sarà adottato dalla Conferenza
 in conformità all’Articolo VIII, paragrafo 21 a), comprende, sotto due voci distinte,
 un programma ed un bilancio preventivo per le verifiche in base alla presente sezione ed in considerazione della Parte VII, paragrafo 13 del presente Annesso.
 14. In virtù della presente sezione il Segretariato Tecnico sceglierà a caso i siti di
-impianti da ispezionare utilizzando meccanismi appropriati, in particolare
-programmi informatici specialmente progettati, sulla base dei seguenti fattori di
-valutazione:
+impianti da ispezionare utilizzando meccanismi appropriati, in particolare programmi informatici specialmente progettati, sulla base dei seguenti fattori di valutazione:
 a)
 
 equa ripartizione geografica delle ispezioni;
@@ -5917,10 +5791,15 @@ numero combinato di ispezioni non dovrà essere superiore a tre, al 5% del numer
 totale dei siti di impianti dichiarati da uno Stato Parte in conformità sia alla presente
 Parte sia alla Parte XI del presente Annesso, oppure a 20 ispezioni, a seconda di
 quale è inferiore.
+107
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Finalità dell’ispezione
 17. Nei siti di impianti dichiarati in conformità alla Sezione A, lo scopo generale
-delle ispezioni sarà di verificare che le attività concordano con le informazioni
-fornite nelle dichiarazioni. In particolare le ispezioni dovranno accertare l’assenza di
+delle ispezioni sarà di verificare che le attività concordano con le informazioni fornite nelle dichiarazioni. In particolare le ispezioni dovranno accertare l’assenza di
 qualsiasi composto chimico della Tabella 1, in particolare della produzione di tale
 prodotto, salvo se ciò è conforme alle disposizioni della Parte VI del presente
 Annesso.
@@ -5931,17 +5810,10 @@ altre disposizioni pertinenti del presente Annesso e dell’Annesso sulla Confid
 ne faccia richiesta.
 20. L’ispezione verterà sull’officina/officine connessa/e a un composto chimico
 della Tabella 3, all’interno del sito di impianti dichiarato. Se la squadra ispettiva, in
-conformità con la Parte II, paragrafo 51 del presente Annesso, chiede di avere acces108
-
-Conv. sulle armi chimiche
-
-0.515.08
-
-so ad altre parti del sito di impianti, al fine di chiarire eventuali ambiguità, la portata
+conformità con la Parte II, paragrafo 51 del presente Annesso, chiede di avere accesso ad altre parti del sito di impianti, al fine di chiarire eventuali ambiguità, la portata
 dell’accesso a tali parti sarà determinata di comune accordo tra la squadra e lo Stato
 Parte ispezionato.
-21. La squadra ispettiva può avere accesso alle rilevazioni qualora ritenga, di comune accordo con lo Stato Parte ispezionato, che tale accesso agevolerebbe il
-conseguimento delle finalità dell’ispezione.
+21. La squadra ispettiva può avere accesso alle rilevazioni qualora ritenga, di comune accordo con lo Stato Parte ispezionato, che tale accesso agevolerebbe il conseguimento delle finalità dell’ispezione.
 22. Saranno prelevati campioni ed effettuate analisi in loco al fine di verificare che
 non compaiano composti chimici non dichiarati. Qualora le ambiguità perdurassero,
 i campioni potranno essere analizzati in un laboratorio designato esterno al sito,
@@ -5979,7 +5851,13 @@ g)
 
 l’equipaggiamento e le zone per la gestione dei detriti e degli effluenti;
 
+108
+
+Conv. sulle armi chimiche
+
 h)
+
+0.515.08
 
 l’equipaggiamento e le zone per l’eliminazione dei composti chimici non
 conformi.
@@ -5989,6 +5867,7 @@ lo Stato Parte ispezionato possono decidere di comune accordo di prolungarlo.
 Notifica delle ispezioni
 25. Il Segretariato Tecnico notifica l’ispezione allo Stato Parte almeno 120 ore
 prima dell’arrivo della squadra ispettiva sul sito d’impianto da ispezionare.
+
 C. Trasferimenti a Stati che non sono Parti alla presente Convenzione
 26. Nel trasferire i composti chimici della Tabella 3 a Stati che non sono Parti alla
 presente Convenzione, ciascuno Stato Parte adotterà i necessari provvedimenti per
@@ -6002,11 +5881,6 @@ che essi saranno utilizzati solo per scopi non proibiti dalla Convenzione;
 b)
 
 che essi non saranno nuovamente trasferiti;
-109
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 c)
 
@@ -6024,8 +5898,8 @@ nome(i) e indirizzo(i) dell’utilizzatore(i) finale(i).
 prenderà in considerazione la necessità di stabilire altre misure relative ai trasferimenti dei composti chimici della Tabella 3 a Stati non Parti alla presente Convenzione.
 
 Parte IX
-Attività non interdette dalla Convenzione svolte in conformità
-con l’Articolo VI
+Attività non interdette dalla Convenzione svolte in conformità con
+l’Articolo VI
 Regime applicabile agli altri impianti di produzione di composti chimici
 A. Dichiarazioni
 Lista di altri impianti di produzione di composti chimici
@@ -6033,8 +5907,7 @@ Lista di altri impianti di produzione di composti chimici
 all’Articolo VI paragrafo 7 comprende una lista di tutti i siti di impianti che:
 a)
 
-nel corso dell’anno civile precedente hanno prodotto in sintesi oltre 200
-tonnellate di composti chimici organici definiti, non iscritti in una Tabella;
+nel corso dell’anno civile precedente hanno prodotto in sintesi oltre 200 tonnellate di composti chimici organici definiti, non iscritti in una Tabella;
 
 b)
 
@@ -6042,6 +5915,12 @@ comprendono una o più officine le quali, nel corso dell’anno civile precedent
 chimico organico definito non iscritto ad una tabella, contenente gli elementi
 fosforo, zolfo o fluoro (in appresso denominati «impianti PSF» e «composti
 chimici PSF»).
+
+109
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 2. La lista degli altri impianti di produzione di composti chimici da presentare in
 conformità con le disposizioni del paragrafo 1 non comprende i siti di impianti che
@@ -6066,13 +5945,7 @@ c)
 
 le sue principali attività;
 
-110
-
-Conv. sulle armi chimiche
-
 d)
-
-0.515.08
 
 numero approssimativo delle officine nel sito che producono i composti
 chimici così come specificati al paragrafo 1.
@@ -6087,13 +5960,19 @@ composti chimici PSF prodotti da ciascuna officina PSF nel corso dell’anno civ
 precedente espresso secondo le seguenti serie: meno di 200 tonnellate, da 200 a 1000
 tonnellate, da 1000 a 10i000 tonnellate e oltre 10 000 tonnellate.
 Assistenza da parte del Segretariato Tecnico
-7. Se uno Stato Parte, per motivi amministrativi, ritiene opportuno di chiedere assistenza per compilare la sua lista degli altri impianti di produzione di composti
-chimici in conformità con il paragrafo 1, al Segretariato Tecnico potrà essere richiesto di fornire tale assistenza. Eventuali dubbi relativi alla completezza della lista
-saranno risolti per mezzo di consultazioni tra lo Stato Parte ed il Segretariato Tecnico.
+7. Se uno Stato Parte, per motivi amministrativi, ritiene opportuno di chiedere assistenza per compilare la sua lista degli altri impianti di produzione di composti chimici in conformità con il paragrafo 1, al Segretariato Tecnico potrà essere richiesto
+di fornire tale assistenza. Eventuali dubbi relativi alla completezza della lista saranno
+risolti per mezzo di consultazioni tra lo Stato Parte ed il Segretariato Tecnico.
 Informazioni agli Stati Parti
 8. Le liste di altri impianti di produzione chimica presentati in conformità con il
-paragrafo 1, comprese le informazioni fornite secondo il paragrafo 4, saranno
-trasmesse dal Segretariato Tecnico agli Stati Parti dietro richiesta.
+paragrafo 1, comprese le informazioni fornite secondo il paragrafo 4, saranno trasmesse dal Segretariato Tecnico agli Stati Parti dietro richiesta.
+
+110
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 B. Verifica
 Disposizioni generali
 9. Fatte salve le disposizioni della Sezione C, la verifica prevista al paragrafo 6
@@ -6117,11 +5996,6 @@ di valutazione:
 a)
 
 equa ripartizione geografica delle ispezioni;
-111
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 b)
 
@@ -6146,6 +6020,13 @@ Finalità dell’ispezione
 14. Nei siti di impianti enumerati alla Sezione A, lo scopo generale delle ispezioni
 sarà di verificare che le attività concordino con le informazioni fornite nelle dichiarazioni. In particolare le ispezioni dovranno accertare l’assenza di qualsiasi composto chimico della Tabella 1, in particolare la produzione di tale prodotto, salvo se ciò
 è conforme alle disposizioni della Parte VI del presente Annesso.
+
+111
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 Procedure d’ispezione
 15. Oltre alle direttive convenute, saranno applicate altre disposizioni pertinenti del
 presente Annesso e dell’Annesso sulla Confidenzialità, paragrafi 16 a 20 in
@@ -6166,12 +6047,6 @@ ispezionato.
 comune accordo con lo Stato Parte ispezionato, che ciò agevolerebbe il conseguimento delle finalità dell’ispezione.
 19. Saranno prelevati campioni ed effettuate analisi in loco al fine di verificare che
 non compaiano composti chimici non dichiarati. Qualora le ambiguità perdurassero,
-112
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 i campioni potranno essere analizzati in un laboratorio designato esterno al sito,
 sotto riserva dell’accordo dello Stato Parte ispezionato.
 20. Il periodo d’ispezione non sarà superiore a 24 ore; tuttavia la squadra ispettiva e
@@ -6179,6 +6054,7 @@ lo Stato Parte ispezionato possono decidere di comune accordo di prolungarlo.
 Notifica delle ispezioni
 21. Il Segretariato Tecnico notifica l’ispezione allo Stato Parte almeno 120 ore
 prima dell’arrivo della squadra ispettiva sul sito di impianti da ispezionare.
+
 C. Attuazione ed esame della Sezione B
 Attuazione
 22. L’attuazione della Sezione B avrà inizio all’inizio del quarto anno dopo l’entrata
@@ -6192,6 +6068,13 @@ delle Parti VII e VIII del presente Annesso nonché della Sezione A di questa Pa
 24. Nella sua sessione regolare nel terzo anno dopo l’entrata in vigore della presente
 Convenzione, la Conferenza, in base al rapporto del Direttore Generale, potrà altresì
 decidere riguardo alla ripartizione delle risorse disponibili per la verifica in base alla
+
+112
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 Sezione B, tra «officine PSF» ed altri impianti di produzione di composti chimici.
 Diversamente, la ripartizione sarà affidata alle cure del Segretariato Tecnico e sarà
 aggiunta ai fattori di valutazione di cui al paragrafo 11.
@@ -6206,12 +6089,6 @@ regime di verifica applicabile all’industria chimica (Art. VI, Parti VII a IX 
 presente Annesso) ed alla luce dell’esperienza acquisita. La Conferenza formulerà
 successivamente delle raccomandazioni al fine di migliorare l’efficacia del regime di
 verifica.
-
-113
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Parte X
 Ispezioni su sfida effettuate in conformità con l’Articolo IX
@@ -6232,15 +6109,22 @@ ispettiva e seleziona i membri in considerazione delle circostanze di una determ
 richiesta. Il numero di persone che compongono la squadra ispettiva è limitato al
 minimo necessario ad una corretta esecuzione del mandato ispettivo. Nessun cittadino dello Stato Parte richiedente o dello Stato Parte ispezionato può essere membro
 della squadra ispettiva.
+
+113
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 B. Attività precedenti l’ispezione
 3. Prima di presentare una richiesta d’ispezione su sfida, lo Stato Parte può cercare
 di ottenere dal Direttore Generale la conferma che il Segretariato Tecnico è in grado
 di dare un seguito immediato a questa richiesta. Se il Direttore Generale non può
 fornire immediatamente tale conferma, lo farà il prima possibile, secondo l’ordine
-delle richieste da confermare. Inoltre egli informerà lo Stato Parte di quando sia
-presumibilmente possibile dare un seguito immediato alla richiesta d’ispezione.
-Qualora il Direttore Generale concluda che non è più possibile dar seguito in tempo
-debito alle richieste, esso potrà chiedere al Consiglio Esecutivo di adottare i provvedimenti richiesti per evitare che tali difficoltà si ripropongano in avvenire.
+delle richieste da confermare. Inoltre egli informerà lo Stato Parte di quando sia presumibilmente possibile dare un seguito immediato alla richiesta d’ispezione. Qualora
+il Direttore Generale concluda che non è più possibile dar seguito in tempo debito
+alle richieste, esso potrà chiedere al Consiglio Esecutivo di adottare i provvedimenti
+richiesti per evitare che tali difficoltà si ripropongano in avvenire.
 Notifica
 4. La richiesta d’ispezione su sfida da presentare al Consiglio Esecutivo ed al Direttore Generale deve contenere almeno i seguenti elementi:
 a)
@@ -6257,25 +6141,16 @@ dimensione del sito d’ispezione e tipo del sito;
 
 d)
 
-motivo dei dubbi riguardo ad un’eventuale inosservanza della presente
-Convenzione, compresi chiarimenti sulle disposizioni pertinenti della
-presente Convenzione che sono oggetto di dubbi, e sulla natura e le circo-
+motivo dei dubbi riguardo ad un’eventuale inosservanza della presente Convenzione, compresi chiarimenti sulle disposizioni pertinenti della presente
+Convenzione che sono oggetto di dubbi, e sulla natura e le circostanze dell’eventuale inosservanza della Convenzione, nonché ogni informazione pertinente sull’origine dei dubbi;
 
-114
-
-Conv. sulle armi chimiche
-
-0.515.08
-
-stanze dell’eventuale inosservanza della Convenzione, nonché ogni informazione pertinente sull’origine dei dubbi;
 e)
 
 nome dell’osservatore dello Stato Parte richiedente.
 
 Lo Stato Parte richiedente può sottoporre ogni informazione supplementare che
 ritenga necessaria.
-5. Il Direttore Generale, entro un’ora dal ricevimento della richiesta, ne accusa
-ricevuta allo Stato Parte.
+5. Il Direttore Generale, entro un’ora dal ricevimento della richiesta, ne accusa ricevuta allo Stato Parte.
 6. Lo Stato Parte richiedente notificherà in tempo debito al Direttore Generale
 l’ubicazione del sito d’ispezione affinché il Direttore Generale possa trasmettere
 questa informazione allo Stato Parte ispezionato almeno 12 ore prima dell’arrivo
@@ -6294,14 +6169,19 @@ b)
 
 non attraversa nessuna recinzione di sicurezza esistente;
 
+114
+
+Conv. sulle armi chimiche
+
 c)
+
+0.515.08
 
 passa ad una distanza di almeno 10 metri all’esterno di tutte le recinzioni di
 sicurezza esistenti che lo Stato Parte richiedente intende includere nel perimetro richiesto.
 
 9. Se il perimetro richiesto non è conforme alle specifiche del paragrafo 8, la squadra ispettiva lo traccerà nuovamente in maniera tale che sia conforme.
-10. Il Direttore Generale informa il Consiglio Esecutivo del luogo del sito d’ispezione così come specificato in conformità al paragrafo 7, almeno 12 ore prima
-dell’arrivo previsto della squadra ispettiva al punto d’entrata.
+10. Il Direttore Generale informa il Consiglio Esecutivo del luogo del sito d’ispezione così come specificato in conformità al paragrafo 7, almeno 12 ore prima dell’arrivo previsto della squadra ispettiva al punto d’entrata.
 11. Nell’informare il Consiglio Esecutivo, in conformità con il paragrafo 10, il
 Direttore Generale trasmette contestualmente allo Stato Parte ispezionato la richiesta
 ispettiva, compresa l’indicazione dell’ubicazione del sito d’ispezione, così come
@@ -6311,21 +6191,12 @@ ispezionato riguardo al suo mandato ispettivo.
 Entrata sul territorio dello Stato Parte ispezionato o dello Stato ospite
 13. In attuazione dei paragrafi 13–18 dell’Articolo IX, il Direttore Generale, dopo
 che è stata ricevuta una richiesta d’ispezione, invia il prima possibile una squadra
-ispettiva. La squadra ispettiva arriverà nel luogo d’ingresso specificato nella richie-
-
-115
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-sta nei tempi più brevi possibili, compatibilmente con le disposizioni dei paragrafi 10 e 11.
+ispettiva. La squadra ispettiva arriverà nel luogo d’ingresso specificato nella richiesta nei tempi più brevi possibili, compatibilmente con le disposizioni dei paragrafi 10 e 11.
 14. Se il perimetro richiesto è accettabile per lo Stato Parte ispezionato, esso sarà
 designato come perimetro finale il prima possibile, ma in ogni caso non oltre 24 ore
 dopo l’arrivo della squadra ispettiva nel punto d’entrata. Lo Stato Parte ispezionato
 provvederà al trasporto della squadra ispettiva nel perimetro finale del sito d’ispezione. Se lo Stato Parte ispezionato lo ritiene necessario, il trasporto della squadra
-ispettiva può avere inizio già 12 ore prima dello scadere del termine fissato nel
-presente paragrafo per la designazione del perimetro finale. In ogni caso il trasporto
+ispettiva può avere inizio già 12 ore prima dello scadere del termine fissato nel presente paragrafo per la designazione del perimetro finale. In ogni caso il trasporto
 della squadra ispettiva dovrà essere terminato al massimo 36 ore dopo l’arrivo della
 squadra nel luogo d’ingresso.
 15. Le procedure previste ai capoversi a) e b) si applicano a tutti gli impianti dichiarati. (Ai fini della presente Parte, per «impianto dichiarato» si intendono tutti gli
@@ -6339,7 +6210,12 @@ quest’ultimo, il perimetro dichiarato è considerato come essendo il perimetro
 finale. Questo può tuttavia, con l’accordo dello Stato Parte ispezionato, essere ridotto al fine di corrispondere al perimetro richiesto dallo Stato Parte
 rchiedente;
 
+115
+
+0.515.08
 b)
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 lo Stato Parte ispezionato provvede al trasporto della squadra ispettiva sul
 perimetro finale non appena ciò è fattibile, accertandosi in tutti i casi che la
@@ -6364,13 +6240,7 @@ b)
 
 un perimetro alternativo che sia ad una distanza breve ed uniforme dal perimetro richiesto;
 
-116
-
-Conv. sulle armi chimiche
-
 c)
-
-0.515.08
 
 che almeno una parte del perimetro richiesto sia visibile dal perimetro alternativo.
 
@@ -6389,6 +6259,13 @@ d’ingresso.
 20. All’attivo sul luogo, lo Stato Parte ispezionato dovrà senza indugio autorizzare
 alla squadra ispettiva l’accesso al perimetro alternativo in vista di agevolare i negoziati e l’accordo sul perimetro finale, nonché l’accesso all’interno del perimetro
 finale.
+
+116
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 21. In mancanza di un accordo nelle 72 ore successive all’arrivo della squadra
 ispettiva sui luoghi, il perimetro alternativo viene designato come perimetro finale.
 Verifica del luogo
@@ -6400,23 +6277,13 @@ punti di riferimento locali identificati in base alle mappe. Lo Stato Parte ispe
 aiuterà la squadra ispettiva in questo compito.
 Chiusura del sito, sorveglianza delle uscite
 23. Non oltre 12 ore dall’arrivo della squadra ispettiva al luogo d’ingresso, lo Stato
-Parte ispezionato provvede a raccogliere informazioni di fatto su ogni uscita di
-veicoli da tutti i punti del perimetro richiesto, attraverso i quali i mezzi di trasporto
-terrestre, aereo, fluviale o marittimo possono uscire dal sito. Lo Stato Parte fornisce
+Parte ispezionato provvede a raccogliere informazioni di fatto su ogni uscita di veicoli da tutti i punti del perimetro richiesto, attraverso i quali i mezzi di trasporto terrestre, aereo, fluviale o marittimo possono uscire dal sito. Lo Stato Parte fornisce
 questi dati alla squadra ispettiva all’arrivo di quest’ultima nel perimetro alternativo o
 nel perimetro finale, a seconda di quale sia il primo raggiunto.
 24. Lo Stato Parte ispezionato può adempiere a tale obbligo fornendo informazioni
 di fatto, come registri del traffico, fotografie, video registrazioni o dati raccolti con
 la strumentazione per la raccolta di prove chimiche fornita dalla squadra ispettiva
-per sorvegliare il movimento delle uscite. Alternativamente lo Stato Parte ispezio-
-
-117
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
-nato può anche autorizzare uno o più membri della squadra ispettiva a compilare per
+per sorvegliare il movimento delle uscite. Alternativamente lo Stato Parte ispezionato può anche autorizzare uno o più membri della squadra ispettiva a compilare per
 conto proprio registri di traffico, a scattare fotografie, effettuare video registrazioni
 del traffico d’uscita o utilizzare strumentazioni per la raccolta di prove chimiche,
 nonché esercitare ogni altra attività convenuta tra lo Stato Parte ispezionato e la
@@ -6430,8 +6297,7 @@ compilazione di registri del traffico, riprese fotografiche e video-registrazion
 ha diritto di recarsi, sotto scorta, in ogni altro luogo del perimetro per controllare che
 non vi siano altre attività di uscita.
 27. Procedure addizionali per la sorveglianza delle attività d’uscita stabilite di
-comune accordo tra la squadra ispettiva e lo Stato Parte ispezionato possono
-comprendere, tra l’altro:
+comune accordo tra la squadra ispettiva e lo Stato Parte ispezionato possono comprendere, tra l’altro:
 a)
 
 uso di sensori;
@@ -6444,9 +6310,13 @@ c)
 
 analisi di campioni.
 
-28. Tutte le attività di chiusura del sito e di sorveglianza delle uscite dovranno svolgersi all’interno di una striscia che circonda il perimetro dall’esterno, la cui
-larghezza misurata verso l’esterno a partire dal perimetro non deve superare 50
-metri.
+117
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
+28. Tutte le attività di chiusura del sito e di sorveglianza delle uscite dovranno svolgersi all’interno di una striscia che circonda il perimetro dall’esterno, la cui larghezza misurata verso l’esterno a partire dal perimetro non deve superare 50 metri.
 29. La squadra ispettiva ha diritto d’ispezionare, attenendosi alle disposizioni relative all’accesso regolamentato, i veicoli che escono dal sito; lo Stato Parte ispezionato farà ogni ragionevole sforzo per dimostrare alla squadra ispettiva che un veicolo, sottoposto ad ispezione e a cui la squadra ispettiva non è autorizzata ad avere
 accesso, non è utilizzato per scopi connessi ai dubbi espressi nella richiesta ispettiva
 di una presunta inosservanza della Convenzione.
@@ -6454,18 +6324,11 @@ di una presunta inosservanza della Convenzione.
 lo sono il personale ed i veicoli privati che trasportano passeggeri che escono dal
 sito.
 31. L’attuazione delle summenzionate procedure potrà continuare per tutta la durata
-dell’ispezione, ma non dovrà intralciare o ritardare in maniera irragionevole il
-normale funzionamento degli impianti.
+dell’ispezione, ma non dovrà intralciare o ritardare in maniera irragionevole il normale funzionamento degli impianti.
 Colloquio informativo pre-ispezione e piano d’ispezione
 32. Al fine di agevolare lo sviluppo di un piano d’ispezione, lo Stato Parte ispezionato organizzerà, prima dell’accesso, un colloquio informativo per la squadra ispettiva, sulle questioni di sicurezza e di logistica.
 33. Il colloquio informativo pre-ispezione si svolgerà in conformità con la Parte II,
 paragrafo 37 del presente Annesso. Durante il colloquio informativo pre-ispezione,
-118
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 lo Stato Parte ispezionato potrà indicare alla squadra ispettiva la strumentazione, la
 documentazione e le zone che considera come più delicate e non connesse allo scopo
 dell’ispezione su sfida. Inoltre, il personale responsabile del sito informerà la
@@ -6486,6 +6349,13 @@ Attività nel perimetro
 35. Al suo arrivo nel perimetro finale o nel perimetro alternativo, a seconda di quale
 sia il primo raggiunto, la squadra ispettiva ha diritto di iniziare immediatamente attività perimetrali in conformità con le procedure esposte nella presente sezione e di
 proseguire queste attività fino al completamento dell’ispezione su sfida.
+
+118
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 36. Nel quadro delle attività da svolgere nel perimetro, la squadra ispettiva ha
 diritto:
 a)
@@ -6508,16 +6378,11 @@ costeggiante l’esterno del perimetro e la cui larghezza, misurata a partire da
 ispettiva può altresì avere accesso ad ogni edificio o struttura situati all’interno della
 striscia che circonda il perimetro. Tutto il monitoraggio direzionale sarà orientato
 verso l’interno. Per gli impianti dichiarati, questa striscia può essere situata, a discrezione dello Stato Parte ispezionato, all’interno, all’esterno o sui due lati del perimetro dichiarato.
+
 C. Svolgimento delle ispezioni
 Regole generali
 38. Lo Stato Parte ispezionato autorizza l’accesso all’interno del perimetro richiesto, nonché del perimetro finale se quest’ultimo è diverso dal primo. Esso negozia
 con la squadra ispettiva la portata e la natura dell’accesso in uno o più luoghi situati
-119
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 all’interno di tali perimetri, in conformità con le disposizioni relative all’accesso
 regolamentato.
 39. Lo Stato Parte ispezionato autorizza l’accesso all’interno del perimetro richiesto
@@ -6534,6 +6399,13 @@ presente paragrafo non possono essere invocate dallo Stato Parte ispezionato per
 dissimulare un inadempimento del suo obbligo di non intraprendere attività interdette dalla presente Convenzione.
 42. Se l’accesso fornito dallo Stato Parte ispezionato a luoghi, attività o informazioni non è completo, lo Stato Parte ispezionato avrà l’obbligo di fare ogni ragionevole sforzo per fornire mezzi alternativi in vista di chiarire i dubbi riguardo
 all’eventuale inosservanza della Convenzione che ha originato l’ispezione su sfida.
+
+119
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 43. All’arrivo nel perimetro finale degli impianti dichiarati, in conformità con gli
 Articoli IV, V e VI, l’accesso sarà autorizzato dopo il colloquio informativo che
 precede l’ispezione ed il dibattito del piano d’ispezione, limitati al minimo
@@ -6556,19 +6428,10 @@ con la minore intrusione possibile, compatibilmente con il compimento effettivo 
 tempestivo della sua missione. Ogni volta che ciò sia possibile essa comincerà con
 seguire le procedure meno invadenti che ritiene accettabili, riservando di passare a
 procedure più invadenti qualora lo ritenga necessario.
-
-120
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 Accesso regolamentato
 46. La squadra ispettiva prende in considerazione suggerimenti di modifiche da
 apportare al piano d’ispezione e proposte eventualmente formulate dallo Stato Parte
-ispezionato, in qualsiasi fase dell’ispezione, compreso il colloquio informativo
-pre-ispezione, per garantire la protezione di strumentazioni, informazioni o zone
-sensibili non connesse alle armi chimiche.
+ispezionato, in qualsiasi fase dell’ispezione, compreso il colloquio informativo preispezione, per garantire la protezione di strumentazioni, informazioni o zone sensibili non connesse alle armi chimiche.
 47. Lo Stato Parte ispezionato indica i punti di entrata e di uscita del perimetro da
 utilizzare come punti di accesso. La squadra ispettiva e lo Stato Parte ispezionato
 negozieranno: la portata dell’accesso in ogni determinato luogo o luoghi all’interno
@@ -6590,6 +6453,12 @@ la copertura di pannelli di esposizione, stock e attrezzature sensibili;
 c)
 
 la copertura di parti di attrezzature delicate, come calcolatori o sistemi elettronici;
+
+120
+
+Conv. sulle armi chimiche
+
+0.515.08
 
 d)
 
@@ -6616,13 +6485,6 @@ dimostrare alla squadra ispettiva che ogni oggetto, edificio, struttura, conteni
 veicolo, cui la squadra ispettiva non ha avuto pienamente accesso o che è stato protetto in conformità con le disposizioni del paragrafo 48, non è utilizzato per finalità
 connesse con dubbi espressi nella richiesta ispettiva riguardo ad una eventuale inosservanza della Convenzione.
 50. Ciò potrà essere compiuto, tra l’altro – previa rimozione parziale di un copertone o di un rivestimento di protezione dall’ambiente esterno, secondo la convenienza dello Stato Parte ispezionato – per mezzo di un’ispezione visiva, dall’ingresso, dell’interno di uno spazio chiuso, o con altri metodi.
-
-121
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 51. Le seguenti disposizioni si applicano agli impianti dichiarati in conformità con
 gli articoli IV, V e VI:
 a)
@@ -6638,9 +6500,7 @@ stabiliti in attuazione della presente Convenzione;
 
 c)
 
-ogni accesso più ampio di quello concesso per le ispezioni intraprese in
-conformità con gli Articoli IV, V e VI è regolamentato dalle procedure
-enunciate nella presente sezione.
+ogni accesso più ampio di quello concesso per le ispezioni intraprese in conformità con gli Articoli IV, V e VI è regolamentato dalle procedure enunciate nella presente sezione.
 
 52. Le seguenti disposizioni si applicano agli impianti dichiarati in conformità con il
 paragrafo 1 d) dell’Articolo III. Se lo Stato Parte ispezionato, in base alle procedure
@@ -6650,6 +6510,13 @@ scopi connessi ad eventuali dubbi sull’inosservanza della Convenzione, espress
 nella richiesta ispettiva.
 Osservatore
 53. In conformità con le disposizioni dell’Articolo IX, paragrafo 12, sulla partecipazione di un osservatore all’ispezione su sfida, lo Stato Parte richiedente si metterà
+
+121
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 in collegamento con il Segretariato Tecnico per coordinare l’arrivo dell’osservatore
 nello stesso luogo d’ingresso della squadra ispettiva, entro un periodo di tempo
 ragionevole dall’arrivo della squadra ispettiva.
@@ -6667,16 +6534,10 @@ adotta i provvedimenti richiesti per fornire all’osservatore i servizi necessa
 mezzi di comunicazione, servizi d’interpretazione, mezzi di trasporto, uffici, alloggi,
 vitto e cure mediche. Tutte le spese di soggiorno dell’osservatore sul territorio dello
 Stato Parte ispezionato o dello Stato ospite sono a carico dello Stato Parte richiedente.
-
-122
-
-Conv. sulle armi chimiche
-
-0.515.08
-
 Durata dell’ispezione
 57. Il periodo d’ispezione non supera 84 ore, salvo se è prolungato mediante
 accordo con lo Stato Parte ispezionato.
+
 D. Attività post-ispezione
 Partenza
 58. Dopo che siano state completate le procedure post-ispettive nel sito d’ispezione,
@@ -6694,6 +6555,13 @@ relative ai dubbi riguardo ad un’eventuale inosservanza della Convenzione espr
 nella richiesta d’ispezione su sfida sono presentate in un’appendice del rapporto
 finale e sono custodite presso il Segretariato Tecnico con appropriate garanzie per
 proteggere le informazioni sensibili.
+
+122
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 60. Gli ispettori, non oltre 72 ore dopo il loro rientro nel loro luogo di lavoro principale, dovranno presentare un rapporto d’ispezione preliminare al Direttore Generale tenendo conto in particolare delle disposizioni del paragrafo 17 dell’Annesso
 sulla Confidenzialità. Il Direttore Generale trasmetterà senza indugio il rapporto
 preliminare allo Stato Parte richiedente, allo Stato Parte ispezionato ed al Consiglio
@@ -6705,14 +6573,7 @@ avviso, essere divulgate al di fuori del Segretariato Tecnico. Il Segretariato T
 esamina le modifiche che lo Stato Parte ispezionato propone di apportare al progetto
 di rapporto finale e le adotta a sua discrezione, come possibile. Il rapporto finale è
 quindi consegnato al Direttore Generale non oltre 30 giorni dopo che l’ispezione è
-stata terminata in vista di una sua ulteriore distribuzione e considerazione in
-conformità con l’Articolo IX, paragrafi 21–25.
-
-123
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+stata terminata in vista di una sua ulteriore distribuzione e considerazione in conformità con l’Articolo IX, paragrafi 21–25.
 
 Parte XI
 Inchieste su casi di presunto ricorso ad armi chimiche
@@ -6722,14 +6583,14 @@ ordine pubblico come mezzi di guerra, aperte in attuazione degli Articoli IX o X
 saranno condotte in conformità con il presente Annesso e con le procedure dettagliate stabilite dal Direttore Generale.
 2. Le seguenti disposizioni addizionali vertono sulle specifiche procedure da seguire
 in caso di presunto ricorso ad armi chimiche.
+
 B. Attività precedenti l’ispezione
 Domanda d’inchiesta
 3. La domanda d’inchiesta per presunto ricorso ad armi chimiche presentata al
 Direttore Generale dovrebbe contenere, in tutta la misura possibile, le seguenti informazioni:
 a)
 
-lo Stato Parte sul di cui territorio si allega che armi chimiche sono state
-presumibilmente utilizzate;
+lo Stato Parte sul di cui territorio si allega che armi chimiche sono state presumibilmente utilizzate;
 
 b)
 
@@ -6755,6 +6616,11 @@ portata dell’uso presunto;
 g)
 
 caratteristiche degli eventuali composti chimici tossici;
+123
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 h)
 
@@ -6769,26 +6635,17 @@ altri dati supplementari che ritiene opportuni.
 Notifica
 5. Il Direttore Generale accuserà immediatamente ricevuta allo Stato Parte richiedente della sua richiesta ed informerà il Consiglio Esecutivo e tutti gli Stati Parti.
 6. Se del caso, il Direttore Generale informa lo Stato Parte in questione che un’inchiesta è stata richiesta sul suo territorio. Il Direttore Generale informa anche altri
-Stati Parti, qualora fosse necessario avere accesso al loro territorio durante
-l’inchiesta.
+Stati Parti, qualora fosse necessario avere accesso al loro territorio durante l’inchiesta.
 Assegnazione di una squadra ispettiva
 7. Il Direttore Generale predispone una lista di esperti qualificati la cui particolare
-competenza tecnica potrebbe essere necessaria nel quadro di un’inchiesta su un
-presunto ricorso ad armi chimiche ed aggiorna costantemente questo elenco. La lista
-124
-
-Conv. sulle armi chimiche
-
-0.515.08
-
-in questione è comunicata per iscritto a ciascuno Stato Parte non oltre 30 giorni dopo
+competenza tecnica potrebbe essere necessaria nel quadro di un’inchiesta su un presunto ricorso ad armi chimiche ed aggiorna costantemente questo elenco. La lista in
+questione è comunicata per iscritto a ciascuno Stato Parte non oltre 30 giorni dopo
 l’entrata in vigore della Convenzione ed ogni qualvolta è modificata. Ogni esperto
 qualificato il cui nominativo compare sulla lista è considerato come designato a
 meno che uno Stato Parte, non oltre 30 giorni dopo aver ricevuto la lista, non dichiari per iscritto la sua opposizione.
 8. Il Direttore Generale seleziona il capo ed i membri della squadra ispettiva tra gli
 ispettori e gli assistenti d’ispezione già designati per le ispezioni su sfida, in considerazione delle circostanze e della particolare natura di una determinata richiesta. I
-membri della squadra ispettiva possono essere selezionati tra i nominativi
-dell’elenco di esperti qualificati se il Direttore Generale ritiene che, per una corretta
+membri della squadra ispettiva possono essere selezionati tra i nominativi dell’elenco di esperti qualificati se il Direttore Generale ritiene che, per una corretta
 conduzione di una determinata inchiesta, sono necessarie particolari competenze
 specializzate che non sono previste tra quelle degli ispettori già designati.
 9. Nel fornire istruzioni alla squadra ispettiva, il Direttore Generale comunicherà
@@ -6804,24 +6661,25 @@ della loro sicurezza.
 12. Se la squadra ispettiva non è stata inviata sul posto entro le 24 ore successive al
 ricevimento della domanda, il Direttore Generale informa il Consiglio Esecutivo e
 gli Stati Parti dei motivi di questo ritardo.
+
+124
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 Colloqui informativi
 13. La squadra ispettiva ha diritto di avere un colloquio informativo da parte dei
 rappresentanti dello Stato Parte ispezionato al suo arrivo ed in ogni momento durante l’ispezione.
 14. Prima dell’inizio dell’ispezione, la squadra ispettiva stabilisce un piano d’ispezione che servirà, tra l’altro, come base per le intese logistiche e di sicurezza. Il
 piano d’ispezione sarà aggiornato come necessario.
+
 C. Conduzione delle ispezioni
 Accesso
 15. La squadra ispettiva ha diritto di accedere senza eccezione a tutte le zone suscettibili di essere pregiudicate dal presunto impiego di armi chimiche. Essa avrà altresì
 diritto di accedere agli ospedali, ai campi di rifugiati e ad altri luoghi che ritiene
 pertinenti ai fini dell’efficacia dell’inchiesta sul presunto impiego di armi chimiche.
 Per ottenere tale accesso, la squadra ispettiva consulta lo Stato Parte ispezionato.
-
-125
-
-0.515.08
-
-Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
-
 Prelievo di campioni
 16. La squadra ispettiva ha diritto di prelevare campioni del tipo e nelle quantità che
 ritiene necessari. Se la squadra ispettiva lo ritiene necessario, e se ne fa domanda
@@ -6845,23 +6703,21 @@ Prolungamento dell’ispezione
 20. Se la squadra ispettiva ritiene che non è possibile accedere in sicurezza ad una
 zona specifica che interessa l’inchiesta, lo Stato Parte richiedente ne sarà informato
 immediatamente. Se del caso, il periodo di ispezione potrà essere prolungato fino a
+125
+
+0.515.08
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 quando sia possibile fornire un accesso sicuro e fino a che la squadra ispettiva non
 abbia portato a termine la sua missione.
 Interviste
 21. La squadra ispettiva ha diritto di interrogare e di esaminare persone suscettibili
 di essere state pregiudicate dal presunto impiego di armi chimiche. Essa ha altresì
-diritto di interrogare testimoni oculari del presunto impiego di armi chimiche,
-personale medico ed altre persone che hanno curato o hanno avuto contatti con
-persone suscettibili di avere subito danni da tale impiego presunto. La squadra
-ispettiva avrà accesso ai fascicoli medici, se sono disponibili, e sarà autorizzata a
-partecipare, se del caso, all’autopsia del corpo di persone suscettibili di essere state
-lese dal presunto impiego di armi chimiche.
-
-126
-
-Conv. sulle armi chimiche
-
-0.515.08
+diritto di interrogare testimoni oculari del presunto impiego di armi chimiche, personale medico ed altre persone che hanno curato o hanno avuto contatti con persone
+suscettibili di avere subito danni da tale impiego presunto. La squadra ispettiva avrà
+accesso ai fascicoli medici, se sono disponibili, e sarà autorizzata a partecipare, se
+del caso, all’autopsia del corpo di persone suscettibili di essere state lese dal presunto impiego di armi chimiche.
 
 D. Rapporti
 Procedura
@@ -6898,8 +6754,13 @@ ispettiva.
 26. Se la squadra ispettiva raccoglie nel corso dell’inchiesta, in particolare mediante
 l’individuazione di impurità o di ogni altra sostanza durante l’analisi di laboratorio
 dei campioni prelevati, informazioni che potrebbero aiutare ad identificare l’origine
-di qualunque arma chimica utilizzata, essa includerà queste informazioni nel
-rapporto.
+di qualunque arma chimica utilizzata, essa includerà queste informazioni nel rapporto.
+126
+
+Conv. sulle armi chimiche
+
+0.515.08
+
 E. Stati che non sono Parti alla presente Convenzione
 27. Se un caso di presunto ricorso ad armi chimiche coinvolge uno Stato che non è
 Parte alla Convenzione o riguarda luoghi che non sono posti sotto il controllo di uno
@@ -6916,7 +6777,7 @@ Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 Annesso 3
 
 Annesso sulla protezione delle informazioni riservate
-(«Annesso sulla Confidenzialità»)
+(Annesso sulla Confidenzialità)
 A. Principi generali per il trattamento delle informazioni riservate
 1. L’obbligo di proteggere le informazioni riservate si applica alla verifica delle
 attività e degli impianti sia civili che militari. In conformità con gli obblighi generali
@@ -6924,8 +6785,7 @@ di cui all’Articolo VIII, l’Organizzazione:
 a)
 
 esige solo il minimo necessario di informazioni e di dati per adempiere alle
-responsabilità che le sono conferite dalla presente Convenzione entro i
-termini e con l’efficacia necessaria;
+responsabilità che le sono conferite dalla presente Convenzione entro i termini e con l’efficacia necessaria;
 
 b)
 
@@ -6949,8 +6809,7 @@ i) è in tal modo definita dallo Stato Parte da cui proviene ed al quale
 l’informazione si riferisce; oppure
 ii) d’avviso del Direttore Generale, si può ragionevolmente prevedere che
 la sua divulgazione non autorizzata arrecherebbe un pregiudizio allo
-Stato Parte al quale si riferisce o ai meccanismi di attuazione della
-presente Convenzione;
+Stato Parte al quale si riferisce o ai meccanismi di attuazione della presente Convenzione;
 
 b)
 
@@ -6998,10 +6857,7 @@ riservate. Un sistema di classifica sarà considerato ed approvato dalla Confere
 
 e)
 
-le informazioni riservate saranno conservate in sicurezza nei locali
-dell’Organizzazione. Alcuni dati o documenti possono altresì essere immagazzinati presso l’Autorità nazionale di uno Stato Parte. Le informazioni
-sensibili, comprese se del caso fotografie, piani e altri documenti unicamente
-necessari ai fini dell’ispezione di un determinato impianto, potranno essere
+le informazioni riservate saranno conservate in sicurezza nei locali dell’Organizzazione. Alcuni dati o documenti possono altresì essere immagazzinati presso l’Autorità nazionale di uno Stato Parte. Le informazioni sensibili, comprese se del caso fotografie, piani e altri documenti unicamente necessari ai fini dell’ispezione di un determinato impianto, potranno essere
 conservate sotto chiave in tale impianto;
 
 f)
@@ -7034,6 +6890,7 @@ informazioni riservate.
 secondo il livello di riservatezza stabilito per tali informazioni. Lo Stato Parte può
 fornire, dietro richiesta, dettagli per quanto riguarda il trattamento delle informazioni
 che gli sono fornite dall’Organizzazione.
+
 B. Impiego e condotta del personale del Segretariato Tecnico
 5. Le condizioni d’impiego del personale saranno tali da garantire che l’accesso alle
 informazioni ed al loro trattamento siano conformi con le procedure stabilite dal
@@ -7041,8 +6898,7 @@ Direttore Generale in conformità con la Sezione A.
 6. Ciascun incarico nel Segretariato sarà regolamentato mediante una descrizione
 formale dell’incarico specificante la portata dell’accesso alle informazioni riservate
 richieste, se del caso, in quell’incarico.
-7. Il Direttore Generale, gli ispettori e gli altri membri del personale non divulgheranno, neppure dopo la cessazione delle loro funzioni, a nessuna persona non autorizzata qualunque informazione riservata che sia giunta a loro conoscenza
-nell’esercizio delle loro funzioni ufficiali. Essi non comunicheranno ad alcun Stato,
+7. Il Direttore Generale, gli ispettori e gli altri membri del personale non divulgheranno, neppure dopo la cessazione delle loro funzioni, a nessuna persona non autorizzata qualunque informazione riservata che sia giunta a loro conoscenza nell’esercizio delle loro funzioni ufficiali. Essi non comunicheranno ad alcun Stato,
 organizzazione o persona esterna al Segretariato Tecnico informazioni alle quali
 abbiano avuto accesso in connessione con le loro attività in relazione a qualunque
 Stato Parte.
@@ -7069,8 +6925,8 @@ Conv. sulle armi chimiche
 
 0.515.08
 
-C. Misure atte a proteggere gli impianti sensibili ed ad impedire la divulgazione
-di dati riservati durante le attività di verifica in loco
+C. Misure atte a proteggere gli impianti sensibili ed ad impedire la
+divulgazione di dati riservati durante le attività di verifica in loco
 13. Gli Stati Parte possono adottare le misure che ritengono necessarie per proteggere la confidenzialità dell’informazione, a condizione che essi adempiano al loro
 obbligo di dimostrare, in conformità con gli articoli pertinenti e con l’Annesso sulla
 Verifica, la loro osservanza della Convenzione. Nel ricevere un’ispezione, lo Stato
@@ -7097,8 +6953,9 @@ trattamento conforme alle regole stabilite dall’Organizzazione relative al tra
 dell’informazione riservata. Se del caso, le informazioni che figurano nel rapporto
 saranno elaborate in una forma meno sensibile prima di essere comunicate
 all’esterno del Segretariato Tecnico e dello Stato Parte ispezionato.
-D. Procedure da seguire in caso di trasgressione o di presunta trasgressione
-della confidenzialità
+
+D. Procedure da seguire in caso di trasgressione o di presunta
+trasgressione della confidenzialità
 18. Il Direttore Generale stabilisce le procedure che dovranno essere seguite in caso
 di trasgressione o di presunta trasgressione della confidenzialità, in considerazione
 delle raccomandazioni considerate ed approvate dalla Conferenza secondo l’Articolo VIII, paragrafo 21 i).
@@ -7115,14 +6972,12 @@ Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 membri che hanno violato il loro obbligo di proteggere le informazioni confidenziali. In caso di gravi trasgressioni, l’immunità dalla giurisdizione può essere abrogata dal Direttore Generale.
 21. Gli Stati Parti coopereranno con il Direttore Generale e lo appoggeranno in tutta
 la misura del possibile nell’investigare qualunque violazione o presunta violazione
-della confidenzialità e nell’adottare appropriate misure in caso sia accertata una
-trasgressione.
+della confidenzialità e nell’adottare appropriate misure in caso sia accertata una trasgressione.
 22. L’Organizzazione non sarà considerata responsabile per qualunque trasgressione
 della confidenzialità commessa dai membri del Segretariato Tecnico.
 23. Per le trasgressioni che implicano sia uno Stato Parte che l’Organizzazione, esse
 saranno esaminate da una «Commissione per la soluzione delle controversie relative
-alla confidenzialità», istituita come organo sussidiario della Conferenza. Tale
-Commissione sarà nominata dalla Conferenza. Le regole che disciplinano la composizione e le procedure operative saranno adottate dalla Conferenza nella sua prima
+alla confidenzialità», istituita come organo sussidiario della Conferenza. Tale Commissione sarà nominata dalla Conferenza. Le regole che disciplinano la composizione e le procedure operative saranno adottate dalla Conferenza nella sua prima
 sessione.
 
 132
@@ -7131,7 +6986,7 @@ sessione.
 
 Conv. sulle armi chimiche
 
-Campo d’applicazione il 6 giugno 201310
+Campo d’applicazione il 14 giugno 201610
 Stati partecipanti
 
 Ratifica
@@ -7143,6 +6998,7 @@ Afghanistan
 Albania
 Algeria
 Andorra
+Angola
 Antigua e Barbuda
 Arabia Saudita
 Argentina*
@@ -7175,12 +7031,12 @@ Ceca, Repubblica
 Ciad
 Cile
 Cina*
-Cipro
 
 24 settembre
 11 maggio
 14 agosto
 27 febbraio
+16 settembre
 29 agosto
 9 agosto
 2 ottobre
@@ -7213,7 +7069,6 @@ Cipro
 13 febbraio
 12 luglio
 25 aprile
-28 agosto
 
 10
 
@@ -7223,6 +7078,7 @@ Entrata in vigore
 1994
 1995
 2003 A
+2015 A
 2005 A
 1996
 1995
@@ -7255,12 +7111,12 @@ Entrata in vigore
 2004
 1996
 1997
-1998
 
 24 ottobre
 29 aprile
 29 aprile
 29 marzo
+16 ottobre
 28 settembre
 29 aprile
 29 aprile
@@ -7293,12 +7149,12 @@ Entrata in vigore
 14 marzo
 29 aprile
 29 aprile
-27 settembre
 
 2003
 1997
 1997
 2003
+2015
 2005
 1997
 1997
@@ -7331,10 +7187,9 @@ Entrata in vigore
 2004
 1997
 1997
-1998
 
-RU 1998 335, 2003 854, 2004 4141, 2005 4997, 2006 809, 2007 4397, 2010 23 e
-2013 2087.
+RU 1998 335, 2003 854, 2004 4141, 2005 4997, 2006 809, 2007 4397, 2010 23, 2013
+2087 e 2016 2293
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -7351,6 +7206,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
 Colombia
 Comore
 Congo (Brazzaville)
@@ -7394,8 +7250,8 @@ Honduras
 India
 Indonesia
 Iran*
-Iraq
 
+28 agosto
 5 aprile
 18 agosto
 4 dicembre
@@ -7439,12 +7295,12 @@ Iraq
 3 settembre
 12 novembre
 3 novembre
-13 gennaio
 
 134
 
 Entrata in vigore
 
+1998
 2000
 2006
 2007
@@ -7488,8 +7344,8 @@ Entrata in vigore
 1996
 1998
 1997
-2009 A
 
+27 settembre
 5 maggio
 17 settembre
 3 gennaio
@@ -7533,8 +7389,8 @@ Entrata in vigore
 29 aprile
 12 dicembre
 3 dicembre
-12 febbraio
 
+1998
 2000
 2006
 2008
@@ -7578,7 +7434,6 @@ Entrata in vigore
 1997
 1998
 1997
-2009
 
 0.515.08
 
@@ -7591,6 +7446,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iraq
 Irlanda*
 Islanda
 Isole Marshall
@@ -7626,6 +7482,7 @@ Monaco
 Mongolia
 Montenegro
 Mozambico
+Myanmar
 Namibia
 Nauru
 Nepal
@@ -7633,8 +7490,8 @@ Nicaragua
 Niger
 Nigeria
 Niue
-Norvegia
 
+13 gennaio
 24 giugno
 28 aprile
 19 maggio
@@ -7670,6 +7527,7 @@ Norvegia
 17 gennaio
 23 ottobre
 15 agosto
+8 luglio
 24 novembre
 12 novembre
 18 novembre
@@ -7677,10 +7535,10 @@ Norvegia
 9 aprile
 20 maggio
 21 aprile
-7 aprile
 
 Entrata in vigore
 
+2009 A
 1996
 1997
 2004
@@ -7716,6 +7574,7 @@ Entrata in vigore
 1995
 2006 S
 2000 A
+2015
 1995
 2001
 1997
@@ -7723,8 +7582,8 @@ Entrata in vigore
 1997
 1999
 2005 A
-1994
 
+12 febbraio
 29 aprile
 29 aprile
 18 giugno
@@ -7760,6 +7619,7 @@ Entrata in vigore
 29 aprile
 3 giugno
 14 settembre
+7 agosto
 29 aprile
 12 dicembre
 18 dicembre
@@ -7767,8 +7627,8 @@ Entrata in vigore
 29 aprile
 19 giugno
 21 maggio
-29 aprile
 
+2009
 1997
 1997
 2004
@@ -7804,6 +7664,7 @@ Entrata in vigore
 1997
 2006
 2000
+2015
 1997
 2001
 1997
@@ -7811,8 +7672,6 @@ Entrata in vigore
 1997
 1999
 2005
-1997
-
 135
 
 0.515.08
@@ -7826,13 +7685,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Norvegia
+7 aprile
 Nuova Zelanda
 15 luglio
 Isole Cook
 15 luglio
 Oman
 8 febbraio
-Paesi Bassia
+Paesi Bassi a
 30 giugno
 Aruba
 28 aprile
@@ -7891,11 +7752,11 @@ Jersey
 26 ottobre
 Montserrat
 26 ottobre
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da Cunha) 26 ottobre
 Terra antartica britannica
 26 ottobre
-Territorio britannico dell'Oceano
+Territorio britannico dell’Oceano
 Indiano
 26 ottobre
 Rep. Centrafricana
@@ -7906,12 +7767,11 @@ Ruanda
 31 marzo
 Russia
 5 novembre
-Saint Kitts e Nevis
-21 maggio
 136
 
 Entrata in vigore
 
+1994
 1996
 1994
 1995
@@ -7925,7 +7785,9 @@ Entrata in vigore
 29 aprile
 29 aprile
 29 aprile
+29 aprile
 
+1997
 1997
 1997
 1997
@@ -8031,21 +7893,18 @@ Entrata in vigore
 1995
 2004
 1997
-2004
 
 26 ottobre
 20 ottobre
 29 aprile
 30 aprile
 5 dicembre
-20 giugno
 
 2005
 2006
 1997
 2004
 1997
-2004
 
 0.515.08
 
@@ -8058,6 +7917,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -8070,6 +7930,7 @@ Senegal
 Serbia
 Sierra Leone
 Singapore
+Siria*
 Slovacchia
 Slovenia
 Somalia
@@ -8100,9 +7961,8 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
-Vietnam
-Yemen
 
+21 maggio
 9 aprile
 18 settembre
 23 settembre
@@ -8115,6 +7975,7 @@ Yemen
 20 aprile
 30 settembre
 21 maggio
+14 settembre
 27 ottobre
 11 giugno
 29 maggio
@@ -8145,11 +8006,10 @@ Yemen
 23 luglio
 16 settembre
 3 dicembre
-30 settembre
-2 ottobre
 
 Entrata in vigore
 
+2004
 1997
 2002
 2004
@@ -8162,6 +8022,7 @@ Entrata in vigore
 2000 A
 2004
 1997
+2013 A
 1995
 1997
 2013 A
@@ -8192,94 +8053,96 @@ Entrata in vigore
 1996
 2005 A
 1997
-1998
-2000
 
-29 aprile
-1997
-18 ottobre
-2002
-23 ottobre
-2004
-27 ottobre
-2002
-9 gennaio
-2000
-11 giugno
-1999
-9 ottobre
-2003
-29 aprile
-1997
-19 agosto
-1998
-20 maggio
-2000
-30 ottobre
-2004
 20 giugno
-1997
 29 aprile
-1997
-11 luglio
-1997
-28 giugno
-2013
-29 aprile
-1997
-29 aprile
-1997
-29 aprile
-1997
-29 aprile
-1997
-23 giugno
-1999
-29 aprile
-1997
-29 aprile
-1997
-29 aprile
-1997
-29 aprile
-1997
-29 aprile
-1997
-25 luglio
-1998
+18 ottobre
+23 ottobre
+27 ottobre
 9 gennaio
-2003
-6 giugno
-2003
-29 aprile
-1997
-28 giugno
-2003
-24 luglio
-1997
-29 aprile
-1997
 11 giugno
-1997
+9 ottobre
 29 aprile
-1997
-18 febbraio
-2004
-15 novembre 1998
-30 dicembre 2001
-29 aprile
-1997
-29 aprile
-1997
-29 aprile
-1997
-16 ottobre
-2005
-2 gennaio
-1998
+19 agosto
+20 maggio
 30 ottobre
+20 giugno
+14 ottobre
+29 aprile
+11 luglio
+28 giugno
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+23 giugno
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+29 aprile
+25 luglio
+9 gennaio
+6 giugno
+29 aprile
+28 giugno
+24 luglio
+29 aprile
+11 giugno
+29 aprile
+18 febbraio
+15 novembre
+30 dicembre
+29 aprile
+29 aprile
+29 aprile
+16 ottobre
+2 gennaio
+
+2004
+1997
+2002
+2004
+2002
+2000
+1999
+2003
+1997
 1998
-1° novembre 2000
+2000
+2004
+1997
+2013
+1997
+1997
+2013
+1997
+1997
+1997
+1997
+1999
+1997
+1997
+1997
+1997
+1997
+1998
+2003
+2003
+1997
+2003
+1997
+1997
+1997
+1997
+2004
+1998
+2001
+1997
+1997
+1997
+2005
+1998
 137
 
 0.515.08
@@ -8293,9 +8156,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Vietnam
+Yemen
 Zambia
 Zimbabwe
 
+30 settembre
+2 ottobre
 9 febbraio
 25 aprile
 
@@ -8303,22 +8170,26 @@ Zimbabwe
 
 a
 
-138
-
 Entrata in vigore
 
+1998
+2000
 2001
 1997
 
+30 ottobre
+1998
+1° novembre 2000
 11 marzo
-29 aprile
-
 2001
+29 aprile
 1997
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
+
+138
