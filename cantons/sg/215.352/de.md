@@ -1,198 +1,91 @@
 ---
 jurisdiction: "SG"
 number: "215.352"
-title: "Interkantonale Vereinbarung über den Besuch der Kantonsschule Pfäffikon durch Schüler aus dem Kanton St.Gallen"
+title: "Vereinbarung über den Besuch der Kantonsschule Ausserschwyz durch Schülerinnen und Schüler aus dem Kanton St.Gallen"
 lang: "de"
-version: "1989-08-01"
-source: "https://www.lexfind.ch/tolv/81657/de"
+version: "2016-06-14"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.352/versions/2129/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16565"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 215.352
 
-Interkantonale Vereinbarung
-über den Besuch der Kantonsschule Pfäffikon durch Schüler aus
-dem Kanton St.Gallen
-vom 2. Mai 1989 (Stand 2. Mai 1989)
+Vereinbarung<br>über den Besuch der Kantonsschule Ausserschwyz durch Schülerinnen und Schüler aus dem Kanton St.Gallen
 
-Der Regierungsrat des Kantons Schwyz und der Regierungsrat des Kantons
-St.Gallen
-vereinbaren:1
-Art. 1
+vom 14.06.2016 (Stand 14.06.2016)
 
-Geltungsbereich
+Die Regierung des Kantons St.Gallen und der Regierungsrat des Kantons Schwyz
 
-Diese Vereinbarung regelt Beitragsberechtigung, Schulgeld und Elternbeitrag sowie Aufnahme von Schülern aus den st.gallischen Gemeinden Rapperswil und
-Jona sowie im Einzelfall aus Eschenbach an die Kantonsschule Pfäffikon, sofern die
-schulischen Voraussetzungen erfüllt sind und die Platzverhältnisse eine Aufnahme
-gestatten.
-1
+erlassen
 
-Art. 2
+als Vereinbarung:[^1]
 
-Beitragsberechtigung
+###### Art. 1 Gegenstand
 
-Schüler aus dem Kanton St.Gallen sind beitragsberechtigt, wenn:
-a) die Voraussetzungen nach Art. 84bis lit. e des st.gallischen Mittelschulgesetzes 2
-erfüllt sind;
-b) die st.gallische Sekundarschule den Schüler mit wenigstens dem Prädikat
-«gut» für den Eintritt in die betreffende Abteilung einer Mittelschule empfohlen hat.
-1
+<sup>1</sup> Diese Vereinbarung regelt den Besuch der Kantonsschule Ausserschwyz (nachfolgend KSA) von Schülerinnen und Schülern mit Wohnsitz im Kanton St.Gallen und die Leistung von Schulbeiträgen durch den Kanton St.Gallen.
 
-Hat ein Schüler nicht die Empfehlung «gut», besteht er aber neben der Aufnah meprüfung an der Kantonsschule Pfäffikon im gleichen Jahr die Aufnahmeprüfung
-an einer gleichen Abteilung einer Mittelschule im Kanton St.Gallen, so ist er bei tragsberechtigt.
-2
+###### Art. 2 Zweck
 
-Ab Beginn des zweiten Mittelschuljahres wird jeder Schüler aus den st.gallischen
-Gemeinden nach Art. 1 dieser Vereinbarung an der Kantonsschule Pfäffikon beitragsberechtigt, wenn er definitiv promoviert wird.
-3
+<sup>1</sup> Diese Vereinbarung bezweckt die angemessene räumliche Auslastung der Kantonsschule Wattwil und der KSA sowie die Bildung von Klassen mit ausgeglichenen Beständen.
 
-1
-2
+###### Art. 3 Zuteilung
 
-Im Amtlichen Schulblatt veröffentlicht am 15. Oktober 1989, SchBl 1989, Nr. 10; in Vollzug
-ab Beginn des Schuljahres 1989/90.
-sGS 215.1.
+<sup>1</sup> Der KSA können Schülerinnen und Schüler zugeteilt werden, welche:
 
-nGS 24–47
+- a) Wohnsitz im Kanton St.Gallen in den politischen Gemeinden Rapperswil-Jona oder Eschenbach haben und
+- b) die Aufnahmebedingungen der staatlichen Mittelschule des Kantons St.Gallen erfüllen.[^2]
 
-215.352
-Art. 3
+<sup>2</sup> Die Zuteilung erfolgt im Einzelfall durch die zuständige Stelle[^3] des Kantons St.Gallen im Einverständnis mit dem Kanton Schwyz und mit der Inhaberin oder dem Inhaber der elterlichen Sorge der Schülerin oder des Schülers. Es besteht kein Anspruch auf den Besuch der KSA.
 
-Gleichbehandlung
+<sup>3</sup> Die Zuteilung gilt bis zum ordnungsgemässen Schulabschluss.
 
-Schüler aus dem Kanton St.Gallen sind nach der Aufnahme in die Kantonsschule
-Pfäffikon den Schülern aus dem Kanton Schwyz gleichgestellt.
-1
+###### Art. 4 Gleichbehandlung
 
-Art. 4
+<sup>1</sup> Die Schülerinnen und Schüler des Kantons St.Gallen sind nach der Zuteilung jenen des Kantons Schwyz gleichgestellt.
 
-Schulgeld
-a) Grundsatz
+<sup>2</sup> Das im Kanton Schwyz erhobene Schulgeld wird von der Inhaberin oder dem Inhaber der elterlichen Sorge einer Schülerin oder eines Schülers direkt der KSA entrichtet.
 
-Der Kanton St.Gallen leistet dem Kanton Schwyz ein Schulgeld je Schüler aus den
-st.gallischen Gemeinden nach Art. 1 dieser Vereinbarung.
-1
+###### Art. 5 Schulgeldbeitrag
 
-Art. 5
+<sup>1</sup> Der vom Kanton St.Gallen zu entrichtende Schulgeldbeitrag richtet sich nach Art. 9 der Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) vom 1. März 2001[^4] (Tarif «ohne Aufnahmepflicht»).
 
-b) Höhe
+###### Art. 6 Stichtag
 
-Das Schulgeld je Schüler beträgt für die Schuljahre 1989/90 und 1990/91 je Fr.
-7000.–. Es wird ab dem Schuljahr 1991/92 entsprechend dem Ansatz der interkantonalen Vereinbarung über die Hochschulbeiträge für das Jahr 1992 3 auf Fr. 8000.–
-erhöht.
-1
+<sup>1</sup> Der Schulgeldbeitrag wird halbjährlich erhoben.
 
-Art. 6
+<sup>2</sup> Stichtage für die Ermittlung der Zahl der Schülerinnen und Schüler, für die ein Schulgeldbeitrag zu entrichten ist, sind:
 
-Sonderregelung
+- a) 15. November für das erste Semester;
+- b) 15. Mai für das zweite Semester.
 
-Bereitet die Aufnahme von beitragsberechtigten Schülern aus dem Kanton
-St.Gallen in bezug auf die Platzverhältnisse Schwierigkeiten, so bezeichnen die
-Vereinbarungspartner je eine Delegation mit dem Auftrag, eine Lösung für die Plazierung der Mittelschulkandidaten zu treffen oder Vorschläge für Sonderregelungen zu unterbreiten.
-1
+###### Art. 7 Vollzugsbeginn
 
-Art. 7
+<sup>1</sup> Diese Vereinbarung wird ab Unterzeichnung durch die zuständigen Stellen der Kantone Schwyz und St.Gallen angewendet.
 
-Elternbeitrag
+<sup>2</sup> Zuteilungen gestützt auf die vorliegende Vereinbarung werden ab Beginn des Schuljahres 2017/18 vorgenommen.
 
-Der Kanton St.Gallen setzt den Beitrag fest, den die Eltern der Schüler aus dem
-Kanton St.Gallen an das Schulgeld zu leisten haben. Dieser Beitrag hat wenigstens
-dem Elternbeitrag für Schwyzer Schüler an der Kantonsschule Pfäffikon zu entsprechen.
-1
+###### Art. 8 Kündigung
 
-Art. 8
-1
+<sup>1</sup> Diese Vereinbarung kann jeweils auf Ende eines Schuljahres mit Wirkung ab Beginn des übernächsten Schuljahres gekündigt werden.
 
-Bezug der Beiträge
-a) Schulgeld
+<sup>2</sup> Auf Schülerinnen und Schüler, die nach Art. 3 dieser Vereinbarung im Zeitpunkt der Kündigung die KSA besuchen, wird die Vereinbarung bis zum ordnungsgemässen Schulabschluss angewendet.
 
-Der Kanton Schwyz erhebt das Schulgeld halbjährlich.
+nGS 2016-070
 
-Stichtage für die Ermittlung der Zahl der beitragsberechtigten Schüler sind:
-a) 15. November für das 1. Semester;
-b) 15. Mai für das 2. Semester.
-2
+# \* Änderungstabelle - Nach Bestimmung
 
-3
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2016-070 | 14.06.2016 | 14.06.2016 |
 
-2
+# \* Änderungstabelle - Nach Erlassdatum
 
-sGS 211.71.
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 14.06.2016 | 14.06.2016 | Erlass | Grunderlass | 2016-070 |
 
-215.352
-Art. 9
-
-b) Elternbeitrag
-
-Die Kantonsschule Pfäffikon erhebt den Beitrag nach Art. 7 dieser Vereinbarung
-bei den Eltern.
-1
-
-Art. 10
-1
-
-Vollzugsbeginn
-a) Zeitpunkt
-
-Diese Vereinbarung wird ab Beginn des Schuljahres 1989/90 angewendet.
-
-Art. 11
-
-b) früher aufgenommene Schüler
-
-Schüler aus den st.gallischen Gemeinden nach Art. 1 dieser Vereinbarung, die vor
-Vollzugsbeginn dieser Vereinbarung an die Kantonsschule Pfäffikon aufgenommen
-worden sind, sind ab Beginn des Schuljahres 1989/90 beitragsberechtigt, wenn sie
-die Voraussetzungen nach Art. 2 dieser Vereinbarung erfüllen.
-1
-
-Art. 12
-
-Kündigung
-
-Diese Vereinbarung kann auf Ende eines Kalenderjahres mit Wirkung ab Beginn
-des folgenden Schuljahres gekündigt werden.
-1
-
-Für beitragsberechtigte Schüler aus dem Kanton St.Gallen, die im Zeitpunkt der
-Auflösung dieser Vereinbarung die Kantonsschule Pfäffikon besuchen, gilt diese
-Vereinbarung bis zum ordnungsgemässen Schulabschluss.
-2
-
-3
-
-215.352
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-24–47
-
-Erlassdatum Vollzugsbeginn
-02.05.1989
-02.05.1989
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-02.05.1989
-02.05.1989
-
-4
-
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-24–47
+[^1]: Im Amtlichen Schulblatt veröffentlicht am 15. August 2016, SchBl 2016, Nr. 7-8; in Vollzug ab 14. Juni 2016.
+[^2]: Art. 35 und 84<sup>bis</sup> Bst. e des Mittelschulgesetzes vom 12. Juni 1980, sGS 215.1, Aufnahmereglement der Mittelschule vom 25. Juni 2011, sGS 215.110.
+[^3]: Art. 4<sup>bis</sup> des Mittelschulgesetzes vom 12. Juni 1980, sGS 215.1.
+[^4]: sGS 211.81.
