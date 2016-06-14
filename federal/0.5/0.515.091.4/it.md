@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20131001-it-pdf-a.pdf"
+version: "2016-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20160615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20160615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 1° ottobre 2013)
+(Stato 15 giugno 2016)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -37,6 +37,7 @@ discrezione, procedure ottimali specificate in un allegato tecnico, allo scopo d
 migliorare l’affidabilità delle munizioni e quindi di ridurre l’apparizione di residuati
 bellici esplosivi,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Disposizioni generali e campo d’applicazione
@@ -50,8 +51,7 @@ suolo delle Alte Parti contraenti, comprese le loro acque interne.
 
 RU 2006 3871; FF 2005 4977
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2006 3869
 3
@@ -61,7 +61,7 @@ RS 0.120
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 3. Il presente Protocollo si applica alle situazioni risultanti dai conflitti ai sensi
 dell’articolo 1 paragrafi 1–6 della Convenzione4 nella versione modificata il 21 dicembre 20015.
@@ -184,7 +184,7 @@ Unite o, su richiesta, altre organizzazioni competenti di cui la Parte che forni
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 informazioni abbia acquisito la certezza che conducono o stanno per condurre
 un’azione di sensibilizzazione ai rischi inerenti ai residuati bellici esplosivi e operazioni di demarcazione e di bonifica, eliminazione o distruzione di tali residuati nella
@@ -194,8 +194,8 @@ Alte Parti contraenti tengono conto della prima parte dell’allegato tecnico.
 Art. 5
 
 Altre precauzioni relative alla protezione della popolazione civile,
-dei civili isolati e dei beni di carattere civile contro i rischi inerenti
-ai residuati bellici esplosivi e i loro effetti
+dei civili isolati e dei beni di carattere civile contro i rischi inerenti ai
+residuati bellici esplosivi e i loro effetti
 
 Le Alte Parti contraenti e le Parti coinvolte in un conflitto adottano sul territorio
 interessato che esse controllano tutte le precauzioni possibili per proteggere la popolazione civile, i civili isolati e i beni di carattere civile contro i rischi inerenti ai
@@ -285,7 +285,7 @@ di centri nazionali che possano essere contattati e, se lo ritiene opportuno, in
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 6. Le Alte Parti contraenti possono rivolgere richieste d’assistenza, corredate delle
 informazioni pertinenti, all’Organizzazione delle Nazioni Unite, ad altri organismi
@@ -357,13 +357,14 @@ delle disposizioni del presente Protocollo.
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Allegato tecnico
 Nel presente allegato tecnico si suggeriscono procedure ottimali per raggiungere gli
 obiettivi indicati negli articoli 4, 5 e 9 del Protocollo. Le Alte Parti contraenti applicano l’allegato a loro discrezione.
-1. Registrazione, archiviazione e comunicazione delle informazioni
-sulle munizioni inesplose e sulle munizioni esplosive abbandonate
+
+1. Registrazione, archiviazione e comunicazione delle informazioni sulle
+munizioni inesplose e sulle munizioni esplosive abbandonate
 a)
 
 Registrazione delle informazioni: per quanto concerne le munizioni esplosive potenzialmente divenute residuati bellici esplosivi, lo Stato dovrebbe
@@ -431,8 +432,9 @@ riterrà opportuno.
 iv) Termini: occorrerebbe comunicare le informazioni quanto prima possibile, tenendo conto di elementi quali le operazioni militari o umanitarie
 nelle zone interessate, la disponibilità e l’affidabilità delle informazioni
 e le questioni pertinenti in materia di sicurezza.
-2. Avvertimenti, sensibilizzazione ai rischi, demarcazione, installazione di
-recinzioni e sorveglianza
+
+2. Avvertimenti, sensibilizzazione ai rischi, demarcazione, installazione
+di recinzioni e sorveglianza
 Termini o espressioni chiave
 a)
 
@@ -448,12 +450,11 @@ destinati a facilitare lo scambio d’informazioni tra le collettività interess
 poteri pubblici e le organizzazioni umanitarie in modo tale che queste collettività siano informate dei pericoli rappresentati dai residuati bellici esplosivi.
 I programmi di sensibilizzazione ai rischi riguardano generalmente attività a
 lungo termine.
-
 9
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Procedure ottimali per quanto riguarda gli avvertimenti e la sensibilizzazione ai
 rischi
@@ -559,7 +560,7 @@ loro buon funzionamento.
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 vii) Occorrerebbe, se del caso, sottoporre periodicamente le sottounità di
 munizioni esplosive immagazzinate a prove in laboratorio per sincerarsi
@@ -599,16 +600,18 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d'applicazione il 1° ottobre 20137
+Campo d’applicazione il 15 giugno 20167
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
 Arabia Saudita
 Argentina*
 Australia
 Austria
+Bahrein
 Bangladesh
 Belarus
 Belgio
@@ -625,6 +628,7 @@ Hong Kong
 Macao
 Cipro
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
@@ -640,15 +644,14 @@ Gabon
 Georgia
 Germania
 Giamaica
-Guatemala
-Guinea-Bissau
-Honduras
+Grecia
 
 12 maggio
 8 gennaio
 7 ottobre
 4 gennaio
 1° ottobre
+11 marzo
 26 settembre
 29 settembre
 25 gennaio
@@ -665,6 +668,7 @@ Honduras
 10 giugno
 11 marzo
 23 gennaio
+25 maggio
 27 aprile
 7 febbraio
 14 novembre
@@ -680,9 +684,7 @@ Honduras
 22 dicembre
 3 marzo
 25 settembre
-28 febbraio
-6 agosto
-16 agosto
+21 ottobre
 
 7
 
@@ -693,6 +695,7 @@ Entrata in vigore
 2011
 2007
 2007
+2016
 2013
 2008
 2010
@@ -709,6 +712,7 @@ Entrata in vigore
 2010
 2010
 2008
+2016
 2009
 2005
 2012
@@ -724,15 +728,14 @@ Entrata in vigore
 2008
 2005
 2008
-2008
-2008
-2010
+2014
 
 12 novembre
 8 luglio
 7 aprile
 4 luglio
 1° aprile
+11 settembre
 26 marzo
 29 marzo
 25 luglio
@@ -749,6 +752,7 @@ Entrata in vigore
 10 dicembre
 11 settembre
 23 luglio
+25 novembre
 27 ottobre
 12 novembre
 14 maggio
@@ -764,15 +768,14 @@ Entrata in vigore
 22 giugno
 12 novembre
 25 marzo
-28 agosto
-6 febbraio
-16 febbraio
+21 aprile
 
 2006
 2010
 2012
 2007
 2008
+2016
 2014
 2009
 2010
@@ -789,6 +792,7 @@ Entrata in vigore
 2010
 2010
 2008
+2016
 2009
 2006
 2013
@@ -804,12 +808,10 @@ Entrata in vigore
 2009
 2006
 2009
-2008
-2009
-2011
+2015
 
-RU 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217 e
-2013 3527.
+RU 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
+2013 3527, 2016 2295.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -817,18 +819,25 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.515.091.4
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Grenada
+Guatemala
+Guinea-Bissau
+Honduras
 India
+Iraq
 Irlanda
 Islanda
 Italia
 Kuwait
 Laos
+Lesotho
 Lettonia
 Liberia
 Liechtenstein
@@ -839,11 +848,14 @@ Madagascar
 Mali
 Malta
 Moldova
+Montenegro
 Nicaragua
 Norvegia
 Nuova Zelanda
 Tokelau
-Paesi Bassia
+Paesi Bassi a
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
 Panama
 Paraguay
@@ -860,21 +872,19 @@ Sierra Leone
 Slovacchia
 Slovenia
 Spagna
-Stati Uniti*
-Sudafrica
-Svezia
-Svizzera
-Tagikistan
-Tunisia
-Turkmenistan
-Ucraina
 
+10 dicembre
+28 febbraio
+6 agosto
+16 agosto
 18 maggio
+24 settembre
 8 novembre
 22 agosto
 11 febbraio
 24 maggio
 2 febbraio
+25 aprile
 16 settembre
 16 settembre
 12 maggio
@@ -885,11 +895,101 @@ Ucraina
 24 aprile
 22 settembre
 21 aprile
+20 maggio
 15 settembre
 8 dicembre
 2 ottobre
 2 ottobre
 18 luglio
+
+2014
+2008
+2008
+2010
+2005
+2014
+2006
+2008
+2010
+2013
+2012
+2016
+2009
+2005
+2006
+2004
+2005
+2007
+2008
+2009
+2006
+2008
+2016
+2005
+2005
+2007
+2007
+2005
+
+10 giugno
+28 agosto
+6 febbraio
+16 febbraio
+12 novembre
+24 marzo
+8 maggio
+22 febbraio
+11 agosto
+24 novembre
+2 agosto
+25 ottobre
+16 marzo
+12 novembre
+12 novembre
+12 novembre
+12 novembre
+19 settembre
+14 settembre
+24 ottobre
+22 marzo
+21 ottobre
+20 novembre
+12 novembre
+12 novembre
+2 aprile
+2 aprile
+12 novembre
+
+2015
+2008
+2009
+2011
+2006
+2015
+2007
+2009
+2010
+2013
+2012
+2016
+2010
+2006
+2006
+2006
+2006
+2007
+2008
+2009
+2007
+2008
+2016
+2006
+2006
+2008
+2008
+2006
+
+28 aprile
 3 febbraio
 29 novembre
 3 dicembre
@@ -906,40 +1006,8 @@ Ucraina
 23 marzo
 22 febbraio
 9 febbraio
-21 gennaio
-24 gennaio
-2 giugno
-12 maggio
-18 maggio
-7 marzo
-23 luglio
-17 maggio
 
-14
-
-Entrata in vigore
-
-2005
-2006
-2008
-2010
-2013
-2012
-2009
-2005
-2006
-2004
-2005
-2007
-2008
-2009
-2006
-2008
-2005
-2005
-2007
-2007
-2005
+2014
 2009
 2010
 2008
@@ -956,36 +1024,8 @@ Entrata in vigore
 2006
 2007
 2007
-2009
-2012
-2004
-2006
-2006
-2008
-2012
-2005
 
-12 novembre
-8 maggio
-22 febbraio
-11 agosto
-24 novembre
-2 agosto
-16 marzo
-12 novembre
-12 novembre
-12 novembre
-12 novembre
-19 settembre
-14 settembre
-24 ottobre
-22 marzo
-21 ottobre
-12 novembre
-12 novembre
-2 aprile
-2 aprile
-12 novembre
+28 aprile
 3 agosto
 29 maggio
 3 giugno
@@ -1002,36 +1042,8 @@ Entrata in vigore
 12 novembre
 22 agosto
 9 agosto
-21 luglio
-24 luglio
-12 novembre
-12 novembre
-18 novembre
-7 settembre
-23 gennaio
-12 novembre
 
-2006
-2007
-2009
-2010
-2013
-2012
-2010
-2006
-2006
-2006
-2006
-2007
-2008
-2009
-2007
-2008
-2006
-2006
-2008
-2008
-2006
+2014
 2009
 2011
 2009
@@ -1048,14 +1060,10 @@ Entrata in vigore
 2006
 2007
 2007
-2009
-2012
-2006
-2006
-2006
-2008
-2013
-2006
+
+14
+
+Entrata in vigore
 
 0.515.091.4
 
@@ -1064,39 +1072,76 @@ Residuati bellici esplosivi. Prot. V
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
+Stati Uniti*
+Sudafrica
+Svezia
+Svizzera
+Tagikistan
+Tunisia
+Turkmenistan
+Ucraina
 Ungheria
 Uruguay
 Zambia
 
+21 gennaio
+24 gennaio
+2 giugno
+12 maggio
+18 maggio
+7 marzo
+23 luglio
+17 maggio
 13 novembre
 7 agosto
 25 settembre
 
-*
-
-a
-
 Entrata in vigore
 
+2009
+2012
+2004
+2006
+2006
+2008
+2012
+2005
 2006
 2007
 2013
 
+21 luglio
+24 luglio
+12 novembre
+12 novembre
+18 novembre
+7 settembre
+23 gennaio
+12 novembre
 13 maggio
 7 febbraio
 25 marzo
 
+2009
+2012
+2006
+2006
+2006
+2008
+2013
+2006
 2007
 2008
 2014
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Per il Regno in Europa.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Per il Regno in Europa.
 
 15
 
@@ -1104,4 +1149,4 @@ Per il Regno in Europa.
 
 16
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
