@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2013-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20131030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20131030-fr-pdf-a.pdf"
+version: "2016-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20160615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20160615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 octobre 19961
 Instrument de ratification déposé par la Suisse le 27 mars 1997
 Entrée en vigueur pour la Suisse le 26 avril 1997
 
-(Etat le 30 octobre 2013)
+(Etat le 15 juin 2016)
 
 Les Etats parties à la présente Convention,
 notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine et dans
@@ -96,13 +96,13 @@ Première partie
 Art. 1
 Aux fins de la présente Convention, l’expression «discrimination à l’égard des femmes» vise toute distinction, exclusion ou restriction fondée sur le sexe qui a pour
 effet ou pour but de compromettre ou de détruire la reconnaissance, la jouissance ou
+l’exercice par les femmes, quel que soit leur état matrimonial, sur la base de l’égalité
 2
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 0.108
 
-l’exercice par les femmes, quel que soit leur état matrimonial, sur la base de l’égalité
 de l’homme et de la femme, des droits de l’homme et des libertés fondamentales
 dans les domaines politique, économique, social, culturel et civil ou dans tout autre
 domaine.
@@ -133,8 +133,7 @@ femmes contre tout acte discriminatoire;
 d)
 
 s’abstenir de tout acte ou pratique discriminatoire à l’égard des femmes et
-faire en sorte que les autorités publiques et les institutions publiques se
-conforment à cette obligation;
+faire en sorte que les autorités publiques et les institutions publiques se conforment à cette obligation;
 
 e)
 
@@ -158,15 +157,14 @@ politique, social, économique et culturel, toutes les mesures appropriées, y c
 des dispositions législatives, pour assurer le plein développement et le progrès des
 femmes, en vue de leur garantir l’exercice et la jouissance des droits de l’homme et
 des libertés fondamentales sur la base de l’égalité avec les hommes.
-
-3
+Art. 4
+1. L’adoption par les Etats parties de mesures temporaires spéciales visant à accélérer l’instauration d’une égalité de fait entre les hommes et les femmes n’est pas con3
 
 0.108
 
 Droits de l’homme et libertés fondamentales
 
-Art. 4
-1. L’adoption par les Etats parties de mesures temporaires spéciales visant à accélérer l’instauration d’une égalité de fait entre les hommes et les femmes n’est pas considérée comme un acte de discrimination tel qu’il est défini dans la présente Convention, mais ne doit en aucune façon avoir pour conséquence le maintien de normes
+sidérée comme un acte de discrimination tel qu’il est défini dans la présente Convention, mais ne doit en aucune façon avoir pour conséquence le maintien de normes
 inégales ou distinctes; ces mesures doivent être abrogées dès que les objectifs en
 matière d’égalité de chances et de traitement ont été atteints.
 2. L’adoption par les Etats parties de mesures spéciales, y compris de mesures prévues dans la présente Convention, qui visent à protéger la maternité n’est pas considérée comme un acte discriminatoire.
@@ -208,14 +206,14 @@ de prendre part à l’élaboration de la politique de l’Etat et à son exécu
 occuper des emplois publics et exercer toutes les fonctions publiques à tous
 les échelons du gouvernement;
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
-
 c)
-
-0.108
 
 de participer aux organisations et associations non gouvernementales
 s’occupant de la vie publique et politique du pays.
+
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
+
+0.108
 
 Art. 8
 Les Etats parties prennent toutes les mesures appropriées pour que les femmes, dans
@@ -261,17 +259,16 @@ d)
 
 les mêmes possibilités en ce qui concerne l’octroi de bourses et autres subventions pour les études;
 
-5
-
-0.108
-
-Droits de l’homme et libertés fondamentales
-
 e)
 
 les mêmes possibilités d’accès aux programmes d’éducation permanente, y
 compris aux programmes d’alphabétisation pour adultes et d’alphabétisation
 fonctionnelle, en vue notamment de réduire au plus tôt tout écart d’instruction existant entre les hommes et les femmes;
+5
+
+0.108
+
+Droits de l’homme et libertés fondamentales
 
 f)
 
@@ -338,17 +335,17 @@ b)
 
 d’instituer l’octroi de congés de maternité payés ou ouvrant droit à des prestations sociales comparables, avec la garantie du maintien de l’emploi antérieur, des droits d’ancienneté et des avantages sociaux;
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
-
-0.108
-
 c)
 
 d’encourager la fourniture des services sociaux d’appui nécessaires pour
 permettre aux parents de combiner les obligations familiales avec les responsabilités professionnelles et la participation à la vie publique, en particulier
+
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
+
+0.108
+
 en favorisant l’établissement et le développement d’un réseau de garderies
 d’enfants;
-
 d)
 
 d’assurer une protection spéciale aux femmes enceintes dont il est prouvé
@@ -391,15 +388,15 @@ dispositions de la présente Convention aux femmes des zones rurales.
 2. Les Etats parties prennent toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans les zones rurales afin d’assurer, sur la base de
 l’égalité de l’homme et de la femme, leur participation au développement rural et à
 ses avantages et, en particulier, ils leur assurent le droit:
+a)
+
+de participer pleinement à l’élaboration et à l’exécution des plans de développement à tous les échelons;
+
 7
 
 0.108
 
 Droits de l’homme et libertés fondamentales
-
-a)
-
-de participer pleinement à l’élaboration et à l’exécution des plans de développement à tous les échelons;
 
 b)
 
@@ -449,14 +446,14 @@ qui concerne la législation relative au droit des personnes à circuler libreme
 choisir leur résidence et leur domicile.
 Art. 16
 1. Les Etats parties prennent toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans toutes les questions découlant du mariage et
+dans les rapports familiaux et, en particulier, assurent, sur la base de l’égalité de
+l’homme et de la femme:
 8
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 0.108
 
-dans les rapports familiaux et, en particulier, assurent, sur la base de l’égalité de
-l’homme et de la femme:
 a)
 
 le même droit de contracter mariage;
@@ -486,13 +483,13 @@ droits;
 
 f)
 
-les mêmes droits et responsabilités en matière de tutelle, de curatelle, de garde et d’adoption des enfants, ou d’institutions similaires, lorsque ces concepts existent dans la législation nationale; dans tous les cas, l’intérêt des
+les mêmes droits et responsabilités en matière de tutelle, de curatelle, de
+garde et d’adoption des enfants, ou d’institutions similaires, lorsque ces concepts existent dans la législation nationale; dans tous les cas, l’intérêt des
 enfants est la considération primordiale;
 
 g)
 
-les mêmes droits personnels au mari et à la femme, y compris en ce qui
-concerne le choix du nom de famille, d’une profession et d’une occupation;
+les mêmes droits personnels au mari et à la femme, y compris en ce qui concerne le choix du nom de famille, d’une profession et d’une occupation;
 
 h)
 
@@ -515,16 +512,15 @@ trente-cinquième Etat partie, de vingt-trois experts d’une haute autorité mo
 Ces experts sont élus par les Etats parties parmi leurs ressortissants et siègent à titre
 personnel, compte tenu du principe d’une répartition géographique équitable et de la
 représentation des différentes formes de civilisation ainsi que des principaux systèmes juridiques.
-
+2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats
+désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
+parmi ses ressortissants.
 9
 
 0.108
 
 Droits de l’homme et libertés fondamentales
 
-2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats
-désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
-parmi ses ressortissants.
 3. La première élection a lieu six mois après la date d’entrée en vigueur de la présente Convention. Trois mois au moins avant la date de chaque élection, le Secrétaire général de l’Organisation des Nations Unies adresse une lettre aux Etats parties
 pour les inviter à soumettre leurs candidatures dans un délai de deux mois. Le Secrétaire général dresse une liste alphabétique de tous les candidats, en indiquant par
 quel Etat ils ont été désignés, liste qu’il communique aux Etats parties.
@@ -552,9 +548,6 @@ Art. 18
 des Nations Unies, pour examen par le Comité, un rapport sur les mesures d’ordre
 législatif, judiciaire, administratif ou autre qu’ils ont adoptées pour donner effet aux
 dispositions de la présente Convention et sur les progrès réalisés à cet égard:
-
-10
-
 a)
 
 dans l’année suivant l’entrée en vigueur de la Convention dans l’Etat intéressé;
@@ -563,12 +556,15 @@ b)
 
 puis tous les quatre ans, ainsi qu’à la demande du Comité.
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+2. Les rapports peuvent indiquer les facteurs et difficultés influant sur la mesure
+dans laquelle sont remplies les obligations prévues par la présente Convention.
+
+10
+
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 0.108
 
-2. Les rapports peuvent indiquer les facteurs et difficultés influant sur la mesure
-dans laquelle sont remplies les obligations prévues par la présente Convention.
 Art. 19
 1. Le Comité adopte son propre règlement intérieur.
 2. Le Comité élit son Bureau pour une période de deux ans.
@@ -605,6 +601,7 @@ b)
 
 dans toute autre convention, tout autre traité ou accord international en
 vigueur dans cet Etat.
+
 11
 
 0.108
@@ -644,7 +641,7 @@ Etats parties à la Convention. La notification prendra effet à la date de réc
 
 12
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 0.108
 
@@ -673,7 +670,7 @@ Fait à New York le 18 décembre 1979.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 6 mars 20124
+Champ d’application le 15 juin 20164
 Etats parties
 
 Ratification
@@ -693,7 +690,7 @@ Arabie Saoudite*
 Argentine*
 Arménie
 Australie*
-Autriche* **
+Autriche**
 Azerbaïdjan
 Bahamas*
 Bahreïn*
@@ -714,11 +711,9 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada**
+Canada* **
 Cap-Vert
 Chili*
-Chine*
-Hong Konga
 
 5 mars
 15 décembre
@@ -756,8 +751,6 @@ Hong Konga
 10 décembre
 5 décembre
 7 décembre
-4 novembre
-14 octobre
 
 4
 
@@ -801,8 +794,6 @@ Entrée en vigueur
 1981
 1980 A
 1989
-1980
-1996
 
 4 avril
 14 janvier
@@ -840,8 +831,6 @@ Entrée en vigueur
 9 janvier
 3 septembre
 6 janvier
-3 septembre
-13 novembre
 
 2003
 1996
@@ -879,14 +868,13 @@ Entrée en vigueur
 1982
 1981
 1990
-1981
-1996
 
-RO 1999 1592, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649 et 2012 1489.
+RO 1999 1579, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649, 2012 1489,
+2013 4341, 2016 2275.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 Etats parties
 
@@ -895,7 +883,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Macaob *
+Chine*
+Hong Kong a
+Macao b *
 Chypre
 Colombie
 Comores
@@ -937,9 +927,9 @@ Honduras
 Hongrie**
 Iles Cook
 Iles Marshall
-Inde*
-Indonésie*
 
+4 novembre
+14 octobre
 19 octobre
 23 juillet
 19 janvier
@@ -982,13 +972,13 @@ Indonésie*
 22 décembre
 11 août
 2 mars
-9 juillet
-13 septembre
 
 0.108
 
 Entrée en vigueur
 
+1980
+1996
 1999
 1985 A
 1982
@@ -1031,9 +1021,9 @@ Entrée en vigueur
 1980
 2006 A
 2006 A
-1993
-1984
 
+3 septembre
+13 novembre
 20 décembre
 22 août
 18 février
@@ -1076,9 +1066,9 @@ Entrée en vigueur
 3 septembre
 10 septembre
 1er avril
-8 août
-13 octobre
 
+1981
+1996
 1999
 1985
 1982
@@ -1121,8 +1111,6 @@ Entrée en vigueur
 1981
 2006
 2006
-1993
-1984
 15
 
 0.108
@@ -1136,6 +1124,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iles Salomon
+Inde*
+Indonésie*
 Iraq*
 Irlande* **
 Islande
@@ -1177,10 +1168,10 @@ Monténégro
 Mozambique
 Myanmar*
 Namibie
-Nauru
-Népal
-Nicaragua
 
+6 mai
+9 juillet
+13 septembre
 13 août
 23 décembre
 18 juin
@@ -1222,14 +1213,14 @@ Nicaragua
 21 avril
 22 juillet
 23 novembre
-23 juin
-22 avril
-27 octobre
 
 16
 
 Entrée en vigueur
 
+2002 A
+1993
+1984
 1986 A
 1985 A
 1985
@@ -1271,10 +1262,10 @@ Entrée en vigueur
 1997 A
 1997 A
 1992 A
-2011 A
-1991
-1981
 
+5 juin
+8 août
+13 octobre
 12 septembre
 22 janvier
 18 juillet
@@ -1316,10 +1307,10 @@ Entrée en vigueur
 16 mai
 21 août
 23 décembre
-23 juillet
-22 mai
-26 novembre
 
+2002
+1993
+1984
 1986
 1986
 1985
@@ -1361,11 +1352,8 @@ Entrée en vigueur
 1997
 1997
 1992
-2011
-1991
-1981
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 Etats parties
 
@@ -1374,6 +1362,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nauru
+23 juin
+Népal
+22 avril
+Nicaragua
+27 octobre
 Niger*
 8 octobre
 Nigéria
@@ -1392,6 +1386,8 @@ Ouzbékistan
 19 juillet
 Pakistan*
 12 mars
+Palestine
+2 avril
 Panama
 29 octobre
 Papouasie-Nouvelle-Guinée
@@ -1400,10 +1396,14 @@ Paraguay
 6 avril
 Pays-Bas* ** c
 23 juillet
+Anguilla*
+16 mars
 Aruba
 23 juillet
 Curaçao
 23 juillet
+Iles Cayman*
+16 mars
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 23 juillet
@@ -1447,23 +1447,14 @@ Sainte-Lucie
 8 octobre
 Saint-Kitts-et-Nevis
 25 avril
-Saint-Vincent-et-les Grenadines
-4 août
-Salomon, Iles
-6 mai
-Samoa
-25 septembre
-Sao Tomé-et-Principe
-3 juin
-Sénégal
-5 février
-Serbie
-12 mars
 
 0.108
 
 Entrée en vigueur
 
+2011 A
+1991
+1981
 1999 A
 1985
 1981
@@ -1473,13 +1464,19 @@ Entrée en vigueur
 1985
 1995 A
 1996 A
+2014 A
 1981
 1995 A
 1987 A
 1991
+2016
 1991
 1991
+2016
 
+23 juillet
+22 mai
+26 novembre
 7 novembre
 13 juillet
 3 septembre
@@ -1489,13 +1486,19 @@ Entrée en vigueur
 21 août
 18 août
 11 avril
+2 mai
 28 novembre
 11 février
 6 mai
 22 août
+16 mars
 22 août
 22 août
+16 mars
 
+2011
+1991
+1981
 1999
 1985
 1981
@@ -1505,12 +1508,15 @@ Entrée en vigueur
 1985
 1995
 1996
+2014
 1981
 1995
 1987
 1991
+2016
 1991
 1991
+2016
 
 1991
 1991
@@ -1562,12 +1568,6 @@ Entrée en vigueur
 1981
 1982 A
 1985 A
-1981 A
-2002 A
-1992 A
-2003
-1985
-2001 S
 
 7 mai
 7 mai
@@ -1577,12 +1577,6 @@ Entrée en vigueur
 3 septembre
 7 novembre
 25 mai
-3 septembre
-5 juin
-25 octobre
-3 juillet
-7 mars
-27 avril
 
 1986
 1986
@@ -1592,12 +1586,6 @@ Entrée en vigueur
 1981
 1982
 1985
-1981
-2002
-1992
-2003
-1985
-1992
 17
 
 0.108
@@ -1611,11 +1599,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Vincent-et-les Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Singapour*
 Slovaquie**
 Slovénie
+Soudan du Sud
 Sri Lanka
 Suède**
 Suisse*
@@ -1642,11 +1636,17 @@ Yémen*
 Zambie
 Zimbabwe
 
+4 août
+25 septembre
+3 juin
+5 février
+12 mars
 5 mai
 11 novembre
 5 octobre
 28 mai
 6 juillet
+30 avril
 5 octobre
 2 juillet
 27 mars
@@ -1673,20 +1673,19 @@ Zimbabwe
 21 juin
 13 mai
 
-*
-**
-
-a
-
-18
-
 Entrée en vigueur
 
+1981 A
+1992 A
+2003
+1985
+2001 S
 1992
 1988
 1995 A
 1993 S
 1992 S
+2015 A
 1981
 1980
 1997
@@ -1713,11 +1712,17 @@ Entrée en vigueur
 1985
 1991 A
 
+3 septembre
+25 octobre
+3 juillet
+7 mars
+27 avril
 4 juin
 11 décembre
 4 novembre
 1er janvier
 25 juin
+30 mai
 4 novembre
 3 septembre
 26 avril
@@ -1744,11 +1749,17 @@ Entrée en vigueur
 21 juillet
 12 juin
 
+1981
+1992
+2003
+1985
+1992
 1992
 1988
 1995
 1993
 1991
+2015
 1981
 1981
 1997
@@ -1775,22 +1786,20 @@ Entrée en vigueur
 1985
 1991
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections, à l’exception des réserves de la Suisse, ne sont
-pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
-du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,
-les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
-populaire de Chine demeurent applicables à la RAS.
+* Réserves et déclarations.
+** Objections.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+18
+
+Elimination de toutes les formes de discrimination à l’égard des femmes. Conv.
 
 Etats parties
+
+a
 
 b
 
@@ -1805,11 +1814,17 @@ succession (S)
 
 Entrée en vigueur
 
-Du 27 avril 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
-est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la convention est également
-applicable à la RAS Macao à partir du 20 déc. 1999.
+Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient
+applicables à Hong Kong avant sa rétrocession à la République populaire de Chine
+demeurent applicables à la RAS.
+Du 27 avril 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 19 oct. 1999, la convention est également applicable
+à la RAS Macao à partir du 20 déc. 1999..
 Pour le Royaume en Europe.
 
 Réserves
