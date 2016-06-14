@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2013-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20131030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20131030-de-pdf-a.pdf"
+version: "2016-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20160615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20160615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 30. Oktober 2013)
+(Stand am 15. Juni 2016)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -44,8 +44,7 @@ unter Hinweis darauf, dass die Diskriminierung der Frau die Grundsätze der Glei
 
 AS 1999 1579; BBl 1995 IV 901
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1999 1577
 3
@@ -511,6 +510,8 @@ Vorsitzenden des Ausschusses durch das Los bestimmt.
 statt. Die Amtszeit zweier der bei dieser Gelegenheit gewählten zusätzlichen Mitglieder läuft nach zwei Jahren ab; die Namen dieser beiden Mitglieder werden vom
 Ausschussvorsitzenden durch das Los bestimmt.
 (7) Zur Besetzung eines unerwartet verwaisten Sitzes ernennt der Vertragsstaat, dessen Sachverständiger aufgehört hat, Mitglied des Ausschusses zu sein, mit Zustimmung des Ausschusses einen anderen Sachverständigen unter seinen Staatsangehörigen.
+(8) Die Ausschussmitglieder erhalten mit Zustimmung der Generalversammlung
+Bezüge aus Mitteln der Vereinten Nationen; die näheren Einzelheiten werden von
 
 10
 
@@ -518,8 +519,6 @@ Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
-(8) Die Ausschussmitglieder erhalten mit Zustimmung der Generalversammlung
-Bezüge aus Mitteln der Vereinten Nationen; die näheren Einzelheiten werden von
 der Generalversammlung unter Berücksichtigung der Bedeutung der Aufgaben des
 Ausschusses festgesetzt.
 (9) Der Generalsekretär der Vereinten Nationen stellt dem Ausschuss das Personal
@@ -531,8 +530,7 @@ dieses Übereinkommens getroffenen Gesetzgebungs-, Gerichts-, Verwaltungs- und
 sonstigen Massnahmen und die diesbezüglichen Fortschritte vorzulegen, und zwar
 a)
 
-innerhalb eines Jahres nach Inkrafttreten des Übereinkommens für den
-betreffenden Staat und
+innerhalb eines Jahres nach Inkrafttreten des Übereinkommens für den betreffenden Staat und
 
 b)
 
@@ -552,15 +550,14 @@ Prüfung der von den Vertragsstaaten eingegangenen Berichte und Auskünfte Vorsc
 mit etwaigen Stellungnahmen der Vertragsstaaten in den Ausschussbericht aufgenommen.
 (2) Der Generalsekretär übermittelt die Ausschussberichte der Kommission für die
 Rechtsstellung der Frau zur Kenntnisnahme.
-
-11
+Art. 22
+Die Sonderorganisationen haben das Recht, bei Beratung der Durchführung derjenigen Bestimmungen dieses Übereinkommens vertreten zu sein, die in ihren Tätig11
 
 0.108
 
 Menschenrechte und Grundfreiheiten
 
-Art. 22
-Die Sonderorganisationen haben das Recht, bei Beratung der Durchführung derjenigen Bestimmungen dieses Übereinkommens vertreten zu sein, die in ihren Tätigkeitsbereich fallen. Der Ausschuss kann die Sonderorganisationen bitten, Berichte
+keitsbereich fallen. Der Ausschuss kann die Sonderorganisationen bitten, Berichte
 über die Durchführung des Übereinkommens auf Gebieten vorzulegen, die in ihren
 Tätigkeitsbereich fallen.
 
@@ -589,6 +586,10 @@ erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär der Vere
 Art. 26
 (1) Ein Vertragsstaat kann jederzeit durch eine an den Generalsekretär der Vereinten Nationen gerichtete schriftliche Notifikation eine Revision dieses Übereinkommens beantragen.
 (2) Die Generalversammlung der Vereinten Nationen beschliesst über etwaige hinsichtlich eines derartigen Antrags zu unternehmende Schritte.
+Art. 27
+(1) Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der
+zwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der Vereinten
+Nationen in Kraft.
 
 12
 
@@ -596,10 +597,6 @@ Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
-Art. 27
-(1) Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der
-zwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der Vereinten
-Nationen in Kraft.
 (2) Für jeden Staat, der nach Hinterlegung der zwanzigsten Ratifikations- oder Beitrittsurkunde dieses Übereinkommen ratifiziert oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 28
 (1) Der Generalsekretär der Vereinten Nationen nimmt den Wortlaut von Vorbehalten, die ein Staat bei der Ratifikation oder beim Beitritt anbringt, entgegen und leitet
@@ -642,7 +639,7 @@ Geschehen in New York am 18. Dezember 1979.
 
 Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
-Geltungsbereich am 6. März 20125
+Geltungsbereich am 15. Juni 20165
 Vertragsstaaten
 
 Ratifikation
@@ -683,11 +680,12 @@ Burkina Faso
 Burundi
 Chile*
 China*
-Hongkonga
+Hongkong a
 Macau* b
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
+Dänemark* **
 
 5. März
 2003
@@ -754,6 +752,8 @@ Côte d’Ivoire
 4. April
 1986
 18. Dezember 1995
+21. April
+1983
 
 4. April
 2003
@@ -817,6 +817,8 @@ Côte d’Ivoire
 1986
 17. Januar
 1996
+21. Mai
+1983
 
 5
 
@@ -838,7 +840,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dänemark* **
 Deutschland* **
 Dominica
 Dominikanische Republik
@@ -875,14 +876,15 @@ Jemen*
 Jordanien*
 Kambodscha
 Kamerun
-Kanada**
+Kanada* **
 Kap Verde
 Kasachstan
 Katar*
 Kenia
+Kirgisistan
+Kiribati
+Kolumbien
 
-21. April
-1983
 10. Juli
 1985
 15. September 1980
@@ -954,9 +956,13 @@ Kenia
 2009 B
 9. März
 1984 B
+10. Februar
+1997 B
+17. März
+2004 B
+19. Januar
+1982
 
-21. Mai
-1983
 9. August
 1985
 3. September 1981
@@ -1020,6 +1026,12 @@ Kenia
 2009
 8. April
 1984
+12. März
+1997
+16. April
+2004
+18. Februar
+1982
 
 16
 
@@ -1035,9 +1047,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kirgisistan
-Kiribati
-Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -1077,13 +1086,12 @@ Myanmar*
 Namibia
 Nauru
 Nepal
+Neuseeland*
+Niue*
+Nicaragua
+Niederlande* ** c
+Aruba
 
-10. Februar
-1997 B
-17. März
-2004 B
-19. Januar
-1982
 31. Oktober
 1994 B
 26. Juli
@@ -1155,13 +1163,17 @@ Nepal
 2011 B
 22. April
 1991
+10. Januar
+1985
+10. Januar
+1985
+27. Oktober
+1981
+23. Juli
+1991
+23. Juli
+1991
 
-12. März
-1997
-16. April
-2004
-18. Februar
-1982
 30. November 1994
 25. August
 1982
@@ -1231,7 +1243,15 @@ Nepal
 2011
 22. Mai
 1991
-
+9. Februar
+1985
+9. Februar
+1985
+26. November 1981
+22. August
+1991
+22. August
+1991
 17
 
 0.108
@@ -1244,21 +1264,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Neuseeland*
-10. Januar
-1985
-Niue*
-10. Januar
-1985
-Nicaragua
-27. Oktober
-1981
-Niederlande* ** c
-23. Juli
-1991
-Aruba
-23. Juli
-1991
 Curaçao
 23. Juli
 1991
@@ -1281,12 +1286,15 @@ Norwegen**
 Oman*
 7. Februar
 2006 B
-Österreich* **
+Österreich**
 31. März
 1982
 Pakistan*
 12. März
 1996 B
+Palästina
+2. April
+2014 B
 Panama
 29. Oktober
 1981
@@ -1361,22 +1369,34 @@ Slowenien
 Spanien* **
 5. Januar
 1984
-
+Sri Lanka
+5. Oktober
+1981
+St. Kitts und Nevis
+25. April
+1985 B
+St. Lucia
+8. Oktober
+1982 B
+St. Vincent und die Grenadinen
+4. August
+1981 B
+Südafrika
+15. Dezember 1995
+Südsudan
+30. April
+2015 B
+Suriname
+1. März
+1993 B
 18
 
 Inkrafttreten
 
-9. Februar
-1985
-9. Februar
-1985
-26. November 1981
 22. August
+
 1991
-22. August
-1991
-22. August
-1991
+
 22. August
 1991
 22. August
@@ -1391,6 +1411,8 @@ Inkrafttreten
 1982
 11. April
 1996
+2. Mai
+2014
 28. November 1981
 11. Februar
 1995
@@ -1434,6 +1456,17 @@ Inkrafttreten
 1991
 4. Februar
 1984
+4. November 1981
+25. Mai
+1985
+7. November 1982
+3. September 1981
+14. Januar
+1996
+30. Mai
+2015
+31. März
+1993
 
 0.108
 
@@ -1447,12 +1480,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Suriname
 Swasiland
 Syrien*
 Tadschikistan
@@ -1476,25 +1503,18 @@ Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigtes Königreich* **
+Anguilla*
 Britische Jungferninseln*
 Falklandinseln*
 Insel Man*
+Kaimaninseln*
 Südgeorgien und Südliche
 Sandwichinseln*
 Turks- und Caicosinseln*
 Vietnam*
+Zentralafrikanische Republik
+Zypern
 
-5. Oktober
-1981
-25. April
-1985 B
-8. Oktober
-1982 B
-4. August
-1981 B
-15. Dezember 1995
-1. März
-1993 B
 26. März
 2004 B
 28. März
@@ -1536,22 +1556,17 @@ Vietnam*
 2004 B
 7. April
 1986
+16. März
+2016
 7. April
 1986
 7. April
 1986
 7. April
 1986
+16. März
+2016
 
-4. November 1981
-25. Mai
-1985
-7. November 1982
-3. September 1981
-14. Januar
-1996
-31. März
-1993
 25. April
 2004
 27. April
@@ -1590,83 +1605,74 @@ Vietnam*
 5. November 2004
 7. Mai
 1986
+16. März
+2016
 7. Mai
 1986
 7. Mai
 1986
 7. Mai
 1986
+16. März
+2016
 
 7. April
 7. April
 17. Februar
+21. Juni
+23. Juli
 
 7. Mai
 7. Mai
 19. März
+21. Juli
+22. August
 
 1986
 1986
 1982
+1991 B
+1985 B
 
 1986
 1986
 1982
+1991
+1985
+
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehnungserklärung Grossbritanniens in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere
+Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesisch-britischen
+Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der Rückgabe an die
+Volksrepublik China in Hongkong anwendbar waren, auch in der SAR anwendbar.
 
 19
 
 0.108
 
-Menschenrechte und Grundfreiheiten
-
 Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Zentralafrikanische Republik
-Zypern
-
-21. Juni
-23. Juli
-
-*
-**
-
-a
 
 b
 
 c
 
+Menschenrechte und Grundfreiheiten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
 Inkrafttreten
 
-1991 B
-1985 B
-
-21. Juli
-22. August
-
-1991
-1985
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehnungserklärung
-Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine
-Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischbritischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der
-Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der SAR
-anwendbar.
 Vom 27. April 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 19. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
+chinesischen Erklärung vom 19. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
+der SAR Macau anwendbar.
 Für das Königreich in Europa.
 
 Vorbehalte

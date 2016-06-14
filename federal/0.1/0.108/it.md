@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2013-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20131030/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20131030-it-pdf-a.pdf"
+version: "2016-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20160615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20160615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19962
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
 Entrata in vigore per la Svizzera il 26 aprile 1997
 
-(Stato 30 ottobre 2013)
+(Stato 15 giugno 2016)
 
 Gli Stati parte della presente Convenzione,
 Visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -48,8 +48,7 @@ misura delle loro possibilità,
 
 RU 1999 1579; FF 1995 IV 809
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1999 1577
 3
@@ -101,7 +100,7 @@ Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
-Parte prima
+Parte prima:
 Art. 1
 Ai fini della presente Convenzione, l’espressione «discriminazione nei confronti
 della donna» concerne ogni distinzione, esclusione o limitazione basata sul sesso,
@@ -188,7 +187,7 @@ Gli Stati parte prendono ogni misura adeguata, comprese le disposizioni legislat
 per reprimere, in ogni sua forma, il traffico e lo sfruttamento della prostituzione
 delle donne.
 
-Parte seconda
+Parte seconda:
 Art. 7
 Gli Stati parte prendono ogni misura adeguata ad eliminare la discriminazione nei
 confronti delle donne nella vita politica e pubblica del Paese e, in particolare, assicurano loro, in condizioni di parità con gli uomini, il diritto:
@@ -223,7 +222,7 @@ della moglie, sia rendendola apolide sia trasmettendole la cittadinanza del mari
 2. Gli Stati parte accordano alla donna diritti uguali a quelli dell’uomo in merito alla
 cittadinanza dei loro figli.
 
-Parte terza
+Parte terza:
 Art. 10
 Gli Stati parte prendono tutte le misure adeguate per eliminare la discriminazione nei
 confronti delle donne al fine di assicurare loro gli stessi diritti degli uomini per
@@ -422,7 +421,7 @@ h)
 
 di beneficiare di condizioni di vita decenti, in particolare per quanto concerne l’alloggio, il risanamento, la fornitura dell’acqua e dell’elettricità, i trasporti e le comunicazioni.
 
-Parte quarta
+Parte quarta:
 Art. 15
 1. Gli Stati parte riconoscono alla donna la parità con l’uomo di fronte alla legge.
 2. Gli Stati parte riconoscono alla donna, in materia civile, una capacità giuridica
@@ -491,7 +490,7 @@ gratuito quanto oneroso.
 2. I fidanzamenti ed i matrimoni tra fanciulli non avranno effetti giuridici e tutte le
 misure necessarie, comprese le disposizioni legislative, saranno prese al fine di fissare un’età minima per il matrimonio, rendendo obbligatoria l’iscrizione del matrimonio su un registro ufficiale.
 
-Parte quinta
+Parte quinta:
 Art. 17
 1. Al fine di esaminare i progressi realizzati nell’applicazione della presente Convenzione, viene istituito un Comitato per l’eliminazione della discriminazione nei
 confronti della donna (qui di seguito detto il Comitato) composto, al momento dell’entrata in vigore della Convenzione, di 18, e dopo la ratifica o l’adesione del trentacinquesimo Stato parte, di 23 esperti di alta autorità morale ed eminentemente
@@ -576,7 +575,7 @@ dell’applicazione di ogni disposizione della presente Convenzione che rientri 
 presentare dei rapporti sull’applicazione della Convenzione nei campi che rientrano
 nell’ambito delle loro attività.
 
-Parte sesta
+Parte sesta:
 Art. 23
 Nessuna disposizione della presente Convenzione pregiudicherà le eventuali disposizioni più favorevoli a realizzare l’uguaglianza tra l’uomo e la donna già contenute:
 a)
@@ -656,7 +655,7 @@ Fatto a New York il 18 dicembre 1979.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo di applicazione il 6 marzo 20125
+Campo d’applicazione il 15 giugno 20165
 Stati partecipanti
 
 Ratifica
@@ -674,7 +673,7 @@ Arabia Saudita*
 Argentina*
 Armenia
 Australia*
-Austria* **
+Austria**
 Azerbaigian
 Bahamas*
 Bahrein*
@@ -695,10 +694,11 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada**
+Canada* **
 Capo Verde
 Ceca, Repubblica**
 Ciad
+Cile*
 
 5 marzo
 11 maggio
@@ -735,6 +735,7 @@ Ciad
 5 dicembre
 22 febbraio
 9 giugno
+7 dicembre
 
 5
 
@@ -777,6 +778,7 @@ Entrata in vigore
 1980 A
 1993 S
 1995 A
+1989
 
 4 aprile
 10 giugno
@@ -813,10 +815,7 @@ Entrata in vigore
 3 settembre
 1° gennaio
 9 luglio
-
-RU 1999 1592, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649 e 2012 1489.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+6 gennaio
 
 2003
 1994
@@ -853,6 +852,10 @@ DFAE (www.dfae.admin.ch/trattati).
 1981
 1993
 1995
+1990
+
+RU 1999 1579, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649, 2012 1489, 2013 4341
+e 2016 2275.Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
@@ -863,9 +866,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cile*
 Cina*
-Hong Konga
+Hong Kong a
 Macao* b
 Cipro
 Colombia
@@ -875,7 +877,7 @@ Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba*
 Danimarca* **
@@ -904,8 +906,9 @@ Giordania*
 Grecia**
 Grenada
 Guatemala
+Guinea
+Guinea equatoriale
 
-7 dicembre
 4 novembre
 14 ottobre
 19 ottobre
@@ -946,12 +949,13 @@ Guatemala
 7 giugno
 30 agosto
 12 agosto
+9 agosto
+23 ottobre
 
 0.108
 
 Entrata in vigore
 
-1989
 1980
 1996
 1999
@@ -992,8 +996,9 @@ Entrata in vigore
 1983
 1990
 1982
+1982
+1984 A
 
-6 gennaio
 3 settembre
 13 novembre
 20 dicembre
@@ -1034,8 +1039,9 @@ Entrata in vigore
 7 luglio
 29 settembre
 11 settembre
+8 settembre
+22 novembre
 
-1990
 1981
 1996
 1999
@@ -1076,6 +1082,8 @@ Entrata in vigore
 1983
 1990
 1982
+1982
+1984
 
 15
 
@@ -1090,8 +1098,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guinea
-Guinea equatoriale
 Guinea-Bissau
 Guyana
 Haiti
@@ -1131,9 +1137,10 @@ Mauritania*
 Maurizio*
 Messico* **
 Micronesia*
+Moldova
+Monaco*
+Mongolia
 
-9 agosto
-23 ottobre
 23 agosto
 17 luglio
 20 luglio
@@ -1173,13 +1180,14 @@ Micronesia*
 9 luglio
 23 marzo
 1° settembre
+1° luglio
+18 marzo
+20 luglio
 
 16
 
 Entrata in vigore
 
-1982
-1984 A
 1985
 1980
 1981
@@ -1219,9 +1227,10 @@ Entrata in vigore
 1984 A
 1981
 2004 A
+1994 A
+2005 A
+1981
 
-8 settembre
-22 novembre
 22 settembre
 3 settembre
 3 settembre
@@ -1261,9 +1270,10 @@ Entrata in vigore
 8 agosto
 3 settembre
 1° ottobre
+31 luglio
+17 aprile
+3 settembre
 
-1982
-1984
 1985
 1981
 1981
@@ -1303,6 +1313,9 @@ Entrata in vigore
 1984
 1981
 2004
+1994
+2005
+1981
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
@@ -1313,12 +1326,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Moldova
-1° luglio
-Monaco*
-18 marzo
-Mongolia
-20 luglio
 Montenegro
 23 ottobre
 Mozambico
@@ -1358,6 +1365,8 @@ Sint Maarten
 23 luglio
 Pakistan*
 12 marzo
+Palestina
+2 aprile
 Panama
 29 ottobre
 Papua Nuova Guinea
@@ -1374,6 +1383,10 @@ Qatar*
 29 aprile
 Regno Unito* **
 7 aprile
+Anguilla*
+16 marzo
+Cayman, Isole*
+16 marzo
 Georgia del Sud e Isole Sandwich
 del Sud*
 7 aprile
@@ -1393,14 +1406,13 @@ Ruanda
 2 marzo
 Russia
 23 gennaio
+Saint Kitts e Nevis
+25 aprile
 
 0.108
 
 Entrata in vigore
 
-1994 A
-2005 A
-1981
 2006 S
 1997 A
 1997 A
@@ -1418,9 +1430,6 @@ Entrata in vigore
 1991
 1991
 
-31 luglio
-17 aprile
-3 settembre
 3 giugno
 16 maggio
 21 agosto
@@ -1438,9 +1447,6 @@ Entrata in vigore
 22 agosto
 22 agosto
 
-1994
-2005
-1981
 2006
 1997
 1997
@@ -1461,6 +1467,7 @@ Entrata in vigore
 1991
 1991
 1996 A
+2014 A
 1981
 1995 A
 1987 A
@@ -1469,10 +1476,13 @@ Entrata in vigore
 1980
 2009 A
 1986
+2016
+2016
 
 22 agosto
 22 agosto
 11 aprile
+2 maggio
 28 novembre
 11 febbraio
 6 maggio
@@ -1481,10 +1491,13 @@ Entrata in vigore
 3 settembre
 29 maggio
 7 maggio
+16 marzo
+16 marzo
 
 1991
 1991
 1996
+2014
 1981
 1995
 1987
@@ -1493,6 +1506,8 @@ Entrata in vigore
 1981
 2009
 1986
+2016
+2016
 
 1986
 1986
@@ -1503,6 +1518,7 @@ Entrata in vigore
 1982
 1981
 1981
+1985 A
 
 7 maggio
 7 maggio
@@ -1513,6 +1529,7 @@ Entrata in vigore
 6 febbraio
 3 settembre
 3 settembre
+25 maggio
 
 1986
 1986
@@ -1523,6 +1540,7 @@ Entrata in vigore
 1982
 1981
 1981
+1985
 
 17
 
@@ -1537,7 +1555,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -1554,6 +1571,7 @@ Slovenia
 Spagna* **
 Sri Lanka
 Sudafrica
+Sudan del Sud
 Suriname
 Svezia**
 Svizzera*
@@ -1576,9 +1594,7 @@ Uzbekistan
 Vanuatu
 Venezuela*
 Vietnam*
-Yemen*
 
-25 aprile
 8 ottobre
 4 agosto
 6 maggio
@@ -1595,6 +1611,7 @@ Yemen*
 5 gennaio
 5 ottobre
 15 dicembre
+30 aprile
 1° marzo
 2 luglio
 27 marzo
@@ -1617,13 +1634,11 @@ Yemen*
 8 settembre
 2 maggio
 17 febbraio
-30 maggio
 
 18
 
 Entrata in vigore
 
-1985 A
 1982 A
 1981 A
 2002 A
@@ -1640,6 +1655,7 @@ Entrata in vigore
 1984
 1981
 1995
+2015 A
 1993 A
 1980
 1997
@@ -1662,9 +1678,7 @@ Entrata in vigore
 1995 A
 1983
 1982
-1984 A
 
-25 maggio
 7 novembre
 3 settembre
 5 giugno
@@ -1681,6 +1695,7 @@ Entrata in vigore
 4 febbraio
 4 novembre
 14 gennaio
+30 maggio
 31 marzo
 3 settembre
 26 aprile
@@ -1703,9 +1718,7 @@ Entrata in vigore
 8 ottobre
 1° giugno
 19 marzo
-29 giugno
 
-1985
 1982
 1981
 2002
@@ -1722,6 +1735,7 @@ Entrata in vigore
 1984
 1981
 1996
+2015
 1993
 1981
 1997
@@ -1744,7 +1758,6 @@ Entrata in vigore
 1995
 1983
 1982
-1984
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
@@ -1755,43 +1768,53 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Yemen*
 Zambia
 Zimbabwe
 
+30 maggio
 21 giugno
 13 maggio
+
+*
+**
+
+a
+
+b
+
+c
 
 0.108
 
 Entrata in vigore
 
+1984 A
 1985
 1991 A
 
+29 giugno
 21 luglio
 12 giugno
 
+1984
 1985
 1991
 
-*
-
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della
 Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
-a Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione
-d'estensione territoriale del Regno Unito. A partire dal 1° lugl. 1997, Hong Kong è divenuta
-una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In virtù della
-dichiarazione sino-britannica del 19 dic. 1984, gli accordi che sono stati applicati a Hong
-Kong prima della sua retrocessione alla Repubblica popolare di Cina rimangono applicabili
-anche nella RAS.
-b Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-c Per il Regno in Europa.
-**
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione
+d’estensione territoriale del Regno Unito. A partire dal 1° lugl. 1997, Hong Kong è divenuta una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In virtù
+della dichiarazione sino-britannica del 19 dic. 1984, gli acc. che sono stati applicati a Hong
+Kong prima della sua retrocessione.
+Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic.
+1999.
+Per il Regno in Europa.
 
 Riserva
 Svizzera6
@@ -1799,8 +1822,7 @@ a. Riserva relativa all’articolo 7 lettera b:7
 ...
 b. Riserva relativa all’articolo 16 paragrafo 1 lettera g:8
 ...
-c. Riserva relativa all’articolo 15 paragrafo 2 e all’articolo 16 paragrafo 1
-lettera h:
+c. Riserva relativa all’articolo 15 paragrafo 2 e all’articolo 16 paragrafo 1 lettera h:
 Le disposizioni si applicano facendo salve determinate disposizioni transitorie del
 regime dei beni matrimoniali (art. 9e e 10 tit. fin. CC).
 
