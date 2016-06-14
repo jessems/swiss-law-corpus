@@ -4,14 +4,14 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20131001-de-pdf-a.pdf"
+version: "2016-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20160615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20160615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.515.091.4
-
 Übersetzung1
+
+0.515.091.4
 
 Protokoll
 über explosive Kriegsmunitionsrückstände
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 1. Oktober 2013)
+(Stand am 15. Juni 2016)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten schwerwiegende humanitäre Probleme verursachen,
@@ -35,18 +35,13 @@ sowie in dem Bestreben, durch die in einem Technischen Anhang niedergelegten
 freiwilligen bewährten Verfahren zur Verbesserung der Verlässlichkeit von Munition allgemeine vorbeugende Massnahmen zu treffen und somit das Vorkommen
 explosiver Kriegsmunitionsrückstände auf ein Mindestmass zu beschränken,
 sind wie folgt übereingekommen:
-Art. 1
 
-Allgemeine Bestimmungen und Anwendungsbereich
-
-1. Die Hohen Vertragsparteien kommen im Einklang mit der Charta der Vereinten
-Nationen3 und den für sie geltenden Regeln des in bewaffneten Konflikten anwendAS 2006 3871; BBl 2005 5579
+AS 2006 3871; BBl 2005 5579
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung. Die amtliche schweizerische Übersetzung ist mit den Aussenministerien Deutschlands, Österreichs und Liechtensteins abgestimmt. Deutschland und
-Österreich werden in ihren amtlichen deutschsprachigen Übersetzungen durchgehend die
-in der nachfolgenden Übersicht wiedergegebenen abweichenden Begriffe verwenden und
-die daraus folgenden notwendigen grammatischen Anpassungen vornehmen:
+Übersetzung des französischen Originaltexts.Die amtliche schweizerische Übersetzung ist
+mit den Aussenministerien Deutschlands, Österreichs und Liechtensteins abgestimmt.
+Deutschland und Österreich werden in ihren amtlichen deutschsprachigen Übersetzungen
+durchgehend die in der nachfolgenden Übersicht wiedergegebenen abweichenden Begriffe verwenden und die daraus folgenden notwendigen grammatischen Anpassungen vornehmen:
 In den für die Schweiz und Liechtenstein
 In den für Deutschland und Österreich
 amtlichen deutschsprachigen Übersetzungen
@@ -54,22 +49,24 @@ amtlichen deutschsprachigen Überverwendete Begriffe:
 setzungen verwendete Begriffe:
 explosive Kampfmittel
 explosive Munition
-explosive Kampfmittelaltlasten
-bestehende explosive Kriegsmunitionsrückstände
-explosive Kriegsmunitionsrückstände
+bestehende explosive Kriegsmunitionsrückexplosive Kampfmittelaltlasten
+stände
 explosive Kampfmittelrückstände
+explosive Kriegsmunitionsrückstände
 2
 AS 2006 3869
-3
-SR 0.120
 
 1
 
 0.515.091.4
+Art. 1
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-baren Völkerrechts überein, die in diesem Protokoll niedergelegten Verpflichtungen
+Allgemeine Bestimmungen und Anwendungsbereich
+
+1. Die Hohen Vertragsparteien kommen im Einklang mit der Charta der Vereinten
+Nationen3 und den für sie geltenden Regeln des in bewaffneten Konflikten anwendbaren Völkerrechts überein, die in diesem Protokoll niedergelegten Verpflichtungen
 sowohl einzeln als auch in Zusammenarbeit mit anderen Hohen Vertragsparteien
 einzuhalten, um die von explosiven Kriegsmunitionsrückständen ausgehenden
 Gefahren und Wirkungen nach Konflikten auf ein Mindestmass zu beschränken.
@@ -85,6 +82,7 @@ Begriffsbestimmungen
 
 Im Sinne dieses Protokolls:
 
+3
 4
 5
 6
@@ -122,18 +120,19 @@ explosive Munition und aufgegebene explosive Munition;
 5.
 
 bedeutet bestehende explosive Kriegsmunitionsrückstände nicht zur Wirkung gelangte explosive Munition und aufgegebene explosive Munition, die
-vor dem Inkrafttreten dieses Protokolls für die Hohe Vertragspartei, in deren
-Hoheitsgebiet sie sich befinden, vorhanden waren.
 
+SR 0.120
 SR 0.515.091
 SR 0.515.091.3
 SR 0.515.091.2
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
-Art. 3
-
 0.515.091.4
+
+vor dem Inkrafttreten dieses Protokolls für die Hohe Vertragspartei, in deren
+Hoheitsgebiet sie sich befinden, vorhanden waren.
+Art. 3
 
 Räumung, Beseitigung oder Zerstörung
 explosiver Kriegsmunitionsrückstände
@@ -167,16 +166,17 @@ d) Ergreifung von Massnahmen zur Mobilisierung von Mitteln für die Durchfüh
 Vertragsparteien und die an einem bewaffneten Konflikt beteiligten Parteien internationale Normen einschliesslich der Internationalen Normen für Minenaktionen
 (International Mine Action Standards, IMAS).
 5. Die Hohen Vertragsparteien arbeiten gegebenenfalls sowohl untereinander als
-auch mit anderen Staaten, einschlägigen regionalen und internationalen Organisationen sowie nichtstaatlichen Organisationen bei der Bereitstellung von Hilfe unter
+auch mit anderen Staaten, einschlägigen regionalen und internationalen Organisatio3
+
+0.515.091.4
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+nen sowie nichtstaatlichen Organisationen bei der Bereitstellung von Hilfe unter
 anderem technischer, finanzieller, materieller und personeller Art zusammen –
 einschliesslich, wenn die Umstände es zulassen, bei der Ergreifung gemeinsamer
 Massnahmen, die notwendig sind, um diesen Artikel umzusetzen.
-3
-
-0.515.091.4
 Art. 4
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Aufzeichnung, Aufbewahrung und Weitergabe von Informationen
 
@@ -213,7 +213,14 @@ humanitärer und militärischer Erwägungen durchführbar oder praktisch möglic
 sind. Zu diesen Vorsichtsmassnahmen können Warnungen, Aufklärung der Zivilbevölkerung über Gefahren, Kennzeichnung, Absperrung und Überwachung des von
 explosiven Kriegsmunitionsrückständen betroffenen Gebiets, wie in Teil 2 des
 Technischen Anhangs beschrieben, gehören.
+
+4
+
+Explosive Kriegsmunitionsrückstände. Prot. V
+
 Art. 6
+
+0.515.091.4
 
 Vorkehrungen zum Schutz humanitärer Missionen
 und Organisationen vor den Wirkungen explosiver
@@ -221,12 +228,6 @@ Kriegsmunitionsrückstände
 
 1. Jede Hohe Vertragspartei und jede an einem bewaffneten Konflikt beteiligte
 Partei:
-4
-
-Explosive Kriegsmunitionsrückstände. Prot. V
-
-0.515.091.4
-
 a)
 
 schützt humanitäre Missionen oder Organisationen, die mit Zustimmung
@@ -266,11 +267,6 @@ Zusammenarbeit und Hilfe
 1. Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet Hilfe bei der Kennzeichnung und Räumung, Beseitigung oder Zerstörung explosiver Kriegsmunitionsrückstände, sowie bei der Aufklärung der Zivilbevölkerung über Gefahren und bei
 damit zusammenhängenden Tätigkeiten, unter anderem über das System der Vereinten Nationen, sonstige einschlägige internationale, regionale oder nationale Organisationen oder Einrichtungen, das Internationale Komitee vom Roten Kreuz, nationale Gesellschaften des Roten Kreuzes und des Roten Halbmonds und deren
 Internationale Föderation, nichtstaatliche Organisationen oder auf bilateraler Ebene.
-2. Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet Hilfe bei der Betreuung und Rehabilitation sowie der sozialen und wirtschaftlichen Wiedereingliederung
-der Opfer explosiver Kriegsmunitionsrückstände. Diese Hilfe kann unter anderem
-über das System der Vereinten Nationen, einschlägige internationale, regionale oder
-nationale Organisationen oder Einrichtungen, das Internationale Komitee vom Roten
-Kreuz, nationale Gesellschaften des Roten Kreuzes und des Roten Halbmonds und
 
 5
 
@@ -278,6 +274,11 @@ Kreuz, nationale Gesellschaften des Roten Kreuzes und des Roten Halbmonds und
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+2. Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet Hilfe bei der Betreuung und Rehabilitation sowie der sozialen und wirtschaftlichen Wiedereingliederung
+der Opfer explosiver Kriegsmunitionsrückstände. Diese Hilfe kann unter anderem
+über das System der Vereinten Nationen, einschlägige internationale, regionale oder
+nationale Organisationen oder Einrichtungen, das Internationale Komitee vom Roten
+Kreuz, nationale Gesellschaften des Roten Kreuzes und des Roten Halbmonds und
 deren Internationale Föderation, nichtstaatliche Organisationen oder auf bilateraler
 Ebene geleistet werden.
 3. Jede Hohe Vertragspartei, die hierzu in der Lage ist, leistet einen Beitrag zu den
@@ -307,16 +308,15 @@ Allgemeine vorbeugende Massnahmen
 
 1. Unter Berücksichtigung der verschiedenen Situationen und Fähigkeiten wird jede
 Hohe Vertragspartei ermutigt, allgemeine vorbeugende Massnahmen zu ergreifen,
-die darauf abzielen, das Vorkommen explosiver Kriegsmunitionsrückstände auf ein
-Mindestmass zu beschränken, darunter die in Teil 3 des Technischen Anhangs
-genannten Massnahmen, ohne darauf begrenzt zu sein.
-
 6
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
+die darauf abzielen, das Vorkommen explosiver Kriegsmunitionsrückstände auf ein
+Mindestmass zu beschränken, darunter die in Teil 3 des Technischen Anhangs
+genannten Massnahmen, ohne darauf begrenzt zu sein.
 2. Jede Hohe Vertragspartei kann freiwillig Informationen im Zusammenhang mit
 Bemühungen um die Förderung und Einführung bewährter Gepflogenheiten in
 Bezug auf Absatz 1 austauschen.
@@ -366,8 +366,10 @@ Technischer Anhang
 Dieser Technische Anhang enthält Vorschläge zu bewährten Gepflogenheiten zur
 Erreichung der in den Artikeln 4, 5 und 9 dieses Protokolls enthaltenen Ziele. Dieser
 Technische Anhang wird von den Hohen Vertragsparteien freiwillig durchgeführt.
-1. Aufzeichnung, Aufbewahrung und Freigabe von Informationen über nicht
-zur Wirkung gelangte explosive Munition und aufgegebene explosive Munition
+
+1. Aufzeichnung, Aufbewahrung und Freigabe von Informationen über
+nicht zur Wirkung gelangte explosive Munition und aufgegebene
+explosive Munition
 a)
 
 Aufzeichnung von Informationen: Ein Staat sollte sich bemühen, in Bezug
@@ -441,20 +443,21 @@ werden, wobei Probleme wie etwaige laufende militärische und humanitäre Massna
 Zuverlässigkeit von Informationen und einschlägige Sicherheitsfragen
 zu berücksichtigen sind.
 
+2. Warnung, Aufklärung über Gefahren, Kennzeichnung, Absperrung
+und Überwachung
+Schlüsselbegriffe
+a)
+
+Unter Warnung versteht man die rechtzeitige Erteilung von Sicherheitshinweisen an die Zivilbevölkerung mit dem Ziel, die von explosiven Kriegsmu-
+
 9
 
 0.515.091.4
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-2. Warnung, Aufklärung über Gefahren, Kennzeichnung, Absperrung
-und Überwachung
-Schlüsselbegriffe
-a)
-
-Unter Warnung versteht man die rechtzeitige Erteilung von Sicherheitshinweisen an die Zivilbevölkerung mit dem Ziel, die von explosiven Kriegsmunitionsrückständen ausgehenden Gefahren in betroffenen Gebieten auf ein
+nitionsrückständen ausgehenden Gefahren in betroffenen Gebieten auf ein
 Mindestmass zu beschränken.
-
 b)
 
 Die Aufklärung der Zivilbevölkerung über Gefahren sollte durch Programme zur Aufklärung über Gefahren zur Erleichterung des Informationsaustauschs zwischen betroffenen Gemeinschaften, Regierungsbehörden und
@@ -494,26 +497,26 @@ Dazu könnten gehören: Bereitstellung logistischer Unterstützung, Herstellung 
 
 Kennzeichnung, Absperrung, und Überwachung eines von explosiven
 Kriegsmunitionsrückständen betroffenen Gebiets
-h)
 
 10
 
+h)
+
 Wenn möglich sollten die an einem Konflikt beteiligten Parteien jederzeit
-während eines Konflikts und danach möglichst früh und möglichst umfassend sicherstellen, dass Gebiete, in denen sich explosive Kriegsmunitions-
+während eines Konflikts und danach möglichst früh und möglichst umfassend sicherstellen, dass Gebiete, in denen sich explosive Kriegsmunitionsrückstände befinden, gekennzeichnet, abgesperrt und überwacht werden, um
+Zivilpersonen in Übereinstimmung mit den folgenden Bestimmungen wirksam fern zu halten.
+
+i)
+
+Bei der Kennzeichnung mutmasslich gefährlicher Gebiete sollten Warnschilder verwendet werden, die so gekennzeichnet sind, dass sie die betroffene Gemeinschaft verstehen kann. Schilder und andere Begrenzungs-
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
-rückstände befinden, gekennzeichnet, abgesperrt und überwacht werden, um
-Zivilpersonen in Übereinstimmung mit den folgenden Bestimmungen wirksam fern zu halten.
-i)
-
-Bei der Kennzeichnung mutmasslich gefährlicher Gebiete sollten Warnschilder verwendet werden, die so gekennzeichnet sind, dass sie die betroffene Gemeinschaft verstehen kann. Schilder und andere Begrenzungsmarkierungen für gefährliche Gebiete sollten soweit möglich sichtbar, lesbar,
-widerstandsfähig und umweltbeständig sein und deutlich erkennbar machen,
-welche Seite der gekennzeichneten Begrenzung als innerhalb des von explosiven Kriegsmunitionsrückständen betroffenen Gebiets liegend und welche
-Seite als sicher angesehen wird.
-
+markierungen für gefährliche Gebiete sollten soweit möglich sichtbar, lesbar, widerstandsfähig und umweltbeständig sein und deutlich erkennbar machen, welche Seite der gekennzeichneten Begrenzung als innerhalb des von
+explosiven Kriegsmunitionsrückständen betroffenen Gebiets liegend und
+welche Seite als sicher angesehen wird.
 j)
 
 Für die Überwachung und Wartung dauerhafter und provisorischer Kennzeichnungssysteme sollte eine geeignete Struktur eingerichtet werden, die in
@@ -545,17 +548,14 @@ anzuwenden.
 i) Explosive Munition sollte, wenn nötig, in sicheren Einrichtungen oder
 geeigneten Behältern gelagert werden, die explosive Munition und ihre
 Bestandteile erforderlichenfalls unter kontrollierten Umgebungsbedingungen schützen.
-
+ii) Ein Staat sollte explosive Munition in und aus Einrichtungen zur Herstellung und Lagerung sowie im Feld so transportieren, dass Beschädigungen der explosiven Munition auf ein Mindestmass beschränkt werden.
+iii) Ein Staat sollte bei der Lagerung und beim Transport explosiver Munition erforderlichenfalls geeignete Behälter und kontrollierte Umgebungsbedingungen einsetzen.
 11
 
 0.515.091.4
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-ii)
-
-Ein Staat sollte explosive Munition in und aus Einrichtungen zur Herstellung und Lagerung sowie im Feld so transportieren, dass Beschädigungen der explosiven Munition auf ein Mindestmass beschränkt werden.
-iii) Ein Staat sollte bei der Lagerung und beim Transport explosiver Munition erforderlichenfalls geeignete Behälter und kontrollierte Umgebungsbedingungen einsetzen.
 iv) Die Explosionsgefahr in Lagerbeständen sollte durch das Treffen geeigneter Lagerungsvorkehrungen auf ein Mindestmass beschränkt werden.
 v) Die Staaten sollten geeignete Verfahren zur Registrierung, Verfolgung
 und Prüfung explosiver Munition einsetzen, die auch Informationen
@@ -576,9 +576,9 @@ durchführen, um zu gewährleisten, dass das Personal hinsichtlich der Munition,
 d)
 
 Weitergabe
-Ein Staat, der plant, explosive Munition an einen anderen Staat weiterzugeben, der noch nicht im Besitz dieser Art explosiver Munition war, sollte
-sich bemühen sicherzustellen, dass der empfangende Staat über die Fähigkeiten verfügt, diese explosive Munition richtig zu lagern, zu warten und
-einzusetzen.
+Ein Staat, der plant, explosive Munition an einen anderen Staat weiterzugeben, der noch nicht im Besitz dieser Art explosiver Munition war, sollte sich
+bemühen sicherzustellen, dass der empfangende Staat über die Fähigkeiten
+verfügt, diese explosive Munition richtig zu lagern, zu warten und einzusetzen.
 
 e)
 
@@ -593,7 +593,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
-Geltungsbereich am 1. Oktober 20137
+Geltungsbereich am 15. Juni 20167
 Vertragsstaaten
 
 Ratifikation
@@ -604,6 +604,7 @@ Inkrafttreten
 Albanien
 Argentinien*
 Australien
+Bahrain
 Bangladesch
 Belarus
 Belgien
@@ -616,6 +617,7 @@ China
 Hongkong
 Macau
 Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -626,20 +628,18 @@ Finnland
 Frankreich
 Gabun
 Georgien
+Grenada
+Griechenland
 Guatemala
 Guinea-Bissau
 Heiliger Stuhl*
 Honduras
 Indien
+Irak
 Irland
 Island
 Italien
 Jamaika
-Kamerun
-Kanada
-Katar
-Korea (Süd-)
-Kroatien
 
 12. Mai
 2006
@@ -647,6 +647,8 @@ Kroatien
 2011
 4. Januar
 2007
+11. März
+2016
 26. September 2013
 29. September 2008
 25. Januar
@@ -666,6 +668,8 @@ Kroatien
 2010
 27. April
 2009
+25. Mai
+2016
 28. Juni
 2005
 3. März
@@ -683,6 +687,9 @@ Kroatien
 2006
 22. September 2010
 22. Dezember 2008
+10. Dezember 2014
+21. Oktober
+2014
 28. Februar
 2008
 6. August
@@ -692,26 +699,20 @@ Kroatien
 2010
 18. Mai
 2005
+24. September 2014
 8. November 2006
 22. August
 2008
 11. Februar
 2010
 25. September 2008
-7. Dezember 2010
-19. Mai
-2009
-16. November 2009
-23. Januar
-2008
-7. Februar
-2005
 
 12. November 2006
 7. April
 2012
 4. Juli
 2007
+11. September 2016
 26. März
 2014
 29. März
@@ -732,6 +733,7 @@ Kroatien
 10. Dezember 2010
 27. Oktober
 2009
+25. November 2016
 12. November 2006
 12. November 2006
 21. Dezember 2010
@@ -746,6 +748,10 @@ Kroatien
 2011
 22. Juni
 2009
+10. Juni
+2015
+21. April
+2015
 28. August
 2008
 6. Februar
@@ -754,6 +760,8 @@ Kroatien
 16. Februar
 2011
 12. November 2006
+24. März
+2015
 8. Mai
 2007
 22. Februar
@@ -762,19 +770,12 @@ Kroatien
 2010
 25. März
 2009
-7. Juni
-2011
-19. November 2009
-16. Mai
-2010
-23. Juli
-2008
-12. November 2006
 
 7
 
-AS 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217 und
-2013 3527. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
+2013 3527, 2016 2295. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -789,9 +790,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kamerun
+Kanada
+Katar
+Korea (Süd-)
+Kroatien
 Kuba
 Kuwait
 Laos
+Lesotho
 Lettland
 Liberia
 Liechtenstein
@@ -802,10 +809,13 @@ Mali
 Malta
 Mazedonien
 Moldau
+Montenegro
 Neuseeland
 Tokelau
 Nicaragua
-Niederlandea
+Niederlande a
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegen
 Österreich
 Pakistan
@@ -825,21 +835,22 @@ Sierra Leone
 Slowakei
 Slowenien
 Spanien
-St. Vincent und die Grenadinen
-Südafrika
-Tadschikistan
-Tschechische Republik
-Tunesien
-Turkmenistan
-Ukraine
-Ungarn
-Uruguay
 
+7. Dezember 2010
+19. Mai
+2009
+16. November 2009
+23. Januar
+2008
+7. Februar
+2005
 14. November 2012
 24. Mai
 2013
 2. Februar
 2012
+25. April
+2016
 16. September 2009
 16. September 2005
 12. Mai
@@ -856,6 +867,8 @@ Uruguay
 2007
 21. April
 2008
+20. Mai
+2016
 2. Oktober
 2007
 2. Oktober
@@ -863,6 +876,46 @@ Uruguay
 15. September 2005
 18. Juli
 2005
+
+7. Juni
+2011
+19. November 2009
+16. Mai
+2010
+23. Juli
+2008
+12. November 2006
+14. Mai
+2013
+24. November 2013
+2. August
+2012
+25. Oktober
+2016
+16. März
+2010
+12. November 2006
+12. November 2006
+12. November 2006
+12. November 2006
+14. September 2008
+24. Oktober
+2009
+22. März
+2007
+19. September 2007
+21. Oktober
+2008
+20. November 2016
+2. April
+2008
+2. April
+2008
+12. November 2006
+12. November 2006
+
+28. April
+2014
 8. Dezember 2005
 1. Oktober
 2007
@@ -894,48 +947,9 @@ Uruguay
 2007
 9. Februar
 2007
-6. Dezember 2010
-24. Januar
-2012
-18. Mai
-2006
-6. Juni
-2006
-7. März
-2008
-23. Juli
-2012
-17. Mai
-2005
-13. November 2006
-7. August
-2007
 
-14. Mai
-2013
-24. November 2013
-2. August
-2012
-16. März
-2010
-12. November 2006
-12. November 2006
-12. November 2006
-12. November 2006
-14. September 2008
-24. Oktober
-2009
-22. März
-2007
-19. September 2007
-21. Oktober
-2008
-2. April
-2008
-2. April
-2008
-12. November 2006
-12. November 2006
+28. April
+2014
 12. November 2006
 1. April
 2008
@@ -968,6 +982,56 @@ Uruguay
 2007
 9. August
 2007
+
+14
+
+0.515.091.4
+
+Explosive Kriegsmunitionsrückstände. Prot. V
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+St. Vincent und die Grenadinen
+Südafrika
+Tadschikistan
+Tschechische Republik
+Tunesien
+Turkmenistan
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Zypern
+
+6. Dezember 2010
+24. Januar
+2012
+18. Mai
+2006
+6. Juni
+2006
+7. März
+2008
+23. Juli
+2012
+17. Mai
+2005
+13. November 2006
+7. August
+2007
+26. Februar
+2009
+21. Januar
+2009
+11. März
+2010
+
 6. Juni
 2011
 24. Juli
@@ -982,48 +1046,17 @@ Uruguay
 2007
 7. Februar
 2008
-
-14
-
-0.515.091.4
-
-Explosive Kriegsmunitionsrückstände. Prot. V
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Zypern
-
-26. Februar
-21. Januar
-11. März
-
-*
-
-a
-
-Inkrafttreten
-
-2009
-2009
-2010
-
 26. August
 2009
 21. Juli
 2009
 11. September 2010
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich in Europa.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
+a Für das Königreich in Europa.
 
 15
 

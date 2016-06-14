@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20131001-fr-pdf-a.pdf"
+version: "2016-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20160615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20160615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 1er octobre 2013)
+(Etat le 15 juin 2016)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -36,6 +36,7 @@ meilleures pratiques spécifiées dans une annexe technique, en vue d’amélior
 fiabilité des munitions et, par là même, de minimiser l’apparition de restes explosifs
 de guerre,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Dispositions générales et champ d’application
@@ -48,18 +49,12 @@ en vue de réduire autant que faire se peut les risques inhérents aux restes ex
 de guerre et les effets de tels restes dans les situations postérieures aux conflits.
 2. Le présent Protocole s’applique aux restes explosifs de guerre qui se trouvent sur
 le sol des Hautes Parties contractantes, y compris dans leurs eaux intérieures.
-3. Le présent Protocole s’applique aux situations résultant des conflits qui sont visés
-dans les par. 1 à 6 de l’art. 1 de la Convention3, tel qu’il a été modifié le
-21 décembre 20014.
+
 RO 2006 3871; FF 2005 5251
 1
 RO 2006 3869
 2
 RS 0.120
-3
-RS 0.515.091
-4
-RS 0.515.091.3
 
 1
 
@@ -67,6 +62,9 @@ RS 0.515.091.3
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+3. Le présent Protocole s’applique aux situations résultant des conflits qui sont visés
+dans les par. 1 à 6 de l’art. 1 de la Convention3, tel qu’il a été modifié le
+21 décembre 20014.
 4. Les art. 3, 4, 5 et 8 du présent Protocole s’appliquent aux restes explosifs de
 guerre autres que les restes explosifs de guerre existants, tels que définis au par. 5 de
 l’art. 2 du présent Protocole.
@@ -121,19 +119,22 @@ explosives devenues des restes explosifs de guerre, elle fournit, après la cess
 des hostilités actives et si faire se peut, entre autres, une assistance technique, financière, matérielle ou en personnel, afin de faciliter le marquage et l’enlèvement, le
 retrait ou la destruction de ces restes explosifs de guerre; cette assistance peut être
 fournie par la voie bilatérale ou par le truchement de tiers dont conviennent les
-parties et qui peuvent être, entre autres, des organismes des Nations Unies ou
-d’autres organisations compétentes.
-
+3
+4
 5
 
 2
 
+RS 0.515.091
+RS 0.515.091.3
 RS 0.515.091.2
 
 Restes explosifs de guerre. Prot. V
 
 0.515.091.4
 
+parties et qui peuvent être, entre autres, des organismes des Nations Unies ou
+d’autres organisations compétentes.
 2. Après la cessation des hostilités actives et dès que faisable, chaque Haute Partie
 contractante, de même que chaque partie à un conflit armé, marque et enlève, retire
 ou détruit les restes explosifs de guerre dans les territoires affectés par ces restes
@@ -149,8 +150,7 @@ Elle étudie et évalue les dangers présentés par les restes explosifs de guer
 
 b)
 
-Elle évalue et hiérarchise les besoins en matière de marquage et d’enlèvement, de retrait ou de destruction de ces restes ainsi que les possibilités
-concrètes de réaliser ces opérations;
+Elle évalue et hiérarchise les besoins en matière de marquage et d’enlèvement, de retrait ou de destruction de ces restes ainsi que les possibilités concrètes de réaliser ces opérations;
 
 c)
 
@@ -166,28 +166,27 @@ compris les Normes internationales de l’action antimines (International Mine A
 Standards).
 5. Les Hautes Parties contractantes coopèrent, s’il y a lieu, tant entre elles qu’avec
 d’autres Etats, des organisations régionales et internationales compétentes et des
-organisations non gouvernementales, en vue de l’octroi, entre autres, d’une assistance technique, financière, matérielle et en personnel, y compris, si les circonstances
-s’y prêtent, l’organisation d’opérations conjointes nécessaires pour appliquer les
-dispositions du présent article.
+organisations non gouvernementales, en vue de l’octroi, entre autres, d’une assistance technique, financière, matérielle et en personnel, y compris, si les circonstances s’y prêtent, l’organisation d’opérations conjointes nécessaires pour appliquer
+les dispositions du présent article.
 Art. 4
 
 Enregistrement, conservation et communication des renseignements
 
 1. Dans toute la mesure possible et autant que faire se peut, les Hautes Parties
-contractantes et les parties à un conflit armé enregistrent et conservent des renseignements concernant les munitions explosives employées et les munitions explosives abandonnées, afin de faciliter le marquage et l’enlèvement, le retrait ou la destruction rapides des restes explosifs de guerre, la sensibilisation aux risques et la
+contractantes et les parties à un conflit armé enregistrent et conservent des renseignements concernant les munitions explosives employées et les munitions explosives abandonnées, afin de faciliter le marquage et l’enlèvement, le retrait ou la
+destruction rapides des restes explosifs de guerre, la sensibilisation aux risques et la
 communication des renseignements utiles à la partie qui contrôle le territoire et aux
 populations civiles de ce territoire.
 2. Sans retard après la cessation des hostilités actives et autant que faire se peut,
 sous réserve de leurs intérêts légitimes en matière de sécurité, les Hautes Parties
 contractantes et les parties à un conflit armé qui ont employé ou abandonné des
-munitions explosives dont il est possible qu’elles soient devenues des restes explosifs de guerre fournissent de tels renseignements à la partie ou aux parties qui
-contrôlent la zone affectée, par la voie bilatérale ou par le truchement de tiers dont
-3
+munitions explosives dont il est possible qu’elles soient devenues des restes explo3
 
 0.515.091.4
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+sifs de guerre fournissent de tels renseignements à la partie ou aux parties qui contrôlent la zone affectée, par la voie bilatérale ou par le truchement de tiers dont
 conviennent les parties et qui peuvent être, entre autres, des organismes des Nations
 Unies, ou, sur demande, à d’autres organisations compétentes dont la partie fournissant les renseignements a acquis la certitude qu’elles mènent ou vont mener une
 action de sensibilisation aux risques inhérents aux restes explosifs de guerre et des
@@ -206,11 +205,11 @@ Les Hautes Parties contractantes et les parties à un conflit armé prennent tou
 précautions faisables sur le territoire affecté par des restes explosifs de guerre
 qu’elles contrôlent pour protéger la population civile, les civils isolés et les biens de
 caractère civil contre les risques inhérents aux restes explosifs de guerre et les effets
-de ces restes. Par précautions faisables, on entend les précautions qui sont praticables ou qu’il est pratiquement possible de prendre eu égard à toutes les conditions du
-moment, y compris les considérations d’ordre humanitaire et d’ordre militaire. Ces
-précautions peuvent consister en des avertissements, des actions de sensibilisation
-des populations civiles aux risques inhérents aux restes explosifs de guerre, le marquage, l’installation de clôtures et la surveillance du territoire où se trouvent de tels
-restes, conformément à la deuxième partie de l’annexe technique.
+de ces restes. Par précautions faisables, on entend les précautions qui sont praticables ou qu’il est pratiquement possible de prendre eu égard à toutes les conditions
+du moment, y compris les considérations d’ordre humanitaire et d’ordre militaire.
+Ces précautions peuvent consister en des avertissements, des actions de sensibilisation des populations civiles aux risques inhérents aux restes explosifs de guerre, le
+marquage, l’installation de clôtures et la surveillance du territoire où se trouvent de
+tels restes, conformément à la deuxième partie de l’annexe technique.
 Art. 6
 
 Dispositions relatives à la protection des organisations et missions
@@ -370,8 +369,9 @@ Annexe technique
 Les meilleures pratiques sont suggérées dans la présente annexe technique pour
 atteindre les objectifs énoncés aux art. 4, 5 et 9 du Protocole. Les Hautes Parties
 contractantes appliqueront cette annexe à leur gré.
-1. Enregistrement, archivage et communication des renseignements
-sur les munitions non explosées et les munitions explosives abandonnées
+
+1. Enregistrement, archivage et communication des renseignements sur
+les munitions non explosées et les munitions explosives abandonnées
 a)
 
 Enregistrement des renseignements: En ce qui concerne les munitions explosives dont il est possible qu’elles soient devenues des restes explosifs de
@@ -409,14 +409,16 @@ devraient porter sur les points ci-après:
 1) Emplacement général des munitions non explosées dont la présence est connue ou probable;
 2) Types et nombre approximatif de munitions explosives employées
 dans les zones prises pour cible;
-3) Méthode d’identification des munitions explosives, y compris par
-la couleur, les dimensions et la forme et d’autres marques pertinentes;
-4) Méthode d’enlèvement sans danger des munitions explosives.
 
 Restes explosifs de guerre. Prot. V
 
 0.515.091.4
 
+3)
+
+Méthode d’identification des munitions explosives, y compris par
+la couleur, les dimensions et la forme et d’autres marques pertinentes;
+4) Méthode d’enlèvement sans danger des munitions explosives.
 Les renseignements communiqués sur les munitions explosives abandonnées devraient porter sur les points ci-après:
 5) Emplacement des munitions explosives abandonnées;
 6) Nombre approximatif de munitions explosives abandonnées sur
@@ -435,11 +437,11 @@ affectée et à la sensibilisation de la population civile aux risques inhérent
 iii) Mécanisme: L’Etat devrait, lorsque cela est faisable, tirer parti des
 mécanismes établis à l’échelle internationale ou locale pour la communication des renseignements, en particulier le Service de l’action antimines de l’ONU, le Système de gestion de l’information pour l’action
 antimines et d’autres organismes spécialisés, selon qu’il le jugera bon.
-iv) Délais: Les renseignements devraient être communiqués dès que possible en prenant en compte des éléments tels que les opérations militaires
-ou humanitaires qui se dérouleraient dans les zones affectées, la disponibilité et la fiabilité des renseignements et les questions pertinentes en
-matière de sécurité.
-2. Avertissements, sensibilisation aux risques, marquage, installation
-de clôtures et surveillance
+iv) Délais: Les renseignements devraient être communiqués dès que possible en prenant en compte des éléments tels que les opérations militaires ou humanitaires qui se dérouleraient dans les zones affectées, la
+disponibilité et la fiabilité des renseignements et les questions pertinentes en matière de sécurité.
+
+2. Avertissements, sensibilisation aux risques, marquage, installation de
+clôtures et surveillance
 Mots ou expressions clefs
 a)
 
@@ -447,18 +449,18 @@ Par «avertissements», on entend les informations fournies ponctuellement à
 la population civile sur les précautions à prendre, afin de réduire autant que
 faire se peut les risques inhérents aux restes explosifs de guerre dans les territoires affectés.
 
+9
+
+0.515.091.4
 b)
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 La sensibilisation de la population civile aux risques inhérents aux restes
 explosifs de guerre devrait se faire au moyen de programmes de sensibilisation destinés à faciliter l’échange d’informations entre les collectivités affectées, les pouvoirs publics et les organisations humanitaires de manière à ce
 que ces collectivités soient informées des dangers présentés par les restes
 explosifs de guerre. Les programmes de sensibilisation aux risques relèvent
 généralement d’activités à long terme.
-9
-
-0.515.091.4
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Meilleures pratiques en ce qui concerne les avertissements et la sensibilisation
 aux risques
@@ -492,8 +494,8 @@ Les parties à un conflit devraient, si cela est possible, fournir des ressource
 supplémentaires pour les avertissements et la sensibilisation aux risques.
 Elles pourraient par exemple fournir un appui logistique, produire des matériels pour la sensibilisation aux risques, apporter un appui financier et donner des informations cartographiques générales.
 
-Marquage et surveillance des zones où se trouvent des restes explosifs de guerre
-et installation de clôtures autour de ces zones
+Marquage et surveillance des zones où se trouvent des restes explosifs de guerre et
+installation de clôtures autour de ces zones
 
 10
 
@@ -510,19 +512,19 @@ reconnues par la collectivité affectée devraient être utilisés pour marquer 
 zones dont on soupçonne qu’elles sont dangereuses. Les signaux et autres
 dispositifs de marquage des limites d’une zone dangereuse devraient, autant
 que faire se peut, être visibles, lisibles, durables et résistants aux effets de
+
+Restes explosifs de guerre. Prot. V
+
+0.515.091.4
+
 l’environnement et devraient clairement indiquer de quel côté des limites se
 trouve la zone où existent des risques dus à des restes explosifs de guerre et
 de quel côté on considère qu’il n’y a pas de danger.
-
 j)
 
 Il faudrait mettre en place une structure appropriée qui assumerait la responsabilité de la surveillance et du maintien en état des systèmes de marquage
 permanents et temporaires, intégrés dans les programmes nationaux et
 locaux de sensibilisation aux risques.
-
-Restes explosifs de guerre. Prot. V
-
-0.515.091.4
 
 3. Mesures préventives générales
 Les Etats qui produisent ou acquièrent des munitions explosives devraient, dans la
@@ -539,8 +541,7 @@ iii) Lors de la production de munitions explosives, il faudrait appliquer des
 normes agréées d’assurance-qualité internationalement reconnues.
 iv) Les essais de réception devraient être réalisés en conditions réelles de
 tir dans toute une gamme de situations ou au moyen d’autres procédures validées.
-v) Des normes élevées de fiabilité devraient être spécifiées dans les
-contrats entre l’acheteur et le vendeur de munitions explosives.
+v) Des normes élevées de fiabilité devraient être spécifiées dans les contrats entre l’acheteur et le vendeur de munitions explosives.
 
 b)
 
@@ -548,12 +549,18 @@ Gestion des munitions
 Afin d’assurer la meilleure fiabilité possible à long terme des munitions
 explosives, les Etats sont encouragés à appliquer les normes et modes opératoires correspondant aux meilleures pratiques en ce qui concerne l’entreposage, le transport, le stockage sur le terrain et la manipulation conformément aux dispositions ci-après.
 i) Les munitions explosives devraient être entreposées dans des installations sûres ou stockées dans des conteneurs appropriés permettant de
-protéger les munitions explosives et leurs éléments en atmosphère
-contrôlée si nécessaire.
+protéger les munitions explosives et leurs éléments en atmosphère contrôlée si nécessaire.
 ii) Tout Etat devrait transporter des munitions en provenance et à destination d’installations de production, d’installations de stockage et du terrain dans des conditions réduisant autant que possible l’endommagement de ces munitions.
 iii) Lorsque cela est nécessaire, l’Etat devrait stocker et transporter des
 munitions explosives dans des conteneurs appropriés et en atmosphère
 contrôlée.
+
+11
+
+0.515.091.4
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 iv) Il faudrait réduire autant que faire se peut les risques d’explosion des
 stocks en prenant des dispositions appropriées en matière de stockage.
 v) Les Etats devraient appliquer des procédures d’enregistrement, de suivi
@@ -563,12 +570,6 @@ a été placée, dans quelles conditions elle a été entreposée et à quels fa
 vi) Il faudrait, le cas échéant, périodiquement soumettre les munitions
 explosives stockées à des essais en conditions réelles pour s’assurer de
 leur bon fonctionnement.
-11
-
-0.515.091.4
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 vii) Il faudrait, le cas échéant, périodiquement soumettre les sous-ensembles
 de munitions explosives stockées à des essais en laboratoire pour
 s’assurer de leur bon fonctionnement.
@@ -607,10 +608,11 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre. Prot. V
 
-Champ d’application le 1er octobre 20136
+Champ d’application le 15 juin 20166
 Etats parties
 
 Ratification
+Adhésion (A)
 
 Afrique du Sud
 Albanie
@@ -620,6 +622,7 @@ Argentine*
 Australie
 Autriche
 Bangladesh
+Bahreïn
 Bélarus
 Belgique
 Bosnie et Herzégovine
@@ -635,6 +638,7 @@ Macao
 Chypre
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -648,9 +652,6 @@ Finlande
 France
 Gabon
 Géorgie
-Guatemala
-Guinée-Bissau
-Honduras
 
 24 janvier
 12 mai
@@ -660,6 +661,7 @@ Honduras
 4 janvier
 1er octobre
 26 septembre
+11 mars
 29 septembre
 25 janvier
 28 novembre
@@ -675,6 +677,7 @@ Honduras
 11 mars
 23 janvier
 27 avril
+25 mai
 7 février
 14 novembre
 28 juin
@@ -688,9 +691,6 @@ Honduras
 31 octobre
 22 septembre
 22 décembre
-28 février
-6 août
-16 août
 
 6
 
@@ -704,6 +704,7 @@ Entrée en vigueur
 2007
 2007
 2013
+2016
 2008
 2010
 2007
@@ -719,6 +720,7 @@ Entrée en vigueur
 2010
 2008
 2009
+2016
 2005
 2012
 2005
@@ -732,9 +734,6 @@ Entrée en vigueur
 2006
 2010
 2008
-2008
-2008
-2010
 
 24 juillet
 12 novembre
@@ -744,6 +743,7 @@ Entrée en vigueur
 4 juillet
 1er avril
 26 mars
+11 septembre
 29 mars
 25 juillet
 28 mai
@@ -759,6 +759,7 @@ Entrée en vigueur
 11 septembre
 23 juillet
 27 octobre
+25 novembre
 12 novembre
 14 mai
 12 novembre
@@ -772,9 +773,6 @@ Entrée en vigueur
 30 avril
 22 mars
 22 juin
-28 août
-6 février
-16 février
 
 2012
 2006
@@ -784,6 +782,7 @@ Entrée en vigueur
 2007
 2008
 2014
+2016
 2009
 2010
 2008
@@ -799,6 +798,7 @@ Entrée en vigueur
 2010
 2008
 2009
+2016
 2006
 2013
 2006
@@ -812,12 +812,9 @@ Entrée en vigueur
 2007
 2011
 2009
-2008
-2009
-2011
 
-RO 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
-2013 3527.
+RO 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
+2013 3527, 2016 2295 .
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -830,15 +827,23 @@ Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 Etats parties
 
 Ratification
+Adhésion (A)
 
+Grenade
+Grèce
+Guatemala
+Guinée-Bissau
+Honduras
 Hongrie
 Inde
+Iraq
 Irlande
 Islande
 Italie
 Jamaïque
 Koweït
 Laos
+Lesotho
 Lettonie
 Libéria
 Liechtenstein
@@ -849,6 +854,7 @@ Madagascar
 Mali
 Malte
 Moldova
+Monténégro
 Nicaragua
 Norvège
 Nouvelle-Zélande
@@ -856,7 +862,9 @@ Tokelau
 Pakistan
 Panama
 Paraguay
-Pays-Basa
+Pays-Bas a
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Pologne
 Portugal
@@ -866,25 +874,22 @@ République tchèque
 Roumanie
 Russie
 Saint-Siège*
-Saint-Vincent-et-les Grenadines
-Sénégal
-Sierra Leone
-Slovaquie
-Slovénie
-Suède
-Suisse
-Tadjikistan
-Tunisie
-Turkménistan
 
+10 décembre
+21 octobre
+28 février
+6 août
+16 août
 13 novembre
 18 mai
+24 septembre
 8 novembre
 22 août
 11 février
 25 septembre
 24 mai
 2 février
+25 avril
 16 septembre
 16 septembre
 12 mai
@@ -895,6 +900,7 @@ Turkménistan
 24 avril
 22 septembre
 21 avril
+20 mai
 15 septembre
 8 décembre
 2 octobre
@@ -903,38 +909,22 @@ Turkménistan
 29 novembre
 3 décembre
 18 juillet
-29 mai
-26 septembre
-22 février
-16 novembre
-21 juin
-6 juin
-29 janvier
-21 juillet
-13 décembre
-6 décembre
-6 novembre
-30 septembre
-23 mars
-22 février
-2 juin
-12 mai
-18 mai
-7 mars
-23 juillet
 
-14
-
-Entrée en vigueur
-
+2014
+2014
+2008
+2008
+2010
 2006
 2005
+2014
 2006
 2008
 2010
 2008
 2013
 2012
+2016
 2009
 2005
 2006
@@ -945,6 +935,7 @@ Entrée en vigueur
 2009
 2006
 2008
+2016
 2005
 2005
 2007
@@ -953,34 +944,22 @@ Entrée en vigueur
 2010
 2008
 2005
-2009
-2011
-2008
-2009
-2010
-2006
-2008
-2008
-2005
-2010
-2008
-2004
-2006
-2007
-2004
-2006
-2006
-2008
-2012
 
+10 juin
+21 avril
+28 août
+6 février
+16 février
 13 mai
 12 novembre
+24 mars
 8 mai
 22 février
 11 août
 25 mars
 24 novembre
 2 août
+25 octobre
 16 mars
 12 novembre
 12 novembre
@@ -991,6 +970,7 @@ Entrée en vigueur
 24 octobre
 22 mars
 21 octobre
+20 novembre
 12 novembre
 12 novembre
 2 avril
@@ -999,6 +979,65 @@ Entrée en vigueur
 29 mai
 3 juin
 12 novembre
+
+2015
+2015
+2008
+2009
+2011
+2007
+2006
+2015
+2007
+2009
+2010
+2009
+2013
+2012
+2016
+2010
+2006
+2006
+2006
+2006
+2007
+2008
+2009
+2007
+2008
+2016
+2006
+2006
+2008
+2008
+2009
+2011
+2009
+2006
+
+28 avril
+29 mai
+26 septembre
+22 février
+16 novembre
+21 juin
+6 juin
+29 janvier
+21 juillet
+13 décembre
+
+2014
+2009
+2011
+2008
+2009
+2010
+2006
+2008
+2008
+2005
+
+28 avril
 29 novembre
 26 mars
 22 août
@@ -1008,6 +1047,75 @@ Entrée en vigueur
 29 juillet
 21 janvier
 12 novembre
+
+2014
+2009
+2012
+2008
+2010
+2010
+2006
+2008
+2009
+2006
+
+14
+
+Entrée en vigueur
+
+0.515.091.4
+
+Restes explosifs de guerre. Prot. V
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Saint-Vincent-et-les Grenadines
+Sénégal
+Sierra Leone
+Slovaquie
+Slovénie
+Suède
+Suisse
+Tadjikistan
+Tunisie
+Turkménistan
+Ukraine
+Uruguay
+Zambie
+
+6 décembre
+6 novembre
+30 septembre
+23 mars
+22 février
+2 juin
+12 mai
+18 mai
+7 mars
+23 juillet
+17 mai
+7 août
+25 septembre
+
+Entrée en vigueur
+
+2010
+2008
+2004
+2006
+2007
+2004
+2006
+2006
+2008
+2012
+2005
+2007
+2013
+
 6 juin
 6 mai
 12 novembre
@@ -1018,91 +1126,29 @@ Entrée en vigueur
 18 novembre
 7 septembre
 23 janvier
-
-2007
-2006
-2007
-2009
-2010
-2009
-2013
-2012
-2010
-2006
-2006
-2006
-2006
-2007
-2008
-2009
-2007
-2008
-2006
-2006
-2008
-2008
-2009
-2011
-2009
-2006
-2009
-2012
-2008
-2010
-2010
-2006
-2008
-2009
-2006
-2011
-2009
-2006
-2006
-2007
-2006
-2006
-2006
-2008
-2013
-
-0.515.091.4
-
-Restes explosifs de guerre. Prot. V
-
-Etats parties
-
-Ratification
-
-Entrée en vigueur
-
-Ukraine
-Uruguay
-Zambie
-
-17 mai
-2005
-7 août
-2007
-25 septembre 2013
-
 12 novembre
 7 février
 25 mars
 
-*
-
-a
-
+2011
+2009
+2006
+2006
+2007
+2006
+2006
+2006
+2008
+2013
 2006
 2008
 2014
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies :
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies : http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Pour le Royaume en Europe.
 
 15
 
