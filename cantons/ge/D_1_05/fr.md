@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/178467/fr"
+version: "2016-06-18"
+source: "https://www.lexfind.ch/tolv/178470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -102,7 +102,7 @@ investissements soient autofinancés;
 b) en cas d'exercice déficitaire, la réserve conjoncturelle est utilisée jusqu'à concurrence des pertes réalisées.
 
 3 Le budget de fonctionnement peut présenter un excédent de charges, à concurrence maximale de la réserve conjoncturelle disponible.
-4 Lorsque l'hypothèse visée à l'alinéa précédent se présente,le plan financier quadriennal de l'Etat doit démontrer le retour à un excédent de revenus. Pour y parvenir, le Conseil d'Etat
+4 Lorsque l'hypothèse visée à l'alinéa précédent se présente, le plan financier quadriennal de l'Etat doit démontrer le retour à un excédent de revenus. Pour y parvenir, le Conseil d'Etat
 présente de manière séparée les mesures qui relèvent de sa compétence et les mesures d'assainissement de rang législatif.
 5 Il en va de même en ce qui concerne la reconstitution de la réserve conjoncturelle, en cas d'épuisement de celle-ci.
 Art. 13 Plans financiers quadriennaux
@@ -435,8 +435,8 @@ d) accorder les crédits de fonctionnement et d'investissement;
 e) autoriser les aliénations du patrimoine administratif, sous réserve de l'article 98 de la constitution de la République et Canton de Genève, du 14 octobre 2012;
 f) adopter les bases légales requises en matière de cautionnements, prêts et autres engagements financiers;
 g) adopter les lois de bouclement des crédits d'investissement;
-h) approuver les états financiers des entités du périmètre de consolidation;
-i) approuver les rapports de gestion des entités du périmètre de consolidation.
+h) approuver les états financiers des entités du périmètre de consolidation, pour autant qu’elles revêtent la forme d’une institution de droit public cantonal; (1)
+i) approuver les rapports de gestion des entités du périmètre de consolidation, pour autant qu’elles revêtent la forme d’une institution de droit public cantonal. (1)
 Art. 59 Commissions du Grand Conseil
 Des commissions du Grand Conseil :
 a) exercent les compétences qui leur sont réservées par la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985;
@@ -453,8 +453,8 @@ f) autoriser les aliénations du patrimoine financier, sous réserve de l'articl
 g) décider des changements d'affectation du patrimoine administratif, pour autant qu'ils n'entraînent pas de dépenses;
 h) autoriser les abandons de créances concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de
 Genève. Au-delà de 500 000 F, ils sont au surplus soumis à l'approbation de la commission des finances du Grand Conseil;
-i) exercer les compétences qui lui sont attribuées par la présente loi en matière de crédits supplémentaires;
 
+i) exercer les compétences qui lui sont attribuées par la présente loi en matière de crédits supplémentaires;
 j) exercer les compétences octroyées par la loi sur l'administration des communes, du 13 avril 1984, concernant le budget de fonctionnement de la Ville de Genève.
 Art. 61 Compétences du département chargé des finances
 1 Le département chargé de la gestion des finances est nanti par le Conseil d'Etat des compétences nécessaires afin d'assurer le respect de la présente loi et de ses dispositions
@@ -500,10 +500,17 @@ D 1 05
 
 L sur la gestion administrative et financière de l’Etat
 
-Modification : néant
-
 Date d'adoption
-04.10.2013
 
 Entrée en vigueur
+
+04.10.2013
+
 01.01.2014
+
+22.04.2016
+
+18.06.2016
+
+Modifications :
+1. n.t. : 58/h, 58/i
