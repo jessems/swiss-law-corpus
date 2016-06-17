@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2015-11-27"
-source: "https://www.lexfind.ch/tolv/176016/fr"
+version: "2016-06-18"
+source: "https://www.lexfind.ch/tolv/176017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -28,13 +28,11 @@ Ville de Genève
 
 Collex-Bossy
 
-Onex
-
 Aire-la-Ville
 
-Collonge-Bellerive
+Collonge-Bellerive Perly-Certoux
 
-Perly-Certoux
+Onex
 
 Anières
 
@@ -68,9 +66,7 @@ Russin
 
 Bernex
 
-Grand-Saconnex
-
-Satigny
+Grand-Saconnex Satigny
 
 Carouge
 
@@ -96,9 +92,7 @@ Laconnex
 
 Vandœuvres
 
-Chêne-Bougeries
-
-Lancy
+Chêne-Bougeries Lancy
 
 Vernier
 
@@ -119,8 +113,9 @@ Veyrier
 Art. 2 Autonomie communale
 1 L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la
 commune est soumise.
-2 Lorsqu'un projet de portée législative ou réglementaire de rang cantonal concerne spécifiquement une ou plusieurs communes, l'Association des communes genevoises, la Ville de
-Genève et les communes particulièrement concernées sont en règle générale consultées. (35)
+2 Lorsqu’un projet de portée législative ou réglementaire de rang cantonal concerne spécifiquement une ou plusieurs communes, l’Association des communes genevoises, la Ville de
+Genève et les communes particulièrement concernées sont consultées.(48)
+3 Les conseils municipaux sont informés par les exécutifs communaux des consultations en cours concernant les communes. (48)
 Art. 3 Organes
 La commune a pour organes :
 a) un conseil municipal;
@@ -208,14 +203,14 @@ Habitants
 
 plus de
 
-30 000
-
 16. 80 membres pour la Ville de Genève.
 
 Art. 6 (42) Nombre des conseillers municipaux
+
+30 000
+
 Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année
 précédant l'élection.
-
 Art. 7 (46)
 Art. 8 Serment
 1 Avant d’entrer en fonctions, les conseillers municipaux, en séance du conseil municipal, prêtent serment :
@@ -300,10 +295,10 @@ Naturalisations
 
 2 La délibération qui porte sur l’examen d’une demande de naturalisation a lieu en présence de la majorité des membres du conseil.
 Art. 20 Quorum de vote
+
 Majorité simple
 
 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple.
-
 Majorité qualifiée
 
 2 Les délibérations portant sur l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels, ainsi que les
@@ -393,9 +388,9 @@ la commune, que des dépenses prélevées sur les crédits budgétaires ou d’e
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics,
 à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
+
 n) l’expropriation pour cause d’utilité publique communale;
 o) la modification des limites du territoire de la commune;
-
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
 r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction; (16)
@@ -478,6 +473,7 @@ Art. 36D(5) Acceptation
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
 contreprojet.
+
 Art. 36E (5) Refus
 Sans contreprojet
 
@@ -560,9 +556,9 @@ i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
 l) de conclure des baux dont la durée n’excède pas 12 ans;
+
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
-
 o) d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
 p) d’accomplir toutes les autres fonctions qui lui sont attribuées par la législation;
 q) d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis
@@ -642,9 +638,9 @@ plusieurs politiques publiques déterminées ou de mettre en commun des moyens r
 Art. 62(46) Constitution et adhésion
 1 La communauté est constituée de communes qui adhèrent volontairement à cet organisme.
 2 L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à référendum, qui doit être approuvée par le Conseil d'Etat.
+
 3 L'arrêté qui approuve la délibération créant la communauté ne peut être adopté par le Conseil d'Etat qu'après l'approbation de chacune des délibérations des communes qui adhèrent
 et à l'échéance du délai référendaire de chacune de celles-ci.
-
 4 La communauté est régie par la présente loi et par les statuts élaborés par les communes intéressées, conformément à l'article 64.
 5 Les statuts et leurs modifications ultérieures sont soumis à l'approbation des conseils municipaux des communes constituant la communauté et doivent être approuvés par le Conseil
 d'Etat.
@@ -721,9 +717,9 @@ La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, es
 Chapitre III(46) Association des communes genevoises
 Art. 77(46) Nature juridique, composition et but
 1 L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton.
+
 2 Elle a pour but de défendre, promouvoir et représenter les intérêts des communes. Elle étudie et traite tout dossier susceptible de répondre aux besoins de l’ensemble ou d’une partie
 de ses membres ou des groupements intercommunaux. Elle exécute en outre les tâches que lui confère la législation.
-
 3 La qualité de membre de l’Association des communes genevoises est sans préjudice des droits des communes d'entretenir des relations directes avec d'autres pouvoirs publics.
 4 L’Association des communes genevoises est seule responsable de ses dettes, sous réserve des garanties que les communes peuvent devoir souscrire à son profit à l’égard de
 l’institution de prévoyance auprès de laquelle son personnel est affilié.
@@ -802,9 +798,9 @@ j) la création de fonds;
 k) les baux d’une durée qui excède 12 ans;
 l) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
 2 Le département doit statuer dans le plus bref délai.
+
 3 Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
 4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
-
 Art. 91(46) Approbation du Conseil d’Etat
 1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat les délibérations du conseil municipal concernant :
 a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève;
@@ -880,6 +876,7 @@ Dissolution
 commune.
 Art. 102 (46) Administration provisoire
 Si les autorités d’une commune ne peuvent pas être régulièrement constituées, ou sont momentanément empêchées d’exercer leurs fonctions, le Conseil d’Etat désigne un ou plusieurs
+
 administrateurs jusqu’à ce que la situation normale soit rétablie et fixe leurs attributions.
 
 Chapitre V Sanctions disciplinaires
@@ -1025,8 +1022,10 @@ a. : 7
 22.03.2001 19.05.2001
 
 47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2)
+48. n. : 2/3; n.t. : 2/2
 
 27.11.2015 27.11.2015
+22.04.2016 18.06.2016
 
 23.03.2001 19.05.2001
 05.04.2001 02.06.2003
