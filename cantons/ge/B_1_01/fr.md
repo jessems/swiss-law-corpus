@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2016-03-30"
-source: "https://www.lexfind.ch/tolv/174695/fr"
+version: "2016-06-18"
+source: "https://www.lexfind.ch/tolv/174696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -40,7 +40,8 @@ f) proposer, accepter ou rejeter les conventions intercantonales et les traités
 g) fixer les impôts; (113)
 h) accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98
 de la constitution est réservé;(110)
-i) approuver les états financiers individuels et consolidés de l'Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation; (110)
+i) approuver les états financiers individuels et consolidés de l’Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation, selon les
+modalités définies par l’article 58, lettres h et i, de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;(116)
 j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
 k) créer ou dissoudre des fondations de droit public;
 l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions
@@ -90,8 +91,8 @@ Art. 9 Distribution de documents
 Art. 10(47) Sessions extraordinaires
 1 Le Grand Conseil doit être convoqué en session extraordinaire par son président, dans les formes prévues à l’article 7, alinéa 1, et à l’article 8, alinéas 1 et 2 :
 a) soit après consultation du bureau;
-b) soit sur la demande écrite de 30 députés;
 
+b) soit sur la demande écrite de 30 députés;
 c) soit sur la demande du Conseil d’Etat.
 2 Dans les sessions extraordinaires, le Grand Conseil ne peut s’occuper que des objets pour lesquels il a été convoqué.
 Art. 11(2) Sonnerie de cloche et drapeau
@@ -2025,6 +2026,7 @@ a. : 2/e, 173A, 203/7, 208/2
 n.t. : 106/2, 107A/1, 109/1, 115
 115. n. : 145/2, 145/3, 145/4, 145/5, 234/4;
 n.t. : 145 (note)
+116. n.t. : 2/i
 
 14.06.2007 28.08.2007
 
@@ -2079,3 +2081,4 @@ n.t. : 145 (note)
 
 05.06.2015 29.08.2015
 29.01.2016 30.03.2016
+22.04.2016 18.06.2016
