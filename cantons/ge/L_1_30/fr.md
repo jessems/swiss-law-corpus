@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/172441/fr"
+version: "2016-06-18"
+source: "https://www.lexfind.ch/tolv/172442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -378,6 +378,13 @@ particuliers notamment dans le domaine des activités. Dans la mesure où cette 
 défaut leur répartition par rapport aux possibilités constructives offertes par la zone. Un plan localisé de quartier, au sens de l’article 1 de la loi sur l’extension des voies de
 communication et l’aménagement des quartiers ou localités, du 9 mars 1929, ou un plan directeur, au sens de l’article 2 de la loi générale sur les zones de développement industriel ou
 d’activités mixtes, du 13 décembre 1984, fixe les modalités d’aménagement de la zone.(59)
+Zone affectée à de l’équipement public
+
+8 Les zones affectées à de l’équipement public sont destinées à des constructions, autres que du logement, nécessaires à la satisfaction des besoins d’équipement de l’Etat, des
+communes, d’établissements ou de fondations de droit public. Sauf disposition contraire de la loi de modification des limites de zones concernée, les constructions édifiées dans les
+zones affectées à de l’équipement public sont soumises aux dispositions applicables à la 3e zone. Les biens-fonds compris dans ces zones sont grevés d’un droit de préemption au
+profit de l’Etat ou des communes intéressées, lequel est mentionné au registre foncier et s’exerce conformément aux modalités prévues par les articles 30A, alinéa 2, et 30B de la
+présente loi.(70)
 
 Section 2(1) Zone agricole
 Art. 20(1) Zone agricole
@@ -391,13 +398,13 @@ Zone viticole protégée
 l’exclusion de toute autre culture pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.(29)
 3 Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient
 pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de la direction générale de l'agriculture et de la nature, prend les mesures de sauvegarde à cet
+
 effet.(69)
 Plans localisés agricoles
 
 4 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
-
 5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le plan
 directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture et de la nature, le département est tenu d’élaborer, dans les meilleurs
@@ -480,11 +487,11 @@ Constructions en limite de zones
 zone à bâtir 3 ou 4, le département (43) peut, après consultation de la commission d’urbanisme, faire bénéficier la construction prévue des normes applicables à cette dernière zone.
 3 Cette dérogation n’entraîne pas de modification des limites de zones.
 Art. 27(36) Dérogations hors des zones à bâtir
+
 Hors des zones à bâtir, en dérogation à l’article 20, une autorisation ne peut être délivrée pour une nouvelle construction ou installation ou pour tout changement d’affectation que :
 a) si l’emplacement de la construction prévue est imposé par sa destination, et,
 b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de la protection de la nature et des sites et du maintien de la surface agricole utile pour l’entreprise
 agricole.
-
 Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 fixées par cette disposition.
@@ -571,11 +578,11 @@ d) sa décision de recourir, si les conditions légales sont réunies, à la pro
 1933.
 Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai
 de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
+
 5 Dans le cas prévu à l’alinéa 4, lettre a, le préempteur avise la collectivité publique intéressée à titre subsidiaire en même temps que les intéressés. Celle-ci, dans un délai de 30 jours
 suivant cette notification, notifie à son tour aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
-
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
 1933.
@@ -657,7 +664,6 @@ Les restrictions au droit de propriété instituées par l’article 19, alinéa
 département(43) dès l’approbation des plans d’affectation par le Grand Conseil.
 
 Titre V(3) Dispositions finales et voies de recours
-
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
@@ -903,6 +909,7 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 67. n.t. : 19/2b
 68. n.t. : 4
 69. n.t. : 20/3, 20/5
+70. n. : 19/8
 
 03.04.2009
 
@@ -949,11 +956,13 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 05.06.2015
 15.10.2015
 18.03.2016
+22.04.2016
 
 01.01.2014
 15.05.2014
 29.08.2015
 19.12.2015
 17.05.2016
+18.06.2016
 
 Modifications et commentaire :
