@@ -1,323 +1,482 @@
 ---
 jurisdiction: "NE"
 number: "410.246"
-title: "Règlement concernant l'utilisation du crédit d'impulsion en faveur de l'intégration des technologies de l'information et de la communication dans les écoles neuchâteloises"
+title: "Règlement de l'informatique scolaire dans l'enseignement obligatoire et postobligatoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61828/fr"
+version: "2016-06-20"
+source: "https://www.lexfind.ch/tolv/61829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11682"
 format: "pdf"
 ---
 
 410.246
-7
-juillet
-2003
+20
+juin
+2016
 
 Règlement
-concernant l'utilisation du crédit d'impulsion en faveur
-de l'intégration des technologies de l'information et de
-la communication dans les écoles neuchâteloises
+de l'informatique scolaire dans l'enseignement obligatoire
+et postobligatoire (RISE)
 
-Etat au
-er
-1 août 2013
+État au
+20 juin 2016
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le rapport du Conseil d'Etat au Grand Conseil à l'appui d'un projet de décret
-portant octroi d'un crédit d'impulsion de 11.900.000 francs en faveur de
-l'intégration des technologies de l'information et de la communication dans les
-écoles neuchâteloises, du 16 décembre 2000;
-vu le décret portant octroi d'un crédit d'impulsion de 11.900.000 francs en
-faveur de l'intégration des technologies de l'information et de la communication
-dans les écoles neuchâteloises, du 6 février 2001;
-vu l'arrêté concernant la reconnaissance des classes des établissements pour
-enfants et adolescents pour l'année scolaire 2002-2003, du 4 novembre 2002;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur l’organisation scolaire (LOS), du 28 mars 19841) ;
+vu la loi sur l’enseignement secondaire supérieur, du 19 décembre 19842) ;
+vu le règlement général des établissements de la formation professionnelle, du
+5 juillet 20073) ;
+sur la proposition de la conseillère d'État, cheffe du Département de
+l'éducation et de la famille,
+arrête :
 
-But
+Objet
 
-Article premier Le présent règlement organise les modalités de déploiement
-de l'informatique scolaire et du réseau pédagogique neuchâtelois (RPN) issus
-du programme d'impulsion adopté par décret du 6 février 2001.
+Article premier Le présent règlement précise les modalités de déploiement
+du réseau pédagogique neuchâtelois et de l'informatique scolaire au niveau de
+la scolarité obligatoire et du secondaire 2 dans les écoles postobligatoires.
 
-Champ
-d'application
+Ondes électromagnétiques
 
-Art. 21) 1Les établissements raccordés au RPN sont:
-– les écoles publiques communales, intercommunales et cantonales;
-– les institutions mentionnées dans l'arrêté concernant la reconnaissance des
-classes des établissements pour enfants et pour adolescents.
+Art. 2 En matière d'exposition aux ondes
+l'application du principe de précaution prévaut.
+
+électromagnétiques
+
+(EM),
+
+TITRE PREMIER
+Équipement et prestations informatiques dans l'enseignement
+obligatoire
+CHAPITRE PREMIER
+Équipement cantonal
+Principe général
+
+Art. 3 1Les écoles de la scolarité obligatoire, les écoles spécialisées et les
+institutions avec classes internes (ci-après : les écoles) bénéficient des
+équipements et des prestations informatiques du réseau pédagogique
+neuchâtelois (ci-après : RPN).
 2
 
-Le Département de l'éducation et de la famille (ci-après: le département)
-statue sur le raccordement d'autres établissements.
-3
+Le département de l'éducation et de la famille (ci-après : le département) peut
+autoriser d'autres entités à bénéficier des prestations du RPN.
+Définition
 
-Les établissements scolaires bénéficiaires du crédit d'impulsion sont:
+Art. 4 1Le département agrée l'équipement informatique qui peut être
+connecté au réseau RPN.
+2
 
-– les écoles publiques communales, intercommunales, ainsi que les lycées;
-– les institutions mentionnées dans l'arrêté concernant la reconnaissance des
-classes des établissements pour enfants et pour adolescents.
-Définition des
-normes
-
-Art. 3 1Le département, s'appuyant sur les standards techniques retenus par
-l'entité neuchâteloise, définit les normes applicables aux réseaux, aux
-matériels et aux logiciels qui équipent les postes reliés au RPN.
+Le département détermine la dotation en appareils numériques attribués aux
+écoles au titre d'équipement cantonal.
 
 o
 
-FO 2003 N 52
+FO 2016 N 25
 1)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+RSN 410.10
+2)
+RSN 410.131
+3)
+RSN 414.110.01
 
 1
 
 410.246
-2
-
-Sauf exception dûment répertoriée par le département, seules les installations
-respectant ces normes techniques peuvent être connectées au RPN.
-Connexion au
-réseau
-
-Art. 4 1Les connexions des bâtiments scolaires au RPN, la mise en
-exploitation et la maintenance desdites connexions sont du ressort exclusif du
-service technique mandaté par le département qui en assume la part des coûts
-financiers correspondant à une ligne louée.
-2
-
-En cas de connexion par fibre optique, les frais supplémentaires de mise en
-œuvre sont pris en charge par les écoles.
-Câblage du
-bâtiment
-
-Art. 5 Les autorités scolaires sont responsables de la mise en place et de la
-maintenance du réseau local interne aux bâtiments scolaires selon les normes
-techniques établies par le service technique mandaté par le département.
-
-Matériels et
-logiciels
-informatiques
-
-Art. 6 1Dans le cadre du crédit d'impulsion, le département fournit les
-ordinateurs, les imprimantes et les périphériques selon la clé d'attribution et les
-modalités prévues dans le rapport à l'appui du crédit d'impulsion.
-2
-
-Les postes de travail sont configurés et livrés, prêts à l'emploi, avec les
-logiciels agréés par le département.
 3
 
-Les licences des logiciels installés sont payées par le département.
-
+Les postes de travail sont configurés et livrés aux établissements, prêts à
+l'emploi, avec les logiciels agréés par le département.
 4
 
-Les consommables (cartouches d’encre, disquettes, etc.) sont à charge de
-l’école et peuvent être commandés auprès du service de l’économat et du
-matériel scolaire (SEMS) selon les directives émises par ce dernier.
+Les consommables tels que les cartouches d'encre et les toners sont à la
+charge des autorités scolaires communales et intercommunales.
 Propriété
 
-Art. 7 Le matériel fourni est propriété des écoles. A ce titre, elles en
-assument à la fois la responsabilité civile et la couverture d'assurance contre
-les risques usuels pour ce type d'appareils.
+Art. 5 L'équipement informatique cantonal fourni aux établissements est
+propriété de l'État.
+
+Responsabilité
+
+Art. 6 Les autorités scolaires communales et intercommunales assument les
+coûts de réparation ou de remplacement de l'équipement cantonal en cas de
+dommage excédant l'usure normale.
 
 Service technique
 
-Art. 82) 1Pour tous les postes et périphériques installés dans le cadre du
-crédit d'impulsion, le service technique est en principe assuré par le service
-informatique de l'Entité neuchâteloise (SIEN) sur mandat du département.
+Art. 7 Pour tous les postes et périphériques fournis par le département, le
+service technique est en principe assuré par le service informatique de l'entité
+neuchâteloise (ci-après : le SIEN) sur mandat de l'office de l'informatique
+scolaire et de l'organisation (ci-après : l'OISO).
+
+Prestations
+cantonales
+
+Art. 8 Le département détermine les prestations informatiques qu'il fournit
+aux établissements, telles que notamment :
+-
+
+le filtrage de l'accès à Internet ;
+l'annuaire centralisé ;
+la fourniture d'identités numériques ;
+les services de fichiers et de messagerie ;
+l'hébergement de sites web de collèges, de classes ou de projets ;
+les serveurs pédagogiques ;
+les bibliothèques de ressources ;
+le développement de ressources.
+
+CHAPITRE 2
+Équipement supplémentaire
+Définition
+
+Art. 9 1Lorsque l'organisation de l'enseignement le justifie, les écoles peuvent
+commander, auprès de l'OISO, des appareils supplémentaires.
 2
 
-En accord avec le département, le SIEN peut prendre des dispositions pour
-sous-traiter la maintenance afin de garantir la qualité des prestations
-convenue.
-Correspondant
-informatique
+Le matériel supplémentaire, les logiciels et les coûts d'installation sont
+facturés à l'autorité scolaire communale et intercommunale concernée au prix
+coûtant.
+Redevance liée
+aux appareils
+supplémentaires
 
-Art. 93) 1Les autorités scolaires désignent parmi les membres du corps
-enseignant, les correspondants informatiques chargés des contacts avec le
-département.
+Art. 10 Une redevance annuelle est perçue pour l'exploitation des appareils
+supplémentaires qui couvre la maintenance et le dépannage sur site.
+
+Propriété
+
+Art. 11 L'équipement supplémentaire est propriété de l'autorité scolaire
+communale et intercommunale concernée.
+
+Prestations
+cantonales
+
+Art. 12 Les prestations cantonales sont assurées aussi avec les appareils
+supplémentaires et la redevance en tient compte.
+
 2
-
-En cas de panne, le correspondant informatique informe directement le
-service technique du SIEN chargé de la maintenance.
-Maintenance
-
-Art. 10 Le département prend à sa charge:
-a) le suivi des contrats d’achat et de garantie avec les fournisseurs de
-matériels et de logiciels informatiques;
-
-2)
-3)
-
-2
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 410.246
-b) la maintenance du matériel informatique installé dans le cadre du crédit
-d'impulsion durant une période de 4 ans;
-c) la maintenance et le développement technologique du RPN ainsi que les
-prestations qui lui sont liées.
-Formation du
-corps enseignant
+CHAPITRE 3
+Organisation
+Animation MITIC
 
-Art. 11 1Le département assure la formation du corps enseignant dans le
-cadre défini dans le rapport.
+Art. 13 1Les autorités scolaires communales et intercommunales désignent
+des membres du personnel enseignant afin d'intégrer le dispositif d'animation
+MITIC (Médias, Images, Technologies de l’Information et de la
+Communication).
 2
 
-Dans la mesure du possible, la formation de base du corps enseignant se
-déroule au niveau communal immédiatement après la mise en service de
-l’installation complète.
+Elles s'assurent que les tâches précisées dans les cahiers des charges des
+membres de l'animation MITIC sont réalisées.
 3
 
-Exceptionnellement, elle peut se dérouler au niveau régional.
+Ceux-ci sont mis au bénéfice d'une indemnisation définie par le département
+d'entente avec les autorités scolaires communales et intercommunales.
+Financement
 
-Redevance:
-principe
-
-Art. 12 1En contrepartie des prestations fournies par le département, les
-écoles s’acquittent d’une redevance, calculée par élève et par année, depuis la
-date d’installation des appareils dans l’école.
-Cette redevance est facturée durant le dernier trimestre de chaque année
-civile par le département, sur la base des effectifs de la rentrée scolaire du
-mois d'août.
-2
-
-La redevance perçue couvre:
-
-a) la connexion au RPN et à Internet de tous les appareils installés dans le
-cadre du crédit d'impulsion;
-b) l'ensemble des prestations du RPN (connexion individualisée, filtre des
-accès Internet, service de messagerie, hébergement de sites Internet des
-écoles, accès aux serveurs pédagogiques, informations officielles, forums,
-etc.);
-c) la maintenance et le dépannage sur site des appareils installés dans le
-cadre du crédit d'impulsion par le service technique, excepté la réparation
-des dégâts dus à la malveillance qui sera facturée au prix coûtant.
-Redevance:
-montant
-
-Art. 13
+Art. 14
 
 1
 
-La redevance est fixée à 44 francs par élève et par année.
+Le département assume les coûts inhérents à :
+
+a) l'exploitation, à savoir l'installation, la maintenance et le dépannage sur site
+du matériel informatique dont il est propriétaire ;
+b) l'exploitation, à savoir l'installation, la maintenance décidée par le
+département et le dépannage sur du matériel informatique soumis à
+redevance ;
+c) la connexion au réseau RPN de périphériques acquis par l'autorité scolaire
+communale et intercommunale et agréés par le département tels que les
+imprimantes multifonctions et le matériel de projection ;
+d) la maintenance et le développement technologique du RPN ainsi que les
+prestations qui lui sont liées ;
+e) le suivi des contrats d’achat et de garantie avec les fournisseurs de
+matériels et de logiciels informatiques.
+2
+
+Des prestations supplémentaires liées à l'exploitation de matériel connecté au
+réseau RPN peuvent être facturées au prix coûtant.
+Conditions
+d'utilisation
+
+Art. 15 1Le département détermine les conditions
+l'informatique scolaire et charge l'OISO de les préciser.
+
+d'utilisation
+
+de
 
 2
 
-Le département peut adapter ce montant aux coûts effectifs de l’informatique
-scolaire. L’adaptation s’applique alors uniformément à toutes les écoles
-concernées du canton.
+Les règlements et directives régissant l'usage de l'informatique au sein de
+l'administration cantonale sont en outre applicables par analogie à l'utilisation
+de l'informatique scolaire.
+Responsabilité des Art. 16 Les autorités scolaires
+autorités scolaires notamment responsables :
 
-Sécurité du réseau Art. 144) Afin de protéger les usagers et les composants du réseau
-et protection des
-pédagogique et de garantir la sécurité et l'intégrité des données qui y sont
-données
+communales et intercommunales sont
 
-stockées, les autorités scolaires s'engagent à:
+a) d'interdire l'installation de matériel et de logiciels informatiques qui n'a pas
+été formellement autorisée par le SIEN et l'OISO ;
+b) d'interdire l’accès aux postes de travail connectés au RPN à toute personne
+qui n'est pas un professionnel de l'École ou un élève ;
+c) d'assurer l'application des directives ou autres recommandations en vigueur
+relatives à l’utilisation du RPN.
+Pilotage de
+l'informatique
+scolaire
 
-a) ne pas laisser installer de matériel ni de logiciels télématiques (logiciels
-serveurs par exemple) sans l'autorisation formelle du département,
-éventuellement représenté en la matière par le SIEN;
-b) prendre les mesures adéquates pour interdire l’accès aux postes de travail
-connectés au réseau informatique à toute personne extérieure à
-l’environnement scolaire;
-c) rédiger des consignes internes à l'attention du corps enseignant afin de
-garder la confidentialité des informations personnelles des enseignants et
-des élèves (noms d'utilisateurs, mots de passe, etc.);
-4)
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-
+Art. 17 1Un comité de pilotage, composé notamment de représentants des
+services du département, du SIEN et des principaux prestataires informatiques
+institutionnels, est institué afin de superviser les dépenses et projets liés à
+l'informatique scolaire.
 3
 
 410.246
-d) rédiger des consignes internes à l'attention des utilisateurs, et notamment
-des élèves, afin d'interdire les copies illicites de logiciels sur les postes du
-RPN;
-e) faire diffuser auprès de l’ensemble des usagers de chaque école une charte
-de bonne conduite et de respect mutuel dans le cadre de l’engagement de
-ces moyens pédagogiques.
-Non-respect des
-règles de sécurité
-
-Art. 15 En cas de non-respect des règles de sécurité citées à l'article 14,
-lettres a et b, les frais relatifs à la remise en fonction des appareils (machines
-locales, serveurs, etc.) et au dédommagement éventuel de tiers sont facturés à
-l’école.
-
-Matériel
-supplémentaire
-
-Art. 16 1Lorsque l'organisation de l'enseignement le justifie, les écoles
-peuvent commander, auprès du département, quelques appareils
-supplémentaires; ces postes de travail ainsi que les logiciels installés leur sont
-facturés au prix coûtant.
 2
 
-La redevance liée à l’entretien et à la maintenance des appareils
-supplémentaires se monte à 300 francs par année et par poste de travail.
-Comité de pilotage Art. 175)
-
-1
-
-Un comité de pilotage est institué afin de superviser le déroulement
-
-du projet.
-2
-
-Il est placé sous la présidence du secrétaire général du département.
-
-3
-
-Sont notamment représentés dans ce comité de pilotage:
-
-– les services d'enseignement du département;
-– le service informatique de l'Entité neuchâteloise;
-– les utilisateurs de l'informatique scolaire;
-– des personnes reconnues pour leurs compétences dans le domaine des
-nouvelles technologies de l'information et de la communication dans le
-monde de l'enseignement.
-4
-
-Le chef de projet et le chef de projet technique participent aux séances avec
-voix consultative.
+Le comité de pilotage, présidé par le-la chef-fe du service de l'enseignement
+obligatoire, détermine sa composition et son fonctionnement.
 Tâches
 
 Art. 18 1Le comité de pilotage veille à ce que les objectifs pédagogiques, les
-délais et le cadre financier du crédit d'impulsion soient atteints et respectés.
+délais et le cadre financier soient atteints et respectés.
 2
 
 Il se prononce notamment sur l'engagement de ressources pédagogiques,
-financières et techniques proposées par la direction de projet.
+financières et techniques.
+
+TITRE II
+Réseau pédagogique neuchâtelois (RPN)
+CHAPITRE PREMIER
+Déploiement du réseau
+l'enseignement obligatoire
+Établissements
+connectés
+
+pédagogique
+
+neuchâtelois
+
+dans
+
+Art. 19 Les écoles de la scolarité obligatoire, les écoles spécialisées et les
+institutions avec classes internes sont connectées au RPN.
+
+Normes
+Art. 20 1Le département, s'appuyant sur les standards techniques retenus par
+techniques et
+le SIEN, définit les normes applicables au réseau RPN et aux matériels le
+principe applicable
+
+constituant.
+2
+
+Sauf exception dûment répertoriée par le département, seules les installations
+respectant ces normes techniques peuvent être connectées au réseau RPN.
+Entités
+responsables du
+RPN
+
+Art. 21 1Le déploiement du réseau RPN est de la responsabilité des entités
+responsables que sont l'OISO et le SIEN.
+2
+
+La connexion de matériel réseau ne peut être effectuée qu'avec l'autorisation
+de l'OISO et du SIEN.
+Connexion des
+bâtiments,
+équipements
+centraux et
+exploitation
+
+Art. 22 1Les connexions des bâtiments scolaires au réseau RPN, les
+équipements de télécommunication centraux, leur mise en exploitation et leur
+maintenance sont du ressort exclusif du SIEN.
+2
+
+Les frais d'investissement pour la connexion des bâtiments sont à la charge
+des autorités scolaires communales et intercommunales, à l'exception de ceux
+de mise en service des lignes cuivre.
 3
 
-Si nécessaire, il rapporte au département.
-
-Durée
-
-Art. 19 La durée de validité du présent règlement englobe la période
-2001-2004.
-
-Exécution et
-publication
-
-Art. 206) Le département est chargé de l'application du présent arrêté. Il sera
-publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-5)
-6)
+Les coûts d'exploitation du réseau RPN sont à la charge de l'État.
 
 4
 
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Pour les équipements de télécommunication centraux, seuls les coûts
+financiers correspondant aux standards en vigueur sont pris en charge par
+l'État.
+5
+
+Dans la limite de ses disponibilités budgétaires et dans un but incitatif, l'État
+peut décider d'une participation, d'au maximum 50%, à la prise en charge des
+frais d'investissement décrits à l'alinéa 2. Il prend en compte l'importance des
+bâtiments scolaires concernés, l'amélioration attendue à la garantie de service
+et l'économie pouvant résulter d'autres travaux prévus sur les bâtiments.
+
+4
+
+410.246
+Réseau local
+interne aux
+bâtiments
+scolaires
+
+Art. 23 1Les autorités scolaires communales et intercommunales sont
+responsables de la mise en place et de la maintenance du réseau câblé local
+interne aux bâtiments scolaires selon les normes techniques établies par le
+SIEN.
+2
+
+Les autorités scolaires communales et intercommunales en assument les
+coûts financiers.
+Prise en charge
+des prestations
+supplémentaires
+
+Art. 24 1Les autorités scolaires communales et intercommunales assument
+notamment les coûts financiers des prestations suivantes pour autant qu'elles
+en aient fait la demande auprès de l'OISO :
+a) installation et exploitation de dispositifs permettant la diffusion de réseaux
+sans fil ;
+b) installation et exploitation de dispositifs permettant la connexion de matériel
+privé au réseau filaire ;
+c) installation et exploitation de la téléphonie IP.
+2
+
+Les coûts de ces prestations sont définis et facturés au prix coûtant par l'État.
+
+Réseaux filaires et
+sans fil
+
+Art. 25 1Seuls les réseaux filaires sont en principe autorisés dans les classes
+des écoles.
+2
+
+Pour répondre à des besoins de mobilité, l'usage de réseaux sans fil dans des
+salles de classe peut être autorisé par l'OISO.
+3
+
+Les espaces partagés peuvent être équipés de réseaux sans fil pour autant
+que les limites de l’intensité du champ électrique et de la densité de la
+puissance moyenne de standards reconnus soient respectées.
+4
+
+Les antennes de ces réseaux doivent être placées en hauteur afin d'obtenir
+une distance suffisante entre elles et les utilisateurs exposés au rayonnement.
+5
+
+Le SIEN peut autoriser des dérogations à titre exceptionnel sur préavis de
+l'OISO.
+
+CHAPITRE 2
+Déploiement du réseau pédagogique
+l'enseignement postobligatoire (RPN2)
+Établissements
+connectés
+
+neuchâtelois
+
+dans
+
+Art. 26 Sont connectés au RPN2 :
+a) les lycées cantonaux :
+- Lycée Blaise-Cendrars ;
+- Lycée Jean-Piaget et ;
+- Lycée Denis-de-Rougemont ;
+b) et les établissements de la formation professionnelle :
+- Centre interrégional de formation des montagnes neuchâteloises
+(CIFOM) ;
+- Centre cantonal de formation professionnelle du littoral neuchâtelois
+(CPLN) et ;
+- Centre cantonal de formation professionnelle des métiers du bâtiment
+(CPMB).
+
+5
+
+410.246
+Normes
+Art. 27 1Le département, s'appuyant sur les standards techniques retenus par
+techniques et
+le SIEN, et en collaboration avec le service technique du secondaire 2 (ciprincipe applicable
+
+après : SiS2) définit les normes applicables au réseau RPN2 et aux matériels
+le constituant.
+2
+
+Sauf exception dûment répertoriée et autorisée par le département, seules les
+installations respectant ces normes techniques peuvent être connectées au
+réseau RPN2.
+Entités
+responsables du
+RPN2
+
+Art. 28 1Le déploiement du réseau RPN2 est de la responsabilité du SiS2 et
+du SIEN.
+2
+
+La connexion de matériel réseau ne peut être effectuée qu'avec l'autorisation
+de l'entité responsable.
+Connexion au
+réseau RPN2
+
+Art. 29 Les connexions des bâtiments scolaires au réseau RPN2, leur mise
+en exploitation et leur maintenance sont du ressort du SiS2 et du SIEN.
+
+Réseaux filaires
+et sans fil
+
+Art. 30 1En principe, seuls les réseaux filaires sont installés dans les classes
+des écoles du secondaire 2.
+2
+
+L’installation de réseaux sans fil est soumise à autorisation de la direction,
+ainsi qu'à l'avis du SiS2, et dépend principalement des possibilités de
+raccordement et des besoins de mobilité.
+3
+
+Les espaces partagés ainsi que certains laboratoires pédagogiques peuvent
+être équipés de réseaux sans fil pour autant que les limites de l’intensité du
+champ électrique et de la densité de la puissance moyenne de de standards
+reconnus soient respectées.
+4
+
+Les antennes doivent être placées en hauteur de sorte que les normes sur le
+rayonnement soient respectées.
+5
+
+Le SIEN peut autoriser des dérogations à titre exceptionnel sur préavis du
+SiS2.
+
+TITRE III
+Dispositions finales
+Abrogation
+
+Art. 31 Le règlement concernant l’utilisation du crédit d’impulsion en faveur
+de l’intégration des technologies de l’information et de la communication dans
+les écoles neuchâteloises, du 7 juillet 20034), et l'arrêté concernant le
+déploiement du réseau pédagogique neuchâtelois dans les écoles, du 1er
+novembre 20105), sont abrogés.
+
+Entrée en vigueur
+et publication
+
+Art. 32
+
+1
+
+Le présent règlement entre immédiatement en vigueur.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4)
+5)
+
+6
+
+FO 2003 N° 52
+FO 2010 N° 44
