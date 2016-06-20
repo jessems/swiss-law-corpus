@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Regolamento della Commissione della Cassa PUBLICA del 6 novembre 2009 sul personale della Cassa pensioni della Confederazione PUBLICA (Regolamento del personale di PUBLICA)"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20131001-it-pdf-a.pdf"
+version: "2016-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20160621/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20160621-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione PUBLICA
 172.220.115
 
 (Regolamento del personale di PUBLICA)
-del 6 novembre 2009 (Stato 1° ottobre 2013)
+del 6 novembre 2009 (Stato 21 giugno 2016)
 Approvato dal Consiglio federale il 16 dicembre 2009
 
 La Commissione della Cassa PUBLICA,
@@ -378,7 +378,7 @@ comune accordo del rapporto di lavoro.
 12
 13
 
-Non pubblicato nella RU (vedi FF 2009 7995). Il R di previdenza è ottenibile presso
+Non pubblicato nella RU (FF 2009 7995). Il R di previdenza è ottenibile presso
 PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
 Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
 2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
@@ -670,8 +670,8 @@ Art. 21
 
 Personale federale
 
-Continuazione del pagamento dello stipendio in caso
-di adempimento di obblighi legali oppure di esercizio di una carica
+Continuazione del pagamento dello stipendio in caso di
+adempimento di obblighi legali oppure di esercizio di una carica
 pubblica
 
 1 In caso di interruzione del lavoro dovuta all’adempimento di obblighi legali o a
@@ -684,8 +684,8 @@ lavoro è durato più di tre mesi o è stato concluso per più di tre mesi.
 Art. 22
 
 Continuazione del pagamento dello stipendio in caso di servizio
-militare e di servizio di protezione civile obbligatori in Svizzera o
-di servizio civile sostitutivo
+militare e di servizio di protezione civile obbligatori in Svizzera o di
+servizio civile sostitutivo
 
 1 In caso di interruzione del lavoro dovuta a servizio militare e servizio di protezione
 
@@ -795,7 +795,7 @@ PUBLICA23.
 23
 
 RS 172.222.1
-Non pubblicato nella RU (vedi FF 2009 7995). Il R di previdenza è ottenibile presso
+Non pubblicato nella RU (FF 2009 7995). Il R di previdenza è ottenibile presso
 PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
 
 11
@@ -1200,7 +1200,7 @@ medico di fiducia designato dal collaboratore.
 4 Al
 
 Settore RU è trasmessa soltanto la valutazione del medico di fiducia di
-PUBLICA. Il contenuto degli incarti medici è trasmesso al Settore RU o a terzi
+PUBLICA.29 Il contenuto degli incarti medici è trasmesso al Settore RU o a terzi
 soltanto se la persona interessata ha dato il suo consenso scritto. Se manca il consenso della persona interessata, l’autorizzazione per la trasmissione di dati concernenti
 la salute può essere rilasciata dalla Direzione (art. 28 cpv. 3 e 4 LPers).
 
@@ -1212,9 +1212,10 @@ Principi concernenti il comportamento
 1 I collaboratori di PUBLICA si comportano e si esprimono in modo da salvaguar-
 
 dare la reputazione e la credibilità di PUBLICA.
-2 Evitano conflitti tra i propri interessi e quelli di PUBLICA o ne danno notizia
 
-qualora non possano essere evitati.
+29
+
+La correzione del 21 giu. 2016 concerne soltanto la versione tedesca (RU 2016 2259).
 
 17
 
@@ -1222,6 +1223,9 @@ qualora non possano essere evitati.
 
 Personale federale
 
+2 Evitano conflitti tra i propri interessi e quelli di PUBLICA o ne danno notizia
+
+qualora non possano essere evitati.
 3 Svolgono con diligenza il lavoro loro impartito, adempiono secondo scienza e
 
 coscienza i loro compiti e salvaguardano gli interessi di PUBLICA.
@@ -1317,7 +1321,7 @@ i collaboratori possono essere esentati del tutto o in parte dall’obbligo di f
 reddito conseguito.
 6 Per il resto si applicano le disposizioni del regolamento di conformità (compliance)
 
-emanato dalla Commissione della Cassa.29
+emanato dalla Commissione della Cassa.30
 Art. 49
 
 Affari per conto proprio
@@ -1330,15 +1334,15 @@ Segreto professionale, d’affari e di ufficio
 
 I collaboratori sono tenuti al segreto professionale, al segreto d’affari e al segreto di
 ufficio. Essi hanno l’obbligo di tacere in merito a tutto ciò di cui vengono a conoscenza nell’esercizio della loro attività. Tale obbligo sussiste anche dopo la cessazione del rapporto di lavoro.
-Art. 50a30
+Art. 50a31
 
 Indipendenza
 
 I collaboratori devono ricusarsi quando adottano una decisione o quando partecipano
 a un processo decisionale che riguarda:
 
-29
 30
+31
 
 a.
 
@@ -1409,7 +1413,7 @@ b.
 
 in caso di violazione degli obblighi intenzionale o per negligenza grave:
 oltre all’avvertimento secondo la lettera a, la riduzione dello stipendio fino
-al 10 per cento durante un anno al massimo.31
+al 10 per cento durante un anno al massimo.32
 
 4 Se lo stesso fatto conduce a un procedimento penale (art. 55), il procedimento
 disciplinare può essere sospeso fino al termine del procedimento penale.
@@ -1422,7 +1426,7 @@ deciso su rimedi di diritto esercitati in un procedimento penale o disciplinare.
 6 Le misure disciplinari non incidono sulla responsabilità per danni e sulla responsa-
 
 bilità penale.
-31
+32
 
 20
 
@@ -1438,8 +1442,8 @@ Art. 54
 Responsabilità patrimoniale
 
 La responsabilità patrimoniale per danni di PUBLICA e dei suoi collaboratori è
-disciplinata dalla legge sulla responsabilità del 14 marzo 195832 e dall’articolo 52
-della legge federale del 25 giugno 198233 sulla previdenza professionale per la
+disciplinata dalla legge sulla responsabilità del 14 marzo 195833 e dall’articolo 52
+della legge federale del 25 giugno 198234 sulla previdenza professionale per la
 vecchiaia, i superstiti e l’invalidità.
 Art. 55
 
@@ -1494,8 +1498,8 @@ confronti di PUBLICA. Esse sono consultate prima di modificare il presente regol
 
 con i rappresentanti delle associazioni del personale federale.
 
-32
 33
+34
 
 RS 170.32
 RS 831.40
@@ -1513,8 +1517,8 @@ Tutela giurisdizionale e procedura
 
 1 Le decisioni di PUBLICA inerenti al diritto del lavoro possono essere impugnate
 
-mediante ricorso al Tribunale amministrativo federale.34
-2 ... 35
+mediante ricorso al Tribunale amministrativo federale.35
+2 ... 36
 
 Art. 59
 
@@ -1564,8 +1568,8 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 2010.
 
-34
 35
+36
 
 22
 
@@ -1707,18 +1711,17 @@ All’anno
 
 Al mese 1/12
 
+4 320
+
+360
+
+Per ogni figlio che ha diritto all’assegno, ha compiuto il
+16° anno di età e segue una formazione
+4 320
+
+360
+
 Per ogni figlio che ha diritto all’assegno
-
-4 320
-
-360
-
-Per ogni figlio che ha diritto all’assegno, ha compiuto
-il 16° anno di età e segue una formazione
-
-4 320
-
-360
 
 24
 
@@ -1730,8 +1733,8 @@ Allegato 3
 (art. 26 cpv. 2)
 
 Partecipazione di PUBLICA alla rendita transitoria
-Età al momento
-del pensionamento
+Età al momento del
+pensionamento
 
 Fasce salariali
 1a6

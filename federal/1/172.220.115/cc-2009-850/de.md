@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement)"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20131001-de-pdf-a.pdf"
+version: "2016-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20160621/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20160621-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Reglement
 der Kassenkommission PUBLICA
 für das Personal der Pensionskasse des Bundes PUBLICA
 (PUBLICA-Personalreglement)
-vom 6. November 2009 (Stand am 1. Oktober 2013)
+vom 6. November 2009 (Stand am 21. Juni 2016)
 vom Bundesrat genehmigt am 16. Dezember 2009
 
 Die Kassenkommission PUBLICA,
@@ -74,7 +74,7 @@ SR 412.10
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2. Abschnitt: Personalpolitik
 Art. 2
@@ -218,7 +218,7 @@ Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2 Bei
 
@@ -246,8 +246,7 @@ Kündigungsfristen
 
 a.
 
-in den ersten zwei Monaten auf das Ende der der Kündigung folgenden
-Woche;
+in den ersten zwei Monaten auf das Ende der der Kündigung folgenden Woche;
 
 b.
 
@@ -310,8 +309,7 @@ b.
 
 172.220.115
 
-Personen, die die Altersgrenze nach Artikel 21 AHVG bereits erreicht
-haben, anstellen.
+Personen, die die Altersgrenze nach Artikel 21 AHVG bereits erreicht haben, anstellen.
 
 2 Ist ein solches Arbeitsverhältnis nicht befristet, so endet es ohne Kündigung am
 
@@ -382,7 +380,7 @@ PUBLICA bezogen oder im Internet eingesehen werden (www.publica.ch).
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2 Die Auflösung des Arbeitsverhältnisses gilt als verschuldet, wenn:
 
@@ -399,14 +397,14 @@ PUBLICA oder einem anderen Arbeitgeber nach Artikel 3 BPG ablehnt.13
 
 Entschädigung nach Absatz 1 kann auch bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen ausgerichtet werden.
 
-4 – 6 …14
+4–6 …14
 7 Personen, die innerhalb eines Jahres nach der Auflösung des Arbeitsverhältnisses
 
 bei einem Arbeitgeber nach Artikel 3 BPG angestellt werden, müssen die Entschädigung entsprechend der in dieses Jahr fallenden Anzahl Anstellungsmonate beim
 neuen Arbeitgeber anteilsmässig zurückerstatten.
-8 Die Absätze 1 und 7 finden keine Anwendung für Angestellte, die der Kaderlohn-
+8 Die Absätze 1 und 7 finden keine Anwendung für Angestellte, die der Kader-
 
-verordnung vom 19. Dezember 200315 unterstehen.
+lohnverordnung vom 19. Dezember 200315 unterstehen.
 Art. 11
 
 Höhe der Entschädigung
@@ -495,8 +493,7 @@ bei Neuanstellungen;
 
 b.
 
-bei Angestellten, die über keine oder wenig praktische Erfahrung für die
-betreffende Funktion verfügen.
+bei Angestellten, die über keine oder wenig praktische Erfahrung für die betreffende Funktion verfügen.
 
 Berücksichtigt werden kann auch die Lage auf dem Arbeitsmarkt.
 6 Der Höchstbetrag des massgebenden Lohnbandes umfasst den maximalen Basis-
@@ -529,7 +526,7 @@ Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2 Die Zuordnung zum Lohnband erfolgt für die Direktion durch die Kassenkommis-
 
@@ -678,7 +675,7 @@ Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2 Die Lohnfortzahlung kann bis zum Abschluss der medizinischen Abklärungen oder
 
@@ -810,7 +807,7 @@ SR 172.222.1
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Umfang die Versicherung ab dem dritten Urlaubsmonat weiter bestehen bleiben soll
 sowie die Finanzierung der Beiträge.
@@ -936,7 +933,7 @@ Pfingstmontag, Bundesfeiertag, Heiligabend, Weihnachten, Stephanstag und Silvest
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 3 Feiertage, die in eine Abwesenheit wegen Krankheit, Unfalls oder obligatorischen
 
@@ -1065,7 +1062,7 @@ Testresultaten in Kenntnis gesetzt wird.
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 5 Für die Aufbewahrung der Daten gelten folgende Fristen:
 
@@ -1220,15 +1217,16 @@ medizinischen Akten könnte der Mitarbeiterin oder dem Mitarbeiter schaden, so
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 können die darin enthaltenen Daten der Vertrauensärztin oder dem Vertrauensarzt
 mitgeteilt werden, die oder der von der Mitarbeiterin oder vom Mitarbeiter bezeichnet wurde.
-4 Der Bereich HR gibt nur die Beurteilung der Vertrauensärztin oder des Vertrau-
+4 Dem Bereich HR wird nur die Beurteilung der Vertrauensärztin oder des Vertrau-
 
-ensarztes von PUBLICA weiter. Der Inhalt der medizinischen Akten wird dem
-Bereich HR oder Dritten nur dann weitergegeben, wenn die betroffene Person ihre
-schriftliche Einwilligung erteilt hat. Die Direktion kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen, wenn keine Zustimmung der betroffenen
+ensarztes von PUBLICA weitergegeben.29 Der Inhalt der medizinischen Akten wird
+dem Bereich HR oder Dritten nur dann weitergegeben, wenn die betroffene Person
+ihre schriftliche Einwilligung erteilt hat. Die Direktion kann die Ermächtigung zur
+Weitergabe von Gesundheitsdaten erteilen, wenn keine Zustimmung der betroffenen
 Person vorliegt (Art. 28 Abs. 3 und 4 BPG).
 
 10. Abschnitt: Allgemeine Pflichten
@@ -1271,7 +1269,11 @@ Wochen ein neues Arztzeugnis einzureichen.
 
 gen sind Voraussetzung für die Lohnfortzahlung nach Artikel 20.
 
+29
+
 18
+
+Berichtigung vom 21. Juni 2016 (AS 2016 2259).
 
 PUBLICA-Personalreglement
 
@@ -1339,8 +1341,8 @@ Interesse, so können die Mitarbeitenden von der Ablieferungspflicht ganz oder
 teilweise befreit werden.
 6 Im Übrigen gelten die Bestimmungen des von der Kassenkommission erlassenen
 
-Compliance-Reglements.29
-29
+Compliance-Reglements.30
+30
 
 Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
 11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
@@ -1351,7 +1353,7 @@ Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
 172.220.115
 Art. 49
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Eigengeschäfte
 
@@ -1364,7 +1366,7 @@ Die Mitarbeitenden unterstehen dem Berufs-, Geschäfts- und Amtsgeheimnis. Sie
 sind verpflichtet, über alles, was sie bei der Ausübung ihrer Tätigkeit erfahren,
 Stillschweigen zu bewahren. Diese Verpflichtung besteht auch nach Auflösung des
 Arbeitsverhältnisses weiter.
-Art. 50a30
+Art. 50a31
 
 Unabhängigkeit
 
@@ -1397,7 +1399,7 @@ ihrer Funktion gemacht haben und die sich auf ihre dienstlichen Aufgaben beziehe
 nur mit schriftlicher Ermächtigung äussern.
 2 Zuständig für die Ermächtigung ist:
 
-30
+31
 
 20
 
@@ -1439,7 +1441,7 @@ bei fahrlässig begangenen Pflichtverletzungen: Verwarnung;
 b.
 
 bei vorsätzlich oder grobfahrlässig begangenen Pflichtverletzungen: zusätzlich zur Verwarnung nach Buchstabe a eine Lohnkürzung bis zu 10 Prozent
-während längstens eines Jahres.31
+während längstens eines Jahres.32
 
 4 Führt der gleiche Sachverhalt auch zu einem Strafverfahren (Art. 55), so kann das
 
@@ -1458,8 +1460,8 @@ Art. 54
 Vermögensrechtliche Verantwortlichkeit
 
 Die vermögensrechtliche Haftung von PUBLICA und ihren Mitarbeitenden für
-Schäden richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195832 und
-nach Artikel 52 des Bundesgesetzes vom 25. Juni 198233 über die berufliche Alters-,
+Schäden richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195833 und
+nach Artikel 52 des Bundesgesetzes vom 25. Juni 198234 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge.
 Art. 55
 
@@ -1469,10 +1471,10 @@ Kommt bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbest
 einer strafbaren Handlung nach eidgenössischem oder kantonalem Strafrecht in
 Betracht, so überweist die nach Artikel 7 zuständige Stelle die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft.
 
-31
-
 32
+
 33
+34
 
 Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
 11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
@@ -1484,7 +1486,7 @@ SR 831.40
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 12. Abschnitt: Mitwirkung und Sozialpartnerschaft
 Art. 56
@@ -1536,9 +1538,9 @@ Rechtsschutz und Verfahren
 1 Arbeitsrechtliche
 
 Verfügungen von PUBLICA können mit Beschwerde beim
-Bundesverwaltungsgericht angefochten werden.34
+Bundesverwaltungsgericht angefochten werden.35
 
-2 …35
+2 …36
 
 Art. 59
 
@@ -1547,9 +1549,9 @@ Verjährung
 Die Verjährung für Forderungen aus dem Arbeitsvertrag tritt unabhängig vom
 Zeitpunkt der Beendigung des Arbeitsverhältnisses ein:
 
-34
-
 35
+
+36
 
 22
 
@@ -1611,7 +1613,7 @@ Dieses Reglement tritt am 1. Januar 2010 in Kraft.
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 1
 (Art. 12 Abs. 3)
@@ -1756,7 +1758,7 @@ Für jedes zulagenberechtigte Kind, welches das
 
 172.220.115
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Anhang 3
 (Art. 26 Abs. 2)
