@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Règlement de la Commission de la caisse PUBLICA du 6 novembre 2009 relatif au personnel de la Caisse fédérale de pensions PUBLICA (Règlement sur le personnel de PUBLICA)"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20131001-fr-pdf-a.pdf"
+version: "2016-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20160621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20160621-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la Commission de la caisse PUBLICA
 relatif au personnel de la Caisse fédérale de pensions
 PUBLICA
 (Règlement sur le personnel de PUBLICA)
-du 6 novembre 2009 (Etat le 1er octobre 2013)
+du 6 novembre 2009 (Etat le 21 juin 2016)
 approuvé par le Conseil fédéral le 16 décembre 2009
 
 La Commission de la caisse PUBLICA,
@@ -57,6 +57,10 @@ d.
 
 règlement sur la disponibilité sur appel;
 
+e.
+
+règlement sur la Commission du personnel.
+
 RO 2009 7055
 1
 RS 172.220.1
@@ -74,11 +78,8 @@ RS 412.10
 1
 
 172.220.115
-e.
 
 Personnel fédéral
-
-règlement sur la Commission du personnel.
 
 Section 2
 
@@ -104,9 +105,9 @@ Développement du personnel
 favorise l’évolution professionnelle de tous ses employés aux fins
 d’améliorer la qualité de leurs prestations, de développer leurs compétences professionnelles et sociales, et d’augmenter leurs chances sur le marché de l’emploi.
 
-2 Les employés suivent un perfectionnement adapté à leurs capacités et aux exigen-
+2 Les employés suivent un perfectionnement adapté à leurs capacités et aux exi-
 
-ces de PUBLICA et du marché du travail.
+gences de PUBLICA et du marché du travail.
 3 PUBLICA participe dans une juste proportion à la couverture des frais de forma-
 
 tion et de perfectionnement.
@@ -149,6 +150,7 @@ d.
 tions peuvent demander son examen au supérieur hiérarchique de leur supérieur
 direct; la demande doit être présentée par écrit dans les 14 jours qui suivent la réception de l’évaluation. Après s’être entretenu avec l’employé et son supérieur direct, le
 supérieur de ce dernier rend une décision dans les 14 jours.
+
 2
 
 Règlement sur le personnel de PUBLICA
@@ -610,9 +612,9 @@ Art. 18
 
 Allocation familiale
 
-1 PUBLICA verse à ses employés, pour chacun de leurs enfants, l’allocation familia-
+1 PUBLICA verse à ses employés, pour chacun de leurs enfants, l’allocation fami-
 
-le prévue par la loi fédérale du 24 mars 2006 sur les allocations familiales18 et
+liale prévue par la loi fédérale du 24 mars 2006 sur les allocations familiales18 et
 l’ordonnance du 31 octobre 2007 sur les allocations familiales19.
 18
 19
@@ -837,8 +839,7 @@ Personnel fédéral
 
 de deux mois, l’employé et son supérieur direct déterminent conjointement, après
 entente avec le service des Ressources humaines, si l’assurance sera maintenue
-au-delà du troisième mois de vacances et dans quelle mesure elle le sera; ils
-conviennent aussi du financement des cotisations.
+au-delà du troisième mois de vacances et dans quelle mesure elle le sera; ils conviennent aussi du financement des cotisations.
 5 Si l’employé réduit son temps de travail après 60 ans et avant d’atteindre l’âge de
 65 ans et que l’assurance doit être maintenue dans son intégralité, il convient du
 financement des cotisations avec son supérieur direct après entente avec le service
@@ -1085,8 +1086,7 @@ Principes régissant le traitement des données
 
 plissement de ses tâches, notamment les informations contenues dans le dossier de
 candidature, le contrat de travail, le descriptif du poste et le formulaire d’évaluation
-personnelle, ainsi que les décisions fondées sur l’évaluation personnelle, les absences du collaborateur, les certificats médicaux, les résultats des tests de personnalité
-ou d’évaluation des potentiels et les extraits de registres publics.
+personnelle, ainsi que les décisions fondées sur l’évaluation personnelle, les absences du collaborateur, les certificats médicaux, les résultats des tests de personnalité ou d’évaluation des potentiels et les extraits de registres publics.
 2 Les supérieurs hiérarchiques traitent les données nécessaires à l’accomplissement
 
 de leurs tâches d’évaluation, notamment les données contenues dans les formulaires
@@ -1126,12 +1126,10 @@ d.
 pour les résultats de tests de personnalité ou d’évaluation des potentiels: cinq
 ans après le test.
 
-6 Après
+6 Après expiration du délai de conservation, les données doivent être traitées con-
 
-expiration du délai de conservation, les données doivent être traitées
-conformément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
+formément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
 (LPD)25.
-
 7 Lorsque la candidature d’une personne est rejetée, toutes les données concernant le
 
 candidat, à l’exception de la lettre de candidature, lui sont renvoyées dans les trois
@@ -1275,7 +1273,7 @@ collaborateur, les données contenues dans ce dossier peuvent être communiquée
 médecin-conseil désigné par le collaborateur.
 4 Seule l’appréciation du médecin-conseil de PUBLICA est communiquée au service
 
-des Ressources humaines. Le contenu du dossier médical n’est communiqué au
+des Ressources humaines29. Le contenu du dossier médical n’est communiqué au
 service des Ressources humaines ou à des tiers que si la personne concernée a donné
 préalablement son consentement écrit. Si la personne concernée n’a pas donné son
 consentement, la Direction peut autoriser la communication de données relatives à
@@ -1292,9 +1290,9 @@ Principes régissant le comportement du personnel
 1 Les employés de PUBLICA se comportent et s’expriment de manière à préserver
 
 la réputation et la crédibilité de PUBLICA.
-2 Ils évitent tout conflit d’intérêts entre eux et PUBLICA et font connaître ces
+2 Ils évitent tout conflit d’intérêts entre eux et PUBLICA et font connaître ces con-
 
-conflits d’intérêts s’il n’est pas possible de les éviter.
+flits d’intérêts s’il n’est pas possible de les éviter.
 3 Ils exécutent le travail qui leur est confié avec diligence; ils s’acquittent de leurs
 
 tâches au mieux de leurs connaissances et de leurs capacités et s’attachent à préserver les intérêts de PUBLICA.
@@ -1327,8 +1325,11 @@ fournir un nouveau certificat médical toutes les trois semaines.
 
 qu’il fournisse un certificat médical et qu’il se conforme aux recommandations du
 médecin.
+29
 
 18
+
+Erratum du 21 juin 2016, ne concerne que le texte allemand (RO 2016 2259).
 
 Règlement sur le personnel de PUBLICA
 
@@ -1373,9 +1374,9 @@ la caisse pour les membres de la Direction; elle est délivrée par la Direction
 autres employés de PUBLICA.
 Art. 48
 
-Acceptation de dons, revenus provenant d’activités en faveur
-de tiers dans le cadre des rapports de travail, obligation de rétrocéder
-les revenus provenant d’activités en faveur des tiers
+Acceptation de dons, revenus provenant d’activités en faveur de tiers
+dans le cadre des rapports de travail, obligation de rétrocéder les
+revenus provenant d’activités en faveur des tiers
 
 1 Les employés ont l’interdiction d’accepter ou de se faire promettre, pour eux-
 
@@ -1395,9 +1396,9 @@ travail si ces revenus représentent plus de 10 % du salaire au sens des art. 13
 PUBLICA, les employés peuvent être libérés totalement ou partiellement de l’obligation de rétrocéder les revenus provenant d’activités en faveur de tiers.
 6 Par ailleurs, les dispositions du règlement concernant la compliance édicté par la
 
-Commission de la caisse s’appliquent.29
+Commission de la caisse s’appliquent.30
 
-29
+30
 
 Introduit par ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
 approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3089).
@@ -1409,8 +1410,7 @@ Art. 49
 
 Personnel fédéral
 
-Affaires conclues par les employés pour
-leur propre compte
+Affaires conclues par les employés pour leur propre compte
 
 Les affaires conclues par les employés pour leur propre compte sont autorisées dans
 le cadre du règlement relatif à la compliance édicté par la Commission de la caisse.
@@ -1422,7 +1422,7 @@ Les employés sont soumis au secret professionnel, au secret d’affaires et au 
 fonction. Ils sont tenus de garder le secret sur tout ce dont ils ont à connaître dans
 l’exercice de leur activité. Cette obligation subsiste après la résiliation des rapports
 de travail.
-Art. 50a30
+Art. 50a31
 
 Indépendance
 
@@ -1473,7 +1473,8 @@ Responsabilité disciplinaire
 1 En cas de manquement d’un collaborateur aux obligations découlant du contrat de
 
 travail, le service compétent selon l’art. 7 ouvre une procédure disciplinaire. Il
-30
+
+31
 
 20
 
@@ -1499,7 +1500,7 @@ b.
 
 réduction du salaire pouvant aller jusqu’à 10 % pendant un an au maximum,
 en plus de l’avertissement prévu à la let. a, lorsque l’employé a manqué à ses
-obligations intentionnellement ou par négligence grave.31
+obligations intentionnellement ou par négligence grave.32
 
 4 Si les mêmes faits donnent lieu à une procédure pénale (art. 55), la décision rela-
 
@@ -1520,8 +1521,8 @@ Art. 54
 Responsabilité financière
 
 La responsabilité financière de PUBLICA et de ses employés pour les dommages
-causés est régie par la loi fédérale du 14 mars 1958 sur la responsabilité32 et par
-l’art. 52 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité33.
+causés est régie par la loi fédérale du 14 mars 1958 sur la responsabilité33 et par
+l’art. 52 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité34.
 Art. 55
 
 Responsabilité pénale
@@ -1531,10 +1532,10 @@ une infraction au droit pénal fédéral ou cantonal, le service compétent selo
 transmet le dossier de l’enquête et les procès-verbaux d’interrogatoire au Ministère
 public de la Confédération.
 
-31
-
 32
+
 33
+34
 
 Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
 11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
@@ -1605,8 +1606,8 @@ Protection juridique et procédure
 
 1 Un recours contre les décisions de PUBLICA qui relèvent du droit du travail peut
 
-être formé devant le Tribunal administratif fédéral.34
-2 …35
+être formé devant le Tribunal administratif fédéral.35
+2 …36
 
 Art. 59
 
@@ -1614,9 +1615,9 @@ Prescription
 
 Les créances découlant des rapports de travail se prescrivent, quelle que soit la date
 à laquelle les rapports de travail ont pris fin:
-34
-
 35
+
+36
 
 22
 
@@ -1718,12 +1719,6 @@ salariale
 
 Moyenne
 
-Fourchette
-Limite inférieure
-
-Fourchette
-Limite supérieure
-
 59 029
 62 750
 66 867
@@ -1748,6 +1743,14 @@ Limite supérieure
 233 162
 254 239
 286 956
+
+Fourchette
+
+Fourchette
+
+Limite inférieure
+
+Limite supérieure
 
 50 175
 53 337
@@ -1834,9 +1837,8 @@ Annexe 3
 (art. 26, al. 2)
 
 Participation de PUBLICA à la rente transitoire
-Âge au moment
-du départ
-à la retraite
+Âge au moment du
+départ à la retraite
 
 Plages salariales
 1à6
