@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Accord révisé du 15 avril 1994 sur les marchés publics"
 lang: "fr"
-version: "2013-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20131126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20131126-fr-pdf-a.pdf"
+version: "2016-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20160622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20160622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19941
 Instrument de ratification déposé par la Suisse le 19 décembre 1995
 Entré en vigueur pour la Suisse le 1er janvier 1996
 
-(Etat le 26 novembre 2013)
+(Etat le 22 juin 2016)
 
 Les Parties au présent accord (ci-après dénommées les «Parties»),
 reconnaissant qu’un cadre multilatéral efficace de droits et d’obligations concernant
@@ -34,12 +34,12 @@ reconnaissant qu’il est souhaitable d’assurer la transparence des lois, règ
 procédures et pratiques en matière de marchés publics,
 reconnaissant la nécessité d’instituer des procédures internationales de notification,
 de consultation, de surveillance et de règlement des différends en vue d’assurer la
-mise en œuvre équitable, prompte et efficace des dispositions internationales
-concernant les marchés publics et de maintenir l’équilibre des droits et des obligations au niveau le plus élevé possible,
-reconnaissant la nécessité de tenir compte des besoins du développement, des finances et du commerce des pays en développement, et en particulier des moins avancés
-d’entre eux,
+mise en œuvre équitable, prompte et efficace des dispositions internationales concernant les marchés publics et de maintenir l’équilibre des droits et des obligations
+au niveau le plus élevé possible,
+reconnaissant la nécessité de tenir compte des besoins du développement, des finances et du commerce des pays en développement, et en particulier des moins
+avancés d’entre eux,
 désireuses, conformément à l’art. IX:6 b) de l’Accord relatif aux marchés publics
-fait le 12 avril 19792, tel qu’il a été modifié le 2 février 19873), d’élargir et
+fait le 12 avril 19792, tel qu’il a été modifié le 2 février 1987, d’élargir et
 d’améliorer l’Accord sur une base de réciprocité mutuelle et d’étendre son champ
 d’application aux marchés de services,
 désireuses d’encourager les gouvernements qui ne sont pas parties au présent accord
@@ -51,7 +51,7 @@ conviennent de ce qui suit:
 2
 
 Art. 1 al. 1 ch. 1 de l’AF du 8 déc. 1994 (RO 1995 2116).
-RS 0.632.231.421
+[RO 1979 2383, 1988 859]
 
 1
 
@@ -107,8 +107,7 @@ soit la valeur estimée des contrats successifs au cours de l’exercice ou des
 Pour chaque Partie, l’Appendice I est divisé en cinq Annexes:
 – L’Annexe 1 contient la liste des entités du gouvernement central.
 – L’Annexe 2 contient la liste des entités du gouvernements sous-centraux.
-– L’Annece 3 contient la list de toutes les autres entités qui passent des marchés
-conformément aux dispositions du présent accord.
+– L’Annece 3 contient la list de toutes les autres entités qui passent des marchés conformément aux dispositions du présent accord.
 – L’Annexe 4 spécifie les services, que la liste en soit positive ou négative, qui sont visés
 par le présent accord.
 – L’Annexe 5 spécifie les services de construction visés.
@@ -262,15 +261,14 @@ entités qui passent des marchés portant sur des produits et services dont l’
 intéresse les pays en développement.
 Exceptions convenues
 4. Un pays en développement pourra négocier avec les autres participants aux
-négociations dans le cadre du présent accord des exceptions mutuellement acceptables aux règles du traitement national, en ce qui concerne certaines entités ou certains produits ou services repris dans ses listes d’entités et de services visés, eu égard
-aux circonstances particulières de chaque cas. Au cours de ces négociations, il sera
-dûment tenu compte des considérations mentionnées aux al. 1 a) à 1 c). Un pays en
-développement participant aux arrangements régionaux ou mondiaux entre pays en
-développement auxquels il est fait référence à l’al. 1 d) pourra également négocier
-des exceptions à ses listes d’entités et de services visés, eu égard aux circonstances
-particulières de chaque cas, compte tenu entre autres des dispositions relatives aux
-marchés publics contenues dans les arrangements régionaux ou mondiaux en question, et, en particulier, des produits ou services qui feraient l’objet de programmes de
-développement industriel communs.
+négociations dans le cadre du présent accord des exceptions mutuellement acceptables aux règles du traitement national, en ce qui concerne certaines entités ou
+certains produits ou services repris dans ses listes d’entités et de services visés, eu
+égard aux circonstances particulières de chaque cas. Au cours de ces négociations, il
+sera dûment tenu compte des considérations mentionnées aux al. 1 a) à 1 c). Un pays
+en développement participant aux arrangements régionaux ou mondiaux entre pays
+en développement auxquels il est fait référence à l’al. 1 d) pourra également négocier des exceptions à ses listes d’entités et de services visés, eu égard aux circonstances particulières de chaque cas, compte tenu entre autres des dispositions relatives
+aux marchés publics contenues dans les arrangements régionaux ou mondiaux en
+question, et, en particulier, des produits ou services qui feraient l’objet de programmes de développement industriel communs.
 5. Après l’entrée en vigueur du présent accord, un pays en développement qui y est
 Partie pourra modifier ses listes d’entités et de services visés conformément aux
 dispositions du par. 6 de l’art. XXIV relatives à la modification desdites listes, eu
@@ -381,8 +379,7 @@ aient cet effet.
 a lieu,
 a)
 
-définies en fonction des propriétés d’emploi du produit plutôt que de sa
-conception ou de ses caractéristiques descriptives; et
+définies en fonction des propriétés d’emploi du produit plutôt que de sa conception ou de ses caractéristiques descriptives; et
 
 7
 
@@ -440,14 +437,11 @@ s’adresse à des fournisseurs individuellement, dans les seules circonstances
 
 Aux fins du présent accord, un règlement technique est un document qui énonce les
 caractéristiques d’un produit ou d’un service ou les procédés et méthodes de production se
-rapportant à ce produit ou service, y compris les dispositions administratives qui s’y
-appliquent, dont le respect est obligatoire. Il peut traiter en partie ou en totalité de
-terminologie, de symboles, de prescriptions en matière d’emballage, de marquage ou
+rapportant à ce produit ou service, y compris les dispositions administratives qui s’y appliquent, dont le respect est obligatoire. Il peut traiter en partie ou en totalité de terminologie, de symboles, de prescriptions en matière d’emballage, de marquage ou
 d’étiquetage, pour un produit, un service, un procédé ou une méthode de production
 donnés.
 Aux fins du présent accord, une norme est un document approuvé par un organisme
-reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes
-directrices ou des caractéristiques pour des produits ou des services ou des procédés et des
+reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques pour des produits ou des services ou des procédés et des
 méthodes de production connexes, dont le respect n’est pas obligatoire. Il peut traiter en
 partie ou en totalité de terminologie, de symboles, de prescriptions en matière
 d’emballage, de marquage ou d’étiquetage, pour un produit, un service, un procédé ou une
@@ -472,23 +466,25 @@ mécanisme de passation des marchés, d’accomplir les formalités de qualifica
 
 b)
 
-les conditions de participation aux procédures d’appel d’offres seront limitées à celles qui sont indispensables pour s’assurer que l’entreprise est capable d’exécuter le marché en question. Les conditions de participation imposées aux fournisseurs, y compris les garanties financières, les qualifications
-techniques et les renseignements nécessaires pour établir leur capacité financière, commerciale et technique, ainsi que la vérification des qualifications,
-ne seront pas moins favorables aux fournisseurs des autres Parties qu’aux
-fournisseurs nationaux et ne feront pas de discrimination entre les fournisseurs des autres Parties. La capacité financière, commerciale et technique
-d’un fournisseur sera jugée à la fois d’après son activité commerciale globale
-et d’après son activité sur le territoire de l’entité contractante, compte
-dûment tenu des liens juridiques existant entre les organismes fournisseurs;
+les conditions de participation aux procédures d’appel d’offres seront limitées à celles qui sont indispensables pour s’assurer que l’entreprise est capable d’exécuter le marché en question. Les conditions de participation imposées aux fournisseurs, y compris les garanties financières, les
+qualifications techniques et les renseignements nécessaires pour établir leur
+capacité financière, commerciale et technique, ainsi que la vérification des
+qualifications, ne seront pas moins favorables aux fournisseurs des autres
+Parties qu’aux fournisseurs nationaux et ne feront pas de discrimination
+entre les fournisseurs des autres Parties. La capacité financière, commerciale
+et technique d’un fournisseur sera jugée à la fois d’après son activité commerciale globale et d’après son activité sur le territoire de l’entité contractante, compte dûment tenu des liens juridiques existant entre les organismes
+fournisseurs;
 
 c)
 
 la procédure de qualification des fournisseurs et le temps nécessaire à cet
 effet ne seront pas utilisés pour écarter les fournisseurs des autres Parties
 d’une liste de fournisseurs ou empêcher qu’ils soient pris en considération à
-l’occasion d’un marché envisagé particulier. Les entités reconnaîtront comme fournisseurs qualifiés les fournisseurs nationaux ou les fournisseurs des
-autres Parties qui rempliront les conditions de participation prévues pour un
-marché envisagé particulier. Les fournisseurs qui demandent à soumissionner pour un marché envisagé particulier, et qui ne seraient pas encore qualifiés, seront également pris en considération à la condition que les procédures
-de qualification puissent être accomplies en temps voulu;
+l’occasion d’un marché envisagé particulier. Les entités reconnaîtront
+comme fournisseurs qualifiés les fournisseurs nationaux ou les fournisseurs
+des autres Parties qui rempliront les conditions de participation prévues pour
+un marché envisagé particulier. Les fournisseurs qui demandent à soumissionner pour un marché envisagé particulier, et qui ne seraient pas encore
+qualifiés, seront également pris en considération à la condition que les procédures de qualification puissent être accomplies en temps voulu;
 
 d)
 
@@ -507,7 +503,6 @@ f)
 tout fournisseur ayant demandé à devenir fournisseur qualifié sera avisé par
 les entités concernées de la décision prise à ce sujet. Les fournisseurs qualifiés qui auront été inscrits sur une liste permanente par des entités seront
 également informés de l’annulation de cette liste ou de leur exclusion;
-
 9
 
 0.632.231.422
@@ -639,8 +634,7 @@ méthodes de vérification de chacune de ces conditions par l’entité concern�
 c)
 
 durée de validité des listes et formalités de leur renouvellement.
-Dans les cas où un tel avis sera utilisé pour l’invitation à soumissionner,
-conformément au par. 3, l’avis contiendra en outre les renseignements suivants:
+Dans les cas où un tel avis sera utilisé pour l’invitation à soumissionner, conformément au par. 3, l’avis contiendra en outre les renseignements suivants:
 
 d)
 
@@ -734,7 +728,9 @@ réception des soumissions ne sera en aucun cas inférieur à 40 jours à compte
 c)
 
 dans les procédures sélectives qui comportent l’utilisation d’une liste permanente de fournisseurs qualifiés, le délai de réception des soumissions ne sera
-pas inférieur à 40 jours à compter de l’envoi initial des invitations à soumissionner, que la date de l’envoi initial des invitations à soumissionner coïncide ou non avec celle de la parution de l’avis mentionné au par. 1 de l’art. IX.
+pas inférieur à 40 jours à compter de l’envoi initial des invitations à soumissionner, que la date de l’envoi initial des invitations à soumissionner
+coïncide ou non avec celle de la parution de l’avis mentionné au par. 1 de
+l’art. IX.
 
 3. Les délais mentionnés au par. 2 pourront être écourtés dans les circonstances
 suivantes:
@@ -754,16 +750,16 @@ par un délai suffisamment long pour permettre aux intéressés de présenter de
 
 b)
 
-s’il s’agit d’une deuxième publication ou d’une publication ultérieure
-concernant des marchés renouvelables au sens du par. 6 de l’art. IX, le délai
-de 40 jours fixé pour la réception des soumissions pourra être ramené à
-24 jours au minimum;
+s’il s’agit d’une deuxième publication ou d’une publication ultérieure concernant des marchés renouvelables au sens du par. 6 de l’art. IX, le délai de
+
 13
 
 0.632.231.422
 
 Tarifs douaniers
 
+40 jours fixé pour la réception des soumissions pourra être ramené à 24 jours
+au minimum;
 c)
 
 lorsque l’urgence dûment établie par l’entité rendra inobservables les délais
@@ -826,17 +822,17 @@ g)
 
 la description complète des produits ou services demandés ou de toutes exigences, y compris les spécifications techniques et la certification de conformité, auxquelles il faut satisfaire, et les plans, dessins et instructions nécessaires;
 
-h)
-
-les critères d’adjudication, y compris tous les éléments, autres que le prix,
-qui seront pris en considération lors de l’évaluation des soumissions, et les
-
 Marchés publics. Ac. de 1994
+
+h)
 
 0.632.231.422
 
+les critères d’adjudication, y compris tous les éléments, autres que le prix,
+qui seront pris en considération lors de l’évaluation des soumissions, et les
 éléments des coûts à prendre en compte pour l’évaluation des prix de soumission, tels que frais de transport, d’assurance et d’inspection et, dans le
 cas de produits ou services d’autres Parties, droits de douane et autres impositions à l’importation, taxes et monnaie du paiement;
+
 i)
 
 les modalités de paiement;
@@ -887,18 +883,17 @@ lettre ou par l’envoi d’une copie signée du télex, du télégramme ou de l
 télécopie. La présentation des soumissions par téléphone ne sera pas autorisée. Le contenu du télex, du télégramme ou de la télécopie fera foi s’il y a
 divergence ou contradiction entre ce contenu et toute documentation reçue
 après l’expiration du délai; et
-
-b)
-
-les possibilités qui pourront être accordées aux soumissionnaires de corriger
-des erreurs involontaires de forme entre l’ouverture des soumissions et
 15
 
 0.632.231.422
+b)
 
 Tarifs douaniers
 
+les possibilités qui pourront être accordées aux soumissionnaires de corriger
+des erreurs involontaires de forme entre l’ouverture des soumissions et
 l’adjudication du marché ne seront pas de nature à donner lieu à des pratiques discriminatoires.
+
 Réception des soumissions
 2. Aucun fournisseur ne sera pénalisé si, par suite d’un retard imputable uniquement
 à l’entité, sa soumission est reçue après l’expiration du délai par le service désigné
@@ -938,18 +933,18 @@ essentielles spécifiés dans la documentation relative à l’appel d’offres.
 Options
 5. Les options ne seront pas utilisées de manière à tourner les dispositions de
 l’Accord.
-Art. XIV
-
-Négociation
-
-1. Une Partie pourra prévoir que les entités procèdent à des négociations:
 
 16
 
 Marchés publics. Ac. de 1994
 
+Art. XIV
+
 0.632.231.422
 
+Négociation
+
+1. Une Partie pourra prévoir que les entités procèdent à des négociations:
 a)
 
 dans le contexte des marchés publics pour lesquels elles ont indiqué qu’elles
@@ -977,8 +972,7 @@ avis et la documentation relative à l’appel d’offres;
 
 b)
 
-toutes les modifications apportées aux critères et aux prescriptions techniques soient communiquées par écrit à tous les participants aux négociations
-qui restent en lice;
+toutes les modifications apportées aux critères et aux prescriptions techniques soient communiquées par écrit à tous les participants aux négociations qui restent en lice;
 
 c)
 
@@ -1004,30 +998,28 @@ a)
 
 lorsque aucune soumission n’aura été déposée en réponse à un appel d’offres
 fait selon une procédure ouverte ou sélective, ou lorsque les soumissions
-déposées auront été concertées ou ne seront pas en conformité avec les
-conditions essentielles de l’appel d’offres, ou émaneront de fournisseurs ne
+déposées auront été concertées ou ne seront pas en conformité avec les conditions essentielles de l’appel d’offres, ou émaneront de fournisseurs ne
 remplissant pas les conditions de participation prévues conformément au
 présent accord, pour autant toutefois que les conditions de l’appel d’offres
 initial ne soient pas substantiellement modifiées pour le marché qui sera
 adjugé;
-
-b)
-
-lorsque, du fait qu’il s’agit de travaux d’art ou pour des raisons liées à la protection de droits exclusifs, tels que des droits de brevet ou de reproduction,
-ou en l’absence de concurrence pour des raisons techniques, les produits ou
 17
 
 0.632.231.422
-
-Tarifs douaniers
-
-services ne pourront être fournis que par un fournisseur particulier et qu’il
-n’existera aucun produit ou service de rechange ou de remplacement raisonnablement satisfaisant;
 
 8
 9
 
 18
+
+Tarifs douaniers
+
+b)
+
+lorsque, du fait qu’il s’agit de travaux d’art ou pour des raisons liées à la protection de droits exclusifs, tels que des droits de brevet ou de reproduction,
+ou en l’absence de concurrence pour des raisons techniques, les produits ou
+services ne pourront être fournis que par un fournisseur particulier et qu’il
+n’existera aucun produit ou service de rechange ou de remplacement raisonnablement satisfaisant;
 
 c)
 
@@ -1058,39 +1050,40 @@ dans le marché initial mais qui correspondaient aux objectifs de la documentati
 imprévisibles, devenus nécessaires pour achever la fourniture des services de
 construction décrits dans ledit marché, et lorsque l’entité doit adjuger des
 marchés portant sur les services de construction additionnels à l’entrepreneur
-fournissant les services de construction concernés parce que séparer les services de construction additionnels du marché initial lui causerait des difficultés pour des raisons techniques ou économiques ou la gênerait notablement. Toutefois, la valeur totale des marchés adjugés pour les services de
-construction additionnels ne pourra pas dépasser 50 % du montant du marché principal;
+fournissant les services de construction concernés parce que séparer les services de construction additionnels du marché initial lui causerait des difficultés pour des raisons techniques ou économiques ou la gênerait notablement.
+Toutefois, la valeur totale des marchés adjugés pour les services de construction additionnels ne pourra pas dépasser 50 % du montant du marché principal;
 
 g)
 
 pour de nouveaux services de construction consistant en la répétition de services de construction analogues qui sont conformes à un projet de base pour
 lequel un marché initial a été adjugé conformément aux art. VII à XIV et
 pour lequel l’entité a indiqué dans l’avis de marché envisagé concernant le
-service de construction initial que la procédure d’appel d’offres limité pourra
-être utilisée aux fins de l’adjudication des marchés pour ces nouveaux services de construction;
 
 Il est entendu qu le «matériel existant» comprend les logiciels dans la mesure où le
 marché initial de logiciels était couvert par l’Accord.
 Le développement original d’un produit ou service nouveau peut englober une production
 ou une fourniture limitée ayant pour but d’incorporer les résultats d’essais sur le terrain et
 de démontrer que le produit ou service se prête à une production ou à une fourniture en
-quantités conformément à des normes de qualité acceptables. Il ne comprend pas la
-production ou la fourniture en quantités visant à établir la viabilité commerciale du produit ou à amortir les frais de recherche et développement.
+quantités conformément à des normes de qualité acceptables. Il ne comprend pas la production ou la fourniture en quantités visant à établir la viabilité commerciale du produit
+ou à amortir les frais de recherche et développement.
 
 Marchés publics. Ac. de 1994
 
 0.632.231.422
 
+service de construction initial que la procédure d’appel d’offres limité pourra
+être utilisée aux fins de l’adjudication des marchés pour ces nouveaux services de construction;
 h)
 
 pour des produits achetés sur un marché de produits de base;
 
 i)
 
-pour des achats effectués dans des conditions exceptionnellement avantageuses qui ne se présentent qu’à très court terme. La présente disposition vise à
-couvrir l’écoulement inhabituel de produits par des entreprises qui ne sont
-normalement pas fournisseurs, ou la cession d’avoirs d’entreprises en liquidation ou administration judiciaire. Elle n’est pas censée couvrir les achats
-courants effectués auprès de fournisseurs ordinaires;
+pour des achats effectués dans des conditions exceptionnellement avantageuses qui ne se présentent qu’à très court terme. La présente disposition
+vise à couvrir l’écoulement inhabituel de produits par des entreprises qui ne
+sont normalement pas fournisseurs, ou la cession d’avoirs d’entreprises en
+liquidation ou administration judiciaire. Elle n’est pas censée couvrir les
+achats courants effectués auprès de fournisseurs ordinaires;
 
 j)
 
@@ -1121,23 +1114,22 @@ pour la participation au processus de passation des marchés et non pas comme
 critères pour l’adjudication des marchés. Les conditions seront objectives, clairement définies et non discriminatoires. Elles seront énoncées à l’Appendice I du pays
 et pourront comprendre des limitations précises à l’imposition d’opérations de
 compensation dans tout marché visé par le présent accord. L’existence de telles
-conditions sera notifiée au Comité et indiquée dans l’avis de marché envisagé et
-autre documentation.
-
 10
 
 Les opérations de compensation dans les marchés publics sont des mesures utilisées pour
 encourager le développement local ou améliorer la balance des paiements au moyen de
 prescriptions relatives à la teneur en éléments d’origine nationale, de l’octroi de licences
-pour des technologies, de prescriptions en matière d’investissement, d’échanges
-compensés ou de prescriptions similaires.
+pour des technologies, de prescriptions en matière d’investissement, d’échanges compensés ou de prescriptions similaires.
 
 19
 
 0.632.231.422
-Art. XVII
 
 Tarifs douaniers
+
+conditions sera notifiée au Comité et indiquée dans l’avis de marché envisagé et
+autre documentation.
+Art. XVII
 
 Transparence
 
@@ -1207,16 +1199,16 @@ type de procédure utilisé.
 
 2. Chaque entité, à la demande d’un fournisseur d’une Partie, communiquera dans
 les moindres délais:
-a)
-
 20
-
-des explications sur ses pratiques et procédures en matière de passation des
-marchés;
 
 Marchés publics. Ac. de 1994
 
 0.632.231.422
+
+a)
+
+des explications sur ses pratiques et procédures en matière de passation des
+marchés;
 
 b)
 
@@ -1262,14 +1254,14 @@ l’accord de la Partie qui l’aura communiqué au gouvernement du soumissionna
 non retenu.
 3. Les renseignements disponibles concernant la passation de marchés par les entités visées et les marchés qu’elles auront adjugés seront communiqués à toute autre
 Partie qui en fera demande.
-4. Les renseignements confidentiels fournis à une Partie, dont la divulgation ferait
-obstacle à l’application des lois, serait autrement contraire à l’intérêt public, porterait
 21
 
 0.632.231.422
 
 Tarifs douaniers
 
+4. Les renseignements confidentiels fournis à une Partie, dont la divulgation ferait
+obstacle à l’application des lois, serait autrement contraire à l’intérêt public, porterait
 préjudice aux intérêts commerciaux légitimes d’entreprises publiques ou privées, ou
 pourrait nuire à une concurrence loyale entre fournisseurs, ne seront pas divulgués
 sans l’autorisation formelle de la Partie qui les aura fournis.
@@ -1285,9 +1277,9 @@ la valeur estimée des marchés adjugés au-dessus de la valeur de seuil;
 b)
 
 pour les entités mentionnées à l’Annexe 1, statistiques indiquant le nombre
-et la valeur totale des marchés adjugés au-dessus de la valeur de seuil, ventilées par entité et par catégorie de produits et services suivant des classifications uniformes; pour les entités mentionnées aux Annexes 2 et 3, statistiques indiquant la valeur estimée des marchés adjugés au-dessus de la valeur
-de seuil, ventilées par catégorie d’entités et par catégorie de produits ou de
-services;
+et la valeur totale des marchés adjugés au-dessus de la valeur de seuil, ventilées par entité et par catégorie de produits et services suivant des classifications uniformes; pour les entités mentionnées aux Annexes 2 et 3, statistiques indiquant la valeur estimée des marchés adjugés au-dessus de la
+valeur de seuil, ventilées par catégorie d’entités et par catégorie de produits
+ou de services;
 
 c)
 
@@ -1310,22 +1302,22 @@ des statistiques indiquant le pays d’origine des produits et services achetés
 entités. En vue d’assurer que ces statistiques soient comparables, le Comité donnera
 des indications concernant les méthodes à utiliser. En vue d’assurer une surveillance
 efficace des marchés visés par le présent accord, le Comité pourra décider à
-l’unanimité de modifier les prescriptions énoncées aux al. a) à d) pour ce qui
-concerne la nature et l’étendue des renseignements statistiques à communiquer, ainsi
+l’unanimité de modifier les prescriptions énoncées aux al. a) à d) pour ce qui concerne la nature et l’étendue des renseignements statistiques à communiquer, ainsi
 que les ventilations et les classifications à utiliser.
+
+22
+
+Marchés publics. Ac. de 1994
+
 Art. XX
+
+0.632.231.422
 
 Procédures de contestation
 
 Consultations
 1. En cas de plainte d’un fournisseur pour violation du présent accord dans le cadre
 de la passation d’un marché, chaque Partie encouragera ce fournisseur à chercher à
-22
-
-Marchés publics. Ac. de 1994
-
-0.632.231.422
-
 régler la question en consultation avec l’entité contractante. En pareil cas, l’entité
 contractante examinera la plainte avec impartialité et rapidement, d’une manière qui
 n’entravera pas l’adoption de mesures correctives dans le contexte du mécanisme de
@@ -1382,17 +1374,16 @@ a)
 
 des mesures transitoires rapides pour remédier aux violations de l’Accord et
 préserver les possibilités commerciales. Cette action pourra entraîner la suspension du processus de passation du marché. Toutefois, les procédures
-pourront prévoir que des conséquences défavorables primordiales pour les
-intérêts concernés, y compris l’intérêt public, pourront être prises en compte
-lorsqu’il faudra décider si de telles mesures devraient être appliquées. En
-pareil cas, tout défaut d’action sera motivé par écrit;
-
 23
 
 0.632.231.422
 
 Tarifs douaniers
 
+pourront prévoir que des conséquences défavorables primordiales pour les
+intérêts concernés, y compris l’intérêt public, pourront être prises en compte
+lorsqu’il faudra décider si de telles mesures devraient être appliquées. En
+pareil cas, tout défaut d’action sera motivé par écrit;
 b)
 
 une évaluation et une possibilité de décision concernant la justification de la
@@ -1433,12 +1424,7 @@ différends établi en vertu du Mémorandum d’accord sur le règlement des dif
 (ci-après dénommé l’«ORD»), ainsi qu’il est spécifié ci-après. Toute Partie ainsi
 sollicitée examinera avec compréhension les représentations ou propositions qui lui
 auront été faites.
-3. L’ORD aura le pouvoir d’établir des groupes spéciaux, d’adopter les rapports de
-groupes spéciaux et de l’organe d’appel, de formuler des recommandations ou de
-statuer sur la question, d’assurer la surveillance de la mise en œuvre des décisions et
-recommandations, et d’autoriser la suspension de concessions et d’autres obligations
-qui résultent du présent accord ou l’ouverture de consultations concernant les voies
-de recours lorsque le retrait des mesures dont il aura été constaté qu’elles sont en
+
 11
 
 24
@@ -1449,6 +1435,12 @@ Marchés publics. Ac. de 1994
 
 0.632.231.422
 
+3. L’ORD aura le pouvoir d’établir des groupes spéciaux, d’adopter les rapports de
+groupes spéciaux et de l’organe d’appel, de formuler des recommandations ou de
+statuer sur la question, d’assurer la surveillance de la mise en œuvre des décisions et
+recommandations, et d’autoriser la suspension de concessions et d’autres obligations
+qui résultent du présent accord ou l’ouverture de consultations concernant les voies
+de recours lorsque le retrait des mesures dont il aura été constaté qu’elles sont en
 contravention avec les dispositions de l’Accord n’est pas possible, étant entendu que
 seuls les Membres de l’OMC qui sont Parties au présent accord prendront part au
 processus de prise de décisions ou de mesures qu’engagera l’ORD pour ce qui est
@@ -1482,19 +1474,20 @@ règlement des différends, tout différend survenant dans le cadre de tout Acco
 figurant à l’Appendice 1 du Mémorandum d’accord sur le règlement des différends
 autre que le présent accord n’entraînera pas la suspension de concessions ou d’autres
 obligations qui résultent du présent accord, et tout différend survenant dans le cadre
+
+25
+
+0.632.231.422
+
+Tarifs douaniers
+
 du présent accord n’entraînera pas la suspension de concessions ou d’autres obligations qui résultent de tout autre Accord figurant dans ledit Appendice 1.
 Art. XXIII
 
 Exceptions à l’accord
 
 1. Aucune disposition du présent accord ne sera interprétée comme empêchant une
-Partie quelconque de prendre des mesures ou de ne pas divulguer des renseigne25
-
-0.632.231.422
-
-Tarifs douaniers
-
-ments si elle l’estime nécessaire à la protection des intérêts essentiels de sa sécurité,
+Partie quelconque de prendre des mesures ou de ne pas divulguer des renseignements si elle l’estime nécessaire à la protection des intérêts essentiels de sa sécurité,
 se rapportant aux marchés d’armes, de munitions ou de matériel de guerre, ou aux
 marchés indispensables à la sécurité nationale ou aux fins de la défense nationale.
 2. Sous réserve que ces mesures ne soient pas appliquées de façon à constituer, soit
@@ -1524,6 +1517,7 @@ instrument d’accession énonçant les conditions ainsi convenues. L’Accord e
 vigueur pour un gouvernement qui y aura accédé le trentième jour qui suivra la date
 de son accession à l’Accord.
 3. Dispositions transitoires
+a)
 
 12
 13
@@ -1531,18 +1525,8 @@ de son accession à l’Accord.
 
 26
 
-a)
-
 Hong Kong et la Corée pourront différer l’application des dispositions du
 présent accord, exception faite des art. XXI et XXII, jusqu’à une date qui ne
-dépassera pas le 1er janvier 1997. La date à laquelle ils commenceront à en
-appliquer les dispositions, si elle est antérieure au 1er janvier 1997, sera notifiée au Directeur général de l’OMC 30 jours à l’avance.
-
-b)
-
-Dans l’intervalle entre la date d’entrée en vigueur du présent accord et celle
-de son application par Hong Kong, les droits et obligations entre Hong Kong
-et toutes les autres Parties au présent accord qui étaient le 15 avril 1994 Par-
 
 Aux fins du présent accord, le terme «gouvernement» est réputé comprendre les autorités
 compétentes des Communautés européennes.
@@ -1553,10 +1537,18 @@ Marchés publics. Ac. de 1994
 
 0.632.231.422
 
-ties à l’Accord relatif aux marchés publics fait à Genève le 12 avril 197915,
+dépassera pas le 1er janvier 1997. La date à laquelle ils commenceront à en
+appliquer les dispositions, si elle est antérieure au 1er janvier 1997, sera notifiée au Directeur général de l’OMC 30 jours à l’avance.
+b)
+
+Dans l’intervalle entre la date d’entrée en vigueur du présent accord et celle
+de son application par Hong Kong, les droits et obligations entre Hong Kong
+et toutes les autres Parties au présent accord qui étaient le 15 avril 1994 Parties à l’Accord relatif aux marchés publics fait à Genève le 12 avril 197915,
 tel qu’il a été amendé le 2 février 1987 (l’«Accord de 1988»), seront régis
 par les dispositions de fond16 de l’Accord de 1988, y compris ses Annexes
-telles qu’elles ont été modifiées ou rectifiées, dispositions qui sont incorporées dans l’Accord par référence à cet effet et qui resteront en vigueur jusqu’au 31 décembre 1996.
+telles qu’elles ont été modifiées ou rectifiées, dispositions qui sont incorporées dans l’Accord par référence à cet effet et qui resteront en vigueur
+jusqu’au 31 décembre 1996.
+
 c)
 
 Entre les Parties au présent accord qui sont également Parties à l’Accord de
@@ -1583,6 +1575,10 @@ Directeur général des Parties contractantes du GATT de 1947 et au Secrétariat
 Il ne pourra être formulé de réserves en ce qui concerne des dispositions du présent
 accord.
 5. Législation nationale
+
+15
+16
+
 a)
 
 Chaque gouvernement qui acceptera le présent accord ou qui y accédera
@@ -1597,16 +1593,6 @@ Chaque Partie informera le Comité de toute modification apportée à ses lois
 et règlements en rapport avec les dispositions du présent accord, ainsi qu’à
 l’administration de ces lois et règlements.
 
-6. Rectifications ou modifications
-a)
-
-15
-16
-
-Les rectifications, les transferts d’une entité d’une Annexe à une autre ou,
-dans des cas exceptionnels, les autres modifications se rapportant aux
-Appendices I à IV seront notifiés au Comité, accompagnés de renseignements concernant les conséquences probables du changement pour le champ
-
 RS 0.632.231.421
 Toures les dispositions de l’Ac. de 1988 excepté le Préambule, l’art. VII et l’art. IX, à
 l’exclusion des par. 5 a) et b) et du par. 10.
@@ -1617,11 +1603,18 @@ l’exclusion des par. 5 a) et b) et du par. 10.
 
 Tarifs douaniers
 
+6. Rectifications ou modifications
+a)
+
+Les rectifications, les transferts d’une entité d’une Annexe à une autre ou,
+dans des cas exceptionnels, les autres modifications se rapportant aux
+Appendices I à IV seront notifiés au Comité, accompagnés de renseignements concernant les conséquences probables du changement pour le champ
 d’application mutuellement convenu du présent accord. S’ils sont de pure
 forme ou mineurs, les rectifications, transferts ou autres modifications prendront effet à la condition qu’aucune objection n’y ait été faite dans un délai
 de 30 jours. Dans les autres cas, le Président du Comité convoquera le Comité dans les moindres délais. Le Comité examinera la proposition et toute
 demande d’ajustements compensatoires, afin de préserver l’équilibre des
 droits et des obligations et de maintenir le champ d’application mutuellement convenu du présent accord à un niveau comparable à son niveau antérieur à la notification. S’il n’est pas possible d’arriver à un accord, la question pourra être traitée ensuite selon les dispositions de l’art. XXII.
+
 b)
 
 Dans les cas où une Partie souhaite, dans l’exercice de ses droits, retirer une
@@ -1637,6 +1630,9 @@ marché résultant de l’élimination du contrôle ou de l’influence exercé 
 gouvernement.
 
 7. Examens, négociations et travaux futurs
+
+28
+
 a)
 
 Le Comité procédera chaque année à un examen de la mise en œuvre et de
@@ -1656,19 +1652,17 @@ en développement.
 c)
 
 Les Parties s’efforceront d’éviter d’adopter ou de maintenir en application
-des mesures et pratiques discriminatoires qui faussent les procédures ouvertes de passation des marchés et elles s’efforceront, dans le cadre des négociations visées à l’al. b), d’éliminer celles qui subsisteront à la date d’entrée en
-vigueur du présent accord.
-
-8. Technologies de l’information
-Afin d’assurer que l’Accord ne constitue pas un obstacle non nécessaire au progrès
-technique, les Parties tiendront régulièrement des consultations au Comité concernant l’évolution de l’utilisation des technologies de l’information dans le domaine
-des marchés publics et, si nécessaire, négocieront des modifications de l’Accord.
-28
+des mesures et pratiques discriminatoires qui faussent les procédures ouvertes de passation des marchés et elles s’efforceront, dans le cadre des négociations visées à l’al. b), d’éliminer celles qui subsisteront à la date
+d’entrée en vigueur du présent accord.
 
 Marchés publics. Ac. de 1994
 
 0.632.231.422
 
+8. Technologies de l’information
+Afin d’assurer que l’Accord ne constitue pas un obstacle non nécessaire au progrès
+technique, les Parties tiendront régulièrement des consultations au Comité concernant l’évolution de l’utilisation des technologies de l’information dans le domaine
+des marchés publics et, si nécessaire, négocieront des modifications de l’Accord.
 Ces consultations viseront en particulier à assurer que l’utilisation des technologies
 de l’information contribue à faire en sorte que la passation des marchés publics se
 fasse de manière ouverte, non discriminatoire et efficace au moyen de procédures
@@ -1709,15 +1703,14 @@ Le présent accord sera déposé auprès du Directeur général de l’OMC, qui 
 dans les moindres délais à chaque Partie une copie certifiée conforme de l’Accord et
 de toute rectification ou modification qui y aura été apportée conformément au
 par. 6, de tout amendement qui y aura été apporté conformément au par. 9, ainsi
-qu’une notification de chaque acceptation ou accession conformément aux par. 1 et
-2, et de chaque dénonciation conformément au par. 10, du présent article.
-
 29
 
 0.632.231.422
 
 Tarifs douaniers
 
+qu’une notification de chaque acceptation ou accession conformément aux par. 1 et
+2, et de chaque dénonciation conformément au par. 10, du présent article.
 15. Enregistrement
 Le présent accord sera enregistré conformément aux dispositions de l’art. 102 de la
 Charte des Nations Unies.
@@ -1749,127 +1742,118 @@ Parties.
 
 Tarifs douaniers
 
-Champ d’application de l’accord le 26 novembre 201317
+Champ d’application de l’accord le 22 juin 201617
 Etats parties
 
 Ratification
-
-Entrée en vigueur
+Adhésion (A)
 
 Arménie
-Belgique
 Canada
 Chine
 Hong Kong
 Taïwan (Taipei chinois)
 Corée (Sud)
-Espagne
 Etats-Unis
-Finlande
-France
 Islande
 Israël
 Japon
 Liechtenstein
+Monténégro
 Norvège
+Nouvelle-Zélande
 Pays-Bas
 Aruba
 Singapour
-Suède
 Suisse
-Union européennea
+Union européenne a
+Ukraine
 
 15 septembre
-30 décembre
 22 décembre
 
 2011 A
-1994
 1995
 
 15 septembre
-1er janvier
 1er janvier
 
 2011
 1996
-1996
 
 19 juin
 15 juillet
 22 décembre
-30 décembre
 1er décembre
-30 décembre
-30 décembre
 28 avril
 31 décembre
 5 décembre
 18 septembre
+15 juillet
 7 décembre
+12 août
 
 1997 A
 2009
 1995
-1994
 1995
-1994
-1994
 2001 A
 1995
 1995
 1997 A
+2015
 1994
+2015
 
 19 juin
 15 juillet
 1er janvier
 1er janvier
-1er janvier
-1er janvier
-1er janvier
 28 avril
 1er janvier
 1er janvier
 18 septembre
+15 juillet
 1er janvier
+12 août
 
 1997
 2009
-1996
-1996
-1996
 1996
 1996
 2001
 1996
 1996
 1997
+2015
 1996
+2015
 
 25 octobre
 20 octobre
-22 décembre
 19 décembre
 30 décembre
+18 mai
 
 1996
 1997 A
-1994
 1995
 1994
+2016
 
 25 octobre
 20 octobre
 1er janvier
 1er janvier
-1er janvier
+18 mai
 
 1996
 1997
 1996
 1996
-1996
+2016
+
+Entrée en vigueur
 
 a
 
@@ -1881,7 +1865,8 @@ Slovénie, 1er mai 2004; Bulgarie et Roumanie, 1er janvier 2007; Croatie, 1er ju
 
 17
 
-RO 1996 609, 2014 97. Une version du champ d’application mise à jour est publiée sur le
-site web du DFAE (www.dfae.admin.ch/traites).
+RO 1996 609, 2014 97, 2016 2371.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 32
