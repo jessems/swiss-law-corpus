@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22.05"
 title: "Règlement d’application de l’article 23 de la loi instituant la Caisse de prévoyance de l’Etat de Genève"
 lang: "fr"
-version: "2014-07-30"
-source: "https://www.lexfind.ch/tolv/180214/fr"
+version: "2016-06-22"
+source: "https://www.lexfind.ch/tolv/180215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31943"
 format: "pdf"
 ---
@@ -53,10 +53,12 @@ Le présent règlement entre en vigueur le 1 er janvier 2014.
 Art. 9 Disposition transitoire
 Le présent règlement ne déploie aucun effet avant la mise en œuvre du nouveau plan de prestations de la Caisse de prévoyance de l’Etat de Genève selon l’article 65 de la loi.
 
-Annexe : Liste des activités à pénibilité physique (1)
+Annexe : Liste des activités à pénibilité physique (3)
 Agent – PSI
+Agent d’exploitation centre de contrôle
+Agent d’exploitation EUR (secteur EUR/entretien réseau primaire)
+Agent d’intervention (exploitation Aïre)
 Agent de piste polyvalent
-Agent exploitation centre de contrôle
 Agent propreté et hygiène
 Agent sécurité et surveillance
 Aide à domicile
@@ -66,9 +68,10 @@ Aide-soignant
 Ambulancier
 Ambulancier-sapeur
 Animalier
-Appointé ambulancier-sapeur
 Appointé – PSI
+Appointé ambulancier-sapeur
 Appointé sapeur aviation
+Assistant de vol ambulancier
 Assistant en soins et santé communautaire
 Assistant sécurité publique 3
 Assistant technique stérilisation
@@ -76,19 +79,22 @@ Buandier / blanchisseur
 Cantonnier
 Caporal – PSI
 Cardiomobiliste
+Chargé de conduite et d’exploitation, niv. I (exploitation Aïre et St-Jean)
+Chargé de conduite et d’exploitation, niv. II (exploitation Aïre)
 Chauffeur ambulancier
 Chauffeur poids lourds
 Conducteur balayeuse/gros engin
+Conducteur de pont roulant (exploitation)
 Cuisinier
 Forestier-bûcheron
 Gardien de fourrière
 Horticulteur / jardinier
+
 Infirmier assistant
 Infirmier diplômé
 Infirmier spécialisé
 Nurse
 Pâtissier / boulanger
-
 Peseur-caissier
 Préparateur en pathologie
 Sage-femme diplômée
@@ -115,10 +121,13 @@ Entrée en vigueur
 
 18.12.2013
 23.07.2014
+15.06.2016
 
 01.01.2014
 30.07.2014
+22.06.2016
 
 Modifications :
 1. n.t. : annexe
 2. n.t. : 5
+3. n.t. : annexe
