@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convention internationale de 2001 du 23 mars 2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de soute (avec annexe)"
 lang: "fr"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20131224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20131224-fr-pdf-a.pdf"
+version: "2016-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20160623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20160623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 20131
 Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(Etat le 24 décembre 2013)
+(Etat le 23 juin 2016)
 
 Les Etats parties à la présente Convention,
 rappelant l’art. 194 de la Convention des Nations Unies de 1982 sur le droit de la
@@ -70,6 +70,7 @@ Protection de l’équilibre écologique
 désireux d’adopter des règles et procédures internationales uniformes pour déterminer les questions de responsabilité et fournir une indemnisation adéquate dans de tels
 cas,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Définitions
@@ -317,7 +318,7 @@ RS 0.747.331.53
 
 Protection de l’équilibre écologique
 
-ii) le retrait d’une telle habilitation; et
+ii) le retrait d’une telle habilitation, et
 iii) la date à compter de laquelle une telle habilitation ou le retrait d’une
 telle habilitation prend effet.
 L’habilitation ne prend pas effet avant l’expiration d’un délai de trois mois à
@@ -502,7 +503,7 @@ signature sans réserve quant à la ratification, l’acceptation ou l’approba
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation suivie
-de ratification, d’acceptation ou d’approbation; ou
+de ratification, d’acceptation ou d’approbation, ou
 
 c)
 
@@ -550,7 +551,7 @@ c)
 
 les références faites dans la présente Convention aux prescriptions du droit
 national sont interprétées comme visant les prescriptions du droit de l’unité
-territoriale pertinente; et
+territoriale pertinente, et
 
 d)
 
@@ -666,9 +667,9 @@ Annexe
 Certificat d’assurance ou autre garantie financière relative à la
 responsabilité civile pour les dommages dus à la pollution par les
 hydrocarbures de soute
-Délivré conformément aux dispositions de l’art. 7
-de la Convention internationale de 2001 sur la responsabilité civile pour
-les dommages dus à la pollution par les hydrocarbures de soute.
+Délivré conformément aux dispositions de l’art. 7 de la
+Convention internationale de 2001 sur la responsabilité civile pour les
+dommages dus à la pollution par les hydrocarbures de soute.
 Nom du
 navire
 
@@ -728,8 +729,8 @@ d’indiquer le montant fourni par chacune d’elles.
 prend effet.
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou
 des garants)», il convient d’indiquer l’adresse de l’établissement principal de
-l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il
-convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
+l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a
+été souscrite.
 
 13
 
@@ -737,7 +738,7 @@ convient d’indiquer le lieu de l’établissement auprès duquel l’assurance
 
 Protection de l’équilibre écologique
 
-Champ d’application le 31 octobre 2013
+Champ d’application le 23 juin 20169
 Etats parties
 
 Ratification
@@ -759,33 +760,29 @@ Chine*
 Hong Kong
 Macao
 Chypre
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Côte d’Ivoire
 Croatie
 Danemark
+Djibouti
 Egypte*
 Espagne*
 Estonie*
 Ethiopie
+Fidji
 Finlande
 France
 Grèce
 Hongrie
 Iles Cook
 Iles Marshall
+Indonésie
 Iran
 Irlande*
 Italie
 Jamaïque
-Jordanie
-Kiribati
-Lettonie
-Libéria
-Lituanie
-Luxembourg*
-Malaisie
-Malte*
 
 30 avril
 24 avril
@@ -803,33 +800,31 @@ Malte*
 22 janvier
 9 mars
 10 janvier
+19 mai
 17 juillet
 28 août
 8 juillet
 15 décembre
 23 juillet
+12 octobre
 15 février
 10 décembre
 5 octobre
 17 février
+8 mars
 18 novembre
 19 octobre
 22 décembre
 30 janvier
 21 août
 9 mai
+11 septembre
 21 novembre
 23 décembre
 18 novembre
 2 mai
-24 mars
-29 juillet
-19 avril
-21 août
-14 septembre
-21 novembre
-21 novembre
-12 novembre
+
+9
 
 14
 
@@ -851,33 +846,29 @@ Entrée en vigueur
 2010
 2009
 2005
+2014 A
 2009 A
 2009 A
 2013 A
 2006 A
 2008
+2015 A
 2010 A
 2003
 2006 A
 2009 A
+2016 A
 2008
 2010 A
 2005 A
 2008 A
 2008 A
 2008 A
+2014 A
 2011 A
 2008 A
 2010
 2003 A
-2010 A
-2009 A
-2005 A
-2008 A
-2007 A
-2005 A
-2008 A
-2008 A
 
 30 juillet
 21 novembre
@@ -895,33 +886,29 @@ Entrée en vigueur
 22 janvier
 9 mars
 21 novembre
+19 août
 17 octobre
 28 novembre
 8 octobre
 21 novembre
 21 novembre
+12 janvier
 15 mai
 21 novembre
 21 novembre
 17 mai
+8 juin
 18 février
 19 janvier
 21 novembre
 21 novembre
 21 novembre
 21 novembre
+11 décembre
 21 février
 23 mars
 18 février
 21 novembre
-24 juin
-29 octobre
-21 novembre
-21 novembre
-21 novembre
-21 novembre
-12 février
-12 février
 
 2010
 2008
@@ -939,33 +926,33 @@ Entrée en vigueur
 2010
 2009
 2008
+2014
 2009
 2009
 2013
 2008
 2008
+2016
 2010
 2008
 2008
 2009
+2016
 2009
 2011
 2008
 2008
 2008
 2008
+2014
 2012
 2009
 2011
 2008
-2010
-2009
-2008
-2008
-2008
-2008
-2009
-2009
+
+RO 2013 5527, 2016 2387.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Responsabilité civile pour les dommages dus à la pollution par
 les hydrocarbures de soute. Conv. internationale de 2001
@@ -975,17 +962,29 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jordanie
+Kenya
+Kiribati
+Lettonie
+Libéria
+Lituanie
+Luxembourg*
+Malaisie
+Malte*
 Maroc
 Maurice
 Mongolie
 Monténégro
+Nicaragua
 Nigéria
 Nioué
 Norvège*
+Nouvelle-Zélande a
 Palaos
 Panama
 Pays-Bas
 Pologne*
+Portugal
 République tchèque
 Roumanie*
 Royaume-Uni*
@@ -997,6 +996,7 @@ Iles Vierges britanniques
 Russie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
+Sainte-Lucie
 Samoa
 Serbie
 Sierra Leone
@@ -1006,25 +1006,30 @@ Slovénie
 Suède*
 Suisse
 Syrie*
-Togo
-Tonga
-Tunisie*
-Turquie
-Tuvalu
-Vanuatu
-Vietnam
 
+24 mars
+7 juillet
+29 juillet
+19 avril
+21 août
+14 septembre
+21 novembre
+21 novembre
+12 novembre
 14 avril
 17 juillet
 28 septembre
 29 novembre
+4 avril
 1er octobre
 18 mai
 25 mars
+4 avril
 28 septembre
 17 février
 23 décembre
 15 décembre
+21 juillet
 20 décembre
 15 juin
 29 juin
@@ -1036,6 +1041,7 @@ Vietnam
 24 février
 21 octobre
 26 novembre
+26 mai
 18 mai
 8 juillet
 21 novembre
@@ -1045,31 +1051,34 @@ Vietnam
 3 juin
 24 septembre
 24 avril
-23 avril
-18 septembre
-5 septembre
-12 septembre
-12 janvier
-20 août
-18 juin
-
-*
 
 0.814.294
 
 Entrée en vigueur
 
+2010 A
+2015 A
+2009 A
+2005 A
+2008 A
+2007 A
+2005 A
+2008 A
+2008 A
 2010
 2013 A
 2011 A
 2011 A
+2014 A
 2010 A
 2012 A
 2008
+2014 A
 2011 A
 2009 A
 2010 A
 2006 A
+2015 A
 2012 A
 2009 A
 2006
@@ -1081,6 +1090,7 @@ Entrée en vigueur
 2009 A
 2009 A
 2008 A
+2016 A
 2004 A
 2010 A
 2007 A
@@ -1090,25 +1100,30 @@ Entrée en vigueur
 2013
 2013 A
 2009 A
-2012 A
-2003 A
-2011 A
-2013 A
-2009 A
-2008 A
-2010 A
 
+24 juin
+7 octobre
+29 octobre
+21 novembre
+21 novembre
+21 novembre
+21 novembre
+12 février
+12 février
 14 juillet
 17 octobre
 28 décembre
 29 février
+4 juillet
 1er janvier
 18 août
 21 novembre
+4 juillet
 28 décembre
 17 mai
 23 mars
 21 novembre
+21 octobre
 20 mars
 15 septembre
 21 novembre
@@ -1120,6 +1135,7 @@ Entrée en vigueur
 24 mai
 21 janvier
 26 février
+26 août
 21 novembre
 8 octobre
 21 novembre
@@ -1129,6 +1145,88 @@ Entrée en vigueur
 3 septembre
 24 décembre
 24 juillet
+
+2010
+2015
+2009
+2008
+2008
+2008
+2008
+2009
+2009
+2010
+2013
+2011
+2012
+2014
+2011
+2012
+2008
+2014
+2011
+2009
+2011
+2008
+2015
+2013
+2009
+2008
+2009
+2009
+2008
+2011
+2013
+2009
+2010
+2009
+2016
+2008
+2010
+2008
+2008
+2013
+2008
+2013
+2013
+2009
+15
+
+0.814.294
+
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Togo
+Tonga
+Tunisie*
+Turquie
+Tuvalu
+Vanuatu
+Vietnam
+
+23 avril
+18 septembre
+5 septembre
+12 septembre
+12 janvier
+20 août
+18 juin
+
+Entrée en vigueur
+
+2012 A
+2003 A
+2011 A
+2013 A
+2009 A
+2008 A
+2010 A
+
 23 juillet
 21 novembre
 5 décembre
@@ -1137,37 +1235,6 @@ Entrée en vigueur
 21 novembre
 18 septembre
 
-2010
-2013
-2011
-2012
-2011
-2012
-2008
-2011
-2009
-2011
-2008
-2013
-2009
-2008
-2009
-2009
-2008
-2011
-2013
-2009
-2010
-2009
-2008
-2010
-2008
-2008
-2013
-2008
-2013
-2013
-2009
 2012
 2008
 2011
@@ -1176,16 +1243,11 @@ Entrée en vigueur
 2008
 2010
 
-Réserves et déclarations
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
 www.imo.org/ou obtenus à la Direction du droit international public (DDIP), Section des
 traités internationaux, 3003 Berne.
-
-15
-
-0.814.294
+a La convention ne s’applique pas au Tokélaou.
 
 16
-
-Protection de l’équilibre écologique

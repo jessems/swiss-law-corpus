@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang)"
 lang: "de"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20131224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20131224-de-pdf-a.pdf"
+version: "2016-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20160623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20160623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 20132
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 Für die Schweiz in Kraft getreten am 24. Dezember 2013
 
-(Stand am 24. Dezember 2013)
+(Stand am 23. Juni 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf Artikel 194 des Seerechtsübereinkommens der Vereinten Nationen
@@ -71,6 +71,7 @@ von Bunkeröl aus Schiffen verursacht werden,
 in dem Wunsch, einheitliche internationale Vorschriften und Verfahren zur Regelung von Haftungsfragen und zur angemessenen Entschädigung in solchen Fällen
 anzunehmen,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -111,15 +112,14 @@ a)
 2
 
 Verluste oder Schäden, die ausserhalb des Schiffes durch eine auf das Ausfliessen oder Ablassen von Bunkeröl aus dem Schiff zurückzuführende Verunreinigung verursacht werden, gleichviel wo das Ausfliessen oder Ablassen
-erfolgt; jedoch wird der Schadenersatz für eine Beeinträchtigung der
-Umwelt, ausgenommen der aufgrund dieser Beeinträchtigung entgangene
+erfolgt; jedoch wird der Schadenersatz für eine Beeinträchtigung der Umwelt, ausgenommen der aufgrund dieser Beeinträchtigung entgangene Ge-
 
 Zivilrechtliche Haftung für Bunkerölverschmutzungsschäden.
 Internationales Übereink. von 2001
 
 0.814.294
 
-Gewinn, auf die Kosten tatsächlich ergriffener oder zu ergreifender angemessener Wiederherstellungsmassnahmen beschränkt;
+winn, auf die Kosten tatsächlich ergriffener oder zu ergreifender angemessener Wiederherstellungsmassnahmen beschränkt;
 b)
 
 die Kosten von Schutzmassnahmen und weitere durch Schutzmassnahmen
@@ -305,8 +305,7 @@ Art und Laufzeit der Sicherheit;
 
 e)
 
-Name und Hauptgeschäftssitz des Versicherers oder sonstigen Sicherheitsgebers und gegebenenfalls Geschäftssitz, an dem die Versicherung oder
-Sicherheit gewährt wird;
+Name und Hauptgeschäftssitz des Versicherers oder sonstigen Sicherheitsgebers und gegebenenfalls Geschäftssitz, an dem die Versicherung oder Sicherheit gewährt wird;
 
 f)
 
@@ -334,11 +333,9 @@ Ein Vertragsstaat notifiziert dem Generalsekretär:
 i) die genauen Verantwortlichkeiten und Bedingungen hinsichtlich der
 Ermächtigung, die er der von ihm anerkannten Einrichtung oder Organisation erteilt hat;
 ii) den Widerruf dieser Ermächtigung; und
-iii) den Zeitpunkt, an dem die Ermächtigung oder der Widerruf der
-Ermächtigung wirksam wird.
+iii) den Zeitpunkt, an dem die Ermächtigung oder der Widerruf der Ermächtigung wirksam wird.
 Eine erteilte Ermächtigung wird frühestens drei Monate nach dem Zeitpunkt
-wirksam, an dem die diesbezügliche Notifikation an den Generalsekretär
-erfolgte.
+wirksam, an dem die diesbezügliche Notifikation an den Generalsekretär erfolgte.
 
 c)
 
@@ -352,8 +349,7 @@ abgefasst. Ist die verwendete Sprache weder Englisch noch Französisch noch Span
 5 Die Bescheinigung wird an Bord des Schiffes mitgeführt; eine Durchschrift wird
 
 bei der Behörde hinterlegt, die das betreffende Schiffsregister führt, oder, wenn das
-Schiff nicht in das Schiffsregister eines Vertragsstaats eingetragen ist, bei der
-Behörde, welche die Bescheinigung ausstellt oder bestätigt.
+Schiff nicht in das Schiffsregister eines Vertragsstaats eingetragen ist, bei der Behörde, welche die Bescheinigung ausstellt oder bestätigt.
 6 Eine Versicherung oder sonstige finanzielle Sicherheit genügt nicht den Erforder-
 
 nissen dieses Artikels, wenn sie aus anderen Gründen als dem Ablauf der in der
@@ -410,9 +406,10 @@ Küste innerhalb seines Küstenmeers gelegene Einrichtung anläuft oder verläss
 ungeachtet des Ortes, an dem das Schiff in das Schiffsregister eingetragen ist, eine
 Versicherung oder sonstige Sicherheit in dem in Absatz 1 bezeichneten Umfang
 besteht.
-13 Unbeschadet des Absatzes 5 kann ein Vertragsstaat dem Generalsekretär notifizieren, dass für die Zwecke des Absatzes 12 Schiffe nicht verpflichtet sind, beim
-Anlaufen oder Verlassen eines Hafens oder beim Anlaufen oder Verlassen einer vor
-der Küste in seinem Hoheitsgebiet gelegenen Einrichtung die nach Absatz 2 erforderliche Bescheinigung an Bord mitzuführen oder vorzuweisen, sofern der Vertragsstaat, der die nach Absatz 2 erforderliche Bescheinigung ausstellt, dem Generalsekretär notifiziert hat, dass er allen Vertragsstaaten zugängliche Unterlagen in
+13 Unbeschadet des Absatzes 5 kann ein Vertragsstaat dem Generalsekretär notifizieren, dass für die Zwecke des Absatzes 12 Schiffe nicht verpflichtet sind, beim Anlaufen oder Verlassen eines Hafens oder beim Anlaufen oder Verlassen einer vor der
+Küste in seinem Hoheitsgebiet gelegenen Einrichtung die nach Absatz 2 erforderliche Bescheinigung an Bord mitzuführen oder vorzuweisen, sofern der Vertragsstaat,
+der die nach Absatz 2 erforderliche Bescheinigung ausstellt, dem Generalsekretär
+notifiziert hat, dass er allen Vertragsstaaten zugängliche Unterlagen in elektroni-
 
 7
 
@@ -420,8 +417,8 @@ der Küste in seinem Hoheitsgebiet gelegenen Einrichtung die nach Absatz 2 erfor
 
 Schutz des ökologischen Gleichgewichts
 
-elektronischer Form führt, die das Vorhandensein der Bescheinigung belegen und es
-den Vertragsstaaten ermöglichen, ihre Verpflichtung nach Absatz 12 zu erfüllen.
+scher Form führt, die das Vorhandensein der Bescheinigung belegen und es den
+Vertragsstaaten ermöglichen, ihre Verpflichtung nach Absatz 12 zu erfüllen.
 14 Besteht für ein einem Vertragsstaat gehörendes Schiff keine Versicherung oder
 sonstige finanzielle Sicherheit, so finden die darauf bezüglichen Bestimmungen
 dieses Artikels auf dieses Schiff keine Anwendung; es hat jedoch eine von den
@@ -486,8 +483,7 @@ dass das Urteil durch betrügerische Machenschaften erwirkt worden ist; oder
 b)
 
 dass der Beklagte nicht binnen angemessener Frist unterrichtet und dass ihm
-keine angemessene Gelegenheit zur Vertretung seiner Sache vor Gericht
-gegeben worden ist.
+keine angemessene Gelegenheit zur Vertretung seiner Sache vor Gericht gegeben worden ist.
 
 2 Ein nach Absatz 1 anerkanntes Urteil ist in jedem Vertragsstaat vollstreckbar,
 
@@ -559,21 +555,17 @@ angeben, auf welche Gebietseinheiten sich das Übereinkommen erstreckt.
 
 a)
 
-sind Bezugnahmen auf einen Staat in der Definition des «eingetragenen
-Eigentümers» in Artikel 1 Nummer 4 als Bezugnahmen auf eine solche
-Gebietseinheit zu verstehen;
+sind Bezugnahmen auf einen Staat in der Definition des «eingetragenen Eigentümers» in Artikel 1 Nummer 4 als Bezugnahmen auf eine solche Gebietseinheit zu verstehen;
 
 b)
 
 sind Bezugnahmen auf den Staat eines Schiffsregisters und – in Bezug auf
-eine obligatorische Versicherungsbescheinigung – auf den ausstellenden
-oder bestätigenden Staat als Bezugnahmen auf die Gebietseinheit zu verstehen, in der das Schiff eingetragen ist beziehungsweise welche die Bescheinigung ausstellt oder bestätigt;
+eine obligatorische Versicherungsbescheinigung – auf den ausstellenden oder bestätigenden Staat als Bezugnahmen auf die Gebietseinheit zu verstehen, in der das Schiff eingetragen ist beziehungsweise welche die Bescheinigung ausstellt oder bestätigt;
 
 c)
 
-sind Bezugnahmen in diesem Übereinkommen auf die Vorschriften des
-innerstaatlichen Rechts als Bezugnahmen auf die Vorschriften des Rechts
-der betreffenden Gebietseinheit zu verstehen und
+sind Bezugnahmen in diesem Übereinkommen auf die Vorschriften des innerstaatlichen Rechts als Bezugnahmen auf die Vorschriften des Rechts der
+betreffenden Gebietseinheit zu verstehen und
 
 d)
 
@@ -742,7 +734,7 @@ sonstige Sicherheit abgeschlossen wurde.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 31. Oktober 201310
+Geltungsbereich am 23. Juni 201610
 Vertragsstaaten
 
 Ratifikation
@@ -768,26 +760,28 @@ Cook-Inseln
 Côte d’Ivoire
 Deutschland
 Dänemark
+Dschibuti
 Estland*
+Fidschi
 Finnland
 Frankreich
 Griechenland
+Indonesien
 Iran
 Irland*
 Italien
 Jamaika
 Jordanien
 Kanada
+Kenia
 Kiribati
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Lettland
 Liberia
 Litauen
-Luxemburg*
-Malaysia
-Malta*
 
 15. Februar
 2010 B
@@ -822,12 +816,17 @@ Malta*
 2007
 23. Juli
 2008
+12. Oktober
+2015 B
 5. Oktober
 2006 B
+8. März
+2016 B
 18. November 2008
 19. Oktober
 2010 B
 22. Dezember 2005 B
+11. September 2014 B
 21. November 2011 B
 23. Dezember 2008 B
 18. November 2010
@@ -837,8 +836,12 @@ Malta*
 2010 B
 2. Oktober
 2009 B
+7. Juli
+2015 B
 29. Juli
 2009 B
+19. Mai
+2014 B
 17. Juli
 2009 B
 28. August
@@ -849,9 +852,6 @@ Malta*
 21. August
 2008 B
 14. September 2007 B
-21. November 2005 B
-21. November 2008 B
-12. November 2008 B
 
 15. Mai
 2010
@@ -881,12 +881,17 @@ Malta*
 2013
 21. November 2008
 21. November 2008
+12. Januar
+2016
 21. November 2008
+8. Juni
+2016
 18. Februar
 2009
 19. Januar
 2011
 21. November 2008
+11. Dezember 2014
 21. Februar
 2012
 23. März
@@ -898,8 +903,12 @@ Malta*
 2010
 2. Januar
 2010
+7. Oktober
+2015
 29. Oktober
 2009
+19. August
+2014
 17. Oktober
 2009
 28. November 2009
@@ -907,18 +916,13 @@ Malta*
 21. November 2008
 21. November 2008
 21. November 2008
-21. November 2008
-12. Februar
-2009
-12. Februar
-2009
 
 10
 
 14
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2013 5527 und 2016 2387. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.294
 
@@ -932,11 +936,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Luxemburg*
+Malaysia
+Malta*
 Marokko
 Marshallinseln
 Mauritius
 Mongolei
 Montenegro
+Neuseeland a
+Nicaragua
 Niederlande
 Nigeria
 Niue
@@ -945,6 +954,7 @@ Norwegen*
 Palau
 Panama
 Polen*
+Portugal
 Rumänien*
 Russland
 Samoa
@@ -956,6 +966,7 @@ Singapur*
 Slowakei
 Slowenien
 Spanien*
+St. Lucia
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Syrien*
@@ -969,11 +980,10 @@ Ungarn
 Vanuatu
 Vereinigtes Königreich*
 Bermudas
-Britische Jungferninseln
-Gibraltar
-Insel Man
-Kaimaninseln
 
+21. November 2005 B
+21. November 2008 B
+12. November 2008 B
 14. April
 2010
 9. Mai
@@ -982,6 +992,10 @@ Kaimaninseln
 2013 B
 28. September 2011 B
 29. November 2011 B
+4. April
+2014 B
+4. April
+2014 B
 23. Dezember 2010 B
 1. Oktober
 2010 B
@@ -995,6 +1009,8 @@ Kaimaninseln
 17. Februar
 2009 B
 15. Dezember 2006 B
+21. Juli
+2015 B
 15. Juni
 2009 B
 24. Februar
@@ -1014,6 +1030,8 @@ Kaimaninseln
 20. Mai
 2004 B
 10. Dezember 2003
+26. Mai
+2016 B
 21. Oktober
 2009 B
 26. November 2008 B
@@ -1035,12 +1053,12 @@ Kaimaninseln
 2006
 16. Januar
 2009
-9. September 2013
-28. November 2009
-21. November 2008
-12. Januar
-2011
 
+21. November 2008
+12. Februar
+2009
+12. Februar
+2009
 14. Juli
 2010
 21. November 2008
@@ -1049,6 +1067,10 @@ Kaimaninseln
 28. Dezember 2011
 29. Februar
 2012
+4. Juli
+2014
+4. Juli
+2014
 23. März
 2011
 1. Januar
@@ -1062,6 +1084,8 @@ Kaimaninseln
 17. Mai
 2009
 21. November 2008
+21. Oktober
+2015
 15. September 2009
 24. Mai
 2009
@@ -1076,6 +1100,8 @@ Kaimaninseln
 2013
 21. November 2008
 21. November 2008
+26. August
+2016
 21. Januar
 2010
 26. Februar
@@ -1096,12 +1122,6 @@ Kaimaninseln
 21. November 2008
 16. Januar
 2009
-9. September 2013
-28. November 2009
-21. November 2008
-12. Januar
-2011
-
 15
 
 0.814.294
@@ -1113,25 +1133,38 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Britische Jungferninseln
+Gibraltar
+Insel Man
+Kaimaninseln
 Vietnam
 Zypern
 
+9. September 2013
+28. November 2009
+21. November 2008
+12. Januar
+2011
 18. Juni
-10. Januar
-
-*
-
-16
-
-Inkrafttreten
-
 2010 B
+10. Januar
 2005
 
+9. September 2013
+28. November 2009
+21. November 2008
+12. Januar
+2011
 18. September 2010
 21. November 2008
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
+www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
+a Das Übereinkommen gilt nicht für Tokelau.
+
+16
