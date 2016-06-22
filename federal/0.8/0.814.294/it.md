@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convenzione internazionale del 2001 del 23 marzo 2001 sulla responsabilità civile per i danni derivanti dall'inquinamento determinato dal carburante delle navi (con all.)"
 lang: "it"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20131224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20131224-it-pdf-a.pdf"
+version: "2016-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20160623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-888-20160623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 marzo 20132
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 24 dicembre 2013)
+(Stato 23 giugno 2016)
 
 Gli Stati contraenti della presente Convenzione,
 rammentando l’articolo 194 della Convenzione delle Nazioni Unite del 19823 sul
@@ -33,7 +33,7 @@ l’ulteriore sviluppo delle pertinenti norme del diritto internazionale;
 constatando il successo della Convenzione internazionale del 19924 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e della Convenzione internazionale del 19925 sull’istituzione di un Fondo internazionale per il
 risarcimento dei danni dovuti ad inquinamento da idrocarburi, nell’assicurare il
 risarcimento delle persone che subiscono danni causati dall’inquinamento derivante
-da fuoriuscite o scarichi in mare di idrocarburi trasportati alla rinfusa dalle navi,
+da fuoriuscite o scarichi in mare di idrocarburi trasportati alla rinfusa dalle navi;
 constatando altresì l’adozione della Convenzione internazionale del 1996 sulla
 responsabilità e l’indennizzo per i danni causati dal trasporto via mare di sostanze
 nocive e potenzialmente pericolose, intesa a fornire un indennizzo adeguato, rapido
@@ -48,8 +48,7 @@ derivante da fughe o scarichi di combustibile delle navi;
 
 RU 2013 5527; FF 2012 7595
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. b del DF del 22 mar. 2013 (RU 2013 5523).
 3
@@ -69,6 +68,7 @@ desiderosi di adottare norme e procedure internazionali uniformi atte a discipli
 le questioni relative alla responsabilità e a fornire un indennizzo adeguato in tali
 casi,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -105,6 +105,8 @@ tino danni da inquinamento o che diano luogo a un rischio grave e imminente di t
 danni;
 9 «danni da inquinamento»:
 
+2
+
 a.
 
 qualsiasi perdita o danno all’esterno della nave causati da inquinamento che
@@ -117,17 +119,14 @@ b.
 il costo delle misure preventive e le perdite o i danni ulteriori causati da tali
 misure;
 
-10 «Stato di immatricolazione della nave»: per le navi immatricolate, è lo Stato nel
-cui registro sono iscritte; per le navi non immatricolate, è lo Stato la cui bandiera
-sono autorizzate a battere;
-
-2
-
 Responsabilità civile per i danni derivanti dall’inquinamento
 determinato dal carburante delle navi. Conv. internazionale del 2001
 
 0.814.294
 
+10 «Stato di immatricolazione della nave»: per le navi immatricolate, è lo Stato nel
+cui registro sono iscritte; per le navi non immatricolate, è lo Stato la cui bandiera
+sono autorizzate a battere;
 11 «stazza lorda»: è la stazza lorda calcolata conformemente alle norme in materia di
 stazzatura di cui all’allegato 1 della Convenzione internazionale per la stazzatura
 delle navi, del 19696;
@@ -181,18 +180,17 @@ b.
 risultano interamente da un’azione o un’omissione intenzionali di un terzo
 allo scopo di causare un danno; o
 
-c.
-
-risultano interamente dalla negligenza o da altra azione indebita di un governo od altra autorità responsabile della manutenzione di segnali luminosi o di
-altri mezzi di aiuto alla navigazione nell’esercizio di tale funzione.
-
 RS 0.747.305.412
 
 3
 
 0.814.294
+c.
 
 Protezione dell’equilibrio ecologico
+
+risultano interamente dalla negligenza o da altra azione indebita di un governo od altra autorità responsabile della manutenzione di segnali luminosi o di
+altri mezzi di aiuto alla navigazione nell’esercizio di tale funzione.
 
 4 Se l’armatore della nave riesce a provare che i danni da inquinamento risultano,
 
@@ -241,21 +239,17 @@ Limitazione della responsabilità
 Le disposizioni della presente Convenzione lasciano impregiudicato il diritto
 l’armatore della nave e della persona, o delle persone, che forniscono l’assicurazione
 o un’altra garanzia finanziaria di limitare la sua responsabilità in virtù di qualsiasi
-regime nazionale o internazionale applicabile, quale la Convenzione del 19767 sulla
-limitazione della responsabilità per crediti marittimi, modificata.
-
-7
 
 4
-
-RS 0.747.331.53
 
 Responsabilità civile per i danni derivanti dall’inquinamento
 determinato dal carburante delle navi. Conv. internazionale del 2001
 
-Art. 7
-
 0.814.294
+
+regime nazionale o internazionale applicabile, quale la Convenzione del 19767 sulla
+limitazione della responsabilità per crediti marittimi, modificata.
+Art. 7
 
 Assicurazione o garanzia finanziaria obbligatoria
 
@@ -314,15 +308,12 @@ completo ed esatto e si impegna a provvedere affinché siano prese le misure
 necessarie a soddisfare tale obbligo;
 
 b.
-
-gli Stati contraenti notificano al Segretario generale:
-i. le responsabilità e le condizioni specifiche dell’autorizzazione concessa
-all’istituzione o all’organismo da essi riconosciuti,
-ii. la revoca di tale autorizzazione,
-iii. la data dalla quale detta autorizzazione o la sua revoca prendono effetto,
-
+7
 8
 
+gli Stati contraenti notificano al Segretario generale:
+
+RS 0.747.331.53
 RS 0.747.331.53
 
 5
@@ -331,6 +322,12 @@ RS 0.747.331.53
 
 Protezione dell’equilibrio ecologico
 
+i.
+
+le responsabilità e le condizioni specifiche dell’autorizzazione concessa
+all’istituzione o all’organismo da essi riconosciuti,
+ii. la revoca di tale autorizzazione,
+iii. la data dalla quale detta autorizzazione o la sua revoca prendono effetto,
 l’autorizzazione concessa non prende effetto prima che siano trascorsi tre
 mesi a decorrere dalla data in cui la notifica a tal fine è stata trasmessa al
 Segretario generale;
@@ -378,11 +375,6 @@ una nave non registrata in uno Stato contraente. Uno Stato contraente può in og
 momento chiedere una consultazione con lo Stato che ha rilasciato o autenticato il
 certificato ove ritenga che l’assicuratore o il garante indicato nel certificato non sia
 finanziariamente in grado di far fronte agli obblighi imposti dalla Convenzione.
-10 Ogni azione per l’indennizzo di danni da inquinamento può essere proposta diret-
-
-tamente nei confronti dell’assicuratore o del prestatore della garanzia finanziaria che
-copre la responsabilità del proprietario registrato per i danni da inquinamento. In tal
-caso, il convenuto può avvalersi dei mezzi di difesa di cui l’armatore della nave si
 6
 
 Responsabilità civile per i danni derivanti dall’inquinamento
@@ -390,6 +382,11 @@ determinato dal carburante delle navi. Conv. internazionale del 2001
 
 0.814.294
 
+10 Ogni azione per l’indennizzo di danni da inquinamento può essere proposta diret-
+
+tamente nei confronti dell’assicuratore o del prestatore della garanzia finanziaria che
+copre la responsabilità del proprietario registrato per i danni da inquinamento. In tal
+caso, il convenuto può avvalersi dei mezzi di difesa di cui l’armatore della nave si
 potrebbe servire (ad eccezione del fallimento o della messa in liquidazione
 dell’armatore della nave) compresa la limitazione della responsabilità prevista
 all’articolo 6. Inoltre, anche se l’armatore della nave non ha diritto di limitare la
@@ -428,18 +425,17 @@ prescritto dal paragrafo 2.
 dell’adesione alla stessa, oppure in qualsiasi momento successivo, uno Stato può
 dichiarare che il presente articolo non si applica alle navi che operano esclusivamente nel suo territorio, ai sensi dell’articolo 2, lettera a), punto i).
 
+7
+
+0.814.294
 Art. 8
+
+Protezione dell’equilibrio ecologico
 
 Termini di prescrizione
 
 I diritti all’indennizzo previsti dalla presente Convenzione si estinguono se non
 viene intentata un’azione giudiziaria in applicazione della stessa entro tre anni a
-7
-
-0.814.294
-
-Protezione dell’equilibrio ecologico
-
 partire dalla data in cui si è verificato il danno. Tuttavia, nessuna azione può essere
 intentata dopo un termine di sei anni a decorrere dalla data in cui si è verificato
 l’avvenimento che ha causato il danno. Qualora l’avvenimento consiste in una serie
@@ -741,7 +737,7 @@ luogo della sede presso cui l’assicurazione o la garanzia sono state sottoscri
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 31 ottobre 2013
+Campo d’applicazione il 23 giugno 201610
 Stati partecipanti
 
 Ratifica
@@ -763,6 +759,7 @@ Cina*
 Hong Kong
 Macao
 Cipro
+Congo (Kinshasa)
 Cook, Isole
 Corea del Nord
 Corea del Sud
@@ -772,24 +769,19 @@ Danimarca
 Egitto*
 Estonia*
 Etiopia
+Figi
 Finlandia
 Francia
 Germania
 Giamaica
+Gibuti
 Giordania
 Grecia
+Indonesia
 Iran
 Irlanda*
 Italia
-Kiribati
-Lettonia
-Liberia
-Lituania
-Lussemburgo*
-Malaysia
-Malta*
-Marocco
-Marshall, Isole
+Kenya
 
 30 aprile
 19 dicembre
@@ -807,6 +799,7 @@ Marshall, Isole
 22 gennaio
 9 marzo
 10 gennaio
+19 maggio
 21 agosto
 17 luglio
 28 agosto
@@ -816,24 +809,21 @@ Marshall, Isole
 15 febbraio
 5 ottobre
 17 febbraio
+8 marzo
 18 novembre
 19 ottobre
 24 aprile
 2 maggio
+12 ottobre
 24 marzo
 22 dicembre
+11 settembre
 21 novembre
 23 dicembre
 18 novembre
-29 luglio
-19 aprile
-21 agosto
-14 settembre
-21 novembre
-21 novembre
-12 novembre
-14 aprile
-9 maggio
+7 luglio
+
+10
 
 14
 
@@ -855,6 +845,7 @@ Entrata in vigore
 2010
 2009
 2005
+2014 A
 2008 A
 2009 A
 2009 A
@@ -864,24 +855,19 @@ Entrata in vigore
 2010 A
 2006 A
 2009 A
+2016 A
 2008
 2010 A
 2007
 2003 A
+2015 A
 2010 A
 2005 A
+2014 A
 2011 A
 2008 A
 2010
-2009 A
-2005 A
-2008 A
-2007 A
-2005 A
-2008 A
-2008 A
-2010
-2008 A
+2015 A
 
 30 luglio
 19 marzo
@@ -899,6 +885,7 @@ Entrata in vigore
 22 gennaio
 9 marzo
 21 novembre
+19 agosto
 21 novembre
 17 ottobre
 28 novembre
@@ -908,24 +895,23 @@ Entrata in vigore
 15 maggio
 21 novembre
 17 maggio
+8 giugno
 18 febbraio
 19 gennaio
 21 novembre
 21 novembre
+12 gennaio
 24 giugno
 21 novembre
+11 dicembre
 21 febbraio
 23 marzo
 18 febbraio
-29 ottobre
-21 novembre
-21 novembre
-21 novembre
-21 novembre
-12 febbraio
-12 febbraio
-14 luglio
-21 novembre
+7 ottobre
+
+RU 2013 5527 e 2016 2387.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2010
 2010
@@ -943,6 +929,7 @@ Entrata in vigore
 2010
 2009
 2008
+2014
 2008
 2009
 2009
@@ -952,24 +939,19 @@ Entrata in vigore
 2010
 2008
 2009
+2016
 2009
 2011
 2008
 2008
+2016
 2010
 2008
+2014
 2012
 2009
 2011
-2009
-2008
-2008
-2008
-2008
-2009
-2009
-2010
-2008
+2015
 
 Responsabilità civile per i danni derivanti dall’inquinamento
 determinato dal carburante delle navi. Conv. internazionale del 2001
@@ -979,16 +961,28 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kiribati
+Lettonia
+Liberia
+Lituania
+Lussemburgo*
+Malaysia
+Malta*
+Marocco
+Marshall, Isole
 Maurizio
 Mongolia
 Montenegro
+Nicaragua
 Nigeria
 Niue
 Norvegia*
+Nuova Zelanda a
 Paesi Bassi
 Palau
 Panama
 Polonia*
+Portogallo
 Regno Unito*
 Bermuda
 Cayman, Isole
@@ -1000,6 +994,7 @@ Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
+Santa Lucia
 Serbia
 Sierra Leone
 Singapore*
@@ -1010,24 +1005,29 @@ Spagna*
 Svezia*
 Svizzera
 Togo
-Tonga
-Tunisia*
-Turchia
-Tuvalu
-Ungheria
-Vanuatu
-Vietnam
 
+29 luglio
+19 aprile
+21 agosto
+14 settembre
+21 novembre
+21 novembre
+12 novembre
+14 aprile
+9 maggio
 17 luglio
 28 settembre
 29 novembre
+4 aprile
 1° ottobre
 18 maggio
 25 marzo
+4 aprile
 23 dicembre
 28 settembre
 17 febbraio
 15 dicembre
+21 luglio
 29 giugno
 16 gennaio
 12 gennaio
@@ -1039,6 +1039,7 @@ Vietnam
 21 ottobre
 26 novembre
 18 maggio
+26 maggio
 8 luglio
 21 novembre
 31 marzo
@@ -1049,30 +1050,33 @@ Vietnam
 3 giugno
 24 settembre
 23 aprile
-18 settembre
-5 settembre
-12 settembre
-12 gennaio
-30 gennaio
-20 agosto
-18 giugno
-
-*
 
 0.814.294
 
 Entrata in vigore
 
+2009 A
+2005 A
+2008 A
+2007 A
+2005 A
+2008 A
+2008 A
+2010
+2008 A
 2013 A
 2011 A
 2011 A
+2014 A
 2010 A
 2012 A
 2008
+2014 A
 2010 A
 2011 A
 2009 A
 2006 A
+2015 A
 2006
 2009
 2011
@@ -1084,6 +1088,7 @@ Entrata in vigore
 2009 A
 2008 A
 2004 A
+2016 A
 2010 A
 2007 A
 2006 A
@@ -1094,24 +1099,29 @@ Entrata in vigore
 2013
 2013 A
 2012 A
-2003 A
-2011 A
-2013 A
-2009 A
-2008 A
-2008 A
-2010 A
 
+29 ottobre
+21 novembre
+21 novembre
+21 novembre
+21 novembre
+12 febbraio
+12 febbraio
+14 luglio
+21 novembre
 17 ottobre
 28 dicembre
 29 febbraio
+4 luglio
 1° gennaio
 18 agosto
 21 novembre
+4 luglio
 23 marzo
 28 dicembre
 17 maggio
 21 novembre
+21 ottobre
 21 novembre
 16 gennaio
 12 gennaio
@@ -1123,6 +1133,7 @@ Entrata in vigore
 21 gennaio
 26 febbraio
 21 novembre
+26 agosto
 8 ottobre
 21 novembre
 21 novembre
@@ -1133,6 +1144,88 @@ Entrata in vigore
 3 settembre
 24 dicembre
 23 luglio
+
+2009
+2008
+2008
+2008
+2008
+2009
+2009
+2010
+2008
+2013
+2011
+2012
+2014
+2011
+2012
+2008
+2014
+2011
+2011
+2009
+2008
+2015
+2008
+2009
+2011
+2009
+2008
+2013
+2009
+2009
+2010
+2009
+2008
+2016
+2010
+2008
+2008
+2009
+2013
+2008
+2008
+2013
+2013
+2012
+15
+
+0.814.294
+
+Protezione dell’equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Tonga
+Tunisia*
+Turchia
+Tuvalu
+Ungheria
+Vanuatu
+Vietnam
+
+18 settembre
+5 settembre
+12 settembre
+12 gennaio
+30 gennaio
+20 agosto
+18 giugno
+
+Entrata in vigore
+
+2003 A
+2011 A
+2013 A
+2009 A
+2008 A
+2008 A
+2010 A
+
 21 novembre
 5 dicembre
 12 dicembre
@@ -1141,37 +1234,6 @@ Entrata in vigore
 21 novembre
 18 settembre
 
-2013
-2011
-2012
-2011
-2012
-2008
-2011
-2011
-2009
-2008
-2008
-2009
-2011
-2009
-2008
-2013
-2009
-2009
-2010
-2009
-2008
-2010
-2008
-2008
-2009
-2013
-2008
-2008
-2013
-2013
-2012
 2008
 2011
 2013
@@ -1180,16 +1242,11 @@ Entrata in vigore
 2008
 2010
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU. I testi inglesi si possono
 consultare sul sito Internet dell’Organizzazione internazionale per la navigazione
 marittima (IMO): www.imo.org/ od ottenere presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione trattati internazionali, 3003 Berna
-
-15
-
-0.814.294
+a La Conv. non si applica a Tokelau.
 
 16
-
-Protezione dell’equilibrio ecologico
