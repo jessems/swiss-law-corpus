@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Übereinkommen vom 9. September 2002 über die Vorrechte und Immunitäten des Internationalen Strafgerichtshofs"
 lang: "de"
-version: "2012-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20121025/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-665-20121025-de-pdf-a.pdf"
+version: "2016-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20160627/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-665-20160627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in New York am 9. September 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 25. September 2012
 In Kraft getreten für die Schweiz am 25. Oktober 2012
 
-(Stand am 25. Oktober 2012)
+(Stand am 27. Juni 2016)
 
 Die Vertragsstaaten dieses Übereinkommens,
 da das Römer Statut des Internationalen Strafgerichtshofs, das die Diplomatische
@@ -33,6 +33,7 @@ da Artikel 48 des Römer Statuts bestimmt, dass der Internationale Strafgerichts
 im Hoheitsgebiet jedes Vertragsstaats des Römer Statuts die für die Erfüllung seiner
 Ziele notwendigen Vorrechte und Immunitäten geniesst,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Begriffsbestimmungen
@@ -58,10 +59,6 @@ e.
 
 Versammlung: die Versammlung der Vertragsstaaten des Statuts;
 
-f.
-
-Richter: die Richter des Gerichtshofs;
-
 AS 2012 5735
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -73,6 +70,10 @@ SR 0.312.1
 0.192.110.931.2
 
 Internationale Organisationen
+
+f.
+
+Richter: die Richter des Gerichtshofs;
 
 g.
 
@@ -133,24 +134,26 @@ Art. 4
 Unverletzlichkeit der Räumlichkeiten des Gerichtshofs
 
 Die Räumlichkeiten des Gerichtshofs sind unverletzlich.
-Art. 5
 
-Flagge, Emblem und Kennzeichen
-
-Der Gerichtshof ist berechtigt, seine Flagge, sein Emblem und seine Kennzeichen an
-seinen Räumlichkeiten sowie an seinen Dienstfahrzeugen und sonstigen für amtliche
-Zwecke benützten Beförderungsmitteln anzubringen.
 3
 
 2
 
 SR 0.191.01
 
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
 
-Art. 6
+Art. 5
 
 0.192.110.931.2
+
+Flagge, Emblem und Kennzeichen
+
+Der Gerichtshof ist berechtigt, seine Flagge, sein Emblem und seine Kennzeichen an
+seinen Räumlichkeiten sowie an seinen Dienstfahrzeugen und sonstigen für amtliche
+Zwecke benützten Beförderungsmitteln anzubringen.
+Art. 6
 
 Immunität des Gerichtshofs, seiner Vermögenswerte,
 Gelder und Guthaben
@@ -190,17 +193,18 @@ Leistungen öffentlicher Versorgungsdienste darstellen, die zu einem festen Satz
 entsprechend der Menge der erbrachten Leistungen bereitgestellt werden und im
 Einzelnen ausgewiesen, bezeichnet und spezifiziert werden können.
 2. Der Gerichtshof geniesst Befreiung von allen Zöllen, Einfuhrumsatzsteuern
-sowie Ein- und Ausfuhrverboten und -beschränkungen hinsichtlich der vom Gerichtshof für seinen amtlichen Bedarf ein- oder ausgeführten Gegenstände sowie
+sowie Ein- und Ausfuhrverboten und -beschränkungen hinsichtlich der vom Ge3
+
+0.192.110.931.2
+
+Internationale Organisationen
+
+richtshof für seinen amtlichen Bedarf ein- oder ausgeführten Gegenstände sowie
 hinsichtlich seiner Veröffentlichungen.
 3. Waren, die unter Inanspruchnahme dieser Befreiung eingeführt oder gekauft
 werden, dürfen im Hoheitsgebiet eines Vertragsstaats nur zu den mit den zuständigen Behörden dieses Vertragsstaats vereinbarten Bedingungen verkauft oder
 anderweitig abgegeben werden.
-3
-
-0.192.110.931.2
 Art. 9
-
-Internationale Organisationen
 
 Erstattung von Steuern und/oder sonstigen Abgaben
 
@@ -221,6 +225,9 @@ Art. 10
 Gelder und Freiheit von Währungsbeschränkungen
 
 1. Ohne irgendwelchen finanziellen Kontrollen, Regelungen oder Stillhaltemassnahmen unterworfen zu sein und soweit er in Wahrnehmung seiner Aufgaben handelt:
+
+4
+
 a.
 
 kann der Gerichtshof Gelder, Devisen jeder Art oder Gold besitzen und
@@ -243,6 +250,11 @@ d.
 geniesst der Gerichtshof keine weniger günstige Behandlung hinsichtlich der
 Wechselkurse für seine finanziellen Transaktionen, als der betreffende Vertragsstaat jeder zwischenstaatlichen Organisation oder diplomatischen Mission gewährt.
 
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
+0.192.110.931.2
+
 2. Bei der Ausübung der ihm in Absatz 1 gewährten Rechte berücksichtigt der
 Gerichtshof jedes Anliegen eines Vertragsstaats, soweit er dies nach seinem Dafürhalten tun kann, ohne seine eigenen Interessen zu schädigen.
 Art. 11
@@ -250,13 +262,7 @@ Art. 11
 Erleichterungen im Nachrichtenverkehr
 
 1. Für seinen amtlichen Nachrichtenverkehr und seine amtliche Korrespondenz
-geniesst der Gerichtshof im Hoheitsgebiet jedes Vertragsstaats keine weniger günstige Behandlung, als der betreffende Vertragsstaat jeder zwischenstaatlichen Organi4
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
-0.192.110.931.2
-
-sation oder diplomatischen Mission gewährt; dies gilt für Prioritäten, Posttarife und
+geniesst der Gerichtshof im Hoheitsgebiet jedes Vertragsstaats keine weniger günstige Behandlung, als der betreffende Vertragsstaat jeder zwischenstaatlichen Organisation oder diplomatischen Mission gewährt; dies gilt für Prioritäten, Posttarife und
 -gebühren und die verschiedenen Arten von Nachrichtenverkehr und Korrespondenz.
 2. Der amtliche Nachrichtenverkehr und die amtliche Korrespondenz des Gerichtshofs unterliegen nicht der Zensur.
 3. Der Gerichtshof kann für seinen amtlichen Nachrichtenverkehr und seine amtliche Korrespondenz alle geeigneten Kommunikationsmittel, einschliesslich elektronischer Kommunikationsmittel, einsetzen; er ist berechtigt, für seinen amtlichen
@@ -285,7 +291,13 @@ Organisationen
 1. Vertreter der Vertragsstaaten des Statuts, die an den Sitzungen der Versammlung
 und ihrer Nebenorgane teilnehmen, Vertreter anderer Staaten, die nach Artikel 112
 Absatz 1 des Statuts an den Sitzungen der Versammlung und ihrer Nebenorgane als
-Beobachter teilnehmen können, sowie Vertreter von Staaten und zwischenstaatlichen Organisationen, die zu Sitzungen der Versammlung und ihrer Nebenorgane
+Beobachter teilnehmen können, sowie Vertreter von Staaten und zwischenstaat5
+
+0.192.110.931.2
+
+Internationale Organisationen
+
+lichen Organisationen, die zu Sitzungen der Versammlung und ihrer Nebenorgane
 eingeladen sind, geniessen während der Wahrnehmung ihrer amtlichen Aufgaben
 und auf der Reise zum und vom Sitzungsort folgende Vorrechte und Immunitäten:
 a.
@@ -295,16 +307,9 @@ Immunität von Festnahme oder Haft;
 b.
 
 Immunität von der Gerichtsbarkeit in Bezug auf ihre in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen oder
-schriftlichen Äusserungen; diese Immunität wird auch dann weiterhin ge-
-
-5
-
-0.192.110.931.2
-
-Internationale Organisationen
-
-währt, wenn die betreffenden Personen ihre Aufgaben als Vertreter nicht
+schriftlichen Äusserungen; diese Immunität wird auch dann weiterhin gewährt, wenn die betreffenden Personen ihre Aufgaben als Vertreter nicht
 mehr wahrnehmen;
+
 c.
 
 Unverletzlichkeit aller Papiere und Dokumente in jeglicher Form;
@@ -351,7 +356,15 @@ Vertreter zur Wahrnehmung ihrer Aufgaben in einem Vertragsstaat befinden.
 3. Die Absätze 1 und 2 sind nicht anwendbar auf das Verhältnis eines Vertreters zu
 den Behörden des Vertragsstaats, dessen Staatsangehöriger er ist, oder zu den Behörden des Vertragsstaats oder den Stellen der zwischenstaatlichen Organisation,
 dessen oder deren Vertreter er ist oder war.
+
+6
+
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
 Art. 14
+
+0.192.110.931.2
 
 Vertreter der Staaten, die an Verfahren vor dem Gerichtshof
 teilnehmen
@@ -365,12 +378,6 @@ Richter, Ankläger, Stellvertretende Ankläger und Kanzler
 
 1. Die Richter, der Ankläger, die Stellvertretenden Ankläger und der Kanzler geniessen bei der Wahrnehmung der Geschäfte des Gerichtshofs oder in Bezug auf
 diese die gleichen Vorrechte und Immunitäten wie Chefs diplomatischer Missionen;
-6
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
-0.192.110.931.2
-
 nach Ablauf ihrer Amtszeit wird ihnen weiterhin Immunität von der Gerichtsbarkeit
 in Bezug auf ihre in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen oder schriftlichen Äusserungen, gewährt.
 2. Die Richter, der Ankläger, die Stellvertretenden Ankläger und der Kanzler sowie
@@ -394,6 +401,12 @@ einer Steuer vom Aufenthalt der steuerpflichtigen Person ab, so gelten für die 
 Richter, der Ankläger, die Stellvertretenden Ankläger und der Kanzler zur Wahrnehmung ihrer Aufgaben in einem Vertragsstaat befinden. Die Vertragsstaaten
 können diese Gehälter, Bezüge und Zulagen bei der Berechnung von Steuern auf
 Einkommen aus anderen Quellen berücksichtigen.
+7
+
+0.192.110.931.2
+
+Internationale Organisationen
+
 7. Die Vertragsstaaten sind nicht verpflichtet, die an frühere Richter, Ankläger und
 Kanzler sowie deren Angehörige gezahlten Pensionen und Renten von der Einkommensteuer zu befreien.
 Art. 16
@@ -406,11 +419,6 @@ der Kanzlei geniessen die zur unabhängigen Wahrnehmung ihrer Aufgaben notwendig
 a.
 
 Immunität von Festnahme oder Haft und von der Beschlagnahme ihres persönlichen Gepäcks;
-7
-
-0.192.110.931.2
-
-Internationale Organisationen
 
 b.
 
@@ -457,6 +465,14 @@ das Recht, ihre Möbel und ihre persönliche Habe bei ihrem ersten Amtsantritt i
 ständigen Aufenthalt haben, auszuführen.
 
 2. Die Vertragsstaaten sind nicht verpflichtet, die an frühere Stellvertretende Kanzler, Mitglieder des Personals der Anklagebehörde, Mitglieder des Personals der
+
+8
+
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
+0.192.110.931.2
+
 Kanzlei und deren Angehörige gezahlten Pensionen und Renten von der Einkommensteuer zu befreien.
 Art. 17
 
@@ -469,13 +485,7 @@ amtlicher Eigenschaft für den Gerichtshof vorgenommenen Handlungen, einschliess
 auch nach Beendigung der Beschäftigung beim Gerichtshof für Tätigkeiten, die für
 den Gerichtshof ausgeübt werden, weiterhin gewährt. Während ihrer Beschäftigung
 geniessen sie die zur unabhängigen Wahrnehmung ihrer Aufgaben für den Gerichtshof erforderlichen sonstigen Erleichterungen.
-8
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
 Art. 18
-
-0.192.110.931.2
 
 Rechtsbeistand und Personen, die dem Verteidiger zur Seite stehen
 
@@ -519,7 +529,12 @@ in Bezug auf Währungs- und Devisenerleichterungen dieselben Vorrechte
 wie Vertreter ausländischer Regierungen in vorübergehendem amtlichem
 Auftrag;
 
+9
+
+0.192.110.931.2
 h.
+
+Internationale Organisationen
 
 in Zeiten internationaler Krisen dieselben Erleichterungen bezüglich der
 Heimschaffung wie Diplomaten nach dem Wiener Übereinkommen.
@@ -533,13 +548,7 @@ gelten nicht als Aufenthaltszeiten die Zeiten, während derer sich der Rechtsbei
 zur Wahrnehmung seiner Aufgaben in einem Vertragsstaat befindet.
 4. Dieser Artikel ist sinngemäss auf Personen anwendbar, die dem Rechtsbeistand
 nach Regel 22 der Verfahrens- und Beweisordnung zur Seite stehen.
-
-9
-
-0.192.110.931.2
 Art. 19
-
-Internationale Organisationen
 
 Zeugen
 
@@ -583,7 +592,16 @@ in Zeiten internationaler Krisen dieselben Erleichterungen hinsichtlich der
 Heimschaffung wie Diplomaten nach dem Wiener Übereinkommen.
 
 2. Zeugen, welche die Vorrechte, Immunitäten und Erleichterungen nach Absatz 1
-geniessen, erhalten vom Gerichtshof ein Dokument, das bescheinigt, dass ihre Anwesenheit am Sitz des Gerichtshofs erforderlich ist, und den Zeitraum angibt, während dessen ihre Anwesenheit erforderlich ist.
+geniessen, erhalten vom Gerichtshof ein Dokument, das bescheinigt, dass ihre An-
+
+10
+
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
+0.192.110.931.2
+
+wesenheit am Sitz des Gerichtshofs erforderlich ist, und den Zeitraum angibt, während dessen ihre Anwesenheit erforderlich ist.
 Art. 20
 
 Opfer
@@ -591,9 +609,6 @@ Opfer
 1. Opfer, die nach den Regeln 89–91 der Verfahrens- und Beweisordnung an dem
 Verfahren teilnehmen, geniessen, vorbehaltlich des Vorweisens des in Absatz 2
 genannten Dokuments, in dem für ihr Erscheinen vor dem Gerichtshof erforderlichen Umfang, einschliesslich während der mit ihrem Erscheinen vor dem Gerichtshof zusammenhängenden Reisen, folgende Vorrechte, Immunitäten und Erleichterungen:
-
-10
-
 a.
 
 Immunität von Festnahme oder Haft;
@@ -602,10 +617,6 @@ b.
 
 Immunität von der Beschlagnahme ihres persönlichen Gepäcks, sofern nicht
 triftige Gründe für die Annahme vorliegen, dass es Gegenstände enthält, deren Ein- oder Ausfuhr nach dem Recht des betreffenden Vertragsstaats verboten oder durch Quarantänevorschriften geregelt ist;
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
-0.192.110.931.2
 
 c.
 
@@ -644,6 +655,11 @@ c.
 
 Unverletzlichkeit der Papiere und Dokumente in jeglicher Form sowie der
 Materialien, die sich auf ihre Aufgaben für den Gerichtshof beziehen;
+11
+
+0.192.110.931.2
+
+Internationale Organisationen
 
 d.
 
@@ -668,12 +684,7 @@ g.
 in Zeiten internationaler Krisen dieselben Erleichterungen bezüglich der
 Heimschaffung wie Diplomaten nach dem Wiener Übereinkommen;
 
-11
-
-0.192.110.931.2
 h.
-
-Internationale Organisationen
 
 Befreiung von allen Einwanderungsbeschränkungen und der Ausländermeldepflicht im Zusammenhang mit ihren Aufgaben, die in dem in Absatz 2 genannten Dokument aufgeführt sind.
 
@@ -709,6 +720,12 @@ in den Artikeln 15, 16, 18, 19 und 21 genannte Person im Hoheitsgebiet
 des Vertragsstaats, dessen Staatsangehörige sie ist oder in dem sie ihren
 ständigen Aufenthalt hat, folgende Vorrechte und Immunitäten nur in dem
 Umfang geniesst, der für die unabhängige Wahrnehmung ihrer Aufgaben
+
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
+0.192.110.931.2
+
 oder für ihr Erscheinen oder ihre Zeugenaussage vor dem Gerichtshof erforderlich ist:
 1. Immunität von Festnahme oder Haft,
 2. Immunität von der Gerichtsbarkeit in Bezug auf ihre in Wahrnehmung
@@ -720,20 +737,12 @@ ihrem Erscheinen oder ihrer Zeugenaussage vor dem Gerichtshof weiterhin gewährt
 3. Unverletzlichkeit der Papiere und Dokumente in jeglicher Form sowie
 der Materialien, die sich auf die Wahrnehmung ihrer Aufgaben für den
 Gerichtshof oder ihr Erscheinen oder ihre Zeugenaussage vor dem Gerichtshof beziehen,
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
-4.
-
+4. für die Zwecke des Nachrichtenverkehrs mit dem Gerichtshof und, im
+Fall einer in Artikel 19 genannten Person, mit ihrem Rechtsbeistand im
+Zusammenhang mit ihrer Zeugenaussage das Recht, Papiere in jeglicher Form zu empfangen und zu versenden;
 b.
 
 Art. 24
-
-0.192.110.931.2
-
-für die Zwecke des Nachrichtenverkehrs mit dem Gerichtshof und, im
-Fall einer in Artikel 19 genannten Person, mit ihrem Rechtsbeistand im
-Zusammenhang mit ihrer Zeugenaussage das Recht, Papiere in jeglicher Form zu empfangen und zu versenden;
 
 eine in den Artikeln 20 und 22 genannte Person im Hoheitsgebiet des Vertragsstaats, dessen Staatsangehörige sie ist oder in dem sie ihren ständigen
 Aufenthalt hat, die folgenden Vorrechte und Immunitäten nur in dem Umfang geniesst, der für ihr Erscheinen vor dem Gerichtshof erforderlich ist:
@@ -749,7 +758,13 @@ Erleichterungen zu verhindern.
 die Gesetze und sonstigen Vorschriften des Vertragsstaats, in dessen Hoheitsgebiet
 sie sich in Angelegenheiten des Gerichtshofs aufhalten oder durch dessen Hoheitsgebiet sie in diesen Angelegenheiten reisen, zu beachten. Sie sind ferner verpflichtet,
 sich nicht in die inneren Angelegenheiten dieses Staates einzumischen.
+
+13
+
+0.192.110.931.2
 Art. 25
+
+Internationale Organisationen
 
 Aufhebung der in den Artikeln 13 und 14 vorgesehenen Vorrechte
 und Immunitäten
@@ -764,13 +779,7 @@ sie ohne Beeinträchtigung des Zwecks, für den sie gewährt wurden, aufgehoben
 werden können. Staaten, die nicht Vertragspartei dieses Übereinkommens sind, und
 zwischenstaatlichen Organisationen werden die in den Artikeln 13 und 14 vorgesehenen Vorrechte und Immunitäten mit der Massgabe gewährt, dass sie dieselbe
 Verpflichtung hinsichtlich der Aufhebung übernehmen.
-
-13
-
-0.192.110.931.2
 Art. 26
-
-Internationale Organisationen
 
 Aufhebung der in den Artikeln 15–22 vorgesehenen Vorrechte und
 Immunitäten
@@ -782,6 +791,9 @@ Artikel 48 Absatz 5 des Statuts und nach dem vorliegenden Artikel aufgehoben
 werden; die Pflicht zur Aufhebung besteht in allen Fällen, in denen sie verhindern
 würden, dass der Gerechtigkeit Genüge geschieht, und in denen sie ohne Beeinträchtigung des Zwecks, für den sie gewährt wurden, aufgehoben werden können.
 2. Die Vorrechte und Immunitäten können aufgehoben werden:
+
+14
+
 a.
 
 im Falle eines Richters oder des Anklägers: durch absoluten Mehrheitsentscheid von den Richtern;
@@ -823,7 +835,12 @@ i.
 im Falle sonstiger Personen, deren Anwesenheit am Sitz des Gerichtshofs
 erforderlich ist: vom Präsidium.
 
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
 Art. 27
+
+0.192.110.931.2
 
 Soziale Sicherheit
 
@@ -838,14 +855,7 @@ Der Kanzler teilt allen Vertragsstaaten in regelmässigen Abständen die Identit
 Richter, des Anklägers, der Stellvertretenden Ankläger, des Kanzlers, des Stellvertretenden Kanzlers, der Mitglieder des Personals der Anklagebehörde und des Personals der Kanzlei sowie der Rechtsbeistände mit, auf die dieses Übereinkommen
 anwendbar ist. Der Kanzler teilt ferner allen Vertragsstaaten jede Änderung der
 Rechtsstellung dieser Personen mit.
-
-14
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
 Art. 29
-
-0.192.110.931.2
 
 Passierscheine (Laissez-passer)
 
@@ -876,7 +886,12 @@ von Streitigkeiten, an denen eine in diesem Übereinkommen genannte Person betei
 Zusammenhang mit dem Gerichtshof Immunität geniesst, sofern diese nicht
 aufgehoben worden ist.
 
+15
+
+0.192.110.931.2
 Art. 32
+
+Internationale Organisationen
 
 Beilegung von Streitigkeiten über die Auslegung oder Anwendung
 dieses Übereinkommens
@@ -892,13 +907,7 @@ Schiedsgericht vorgelegt.
 nicht innerhalb von zwei Monaten nach Bestellung des anderen Mitglieds durch die
 andere Partei bestellt, so kann die andere Partei den Präsidenten des Internationalen
 Gerichtshofs ersuchen, die Ernennung vorzunehmen. Können sich die beiden ersten
-Mitglieder innerhalb von zwei Monaten nach ihrer Bestellung nicht über die Bestel15
-
-0.192.110.931.2
-
-Internationale Organisationen
-
-lung des Vorsitzenden des Schiedsgerichts einigen, so kann jede Partei den Präsidenten des Internationalen Gerichtshofs ersuchen, den Vorsitzenden auszuwählen.
+Mitglieder innerhalb von zwei Monaten nach ihrer Bestellung nicht über die Bestellung des Vorsitzenden des Schiedsgerichts einigen, so kann jede Partei den Präsidenten des Internationalen Gerichtshofs ersuchen, den Vorsitzenden auszuwählen.
 4. Sofern die Streitparteien nichts anderes vereinbaren, regelt das Schiedsgericht
 sein Verfahren selbst; die Kosten werden von den Parteien entsprechend der Festsetzung durch das Schiedsgericht getragen.
 5. Das Schiedsgericht entscheidet mit Stimmenmehrheit; es trifft seine Entscheidung über die Streitigkeit auf der Grundlage dieses Übereinkommens und der anwendbaren Regeln des Völkerrechts. Die Entscheidung des Schiedsgerichts ist für
@@ -920,7 +929,15 @@ Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt
 2. Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
 durch die Unterzeichnerstaaten. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär hinterlegt.
 3. Dieses Übereinkommen steht allen Staaten zum Beitritt offen. Die Beitrittsurkunden werden beim Generalsekretär hinterlegt.
+
+16
+
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
+
 Art. 35
+
+0.192.110.931.2
 
 Inkrafttreten
 
@@ -938,13 +955,6 @@ Versammlung Änderungen dieses Übereinkommens vorschlagen. Das Sekretariat
 leitet die Mitteilung an alle Vertragsstaaten und das Büro der Versammlung mit der
 Bitte weiter, dem Sekretariat mitzuteilen, ob sie eine Überprüfungskonferenz der
 Vertragsstaaten zur Erörterung des Vorschlags befürworten.
-
-16
-
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
-
-0.192.110.931.2
-
 2. Teilt innerhalb von drei Monaten nach Weiterleitung der Mitteilung durch das
 Sekretariat der Versammlung die Mehrheit der Vertragsstaaten dem Sekretariat mit,
 dass sie eine Überprüfungskonferenz befürworten, so ersucht das Sekretariat das
@@ -964,6 +974,13 @@ erforderliche Anzahl von Ratifikations- oder Annahmeurkunden hinterlegt worden
 ist, tritt die Änderung am sechzigsten Tag nach Hinterlegung seiner Ratifikationsoder Annahmeurkunde in Kraft.
 7. Ein Staat, der nach dem Inkrafttreten einer Änderung nach Absatz 5 Vertragspartei dieses Übereinkommens wird, gilt, sofern er nicht eine gegenteilige Absicht zum
 Ausdruck bringt:
+
+17
+
+0.192.110.931.2
+
+Internationale Organisationen
+
 a.
 
 als Vertragspartei dieses Übereinkommens in seiner geänderten Fassung;
@@ -989,13 +1006,7 @@ Art. 38
 Verwahrer
 
 Der Generalsekretär ist Verwahrer dieses Übereinkommens.
-
-17
-
-0.192.110.931.2
 Art. 39
-
-Internationale Organisationen
 
 Verbindliche Wortlaute
 
@@ -1007,11 +1018,12 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Über
 
 18
 
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
 
 0.192.110.931.2
 
-Geltungsbereich am 27. September 20124
+Geltungsbereich am 27. Juni 20164
 Vertragsstaaten
 
 Ratifikation
@@ -1036,7 +1048,7 @@ Chile*
 Costa Rica
 Deutschland*
 Dominikanische Republik
-Dänemarka
+Dänemark a
 Ecuador
 Estland
 Finnland
@@ -1057,6 +1069,7 @@ Kroatien*
 Lesotho
 Lettland*
 Liberia
+Liechtenstein
 
 2. August
 2006 B
@@ -1115,6 +1128,7 @@ Liberia
 16. September 2005 B
 23. Dezember 2004
 16. September 2005 B
+21. September 2004 B
 
 1. September 2006
 13. März
@@ -1183,11 +1197,13 @@ Liberia
 2005
 16. Oktober
 2005
+21. Oktober
+2004
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2012 5735 und 2016 2549. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
@@ -1203,7 +1219,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Liechtenstein
 Litauen*
 Luxemburg
 Malawi
@@ -1222,13 +1237,16 @@ Sint Eustatius und Saba)
 Sint Maarten
 Norwegen
 Österreich*
+Palästina
 Panama
 Paraguay
 Polen*
 Portugal*
 Rumänien*
+Samoa
 Schweden
 Schweiz*
+Senegal
 Serbien
 Slowakei*
 Slowenien
@@ -1244,10 +1262,7 @@ Vereinigtes Königreich*
 Akrotiri und Dhekelia
 Anguilla
 Bermudas
-Britische Jungferninseln
-Falklandinseln
 
-21. September 2004 B
 30. Dezember 2004
 20. Januar
 2006
@@ -1272,8 +1287,6 @@ Falklandinseln
 24. Juli
 2008
 
-21. Oktober
-2004
 29. Januar
 2005
 19. Februar
@@ -1305,6 +1318,8 @@ Falklandinseln
 2008
 10. September 2002
 17. Dezember 2003
+2. Januar
+2015 B
 16. August
 2004
 19. Juli
@@ -1314,9 +1329,12 @@ Falklandinseln
 3. Oktober
 2007
 17. November 2005
+8. April
+2016 B
 13. Januar
 2005
 25. September 2012
+30. September 2014
 7. Mai
 2004
 26. Mai
@@ -1344,10 +1362,6 @@ Falklandinseln
 2010
 11. März
 2010
-11. März
-2010
-11. März
-2010
 
 23. August
 2008
@@ -1357,6 +1371,8 @@ Falklandinseln
 2004
 22. Juli
 2004
+1. Februar
+2015
 15. September 2004
 18. August
 2005
@@ -1364,10 +1380,14 @@ Falklandinseln
 2009
 2. November 2007
 17. Dezember 2005
+8. Mai
+2016
 12. Februar
 2005
 25. Oktober
 2012
+30. Oktober
+2014
 22. Juli
 2004
 22. Juli
@@ -1397,14 +1417,11 @@ Falklandinseln
 2010
 11. März
 2010
-11. März
-2010
-11. März
-2010
 
 20
 
-Vorrechte und Immunitäten des Internationalen Strafgerichtshofs
+Vorrechte und Immunitäten des Internationalen Strafgerichtshofs.
+Übereink.
 
 Vertragsstaaten
 
@@ -1412,6 +1429,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Britische Jungferninseln
+11. März
+Falklandinseln
+11. März
+Gibraltar
+20. April
+Insel Man
+11. Februar
 Kaimaninseln
 11. März
 Montserrat
@@ -1427,9 +1452,6 @@ Zentralafrikanische Republik
 6. Oktober
 Zypern
 18. August
-*
-
-a
 
 0.192.110.931.2
 
@@ -1437,10 +1459,22 @@ Inkrafttreten
 
 2010
 2010
+2015
+2013
+2010
+2010
 
 11. März
 11. März
+20. April
+13. März
+11. März
+11. März
 
+2010
+2010
+2015
+2013
 2010
 2010
 
@@ -1462,12 +1496,11 @@ Inkrafttreten
 5. November 2006
 17. September 2005
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Abkommen findet keine Anwendung auf die Färöer Inseln.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Abkommen findet keine Anwendung auf die Färöer Inseln.
 
 Erklärung
 Schweiz

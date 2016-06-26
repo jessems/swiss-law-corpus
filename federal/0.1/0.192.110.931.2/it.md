@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Convenzione del 9 settembre 2002 sui privilegi e le immunità della Corte penale internazionale"
 lang: "it"
-version: "2012-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20121025/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-665-20121025-it-pdf-a.pdf"
+version: "2016-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20160627/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-665-20160627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclusa a New York il 9 settembre 2002
 Strumento di ratifica depositato dalla Svizzera il 25 settembre 2012
 Entrata in vigore per la Svizzera il 25 ottobre 2012
 
-(Stato 25 ottobre 2012)
+(Stato 27 giugno 2016)
 
 Gli Stati Parte al presente Accordo,
 considerato che lo Statuto di Roma della Corte penale internazionale, adottato dalla
@@ -32,6 +32,7 @@ considerato che l’articolo 48 dello Statuto di Roma dispone che la Corte penal
 internazionale gode, nel territorio di ciascuno Stato Parte allo Statuto di Roma, dei
 privilegi e delle immunità necessari per l’adempimento del suo mandato,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Definizioni
@@ -70,8 +71,7 @@ Vicepresidente della Corte;
 
 RU 2012 5735
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RS 0.312.1
 
@@ -153,7 +153,7 @@ Immunità della Corte e dei suoi beni, fondi e averi
 
 RS 0.191.01
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 0.192.110.931.2
 
@@ -262,7 +262,7 @@ assegnare alla Corte le frequenze di cui ha fatto richiesta.
 
 4
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 Art. 12
 
@@ -341,8 +341,8 @@ dell’Assemblea e dei suoi organi sussidiari si trovano in uno Stato Parte per 
 3. Le disposizioni dei paragrafi 1 e 2 non si applicano ai rapporti fra un rappresentante e le autorità dello Stato Parte di cui egli è cittadino o dello Stato Parte o organizzazione intergovernativa di cui egli è o è stato un rappresentante.
 Art. 14
 
-Rappresentanti degli Stati che partecipano ai procedimenti
-della Corte
+Rappresentanti degli Stati che partecipano ai procedimenti della
+Corte
 
 I rappresentanti degli Stati che partecipano ai procedimenti della Corte godono,
 nell’esercizio delle loro funzioni ufficiali e durante il viaggio per e dal luogo dei
@@ -376,7 +376,7 @@ Vice Procuratori ed al Cancelliere dalla Corte sono esenti da imposte. Qualora
 l’applicazione di un’imposta sia subordinata alla residenza, i periodi durante i quali i
 6
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 0.192.110.931.2
 
@@ -390,8 +390,8 @@ o le rendite corrisposte ad ex giudici, Procuratori e Cancellieri ed ai loro fam
 carico.
 Art. 16
 
-Vice Cancelliere, personale dell’Ufficio del Procuratore e
-personale della Cancelleria
+Vice Cancelliere, personale dell’Ufficio del Procuratore e personale
+della Cancelleria
 
 1. Il Vice Cancelliere, il personale dell’Ufficio del Procuratore e il personale della
 Cancelleria godono dei privilegi, delle immunità e delle agevolazioni necessarie per
@@ -513,7 +513,7 @@ h.
 le stesse agevolazioni per il rimpatrio accordate agli agenti diplomatici in
 tempo di crisi internazionale ai sensi della Convenzione di Vienna.
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 0.192.110.931.2
 
@@ -643,7 +643,7 @@ e.
 
 esenzioni dall’ispezione del bagaglio personale, tranne nel caso in cui sussistano gravi motivi per ritenere che il bagaglio contenga articoli la cui importazione o esportazione è vietata per legge o controllata da regole di quaran-
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 0.192.110.931.2
 
@@ -751,7 +751,7 @@ articolo, e la revoca è obbligatoria in ogni singolo caso in cui tali privilegi
 
 12
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 0.192.110.931.2
 
@@ -877,7 +877,7 @@ secondo le modalità definite dal tribunale.
 Cancelliere e al Segretario generale.
 14
 
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 Art. 33
 
@@ -978,11 +978,11 @@ Accordo.
 
 16
 
+Privilegi e immunità della Corte penale internazionale. Conv.
+
 0.192.110.931.2
 
-Privilegi e immunità della Corte penale internazionale
-
-Campo d’applicazione il 27 settembre 2012
+Campo d’applicazione il 27 giugno 20164
 Stati partecipanti
 
 Ratifica
@@ -1013,7 +1013,7 @@ Congo (Kinshasa)
 Corea del Sud*
 Costa Rica
 Croazia*
-Danimarcaa
+Danimarca a
 Dominicana, Repubblica
 Ecuador
 Estonia
@@ -1028,10 +1028,6 @@ Honduras
 Irlanda
 Islanda
 Italia*
-Lesotho
-Lettonia*
-Liberia
-Liechtenstein
 
 2 agosto
 11 febbraio
@@ -1071,10 +1067,8 @@ Liechtenstein
 20 novembre
 1° dicembre
 20 novembre
-16 settembre
-23 dicembre
-16 settembre
-21 settembre
+
+4
 
 Entrata in vigore
 
@@ -1116,10 +1110,6 @@ Entrata in vigore
 2006
 2003
 2006
-2005 A
-2004
-2005 A
-2004 A
 
 1° settembre
 13 marzo
@@ -1159,10 +1149,6 @@ Entrata in vigore
 20 dicembre
 22 luglio
 20 dicembre
-16 ottobre
-22 gennaio
-16 ottobre
-21 ottobre
 
 2006
 2005
@@ -1202,10 +1188,11 @@ Entrata in vigore
 2006
 2004
 2006
-2005
-2005
-2005
-2004
+
+RU 2012 5735, 2016 2549.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 17
 
 0.192.110.931.2
@@ -1219,6 +1206,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lesotho
+Lettonia*
+Liberia
+Liechtenstein
 Lituania*
 Lussemburgo
 Macedonia
@@ -1236,6 +1227,7 @@ Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
+Palestina
 Panama
 Paraguay
 Polonia*
@@ -1246,6 +1238,8 @@ Anguilla
 Bermuda
 Cayman, Isole
 Falkland, Isole
+Gibilterra
+Man, Isola di
 Montserrat
 Pitcairn, Isole (Ducie, Oeno,
 Henderson e Pitcairn)
@@ -1254,15 +1248,12 @@ Sant’Elena e dipendenze
 Turks e Caicos, Isole
 Vergini Britanniche, Isole
 Romania*
-Serbia
-Slovacchia*
-Slovenia
-Spagna*
-Svezia
-Svizzera*
-Trinidad e Tobago
-Tunisia
+Samoa
 
+16 settembre
+23 dicembre
+16 settembre
+21 settembre
 30 dicembre
 20 gennaio
 19 ottobre
@@ -1278,6 +1269,10 @@ Tunisia
 24 luglio
 24 luglio
 
+2005 A
+2004
+2005 A
+2004 A
 2004
 2006
 2005 A
@@ -1293,6 +1288,10 @@ Tunisia
 2008
 2008
 
+16 ottobre
+22 gennaio
+16 ottobre
+21 ottobre
 29 gennaio
 19 febbraio
 18 novembre
@@ -1309,6 +1308,10 @@ Tunisia
 23 agosto
 
 2005
+2005
+2005
+2004
+2005
 2006
 2005
 2009
@@ -1325,6 +1328,7 @@ Tunisia
 
 24 luglio
 24 luglio
+2 gennaio
 16 agosto
 19 luglio
 10 febbraio
@@ -1335,10 +1339,13 @@ Tunisia
 11 marzo
 11 marzo
 11 marzo
+20 aprile
+11 febbraio
 11 marzo
 
 2008
 2008
+2015 A
 2004
 2005
 2009
@@ -1349,10 +1356,13 @@ Tunisia
 2010
 2010
 2010
+2015
+2013
 2010
 
 23 agosto
 23 agosto
+1° febbraio
 15 settembre
 18 agosto
 12 marzo
@@ -1363,10 +1373,13 @@ Tunisia
 11 marzo
 11 marzo
 11 marzo
+20 aprile
+13 marzo
 11 marzo
 
 2008
 2008
+2015
 2004
 2005
 2009
@@ -1377,6 +1390,8 @@ Tunisia
 2010
 2010
 2010
+2015
+2013
 2010
 
 11 marzo
@@ -1391,61 +1406,31 @@ Tunisia
 11 marzo
 11 marzo
 17 novembre
-7 maggio
-26 maggio
-23 settembre
-24 settembre
-13 gennaio
-25 settembre
-6 febbraio
-29 giugno
+8 aprile
 
 2010
 2010
 2010
 2005
-2004
-2004
-2004
-2009
-2005
-2012
-2003
-2011 A
+2016 A
 
 11 marzo
 11 marzo
 11 marzo
 17 dicembre
-22 luglio
-22 luglio
-23 ottobre
-24 ottobre
-12 febbraio
-25 ottobre
-22 luglio
-29 luglio
+8 maggio
 
 2010
 2010
 2010
 2005
-2004
-2004
-2004
-2009
-2005
-2012
-2004
-2011
+2016
 
 18
 
 Entrata in vigore
 
-0.192.110.931.2
-
-Privilegi e immunità della Corte penale internazionale
+Privilegi e immunità della Corte penale internazionale. Conv.
 
 Stati partecipanti
 
@@ -1454,43 +1439,86 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Senegal
+Serbia
+Slovacchia*
+Slovenia
+Spagna*
+Svezia
+Svizzera*
+Trinidad e Tobago
+Tunisia
 Ucraina*
 Uganda
 Ungheria
 Uruguay
 
+30 settembre
+7 maggio
+26 maggio
+23 settembre
+24 settembre
+13 gennaio
+25 settembre
+6 febbraio
+29 giugno
 29 gennaio
 21 gennaio
 22 marzo
 3 novembre
 
-*
-
-a
+0.192.110.931.2
 
 Entrata in vigore
 
+2014
+2004
+2004
+2004
+2009
+2005
+2012
+2003
+2011 A
 2007 A
 2009
 2006
 2006
 
+30 ottobre
+22 luglio
+22 luglio
+23 ottobre
+24 ottobre
+12 febbraio
+25 ottobre
+22 luglio
+29 luglio
 28 febbraio
 20 febbraio
 21 aprile
 3 dicembre
 
+2014
+2004
+2004
+2004
+2009
+2005
+2012
+2004
+2011
 2007
 2009
 2006
 2006
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Convenzione non si applica alle Isole Faeröer.
+a La Conv. non si applica alle Isole Faeröer.
 
 Dichiarazione
 Svizzera
