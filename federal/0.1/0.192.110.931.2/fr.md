@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Accord du 9 septembre 2002 sur les privilèges et immunités de la Cour pénale internationale"
 lang: "fr"
-version: "2012-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20121025/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-665-20121025-fr-pdf-a.pdf"
+version: "2016-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20160627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-665-20160627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à New York le 9 septembre 2002
 Instrument de ratification déposé par la Suisse le 25 septembre 2012
 Entré en vigueur pour la Suisse le 25 octobre 2012
 
-(Etat le 25 octobre 2012)
+(Etat le 27 juin 2016)
 
 Les Etats Parties au présent Accord,
 considérant que le Statut de Rome de la Cour pénale internationale1 adopté le
@@ -32,6 +32,7 @@ a la personnalité juridique internationale et la capacité juridique qui lui es
 considérant que l’art. 48 du Statut de Rome dispose que la Cour pénale internationale jouit sur le territoire des Etats Parties au Statut de Rome des privilèges et
 immunités nécessaires à l’accomplissement de sa mission,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Emploi des termes
@@ -153,7 +154,7 @@ officiel.
 
 RS 0.191.01
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 Art. 6
 
@@ -264,7 +265,7 @@ aucune censure.
 
 4
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 0.192.110.931.2
 
@@ -373,14 +374,15 @@ l’exercice de leurs fonctions au service de la Cour et du fait de celles-ci, d
 de leur mandat, ils continuent à jouir d’une immunité absolue de juridiction pour les
 paroles, les écrits et les actes accomplis par eux dans l’exercice de leurs fonctions
 officielles.
-2. Les juges, le Procureur, les procureurs adjoints et le Greffier, ainsi que les membres de leur famille qui font partie de leur ménage ont toute latitude pour quitter le
-pays dans lequel ils se trouvent, ainsi que pour accéder au pays où siège la Cour et
+2. Les juges, le Procureur, les procureurs adjoints et le Greffier, ainsi que les
+membres de leur famille qui font partie de leur ménage ont toute latitude pour quitter
+le pays dans lequel ils se trouvent, ainsi que pour accéder au pays où siège la Cour et
 en sortir. Au cours des déplacements liés à l’exercice de leurs fonctions, les juges, le
 Procureur, les procureurs adjoints et le Greffier jouissent dans tous les Etats Parties
 qu’ils doivent traverser de tous les privilèges, immunités et facilités accordés par ces
 6
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 0.192.110.931.2
 
@@ -389,8 +391,10 @@ Convention de Vienne.
 3. Si un juge, le Procureur, un procureur adjoint ou le Greffier, afin de se tenir à la
 disposition de la Cour, réside dans un Etat Partie autre que celui dont il est ressortissant ou résident permanent, il jouit pendant son séjour, ainsi que les membres de sa
 famille qui font partie de son ménage, des privilèges, immunités et facilités diplomatiques.
-4. Les juges, le Procureur, les procureurs adjoints et le Greffier, ainsi que les membres de leur famille qui font partie de leur ménage, bénéficient en période de crise
-internationale des mêmes facilités de rapatriement que celles prévues par la Convention de Vienne pour les agents diplomatiques.
+4. Les juges, le Procureur, les procureurs adjoints et le Greffier, ainsi que les
+membres de leur famille qui font partie de leur ménage, bénéficient en période de
+crise internationale des mêmes facilités de rapatriement que celles prévues par la
+Convention de Vienne pour les agents diplomatiques.
 5. Les par. 1 à 4 du présent article sont applicables aux juges de la Cour, même
 après la fin de leur mandat, s’ils continuent d’exercer leurs fonctions conformément
 à l’art. 36, par. 10, du Statut.
@@ -401,13 +405,14 @@ pendant lesquelles les juges, le Procureur, les procureurs adjoints et le Greffi
 trouvent sur le territoire d’un Etat Partie pour l’exercice de leurs fonctions ne sont
 pas considérées comme des périodes de résidence aux fins d’imposition. Les Etats
 Parties peuvent prendre ces traitements, émoluments et indemnités en compte pour
-déterminer le montant de l’impôt à prélever sur le revenu provenant d’autres sources.
+déterminer le montant de l’impôt à prélever sur le revenu provenant d’autres
+sources.
 7. Les Etats Parties ne sont pas tenus d’exonérer de l’impôt sur le revenu les pensions ou rentes versées aux anciens juges, procureurs et greffiers et aux personnes à
 leur charge.
 Art. 16
 
-Le Greffier adjoint, le personnel du Bureau du Procureur
-et le personnel du Greffe
+Le Greffier adjoint, le personnel du Bureau du Procureur et le
+personnel du Greffe
 
 1. Le Greffier adjoint, le personnel du Bureau du Procureur et le personnel du
 Greffe jouissent des privilèges, immunités et facilités nécessaires à l’accomplissement de leurs fonctions en toute indépendance. Ils bénéficient:
@@ -477,8 +482,8 @@ Bureau du Procureur, membres du personnel du Greffe et aux personnes à leur
 charge.
 Art. 17
 
-Personnel recruté localement non autrement couvert par
-le présent Accord
+Personnel recruté localement non autrement couvert par le
+présent Accord
 
 Les personnes recrutées par la Cour localement qui ne sont pas autrement couvertes
 par le présent Accord jouissent de l’immunité de juridiction pour les paroles, les
@@ -491,7 +496,7 @@ fonctions.
 
 8
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 Art. 18
 
@@ -575,8 +580,7 @@ immunité d’arrestation ou de détention;
 b)
 
 sans préjudice de la let. d) ci-dessous, immunité de saisie de leurs bagages
-personnels, à moins qu’il n’y ait de sérieuses raisons de croire que ces bagages contiennent des articles dont l’importation ou l’exportation est prohibée
-ou soumise à quarantaine dans l’Etat Partie concerné;
+personnels, à moins qu’il n’y ait de sérieuses raisons de croire que ces bagages contiennent des articles dont l’importation ou l’exportation est prohibée ou soumise à quarantaine dans l’Etat Partie concerné;
 
 c)
 
@@ -627,7 +631,7 @@ immunité de saisie de leurs bagages personnels, à moins qu’il n’y ait de r
 l’importation ou l’exportation est prohibée ou soumise à quarantaine dans
 l’Etat Partie concerné;
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 0.192.110.931.2
 
@@ -748,7 +752,7 @@ matériel ayant trait à l’exercice de leurs fonctions auprès de la Cour ou
 à leur comparution ou à leur témoignage devant celle-ci,
 iv) droit de recevoir et d’envoyer des papiers quelle qu’en soit la forme,
 aux fins de communication avec la Cour et, dans le cas d’une personne
-visée à l’art. 19, avec son conseil à l’occasion de son témoignage.
+visée à l’art. 19, avec son conseil à l’occasion de son témoignage;
 
 b)
 
@@ -758,7 +762,7 @@ privilèges et immunités ci-après uniquement dans la mesure nécessaire à leu
 comparution devant la Cour:
 i) immunité d’arrestation et de détention,
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 ii)
 
@@ -805,20 +809,20 @@ lesquelles ils ont été accordés.
 2. Les privilèges et immunités peuvent être levés:
 a)
 
-dans le cas d’un juge ou du Procureur, par décision prise à la majorité absolue des juges,
+dans le cas d’un juge ou du Procureur, par décision prise à la majorité absolue des juges;
 
 b)
 
-dans le cas du Greffier, par la Présidence,
+dans le cas du Greffier, par la Présidence;
 
 c)
 
 dans le cas d’un procureur adjoint et du personnel du Bureau du Procureur,
-par le Procureur,
+par le Procureur;
 
 d)
 
-dans le cas du Greffier adjoint et du personnel du Greffe, par le Greffier,
+dans le cas du Greffier adjoint et du personnel du Greffe, par le Greffier;
 
 13
 
@@ -829,21 +833,21 @@ Organisations internationales
 e)
 
 dans le cas du personnel visé à l’art. 17, par la personne à la tête de l’organe
-de la Cour qui emploie la personne concernée,
+de la Cour qui emploie la personne concernée;
 
 f)
 
 dans le cas d’un conseil et des personnes assistant un conseil de la défense,
-par la présidence,
+par la présidence;
 
 g)
 
-dans le cas des témoins et des victimes, par la présidence,
+dans le cas des témoins et des victimes, par la présidence;
 
 h)
 
 dans le cas des experts, par la personne à la tête de l’organe de la Cour qui a
-nommé l’expert,
+nommé l’expert;
 
 i)
 
@@ -891,7 +895,7 @@ Cour prend des dispositions en vue du règlement, par des moyens appropriés:
 
 14
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 0.192.110.931.2
 
@@ -917,8 +921,10 @@ trois mois qui suivent la demande écrite faite à cet effet par l’une des par
 différend, il est porté, à la demande de l’une ou l’autre partie, devant un tribunal
 arbitral, conformément à la procédure énoncée dans les par. 3 à 6 du présent article.
 3. Le tribunal arbitral se compose de trois membres: chaque partie au différend en
-choisit un et le troisième, qui préside le tribunal, est choisi par les deux autres membres. Si l’une ou l’autre des parties au différend n’a pas désigné son arbitre dans les
-deux mois qui suivent la désignation de l’autre arbitre par l’autre partie, cette dernière partie peut demander au Président de la Cour internationale de Justice de
+choisit un et le troisième, qui préside le tribunal, est choisi par les deux autres
+membres. Si l’une ou l’autre des parties au différend n’a pas désigné son arbitre dans
+les deux mois qui suivent la désignation de l’autre arbitre par l’autre partie, cette
+dernière partie peut demander au Président de la Cour internationale de Justice de
 procéder à cette désignation. A défaut d’accord entre les deux premiers membres sur
 le choix du président du tribunal dans les deux mois qui suivent leur désignation,
 l’une ou l’autre partie peut demander au Président de la Cour internationale de
@@ -992,7 +998,7 @@ vigueur à son égard le soixantième jour suivant le dépôt de son instrument 
 
 16
 
-Privilèges et immunités de la Cour pénale internationale
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 0.192.110.931.2
 
@@ -1039,7 +1045,7 @@ Accord.
 
 Organisations internationales
 
-Champ d’application le 27 septembre 2012
+Champ d’application le 27 juin 20163
 Etats parties
 
 Ratification
@@ -1069,7 +1075,7 @@ Congo (Kinshasa)
 Corée (Sud) *
 Costa Rica
 Croatie*
-Danemarka
+Danemark a
 Equateur
 Espagne*
 Estonie
@@ -1085,10 +1091,6 @@ Irlande
 Islande
 Italie*
 Lesotho
-Lettonie*
-Libéria
-Liechtenstein
-Lituanie*
 
 2 août
 2 septembre
@@ -1128,10 +1130,8 @@ Lituanie*
 1er décembre
 20 novembre
 16 septembre
-23 décembre
-16 septembre
-21 septembre
-30 décembre
+
+3
 
 18
 
@@ -1175,10 +1175,6 @@ Entrée en vigueur
 2003
 2006
 2005 A
-2004
-2005 A
-2004 A
-2004
 
 1er septembre
 2 octobre
@@ -1218,10 +1214,6 @@ Entrée en vigueur
 22 juillet
 20 décembre
 16 octobre
-22 janvier
-16 octobre
-21 octobre
-29 janvier
 
 2006
 2004
@@ -1261,14 +1253,14 @@ Entrée en vigueur
 2004
 2006
 2005
-2005
-2005
-2004
-2005
+
+RO 2012 5735, 2016 2549.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Privilèges et immunités de la Cour pénale internationale. Ac.
 
 0.192.110.931.2
-
-Privilèges et immunités de la Cour pénale internationale
 
 Etats parties
 
@@ -1279,6 +1271,10 @@ succession (S)
 
 Entrée en vigueur
 
+Lettonie*
+Libéria
+Liechtenstein
+Lituanie*
 Luxembourg
 Macédoine
 Malawi
@@ -1288,8 +1284,9 @@ Mexique*
 Monténégro
 Namibie
 Norvège
-Nouvelle-Zélande* b
+Nouvelle-Zélande*
 Ouganda
+Palestine
 Panama
 Paraguay
 Pays-Bas
@@ -1305,6 +1302,8 @@ Royaume-Uni*
 Akrotiri et Dhekelia
 Anguilla
 Bermudes
+Gibraltar
+Ile de Man
 Iles Cayman
 Iles Falkland
 Iles Pitcairn (Ducie, Oeno,
@@ -1315,14 +1314,11 @@ Montserrat
 Sainte-Hélène et dépendances
 (Ascension et Tristan da Cunha)
 République centrafricaine
-République dominicaine
-République tchèque*
-Serbie
-Slovaquie*
-Slovénie
-Suisse*
-Suède
 
+23 décembre
+16 septembre
+21 septembre
+30 décembre
 20 janvier
 19 octobre
 7 octobre
@@ -1334,12 +1330,17 @@ Suède
 10 septembre
 14 avril
 21 janvier
+2 janvier
 16 août
 19 juillet
 24 juillet
 24 juillet
 24 juillet
 
+2004
+2005 A
+2004 A
+2004
 2006
 2005 A
 2009 A
@@ -1351,12 +1352,17 @@ Suède
 2002
 2004
 2009
+2015 A
 2004
 2005
 2008
 2008
 2008
 
+22 janvier
+16 octobre
+21 octobre
+29 janvier
 19 février
 18 novembre
 6 novembre
@@ -1368,12 +1374,17 @@ Suède
 22 juillet
 22 juillet
 20 février
+1er février
 15 septembre
 18 août
 23 août
 23 août
 23 août
 
+2005
+2005
+2004
+2005
 2006
 2005
 2009
@@ -1385,6 +1396,7 @@ Suède
 2004
 2004
 2009
+2015
 2004
 2005
 2008
@@ -1400,6 +1412,8 @@ Suède
 11 mars
 11 mars
 11 mars
+20 avril
+11 février
 11 mars
 11 mars
 
@@ -1412,6 +1426,8 @@ Suède
 2010
 2010
 2010
+2015
+2013
 2010
 2010
 
@@ -1424,6 +1440,8 @@ Suède
 11 mars
 11 mars
 11 mars
+20 avril
+13 mars
 11 mars
 11 mars
 
@@ -1436,6 +1454,8 @@ Suède
 2010
 2010
 2010
+2015
+2013
 2010
 2010
 
@@ -1461,43 +1481,15 @@ Suède
 
 11 mars
 6 octobre
-10 septembre
-4 mai
-7 mai
-26 mai
-23 septembre
-25 septembre
-13 janvier
 
 2010
 2006 A
-2009 A
-2011 A
-2004
-2004
-2004
-2012
-2005
 
 11 mars
 5 novembre
-10 octobre
-3 juin
-22 juillet
-22 juillet
-23 octobre
-25 octobre
-12 février
 
 2010
 2006
-2009
-2011
-2004
-2004
-2004
-2012
-2005
 
 19
 
@@ -1512,43 +1504,84 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République dominicaine
+République tchèque*
+Samoa
+Sénégal
+Serbie
+Slovaquie*
+Slovénie
+Suisse*
+Suède
 Trinité-et-Tobago
 Tunisie
 Ukraine*
 Uruguay
 
+10 septembre
+4 mai
+8 avril
+30 septembre
+7 mai
+26 mai
+23 septembre
+25 septembre
+13 janvier
 6 février
 29 juin
 29 janvier
 3 novembre
 
-*
-
-a
-
 Entrée en vigueur
 
+2009 A
+2011 A
+2016 A
+2014
+2004
+2004
+2004
+2012
+2005
 2003
 2011 A
 2007 A
 2006
 
+10 octobre
+3 juin
+8 mai
+30 octobre
+22 juillet
+22 juillet
+23 octobre
+25 octobre
+12 février
 22 juillet
 29 juillet
 28 février
 3 décembre
 
+2009
+2011
+2016
+2014
+2004
+2004
+2004
+2012
+2005
 2004
 2011
 2007
 2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-L’accord ne s’applique pas aux îles Féroé.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
+au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+a L’accord ne s’applique pas aux îles Féroé.
 
 Déclaration
 Suisse
