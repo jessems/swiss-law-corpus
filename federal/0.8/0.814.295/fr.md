@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convention internationale de 2001 du 5 octobre 2001 sur le contrôle des systèmes antisalissure nuisibles sur les navires (avec annexes)"
 lang: "fr"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20131224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20131224-fr-pdf-a.pdf"
+version: "2016-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20160629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20160629-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 mars 20131
 Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(Etat le 24 décembre 2013)
+(Etat le 29 juin 2016)
 
 Les Parties à la présente Convention,
 notant que les études scientifiques et enquêtes menées par les gouvernements et les
@@ -63,6 +63,7 @@ empêcher la propagation d’organismes aquatiques nuisibles et d’agents patho
 reconnaissant en outre qu’il est nécessaire de poursuivre la mise au point de systèmes antisalissure qui soient efficaces et sans danger pour l’environnement et
 d’encourager le remplacement de systèmes nuisibles par des systèmes moins nuisibles ou, de préférence, non nuisibles,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Obligations générales
@@ -200,10 +201,9 @@ chantier naval ou un terminal au large d’une Partie,
 
 et prend des mesures effectives pour veiller à ce que ces navires satisfassent à ces
 prescriptions.
-2 Les navires dotés d’un système antisalissure qui est soumis à une mesure de
+2 Les navires dotés d’un système antisalissure qui est soumis à une mesure de con-
 
-contrôle résultant d’un amendement à l’Annexe 1 après l’entrée en vigueur de la
-présente Convention peuvent conserver ce système jusqu’à la date prévue pour son
+trôle résultant d’un amendement à l’Annexe 1 après l’entrée en vigueur de la présente Convention peuvent conserver ce système jusqu’à la date prévue pour son
 remplacement, cette période ne devant toutefois en aucun cas dépasser 60 mois après
 l’application du système, à moins que le Comité ne décide qu’il existe des circonstances exceptionnelles qui justifient d’appliquer plus tôt la mesure de contrôle.
 Art. 5
@@ -218,8 +218,8 @@ d’une manière sûre et écologiquement rationnelle afin de protéger la sant�
 l’homme et l’environnement.
 Art. 6
 
-Procédure à suivre pour proposer des amendements aux mesures
-de contrôle des systèmes antisalissure
+Procédure à suivre pour proposer des amendements aux mesures de
+contrôle des systèmes antisalissure
 
 1 Toute Partie peut proposer un amendement à l’Annexe 1 conformément au présent
 
@@ -257,8 +257,7 @@ a)
 l’étude du groupe technique consiste à:
 i) évaluer le lien entre le système antisalissure en question et les effets
 défavorables connexes qui ont été observés, soit dans l’environnement
-ou sur la santé de l’homme, y compris mais sans s’y limiter, par la
-consommation d’aliments d’origine marine affectés, soit au moyen
+ou sur la santé de l’homme, y compris mais sans s’y limiter, par la consommation d’aliments d’origine marine affectés, soit au moyen
 d’études contrôlées, en se fondant sur les données décrites à l’Annexe 3
 et toutes autres données pertinentes mises en évidence,
 ii) évaluer la réduction du risque potentiel due aux mesures de contrôle
@@ -284,7 +283,6 @@ l’al. a) i), que la proposition ne mérite pas d’être examinée plus avant;
 5
 
 0.814.295
-
 c)
 
 Protection de l’équilibre écologique
@@ -361,12 +359,11 @@ les activités scientifiques et techniques entreprises conformément à la prés
 b)
 
 les programmes scientifiques et technologiques concernant le milieu marin
-et leurs objectifs; et
+et leurs objectifs, et
 
 c)
 
-les effets observés lors des programmes de surveillance, et d’évaluation
-concernant les systèmes antisalissure.
+les effets observés lors des programmes de surveillance, et d’évaluation concernant les systèmes antisalissure.
 
 Art. 9
 
@@ -399,19 +396,18 @@ fournir, aux Parties qui en font la demande, les renseignements pertinents sur l
 desquels elle a pris sa décision, y compris les renseignements indiqués à l’Annexe 3,
 ou d’autres renseignements qui permettent d’effectuer une évaluation appropriée du
 système antisalissure. Il n’est fourni aucun renseignement qui est protégé par la loi.
-
-7
-
-0.814.295
 Art. 10
-
-Protection de l’équilibre écologique
 
 Visite et délivrance de certificats
 
 Une Partie s’assure que les navires autorisés à battre son pavillon ou exploités sous
 son autorité font l’objet de visites et que des certificats leur sont délivrés conformément aux règles de l’Annexe 4.
+7
+
+0.814.295
 Art. 11
+
+Protection de l’équilibre écologique
 
 Inspection des navires et recherche des violations
 
@@ -422,7 +418,7 @@ Convention, toute inspection de ce type se limite à:
 a)
 
 vérifier que le navire a à bord un certificat international du système antisalissure ou une déclaration relative au système antisalissure en cours de validité,
-s’ils sont requis; et/ou
+s’ils sont requis, et/ou
 
 b)
 
@@ -448,9 +444,19 @@ autre Partie lui demande de procéder à une enquête et lui fournit suffisammen
 preuves que le navire est exploité ou a été exploité en infraction de la présente
 Convention. Le rapport de cette enquête est adressé à la Partie qui l’a demandée,
 ainsi qu’à l’autorité compétente de l’Administration dont relève le navire en cause,
-afin que des mesures appropriées puissent être prises en vertu de la présente
-Convention.
+afin que des mesures appropriées puissent être prises en vertu de la présente Convention.
 
+Art. 12
+
+Violations
+
+1 Toute violation de la présente Convention est interdite et sanctionnée par la législa-
+
+tion de l’Administration dont relève le navire en cause, où qu’elle se produise. Si
+l’Administration est informée d’une telle violation, elle effectue une enquête et peut
+demander à la Partie qui l’a informée de lui fournir des preuves supplémentaires de
+la violation alléguée. Si l’Administration est convaincue qu’il existe des preuves
+suffisantes pour lui permettre d’engager des poursuites au titre de la violation alléguée, elle fait en sorte que ces poursuites soiént engagées le plus tôt possible conformément à sa législation. L’Administration informe promptement la Partie qui a
 4
 5
 
@@ -462,21 +468,9 @@ Directives à élaborer.
 Contrôle des systèmes antisalissure nuisibles sur les navires.
 Conv. internationale de 2001
 
-Art. 12
-
 0.814.295
 
-Violations
-
-1 Toute violation de la présente Convention est interdite et sanctionnée par la législa-
-
-tion de l’Administration dont relève le navire en cause, où qu’elle se produise. Si
-l’Administration est informée d’une telle violation, elle effectue une enquête et peut
-demander à la Partie qui l’a informée de lui fournir des preuves supplémentaires de
-la violation alléguée. Si l’Administration est convaincue qu’il existe des preuves
-suffisantes pour lui permettre d’engager des poursuites au titre de la violation alléguée, elle fait en sorte que ces poursuites soiént engagées le plus tôt possible
-conformément à sa législation. L’Administration informe promptement la Partie qui
-a signalé la violation alléguée ainsi que l’Organisation, des mesures prises. Si
+signalé la violation alléguée ainsi que l’Organisation, des mesures prises. Si
 l’Administration n’a pris aucune mesure dans un délai d’un an à compter de la
 réception des renseignements, elle en informe la Partie qui a signalé la violation
 alléguée.
@@ -520,17 +514,7 @@ Rapport avec le droit international de la mer
 
 Aucune disposition de la présente Convention ne porte atteinte aux droits et obligations qu’a tout Etat en vertu des règles de droit international coutumier énoncées
 dans la Convention des Nations Unies sur le droit de la mer6.
-
-6
-
-RS 0.747.305.15
-
-9
-
-0.814.295
 Art. 16
-
-Protection de l’équilibre écologique
 
 Amendements
 
@@ -539,15 +523,27 @@ Amendements
 dans les paragraphes ci-après.
 2 Amendements après examen au sein de l’Organisation:
 
-10
-
 a)
+
+6
 
 Toute Partie peut proposer un amendement à la présente Convention.
 L’amendement proposé est soumis au Secrétaire général qui le diffuse aux
-Parties et aux Membres de l’Organisation six mois au moins avant son examen. Dans le cas d’une proposition d’amendement à l’Annexe 1, celle-ci est
+Parties et aux Membres de l’Organisation six mois au moins avant son exa-
+
+RS 0.747.305.15
+
+9
+
+0.814.295
+
+Protection de l’équilibre écologique
+
+men. Dans le cas d’une proposition d’amendement à l’Annexe 1, celle-ci est
 traitée conformément à l’art. 6 avant d’être examinée en vertu du présent
 article.
+
+10
 
 b)
 
@@ -587,14 +583,8 @@ l’exception de toute Partie qui a:
 1) notifié son objection à l’amendement conformément à l’al. e) ii) et
 n’a pas retiré cette objection;
 2) notifié au Secrétaire général, avant l’entrée en vigueur de cet
-amendement, que celui-ci entrera en vigueur à son égard uniquement après notification ultérieure de son acceptation; ou
+amendement, que celui-ci entrera en vigueur à son égard uniquement après notification ultérieure de son acceptation, ou
 3) fait une déclaration au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation de la présente Convention, ou d’adhésion à celle-ci, indiquant que les amendements à
-
-Contrôle des systèmes antisalissure nuisibles sur les navires.
-Conv. internationale de 2001
-
-0.814.295
-
 l’Annexe 1 entreront en vigueur à son égard uniquement après
 notification au Secrétaire général de son acceptation eu égard à ces
 amendements.
@@ -603,11 +593,17 @@ l’égard de toutes les Parties six mois après la date à laquelle il est rép
 avoir été accepté, à l’exception des Parties qui ont notifié leur objection
 à l’amendement conformément à l’al. e) ii) et n’ont pas retiré cette
 objection.
+
+Contrôle des systèmes antisalissure nuisibles sur les navires.
+Conv. internationale de 2001
+
 g)
 
 i)
 
 ii)
+
+0.814.295
 
 Une Partie qui a notifié une objection en vertu de l’al. f) ii) 1) ou iii)
 peut par la suite notifier au Secrétaire général qu’elle accepte
@@ -632,7 +628,8 @@ amendements à la présente Convention.
 b)
 
 Un amendement adopté par cette conférence à la majorité des deux tiers des
-Parties présentes et votantes est communiqué par le Secrétaire général à toutes les Parties pour acceptation.
+Parties présentes et votantes est communiqué par le Secrétaire général à
+toutes les Parties pour acceptation.
 
 c)
 
@@ -660,12 +657,7 @@ b)
 
 de toute notification ou déclaration faite en vertu du présent article.
 
-11
-
-0.814.295
 Art. 17
-
-Protection de l’équilibre écologique
 
 Signature, ratification, acceptation, approbation et adhésion
 
@@ -678,13 +670,19 @@ l’adhésion.
 
 a)
 
-signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
+signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
 ou
+
+11
+
+0.814.295
+
+Protection de l’équilibre écologique
 
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
-de ratification, d’acceptation ou d’approbation; ou
+de ratification, d’acceptation ou d’approbation, ou
 
 c)
 
@@ -728,15 +726,7 @@ après la date du dépôt de l’instrument.
 
 après la date à laquelle un amen- dement à la présente Convention est réputé avoir
 été accepté en vertu de l’art. 16 s’applique à la Convention telle que modifiée.
-
-12
-
-Contrôle des systèmes antisalissure nuisibles sur les navires.
-Conv. internationale de 2001
-
 Art. 19
-
-0.814.295
 
 Dénonciation
 
@@ -748,7 +738,15 @@ entrée en vigueur à l’égard de cette Partie.
 
 taire général et prend effet un an après la date de la réception de la notification ou à
 l’expiration de toute période plus longue spécifiée dans la notification.
+
+12
+
+Contrôle des systèmes antisalissure nuisibles sur les navires.
+Conv. internationale de 2001
+
 Art. 20
+
+0.814.295
 
 Dépositaire
 
@@ -780,11 +778,13 @@ Art. 21
 
 Langues
 
-La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
+La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
+foi.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé la présente Convention.
 Fait à Londres, ce cinq octobre deux mille un.
 (Suivent les signatures)
+
 7
 
 RS 0.120
@@ -802,59 +802,60 @@ Système antisalissure
 
 Mesures de contrôle
 
+Composés
+organostanniques
+agissant en tant que
+biocides dans les
+systèmes antisalissure
+
+Les navires ne doivent Tous les navires
+pas appliquer ni
+réappliquer ces composés
+
+Composés
+organostanniques
+agissant en tant que
+biocides dans les
+systèmes antisalissure
+
+1er janvier 2008
+Les navires:
+Tous les navires
+(à
+l’exception
+des
+soit
+plates-formes fixes et
+1. ne doivent pas avoir flottantes, des FSU et des
+de tels composés sur FPSO qui ont été
+leur coque ou sur
+construites avant le
+leurs parties ou
+1er janvier 2003 et qui ne
+surfaces extérieures; sont pas passées en cale
+sèche le 1er janvier 2003
+soit
+ou
+après cette date)
+2. doivent avoir un
+revêtement qui forme
+une protection
+empêchant la
+lixiviation des
+composés provenant
+des systèmes
+antisalissure
+sousjacents non
+conformes
+
+14
+
 Application
 
 Date à laquelle la
 mesure prend effet
 
-Composés organostanniques agissant
-en tant que biocides
-dans les systèmes
-antisalissure
-
-Les navires ne doivent
-pas appliquer ni
-réappliquer ces composés
-
-Tous les navires
-
 1er janvier 2003
-
-Composés organostanniques agissant
-en tant que biocides
-dans les systèmes
-antisalissure
-
-Les navires:
-soit
-1. ne doivent pas
-avoir de tels composés sur leur coque ou sur leurs
-parties ou surfaces
-extérieures;
-soit
-2. doivent avoir un
-revêtement qui
-forme une protection empêchant la
-lixiviation des
-composés provenant des systèmes
-antisalissure sousjacents non
-conformes
-
-Tous les navires
-(à l’exception des
-plates-formes fixes et
-flottantes, des FSU et
-des FPSO qui ont été
-construites avant le
-1er janvier 2003 et qui
-ne sont pas passées en
-cale sèche le 1er janvier
-2003 ou après cette
-date)
-
-1er janvier 2008
-
-14
 
 Contrôle des systèmes antisalissure nuisibles sur les navires.
 Conv. internationale de 2001
@@ -960,7 +961,8 @@ l’al. f);
 
 h)
 
-les mesures de contrôle spécifiques recommandées en vue de réduire les risques liés au système antisalissure; et
+les mesures de contrôle spécifiques recommandées en vue de réduire les
+risques liés au système antisalissure; et
 
 i)
 
@@ -1091,7 +1093,7 @@ a)
 
 une visite initiale effectuée avant la mise en service du navire ou avant que
 le certificat international du système antisalissure (le certificat) prescrit en
-vertu des règles 2 ou 3 ne soit délivré pour la première fois; et
+vertu des règles 2 ou 3 ne soit délivré pour la première fois, et
 
 b)
 
@@ -1124,14 +1126,14 @@ b)
 Une Administration qui désigne des inspecteurs ou des organismes reconnus9 pour effectuer des visites doit au moins habiliter tout inspecteur désigné
 ou tout organisme reconnu à:
 i) exiger qu’un navire soumis à une visite satisfasse aux dispositions de
-l’Annexe 1; et
+l’Annexe 1, et
 ii) effectuer des visites si les autorités compétentes d’un Etat du port qui
 est Partie à la présente Convention le lui demandent.
 
 c)
 
 Lorsque l’Administration, un inspecteur désigné ou un organisme reconnu
-détermine que le système antisalissure du navire ne correspond pas aux indications du certificat prescrit en vertu des règles 2 ou 3 ou aux prescriptions
+détermine que le système antisalissure du navire ne correspond pas aux indi-
 
 Directives à élaborer.
 Se reporter aux directives que l’Organisation a adoptées par la résolution A.739(18),
@@ -1144,6 +1146,7 @@ l’Organisation a adoptées par la résolution A.789(19), telles qu’elles pou
 
 Protection de l’équilibre écologique
 
+cations du certificat prescrit en vertu des règles 2 ou 3 ou aux prescriptions
 de la présente Convention, l’Administration, l’inspecteur ou l’organisme
 doit veiller immédiatement à ce que des mesures correctives soient prises
 pour rendre le navire conforme. L’inspecteur ou l’organisme doit également
@@ -1183,9 +1186,9 @@ vigueur de cette mesure de contrôle, l’Administration doit délivrer un certi
 conformément aux par. 2) et 3) de la présente règle au plus tard deux ans après
 l’entrée en vigueur de la mesure de contrôle. Le présent paragraphe ne porte pas
 atteinte à l’obligation qu’a un navire de satisfaire à l’Annexe 1.
-4 Le certificat doit être établi selon le modèle qui figure à l’appendice 1 de la présen-
+4 Le certificat doit être établi selon le modèle qui figure à l’appendice 1 de la pré-
 
-te Annexe et être rédigé au moins en anglais, en français ou en espagnol. Si une
+sente Annexe et être rédigé au moins en anglais, en français ou en espagnol. Si une
 langue officielle de l’Etat qui le délivre est également utilisée, celle-ci prévaut en cas
 de différend ou de désaccord.
 Règle 3
@@ -1198,9 +1201,7 @@ apposition d’un visa par une autre Partie
 visite et, si elle estime qu’il satisfait à la présente Convention, elle lui délivre un
 certificat ou en autorise la délivrance et, selon le cas, appose un visa ou autorise
 l’apposition d’un visa sur ce certificat, conformément à la présente Convention.
-2 Une copie du certificat et une copie du rapport de visite doivent être adressées dès
 
-que possible à l’Administration qui a fait la demande.
 20
 
 Contrôle des systèmes antisalissure nuisibles sur les navires.
@@ -1208,6 +1209,9 @@ Conv. internationale de 2001
 
 0.814.295
 
+2 Une copie du certificat et une copie du rapport de visite doivent être adressées dès
+
+que possible à l’Administration qui a fait la demande.
 3 Un certificat ainsi délivré doit comporter une déclaration indiquant qu’il a été
 
 délivré à la demande de l’Administration visée au par. 1); il a la même valeur qu’un
@@ -1225,7 +1229,7 @@ l’autre des cas suivants:
 a)
 
 si le système antisalissure est modifié ou remplacé et le certificat n’est pas
-visé conformément à la présente Convention; ou
+visé conformément à la présente Convention, ou
 
 b)
 
@@ -1319,8 +1323,7 @@ par………………………………………… (nom de l’installation) le
 Un système antisalissure soumis à une mesure de contrôle en vertu de l’Annexe 1 a été appliqué sur le navire avant le ………………………… (date)3, mais doit être enlevé ou recouvert
 d’un revêtement isolant avant le ……………………. (date)4 ………………….……….…… 
 Il est certifié:
-1. que le navire a été soumis à une visite conformément à la règle 1 de l’Annexe 4 de la
-Convention; et
+1. que le navire a été soumis à une visite conformément à la règle 1 de l’Annexe 4 de la Convention; et
 2. qu’à la suite de cette visite, il a été constaté que le système antisalissure utilisé sur le navire
 satisfaisait aux prescriptions applicables de l’Annexe 1 de la Convention.
 Délivré à ….………………………………………………………………………………………
@@ -1492,7 +1495,7 @@ Conv. internationale de 2001
 
 0.814.295
 
-Champ d’application le 23 octobre 2013
+Champ d’application le 29 juin 201610
 Etats parties
 
 Ratification
@@ -1515,7 +1518,9 @@ Bulgarie
 Canada
 Chine
 Macao
+Hong Kong
 Chypre
+Congo (Kinshasa)
 Corée (Sud)
 Croatie
 Danemark* a
@@ -1525,24 +1530,18 @@ Espagne
 Estonie
 Etats-Unis*
 Ethiopie
+Fidji
 Finlande
 France
 Grèce
 Hongrie
 Iles Cook
 Iles Marshall
+Inde
+Indonésie
 Iran*
 Irlande
 Italie
-Japon
-Jordanie
-Kiribati
-Lettonie
-Liban
-Libéria
-Lituanie
-Luxembourg
-Malaisie
 
 2 juillet
 20 août
@@ -1556,7 +1555,9 @@ Malaisie
 8 avril
 7 mars
 7 mars
+15 février
 23 décembre
+19 mai
 24 juillet
 2 décembre
 19 février
@@ -1566,24 +1567,18 @@ Malaisie
 23 janvier
 21 août
 14 juillet
+8 mars
 9 juillet
 12 mars
 22 décembre
 30 janvier
 12 mars
 9 mai
+24 avril
+11 septembre
 6 avril
 20 octobre
 21 janvier
-8 juillet
-24 mars
-5 février
-9 décembre
-2 décembre
-17 septembre
-29 janvier
-21 novembre
-27 septembre
 
 2 octobre
 20 novembre
@@ -1597,7 +1592,9 @@ Malaisie
 8 juillet
 7 juin
 7 juin
+15 février
 17 septembre
+19 août
 24 octobre
 17 septembre
 17 septembre
@@ -1607,24 +1604,20 @@ Malaisie
 23 avril
 21 novembre
 14 octobre
+8 juin
 9 juillet
 17 septembre
 17 septembre
 17 novembre
 17 septembre
 17 septembre
+27 juillet
+11 décembre
 6 juillet
 20 janvier
 21 avril
-17 septembre
-24 juin
-17 septembre
-17 septembre
-2 mars
-17 décembre
-17 septembre
-17 septembre
-27 décembre
+
+10
 
 2008 A
 2008
@@ -1638,7 +1631,9 @@ Malaisie
 2010
 2011 A
 2011
+2016
 2005 A
+2014
 2008 A
 2006 A
 2003 Si
@@ -1648,24 +1643,18 @@ Malaisie
 2009 A
 2012
 2009 A
+2016 A
 2010
 2007 A
 2005 A
 2008
 2007 A
 2008 A
+2015
+2014 A
 2011 A
 2011 A
 2013 A
-2003 A
-2010
-2007 A
-2003 A
-2010 A
-2008 A
-2007 A
-2005 A
-2010
 
 2008
 2008
@@ -1679,7 +1668,9 @@ Malaisie
 2010
 2011
 2011
+2016
 2008
+2014
 2008
 2008
 2008
@@ -1689,24 +1680,23 @@ Malaisie
 2009
 2012
 2009
+2016
 2010
 2008
 2008
 2008
 2008
 2008
+2015
+2014
 2011
 2012
 2013
-2008
-2010
-2008
-2008
-2011
-2008
-2008
-2008
-2010
+
+RO 2013 5543, 2016 2555.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
 27
 
 0.814.295
@@ -1721,6 +1711,16 @@ Signature sans
 réserve de ratification
 (Si)
 
+Japon
+Jordanie
+Kenya
+Kiribati
+Lettonie
+Liban
+Libéria
+Lituanie
+Luxembourg
+Malaisie
 Malte
 Maroc
 Mexique
@@ -1738,6 +1738,7 @@ Pologne
 Roumanie
 Royaume-Uni
 Gibraltar
+Ile de Man
 Iles Vierges britanniques
 Russie
 Saint-Kitts-et-Nevis
@@ -1748,12 +1749,22 @@ Slovénie
 Suède
 Suisse
 Syrie*
+Tonga
 Trinité-et-Tobago
 Tunisie
 Tuvalu
 Uruguay
-Vanuatu
 
+8 juillet
+24 mars
+7 juillet
+5 février
+9 décembre
+2 décembre
+17 septembre
+29 janvier
+21 novembre
+27 septembre
 27 mars
 17 avril
 7 juin
@@ -1766,6 +1777,16 @@ Vanuatu
 17 septembre
 16 avril
 
+2003 A
+2010
+2015 A
+2007 A
+2003 A
+2010 A
+2008 A
+2007 A
+2005 A
+2010
 2009 A
 2010
 2006 A
@@ -1778,6 +1799,16 @@ Vanuatu
 2007 A
 2008 A
 
+17 septembre
+24 juin
+7 octobre
+17 septembre
+17 septembre
+2 mars
+17 décembre
+17 septembre
+17 septembre
+27 décembre
 27 juin
 14 juillet
 17 septembre
@@ -1790,6 +1821,16 @@ Vanuatu
 17 septembre
 17 septembre
 
+2008
+2010
+2015
+2008
+2008
+2011
+2008
+2008
+2008
+2010
 2009
 2010
 2008
@@ -1807,6 +1848,7 @@ Vanuatu
 16 février
 7 juin
 2 janvier
+21 mai
 9 septembre
 19 octobre
 30 août
@@ -1817,17 +1859,18 @@ Vanuatu
 10 décembre
 24 septembre
 24 avril
+16 avril
 3 janvier
 5 septembre
 2 décembre
 26 mars
-20 août
 
 2010
 2004 A
 2005 A
 2010 A
 2013
+2014
 2013
 2012
 2005 A
@@ -1838,17 +1881,18 @@ Vanuatu
 2003
 2013 A
 2009 A
+2014 A
 2012
 2011 A
 2005 A
 2013 A
-2008
 
 10 octobre
 17 septembre
 17 septembre
 7 septembre
 2 janvier
+21 mai
 9 septembre
 19 janvier
 17 septembre
@@ -1859,17 +1903,18 @@ Vanuatu
 17 septembre
 24 décembre
 24 juillet
+16 juillet
 3 avril
 5 décembre
 17 septembre
 26 juin
-20 novembre
 
 2010
 2008
 2008
 2010
 2013
+2014
 2013
 2012
 2008
@@ -1880,23 +1925,57 @@ Vanuatu
 2008
 2013
 2009
+2014
 2012
 2011
 2008
 2013
-2008
-
-*
-
-a
 
 28
 
 Entrée en vigueur
 
-Réserves et déclarations
+Contrôle des systèmes antisalissure nuisibles sur les navires.
+Conv. internationale de 2001
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
+
+Vanuatu
+Vietnam
+
+20 août
+27 novembre
+
+0.814.295
+
+Entrée en vigueur
+
+2008
+2015 A
+
+20 novembre
+27 février
+
+2008
+2015
+
+* Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
 www.imo.org ou obtenus à la Direction du droit international public (DDIP), Section des
 traités internationaux, 3003 Berne.
-La Convention ne s’applique pas au Groënland.
+a La Convention ne s’applique pas au Groënland.
+
+29
+
+0.814.295
+
+30
+
+Protection de l’équilibre écologique
