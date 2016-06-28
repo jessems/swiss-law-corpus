@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten, vom 7. Juli 1978 (mit Anlage)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20080101-de-pdf-a.pdf"
+version: "2016-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20160629/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20160629-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 1. Januar 2008)
+(Stand am 29. Juni 2016)
 
 Die Vertragsparteien dieses Übereinkommens,
 in dem Wunsch, den Schutz des menschlichen Lebens und der Sachwerte auf See
@@ -29,6 +29,7 @@ sowie den Schutz der Meeresumwelt durch die einvernehmliche Festlegung internati
 und den Wachdienst von Seeleuten zu fördern,
 in der Erwägung, dass dieses Ziel am besten durch den Abschluss eines Internationalen Übereinkommens über die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten erreicht werden kann,
 sind wie folgt übereingekommen:
+
 Art. I
 
 Allgemeine Verpflichtungen aufgrund des Übereinkommens
@@ -40,12 +41,7 @@ Massnahmen zu treffen, die erforderlich sind, um dem Übereinkommen volle Wirksa
 des menschlichen Lebens und der Sachwerte auf See sowie im Hinblick auf den
 Schutz der Meeresumwelt die Seeleute an Bord von Schiffen zur Erfüllung ihrer
 Aufgaben befähigt und tauglich sind.
-Art. II
 
-Begriffsbestimmungen
-
-Im Sinne des Übereinkommens haben, soweit nicht ausdrücklich etwas anderes
-bestimmt ist, die nachstehenden Ausdrücke folgende Bedeutung:
 AS 1988 1639; BBl 1986 II 717
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -60,9 +56,14 @@ Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich
 1
 
 0.747.341.2
+Art. II
 
 Schifffahrt
 
+Begriffsbestimmungen
+
+Im Sinne des Übereinkommens haben, soweit nicht ausdrücklich etwas anderes
+bestimmt ist, die nachstehenden Ausdrücke folgende Bedeutung:
 a)
 
 Der Ausdruck «Vertragspartei» bezeichnet einen Staat, für den das Übereinkommen in Kraft getreten ist;
@@ -75,8 +76,7 @@ deren Flagge das Schiff zu führen berechtigt ist;
 c)
 
 der Ausdruck «Fähigkeitsausweis» bezeichnet eine gültige Urkunde beliebiger Bezeichnung, die von oder mit Genehmigung der Verwaltung ausgestellt
-oder von ihr anerkannt ist und deren Inhaber ermächtigt ist, die darin
-genannten oder nach den nationalen Vorschriften zulässigen Aufgaben wahrzunehmen;
+oder von ihr anerkannt ist und deren Inhaber ermächtigt ist, die darin genannten oder nach den nationalen Vorschriften zulässigen Aufgaben wahrzunehmen;
 
 d)
 
@@ -94,9 +94,7 @@ der Ausdruck «Generalsekretär» bezeichnet den Generalsekretär der Organisati
 g)
 
 der Ausdruck «Seeschiff» bezeichnet ein Schiff, das nicht ausschliesslich auf
-Binnengewässern oder in beziehungsweise in unmittelbarer Nähe von
-geschützten Gewässern oder in Gebieten verkehrt, die einer Hafenordnung
-unterliegen;
+Binnengewässern oder in beziehungsweise in unmittelbarer Nähe von geschützten Gewässern oder in Gebieten verkehrt, die einer Hafenordnung unterliegen;
 
 h)
 
@@ -123,15 +121,17 @@ a)
 2
 
 auf Kriegsschiffen, Flottenhilfsschiffen oder sonstigen einem Staat gehörenden oder von ihm betriebenen Schiffen, die im Staatsdienst stehen und ausschliesslich anderen als Handelszwecken dienen; jedoch stellt jede Vertragspartei durch geeignete, den Betrieb oder die Betriebsfähigkeit nicht
-beeinträchtigende Massnahmen sicher, dass Personen, die auf solchen Schiffen Dienst tun, soweit zumutbar und durchführbar die Anforderungen des
-Übereinkommens erfüllen;
+beeinträchtigende Massnahmen sicher, dass Personen, die auf solchen Schif-
 
-Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschifffahrts-Organisation».
+Die Organisation führt ab 22. Mai 1982 den Namen «Internationale SeeschifffahrtsOrganisation».
 
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
 
 0.747.341.2
 
+fen Dienst tun, soweit zumutbar und durchführbar die Anforderungen des
+Übereinkommens erfüllen;
 b)
 
 auf Fischereifahrzeugen;
@@ -156,9 +156,8 @@ sonstigen Vorschriften, die auf den verschiedenen Sachgebieten im Anwendungsbere
 
 b)
 
-gegebenenfalls alle Einzelheiten über Inhalte und Dauer der Ausbildung
-sowie die innerstaatlichen Prüfungs- und sonstigen Voraussetzungen für
-jeden nach Massgabe des Übereinkommens ausgestellten Fähigkeitsausweis;
+gegebenenfalls alle Einzelheiten über Inhalte und Dauer der Ausbildung sowie die innerstaatlichen Prüfungs- und sonstigen Voraussetzungen für jeden
+nach Massgabe des Übereinkommens ausgestellten Fähigkeitsausweis;
 
 c)
 
@@ -193,14 +192,14 @@ sind, bleiben der Gesetzgebung der Vertragsparteien vorbehalten.
 4. Das Übereinkommen greift der Kodifizierung und Entwicklung des Seerechts
 durch die mit Entschliessung 2750 C (XXV) der Generalversammlung der Vereinten
 Nationen einberufene Seerechtskonferenz der Vereinten Nationen sowie den gegenwärtigen oder künftigen Ansprüchen und Rechtsauffassungen eines Staates über das
-Seerecht und die Art und Ausdehnung des Hoheitsbereichs von Küsten- und Flaggenstaaten nicht vor.
-
 3
 
 0.747.341.2
-Art. VI
 
 Schifffahrt
+
+Seerecht und die Art und Ausdehnung des Hoheitsbereichs von Küsten- und Flaggenstaaten nicht vor.
+Art. VI
 
 Fähigkeitsausweise
 
@@ -235,6 +234,9 @@ das Übereinkommen für sie in Kraft getreten ist, eine Dienstbescheinigung an S
 Übereinkommen noch einen Fähigkeitsausweis besitzen, der vor dem Inkrafttreten
 des Übereinkommens für diese Vertragspartei nach deren Rechtsvorschriften erteilt
 wurde, die jedoch
+
+4
+
 a)
 
 innerhalb der letzten sieben Jahre vor dem Inkrafttreten des Übereinkommens für diese Vertragspartei mindestens drei Jahre auf See die Aufgaben
@@ -244,25 +246,22 @@ b)
 
 den Nachweis erbringen, dass sie diese Aufgaben zufriedenstellend wahrgenommen haben;
 
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
+
 c)
+
+0.747.341.2
 
 unter Berücksichtigung ihres Alters zur Zeit der Antragstellung den Anforderungen der Verwaltung hinsichtlich ihrer Seediensttauglichkeit, insbesondere ihres Seh- und Hörvermögens, genügen.
 
 Im Sinne des Übereinkommens ist eine nach diesem Absatz erteilte Dienstbescheinigung einem nach dem Übereinkommen erteilten Fähigkeitsausweis gleichwertig.
-
-4
-
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
-
 Art. VIII
-
-0.747.341.2
 
 Ausnahmegenehmigung
 
 1. In aussergewöhnlichen Notlagen können Verwaltungen, wenn nach ihrer Auffassung dadurch Personen, Sachwerte und die Umwelt nicht gefährdet werden, eine
-Ausnahmegenehmigung erteilen, die es einem Seemann gestattet, auf einem
-bestimmten Schiff während einer bestimmten Zeit, höchstens aber sechs Monate,
+Ausnahmegenehmigung erteilen, die es einem Seemann gestattet, auf einem bestimmten Schiff während einer bestimmten Zeit, höchstens aber sechs Monate,
 Aufgaben wahrzunehmen, für die er keinen entsprechenden Fähigkeitsausweis
 besitzt, sofern die Verwaltung überzeugt ist, dass er ausreichend befähigt ist, um den
 freien Posten sicher wahrzunehmen; diese Genehmigung wird für den Posten eines
@@ -288,18 +287,18 @@ Gleichwertigkeit
 
 1. Das Übereinkommen hindert eine Verwaltung nicht daran, andere Lehr- und
 Ausbildungsformen einschliesslich solcher über Seefahrtzeiten und Bordorganisation beizubehalten oder einzuführen, die der technischen Entwicklung und bestimmten Schiffstypen und Fahrtgebieten besonders angepasst sind, sofern die Anforderungen an Seefahrtzeit sowie Kenntnisse und Fertigkeiten in bezug auf Navigation
-und technische Handhabung von Schiff und Ladung mindestens den Grad an Sicherheit auf See und die vorbeugende Wirkung gegen Verschmutzung gewährleisten, die
+und technische Handhabung von Schiff und Ladung mindestens den Grad an Sicher5
+
+0.747.341.2
+
+Schifffahrt
+
+heit auf See und die vorbeugende Wirkung gegen Verschmutzung gewährleisten, die
 den Vorschriften des Übereinkommens mindestens gleichwertig sind.
 2. Die Einzelheiten solcher Lehr- und Ausbildungsformen werden so bald wie
 möglich dem Generalsekretär mitgeteilt; dieser unterrichtet alle Vertragsparteien
 entsprechend.
-
-5
-
-0.747.341.2
 Art. X
-
-Schifffahrt
 
 Kontrolle
 
@@ -324,15 +323,20 @@ Anstrengungen zu unternehmen, um ein unangemessenes Fest- oder Aufhalten des
 Schiffes zu verhindern. Wird ein Schiff in unangemessener Weise fest- oder aufgehalten, so hat es Anspruch auf Ersatz des entstandenen Verlusts oder Schadens.
 5. Dieser Artikel ist so anzuwenden, dass Schiffe, die die Flagge eines Nichtvertragsstaats zu führen berechtigt sind, nicht besser behandelt werden als Schiffe, die
 die Flagge eines Vertragsstaats zu führen berechtigt sind.
+
+6
+
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
+
 Art. XI
+
+0.747.341.2
 
 Förderung der technischen Zusammenarbeit
 
 1. Die Vertragsparteien fördern in Konsultation mit der Organisation und mit ihrer
 Hilfe die Unterstützung derjenigen Vertragsparteien, die um technische Hilfe ersuchen
-
-6
-
 a)
 
 für die Ausbildung von Verwaltungs- und technischem Personal;
@@ -345,10 +349,6 @@ c)
 
 für die Bereitstellung von Ausrüstungs- und Einrichtungsgegenständen für
 die Ausbildungsstätten;
-
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
-
-0.747.341.2
 
 d)
 
@@ -363,8 +363,7 @@ vorzugsweise auf nationaler, regionaler oder unterregionaler Ebene, wodurch den
 Zielen und Zwecken des Übereinkommens unter Berücksichtigung der besonderen
 Bedürfnisse der Entwicklungsländer auf diesem Gebiet gedient wird.
 2. Die Organisation setzt ihrerseits nach Bedarf in Konsultation oder in Verbindung
-mit anderen internationalen Organisationen, insbesondere der Internationalen
-Arbeitsorganisation, ihre Bemühungen in dem obengenannten Sinne fort.
+mit anderen internationalen Organisationen, insbesondere der Internationalen Arbeitsorganisation, ihre Bemühungen in dem obengenannten Sinne fort.
 Art. XII
 
 Änderungen
@@ -373,19 +372,22 @@ Art. XII
 a)
 
 Änderungen nach Prüfung innerhalb der Organisation:
-i) Jede von einer Vertragspartei vorgeschlagene Änderung wird dem
-Generalsekretär vorgelegt, der sie spätestens sechs Monate vor der Prüfung an alle Mitglieder der Organisation, an alle Vertragsparteien und
+i) Jede von einer Vertragspartei vorgeschlagene Änderung wird dem Generalsekretär vorgelegt, der sie spätestens sechs Monate vor der Prüfung an alle Mitglieder der Organisation, an alle Vertragsparteien und
 an den Generaldirektor des Internationalen Arbeitsamts weiterleitet,
 ii) jede nach Ziffer i vorgeschlagene und weitergeleitete Änderung wird
 dem Schiffssicherheitsausschuss der Organisation zur Prüfung vorgelegt;
 iii) alle Vertragsparteien, gleichviel ob sie Mitglieder der Organisation sind
 oder nicht, sind berechtigt, an den Beratungen des Schiffssicherheitsausschusses zur Prüfung von Änderungen und zur Beschlussfassung
 darüber teilzunehmen;
-iv) Änderungen werden mit Zweidrittelmehrheit der anwesenden und
-abstimmenden Vertragsparteien in dem nach Ziffer iii erweiterten
-Schiffssicherheitsausschuss (im folgenden als «erweiterter Schiffssicherheitsausschuss» bezeichnet) beschlossen, sofern bei der Abstimmung mindestens ein Drittel der Vertragsparteien anwesend ist;
+iv) Änderungen werden mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien in dem nach Ziffer iii erweiterten Schiffssicherheitsausschuss (im folgenden als «erweiterter Schiffssicherheitsausschuss» bezeichnet) beschlossen, sofern bei der Abstimmung mindestens ein Drittel der Vertragsparteien anwesend ist;
 v) nach Ziffer iv beschlossene Änderungen werden vom Generalsekretär
 allen Vertragsparteien zur Annahme übermittelt;
+7
+
+0.747.341.2
+
+Schifffahrt
+
 vi) eine Änderung eines Artikels gilt als an dem Tag angenommen, an dem
 sie von zwei Dritteln der Vertragsparteien angenommen worden ist;
 vii) eine Änderung der Anlage gilt als angenommen
@@ -393,13 +395,6 @@ vii) eine Änderung der Anlage gilt als angenommen
 2. mit Ablauf einer anderen Frist, die mindestens ein Jahr betragen
 muss, wenn dies im Zeitpunkt der Beschlussfassung mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien
 im erweiterten Schiffssicherheitsausschuss bestimmt worden ist;
-
-7
-
-0.747.341.2
-
-Schifffahrt
-
 eine Änderung gilt jedoch als nicht angenommen, wenn innerhalb der
 festgesetzten Frist entweder mehr als ein Drittel der Vertragsparteien
 oder Vertragsparteien, deren Handelsflotten insgesamt mindestens fünfzig v. H. des Bruttoraumgehalts der Welthandelsflotte an Schiffen mit
@@ -416,10 +411,11 @@ nach dem Tag in Kraft, an dem sie als angenommen gilt. Jedoch kann
 jede Vertragspartei vor dem vorgesehenen Tag des Inkrafttretens dem
 Generalsekretär notifizieren, dass sie die Änderung während einer Frist
 von höchstens einem Jahr nach ihrem Inkrafttreten oder während einer
-längeren Frist, die mit Zweidrittelmehrheit der im erweiterten Schiffssicherheitsausschuss bei der Beschlussfassung über die Änderung
-anwesenden und abstimmenden Vertragsparteien festgesetzt wird, nicht
+längeren Frist, die mit Zweidrittelmehrheit der im erweiterten Schiffssicherheitsausschuss bei der Beschlussfassung über die Änderung anwesenden und abstimmenden Vertragsparteien festgesetzt wird, nicht
 anwenden wird.
 b)
+
+8
 
 Änderung durch eine Konferenz:
 i) Auf Antrag einer Vertragspartei, der von mindestens einem Drittel der
@@ -430,22 +426,20 @@ wird vom Generalsekretär allen Vertragsparteien zur Annahme übermittelt;
 iii) sofern die Konferenz nichts anderes beschliesst, gilt die Änderung nach
 dem Verfahren des Buchstabens a Ziffern vi und viii als angenommen
 und tritt nach dem Verfahren des Buchstabens a Ziffern vii und ix in
+
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
+
+0.747.341.2
+
 Kraft, wobei die Bezugnahmen unter diesen Ziffern auf den erweiterten
 Schiffssicherheitsausschuss als Bezugnahmen auf die Konferenz gelten.
-
 2. Jede Erklärung der Annahme einer Änderung oder des Einspruchs gegen eine
 Änderung oder jede Notifikation nach Absatz 1 Buchstabe a Ziffer ix wird dem
 Generalsekretär schriftlich mitgeteilt; dieser unterrichtet alle Vertragsparteien von
 dieser Mitteilung und vom Tag ihres Eingangs.
 3. Der Generalsekretär unterrichtet alle Vertragsparteien von jeder in Kraft tretenden Änderung sowie vom Tag ihres Inkrafttretens.
-
-8
-
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
-
 Art. XIII
-
-0.747.341.2
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
@@ -459,8 +453,7 @@ unterzeichnet;
 
 b)
 
-indem er es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
-unterzeichnet und später ratifiziert, annimmt oder genehmigt oder
+indem er es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnet und später ratifiziert, annimmt oder genehmigt oder
 
 c)
 
@@ -480,6 +473,13 @@ entweder ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet
 2. Der Generalsekretär unterrichtet alle Staaten, die das Übereinkommen unterzeichnet haben oder ihm beigetreten sind, vom Tag seines Inkrafttretens.
 3. Jede Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, die während der in Absatz 1 genannten zwölf Monate hinterlegt wird, wird beim Inkrafttreten des Übereinkommens oder drei Monate nach Hinterlegung der betreffenden
 Urkunde wirksam, je nachdem, welcher Zeitpunkt später liegt.
+
+9
+
+0.747.341.2
+
+Schifffahrt
+
 4. Jede nach dem Inkrafttreten des Übereinkommens hinterlegte Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde wird drei Monate nach dem Tag
 ihrer Hinterlegung wirksam.
@@ -491,13 +491,6 @@ Kündigung
 
 1. Jede Vertragspartei kann das Übereinkommen nach Ablauf von fünf Jahren,
 nachdem es für sie in Kraft getreten ist, jederzeit kündigen.
-
-9
-
-0.747.341.2
-
-Schifffahrt
-
 2. Die Kündigung erfolgt durch eine schriftliche Notifikation an den Generalsekretär; dieser unterrichtet alle anderen Vertragsparteien und den Generaldirektor des
 Internationalen Arbeitsamts von jeder eingegangenen Notifikation und vom Tag
 ihres Eingangs sowie vom Tag des Wirksamwerdens der Kündigung.
@@ -523,24 +516,25 @@ verbindlich ist. Amtliche Übersetzungen in arabischer und deutscher Sprache wer
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu London am 7. Juli 1978.
 (Es folgen die Unterschriften)
-
 5
 
 10
 
 SR 0.120
 
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
 
 0.747.341.2
+
 Anhang6
 
 6
 
 Der Text dieser Anlage und seiner Änderungen wird in der Amtlichen Sammlung des
 Bundesrechts nicht veröffentlicht. Separatdrucke sind beim Bundesamt für Bauten und
-Logistik, 3003 Bern oder bei der Internet-Seite: www.bundespublikationen.admin.ch
-erhältlich (siehe AS 1993 2512, 2008 187).
+Logistik, 3003 Bern oder bei der Internetseite: www.bundespublikationen.admin.ch
+erhältlich (AS 1993 2512, 2008 187).
 
 11
 
@@ -548,15 +542,14 @@ erhältlich (siehe AS 1993 2512, 2008 187).
 
 Schifffahrt
 
-Geltungsbereich am 3. Oktober 20077
+Geltungsbereich am 29. Juni 20167
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Ägypten
 Albanien
@@ -581,19 +574,19 @@ Brunei
 Bulgarien
 Chile*
 China*
-Hongkonga
-Côte d'Ivoire
-Dänemarkb *
+Hongkong a
+Macau
+Cook-Inseln
+Côte d’Ivoire
+Dänemark b *
 Färöer
 Deutschland
 Dominica
+Dominikanische Republik
+Dschibuti
 Ecuador
+El Salvador
 Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich
-Gabun
 
 22. September
 20. März
@@ -619,18 +612,18 @@ Gabun
 9. Juni
 8. Juni
 5. Juni
+18. Mai
+17. Februar
 5. Oktober
 20. Januar
 20. Januar
 28. Mai
 21. Juni
+9. Juni
+12. Oktober
 17. Mai
+29. November
 22. April
-29. August
-27. März
-27. Januar
-11. Juli
-21. Januar
 
 7
 
@@ -662,18 +655,18 @@ Inkrafttreten
 1987 B
 1981
 1997
+2005 B
+2010 B
 1987 B
 1981
 1981
 1982
 2000 B
+2016 B
+2015
 1988 B
+2012 B
 1996 B
-1995 B
-1991 B
-1984
-1980
-1982 B
 
 28. April
 1984
@@ -721,6 +714,10 @@ Inkrafttreten
 1984
 1. Juli
 1997
+18. Mai
+2005
+17. Mai
+2010
 5. Januar
 1988
 28. April
@@ -730,26 +727,22 @@ Inkrafttreten
 28. April
 1984
 21. September 2000
+9. September 2016
+12. Januar
+2016
 17. August
 1988
+1. März
+2013
 22. Juli
 1996
-29. November 1995
-27. Juni
-1991
-28. April
-1984
-28. April
-1984
-28. April
-1984
 
+AS 1988 1639, 1989 837, 1990 1772, 1991 2273, 2005 1303, 2008 187 und 2016 2553.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
-0.747.341.2
-
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
 
 Vertragsstaaten
 
@@ -757,9 +750,13 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Estland
+Fidschi
+Finnland
+Frankreich
+Gabun
 Gambia
 Georgien
 Ghana
@@ -796,13 +793,12 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Lettland
-Libanon
-Liberia
 
+29. August
+27. März
+27. Januar
+11. Juli
+21. Januar
 1. November
 19. April
 26. Januar
@@ -839,15 +835,16 @@ Liberia
 4. April
 1. Mai
 4. April
-27. Juli
-5. Dezember
-22. Mai
-20. Mai
-5. Dezember
-28. Oktober
+
+0.747.341.2
 
 Inkrafttreten
 
+1995 B
+1991 B
+1984
+1980
+1982 B
 1991 B
 1994 B
 1989 B
@@ -884,13 +881,16 @@ Inkrafttreten
 1995 B
 1985 B
 1985 B
-1992 N
-1989 B
-1998 B
-1992 B
-1994 B
-1980
 
+29. November 1995
+27. Juni
+1991
+28. April
+1984
+28. April
+1984
+28. April
+1984
 1. Februar
 1992
 19. Juli
@@ -952,18 +952,6 @@ Inkrafttreten
 1985
 4. Juli
 1985
-8. Oktober
-1991
-5. März
-1990
-22. August
-1998
-20. August
-1992
-5. März
-1995
-28. April
-1984
 13
 
 0.747.341.2
@@ -976,9 +964,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Kroatien
+Kuba
+Kuwait
+Lettland
+Libanon
+Liberia
 Libyen
 Litauen
 Luxemburg
@@ -995,33 +988,33 @@ Mexiko
 Mikronesien
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
 Neuseelandc
 Cook-Inseln
-Niue
+Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
+Niue
 Norwegen
 Oman
 Österreich
 Pakistan
-Panama
-Papua-Neuguinea
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
-Russland
-Salomoninseln
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien
+Palau
 
+27. Juli
+5. Dezember
+22. Mai
+20. Mai
+5. Dezember
+28. Oktober
 10. August
 4. Dezember
 14. Februar
@@ -1038,37 +1031,23 @@ Saudi-Arabien
 14. Juli
 11. Oktober
 26. Juni
+3. Juni
 15. November
 4. Mai
 24. Januar
 30. Juli
 30. Juli
-30. Juli
+9. März
 26. Juli
 24. Dezember
 26. Juli
-13. November
-18. Januar
-24. September
-29. Januar
-10. April
-29. Juni
-28. Oktober
-16. Juli
-22. Februar
-27. April
-30. Oktober
-11. Januar
-9. Oktober
-1. Juni
-24. Mai
-29. Oktober
-29. November
 
-14
-
-Inkrafttreten
-
+1992 N
+1989 B
+1998 B
+1992 B
+1994 B
+1980
 1983 B
 1991 B
 1991 B
@@ -1085,33 +1064,29 @@ Inkrafttreten
 1998 B
 2005 B
 2002 B
+2006 N
 1985 B
 1988 B
 2005 B
 1986 B
 1986
-1986
+2009 B
 1985 B
 1985
 1985
-1984 B
-1982
-1990 B
-1997 B
-1985 B
-1992 B
-1991 B
-1982 B
-1984 B
-1983
-1985 B
-1993 B
-1979 U
-1994 B
-1993 B
-1998 B
-1990 B
 
+8. Oktober
+1991
+5. März
+1990
+22. August
+1998
+20. August
+1992
+5. März
+1995
+28. April
+1984
 28. April
 1984
 4. März
@@ -1142,6 +1117,8 @@ Inkrafttreten
 11. Januar
 2006
 26. September 2002
+3. Juni
+2006
 15. Februar
 1986
 4. August
@@ -1152,16 +1129,43 @@ Inkrafttreten
 1986
 30. Oktober
 1986
-30. Oktober
-1986
+9. Juni
+2009
 26. Oktober
 1985
 1. Januar
 1986
 26. Oktober
 1985
+
+26. Juli
+26. Juli
+13. November
+18. Mai
+18. Januar
+24. September
+29. Januar
+10. April
+29. September
+
+1985
+1985
+1984 B
+2012 B
+1982
+1990 B
+1997 B
+1985 B
+2011 B
+
+26. Oktober
+1985
+26. Oktober
+1985
 13. Februar
 1985
+18. August
+2012
 28. April
 1984
 24. Dezember 1990
@@ -1169,6 +1173,153 @@ Inkrafttreten
 1997
 10. Juli
 1985
+29. Dezember 2011
+
+14
+
+Inkrafttreten
+
+Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen
+und den Wachdienst von Seeleuten. Internationales Übereink. von 1978
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Panama
+Papua-Neuguinea
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
+Salomoninseln
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Syrien
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
+Ukraine
+
+29. Juni
+28. Oktober
+16. Juli
+22. Februar
+27. April
+30. Oktober
+11. Januar
+9. Oktober
+1. Juni
+24. Mai
+29. Oktober
+29. November
+8. Januar
+15. Dezember
+16. Januar
+27. April
+22. August
+13. August
+1. Mai
+30. Januar
+12. November
+21. Oktober
+22. Januar
+11. Juni
+20. Mai
+28. Juni
+27. Juli
+26. Februar
+10. Dezember
+20. Juli
+27. Oktober
+19. Juni
+19. Juli
+7. Februar
+3. Februar
+19. Oktober
+8. Februar
+28. Juli
+4. Februar
+22. August
+7. Januar
+
+0.747.341.2
+
+Inkrafttreten
+
+1992 B
+1991 B
+1982 B
+1984 B
+1983
+1985 B
+1993 B
+1979 U
+1994 B
+1993 B
+1998 B
+1990 B
+1981
+1987
+1997 B
+1992 N
+1988 B
+1993 B
+1988 B
+1995 N
+1992 N
+1980 B
+1987 B
+2004 B
+2004 B
+1995 B
+1983 B
+1997 B
+2013 B
+2001 B
+1982 B
+1997 B
+1989 B
+1995 B
+1989 B
+1993 N
+1995 B
+1992 B
+2009 B
+1985 B
+1997 B
+
 29. September 1992
 28. Januar
 1992
@@ -1191,139 +1342,6 @@ Inkrafttreten
 1999
 1. März
 1991
-
-0.747.341.2
-
-Ausbildung, Fähigkeitsausweise und Wachdienst von Seeleuten
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Syrien
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Tuvalu
-Ukraine
-Ungarn
-Uruguay
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Bermudas
-Gibraltar
-Insel Man
-Kaimaninseln
-
-8. Januar
-15. Dezember
-16. Januar
-27. April
-22. August
-13. August
-1. Mai
-30. Januar
-12. November
-21. Oktober
-22. Januar
-11. Juni
-20. Mai
-28. Juni
-27. Juli
-26. Februar
-20. Juli
-27. Oktober
-19. Juni
-19. Juli
-7. Februar
-3. Februar
-19. Oktober
-8. Februar
-28. Juli
-22. August
-7. Januar
-15. Oktober
-3. August
-22. April
-13. Oktober
-15. Dezember
-1. Juli
-28. November
-30. Dezember
-27. September
-9. April
-5. April
-
-Inkrafttreten
-
-1981
-1987
-1997 B
-1992 N
-1988 B
-1993 B
-1988 B
-1995 N
-1992 N
-1980 B
-1987 B
-2004 B
-2004 B
-1995 B
-1983 B
-1997 B
-2001 B
-1982 B
-1997 B
-1989 B
-1995 B
-1989 B
-1993 N
-1995 B
-1992 B
-1985 B
-1997 B
-1985 B
-1993 B
-1991 B
-1987 B
-1983 B
-1991 B
-1980
-1988
-1995
-1985
-1991
-
 28. April
 1984
 15. März
@@ -1353,6 +1371,8 @@ Inkrafttreten
 1984
 26. Mai
 1997
+10. März
+2014
 20. Oktober
 2001
 28. April
@@ -1370,9 +1390,72 @@ Inkrafttreten
 1995
 28. Oktober
 1992
+4. Mai
+2009
 22. November 1985
 7. April
 1997
+15
+
+0.747.341.2
+
+Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Ungarn
+Uruguay
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Bermudas
+Britische Jungferninseln
+Gibraltar
+Insel Man
+Kaimaninseln
+Vietnam
+Zypern
+
+15. Oktober
+3. August
+22. April
+13. Oktober
+15. Dezember
+1. Juli
+28. November
+30. Dezember
+19. Juni
+27. September
+9. April
+5. April
+18. Dezember
+28. März
+
+Inkrafttreten
+
+1985 B
+1993 B
+1991 B
+1987 B
+1983 B
+1991 B
+1980
+1988
+2006
+1995
+1985
+1991
+1990 B
+1985 B
+
 15. Januar
 1986
 3. November 1993
@@ -1388,62 +1471,28 @@ Inkrafttreten
 1984
 1. Januar
 1989
+19. Juni
+2006
 27. September 1995
 1. Juli
 1985
 1. April
 1991
-
-15
-
-0.747.341.2
-
-Schifffahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Vietnam
-Zypern
-
-18. Dezember
-28. März
-
-*
-
-a
-
-b
-c
-
-16
-
-Inkrafttreten
-
-1990 B
-1985 B
-
 18. März
-28. Juni
-
 1991
+28. Juni
 1985
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): http://www.imo.org/Conventions/mainframe.asp?topic_id=374 eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 3. Nov. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI):
+http://www.imo.org/Conventions/mainframe.asp?topic_id=374 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Vom 3. Nov. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar.
 Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Das Übereinkommen gilt nicht für Grönland.
-Das Übereinkommen gilt nicht für Tokelau.
+b Das Übereinkommen gilt nicht für Grönland.
+c Das Übereinkommen gilt nicht für Tokelau.
+
+16

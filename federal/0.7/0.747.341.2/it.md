@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20080101-it-pdf-a.pdf"
+version: "2016-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20160629/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20160629-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,15 @@ Approvata dall’Assemblea federale il 9 marzo 19872
 Ratificata dalla Svizzera con strumento depositato il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 15 marzo 1988
 
-(Stato 1° gennaio 2008)
+(Stato 29 giugno 2016)
 
 I Contraenti di questa Convenzione,
-Desiderando promuovere la sicurezza della vita e della proprietà in mare e la protezione dell’ambiente marino stabilendo di comune accordo degli standard internazionali di addestramento, abilitazione e tenuta della guardia per i marittimi,
-Considerando che questo intento può essere raggiunto con la stipulazione di una
+desiderando promuovere la sicurezza della vita e della proprietà in mare e la protezione dell’ambiente marino stabilendo di comune accordo degli standard internazionali di addestramento, abilitazione e tenuta della guardia per i marittimi;
+considerando che questo intento può essere raggiunto con la stipulazione di una
 Convenzione Internazionale sugli Standard di Addestramento, Abilitazione e Tenuta
 della Guardia per i Marittimi,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
+
 Art. I
 
 Obbligazioni generali ai sensi della Convenzione
@@ -44,14 +45,12 @@ compiti.
 
 RU 1988 1639; FF 1986 II 541
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. b del DF del 9 marzo 1987 (RU 1988 1240)
 3
-Il testo di tale Allegato non è pubblicato nella Raccolta ufficiale delle leggi federali.
-Estratti possono essere ottenuti presso l’UFCL, Vendita di pubblicazioni federali,
-3003 Berna (vedere RU 1993 2512).
+Il testo di tale Allegato ed i suoi emendamenti non è pubblicato nella Raccolta ufficiale
+delle leggi federali. Estratti possono essere ottenuti presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna (RU 1993 2512, 2008 187).
 
 1
 
@@ -123,9 +122,7 @@ a)
 navi da guerra, ausiliarie della Marina Militare ed altre navi di proprietà o
 gestite da uno Stato od adibite solo a servizi governativi non commerciali;
 tuttavia ogni Contraente dovrà garantire, mediante l’adozione di adeguate
-misure che non danneggino le operazioni e le possibilità operative di tali
-navi possedute o gestite dallo stesso, che il personale in servizio su tali navi
-risponda ai requisiti della Convenzione per quanto sia ragionevole e fattibile;
+misure che non danneggino le operazioni e le possibilità operative di tali navi possedute o gestite dallo stesso, che il personale in servizio su tali navi risponda ai requisiti della Convenzione per quanto sia ragionevole e fattibile;
 
 b)
 
@@ -142,7 +139,8 @@ barche di legno di costruzione primitiva.
 Dopo il 22 maggio 1982, l’Organizzazione porta il nome d’«Organizzazione Marittima
 Internazionale».
 
-Addestramento, abilitazione e tenuta della guardia i marittimi
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
 
 Art. IV
 
@@ -183,8 +181,7 @@ i marittimi a cui non si riferisce questa Convenzione;
 
 b)
 
-i marittimi a cui si riferisce questa Convenzione per quanto riguarda gli
-argomenti per cui essa non sia stata espressamente stipulata.
+i marittimi a cui si riferisce questa Convenzione per quanto riguarda gli argomenti per cui essa non sia stata espressamente stipulata.
 
 2. Tuttavia nella misura in cui tali trattati, convenzioni o accordi contrastino con le
 disposizioni della Convenzione, i Contraenti dovranno rivedere gli impegni sottoscritti in tali trattati, convenzioni o accordi con lo scopo di assicurare che non ci sia
@@ -212,7 +209,7 @@ Navigazione
 2. I Certificati per i comandanti e gli ufficiali, rilasciati in conformità con questo
 Articolo, dovranno essere convalidati dall’Amministrazione che li ha rilasciati nella
 forma prescritta dalla Regola I/2 dell’Allegato. Se la lingua usata non è quella inglese, la convalida dovrà includere una traduzione in questa lingua.
-Arti. VII
+Art. VII
 
 Disposizioni transitorie
 
@@ -259,7 +256,8 @@ cui egli non possiede un adeguato certificato, purché la persona a cui è rilas
 
 4
 
-Addestramento, abilitazione e tenuta della guardia i marittimi
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
 
 0.747.341.2
 
@@ -306,16 +304,18 @@ certificato od un’appropriata dispensa. Tali certificati dovranno essere accet
 meno che non vi siano fondati motivi per ritenere che un certificato sia stato ottenuto
 in modo fraudolento o che il possessore del certificato non sia la persona a cui il
 certificato sia stato rilasciato in origine.
-2. Nel caso in cui si riscontri qualsiasi carenza ai sensi del paragrafo 1 od ai sensi
-delle procedure specificate nella Regola I/4 – «Procedure di controllo», il funziona5
+
+5
 
 0.747.341.2
 
 Navigazione
 
-rio che effettuerà l’ispezione ne dovrà informare all’istante, per iscritto, il comandante della nave ed il Console o, in sua assenza, la più vicina rappresentanza diplomatica o l’autorità marittima dello Stato di cui la nave è autorizzata a battere bandiera affinché possano essere intraprese le azioni del caso. In tale notifica dovranno
-essere specificati i particolari delle carenze riscontrate ed i motivi per cui il Contraente determina che queste carenze possano essere un pericolo per le persone, la
-proprietà e l’ambiente.
+2. Nel caso in cui si riscontri qualsiasi carenza ai sensi del paragrafo 1 od ai sensi
+delle procedure specificate nella Regola I/4 – «Procedure di controllo», il funzionario che effettuerà l’ispezione ne dovrà informare all’istante, per iscritto, il comandante della nave ed il Console o, in sua assenza, la più vicina rappresentanza diplomatica o l’autorità marittima dello Stato di cui la nave è autorizzata a battere
+bandiera affinché possano essere intraprese le azioni del caso. In tale notifica dovranno essere specificati i particolari delle carenze riscontrate ed i motivi per cui il
+Contraente determina che queste carenze possano essere un pericolo per le persone,
+la proprietà e l’ambiente.
 3. Nell’esercizio dell’ispezione di cui al paragrafo 1 se, prendendo in considerazione la dimensione ed il tipo di nave e la lunghezza e la natura del viaggio, le carenze
 a cui si fa riferimento nel paragrafo 3 della Regola I/4 non sono eliminate e si è
 determinato che questo fatto possa mettere in pericolo le persone, la proprietà o
@@ -361,17 +361,18 @@ dei marittimi;
 
 preferibilmente su base nazionale, sub-regionale o regionale per assecondare i propositi e gli intendimenti della Convenzione, tenendo in considerazione i bisogni
 particolari dei Paesi in sviluppo a questo riguardo.
-2. Dal canto suo, l’Organizzazione perseguirà detti sforzi, nel modo appropriato, in
-consultazione od associazione con altre organizzazioni internazionali, in modo
-particolare con l’Organizzazione Internazionale del Lavoro.
 
 6
 
-Addestramento, abilitazione e tenuta della guardia i marittimi
-
-Art. XII
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
 
 0.747.341.2
+
+2. Dal canto suo, l’Organizzazione perseguirà detti sforzi, nel modo appropriato, in
+consultazione od associazione con altre organizzazioni internazionali, in modo
+particolare con l’Organizzazione Internazionale del Lavoro.
+Art. XII
 
 Emendamenti
 
@@ -386,8 +387,7 @@ dell’Organizzazione Internazionale del Lavoro almeno 6 mesi prima
 che venga preso in esame;
 ii) qualunque emendamento così proposto e fatto circolare sarà portato
 all’esame del Comitato per la Sicurezza Marittima dell’Organizzazione;
-iii) i Contraenti, membri e non membri dell’Organizzazione, avranno il
-diritto di partecipare ai dibattiti del Comitato per la Sicurezza Marittima
+iii) i Contraenti, membri e non membri dell’Organizzazione, avranno il diritto di partecipare ai dibattiti del Comitato per la Sicurezza Marittima
 per l’esame e l’adozione degli emendamenti;
 iv) gli emendamenti dovranno avere il voto favorevole della maggioranza
 dei due terzi dei Contraenti presenti e votanti nel Comitato per la Sicurezza Marittima allargato come stabilito nel sottoparagrafo a) iii) (qui di
@@ -402,9 +402,8 @@ vii) un emendamento all’Allegato sarà ritenuto accettato:
 1. allo scadere di due anni dalla data in cui è stato comunicato ai
 Contraenti per l’accettazione; o
 2. allo scadere di un periodo diverso, che non potrà essere inferiore
-ad 1 anno, se è stato stabilito in tal senso al momento del voto
-favorevole della maggioranza dei due terzi dei Contraenti presenti
-e votanti nel Comitato per la Sicurezza Marittima allargato;
+ad 1 anno, se è stato stabilito in tal senso al momento del voto favorevole della maggioranza dei due terzi dei Contraenti presenti e
+votanti nel Comitato per la Sicurezza Marittima allargato;
 tuttavia gli emendamenti saranno ritenuti non accettati se nel periodo
 prescritto più di un terzo dei Contraenti o Contraenti la cui flotta mercantile congiunta costituisca non meno del 50 % del tonnellaggio lordo
 della Marina Mercantile mondiale di navi da 100 o più tonnellate di
@@ -412,17 +411,17 @@ stazza lorda, notificheranno al Segretario Generale che essi si oppongono all’
 viii) un emendamento ad un Articolo entrerà in vigore, per quanto riguarda
 quei Contraenti che lo hanno accettato, sei mesi dopo la data in cui è
 giudicato che è stato accettato, o, per quanto riguarda ogni Contraente
-che lo accetti dopo quella data, 6 mesi dopo la data di accettazione da
-parte di quel Contraente;
-ix) un emendamento all’Allegato entrerà in vigore per tutti i Contraenti,
-eccezione fatta per quelli che lo hanno respinto come da sottoparagrafo
-a) vii) e che non hanno ritirato tale opposizione, 6 mesi dopo la data in
 7
 
 0.747.341.2
 
 Navigazione
 
+che lo accetti dopo quella data, 6 mesi dopo la data di accettazione da
+parte di quel Contraente;
+ix) un emendamento all’Allegato entrerà in vigore per tutti i Contraenti,
+eccezione fatta per quelli che lo hanno respinto come da sottoparagrafo
+a) vii) e che non hanno ritirato tale opposizione, 6 mesi dopo la data in
 cui è ritenuto che sia stato accettato. Prima della data fissata per
 l’entrata in vigore, qualsiasi Contraente potrà dare comunicazione al
 Segretario Generale che egli si asterrà dal mettere in esecuzione
@@ -434,16 +433,13 @@ b)
 
 emendamento mediante una conferenza:
 i) su richiesta di un Contraente sulla quale siano d’accordo almeno un terzo dei Contraenti, l’Organizzazione convocherà, in collaborazione o
-dopo consultazione con il Direttore Generale dell’Organizzazione
-Internazionale del Lavoro, una conferenza dei Contraenti per esaminare
+dopo consultazione con il Direttore Generale dell’Organizzazione Internazionale del Lavoro, una conferenza dei Contraenti per esaminare
 gli emendamenti alla Convenzione;
 ii) ogni emendamento adottato da tale conferenza dalla maggioranza dei
 due terzi dei Contraenti presenti e votanti dovrà essere comunicato, a
 cura del Segretario Generale, a tutti i Contraenti per l’accettazione;
 iii) salvo che la Conferenza decida altrimenti, l’emendamento sarà ritenuto
-approvato ed entrerà in vigore in conformità con le procedure specificate nei sottoparagrafi a) vi) e a) viii) o sottoparagrafi a) vii) e a) ix)
-rispettivamente, a condizione che ogni riferimento al Comitato per la
-Sicurezza Marittima allargato significhi riferimento alla conferenza.
+approvato ed entrerà in vigore in conformità con le procedure specificate nei sottoparagrafi a) vi) e a) viii) o sottoparagrafi a) vii) e a) ix) rispettivamente, a condizione che ogni riferimento al Comitato per la Sicurezza Marittima allargato significhi riferimento alla conferenza.
 
 2. Qualsiasi dichiarazione di accettazione o di obiezione ad un emendamento, o
 qualsiasi comunicazione data come da paragrafo 1) lettera a) ix), dovrà essere presentata per iscritto al Segretario Generale che informerà tutti i Contraenti di tale
@@ -457,6 +453,9 @@ Firma, ratifica, accettazione, approvazione e adesione
 
 1. La Convenzione resterà aperta per la firma nella Sede dell’Organizzazione del
 1° dicembre 1978 fino al 30 novembre 1979 ed in seguito resterà aperta per l’adesione. Qualunque Stato può diventare un Contraente mediante:
+
+8
+
 a)
 
 firma senza riserva per quanto riguarda la ratifica, l’accettazione o l’approvazione; o
@@ -466,19 +465,17 @@ b)
 firma soggetta a ratifica, accettazione od approvazione, seguita da ratifica,
 accettazione od approvazione;
 
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
+
 c)
+
+0.747.341.2
 
 adesione.
 
 2. La ratifica, l’accettazione, l’approvazione saranno effettuate mediante il deposito
 di uno strumento a quell’effetto presso il Segretario Generale.
-
-8
-
-Addestramento, abilitazione e tenuta della guardia i marittimi
-
-0.747.341.2
-
 3. Il Segretario Generale informerà tutti gli Stati che hanno firmato la Convenzione,
 o che hanno aderito ad essa, ed il Direttore Generale dell’Organizzazione Internazionale del Lavoro di ogni firma o del deposito di qualsiasi strumento di ratifica,
 accettazione, approvazione o adesione e della data del suo deposito.
@@ -511,20 +508,19 @@ della sua ricevuta come pure della data in cui tale denuncia entrerà in vigore.
 3. Una denuncia entrerà in vigore 12 mesi dopo il ricevimento della notifica della
 denuncia da parte del Segretario Generale o dopo qualsiasi periodo più lungo che
 potrà essere indicato nella notifica.
+
+9
+
+0.747.341.2
 Art. XVI
+
+Navigazione
 
 Deposito e registrazione
 
 1. La Convenzione sarà depositata presso il Segretario Generale che ne trasmetterà
 copie conformi autenticate a tutti gli Stati che hanno firmato la Convenzione o che vi
 hanno aderito.
-
-9
-
-0.747.341.2
-
-Navigazione
-
 2. Non appena la Convenzione entrerà in vigore, il Segretario Generale ne trasmetterà il testo al Segretario Generale delle Nazioni Unite per la registrazione e la
 pubblicazione, come da Articolo 102 dello Statuto delle Nazioni Unite5.
 Art. XVII
@@ -544,18 +540,19 @@ settantotto.
 
 10
 
-SR 0.120
+RS 0.120
 
-Addestramento, abilitazione e tenuta della guardia i marittimi
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
 
 0.747.341.2
+
 Allegato6
 
 6
 
-Il testo del presente All. ed i suoi emendamenti, non è pubblicato nella RU (vedi RU 1993
-2512, 2008 187). Estratti possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica, 3003 Berna, o consultati su
-Internet all’indirizzo www.pubblicazionifederali.admin.ch
+Il testo del presente Allegato ed i suoi emendamenti, non è pubblicato nella RU (RU 1993
+2512, 2008 187). Estratti possono essere ottenuti presso l’UFCL, Vendita di pubblicazioni federali, o consultati sul sito Internet: www.pubblicazionifederali.admin.ch
 
 11
 
@@ -563,7 +560,7 @@ Internet all’indirizzo www.pubblicazionifederali.admin.ch
 
 Navigazione
 
-Campo d'applicazione il 3 ottobre 20077
+Campo d’applicazione il 29 giugno 20167
 Stati partecipanti
 
 Ratifica
@@ -602,14 +599,15 @@ Capo Verde
 Ceca, Repubblica
 Cile*
 Cina*
-Hong Konga
+Hong Kong a
+Macao
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Cook, Isole
 Corea (Nord)
-Corea (Sud)
 
 20 marzo
 2002 A
@@ -660,6 +658,8 @@ Corea (Sud)
 1981
 5 giugno
 1997
+18 maggio
+2005 A
 28 marzo
 1985 A
 27 luglio
@@ -669,9 +669,9 @@ Corea (Sud)
 2002 A
 4 aprile
 1995 A
+17 febbraio
+2010 A
 1° maggio
-1985 A
-4 aprile
 1985 A
 
 20 giugno
@@ -702,20 +702,18 @@ Corea (Sud)
 9 settembre
 28 aprile
 1° luglio
+18 maggio
 28 giugno
 28 aprile
 22 febbraio
 7 novembre
 4 luglio
+17 maggio
 1° agosto
-4 luglio
 
 7
 
 12
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2002
 1989
@@ -745,15 +743,21 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1987
 1984
 1997
+2005
 1985
 1984
 2001
 2002
 1995
-1985
+2010
 1985
 
-Addestramento, abilitazione e tenuta della guardia i marittimi
+RU 1988 1639, 1989 837, 1990 1772, 1991 2273, 2005 1303, 2008 187 e 2016 2553.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
 
 0.747.341.2
 
@@ -768,14 +772,17 @@ di ratificazione (F)
 
 Entrata in vigore
 
-Côte d'Ivoire
+Corea (Sud)
+Costa d’Avorio
 Croazia
 Cuba
 Danimarca* b
-Isole Faeröer
+Faeröer, Isole
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
@@ -791,6 +798,7 @@ Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
@@ -805,10 +813,9 @@ Indonesia
 Iran
 Iraq
 Irlanda
-Islanda
-Isole Marshall
-Israele
 
+4 aprile
+1985 A
 5 ottobre
 1987 A
 27 luglio
@@ -820,9 +827,12 @@ Israele
 1981
 21 giugno
 2000 A
+9 giugno
+2016 A
 17 maggio
 1988 A
 22 settembre 1980 A
+29 novembre 2012 A
 15 dicembre 1983 A
 22 aprile
 1996 A
@@ -851,6 +861,8 @@ Israele
 1987 A
 27 maggio
 1982 A
+12 ottobre
+2015
 17 maggio
 2000 A
 22 marzo
@@ -873,13 +885,9 @@ Israele
 1996 A
 10 dicembre 2001 A
 11 settembre 1984
-21 marzo
-1995 A
-25 aprile
-1989 A
-16 gennaio
-1986 A
 
+4 luglio
+1985
 5 gennaio
 1988
 8 ottobre
@@ -891,10 +899,13 @@ Israele
 28 aprile
 1984
 21 settembre 2000
+9 settembre 2016
 17 agosto
 1988
 28 aprile
 1984
+1° marzo
+2013
 28 aprile
 1984
 22 luglio
@@ -923,6 +934,8 @@ Israele
 1987
 28 aprile
 1984
+12 gennaio
+2016
 17 agosto
 2000
 28 aprile
@@ -946,13 +959,6 @@ Israele
 10 marzo
 2002
 11 dicembre 1984
-21 giugno
-1995
-25 luglio
-1989
-16 aprile
-1986
-
 13
 
 0.747.341.2
@@ -968,6 +974,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Islanda
+Israele
 Italia
 Kazakstan
 Kenya
@@ -985,30 +993,32 @@ Malaysia
 Maldive
 Malta
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
 Micronesia
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
+Nicaragua
 Nigeria
-Norvegia
-Nuova Zelandac
-Isole Cook
 Niue
+Norvegia
+Nuova Zelanda c
+Cook, Isole
 Oman
 Paesi Bassi*
-Antille olandesi
 Aruba
-Pakistan
-Panama
-Papua Nuova Guinea
-Perù
-Polonia
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 
+21 marzo
+16 gennaio
 26 agosto
 7 marzo
 15 dicembre
@@ -1026,34 +1036,27 @@ Polonia
 22 gennaio
 21 giugno
 22 luglio
+25 aprile
 17 novembre
 4 luglio
 2 febbraio
 14 luglio
 11 ottobre
 26 giugno
+3 giugno
 15 novembre
 4 maggio
 24 gennaio
+9 marzo
 13 novembre
+18 maggio
 18 gennaio
 30 luglio
 30 luglio
-30 luglio
 24 settembre
-26 luglio
-26 luglio
-24 dicembre
-10 aprile
-29 giugno
-28 ottobre
-16 luglio
-27 aprile
 
-14
-
-Entrata in vigore
-
+1995 A
+1986 A
 1987 A
 1994 A
 1992 A
@@ -1071,30 +1074,27 @@ Entrata in vigore
 1987 A
 1991 A
 1997 A
+1989 A
 1995 A
 1991 A
 1982 A
 1998 A
 2005 A
 2002 A
+2006 S
 1985 A
 1988 A
 2005 A
+2009 A
 1984 A
+2012 A
 1982
 1986 A
 1986
-1986
 1990 A
-1985 A
-1985
-1985
-1985 A
-1992 A
-1991 A
-1982 A
-1983
 
+21 giugno
+16 aprile
 26 novembre
 7 giugno
 15 marzo
@@ -1112,30 +1112,27 @@ Entrata in vigore
 22 aprile
 21 settembre
 22 ottobre
+25 luglio
 17 febbraio
 4 ottobre
 28 aprile
 14 ottobre
 11 gennaio
 26 settembre
+3 giugno
 15 febbraio
 4 agosto
 24 aprile
+9 giugno
 13 febbraio
+18 agosto
 28 aprile
-30 ottobre
 30 ottobre
 30 ottobre
 24 dicembre
-26 ottobre
-26 ottobre
-1° gennaio
-10 luglio
-29 settembre
-28 gennaio
-28 aprile
-28 aprile
 
+1995
+1986
 1987
 1994
 1993
@@ -1153,31 +1150,51 @@ Entrata in vigore
 1987
 1991
 1997
+1989
 1996
 1991
 1984
 1998
 2006
 2002
+2006
 1986
 1988
 2005
+2009
 1985
+2012
 1984
-1986
 1986
 1986
 1990
+
+24 dicembre
+26 luglio
+
 1985
 1985
+
+1° gennaio
+26 ottobre
+
 1986
 1985
-1992
-1992
-1984
-1984
 
-Addestramento, abilitazione e tenuta della guardia i marittimi
+26 luglio
+
+1985
+
+26 ottobre
+
+1985
+
+14
+
+Entrata in vigore
+
+Standard di addestramento, abilitazione e tenuta della guardia
+per i marittimi. Conv. internazionale
 
 Stati partecipanti
 
@@ -1188,13 +1205,21 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Sint Maarten
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Perù
+Polonia
 Portogallo
 Qatar
 Regno Unito
 Bermuda
+Cayiman, Isole
 Gibilterra
-Isola di Man
-Isole Caimane
+Man, Isola di
+Vergini Britanniche, Isole
 Romania
 Russia
 Saint Kitts e Nevis
@@ -1216,26 +1241,27 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
 Tanzania
 Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Tuvalu
-Ucraina
-Ungheria
 
+26 luglio
+10 aprile
+29 settembre
+29 giugno
+28 ottobre
+16 luglio
+27 aprile
 30 ottobre
 29 maggio
 28 novembre
 30 dicembre
+5 aprile
 27 settembre
 9 aprile
-5 aprile
+19 giugno
 11 gennaio
 9 ottobre
 11 giugno
@@ -1257,30 +1283,31 @@ Ungheria
 1° luglio
 27 luglio
 26 febbraio
+10 dicembre
 8 gennaio
 15 dicembre
 27 ottobre
 19 giugno
-19 luglio
-7 febbraio
-3 febbraio
-8 febbraio
-28 luglio
-22 agosto
-7 gennaio
-15 ottobre
 
 0.747.341.2
 
 Entrata in vigore
 
+1985
+1985 A
+2011 A
+1992 A
+1991 A
+1982 A
+1983
 1985 A
 2002 A
 1980
 1988
+1991
 1995
 1985
-1991
+2006
 1993 A
 1979 F
 2004 A
@@ -1302,26 +1329,27 @@ Entrata in vigore
 1991 A
 1983 A
 1997 A
+2013 A
 1981
 1987
 1982 A
 1997 A
-1989 A
-1995 A
-1989 A
-1995 A
-1992 A
-1985 A
-1997 A
-1985 A
 
+26 ottobre
+10 luglio
+29 dicembre
+29 settembre
+28 gennaio
+28 aprile
+28 aprile
 30 gennaio
 29 agosto
 28 aprile
 1° gennaio
+1° aprile
 27 settembre
 1° luglio
-1° aprile
+19 giugno
 11 aprile
 28 aprile
 11 giugno
@@ -1343,26 +1371,27 @@ Entrata in vigore
 1° ottobre
 28 aprile
 26 maggio
+10 marzo
 28 aprile
 15 marzo
 28 aprile
 19 settembre
-19 ottobre
-7 maggio
-3 maggio
-8 maggio
-28 ottobre
-22 novembre
-7 aprile
-15 gennaio
 
+1985
+1985
+2011
+1992
+1992
+1984
+1984
 1986
 2002
 1984
 1989
+1991
 1995
 1985
-1991
+2006
 1993
 1984
 2004
@@ -1384,19 +1413,11 @@ Entrata in vigore
 1991
 1984
 1997
+2014
 1984
 1988
 1984
 1997
-1989
-1995
-1989
-1995
-1992
-1985
-1997
-1986
-
 15
 
 0.747.341.2
@@ -1412,12 +1433,30 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Ungheria
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
 Yemen
 
+19 luglio
+7 febbraio
+3 febbraio
+8 febbraio
+28 luglio
+4 febbraio
+22 agosto
+7 gennaio
+15 ottobre
 3 agosto
 22 aprile
 13 ottobre
@@ -1426,18 +1465,45 @@ Yemen
 
 Entrata in vigore
 
+1989 A
+1995 A
+1989 A
+1995 A
+1992 A
+2009 A
+1985 A
+1997 A
+1985 A
 1993 A
 1991 A
 1987 A
 1990 A
 2005 A
 
+19 ottobre
+7 maggio
+3 maggio
+8 maggio
+28 ottobre
+4 maggio
+22 novembre
+7 aprile
+15 gennaio
 3 novembre
 22 luglio
 13 gennaio
 18 marzo
 14 maggio
 
+1989
+1995
+1989
+1995
+1992
+2009
+1985
+1997
+1986
 1993
 1991
 1988
@@ -1447,10 +1513,11 @@ Entrata in vigore
 * Riserve e dicharazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU I testi inglesi possono essere
 consultati sul sito internet dell’Organizzazione internazionale per la navigazione marittima
-(IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=374 oppure ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Dal 3 nov. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una
-Regione amministrativa speciale della Cina. In virtù della dichiarazione cinese del
+(IMO): www.imo.org/Conventions/mainframe.asp?topic_id=374 oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
+a Dal 3 nov. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata
+una Regione amministrativa speciale della Cina. In virtù della dichiarazione cinese del
 5 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong.
 b La Conv. non vale per Groenlandia.
 c La Conv. non vale per Tokelau.

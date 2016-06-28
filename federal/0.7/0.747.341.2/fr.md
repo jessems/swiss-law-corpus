@@ -4,12 +4,13 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20080101-fr-pdf-a.pdf"
+version: "2016-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20160629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20160629-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.341.2
+
 Texte original
 
 Convention internationale de 1978
@@ -20,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 19871
 Instrument de ratification déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 1er janvier 2008)
+(Etat le 29 juin 2016)
 
 Les Parties à la présente Convention,
 désireuses d’améliorer la sauvegarde de la vie humaine et des biens en mer et la
@@ -28,6 +29,7 @@ protection du milieu marin en établissant d’un commun accord des normes inter
 considérant que le meilleur moyen d’atteindre ce but est de conclure une convention
 internationale sur les normes de formation des gens de mer, de délivrance des brevets et de veille,
 sont convenues de ce qui suit:
+
 Art. I
 
 Obligations générales découlant de la Convention
@@ -77,8 +79,7 @@ le terme «breveté» signifie ayant obtenu un brevet dans les conditions requis
 
 e)
 
-le terme «Organisation» désigne l’Organisation intergouvernementale
-consultative de la navigation maritime2 (OMCI);
+le terme «Organisation» désigne l’Organisation intergouvernementale consultative de la navigation maritime2 (OMCI);
 
 f)
 
@@ -137,7 +138,8 @@ des navires en bois de construction primitive.
 Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime
 Internationale».
 
-Formation des gens de mer, délivrance des brevets et veille
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
 
 Art. IV
 
@@ -149,8 +151,7 @@ Communication de renseignements
 a)
 
 le texte des lois, décrets, ordres, règlements et instruments promulgués sur
-les différentes questions qui entrent dans le champ d’application de la
-Convention;
+les différentes questions qui entrent dans le champ d’application de la Convention;
 
 b)
 
@@ -254,7 +255,8 @@ ont prouvé à l’Administration leur aptitude physique, notamment en ce qui
 concerne leur acuité visuelle et auditive, compte tenu de leur âge au moment
 où ils présentent leur demande.
 
-Formation des gens de mer, délivrance des brevets et veille
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
 
 0.747.341.2
 
@@ -269,10 +271,12 @@ estiment qu’il n’en découle aucun danger pour les personnes, les biens ou
 l’environnement, délivrer une dispense afin de permettre à un marin donné de servir
 à bord d’un navire donné pendant une période donnée ne dépassant pas six mois
 dans des fonctions pour lesquelles il ne détient pas le brevet approprié, à condition
-d’être convaincues que le titulaire de la dispense possède des qualifications suffisantes pour occuper le poste vacant d’une manière offrant toute sécurité. Cette dispense
-n’est accordée pour le poste d’officier radioélectricien ou d’opérateur radiotéléphoniste que dans les circonstances prévues par les dispositions pertinentes des Règlements des radiocommunications. Toutefois, une dispense ne doit pas être accordée
-pour les fonctions de capitaine ou de chef mécanicien, sauf en cas de force majeure
-et seulement pendant une période aussi courte que possible.
+d’être convaincues que le titulaire de la dispense possède des qualifications suffisantes pour occuper le poste vacant d’une manière offrant toute sécurité. Cette
+dispense n’est accordée pour le poste d’officier radioélectricien ou d’opérateur
+radiotéléphoniste que dans les circonstances prévues par les dispositions pertinentes
+des Règlements des radiocommunications. Toutefois, une dispense ne doit pas être
+accordée pour les fonctions de capitaine ou de chef mécanicien, sauf en cas de force
+majeure et seulement pendant une période aussi courte que possible.
 2. Toute dispense accordée pour un poste ne doit l’être qu’à une personne possédant
 le brevet requis pour occuper le poste immédiatement au-dessous. Lorsque, pour le
 poste au-dessous, aucun brevet n’est requis au titre de la Convention, une dispense
@@ -283,7 +287,8 @@ pas de brevet approprié, à passer un test accepté par l’Administration pour
 Administrations doivent s’assurer que le poste en question sera occupé dès que
 possible par le titulaire d’un brevet approprié.
 3. Les Parties envoient au Secrétaire général, dès que possible après le 1er janvier de
-chaque année, un rapport donnant des renseignements sur le nombre total de dispenses délivrées pendant l’année à des navires de mer au titre de chacune des fonctions pour lesquelles un brevet est requis, ainsi que des renseignements sur le nombre de ces navires ayant une jauge brute supérieure et inférieure à 1600 tonneaux.
+chaque année, un rapport donnant des renseignements sur le nombre total de dispenses délivrées pendant l’année à des navires de mer au titre de chacune des fonctions pour lesquelles un brevet est requis, ainsi que des renseignements sur le
+nombre de ces navires ayant une jauge brute supérieure et inférieure à 1600 tonneaux.
 Art. IX
 
 Equivalences
@@ -296,15 +301,16 @@ condition que le niveau du service en mer, des connaissances et de l’efficacit
 en matière de navigation et de maniement technique du navire et de la cargaison
 assure un degré de sécurité en mer et ait des effets, en ce qui concerne la prévention
 de la pollution, au moins équivalents à ceux des prescriptions de la Convention.
-2. Des détails sur ces méthodes sont communiqués dès que possible au Secrétaire
-général qui renseigne toutes les Parties à ce sujet.
 
 5
 
 0.747.341.2
-Art. X
 
 Navigation
+
+2. Des détails sur ces méthodes sont communiqués dès que possible au Secrétaire
+général qui renseigne toutes les Parties à ce sujet.
+Art. X
 
 Contrôle
 
@@ -354,6 +360,11 @@ b)
 
 créer des établissements pour la formation des gens de mer;
 
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
+
+0.747.341.2
+
 c)
 
 se procurer des équipements et des installations pour les établissements de
@@ -364,11 +375,7 @@ d)
 mettre au point des programmes de formation appropriés, comprenant une
 formation pratique à bord de navires de mer; et
 
-Formation des gens de mer, délivrance des brevets et veille
-
 e)
-
-0.747.341.2
 
 faciliter l’adoption d’autres mesures et dispositions susceptibles d’améliorer
 les qualifications des gens de mer;
@@ -407,10 +414,6 @@ vii) un amendement à l’Annexe est réputé avoir été accepté:
 laquelle il est communiqué aux Parties pour acceptation; ou
 2. à l’expiration de toute autre période, qui ne pourra toutefois être
 inférieure à un an, s’il en est décidé ainsi au moment de son adoption par une majorité des deux tiers des Parties présentes et votantes au sein du Comité de la sécurité maritime élargi;
-toutefois, l’amendement est réputé ne pas avoir été accepté si, pendant
-la période ainsi spécifiée, plus d’un tiers des Parties, ou des Parties dont
-les flottes marchandes représentent au total 50 p. 100 au moins du tonnage brut de la flotte mondiale des navires de commerce d’une jauge
-brute égale ou supérieure à 100 tonneaux, notifient au Secrétaire général qu’elles élèvent une objection contre cet amendement;
 
 7
 
@@ -418,6 +421,10 @@ brute égale ou supérieure à 100 tonneaux, notifient au Secrétaire général 
 
 Navigation
 
+toutefois, l’amendement est réputé ne pas avoir été accepté si, pendant
+la période ainsi spécifiée, plus d’un tiers des Parties, ou des Parties dont
+les flottes marchandes représentent au total 50 p. 100 au moins du tonnage brut de la flotte mondiale des navires de commerce d’une jauge
+brute égale ou supérieure à 100 tonneaux, notifient au Secrétaire général qu’elles élèvent une objection contre cet amendement;
 viii) un amendement à un article entre en vigueur, à l’égard des Parties qui
 l’ont accepté, six mois après la date à laquelle il est réputé avoir été
 accepté, et il entre en vigueur, à l’égard de chaque Partie qui l’accepte
@@ -428,8 +435,8 @@ objection, six mois après la date à laquelle il est réputé avoir été accep
 Partie peut notifier au Secrétaire général qu’elle se dispense de donner
 effet à l’amendement pendant une période qui ne dépasse pas un an à
 compter de la date de son entrée en vigueur, ou pendant une période
-plus longue si la majorité des deux tiers des Parties présentes et votantes au sein du Comité de la sécurité maritime élargi en décide ainsi au
-moment de l’adoption de l’amendement;
+plus longue si la majorité des deux tiers des Parties présentes et votantes au sein du Comité de la sécurité maritime élargi en décide ainsi
+au moment de l’adoption de l’amendement;
 b)
 
 amendement par une conférence:
@@ -442,30 +449,29 @@ tiers des Parties présentes et votantes est communiqué par le Secrétaire
 général à toutes les Parties aux fins d’acceptation;
 iii) à moins que la conférence n’en décide autrement, l’amendement est
 réputé avoir été accepté et entre en vigueur selon les procédures prévues
-respectivement aux al. a) vi) et a) viii) ou aux al. a) vii) et a) ix), à
-condition que les références au Comité de la sécurité maritime élargi
-contenues dans ces alinéas soient considérées comme des références à
-la conférence.
+respectivement aux al. a) vi) et a) viii) ou aux al. a) vii) et a) ix), à condition que les références au Comité de la sécurité maritime élargi contenues dans ces alinéas soient considérées comme des références à la
+conférence.
 
 2. Toute déclaration d’acceptation ou d’objection relative à un amendement ou toute
 notification communiquée en vertu de l’al. a) ix) du par. 1) doivent être adressées
 par écrit au Secrétaire général. Celui-ci informe toutes les Parties de cette communication et de la date à laquelle il l’a reçue.
 3. Le Secrétaire général informe toutes les Parties de tout amendement qui entre en
 vigueur, ainsi que la date à laquelle cet amendement entre en vigueur.
+
+8
+
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
+
 Art. XIII
+
+0.747.341.2
 
 Signature, ratification, acceptation, approbation et adhésion
 
 1. La Convention reste ouverte à la signature, au siège de l’Organisation du
 1er décembre 1978 au 30 novembre 1979, et reste ensuite ouverte à l’adhésion. Tout
 Etat peut devenir Partie par:
-
-8
-
-Formation des gens de mer, délivrance des brevets et veille
-
-0.747.341.2
-
 a)
 
 signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
@@ -515,16 +521,15 @@ Dénonciation
 1. La Convention peut être dénoncée par l’une quelconque des Parties à tout
 moment après l’expiration d’une période de cinq ans à compter de la date à laquelle
 la Convention est entrée en vigueur pour cette Partie.
-2. La dénonciation s’effectue au moyen d’une notification écrite adressée au Secrétaire général, qui communique la teneur et la date de réception de cette notification
-ainsi que la date à laquelle la dénonciation prend effet à toutes les autres Parties et au
-Directeur général du Bureau international du travail.
-
 9
 
 0.747.341.2
 
 Navigation
 
+2. La dénonciation s’effectue au moyen d’une notification écrite adressée au Secrétaire général, qui communique la teneur et la date de réception de cette notification
+ainsi que la date à laquelle la dénonciation prend effet à toutes les autres Parties et au
+Directeur général du Bureau international du travail.
 3. La dénonciation prend effet douze mois après la date à laquelle le Secrétaire
 général en a reçu notification, ou à l’expiration de tout autre délai plus important
 énoncé dans la notification.
@@ -556,17 +561,18 @@ Fait à Londres ce sept juillet mil neuf cent soixante-dix-huit.
 
 RS 0.120
 
-Formation des gens de mer, délivrance des brevets et veille
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
 
 0.747.341.2
+
 Annexe4
 
 4
 
-Le texte de cette annexe et des amendements cités n’est pas publié au RO. Voir
-RO 1993 2512, 2008 187. On peut en obtenir des exemplaires tirés à part auprès de
-l’Office fédéral de la construction et de la logistique, 3003 Berne ou à son site internet:
-www.bundespublikationen.admin.ch.
+Cette annexe et les amendements cités n’est pas publié au RO (RO 1993 2512, 2008 187).
+Des tirés à part peuvent être obtenus auprès de l’Office fédéral de la construction et de la
+logistique, 3003 Berne ou à son site internet: www.publicationsfederales.admin.ch.
 
 11
 
@@ -574,7 +580,7 @@ www.bundespublikationen.admin.ch.
 
 Navigation
 
-Champ d’application le 3 octobre 20075
+Champ d’application le 29 juin 20165
 Etats parties
 
 Ratification
@@ -612,13 +618,15 @@ Canada*
 Cap-Vert
 Chili*
 Chine*
-Hong Konga
+Hong Kong a
+Macao
 Chypre
 Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Corée (Sud)
 
 27 juillet
 20 mars
@@ -649,12 +657,14 @@ Corée (Nord)
 9 juin
 8 juin
 5 juin
+18 mai
 28 mars
 27 juillet
 22 novembre
 7 août
 4 avril
 1er mai
+4 avril
 
 5
 
@@ -691,11 +701,13 @@ Entrée en vigueur
 1987 A
 1981
 1997
+2005 A
 1985 A
 1981 A
 2000 A
 2002 A
 1995 A
+1985 A
 1985 A
 
 28 avril
@@ -727,12 +739,14 @@ Entrée en vigueur
 9 septembre
 28 avril
 1er juillet
+18 mai
 28 juin
 28 avril
 22 février
 7 novembre
 4 juillet
 1er août
+4 juillet
 
 1984
 2002
@@ -763,17 +777,21 @@ Entrée en vigueur
 1987
 1984
 1997
+2005
 1985
 1984
 2001
 2002
 1995
 1985
+1985
 
+RO 1988 1639, 1989 837, 1990 1772, 1991 2273, 2005 1303, 2008 187, 2016 2553.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
-Formation des gens de mer, délivrance des brevets et veille
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
 
 Etats parties
 
@@ -784,14 +802,15 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Corée (Sud)
 Côte d’Ivoire
 Croatie
 Cuba
-Danemark*b
+Danemark* b
 Iles Féroé
+Djibouti
 Dominique
 Egypte
+El Salvador
 Emirats arabes unis
 Equateur
 Erythrée
@@ -815,6 +834,7 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
@@ -824,14 +844,15 @@ Iraq
 Irlande
 Islande
 
-4 avril
 5 octobre
 27 juillet
 5 décembre
 20 janvier
 20 janvier
+12 octobre
 21 juin
 22 septembre
+29 novembre
 15 décembre
 17 mai
 22 avril
@@ -855,6 +876,7 @@ Islande
 6 avril
 24 septembre
 15 octobre
+17 février
 25 avril
 1er juin
 16 novembre
@@ -868,14 +890,15 @@ Islande
 
 Entrée en vigueur
 
-1985 A
 1987 A
 1992 S
 1989 A
 1981
 1981
+2015
 2000 A
 1980 A
+2012 A
 1983 A
 1988 A
 1996 A
@@ -899,6 +922,7 @@ Entrée en vigueur
 1989 A
 1985 A
 1985 A
+2010 A
 1989 A
 1994 A
 1984 A
@@ -908,14 +932,15 @@ Entrée en vigueur
 1984
 1995 A
 
-4 juillet
 5 janvier
 8 octobre
 5 mars
 28 avril
 28 avril
+12 janvier
 21 septembre
 28 avril
+1er mars
 28 avril
 17 août
 22 juillet
@@ -939,6 +964,7 @@ Entrée en vigueur
 6 juillet
 24 décembre
 15 janvier
+17 mai
 25 juillet
 1er septembre
 16 février
@@ -948,14 +974,15 @@ Entrée en vigueur
 11 décembre
 21 juin
 
-1985
 1988
 1991
 1990
 1984
 1984
+2016
 2000
 1984
+2013
 1984
 1988
 1996
@@ -979,6 +1006,7 @@ Entrée en vigueur
 1989
 1985
 1986
+2010
 1989
 1994
 1985
@@ -987,7 +1015,6 @@ Entrée en vigueur
 2002
 1984
 1995
-
 13
 
 0.747.341.2
@@ -1030,16 +1057,18 @@ Mexique
 Micronésie
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Myanmar
-Nigéria
 Namibie
-Norvège
-Nouvelle-Zélande*c
-Iles Cook
+Nicaragua
+Nigéria
 Nioué
+Norvège
+Nouvelle-Zélande* c
 Oman
 Pakistan
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 
@@ -1070,16 +1099,18 @@ Papouasie-Nouvelle-Guinée
 14 juillet
 11 octobre
 26 juin
+3 juin
 15 novembre
 4 mai
-13 novembre
 24 janvier
+9 mars
+13 novembre
+18 mai
 18 janvier
-30 juillet
-30 juillet
 30 juillet
 24 septembre
 10 avril
+29 septembre
 29 juin
 28 octobre
 
@@ -1114,16 +1145,18 @@ Entrée en vigueur
 1998 A
 2005 A
 2002 A
+2006 S
 1985 A
 1988 A
-1984 A
 2005 A
+2009 A
+1984 A
+2012 A
 1982
 1986 A
-1986
-1986
 1990 A
 1985 A
+2011 A
 1992 A
 1991 A
 
@@ -1154,16 +1187,18 @@ Entrée en vigueur
 14 octobre
 11 janvier
 26 septembre
+3 juin
 15 février
 4 août
-13 février
 24 avril
+9 juin
+13 février
+18 août
 28 avril
-30 octobre
-30 octobre
 30 octobre
 24 décembre
 10 juillet
+29 décembre
 29 septembre
 28 janvier
 
@@ -1194,22 +1229,27 @@ Entrée en vigueur
 1998
 2006
 2002
+2006
 1986
 1988
-1985
 2005
+2009
+1985
+2012
 1984
-1986
-1986
 1986
 1990
 1985
+2011
 1992
 1992
-
-Formation des gens de mer, délivrance des brevets et veille
 
 0.747.341.2
+
+Formation des gens de mer, délivrance des brevets et veille.
+Conv. internationale de 1978
+
+Entrée en vigueur
 
 Etats parties
 
@@ -1220,32 +1260,34 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Entrée en vigueur
-
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
 Portugal
 Qatar
 République tchèque
+République dominicaine
 Roumanie
 Royaume-Uni
 Bermudes
 Gibraltar
 Ile de Man
 Iles Cayman
+Iles Vierges britanniques
 Russie
 Sainte-Lucie
 Saint-Kitts-et-Nevis
-Saint-Vincent-et-les
-Grenadines
+Saint-Vincent-etles-Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -1255,33 +1297,46 @@ Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
 Syrie
 Tanzanie
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
+
+26 juillet
+24 décembre
+26 juillet
+
+1985 A
+1985
+1985
+
+26 octobre
+1er janvier
+26 octobre
+
+1985
+1986
+1985
 
 26 juillet
 26 juillet
-24 décembre
 16 juillet
 22 février
 27 avril
 30 octobre
 29 mai
 19 octobre
+9 juin
 11 janvier
 28 novembre
 30 décembre
 27 septembre
 9 avril
 5 avril
+19 juin
 9 octobre
 20 mai
 11 juin
 
-1985 A
 1985
 1985
 1982 A
@@ -1290,50 +1345,54 @@ Trinité-et-Tobago
 1985 A
 2002 A
 1993 S
+2016 A
 1993 A
 1980
 1988
 1995
 1985
 1991
+2006
 1979 Si
 2004 A
 2004 A
 
 26 octobre
 26 octobre
-1er janvier
 28 avril
 22 mai
 28 avril
 30 janvier
 29 août
 1er janvier
+9 septembre
 11 avril
 28 avril
 1er janvier
 27 septembre
 1er juillet
 1er avril
+19 juin
 28 avril
 20 avril
 11 juin
 
 1985
 1985
-1986
 1984
 1984
 1984
 1986
 2002
 1993
+2016
 1993
 1984
 1989
 1995
 1985
 1991
+2006
 1984
 2004
 2004
@@ -1352,12 +1411,9 @@ Trinité-et-Tobago
 22 janvier
 8 janvier
 15 décembre
+10 décembre
 20 juillet
 27 octobre
-19 juin
-19 juillet
-7 février
-3 février
 
 1995 A
 1993 A
@@ -1373,12 +1429,9 @@ Trinité-et-Tobago
 1987 A
 1981
 1987
+2013 A
 2001 A
 1982 A
-1997 A
-1989 A
-1995 A
-1989 A
 
 28 septembre
 24 août
@@ -1394,12 +1447,9 @@ Trinité-et-Tobago
 22 avril
 28 avril
 15 mars
+10 mars
 20 octobre
 28 avril
-19 septembre
-19 octobre
-7 mai
-3 mai
 
 1995
 1993
@@ -1415,13 +1465,9 @@ Trinité-et-Tobago
 1987
 1984
 1988
+2014
 2001
 1984
-1997
-1989
-1995
-1989
-
 15
 
 0.747.341.2
@@ -1437,7 +1483,12 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
@@ -1447,7 +1498,12 @@ Venezuela
 Vietnam
 Yémen
 
+19 juin
+19 juillet
+7 février
+3 février
 8 février
+4 février
 28 juillet
 22 août
 7 janvier
@@ -1457,18 +1513,14 @@ Yémen
 18 décembre
 14 février
 
-*
-
-a
-
-b
-c
-
-16
-
 Entrée en vigueur
 
+1997 A
+1989 A
 1995 A
+1989 A
+1995 A
+2009 A
 1992 A
 1985 A
 1997 A
@@ -1478,7 +1530,12 @@ Entrée en vigueur
 1990 A
 2005 A
 
+19 septembre
+19 octobre
+7 mai
+3 mai
 8 mai
+4 mai
 28 octobre
 22 novembre
 7 avril
@@ -1488,7 +1545,12 @@ Entrée en vigueur
 18 mars
 14 mai
 
+1997
+1989
 1995
+1989
+1995
+2009
 1992
 1985
 1997
@@ -1498,15 +1560,16 @@ Entrée en vigueur
 1991
 2005
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves, déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
 consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-http://www.imo.org/Conventions/mainframe.asp?topic_id=374 ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Du 3 nov. 1984 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire
-de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également
+http://www.imo.org/Conventions/mainframe.asp?topic_id=374 ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Du 3 nov. 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-La Convention ne s'applique pas au Groënland.
-La Convention ne s'applique pas à Tokelau.
+b La Convention ne s’applique pas au Groënland.
+c La Convention ne s’applique pas à Tokelau.
+
+16
