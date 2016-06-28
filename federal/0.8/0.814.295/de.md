@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Internationales Übereinkommen von 2001 vom 5. Oktober 2001 über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen (mit Anlagen)"
 lang: "de"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20131224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20131224-de-pdf-a.pdf"
+version: "2016-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20160629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20160629-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. März 20132
 Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 In Kraft getreten für die Schweiz am 24. Dezember 2013
 
-(Stand am 24. Dezember 2013)
+(Stand am 29. Juni 2016)
 
 Die Vertragsparteien dieses Übereinkommens,
 in Kenntnis der Tatsache, dass wissenschaftliche Studien und Untersuchungen durch
@@ -66,6 +66,7 @@ ferner in Erkenntnis der Notwendigkeit, weiterhin wirksame und umweltverträglic
 Bewuchsschutzsysteme zu entwickeln, sowie das Ersetzen schädlicher Systeme
 durch weniger schädliche oder vorzugsweise unschädliche Systeme zu fördern –
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Allgemeine Verpflichtungen
@@ -104,7 +105,6 @@ festen oder schwimmenden Plattformen, die zur Erforschung und Ausbeutung des an
 die Küste angrenzenden Meeresbodens und Meeresuntergrunds eingesetzt sind, über
 die der Küstenstaat Hoheitsrechte in Bezug auf die Erforschung und Ausbeutung
 ihrer Naturschätze ausübt, ist die Verwaltung die Regierung des betreffenden Küstenstaats.
-
 2
 
 Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen.
@@ -207,8 +207,7 @@ von Bewuchsschutzsystemen
 schränkt jede Vertragspartei:
 a)
 
-die Aufbringung, Wiederaufbringung, Anbringung oder Verwendung schädlicher Bewuchsschutzsysteme auf den in Artikel 3 Absatz 1 Buchstabe a
-oder b genannten Schiffen; und
+die Aufbringung, Wiederaufbringung, Anbringung oder Verwendung schädlicher Bewuchsschutzsysteme auf den in Artikel 3 Absatz 1 Buchstabe a oder b genannten Schiffen; und
 
 b)
 
@@ -253,15 +252,17 @@ Nationen und ihre Sonderorganisationen, die zwischenstaatlichen Organisationen,
 die mit der Organisation Abkommen geschlossen haben, sowie die nichtstaatlichen
 Organisationen mit Beraterstatus bei der Organisation über diesen Vorschlag und
 macht ihn diesen Stellen zugänglich.
-3 Der Ausschuss entscheidet darüber, ob bezüglich des betreffenden Bewuchsschutz-
+3 Der
 
-systems eine gründlichere Überprüfung auf der Grundlage des ersten Vorschlags
-erforderlich ist. Entscheidet der Ausschuss, dass eine weitere Überprüfung gerechtfertigt ist, so fordert er die vorschlagende Vertragspartei auf, dem Ausschuss einen
-umfassenden Vorschlag vorzulegen, der die in Anlage 3 vorgeschriebenen Angaben
-enthält; dies gilt nicht, wenn bereits der erste Vorschlag alle in Anlage 3 vorgeschriebenen Angaben enthält. Ist der Ausschuss der Auffassung, dass ein schwerwiegender oder nicht wiedergutzumachender Schaden droht, so darf das Fehlen
-vollständiger Gewissheit nach wissenschaftlichen Kriterien nicht als Rechtfertigung
-dafür herangezogen werden, eine Entscheidung darüber zu verhindern, mit der
-Bewertung des Vorschlags fortzufahren. Der Ausschuss richtet eine Facharbeitsgruppe nach Artikel 7 ein.
+Ausschuss entscheidet darüber, ob bezüglich des betreffenden Bewuchsschutzsystems eine gründlichere Überprüfung auf der Grundlage des ersten Vorschlags erforderlich ist. Entscheidet der Ausschuss, dass eine weitere Überprüfung
+gerechtfertigt ist, so fordert er die vorschlagende Vertragspartei auf, dem Ausschuss
+einen umfassenden Vorschlag vorzulegen, der die in Anlage 3 vorgeschriebenen
+Angaben enthält; dies gilt nicht, wenn bereits der erste Vorschlag alle in Anlage 3
+vorgeschriebenen Angaben enthält. Ist der Ausschuss der Auffassung, dass ein
+schwerwiegender oder nicht wiedergutzumachender Schaden droht, so darf das
+Fehlen vollständiger Gewissheit nach wissenschaftlichen Kriterien nicht als Rechtfertigung dafür herangezogen werden, eine Entscheidung darüber zu verhindern, mit
+der Bewertung des Vorschlags fortzufahren. Der Ausschuss richtet eine Facharbeitsgruppe nach Artikel 7 ein.
+
 4 Die Facharbeitsgruppe überprüft den umfassenden Vorschlag sowie die von einer
 
 betroffenen Stelle gegebenenfalls vorgelegten zusätzlichen Daten, bewertet den
@@ -272,18 +273,14 @@ finden, so dass die Änderung der Anlage 1 gerechtfertigt ist. Diesbezüglich:
 a)
 
 beinhaltet die Überprüfung durch die Facharbeitsgruppe:
-i) eine Bewertung des Zusammenhangs zwischen dem betreffenden
-Bewuchsschutzsystem und den von ihm ausgehenden nachteiligen
-Auswirkungen, die entweder in der Umwelt oder an der menschlichen
-Gesundheit, unter anderem aufgrund des Verzehrs von aus dem Meer
-stammenden betroffenen Nahrungsmitteln, oder durch begleitete Untersuchungen auf der Grundlage der in Anlage 3 beschriebenen; oder
-5
+i) eine Bewertung des Zusammenhangs zwischen dem betreffenden Bewuchsschutzsystem und den von ihm ausgehenden nachteiligen Auswirkungen, die entweder in der Umwelt oder an der menschlichen Gesundheit, unter anderem aufgrund des Verzehrs von aus dem Meer
+stammenden betroffenen Nahrungsmitteln, oder durch begleitete Untersuchungen auf der Grundlage der in Anlage 3 beschriebenen; oder et5
 
 0.814.295
 
 Schutz des ökologischen Gleichgewichts
 
-etwaiger sonstiger bekannt werdender einschlägiger Daten beobachtet
+waiger sonstiger bekannt werdender einschlägiger Daten beobachtet
 worden sind;
 ii) eine Bewertung der möglichen Gefahrenminderung aufgrund der vorgeschlagenen Beschränkungsmassnahmen und etwaiger anderer Beschränkungsmassnahmen, die von der Facharbeitsgruppe möglicherweise in Betracht gezogen werden;
 iii) die Prüfung verfügbarer Informationen über die technische Durchführbarkeit von Beschränkungsmassnahmen und über das Kosten-NutzenVerhältnis des Vorschlags;
@@ -309,8 +306,10 @@ c)
 
 Der Bericht der Facharbeitsgruppe muss unter anderem eine Empfehlung
 enthalten, aus der hervorgeht, ob internationale Beschränkungsmassnahmen
-nach diesem Übereinkommen bezüglich des betreffenden Bewuchsschutzsystems gerechtfertigt sind, ob die in dem umfassenden Vorschlag vorgeschlagenen konkreten Beschränkungsmassnahmen zweckmässig sind oder
-ob andere Beschränkungsmassnahmen von der Facharbeitsgruppe für geeigneter gehalten werden.
+nach diesem Übereinkommen bezüglich des betreffenden Bewuchsschutzsystems gerechtfertigt sind, ob die in dem umfassenden Vorschlag
+vorgeschlagenen konkreten Beschränkungsmassnahmen zweckmässig sind
+oder ob andere Beschränkungsmassnahmen von der Facharbeitsgruppe für
+geeigneter gehalten werden.
 
 5 Der Bericht der Facharbeitsgruppe ist vor seiner Prüfung durch den Ausschuss
 
@@ -488,12 +487,16 @@ Verstösse
 1 Jeder Verstoss gegen dieses Übereinkommen ist verboten und wird im Recht der
 
 für das betreffende Schiff zuständigen Verwaltung unter Strafe gestellt, gleichviel,
-wo der Verstoss begangen wird. Wird die Verwaltung von einem derartigen Verstoss unterrichtet, so untersucht sie die Angelegenheit und kann die meldende Vertragspartei ersuchen, zusätzliche Beweise für den angeblichen Verstoss vorzulegen.
-Ist die Verwaltung überzeugt, dass ausreichende Beweise vorliegen, um ein Verfahren wegen des angeblichen Verstosses einzuleiten, so veranlasst sie, dass ein solches
-Verfahren so bald wie möglich nach ihrem Recht eingeleitet wird. Die Verwaltung
-unterrichtet die Vertragspartei, die den angeblichen Verstoss gemeldet hat, sowie die
-Organisation umgehend über die von ihr getroffenen Massnahmen. Hat die Verwaltung innerhalb eines Jahres nach Eingang der Unterrichtung keine Massnahmen
-getroffen, so unterrichtet sie hierüber die Vertragspartei, die den angeblichen Verstoss gemeldet hat.
+wo der Verstoss begangen wird. Wird die Verwaltung von einem derartigen
+Verstoss unterrichtet, so untersucht sie die Angelegenheit und kann die meldende
+Vertragspartei ersuchen, zusätzliche Beweise für den angeblichen Verstoss vorzulegen. Ist die Verwaltung überzeugt, dass ausreichende Beweise vorliegen, um ein
+Verfahren wegen des angeblichen Verstosses einzuleiten, so veranlasst sie, dass ein
+solches Verfahren so bald wie möglich nach ihrem Recht eingeleitet wird. Die
+Verwaltung unterrichtet die Vertragspartei, die den angeblichen Verstoss gemeldet
+hat, sowie die Organisation umgehend über die von ihr getroffenen Massnahmen.
+Hat die Verwaltung innerhalb eines Jahres nach Eingang der Unterrichtung keine
+Massnahmen getroffen, so unterrichtet sie hierüber die Vertragspartei, die den
+angeblichen Verstoss gemeldet hat.
 5
 6
 
@@ -845,9 +848,11 @@ wirken
 
 Schiffe
 1. dürfen solche
-Verbindungen nicht
-auf dem Schiffskörper, auf Schiffsaussenteilen oder
--flächen aufweisen
+Verbindungen
+nicht auf dem
+Schiffskörper, auf
+Schiffsaussenteilen
+oder -flächen aufweisen
 oder
 2. müssen eine Deckschicht tragen, die
 als Barriere ein
@@ -892,8 +897,7 @@ b)
 eine nähere Erläuterung der Angaben, welche die Vermutung nahelegen,
 dass das Bewuchsschutzsystem oder seine Zersetzungsprodukte bei Konzentrationen, wie sie in der Umwelt wahrscheinlich auftreten, eine Gefahr
 für die menschliche Gesundheit darstellen oder nachteilige Auswirkungen
-auf Organismen ausserhalb seines Zielspektrums haben können (zum Beispiel Ergebnisse von Toxizitätsuntersuchungen an repräsentativen Arten
-oder Daten zur Bioakkumulation);
+auf Organismen ausserhalb seines Zielspektrums haben können (zum Beispiel Ergebnisse von Toxizitätsuntersuchungen an repräsentativen Arten oder Daten zur Bioakkumulation);
 
 c)
 
@@ -940,8 +944,7 @@ worden sind;
 
 c)
 
-eine Zusammenfassung der Ergebnisse von Untersuchungen über die
-nachteiligen Auswirkungen des Bewuchsschutzsystems;
+eine Zusammenfassung der Ergebnisse von Untersuchungen über die nachteiligen Auswirkungen des Bewuchsschutzsystems;
 
 d)
 
@@ -983,14 +986,15 @@ Bestandteile enthalten, der/die Gegenstand der Besorgnis ist/sind:
 
 Schmelzpunkt;
 
-–
-
-Siedepunkt;
 17
 
 0.814.295
 
 Schutz des ökologischen Gleichgewichts
+
+–
+
+Siedepunkt;
 
 –
 
@@ -1125,11 +1129,6 @@ i) zu verlangen, dass ein der Besichtigung unterliegendes Schiff den Bestimmunge
 ii) Besichtigungen durchzuführen, wenn sie von den zuständigen Behörden eines Hafenstaats, der Vertragspartei dieses Übereinkommens ist,
 darum ersucht werden.
 
-c)
-
-Stellt die Verwaltung, ein ernannter Besichtiger oder eine anerkannte Stelle
-fest, dass das Bewuchsschutzsystem des Schiffes entweder den Eintragungen
-
 Diese Richtlinien müssen noch erarbeitet werden.
 Es wird auf die von der Organisation mit Entschliessung A.739(18) angenommenen
 Richtlinien und die von der Organisation mit Entschliessung A.789(19) angenommenen
@@ -1141,14 +1140,17 @@ Internationales Übereink. von 2001
 
 0.814.295
 
+c)
+
+Stellt die Verwaltung, ein ernannter Besichtiger oder eine anerkannte Stelle
+fest, dass das Bewuchsschutzsystem des Schiffes entweder den Eintragungen
 in einem nach Regel 2 oder 3 vorgeschriebenen Zeugnis oder den Vorschriften dieses Übereinkommens nicht entspricht, so sorgt die Verwaltung,
 der Besichtiger oder die Stelle sofort dafür, dass geeignete Abhilfemassnahmen getroffen werden, um das Schiff in einen vorschriftsmässigen Zustand zu versetzen. Der Besichtiger beziehungsweise die Stelle hat darüber
 hinaus zu gegebener Zeit die Verwaltung über diese Feststellung zu unterrichten. Werden die erforderlichen Abhilfemassnahmen nicht getroffen, so
 ist die Verwaltung hiervon umgehend zu unterrichten; sie muss sicherstellen,
 dass das Zeugnis nicht ausgestellt oder, soweit angebracht, eingezogen wird.
-d)
 
-Regel 2
+d)
 
 Hält sich das Schiff bei Eintreten einer Situation im Sinne des Buchstabens c
 im Hafen einer anderen Vertragspartei auf, so sind die zuständigen Behörden
@@ -1156,6 +1158,9 @@ des Hafenstaats hiervon umgehend zu unterrichten. Hat die Verwaltung, ein
 ernannter Besichtiger oder eine anerkannte Stelle die zuständigen Behörden
 des Hafenstaats benachrichtigt, so gewährt die Regierung des betreffenden
 Hafenstaats der Verwaltung, dem Besichtiger oder der Stelle jede Unterstützung, deren sie bedürfen, um ihre Pflichten aufgrund dieser Regel zu erfüllen; hierzu gehören auch die in Artikel 11 oder 12 beschriebenen Massnahmen.
+
+Regel 2
+
 Ausstellung oder Bestätigung eines internationalen Zeugnisses über
 ein Bewuchsschutzsystem
 
@@ -1510,7 +1515,7 @@ Internationales Übereink. von 2001
 
 0.814.295
 
-Geltungsbereich am 23. Oktober 201311
+Geltungsbereich am 29. Juni 201611
 Vertragsstaaten
 
 Ratifikation
@@ -1530,33 +1535,33 @@ Belgien
 Brasilien
 Bulgarien
 China
+Hongkong
 Macau
 Cook-Inseln
 Deutschland
 Dänemark* a
 Färöer
 Estland
+Fidschi
 Finnland
 Frankreich
 Griechenland
+Indien
+Indonesien
 Iran*
 Irland
 Italien
 Japan
 Jordanien
 Kanada
+Kenia
 Kiribati
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Lettland
 Libanon
 Liberia
-Litauen
-Luxemburg
-Malaysia
-Malta
-Marokko
-Marshallinseln
 
 26. September 2012 B
 6. Januar
@@ -1576,6 +1581,8 @@ Marshallinseln
 3. Dezember 2004 B
 7. März
 2011 B
+15. Februar
+2016
 7. März
 2011
 12. März
@@ -1588,11 +1595,16 @@ Marshallinseln
 2010
 23. Januar
 2009 B
+8. März
+2016 B
 9. Juli
 2010
 12. März
 2007 B
 22. Dezember 2005 B
+24. April
+2015
+11. September 2014 B
 6. April
 2011 B
 20. Oktober
@@ -1605,24 +1617,18 @@ Marshallinseln
 2010
 8. April
 2010
+7. Juli
+2015 B
 5. Februar
 2007 B
+19. Mai
+2014
 24. Juli
 2008 B
 2. Dezember 2006 B
 9. Dezember 2003 B
 2. Dezember 2010 B
 17. September 2008 B
-29. Januar
-2007 B
-21. November 2005 B
-27. September 2010
-27. März
-2009 B
-17. April
-2010
-9. Mai
-2008 B
 
 26. Dezember 2012
 17. September 2008
@@ -1639,6 +1645,8 @@ Marshallinseln
 17. September 2008
 7. Juni
 2011
+15. Februar
+2016
 7. Juni
 2011
 17. September 2008
@@ -1648,10 +1656,15 @@ Marshallinseln
 2010
 23. April
 2009
+8. Juni
+2016
 9. Juli
 2010
 17. September 2008
 17. September 2008
+27. Juli
+2015
+11. Dezember 2014
 6. Juli
 2011
 20. Januar
@@ -1663,7 +1676,11 @@ Marshallinseln
 2010
 8. Juli
 2010
+7. Oktober
+2015
 17. September 2008
+19. August
+2014
 24. Oktober
 2008
 17. September 2008
@@ -1671,19 +1688,11 @@ Marshallinseln
 2. März
 2011
 17. Dezember 2008
-17. September 2008
-17. September 2008
-27. Dezember 2010
-27. Juni
-2009
-14. Juli
-2010
-17. September 2008
 
 11
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2013 5543 und 2016 2555. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 29
 
@@ -1700,6 +1709,12 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Malaysia
+Malta
+Marokko
+Marshallinseln
 Mexiko
 Mongolei
 Montenegro
@@ -1724,6 +1739,7 @@ Spanien
 St. Kitts und Nevis
 Syrien*
 Südafrika
+Tonga
 Trinidad und Tobago
 Tunesien
 Tuvalu
@@ -1734,8 +1750,18 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Britische Jungferninseln
 Gibraltar
-Zypern
+Insel Man
 
+29. Januar
+2007 B
+21. November 2005 B
+27. September 2010
+27. März
+2009 B
+17. April
+2010
+9. Mai
+2008 B
 7. Juni
 2006 B
 28. September 2011 B
@@ -1743,6 +1769,14 @@ Zypern
 16. April
 2008 B
 
+17. September 2008
+17. September 2008
+27. Dezember 2010
+27. Juni
+2009
+14. Juli
+2010
+17. September 2008
 17. September 2008
 28. Dezember 2011
 29. Februar
@@ -1780,6 +1814,8 @@ Zypern
 2009 B
 2. Juli
 2008 B
+16. April
+2014 B
 3. Januar
 2012
 5. September 2011 B
@@ -1797,7 +1833,8 @@ Zypern
 9. September 2013
 2. Januar
 2013
-23. Dezember 2005 B
+21. Mai
+2014
 
 10. Oktober
 2010
@@ -1825,6 +1862,8 @@ Zypern
 2009
 2. Oktober
 2008
+16. Juli
+2014
 3. April
 2012
 5. Dezember 2011
@@ -1838,16 +1877,44 @@ Zypern
 9. September 2013
 2. Januar
 2013
-17. September 2008
-
-*
-
-a
+21. Mai
+2014
 
 30
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Übereinkommen gilt nicht für Grönland.
+Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen.
+Internationales Übereink. von 2001
+
+0.814.295
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Vietnam
+Zypern
+
+27. November 2015 B
+23. Dezember 2005 B
+
+27. Februar
+2015
+17. September 2008
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereinkommen gilt nicht für Grönland.
+
+31
+
+0.814.295
+
+32
+
+Schutz des ökologischen Gleichgewichts
