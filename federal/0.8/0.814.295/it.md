@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convenzione internazionale del 2001 del 5 ottobre 2001 sul controllo dei sistemi antivegetativi nocivi sulle navi (con all.)"
 lang: "it"
-version: "2013-12-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20131224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20131224-it-pdf-a.pdf"
+version: "2016-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20160629/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-889-20160629-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 marzo 20132
 Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 24 dicembre 2013)
+(Stato 29 giugno 2016)
 
 Le Parti contraenti la presente Convenzione,
 consapevoli che gli studi scientifici e le inchieste svolte dai governi e dalle organizzazioni internazionali competenti hanno dimostrato che alcuni sistemi antivegetativi
@@ -47,8 +47,7 @@ organismi acquatici nocivi e di agenti patogeni;
 
 RU 2013 5543; FF 2012 7595
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. c del DF del 22 mar. 2013 (RU 2013 5523).
 
@@ -62,6 +61,7 @@ riconoscendo inoltre la necessità di continuare a sviluppare sistemi antivegeta
 efficaci e non pericolosi per l’ambiente e di promuovere la sostituzione di sistemi
 nocivi con sistemi meno pericolosi o preferibilmente non nocivi,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Obblighi generali
@@ -90,6 +90,7 @@ Definizioni
 
 Ai fini della presente Convenzione, salvo disposizione espressamente contraria:
 1 Per «Amministrazione» si intende il governo dello Stato sotto la cui autorità la
+
 nave è operativa. Nel caso di una nave autorizzata a battere bandiera di uno Stato,
 l’Amministrazione è il governo di tale Stato. Nel caso di piattaforme fisse o galleggianti, adibite all’esplorazione e allo sfruttamento dei fondali marini e del sottosuolo
 adiacente alla costa sulla quale lo Stato costiero esercita diritti sovrani ai fini
@@ -105,7 +106,6 @@ dell’Organizzazione.
 
 materia di stazzatura contenute nell’Allegato 1 della Convenzione internazionale del
 19693 sulla stazzatura delle navi, o di qualsiasi altra convenzione successiva.
-
 3
 
 2
@@ -1096,7 +1096,6 @@ c)
 Quando l’Amministrazione, un ispettore designato, o un organismo riconosciuto determina che il sistema antivegetativo della nave non è conforme alle
 indicazioni del certificato stabilito secondo le regole 2 o 3 o alle prescrizioni
 della presente Convenzione, deve garantire immediatamente che vengano
-adottate misure correttive affinché la nave sia conforme. L’ispettore o
 
 Linee guida ancora da elaborare.
 Si vedano le direttive adottate dall’Organizzazione con la risoluzione A.739(18) e i
@@ -1108,6 +1107,7 @@ Conv. internazionale del 2001
 
 0.814.295
 
+adottate misure correttive affinché la nave sia conforme. L’ispettore o
 l’organismo competente deve altresì informare l’Amministrazione a tempo
 debito. Se le misure correttive richieste non vengono prese, l’Amministrazione deve essere informata immediatamente e deve garantire che il certificato non venga rilasciato, o ritirato, a seconda del caso.
 d)
@@ -1156,13 +1156,14 @@ apposizione di un visto ad opera di un’altra Parte
 richiesta dell’Amministrazione, un’altra Parte può sottoporre una nave ad
 un’ispezione e, qualora ritenga che soddisfi la presente Convenzione, essa rilascia un
 certificato o ne autorizza il rilascio e, a seconda dei casi, appone un visto o autorizza
-l’apposizione di un visto su detto certificato, in conformità alla presente Convenzione.
+
 19
 
 0.814.295
 
 Protezione dell’equilibrio ecologico
 
+l’apposizione di un visto su detto certificato, in conformità alla presente Convenzione.
 2 Una copia del certificato e una copia del rapporto di ispezione devono essere
 
 trasmesse al più presto all’Amministrazione richiedente.
@@ -1450,7 +1451,7 @@ Tipi di sistema antivegetativo usati e date di applicazione ………………�
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 23 ottobre 2013
+Campo d’applicazione il 29 giugno 201611
 Stati Parti
 
 Ratifica
@@ -1467,8 +1468,10 @@ Brasile
 Bulgaria
 Canada
 Cina
+Hong Kong
 Macao
 Cipro
+Congo (Kinshasa)
 Cook, Isole
 Corea del Sud
 Croazia
@@ -1477,29 +1480,22 @@ Isole Färöer
 Egitto*
 Estonia
 Etiopia
+Figi
 Finlandia
 Francia
 Germania
 Giappone
 Giordania
 Grecia
+India
+Indonesia
 Iran*
 Irlanda
 Italia
+Kenya
 Kiribati
 Lettonia
 Libano
-Liberia
-Lituania
-Lussemburgo
-Malaysia
-Malta
-Marocco
-Marshall, Isole
-Messico
-Mongolia
-Montenegro
-Nigeria
 
 6 gennaio
 9 gennaio
@@ -1510,8 +1506,10 @@ Nigeria
 3 dicembre
 8 aprile
 7 marzo
+15 febbraio
 7 marzo
 23 dicembre
+19 maggio
 12 marzo
 24 luglio
 2 dicembre
@@ -1520,29 +1518,24 @@ Nigeria
 26 settembre
 23 gennaio
 14 luglio
+8 marzo
 9 luglio
 12 marzo
 20 agosto
 8 luglio
 24 marzo
 22 dicembre
+24 aprile
+11 settembre
 6 aprile
 20 ottobre
 21 gennaio
+7 luglio
 5 febbraio
 9 dicembre
 2 dicembre
-17 settembre
-29 gennaio
-21 novembre
-27 settembre
-27 marzo
-17 aprile
-9 maggio
-7 giugno
-28 settembre
-29 novembre
-5 marzo
+
+11
 
 26
 
@@ -1557,8 +1550,10 @@ Entrata in vigore
 2004 A
 2010
 2011 A
+2016
 2011
 2005 A
+2014
 2007 A
 2008 A
 2006 A
@@ -1567,29 +1562,22 @@ Entrata in vigore
 2012 A
 2009 A
 2009 A
+2016 A
 2010
 2007 A
 2008
 2003 A
 2010
 2005 A
+2015
+2014 A
 2011 A
 2011 A
 2013 A
+2015 A
 2007 A
 2003 A
 2010 A
-2008 A
-2007 A
-2005 A
-2010
-2009 A
-2010
-2008 A
-2006 A
-2011 A
-2011 A
-2003 A
 
 17 settembre
 17 settembre
@@ -1600,8 +1588,10 @@ Entrata in vigore
 17 settembre
 8 luglio
 7 giugno
+15 febbraio
 7 giugno
 17 settembre
+19 agosto
 17 settembre
 24 ottobre
 17 settembre
@@ -1610,29 +1600,26 @@ Entrata in vigore
 26 dicembre
 23 aprile
 14 ottobre
+8 giugno
 9 luglio
 17 settembre
 20 novembre
 17 settembre
 24 giugno
 17 settembre
+27 luglio
+11 dicembre
 6 luglio
 20 gennaio
 21 aprile
+7 ottobre
 17 settembre
 17 settembre
 2 marzo
-17 dicembre
-17 settembre
-17 settembre
-27 dicembre
-27 giugno
-14 luglio
-17 settembre
-17 settembre
-28 dicembre
-29 febbraio
-17 settembre
+
+RU 2013 5543, 2016 2555.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2008
 2008
@@ -1643,8 +1630,10 @@ Entrata in vigore
 2008
 2010
 2011
+2016
 2011
 2008
+2014
 2008
 2008
 2008
@@ -1653,29 +1642,22 @@ Entrata in vigore
 2012
 2009
 2009
+2016
 2010
 2008
 2008
 2008
 2010
 2008
+2015
+2014
 2011
 2012
 2013
+2015
 2008
 2008
 2011
-2008
-2008
-2008
-2010
-2009
-2010
-2008
-2008
-2011
-2012
-2008
 
 0.814.295
 
@@ -1689,6 +1671,19 @@ Adesione (A)
 Firmato senza riserva
 di ratifica (F)
 
+Entrata in vigore
+
+Liberia
+Lituania
+Lussemburgo
+Malaysia
+Malta
+Marocco
+Marshall, Isole
+Messico
+Mongolia
+Montenegro
+Nigeria
 Niue
 Norvegia
 Paesi Bassi*
@@ -1699,6 +1694,7 @@ Panama
 Polonia
 Regno Unito
 Gibilterra
+Man, Isola di
 Vergini Britanniche, Isole
 Romania
 Russia
@@ -1713,6 +1709,7 @@ Stati Uniti d’America*
 Sudafrica
 Svezia
 Svizzera
+Tonga
 Trinidad e Tobago
 Tunisia
 Tuvalu
@@ -1720,18 +1717,62 @@ Ungheria
 Uruguay
 Vanuatu
 
+17 settembre
+29 gennaio
+21 novembre
+27 settembre
+27 marzo
+17 aprile
+9 maggio
+7 giugno
+28 settembre
+29 novembre
+5 marzo
 18 maggio
 5 settembre
 16 aprile
 
+2008 A
+2007 A
+2005 A
+2010
+2009 A
+2010
+2008 A
+2006 A
+2011 A
+2011 A
+2003 A
 2012 A
 2003 A
 2008 A
 
+17 dicembre
+17 settembre
+17 settembre
+27 dicembre
+27 giugno
+14 luglio
+17 settembre
+17 settembre
+28 dicembre
+29 febbraio
+17 settembre
 18 agosto
 17 settembre
 17 settembre
 
+2008
+2008
+2008
+2010
+2009
+2010
+2008
+2008
+2011
+2012
+2008
 2012
 2008
 2008
@@ -1742,6 +1783,7 @@ Vanuatu
 9 agosto
 7 giugno
 2 gennaio
+21 maggio
 9 settembre
 16 febbraio
 19 ottobre
@@ -1756,6 +1798,7 @@ Vanuatu
 2 luglio
 10 dicembre
 24 settembre
+16 aprile
 3 gennaio
 5 settembre
 2 dicembre
@@ -1769,6 +1812,7 @@ Vanuatu
 2004 A
 2010 A
 2013
+2014
 2013
 2005 A
 2012
@@ -1783,6 +1827,7 @@ Vanuatu
 2008 A
 2003
 2013 A
+2014 A
 2012
 2011 A
 2005 A
@@ -1796,6 +1841,7 @@ Vanuatu
 17 settembre
 7 settembre
 2 gennaio
+21 maggio
 9 settembre
 17 settembre
 19 gennaio
@@ -1810,6 +1856,7 @@ Vanuatu
 2 ottobre
 17 settembre
 24 dicembre
+16 luglio
 3 aprile
 5 dicembre
 17 settembre
@@ -1823,6 +1870,7 @@ Vanuatu
 2008
 2010
 2013
+2014
 2013
 2008
 2012
@@ -1837,30 +1885,41 @@ Vanuatu
 2008
 2008
 2013
+2014
 2012
 2011
 2008
 2008
 2013
 2008
-
-*
-
-a
-
-Entrata in vigore
-
-Riserve e dichiarazioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi inglesi
-possono essere consultati sul sito Internet dell’Organizzazione internazionale per la
-navigazione marittima (IMO): www.imo.org/ o ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-La convenzione non si applica alla Groenlandia.
-
 27
 
 0.814.295
 
-28
-
 Protezione dell’equilibrio ecologico
+
+Stati Parti
+
+Ratifica
+Adesione (A)
+Firmato senza riserva
+di ratifica (F)
+
+Vietnam
+
+27 novembre
+
+Entrata in vigore
+
+2015 A
+
+27 febbraio
+
+2015
+
+* Riserve e dichiarazioni.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi inglesi
+possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a La convenzione non si applica alla Groenlandia.
+
+28
