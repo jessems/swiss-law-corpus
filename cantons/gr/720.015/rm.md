@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43130/rm"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/43131/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la legislaziun da taglia
 (DERtLT)
-dals 27-11-2007 (versiun dals 01-01-2016)
+dals 27-11-2007 (versiun dals 01-07-2016)
 
 sa basond sin l'art. 182 al. 4 da la lescha federala dals 14 da december 1990 davart la
 taglia federala directa (LTFD) 1), sin l'art. 72 al. 3 da la lescha federala dals 14 da
@@ -856,7 +856,7 @@ LT) *
 1
 La taxa per la segunda admoniziun importa 30 francs.
 2
-La taxa da scussiun importa 50 francs.
+La taxa da scussiun importa 100 francs. *
 Art. 51
 5. Taxaziun nulla (art. 156a LT) *
 1
@@ -1481,6 +1481,7 @@ Conclus
 15-02-2016
 15-02-2016
 15-02-2016
+15-02-2016
 
 24
 
@@ -1504,6 +1505,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-07-2016
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1537,6 +1539,7 @@ Art. 45a
 Art. 46a
 Art. 48a al. 1
 Art. 48a al. 2
+Art. 50 al. 2
 Art. 53 al. 1, c)
 Art. 53 al. 1, d)
 Art. 54 al. 2
@@ -1571,6 +1574,7 @@ integraziun
 midada
 aboliziun
 midada
+midada
 integraziun
 midada
 midada
@@ -1585,6 +1589,7 @@ integraziun
 
 Publicaziun en la CUL
 2014-019
+2016-002
 2016-002
 2016-002
 2016-002
@@ -1896,6 +1901,7 @@ Publicaziun en la CUL
 720.015
 Element
 Art. 50
+Art. 50 al. 2
 Art. 51
 Art. 51 al. 1
 Art. 52
@@ -1931,6 +1937,7 @@ Agiunta 2
 
 Conclus
 18-12-2012
+15-02-2016
 18-12-2012
 22-12-2009
 15-10-2013
@@ -1964,6 +1971,7 @@ Conclus
 
 Entrada en vigur
 01-01-2013
+01-07-2016
 01-01-2013
 01-01-2010
 01-01-2014
@@ -1997,6 +2005,7 @@ Entrada en vigur
 
 Modificaziun
 midada dal titel
+midada
 midada dal titel
 midada
 midada dal titel
@@ -2029,6 +2038,7 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2016-002
 2016-002
 2016-002
 2016-002
