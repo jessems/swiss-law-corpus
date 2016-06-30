@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44893/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/44897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Krankenversicherung
 und die Prämienverbilligung (VOzKPVG)
-Vom 22. November 2011 (Stand 1. Januar 2014)
+Vom 22. November 2011 (Stand 1. Juli 2016)
 
 Gestützt auf Art. 20 des Gesetzes über die Krankenversicherung und die Prämienverbilligung1)
 von der Regierung erlassen am 22. November 2011
@@ -160,25 +160,20 @@ nachkommen und für welche ein Leistungsaufschub im Sinne von Artikel 64a Absatz
 Auf der Liste werden versicherte Personen eingetragen, die im Sinne von Artikel 3 Absatz 2 dieser Verordnung als betrieben gelten. *
 3
 Auf der Liste nicht eingetragen werden Personen:
-a)
-für welche ein Verlustschein ausgestellt worden ist;
-b)
-die Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträge erhalten;
-c)
-deren massgebenden Prämien vollumfänglich verbilligt werden.
+a) * …
+b) * die Unterstützungshilfe, Ergänzungsleistungen oder Mutterschaftsbeiträge erhalten.
+c) * …
 4
 Mit der Führung der Liste wird die SVA beauftragt.
 Art. 8
 b) Löschung
 1
 Der Eintrag wird innert zehn Arbeitstagen von der Liste gelöscht:
-a)
-nach Meldung des Versicherers über die Begleichung sämtlicher Forderungen;
-b)
-nach Meldung des Versicherers über die Ausstellung eines Verlustscheins.
+a) * nach Meldung des Versicherers über die Begleichung sämtlicher Forderungen.
+b) * …
 2
 Die versicherungspflichtige Person kann eine Löschung beantragen, sofern sie
-nachweist, dass die Forderungen vollumfänglich beglichen sind oder ein Verlustschein vorliegt.
+nachweist, dass die Forderungen vollumfänglich beglichen sind. *
 3
 Der Kanton kann bei Vorliegen der Voraussetzungen von Absatz 1 von sich aus Löschungen vornehmen.
 Art. 9
@@ -453,6 +448,12 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 
 10
 
@@ -479,6 +480,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 Erlass
@@ -503,6 +510,12 @@ Art. 23 Abs. 4
 Art. 24 Abs. 1
 Art. 24 Abs. 2
 Art. 24 Abs. 3
+Art. 7 Abs. 3, a)
+Art. 7 Abs. 3, b)
+Art. 7 Abs. 3, c)
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 8 Abs. 2
 
 Änderung
 Erstfassung
@@ -527,9 +540,20 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 
 AGS Fundstelle
--
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
 
 542.120
 
@@ -541,6 +565,12 @@ Art. 5 Abs. 3
 Art. 6
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 3, a)
+Art. 7 Abs. 3, b)
+Art. 7 Abs. 3, c)
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 8 Abs. 2
 Art. 9 Abs. 4
 Art. 14 Abs. 2
 Art. 16
@@ -565,6 +595,12 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 17.12.2013
 17.12.2013
 17.12.2013
@@ -589,6 +625,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2014
 01.01.2014
 01.01.2014
@@ -613,6 +655,12 @@ geändert
 totalrevidiert
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 totalrevidiert
@@ -631,6 +679,12 @@ geändert
 aufgehoben
 
 AGS Fundstelle
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
 -
 
 11

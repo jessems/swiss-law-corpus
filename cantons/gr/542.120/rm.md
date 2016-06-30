@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44893/rm"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/44897/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart l'assicuranza da malsauns e
 la reducziun da las premias (OEtLARP)
-dals 22-11-2011 (versiun dals 01-01-2014)
+dals 22-11-2011 (versiun dals 01-07-2016)
 
 sa basond sin l'art. 20 da la lescha davart l'assicuranza da malsauns e la reducziun da
 las premias1)
@@ -183,27 +183,21 @@ En la glista vegnan inscrittas persunas assicuradas che valan sco stumadas en il
 senn da l'artitgel 3 alinea 2 da questa ordinaziun. *
 3
 En la glista na vegnan betg inscrittas persunas:
-a)
-per las qualas è vegnì emess in attest da perdita;
-b)
-che survegnan agid da sustegn, prestaziuns supplementaras u contribuziuns da
-maternitad;
-c)
-da las qualas las premias decisivas vegnan reducidas cumplettamain.
+a) * …
+b) * che survegnan agid da sustegn, prestaziuns supplementaras u contribuziuns da
+maternitad.
+c) * …
 4
 Il IAS vegn incumbensà da manar la glista.
 Art. 8
 b) extincziun
 1
 L'inscripziun vegn extinguida da la glista entaifer 10 dis da lavur, sche:
-a)
-l'assicuranza annunzia che tut las pretensiuns sajan vegnidas pajadas;
-b)
-l'assicuranza annunzia ch'in attest da perdita saja vegnì emess.
+a) * l'assicuranza annunzia che tut las pretensiuns sajan vegnidas pajadas.
+b) * …
 2
-La persuna ch'è obligada da s'assicurar po pretender ina extincziun, sch'ella
-cumprova che las pretensiuns èn pajadas cumplainamain u ch'in attest da perdita è
-avant maun.
+La persuna ch'è obligada da s'assicurar po pretender in'extincziun, sch'ella
+cumprova che las pretensiuns èn pajadas cumplainamain. *
 3
 Sche las premissas da l'alinea 1 èn ademplidas, po il chantun far extincziuns da sai
 anora.
@@ -220,6 +214,7 @@ Ils custs per installar e per manar la glista vegnan surpigliads dal chantun.
 4
 Per elavurar dumondas po il IAS incassar ina taxa d'utilisaziun da las furnituras e
 dals furniturs da prestaziuns che han il dretg d'access a la glista. *
+
 1)
 
 4
@@ -534,6 +529,12 @@ Conclus
 17-12-2013
 17-12-2013
 17-12-2013
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
 
 10
 
@@ -560,6 +561,12 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2014
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
 
 Element
 relasch
@@ -584,6 +591,12 @@ Art. 23 al. 4
 Art. 24 al. 1
 Art. 24 al. 2
 Art. 24 al. 3
+Art. 7 al. 3, a)
+Art. 7 al. 3, b)
+Art. 7 al. 3, c)
+Art. 8 al. 1, a)
+Art. 8 al. 1, b)
+Art. 8 al. 2
 
 Modificaziun
 emprima versiun
@@ -608,9 +621,20 @@ aboliziun
 midada
 midada
 aboliziun
+aboliziun
+midada
+aboliziun
+midada
+aboliziun
+midada
 
 Publicaziun en la CUL
--
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
 
 542.120
 
@@ -622,6 +646,12 @@ Art. 5 al. 3
 Art. 6
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 7 al. 3, a)
+Art. 7 al. 3, b)
+Art. 7 al. 3, c)
+Art. 8 al. 1, a)
+Art. 8 al. 1, b)
+Art. 8 al. 2
 Art. 9 al. 4
 Art. 14 al. 2
 Art. 16
@@ -646,6 +676,12 @@ Conclus
 17-12-2013
 17-12-2013
 17-12-2013
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
+13-06-2016
 17-12-2013
 17-12-2013
 17-12-2013
@@ -670,6 +706,12 @@ Entrada en vigur
 01-01-2014
 01-01-2014
 01-01-2014
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
 01-01-2014
 01-01-2014
 01-01-2014
@@ -694,6 +736,12 @@ midada
 revisiun totala
 midada
 midada
+aboliziun
+midada
+aboliziun
+midada
+aboliziun
+midada
 midada
 midada
 revisiun totala
@@ -712,6 +760,12 @@ midada
 aboliziun
 
 Publicaziun en la CUL
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
 -
 
 11
