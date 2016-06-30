@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/3450/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.260/versions/3813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Information und den Datenschutz
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 9. Juni 2010 (Stand 1. Juli 2015)
+Vom 9. Juni 2010 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -212,7 +212,7 @@ beschliesst:
 
 - a) die Departemente bei Systemen im Verantwortungsbereich kantonaler öffentlicher Organe;
 - b) der Gemeinderat bei Systemen im Verantwortungsbereich kommunaler öffentlicher Organe;
-- c) das Appellationsgericht bei Systemen im Verantwortungsbereich von Gerichten;
+- c) \* der Gerichtsrat bei Systemen im Verantwortungsbereich von Gerichten;
 - d) die Direktion selbständiger Anstalten und Körperschaften des öffentlichen Rechts bei Systemen in ihrem Verantwortungsbereich.
 
 <sup>3</sup> Das Reglement ist jeweils auf eine Dauer von maximal vier Jahren zu befristen. Vor einer allfälligen Verlängerung ist die Wirksamkeit der Videoüberwachung zu evaluieren.
@@ -590,6 +590,7 @@ KB 12.06.2010
 | 13.11.2013 | 29.12.2013 | § 9a | eingefügt | - |
 | 21.05.2014 | 01.07.2015 | § 10 Abs. 2 | aufgehoben | - |
 | 21.05.2014 | 01.07.2015 | § 22 Abs. 3 | aufgehoben | - |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 2, lit. c) | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -598,6 +599,7 @@ KB 12.06.2010
 | Erlass | 09.06.2010 | 01.01.2012 | Erstfassung | KB 12.06.2010 |
 | § 9a | 13.11.2013 | 29.12.2013 | eingefügt | - |
 | § 10 Abs. 2 | 21.05.2014 | 01.07.2015 | aufgehoben | - |
+| § 18 Abs. 2, lit. c) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 22 Abs. 3 | 21.05.2014 | 01.07.2015 | aufgehoben | - |
 | § 41 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 42 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
