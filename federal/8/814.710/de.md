@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV)"
 short: "NISV"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20120701-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-38-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.710
 
 (NISV)
-vom 23. Dezember 1999 (Stand am 1. Juli 2012)
+vom 23. Dezember 1999 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12 Absatz 2, 13 Absatz 1, 16 Absatz 2, 38 Absatz 3 und
@@ -65,6 +65,10 @@ c.
 von militärischen Anlagen, soweit die Strahlung auf Angehörige der Armee
 einwirkt;
 
+d.
+
+von elektrischen Geräten wie Mikrowellenöfen, Kochherden, Elektrowerkzeugen oder Mobiltelefonen.
+
 AS 2000 213
 1
 SR 814.01
@@ -77,11 +81,8 @@ die V vom 17. Okt. 2001 (SR 812.213).
 1
 
 814.710
-d.
 
 Schutz des ökologischen Gleichgewichts
-
-von elektrischen Geräten wie Mikrowellenöfen, Kochherden, Elektrowerkzeugen oder Mobiltelefonen.
 
 3 Sie regelt auch nicht die Begrenzung der Einwirkungen von Strahlung auf elektri-
 
@@ -93,19 +94,22 @@ Begriffe
 1 Anlagen gelten als alt, wenn der Entscheid, der die Bauarbeiten oder die Aufnahme
 
 des Betriebs ermöglicht, bei Inkrafttreten dieser Verordnung rechtskräftig war.
-2 Anlagen gelten als neu, wenn:
+Anlagen nach Anhang 1 Ziffer 1, die mehrere Leitungen umfassen, gelten als alt,
+wenn mindestens eine Leitung bei Inkrafttreten dieser Verordnung rechtskräftig
+bewilligt war. 4
+2 Anlagen gelten als neu, wenn sie:
 
 a.
 
-der Entscheid, der die Bauarbeiten oder die Aufnahme des Betriebs ermöglicht, bei Inkrafttreten dieser Verordnung noch nicht rechtskräftig war;
+die Voraussetzungen von Absatz 1 nicht erfüllen;
 
 b.
 
-sie an einen anderen Standort verlegt werden; oder
+an einen anderen Standort verlegt werden; oder
 
 c.
 
-sie am bisherigen Standort ersetzt werden; davon ausgenommen sind Eisenbahnen und Strassenbahnen (Anh. 1 Ziff. 5).
+am bisherigen Standort ersetzt werden; davon ausgenommen sind Eisenbahnen (Anhang 1 Ziff. 5).5
 
 3 Als Orte mit empfindlicher Nutzung gelten:
 
@@ -118,8 +122,8 @@ b.
 
 öffentliche oder private, raumplanungsrechtlich festgesetzte Kinderspielplätze;
 
-c.4 diejenigen Bereiche von unüberbauten Grundstücken, in denen Nutzungen
-nach den Buchstaben a und b zugelassen sind.
+c.6 diejenigen Bereiche von unüberbauten Grundstücken, in denen Nutzungen
+nach den Buchstaben a und b zugelassen sind.7
 4 Technisch und betrieblich möglich sind Massnahmen zur Emissionsbegrenzung,
 
 die:
@@ -140,25 +144,35 @@ ist von einem mittleren Betrieb der entsprechenden Klasse auszugehen.
 6 Der Anlagegrenzwert ist eine Emissionsbegrenzung für die von einer Anlage allein
 
 erzeugte Strahlung.
+
+4
+5
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1135).
+Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1135).
+Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3565).
+Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1135).
+
+Schutz vor nichtionisierende Strahlung. V
+
+814.710
+
 7 Berührungsstrom ist der elektrische Strom, der fliesst, wenn ein Mensch ein nicht
 
 mit einer Spannungsquelle verbundenes, leitfähiges Objekt berührt, das durch ein
 elektrisches oder magnetisches Feld aufgeladen wird.
+8 Körperableitstrom8 ist der elektrische Strom, der von einem in einem elektrischen
 
-4
-
-2
-
-Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3565).
-
-Nichtionisierende Strahlung
-
-814.710
-
-8 Induzierter Körperableitstrom ist der elektrische Strom, der von einem in einem
-
-elektrischen Feld stehenden Menschen gegen die Erde abfliesst, ohne dass ein leitfähiges Objekt berührt wird.
+Feld stehenden Menschen gegen die Erde abfliesst, ohne dass ein leitfähiges Objekt
+berührt wird.
 9 Die äquivalente Strahlungsleistung (ERP) ist die einer Antenne zugeführte Sende-
 
 leistung, multipliziert mit dem Antennengewinn in Hauptstrahlrichtung, bezogen auf
@@ -198,6 +212,10 @@ Objekten an.
 Art. 6
 Wird eine neue Anlage nach ihrer Inbetriebnahme im Sinne von Anhang 1 geändert,
 so gelten die Vorschriften über die Emissionsbegrenzung bei neuen Anlagen.
+8
+
+Ausdruck gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1135). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 3
 
@@ -233,23 +251,12 @@ um höchstens die Hälfte verlängern, wenn die Durchführung der Emissionsbegre
 rungsfrist höchstens drei Jahre. Die Behörde legt kürzere Fristen fest, mindestens
 aber drei Monate, wenn die Massnahmen ohne erhebliche Investitionen durchgeführt
 werden können.
-Art. 9
+Art. 99
 
 Änderung alter Anlagen
 
-1 Wird eine alte Anlage im Sinne von Anhang 1 geändert, so müssen im massgeben-
-
-den Betriebszustand folgende Anforderungen erfüllt sein:
-a.
-
-An Orten mit empfindlicher Nutzung, bei denen vor der Änderung der Anlagegrenzwert überschritten war, darf die magnetische Flussdichte beziehungsweise die elektrische Feldstärke nicht zunehmen.
-
-b.
-
-An den anderen Orten mit empfindlicher Nutzung darf der Anlagegrenzwert
-nach Anhang 1 nicht überschritten werden.
-
-2 Die Behörde bewilligt Ausnahmen nach Massgabe von Anhang 1.
+Wird eine alte Anlage im Sinne von Anhang 1 geändert, so gelten die Vorschriften
+über die Emissionsbegrenzung bei neuen Anlagen, soweit Anhang 1 keine abweichenden Vorschriften enthält.
 
 4. Abschnitt: Mitwirkung und Kontrolle
 Art. 10
@@ -260,23 +267,27 @@ Der Inhaber einer Anlage ist verpflichtet, der Behörde auf Verlangen die für d
 Vollzug erforderlichen Auskünfte, namentlich Angaben nach Artikel 11 Absatz 2, zu
 erteilen. Nötigenfalls hat er Messungen oder andere Abklärungen durchzuführen
 oder zu dulden.
-
-4
-
-Nichtionisierende Strahlung
-
 Art. 11
-
-814.710
 
 Meldepflicht
 
 1 Der Inhaber einer Anlage, für die Anhang 1 Emissionsbegrenzungen festlegt, muss
 
 der für die Bewilligung zuständigen Behörde ein Standortdatenblatt einreichen,
+9
+
+4
+
+Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1135).
+
+Schutz vor nichtionisierende Strahlung. V
+
+814.710
+
 bevor die Anlage neu erstellt, an einen andern Standort verlegt, am bestehenden
 Standort ersetzt oder im Sinne von Anhang 1 geändert wird. Ausgenommen sind
-elektrische Hausinstallationen (Anh. 1 Ziff. 4).5
+elektrische Hausinstallationen (Anh. 1 Ziff. 4).10
 2 Das Standortdatenblatt muss enthalten:
 
 a.
@@ -309,16 +320,12 @@ Kontrolle
 2 Zur Kontrolle der Einhaltung des Anlagegrenzwertes nach Anhang 1 führt sie
 
 Messungen oder Berechnungen durch, lässt solche durchführen oder stützt sich auf
-die Ermittlungen Dritter. Das Bundesamt für Umwelt (BAFU)6 empfiehlt geeignete
+die Ermittlungen Dritter. Das Bundesamt für Umwelt (BAFU)11 empfiehlt geeignete
 Mess- und Berechnungsmethoden.
 3 Wird wegen gewährter Ausnahmen der Anlagegrenzwert nach Anhang 1 bei neuen
 
 oder geänderten Anlagen überschritten, so misst die Behörde periodisch die von diesen Anlagen erzeugte Strahlung oder lässt diese messen. Sie kontrolliert innert sechs
 Monaten nach der Inbetriebnahme, ob:
-
-5
-6
-
 a.
 
 die der Verfügung zugrunde liegenden Angaben über den Betrieb zutreffen;
@@ -328,18 +335,6 @@ b.
 
 die verfügten Anordnungen befolgt werden.
 
-Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3565).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-
-5
-
-814.710
-
-Schutz des ökologischen Gleichgewichts
-
 3. Kapitel: Immissionen
 Art. 13
 
@@ -348,6 +343,21 @@ Geltung der Immissionsgrenzwerte
 1 Die Immissionsgrenzwerte nach Anhang 2 müssen überall eingehalten sein, wo
 
 sich Menschen aufhalten können.
+10
+11
+
+Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3565).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+5
+
+814.710
+
+Schutz des ökologischen Gleichgewichts
+
 2 Sie gelten nur für Strahlung, die gleichmässig auf den ganzen menschlichen Körper
 
 einwirkt.
@@ -369,7 +379,7 @@ betriebseigenen Quellen nicht berücksichtigt.
 
 4 Die Immissionen werden als elektrische Feldstärke, magnetische Feldstärke, mag-
 
-netische Flussdichte, induzierter Körperableitstrom oder Berührungsstrom für denjenigen Betriebszustand der Anlage ermittelt, bei dem sie am höchsten sind.
+netische Flussdichte, Körperableitstrom oder Berührungsstrom für denjenigen Betriebszustand der Anlage ermittelt, bei dem sie am höchsten sind.
 5 Soweit in Anhang 2 eine Mittelungsdauer festgelegt ist, werden die Immissionen
 
 während der Mittelungsdauer quadratisch gemittelt; andernfalls ist der höchste
@@ -386,12 +396,6 @@ Bauzonen dürfen nur dort ausgeschieden werden, wo die Anlagegrenzwerte nach
 Anhang 1 von bestehenden und raumplanungsrechtlich festgesetzten geplanten
 Anlagen eingehalten sind oder mit planerischen oder baulichen Massnahmen eingehalten werden können.
 
-6
-
-Nichtionisierende Strahlung
-
-814.710
-
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 17
@@ -404,6 +408,12 @@ Art. 18
 Vollzug durch den Bund
 
 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
+6
+
+Schutz vor nichtionisierende Strahlung. V
+
+814.710
+
 sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der Kantone
 gilt Artikel 41 Absätze 2 und 4 des Gesetzes; gesetzliche Geheimhaltungspflichten
 bleiben vorbehalten.
@@ -420,25 +430,30 @@ Koordination zuständige Behörde.
 2 Die koordinierende Behörde geht nach den Koordinationsgrundsätzen des Raum-
 
 planungsgesetzes vom 22. Juni 1979 vor
-Art. 19a7
+Art. 19a12
 
 Geoinformation
 
 Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 20088 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200813 als Fachstelle des Bundes bezeichnet ist.
 
 2. Abschnitt: Übergangsbestimmung und Inkrafttreten
-Art. 209
+Art. 2014
 
 Übergangsbestimmung zur Änderung vom 1. Juli 2009
 
 Anlagen, die vor Inkrafttreten der Änderung vom 1. Juli 2009 rechtskräftig bewilligt
 waren und den Anforderungen nach Artikel 4 und 5 entsprachen, müssen die Bestimmungen nach Anhang 1 einhalten, sobald sie ersetzt, an einen andern Standort
 verlegt oder im Sinne von Anhang 1 geändert werden.
+Art. 21
 
-7
-8
-9
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Februar 2000 in Kraft.
+
+12
+13
+14
 
 Eingefügt durch Anhang 2 Ziff. 12 der V vom 21. Mai 2008 über Geoinformation,
 in Kraft seit 1. Juli 2008 (AS 2008 2809).
@@ -449,21 +464,10 @@ Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009
 7
 
 814.710
-Art. 21
 
 Schutz des ökologischen Gleichgewichts
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Februar 2000 in Kraft.
-
-8
-
-814.710
-
-Nichtionisierende Strahlung
-
-Anhang 110
+Anhang 115
 (Art. 4, 6, 8 Abs. 1, 9, 11, 12 und 16)
 
 Vorsorgliche Emissionsbegrenzungen
@@ -495,42 +499,77 @@ Begriffe
 1 Ein Phasenleiter ist ein einzelner, unter Spannung stehender Leiter.
 2 Ein Leitungsstrang umfasst alle Phasenleiter, die zum gleichen Stromkreis gehö-
 
-ren. Es sind dies bei Dreiphasensystemen die drei Phasenleiter R, S und T, bei Einphasensystemen die beiden Phasenleiter U und V.
-3 Eine Leitung besteht aus der Gesamtheit aller Phasen- und Erdleiter auf einem
+ren. Es sind dies bei Dreiphasensystemen die drei Phasenleiter L1, L2 und L3, bei
+Einphasensystemen die beiden Phasenleiter U und V.
+3 Eine Leitung besteht aus der Gesamtheit aller Phasen- und Erdleiter einschliesslich
 
-Tragwerk oder in einer erdverlegten Kabelanlage. Sie kann einen oder mehrere Leitungsstränge umfassen.
-4 Eine Anlage umfasst innerhalb eines zu beurteilenden Abschnittes alle Leitungen,
+der Tragwerke bei Freileitungen oder der baulichen Umhüllungen bei Kabelleitungen. Sie kann einen oder mehrere Leitungsstränge umfassen.
+4 Eine Anlage umfasst innerhalb eines zu beurteilenden Abschnittes entweder alle
 
-die in einem engen räumlichen Zusammenhang stehen, unabhängig davon, in welcher Reihenfolge sie erstellt oder geändert werden.
-5 In einem engen räumlichen Zusammenhang stehen zwei Leitungen, wenn sich ihre
+Freileitungen oder alle Kabelleitungen, die in einem engen räumlichen Zusammenhang stehen, unabhängig davon, in welcher Reihenfolge sie erstellt oder geändert
+werden.
+5 In einem engen räumlichen Zusammenhang stehen zwei Freileitungen oder zwei
 
-Nahbereiche berühren oder überlappen.
+Kabelleitungen, wenn sich ihre Nahbereiche berühren oder überlappen.
 6 Der Nahbereich einer Leitung ist der Raum, in dem die von der Leitung allein
 
 erzeugte magnetische Flussdichte den Anlagegrenzwert überschreitet. Massgebend
-sind die Ströme nach Ziffer 13 Absätze 2 und 3 und die optimierte Phasenbelegung.
+sind die Ströme nach Ziffer 13 Absätze 2 und 3 und die optimierte Phasenbelegung
+bei gleichläufiger Lastflussrichtung.
+7 Als Änderung einer Anlage gelten:
 
-10
+a.
 
+15
+
+8
+
+bauliche Anpassungen, bei denen der Bodenabstand von Phasenleitern einer
+Freileitung oder die Verlegetiefe von Phasenleitern einer erdverlegten Kabelleitung verkleinert wird;
 Bereinigt gemäss Ziff. IV 34 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts (AS 2007 4477), Ziff. I der V vom 1. Juli 2009 (AS 2009 3565) und Beilage 2 Ziff. II 6 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+Bundesrechts (AS 2007 4477), Ziff. I der V vom 1. Juli 2009 (AS 2009 3565),
+Beilage 2 Ziff. II 6 der V vom 16. Nov. 2011 (AS 2011 6233) und Ziff. II der V vom
+23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1135).
 
-9
+Schutz vor nichtionisierende Strahlung. V
 
 814.710
 
-Schutz des ökologischen Gleichgewichts
+b.
 
-7 Das Leitungstrassee ist der Bereich unter einer Freileitung oder über einer erdver-
+bauliche Anpassungen, bei denen der Abstand zwischen den Phasenleitern
+gleicher Frequenz einer Leitung vergrössert wird;
 
-legten Kabelleitung. Es wird seitlich durch die äussersten Phasenleiter begrenzt.
-8 Als Änderung einer Anlage gilt die Änderung der Anzahl Leitungsstränge, der
+c.
 
-Leiteranordnung, der Phasenbelegung oder des massgebenden Betriebszustandes.
+die Erstellung einer neuen Leitung in einem engen räumlichen Zusammenhang mit einer bestehenden Leitung;
+
+d.
+
+der Rückbau einer Leitung, die in einem engen räumlichen Zusammenhang
+mit einer anderen Leitung steht;
+
+e.
+
+die Änderung der Anzahl dauerhaft betriebener Leitungsstränge;
+
+f.
+
+die Umnutzung bestehender Leitungsstränge für Stromsysteme anderer Frequenz; oder
+
+g.
+
+die dauerhafte Änderung des massgebenden Stroms nach Ziffer 13 Absätze 2
+und 3.
+
+8 Bei einer alten Anlage, die mehrere Leitungen umfasst, gelten der Ersatz einer
+
+Leitung durch eine Leitung gleicher Technologie oder der Rückbau einer Leitung als
+Änderung der Anlage, wenn dabei mindestens eine Leitung, die vor dem Inkrafttreten dieser Verordnung rechtskräftig bewilligt war, bestehen bleibt.
 
 13
 
-Massgebender Betriebszustand
+Massgebender Betriebszustand und massgebender Strom
 
 1 Als massgebender Betriebszustand gilt der gleichzeitige Betrieb aller Leitungs-
 
@@ -544,12 +583,13 @@ für Freileitungen: der nach dem Stand der Technik berechnete maximal zulässige
 b.
 
 für Kabelleitungen: der nach dem Stand der Technik, namentlich nach der
-Norm IEC 6028711 berechnete maximal zulässige Dauerstrom.
+Norm IEC 6028716 berechnete maximal zulässige Dauerstrom.
 
 3 Die
 
 Behörde kann in der Plangenehmigungsverfügung für den massgebenden
-Strom einen niedrigeren Wert als nach Absatz 2 festlegen.
+Strom einen niedrigeren Wert als nach Absatz 2 festlegen. Dieser muss während
+mindestens 98 Prozent der Zeit eines Jahres eingehalten werden.
 
 14
 
@@ -558,7 +598,18 @@ Anlagegrenzwert
 Der Anlagegrenzwert für den Effektivwert der magnetischen Flussdichte beträgt
 1 µT.
 
+16
+
+International Standard IEC 60287, Electric cables – Calculation of the current rating.
+Bezugsquelle: Electrosuisse (www.electrosuisse.ch)
+
+9
+
+814.710
+
 15
+
+Schutz des ökologischen Gleichgewichts
 
 Neue Anlagen
 
@@ -567,45 +618,81 @@ Neue Anlagen
 licher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
 
-11
-
-10
-
 a.
 
-die Phasenbelegung, soweit dies technisch und betrieblich möglich ist, so
-optimiert ist, dass die magnetische Flussdichte ausserhalb des Leitungstrassees im massgebenden Betriebszustand minimiert wird; und
+die Phasenbelegung, soweit dies technisch und betrieblich möglich ist, optimiert ist; und
 
 b.
 
-alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
-Standort, eine andere Leiteranordnung, die Verkabelung oder Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar sind,
-getroffen wurden.
+alle anderen Massnahmen zur Begrenzung der magnetischen Flussdichte,
+wie die Errichtung an einem anderen Standort, eine andere Leiteranordnung,
+Verkabelungen oder Abschirmungen, getroffen werden, die technisch und
+betrieblich möglich und wirtschaftlich tragbar sind.
 
-International Standard IEC 60287, Electric cables – Calculation of the current rating.
-Bezugsquelle: Electrosuisse (www.electrosuisse.ch)
+3 Die
 
-Nichtionisierende Strahlung
+Massnahmen nach Absatz 2 sind so auszuführen, dass im massgebenden
+Betriebszustand das Ausmass der Überschreitung des Anlagegrenzwerts minimiert
+wird.
 
 16
 
-814.710
-
 Alte Anlagen
 
-1 Überschreitet die von einer alten Anlage erzeugte Strahlung im massgebenden
+1 Überschreitet die von einer alten Anlage erzeugte magnetische Flussdichte im
 
-Betriebszustand an Orten mit empfindlicher Nutzung den Anlagegrenzwert, so ist
-die Phasenbelegung, soweit dies technisch und betrieblich möglich ist, so zu optimieren, dass die magnetische Flussdichte an diesen Orten minimiert wird.
+massgebenden Betriebszustand an Orten mit empfindlicher Nutzung den Anlagegrenzwert, so ist die Phasenbelegung, soweit dies technisch und betrieblich möglich
+ist, so zu optimieren, dass das Ausmass der Überschreitung minimiert wird.
 2 Die Sanierungsfrist nach Artikel 8 Absatz 1 beträgt höchstens drei Jahre.
 
 17
 
 Änderung alter Anlagen
 
-Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
-Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzungen nach Ziffer 15
-Absatz 2 erfüllt sind.
+1 Geänderte alte Anlagen müssen im massgebenden Betriebszustand an Orten mit
+
+empfindlicher Nutzung den Anlagegrenzwert einhalten.
+2 Der Anlagegrenzwert darf überschritten werden, wenn der Inhaber der Anlage
+
+nachweist, dass:
+a.
+
+die Phasenbelegung, soweit dies technisch und betrieblich möglich ist, optimiert ist; und
+
+b.
+
+alle Massnahmen nach Ziffer 15 Absatz 2 Buchstabe b getroffen werden,
+soweit sie nicht unter den Vorbehalt von Absatz 3 fallen.
+
+3 Folgende Massnahmen müssen nicht getroffen werden:
+
+10
+
+a.
+
+die Verkabelung von Leitungssträngen einer Nennspannung von 220 kV oder mehr;
+
+b.
+
+die Verkabelung von Leitungssträngen der Frequenz von 16,7 Hz;
+
+c.
+
+die Verlegung an einen anderen Standort von Leitungen mit Leitungssträngen einer Nennspannung von 220 kV oder mehr; oder
+
+d.
+
+die Verlegung von Kabelleitungen an einen anderen Standort.
+
+Schutz vor nichtionisierende Strahlung. V
+
+814.710
+
+4 Die
+
+Massnahmen nach Absatz 2 sind so auszuführen, dass im massgebenden
+Betriebszustand das Ausmass der Überschreitung des Anlagegrenzwerts minimiert
+wird.
 
 2
 21
@@ -644,26 +731,11 @@ Neue und alte Anlagen
 1 Neue und alte Anlagen müssen im massgebenden Betriebszustand an Orten mit
 
 empfindlicher Nutzung den Anlagegrenzwert einhalten.
-
-11
-
-814.710
-
-Schutz des ökologischen Gleichgewichts
-
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass
 
-alle Massnahmen zur Begrenzung der Strahlung, wie ein anderer Standort oder
-Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar
-sind, getroffen wurden.
-
-26
-
-Änderung alter Anlagen
-
-Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
-Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzung nach Ziffer 25
-Absatz 2 erfüllt ist.
+alle Massnahmen zur Begrenzung der magnetischen Flussdichte, wie die Errichtung
+an einem anderen Standort oder Abschirmungen, getroffen werden, die technisch
+und betrieblich möglich und wirtschaftlich tragbar sind.
 
 3
 31
@@ -674,12 +746,28 @@ Geltungsbereich
 Die Bestimmungen dieser Ziffer gelten für Anlagen zur Transformation zwischen
 zwei verschiedenen Hochspannungsebenen sowie für Hochspannungsschaltanlagen.
 
+11
+
+814.710
+
 32
+
+Schutz des ökologischen Gleichgewichts
 
 Begriffe
 
-1 Eine Anlage umfasst alle unter Hochspannung stehenden Teile eines Unterwerks
-oder einer Schaltanlage.
+1 Eine Anlage umfasst:
+
+a.
+
+alle unter Hochspannung stehenden Teile eines Unterwerks oder einer
+Schaltanlage;
+
+b.
+
+bei einem Unterwerk oder einer Schaltanlage zur Speisung von Fahrleitungsanlagen nach Anhang 4 Buchstabe c der Eisenbahnverordnung vom
+23. November 198317 (EBV) zusätzlich die Rückstrom führenden Teile.
+
 2 Als Änderung einer Anlage gilt die Erhöhung der Nennleistung oder die Verschie-
 
 bung oder Erweiterung von Teilen, die unter Hochspannung stehen.
@@ -688,7 +776,11 @@ bung oder Erweiterung von Teilen, die unter Hochspannung stehen.
 
 Massgebender Betriebszustand
 
-Als massgebender Betriebszustand gilt der Betrieb mit Nennleistung.
+1 Als massgebender Betriebszustand gilt der Betrieb mit Nennleistung.
+2 Als massgebender Betriebszustand von Anlagen zur Speisung von Fahrleitungsan-
+
+lagen nach Anhang 4 Buchstabe c EBV gilt die Kombination des Betriebszustands
+nach Absatz 1 für die Seite der Oberspannung und des Betriebszustands nach Ziffer 53 für die Seite der Unterspannung.
 
 34
 
@@ -706,96 +798,73 @@ Neue und alte Anlagen
 empfindlicher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass
 
-alle Massnahmen zur Begrenzung der Strahlung, wie ein anderer Standort oder
+alle Massnahmen zur Begrenzung der magnetischen Flussdichte, wie die Errichtung
+an einem anderen Standort oder Abschirmungen, getroffen werden, die technisch
+und betrieblich möglich und wirtschaftlich tragbar sind.
+
+4
+
+Elektrische Hausinstallationen
+
+1 Die Bestimmungen dieser Ziffer gelten für Hausinstallationen nach Artikel 14 des
+
+Elektrizitätsgesetzes vom 24. Juni 190218 unter Ausschluss von fest angeschlossenen
+sowie gesteckten ortsfesten Erzeugnissen.
+
+17
+18
 
 12
 
-Nichtionisierende Strahlung
+SR 742.141.1
+SR 734.0
+
+Schutz vor nichtionisierende Strahlung. V
 
 814.710
 
-Abschirmungen, die technisch und betrieblich möglich und wirtschaftlich tragbar
-sind, getroffen wurden.
+2 Hausinstallationen sind nach dem anerkannten Stand der Technik so auszuführen,
 
-36
+dass die magnetische Flussdichte an den Orten mit empfindlicher Nutzung minimiert
+wird.
+3 Als anerkannter Stand der Technik gelten insbesondere die Vorschriften der Nie-
 
-Änderung alter Anlagen
-
-Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
-Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzung nach Ziffer 35
-Absatz 2 erfüllt ist.
-
-4
-41
-
-Elektrische Hausinstallationen
-Geltungsbereich
-
-Die Bestimmungen dieser Ziffer gelten für Hausinstallationen nach Artikel 14 des
-Elektrizitätsgesetzes vom 24. Juni 190212 unter Ausschluss von fest angeschlossenen
-sowie gesteckten ortsfesten Erzeugnissen.
-
-42
-
-Neue Anlagen
-
-Neue Hausinstallationen sind nach dem anerkannten Stand der Technik auszuführen.
-Insbesondere müssen folgende Massnahmen ergriffen werden:
+derspannungs-Installationsnorm (NIN)19.
 
 5
 51
 
-a.
-
-Speiseleitungen ab Verteiltafeln sind möglichst sternförmig anzuordnen.
-
-b.
-
-Schlaufen in Speiseleitungen sind zu vermeiden.
-
-c.
-
-Hauptverteilsysteme dürfen nicht in der Nähe des Schlafbereichs eingerichtet werden.
-
-Eisenbahnen und Strassenbahnen
+Eisenbahnen
 Geltungsbereich
 
-Die Bestimmungen dieser Ziffer gelten für Eisenbahnen und Strassenbahnen, die mit
-Wechselstrom betrieben werden.
+Die Bestimmungen dieser Ziffer gelten für Eisenbahnen, die mit Wechselstrom
+betrieben werden.
 
 52
 
 Begriffe
 
-1 Eine Anlage umfasst die Fahrleitungsanlage sowie die Bahnrückstrom- und Er-
+1 Eine
 
-dungsanlage nach Anhang 4 der Eisenbahnverordnung vom 23. November 198313.
-2 Als Änderung einer Anlage gilt der Ausbau auf mehr Spuren.
+Anlage umfasst innerhalb eines zu beurteilenden Streckenabschnitts die
+Fahrleitungsanlage sowie die Bahnrückstrom- und Erdungsanlage nach Anhang 4
+Buchstaben c und d EBV.
 
-12
-13
-
-SR 734.0
-SR 742.141.1
-
-13
-
-814.710
+2 Als Änderung einer Anlage gilt der Ausbau auf mehr elektrifizierte Streckengleise.
 
 53
 
-Schutz des ökologischen Gleichgewichts
-
 Massgebender Betriebszustand
 
-Als massgebender Betriebszustand gilt der fahrplanmässige Betrieb mit Personenund Güterzügen.
+Als massgebender Betriebszustand gilt der vorgesehene Betrieb von Personen- und
+Güterzügen mit dem dazu erforderlichen, in die Fahrleitung eingespeisten und über
+24 Stunden gemittelten Strom.
 
 54
 
 Anlagegrenzwert
 
-Der Anlagegrenzwert für den Effektivwert der magnetischen Flussdichte beträgt
-1 T, gemessen als Mittelwert während 24 Stunden.
+Der Anlagegrenzwert für den über 24 Stunden gemittelten Effektivwert der magnetischen Flussdichte beträgt 1 T.
 
 55
 
@@ -806,49 +875,67 @@ Neue Anlagen
 licher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
 
-56
-
 a.
 
-die Anlage mit einem Rückleiter möglichst nahe beim Fahrdraht ausgerüstet
-ist; und
+19
 
+die Anlage mit einem Rückleiter möglichst nahe bei den Hinleitern ausgerüstet ist, welche die grössten Ströme führen; und
+
+SN 411000:2015. Die in dieser Verordnung genannten technischen Normen können beim
+Bundesamt für Umwelt, 3003 Bern, kostenlos eingesehen oder gegen Entgelt bei der
+Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+bezogen werden.
+
+13
+
+814.710
 b.
 
-alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
-Standort oder Abschirmungen, die technisch und betrieblich möglich und
-wirtschaftlich tragbar sind, getroffen wurden.
+56
+
+Schutz des ökologischen Gleichgewichts
+
+alle anderen Massnahmen zur Begrenzung der magnetischen Flussdichte,
+wie die Errichtung an einem anderen Standort oder Abschirmungen, getroffen werden, die technisch und betrieblich möglich und wirtschaftlich tragbar
+sind.
 
 Alte Anlagen
 
-Überschreitet die von einer alten Anlage erzeugte Strahlung im massgebenden
-Betriebszustand an Orten mit empfindlicher Nutzung den Anlagegrenzwert, so ist
-die Anlage mit einem Rückleiter möglichst nahe beim Fahrdraht auszurüsten.
+Überschreitet die von einer alten Anlage erzeugte magnetische Flussdichte im massgebenden Betriebszustand an Orten mit empfindlicher Nutzung den Anlagegrenzwert, so ist die Anlage mit einem Rückleiter auszurüsten.
 
 57
 
 Änderung alter Anlagen
 
-Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
-Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzungen nach Ziffer 55
+1 Geänderte alte Anlagen müssen im massgebenden Betriebszustand folgende An-
+
+forderungen erfüllen:
+a.
+
+an Orten mit empfindlicher Nutzung, bei denen vor der Änderung der Anlagegrenzwert überschritten war, darf die magnetische Flussdichte nicht zunehmen; und
+
+b.
+
+an den anderen Orten mit empfindlicher Nutzung darf der Anlagegrenzwert
+nicht überschritten werden.
+
+2 Die Behörde bewilligt Ausnahmen, wenn die Voraussetzungen nach Ziffer 55
+
 Absatz 2 erfüllt sind.
 
 6
-61
 
 Sendeanlagen für Mobilfunk und drahtlose
 Teilnehmeranschlüsse
 Geltungsbereich
+
+61
 
 1 Die Bestimmungen dieser Ziffer gelten für Sendeanlagen für zellularen Mobilfunk
 
 und Sendeanlagen für drahtlose Teilnehmeranschlüsse; ausgenommen sind:
 
 14
-
-Nichtionisierende Strahlung
-
-814.710
 
 a.
 
@@ -867,7 +954,11 @@ ERP von 6 W oder weniger aufweisen, und:
 2. weniger als 5 m von anderen Sendeantennen entfernt sind, sofern sie
 mit diesen zusammen eine ERP von höchstens 6 W aufweisen.
 
+Schutz vor nichtionisierende Strahlung. V
+
 62
+
+814.710
 
 Begriffe
 
@@ -922,13 +1013,8 @@ die Erhöhung der ERP über den bewilligten Höchstwert hinaus; oder
 e.
 
 die Änderung von Senderichtungen über den bewilligten Winkelbereich hinaus.
-15
-
-814.710
 
 63
-
-Schutz des ökologischen Gleichgewichts
 
 Massgebender Betriebszustand
 
@@ -944,6 +1030,11 @@ a.
 
 für Anlagen, die ausschliesslich im Frequenzbereich um 900 MHz oder in
 niedrigeren Frequenzbereichen senden: 4,0 V/m;
+15
+
+814.710
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -984,7 +1075,7 @@ Begriffe
 die aus einem engen räumlichen Zusammenhang senden.
 2 Als Änderung einer Anlage gilt:
 
-16
+73
 
 a.
 
@@ -998,10 +1089,6 @@ c.
 
 die Erweiterung mit zusätzlichen Sendeantennen;
 
-Nichtionisierende Strahlung
-
-814.710
-
 d.
 
 die Erhöhung der ERP über den bewilligten Höchstwert hinaus; oder
@@ -1009,8 +1096,6 @@ die Erhöhung der ERP über den bewilligten Höchstwert hinaus; oder
 e.
 
 die Änderung von Senderichtungen über den bewilligten Winkelbereich hinaus.
-
-73
 
 Massgebender Betriebszustand
 
@@ -1021,6 +1106,10 @@ Als massgebender Betriebszustand gilt der Betrieb mit der maximalen Sendeleistun
 Anlagegrenzwert
 
 Der Anlagegrenzwert für den Effektivwert der elektrischen Feldstärke beträgt:
+16
+
+Schutz vor nichtionisierende Strahlung. V
+
 a.
 
 für Langwellen- und Mittelwellensender: 8,5 V/m;
@@ -1031,6 +1120,8 @@ für alle übrigen Sendeanlagen: 3,0 V/m.
 
 75
 
+814.710
+
 Neue und alte Anlagen
 
 1 Neue und alte Anlagen müssen im massgebenden Betriebszustand an Orten mit
@@ -1038,23 +1129,16 @@ Neue und alte Anlagen
 empfindlicher Nutzung den Anlagegrenzwert einhalten.
 2 Die Behörde bewilligt Ausnahmen, wenn der Inhaber der Anlage nachweist, dass:
 
-76
-
 a.
 
 die Anlage mit der niedrigsten Sendeleistung betrieben wird, die für die Erfüllung des vorgesehenen Zwecks der Anlage notwendig ist; und
 
 b.
 
-alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
-Standort oder Abschirmungen, die technisch und betrieblich möglich und
-wirtschaftlich tragbar sind, getroffen wurden.
-
-Änderung alter Anlagen
-
-Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
-Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzungen nach Ziffer 75
-Absatz 2 erfüllt sind.
+alle anderen Massnahmen zur Begrenzung der elektrischen Feldstärke, wie
+die Errichtung an einem anderen Standort oder Abschirmungen, getroffen
+werden, die technisch und betrieblich möglich und wirtschaftlich tragbar
+sind.
 
 8
 81
@@ -1066,13 +1150,7 @@ Die Bestimmungen dieser Ziffer gelten für Radarsendeanlagen, die im massgebende
 ERP von mehr als 6 W aufweisen und die während mindestens 800 Stunden pro Jahr
 am gleichen Standort senden.
 
-17
-
-814.710
-
 82
-
-Schutz des ökologischen Gleichgewichts
 
 Begriffe
 
@@ -1105,7 +1183,13 @@ f.
 
 die Änderung des Abtastzyklus.
 
+17
+
+814.710
+
 83
+
+Schutz des ökologischen Gleichgewichts
 
 Massgebender Betriebszustand
 
@@ -1135,27 +1219,14 @@ die Anlage mit der niedrigsten Sendeleistung betrieben wird, die für die Erfül
 
 b.
 
-alle anderen Massnahmen zur Begrenzung der Strahlung, wie ein anderer
-Standort oder Abschirmungen, die technisch und betrieblich möglich und
-wirtschaftlich tragbar sind, getroffen wurden.
-
-Nichtionisierende Strahlung
-
-86
+alle anderen Massnahmen zur Begrenzung der elektrischen Feldstärke, wie
+die Errichtung an einem anderen Standort oder Abschirmungen, getroffen
+werden, die technisch und betrieblich möglich und wirtschaftlich tragbar
+sind.
 
 814.710
 
-Änderung alter Anlagen
-
-Wird eine alte Anlage geändert, so bewilligt die Behörde Ausnahmen von den
-Anforderungen nach Artikel 9 Absatz 1, wenn die Voraussetzungen nach Ziffer 85
-Absatz 2 erfüllt sind.
-
-19
-
-814.710
-
-Schutz des ökologischen Gleichgewichts
+Schutz vor nichtionisierende Strahlung. V
 
 Anhang 2
 (Art. 5, 13, 14, 15, 19)
@@ -1197,8 +1268,6 @@ BG,f (µT)
 40 000
 
 –a
-
-1–8 Hz
 
 10 000
 
@@ -1317,6 +1386,7 @@ BG,f (µT)
 68 / f 1.05
 
 < 1 Hz
+1–8 Hz
 
 f
 
@@ -1328,17 +1398,17 @@ f
 
 Dabei bedeutet f die Frequenz in der in der ersten Tabellenspalte angegebenen Einheit.
 a Massgebend ist der höchste Effektivwert (Art. 14 Abs. 5).
-
-20
-
-814.710
-
-Nichtionisierende Strahlung
-
 2 Zusätzlich zu Absatz 1 gelten bei gepulsten Immissionen für den während der Puls-
 
 dauer gemittelten Effektivwert der elektrischen Feldstärke, der magnetischen Feldstärke und der magnetischen Flussdichte die folgenden Immissionsgrenzwerte:
+
+19
+
+814.710
+
 Frequenz
+
+Schutz des ökologischen Gleichgewichts
 
 Immissionsgrenzwert für den Effektivwert der
 
@@ -1368,19 +1438,18 @@ BP,f (µT)
 
 44 ·
 
-0,12 ·
-
-0,15 ·
-
 2–300 GHz
 
 1950
 
 f
 
+0,12 ·
 5,1
 
 f
+
+0,15 ·
 
 Pulsdauer
 f
@@ -1438,13 +1507,13 @@ für jede Frequenz einzeln ermittelt.
 gen Faktor gewichtet und summiert.
 3 Der Immissionsgrenzwert für jede der nach Ziffer 22 berechneten Summen beträgt 1.
 
-21
+20
 
 814.710
 
-22
+Schutz vor nichtionisierende Strahlung. V
 
-Schutz des ökologischen Gleichgewichts
+22
 
 Summierungsvorschriften
 
@@ -1487,7 +1556,7 @@ BG , f
 
 1 MHz
 
-87
+
 
 10 MHz
 
@@ -1495,17 +1564,36 @@ BG , f
 
 
 
-10 MHz
-
-
-
  65kHz
 
-5
-
-6,25
-
  Ef 
+
+223 Zusätzlich bei
+gepulsten
+Immissionen
+10 MHz–300 GHz
+
+elektrische
+Feldstärke
+magnetische
+Feldstärke
+magnetische
+Flussdichte
+
+224 10 MHz–110 MHz
+
+Körperableitstrom
+
+225 1 Hz–110 MHz
+
+Berührungsstrom
+
+1MHz
+
+–a
+
+Bf
+6,25
 
 2
 
@@ -1534,36 +1622,15 @@ G, f 
 
 6 Minuten
 
-  87   f    E
+
 
-1MHz
+H
 
 
 
-223 Zusätzlich bei
-gepulsten
-Immissionen
-10 MHz–300 GHz
-
-elektrische
-Feldstärke
-magnetische
-Feldstärke
-magnetische
-Flussdichte
-
-224 10 MHz–110 MHz
-
-Induzierter
-Körperableitstrom
-
-225 1 Hz–110 MHz
-
-Berührungsstrom
+  0,73f   f 2    H Gf. f 
 
 1 MHz
-
-
 
 1MHz 
 
@@ -1579,11 +1646,11 @@ Berührungsstrom
 
 B
 
-
-
  1 MHz 
 
 G. f 
+
+
 
   0,92f   f 2    B f 
 
@@ -1645,16 +1712,11 @@ Pulsdauer
 
 1Hz
 
-I B, f
-I B ,G , f
+a
 
-a Massgebend sind die höchsten Effektivwerte (Art. 14 Abs. 5).
+5
 
-22
-
-H
-
-  0,73f   f 2    H Gf. f 
+  87   f    E
 
 100 kHz
 
@@ -1663,18 +1725,18 @@ Flussdichte
 
 –a
 
-Bf
+Hf
+
+ 65kHz
 
 100 kHz
 
 magnetische
 Feldstärke
 
-–a
+87
 
-Hf
-
- 65kHz
+10 MHz
 
 
 
@@ -1705,14 +1767,23 @@ Ef
 
 Mittelungsdauer
 
+I B, f
+
 –a
 
-Nichtionisierende Strahlung
+I B ,G , f
 
-814.710
+Massgebend sind die höchsten Effektivwerte (Art. 14 Abs. 5).
 
 Die Summierung erfolgt jeweils innerhalb des beim Summenzeichen angegebenen
 Frequenzbereichs über alle Frequenzen f, bei denen Immissionen gleichzeitig vorhanden sind.
+
+21
+
+814.710
+
+Schutz des ökologischen Gleichgewichts
+
 Dabei bedeuten:
 f
 
@@ -1774,10 +1845,4 @@ IB,G,f
 Immissionsgrenzwert für den Effektivwert des Berührungsstroms in mA
 bei der Frequenz f nach Ziffer 13
 
-23
-
-814.710
-
-24
-
-Schutz des ökologischen Gleichgewichts
+22
