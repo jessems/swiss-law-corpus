@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43601/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/43608/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinanza sulla gestione finanziaria cantonale (OGFC)
-del 25 settembre 2012 (stato 1 gennaio 2016)
+del 25 settembre 2012 (stato 1 luglio 2016)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1),
@@ -547,9 +547,9 @@ b)
 coordinare l'allestimento del preventivo, del piano finanziario continuo e del
 conto annuale.
 2
-Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determi nanti per i rimborsi. Gli interessi di mora ammontano al massimo al 6 per cento, le
-tasse di diffida al massimo a 30 franchi, per domande d'esecuzione al massimo a 50
-franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi.
+Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determi nanti per i rimborsi. Gli interessi di mora ammontano al massimo al sei per cento, le
+tasse di diffida al massimo a 30 franchi, per domande d'esecuzione al massimo a
+100 franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi. *
 3
 Esso conferisce procure ad avvocati per rappresentare il Cantone in cause di credito.
 Art. 38
@@ -845,6 +845,7 @@ Decisione
 15.12.2015
 15.12.2015
 15.12.2015
+15.02.2016
 
 Entrata in vigore
 01.12.2012
@@ -893,6 +894,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
 
 Elemento
 atto normativo
@@ -941,6 +943,7 @@ Art. 34 cpv. 4
 Art. 34 cpv. 5
 Art. 34 cpv. 6
 Allegato 1
+Art. 37 cpv. 2
 
 Cambiamento
 prima versione
@@ -989,6 +992,7 @@ abrogazione
 abrogazione
 abrogazione
 contenuto modificato
+modifica
 
 Rimando AGS
 2014-039
@@ -1036,6 +1040,7 @@ Rimando AGS
 2015-050
 2015-050
 2015-050
+2016-002
 
 17
 
@@ -1074,6 +1079,7 @@ Art. 36 cpv. 2
 Art. 36 cpv. 2, a)
 Art. 36 cpv. 2, b)
 Art. 36 cpv. 3
+Art. 37 cpv. 2
 Art. 44 cpv. 1
 Art. 44 cpv. 2
 Art. 44 cpv. 3
@@ -1124,6 +1130,7 @@ Decisione
 16.12.2014
 16.12.2014
 16.12.2014
+15.02.2016
 16.12.2014
 16.12.2014
 16.12.2014
@@ -1172,6 +1179,7 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1224,6 +1232,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 modifica titolo
 modifica
 modifica
@@ -1267,6 +1276,7 @@ Rimando AGS
 2014-039
 2014-039
 2014-039
+2016-002
 2014-039
 2014-039
 2014-039
