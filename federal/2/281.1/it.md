@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF)"
 short: "LEF"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla esecuzione e sul fallimento
 281.1
 
 (LEF)1
-dell’11 aprile 1889 (Stato 1° gennaio 2016)
+dell’11 aprile 1889 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 della Costituzione federale2 (Cost.),3
@@ -1105,7 +1105,9 @@ degli oggetti
 confiscati
 
 La realizzazione di oggetti confiscati in virtù di leggi d’ordine penale o
-fiscale oppure in virtù della legge del 1° ottobre 201085 sulla restituzione degli averi di provenienza illecita ha luogo secondo le disposizioni delle relative leggi federali o cantonali.
+fiscale oppure in virtù della legge del 18 dicembre 201585 sui valori
+patrimoniali di provenienza illecita ha luogo secondo le disposizioni
+delle relative leggi federali o cantonali.
 Art. 4586
 
 2. Prestito a
@@ -1147,8 +1149,8 @@ FF 2002 7175).
 Nuovo testo giusta il n. 16 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 RS 211.231
-Nuovo testo giusta il n. 2 dell’all. alla L del 1° ott. 2010 sulla restituzione degli averi di
-provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
+Nuovo testo giusta l’art. 31 cpv. 2 n. 2 della LF del 18 dic. 2007 sui valori patrimoniali di
+provenienza illecita, in vigore dal 1° lug. 2016 (RU 2016 1803; FF 2014 4555).
 RS 196.1
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -8773,6 +8775,7 @@ prima dell’entrata in vigore della presente modifica.
 Disposizione transitoria della modifica del 21 giugno 2013579
 La procedura concordataria è retta dal diritto anteriore se la domanda
 di moratoria è stata presentata prima dell’entrata in vigore della modifica del 21 giugno 2013.
+
 574
 575
 576
@@ -8794,6 +8797,7 @@ RU 2013 4111; FF 2010 5667
 Procedura ordinaria
 
 Indice
+
 Titolo primo: Disposizioni generali
 I. Della organizzazione
 A. Circondari d’esecuzione e circondari dei fallimenti
@@ -8829,7 +8833,6 @@ M. Ricorso
 N. Decisioni nulle
 O. Disposizioni cantonali d’esecuzione
 1. Autorità giudiziarie
-
 128
 
 Art. 1
@@ -8908,7 +8911,8 @@ I. Delle diverse specie d’esecuzione
 A. Oggetto dell’esecuzione e specie d’esecuzione
 B. Esecuzione in via di fallimento
 1. Campo d’applicazione
-2. Durata degli effetti dell’iscrizione nel registro di commercio
+2. Durata degli effetti dell’iscrizione nel registro di
+commercio
 C. Esecuzione in via di realizzazione del pegno
 D. Esecuzione in via di pignoramento
 E. Eccezioni all’esecuzione in via di fallimento
@@ -8926,6 +8930,7 @@ Art. 45
 
 II. Del luogo dell’esecuzione
 A. Foro ordinario d’esecuzione
+...
 B. Fori speciali d’esecuzione
 1. Foro del luogo di dimora
 
@@ -9464,7 +9469,8 @@ G. Responsabilità dei coobbligati
 1. Fideiussione
 2. Fallimento contemporaneo di più coobbligati
 3. Acconto pagato da un coobbligato del fallito
-4. Fallimento contemporaneo della società in nome collettivo, della società in accomandita e dei loro soci
+4. Fallimento contemporaneo della società in nome
+collettivo, della società in accomandita e dei loro soci
 H. Ordine dei creditori
 I. Rapporto tra le classi
 
@@ -9886,6 +9892,7 @@ b. Per decisione del giudice del concordato
 D. Proroga
 E. Revoca
 F. Rapporto con la moratoria ordinaria
+...
 
 142
 

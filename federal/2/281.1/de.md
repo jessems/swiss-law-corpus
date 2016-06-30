@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)"
 short: "SchKG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 281.1
 
 (SchKG)1
-vom 11. April 1889 (Stand am 1. Januar 2016)
+vom 11. April 1889 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung2,3
@@ -1089,9 +1089,8 @@ Gegenstände
 
 Die Verwertung von Gegenständen, welche aufgrund strafrechtlicher
 oder fiskalischer Gesetze oder aufgrund des Bundesgesetzes vom
-1. Oktober 201076 über die Rückerstattung unrechtmässig erworbener
-Vermögenswerte politisch exponierter Personen mit Beschlag belegt
-sind, geschieht nach den zutreffenden eidgenössischen oder kantonalen Gesetzesbestimmungen.
+18. Dezember 201576 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch
+exponierter Personen mit Beschlag belegt sind, geschieht nach den zutreffenden eidgenössischen oder kantonalen Gesetzesbestimmungen.
 Art. 4577
 
 2. Forderungen
@@ -1134,9 +1133,9 @@ nen Sache zu betreiben.80
 Fassung gemäss Anhang Ziff. 16 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 SR 211.231
-Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2010 über die Rückerstattung
-unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit
-1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
+Fassung gemäss Art. 31 Abs. 2 Ziff. 2 des BG vom 18. Dez. 2015 über die Sperrung und
+die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch
+exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
 SR 196.1
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227; BBl 1991 III 1).
@@ -2514,8 +2513,8 @@ Schuldbetreibung und Konkurs. BG
 19. Juni 1959190 über die Invalidenversicherung, die Leistungen gemäss Artikel 12 des Bundesgesetzes vom 19. März
 1965191 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie die Leistungen der
 Familienausgleichskassen;
-10.192 Ansprüche auf Vorsorge- und Freizügigkeitsleistungen gegen
-eine Einrichtung der beruflichen Vorsorge vor Eintritt der Fälligkeit;
+10.192 Ansprüche auf Vorsorge- und Freizügigkeitsleistungen gegen eine Einrichtung der beruflichen Vorsorge vor Eintritt der
+Fälligkeit;
 11.193 Vermögenswerte eines ausländischen Staates oder einer ausländischen Zentralbank, die hoheitlichen Zwecken dienen.
 2 Gegenstände, bei denen von vornherein anzunehmen ist, dass der
 
@@ -7806,14 +7805,12 @@ angeboten hat (Art. 114, 147, 501 OR531).
 Bürgen und Gewährspflichtige ermächtigen, an seiner Stelle über den
 Beitritt zum Nachlassvertrag zu entscheiden.
 Art. 304
-H. Sachwalterbericht; öffentliche Bekanntmachung der
-Verhandlung
-vor dem Nachlassgericht532
-
-1 Vor Ablauf der Stundung unterbreitet der Sachwalter dem Nachlass-
-
+H. Sachwalterbe- 1 Vor Ablauf der Stundung unterbreitet der Sachwalter dem Nachlassricht; öffentliche
 gericht alle Aktenstücke. Er orientiert in seinem Bericht über bereits
-erfolgte Zustimmungen und empfiehlt die Bestätigung oder Ablehnung des Nachlassvertrages.
+Bekanntmachung der
+erfolgte Zustimmungen und empfiehlt die Bestätigung oder AblehVerhandlung vor
+nung des Nachlassvertrages.
+dem Nachlassgericht532
 2 Das Nachlassgericht trifft beförderlich seinen Entscheid.
 3 Ort und Zeit der Verhandlung werden öffentlich bekanntgemacht.
 
@@ -8867,6 +8864,7 @@ Schuldbetreibung und Konkurs. BG
 281.1
 
 Inhaltsverzeichnis
+
 Erster Titel: Allgemeine Bestimmungen
 I. Organisation
 A. Betreibungs- und Konkurskreise
