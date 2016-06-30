@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Verordnung vom 20. August 2014 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2014-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20140915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-482-20140915-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-482-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 824.095
 
-vom 20. August 2014 (Stand am 15. September 2014)
+vom 20. August 2014 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 80 Absatz 4 des Zivildienstgesetzes vom 6. Oktober 19951
@@ -214,18 +214,17 @@ Bekanntgabe von Personendaten
 
 Die Vollzugsstelle gibt den folgenden Stellen und Personen zu den nachstehenden
 Zwecken Personendaten bekannt:
-
-2
-
 a.
 
 den SBB: zur Abrechnung der Fahrten von zivildienstleistenden Personen in
 öffentlichen Verkehrsmitteln;
 
-b.
+b.2 schweizerischen Amtsstellen und allenfalls weiteren spezialisierten Institutionen: zur Gewährleistung der Sicherheit der zivildienstpflichtigen Person
+im Zusammenhang mit Auslandeinsätzen sowie zur Begutachtung von Anerkennungsgesuchen von Einsatzbetrieben, die Einsätze im Ausland oder in
+der Landwirtschaft anbieten wollen, und von Finanzhilfegesuchen von Einsatzbetrieben;
 
-schweizerischen Amtsstellen und allenfalls weiteren spezialisierten Institutionen: zur Prüfung von Sicherheitsfragen im Zusammenhang mit Auslandeinsätzen sowie zur Begutachtung von Anerkennungsgesuchen von Einsatzbetrieben, die Einsätze im Ausland oder in der Landwirtschaft anbieten
-wollen, und von Finanzhilfegesuchen von Einsatzbetrieben;
+2
+3
 
 c.
 
@@ -234,7 +233,7 @@ den zivildienstpflichtigen Personen und den Einsatzbetrieben: zur Vorbereitung v
 d.
 
 den Arbeitgeberinnen und Arbeitgebern von zivildienstleistenden Personen:
-zur Feststellung der Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts2;
+zur Feststellung der Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336c Absatz 1 Buchstabe a des Obligationenrechts3;
 
 e.
 
@@ -252,17 +251,26 @@ h.
 
 dem Bundesamt für Informatik und Telekommunikation: für Massenversände auf elektronischem Weg;
 
-i.
-
-den Hotelleriebetrieben: zur Buchung von Übernachtungen der zivildienstleistenden Personen.
+Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
 SR 220
 
 3
 
 824.095
-Art. 9
 
 Arbeitsleistung im öffentlichen Interesse
+
+i.
+
+den Hotelleriebetrieben: zur Buchung von Übernachtungen der zivildienstleistenden Personen;
+
+j.4
+
+den von der Vollzugsstelle bezeichneten Fachstellen: zur Durchführung der
+medizinischen Untersuchungen und zur Festlegung von Präventivmassnahmen im Hinblick auf Auslandeinsätze;
+
+k.5 Institutionen, die im Hinblick auf Auslandeinsätze im Auftrag von Einsatzbetrieben Assessments durchführen.
+Art. 9
 
 Aufsicht und Koordination
 
@@ -304,8 +312,26 @@ Datensicherheit
 
 1 Die Datensicherheit richtet sich nach den Artikeln 8–12 der Verordnung vom
 
-14. Juni 19933 zum Bundesgesetz über den Datenschutz, nach den Bestimmungen
-der Bundesinformatikverordnung vom 9. Dezember 20114 sowie nach den Weisungen des Bundesrates vom 14. August 20135 über die IKT-Sicherheit in der Bundesverwaltung.
+14. Juni 19936 zum Bundesgesetz über den Datenschutz, nach den Bestimmungen
+der Bundesinformatikverordnung vom 9. Dezember 20117 sowie nach den Weisungen des Bundesrates vom 14. August 20138 über die IKT-Sicherheit in der Bundesverwaltung.
+4
+5
+6
+7
+8
+
+4
+
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
+Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
+SR 235.11
+SR 172.010.58
+BBl 2013 6713
+
+Informationssystem des Zivildienstes. V
+
+824.095
+
 2 Die nach Artikel 7 berechtigten Behörden und privaten Personen und Institutionen
 
 treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, damit ihre Personendaten vor Verlust, vor
@@ -317,20 +343,6 @@ nötigen Bestimmungen über die Kontrolle der Datenbearbeitung enthält.
 4 Sie sorgt dafür, dass automatisch protokolliert wird, welche Benützerin oder wel-
 
 cher Benützer zu welchem Zeitpunkt den aktuellen Datenstand herbeigeführt hat.
-
-3
-4
-5
-
-4
-
-SR 235.11
-SR 172.010.58
-BBl 2013 6713
-
-Informationssystem des Zivildienstes. V
-
-824.095
 
 4. Abschnitt: Aufbewahrung, Archivierung und Statistik
 Art. 12
@@ -357,7 +369,7 @@ Archivierung
 
 1 Nach Ablauf der Aufbewahrungsdauer werden nach Artikel 21 des Bundesgesetzes
 
-vom 19. Juni 19926 über den Datenschutz alle Daten von der Vollzugsstelle dem
+vom 19. Juni 19929 über den Datenschutz alle Daten von der Vollzugsstelle dem
 Bundesarchiv abgeliefert, anonymisiert oder vernichtet.
 2 Die dem Bundesarchiv abgelieferten Daten werden in E-ZIVI vernichtet.
 
@@ -376,6 +388,16 @@ Bund finanziert die Entwicklung und den Betrieb von E-ZIVI sowie die
 Erschliessung und den Betrieb der Datenleitungen zu den direkt am VS und am BIS
 angeschlossenen Stellen und Personen.
 
+9
+
+SR 235.1
+
+5
+
+824.095
+
+Arbeitsleistung im öffentlichen Interesse
+
 2 Die
 
 an E-ZIVI direkt angeschlossenen Stellen und Personen übernehmen die
@@ -388,20 +410,9 @@ Art. 16
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 30. Juni 20047 über das Informationssystem des Zivildienstes
+Die Verordnung vom 30. Juni 200410 über das Informationssystem des Zivildienstes
 wird aufgehoben.
-6
-7
-
-SR 235.1
-[AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
-
-5
-
-824.095
 Art. 17
-
-Arbeitsleistung im öffentlichen Interesse
 
 Übergangsbestimmung
 
@@ -423,7 +434,7 @@ in der Einführungsphase
 
 Falls nach Inkrafttreten dieser Verordnung das bisherige Informationssystem ZIVI+
 zur Überbrückung schwerwiegender technischer oder organisatorischer Störungen
-weiter betrieben oder wieder in Betrieb genommen werden muss, bleibt die Verordnung vom 30. Juni 20048 über das Informationssystem des Zivildienstes während
+weiter betrieben oder wieder in Betrieb genommen werden muss, bleibt die Verordnung vom 30. Juni 200411 über das Informationssystem des Zivildienstes während
 längstens neun Monaten nach Inkrafttreten dieser Verordnung in ihrer bisher geltenden Fassung anwendbar.
 Art. 19
 
@@ -431,17 +442,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. September 2014 in Kraft.
 
-8
+10
+11
 
 6
 
 [AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
-
-824.095
+[AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
 
 Informationssystem des Zivildienstes. V
 
-Anhang
+AS 2016
+
+Anhang12
 (Art. 7 Abs. 4)
 
 Personendaten in E-ZIVI: Benützer/innen, Zugriff und Berechtigung zur Abfrage und Bearbeitung
@@ -487,71 +500,69 @@ f
 
 VS
 
-Produktmanager/in Zulassung (ZUL)
+Leiter/in Fachgruppe Zulassung
 
 g
 
 VS
 
-Mitarbeiter/in ZUL
+Mitarbeiter/in Vollzugsunterstützung
 
 h
 
 VS
 
-Mitarbeiter/in Vollzugsunterstützung
+Mitarbeiter/in Kanzlei
 
 i
 
 VS
 
-Mitarbeiter/in Kanzlei
+Rechtsdienst
 
 j
 
 VS
 
-Rechtsdienst
+Mitarbeiter/in Controlling
 
 k
 
 VS
 
-Mitarbeiter/in Controlling
+Buchhaltung
 
 l
 
 VS
 
-Buchhaltung
+Mitarbeiter/in Human Resources
 
 m
 
 VS
 
-Mitarbeiter/in Human Resources
+Mitarbeiter/in Kommunikation
 
 n
 
 VS
 
-Mitarbeiter/in Kommunikation
+Leiter/in Regionalzentrum
 
 o
 
 VS
 
-Leiter/in Regionalzentrum
-
-p
-
-VS
+12
 
 7
 
-824.095
+Fassung gemäss Ziff. II der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
 
 Arbeitsleistung im öffentlichen Interesse
+
+AS 2016
 
 Benützer/in:
 
@@ -561,75 +572,112 @@ Zugriff auf:
 
 Geschäftsleitung Vollzugsstelle
 
-q
+p
 
 VS
 
 Systemadministrator/in
 
-r
+q
 
 VS und Kundensystem (KS)
 
 Gesuchstellende / zivildienstpflichtige Person
 
-s
+r
 
 KS
 
-Gesuchstellende Institution/Einsatzbetrieb
+Gesuchstellende Institution / Einsatzbetrieb
 
-t
+s
 
 KS
 
 Militärversicherung
 
-u
+t
 
 KS
 
-Kantonale Behörden für Wehrpflichtersatzabgabe / Eidg. Steuerverwaltung
+Kantonale Behörden für Wehrpflichtersatzabgabe / Eidgenössische Steuerverwaltung
 
-v
+u
 
 KS
 
 Organe der Erwerbsersatzordnung
 
+v
+
+KS
+
+Kursleiter/innen
+
 w
 
 KS
 
 8
 
-824.095
-
 Informationssystem des Zivildienstes. V
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
 
 a
+1.
+
+b
+
+e
 
 Kennwert
 Kundinnen/Kunden
-
-b
 
 c
 
 d
 
-e
-
 f
 
 g
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
 
 h
 
@@ -651,450 +699,164 @@ q
 
 r
 
-s
-
-t
-
-u
-
-v
-
-w
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
 A
 A
 A
-A
-A
-A
-A
-A
-A
 
-A
-A
-A
 A
 A
 A
-A
-A
-A
-A
-A
-A
 
-A
-A
-A
 A
 A
 A
-A
-A
-A
-A
-A
-A
 
-B
-B
-B
 B
 B
 B
-B
-B
-B
-B
-B
-B
 
-B
-B
-B
 B
 B
 B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
-A
-A
 A
 A
 A
 A
-A
-A
-A
 
-A
-A
 A
 A
 A
 A
-A
-A
-A
-
-A
-A
 
 A
 A
-
 A
 A
 
-A
-A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-
 A
-
 A
 
-B
-B
-B
-B
-B
-B
-B
-B
 B
 B
 B
-B
-B
-B
-
-A
-A
-B
-A
-A
-A
-A
-A
 B
-
-A
 
 B
 B
 B
 B
+
 B
 B
 B
+
 B
 B
 B
+
 B
 B
-A
 B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
-A
-
-A
-A
-A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
 
-A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
 
-A
-A
 B
-A
-A
-A
-A
-A
-A
-A
-A
-A
 B
-A
+B
 
-A
-A
-A
-A
 A
 A
 A
-A
-A
-A
-A
-A
-
-A
 
-B
-B
 B
 B
 B
-B
-B
+
 B
 B
 B
+
 B
 B
-A
 B
 
-A
-A
-A
-A
 A
 A
 A
-A
-A
-A
+
 A
 A
-
 A
 
-B
-B
-B
-B
 B
 B
 B
-B
-B
-B
-B
-B
-A
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
 A
-B
-
-B
-
 A
 
-1. Personalien gesuchstellende / zivildienstpflichtige Person
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
+Personalien gesuchstellende / zivildienstpflichtige Person
 
-9
+1.1 Selbstregistrierung und Online-Gesuchseinreichung
+1.
+2.
+3.
+4.
+5.
+6.
+7.
 
-System-Nummer der gesuchstellenden /
-zivildienstpflichtigen Person
 Name
 Vorname
-Adresse (inkl. Telefonnummer und E-Mail-Adresse)
+Adresse (inkl. Mobiltelefonnummer und
+E-Mail-Adresse)
 Geburtsdatum
 Heimatort
 Heimatkanton
-AHV-Versichertennummer alt
-AHV-Versichertennummer neu
-Berufliche Tätigkeiten
-Notizfeld für Kontaktinformationen
-Korrespondenzsprache
-Geschlecht
-Angaben zur Ausschreibung und Revokation in RIPOL
-Ausbildung
+AHV-Versichertennummer
 
-A
+1.2 Registrierung und Gesuchserfassung
+8. Name
+9. Vorname
+10. Adresse (inkl. Mobiltelefonnummer und
+E-Mail-Adresse)
+11. Geburtsdatum
+12. Heimatort
+13. Heimatkanton
 
-A
+9
 
-A
+s
 
-A
-A
+t
 
-824.095
+u
+
+v
+
+w
 
 Arbeitsleistung im öffentlichen Interesse
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
-
-Kennwert
-Kundinnen/Kunden
 
 a
 
@@ -1104,13 +866,207 @@ c
 
 d
 
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+A
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+A
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+B
+A
+A
+A
+A
+A
+A
+A
+A
+A
+B
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+A
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+14. AHV-Versichertennummer
+
 e
+
+Kennwert
+Kundinnen/Kunden
 
 f
 
 g
 
 h
+
+B
 
 i
 
@@ -1119,112 +1075,6 @@ j
 k
 
 l
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-B
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-B
-
-B
-
-A
-
-B
-
-B
-
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
 
 m n
 
@@ -1236,87 +1086,98 @@ q
 
 r
 
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+A
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+
 s
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-B
-B
 
 t
 
@@ -1328,87 +1189,115 @@ A
 
 A
 
-w
+A
 
-2. Zulassungsverfahren
-16 Zuständigkeit des Regionalzentrums bzw. der
-Zentralstelle für die gesuchstellende /
-zivildienstpflichtige Person
-17 Tauglichkeit
-18 Letzter militärischer Grad der zivildienstpflichtigen
-Person
-19 Geleistete, anrechenbare und noch zu leistende
-Militärdiensttage sowie EO-Abrechnungskategorie
-20 Status bei der Zulassung: militärdienstpflichtige /
-stellungspflichtige Person
-21 Wiedererwägungen wegen Nichteintreten bzw.
-Ablehnung des Gesuchs
-22 Eingangsdatum des Zulassungsgesuchs und
-nachgereichter Unterlagen
-23 Involvierung Militärjustiz
-24 Bemerkungen zum Zulassungsgesuch
-25 Entscheid über Zulassungsgesuch
-26 Zu leistende Zivildiensttage
-27 Dossier der gesuchstellenden Person mit sämtlichen
-Dokumenten des Zulassungsverfahrens
+A
+
+A
+
+A
+A
+B
+A
+A
+A
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+
+A
+
+1.3 Personalien zivildienstpflichtige Person
+15. Systemnummer der gesuchstellenden /
+A
+zivildienstpflichtigen Person
+16. Name
+A
+17. Vorname
+A
+18. Adresse (inkl. Telefonnummer und E-Mail-Adresse)
+A
+19. Geburtsdatum
+A
+20. Heimatort
+A
+21. Heimatkanton
+A
+22. AHV-Versichertennummer alt
+A
+23. AHV-Versichertennummer neu
+A
+24. Berufliche Tätigkeiten
+A
+25. Notizfeld für Kontaktinformationen
+A
+26. Korrespondenzsprache
+A
+27. Geschlecht
+A
+28. Angaben zur Ausschreibung und Revokation in RIPOL
+29. Ausbildung
+A
 
 10
 
 A
 
 A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
 
 A
 
@@ -1417,57 +1306,49 @@ A
 A
 A
 
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-824.095
+w
 
 Informationssystem des Zivildienstes. V
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
+
+a
+2.
+
+b
+
+e
 
 Kennwert
 Kundinnen/Kunden
-
-a
-
-b
 
 c
 
 d
 
-e
-
 f
 
 g
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 h
 
@@ -1476,174 +1357,6 @@ i
 j
 
 k
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-Besuchte Ausbildungskurse der Vollzugsstelle
-A
-Für die Einträge verantwortliche/r Mitarbeiter/in
-A
-Status Durchdiener/in
-A
-Leistung zusätzlicher freiwilliger Diensttage
-A
-Dienstbefreiung nach Art. 13 ZDG
-A
-Passfoto für den Zivildienstausweis
-Bemerkungen zur zivildienstpflichtigen Person
-A
-Beurteilung der Arbeitsfähigkeit
-A
-Vertrauensärztliche Untersuchung
-Ergebnis der Überprüfung des Leumunds der zivildienstpflichtigen Person
-Ergebnis der Überprüfung der Eignung der zivildienstpflichtigen Person
-Aufgebote
-A
-Geplante und geleistete Zivildiensttage
-A
-Meldung über die geleisteten Zivildiensttage
-Urlaubsgrund
-
-A
-A
-A
-A
-A
-
-B
-B
-A
-A
-B
-
-A
-A
-A
-A
-A
-
-B
-A
-A
-A
-A
-
-A
-A
-B
-A
-A
-
-A
-A
-B
-A
-A
-
-A
-A
-A
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-A
-A
-B
-B
-B
-B
-
-A
-
-B
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-A
-A
-A
-
-A
-
-B
-
-A
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-A
-B
-
-B
-B
-B
-B
-
-28 Korrespondenz zwischen zivildienstpflichtiger Person
-und Vollzugsstelle
 
 l
 
@@ -1657,7 +1370,65 @@ q
 
 r
 
-s
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+B
+
+B
+
+A
 
 A
 
@@ -1668,37 +1439,12 @@ B
 A
 
 A
+
 B
-A
-A
+
 B
 
 A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-
-B
-B
-
-A
-A
-
-A
-
-B
-B
-B
-B
 
 A
 
@@ -1708,124 +1454,78 @@ B
 
 A
 
+A
+
 B
+
 B
+
+A
+
+A
+
+A
+
 B
+
+A
+
+A
+
+B
+
 B
 
 A
-A
-A
-A
 
-t
-
-u
-
-v
-
-A
 A
 
 A
-A
-A
-A
+
+B
+
 A
 
-w
+A
 
-3. Einsätze
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
+B
+
+A
+
+A
+
+B
+
+A
+
+Zulassungsverfahren
+
+2.1 Online-Gesuchseinreichung
+30. Erklärung der gesuchstellenden Person, den Militärdienst nicht mit ihrem Gewissen vereinbaren zu können
+31. Erklärung der gesuchstellenden Person, dass sie bereit
+ist, den Zivildienst nach dem ZDG zu leisten
+32. Hochgeladene Fotokopie der Identitätskarte oder
+des Passes
+33. Bestätigung der Gesuchseinreichung durch die gesuchstellende Person
+2.2 Gesuchseinreichung ausserhalb E-ZIVI
+34. Hochladen des eingereichten offiziellen Gesuchsformulars
+35. Erklärung der gesuchstellenden Person, den Militärdienst nicht mit ihrem Gewissen vereinbaren zu können
+36. Erklärung der gesuchstellenden Person, dass sie bereit
+ist, den Zivildienst nach dem ZDG zu leisten
+37. Hochgeladene Fotokopie der Identitätskarte oder
+des Passes
+38. Eingangsdatum des Zulassungsgesuchs
+A
 
 11
 
 A
-A
 
 A
-A
+
 A
 
 B
-A
-B
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-
-A
-A
-A
-A
 
 A
 
@@ -1837,357 +1537,349 @@ A
 
 A
 
-A
-A
-B
-B
+s
 
-A
-A
-A
-A
+t
 
-A
-A
-A
-A
+u
 
-A
-A
-A
+v
 
-824.095
+w
 
 Arbeitsleistung im öffentlichen Interesse
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
 
-a
-44
-45
-46
-47
-48
-49
+Kennwert
+Kundinnen/Kunden
 
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
+a
+
+b
+
+c
+
+d
+
+e
+
+f
+
+g
+
+h
+
+i
+
+j
+
+k
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+B
+B
+
+A
+
+A
+
+B
+B
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+A
+B
+B
+A
+B
+
+l
+
+m n
+
+o
+
+p
+
+q
+
+r
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+B
+A
+A
+A
+A
+A
+
+A
+A
+A
+B
+B
+A
+B
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+s
+
+t
+
+u
+
+A
+
+A
+
+2.3 Administration Zulassungsverfahren
+39. Zuständigkeit des Regionalzentrums bzw.
+der Zentralstelle für die gesuchstellende /
+zivildienstpflichtige Person
+40. Tauglichkeit
+41. Letzter militärischer Grad der zivildienstpflichtigen
+Person
+42. Geleistete, anrechenbare und noch zu leistende
+Militärdiensttage sowie EO-Abrechnungskategorie
+43. Status bei der Zulassung: militärdienstpflichtige /
+stellungspflichtige Person
+44. Wiedererwägungen nach Nichteintreten bzw.
+Ablehnung des Gesuchs
+45. Involvierung Militärjustiz
+46. Bemerkungen zum Zulassungsgesuch
+47. Online-Buchung Einführungstage
+48. Buchung Einführungstage durch Vollzugsstelle
+49. Administration Einführungstage
+50. Gesuchsbestätigung (online)
+51. Hochladen Gesuchsbestätigung (bei Eingang
+ausserhalb E-ZIVI)
 
 12
 
-Disziplinar- und Strafverfahren
-Ausschluss von der Zivildienstleistung
-Ausschluss aus dem Zivildienst
-Ordentliche Entlassung aus der Zivildienstpflicht
-Vorzeitige Entlassung aus der Zivildienstpflicht
-Dossier mit sämtlichen Dokumenten der
-zivildienstpflichtigen Person ohne Dokumente
-aus Zulassungsverfahren, vertrauensärztlicher
-Untersuchung und Disziplinar- und Strafverfahren
-Korrespondenz zwischen zivildienstpflichtiger
-Person und Vollzugsstelle
-Vereinbarung über die spätere Entlassung aus
-der Zivildienstpflicht
-Auslandurlaub
-Dienstverschiebung
-Einsatzabbruch
-Krankenkasse der zivildienstpflichtigen Person
-Bankverbindung der zivildienstpflichtigen Person
-Arbeitszeugnis nach Zivildiensteinsatz
-Angaben zu Schadenersatzbegehren
-Persönlicher Fragebogen
-
-b
-
-c
-
-d
-
-A
-
-A
-
-A
-B
-B
-B
-B
-B
-
-A
-A
-A
-B
-A
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-
-e
-
-Kennwert
-Kundinnen/Kunden
-
-f
-
-g
-
-h
-
-i
-
-j
-
-k
-
-B
-
-B
-B
-B
-B
-B
-
-B
-A
-A
-A
-A
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-A
-A
-A
-A
-B
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-B
-A
-
-l
-
-m n
-
-o
-
-p
-
-q
-
-r
-
-s
-
-A
-A
-B
-A
-B
-
-A
-A
-A
-
-A
-B
-B
-B
 B
-B
-
-A
-A
-A
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-A
-A
-A
 A
-B
-A
-
 A
-
-B
-B
 B
-B
-B
-B
-B
-B
-
 A
 
 A
-
-A
-
 A
 
 A
-
-B
-B
-B
-B
-B
-B
-B
 A
-
-t
-
-u
 
 v
 
 w
 
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-824.095
-
 Informationssystem des Zivildienstes. V
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
 
-Kennwert
-Kundinnen/Kunden
+52. Eingangsdatum Gesuchsbestätigung
+53. Entscheid über Zulassungsgesuch
+54. Zu leistende Zivildiensttage
+55. Dossier der gesuchstellenden Person mit sämtlichen
+Dokumenten des Zulassungsverfahrens
+56. Korrespondenz zwischen zivildienstpflichtiger Person
+und Vollzugsstelle
+3.
 
 a
 
@@ -2211,6 +1903,138 @@ j
 
 k
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+B
+A
+A
+A
+A
+
+A
+A
+B
+A
+A
+
+A
+A
+A
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+B
+B
+
+A
+
+A
+B
+B
+
+A
+
+A
+A
+A
+
+A
+
 l
 
 m n
@@ -2223,413 +2047,400 @@ q
 
 r
 
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
 s
 
 t
 
 u
 
-B
-B
-B
-A
-B
-B
-
-B
-B
-B
-A
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-B
-B
-B
-A
-B
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-4. Gesuchstellende Institutionen/Einsatzbetriebe
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-
-13
-
-Name
-Adresse
-Ansprechpersonen
-System-Nummer
-Unternehmens-Identifikationsnummer (UID)
-Tätigkeitsbereich des Einsatzbetriebs nach
-Art. 4 ZDG
-Auflistung der Pflichtenhefte mit deren Tätigkeiten
-Besondere Anforderungen an den Leumund einer zivildienstpflichtigen Person
-Besondere Anforderungen an die Eignung einer
-zivildienstpflichtigen Person
-Interne Daten: Rechtsform, Rating, Finanzhilfe,
-Überprüfungen, Status, Beschreibung,
-Verfügungsadressat/in
-Daten für die Gesuchsbehandlung
-Abgabepflicht
-Anerkennungsentscheid
-Gesuchsdaten für die Finanzhilfe
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
 v
+
+A
+
+A
+
+A
+A
+
+A
 
 w
 
-824.095
+Einsätze
+
+57. Präsenzliste Ausbildungskurse (Anwesenheit und
+Bemerkungen)
+58. Besuchte Ausbildungskurse der Vollzugsstelle
+59. Für die Einträge verantwortliche/r Mitarbeiter/in
+60. Status Durchdiener/in
+61. Leistung zusätzlicher freiwilliger Diensttage
+62. Dienstbefreiung nach Art. 13 ZDG
+63. Passfoto für den Zivildienstausweis
+64. Bemerkungen zur zivildienstpflichtigen Person
+65. Beurteilung der Arbeitsfähigkeit
+66. Vertrauensärztliche Untersuchung
+
+13
+
+Kennwert
+Kundinnen/Kunden
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+A
+A
+B
+
+A
+A
+
+A
+A
+
+B
+B
+A
+
+B
+B
+B
+A
+B
+B
+B
+B
+A
+
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+B
+A
+A
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+A
+
+A
+A
+
+B
+B
+
+B
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
 
 Arbeitsleistung im öffentlichen Interesse
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
 
-74 Zuständigkeit des Regionalzentrums bzw. der
-Zentralstelle für den Einsatzbetrieb
-75 Inspektionsdaten
-76 Dossier mit sämtlichen Dokumenten den
-Einsatzbetrieb betreffend
-77 Angaben zu Schadenersatzbegehren
-78 Korrespondenz zwischen Einsatzbetrieb und
-Vollzugsstelle
+a
+67. Ergebnis der Überprüfung des Leumunds der zivildienstpflichtigen Person
+68. Ergebnis der Überprüfung der Eignung der zivildienstpflichtigen Person
+69. Aufgebote
+70. Geplante und geleistete Zivildiensttage
+71. Meldung über die geleisteten Zivildiensttage
+72. Urlaubsgrund
+73. Disziplinar- und Strafverfahren
+74. Ausschluss von der Zivildienstleistung
+75. Ausschluss aus dem Zivildienst
+76. Ordentliche Entlassung aus der Zivildienstpflicht
+77. Vorzeitige Entlassung aus der Zivildienstpflicht
+78. Dossier mit sämtlichen Dokumenten der zivildienstpflichtigen Person ohne Dokumente aus Zulassungsverfahren, vertrauensärztlicher Untersuchung und
+Disziplinar- und Strafverfahren
+79. Korrespondenz zwischen zivildienstpflichtiger
+Person und Vollzugsstelle
+80. Vereinbarung über die spätere Entlassung aus
+der Zivildienstpflicht
+
+14
+
+A
+A
+
+b
+
+A
+A
+
+e
 
 Kennwert
 Kundinnen/Kunden
-
-a
-
-b
 
 c
 
 d
 
-e
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+B
+B
+B
+A
+A
+A
+B
+A
+B
+
+A
+
+B
+
+B
+B
+B
+B
+B
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+A
+A
 
 f
 
+A
+
+A
+
+B
+B
+A
+B
+A
+B
+B
+B
+B
+B
+
+A
+A
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
 g
+
+A
+A
+
+A
 
 h
 
+B
+A
+A
+A
+
 i
+
+A
+A
+A
 
 j
 
+A
+A
+A
+A
+B
+A
+A
+A
+A
+A
+
 k
+
+A
+A
 
 l
 
+A
+
 m n
 
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
 o
+
+B
+B
 
 p
 
@@ -2641,231 +2452,500 @@ s
 
 t
 
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-B
-
-A
-A
-
-A
-A
-
-A
-B
-
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-B
-
-A
-
-B
-A
-
-A
-B
-
-A
-
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-5. Beschwerdeverfahren
-5.1 Beschwerdeverfahren Zulassungen
-79 Eingang und Anfechtungsgegenstand der Beschwerde
-80 Vernehmlassung
-81 Entscheid des Bundesverwaltungsgerichts
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-5.2 Beschwerdeverfahren Einsätze
-82 Beschwerdeführer/in (zivildienstpflichtige Person
-oder Einsatzbetrieb)
-83 Eingang und Anfechtungsgegenstand der Beschwerde
-84 Vernehmlassung
-85 Entscheid des Bundesverwaltungsgerichts
-
-14
-
-B
-
-B
-
-B
-
-A
-
-A
-
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-
-A
-
-A
-
 u
 
 v
 
-w
+A
+A
+B
+B
 
-824.095
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+B
+
+A
+A
+A
+A
+A
+
+B
+A
+A
+A
+B
+A
+B
+
+A
+A
+A
+
+B
+B
+B
+B
+A
+B
+B
+B
+B
+B
+
+B
+
+A
+
+B
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+A
+A
+A
+
+A
+
+w
 
 Informationssystem des Zivildienstes. V
 
 Daten
 
+AS 2016
+
 Berechtigung der Benützer/innen
 A = Abfrage
-B = Bearbeiten (Ersteintrag und Mutation)
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
 Kennwert Vollzugsstelle
+
+a
+81. Auslandurlaub
+82. Dienstverschiebung
+83. Einsatzabbruch
+84. Krankenkasse der zivildienstpflichtigen Person
+85. Bankverbindung der zivildienstpflichtigen Person
+86. Arbeitszeugnis nach Zivildiensteinsatz
+87. Angaben zu Schadenersatzbegehren
+4.
+
+b
+
+c
+
+d
+
+f
+
+g
+
+h
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+B
+B
+
+B
+B
+B
+A
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+B
+A
+A
+
+B
+
+i
+
+B
+B
+
+j
+
+k
+
+A
+A
+A
+A
+A
+A
+B
+
+l
+
+m n
+
+o
+
+p
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+q
+
+r
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+B
+A
+
+s
+
+t
+
+u
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+Gesuchstellende Institutionen/Einsatzbetriebe
+
+88. Name
+89. Adresse
+90. Ansprechpersonen
+91. Systemnummer
+92. Unternehmens-Identifikationsnummer (UID)
+93. Tätigkeitsbereich des Einsatzbetriebs nach
+Art. 4 ZDG
+94. Auflistung der Pflichtenhefte mit deren Tätigkeiten
+95. Besondere Anforderungen an den Leumund einer
+zivildienstpflichtigen Person
+
+15
+
+e
+
+Kennwert
+Kundinnen/Kunden
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+B
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+v
+
+w
+
+Arbeitsleistung im öffentlichen Interesse
+
+Daten
+
+AS 2016
+
+Berechtigung der Benützer/innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
+Kennwert Vollzugsstelle
+
+96. Besondere Anforderungen an die Eignung einer
+zivildienstpflichtigen Person
+97. Interne Daten: Rechtsform, Rating, Finanzhilfe,
+Überprüfungen, Status, Beschreibung,
+Verfügungsadressat/in
+98. Daten für die Gesuchsbehandlung
+99. Abgabepflicht
+100.Anerkennungsentscheid
+101.Gesuchsdaten für die Finanzhilfe
+102.Zuständigkeit des Regionalzentrums bzw. der
+Zentralstelle für den Einsatzbetrieb
+103.Inspektionsdaten
+104.Dossier mit sämtlichen Dokumenten den Einsatzbetrieb betreffend
+105.Angaben zu Schadenersatzbegehren
+106.Korrespondenz zwischen Einsatzbetrieb und
+Vollzugsstelle
+5.
+
+Kennwert
+Kundinnen/Kunden
 
 a
 
 b
-
-B
-
-B
-
-B
-B
-B
-
-B
-B
-B
 
 c
 
 d
 
 e
-
-Kennwert
-Kundinnen/Kunden
 
 f
 
@@ -2879,6 +2959,49 @@ j
 
 k
 
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+
 l
 
 m n
@@ -2891,12 +3014,112 @@ q
 
 r
 
-B
+s
+
+A
+
+A
 
 A
 
 B
 
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+A
+A
+A
+
+A
+
+B
+B
 B
 B
 B
@@ -2904,19 +3127,253 @@ B
 A
 A
 A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+B
+
+A
+A
+
+A
+A
+
+A
+B
+
+A
+
+B
+B
+
+A
+B
+
+A
+
+B
+A
+
+A
+B
+
+A
+
+B
+B
+
+B
+
+A
+
+A
+
+B
+
+A
+
+A
+
+Beschwerdeverfahren
+
+5.1 Beschwerdeverfahren Zulassungen
+107.Eingang und Anfechtungsgegenstand der Beschwerde
+
+16
+
+B
+
+A
+
+A
+
+A
+
+t
+
+u
+
+v
+
+w
+
+Informationssystem des Zivildienstes. V
+
+Daten
+
+AS 2016
+
+Berechtigung der Benützer/innen
+A = Abfrage
+B = Bearbeiten (Ersteintrag, Mutation und
+Hochladen)
+Kennwert Vollzugsstelle
+
+a
+
+b
+
+108.Vernehmlassung
+109.Entscheid des Bundesverwaltungsgerichts
+
+e
+
+Kennwert
+Kundinnen/Kunden
+
+c
+
+d
+
+f
+
+g
+
+A
+A
+
+B
+B
+
+B
+
+B
+
+B
 
 B
 B
 B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+
+h
+
+i
+
+j
+
+k
+
+l
+
+o
+
+p
+
+q
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+
+m n
+
+5.2 Beschwerdeverfahren Einsätze
+110.Beschwerdeführer/in (zivildienstpflichtige Person
+oder Einsatzbetrieb)
+111.Eingang und Anfechtungsgegenstand der Beschwerde
+112.Vernehmlassung
+113.Entscheid des Bundesverwaltungsgerichts
+
+A
 
 5.3 Beschwerdeverfahren Anerkennungen
-86 Beschwerdeführer/in (Einsatzbetrieb oder kantonale
+114.Beschwerdeführer/in (Einsatzbetrieb oder kantonale
 Arbeitsmarktbehörde)
-87 Eingang und Anfechtungsgegenstand der Beschwerde
-88 Vernehmlassung
-89 Entscheid des Bundesverwaltungsgerichts
+115.Eingang und Anfechtungsgegenstand der Beschwerde
+116.Vernehmlassung
+117.Entscheid des Bundesverwaltungsgerichts
 
-15
+17
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+r
 
 s
 
@@ -2930,6 +3387,6 @@ w
 
 824.095
 
-16
+18
 
 Arbeitsleistung im öffentlichen Interesse
