@@ -4,8 +4,8 @@ sr: "732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 lang: "en"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20120501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20120501-en-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20160701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,14 @@ provided for information purposes only and has no legal force.
 
 Nuclear Energy Ordinance
 (NEO)
-of 10 December 2004 (Status as on 1 May 2012)
-
-Please note: this translation does not yet include the amendments of 1.7.2016
+of 10 December 2004 (Status as on 1 July 2016)
 
 The Federal Council,
 on the basis of Article 101, paragraph 1 of the Nuclear Energy Act of
-21 March 2003 (NEA)1,
+21 March 20031 (NEA),
 ordains:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -38,10 +36,10 @@ a.
 
 source materials:
 1. natural uranium, i.e. uranium with the mixture of isotopes that occurs in
-nature;
+nature,
 2. depleted uranium, i.e. uranium that has a lower percentage of uranium
-235 than natural uranium;
-3. thorium;
+235 than natural uranium,
+3. thorium,
 4. the substances mentioned in numbers 1-3 above in the form of metal,
 alloys, chemical compounds or concentrates and other materials that
 contain one or more of the abovementioned substances in a concentration specified by the International Atomic Energy Agency or higher;
@@ -49,9 +47,9 @@ contain one or more of the abovementioned substances in a concentration specifie
 b.
 
 special fissile materials:
-1. plutonium 239;
-2. uranium 233;
-3. uranium 235;
+1. plutonium 239,
+2. uranium 233,
+3. uranium 235,
 4. enriched uranium, i.e. uranium in which the percentage of uranium 233,
 uranium 235 or both isotopes together is higher than that of uranium
 235 in natural uranium;
@@ -60,14 +58,14 @@ AS 2005 601
 1
 SR 732.1
 2
-Amended in accordance with Annex 6 No II 2 of the Safeguards Ordinance of 21 March
-2012, in force since 1 May 2012 (AS 2012 1703).
+Amended by Annex 6 No II 2 of the Safeguards Ordinance of 21 March 2012, in force
+since 1 May 2012 (AS 2012 1703).
 
 1
 
 732.11
 
-Energy
+Nuclear Energy
 
 5.
 
@@ -157,7 +155,7 @@ safety and security;
 
 b. the Federal Office for other areas of enforcement of the NEA.
 
-Chapter 2:
+Chapter 2
 
 Principles of Nuclear Safety and Security
 
@@ -179,7 +177,7 @@ experience feedback, ergonomic design as well as basic and advanced training and
 b.
 
 Any deviations from normal operation should be countered as far as possible
-by ensuring that the behaviour of the installation is self-regulating and faulttolerant. Wherever possible, the behaviour of the installation must be inherently safe. The term “inherently safe” is understood to mean that a given
+by ensuring that the behaviour of the installation is self-regulating and faulttolerant. Wherever possible, the behaviour of the installation must be inherently safe. The term «inherently safe» is understood to mean that a given
 system functions safely on its own, i.e. without the support of auxiliary systems.
 
 c.
@@ -194,14 +192,14 @@ d.
 Additional technical, organisational and administrative measures must be
 taken to prevent and mitigate the consequences if harmful quantities of radioactive substances might be released in case of an accident
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 3
 
 732.11
 
-Energy
+Nuclear Energy
 
 Art. 8
 
@@ -222,7 +220,7 @@ impairment or loss of external cooling water supply.
 
 dents within the meaning of paragraphs 2 and 3 must be classified by frequency in
 accordance with Article 94 of the Radiological Protection Ordinance of 22 June
-19944(RadPO). In addition to the initiating event, an unrelated single failure must
+19944 (RadPO). In addition to the initiating event, an unrelated single failure must
 also be assumed. Proof must be provided that the requirements relating to maximum
 radiation doses in accordance with Article 94 paragraphs 2 to 5 RadPO are met.
 5 Proof must be provided by probabilistic analysis that the installation meets the
@@ -342,15 +340,15 @@ b.
 
 favourable hydro-geological conditions;
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 5
 
 732.11
 c.
 
-Energy
+Nuclear Energy
 
 long-term geological stability.
 
@@ -397,7 +395,7 @@ sufficient storage capacity is available for the anticipated volume of waste.
 
 3 ENSI shall specify detailed design principles for individual types of nuclear installations in guidelines.7
 
-Chapter 3:
+Chapter 3
 
 Nuclear Goods
 
@@ -410,36 +408,46 @@ a.
 
 issuing licences for handling nuclear materials;
 
+abis.8 issuing licences for the export and mediation of technology relating to nuclear materials;
 b.
+
+6
+7
+8
+
+6
 
 approving the agreement concerning the return of radioactive waste or spent
 fuel elements in accordance with Article 9 letter d of the Nuclear Energy
 Act.
 
-Art. 14
-
-Licence for the export and mediation of technology
-
-1 A licence is required for the export and mediation of technology relating to nuclear
-
-materials.
-2 The Federal Office is the licensing authority.
-
-6
-7
-
-6
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Inserted by Annex 8 No I of the Goods Control Ordinance of 3 June 2016, in force since
+1 July 2016 (AS 2016 2195).
 
 Nuclear Energy Ordinance
 
-Art. 15
+Art. 149
 
 732.11
+
+Licence procedure for the export and mediation of nuclear materials
+and technology relating to nuclear materials
+
+1 The Federal Office shall authorise applications for licences for the export and
+mediation of nuclear materials and technology relating to nuclear materials unless
+there is an indication that the licensing requirements in Article 7 NEA have not been
+met.
+2 It shall refuse the application if a necessary licensing requirement in Article 7 NEA
+has not been met.
+3 In other cases, it shall decide by agreement with the competent offices of the
+Federal Department of Foreign Affairs, the Federal Department of Economic Affairs, Education and Research and the Federal Department of Defence, Civil Protection and Sport and in consultation with the Federal Intelligence Service. If no
+agreement can be reached, the Federal Council shall decide based on the Department’s proposal.
+
+Art. 15
 
 Applications and related documentation
 
@@ -485,13 +493,23 @@ rials or the export or mediation of technology concerning nuclear materials, mus
 contain the following information:
 a.
 
+9
+
 for nuclear materials, in particular details concerning:
-1. composition of the material;
-2. quantity;
+1. composition of the material,
+2. quantity,
 3. place of origin and destination or if unknown at the time of application,
 place of performance;
 
+Amended by Annex 8 No I of the Goods Control Ordinance of 3 June 2016, in force since
+1 July 2016 (AS 2016 2195).
+
+7
+
+732.11
 b.
+
+Nuclear Energy
 
 for technology, details within the meaning of paragraph 2 letters c to f, and
 information about form and content of the technology.
@@ -530,19 +548,13 @@ Preliminary clarifications
 
 clarifications to determine whether, and under which conditions, a licence may be
 issued in accordance with the requirements aforementioned in this chapter.
-7
-
-732.11
-
-Energy
-
 2 Preliminary clarifications do not entitle the applicant to a licence.
 3 For the purpose of deciding on the issuing of a licence, any already examined
 
 preconditions shall only be assessed differently if the actual or legal circumstances
 have changed since the preliminary clarifications were carried out, or if new facts
 should come to light.
-Art. 178
+Art. 1710
 
 Diplomatic or consular offices, international organisations, bonded
 warehouses, duty-free bonded warehouses and areas outside customs
@@ -567,18 +579,19 @@ Validity
 
 Licences are valid for no longer than 12 months and may only be extended for a
 maximum period of 6 months.
-Art. 19
 
-Applications for exports of fundamental importance
+10
 
-1 The Federal Office shall decide on applications for exports of fundamental im-
+8
 
-portance, in particular those which have potential political implications, in consultation with the relevant authorities within the Federal Department of Foreign Affairs,
-the Federal Department of Economic Affairs, the Federal Department of Defence,
-Civil Protection and Sport, and with the Federal Intelligence Service. 9
-2 In the event that no agreement is reached, the Federal Council shall decide at the
+Amended by Annex 4 No 31 of the Customs Ordinance of 1 Nov. 2006, in force since
+1 May 2007 (SR 631.01).
 
-request of the Department.
+Nuclear Energy Ordinance
+
+732.11
+
+Art. 1911
 Art. 20
 
 Retention of documentation
@@ -591,22 +604,7 @@ Reporting obligation
 
 1 Licence holders must report to ENSI in particular on the following events and
 
-findings relating to the safety of the transport of nuclear materials:10
-8
-9
-10
-
-8
-
-Amended in accordance with Annex 4 No 31 of the Customs Ordinance of 1 Nov. 2006,
-in force since 1 May 2007 (SR 631.01).
-Amended in accordance with Annex 4 No II 21 of the Ordinance of 4 Dec. 2009 on the
-Federal Intelligence Service, in force since 1 Jan. 2010 (SR 121.1).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-Nuclear Energy Ordinance
-
+findings relating to the safety of the transport of nuclear materials:12
 a.
 
 exceeding of dose rate, activity or contamination limits;
@@ -619,11 +617,9 @@ c.
 
 any other events and findings that impair or may impair safety.
 
-732.11
-
 2 The licence holder must report the following events and findings relating to securi-
 
-ty to ENSI without delay:11
+ty to ENSI without delay:13
 a.
 
 sabotage and attempted sabotage;
@@ -649,10 +645,10 @@ any other events and findings that impair or may impair security.
 
 Federal Office. Reports on events and findings relating to safety must be made in
 accordance with Annex 6. Reports relating to security must be submitted within 30
-days and must be classified.12
+days and must be classified.14
 
-Chapter 4:
-Section 1:
+Chapter 4
+Section 1
 
 Nuclear Installations
 General Licence
@@ -665,43 +661,43 @@ Nuclear installations with low hazard potential
 
 dents in accordance with Article 8 paragraphs 2 and 3, with a resulting dose of more
 than 1 mSv for persons not occupationally exposed to radiation does not exceed 10-6
-per annum. In the case of interim storage installations and deep geological repositories, the total of activities of all nuclides to be emplaced must not exceed 1013 LE in
-accordance with Annex 3 column 9 Radiological Protection Ordinance.13
-2 ENSI shall specify the methodology and boundary conditions for the accident
-
-analysis called for in paragraph 1 in guidelines.14
-Art. 23
-
-Application documents
-
-Applications for a general licence must be accompanied by the following documentation:
-
 11
 12
 13
 14
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-SR 814.501
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Repealed by Annex 8 No I of the Goods Control Ordinance of 3 June 2016, with effect
+from 1 July 2016 (AS 2016 2195).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 9
 
 732.11
 
-Energy
+Nuclear Energy
 
+per annum. In the case of interim storage installations and deep geological repositories, the total of activities of all nuclides to be emplaced must not exceed 1013 LE in
+accordance with Annex 3 column 9 Radiological Protection Ordinance.15
+2 ENSI shall specify the methodology and boundary conditions for the accident
+
+analysis called for in paragraph 1 in guidelines.16
+Art. 23
+
+Application documents
+
+Applications for a general licence must be accompanied by the following documentation:
 a.
 
 safety analysis report and security report that include the following information:
-1. site characteristics;
-2. purpose and outline of project;
-3. anticipated exposure to radiation in the vicinity of the installation;
-4. important information regarding organisaton and personnel ;
+1. site characteristics,
+2. purpose and outline of project,
+3. anticipated exposure to radiation in the vicinity of the installation,
+4. important information regarding organisation and personnel,
 5. in the case of deep geological repositories, indication of long-term safety;
 
 b.
@@ -720,7 +716,7 @@ e.
 
 feasibility demonstration of the management and disposal of resulting radioactive waste.
 
-Section 2:
+Section 2
 
 Construction Licence and Construction of Installation
 
@@ -747,11 +743,20 @@ in the case of nuclear installations with low hazard potential, the requirements
 
 2 They must submit the following documentation:
 
+a.
+15
+16
+
 10
 
-a.
-
 required documents for construction licence as indicated in Annex 4;
+SR 814.501
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+Nuclear Energy Ordinance
+
+732.11
 
 b.
 
@@ -777,13 +782,9 @@ g.
 
 report on compliance of the project with the general licence requirements.
 
-Nuclear Energy Ordinance
-
-732.11
-
 3 ENSI shall regulate the type, content, presentation and number of required applica-
 
-tion documents in guidelines.15
+tion documents in guidelines.17
 Art. 25
 
 Quality management programme
@@ -800,14 +801,14 @@ by external auditors – and modified where necessary – in accordance with cur
 industry standards.
 4 ENSI shall specify the detailed requirements on quality management programmes
 
-in guidelines.16
+in guidelines.18
 Art. 26
 
 Permits
 
 1 For buildings and system components that require a permit in accordance with the
 
-conditions of the construction licence, ENSI shall grant permits:17
+conditions of the construction licence, ENSI shall grant permits:19
 a.
 
 for the construction of building structures including embedded attachment
@@ -825,30 +826,26 @@ for the installation of mechanical and electrical systems, including their instr
 2 To obtain the necessary permit, applicants must submit all the documentation
 
 necessary for the assessment as aforementioned in Annex 4.
-3 ENSI shall regulate the type, content, presentation and number of required applica-
-
-tion documents in guidelines.18
-
-15
-16
 17
 18
+19
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 11
 
 732.11
 
-Energy
+Nuclear Energy
 
+3 ENSI shall regulate the type, content, presentation and number of required applica-
+
+tion documents in guidelines.20
 Art. 27
 
 Construction documentation
@@ -866,12 +863,12 @@ closure, must be documented.
 4 The licence holder must hand over all documentation to ENSI after the installation
 
 has been decommissioned, or after it has been closed or the period of observation
-has expired to the Department.19
+has expired to the Department.21
 5 ENSI shall specify the detailed requirements on documentation and archiving in
 
-guidelines.20
+guidelines.22
 
-Section 3:
+Section 3
 
 Operating Licence
 
@@ -901,21 +898,35 @@ general licence and the construction licence.
 
 2 ENSI shall regulate the type, content, presentation and number of required applica-
 
-tion documents in guidelines.21
+tion documents in guidelines.23
+
+20
+21
+22
+23
+
+12
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+Nuclear Energy Ordinance
+
 Art. 29
+
+732.11
 
 Permits
 
 1 The operating licence shall require permits for the following stages of the commis-
 
 sioning procedure:
-
-19
-20
-21
-
-12
-
 a.
 
 the first delivery of nuclear fuel;
@@ -924,15 +935,6 @@ b.
 
 the first fuel load;
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-Nuclear Energy Ordinance
-
 c.
 
 the first criticality;
@@ -940,8 +942,6 @@ the first criticality;
 d.
 
 the next stages in accordance with the commissioning programme;
-
-732.11
 
 e.
 
@@ -961,7 +961,7 @@ level waste.
 sary for the assessment as aforementioned in Annex 4.
 3 ENSI shall regulate the type, content, presentation and number of required applica-
 
-tion documents in guidelines.22
+tion documents in guidelines.24
 Art. 30
 
 Requirements concerning organisation
@@ -1017,6 +1017,18 @@ fostering of safety awareness.
 
 organisational units which are headed by a designated manager. Deputies must also
 be appointed for all managers.
+
+24
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+13
+
+732.11
+
+Nuclear Energy
+
 3 The licence holder must appoint a committee that analyses events and findings that
 
 are attributable to human factors, and that proposes measures and supervises their
@@ -1025,18 +1037,7 @@ implementation.
 
 tion that is provided with the necessary competencies and resources, and that is
 responsible for decisions relating to safety and security.
-5 ENSI shall specify the detailed requirements on the organisation in guidelines.23
-
-22
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-13
-
-732.11
-
-Energy
+5 ENSI shall specify the detailed requirements on the organisation in guidelines.25
 
 Art. 31
 
@@ -1060,7 +1061,7 @@ c.
 The quality management system must correspond to the state of the art of
 nuclear safety and security technology.
 
-Section 4:
+Section 4
 
 Operation
 
@@ -1093,7 +1094,19 @@ repair tasks, and these must be carried out by qualified personnel.
 4 All maintenance and repair work must be documented and the outcome periodical-
 
 ly evaluated. Programmes must be supplemented as necessary.
+
+25
+
+14
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+Nuclear Energy Ordinance
+
 Art. 33
+
+732.11
 
 Systematic safety and security assessments
 
@@ -1102,21 +1115,10 @@ Systematic safety and security assessments
 areas:
 a.
 
-23
-
-14
-
 impacts of modifications to the installation, and of events and findings, on
 the safety of the installation, and in particular on risk; each risk assessment
 must incorporate an up-to-date, plant-specific probabilistic safety analysis
 (PSA);
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-Nuclear Energy Ordinance
-
-732.11
 
 b.
 
@@ -1153,7 +1155,7 @@ physical protection measures.
 
 3 ENSI shall specify the detailed requirements on systematic safety and security
 
-assessments in guidelines.24
+assessments in guidelines.26
 Art. 34
 
 Comprehensive safety reviews for nuclear power plants
@@ -1189,7 +1191,22 @@ organisation and personnel.
 
 3 ENSI shall specify the detailed requirements on periodical safety reviews in guide-
 
-lines.25
+lines.27
+
+26
+27
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+15
+
+732.11
+
+Nuclear Energy
+
 Art. 35
 
 Ageing management
@@ -1201,21 +1218,6 @@ and integrity of which are of importance with regard to safety and security.
 2 The results must be evaluated, and any necessary measures must be defined and
 
 duly implemented.
-
-24
-25
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-15
-
-732.11
-
-Energy
-
 3 With the aid of the said programme for managing ageing, the licence holder must
 
 document the inspection of the installation from the point of view of the effects of
@@ -1223,7 +1225,7 @@ ageing, and the programme must be periodically updated in accordance with the
 current status of the installation.
 4 ENSI shall specify the methods and scope of the ageing management programme
 
-in guidelines.26
+in guidelines.28
 Art. 36
 
 Monitoring the state of the art in science and technology and the
@@ -1265,29 +1267,26 @@ Periodical reporting
 
 1 In accordance with Annex 5, the licence holder must submit reports to ENSI for
 
-the purpose of assessing the status and operation of the installation.27
-2 ENSI shall regulate the type, content, presentation and number of required reports
+the purpose of assessing the status and operation of the installation.29
 
-in guidelines.28
-
-26
-27
 28
+29
 
 16
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 Nuclear Energy Ordinance
 
-Art. 3829
-
 732.11
+
+2 ENSI shall regulate the type, content, presentation and number of required reports
+
+in guidelines.30
+Art. 3831
 
 Reporting obligations in the area of nuclear safety
 
@@ -1352,13 +1351,18 @@ findings that may impair safety but have not given rise to an event.
 
 and the method of classification of events and findings in accordance with paragraph
 3 in guidelines.
-Art. 3930
+Art. 3932
 
 Reporting obligations in the area of security
 
 1 The holder of an operating licence must in particular report the following activities
 
 to ENSI before they are carried out:
+
+30
+31
+32
+
 a.
 
 structural and technical modifications or new installations that require a
@@ -1368,28 +1372,25 @@ b.
 
 security-related exercises with the involvement of military, cantonal or municipal authorities;
 
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+17
+
+732.11
 c.
+
+Nuclear Energy
 
 extraordinary security-related activities.
 
 2 The holder of an operating licence must report the following malicious acts and
 
 findings to ENSI without delay:
-
-29
-30
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-17
-
-732.11
-
-Energy
-
 a.
 
 use of violence against personnel;
@@ -1431,25 +1432,19 @@ Modifications that require a permit
 deviate significantly from the respective licence but which require a permit in accordance with Article 65, paragraph 3 of the Nuclear Energy Act.
 a. modifications to structures, systems and components subject to safety or security classification and to equipment relevant to safety or security, providing the existing safety or security functions are maintained or improved;
 b. the following modifications to the reactor core:
-1. modifications to the loading of the reactor core with fuel
-elements as part of the refuelling procedure;
-2. modifications to and repair of fuel elements and control
-rods;
-3. increase of permissible burn-up;
-4. modification to safety assessment methods;
-5. modification of safety criteria;
-6. increase of the proportion of uranium-plutonium-mixedoxide fuel elements in reactor core up to a maximum of 50
-percent;
+1. modifications to the loading of the reactor core with fuel elements as
+part of the refuelling procedure,
+2. modifications to and repair of fuel elements and control rods,
+3. increase of permissible burn-up,
+4. modification to safety assessment methods,
+5. modification of safety criteria,
+6. increase of the proportion of uranium-plutonium-mixed-oxide fuel elements in reactor core up to a maximum of 50 percent;
 c. changes in the content of the following documents:
-1. the power plant or operating regulations;
-2. the emergency preparedness regulations;
-3. the radiation protection regulations;
-4. the technical specifications;
+1. the power plant or operating regulations,
+2. the emergency preparedness regulations,
+3. the radiation protection regulations,
+4. the technical specifications,
 5. the regulations and instructions relating to security.
-2 To obtain the necessary permit in accordance with paragraph 1 letters a and b, the
-
-licence holder must submit all the documentation necessary for the assessment as
-aforementioned in Annex 4.
 
 18
 
@@ -1457,6 +1452,10 @@ Nuclear Energy Ordinance
 
 732.11
 
+2 To obtain the necessary permit in accordance with paragraph 1 letters a and b, the
+
+licence holder must submit all the documentation necessary for the assessment as
+aforementioned in Annex 4.
 3 To obtain the necessary permit in accordance with paragraph 1 letter c, the licence
 
 holder must submit all the required documentation together with an explanation of
@@ -1467,7 +1466,7 @@ the method and technical criteria that have been used for assessing the impacts 
 modifications on the safety of the installation.
 5 ENSI shall regulate the type, content, presentation and number of required applica-
 
-tion documents in guidelines.31
+tion documents in guidelines.33
 Art. 41
 
 Documentation
@@ -1487,10 +1486,10 @@ period.
 4 The licence holder must hand over all documentation to ENSI after the installation
 
 has been decommissioned, or to the Department after closure of the installation or
-expiry of the monitoring period.32
+expiry of the monitoring period.34
 5 ENSI shall specify the detailed requirements on documentation and its archiving in
 
-guidelines.33
+guidelines.35
 Art. 42
 
 Updating of plan or project concerning decommissioning and closure
@@ -1501,13 +1500,26 @@ for the decommissioning of a nuclear installation or, in the case of a deep geol
 repository, the project for the monitoring period and the plan for closure.
 2 Updating is also required if:
 
-31
-32
-33
-
 a.
 
+33
+34
+35
+
 significant changes have been made to the installation;
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+19
+
+732.11
+
+Nuclear Energy
 
 b.
 
@@ -1517,19 +1529,6 @@ or the monitoring period and closure of the installation;
 c.
 
 significant technological developments make updating necessary.
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-19
-
-732.11
-
-Energy
 
 Art. 43
 
@@ -1568,7 +1567,7 @@ events or findings indicate that the integrity of the containment can no longer 
 
 review of criteria in an ordinance.
 
-Section 5:
+Section 5
 
 Decommissioning
 
@@ -1600,6 +1599,10 @@ d.
 measures to protect personnel against radiation and to prevent the release of
 radioactive substances into the environment;
 
+Nuclear Energy Ordinance
+
+732.11
+
 e.
 
 security measures;
@@ -1610,10 +1613,6 @@ accident analysis, specifically the identification of potential accidents during
 decommissioning, assessment of their frequency and radiological impacts, as
 well as counter-measures and any necessary emergency preparedness
 measures;
-
-Nuclear Energy Ordinance
-
-732.11
 
 g.
 
@@ -1691,33 +1690,27 @@ f.
 in the case of decommissioning of nuclear power plants, disassembly of the
 reactor vessel and its surrounding building elements.
 
-Art. 4834
+21
+
+732.11
+
+Nuclear Energy
+
+Art. 4836
 
 Reporting procedure for decommissioning
 
 The organisation required to carry out decommissioning must report to ENSI once a
 year on the status of decommissioning of the installation, and must also submit a
 final report after completion of the process.
-
-34
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-21
-
-732.11
-
-Energy
-
 Art. 49
 
 Reporting obligations
 
 Articles 38 and 39 apply by analogy to reporting obligations relating to decommissioning.
 
-Chapter 5:
-Section 1:
+Chapter 5
+Section 1
 
 Radioactive Waste
 General
@@ -1750,10 +1743,15 @@ Categories of radioactive waste
 
 For the purpose of management and disposal, radioactive waste is classified in the
 following categories:
+
+36
+
+22
+
 a.
 
 high level radioactive waste:
-1. spent fuel which is no longer used;
+1. spent fuel which is no longer used,
 2. vitrified fission product solutions resulting from the reprocessing of
 spent fuel;
 
@@ -1766,16 +1764,20 @@ c.
 
 low and intermediate level waste: all other radioactive waste.
 
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+Nuclear Energy Ordinance
+
 Art. 52
+
+732.11
 
 Waste management programme
 
 1 Those required to manage radioactive waste must include the following infor-
 
 mation in the waste management programme:
-
-22
-
 a.
 
 origin, type and quantity of radioactive waste;
@@ -1796,15 +1798,11 @@ e.
 
 duration and required capacity of central and decentral interim storage;
 
-Nuclear Energy Ordinance
-
-732.11
-
 f.
 
 financial plan for the waste management operations through to decommissioning of the nuclear installations, including details concerning:
-1. the activities to be carried out;
-2. the associated costs;
+1. the activities to be carried out,
+2. the associated costs,
 3. the type of financing;
 
 g.
@@ -1814,9 +1812,9 @@ the information concept.
 2 The waste management programme must be updated every five years.
 3 ENSI and the Federal Office are responsible for reviewing and monitoring compli-
 
-ance with the waste management programme.35
+ance with the waste management programme.37
 
-Section 2:
+Section 2
 
 Clearance Measurement and Conditioning
 
@@ -1830,10 +1828,28 @@ zones of a nuclear installation must carry out a clearance measurement with appr
 2 Quantities of material weighing more than 1,000 kilograms or with a volume
 
 greater than a cubic metre must be reported to ENSI at least 10 days prior to removal
-from the nuclear installation, and the required documentation must be submitted.36
+from the nuclear installation, and the required documentation must be submitted.38
 3 ENSI shall specify the detailed requirements on clearance measurement and report-
 
-ing in guidelines.37
+ing in guidelines.39
+
+37
+38
+39
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+23
+
+732.11
+
+Nuclear Energy
+
 Art. 54
 
 Conditioning
@@ -1847,27 +1863,7 @@ non-conditioned waste for the purpose of carrying out periodical conditioning ca
 scribes production, composition and properties. This documentation must be retained and handed over to the company that is to carry out the further waste management operations.
 4 For the production of a conditioned waste package a type or individual permit
 
-issued by ENSI is necessary.38
-35
-36
-37
-38
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-23
-
-732.11
-
-Energy
-
+issued by ENSI is necessary.40
 5 Applications must be accompanied by all documents that are necessary for assess-
 
 ment purposes, and these must provide information relating in particular to:
@@ -1890,9 +1886,9 @@ the documentation.
 6 ENSI
 
 shall specify the detailed requirements on conditioning and application
-documents in guidelines.39
+documents in guidelines.41
 
-Section 3:
+Section 3
 
 Handling Radioactive Waste
 
@@ -1922,6 +1918,21 @@ carrier and the transport organiser.
 
 documentation must provide the necessary information for assessing the
 application, including in particular:
+
+40
+41
+
+24
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+Nuclear Energy Ordinance
+
+732.11
+
 a.
 
 the composition and properties of the radioactive waste;
@@ -1945,24 +1956,13 @@ reporting obligation
 
 Articles 16, 18, 20 and 21 apply by analogy with respect to the handling of radioactive waste.
 
-39
-
-24
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-Nuclear Energy Ordinance
-
-Section 4:
+Section 4
 
 Geological Investigations
 
 Art. 58
 
 Application documents
-
-732.11
 
 Applications for a licence for geological investigations must be accompanied by the
 following documentation:
@@ -2022,6 +2022,11 @@ c.
 
 a description of the geological and hydro-geological factors that are decisive
 for the choice of the region concerned.
+25
+
+732.11
+
+Nuclear Energy
 
 Art. 61
 
@@ -2050,13 +2055,8 @@ measurements of ground gases.
 2 The above exemptions remain subject to any authorisations that may be required
 
 for the activities concerned in accordance with cantonal or federal legislation.
-25
 
-732.11
-
-Energy
-
-Section 5:
+Section 5
 
 Special Provisions for Deep Geological Repositories
 
@@ -2111,6 +2111,13 @@ Test areas
 1 In test areas, the properties of the host rock of relevance to safety must be exam-
 
 ined in depth in order to confirm the safety.
+
+26
+
+Nuclear Energy Ordinance
+
+732.11
+
 2 Before a deep geological repository may be put into operation, the technologies of
 
 relevance to safety must be tested and their functional capacity must be ascertained.
@@ -2138,12 +2145,6 @@ Pilot installation
 
 must be monitored until the expiry of the monitoring period. During monitoring,
 data must be collected in order to confirm long-term safety with a view to closure.
-26
-
-Nuclear Energy Ordinance
-
-732.11
-
 2 The obtained findings must be transferable to the processes going on in the main
 
 section. They form the basis for the decision on the closure of the repository.
@@ -2190,7 +2191,13 @@ been completed. He must also propose a duration for the monitoring period.
 2 The Department orders the start of the monitoring period and specifies its duration.
 
 It may also extend this period as required.
+
+27
+
+732.11
 Art. 69
+
+Nuclear Energy
 
 Closure
 
@@ -2225,15 +2232,13 @@ accesses;
 b.
 
 that the separation of water-conducting rock layers existing prior to the construction of the deep geological repository is restored over the long-term;
-27
 
-732.11
 c.
-Art. 70
-
-Energy
 
 that the marking of the deep geological repository is permanent.
+
+Art. 70
+
 Protection zone
 
 1 The protection zone of a deep geological repository must be defined on the basis of
@@ -2255,9 +2260,9 @@ the rock volumes that significantly contribute to the retention of radionuclides
 2 After issuing the general licence, the Federal Office shall request the relevant land
 
 registry to add the following note to the entries for the plots of land situated within
-the perimeter of the protection zone: “Provisional protection zone of a deep geological repository”. After issuing the operating licence, the Federal Office shall request
-the relevant land registry to add the note, “Definitive protection zone for a deep
-geological repository”.
+the perimeter of the protection zone: «Provisional protection zone of a deep geological repository». After issuing the operating licence, the Federal Office shall request
+the relevant land registry to add the note, «Definitive protection zone for a deep
+geological repository».
 3 The decision on the repeal of a provisional or definitive protection zone is made by
 
 the Department. In the event of such a decision, the Federal Office shall request the
@@ -2266,7 +2271,14 @@ relevant land registry to delete the corresponding note.
 
 licence may only be issued if the activities concerned do not impair the long-term
 safety of the deep geological repository.
+
+28
+
+Nuclear Energy Ordinance
+
 Art. 71
+
+732.11
 
 Documentation
 
@@ -2303,23 +2315,16 @@ Use of geological data
 
 a deep geological repository must be passed on to the Swiss Federal Geological
 Information Centre.
-
-28
-
-Nuclear Energy Ordinance
-
-732.11
-
 2 The latter and the person who is required to supply the information in accordance
 
 with paragraph 1 contractually regulate the conditions of access to and use of said
 data.
 
-Chapter 6:
+Chapter 6
 
 Procedures, Information and Promotion
 
-Art. 7340
+Art. 7342
 
 Review by ENSI
 
@@ -2331,6 +2336,9 @@ Deadlines for dealing with applications
 
 The following deadlines generally apply for dealing with applications for licences
 and approvals in accordance with Articles 49 to 63 of the Nuclear Energy Act:
+
+42
+
 a.
 
 from date of receipt of complete application until it is passed on to the cantons and federal authorities concerned, or until publication and presentation
@@ -2340,6 +2348,15 @@ b.
 
 from completion of instruction procedure until a decision is taken: six
 months.
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+29
+
+732.11
+
+Nuclear Energy
 
 Art. 75
 
@@ -2357,34 +2374,16 @@ b.
 applications for type or individual approvals in accordance with Article 54,
 paragraph 4.
 
-ENSI shall if applicable transmit the application to the specialist departments of
-the Confederation for review. For this it shall set an appropriate deadline.41
+2 ENSI shall if applicable transmit the application to the specialist departments of
 
-2
-
+the Confederation for review. For this it shall set an appropriate deadline.43
 3 The precondition for granting a permit is that the requirements of an underlying
 
 licence or order continue to be met and that the conditions specified in the licence or
 order are taken into account.
-4 …42
+4 …44
 
-40
-41
-42
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Repealed by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, with effect from 1 Jan. 2009 (SR 732.21).
-
-29
-
-732.11
-
-Energy
-
-Art. 7643
+Art. 7645
 
 Obligation to provide information about special events and findings
 relating to nuclear safety
@@ -2416,15 +2415,34 @@ personnel in the areas of safety and security of nuclear installations and nucle
 waste management.
 2 Their support shall take the form of financial aid or the assistance provided by
 
-personnel from the Federal Office or ENSI.44
+personnel from the Federal Office or ENSI.46
 
-Chapter 7:
+43
+44
+45
+46
+
+30
+
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Repealed by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal Nuclear Safety Inspectorate, with effect from 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
+
+Nuclear Energy Ordinance
+
+Chapter 7
 
 Criminal Provisions and Final Provisions
 
 Art. 78
 
 Criminal provision
+
+732.11
 
 Anyone who wilfully or negligently fails to comply with the obligation to keep
 records in accordance with Articles 20, 27 paragraph 2 and 41 paragraph 3 shall be
@@ -2441,37 +2459,22 @@ Art. 80
 Repeal of current legislation
 
 The following Ordinances are repealed:
-
-43
-44
-
-30
-
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
-
-Nuclear Energy Ordinance
-
-732.11
-
 1.
 
-Ordinance of 11 July 197945 on the General Licensing Procedure for Nuclear
+Ordinance of 11 July 197947 on the General Licensing Procedure for Nuclear
 Installations with Site Licence;
 
 2.
 
-Ordinance of 27 November 198946 on Preparatory Measures;
+Ordinance of 27 November 198948 on Preparatory Measures;
 
 3.
 
-Atomic Energy Ordinance of 18 January 198447
+Atomic Energy Ordinance of 18 January 198449
 
 4.
 
-Ordinance of 14 March 198348 on the Supervision of Nuclear Installations.
+Ordinance of 14 March 198350 on the Supervision of Nuclear Installations.
 
 Art. 81
 
@@ -2491,52 +2494,53 @@ Commencement
 
 This Ordinance comes into force on 1 February 2005.
 
-45
-46
 47
 48
+49
+50
 
 [AS 1979 972]
 [AS 1989 2476]
-[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Annex, section 10, 1994 140,
-1995 4959, 1996 2243 section I 65, 1997 2128, 2002 349 Article 29]
+[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Annex, No 10, 1994 140,
+1995 4959, 1996 2243 No I 65, 1997 2128, 2002 349 Article 29]
 [AS 1983 283]
 
 31
 
 732.11
 
-Energy
+Nuclear Energy
 
-Annex 1
+Annex 151
 (Article 4)
 
 Definitions
 In this Ordinance:
 
-49
+51
+52
 
 32
 
 a.
 
 Finding means the identification of a condition of components that may have
-an impact on safety but have not given rise to an event;
+an impact on safety but have not given rise to an event.
 
 b.
 
 Event means an occurrence in the operation of a installation or during
-transport that may have an impact on safety;
+transport that may have an impact on safety.
 
 c.
 
 Clearance measurement means evidence in the form of a measurement that
 indicates that materials are no longer within the scope of application of the
-Radiological Protection Ordinance49.
+RadPO52.
 
 d.
 
-Maintenance means all measures to preserve and restore the required condition of equipment and systems, and to determine and assess their current status;
+Maintenance means all measures to preserve and restore the required condition of equipment and systems, and to determine and assess their current status.
 
 e.
 
@@ -2546,41 +2550,47 @@ systems in order to ensure that the design temperature of all core components is
 f.
 
 Core damage frequency means the frequency per annum of damage to the
-reactor core caused by accidents as calculated by a probabilistic safety analysis;
+reactor core caused by accidents as calculated by a probabilistic safety analysis.
 
 g.
 
 Normal operation means the operating state within specified operating limits
-and in accordance with applicable regulations;
+and in accordance with applicable regulations.
 
 h.
 
 Safety classification means the classification of structures, systems and
 components of a nuclear installation into building, safety and earthquake
-classes in line with their relevance to nuclear safety;
+classes in line with their relevance to nuclear safety.
 
 i.
 
-Accidents means any condition deviating from normal operation that requires the intervention of a safety system;
+Accidents means any condition deviating from normal operation that requires the intervention of a safety system.
 
 j.
 
 System means a combination of mechanical or electrical equipment that is
-required for performing a specific function;
+required for performing a specific function.
 
 k.
 
-Technology means specific information that is not generally accessible or
+Technology means specific knowledge that is not generally accessible or
 does not serve the purpose of basic research in the form of technical data or
 technical support that is required for development, manufacture or utilisation.
 
+l.
+
+Partner State means a state that participates in international control
+measures that are non-binding under international law but which are supported by Switzerland.
+Revised by Annex 8 No I of the Goods Control Ordinance of 3 June 2016, in force since
+1 July 2016 (AS 2016 2195).
 SR 814.501
 
 732.11
 
 Nuclear Energy Ordinance
 
-Annex 250
+Annex 253
 (Article 9, paragraph 2)
 
 Principles for the security of nuclear installations, nuclear
@@ -2625,16 +2635,16 @@ towards the inner and vital area. They protect and surround the corresponding ar
 
 In the case of interim storage installations and deep geological repositories, ENSI
 shall decide whether it is possible to waive any security barriers.
-50
+53
 
 Revised in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss
-Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 33
 
 732.11
 
-Energy
+Nuclear Energy
 
 Security systems (e.g. central alarm stations, guard-houses) that permit pedestrian or
 vehicle access to security zones must be located behind a barrier with the same level
@@ -2651,13 +2661,13 @@ Material
 
 Form
 
-1
+a
+
+Unirradiated
 
 Category
 
-2
-
-Unirradiated
+b
 
 I
 
@@ -2668,18 +2678,16 @@ II
 Less than 2 kg but 500 g or less, but
 more than 500 g more than 15 g
 
-2. Uranium-235 Unirradiated2
+2. Uranium-235 Unirradiated b
 – uranium
 5 kg or more
 enriched to
-235
-20% U or
+20% 235U or
 more
 – uranium
 –
 enriched to at
-235
-least 10% U
+least 10% 235U
 but to less than
 20% 235U
 – uranium
@@ -2688,13 +2696,13 @@ enriched above
 natural content,
 but to less than
 10% 235U
-3. Uranium-233 Unirradiated2
+3. Uranium-233 Unirradiated b
 4. Irradiated fuel
 
 5. Radioactive
 waste
-1
-2
+a
+b
 
 34
 
@@ -2766,45 +2774,62 @@ agreement between the legal entities subject to the jurisdiction and regulatory 
 
 732.11
 
-Energy
+Nuclear Energy
 
-Annex 351
+Annex 354
 (Articles 28 and 41)
 
 Operational documentation
 The documentation relating to the operation of a nuclear installation comprises
 organisational and technical documents, plus operational records.
-1. Organisational documents
+
+1.
+
+Organisational documents
+
 Power plant or
 overall operating
 regulations
 
-Power plant regulations or operating regulations document the organisational and personnel requirements for safe operation, including organisational shut-down criteria.
+Power plant regulations or operating regulations document the
+organisational and personnel requirements for safe operation, including
+organisational shut-down criteria.
 
 Emergency
 preparedness
 regulations
 
-Regulations governing emergency procedures document the organisational structure and responsibilities for dealing with emergencies.
-Instructions for the emergency team form an integral part of these
-regulations.
+Regulations governing emergency procedures document the
+organisational structure and responsibilities for dealing with
+emergencies. Instructions for the emergency team form an integral part
+of these regulations.
 
 Radiation protection Regulations governing protection against radiation specify the duties of
 regulations
-the holder of the operating licence with regard to radiation protection , in
+the holder of the operating licence with regard to radiation protection, in
 particular measurement of radioactivity released into the atmosphere and
 protection of personnel working in the controlled zone of the nuclear
 installation.
-Quality management The quality management manual describes a comprehensive and systemmanual
-atic quality management system for the operation of the nuclear installation.
+Quality management The quality management manual describes a comprehensive and
+manual
+systematic quality management system for the operation of the nuclear
+installation.
 Regulations and
-Regulations and directives relating to security contain general instrucdirectives relating to tions concerning the security of nuclear installations and regulations for
+Regulations and directives relating to security contain general
+directives relating to instructions concerning the security of nuclear installations and
 security
-the security guards
-Mission statement on The mission statement specifies how the management staff of the nuclesafety culture
-ar installation interpret and promote safety culture, and define the factors
-and criteria that are used for assessing its effectiveness.
-2. Technical documents
+regulations for the security guards
+Mission statement
+on safety culture
+
+2.
+
+The mission statement specifies how the management staff of the
+nuclear installation interpret and promote safety culture, and define the
+factors and criteria that are used for assessing its effectiveness.
+
+Technical documents
+
 Safety Analysis
 Report (SAR)
 
@@ -2820,23 +2845,23 @@ The security report of a nuclear installation describes the current status
 of security measures in accordance with the requirements of ENSI.
 Security reports must be classified.
 
-Technical
-specifications
-
-Technical specifications contain regulations for the operation of a
-nuclear installation and its safety systems, including technical shutdown
-criteria.
-
-51
+54
 
 36
 
 Revised in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss
-Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 Nuclear Energy Ordinance
 
+Technical
+specifications
+
 732.11
+
+Technical specifications contain regulations for the operation of a
+nuclear installation and its safety systems, including technical shutdown
+criteria.
 
 In-service inspection A test programme describing in-service inspections on pressure-bearing
 programme
@@ -2860,18 +2885,24 @@ Current PSA
 Technical
 descriptions
 
+3.
+
 The current plant-specific PSA (probabilistic safety analysis) of a
 nuclear power plant considers all relevant operating modes:
 a. a probabilistic analysis of accidents in accordance with Article 8
-initiated by internal or external events and as a result of which radioactive substances may be released into the atmosphere;
+initiated by internal or external events and as a result of which
+radioactive substances may be released into the atmosphere;
 b. a quantitative evaluation of preventive and mitigating measures to
 prevent such accidents;
 c. a quantitative evaluation of the risk of a large release of radioactive
 substances (release risk).
-Technical descriptions contain diagrams, drawings, plans, documentation of design basis including layout plans, building plans, maintenance
-schedules, lists of components, zoning plans and other technical documents describing the actual plant state.
+Technical descriptions contain diagrams, drawings, plans,
+documentation of design basis including layout plans, building plans,
+maintenance schedules, lists of components, zoning plans and other
+technical documents describing the actual plant state.
 
-3. Operational records
+Operational records
+
 Activity logs
 
 Activity logs provide information about the course of operations. They
@@ -2897,7 +2928,7 @@ unusual observations and events, and contacts with external authorities.
 
 732.11
 
-Energy
+Nuclear Energy
 
 Annex 4
 (Articles 24, 26, 28, 29, 40)
@@ -2908,7 +2939,7 @@ documents in accordance with Sections 1 and 2 that are necessary for the assessm
 of each application must be submitted.
 Section 2 lists the most important documents.
 
-Key to table in Section 1:
+Key to table in Section 1
 G
 
 Overall plant
@@ -2969,9 +3000,7 @@ Other mechanical equipment in safety classes 1 to 4
 Nuclear Energy Ordinance
 
 1. Documents by type of application and by area
-Area
-
-G
+Area G
 
 R
 
@@ -3012,7 +3041,8 @@ E2
 
 U2
 
-Application for
+Application
+for
 
 Construction
 G1
@@ -3020,9 +3050,11 @@ licence or permit
 of concept (in
 the event of
 modifications)
-Initial construc- G2
-tion permit or
-permit for design
+Initial
+G2
+construction
+permit or permit
+for design
 specifications
 
 B2 and B3 S2 for SA
@@ -3030,9 +3062,10 @@ for 1st
 building
 section
 
-Other construction permits
-(building or
-sections)
+Other
+construction
+permits (building
+or sections)
 
 B2/B3
 
@@ -3041,9 +3074,11 @@ relevant for
 building
 section
 
-Manufacturing
-permits
+S2 for SB
+S3 for SA
 
+Installation
+permit
 Operating
 licence
 
@@ -3053,17 +3088,15 @@ M2 for
 MB
 M3
 
-Installation
-permit
+Manufacturing
+permits
 
-S2 for SB
-S3 for SA
 G3
 
 R3
 
-Permits for
 G4
+Permits for
 commissioning
 and power or
 permanent
@@ -3094,6 +3127,12 @@ D4
 
 P4
 
+39
+
+732.11
+
+Nuclear Energy
+
 2. Documents by area
 Overall plant
 G1
@@ -3113,29 +3152,9 @@ complete installation
 Documentation for
 operating licence
 
-Documentation for start-up
-and permanent operation
-
-Safety analysis report
-(SAR) for construction licence
-PSA for construction
-licence
-Concept for complete
-installation
-Hazard specifications
-Layout plans for
-complete installation
-Applicable regulations
-
-Construction and
-layout plans for
-buildings and main
-installations
-Specification of
-ambient conditions
-Quality management
-programmes of main
-suppliers
+Documentation for
+start-up and permanent
+operation
 
 Commissioning
 programmes
@@ -3143,18 +3162,33 @@ programmes
 Report on quality
 assurance during
 construction and
-evaluation of findings
-Results of preliminary
-tests and nuclear
+evaluation of
+findings
+Results of
+preliminary tests and
+nuclear
 commissioning tests
 
-39
+R4
 
-732.11
-
-Energy
-
-Concepts for maintenance and ageing
+Safety analysis report Construction and
+(SAR) for construction layout plans for
+licence
+buildings and main
+PSA for construction
+installations
+licence
+Specification of
+Concept for complete ambient conditions
+installation
+Quality management
+Hazard specifications programmes of main
+Layout plans for
+suppliers
+complete installation
+Applicable regulations
+Concepts for
+maintenance and ageing
 monitoring
 
 R
@@ -3167,21 +3201,18 @@ R2
 
 R3
 
-R4
-
 Layout concept
 
-Provisional safety assessment
+Provisional safety
+assessment
 
-Definitive safety assessment
-
-Evaluation of nuclear
+Definitive safety assessment Evaluation of nuclear
 commissioning
 
 Fuel element design
-Provisional core
-design
-Definition of accidents and safety limits
+Provisional core design
+Definition of accidents
+and safety limits
 
 Definition of main
 general conditions
@@ -3192,9 +3223,11 @@ and their impacts on
 the installation and its
 surroundings
 
-Assumptions, models Evaluation of comconcerning behaviour missioning tests and
-results
-of radioactive substances
+Assumptions, models Evaluation of
+concerning behaviour commissioning tests
+of radioactive
+and results
+substances
 Analysis of accidents
 and their impacts
 Accident analyses and
@@ -3228,48 +3261,43 @@ and installation
 Building documentation
 
 Classification of
-buildings and structures
-Conversion of hazard
+Layout specifications / Detailed statics
+buildings and structures measurement criteria measurements and
+Conversion of hazard Assumed loads
+tension tests, load
 specifications into
-engineering parameters
-Foundation properties
-Groundwater protection concept
+Supporting framework bearing capacity and
+engineering parameters models / preliminary suitability tests
+Foundation properties calculations
+Structural design
+Groundwater protection Main dimensions
+Formwork and
+concept
+Floor response spectra shielding plans
 Layout concepts
 Requirements on
-shielding walls
-
-Layout specifications
-/ measurement criteria
-Assumed loads
-Supporting framework models / preliminary calculations
-Main dimensions
-Floor response spectra
+Procedure test
 Requirements on
 impermeability,
-groundwater protection, drainage, lightning conductors, fire
-prevention
+Special manufacturing
+shielding walls
+groundwater
+requirements
+protection, drainage, Quality testing plans
+lightning conductors,
+fire prevention
 Fastening concept
 
-Detailed statics
-measurements and
-tension tests, load
-bearing capacity and
-suitability tests
-Structural design
-Formwork and
-shielding plans
-Procedure test
-Special manufacturing
-requirements
-Quality testing plans
-
 Documentation
-relating to construction work
+relating to
+construction work
 Report on quality
 assurance
 Monitoring report
-Maintenance programmes
+Maintenance
+programmes
 
+S Systems engineering
 S1
 
 S2
@@ -3286,24 +3314,6 @@ System implementation
 
 System start-up
 
-System classification/con-cepts
-Provisional system
-specifications
-System circuit diagrams
-Functions diagrams
-List of mechanical
-and electrical components
-Safety assessment
-following modifications
-
-Definitive system
-specifications, including technical data
-Layout plans
-System circuit diagrams
-Function diagrams
-List of mechanical
-components
-
 System descriptions,
 including analysis of
 interactions
@@ -3312,22 +3322,39 @@ List of electrical
 components
 
 Test procedures for
-preliminary operation
-tests
-Results of system test
-Procedures for periodical function tests of
-systems and components
+preliminary
+operation tests
+Results of system
+test
+Procedures for
+periodical function
+tests of systems and
+components
 Definitive system
 circuit diagrams and
 function diagrams
 
-S Systems engineering
+System classification / Definitive system
+concepts
+specifications,
+Provisional system
+including technical
+specifications
+data
+System circuit diagrams Layout plans
+Functions diagrams
+System circuit
+List of mechanical and diagrams
+electrical components Function diagrams
+Safety assessment
+List of mechanical
+following modifications components
 
 41
 
 732.11
 
-Energy
+Nuclear Energy
 
 M Mechanical engineering
 M1
@@ -3344,10 +3371,13 @@ Layout
 
 Implementation
 
-Start-up and documentation
+Start-up and
+documentation
 
-Applicable regulations and standards
-Constructive implementation
+Applicable regulations
+and standards
+Constructive
+implementation
 Choice of material for
 main components
 
@@ -3359,24 +3389,26 @@ Programmes for
 special certificates or
 qualifications
 
-Pre-test documentation of manufacturer
-of
-components important
-to safety for construction and manufacture
-Basic test programme
-
-Results of special type
-and qualification tests
+Pre-test documentation Results of special
+of manufacturer of
+type and
+components important qualification tests
+to safety for
 Final documentation
-on component manufacture, basic test,
-subsequent assembly
-control and quality
-assurance
+construction and
+on component
+manufacture
+manufacture, basic
+Basic test programme test, subsequent
+assembly control and
+quality assurance
 Stress analyses
 In-service inspection
 programme
-Construction monitoring report
-Maintenance programmes
+Construction
+monitoring report
+Maintenance
+programmes
 
 E Electrical engineering and instrumentation & control
 E1
@@ -3394,32 +3426,29 @@ Layout
 
 Implementation certificates
 
-Start-up and documentation
+Start-up and
+documentation
 
-Applicable technology for main components and instrumentation & control
-Train assignment
-scheme
-Layout principles of
-1E components
-Applicable regulations
-Qualification procedure for single and
-series-production
-parts
-
-Specifications and
-data sheets
-Qualification criteria
-
-Results of qualification procedures
-Test programmes for
+Applicable technology Specifications and data Results of qualification Test results
+sheets
+procedures
+Technical
+for main components
+and instrumentation & Qualification criteria Test programmes for documentation
 start-up of special
-components
-
-Test results
-Technical documentation
 Report on quality
+control
+components
 assurance
-Maintenance programmes
+Train assignment
+Maintenance
+scheme
+programmes
+Layout principles of 1E
+components
+Applicable regulations
+Qualification procedure
+for single and seriesproduction parts
 
 42
 
@@ -3436,41 +3465,44 @@ U3
 
 U4
 
-Layout criteria and
-concepts
+Layout criteria and concepts
 
 Layout of radiological
 installations
 
 Implementation certificate
 
-Start-up and documentation
-
-Concepts for radiological zones, shielding, monitoring of
-surroundings, surveillance of rooms,
-systems, monitoring
-of emissions, emergency preparedness,
-waste water
-Waste conditioning
-procedure
-Interim storage of
-waste
+Start-up and
+documentation
 
 Layout specifications
+Concepts for
 Estimate of collective
-dose for operation,
+radiological zones,
+shielding, monitoring dose for operation,
 periodic tests and
-revisions
+of surroundings,
+surveillance of rooms, revisions
+systems, monitoring of
+emissions, emergency
+preparedness, waste
+water
+Waste conditioning
+procedure
+Interim storage of waste
+
+D
 
 Test and acceptance
+Operation, testing
 records
-Results of special
-tests
-Training and inservice training of
-guard personnel
+and maintenance
+Results of special tests programmes
+Training and in-service
+training of guard
+personnel
 
-Operation, testing and
-maintenance programmes
+Security
 
 D1
 
@@ -3482,42 +3514,19 @@ D4
 
 Security concept
 
-Specifications (for
-structures, systems,
+Specifications
+(for structures, systems,
 components)
 
 Implementation documents
 (for security installations)
 
-Operating documents (for
-start-up)
+Operating documents
+(for start-up)
 
-Risk analysis
-Project documents
-(site plan, building
-plans, construction
-schedule, etc.)
-Principles for security
-zones, sequence of
-barriers, access and
-escape routes, security
-during construction
-and operation, security organisation
-(management and
-communication,
-equipment and
-provision of weapons)
-Training and inservice training
-
-Specifications (build- Implementation plans
-ing and layout, shafts, Regulations for startpipelines, ventilation, up
-means of communication, functions and
-processes diagram,
-energy supply, test
-certificates)
-Security regulations
-List of duties of
-security personnel
+Implementation plans
+Regulations for
+start-up
 
 Test reports for
 security installations
@@ -3528,15 +3537,39 @@ personnel
 Integration into
 security report
 
-D
-
-Security
+Risk analysis
+Specifications
+Project documents
+(building and layout,
+(site plan, building
+shafts, pipelines,
+plans, construction
+ventilation, means of
+schedule, etc.)
+communication,
+Principles for security functions and
+zones, sequence of
+processes diagram,
+barriers, access and
+energy supply, test
+escape routes, security certificates)
+during construction and Security regulations
+operation, security
+List of duties of
+organisation
+security personnel
+(management and
+communication,
+equipment and
+provision of weapons)
+Training and in-service
+training
 
 43
 
 732.11
 
-Energy
+Nuclear Energy
 
 P Personnel
 P1
@@ -3547,9 +3580,8 @@ P3
 
 P4
 
-Concept of organisation
-and deployment of
-personnel
+Concept of organisation and
+deployment of personnel
 
 Organisational structure
 
@@ -3558,34 +3590,36 @@ Qualifications
 Stipulations for permanent
 operation
 
-Organisational structure
-No. of employees
-Staff training and
-deployment during
-construction phase
-Initial training and
-continuing training
-concept
-
-Organisational arrangements
-Lists of duties
-Training programme
-for start-up
-Provisional operating
-documents, internal
-regulations, work
-processes
-
-Suitability and qualifications of management staff, licensed
-personnel, radiation
-protection personnel
-and other employees
+Suitability and
+qualifications of
+management staff,
+licensed personnel,
+radiation protection
+personnel and other
+employees
 
 No. of employees
 Initial training and
 continuing training
 programmes for
 permanent operation
+
+Organisational structure Organisational
+No. of employees
+arrangements
+Staff training and
+Lists of duties
+deployment during
+Training programme
+construction phase
+for start-up
+Initial training and
+Provisional operating
+continuing training
+documents, internal
+concept
+regulations, work
+processes
 
 3. Safety classification
 3.1 Safety classes (SC)
@@ -3668,12 +3702,14 @@ class II or equipment that is not classified for earthquakes, is installed.
 
 732.11
 
-Energy
+Nuclear Energy
 
-Annex 552
+Annex 555
 (Article 37)
 
 Periodical reporting
+Periodicity
+
 Report
 
 Content / deadline for submission
@@ -3681,16 +3717,17 @@ Content / deadline for submission
 Annual report on
 safety
 
-Calendar year
 Report from each nuclear installation containing a
+Calendar year
 summary and an assessment of operations and safety,
 operating state of the installation, site-related changes,
 organisational structure and personnel, radiation
-protection, radioactive waste, radiological situation
-and findings from observation of the state of the art in
-science and technology. It contains results of systematic safety assessments and reports on the status of
-pending matters with ENSI, events and findings,
-modifications and maintenance operations.
+protection, radioactive waste, radiological situation and
+findings from observation of the state of the art in
+science and technology. It contains results of systematic
+safety assessments and reports on the status of pending
+matters with ENSI, events and findings, modifications
+and maintenance operations.
 Safety reports must be submitted by 1 March the
 following year.
 
@@ -3699,16 +3736,19 @@ security
 
 Report from each nuclear installation containing key
 Calendar year
-information about the installation’s security organisation, plus a summary of all security-related events that
-took place during the previous year. Provides information about personnel and security organisation,
-special activities by security corps, outsourcing of
-surveillance duties to external companies, findings
-relating to security during downtimes for maintenance
-and inspection operations, frequency and results of
-inspections and tests of security installations, failure
-of important security components, structural modifications, special events and findings, statistics for IDs for
-security personnel. Annual security reports must be
-classified.
+information about the installation’s security
+organisation, plus a summary of all security-related
+events that took place during the previous year.
+Provides information about personnel and security
+organisation, special activities by security corps,
+outsourcing of surveillance duties to external
+companies, findings relating to security during
+downtimes for maintenance and inspection operations,
+frequency and results of inspections and tests of security
+installations, failure of important security components,
+structural modifications, special events and findings,
+statistics for IDs for security personnel. Annual security
+reports must be classified.
 Security reports must be submitted by 1 March the
 following year.
 
@@ -3719,31 +3759,30 @@ geological repositories and Paul Scherrer Institute
 focusing on personal doses, dosimetry of installation
 and site, discharge of radioactive substances with
 exhaust air and waste water, surveillance of the
-surroundings, radioactive waste, conditioning campaigns, events and findings, modifications and
+surroundings, radioactive waste, conditioning
+campaigns, events and findings, modifications and
 maintenance operations.
 Quarterly reports must be submitted by not later than
 the end of month after the reporting period.
 
-52
+55
 
 46
 
-Periodicity
-
 Quarterly
 
-Amended in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.21).
+Amended by Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2008 5747).
 
 732.11
 
 Nuclear Energy Ordinance
 
+Periodicity
+
 Report
 
 Content / deadline for submission
-
-Periodicity
 
 Monthly report
 
@@ -3751,12 +3790,14 @@ Report by nuclear power plants on the operation of the Monthly
 installation and comparisons with previous months
 (trends), especially concerning operation and safety,
 chemistry, radiation protection, with data relating to
-personal dosimetry, discharge of radioactive substances, radioactive waste, events and findings, organisation, personnel and training, as well as projects,
-analyses, operating experience feedback, events and
-findings in similar installations, activities and results
-of maintenance tasks.
-Monthly reports must be submitted by not later than
-the end of the following month.
+personal dosimetry, discharge of radioactive substances,
+radioactive waste, events and findings, organisation,
+personnel and training, as well as projects, analyses,
+operating experience feedback, events and findings in
+similar installations, activities and results of
+maintenance tasks.
+Monthly reports must be submitted by not later than the
+end of the following month.
 
 Outage report:
 engineering
@@ -3766,128 +3807,136 @@ With each outage
 evaluation of all measures important to safety, results
 and findings from activities during the outage.
 Submission:
-a. initial report 4 working days prior to planned
-restart of installation;
+a. initial report 4 working days prior to planned restart
+of installation;
 b. complete report by not later than 3 months after
 restart of the installation.
+
 Outage report:
-Report of nuclear power plants on outage, with deWith each outage
-radiation protection tailed information about radiation protection measurements and findings, an assessment by the operator
-and including proposals for additional measures to
-reduce doses.
+Report of nuclear power plants on outage, with detailed With each outage
+radiation protection information about radiation protection measurements
+and findings, an assessment by the operator and
+including proposals for additional measures to reduce
+doses.
 To be submitted not later than 3 months after restart of
 the installation.
 Outage report:
 physics
 
-Dosimetry report
-
-Report on surveillance of surroundings
-
 Report by nuclear power plants with the results and
 With each outage
-evaluation of physical reactor measurements for
-various output levels upon restart following the
-outage.
+evaluation of physical reactor measurements for various
+output levels upon restart following the outage.
 Submission:
-a. results of zero-load and starting measurements
-prior to restart of installation above 5 percent nominal output;
+a. results of zero-load and starting measurements prior
+to restart of installation above 5 percent nominal
+output;
 b. complete report by not later than 3 months after
 restart of the installation.
-Report by nuclear installations with details of collec- Calendar year
-tive doses, dose distribution, individual doses and
-collective work-related doses.
+
+Dosimetry report
+
+Report by nuclear installations with details of collective Calendar year
+doses, dose distribution, individual doses and collective
+work-related doses.
 Dosimetry reports must be submitted by 1 March the
 following year.
-Report of nuclear power plants, central storage instal- Quarterly
-lation, deep geological repositories and Paul Scherrer
-Institute concerning surveillance of the surroundings,
-with details concerning the discharge of radioactive
-substances, monitoring of radioactivity and direct
-radiation in the vicinity of the installations. This report
-may form part of the monthly or quarterly reports.
-Surveillance reports must be submitted by not later
-than the end of month after the reporting period.
 
 47
 
 732.11
 
-Energy
+Nuclear Energy
+
+Periodicity
 
 Report
 
 Content / deadline for submission
 
-Periodicity
+Report on
+surveillance of
+surroundings
 
-Report on radioactive sources
+Report of nuclear power plants, central storage
+Quarterly
+installation, deep geological repositories and Paul
+Scherrer Institute concerning surveillance of the
+surroundings, with details concerning the discharge of
+radioactive substances, monitoring of radioactivity and
+direct radiation in the vicinity of the installations. This
+report may form part of the monthly or quarterly
+reports.
+Surveillance reports must be submitted by not later than
+the end of month after the reporting period.
 
+Report on
 Report by nuclear installations containing a list of all
-radioactive sources in the installation.
+radioactive sources radioactive sources in the installation.
 Reports must be submitted by 1 March the following
 year.
 
 Calendar year
 
 Comprehensive
-safety review
-report
-
-Report by nuclear power plants on the periodical
-Every 10 years
-safety review, including results and evaluation.
+Report by nuclear power plants on the periodical safety Every 10 years
+safety review report review, including results and evaluation.
 To be submitted in accordance with the instructions of
 ENSI.
-
-Unavailability data Report by nuclear power plants on the date and
+Unavailability data Report by nuclear power plants on the date and duration Calendar year
 of systems and
-duration of unavailability of PSA-relevant compocomponents
-nents, including description of components and brief
-description of the cause for the unavailability.
+of unavailability of PSA-relevant components, including
+components
+description of components and brief description of the
+cause for the unavailability.
 Reports must be submitted by 1 March the following
 year.
-List of PSArelevant modifications to the installation
+List of PSA-relevant Report by nuclear power plants with a list of
+Calendar year
+modifications to the modifications to the installation that could be of
+installation
+relevance to the PSA but have not yet been incorporated
+into the PSA model.
+Reports must be submitted by 1 March the following
+year.
 
 48
-
-Calendar year
-
-Report by nuclear power plants with a list of modifica- Calendar year
-tions to the installation that could be of relevance to
-the PSA but have not yet been incorporated into the
-PSA model.
-Reports must be submitted by 1 March the following
-year.
 
 732.11
 
 Nuclear Energy Ordinance
 
-Annex 653
+Annex 656
 (Articles 21 and 38)
 
 Reporting on events and findings relating to safety
+Periodicity
+
 Report
 
 Contents
 
-Periodicity
-
 Event report
 
 Report about events and findings, with the following
+Following each
 content:
-a. classification based on the criteria aforementioned
+event or finding
+a. classification based on the criteria aforementioned subject to
 below, summary of events or finding and current
+reporting
 state of knowledge;
+requirement
 b. status of the installation prior to the event or at the
 time of the finding;
-c. course of the event and behaviour of the installation or type of finding;
+c. course of the event and behaviour of the installation
+or type of finding;
 d. cause of event or origin of finding;
 e. immediate measures;
 f. enclosures.
-Report about events and findings, with the following
+
+Report on follow-up Report about events and findings, with the following
+measures
 content:
 a. follow-up measures;
 b. evaluation of relevance to safety;
@@ -3895,37 +3944,33 @@ c. enclosures.
 
 Following each
 event or finding
-subject to reporting requirement
-
-Report on followup measures
-
-Following each
-event or finding
-subject to reporting requirement
+subject to
+reporting
+requirement
 
 Classification of events and findings
 Events and findings must be classified in accordance with the IAEA’s International
 Nuclear Event Scale (INES), on the basis of their consequences in terms of nuclear
 safety. The INES contains seven grades in declining order of importance from 7 to
 1. Level 0 corresponds to events without significance in terms of safety (but of
-relevance to safety). Events of no safety relevance are characterized “out of scale”
+relevance to safety). Events of no safety relevance are characterized «out of scale»
 (cf. INES User’s Manual, IAEA, Vienna, 2001). Events and findings of public
 interest that are perceivable outside the installation are also classified as Ö events
 and findings in addition to their safety classification according to INES.
 
 1. ...
 
-53
+56
 
 Revised in accordance with Annex No 12 of the Ordinance of 12 Nov. 2008 on the Swiss
 Federal Nuclear Safety Inspectorate (AS 2008 5747) and Art. 20 No 3 of the Emergency
-Protection Ordinance of 20 October, in force since 1 Jan. 2011 (AS 2010 5191).
+Protection Ordinance of 20 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5191).
 
 49
 
 732.11
 
-Energy
+Nuclear Energy
 
 2. International IAEA-INES evaluation scale
 Level
@@ -3958,7 +4003,8 @@ Accident with off-site risk
 – External release of radioactive material (100 to
 1,000 TBq iodene-131 equivalent).
 – Severe damage to reactor core with release of
-large quantities of radioactivity within the installation.
+large quantities of radioactivity within the
+installation.
 
 4
 
@@ -3969,7 +4015,8 @@ off-site risk
 the permitted dose limits that may result in a
 dose of several millisieverts for those persons
 most exposed.
-– Partial damage to reactor core due to mechanical effects or melting.
+– Partial damage to reactor core due to
+mechanical effects or melting.
 – Irradiation of personnel probably serious
 enough to lead to an acute death.
 
@@ -3983,11 +4030,13 @@ critical group of the order of a few tenths of
 millisieverts.
 – On-site events resulting in doses to workers
 sufficient to cause acute health effects and/or
-an event resulting in a severe spread of contamination within the installation.
+an event resulting in a severe spread of
+contamination within the installation.
 – Incidents in which a further failure of safety
 systems could lead to accident conditions, or a
-situation in which safety systems would be unable to prevent an accident if certain initiators
-were to occur.
+situation in which safety systems would be
+unable to prevent an accident if certain
+initiators were to occur.
 
 2
 
@@ -3995,12 +4044,16 @@ Incident
 
 – Event or finding with significant failure in
 safety provisions but with sufficient defence in
-depth remaining to cope with additional failures. These include events where the actual
+depth remaining to cope with additional
+failures. These include events where the actual
 failures would be rated at level 1, but which
-reveal significant additional organizational inadequacies or safety culture deficiencies.
+reveal significant additional organizational
+inadequacies or safety culture deficiencies.
 – An event resulting in a dose to a worker
 exceeding a statutory annual dose limit and/or
-an event which leads to the presence of significant quantities of radioactivity in the installation in areas not expected by design.
+an event which leads to the presence of
+significant quantities of radioactivity in the
+installation in areas not expected by design.
 
 50
 
@@ -4032,22 +4085,20 @@ Deviation
 – Events and findings where operational limits
 and conditions are not exceeded and which are
 properly managed in accordance with adequate
-procedures. .
+procedures.
 Examples: a single random failure in a redundant
 system discovered during periodic inspections or
-tests, an automatic reactor trip proceeding normally, leakages within the operational limits;
+tests, an automatic reactor trip proceeding
+normally, leakages within the operational limits;
 all examples with no significant correlation with
 safety culture.
 
 Reporting deadlines for events and findings relating to safety
-INES >=3 event or INES 2 event or
-finding
-finding
+INES >=3 event
+or finding
 
-Initial notifica- Immediately
-tion by telephone
-
-Immediately
+INES 2 event or
+finding
 
 INES 1 event or
 finding
@@ -4057,19 +4108,32 @@ finding
 
 Ö event or finding
 
-24 hours1
-
-24 hours1
+Initial
+notification
+by telephone
 
 Immediately
 
-Written confirmation
+Immediately
+
+24 hours a
+
+24 hours a
+
+Immediately
+
+Written
+confirmation
+
+As part of
+ENSI
+emergency
+response
 
 Within 6 hours Within 6 hours
-As part of
 after initial
 after initial
-ENSI emergency response notification
+notification
 notification
 
 Event report
@@ -4090,15 +4154,15 @@ As required
 
 30 days
 
-1
-2
+a
+b
 
 Within 2 hours
 after initial
 notification
 30 days
 Monthly
-report2
+report b
 
 Within 24 hours between 8 a.m. and 5 p.m.
 If no monthly report is required, in quarterly or annual report.
@@ -4107,16 +4171,16 @@ If no monthly report is required, in quarterly or annual report.
 
 732.11
 
-Energy
+Nuclear Energy
 
 Annex 7
 (Article 81)
 
 Amendments to current legislation
 The following ordinances are amended as indicated:
-…54
+…57
 
-54
+57
 
 52
 
