@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Bundesgesetz vom 3. Oktober 2008 über militärische und andere Informationssysteme im VBS (MIG)"
 short: "MIG"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20150201-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 510.91
 
 (MIG)
-vom 3. Oktober 2008 (Stand am 1. Februar 2015)
+vom 3. Oktober 2008 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 40 Absatz 2 und 60 Absatz 1 der Bundesverfassung1,
@@ -321,9 +321,12 @@ b. Daten über den militärischen Status sowie über die Zulassung zum Zivildien
 c. Kontrolldaten über Nachforschungen bei unbekanntem Aufenthalt;
 d. Daten über die Durchführung der Personensicherheitsprüfung;
 e. Daten über Straftaten sowie strafrechtliche Entscheide und Massnahmen;
+ebis.7 Daten aus Strafverfahren gegen Angehörige der Armee und Stellungspflichtige sowie Meldungen nach Artikel 113 Absätze 7 und 8 des Militärgesetzes
+vom 3. Februar 19958 (MG), sofern ernstzunehmende Anzeichen oder Hinweise bestehen, dass die betroffene Person sich selbst oder Dritte mit der
+persönlichen Waffe gefährden könnte;
 f. Daten, die von der betreffenden Person freiwillig gemeldet wurden;
 g. Daten für den Verstorbenen- und Vermisstendienst;
-h. Daten über die Abgabe und Rücknahme der persönlichen Waffe.
+h.9 Daten über die Abgabe und Rücknahme sowie Entscheide über die Abnahme und den Entzug der persönlichen Waffe sowie der Leihwaffe.
 2 Das PISA enthält folgende Daten der Zivildienst- und Schutzdienstpflichtigen:
 
 a.
@@ -335,22 +338,40 @@ b.
 
 Entscheide über die Zulassung zum Zivildienst;
 
-bbis.7Daten über die erbrachten Schutzdienstleistungen;
+bbis.10 Daten über die erbrachten Schutzdienstleistungen;
 c.
+5
+6
+7
+
+8
+9
+
+10
 
 Daten, die von der betreffenden Person freiwillig gemeldet wurden.
+Eingefügt durch Ziff. II 1 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
+(AS 2015 187; BBl 2013 2105).
+SR 520.1
+Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+SR 510.10
+Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+Eingefügt durch Ziff. II 1 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
+(AS 2015 187; BBl 2013 2105).
 
+5
+
+510.91
 Art. 15
+
+Militärische Organisation und Verwaltung
 
 Datenbeschaffung
 
 Der Führungsstab der Armee und die Kreiskommandanten beschaffen die Daten für
 das PISA bei:
-
-5
-6
-7
-
 a.
 
 der betreffenden Person oder ihrer gesetzlichen Vertretung;
@@ -366,18 +387,6 @@ den militärischen Kommandos;
 d.
 
 den zuständigen Verwaltungseinheiten des Bundes und der Kantone;
-
-Eingefügt durch Ziff. II 1 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
-(AS 2015 187; BBl 2013 2105).
-SR 520.1
-Eingefügt durch Ziff. II 1 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
-(AS 2015 187; BBl 2013 2105).
-
-5
-
-510.91
-
-Militärische Organisation und Verwaltung
 
 e.
 
@@ -424,40 +433,23 @@ f.
 
 den Zivilschutzbehörden der Kantone und des Bundes;
 
-g.8 den für die Durchführung von Personensicherheitsprüfungen zuständigen
+g.11 den für die Durchführung von Personensicherheitsprüfungen zuständigen
 Prüfbehörden;
-h.9 der Zentralen Ausgleichsstelle zur Verhinderung von Missbräuchen der
-Erwerbsersatzordnung.
+h.12 der Zentralen Ausgleichsstelle zur Verhinderung von Missbräuchen der Erwerbsersatzordnung.
 1bis Die Zentrale Ausgleichsstelle kann die Daten nach Absatz 1 Buchstabe h den
-jeweils zuständigen AHV-Ausgleichskassen bekanntgeben.10
-2 Der
+jeweils zuständigen AHV-Ausgleichskassen bekanntgeben.13
+2 Der Führungsstab der Armee gibt die Daten des PISA folgenden Stellen und Per-
 
-Führungsstab der Armee gibt die Daten des PISA folgenden Stellen und
-Personen bekannt:11
-
-8
-9
-10
+sonen bekannt:14
+a.
 11
+12
+13
+14
 
 6
 
-a.
-
 den Strafuntersuchungs- und Strafverfolgungsbehörden:
-1. soweit dies für die Untersuchung notwendig ist und die Schwere oder
-Eigenart der Straftat die Auskunft rechtfertigt, oder
-2. sofern während des Militärdienstes eine Straftat begangen wurde, die
-der zivilen Gerichtsbarkeit unterliegt;
-
-b.
-
-der Militärversicherung, soweit dies für die Behandlung von Versicherungsfällen notwendig ist;
-
-c.
-
-der Eidgenössischen Zollverwaltung, soweit dies für den unterstützenden
-Einsatz von Angehörigen der Armee notwendig ist;
 Eingefügt durch Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
 (AS 2012 3745; BBl 2007 5037, 2010 7841).
 Eingefügt durch Ziff. II 1 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 2015
@@ -469,9 +461,26 @@ Fassung gemäss Ziff. II 1 des BG vom 27. Sept. 2013, in Kraft seit 1. Febr. 201
 
 Militärische Informationssysteme. BG
 
-d.
+1.
+2.
 
 510.91
+
+soweit dies für die Untersuchung notwendig ist und die Schwere oder
+Eigenart der Straftat die Auskunft rechtfertigt, oder
+sofern während des Militärdienstes eine Straftat begangen wurde, die
+der zivilen Gerichtsbarkeit unterliegt;
+
+b.
+
+der Militärversicherung, soweit dies für die Behandlung von Versicherungsfällen notwendig ist;
+
+c.
+
+der Eidgenössischen Zollverwaltung, soweit dies für den unterstützenden
+Einsatz von Angehörigen der Armee notwendig ist;
+
+d.
 
 Dritten, soweit dies zur Erfüllung ihrer gesetzlichen oder vertraglichen Aufgaben notwendig ist.
 
@@ -491,14 +500,20 @@ Ernennungen;
 c.
 
 der für das eidgenössische Strafregister zuständigen Stelle des Bundes: die
-für die Erfüllung der Meldepflicht nach Artikel 367 Absatz 2bis des Strafgesetzbuches12 notwendigen Personalien;
+für die Erfüllung der Meldepflicht nach Artikel 367 Absatz 2bis des Strafgesetzbuches15 notwendigen Personalien;
 
 d.
 
 der für die Kennzeichnung der Uniformen und von persönlichem Material
 zuständigen Stelle: Name und Vorname sowie für das persönliche Material
-zusätzlich die AHV-Versichertennummer.
+zusätzlich die AHV-Versichertennummer;
 
+e.16 der Zentralstelle Waffen sowie den zuständigen kantonalen Behörden: den
+Entscheid über Hinderungsgründe betreffend die Abgabe der persönlichen
+Waffe sowie den Entscheid über deren Abnahme oder deren Entzug.
+3bis Die Bekanntgabe der Daten nach Absatz 3 Buchstabe e an die Datenbank nach
+Artikel 32a Absatz 1 Buchstabe d des Waffengesetzes vom 20. Juni 199717 (WG)
+erfolgt über das Informationssystem integrierte Ressourcenbewirtschaftung (PSN).18
 4 Die Angehörigen der Armee können jederzeit schriftlich beim Führungsstab der
 
 Armee die Datenbekanntgabe nach Absatz 3 Buchstaben a und b sperren lassen.
@@ -509,10 +524,26 @@ Datenaufbewahrung
 1 Daten des PISA über Straftaten sowie strafrechtliche Entscheide und Massnahmen
 
 dürfen nur aufbewahrt werden, wenn gestützt auf diese Daten:
-a.
+15
+16
 
-ein Entscheid über die Nichtrekrutierung, den Ausschluss oder die Degradation nach dem Militärgesetz vom 3. Februar 199513 (MG) erging;
+17
+18
 
+SR 311.0
+Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+SR 514.54
+Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+
+7
+
+510.91
+
+Militärische Organisation und Verwaltung
+
+a.19 ein Entscheid über die Nichtrekrutierung, den Ausschluss oder die Degradation nach dem MG20 erging;
 b.
 
 ein Entscheid über die Eignung zur Beförderung oder Ernennung nach dem
@@ -536,24 +567,10 @@ Militärdienstpflicht entlassen worden wären.
 4 Auf Verlangen der betreffenden Person werden die freiwillig gemeldeten Daten
 
 vernichtet.
-4bis Daten über die Abgabe und die Rücknahme der persönlichen Waffe werden nach
+4bis Daten über die Abnahme und den Entzug der persönlichen Waffe sowie der
 
-der Entlassung aus der Militärdienstpflicht während zwanzig Jahren aufbewahrt.14
-12
-13
-14
-
-SR 311.0
-SR 510.10
-Eingefügt durch Ziff. II des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013
-(AS 2012 4551 6775; BBl 2011 4555).
-
-7
-
-510.91
-
-Militärische Organisation und Verwaltung
-
+Leihwaffe und über die damit zusammenhängenden Umstände werden nach der
+Entlassung aus der Militärdienstpflicht während 20 Jahren aufbewahrt.21
 5 Die übrigen Daten des PISA werden nach der Entlassung aus der Militärdienst-
 
 pflicht während fünf Jahren aufbewahrt.
@@ -577,6 +594,24 @@ Daten
 1 Das ITR enthält folgende Daten der Stellungspflichtigen und des für die Friedens-
 
 förderung vorgesehenen Personals:
+19
+
+20
+21
+
+8
+
+Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+SR 510.10
+Eingefügt durch Ziff. II des BG vom 23. Dez. 2011 (AS 2012 4551 6775;
+BBl 2011 4555). Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft
+seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
+
+Militärische Informationssysteme. BG
+
+510.91
+
 a.
 
 Entscheide über die Tauglichkeit für den Militär- und Schutzdienst, das
@@ -590,9 +625,6 @@ Daten, die von der betreffenden Person freiwillig gemeldet wurden.
 
 und Befragungen als Grundlage für die Entscheide nach Absatz 1 Buchstabe a
 erhobenen Daten. Diese betreffen:
-
-8
-
 a.
 
 den Gesundheitszustand: Anamnese, Elektrokardiogramm, Lungenfunktion,
@@ -625,10 +657,6 @@ nach den Buchstaben a–e ergibt;
 g.
 
 das grundsätzliche Kaderpotenzial: Potenzial zur Verwendung als Unteroffizier, höherer Unteroffizier oder Offizier;
-
-Militärische Informationssysteme. BG
-
-510.91
 
 h.
 
@@ -670,6 +698,13 @@ Datenbekanntgabe
 1 Der Führungsstab der Armee macht die Daten des ITR den mit der Rekrutierung
 
 beauftragten Stellen, Ärztinnen und Ärzten durch Abrufverfahren zugänglich.
+
+9
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 2 Er gibt die Entscheide über die Tauglichkeit für den Militär- und Schutzdienst
 
 folgenden Stellen bekannt:
@@ -706,13 +741,7 @@ von Personen, die schutzdiensttauglich erklärt wurden: den für die Kontrollfü
 
 Form von Zahlenwerten bekannt gegeben werden. Die Bekanntgabe der übrigen
 sanitätsdienstlichen Daten richtet sich nach Artikel 28.
-
-9
-
-510.91
 Art. 23
-
-Militärische Organisation und Verwaltung
 
 Datenaufbewahrung
 
@@ -733,9 +762,15 @@ Zweck
 Das MEDISA dient zur Erfüllung folgender Aufgaben:
 a.
 
+10
+
 Bearbeitung der Daten zur Beurteilung der Diensttauglichkeit und Dienstfähigkeit der Stellungs-, Militärdienst- und Schutzdienstpflichtigen sowie
 von Zivilpersonen, die für einen befristeten Einsatz der Armee beigezogen
 werden;
+
+Militärische Informationssysteme. BG
+
+510.91
 
 b.
 
@@ -774,8 +809,6 @@ zivildienstpflichtigen Personen.
 
 2 Sanitätsdienstliche Daten sind:
 
-10
-
 a.
 
 die Daten des an der Orientierungsveranstaltung abgegebenen ärztlichen
@@ -785,6 +818,8 @@ b.
 
 Daten über den Gesundheitszustand und die psychischen Eigenschaften;
 
+bbis.22 Daten aus Ergebnissen der Sicherheitsprüfung und über Hinderungsgründe
+zur Abgabe der persönlichen Waffe nach Artikel 113 MG23, die für die Beurteilung der Diensttauglichkeit und Dienstfähigkeit notwendig sind;
 c.
 
 ärztliche Zeugnisse und Gutachten;
@@ -793,11 +828,7 @@ d.
 
 Zeugnisse und Stellungnahmen von nichtärztlichen Fachpersonen;
 
-Militärische Informationssysteme. BG
-
 e.
-
-510.91
 
 andere personenbezogene Daten, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden oder zu behandelnden Personen beziehen.
 
@@ -805,6 +836,11 @@ andere personenbezogene Daten, die sich auf den körperlichen oder geistigen Ges
 
 Schutzdienstpflichtigen sowie von Zivilpersonen, die von der Truppe betreut werden
 oder für einen befristeten Einsatz der Armee beigezogen werden:
+
+22
+
+23
+
 a.
 
 Entscheide über die Tauglichkeit für den Militär- und Schutzdienst, das
@@ -814,6 +850,16 @@ b.
 
 Daten über Einteilung, Grad, Funktion und Ausbildung in der Armee und im
 Zivilschutz;
+
+Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+SR 510.10
+
+11
+
+510.91
+
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -877,6 +923,10 @@ den für die Abklärungen des Fliegerärztlichen Instituts zuständigen Ärztinn
 
 2 Sie gibt die sanitätsdienstlichen Daten folgenden Stellen und Personen bekannt:
 
+24
+
+12
+
 a.
 
 den behandelnden und begutachtenden zivilen Ärztinnen und Ärzten, soweit
@@ -887,32 +937,37 @@ b.
 zivilen und militärischen Gerichten sowie Rechtspflegebehörden im Rahmen
 von Gerichts- und Verwaltungsverfahren, soweit nach dem Verfahrensrecht
 eine Auskunftspflicht für Ärztinnen und Ärzte besteht;
-11
-
-510.91
-
-Militärische Organisation und Verwaltung
 
 c.
 
 den für die Erhebung der Ersatzabgabe zuständigen Behörden des Bundes
 und der Kantone, soweit dies für die Befreiung von der Ersatzpflicht nach
-Artikel 4 Absatz 1 Buchstabe b des Bundesgesetzes vom 12. Juni 195915
+Artikel 4 Absatz 1 Buchstabe b des Bundesgesetzes vom 12. Juni 195924
 über die Wehrpflichtersatzabgabe notwendig ist;
 
 d.
 
 der Militärversicherung, soweit dies für die Behandlung von Versicherungsfällen notwendig ist;
 
+SR 661
+
+Militärische Informationssysteme. BG
+
 e.
+
+510.91
 
 den von der Vollzugsstelle für den Zivildienst beauftragten Ärztinnen und
 Ärzten, soweit dies für Untersuchungen und Massnahmen nach Artikel 33
-des Zivildienstgesetzes vom 6. Oktober 199516 notwendig ist.
+des Zivildienstgesetzes vom 6. Oktober 199525 notwendig ist;
 
-3 Sie gibt die Entscheide über die Tauglichkeit für den Militär- und Schutzdienst
+f.26 der Zentralstelle Waffen sowie den zuständigen kantonalen Behörden: medizinische Hinderungsgründe betreffend die Abgabe, Rücknahme, Abnahme
+oder den Entzug der persönlichen Waffe.
+2bis Die Bekanntgabe der Daten nach Absatz 2 Buchstabe f an die Datenbank nach
+Artikel 32a Absatz 1 Buchstabe d WG27 erfolgt über das PSN.28
+3 Die für den Sanitätsdienst der Armee zuständige Stelle gibt die Entscheide über die
 
-folgenden Stellen bekannt:
+Tauglichkeit für den Militär- und Schutzdienst folgenden Stellen bekannt:29
 a.
 
 den für die Erhebung der Ersatzabgabe zuständigen Stellen des Bundes und
@@ -952,17 +1007,28 @@ oder des Einsatzes während zehn Jahren aufbewahrt.
 
 Daten bis zum Ablauf beider Fristen aufbewahrt.
 
-15
-16
+25
+26
 
-12
+27
+28
 
-SR 661
+29
+
 SR 824.0
+Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+SR 514.54
+Eingefügt durch Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
+Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016
+(AS 2016 1831; BBl 2014 303).
 
-Militärische Informationssysteme. BG
+13
 
 510.91
+
+Militärische Organisation und Verwaltung
 
 4. Abschnitt: Informationssysteme Patientenerfassung
 Art. 30
@@ -1046,12 +1112,11 @@ Datenaufbewahrung
 
 Die Daten der ISPE werden nach Abschluss der Schule beziehungsweise nach
 Entlassung aus dem Militärspital während zwei Jahren aufbewahrt.
+14
 
-13
+Militärische Informationssysteme. BG
 
 510.91
-
-Militärische Organisation und Verwaltung
 
 5. Abschnitt:
 Falldokumentationsdatenbank Psychologisch-pädagogischer Dienst
@@ -1127,9 +1192,6 @@ Art. 39
 Datenbeschaffung
 
 Der PPD beschafft die erforderlichen Daten für die FallDok PPD bei:
-
-14
-
 a.
 
 den betreffenden Angehörigen der Armee;
@@ -1147,11 +1209,12 @@ d.
 Dritten, soweit der oder die Angehörige der Armee dazu die Einwilligung
 gibt.
 
-Militärische Informationssysteme. BG
-
-Art. 40
+15
 
 510.91
+Art. 40
+
+Militärische Organisation und Verwaltung
 
 Datenbekanntgabe
 
@@ -1191,6 +1254,9 @@ Art. 43
 Zweck
 
 Das FAI-PIS dient zur Erfüllung folgender Aufgaben:
+
+16
+
 a.
 
 Abklärung der Eignung von Kandidatinnen und Kandidaten für die fliegerische Vorschulung sowie von Anwärterinnen und Anwärtern für das fliegende Personal der Armee;
@@ -1218,11 +1284,9 @@ f.
 Abklärung der Eignung von Personen, die sich als militärisches Personal der
 Luftwaffe oder für Spezialistengruppen bewerben;
 
-15
+Militärische Informationssysteme. BG
 
 510.91
-
-Militärische Organisation und Verwaltung
 
 g.
 
@@ -1300,13 +1364,12 @@ die Behandlung zuständigen Ärztinnen und Ärzten und deren Hilfspersonal.
 einer Psychologin des Fliegerärztlichen Instituts den behandelnden und begutachtenden Ärztinnen und Ärzten und denjenigen der Militärversicherung Einsicht in die
 Daten des FAI-PIS.
 
-16
-
-Militärische Informationssysteme. BG
-
-Art. 47
+17
 
 510.91
+Art. 47
+
+Militärische Organisation und Verwaltung
 
 Datenaufbewahrung
 
@@ -1373,11 +1436,11 @@ der Rechtskraft des Entscheids aufbewahrt.
 von Angehörigen des Armee-Aufklärungsdetachements werden bis zum
 Ausscheiden aus dem Detachement aufbewahrt.
 
-17
+18
+
+Militärische Informationssysteme. BG
 
 510.91
-
-Militärische Organisation und Verwaltung
 
 8. Abschnitt: Informationssystem Sozialer Bereich
 Art. 54
@@ -1442,11 +1505,13 @@ Zweck
 
 Das IPV dient zur Erfüllung folgender Aufgaben:
 a.
-18
 
 Personalgewinnung, -planung und -einsatzplanung;
+19
 
-Militärische Informationssysteme. BG
+510.91
+
+Militärische Organisation und Verwaltung
 
 b.
 
@@ -1459,8 +1524,6 @@ Personalkontrolle.
 Art. 62
 
 Daten
-
-510.91
 
 Das IPV enthält:
 a.
@@ -1540,6 +1603,9 @@ Datenbekanntgabe
 1 Die Gruppe Verteidigung macht die Daten des IPV folgenden Stellen und Personen
 
 durch Abrufverfahren zugänglich:
+
+20
+
 a.
 
 den Personalfachstellen der Gruppe Verteidigung;
@@ -1551,11 +1617,10 @@ den für die Einsatz- und Laufbahnsteuerung des militärischen Personals zustän
 c.
 
 den mit Aufgaben nach Artikel 61 betrauten zivilen Vorgesetzten der betreffenden Person.
-19
+
+Militärische Informationssysteme. BG
 
 510.91
-
-Militärische Organisation und Verwaltung
 
 2 Sie gibt die Daten des IPV den Stellen und Personen der Gruppe Verteidigung
 
@@ -1590,9 +1655,6 @@ Art. 68
 Daten
 
 Das PERAUS enthält folgende Daten:
-
-20
-
 a.
 
 Ergebnisse der Rekrutierung für den Friedensförderungsdienst;
@@ -1626,9 +1688,11 @@ g.
 
 Angaben zu den Arbeitsverhältnissen, insbesondere Arbeitsvertrag, Stellenbeschreibung oder auf einer Personalbeurteilung beruhende Entscheide;
 
-Militärische Informationssysteme. BG
+21
 
 510.91
+
+Militärische Organisation und Verwaltung
 
 h.
 
@@ -1641,7 +1705,7 @@ Daten über die Durchführung und das Ergebnis der Personensicherheitsprüfung;
 j.
 
 Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom
-24. März 200017;
+24. März 200030;
 16
 
 k.
@@ -1697,7 +1761,9 @@ Ausbildung und Einsatz von Personal für den Friedensförderungsdienst zuständi
 Stellen und Personen der Gruppe Verteidigung durch Abrufverfahren zugänglich.
 2 Er gibt die Daten des PERAUS folgenden Stellen und Personen bekannt:
 
-17
+30
+
+22
 
 a.
 
@@ -1717,12 +1783,11 @@ Dritten, soweit dies zur Erfüllung ihrer gesetzlichen oder vertraglichen Aufgab
 
 SR 172.220.1
 
-21
+Militärische Informationssysteme. BG
 
-510.91
 Art. 71
 
-Militärische Organisation und Verwaltung
+510.91
 
 Datenaufbewahrung
 
@@ -1797,8 +1862,6 @@ Daten über den Einsatz.
 
 3 Das IES-KSD enthält folgende Daten der Medizinalpersonen:
 
-22
-
 a.
 
 Daten über die zivile oder militärische Funktion und Ausbildung;
@@ -1806,10 +1869,11 @@ Daten über die zivile oder militärische Funktion und Ausbildung;
 b.
 
 Daten über den Einsatz in der Armee und im Zivilschutz;
-
-Militärische Informationssysteme. BG
+23
 
 510.91
+
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -1817,7 +1881,7 @@ Daten über den militärischen Status sowie über die Zulassung zum Zivildienst;
 
 d.
 
-Daten nach Artikel 51 des Medizinalberufegesetzes vom 23. Juni 200618, die
+Daten nach Artikel 51 des Medizinalberufegesetzes vom 23. Juni 200631, die
 für die Sicherstellung des medizinischen und technischen Betriebs von sanitäts- und veterinärdienstlichen Einrichtungen sowie der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind;
 
 e.
@@ -1890,7 +1954,9 @@ Datenbekanntgabe
 
 Die Daten des IES-KSD sind folgenden Stellen und Personen im KSD durch Abrufverfahren zugänglich:
 
-18
+31
+
+24
 
 a.
 
@@ -1908,16 +1974,13 @@ d.
 
 Sanitätsnotrufzentralen;
 
+SR 811.11
+
+Militärische Informationssysteme. BG
+
 e.
 
 Rettungsdiensten;
-SR 811.11
-
-23
-
-510.91
-
-Militärische Organisation und Verwaltung
 
 f.
 
@@ -1940,6 +2003,8 @@ j.
 Drittorganisationen.
 
 Art. 77
+
+510.91
 
 Datenaufbewahrung
 
@@ -1985,25 +2050,27 @@ Art. 81
 Datenbeschaffung
 
 Die Daten für die AdA-Kontrolle werden aus dem PISA beschafft.
+
+25
+
+510.91
 Art. 82
+
+Militärische Organisation und Verwaltung
 
 Datenbekanntgabe
 
 Die Daten der AdA-Kontrolle werden bekannt gegeben:
 a.
-24
 
 den militärischen Kommandos von Schulen und Lehrgängen;
 
-Militärische Informationssysteme. BG
-
 b.
+
+den für die militärische Kontrollführung zuständigen Stellen des Führungsstabes der Armee.
 
 Art. 83
 
-510.91
-
-den für die militärische Kontrollführung zuständigen Stellen des Führungsstabes der Armee.
 Datenaufbewahrung
 
 Die Daten der AdA-Kontrolle werden bis zur Übermittlung in das PISA aufbewahrt.
@@ -2073,7 +2140,11 @@ Datenbeschaffung
 Die militärischen Kommandos beschaffen die Daten für Mil Office:
 a.
 
+26
+
 bei der betreffenden Person;
+
+Militärische Informationssysteme. BG
 
 b.
 
@@ -2083,12 +2154,9 @@ c.
 
 aus dem PISA.
 
-25
-
-510.91
 Art. 88
 
-Militärische Organisation und Verwaltung
+510.91
 
 Datenbekanntgabe
 
@@ -2142,9 +2210,6 @@ Art. 92
 Daten
 
 Das ISKE enthält folgende Daten:
-
-26
-
 a.
 
 Geschlecht, Religionszugehörigkeit und Familienstand;
@@ -2166,6 +2231,12 @@ e.
 Daten über Einteilung, Grad, Funktion, Ausbildung und Werdegang in der
 Armee;
 
+27
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 f.
 
 Mitarbeiterprofile;
@@ -2174,11 +2245,7 @@ g.
 
 Daten zur Nachfolgeeignung und -planung.
 
-Militärische Informationssysteme. BG
-
 Art. 93
-
-510.91
 
 Datenbeschaffung
 
@@ -2221,6 +2288,9 @@ Art. 98
 Daten
 
 Das KEP enthält folgende Daten:
+
+28
+
 a.
 
 Daten über Einteilung, Grad, Funktion und Ausbildung in der Armee;
@@ -2234,7 +2304,11 @@ c.
 Daten, die für die Karriere- und Einsatzplanung des militärischen Personals
 notwendig sind.
 
+Militärische Informationssysteme. BG
+
 Art. 99
+
+510.91
 
 Datenbeschaffung
 
@@ -2246,12 +2320,6 @@ bei der betreffenden Person;
 b.
 
 aus dem Personalinformationssystem BV PLUS und dem IPV.
-
-27
-
-510.91
-
-Militärische Organisation und Verwaltung
 
 Art. 100
 
@@ -2321,15 +2389,18 @@ e.
 
 Daten, die von der betreffenden Person freiwillig gemeldet werden.
 
+29
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 Art. 105
 
 Datenbeschaffung
 
 Die zuständigen Stellen und Personen beschaffen die erforderlichen Daten für das
 FIS HE bei:
-
-28
-
 a.
 
 den betreffenden Angehörigen der Armee;
@@ -2342,11 +2413,7 @@ c.
 
 den anderen militärischen Informationssystemen.
 
-Militärische Informationssysteme. BG
-
 Art. 106
-
-510.91
 
 Datenbekanntgabe
 
@@ -2394,6 +2461,9 @@ Art. 110
 Daten
 
 Das FIS LW enthält die folgenden Daten der Angehörigen der Armee:
+
+30
+
 a.
 
 Geschlecht und Religionszugehörigkeit;
@@ -2414,7 +2484,11 @@ e.
 
 Daten, die von der betreffenden Person freiwillig gemeldet werden.
 
+Militärische Informationssysteme. BG
+
 Art. 111
+
+510.91
 
 Datenbeschaffung
 
@@ -2426,13 +2500,6 @@ Datenbekanntgabe
 
 Die Luftwaffe macht die Daten des FIS LW den für die Führung der Luftwaffe
 zuständigen Stellen und Personen durch Abrufverfahren zugänglich.
-
-29
-
-510.91
-
-Militärische Organisation und Verwaltung
-
 Art. 113
 
 Datenaufbewahrung
@@ -2501,6 +2568,12 @@ b.
 
 aus dem PISA und dem FIS Heer: mittels Datenabfrage.
 
+31
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 Art. 118
 
 Datenbekanntgabe
@@ -2518,13 +2591,7 @@ den militärischen Kommandos.
 
 2 Die Daten werden zudem in das FIS Heer übermittelt.
 
-30
-
-Militärische Informationssysteme. BG
-
 Art. 119
-
-510.91
 
 Datenaufbewahrung
 
@@ -2564,6 +2631,9 @@ Art. 123
 Datenbeschaffung
 
 Die zuständigen Stellen und Personen beschaffen die Daten für die Informationssysteme der Simulatoren bei:
+
+32
+
 a.
 
 der betreffenden Person;
@@ -2576,7 +2646,11 @@ c.
 
 den militärischen Vorgesetzten der betreffenden Person.
 
+Militärische Informationssysteme. BG
+
 Art. 124
+
+510.91
 
 Datenbekanntgabe
 
@@ -2598,12 +2672,7 @@ a.
 der Truppe in Form von Ranglisten, soweit die Daten für eine Rangierung
 wesentlich sind;
 
-31
-
-510.91
 b.
-
-Militärische Organisation und Verwaltung
 
 den für die Beschaffung und Abgabe von Auszeichnungen zuständigen Stellen und Personen.
 
@@ -2663,6 +2732,11 @@ Daten über Einteilung, Grad, Funktion und Dienstleistungen in der Armee;
 b.
 
 Daten über Sprachkenntnisse;
+33
+
+510.91
+
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -2677,9 +2751,6 @@ Art. 129
 Datenbeschaffung
 
 Das Heer und die Luftwaffe beschaffen die Daten für das OpenControl bei:
-
-32
-
 a.
 
 der betreffenden Person;
@@ -2696,11 +2767,7 @@ d.
 
 den militärischen Vorgesetzten der betreffenden Person.
 
-Militärische Informationssysteme. BG
-
 Art. 130
-
-510.91
 
 Datenbekanntgabe
 
@@ -2747,7 +2814,14 @@ Zweck
 
 Das ISGMP dient der Planung, Durchführung und Dokumentation der Aus- und
 Weiterbildung der Mitarbeiterinnen und Mitarbeiter der Armeeapotheke.
+
+34
+
+Militärische Informationssysteme. BG
+
 Art. 134
+
+510.91
 
 Daten
 
@@ -2780,11 +2854,6 @@ bei den zuständigen Verwaltungseinheiten der Gruppe Verteidigung;
 c.
 
 aus dem PISA.
-33
-
-510.91
-
-Militärische Organisation und Verwaltung
 
 Art. 136
 
@@ -2830,6 +2899,12 @@ d.
 
 dem Aufgebot zu vertrauensärztlichen Kontrolluntersuchungen;
 
+35
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 e.
 
 der Kontrolle der Ausbildung der angehenden Fahrer sowie der Armeefahrlehrerinnen und -lehrer und der militärischen Verkehrsexpertinnen und
@@ -2837,7 +2912,7 @@ der Kontrolle der Ausbildung der angehenden Fahrer sowie der Armeefahrlehrerinne
 
 f.
 
-der Bewirtschaftung der Bescheinigungen nach dem Europäischen Übereinkommen vom 30. September 195719 über die internationale Beförderung gefährlicher Güter auf der Strasse;
+der Bewirtschaftung der Bescheinigungen nach dem Europäischen Übereinkommen vom 30. September 195732 über die internationale Beförderung gefährlicher Güter auf der Strasse;
 
 g.
 
@@ -2850,16 +2925,8 @@ Daten
 Das MIFA enthält folgende Daten von angehenden Fahrern, von Fahrberechtigten
 sowie der Armeefahrlehrerinnen und -lehrer und der militärischen Verkehrsexpertinnen und -experten:
 a.
-19
-
-34
 
 AHV-Versichertennummer;
-SR 0.741.621
-
-Militärische Informationssysteme. BG
-
-510.91
 
 b.
 
@@ -2911,9 +2978,19 @@ Datenaufbewahrung
 Die Daten des MIFA werden bis zur Entlassung der betreffenden Person aus der
 Militärdienstpflicht aufbewahrt.
 
+32
+
+36
+
+SR 0.741.621
+
+Militärische Informationssysteme. BG
+
+510.91
+
 5. Kapitel: Sicherheitsinformationssysteme
 1. Abschnitt: Informationssystem Personensicherheitsprüfung
-Art. 14420
+Art. 14433
 
 Verantwortliches Organ
 
@@ -2929,17 +3006,6 @@ Art. 146
 Daten
 
 Das SIBAD enthält folgende Daten:
-20
-
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-
-35
-
-510.91
-
-Militärische Organisation und Verwaltung
-
 a.
 
 die für die Personensicherheitsprüfung erhobenen Daten;
@@ -2958,7 +3024,7 @@ Datenbeschaffung
 
 1 Die für die Durchführung von Personensicherheitsprüfungen zuständigen Prüfbe-
 
-hörden beschaffen die Daten für das SIBAD bei:21
+hörden beschaffen die Daten für das SIBAD bei:34
 a.
 
 der betreffenden Person oder ihrer gesetzlichen Vertretung;
@@ -2990,7 +3056,12 @@ den von der betreffenden Person genannten Referenzpersonen.
 
 2 Sie haben durch Abrufverfahren Zugang zu folgenden Registern und Datenbanken
 
-im Umfang der entsprechenden Rechtsgrundlagen:22
+im Umfang der entsprechenden Rechtsgrundlagen:35
+
+33
+34
+35
+
 a.
 
 nationaler Polizeiindex;
@@ -2999,15 +3070,27 @@ b.
 
 Strafregister;
 
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+
+37
+
+510.91
 c.
 
+Militärische Organisation und Verwaltung
+
 Staatsschutz-Informations-System, unter Vorbehalt von Artikel 20 Absatz 2
-des Bundesgesetzes vom 21. März 199723 über Massnahmen zur Wahrung
+des Bundesgesetzes vom 21. März 199736 über Massnahmen zur Wahrung
 der inneren Sicherheit.
 
 3 Sie
 
-können Daten von den Sicherheitsorganen des Bundes oder den entsprechenden kantonalen Behörden anfordern. Diese können die Prüfbehörden ermächtigen, über ein Abrufverfahren direkt auf ihre Register und Datenbanken zuzugreifen.24
+können Daten von den Sicherheitsorganen des Bundes oder den entsprechenden kantonalen Behörden anfordern. Diese können die Prüfbehörden ermächtigen, über ein Abrufverfahren direkt auf ihre Register und Datenbanken zuzugreifen.37
 
 Art. 148
 
@@ -3015,30 +3098,8 @@ Datenbekanntgabe
 
 1 Die Fachstelle PSP VBS macht die Daten des SIBAD folgenden Stellen durch
 
-Abrufverfahren zugänglich:25
-21
-22
-23
-24
-25
-
-36
-
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-SR 120
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-
-Militärische Informationssysteme. BG
-
-510.91
-
-a.26 den für die Durchführung von Personensicherheitsprüfungen zuständigen
+Abrufverfahren zugänglich:38
+a.39 den für die Durchführung von Personensicherheitsprüfungen zuständigen
 Prüfbehörden;
 b.
 
@@ -3057,7 +3118,7 @@ den mit Sicherheitsaufgaben beauftragten Stellen des Bundes.
 
 2 Die Prüfbehörden geben das Resultat der Personensicherheitsprüfung folgenden
 
-Stellen und Personen bekannt:27
+Stellen und Personen bekannt:40
 a.
 
 der betreffenden Person;
@@ -3078,7 +3139,30 @@ in Beschwerdefällen: zur Beschwerde berechtigten Dritten.
 
 heitsprüfung zur Weiterverwendung in Sicherheitssystemen elektronisch bekannt
 geben, wenn diese Stellen für ihre Tätigkeit auf den Daten der Personensicherheitsprüfung basieren müssen und die Daten für die betreffende Person nicht nachteilig
-sind:28
+sind:41
+36
+37
+38
+39
+40
+41
+
+38
+
+SR 120
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+
+Militärische Informationssysteme. BG
+
 a.
 
 Personalien;
@@ -3093,9 +3177,11 @@ Ergebnis der Personensicherheitsprüfung mit Datum.
 
 Art. 149
 
+510.91
+
 Datenaufbewahrung
 
-1 Die Prüfbehörden vernichten umgehend Daten:29
+1 Die Prüfbehörden vernichten umgehend Daten:42
 
 a.
 
@@ -3115,29 +3201,10 @@ die unrichtig sind.
 
 2 Sie bewahren die Daten so lange auf, wie die betreffende Person die Stelle innehat,
 
-die Funktion ausübt oder den Auftrag bearbeitet, längstens jedoch zehn Jahre.30
-26
-27
-28
-29
-
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-
-37
-
-510.91
-
-Militärische Organisation und Verwaltung
+die Funktion ausübt oder den Auftrag bearbeitet, längstens jedoch zehn Jahre.43
 
 2. Abschnitt: Informationssystem Industriesicherheitskontrolle
-Art. 15031
+Art. 15044
 
 Verantwortliches Organ
 
@@ -3167,6 +3234,25 @@ Art. 153
 Datenbeschaffung
 
 Die Fachstelle GSV beschafft die Daten über eine Schnittstelle aus dem SIBAD.
+
+42
+43
+44
+
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+(AS 2012 3745; BBl 2007 5037, 2010 7841).
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 (Unterstellung der Informations- und
+Objektsicherheit unter das Generalsektretariat VBS), in Kraft seit 1. Jan. 2010
+(AS 2009 6615).
+
+39
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 Art. 154
 
 Datenbekanntgabe
@@ -3179,34 +3265,13 @@ Datenaufbewahrung
 Die Daten des ISKO werden während zehn Jahren aufbewahrt.
 
 3. Abschnitt: Informationssystem Besuchsanträge
-Art. 15632
+Art. 15645
 
 Verantwortliches Organ
 
 Die für die Bearbeitung von Besuchsanträgen zuständige Stelle des VBS betreibt ein
 Informationssystem Besuchsanträge (SIBE).
-
-30
-31
-
-32
-
-38
-
-Fassung gemäss Anhang Ziff. 5 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
-(AS 2012 3745; BBl 2007 5037, 2010 7841).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 (Unterstellung der Informations- und
-Objektsicherheit unter das Generalsektretariat VBS), in Kraft seit 1. Jan. 2010
-(AS 2009 6615).
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008 (Unterstellung der Informations- und
-Objektsicherheit unter das Generalsektretariat VBS), in Kraft seit 1. Jan. 2010
-(AS 2009 6615).
-
-Militärische Informationssysteme. BG
-
 Art. 157
-
-510.91
 
 Zweck
 
@@ -3254,6 +3319,17 @@ Art. 161
 Datenaufbewahrung
 
 Die Daten des SIBE werden während zehn Jahren aufbewahrt.
+45
+
+40
+
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008 (Unterstellung der Informations- und
+Objektsicherheit unter das Generalsektretariat VBS), in Kraft seit 1. Jan. 2010
+(AS 2009 6615).
+
+Militärische Informationssysteme. BG
+
+510.91
 
 4. Abschnitt: Informationssystem Zutrittskontrolle
 Art. 162
@@ -3284,12 +3360,7 @@ d.
 
 nachvollziehbare Protokollierung aller Bewegungen;
 
-39
-
-510.91
 e.
-
-Militärische Organisation und Verwaltung
 
 Verwaltung von Personen- und Anlagedaten, die für die Zutrittskontrolle
 benötigt werden.
@@ -3338,6 +3409,12 @@ Datenaufbewahrung
 Die Daten des ZUKO werden nach ihrem letzten Gebrauch während zehn Jahren
 aufbewahrt.
 
+41
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 6. Kapitel: Übrige Informationssysteme
 1. Abschnitt: Informationssystem Schadenzentrum VBS
 Art. 168
@@ -3351,27 +3428,16 @@ Art. 169
 Zweck
 
 Das SCHAWE dient:
-
-33
-
-40
-
 a.
 
 der Erledigung von Schadenersatzansprüchen nach den Artikeln 134–139
-MG33;
+MG46;
 
 b.
 
 der Regulierung von Schadenfällen mit Beteiligung von Bundesfahrzeugen;
 
-SR 510.10
-
-Militärische Informationssysteme. BG
-
 c.
-
-510.91
 
 dem Entscheid über Rückgriffe und Schadensbeteiligungen gegenüber Angestellten des Bundes aus Schadenfällen im Zusammenhang mit Bundesfahrzeugen.
 
@@ -3401,6 +3467,11 @@ Art. 171
 Datenbeschaffung
 
 Das Generalsekretariat des VBS beschafft die Daten für das SCHAWE bei:
+
+46
+
+42
+
 a.
 
 der betreffenden Person oder ihrer gesetzlichen Vertretung;
@@ -3434,7 +3505,13 @@ h.
 
 den von der betreffenden Person genannten Referenzpersonen.
 
+SR 510.10
+
+Militärische Informationssysteme. BG
+
 Art. 172
+
+510.91
 
 Datenbekanntgabe
 
@@ -3450,12 +3527,6 @@ Art. 173
 Datenaufbewahrung
 
 Die Daten des SCHAWE werden nach dem rechtskräftigen Abschluss des Verfahrens während zehn Jahren aufbewahrt.
-
-41
-
-510.91
-
-Militärische Organisation und Verwaltung
 
 2. Abschnitt: Strategisches Informationssystem Logistik
 Art. 174
@@ -3514,6 +3585,11 @@ den zuständigen Verwaltungseinheiten des Bundes und der Kantone;
 c.
 
 den anderen militärischen Informationssystemen.
+43
+
+510.91
+
+Militärische Organisation und Verwaltung
 
 Art. 178
 
@@ -3538,11 +3614,6 @@ Art. 179
 Datenaufbewahrung
 
 Die Daten des SISLOG werden längstens während fünf Jahren aufbewahrt.
-42
-
-Militärische Informationssysteme. BG
-
-510.91
 
 7. Kapitel: Überwachungsmittel
 Art. 180
@@ -3573,6 +3644,9 @@ Ausbildung im Hinblick auf die Aufgaben nach den Buchstaben a und b.
 2 Die
 
 Armee kann den zivilen Behörden auf Gesuch hin luftgestützte Überwachungsmittel mit dem nötigen Personal zur Verfügung stellen:
+
+44
+
 a.
 
 für polizeiliche Aufgaben und zur Grenzüberwachung bei dringlichen und
@@ -3589,6 +3663,10 @@ c.
 
 für befristete Einsätze zur Verkehrsüberwachung und zur Überwachung von
 Veranstaltungen und Demonstrationen mit Gewaltpotenzial.
+
+Militärische Informationssysteme. BG
+
+510.91
 
 3 Einsätze nach Absatz 2, die von besonderer politischer Tragweite sind, bedürfen
 
@@ -3609,13 +3687,6 @@ Datenbeschaffung
 1 Die Überwachungsmittel müssen offen eingesetzt werden, sofern dadurch nicht die
 
 Erfüllung der Aufgaben gefährdet wird.
-
-43
-
-510.91
-
-Militärische Organisation und Verwaltung
-
 2 Der Einsatz von Überwachungsmitteln zugunsten ziviler Behörden darf nur im
 
 Rahmen der Rechtsgrundlagen erfolgen, die für die unterstützten zivilen Behörden
@@ -3659,6 +3730,13 @@ Ausführungsbestimmungen
 1 Der Bundesrat erlässt für jedes Informationssystem die erforderlichen Bestimmun-
 
 gen über:
+
+45
+
+510.91
+
+Militärische Organisation und Verwaltung
+
 a.
 
 die Verantwortlichkeiten für die Datenbearbeitung im Einzelnen;
@@ -3681,8 +3759,6 @@ die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen 
 
 2 Er regelt die Einzelheiten:
 
-44
-
 a.
 
 des Verbunds der Informationssysteme;
@@ -3692,11 +3768,7 @@ b.
 des Einsatzes von Überwachungsmitteln, insbesondere legt er fest, welche
 Überwachungsmittel zulässig sind und in welchen Fällen sie verdeckt eingesetzt werden dürfen.
 
-Militärische Informationssysteme. BG
-
 Art. 187
-
-510.91
 
 Änderung bisherigen Rechts
 
@@ -3708,26 +3780,31 @@ Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 201034
+Datum des Inkrafttretens: 1. Januar 201047
 
-34
+47
+
+46
 
 BRB vom 16. Dez. 2009
 
-45
+Militärische Informationssysteme. BG
 
 510.91
-
-Militärische Organisation und Verwaltung
-
 Anhang
 (Art. 187)
 
 Änderung bisherigen Rechts
-…35
+…48
 
-35
-
-46
+48
 
 Die Änderungen können unter AS 2009 6617 konsultiert werden.
+
+47
+
+510.91
+
+48
+
+Militärische Organisation und Verwaltung
