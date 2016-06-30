@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 short: "FinfraV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung, FinfraV)
-vom 25. November 2015 (Stand am 1. Januar 2016)
+vom 25. November 2015 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Finanzmarktinfrastrukturgesetz vom 19. Juni 20151 (FinfraG),
@@ -137,7 +137,7 @@ für alle Finanzmarktinfrastrukturen
 Art. 4
 
 Bewilligungsgesuch
-(Art. 4 FinfraG)
+(Art. 4 und 5 FinfraG)
 
 1 Die
 
@@ -1438,8 +1438,7 @@ Eigenmittel
 1 Die zentrale Gegenpartei muss Kreditrisiken, nicht gegenparteibezogene Risiken,
 
 Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV5 unterlegen. Die FINMA kann nach Artikel 45
-Absatz 4 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–
-3. Titel der ERV.
+
 5
 
 20
@@ -1450,6 +1449,8 @@ Finanzmarktinfrastrukturverordnung
 
 958.11
 
+ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der
+ERV.6
 2 Die
 
 zugeordneten Eigenmittel nach Artikel 53 Absatz 2 Buchstabe c FinfraG
@@ -1478,7 +1479,7 @@ Risikoverteilung
 
 Die zentrale Gegenpartei überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den
 Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der
-ERV6.
+ERV7.
 Art. 50
 
 Liquidität
@@ -1487,6 +1488,7 @@ Liquidität
 1 Als Liquidität in einer Währung nach Artikel 52 Absatz 1 FinfraG gelten:
 
 6
+7
 
 a.
 
@@ -1501,20 +1503,23 @@ c.
 vertraglich vereinbarte, bewilligte und ohne weiteren Kreditentscheid benutzbare unbesicherte Limiten (Kreditlinien) in dieser Währung bei einem
 kreditwürdigen Finanzinstitut;
 
+Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+SR 952.03
+
+21
+
+958.11
+
+Finanzmarktinfrastrukturen
+
 d.
 
 die Sicherheiten gemäss Artikel 49 FinfraG und Vermögenswerte, die sich
 rechtzeitig durch Verkauf in Barguthaben in dieser Währung umwandeln
 lassen;
 
-SR 952.03
-
-21
-
-958.11
 e.
-
-Finanzmarktinfrastrukturen
 
 die Sicherheiten gemäss Artikel 49 FinfraG und Vermögenswerte, die sich
 rechtzeitig bei Zentralbanken oder kreditwürdigen Finanzinstituten mit vertraglich vereinbarten besicherten Kreditlimiten oder mit vertraglich vereinbarten Repolimiten in Barguthaben dieser Währung umwandeln lassen.
@@ -1625,14 +1630,18 @@ Eigenmittel
 1 Der
 
 Zentralverwahrer muss Kreditrisiken, nicht gegenparteibezogene Risiken,
-Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV7 unterlegen. Die FINMA kann nach Artikel 45
-Absatz 4 ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–
-3. Titel der ERV.
+Marktrisiken und operationelle Risiken mit Eigenmitteln von 8,0 Prozent (Mindesteigenmittel) nach Artikel 42 ERV8 unterlegen. Die FINMA kann nach Artikel 45
+ERV weitere Eigenmittel verlangen. Für die Berechnung gelten der 1.–3. Titel der
+ERV.9
+
 2 Im Übrigen gilt Artikel 48 Absätze 3–6 sinngemäss.
 
-7
+8
+9
 
 SR 952.03
+Fassung gemäss Beilage Ziff. 2 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
 23
 
@@ -1645,7 +1654,7 @@ Art. 57
 Risikoverteilung
 (Art. 66 FinfraG)
 
-Der Zentralverwahrer überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV8.
+Der Zentralverwahrer überwacht Kreditrisiken gegenüber einer einzelnen Gegenpartei oder einer Gruppe von verbundenen Gegenparteien, basierend auf den Berechnungsgrundsätzen nach dem 4. Abschnitt des 1. Kapitels des 4. Titels der ERV10.
 Art. 58
 
 Liquidität
@@ -1694,7 +1703,7 @@ Nebendienstleistungen
 
 Bietet das Transaktionsregister Nebendienstleistungen an, so muss es diese betrieblich getrennt von seinen wesentlichen Dienstleistungen erbringen.
 
-8
+10
 
 24
 
@@ -2366,7 +2375,7 @@ von Schwankungen der Zinssätze, Inflationsraten, Devisenkurse oder Kreditrisike
 c.
 
 als Absicherungsgeschäfte nach einem Rechnungslegungsstandard gelten,
-der nach Artikel 1 der Verordnung vom 21. November 20129 über die anerkannten Standards zur Rechnungslegung anerkannt ist; oder
+der nach Artikel 1 der Verordnung vom 21. November 201211 über die anerkannten Standards zur Rechnungslegung anerkannt ist; oder
 
 d.
 
@@ -2413,7 +2422,7 @@ Durchschnittsbruttoposition
 
 Bei der Berechnung der Durchschnittsbruttoposition der ausstehenden OTC-Derivatgeschäfte gelten folgende Regeln:
 
-9
+11
 
 34
 
@@ -2818,7 +2827,7 @@ f.
 
 g.
 
-15 Prozent für Aktien-, Rohstoff-, Waren- und für alle übrigen Derivate;
+15 Prozent für Aktien-, Rohstoff-, Waren- und für alle übrigen Derivate.
 
 3 Fällt ein Geschäft in mehr als eine Derivatekategorie nach Absatz 2, so fällt es:
 
@@ -2834,8 +2843,8 @@ betroffenen Geschäft ein Hauptrisikofaktor nicht eindeutig identifizierbar ist.
 4 Die Ersteinschusszahlung für ein Netting-Set berechnet sich gemäss Anhang 3.
 5 Finanzielle Gegenparteien, die einen von der FINMA genehmigten Marktrisiko-
 
-Modellansatz nach Artikel 88 der ERV10 für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den
-Artikeln 50a–50d der Aufsichtsverordnung vom 9. November 200511 zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden,
+Modellansatz nach Artikel 88 der ERV12 für die Berechnung der nach Risiko gewichteten Positionen oder ein von der FINMA genehmigtes Marktmodell nach den
+Artikeln 50a–50d der Aufsichtsverordnung vom 9. November 200513 zur Berechnung der Solvabilität im Rahmen des Schweizer Solvenztest (SST) verwenden,
 können die Ersteinschusszahlung gestützt darauf berechnen, solange sich kein international harmonisiertes, branchenweit anerkanntes Standardmodell etabliert hat. Die
 FINMA regelt die technischen Kriterien, die der Modellansatz oder das Marktmodell
 erfüllen muss.
@@ -2844,8 +2853,8 @@ erfüllen muss.
 Berechnung nach Absatz 1 oder für diejenige nach Absatz 5 geeinigt, so dürfen sie
 diese nicht mehr wechseln.
 
-10
-11
+12
+13
 
 40
 
@@ -2884,7 +2893,7 @@ hochwertige Pfandbriefe und gedeckte Schuldverschreibungen;
 
 e.
 
-Aktien eines Hauptindexes gemäss Artikel 4 Buchstabe b ERV12 einschliesslich Wandelanleihen;
+Aktien eines Hauptindexes gemäss Artikel 4 Buchstabe b ERV14 einschliesslich Wandelanleihen;
 
 f.
 
@@ -2918,7 +2927,7 @@ preisvolatilität und der Wechselkursvolatilität ermitteln, wenn sie die qualit
 und quantitativen Mindeststandards in Anhang 5 erfüllen.
 4 Sie treffen Massnahmen, um:
 
-12
+14
 
 a.
 
@@ -3107,7 +3116,7 @@ e genannten Pflichten beim Handel mit Derivaten einzuhalten.
 2 Sie trägt bei der Prüfung den Grundsätzen der risikoorientierten Prüfung und der
 
 Wesentlichkeit Rechnung.
-3 Die Revisionsstelle nach Artikel 727 des Obligationenrechts (OR)13 hält das Resul-
+3 Die Revisionsstelle nach Artikel 727 des Obligationenrechts (OR)15 hält das Resul-
 
 tat der Prüfung im umfassenden Bericht an den Verwaltungsrat nach Artikel 728b
 Absatz 1 OR fest.
@@ -3138,7 +3147,7 @@ Schweiz hauptkotiert, wenn die Gesellschaft mindestens dieselben Pflichten für 
 Kotierung und die Aufrechterhaltung der Kotierung an einer Börse in der Schweiz
 zu erfüllen hat wie Gesellschaften mit Sitz in der Schweiz.
 
-13
+15
 
 44
 
@@ -3509,7 +3518,7 @@ zu Anlagezwecken getätigt werden von:
 1. Bund, Kantonen oder Gemeinden,
 2. der SNB,
 3. der BIZ, und
-4. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der ERV14.
+4. multilateralen Entwicklungsbanken gemäss Artikel 63 Absatz 2 Buchstabe c der ERV16.
 
 2 Absatz 1
 
@@ -3549,7 +3558,7 @@ Die Mitteilung einer Insiderinformation an eine Person fällt nicht unter Artike
 Absatz 1 Buchstabe b FinfraG, wenn:
 a.
 
-14
+16
 
 50
 
@@ -3696,7 +3705,7 @@ Art. 133
 
 Vorsorgeeinrichtungen und Anlagestiftungen
 
-Für Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 198215 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
+Für Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des Bundesgesetzes vom 25. Juni 198217 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge gilt die Abrechnungspflicht nach Artikel 97 FinfraG bis zum
 16. August 2017 nicht für Derivatgeschäfte, die sie im Sinne von Artikel 87 zur
 Reduzierung von Risiken eingehen.
 Art. 134
@@ -3710,7 +3719,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-15
+17
 
 SR 831.40
 
@@ -3725,9 +3734,9 @@ Anhang 1
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…16
+…18
 
-16
+18
 
 54
 
@@ -3742,8 +3751,8 @@ Anhang 2
 
 Transaktionsregistern zu meldende Angaben
 Legende für Kolonne «Validierung für T / P / B»:
-T: Meldung einer einzelnen Transaktion17
-P: Meldung einer Position18
+T: Meldung einer einzelnen Transaktion19
+P: Meldung einer Position20
 B: Meldung einer Bewertung
 Feld
 
@@ -3812,8 +3821,8 @@ Wenn weder LEI noch BIC verfügbar:
 Interne Kennziffer bestehend aus maximal
 50 Zeichen
 
-17
-18
+19
+20
 
 Feld «Ebene der Meldung» weist den Wert «T» auf
 Feld «Ebene der Meldung» weist den Wert «P» auf
@@ -3885,21 +3894,21 @@ N
 Für Finanzielle Gegenparteien:
 – A = Banken nach Artikel 1 Absatz 1
 des Bankengesetzes vom 8. November
-193419
+193421
 – B = Effektenhändler nach Artikel 2
 Buchstabe d des Börsengesetzes vom
-24. März 199520
+24. März 199522
 – C = Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1 Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember
-200421
+200423
 – D = Konzernobergesellschaften einer
 Finanz- oder Versicherungsgruppe oder
 eines Finanz- oder Versicherungskonglomerats
 – E = Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen
 nach Artikel 13 Absatz 2 Buchstaben a
 
-19
-20
 21
+22
+23
 
 SR 952.0
 SR 954.1
@@ -3923,11 +3932,11 @@ für T / P / B
 Erlaubte Werte
 
 und f des Kollektivanlagengesetzes
-vom 23. Juni 200622
+vom 23. Juni 200624
 – F = kollektive Kapitalanlagen nach
 dem Kollektivanlagengesetz
 – G = Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48 ff. des
-Bundesgesetzes vom 25. Juni 198223
+Bundesgesetzes vom 25. Juni 198225
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Für Nichtfinanzielle Gegenparteien:
 – H = Erdöl & Erdgas
@@ -3946,8 +3955,8 @@ etc.)
 Für zentrale Gegenparteien:
 – Q = Zentrale Gegenpartei
 
-22
-23
+24
+25
 
 57
 
@@ -5581,7 +5590,7 @@ Text mit maximal 10 Zeichen
 Zwingende Angabe für Kreditderivate, die sich auf einen Index als
 Basiswert beziehen
 
-77
+77 Indexfaktor
 
 Adjustierungsfaktor des Referenzindexes in Bezug auf
 vergangene Kreditereignisse
@@ -5602,8 +5611,6 @@ Z
 Z
 
 N = Transaktion wird erstmalig gemeldet
-
-Indexfaktor
 
 Abschnitt 2i – Änderungen der Meldung
 78 Art der Meldung
@@ -5926,9 +5933,9 @@ n.a.
 
 n.a.
 
-Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV24 fallen würden, sind generell nicht als Sicherheiten anerkannt.
+Wertschriften, die in die Ratingklassen 6 oder 7 nach Anhang 2 ERV26 fallen würden, sind generell nicht als Sicherheiten anerkannt.
 
-24
+26
 
 SR 952.03
 

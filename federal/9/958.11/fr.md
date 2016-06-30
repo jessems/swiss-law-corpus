@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les infrastructures des marchés financiers et
 le comportement sur le marché en matière de négociation
 de valeurs mobilières et de dérivés
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
-du 25 novembre 2015 (Etat le 1er janvier 2016)
+du 25 novembre 2015 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)1,
@@ -154,7 +154,7 @@ les infrastructures des marchés financiers
 Art. 4
 
 Demande d’autorisation
-(art. 4 LIMF)
+(art. 4 et 5 LIMF)
 
 1 L’infrastructure des marchés financiers dépose auprès de l’Autorité fédérale de
 
@@ -1491,8 +1491,8 @@ Fonds propres
 
 contrepartie, les risques de marché et les risques opérationnels par des fonds propres
 de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR5. La FINMA peut
-exiger d’autres fonds propres en vertu de l’art. 45, al. 4, OFR. Le calcul est effectué
-en application des titres 1 à 3 de l’OFR.
+exiger d’autres fonds propres en vertu de l’art. 45 OFR. Le calcul est effectué en
+application des titres 1 à 3 de l’OFR.6
 2 Les fonds propres spécialement affectés au sens de l’art. 53, al. 2, let. c, LIMF
 
 représentent au moins 25 % des fonds propres nécessaires selon le titre 3 de l’OFR.
@@ -1512,8 +1512,11 @@ la contrepartie centrale en informe immédiatement la FINMA et sa société d’
 communique à la FINMA un plan précisant comment elle entend atteindre à nouveau ce seuil.
 
 5
+6
 
 RS 952.03
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1725).
 
 21
 
@@ -1528,7 +1531,7 @@ Répartition des risques
 
 La contrepartie centrale surveille les risques de crédit envers une contrepartie ou un
 groupe de contreparties liées en se basant sur les principes de calcul arrêtés au
-titre 4, chapitre 1, section 4 de l’OFR6.
+titre 4, chapitre 1, section 4 de l’OFR7.
 Art. 50
 
 Liquidités
@@ -1580,7 +1583,7 @@ Transmissibilité
 
 1 La transmissibilité est assurée si:
 
-6
+7
 
 22
 
@@ -1658,10 +1661,9 @@ financiers solvables et, dans la mesure du possible, soumis à surveillance.
 23
 
 958.11
+Art. 55
 
 Infrastructures des marchés financiers
-
-Art. 55
 
 Règlement d’engagements liés
 (art. 65 LIMF)
@@ -1677,9 +1679,9 @@ Fonds propres
 1 Le dépositaire central doit couvrir les risques de crédit, les risques non liés à une
 
 contrepartie, les risques de marché et les risques opérationnels par des fonds propres
-de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR7. La FINMA peut
-exiger d’autres fonds propres en vertu de l’art. 45, al. 4, OFR. Le calcul est effectué
-en application des titres 1 à 3 de l’OFR.
+de 8,0 % (fonds propres minimaux) au sens de l’art. 42 OFR8. La FINMA peut
+exiger d’autres fonds propres en vertu de l’art. 45 OFR. Le calcul est effectué en
+application des titres 1 à 3 de l’OFR.9
 2 Pour le reste, l’art. 48, al. 3 à 6, s’applique par analogie.
 
 Art. 57
@@ -1689,7 +1691,7 @@ Répartition des risques
 
 Le dépositaire central surveille les risques de crédit envers une contrepartie ou un
 groupe de contreparties liées en se basant sur les principes de calcul arrêtés au
-titre 4, chapitre 1, section 4 de l’OFR8.
+titre 4, chapitre 1, section 4 de l’OFR10.
 Art. 58
 
 Liquidités
@@ -1699,8 +1701,9 @@ Liquidités
 
 naie dite de référence:
 
-7
 8
+9
+10
 
 24
 
@@ -1728,15 +1731,16 @@ par des opérations de vente;
 e.
 
 les garanties au sens de l’art. 64 LIMF et les actifs qu’il est possible de convertir en temps opportun en avoirs en espèces dans la monnaie de référence
-auprès de banques centrales ou d’établissements financiers solvables, au
-
 RS 952.03
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 11 mai 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1725).
 RS 952.03
 
 O sur l’infrastructure des marchés financiers
 
 958.11
 
+auprès de banques centrales ou d’établissements financiers solvables, au
 moyen de lignes de crédit couvertes fixées par contrat ou de limites pour
 pensions de titres fixées par contrat.
 2 Le dépositaire central s’assure régulièrement du respect des exigences énoncées à
@@ -2448,7 +2452,7 @@ c.
 
 sont considérées comme des opérations de couverture selon un référentiel
 comptable reconnu au sens de l’ordonnance du 21 novembre 2012 sur les
-normes comptables reconnues9, ou
+normes comptables reconnues11, ou
 
 d.
 
@@ -2489,7 +2493,7 @@ dérivés sur matières premières et autres dérivés: 3,3 milliards de francs.
 d’assurance est applicable à la position brute moyenne de toutes les opérations sur
 dérivés de gré à gré en cours d’une contrepartie financière.
 
-9
+11
 
 34
 
@@ -2929,15 +2933,15 @@ l’opération concernée.
 l’annexe 3.
 5 Les contreparties financières qui recourent à une approche des modèles relative
 
-aux risques de marché approuvée par la FINMA au sens de l’art. 88 OFR10 pour
+aux risques de marché approuvée par la FINMA au sens de l’art. 88 OFR12 pour
 calculer les positions pondérées en fonction du risque ou à un modèle de marché
 approuvé par la FINMA selon les art. 50a à 50d de l’ordonnance du 9 novembre
-2005 sur la surveillance11 pour déterminer la solvabilité dans le cadre du test suisse
+2005 sur la surveillance13 pour déterminer la solvabilité dans le cadre du test suisse
 de solvabilité (Swiss Solvency Test, SST) peuvent procéder au calcul de la marge
 initiale sur cette base jusqu’à ce qu’un modèle standard harmonisé au niveau international et reconnu dans l’ensemble de la branche se soit établi. La FINMA règle les
 critères techniques auxquels doivent répondre cette approche ou le modèle du marché.
-10
-11
+12
+13
 
 40
 
@@ -2978,7 +2982,7 @@ les lettres de gage de haute qualité et les obligations garanties;
 
 e.
 
-les actions d’un indice principal au sens de l’art. 4, let. b, OFR12, y compris
+les actions d’un indice principal au sens de l’art. 4, let. b, OFR14, y compris
 les emprunts convertibles;
 
 f.
@@ -3012,7 +3016,7 @@ estimations de la volatilité des prix du marché et des cours de change, à con
 répondre aux normes quantitatives et qualitatives minimales décrites à l’annexe 5.
 4 Elles prennent des mesures pour:
 
-12
+14
 
 a.
 
@@ -3207,7 +3211,7 @@ e, concernant la négociation de dérivés.
 2 Il prend en compte, ce faisant, l’examen des principes de l’audit axé sur les risques
 
 et le caractère significatif.
-3 L’organe de révision visé à l’art. 727 du code des obligations (CO)13 consigne le
+3 L’organe de révision visé à l’art. 727 du code des obligations (CO)15 consigne le
 
 résultat de l’audit dans son rapport détaillé au conseil d’administration selon
 l’art. 728b, al. 1, CO.
@@ -3239,7 +3243,7 @@ comme cotés à titre principal en Suisse si ladite société remplit au moins l
 obligations que les sociétés ayant leur siège en Suisse en ce qui concerne la cotation
 et le maintien de la cotation auprès d’une bourse en Suisse.
 
-13
+15
 
 44
 
@@ -3630,7 +3634,7 @@ publiques et non à des fins de placement par:
 2. la BNS,
 3. la BRI, et
 4. des banques multilatérales de développement selon l’art. 63, al. 2, let. c,
-OFR14.
+OFR16.
 
 2 L’al. 1 peut également être déclaré applicable aux opérations sur valeurs mobi-
 
@@ -3668,7 +3672,7 @@ Communication autorisée d’informations d’initiés
 La communication à une personne d’une information d’initiés n’est pas soumise à
 l’art. 142, al. 1, let. b, LIMF:
 
-14
+16
 
 50
 
@@ -3826,7 +3830,7 @@ Institutions de prévoyance et fondations de placement
 
 En ce qui concerne les institutions de prévoyance et les fondations de placement au
 sens des art. 48 et suivants de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité15, l’obligation de compenser
+professionnelle vieillesse, survivants et invalidité17, l’obligation de compenser
 énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 16 août 2017, aux opérations
 sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.
 Art. 134
@@ -3835,7 +3839,7 @@ Modification d’autres actes
 
 La modification d’autres actes est réglée dans l’annexe 1.
 
-15
+17
 
 52
 
@@ -3862,9 +3866,9 @@ Annexe 1
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-…16
+…18
 
-16
+18
 
 54
 
@@ -3874,10 +3878,13 @@ Les mod. peuvent être consultées au RO 2015 5413.
 
 O sur l’infrastructure des marchés financiers
 
+Annexe 2
+(art. 93)
+
 Indications à déclarer aux référentiels centraux
 Légende de la colonne «validation pour T / P / E»:
-T: déclaration d’une transaction unique17
-P: déclaration d’une position18
+T: déclaration d’une transaction unique19
+P: déclaration d’une position20
 E: déclaration d’une évaluation
 Champ
 
@@ -3893,10 +3900,10 @@ non applicable
 
 Indications à déclarer
 
+Parties au contrat
+
 Validation
 pour T / P / E
-
-Parties au contrat
 
 Valeurs autorisées
 
@@ -3947,6 +3954,27 @@ Si le LEI et le BIC ne sont pas disponibles:
 identifiant interne composé au maximum
 de 50 caractères
 
+19
+20
+
+Le champ «niveau de la déclaration» présente la valeur «T»
+Le champ «niveau de la déclaration» présente la valeur «P»
+
+55
+
+Commentaires supplémentaires
+
+958.11
+
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
 3
 
 Nom de la contrepartie
@@ -3962,20 +3990,6 @@ O
 N
 
 Texte de 100 caractères au maximum
-
-17
-18
-
-Le champ «niveau de la déclaration» présente la valeur «T»
-Le champ «niveau de la déclaration» présente la valeur «P»
-
-55
-
-Commentaires supplémentaires
-
-958.11
-
-Infrastructures des marchés financiers
 
 4
 
@@ -4015,14 +4029,14 @@ N
 Pour les contreparties financières:
 – A = banques au sens de l’art. 1, al. 1,
 de la loi du 8 novembre 1934 sur les
-banques19
+banques21
 – B = négociants en valeurs mobilières
 au sens de l’art. 2, let. d, de la loi du
-24 mars 1995 sur les bourses20
+24 mars 1995 sur les bourses22
 – C = entreprises d’assurance et de
 réassurance au sens de l’art. 2, al. 1,
 let. a, de la loi du 17 décembre 2004
-sur la surveillance des assurances21
+sur la surveillance des assurances23
 – D = sociétés-mères à la tête d’un
 groupe financier ou d’assurance ou
 d’un conglomérat financier ou
@@ -4030,32 +4044,43 @@ d’assurances
 – E = directions de fonds et gestionnaires
 de placements collectifs de capitaux au
 sens de l’art. 13, al. 2, let. a et f, de la
-loi du 23 juin 2006 sur les placements
-collectifs22
-– F = placements collectifs de capitaux
-au sens de la loi sur les placements collectifs
-– G = institutions de prévoyance et
-fondations de placement au sens des
 
-19
-20
 21
 22
+23
 
 RS 952.0
 RS 954.1
 RS 961.01
-RS 951.31
 
 56
+
+Valeurs autorisées
+
+Commentaires supplémentaires
 
 958.11
 
 O sur l’infrastructure des marchés financiers
 
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+loi du 23 juin 2006 sur les placements
+collectifs24
+– F = placements collectifs de capitaux
+au sens de la loi sur les placements collectifs
+– G = institutions de prévoyance et
+fondations de placement au sens des
 art. 48 ss de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité23
+vieillesse, survivants et invalidité25
 Pour les contreparties non financières:
 – H = pétrole & gaz naturel
 – I = substances de base (chimie, matières premières)
@@ -4072,15 +4097,26 @@ etc.)
 Pour les contreparties centrales:
 – Q = contrepartie centrale
 
-23
+24
+25
 
 57
 
+RS 951.31
 RS 831.40
+
+Commentaires supplémentaires
 
 958.11
 
 Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 6
 
@@ -4175,6 +4211,10 @@ au moment de la déclaration.
 
 58
 
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 Doit être obligatoirement indiqué si
 la contrepartie tenue de déclarer n’est
 pas membre compensateur et s’il
@@ -4185,7 +4225,17 @@ de manière centralisée
 
 O sur l’infrastructure des marchés financiers
 
-Section 2a – Type de contrat
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 10 Taxonomie du produit
 
 Taxonomie de l’identifiant du
@@ -4244,11 +4294,20 @@ EQ = droit de participation
 IR = taux d’intérêt
 OT = autres dérivés
 
+Section 2a – Type de contrat
+
 59
 
 958.11
 
 Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 13 Type de contrat
 
@@ -4283,6 +4342,10 @@ N
 
 60
 
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 CD = Contract for Difference (CFD)
 FR = opération à terme sur taux d’intérêt
 FU = Future
@@ -4312,6 +4375,17 @@ utilisée
 958.11
 
 O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+Commentaires supplémentaires
 
 Section 2b – Détails de la transaction
 16 ID de la conclusion de
@@ -4417,6 +4491,19 @@ valeurs absolues, la monnaie du prix doit
 être indiquée selon la norme
 ISO 4217:2008 ou d’autres normes internationales reconnues
 
+61
+
+958.11
+
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
 22 Valeur nominale 1
 
 Valeur de référence actuelle
@@ -4425,19 +4512,6 @@ du contrat
 O
 
 R
-
-N
-
-Valeur décimale
-
-61
-
-Doit obligatoirement être indiqué si
-la valeur du champ «quantité» correspond à «1»
-
-958.11
-
-Infrastructures des marchés financiers
 
 23 Valeur nominale 2
 
@@ -4448,15 +4522,32 @@ actuelle du contrat
 
 F
 
-F
+24 Monnaie nominale 1
+
+Monnaie de la valeur nominale
+
+25 Monnaie nominale 2
+
+26 Monnaie à livrer
+
+62
+
+Valeurs autorisées
+
+Commentaires supplémentaires
 
 N
 
 Valeur décimale
 
-24 Monnaie nominale 1
+Doit obligatoirement être indiqué si
+la valeur du champ «quantité» correspond à «1»
 
-Monnaie de la valeur nominale
+F
+
+N
+
+Valeur décimale
 
 O
 
@@ -4469,8 +4560,6 @@ d’autres normes internationales reconnues à la valeur de la «valeur nominale
 Pour les contrats dérivés sur taux
 d’intérêt, il s’agit de la monnaie
 nominale du volet 1.
-
-25 Monnaie nominale 2
 
 Monnaie de la valeur nominale. Pour les contrats dérivés
 sur taux d’intérêt, il s’agit de
@@ -4491,8 +4580,6 @@ volet 2.
 Pour les contrats sur devises, il s’agit
 de la deuxième monnaie.
 
-26 Monnaie à livrer
-
 Monnaie à livrer, si applicable
 
 R
@@ -4503,6 +4590,17 @@ N
 
 Monnaie selon la norme ISO 4217:2008 ou A indiquer obligatoirement si le
 d’autres normes internationales reconnues contrat est réglé en espèces
+
+958.11
+
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 27 Multiplicateur de prix
 
@@ -4531,16 +4629,6 @@ O
 N
 
 Valeur décimale
-
-62
-
-La valeur «0» n’est admissible que si
-le champ «nature de la déclaration»
-présente la valeur «C».
-
-958.11
-
-O sur l’infrastructure des marchés financiers
 
 29 Nature de la livraison
 
@@ -4605,6 +4693,33 @@ N
 Format de date selon la norme
 ISO 8601:2004
 
+63
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
+La valeur «0» n’est admissible que si
+le champ «nature de la déclaration»
+présente la valeur «C».
+
+L’indication peut se faire soit en
+temps mondial coordonné (UTC) soit
+en temps local suisse
+Si l’indication n’est pas faite en
+temps UTC, cela doit être communiqué aux référentiels centraux.
+
+958.11
+
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
 33 Fin du contrat
 
 Date à laquelle le contrat
@@ -4614,42 +4729,11 @@ R
 
 R
 
-N
-
-Format de date selon la norme
-ISO 8601:2004
-
 34 Date de compensation
 
 Dernière date pour la compensation des actifs sousjacents
 
 F
-
-F
-
-N
-
-Format de date selon la norme
-ISO 8601:2004
-
-63
-
-L’indication peut se faire soit en
-temps mondial coordonné (UTC) soit
-en temps local suisse
-Si l’indication n’est pas faite en
-temps UTC, cela doit être communiqué aux référentiels centraux.
-
-Ce champ est utilisé en cas
-d’échéance anticipée (déclaration à
-l’aide de la «nature de la déclaration»
-= «C») ou de compression (déclaration à l’aide de la «nature de la
-déclaration» = «Z»). Dans tous les
-autres cas, il reste vide.
-
-958.11
-
-Infrastructures des marchés financiers
 
 35 Valeur de marché du
 contrat
@@ -4658,6 +4742,37 @@ Evaluation du contrat au prix
 du marché ou par rapport à un
 modèle de valorisation
 
+36 Monnaie dans laquelle
+est exprimée la valeur
+de marché actuelle du
+contrat
+37 Date de l’évaluation
+
+64
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
+N
+
+Format de date selon la norme
+ISO 8601:2004
+
+Ce champ est utilisé en cas
+d’échéance anticipée (déclaration à
+l’aide de la «nature de la déclaration»
+= «C») ou de compression (déclaration à l’aide de la «nature de la
+déclaration» = «Z»). Dans tous les
+autres cas, il reste vide.
+
+F
+
+N
+
+Format de date selon la norme
+ISO 8601:2004
+
 F
 
 F
@@ -4665,11 +4780,6 @@ F
 O
 
 Valeur décimale
-
-36 Monnaie dans laquelle
-est exprimée la valeur
-de marché actuelle du
-contrat
 
 Monnaie dans laquelle
 l’évaluation a été opérée au
@@ -4684,8 +4794,6 @@ O
 
 Monnaie selon la norme ISO 4217:2008 ou A indiquer obligatoirement s’il s’agit
 d’autres normes internationales reconnues d’une déclaration d’évaluation
-
-37 Date de l’évaluation
 
 Date de la dernière évaluation
 au prix du marché ou par
@@ -4704,6 +4812,20 @@ ISO 8601:2004
 A indiquer obligatoirement s’il s’agit
 d’une déclaration d’évaluation
 
+A indiquer obligatoirement s’il s’agit
+d’une déclaration d’évaluation
+
+958.11
+
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
 38 Heure de l’évaluation
 
 Heure de la dernière évaluation au prix du marché ou par
@@ -4713,6 +4835,28 @@ valorisation
 F
 
 F
+
+39 Nature de l’évaluation
+
+Indication précisant si
+l’évaluation s’est faite au prix
+du marché ou par rapport à un
+modèle
+
+F
+
+40 Degré de garantie
+
+Indication précisant si une
+garantie a eu lieu
+
+O
+
+65
+
+Valeurs autorisées
+
+Commentaires supplémentaires
 
 O
 
@@ -4728,15 +4872,6 @@ Si l’indication n’est pas effectuée en
 temps UTC, cela doit être mentionné
 envers les référentiels centraux.
 
-39 Nature de l’évaluation
-
-Indication précisant si
-l’évaluation s’est faite au prix
-du marché ou par rapport à un
-modèle
-
-F
-
 F
 
 O
@@ -4747,13 +4882,6 @@ valorisation
 
 A indiquer obligatoirement s’il s’agit
 d’une déclaration d’évaluation
-
-40 Degré de garantie
-
-Indication précisant si une
-garantie a eu lieu
-
-O
 
 O
 
@@ -4769,16 +4897,6 @@ La valeur «UN» est utilisée lorsqu’aucun Credit Support Agreement
 utilisé ou que le contrat des contreparties ne prévoit ni le dépôt d’une
 marge initiale («initial margin») ni
 celui d’une marge variable («variation margin»).
-
-64
-
-A indiquer obligatoirement s’il s’agit
-d’une déclaration d’évaluation
-
-958.11
-
-O sur l’infrastructure des marchés financiers
-
 La valeur «PC» est utilisée lorsqu’il
 est prévu par contrat que les deux
 contreparties doivent régulièrement
@@ -4788,6 +4906,22 @@ La valeur «PL» est utilisée lorsque
 seulement une des contreparties est
 tenue par contrat de déposer une
 marge initiale et/ou variable.
+
+958.11
+
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 La valeur «FC» est utilisée lorsqu’il
 est prévu par contrat que les deux
 contreparties doivent mettre à disposition une marge initiale et régulièrement des marges variables.
@@ -4836,12 +4970,6 @@ Sale Agreement», «International
 ForEx Master Agreement», «European Master Agreement» ou tout
 autre contrat-cadre local ou interne
 
-65
-
-958.11
-
-Infrastructures des marchés financiers
-
 43 Version du contrat cadre Indication de l’année de la
 version du contrat-cadre
 utilisée pour l’opération
@@ -4856,6 +4984,26 @@ N
 Texte de 20 caractères au maximum
 
 Exemples: «1992», «2002»
+
+66
+
+958.11
+
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
+Section 2c – Compensation (clearing)
+44 Obligation de compensation
 
 Indication précisant si le
 contrat déclaré et les deux
@@ -4926,6 +5074,8 @@ une opération intragroupe au sens de
 l’art. 103 LIMF.
 N = la valeur «Y» n’est pas applicable.
 
+48 Type de taux, volet 1
+
 Indication de la nature du taux
 d’intérêt du volet 1
 
@@ -4937,22 +5087,6 @@ N
 
 F = taux fixe
 L = taux variable
-
-Section 2c – Compensation (clearing)
-44 Obligation de compensation
-
-Section 2d – Taux d’intérêt
-48 Type de taux, volet 1
-
-66
-
-A indiquer obligatoirement s’il s’agit
-d’une transaction compensée de
-manière centralisée
-
-958.11
-
-O sur l’infrastructure des marchés financiers
 
 49 Type de taux, volet 2
 
@@ -4968,8 +5102,27 @@ N
 F = taux fixe
 L = taux variable
 
+A indiquer obligatoirement s’il s’agit
+d’une transaction compensée de
+manière centralisée
+
+Section 2d – Taux d’intérêt
+
+67
+
 Doit obligatoirement être indiqué
 pour les swaps de taux d’intérêt
+
+958.11
+
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 50 Taux d’intérêt, volet 1
 
@@ -4983,6 +5136,36 @@ R
 
 R
 
+51 Taux d’intérêt, volet 2
+
+Indication du taux d’intérêt
+fixe applicable au volet 2 ou
+du taux d’intérêt de référence
+utilisé pour la fixation périodique du taux d’intérêt
+variable, si applicable
+
+R
+
+52 Usance en matière de
+taux d’intérêt, volet 1
+
+Usance du paiement des taux
+d’intérêt dans la période de
+calcul concernée, si applicable
+
+53 Usance en matière de
+taux d’intérêt, volet 2
+
+Usance du paiement des taux
+d’intérêt dans la période de
+calcul concernée, si applicable
+
+68
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 N
 
 Valeur décimale dans le cas de taux fixes
@@ -4993,16 +5176,6 @@ du taux de référence et la période de
 référence doivent être indiqués au
 format «période de référence/taux de
 référence» (par ex. «3M/Euribor»)
-
-51 Taux d’intérêt, volet 2
-
-Indication du taux d’intérêt
-fixe applicable au volet 2 ou
-du taux d’intérêt de référence
-utilisé pour la fixation périodique du taux d’intérêt
-variable, si applicable
-
-R
 
 R
 
@@ -5019,13 +5192,6 @@ référence doivent être indiqués au
 format «période de référence/taux de
 référence» (par ex. «3M/Euribor»)
 
-52 Usance en matière de
-taux d’intérêt, volet 1
-
-Usance du paiement des taux
-d’intérêt dans la période de
-calcul concernée, si applicable
-
 R
 
 R
@@ -5040,13 +5206,6 @@ pour les dérivés sur taux d’intérêt
 Format: «jours par mois /jours par
 an» (par ex. «Actual/365», «30/360»,
 «Actual/Actual», etc.)
-
-53 Usance en matière de
-taux d’intérêt, volet 2
-
-Usance du paiement des taux
-d’intérêt dans la période de
-calcul concernée, si applicable
 
 R
 
@@ -5063,11 +5222,16 @@ Format: «jours par mois /jours par
 an» (par ex. «Actual/365», «30/360»,
 «Actual/Actual», etc.)
 
-67
-
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 54 Fréquence de paiement,
 volet 1
@@ -5079,6 +5243,30 @@ R
 
 R
 
+55 Fréquence de paiement,
+volet 2
+
+Fréquence de paiement du
+volet variable, si applicable
+
+R
+
+56 Fréquence de la réinitia- Fréquence de la réinitialisalisation du taux
+tion du taux d’intérêt variable
+d’intérêt, volet 1
+du volet 1, si applicable
+
+57 Fréquence de la réinitia- Fréquence de la réinitialisalisation du taux
+tion du taux d’intérêt variable
+d’intérêt, volet 2
+du volet 2, si applicable
+
+69
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 N
 
 Valeur en chiffres entiers plus:
@@ -5094,14 +5282,6 @@ Il convient d’utiliser chaque fois la
 plus petite valeur en chiffres entiers
 possible (par ex. «1M» et non
 «30D»).
-
-55 Fréquence de paiement,
-volet 2
-
-Fréquence de paiement du
-volet variable, si applicable
-
-R
 
 R
 
@@ -5120,11 +5300,6 @@ Il convient d’utiliser chaque fois la
 plus petite valeur en chiffres entiers
 possible (par ex. «1M» et non
 «30D»).
-
-56 Fréquence de la réinitia- Fréquence de la réinitialisalisation du taux
-tion du taux d’intérêt variable
-d’intérêt, volet 1
-du volet 1, si applicable
 
 R
 
@@ -5145,11 +5320,6 @@ Il convient d’utiliser chaque fois la
 plus petite valeur en chiffres entiers
 possible (par ex. «1M» et non
 «30D»).
-
-57 Fréquence de la réinitia- Fréquence de la réinitialisalisation du taux
-tion du taux d’intérêt variable
-d’intérêt, volet 2
-du volet 2, si applicable
 
 R
 
@@ -5171,13 +5341,17 @@ plus petite valeur en chiffres entiers
 possible (par ex. «1M» et non pas
 «30D»).
 
-68
-
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
-Section 2e – Devises
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
 58 Taux de change à terme
 des devises
 
@@ -5188,14 +5362,6 @@ R
 
 R
 
-N
-
-Valeur décimale
-
-Doit obligatoirement être indiqué
-pour les opérations à terme sur
-devises
-
 59 Base de conversion
 
 Paire de monnaies du taux de
@@ -5204,6 +5370,18 @@ change
 R
 
 R
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
+N
+
+Valeur décimale
+
+Doit obligatoirement être indiqué
+pour les opérations à terme sur
+devises
 
 N
 
@@ -5214,13 +5392,15 @@ Doit obligatoirement être indiquée
 pour tous les dérivés sur devises
 Par ex.: «USD/CHF», «CHF/EUR»
 
+Section 2e – Devises
+
 Section 2f – Matières premières
 Généralités
 
 60 Actif sous-jacent des
 matières premières
 
-69
+70
 
 Indications générales obligatoires
 pour tous les dérivés sur matières
@@ -5245,7 +5425,14 @@ autre catégorie
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 61 Détails des matières
 premières
@@ -5258,13 +5445,17 @@ R
 
 R
 
+Valeurs autorisées
+
 N
 
 Energie
 
 62 Lieu ou zone de livraison
 
-70
+71
+
+Commentaires supplémentaires
 
 GO = céréales / graines oléagineuses
 DA = produit laitiers
@@ -5306,7 +5497,14 @@ premières» correspond à «NG» ou
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
 
 63 Point d’interconnexion
 
@@ -5400,11 +5598,24 @@ N
 
 Texte de 50 caractères au maximum
 
-71
+72
+
+Valeurs autorisées
+
+Commentaires supplémentaires
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
 
 68 Unité de quantité
 
@@ -5449,7 +5660,9 @@ Valeur décimale
 Section 2g – Options
 70 Type d’option
 
-72
+73
+
+Commentaires supplémentaires
 
 Indications obligatoires pour toutes
 les options non exotiques
@@ -5467,7 +5680,16 @@ O = autres
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
 
 71 Type d’exécution
 
@@ -5501,6 +5723,8 @@ R
 N
 
 Valeur décimale
+
+Commentaires supplémentaires
 
 Section 2h – Dérivés de crédit
 73 Ancienneté
@@ -5574,6 +5798,19 @@ Indication obligatoire pour les dérivés
 de crédit qui se rapportent à un indice
 en tant qu’actif sous-jacent
 
+74
+
+958.11
+
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
 77 Facteur d’indice
 
 Facteur d’ajustement de
@@ -5585,6 +5822,14 @@ R
 
 R
 
+O
+
+O
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 N
 
 Valeur en chiffres entiers comportant au
@@ -5593,23 +5838,6 @@ maximum 3 caractères
 Indication obligatoire pour les dérivés
 de crédit qui se rapportent à un indice
 en tant qu’actif sous-jacent
-
-73
-
-958.11
-
-Infrastructures des marchés financiers
-
-Section 2i – Modifications de la déclaration
-78 Type de déclaration
-
-74
-
-Indication du type de déclaration
-
-O
-
-O
 
 O
 
@@ -5638,22 +5866,38 @@ mais n’est pas obligatoire.
 Les transactions portant sur des blocs
 de titres, ou block trades (grande
 position contractée globalement avant
-d’être attribuée) qui ne sont pas
-attribuées le même jour doivent être
-déclarées. Si l’attribution intervient le
-jour même, il est possible de renoncer
-à déclarer le block trade. Les attributions doivent être déclarées dans les
-deux cas.
+
+Section 2i – Modifications de la déclaration
+78 Type de déclaration
+
+75
+
+Indication du type de déclaration
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
 
 Indication précisant si la
 déclaration se rapporte à une
 transaction ponctuelle ou à
 une position
 
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+d’être attribuée) qui ne sont pas
+attribuées le même jour doivent être
+déclarées. Si l’attribution intervient le
+jour même, il est possible de renoncer
+à déclarer le block trade. Les attributions doivent être déclarées dans les
+deux cas.
 X = La transaction est déclarée pour la
 Le total résultant des transactions doit
 première fois et il est prévu de transférer la être déclaré en fin de journée en tant
@@ -5673,22 +5917,35 @@ soumis à l’obligation de déclarer
 qu’au niveau de la compensation
 centralisée (cleared allocation). Les
 étapes précédant la compensation
-centralisée ne sont pas encore soumises à l’obligation de
-déclarer.
+centralisée ne sont pas encore soumises à l’obligation de déclarer.
 M = correction d’indications erronées,
 ajout d’indications manquantes ou actualisation de positions
+
+76
+
+Commentaires supplémentaires
+
+958.11
+
+O sur l’infrastructure des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 E = la déclaration a été effectuée à tort et
 doit être effacée
-
-75
 
 Par exemple, la double déclaration de
 la même transaction avec des «ID de
 conclusion de transaction» différents.
-
-958.11
-
-Infrastructures des marchés financiers
 
 C = Echéance ou résiliation anticipées du
 contrat
@@ -5723,20 +5980,32 @@ Aucune évaluation ne doit être
 déclarée pour les opérations qui,
 selon la loi, ne doivent pas faire
 l’objet d’une évaluation.
+
+77
+
+958.11
+
+Infrastructures des marchés financiers
+
+Champ
+
+Indications à déclarer
+
+Validation
+pour T / P / E
+
+Valeurs autorisées
+
+Commentaires supplémentaires
+
 D = adaptation de l’«ID de la conclusion
 de l’opération», dans la mesure où celui-ci
 n’est pas encore établi au moment de la
 déclaration.
 
-76
-
-958.11
-
-O sur l’infrastructure des marchés financiers
-
 79 Niveau de la déclaration
 
-77
+78
 
 O
 
@@ -5771,7 +6040,7 @@ de la transaction.
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Annexe 3
 (art. 103, al. 4)
@@ -5811,11 +6080,11 @@ La valeur de rachat brute d’un ensemble de compensation est la somme de
 toutes les opérations aux valeurs de marché conformément à l’art. 109 LIMF
 et à l’art. 99 OIMF avec des valeurs positives dans l’ensemble de compensation.
 
-78
+79
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Annexe 4
 (art. 105, al. 1)
@@ -5919,17 +6188,17 @@ n.i.
 
 n.i.
 
-Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon l’annexe 2 OFR24 ne sont pas reconnus comme des garanties.
+Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon l’annexe 2 OFR26 ne sont pas reconnus comme des garanties.
 
-24
+26
+
+80
 
 RS 952.03
 
-79
-
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Annexe 5
 (art. 105, al. 3)
@@ -5992,8 +6261,6 @@ TM = la durée minimale de détention pour l’opération concernée.
 
 1.5.4
 
-80
-
 Il convient de tenir compte du manque de liquidité d’actifs de faible qualité.
 Dans les cas où une période de détention prescrite est trop courte au vu de la
 liquidité des garanties, cette période de détention doit être prolongée. Les
@@ -6001,10 +6268,11 @@ banques doivent également reconnaître lorsque des données historiques
 sous-estiment la volatilité potentielle, en particulier dans le cas de taux de
 change soutenus. Dans ces cas, les données doivent être soumises à un test
 de résistance.
-
-O sur l’infrastructure des marchés financiers
+81
 
 958.11
+
+Infrastructures des marchés financiers
 
 1.5.5
 
@@ -6065,10 +6333,10 @@ sources de données utilisées pour les modèles internes, y compris l’indépe
 
 la précision et l’adéquation des hypothèses en matière de volatilité.
 
-81
+82
+
+O sur l’infrastructure des marchés financiers
 
 958.11
 
-82
-
-Infrastructures des marchés financiers
+83
