@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/471"
 title: "Verordnung vom 3. Juli 2013 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (VEZL)"
 short: "VEZL"
 lang: "de"
-version: "2013-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/471/20130705/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-471-20130705-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/471/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-471-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,13 @@ der obligatorischen Krankenpflegeversicherung
 832.103
 
 (VEZL)
-vom 3. Juli 2013 (Stand am 5. Juli 2013)
+vom 3. Juli 2013 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55a Absätze 1, 3 und 5 des Bundesgesetzes vom 18. März 19941
 über die Krankenversicherung (KVG),
 verordnet:
+
 Art. 1
 
 Einschränkung der Anzahl der Ärztinnen und Ärzte nach
@@ -39,7 +40,7 @@ wird.
 2 Von der Beschränkung nach Absatz 1 ausgenommen sind Personen nach Arti-
 
 kel 55a Absatz 2 KVG und nach den Übergangsbestimmungen zur Änderung vom
-21. Juni 20132 des KVG.
+17. Juni 20162 des KVG.3
 Art. 2
 
 Ärztinnen und Ärzte, die im ambulanten Bereich von Spitälern
@@ -56,29 +57,34 @@ Art. 3
 Ausgestaltung der Regelung durch die Kantone
 
 Die Kantone können vorsehen:
-a.
-
-dass die im Anhang 1 festgelegte Höchstzahl für ein oder mehrere dort aufgeführte Fachgebiete nicht gilt;
-
 AS 2013 2255
 1
 SR 832.10
 2
-AS 2013 2065
+AS 2016 2265
+3
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2267).
 
 1
 
 832.103
-b.
-
-Art. 4
 
 Kranken- und Unfallversicherung
+
+a.
+
+dass die im Anhang 1 festgelegte Höchstzahl für ein oder mehrere dort aufgeführte Fachgebiete nicht gilt;
+
+b.
 
 dass für ein oder mehrere Fachgebiete keine neuen Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung erteilt werden,
 wenn im betreffenden Kanton die Versorgungsdichte nach Anhang 2 höher
 ist als die Versorgungsdichte in der Grossregion, zu welcher der Kanton
 nach Anhang 2 gehört, oder höher ist als in der ganzen Schweiz.
+
+Art. 4
+
 Ausnahmezulassungen
 
 In jedem Fachgebiet können die Kantone zusätzlich zu den in Anhang 1 festgelegten
@@ -125,7 +131,7 @@ Meldepflicht
 
 1 Die Kantone melden:
 
-3
+4
 
 2
 
@@ -139,20 +145,25 @@ b.
 den Versicherern:
 1. innert Monatsfrist jeden Entscheid über ein Gesuch um eine Zulassung
 nach dieser Verordnung,
-2. die Personalien der Ärztinnen und Ärzte, die ihre Tätigkeit in Einrichtungen nach Artikel 36a KVG gestützt auf Absatz 2 der Übergangsbestimmungen zur Änderung vom 21. Juni 20133 des KVG weiter ausüben,
+2.4 die Personalien der Ärztinnen und Ärzte, die ihre Tätigkeit in Einrichtungen nach Artikel 36a KVG gestützt auf Absatz 2 der Über-
 
-AS 2013 2065
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2267).
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
-3.
+3.6
 
 832.103
 
-wenn sie von der Kompetenz nach Artikel 2 Absatz 1 Gebrauch gemacht haben, die Personalien der Ärztinnen und Ärzte, die ihre Tätigkeit im ambulanten Bereich von Spitälern gestützt auf Absatz 2 der
-Übergangsbestimmungen zur Änderung vom 21. Juni 2013 des KVG
-weiter ausüben.
+gangsbestimmungen zur Änderung vom 17. Juni 20165 des KVG weiter
+ausüben,
+wenn sie von der Kompetenz nach Artikel 2 Absatz 1 Gebrauch
+gemacht haben, die Personalien der Ärztinnen und Ärzte, die ihre
+Tätigkeit im ambulanten Bereich von Spitälern gestützt auf Absatz 2
+der Übergangsbestimmungen zur Änderung vom 17. Juni 2016 des
+KVG weiter ausüben.
 
 2 Die Einrichtungen nach Artikel 36a KVG melden dem Kanton innert Monatsfrist
 
@@ -162,26 +173,36 @@ Zahl, der Anstellungsperiode und der Fachgebiete nach Anhang 1, in denen die
 3 Macht der Kanton von der Kompetenz nach Artikel 2 Absatz 1 Gebrauch, so
 
 melden ihm die Spitäler nach Artikel 39 KVG:
-a.
-
-innerhalb eines Monats nach Inkrafttreten der kantonalen Regelung die Personalien der Ärztinnen und Ärzte, die in ihrem ambulanten Bereich gestützt
-auf Absatz 2 der Übergangsbestimmungen zur Änderung vom 21. Juni 2013
+a.7 innerhalb eines Monats nach Inkrafttreten der kantonalen Regelung die Personalien der Ärztinnen und Ärzte, die in ihrem ambulanten Bereich gestützt
+auf Absatz 2 der Übergangsbestimmungen zur Änderung vom 17. Juni 2016
 des KVG ihre Tätigkeit weiter ausüben, die Fachgebiete nach Anhang 1, in
 denen diese Ärztinnen und Ärzte tätig sind, sowie das Pensum, das sie für
 den ambulanten Bereich aufwenden;
-
 b.
+
+Art. 8
 
 innert Monatsfrist jede Änderung der Zahl der in ihrem ambulanten Bereich
 tätigen Ärztinnen und Ärzte, der Anstellungsperiode, der Fachgebiete nach
 Anhang 1, in denen die Ärztinnen und Ärzte tätig sind, sowie des Pensums,
 das sie für den ambulanten Bereich aufwenden.
-
-Art. 8
-
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 5. Juli 2013 in Kraft und gilt bis zum 30. Juni 2016.
+1 Diese Verordnung tritt am 5. Juli 2013 in Kraft und gilt bis zum 30. Juni 2016.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2019 verlängert.8
+
+5
+6
+7
+8
+
+AS 2016 2265
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2267).
+Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2267).
+Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 2267).
 
 3
 
@@ -374,6 +395,15 @@ Tessin
 
 11
 
+4
+
+832.103
+
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
+
+Arbeitsmedizin
+
 Chirurgie
 
 Dermatologie und
@@ -381,15 +411,6 @@ Venerologie
 
 Endokrinologie/
 Diabetologie
-
-Arbeitsmedizin
-
-4
-
-832.103
-
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
 
 Westschweiz
 Genf
@@ -561,12 +582,6 @@ Tessin
 
 10
 
-5
-
-832.103
-
-Kranken- und Unfallversicherung
-
 Gastroenterologie
 
 Gynäkologie und
@@ -574,10 +589,8 @@ Geburtshilfe
 
 Hämatologie
 
-Westschweiz
-Genf
-Wallis
-Waadt
+Herz- und
+thorakale Gefässchirurgie
 
 29
 10
@@ -591,11 +604,22 @@ Waadt
 3
 12
 
+Westschweiz
+Genf
+Wallis
+Waadt
+
 9
 0
 5
 
 Mittelland
+5
+
+832.103
+
+Kranken- und Unfallversicherung
+
 Bern
 Freiburg
 Jura
@@ -746,13 +770,10 @@ Tessin
 
 6
 
-Herz- und
-thorakale Gefässchirurgie
-
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Infektiologie
 
@@ -1123,8 +1144,8 @@ Genetik
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Medizinische
 Onkologie
@@ -1495,8 +1516,8 @@ Tessin
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Oto-RhinoLaryngologie
 
@@ -1873,8 +1894,8 @@ Gesundheitswesen
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Psychiatrie und
 Psychotherapie
@@ -2246,8 +2267,8 @@ Tessin
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Anhang 2
 (Art. 3 und 5)
@@ -2684,8 +2705,8 @@ CH insgesamt
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Gastroenterologie
 
@@ -3115,8 +3136,8 @@ CH insgesamt
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Kinder- und
 Jugendmedizin
@@ -3546,8 +3567,8 @@ CH insgesamt
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Neurologie
 
@@ -3981,8 +4002,8 @@ Rehabilitation
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Plastische,
 Rekonstruktive
@@ -4418,8 +4439,8 @@ CH insgesamt
 
 832.103
 
-Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten
-der obligatorischen Krankenpflegeversicherung
+Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung. V
 
 Rheumatologie
 

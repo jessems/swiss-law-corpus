@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/471"
 title: "Ordinanza del 3 luglio 2013 che limita il numero di fornitori di prestazioni autorizzati a esercitare a carico dell'assicurazione obbligatoria delle cure medico-sanitarie (OLNF)"
 short: "OLNF"
 lang: "it"
-version: "2013-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/471/20130705/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-471-20130705-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/471/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-471-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ che limita il numero di fornitori di prestazioni autorizzati a
 esercitare a carico dell’assicurazione obbligatoria
 delle cure medico-sanitarie
 (OLNF)
-del 3 luglio 2013 (Stato 5 luglio 2013)
+del 3 luglio 2013 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoversi 1, 3 e 5 della legge federale del 18 marzo 19941
 sull’assicurazione malattie (LAMal),
 ordina:
+
 Art. 1
 
 Limitazione del numero dei medici ai sensi dell’articolo 36 LAMal e
@@ -35,7 +36,7 @@ Cantone e per il campo di specializzazione non è raggiunto.
 2 Sono escluse dalla limitazione ai sensi del capoverso 1 le persone di cui all’arti-
 
 colo 55a capoverso 2 LAMal e alle disposizioni transitorie della modifica del
-21 giugno 20132 della LAMal.
+17 giugno 20162 della LAMal.3
 Art. 2
 
 Medici che esercitano nel settore ambulatoriale degli ospedali ai
@@ -61,7 +62,10 @@ RU 2013 2255
 1
 RS 832.10
 2
-RU 2013 2065
+RU 2016 2265
+3
+Nuovo testo giusta il n. I dell’O del 22 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2267).
 
 1
 
@@ -124,8 +128,6 @@ Annuncio obbligatorio
 
 1 I Cantoni annunciano:
 
-3
-
 2
 
 a.
@@ -137,47 +139,57 @@ b.
 
 agli assicuratori:
 1. entro il termine di un mese, tutte le decisioni sulle domande d’autorizzazione in virtù della presente ordinanza,
-2. l’identità dei medici che continuano a esercitare negli istituti ai sensi
-dell’articolo 36a LAMal in virtù del capoverso 2 delle disposizioni
-transitorie relative alla modifica del 21 giugno 20133 della LAMal,
-
-RU 2013 2065
 
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-3.
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
 
 832.103
 
-se si avvalgono della competenza prevista nell’articolo 2 capoverso 1,
+2.4 l’identità dei medici che continuano a esercitare negli istituti ai sensi
+dell’articolo 36a LAMal in virtù del capoverso 2 delle disposizioni
+transitorie relative alla modifica del 17 giugno 20165 della LAMal,
+6
+3. se si avvalgono della competenza prevista nell’articolo 2 capoverso 1,
 l’identità dei medici che continuano a esercitare nel settore ambulatoriale degli ospedali in virtù del capoverso 2 delle disposizioni transitorie
-relative alla modifica del 21 giugno 2013 della LAMal.
-
+relative alla modifica del 17 giugno 2016 della LAMal.
 2 Gli istituti ai sensi dell’articolo 36a LAMal annunciano al Cantone, entro il termine di un mese, l’identità dei medici che esercitano al loro interno e qualsiasi
 modifica relativa al loro numero, al periodo di impiego e ai campi di specializzazione secondo l’allegato 1 in cui tali medici esercitano.
 3 Se il Cantone si avvale della competenza prevista nell’articolo 2 capoverso 1, gli
 
 ospedali ai sensi dell’articolo 39 LAMal gli annunciano:
-a.
-
-entro il termine di un mese dopo l’entrata in vigore del disciplinamento
+a.7 entro il termine di un mese dopo l’entrata in vigore del disciplinamento
 cantonale, l’identità dei medici che continuano a esercitare nel loro settore
 ambulatoriale in virtù del capoverso 2 delle disposizioni transitorie relative
-alla modifica del 21 giugno 2013 della LAMal, i campi di specializzazione
+alla modifica del 17 giugno 2016 della LAMal, i campi di specializzazione
 secondo l’allegato 1 in cui tali medici esercitano nonché il tasso di occupazione per il settore ambulatoriale;
-
 b.
+
+Art. 8
 
 entro il termine di un mese, qualsiasi modifica relativa al numero dei medici
 che esercitano nel settore ambulatoriale dell’ospedale, al periodo di impiego
 e ai campi di specializzazione secondo l’allegato 1 in cui tali medici esercitano nonché al tasso di occupazione per il settore ambulatoriale.
-
-Art. 8
-
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 5 luglio 2013 e vige fino al 30 giugno 2016.
+1 La presente ordinanza entra in vigore il 5 luglio 2013 e vige fino al 30 giugno
+
+2016.
+2 La durata di validità della presente ordinanza è prorogata sino al 30 giugno 2019.8
+
+4
+5
+6
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 22 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2267).
+RU 2016 2265
+Nuovo testo giusta il n. I dell’O del 22 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2267).
+Nuovo testo giusta il n. I dell’O del 22 giu. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2267).
+Introdotto dal n. I dell’O del 22 giu. 2016, in vigore dal 1° lug. 2016 (RU 2016 2267).
 
 3
 
@@ -251,8 +263,7 @@ Soletta
 9
 8
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -372,14 +383,14 @@ Ticino
 
 4
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Chirurgia
 
-Chirurgia del cuore Chirurgia oroe dei vasi toracici
+Chirurgia del cuore e Chirurgia orodei vasi toracici
 maxillo-facciale
 
 Chirurgia ortopedica e traumatologia dell’apparato
@@ -437,8 +448,7 @@ Soletta
 16
 16
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -626,8 +636,7 @@ Soletta
 10
 6
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -747,20 +756,18 @@ Ticino
 
 6
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Ematologia
 
 Endocrinologiadiabetologia
 
 Farmacologia
-clinica e
-tossicologia
-
 Gastroenterologia
+clinica e tossicologia
 
 Regione del Lemano
 Ginevra
@@ -814,8 +821,7 @@ Soletta
 7
 11
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -1001,8 +1007,7 @@ Soletta
 41
 42
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -1122,10 +1127,10 @@ Ticino
 
 8
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Medicina del
 lavoro
@@ -1190,8 +1195,7 @@ Soletta
 0
 0
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -1378,8 +1382,7 @@ Soletta
 0
 0
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -1499,10 +1502,10 @@ Ticino
 
 10
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Nefrologia
 
@@ -1564,8 +1567,7 @@ Soletta
 27
 14
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -1750,8 +1752,7 @@ Soletta
 33
 25
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -1874,7 +1875,7 @@ Ticino
 832.103
 
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
 
 Pneumologia
 
@@ -1941,8 +1942,7 @@ Soletta
 12
 9
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -2127,8 +2127,7 @@ Soletta
 4
 4
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -2251,7 +2250,7 @@ Ticino
 832.103
 
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
 
 Allegato 2
 (art. 3 e 5)
@@ -2327,8 +2326,7 @@ Soletta
 5,2
 3,1
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -2552,8 +2550,7 @@ Soletta
 9,2
 6,2
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -2699,10 +2696,10 @@ Totale Svizzera
 
 16
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Chirurgia
 pediatrica
@@ -2776,8 +2773,7 @@ Soletta
 5,8
 2,3
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -2997,8 +2993,7 @@ Soletta
 4,0
 4,3
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -3144,10 +3139,10 @@ Totale Svizzera
 
 18
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Genetica medica
 
@@ -3219,8 +3214,7 @@ Soletta
 23,7
 16,3
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -3441,8 +3435,7 @@ Soletta
 0,0
 0,0
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -3588,10 +3581,10 @@ Totale Svizzera
 
 20
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Medicina interna
 generale
@@ -3664,8 +3657,7 @@ Soletta
 0,0
 0,0
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -3883,8 +3875,7 @@ Soletta
 15,6
 5,4
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -4030,10 +4021,10 @@ Totale Svizzera
 
 22
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Oncologia
 medica
@@ -4104,8 +4095,7 @@ Soletta
 19,1
 9,7
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -4328,8 +4318,7 @@ Soletta
 6,9
 3,5
 
-Svizzera
-nord-occidentale
+Svizzera nordoccidentale
 Argovia
 Basilea Campagna
 Basilea Città
@@ -4475,10 +4464,10 @@ Totale Svizzera
 
 24
 
-832.103
-
 Limitazione del numero di fornitori di prestazioni autorizzati
-a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie
+a esercitare a carico dell’assicurazione obbligatoria delle cure medico-sanitarie. O
+
+832.103
 
 Radiologia
 
