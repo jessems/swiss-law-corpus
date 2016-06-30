@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/1520/show_as_json"
+version: "2016-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/1522/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Strassenverkehr und die Strassensignalisation
 
-Vom 22. Februar 1977 (Stand 1. Januar 2016)
+Vom 22. Februar 1977 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -58,38 +58,15 @@ beschliesst:
 - 6. \* die Ernennung der Vertrauensärzte gemäss Art. 11a und 27 Abs. 1 Bst. a und c der Verkehrszulassungsverordnung (VZV)[^9] sowie der zu Untersuchungen gemäss Art. 27 Abs. 1 Bst. b berechtigten behandelnden Ärzte im Einvernehmen mit dem Kantonsarzt;
 - 7. \* die Abgabe von Parkkarten für gehbehinderte Personen gemäss Art. 20a VRV)[^10].
 
-###### § 4a \* Vertrauensärzte, behandelnde Ärzte sowie Spezialuntersuchungsstellen
+###### § 4a \* …
 
-<sup>1</sup> Als zuständig für die verkehrsmedizinischen Untersuchungen werden ernannt:
-
-- 1. \* Für die ärztlichen Untersuchungen gemäss Art. 27 Abs. 1 Bst. b VZV[^11] die behandelnden Ärzte.
-- 2. Für die übrigen ärztlichen Untersuchungen gemäss Art. 11a und Art. 27 Abs. 1 Bst. a und c VZV die Vertrauensärzte.
-
-<sup>2</sup> Das Strassenverkehrsamt kann weitere Spezialstellen mit Untersuchungen betrauen.
-
-<sup>3</sup> Die Arztpersonen müssen über eine in der Schweiz gültige Berufsausübungsbewilligung als Arzt verfügen sowie eine vom Strassenverkehrsamt angebotene oder anerkannte Weiterbildung absolviert haben. \*
-
-<sup>3a</sup> Von der Erfüllung der Weiterbildungsvoraussetzungen für die ärztlichen Untersuchungen gemäss Art. 27 Abs. 1 Bst. b VZV kann abgesehen werden, wenn Arztpersonen gegenüber dem Strassenverkehrsamt bestätigen, dass sie über die Kenntnisse und Fähigkeiten gemäss Anhang 1[^12] verfügen. \*
-
-<sup>4</sup> Das Strassenverkehrsamt kann verlangen, dass die Ergebnisse der verkehrsmedizinischen Abklärungen dem Strassenverkehrsamt von den Arztpersonen in einer vorgegebenen elektronischen Form ausgestellt und übermittelt werden. \*
-
-###### § 4b \* Ernennungsverfahren
-
-<sup>1</sup> Ernennungsgesuche sind schriftlich mit Nachweis der gültigen Berufsausübungsbewilligung des Kantons Zug als Arzt unter Beilage einer Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde sowie einer Bestätigung der absolvierten Weiterbildung oder Selbstdeklaration an das Strassenverkehrsamt zu richten. \*
-
-<sup>2</sup> Die Ernennung ist auf fünf Jahre befristet.
-
-<sup>3</sup> Die Ernennung kann aus wichtigen Gründen widerrufen werden. Sie wird sofort hinfällig bei Wegfall der Ernennungsvoraussetzungen.
-
-<sup>4</sup> Der Rücktritt der unter § 4a genannten Personen kann jederzeit schriftlich, unter Wahrung einer Rücktrittsfrist von drei Monaten, eingereicht werden.
-
-<sup>5</sup> Das Strassenverkehrsamt führt eine Liste der behandelnden Ärzte sowie der Vertrauensärzte und publiziert diese.
+###### § 4b \* …
 
 # 2. Verkehrsanordnungen \*
 
 ###### § 5 Dauernde Verkehrsanordnungen \*
 
-<sup>1</sup> Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur Regelung des Verkehrs gemäss Art. 3 SVG[^13] werden nach Anhören der Baudirektion und der betroffenen Gemeinde an Kantonsstrassen von der Sicherheitsdirektion, an Gemeindestrassen vom zuständigen Gemeinderat erlassen. \*
+<sup>1</sup> Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur Regelung des Verkehrs gemäss Art. 3 SVG[^11] werden nach Anhören der Baudirektion und der betroffenen Gemeinde an Kantonsstrassen von der Sicherheitsdirektion, an Gemeindestrassen vom zuständigen Gemeinderat erlassen. \*
 
 <sup>2</sup> Gemeindliche Verkehrsanordnungen bedürfen der Genehmigung der Sicherheitsdirektion. \*
 
@@ -97,15 +74,15 @@ beschliesst:
 
 <sup>1</sup> Vorübergehende Verkehrsanordnungen an Kantonsstrassen werden in Absprache mit der Baudirektion von der Sicherheitsdirektion, an Gemeindestrassen vom zuständigen Gemeinderat erlassen. \*
 
-<sup>2</sup> Bei Verkehrsunfällen und anderen unvorhersehbaren Ereignissen trifft die Zuger Polizei die zur Verkehrsregelung notwendigen Anordnungen. Vorbehalten bleiben Katastrophenfälle im Sinne des Notorganisationsgesetzes[^14]. \*
+<sup>2</sup> Bei Verkehrsunfällen und anderen unvorhersehbaren Ereignissen trifft die Zuger Polizei die zur Verkehrsregelung notwendigen Anordnungen. Vorbehalten bleiben Katastrophenfälle im Sinne des Notorganisationsgesetzes[^12]. \*
 
-<sup>3</sup> Bei Bauarbeiten an Kantonsstrassen trifft die Zuger Polizei die notwendigen Verkehrsanordnungen und Umleitungen, soweit diese nicht länger als acht Tage dauern (Art. 107 Abs. 4 SSV)[^15]. \*
+<sup>3</sup> Bei Bauarbeiten an Kantonsstrassen trifft die Zuger Polizei die notwendigen Verkehrsanordnungen und Umleitungen, soweit diese nicht länger als acht Tage dauern (Art. 107 Abs. 4 SSV)[^13]. \*
 
 <sup>4</sup> Bei vorhersehbaren Umleitungen über Gemeindestrassen ist vorgängig die Zustimmung der betroffenen Gemeinde einzuholen. \*
 
 ###### § 7 Verfahren und Publikation \*
 
-<sup>1</sup> Das Verfahren richtet sich nach den Vorschriften der Signalisationsverordnung (SSV)[^16]. \*
+<sup>1</sup> Das Verfahren richtet sich nach den Vorschriften der Signalisationsverordnung (SSV)[^14]. \*
 
 <sup>2</sup> Dauernde Verkehrsanordnungen wie auch voraussehbare vorübergehende Verkehrsanordnungen sind zudem im Amtsblatt mit dem Hinweis auf die strafrechtlichen Sanktionen zu veröffentlichen. Von dieser Regelung ausgenommen sind Verkehrsanordnungen im Rahmen von Veranstaltungen gemäss § 10. \*
 
@@ -137,7 +114,7 @@ beschliesst:
 
 <sup>1</sup> Die Zuger Polizei erteilt die Bewilligung: \*
 
-- 1. \* für motor- und radsportliche Veranstaltungen gemäss Art. 52 SVG[^17] und den bundesrechtlichen Vollzugsvorschriften;
+- 1. \* für motor- und radsportliche Veranstaltungen gemäss Art. 52 SVG[^15] und den bundesrechtlichen Vollzugsvorschriften;
 - 2. \* zur Benützung der Kantonsstrassen für die übrigen Veranstaltungen, soweit Verkehrsanordnungen und Umleitungen damit verbunden sind.
 
 <sup>2</sup> Bedingen Veranstaltungen gemäss Abs. 1 die Benützung von Gemeindestrassen, ist vorgängig die Zustimmung des Gemeinderats einzuholen. \*
@@ -146,11 +123,11 @@ beschliesst:
 
 ###### § 11 Versuchsfahrten
 
-<sup>1</sup> Die Bewilligung für Versuchsfahrten gemäss Art. 53 SVG[^18] auf Kantons- und Gemeindestrassen erteilt die Zuger Polizei, auf Gemeindestrassen der Gemeinderat. \*
+<sup>1</sup> Die Bewilligung für Versuchsfahrten gemäss Art. 53 SVG[^16] auf Kantons- und Gemeindestrassen erteilt die Zuger Polizei, auf Gemeindestrassen der Gemeinderat. \*
 
 ###### § 12 Vorzeitige Erteilung des Führerausweises für Motorfahrräder
 
-<sup>1</sup> Über die Erteilung des Führerausweises für Motorfahrräder an Jugendliche vor Erreichung des 14. Altersjahres gemäss Art. 28 Abs. 2 VZV[^19] entscheidet das Strassenverkehrsamt. \*
+<sup>1</sup> Über die Erteilung des Führerausweises für Motorfahrräder an Jugendliche vor Erreichung des 14. Altersjahres gemäss Art. 28 Abs. 2 VZV[^17] entscheidet das Strassenverkehrsamt. \*
 
 ###### § 13 \* Strassenreklamen
 
@@ -159,7 +136,7 @@ beschliesst:
 - 1. \* …
 - 2. \* …
 
-<sup>2</sup> Das Bewilligungsverfahren richtet sich nach den Vorschriften des PBG[^20]. Bei dauernden Strassenreklamen im Bereich von Kantonsstrassen hat der Gemeinderat vorgängig eine Stellungnahme der kantonalen Koordinationsstelle einzuholen. \*
+<sup>2</sup> Das Bewilligungsverfahren richtet sich nach den Vorschriften des PBG[^18]. Bei dauernden Strassenreklamen im Bereich von Kantonsstrassen hat der Gemeinderat vorgängig eine Stellungnahme der kantonalen Koordinationsstelle einzuholen. \*
 
 <sup>3</sup> Über temporäre Strassenreklamen an Kantonsstrassen entscheidet der Gemeinderat in eigener Zuständigkeit. Er kann diese Befugnis an eine untere Verwaltungsstelle delegieren. \*
 
@@ -169,7 +146,7 @@ beschliesst:
 
 ###### § 14 Anordnung der Blutprobe
 
-<sup>1</sup> Die Anordnung von Untersuchungen bei Fahrunfähigkeit gemäss Art. 55 SVG[^21] obliegt nach den Vorschriften von Art. 10 ff. SKV[^22], § 52 Abs. 1 Gerichtsorganisationsgesetz (GOG)[^23], § 10 Abs. 3 Verordnung über die Staatsanwaltschaft (VO STA)[^24] sowie den Dienstvorschriften der Zuger Polizei den Polizeifunktionärinnen und -funktionären, die durch das Obergericht dazu ermächtigt sind. \*
+<sup>1</sup> Die Anordnung von Untersuchungen bei Fahrunfähigkeit gemäss Art. 55 SVG[^19] obliegt nach den Vorschriften von Art. 10 ff. SKV[^20], § 52 Abs. 1 Gerichtsorganisationsgesetz (GOG)[^21], § 10 Abs. 3 Verordnung über die Staatsanwaltschaft (VO STA)[^22] sowie den Dienstvorschriften der Zuger Polizei den Polizeifunktionärinnen und -funktionären, die durch das Obergericht dazu ermächtigt sind. \*
 
 ###### § 15 Entzug und Verweigerung von Ausweisen
 
@@ -183,7 +160,7 @@ beschliesst:
 
 ###### § 17 Anordnung von Verkehrsunterricht
 
-<sup>1</sup> Das Strassenverkehrsamt entscheidet über die Anordnung des Verkehrsunterrichtes gemäss Art. 40 VZV[^25] für Verkehrsteilnehmende, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben. \*
+<sup>1</sup> Das Strassenverkehrsamt entscheidet über die Anordnung des Verkehrsunterrichtes gemäss Art. 40 VZV[^23] für Verkehrsteilnehmende, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben. \*
 
 # 6. Strassensignalisationen
 
@@ -191,7 +168,7 @@ beschliesst:
 
 <sup>1</sup> Signale im Sinne dieser Verordnung sind:
 
-- 1. \* sämtliche in der SSV[^26] und den dazugehörenden Vorschriften des Bundes bezeichneten Strassensignale, einschliesslich Ortschaftstafeln, Wegweiser und Lichtsignale;
+- 1. \* sämtliche in der SSV[^24] und den dazugehörenden Vorschriften des Bundes bezeichneten Strassensignale, einschliesslich Ortschaftstafeln, Wegweiser und Lichtsignale;
 - 2. \* die auf den Strassen angebrachten Markierungen gemäss den Vorschriften der SSV.
 
 ###### § 19 Zuständigkeit
@@ -204,7 +181,7 @@ beschliesst:
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsanordnungen nach sich ziehen, ist gemäss Art. 107 Abs. 6 SSV[^27] die für die Anordnung solcher Massnahmen zuständige Behörde, die Zuger Polizei und die betroffene Gemeinde anzuhören. \*
+<sup>5</sup> Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsanordnungen nach sich ziehen, ist gemäss Art. 107 Abs. 6 SSV[^25] die für die Anordnung solcher Massnahmen zuständige Behörde, die Zuger Polizei und die betroffene Gemeinde anzuhören. \*
 
 ###### § 20 Aufstellen der Signale
 
@@ -216,7 +193,7 @@ beschliesst:
 
 ###### § 21 \* Verkehrsflächen in privatem Eigentum \*
 
-<sup>1</sup> Zur Signalisation auf öffentlichen Verkehrsflächen privater Eigentümer gemäss Art. 113 SSV[^28] ist der Gemeinderat zuständig. \*
+<sup>1</sup> Zur Signalisation auf öffentlichen Verkehrsflächen privater Eigentümer gemäss Art. 113 SSV[^26] ist der Gemeinderat zuständig. \*
 
 <sup>2</sup> Zur Signalisation privater Strassen privater Eigentümer sowie von Privatwegen und anderem Privatareal ist der Zivilweg zu beschreiten. \*
 
@@ -228,13 +205,13 @@ beschliesst:
 
 ###### § 22 \* Rechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (VRG)[^29]. \*
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (VRG)[^27]. \*
 
 ###### § 23 \* …
 
 ###### § 24 Einsprache \*
 
-<sup>1</sup> Einsprachen gemäss Art. 106 SSV[^30] können bei der Sicherheitsdirektion erhoben werden. \*
+<sup>1</sup> Einsprachen gemäss Art. 106 SSV[^28] können bei der Sicherheitsdirektion erhoben werden. \*
 
 <sup>2</sup> Entscheide über Einsprachen können innert 30 Tagen seit der Mitteilung an das Verwaltungsgericht weitergezogen werden.
 
@@ -242,7 +219,7 @@ beschliesst:
 
 ###### § 25
 
-<sup>1</sup> Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss Übertretungsstrafgesetz[^31] bestraft. \*
+<sup>1</sup> Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss Übertretungsstrafgesetz[^29] bestraft. \*
 
 # 9. Schlussbestimmungen
 
@@ -250,7 +227,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnungen über den Motorfahrzeug- und Fahrradverkehr und die Strassensignalisation vom 20. August 1954[^32] sowie der Regierungsratsbeschluss betreffend Verkehr mit Lastwagen, Anhängern und Traktoren an Sonn- und allgemeinen Feiertagen vom 24. Dezember 1936[^33] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnungen über den Motorfahrzeug- und Fahrradverkehr und die Strassensignalisation vom 20. August 1954[^30] sowie der Regierungsratsbeschluss betreffend Verkehr mit Lastwagen, Anhängern und Traktoren an Sonn- und allgemeinen Feiertagen vom 24. Dezember 1936[^31] aufgehoben.
 
 <sup>3</sup> Die Verordnung ist in die Gesetzessammlung aufzunehmen und im Amtsblatt zu publizieren.
 
@@ -360,7 +337,9 @@ GS 21, 13
 | 01.04.2014 | 01.01.2015 | § 22 Abs. 1 | geändert | GS 2014/007 |
 | 01.04.2014 | 01.01.2015 | § 24 | Titel geändert | GS 2014/007 |
 | 01.04.2014 | 01.01.2015 | § 24 Abs. 1 | geändert | GS 2014/007 |
+| 15.12.2015 | 01.07.2016 | § 4a | aufgehoben | GS 2015/074 |
 | 15.12.2015 | 01.01.2016 | § 4a Abs. 3a | eingefügt | GS 2015/072 |
+| 15.12.2015 | 01.07.2016 | § 4b | aufgehoben | GS 2015/074 |
 | 15.12.2015 | 01.01.2016 | § 4b Abs. 1 | geändert | GS 2015/072 |
 
 # Änderungstabelle - Nach Artikel
@@ -392,11 +371,13 @@ GS 21, 13
 | § 4 Abs. 2, 6. | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
 | § 4 Abs. 2, 7. | 01.04.2014 | 01.01.2015 | eingefügt | GS 2014/007 |
 | § 4a | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 199 |
+| § 4a | 15.12.2015 | 01.07.2016 | aufgehoben | GS 2015/074 |
 | § 4a Abs. 1, 1. | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
 | § 4a Abs. 3 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
 | § 4a Abs. 3a | 15.12.2015 | 01.01.2016 | eingefügt | GS 2015/072 |
 | § 4a Abs. 4 | 01.04.2014 | 01.01.2015 | eingefügt | GS 2014/007 |
 | § 4b | 12.07.2011 | 01.08.2011 | eingefügt | GS 31, 199 |
+| § 4b | 15.12.2015 | 01.07.2016 | aufgehoben | GS 2015/074 |
 | § 4b Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/072 |
 | Titel 2. | 01.04.2014 | 01.01.2015 | geändert | GS 2014/007 |
 | § 5 | 01.04.2014 | 01.01.2015 | Titel geändert | GS 2014/007 |
@@ -480,26 +461,24 @@ GS 21, 13
 [^8]: SR 741.622.
 [^9]: SR 741.51.
 [^10]: SR 741.11.
-[^11]: SR 741.51.
-[^12]: BGS 751.21-A1
-[^13]: SR 741.01
-[^14]: BGS 541.1
-[^15]: SR 741.21
-[^16]: SR 741.21
-[^17]: SR 741.01
-[^18]: SR 741.01
-[^19]: SR 741.51
-[^20]: BGS 721.11
-[^21]: SR 741.01
-[^22]: SR 741.013
-[^23]: BGS 161.1
-[^24]: BGS 161.3
-[^25]: SR 741.51
+[^11]: SR 741.01
+[^12]: BGS 541.1
+[^13]: SR 741.21
+[^14]: SR 741.21
+[^15]: SR 741.01
+[^16]: SR 741.01
+[^17]: SR 741.51
+[^18]: BGS 721.11
+[^19]: SR 741.01
+[^20]: SR 741.013
+[^21]: BGS 161.1
+[^22]: BGS 161.3
+[^23]: SR 741.51
+[^24]: SR 741.21
+[^25]: SR 741.21
 [^26]: SR 741.21
-[^27]: SR 741.21
+[^27]: BGS 162.1
 [^28]: SR 741.21
-[^29]: BGS 162.1
-[^30]: SR 741.21
-[^31]: BGS 312.1
-[^32]: GS 17, 139
-[^33]: GS 13, 451
+[^29]: BGS 312.1
+[^30]: GS 17, 139
+[^31]: GS 13, 451
