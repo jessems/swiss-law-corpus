@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "811.110"
 title: "Verordnung zum Gesetz über öffentliche Ruhetage und Ladenöffnung"
 lang: "de"
-version: "2008-06-29"
-source: "https://www.lexfind.ch/tolv/19599/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/19601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4537"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ gestützt auf § 10 des Gesetzes über öffentliche Ruhetage und Ladenöffnung v
 beschliesst:
 
 I. Allgemeines
-§ 1.
+§ 1
 
 Zuständigkeit
 
@@ -29,7 +29,7 @@ Zuständig für den Vollzug des Gesetzes und der Verordnung ist das
 Amt für Wirtschaft und Arbeit.
 1
 
-§ 2.
+§ 2
 
 Verkaufslokale
 
@@ -49,7 +49,7 @@ b)
 Kunstgalerien und Kunstausstellungen.
 1
 
-§ 3.
+§ 3
 
 Allgemeine Verkaufseinschränkungen
 
@@ -69,7 +69,7 @@ SG 811.100.
 Arbeitszeit / Ruhetage / Ladenschlusszeiten
 
 II. Öffentliche Ruhetage
-§ 4.
+§ 4
 
 Ausnahmebewilligungen
 
@@ -92,7 +92,7 @@ eine Beeinträchtigung der Nachbarschaft oder der weiteren Umgebung möglichst a
 1
 
 III. Zusätzliches Offenhalten von Verkaufslokalen an Werktagen
-§ 5.
+§ 5
 
 Ausnahmebewilligungen
 
@@ -101,19 +101,21 @@ werden, namentlich für:
 a)
 das Betreiben offener Verkaufsstände und Kioske;
 b)
-Anlässe und Veranstaltungen, welche der Gesundheit, der Erholung, dem Sport, der Kultur oder der Unterhaltung dienen;
+Anlässe und Veranstaltungen, welche der Gesundheit, der
+Erholung, dem Sport, der Kultur oder der Unterhaltung dienen;
 c)
 den Verkauf von Waren an Vereinsfesten und dergleichen;
 d)
-die Durchführung von Werbeveranstaltungen, Ausstellungen,
-Vorführungen und dergleichen ausserhalb der eigenen Geschäftsräume;
+die Durchführung von Werbeveranstaltungen, Ausstellungen, Vorführungen und dergleichen ausserhalb der eigenen
+Geschäftsräume;
 e)
 die Verlängerung der Öffnungszeiten eines Verkaufslokales
-beim Vorliegen besonderer Gründe, wie Abschluss eines Umbaues, Neueröffnung, Modellwechsel, Jubiläum und dergleichen.
+beim Vorliegen besonderer Gründe, wie Abschluss eines
+Umbaues, Neueröffnung, Modellwechsel, Jubiläum und dergleichen.
 1
 
 IV. Besondere Regelungen
-§ 6.
+§ 6
 
 Familienbetriebe
 
@@ -121,7 +123,7 @@ Der zulässige Zeitrahmen für Bewilligungen laut § 7 des Gesetzes
 beträgt für alle Wochentage 6.00 Uhr bis 22.00 Uhr.
 1
 
-§ 7.
+§ 7
 1
 
 Bahnhöfe
@@ -136,9 +138,10 @@ Ruhetage und Ladenöffnung: Verordnung
 
 V. Schlussbestimmungen
 
-Diese Verordnung ist zu publizieren; sie wird am 14. August 2005 wirksam. 2) Gleichzeitig wird die Verordnung zum Gesetz betreffend die
-öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussverordnung) vom
-7. Dezember 1993 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird am 14. August 2005
+wirksam. 2) Gleichzeitig wird die Verordnung zum Gesetz betreffend
+die öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussverordnung)
+vom 7. Dezember 1993 aufgehoben.
 
 2)
 
