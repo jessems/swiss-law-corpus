@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "519.400"
 title: "Verordnung über die Beglaubigungsgebühren sowie die Gebühren auf dem Gebiet der Einwohnerkontrolle und des Ausländerrechts"
 lang: "de"
-version: "2012-11-04"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/519.400/versions/2758/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/519.400/versions/3880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3609"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Beglaubigungsgebühren sowie die Gebühren auf dem Gebiet d
 
 (GVo)
 
-Vom 3. Februar 2009 (Stand 4. November 2012)
+Vom 3. Februar 2009 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Die im Bereich Bevölkerungsdienste und Migration zuständigen Stellen erheben für erbrachte Dienstleistungen und erlassene Verfügungen Gebühren gemäss den nachstehenden Ansätzen und Regelungen.
 
-<sup>2</sup> Für das Verzeigungsverfahren gemäss der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren bleibt die kantonale Gebührenverordnung für die Strafverfolgungsbehörden vorbehalten.
+<sup>2</sup> Für das polizeiliche Ermittlungsverfahren gemäss der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom 21. Dezember 2010 bleibt die kantonale Gebührenverordnung für die Strafverfolgungsbehörden vorbehalten. \*
 
 ###### § 2 Allgemeinde Verwaltungsgebühren
 
@@ -144,6 +144,7 @@ KB 07.02.2009
 | 30.10.2012 | 04.11.2012 | Erlasstitel | geändert | - |
 | 30.10.2012 | 04.11.2012 | § 2a | eingefügt | - |
 | 30.10.2012 | 04.11.2012 | § 3 Abs. 1, lit. 1. | geändert | - |
+| 28.06.2016 | 01.07.2016 | § 1 Abs. 2 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -151,6 +152,7 @@ KB 07.02.2009
 |---|---|---|---|---|
 | Erlass | 03.02.2009 | 08.02.2009 | Erstfassung | KB 07.02.2009 |
 | Erlasstitel | 30.10.2012 | 04.11.2012 | geändert | - |
+| § 1 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 2a | 30.10.2012 | 04.11.2012 | eingefügt | - |
 | § 3 Abs. 1, lit. 1. | 30.10.2012 | 04.11.2012 | geändert | - |
 
