@@ -3,198 +3,138 @@ jurisdiction: "SH"
 number: "831.300"
 title: "Gesetz über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/71673/de"
+version: "2016-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/831.300/versions/1021/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14182"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.300
 
-Gesetz
-über Ergänzungsleistungen zur AHV und IV
-vom 4. Juni 2007
+Gesetz<br>über Ergänzungsleistungen zur AHV und IV
+
+Vom 04.06.2007 (Stand 01.07.2016)
 
 Der Kantonsrat Schaffhausen,
-gestützt auf das Bundesgesetz über Ergänzungsleistungen zur
-1)
-AHV und IV vom 6. Oktober 2006 ,
-beschliesst als Gesetz:
 
-I.
+gestützt auf das Bundesgesetz über Ergänzungsleistungen zur AHV und IV vom 6. Oktober 2006[^1],
 
-Leistungen
+beschliesst:
 
-Art. 1
-Der Anspruch auf Ergänzungsleistungen für Personen mit Wohn- Grundsatz
-sitz im Kanton Schaffhausen richtet sich nach dem Bundesgesetz
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (im folgenden Bundesgesetz) und den nachfolgenden Bestimmungen.
-Art. 2
-1
-Der Regierungsrat bestimmt die maximal anrechenbare Tagesta- Begrenzung der
-Heim- und
-xe für in Heimen oder Spitälern lebende Personen.
-Spitaltaxen
-2
-Der Regierungsrat kann bei der Bemessung der maximal anrechenbaren Tagestaxe die Art des Aufenthaltes und die Pflegebedürftigkeit berücksichtigen.
-3
-Heimähnliche Situationen können den Heimen gleichgestellt werden.
-Art. 3
-1
-Bei Aufenthalt in einem Heim oder Spital werden die persönlichen Persönliche
-Auslagen höchstens bis zu 35 Prozent des Betrages für den allge- Auslagen
-meinen Lebensbedarf für Alleinstehende als Ausgabe angerechnet.
+# 1 Leistungen
 
-Amtsblatt 2007, S. 813
-Schaffhauser Rechtsbuch 1997
+###### Art. 1 Grundsatz
 
-1/2008
+<sup>1</sup> Der Anspruch auf Ergänzungsleistungen für Personen mit Wohnsitz im Kanton Schaffhausen richtet sich nach dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (im folgenden Bundesgesetz) und den nachfolgenden Bestimmungen.
 
-1
+###### Art. 2 Begrenzung der Heim- und Spitaltaxen
 
-831.300
+<sup>1</sup> Der Regierungsrat bestimmt die maximal anrechenbare Tagestaxe für in Heimen oder Spitälern lebende Personen.
 
-Gesetz über Ergänzungsleistungen zur AHV und IV
+<sup>2</sup> Der Regierungsrat kann bei der Bemessung der maximal anrechenbaren Tagestaxe die Art des Aufenthaltes und die Pflegebedürftigkeit berücksichtigen.
 
-2
-Der Regierungsrat legt die Höhe der anrechenbaren persönlichen
-Auslagen fest, wobei er Abstufungen nach der Art des Heimes oder
-Spitales vornehmen kann.
+<sup>3</sup> Heimähnliche Situationen können den Heimen gleichgestellt werden.
 
-Vermögensverzehr
+###### Art. 3 Persönliche Auslagen
 
-Krankheits- und
-Behinderungskosten
+<sup>1</sup> Bei Aufenthalt in einem Heim oder Spital werden die persönlichen Auslagen höchstens bis zu 35 Prozent des Betrages für den allgemeinen Lebensbedarf für Alleinstehende als Ausgabe angerechnet.
 
-Art. 4
-Für in Heimen oder Spitälern lebende Personen sind 10 Prozent,
-bei Altersrentnerinnen und -rentnern 20 Prozent des Reinvermögens als Einnahme anzurechnen.
+<sup>2</sup> Der Regierungsrat legt die Höhe der anrechenbaren persönlichen Auslagen fest, wobei er Abstufungen nach der Art des Heimes oder Spitales vornehmen kann.
 
-Art. 5
-1
-Der Anspruch auf Vergütung der ausgewiesenen Krankheits- und
-Behinderungskosten gemäss Art. 14 Abs. 1 des Bundesgesetzes
-besteht im Rahmen einer zweckmässigen und wirtschaftlichen
-Leistungserbringung. Der Regierungsrat regelt die Einzelheiten.
-2
-Als Höchstbeträge für Krankheits- und Behinderungskosten gelten
-die in Art. 14 Abs. 3 - 5 des Bundesgesetzes festgelegten Ansätze.
+###### Art. 4 \* Vermögensverzehr
 
-II.
+<sup>1</sup> Für in Heimen oder Spitälern lebende Personen sind 20 Prozent des Reinvermögens als Einnahme anzurechnen.
 
-AHVAusgleichskasse
+###### Art. 5 Krankheits- und Behinderungskosten
 
-Gemeindezweigstellen
+<sup>1</sup> Der Anspruch auf Vergütung der ausgewiesenen Krankheits- und Behinderungskosten gemäss Art. 14 Abs. 1 des Bundesgesetzes besteht im Rahmen einer zweckmässigen und wirtschaftlichen Leistungserbringung. Der Regierungsrat regelt die Einzelheiten.
 
-Aufsicht
+<sup>2</sup> Als Höchstbeträge für Krankheits- und Behinderungskosten gelten die in Art. 14 Abs. 3–5 des Bundesgesetzes festgelegten Ansätze.
 
-2
+# 2 Organisation
 
-Organisation
+###### Art. 6 AHV-Ausgleichskasse
 
-Art. 6
-1
-Die AHV-Ausgleichskasse des Kantons Schaffhausen führt dieses
-Gesetz als übertragene Aufgabe gemäss Art. 63 Abs. 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
-(AHVG) selbständig durch.
-2
-Sie bestimmt den erforderlichen Personalbedarf und trifft alle
-Massnahmen zur zweckmässigen und wirtschaftlichen Erfüllung
-der Aufgaben.
-Art. 7
-1
-Die Gemeindezweigstellen wirken bei der Durchführung dieses
-Gesetzes mit.
-2
-Der Regierungsrat bestimmt die Aufgaben der Gemeindezweigstellen.
-Art. 8
-Kantonale Aufsichtsbehörde ist der Regierungsrat oder das von
-ihm als zuständig bezeichnete Departement, soweit nicht die Aufsichtsbehörde des Bundes gemäss Art. 28 des Bundesgesetzes
-zuständig ist.
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die AHV-Ausgleichskasse des Kantons Schaffhausen führt dieses Gesetz als übertragene Aufgabe gemäss Art. 63 Abs. 4 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) selbständig durch.
 
-831.300
+<sup>2</sup> Sie bestimmt den erforderlichen Personalbedarf und trifft alle Massnahmen zur zweckmässigen und wirtschaftlichen Erfüllung der Aufgaben.
 
-Gesetz über Ergänzungsleistungen zur AHV und IV
+###### Art. 7 Gemeindezweigstellen
 
-Art. 9
-Betreffend Organisation, Aufsicht und Geschäftsführung gelten die Ergänzendes
-zur
-Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen Recht
-Organisation
-über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung sinngemäss.
+<sup>1</sup> Die Gemeindezweigstellen wirken bei der Durchführung dieses Gesetzes mit.
 
-III. Finanzierung
-Art. 10
-Der Kanton trägt die Kosten, soweit sie nicht vom Bund vergütet Ergänzungsleistungen
-werden.
-Art. 11
-Der Kanton überweist der AHV-Ausgleichskasse rechtzeitig die zur Geldmittel
-Auszahlung der Ergänzungsleistungen erforderlichen Mittel.
-Art. 12
-1
-Sämtliche Kosten, die der AHV-Ausgleichskasse aus der Durch- Verwaltungskosten
-führung dieses Gesetzes entstehen, werden ihr vergütet.
-2
-Der Kanton trägt diese Kosten, soweit sie nicht vom Bund vergütet werden.
-3
-Der Regierungsrat oder das von ihm bezeichnete Departement
-vereinbart mit der AHV-Ausgleichskasse die Art und Weise der Abrechnung über die Verwaltungskosten.
+<sup>2</sup> Der Regierungsrat bestimmt die Aufgaben der Gemeindezweigstellen.
 
-IV. Verfahren
-Art. 13
-Die AHV-Ausgleichskasse sorgt unter Mitwirkung der Gemeinden Information
-für eine angemessene Information der Bezugsberechtigten und der
-Bevölkerung.
-Art. 14
-Soweit dieses Gesetz keine Regelung enthält, finden die Bestim- Ergänzendes
-mungen des Bundesgesetzes sowie des Bundesgesetzes über den Recht
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG) und des
-Bundesgesetzes über die Alters- und Hinterlassenenversicherung
-(AHVG) sinngemäss Anwendung.
+###### Art. 8 Aufsicht
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Kantonale Aufsichtsbehörde ist der Regierungsrat oder das von ihm als zuständig bezeichnete Departement, soweit nicht die Aufsichtsbehörde des Bundes gemäss Art. 28 des Bundesgesetzes zuständig ist.
 
-1/2009
+###### Art. 9 Ergänzendes Recht zur Organisation
 
-3
+<sup>1</sup> Betreffend Organisation, Aufsicht und Geschäftsführung gelten die Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung sinngemäss.
 
-831.300
+# 3 Finanzierung
 
-Gesetz über Ergänzungsleistungen zur AHV und IV
+###### Art. 10 Ergänzungsleistungen
 
-Rechtsmittel
+<sup>1</sup> Der Kanton trägt die Kosten, soweit sie nicht vom Bund vergütet werden.
 
-Art. 15
-Es gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
+###### Art. 11 Geldmittel
 
-V. Schlussbestimmungen
+<sup>1</sup> Der Kanton überweist der AHV-Ausgleichskasse rechtzeitig die zur Auszahlung der Ergänzungsleistungen erforderlichen Mittel.
 
-Aufhebung
-bisherigen
-Rechts
+###### Art. 12 Verwaltungskosten
 
-Inkrafttreten
+<sup>1</sup> Sämtliche Kosten, die der AHV-Ausgleichskasse aus der Durchführung dieses Gesetzes entstehen, werden ihr vergütet.
 
-Art. 16
-Das Gesetz über Ergänzungsleistungen zur AHV und IV vom 22.
-Juni 1998 wird aufgehoben.
-Art. 17
-1
-Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft.
-2
-Es untersteht im Rahmen von Art. 4 des Gesetzes über die Einführung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton Schaffhausen
-(NFA-Gesetz) dem Referendum.
-3
-Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>2</sup> Der Kanton trägt diese Kosten, soweit sie nicht vom Bund vergütet werden.
 
-Fussnoten:
-1) Bundesblatt Nr. 41 vom 17. Oktober 2006, S. 8389 ff.
-2) Amtsblatt 2007, S. 813.
+<sup>3</sup> Der Regierungsrat oder das von ihm bezeichnete Departement vereinbart mit der AHV-Ausgleichskasse die Art und Weise der Abrechnung über die Verwaltungskosten.
 
-Vom Eidgenössischen Departement des Innern genehmigt am 16.
-Januar 2009.
+# 4 Verfahren
 
-4
+###### Art. 13 Information
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die AHV-Ausgleichskasse sorgt unter Mitwirkung der Gemeinden für eine angemessene Information der Bezugsberechtigten und der Bevölkerung.
+
+###### Art. 14 Ergänzendes Recht
+
+<sup>1</sup> Soweit dieses Gesetz keine Regelung enthält, finden die Bestimmungen des Bundesgesetzes sowie des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) und des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) sinngemäss Anwendung.
+
+###### Art. 15 Rechtsmittel
+
+<sup>1</sup> Es gelten die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
+
+# 5 Schlussbestimmungen
+
+###### Art. 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz über Ergänzungsleistungen zur AHV und IV vom 22. Juni 1998 wird aufgehoben.
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft.
+
+<sup>2</sup> Es untersteht im Rahmen von Art. 4 des Gesetzes über die Einführung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton Schaffhausen (NFA-Gesetz) dem Referendum.
+
+<sup>3</sup> Es ist im Amtsblatt zu veröffentlichen[^2][^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2007, S. 813
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.06.2007 | 01.01.2008 | Erlass | Erstfassung | Abl. 2007, S. 813 |
+| 11.01.2016 | 01.07.2016 | Art. 4 | totalrevidiert | Abl. 2016, S. 62, S. 817 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.06.2007 | 01.01.2008 | Erstfassung | Abl. 2007, S. 813 |
+| Art. 4 | 11.01.2016 | 01.07.2016 | totalrevidiert | Abl. 2016, S. 62, S. 817 |
+
+[^1]: SR 831.30.
+[^2]: Amtsblatt 2007, S. 813.
+[^3]: Vom Eidgenössischen Departement des Innern genehmigt am 16. Januar 2009.
