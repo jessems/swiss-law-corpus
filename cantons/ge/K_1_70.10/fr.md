@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174199/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/174200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -87,8 +87,8 @@ c) l'office de l’urbanisme; (10)
 d) l'office des autorisations de construire; (18)
 e) l’office du patrimoine et des sites (18);
 f) la direction générale des transports (17);(18)
-g) les transports publics genevois;(18)
-h) la gendarmerie;(18)
+g) les Transports publics genevois; (18)
+h) la police routière; (21)
 i) la Ville de Genève. (18)
 4 La commission est présidée par un représentant du service spécialisé. Selon les projets, un représentant de la direction générale de la santé ainsi qu'un ou plusieurs représentants de
 la commune concernée sont associés aux travaux de la commission. Pour le surplus, la commission s’organise librement.(12)
@@ -109,7 +109,7 @@ a) le service spécialisé;
 b) l'office des autorisations de construire;
 c) le service de la consommation et des affaires vétérinaires;
 d) l’office cantonal de la protection de la population et des affaires militaires;
-e) la gendarmerie;
+e) la police de proximité;(21)
 f) l'office cantonal de l'inspection et des relations du travail, dont les services de l'inspection du travail et du commerce. (19)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission s’organise librement. (12)
 Art. 8 Information au public
@@ -176,7 +176,7 @@ boissons, l'hébergement et le divertissement, du 28 octobre 2015, sont applicab
 2 Dans le cadre de sa mission de suivi et de contrôle des installations fixes, le service spécialisé rend notamment les décisions ordonnant un assainissement. L'élaboration et la
 réalisation des projets d'assainissement incombent au détenteur de l'installation.
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les établissements publics définis à l'article 3, alinéa 2, sont effectués par la
-gendarmerie, qui fait procéder aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.
+police routière, qui fait procéder aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
 
 Chapitre V Appareils et machines mobiles
 
@@ -288,9 +288,11 @@ vigueur
 
 17.12.2014
 28.10.2015
+15.06.2016
 
 01.01.2015
 01.01.2016
+01.07.2016
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -325,3 +327,4 @@ a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
 n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 19. n.t. : 7/3
 20. n.t. : 5°cons., 3/2, 15A/1
+21. n.t. : 6/3h, 7/3e, 15A/3
