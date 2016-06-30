@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2016-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20160510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20160510-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Eigenmittel und Risikoverteilung für Banken
 und Effektenhändler
 (Eigenmittelverordnung, ERV)
-vom 1. Juni 2012 (Stand am 10. Mai 2016)
+vom 1. Juni 2012 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis
@@ -1252,24 +1252,18 @@ b.
 
 dem Eigenmittelpuffer;
 
-c.
-
-dem antizyklischen Puffer; und
-
+c.19 dem antizyklischen Puffer;
+cbis.20 dem erweiterten antizyklischen Puffer; und
 d.
-
-den zusätzlichen Eigenmitteln.
-
 Art. 42
 
+den zusätzlichen Eigenmitteln.
 Mindesteigenmittel
 
 1 Banken müssen nach den getätigten Abzügen gemäss den Artikeln 31–40 gesamt-
 
-haft Eigenmittel in Höhe von 8,0 Prozent der gewichteten Positionen als Mindesteigenmittel halten («Gesamtkapitalquote»). Dabei müssen mindestens 4,5 Prozent der
-gewichteten Positionen in Form von hartem Kernkapital («CET1-Quote») und
-mindestens 6,0 Prozent in Form von Kernkapital («Kernkapitalquote») unterlegt
-werden.
+haft Eigenmittel in Höhe von 8,0 Prozent der gewichteten Positionen als Mindesteigenmittel halten. Dabei müssen mindestens 4,5 Prozent der gewichteten Positionen
+in Form von hartem Kernkapital und mindestens 6,0 Prozent in Form von Kernkapital unterlegt werden.21
 2 Die gewichteten Positionen setzen sich zusammen aus:
 
 a.
@@ -1303,6 +1297,24 @@ Wertanpassungen aufgrund des Gegenpartei-Kreditrisikos von Derivaten
 3 Eine Bank hat die FINMA und die Prüfgesellschaft zu informieren, sobald sie nicht
 
 mehr über die Mindesteigenmittel nach Absatz 1 verfügt.
+
+19
+20
+21
+
+18
+
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+Eigenmittelverordnung
+
+952.03
+
 4 Hält eine Bank weniger als die Mindesteigenmittel nach den Absätzen 1 und 2, so
 
 gilt dies als Nichterfüllung der Eigenmittelvorschriften im Sinne von Artikel 25
@@ -1311,15 +1323,11 @@ Art. 43
 
 Eigenmittelpuffer
 
-1 Banken müssen in Form von hartem Kernkapital dauernd einen Eigenmittelpuffer
+1 Banken sollen über die Mindesteigenmittel hinaus dauernd einen Eigenmittelpuffer
 
-von 2,5 Prozent der gewichteten Positionen halten.
-18
-
-Eigenmittelverordnung
-
-952.03
-
+bis zur Höhe der Gesamteigenmittelquote nach den Vorgaben von Anhang 8 halten.
+Vorbehalten bleiben die höheren besonderen Anforderungen an systemrelevante
+Banken nach dem 5. Titel.22
 2 Banken, deren Eigenmittelpuffer aufgrund besonderer unplanbarer Umstände wie
 
 einer Krise des internationalen oder des schweizerischen Finanzsystems die Anforderungen zeitweise unterschreitet, verletzen die Eigenmittelanforderungen nicht.
@@ -1354,32 +1362,78 @@ seine Anordnung massgebenden Kriterien nicht mehr erfüllt sind. Das Verfahren
 richtet sich nach den Absätzen 1 und 2.
 4 Artikel 43 Absätze 2 und 3 gilt für den antizyklischen Puffer sinngemäss.
 
-Art. 45
+Art. 44a23
 
-Zusätzliche Eigenmittel
+Erweiterter antizyklischer Puffer
 
-1 Banken müssen nach Vorgabe der FINMA zusätzliche Eigenmittel halten. Die
+1 Banken mit einer Bilanzsumme von mindestens 250 Milliarden Franken, deren
 
-FINMA kann einzelne Kategorien von Banken hiervon ausnehmen.
-2 Die zusätzlichen Eigenmittel sollen insbesondere die durch die Mindesteigenmittel
+gesamtes Auslandengagement mindestens 10 Milliarden Franken beträgt, oder mit
+einem gesamten Auslandengagement von mindestens 25 Milliarden Franken sind
+verpflichtet, in Form von hartem Kernkapital einen erweiterten antizyklischen Puffer
+zu halten.
+22
+23
 
-nicht oder nicht genügend unterlegten Risiken risikoorientiert erfassen und zusammen mit dem Eigenmittelpuffer nach Artikel 43 die Einhaltung der Mindesteigenmittelvorgabe auch unter ungünstigen Verhältnissen sicherstellen.
-3 Verfügt eine Bank über keine zusätzlichen Eigenmittel nach Absatz 1, so kann die
-
-FINMA besondere Massnahmen zur Beobachtung und Kontrolle der Eigenmittelund Risikolage anordnen.
-4 Die FINMA kann unter besonderen Umständen im Einzelfall weitere Eigenmittel
-
-verlangen, namentlich wenn die Mindesteigenmittel, der Eigenmittelpuffer und die
-zusätzlichen Eigenmittel im Verhältnis zu den Geschäftsaktivitäten, den eingegangenen Risiken, der Geschäftsstrategie, der Qualität des Risikomanagements oder
-zum Entwicklungsstand der verwendeten Techniken keine ausreichende Sicherheit
-gewährleisten.
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
 19
 
 952.03
-Art. 46
 
 Banken und Sparkassen
+
+2 Für solche Banken entspricht die Höhe des erweiterten antizyklischen Puffers der
+
+gewichteten durchschnittlichen Höhe der antizyklischen Puffer, die gemäss der vom
+Basler Ausschuss veröffentlichten Liste in denjenigen Mitgliedstaaten gelten, in
+denen die massgeblichen Forderungen der Bank gegenüber dem Privatsektor belegen sind, jedoch maximal 2,5 Prozent der gewichteten Positionen. Nicht als Forderungen gegenüber dem Privatsektor gelten Forderungen gegenüber Banken und der
+öffentlichen Hand.
+3 Die Gewichtung der Quoten für den jeweiligen Mitgliedstaat entspricht der gesam-
+
+ten Eigenmittelanforderung für Kreditengagements gegenüber dem Privatsektor in
+diesem Staat dividiert durch die gesamte Eigenmittelanforderung der Bank für
+Kreditengagements gegenüber dem Privatsektor.
+4 Die für den erweiterten antizyklischen Puffer massgebende Höhe für die Schweiz
+
+entspricht dem nach Artikel 44 für sämtliche Positionen angeordneten antizyklischen
+Puffer. Ein Puffer nach Artikel 44 ist auf den erweiterten antizyklischen Puffer
+anrechenbar.
+5 Ein nach Artikel 44 Absatz 3 auf bestimmte Kreditpositionen beschränkter anti-
+
+zyklischer Puffer ist für den erweiterten antizyklischen Puffer nicht zu berücksichtigen.
+6 Artikel 43 Absätze 2 und 3 gilt sinngemäss.
+
+Art. 4524
+
+Zusätzliche Eigenmittel
+
+Die FINMA kann die Banken unter besonderen Umständen im Einzelfall verpflichten, zusätzliche Eigenmittel zu halten, wenn die Mindesteigenmittel nach Artikel 42
+und der Eigenmittelpuffer nach Artikel 43 keine ausreichende Sicherheit gewährleisten namentlich im Verhältnis zu:
+a.
+
+den Geschäftsaktivitäten;
+
+b.
+
+den eingegangenen Risiken;
+
+c.
+
+der Geschäftsstrategie;
+
+d.
+
+der Qualität des Risikomanagements; oder
+
+e.
+
+dem Entwicklungsstand der verwendeten Techniken.
+
+Art. 46
 
 Höchstverschuldungsquote
 
@@ -1392,12 +1446,23 @@ Basler Mindeststandards zu einer Berichterstattung verpflichten.
 auf Stufe Finanzgruppe und auf Stufe Einzelinstitut.
 3 Die Berichterstattung erfolgt im Rahmen des Eigenmittelnachweises.
 
+24
+
+20
+
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+Eigenmittelverordnung
+
 Art. 47
+
+952.03
 
 Parallelrechnungen bei Verwendung von Modellansätzen
 
-Für Banken, die ihre erforderlichen Eigenmittel auf Basis von bewilligungspflichtigen Modellansätzen (IRB, EPE-Modellmethode19, Marktrisiko-Modellansatz oder
-AMA20) bestimmen, kann die FINMA eine parallele Berechnung der erforderlichen
+Für Banken, die ihre erforderlichen Eigenmittel auf Basis von bewilligungspflichtigen Modellansätzen (IRB, EPE-Modellmethode25, Marktrisiko-Modellansatz oder
+AMA26) bestimmen, kann die FINMA eine parallele Berechnung der erforderlichen
 Eigenmittel nach einem aus ihrer Sicht geeigneten Standardansatz verlangen.
 
 2. Kapitel: Kreditrisiken
@@ -1427,11 +1492,6 @@ Nach Risiko zu gewichtende Positionen
 und kein Abzug von den Eigenmitteln nach den Artikeln 31–40 vorgesehen ist.
 2 Als Positionen gelten dabei:
 
-19
-20
-
-20
-
 a.
 
 Forderungen einschliesslich nicht in den Aktiven erfasster Forderungen aus
@@ -1450,13 +1510,6 @@ d.
 Nettopositionen in Beteiligungstiteln und Zinsinstrumenten, die nicht im
 Handelsbuch geführt werden;
 
-Steht für: Expected-Positive-Exposure-Modellmethode.
-Steht für: Advanced Measurement Approaches.
-
-Eigenmittelverordnung
-
-952.03
-
 e.
 
 Nettopositionen in Beteiligungstiteln und Zinsinstrumenten, die im Handelsbuch geführt werden, sofern der De-Minimis-Ansatz (Art. 82 Abs. 1 Bst. a.)
@@ -1471,6 +1524,18 @@ Handelsbuch geführt werden.
 Gegenparteien aufgegliedert wird, ist mit dem höchsten der Risikogewichte zu
 gewichten, mit denen die einzelnen Gegenparteien des Verbundes gewichtet werden.
 
+25
+26
+
+Steht für: Expected-Positive-Exposure-Modellmethode.
+Steht für: Advanced Measurement Approaches.
+
+21
+
+952.03
+
+Banken und Sparkassen
+
 Art. 50
 
 Ansätze
@@ -1481,7 +1546,7 @@ desteigenmittel für Kreditrisiken nach Artikel 42 Absatz 2 Buchstabe a erfolgt 
 einem der folgenden Ansätze:
 a.
 
-dem SA-BIZ21 (Art. 63–75); oder
+dem SA-BIZ27 (Art. 63–75); oder
 
 b.
 
@@ -1503,9 +1568,6 @@ Nettoposition
 1 Die Nettopositionen werden wie folgt berechnet:
 
 physischer Bestand zuzüglich Titelforderungen aus Securities Lending abzüglich Titelverpflichtungen aus Securities Borrowing
-
-21
-
 +
 
 nicht erfüllte Kassa- und Terminkäufe (einschliesslich Financial Futures
@@ -1532,14 +1594,8 @@ Lieferverpflichtungen aus geschriebenen Calls, deltagewichtet
 +
 
 Übernahmeverpflichtungen aus geschriebenen Puts, deltagewichtet
-Steht für den sog. internationaler Standardansatz.
 
-21
-
-952.03
 ./.
-
-Banken und Sparkassen
 
 Abgabeansprüche aus Put-Käufen, deltagewichtet.
 
@@ -1549,7 +1605,18 @@ der Nettoposition abzuziehen.
 3 Positive Nettopositionen werden als Netto-Longpositionen, die absoluten Beträge
 
 von negativen Nettopositionen als Netto-Shortpositionen bezeichnet.
+
+27
+
+22
+
+Steht für den sog. internationaler Standardansatz.
+
+Eigenmittelverordnung
+
 Art. 52
+
+952.03
 
 Nettoposition für Eigenkapitalinstrumente von im Finanzbereich
 tätigen Unternehmen
@@ -1595,7 +1662,7 @@ Abgabeansprüche aus Put-Käufen, deltagewichtet.
 2 Bei direkt gehaltenen Instrumenten, die Eigenkapitalinstrumente sind oder durch
 
 welche Eigenkapitalinstrumente indirekt oder synthetisch gehalten werden, ausgenommen eigene Eigenkapitalinstrumente, ist eine Verrechnung von Long- und
-Short-Positionen in den Eigenkapitalinstrumenten nur zulässig, wenn:22
+Short-Positionen in den Eigenkapitalinstrumenten nur zulässig, wenn:28
 a.
 
 sich die Long- und die Short-Position auf dasselbe Eigenkapitalinstrument
@@ -1610,31 +1677,32 @@ Long-Position oder zumindest eine Restlaufzeit von einem Jahr hat.
 
 jeweils folgende Nettopositionen zu bestimmen und nach den Artikeln 32–34 vom
 entsprechenden Bestandteil abzuziehen:
+
+28
+
 a.
 
-22
-
-22
-
 Nettoposition der direkt oder synthetisch gehaltenen eigenen Eigenkapitalinstrumente, wobei Long- und Short-Positionen nur verrechnet werden dürfen,
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-
-Eigenmittelverordnung
-
-952.03
-
 wenn sie sich auf dasselbe Eigenkapitalinstrument beziehen und die ShortPosition kein Gegenparteirisiko aufweist.
-b.
 
-Art. 53
+b.
 
 Nettoposition der via ein Finanzinstrument wie ein Index oder eine Option
 auf einen Index indirekt gehaltenen eigenen Eigenkapitalinstrumente, wobei
 nur verrechnet werden darf, wenn sich Long- und Shortposition auf dasselbe
 Basisinstrument beziehen; ein Gegenparteirisiko der Short-Position ist zu
 unterlegen.
+
+Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
+
+23
+
+952.03
+Art. 53
+
+Banken und Sparkassen
+
 Positionen bei Ausserbilanzgeschäften
 
 1 Ausserbilanzgeschäfte sind mittels Kreditumrechnungsfaktoren in ein Kreditäqui-
@@ -1673,13 +1741,7 @@ Basler Mindeststandards.
 3 Sie stellt für Banken, die weder einen Modellansatz nach Artikel 56 noch einen
 
 Modellansatz nach Artikel 82 gewählt haben, eine konservative, vereinfachte Berechnungsmethode zur Verfügung.
-
-23
-
-952.03
 Art. 56
-
-Banken und Sparkassen
 
 Berechnungsmethoden für Derivate
 
@@ -1705,6 +1767,13 @@ Diese legt die Bewilligungsvoraussetzungen fest.
 
 chen Verrechnung nach Artikel 61, an der mehr als zwei Parteien beteiligt sind, wird
 durch die FINMA präzisiert.
+
+24
+
+Eigenmittelverordnung
+
+952.03
+
 4 Diese Berechnungsmethoden sind gültig für alle Derivate, unabhängig davon ob
 
 sie an einer Börse gehandelt oder ausserbörslich abgeschlossen werden.
@@ -1754,12 +1823,6 @@ Nettoposition nach Artikel 52.
 
 Handelsbuch geführt werden und die gleiche Risikogewichtung aufweisen, ist die
 Nettoposition nach Artikel 51 zu berechnen.
-24
-
-Eigenmittelverordnung
-
-952.03
-
 3 Bei Positionen, die nicht im Handelsbuch geführt werden, ist der physische Be-
 
 stand zum Buchwert zu berücksichtigen.
@@ -1781,6 +1844,12 @@ die gesetzliche und vertragliche Verrechnung (Netting);
 b.
 
 Garantien;
+
+25
+
+952.03
+
+Banken und Sparkassen
 
 c.
 
@@ -1836,12 +1905,6 @@ b.
 
 öffentlich-rechtliche Körperschaften;
 
-25
-
-952.03
-
-Banken und Sparkassen
-
 c.
 
 Bank für internationalen Zahlungsausgleich (BIZ), Internationaler Währungsfonds (IWF) und multilaterale Entwicklungsbanken;
@@ -1864,6 +1927,8 @@ Unternehmen.
 
 3 In folgenden Positionsklassen können keine externen Ratings verwendet werden:
 
+26
+
 a.
 
 natürliche Personen und Kleinunternehmen (Retailpositionen);
@@ -1875,6 +1940,8 @@ inländische Pfandbriefe;
 c.
 
 direkt und indirekt grundpfandgesicherte Positionen;
+
+Eigenmittelverordnung
 
 d.
 
@@ -1893,6 +1960,8 @@ g.
 übrige Positionen.
 
 Art. 64
+
+952.03
 
 Verwendung externer Ratings
 
@@ -1926,13 +1995,6 @@ Berechnung der zu gewichtenden Positionen
 1 Positionen innerhalb von Positionsklassen nach Artikel 63 Absatz 2 sind für den
 
 SA-BIZ nach Anhang 2 zu gewichten.
-
-26
-
-Eigenmittelverordnung
-
-952.03
-
 2 Positionen
 
 innerhalb der Positionsklassen nach Artikel 63 Absatz 3 Buchstaben a–e und g sind nach Anhang 3 zu gewichten.
@@ -1947,6 +2009,13 @@ Emittenten zuzuordnen und entsprechend zu gewichten.
 
 gen Unternehmen bezieht sich die Gewichtung nach den Absätzen 3 und 4 auf
 denjenigen Teil der Nettoposition nach Artikel 52, der nicht nach dem entsprechenden Abzugsverfahren (Art. 33) von den Eigenmitteln abzogen wurde.
+
+27
+
+952.03
+
+Banken und Sparkassen
+
 Art. 67
 
 Positionen in lokaler Währung gegenüber Zentralstaaten
@@ -1972,7 +2041,7 @@ derjenigen der Banken gleichwertig ist.
 kürzesten der verrechneten Positionen zugewiesen.
 3 Positionen
 
-gegenüber Banken ohne externes Rating ausser kurzfristige selbstliquidierende Akkreditive für Handelsfinanzierung dürfen kein Risikogewicht erhalten, das niedriger ist als das Risikogewicht für Positionen gegenüber ihrem Sitzstaat.23
+gegenüber Banken ohne externes Rating ausser kurzfristige selbstliquidierende Akkreditive für Handelsfinanzierung dürfen kein Risikogewicht erhalten, das niedriger ist als das Risikogewicht für Positionen gegenüber ihrem Sitzstaat.29
 
 Art. 69
 
@@ -1988,17 +2057,6 @@ nur, sofern eine regulierte zentrale Gegenpartei unmittelbar in die Transaktion
 zwischen zwei Marktteilnehmern eintritt und ein angemessenes und umfassendes
 Besicherungssystem als Grundlage für die Funktionsausübung dieser zentralen
 Gegenpartei etabliert ist.
-23
-
-Eingefügt durch Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-
-27
-
-952.03
-
-Banken und Sparkassen
-
 3 Dieses Besicherungssystem gilt insbesondere dann als angemessen und umfassend,
 
 wenn:
@@ -2019,7 +2077,18 @@ unerwartete Verluste abgesichert sind.
 
 sammenhang mit Derivaten und Repo- oder repoähnlichen Geschäften gemäss den
 Basler Mindeststandards.
+29
+
+28
+
+Eingefügt durch Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
+
+Eigenmittelverordnung
+
 Art. 70
+
+952.03
 
 Kreditrisiken und Garantieverpflichtungen gegenüber
 zentralen Gegenparteien
@@ -2061,21 +2130,26 @@ des finanzierten Objekts den Liegenschaftskategorien nach Anhang 3 zuzuordnen.
 
 sofern für diese Liegenschaften ein angemessenes und im Vergleich mit schweizerischen Wohnliegenschaften gleichwertiges Risikomanagement sichergestellt werden
 kann.
-28
-
-Eigenmittelverordnung
-
-952.03
-
 4 Verpfändete Vorsorgeguthaben und verpfändete Ansprüche auf Vorsorgeleistun-
 
-gen nach Artikel 30b des Bundesgesetzes vom 25. Juni 198224 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) sowie Artikel 4 der Verordnung vom 13. November 198525 über die steuerliche Abzugsberechtigung für
+gen nach Artikel 30b des Bundesgesetzes vom 25. Juni 198230 über die berufliche
+Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) sowie Artikel 4 der Verordnung vom 13. November 198531 über die steuerliche Abzugsberechtigung für
 Beiträge an anerkannte Vorsorgeformen werden bei der Berechnung der für die
 Risikogewichtung massgebenden Position nach Anhang 3 als Eigenmittel der Kreditnehmerin oder des Kreditnehmers berücksichtigt, sofern
 a.
 
+30
+31
+
 die Verpfändung als Zusatzdeckung zu einer grundpfandgesicherten Forderung besteht;
+SR 831.40
+SR 831.461.3
+
+29
+
+952.03
+
+Banken und Sparkassen
 
 b.
 
@@ -2088,7 +2162,7 @@ die Minimalanforderungen nach Absatz 5 erfüllt sind.
 
 5 Das Risikogewicht für grundpfandgesicherte Positionen nach Anhang 3 beträgt
 
-100 Prozent, soweit das Kreditgeschäft die Minimalanforderungen einer nach Artikel 7 Absatz 3 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200726 von der
+100 Prozent, soweit das Kreditgeschäft die Minimalanforderungen einer nach Artikel 7 Absatz 3 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200732 von der
 FINMA als Mindeststandard anerkannten Selbstregulierung nicht erfüllt. Die Minimalanforderungen haben vorzusehen:
 a.
 
@@ -2127,20 +2201,6 @@ Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten
 Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten können innerhalb der
 entsprechenden Positionsklasse für die einzelnen Geschäfte nach dem einfachen
 Ansatz, dem umfassenden Ansatz oder der EPE-Modellmethode behandelt werden.
-24
-25
-26
-
-SR 831.40
-SR 831.461.3
-SR 956.1
-
-29
-
-952.03
-
-Banken und Sparkassen
-
 Art. 76
 
 Positionen aus nicht abgewickelten Transaktionen
@@ -2151,6 +2211,17 @@ sen-, Effekten- und Warentransaktionen, bei denen aufgrund einer verspäteten od
 fehlgeschlagenen Abwicklung ein Verlustrisiko besteht (Positionen aus nicht abgewickelten Transaktionen) und die nach dem Prinzip «Lieferung gegen Zahlung»
 oder «Zahlung gegen Zahlung» über ein Zahlungs- oder Effektenabwicklungssystem
 abgewickelt werden, werden wie folgt gewichtet:
+
+32
+
+30
+
+SR 956.1
+
+952.03
+
+Eigenmittelverordnung
+
 Anzahl Bankwerktage nach
 dem vereinbarten Erfüllungsdatum
 
@@ -2180,7 +2251,9 @@ b.
 Falls fünf Bankwerktage nach dem dafür vereinbarten Erfüllungstermin die
 Gegenleistung nicht erbracht wurde, werden der gelieferte Wert und ein allfälliger positiver Wiederbeschaffungswert mit 1250 Prozent gewichtet.
 
-3 Repurchase-, Reverse-Repurchase-Agreements und Securities Lending und Borrowing werden ausschliesslich nach Artikel 75 behandelt.
+3 Repurchase-, Reverse-Repurchase-Agreements und Securities Lending und Borro-
+
+wing werden ausschliesslich nach Artikel 75 behandelt.
 
 4. Abschnitt: IRB
 Art. 77
@@ -2190,11 +2263,11 @@ Ermittlung der erforderlichen Eigenmittel für Kreditrisiken den IRB anwenden,
 haben die Wahl zwischen:
 a.
 
-dem einfachen IRB (F-IRB27); oder
+dem einfachen IRB (F-IRB33); oder
 
 b.
 
-dem fortgeschrittenen IRB (A-IRB28).
+dem fortgeschrittenen IRB (A-IRB34).
 
 2 Die FINMA präzisiert die Berechnung. Sie richtet sich dabei nach den Basler
 
@@ -2202,17 +2275,18 @@ Mindeststandards.
 3 Bei fehlender Regelung unter dem IRB gelten sinngemäss die Bestimmungen des
 
 SA-BIZ.
-27
-28
 
-30
+33
+34
 
 Steht für Foundation IRB
 Steht für Advanced IRB
 
-Eigenmittelverordnung
+31
 
 952.03
+
+Banken und Sparkassen
 
 3. Kapitel: Nicht gegenparteibezogene Risiken
 Art. 78
@@ -2276,15 +2350,14 @@ c.
 
 dem Marktrisiko-Modellansatz.
 
-31
-
-952.03
-
-Banken und Sparkassen
-
 2 Bei Verwendung mehrerer dieser Ansätze ergeben sich die Mindesteigenmittel aus
 
 der Summe der nach diesen Ansätzen berechneten Mindesteigenmittel.
+32
+
+Eigenmittelverordnung
+
+952.03
 
 2. Abschnitt: De-Minimis-Ansatz
 Art. 83
@@ -2327,20 +2400,20 @@ Devisenpositionen
 
 Die Mindesteigenmittel, die zur Unterlegung des Marktrisikos von Devisenpositionen vorliegen müssen, betragen 8 Prozent der Summe der Netto-Longpositionen
 oder der Summe der Netto-Shortpositionen. Massgebend ist der höhere Wert.
-
-32
-
-Eigenmittelverordnung
-
 Art. 87
-
-952.03
 
 Gold- und Rohstoffpositionen
 
 1 Die Mindesteigenmittel, die zur Unterlegung des Marktrisikos von Goldpositionen
 
 vorliegen müssen, betragen 8 Prozent der Nettoposition.
+
+33
+
+952.03
+
+Banken und Sparkassen
+
 2 Die Mindesteigenmittel, die zur Unterlegung des Rohstoffrisikos vorliegen müs-
 
 sen, sind nach dem Laufzeitbandverfahren oder nach dem vereinfachten Verfahren
@@ -2394,26 +2467,30 @@ institutsspezifischen Ansätzen (AMA).
 der FINMA.
 3 Die FINMA erlässt technische Ausführungsbestimmungen zu den Ansätzen.
 
-33
-
-952.03
 Art. 91
-
-Banken und Sparkassen
 
 Ertragsindikator
 
 1 Banken, die ihre Mindesteigenmittel zur Unterlegung operationeller Risiken nach
 
 dem Basisindikator- oder dem Standardansatz bestimmen, müssen dazu für die drei
+34
+
+Eigenmittelverordnung
+
+952.03
+
 vorangegangenen Jahre jeweils einen Ertragsindikator berechnen. Dieser entspricht
 der Summe der folgenden Positionen der Erfolgsrechnung:
-a.29 Brutto-Erfolg Zinsengeschäft;
+a.35 Brutto-Erfolg Zinsengeschäft;
 b.
 
 Erfolg aus dem Kommissions- und Dienstleistungsgeschäft;
 
-c.30 Erfolg aus dem Handelsgeschäft und der Fair-Value-Option;
+c.36
+
+Erfolg aus dem Handelsgeschäft und der Fair-Value-Option;
+
 d.
 
 Beteiligungsertrag aus nicht zu konsolidierenden Beteiligungen; und
@@ -2451,30 +2528,29 @@ Standardansatz
 
 1 Die Mindesteigenmittel werden wie folgt berechnet:
 
+35
+36
+
 a.
-
-29
-30
-
-34
 
 Für jedes Geschäftsfeld und für jedes der drei vorangegangenen Jahre ist ein
 Ertragsindikator zu ermitteln und mit dem Satz nach Absatz 2 zu multiplizieren.
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-
-952.03
-
-Eigenmittelverordnung
 
 b.
 
 Die resultierenden Zahlenwerte sind für jedes Jahr zu addieren. Dabei können negative Zahlenwerte aus einzelnen Geschäftsfeldern mit positiven Zahlenwerten anderer Geschäftsfelder verrechnet werden.
 
+Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
+Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
+
+35
+
+952.03
 c.
+
+Banken und Sparkassen
 
 Die Mindesteigenmittel entsprechen dem Betrag des Dreijahresdurchschnitts. Für die Bildung des Durchschnitts werden allfällige negative Summanden gleich null gesetzt.
 
@@ -2541,18 +2617,18 @@ tei oder einer Gruppe verbundener Gegenparteien 10 Prozent der nach den Artikeln
 31–40 korrigierten anrechenbaren Eigenmittel der Bank erreicht oder überschreitet.
 2 Die Banken müssen ihre Klumpenrisiken begrenzen und überwachen.
 
-35
-
-952.03
 Art. 96
-
-Banken und Sparkassen
 
 Marktrisiken
 
 Jede Bank muss für alle für ihre Tätigkeit wesentlichen Marktrisiken angemessene
 interne Beschränkungen vorsehen. In diese Beschränkungen sind Bankgebäude und
 andere Liegenschaften ebenfalls einzubeziehen.
+36
+
+Eigenmittelverordnung
+
+952.03
 
 2. Abschnitt: Obergrenzen der Klumpenrisiken
 Art. 97
@@ -2609,11 +2685,11 @@ Absatz 1 in Ausführungsbestimmungen angemessen einzuschränken.
 aggregiert der ordentlichen Obergrenze von 25 Prozent der nach den Artikeln 31–40
 korrigierten anrechenbaren Eigenmittel.
 
-36
-
-Eigenmittelverordnung
+37
 
 952.03
+
+Banken und Sparkassen
 
 3. Abschnitt:
 Meldepflichten in Zusammenhang mit den Klumpenrisiken
@@ -2669,11 +2745,11 @@ Feste Übernahmezusagen aus Emissionen
 Die emittentenspezifischen Positionen für feste Übernahmezusagen aus Emissionen
 sind wie folgt zu berechnen:
 
-37
+38
+
+Eigenmittelverordnung
 
 952.03
-
-Banken und Sparkassen
 
 a.
 
@@ -2729,11 +2805,11 @@ Gruppe verbundener Gegenparteien
 1 Die Gesamtposition gegenüber einer Gruppe verbundener Gegenparteien ergibt
 
 sich aus der Summe der Gesamtpositionen der einzelnen Gegenparteien.
-38
-
-Eigenmittelverordnung
+39
 
 952.03
+
+Banken und Sparkassen
 
 2 Zwei oder mehr natürliche oder juristische Personen gelten als Gruppe verbunde-
 
@@ -2802,11 +2878,11 @@ chend ihrer Quote angerechnet.
 demjenigen Konsorten anrechnen, dessen Bonität sie beim Kreditentscheid am
 höchsten eingestuft hat.
 
-39
+40
 
 952.03
 
-Banken und Sparkassen
+Eigenmittelverordnung
 
 Art. 111
 
@@ -2866,8 +2942,6 @@ Gesamtposition
 
 1 Die Gesamtposition einer Gegenpartei ergibt sich aus folgenden Positionen:
 
-40
-
 a.
 
 den nach Artikel 115 gewichteten Positionen unter Berücksichtigung der
@@ -2888,9 +2962,11 @@ umgerechneten
 
 Ausserbilanzgeschäften
 
-Eigenmittelverordnung
+41
 
 952.03
+
+Banken und Sparkassen
 
 d.
 
@@ -2966,11 +3042,11 @@ In Abweichung von Artikel 97 beträgt die Obergrenze für einzelne Klumpenrisike
 gegenüber Banken und Effektenhändlern, wenn es sich dabei nicht um national oder
 international als systemrelevant bezeichnete Banken oder Finanzgruppen handelt:
 
-41
+42
+
+Eigenmittelverordnung
 
 952.03
-
-Banken und Sparkassen
 
 a.
 
@@ -3039,11 +3115,11 @@ den, wenn die daraus entstandenen Konzentrationsrisiken angemessen begrenzt und
 überwacht werden. Andernfalls ist das Verfahren nach Artikel 117 Absatz 1 anzuwenden.
 5 Die Verfahren nach den Absätzen 2 und 3 dürfen nur angewendet werden, wenn
 
-die Bank in Bezug auf ihre Kreditrisikokonzentrationen, einschliesslich der reali42
-
-Eigenmittelverordnung
+die Bank in Bezug auf ihre Kreditrisikokonzentrationen, einschliesslich der reali43
 
 952.03
+
+Banken und Sparkassen
 
 sierbaren Werte aller hierfür genommenen Sicherheiten, periodische Stresstests
 durchführt.
@@ -3107,13 +3183,13 @@ Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten
 Darlehens-, Repo- und repoähnliche Geschäfte mit Effekten sind nach Artikel 118
 zu behandeln.
 
-43
+44
+
+Eigenmittelverordnung
+
+Art. 12337
 
 952.03
-
-Banken und Sparkassen
-
-Art. 12331
 
 Emittentenspezifische Gesamtposition
 
@@ -3131,14 +3207,52 @@ Grundsatz
 1 Neben den für alle Banken geltenden Anforderungen an die Eigenmittel und die
 
 Risikoverteilung nach dem 3. und dem 4. Titel dieser Verordnung gelten für systemrelevante Banken zusätzlich die besonderen Anforderungen dieses Titels.
-2 Die besonderen Anforderungen sind unter Vorbehalt von Artikel 125 sowohl auf
+2 Diese besonderen Anforderungen an die Eigenmittel sind unter Vorbehalt von
 
-Stufe Finanzgruppe als auch auf Stufe systemrelevantes Einzelinstitut zu erfüllen.
+Artikel 125 sowohl auf Stufe Finanzgruppe als auch auf Stufe der Einzelinstitute zu
+erfüllen, wenn die Einzelinstitute systemrelevante Funktionen der Finanzgruppe
+ausüben.38
+3 Die Höhe der Anforderungen wird auf oberster Stufe der Finanzgruppe bestimmt.
+
+Sie ist massgebend für die Festsetzung der erforderlichen Eigenmittel der Finanzgruppe sowie aller Einzelinstitute, welche systemrelevante Funktionen ausüben.39
+Art. 124a40
+
+International tätige und nicht international tätige systemrelevante
+Banken
+
+1 Als international tätig gelten systemrelevante Banken, die durch das «Financial
+
+Stability Board» als «Global Systemically Important Banks» bezeichnet werden.
+2 Die FINMA kann bei Wegfall der Qualifikation nach Absatz 1 systemrelevante
+
+Banken weiterhin als international tätig bezeichnen, wenn sich dies namentlich
+infolge deren starken Engagements im Ausland als notwendig erweist.
+3 Die übrigen systemrelevanten Banken gelten als nicht international tätig.
+
 Art. 125
 
 Erleichterungen für Finanzgruppe und Einzelinstitut
 
 1 Die FINMA gewährt Erleichterungen auf Stufe Einzelinstitut, wenn:
+37
+38
+39
+40
+
+Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+45
+
+952.03
+
+Banken und Sparkassen
 
 a.
 
@@ -3156,14 +3270,19 @@ Konzernstruktur oder Organisation vorschreiben.
 
 nur dann zu Erleichterungen, wenn gleichzeitig die Voraussetzungen nach Absatz 1
 erfüllt sind.
+3bis Erleichterungen werden Einzelinstituten nur gewährt, wenn deren direkter Anteil
+an den inländischen systemrelevanten Funktionen der Finanzgruppe insgesamt fünf
+Prozent nicht übersteigt oder deren Bedeutung für die Fortführung der inländischen
+systemrelevanten Funktionen der Finanzgruppe auf andere Weise gering ist.41
+3ter Die
+
+Eigenmittelanforderungen auf Stufe Einzelinstitut müssen auch unter
+Berücksichtigung der Erleichterungen mindestens den Basler Mindeststandards
+entsprechen.42
+
 4 Insbesondere folgende Erleichterungen gemäss Absatz 1 können einzeln oder in
 
 Kombination gewährt werden:
-
-31
-
-44
-
 a.
 
 Die Eigenmittelanforderungen werden für Einzelinstitute unter den Anforderungen der Finanzgruppe festgelegt. Für systemrelevante Einzelinstitute
@@ -3172,13 +3291,6 @@ müssen die Eigenmittel in jedem Fall mindestens 14 Prozent der risikogewichtete
 b.
 
 Die Beteiligungsabzüge werden reduziert.
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-
-952.03
-
-Eigenmittelverordnung
 
 c.
 
@@ -3192,6 +3304,12 @@ Die Konzernfinanzierung wird erleichtert.
 5 Die besonderen Anforderungen auf der Stufe Finanzgruppe und auf der Stufe
 
 systemrelevantes Einzelinstitut sowie die gewährten Erleichterungen sind offenzulegen durch:
+
+41
+42
+
+46
+
 a.
 
 die FINMA in den Grundzügen; und
@@ -3201,10 +3319,33 @@ b.
 die betroffene Bank oder die Finanzgruppe im Rahmen ihrer ordentlichen
 Berichterstattung unter Angabe der Kapitalquote.
 
-2. Kapitel: Anrechenbares Wandlungskapital
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+952.03
+
+Eigenmittelverordnung
+
+Art. 125a43
+
+Gesamtengagement
+
+1 Das Gesamtengagement entspricht dem Nenner der nach Vorgaben der Basler
+
+Mindeststandards berechneten Leverage Ratio. Es stellt ab auf die Werte der Rechnungslegung und erfasst Bilanz- und Ausserbilanzpositionen.
+2 Die
+
+FINMA erlässt technische Ausführungsbestimmungen nach Massgabe der
+Basler Mindeststandards.
+
+22. Kapitel:
+Wandlungskapital und Schuldinstrumente zur Verlusttragung
+bei Insolvenzmassnahmen44
 Art. 126
 
-Umschreibung und Ausgabe
+Wandlungskapital45
 
 1 Als Wandlungskapital gilt Kapital im Sinne von Artikel 11 Absatz 1 Buchstabe b
 
@@ -3228,9 +3369,97 @@ c.
 
 eine andere Konzerngesellschaft mit Genehmigung der FINMA.
 
+Art. 126a46
+
+Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen
+
+1 Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen (Bail-in-Bonds)
+
+können nur zur Erfüllung der Anforderungen als zusätzliche verlustabsorbierende
+Mittel nach dem 4. Kapitel herangezogen werden, wenn sie:
+
+43
+44
+45
+46
+
+a.
+
+in voller Höhe einbezahlt sind;
+
+b.
+
+von einer Schweizer Einheit ausgegeben werden;
+
+c.
+
+Schweizer Recht und Gerichtsstand unterliegen; die FINMA kann in begründeten Fällen Ausnahmen gewähren, wenn der Nachweis erbracht wird,
+dass eine von der FINMA angeordnete Wandlung oder Forderungsreduktion
+in den betroffenen Rechtsordnungen durchsetzbar ist;
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+47
+
+952.03
+
+Banken und Sparkassen
+
+d.
+
+von der Konzernobergesellschaft oder im Rahmen internationaler Standards
+mit Genehmigung der FINMA von einer ausschliesslich zu diesem Zweck
+errichteten Gruppengesellschaft ausgegeben werden, wenn sichergestellt ist,
+dass sie in einem Sanierungsverfahren zur Verlusttragung herangezogen
+werden können;
+
+e.
+
+gesetzlich oder vertraglich gegenüber übrigen Verpflichtungen des Emittenten oder strukturell gegenüber Verpflichtungen übriger Gruppengesellschaften nachrangig sind;
+
+f.
+
+keine Option auf vorzeitige Kündigung durch die Gläubiger enthalten;
+
+g.
+
+nicht verrechenbar oder in einer Weise besichert oder garantiert sind, welche
+die Verlusttragung im Fall von Insolvenzmassnahmen einschränkt;
+
+h.
+
+in ihren Bedingungen eine unbedingte und unwiderrufliche Klausel enthalten, wonach sich die Gläubiger mit einer allfälligen durch die Aufsichtsbehörde angeordneten Wandlung oder Forderungsreduktion in einem Sanierungsverfahren einverstanden erklären;
+
+i.
+
+keine Derivattransaktionen enthalten und unter Vorbehalt von Absicherungsgeschäften nicht mit Derivattransaktionen verbunden sind;
+
+j.
+
+weder direkt noch indirekt durch Finanzierung von der ausgebenden Bank
+oder einer ihrer Gruppengesellschaften erworben wurden;
+
+k.
+
+mit Genehmigung der FINMA ausgegeben wurden und vor Verfall nur mit
+ihrer Genehmigung zurückbezahlt werden können, wenn dadurch die quantitativen Anforderungen an die zusätzlichen verlustabsorbierenden Mittel unterschritten würden.
+
+2 Die FINMA kann Darlehen, welche die Kriterien gemäss Absatz 1 erfüllen, Bail-
+
+in-Bonds gleichstellen.
+3 Die Rückzahlung von Schuldinstrumenten nach den Absätzen 1 und 2, welche mit
+
+Genehmigung der FINMA ausgegeben wurden und vor Verfall ohne Genehmigung
+der FINMA zurückbezahlt werden sollen, ist der FINMA anzuzeigen.
 Art. 127
 
-Anrechenbarkeit
+Anrechenbarkeit von Wandlungskapital47
 
 1 Wandlungskapital kann in dem Umfang auf bestimmte Eigenmittelkomponenten
 
@@ -3246,172 +3475,258 @@ Wandlung in hartes Kernkapital der Bank.
 
 2 Die FINMA genehmigt nach Artikel 11 Absatz 4 BankG die Anrechnung nur,
 
-wenn die Bank nachweist, dass die Wirkungen gemäss BankG und seinen Ausführungsverordnungen eintreten sowie die gesellschafts- und kapitalmarktrechtlichen
-Anforderungen erfüllt sind.
-3 Das Wandlungskapital muss vor der Wandlung mindestens die Voraussetzungen
+wenn die Bank nachweist, dass die Wirkungen gemäss BankG und seinen Ausfüh-
 
-von Ergänzungskapital im Sinne von Artikel 30 dieser Verordnung erfüllen.
+47
 
-45
+48
 
-952.03
-
-Banken und Sparkassen
-
-3. Kapitel: Risikogewichtete Eigenmittelanforderungen
-Art. 128
-
-Basisanforderung
-
-Systemrelevante Banken haben mit hartem Kernkapital dauernd eine Basisanforderung von 4,5 Prozent der risikogewichteten Positionen gemäss Artikel 42 Absatz 2
-dieser Verordnung zu erfüllen.
-Art. 129
-
-Eigenmittelpuffer
-
-1 Systemrelevante Banken haben einen Eigenmittelpuffer von 8,5 Prozent der risi-
-
-kogewichteten Positionen gemäss Artikel 42 Absatz 2 zu halten.
-2 Die
-
-Anforderungen an den Eigenmittelpuffer sind mit hartem Kernkapital zu
-erfüllen. Im Umfang von höchstens 3 Prozent der risikogewichteten Positionen kann
-Wandlungskapital angerechnet werden, dessen auslösendes Ereignis eintritt, wenn
-das anrechenbare harte Kernkapital 7 Prozent der risikogewichteten Positionen
-unterschreitet.
-
-3 Der Eigenmittelpuffer muss in der Regel dauernd erfüllt werden. Er kann bei
-
-Verlusten der Bank vorübergehend unterschritten werden und ist umgehend wieder
-aufzubauen, wenn die Bank wieder in der Lage ist, Gewinne zu erwirtschaften.
-4 Die Bank muss bei Unterschreitung des Eigenmittelpuffers aufzeigen, mit welchen
-
-Massnahmen und innert welcher Frist er wieder aufgebaut wird. Die FINMA genehmigt die Frist. Wenn die Unterschreitung der Eigenmittelanforderungen nach
-Ablauf der Frist nicht beseitigt ist, kann die FINMA geeignete Massnahmen anordnen.
-Art. 130
-
-Progressive Komponente
-
-1 Systemrelevante Banken haben dauernd eine progressive Komponente zu halten.
-
-Diese bestimmt sich durch Anwendung des Progressionssatzes nach Artikel 131 auf
-die risikogewichteten Positionen gemäss Artikel 42 Absatz 2.
-2 Die progressive Komponente ist mit Wandlungskapital zu erfüllen, dessen auslö-
-
-sendes Ereignis spätestens eintritt, wenn das anrechenbare harte Kernkapital 5 Prozent der risikogewichteten Positionen unterschreitet.
-3 Die Bank kann die Anforderungen an die progressive Komponente auch mit har-
-
-tem Kernkapital erfüllen. In diesem Fall wird dieser Anteil des harten Kernkapitals
-als Ergänzungskapital angerechnet.
-Art. 131
-
-Progressionssatz
-
-1 Der für die Bestimmung der progressiven Komponente massgebliche Progressi-
-
-onssatz wird von der FINMA jährlich zum Abschluss des zweiten Quartals festgelegt und ist bis zum Beginn des folgenden Kalenderjahres umzusetzen.
-2 Der Progressionssatz wird auf der Basis der Finanzgruppe berechnet. Er ist mass-
-
-geblich für die Festsetzung der erforderlichen Eigenmittel der Finanzgruppe sowie
-aller systemrelevanten Einzelinstitute.
-46
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
 Eigenmittelverordnung
 
 952.03
 
-3 Er berechnet sich aus der Summe des Zuschlags für den Marktanteil und des Zu-
+rungsverordnungen eintreten sowie die gesellschafts- und kapitalmarktrechtlichen
+Anforderungen erfüllt sind.
+3 Das Wandlungskapital muss vor der Wandlung mindestens die Voraussetzungen
 
-schlags für die Grösse der Finanzgruppe unter Abzug der Erleichterungen für Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit der Finanzgruppe im Inund Ausland. Zuschläge und Erleichterungen werden wie folgt bestimmt:
+von Ergänzungskapital im Sinne von Artikel 30 dieser Verordnung erfüllen.
+Art. 127a48
+
+Anrechenbarkeit von Bail-in-Bonds
+
+1 Bail-in-Bonds, welche die Voraussetzungen von Artikel 126a erfüllen, können an
+
+die zusätzlichen verlustabsorbierenden Mittel nach dem 4. Kapitel in der Höhe des
+Forderungsbetrags angerechnet werden, solange sie noch eine Restlaufzeit von
+mindestens einem Jahr aufweisen. Bei einer Restlaufzeit von weniger als zwei
+Jahren kann eine Anrechnung zu 50 Prozent des Forderungsbetrags erfolgen.
+2 Die zusätzlichen verlustabsorbierenden Mittel sind zeitlich so zu staffeln, dass die
+
+Voraussetzungen an die Höhe dieser Mittel auch bei einer vorübergehenden Einschränkung der Mittelaufnahme erfüllt werden können.
+3 Soweit Ergänzungskapital in Anwendung der Bestimmungen von Artikel 30 Ab-
+
+satz 2 im Zeitraum von fünf bis einem Jahr vor der Endfälligkeit von der Anrechnung als regulatorische Eigenmittel ausgeschlossen ist, kann es im Rahmen internationaler Standards wie Bail-in-Bonds angerechnet werden, wenn sichergestellt ist,
+dass diese Instrumente vor Bail-in-Bonds verlusttragend sind.
+4 Systemrelevante
+
+Banken dürfen weder Kapitalinstrumente mit Wandlung oder
+Forderungsreduktion anderer Banken noch Bail-in-Bonds anderer schweizerischer
+oder ausländischer systemrelevanter Banken auf eigenes Risiko halten. Positionen
+im Zusammenhang mit dem Stellen von Geld- und Briefkursen als Market-Maker
+sowie kurzfristig gehaltene Positionen im Zusammenhang mit Emissionsgeschäften
+sind ausgenommen.
+
+3. Kapitel:49 Eigenmittel zur ordentlichen Weiterführung der Bank
+Art. 128
+
+Grundsatz
+
+1 Systemrelevante Banken müssen über genügend Eigenmittel verfügen, um auch
+
+bei Eintreten grösserer Verluste ihre Geschäftstätigkeit fortzusetzen.
+2 Die erforderlichen Eigenmittel bemessen sich nach:
+
+48
+49
+
 a.
 
-Der Zuschlag für den Marktanteil der Finanzgruppe beläuft sich auf 0 Prozent für einen Marktanteil von bis zu 10 Prozent in inländischen systemrelevanten Geschäften. Für jeden halben Prozentpunkt, um den der Marktanteil
-den Anteil von 10 Prozent übersteigt, steigt der Zuschlag um 0,15 Prozentpunkte. Es gilt der höhere der durchschnittlichen Marktanteile des inländischen Kreditgeschäfts und des inländischen Einlagengeschäfts auf Grundlage der statistischen Erhebungen der Schweizerischen Nationalbank zum
-Stichtag per Ende des vorangegangenen Kalenderjahres.
+der Leverage Ratio; und
 
 b.
 
-Der Zuschlag für die Grösse der Finanzgruppe beläuft sich für ein um die
-Steigerung des schweizerischen Bruttoninlandprodukts seit Inkrafttreten dieser Verordnung bereinigtes Gesamtengagement im Sinne von Artikel 135 in
-Höhe von bis zu 250 Milliarden Schweizer Franken auf 0 Prozent. Für jede
-Einheit von 25 Milliarden Schweizer Franken, um die das bereinigte Gesamtengagement den Betrag von 250 Milliarden Schweizer Franken übersteigt,
-steigt der Zuschlag um 0,06 Prozentpunkte.
+dem Anteil an den risikogewichteten Positionen («RWA-Quote»).
 
-c.32 Die Erleichterungen für Massnahmen zur Verbesserung der globalen Sanierund Liquidierbarkeit der Finanzgruppe gemäss den Bestimmungen der Artikel 65 und 66 BankV33 sind durch die FINMA nach Anhörung der Schweizerischen Nationalbank zu bemessen. Die FINMA stützt sich dazu auf die
-Wirksamkeit der Massnahmen zur Verbesserung der globalen Sanier- und
-Liquidierbarkeit der Finanzgruppe und berücksichtigt die Wechselwirkungen unter den verschiedenen Rabattgruppen. Die Erleichterungen dürfen die
-Umsetzbarkeit des Notfallplans nicht gefährden.
-4 Für den Nachweis, dass mit dem Notfallplan die Weiterführung systemrelevanter
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
-Funktionen im Fall drohender Insolvenz gemäss Artikel 9 Absatz 2 Buchstabe d
-BankG gewährleistet ist, werden keine Erleichterungen gewährt.
-5 Die FINMA kann ausländische Aufsichts- und Insolvenzbehörden zu den von der
-
-Bank vorgeschlagenen Massnahmen konsultieren und deren Beurteilung bei der
-Bewertung der Verbesserung der globalen Sanier- und Liquidierbarkeit der Finanzgruppe für die Rabattgewährung berücksichtigen.
-6 Der Progressionssatz beträgt mindestens 1 Prozent unabhängig von Zuschlägen
-
-und Erleichterungen.
-Art. 132
-
-Antizyklischer Puffer
-
-Der antizyklische Puffer gemäss Artikel 44 ist zusätzlich zu den Eigenmittelanforderungen dieses Titels zu erfüllen.
-32
-33
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-SR 952.02
-
-47
+49
 
 952.03
 
 Banken und Sparkassen
 
-4. Kapitel:
-Ungewichtete Eigenmittelanforderungen («Leverage Ratio»)
-Art. 133
+Art. 129
 
-Grundsatz
+Gesamtanforderung
 
-1 Systemrelevante
+1 Die Gesamtanforderung an die Eigenmittel ergibt sich aus einer Sockelanforderung
 
-Banken haben besondere, am Gesamtengagement gemessene
-Eigenmittelanforderungen zu erfüllen.
+zuzüglich Zuschlägen je für den Marktanteil und für die dem Gesamtengagement
+entsprechende Grösse der Bank.
+2 Die Sockelanforderung beträgt:
 
-2 Diese bestehen aus einer Basisanforderung, einem Eigenmittelpuffer und einer
-
-progressiven Komponente. Sie folgen unter Vorbehalt von Artikel 134 den Bestimmungen nach dem 3. Kapitel für die risikogewichteten Eigenmittel.
-Art. 134
-
-Berechnung
-
-Die auf dem Gesamtengagement berechneten ungewichteten Eigenmittelanforderungen betragen 24 Prozent der Prozentsätze:
 a.
 
-der Basisanforderung nach Artikel 128;
+4,5 Prozent Leverage Ratio;
 
 b.
 
-des Eigenmittelpuffers nach Artikel 129 Absätze 1 und 2; und
+12,86 Prozent RWA-Quote.
 
-c.
+3 Zur Festsetzung der Zuschläge weist die FINMA die Banken periodisch Stufen zu,
 
-des Progressionssatzes nach Artikel 131 Absatz 1.
+die deren Marktanteil und Gesamtengagement entsprechen («Buckets»). Die dafür
+massgeblichen Werte und die Zuschläge sind in Anhang 9 festgelegt. Die Zuschläge
+werden jährlich zum Abschluss des zweiten Quartals ermittelt.
+4 Der Marktanteil bestimmt sich nach dem höheren der durchschnittlichen Marktan-
 
-Art. 13534
+teile des inländischen Kreditgeschäfts und des inländischen Einlagengeschäfts auf
+der Grundlage der statistischen Erhebungen der Schweizerischen Nationalbank zum
+Stichtag per Ende des vorangegangenen Kalenderjahres.
+Art. 130
 
-Gesamtengagement
+Mindesteigenmittel und Eigenmittelpuffer
 
-1 Das Gesamtengagement entspricht dem Nenner der nach den Vorgaben des Basler
+1 Systemrelevante Banken haben dauernd Mindesteigenmittel zu halten in der Höhe
 
-Mindeststandard berechneten Leverage Ratio. Es stellt ab auf die Werte der Rechnungslegung und erfasst Bilanz- und Ausserbilanzpositionen.
-2 Die
+von:
+a.
 
-FINMA erlässt technische Ausführungsbestimmungen nach Massgabe des
-Basler Mindeststandards.
+3 Prozent Leverage Ratio;
+
+b.
+
+8 Prozent RWA-Quote.
+
+2 Sie haben darüber hinaus bis zur Höhe der Gesamtanforderung einen Eigenmittel-
+
+puffer zu halten.
+3 Der Eigenmittelpuffer soll dauernd erfüllt werden. Er kann bei Verlusten der Bank
+
+vorübergehend unterschritten werden.
+4 Die Bank muss bei Unterschreitung des Eigenmittelpuffers aufzeigen, mit welchen
+
+Massnahmen und innert welcher Frist er wieder aufgebaut wird. Die FINMA genehmigt die Frist. Sind die Eigenmittelanforderungen nach Ablauf der Frist nicht
+erfüllt, so kann die FINMA die notwendigen Massnahmen anordnen.
+Art. 131
+
+Kapitalqualität
+
+Die Eigenmittel zur Erfüllung der Anforderungen müssen mindestens folgende
+Qualität haben:
+a.
+
+50
+
+Anforderung an die Leverage Ratio:
+1. Mindesteigenmittel: hartes Kernkapital; im Umfang von maximal
+1,5 Prozent kann als zusätzliches Kernkapital in Form von Wandlungskapital zur Erfüllung der Mindesteigenmittel verwendet werden, dessen
+auslösendes Ereignis eintritt, wenn das anrechenbare harte Kernkapital
+7 Prozent bei der RWA-Quote unterschreitet (Wandlungskapital mit
+hohem Trigger),
+2. Eigenmittelpuffer: hartes Kernkapital;
+
+Eigenmittelverordnung
+
+b.
+
+952.03
+
+Anforderung an die RWA-Quote:
+1. Mindesteigenmittel: hartes Kernkapital; im Umfang von maximal
+3,5 Prozent kann als zusätzliches Kernkapital in Form von Wandlungskapital mit hohem Trigger zur Erfüllung der Mindesteigenmittel verwendet werden,
+2. Eigenmittelpuffer: hartes Kernkapital; im Umfang von maximal
+0,8 Prozent kann als zusätzliches Kernkapital in Form von Wandlungskapital mit hohem Trigger zur Erfüllung des Eigenmittelpuffers verwendet werden.
+
+Art. 131a
+
+Antizyklische Puffer
+
+Die antizyklischen Puffer gemäss den Artikeln 44 und 44a sind zusätzlich zu den
+Eigenmittelanforderungen gemessen an den risikogewichteten Positionen dieses
+Titels zu erfüllen.
+Art 131b
+
+Zusätzliche Eigenmittel
+
+Die FINMA kann unter besonderen Umständen im Einzelfall nach den Kriterien von
+Artikel 45 zusätzliche Eigenmittel verlangen oder höhere Qualitätsanforderungen
+stellen.
+
+4. Kapitel:50 Zusätzliche verlustabsorbierende Mittel
+Art. 132
+
+Zusätzliche verlustabsorbierende Mittel der international tätigen
+systemrelevanten Banken
+
+1 International tätige systemrelevante Banken nach Artikel 124a müssen dauernd
+
+zusätzliche Mittel halten, um eine allfällige Sanierung und Abwicklung nach dem
+Elften und Zwölften Abschnitt BankG sicherzustellen.
+2 Die Höhe dieser zusätzlichen Mittel entspricht der Gesamtanforderung bestehend
+
+aus den Sockelanforderungen und Zuschlägen nach Artikel 129.
+3 Die zusätzlichen Mittel sind unter Vorbehalt der Absätze 4 und 5 in Form von
+
+Bail-in-Bonds zu halten, welche die Anforderungen nach Artikel 126a erfüllen.
+4 Hält eine Bank die zusätzlichen Mittel in Form von Wandlungskapital, dessen
+
+auslösendes Ereignis eintritt, wenn das anrechenbare harte Kernkapital 5,125 Prozent bei der RWA-Quote unterschreitet (Wandlungskapital mit tiefem Trigger), so
+wird ihr dieses bis zu einer Höhe von 2 Prozent bei der Leverage Ratio und bis zu
+einer Höhe von 5,8 Prozent bei der RWA-Quote bevorzugt angerechnet. Im Ausmass dieses Wandlungskapitals wird die Anforderung gemäss Absatz 1 um den
+Faktor 0,5 reduziert.
+
+50
+
+Ursprünglich vor Art. 133. Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit
+1. Juli 2016 (AS 2016 1725).
+
+51
+
+952.03
+
+Banken und Sparkassen
+
+5 Eigenmittel, die eine Bank nicht zur Erfüllung der Anforderungen nach den Arti-
+
+keln 128–131 heranzieht, können im Rahmen internationaler Standards zur Erfüllung der Anforderungen nach diesem Kapitel angerechnet werden.
+Art. 133
+
+Rabatte
+
+1 Die FINMA bemisst die Rabatte für Massnahmen zur Verbesserung der globalen
+
+Sanier- und Liquidierbarkeit der Finanzgruppe gemäss den Artikeln 65 und 66
+BankV51 nach Anhörung der Schweizerischen Nationalbank:
+a.
+
+aufgrund der Wirksamkeit der Massnahmen zur Verbesserung der globalen
+Sanier- und Liquidierbarkeit der Finanzgruppe; und
+
+b.
+
+unter Berücksichtigung der Wechselwirkungen unter den verschiedenen
+Rabattgruppen.
+
+2 Die Höhe der zusätzlichen Mittel darf unter Berücksichtigung der Rabatte weder
+
+3 Prozent bei der Leverage Ratio noch 8,6 Prozent bei der RWA-Quote unterschreiten.
+3 Die Herabsetzung darf nicht dazu führen, dass:
+
+a.
+
+nach Berücksichtigung der Anrechnung von Wandlungskapital nach Artikel 132 Absatz 4 die internationalen Standards unterschritten werden;
+
+b.
+
+die Umsetzbarkeit des Notfallplans gefährdet wird.
+
+4 Für den Nachweis, dass mit dem Notfallplan die Weiterführung systemrelevanter
+
+Funktionen im Fall drohender Insolvenz gemäss Artikel 9 Absatz 2 Buchstabe d
+BankG gewährleistet ist, werden keine Rabatte gewährt.
+5 Die FINMA kann ausländische Aufsichts- und Insolvenzbehörden zu den von der
+
+Bank vorgeschlagenen Massnahmen konsultieren und deren Beurteilung bei der
+Bewertung der Verbesserung der globalen Sanier- und Liquidierbarkeit der Finanzgruppe für die Herabsetzung der zusätzlichen Mittel berücksichtigen.
+Art. 134 und 135
+Aufgehoben
 
 5. Kapitel: Besondere Risikoverteilungsvorschriften
 Art. 136
@@ -3421,32 +3736,29 @@ Klumpenrisiko
 1 Ein
 
 Klumpenrisiko darf höchstens 25 Prozent desjenigen harten Kernkapitals
-betragen, das nicht zur Deckung der progressiven Komponente verwendet wird.
+betragen, das nicht zur Erfüllung der Anforderungen an die zusätzlichen verlustabsorbierenden Mittel verwendet wird.52
 
 2 Die Obergrenze für ein Klumpenrisiko darf nur überschritten werden, wenn:
+51
+52
 
-34
+52
 
-48
+SR 952.02
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
 
-a.
+Eigenmittelverordnung
 
-der darüber liegende Betrag durch hartes Kernkapital gedeckt ist, welches
-nicht zur Deckung der erforderlichen Eigenmittel nach den Artikeln 128 und
-129 verlangt wird; oder
+952.03
 
+a.53 der darüber liegende Betrag durch hartes Kernkapital gedeckt ist, welches
+nicht zur Deckung der erforderlichen Eigenmittel zur ordentlichen Weiterführung der Bank verlangt wird; oder
 b.
 
 die Überschreitung einzig die Folge einer Verbindung bisher voneinander
 unabhängiger Gegenparteien oder einer Verbindung der Bank mit anderen
 Unternehmen des Finanzbereichs ist.
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-
-Eigenmittelverordnung
-
-952.03
 
 3 Werden Eigenmittel zur Deckung der Überschreitung eines Klumpenrisikos ver-
 
@@ -3457,6 +3769,7 @@ Sie ist innerhalb von zwei Jahren zu beseitigen.
 
 6. Titel: Übergangs- und Schlussbestimmungen
 1. Kapitel: Übergangsbestimmungen
+1. Abschnitt: Übergangsbestimmungen vom 1. Juni 201254
 Art. 137
 
 Eigenmittelunterlegung von Kreditrisiken,
@@ -3469,7 +3782,7 @@ Standardansatz (SA-CH) geltenden Bestimmungen gewichtet haben, können diesen
 Ansatz noch bis zum 31. Dezember 2018 anwenden, um die nach ihrem Kreditrisiko
 gewichteten Positionen (Art. 42 Abs. 2 Bst. a) zu bestimmen, ausgenommen Positionen, die direkt oder indirekt mit Wohnliegenschaften grundpfandgesichert sind.
 Sie können 75 Prozent der bilanzierten Wertberichtigungen und Rückstellungen zur
-Deckung von Positionen, für welche Eigenmittel benötigt werden, von den gewichteten Positionen abziehen, soweit diese nicht verrechnet werden.35
+Deckung von Positionen, für welche Eigenmittel benötigt werden, von den gewichteten Positionen abziehen, soweit diese nicht verrechnet werden.55
 2 Banken, die davon Gebrauch machen, bestimmen ihre gewichteten Positionen für
 
 nicht gegenparteibezogene Risiken (Art. 42 Abs. 2 Bst. b) und ihre Mindesteigenmittel für Marktrisiken (Art. 42 Abs. 2 Bst. c) ebenfalls nach bisherigem Recht.
@@ -3482,6 +3795,24 @@ von Klumpenrisiken gemäss bisherigem Recht
 
 kel 137 anwenden, können ihre Klumpenrisiken nach dem Schweizer Ansatz der
 Risikoverteilung gemäss bisherigem Recht bestimmen.
+53
+54
+55
+
+Fassung gemäss Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269). Die Berichtigung vom 10. Nov. 2015 betrifft nur den
+französischen Text (AS 2015 4297).
+
+53
+
+952.03
+
+Banken und Sparkassen
+
 2 Sie müssen jedoch ab dem 1. Januar 2013 Positionen gegenüber Banken und
 
 Effektenhändlern mit 100 Prozent gewichten und die Obergrenzen für Klumpenrisiken gegenüber Banken und Effektenhändlern gemäss Artikel 116 einhalten.
@@ -3492,19 +3823,6 @@ Derivaten und Kreditrisiken gegenüber zentralen Gegenparteien
 
 Die FINMA legt fest, ab wann die neuen Vorschriften der Basler Mindeststandards
 über börsengehandelte Derivate (Art. 56 Abs. 4) und Kreditrisiken gegenüber zentralen Gegenparteien (Art. 69 und 70) einzuhalten sind.
-
-35
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269). Die Berichtigung vom 10. Nov. 2015 betrifft nur den
-französischen Text (AS 2015 4297).
-
-49
-
-952.03
-
-Banken und Sparkassen
-
 Art. 140
 
 Anrechenbare Eigenmittel
@@ -3545,6 +3863,9 @@ Recht, das nach dieser Verordnung nicht als Ergänzungskapital gilt, kann abnehm
 3 Mit Inkrafttreten dieser Verordnung wird regulatorisches Kapital vom 1. Januar
 
 2013 bis längstens am 31. Dezember 2022 in folgende Bestandteile aufgeteilt:
+
+54
+
 a.
 
 hartes Kernkapital nach Massgabe der neuen Bestimmungen;
@@ -3561,7 +3882,11 @@ d.
 
 Ergänzungskapital nach Massgabe der neuen Bestimmungen;
 
+Eigenmittelverordnung
+
 e.
+
+952.03
 
 Tier 2 nach bisherigem Recht: gemäss Absatz 2.
 
@@ -3577,12 +3902,6 @@ punkt des Inkrafttretens dieser Verordnung erfasst und je Kategorie zusammengez�
 6 Die gemäss Absatz 5 am 1. Januar 2013 ermittelten Beträge werden jährlich um
 
 10 Prozent gekürzt, das erste Mal auf den 1. Januar 2013. Sie bilden die Obergrenze
-50
-
-Eigenmittelverordnung
-
-952.03
-
 der maximal anrechenbaren Eigenmittelbestandteile bisherigen Rechts im jeweiligen
 Jahr. Die Anrechnung erfolgt höchstens im Umfang, in dem, die Bank Kapitalinstrumente der entsprechenden Qualität ausstehend hat.
 7 Kann ein bestehendes Kapitalinstrument als Folge der zunehmenden eingeschränk-
@@ -3643,6 +3962,11 @@ c.
 d.
 
 40 Prozent des massgebenden Betrags ab 1. Januar 2016;
+55
+
+952.03
+
+Banken und Sparkassen
 
 e.
 
@@ -3653,162 +3977,198 @@ e.
 
 zum 31. Dezember 2017 beträgt der Schwellenwert 3 (Art. 35 Abs. 4)
 15 Prozent des harten Kernkapitals nach Berücksichtigung aller regulatorischen
-Anpassungen mit Ausnahme des Abzuges am Schwellenwert 3.36
-
-36
-
-Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-
-51
-
-952.03
-
-Banken und Sparkassen
+Anpassungen mit Ausnahme des Abzuges am Schwellenwert 3.56
 
 7 Neue Abzüge vom zusätzlichen Kernkapital oder vom Ergänzungskapital werden
 
 nach demselben stufenweisen Vorgehen der Absätze 1–5 eingeführt.
-Art. 143
-
-Mindesteigenmittel nach Artikel 42 Absatz 1 in den Jahren 2013
-und 2014
-
-1 Die CET1-Quote beträgt:
-
-a.
-
-3,5 Prozent im Jahr 2013;
-
-b.
-
-4,0 Prozent im Jahr 2014.
-
-2 Die Kernkapitalquote beträgt:
-
-a.
-
-4,5 Prozent im Jahr 2013;
-
-b.
-
-5,5 Prozent im Jahr 2014.
-
-Art. 144
-
-Eigenmittelpuffer nach Artikel 43 in den Jahren 2016–2018
-
-Der Eigenmittelpuffer nach Artikel 43 beträgt im Jahr:
-a.
-
-2016: 0,625 Prozent;
-
-b.
-
-2017: 1,250 Prozent;
-
-c.
-
-2018: 1,875 Prozent.
-
-Art. 145
-
-Basisanforderung für systemrelevante Banken
-
-Der Satz für die Basisanforderung nach Artikel 128 Absatz 1 beläuft sich ab dem
-1. Januar 2013 auf 3,5 Prozent und im Jahr 2014 auf 4 Prozent.
-Art. 146
-
-Eigenmittelpuffer für systemrelevante Banken
-
-Die Sätze für den Eigenmittelpuffer nach Artikel 129 Absatz 1 und für die Anrechenbarkeit des Wandlungskapitals nach Artikel 129 Absatz 2 betragen im Jahr:
-a.
-
-2013: 3,5 Prozent beziehungsweise 1 Prozent;
-
-b.
-
-2014: 4,5 Prozent beziehungsweise 1,75 Prozent;
-
-c.
-
-2015: 5,125 Prozent beziehungsweise 2,25 Prozent;
-
-d.
-
-2016: 6,25 Prozent beziehungsweise 2,625 Prozent;
-
-e.
-
-2017: 7,125 Prozent beziehungsweise 2,875 Prozent;
-
-f.
-
-2018: 7,875 Prozent beziehungsweise 3 Prozent.
-
-Art. 147
-
-Progressive Komponente
-
-1 Der Progressionssatz nach Artikel 131 beträgt im Jahr:
-
-52
-
-a.
-
-2013: 25 Prozent;
-
-b.
-
-2014: 45,8 Prozent;
-
-c.
-
-2015: 62,5 Prozent;
-
-Eigenmittelverordnung
-
-d.
-
-2016: 75 Prozent;
-
-e.
-
-2017: 85,4 Prozent;
-
-f.
-
-2018: 93,75 Prozent.
-
-952.03
-
-2 Abweichend von Artikel 130 Absatz 2 kann auf die progressive Komponente bis
-
-Ende 2017 auch Wandlungskapital angerechnet werden, dessen auslösendes Ereignis
-eintritt, wenn das anrechenbare harte Kernkapital 7 Prozent des Gesamtbetrags der
-risikogewichteten Positionen unterschreitet. Solches Wandlungskapital kann auf den
-Eigenmittelpuffer und auf die progressive Komponente insgesamt jedoch nur bis zu
-einer Höhe von 3 Prozent der risikogewichteten Positionen angerechnet werden.
+Art. 143–14757
 Art. 148
 
 Anwendbarkeit bisherigen Rechts für systemrelevante Banken
 
 Die nach bisherigem Recht gegenüber systemrelevanten Banken erlassenen Verfügungen zu besonderen Anforderungen an die Eigenmittel gelten längstens bis zum
 31. Dezember 2018 fort.
-Art. 148a37
+Art. 148a58
 
-Übergangsbestimmung zur Änderung vom 30. April 2014
+2. Abschnitt:59
+Übergangsbestimmungen zur Änderung vom 11. Mai 2016
+Art. 148b
 
-Banken müssen die Anforderungen an das Gesamtengagement nach Artikel 135
-spätestens am 1. Januar 2016 nach dem neuen Recht erfüllen.
+Kapitalqualität
+
+1 Hinsichtlich der geforderten Kapitalqualität nach Artikel 131 wird angerechnet:
+
+56
+57
+58
+
+59
+
+56
+
+a.
+
+als Ergänzungskapital geltendes Wandlungskapital mit hohem Trigger, das
+bei Inkrafttreten dieser Änderung besteht: für die Dauer seiner Laufzeit oder
+bis zum Zeitpunkt des ersten Kapitalabrufs, längstens aber bis zum 31. Dezember 2019 wie Wandlungskapital mit hohem Trigger in Form von zusätzlichem Kernkapital;
+
+b.
+
+als zusätzliches Kernkapital geltendes Wandlungskapital mit tiefem Trigger,
+das bei Inkrafttreten dieser Änderung besteht: bis zum Zeitpunkt des ersten
+Kapitalabrufs wie Wandlungskapital mit hohem Trigger in Form von zusätzlichem Kernkapital;
+
+Fassung gemäss Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
+Aufgehoben durch Ziff. I der V vom 11. Mai 2016, mit Wirkung seit 1. Juli 2016
+(AS 2016 1725).
+Eingefügt durch Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014
+(AS 2014 1269). Aufgehoben durch Ziff. I der V vom 11. Mai 2016, mit Wirkung seit
+1. Juli 2016 (AS 2016 1725).
+Eingefügt durch Ziff. I der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+Eigenmittelverordnung
+
+952.03
+
+c.
+
+Wandlungskapital, das gemäss Buchstabe a nicht mehr anrechenbar ist: bis
+zu einem Jahr vor Ablauf der Laufzeit als Mittel zur Erfüllung der Anforderungen nach den Artikeln 132 und 133;
+
+d.
+
+Wandlungskapital, das gemäss Buchstabe b nicht mehr anrechenbar ist: bis
+zum Zeitpunkt einer allfälligen Kündigung durch die Bank als Mittel zur
+Erfüllung der Anforderungen nach den Artikeln 132 und 133.
+
+2 Hinsichtlich der geforderten Kapitalqualität nach Artikel 131 wird vor dem Inkraft-
+
+treten der Änderung am 1. Juli 2016 ausgegebenes Wandlungskapital mit einem
+Trigger von 5 Prozent angerechnet:
+a.
+
+sofern es als Ergänzungskapital gilt: für die Dauer seiner Laufzeit oder bis
+zum Zeitpunkt des ersten Kapitalabrufs, längstens aber bis zum 31. Dezember 2019 wie Wandlungskapital mit hohem Trigger in Form von zusätzlichem Kernkapital;
+
+b.
+
+sofern es als zusätzliches Kernkapital gilt: bis zum Zeitpunkt des ersten
+Kapitalabrufs wie Wandlungskapital mit hohem Trigger in Form von zusätzlichem Kernkapital;
+
+c.
+
+sofern es nach den Buchstaben a und b nicht mehr anrechenbar ist: bis zu
+einem Jahr vor Ablauf der Laufzeit als Mittel zur Erfüllung der Anforderungen nach den Artikeln 132 und 133.
+
+Art. 148c
+
+Eigenmittel zur ordentlichen Weiterführung der Bank
+
+1 Mit dem Inkrafttreten der Änderung am 1. Juli 2016 beträgt die Anforderung
+
+gemäss Artikel 129 3 Prozent bei der Leverage Ratio und 10,75 Prozent bei der
+RWA-Quote. Zusätzliches Kernkapital in Form von Wandlungskapital mit hohem
+Trigger ist anrechenbar zu maximal 0,70 Prozent bei der Leverage Ratio und 2,625
+Prozent bei der RWA-Quote.
+2 Im Jahr 2017 beträgt die Anforderung gemäss Artikel 129 3,5 Prozent bei der
+
+Leverage Ratio und 12,0 Prozent bei der RWA-Quote. Zusätzliches Kernkapital in
+Form von Wandlungskapital mit hohem Trigger ist anrechenbar zu maximal
+0,9 Prozent bei der Leverage Ratio und 3 Prozent bei der RWA-Quote.
+3 Im Jahr 2018 beträgt die Anforderung gemäss Artikel 129 4,0 Prozent bei der
+
+Leverage Ratio und 12,86 Prozent bei der RWA-Quote. Zusätzliches Kernkapital in
+Form von Wandlungskapital mit hohem Trigger ist anrechenbar zu maximal
+1,1 Prozent bei der Leverage Ratio und 3,4 Prozent bei der RWA-Quote.
+4 Im Jahr 2019 sind für die Leverage Ratio die Sockelanforderung gemäss Arti-
+
+kel 129 und für die RWA-Quote die Sockelanforderung gemäss Artikel 129 sowie
+die Hälfte der Zuschläge für den Marktanteil und das Gesamtengagement zu erfüllen. Zusätzliches Kernkapital in Form von Wandlungskapital mit hohem Trigger ist
+anrechenbar zu maximal 1,3 Prozent bei der Leverage Ratio und 3,9 Prozent bei der
+RWA-Quote.
+
+57
+
+952.03
+
+Banken und Sparkassen
+
+Art. 148d
+
+Zusätzliche verlustabsorbierende Mittel
+
+1 Mit dem Inkrafttreten der Änderung am 1. Juli 2016 beträgt die Anforderung
+
+gemäss Artikel 132 1,0 Prozent bei der Leverage Ratio und 3,5 Prozent bei der
+RWA-Quote.
+2 Im Jahr 2017 beträgt die Anforderung gemäss Artikel 132 1,875 Prozent bei der
+
+Leverage Ratio und 5,84 Prozent bei der RWA-Quote zusätzlich je einen Viertel der
+Zuschläge für den Marktanteil und das Gesamtengagement.
+3 Im Jahr 2018 beträgt die Anforderung gemäss Artikel 132 2,75 Prozent bei der
+
+Leverage Ratio und 8,18 Prozent bei der RWA-Quote zusätzlich je die Hälfte der
+Zuschläge für den Marktanteil und das Gesamtengagement.
+4 Im Jahr 2019 beträgt die Anforderung gemäss Artikel 132 3,625 Prozent bei der
+
+Leverage Ratio und 10,52 Prozent bei der RWA-Quote zusätzlich je drei Viertel der
+Zuschläge für den Marktanteil und das Gesamtengagement.
+5 Vorbehalten bleibt die Reduktion der Anforderungen gemäss Absätzen 1–4 auf
+
+Grund eines Rabatts gemäss Artikel 133.
+Art. 148e
+
+Vor dem Inkrafttreten der Änderung vom 11. Mai 2016 ausgegebene
+Bail-in-Bonds
+
+1 Die FINMA genehmigt nachträglich die von nach Artikel 124a international täti-
+
+gen systemrelevanten Banken vor dem Inkrafttreten der Änderung am 1. Juli 2016
+ausgegebenen Bail-in-Bonds, wenn die Voraussetzungen gemäss Artikel 126a
+gegeben sind.
+2 Bis
+
+zum 31. Dezember 2021 können auch von einer Sonderzweckgesellschaft
+ausgegebene Bail-in-Bonds genehmigt werden.
+Art. 148f
+
+Erweiterter antizyklischer Puffer
+
+Der erweiterte antizyklische Puffer kann gemessen an den gewichteten Positionen
+maximal betragen:
+a.
+
+mit dem Inkrafttreten der Änderung am 1. Juli 2016: 0,625 Prozent;
+
+b.
+
+im Jahr 2017: 1,25 Prozent;
+
+c.
+
+im Jahr 2018: 1,875 Prozent.
 
 2. Kapitel: Schlussbestimmungen
 Art. 149
 
 Aufhebung bisherigen Rechts
 
-Die Eigenmittelverordnung vom 29. September 200638 wird aufgehoben.
+Die Eigenmittelverordnung vom 29. September 200660 wird aufgehoben.
+
+60
+
+58
+
+[AS 2006 4307, 2008 5363 Anhang Ziff. 8, 2009 6101, 2010 5429 und 2012 3539]
+
+Eigenmittelverordnung
+
 Art. 150
+
+952.03
 
 Änderung bisherigen Rechts
 
@@ -3823,24 +4183,19 @@ Kraft.
 2 Artikel 43 tritt am 1. Januar 2016 in Kraft.
 3 Das Inkrafttreten der Bestimmungen des 5. Titels steht mit Ausnahme der Arti-
 
-kel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.39
+kel 126 und 127 unter dem Vorbehalt der Genehmigung durch die Bundesversammlung.61
 
-37
-38
-39
+61
 
-Eingefügt durch Anhang 2 Ziff. 4 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-[AS 2006 4307, 2008 5363 Anhang Ziff. 8, 2009 6101, 2010 5429 und 2012 3539]
 Von der Bundesversammlung genehmigt am 18. Sept. 2012 (BBl 2012 8395).
 
-53
+59
 
 952.03
 
 Banken und Sparkassen
 
-Anhang 140
+Anhang 162
 (Art. 54 Abs. 1)
 
 Kreditumrechnungsfaktoren bei Anwendung des SA-BIZ
@@ -3893,9 +4248,9 @@ auf Beteiligungstiteln, wenn es sich um nicht zu konsolidierende Beteiligungen h
 auf Beteiligungstiteln, wenn es sich um zu konsolidierende Beteiligungen oder um Beteiligungstitel
 im Versicherungsbereich handelt
 
-40
+62
 
-54
+60
 
 1,00
 1,00
@@ -3947,13 +4302,13 @@ Reverse Repos sowie Wertpapierleihegeschäfte [§84 der Basler Mindeststandards]
 (i) der Basler Mindeststandards];
 2. Wenn die Zusage zur Bereitstellung einer ausserbilanziellen Position gegeben wird, können die Banken den niedrigeren der beiden anwendbaren Kreditumrechnungsfaktoren anwenden [§86 der Basler Mindeststandards].
 
-55
+61
 
 952.03
 
 Banken und Sparkassen
 
-Anhang 241
+Anhang 263
 (Art. 66 Abs. 1)
 
 Positionsklassen nach SA-BIZ bei Verwendung externer Ratings und deren Risikogewichtung
@@ -3988,9 +4343,9 @@ Kantone ohne Rating
 3.1
 3.2
 
-41
+63
 
-56
+62
 
 BIZ, IWF und multilaterale Entwicklungsbanken
 Multilaterale Entwicklungsbanken
@@ -4139,7 +4494,7 @@ Ziffer
 
 7
 
-57
+63
 
 Positionsklassen (SA-BIZ) mit der Möglichkeit zur Verwendung
 externer Ratings
@@ -4381,7 +4736,7 @@ nach Anhang 2 (SA-BIZ) höchstens 50 % beträgt
 Übrige nachrangige Positionen
 
 4.2
-58
+64
 
 75 %
 
@@ -4407,7 +4762,7 @@ SA-BIZ
 6.2
 6.3
 
-59
+65
 
 Überfällige Positionen
 Die um die Einzelwertberichtigungen korrigierten Positionen nach Ziffer 3.1,
@@ -4495,7 +4850,7 @@ Nein
 
 1.5
 
-60
+66
 
 Beteiligungen ausserhalb des Bank-,
 Finanz- und Versicherungsbereichs
@@ -4560,7 +4915,7 @@ Ohne Rating 8.00 %
 12.00 %
 Ohne Rating 8.00 %
 
-61
+67
 
 952.03
 
@@ -4570,11 +4925,11 @@ Anhang 6
 (Art. 150)
 
 Änderung bisherigen Rechts
-…42
+…64
 
-42
+64
 
-62
+68
 
 Die Änderung kann unter AS 2012 5441 konsultiert werden.
 
@@ -4582,12 +4937,12 @@ Die Änderung kann unter AS 2012 5441 konsultiert werden.
 
 Eigenmittelverordnung
 
-Anhang 743
+Anhang 765
 (Art. 44 Abs. 2)
 
 Antizyklischer Puffer
 
-43
+65
 
 1.
 
@@ -4601,10 +4956,232 @@ Der Puffer beträgt 2 Prozent der risikogewichteten Kreditpositionen.
 Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 693). Fassung gemäss Ziff. I
 der V vom 22. Jan. 2014, in Kraft seit 30. Juni 2014 (AS 2014 437).
 
-63
+69
 
 952.03
 
-64
+Banken und Sparkassen
+
+Anhang 866
+(Art. 43 Abs. 1)
+
+Mindesteigenmittel, Eigenmittelpuffer und
+Gesamteigenmittelquote
+(in % der risikogewichteten Positionen)
+Kategorie nach Anhang 3 BankV67
+
+1 und 2
+
+3
+
+4
+
+Mindesteigenmittel
+
+5
+
+8,0 %
+
+– davon CET1
+
+4,5 %
+
+– davon AT1
+oder besser
+
+1,5 %
+
+– davon T2
+oder besser
+
+2,0 %
+
+Eigenmittelpuffer
+
+4,8 %
+
+4,0 %
+
+3,2 %
+
+2,5 %
+
+– davon CET1
+
+3,7 %
+
+3,3 %
+
+2,9 %
+
+– davon AT1
+oder besser
+
+0,5 %
+
+0,3 %
+
+0,1 %
+
+–
+
+– davon T2
+oder besser
+
+0,6 %
+
+0,4 %
+
+0,2 %
+
+–
+
+Gesamteigenmittelquote
+
+12,8 %
+
+12,0 %
+
+11,2 %
+
+10,5 %
+
+66
+67
+
+70
+
+Eingefügt durch Ziff. II der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+SR 952.02
+
+2,5 %
+
+952.03
+
+Eigenmittelverordnung
+
+Anhang 968
+(Art. 129)
+
+Zuschläge
+1
+1.1
+
+Zuschläge für den Marktanteil
+Bei einem Marktanteil bis zu 27 Prozent
+
+Bucket
+
+Marktanteil
+
+Zuschlag LR
+
+Zuschlag RWA-Quote
+
+M1
+
+< 12 %
+
+0%
+
+0%
+
+M2
+
+< 17 %
+
+0,125 %
+
+0,36 %
+
+M3
+
+< 22 %
+
+0,25 %
+
+0,72 %
+
+M4
+
+< 27 %
+
+0,375 %
+
+1,08 %
+
+1.2
+
+Bei einem Marktanteil von 27 Prozent und mehr
+
+Je weitere 5 Prozentpunkte Marktanteil erhöht sich die Anforderung für die Leverage Ratio um 0,125 Prozentpunkte und diejenige für die RWA-Quote um 0,36 Prozentpunkte.
+
+2
+2.1
+
+Zuschläge für das Gesamtengagement
+Bei einem Gesamtengagement von bis zu
+1250 Milliarden Franken
+
+Bucket
+
+Gesamtengagement
+
+Zuschlag LR
+
+Zuschlag RWA-Quote
+
+G1
+
+< 650 Mrd. CHF
+
+0%
+
+0%
+
+G2
+
+< 850 Mrd. CHF
+
+0,125 %
+
+0,36 %
+
+G3
+
+< 1050 Mrd. CHF
+
+0,25 %
+
+0,72 %
+
+G4
+
+< 1250 Mrd. CHF
+
+0,375 %
+
+1,08 %
+
+2.2
+
+Bei einem Gesamtengagement von über
+1250 Milliarden Franken
+
+Je weitere 200 Milliarden Franken Gesamtengagement erhöht sich die Anforderung
+für die Leverage Ratio um 0,125 Prozentpunkte und diejenige für die RWA-Quote
+um 0,36 Prozentpunkte.
+
+68
+
+Eingefügt durch Ziff. II der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1725).
+
+71
+
+952.03
+
+72
 
 Banken und Sparkassen
