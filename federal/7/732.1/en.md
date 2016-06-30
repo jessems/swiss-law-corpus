@@ -4,8 +4,8 @@ sr: "732.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 lang: "en"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20090101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20090101-en-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,16 +15,14 @@ provided for information purposes only and has no legal force.
 
 Nuclear Energy Act
 (NEA)
-of 21 March 2003 (Status as on 1 January 2009)
-
-Please note: this translation does not yet include the amendments of 1.7.2016
+of 21 March 2003 (Status as on 1 July 2016)
 
 The Federal Assembly of the Swiss Confederation
-on the basis of Article 90 of the Federal Constitution1, and having considered the
-Federal Council dispatch of 28 February 20012,
+on the basis of Article 90 of the Federal Constitution1,
+and having considered the Federal Council dispatch of 28 February 20012,
 decrees:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -53,7 +51,7 @@ c.
 radioactive waste:
 1. that is generated in nuclear installations, or
 2. that has been delivered in accordance with Article 27 paragraph 1 of the
-Radiation Protection Act3 of 22 March 1991 (RadPA).
+Radiation Protection Act of 22 March 19913 (RadPA).
 
 2 The Federal Council may exclude the following from the scope of application of
 
@@ -83,7 +81,7 @@ SR 814.50
 
 732.1
 
-Energy
+Nuclear Energy
 
 3 The provisions of the Radiation Protection Act apply insofar as this Act does not
 
@@ -160,13 +158,13 @@ delivery, purchase or forwarding of nuclear goods and radioactive
 waste, regardless of where the nuclear goods and radioactive waste may
 be located,
 
-732.1
-
-Nuclear Energy
+Nuclear Energy Act
 
 2.
 3.
 l.
+
+732.1
 
 concluding such agreements if performance is the duty of a third party
 or parties,
@@ -180,7 +178,7 @@ monitoring period;
 m. reprocessing means cutting up of spent fuel elements, chemical dissolution
 of oxide fuel and separation into uranium, plutonium and fission products.
 
-Chapter 2:
+Chapter 2
 
 Principles of Nuclear Safety
 
@@ -230,15 +228,15 @@ radioactive substances should be released into the environment.
 safety of nuclear installations and nuclear materials through unauthorised acts or the
 theft of nuclear materials. If required, such measures shall be classified.
 4 The Federal Council shall stipulate which preventive and protective measures are
-
 required.
+
 3
 
 732.1
 
-Energy
+Nuclear Energy
 
-Chapter 3:
+Chapter 3
 
 Nuclear Goods
 
@@ -305,12 +303,12 @@ exemptions from the licensing obligation
 
 1 In special cases, the Federal Council or its designated authority may prohibit the
 
-import, export, transit and mediation of nuclear materials, or attach certain conditions thereto, regardless of whether a licensing obligation may exist, if such
+import, export, transit and brokerage of nuclear materials, or attach certain conditions thereto, regardless of whether a licensing obligation may exist, if such
 measures are required in the interests of the non-proliferation of nuclear arms.
 2 For the purpose of implementing international treaties, the Federal Council may
+
 rule that no licences are to be issued for certain countries or for a specified group of
 countries.
-
 4
 5
 
@@ -319,9 +317,9 @@ countries.
 SR 946.231
 SR 732.44
 
-732.1
+Nuclear Energy Act
 
-Nuclear Energy
+732.1
 
 3 The Federal Council may grant exemption from, or the easing of, licensing obliga-
 
@@ -384,26 +382,24 @@ Obligation to report and keep records
 the event of special activities and occurrences relating to the handling of nuclear
 materials which could interfere with nuclear safety or security. The Federal Council
 shall specify the activities and events concerned.
-2 The
+2 The Federal Council may impose a reporting obligation for the possession of
 
-Federal Council may impose a reporting obligation for the possession of
 nuclear materials.
 
 5
 
 732.1
 
-Energy
+Nuclear Energy
 
-3 Owners
+3 Owners of nuclear materials are obliged to monitor their inventories, maintain
 
-of nuclear materials are obliged to monitor their inventories, maintain
 detailed records thereof, and report on them to the relevant supervisory authorities
 on a periodical basis. These obligations shall also apply to any nuclear materials
 they may own that is kept abroad.
 
-Chapter 4:
-Section 1:
+Chapter 4
+Section 1
 
 Nuclear Installations
 General Licence
@@ -417,8 +413,8 @@ Licensing obligation
 licence issued by the Federal Council.
 2 No legal entitlement exists with respect to the granting of a general licence.
 3 Nuclear installations with a low hazard potential do not require a general licence.
-The Federal Council shall specify the installations concerned.
 
+The Federal Council shall specify the installations concerned.
 Art. 13
 
 Conditions governing the granting of a general licence
@@ -474,9 +470,9 @@ a.
 
 the licence holder;
 
-732.1
+Nuclear Energy Act
 
-Nuclear Energy
+732.1
 
 b.
 
@@ -498,7 +494,7 @@ the installation;
 f.
 
 and with regard to deep geological repositories:
-1. criteria which, if not fully met, lead to the exclusion of a planned disposal zone due to lack of suitability,
+1. criteria which, if not fully met, lead to the exclusion of a planned disposal zone due to lack of suitability;
 2. a provisional protection zone.
 
 2 A brief outline of the project shall include descriptions of the approximate size and
@@ -517,7 +513,7 @@ with regard to storage or disposal installations for nuclear materials or radioa
 
 for a construction licence, and may extend this deadline in certain circumstances.
 
-Section 2:
+Section 2
 
 Construction
 
@@ -558,11 +554,11 @@ a plan has been submitted for decommissioning, or a project for the monitoring p
 
 732.1
 
-Energy
+Nuclear Energy
 
 2 For installations that require a general licence, a construction licence will only be
-
 granted if:
+
 a.
 
 the applicant is in possession of a legally valid general licence;
@@ -616,7 +612,7 @@ Execution of project
 The licence holder is obliged to draw up and keep a complete set of documents
 concerning technical installations, inspections and tests that have been carried out.
 
-Section 3:
+Section 3
 
 Operation
 
@@ -647,11 +643,11 @@ c.
 
 protection of humans and the environment is ensured;
 
-732.1
-
-Nuclear Energy
+Nuclear Energy Act
 
 d.
+
+732.1
 
 the installation and planned type of operation meet the relevant nuclear safety and security requirements;
 
@@ -742,7 +738,7 @@ SR 732.44
 
 732.1
 
-Energy
+Nuclear Energy
 
 d.
 
@@ -810,14 +806,13 @@ shall regularly undergo reliability assessments.
 data concerning the health and mental ability of the subject concerned, together with
 data regarding his or her lifestyle and habits that may be of relevance to security,
 and all information may be stored in a database.
-3 Data may be passed on to the owner of the installation and to the relevant supervi-
+3 Data may be passed on to the owner of the installation and to the relevant supervisory authority.
 
-sory authority.
 10
 
-732.1
+Nuclear Energy Act
 
-Nuclear Energy
+732.1
 
 4 The Federal Council shall determine which persons shall be subject to reliability
 
@@ -831,7 +826,7 @@ Measures in extraordinary situations
 The Federal Council may order the precautionary shutdown of nuclear power plants
 in extraordinary situations.
 
-Section 4:
+Section 4
 
 Decommissioning
 
@@ -910,7 +905,7 @@ overall costs, measures taken by the operator to secure the necessary financing.
 
 732.1
 
-Energy
+Nuclear Energy
 
 Art. 28
 
@@ -930,8 +925,8 @@ represents a radiological risk and is thus no longer subject to the provisions o
 
 be liquidated with the prior consent of the Department.
 
-Chapter 5:
-Section 1:
+Chapter 5
+Section 1
 
 Radioactive Waste
 General Provisions
@@ -978,9 +973,9 @@ up to the time of transfer of the licence.
 
 12
 
-732.1
+Nuclear Energy Act
 
-Nuclear Energy
+732.1
 
 4 The company responsible for the management of radioactive waste may only be
 
@@ -1015,7 +1010,7 @@ Waste management by the Confederation
 
 a.
 
-radioactive waste that has been delivered in accordance with Article 27 paragraph 1 of the Radiation Protection Act7;
+radioactive waste that has been delivered in accordance with Article 27 paragraph 1 RadPA7;
 
 b.
 
@@ -1054,7 +1049,7 @@ SR 814.50
 
 732.1
 
-Energy
+Nuclear Energy
 
 a.
 
@@ -1108,7 +1103,7 @@ radioactive waste that has been approved by the authority designated by the Fede
 Council, and which stipulates that the exporter shall take back the consignment if
 necessary.
 
-Section 2:
+Section 2
 
 Geological Investigations
 
@@ -1133,9 +1128,9 @@ b.
 
 the granting of the licence does not conflict with any other provisions of federal legislation, in particular legislation governing environmental protection,
 
-732.1
+Nuclear Energy Act
 
-Nuclear Energy
+732.1
 
 nature conservation, protection of natural and cultural landscapes, and spatial planning.
 3 The Federal Council may waive the licensing obligation in the case of investiga-
@@ -1161,7 +1156,7 @@ the scope of geological documentation.
 
 2 The licence shall be valid for a limited period only.
 
-Section 3:
+Section 3
 
 Special Provisions for Deep Geological Repositories
 
@@ -1180,11 +1175,9 @@ b.
 
 it is possible to retrieve the radioactive waste without undue effort until closure of the repository.
 
-2 The
+2 The operating licence shall specify the definitive protection zone for the deep
 
-operating licence shall specify the definitive protection zone for the deep
 geological repository.
-
 3 It shall specify certain requirements, in particular activity limits for the waste to be
 
 stored. The emplacement of each type of waste requires a permit to be obtained
@@ -1200,6 +1193,7 @@ geological repository to take radioactive waste originating from Switzerland aga
 payment of sufficient remuneration to cover costs, as long as the waste concerned
 meets the requirements cited in the operating licence.
 2 The licence holder is obliged to keep complete records of all findings obtained up
+
 to the end of the monitoring period and of relevance to safety, together with plans of
 the deep geological repository and an inventory of radioactive waste stored therein.
 
@@ -1207,7 +1201,7 @@ the deep geological repository and an inventory of radioactive waste stored ther
 
 732.1
 
-Energy
+Nuclear Energy
 
 3 For as long as the deep geological repository remains subject to nuclear energy
 
@@ -1271,9 +1265,9 @@ authority designated by the Federal Council shall revoke the provisional protect
 zone and request the relevant land registry to delete the entry from the land register.
 16
 
-732.1
+Nuclear Energy Act
 
-Nuclear Energy
+732.1
 
 The cantonal authorities are responsible for ensuring that the structure and land use
 plan are amended accordingly.
@@ -1288,18 +1282,16 @@ Art. 41
 
 Submission and use of geological data
 
-1 Raw
+1 Raw data and findings obtained from geological investigations and during the
 
-data and findings obtained from geological investigations and during the
 construction of a deep geological repository shall be submitted to the Confederation
 on request free of charge.
-
 2 The Federal Council shall regulate access to and use of this data, and in so doing
 
 shall protect the interests of the owners of the data.
 
-Chapter 6:
-Section 1:
+Chapter 6
+Section 1
 
 Procedures and Supervision
 General Licence
@@ -1316,9 +1308,8 @@ Art. 43
 
 Expert reports and advisory opinions
 
-1 The
+1 The Federal Office shall obtain the necessary expert reports on the following
 
-Federal Office shall obtain the necessary expert reports on the following
 aspects:
 a.
 
@@ -1333,9 +1324,7 @@ disposal of radioactive waste.
 comment on the application and expert reports within three months. Other deadlines
 may apply for the associated environmental impact report. The Federal Office may
 extend the deadline if the situation requires.
-3 The
-
-conciliation procedure within the Federal Administration is based on the
+3 The conciliation procedure within the Federal Administration is based on the
 provisions of Article 62b of the Federal Act of 21 March 19978 on the Organisation
 of the Government and the Administration.
 
@@ -1348,7 +1337,7 @@ SR 172.010
 732.1
 Art. 44
 
-Energy
+Nuclear Energy
 
 Involvement of the canton in which the installation is to be located
 
@@ -1376,10 +1365,11 @@ Objections and appeals
 
 writing to the Federal Office within three months of publication. The Federal Council may extend the deadline by a maximum of three months upon receipt of a justified application. There are no costs associated with objections, nor is there any
 entitlement to compensation of parties.
-2 Anyone classified as party in accordance with the provisions of the Federal Admin-
+2 Anyone classified as party in accordance with the provisions of the Federal Ad-
 
-istrative Procedure Act of 20 December 19689 (APA) may file an appeal with the
-Federal Office within three months of publication. Communes may seek to safeguard their interests by lodging an appeal. Otherwise the provisions of the APA
+ministrative Procedure Act of 20 December 19689 (APA) may file an appeal with
+the Federal Office within three months of publication. Communes may seek to
+safeguard their interests by lodging an appeal. Otherwise the provisions of the APA
 apply.
 3 Parties resident abroad must provide an address in Switzerland for notification
 
@@ -1406,11 +1396,11 @@ of the Government and the Administration.
 SR 172.021
 SR 172.010
 
-732.1
-
-Nuclear Energy
+Nuclear Energy Act
 
 Art. 48
+
+732.1
 
 Ruling on applications
 
@@ -1426,7 +1416,7 @@ Assembly may have attached to it, and to re-submit its decision to the Federal A
 
 are subject to optional referendum.
 
-Section 2:
+Section 2
 Construction Licences for Nuclear Installations and Licences for
 Geological Investigations
 Art. 49
@@ -1447,10 +1437,12 @@ into account, insofar as this does not unduly compromise the project.
 
 it grants a licence. If the canton should reject the application, but the Department
 nonetheless issues the licence, the canton shall be entitled to file an appeal.
-5 A nuclear installation also encompasses all exploitation and installation sites asso-
+5A
 
-ciated with its construction and operation. Geological investigations and deep geological repositories also include sites for the use or storage of excavated, extracted
-and demolition material that are directly related to the project in spatial and functional respects.
+nuclear installation also encompasses all exploitation and installation sites
+associated with its construction and operation. Geological investigations and deep
+geological repositories also include sites for the use or storage of excavated, extracted and demolition material that are directly related to the project in spatial and
+functional respects.
 Art. 50
 
 Application procedure
@@ -1469,7 +1461,7 @@ SR 711
 
 732.1
 
-Energy
+Nuclear Energy
 
 Art. 51
 
@@ -1513,7 +1505,9 @@ Consultation, publication and public inspection
 
 authorities concerned and request them to submit an advisory opinion within three
 months. The Federal Office may extend the deadline in certain justified circumstances.
-2 The application shall be published in the official gazette of each canton and commune concerned, as well as in the Swiss Federal Gazette, and made available for
+2 The application shall be published in the official gazette of each canton and com-
+
+mune concerned, as well as in the Swiss Federal Gazette, and made available for
 public inspection for a period of 30 days.
 3 Upon publication of the notice of public inspection, the compulsory purchase order
 
@@ -1525,13 +1519,7 @@ Personal notification
 In accordance with Article 31 of the CPA14, the applicant shall personally notify the
 person or persons entitled to compensation of the rights subject to compulsory
 purchase, no later than the notice of public inspection of the application.
-Art. 55
 
-Objections
-
-1 Anyone deemed to be party in accordance with the provisions of the APA15 or
-
-CPA16 may file an objection with the Federal Office during the public notification
 13
 14
 
@@ -1540,15 +1528,22 @@ CPA16 may file an objection with the Federal Office during the public notificati
 SR 711
 SR 711
 
+Nuclear Energy Act
+
+Art. 55
+
 732.1
 
-Nuclear Energy
+Objections
 
+1 Anyone deemed to be party in accordance with the provisions of the APA15 or
+
+CPA16 may file an objection with the Federal Office during the public notification
 period. Persons who do not file an objection are excluded from any future proceedings.
 2 Likewise, all objections to compulsory purchase and any claims for compensation
 
 or payment in kind must be filed within the public inspection period. Any subsequent objections and claims may be filed with the Federal Office in accordance with
-Articles 39-41 of the CPA.
+Articles 39–41 of the CPA.
 3 The communes concerned may seek to safeguard their interests by filing an objec-
 
 tion
@@ -1586,14 +1581,7 @@ occupancy on the basis of an enforceable licence ruling. For this purpose it sha
 assumed that the expropriator would suffer significant disadvantages if premature
 occupancy were to be denied. Otherwise the provisions of Article 76 of the CPA
 apply.
-Art. 59
 
-Claims associated with compulsory purchase rights based on the
-protection zone
-
-1 In the event that any restrictions on the use of property should arise in association
-
-with the definition of the protection zone that would be equivalent to compulsory
 15
 16
 17
@@ -1607,9 +1595,16 @@ SR 711
 21
 
 732.1
+Art. 59
 
-Energy
+Nuclear Energy
 
+Claims associated with compulsory purchase rights based on the
+protection zone
+
+1 In the event that any restrictions on the use of property should arise in association
+
+with the definition of the protection zone that would be equivalent to compulsory
 purchase, these shall be compensated in full. The circumstances at the time at which
 the property restrictions came into effect apply for the purpose of assessing the
 amount of compensation to be paid.
@@ -1644,7 +1639,7 @@ geological investigations is granted, the Department may designate an interim st
 governing procedures as specified in this section apply. The canton concerned shall
 designate sites for the disposal of the material within a period of five years.
 
-Section 3:
+Section 3
 Operating Licence for Nuclear Installations, Decommissioning of
 Nuclear Installations and Closure of Deep Geological Repositories
 Art. 61
@@ -1652,22 +1647,22 @@ Art. 61
 Operating licence for nuclear installations
 
 The procedure for obtaining an operating licence for a nuclear installation is regulated in Article 49 paragraphs 1–4, Article 50, Article 51 and Articles 53–59.
-Art. 62
-
-Decommissioning of nuclear installations
-
-The procedure for decommissioning nuclear installations is regulated in Article 49
-paragraphs 1-4 and Articles 50-58 and 60.
 19
 
 22
 
 SR 711
 
+Nuclear Energy Act
+
+Art. 62
+
 732.1
 
-Nuclear Energy
+Decommissioning of nuclear installations
 
+The procedure for decommissioning nuclear installations is regulated in Article 49
+paragraphs 1–4 and Articles 50–58 and 60.
 Art. 63
 
 Closure of a deep geological repository
@@ -1675,7 +1670,7 @@ Closure of a deep geological repository
 The procedure for the closure of a deep geological repository is regulated in Article
 49 paragraphs 1-4 and Articles 50, 53 and 55.
 
-Section 4:
+Section 4
 
 Other Rulings, including Permits
 
@@ -1688,7 +1683,7 @@ Art. 64
 
 the supervisory authorities.
 
-Section 5:
+Section 5
 
 Amendment, Transfer, Withdrawal and Expiry of Rulings
 
@@ -1720,8 +1715,15 @@ safety or security, the holder is required to obtain a permit from the superviso
 authorities.
 4 All other amendments must be reported to the supervisory authorities.
 5 In case of doubt:
-
 20
+
+SR 172.021
+
+23
+
+732.1
+
+Nuclear Energy
 
 a.
 
@@ -1733,14 +1735,7 @@ b.
 the Department shall decide whether an amendment to a licence or order is
 required as cited in paragraph 2;
 
-SR 172.021
-
-23
-
-732.1
 c.
-
-Energy
 
 the supervisory authorities shall decide whether a permit is required.
 
@@ -1759,7 +1754,6 @@ holder has also secured the financing of decommissioning and disposal in accorda
 doing so, it shall first request the authorities of the canton in which the installation is
 located to submit an advisory opinion.
 4 When a general licence is thus transferred, the construction licence and operating
-
 licence shall be transferred with it. Construction licences and operating licences may
 not be transferred separately.
 5 In the procedure governing the transfer of a general licence, only the applicant and
@@ -1794,16 +1788,23 @@ Assembly.
 tion licence and of the operating licence.
 5 The provisions of the APA22 apply to the withdrawal of a general licence.
 
-Art. 68
-
-Expiry
-
-1 The licence expires when:
-
 21
 22
 
 24
+
+SR 172.021
+SR 172.021
+
+Nuclear Energy Act
+
+Art. 68
+
+732.1
+
+Expiry
+
+1 The licence expires when:
 
 a.
 
@@ -1814,13 +1815,6 @@ b.
 the licence holder notifies the licensing authority that it wishes to renounce
 the licence;
 
-SR 172.021
-SR 172.021
-
-732.1
-
-Nuclear Energy
-
 c.
 
 the Department or the Federal Council declare (in accordance with Article
@@ -1830,9 +1824,9 @@ energy legislation.
 2 A general licence shall expire if an application for a construction licence is not
 
 submitted within the stated period. A construction licence shall expire if construction work is not commenced within the stated period.
-3 When a general licence expires, the construction licence and operating licence shall
+3 When a general licence expires, the construction licence and operating licence
 
-expire with it.
+shall expire with it.
 Art. 69
 
 Applicability of licence provisions
@@ -1846,7 +1840,7 @@ time as arrangements have been completed regarding decommissioning and sealing.
 
 cordance with Article 20 paragraph 3.
 
-Section 6:
+Section 6
 
 Supervision
 
@@ -1869,6 +1863,25 @@ other agencies to be designated by the Federal Council.25
 2 These shall not be bound on technical matters by directives, and must be formally
 
 separated from the licensing authorities.
+
+23
+
+24
+25
+
+The title of this administrative unit was amended in application of Art. 16 para. 3 of the
+Publications Ordinance of 17 Nov. 2004 (AS 2004 4937). This amendment was made
+throughout the text.
+SR 732.2
+Amended by Art. 25 no. 2 of the Federal Act of 22 June 2007 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2007 5635; BBl 2006 8831).
+
+25
+
+732.1
+
+Nuclear Energy
+
 Art. 7126
 
 Federal Nuclear Safety Commission
@@ -1876,28 +1889,6 @@ Federal Nuclear Safety Commission
 1 The Federal Council shall appoint the Federal Nuclear Safety Commission (NSC);
 
 this commission comprises five to seven members. The Federal Council shall determine the requirements as regards the independence of the members.
-
-23
-
-24
-25
-26
-
-The title of this administrative unit was amended in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1). This amendment was made
-throughout the text.
-SR 732.2
-Amended in accordance with Art. 25 no. 2 of the Federal Act of 22 June 2007 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (SR 732.2).
-Amended in accordance with Art. 25 no. 2 of the Federal Act of 22 June 2007 on the
-Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2008 (SR 732.2).
-
-25
-
-732.1
-
-Energy
-
 2 The NSC performs the following advisory tasks on behalf of ENSI, the Department
 
 and the Federal Council:
@@ -1916,21 +1907,21 @@ Art. 72
 
 Duties and powers of supervisory authorities
 
-1 The supervisory authorities shall examine submitted projects and ensure that li-
+1 The
 
-cence holders and owners of nuclear goods meet their obligations in accordance with
-the provisions of this Act.
+supervisory authorities shall examine submitted projects and ensure that
+licence holders and owners of nuclear goods meet their obligations in accordance
+with the provisions of this Act.
+
 2 They shall order all necessary and reasonable measures aimed at preserving nucle-
 
 ar safety and security.
 3 In the event of an immediate threat, they may impose immediate measures that
 
 deviate from the issued licence or ruling.
-4 If
+4 If necessary they may seize nuclear goods or radioactive waste and eliminate
 
-necessary they may seize nuclear goods or radioactive waste and eliminate
 sources of threat at the cost of the owner.
-
 5 They may call on the intervention of cantonal and communal police forces, as well
 
 as the investigation bodies of the customs administration. If there is evidence that
@@ -1949,19 +1940,23 @@ grant access
 1 Insofar as is required for the enforcement of this Act, its implementation provisions
 
 or rulings based thereon, the supervisory authorities shall be provided with all information and documentation they may need in order to make comprehensive assessments or carry out effective controls.
+26
+
+26
+
+Amended by Art. 25 no. 2 of the Federal Act of 22 June 2007 on the Swiss Federal
+Nuclear Safety Inspectorate, in force since 1 Jan. 2008 (AS 2007 5635; BBl 2006 8831).
+
+Nuclear Energy Act
+
+732.1
+
 2 The supervisory authorities are empowered to enter all plots of land, buildings and
 
 installations of persons obliged to provide information and any sites on which geological investigations are being carried out in accordance with Article 35, without
 prior notification, and may install monitoring devices and seals, collect material and
 soil samples, and inspect all relevant documentation. They may confiscate any
 incriminating material.
-
-26
-
-732.1
-
-Nuclear Energy
-
 Art. 74
 
 Provision of information to the general public
@@ -1979,19 +1974,20 @@ Data protection
 1 Licensing and supervisory authorities may process personal data within the scope
 
 of the declared purpose of this Act.
-2 With
+2 With regard to highly sensitive personal data, processing shall be restricted to
 
-regard to highly sensitive personal data, processing shall be restricted to
 administrative proceedings or criminal prosecution and sanctions. Other highly
 sensitive personal data may be processed if this is deemed essential for dealing with
 a specific case.
-
 3 Data may be stored electronically.
 
-Section 7:27 …
+Section 727
+
+…
+
 Art. 76
 
-Chapter 7:
+Chapter 7
 
 Securing of Financing for Decommissioning and Disposal
 
@@ -2006,6 +2002,18 @@ and for the disposal of the resulting waste material (decommissioning costs).
 2 The purpose of the Waste Disposal Fund is to secure the financing of the disposal
 
 of radioactive waste and spent fuel elements after the installations have been decommissioned (disposal costs).
+
+27
+
+Repealed by Annex No. 70 of the Federal Administrative Court Act of 17 June 2005, with
+effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+27
+
+732.1
+
+Nuclear Energy
+
 3 Owners of nuclear installations are obliged to pay contributions into the Decom-
 
 missioning Fund and the Waste Disposal Fund. The Federal Council may exempt
@@ -2018,17 +2026,6 @@ Entitlements
 1 The entitlement of each owner obliged to pay contributions into these funds shall
 
 be equivalent to the amount paid in, including capital earnings and after deduction of
-27
-
-Repealed by Annex No. 70 of the Federal Administrative Court Act of 17 June 2005, with
-effect from 1 Jan. 2007 (SR 173.32).
-
-27
-
-732.1
-
-Energy
-
 costs. Entitlements may not be sold, pledged, seized or incorporated into bankruptcy
 estate.
 2 In the event that the entitlements on the part of a contributing owner should exceed
@@ -2054,13 +2051,11 @@ Services performed by the funds
 
 suffice to cover the costs, the party concerned shall cover the remaining costs from
 its own financial resources.
-2 In
+2 In the event that the party concerned provides evidence that its own financial
 
-the event that the party concerned provides evidence that its own financial
 resources are insufficient, the Decommissioning Fund or Disposal Fund shall cover
 the remaining costs from its overall resources. This shall also apply in the case cited
 in Article 78 paragraph 4.
-
 3 The Disposal Fund shall cover costs incurred by the Confederation in association
 
 with disposal requirements in accordance with Article 33 paragraph 1letter b, from
@@ -2077,21 +2072,21 @@ its entitlement, the beneficiary shall repay the difference to the fund, togethe
 interest at normal market rates.
 2 If the beneficiary is unable to effect repayment within a period specified by the
 
-Federal Council, the other contributing parties and beneficiaries of the fund concerned shall cover the difference through additional payments in proportion to their
+Federal Council, the other contributing parties and beneficiaries of the fund con28
+
+Nuclear Energy Act
+
+732.1
+
+cerned shall cover the difference through additional payments in proportion to their
 contributions.
 3 An obligation to pay additional contributions shall also apply:
 
 a.
 
-28
-
 in the case of Article 78 paragraph 4, if the contributions that have become
 the property of the fund should not suffice to cover the decommissioning or
 disposal costs;
-
-732.1
-
-Nuclear Energy
 
 b.
 
@@ -2121,9 +2116,9 @@ may grant advances to either fund or both funds; interest on these loans shall b
 based on normal market rates.
 4 Both funds are exempt from all direct federal, cantonal and communal taxes.
 5 The Federal Council shall regulate the details of the two funds; it specifies the
-
 basis for calculating the contributions, and defines the principles of their investment
 policy. It may also amalgamate the funds.
+
 Art. 82
 
 Securing the financing of other disposal activities
@@ -2133,6 +2128,8 @@ Securing the financing of other disposal activities
 calculations of disposal costs by the Disposal Fund, owners of nuclear installations
 are required to establish reserves for disposal costs that arise prior to decommissioning.
 2 Furthermore, owners are required to:
+
+28
 
 a.
 
@@ -2148,6 +2145,13 @@ c.
 
 submit an auditors’ report to the authority designated by the Federal Council
 concerning compliance with the reserves plan and the use of earmarked reserves.
+SR 220
+
+29
+
+732.1
+
+Nuclear Energy
 
 3 The auditors shall inspect the long-term financial and investment plans and verify
 
@@ -2155,17 +2159,7 @@ whether the financial resources are available that are required to cover disposa
 prior to decommissioning and whether the allocations of funds to reserves have been
 carried out in accordance with the reserves plan.
 
-28
-
-SR 220
-
-29
-
-732.1
-
-Energy
-
-Chapter 8:
+Chapter 8
 
 Fees, Compensation, Support Measures
 
@@ -2194,7 +2188,9 @@ d.
 Research and development activities carried out by the Confederation or on
 its behalf within the scope of supervisory duties for specific nuclear installations.
 
-2 The relevant federal authorities shall, in addition, collect an annual fee from owners of nuclear installations to cover the costs of supervisory activities that cannot be
+2 The relevant federal authorities shall, in addition, collect an annual fee from own-
+
+ers of nuclear installations to cover the costs of supervisory activities that cannot be
 charged to specific nuclear installations. The amount concerned shall be calculated
 on the basis of the average costs over the past five years, and shall be charged to
 each nuclear installation in proportion to the chargeable services provided.
@@ -2204,8 +2200,7 @@ Art. 84
 
 Cantonal fees
 
-1 The cantonal authorities may collect fees from owners of nuclear installations,
-
+The cantonal authorities may collect fees from owners of nuclear installations,
 nuclear goods and radioactive waste, and request remuneration of costs, in particular
 for:
 a.
@@ -2233,16 +2228,15 @@ Compensation for cantonal sovereignty
 1 In the event that cantonal sovereignty should be affected as the result of geological
 
 investigations in accordance with Article 35, deep geological repositories or protection zones, the licence holder shall compensate the canton concerned in full.
-2 Full compensation in accordance with paragraph 1 above shall also be paid if
-
-claims are made on cantonal water rights as the result of the construction of a nuclear power plant.
 
 30
 
+Nuclear Energy Act
+
 732.1
 
-Nuclear Energy
-
+2 Full compensation in accordance with paragraph 1 above shall also be paid if
+claims are made on cantonal water rights as the result of the construction of a nuclear power plant.
 3 In case of dispute, the Compulsory Purchase Tribunal shall specify the amount of
 
 compensation to be paid in proceedings in accordance with Articles 57–75 and 77–
@@ -2256,6 +2250,7 @@ Promotion of research and training of specialised personnel
 energy, especially into the safety of nuclear installations and into nuclear waste
 disposal.
 2 It may support the education of specialised personnel, or carry out its own training
+
 programmes.
 3 As a rule, private individuals are only entitled to receive financial assistance if they
 
@@ -2269,7 +2264,7 @@ The Confederation may contribute to international organisations and participate 
 international projects connected with the peaceful use of nuclear energy, and in
 particular the non-proliferation of nuclear arms, safety, public health and environmental protection.
 
-Chapter 9:
+Chapter 9
 
 Criminal Provisions30
 
@@ -2279,7 +2274,11 @@ Failure to observe safety and security measures
 
 1 Anyone who wilfully commits any of the following offences shall be liable to a
 
-term of imprisonment or a fine of up to 500,000 Swiss francs:
+term of imprisonment or a fine not exceeding 500,000 Swiss francs:
+
+29
+30
+
 a.
 
 manufacturing or supplying faulty components of a nuclear installation that
@@ -2295,36 +2294,33 @@ c.
 
 failing to observe protective measures that are important in terms of nuclear
 safety or security when handling nuclear materials or radioactive waste.
-
-2 Anyone who by committing the foregoing offences knowingly endangers the life
-
-or health of a number of humans, or causes damage to property of significant value,
-shall be liable to a term of penal servitude, which may also be combined with a fine
-of up to 500,000 Swiss francs.
-29
-30
-
 SR 711
 From 1 Jan. 2007, the penalties and prescriptive periods must be interpreted and/or
-recalculated in application of Art. 333 paras. 2-6 of the Swiss Criminal Code (SR 311.0)
-amended in accordance with the Federal Act of 13 Dec. 2002 (AS 2006 3459).
+recalculated in application of Art. 333 paras. 2–6 of the Swiss Criminal Code (SR 311.0)
+amended in accordance with the Federal Act of 13 Dec. 2002 (AS 2006 3459;
+BBl 1999 1979).
 
 31
 
 732.1
 
-Energy
+Nuclear Energy
 
+2 Anyone who by committing the foregoing offences knowingly endangers the life
+
+or health of a number of humans, or causes damage to property of significant value,
+shall be liable to a term of penal servitude, which may also be combined with a fine
+not exceeding 500,000 Swiss francs.
 3 If the offender has acted negligently, he shall be liable to a term of imprisonment
 
-or a fine of up to 100,000 Swiss francs.
+or a fine not exceeding 100,000 Swiss francs.
 Art. 89
 
 Offences involving nuclear goods and radioactive waste
 
 1 Anyone who wilfully commits any of the following offences shall be liable to a
 
-term of imprisonment or a fine of up to 1 million Swiss francs:
+term of imprisonment or a fine not exceeding 1 million Swiss francs:
 a.
 
 handling nuclear goods or radioactive waste without holding the necessary
@@ -2351,21 +2347,22 @@ known or has to be assumed that the person concerned will directly or indirectly
 f.
 
 participating in the financing of an illegal transaction with nuclear goods or
-radioactive waste, or mediating the financing of such a transaction.
+radioactive waste, or mediating in the financing of such a transaction.
 
-2 In serious cases, the penalty shall be penal servitude of up to ten years. This penal-
+2 In serious cases, the penalty shall be a term of penal servitude not exceeding ten
 
-ty may also be combined with a fine of up to 5 million Swiss francs.
+years. This penalty may also be combined with a fine not exceeding 5 million Swiss
+francs.
 3 If the offender has acted negligently, he shall be liable to a term of imprisonment
 
-of up to six months, or a fine of up to 100,000 Swiss francs.
+not exceeding six months, or a fine not exceeding 100,000 Swiss francs.
 Art. 90
 
 Failure to fulfil the licence obligations for nuclear installations
 
 1 Anyone who wilfully commits any of the following offences shall be liable to a
 
-term of imprisonment or a fine of up to 500,000 Swiss francs:
+term of imprisonment or a fine not exceeding 500,000 Swiss francs:
 
 31
 
@@ -2380,19 +2377,19 @@ b.
 failing to fulfil the obligations arising from an operating licence for a nuclear
 installation (Articles 22 and 38), decommissioning obligations (Article 26)
 or the obligations associated with the disposal of radioactive waste and the
-sealing of a deep geological repository (Article 31 and Article 39, paragraphs 1 and 2);
 
+Amended by Annex No. 13 of the Customs Act of 18 March 2005, in force since 1 May
+2007 (AS 2007 1411; BBl 2004 567).
+
+Nuclear Energy Act
+
+732.1
+
+sealing of a deep geological repository (Article 31 and Article 39, paragraphs 1 and 2);
 c.
 
 carrying out operations that affect the protection zone of a deep geological
 repository, without holding the necessary licence;
-
-Amended in accordance with Annex No. 13 of the Customs Act of 18 March 2005, in
-force since 1 May 2007 (SR 631.0).
-
-732.1
-
-Nuclear Energy
 
 d.
 
@@ -2401,18 +2398,19 @@ necessary permit.
 
 2 If the offender has acted negligently, he shall be liable to a term of imprisonment
 
-of up to six months, or a fine of up to 100,000 Swiss francs.
+not exceeding six months, or a fine not exceeding 100,000 Swiss francs.
 3 Anyone who wilfully or negligently carries out other activities that are subject to
 
 the granting of a licence in accordance with the provisions of this Act or an implementing ordinance, but who does not hold the requisite licence, shall be liable to a
-term of imprisonment of up to six months or a fine of up to 100,000 Swiss francs.
+term of imprisonment not exceeding six months or a fine not exceeding 100,000
+Swiss francs.
 Art. 91
 
 Breach of secrecy
 
 1 Anyone who wilfully commits any of the following offences shall be liable to a
 
-term of imprisonment or a fine of up to 500,000 Swiss francs:
+term of imprisonment or a fine not exceeding 500,000 Swiss francs:
 a.
 
 obtaining details of secret facts or precautionary measures aimed at protecting nuclear installations, nuclear materials or radioactive waste against intervention by third parties or the effects of armed conflicts, in order to make
@@ -2425,31 +2423,35 @@ making such facts or measures known or making them accessible to unauthorised pa
 
 2 If the offender has acted negligently, he shall be liable to a term of imprisonment
 
-of up to six months or a fine of up to 100,000 Swiss francs.
+not exceeding six months or a fine not exceeding 100,000 Swiss francs.
 Art. 92
 
 Surrendering ownership
 
-1 Anyone
+1 Anyone who wilfully surrenders ownership of nuclear materials or radioactive
 
-who wilfully surrenders ownership of nuclear materials or radioactive
-waste without the necessary authorisation to do so shall be liable to a term of imprisonment or a fine of up to 100,000 Swiss francs.
-
+waste without the necessary authorisation to do so shall be liable to a term of imprisonment or a fine not exceeding 100,000 Swiss francs.
 2 If the offender has acted negligently, he shall be liable to a term of imprisonment
 
-of up to six months or a fine.
+not exceeding six months or a fine.
 Art. 93
 
 Contraventions
 
 1 Anyone who wilfully commits any of the following contraventions shall be liable
 
-to a term of imprisonment or a fine of up to 100,000 Swiss francs:
+to a term of imprisonment or a fine not exceeding 100,000 Swiss francs:
 a.
 
 refusing to provide information, submit documentation or permit access to
 business premises or inspection of documentation in accordance with Article
 73, or giving false information in this regard;
+
+33
+
+732.1
+
+Nuclear Energy
 
 b.
 
@@ -2459,18 +2461,12 @@ c.
 
 infringing in any other way a provision of this Act or of an implementing
 regulation if the contravention thereof is declared to be an offence, or against
-
-33
-
-732.1
-
-Energy
-
 a ruling if infringement thereof is declared punishable by law, where no unlawful behaviour is involved in accordance with another criminal offence.
-2 Attempts and aiding and abetting shall also be offences.
-3 If the offender has acted negligently, he shall be liable to a fine of up to 40,000
 
-Swiss francs.
+2 Attempts and aiding and abetting shall also be offences.
+3 If the offender has acted negligently, he shall be liable to a fine not exceeding
+
+40,000 Swiss francs.
 Art. 94
 
 Offences in commercial enterprises
@@ -2505,31 +2501,29 @@ A court may order the confiscation of objects, without consideration as to the l
 be used for lawful purposes. Objects thus confiscated, and any proceeds from the use
 or disposal thereof, shall become the property of the Confederation subject to the
 Federal Act of 19 March 200434 on the Division of Confiscated Assets.
+
+32
+33
+
+34
+
+34
+
+SR 313.0
+Amended by Annex No. 4 of the Federal Act of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23
+Dec. 1959 (AS 2004 3503; BBl 2002 441).
+SR 312.4
+
+Nuclear Energy Act
+
 Art. 9835
+
+732.1
 
 Confiscation of assets or substitute claims
 
 Any confiscated assets or substitute claims shall become the property of the Confederation subject to the Federal Act of 19 March 200436 on the Division of Confiscated
 Assets.
-32
-33
-
-34
-35
-
-34
-
-SR 313.0
-Amended in accordance with Annex No. 4 of the Federal Act of 19 March 2004 on the
-Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (SR 312.4).
-SR 312.4
-Amended in accordance with Annex No. 4 of the Federal Act of 19 March 2004 on the
-Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (SR 312.4).
-
-732.1
-
-Nuclear Energy
-
 Art. 99
 
 Relationship to the Criminal Code
@@ -2553,7 +2547,7 @@ Federal Act of 22 March 197438 on Administrative Criminal Law.
 authorities are obliged to notify the Office of the Attorney General about any offences committed against this Act that may come to their attention in the course of
 their services and activities or in any other way.
 
-Chapter 10: Final Provisions
+Chapter 10 Final Provisions
 Art. 101
 
 Enforcement
@@ -2572,19 +2566,15 @@ offenders.
 4 The licensing and supervisory authorities shall maintain official secrecy and take
 
 all precautionary measures to prevent economic espionage.
-5 The Federal Council may call on the cantonal authorities to assist with the en-
-
-forcement of this Act.
-6 Within the scope of its own competencies, the enforcement authority may call on
-
-third parties to assist with the enforcement of this Act, in particular for carrying out
-examinations and inspections.
+35
 
 36
 37
 38
 
-SR 312.4
+Amended by Annex No. 4 of the Federal Act of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23
+Dec. 1959 (AS 2004 3503; BBl 2002 441).
+SR 312.4. At present Art. 69 and 70.
 SR 311.0
 SR 313.0
 
@@ -2592,8 +2582,15 @@ SR 313.0
 
 732.1
 
-Energy
+Nuclear Energy
 
+5 The Federal Council may call on the cantonal authorities to assist with the en-
+
+forcement of this Act.
+6 Within the scope of its own competencies, the enforcement authority may call on
+
+third parties to assist with the enforcement of this Act, in particular for carrying out
+examinations and inspections.
 Art. 102
 
 Administrative assistance in Switzerland
@@ -2621,7 +2618,7 @@ and recipient of nuclear goods and radioactive waste;
 
 b.
 
-people who are involved in the manufacture, supply, mediation or financing
+people who are involved in the manufacture, supply, brokerage or financing
 of nuclear goods and radioactive waste;
 
 c.
@@ -2653,13 +2650,17 @@ the same conditions as those cited in paragraph 3 above, though here the require
 5 The above clauses shall remain subject to the provisions governing mutual interna-
 
 tional assistance in criminal matters.
+36
+
+Nuclear Energy Act
+
 Art. 104
+
+732.1
 
 International agreements
 
 1 The Federal Council may conclude bilateral international agreements concerning:
-
-36
 
 a.
 
@@ -2669,18 +2670,13 @@ b.
 
 security and control measures for nuclear goods and radioactive waste;
 
-732.1
-
-Nuclear Energy
-
 c.
 
 exchange of information regarding the construction and operation of nuclear
 installations.
 
-2 Within
+2 Within the scope of approved credits, it may conclude agreements concerning
 
-the scope of approved credits, it may conclude agreements concerning
 participation in international projects in accordance with Article 87.
 Art. 105
 
@@ -2696,14 +2692,12 @@ Transitional provisions
 sions of this Act, and which are already in operation, may continue to be operated
 without the corresponding licence as long as no changes are made that require an
 amendment of the general licence in accordance with Article 65 paragraph 1.
-2 Owners
+2 Owners of existing nuclear power plants are required to demonstrate within a
 
-of existing nuclear power plants are required to demonstrate within a
 period of ten years that arrangements for the management of radioactive waste
 arising from these plants is assured, if the Federal Council does not already deem
 this assurance to have been provided. The Federal Council may extend this deadline
 by five years in justified circumstances.
-
 3 An operating licence for an existing nuclear power plant may be transferred to a
 
 new owner without a general licence. Article 13 paragraph 2, Article 31 paragraph 3
@@ -2712,8 +2706,8 @@ and Article 66 paragraph 2 apply analogously.
 
 with effect from 1 July 2006. During this period they shall be managed as radioactive waste. The Federal Council may permit exceptions for research purposes – here,
 Article 34 paragraphs 2 and 3 applies analogously. The Federal Assembly may
-extend this period of ten years by a maximum of ten years through simple federal
-resolution.
+extend this period of ten years by a maximum of ten years by means of a simple
+federal decree. The period was extended by four years from 1 Jul 2016.39
 Art. 107
 
 Referendum and commencement
@@ -2721,50 +2715,68 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall publish this Act in the Swiss Federal Gazette if the two
 
-popular initiatives, “Moratorium Plus” and “Electricity Without Atomic Energy” are
+popular initiatives, «Moratorium Plus» and «Electricity without Atomic Energy» are
 withdrawn or have been rejected.
-3 The Federal Council shall determine the date on which this Act comes into force.
-
-Commencement date: 1 February 200539
-with the exception of Number II/6 of the Annex: 1 January 200540.
 
 39
-40
 
-Ordinance of 10 Nov. 2004 (AS 2004 5391).
-Federal Council Decree of 10 Nov. 2004 (AS 2004 4754).
+Fifth sentence inserted by No I of the Federal Decree of 14 June 2016 on the Extension of
+the Moratorium on the Export of Spent Fuel Elements for Reprocessing, in force since
+1 July 2016 (AS 2016 2129; BBl 2015 8663).
 
 37
 
 732.1
 
-Energy
+Nuclear Energy
 
+3 The Federal Council shall determine the date on which this Act comes into force.
+
+Commencement date: 1 February 200540
+with the exception of Number II/6 of the Annex: 1 January 200541.
+
+40
+41
+
+38
+
+Ordinance of 10 Nov. 2004 (AS 2004 5391).
+Federal Council Decree of 10 Nov. 2004.
+
+Nuclear Energy Act
+
+732.1
 Annex
-(Article 105)
+(Art. 105)
 
 Repeal and Amendment of Current Legislation
 I
 The following shall be repealed:
 1.
 
-Atomic Energy Act of 23 December 195941
+Atomic Energy Act of 23 December 195942
 
 2.
 
-Federal Decree of 6 October 1978 on the Atomic Energy Act42
+Federal Decree of 6 October 197843 on the Atomic Energy Act
 
 II
 The following Acts shall be amended as indicated:
-…43
+…44
 
-41
 42
 43
-
-38
+44
 
 [AS 1960 541, 1983 1886 Art. 36 No. 2, 1987 544, 1993 901 Annex No. 9, 1994 1933
 Art. 48 No. 1, 1995 4954, 2002 3673 Art. 17 No. 3, 2004 3503 Annex No. 4]
 [AS 1979 816, 2001 283]
 The amendments may be consulted under AS 2004 4719.
+
+39
+
+732.1
+
+40
+
+Nuclear Energy

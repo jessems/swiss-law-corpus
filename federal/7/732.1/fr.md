@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20090101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’énergie nucléaire
 732.1
 
 (LENu)
-du 21 mars 2003 (Etat le 1er janvier 2009)
+du 21 mars 2003 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 90 de la Constitution1,
@@ -71,7 +71,11 @@ les articles nucléaires et les déchets radioactifs à faible rayonnement.
 3 Les dispositions de la LRaP sont applicables à moins que la présente loi n’en dis-
 
 pose autrement.
+Art. 3
 
+Définitions
+
+Dans la présente loi, on entend par:
 RO 2004 4719
 1
 RS 101
@@ -83,15 +87,8 @@ RS 814.50
 1
 
 732.1
-Art. 3
 
-Energie
-
-Définitions
-
-Dans la présente loi, on entend par:
-
-2
+Energie nucléaire
 
 a.
 
@@ -164,14 +161,16 @@ tiers,
 3. le commerce à l’étranger d’articles nucléaires ou de déchets radioactifs
 à partir du territoire suisse;
 
-Loi sur l'énergie nucléaire
-
 l.
-
-732.1
 
 Fermeture: le remblayage et la mise sous scellés de toutes les parties souterraines et de la galerie d’accès d’un dépôt en profondeur, à l’issue de la phase
 d’observation;
+
+2
+
+Energie nucléaire. LF
+
+732.1
 
 m. Retraitement: le démontage mécanique des éléments combustibles usés, la
 dissolution chimique de l’oxyde combustible et la séparation en uranium,
@@ -226,12 +225,6 @@ sécurité des installations et des matières nucléaires ou que des matières n
 puissent être dérobées. Ces mesures seront autant que possible classifiées.
 4 Le Conseil fédéral fixe les mesures nécessaires.
 
-3
-
-732.1
-
-Energie
-
 Chapitre 3
 
 Articles nucléaires
@@ -243,6 +236,12 @@ Régime de l’autorisation
 1 Quiconque manipule des matières nucléaires doit être titulaire d’une autorisation
 
 de l’autorité désignée par le Conseil fédéral.
+3
+
+732.1
+
+Energie nucléaire
+
 2 Le Conseil fédéral peut introduire le régime de l’autorisation:
 
 a.
@@ -304,6 +303,10 @@ l’importation, l’exportation, le transit ou le courtage d’articles nucléa
 2 Le Conseil fédéral peut, pour se conformer aux accords internationaux, prévoir de
 
 n’accorder aucune autorisation pour certains Etats ou groupes d’Etats.
+3 Le Conseil fédéral peut prévoir d’alléger le régime de l’autorisation ou d’y déro-
+
+ger, notamment en cas de fourniture à des Etats qui sont parties aux accords internationaux sur la non-prolifération des armes nucléaires ou qui participent à des
+mesures de contrôle soutenues par la Suisse.
 
 4
 5
@@ -313,15 +316,11 @@ n’accorder aucune autorisation pour certains Etats ou groupes d’Etats.
 RS 946.231
 RS 732.44
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
+
+Art. 9
 
 732.1
-
-3 Le Conseil fédéral peut prévoir d’alléger le régime de l’autorisation ou d’y déro-
-
-ger, notamment en cas de fourniture à des Etats qui sont parties aux accords internationaux sur la non-prolifération des armes nucléaires ou qui participent à des
-mesures de contrôle soutenues par la Suisse.
-Art. 9
 
 Exportation pour retraitement
 
@@ -383,7 +382,7 @@ sécurité nucléaire ou la sûreté. Le Conseil fédéral désigne ces activit�
 
 732.1
 
-Energie
+Energie nucléaire
 
 Chapitre 4
 Section 1
@@ -476,7 +475,7 @@ e.
 la limite maximale d’exposition des personnes aux radiations aux alentours
 de l’installation;
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 f.
 
@@ -564,7 +563,7 @@ dre en outre aux exigences fixées à l’art. 13, al. 1, let. d à f, et 2.
 
 732.1
 
-Energie
+Energie nucléaire
 
 Art. 17
 
@@ -655,7 +654,7 @@ g.
 
 si les mesures de protection d’urgence ont été prises;
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 h.
 
@@ -744,7 +743,7 @@ RS 732.44
 
 732.1
 
-Energie
+Energie nucléaire
 
 f.
 
@@ -815,7 +814,7 @@ traiter les données et d’en constituer une banque.
 
 10
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 Art. 25
 
@@ -914,7 +913,7 @@ l’exécution est subordonnée à l’octroi d’un permis par les autorités d
 
 732.1
 
-Energie
+Energie nucléaire
 
 Art. 29
 
@@ -980,7 +979,7 @@ tion du département.
 
 12
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 Art. 32
 
@@ -1068,7 +1067,7 @@ RS 814.50
 
 732.1
 
-Energie
+Energie nucléaire
 
 3 Une autorisation d’exporter des déchets radioactifs aux fins de les conditionner est
 
@@ -1141,7 +1140,7 @@ a.
 les grandes lignes des études, en particulier l’emplacement approximatif et
 l’étendue des forages et des constructions souterraines prévus;
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -1174,7 +1173,8 @@ s’y prête;
 
 b.
 
-si la récupération des déchets radioactifs est raisonnablement possible jusqu’à la fermeture éventuelle du dépôt en profondeur.
+si la récupération des déchets radioactifs est raisonnablement possible
+jusqu’à la fermeture éventuelle du dépôt en profondeur.
 
 2 L’autorisation d’exploiter fixe la zone de protection définitive du dépôt en profon-
 
@@ -1211,7 +1211,7 @@ d’observation et un projet de fermeture éventuelle:
 
 732.1
 
-Energie
+Energie nucléaire
 
 a.
 
@@ -1219,9 +1219,8 @@ lorsque la mise en dépôt des déchets radioactifs est terminée;
 
 b.
 
-lorsque l’autorisation d’exploiter lui a été retirée ou qu’elle s’est éteinte
-conformément à l’art. 68, al. 1, let. a ou b, et que le département a ordonné
-la présentation d’un projet.
+lorsque l’autorisation d’exploiter lui a été retirée ou qu’elle s’est éteinte conformément à l’art. 68, al. 1, let. a ou b, et que le département a ordonné la
+présentation d’un projet.
 
 2 Une fois la phase d’observation terminée, le Conseil fédéral ordonne les travaux de
 
@@ -1271,7 +1270,7 @@ des organisations internationales des données y relatives.
 
 16
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 Art. 41
 
@@ -1338,7 +1337,7 @@ RS 172.010
 732.1
 Art. 45
 
-Energie
+Energie nucléaire
 
 Mise à l’enquête et publication
 
@@ -1402,7 +1401,7 @@ générale est sujette au référendum.
 RS 172.021
 RS 172.010
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -1474,7 +1473,7 @@ RS 711
 732.1
 Art. 52
 
-Energie
+Energie nucléaire
 
 Piquetage et gabarits
 
@@ -1537,7 +1536,7 @@ RS 711
 RS 172.021
 RS 711
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 Art. 56
 
@@ -1608,7 +1607,7 @@ RS 711
 732.1
 Art. 60
 
-Energie
+Energie nucléaire
 
 Participation des cantons à l’évacuation des matériaux d’excavation,
 de terrassement ou de démolition
@@ -1666,7 +1665,7 @@ lance, le requérant a seul qualité de partie.
 
 RS 172.021
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -1737,7 +1736,7 @@ alable l’avis du canton d’implantation.
 
 732.1
 
-Energie
+Energie nucléaire
 
 4 L’autorisation de construire et l’autorisation d’exploiter sont transférées avec
 l’autorisation générale. Elles ne peuvent être transférées séparément.
@@ -1807,7 +1806,7 @@ construire et de l’autorisation d’exploiter.
 RS 172.021
 RS 172.021
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 Art. 69
 
@@ -1880,16 +1879,16 @@ ce que les détenteurs d’autorisations et d’articles nucléaires assument le
 25
 
 RS 732.2
-Nouvelle teneur selon l’art. 25 ch. 2 de la loi du 22 juin 2007 sur l’Inspection fédérale de
-la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.2).
-Nouvelle teneur selon l’art. 25 ch. 2 de la loi du 22 juin 2007 sur l’Inspection fédérale de
-la sécurité nucléaire, en vigueur depuis le 1er janv. 2008 (RS 732.2).
+Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis
+le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
+Nouvelle teneur selon l’art. 25 ch. 2 de la L du 22 juin 2007 sur l’IFSN, en vigueur depuis
+le 1er janv. 2008 (RO 2007 5635; FF 2006 8383).
 
 25
 
 732.1
 
-Energie
+Energie nucléaire
 
 2 Elles ordonnent toutes les mesures nécessaires et conformes au principe de la pro-
 
@@ -1945,7 +1944,7 @@ traiter des données personnelles dans les limites de la présente loi.
 
 26
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -2001,14 +2000,14 @@ financer la désaffectation de l’installation et l’évacuation des déchets.
 fédéral définit l’affectation du solde éventuel.
 26
 
-Abrogée par le ch. 70 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Abrogée par le ch. 70 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2005 3875).
 
 27
 
 732.1
 
-Energie
+Energie nucléaire
 
 Art. 79
 
@@ -2075,7 +2074,7 @@ marché.
 naux.
 28
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -2155,7 +2154,7 @@ RS 220
 
 732.1
 
-Energie
+Energie nucléaire
 
 cinq années précédentes; elle est répartie entre les installations nucléaires au prorata
 des émoluments dus par leurs détenteurs.
@@ -2223,7 +2222,7 @@ et de l’environnement et participer à des projets internationaux.
 
 RS 711
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 Chapitre 9
 
@@ -2264,8 +2263,8 @@ réclusion. Il pourra en outre être condamné à une amende de 500 000 francs a
 d’une amende de 100 000 francs au plus.
 Art. 89
 
-Infractions relatives à des articles nucléaires ou
-à des déchets radioactifs
+Infractions relatives à des articles nucléaires ou à des
+déchets radioactifs
 
 1 Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus
 
@@ -2296,15 +2295,15 @@ dans l’autorisation;
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
-Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 18 mars 2005 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.0).
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
 
 31
 
 732.1
 
-Energie
+Energie nucléaire
 
 e.
 
@@ -2326,8 +2325,8 @@ assortie d’une amende de 5 millions de francs au plus.
 six mois au plus ou d’une amende de 100 000 francs au plus.
 Art. 90
 
-Violation des obligations imposées par l’autorisation
-d’une installation nucléaire
+Violation des obligations imposées par l’autorisation d’une
+installation nucléaire
 
 1 Sera puni de l’emprisonnement ou d’une amende de 500 000 francs au plus qui-
 
@@ -2384,7 +2383,7 @@ b.
 révèle ou rend accessibles de tels faits ou de tels dispositifs à des personnes
 non autorisées.
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -2456,7 +2455,7 @@ RS 313.0
 732.1
 Art. 96
 
-Energie
+Energie nucléaire
 
 Prescription des contraventions
 
@@ -2513,16 +2512,16 @@ fonctions.
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2004 sur le partage des
 valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b
-de la loi du 23 déc. 1959 sur l’énergie atomique (RS 312.4).
+de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002 423).
 RS 312.4
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 19 mars 2004 sur le partage des
 valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c
-de la loi du 23 déc. 1959 sur l’énergie atomique (RS 312.4).
+de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002 423).
 RS 312.4
 RS 311.0. Actuellement «art. 69 et 70».
 RS 313.0
 
-Loi sur l'énergie nucléaire
+Energie nucléaire. LF
 
 732.1
 
@@ -2594,7 +2593,7 @@ l’assurance:
 
 732.1
 
-Energie
+Energie nucléaire
 
 a.
 
@@ -2661,20 +2660,20 @@ cinq ans dans des cas fondés.
 
 nouvel exploitant sans autorisation générale. Les art. 13, al. 2, 31, al. 3, et 66, al. 2,
 sont applicables par analogie.
-
-36
-
-Loi sur l'énergie nucléaire
-
-732.1
-
 4 Les assemblages combustibles usés ne peuvent pas être exportés en vue de leur
 
 retraitement pendant une période de dix ans à compter du 1er juillet 2006. Durant ce
 laps de temps, ils doivent être évacués en tant que déchets radioactifs. Le Conseil
 fédéral peut prévoir des exceptions aux fins de la recherche, l’art. 34, al. 2 et 3,
 s’appliquant par analogie. L’Assemblée fédérale peut, par arrêté fédéral simple,
-prolonger ce délai de dix ans au plus.
+36
+
+Energie nucléaire. LF
+
+732.1
+
+prolonger ce délai de dix ans au plus. Le délai est prolongé de quatre ans à compter
+du 1er juillet 2016.38
 Art. 107
 
 Référendum et entrée en vigueur
@@ -2685,20 +2684,25 @@ Référendum et entrée en vigueur
 populaires «MoratoirePlus» et «Sortir du nucléaire» sont retirées ou rejetées.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 200538
-Ch. II 6 de l’annexe: 1er janvier 200539
+Date de l’entrée en vigueur: 1er février 200539
+Ch. II 6 de l’annexe: 1er janvier 200540
 
 38
-39
 
-O du 10 déc. 2004 (RO 2004 5391)
-ACF du 10 nov. 2004 (RO 2004 4755)
+39
+40
+
+Phrase introduite par le ch. I de l’AF du 14 juin 2016 concernant la prolongation du
+moratoire sur l’exportation d’éléments combustibles usés pour le retraitement, en vigueur
+depuis le 1er juil. 2016 (RO 2016 2129; FF 2015 7887).
+O du 10 déc. 2004 (RO 2004 5391).
+ACF du 10 nov. 2004.
 
 37
 
 732.1
 
-Energie
+Energie nucléaire
 
 Annexe
 (art. 105)
@@ -2708,118 +2712,23 @@ I
 Sont abrogés:
 1.
 
-la loi du 23 décembre 1959 sur l’énergie atomique40;
+la loi du 23 décembre 1959 sur l’énergie atomique41;
 
 2.
 
-l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique41.
+l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique42.
 
 II
 Les actes législatifs ci-après sont modifiés comme suit:
+…43
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194342
-Art. 99, al. 1, let. e
-…
-Art. 100, al. 1, let. u
-…
-
-40
 41
 42
+43
 
 38
 
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
 [RO 1979 816, 2001 283]
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
-RO 2006 1205 art. 131 al. 1].
-
-Loi sur l'énergie nucléaire
-
-732.1
-
-2. Code pénal43
-Art. 226bis
-…
-Art. 226ter
-…
-Art. 340, ch. 1, al. 444
-…
-
-3. Loi du 18 mars 1983 sur la responsabilité civile
-en matière nucléaire45
-Art. 16, al. 1, let. c à e
-…
-
-4. Loi du 22 mars 1991 sur la radioprotection46
-Art. 2, al. 2 et 3
-…
-Art. 3, let. a
-…
-Art. 25, al. 3 et 4
-…
-Art. 26, al. 3
-…
-Art. 27, titre et al. 2 à 4
-…
-43
-44
-45
-46
-
-RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-A l’entrée en vigueur de la modification du CP du 13 déc. 2002, cette disposition
-deviendra l’art. 336 al. 1 let. d.
-RS 732.44. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 814.50. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-39
-
-732.1
-
-Energie
-
-Art. 30
-…
-Art. 43
-…
-Art. 43a
-…
-Art. 44, al. 1, let. a
-…
-Art. 46, al. 1
-…
-Art. 47, al. 2 et 3
-…
-
-5. Loi du 2 septembre 1999 régissant la taxe sur la valeur ajoutée47
-Art. 29bis
-…
-
-6. Loi du 26 juin 1998 sur l’énergie48
-Art. 5bis
-…
-Art. 7, al. 7
-…
-Art. 28, al. 1, let. abis
-…
-
-47
-48
-
-40
-
-RS 641.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 730.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Les mod. peuvent être consultées au RO 2004 4719.
