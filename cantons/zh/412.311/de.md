@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/127521/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/127525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 1
 
@@ -129,7 +129,7 @@ für die Abfindungsdauer,
 c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der
 Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)3,
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 3
 
@@ -212,7 +212,7 @@ men sich durch den Schuljahresplan, die ordnungsgemässe Erfüllung und Ferien
 der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren
 Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 2 Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 VVO24 sind nicht anwendbar.13
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 5
 
@@ -295,7 +295,7 @@ b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in beso
 über die Pädagogische Hochschule vom 25. Oktober 19998,
 c. zu 80% in den übrigen Fällen.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 7
 
@@ -393,7 +393,7 @@ und
 auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 Rückstufung
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 9
 
@@ -408,7 +408,10 @@ Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle Lohnerhöhung um
 «Gut» eine Individuelle Lohnerhöhung um eine Stufe, mit der Qualifikation «Sehr gut» eine solche um eine oder zwei Stufen gewährt werden.
 4 Ab Lohnstufe 23 kann mit der Qualifikation «Sehr gut» eine
 Individuelle Lohnerhöhung um eine Lohnstufe gewährt werden.
-5 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit
+5 Eine Lohnerhöhung gemäss Abs. 2–4 wird nur gestützt auf die
+aktuelle, im laufenden oder in den drei vorangegangenen Schuljahren
+durchgeführte Mitarbeiterbeurteilung gewährt.39
+6 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit
 «Ungenügend» qualifiziert werden, können durch das Volksschulamt
 auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden.
 Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese
@@ -476,7 +479,7 @@ die Auferlegung der Stellvertretungskosten.
 Urlaub
 Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 11
 
@@ -567,7 +570,7 @@ enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.32
 2 Als Berechnungsgrundlage dienen die §§ 7, 14 und 18 sowie die
 Stufen 1 der Lohnskalen gemäss Anhang.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 13
 
@@ -637,7 +640,7 @@ a. Stufen 1 aller Lohnkategorien per 1. Januar 2011,
 b. Stufen 2 aller Lohnkategorien per 1. Januar 2012,
 c. Stufen 3 der Lohnkategorien I, II und III per 1. Januar 2013.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 15
 
@@ -709,7 +712,7 @@ lit. a und b dieser Verordnung in der Fassung vom 28. Juni 2006.
 2 Eine zusätzliche Anstellung von Schulleiterinnen und Schulleitern
 als Lehrperson erfolgt im Schuljahr 2014/15 unabhängig vom Unterrichtspensum nach kantonalem Recht. Abs. 1 ist nicht anwendbar.
 
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 17
 
@@ -798,7 +801,9 @@ Kraft seit 1. August 2014.
 In Kraft seit 1. August 2015.
 38 Fassung gemäss RRB vom 9. Juli 2014 (OS 69, 386; ABl 2014-08-22). In Kraft
 seit 1. August 2015.
-1. 7. 15 - 89
+39 Eingefügt durch RRB vom 25. Mai 2016 (OS 71, 232; ABl 2016-06-03). In Kraft
+seit 1. Juli 2016.
+1. 7. 16 - 93
 
 19
 
@@ -1061,7 +1066,7 @@ Jahr
 98.98
 
 * Lohn pro Unterrichtsstunde
-1. 7. 15 - 89
+1. 7. 16 - 93
 
 21
 
