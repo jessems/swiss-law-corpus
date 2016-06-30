@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2016-06-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3805/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 6. Juni 2016)
+Vom 29. Juni 2006 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -172,7 +172,8 @@ erlässt folgendes Gesetz:
 - f) \* es bereitet das Budget für die Ausgaben des Grossen Rates und seines Parlamentsdienstes vor und leitet dieses sowie die von ihm genehmigten Budgets der dem Grossen Rat zugeordneten Dienste dem Regierungsrat weiter, der sie unverändert in das kantonale Budget übernimmt,
 - g) es schlägt dem Grossen Rat die Leiterin oder den Leiter des Parlamentsdienstes vor und wählt dessen übrige Mitarbeiterinnen und Mitarbeiter,
 - h) es koordiniert die Öffentlichkeitsarbeit des Grossen Rates und seiner Organe,
-- i) \* es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem Grossen Rat unterstellten oder zugeordneten Dienste.
+- i) \* es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der dem Grossen Rat unterstellten oder zugeordneten Dienste,
+- j) \* es entscheidet über die Teilnahme der Gerichte an den Grossratssitzungen gemäss § 27a.
 
 ###### § 19 Parlamentsdienst
 
@@ -238,6 +239,12 @@ erlässt folgendes Gesetz:
 ###### § 27 Teilnahme des Regierungsrates
 
 <sup>1</sup> Die Mitglieder des Regierungsrates vertreten die Geschäfte ihrer Departemente im Grossen Rat. Sie nehmen nach Möglichkeit auch an den übrigen Verhandlungen des Rates teil.
+
+###### § 27a \* Teilnahme der Gerichte
+
+<sup>1</sup> Die oder der Vorsitzende des Gerichtsrats nimmt an den Sitzungen des Grossen Rates zum Budget, zur Jahresrechnung und zum Tätigkeitsbericht des Gerichtsrats und der Gerichte teil.
+
+<sup>2</sup> Das Ratsbüro kann die Vorsitzende oder den Vorsitzenden des Gerichtsrates oder die Vorsitzenden Präsidien einzelner Gerichte für weitere, die Gerichte betreffende Geschäfte zu den Grossratssitzungen beiziehen.
 
 ## (2.)II. Abstimmungen
 
@@ -479,7 +486,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Die Verhandlungen der Kommissionen sind nicht öffentlich.
 
-<sup>2</sup> Die Protokolle der Kommissionen stehen nur den Mitgliedern der Kommission sowie den zu den Kommissionsverhandlungen beigezogenen Mitgliedern des Regierungsrates und Vertretern der Verwaltung zur Verfügung. Sie sind vertraulich zu behandeln und dürfen weder ganz noch auszugsweise an andere Ratsmitglieder oder an Dritte weitergegeben werden. Ausnahmen können während der Kommissionsarbeit von der Kommission, nach Abschluss der Kommissionsarbeit vom Ratsbüro des Grossen Rates beschlossen werden.
+<sup>2</sup> Die Protokolle der Kommissionen stehen nur den Mitgliedern der Kommission sowie den zu den Kommissionsverhandlungen beigezogenen Mitgliedern des Regierungsrates und der Gerichte sowie Vertreterinnen und Vertretern der Verwaltung zur Verfügung. Sie sind vertraulich zu behandeln und dürfen weder ganz noch auszugsweise an andere Ratsmitglieder oder an Dritte weitergegeben werden. Ausnahmen können während der Kommissionsarbeit von der Kommission, nach Abschluss der Kommissionsarbeit vom Ratsbüro des Grossen Rates beschlossen werden. \*
 
 <sup>3</sup> Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren. Diese Informationen unterstehen ebenfalls der Vertraulichkeit. \*
 
@@ -555,7 +562,7 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Zu diesem Zweck führt sie gemäss Auftrag des Grossen Rates oder aufgrund ihres eigenen Beschlusses Erhebungen durch und berichtet dem Grossen Rat über ihre Feststellungen.
 
-<sup>3</sup> Sie prüft die Verwaltungsberichte des Regierungsrates, die Berichte des Appellationsgerichtes und der oder des Beauftragten für das Beschwerdewesen (Ombudsman) und erstattet dem Grossen Rat darüber ihren Bericht.
+<sup>3</sup> Sie prüft die Verwaltungsberichte des Regierungsrates, die Berichte des Gerichtsrates und der Gerichte sowie der oder des Beauftragten für das Beschwerdewesen (Ombudsmann) und erstattet dem Grossen Rat darüber ihren Bericht. \*
 
 <sup>4</sup> Die Geschäftsprüfungskommission hat das Recht zur Einsicht in sämtliche staatlichen Akten, wenn nicht schwerwiegende private oder öffentliche Interessen entgegenstehen.
 
@@ -634,7 +641,7 @@ erlässt folgendes Gesetz:
 
 ###### § 79 Untersuchungsbefugnisse
 
-<sup>1</sup> Die parlamentarische Untersuchungskommission kann mündliche oder schriftliche Auskünfte vom Regierungsrat oder einzelnen seiner Mitglieder, vom Appellationsgericht sowie von den Mitarbeiterinnnen und Mitarbeitern der Verwaltung und der Gerichte einholen und vom Regierungsrat die Herausgabe sämtlicher einschlägiger Akten und vom Appellationsgericht die Herausgabe der einschlägigen Akten der Justizverwaltung verlangen.
+<sup>1</sup> Die parlamentarische Untersuchungskommission kann mündliche oder schriftliche Auskünfte vom Regierungsrat oder einzelnen seiner Mitglieder, vom Gerichtsrat, vom Appellationsgericht sowie von den Mitarbeiterinnen und Mitarbeitern der Verwaltung und der Gerichte einholen und vom Regierungsrat die Herausgabe sämtlicher einschlägiger Akten und vom Gerichtsrat die Herausgabe der einschlägigen Akten der Justizverwaltung verlangen. \*
 
 <sup>2</sup> Die befragten Personen sind verpflichtet, der parlamentarischen Untersuchungskommission über Wahrnehmungen, die sie bei der Ausübung ihres Amtes oder ihres Dienstes gemacht haben, wahrheitsgetreu Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen. Das Amtsgeheimnis steht der Erteilung von Auskünften an die parlamentarische Untersuchungskommission durch Behördenmitglieder und Staatsangestellte nicht entgegen.
 
@@ -686,7 +693,7 @@ erlässt folgendes Gesetz:
 - b) Erziehungsrat;
 - c) \* …
 - d) Verwaltungsrat der Industriellen Werke Basel;
-- e) Verwaltungsrat der Basler Verkehrs-Betriebe.
+- e) \* …
 
 <sup>2</sup> Die Amtsdauer der ratsexternen Gremien entspricht derjenigen der vom Regierungsrat gewählten Kommissionen.
 
@@ -764,7 +771,12 @@ KB 05.07.2006
 | 17.10.2012 | 01.02.2013 | § 88 | aufgehoben | - |
 | 13.03.2013 | 28.04.2013 | § 18 Abs. 1 | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 18 Abs. 2, lit. f) | geändert | - |
-| 13.03.2013 | 28.04.2013 | § 18 Abs. 2, lit. i) | eingefügt | - |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 2, lit. i) | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 18 Abs. 2, lit. j) | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 27a | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 60 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 69 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 79 Abs. 1 | geändert | KB 06.06.2015 |
 | 09.09.2015 | 25.10.2015 | § 21 Abs. 2 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 29 | Titel geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 29 Abs. 1<sup>bis</sup> | eingefügt | KB 12.09.2015 |
@@ -779,6 +791,7 @@ KB 05.07.2006
 | 09.09.2015 | 25.10.2015 | § 60 Abs. 3 | geändert | KB 12.09.2015 |
 | 09.09.2015 | 25.10.2015 | § 74 Abs. 1 | geändert | KB 12.09.2015 |
 | 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. c) | aufgehoben | KB 12.12.2015 |
+| 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. e) | aufgehoben | KB 19.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -796,10 +809,12 @@ KB 05.07.2006
 | § 14 Abs. 3 | 11.05.2011 | 01.02.2013 | aufgehoben | - |
 | § 18 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. f) | 13.03.2013 | 28.04.2013 | geändert | - |
-| § 18 Abs. 2, lit. i) | 13.03.2013 | 28.04.2013 | eingefügt | - |
+| § 18 Abs. 2, lit. i) | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 18 Abs. 2, lit. j) | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 21 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 23 | 07.12.2011 | 06.06.2012 | Titel geändert | - |
 | § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 27a | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 29 | 09.09.2015 | 25.10.2015 | Titel geändert | KB 12.09.2015 |
 | § 29 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
 | § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
@@ -823,21 +838,25 @@ KB 05.07.2006
 | § 52 Abs. 4 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 52 Abs. 5 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 55 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 60 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 60 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 63 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 63 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 63a | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 67 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 68 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
+| § 69 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 70 | 11.05.2011 | 01.02.2013 | totalrevidiert | - |
 | § 71 Abs. 1, lit. b) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 72 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 72 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 74 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 79 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 82 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 85 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 85 Abs. 1, lit. c) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 12.12.2015 |
+| § 85 Abs. 1, lit. e) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 19.12.2015 |
 | § 88 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 
 [^1]: SG 111.100.
