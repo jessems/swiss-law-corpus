@@ -5,33 +5,32 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20130101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+946.202
 Bundesgesetz
 über die Kontrolle zivil und militärisch
-verwendbarer Güter sowie besonderer
-militärischer Güter
-
-946.202
-
+verwendbarer Güter, besonderer militärischer Güter sowie
+strategischer Güter1
 (Güterkontrollgesetz, GKG)
-vom 13. Dezember 1996 (Stand am 1. Januar 2013)
+vom 13. Dezember 1996 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
-sowie auf Artikel 64bis der Bundesverfassung2,3
-nach Einsicht in die Botschaft des Bundesrates vom 22. Februar 19954,
+gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten2
+sowie auf Artikel 64bis der Bundesverfassung3,4
+nach Einsicht in die Botschaft des Bundesrates vom 22. Februar 19955,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 16
 
 Zweck
 
-Dieses Gesetz soll erlauben, doppelt verwendbare Güter sowie besondere militärische Güter zu kontrollieren.
+Dieses Gesetz soll erlauben, doppelt verwendbare Güter, besondere militärische
+Güter sowie strategische Güter zu kontrollieren.
 Art. 2
 
 Geltungsbereich
@@ -42,36 +41,40 @@ Güter, die Gegenstand internationaler Abkommen sind.
 2 Der Bundesrat bestimmt, welche doppelt verwendbaren Güter und welche beson-
 
 deren militärischen Güter, die Gegenstand völkerrechtlich nicht verbindlicher internationaler Kontrollmassnahmen sind, diesem Gesetz unterstellt werden.
-3 Dieses Gesetz gilt nur so weit, als nicht das Bundesgesetz vom 13. Dezember
-
-19965 über das Kriegsmaterial oder das Atomgesetz vom 23. Dezember 19596
-anwendbar ist.
 
 AS 1997 1697
 1
+Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit
+1. Juli 2016 (AS 2016 2191; BBl 2014 357).
+2
 Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der BV vom 18. April 1999
 (SR 101).
-2
+3
 [BS 1 3]. Dieser Bestimmung entspricht heute Art. 123 der BV vom 18. April 1999
 (SR 101).
-3
+4
 Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
 Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-4
-BBl 1995 II 1301
 5
-SR 514.51
+BBl 1995 II 1301
 6
-[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
-2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang I Ziff. 1].
-Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
+Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit
+1. Juli 2016 (AS 2016 2191; BBl 2014 357).
 
 1
 
 946.202
-Art. 3
 
 Aussenhandel
+
+2bis Er bestimmt zudem, welche strategischen Güter, die Gegenstand internationaler
+Abkommen sind, diesem Gesetz unterstellt werden.7
+3 Dieses Gesetz gilt nur so weit, als nicht das Bundesgesetz vom 13. Dezember
+
+19968 über das Kriegsmaterial oder das Atomgesetz vom 23. Dezember 19599
+anwendbar ist.
+
+Art. 3
 
 Begriffe
 
@@ -89,6 +92,8 @@ c.
 besondere militärische Güter: Güter, die für militärische Zwecke konzipiert
 oder abgeändert worden sind, die aber weder Waffen, Munition, Sprengmittel noch sonstige Kampf- oder Gefechtsführungsmittel sind, sowie militärische Trainingsflugzeuge mit Aufhängepunkten;
 
+cbis.10 strategische Güter: Güter, die Bestandteil einer kritischen Infrastruktur
+sind;
 d.
 
 Technologie: Informationen für die Entwicklung, Herstellung oder Verwendung eines Gutes, die weder allgemein zugänglich sind noch der wissenschaftlichen Grundlagenforschung dienen;
@@ -105,10 +110,32 @@ Art. 4
 Durchführung von internationalen Abkommen
 
 Zur Durchführung von internationalen Abkommen kann der Bundesrat:
+7
+
+8
+9
+
+10
+
+2
+
+Eingefügt durch Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit
+1. Juli 2016 (AS 2016 2191; BBl 2014 357).
+SR 514.51
+[AS 1960 541, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933 Art. 48 Ziff. 1, 1995 4954,
+2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4. AS 2004 4719 Anhang I Ziff. 1].
+Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
+Eingefügt durch Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit
+1. Juli 2016 (AS 2016 2191; BBl 2014 357).
+
+Güterkontrollgesetz
+
+946.202
+
 a.
 
 Bewilligungs- und Meldepflichten einführen sowie Überwachungsmassnahmen anordnen für:
-1.7 Forschung, Entwicklung, Herstellung, Lagerung, Weitergabe und Verwendung von Gütern,
+1.11 Forschung, Entwicklung, Herstellung, Lagerung, Weitergabe und Verwendung von Gütern,
 2. Ein-, Aus-, Durchfuhr und Vermittlung von Gütern;
 
 b.
@@ -121,11 +148,6 @@ Unterstützung anderer internationaler Kontrollmassnahmen
 
 Zur Unterstützung internationaler Kontrollmassnahmen, die völkerrechtlich nicht
 verbindlich sind, kann der Bundesrat, sofern diese Massnahmen auch von den wichtigsten Handelspartnern der Schweiz unterstützt werden, für die Ein-, Aus-, Durchfuhr und Vermittlung von Gütern:
-
-7
-
-2
-
 a.
 
 Bewilligungs- und Meldepflichten einführen;
@@ -134,14 +156,7 @@ b.
 
 Überwachungsmassnahmen anordnen.
 
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-
-Güterkontrollgesetz
-
 Art. 6
-
-946.202
 
 Verweigerung von Bewilligungen
 
@@ -159,13 +174,46 @@ Kontrollmassnahmen widerspricht, die von der Schweiz unterstützt werden;
 c.
 
 entsprechende Zwangsmassnahmen nach dem Embargogesetz vom 22. März
-20028 erlassen worden sind.9
+200212 erlassen worden sind.13
 
 1bis Bewilligungen werden zudem verweigert, wenn Grund zur Annahme besteht,
-dass mit der beantragten Tätigkeit terroristische Kreise oder das organisierte Verbrechen unterstützt würden.10
+dass mit der beantragten Tätigkeit:
+
+a.
+
+terroristische Kreise oder das organisierte Verbrechen unterstützt werden
+könnten;
+
+b.
+
+internationale kritische Infrastrukturen, an denen die Schweiz beteiligt ist,
+gefährdet werden könnten.14
+
 2 Bewilligungen für besondere militärische Güter werden zudem verweigert, wenn
 
-die Vereinten Nationen oder Staaten, die sich zusammen mit der Schweiz an internationalen Exportkontrollmassnahmen beteiligen, die Ausfuhr solcher Güter verbieten und wenn sich an diesen Verboten die wichtigsten Handelspartner der Schweiz
+die Vereinten Nationen oder Staaten, die sich zusammen mit der Schweiz an internationalen Exportkontrollmassnahmen beteiligen, die Ausfuhr solcher Güter verbie11
+
+12
+13
+14
+
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+SR 946.231
+Fassung gemäss Art. 17 Ziff. 2 des Embargogesetzes vom 22. März 2002, in Kraft seit
+1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
+Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter (AS 2002 248; BBl 2000 3369). Fassung gemäss Art. 2 des BB vom 26. Sept. 2014
+über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der
+Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit 1. Juli 2016 (AS 2016 2191; BBl 2014 357).
+
+3
+
+946.202
+
+Aussenhandel
+
+ten und wenn sich an diesen Verboten die wichtigsten Handelspartner der Schweiz
 beteiligen.
 Art. 7
 
@@ -188,11 +236,6 @@ dass für einzelne Bestimmungsländer keine Bewilligungen erteilt werden.
 2 Der Bundesrat kann für einzelne Bestimmungsländer Erleichterungen oder Aus-
 
 nahmen von den Kontrollmassnahmen vorsehen, insbesondere für:
-
-8
-9
-10
-
 a.
 
 Vertragsparteien internationaler Abkommen; oder
@@ -200,18 +243,6 @@ Vertragsparteien internationaler Abkommen; oder
 b.
 
 Länder, die sich an den völkerrechtlich nicht verbindlichen Kontrollmassnahmen beteiligen, die von der Schweiz unterstützt werden.
-
-SR 946.231
-Fassung gemäss Art. 17 Ziff. 2 des Embargogesetzes vom 22. März 2002, in Kraft seit
-1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
-Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-
-3
-
-946.202
-
-Aussenhandel
 
 3. Abschnitt: Überwachung
 Art. 9
@@ -236,8 +267,21 @@ belastendes Material. Bei Verdacht auf strafbare Handlungen bleiben weitergehend
 Bestimmungen des Verfahrens- und Prozessrechtes vorbehalten.
 2 Die Kontrollorgane können die Polizei der Kantone und Gemeinden sowie die
 
-Untersuchungsorgane der Eidgenössischen Zollverwaltung beiziehen.11 Bestehen
-Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Nachrichtendienst des Bundes und die zuständigen Polizeiorgane des Bundes beiziehen.12
+Untersuchungsorgane der Eidgenössischen Zollverwaltung beiziehen.15 Bestehen
+
+15
+
+4
+
+Fassung gemäss Ziff. I 8 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
+
+Güterkontrollgesetz
+
+946.202
+
+Hinweise auf Widerhandlungen gegen dieses Gesetz, so können sie den Nachrichtendienst des Bundes und die zuständigen Polizeiorgane des Bundes beiziehen.16
 3 Die Kontrollorgane können im Rahmen der Zweckbestimmung dieses Gesetzes
 
 Personendaten bearbeiten. Von den besonders schützenswerten Personendaten dürfen nur solche über administrative oder strafrechtliche Verfolgungen und Sanktionen
@@ -250,25 +294,7 @@ Art. 11
 Zuständigkeit und Verfahren
 
 Der Bundesrat bezeichnet die zuständigen Stellen und regelt die Verfahren im einzelnen. Die Kontrolle an der Grenze obliegt den Zollorganen.
-
-11
-
-12
-
-4
-
-Fassung gemäss Ziff. I 8 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
-Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
-Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
-Fassung des zweiten Satzes gemäss Ziff. I 9 der V vom 4. Dez. 2009 über die Anpassung
-gesetzlicher Bestimmungen infolge der Schaffung des Nachrichtendienstes des Bundes, in
-Kraft seit 1. Jan. 2010 (AS 2009 6921).
-
-Güterkontrollgesetz
-
 Art. 12
-
-946.202
 
 Rechtsschutz
 
@@ -280,7 +306,7 @@ Berichterstattung
 
 Der Bundesrat orientiert die Bundesversammlung über die Anwendung dieses Gesetzes in seinen Berichten zur Aussenwirtschaftspolitik.
 
-5. Abschnitt: Strafbestimmungen13
+5. Abschnitt: Strafbestimmungen17
 Art. 14
 
 Verbrechen und Vergehen
@@ -290,7 +316,24 @@ Verbrechen und Vergehen
 lich:
 a.
 
+16
+
+17
+
 ohne entsprechende Bewilligung Waren herstellt, lagert, weitergibt, verwendet, ein-, aus-, durchführt oder vermittelt oder an eine Bewilligung geknüpfte Bedingungen und Auflagen nicht einhält;
+
+Fassung des zweiten Satzes gemäss Ziff. I 9 der V vom 4. Dez. 2009 über die Anpassung
+gesetzlicher Bestimmungen infolge der Schaffung des Nachrichtendienstes des Bundes, in
+Kraft seit 1. Jan. 2010 (AS 2009 6921).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+
+5
+
+946.202
+
+Aussenhandel
 
 b.
 
@@ -302,7 +345,7 @@ c.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-d.14 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
+d.18 Güter nicht oder nicht richtig zur Ein-, Aus-, Durchfuhr oder Vermittlung
 anmeldet;
 e.
 
@@ -321,23 +364,7 @@ Busse bis zu 5 Millionen Franken verbunden werden.
 3 Wird die Tat fahrlässig begangen, so ist die Strafe Gefängnis bis zu sechs Monaten
 
 oder Busse bis zu 100 000 Franken.
-
-13
-
-14
-
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-
-5
-
-946.202
 Art. 15
-
-Aussenhandel
 
 Übertretungen
 
@@ -357,13 +384,27 @@ Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandel
 4 Die Strafverfolgung verjährt in fünf Jahren. Die Verjährung kann durch Unterbre-
 
 chung nicht um mehr als die Hälfte hinausgeschoben werden.
-Art. 15a15
+Art. 15a19
 
 Ordnungswidrigkeiten
 
 1 Mit Busse bis zu 5000 Franken wird bestraft, wer fahrlässig oder vorsätzlich ver-
 
 stösst gegen:
+18
+19
+
+6
+
+Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+
+Güterkontrollgesetz
+
+946.202
+
 a.
 
 eine Bestimmung dieses Gesetzes oder eine Ausführungsvorschrift, deren
@@ -381,8 +422,8 @@ Art. 16
 
 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197416.
-Art. 1717
+Für Widerhandlungen in Geschäftsbetrieben gilt Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197420.
+Art. 1721
 
 Einziehung von Material
 
@@ -390,38 +431,43 @@ Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Perso
 Einziehung des betreffenden Materials, wenn und soweit keine Gewähr für eine
 rechtmässige weitere Verwendung geboten wird. Das eingezogene Material sowie
 ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200418 über die Teilung eingezogener Vermögenswerte dem Bund.
-15
-
-16
-17
-18
-
-6
-
-Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-SR 313.0
-Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-SR 312.4
-
-Güterkontrollgesetz
-
+19. März 200422 über die Teilung eingezogener Vermögenswerte dem Bund.
 Art. 18
-
-946.202
 
 Gerichtsbarkeit und Anzeigepflicht
 
 1 Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 14 und 15
 
-unterstehen der Bundesstrafgerichtsbarkeit.19
-1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197420 verfolgt und beurteilt.21
+unterstehen der Bundesstrafgerichtsbarkeit.23
+1bis Widerhandlungen nach Artikel 15a werden nach dem Verwaltungsstrafrechtsgesetz vom 22. März 197424 verfolgt und beurteilt.25
 2 Die Bewilligungs- und Kontrollbehörden, die Polizeiorgane der Kantone und der
 
 Gemeinden sowie die Zollorgane sind verpflichtet, Widerhandlungen gegen dieses
 Gesetz, die sie bei ihrer dienstlichen Tätigkeit wahrnehmen oder von denen sie dabei
 Kenntnis erhalten, der Bundesanwaltschaft anzuzeigen.
+
+20
+21
+22
+23
+
+24
+25
+
+SR 313.0
+Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+SR 312.4
+Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+SR 313.0
+Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+
+7
+
+946.202
+
+Aussenhandel
 
 6. Abschnitt: Zusammenarbeit von Behörden
 Art. 19
@@ -451,12 +497,6 @@ gebunden sind und in ihrem Bereich Schutz vor Wirtschaftsspionage garantieren.
 2 Sie können ausländische Behörden und internationale Organisationen oder Gre-
 
 mien namentlich um Herausgabe der erforderlichen Daten ersuchen. Zu deren Erlangung können sie ihnen Daten bekanntgeben über:
-
-19
-
-20
-21
-
 a.
 
 Beschaffenheit, Menge, Bestimmungs- und Verwendungsort, Verwendungszweck sowie Empfänger von Gütern;
@@ -466,18 +506,7 @@ b.
 Personen, die an der Herstellung, Lieferung oder Vermittlung von Gütern
 beteiligt sind;
 
-Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-SR 313.0
-Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-
-7
-
-946.202
 c.
-
-Aussenhandel
 
 die finanzielle Abwicklung des Geschäfts.
 
@@ -500,7 +529,14 @@ Organisationen oder Gremien unter den Voraussetzungen von Absatz 3 bekanntgeben,
 5 Die Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben vor-
 
 behalten.
-Art. 2122
+
+8
+
+Güterkontrollgesetz
+
+Art. 2126
+
+946.202
 
 Informationsdienst
 
@@ -513,10 +549,10 @@ Art. 22
 Vollzug
 
 1 Der Bundesrat erlässt die Ausführungsvorschriften.
-2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung23 kann
-die Listen nachführen, die der Bundesrat in Ausführung von Artikel 2 Absätze 1 und
-2 und von Artikel 8 Absatz 2 Buchstabe b festlegt.
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann die
 
+Listen nachführen, die der Bundesrat in Ausführung von Artikel 2 Absätze 1–2bis
+und von Artikel 8 Absatz 2 Buchstabe b festlegt.27
 Art. 23
 
 Referendum und Inkrafttreten
@@ -524,17 +560,24 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199724
+Datum des Inkrafttretens: 1. Oktober 199728
 
-22
+26
 
-23
-24
+27
 
-8
+28
 
 Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
 Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
-Ausdruck gemäss Ziff. I 36 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+Fassung gemäss Art. 2 des BB vom 26. Sept. 2014 über die Genehmigung und die Umsetzung des Kooperationsabkommens zwischen der Schweiz und der EU und ihren Mitgliedstaaten über die europäischen Satellitennavigationsprogramme, in Kraft seit
+1. Juli 2016 (AS 2016 2191; BBl 2014 357).
 BRB vom 25. Juni 1997
+
+9
+
+946.202
+
+10
+
+Aussenhandel
