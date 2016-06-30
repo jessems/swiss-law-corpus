@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/1556/show_as_json"
+version: "2016-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/2020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "lexwork"
 ---
@@ -13,9 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über Abschluss und Vollzug privatrechtlicher Verträge
 
-Vom 17.06.2008 (Stand 01.01.2012)
+Vom 17.06.2008 (Stand 01.07.2016)
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft
+
+beschliesst:
 
 ###### § 1 Regelungsbereich
 
@@ -25,19 +27,22 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Die Verordnung gilt für:
 
-- a. Aufträge (Artikel 394 ff. OR);
-- b. Werkverträge (Artikel 363 ff. OR);
-- c. Fahrniskaufverträge (Artikel 187 ff. OR);
-- d. Mietverträge (Artikel 253 ff. OR);
+- a. Aufträge (Art. 394 ff. OR);
+- b. Werkverträge (Art. 363 ff. OR);
+- c. Fahrniskaufverträge (Art. 187 ff. OR);
+- d. Mietverträge (Art. 253 ff. OR);
 - e. Leasingverträge.
 
-<sup>4</sup> Die Verordnung gilt nicht für Geschäfte von geringfügigem Wert.
+<sup>4</sup> Die Verordnung gilt nicht für Geschäfte mit einem Auftragswert kleiner als CHF 10'000. \*
 
 ###### § 2 Zuständigkeit für Vergabe und Vertragsunterzeichnung
 
-<sup>1</sup> Die Zuständigkeit für die Vergabe richtet sich unter Vorbehalt von Absatz 2 nach den Schwellenwerten des Beschaffungsrechts (§ 27 Beschaffungsverordnung).
+<sup>1</sup> Die Zuständigkeit für die Vergabe richtet sich: \*
 
-<sup>2</sup> Der Regierungsrat bzw. die Geschäftsleitung des Kantonsgerichts kann in den Dienstordnungen bzw. im Reglement für die Vergabezuständigkeit tiefere Schwellenwerte vorsehen.
+- a. \* nach den Bestimmungen des Beschaffungsrechts oder
+- b. \* nach den Regelungen in den Dienstordnungen.
+
+<sup>2</sup> … \*
 
 <sup>3</sup> Zuständig für die Vertragsunterzeichnung ist die durch den Vergabeentscheid ermächtigte Instanz oder, sofern nicht anderes bestimmt ist, die Dienststelle für die Verwaltungsbehörden beziehungsweise die Gerichte für die Gerichtsbehörden. \*
 
@@ -47,13 +52,19 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 3 Verfahren betreffend Vertragsabschluss
 
-<sup>1</sup> Die Auswahl der Vertragspartei richtet sich nach den Bestimmungen des Beschaffungsrechts, soweit dieses anwendbar ist.
+<sup>1</sup> Die Auswahl der Vertragspartei richtet sich nach den Bestimmungen des Beschaffungsrechts. \*
 
-<sup>2</sup> Für die Verwaltungsbehörden mit Ausnahme der Spitäler und für die Gerichtsbehörden besteht Pflichtkonsum für Raumbeschaffung, Raumbewirtschaftung und Büromöbel beim Hochbauamt, für Motorfahrzeugbeschaffung und Motorfahrzeugbewirtschaftung beim Tiefbauamt und für Büromaterial bei der Schul- und Büromaterialverwaltung.
+<sup>2</sup> Es besteht Pflichtkonsum für: \*
 
-<sup>3</sup> Soweit zweckmässig, sind mehrere Offerten einzuholen.
+- a. \* Raumbeschaffung, Raumbewirtschaftung und Büromobiliar sowie Standard-Klassenzimmer-Mobiliar
+- b. \* für Motorfahrzeugbeschaffung und Motorfahrzeugbewirtschaftung
+- c. \* für Büromaterial
+- d. \* für IT Hard- und Software
+- e. \* für IT Hard- und Software der kantonalen Schulen
 
-<sup>4</sup> Wird nur 1 Offerte eingeholt, ist dies zu begründen. Diese Offerte ist aufgrund von branchenüblichen Kennzahlen zu bewerten, und der Verhandlungsspielraum ist zu nutzen.
+<sup>3</sup> Das Einholen von Offerten richtet sich nach den Bestimmungen des Beschaffungsrechts und der Verordnung vom 28. Juni 2016[^1] über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft. \*
+
+<sup>4</sup> Wird nur 1 Offerte eingeholt, ist dies zu begründen und der Verhandlungsspielraum ist zu nutzen. \*
 
 <sup>5</sup> Nach Möglichkeit sind die von den Rechtsabteilungen geprüften Musterverträge zu verwenden.
 
@@ -77,7 +88,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 - h. Bezeichnung der für Vertragsabwicklung und Vertragskontrolle massgebenden Ansprechpersonen;
 - i. Regelung der Sozialversicherungsleistungen (AHV, AlV, BVG, UVG);
 - j. Nennung der Vertragsbestandteile;
-- k. Gerichtsstand, nach Möglichkeit Gerichtsstand Liestal;
+- k. \* Gerichtsstand, nach Möglichkeit Zivilkreisgericht Basel-Landschaft Ost;
 - l. Regelung von Nachträgen und Änderungen betreffend Leistungen;
 - m. Ort und Datum des Vertragsschlusses.
 
@@ -93,6 +104,8 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>2</sup> Vertragsänderungen sind nur gültig, wenn sie in Schriftform erfolgen.
 
+<sup>3</sup> Bestellungsänderungen bzw. Nachträge zum Vertrag sind grundsätzlich vor Leistungserbringung schriftlich zu vereinbaren. \*
+
 ###### § 7 Pflicht zur Verschwiegenheit, Datenschutz-Revers
 
 <sup>1</sup> Bei Angelegenheiten, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind und von denen die Vertragspartei durch die Vertragsabwicklung Kenntnis erhält, ist diese zur Verschwiegenheit verpflichtet.
@@ -103,11 +116,11 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1</sup> Bei den Informatikverträgen sind nach Möglichkeit die Allgemeinen Geschäftsbedingungen der Schweizerischen Informatikkonferenz (SIK) zu verwenden. Vorbehalten bleiben Vereinbarungen, die für den Kanton Basel-Landschaft eine günstigere Regelung als die AGB der SIK enthalten.
 
-<sup>2</sup> Überjährige oder unbefristete Informatikdienstleistungen sind periodisch auf deren Notwendigkeit zu überprüfen.
+<sup>2</sup> Überjährige Informatikdienstleistungen sind periodisch auf deren Notwendigkeit und Neuausschreibung zu überprüfen. \*
 
 ###### § 9 Beratungsdienstleistungen
 
-<sup>1</sup> Als Beratungsdienstleistungen in Sinne dieser Verordnung gelten:
+<sup>1</sup> Die Definition relevanter Dienstleistungen richtet sich nach den Bestimmungen des Beschaffungsrechts. Als Beratungsdienstleistungen in Sinne dieser Verordnung und in Ergänzung zur Liste der relevanten Dienstleistungen gemäss Beschaffungsrecht gelten: \*
 
 - a. strategisch-politische Beratungen;
 - b. Beratungen im Öffentlichkeits- und Kommunikationsbereich;
@@ -121,9 +134,9 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 - a. Regelung der Kompetenzen der Projektverantwortlichen sowie der Beraterinnen und Berater;
 - b. Ersetzung der vertraglich definierten Projektleitungen sowie Beraterinnen und Berater oder der Beizug Dritter im Untervertragsverhältnis nur mit Zustimmung des Auftragsgebers.
 
-<sup>3</sup> Überjährige oder unbefristete Beratungsdienstleistungen sind periodisch auf deren Notwendigkeit zu überprüfen. Bei Verträgen betreffend Coaching beträgt die Vertragsdauer höchstens 1 Jahr.
+<sup>3</sup> Überjährige Beratungsdienstleistungen sind periodisch auf deren Notwendigkeit und Neuausschreibung zu überprüfen. Bei Verträgen betreffend Coaching beträgt die Vertragsdauer höchstens 1 Jahr. \*
 
-<sup>4</sup> Der Abschluss von Verträgen über Beratungsdienstleistungen ist für die Direktionen dem Regierungsrat beziehungsweise für die Gerichte der Geschäftsleitung des Kantonsgerichts zu melden. Bei Verträgen mit Vertragssummen über CHF 100'000 ist die Meldung vor Vertragsabschluss vorzunehmen. \*
+<sup>4</sup> Der Abschluss von Verträgen über Beratungsdienstleistungen ist für die Direktionen dem Direktionsvorsteher, der Direktionsvorsteherin beziehungsweise für die Gerichte der Geschäftsleitung des Kantonsgerichts zu melden. Bei Verträgen mit Vertragssummen über CHF 100'000 ist die Meldung vor Vertragsabschluss vorzunehmen. \*
 
 ###### § 10 Integritätsklausel
 
@@ -147,7 +160,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Untertitel E sowie §§ 24 <sup>bis</sup> 28 der Verordnung vom 26. November 1996[^1] zum Finanzhaushaltsgesetz werden aufgehoben.
+<sup>1</sup> Untertitel E sowie §§ 24-28 der Verordnung vom 26. November 1996[^2] zum Finanzhaushaltsgesetz werden aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -164,15 +177,56 @@ GS 36.0704
 | 08.11.2011 | 01.01.2012 | § 9 Abs. 4 | geändert | GS 37.685 |
 | 08.11.2011 | 01.01.2012 | § 11 Abs. 1 | geändert | GS 37.685 |
 | 08.11.2011 | 01.01.2012 | § 11 Abs. 1 | geändert | GS 37.685 |
+| 28.06.2016 | 01.07.2016 | § 1 Abs. 4 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 2 Abs. 1 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 2 Abs. 1, Bst. a. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 2 Abs. 1, Bst. b. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 2 Abs. 2 | aufgehoben | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 1 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2, Bst. a. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2, Bst. b. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2, Bst. c. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2, Bst. d. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2, Bst. e. | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 3 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 4 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 5 Abs. 1, Bst. k. | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 6 Abs. 3 | eingefügt | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 8 Abs. 2 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 9 Abs. 1 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 9 Abs. 3 | geändert | GS 2016.027 |
+| 28.06.2016 | 01.07.2016 | § 9 Abs. 4 | geändert | GS 2016.027 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.06.2008 | 01.07.2008 | Erstfassung | GS 36.0704 |
+| § 1 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 2 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 2 Abs. 1, Bst. a. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 2 Abs. 1, Bst. b. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 2 Abs. 2 | 28.06.2016 | 01.07.2016 | aufgehoben | GS 2016.027 |
 | § 2 Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
+| § 3 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 3 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 3 Abs. 2, Bst. a. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 3 Abs. 2, Bst. b. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 3 Abs. 2, Bst. c. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 3 Abs. 2, Bst. d. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 3 Abs. 2, Bst. e. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 3 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 3 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 5 Abs. 1, Bst. k. | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 6 Abs. 3 | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 8 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 9 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
+| § 9 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 9 Abs. 4 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
+| § 9 Abs. 4 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
 | § 11 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
 | § 11 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | GS 37.685 |
 
-[^1]: GS 32.669, SGS 310.11
+[^1]: GS 2016.026, SGS 420.21
+[^2]: GS 32.669, SGS 310.11
