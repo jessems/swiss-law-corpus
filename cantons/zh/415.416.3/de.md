@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "415.416.3"
-title: "Verordnung über die Weiterbildungsstudiengänge LL. M. International Economic and Business Law, LL. M. International Banking and Finance Law, LL. M. International Business Transactions and Technology Transfer, LL. M. International Litigation and Arbitration, LL. M. Mergers & Acquisitions and Corporate Law und LL. M. International Sports Law an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
+title: "Verordnung über die Weiterbildungsstudiengänge LL. M. International Economic and Business Law, LL. M. International Banking, Finance and Insurance Law , LL. M. International Business Transactions and Technology Transfer, LL. M. International Litigation and Arbitration, LL. M. Mergers & Acquisitions and Corporate Law und LL. M. International Sports Law an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133962/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/133963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23924"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Verordnung über Weiterbildungsstudiengänge LL. M.
 Verordnung
 über die Weiterbildungsstudiengänge
 LL. M. International Economic and Business Law,
-LL. M. International Banking and Finance Law,
-LL. M. International Business Transactions and
+LL. M. International Banking, Finance and Insurance
+Law4, LL. M. International Business Transactions and
 Technology Transfer, LL. M. International Litigation
 and Arbitration, LL. M. Mergers & Acquisitions
 and Corporate Law und LL. M. International Sports
@@ -27,11 +27,13 @@ Universität Zürich
 Der Universitätsrat beschliesst:
 
 I. Grundlagen
-§ 1. Diese Verordnung regelt die Durchführung und die Organi- Anwendungssation der Weiterbildungsstudiengänge LL. M. in International Econo- bereich
-mic and Business Law, LL. M. in International Banking and Finance
-Law, LL. M. in International Business Transactions and Technology
-Transfer, LL. M. in International Litigation and Arbitration, LL. M. in
-Mergers & Acquisitions and Corporate Law und LL. M. in International Sports Law an der Rechtswissenschaftlichen Fakultät der Universität Zürich. Der Fakultätsvorstand erlässt auf Vorschlag der Studienkommission ausführende Bestimmungen.
+§ 1. Diese Verordnung regelt die Durchführung und die Organi- Anwendungssation der Weiterbildungsstudiengänge LL. M. in International Eco- bereich
+nomic and Business Law, LL. M. International Banking, Finance and
+Insurance Law4, LL. M. in International Business Transactions and
+Technology Transfer, LL. M. in International Litigation and Arbitration, LL. M. in Mergers & Acquisitions and Corporate Law und LL. M.
+in International Sports Law an der Rechtswissenschaftlichen Fakultät
+der Universität Zürich. Der Fakultätsvorstand erlässt auf Vorschlag
+der Studienkommission ausführende Bestimmungen.
 § 2. Die Trägerschaft obliegt der Rechtswissenschaftlichen Fakul- Trägerschaft
 tät der Universität Zürich.
 § 3. 1 Die Rechtswissenschaftliche Fakultät der Universität Zürich Verliehene Titel
@@ -39,11 +41,11 @@ verleiht folgende Titel als Ausweise über erfolgreich abgeschlossene
 Studiengänge:
 a. LL. M. UZH in International Economic and Business Law (LL. M.,
 70 ECTS),
-b. LL. M. UZH in International Banking and Finance Law (LL. M.,
-70 ECTS),
+b. LL. M. UZH in International Banking, Finance and Insurance Law4
+(LL. M., 70 ECTS),
 c. LL. M. UZH in International Business Transactions and Technology Transfer (LL. M., 70 ECTS),
 
-1. 1. 13 - 79
+1. 7. 16 - 93
 
 1
 
@@ -113,9 +115,11 @@ der Universität Zürich.
 Studiengänge.
 3 Die Rechtswissenschaftliche Fakultät verleiht die Titel «LL. M.
 UZH in International Economic and Business Law», «LL. M. UZH in
-International Banking and Finance Law», «LL. M. UZH in International Business Transactions and Technology Transfer», «LL. M. UZH in
-International Litigation and Arbitration», «LL. M. UZH in Mergers &
-Acquisitions and Corporate Law» sowie «LL. M. UZH in International Sports Law».
+International Banking, Finance and Insurance Law4», «LL. M. UZH in
+International Business Transactions and Technology Transfer», «LL. M.
+UZH in International Litigation and Arbitration», «LL. M. UZH in
+Mergers & Acquisitions and Corporate Law» sowie «LL. M. UZH in
+International Sports Law».
 4 Die Fakultät erlässt ein Reglement über die Gewinnverteilung
 und Verlusttragung.
 § 8. 1 Dem Fakultätsvorstand obliegt die Gesamtleitung über die Fakultätsvorstand
@@ -128,7 +132,7 @@ d. Genehmigung der Studien- und Kursgebühren, der Dozierendenhonorare sowie Bew
 e. Führen von Genehmigungsverfahren bezüglich der Erlasse, welche
 von den Oberbehörden geprüft und genehmigt werden müssen,
 
-1. 1. 13 - 79
+1. 7. 16 - 93
 
 3
 
@@ -175,10 +179,11 @@ f.
 
 Antrag an die Rechtswissenschaftliche Fakultät auf Verleihung der
 Titel «LL. M. UZH in International Economic and Business Law»,
-«LL. M. UZH in International Banking and Finance Law», «LL. M.
-UZH in International Business Transactions and Technology Transfer», «LL. M. UZH in International Litigation and Arbitration»,
-«LL. M. UZH in Mergers & Acquisitions and Corporate Law»
-sowie «LL. M. UZH in International Sports Law»,
+«LL. M. UZH in International Banking, Finance and Insurance
+Law4», «LL. M. UZH in International Business Transactions and
+Technology Transfer», «LL. M. UZH in International Litigation
+and Arbitration», «LL. M. UZH in Mergers & Acquisitions and
+Corporate Law» sowie «LL. M. UZH in International Sports Law»,
 g. Entscheid über die Einleitung von Disziplinarverfahren.
 6 Die Studienkommission ist für alle Bereiche zuständig, soweit
 diese nicht in die Zuständigkeit anderer Organe fallen.
@@ -205,8 +210,12 @@ f. Überwachung des Budgets und der Jahresrechnung,
 g. Vorbereitung der Sitzungen der Studienkommission,
 h. Entgegennahme von Anträgen der Direktorin oder des Direktors
 und deren Weiterleitung an die Studienkommission.
+§ 11. 1 Die Direktorin oder der Direktor des Studiengangs ist in Direktorin
+der Regel Mitglied der Rechtswissenschaftlichen Fakultät der Univer- oder
+Direktor
+sität Zürich.
 
-1. 1. 13 - 79
+1. 7. 16 - 93
 
 5
 
@@ -214,12 +223,6 @@ und deren Weiterleitung an die Studienkommission.
 
 Verordnung über Weiterbildungsstudiengänge LL. M.
 
-Direktorin
-oder
-Direktor
-
-§ 11. 1 Die Direktorin oder der Direktor des Studiengangs ist in
-der Regel Mitglied der Rechtswissenschaftlichen Fakultät der Universität Zürich.
 2 Sie oder er ist für die operative Führung der Weiterbildungsstudiengänge verantwortlich. Sie oder er vertritt zusammen mit der Präsidentin oder dem Präsidenten der Studienkommission die Studiengänge
 nach aussen.
 3 Die Direktorin oder der Direktor ist insbesondere verantwortlich
@@ -253,16 +256,15 @@ aus der Praxis. Die Kernthemen werden vorwiegend von Dozierenden
 der Universität Zürich übernommen. Die Auswahl des Lehrkörpers
 gewährleistet die inhaltliche Verbindung mit der Forschung an der
 Universität Zürich.
+2 Für die Dozierenden der Universität Zürich besteht weder ein
+Anspruch auf Mitwirkung an den Weiterbildungsstudiengängen noch
+eine Verpflichtung dazu.
 
 6
 
 Verordnung über Weiterbildungsstudiengänge LL. M.
 
 415.416.3
-
-2 Für die Dozierenden der Universität Zürich besteht weder ein
-Anspruch auf Mitwirkung an den Weiterbildungsstudiengängen noch
-eine Verpflichtung dazu.
 
 III. Module, Leistungsnachweise und Kreditpunkte
 § 13. 1 Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module
@@ -291,17 +293,16 @@ e. Protokollen von Exkursionen,
 f. Nachweisen von im Selbststudium erbrachten Studienleistungen.
 2 Die jeweilige Form des Leistungsnachweises wird von der Direktorin oder dem Direktor in Absprache mit der zuständigen Dozentin
 oder dem zuständigen Dozenten festgelegt.
+3 Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechende Veranstaltung durchgeführt haben.
+4 Als genügend bewertete Leistungsnachweise können nicht wiederholt werden.
 
-1. 1. 13 - 79
+1. 7. 16 - 93
 
 7
 
 415.416.3
 
 Verordnung über Weiterbildungsstudiengänge LL. M.
-
-3 Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechende Veranstaltung durchgeführt haben.
-4 Als genügend bewertete Leistungsnachweise können nicht wiederholt werden.
 
 Nichtbestehen
 eines Pflichtoder Wahlpflichtmoduls
@@ -340,15 +341,18 @@ Einzelnoten. Sie wird exakt berechnet und auf eine Kommastelle
 gerundet.
 3 Die Gesamtnote bestimmt das Prädikat wie folgt: ab 5,5 summa
 cum laude (vorzüglich), ab 5 magna cum laude (sehr gut).
+
+Diploma
+Supplement
+
+§ 19. Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
+
 8
 
 Verordnung über Weiterbildungsstudiengänge LL. M.
 
 415.416.3
 
-§ 19. Zu jedem Abschluss wird ein Diploma Supplement (Diplom- Diploma
-Supplement
-zusatz) in deutscher und englischer Sprache ausgestellt.
 § 20. 1 Bei Betrugshandlungen (insbesondere wenn jemand uner- Betrugslaubte Hilfsmittel mitbringt oder verwendet oder sich bei der Durch- handlungen
 führung des Leistungsnachweises unerlaubterweise unterhält), bei
 Plagiaten oder bei unrichtigen oder unvollständigen Angaben zur
@@ -367,24 +371,31 @@ beantragt werden soll.
 
 IV. Studienabschluss
 § 21. 1 Der Titel wird verliehen, wenn mindestens 70 ECTS Cre- LL. M. UZH
-dits erworben sind, die Abschlussarbeit mit Erfolg bestanden wurde in International
-Economic and
+dits erworben sind, die Abschlussarbeit mit Erfolg bestanden wurde in Economic
+and Business
 und die Studiengebühren vollumfänglich geleistet wurden.
-Business Law
+Law4
 2 Wer die Voraussetzungen für die Verleihung eines Titels nach
 §§ 22 bis 26 erfüllt, kann stattdessen die Verleihung des entsprechenden Titels verlangen.
 3 Studierende, denen kein LL. M.-Titel verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Diplom (ab 30 ECTS Credits) über die erbrachten Leistungen.
+einen Nachweis über die erbrachten Leistungen.4
 § 22. 1 Der Titel wird verliehen, wenn mindestens 70 ECTS Cre- LL. M. UZH
-dits erworben sind, der Vorlesungsblock International Banking and in International
-and
-Finance Law erfolgreich besucht wurde, die Abschlussarbeit mit Erfolg Banking
-Finance Law
-bestanden wurde und die Studiengebühren vollumfänglich geleistet
-wurden.
+dits erworben sind, der Vorlesungsblock International Banking, Finance in International
+and Insurance Law4 erfolgreich besucht wurde, die Abschlussarbeit mit Banking,
+Finance and
+Erfolg bestanden wurde und die Studiengebühren vollumfänglich ge- Insurance Law4
+leistet wurden.
 2 Studierende, denen kein LL. M.-Titel verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Diplom (ab 30 ECTS Credits) über die erbrachten Leistungen.
-1. 1. 13 - 79
+einen Nachweis über die erbrachten Leistungen.4
+§ 23. 1 Der Titel wird verliehen, wenn mindestens 70 ECTS Cre- LL. M. UZH
+dits erworben sind, der Vorlesungsblock International Business Trans- in International
+actions and Technology Transfer erfolgreich besucht wurde, die Ab- Business
+Transactions
+schlussarbeit mit Erfolg bestanden wurde und die Studiengebühren and Technology
+Transfer
+vollumfänglich geleistet wurden.
+
+1. 7. 16 - 93
 
 9
 
@@ -392,17 +403,8 @@ einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Dipl
 
 Verordnung über Weiterbildungsstudiengänge LL. M.
 
-LL. M. UZH
-in International
-Business
-Transactions
-and Technology
-Transfer
-
-§ 23. 1 Der Titel wird verliehen, wenn mindestens 70 ECTS Credits erworben sind, der Vorlesungsblock International Business Transactions and Technology Transfer erfolgreich besucht wurde, die Abschlussarbeit mit Erfolg bestanden wurde und die Studiengebühren
-vollumfänglich geleistet wurden.
 2 Studierende, denen kein LL. M.-Titel verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Diplom (ab 30 ECTS Credits) über die erbrachten Leistungen.
+einen Nachweis über die erbrachten Leistungen.4
 
 LL. M. UZH
 in International
@@ -414,7 +416,7 @@ Arbitration erfolgreich besucht wurde, die Abschlussarbeit mit Erfolg
 bestanden wurde und die Studiengebühren vollumfänglich geleistet
 wurden.
 2 Studierende, denen kein LL. M.-Titel verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Diplom (ab 30 ECTS Credits) über die erbrachten Leistungen.
+einen Nachweis über die erbrachten Leistungen.4
 
 LL. M. UZH
 in Mergers &
@@ -427,7 +429,7 @@ Corporate Law erfolgreich besucht wurde, die Abschlussarbeit mit
 Erfolg bestanden wurde und die Studiengebühren vollumfänglich
 geleistet wurden.
 2 Studierende, denen kein LL. M.-Titel verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Diplom (ab 30 ECTS Credits) über die erbrachten Leistungen.
+einen Nachweis über die erbrachten Leistungen.4
 
 LL. M. UZH
 in International
@@ -436,32 +438,33 @@ Sports Law
 § 26. 1 Der Titel wird verliehen, wenn mindestens 70 ECTS Credits erworben sind, der Vorlesungsblock International Sports Law erfolgreich besucht wurde, die Abschlussarbeit mit Erfolg bestanden wurde
 und die Studiengebühren vollumfänglich geleistet wurden.
 2 Studierende, denen kein LL. M.-Titel verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat (ab 10 ECTS Credits) oder Diplom (ab 30 ECTS Credits) über die erbrachten Leistungen.
+einen Nachweis über die erbrachten Leistungen.4
 
 Abschlussarbeit
 
 § 27. 1 Die Abschlussarbeit, welche in den LL. M.-Studiengängen
 zu erarbeiten ist, besteht aus einer wissenschaftlichen Abhandlung im
 Umfang von 12 ECTS Credits.
-
-10
-
-Verordnung über Weiterbildungsstudiengänge LL. M.
-
-415.416.3
-
 2 Die Abschlussarbeit wird entweder angenommen oder, falls sie
 ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal
 zwei Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
 3 Die Abschlussarbeit wird von einer Dozentin oder einem Dozenten betreut.
 
-§ 28. Die Studierenden erhalten nach jeweils einem Semester Rechtsmittel
+Rechtsmittel
+
+§ 28. Die Studierenden erhalten nach jeweils einem Semester
 eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die
 Aufstellung kann bezüglich der neu darin aufgeführten Leistungen
 innert einer Frist von 30 Tagen Einsprache beim Fakultätsvorstand
 gemacht werden. Der Entscheid des Fakultätsvorstands unterliegt dem
 Rekurs an die Rekurskommission der Zürcher Hochschulen. Dieser
 ist innert 30 Tagen möglich.
+
+10
+
+Verordnung über Weiterbildungsstudiengänge LL. M.
+
+415.416.3
 
 V. Finanzen
 § 29. 1 Die einzelnen Studiengänge sind kostendeckend durch- Studiengebühren
@@ -479,28 +482,22 @@ Universität Zürich3.
 von zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten
 werden. Danach gelten die gesamten Studiengebühren als geschuldet.
 Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Fakultätsvorstand.
-
-1. 1. 13 - 79
-
-11
-
-415.416.3
-
-Verordnung über Weiterbildungsstudiengänge LL. M.
-
 2 Kursgebühren für den Besuch von einzelnen Modulen oder Teilen
 davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
 VI. Schluss- und Übergangsbestimmungen
-Übergangsbestimmungen
-
-§ 31. Der Fakultätsvorstand legt nach § 1 die Übergangsbestimmungen fest.
+§ 31. Der Fakultätsvorstand legt nach § 1 die Übergangsbestim- Übergangsbestimmungen
+mungen fest.
 
 1
 
 OS 67, 562; Begründung siehe ABl 2012-10-05.
 Inkrafttreten: 1. Januar 2013.
 3 LS 415.112.
+4 Fassung gemäss URB vom 5. April 2016 (OS 71, 213; ABl 2016-04-15). In Kraft
+seit 1. Juli 2016.
 2
 
-12
+1. 7. 16 - 93
+
+11
