@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.212"
 title: "Spitalverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/5900/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/189283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1548"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 331.212
 
 Spitalverordnung (SpiV)
-Vom 2. November 2011 (Stand 1. Januar 2016)
+Vom 2. November 2011 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf §§ die 7 Abs. 3, 8 Abs. 2 und 23 Abs. 4 des Spitalgesetzes (SpiG) vom
@@ -184,6 +184,45 @@ vorzuladen,
 b)
 Fachexpertinnen und Fachexperten beizuziehen.
 
+5bis Regress *
+§ 14a * Rückgriffsrecht des Kantons gemäss Art. 79a KVG
+1
+Das Departement macht im Rahmen der gemäss Art. 41 und 49a KVG geleisteten
+Vergütungen das Rückgriffsrecht des Kantons gegenüber haftpflichtigen Dritten
+gemäss Art. 79a KVG geltend.
+§ 14b * Übertragung der Geltendmachung und Bewirtschaftung der Regressforderungen
+1
+Das Departement kann die Geltendmachung und Bewirtschaftung der gemäss
+Art. 79a KVG dem Kanton zustehenden Regressforderungen durch eine vom Regierungsrat zu genehmigende Leistungsvereinbarung an Dritte übertragen.
+2
+Personendaten sind nur soweit zu bearbeiten, als dies zur Erfüllung der übertrage nen Aufgaben erforderlich ist. Die oder der mit der Ausübung dieser Funktion
+betraute Dritte ist zu verpflichten, den Schutz und die Sicherheit der anvertrauten
+Personendaten zu gewährleisten. Sie oder er ist zudem zur Vermeidung von Interessenkollisionen mit anderen Dritten zu verpflichten.
+3
+Die oder der beauftragte Dritte hat insbesondere folgende Aufgaben zu erfüllen:
+a)
+Ermittlung des haftpflichtrechtlichen Sachverhalts,
+b)
+Einholung von Auskünften und Akten bei Dritten, wenn dies zur Aufgabenerfüllung erforderlich ist,
+c)
+Bewirtschaftung von Regressforderungen im Hinblick auf deren Verjährung,
+d)
+Führung von Vergleichsverhandlungen und Abschluss von Vergleichsvereinbarungen mit den Schuldnerinnen und Schuldnern,
+e)
+Führung von haftpflichtrechtlichen Prozessen mit Zustimmung des Departements,
+f)
+Inkasso, Mahnung und Vollstreckung der Regressforderungen,
+4
+
+331.212
+g)
+h)
+i)
+
+Abschreibung von nicht realisierbaren Regressforderungen,
+Übermittlung der Nettoregresseinnahmen an das Departement,
+regelmässige Berichterstattung an das Departement.
+
 6. Schlussbestimmung
 § 15
 Publikation und Inkrafttreten
@@ -201,7 +240,7 @@ DR. URS HOFMANN
 Staatsschreiber
 DR. PETER GRÜNENFELDER
 
-4
+5
 
 331.212
 
@@ -211,32 +250,47 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+16.03.2016
+16.03.2016
+16.03.2016
+
+6
 
 Inkrafttreten
 01.08.2013
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 § 9 Abs. 1
 Titel 4.
 §8
 Anhang 01
+Titel 5bis
+§ 14a
+§ 14b
 
 Änderung
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2013/3-19
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2015/6-19
-
-5
+AGS 2016/3-21
+AGS 2016/3-21
+AGS 2016/3-21
 
 331.212
 
@@ -245,30 +299,45 @@ Element
 Titel 4.
 §8
 § 9 Abs. 1
+Titel 5bis
+§ 14a
+§ 14b
 Anhang 01
-
-6
 
 Beschluss
 28.10.2015
 28.10.2015
 10.04.2013
+16.03.2016
+16.03.2016
+16.03.2016
 28.10.2015
 
 Inkrafttreten
 01.01.2016
 01.01.2016
 01.08.2013
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2016
 
 Änderung
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 
 AGS Fundstelle
 AGS 2015/6-19
 AGS 2015/6-19
 AGS 2013/3-19
+AGS 2016/3-21
+AGS 2016/3-21
+AGS 2016/3-21
 AGS 2015/6-19
+
+7
