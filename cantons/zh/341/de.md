@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/341-071.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/341-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22570"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -70,6 +70,21 @@ Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welche
 
 Die Opferhilfestelle entscheidet aufgrund des Gesuchs des Opfers, der Akten des Strafverfahrens und ihrer eigenen Abklärungen sowie der Berichte von Experten. Das Opfer ist verpflichtet, alle zur Beurteilung seines Gesuchs erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
+###### § 9a[^6] Zugriff auf Daten der Staatsanwaltschaften und Jugendanwaltschaften – a. Grundsatz
+
+Staatsanwaltschaften und Jugendanwaltschaften gewähren der Opferhilfestelle direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren.
+
+###### § 9b[^6] b. Voraussetzungen und Umfang des Zugriffs
+
+<sup>1</sup> Der Zugriff ist zulässig, wenn die Daten wesentliche Aufschlüsse für ein hängiges Opferhilfeverfahren geben können.
+
+<sup>2</sup> Der Regierungsrat stellt sicher, dass
+
+- a. der Zugriff der Opferhilfestelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist und
+- b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
+
+<sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Daten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte.
+
 ###### § 10 Vorschuss und Rückzahlung
 
 Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Straftat nicht kurzfristig mit hinreichender Sicherheit festgestellt werden, entscheidet die Opferhilfestelle innert vier Wochen über die Ausrichtung eines Vorschusses. Übersteigt der Vorschuss die Entschädigung, ist der Mehrbetrag zurückzuerstatten. Auf die Rückforderung wird verzichtet, wenn diese das Opfer in eine schwierige wirtschaftliche Lage bringen würde.
@@ -113,7 +128,7 @@ Das Opfer kann gegen den Entscheid der kantonalen Opferhilfestelle über Entsch�
 
 ###### § 17
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^6]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^7]
 
 # E. Schlussbestimmungen
 
@@ -127,12 +142,13 @@ Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16) 
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^8]
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 53, 225.
 [^3]: SR 312.0.
 [^4]: LS 211.1.
 [^5]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^6]: Text siehe OS 53, 225.
-[^7]: In Kraft seit 1. Januar 1996 (OS 53, 251).
+[^6]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^7]: Text siehe OS 53, 225.
+[^8]: In Kraft seit 1. Januar 1996 (OS 53, 251).
