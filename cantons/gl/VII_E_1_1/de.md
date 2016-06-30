@@ -3,17 +3,19 @@ jurisdiction: "GL"
 number: "VII E/1/1"
 title: "Energiegesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/1/versions/1068/show_as_json"
+version: "2016-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20E/1/1/versions/1878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6761"
 format: "lexwork"
 ---
 
 VII E/1/1
 
-Energiegesetz
+Energiegesetz \*
 
-Vom 07.05.2000 (Stand 01.06.2013)
+(EnG)
+
+Vom 07.05.2000 (Stand 01.07.2016)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -68,7 +70,9 @@ Vom 07.05.2000 (Stand 01.06.2013)
 
 ###### Art. 6 Abgabepflicht
 
-<sup>1</sup> Für gewonnene Energie aus Anlagen mit einer installierten Leistung von mehr als 1 MW Bruttoleistung ist neben den ordentlichen Staats- und Gemeindesteuern eine jährliche Abgabe an den Kanton zu entrichten. Der Regierungsrat kann Alternativenergie von dieser Abgabe ganz oder teilweise befreien; diese Befreiung kann befristet werden.
+<sup>1</sup> Für gewonnene Energie aus Anlagen mit einer installierten Leistung von mehr als einem Megawatt Bruttoleistung sowie aus der thermischen Nutzung von Grundwasser, Erdwärme, Oberflächengewässer und Luft mit einer Leistung von mehr als einem Megawatt ist neben den ordentlichen Staats- und Gemeindesteuern eine jährliche Abgabe an den Kanton zu entrichten. \*
+
+<sup>1a</sup> Der Regierungsrat kann Alternativenergie und Betriebe mit einer grossen volkswirtschaftlichen oder kommunalen Bedeutung von dieser Abgabe ganz oder teilweise befreien; diese Befreiung kann befristet werden. Eine befristete Befreiung kann verlängert werden. \*
 
 <sup>2</sup> Für Energie, die aus einem Energieträger gewonnen wird, der bereits der Abgabepflicht gemäss Absatz 1 unterstellt ist, wie im Fall von Pumpspeicherwerken, entfällt die Abgabe.
 
@@ -83,6 +87,8 @@ Vom 07.05.2000 (Stand 01.06.2013)
 <sup>3</sup> Bei Einführung einer zusätzlichen Bemessung (z. B. Speicherzuschlag) gelten die vorstehenden Absätze sinngemäss.
 
 <sup>4</sup> Der Regierungsrat ist ermächtigt, die Höhe der jährlichen Abgabe im Rahmen der Bundesgesetzgebung zu reduzieren.
+
+<sup>4a</sup> Der Landrat legt die jährliche Abgabe für die thermische Nutzung in der Verordnung fest. \*
 
 <sup>5</sup> Die Einzelheiten der Besteuerung werden in der landrätlichen Verordnung geregelt.
 
@@ -495,6 +501,10 @@ Vom 07.05.2000 (Stand 01.06.2013)
 
 <sup>1</sup> Die Verpflichtung zur Erstellung von verbrauchsabhängigen Heizkostenabrechnungen und von verbrauchsabhängigen Warmwasserkostenabrechnungen nach Artikel 18 dieses Gesetzes gilt für Bauvorhaben, für welche das Baugesuch nach Inkrafttreten dieses Gesetzes eingereicht wird.
 
+###### Art. 62a \* Übergangsbestimmung zu den Änderungen vom 1. Mai 2016
+
+<sup>1</sup> Die Abgabepflicht für die thermische Nutzung von Grundwasser, Erdwärme, Oberflächengewässer und Luft gemäss Artikel 6 Absatz 2 gilt für Vorhaben, für welche nach dem 1. Juli 2016 um Bewilligung ersucht wird.
+
 ###### Art. 63 Gründungsvertrag NOK
 
 <sup>1</sup> Der Regierungsrat ist ermächtigt, über Änderungen des Vertrags über die Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG (NOK) endgültig zu entscheiden, wenn diese folgende Gegenstände betreffen:
@@ -537,20 +547,30 @@ SBE VII/5 161
 | 05.05.2013 | 01.06.2013 | Art. 5 Abs. 1 | geändert | SBE 2013 18 |
 | 05.05.2013 | 01.06.2013 | Art. 5 Abs. 1a | eingefügt | SBE 2013 18 |
 | 05.05.2013 | 01.06.2013 | Art. 5 Abs. 2 | geändert | SBE 2013 18 |
+| 01.05.2016 | 01.07.2016 | Erlasstitel | geändert | SBE 2016 13 |
+| 01.05.2016 | 01.07.2016 | Art. 6 Abs. 1 | geändert | SBE 2016 13 |
+| 01.05.2016 | 01.07.2016 | Art. 6 Abs. 1a | eingefügt | SBE 2016 13 |
+| 01.05.2016 | 01.07.2016 | Art. 7 Abs. 4a | eingefügt | SBE 2016 13 |
+| 01.05.2016 | 01.07.2016 | Art. 62a | eingefügt | SBE 2016 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.2000 | 01.01.2001 | Erstfassung | SBE VII/5 161 |
+| Erlasstitel | 01.05.2016 | 01.07.2016 | geändert | SBE 2016 13 |
 | Art. 5 Abs. 1 | 05.05.2013 | 01.06.2013 | geändert | SBE 2013 18 |
 | Art. 5 Abs. 1a | 05.05.2013 | 01.06.2013 | eingefügt | SBE 2013 18 |
 | Art. 5 Abs. 2 | 05.05.2013 | 01.06.2013 | geändert | SBE 2013 18 |
+| Art. 6 Abs. 1 | 01.05.2016 | 01.07.2016 | geändert | SBE 2016 13 |
+| Art. 6 Abs. 1a | 01.05.2016 | 01.07.2016 | eingefügt | SBE 2016 13 |
+| Art. 7 Abs. 4a | 01.05.2016 | 01.07.2016 | eingefügt | SBE 2016 13 |
 | Art. 56 | 02.05.2010 | 01.07.2011 | totalrevidiert | SBE XI/5 380 |
 | Art. 58 Abs. 2 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
 | Art. 58 Abs. 4 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
 | Art. 58 Abs. 5 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
 | Art. 58 Abs. 6 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 380 |
+| Art. 62a | 01.05.2016 | 01.07.2016 | eingefügt | SBE 2016 13 |
 
 [^1]: GS VII E/1/2
 [^2]: GS III G/1
