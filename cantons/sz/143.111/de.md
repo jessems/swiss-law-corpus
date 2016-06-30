@@ -3,36 +3,37 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/85672/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/85675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf"
 ---
 
 143.111
 Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente
-und der Staatskanzlei 1
+und der Staatskanzlei (VVAG) 1
 (Vom 11. September 2007)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 29 des Regierungs- und Verwaltungsorganisationsgesetzes vom
-27. November 1986, 2
+27. November 1986,2
 
 beschliesst:
 
 I. Aufgaben
-§1
+§1 3
 
 1. Staatskanzlei
 
 Der Staatskanzlei sind folgende Aufgaben zugeteilt:
 a) Sekretariat von Kantonsrat und Regierungsrat,
-b) Vorbereitung und Auswertung der Planung auf Regierungsebene,
-c) Information und Kommunikation,
-d) amtliche Publikationen,
+b) Planung und Koordination auf Regierungsebene,
+c) Information, Kommunikation und Repräsentation,
+d) amtliche Publikationen und Beglaubigungen,
 e) Beschaffung von Drucksachen und Verbrauchsmaterial,
-f) Wahlen und Abstimmungen.
-§23
+f) Wahlen und Abstimmungen,
+g) Telefonzentrale und Postwesen.
+§2 4
 
 2. Departement des Innern
 
@@ -47,22 +48,22 @@ g) Gesundheit, Spitäler und Krankenversicherung,
 h) Verkehr mit Lebensmitteln, Giften und umweltgefährdenden Stoffen,
 i) Bio- und Gentechnologie,
 j) Tierschutz, Tierseuchenbekämpfung und Fleischhygiene.
-§34
+§3 5
 
 3. Volkswirtschaftsdepartement
 
 Dem Volkswirtschaftsdepartement sind folgende Aufgaben zugeteilt:
 a) Arbeitsmarkt, Arbeitsbedingungen, Arbeitslosenversicherung,
 b) Gewerbeaufsicht, Eichwesen, Konsumentenschutz, Risikosportarten,
-c) Wirtschaftsförderung, Regionalpolitik, Tourismus, Wirtschaftsdaten,
+c) Wirtschaftsförderung, Regionalentwicklung, Tourismus, Wirtschaftsdaten,
 d) Handelsregister,
 e) Passbüro,
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 1
 
 143.111
-f) Ausländer und Integration,
+f) Ausländerwesen und Integration,
 g) Asylwesen,
 h) landwirtschaftliche Direktzahlungen und Strukturverbesserungen,
 i) landwirtschaftlicher Umwelt- und Gewässerschutz,
@@ -71,7 +72,8 @@ k) landwirtschaftliche Beratung und Weiterbildung,
 l) Raumplanung und Aufsicht über den Vollzug des Zweitwohnungsgesetzes,
 m) Koordination der Baubewilligungsverfahren,
 n) Wohnbauförderung, Mietwesen, Grundstückerwerb durch Personen im Ausland,
-o) wirtschaftliche Landesversorgung.
+o) wirtschaftliche Landesversorgung,
+p) Einwohnermeldewesen.
 §4
 
 4. Bildungsdepartement
@@ -90,7 +92,7 @@ j) Denkmalpflege, Archäologie,
 k) Kulturförderung und Kulturgüterschutz,
 l) Archive und Bibliotheken,
 m) Bundesbriefmuseum.
-§55
+§56
 
 5. Sicherheitsdepartement
 
@@ -100,18 +102,18 @@ zuständig ist,
 b) Instruktion des Regierungsrates in der Verwaltungsrechtspflege,
 c) Aufsicht über Bezirke und Gemeinden sowie öffentlichrechtliche Körperschaften,
 d) Beziehungen zu den Kirchen,
-e) Organisation der kantonalen Anklage- und Strafuntersuchungsbehörden,
+e) Strafverfolgung,
 f) Aufrechterhaltung von Sicherheit und Ordnung durch kriminal-, sicherheitsund verkehrspolizeilichen Tätigkeiten sowie Prävention,
 g) Straf- und Massnahmenvollzug,
 h) Bewährungshilfe,
 i) Gefängniswesen,
 j) Bevölkerungs- und Zivilschutz,
-k) Feuerschutz, Störfallvorsorge, Katastrophenhilfe,
+k) Feuerschutz, Katastrophenhilfe,
 l) kantonale Militär- und Wehrpflichtersatzverwaltung.
 2
 
 143.111
-§6
+§6 7
 
 6. Finanzdepartement
 
@@ -121,12 +123,10 @@ b) Steuern,
 c) Güterschätzung,
 d) Finanzausgleich,
 e) Personal,
-f) Personalversicherungen,
-g) Sachversicherungen, soweit dafür kein anderes Departement zuständig ist,
-h) Informatik,
-i) Datenschutz,
-j) Finanzkontrolle,
-k) Lotteriefonds.
+f) Versicherungen,
+g) Informatik,
+h) Datenschutz,
+i) Lotteriefonds.
 §7
 
 7. Baudepartement
@@ -142,30 +142,33 @@ g) öffentlicher Verkehr,
 h) Energienutzung,
 i) Strassen- und Schiffsverkehr, Fahrzeugabgaben,
 j) Fachstelle Beschaffungswesen.
-§8
+§8 8
 
 8. Umweltdepartement
 
 Dem Umweltdepartement sind folgende Aufgaben zugeteilt:
-a) Umweltschutz und Koordination des Vollzugs von Umweltrecht,
-b) Gewässerschutz und Koordination des Vollzugs von Gewässerschutzvorschriften,
-c) Abfallentsorgung,
-d) Jagd- und Fischerei,
-e) Natur- und Landschaftsschutz,
+a) Gewässerschutz,
+b) Umweltschutz,
+c) Natur- und Landschaftsschutz,
+d) Jagd und Wildtiere,
+e) Fischerei,
 f) Wald,
-g) Fuss- und Wanderwege,
-h) Elementarschäden,
-i) Wassernutzung und Hochwasserschutz,
-j) amtliche Vermessung und Geoinformation.
+g) Naturgefahren,
+h) Fuss- und Wanderwege,
+i) Hochwasserschutz und Renaturierungen,
+j) Wassernutzung,
+k) Amtliche Vermessung,
+l) Geoinformation.
+
 II. Gliederung
-§9
+§9 9
 1
 
 1. Staatskanzlei
 
 Die Staatskanzlei ist dem Landammann unterstellt.
 
-SRSZ 1.2.2016
+SRSZ 1.2.2017
 
 3
 
@@ -176,10 +179,11 @@ SRSZ 1.2.2016
 
 Sie ist wie folgt gegliedert:
 Kanzlei,
+Sekretariat des Kantonsrats,
 Information und Kommunikation,
 Drucksachen- und Materialverwaltung.
 
-§ 10 6
+§ 10 10
 
 2. Departement des Innern
 
@@ -193,8 +197,9 @@ b) Ämter:
 c) Anstalten:
 - Ausgleichskasse,
 - IV-Stelle,
+- Familienausgleichskasse Schwyz,
 - Laboratorium der Urkantone (Konkordatsanstalt).
-§ 11 7
+§ 11 11
 
 3. Volkswirtschaftsdepartement
 
@@ -207,7 +212,7 @@ b) Ämter:
 - Amt für Migration,
 - Amt für Landwirtschaft,
 - Amt für Raumentwicklung.
-§ 12
+§ 12 12
 
 4. Bildungsdepartement
 
@@ -221,21 +226,23 @@ b) Ämter:
 - Amt für Berufsbildung, mit den Anstalten:
 - Berufsbildungszentrum Goldau,
 - Berufsbildungszentrum Pfäffikon,
-- KV Schwyz (ab 1. August 2008),
-- KV Lachen (ab 1. August 2008).
-- Amt für Mittel- und Hochschulen, mit den Anstalten:
-- Kantonsschule Kollegium Schwyz,
-- Kantonsschule Ausserschwyz,
-- Teilschule Schwyz der Pädagogischen Hochschule Zentralschweiz.
+- Kaufmännische Berufsschule Schwyz,
+- Kaufmännische Berufsschule Lachen.
 4
 
 143.111
 -
 
+-
+
+Amt für Mittel- und Hochschulen, mit den Anstalten:
+- Kantonsschule Kollegium Schwyz,
+- Kantonsschule Ausserschwyz,
+- Pädagogische Hochschule Schwyz.
 Amt für Berufs- und Studienberatung,
 Amt für Kultur.
 
-§ 13 8
+§ 13 13
 
 5. Sicherheitsdepartement
 
@@ -250,7 +257,7 @@ b) Ämter:
 - Kantonspolizei,
 - Amt für Justizvollzug,
 - Amt für Militär, Feuer- und Zivilschutz.
-§ 14 9
+§ 14 14
 
 6. Finanzdepartement
 
@@ -260,10 +267,11 @@ a) Stabstelle:
 b) Ämter:
 - Amt für Finanzen,
 - Steuerverwaltung,
-- Finanzkontrolle,
 - Personalamt,
 - Amt für Informatik.
-c) Anstalt:
+c) Administrativ zugeordnet:
+- Finanzkontrolle,
+- Öffentlichkeits- und Datenschutzbeauftragter,
 - Pensionskasse.
 § 15
 
@@ -277,6 +285,12 @@ b) Ämter:
 - Tiefbauamt,
 - Verkehrsamt,
 - Amt für öffentlichen Verkehr.
+
+SRSZ 1.2.2017
+
+5
+
+143.111
 § 16
 
 8. Umweltdepartement
@@ -287,64 +301,76 @@ a) Stabstelle:
 b) Ämter:
 - Amt für Umweltschutz,
 - Amt für Natur, Jagd und Fischerei,
-SRSZ 1.2.2016
-
-5
-
-143.111
--
-
-Amt für Wald und Naturgefahren,
-Amt für Wasserbau,
-Amt für Vermessung und Geoinformation.
-
+- Amt für Wald und Naturgefahren,
+- Amt für Wasserbau,
+- Amt für Vermessung und Geoinformation.
 III. Schlussbestimmungen
 § 17
 
 1. Aufhebung bisherigen Rechts
 
 Die Verordnung über die Aufgaben und die Gliederung der Departemente und
-der Staatskanzlei vom 16. Juni 1992 10 wird aufgehoben.
+der Staatskanzlei vom 16. Juni 1992 15 wird aufgehoben.
 § 18
 
 2. Veröffentlichung, Inkrafttreten
 
-Diese Verordnung tritt am 1. Juli 2008 in Kraft. 11
+Diese Verordnung tritt am 1. Juli 2008 in Kraft. 16
 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
 1
 2
 
 1
-
 GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a), vom 7. Dezember 2010
 (Anpassung StPO und JV, GS 22-131h), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63b), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 2369b), vom 29. Oktober 2013 (GS 23-88) vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97), vom 17. November 2015 (GS 24-54) und vom 9. Dezember
-2015 (FHV, GS 24-60c).
+Kantonsverfassung, GS 23-97), vom 17. November 2015 (GS 24-54), vom 9. Dezember 2015
+(FHV, GS 24-60c) und vom 28. Juni 2016 (GS 24-73).
 2
 SRSZ 143.110.
 3
-Bst. b in der Fassung vom 18. Dezember 2012.
+Bst. b, c, d und f in der Fassung vom und Bst. g neu eingefügt am 28. Juni 2016.
 4
-Bst. b in der Fassung vom 29. Oktober 2013; Bst. l in der Fassung vom 17. November 2015.
-5
-Bst. k in der Fassung vom 26. März 2013.
-6
 Bst. b in der Fassung vom 18. Dezember 2012.
+5
+Bst. b in der Fassung vom 29. Oktober 2013; Bst. l in der Fassung vom 17. November 2015;
+Bst. c, f und o in der Fassung vom und Bst. p neu eingefügt am 28. Juni 2016.
+6
+Bst. k in der Fassung vom 26. März 2013; Bst. e und k in der Fassung vom 28. Juni 2016.
 7
-Bst. b in der Fassung vom 18. Juni 2008.
+Bst. f, g, h und i in der Fassung vom und Bst. j und k aufgehoben am 28. Juni 2016.
 8
-Bst. b in der Fassung vom 7. Dezember 2010.
+Bst. a, b, c, d, e, f, g, h, i, j, k und l in der Fassung vom 28. Juni 2016.
 9
-Bst. b in der Fassung vom 9. Dezember 2015.
+Abs. 2 2 und 3. Spiegelstrich in der Fassung vom und 4. Spiegelstrich neu eingefügt am 28.
+Juni 2016.
 10
-GS 18-237.
+Bst. b in der Fassung vom 18. Dezember 2012; Bst. c 3. Spiegelstrich in der Fassung vom und
+4. Spiegelstrich neu eingefügt am 28. Juni 2016.
 11
+Bst. b in der Fassung vom 18. Juni 2008.
+12
+Bst. b 2. Spiegelstrich 3. und 4. Subspiegelstrich, 3. Spiegelstrich 3. Subspiegelstrich in der
+Fassung vom 28. Juni 2016.
+13
+Bst. b in der Fassung vom 7. Dezember 2010.
+14
+Bst. b und c in der Fassung vom 28. Juni 2016.
+
+6
+
+143.111
+15
+
+GS 18-237.
 Abl 2007 1712; Änderungen vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 7.
 Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar
 2013 (Abl. 2012 2958), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 29.
 Oktober 2013 am 1. Januar 2014 (Abl 2013 2546), vom 17. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2974), vom 17. November 2015 am 1. Januar 2016 (Abl 2015 2668) und vom
-9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+2014 (Abl 2013 2974), vom 17. November 2015 am 1. Januar 2016 (Abl 2015 2668), vom 9.
+Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) und vom 28. Juni 2016 am 1. Juli 2016
+(Abl 2016 1572) in Kraft getreten.
+16
 
-6
+SRSZ 1.2.2017
+
+7
