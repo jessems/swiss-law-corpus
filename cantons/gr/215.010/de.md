@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.010"
 title: "Verordnung zum Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52487/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9871"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 215.010
 
 Verordnung zum Kindes- und Erwachsenenschutz (KESV)
-Vom 11. Dezember 2012 (Stand 1. Januar 2013)
+Vom 11. Dezember 2012 (Stand 1. Juli 2016)
 
 Gestützt auf Art. 66 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch1)
 von der Regierung erlassen am 11. Dezember 2012
@@ -63,14 +63,15 @@ BR 210.100
 Als anerkannter Abschluss gilt ein Abschluss auf Bachelorstufe an einer universi tären oder pädagogischen Hochschule, Fachhochschule oder einer gleichwertigen
 Ausbildungsstätte.
 Art. 3
-2. Vergütung nebenamtlicher Behördenmitglieder
+2. Entschädigung nebenamtlicher Behördenmitglieder *
 1
-Die Vergütung von nebenamtlichen Behördenmitgliedern für Sitzungen, Aktenstudium oder andere Tätigkeiten erfolgt durch ein Entgelt pro Tag oder bei der Festsetzung eines fixen beziehungsweise eines minimalen Pensums durch eine monatliche
-Pauschale.
+Für Sitzungen, Aktenstudium oder andere Tätigkeiten erhalten die nebenamtlichen
+Behördenmitglieder eine Entschädigung pro Tag oder, bei der Festsetzung eines fixen beziehungsweise eines minimalen Pensums, eine monatliche Pauschale. *
 2
-Die Arbeitsentschädigung pro Tag beträgt zwischen 500 und 800 Franken. Die Regierung legt den konkreten Ansatz bei der Wahl unter Berücksichtigung der zeitli chen Belastung und der erforderlichen Fachkenntnisse fest.
+Die Entschädigung pro Tag beträgt zwischen 500 und 800 Franken. Die Regierung
+legt den konkreten Ansatz bei der Wahl unter Berücksichtigung der zeitlichen Belastung und der erforderlichen Fachkenntnisse fest. *
 3
-Im Übrigen gelten die Vorschriften der Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden.
+Im Übrigen gelten die Vorschriften der Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden1). *
 Art. 4
 3. Unvereinbarkeit
 1
@@ -83,22 +84,29 @@ Art. 5
 Erreichbarkeit
 1
 Jede Kindes- und Erwachsenenschutzbehörde stellt ihre Stellvertretung und die jederzeitige Erreichbarkeit sicher.
-
-2
-
-215.010
 Art. 6
 Geschäftsleitung
 1
-Nebst den im Gesetz aufgeführten Aufgaben bestimmt die Geschäftsleitung insbesondere:
-a)
-den allgemeinen Geschäftsbetrieb, die Geschäfts- und Verfahrensabläufe sowie die Kompetenzen und Zuständigkeiten innerhalb der Kindes- und Erwachsenenschutzbehörden;
-b)
-die allgemeine Zusammenarbeit mit betroffenen Behörden und Institutionen.
+Die Geschäftsleitung regelt ihre Organisation und die ihr durch Gesetz übertragenen Aufgaben in einer Geschäftsordnung. *
+a) * …
+b) * …
 2
-Die Geschäftsleitung ist die zentrale Behörde für die Haager Kindes- und Erwachsenenschutzübereinkommen 1) sowie die Vollstreckungsbehörde für die Rückführung von entführten Kindern2).
+Die Geschäftsleitung ist die zentrale Behörde für die Haager Kindes- und Erwachsenenschutzübereinkommen 2) sowie die Vollstreckungsbehörde für die Rückführung von entführten Kindern3).
 3
-Das Sekretariat wird vom unterstützenden Dienst derjenigen Kindes- und Erwachsenenschutzbehörde geführt, welcher die oder der Vorsitzende angehört.
+…*
+
+1)
+2)
+
+3)
+
+2
+
+BR 170.420
+Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE; SR 211.222.32)
+Art. 12 Abs. 1 BG-KKE
+
+215.010
 Art. 7
 Personalrechtliche Zuständigkeit
 1
@@ -126,36 +134,28 @@ Art. 10
 2. bei schweren Eingriffen in Persönlichkeitsrechte
 1
 Als schwerer Eingriff in die Persönlichkeitsrechte gelten insbesondere der Entzug
-der Handlungsfähigkeit sowie der Obhutsentzug oder der Entzug der elterlichen Sorge.
-1)
-
-2)
-
-Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE; SR 211.222.32)
-Art. 12 Abs. 1 BG-KKE
-
-3
-
-215.010
+der Handlungsfähigkeit sowie die Aufhebung des Aufenthaltsbestimmungsrechts
+oder der Entzug der elterlichen Sorge. *
 Art. 11
-3. der Wohnsitzgemeinde
+3. des Gemeinwesens *
 1
-Der Wohnsitzgemeinde ist vor dem Entscheid Gelegenheit zur Stellungnahme zu
-geben, sofern sie durch die geplante Massnahme in ihren Interessen, insbesondere finanzieller Art, wesentlich berührt wird. Bei Gefahr im Verzug ist ihr nachträglich
-Gelegenheit zur Stellungnahme zu geben.
+Dem Gemeinwesen, welches für die öffentlich-rechtliche Unterstützung zuständig
+ist, ist vor dem Entscheid Gelegenheit zur Stellungnahme zu geben, sofern es durch
+die geplante Massnahme in seinen Interessen, insbesondere finanzieller Art, wesent lich berührt wird. Bei Gefahr im Verzug ist ihm nachträglich Gelegenheit zur Stellungnahme zu geben. *
 Art. 12
 Amtliche Mitteilungen
 1
-Entscheide sind im Dispositiv insbesondere mitzuteilen:
-a)
-den Wohnsitzgemeinden, sofern die Entscheide eine Kostenfolge für sie zur
-Folge haben oder haben können;
+Entscheide sind im Dispositiv oder mit einem Auszug daraus insbesondere mitzu teilen: *
+a) * den Gemeinwesen, welche für die öffentlich-rechtliche Unterstützung zuständig sind, sofern die Entscheide eine Kostenfolge für sie zur Folge haben oder
+haben können;
 b)
 den Einwohnerkontrollen, sofern eine Aktualisierung der Daten im
 Einwohnerregister oder im Stimmregister erforderlich ist;
-c)
-den Schulbehörden, sofern ein Obhutsentzug vorliegt oder die elterliche Sorge
-betroffen ist;
+3
+
+215.010
+c) * den Schulbehörden, sofern eine Aufhebung des Aufenthaltsbestimmungsrechts
+vorliegt oder die elterliche Sorge betroffen ist;
 d)
 den Grundbuchämtern, sofern die Handlungsfähigkeit einer Grundeigentümerin oder eines Grundeigentümers eingeschränkt wird;
 e)
@@ -183,9 +183,6 @@ werden.
 4
 Der Entscheid kann beim Departement angefochten werden. Das Verfahren richtet
 sich nach dem Gesetz über die Verwaltungsrechtspflege.
-4
-
-215.010
 Art. 15
 Ernennung durch Aufsichtsbehörde
 1
@@ -195,6 +192,9 @@ zweckmässige Organisation für die korrekte Aufgabenerfüllung, sucht die Kinde
 Kommt keine Einigung zustande, kann die Kindes- und Erwachsenenschutzbehörde beim Departement ein begründetes Gesuch um Ernennung einer Berufsbei ständin oder eines Berufsbeistandes einreichen, sofern ein Missverhältnis zwischen
 dem tatsächlichen und dem erforderlichen Personal besteht.
 
+4
+
+215.010
 2.2. FÜHRUNG DER BEISTANDSCHAFTEN UND
 VORMUNDSCHAFTEN
 Art. 16
@@ -223,16 +223,13 @@ Budget
 1
 Umfasst die Vertretungsbeistandschaft für die Vermögensverwaltung auch das Einkommen, kann die Kindes- und Erwachsenenschutzbehörde die Einreichung eines
 Budgets verlangen.
-
-5
-
-215.010
 Art. 20
 
 Rechenschaftsablage
 1. Inhalt
 1
-Die Rechenschaftsablage umfasst die Berichterstattung und die Rechnung.
+Die Rechenschaftsablage umfasst die Berichterstattung und gegebenenfalls die
+Rechnung. *
 2
 Die Rechnung umfasst:
 a)
@@ -245,7 +242,12 @@ sämtliche Einnahmen und Ausgaben während der Rechnungsperiode.
 Die Einnahmen und Ausgaben sind mit Belegen auszuweisen.
 4
 Bei der Rechnungsablage sind sämtliche Belege und Vermögensnachweise vorzulegen.
+
 5
+
+215.010
+5
+
 Der Rechnungsabschluss ist von der Mandatsträgerin oder dem Mandatsträger zu
 unterzeichnen.
 6
@@ -280,11 +282,7 @@ In Einrichtungen mit ärztlicher Leitung sind die diensthabenden Chefärztinnen 
 Chefärzte oder deren Stellvertretung zuständig für:
 a)
 die Zurückbehaltung freiwillig Eingetretener (Art. 427 Abs. 1 ZGB);
-6
-
-215.010
 b)
-
 die Entlassung (Art. 428 Abs. 2 ZGB, Art. 429 Abs. 3 ZGB und Art. 53 Abs. 1
 EGzZGB);
 c)
@@ -297,6 +295,10 @@ die Anordnung von Massnahmen, welche die Bewegungsfreiheit einschränken
 2
 In Einrichtungen ohne ärztliche Leitung obliegen die Zuständigkeiten gemäss Absatz 1 der Leitung oder der Stellvertretung aus dem pflegerischen oder betreuerischen Bereich. Die Heimärztin oder der Heimarzt beziehungsweise die behandelnde
 Ärztin oder der behandelnde Arzt ist einzubeziehen.
+
+6
+
+215.010
 Art. 24
 Vertrauensperson
 1
@@ -321,21 +323,15 @@ bei Entscheiden, die in der Einzelzuständigkeit eines Behördenmitgliedes liege
 Fr. 100.– bis 10 000.–
 3
 In Verfahren, die einen besonders grossen Aufwand verursachen, darf eine Entscheidgebühr bis 100 000 Franken erhoben werden.
-Art. 26
-Kosten für Sachverhaltsabklärung
-1
-Die von Dritten in Rechnung gestellten Kosten für die Sachverhaltsabklärung sind
-Bestandteil der Verfahrenskosten.
+Art. 26 *
+
+…
+
 Art. 27
 Kostentragung
 1
 Die Verfahrenskosten sind von der betroffenen Person zu tragen.
-
-7
-
-215.010
 2
-
 In Kindesschutzverfahren und in Verfahren betreffend den persönlichen Verkehr,
 die elterliche Sorge oder den Unterhalt werden die Kosten in der Regel den Eltern je
 zur Hälfte auferlegt. Bei Vorliegen besonderer Umstände kann eine andere Kostenaufteilung verfügt werden.
@@ -346,12 +342,20 @@ Besondere Umstände, die den teilweisen oder ganzen Verzicht auf die Erhebung
 von Verfahrenskosten rechtfertigen, können insbesondere vorliegen bei:
 a)
 Absehen von der Anordnung einer Massnahme;
-b)
-Kindesschutzmassnahmen, sofern das Vermögen der Eltern unter dem Freibetrag von 10 000 Franken liegt und deren Einkommen nur knapp ausreicht, um
-ihren Verpflichtungen nachzukommen und ihren Lebensunterhalt zu bestreiten;
+b) * Kindesschutzmassnahmen, sofern das Einkommen der Eltern, des sorgeberechtigten oder des unterhaltspflichtigen Elternteils nur knapp ausreicht, um
+den Verpflichtungen nachzukommen und den Lebensunterhalt zu bestreiten,
+und sofern das Vermögen unter dem Freibetrag von 10 000 Franken liegt;
 c)
 Personen, die nachweislich auf die Unterstützung der öffentlichen Sozialhilfe
 angewiesen sind.
+
+7
+
+215.010
+2
+
+Die Einkommens- und Vermögensverhältnisse sind von der betroffenen Person,
+den Eltern, dem sorgeberechtigten oder dem unterhaltspflichtigen Elternteil gegenüber der Kindes- und Erwachsenenschutzbehörde offen zu legen. *
 
 4.2. MASSNAHMEKOSTEN
 Art. 29
@@ -361,28 +365,28 @@ Entschädigung und Spesenersatz
 1
 Die Entschädigung für die Führung von Beistandschaften und Vormundschaften
 bemisst sich in der Regel nach dem zeitlichen Aufwand, der für die sachgerechte
-Aufgabenerfüllung notwendig ist.
+Aufgabenerfüllung notwendig ist, sowie nach den persönlichen Verhältnissen der
+betroffenen Person. *
 2
-Die Kindes- und Erwachsenenschutzbehörde kann in ihrem Entscheid über die Errichtung einer Massnahme ein Kostendach vorsehen.
+Die Kindes- und Erwachsenenschutzbehörde kann in ihrem Entscheid ein Kostendach vorsehen. *
 3
-Die konkrete Entschädigung und den Spesenersatz legt die Kindes- und Erwach senenschutzbehörde in der Regel mit der Abnahme des Rechenschaftsberichtes fest.
+Die konkrete Entschädigung und den Spesenersatz legt die Kindes- und Erwach senenschutzbehörde in der Regel auf Antrag mit der Abnahme des Rechenschaftsberichtes fest. *
 Art. 30
-2. Berufsbeiständinnen und Berufsbeistände
+2. Entschädigung für Berufsbeiständinnen und Berufsbeistände *
 1
-Die Entschädigung der Berufsbeiständinnen und -beistände erfolgt mittels Stundenansatz. Dieser beträgt zwischen 90 und 120 Franken und wird von der Kindesund Erwachsenenschutzbehörde festgelegt.
+Die Entschädigung erfolgt mittels Stundenansatz. Dieser beträgt zwischen 90 und
+120 Franken und wird von der Kindes- und Erwachsenenschutzbehörde festgelegt. *
+1bis
+Die Entschädigung im Erwachsenenschutz beträgt pro Jahr in der Regel zwischen
+500 und 10 000 Franken. In ausserordentlichen Fällen kann von der Obergrenze von
+10 000 Franken abgewichen werden. *
 2
-Die Entschädigung für die Führung von Beistandschaften und Vormundschaften im
-Kindesschutz erfolgt in der Regel durch eine Pauschale. Diese beträgt pro Jahr zwischen 500 und 5000 Franken und kann bei besonderer Beanspruchung angemessen
-erhöht, höchstens jedoch verdoppelt werden.
+Die Entschädigung im Kindesschutz erfolgt in der Regel durch eine Pauschale.
+Diese beträgt pro Jahr zwischen 500 und 5000 Franken und kann bei besonderer Beanspruchung angemessen erhöht, höchstens jedoch verdoppelt werden. *
 3
-Die Entschädigung stellt einen Beitrag an die Lohn- und Infrastrukturkosten sowie
-die Spesen dar.
-
-8
-
-215.010
+Die Entschädigung stellt einen Beitrag an die Betriebskosten der Berufsbeistandschaft dar. *
 Art. 31
-3. Private Beiständinnen und Beistände
+3. Entschädigung für private Beiständinnen und Beistände *
 1
 Private Beiständinnen und Beistände werden in der Regel durch eine Pauschale
 entschädigt.
@@ -396,37 +400,43 @@ festgelegt werden. Der Stundenansatz beträgt 30 Franken.
 Erfordert die Beistandschaft die Ernennung einer Fachperson, kann diese für die
 konkreten fachspezifischen Verrichtungen nach dem üblichen Stundenansatz des
 entsprechenden Berufstarifs entschädigt werden.
-5
-Spesen und Barauslagen werden erstattet, sofern sie ausgewiesen sind und erforderlich waren. Eine pauschale Spesenentschädigung kann im Voraus mit der Kindesund Erwachsenenschutzbehörde vereinbart werden.
-Art. 32
-Verzicht auf Kostenerhebung im Kindesschutz
-1
-Auf die Erhebung von Massnahmekosten kann teilweise oder ganz verzichtet werden, wenn das Vermögen der Eltern unter dem Freibetrag von 10 000 Franken liegt
-und deren Einkommen nur knapp ausreicht, um ihren Verpflichtungen nachzukommen und ihren Lebensunterhalt zu bestreiten.
-Art. 33
+8
 
-Inkasso
-1. Berufsbeistandschaft
+215.010
+5
+
+…*
+
+Art. 32 *
+
+…
+
+Art. 32a *
+4. Spesenersatz
 1
-Für das Inkasso der Entschädigung, des Spesenersatzes und die Barauslagen der
-Berufsbeiständinnen und Berufsbeistände ist die Trägerschaft der jeweiligen Berufsbeistandschaft zuständig.
-Art. 34
-2. private Mandatsträger
-1
-Sofern nicht Dritte zahlungspflichtig sind und keine öffentlich-rechtliche Unterstützungspflicht des Gemeinwesens besteht, werden die Entschädigung, der Spesenersatz sowie die Barauslagen der privaten Beiständinnen und Beistände in der Regel
-vorläufig durch die Kindes- und Erwachsenenschutzbehörde getragen.
+Spesen werden ersetzt, sofern sie ausgewiesen sind und erforderlich waren.
 2
-Trägt die Kindes- und Erwachsenenschutzbehörde die Kosten für Entschädigung,
-Spesen und Barauslagen vorläufig, geht der Rückerstattungsanspruch auf sie über.
+Ein pauschaler Spesenersatz kann im Voraus mit der Kindes- und Erwachsenenschutzbehörde vereinbart werden.
+Art. 33
+Inkasso zugunsten der Berufsbeistandschaft *
+1
+Für das Inkasso der Entschädigung und des Spesenersatzes der Berufsbeiständinnen und Berufsbeistände ist die Trägerschaft der jeweiligen Berufsbeistandschaft zuständig. *
+Art. 34
+
+Vorläufige Kostentragung und Inkasso zugunsten privater Beiständinnen und Beistände *
+1
+Die Kindes- und Erwachsenenschutzbehörde bevorschusst in der Regel die Entschädigung und den Spesenersatz der privaten Beiständinnen und Beistände. *
+2
+Bevorschusst die Kindes- und Erwachsenenschutzbehörde die Entschädigung und
+den Spesenersatz, geht der Rückerstattungsanspruch auf sie über. *
+3
+Für das Inkasso der Entschädigung und des Spesenersatzes der privaten Beiständinnen und Beistände ist die Finanzverwaltung zuständig. *
 Art. 35
 Vorsorgeauftrag
 1
 Sofern der Vorsorgeauftrag die Entschädigung nicht regelt, richtet sich die Entschädigung der beauftragten Person nach der Entschädigung und dem Spesenersatz der
 privaten Beiständinnen und Beistände.
 
-9
-
-215.010
 5. Aufsicht
 Art. 36
 Zuständigkeit und Aufgaben
@@ -439,7 +449,12 @@ b)
 die Durchführung von Inspektionen;
 c)
 die Überprüfung der Aus- und Weiterbildung der Behördenmitglieder.
+
+9
+
+215.010
 2
+
 Gegen ordnungswidrige Zustände schreitet das Departement von Amtes wegen
 oder auf Beschwerde hin ein und kann insbesondere:
 a)
@@ -469,10 +484,6 @@ der Kreise für das Vormundschaftswesen und die Amtsvormundschaften vom
 2
 Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung aufgehoben werden, so finden die entsprechenden Bestimmungen des Schweizerischen
 Zivilgesetzbuches und der kantonalen Einführungsgesetzgebung Anwendung.
-
-10
-
-215.010
 Art. 39
 Änderung bisherigen Rechts
 1
@@ -482,14 +493,20 @@ Art. 40
 1
 Die Entschädigung und der Spesenersatz für die Mandatsführung bis zum Zeit punkt des Inkrafttretens dieser Verordnung berechnen sich nach dem bisherigen
 Recht.
+2
+Verfahren, die bei Inkrafttreten der Änderungen hängig sind, werden nach neuem
+Recht fortgeführt. *
+1)
+
+10
+
+Der Anhang ist nicht im BR enthalten, siehe KA 2012, S. 4080 ff.
+
+215.010
 Art. 41
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
-
-1)
-
-Der Anhang ist nicht im BR enthalten, siehe KA 2012, S. 4080 ff.
 
 11
 
@@ -498,37 +515,405 @@ Der Anhang ist nicht im BR enthalten, siehe KA 2012, S. 4080 ff.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.12.2012
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
 
 12
 
 Inkrafttreten
 01.01.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 3
+Art. 10 Abs. 1
+Art. 11
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, c)
+Art. 20 Abs. 1
+Art. 26
+Art. 28 Abs. 1, b)
+Art. 28 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 1bis
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 31 Abs. 5
+Art. 32
+Art. 32a
+Art. 33
+Art. 33 Abs. 1
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 40 Abs. 2
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
 
 215.010
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 3
+Art. 10 Abs. 1
+Art. 11
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, c)
+Art. 20 Abs. 1
+Art. 26
+Art. 28 Abs. 1, b)
+Art. 28 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 30
+Art. 30 Abs. 1
+Art. 30 Abs. 1bis
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 31 Abs. 5
+Art. 32
+Art. 32a
+Art. 33
+Art. 33 Abs. 1
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 40 Abs. 2
 
 Beschluss
 11.12.2012
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
+21.06.2016
 
 Inkrafttreten
 01.01.2013
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
 
 13
