@@ -3,136 +3,110 @@ jurisdiction: "FR"
 number: "114.21.12"
 title: "Verordnung über die Informatikplattform für die Einwohnerregisterdaten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30880/de"
+version: "2016-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.12/versions/6200/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6393"
-format: "pdf"
+format: "lexwork"
 ---
 
 114.21.12
-Verordnung
-vom 14. Juni 2010
 
-über die Informatikplattform für die
-Einwohnerregisterdaten
+Verordnung über die Informatikplattform für die Einwohnerregisterdaten
+
+vom 14.06.2010 (Fassung in Kraft getreten am 01.07.2016)
+
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Änderung vom 16. November 2009 des Gesetzes vom 23.
-Mai 1986 über die Einwohnerkontrolle;
+
+gestützt auf die Änderung vom 16. November 2009 des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle;
+
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung:
-a) legt das Bewilligungsverfahren und die Modalitäten für den Zugriff auf
-die Daten der kantonalen Informatikplattform gemäss Artikel 16 des
-Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle fest;
-b) präzisiert die Regeln für die Anmeldung der Personen, die in
-Kollektivhaushalten
-gemäss
-Artikel
-2
-Bst.
-abis
-der
-Registerharmonisierungsverordnung vom 21. November 2007 wohnen;
-c) bezeichnet die Behörde, die die Informatikstandards für den Austausch
-von Daten über die kantonale Informatikplattform festlegt.
-Art. 2
+<sup>1</sup> Diese Verordnung:
 
-Zugriff auf die Daten der kantonalen Informatikplattform
-a) Einreichen und Inhalt des Gesuchs
-1 Wer auf Daten der kantonalen Informatikplattform zugreifen will, muss
-auf dem dafür bestimmten Formular beim Amt für Bevölkerung und
-Migration (das Amt) ein Gesuch einreichen.
-2 Das Gesuch muss mindestens folgende Angaben enthalten:
+- a) legt das Bewilligungsverfahren und die Modalitäten für den Zugriff auf die Daten der kantonalen Informatikplattform gemäss Artikel 16 des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle fest;
+- b) präzisiert die Regeln für die Anmeldung der Personen, die in Kollektivhaushalten gemäss Artikel 2 Bst. a<sup>bis</sup> der Registerharmonisierungsverordnung vom 21. November 2007 wohnen;
+- c) bezeichnet die Behörde, die die Informatikstandards für den Austausch von Daten über die kantonale Informatikplattform festlegt.
 
-a) genaue und detaillierte Bezeichnung der Daten, für die das
-Zugriffsrecht verlangt wird;
-b) Begründung, warum der Gesuchsteller den Zugriff auf diese Daten
-benötigt;
+###### Art. 2 Zugriff auf die Daten der kantonalen Informatikplattform – Einreichen und Inhalt des Gesuchs
 
-1
+<sup>1</sup> Wer auf Daten der kantonalen Informatikplattform zugreifen will, muss auf dem dafür bestimmten Formular beim Amt für Bevölkerung und Migration (das Amt) ein Gesuch einreichen.
 
-Einwohnerregisterdaten, Informatikplattform – V
+<sup>2</sup> Das Gesuch muss mindestens folgende Angaben enthalten:
 
-114.21.12
+- a) genaue und detaillierte Bezeichnung der Daten, für die das Zugriffsrecht verlangt wird;
+- b) Begründung, warum der Gesuchsteller den Zugriff auf diese Daten benötigt;
+- c) Umfang des verlangten Zugriffs (Konsultation, Herunterladen oder Austausch der Daten);
+- d) Frequenz des Zugriffs auf die Daten der Plattform.
 
-c) Umfang des verlangten Zugriffs (Konsultation oder Herunterladen der
-Daten);
-d) Frequenz des Zugriffs auf die Daten der Plattform.
-Art. 3
-b) Verfahrensablauf
-1 Das Amt unterbreitet die vollständig ausgefüllten Gesuche der kantonalen
-Aufsichtsbehörde für Öffentlichkeit und Datenschutz zur Stellungnahme.
-2 Es leitet danach das Gesuch zusammen mit der oben erwähnten
-Stellungnahme an die Sicherheits- und Justizdirektion (die Direktion) zum
-Entscheid weiter.
-3 Der Entscheid wird dem Gesuchsteller zugestellt und der kantonalen
-Aufsichtsbehörde für Öffentlichkeit und Datenschutz, dem Amt sowie dem
-Amt für Informatik und Telekommunikation mitgeteilt.
-4 Das Verfahren ist kostenlos.
+###### Art. 3 Zugriff auf die Daten der kantonalen Informatikplattform – Verfahrensablauf
 
-Art. 4
+<sup>1</sup> Das Amt unterbreitet die vollständig ausgefüllten Gesuche der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz zur Stellungnahme. Im Fall eines Gesuchs betreffend Austausch der Daten muss es ebenfalls die Stellungnahme des Amts für Informatik und Telekommunikation zur technischen Machbarkeit des Gesuchs und zum Kostenvoranschlag einholen.
 
-c) Gültigkeitsdauer und Entzug der Bewilligung
+<sup>2</sup> Es leitet danach das Gesuch zusammen mit der oben erwähnten Stellungnahme an die Sicherheits- und Justizdirektion (die Direktion) zum Entscheid weiter.
 
-1 Die Bewilligung ist unbefristet.
-2 Das Amt prüft in Zusammenarbeit mit der kantonalen Aufsichtsbehörde
+<sup>3</sup> Der Entscheid wird dem Gesuchsteller zugestellt und der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz, dem Amt sowie dem Amt für Informatik und Telekommunikation mitgeteilt.
 
-für Öffentlichkeit und Datenschutz regelmässig die erteilten Bewilligungen.
+<sup>4</sup> Das Verfahren ist kostenlos. Falls jedoch Arbeiten unternommen werden müssen, um dem Gesuch zu entsprechen, gehen die Kosten zulasten des Gesuchstellers.
 
-3 Entspricht das Zugriffsrecht nicht mehr den gesetzlichen Anforderungen,
+<sup>5</sup> Kosten für die technische Wartung der Schnittstelle für den Datenaustausch gehen zulasten des Gesuchstellers. Dieser kann jedoch auf die Aufrechterhaltung des Austauschs verzichten; gegebenenfalls wird dieser ausser Betrieb gesetzt.
 
-so teilt das Amt dies der Direktion mit; die Direktion kann die Bewilligung
-entziehen.
-4 Nach Entzug einer Bewilligung kann die Direktion ohne neues
-schriftliches Gesuch eine Bewilligung erteilen, wenn sie über alle Angaben
-nach den Artikeln 2 und 3 verfügt. Der Entscheid wird den in Artikel 3
-Abs. 3 erwähnten Organen mitgeteilt.
-Art. 5
-Kollektivhaushalte
-1 In die Einwohnerregister werden die Personen eingetragen, die in
-folgenden Kollektivhaushalten wohnen:
-a) in Alters- und Pflegeheimen;
-b) in Internaten und Studentenwohnheimen;
-c) in Institutionen für Behinderte;
-d) in Klöstern und anderen Unterkünften religiöser Vereinigungen.
-2 Die Leitungen der Institutionen und Anstalten melden die Personen an.
-Die volljährigen Personen, die in Kollektivhaushalten nach den Buchstaben
-b und d wohnen, müssen sich gemäss Artikel 6 Abs. 2 des Gesetzes vom
+###### Art. 4 Zugriff auf die Daten der kantonalen Informatikplattform – Gültigkeitsdauer und Entzug der Bewilligung
 
-2
+<sup>1</sup> Die Bewilligung ist unbefristet.
 
-Einwohnerregisterdaten, Informatikplattform – V
+<sup>2</sup> Das Amt prüft in Zusammenarbeit mit der kantonalen Aufsichtsbehörde für Öffentlichkeit und Datenschutz regelmässig die erteilten Bewilligungen.
 
-114.21.12
+<sup>3</sup> Entspricht das Zugriffsrecht nicht mehr den gesetzlichen Anforderungen, so teilt das Amt dies der Direktion mit; die Direktion kann die Bewilligung entziehen.
 
-23. Mai 1986 über die Einwohnerkontrolle jedoch grundsätzlich persönlich
-beim Vorsteher der Einwohnerkontrolle anmelden.
-3 Die Daten der Personen, die in anderen Kollektivhaushalten nach Artikel
-2 Bst. abis der Registerharmonisierungsverordnung vom 21. November
-2007 wohnen, werden von der Anstaltsleitung direkt an das Bundesamt für
-Statistik nach dessen Anweisungen übermittelt.
-Art. 6
-Elektronische Standards
-Soweit das Bundesrecht nichts anderes bestimmt, legt das Amt für
-Informatik und Telekommunikation die elektronischen Standards für den
-Austausch von Einwohnerregisterdaten zwischen den Gemeinden, dem
-Kanton und dem Bund fest. Es hört vorgängig den Freiburger
-Gemeindeverband an.
-Art. 7
-Änderung bisherigen Rechts
-Der Beschluss vom 16. Dezember 1986 zur Festsetzung der Gebühren in
-Angelegenheiten der Einwohnerkontrolle (SGF 114.21.16) wird wie folgt
-geändert:
-…
-Art. 8
+<sup>4</sup> Nach Entzug einer Bewilligung kann die Direktion ohne neues schriftliches Gesuch eine Bewilligung erteilen, wenn sie über alle Angaben nach den Artikeln 2 und 3 verfügt. Der Entscheid wird den in Artikel 3 Abs. 3 erwähnten Organen mitgeteilt.
 
-Inkrafttreten
+###### Art. 5 Kollektivhaushalte
 
-Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+<sup>1</sup> In die Einwohnerregister werden die Personen eingetragen, die in folgenden Kollektivhaushalten wohnen:
 
-3
+- a) in Alters- und Pflegeheimen;
+- b) in Internaten und Studentenwohnheimen;
+- c) in Institutionen für Behinderte;
+- d) in Klöstern und anderen Unterkünften religiöser Vereinigungen.
+
+<sup>2</sup> Die Leitungen der Institutionen und Anstalten melden die Personen an. Die volljährigen Personen, die in Kollektivhaushalten nach den Buchstaben b und d wohnen, müssen sich gemäss Artikel 6 Abs. 2 des Gesetzes vom 23. Mai 1986 über die Einwohnerkontrolle jedoch grundsätzlich persönlich beim Vorsteher der Einwohnerkontrolle anmelden.
+
+<sup>3</sup> Die Daten der Personen, die in anderen Kollektivhaushalten nach Artikel 2 Bst. abis der Registerharmonisierungsverordnung vom 21. November 2007 wohnen, werden von der Anstaltsleitung direkt an das Bundesamt für Statistik nach dessen Anweisungen übermittelt.
+
+###### Art. 6 Elektronische Standards
+
+<sup>1</sup> Soweit das Bundesrecht nichts anderes bestimmt, legt das Amt für Informatik und Telekommunikation die elektronischen Standards für den Austausch von Einwohnerregisterdaten zwischen den Gemeinden, dem Kanton und dem Bund fest. Es hört vorgängig den Freiburger Gemeindeverband an.
+
+###### Art. 7 Änderung bisherigen Rechts
+
+<sup>1</sup> Der Beschluss vom 16. Dezember 1986 zur Festsetzung der Gebühren in Angelegenheiten der Einwohnerkontrolle (SGF 114.21.16) wird wie folgt geändert:
+
+...
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+
+2010_068
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 14.06.2010 | Erlass | Grunderlass | 01.07.2010 | 2010_068 |
+| 18.12.2012 | Art. 5 | geändert | 01.01.2013 | 2012_129 |
+| 21.06.2016 | Art. 2 | geändert | 01.07.2016 | 2016_087 |
+| 21.06.2016 | Art. 3 | geändert | 01.07.2016 | 2016_087 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 14.06.2010 | 01.07.2010 | 2010_068 |
+| Art. 2 | geändert | 21.06.2016 | 01.07.2016 | 2016_087 |
+| Art. 3 | geändert | 21.06.2016 | 01.07.2016 | 2016_087 |
+| Art. 5 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
