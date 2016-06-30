@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/471"
 title: "Ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2013-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/471/20130705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-471-20130705-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/471/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-471-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ sur la limitation de l’admission des fournisseurs de
 prestations à pratiquer à la charge de l’assurance-maladie
 obligatoire
 (OLAF)
-du 3 juillet 2013 (Etat le 5 juillet 2013)
+du 3 juillet 2013 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 1, 3 et 5, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
 (LAMal)1,
 arrête:
+
 Art. 1
 
-Limitation du nombre des médecins visés
-à l’art. 36 LAMal et des médecins qui exercent au sein des
-institutions au sens de l’art. 36a LAMal
+Limitation du nombre des médecins visés à l’art. 36 LAMal et
+des médecins qui exercent au sein des institutions au sens de
+l’art. 36a LAMal
 
 1 Les médecins visés à l’art. 36 LAMal et les médecins qui exercent au sein des
 
@@ -34,9 +35,9 @@ institutions au sens de l’art. 36a LAMal ne sont admis à pratiquer à la char
 l’assurance obligatoire des soins que si le nombre maximum fixé dans l’annexe 1
 pour le canton et le domaine de spécialité concernés n’est pas atteint.
 2 Les personnes visées à l’art. 55a, al. 2, LAMal et dans les dispositions transitoires
-relatives à la modification du 21 juin 20132 de la LAMal ne sont pas soumises à la
-limitation prévue à l’al. 1.
 
+relatives à la modification du 17 juin 20162 de la LAMal ne sont pas soumises à la
+limitation prévue à l’al. 1.3
 Art. 2
 
 Médecins qui exercent dans le domaine ambulatoire des hôpitaux
@@ -57,27 +58,28 @@ a.
 
 que le nombre maximum fixé par l’annexe 1 ne s’applique pas à un ou plusieurs domaines de spécialité qui y sont visés;
 
-b.
-
-qu’aucune admission à pratiquer à la charge de l’assurance-maladie obligatoire n’est octroyée pour un ou plusieurs domaines de spécialité si la densité
-
 RO 2013 2255
 1
 RS 832.10
 2
-RO 2013 2065
+RO 2016 2265
+3
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 2267).
 
 1
 
 832.103
+b.
+
+Art. 4
 
 Assurance en cas de maladie et d’accidents
 
+qu’aucune admission à pratiquer à la charge de l’assurance-maladie obligatoire n’est octroyée pour un ou plusieurs domaines de spécialité si la densité
 médicale du canton selon l’annexe 2 est supérieure à celle de la région à
 laquelle le canton est rattaché au sens de l’annexe 2 ou supérieure à celle de
 l’ensemble de la Suisse.
-Art. 4
-
 Admissions exceptionnelles
 
 Dans chaque domaine de spécialité, si la couverture sanitaire y est insuffisante, les
@@ -126,7 +128,7 @@ Communications obligatoires
 
 1 Les cantons communiquent:
 
-3
+4
 
 2
 
@@ -139,20 +141,21 @@ b.
 
 aux assureurs:
 1. dans un délai d’un mois, toutes les décisions sur les demandes d’admission fondées sur la présente ordonnance,
-2. l’identité des médecins qui continuent à exercer au sein des institutions
-au sens de l’art. 36a LAMal en vertu de l’al. 2 des dispositions transitoires relatives à la modification du 21 juin 20133 de la LAMal,
-3. s’ils ont fait usage de la compétence prévue à l’art. 2, al. 1, l’identité
-des médecins qui continuent à exercer dans le domaine ambulatoire des
+2.4 l’identité des médecins qui continuent à exercer au sein des institutions
+au sens de l’art. 36a LAMal en vertu de l’al. 2 des dispositions transitoires relatives à la modification du 17 juin 20165 de la LAMal,
 
-RO 2013 2065
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 2267).
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 832.103
 
+3.6 s’ils ont fait usage de la compétence prévue à l’art. 2, al. 1, l’identité
+des médecins qui continuent à exercer dans le domaine ambulatoire des
 hôpitaux en vertu de l’al. 2 des dispositions transitoires relatives à la
-modification du 21 juin 2013 de la LAMal.
+modification du 17 juin 2016 de la LAMal.
 2 Les institutions au sens de l’art. 36a LAMal communiquent au canton, dans un
 
 délai d’un mois, l’identité des médecins qui exercent en leur sein ainsi que toute
@@ -160,27 +163,38 @@ modification de leur nombre, de la période d’embauche et des domaines de spé
 3 Si le canton fait usage de la compétence prévue à l’art. 2, al. 1, les hôpitaux au sens
 
 de l’art. 39 LAMal lui communiquent:
-a.
-
-dans un délai d’un mois après l’entrée en vigueur de la réglementation cantonale, l’identité des médecins qui continuent à exercer dans leur domaine
+a.7 dans un délai d’un mois après l’entrée en vigueur de la réglementation cantonale, l’identité des médecins qui continuent à exercer dans leur domaine
 ambulatoire en vertu de l’al. 2 des dispositions transitoires relatives à la
-modification du 21 juin 2013 de la LAMal, les domaines de spécialité visés
+modification du 17 juin 2016 de la LAMal, les domaines de spécialité visés
 à l’annexe 1 dans lesquels ces médecins exercent et le taux d’activité que ces
 médecins consacrent au domaine ambulatoire;
-
 b.
+
+Art. 8
 
 dans un délai d’un mois, toute modification du nombre des médecins qui
 exercent dans le domaine ambulatoire de l’hôpital, de la période d’embauche, des domaines de spécialité visés à l’annexe 1 dans lesquels ces
 médecins exercent et du taux d’activité que ces médecins consacrent au
 domaine ambulatoire.
-
-Art. 8
-
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 5 juillet 2013 et a effet jusqu’au 30 juin
+1 La présente ordonnance entre en vigueur le 5 juillet 2013 et a effet jusqu’au 30 juin
+
 2016.
+2 Elle est prorogée jusqu’au 30 juin 2019.8
+
+5
+6
+7
+8
+
+RO 2016 2265
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 2267).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 2267).
+Introduit par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 2267).
 
 3
 
@@ -377,7 +391,7 @@ Tessin
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Chirurgie
 
@@ -388,8 +402,8 @@ thoracique
 
 Chirurgie
 orthopédique et
-traumatologie
-de l’appareil
+traumatologie de
+l’appareil
 locomoteur
 
 Région lémanique
@@ -752,16 +766,13 @@ Tessin
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Endocrinologiediabétologie
 
 Gastro-entérologie
 
-Génétique
-médicale
-
-Gynécologie et
+Génétique médicale Gynécologie et
 obstétrique
 
 Région lémanique
@@ -943,10 +954,7 @@ Hématologie
 
 Infectiologie
 
-Médecine
-intensive
-
-Médecine interne
+Médecine intensive Médecine interne
 générale
 
 Région lémanique
@@ -1124,17 +1132,14 @@ Tessin
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Médecine du
 travail
 
 Médecine légale
 
-Médecine
-nucléaire
-
-Médecine
+Médecine nucléaire Médecine
 pharmaceutique
 
 Région lémanique
@@ -1316,10 +1321,7 @@ Médecine
 physique et
 réadaptation
 
-Médecins
-praticiens
-
-Médecine tropicale
+Médecins praticiens Médecine tropicale
 et médecine des
 voyages
 
@@ -1500,16 +1502,13 @@ Tessin
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Neurochirurgie
 
 Neurologie
 
-Oncologie
-médicale
-
-Ophtalmologie
+Oncologie médicale Ophtalmologie
 
 Région lémanique
 Genève
@@ -1871,7 +1870,7 @@ Tessin
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Pneumologie
 
@@ -2244,7 +2243,7 @@ Tessin
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Annexe 2
 (art. 3 et 5)
@@ -2475,8 +2474,8 @@ thoracique
 
 Chirurgie
 orthopédique et
-traumatologie
-de l’appareil
+traumatologie de
+l’appareil
 locomoteur
 
 Région lémanique
@@ -2682,7 +2681,7 @@ Total Suisse
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Chirurgie
 pédiatrique
@@ -2904,10 +2903,7 @@ Endocrinologiediabétologie
 
 Gastro-entérologie
 
-Génétique
-médicale
-
-Gynécologie et
+Génétique médicale Gynécologie et
 obstétrique
 
 Région lémanique
@@ -3115,16 +3111,13 @@ Total Suisse
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Hématologie
 
 Infectiologie
 
-Médecine
-intensive
-
-Médecine interne
+Médecine intensive Médecine interne
 générale
 
 Région lémanique
@@ -3338,10 +3331,7 @@ travail
 
 Médecine légale
 
-Médecine
-nucléaire
-
-Médecine
+Médecine nucléaire Médecine
 pharmaceutique
 
 Région lémanique
@@ -3549,16 +3539,13 @@ Total Suisse
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Médecine
 physique et
 réadaptation
 
-Médecins
-praticiens
-
-Médecine tropicale
+Médecins praticiens Médecine tropicale
 et médecine des
 voyages
 
@@ -3774,10 +3761,7 @@ Neurochirurgie
 
 Neurologie
 
-Oncologie
-médicale
-
-Ophtalmologie
+Oncologie médicale Ophtalmologie
 
 Région lémanique
 Genève
@@ -3984,7 +3968,7 @@ Total Suisse
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Oto-rhinolaryngologie
 
@@ -4418,11 +4402,11 @@ Total Suisse
 832.103
 
 Limitation de l’admission des fournisseurs de prestations à pratiquer à
-la charge de l’assurance-maladie obligatoire
+la charge de l’assurance-maladie obligatoire. O
 
 Radiologie
 
-Radiooncologie/
+Radio-oncologie/
 radiothérapie
 
 Rhumatologie
