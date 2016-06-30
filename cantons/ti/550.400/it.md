@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "550.400"
 title: "Legge sulle attività private di investigazione e di sorveglianza"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/110645/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/110646/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20652"
 format: "pdf"
 ---
@@ -109,10 +109,10 @@ regolamento.
 
 Rilascio dell’autorizzazione
 12
-1L’autorizzazione è rilasciata dal Dipartimento ed è valida per un periodo massimo di tre
+1L’autorizzazione è rilasciata dal Dipartimento ed è valida per un periodo massimo di
 Art. 6
 13
-anni; essa è sempre rinnovabile e non è trasferibile.
+tre anni; essa è sempre rinnovabile e non è trasferibile.
 2Con il rilascio dell’autorizzazione è riscossa una tassa di cancelleria.
 3L’elenco dei titolari di autorizzazione è pubblicato annualmente sul Foglio ufficiale cantonale.
 14
@@ -122,8 +122,8 @@ Obbligo di notifica da parte dell’autorità
 1Le autorità amministrative cantonali e comunali, nonché le autorità giudiziarie e di
 Art. 6a
 polizia, anche se vincolate dal segreto d’ufficio, comunicano gratuitamente, su richiesta scritta e
-motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie per
-l’applicazione della presente legge.
+motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie
+per l’applicazione della presente legge.
 2Esse segnalano inoltre d’ufficio tutti i casi constatati nella loro attività, che possono dare adito ad
 un intervento da parte del Dipartimento.
 3Le autorità giudiziarie del Cantone comunicano al Dipartimento le sentenze e i decreti di accusa
@@ -320,8 +320,8 @@ Art. 23
 ammesso ricorso al Consiglio di Stato, secondo le norme della legge sulla procedura
 39
 amministrativa del 24 settembre 2013.
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.40
-3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo.41
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo. 40
+3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo. 41
 TITOLO V
 Norme transitorie e finali
 Regolamento di applicazione
@@ -332,15 +332,15 @@ competente.
 2In particolare mediante regolamento stabilisce:
 a) gli importi minimi delle prestazioni assicurative secondo il contratto di assicurazione di
 responsabilità civile;
-b) l’impiego di dispositivi di allarme che possono turbare l’ordine pubblico, segnatamente di quelli
-installati su autoveicoli;
+b) l’impiego di dispositivi di allarme che possono turbare l’ordine pubblico, segnatamente di
+quelli installati su autoveicoli;
 c) l’uso delle uniformi, degli stemmi e degli emblemi per i componenti di organizzazioni al
 beneficio dell’autorizzazione;
 d) la pubblicità d’ogni tipo;
 e) la tassa di concessione dell’autorizzazione;
 f) il rilascio della tessera di legittimazione ai titolari di un’autorizzazione;
 g) le attività per le quali è sufficiente la notifica;
-h) ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le autorità;
+
 33
 
 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
@@ -364,24 +364,30 @@ Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
 Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 34
 
+h)
 i)
 
-i requisiti minimi di formazione scolastica e professionale.
-
+ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le
+autorità;
 43
+i requisiti minimi di formazione scolastica e professionale.
 
 Norme transitorie
 44
+1Gli enti morali e le singole persone, esercitanti le attività disciplinate dalle presenti
 Art. 25
-Gli enti morali e le singole persone, esercitanti le attività disciplinate dalle presenti
 disposizioni, sono tenuti ad adeguarsi alle nuove norme e chiedere l’autorizzazione entro 6 mesi
 dall’entrata in vigore della presente legge.
+2Fino all’entrata in vigore del concordato del 12 novembre 2010 sulle prestazioni di sicurezza
+effettuate da privati, ai cittadini stranieri provenienti da Stati terzi, residenti nel Cantone, viene
+rilasciata rispettivamente rinnovata l’autorizzazione in deroga all’art. 5 lett. a), purché essi siano
+già al beneficio di un’autorizzazione valida al momento dell’inoltro dell’istanza.
 Entrata in vigore
 45
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 26
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.46
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 46
 
 N.B. NORMA TRANSITORIA:
 - BU 1991, 223 (11 marzo 1991)
@@ -396,7 +402,8 @@ Pubblicata nel BU 1976, 373.
 43
 
 Lett. introdotta dalla L 15.4.2013; in vigore dal 1.1.2014 - BU 2013, 273.
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
+Art. modificato dalla L 10.5.2016; in vigore dal 1.7.2016 - BU 2016, 321; precedente modifica: BU
+1991, 219.
 45
 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
 46
