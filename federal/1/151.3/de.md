@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 short: "BehiG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20130701-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.3
 
 (Behindertengleichstellungsgesetz, BehiG)
-vom 13. Dezember 2002 (Stand am 1. Juli 2013)
+vom 13. Dezember 2002 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8 Absatz 4, 87, 92 Absatz 1 und 112 Absatz 6
@@ -141,7 +141,7 @@ Behindertengleichstellungsgesetz
 
 e.9 grundsätzlich von jedermann beanspruchbare Dienstleistungen Privater, der
 Unternehmen, die eine Infrastrukturkonzession nach Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195710 oder eine Personenbeförderungskonzession nach Artikel 6 des Personenbeförderungsgesetzes vom 20. März
-200911 benötigen (konzessionierte Unternehmen), und des Gemeinwesens;
+200911 benötigen, weiterer konzessionierter Unternehmen und des Gemeinwesens;
 f.
 
 Aus- und Weiterbildung;
@@ -193,7 +193,8 @@ a.
 
 während des Baubewilligungsverfahrens von der zuständigen Behörde verlangen, dass die Benachteiligung unterlassen wird;
 
-Fassung gemäss Ziff. I 1 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Fassung gemäss Anhang Ziff. 1 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016
+(AS 2016 2131; BBl 2013 4975).
 SR 742.101
 SR 745.1
 SR 172.220.1

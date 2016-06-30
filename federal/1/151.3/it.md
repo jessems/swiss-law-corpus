@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Legge federale del 13 dicembre 2002 sull'eliminazione di svantaggi nei confronti dei disabili (Legge sui disabili, LDis)"
 short: "LDis"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20130701-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’eliminazione di svantaggi nei confronti dei disabili
 151.3
 
 (Legge sui disabili, LDis)
-del 13 dicembre 2002 (Stato 1° luglio 2013)
+del 13 dicembre 2002 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 8 capoverso 4, 87, 92 capoverso 1 e 112 capoverso 6
@@ -57,6 +57,7 @@ in modo tale che l’accesso da parte dei disabili risulti impossibile o diffici
 4 Vi è svantaggio nel fruire di una prestazione quando l’accesso a quest’ultima è
 
 impossibile o difficile per i disabili.
+
 RU 2003 4487
 1
 RS 101
@@ -117,12 +118,13 @@ costruzione o di rinnovo è accordata dopo l’entrata in vigore della presente
 legge;
 
 e.9 alle prestazioni accessibili in linea di massima al pubblico fornite da privati,
-da imprese che necessitano di una concessione per l’infrastruttura secondo
-l’articolo 5 della legge del 20 dicembre 195710 sulle ferrovie o di una concessione per il trasporto di viaggiatori secondo l’articolo 6 della legge del
-
+da imprese che dispongono di una concessione d’infrastruttura secondo
+l’articolo 5 della legge federale del 20 dicembre 195710 sulle ferrovie o di
+una concessione per il trasporto di viaggiatori secondo l’articolo 6 della
 3
 4
 5
+
 6
 7
 8
@@ -133,20 +135,21 @@ l’articolo 5 della legge del 20 dicembre 195710 sulle ferrovie o di una conces
 
 RS 742.101
 RS 742.31
-RS 744.10
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2 .
+RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
+(RS 745.1).
 RS 744.21
 RS 747.201
 RS 748.0
-Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 26 set. 2016, in vigore dal 1° lug. 2016
+(RU 2016 2131; FF 2013 2131).
 RS 742.101
-
-Eliminazione di svantaggi nei confronti dei disabili. L
 
 151.3
 
-20 marzo 200911 sul trasporto di viaggiatori (impresa concessionaria) e dagli
-enti pubblici;
+L sui disabili
+
+legge del 20 marzo 200911 sul trasporto di viaggiatori, da altre imprese concessionarie e dagli enti pubblici;
 f.
 
 alla formazione e al perfezionamento;
@@ -181,8 +184,8 @@ per la sua disabilità.
 Sezione 2: Diritti soggettivi e procedure
 Art. 7
 
-Diritti soggettivi in materia di costruzioni, di infrastrutture
-o di veicoli
+Diritti soggettivi in materia di costruzioni, di infrastrutture o di
+veicoli
 
 1 In caso di nuova costruzione o di rinnovo di una costruzione o di un impianto
 
@@ -280,9 +283,9 @@ RS 742.101
 RS 744.21
 RS 747.201
 
-Eliminazione di svantaggi nei confronti dei disabili. L
-
 151.3
+
+L sui disabili
 
 5.
 
@@ -320,6 +323,34 @@ modo temerario o con leggerezza.
 
 federale del 17 giugno 200524 sul Tribunale federale.25
 
+19
+20
+21
+22
+23
+
+24
+25
+
+RS 748.0
+Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+RS 743.01
+RS 784.10
+[RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2. RU
+2007 737 art. 107. cpv. 1]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione (RS
+784.40).
+RS 173.110
+Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+5
+
+151.3
+
+Diritti fondamentali
+
 Sezione 3: Proporzionalità
 Art. 11
 
@@ -329,30 +360,8 @@ Principi generali
 
 se il beneficio che il disabile ne trarrebbe è sproporzionato in particolare rispetto:
 a.
-19
-20
-21
-22
-23
-24
-25
 
 ai costi che ne risultano;
-RS 748.0
-Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-RS 743.01
-RS 784.10
-RS 784.40
-RS 173.110
-Nuovo testo giusta il n. 5 dell’all. alla legge del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-
-5
-
-151.3
-
-Diritti fondamentali
 
 b.
 
@@ -393,31 +402,29 @@ Provvedimenti nel settore del personale
 1 In quanto datore di lavoro, la Confederazione si adopera con ogni mezzo a sua
 
 disposizione per garantire ai disabili pari opportunità. Adotta i provvedimenti necessari all’attuazione della legge in tutti i rapporti di lavoro e a tutti i livelli, in particolare in occasione dell’assunzione di personale.
-2 Il capoverso 1 si applica ai datori di lavoro ai sensi dell’articolo 3 della legge del
-24 marzo 200027 sul personale federale.
-
-Art. 14
-
-Provvedimenti a favore delle persone affette da disturbi
-del linguaggio, audiolese o ipovedenti
-
-1 Nei rapporti con la popolazione, le autorità considerano le esigenze particolari
-
-delle persone affette da disturbi del linguaggio, audiolese o ipovedenti.
 
 26
-27
 
 6
 
 Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-RS 172.220.1
-
-Eliminazione di svantaggi nei confronti dei disabili. L
 
 151.3
 
+L sui disabili
+
+2 Il capoverso 1 si applica ai datori di lavoro ai sensi dell’articolo 3 della legge del
+24 marzo 200027 sul personale federale.
+
+Art. 14
+
+Provvedimenti a favore delle persone affette da disturbi del
+linguaggio, audiolese o ipovedenti
+
+1 Nei rapporti con la popolazione, le autorità considerano le esigenze particolari
+
+delle persone affette da disturbi del linguaggio, audiolese o ipovedenti.
 2 Nella misura in cui le autorità offrano le loro prestazioni su Internet, tali presta-
 
 zioni devono essere accessibili senza difficoltà alle persone ipovedenti. Il Consiglio
@@ -468,6 +475,20 @@ dei disabili nelle costruzioni e negli impianti costruiti o sussidiati dalla Con
 
 zione della tecnica. Il Consiglio federale può dichiarare vincolanti norme tecniche o
 altre regole stabilite da organizzazioni private.
+
+27
+28
+
+RS 172.220.1
+Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
+delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+
+7
+
+151.3
+
+Diritti fondamentali
+
 4 Il Consiglio federale consulta le cerchie interessate prima di emanare le prescrizioni di cui ai capoversi 1 e 2.
 5 Possono essere emanate prescrizioni differenti a seconda che si tratti di costruzioni,
 
@@ -480,17 +501,6 @@ Programmi d’integrazione dei disabili
 1 La Confederazione può attuare programmi volti a migliorare l’integrazione dei
 
 disabili nella società.
-28
-
-Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-
-7
-
-151.3
-
-Diritti fondamentali
-
 2 Tali programmi concernono segnatamente i seguenti settori:
 
 a.
@@ -544,9 +554,14 @@ Art. 19
 
 Ufficio per le pari opportunità dei disabili
 
-Il Consiglio federale istituisce un Ufficio per le pari opportunità dei disabili. L’Ufficio promuove segnatamente:
+Il Consiglio federale istituisce un Ufficio per le pari opportunità dei disabili.
+L’Ufficio promuove segnatamente:
 
 8
+
+151.3
+
+L sui disabili
 
 a.
 
@@ -566,10 +581,6 @@ d.
 
 il coordinamento delle attività delle istituzioni pubbliche e private attive in
 questo ambito.
-
-Eliminazione di svantaggi nei confronti dei disabili. L
-
-151.3
 
 Sezione 5: Disposizioni speciali concernenti i Cantoni
 Art. 20
@@ -607,7 +618,13 @@ legge.
 sporti pubblici possono esigere che vengano considerati i loro piani d’esercizio e
 d’investimento basati sulle modalità d’esecuzione definite dalla Confederazione per
 il versamento di aiuti finanziari (art. 23 cpv. 3).
+
+9
+
+151.3
 Art. 23
+
+Diritti fondamentali
 
 Aiuti finanziari
 
@@ -619,13 +636,7 @@ secondo l’articolo 22.
 3 Il Consiglio federale definisce segnatamente le priorità, le condizioni e i tassi
 
 applicabili agli aiuti federali.
-
-9
-
-151.3
 Art. 24
-
-Diritti fondamentali
 
 Referendum ed entrata in vigore
 
@@ -641,7 +652,7 @@ Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 200529
 
 DCF del 25 giu. 2003.
 
-Eliminazione di svantaggi nei confronti dei disabili. L
+L sui disabili
 
 151.3
 Allegato
