@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2015-11-01"
-source: "https://zh.odat.ch/cc/182.10-090.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/182.10-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -646,7 +646,6 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Dübendorf | Dübendorf, Fällanden, Schwerzenbach |
 | Egg | Egg, Maur, Mönchaltorf, Oetwil a. S. |
 | Elgg | Elgg, Hagenbuch, Hofstetten |
-| Embrach | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
 | Glattfelden-Eglisau-Rafz<sup>[^13]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
@@ -654,11 +653,11 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Hinwil | Hinwil |
 | Hirzel-Schönenberg-Hütten | Hirzel, Hütten, Schönenberg |
 | Hombrechtikon | Bubikon, Grüningen, Hombrechtikon |
-
 | Horgen | Horgen |
-|---|---|
 | Illnau-Effretikon | Brütten, lllnau-Effretikon, Lindau |
+
 | Kilchberg | Kilchberg |
+|---|---|
 | Kloten | Bassersdorf, Kloten, Nürensdorf |
 | Küsnacht-Erlenbach | Erlenbach, Küsnacht |
 | Langnau a. A. | Langnau a. A. |
@@ -676,6 +675,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Rümlang | Rümlang |
 | Rüti | Dürnten, Rüti |
 | Schlieren | Schlieren |
+| St. Petrus Embrachertal<sup>[^15]</sup> | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
 | Stäfa | Stäfa |
 | Thalwil-Rüschlikon | Rüschlikon, Thalwil |
 | Turbenthal | Turbenthal, Wila, Wildberg |
@@ -687,10 +687,10 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Wetzikon | Gossau, Seegräben, Wetzikon |
 | Winterthur | Winterthur |
 | Zell | Kyburg, Schlatt, Weisslingen, Zell |
+| Zollikon-Zumikon<sup>[^16]</sup> | Zollikon, Zumikon |
 
-| Zollikon-Zumikon<sup>[^15]</sup> | Zollikon, Zumikon |
-|---|---|
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
+|---|---|
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
 | Zürich-Dreikönigen | Zürich (Quartier Enge) |
 | Zürich-Erlöser | Zürich (Quartier Riesbach) |
@@ -728,4 +728,5 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 [^12]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 [^13]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
 [^14]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^15]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^15]: Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli 2016.
+[^16]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
