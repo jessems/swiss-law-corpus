@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/20125/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/20127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -497,6 +497,7 @@ Art. 34
 1 Les dispositions suivantes de la loi sur les communes sont applicables par
 analogie:
 a) l’article 7b sur l’utilisation du chiffre de la population ;
+abis)l’article 40 sur la présence du conseil communal ;
 b) les articles 56 al. 2, 59, 61, 61a et 64 à 66 sur le conseil communal ;
 bbis)les articles 9bis et 38 al. 4 sur la publicité des séances des organes
 délibératifs et des documents y relatifs ;
@@ -523,16 +524,16 @@ o) l’article 103bis sur le droit de consultation ;
 p) l’article 132 sur la collaboration avec des communes d’autres cantons.
 2 Sauf disposition spéciale des statuts ou d’un règlement, les dispositions
 suivantes de la loi sur les communes sont applicables par analogie:
-a) les articles 16, 17 et 117 al. 1 et 3 sur les délibérations ;
-b) l’article 18 al. 1, 2 et 4 sur le vote ;
+a) l’article 117 al. 1 et 2 sur les délibérations ;
 11
 
 Agglomérations – L
 
 140.2
 
-c) l’article 19 sur les élections ;
-d) l’article 22 sur le procès-verbal ;
+b) …
+c) …
+d) …
 dbis)l’article 29a sur l’assermentation des conseillers généraux ;
 e) les articles 57, 58, 62 et 63 sur le conseil communal ;
 f) les articles 15bis et 67 sur les commissions ;
