@@ -5,23 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Verordnung vom 31. Oktober 2012 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20150101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-742.412
 Verordnung
 über die Beförderung gefährlicher Güter
 mit Eisenbahnen und Seilbahnen
+
+742.412
+
 (RSD)
-vom 31. Oktober 2012 (Stand am 1. Januar 2015)
+vom 31. Oktober 2012 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 5 Absatz 1, 10 Absatz 4 und 14 des Gütertransportgesetzes
-vom 19. Dezember 20081
+gestützt auf die Artikel 5 Absatz 1, 20 Absatz 3 und 24 Absatz 1 des
+Gütertransportgesetzes vom 25. September 20151
 sowie auf Artikel 48a Absatz 1 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19972,
+Verwaltungsorganisationsgesetzes vom 21. März 19972,3
 verordnet:
 
 Art. 1
@@ -52,7 +54,7 @@ Verhältnis zur Gefahrgutbeauftragtenverordnung
 
 Für natürliche und juristische Personen, die gefährliche Güter befördern, verpacken,
 einfüllen, versenden, laden oder entladen, gelten zusätzlich die Bestimmungen der
-Gefahrgutbeauftragtenverordnung vom 15. Juni 20013.
+Gefahrgutbeauftragtenverordnung vom 15. Juni 20014.
 Art. 3
 
 Internationales Recht
@@ -60,14 +62,18 @@ Internationales Recht
 1 Für die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen gilt die
 
 Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID),
-
-AS 2012 6541
+Anhang C zum Übereinkommen vom 9. Mai 19805 über den internationalen EisenAS 2012 6541
 1
 SR 742.41
 2
 SR 172.010
 3
+Fassung gemäss Anhang Ziff. II 6 der Gütertransportverordnung vom 25. Mai 2016, in
+Kraft seit 1. Juli 2016 (AS 2016 1859).
+4
 SR 741.622
+5
+SR 0.742.403.1
 
 1
 
@@ -75,7 +81,7 @@ SR 741.622
 
 Eisenbahnen
 
-Anhang C zum Übereinkommen vom 9. Mai 19804 über den internationalen Eisenbahnverkehr (COTIF) in der Fassung des Änderungsprotokolls vom 3. Juni 19995
+bahnverkehr (COTIF) in der Fassung des Änderungsprotokolls vom 3. Juni 19996
 auch im nationalen Verkehr.
 2 Die gültige Fassung des RID ist in Anhang 1 festgehalten.
 
@@ -114,7 +120,7 @@ Zweck gewahrt bleibt.
 5 Ersucht der Gesuchsteller um eine Ausnahme oder Abweichung von Vorschriften
 
 zur Klassifizierung von Gefahrgütern nach Teil 2 RID, so muss er zusammen mit
-dem Gesuch einen Sachverständigenprüfbericht einreichen. Dieser muss von Sachverständigen erstellt werden, die die Anforderungen nach Anhang 3 der Gefahrgutumschliessungsverordnung vom 31. Oktober 20126 erfüllen.
+dem Gesuch einen Sachverständigenprüfbericht einreichen. Dieser muss von Sachverständigen erstellt werden, die die Anforderungen nach Anhang 3 der Gefahrgutumschliessungsverordnung vom 31. Oktober 20127 erfüllen.
 Art. 6
 
 Änderungen des RID
@@ -130,22 +136,20 @@ Auskunftspflicht
 
 Die unter den Geltungsbereich dieser Verordnung fallenden Personen müssen der
 zuständigen Behörde alle notwendigen Auskünfte zum Vollzug dieser Verordnung
-4
-5
+erteilen sowie Zutritt zum Betrieb für die notwendigen Untersuchungen ermöglichen.
 6
+7
 
 2
 
-SR 0.742.403.1
 SR 0.742.403.12
 SR 930.111.4
 
 Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
-742.412
-
-erteilen sowie Zutritt zum Betrieb für die notwendigen Untersuchungen ermöglichen.
 Art. 8
+
+742.412
 
 Verletzung der Bestimmungen über den Versand der Güter
 
@@ -209,18 +213,18 @@ die geforderten Sicherheits-, Melde- und Dokumentationspflichten sowie die
 übrigen Pflichten nach Anhang 2.1 und 2.2 dieser Verordnung beziehungsweise nach Kapitel 1.4, 1.7 oder 5.4 oder Abschnitt 1.8.5 RID nicht oder nur
 mangelhaft wahrnimmt;
 
-3
-
-742.412
 c.
-
-Art. 11
-
-Eisenbahnen
 
 die Bestimmungen über die Kennzeichnung und Identifikation von Beförderungsmitteln nach Anhang 2.1 oder 2.2 dieser Verordnung beziehungsweise
 nach Teil 5 RID, in denen gefährliche Güter befördert werden oder wurden,
 missachtet.
+3
+
+742.412
+Art. 11
+
+Eisenbahnen
+
 Vollzug
 
 Das BAV vollzieht diese Verordnung.
@@ -240,21 +244,20 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
 742.412
-Anhang 17
+Anhang 18
 (Art. 3 Abs. 2)
 
 Gültige Fassung des RID
-Es gelten die Vorschriften des RID8 der Ausgabe 2015.
+Es gelten die Vorschriften des RID9 der Ausgabe 2015.
 
-7
 8
+9
 
 Fassung gemäss Ziff. I Abs. 1 der V des UVEK vom 19. Nov. 2014, in Kraft seit
 1. Jan. 2015 (AS 2014 4349).
 Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen
 Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für
-Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern oder direkt bei der
-Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF),
+Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF),
 www.otif.org bezogen werden.
 
 5
@@ -263,7 +266,7 @@ www.otif.org bezogen werden.
 
 Eisenbahnen
 
-Anhang 2.19
+Anhang 2.110
 (Art. 5 Abs. 1)
 
 Abweichungen von einzelnen Vorschriften des RID
@@ -278,7 +281,7 @@ mit Eisenbahnen im nationalen Verkehr
 1.1.4.4
 
 Die zur Beförderung im Huckepackverkehr aufgegebenen Strassenfahrzeuge sowie deren Inhalt müssen zusätzlich den Anforderungen
-des Anhangs 3 der Verordnung vom 29. November 200210 über die
+des Anhangs 3 der Verordnung vom 29. November 200211 über die
 Beförderung gefährlicher Güter auf der Strasse (SDR) entsprechen.
 Sprengmittel, die für den Einsatz in Lawinenhängen vorgesehen sind
 und fertig konfektioniert befördert werden müssen, unterliegen den
@@ -294,7 +297,7 @@ Rahmen einer Dienstfahrt.
 Durchführung der Beförderung notwendige Personal im Beförderungsmittel (Bahn, Seilbahn).
 – Die Sprengverantwortlichen verfügen über den notwendigen
 Ausweis nach den Artikeln 51–60 der Sprengstoffverordnung vom
-27. November 200011.
+27. November 200012.
 Zu Tauchzwecken verwendete Gefässe für Gase der Klassifizierungscode 1A und 1O müssen alle zweieinhalb Jahre einer Sichtprüfung
 und alle fünf Jahre einer vollständigen wiederkehrenden Prüfung
 unterzogen werden.
@@ -314,9 +317,9 @@ der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe S) befördert 
 5.3.1.5
 5.3.6
 
-9
 10
 11
+12
 
 6
 
@@ -430,13 +433,13 @@ Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung des UVEK vom 3. Dezember 199612 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen wird aufgehoben.
+Die Verordnung des UVEK vom 3. Dezember 199613 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…13
+…14
 
-12
 13
+14
 
 [AS 1996 3436, 2008 5747 Anhang Ziff. 19 5995]
 Die Änderungen können unter AS 2012 6541 konsultiert werden.
