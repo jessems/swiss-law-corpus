@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2014-12-28"
-source: "https://www.lexfind.ch/tolv/14173/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/14174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 253.100
 
 Übertretungsstrafgesetz 1)
-Vom 15. Juni 1978 (Stand 28. Dezember 2014)
+Vom 15. Juni 1978 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf Art. 335 Ziff. 1 StGB 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.0022.01 vom 18. Januar 2005 und
 den Bericht der Justiz-, Sicherheits- und Sportkommission
@@ -45,7 +45,13 @@ Eine solche Verordnung kann vom Grossen Rat jederzeit mit einfachem Mehr ausser 
 Sofern die Verordnung nach einem Jahr nicht vom Grossen Rat verlängert wird, tritt sie ausser Kraft.
 1
 
-Titel in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+Titel in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 2)
 SR 311.0.
 3)
@@ -127,7 +133,13 @@ Mit Zustimmung des Täters kann der Richter an Stelle der ausgesprochenen Busse 
 2
 
 § 9 samt Titel in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+(wirksam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 
 Übertretungsstrafgesetz
 
@@ -151,13 +163,12 @@ Der Vollzug der Busse wird durch die Strafprozessordnung 7) geregelt. 8)
 ... 10)
 1
 
-§ 12. 11)
+§ 12.
 
 Einziehung
 
-Auf Einziehung kann nur in den von diesem Gesetz ausdrücklich bestimmten Fällen erkannt werden. Die Einziehung erfolgt durch den
-Richter. Die Polizei ist in diesen Fällen zur vorläufigen Beschlagnahme berechtigt. Erfolgt keine Verzeigung, so fällt die Beschlagnahme
-dahin.
+Auf Einziehung kann nur in den von diesem Gesetz ausdrücklich bestimmten Fällen erkannt werden. Die Einziehung erfolgt durch die gemäss StPO und JStPO zur Einziehung berechtigte Behörde. Die Polizei ist in diesen Fällen zur Sicherstellung berechtigt. Erfolgt keine
+Überweisung mit Antrag an die Staatsanwaltschaft, so fällt die Sicherstellung dahin. 11)
 1
 
 § 13. 12)
@@ -174,7 +185,14 @@ Strafe erwirkt, so wird die kantonale Übertretung nicht verfolgt.
 
 § 10 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam
 seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-§ 11: Titel der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+6)
+§ 11: Titel der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirk sam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 7)
 § 11 Abs. 2: Diese O ist aufgehoben. Massgebend ist jetzt das EG StPO vom
 13. 10. 2010 (SG 257.100).
@@ -184,20 +202,23 @@ GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01,
 Kommissionsbericht Nr. 05.0022.02) wurde der bisherige Abs. 4 zu Abs. 2.
 9)
 § 11 Abs. 3 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+(wirksam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 10)
 § 11 Abs. 4: Durch Aufhebung der Abs. 2 und 3 durch Abschn. II Ziff. 2 des
 GRB vom 15. 11. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01,
 Kommissionsbericht Nr. 05.0022.02) wurde der bisherige Abs. 4 zu Abs. 2.
 11)
-§ 12 geändert durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam
-seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
 12)
 § 13 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam
 seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 5)
-
-6)
 
 3
 
@@ -272,7 +293,13 @@ Wer Kellerzugänge oder andere gefährliche Vertiefungen an allgemein zugänglic
 § 15 geändert durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam
 seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 § 17 Abs. 2–4 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+(wirksam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 
 Übertretungsstrafgesetz
 
@@ -510,7 +537,8 @@ Filmvorführungen und Medienprodukte
 
 Wer zu einer Zeit, in der es gemäss § 3 des Gesetzes betreffend öf fentliche Filmvorführungen und Abgabe von elektronischen Trägermedien nicht gestattet ist, vorsätzlich einen Film öffentlich vorführt.
 2
-Wer als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich einer Person Zutritt zu einem Film, einem anderen Film, einem Filmteil oder einem Vorfilm usw. gewährt, wenn
+Wer als Veranstalterin oder als Veranstalter einer öffentlichen Filmvorführung vorsätzlich einer Person Zutritt zu einem Film, einem
+anderen Film, einem Filmteil oder einem Vorfilm usw. gewährt, wenn
 diese Person das von Gesetzes wegen oder auf Anordnung der Medienkommission für diesen Film, anderen Film, Filmteil oder Vorfilm
 usw. und für den gegebenen Umstand geltende Zutrittsalter nicht erreicht hat.
 3
@@ -836,7 +864,13 @@ seit 14. 8. 1983, SG 772.100).
 seit 28. 12. 2014; Geschäftsnr. 14.0248).
 37)
 § 54b Abs. 15 in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+(wirksam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 34)
 
 12
@@ -939,7 +973,8 @@ Zeichen entfernt oder abändert.
 
 Gefährdung durch Gegenstände und Flüssigkeiten
 
-Wer aus Gebäuden oder von anderen Orten eine Flüssigkeit ausgiesst, einen Gegenstand herabwirft oder herabfallen lässt, Gegenstände ohne gehörige Befestigung aufhängt oder aufstellt, so dass andere gefährdet, verunreinigt oder belästigt werden können.
+Wer aus Gebäuden oder von anderen Orten eine Flüssigkeit ausgiesst, einen Gegenstand herabwirft oder herabfallen lässt, Gegenstände ohne gehörige Befestigung aufhängt oder aufstellt, so dass
+andere gefährdet, verunreinigt oder belästigt werden können.
 2
 Wer im Freien oder an allgemein zugänglichen Orten etwas wirft,
 ausgiesst oder spritzt, so dass andere gefährdet, verunreinigt oder belästigt werden können.
@@ -1198,7 +1233,13 @@ Wer den baupolizeilichen Bestimmungen sowie den Vorschriften
 (wirksam seit 1. 7. 2011; Geschäftsnr. 10.0282).
 49)
 § 82 Abs. 2 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
-(wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
+(wirksam
+seit
+1.
+1.
+2007;
+Ratschlag Nr. 05.0022.01,
+Kommissionsbericht Nr. 05.0022.02).
 50)
 § 83 aufgehoben durch § 6 des Wirtschaftsgesetzes vom 7. 1. 1988 (wirksam
 seit 1. 1. 1989).
