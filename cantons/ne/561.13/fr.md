@@ -1,483 +1,524 @@
 ---
 jurisdiction: "NE"
 number: "561.13"
-title: "Arrêté concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol"
+title: "Arrêté concernant les dispositifs d'alarmes"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/59226/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/59228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11209"
 format: "pdf"
 ---
 
 561.13
-15
-janvier
-2014
+8
+juin
+2016
 
 Arrêté
-concernant les dispositifs d'alarme contre les agressions,
-l'effraction et le vol
+concernant les dispositifs d'alarmes
 
-Etat au
+État au
 er
-1 janvier 2014
+1 juillet 2016
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi sur la police neuchâteloise (LPol), du 20 février 20071);
-sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur la police (LPol), du 4 novembre 20141) ;
+sur la proposition du conseiller d'État, chef du Département de la justice, de la
 sécurité et de la culture,
-arrête:
+arrête :
 
 CHAPITRE 1
-Disposition générale
+Dispositions générales
+Buts
+
+Article premier Le présent arrêté a pour buts :
+a) de régir l'exercice de l'activité des installateurs de dispositifs d'alarmes et
+des exploitants des centres collecteurs d'alarmes destinés à protéger les
+personnes ou les biens contre l'agression et l'effraction ;
+b) de régir les règles relatives à tout détenteur de dispositifs d'alarmes ;
+c) d'édicter des règles en matière de dispositifs d'alarmes.
+
 Champ
 d'application
 
-Article premier 1Le présent arrêté est applicable à l'installation, à la
-modification et à l'utilisation de dispositifs d'alarme destinés à protéger les
-personnes ou les biens contre les agressions, l'effraction et le vol.
-2Il n'est pas applicable
+Art. 2 1Le présent arrêté s'applique aux personnes désignées à l'article
+premier, qu'elles soient domiciliées ou non dans le canton ou à l'étranger.
+2
 
-aux installations d'alarme de la Confédération qui ne
-sont pas raccordées à une centrale de police et aux installations d'alarme
-acoustiques montées sur des véhicules ainsi qu'aux alarmes d'urgence
-médicale.
+Il n'est pas applicable aux dispositifs d'alarmes de la Confédération qui ne
+sont pas raccordés à la police neuchâteloise, aux installations d'alarmes
+acoustiques montées sur des véhicules, aux alarmes d'urgence médicale et
+aux alarmes incendie.
 
 CHAPITRE 2
-Dispositifs d'alarme et de transmission
-But
+Dispositifs d'alarmes
+Définitions
 
-Art. 2 Les dispositifs d'alarme entrent en action en cas d'agression,
-d'effraction ou de vol en vue d'obtenir l'intervention de la police.
+Art. 3 1Est considéré comme dispositif d'alarmes, tout moyen technique de
+détection, de signalisation et de transmission de messages d'alarmes.
+2
 
-Système
+L'effraction consiste à briser tout dispositif de clôture ou de passage employé
+par une ou plusieurs personnes qui tentent de s'introduire sans droit dans un
+lieu mis sous alarme.
+3
 
-Art. 3 Les dispositifs d'alarme peuvent être:
-a) acoustiques et optiques;
-b) reliés à une centrale de police;
-c) reliés à un centre collecteur d'alarme.
+L'agression est un acte violent à l'égard d'une ou plusieurs personnes, à des
+fins de s'introduire sans droit dans un lieu mis sous alarme.
+Prescriptions
+techniques
 
-Types d'alarmes
-
-Art. 4 Les dispositifs d'alarme doivent permettre:
-a) l'alarme acoustique et optique extérieure sans raccordement à une centrale
-de police ou à un centre collecteur d'alarme;
-b) la signalisation ou la transmission de message d'alarmes en cas
-d'agression, d'effraction ou de vol, à une centrale de police ou à un centre
-collecteur d'alarme.
+Art. 4 1Les dispositifs d'alarmes doivent être conçus de manière à éviter toute
+fausse alarme. Ils doivent être insensibles aux perturbations de
 
 o
 
-FO 2014 N 3
+FO 2016 N 23
 1)
-561.1
+RSN 561.1
 
 1
 
 561.13
-Dispositifs d'alarme
-et de transmission
-
-Art. 5 1La transmission des alarmes doit être compatible avec l'installation de
-réception des alarmes de la police neuchâteloise.
+l'environnement telles que les influences atmosphériques, climatiques,
+vibratoires, électriques, électromagnétiques et électrostatiques.
 2
 
-Les dispositifs d'alarme doivent être conçus de manière à éviter toute fausse
-alarme. Ils doivent être insensibles aux perturbations de l'environnement telles
-que les influences atmosphériques, climatiques, vibratoires, électriques,
-électromagnétiques et électrostatiques.
+Les dérangements de l'installation (pannes techniques et autres causes), ne
+doivent pas déclencher un message d'alarme effraction ou agression.
 3
-
-Les dérangements de l'installation tels que les pannes techniques, ne doivent
-pas déclencher un message d'alarme agression ou effraction.
-4
-
-Le moyen de transmission des critères d'alarme doit différencier l'effraction de
-l'agression.
-5
 
 Le numéro du raccordement téléphonique utilisé pour la transmission des
 alarmes ne doit pas figurer dans l'annuaire téléphonique.
+4
+
+En cas de raccordement à la police neuchâteloise, la transmission des
+alarmes doit être compatible avec l'installation de réception des alarmes de la
+police neuchâteloise.
+Séparation des
+messages
+
+Art. 5 Le moyen de transmission des critères d'alarme doit différencier
+l'effraction de l'agression.
+
+Transmetteur
+
+Art. 6 En cas de raccordement à la police neuchâteloise, chaque site doit être
+équipé d'un transmetteur.
+
 Avertisseurs
 acoustiques
 
-Art. 6 1L'intensité sonore des deux sons additionnés des divers avertisseurs
-acoustiques (sirènes, hurleurs, klaxons ou autres) est de 90 dB (A) au
-minimum et de 104 dB (A) au maximum.
-2La valeur limite d'émission des avertisseurs acoustiques mesurée à l'endroit
-
-de sa perception sur la voie publique ou sur le fonds voisin est fixée comme
-suit:
-Zones habitées
+Art. 7 1La valeur limite d'émission des avertisseurs acoustiques (sirènes,
+klaxons, hurleurs, etc.) mesurée à l'endroit de sa perception sur la voie
+publique ou sur le fonds voisin est fixée comme suit :
+Valeur d'alarme
 
 Jour
 
 Nuit
 
-70 dB (A)
+Zones habitées
 
-60 dB (A)
+70 dB(A)
 
-3Les avertisseurs acoustiques ne doivent pas excéder 3 minutes. Ils doivent
-
-comporter un système d'interruption automatique.
-Alarme extérieure
-
-Art. 7 1L'alarme extérieure est un dispositif acoustique et optique, monté sur
-une installation fixe placée à l'extérieur des bâtiments.
-2Elle
-
-comporte deux tons: l'un bas et continu, l'autre aigu et discontinu,
-fonctionnant simultanément. L'alarme extérieure est complétée par un feu
-orange tournant ou à éclats installé à l'extérieur du bâtiment et mis en fonction
-automatiquement dès le déclenchement de l'alarme.
-Dispositifs interdits Art. 8
-
-Sont interdits:
-
-a) les dispositifs de sécurité active qui, par la projection de liquides ou la
-pulvérisation de substances nocives peuvent porter une atteinte grave et
-durable à la santé;
-b) les installations d'électrisation.
-Mise hors service
-
-Art. 9 En cas de non-conformité aux prescriptions techniques, la police
-neuchâteloise peut ordonner, dans les plus brefs délais, la mise hors service
-temporaire ou définitive d'un dispositif d'alarme.
-
-CHAPITRE 3
-Définitions
-Centres
-collecteurs
-d'alarme
+60 dB(A)
 
 2
 
-Art. 10 Sont des centres collecteurs d'alarme, les organismes privés qui
-reçoivent des messages d'alarme transmis par un dispositif prévu à cet effet
+Les avertisseurs acoustiques ne doivent pas excéder 3 minutes. Ils doivent
+comporter un système d'interruption automatique.
+Dispositifs interdits Art. 8
+
+Sont interdits :
+
+a) les dispositifs de sécurité qui, par la projection de liquides ou la
+pulvérisation de substances nocives, peuvent porter une atteinte grave et
+durable à la santé ;
+b) les installations d'électrisation ;
+c) les installations à haute fréquence répulsifs à l'égard d'êtres humains ;
+d) les avertisseurs optiques et sonores extérieurs installés sur les entités
+privées ;
+e) tous autres dispositifs de sécurité pouvant porter une atteinte à la santé.
+Contrôle
+
+Art. 9 La police neuchâteloise peut, en tout temps, procéder au contrôle d'un
+dispositif d'alarmes.
+
+CHAPITRE 3
+Centres collecteurs d'alarmes
+Centres
+collecteurs
+d'alarmes
+
+Art. 10 Sont des centres collecteurs d'alarmes, tous les organismes privés ou
+publics recevant des messages d'alarmes transmis par un dispositif prévu à
+cet effet.
+
+Bâtiments d'intérêt Art. 11 Sont considérés comme des bâtiments d'intérêt public, tous les
+public
+bâtiments et infrastructures appartenant au canton de Neuchâtel et aux
+
+2
 
 561.13
-installé chez un bénéficiaire, en vue de demander, en cas de besoin,
-l'intervention de la police.
-Bâtiments d'intérêt Art. 11
-public
+communes neuchâteloises. Y sont également assimilés les banques et les
+distributeurs automatiques de billets.
+Entreprises à
+risques
+
+Art. 12 Sont des entreprises à risque, les centres commerciaux d'une certaine
+importance et les entreprises commerciales ou industrielles présentant des
+risques élevés d'effraction ou d'agression par la possession d'objets de grande
+valeur.
+
+Entités privées
+
+Art. 13 Sont des entités privées, tous sites appartenant à une personne
+physique ou morale, comme les habitations de particuliers et les commerces.
+
+Convoyages de
+fonds
+
+Art. 14 Sont des convoyages de fonds, les transports routiers qui assurent le
+transport et la sécurité de valeurs (espèces, bijoux, œuvres d'art, autres).
+
+CHAPITRE 4
+Autorisation et raccordement à la police neuchâteloise
+Raccordement
+1. Centre
+collecteur
+d'alarmes
+
+Art. 15 Les entités privées et les véhicules utilisés pour le convoyage de
+fonds ne peuvent être raccordés qu'à un centre collecteur d'alarmes privé.
+
+2. Police
+neuchâteloise
+
+Art. 16
 
 1
 
-Sont considérés comme des bâtiments d'intérêt public, tous les
-bâtiments et infrastructures appartenant au canton de Neuchâtel ou aux
-communes. Y sont également assimilés les banques.
+Peuvent être raccordés à la centrale de la police neuchâteloise :
+
+a) les bâtiments d'intérêt public pour les alarmes agression et effraction ;
+b) les entreprises à risque uniquement pour l'alarme agression à condition
+qu'elles soient reliées à un centre collecteur d'alarmes ou qu'elle sollicite un
+service d'intervention privé.
 2
 
-Des exceptions sont réservées.
-
-3
-
-Les bâtiments d'intérêt public peuvent poser une alarme acoustique et optique
-extérieure.
-Entreprises à
-risque
-
-Art. 12 1Sont des entreprises à risque, les centres commerciaux d'une
-certaine importance et les entreprises commerciales ou industrielles offrant
-des risques élevés d'effraction ou d'agression par la possession d'objets de
-grande valeur.
-2
-
-Les entreprises à risque peuvent poser une alarme optique extérieure.
-
-Entités privées
-
-Art. 13 1Sont notamment considérés comme étant des entités privées: les
-habitations de particuliers, les personnes morales et physiques ainsi que les
-commerces.
-2
-
-Les entités privées ne peuvent être raccordées qu'à un centre collecteur
-d'alarme.
-3
-
-Les entités privées n'ont pas le droit de poser une alarme extérieure.
-
-Convoyeurs de
-fonds
-
-Art. 14 1Les véhicules utilisés pour le convoyage de fonds ne peuvent être
-raccordés qu'à un centre collecteur d'alarme.
-2Lorsque la police neuchâteloise s'est déplacée à la demande du convoyeur de
-
-fonds, à la suite d'un problème technique afin de renforcer le convoyage de
-fonds, des frais d'intervention seront perçus conformément à l'arrêté fixant les
-tarifs des émoluments de la police neuchâteloise.
-Bénéficiaires
-raccordés à la
-centrale de la
-police
+Le commandant de la police neuchâteloise peut prévoir des exceptions, si les
+circonstances le justifient.
+Autorisation
+1. Avertisseur
+sonore
+extérieur
+2. Raccordement
+à la police
 neuchâteloise
 
-Art. 15 1Peuvent être raccordés à la centrale de la police neuchâteloise : les
-bâtiments d'intérêt public et les entreprises à risque.
+Art. 17 Les avertisseurs sonores extérieurs ainsi que leur modification,
+doivent faire l'objet d'une autorisation de la police neuchâteloise.
+Art. 18 1Le raccordement à la centrale de la police neuchâteloise fait l'objet
+d'une autorisation de la police neuchâteloise.
 2
 
-Les bâtiments d'intérêt public sont directement raccordés à la centrale de la
-police neuchâteloise en cas d'alarme agression et effraction.
+La police neuchâteloise peut fixer des conditions à l'autorisation.
+
 3
 
-Les entreprises à risque peuvent être raccordées à la centrale de la police
-neuchâteloise uniquement dans le cadre de l'alarme agression. Elles doivent,
-en outre, être reliées à un centre collecteur d'alarme ou solliciter un service
-d'intervention privé.
+Le détenteur fait installer, à ses frais, le dispositif d'alarmes.
 
-CHAPITRE 4
-Levée du doute et fausse alarme
-Levée du doute
-Art. 16 1Les centres collecteurs d'alarme ont l'obligation de procéder à la
-par le centre
-levée du doute avant de faire appel à la police neuchâteloise.
-collecteur d'alarme
-2
+Constitution d'un
+dossier
 
-Dans le cas où l'alarme effraction ou agression est avérée, la police
-neuchâteloise interviendra sans frais.
-3
+Art. 19 1L'octroi d'une autorisation au sens de l'article 18 du présent arrêté
+n'est possible qu'à la suite du dépôt d'un dossier alarme complet et conforme
+au modèle fourni par la police neuchâteloise. Il est notamment constitué :
+a) des coordonnées de l'objectif ;
+b) de la description des dispositifs d'alarmes et de sécurité ;
+c) de la vue en plan de l'objectif au millième ;
+d) des coordonnées de trois personnes de contact qui sont atteignables
+24h/24 et 7j/7 et d'un point de contact désigné et approuvé par le centre
+collecteur d'alarmes et la police neuchâteloise ;
 
-L'article 29 demeure réservé.
 3
 
 561.13
-Entités privées
+f) d'un dossier photos présentant toutes les façades avec désignation des
+accès possibles.
+2
 
-Art. 17 En cas d'alarme effraction et agression des entités privées, les
-centres collecteurs d'alarme doivent vérifier que l'alarme peut être considérée
-comme réelle, par l'un des moyens techniques suivants:
+Il appartient au détenteur de veiller à ce que son dossier soit mis à jour par la
+transmission systématique et immédiate de tout changement.
+3
+
+Les frais de constitution et de mise à jour sont à la charge du détenteur.
+
+Plan d'intervention
+
+Art. 20 1La police neuchâteloise peut préparer un plan d'intervention d'un site,
+qu'il soit raccordé ou non par une installation d'alarmes.
+2
+
+Pour fonder sa détermination, la police neuchâteloise prend en compte la
+nature de l'activité exercée à un tel endroit, la présence de dispositifs de
+sécurité, les moyens de prévention ou de dissuasion mis en œuvre ainsi que
+l'existence de risques encourus par les occupants du site.
+3
+
+Il appartient au détenteur de fournir tous les renseignements et documents
+utiles à sa constitution.
+4
+
+Les frais de constitution et de mise à jour sont à la charge du détenteur.
+
+CHAPITRE 5
+Levée du doute et fausse alarme
+Levée du doute
+
+Art. 21 1Le centre collecteur d'alarmes ou le bénéficiaire d'un dispositif
+d'alarmes a l'obligation de procéder à la levée du doute avant de faire appel à
+la police neuchâteloise.
+2
+
+La police neuchâteloise n'a aucune obligation d'intervenir sur la seule
+information qu'un dispositif d'alarmes s'est déclenché. Elle n'intervient en
+principe que si le centre collecteur d'alarmes ou le bénéficiaire a préalablement
+contrôlé la réalité et le caractère illicite de l'événement déclencheur.
+1. Entités privées
+
+Art. 22 En cas d'alarme effraction ou agression, le centre collecteur d'alarmes
+ou le bénéficiaire doit vérifier que l'alarme peut être considérée comme réelle,
+par l'un des moyens techniques suivants :
 a) un dialogue téléphonique sous la forme d'un contre-appel du centre
-collecteur d'alarme au client qui confirme l'alarme;
-b) la réception d'une succession de zones en alarme chez un client par le
-centre collecteur d'alarme;
+collecteur d'alarmes au bénéficiaire qui confirme l'alarme ;
+b) la réception d'une succession de zones en alarmes ;
 c) la disposition d'un système de réception d'images confirmant la réalité de
-l'alarme par le centre collecteur d'alarme;
-d) un système d'écoute à distance par microphone ou similaire en cas
-d'alarme agression uniquement;
-e) une personne physique se trouvant sur place constate des signes évidents
-d'effraction ou d'agression.
+l'alarme ;
+d) une personne physique se trouvant sur place constate des signes évidents
+d'effraction ou d'agression ;
+e) un système d'écoute à distance par microphone ou similaire, en cas
+d'alarme agression uniquement.
 
-1. Entreprises à
+2. Entreprises à
 risque
 
-Art. 18 En cas d'alarme effraction et agression des entreprises à risque, les
-centres collecteurs d'alarme doivent vérifier que l'alarme peut être considérée
-comme réelle, par une personne physique se trouvant sur place pouvant
-constater des signes évidents d'effraction.
+Art. 23 1En cas d'alarme effraction, le centre collecteur d'alarmes doit vérifier
+que l'alarme peut être considérée comme réelle, par l'un des moyens
+techniques suivants :
+a) un dialogue téléphonique sous la forme d'un contre-appel du centre
+collecteur d'alarmes au bénéficiaire qui confirme l'alarme ;
+b) la réception d'une succession de zones en alarmes ;
 
+4
+
+561.13
+c) la disposition d'un système de réception d'images confirmant la réalité de
+l'alarme ;
+d) une personne physique se trouvant sur place constate des signes évidents
+d'effraction ou d'agression ;
+2
+
+Lorsqu'un doute subsiste malgré la mise en œuvre de tels moyens, il doit être
+procédé à une reconnaissance humaine et visuelle par l'intermédiaire d'une
+personne intervenant sur place pouvant constater des signes évidents
+d'effraction.
 Levée du doute
 par la police
 neuchâteloise
 
-Art. 19 La police neuchâteloise procède à la levée du doute dans les cas
-suivants:
-a) en cas d'alarme agression pour les entreprises privées à risque;
-b) en cas d'alarme effraction et agression pour les bâtiments d'intérêt public.
+Art. 24
 
-Fausse alarme
+1
 
-Art. 20 1La police neuchâteloise n'a aucune obligation d'intervenir sur la seule
-information qu'un dispositif d'alarme s'est déclenché. Elle n'intervient en
-principe que si la centrale d'alarme ou le particulier a préalablement contrôlé la
-réalité et le caractère illicite de l'événement déclencheur.
+La police neuchâteloise procède à la levée du doute :
+
+a) en cas d'alarme effraction et agression pour les bâtiments d'intérêt public ;
+b) en cas d'alarme agression pour les entreprises à risque.
 2
 
-Dans chacun des cas où la police neuchâteloise s'est déplacée et où il
-s'agissait d'une fausse alarme, elle perçoit un émolument de 500 francs. La
-police neuchâteloise peut ordonner des exceptions si les circonstances le
-justifient.
-3
+Le commandant de la police neuchâteloise peut prévoir des exceptions si les
+circonstances le justifient.
 
-Les frais sont perçus à l'égard, soit du titulaire de l'installation, soit de la
-centrale d'alarme qui a demandé l'intervention de la police ou du bénéficiaire
-dont l'installation est directement reliée à la centrale de la police neuchâteloise.
-4
-
-La centrale d'alarme ne pourra en aucun cas prendre pour prétexte
-l'insolvabilité de son client, ou de toute autre cause, pour se soustraire au
-paiement d'une fausse alarme.
-5
-
-La police neuchâteloise peut ordonner, après avertissement donné au
-bénéficiaire, la mise hors service d'un dispositif d'alarme lorsqu'elle a dû, pour
-cause de fausse alarme, intervenir de manière répétée dans les douze mois
-qui précèdent.
-6
-
-Une remise en service ne sera autorisée que lorsque la cause des fausses
-alarmes aura été éliminée de manière durable.
-7
-
-L'article 28 demeure réservé.
-
-4
-
-561.13
-CHAPITRE 5
-Autorisation, frais et redevances
-Autorisation
-
-Art. 21 1Toutes les installations d'alarme acoustiques et optiques extérieures,
-ainsi que leur modification, doivent faire l'objet d'une autorisation de la police
-neuchâteloise.
-2
-
-Le raccordement à la centrale de la police neuchâteloise fait l'objet d'une
-autorisation de la police neuchâteloise.
-3
-
-La police neuchâteloise peut fixer des conditions à l'autorisation.
-
-4
-
-En cas d'avis divergents, la police neuchâteloise, après avoir entendu le
-requérant, est compétente pour fixer le choix du système d'alarme relié à une
-centrale de police ou à un centre collecteur d'alarme.
-Constitution d'un
-dossier
-
-Art. 22 1L'octroi d'une autorisation n'est possible qu'à la suite du dépôt d'un
-dossier "alarme" complet et conforme au modèle fourni par la police
-neuchâteloise.
-2
-
-Il est notamment constitué:
-
-a) des coordonnées de l'objectif avec adresse de facturation;
-b) de la description du système technique d'alarme;
-c) de la vue en plan de l'objectif au millième;
-d) des coordonnées de trois personnes de contact qui sont atteignables
-24h/24 et 7j/7;
-e) d'un point de contact désigné et approuvé en commun par le centre
-collecteur d'alarme et la police neuchâteloise;
-f) d'un dossier photos présentant toutes les façades avec désignation des
-accès possibles.
-3
-
-Il appartient au bénéficiaire de veiller à ce que son dossier soit mis à jour par
-la transmission systématique de tout changement.
-Constitution d'un
-plan d'intervention
-
-Art. 23 La police neuchâteloise est en droit d'exiger du requérant tous les
-renseignements et documents utiles, notamment en vue d'établir un plan
-d'intervention spécifique au site en question.
-
-Frais et
-redevances
-
-Art. 24 1L'établissement d'un dossier en vue de l'octroi d'une autorisation est
-soumis au paiement d'un émolument de 500 francs.
-2
-
-Le raccordement d'une installation d'alarme à la centrale de la police
-neuchâteloise est soumis au paiement d'un émolument unique de 700 francs.
-3
-
-Tout dispositif d'alarme relié à la centrale de la police neuchâteloise est
-soumis au paiement d'une taxe annuelle de 1.000 francs. La taxe est
-proportionnelle au nombre de mois lorsque le raccordement a lieu en cours
-d'année civile.
-Art. 25 Le bénéficiaire fait installer à ses frais le système d'alarme.
-
-5
-
-561.13
 CHAPITRE 6
 Obligations et conduite en cas d'intervention de la police
 Obligations
 
-Art. 26 1Les bénéficiaires de dispositifs d'alarme, leurs employés ou les
+Art. 25 1Les détenteurs d'un dispositif d'alarmes, leurs employés ou les
 personnes faisant ménage commun avec eux, doivent être instruits sur
 l'utilisation de ces installations et prendre toutes les mesures pour en assurer
 la maintenance et le bon fonctionnement, notamment par la conclusion d'un
 contrat d'entretien.
 2
 
-Les centres collecteurs d'alarme doivent informer leur clientèle sur les
-impératifs légaux en matière de traitement des signaux d'alarmes et les
-procédures de levée du doute.
+Les centres collecteurs d'alarmes doivent informer leur clientèle sur les
+impératifs légaux en matière de traitement des signaux d'alarmes, les
+procédures de levée du doute et les fausses alarmes.
 Conduite en cas
-Art. 27 1Le bénéficiaire d'un dispositif d'alarme relié à un centre collecteur
-d'intervention de la d'alarme prend les mesures nécessaires et adéquates pour que la police
+Art. 26 1Le détenteur d'un dispositif d'alarmes, relié ou non à un centre
+d'intervention de la collecteur d'alarmes, prend les mesures nécessaires et adéquates pour que la
 police
 
-puisse en tout temps accéder au site protégé.
+police puisse en tout temps accéder au site protégé, après la levée du doute.
 2
 
-La personne de contact doit se trouver sur les lieux de l'alarme et se tenir à
-disposition de la police neuchâteloise. Elle doit avoir en sa possession tous les
-éléments utiles à l'intervention policière comme, par exemple, les plans, les
-clés et les codes. Elle doit en outre être capable de manipuler le système
-d'alarme (désactiver, réactiver, etc.).
+Le détenteur ou la personne de contact doit se trouver sur les lieux de
+l'alarme et se tenir à disposition de la police neuchâteloise. Il doit avoir en sa
+possession tous les éléments utiles à l'intervention policière (plans, clés,
+codes, autres).
 3
 
-Sur place, la police neuchâteloise assume les opérations policières dès son
-arrivée. Aussitôt ces opérations exécutées, il incombe au bénéficiaire ou au
-centre collecteur d'alarme de prendre toutes les mesures nécessaires et
-adéquates pour sauvegarder les biens du client.
+Suite à l'intervention de la police, il incombe au détenteur ou au centre
+collecteur d'alarmes de prendre toutes les mesures nécessaires et adéquates
+pour protéger le site et ses valeurs.
 
 CHAPITRE 7
-Sanctions
-Suppression du
-raccordement
+Mesures et émoluments
+Mesures
+1. Avertissement
 
-Art. 28 1L'inobservation des prescriptions du présent arrêté, la répétition de
-fausses alarmes, de même que le défaut du paiement des redevances,
-peuvent entraîner, après avertissement donné au bénéficiaire, la suppression
-du raccordement à la centrale de la police neuchâteloise.
+Art. 27 1La police neuchâteloise peut prononcer un avertissement en cas
+d'inobservation des prescriptions techniques et d'exploitation du présent arrêté,
+lors de la répétition de fausses alarmes, de même que lors du défaut de
+paiement des redevances.
 2
 
-L'avertissement s'élève à 300 francs en sus de toute autre taxe et pénalité.
+L'avertissement s'élève à 300 francs.
 
+5
+
+561.13
+2. Suppression du
+raccordement
+
+Art. 28 L'inobservation des prescriptions du présent arrêté, la répétition de
+fausses alarmes, de même que le défaut de paiement des redevances, après
+avertissement donné au détenteur, peut entraîner la suppression du
+raccordement à la centrale de la police neuchâteloise.
+
+3. Mise hors
+service
+
+Art. 29 La police neuchâteloise peut ordonner, dans la mesure du possible
+après avertissement donné au détenteur, la mise hors service temporaire ou
+définitive d'un dispositif d'alarmes en cas de non-conformité aux prescriptions
+techniques et d'exploitation ou de fausses alarmes répétées.
+
+Émoluments
+1. Redevances
+
+Art. 30 1L'établissement d'un dossier en vue de l'octroi d'une autorisation est
+soumis au paiement d'un émolument de 500 francs.
+2
+
+Le raccordement d'une installation d'alarme à la centrale de la police
+neuchâteloise est soumis au paiement d'un émolument de 700 francs.
 3
 
-En cas de fausses alarmes répétées d'une installation non raccordée à la
-centrale de la police neuchâteloise, la police neuchâteloise se réserve le droit
-de majorer le montant en cas d'intervention.
-Pénalité pour
-levée du doute
+Tout dispositif d'alarmes relié à la centrale de la police neuchâteloise est
+soumis au paiement d'une taxe annuelle de 1'000 francs. La taxe est
+proportionnelle au nombre de mois lorsque le raccordement a lieu en cours
+d'année civile.
+2. Levée du
+doute
 
-Art. 29 1Si le centre collecteur d'alarme ne procède pas à la levée du doute
-conformément à l'article 16, une pénalité de 500 francs lui sera facturée.
+Art. 31 1Si le détenteur d'un dispositif d'alarmes ou le centre collecteur
+d'alarmes ne procède pas à la levée du doute, conformément au chapitre 5 du
+présent arrêté, un émolument de 500 francs lui sera facturé.
 2
 
 Peuvent s'ajouter à ce montant, les frais effectifs de l'intervention de la police
-neuchâteloise conformément à l'arrêté fixant les tarifs des émoluments de la
-police neuchâteloise.
+neuchâteloise, conformément à l'arrêté fixant le tarif des émoluments de la
+police neuchâteloise, du 18 décembre 20132).
+3. Fausse alarme
 
-CHAPITRE 8
-Responsabilité – émoluments – voies de recours
-Responsabilité
+Art. 32 1En cas d'intervention de la police neuchâteloise sur une fausse
+alarme, elle perçoit un émolument de 500 francs.
+2
+
+Le commandant de la police neuchâteloise peut ordonner des exceptions si
+les circonstances le justifient.
+3
+
+En cas de fausses alarmes répétées, la police neuchâteloise se réserve le
+droit de majorer le montant en cas d'intervention.
+4. Convoyage de
+fonds
+
+Art. 33 Lorsque la police neuchâteloise s'est déplacée à la demande du
+convoyeur de fonds, à la suite d'un problème technique afin de renforcer le
+convoyage de fonds, des frais d'intervention sont perçus conformément à
+l'arrêté fixant les tarifs des émoluments de la police neuchâteloise.
+
+5. Perception des
+émoluments
+
+Art. 34 1Les frais sont perçus à l'égard de celui qui a demandé l'intervention
+de la police neuchâteloise, notamment auprès :
+a) du détenteur ou du bénéficiaire de l'installation ;
+b) de la centrale d'alarmes ;
+c) du bénéficiaire dont l'installation est directement reliée à la centrale de la
+police neuchâteloise.
+2
+
+Si le centre collecteur d'alarmes a son siège à l'étranger, les frais seront
+perçus directement à l'égard du détenteur ou du bénéficiaire de l'installation.
+2)
 
 6
 
-Art. 30 1Les dispositifs d'alarme n'engagent pas la responsabilité de l'Etat
-quant à la sauvegarde des personnes et des biens qu'ils protègent.
+RSN 561.11
 
 561.13
+3
+
+Les mesures et les émoluments du présent chapitre peuvent être cumulés.
+
+6. Généralités
+
+Art. 35 Dans le cas où l'alarme effraction ou agression est avérée, la police
+neuchâteloise interviendra sans frais.
+
+7. Divers
+
+Art. 36
+
+1
+
+Les émoluments applicables en matière d'alarmes sont les suivants :
+
+a) plan d'intervention (selon importance)
+
+200 à 1'500 francs
+
+b) autres décisions prises en application du présent
+arrêté
+
+100 à 300 francs
+
+2
+
+Les émoluments perçus pour tout autre acte de la police neuchâteloise pris en
+application du présent arrêté sont fixés dans l'arrêté fixant les tarifs des
+émoluments de la police neuchâteloise.
+
+CHAPITRE 8
+Responsabilités et voies de recours
+Responsabilité
+
+Art. 37 1Les dispositifs d'alarmes n'engagent pas la responsabilité de l'État
+quant à la sauvegarde des personnes et des biens qu'ils protègent.
 2
 
 En cas d'alarme, la police neuchâteloise intervient dans la mesure de ses
 possibilités.
-Émoluments
-
-Art. 31 1Les émoluments perçus pour tout acte ou décision de la police
-neuchâteloise prise en application du présent arrêté sont fixés dans l'arrêté
-fixant les tarifs des émoluments de la police neuchâteloise.
-2
-
-Les décisions prises en application du présent arrêté sont soumises à un tarif
-pouvant aller de 100 à 300 francs.
 Recours
 
-Art. 32 1Les décisions prises en application du présent arrêté peut faire l'objet
-d'un recours auprès du Département de la justice, de la sécurité et de la
-culture (ci-après: le département).
+Art. 38 1Les décisions prises en application du présent arrêté peuvent faire
+l'objet d'un recours auprès du département de la justice, de la sécurité et de la
+culture (ci-après : le département).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
@@ -485,54 +526,37 @@ Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19792), est applicable.
+19793) est applicable aux décisions rendues en application du présent arrêté.
 
 CHAPITRE 9
-Dispositions finales et dispositions transitoires
+Dispositions finales
 Exécution
 
-Art. 33 Le département est chargé de l'application du présent arrêté.
-
-Disposition
-transitoire
-
-Art. 34 1Les installations raccordées à la centrale de la police neuchâteloise
-avant l'entrée en vigueur du présent arrêté seront soumises à l'arrêté
-concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol
-du 10 mars 2004 jusqu'au 30 juin 2014.
-2
-
-Des exceptions sont réservées.
+Art. 39 La police neuchâteloise est chargée de l'application du présent arrêté.
 
 Abrogation
 
-Art. 35 1L'arrêté concernant les dispositifs d'alarme contre les agressions,
-l'effraction et le vol, du 10 mars 20043), est abrogé.
-2
+Art. 40 L'arrêté concernant les dispositifs d'alarme contre les agressions,
+l'effraction et le vol, du 15 janvier 20144), est abrogé.
 
-Les directives concernant l'application de l'arrêté du Conseil d'Etat concernant
-les dispositifs d'alarme contre les agressions, l'effraction et le vol, du 28 juillet
-19924), sont abrogées.
 Entrée en vigueur
 et publication
 
-Art. 36
+Art. 41
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2014.
+Le présent arrêté entre en vigueur le 1er juillet 2016.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Il sera publié dans la feuille officielle et inséré au recueil de la législation
 neuchâteloise.
 
-2)
 3)
 4)
 
 RSN 152.130
-FO 2004 N° 21
-RLN XVI 458
+FO 2014 N° 3
 
 7
