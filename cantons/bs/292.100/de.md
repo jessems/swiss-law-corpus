@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.100"
 title: "Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-11-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.100/versions/2694/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/292.100/versions/4661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2803"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsgesetz des Kantons Basel-Stadt
 
-Vom 18. Januar 2006 (Stand 29. November 2009)
+Vom 18. Januar 2006 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -51,11 +51,25 @@ beschliesst:
 
 ###### § 5 3. Prüfungsbehörde und Prüfung
 
-<sup>1</sup> Die Prüfung wird durchgeführt durch die von der Justizkommission auf ihre eigene Amtsdauer gewählte Prüfungsbehörde von fünf bis sieben Mitgliedern. Ihr sollen in der Regel die Amtsvorsteherinnen und Amtsvorsteher des Grundbuch- und des Handelsregisteramtes und zwei praktizierende Notarinnen oder Notare angehören. Wählbar sind ferner die Professorinnen und Professoren und die Privatdozentinnen und Privatdozenten der Juristischen Fakultät sowie die Präsidentinnen und Präsidenten des Appellationsgerichts und des Zivilgerichts. Nicht wählbar sind die Mitglieder der Justizkommission. Die Prüfungsbehörde wählt selber ihre Vorsitzende oder ihren Vorsitzenden und ihre Sekretärin oder ihren Sekretär.
+<sup>1</sup> Die Prüfung wird von der aus fünf bis sieben Mitgliedern bestehenden Notariatsprüfungsbehörde durchgeführt. Zudem können mindestens zwei feste Ersatzmitglieder gewählt werden. \*
 
-<sup>2</sup> Bei Verhinderung einzelner Mitglieder bezeichnet die Vorsteherin oder der Vorsteher des zuständigen Departements auf Ansuchen der oder des Vorsitzenden der Prüfungsbehörde im Einzelfall die Stellvertretung. \*
+<sup>2</sup> Die Vorsitzende oder der Vorsitzende, die Mitglieder und Ersatzmitglieder der Prüfungsbehörde werden auf Vorschlag der Vorsteherin oder des Vorstehers des zuständigen Departements vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt. \*
 
-<sup>3</sup> Der Regierungsrat regelt Gegenstand und Ablauf der Prüfung auf dem Verordnungswege.
+<sup>3</sup> Der Prüfungsbehörde sollen in der Regel angehören die Amtsvorsteherinnen und Amtsvorsteher des Grundbuchamts, des Handelsregisteramts sowie mindestens zwei von der Notariatskammer vorgeschlagene praktizierende baselstädtische Notarinnen oder Notare. \*
+
+<sup>4</sup> Wählbar sind weiter die Präsidentinnen und Präsidenten des Appellationsgerichts und des Zivilgerichts sowie die Inhaberinnen und Inhaber von Professuren der Juristischen Fakultät der Universität Basel. \*
+
+<sup>5</sup> Bei Verhinderung einzelner Mitglieder oder Ersatzmitglieder bezeichnet die Vorsteherin oder der Vorsteher des zuständigen Departements auf Ersuchen der Vorsitzenden oder des Vorsitzenden der Prüfungsbehörde im Einzelfall die Stellvertretung. \*
+
+<sup>6</sup> Das Sekretariat der Prüfungsbehörde wird vom zuständigen Departement zur Verfügung gestellt; im Übrigen organisiert sich die Prüfungsbehörde selbst. \*
+
+###### § 5a \*
+
+<sup>1</sup> Die Notariatsprüfung besteht aus einem schriftlichen und einem mündlichen Teil und erstreckt sich auf die für die Notariatstätigkeit massgebenden Teile des eidgenössischen und kantonalen Privat- und öffentlichen Rechts und auf die baselstädtische Notariatspraxis.
+
+<sup>2</sup> Der Regierungsrat regelt den Gegenstand und Ablauf der Prüfung im Einzelnen auf dem Verordnungswege.
+
+<sup>3</sup> Gegen den Prüfungsentscheid steht der Rekurs an das Verwaltungsgericht offen.
 
 ## II.C. Beurkundungsbefugnis
 
@@ -71,21 +85,21 @@ beschliesst:
 
 <sup>1</sup> Die Verleihung der Beurkundungsbefugnis setzt zusätzlich zu den in § 4 geforderten Eigenschaften den Wohnsitz in der Schweiz, den Fähigkeitsausweis, die bevorstehende Aufnahme der Notariatstätigkeit im Kanton, berufliche Selbständigkeit sowie den Nachweis einer Berufshaftpflichtversicherung mit einer Deckung von mindestens einer Million Franken voraus.
 
-<sup>2</sup> Als beruflich selbständig gilt, wer als selbständigerwerbende Notarin oder als selbständigerwerbender Notar tätig oder bei einer Notarin oder einem Notar angestellt ist. Die Anstellung bei anderen Unternehmungen ist mit der Beurkundungsbefugnis unvereinbar, desgleichen die Ausübung von Handels- und Vermittlungstätigkeiten im Liegenschaftsbereich und die Ausübung von Organfunktionen oder die anderweitige Kontrolle von Unternehmungen, deren Zweck oder Haupttätigkeit der Handel mit Liegenschaften ist. Die Justizkommission kann Ausnahmen bewilligen für Anstellungsverhältnisse, die aufgrund ihres geringen zeitlichen Umfangs und der Art der Beanspruchung die notarielle Unabhängigkeit nicht beeinträchtigen können.
+<sup>2</sup> Als beruflich selbständig gilt, wer als selbständigerwerbende Notarin oder als selbständigerwerbender Notar tätig oder bei einer Notarin oder einem Notar angestellt ist. Die Anstellung bei anderen Unternehmungen ist mit der Beurkundungsbefugnis unvereinbar, desgleichen die Ausübung von Handels- und Vermittlungstätigkeiten im Liegenschaftsbereich und die Ausübung von Organfunktionen oder die anderweitige Kontrolle von Unternehmungen, deren Zweck oder Haupttätigkeit der Handel mit Liegenschaften ist. Die Notariatsaufsichtskommission kann Ausnahmen bewilligen für Anstellungsverhältnisse, die aufgrund ihres geringen zeitlichen Umfangs und der Art der Beanspruchung die notarielle Unabhängigkeit nicht beeinträchtigen können. \*
 
 <sup>3</sup> Unvereinbar ist ausserdem die Übernahme von Bürgschaften und Garantien im Zusammenhang mit der Berufsausübung.
 
 ###### § 8 3. Verleihung
 
-<sup>1</sup> Das Gesuch um Verleihung der Beurkundungsbefugnis ist an die Justizkommission zuhanden des Regierungsrates zu stellen. Der Regierungsrat verleiht die Beurkundungsbefugnis auf Antrag der Justizkommission in der Regel auf die Dauer von sechs Jahren und erneuert sie vor Ablauf der Amtszeit ohne weiteres, längstens jedoch bis zum Erreichen des 75. Altersjahrs der Notarin oder des Notars. Ist die Ablehnung des Gesuchs oder die Nichterneuerung der Amtsdauer aus einem anderen Grund als demjenigen der Altersgrenze beabsichtigt, so ist die Notarin oder der Notar anzuhören.
+<sup>1</sup> Das Gesuch um Verleihung der Beurkundungsbefugnis ist an die Notariatsaufsichtskommission zuhanden des Regierungsrates zu stellen. Der Regierungsrat verleiht die Beurkundungsbefugnis auf Antrag der Notariatsaufsichtskommission in der Regel auf die Dauer von sechs Jahren und erneuert sie vor Ablauf der Amtszeit ohne weiteres, längstens jedoch bis zum Erreichen des 75. Altersjahrs der Notarin oder des Notars. Ist die Ablehnung des Gesuchs oder die Nichterneuerung der Amtsdauer aus einem anderen Grund als demjenigen der Altersgrenze beabsichtigt, so ist die Notarin oder der Notar anzuhören. \*
 
 <sup>2</sup> Die Ablehnung des Gesuchs sowie die Nichterneuerung der Amtsdauer aus einem anderen Grund als demjenigen der Altersgrenze unterliegt dem Rekurs an das Verwaltungsgericht.
 
-<sup>3</sup> Anlässlich der erstmaligen Verleihung hat die Gesuchstellerin oder der Gesuchsteller den Entwurf zum Notariatssiegel der Justizkommission zur Genehmigung vorzulegen, das genehmigte Siegel sowie ihre oder seine Unterschrift beim zuständigen Departement in die Notariatsmatrikel einzutragen und der Vorsteherin oder dem Vorsteher des zuständigen Departements für die getreue Erfüllung ihrer oder seiner Pflichten ein Handgelübde abzulegen. Der Entscheid über die Ablehnung eines Siegels ist endgültig. \*
+<sup>3</sup> Anlässlich der erstmaligen Verleihung hat die Gesuchstellerin oder der Gesuchsteller den Entwurf zum Notariatssiegel der Notariatsaufsichtskommission zur Genehmigung vorzulegen, das genehmigte Siegel sowie ihre oder seine Unterschrift beim zuständigen Departement in die Notariatsmatrikel einzutragen und der Vorsteherin oder dem Vorsteher des zuständigen Departements für die getreue Erfüllung ihrer oder seiner Pflichten ein Handgelübde abzulegen. \*
 
 ###### § 9 4. Administrative Suspendierung und Entzug
 
-<sup>1</sup> Auf Antrag der Justizkommission suspendiert der Regierungsrat die Beurkundungsbefugnis auf bestimmte oder unbestimmte Zeit, wenn eine der Voraussetzungen für die Beurkundungsbefugnis vorübergehend entfallen ist, ferner wenn die Inhaberin oder der Inhaber nicht mehr Gewähr für einwandfreie Berufsausübung bietet oder wenn ihr oder sein Verbleiben im Amt dem Ansehen des Notariats oder des Kantons abträglich sein könnte.
+<sup>1</sup> Auf Antrag der Notariatsaufsichtskommission suspendiert der Regierungsrat die Beurkundungsbefugnis auf bestimmte oder unbestimmte Zeit, wenn eine der Voraussetzungen für die Beurkundungsbefugnis vorübergehend entfallen ist, ferner wenn die Inhaberin oder der Inhaber nicht mehr Gewähr für einwandfreie Berufsausübung bietet oder wenn ihr oder sein Verbleiben im Amt dem Ansehen des Notariats oder des Kantons abträglich sein könnte. \*
 
 <sup>2</sup> Der endgültige Entzug kann vom Regierungsrat verfügt werden, wenn der Wegfall einer Voraussetzung als endgültig erscheint.
 
@@ -121,13 +135,17 @@ beschliesst:
 
 ## II.D. Aufsicht
 
-###### § 14 \* 1. Durch das zuständige Departement
+###### § 14 1. Durch das zuständige Departement \*
 
-<sup>1</sup> Die Aufsicht über das Notariatswesen obliegt dem zuständigen Departement. Die Justizkommission prüft periodisch die Register und Urkundensammlungen der Notarinnen und Notare. Sie erteilt die für die Führung des Notariats erforderlichen einzelnen oder allgemeinen Weisungen.
+<sup>1</sup> Die Aufsicht über das Notariatswesen obliegt dem zuständigen Departement. Bei der Aufsicht wirkt die Notariatsaufsichtskommission mit, die vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt wird. \*
 
-<sup>2</sup> Das im Staatsarchiv feuersicher untergebrachte Notariatsarchiv, in welchem die Siegel, Stempel, Register und Urkundensammlungen der nicht mehr amtenden Notarinnen und Notare aufbewahrt werden, steht unter der Aufsicht des zuständigen Departements.
+<sup>2</sup> Die Notariatsaufsichtskommission besteht aus mindestens sieben Mitgliedern, darunter zwei bis drei von der Notariatskammer vorgeschlagene praktizierende baselstädtische Notarinnen oder Notare. Die Vorsteherin oder der Vorsteher des zuständigen Departements ist von Amtes wegen Mitglied und hat den Vorsitz. Wählbar ist im Übrigen, wer über die notwendigen Fachkenntnisse im Bereich des Beurkundungsrechts verfügt, insbesondere Gerichtspräsidentinnen oder Gerichtspräsidenten des Zivilgerichts oder des Appellationsgerichts sowie Inhaberinnen oder Inhaber von Professuren der Juristischen Fakultät der Universität Basel; nicht wählbar sind die Amtsvorsteherin oder der Amtsvorsteher des Grundbuchamts und des Handelsregisteramts. \*
 
-<sup>3</sup> Die Vorsteherin oder der Vorsteher des zuständigen Departements entscheidet, ob und in welchem Umfange Einsicht in die Register und Urkundensammlungen des Archivs und Auszüge aus ihnen zu gestatten seien.
+<sup>3</sup> Die Notariatsaufsichtskommission erteilt die für die Führung des Notariats erforderlichen allgemeinen oder einzelnen Weisungen und prüft mittels regelmässigen periodischen Visitationen durch delegierte Mitglieder die Register und Urkundensammlungen der Notarinnen und Notare. Die Delegationen, jeweils bestehend aus einer Notarin oder einem Notar und einem weiteren Mitglied, erstatten der Notariatsaufsichtskommission jeweils einen kurzen schriftlichen Bericht. \*
+
+<sup>4</sup> Das im Staatsarchiv feuersicher untergebrachte Notariatsarchiv, in dem die Siegel, Stempel, Register und Urkundensammlungen der nicht mehr amtenden Notarinnen und Notare aufbewahrt werden, steht unter der Aufsicht des zuständigen Departements. \*
+
+<sup>5</sup> Die Vorsteherin oder der Vorsteher des zuständigen Departements entscheidet, ob und in welchem Umfang Einsicht in die Register und Urkundensammlungen des Archivs und in Auszüge aus ihnen zu gestatten seien. \*
 
 ###### § 15 2. Anzeigen durch Behörden und Dritte
 
@@ -292,7 +310,7 @@ beschliesst:
 
 ### 5. Besondere Verfahren
 
-###### § 34 a. Sukezzivbeurkundung von Verträgen
+###### § 34 a. Sukzessivbeurkundung von Verträgen
 
 <sup>1</sup> Sofern das materielle Recht nicht die gleichzeitige Unterzeichnung zwingend vorschreibt, können Verträge aus einem wichtigen Grund ausnahmsweise in der Art beurkundet werden, dass die Notarin oder der Notar den Beurkundungsvorgang mit verschiedenen Beteiligten zu verschiedenen Zeiten durchführt. In diesem Falle sind alle Unterzeichnungsdaten aufzuführen.
 
@@ -515,9 +533,9 @@ beschliesst:
 
 <sup>2</sup> Der in der Verordnung festgelegte Tarif ist bindend. Abweichungen sind nur in den in der Verordnung vorgesehenen Ausnahmefällen zulässig.
 
-<sup>3</sup> Ist das Honorar streitig, so beurteilt die Justizkommission dessen tarifkonforme Bemessung. Im Übrigen unterliegt der Honoraranspruch der Beurteilung der für privatrechtliche Streitigkeiten zuständigen Gerichte.
+<sup>3</sup> Ist das Honorar streitig, so beurteilt die Notariatsaufsichtskommission dessen tarifkonforme Bemessung. Im Übrigen unterliegt der Honoraranspruch der Beurteilung der für privatrechtliche Streitigkeiten zuständigen Gerichte. \*
 
-<sup>4</sup> Auf Antrag aller Beteiligten urteilt die Justizkommission über das Honorar einschliesslich desjenigen für nicht-tarifarische Bemühungen endgültig.
+<sup>4</sup> Auf Antrag aller Beteiligten urteilt die Notariatsaufsichtskommission über das Honorar einschliesslich desjenigen für nichttarifarische Bemühungen endgültig. \*
 
 # IX. Vermögensrechtliche Verantwortlichkeit und Disziplinarwesen
 
@@ -571,15 +589,31 @@ KB 21.01.2006
 |---|---|---|---|---|
 | 18.01.2006 | 01.01.2008 | Erlass | Erstfassung | KB 21.01.2006 |
 | 10.12.2008 | 01.01.2009 | § 4 | eingefügt | - |
-| 10.12.2008 | 01.01.2009 | § 5 Abs. 2 | eingefügt | - |
-| 10.12.2008 | 01.01.2009 | § 8 Abs. 3 | eingefügt | - |
 | 10.12.2008 | 01.01.2009 | § 11 | eingefügt | - |
 | 10.12.2008 | 01.01.2009 | § 11 Abs. 3 | geändert | - |
 | 10.12.2008 | 01.01.2009 | § 11 Abs. 4 | geändert | - |
-| 10.12.2008 | 01.01.2009 | § 14 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 14 | Titel geändert | - |
 | 14.10.2009 | 29.11.2009 | § 59 Abs. 3 | eingefügt | - |
 | 14.10.2009 | 29.11.2009 | § 59 Abs. 4 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 59 Abs. 5 | eingefügt | - |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 4 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 5 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5 Abs. 6 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 5a | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 7 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 8 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 8 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 9 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 14 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 14 Abs. 2 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 14 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 14 Abs. 4 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 14 Abs. 5 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 57 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 57 Abs. 4 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -587,12 +621,28 @@ KB 21.01.2006
 |---|---|---|---|---|
 | Erlass | 18.01.2006 | 01.01.2008 | Erstfassung | KB 21.01.2006 |
 | § 4 | 10.12.2008 | 01.01.2009 | eingefügt | - |
-| § 5 Abs. 2 | 10.12.2008 | 01.01.2009 | eingefügt | - |
-| § 8 Abs. 3 | 10.12.2008 | 01.01.2009 | eingefügt | - |
+| § 5 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 5 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 5 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 5 Abs. 4 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 Abs. 5 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5 Abs. 6 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 5a | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 7 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 8 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 8 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 9 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 11 | 10.12.2008 | 01.01.2009 | eingefügt | - |
 | § 11 Abs. 3 | 10.12.2008 | 01.01.2009 | geändert | - |
 | § 11 Abs. 4 | 10.12.2008 | 01.01.2009 | geändert | - |
-| § 14 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 14 | 10.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 14 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 14 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 14 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 14 Abs. 4 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 14 Abs. 5 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
+| § 57 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 57 Abs. 4 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 59 Abs. 3 | 14.10.2009 | 29.11.2009 | eingefügt | - |
 | § 59 Abs. 4 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 59 Abs. 5 | 14.10.2009 | 29.11.2009 | eingefügt | - |
