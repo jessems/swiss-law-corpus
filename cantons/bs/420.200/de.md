@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.lexfind.ch/tolv/15417/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/15419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Berufsbildungsgesetz
 420.200
 
 Kantonales Gesetz über die Berufsbildung
-Vom 12. September 2007 (Stand 26. Januar 2014)
+Vom 12. September 2007 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
 07.0576.01 vom 24. April 2007 sowie in den Bericht der Bildungs- und
@@ -33,8 +33,8 @@ die interkantonale Zusammenarbeit sowie die Zusammenarbeit mit den Organisatione
 der Berufsbildung, soweit der Kanton darüber bestimmen
 kann.
 2
-Bildungen, die nicht dem Bundesgesetz unterstellt und nicht in andern kantonalen Erlassen behandelt sind, können durch Verordnung
-geregelt werden.
+Bildungen, die nicht dem Bundesgesetz unterstellt und nicht in
+andern kantonalen Erlassen behandelt sind, können durch Verordnung geregelt werden.
 1
 
 II. Vollzugsbehörden
@@ -117,8 +117,8 @@ Zusammenarbeit mit Organisationen der Arbeitswelt
 
 Die Organisationen der Arbeitswelt sind bei Massnahmen von
 grundsätzlicher Bedeutung vorgängig anzuhören. Als Organisationen
-der Arbeitswelt im Sinne dieses Gesetzes gelten Sozialpartner, Berufsverbände, andere zuständige Organisationen und andere Anbieter
-der Berufsbildung.
+der Arbeitswelt im Sinne dieses Gesetzes gelten Sozialpartner,
+Berufsverbände, andere zuständige Organisationen und andere Anbieter der Berufsbildung.
 2
 Der Kanton kann die Schaffung von Berufsbildungsfonds unterstützen.
 1
@@ -127,7 +127,8 @@ Der Kanton kann die Schaffung von Berufsbildungsfonds unterstützen.
 
 Berufsbildungs- und Fachkommissionen
 
-Dem zuständigen Departement stehen in Fragen der Bildung in beruflicher Praxis und an der Berufsfachschule, des Schutzes von Lernenden und der Berufsberatung zwei Kommissionen zur Seite:
+Dem zuständigen Departement stehen in Fragen der Bildung in
+beruflicher Praxis und an der Berufsfachschule, des Schutzes von Lernenden und der Berufsberatung zwei Kommissionen zur Seite:
 – Kommission für die Berufsbildung in Gewerbe, Industrie und
 Dienstleistung
 – Kommission für die kaufmännische Berufsbildung
@@ -408,7 +409,8 @@ Verwaltungsabteilung bewilligt.
 Änderung der Dauer der beruflichen Grundbildung
 
 Über Gesuche gemäss Art. 18 Abs. 1 des Bundesgesetzes entscheidet
-die zuständige Verwaltungsabteilung im Einvernehmen mit der Berufsfachschule und den Lehrvertragsparteien sowie gegebenenfalls
+die zuständige Verwaltungsabteilung im Einvernehmen mit der
+Berufsfachschule und den Lehrvertragsparteien sowie gegebenenfalls
 dem Kinder- und Jugendgesundheitsdienst.
 1
 
@@ -495,7 +497,8 @@ Der Lehrbetrieb hat vor Beginn der beruflichen Grundbildung bei
 der Berufsfachschule für die Anmeldung zum Schulbesuch zu sorgen
 oder die lernende Person zur direkten Anmeldung zu veranlassen. Ein
 Antritt der beruflichen Grundbildung nach Semesterbeginn ist nur im
-Einvernehmen mit der zuständigen Verwaltungsabteilung und der Berufsfachschule möglich.
+Einvernehmen mit der zuständigen Verwaltungsabteilung und der
+Berufsfachschule möglich.
 2
 Die Schulleitungen und die zuständige Verwaltungsabteilung überwachen gemeinsam die Einhaltung der Vorschriften über den Besuch
 des obligatorischen Unterrichts. Sie kontrollieren, ob sich alle Lernenden für den obligatorischen Unterricht angemeldet haben.
@@ -676,7 +679,8 @@ Die zuständige Verwaltungsabteilung führt eine Fachstelle für die
 Förderung von beruflichen Ausbildungsplätzen im öffentlichen und
 privaten Sektor. Aufgabe ist die Sicherstellung eines bedarfsgerechten
 Lehrstellenangebots für Schulabgängerinnen und Schulabgänger aus
-Basler Schulen sowie bedarfsgerechter Angebote im Bereich der beruflichen Nachholbildung.
+Basler Schulen sowie bedarfsgerechter Angebote im Bereich der
+beruflichen Nachholbildung.
 1
 
 § 40c. 6)
@@ -908,10 +912,10 @@ Bestimmungen des Organisationsgesetzes vom 22. April 1976 angefochten werden.
 
 § 51.
 
-Verzeigungen
+Überweisung mit Antrag 15)
 
-Das Strafverfahren richtet sich nach dem Bundesgesetz über die Berufsbildung vom 13. Dezember 2002, den Vorschriften des Kantonalen
-Übertretungsstrafgesetzes vom 15. Juni 1978 sowie der Strafprozessordnung vom 8. Januar 1997 15).
+Das Strafverfahren richtet sich nach dem Bundesgesetz über die
+Berufsbildung vom 13. Dezember 2002, den Vorschriften des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 sowie der Strafprozessordnung vom 8. Januar 1997 16).
 1
 
 XI. Interkantonale und regionale Zusammenarbeit
@@ -929,7 +933,9 @@ Organe können zu diesem Zweck im Rahmen ihrer kantonalen Kompetenzen bindende V
 
 Interkantonale Konferenzen
 
-Die zuständige Verwaltungsabteilung nimmt an Konferenzen der Berufsbildungsämter über die Zusammenarbeit beim Vollzug des Bundesgesetzes teil.
+Die zuständige Verwaltungsabteilung nimmt an Konferenzen der
+Berufsbildungsämter über die Zusammenarbeit beim Vollzug des
+Bundesgesetzes teil.
 2
 Den Konferenzen können durch interkantonale Vereinbarungen
 Vollzugsaufgaben des Gesetzes übertragen werden. Solche Vereinbarungen bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
@@ -944,14 +950,15 @@ Das Kantonale Gesetz über die Berufsbildung vom 21. Februar 1985
 wird aufgehoben.
 1
 
-14)
-
-15)
-
 § 50 in der Fassung von Abschnitt II. Ziff. 6 des GRB vom 14. 10. 2009 (wirk sam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+16)
 § 51: Diese Strafprozessordnung (StPO) ist aufgehoben. Massgebend sind
 jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das Einführungsgesetz zur
 StPO vom 13. 10. 2010 (SG 257.100).
+14)
+
+15)
 
 15
 
@@ -963,10 +970,10 @@ Berufsbildung
 Wirksamkeit
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt. 16)
+wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt. 17)
 1
 
-16)
+17)
 
 Wirksam seit 1. 2. 2008.
 
