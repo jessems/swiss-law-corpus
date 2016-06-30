@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "718.1"
 title: "Verkehrsgebührentarif"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/81453/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/81458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16525"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetzessammlung des Kantons St.Gallen
 
 Verkehrsgebührentarif
-vom 20. Dezember 2005 (Stand 1. Januar 2009)
+vom 20. Dezember 2005 (Stand 1. Juli 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -76,7 +76,7 @@ sGS 711.70.
 sGS 821.1.
 4	Im Amtsblatt veröffentlicht am 3. Januar 2006, ABl 2006, 41, in Vollzug ab 1. Januar 2006.
 Geändert durch Abschnitt II des VI. Nachtrags zur EV zum eidgenössischen Strassenverkehrsgesetz vom 10. Oktober 2006, nGS 41–82 (sGS 711.1); Nachtrag vom 4. November
-2008, nGS 43–156.
+2008, nGS 43–156; II. Nachtrag vom 10. Mai 2016, nGS 2016-068.
 5
 Fassung gemäss Nachtrag.
 6
@@ -630,35 +630,39 @@ Dienstleistungen
 
 Unfallanalysen
 
-21.00
-21.01
-21.02
+21.0021
 
-Technische Fahrzeuguntersuchungen, je Stunde . . . 150.– bis 180.–
+Technische Fahrzeuguntersuchungen, je Stunde . . . 150.– bis 200.–
 Pauschale für Fahrzeit, Fahrspesen und Geräte . . . . 			250.–
-Unfallanalysen, Fotogrammetrie je Stunde . . . . . . . 150.– bis 180.–
+Unfallanalysen, Fotogrammetrie je Stunde . . . . . . . 150.– bis 200.–
 
+21.01
+21.0222
 18
 19
 20
+21
+22
 
 8
 
 SR 741.01.
 SR 741.51.
 SR 951.1.
+Geändert durch II. Nachtrag.
+Geändert durch II. Nachtrag.
 
 718.1
 Ziff.
 
 Fr.
 
-21.03
-Beratung mit Aktenstudium, ohne Gutachten  . . . . 100.– bis 600.–
+21.0323	Beratung mit Aktenstudium, ohne Gutachten, je
+Stunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 150.– bis 200.–
 21.04
 Fahrspesen, je Kilometer . . . . . . . . . . . . . . . . . . . . . . 			 1.–
-21.05
-Auslesen von Datenaufzeichnungsgeräten . . . . . . . . 130.– bis 250.–
+Auslesen von Datenaufzeichnungsgeräten . . . . . . . . 250.– bis 1000.–
+21.0524
 21.06	Kosten für Leistungen Dritter werden zusätzlich
 verrechnet.
 21.07	Instruktionen und Schulungen, nach Aufwand, bis
@@ -667,9 +671,9 @@ Fr. 1800.– je Tag
 
 Contact-Center
 
-22.0021
-22.00.122
-22.00.223
+22.0025
+22.00.126
+22.00.227
 22.01	Schriftliche Auskunft an Dritte über Fahrzeugoder Halterdaten
 22.01.1 erste Auskunft  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			10.–
 22.01.2 weitere Auskunft je  . . . . . . . . . . . . . . . . . . . . . . . . . . 			 3.–
@@ -691,7 +695,7 @@ Behandlung des Gesuchs . . . . . . . . . . . . . . . . . . . . . . 			100.–
 230.01	
 Periodische Kontrollen der Fahrschulen nach
 80.– bis 500.–
-Art. 60 VZV24  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Art. 60 VZV28  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 231
 Kollektivfahrzeugausweis (Händlerschild)
 231.00
@@ -703,12 +707,15 @@ Periodische Kontrolle eines Betriebs  . . . . . . . . . . . . 100.– bis 600.�
 50.– bis 300.–
 231.03
 Verfügung auf Entzug (auch zeitlich befristet)  . . . . 120.– bis 500.–
-
-21
-22
 23
 24
+25
+26
+27
+28
 
+Geändert durch II. Nachtrag.
+Geändert durch II. Nachtrag.
 Aufgehoben durch Nachtrag.
 Aufgehoben durch Nachtrag.
 Aufgehoben durch Nachtrag.
@@ -757,7 +764,7 @@ Betriebe mit Delegation Fahrzeugprüfungen
 233.02	Behandlung von Kundenbeschwerden aus dieser
 Delegation je Stunde . . . . . . . . . . . . . . . . . . . . . . . . . 			124.–
 234	Montagestellen für Fahrt-, Restwegschreiber sowie
-Geschwindigkeitsbegrenzungseinrichtungen25
+Geschwindigkeitsbegrenzungseinrichtungen29
 234.00
 Erteilen der Bewilligung  . . . . . . . . . . . . . . . . . . . . . .
 234.01
@@ -783,7 +790,7 @@ Versicherungsnachweis vorgelegt wird oder die
 Bewilligungen und Tagesschilder zurückgegeben
 werden.
 
-25	Art. 102 Abs. 1 der eidgV über die technischen Anforderungen an Strassenfahrzeuge vom
+29	Art. 102 Abs. 1 der eidgV über die technischen Anforderungen an Strassenfahrzeuge vom
 19. Juni 1995, SR 741.41.
 
 10
@@ -806,7 +813,7 @@ und die polizeiliche Einziehung unterbleibt.
 235.02	Die Gebühr nach Ziff. 235.00 und 235.01 wird bei
 der Versicherung erhoben, wenn die Meldung
 über aussetzenden Versicherungsschutz (Sperrkarte) irrtümlich oder zu Unrecht erfolgte.
-235.03	Ratenzahlung, Strassenverkehrssteuer in zwei Raten26; je Fahrzeug . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			10.–
+235.03	Ratenzahlung, Strassenverkehrssteuer in zwei Raten30; je Fahrzeug . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			10.–
 235.04
 Ausstellen eines Kontoauszugs . . . . . . . . . . . . . . . . .
 10.– bis
@@ -841,7 +848,7 @@ Führerprüfung theoretisch Kategorie A und D . . . . 			30.–
 vier Arbeitstage vor der Prüfung (Ziff. 300.00 bis
 300.04) ist die Prüfungsgebühr als Ausbleibe­
 gebühr zu entrichten.
-26
+30
 
 Art. 17 Abs. 1 Satz 2 SVAG, sGS 711.70.
 
@@ -864,7 +871,7 @@ Verlängerung befristeter Ausweise, Bewilligung
 zum Ablegen der Führerprüfung in einem anderen Kanton, Eintrag einer weiteren Kategorie in
 den Führerausweis, Änderung von Führerauswei
 sen und Geltungsbereich, je  . . . . . . . . . . . . . . . . . . . 			30.–
-301.0427	Prüfung und Umschreibung eines ausländischen
+301.0431	Prüfung und Umschreibung eines ausländischen
 Führerausweises in einen schweizerischen Führerausweis, je volle oder angebrochene Viertelstunde . 			31.–
 31
 
@@ -883,12 +890,12 @@ oder angebrochene Viertelstunde,  . . . . . . . . . . . . . . 			31.–
 wenigstens jedoch  . . . . . . . . . . . . . . . . . . . . . . . . . . . 			124.–
 310.02	Bei Nichterscheinen oder Abmeldung später als
 vier Arbeitstage vor der Prüfung ist eine Ausbleibegebühr zu entrichten . . . . . . . . . . . . . . . . . . . . . . . . . 			60.–
-310.0328	Technische Prüfungen allgemein sowie Umschreibung und Ausstellung von Abgastypengenehmigungen, je volle oder angebrochene Viertelstunde, . 			31.–
+310.0332	Technische Prüfungen allgemein sowie Umschreibung und Ausstellung von Abgastypengenehmigungen, je volle oder angebrochene Viertelstunde, . 			31.–
 
 wenigstens jedoch  . . . . . . . . . . . . . . . . . . . . . . . . . . . 			124.–
 
-27
-28
+31
+32
 
 12
 
@@ -928,30 +935,30 @@ Sicherheit und Umwelt
 Spezialbewilligungen
 320.00	Bewilligung von Versuchsfahrten und nautischen
 70.– bis 300.–
-Veranstaltungen (Art. 72 BSV29) . . . . . . . . . . . . . . . .
+Veranstaltungen (Art. 72 BSV33) . . . . . . . . . . . . . . . .
 320.01
-Bewilligung von Startgassen (Art. 54 BSV30) . . . . . . 			600.–
-Bewilligung von Sondertransporten (Art. 73 BSV31)
+Bewilligung von Startgassen (Art. 54 BSV34) . . . . . . 			600.–
+Bewilligung von Sondertransporten (Art. 73 BSV35)
 50.– bis 600.–
 320.02	
 320.03	
 Einzelbewilligung von Personentransporten mit
-Güterschiffen (Art. 74 BSV32), je Tag und Fahrt  . . . 			50.–
-320.04	Ausnahmebewilligungen nach Art. 163 BSV33 und
+Güterschiffen (Art. 74 BSV36), je Tag und Fahrt  . . . 			50.–
+320.04	Ausnahmebewilligungen nach Art. 163 BSV37 und
 50.– bis 1000.–
-Art. 16.02 BSO34 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Art. 16.02 BSO38 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 320.05	Transport wassergefährdender Flüssigkeiten und
 Güter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 			250.–
 320.06	
-Bewilligung für gewerbsmässige Personentransporte (VPK35) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 300.– bis 2000.–
+Bewilligung für gewerbsmässige Personentransporte (VPK39) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 300.– bis 2000.–
 
-29
-30
-31
-32
 33
 34
 35
+36
+37
+38
+39
 
 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR 747.201.1.
 eidg Binnenschifffahrtsverordnung vom 8. November 1978, SR 747.201.1.
@@ -1003,13 +1010,17 @@ Schlussbestimmungen
 40		In den Ansätzen dieses Erlasses sind Reiseentschädigungen inbegriffen, soweit nicht einzelne Ziffern abweichende Regelungen vorsehen.
 41		Für Verrichtungen aufgrund neuen Rechts werden
 Gebühren nach Aufwand erhoben.
-42		Der Verkehrsgebührentarif vom 4. März 200336 wird
+42		Der Verkehrsgebührentarif vom 4. März 200340 wird
 aufgehoben.
 43
 Dieser Erlass wird ab 1. Januar 2006 angewendet.
 
-36
+40
 
 nGS 38–36 (sGS 718.1).
 
 15
+
+718.1
+
+16
