@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Verordnung vom 21. August 2013 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20150301-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-580-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und militärischer Verwendungsmöglichkeit
 946.202.21
 
 (Chemikalienkontrollverordnung, ChKV)
-vom 21. August 2013 (Stand am 1. März 2015)
+vom 21. August 2013 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -32,9 +32,7 @@ Zweck und Geltungsbereich
 1 Diese Verordnung regelt den Vollzug des Chemiewaffenübereinkommens vom
 
 13. Januar 19932 (CWÜ).
-2 Sie gilt für die Chemikalien, die in den Listen im Anhang (Chemikalienlisten)
-
-aufgeführt sind.
+2 Sie gilt für die Chemikalien, die in den Listen im Anhang (Chemikalienlisten) aufgeführt sind.
 3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)
 
 führt die Chemikalienlisten nach, wenn internationale Verpflichtungen der Schweiz
@@ -62,6 +60,10 @@ d.
 
 Werk: mehrere Betriebe, die örtlich zusammengehören;
 
+e.
+
+Betrieb: eigenständiger Bereich, in dem sich eine oder mehrere Anlagen befinden;
+
 AS 2013 2803
 1
 SR 946.202
@@ -73,10 +75,6 @@ SR 0.515.08
 946.202.21
 
 Aussenhandel
-
-e.
-
-Betrieb: eigenständiger Bereich, in dem sich eine oder mehrere Anlagen befinden;
 
 f.
 
@@ -122,42 +120,50 @@ Lieferungen von und an diplomatische oder konsularische Vertretungen sowie von
 und an internationale Organisationen in der Schweiz und im Fürstentum Liechtenstein sind den Ein- und Ausfuhren nach dieser Verordnung gleichgestellt und unterliegen denselben Bewilligungs- und Meldepflichten.
 
 2. Kapitel: Zuständigkeiten
-Art. 4
+Art. 44
 
 Bewilligungen
 
 1 Bewilligungen nach Artikel 11 erteilt der Bundesrat auf Antrag des WBF.
-2 Die übrigen Bewilligungen erteilt das Staatssekretariat für Wirtschaft (SECO).
-3 Das SECO kann zur inhaltlichen Prüfung der Bewilligungsgesuche andere Bundes-
+2 Das Staatssekretariat für Wirtschaft (SECO) bewilligt Gesuche um Einzelbewilli-
 
-stellen, namentlich das Labor Spiez, sowie fachkundige Organisationen, Verbände,
-Expertinnen und Experten beiziehen.
-4 Über Gesuche von grosser, insbesondere politischer Tragweite entscheidet das
+gungen, wenn kein Hinweis auf einen Verweigerungsgrund nach Artikel 6 des
+Güterkontrollgesetzes vom 13. Dezember 1996 oder Artikel 20 Absatz 1 dieser
+Verordnung vorliegt.
+3 Es
 
-SECO im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), des Eidgenössischen Departements
-für Verteidigung, Bevölkerungsschutz und Sport (VBS) und des Eidgenössischen
+lehnt Gesuche um Bewilligungen ab, wenn ein Verweigerungsgrund nach
+Artikel 6 des Güterkontrollgesetzes oder Artikel 20 dieser Verordnung vorliegt.
+
 3
+4
 
 2
 
 SR 0.515.08
+Fassung gemäss Anhang 8 Ziff. 3 der Güterkontrollverordnung vom 3. Juni 2016, in Kraft
+seit 1. Juli 2016 (AS 2016 2195).
 
 Chemikalienkontrollverordnung
 
 946.202.21
 
-Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK) sowie
-nach Anhören des Nachrichtendienstes des Bundes (NDB).
-5 Kommt keine Einigung zustande, so entscheidet der Bundesrat auf Antrag des
+4 Es kann zur inhaltlichen Prüfung der Bewilligungsgesuche andere Bundesstellen,
 
-WBF.
+namentlich das Labor Spiez, sowie fachkundige Organisationen, Verbände, Expertinnen und Experten beiziehen.
+5 In den übrigen Fällen entscheidet es im Einvernehmen mit den zuständigen Stellen
+
+des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), des
+Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und
+des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation sowie nach Anhörung des Nachrichtendienstes des Bundes. Kommt keine
+Einigung zustande, so entscheidet der Bundesrat auf Antrag des WBF.
 Art. 5
 
 Meldungen
 
 1 Das Labor Spiez nimmt die Meldungen nach dieser Verordnung entgegen, prüft sie
 
-nach den Weisungen des SECO und stellt sie nach Massgabe des CWÜ4 zusammen.
+nach den Weisungen des SECO und stellt sie nach Massgabe des CWÜ5 zusammen.
 2 Es bestimmt, bis wann die Meldungen einzureichen sind, und erstellt die nötigen
 
 Formulare.
@@ -165,12 +171,12 @@ Art. 6
 
 Nationale Behörde CWÜ
 
-1 Für die Umsetzung des CWÜ5 in der Schweiz ist eine verwaltungsinterne Arbeits-
+1 Für die Umsetzung des CWÜ6 in der Schweiz ist eine verwaltungsinterne Arbeits-
 
 gruppe mit der Bezeichnung «Nationale Behörde CWÜ» zuständig.
 2 Die Nationale Behörde CWÜ ist nationale Kontaktstelle für die Organisation for
 
-the Prohibition of Chemical Weapons6 (OPCW) nach Artikel VII Absatz 4 CWÜ,
+the Prohibition of Chemical Weapons7 (OPCW) nach Artikel VII Absatz 4 CWÜ,
 für Vertragsstaaten, für Verbände sowie für Firmen, die von den Bewilligungs-,
 Melde- oder Inspektionspflichten des CWÜ betroffen sind.
 3 Sie setzt sich zudem aus Vertreterinnen und Vertretern des SECO, des Armeestabs
@@ -190,14 +196,10 @@ Chemikalien der Liste 1 als Zwischen- oder Nebenprodukte
 
 verboten. Ausgenommen sind Chemikalien der Liste 1, die als Zwischenprodukte
 auftreten und so schnell weiterreagieren, dass auch bei Veränderung oder Unterbrechung des Prozesses keine Isolation möglich ist.
-2 Tritt eine Chemikalie der Liste 1 als unvermeidbares Nebenprodukt auf und beträgt
 
-die Gesamtkonzentration weniger als 0,5 Gewichtsprozent, so gilt die Menge als
-Null.
-
-4
 5
 6
+7
 
 SR 0.515.08
 SR 0.515.08
@@ -206,9 +208,14 @@ www.opcw.org
 3
 
 946.202.21
-Art. 8
 
 Aussenhandel
+
+2 Tritt eine Chemikalie der Liste 1 als unvermeidbares Nebenprodukt auf und beträgt
+
+die Gesamtkonzentration weniger als 0,5 Gewichtsprozent, so gilt die Menge als
+Null.
+Art. 8
 
 Ein- und Ausfuhrverbot von Chemikalien der Liste 1
 
@@ -265,10 +272,16 @@ sind bewilligungspflichtig.
 
 a.
 
+4
+
 für Zwecke der Forschung, der Medizin oder der Pharmazeutik oder für
 Schutzzwecke in einem staatlichen Kleinbetrieb;
 
+Chemikalienkontrollverordnung
+
 b.
+
+946.202.21
 
 für Zwecke der Forschung, der Medizin oder der Pharmazeutik in Betrieben,
 sofern die Gesamtmenge pro Betrieb höchstens 10 kg pro Jahr beträgt.
@@ -276,12 +289,6 @@ sofern die Gesamtmenge pro Betrieb höchstens 10 kg pro Jahr beträgt.
 3 Das Gesuch ist dem SECO spätestens 200 Tage vor der erstmaligen Aufnahme der
 
 bewilligungspflichtigen Tätigkeit einzureichen und muss folgende Angaben enthalten:
-4
-
-Chemikalienkontrollverordnung
-
-946.202.21
-
 a.
 
 Name und Adresse der Gesuchstellerin oder des Gesuchstellers;
@@ -304,7 +311,7 @@ Zwecke der Forschung, der Medizin und der Pharmazeutik;
 
 b.
 
-Schutzzwecke in einem Betrieb der zentralen Bundesverwaltung.7
+Schutzzwecke in einem Betrieb der zentralen Bundesverwaltung.8
 
 Art. 12
 
@@ -335,23 +342,13 @@ Null.
 3 Das Gesuch nach Absatz 1 ist dem SECO spätestens 40 Tage vor der Ein- oder
 
 Ausfuhr einzureichen und muss folgende Angaben enthalten:
-
-7
-8
-
 a.
 
+8
+9
+
 die chemische Bezeichnung mit der Nummer des Chemical Abstract Service
-(CAS-Nummer)8 und die genaue Menge der Chemikalie;
-
-b.
-
-Name und Adresse der Endverbraucherin oder des Endverbrauchers;
-
-c.
-
-eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
-
+(CAS-Nummer)9 und die genaue Menge der Chemikalie;
 Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
 (AS 2015 517).
 Vom Chemical Abstract Service (www.cas.org) festgelegte Nummer zur Identifizierung
@@ -362,6 +359,14 @@ der Stoffe.
 946.202.21
 
 Aussenhandel
+
+b.
+
+Name und Adresse der Endverbraucherin oder des Endverbrauchers;
+
+c.
+
+eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
 
 d.
 
@@ -397,7 +402,7 @@ c.
 Mischungen mit Chemikalien der Liste 2B, sofern deren Anteil weniger als
 30 Gewichtsprozent beträgt.
 
-2 …9
+2 …10
 3 Das SECO kann von der Gesuchstellerin oder dem Gesuchsteller eine Bestätigung
 
 verlangen, dass die Chemikalie nicht wieder ausgeführt wird.
@@ -421,10 +426,10 @@ Mischungen mit Chemikalien der Liste 3, sofern deren Anteil weniger als
 2 Erfolgt die Ausfuhr in einen Nichtvertragsstaat, so ist das Gesuch dem SECO
 
 zusammen mit einer Bescheinigung des Empfangsstaats einzureichen, die folgende
-Angaben enthalten muss:10
+Angaben enthalten muss:11
 
-9
 10
+11
 
 6
 
@@ -437,10 +442,6 @@ b.
 
 Name und Adresse der Endverbraucherin oder des Endverbrauchers;
 
-c.
-
-eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
-
 Aufgehoben durch Ziff. I der V vom 28. Jan. 2015, mit Wirkung seit 1. März 2015
 (AS 2015 517).
 Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
@@ -448,15 +449,19 @@ Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
 
 Chemikalienkontrollverordnung
 
-d.
-
 946.202.21
 
-eine Bestätigung, dass die Chemikalie nur für Zwecke verwendet wird, die
-nach dem CWÜ11 nicht verboten sind;
+c.
 
-e.12 eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
-3 …13
+eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
+
+d.
+
+eine Bestätigung, dass die Chemikalie nur für Zwecke verwendet wird, die
+nach dem CWÜ12 nicht verboten sind;
+
+e.13 eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
+3 …14
 
 Art. 16
 
@@ -472,7 +477,7 @@ Art. 17
 
 Bewilligungsfreie Ausfuhr
 
-1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel14 28–30 (Tarifnummern
+1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel15 28–30 (Tarifnummern
 
 3002.1000–9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht bewilligungspflichtig ist, muss auf der Ausfuhrzollanmeldung den Vermerk «bewilligungsfrei»
 anbringen.
@@ -494,18 +499,17 @@ landes oder Herkunftslandes entspricht.
 
 beim Verbringen in das Zollgebiet zu liefern. In begründeten Fällen kann der Nachweis nach Absprache mit der zuständigen Behörde zu einem späteren Zeitpunkt
 erfolgen.
-4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ15 widerspricht, so
+4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ16 widerspricht, so
 
 verbietet das SECO diese.
 5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager,
 
 einem Lager für Massengüter oder einem Zollfreilager.
-
-11
 12
 13
 14
 15
+16
 
 SR 0.515.08
 Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015
@@ -532,12 +536,12 @@ reichen.
 2 Bescheinigungen des Empfangsstaates nach den Artikeln 13 Absatz 4 und 15
 
 Absatz 2 können in deutscher, französischer, italienischer oder englischer Sprache
-eingereicht werden. Übersetzungen aus anderen Sprachen ist eine amtliche Beglaubigung beizulegen.16
+eingereicht werden. Übersetzungen aus anderen Sprachen ist eine amtliche Beglaubigung beizulegen.17
 Art. 20
 
 Verweigerung der Bewilligungen
 
-1 Die Bewilligung wird nicht erteilt, wenn die beabsichtigte Tätigkeit dem CWÜ17
+1 Die Bewilligung wird nicht erteilt, wenn die beabsichtigte Tätigkeit dem CWÜ18
 
 widerspricht.
 2 Die Generalausfuhrbewilligung (GAB) wird nicht erteilt, wenn die Gesuchstellerin
@@ -551,8 +555,8 @@ das Güterkontrollgesetz vom 13. Dezember 1996,
 b.
 
 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes vom
-13. Dezember 199618, des Kernenergiegesetzes vom 21. März 200319 oder
-des Bundesgesetzes vom 25. Juni 198220 über aussenwirtschaftliche Massnahmen.
+13. Dezember 199619, des Kernenergiegesetzes vom 21. März 200320 oder
+des Bundesgesetzes vom 25. Juni 198221 über aussenwirtschaftliche Massnahmen.
 
 Art. 21
 
@@ -564,17 +568,18 @@ beziehungsweise eine Niederlassung im schweizerischen Zollgebiet oder in einem
 der schweizerischen Zollausschlussgebiete hat, für die Einfuhr von Chemikalien
 nach den Chemikalienlisten sowie deren Ausfuhr eine Einzelbewilligung erteilen.
 2 Eine Einzelbewilligung ist nicht übertragbar.
-3 Sie ist für zwölf Monate gültig und kann um höchstens sechs Monate verlängert
+3 Sie ist für zwei Jahre gültig. Ihre Gültigkeitsdauer kann einmal um zwei Jahre
 
-werden.
+verlängert werden.22
 4 Sie kann mit Bedingungen und Auflagen verbunden werden.
 5 Das SECO widerruft die Bewilligung, wenn:
 
-16
 17
 18
 19
 20
+21
+22
 
 8
 
@@ -584,6 +589,8 @@ SR 0.515.08
 SR 514.51
 SR 732.1
 SR 946.201
+Fassung gemäss Anhang 8 Ziff. 3 der Güterkontrollverordnung vom 3. Juni 2016, in Kraft
+seit 1. Juli 2016 (AS 2016 2195).
 
 Chemikalienkontrollverordnung
 
@@ -622,7 +629,7 @@ Art. 23
 Voraussetzung für die Erteilung einer GAB
 
 Eine GAB kann erteilt werden, wenn die Chemikalien für Endverbraucherinnen oder
-Endverbraucher mit Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ21 bestimmt
+Endverbraucher mit Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ23 bestimmt
 sind und die Gesuchstellerin oder der Gesuchsteller nachweisen kann, dass:
 a.
 
@@ -643,7 +650,7 @@ Auflagen für Inhaberinnen und Inhaber einer GAB
 
 Die Inhaberin oder der Inhaber einer GAB muss folgende Auflagen erfüllen:
 
-21
+23
 
 a.
 
@@ -1081,7 +1088,7 @@ Werks Zugriff darauf haben.
 
 2 Die Haftung für Schäden, die auf widerrechtliches Verhalten der Vertreterinnen
 
-und Vertreter des Bundes im Begleitteam zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195822.
+und Vertreter des Bundes im Begleitteam zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195824.
 Art. 38
 
 Inspektionsvereinbarungen
@@ -1107,7 +1114,7 @@ Personen des Begleitteams mit.
 
 indem sie insbesondere:
 
-22
+24
 
 a.
 
@@ -1153,7 +1160,7 @@ g.
 dem Inspektionsteam durch Vorlage geeigneter Unterlagen oder auf sonstige
 Weise darlegen, dass Teile und Gegenstände des Werks, zu denen im Laufe
 der Inspektion oder Untersuchung kein Zugang gewährt wurde, nicht für
-Zwecke verwendet wurden oder werden, die nach dem CWÜ23 verboten
+Zwecke verwendet wurden oder werden, die nach dem CWÜ25 verboten
 sind;
 
 h.
@@ -1179,10 +1186,10 @@ Inspektionsbefugnisse
 
 1 Das Inspektionsteam ist, soweit dies zur Durchführung der Inspektionen nach den
 
-Artikeln VI und IX CWÜ24 erforderlich ist, befugt, insbesondere:
+Artikeln VI und IX CWÜ26 erforderlich ist, befugt, insbesondere:
 
-23
-24
+25
+26
 
 16
 
@@ -1260,14 +1267,14 @@ Art. 42
 
 Aufhebung bisherigen Rechts
 
-Die Chemikalienkontrollverordnung vom 17. Oktober 200725 wird aufgehoben.
+Die Chemikalienkontrollverordnung vom 17. Oktober 200727 wird aufgehoben.
 Art. 43
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2013 in Kraft.
 
-25
+27
 
 [AS 2007 5057, 2009 6937 Anhang 4 II 23]
 
@@ -1280,8 +1287,8 @@ Aussenhandel
 Anhang
 (Art. 1 Abs. 2 und 3)
 
-Chemikalienlisten26
-(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199727)
+Chemikalienlisten28
+(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199729)
 Liste 1A Toxische Chemikalien
 
 1.
@@ -1290,8 +1297,7 @@ CAS-Nr.
 
 O-Alkyl ( C10 einschliesslich Cycloalkyl)-alkyl
 (Me, Et, n-Pr oder i-Pr-)phosphonofluoride
-z.B.
-Sarin: O-Isopropylmethylophosophonofluorid
+z.B. Sarin: O-Isopropylmethylophosophonofluorid
 Soman: O-Pinakolylmethylphosphonofluorid
 
 107-44-8
@@ -1301,8 +1307,7 @@ Soman: O-Pinakolylmethylphosphonofluorid
 
 O-Alkyl ( C10 einschliesslich Cycloalkyl)-N, N-dialkyl
 (Me, Et, n-Pr oder i-Pr)-phosphoramidocyanide
-z.B.
-Tabun: O-Ethyl-N, N-dimethylphosphoramidocyanid
+z.B. Tabun: O-Ethyl-N, N-dimethylphosphoramidocyanid
 
 77-81-6
 
@@ -1311,8 +1316,7 @@ Tabun: O-Ethyl-N, N-dimethylphosphoramidocyanid
 O-Alkyl (H oder  C10 einschliesslich Cycloalkyl)S-2-dialkyl (Me, Et, n-Pr oder i-Pr)-aminoethylalkyl
 (Me, Et, n-Pr oder i-Pr)-phosphonothiolate sowie
 entsprechende alkylierte und protonierte Salze
-z.B.
-VX: O-Ethyl-S-2 diisopropylaminoethylmethylphosphonothiolat
+z.B. VX: O-Ethyl-S-2 diisopropylaminoethylmethylphosphonothiolat
 
 50782-69-9
 
@@ -1348,11 +1352,20 @@ Lewisit 3: Tris-(2-chlorvinyl)-arsin
 40334-69-8
 40334-70-1
 
+Stickstoffloste:
+HN1: Bis-(2-chlorethyl)-ethylamin
+HN2: Bis-(2-chlorethyl)-methylamin
+
+538-07-8
+51-75-2
+
 5.
 
-26
+6.
 
-27
+28
+
+29
 
 18
 
@@ -1366,19 +1379,12 @@ Chemikalienkontrollverordnung
 
 Liste 1A Toxische Chemikalien
 
-6.
-
-Stickstoffloste:
-HN1: Bis-(2-chlorethyl)-ethylamin
-HN2: Bis-(2-chlorethyl)-methylamin
 HN3: Tris-(2-chlorethyl)-amin
 
 946.202.21
 
 CAS-Nr.
 
-538-07-8
-51-75-2
 555-77-1
 
 7.
@@ -1395,9 +1401,13 @@ Ricin
 
 Liste 1B Ausgangsstoffe
 
-CAS-Nr.
-
 9.
+10.
+
+11.
+12.
+
+CAS-Nr.
 
 Alkyl (Me, Et, n-Pr oder i-Pr)-phosphonsäuredifluoride
 z.B.
@@ -1405,37 +1415,24 @@ DF: Methylphosponsäuredifluorid
 
 676-99-3
 
-10.
-
 O-Alkyl (H oder  C10 einschliesslich Cycloalkyl)O-2-Dialkyl (Me, Et, n-Pr oder i-Pr)-aminoethylalkyl
 (Me, Et, n-Pr oder i-Pr)-phosphonite und entsprechende
 alkylierte und protonierte Salze
-z.B.
-QL: O-Ethyl-O-2-diisopropylaminoethylmethylphosphonit
+z.B. QL: O-Ethyl-O-2-diisopropylaminoethylmethylphosphonit
 
 57856-11-8
-
-11.
 
 Chlor-Sarin:
 O-Isopropylmethylphosphonochlorid
 
 1445-76-7
 
-12.
-
 Chlor-Soman:
 O-Pinakolylmethylphosphonochlorid
 
 7040-57-5
 
-19
-
-946.202.21
-
 Liste 2A Toxische Chemikalien
-
-Aussenhandel
 
 CAS-Nr.
 
@@ -1461,12 +1458,11 @@ Liste 2B Ausgangsstoffe
 
 4.
 
-Chemikalien, mit Ausnahme der in der Liste 1 genannten,
-die ein Phosphoratom enthalten, an das eine Methyl-,
+Chemikalien, mit Ausnahme der in der Liste 1 genannten, die
+ein Phosphoratom enthalten, an das eine Methyl-,
 Ethyl- oder Propyl-(Normal- oder Iso-)Gruppe gebunden ist,
 jedoch keine weiteren Kohlenstoffatome
-z.B.
-Methylphosphonsäuredichlorid
+z.B. Methylphosphonsäuredichlorid
 Dimethylmethylphosphonat
 Ausnahme: Fonofos: O-Ethyl-S-phenylethyldithiophosphonat
 
@@ -1478,6 +1474,18 @@ N,N-Dialkyl (Me, Et, n-Pr oder i-Pr)phosphoramiddihalogenide
 
 Diakyl (Me, Et, n-Pr oder i-Pr)-N,N-dialkyl
 (Me, Et, n-Pr oder i-Pr)-phosphoramidate
+
+CAS-Nr.
+
+676-97-1
+756-79-6
+944-22-9
+
+19
+
+946.202.21
+
+Liste 2B Ausgangsstoffe
 
 7.
 
@@ -1506,11 +1514,9 @@ Salze
 N,N-Diethylaminoethanol und entsprechende protonierte
 Salze
 
-CAS-Nr.
+Aussenhandel
 
-676-97-1
-756-79-6
-944-22-9
+CAS-Nr.
 
 7784-34-1
 76-93-7
@@ -1521,8 +1527,8 @@ CAS-Nr.
 
 12.
 
-N,N-Dialkyl (Me, Et, n-Pr oder i-Pr)-aminoethan-2-thiole
-und entsprechende protonierte Salze
+N,N-Dialkyl (Me, Et, n-Pr oder i-Pr)-aminoethan-2-thiole und
+entsprechende protonierte Salze
 
 13.
 
@@ -1536,15 +1542,9 @@ Pinakolylalkohol: 3,3-Dimethylbutan-2-ol
 
 464-07-3
 
-20
-
-Chemikalienkontrollverordnung
-
 Liste 3A Toxische Chemikalien
 
 1.
-
-946.202.21
 
 CAS-Nr.
 
@@ -1614,8 +1614,6 @@ Dimethylphosphit
 
 Diethylphosphit
 
-762-04-9
-
 12.
 
 Schwefelmonochlorid
@@ -1633,6 +1631,18 @@ Schwefeldichlorid
 Thionylchlorid
 
 7719-09-7
+
+20
+
+762-04-9
+
+Chemikalienkontrollverordnung
+
+Liste 3B Ausgangsstoffe
+
+946.202.21
+
+CAS-Nr.
 
 15.
 
