@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.41"
 title: "LOI concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2011-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ccdf4b6b-09b2-4bd1-afbc-11fb460197cd/html"
+version: "2016-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2e71e29f-19ea-41a4-9506-84e777db9762/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32161"
 format: "portal-html"
 ---
@@ -55,9 +55,9 @@ décrète
 
 <sup>3</sup> Si le résultat annuel net après affectation aux réserves et provisions nécessaires à l'accomplissement des tâches fixées à l'article 1a le permet, l'Etablissement versera à l'Etat un montant s'élevant au maximum à deux millions de francs, mais au minimum à 1 million de francs. Ces montants sont indexés selon l'article 25.
 
-<sup>4</sup> La fortune de l'Etablissement est indépendante de celle de l'Etat (Cst. art. 50 al. 2 ).
+<sup>4</sup> La fortune de l'Etablissement est indépendante de celle de l'Etat (Cst. art. 50 al. 2[^8] ).
 
-###### Art. 3[^8]
+###### Art. 3[^9]
 
 <sup>1</sup> Les organes de l'Etablissement sont:
 
@@ -67,7 +67,7 @@ décrète
 
 <sup>2</sup> …
 
-###### Art. 3a[^9]
+###### Art. 3a[^10]
 
 <sup>1</sup> Le conseil d'administration veille à la bonne marche de l'Etablissement et à l'exécution des tâches qui lui sont confiées. Il édicte les règlements, directives et instructions internes nécessaires à cet effet.
 
@@ -75,7 +75,7 @@ décrète
 
 <sup>3</sup> Le conseil d'administration est formé d'un président, d'un vice-président et de cinq à sept membres. Il est nommé pour une période de quatre ans, renouvelable au maximum deux fois consécutivement. Son secrétaire est un membre de la direction.
 
-###### Art. 3b[^10]
+###### Art. 3b[^11]
 
 <sup>1</sup> La direction gère l'Etablissement dans les limites fixées par la législation et les règles établies par le conseil d'administration.
 
@@ -83,13 +83,13 @@ décrète
 
 <sup>3</sup> La direction est composée d'un directeur général, qui la préside et assiste aux séances du conseil d'administration avec voix consultative, et de directeurs dont le cahier des charges est fixé par le conseil d'administration.
 
-###### Art. 3c[^11]
+###### Art. 3c[^12]
 
 <sup>1</sup> L'organe de révision est chargé du contrôle des comptes.
 
 <sup>2</sup> Le rapport de l'organe de révision des comptes, ainsi que les comptes, le bilan et le rapport annuels de l'Etablissement sont publics.
 
-###### Art. 3d[^12]
+###### Art. 3d[^13]
 
 <sup>1</sup> Le Conseil d'Etat est chargé de la surveillance de l'Etablissement. A ce titre, il contrôle et approuve:
 
@@ -104,7 +104,7 @@ décrète
 
 <sup>4</sup> Il désigne l'organe de révision des comptes. Les compétences du contrôle cantonal des finances sont réservées.
 
-###### Art. 3e[^13]
+###### Art. 3e[^14]
 
 <sup>1</sup> Le Conseil d'Etat peut déléguer à l'Etablissement certaines attributions que lui confère la législation relative à l'assurance obligatoire, à la prévention et à la lutte contre le feu et les éléments naturels.
 
@@ -112,11 +112,11 @@ décrète
 
 <sup>3</sup> La délégation s'opère moyennant un accord sur les modalités de contrôle des activités de l'Etablissement et de ses performances.
 
-###### Art. 3f[^14]
+###### Art. 3f[^15]
 
 <sup>1</sup> Les rapports de service entre l'Etablissement et son personnel sont fixés par une convention collective de travail.
 
-###### Art. 4[^15]
+###### Art. 4[^16]
 
 <sup>1</sup> Il y a dans chaque district une agence et une commission d'estimation des bâtiments.
 
@@ -132,13 +132,13 @@ décrète
 
 # Titre II étendue de l'assurance
 
-###### Art. 6[^16]
+###### Art. 6[^17]
 
 <sup>1</sup> Tous les bâtiments construits ou en construction sur le territoire du canton sont obligatoirement soumis à l'assurance.
 
 <sup>2</sup> L'assurance des bâtiments peut englober des ouvrages extérieurs fixés à demeure.
 
-###### Art. 6a[^17]
+###### Art. 6a[^18]
 
 <sup>1</sup> Tous les biens mobiliers sont obligatoirement soumis à l'assurance.
 
@@ -147,20 +147,20 @@ décrète
 - 1. le numéraire et les papiers-valeurs ;
 - 2. les collections, ainsi que tous objets auxquels le propriétaire attribue une valeur d'affection ;
 - 3. les médailles, les bijoux, les pierres précieuses, les tableaux et objets d'art d'une valeur supérieure à 10 000 francs ou dont la valeur totale dépasse 100 000 francs ;
-- 4. les véhicules à moteur, à l'exception des voitures automobiles de travail au sens de l'ordonnance du Conseil fédéral sur la construction et l'équipement des véhicules routiers du 27 août 1969[^18] , qui restent soumises à l'assurance obligatoire ;
+- 4. les véhicules à moteur, à l'exception des voitures automobiles de travail au sens de l'ordonnance du Conseil fédéral sur la construction et l'équipement des véhicules routiers du 27 août 1969[^19] , qui restent soumises à l'assurance obligatoire ;
 - 5. les avions, les bateaux et le matériel roulant des chemins de fer.
 
-###### Art. 7[^19]
+###### Art. 7[^20]
 
 <sup>1</sup> L'Etablissement peut assurer, par convention spéciale, des installations immobilières industrielles qui ne sont pas considérées comme des bâtiments.
 
 <sup>2</sup> …
 
-###### Art. 7a[^20]
+###### Art. 7a[^21]
 
 <sup>1</sup> L'Etablissement est autorisé à conclure des contrats de réassurance et de coassurance, à passer des accords avec d'autres assureurs et à participer à des pools.
 
-###### Art. 8[^21]
+###### Art. 8[^22]
 
 <sup>1</sup> L'Etablissement couvre les dommages causés aux biens assurés par:
 
@@ -173,7 +173,7 @@ décrète
 
 <sup>2</sup> Les dommages inférieurs à 50 francs ne sont pas indemnisés.
 
-###### Art. 8a[^22]
+###### Art. 8a[^23]
 
 <sup>1</sup> Ne sont couverts qu'en vertu d'une convention particulière les dommages causés:
 
@@ -182,7 +182,7 @@ décrète
 - 3. à des machines, appareils, cordons, conduites et installations électriques sous tension et dus à l'effet de l'énergie électrique elle-même (courts-circuits), aux surtensions, à l'échauffement provoqué par une surcharge, ainsi que les dommages résultant du fonctionnement normal des installations de protection;
 - 4. par la force centrifuge et les autres phénomènes mécaniques.
 
-###### Art. 9[^23]
+###### Art. 9[^24]
 
 <sup>1</sup> L'Etablissement couvre également les dommages causés aux biens assurés par les éléments naturels suivants:
 
@@ -193,11 +193,12 @@ décrète
 - 5. les hautes eaux et inondations ;
 - 6. les ouragans : violentes tempêtes qui renversent des arbres ou qui découvrent des maisons dans le voisinage des biens endommagés ;
 - 7. la grêle ;
-- 8. la chute des météorites.
+- 8. ...
+- 9. la doline : affaissements et effondrements sur phénomènes karstiques.
 
 <sup>2</sup> L'assuré supporte une franchise de 200 francs par dommage.
 
-###### Art. 9a[^24]
+###### Art. 9a[^25]
 
 <sup>1</sup> Ne sont couverts qu'en vertu d'une convention particulière les dommages causés par les éléments naturels:
 
@@ -207,7 +208,7 @@ décrète
 - 4. aux choses se trouvant sur des chantiers de construction;
 - 5. aux cultures et récoltes.
 
-###### Art. 10[^25]
+###### Art. 10[^26]
 
 <sup>1</sup> Sont exclus les dommages occasionnés par:
 
@@ -218,9 +219,9 @@ décrète
 - 5. les chutes de pierres au bétail en alpage;
 - 6. les éléments naturels à tous les biens assurés affectés d'un vice de construction, d'un défaut d'entretien, d'omission de mesures de précautions requises par les circonstances.
 
-###### Art. 10bis …[^26]
+###### Art. 10bis …[^27]
 
-###### Art. 11[^27]
+###### Art. 11[^28]
 
 <sup>1</sup> Sont admis en outre comme dommages:
 
@@ -230,7 +231,7 @@ décrète
 
 <sup>2</sup> Les frais occasionnés par l'intervention de corps officiels de sapeurs-pompiers ou d'autres organes tenus de prêter secours ne sont pas remboursés, sous réserve des subsides prévus aux articles 73c et 75, alinéa 2.
 
-###### Art. 11a[^28]
+###### Art. 11a[^29]
 
 <sup>1</sup> L'Etablissement indemnise les propriétaires qui, ensuite d'un dommage couvert selon les articles 8 et 9 ci-dessus, subissent un préjudice par suite de l'impossibilité d'occuper ou de louer, partiellement ou entièrement, les locaux sinistrés.
 
@@ -238,27 +239,27 @@ décrète
 
 <sup>3</sup> L'indemnité n'est due qu'en cas de rétablissement des locaux sinistrés.
 
-###### Art. 11b[^29]
+###### Art. 11b[^30]
 
 <sup>1</sup> L'Etablissement alloue une indemnité pour frais de déblaiement comprenant notamment, outre le déblaiement, le transport des décombres jusqu'à l'emplacement le plus proche où ils pourront être déposés, ainsi que la démolition des restes du bâtiment jugés sans valeur.
 
 <sup>2</sup> A défaut d'une convention spéciale, l'indemnité pour frais de déblaiement ne peut excéder le 5 % de l'indemnité immobilière allouée.
 
-###### Art. 12[^30]
+###### Art. 12[^31]
 
 <sup>1</sup> Les ouvrages extérieurs non mentionnés dans la police conformément à l'article 6, deuxième alinéa, les aménagements extérieurs, arbres et cultures faisant partie intégrante de la propriété et sis dans un rayon de vingt mètres sont couverts contre les dommages consécutifs au sinistre touchant le bâtiment jusqu'à concurrence de 5 % de l'indemnité immobilière allouée.
 
 <sup>2</sup> Ce taux peut être modifié par convention spéciale.
 
-###### Art. 13[^31]
+###### Art. 13[^32]
 
 <sup>1</sup> Moyennant convention spéciale, l'Etablissement peut couvrir les frais de déblaiement des biens mobiliers sinistrés, les frais de déménagement ainsi que les frais supplémentaires que devrait supporter le titulaire d'une police mobilière du fait de l'impossibilité d'occuper les locaux sinistrés.
 
-###### Art. 14[^32]
+###### Art. 14[^33]
 
 <sup>1</sup> Sous réserve de dispositions particulières du Conseil d'Etat, l'Etablissement ne répond d'aucun sinistre dû à la guerre, aux violations de la neutralité, aux émeutes, aux tremblements de terre ou à la modification de la structure du noyau de l'atome.
 
-###### Art. 15[^33]
+###### Art. 15[^34]
 
 <sup>1</sup> Les bâtiments et les biens mobiliers soumis à l'assurance cantonale obligatoire ne doivent pas être assurés auprès d'une autre compagnie.
 
@@ -268,7 +269,7 @@ décrète
 
 # Titre III Assurance des bâtiments
 
-###### Art. 16[^34]
+###### Art. 16[^35]
 
 <sup>1</sup> L'assurance d'un bâtiment comprend ses parties intégrantes (Code civil, art. 642) et peut s'étendre aux ouvrages extérieurs au sens de l'article 6, alinéa 2.
 
@@ -282,15 +283,15 @@ décrète
 
 <sup>1</sup> Tout bâtiment est assuré au nom du propriétaire du sol ou au nom du bénéficiaire d'un droit distinct et permanent de superficie.
 
-<sup>2</sup> Celui qui veut faire assurer un bâtiment construit sur le sol d'autrui doit prouver qu'il s'agit d'une construction élevée sans intention de l'établir à demeure (Code civil, art. 677 ) ou qu'il est au bénéfice d'une concession.
+<sup>2</sup> Celui qui veut faire assurer un bâtiment construit sur le sol d'autrui doit prouver qu'il s'agit d'une construction élevée sans intention de l'établir à demeure (Code civil, art. 677[^36] ) ou qu'il est au bénéfice d'une concession.
 
-###### Art. 18[^35]
+###### Art. 18[^37]
 
 <sup>1</sup> Les demandes d'assurance et de taxation incombent en première ligne au propriétaire du bâtiment, qui répond de tout retard. Il doit aviser immédiatement l'Etablissement de l'achèvement des travaux (demande de taxation).
 
 <sup>2</sup> Les communes sont tenues d'informer immédiatement l'Etablissement de tout permis de construire délivré. Cette communication vaut demande d'assurance.
 
-###### Art. 19[^36]
+###### Art. 19[^38]
 
 <sup>1</sup> Tout bâtiment soumis à l'assurance est taxé par une commission de taxe et aux frais de l'Etablissement.
 
@@ -314,23 +315,23 @@ décrète
 
 <sup>2</sup> L'exclusion totale ou partielle permet au propriétaire du bâtiment de l'assurer ou de compléter l'assurance auprès d'une compagnie concessionnée en Suisse; mais elle ne l'y oblige pas.
 
-###### Art. 22[^37]
+###### Art. 22[^39]
 
 <sup>1</sup> L'Etablissement assure en principe les bâtiments à la valeur à neuf.
 
 <sup>2</sup> On entend par valeur à neuf d'un bien immobilier le coût, au moment de la taxation, d'un bâtiment semblable mais neuf, édifié sur le même emplacement.
 
-###### Art. 22a[^38]
+###### Art. 22a[^40]
 
 <sup>1</sup> L'Etablissement et l'assuré peuvent convenir d'assurer les biens immobiliers à la valeur actuelle.
 
 <sup>2</sup> On entend par valeur actuelle d'un bien immobilier le coût, au moment de la taxation, d'un bâtiment semblable édifié sur le même emplacement, compte tenu du degré de vétusté, de l'état d'entretien et de l'usure.
 
-###### Art. 22b[^39]
+###### Art. 22b[^41]
 
 <sup>1</sup> Lorsque les circonstances le justifient, notamment lorsqu'il paraît probable que le bâtiment ne sera pas rétabli ou qu'il sera reconstruit avec une autre destination, l'Etablissement et l'assuré peuvent convenir d'assurer les biens immobiliers à une valeur inférieure à la valeur actuelle.
 
-###### Art. 23[^40]
+###### Art. 23[^42]
 
 <sup>1</sup> Les bâtiments en construction ou en transformation sont taxés ou retaxés après l'achèvement des travaux.
 
@@ -338,7 +339,7 @@ décrète
 
 <sup>3</sup> En cas de sinistre avant la taxation, il est tenu compte de la valeur des travaux réalisés au moment du sinistre.
 
-###### Art. 24[^41]
+###### Art. 24[^43]
 
 <sup>1</sup> La taxe ne tient pas compte:
 
@@ -355,7 +356,7 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat fixe l'indice au début de chaque année.
 
-###### Art. 26[^42]
+###### Art. 26[^44]
 
 <sup>1</sup> L'assurance déploie ses effets:
 
@@ -372,7 +373,7 @@ décrète
 
 <sup>3</sup> Les municipalités et les agents de district veillent à ce que ces obligations soient exactement remplies.
 
-###### Art. 28[^43]
+###### Art. 28[^45]
 
 <sup>1</sup> Pour les polices d'assurance relatives au mobilier de ménage, la somme assurée varie selon l'indice du coût des biens mobiliers.
 
@@ -396,7 +397,7 @@ décrète
 
 <sup>4</sup> Les véhicules à moteur sont couverts par l'assurance tant au garage, quel qu'il soit, qu'en dehors du garage, à l'arrêt ou en marche, dans toute l'Europe et dans l'Afrique du Nord (Tunisie, Algérie et Maroc).
 
-###### Art. 30a[^44]
+###### Art. 30a[^46]
 
 <sup>1</sup> Pour les biens mobiliers transportés définitivement hors du canton, mais qui restent dans les limites du territoire suisse, y compris le Liechtenstein, l'assurance est maintenue jusqu'à la fin de l'année civile.
 
@@ -408,23 +409,23 @@ décrète
 
 <sup>1</sup> Lorsqu'un possesseur de biens mobiliers refuse de les assurer, l'Etablissement fait établir d'office la ou les polices, aux frais de l'assuré, sans préjudice de la pénalité prévue à l'article 71.
 
-###### Art. 33[^45]
+###### Art. 33[^47]
 
 <sup>1</sup> L'Etablissement assure en principe les biens mobiliers à la valeur à neuf.
 
 <sup>2</sup> On entend par valeur à neuf d'un bien mobilier la somme qui devrait être dépensée au moment du dépôt de la police pour acquérir un objet semblable mais neuf, de mêmes nature et qualité.
 
-###### Art. 33a[^46]
+###### Art. 33a[^48]
 
 <sup>1</sup> L'Etablissement et l'assuré peuvent convenir d'assurer les biens mobiliers à la valeur actuelle.
 
 <sup>2</sup> On entend par valeur actuelle d'un bien mobilier la somme qui devrait être dépensée au moment du dépôt de la police, pour acquérir un objet semblable de mêmes nature et qualité, compte tenu de la dépréciation pour usage, vétusté ou toute autre cause.
 
-###### Art. 33b[^47]
+###### Art. 33b[^49]
 
 <sup>1</sup> L'Etablissement et l'assuré peuvent convenir d'assurer des biens mobiliers dont l'état, la quantité ou la valeur sont sujets à de fréquentes fluctuations, à une valeur d'assurance différente de la valeur des biens existants au moment du dépôt de la police.
 
-###### Art. 33c[^48]
+###### Art. 33c[^50]
 
 <sup>1</sup> L'assurance des récoltes s'étend aux céréales sur pied arrivées à maturité, ainsi qu'aux céréales et fourrages fauchés, même non rentrés.
 
@@ -436,7 +437,7 @@ décrète
 
 <sup>1</sup> L'assurance déploie ses effets dès le dépôt de la police auprès de l'Etablissement. En cas d'envoi par la poste, le sceau postal fait foi.
 
-###### Art. 35a[^49]
+###### Art. 35a[^51]
 
 <sup>1</sup> L'Etablissement peut contracter des polices temporaires et accorder des couvertures provisoires qui cessent de déployer leurs effets à l'échéance d'un délai expressément fixé.
 
@@ -452,7 +453,7 @@ décrète
 
 <sup>1</sup> Lorsqu'un bien mobilier est assuré à la fois par son propriétaire et par un tiers (chef d'entreprise, hôtelier, maître de pension, garagiste, artisan, etc.) les droits découlant de la police contractée par le propriétaire l'emportent, sauf convention contraire entre le propriétaire et le tiers.
 
-###### Art. 38[^50]
+###### Art. 38[^52]
 
 <sup>1</sup> Lorsque l'ensemble des biens mobiliers faisant l'objet d'une police change de possesseur, le bénéfice de l'assurance passe de plein droit au nouveau possesseur. L'Etablissement doit cependant être avisé du changement dans les deux mois dès le transfert s'agissant d'un transfert entre vifs et dans l'année dès le décès s'agissant d'un transfert pour cause de mort, sous peine de réduction de l'indemnité relative à ces biens de 10 % au plus.
 
@@ -462,13 +463,13 @@ décrète
 
 <sup>1</sup> Lorsque l'ensemble des biens mobiliers faisant l'objet d'une police est déplacé dans le canton, le titulaire de la police est tenu de notifier ce déplacement à l'Etablissement dans les deux mois, sous peine de subir en cas de sinistre, sur l'indemnité relative aux biens déplacés, une réduction de 10 % au plus.
 
-###### Art. 40[^51]
+###### Art. 40[^53]
 
 <sup>1</sup> En cas de faillite de l'assuré, la masse lui succède de plein droit comme titulaire de la police, mais elle est tenue de payer immédiatement la prime et la contribution de l'année courante, au sens de l'article 42, alinéa 1, si celles-ci n'ont pas déjà été acquittées, ainsi que celles des années subséquentes tant que la faillite n'est pas liquidée.
 
-<sup>2</sup> Si, parmi les objets assurés, se trouvent des biens insaisissables (loi fédérale sur la poursuite pour dettes et la faillite, art. 92[^52] ), le bénéfice de l'assurance reste acquis pour ces objets au débiteur et à sa famille.
+<sup>2</sup> Si, parmi les objets assurés, se trouvent des biens insaisissables (loi fédérale sur la poursuite pour dettes et la faillite, art. 92[^54] ), le bénéfice de l'assurance reste acquis pour ces objets au débiteur et à sa famille.
 
-###### Art. 41[^53]
+###### Art. 41[^55]
 
 <sup>1</sup> La destruction totale du mobilier assuré entraîne l'annulation de la police.
 
@@ -476,7 +477,7 @@ décrète
 
 # Titre V Fixation et perception des primes
 
-###### Art. 42[^54]
+###### Art. 42[^56]
 
 <sup>1</sup> Le Conseil d'Etat fixe et l'Etablissement perçoit chaque année :
 
@@ -489,13 +490,13 @@ décrète
 
 <sup>3</sup> Pour les bâtiments en construction, la prime et la contribution sont dues dès le début des travaux.
 
-###### Art. 43[^55]
+###### Art. 43[^57]
 
 <sup>1</sup> L'Etablissement peut percevoir une prime complémentaire sur tous les bâtiments et mobiliers assurés dans une commune tant que les moyens de défense contre l'incendie et autres dommages sont reconnus insuffisants.
 
 <sup>2</sup> …
 
-###### Art. 44[^56]
+###### Art. 44[^58]
 
 <sup>1</sup> La prime et la contribution échoient le jour de l'entrée en vigueur de l'assurance, puis le 1er janvier de chaque année.
 
@@ -509,17 +510,17 @@ décrète
 
 <sup>2</sup> L'assurance reprend ses effets à partir du moment où la prime arriérée a été acquittée avec les intérêts et les frais.
 
-###### Art. 46[^57]
+###### Art. 46[^59]
 
 <sup>1</sup> En cas de changement de propriétaire ou de titulaire de la police, le précédent assuré et le nouveau sont solidairement responsables envers l'Etablissement du paiement de la prime et de la contribution de l'année d'assurance en cours.
 
 <sup>2</sup> Dans l'assurance pour compte d'autrui, l'Etablissement peut réclamer le paiement de la prime et de la contribution à l'assuré ou à celui qui revendique la propriété du mobilier, lorsque le titulaire de la police est devenu insolvable.
 
-###### Art. 47[^58]
+###### Art. 47[^60]
 
-<sup>1</sup> La prime et la contribution font l'objet d'une seule facture. La facture a force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^52] .
+<sup>1</sup> La prime et la contribution font l'objet d'une seule facture. La facture a force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^54] .
 
-<sup>2</sup> Pour le recouvrement des primes d'assurance immobilière et des contributions y relatives, l'Etablissement est au bénéfice d'une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^59] .
+<sup>2</sup> Pour le recouvrement des primes d'assurance immobilière et des contributions y relatives, l'Etablissement est au bénéfice d'une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^61] .
 
 <sup>3</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition de l'Etablissement indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La réquisition est accompagnée d'une copie du bordereau certifiée conforme à l'original.
 
@@ -557,7 +558,7 @@ décrète
 
 <sup>5</sup> Dans l'assurance pour compte d'autrui, la fixation du dommage a lieu exclusivement entre le preneur d'assurance et l'Etablissement.
 
-###### Art. 51[^60]
+###### Art. 51[^62]
 
 <sup>1</sup> La procédure prévue à l'article 50, alinéa 4, est soumise aux règles suivantes :
 
@@ -575,7 +576,7 @@ décrète
 
 <sup>2</sup> A défaut d'accord, l'Etablissement statue, sous réserve de recours. Les dispositions du titre IX sont réservées.
 
-###### Art. 53[^61]
+###### Art. 53[^63]
 
 <sup>1</sup> L'indemnité est calculée sur la base de la valeur de remplacement des choses assurées au moment du sinistre, sous déduction de la valeur d'utilisation que pourraient représenter les restes.
 
@@ -583,7 +584,7 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 53a[^62]
+###### Art. 53a[^64]
 
 <sup>1</sup> En cas d'assurance à la valeur à neuf, la valeur de remplacement est égale à la valeur locale de construction si le bâtiment est réparé ou reconstruit au sens de l'article 53b.
 
@@ -591,13 +592,13 @@ décrète
 
 <sup>3</sup> Si le bâtiment n'est pas réparé ou reconstruit, la valeur de remplacement ne peut dépasser la valeur vénale.
 
-###### Art. 53b[^63]
+###### Art. 53b[^65]
 
 <sup>1</sup> On entend par reconstruction, le rétablissement du bâtiment par l'assuré au même endroit ou dans un voisinage immédiat, avec la même destination et dans des dimensions semblables.
 
 <sup>2</sup> Cependant, l'Etablissement peut admettre des dérogations si la reconstruction du bâtiment au sens de l'alinéa premier est empêchée par des motifs d'intérêt public ou inopportune pour des exigences fondées de rationalisation. Il peut réduire l'indemnité de reconstruction en tenant compte de l'ensemble des circonstances, mais au plus jusqu'à la valeur vénale.
 
-###### Art. 53c[^64]
+###### Art. 53c[^66]
 
 <sup>1</sup> Lorsque le bâtiment était, à la survenance du sinistre, destiné à la démolition, l'indemnité est limitée à la valeur de démolition. Cette valeur est égale à la valeur de récupération des matériaux diminuée des frais de démolition.
 
@@ -605,7 +606,7 @@ décrète
 
 <sup>3</sup> Un bâtiment est réputé destiné à la démolition lorsque le propriétaire a requis un permis de démolir ou lorsque d'autres circonstances permettent d'établir qu'il était objectivement voué à la démolition.
 
-###### Art. 54[^65]
+###### Art. 54[^67]
 
 <sup>1</sup> En cas d'assurance à la valeur à neuf, la valeur de remplacement des biens mobiliers est égale au prix qu'exigerait l'acquisition de choses semblables.
 
@@ -615,7 +616,7 @@ décrète
 
 <sup>4</sup> La valeur de remplacement des marchandises et des produits naturels est égale à leur prix de revient.
 
-###### Art. 55[^66]
+###### Art. 55[^68]
 
 <sup>1</sup> L'indemnité totale ne peut en aucun cas dépasser la somme assurée totale.
 
@@ -634,7 +635,7 @@ décrète
 - a. par l'Etat, s'il s'agit d'un bâtiment détruit en bordure d'une route cantonale, en dehors de la «traversée» d'une localité;
 - b. par la commune, dans les autres cas.
 
-###### Art. 57[^67]
+###### Art. 57[^69]
 
 <sup>1</sup> Le bâtiment doit être reconstruit dans les deux ans dès le sinistre. Sur requête de l'assuré, l'Etablissement peut prolonger ce délai pour de justes motifs.
 
@@ -642,7 +643,7 @@ décrète
 
 # Titre IX Réduction ou suppression de l'indemnité
 
-###### Art. 58[^68]
+###### Art. 58[^70]
 
 <sup>1</sup> L'Etablissement peut réduire l'indemnité si le sinistre a été causé ou aggravé:
 
@@ -682,7 +683,7 @@ décrète
 
 # Titre X Paiement de l'indemnité et prescription
 
-###### Art. 62[^69]
+###### Art. 62[^71]
 
 <sup>1</sup> Toute indemnité due en vertu de la présente loi est échue trente jours après sa fixation définitive.
 
@@ -697,7 +698,7 @@ décrète
 
 <sup>1</sup> L'Etablissement peut, sur demande de l'assuré, payer des acomptes avant la fixation définitive de l'indemnité.
 
-###### Art. 64 …[^70]
+###### Art. 64 …[^72]
 
 ###### Art. 65
 
@@ -717,11 +718,11 @@ décrète
 
 <sup>2</sup> Toutefois, dans les cas prévus à l'article 57, la prescription n'est acquise que deux ans après l'expiration du délai fixé par l'Etablissement.
 
-<sup>3</sup> Au surplus, les règles du Code des obligations[^71] en matière de prescription sont applicables.
+<sup>3</sup> Au surplus, les règles du Code des obligations[^73] en matière de prescription sont applicables.
 
 # Titre XI Contestations
 
-###### Art. 68[^72]
+###### Art. 68[^74]
 
 <sup>1</sup> Sous réserve des dispositions spéciales de l'article 68a concernant la contribution mentionnée à l'article 42, alinéa 1, lettre b), l'assuré qui conteste une décision prise à son égard, indépendamment de tout sinistre, par l'Etablissement ou par une commission d'estimation, peut recourir contre cette décision, par acte motivé adressé à l'Etablissement, dans les dix jours dès sa notification par avis reproduisant le présent alinéa ; ce délai peut être prolongé par convention. Dans le cas de l'article 21, le même droit appartient aux créanciers hypothécaires.
 
@@ -737,15 +738,15 @@ décrète
 
 <sup>7</sup> La procédure de recours fixée au présent article a effet suspensif; elle est dispensée du timbre en première instance.
 
-<sup>8</sup> Pour le surplus, les règles sur l'arbitrage du Code de procédure civile suisse[^73] sont applicables à titre de droit cantonal supplétif.
+<sup>8</sup> Pour le surplus, les règles sur l'arbitrage du Code de procédure civile suisse[^75] sont applicables à titre de droit cantonal supplétif.
 
-###### Art. 68a[^74]
+###### Art. 68a[^76]
 
 <sup>1</sup> Les décisions relatives à la contribution mentionnée à l'article 42, alinéa 1, lettre b) peuvent faire l'objet d'une réclamation écrite auprès de l'Etablissement dans les trente jours dès leur notification.
 
 <sup>2</sup> L'Etablissement doit se prononcer dans un délai de trente jours suivant la réception de la réclamation. Les décisions sur réclamation sont rendues sans frais.
 
-<sup>3</sup> Le recours au Tribunal cantonal contre les décisions sur réclamation s'exerce conformément à la loi sur la procédure administrative[^75] .
+<sup>3</sup> Le recours au Tribunal cantonal contre les décisions sur réclamation s'exerce conformément à la loi sur la procédure administrative[^77] .
 
 ###### Art. 69
 
@@ -763,7 +764,7 @@ décrète
 
 # Titre XII Contraventions
 
-###### Art. 71[^76]
+###### Art. 71[^78]
 
 <sup>1</sup> Celui qui assure ailleurs des biens qui sont ou doivent être assurés auprès de l'Etablissement (art. 15);
 
@@ -777,33 +778,27 @@ est passible d'une amende de 50 à 5'000 francs.
 
 <sup>2</sup> Le maximum est doublé en cas de récidive et triplé en cas d'ultérieure récidive.
 
-<sup>3</sup> L'amende est prononcée par le préfet, qui procède conformément à la loi sur les contraventions[^77] .
+<sup>3</sup> L'amende est prononcée par le préfet, qui procède conformément à la loi sur les contraventions[^79] .
 
 # Titre XIII Rôle en matière de sécurité, participation financière et récompenses
 
-###### Art. 72[^78]
+###### Art. 72[^80]
 
-<sup>1</sup> Sous réserve de dispositions contraires, l'Etablissement est chargé de l'application des lois et règlements en matière de prévention des incendies[^79] et des dangers résultant des éléments naturels, ainsi qu'en matière de défense contre l'incendie et de secours.
+<sup>1</sup> Sous réserve de dispositions contraires, l'Etablissement est chargé de l'application des lois et règlements en matière de prévention des incendies[^81] et des dangers résultant des éléments naturels, ainsi qu'en matière de défense contre l'incendie et de secours.
 
-###### Art. 73[^80]
+###### Art. 73 …[^82]
 
-<sup>1</sup> L'Etablissement prévoit des assurances:
-
-- 1. contre les accidents et la maladie des sapeurs-pompiers en service, ainsi que des civils réquisitionnés en cas de sinistre;
-- 2. couvrant la responsabilité civile des corps de sapeurs-pompiers et des civils réquisitionnés en cas de sinistre;
-- 3. contre les dommages survenant aux véhicules à moteur utilisés pour le service de défense contre le feu.
-
-###### Art. 73a[^81]
+###### Art. 73a[^83]
 
 <sup>1</sup> L'Etablissement participe aux frais de prévention des incendies et à ceux du service de défense contre l'incendie et de secours (SDIS) par la mise à disposition des communes d'équipements, de matériel et de véhicules, par l'allocation de subventions et par d'autres prestations prévues par les articles 73d et 73e de la présente loi. Le montant annuel total de cette participation ne peut pas dépasser le 35 % des primes encaissées l'année précédente.
 
-###### Art. 73b[^82]
+###### Art. 73b[^84]
 
 <sup>1</sup> Par mise à disposition, il faut entendre l'acquisition par l'Etablissement des équipements, matériel et véhicules indispensables au fonctionnement rationnel et efficace du SDIS et leur attribution aux communes ou groupements de communes.
 
 <sup>2</sup> A l'exception de l'équipement personnel, les objets mis à disposition restent la propriété de l'Etablissement.
 
-###### Art. 73c[^83]
+###### Art. 73c[^85]
 
 <sup>1</sup> Les subventions portent sur:
 
@@ -816,20 +811,20 @@ est passible d'une amende de 50 à 5'000 francs.
 - g. les frais d'entretien de certains équipements, matériel et véhicules du SDIS,
 - h. l'acquisition ou le renouvellement par des entreprises ou établissements présentant des risques particuliers de certains équipements, matériel et véhicules destinés à la lutte contre le feu.
 
-<sup>2</sup> Pour les subventions mentionnées sous lettre d) ci-dessus, il est tenu compte de la capacité financière des communes telle qu'établie par la classification prévue par la loi sur les communes[^84] .
+<sup>2</sup> Pour les subventions mentionnées sous lettre d) ci-dessus, il est tenu compte de la capacité financière des communes telle qu'établie par la classification prévue par la loi sur les communes[^86] .
 
 <sup>3</sup> Toute subvention est subordonnée à l'existence d'un besoin nécessaire au fonctionnement rationnel et efficace du SDIS et doit faire l'objet d'une demande préalable à l'Etablissement.
 
 <sup>4</sup> Les modalités relatives aux taux, aux conditions et à la procédure d'octroi et de paiement des subventions, ainsi qu'au contrôle de leur utilisation sont fixées par voie réglementaire.
 
-###### Art. 73d[^85]
+###### Art. 73d[^87]
 
 <sup>1</sup> L'Etablissement prend en charge les frais relatifs:
 
 - a. à l'exercice de son activité dans les domaines de la prévention des incendies et des dommages résultant des éléments naturels, ainsi que du SDIS;
 - b. aux cours cantonaux et régionaux d'instruction et de formation des sapeurs-pompiers.
 
-###### Art. 73e[^86]
+###### Art. 73e[^88]
 
 <sup>1</sup> L'Etablissement prévoit des assurances contre les conséquences découlant:
 
@@ -839,7 +834,7 @@ est passible d'une amende de 50 à 5'000 francs.
 
 <sup>2</sup> La couverture est complémentaire et subsidiaire à celle des assurances conclues par les communes ou par les personnes en cause.
 
-###### Art. 74[^87]
+###### Art. 74[^89]
 
 <sup>1</sup> En vue d'encourager la prévention des dommages provoqués par les éléments naturels extraordinaires et difficilement prévisibles et d'éviter ou de limiter, dans l'intérêt général, les conséquences de ceux-ci sur les biens assurés, le Conseil d'Etat est autorisé à créer un fonds géré et administré par l'Etablissement.
 
@@ -849,7 +844,7 @@ est passible d'une amende de 50 à 5'000 francs.
 
 <sup>4</sup> Le Conseil d'Etat règle l'organisation du fonds et fixe l'étendue et les limites, ainsi que les conditions d'octroi des prestations.
 
-###### Art. 75[^88]
+###### Art. 75[^90]
 
 <sup>1</sup> L'Etablissement peut accorder des primes ou des récompenses aux particuliers et aux corps de sapeurs-pompiers pour des services extraordinaires.
 
@@ -859,7 +854,7 @@ est passible d'une amende de 50 à 5'000 francs.
 
 <sup>1</sup> Les compagnies d'assurance qui opèrent dans le canton contribuent, en proportion des capitaux qu'elles assurent contre les risques couverts par la présente loi, aux frais occasionnés à l'Etablissement par l'application des articles 72 à 75 ci-dessus.
 
-<sup>2</sup> A cet effet, les compagnies sont tenues d'indiquer, chaque année, à l'Etablissement le total des valeurs assurées par elles dans le canton. Si les compagnies ne fournissent pas ces indications, elles sont taxées d'office. L'Etablissement peut procéder aux mesures de contrôle autorisées par l'article premier de la loi fédérale du 25 juin 1885 concernant la surveillance des entreprises privées en matière d'assurance[^89] .
+<sup>2</sup> A cet effet, les compagnies sont tenues d'indiquer, chaque année, à l'Etablissement le total des valeurs assurées par elles dans le canton. Si les compagnies ne fournissent pas ces indications, elles sont taxées d'office. L'Etablissement peut procéder aux mesures de contrôle autorisées par l'article premier de la loi fédérale du 25 juin 1885 concernant la surveillance des entreprises privées en matière d'assurance[^91] .
 
 # Titre XIV Dispositions finales et transitoires
 
@@ -882,11 +877,15 @@ est passible d'une amende de 50 à 5'000 francs.
 - b. les articles 9 alinéa 3, 10 alinéa 2, 11 alinéa 2, 12 alinéa 2, 13 alinéa 2, 15 et 16 alinéa 1, deuxième phrase de la loi du 28 novembre 1916 sur le service de défense contre l'incendie;
 - c. toutes autres dispositions légales ou réglementaires contraires à la présente loi.
 
-###### Art. 78[^90]
+###### Art. 78[^92]
 
 <sup>1</sup> La loi du 19 mai 1925 demeure applicable au règlement des sinistres survenus avant son abrogation.
 
 <sup>2</sup> …
+
+<sup>3</sup> Les sinistres sont réglés conformément aux dispositions légales en vigueur lors de leur survenance.
+
+<sup>4</sup> Les dommages dus aux dolines survenus avant la date d'entrée en vigueur de la couverture d'assurance pour ce risque ne seront pas indemnisés.
 
 ###### Art. 79
 
@@ -899,90 +898,90 @@ est passible d'une amende de 50 à 5'000 francs.
 [^5]: Voir la loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^6]: Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
 [^7]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
-[^8]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 2; entrée en vigueur au 01.01.2000)
-[^9]: Historique: Modif. 11 du 21.06.1999 (Introduction Al. 1; entrée en vigueur au 01.01.2000)
-[^10]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3b; entrée en vigueur au 01.01.2000)
-[^11]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3c; entrée en vigueur au 01.01.2000)
-[^12]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3d; entrée en vigueur au 01.01.2000)
-[^13]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3e; entrée en vigueur au 01.01.2000)
-[^14]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3f; entrée en vigueur au 01.01.2000)
-[^15]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981; Abrogation Al. 3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000)
-[^16]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 6; entrée en vigueur au 01.01.1981)
-[^17]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 6a; entrée en vigueur au 01.01.1981)
-[^18]: Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules routiers (RS 741.41)
-[^19]: Historique: Modif. 7 du 23.09.1980 (Abrogation Al. 2; entrée en vigueur au 01.01.1981)
-[^20]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 7a; entrée en vigueur au 01.01.1981)
-[^21]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 8; entrée en vigueur au 01.01.1981)
-[^22]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 8a; entrée en vigueur au 01.01.1981)
-[^23]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 9; entrée en vigueur au 01.01.1981) / Modif. 15 du 01.03.2016 (Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2016; Introduction Al. 1 ch.9; entrée en vigueur au 01.07.2016; Introduction Art. 78, Al. 3,4; entrée en vigueur au 01.07.2016)
-[^24]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 9a; entrée en vigueur au 01.01.1981)
-[^25]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 10; entrée en vigueur au 01.01.1981)
-[^26]: Historique: Modif. 3 du 18.05.1959 (Introduction Art. 10bis; entrée en vigueur au 22.05.1959) / Modif. 7 du 23.09.1980 (Abrogation Art. 10bis; entrée en vigueur au 01.01.1981)
-[^27]: Historique: Modif. 10 du 23.09.1997 (Modification Al. 2; entrée en vigueur au 01.01.1998)
-[^28]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 11a; entrée en vigueur au 01.01.1981)
-[^29]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 11b; entrée en vigueur au 01.01.1981)
-[^30]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 12; entrée en vigueur au 01.01.1981)
-[^31]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 13; entrée en vigueur au 01.01.1981)
-[^32]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 14; entrée en vigueur au 01.01.1981)
-[^33]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981)
-[^34]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981)
-[^35]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 18; entrée en vigueur au 01.01.1981)
-[^36]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 6; entrée en vigueur au 01.01.1981)
-[^37]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 22; entrée en vigueur au 01.01.1981)
-[^38]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 22a; entrée en vigueur au 01.01.1981)
-[^39]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 22b; entrée en vigueur au 01.01.1981)
-[^40]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 23; entrée en vigueur au 01.01.1981)
-[^41]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 24; entrée en vigueur au 01.01.1981)
-[^42]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 26; entrée en vigueur au 01.01.1981)
-[^43]: Historique: Modif. 7 du 23.09.1980 (Abrogation Art. 28; entrée en vigueur au 01.01.1981) / Modif. 8 du 26.09.1989 (Modification Art. 28; entrée en vigueur au 01.01.1990)
-[^44]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 30a; entrée en vigueur au 01.01.1981)
-[^45]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 33; entrée en vigueur au 01.01.1981)
-[^46]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33a; entrée en vigueur au 01.01.1981)
-[^47]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33b; entrée en vigueur au 01.01.1981)
-[^48]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33c; entrée en vigueur au 01.01.1981)
-[^49]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 35a; entrée en vigueur au 01.01.1981)
-[^50]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 38; entrée en vigueur au 01.01.1981)
-[^51]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 1; entrée en vigueur au 01.12.2011)
-[^52]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^53]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 2; entrée en vigueur au 01.12.2011)
-[^54]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 1,3; entrée en vigueur au 01.12.2011; Introduction Al. 1bis; entrée en vigueur au 01.12.2011)
-[^55]: Historique: Modif. 9 du 18.12.1989 (Abrogation Al. 2; entrée en vigueur au 01.07.1991)
-[^56]: Historique: Modif. 1 du 08.09.1954 (Modification Al. 2; entrée en vigueur au 28.09.1954) / Modif. 7 du 23.09.1980 (Modification Al. 2; entrée en vigueur au 01.01.1981) / Modif. 14 du 23.08.2011 (Modification Art. 44; entrée en vigueur au 01.12.2011)
-[^57]: Historique: Modif. 14 du 23.08.2011 (Modification Art. 46; entrée en vigueur au 01.12.2011)
-[^58]: Historique: Modif. 4 du 27.02.1963 (Modification Art. 47; entrée en vigueur au 01.04.1963) / Modif. 7 du 23.09.1980 (Modification Al. 4; entrée en vigueur au 01.01.1981) / Modif. 13 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 14 du 23.08.2011 (Modification Al. 1,2,4; entrée en vigueur au 01.12.2011)
-[^59]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^60]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.1981)
-[^61]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 2,3; entrée en vigueur au 01.01.1981)
-[^62]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53a; entrée en vigueur au 01.01.1981)
-[^63]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53b; entrée en vigueur au 01.01.1981)
-[^64]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53c; entrée en vigueur au 01.01.1981)
-[^65]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 54; entrée en vigueur au 01.01.1981)
-[^66]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 55; entrée en vigueur au 01.01.1981)
-[^67]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 2; entrée en vigueur au 01.01.1981)
-[^68]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 4; entrée en vigueur au 01.01.1981)
-[^69]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 62; entrée en vigueur au 01.01.1981)
-[^70]: Historique: Modif. 7 du 23.09.1980 (Abrogation Art. 64; entrée en vigueur au 01.01.1981)
-[^71]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^72]: Historique: Modif. 13 du 16.12.2009 (Modification Al. 4; entrée en vigueur au 01.01.2011; Introduction Al. 8; entrée en vigueur au 01.01.2011) / Modif. 14 du 23.08.2011 (Modification Al. 1; entrée en vigueur au 01.12.2011)
-[^73]: Code de procédure civile suisse du 19.12.2008 (RS 272)
-[^74]: Historique: Modif. 14 du 23.08.2011 (Introduction Art. 68a; entrée en vigueur au 01.12.2011)
-[^75]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^76]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,3; entrée en vigueur au 01.01.1981)
-[^77]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^78]: Historique: Modif. 10 du 23.09.1997 (Modification Art. 72; entrée en vigueur au 01.01.1998)
-[^79]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
-[^80]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 73; entrée en vigueur au 01.01.1981) / Modif. 15 du 01.03.2016 (Introduction Art. 9, Al. 1 ch.9; entrée en vigueur au 01.07.2016; Abrogation Art. 73; entrée en vigueur au 01.07.2016; Introduction Art. 78, Al. 3,4; entrée en vigueur au 01.07.2016)
-[^81]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73a; entrée en vigueur au 01.01.1998)
-[^82]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73b; entrée en vigueur au 01.01.1998)
-[^83]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73c; entrée en vigueur au 01.01.1998)
-[^84]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^85]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73d; entrée en vigueur au 01.01.1998)
-[^86]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73e; entrée en vigueur au 01.01.1998)
-[^87]: Historique: Modif. 1 du 08.09.1954 (Modification Al. 3; entrée en vigueur au 28.09.1954) / Modif. 6 du 23.02.1972 (Modification Al. 3; entrée en vigueur au 01.04.1972) / Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 3; entrée en vigueur au 01.01.1981) / Modif. 10 du 23.09.1997 (Modification Art. 74; entrée en vigueur au 01.01.1998)
-[^88]: Historique: Modif. 10 du 23.09.1997 (Modification Al. 2; entrée en vigueur au 01.01.1998)
-[^89]: Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-[^90]: Historique: Modif. 5 du 27.05.1970 (Abrogation Al. 2; entrée en vigueur au 19.06.1970) / Modif. 15 du 01.03.2016 (Introduction Art. 9, Al. 1 ch.9; entrée en vigueur au 01.07.2016; Introduction Al. 3,4; entrée en vigueur au 01.07.2016)
-[^91]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^92]: Code civil suisse du 10 décembre 1907, RS 210
-[^93]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^94]: Code des obligations du 30 mars 1911, RS 220
+[^8]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^9]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 2; entrée en vigueur au 01.01.2000)
+[^10]: Historique: Modif. 11 du 21.06.1999 (Introduction Al. 1; entrée en vigueur au 01.01.2000)
+[^11]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3b; entrée en vigueur au 01.01.2000)
+[^12]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3c; entrée en vigueur au 01.01.2000)
+[^13]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3d; entrée en vigueur au 01.01.2000)
+[^14]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3e; entrée en vigueur au 01.01.2000)
+[^15]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3f; entrée en vigueur au 01.01.2000)
+[^16]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981; Abrogation Al. 3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000)
+[^17]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 6; entrée en vigueur au 01.01.1981)
+[^18]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 6a; entrée en vigueur au 01.01.1981)
+[^19]: Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules routiers (RS 741.41)
+[^20]: Historique: Modif. 7 du 23.09.1980 (Abrogation Al. 2; entrée en vigueur au 01.01.1981)
+[^21]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 7a; entrée en vigueur au 01.01.1981)
+[^22]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 8; entrée en vigueur au 01.01.1981)
+[^23]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 8a; entrée en vigueur au 01.01.1981)
+[^24]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 9; entrée en vigueur au 01.01.1981) / Modif. 15 du 01.03.2016 (Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2016; Introduction Al. 1 ch.9; entrée en vigueur au 01.07.2016)
+[^25]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 9a; entrée en vigueur au 01.01.1981)
+[^26]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 10; entrée en vigueur au 01.01.1981)
+[^27]: Historique: Modif. 3 du 18.05.1959 (Introduction Art. 10bis; entrée en vigueur au 22.05.1959) / Modif. 7 du 23.09.1980 (Abrogation Art. 10bis; entrée en vigueur au 01.01.1981)
+[^28]: Historique: Modif. 10 du 23.09.1997 (Modification Al. 2; entrée en vigueur au 01.01.1998)
+[^29]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 11a; entrée en vigueur au 01.01.1981)
+[^30]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 11b; entrée en vigueur au 01.01.1981)
+[^31]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 12; entrée en vigueur au 01.01.1981)
+[^32]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 13; entrée en vigueur au 01.01.1981)
+[^33]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 14; entrée en vigueur au 01.01.1981)
+[^34]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981)
+[^35]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981)
+[^36]: Code civil suisse du 10 décembre 1907, RS 210
+[^37]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 18; entrée en vigueur au 01.01.1981)
+[^38]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 6; entrée en vigueur au 01.01.1981)
+[^39]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 22; entrée en vigueur au 01.01.1981)
+[^40]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 22a; entrée en vigueur au 01.01.1981)
+[^41]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 22b; entrée en vigueur au 01.01.1981)
+[^42]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 23; entrée en vigueur au 01.01.1981)
+[^43]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 24; entrée en vigueur au 01.01.1981)
+[^44]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 26; entrée en vigueur au 01.01.1981)
+[^45]: Historique: Modif. 7 du 23.09.1980 (Abrogation Art. 28; entrée en vigueur au 01.01.1981) / Modif. 8 du 26.09.1989 (Modification Art. 28; entrée en vigueur au 01.01.1990)
+[^46]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 30a; entrée en vigueur au 01.01.1981)
+[^47]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 33; entrée en vigueur au 01.01.1981)
+[^48]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33a; entrée en vigueur au 01.01.1981)
+[^49]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33b; entrée en vigueur au 01.01.1981)
+[^50]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33c; entrée en vigueur au 01.01.1981)
+[^51]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 35a; entrée en vigueur au 01.01.1981)
+[^52]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 38; entrée en vigueur au 01.01.1981)
+[^53]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 1; entrée en vigueur au 01.12.2011)
+[^54]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^55]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 2; entrée en vigueur au 01.12.2011)
+[^56]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 1,3; entrée en vigueur au 01.12.2011; Introduction Al. 1bis; entrée en vigueur au 01.12.2011)
+[^57]: Historique: Modif. 9 du 18.12.1989 (Abrogation Al. 2; entrée en vigueur au 01.07.1991)
+[^58]: Historique: Modif. 1 du 08.09.1954 (Modification Al. 2; entrée en vigueur au 28.09.1954) / Modif. 7 du 23.09.1980 (Modification Al. 2; entrée en vigueur au 01.01.1981) / Modif. 14 du 23.08.2011 (Modification Art. 44; entrée en vigueur au 01.12.2011)
+[^59]: Historique: Modif. 14 du 23.08.2011 (Modification Art. 46; entrée en vigueur au 01.12.2011)
+[^60]: Historique: Modif. 4 du 27.02.1963 (Modification Art. 47; entrée en vigueur au 01.04.1963) / Modif. 7 du 23.09.1980 (Modification Al. 4; entrée en vigueur au 01.01.1981) / Modif. 13 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 14 du 23.08.2011 (Modification Al. 1,2,4; entrée en vigueur au 01.12.2011)
+[^61]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^62]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.1981)
+[^63]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 2,3; entrée en vigueur au 01.01.1981)
+[^64]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53a; entrée en vigueur au 01.01.1981)
+[^65]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53b; entrée en vigueur au 01.01.1981)
+[^66]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53c; entrée en vigueur au 01.01.1981)
+[^67]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 54; entrée en vigueur au 01.01.1981)
+[^68]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 55; entrée en vigueur au 01.01.1981)
+[^69]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 2; entrée en vigueur au 01.01.1981)
+[^70]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 4; entrée en vigueur au 01.01.1981)
+[^71]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 62; entrée en vigueur au 01.01.1981)
+[^72]: Historique: Modif. 7 du 23.09.1980 (Abrogation Art. 64; entrée en vigueur au 01.01.1981)
+[^73]: Code des obligations du 30 mars 1911, RS 220
+[^74]: Historique: Modif. 13 du 16.12.2009 (Modification Al. 4; entrée en vigueur au 01.01.2011; Introduction Al. 8; entrée en vigueur au 01.01.2011) / Modif. 14 du 23.08.2011 (Modification Al. 1; entrée en vigueur au 01.12.2011)
+[^75]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^76]: Historique: Modif. 14 du 23.08.2011 (Introduction Art. 68a; entrée en vigueur au 01.12.2011)
+[^77]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^78]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,3; entrée en vigueur au 01.01.1981)
+[^79]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^80]: Historique: Modif. 10 du 23.09.1997 (Modification Art. 72; entrée en vigueur au 01.01.1998)
+[^81]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
+[^82]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 73; entrée en vigueur au 01.01.1981) / Modif. 15 du 01.03.2016 (Abrogation Art. 73; entrée en vigueur au 01.07.2016)
+[^83]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73a; entrée en vigueur au 01.01.1998)
+[^84]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73b; entrée en vigueur au 01.01.1998)
+[^85]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73c; entrée en vigueur au 01.01.1998)
+[^86]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^87]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73d; entrée en vigueur au 01.01.1998)
+[^88]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73e; entrée en vigueur au 01.01.1998)
+[^89]: Historique: Modif. 1 du 08.09.1954 (Modification Al. 3; entrée en vigueur au 28.09.1954) / Modif. 6 du 23.02.1972 (Modification Al. 3; entrée en vigueur au 01.04.1972) / Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 3; entrée en vigueur au 01.01.1981) / Modif. 10 du 23.09.1997 (Modification Art. 74; entrée en vigueur au 01.01.1998)
+[^90]: Historique: Modif. 10 du 23.09.1997 (Modification Al. 2; entrée en vigueur au 01.01.1998)
+[^91]: Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
+[^92]: Historique: Modif. 5 du 27.05.1970 (Abrogation Al. 2; entrée en vigueur au 19.06.1970) / Modif. 15 du 01.03.2016 (Introduction Al. 3,4; entrée en vigueur au 01.07.2016)
+[^93]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^94]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
