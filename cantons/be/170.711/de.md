@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.711"
 title: "Direktionsverordnung über die Verwaltung und Archivierung der Unterlagen von öffentlich-rechtlichen Körperschaften nach Gemeindegesetz und deren Anstalten"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133747/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/133749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23860"
 format: "pdf"
 ---
@@ -16,13 +16,11 @@ format: "pdf"
 Direktionsverordnung
 über die Verwaltung und Archivierung der Unterlagen von öffentlichrechtlichen Körperschaften nach Gemeindegesetz und deren Anstalten
 (ArchDV Gemeinden)
-vom 20.10.2014 (Stand 01.01.2015)
+vom 20.10.2014 (Stand 01.07.2016)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 11 Absatz 1 Buchstabe b und Absatz 2 des Gesetzes vom
-31. März 2009 über die Archivierung (ArchG) [BSG 108.1] und Artikel 1 Absatz
-2 Buchstabe b der Verordnung vom 4. November 2009 über die Archivierung
-(ArchV)1),
+31. März 2009 über die Archivierung (ArchG) 1) und Artikel 1 Absatz 2 Buchstabe b der Verordnung vom 4. November 2009 über die Archivierung (ArchV) 2), *
 beschliesst:
 
 1 Allgemeines
@@ -30,7 +28,7 @@ Art. 1
 Gegenstand und Geltungsbereich
 1
 Diese Direktionsverordnung regelt die Verwaltung und Archivierung von Unterlagen der öffentlich-rechtlichen Körperschaften nach Artikel 2 Absatz 1 des
-Gemeindegesetzes vom 16. März 1998 (GG) 2) und deren Anstalten nach Artikel
+Gemeindegesetzes vom 16. März 1998 (GG) 3) und deren Anstalten nach Artikel
 65 GG (im Folgenden als Gemeinden bezeichnet).
 2
 
@@ -46,7 +44,9 @@ aus den Aufgaben, der Tätigkeit, den Beschlüssen von Organen und der Verwaltun
 
 1)
 
+BSG 108.1
 BSG 108.111
+3)
 BSG 170.11
 * Änderungstabellen am Schluss des Erlasses
 14-94
@@ -149,39 +149,38 @@ Die Gemeinde passt es an neue Gegebenheiten an.
 Art. 6
 Mindestaufbewahrungsfristen und Bewertung
 1
-Die Mindestaufbewahrungsfristen und eine weiterführende Bewertungsempfehlung für einzelne Unterlagenkategorien sind im Anhang festgelegt.
+Die Mindestaufbewahrungsfristen und eine weiterführende Bewertungsempfehlung für einzelne Unterlagenkategorien sind in den Anhängen 1 bis 4 festgelegt. *
 2
 
 Die Gemeinde kann nach Ablauf der Mindestaufbewahrungsfrist gemäss Absatz 1 die Unterlagen bewerten und längere Aufbewahrungsfristen vorsehen.
 Diese sind gemäss Artikel 5 Absatz 3 Buchstabe b in das Ordnungssystem aufzunehmen.
 3
 
-Die Gemeinde bewertet im Anhang nicht aufgeführte Unterlagen auf ihre Archivwürdigkeit gemäss Artikel 3 Absatz 4. Die Aufbewahrungsfristen und die
-Bewertung sind gemäss Artikel 5 Absatz 3 Buchstabe b und c in das Ordnungssystem aufzunehmen.
+Die Gemeinde bewertet im entsprechenden Anhang nicht aufgeführte Unterlagen auf ihre Archivwürdigkeit gemäss Artikel 3 Absatz 4. Die Aufbewahrungsfristen und die Bewertung sind gemäss Artikel 5 Absatz 3 Buchstabe b
+und c in das Ordnungssystem aufzunehmen. *
 4
 
 Für Unterlagen mit Personendaten nach Artikel 30 ist eine Aufbewahrung gemäss Absatz 2 und 3 nur unter dem Vorbehalt von Artikel 21 Absatz 2 zulässig.
 5
 
-Unterlagen, die nicht als archivwürdig bewertet werden, können nach Ablauf
-der Aufbewahrungsfrist vernichtet werden.
+Unterlagen, die nicht als archivwürdig bewertet werden, sind nach Ablauf der
+Aufbewahrungsfrist zu vernichten. *
 6
 
 Abweichende gesetzliche Aufbewahrungsfristen des Bundesrechts oder des
 kantonalen Rechts bleiben vorbehalten.
-Art. 7
-Form
-1
-Unterlagen werden auf Papier oder in elektronischer Form abgelegt, aufbewahrt und archiviert.
 
 170.711
 
 4
 
+Art. 7
+Form
+1
+Unterlagen werden auf Papier oder in elektronischer Form abgelegt, aufbewahrt und archiviert.
 2
 
-Die für die Aufsicht über die Verwaltung und Archivierung von Unterlagen verantwortlichen Organe entscheiden über die Form der Ablage, Aufbewahrung
-und Archivierung.
+…*
 
 2 Verantwortlichkeiten
 Art. 8
@@ -230,15 +229,14 @@ Sie sind zuständig für die Benützung des Archivguts.
 
 Sie sorgen für die Umsetzung der Archivgesetzgebung.
 
-Art. 11
-Archivierung bei Dritten
-1
-Die Gemeinde kann Dritte mit der Archivierung von Unterlagen und der Bewirtschaftung von Archivgut im Langzeitarchiv beauftragen.
-
 5
 
 170.711
 
+Art. 11
+Archivierung bei Dritten
+1
+Die Gemeinde kann Dritte mit der Archivierung von Unterlagen und der Bewirtschaftung von Archivgut im Langzeitarchiv beauftragen.
 2
 
 Die Dritte oder der Dritte leistet Gewähr für die sichere Archivierung der Unterlagen und Bewirtschaftung des Archivguts im Sinne der Archivgesetzgebung. Die Verantwortung für die ordnungsgemässe Archivführung bleibt bei der
@@ -283,16 +281,17 @@ Person das Dossier, indem sie es auf seine Vollständigkeit und Nachvollziehbark
 
 Die bearbeitende Person übergibt das Dossier zur Aufbewahrung den für die
 Verwaltung von Unterlagen zuständigen Stellen.
-3
-
-Die für die Verwaltung von Unterlagen zuständigen Stellen kontrollieren die
-Bereinigung des Dossiers, entfernen nicht relevante Unterlagen daraus und
-überführen das Dossier in eine archivfähige Form. Sie sind für die Zugänglichkeit für Berechtigte und für die Verfügbarkeit des Dossiers verantwortlich.
 
 170.711
 
 6
 
+3
+
+Die für die Verwaltung von Unterlagen zuständigen Stellen kontrollieren die
+Bereinigung des Dossiers und überführen das Dossier in eine archivfähige
+Form. Sie sind für die Zugänglichkeit für Berechtigte und für die Verfügbarkeit
+des Dossiers verantwortlich. *
 4
 
 Nach Abschluss des Dossiers sind die Unterlagen bzw. das Dossier während
@@ -302,8 +301,7 @@ oder Vernichtung von unrichtigen oder nicht notwendigen Unterlagen mit Personend
 Art. 15
 Aufbewahrung (Zwischenarchiv)
 1
-Mit Abschluss des Dossiers beginnt die im Anhang festgelegte oder von der
-Gemeinde bestimmte Aufbewahrungsfrist zu laufen.
+Mit Abschluss des Dossiers beginnt die im entsprechenden Anhang festgelegte oder von der Gemeinde bestimmte Aufbewahrungsfrist zu laufen. *
 2
 
 Das abgeschlossene Dossier wird in das Zwischenarchiv verschoben.
@@ -338,13 +336,7 @@ Aufbewahrung von physischen Protokollen
 1
 Werden Protokolle der Gemeindeversammlung, des Gemeinderates und des
 Gemeindeparlaments auf Papier aufbewahrt und archiviert, sind sie zu binden
-oder zu heften.
-
-3.3 Bearbeitung und Aufbewahrung von elektronischen Unterlagen
-Art. 18
-Elektronische Verwaltung der Unterlagen
-1
-Das für jedes neue Geschäft gebildete Dossier kann in Unterdossiers gegliedert werden.
+oder zu heften. *
 
 1)
 
@@ -354,6 +346,11 @@ BSG 152.04
 
 170.711
 
+3.3 Bearbeitung und Aufbewahrung von elektronischen Unterlagen
+Art. 18
+Elektronische Verwaltung der Unterlagen
+1
+Das für jedes neue Geschäft gebildete Dossier kann in Unterdossiers gegliedert werden.
 2
 
 Das Dossier wird im Geschäftsverwaltungssystem mit Metadaten verzeichnet
@@ -378,7 +375,9 @@ der Koordinationsstelle für die dauerhafte Archivierung elektronischer Unterlag
 Art. 20
 Bewertung
 1
-Nach Ablauf der Mindestaufbewahrungsfrist gemäss Anhang erfolgt die Umsetzung des Bewertungsentscheids nach Artikel 6 Absatz 2 bis 6.
+Nach Ablauf der Mindestaufbewahrungsfrist gemäss entsprechendem Anhang
+erfolgt die Umsetzung des Bewertungsentscheids nach Artikel 6 Absatz 2 bis
+6. *
 2
 
 Archivwürdige Unterlagen sind dauernd aufzubewahren.
@@ -389,20 +388,21 @@ Falls keine Bewertung vorliegt, entscheiden die für die Verwaltung von Unterlag
 Art. 21
 Vernichtung
 1
-Nicht archivwürdige Unterlagen können vernichtet werden.
+Nicht archivwürdige Unterlagen werden vernichtet. *
+
+170.711
+
+8
+
 2
 
 Nicht archivwürdige Unterlagen mit Personendaten sind zu vernichten, wenn
 sie nicht mehr benötigt werden (Artikel 19 KDSG). Dies gilt auch bei Beständen
-mit einem hohen Anteil an Personendaten, wenn nur einzelne davon archivwürdig sind. Die Pflicht, diese Unterlagen zu vernichten, ist im Anhang ausdrücklich aufgeführt.
+mit einem hohen Anteil an Personendaten, wenn nur einzelne davon archivwürdig sind. Die Pflicht, diese Unterlagen zu vernichten, ist im entsprechenden Anhang ausdrücklich aufgeführt. *
 3
 
 Die für die Verwaltung von Unterlagen zuständigen Stellen erstellen ein Protokoll über alle vernichteten Unterlagen.
-
-170.711
 4
-
-8
 
 Dieses enthält Angaben über
 
@@ -422,8 +422,8 @@ Das Protokoll darf keinen Rückschluss auf Personendaten erlauben.
 Art. 22
 Archivgut
 1
-Der Archivplan bildet die Ordnung des Archivguts chronologisch und nach
-Aufgabengebieten der Gemeinde ab.
+Der Archivplan bildet die Ordnung des Archivguts nach Aufgabengebieten der
+Gemeinde und innerhalb dieser chronologisch ab. *
 2
 
 Das Archivgut kann chronologisch wie folgt in mehrere Bereiche gegliedert
@@ -444,24 +444,26 @@ nachzuführen.
 2
 
 a
-b
-c
 
 Das Findmittel enthält mindestens
 die Position der Unterlagen im Archivplan,
+
+9
+
+170.711
+
+b
+
 die Identifikation der Unterlagen (federführende Stelle und inhaltliche Angaben) und
 den Entstehungszeitraum der Unterlagen.
+
+c
 
 5.2 Archivierung von Unterlagen auf Papier
 Art. 24
 Archivgut auf Papier
 1
 Das Archivgut auf Papier wird in Archivräumen aufbewahrt.
-
-9
-
-170.711
-
 2
 
 Es wird gut zugänglich, übersichtlich und nach den verschiedenen Bereichen
@@ -486,8 +488,7 @@ Das Archivgut wird nach Gemeinden getrennt aufbewahrt.
 Art. 26
 Übernahme von elektronischen Unterlagen
 1
-Unterlagen aus vollständig elektronisch verwalteten Geschäftsbereichen können dauerhaft elektronisch archiviert werden, sofern das System zur elektronischen Geschäftsverwaltung als Mindeststandard die fachlichen Anforderungen
-gemäss KOST erfüllt.
+Unterlagen aus vollständig elektronisch verwalteten Geschäftsbereichen können dauerhaft elektronisch archiviert werden, sofern die Systeme zur elektronischen Geschäftsverwaltung und zur elektronischen Archivführung als Mindeststandard die fachlichen Anforderungen gemäss KOST erfüllen. *
 2
 
 Die für die Verwaltung von Unterlagen zuständigen Stellen halten die archivwürdigen elektronischen Unterlagen so lange im System der Geschäftsverwaltung bereit (Zwischenarchiv gemäss Artikel 15), bis die erfolgreiche Übernahme durch das elektronische Archiv durchgeführt und bestätigt ist.
@@ -495,6 +496,11 @@ Die für die Verwaltung von Unterlagen zuständigen Stellen halten die archivwü
 
 Nach Eingang der Übernahmebestätigung werden die abgelieferten Unterlagen im Geschäftsverwaltungssystem gelöscht oder als archiviert gekennzeichnet. Unterlagen mit Personendaten sind zusätzlich als solche zu kennzeichnen,
 und der Zugriff darauf ist gemäss Artikel 31 einzuschränken.
+
+170.711
+
+10
+
 4
 
 Hat die Gemeinde eine Dritte oder einen Dritten mit der elektronischen Archivierung beauftragt, bestätigt diese oder dieser vor der Löschung der Unterlagen im Geschäftsverwaltungssystem die erfolgreiche Übernahme schriftlich.
@@ -506,10 +512,6 @@ Die Erschliessung des elektronischen Archivguts im Findmittel gemäss Artikel
 2
 
 Ausnahmen infolge technischer Unmöglichkeit bleiben vorbehalten.
-
-170.711
-
-10
 
 6 Archivierung bei Gemeindezusammenschlüssen und
 -aufhebungen
@@ -540,14 +542,17 @@ Die Gemeinde, deren Aufhebung ohne Rechtsnachfolge bevorsteht, sorgt vor
 ihrer Aufhebung für die dauernde und sichere Archivierung ihrer Unterlagen im
 Sinn der Archivgesetzgebung.
 2
+3
 
 Sie schliesst ihr Archivgut ab und verzeichnet es in einem Findmittel.
-
-3
 
 Sie übergibt ihr Archivgut einer anderen Gemeinde oder Organisation in das
 Langzeitarchiv. Erklärt sich keine Gemeinde oder Organisation dazu bereit,
 übernimmt das Staatsarchiv das Archivgut.
+
+11
+
+170.711
 
 7 Archivierung von Unterlagen mit Personendaten
 Art. 30
@@ -563,11 +568,6 @@ Die für die Archivierung von Unterlagen zuständigen Stellen können auf archiv
 
 Die für die Verwaltung der Unterlagen zuständigen Stellen dürfen auf archivierte Personendaten nur dann zugreifen, wenn diese zu Sicherungs- und
 Beweiszwecken gemäss Artikel 19 Absatz 2 KDSG aufbewahrt werden.
-
-11
-
-170.711
-
 3
 
 Artikel 14 Absatz 3 ArchG bestimmt, ob ein Zugriff auf die übrigen Unterlagen
@@ -601,6 +601,11 @@ personenbezogenen Zweck gemäss Artikel 20 ArchG sind schriftlich und mit einer 
 4
 
 Über diese Gesuche entscheiden die für die Archivierung von Unterlagen zuständigen Stellen.
+
+170.711
+
+12
+
 Art. 34
 Beschränkung der Einsichtnahme
 1
@@ -618,11 +623,6 @@ Ausleihe
 Die Gemeinde kann das Archivgut zum Zweck wissenschaftlicher Forschung
 an den Kanton, an andere Gemeinden oder an andere Archive ausleihen, wenn
 die sachgemässe Behandlung gewährleistet ist.
-
-170.711
-
-12
-
 2
 
 Sie kann das Archivgut für Ausstellungen auf Gesuch hin zur Verfügung stellen, wenn
@@ -659,69 +659,246 @@ Art. 37
 1
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
+13
 Bern, 20. Oktober 2014
 
+170.711
 Der Justiz-, Gemeinde- und Kirchendirektor:
 Neuhaus
-
-13
-
-170.711
-
-Änderungstabelle - nach Beschluss
-Beschluss
-20.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-14-94
 
 170.711
 
 14
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 20.10.2014
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
 
 Inkrafttreten
 01.01.2015
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Element
+Erlass
+Ingress
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 5
+Art. 7 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 1
+Art. 17 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22 Abs. 1
+Art. 26 Abs. 1
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 14-94
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+
+15
+
+170.711
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 6 Abs. 1
+Art. 6 Abs. 3
+Art. 6 Abs. 5
+Art. 7 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 1
+Art. 17 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22 Abs. 1
+Art. 26 Abs. 1
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
+
+Beschluss
+20.10.2014
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+08.06.2016
+
+Inkrafttreten
+01.01.2015
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+14-94
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
+16-040
 
 1
 
 170.711-A1
 
 Anhang 1 zu Artikel 6 Absatz 1
-(Stand 01.01.2015)
+(Stand 01.07.2016)
 
-Mindestaufbewahrungsfristen
+Mindestaufbewahrungsfristen für die Einwohnergemeinden,
+gemischten Gemeinden, Gemeindeverbände, Unterabteilungen,
+Schwellenkorporationen und Anstalten
 Gegenstand
-1.
-1.1
-1.2
-1.3
-1.4
 
 Mindestaufbewahrungsfrist
 
+1.
+
 Allgemeines
+
+1.1
+
+Ablagesystematik, Ardauernd
+chivpläne und Vernichtungsprotokolle gemäss
+Art. 21 Abs. 3
 Aufgehobene Reglemen- dauernd
 te
 Ausscheidungsverträge dauernd
@@ -729,42 +906,41 @@ und zugehörige Akten
 Kauf- und Dienstbarkeits- dauernd
 verträge, andere wichtige
 Verträge
-Amtsübergaben (Proto- 10 Jahre
+Amtsübergaben (Proto10 Jahre
 kolle)
+Prozess- und Beschwer- solange Rechtswirdeakten
+kung belegbar sein
+muss und Verjährungsfrist läuft
+Protokolle der Gemeindauernd
+deversammlung, des
+(Art. 2 und 65 des
+Gemeindeparlaments,
+Gemeindegesetzes,
+des Gemeinderats sowie GG) 1
+der Kommissionen
+
+1.2
+1.3
+1.4
 
 1.5
-
-Prozess- und Beschwerdeakten
-
 1.6
 
-Protokolle der Gemeindeversammlung, des
-Gemeindeparlaments,
-des Gemeinderates
-sowie der Kommissionen
-Protokolle der Organe
-sämtlicher öffentlichrechtlicher Körperschaften nach Artikel 2 GG
-und der Anstalten nach
-Artikel 65 GG
-Organverzeichnis
-dauernd (Art. 7 der
-Gemeindeverordnung; GV)2
-Abstimmungen und Wahlen
-Abstimmungs- und Wahl- dauernd
-protokolle von kommunalen Abstimmungen und
-Wahlen
-
 1.7
-2.
-2.1
+
+1.8
 
 1
 2
 
-solange Rechtswirkung belegbar sein
-muss und Verjährungsfrist läuft
-dauernd (Art. 2 und
-65 des Gemeindegesetzes; GG )1
+Protokolle der Organe
+sämtlicher öffentlichrechtlicher Körperschaften nach Art. 2 GG und
+der Anstalten nach Art.
+65 GG
+Organverzeichnis
+
+dauernd
+(Art. 7 der Gemeindeverordnung, GV) 2
 
 Beginn
 
@@ -772,22 +948,30 @@ Vorgaben betr.
 Vernichtung
 
 Bewertungsempfehlung
+
+archivwürdig
+
 archivwürdig
 archivwürdig
 archivwürdig
 
-ab Ausscheiden Vernichtung nach archivwürdig
-des Übergeben- Art. 21 Abs. 2
-den
-ab Rechtskraft teilweise Vernich- teilweise archivdes Entscheides tung nach Art. 21 würdig
-Abs. 2
-Ergänzung mit
-archivwürdig
-Zusatz oder
+ab Ausscheiden
+des Übergebers
+ab Rechtskraft
+des Entscheids
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+teilweise Vernich- teilweise archivtung nach Art. 21 würdig
+Abs. 2 - 5
+Berichtigung auf archivwürdig
+Gesuch hin nach
+Art. 14 Abs. 4
+(zulässig ist auch
+eine Ergänzung
+mit Zusatz oder
 Anonymisierung
-auf Gesuch hin
-nach Art. 14 Abs.
-4
+auf Gesuch hin)
 
 laufendes Register
 
@@ -796,125 +980,204 @@ Gemeindeverordnung vom 16. Dezember 1998 (GV); BSG 170.111.
 
 archivwürdig
 
-archivwürdig
-
 2
 
 170.711-A1
 Gegenstand
 
+Mindestaufbewahrungsfrist
+
+2.
+
+Abstimmungen und Wahlen
+
+2.1
+
+Abstimmungs- und Wahl- dauernd
+protokolle von kommunalen Abstimmungen und
+Wahlen
+Übriges Stimmmaterial
+bis zur amtlichen
+von kommunalen AbFeststellung des
+stimmungen und Wahlen Ergebnisses
+(Art. 18 der Verordnung über die politischen Rechte, PRV) 1
+Stimmmaterial von eidbis zur Information
+genössischen und kanto- der Staatskanzlei
+nalen Abstimmungen und (nach der amtlichen
+Wahlen (Wahl- und
+Feststellung der
+Stimmzettel sowie
+Ergebnisse gemäss
+Stimmrechtsausweise)
+Art. 18 Abs. 3 PRV)
+
 2.2
 
 2.3
 
-3.
-3.1
+2.4
 
-3.2
+2.5
 
 1
-2
 
-Mindestaufbewah- Beginn
-rungsfrist
-bis zur Erwahrung
-Übriges Stimmmaterial
-des Ergebnisses (Art.
-von eidgenössischen,
-kantonalen und kommu- 18 der Verordnung
-nalen Abstimmungen und über die politischen
-Rechte, PRV)1
-Wahlen Ergebnisprotokolle Nr. 1 und Nr. 2
-(telefonische Meldung
-und Protokoll), Stimmzettel und Stimmrechtsausweise müssen nach
-Rechtskraft der Ergebnisse vernichtet werden,
-wenn sie Teilergebnisse
-(ohne E-Voting) beinhalten. Soweit die Protokolle
-Gesamtergebnisse enthalten, kann sie die Gemeinde weiter aufbewahren. Das gilt auch für
-Stimmzettel der Nationalratswahlen.
-Unterschriftenbogen von bis zur Rechtskraft
-kommunalen Initiativen
-des Entscheides über
-und Referenden Unterdas Zustandekomschriftenkontrollen von
-men
-kantonalen und eidgenössischen Initiativen und
-Referenden
-Einwohnerkontrolle/Bürgerregister
-Bürgerregister und Bur- dauernd
-gerrodel (und Übergabeprotokoll an das Zivilstandsamt, wenn das
-Register nicht mehr
-nachgeführt wird) oder
-Übergabe an Zivilstandsamt bei Übertragung der Registerführung
-Einbürgerungsakten
-50 Jahre
-(Art. 19 Abs. 2 der VerVernichtung nach Art. archivwürdig
-ordnung über das Ein21 Abs. 2
-bürgerungsverfahren,
-2
-EbüV)
+Das gilt auch für Stimmzettel der Nationalratswahlen
+Ergebnisprotokolle Nr. 1 bis zur Information
+und Nr. 2 (telefonische
+der Staatskanzlei
+Meldung und Gemeinde- (nach der amtlichen
+protokoll) für eidgenössi- Feststellung der
+sche und kantonale
+Ergebnisse)
+Abstimmungen und Wahlen
 
-Vorgaben betr. BewertungsempVernichtung
-fehlung
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
+Schriftstück über die
+genaue Zahl der Stimmberechtigten bei eidgenössischen und kantonalen Abstimmungen und
+Wahlen (Stimmregisterabschluss)
 
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
+bis zur Information
+der Staatskanzlei
+(nach der amtlichen
+Feststellung der
+Ergebnisse)
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
 
 archivwürdig
 
-Verordnung vom 4. September 2013 über die politischen Rechte (PRV); BSG 141.112
-Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung,
-EbüV); BSG 121.111.
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Ergebnisprotokolle müssen nach
+der amtlichen
+Feststellung der
+Ergebnisse vernichtet werden,
+wenn sie Teilergebnisse (ohne
+E-Voting) beinhalten. Soweit die
+Protokolle Gesamtergebnisse
+enthalten, kann
+sie die Gemeinde
+weiter aufbewahren.
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Verordnung vom 4. September 2013 über die politischen Rechte (PRV); BSG 141.112.
 
 3
 
 170.711-A1
 Gegenstand
 
+2.6
+
+2.7
+
 Mindestaufbewahrungsfrist
+
+Unterschriftenbogen von bis zur Rechtskraft
+kommunalen Initiativen
+des Entscheids über
+und Referenden
+das Zustandekommen
+Unterschriftenkontrollen bis zur Rechtskraft
+von kantonalen und
+des Entscheids über
+eidgenössischen Initiati- das Zustandekomven und Referenden
+men
+
+3.
+
+Einwohnerkontrolle/Bürgerregister
+
+3.1
+
+Bürgerregister, die Daten dauernd
+ab 31. Dezember 1928
+enthalten
+(Ablieferung an das
+Zivilstandsamt ist möglich; für diesen Fall: Aufbewahrung des Übergabeprotokolls)
+
 dauernd
+
+3.2
+
+Einbürgerungsakten
 
 3.3
 
-Einwohnerregister- und
-Fremdenkontrolleintrag
-(Karte oder Ausdruck aus
-dem Einwohnerkontrollregister auf Papier)
+Einwohnerregister und
+Fremdenkontrollen (z. B.
+Kartenregister oder Ausdruck aus der elektronischen Einwohnerkontrolle)
+
+50 Jahre
+(Art. 19 Abs. 2 der
+Verordnung über das
+Einbürgerungsverfahren, EbüV) 1
+dauernd
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+WICHTIG:
+archivwürdig
+Bürgerregister,
+die Daten vor
+dem 1. Januar
+1929 enthalten
+und von der
+Gemeinde nicht
+mehr nachgeführt
+werden, sind dem
+Zivilstandsamt
+abzuliefern.
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+Berichtigung oder archivwürdig
+Anonymisierung
+auf Gesuch hin
+nach Art. 14 Abs.
+4
+Mitteilung bei
+Wegzug
 
 4.
-4.1
+
+1
 
 Vormundschafts- und Erbschaftssachen
-Unterlagen aus bis am
-31. Dezember 2012
-abgeschlossenen vormundschaftlichen Massnahmen wie Vormundschafts-, Beistandschafts, Beiratschaftsrechnungen, Berichte, Korrespondenzen, Prozess- und
-andere Akten betr. Vormund-, Beistand- und
-Beiratschaften
-(Vorbehalten bleiben
-VormundschaftsunRechnungsbelege; Auf- terlagen: dauernd
-bewahrung nach Ziffer
-Beistandschafts- und
-12.2 und 12.3)
-Beiratschaftsunterlagen:30 Jahre
-Beistandschaft und Beiratschaft nach altem
-Recht: teilweise archivwürdig
-Unterlagen aus bis am
-30 Jahre
-31. Dezember 2012
-abgeschlossenen Vormundschaftskontrollen
-Pflegekinderkontrollen,
-vormundschaftliche
-Wertschriftenkontrollen
-Unterlagen aus bis am
-dauernd
-31. Dezember 2012
-abgeschlossenen Kindesschutzmassnahmen
-Unterhaltsverträge, Un- 30 Jahre
-terlagen betr. elterliche
-Sorge
 
-4.2
+Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung,
+EbüV); BSG 121.111.
+
+4
+
+170.711-A1
+Gegenstand
+
+4.1
+
+Mindestaufbewahrungsfrist
 
 4.3
 
@@ -923,14 +1186,31 @@ Sorge
 4.5
 4.6
 
+Unterlagen aus bis am
+31. Dezember 2012
+abgeschlossenen Vormundschaftskontrollen
+Pflegekinderkontrollen,
+vormundschaftliche
+Wertschriftenkontrollen
+Unterlagen aus bis am
+31. Dezember 2012
+abgeschlossenen Kindesschutzmassnahmen
+Unterhaltsverträge, Unterlagen betr. elterliche
+Sorge
+
+30 Jahre
+
+dauernd
+
+30 Jahre
+
 Adoptionsakten
 dauernd
-Vaterschaftsakten, soweit dauernd, Vorbehalt:
+Vaterschaftsakten, soweit dauernd
 diese zum Beweis der
-nicht mehr benötigte
-Rechtsstellung zwingend Personendaten von
-sind
-Dritten
+Rechtsstellung zwingend Vorbehalt: nicht mehr
+benötigte Personensind
+daten von Dritten
 
 4.7
 
@@ -938,80 +1218,125 @@ Akten betreffend Erbenfeststellung
 
 30 Jahre
 
+4.8
+
+Erbschaftsinventare
+
+30 Jahre
+
+4.9
+
+Kopie der Erbenbeschei- 30 Jahre
+nigung
+Testamente und Erbver- 30 Jahre
+träge
+
+4.10
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+Unterlagen aus bis am
+VormundschaftsunVormundschaft
+31. Dezember 2012
+terlagen: dauernd
+nach altem Recht:
+abgeschlossenen vorarchivwürdig
+mundschaftlichen Massnahmen wie Vormundschafts-, BeistandVernichtung nach Beistandschaft und
+Beistandschafts- und ab Erlöschen
+schafts-, BeiratschaftsBeiratschaftsunterla- der Massnahme Art. 21 Abs. 2 - 5 Beiratschaft nach
+rechnungen, Berichte,
+gen: 30 Jahre
+altem Recht: teilKorrespondenzen, Proweise archivwürdig
+zess- und andere Akten
+betr. Vormund-, Beistandund Beiratschaften
+(Vorbehalten bleiben
+Rechnungsbelege; Aufbewahrung nach Ziffer
+12.2)
+
+4.2
+
 Beginn
 
-Vorgaben betr. BewertungsempVernichtung
-fehlung
-bei jeder Mutati- Berichtigung oder archivwürdig
-on
-Anonymisierung
-auf Gesuch hin
-nach Art. 14 Abs.
-4 Mitteilung bei
-Wegzug
-
-ab Erlöschen
-Vernichtung nach Vormundschaft
-der Massnahme Art. 21 Abs. 2
-nach altem Recht:
-archivwürdig
-
-ab Erlöschen
-des Verhältnisses
-
 ab Abschluss
-Vertrag resp.
-Unterhaltsregelung
-
+der Jahresrechnung des betreffenden Rechnungsjahrs
+ab Erlöschen
 Vernichtung nach archivwürdig
-Art. 21 Abs. 2
+des Verhältnis- Art. 21 Abs. 2 - 5
+ses
 Ausnahme: in
 noch aktuellen
 Rodeln: Vernichtung nur auf
 Gesuch hin
 archivwürdig
 
-teilweise archivwürdig
+ab Abschluss
+Vertrag resp.
+Unterhaltsregelung
+
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
 
 archivwürdig
-nicht mehr benö- archivwürdig
-tigte Personendaten von Dritten:
-sofort vernichten
-nach Art. 21 Abs.
-2
+archivwürdig
+nicht mehr benötigte Personendaten von Dritten:
+vernichten nach
+Art. 21 Abs. 2 - 5
 ab Abschluss
 Vernichtung nach nicht archivwürdig
-des betreffenden Art. 21 Abs. 2
-Aktes
+des betreffenden Art. 21 Abs. 2 - 5
+Akts
+ab Abschluss
+Vernichtung nach nicht archivwürdig
+des betreffenden Art. 21 Abs. 2 - 5
+Akts
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+mit Tod des
+Vernichtung nach nicht archivwürdig
+Erblassers
+Art. 21 Abs. 2 - 5
 
-4
+5
 
 170.711-A1
-Gegenstand
 
-4.8
-
-Erbschaftsinventare
-
-4.9
-
-Kopie der Erbenbescheinigung
-Testamente und Erbverträge
-Testamentsbescheinigung
-Übrige Erbschaftsakten
-
-4.10
 4.11
 4.12
 4.13
-4.14
+
+Gegenstand
 
 Mindestaufbewahrungsfrist
-30 Jahre
-30 Jahre
-30 Jahre
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Testamentsbescheinigung
+Übrige Erbschaftsakten
+
 10 Jahre
+
+mit Tod des
+Erblassers
+mit Tod des
+Erblassers
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
 30 Jahre
+
+4.14
 
 Akten betreffend erblose 30 Jahre
 Verlassenschaften
@@ -1019,165 +1344,147 @@ Verschollenerklärung
 30 Jahre
 
 5.
+
+Stiftungen/verwaltete unselbständige Stiftungen (Legate)
+
 5.1
 
-Stiftungen
 Stiftungsurkunden und
 10 Jahre
 Reglemente mit allfälligen
 späteren Änderungen
 
 5.2
-6.
-6.1
 
 Übrige Stiftungsakten
+
+10 Jahre
+
+5.3
+
+Unterlagen/Auflagen zu
+verwalteten unselbständigen Stiftungen (Legaten) mit Zweckbestimmung
+
+10 Jahre
+
+6.
+
 Soziales
-Sozialhilfeakten
+
+6.1
+
+Sozialhilfe: allgemeines dauernd
+(nicht personenbezogene
+Unterlagen zu Grundsatzentscheiden, Präzedenzfällen, Leitlinien der
+Gemeinde usw.)
+Sozialhilfe: Falldossiers 10 Jahre
+(Art. 45 Abs. 1 des
+Sozialhilfegesetzes,
+SHG) 2
 
 6.2
 
+6.3
+
 Kontenblätter zu den
 Unterstützungsfällen
-Unterlagen zur Alimentenbevorschussung
-Unterlagen aus dem
-15 Jahre
-Asylwesen (Dokumentenmappen etc.)
-Schriftstücke im Zusam- dauernd
-menhang mit Grundpfandverschreibungen
-und Schuldbriefen
-Hoch- und Tiefbau, Vermessungswesen
-Pläne von gemeindeeidauernd je 1 Exempgenen Tiefbauten, nalar
-mentlich von Gemeindestrassen, Gewässerverbauungen, gemeindeeigenen Werkleitungen etc.
 
-6.3
+10 Jahre
+
 6.4
-6.5
 
-7.
-7.1
+Unterlagen zur Alimentenbevorschussung
+
+10 Jahre
 
 1
 2
 
-Beginn
-
-Vorgaben betr. BewertungsempVernichtung
-fehlung
-ab Abschluss
-Vernichtung nach nicht archivwürdig
-des betreffenden Art. 21 Abs. 2
-Aktes
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-mit Tod des
-Vernichtung nach nicht archivwürdig
-Erblassers
-Art. 21 Abs. 2
-mit Tod des
-Vernichtung nach
-Erblassers
-Art. 21 Abs. 2
-mit Tod des
-Vernichtung nach nicht archivwürdig
-Erblassers
-Art. 21 Abs. 2
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
 mit Datum der
-archivwürdig
 Erklärung
+
 ab Aufhebung
 der Stiftung
 gemäss Art. 88
 f. des schweiz.
-Zivilgesetzbuches, ZGB )1
+Zivilgesetzbuches, ZGB 1
 
-10 Jahre
-15 Jahre (Art. 45 Abs. ab Einstellung
-1 des Sozialhilfege- der Sozialhilfeleistungen oder
-setzes, SHG)2
-ab Wegzug des
-Sozialhilfeempfangenden
-10 Jahre
-ab Datierung
-des Beleges
-20 Jahre
+ab Zweckerfüllung
 
-archivwürdig
+Bewertungsempfehlung
 
-nicht archivwürdig
-Vernichtung nach teilweise archivArt. 21 Abs. 2
-würdig
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
 
 Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-Vernichtung nach teilweise archivArt. 21 Abs. 2
-würdig
-Vernichtung nach teilweise archivArt. 21 Abs. 2
-würdig (Verfahren)
-archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
 
 archivwürdig
+
+ab Einstellung
+Vernichtung nach teilweise archivder Sozialhilfe- Art. 21 Abs. 2 - 5 würdig
+leistungen oder
+ab Wegzug des
+Sozialhilfeempfangenden
+Vernichtung nach nicht archivwürdig
+ab Abschluss
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+ab Fallabschluss Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
 
 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 (ZGB); SR 210.
-Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG); BSG 860.1
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG); BSG 860.1.
 
-5
+6
 
 170.711-A1
 Gegenstand
 
-7.2
+6.5
 
-7.3
+6.6
 
-7.4
-7.5
-7.6
-7.7
-7.8
-
-7.9
+6.7
 
 1
 
 Mindestaufbewahrungsfrist
 
-Andere Akten betreffend
-gemeindeeigene Hochund Tiefbauten
-Akten von besonders
-dauernd
-wichtigen Bauten (Gemeindehäuser, Schulhäuser, Strassen, Brücken, Wasserversorgungen, Kanalisation u. dgl.)
-dauernd
-Wasserbaupolizeiliche
-Bewilligungen, Unterlagen von Prozess- und
-Beschwerdeverfahren bei
-Hoch- und Tiefbauten
-und im Vermessungswesen, Wasserbaupläne,
-Reglemente und dergleichen
-Übrige Akten
-10 bis 30 Jahre
-Zonenpläne, Überbaudauernd je 1 Exempungspläne, Gestaltungs- lar
-pläne, Sonderbauvorschriften, technischer
-Bericht zu den Ortsplanungen
-Grundeigentümerbeidauernd
-tragskontrollen und pläne
-Vermessungswerke
-dauernd
-Kanalisationspläne und - dauernd
-kataster
-Kontrolle über Kanalisati- dauernd
-onsanschlussgebühren
-Genereller Entwässedauernd (Art. 9 des
-rungsplan
-kantonalen Gewässerschutzgesetzes,
-KGSchG)1
-Baubewilligungsakten
-dauernd
-inklusive Plangenehmigungsverfahren (Einsprachen) und weitere Verwaltungsverfahren
-Baubewilligungskontrol- dauernd
-len und zugehörige Akten
+Unterlagen aus dem
+10 Jahre
+Asylwesen (nicht personenbezogene Unterlagen
+zu Grundsatzentscheiden, Präzedenzfällen,
+Leitlinien, Konzepte,
+Vermietungen Räumlichkeiten an Kanton, Verfahrensunterlagen, usw.)
+Unterlagen zur Integrati- 10 Jahre
+on der ausländischen
+(Art. 34 Abs. 2 Bst. a
+Bevölkerung (z. B. Unter- des Ausländergesetlagen aus dem obligatori- zes [AuG] 2)
+schen Erstinformation
+gemäss Art. 5 des Integrationsgesetzes [IntG] 1,
+Dokumentation betr.
+Weiterleitung an die
+Ansprechstellen für Integration)
+Bei den Ansprechstellen
+für Integration: Unterlagen aus Integrationsbegleitungen gemäss Art. 7
+ff. IntG)
+Unterlagen und Doku5 Jahre
+mente aus der offenen
+(Art. 32 Abs. 2 und 3
+Kinder- und Jugendarbeit des Gesetzes über
+mit kantonaler Mitfinanden Finanz- und
+zierung (dokumentierte
+Lastenausgleich,
+Vorfälle, Handlungen
+FILAG) 3
+usw., soweit diese keiner
+andern Stelle weitergeleitet wurden, wie an z. B.
+Kindes- und Erwachsenenschutzbehörde, Disziplinarbehörden der
+Schule, Erziehungsberatung, Jugendgericht,
+kantonale Sozialamt
+Abteilung Familie)
 
 Beginn
 
@@ -1186,78 +1493,281 @@ Vernichtung
 
 Bewertungsempfehlung
 
-archivwürdig
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
 
-archivwürdig
+ab Erstinforma- Vernichtung nach nicht archivwürdig
+tion resp. Ende Art. 21 Abs. 2 – 5
+der Integrationsbegleitung
 
-archivwürdig
-archivwürdig
-archivwürdig
-archivwürdig
-archivwürdig
+ab Ende eines
+Vorfalls resp.
+einer Beratung
 
-archivwürdig
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
 
-Kantonales Gewässerschutzgesetz vom 11. November 1996 (KGSchG); BSG 821.0.
+Gesetz vom 25. März 2013 über die Integration der ausländischen Bevölkerung (Integrationsgesetz, IntG); BSG 124.1.
+2
+Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (Ausländergesetz, AuG); SR 142.20.
+3
+Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG); BSG 631.1.
 
-6
+7
 
 170.711-A1
 Gegenstand
 
-Mindestaufbewah- Beginn
-rungsfrist
-3 Jahre nach Abschluss des Verfahrens (Art. 38 der
-Verordnung über das
-öffentliche Beschaffungswesen, ÖBV)1
+6.8
 
-Vorgaben betr. BewertungsempVernichtung
-fehlung
-Vernichtung nach archivwürdig
-Art. 21 Abs. 2
-(Unterlagen der
-Anbieter)
+6.9
 
-15 Jahre
+6.10
 
-Vernichtung nach archivwürdig
-Art. 21 Abs. 2
-nicht archivwürdig
+Mindestaufbewahrungsfrist
+
+Unterlagen und Doku5 Jahre
+mente aus Frühförder(Art. 32 Abs. 2 und 3
+programmen mit kantona- FILAG)
+ler Mitfinanzierung (z. B.
+Programmunterlagen von
+schritt:weise)
+Unterlagen aus den
+5 Jahre
+Kindertagesstätten
+(Art. 32 Abs. 2 und 3
+FILAG)
+(Unterlagen für Tarifberechnungen für die subventionierten Plätze,
+Anmeldedossiers usw.)
+Unterlagen von Tagesel- 5 Jahre
+(Art. 32 Abs. 2 und 3
+tern (Unterlagen für
+FILAG)
+Tarifberechnungen für
+subventionierte Plätze,
+Anmeldedossiers usw.)
+
+7.
+
+Hoch- und Tiefbau/Vermessungswesen
+
+7.1
+
+dauernd
+Pläne von gemeindeeije 1 Exemplar
+genen Tiefbauten, namentlich von Gemeindestrassen, Gewässerverbauungen, gemeindeeigenen Werkleitungen
+usw.
+Andere Akten betreffend
+gemeindeeigene Hochund Tiefbauten:
+
+7.2
+
+a) Akten von besonders
+wichtigen Bauten (Gemeindehäuser, Schulhäuser, Strassen, Brücken, Wasserversorgungen, Kanalisation usw.)
+
+dauernd
+
+b) Wasserbaupolizeiliche dauernd
+Bewilligungen, Unterlagen von Prozess- und
+Beschwerdeverfahren bei
+Hoch- und Tiefbauten
+und im Vermessungswesen, Wasserbaupläne,
+Reglemente und dergleichen
+c) Übrige Akten
+
+10 bis 30 Jahre
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+ab Programmabschluss
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 – 5
+
+ab Austritt
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+ab Ende Zusammenarbeit
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+archivwürdig
+
+archivwürdig
+
+8
+
+170.711-A1
+Gegenstand
+
+7.3
+
+7.4
+
+7.5
+7.6
+
+7.7
+
+7.8
+
+7.9
 
 7.10
 
-Submissionsunterlagen
+7.11
 
 8.
+
+1
+2
+3
+
+Mindestaufbewahrungsfrist
+
+Behördenverbindliche
+dauernd
+und grundeigentümerver- je 1 Exemplar
+bindliche Richtpläne,
+Zonenpläne, Überbauungspläne, Gestaltungspläne, Sonderbauvorschriften, technischer
+Bericht zu den Ortsplanungen
+Grundeigentümerbeidauernd
+tragskontrollen und pläne
+Vermessungswerke
+dauernd
+Kanalisationspläne und – dauernd
+kataster, Wasserversorgungskataster
+Kontrolle über einmalige dauernd
+Kanalisationsanschlussgebühren und Wasserversorgungsanschlussgebühren
+Genereller Entwässedauernd
+rungsplan sowie generel- (Art. 9 des kantonalen
+le WasserversorgungsGewässerschutzgeplanung
+setzes, KGSchG) 1
+dauernd
+Baubewilligungsakten
+inklusive Plangenehmigungsverfahren (Einsprachen) und weitere Verwaltungsverfahren
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+
+Baubewilligungskontrollen und zugehörige Akten
+Submissionsunterlagen
+3 Jahre nach AbVernichtung nach archivwürdig
+schluss des VerfahArt. 21 Abs. 2 - 5
+rens
+(Unterlagen der
+Anbieter)
+(Art. 38 der Verordnung über das öffentliche Beschaffungswesen, ÖBV) 2
+Geobasisdaten in der
+gemäss Anhang 1
+gemäss Anhang gemäss Anhang gemäss Anhang 1
+Zuständigkeit der Geund 2 der kantonalen 1 und 2 KGeolV 1 und 2 KGeolV und 2 KGeolV
+meinden
+Geoinformationsverordnung (KGeolV) 3
+Bildungswesen
+
+Kantonales Gewässerschutzgesetz vom 11. November 1996 (KGSchG); BSG 821.0.
+Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV); BSG 731.21.
+Kantonale Geoinformationsverordnung vom 11. November 2015 (KGeolV); BSG 215.341.2.
+
+9
+
+170.711-A1
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
 8.1
 
-Bildungswesen
 Schülerdaten
+
+15 Jahre
+
+ab Schulaustritt
 
 8.2
 
+Auf jeder Stufe der
+Volksschule:
 Dokumentenmappe:
-15 Jahre
 Beurteilungsberichte,
 Schulein- und -austritte
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+8.3
+8.4
+
+8.5
+
+8.6
+
+15 Jahre
+ab Schulaustritt
+(Art. 13 Abs. 5 der
+Direktionsverordnung
+über die Beurteilung
+und Schullaufbahnentscheide in der
+1
+Volksschule, DVBS)
 Unterlagen des Übertritts bis zum Schulaustritt
 in die Sekundarstufe I
 Schulzahnpflegekarten
-10 Jahre
-und ärztliche Schülerkarten
-Unterlagen der Schulso- 10 Jahre
-zialarbeit (Dokumentenmappen, Schülerdaten
-etc.)
+15 Jahre
+ab Schulaustritt
+und ärztliche Schülerkarten (Gesundheitskarte)
+Unterlagen der Schulso- bis zum Schulaustritt
+zialarbeit (dokumentierte
+Vorfälle, Handlungen
+usw., soweit diese keiner
+andern Stelle weitergeleitet wurden, wie an z. B.
+Kindes- und Erwachsenenschutzbehörde, Disziplinarbehörden der
+Schule, Erziehungsberatung, Jugendgericht)
 Unterlagen aus den
-10 Jahre
-Kindertagesstätten (Gesuche, Belege, Dokumentenmappen, Kinderund Elterndaten etc.)
-Unterlagen und Doku10 Jahre
-mente aus der offenen
-Kinder- und Jugendarbeit
-(Dokumentenmappen,
-Kinder- und Elterndaten
-etc.)
+5 Jahre
+ab Austritt
+Tagesschulen (Unterla(Art. 32 Abs. 2 und 3
+gen für Gesuche, Eltern- FILAG)
+belege, Anmeldedossiers
+usw.)
+
+9.
+
 Polizeiwesen
+
+9.1
+
 Berichte und Personen- 5 Jahre
 daten, soweit nicht nachfolgend separat geregelt
 Aufträge polizeiliche
@@ -1266,112 +1776,196 @@ Vorführung
 Bussenverfügungen
 5 Jahre
 
-8.3
-8.4
-8.5
-
-8.6
-
-8.7
-
-9.
-9.1
 9.2
 9.3
-9.4
 
 1
-
-Gewerbekontrollen,
-Geschäfts-, und Marktkontrollen:
-a) sofern Ergebnis ohne 5 Jahre
-Mängel
-b) sofern verwaltungsAufbewahrung im
-rechtliche oder strafrecht- Rahmen des Verwalliche Massnahme aus
-tungs- oder StrafverErgebnis folgend
-fahrens
-
-ab Schulaustritt
-ab Schulaustritt
-
-ab Schulaustritt
-ab Schulaustritt
-
-ab Austritt
-
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-Vernichtung nach teilweise archivArt. 21 Abs. 2
-würdig (Achtung:
-sensible Personendaten!)
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-
-ab Ende der
-Vernichtung nach teilweise archivZusammenarbeit Art. 21 Abs. 2
-würdig
 
 ab Eintrag
 
 ab Erlass
 
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-nicht archivwürdig
+Bewertungsempfehlung
 
-Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV); BSG 731.21.
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
 
-7
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Direktionsverordnung vom 14. Mai 2013 über Beurteilung und Schullaufbahnentscheide in der
+Volksschule (DVBS); BSG 432.213.11.
+
+10
 
 170.711-A1
 Gegenstand
 
-9.5
+9.4
 
 9.6
 
-9.7
-9.8
-10.
-10.1
-10.2
-10.3
+Beginn
 
-11.
-11.1
-11.2
+Gewerbekontrollen,
+Geschäfts-, und Marktkontrollen:
+a) sofern Ergebnis ohne
+Mängel
 
-11.3
-
-11.4
-
-11.5
+9.5
 
 Mindestaufbewahrungsfrist
 
-Kontrollen über Gastgewerbe und Handel mit
-alkoholischen Getränken:
-a) Unterlagen über die
+Vorgaben betr.
+Vernichtung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
 5 Jahre
+
+b) sofern verwaltungsAufbewahrung im
+rechtliche oder strafrecht- Rahmen des Verwalliche Massnahme aus
+tungs- oder StrafverErgebnis folgend
+fahrens
+Kontrollen über Gastge- 5 Jahre
+werbe und Handel mit
+alkoholischen Getränken:
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+a) Unterlagen über die
 verantwortliche Person
+
+ab Ausscheiden
+der verantwortlichen Person
+
 b) Unterlagen über den
 Betrieb
 Trinkwasserkontrolle
+
+ab Schliessung
+des Betriebs
+10 Jahre
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
 a) Ergebnis der Kontrolluntersuchungen
+
+ab Gültigkeitsende
+
+9.7
+
 b) Verzeichnisse und
 andere Akten
 Bestattungskontrollen
 
-5 Jahre
-10 Jahre
-10 Jahre
 50 Jahre
+
+ab letztem Eintrag
+ab letztem Eintrag
+
+9.8
+
+Feuerschaukontrollen
+
+dauernd
+
+10.
+
+Militär/Zivilschutz/Katastrophenhilfe/wirtschaftliche Landesversorgung
+
+10.1
+
+Unterlagen betreffend
+dauernd
+Schiess- und Übungsplätze
+Schutzraumakten und dauernd
+pläne (Zivilschutz)
+dauernd
+Vorsorgliche Massnahmen auf dem Gebiet des
+Arbeitseinsatzes in der
+Landwirtschaft
+
+10.2
+10.3
+
+Bewertungsempfehlung
+
+11.
+
+Steuerwesen
+
+11.1
+
+Protokoll der amtlichen
+dauernd
+Bewertung der Grundstücke und Wasserkräfte
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+archivwürdig
+
+archivwürdig
+
+11
+
+170.711-A1
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+11.2
+
+Bezugskontrollen für die
+Liegenschaftssteuer
+
+11.3
+
+Bezugskontrollen für
+ausserordentliche Gemeindesteuern
+
+11.4
+
+10 Jahre
+(sofern die a.o. Gemeindesteuern über
+ein gemeindeeigenes
+Fakturierungssystem
+erhoben werden)
+10 Jahre
+(sofern die a.o. Gemeindesteuern über
+ein gemeindeeigenes
+Fakturierungssystem
+erhoben werden)
+10 Jahre
+
+Persönliche Meldungen
+und andere Mitteilungen
+der Steuerverwaltung an
+die Gemeinde, die nicht
+Dauerweisungen darstellen
+10 Jahre
+Siegelungskontrolle
+
+11.5
 
 Beginn
 
@@ -1380,127 +1974,107 @@ Vernichtung
 
 Bewertungsempfehlung
 
-ab Ausscheiden Vernichtung nach nicht archivwürdig
-der verantwortli- Art. 21 Abs. 2
-chen Person
-ab Schliessung
-nicht archivwürdig
-des Betriebes
-ab Gültigkeitsende
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
 ab letztem Eintrag
-ab letztem Eintrag
 
-nicht archivwürdig
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
 
-archivwürdig
-
-Feuerschaukontrollen
-dauernd
-archivwürdig
-Militär/Zivilschutz/Katastrophenhilfe / wirtschaftliche Landesversorgung
-Unterlagen betreffend
-dauernd
-archivwürdig
-Schiess- und Übungsplätze
-Schutzraumakten und dauernd
-archivwürdig
-pläne (Zivilschutz)
-Vorsorgliche Massnahdauernd
-archivwürdig
-men auf dem Gebiet des
-Arbeitseinsatzes in der
-Landwirtschaft
-Steuerwesen
-Protokoll der amtlichen
-dauernd
-archivwürdig
-Bewertung der Grundstücke und Wasserkräfte
-Bezugskontrollen für die 10 Jahre (sofern die
-Vernichtung nach nicht archivwürdig
-Liegenschaftssteuer
-a.o. GemeindesteuArt. 21 Abs. 2
-ern über ein gemeindeeigenes Fakturierungssystem erhoben
-werden)
-Bezugskontrollen für
-10 Jahre (sofern die
-Vernichtung nach nicht archivwürdig
-ausserordentliche Gea.o. GemeindesteuArt. 21 Abs. 2
-meindesteuern
-ern über ein gemeindeeigenes Fakturierungssystem erhoben
-werden)
-Persönliche Meldungen 10 Jahre
-Vernichtung nach nicht archivwürdig
-und andere Mitteilungen
-Art. 21 Abs. 2
-der Steuerverwaltung an
-die Gemeinde, die nicht
-Dauerweisungen darstellen
-Siegelungskontrolle
-10 Jahre
-ab letztem Ein- Vernichtung nach nicht archivwürdig
 (Siegelungsprotokoll wird
-trag
-Art. 21 Abs. 2
 dem Regierungsstatthalteramt übergeben und
 dort aufbewahrt)
+12.
 
-8
+Finanzverwaltung
+
+12.1
+
+Originale von eingebun- dauernd
+denen Jahresrechnungen
+mit allen Bestandteilen
+gemäss Art. 30 der Direktionsverordnung über den
+Finanzhaushalt der Gemeinden, FHDV 1
+Buchhaltungsunterlagen 10 Jahre
+Rechnungsbelege
+Kontenblätter
+Journal
+Inventarverzeichnisse
+Kassen-, Postcheck- und
+Bankbücher sowie andere Hilfsbücher
+Zahlungsanweisungen
+Einnahmekontrollen
+Bezugslisten
+
+12.2
+
+1
+
+archivwürdig
+
+Vernichtung nach nicht archivwürdig
+ab Abschluss
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+
+Direktionsverordnung vom 23. Februar 2005 über den Finanzhaushalt der Gemeinden (FHDV);
+BSG 170.511.
+
+12
 
 170.711-A1
 Gegenstand
-
-12.
-12.1
-
-12.2
 
 12.3
 
 Mindestaufbewahrungsfrist
 
-Finanzverwaltung
-Originale von eingebun- dauernd
-denen Gemeinderechnungen mit Inhaltsverzeichnis
-Vorbericht
-Übersicht über die Jahresrechnung
-Abschreibungstabelle
-Verpflichtungskreditkontrolle
-Tabelle der Nachkredite
-und der Kreditüberschreitungen
-Laufende Rechnung
-Investitionsrechnung
-Bestandesrechnung
-Bestätigungsbericht der
-Rechnungsprüfungskommission
-Protokollauszug betreffend den Beschluss der
-Jahresrechnung durch
-das zuständige Organ
-Für Einwohner- und
-Gemischte Gemeinden
-zusätzlich: Zusammenzug der Bestandesrechnung
-Finanzierungsausweis
-Tabelle über Finanzkennziffern
-Zusammenzug der Laufenden Rechnung nach
-Funktionen
-Artengliederung der
-Laufenden Rechnung
-und Artengliederung der
-Investitionsrechnung
-Buchhaltungsunterlagen 10 Jahre
-Belege
-Kontenblätter
-Rubrikenblätter
-Journal
-Inventarverzeichnisse
-und Hilfsbücher
-Kassen-, Postcheck- und
-Bankbücher sowie andere Hilfsbücher
-Rechnungsbelege
+Rechnungsbelege von
+20 Jahre
+mehrwertsteuerpflichtigen (Art. 70 Abs. 3 des
+Geschäften, die im ZuMehrwertsteuergesammenhang mit der
+setzes, MWSTG) 1
+Berechnung der Einlageentsteuerung und des
+Eigenverbrauchs von
+unbeweglichen Gegenständigen benötigt werden (z. B. von unbeweglichen Sachen [Immobilien], subventionierten
+Geschäften oder der
+Parkplatzbewirtschaftung)
+12.4 Allgemeine Rechnungs- 10 Jahre
+prüfungsunterlagen (Bestätigungsbericht des
+Rechnungsprüfungsorgans)
+12.5 Korrespondenzen betr.
 10 Jahre
-Einnahmekontrollen
-Bezugslisten
-Kollektivanweisungen
-Zinsrödel
+das Finanz- und Rechnungswesen (z. B. Korrespondenz mit dem
+AGR bei fehlendem
+Budget, Mitberichte,
+Mahnwesen, Briefverkehrs betr. Gebühren,
+Vernehmlassungen)
+12.6 Budget mit Vorbericht
+10 Jahre
+und Unterlagen
+12.7 Finanzplanung mit Vorbe- 10 Jahre
+richt und Unterlagen
+12.8 Versicherungspolicen
+bis Untergang der
+verbrieften Rechte
+(bis 10 Jahre nach
+Vertragsende)
+12.9 Forderungs- und Schuld- bis Untergang der
+titel
+verbrieften Rechte
+12.10 Schriftstücke im Zusam- dauernd
+menhang mit Grundpfandverschreibungen
+und Schuldbriefen
+13.
+
+1
 
 Beginn
 
@@ -1508,69 +2082,76 @@ Vorgaben betr.
 Vernichtung
 
 Bewertungsempfehlung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
 archivwürdig
 
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
+Personalakten
 
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
+Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG);
+SR 641.20.
 
-9
+13
 
 170.711-A1
 Gegenstand
 
-Mindestaufbewah- Beginn
-rungsfrist
-20 Jahre (Art. 58 des
-12.4 Rechnungsbelege von
-mehrwertsteuerpflichtigen Mehrwertsteuergesetzes, MWSTG)1
-Geschäften (beispielsweise von unbeweglichen
-Sachen [Immobilien],
-subventionierten Geschäften oder der Parkplatzbewirtschaftung etc.)
-12.5 Allgemeine Rechnungs- 10 Jahre
-prüfungsunterlagen (Bestätigungsbericht der
-Rechnungsprüfungskommission siehe oben)
-12.6 Korrespondenzen betr.
-10 Jahre
-das Finanz- und Rechnungswesen
-12.7 Akten Budget
-10 Jahre
-12.8 Akten Finanzplanung
-10 Jahre
-12.9 Versicherungspolicen
-bis Untergang der
-verbrieften Rechte
-12.10 Forderungs- und Schuld- bis Untergang der
-titel
-verbrieften Rechte
-13.
-Gemeindebetriebe
-soweit nicht durch die
-übrigen Ziffern geregelt
-Forstwesen
-Personendaten dürWasserversorgung
-fen ohne RechtsEnergieversorgung
-grundlage nicht aufAbwasseranlagen
-bewahrt werden
-Kehrichtverwertung
-Schlachthäuser
-Schwimmbäder
-Kabelfernsehen etc.
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+13.1
+
+Personalunterlagen,
+Personaldossiers usw.
+
+5 Jahre
+(Ausnahme: Ziffer
+13.2)
+
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 – 5
+
+13.2
+
+Dossiers von herausra10 Jahre
+genden Persönlichkeiten
+
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 – 5
+
 14.
 
-15.
-
-1
-
-Personalakten
-Personalunterlagen,
-Personaldossiers etc.
 AHV-Zweigstelle
 AHV/IV/EO/EL/FL-Akten
 
-5 Jahre
+15.
 
 nach Weisungen der
 Ausgleichskasse des
@@ -1578,61 +2159,66 @@ Kantons Bern, Kreisschreiben Nr. 74/14
 vom 30.9.2014 mit
 Anhang
 
-ab Ende des
-Dienstverhältnisses
-
-Vorgaben betr.
-Vernichtung
-
-Bewertungsempfehlung
-nicht archivwürdig
-
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
-nicht archivwürdig
-nicht archivwürdig
-nicht archivwürdig
-nicht archivwürdig
-
-archivwürdig oder
-teilweise archivwürdig
-
-Vernichtung nach nicht archivwürdig
-Art. 21 Abs. 2
 Vernichtung nach
-Art. 21 Abs. 2
+Art. 21 Abs. 2 - 5
 
-Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuerge-setz, MWSTG);
-SR 641.20.
-
-10
-
-170.711-A1
-Gegenstand
+Gemeindebetriebe (selbständige Gemeindeunternehmen/Anstalten)
+Vgl. die übrigen
+Rechtlich verselbständig- Vgl. die übrigen Ziffern dieses Anhanges Ziffern dieses
+te und mit eigener
+Anhanges
+Rechtspersönlichkeit
+ausgestattete Gemeindeunternehmen nach Art.
+65 GG sind selber archivpflichtig. Sie haben
+ein zentrales Archiv zu
+führen. Sie wenden Anhang 1 an.
+Mögliche Aufgabenbereiche in solcher Organisationsform sind z. B.:
+Forstwesen
+Wasserversorgung
+Energieversorgung
+Abwasseranlagen
+Kehrichtverwertung
+Schlachthäuser
+Schwimmbäder
+Kabelfernsehen
+Kulturinstitutionen
+Bibliotheken
 
 16.
 
-17.
+Bewertungsempfehlung
 
-18.
-
-Mindestaufbewahrungsfrist
 Gemeindeverbandsakten
 Für die Archivierung ist
 einzig der Gemeindeverband verpflichtet. Er hat
 ein zentrales Archiv zu
 führen.
-Regionalkonferenzakten
-Für die Archivierung ist
-einzig die Regionalkonferenz verpflichtet. Sie hat
-ein zentrales Archiv zu
-führen.
+
+Vernichtung nach archivwürdig oder
+Art. 21 Abs. 2 - 5 teilweise archivwürdig
+WICHTIG:
+Bei Aufhebung
+des Gemeindebetriebs oder bei
+Abgabe der
+übertragenen
+Aufgabe muss
+das Archiv der
+Gemeinde zur
+Übernahme
+angeboten werden.
+
+14
+
+170.711-A1
+Gegenstand
+
+17.
+
+Mindestaufbewahrungsfrist
+
 Amtliche Anzeigerakten
-Die Einwohnergemeinden dauernd (Art. 49g
-und gemischten Gemein- Abs. 3 GG)
+Die Einwohnergemeinden dauernd
+und gemischten Gemein- (Art. 49g Abs. 3 GG)
 den bezeichnen die
 Stellen, welche die amtlichen Teile der von ihnen
 bezeichneten amtlichen
@@ -1645,3 +2231,2189 @@ Vorgaben betr.
 Vernichtung
 
 Bewertungsempfehlung
+
+1
+
+170.711-A2
+
+Anhang 2 zu Artikel 6 Absatz 1
+(Stand 01.07.2016)
+
+Mindestaufbewahrungsfristen für die Burgergemeinden und
+burgerlichen Korporationen
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+1.
+
+Allgemeines
+
+1.1
+
+Ablagesystematik, Ardauernd
+chivpläne und Vernichtungsprotokolle gemäss
+Art. 21 Abs. 3
+Aufgehobene Reglemen- dauernd
+te
+Ausscheidungsverträge dauernd
+und zugehörige Akten
+Kauf- und Dienstbarkeits- dauernd
+verträge, andere wichtige
+Verträge
+Amtsübergaben (Proto10 Jahre
+kolle)
+Prozess- und Beschwer- solange Rechtswirdeakten
+kung belegbar sein
+muss und Verjährungsfrist läuft
+Protokolle der Burgerver- dauernd
+sammlung, des Burger(Art. 2 und 65 des
+parlaments resp. der
+Gemeindegesetzes,
+Legislativen der burgerli- GG) 1
+chen Korporationen, des
+Burgerrats sowie der
+Kommissionen
+
+1.2
+1.3
+1.4
+
+1.5
+1.6
+
+1.7
+
+1.8
+
+1
+2
+
+Protokolle der Organe
+sämtlicher öffentlichrechtlicher Körperschaften nach Art. 2 GG und
+der Anstalten nach Art.
+65 GG
+Organverzeichnis
+
+dauernd
+(Art. 7 der Gemeindeverordnung, GV) 2
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+archivwürdig
+
+archivwürdig
+archivwürdig
+archivwürdig
+
+ab Ausscheiden
+des Übergebers
+ab Rechtskraft
+des Entscheids
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+teilweise Vernich- teilweise archivtung nach Art. 21 würdig
+Abs. 2 - 5
+Berichtigung auf archivwürdig
+Gesuch hin nach
+Art. 14 Abs. 4
+(zulässig ist auch
+eine Ergänzung
+mit Zusatz oder
+Anonymisierung
+auf Gesuch hin)
+
+laufendes
+Register
+
+Gemeindegesetz vom 16. März 1998 (GG); BSG 170.11.
+Gemeindeverordnung vom 16. Dezember 1998 (GV); BSG 170.111.
+
+archivwürdig
+
+2
+
+170.711-A2
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+2.
+
+Abstimmungen und Wahlen
+
+2.1
+
+Abstimmungs- und
+Wahlprotokolle von
+Abstimmungen und
+Wahlen der Burgergemeinde resp. burgerlichen Korporation
+Übriges Stimmmaterial
+von Abstimmungen und
+Wahlen
+
+2.2
+
+2.3
+
+dauernd
+
+bis zur amtlichen
+Feststellung des
+Ergebnisses
+(Art. 18 der Verordnung über die politischen Rechte, PRV) 1
+Unterschriftenbogen von bis zur Rechtskraft
+Initiativen und Referendes Entscheids über
+den der Burgergemeinde das Zustandekomresp. burgerlichen Korpo- men
+ration
+
+3.
+
+Burgerkontrolle/Burgerrodel
+
+3.1
+
+Burgerrodel, die Daten ab dauernd
+31. Dezember 1928
+enthalten
+(Ablieferung an das
+Zivilstandsamt ist möglich; für diesen Fall:
+Aufbewahrung des
+Übergabeprotokolls)
+
+dauernd
+
+3.2
+
+Einburgerungsakten
+
+50 Jahre
+(Art. 19 Abs. 2 der
+Verordnung über das
+Einbürgerungsverfahren, EbüV) 2
+
+4.
+
+Vormundschafts- und Erbschaftssachen
+
+1
+2
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+archivwürdig
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+WICHTIG:
+archivwürdig
+Bürgerregister,
+die Daten vor
+dem 1. Januar
+1929 enthalten
+und von der
+Gemeinde nicht
+mehr nachgeführt
+werden, sind dem
+Zivilstandsamt
+abzuliefern.
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+Verordnung vom 4. September 2013 über die politischen Rechte (PRV); BSG 141.112.
+Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung,
+EbüV); BSG 121.111.
+
+3
+
+170.711-A2
+Gegenstand
+
+4.1
+
+4.2
+
+4.3
+
+4.4
+
+4.5
+4.6
+
+4.7
+
+4.8
+4.9
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+Unterlagen aus bis am
+VormundschaftsunVormundschaft
+31. Dezember 2012
+terlagen: dauernd
+nach altem Recht:
+abgeschlossenen vorarchivwürdig
+mundschaftlichen Massnahmen wie Vormundschafts-, BeistandVernichtung nach Beistandschaft und
+Beistandschafts- und ab Erlöschen
+schafts-, BeiratschaftsBeiratschaftsunterla- der Massnahme Art. 21 Abs. 2 - 5 Beiratschaft nach
+rechnungen, Berichte,
+gen:30 Jahre
+altem Recht:
+Korrespondenzen, Proteilweise archivzess- und andere Akten
+würdig
+betr. Vormund-, Beistandund Beiratschaften
+ab Abschluss der
+(Vorbehalten bleiben
+Jahresrechnung des
+Rechnungsbelege;
+Aufbewahrung nach Ziffer betreffenden Rechnungsjahrs
+8.2)
+30 Jahre
+Unterlagen aus bis am
+31. Dezember 2012
+abgeschlossenen Vormundschaftskontrollen
+Vogtsrodel, Pflegekinderkontrollen, vormundschaftliche Wertschriftenkontrollen
+Unterlagen aus bis am
+dauernd
+31. Dezember 2012
+abgeschlossenen Kindesschutzmassnahmen
+Unterhaltsverträge,
+30 Jahre
+Unterlagen betr. elterliche
+Sorge
+Adoptionsakten
+dauernd
+Vaterschaftsakten, soweit dauernd
+diese zum Beweis der
+Rechtsstellung zwingend Vorbehalt: nicht mehr
+benötigte Personensind
+daten von Dritten
+
+Erbschaftsinventare
+30 Jahre
+(wenn Testamente
+vorliegen, dann auch die
+Inventare)
+Testamente und Erbver- 30 Jahre
+träge
+Verschollenerklärung
+30 Jahre
+
+ab Erlöschen
+des Verhältnisses
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+Ausnahme: in
+noch aktuellen
+Rodeln: Vernichtung nur auf
+Gesuch hin
+archivwürdig
+
+ab Abschluss
+Vertrag resp.
+Unterhaltsregelung
+
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+
+archivwürdig
+archivwürdig
+nicht mehr
+benötigte Personendaten von
+Dritten: vernichten nach Art. 21
+Abs. 2 - 5
+ab Abschluss
+Vernichtung nach nicht archivwürdig
+des betreffenden Art. 21 Abs. 2 - 5
+Akts
+mit Tod des
+Erblassers
+mit Datum der
+Erklärung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+4
+
+170.711-A2
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+5.
+
+Stiftungen/verwaltete unselbständige Stiftungen (Legate)
+
+5.1
+
+Stiftungsurkunden und
+10 Jahre
+Reglemente mit allfälligen
+späteren Änderungen
+
+5.2
+
+Übrige Stiftungsakten
+
+10 Jahre
+
+5.3
+
+Unterlagen/Auflagen zu
+verwalteten unselbständigen Stiftungen (Legaten) mit Zweckbestimmung
+
+10 Jahre
+
+6.
+
+Soziales
+
+6.1
+
+Sozialhilfe, allgemeines dauernd
+(nicht personenbezogene
+Unterlagen zu Grundsatzentscheiden, Präzedenzfällen, Leitlinien
+usw.)
+Sozialhilfe: Falldossiers 10 Jahre
+(Art. 45 Abs. 1 des
+Sozialhilfegesetzes,
+SHG) 2
+
+6.2
+
+6.3
+
+Kontenblätter zu den
+Unterstützungsfällen
+
+10 Jahre
+
+6.4
+
+Unterlagen zur Alimentenbevorschussung
+
+10 Jahre
+
+7.
+
+Hoch- und Tiefbau/Vermessungswesen
+
+7.1
+
+Pläne von eigenen
+Tiefbauten, z. B. von
+Burgergemeinde- resp.
+Korporationsstrassen,
+Gewässerverbauungen,
+eigenen Werkleitungen
+usw.
+
+1
+2
+
+dauernd
+je 1 Exemplar
+
+ab Aufhebung
+der Stiftung
+gemäss Art. 88
+f. des schweiz.
+Zivilgesetzbuches, ZGB 1
+
+ab Zweckerfüllung
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+archivwürdig
+
+ab Einstellung
+Vernichtung nach teilweise archivder Sozialhilfe- Art. 21 Abs. 2 - 5 würdig
+leistungen oder
+ab Wegzug des
+Sozialhilfeempfangenden
+Vernichtung nach nicht archivwürdig
+ab Abschluss
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+ab Fallabschluss Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+
+archivwürdig
+
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 (ZGB); SR 210.
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG); BSG 860.1.
+
+5
+
+170.711-A2
+Gegenstand
+
+7.2
+
+Mindestaufbewahrungsfrist
+
+andere Akten betreffend
+eigene Hoch- und Tiefbauten:
+a) Akten von besonders
+wichtigen Bauten (Burgergemeinde- resp.
+Korporationshäuser,
+Schulhäuser, Strassen,
+Brücken, Wasserversorgungen, Kanalisation
+usw.)
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+archivwürdig
+
+dauernd
+
+b) Wasserbaupolizeiliche dauernd
+Bewilligungen, Unterlagen von Prozess- und
+Beschwerdeverfahren bei
+Hoch- und Tiefbauten
+und im Vermessungswesen, Wasserbaupläne,
+Reglemente und dergleichen
+
+7.3
+
+c) Übrige Akten
+Submissionsunterlagen
+
+10 bis 30 Jahre
+3 Jahre nach AbVernichtung nach archivwürdig
+schluss des VerfahArt. 21 Abs. 2 - 5
+rens
+(Unterlagen der
+Anbieter)
+(Art. 38 der Verordnung über das öffentliche Beschaffungs1
+wesen, ÖBV)
+gemäss Anhang gemäss Anhang gemäss Anhang 1
+gemäss Anhang 1
+und 2 der kantonalen 1 und 2 KGeolV 1 und 2 KGeolV und 2 KGeolV
+Geoinformationsverordnung (KGeolV) 2
+
+7.4
+
+Geobasisdaten in der
+Zuständigkeit der Gemeinden
+
+8.
+
+Finanzverwaltung
+
+8.1
+
+Originale von eingebun- dauernd
+denen Jahresrechnungen
+mit allen Bestandteilen
+gemäss Art. 30 der
+Direktionsverordnung
+über den Finanzhaushalt
+der Gemeinden, FHDV 3
+
+1
+
+archivwürdig
+
+Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV); BSG 731.21.
+Kantonale Geoinformationsverordnung vom 11. November 2015 (KGeolV); BSG 215.341.2.
+3
+Direktionsverordnung vom 23. Februar 2005 über den Finanzhaushalt der Gemeinden (FHDV);
+BSG 170.511.
+2
+
+6
+
+170.711-A2
+Gegenstand
+
+8.2
+
+8.3
+8.4
+
+8.5
+
+8.6
+
+8.7
+8.8
+8.9
+
+1
+
+Mindestaufbewahrungsfrist
+
+Buchhaltungsunterlagen 10 Jahre
+Rechnungsbelege
+Kontenblätter
+Journal
+Inventarverzeichnisse
+Kassen-, Postcheck- und
+Bankbücher sowie andere Hilfsbücher
+Zahlungsanweisungen
+Einnahmekontrollen
+Bezugslisten
+Zinsrödel
+dauernd
+Rechnungsbelege von
+20 Jahre
+mehrwertsteuerpflichtigen (Art. 70 Abs. 3 des
+Geschäften, die im
+MehrwertsteuergeZusammenhang mit der setzes, MWSTG) 1
+Berechnung der Einlageentsteuerung und des
+Eigenverbrauchs von
+unbeweglichen Gegenständigen benötigt werden (z. B. von unbeweglichen Sachen [Immobilien], subventionierten
+Geschäften oder der
+Parkplatzbewirtschaftung)
+allgemeine Rechnungs- 10 Jahre
+prüfungsunterlagen
+(Bestätigungsbericht des
+Rechnungsprüfungsorgans)
+Korrespondenzen betr.
+10 Jahre
+das Finanz- und Rechnungswesen (z. B.
+Korrespondenz mit dem
+AGR bei fehlendem
+Budget, Mitberichte,
+Mahnwesen, Briefverkehrs betr. Gebühren,
+Vernehmlassungen)
+Budget mit Vorbericht
+10 Jahre
+und Unterlagen
+Finanzplanung mit Vorbe- 10 Jahre
+richt und Unterlagen
+Versicherungspolicen
+bis Untergang der
+verbrieften Rechte
+(bis 10 Jahre nach
+Vertragsende)
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+ab Abschluss
+Vernichtung nach nicht archivwürdig
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+
+archivwürdig
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG);
+SR 641.20.
+
+7
+
+170.711-A2
+Gegenstand
+
+8.10
+8.11
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Forderungs- und Schuld- bis Untergang der
+titel
+verbrieften Rechte
+Schriftstücke im Zusam- dauernd
+menhang mit Grundpfandverschreibungen
+und Schuldbriefen
+
+Vorgaben betr.
+Vernichtung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+archivwürdig
+
+9.
+
+Personalakten
+
+9.1
+
+Personalunterlagen,
+Personaldossiers usw.
+
+9.2
+
+Dossiers von herausra10 Jahre
+genden Persönlichkeiten
+
+10.
+
+Gemeindebetriebe (selbständige Gemeindeunternehmen/Anstalten)
+
+5 Jahre
+(Ausnahme: Ziffer
+9.2)
+
+Rechtlich verselbständig- Vgl. Anhang 1
+te und mit eigener
+Rechtspersönlichkeit
+ausgestattete Burgergemeindeunternehmen
+nach Art. 65 GG sind
+selber archivpflichtig. Sie
+haben ein zentrales
+Archiv zu führen. Sie
+wenden Anhang 1 an.
+Mögliche Aufgabenbereiche in solcher Organisationsform sind z. B.:
+Forstwesen
+Wasserversorgung
+Energieversorgung
+Abwasseranlagen
+Kehrichtverwertung
+Schwimmbäder
+Kulturinstitutionen
+Bibliotheken
+11.
+
+Gemeindeverbandsakten
+Für die Archivierung ist
+einzig der Gemeindeverband verpflichtet. Er hat
+ein zentrales Archiv zu
+führen.
+
+Bewertungsempfehlung
+
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 – 5
+
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 – 5
+
+Vgl. Anhang 1
+
+Vernichtung nach archivwürdig oder
+Art. 21 Abs. 2 - 5 teilweise archivwürdig
+WICHTIG:
+Bei Aufhebung
+des Burgergemeindebetriebs
+oder bei Abgabe
+der übertragenen
+Aufgabe muss
+das Archiv der
+Burgergemeinde
+zur Übernahme
+angeboten
+werden.
+
+1
+
+170.711-A3
+
+Anhang 3 zu Artikel 6 Absatz 1
+(Stand 01.07.2016)
+
+Mindestaufbewahrungsfristen für die Kirchgemeinden und
+Gesamtkirchgemeinden der Landeskirchen
+Grundsätzliches:
+-
+
+-
+
+Die Archivierung von pfarreilichen Dokumenten der römischkatholischen Kirchgemeinden und Gesamtkirchgemeinden richtet sich
+nach den Vorgaben des Bistums Basel, resp. nach den Vorgaben des
+Bischöflichen Ordinariats.
+Die Archivierung von innerkirchlichen Dokumenten der evangelischreformierten Kirchgemeinden und Gesamtkirchgemeinden richtet sich
+nach den Vorgaben der Reformierten Kirchen Bern-Jura-Solothurn,
+resp. nach den Weisungen des Synodalrates.
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+1.
+
+Dokumente vor 1900 und Unterlagen zur Geschichte der Kirchgemeinde/Gesamtkirchgemeinde
+
+1.1
+
+Handschriftliche Unterla- dauernd
+gen und Dokumente,
+entstanden vor 1900
+(z. B. Chorgerichtsmanuale, Urkunden und Verträge, Urbare, Liturgien,
+Messbücher) sowie
+Unterlagen über Herkunft, Untersuchung,
+Restauration der Handschriften und Faksimiles
+dauernd
+Gedruckte Dokumente
+vor 1850 (z. B. Bibeln,
+Liturgien, Gesangbücher)
+sowie Unterlagen über
+Herkunft, Untersuchung,
+Restauration der Drucke
+und Faksimiles
+Archäologische Unterla- dauernd
+gen
+
+1.2
+
+1.3
+
+archivwürdig
+Vgl. ergänzend
+Weisungen der
+Landeskirche
+
+archivwürdig
+Vgl. ergänzend
+Weisungen der
+Landeskirche
+
+archivwürdig
+
+2
+
+170.711-A3
+Gegenstand
+
+1.4
+
+1.5
+
+1.6
+
+1.7
+
+1.8
+
+Andere historische
+dauernd
+Unterlagen, Pläne zu
+Anlagen wie Kirche,
+Kapelle, Kirchgemeindehaus, Pfarrhaus, Gedenkund Kultstätten
+Unterlagen zur Entstedauernd
+hung oder Veränderungen der Kirchgemeinde,
+Gesamtkirchgemeinde
+oder Pfarrei
+Unterlagen zu und über dauernd
+kirchliche Kulturgüter,
+Kostbarkeiten und Kunstgegenstände
+Unterlagen zum Patrozi- 10 Jahre
+nium, zu Persönlichkeiten
+überregionaler Bedeutung aus Geistlichkeit und
+Gemeindeleitung der
+Kirchgemeinde/Gesamtkirchgemeinde
+Unterlagen zu wichtigen dauernd
+Ereignissen, Jubiläen,
+Stiftungen mit Anteil der
+Kirchgemeide/Gesamtkirchgemeinde, Presseechos usw. Publikationen
+über die Kirchgemeinde/Gesamtkirchgemeinde
+
+2.
+
+Allgemeines
+
+2.1
+
+Ablagesystematik, Archivpläne aktuell und
+Vernichtungsprotokolle
+gemäss Art. 21 Abs. 3
+Inventar über Kunstgegenstände (Fenster,
+Wandbemalungen,
+Glocken, Kirchturmuhr,
+Orgel, Chorgestühl,
+Reliquien, Kostbarkeiten
+usw.) und andere Gegenstände
+Aufgehobene Reglemente
+Ausscheidungsverträge
+und zugehörige Akten
+
+2.2
+
+2.3
+2.4
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+archivwürdig
+
+dauernd
+
+archivwürdig
+
+dauernd
+
+archivwürdig
+Vgl. ergänzend
+Weisungen der
+Landeskirche
+
+dauernd
+
+archivwürdig
+
+dauernd
+
+archivwürdig
+
+3
+
+170.711-A3
+Gegenstand
+
+2.5
+
+2.6
+2.7
+
+2.8
+2.9
+
+2.10
+
+2.11
+
+1
+2
+
+Mindestaufbewahrungsfrist
+
+Kauf- und Dienstbarkeits- dauernd
+verträge, andere wichtige
+Verträge (z. B. über
+technische, administrative Dienstleistungen über
+Zusammenarbeit oder
+Auslagerung, Leistungsvereinbarungen, soweit
+sie nicht in ein Objektdossier gehören)
+Amtsübergaben (Proto10 Jahre
+kolle)
+Prozess- und Beschwer- solange Rechtswirdeakten
+kung belegbar sein
+muss und Verjährungsfrist läuft
+Verwaltungsberichte
+dauernd
+(soweit vorhanden)
+Protokolle der Kirchgedauernd
+meindeversammlung, der
+Parlamente der Kirchge- (nur Protokolle von
+meinden und Gesamt„Organen“
+kirchgemeinden, der
+Art. 2 und 65 des
+Exekutiven der Kirchge- Gemeindegesetzes,
+meinden und GesamtGG ) 1
+kirchgemeinden sowie
+der Kommissionen
+Protokolle der Organe
+sämtlicher öffentlichrechtlicher Körperschaften nach Art. 2 GG und
+der Anstalten nach Art.
+65 GG
+Organverzeichnis (Namensliste und Amtszeit)
+
+dauernd
+(Art. 7 der Gemeindeverordnung, GV) 2
+Verzeichnis der leitenden dauernd
+Funktionen und Kirchenämter (Namensliste und
+Amtszeit)
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+archivwürdig
+
+ab Ausscheiden
+des Übergebers
+ab Rechtskraft
+des Entscheids
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+
+archivwürdig
+Berichtigung auf archivwürdig
+Gesuch hin nach
+Art. 14 Abs. 4
+(zulässig ist auch
+eine Ergänzung
+mit Zusatz oder
+Anonymisierung
+auf Gesuch hin)
+
+laufendes
+Register
+
+Gemeindegesetz vom 16. März 1998 (GG); BSG 170.11.
+Gemeindeverordnung vom 16. Dezember 1998 (GV); BSG 170.111.
+
+archivwürdig
+
+archivwürdig
+
+4
+
+170.711-A3
+
+2.12
+
+2.13
+
+2.14
+
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Verzeichnis der Abgeordneten und Vertretungen in übergeordneten
+oder assoziierten oder
+unterstützten Gremien,
+Stiftungen, Vereinigungen, Organisationen (z.
+B. Synode, Kommission,
+Bezirk)
+Unterlagen übergeordneter kirchlicher Instanzen
+(z. B. auch regionale
+Einheiten wie Bezirke):
+Jahrzehntbericht, Tätigkeitsberichte, Protokolle,
+Empfehlungen, Weisungen, Hirtenbriefe usw.
+Offizielle kirchliche
+Publikationsorgane (z. B.
+Kreisschreiben der
+Reformierten Kirchen
+Bern-Jura-Solothurn,
+Pfarrblatt)
+
+10 Jahre
+
+Mit Beendigung Vernichtung nach nicht archivwürdig
+der Mandate
+Art. 21 Abs. 2 - 5
+
+gemäss Weisungen
+der Landeskirche
+
+dauernd
+
+Abstimmungen und Wahlen
+
+3.1
+
+Abstimmungs- und
+dauernd
+Wahlprotokolle in Angelegenheiten der Kirchgemeinde/Gesamtkirchgemeinde
+Abstimmungs- und
+bis zur amtlichen
+Wahlprotokolle in Ange- Feststellung der
+legenheiten der Landes- Ergebnisse
+kirche
+gemäss Art. 18 Abs.
+3 der Verordnung
+über die politischen
+Rechte, PRV 1
+
+3.3
+
+1
+
+Bewertungsempfehlung
+
+Vernichtung nach Vgl. ergänzend
+Art. 21 Abs. 2 - 5 Weisungen der
+Landeskirche
+
+archivwürdig
+
+gemäss Weisungen
+der Landeskirche
+
+3.
+
+3.2
+
+Vorgaben betr.
+Vernichtung
+
+ergänzend gemäss
+Weisungen der
+Landeskirche
+Unterschriftenbogen von bis zur Rechtskraft
+des Entscheids über
+Initiativen und Referenden in den Kirchgemein- das Zustandekomden/Gesamtkirchgemeind men
+en
+
+archivwürdig
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Verordnung vom 4. September 2013 über die politischen Rechte (PRV); BSG 141.112.
+
+5
+
+170.711-A3
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+4.
+
+Mitgliederkontrolle/Stimmregister/Kirchenrodel
+
+4.1
+
+Mitgliedschaftsverzeich- dauernd
+nis (soweit dieses nicht
+von der politischen
+Gemeinde geführt wird,
+vgl. Art. 4 der Verordnung
+über die Entschädigung
+der Gemeinen für die
+Registerführung im
+Kirchenwesen 1), mit
+Kriterien zur Ermittlung
+der Stimm- und Wahlberechtigung und/oder
+separates Stimmrechtsregister
+Unterlagen zum Eintritt
+dauernd
+und Austritt
+dauernd
+Kirchenbücher ab 1.
+Januar 1876, Rodel,
+Vgl. ergänzend
+Register über Taufen,
+Weisungen der
+Firmung, Konfirmation,
+Trauungen, Bestattungen Landeskirche
+usw.
+
+4.2
+4.3
+
+archivwürdig
+archivwürdig
+Kirchenbücher
+bis 31. Dezember
+1875 sind dem
+Staatsarchiv zu
+übergeben
+(Motion Meinen
+1979)
+
+Stiftungen/verwaltete unselbständige Stiftungen (Legate)
+
+5.1
+
+10 Jahre
+Stiftungsurkunden und
+Reglemente mit allfälligen
+späteren Änderungen zu
+eigenen Stiftungen und
+Stiftungen mit Beteiligung
+der Kirchgemeinde,
+Jahresberichte
+Übrige Stiftungsakten
+10 Jahre
+
+ab Aufhebung
+der Stiftung
+gemäss Art. 88
+f. des schweiz.
+Zivilgesetzbuches, ZGB 2
+
+5.3
+
+Unterlagen/Auflagen zu
+verwalteten unselbständigen Stiftungen (Legaten) mit Zweckbestimmung
+
+ab Zweckerfüllung
+
+6.
+
+Soziales/Diakonie
+
+1
+
+2
+
+10 Jahre
+
+Bewertungsempfehlung
+
+archivwürdig
+
+5.
+
+5.2
+
+Vorgaben betr.
+Vernichtung
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+Verordnung vom 19. Oktober 1994 über die Entschädigung der Gemeinden für die Registerführung im Kirchenwesen; BSG 415.11.
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 (ZGB); SR 210.
+
+6
+
+170.711-A3
+Gegenstand
+
+6.1
+
+6.2
+
+Mindestaufbewahrungsfrist
+
+Sozialhilfe: Falldossiers
+
+10 Jahre
+(Art. 45 Abs. 1 des
+(Unterlagen zu Sozialbe- Sozialhilfegesetzes,
+ratungen und finanziellen SHG) 1
+Unterstützungen, auch
+wenn diese durch einen
+Fonds oder ein gemeindeeigenes Hilfswerk
+finanziert werden, sowie
+Unterlagen über geleistete Sicherheiten für Rückzahlungen)
+Kontenblätter zu den
+10 Jahre
+Unterstützungsfällen
+
+6.3
+
+Diakonie
+gemäss Weisungen
+Betreuung, Begleitung,
+der Landeskirche
+Altersarbeit, gesellschaftliche Integration, Hilfswerke
+
+7.
+
+Hoch- und Tiefbau/Vermessungswesen
+
+7.1
+
+Objektdossier der Immo- dauernd
+bilien: grundlegende
+Unterlagen und Pläne
+sowie Nachführungs/Revisionspläne nach
+Umbauten und Sanierungen
+Pläne und Unterlagen (z. dauernd
+B. Werkverträge) zu
+eigenen Hoch- und
+Verträge: 25 Jahre
+Tiefbauten, Nachführungspläne, Unterlagen
+über Sanierungen und
+Investitionen in Bauten
+
+7.2
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+ab Einstellung
+Vernichtung nach nicht archivwürdig
+der Sozialhilfe- Art. 21 Abs. 2 - 5
+leistungen oder
+ab Wegzug des
+Sozialhilfeempfangenden
+
+ab Abschluss
+Vernichtung nach nicht archivwürdig
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vorbehalten bleiben anderslautende Weisungen der
+Landeskirche
+
+archivwürdig
+
+ab Bauende
+
+archivwürdig
+
+Baubewilligungsakten zu dauernd
+eigenen Anlagen inkl.
+Verfahrenskosten und
+Entscheide sind im
+Baudossier abzulegen
+
+1
+
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG); BSG 860.1.
+
+7
+
+7.3
+
+7.4
+
+7.5
+
+170.711-A3
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+Bedeutende Bauabrechnungen, Sanierungsabrechnungen, Abrechnungen über nachträgliche
+Investitionen (dem Baudossier anfügen)
+Submissionsunterlagen
+zu eigenen Anlagen und
+Beschaffungen
+
+dauernd
+
+ab Rechnungsgenehmigung
+
+8.1
+
+Schülerdaten zum Be15 Jahre
+such des kirchlichen
+Unterrichts
+Unterlagen und Doku5 Jahre
+mente aus der offenen
+Kinder- und Jugendarbeit
+(Kinder- und Elterndaten
+usw.)
+Unterlagen zum Gemein- Zum aktuellen Gedeleben, zu kulturellen
+brauch
+Veranstaltungen, Erwachsenenbildung
+
+9.
+
+archivwürdig
+
+3 Jahre nach AbVernichtung nach archivwürdig
+schluss des VerfahArt. 21 Abs. 2 - 5
+rens (Art. 38 der
+(Unterlagen der
+Verordnung über das
+Anbieter)
+(Ablage erfolgt im Dossi- öffentliche Beschaf1
+fungswesen, ÖBV)
+er des betroffenen Objekts)
+Geobasisdaten in der
+gemäss Anhang 1
+gemäss Anhang gemäss Anhang gemäss Anhang 1
+Zuständigkeit der Geund 2 der kantonalen 1 und 2 KGeolV 1 und 2 KGeolV und 2 KGeolV
+meinden
+Geoinformationsverordnung (KGeolV) 2
+Bildungswesen
+
+8.3
+
+Bewertungsempfehlung
+
+(Vorbehalt: Belege:
+10 Jahre, vgl. Ziffer
+10.2)
+
+8.
+
+8.2
+
+Vorgaben betr.
+Vernichtung
+
+ab Schulaustritt
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+ab Ende der
+Vernichtung nach teilweise archivZusammenarbeit Art. 21 Abs. 2 - 5 würdig
+
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+
+Militär/Zivilschutz/Katastrophenhilfe/wirtschaftliche Landesversorgung
+Vereinbarungen mit
+10 Jahre
+Dritten und Unterlagen
+über die Verwendung der
+kirchlichen Infrastruktur
+bei Katastrophen
+
+Ablauf der
+Vereinbarung
+
+Vernichtung nach Archivwürdig,
+Art. 21 Abs. 2 - 5 sofern besondere
+Risikolage
+
+Vereinbarung über die
+Aufgabe der Kirchgemeinde bei Katastrophen
+10.
+
+1
+2
+
+Finanzverwaltung
+
+Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV); BSG 731.21.
+Kantonale Geoinformationsverordnung vom 11. November 2015 (KGeolV); BSG 215.341.2.
+
+8
+
+170.711-A3
+Gegenstand
+
+10.1
+
+10.2
+
+10.3
+
+10.4
+
+10.5
+
+1
+
+Mindestaufbewahrungsfrist
+
+Originale von eingebun- dauernd
+denen Jahresrechnungen
+mit allen Bestandteilen
+gemäss Art. 30 der
+Direktionsverordnung
+über den Finanzhaushalt
+1
+der Gemeinden, FHDV
+Buchhaltungsunterlagen 10 Jahre
+Rechnungsbelege
+Kontenblätter
+Journal
+Inventarverzeichnisse
+Kassen-, Postcheck- und
+Bankbücher sowie andere Hilfsbücher
+Zahlungsanweisungen
+Einnahmekontrollen
+Bezugslisten
+Rechnungsbelege von
+20 Jahre
+mehrwertsteuerpflichtigen (Art. 70 Abs. 3 des
+Geschäften, die im
+MehrwertsteuergeZusammenhang mit der setzes, MWSTG) 2
+Berechnung der Einlageentsteuerung und des
+Eigenverbrauchs von
+unbeweglichen Gegenständigen benötigt werden (z. B. von unbeweglichen Sachen [Immobilien], subventionierten
+Geschäften oder der
+Parkplatzbewirtschaftung)
+allgemeine Rechnungs- 10 Jahre
+prüfungsunterlagen
+(Bestätigungsbericht des
+Rechnungsprüfungsorgans)
+Korrespondenzen betr.
+10 Jahre
+das Finanz- und Rechnungswesen (z. B.
+Korrespondenz mit dem
+AGR bei fehlendem
+Budget, Mitberichte,
+Mahnwesen, Briefverkehrs betr. Gebühren,
+Vernehmlassungen)
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+archivwürdig
+
+ab Abschluss
+Vernichtung nach nicht archivwürdig
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Direktionsverordnung vom 23. Februar 2005 über den Finanzhaushalt der Gemeinden (FHDV);
+BSG 170.511.
+2
+Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG);
+SR 641.20.
+
+9
+
+170.711-A3
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Beginn
+
+10.6
+
+Budget mit Vorbericht
+10 Jahre
+und Unterlagen
+10.7 Finanzplanung mit Vorbe- 10 Jahre
+richt und Unterlagen
+10.8 Versicherungspolicen
+bis Untergang der
+verbrieften Rechte
+(bis 10 Jahre nach
+Vertragsende)
+10.9 Forderungs- und Schuld- bis Untergang der
+titel
+verbrieften Rechte
+10.10 Schriftstücke im Zusam- dauernd
+menhang mit Grundpfandverschreibungen
+und Schuldbriefen
+
+Vorgaben betr.
+Vernichtung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+archivwürdig
+
+11.
+
+Personalakten
+
+11.1
+
+Personalunterlagen,
+Personaldossiers usw.
+
+11.2
+
+Dossiers von herausra10 Jahre
+genden Persönlichkeiten
+
+12.
+
+Gemeindebetriebe (selbständige Gemeindeunternehmen / Anstalten)
+
+5 Jahre
+(Ausnahme: Ziffer
+11.2)
+
+Rechtlich verselbständig- Vgl. Anhang 1
+te und mit eigener
+Rechtspersönlichkeit
+ausgestattete Kirchgemeindeunternehmen
+nach Art. 65 GG sind
+selber archivpflichtig. Sie
+haben ein zentrales
+Archiv zu führen. Sie
+wenden Anhang 1 an.
+Mögliche Aufgabenbereiche in solcher Organisationsform sind z. B.:
+Kulturinstitutionen
+Bibliotheken
+13.
+
+Gemeindeverbandsakten
+Für die Archivierung ist
+einzig der Gemeindeverband verpflichtet. Er hat
+ein zentrales Archiv zu
+führen.
+
+Bewertungsempfehlung
+
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 – 5
+
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 – 5
+
+Vgl. Anhang 1
+
+Vernichtung nach archivwürdig oder
+Art. 21 Abs. 2 - 5 teilweise archivwürdig
+WICHTIG:
+Bei Aufhebung
+des Kirchgemeindebetriebs
+oder bei Abgabe
+der übertragenen
+Aufgabe muss
+das Archiv der
+Kirchgemeinde
+zur Übernahme
+angeboten
+werden.
+
+1
+
+170.711-A4
+
+Anhang 4 zu Artikel 6 Absatz 1
+(Stand 01.07.2016)
+
+Mindestaufbewahrungsfristen für die Regionalkonferenzen
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+1.
+
+Allgemeines
+
+1.1
+
+Ablagesystematik, Ardauernd
+chivpläne und Vernichtungsprotokolle gemäss
+Art. 21 Abs. 3
+Aufgehobene Reglemen- dauernd
+te
+Kauf- und Dienstbarkeits- dauernd
+verträge, andere wichtige
+Verträge
+Amtsübergaben (Proto10 Jahre
+kolle)
+Prozess- und Beschwer- solange Rechtswirdeakten
+kung belegbar sein
+muss und Verjährungsfrist läuft
+Protokolle der Regional- dauernd
+(Art. 2 und 65 des
+versammlung, der Geschäftsleitung sowie der Gemeindegesetzes,
+GG ) 1
+Kommissionen
+
+1.2
+1.3
+
+1.4
+1.5
+
+1.6
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+archivwürdig
+
+archivwürdig
+archivwürdig
+
+ab Ausscheiden
+des Übergebers
+ab Rechtskraft
+des Entscheids
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+teilweise Vernich- teilweise archivtung nach Art. 21 würdig
+Abs. 2 - 5
+Berichtigung auf archivwürdig
+Gesuch hin nach
+Art. 14 Abs. 4
+(zulässig ist auch
+eine Ergänzung
+mit Zusatz oder
+Anonymisierung
+auf Gesuch hin)
+
+1.7
+
+Organverzeichnis
+
+2.
+
+Abstimmungen und Wahlen
+
+2.1
+
+dauernd
+Abstimmungs- und
+Wahlprotokolle von
+Abstimmungen und
+Wahlen der Regionalkonferenz und von regionalen Volksabstimmungen
+
+1
+2
+
+dauernd
+(Art. 7 der Gemeindeverordnung, GV) 2
+
+laufendes
+Register
+
+Gemeindegesetz vom 16. März 1998 (GG); BSG 170.11.
+Gemeindeverordnung vom 16. Dezember 1998 (GV); BSG 170.111.
+
+archivwürdig
+
+archivwürdig
+
+2
+
+170.711-A4
+Gegenstand
+
+2.2
+
+2.3
+
+Mindestaufbewahrungsfrist
+
+Übriges Stimmmaterial
+von regionalen Volksabstimmungen und Wahlen
+und von Abstimmungen
+und Wahlen der Organe
+der Regionalkonferenz
+
+bis zur amtlichen
+Feststellung des
+Ergebnisses
+(Art. 139 Abs. 5 GG
+i.V.m. Art. 18 der
+Verordnung über die
+politischen Rechte,
+1
+PRV)
+Unterschriftenbogen von bis zur Rechtskraft
+regionalen Volksinitiatides Entscheids über
+ven und Behördeninitiati- das Zustandekomven sowie Volksreferen- men
+den und Behördenreferenden
+
+3.
+
+Verkehr und Raumordnung
+
+3.1
+
+Regionale Richtpläne und dauernd
+Sachpläne sowie Teilje 1 Exemplar
+richtpläne inkl. Plangenehmigungsverfahren,
+Mitwirkungsverfahren und
+weitere Verwaltungsverfahren
+Regionales Gesamtver- dauernd
+kehrs- und Siedlungsje 1 Exemplar
+konzept
+Agglomerationsprodauernd
+gramme Siedlung und
+je 1 Exemplar
+Verkehr
+Regionale Richtplanung dauernd
+Abbau, Deponie und
+je 1 Exemplar
+Transporte
+Grundeigentümerverbind- dauernd
+liche regionale Überbau- je 1 Exemplar
+ungsordnung sowie
+Unterlagen zu weiteren
+regionalen Planungen
+(Arbeitsschwerpunkte,
+innere Verdichtung,
+Wanderwegnetze usw.)
+Konzepte für regionale
+10 Jahre
+öV-Angebote, für die
+regionale Langsamverkehrsplanung, für Umfahrungen usw.
+
+3.2
+
+3.3
+
+3.4
+
+3.5
+
+3.6
+
+1
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+
+archivwürdig
+
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+
+Verordnung vom 4. September 2013 über die politischen Rechte (PRV); BSG 141.112.
+
+3
+
+170.711-A4
+Gegenstand
+
+3.7
+
+3.8
+
+Mindestaufbewahrungsfrist
+
+Weitere Unterlagen aus 10 Jahre
+Verkehrsprojekten inkl.
+öffentlicher Verkehr,
+Motorisierter Individualverkehr, Langsamverkehr, wie z. B. Netzpläne
+Velorouten, Parkplatzbewirtschaftung, Tempo-30Zonen, Schülertransporte, Korridorstudien
+Submissionsunterlagen
+3 Jahre nach Abzur Vergabe von Drittauf- schluss des Verfahträgen
+rens
+(Art. 38 der Verordnung über das öffentliche Beschaffungs1
+wesen, ÖBV)
+
+4.
+
+Energie und Umwelt
+
+4.1
+
+Regionale Energiericht- dauernd
+planung und Energiekon- Je 1 Exemplar
+zepte (Windenergie,
+erneuerbare Energie,
+Wärmeverbunde usw.)
+Unterlagen zu Projekten 10 Jahre
+aus dem Bereich Energie
+unter der Trägerschaft
+der Regionalkonferenz (z.
+B. regionale Energieberatung und erneuerbare
+Energien)
+
+4.2
+
+5.
+
+Neue Regionalpolitik
+
+5.1
+
+Tourismusförderungspro- 10 Jahre
+jekte, Destinationsmarketingprojekte usw. unter
+der Trägerschaft der
+Regionalkonferenz
+
+1
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+ab Ende eines
+Vernichtung nach teilweise archivProjekts resp. ab Art. 21 Abs. 2 - 5 würdig
+Ende der Pro(z. B. grössere
+jektarbeiten der
+Projekte, Projekte
+Regionalkonfemit hohen Kosten
+renz (bei Vorprooder von grosser
+jekten ohne
+Tragweiter oder
+Umsetzung
+langer Dauer)
+durch Regionalkonferenz)
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 - 5
+(Unterlagen der
+Anbieter)
+
+archivwürdig
+
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+(soweit regional,
+politisch oder
+historisch bedeutende Projekte
+betroffen sind)
+
+ab Ende eines
+Projekts
+
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+(z. B. grössere
+Projekte, Projekte
+mit hohen Kosten
+oder von grosser
+Tragweiter oder
+langer Dauer)
+
+Verordnung vom 16. Oktober 2002 über das öffentliche Beschaffungswesen (ÖBV); BSG 731.21.
+
+4
+
+170.711-A4
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+5.2
+
+Unterlagen zu weiteren
+10 Jahre
+Projekten für die Wirtschaftsförderung in der
+Region unter der Trägerschaft der Regionalkonferenz (z. B. Organisation
+von bedeutenden Wirtschaftsanlässen)
+
+6.
+
+Regionale Kulturförderung
+
+6.1
+
+Leistungsverträge mit
+Kulturinstitutionen von
+regionaler Bedeutung
+
+6.2
+
+Projekte im Bereich
+10 Jahre
+regionale Kulturförderung
+unter der Trägerschaft
+der Regionalkonferenz (z.
+B. Sanierungsprojekte
+von regional bedeutsamen Kulturinstitutionen)
+
+7.
+
+Finanzverwaltung
+
+7.1
+
+Originale von eingebun- dauernd
+denen Jahresrechnungen
+mit allen Bestandteilen
+gemäss Art. 30 der
+Direktionsverordnung
+über den Finanzhaushalt
+der Gemeinden, FHDV 1
+Buchhaltungsunterlagen 10 Jahre
+Rechnungsbelege
+Kontenblätter
+Journal
+Inventarverzeichnisse
+Kassen-, Postcheck- und
+Bankbücher sowie andere Hilfsbücher
+Zahlungsanweisungen
+Einnahmekontrollen
+Bezugslisten
+
+7.2
+
+1
+
+5 Jahre
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+ab Ende eines
+Projekts
+
+Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+(z. B. grössere
+Projekte, Projekte
+mit hohen Kosten
+oder von grosser
+Tragweiter oder
+langer Dauer)
+
+ab Vertragsende Vernichtung nach teilweise archivArt. 21 Abs. 2 - 5 würdig
+(wenn Institution
+von historischer
+Bedeutung für die
+Region)
+nach Abschluss Vernichtung nach teilweise archivSanierungspro- Art. 21 Abs. 2 - 5 würdig
+jekt
+(wenn Institution
+von historischer
+Bedeutung für die
+Region)
+
+archivwürdig
+
+ab Abschluss
+Vernichtung nach nicht archivwürdig
+der Jahresrech- Art. 21 Abs. 2 - 5
+nung des betreffenden Rechnungsjahrs
+
+Direktionsverordnung vom 23. Februar 2005 über den Finanzhaushalt der Gemeinden (FHDV);
+BSG 170.511.
+
+5
+
+170.711-A4
+Gegenstand
+
+7.3
+
+7.4
+
+7.5
+
+7.6
+7.7
+7.8
+
+7.9
+
+Beginn
+
+Rechnungsbelege von
+20 Jahre
+mehrwertsteuerpflichtigen (Art. 70 Abs. 3 des
+Geschäften, die im
+MehrwertsteuergeZusammenhang mit der setzes, MWSTG) 1
+Berechnung der Einlageentsteuerung und des
+Eigenverbrauchs von
+unbeweglichen Gegenständigen benötigt werden (z. B. von unbeweglichen Sachen [Immobilien]oder der Parkplatzbewirtschaftung)
+allgemeine Rechnungs- 10 Jahre
+prüfungsunterlagen
+(Bestätigungsbericht des
+Rechnungsprüfungsorgans)
+Korrespondenzen betr.
+10 Jahre
+das Finanz- und Rechnungswesen (z. B.
+Korrespondenz mit dem
+AGR bei fehlendem
+Budget, Mitberichte,
+Mahnwesen, Briefverkehrs betr. Gebühren,
+Vernehmlassungen)
+Budget mit Vorbericht
+10 Jahre
+und Unterlagen
+Finanzplanung mit Vorbe- 10 Jahre
+richt und Unterlagen
+Versicherungspolicen
+bis Untergang der
+verbrieften Rechte
+(bis 10 Jahre nach
+Vertragsende)
+Forderungs- und Schuld- bis Untergang der
+titel
+verbrieften Rechte
+
+8.
+
+Personalakten
+
+8.1
+
+Personalunterlagen,
+Personaldossiers usw.
+
+8.2
+
+Dossiers von herausragenden Persönlichkeiten
+
+9.
+
+Geschäftsberichte
+
+1
+
+Mindestaufbewahrungsfrist
+
+5 Jahre
+(Ausnahme: Ziffer
+8.2)
+10 Jahre
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 - 5
+
+ab Ende des
+Dienstverhältnisses
+ab Ende des
+Dienstverhältnisses
+
+Vernichtung nach nicht archivwürdig
+Art. 21 Abs. 2 – 5
+Vernichtung nach archivwürdig
+Art. 21 Abs. 2 – 5
+
+Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG);
+SR 641.20.
+
+6
+
+10.
+
+170.711-A4
+Gegenstand
+
+Mindestaufbewahrungsfrist
+
+Geschäftsberichte gemäss Art. 153 GG
+
+dauernd
+
+Unterlagen aus freiwilliger Aufgabenerfüllung
+Übertragen die Gemeinden der Regionalkonferenz weitere Aufgaben
+gemäss Art. 142 GG, so
+richtet sich die Aufbewahrung der Unterlagen aus
+dieser Aufgabenerfüllung
+sinngemäss nach Anhang 1.
+
+Beginn
+
+Vorgaben betr.
+Vernichtung
+
+Bewertungsempfehlung
+archivwürdig
