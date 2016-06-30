@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20150101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 4 marzo 2011 (Stato 1° gennaio 2015)
+del 4 marzo 2011 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 1, 3 e 4, 21 capoversi 1, 4 e 5 nonché 30 della legge
@@ -308,7 +308,7 @@ Art. 11
 
 Controllo di sicurezza ampliato
 
-1 Il servizio specializzato CSP DDPS è competente per il controllo di sicurezza di
+1 Il servizio specializzato CSP DDPS è competente per il controllo di sicurezza
 
 ampliato.
 2 Sono sottoposti al controllo di sicurezza ampliato:
@@ -482,8 +482,8 @@ rità richiedente trasmette all’autorità di controllo competente il modulo re
 controllo di sicurezza e il modulo «Ulteriori dati personali» compilati.
 Art. 13
 
-Deroga concernente il personale soggetto all’obbligo
-di trasferimento e impiegato all’estero
+Deroga concernente il personale soggetto all’obbligo di
+trasferimento e impiegato all’estero
 
 1 In caso d’urgenza, il Dipartimento federale degli affari esteri (DFAE) può derogare
 
@@ -559,23 +559,24 @@ all’autorità richiedente ha luogo per il tramite del datore di lavoro.
 6 Se i controlli di sicurezza possono essere eseguiti senza il consenso della persona
 interessata, la firma è facoltativa.
 
+21
+
+8
+
+Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+Controlli di sicurezza relativi alle persone. O
+
 Art. 15
+
+120.4
 
 Moduli relativi ai controlli di sicurezza
 
 1 L’autorità richiedente trasmette mediante il SIBAD i moduli relativi ai controlli di
 
 sicurezza all’autorità di controllo competente e incarica quest’ultima dell’esecuzione
-21
-
-8
-
-Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-
-Controlli di sicurezza relativi alle persone. O
-
-120.4
-
 del controllo di sicurezza. Le autorità non collegate al SIBAD possono trasmettere,
 in forma cartacea, gli originali dei moduli relativi ai controlli di sicurezza all’autorità
 di controllo competente.
@@ -619,6 +620,8 @@ Ripetizione
 
 1 Il controllo di sicurezza relativo alle persone è ripetuto dopo:
 
+22
+
 a.
 
 otto anni nel caso delle persone di cui all’articolo 10 capoverso 2 lettere a–e;
@@ -631,13 +634,6 @@ c.
 
 cinque anni nel caso delle persone di cui all’articolo 12 capoverso 1 lettere a–e e capoverso 2 lettere a–c.22
 
-2 Se l’autorità richiedente ha motivo di ritenere che dall’ultimo controllo sono
-emersi nuovi rischi o è a conoscenza di un procedimento penale contro la persona
-interessata, essa può avviare presso l’autorità di controllo competente, prima che
-siano trascorsi cinque anni, una ripetizione del controllo di sicurezza. In tal caso la
-ripetizione deve essere motivata per scritto.
-22
-
 Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 (RU 2012 3765).
 
@@ -647,6 +643,11 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012
 
 Sicurezza della Confederazione
 
+2 Se l’autorità richiedente ha motivo di ritenere che dall’ultimo controllo sono
+emersi nuovi rischi o è a conoscenza di un procedimento penale contro la persona
+interessata, essa può avviare presso l’autorità di controllo competente, prima che
+siano trascorsi cinque anni, una ripetizione del controllo di sicurezza. In tal caso la
+ripetizione deve essere motivata per scritto.
 3 Il DFAE, d’intesa con le autorità di controllo, può stabilire altre scadenze per il
 
 personale soggetto all’obbligo di trasferimento e impiegato all’estero.
@@ -700,10 +701,6 @@ dati provenienti da autorità svizzere.
 svizzere, il servizio specializzato CSP DDPS può, nel quadro di procedure di cooperazione, acquisire i dati mancanti da Stati esteri con cui la Svizzera ha concluso una
 convenzione sulla protezione delle informazioni o un accordo sulla cooperazione di
 polizia.
-5 Se per il personale del DFAE assunto all’estero secondo il diritto locale non è
-
-possibile eseguire un controllo di sicurezza relativo alle persone secondo l’articolo 10 perché il servizio specializzato CSP DDPS non può ottenere dati a causa
-dell’assenza di convenzioni sulla protezione delle informazioni o di accordi sulla
 
 23
 24
@@ -719,6 +716,10 @@ Controlli di sicurezza relativi alle persone. O
 
 120.4
 
+5 Se per il personale del DFAE assunto all’estero secondo il diritto locale non è
+
+possibile eseguire un controllo di sicurezza relativo alle persone secondo l’articolo 10 perché il servizio specializzato CSP DDPS non può ottenere dati a causa
+dell’assenza di convenzioni sulla protezione delle informazioni o di accordi sulla
 cooperazione di polizia, il DFAE decide nel singolo caso in merito alla concessione
 dell’accesso regolare a informazioni classificate CONFIDENZIALE.
 Art. 20
@@ -770,10 +771,6 @@ decisionale.
 3 Notifica per scritto le decisioni secondo il capoverso 1 lettere b–d alla persona
 
 interessata e all’autorità decisionale.
-4 Notifica per scritto le decisioni secondo il capoverso 1 lettere b–d relative a terzi
-
-anche al datore di lavoro e a eventuali altri legittimati a ricorrere.
-
 26
 27
 
@@ -783,9 +780,13 @@ RS 172.021
 11
 
 120.4
-Art. 23
 
 Sicurezza della Confederazione
+
+4 Notifica per scritto le decisioni secondo il capoverso 1 lettere b–d relative a terzi
+anche al datore di lavoro e a eventuali altri legittimati a ricorrere.
+
+Art. 23
 
 Conseguenze della decisione
 
@@ -837,9 +838,6 @@ Obblighi d’informazione
 1 L’autorità decisionale informa la persona interessata in merito alla propria decisio-
 
 ne. I terzi sono informati in merito alla decisione dal rispettivo datore di lavoro. Se
-l’autorità di controllo emana una dichiarazione di sicurezza e l’autorità decisionale
-assegna la funzione o l’attività, nel caso di militari, militi della protezione civile e
-
 28
 
 12
@@ -851,6 +849,8 @@ Controlli di sicurezza relativi alle persone. O
 
 120.4
 
+l’autorità di controllo emana una dichiarazione di sicurezza e l’autorità decisionale
+assegna la funzione o l’attività, nel caso di militari, militi della protezione civile e
 terzi nonché in caso di ripetizioni del controllo di sicurezza l’informazione alla
 persona interessata può essere omessa.29
 2 Se l’autorità di controllo ha emanato una decisione secondo l’articolo 22 capo-
@@ -902,8 +902,6 @@ all’esecuzione del mandato, ma non oltre dieci anni. In seguito l’autorità 
 offre i fascicoli all’Archivio federale.
 2 Se prima della scadenza del termine di dieci anni l’autorità richiedente informa per
 scritto l’autorità di controllo che la persona interessata non occupa più il posto, non
-esercita più la funzione o non collabora più all’esecuzione del mandato, l’autorità di
-controllo offre i fascicoli relativi ai controlli di sicurezza all’Archivio federale.
 
 29
 
@@ -916,6 +914,8 @@ Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen.
 
 Sicurezza della Confederazione
 
+esercita più la funzione o non collabora più all’esecuzione del mandato, l’autorità di
+controllo offre i fascicoli relativi ai controlli di sicurezza all’Archivio federale.
 3 Su
 
 comunicazione scritta dell’autorità richiedente, l’autorità di controllo offre
@@ -1011,8 +1011,9 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 Aggiornato n. II dell’O del 9 mar. 2012 (RU 2012 1153), dall’art. 15 n. 1 dell’O del
 17 ott. 2012 sulla condotta della guerra elettronica e sull’esplorazione radio (RU 2012
 5527), dal n. I 1 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012
-3631) e dal n. I 1 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza
-alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+3631), dal n. I 1 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza
+alimentare e della veterinaria) (RU 2013 3041) e dal n. 1 dell’all. dell’O del 3 giu. 2016,
+in vigore dal 1° lug. 2016 (RU 2016 1785).
 
 15
 
@@ -1020,8 +1021,8 @@ alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 
 Sicurezza della Confederazione
 
-2. Funzioni supplementari in seno alla Cancelleria federale
-e ai singoli Dipartimenti
+2. Funzioni supplementari in seno alla Cancelleria federale e ai singoli
+Dipartimenti
 2.1 Cancelleria federale
 Unità amministrative
 
@@ -1040,6 +1041,7 @@ CONFIDENZIALE oppure alle zone protette 2 o
 alle zone protette di livello superiore di impianti
 militari
 Collaboratori del servizio specializzato CSP CaF
+
 2.2 Dipartimento federale degli affari esteri
 Unità amministrative
 
@@ -1051,6 +1053,7 @@ Collaboratori dei servizi generali conformemente
 alla descrizione del posto
 Collaboratori nella cooperazione allo sviluppo
 conformemente alla descrizione del posto
+
 2.3 Dipartimento federale dell’interno
 Unità amministrative
 
@@ -1076,6 +1079,7 @@ Tutte
 Ufficio federale della sicurezza Direttore dellʼIstituto di virologia e di immunoloalimentare e di veterinaria
 gia (IVI) e supplente Responsabile della sicurezza
 biologica dellʼIVI
+
 16
 
 Controlli di sicurezza relativi alle persone. O
@@ -1110,12 +1114,12 @@ Tutte
 Diritto, ispettorato e compiti
 speciali:
 – Servizio giuridico e dei ricorsi Tutte
+Tutte
 – Ispettorato delle finanze
-Tutte
-– Compiti speciali
 Incaricato della trasparenza DFGP
-– Informatica
+– Compiti speciali
 Tutte
+– Informatica
 Centro servizi informatici
 CSI-DFGP
 
@@ -1152,7 +1156,8 @@ Sicurezza della Confederazione
 
 Funzioni
 
-Segreteria di Stato della migrazione32
+Segreteria di Stato della
+migrazione32
 In generale
 
 Capi degli ambiti direzionali e sostCapo dello
@@ -1207,11 +1212,7 @@ Stati di provenienza
 
 Tutte
 
-Sezione Strategia, ricerca e
-analisi
-
-Tutte
-
+Sezione Strategia, ricerca e analisi Tutte
 Sezione Basi visti
 
 Tutte
@@ -1227,15 +1228,15 @@ Sezione Gestione delle audizioni Tutte
 18
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2015.
 
 Controlli di sicurezza relativi alle persone. O
 
 120.4
 
-2.5 Dipartimento federale della difesa, della protezione della popolazione
-e dello sport
+2.5 Dipartimento federale della difesa, della protezione della
+popolazione e dello sport
 Unità amministrative
 
 Funzioni
@@ -1248,41 +1249,32 @@ Personale militare secondo l’articolo 47 LM
 SG-DDPS
 Supporto capo del DDPS e SG
 
-Segretari del capo del DDPS e del SG
+Segretario del Segretario generale
+Segretario della direzione del Dipartimento
 
-Stato maggiore del capo del
-DDPS
-– Vigilanza sulle attività
-informative
-– Affari del Consiglio federale
-– Affari parlamentari
-– Pianificazione e controlling
-– Ispettorato
+Progetti e coadiutorato direttivo
 
-Capo e sost
-Tutte
-Tutte
-Tutte
-Tutte
 Tutte
 
 Politica di sicurezza
 
 Tutte
 
+Sicurezza delle informazioni e degli Tutte
+oggetti
 Comunicazione DDPS
 
-Capo, sost, portavoce e collaboratori e collaboratori Strategia in materia di comunicazione
+Collaboratori Strategia in materia
+di comunicazione
+Capo della Biblioteca Am Guisanplatz e sost.
 
 Finanze DDPS
 
-Capo e sost
+Capo e sost.
 
 Personale DDPS
-– Diritto del personale
 
-Capo e sost
-Capo
+Capo e sost.
 
 Informatica DDPS
 
@@ -1294,33 +1286,25 @@ Tutte
 
 Affari giuridici DDPS
 
-Capo e sost
-
-Centro danni DDPS
-
-Capo e sost
+Capo e sost.
 
 Servizi centrali SG
+
+Capo e sost.
+
 – Gestione delle pratiche
 
 Tutte
 
-– Informatica e sicurezza SG
+– Sicurezza
 
-Capo e sost
+Tutte
 
 – Servizi linguistici
 
 Tutte
 
-Personale SG
-
-Tutte
-
-Finanze SG
-
-Tutte
-
+Vigilanza sulle attività informative Tutte
 Servizio delle attività informa- Tutte
 tive della Confederazione (SIC)
 Ufficio dell’uditore in capo
@@ -1331,15 +1315,6 @@ Aggruppamento Difesa
 Stato maggiore dell’esercito
 
 Tutte
-19
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità amministrative
-
-Funzioni
 
 Stato maggiore di condotta
 dell’esercito
@@ -1358,6 +1333,16 @@ Tutte
 Forze aeree
 
 Tutte
+
+19
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità amministrative
+
+Funzioni
 
 Base logistica dell’esercito
 
@@ -1446,8 +1431,8 @@ Capo e sost. Sicurezza
 Incaricato della sicurezza informatica Confederazione
 Responsabile specialista SAP Dipartimento
 
-Segreteria di Stato per
-le questioni finanziarie
+Segreteria di Stato per le
+questioni finanziarie
 internazionali
 
 Capodivisione
@@ -1540,7 +1525,8 @@ Controlli di sicurezza relativi alle persone. O
 
 120.4
 
-2.7 Dipartimento federale dell’economia, della formazione e della ricerca
+2.7 Dipartimento federale dell’economia, della formazione e della
+ricerca
 Unità amministrative
 
 Funzioni
@@ -1674,6 +1660,8 @@ Collaboratori Finanze e controlling
 Collaboratori Informatica
 Collaboratori Garanzie
 Collaboratori Diritto dell’energia nucleare e dei
+trasporti in condotta
+Collaboratori Protezione in caso di emergenza
 
 24
 
@@ -1685,8 +1673,6 @@ Unità amministrative
 
 Funzioni
 
-trasporti in condotta
-Collaboratori Protezione in caso di emergenza
 Sbarramenti
 Collaboratori Segreteria della Commissione federale per la sicurezza nucleare (CSN)
 Ufficio federale dell’ambiente
@@ -1776,8 +1762,8 @@ dell’amministrazione
 Tutte
 
 Segreteria della vigilanza
-parlamentare sulle finanze
-e il transito alpino
+parlamentare sulle finanze e il
+transito alpino
 
 Tutte
 
@@ -1796,20 +1782,19 @@ della politica di sicurezza
 
 Tutte
 
-Settore Relazioni internazionali
-e lingue
+Settore Relazioni internazionali e Capo Relazioni internazionali e lingue
+lingue
+Segreteria delle Commissioni
+della politica estera
 
-Capo Relazioni internazionali e lingue
-
-Segreteria delle
 Tutte
-Commissioni della politica estera
+
 Servizio linguistico
 
 Collaboratori selezionati
 
-Settore
-Risorse, sicurezza e logistica
+Settore Risorse, sicurezza e
+logistica
 
 Capo e segretaria amministrativa
 
@@ -1881,8 +1866,9 @@ Formazioni
 
 Funzioni
 
-Frazioni dello stato maggiore dell’esercito
-e rispettivi distaccamenti d’esercizio
+Frazioni dello stato maggiore
+dell’esercito e rispettivi distaccamenti
+d’esercizio
 
 Tutte
 
@@ -1923,8 +1909,7 @@ Funzioni
 
 SM bat gran
 
-Tutti gli ufficiali e i
-sottufficiali superiori
+Tutti gli ufficiali e i sottufficiali superiori
 
 Cp SM gran, cp gran, cp espl gran
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)"
 short: "OCSP"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20150101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les contrôles de sécurité relatifs aux personnes
 120.4
 
 (OCSP)
-du 4 mars 2011 (Etat le 1er janvier 2015)
+du 4 mars 2011 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 1, 3 et 4, 21, al. 1, 4 et 5, et 30, de la loi fédérale du 21 mars 1997
@@ -144,7 +144,7 @@ les membres de la protection civile qui ont accès à des informations ou à du
 matériel classifiés CONFIDENTIEL ou SECRET ou à la zone de protection 2 ou 3 d’une installation militaire.
 
 Abrogé par le ch. I de l’O du 15 juin 2012, avec effet au 16 juil. 2012 (RO 2012 3765).
-Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1153).
 
 Contrôles de sécurité relatifs aux personnes. O
@@ -366,7 +366,7 @@ les personnes qui participent à des tâches définies par la LMSI ou à des
 tâches de type judiciaire ou de police en rapport avec la sécurité intérieure
 ou extérieure et qui ont, de ce fait, régulièrement accès à des données per-
 
-Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1153).
 Introduite par l’art. 25 ch. 1 de l’O GEVER du 30 nov. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6669).
@@ -455,9 +455,9 @@ tion pour les personnes:
 6
 
 RS 361.4
-Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1153).
-Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1153).
 
 Contrôles de sécurité relatifs aux personnes. O
@@ -515,7 +515,7 @@ relancée le plus rapidement possible.
 19
 20
 
-Introduit par le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avril 2012
+Introduit par le ch. I du l’O du 9 mars 2012, en vigueur depuis le 1er avr. 2012
 (RO 2012 1153).
 Introduite par le ch. II de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4567).
@@ -1033,8 +1033,8 @@ Contrôles de sécurité relatifs aux personnes. O
 Annexe 131
 (art. 4, al. 1)
 
-Fonctions de l’administration fédérale nécessitant un contrôle
-de sécurité relatif aux personnes
+Fonctions de l’administration fédérale nécessitant un contrôle de
+sécurité relatif aux personnes
 1. Fonctions générales au sein de l’administration fédérale
 Secrétaires généraux et leurs suppléants
 Collaborateurs personnels des chefs de département et du chancelier de la Confédération
@@ -1064,8 +1064,8 @@ Gestionnaires des risques des départements et de la Chancellerie fédérale
 Mise à jour selon le ch. II du l’O du 9 mars 2012 (RO 2012 1153), l’art. 15 ch. 1 de l’O
 du 17 oct. 2012 sur la guerre électronique et l’exploration radio (RO 2012 5527), le ch. I
 1 de l’O du 15 juin 2012 (Réorganisation des départements; RO 2012 3631) et le ch. I 1
-de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires
-vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires) (RO 2013 3041) et le ch. 1 de l’annexe à l’O du 3 juin 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1785).
 
 15
 
@@ -1073,8 +1073,8 @@ vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
 
 Sécurité de la Confédération
 
-2. Fonctions supplémentaires au sein de la Chancellerie fédérale
-et de départements
+2. Fonctions supplémentaires au sein de la Chancellerie fédérale et
+de départements
 2.1 Chancellerie fédérale
 Unité administrative
 
@@ -1098,8 +1098,8 @@ Unité administrative
 
 Fonctions
 
-Membres des services diplomatiques et
-des services consulaires
+Membres des services diplomatiques et des
+services consulaires
 Collaborateurs des Services généraux conformément à la description des postes
 Collaborateurs de la Coopération au développement conformément à la description des postes
 
@@ -1219,7 +1219,7 @@ Chefs de division et suppl.
 Collaborateurs ayant accès à des informations et
 
 La désignation de l’untité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 17
 
@@ -1234,8 +1234,8 @@ Fonctions
 du matériel à partir de l’échelon de classification
 CONFIDENTIEL ou à des installations militaires
 des zones protégées 2 ou plus
-Adjoints des responsables des domaines
-de direction
+Adjoints des responsables des domaines de
+direction
 Assistants des membres de la direction
 Adjoints des chefs de division
 Assistants des chefs de division
@@ -1250,8 +1250,8 @@ toutes
 
 Section FPCS
 
-toutes, à l’exception des fonctions concernant
-les recherches liées au séjour
+toutes, à l’exception des fonctions concernant les
+recherches liées au séjour
 
 Section Informatique
 
@@ -1309,9 +1309,18 @@ Personnel militaire selon l’art. 47 LAAM
 SG DDPS
 Support chef DDPS et SG
 
-18
+Secrétaire du SG
+Secrétaire de la direction du département
 
-Secrétaires du chef DDPS et du SG
+Projets et aide à la conduite
+
+toutes
+
+Politique de sécurité
+
+toutes
+
+18
 
 Contrôles de sécurité relatifs aux personnes. O
 
@@ -1321,40 +1330,25 @@ Unité administrative
 
 Fonctions
 
-Etat-major du chef DDPS
-– Surveillance des services de
-renseignement
-– Affaires du Conseil fédéral
-– Affaires du Parlement
-– Planification / controlling
-– Inspectorat
-
-Chef et son suppléant
-toutes
-
-Politique de sécurité
+Protection des informations et
+des objets
 
 toutes
 
 Communication DDPS
 
-Chef, suppl., porte-parole et collaborateurs dans
-le domaine de la stratégie de communication
+Collaborateurs dans le domaine de la stratégie de
+communication
+Chef de la Bibliothèque Am Guisanplatz et
+suppléant
 
 Finances DDPS
 
-Chef et suppl.
+Chef et suppléant
 
 Personnel DDPS
-– Droit du personnel
 
-Chef et suppl.
-Chef
-
-toutes
-toutes
-toutes
-toutes
+Chef et suppléant
 
 Informatique DDPS
 
@@ -1365,132 +1359,36 @@ DDPS
 
 toutes
 
-Droit DDPS
+Affaires juridiques DDPS
 
-Chef et suppl.
-
-Centre de dommages DDPS
-
-Chef et suppl.
+Chef et suppléant
 
 Services SG
+
+Chef et suppléant
+
 – Gestion des affaires
-– Informatique et sécurité SG
+
+toutes
+
+– Sécurité
+
+toutes
+
 – Services linguistiques
 
 toutes
-Chef et son suppléant
-toutes
 
-Personnel SG
-
-toutes
-
-Finances SG
+Surveillance des services
+de renseignement
 
 toutes
 
-Service de renseignement
-de la Confédération (SRC)
-
-toutes
-
-Office de l’auditeur en chef
-
-toutes
-
-Groupement Défense
-Etat-major de l’armée
-
-toutes
-
-Etat-major de conduite
-de l’armée
-
-toutes
-
-Formation supérieure des cadres toutes
-de l’armée
-Forces terrestres
-
-toutes
-
-Forces aériennes
-
-toutes
-
-Base logistique de l’armée
-
-toutes
-
-Base d’aide au commandement
-
-toutes
 19
 
 120.4
 
 Sécurité de la Confédération
-
-Unité administrative
-
-Fonctions
-
-Domaine armasuisse
-
-toutes
-
-Office fédéral de la protection
-de la population
-Direction/état-major
-
-Collaborateurs
-
-Conception et coordination
-
-Chef Conception et coordination et suppl.
-Collaborateurs ayant accès à des informations et
-du matériel à partir de l’échelon de classification
-CONFIDENTIEL ou à des installations militaires
-des zones protégées 2 ou plus
-
-Laboratoire Spiez
-
-Chef Laboratoire Spiez et collaborateurs
-
-Centrale nationale d’alarme
-
-Chef CENAL et collaborateurs
-
-Instruction
-
-Chef Instruction et suppl.
-Collaborateurs ayant accès à des informations et
-du matériel à partir de l’échelon de classification
-CONFIDENTIEL ou à des installations militaires
-des zones protégées 2 ou plus
-
-Infrastructure
-
-Chef Infrastructure et suppl.
-Collaborateurs ayant accès à des informations et
-du matériel à partir de l’échelon de classification
-CONFIDENTIEL ou à des installations militaires
-des zones protégées 2 ou plus
-
-Support
-
-Chef Support et collaborateurs
-
-Office fédéral du sport
-
-Pas de fonctions supplémentaires
-
-20
-
-Contrôles de sécurité relatifs aux personnes. O
-
-120.4
 
 2.6 Département fédéral des finances
 Unité administrative
@@ -1512,8 +1410,8 @@ Responsable de la sécurité et suppl.
 Préposé à la sécurité informatique de la Confédération
 Responsable SAP du département
 
-Secrétariat d’Etat
-aux questions financières
+Secrétariat d’Etat aux
+questions financières
 internationales
 
 Chef de division
@@ -1541,11 +1439,11 @@ des finances
 toutes, à l’exception des fonctions assumées par
 les collaborateurs de la Centrale de compensation
 
-21
+20
+
+Contrôles de sécurité relatifs aux personnes. O
 
 120.4
-
-Sécurité de la Confédération
 
 Unité administrative
 
@@ -1569,8 +1467,8 @@ Responsable et collaborateurs de l’inspectorat
 des finances
 Responsable et collaborateurs Coordination
 informatique
-Responsable Taxe d’exemption de l’obligation
-de servir et suppl.
+Responsable Taxe d’exemption de l’obligation de
+servir et suppl.
 
 Administration fédérale
 des douanes
@@ -1579,8 +1477,7 @@ Personnel civil pour les engagements internationaux
 Coordonnateurs Learning Management System
 Emetteurs de certificats électroniques
 Responsable Acquisitions, achats I et achats IV
-Collaborateurs Office central antifraude
-douanière
+Collaborateurs Office central antifraude douanière
 Collaborateurs Section Véhicules et redevances
 sur le trafic routier
 Collaborateurs Sections antifraude
@@ -1605,11 +1502,11 @@ Autorité fédérale de surveillance des marchés financiers
 
 Président du conseil d’administration
 
-22
-
-Contrôles de sécurité relatifs aux personnes. O
+21
 
 120.4
+
+Sécurité de la Confédération
 
 2.7 Département fédéral de l’économie, de la formation et de la
 recherche
@@ -1620,10 +1517,10 @@ Fonctions
 SG DEFR
 
 Responsable du service Droit et sécurité
-Responsable de l’Organe d’exécution du
-service civil
-Responsable du dossier des affaires du
-Conseil fédéral
+Responsable de l’Organe d’exécution du service
+civil
+Responsable du dossier des affaires du Conseil
+fédéral
 Responsable de la Chancellerie
 Administrateur de système de l’Information
 Service Center ISCeco
@@ -1632,11 +1529,12 @@ Secrétariat d’Etat
 à l’économie
 
 Responsable de la Direction du travail
-Responsable de la Direction des affaires économiques extérieures
+Responsable de la Direction des affaires
+économiques extérieures
 Responsable des Relations économiques
 bilatérales
-Responsable de la Stratégie et coordination
-des relations économiques bilatérales
+Responsable de la Stratégie et coordination des
+relations économiques bilatérales
 Responsable du ressort
 Politique de contrôle à l’exportation
 Responsable du ressort Sanctions
@@ -1673,11 +1571,11 @@ du matériel à partir de l’échelon de classification
 CONFIDENTIEL ou à des installations militaires
 des zones protégées 2 ou plus
 
-23
+22
+
+Contrôles de sécurité relatifs aux personnes. O
 
 120.4
-
-Sécurité de la Confédération
 
 Unité administrative
 
@@ -1690,18 +1588,15 @@ du matériel à partir de l’échelon de classification
 CONFIDENTIEL ou à des installations militaires
 des zones protégées 2 ou plus
 
-Laboratoire fédéral d’essai
-des matériaux et de recherche
-(EMPA)
-
-Collaborateurs ayant accès à des informations et
+Laboratoire fédéral d’essai des Collaborateurs ayant accès à des informations et
+matériaux et de recherche
 du matériel à partir de l’échelon de classification
+(EMPA)
 CONFIDENTIEL ou à des installations militaires
 des zones protégées 2 ou plus
-
 Institut fédéral de recherche
-sur la forêt, la neige et
-le paysage (WSL)
+sur la forêt, la neige et le
+paysage (WSL)
 
 Collaborateurs ayant accès à des informations et
 du matériel à partir de l’échelon de classification
@@ -1748,14 +1643,13 @@ par conduites
 Collaborateurs Protection d’urgence des barrages
 Collaborateurs du Secrétariat de la Commission
 fédérale de sécurité nucléaire (CSN)
+23
 
-24
-
-Contrôles de sécurité relatifs aux personnes. O
+120.4
 
 Unité administrative
 
-120.4
+Sécurité de la Confédération
 
 Fonctions
 
@@ -1766,13 +1660,13 @@ Section Technique de sécurité
 
 Chef de section et collaborateurs scientifiques
 
-Section Rayonnement
-non ionisant
+Section Rayonnement non
+ionisant
 
 Chef de section et collaborateurs scientifiques
 
-Office fédéral
-de l’aviation civile
+Office fédéral de
+l’aviation civile
 
 Collaborateurs pour les questions de sécurité
 Chef Stratégie et politique aéronautique
@@ -1785,8 +1679,8 @@ Collaborateurs qui ont accès à des informations et
 à du matériel classifiés au moins
 CONFIDENTIEL ou à partir de la zone de protection 2 d’ouvrages militaires
 
-Office fédéral
-de la communication
+Office fédéral de la
+communication
 
 Direction Gestion des fréquences (FM)
 Collaborateurs Planification des fréquences (FP)
@@ -1804,8 +1698,8 @@ des pipelines
 
 toutes
 
-Inspection fédérale
-de la sécurité nucléaire
+Inspection fédérale de la
+sécurité nucléaire
 
 toutes
 
@@ -1827,21 +1721,19 @@ fédérale
 
 33
 
+24
+
 Liste conforme aux renseignements communiqués par les Services du Parlement.
 
-25
-
-120.4
-
-Sécurité de la Confédération
+Contrôles de sécurité relatifs aux personnes. O
 
 Unité administrative
 
 Fonctions
 
-Secrétariat des Commissions
-de gestion et de la Délégation
-des commissions de gestion
+Secrétariat des Commissions de
+gestion et de la Délégation des
+commissions de gestion
 
 toutes
 
@@ -1850,10 +1742,12 @@ l’administration
 
 toutes
 
+120.4
+
 toutes
 Secrétariat de la surveillance
-parlementaire sur les finances et le
-transit alpin
+parlementaire sur les finances et
+le transit alpin
 Domaine de direction
 Information et communication
 
@@ -1864,18 +1758,15 @@ Services scientifiques
 Responsable des Services scientifiques
 Secrétaire du Conseil national
 
-Secrétariat des Commissions
-de la politique de sécurité
-
-toutes
-
+Secrétariat des Commissions de la toutes
+politique de sécurité
 Domaine Relations
 internationales et langues
 
 Responsable Relations internationales et langues
 
-Secrétariat des Commissions
-de politique extérieure
+Secrétariat des Commissions de
+politique extérieure
 
 toutes
 
@@ -1892,8 +1783,8 @@ technologies nouvelles
 
 toutes, à l’exception des secrétaires administratifs
 
-Exploitation et Service
-des huissiers
+Exploitation et Service des
+huissiers
 
 Collaborateurs choisis
 
@@ -1907,20 +1798,20 @@ Toutes, à l’exception des juges
 
 34
 
-26
-
 Liste conforme aux renseignements communiqués par le Tribunal pénal fédéral
 
-Contrôles de sécurité relatifs aux personnes. O
+25
 
 120.4
+
+Sécurité de la Confédération
 
 5. Fonctions au sein du Ministère public de la Confédération35
 Toutes, à l’exception du procureur général de la Confédération et du procureur
 général suppléant de la Confédération
 
-6. Fonctions devant faire l’objet d’un contrôle de sécurité relatif
-aux personnes par suite d’accords internationaux
+6. Fonctions devant faire l’objet d’un contrôle de sécurité relatif aux
+personnes par suite d’accords internationaux
 Outre les contrôles de sécurité effectués pour les fonctions précitées, d’autres doivent également être réalisés lorsque les accords internationaux relatifs à la protection
 des informations ou d’autres accords internationaux le prévoient. Tel peut être le cas
 lorsque la personne concernée doit pouvoir accéder à des informations classifiées ou
@@ -1928,19 +1819,19 @@ lorsque la personne concernée doit pouvoir accéder à des informations classif
 
 35
 
-Liste conforme aux renseignements communiqués par le Ministère public de la Confédération
+26
 
-27
+Liste conforme aux renseignements communiqués par le Ministère public de la Confédération
 
 120.4
 
-Sécurité de la Confédération
+Contrôles de sécurité relatifs aux personnes. O
 
 Annexe 236
 (art. 5, al. 1)
 
-Fonctions de l’armée nécessitant un contrôle de sécurité
-relatif aux personnes
+Fonctions de l’armée nécessitant un contrôle de sécurité relatif
+aux personnes
 1. Quartier général de l’armée (QGA)
 Formation
 
@@ -1987,14 +1878,14 @@ les officiers
 
 36
 
-28
-
 Mise à jour selon le ch. III 1 de l’O du 30 nov. 2011 (RO 2011 5903) et le ch. II du l’O du
-9 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 1153).
+9 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1153).
+
+27
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes. O
+Sécurité de la Confédération
 
 3. Infanterie (inf)
 Formations
@@ -2069,11 +1960,12 @@ toutes
 Bat infra
 
 toutes
-29
+
+28
 
 120.4
 
-Sécurité de la Confédération
+Contrôles de sécurité relatifs aux personnes. O
 
 8. Troupes sanitaires (trp san)
 Formation
@@ -2140,18 +2032,18 @@ toutes
 Dét exploit ACAMIL
 
 Tous les grades
-de la troupe et
-les sous-officiers
+de la troupe et les
+sous-officiers
 
 37
 
-30
-
 La fonction de juge pour la troupe ne relève pas de la justice militaire.
+
+29
 
 120.4
 
-Contrôles de sécurité relatifs aux personnes. O
+Sécurité de la Confédération
 
 Formations
 
@@ -2160,8 +2052,8 @@ Fonctions
 Dét exploit BLA, dét exploit des exploitations de la BLA
 
 toutes, le DDPS
-pouvant prévoir
-des exceptions
+pouvant prévoir des
+exceptions
 
 13. Etats-majors du Conseil fédéral
 Formations
@@ -2192,12 +2084,11 @@ Pour les fonctions dont l’exercice exige un contrôle de sécurité relatif au
 en vertu d’un accord international, le degré de contrôle correspond à celui fixé par
 cet accord.
 
-31
+30
+
+Contrôles de sécurité relatifs aux personnes. O
 
 120.4
-
-Sécurité de la Confédération
-
 Annexe 3
 (art. 31, al. 2)
 
@@ -2206,6 +2097,12 @@ Modification du droit en vigueur
 
 38
 
+Les mod. peuvent être consultées au RO 2011 1031.
+
+31
+
+120.4
+
 32
 
-Les mod. peuvent être consultées au RO 2011 1031.
+Sécurité de la Confédération
