@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/133177/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/133180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)7.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 5
 
@@ -341,7 +341,7 @@ Kirchgemeinden an die Zentralkasse,
 Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
 Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 7
 
@@ -430,7 +430,7 @@ zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 9
 
@@ -521,7 +521,7 @@ stimmberechtigten Mitglieder der Körperschaft gewählt.
 Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unver- Unvereinbareinbar mit der Mitgliedschaft in der Synode, im Synodalrat und in einer keit
 Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 11
 
@@ -615,7 +615,7 @@ Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung si
 4 Wo die Kirchgemeindeordnung keine eigenen Bestimmungen
 enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 13
 
@@ -701,7 +701,7 @@ Zentralkasse
 2 Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
 3 Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 15
 
@@ -799,7 +799,7 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 9 LS 180.1.
 2
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 17
 
@@ -818,6 +818,8 @@ Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
 13 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
 14 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 15 Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+16 Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli
+2016.
 
 18
 
@@ -865,9 +867,6 @@ Egg
 Egg, Maur, Mönchaltorf, Oetwil a. S.
 Elgg
 Elgg, Hagenbuch, Hofstetten
-Embrach
-Embrach, Freienstein-Teufen, Lufingen,
-Oberembrach, Rorbas
 Geroldswil
 Geroldswil, Oetwil a. d. L., Weiningen
 Glattfelden-Eglisau-Rafz12 Eglisau, Glattfelden, Hüntwangen,
@@ -883,8 +882,12 @@ Hinwil
 Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
 Hombrechtikon
 Bubikon, Grüningen, Hombrechtikon
+Horgen
+Horgen
+Illnau-Effretikon
+Brütten, lllnau-Effretikon, Lindau
 
-1. 10. 15 - 90
+1. 7. 16 - 93
 
 19
 
@@ -892,8 +895,6 @@ Bubikon, Grüningen, Hombrechtikon
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
-Horgen
-Illnau-Effretikon
 Kilchberg
 Kloten
 Küsnacht-Erlenbach
@@ -914,6 +915,7 @@ Rickenbach-Seuzach13
 Rümlang
 Rüti
 Schlieren
+St. Petrus Embrachertal16
 Stäfa
 Thalwil-Rüschlikon
 Turbenthal
@@ -925,11 +927,9 @@ Wallisellen
 Wetzikon
 Winterthur
 Zell
-
+Zollikon-Zumikon11
 20
 
-Horgen
-Brütten, lllnau-Effretikon, Lindau
 Kilchberg
 Bassersdorf, Kloten, Nürensdorf
 Erlenbach, Küsnacht
@@ -953,6 +953,8 @@ Seuzach, Thalheim a. d. Th., Wiesendangen
 Rümlang
 Dürnten, Rüti
 Schlieren
+Embrach, Freienstein-Teufen, Lufingen,
+Oberembrach, Rorbas
 Stäfa
 Rüschlikon, Thalwil
 Turbenthal, Wila, Wildberg
@@ -965,15 +967,14 @@ Wangen-Brüttisellen
 Gossau, Seegräben, Wetzikon
 Winterthur
 Kyburg, Schlatt, Weisslingen, Zell
+Zollikon, Zumikon
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
 182.10
 
-Zollikon-Zumikon11
 Zürich-Allerheiligen
 
-Zollikon, Zumikon
 Zürich (Teile der Quartiere Affoltern,
 Seebach, Oerlikon und Unterstrass)
 Zürich-Bruder Klaus
@@ -1034,6 +1035,7 @@ Zürich
 und Hauptteil des Quartiers Aussersihl)
 Zürich-St. Theresia
 Zürich (Friesenbergquartier)
-1. 10. 15 - 90
+
+1. 7. 16 - 93
 
 21
