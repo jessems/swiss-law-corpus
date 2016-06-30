@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170843/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/170844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30987"
 format: "pdf"
 ---
@@ -28,8 +28,7 @@ Chapitre I Principe
 Art. 1 (7) Champ d’application
 La présente loi s'applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
 a) de l’Etat (y compris les anciens ouvriers du département de l’aménagement, du logement et de l’énergie (8));
-b) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de
-Joli-Mont et de Montana, institutions universitaires de psychiatrie).
+b) des établissements publics médicaux. (9)
 Art. 2 Adaptation au coût de la vie
 Les prestations versées aux pensionnés sont indexées au coût de la vie selon des règles identiques à celles qui sont prévues par l’article 14 de la loi concernant le traitement et les
 diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(5), du 21 décembre 1973, et en tenant compte des prestations
@@ -337,7 +336,6 @@ d) il a été procédé à une conversion d’un compte d’épargne en rente;
 e) en raison de circonstances particulières, il y a lieu de compléter les prestations prévues par la présente loi.
 
 Chapitre IV Dispositions finales et transitoires
-
 Art. 14 Clause abrogatoire
 La loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963, est abrogée.
 Art. 15 Entrée en vigueur
@@ -370,6 +368,7 @@ vigueur
 03.09.2012
 14.09.2012
 15.05.2014
+21.04.2016
 
 12.01.1991
 25.06.1994
@@ -379,6 +378,7 @@ vigueur
 03.09.2012
 23.03.2013
 15.05.2014
+01.07.2016
 
 Modifications :
 1. n.t. : 1/e
@@ -389,3 +389,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (1/a)
 7. n.t. : 1
 8. n.t. : rectification selon 7C/1, B 2 05 (1/a)
+9. n.t. : 1/b
