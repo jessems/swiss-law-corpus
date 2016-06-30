@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "26a"
 title: "Informatikverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/61948/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/61949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11705"
 format: "pdf"
 ---
 
 Nr. 26a
 Informatikverordnung
-vom 1. Juli 2008 (Stand 1. Juli 2014)
+vom 17. Juni 2016 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom
@@ -19,26 +19,25 @@ gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikges
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
-I. Anwendungsbereich
+1 Allgemeines
 § 1
 
 Zweck
 Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige
-Bestimmungen des Datenschutzes, namentlich die Verordnung über die Benutzung von
-Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 3 und die Verordnung über
-die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen
-Datenaustausches vom 23. April 19964.
+Bestimmungen des Datenschutzes sowie die Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 3 und die Verordnung über die Informatiksicherheit vom 2. Februar 20104.
 1
 
 § 2
 
 Geltungsbereich
-Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
+Diese Verordnung gilt für die kantonale Verwaltung, einschliesslich der kantonalen
+Schulen, und für die Gerichte.
 1
 
 2
 
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität. *
+Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.
+
 1
 2
 3
@@ -48,11 +47,11 @@ Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslo
 
 SRL Nr. 26
 SRL Nr. 38
-SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c)
-SRL Nr. 39b
+SRL Nr. 26c
+SRL Nr. 26b
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-G 2008 313
+G 2016 101
 
 2
 
@@ -62,7 +61,6 @@ Nr. 26a
 
 Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
-2 Allgemeines
 § 3
 
 Begriffe
@@ -70,32 +68,22 @@ Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikges
 vom 7. März 20055. Darunter fällt insbesondere auch die Telefonie.
 1
 
+2 Organisation
 § 4
-1
-
-Standardisierung
-In der Informatik ist ein hoher Standardisierungsgrad anzustreben.
-
-2
-
-Die Dienststelle Informatik (DIN) bestimmt nach Anhörung der Organisations- und Informatikbeauftragten die Informatikstandards für die Konzerninformatik und führt eine
-Liste derselben. Diese Liste kann auch von den Departementen festgelegte Standards der
-Departementsinformatik enthalten.
-
-3 Organisation
-§ 5
 
 Konzerninformatik
 Die Konzerninformatik umfasst
 a.
-den Aufbau und den Betrieb der Infrastruktur,
+die Ausgestaltung und den Einsatz der Infrastruktur,
 b.
-die Planung und die Umsetzung der Datenlogistik,
+den Aufbau, den Betrieb und den Ausbau der Infrastruktur,
 c.
-die Bereitstellung von Querschnittanwendungen.
+die Planung und die Umsetzung der Datenlogistik,
+d.
+die Bereitstellung von Querschnittsanwendungen.
 1
 
-§ 6
+§ 5
 
 Departementsinformatik
 Die Departementsinformatik umfasst
@@ -107,57 +95,398 @@ c.
 die Ausgestaltung und den Einsatz von Fachanwendungen.
 1
 
-§ 7
+§ 6
+
+Übergreifende Steuerung
+Die übergreifende Steuerung der Informatik des Kantons Luzern umfasst
+a.
+die Vorgaben der Informatikstrategie,
+b.
+die finanzielle und personelle Gesamtplanung der Informatik,
+c.
+ein gemeinsames Informatik- und Anwendungsportfolio,
+d.
+die zentrale Budgetierung für Vorhaben und Projekte,
+e.
+die zentrale Steuerung departementsübergreifender Vorhaben und Projekte,
+f.
+die Informatikarchitektur und die Informatikstandards,
+g.
+die übergreifende Verantwortung für die Informatiksicherheit.
 1
-2
 
 5
 
-Finanzdepartement
-Das Finanzdepartement ist für die Konzerninformatik zuständig.
-Es ist die zuständige Behörde gemäss § 21 Absatz 1 des Informatikgesetzes.
-SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 26
 
 Nr. 26a
 
 3
 
+3 Planungsinstrumente, Informatikstandards
+und Informatikarchitektur
+§ 7
+
+Informatikstrategie
+Die Informatikstrategie ist ein Planungsinstrument des Regierungsrates, mit dem dieser
+in regelmässigen Abständen die technologische Entwicklung und die Veränderung des
+Nutzungsverhaltens berücksichtigt, Informatikziele definiert und strategische Informatikinitiativen festlegt. Sie ist auf die Ziele des Kantons Luzern und dessen Geschäftsprozesse ausgerichtet.
+1
+
 § 8
 
-Dienststelle Informatik
-Die DIN ist die zentrale Leistungserbringerin von Informatikdienstleistungen für die
-kantonale Verwaltung, die Gerichte und Dritte. Sie
-a.
-ist zuständig für die strategischen Informatikprozesse und für die Umsetzung der
-Informatikstrategie,
-b.
-ist zuständig für die Informatikarchitektur,
-c.
-führt die Liste der Informatikstandards,
-d.
-ist verantwortlich für die Konzerninformatik,
-e.
-bewirtschaftet strategische Informatikinitiativen,
-f.
-bewirtschaftet das Informatikprojektportfolio,
-g.
-bewirtschaftet das Anwendungsportfolio,
-h.
-führt den Service-Desk,
-i.
-führt den Leistungskatalog,
-j.
-koordiniert das Gesamtbudget der Informatik,
-k.
-führt das Controlling der Konzerninformatik durch,
-l.
-ist verantwortlich für die Einrichtung einer sicheren Informatik,
-m.
-koordiniert die Zusammenarbeit mit Bund, Kantonen, Gemeinden und weiteren
-Organisationen und Körperschaften.
+Informatikgesamtplanung
+Mit der Informatikgesamtplanung werden in regelmässigen Abständen der aktuelle und
+der künftige Einsatz der Informatik im Hinblick auf die Geschäftsanforderungen und in
+Abstimmung mit übergeordneten Vorgaben und Zielsetzungen überprüft und die für die
+Informatik benötigten finanziellen und personellen Ressourcen ermittelt.
 1
 
 § 9
+
+Informatikstandards und Informatikarchitektur
+In der Informatik ist durch die Vorgabe von Standards ein hoher Grad an Einheitlichkeit anzustreben.
+1
+
+2
+
+Mit der Informatikarchitektur werden die technischen Grundstrukturen der Elemente
+der Informatik und der Informatikmittel und die Regeln ihres Zusammenspiels festgelegt.
+
+4 Vorhaben und Projekte
+§ 10
+
+Informatikportfolio
+Das Informatikportfolio
+a.
+dient als Grundlage für die Informatikplanung und -budgetierung,
+b.
+enthält alle Vorhaben und Projekte der Konzern- und der Departementsinformatik,
+deren Gesamtkosten mindestens 50 000 Franken betragen.
+2
+Vorhaben sind zur Initialisierung beantragte Projekte. Mit deren Freigabe werden sie zu
+Projekten.
+1
+
+3
+
+Über die Aufnahme von Vorhaben in das Informatikportfolio und deren Freigabe entscheidet das Gremium der Organisationsverantwortlichen (OVG) unter Vorbehalt von
+§ 27. Es erlässt Weisungen über die Führung des Informatikportfolios.
+
+4
+
+Nr. 26a
+
+§ 11
+1
+
+Departementsübergreifende Vorhaben und Projekte
+Departementsübergreifende Vorhaben und Projekte werden durch das OVG gesteuert.
+
+2
+
+Die Steuerung erfolgt insbesondere durch
+a.
+die Vorgabe von Projektmanagementstandards,
+b.
+einheitliche Projektmanagementinstrumente,
+c.
+die Delegation von Mitgliedern des OVG in die Steuerung der Projekte.
+
+5 Informatikbeschaffungen, Infrastruktur,
+Anwendungen, Betrieb und Wartung
+§ 12
+
+Informatikbeschaffungen
+Im Bereich der Konzerninformatik ist die Dienststelle Informatik (DIIN) für Beschaffungen zuständig. Für Beschaffungen im Bereich der Departementsinformatik sind je in
+ihrem Zuständigkeitsbereich die Departemente, die Staatskanzlei und das Kantonsgericht zuständig.
+1
+
+2
+
+Vor Ausschreibungen und Beschaffungen sind Produktestandards zu evaluieren.
+
+§ 13
+
+Infrastruktur
+Die DIIN ist für den Betrieb der Infrastruktur zuständig und richtet sich dabei nach national oder international anerkannten Standards.
+1
+
+2
+
+Fachanwendungen sind grundsätzlich in die Infrastruktur der Konzerninformatik zu integrieren.
+3
+
+Die Luzerner Polizei und die Abteilung Geoinformation der Dienststelle Raum und
+Wirtschaft, welche aufgrund ihres Leistungsauftrages auf eine spezialisierte Infrastruktur
+angewiesen sind, können die für den Betrieb ihrer Fachanwendungen notwendige Infrastruktur unter Einhaltung der Vorgaben für die Informatikarchitektur und der Informatikstandards selbst bestimmen.
+
+§ 14
+1
+
+Über sämtliche Querschnitts- und Fachanwendungen ist ein Anwendungsportfolio zu
+führen.
+2
+
+Bei den Querschnittsanwendungen werden Basisanwendungen, Standardanwendungen
+und Konzernanwendungen unterschieden. Querschnittsanwendungen werden durch die
+DIIN unter engem Einbezug der Zuständigen der massgeblichen Departementsinformatik und der Fachbereiche bereitgestellt.
+
+Nr. 26a
+
+5
+
+§ 15
+
+Betrieb und Wartung
+Der Betrieb umfasst die Bereitstellung der Informatikmittel und deren möglichst störungsfreie Verfügbarkeit.
+1
+
+2
+
+Der Umfang und die Qualität der Verfügbarkeit werden gemeinsam durch den Leistungsbezüger und den Leistungserbringer festgelegt.
+3
+
+Die Wartung von Anwendungen umfasst die Fehlerbehebung, die Anpassungswartung,
+die verbessernde und präventive Wartung sowie die Anwenderunterstützung mit dem
+Ziel, die Verwendbarkeit und Betriebssicherheit der Anwendungen sicherzustellen und
+deren Lebensdauer zu verlängern.
+
+6 Leistungen
+§ 16
+
+Leistungserbringer
+In der Konzerninformatik gemäss § 4 ist die DIIN die Leistungserbringerin. Sie kann
+bei Bedarf externe Dienstleister beiziehen.
+1
+
+2
+
+In der Departementsinformatik gemäss § 5 sind die Departemente, die Staatskanzlei
+und die Gerichte die Leistungserbringer. Sie können bei Bedarf mittels Leistungsvereinbarung die DIIN oder externe Dienstleister beiziehen.
+
+§ 17
+
+Leistungsbezüger
+Leistungsbezüger der Konzern- und der Departementsinformatik sind die Dienststellen
+der kantonalen Verwaltung, die Gerichte und die Gemeinden des Kantons Luzern. Andere Stellen und Körperschaften der öffentlichen Hand können mittels Leistungsvereinbarung ebenfalls Leistungen beziehen.
+1
+
+§ 18
+
+Leistungskatalog
+Die DIIN erstellt und bewirtschaftet einen Leistungskatalog, der mindestens die Leistungen (Services) der Konzerninformatik enthält.
+1
+
+2
+
+Der Leistungskatalog ist auf die Anforderungen der Leistungsbezüger ausgerichtet und
+wird mindestens einmal jährlich nachgeführt. Er dient als Grundlage für die Budgetierung der Informatik.
+3
+
+Das OVG entscheidet unter Vorbehalt von § 27 auf Antrag der Leistungserbringer der
+Konzern- oder der Departementsinformatik über die Aufnahme von Querschnittsanwendungen in den Leistungskatalog.
+
+6
+
+Nr. 26a
+
+§ 19
+
+Leistungsvereinbarungen
+Für jede Leistung, welche die DIIN erbringt, schliesst diese mit dem Leistungsbezüger
+eine Leistungsvereinbarung ab.
+1
+
+§ 20
+
+Rechnungstellung
+Die Leistungen werden dem Leistungsbezüger von der DIIN auf der Grundlage der
+Leistungsvereinbarung in Rechnung gestellt.
+1
+
+2
+
+Das OVG entscheidet unter Vorbehalt von § 27 auf Antrag der DIIN, welche Leistungen intern verrechnet werden.
+
+7 Budgetierung und Finanzplan
+§ 21
+
+Vorhaben und Projekte
+Einmalige Kosten für Vorhaben und Projekte sowie ihre Abschreibungen und kalkulatorischen Zinsen werden im Aufgaben- und Finanzplan wie folgt budgetiert:
+a.
+in der Konzerninformatik und der Departementsinformatik der Departemente und
+der Staatskanzlei in der Investitions- und in der Erfolgsrechnung des Aufgabenbereichs Informatik,
+b.
+in der Departementsinformatik der Gerichte in der Investitions- und in der Erfolgsrechnung des Aufgabenbereichs Gerichtswesen.
+1
+
+§ 22
+
+Betrieb und Wartung
+Die Leistungen für den Betrieb und die Wartung der Konzerninformatik werden in der
+Erfolgsrechnung im Aufgabenbereich Informatik budgetiert.
+1
+
+2
+
+Die Leistungen für den Betrieb und die Wartung von Fachanwendungen werden in den
+entsprechenden Aufgabenbereichen der Departemente, der Staatskanzlei und des
+Kantonsgerichtes budgetiert.
+
+§ 23
+
+Grundsätze der Budgetierung
+Über die Budgetierung der einmaligen Kosten entscheidet das OVG unter Vorbehalt
+von § 27, wobei es insbesondere folgende Grundsätze berücksichtigt:
+a.
+zur Gewährleistung der Planungssicherheit werden bewilligten Vorhaben gemäss
+Informatikportfolio die notwendigen finanziellen Mittel zugewiesen,
+b.
+für Ersatzinvestitionen bei Infrastrukturvorhaben und -projekten der Konzerninformatik wird auf Antrag der DIIN ein angemessener Betrag reserviert,
+1
+
+Nr. 26a
+
+7
+
+c.
+
+jedem Departement, der Staatskanzlei sowie dem Kantonsgericht wird für Kleinprojekte der Departementsinformatik auf Antrag ein Sockelbetrag von maximal
+200 000 Franken zugeteilt; die Sockelbeträge für die Departementsinformatik dürfen insgesamt 10 Prozent des Gesamtbudgets des Kantons für Vorhaben und
+Projekte nicht übersteigen.
+2
+Das OVG erlässt Weisungen zur Finanzplanung und zur Budgetierung der Informatikkosten.
+
+8 Risikomanagement
+§ 24
+1
+
+Das OVG beurteilt die Informatikrisiken gestützt auf die Risikolisten der Departemente, der Staatskanzlei und der Gerichte und schlägt Massnahmen vor.
+2
+
+Im Übrigen richten sich die Zuständigkeiten für das Risikomanagement nach § 25 der
+Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen vom 17. Dezember 20106.
+
+9 Zuständigkeiten
+§ 25
+
+Finanzdepartement
+Das Finanzdepartement ist zuständig für die Konzerninformatik sowie für sämtliche
+Belange der kantonalen Informatik, soweit die Aufgaben nicht durch Gesetz oder Verordnung einem anderen Organ übertragen sind.
+1
+
+2
+
+Das Finanzdepartement ist die zuständige Behörde gemäss § 21 Absatz 1 des Informatikgesetzes7.
+
+§ 26
+
+Gremium der Organisationsverantwortlichen
+Das Gremium der Organisationsverantwortlichen (OVG) setzt sich aus den Organisations- und Informatikbeauftragten der Departemente, der Staatskanzlei und des Kantonsgerichtes sowie einem Vertreter oder einer Vertreterin der Dienststelle Informatik zusammen.
+1
+
+2
+
+Das OVG hat folgende Aufgaben und Befugnisse:
+a.
+Erarbeitung und regelmässige Überprüfung der Informatikstrategie,
+b.
+Konkretisierung und Planung der Umsetzung der Informatikstrategie,
+6
+7
+
+SRL Nr. 600a
+SRL Nr. 26
+
+8
+
+Nr. 26a
+
+c.
+
+Festlegung der Informatikarchitektur und der Informatikstandards sowie Kontrolle
+der Einhaltung dieser Vorgaben in der Konzern- und in der Departementsinformatik,
+d.
+Beschlussfassung über das Informatikportfolio und die Priorisierung der darin enthaltenen Vorhaben und Projekte,
+e.
+Beschlussfassung über das Anwendungsportfolio,
+f.
+Entscheid über die Aufnahme von Querschnittsanwendungen in den Leistungskatalog,
+g.
+Entscheid über die Verrechenbarkeit von Leistungen,
+h.
+Erstellung und regelmässige Überprüfung der Informatikgesamtplanung,
+i.
+Festlegung der Vorgaben der Informatiksicherheit in der Konzern- und Departementsinformatik sowie Kontrolle der Einhaltung dieser Vorgaben,
+j.
+Steuerung von departementsübergreifenden Vorhaben und Projekten,
+k.
+Beurteilung der Informatikrisiken und Beantragung von Massnahmen zu deren
+Beseitigung oder Verminderung.
+3
+Das OVG fasst seine Beschlüsse mit einfachem Mehr.
+
+§ 27
+
+Konferenz der Departementssekretärinnen und -sekretäre
+Kommt ein Beschluss des OVG mit nur einer Stimme Unterschied zustande, gilt er als
+strittig. Strittige Beschlüsse sind der Konferenz der Departementssekretärinnen und
+-sekretäre (KDS) zum Entscheid zu unterbreiten.
+1
+
+2
+
+Ein Geschäft ist der Beschlussfassung durch die KDS auch dann zu unterbreiten, wenn
+dies mindestens drei Organisations- und Informatikbeauftragte oder der Vertreter oder
+die Vertreterin der DIIN verlangen.
+3
+
+Wird der Beschluss auch in der KDS mit nur einer Stimme Unterschied gefasst, so ist
+das Geschäft dem Regierungsrat zum Entscheid zu unterbreiten.
+
+§ 28
+
+Dienststelle Informatik
+Die Dienststelle Informatik ist die zentrale Leistungserbringerin von Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
+1
+
+2
+
+Die Dienststelle Informatik ist verantwortlich für die Konzerninformatik und hat folgende Aufgaben und Befugnisse:
+a.
+Umsetzung der Informatikstrategie,
+b.
+Umsetzung der Informatikarchitektur und der Informatikstandards,
+c.
+Beschreibung und Qualifizierung von neuen Vorhaben der Konzerninformatik,
+d.
+Planung und Durchführung von Vorhaben und Projekten der Konzerninformatik,
+e.
+Betrieb und Wartung von Querschnittsanwendungen,
+f.
+Führung von Budget und Finanzplan für Vorhaben und Projekte gemäss § 21 Absatz 1a,
+g.
+Führung von Budget und Finanzplan für den Betrieb und die Wartung der Konzerninformatik,
+
+Nr. 26a
+
+9
+
+h.
+Führung des Inventars über die Konzerninformatik.
+3
+Darüber hinaus ist sie zuständig für
+a.
+die Erarbeitung der Informatikarchitektur und der Informatikstandards,
+b.
+die Planung und Führung des Informatikportfolios im Auftrag des OVG,
+c.
+die Führung des Anwendungsportfolios im Auftrag des OVG,
+d.
+die Führung des Service-Desks.
+
+§ 29
 
 Organisations- und Informatikbeauftragte
 Die Departemente, die Staatskanzlei und die Gerichte bestellen je einen Organisationsund Informatikbeauftragten oder eine Organisations- und Informatikbeauftragte.
@@ -165,27 +494,25 @@ Die Departemente, die Staatskanzlei und die Gerichte bestellen je einen Organisa
 
 2
 
-Die Organisations- und Informatikbeauftragten haben im Zuständigkeitsbereich der
-Departementsinformatik folgende Aufgaben und Befugnisse:
+Die Organisations- und Informatikbeauftragten sind die Ansprechpartner für die Konzerninformatik. Sie sind in ihrem Zuständigkeitsbereich verantwortlich für die Departementsinformatik und haben folgende Aufgaben und Befugnisse:
 a.
-Bewirtschaftung der Fachanwendungen,
+Umsetzung der Informatikstrategie,
 b.
-Bewirtschaftung der Projekte,
+Umsetzung der Informatikarchitektur und der Informatikstandards,
 c.
-Verantwortung für die Einrichtung einer sicheren Informatik,
+Beschreibung und Qualifizierung von neuen Vorhaben für Fachanwendungen,
 d.
-Überwachung der Einhaltung von Richtlinien und Standards,
+Planung und Durchführung von Vorhaben und Projekten für Fachanwendungen,
 e.
-Bewirtschaftung des Budgets,
+Betrieb und Wartung von Fachanwendungen,
 f.
-Durchführung des Controllings der Departementsinformatik,
-g.
-Ansprechpartner für die Konzerninformatik.
+Führung von Budget und Finanzplan für den Betrieb und die Wartung von
+Fachanwendungen.
 
-§ 10
+§ 30
 
 Anwendungsverantwortliche
-Die Departemente, die Staatskanzlei und die Gerichte können in ihrem Zuständigkeitsbereich bei Bedarf Anwendungsverantwortliche bestimmen.
+Die Departemente, die Staatskanzlei und die Gerichte bestimmen in ihrem Zuständigkeitsbereich bei Bedarf Anwendungsverantwortliche.
 1
 
 2
@@ -194,253 +521,78 @@ Die Anwendungsverantwortlichen
 a.
 sind Ansprechpersonen für die Organisations- und Informatikbeauftragten,
 b.
-überwachen den Betrieb aus Anwendersicht,
+überwachen den Betrieb und die Wartung von Fach- und Konzernanwendungen
+aus Anwendersicht,
 c.
-organisieren Schulungen und Einführungskurse für Fachanwendungen,
+organisieren Schulungen für Fachanwendungen,
 d.
 stellen die Weiterentwicklung der Fachanwendungen sicher.
 
-4
+§ 31
+
+Zusammenarbeit mit anderen Organisationen und Körperschaften
+Die Koordination der Zusammenarbeit mit Bund, Kantonen, Gemeinden sowie weiteren Organisationen und Körperschaften erfolgt durch die für das Fachthema zuständige
+Stelle innerhalb der kantonalen Verwaltung und der Gerichte.
+1
+
+10
 
 Nr. 26a
 
-4 Projekte
-§ 11
-
-Strategische Informatikinitiativen
-Strategische Informatikinitiativen unterstützen die Ziele der Konzerninformatik und
-können mittels mehrerer Projekte und weiterer Aktivitäten umgesetzt werden.
+10 Schlussbestimmungen
+§ 32
 1
-
-2
-
-Der Regierungsrat beschliesst die Durchführung von strategischen Informatikinitiativen.
-3
-
-Die DIN bewirtschaftet die strategischen Informatikinitiativen.
-
-§ 12
-
-Informatikprojektportfolio
-Das Informatikprojektportfolio
-a.
-dient als Grundlage für die Informatikplanung und -budgetierung,
-b.
-enthält alle Projekte der Konzerninformatik und der Departementsinformatik, deren Gesamtkosten mindestens 50 000 Franken betragen,
-c.
-wird laufend nachgeführt.
-2
-Die DIN führt das Informatikprojektportfolio.
-1
-
-5 Betrieb
-§ 13
-
-Beschaffung
-Die DIN ist für sämtliche Informatikbeschaffungen zuständig, ausser für die Fachanwendungen der Departemente, der Staatskanzlei und der Gerichte. Dabei sollen Produktestandards evaluiert und bei Ausschreibungen und Beschaffungen angewendet werden.
-1
-
-§ 14
-
-Infrastruktur
-Die DIN ist für den Betrieb der Infrastruktur zuständig und richtet sich dabei nach international anerkannten Standards.
-1
-
-§ 15
-1
-
-Anwendungen
-Für die Bewirtschaftung der Querschnittanwendungen ist die DIN zuständig.
-
-2
-
-Für die Bewirtschaftung der Fachanwendungen sind die Departemente, die Staatskanzlei und die Gerichte zuständig.
-3
-
-Die DIN führt ein Anwendungsportfolio.
-
-Nr. 26a
-
-5
-
-6 Leistungen
-§ 16
-
-Kundenorientierung
-Die Informatik richtet sich nach den Bedürfnissen und Anforderungen der Leistungsbezüger aus. Dazu werden die Leistungen (Services) in Form von Produkten und Produktegruppen angeboten.
-1
-
-§ 17
-
-Leistungserbringer
-Für die Konzerninformatik ist die DIN die Leistungserbringerin. Sie kann bei Bedarf
-externe Dienstleister beiziehen.
-1
-
-2
-
-Für die Departementsinformatik gemäss § 6 sind die Departemente, die Staatskanzlei
-und die Gerichte die Leistungserbringer. Sie können bei Bedarf mittels Leistungsvereinbarung die DIN oder externe Dienstleister beiziehen.
-
-§ 18
-
-Leistungsbezüger
-Leistungsbezüger der Konzerninformatik und der Departementsinformatik sind die
-Dienststellen der kantonalen Verwaltung, die Gerichte und die Gemeinden des Kantons
-Luzern. Andere Stellen und Körperschaften der öffentlichen Hand können mittels Leistungsvereinbarung ebenfalls Leistungen beziehen.
-1
-
-§ 19
-
-Leistungskatalog
-Die DIN erstellt und bewirtschaftet einen Leistungskatalog, der mindestens die Leistungen (Services) der Konzerninformatik enthält.
-1
-
-2
-
-Die Ausgestaltung der Leistungen und die Regeln für ihre Abgeltung werden mit den
-Leistungsbezügern abgesprochen.
-3
-
-Der Leistungskatalog wird mindestens einmal jährlich nachgeführt. Er dient der Informatikplanung und als Grundlage für die Budgetierung der Informatik.
-
-§ 20
-
-Leistungsvereinbarungen
-Für jede Leistung, welche die DIN erbringt, wird eine Leistungsvereinbarung abgeschlossen.
-1
-
-§ 21
-
-Rechnungsstellung
-Die Leistungen werden auf der Grundlage der Leistungsvereinbarungen in Rechnung
-gestellt.
-1
-
-6
-
-Nr. 26a
-
-7 Budgetierung
-§ 22
-
-Koordination
-Die DIN koordiniert das Gesamtbudget des Kantons im Bereich der Informatik. Als
-Grundlagen dazu dienen das Informatikprojektportfolio und der Leistungskatalog.
-1
-
-§ 23
-
-Investitionsrechnung
-Die Informatikinvestitionen werden budgetiert:
-a.
-für die Konzerninformatik bei der DIN,
-b.
-für die Departementsinformatik bei den Departementen, der Staatskanzlei und den
-Gerichten.
-1
-
-§ 24 *
-
-Laufende Rechnung
-Die Leistungen der Konzerninformatik werden in der Laufenden Rechnung bei der
-DIN budgetiert, die übrigen Informatikleistungen bei den Leistungsbezügern.
-1
-
-8 Controlling
-§ 25
-
-Gegenstand
-Das Informatikcontrolling umfasst alle Massnahmen und Instrumente, die dazu dienen,
-den Informatikeinsatz und die Einhaltung der Vorschriften zur Informatik zu überprüfen
-und zu steuern.
-1
-
-§ 26
-
-Zuständigkeit
-Die DIN und die Organisations- und Informatikbeauftragten der Departemente, der
-Staatskanzlei und der Gerichte sind in ihrem Zuständigkeitsbereich für das Informatikcontrolling zuständig.
-1
-
-9 Schlussbestimmungen
-§ 27
-1
-
-6
 
 Aufhebung eines Erlasses
 
-Die Informatikverordnung vom 10. Dezember 20026 wird aufgehoben.
+Die Informatikverordnung vom 1. Juli 20088 wird aufgehoben.
 
-G 2002 625 (SRL Nr. 39)
-
-Nr. 26a
-
-§ 28
+§ 33
 1
-
-Inkrafttreten
-Die Verordnung tritt am 1. August 2008 in Kraft. Sie ist zu veröffentlichen.
-
-7
 
 8
 
+Inkrafttreten
+Die Verordnung tritt am 1. Juli 2016 in Kraft. Sie ist zu veröffentlichen.
+
+G 2008 313 (SRL Nr. 26a)
+
 Nr. 26a
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
-§ 2 Abs. 2
-§ 24
 
 Beschlussdatum
-01.07.2008
-21.05.2013
-10.06.2014
+17.06.2016
 
 Inkrafttreten
-01.08.2008
-01.08.2013
-01.07.2014
+01.07.2016
 
 Änderung
 Erstfassung
-geändert
-geändert
 
 Fundstelle G
-G 2008 313
-G 2013 266
-G 2014 278
+G 2016 101
+
+12
 
 Nr. 26a
 
-9
-
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-01.07.2008
-21.05.2013
-10.06.2014
+17.06.2016
 
 Inkrafttreten
-01.08.2008
-01.08.2013
-01.07.2014
+01.07.2016
 
 Element
 Erlass
-§ 2 Abs. 2
-§ 24
 
 Änderung
 Erstfassung
-geändert
-geändert
 
 Fundstelle G
-G 2008 313
-G 2013 266
-G 2014 278
+G 2016 101
