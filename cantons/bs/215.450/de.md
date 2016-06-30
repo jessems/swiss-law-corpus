@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.450"
 title: "Verordnung über die Räumung von Wohnräumen im Rahmen des Exmissionsverfahrens"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.450/versions/3316/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.450/versions/3865/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4784"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die Räumung von Wohnräumen im Rahmen des Exmissionsverfahrens
 
-Vom 20. Dezember 2011 (Stand 1. Januar 2012)
+Vom 20. Dezember 2011 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 14 des Gesetzes über die Einführung der Schweizerischen Zivilprozessordnung (EG ZPO) vom 13. Oktober 2010[^1],
+gestützt auf § 51 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^1], \*
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Diese Verordnung regelt die im Rahmen des Exmissionsverfahrens auf gerichtliche Bewilligung hin durchgeführte Räumung der Wohnräume der ausgewiesenen Mieterschaft sowie den Abtransport, die Einlagerung und Verwertung der zurückgelassenen Gegenstände.
+<sup>1</sup> Diese Verordnung regelt die im Rahmen des Exmissionsverfahrens auf gerichtliche Bewilligung hin durchgeführte Räumung der Wohnräume der ausgewiesenen Mieterschaft sowie den Abtransport, die Einlagerung und Verwertung der zurückgelassenen verwertbaren und persönlichen Gegenstände. \*
 
 <sup>2</sup> Die in § 3 genannten Behörden können für ihre Zuständigkeitsbereiche ergänzende Vorschriften betreffend die Durchführung des Exmissionsverfahrens erlassen.
 
@@ -47,13 +47,13 @@ beschliesst:
 
 <sup>1</sup> Das Zivilgericht (Weibeldienst) ist für die Räumung der Wohnräume und den Abtransport des Exmissionsguts zuständig.
 
-<sup>2</sup> Der Bereich Bevölkerungsdienste und Migration (BdM) des Justiz- und Sicherheitsdepartements des Kantons Basel-Stadt (JSD) ist für die kostenpflichtige Einlagerung und die Verwertung des Exmissionsguts im Sinne von § 14 EG ZPO zuständig. Die Zuständigkeit des Bereichs BdM beginnt mit Übergabe der gemäss § 5 inventarisierten Gegenstände beim Polizeilager, welches der Verwaltung des Bereichs BdM untersteht, oder bei einem Lagerhaus nach § 7 Abs. 2.
+<sup>2</sup> Der Bereich Bevölkerungsdienste und Migration (BdM) des Justiz- und Sicherheitsdepartements des Kantons Basel-Stadt (JSD) ist für die kostenpflichtige Einlagerung und die Verwertung des Exmissionsguts im Sinne von § 51 Abs. 2 und 3 GOG zuständig. Die Zuständigkeit des Bereichs BdM beginnt mit Übergabe der gemäss § 5 inventarisierten Gegenstände beim Polizeilager, welches der Verwaltung des Bereichs BdM untersteht, oder bei einem Lagerhaus nach § 7 Abs. 2. \*
 
 ## 4. Haftung
 
 ###### § 4
 
-<sup>1</sup> Die Haftung richtet sich nach § 14 Abs. 2 EG ZPO.
+<sup>1</sup> Die Haftung richtet sich nach § 51 Abs. 4 GOG. \*
 
 # II. Durchführung des Exmissionsverfahrens
 
@@ -154,11 +154,19 @@ KB 29.12.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.12.2011 | 01.01.2012 | Erlass | Erstfassung | KB 29.12.2011 |
+| 28.06.2016 | 01.07.2016 | Ingress | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 2 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 3 Abs. 2 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.07.2016 | § 4 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2011 | 01.01.2012 | Erstfassung | KB 29.12.2011 |
+| Ingress | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 2 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 3 Abs. 2 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
+| § 4 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 
-[^1]: SG 221.100.
+[^1]: SG 154.100.
