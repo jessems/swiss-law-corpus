@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.130"
 title: "Verordnung betreffend das Arbeitsgericht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.130/versions/3191/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.130/versions/3858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3134"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung betreffend das Arbeitsgericht \*
 
-Vom 19. September 1989 (Stand 1. Januar 2011)
+Vom 19. September 1989 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 4 Abs. 2 des Gesetzes betreffend Wahl und Organisation der Gerichte und der richterlichen Beamtungen (Gerichtsorganisationsgesetz) vom 27. Juni 1895[^1],
+gestützt auf § 23 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^1], \*
 
 beschliesst:
 
@@ -58,6 +58,7 @@ KB 04.10.1989
 | 21.12.2010 | 01.01.2011 | Erlasstitel | geändert | - |
 | 21.12.2010 | 01.01.2011 | § 1 | totalrevidiert | - |
 | 21.12.2010 | 01.01.2011 | § 2 Abs. 1 | geändert | - |
+| 28.06.2016 | 01.07.2016 | Ingress | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -65,6 +66,7 @@ KB 04.10.1989
 |---|---|---|---|---|
 | Erlass | 19.09.1989 | 05.10.1989 | Erstfassung | KB 04.10.1989 |
 | Erlasstitel | 21.12.2010 | 01.01.2011 | geändert | - |
+| Ingress | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 1 | 21.12.2010 | 01.01.2011 | totalrevidiert | - |
 | § 2 Abs. 1 | 21.12.2010 | 01.01.2011 | geändert | - |
 | § 3 | 11.03.2002 | 01.07.2003 | totalrevidiert | - |
