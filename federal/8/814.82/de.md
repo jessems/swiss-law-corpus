@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 1. Juli 2015)
+vom 10. November 2004 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -152,7 +152,7 @@ f.
 
 die gefährlichen Eigenschaften und die vorgesehene Gefahrenkennzeichnung auf der Etikette;
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung
 wurde im ganzen Text vorgenommen.
 
 814.82
@@ -1289,8 +1289,8 @@ Pestizid
 
 14
 
-Fassung gemäss Ziff. I der V des BAFU vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4503).
+Fassung gemäss Ziff. I der V des BAFU vom 11. April 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1405).
 
 13
 
@@ -1313,9 +1313,17 @@ Kategorie
 
 Pestizid
 
+Methamidophos
+
+10265-92-6
+
+Pestizid
+
 Monocrotophos
 
 6923-22-4
+
+Pestizid
 
 Parathion
 
@@ -1333,6 +1341,8 @@ Toxaphen
 
 8001-35-2
 
+Pestizid
+
 Alle Tributylzinn-Verbindungen,
 einschliesslich:
 – Tributylzinnoxid
@@ -1349,10 +1359,6 @@ Kombination enthalten von:
 – Thiram 15 % oder mehr
 
 Pestizid
-
-Pestizid
-Pestizid
-
 56-35-9
 1983-10-4
 2155-70-6
@@ -1365,13 +1371,6 @@ Pestizidformulierung
 17804-35-2
 1563-66-2
 137-26-8
-
-Methamidophos (lösliche flüssige Formulie- 10265-92-6
-rungen des Stoffes, deren Wirkstoffgehalt
-600 g/l übersteigt)
-
-sehr gefährliche
-Pestizidformulierung
 
 Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt
 1000 g/l übersteigt)
@@ -1421,6 +1420,20 @@ Kommerzielles Pentabromdiphenylether
 einschliesslich:
 – Tetrabromdiphenylether
 – Pentabromdiphenylether
+Perfluoroctansulfonsäure, Perfluoroctansulfonate, Perfluoroctansulfonamide und
+Perfluoroctansulfonyle, einschliesslich:
+– Perfluoroctansulfonsäure
+– Kalium-Perfluoroctansulfonat
+– Lithium-Perfluoroctansulfonat
+– Ammonium-Perfluoroctansulfonat
+– DiethanolammoniumPerfluoroctansulfonat
+– TetraethylammoniumPerfluoroctansulfonat
+– DidecyldimethylammoniumPerfluoroctansulfonat
+– N-Ethyl-Perfluoroctansulfonamid
+– N-Methyl-Perfluoroctansulfonamid
+– N-Ethyl-N-(2-hydroxyethyl)Perfluoroctansulfonamid
+– N-(2-hydroxyethyl)-N-MethylPerfluoroctansulfonamid
+– Perfluoroctansulfonylfluorid
 
 Relevante
 CAS-Nummer(n)
@@ -1439,35 +1452,19 @@ Industriechemikalie
 Industriechemikalie
 40088-47-9
 32534-81-9
-
-Perfluoroctansulfonsäure, Perfluoroctansulfonate, Perfluoroctansulfonamide und
-Perfluoroctansulfonyle, einschliesslich:
-1763-23-1
-– Perfluoroctansulfonsäure
-2795-39-3
-– Kalium-Perfluoroctansulfonat
-29457-72-5
-– Lithium-Perfluoroctansulfonat
-29081-56-9
-– Ammonium-Perfluoroctansulfonat
-70225-14-8
-– DiethanolammoniumPerfluoroctansulfonat
-56773-42-3
-– TetraethylammoniumPerfluoroctansulfonat
-251099-16-8
-– DidecyldimethylammoniumPerfluoroctansulfonat
-4151-50-2
-– N-Ethyl-Perfluoroctansulfonamid
-31506-32-8
-– N-Methyl-Perfluoroctansulfonamid
-1691-99-2
-– N-Ethyl-N-(2-hydroxyethyl)Perfluoroctansulfonamid
-24448-09-7
-– N-(2-hydroxyethyl)-N-MethylPerfluoroctansulfonamid
-307-35-7
-– Perfluoroctansulfonylfluorid
-
 Industriechemikalie
+1763-23-1
+2795-39-3
+29457-72-5
+29081-56-9
+70225-14-8
+56773-42-3
+251099-16-8
+4151-50-2
+31506-32-8
+1691-99-2
+24448-09-7
+307-35-7
 
 Polybromierte Biphenyle (PBB)
 
@@ -1523,17 +1520,14 @@ Tris(2,3-dibrompropyl)phosphat
 
 Industriechemikalie
 
-*
-
-Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
-entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige
-Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document,
-DGD)15.
+* Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der
+entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige Dokument
+zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document, DGD)15.
 
 15
 
-Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung
-bezogen, kostenlos eingesehen oder unter der Internetadresse www.pic.int >
-The Convention > Chemicals abgerufen werden.
-
 16
+
+Die Texte dieser Dokumente können beim BAFU, 3003 Bern,
+gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
+www.pic.int > The Convention > Chemicals abgerufen werden.
