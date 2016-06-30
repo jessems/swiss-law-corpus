@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20150101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ par chemin de fer et par installation à câbles
 742.412
 
 (RSD)
-du 31 octobre 2012 (Etat le 1er janvier 2015)
+du 31 octobre 2012 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
-vu les art. 5, al. 1, 10, al. 4, et 14 de la loi du 19 décembre 2008
-sur le transport de marchandises1,
-vu l’art. 48a, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration2,
+vu les art. 5, al. 1, 20, al. 3, et 24, al. 1, de la loi du 25 septembre 2015 sur le
+transport de marchandises1,
+vu l’art. 48a, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
+de l’administration2,3
 arrête:
 
 Art. 1
@@ -54,7 +54,7 @@ Art. 2
 
 Rapport avec l’ordonnance sur les conseillers à la sécurité
 
-Les dispositions de l’ordonnance du 15 juin 2001 sur les conseillers à la sécurité3
+Les dispositions de l’ordonnance du 15 juin 2001 sur les conseillers à la sécurité4
 s’appliquent en outre aux personnes physiques ou morales qui transportent, emballent, remplissent, expédient, chargent ou déchargent des marchandises dangereuses.
 
 RO 2012 6541
@@ -63,6 +63,9 @@ RS 742.41
 2
 RS 172.010
 3
+Nouvelle teneur selon le ch. II 6 de l’annexe à l’O du 25 mai 2016 sur le transport de
+marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+4
 RS 741.622
 
 1
@@ -76,8 +79,8 @@ Droit international
 
 1 Le règlement concernant le transport international ferroviaire des marchandises
 
-dangereuses (RID), appendice C à la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)4 dans la version du protocole modificateur
-du 3 juin 19995 s’applique également au transport de marchandises dangereuses par
+dangereuses (RID), appendice C à la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)5 dans la version du protocole modificateur
+du 3 juin 19996 s’applique également au transport de marchandises dangereuses par
 chemin de fer et par installation à câbles dans le trafic national.
 2 La version applicable du RID est indiquée à l’annexe 1.
 
@@ -119,7 +122,7 @@ si le but de cette dernière est sauvegardé.
 classification des marchandises dangereuses selon la partie 2 du RID, il doit joindre
 un rapport d’experts à sa demande. Ce rapport doit être dressé par des experts qui
 satisfont aux exigences visées à l’annexe 3 de l’ordonnance du 31 octobre 2012 sur
-les contenants de marchandises dangereuses6.
+les contenants de marchandises dangereuses7.
 Art. 6
 
 Modifications du RID
@@ -127,9 +130,9 @@ Modifications du RID
 1 L’OFT décide si les modifications du RID sont acceptées ou non.
 2 Le DETEC adapte l’annexe 1 aux modifications du RID.
 
-4
 5
 6
+7
 
 2
 
@@ -256,14 +259,14 @@ par chemin de fer et par installation à câbles. O
 
 742.412
 
-Annexe 17
+Annexe 18
 (art. 3, al. 2)
 
 Version applicable du RID
-Sont applicables les prescriptions de l’édition 2015 du RID8.
+Sont applicables les prescriptions de l’édition 2015 du RID9.
 
-7
 8
+9
 
 Nouvelle teneur selon le ch. I al. 1 de l’O du DETEC du 19 nov. 2014, en vigueur depuis
 le 1er janv. 2015 (RO 2014 4349).
@@ -279,24 +282,24 @@ ferroviaires (OTIF), www.otif.org
 
 Chemins de fer
 
-Annexe 2.19
+Annexe 2.110
 (art. 5, al. 1)
 
-Dérogations à certaines prescriptions du RID
-pour le transport de marchandises dangereuses
-par chemin de fer en trafic national
+Dérogations à certaines prescriptions du RID pour le
+transport de marchandises dangereuses par chemin de fer en
+trafic national
 Numéros des
 prescriptions RID
 
-Prescriptions dérogatoires pour le transport de marchandises dangereuses
-par chemin de fer en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses par chemin
+de fer en trafic national
 
 1.1.4.4
 
 Les véhicules routiers convoyés par ferroutage et leur contenu doivent
 satisfaire aux exigences de l’appendice 3 de l’ordonnance du
 29 novembre 2002 relative au transport des marchandises dangereuses
-par route (SDR)10.
+par route (SDR)11.
 Les explosifs qui sont destinés au déclenchement d’avalanches et qui
 doivent être transportés prêts à l’emploi ne sont pas soumis aux
 prescriptions du RID lorsque les conditions suivantes sont remplies:
@@ -309,7 +312,7 @@ d’une course de service;
 – seul le personnel requis pour effectuer le transport est admis à bord
 (chemin de fer, installation de transport à câbles) en sus des responsables du minage;
 – les responsables du minage sont titulaires du permis requis conformément aux art. 51 à 60 de l’ordonnance du 27 novembre 2000
-sur les explosifs11.
+sur les explosifs12.
 Les récipients destinés à la plongée sous-marine contenant des gaz du
 code de classification 1A et 1O doivent subir tous les deux ans et demi
 un examen visuel et tous les cinq ans un examen périodique complet.
@@ -333,9 +336,9 @@ colis exemptés).
 5.3.1.5
 5.3.6
 
-9
 10
 11
+12
 
 6
 
@@ -352,8 +355,8 @@ par chemin de fer et par installation à câbles. O
 Numéros des
 prescriptions RID
 
-Prescriptions dérogatoires pour le transport de marchandises dangereuses
-par chemin de fer en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses par chemin
+de fer en trafic national
 
 5.4.1.1.1
 
@@ -398,17 +401,17 @@ Chemins de fer
 Annexe 2.2
 (art. 5, al. 1)
 
-Dérogations à certaines prescriptions du RID
-pour le transport de marchandises dangereuses
-par installation à câbles en trafic national
+Dérogations à certaines prescriptions du RID pour le
+transport de marchandises dangereuses par installation à câbles
+en trafic national
 En sus des dérogations énumérées à l’annexe 2.1, les dérogations suivantes
 s’appliquent au transport de marchandises dangereuses par installations à câbles en
 trafic national:
 Numéros des
 prescriptions RID
 
-Prescriptions dérogatoires pour le transport de marchandises dangereuses
-par installation à câbles en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses par
+installation à câbles en trafic national
 
 1.10.3
 3.3
@@ -455,13 +458,13 @@ Annexe 3
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du DETEC du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer et par installation à câbles12 est abrogée.
+L’ordonnance du DETEC du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer et par installation à câbles13 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-…13
+…14
 
-12
 13
+14
 
 [RO 1996 3436, 2008 5747 annexe ch. 19 5995]
 Les mod. peuvent être consultées au RO 2012 6541.
