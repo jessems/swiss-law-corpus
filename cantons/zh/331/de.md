@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331"
 title: "Straf- und Justizvollzugsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125199/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/125202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22445"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Straf- und Justizvollzugsgesetz (StJVG)
 Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Regierungsrates vom 6. Dezember 20052 und der Kommission für Justiz und öffentliche Sicherheit
 vom 9. Mai 2006,
-auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches6 vom 13. Dezember 2002 und des Jugendstrafgesetzes vom
-20. Juni 20037,
+auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches6
+vom 13. Dezember 2002 und des Jugendstrafgesetzes vom 20. Juni 20037,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -27,8 +27,9 @@ beschliesst:
 rischen Strafgesetzbuches6 im Bereich der Übertretungen und regelt
 den Vollzug der strafrechtlichen Sanktionen (Justizvollzug).
 § 2. 1 Die allgemeinen Bestimmungen des Strafgesetzbuches6 sowie Verhältnis zum
-das Jugendstrafgesetz7 gelten auch für alle nach kantonalem Recht StGB und JStG
-strafbaren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben vorbehalten.
+das Jugendstrafgesetz7 gelten auch für alle nach kantonalem Recht straf- StGB und JStG
+baren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben
+vorbehalten.
 2 Die Bestimmungen des Strafgesetzbuches6 (Art. 333 und 334) und
 des Jugendstrafgesetzes7 über dessen Verhältnis zu den Vorschriften
 anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
@@ -38,21 +39,18 @@ die Gegenstände erlassen, für die das Strafgesetzbuch6 eine Verordnungskompete
 Direktion
 vollzug zuständige Direktion des Regierungsrates.
 
-1. 1. 11 - 71
+2. Abschnitt: Kantonales Übertretungsstrafrecht
+§ 4. Wer in Notwehr oder in einem Notstand einen Menschen Unterlassung
+getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort von Anzeigen
+einer Behörde anzuzeigen, wird mit Busse bestraft.
+
+1. 7. 16 - 93
 
 1
 
 331
 
 Straf- und Justizvollzugsgesetz (StJVG)
-
-2. Abschnitt: Kantonales Übertretungsstrafrecht
-Unterlassung
-von Anzeigen
-
-§ 4. Wer in Notwehr oder in einem Notstand einen Menschen
-getötet oder schwer verletzt hat und es unterlässt, den Vorfall sofort
-einer Behörde anzuzeigen, wird mit Busse bestraft.
 
 Ausbeutung der
 Leichtgläubigkeit
@@ -103,6 +101,7 @@ Vermummungsverbot
 § 10. 1 Wer sich bei bewilligungspflichtigen Versammlungen, Demonstrationen und sonstigen Menschenansammlungen auf öffentlichem Grund unkenntlich macht, wird mit Busse bestraft. Die Untersuchung und Beurteilung der Übertretung steht dem Statthalteramt
 zu.
 2 Es können Ausnahmen bewilligt werden.
+
 2
 
 Straf- und Justizvollzugsgesetz (StJVG)
@@ -121,9 +120,9 @@ b. Stempel von Behörden oder Firmen anfertigt oder liefert, obgleich
 die Berechtigung des Bestellers zweifelhaft oder der Zweck verdächtig ist.
 § 13. Wer Diebes- oder Mordwerkzeug in Gewahrsam hat oder Verbrechervon einer anderen Person verwahren lässt oder es einer solchen über- werkzeug
 lässt, obwohl er weiss oder damit rechnen muss, dass das Werkzeug zur
-Verwendung bei Diebstahl, Raub oder Tötung bestimmt ist, wird,
-wenn die Tat nicht nach anderer Vorschrift mit schwererer Strafe
-bedroht ist, mit Busse bestraft. Das Werkzeug wird eingezogen.
+Verwendung bei Diebstahl, Raub oder Tötung bestimmt ist, wird, wenn
+die Tat nicht nach anderer Vorschrift mit schwererer Strafe bedroht
+ist, mit Busse bestraft. Das Werkzeug wird eingezogen.
 
 3. Abschnitt: Der Justizvollzug
 A. Zuständigkeiten
@@ -146,7 +145,7 @@ StGB6 verhängt, ist für deren Vollzug zuständig.
 
 Art. 68 ff. StGB
 
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 3
 
@@ -160,8 +159,9 @@ an Private
 
 § 17.12 1 Die Direktion kann nach Massgabe von Art. 379 StGB6,
 Art. 16 Abs. 4 und Art. 27 Abs. 6 JStG7 sowie Art. 42 Abs. 2 JStPO9 den
-Vollzug von Strafen und Massnahmen für Erwachsene und Jugendliche ganz oder teilweise Einrichtungen mit privater Trägerschaft übertragen. Für den Vollzug ambulanter Massnahmen für Erwachsene
-oder jugendstrafrechtlicher Schutzmassnahmen kann sie selbstständige Therapeutinnen und Therapeuten oder andere geeignete Privatpersonen beiziehen.
+Vollzug von Strafen und Massnahmen für Erwachsene und Jugendliche ganz oder teilweise Einrichtungen mit privater Trägerschaft übertragen. Für den Vollzug ambulanter Massnahmen für Erwachsene oder
+jugendstrafrechtlicher Schutzmassnahmen kann sie selbstständige Therapeutinnen und Therapeuten oder andere geeignete Privatpersonen
+beiziehen.
 2 Die beauftragten Einrichtungen und Personen verfügen über die
 erforderliche fachliche Kompetenz und orientieren sich bei Erwachsenen an den Vollzugsgrundsätzen von Art. 74, 75 und 90 StGB6, bei
 Jugendlichen an den Vollzugsgrundsätzen gemäss Art. 2 JStG7 und
@@ -170,12 +170,14 @@ nötigen Anforderungen fest. Sie kann Leistungsvereinbarungen abschliessen.
 3 Öffentliche Vollzugseinrichtungen können unter Beachtung von
 Abs. 2 für die Erfüllung einzelner Aufgaben Private beiziehen.
 4 Werden Aufgaben an Private übertragen, bleibt die Direktion für
-die Anordnung hoheitlicher Entscheide zuständig. Vorbehalten bleiben §§ 23–23 b und 35 b.
+die Anordnung hoheitlicher Entscheide zuständig. Vorbehalten bleiben
+§§ 23–23 b und 35 b.
 
 Fachkommission
 
-§ 18. Der Regierungsrat ist für die Wahl der Kommission im
-Sinne von Art. 62 d und 64 b StGB6 zuständig. Er regelt die Einzelheiten in einer Verordnung.
+§ 18. Der Regierungsrat ist für die Wahl der Kommission im Sinne
+von Art. 62 d und 64 b StGB6 zuständig. Er regelt die Einzelheiten in
+einer Verordnung.
 
 Justizvollzugskommission
 
@@ -215,9 +217,8 @@ Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und
 Entscheides von Haftgründen gemäss Abs. 1, beantragt sie der Verfahrensleitung die Anordnung von Sicherheitshaft.
 4 Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 § 22 a.11 1 Die für den Vollzug zuständige Amtsstelle kann eine b. Nach Antritt
-Person in Sicherheitshaft setzen, wenn die freiheitsentziehende Mass- einer Massnahme vorübergehend undurchführbar ist und dies zu einer erheb- nahme
-lichen Gefährdung der Öffentlichkeit oder des Massnahmenzwecks
-führt.
+Person in Sicherheitshaft setzen, wenn die freiheitsentziehende Mass- einer Massnahme vorübergehend undurchführbar ist und dies zu einer erheblichen nahme
+Gefährdung der Öffentlichkeit oder des Massnahmenzwecks führt.
 2 Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 § 23.12 1 Physischer oder anderer unmittelbar wirksamer Zwang Anwendung
 darf gegenüber Jugendlichen und Erwachsenen im Straf- und Mass- unmittelbaren
@@ -230,7 +231,7 @@ b. um die Flucht von im Straf- und Massnahmenvollzug befindlichen
 Personen zu verhindern oder um flüchtige Personen wieder zu
 ergreifen.
 
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 5
 
@@ -245,8 +246,7 @@ Sicherheit oder Ordnung aufrecht zu erhalten oder wieder herzustellen.
 Andere Sicherheits- und
 Schutzmassnahmen
 
-§ 23 a.11 Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder Ordnung können anstelle oder neben
-unmittelbarem Zwang andere Massnahmen angeordnet werden wie
+§ 23 a.11 Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder Ordnung können anstelle oder neben unmittelbarem Zwang andere Massnahmen angeordnet werden wie
 a. der Entzug von Gegenständen, die missbräuchlich verwendet wurden oder deren missbräuchliche Verwendung zu befürchten ist,
 b. die vorübergehende Beschränkung des Gemeinschaftsbetriebs oder
 der Ausschluss Einzelner vom Gemeinschaftsbetrieb,
@@ -273,20 +273,26 @@ d. aus der Vollzugseinrichtung ausbricht oder entweicht,
 e. von einer externen Beschäftigung, vom Urlaub oder vom Ausgang
 nicht, verspätet, alkoholisiert oder unter Drogeneinfluss zurückkehrt,
 f. Waffen, waffenähnliche, zur Verwendung als Waffe taugliche oder
-andere gefährliche Gegenstände in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie herstellt, besitzt oder weitergibt,
-g. Drogen, Alkohol oder ihr oder ihm nicht zustehende Medikamente in die Vollzugseinrichtung einführt, sie von einer Besucherin
-oder einem Besucher entgegennimmt, sie herstellt, besitzt, konsumiert, weitergibt oder damit handelt,
+andere gefährliche Gegenstände in die Vollzugseinrichtung einführt,
+sie von einer Besucherin oder einem Besucher entgegennimmt, sie
+herstellt, besitzt oder weitergibt,
+g. Drogen, Alkohol oder ihr oder ihm nicht zustehende Medikamente
+in die Vollzugseinrichtung einführt, sie von einer Besucherin oder
+einem Besucher entgegennimmt, sie herstellt, besitzt, konsumiert,
+weitergibt oder damit handelt,
 6
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
 331
 
-h. unerlaubte Kommunikationsmittel, Texte, Bilder oder Datenträger in die Vollzugseinrichtung einführt, sie von einer Besucherin
-oder einem Besucher entgegennimmt, sie in der Vollzugseinrichtung herstellt, benutzt, besitzt, weitergibt oder damit handelt,
-i. unerlaubte Geldbeträge in die Vollzugseinrichtung einführt, sie
-von einer Besucherin oder einem Besucher entgegennimmt, sie in
-der Vollzugseinrichtung besitzt oder weitergibt,
+h. unerlaubte Kommunikationsmittel, Texte, Bilder oder Datenträger
+in die Vollzugseinrichtung einführt, sie von einer Besucherin oder
+einem Besucher entgegennimmt, sie in der Vollzugseinrichtung
+herstellt, benutzt, besitzt, weitergibt oder damit handelt,
+i. unerlaubte Geldbeträge in die Vollzugseinrichtung einführt, sie von
+einer Besucherin oder einem Besucher entgegennimmt, sie in der
+Vollzugseinrichtung besitzt oder weitergibt,
 j. Kontrollen vereitelt, umgeht oder verfälscht,
 k. Weisungen und Ermahnungen des Personals zuwiderhandelt.
 3 Die Beteiligung an einem Disziplinarvergehen, die Anstiftung
@@ -316,7 +322,7 @@ werden.
 3 Wenn es das bisherige Verhalten der eingewiesenen Person rechtfertigt, kann der Vollzug der Disziplinarmassnahme unter Ansetzung
 einer Probezeit bis zu sechs Monaten aufgeschoben werden.
 
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 7
 
@@ -342,8 +348,8 @@ werde ausdrücklich erteilt.
 
 Dienstleistungen
 
-§ 24. 1 Die Direktion erbringt Dienstleistungen mit direktem
-Kontakt zu verurteilten oder vor der Verurteilung inhaftierten Personen mit eigenem Personal. Dazu gehören insbesondere12
+§ 24. 1 Die Direktion erbringt Dienstleistungen mit direktem Kontakt zu verurteilten oder vor der Verurteilung inhaftierten Personen
+mit eigenem Personal. Dazu gehören insbesondere12
 a. die medizinische Versorgung,
 b. die psychiatrisch-psychologische Betreuung und Behandlung,
 c. die soziale Beratung und seelsorgerische Hilfe,
@@ -351,8 +357,8 @@ d. die Ausbildung eingewiesener Verurteilter.
 2 Kann die Leistung nicht mit eigenem Personal erbracht werden,
 beauftragt die Direktion Sachverständige.
 3 Personen, die sich im Straf- oder Massnahmevollzug befinden,
-haben keinen Anspruch auf freie Wahl der Leistungserbringenden
-oder der Behandlungsmethode.
+haben keinen Anspruch auf freie Wahl der Leistungserbringenden oder
+der Behandlungsmethode.
 
 Zustellung von
 Entscheiden
@@ -375,18 +381,19 @@ oder stationäre Massnahme und ist die verurteilte Person mit dem
 sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt
 diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-§ 26. 1 Nach rechtskräftiger Verurteilung einer Person stellen Bekanntgabe
-Strafverfolgungsbehörden und Gerichte der für den Strafvollzug zu- von Personenständigen Verwaltungseinheit auf deren Verlangen sämtliche für den daten
-a. An AmtsVollzug erforderlichen Akten zu.
+§ 26.15 1 Nach rechtskräftiger Verurteilung einer Person und bei Bekanntgabe
+Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungs- von Personenbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf daten
+An Amtsderen Verlangen sämtliche für den Vollzug erforderlichen Akten zu. a.
 stellen und
-2 Mitarbeitende der Direktion sind im Rahmen ihrer dienstlichen Betroffene
-Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-,
-Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete
-Aufgabenerfüllung geeignet und erforderlich ist.
-3 Jede Person hat Anspruch auf Zugang zu den über sie geführten
-Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das
-Recht auf Zugang zu ihrer Krankengeschichte. § 18 des Datenschutzgesetzes3 bleibt vorbehalten.
-4 Die Vollzugsakten umfassen nebst den grundlegenden Akten des
+2 Mit dem Vollzug Beauftragte sind im Rahmen ihrer Tätigkeit be- Betroffene
+rechtigt, alle über eine Person angelegten Untersuchungs-, Gerichtsund Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
+3 Ärztliche Mitarbeitende der für den Vollzug zuständigen Amtsstelle und in ihrem Auftrag tätige Ärztinnen und Ärzte sind zur Einsichtnahme in die Patientendokumentation und ärztlichen Berichte
+über Personen, die sich im Straf- oder Massnahmenvollzug befinden,
+berechtigt, wenn dies für ihre Aufgabenerfüllung notwendig ist.
+4 Jede Person hat Anspruch auf Zugang zu den über sie geführten
+Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das Recht
+auf Zugang zu ihrer Patientendokumentation.
+5 Die Vollzugsakten umfassen nebst den grundlegenden Akten des
 Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren
 wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 § 27. 1 Folgende Personen werden auf schriftliches Gesuch hin b. An Dritte
@@ -397,61 +404,92 @@ körperlichen, sexuellen oder psychischen Integrität beeinträchtigten,
 b. andere Personen, die gegenüber der verurteilten Person ein höheres
 schutzwürdiges Interesse an der Information nachweisen können.
 2 Die Verurteilten werden über die Mitteilung nicht informiert.
-§ 28. Der verurteilten Person zustehende Versicherungsleistun- Kostenbeteiligung
-gen für Behandlungen werden zur Kostendeckung verwendet.
-§ 29.12 1 Anordnungen der Verwaltungsbehörden können gemäss Rechtsmittel
-dem Verwaltungsrechtspflegegesetz vom 24. Mai 19594 angefochten
-werden.10
-2 Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2
-StGB6 gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
+§ 27 a.14 1 Die für den Vollzug zuständige Amtsstelle bewahrt ihre AktenAkten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf. aufbewahrung
+2 Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
 
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 9
 
 331
-Aufsichtsbeschwerde
-
-Vollzugsverordnung
-
-Interkantonale
-Vereinbarungen
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
+Zugriff auf
+Vollzugsdaten
+a. Zugriffsberechtigte
+
+§ 27 b.14 Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten,
+einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
+a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG5,
+b. der Kantonspolizei und den kommunalen Polizeien.
+
+b. Voraussetzungen
+und Umfang
+des Zugriffs
+
+§ 27 c.14 1 Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere
+zur Erforschung des Aufenthaltsortes von Personen.
+2 Der Regierungsrat stellt sicher, dass der Zugriff der berechtigten
+Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten
+beschränkt ist.
+3 Er regelt die Einzelheiten des Zugriffs auf die Vollzugsdaten,
+erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte.
+
+Kostenbeteiligung
+
+§ 28. Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen werden zur Kostendeckung verwendet.
+
+Rechtsmittel
+
+§ 29.12 1 Anordnungen der Verwaltungsbehörden können gemäss
+dem Verwaltungsrechtspflegegesetz vom 24. Mai 19594 angefochten
+werden.10
+2 Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2
+StGB6 gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung
+von Rechtsmitteln legitimiert.
+
+Aufsichtsbeschwerde
+
 § 30. Personen, die sich im Straf- oder Massnahmevollzug befinden, können gegen das Verhalten von Mitarbeitenden des Justizvollzugs bei der Leitung der betreffenden Verwaltungseinheit Beschwerde
 führen.
+
+Vollzugsverordnung
+
 § 31. 1 Der Regierungsrat regelt durch Verordnung:
 die Verfahren zur Vorbereitung, Durchführung und Beendigung
-der gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen sowie des vorzeitigen Straf- und Massnahmeantritts,
+der gemeinnützigen Arbeit, der Freiheitsstrafen und Massnahmen
+sowie des vorzeitigen Straf- und Massnahmeantritts,
 b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
 c. die Durchführung der Bewährungshilfe und der Weisungskontrolle,
 d.12 die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17,
-e. die Einzelheiten der Verpflichtung der verurteilten Person zur
-teilweisen Kostenübernahme gemäss Art. 380 StGB6,
-f.12 Einzelheiten zum Disziplinarrecht.
-2 Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG5 Regelungen über die Bestellung von Sachverständigen erlassen.11
 a.
-
-§ 32. Der Regierungsrat kann mit andern Kantonen Vereinbarungen treffen
-a. über den Vollzug von Strafen und Massnahmen sowie der Bewährungshilfe durch ausserkantonale Anstalten und Dienste, die
-Übernahme des Vollzugs ausserkantonaler Sanktionen und die
-dabei zur Anwendung gelangenden Tarife,
-b. zur Vereinheitlichung der Verfahrensvoraussetzungen für die gemeinnützige Arbeit, die Freiheitsstrafen und Massnahmen sowie
-den vorzeitigen Straf- und Massnahmeantritt,
-c. zur Vereinheitlichung des Vollzugs von freiheitsentziehenden
-Sanktionen in staatlichen Einrichtungen,
-d. zur gemeinsamen Planung eines bedarfsgerechten Platzangebots
-für freiheitsentziehende Sanktionen,
-e. über den gemeinsamen Betrieb von Ausbildungseinrichtungen für
-das Vollzugspersonal,
-f. über die Fachkommission gemäss § 18.
 
 10
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
 331
+
+e.
+
+die Einzelheiten der Verpflichtung der verurteilten Person zur
+teilweisen Kostenübernahme gemäss Art. 380 StGB6,
+f.12 Einzelheiten zum Disziplinarrecht.
+2 Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG5 Regelungen über die Bestellung von Sachverständigen erlassen.11
+§ 32. Der Regierungsrat kann mit andern Kantonen Vereinbarun- Interkantonale
+Vereinbarungen
+gen treffen
+a. über den Vollzug von Strafen und Massnahmen sowie der Bewährungshilfe durch ausserkantonale Anstalten und Dienste, die Übernahme des Vollzugs ausserkantonaler Sanktionen und die dabei zur
+Anwendung gelangenden Tarife,
+b. zur Vereinheitlichung der Verfahrensvoraussetzungen für die gemeinnützige Arbeit, die Freiheitsstrafen und Massnahmen sowie
+den vorzeitigen Straf- und Massnahmeantritt,
+c. zur Vereinheitlichung des Vollzugs von freiheitsentziehenden Sanktionen in staatlichen Einrichtungen,
+d. zur gemeinsamen Planung eines bedarfsgerechten Platzangebots
+für freiheitsentziehende Sanktionen,
+e. über den gemeinsamen Betrieb von Ausbildungseinrichtungen für
+das Vollzugspersonal,
+f. über die Fachkommission gemäss § 18.
 
 C. Besondere Vorschriften über den Vollzug jugendstrafrechtlicher
 Sanktionen
@@ -462,37 +500,10 @@ Jugendhilfe bei, namentlich wenn diese sich mit dem Fall schon befasst
 haben.
 § 34.13
 § 35.12 Entscheide, die nicht gemäss Art. 43 JStPO9 anfechtbar Rechtsmittel
-sind, können gemäss dem Verwaltungsrechtspflegegesetz4 angefochten werden.
-§ 35 a.11 Entziehen sich Jugendliche dem Vollzug der Schutzmass- Sicherung des
-nahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharr- Sanktionenlich, kann die Jugendanwältin oder der Jugendanwalt sie vorüber- vollzugs
-gehend in Haft setzen.
-§ 35 b.11 1 Jugendliche, die nach Jugendstrafrecht in Vollzugsein- Disziplinarrecht
-richtungen oder in öffentliche oder private Jugendheime eingewiesen a. Grundsatz
-sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
-a. Hausordnungen, Reglemente oder andere Vollzugsvorschriften,
-b. im Rahmen der Vollzugsplanung auferlegte Verpflichtungen.
-2 Unter Vorbehalt der nachfolgenden Bestimmungen gilt das Disziplinarrecht für Erwachsene sinngemäss (§§ 23 b ff.).
-3 Vorwiegend pädagogische Massnahmen von geringer Schwere
-oder Bedeutung können nicht mit Rechtsmitteln angefochten werden.
-4 Für Personen, die nach dem vollendeten 18. Altersjahr ein Disziplinarvergehen begehen, gilt das Disziplinarrecht für Erwachsene.
-a.
-b.
-c.
-d.
-e.
+sind, können gemäss dem Verwaltungsrechtspflegegesetz4 angefochten
+werden.
 
-§ 35 c.11 1 Disziplinarmassnahmen für Jugendliche sind:
-b. Disziplinarmassnahmen
-der schriftliche Verweis,
-die Verpflichtung zu gemeinnütziger Arbeitsleistung,
-die Einschränkung oder der Entzug der Verfügung über Geldmittel
-bis zu einem Monat,
-die Einschränkung des Besuchs- und Korrespondenzrechts bis zu
-einem Monat,
-die Einschränkung oder der Ausschluss von Freizeitaktivitäten und
-vom Gemeinschaftsbetrieb bis zu zwei Monaten,
-
-1. 1. 11 - 71
+1. 7. 16 - 93
 
 11
 
@@ -500,9 +511,35 @@ vom Gemeinschaftsbetrieb bis zu zwei Monaten,
 
 Straf- und Justizvollzugsgesetz (StJVG)
 
-f.
+Sicherung des
+Sanktionenvollzugs
 
-die Einschränkung oder das Verbot des Gebrauchs von Print- oder
+§ 35 a.11 Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen.
+
+Disziplinarrecht
+a. Grundsatz
+
+§ 35 b.11 1 Jugendliche, die nach Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen
+sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
+a. Hausordnungen, Reglemente oder andere Vollzugsvorschriften,
+b. im Rahmen der Vollzugsplanung auferlegte Verpflichtungen.
+2 Unter Vorbehalt der nachfolgenden Bestimmungen gilt das Disziplinarrecht für Erwachsene sinngemäss (§§ 23 b ff.).
+3 Vorwiegend pädagogische Massnahmen von geringer Schwere
+oder Bedeutung können nicht mit Rechtsmitteln angefochten werden.
+4 Für Personen, die nach dem vollendeten 18. Altersjahr ein Disziplinarvergehen begehen, gilt das Disziplinarrecht für Erwachsene.
+
+b. Disziplinarmassnahmen
+
+§ 35 c.11 1 Disziplinarmassnahmen für Jugendliche sind:
+a. der schriftliche Verweis,
+b. die Verpflichtung zu gemeinnütziger Arbeitsleistung,
+c. die Einschränkung oder der Entzug der Verfügung über Geldmittel
+bis zu einem Monat,
+d. die Einschränkung des Besuchs- und Korrespondenzrechts bis zu
+einem Monat,
+e. die Einschränkung oder der Ausschluss von Freizeitaktivitäten und
+vom Gemeinschaftsbetrieb bis zu zwei Monaten,
+f. die Einschränkung oder das Verbot des Gebrauchs von Print- oder
 elektronischen Medien, Mobiltelefonen und Ton- oder Bildwiedergabegeräten bis zu zwei Monaten,
 g. die Einschränkung oder Sperre des Ausgangs und Urlaubs bis zu
 zwei Monaten,
@@ -512,26 +549,23 @@ i. Zellen- oder Zimmereinschluss sowie Arrest bis zu sieben Tagen.
 lit. c–g verdoppelt werden.
 3 Der Vollzug der Disziplinarmassnahme kann unter Ansetzung
 einer Probezeit bis zu drei Monaten aufgeschoben werden.
+
 c. Offene
 Institutionen
 
 § 35 d.11 In offenen Institutionen sind die Disziplinarmassnahmen
 des Zellen- oder Zimmereinschlusses sowie des Arrestes gemäss § 35 c
 Abs. 1 lit. i nicht zulässig.
+12
 
-Strafvollzugskosten
+Straf- und Justizvollzugsgesetz (StJVG)
 
-§ 36. Die Direktion entscheidet auf Antrag der Jugendanwaltschaft über den Beitrag von Verurteilten an die Strafvollzugskosten.
+331
 
-Massnahmevollzugskosten
-
-§ 37. Die Direktion erhebt aufgrund der Abklärungen und des
-Antrages der Jugendanwaltschaft von Verurteilten und ihren Eltern
+§ 36. Die Direktion entscheidet auf Antrag der Jugendanwalt- Strafvollzugsschaft über den Beitrag von Verurteilten an die Strafvollzugskosten. kosten
+§ 37. Die Direktion erhebt aufgrund der Abklärungen und des MassnahmeAntrages der Jugendanwaltschaft von Verurteilten und ihren Eltern vollzugskosten
 angemessene Ersatzleistungen. Versicherungsleistungen und Schulbeiträge, auf welche Verurteilte einen Rechtsanspruch haben, werden
 zur Kostendeckung verwendet.
-
-Vollzugsverordnung
-
 a.
 b.
 c.
@@ -543,31 +577,21 @@ die Begleitung nach bedingter Entlassung,
 den Kostenbezug,
 Einzelheiten zum Disziplinarrecht.
 
+Vollzugsverordnung
+
 4. Abschnitt: Schlussbestimmungen
-Anordnung von
+§ 39. Wo das kantonale Recht eine Bestrafung mit Haft vorsieht, Anordnung von
 Haft
-
-§ 39. Wo das kantonale Recht eine Bestrafung mit Haft vorsieht,
 kann nur Busse gemäss Art. 106 StGB6 ausgesprochen werden.
-
-Übergangsbestimmungen
-a. Geltendes
-Recht
-
 § 40. 1 Dieses Gesetz gilt auch für rechtshängige Verfahren.
-2 Die Dauer der Fristen, die im Zeitpunkt des Inkrafttretens laufen,
+Übergangs2 Die Dauer der Fristen, die im Zeitpunkt des Inkrafttretens laufen, bestimmungen
+a. Geltendes
 richtet sich nach bisherigem Recht.
-
-12
-
-Straf- und Justizvollzugsgesetz (StJVG)
-
-331
-
+Recht
 § 41. 1 Die Zuständigkeit der Instanz, bei der ein Verfahren im b. Zuständigkeit
 Zeitpunkt des Inkrafttretens rechtshängig ist, beurteilt sich nach bisherigem Recht.
-2 Für die Zulässigkeit eines Rechtsmittels und für die aufschiebende Wirkung ist der Zeitpunkt der Ausfällung des angefochtenen
-Entscheides massgebend.
+2 Für die Zulässigkeit eines Rechtsmittels und für die aufschiebende
+Wirkung ist der Zeitpunkt der Ausfällung des angefochtenen Entscheides massgebend.
 § 42. Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das Aufhebung biskantonale Strafrecht und den Vollzug von Strafen und Massnahmen herigen Rechts
 vom 30. Juni 1974 aufgehoben.
 
@@ -575,11 +599,22 @@ vom 30. Juni 1974 aufgehoben.
 
 OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 ABl 2005, 1483.
-3 Heute § 23 des Gesetzes über die Information und den Datenschutz (IDG)
-vom 12. Februar 2007 (LS 170.4).
+3 Obsolet.
 4 LS 175.2.
-5 LS 211.1.
-6 SR 311.0.
+2
+
+1. 7. 16 - 93
+
+13
+
+331
+
+5
+
+Straf- und Justizvollzugsgesetz (StJVG)
+
+LS 211.1.
+SR 311.0.
 7 SR 311.1.
 8 SR 312.0.
 9 SR 312.1.
@@ -594,8 +629,8 @@ In Kraft seit 1. Januar 2011.
 13 Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen
 Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009,
 1489). In Kraft seit 1. Januar 2011.
-2
+14 Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
+15 Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-1115). In Kraft seit 1. Juli 2016.
+6
 
-1. 1. 11 - 71
-
-13
+14
