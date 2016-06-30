@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.512"
 title: "Ausführungsbestimmungen über die Schulgesundheit"
 lang: "de"
-version: "2016-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.512/versions/1044/show_as_json"
+version: "2016-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.512/versions/1090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13936"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Schulgesundheit
 
-vom 19.01.2016 (Stand 01.02.2016)
+vom 19.01.2016 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -44,9 +44,9 @@ beschliesst:
 <sup>1</sup> Die zahnprophylaktischen Massnahmen und die folgenden Gesundheitskontrollen und die Gesundheitsberatung werden für Schüler und Schülerinnen, deren Erziehungsberechtigte im Kanton zivilrechtlichen Wohnsitz haben, kostenlos durchgeführt:
 
 - a. eine ärztliche Untersuchung im Kindergarten oder bei Schuleintritt (bei freier Arztwahl);
-- b. eine Haltungskontrolle in der Primarschule (Reihenuntersuch);
+- b. \* eine standardisierte Hörkontrolle im Kindergarten und in der Primarschule (Reihenuntersuch);
 - c. eine Visuskontrolle im Kindergarten oder bei Schuleintritt (Reihenuntersuch);
-- d. eine klassenweise Gesundheitsberatung im neunten Schuljahr (eine Lektion) mit der Möglichkeit eines anschliessenden Individualgesprächs für die Klärung persönlicher Fragen und für die Vermittlung weiterer Hilfe;
+- d. \* eine klassenweise Gesundheitsberatung im achten oder neunten Schuljahr (zwei Lektionen);
 - e. jährliche zahnärztliche Untersuche im Kindergarten und während den sechs Jahren Primarschule (bei freier Zahnarztwahl).
 
 # 2. Zuständigkeiten und Aufgaben
@@ -86,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Schüler und Schülerinnen, welche trotz ansteckender Krankheiten die Schule besuchen, werden vom Gemeinde- oder Hausarzt bzw. von der Gemeinde- oder Hausärztin vorübergehend ausgeschlossen.
 
-<sup>2</sup> Der Gemeindearzt bzw. die Gemeindeärztin ist in Zusammenarbeit mit dem Schulgesundheitsdienst für die Durchführung der Haltungskontrolle in der Primarschule und der Gesundheitsberatung im neunten Schuljahr verantwortlich. Die Gesundheitsberatung erfolgt in Absprache mit der jeweiligen Lehrperson und ist auf die Bedürfnisse der Jugendlichen auszurichten.
+<sup>2</sup> Der Gemeindearzt bzw. die Gemeindeärztin ist in Zusammenarbeit mit dem Schulgesundheitsdienst für die Durchführung der Gesundheitsberatung im achten oder neunten Schuljahr verantwortlich. Die Gesundheitsberatung erfolgt in Absprache mit der jeweiligen Lehrperson und ist auf die Bedürfnisse der Jugendlichen auszurichten. \*
 
 ###### Art. 9 Schulrat
 
@@ -135,14 +135,24 @@ beschliesst:
 
 <sup>1</sup> Die Gesundheitskontrollen, die Gesundheitsberatung sowie die Individualgespräche werden wie folgt entschädigt (Beträge in Fr.):
 
-- a. Ärztliche Untersuchung im Kindergarten oder bei Schuleintritt, eingeschlossen Gehörtest (freie Arztwahl mit Gutschein), pauschal pro Kind:
-- b. Haltungskontrolle in der Primarschule (Reihenuntersuch), pauschal pro Kind:
-- c. Gesundheitsberatung im neunten Schuljahr (eine Lektion), pauschal pro Klasse:
-- d. Individualgespräch im neunten Schuljahr (mit Gutschein), pauschal pro Jugendliche:
+- a. \* Ärztliche Untersuchung im Kindergarten oder bei Schuleintritt (freie Arztwahl mit Gutschein), pauschal pro Kind:
+- b. \* Hörkontrolle im Kindergarten und in der Primarschule (Reihenuntersuch), pauschal pro Untersuch:
+- c. \* Gesundheitsberatung im achten oder neunten Schuljahr (zwei Lektionen), pauschal pro Klasse:
+- d. \* …
 - e. Visuskontrolle im Kindergarten oder bei Schuleintritt (Reihenuntersuch), pauschal pro Kind:
 - f. Zahnärztlicher Untersuch (freie Zahnarztwahl), 9,5 Taxpunkte, Taxpunktwert Fr. 3.10; Wert des Gutscheins pro Kind:
 
-<sup>2</sup> Die Unterwaldner Ärzte- bzw. Obwaldner Zahnärztegesellschaft werden bei Anpassungen zu den Tarifen und Taxen angehört.
+<sup>2</sup> Die Obwaldner Ärzte- bzw. Zahnärztegesellschaft werden bei Anpassungen zu den Tarifen und Taxen angehört. \*
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2016, 4
+
+Ursprüngliches Inkraftreten: 1. Februar 2016
+
+geändert durch:
+
+- Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40)
 
 OGS 2016, 4
 
@@ -151,12 +161,28 @@ OGS 2016, 4
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.01.2016 | 01.02.2016 | Erlass | Erstfassung | OGS 2016, 4 |
+| 07.06.2016 | 01.07.2016 | Art. 3 Abs. 1, b. | geändert | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 3 Abs. 1, d. | geändert | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 8 Abs. 2 | geändert | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 15 Abs. 1, a. | geändert | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 15 Abs. 1, b. | geändert | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 15 Abs. 1, c. | geändert | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 15 Abs. 1, d. | aufgehoben | OGS 2016, 40 |
+| 07.06.2016 | 01.07.2016 | Art. 15 Abs. 2 | geändert | OGS 2016, 40 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.01.2016 | 01.02.2016 | Erstfassung | OGS 2016, 4 |
+| Art. 3 Abs. 1, b. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
+| Art. 3 Abs. 1, d. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
+| Art. 8 Abs. 2 | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
+| Art. 15 Abs. 1, a. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
+| Art. 15 Abs. 1, b. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
+| Art. 15 Abs. 1, c. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
+| Art. 15 Abs. 1, d. | 07.06.2016 | 01.07.2016 | aufgehoben | OGS 2016, 40 |
+| Art. 15 Abs. 2 | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 
 [^1]: GDB 810.1
 [^2]: GDB 810.1
