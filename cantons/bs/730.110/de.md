@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2015-10-04"
-source: "https://www.lexfind.ch/tolv/17109/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/17110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bau- und Planungsverordnung
 730.110
 
 Bau- und Planungsverordnung 1) (BPV)
-Vom 19. Dezember 2000 (Stand 4. Oktober 2015)
+Vom 19. Dezember 2000 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November
 1999 2),
@@ -1288,31 +1288,36 @@ Zur Vollstreckung von Verfügungen ergreift das Bauinspektorat 106)
 folgende Massnahmen:
 a)
 Zur Vollstreckung von Verfügungen ergreift das Bauinspektorat 107) folgende Massnahmen:
-b) 108) Verzeigung wegen Widerhandlung gegen baupolizeiliche Bestimmungen sowie gegen Vorschriften über die Zweckentfremdung von Wohnraum gemäss dem kantonalen Übertretungsstrafgesetz nach den Vorschriften der Strafprozessordnung.
-c)
-Verzeigung wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
+b) 108) Überweisungen mit Antrag an die Staatsanwaltschaft wegen
+Widerhandlung gegen baupolizeiliche Bestimmungen sowie
+gegen Vorschriften über die Zweckentfremdung von
+Wohnraum gemäss dem kantonalen Übertretungsstrafgesetz
+nach den Vorschriften der Strafprozessordnung.
+c) 109) Überweisungen mit Antrag an die Staatsanwaltschaft wegen
+Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
 2
-Bevor das Bauinspektorat 109) zu Zwangsmitteln greift, droht es sie
+Bevor das Bauinspektorat 110) zu Zwangsmitteln greift, droht es sie
 den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist
 ein.
 3
-Bei der Ersatzvornahme kann das Bauinspektorat 110) auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzuge ist.
+Bei der Ersatzvornahme kann das Bauinspektorat 111) auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzuge ist.
 1
 
 (5.)C. Ausführungsbestimmungen
 § 67.
-Das Bauinspektorat 111) kann Ausführungsbestimmungen zu den Vorschriften über das Baubewilligungsverfahren und die Bauaufsicht erlassen. Sie bedürfen der Genehmigung des Bau- und Verkehrsdepartements.
+Das Bauinspektorat 112) kann Ausführungsbestimmungen zu den Vorschriften über das Baubewilligungsverfahren und die Bauaufsicht erlassen. Sie bedürfen der Genehmigung des Bau- und Verkehrsdepartements.
 1
 
 § 66 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 66 Abs. 1 lit. a: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 66 Abs. 1 lit. b in der Fassung von § 11 Ziff. 1 der Verordnung über den Ab bruch und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014
-(wirksam seit 1. 7. 2014, SG 730.400).
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 109)
-§ 66 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 110)
-§ 66 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 66 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 111)
+§ 66 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
+112)
 § 67: Jetzt: Bau- und Gastgewerbeinspektorat.
 106)
 107)
@@ -1331,7 +1336,7 @@ Die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im
 Grundbuch wird angeordnet:
 a)
 Beschränkungen bei der Bewilligung von Bauten und Anlagen (§ 3 Abs. 2, § 9 Abs. 3, § 64 Abs. 4, § 75 Abs. 1, § 79 Abs. 1
-und § 82 Abs. 3 BPG, Art. 44 RPV): vom Bauinspektorat 112);
+und § 82 Abs. 3 BPG, Art. 44 RPV): vom Bauinspektorat 113);
 b)
 die Haftung des Grundstücks für die Kosten der Ersatzvornahme (§ 90 Abs. 3 BPG): von der für die Ersatzvornahme
 zuständigen Behörde;
@@ -1344,15 +1349,15 @@ zuständigen Behörde;
 e)
 im Umlegungsverfahren (§ 131 Abs. 3 und 145 Abs. 1 BPG):
 von der Umlegungskommission oder einer von ihr beauftragten Person;
-f) 113) Beschränkungen bei der Bewilligung von Zweckentfremdungen von Wohnraum (§ 8 Abs. 5 des Gesetzes über die
+f) 114) Beschränkungen bei der Bewilligung von Zweckentfremdungen von Wohnraum (§ 8 Abs. 5 des Gesetzes über die
 Wohnraumförderung): vom Bau- und Gastgewerbeinspektorat.
 2
 Die Behörde, die für die Anordnung von Anmerkungen zuständig ist,
-veranlasst auch ihre Löschung. 114)
+veranlasst auch ihre Löschung. 115)
 3
 Die für die Verbuchung der Zahlung von Abgaben zuständige Stelle
 unterrichtet die zur Löschung von Anmerkungen zuständige Behörde
-über Zahlungseingänge. 115)
+über Zahlungseingänge. 116)
 4
 Die Anmerkung des Umlegungsbanns kann von Amtes wegen gelöscht werden, wenn der Gebietsabgrenzungsplan aufgehoben wird
 oder wenn der Umlegungsbeschluss rechtskräftig geworden ist.
@@ -1364,12 +1369,12 @@ Gemeinderäten zu, soweit das Gemeindegesetz dafür Raum lässt.
 § 68 Abs. 1 lit. a: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 68 Abs. 1 lit. f beigefügt durch § 11 Ziff. 1 der Verordnung über den Abbruch und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014
 (wirksam seit 1. 7. 2014, SG 730.400).
-114)
-§ 68 Abs. 2 geändert durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 115)
+§ 68 Abs. 2 geändert durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
+116)
 § 68 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-112)
 113)
+114)
 
 26
 
@@ -1403,10 +1408,10 @@ Planungsamt;
 c)
 für den Teilplan Versorgung und Entsorgung: die Industriellen Werke Basel (Energie- und Wasserversorgung) und das
 Amt für Umwelt und Energie (Abwasser- und Abfallbeseitigung);
-d) 116) für den Teilplan öffentliche Bauten und Anlagen: die Immobilien Basel-Stadt des Finanzdepartements.
+d) 117) für den Teilplan öffentliche Bauten und Anlagen: die Immobilien Basel-Stadt des Finanzdepartements.
 1
 
-116)
+117)
 
 § 70 Abs. 3 lit. d in der Fassung des RRB vom 22. 2. 2005 (wirksam seit 27. 2.
 2005) und geändert durch Abschn. II Ziff. 1 des RRB vom 5. 12. 2006 (wirk sam seit 1. 7. 2007).
@@ -1438,10 +1443,10 @@ aus der Leiterin oder dem Leiter der Hauptabteilung Planung des
 Hochbau- und Planungsamtes (Vorsitz), den übrigen Mitgliedern des
 vorbereitenden Ausschusses, je einer Vertreterin oder einem Vertreter
 der für die Zusammenstellung der Unterlagen zuständigen Stellen
-und je einer Vertreterin oder einem Vertreter der Gemeinden Bettingen und Riehen und Departemente. 117)
+und je einer Vertreterin oder einem Vertreter der Gemeinden Bettingen und Riehen und Departemente. 118)
 1
 
-117)
+118)
 
 § 72 Abs. 1 in der Fassung des RRB vom 22. 2. 2005 (wirksam seit 27. 2. 2005).
 
@@ -1455,13 +1460,13 @@ Bau- und Planungsverordnung
 § 73.
 Die Arbeiten der Planungskommission werden von einem Planungsausschuss vorbereitet, der sich aus der Leiterin oder dem Leiter der
 Hauptabteilung Planung des Hochbau- und Planungsamtes (Vorsitz),
-der oder dem Informationsbeauftragten des Regierungsrates 118), der
+der oder dem Informationsbeauftragten des Regierungsrates 119), der
 Leiterin oder dem Leiter der Rechtsabteilung des Bau- und Verkehrsdepartements, der Leiterin oder dem Leiter des Amtes für Mobilität
 des Bau- und Verkehrsdepartements, der Generalsekretärin und
 Leiterin Stab WSU oder dem Generalsekretär und Leiter Stab WSU,
 der baselstädtischen Vertreterin oder dem baselstädtischen Vertreter
 in der Regionalplanungsstelle beider Basel und der Leiterin oder dem
-Leiter der Abteilung Kantons- und Stadtentwicklung des Präsidialdepartements zusammensetzt. 119)
+Leiter der Abteilung Kantons- und Stadtentwicklung des Präsidialdepartements zusammensetzt. 120)
 2
 Der Planungsausschuss sorgt dafür, dass die Planungen der benachbarten Kantone und Länder berücksichtigt werden, und bearbeitet
 Vorschläge für die Planbereinigung.
@@ -1488,9 +1493,9 @@ Die Planungskommission berichtet dem Regierungsrat über den wesentlichen Inhalt
 des Planbereinigungsverfahrens.
 1
 
-118)
-
 119)
+
+120)
 
 § 73 Abs. 1: Gemäss RRB vom 4. 12. 2012 lautet die Bezeichnung neu "Re gierungssprecherin oder Regierungssprecher".
 § 73 Abs. 1 in der Fassung von § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12.
@@ -1546,7 +1551,7 @@ Bau- und Planungsverordnung
 
 Wird durch die Planauflage eine Planungszone begründet, ist in den
 Bekanntmachungen darauf aufmerksam zu machen und festzuhalten,
-dass sich Einsprachen auch gegen die Planungszone richten können. 120)
+dass sich Einsprachen auch gegen die Planungszone richten können. 121)
 2
 
 (2.B.)2. Vorprüfung
@@ -1561,9 +1566,9 @@ die der Änderung nicht zugestimmt haben, berührt werden.
 1
 
 (2.B.)3. Planungszonen
-§ 80 a. 121)
+§ 80 a. 122)
 Über die Vereinbarkeit von Bauvorhaben mit den Vorschriften über
-Planungszonen entscheidet das Bauinspektorat 122) auf Antrag der planenden Behörden.
+Planungszonen entscheidet das Bauinspektorat 123) auf Antrag der planenden Behörden.
 2
 Bei Verfügungen über Grundstücke ausserhalb des Baubewilligungsverfahrens entscheidet das Hochbau- und Planungsamt und bei Planungen der Gemeinden der Gemeinderat.
 3
@@ -1572,7 +1577,7 @@ von Grundstücken.
 1
 
 (2.B.)4. Öffentlichkeit der Pläne
-§ 80 b. 123)
+§ 80 b. 124)
 Die Gemeinden Bettingen und Riehen koordinieren mit der kantonalen Fachstelle für Raumplanung die Nachführung der Zonenpläne
 für die amtliche Vermessung.
 1
@@ -1580,11 +1585,11 @@ für die amtliche Vermessung.
 § 79 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 § 80a eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002). 34
 § 80a Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-123)
+124)
 § 80b eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-120)
 121)
 122)
+123)
 
 31
 
@@ -1640,9 +1645,15 @@ Ist die Festsetzungsverfügung bei Baubeginn noch nicht rechtskräftig, sind die
 1
 2
 
+33
+
+730.110
+
+Hochbauten
+
 (2.C.I.)5. Bezug
 § 85.
-Das Bauinspektorat 124) orientiert die für den Bezug der Abgabe zuständigen Stelle des Bau- und Verkehrsdepartements oder der
+Das Bauinspektorat 125) orientiert die für den Bezug der Abgabe zuständigen Stelle des Bau- und Verkehrsdepartements oder der
 Gemeinde über den Baubeginn.
 2
 Ist die Zahlung bei Baubeginn nicht nachgewiesen, wird den Pflichtigen eine Nachfrist gesetzt und der Verzugszinssatz bekannt gegeben.
@@ -1652,7 +1663,7 @@ Die Erhebung von Verzugszinsen kann unterbleiben, wenn die Verspätung geringfü
 1
 
 (2.C.I.)6. Verwendung des Ertrags
-§ 86. 125)
+§ 86. 126)
 Als öffentliche Grünräume, die mit dem Ertrag der auf Grundstücke
 in der Stadt Basel entfallenden Mehrwertabgaben neu geschaffen
 oder aufgewertet werden können, gelten namentlich:
@@ -1675,18 +1686,6 @@ Kreditbegehren für Grünanlagen über die zur Verfügung stehenden
 zweckgebundenen Mittel.
 1
 
-124)
-125)
-
-§ 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-33
-
-730.110
-
-Hochbauten
-
 (2.C.)II. Minderwertentschädigung (§§ 125f. BPG)
 § 87.
 Entschädigungen für Eigentumsbeschränkungen kantonaler Behörden sind beim Bau- und Verkehrsdepartement und für Eigentumsbeschränkungen kommunaler Behörden beim zuständigen Gemeinderat
@@ -1695,6 +1694,18 @@ zu beantragen.
 Das Bau- und Verkehrsdepartement oder der Gemeinderat entscheidet über die Anerkennung der Begehren oder bestimmt, wer an seiner
 Stelle zu entscheiden hat.
 1
+
+125)
+126)
+
+§ 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+34
+
+Bau- und Planungsverordnung
+
+730.110
 
 (2.C.)III. Heimschlag (§ 127 BPG)
 (2.C.III.)1. Zuständigkeit
@@ -1724,17 +1735,17 @@ für bebaute Grundstücke.
 Die für Teile öffentlicher Strassen oder Wege unter Arkaden benötigten Rechte sind zu erwerben, wenn der dafür bestimmte Raum freigelegt ist.
 1
 
-34
-
-Bau- und Planungsverordnung
-
-730.110
-
 (2.C.III.2.)b) Grundstücke ausserhalb der Bauzonen
 § 90.
 Das Heimschlagsrecht für Grundstücke und Grundstückteile ausserhalb der Bauzonen ist auf die zu beseitigenden Bauten und Anlagen
 und ihren nicht selbständig verwertbaren Umschwung beschränkt.
 1
+
+35
+
+730.110
+
+Hochbauten
 
 (2.)2. Kapitel: Bodenordnung
 (2.)1. Gesuche um Verfahrenseinleitung (§ 129 BPG)
@@ -1768,18 +1779,22 @@ Verkehrswerte nicht einigen können, ordnet die Umlegungskommission die amtliche
 Gegen Entscheide der Umlegungskommission über die Zulässigkeit
 von Verfügungen über Grundstücke, die dem Umlegungsbann unterstehen, kann beim Regierungsrat oder beim zuständigen Gemeinderat
 Rekurs erhoben werden.
+2
+… 127)
 1
 
-35
+(2.)4. Kosten (§ 146 BPG)
+
+127)
+
+§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+36
+
+Bau- und Planungsverordnung
 
 730.110
-2
 
-Hochbauten
-
-… 126)
-
-(2.)4. Kosten (§ 146 BPG)
 § 94.
 Zu den Umlegungskosten gehören sämtliche Kosten, die der Bildung
 baureifer Grundstücke dienen, namentlich:
@@ -1798,7 +1813,7 @@ in die Planwerke der amtlichen Vermessung.
 1
 
 (2.)5. Ausnahmen von der Zugangspflicht (§ 152 Abs. 3 BPG)
-§ 94 a. 127)
+§ 94 a. 128)
 Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements entscheidet über Ausnahmebewilligungen von der Zugangspflicht auf Antrag der Bodenordnungskommission (§ 2).
 1
 
@@ -1807,26 +1822,26 @@ Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements entscheidet
 § 95.
 Folgende Strassen in den Gemeinden Bettingen und Riehen werden
 vom Kanton projektiert, gebaut, ausgebaut und unterhalten:
-a) 128) In Riehen: Äussere Baselstrasse, Baselstrasse, Lörracherstrasse, Weilstrasse, Inzlingerstrasse, Bettingerstrasse, Rauracherstrasse, Hörnliallee zwischen Grenzacherstrasse und Kohlistieg, Kohlistieg zwischen Rauracherstrasse und Hörnliallee,
+a) 129) In Riehen: Äussere Baselstrasse, Baselstrasse, Lörracherstrasse, Weilstrasse, Inzlingerstrasse, Bettingerstrasse, Rauracherstrasse, Hörnliallee zwischen Grenzacherstrasse und Kohlistieg, Kohlistieg zwischen Rauracherstrasse und Hörnliallee,
 Grenzacherstrasse.
 b)
 In Bettingen: Strassenzug Hauptstrasse–Chrischonarain–
 Hohe Strasse (ohne Abzweigung nach St. Chrischona).
 1
 
-§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 128)
+
+129)
+
+§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 § 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014).
 Berichtigung publiziert im KtBl 2014 II 1413.
-126)
-127)
 
-36
-
-Bau- und Planungsverordnung
+37
 
 730.110
+
+Hochbauten
 
 (2.3.)II. Rechtserwerb und Impropriation (§ 158 BPG)
 (2.3.II.)1. Landabtretungsbeschlüsse
@@ -1866,15 +1881,15 @@ und Grünstreifen werden im Einzelfall festgelegt. Massgebend ist der
 quartierübliche Ausbaustandard oder jener der neuen Strasse.
 1
 
-37
+38
+
+Bau- und Planungsverordnung
 
 730.110
 
-Hochbauten
-
 Durch Verordnung festgelegte pauschale Beitragssätze sind vor ihrer
 Anwendung zu überprüfen und nötigenfalls anzupassen, wenn sich die
-Berechnungsgrundlagen wesentlich geändert haben. 129)
+Berechnungsgrundlagen wesentlich geändert haben. 130)
 4
 
 (2.3.III.1.)b) Verteilung des Ertrags
@@ -1901,7 +1916,7 @@ Gesetzen über den Gewässerschutz erlassen.
 2
 Durch Verordnung festgelegte pauschale Beitragssätze sind vor ihrer
 Anwendung zu überprüfen und nötigenfalls anzupassen, wenn sich die
-Berechnungsgrundlagen wesentlich geändert haben. 130)
+Berechnungsgrundlagen wesentlich geändert haben. 131)
 1
 
 (2.3.)IV. Strassenunterhalt (§ 161 BPG)
@@ -1911,17 +1926,17 @@ Vereinreinigungen auf Strassen und Wegen hat zu beseitigen, wer sie
 verursacht hat.
 1
 
-129)
 130)
+131)
 
 § 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 § 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
-38
-
-Bau- und Planungsverordnung
+39
 
 730.110
+
+Hochbauten
 
 Als Verunreinigungen gelten auch Bemalungen, liegen gelassene
 oder weggeworfene Gegenstände, Scherben, Streumittelresten und
@@ -1957,11 +1972,11 @@ Bis zum Ende der Amtsperiode 1997–2001 führt die Kantonsbaumeisterin oder der
 der Stadtbildkommission.
 1
 
-39
+40
+
+Bau- und Planungsverordnung
 
 730.110
-
-Hochbauten
 
 (3.I.)2. Vorzeitig entrichtete Beiträge (§ 182 BPG)
 § 105.
@@ -1972,11 +1987,12 @@ macht das Rückforderungsrecht öffentlich bekannt.
 
 (3.I.)3. Altrechtliche Eintragungen und Anmerkungen im
 Grundbuch
-§ 106. 131)
-Das Bauinspektorat ist 132) für Verfügungen über Bauverbote und andere Dienstbarkeiten zuständig, deren Änderung oder Löschung der
-Zustimmung des Bau- und Verkehrsdepartements bedarf.
+§ 106. 132)
+Das Bauinspektorat ist 133) für Verfügungen über Bauverbote und
+andere Dienstbarkeiten zuständig, deren Änderung oder Löschung
+der Zustimmung des Bau- und Verkehrsdepartements bedarf.
 2
-Das Bauinspektorat 133) lässt nach altem Recht verfügte Anmerkungen von Beseitigungs- und Mehrwertreversen im Grundbuch löschen:
+Das Bauinspektorat 134) lässt nach altem Recht verfügte Anmerkungen von Beseitigungs- und Mehrwertreversen im Grundbuch löschen:
 a)
 wenn sie wegen Beseitigung des gegen Revers bewilligten
 Gebäudes gegenstandslos werden;
@@ -1991,7 +2007,7 @@ Befristete Reverse können nach Ablauf der Frist auch von Amtes
 wegen im Grundbuch gelöscht werden.
 4
 Anmerkungen von Beschlüssen, mit denen Strassen als korrektionsbedürftig bezeichnet wurden, und der gestützt darauf ausgestellten
-Reverse werden auf Antrag des Tiefbauamtes, des Bauinspektorates 134) oder des zuständigen Gemeinderates im Grundbuch gelöscht.
+Reverse werden auf Antrag des Tiefbauamtes, des Bauinspektorates 135) oder des zuständigen Gemeinderates im Grundbuch gelöscht.
 5
 Das Bau- und Verkehrsdepartement veranlasst die Löschung von
 Dienstbarkeiten, die die Zahlung von Minderwertsentschädigungen
@@ -2005,19 +2021,19 @@ nicht mehr erhoben werden können.
 § 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002);
 da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6; Abs. 6 (bisher
 Abs. 5) in der Fassung des vorgenannten RRB.
-132)
-§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 133)
-§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 134)
+§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+135)
 § 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-131)
+132)
 
-40
-
-Bau- und Planungsverordnung
+41
 
 730.110
+
+Hochbauten
 
 (3.Teil)II. Aufgehobene Erlasse
 § 107.
@@ -2058,58 +2074,58 @@ Verordnung betreffend Aufstellen von Wohnwagen und Autos auf privatem Grund vom 
 14.
 Verordnung betreffend den Arbeiterschutz und die Unfallverhütung bei Bauten vom 27. Juni 1914
 
-41
-
-730.110
-
-Hochbauten
-
-(3.Teil)III. Geänderte Erlasse
-§ 108. 135)
-§ 109. 136)
-§ 110. 137)
-§ 111. 138)
-§ 112. 139)
-§ 113. 140)
-§ 114. 141)
-§ 115. 142)
-§ 116. 143)
-§ 117. 144)
-
-§ 108 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-§ 109 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-137)
-§ 110 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-138)
-§ 111 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-139)
-§ 112 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-140)
-§ 113 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-141)
-§ 114 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-142)
-§ 115 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-143)
-§ 116 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-144)
-§ 117 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-135)
-
-136)
-
 42
 
 Bau- und Planungsverordnung
 
 730.110
 
-§ 118. 145)
+(3.Teil)III. Geänderte Erlasse
+§ 108. 136)
+§ 109. 137)
+§ 110. 138)
+§ 111. 139)
+§ 112. 140)
+§ 113. 141)
+§ 114. 142)
+§ 115. 143)
+§ 116. 144)
+§ 117. 145)
+
+§ 108 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+§ 109 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+138)
+§ 110 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+139)
+§ 111 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+140)
+§ 112 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+141)
+§ 113 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+142)
+§ 114 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+143)
+§ 115 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+144)
+§ 116 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+145)
+§ 117 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+136)
+
+137)
+
+43
+
+730.110
+
+Hochbauten
+
+§ 118. 146)
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam.
 
-145)
+146)
 
 § 118 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 
-43
+44
