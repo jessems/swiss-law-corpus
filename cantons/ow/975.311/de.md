@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "975.311"
 title: "Ausführungsbestimmungen über Beiträge aus dem Swisslos-Fonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/975.311/versions/214/show_as_json"
+version: "2016-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/975.311/versions/1097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13665"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über Beiträge aus dem Swisslos-Fonds
 
-vom 04.12.2012 (Stand 01.01.2013)
+vom 04.12.2012 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### Art. 7 Amtsstellen
 
-<sup>1</sup> Im Rahmen der ihnen jährlich zugeteilten Fondsmittel entscheiden die zuständigen Amtsstellen über die Beiträge aus dem kantonalen Swisslos-Fonds.
+<sup>1</sup> Im Rahmen der ihnen jährlich zugeteilten Fondsmittel entscheiden die zuständigen Amtsstellen bzw. die zuständigen Kommissionen über die Beiträge aus dem kantonalen Swisslos-Fonds. \*
 
 # 3. Beitragsleistung
 
@@ -144,6 +144,16 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2013 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2012, 78
+
+Ursprüngliches Inkraftreten: 1. Januar 2013
+
+geändert durch:
+
+- AB über die Kulturförderung vom 21. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 43)
+
 OGS 2012, 78
 
 # Änderungstabelle - Nach Beschluss
@@ -151,12 +161,14 @@ OGS 2012, 78
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 78 |
+| 21.06.2016 | 01.07.2016 | Art. 7 Abs. 1 | geändert | OGS 2016, 43 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | OGS 2012, 78 |
+| Art. 7 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | OGS 2016, 43 |
 
 [^1]: SR 935.51
 [^2]: GDB 975.42
