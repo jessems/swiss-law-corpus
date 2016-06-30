@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)"
 short: "LRTV"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20160101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radio et la télévision
 784.40
 
 (LRTV)
-du 24 mars 2006 (Etat le 1er janvier 2016)
+du 24 mars 2006 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 71, 92 et 93 de la Constitution (Cst.)1,
@@ -58,17 +58,10 @@ c.
 
 émission rédactionnelle: toute émission autre que de la publicité;
 
-d.
-
-diffuseur: la personne physique ou morale répondant de l’élaboration d’une
-émission ou de la composition d’un programme à partir d’émissions;
-
-e.
-
-programme suisse: un programme soumis à la juridiction suisse selon les
-dispositions de la Convention européenne du 5 mai 1989 sur la télévision
-transfrontière4; ces dispositions s’appliquent par analogie aux programmes
-de radio.
+cbis.4 publication rédactionnelle: une émission rédactionnelle dans le programme
+d’un diffuseur suisse ou une contribution conçue par la rédaction et destinée
+aux autres services journalistiques de la Société suisse de radiodiffusion et
+télévision (SSR) (art. 25, al. 3, let. b);
 
 RO 2007 737
 
@@ -80,7 +73,8 @@ FF 2003 1425
 3
 RS 784.10
 4
-RS 0.784.405
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
 
 1
 
@@ -88,12 +82,24 @@ RS 0.784.405
 
 Télécommunications
 
+d.
+
+diffuseur: la personne physique ou morale répondant de l’élaboration d’une
+émission ou de la composition d’un programme à partir d’émissions;
+
+e.
+
+programme suisse: un programme soumis à la juridiction suisse selon les
+dispositions de la Convention européenne du 5 mai 1989 sur la télévision
+transfrontière5; ces dispositions s’appliquent par analogie aux programmes
+de radio.
+
 f.
 
 transmission au moyen de techniques de télécommunication: l’émission ou
 la réception d’informations, sur des lignes ou par ondes hertziennes, au
 moyen de signaux électriques, magnétiques ou optiques ou d’autres signaux
-électromagnétiques (art. 3, let. c, LTC5);
+électromagnétiques (art. 3, let. c, LTC6);
 
 g.
 
@@ -134,34 +140,47 @@ vente et d’autres formes de publicité;
 
 o.
 
-parrainage: la participation d’une personne physique ou morale au financement direct ou indirect d’une émission afin de promouvoir son nom, sa raison sociale ou son image de marque.
+parrainage: la participation d’une personne physique ou morale au financement direct ou indirect d’une émission afin de promouvoir son nom, sa raison sociale ou son image de marque;
+
+p.7 redevance de radio-télévision: la redevance conformément à l’art. 68, al. 1.
+
+5
+6
+7
+
+2
+
+RS 0.784.405
+RS 784.10
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
 
 Titre 2
 Chapitre 1
 Section 1
 
+784.40
+
 Diffusion de programmes suisses
 Dispositions générales
 Obligation d’annoncer et régime de la concession
 
-Art. 3
+Art. 38
 Quiconque veut diffuser un programme suisse doit:
-
-5
-
-2
-
 a.
 
-l’annoncer au préalable à l’Office fédéral de la communication (office), ou
+l’annoncer au préalable à l’Office fédéral de la communication (OFCOM),
+ou
 
 b.
 
 être titulaire d’une concession selon la présente loi.
 
-RS 784.10
-
-Radio et télévision. LF
+Section 1a9 Indépendance vis-à-vis de l’Etat
+Art. 3a
+La radio et la télévision sont indépendantes de l’Etat.
 
 Section 2
 
@@ -170,8 +189,6 @@ Principes applicables au contenu des programmes
 Art. 4
 
 Exigences minimales quant au contenu des programmes
-
-784.40
 
 1 Toute émission doit respecter les droits fondamentaux. Elle doit en particulier
 
@@ -191,6 +208,21 @@ contractées par la Suisse en vertu du droit international.
 semble de leurs émissions rédactionnelles, la diversité des événements et des opinions. Si une zone de desserte est couverte par un nombre suffisant de diffuseurs,
 l’autorité concédante peut exempter un ou plusieurs concessionnaires de l’obligation
 de diversité.
+
+8
+9
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+
+3
+
+784.40
+
+Télécommunications
+
 Art. 5
 
 Emissions préjudiciables aux mineurs
@@ -199,23 +231,33 @@ Les diffuseurs veillent à ce que les mineurs ne soient pas exposés à des émi
 susceptibles de porter préjudice à leur épanouissement physique, psychique, moral
 ou social, en fixant l’horaire de diffusion de manière adéquate ou en prenant d’autres
 mesures.
+Art. 5a10
+
+Exigences minimales quant au contenu des autres services
+journalistiques de la SSR
+
+Les contributions conçues par la rédaction et destinées aux autres services journalistiques de la SSR doivent remplir les exigences relatives aux programmes inscrites
+aux art. 4 et 5. L’exigence de refléter la diversité des événements et des opinions
+(art. 4, al. 4) s’applique exclusivement aux dossiers consacrés aux élections ou aux
+votations.
 Art. 6
 
-Indépendance et autonomie
+Autonomie11
 
 1 Les diffuseurs ne sont soumis à aucune directive des autorités fédérales, cantonales
 
 ou communales si le droit fédéral n’en dispose pas autrement.
-2 Ils conçoivent librement leurs programmes et en choisissent notamment les thèmes,
+2 Ils conçoivent librement leurs publications rédactionnelles et la publicité et en
 
-le contenu et la présentation; ils en sont responsables.
+choisissent notamment les thèmes, le contenu ainsi que la présentation; ils en sont
+responsables.12
 3 Nul ne peut exiger d’un diffuseur la diffusion de productions ou d’informations
 
 déterminées.
 Art. 7
 
-Autres exigences imposées aux diffuseurs de programmes de
-télévision nationaux ou régionaux-linguistiques
+Autres exigences imposées aux diffuseurs de programmes
+de télévision13
 
 1 Le Conseil fédéral peut, chaque fois que cela est réalisable et par des moyens
 
@@ -225,12 +267,7 @@ a.
 réserver une partie substantielle de leur temps d’émission à des œuvres
 suisses ou européennes;
 
-3
-
-784.40
 b.
-
-Télécommunications
 
 réserver une proportion appropriée de leur temps d’émission ou de leurs
 coûts de production à des œuvres suisses ou européennes de producteurs
@@ -240,22 +277,44 @@ indépendants.
 
 aux régions linguistiques (régionaux-linguistiques) qui diffusent des films doivent
 affecter 4 % au moins de leurs recettes brutes à l’acquisition, la production ou la
-coproduction de films suisses, ou s’acquitter d’une taxe d’encouragement de 4 % au
-plus de leurs recettes brutes. Sont également astreints à cette obligation les diffuseurs
-de programmes de télévision étrangers qui proposent des fenêtres de programmes
-nationales ou destinées aux régions linguistiques et diffusent des films dans leurs
-programmes. La Société suisse de radiodiffusion et télévision (SSR) n’est pas soumise à cette obligation.
+10
+11
+12
+13
+
+4
+
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
+
+784.40
+
+coproduction de films suisses, ou acquitter une taxe d’encouragement de 4 % au plus
+de leurs recettes brutes.14 Sont également astreints à cette obligation les diffuseurs de
+programmes de télévision étrangers qui proposent des fenêtres de programmes nationales ou destinées aux régions linguistiques et diffusent des films dans leurs programmes. La SSR n’est pas soumise à cette obligation.15
 3 Les diffuseurs proposant des programmes nationaux ou régionaux-linguistiques
 
 doivent rendre accessible aux malentendants et aux malvoyants une proportion
 appropriée de leurs émissions.
+4 Les diffuseurs de programmes de télévision régionaux titulaires d’une concession
+
+procèdent au sous-titrage des principales émissions d’information. Le Conseil fédéral fixe l’étendue de l’obligation. Les frais induits par l’adaptation des émissions à
+l’intention des malentendants sont financés intégralement par la redevance de radiotélévision (art. 68a).16
 Art. 8
 
 Obligation de diffuser
 
 1 La SSR, ainsi que les diffuseurs titulaires d’une concession en vertu de l’art. 38,
 
-al. 1, let. a, ou 43, al. 1, let. a, doivent:6
+al. 1, let. a, ou 43, al. 1, let. a, doivent:17
 a.
 
 insérer sans délai dans leur programme les communiqués urgents de la
@@ -263,9 +322,9 @@ police indispensables au maintien de l’ordre et de la sécurité publique ou �
 sécurité des personnes, ainsi que les alertes et les instructions émanant des
 autorités;
 
-b.7 informer le public des actes législatifs de la Confédération qui font l’objet
+b.18 informer le public des actes législatifs de la Confédération qui font l’objet
 d’une publication urgente ou d’une publication extraordinaire au sens de
-l’art. 7, al. 3 et 4, de la loi du 18 juin 2004 sur les publications officielles8.
+l’art. 7, al. 3 et 4, de la loi du 18 juin 2004 sur les publications officielles19.
 2 L’autorité qui a ordonné la diffusion d’émissions selon l’al. 1 en assume la respon-
 
 sabilité.
@@ -276,19 +335,30 @@ nisseurs de services de télécommunication qui diffusent des programmes.
 
 la radio. Les autorités concédantes règlent les modalités dans le cadre des concessions de la SSR et des diffuseurs radio mentionnés aux art. 38 à 43.
 
-6
-7
-8
+14
+15
+16
+17
+18
+19
 
-4
-
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 RS 170.512
 
-Radio et télévision. LF
+5
+
+784.40
+
+Télécommunications
 
 Section 3
 
@@ -297,8 +367,6 @@ Publicité et parrainage
 Art. 9
 
 Identification de la publicité
-
-784.40
 
 1 La publicité doit être nettement séparée de la partie rédactionnelle du programme
 
@@ -318,13 +386,13 @@ a.
 
 les produits du tabac;
 
-b.9
+b.20
 
 les boissons alcoolisées régies par la loi fédérale du 21 juin 1932 sur
-l’alcool10; le Conseil fédéral édicte d’autres dispositions visant à protéger la
+l’alcool21; le Conseil fédéral édicte d’autres dispositions visant à protéger la
 santé et la jeunesse;
 
-c.11 …
+c.22 …
 d.
 
 les partis politiques, les personnes occupant des fonctions officielles ou candidates à des fonctions officielles et les objets des votations populaires;
@@ -339,7 +407,7 @@ représentent.
 a.
 
 la publicité pour les médicaments, conformément à la loi fédérale du
-15 décembre 2000 sur les produits thérapeutiques12;
+15 décembre 2000 sur les produits thérapeutiques23;
 
 b.
 
@@ -364,10 +432,12 @@ ou à la sécurité personnelle.
 5 Le Conseil fédéral peut interdire d’autres messages publicitaires aux fins de proté-
 
 ger la santé et la jeunesse.
-9
-10
-11
-12
+20
+21
+22
+23
+
+6
 
 Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
 1er fév. 2010 (RO 2010 371 372; FF 2008 8165).
@@ -376,13 +446,11 @@ Abrogée par le ch. I de la LF du 25 sept. 2009, avec effet au 1er fév. 2010
 (RO 2010 371 372; FF 2008 8165).
 RS 812.21
 
-5
-
-784.40
-
-Télécommunications
+Radio et télévision. LF
 
 Art. 11
+
+784.40
 
 Insertion et durée de la publicité
 
@@ -390,9 +458,9 @@ Insertion et durée de la publicité
 
 et diffusée en écrans. Le Conseil fédéral peut déroger à ce principe. Ces dérogations
 ne doivent pas porter atteinte à la cohésion et à la valeur de l’émission.
-2 La publicité ne doit en principe pas excéder 15 % du temps d’émission quotidien ni
+2 La publicité ne doit en principe pas excéder 20 % d’une heure d’émission. Le
 
-20 % d’une heure d’émission. Le Conseil fédéral règle les exceptions.
+Conseil fédéral règle les exceptions.24
 3 En réglant les dérogations aux al. 1 et 2, le Conseil fédéral tient compte notamment
 
 des critères suivants:
@@ -448,17 +516,22 @@ Protection des mineurs
 1 La publicité qui s’adresse aux mineurs ou dans laquelle apparaissent des mineurs
 
 ne doit pas exploiter leur manque d’expérience ni porter atteinte à leur développement physique et psychique. Le Conseil fédéral édicte les dispositions d’exécution.
+
+24
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+7
+
+784.40
+
+Télécommunications
+
 2 Les émissions destinées aux enfants ne doivent pas être interrompues par de la
 
 publicité.
 3 Les offres de vente ne doivent pas s’adresser aux mineurs.
-
-6
-
-Radio et télévision. LF
-
-784.40
-
 4 Afin de mettre en œuvre l’al. 1, le Conseil fédéral exclut certaines formes de
 
 parrainage des émissions destinées aux enfants.
@@ -469,12 +542,12 @@ Dispositions particulières applicables à la SSR
 1 La publicité est interdite dans les programmes de radio de la SSR. Le Conseil
 
 fédéral peut prévoir des exceptions pour l’autopromotion.
-2 … 13
+2 … 25
 3 Le Conseil fédéral peut limiter ou interdire la publicité et le parrainage dans les
 
 programmes de radio et de télévision de la SSR ainsi que dans les autres services
 journalistiques nécessaires à l’exécution de son mandat et financés par la redevance
-de réception (art. 25, al. 3, let. b).
+de radio-télévision26 (art. 25, al. 3, let. b).
 
 Section 4
 Obligation d’annoncer, de renseigner, de remettre les rapports et
@@ -483,13 +556,14 @@ Art. 15
 
 Obligation d’annoncer les recettes de la publicité et du parrainage
 
-Les concessionnaires diffusant des programmes suisses annoncent à l’office les
+Les concessionnaires diffusant des programmes suisses annoncent à l’OFCOM27 les
 recettes brutes de la publicité et du parrainage.
 Art. 16
 
 Obligation d’annoncer les participations
 
-Les diffuseurs de programmes suisses informent l’office des modifications du capital et de la répartition des voix, ainsi que des participations importantes qu’ils
+Les diffuseurs de programmes suisses informent l’OFCOM des modifications du
+capital et de la répartition des voix, ainsi que des participations importantes qu’ils
 détiennent dans d’autres entreprises.
 Art. 17
 
@@ -497,15 +571,33 @@ Obligation de renseigner
 
 1 Les diffuseurs renseignent gratuitement l’autorité concédante et l’autorité de sur-
 
-veillance et produisent tous les documents nécessaires à l’accomplissement de leurs
-tâches de surveillance et à l’exécution des mesures contre la concentration des
-médias (art. 75).
+veillance et produisent tous les documents nécessaires à l’exécution de leurs tâches
+
+25
+26
+
+27
+
+8
+
+Abrogé par le ch. I de la LF du 25 sept. 2009, avec effet au 1er fév. 2010
+(RO 2010 371 372; FF 2008 8165).
+Nouvelle expression selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425). Il a été tenu compte de cette mod. dans tout
+le texte.
+Nouvelle expression selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425). Il a été tenu compte de cette mod. dans tout
+le texte.
+
+Radio et télévision. LF
+
+784.40
+
+de surveillance et à l’examen de la mise en péril de la diversité de l’offre et des
+opinions (art. 74 et 75).28
 2 Sont également soumises à l’obligation de renseigner les personnes physiques ou
 
 morales:
-
-13
-
 a.
 
 qui sont liées au diffuseur par des participations importantes et qui sont actives sur le marché de la radio et de la télévision ou sur des marchés apparentés;
@@ -518,15 +610,6 @@ c.
 
 qui produisent la majeure partie du programme pour le diffuseur;
 
-Abrogé par le ch. I de la LF du 25 sept. 2009, avec effet au 1er fév. 2010
-(RO 2010 371 372; FF 2008 8165).
-
-7
-
-784.40
-
-Télécommunications
-
 d.
 
 qui organisent un événement public au sens de l’art. 72;
@@ -534,30 +617,42 @@ qui organisent un événement public au sens de l’art. 72;
 e.
 
 qui sont actives sur le marché de la radio et de la télévision et occupent une
-position dominante sur un ou plusieurs marchés liés aux médias.
+position dominante sur un ou plusieurs marchés liés aux médias;
 
+f.29 qui sont actives sur un ou plusieurs marchés liés aux médias au sens de
+l’art. 74 et soumis à un examen quant à une éventuelle mise en péril de la diversité de l’offre et des opinions, pour autant que les renseignements soient
+nécessaires pour déterminer une position dominante sur le marché.
 3 Le droit de refuser de fournir des renseignements ou de produire des documents est
 
-régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)14.
+régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)30.
 Art. 18
 
 Rapport et comptes annuels
 
-1 Les diffuseurs de programmes suisses remettent à l’office le rapport et les comptes
+1 Les diffuseurs de programmes suisses remettent à l’OFCOM le rapport et les
 
-annuels. Le Conseil fédéral exempte certaines catégories de diffuseurs de cette
-obligation.
-2 L’office peut publier des informations provenant du rapport annuel des diffuseurs.
+comptes annuels. Le Conseil fédéral exempte certaines catégories de diffuseurs de
+cette obligation.
+2 L’OFCOM peut publier des informations provenant du rapport annuel des diffu-
+
+seurs.
 3 Le Conseil fédéral détermine le contenu du rapport et des comptes annuels, ainsi
 
-que les informations qui peuvent être publiées par l’office.
+que les informations qui peuvent être publiées par l’OFCOM.
 Art. 19
 
 Données statistiques
 
-1 L’office établit une statistique en collaboration avec l’Office fédéral de la statis-
+1 L’OFCOM
 
-tique. Celle-ci contient les informations nécessaires aux autorités compétentes pour:
+établit une statistique en collaboration avec l’Office fédéral de la
+statistique. Celle-ci contient les informations nécessaires aux autorités compétentes
+pour:
+
+28
+29
+30
+
 a.
 
 légiférer et appliquer le droit;
@@ -566,35 +661,45 @@ b.
 
 avoir une vue d’ensemble du marché.
 
-2 Les diffuseurs de programmes suisses doivent périodiquement fournir les informations nécessaires à l’office.
-3 L’office peut mettre des produits statistiques à la disposition du public.
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+RS 172.021
+
+9
+
+784.40
+
+Télécommunications
+
+2 Les diffuseurs de programmes suisses doivent périodiquement fournir les informations nécessaires à l’OFCOM.
+3 L’OFCOM peut mettre des produits statistiques à la disposition du public.
 4 Le Conseil fédéral règle les modalités; il arrête notamment les principes concernant
 
 la collecte des données, les relevés, l’utilisation des données collectées et la publication des produits statistiques.
-Art. 20
+Art. 2031
 
-Enregistrement et conservation des émissions
+Enregistrement et conservation des émissions et des contributions
+destinées aux autres services journalistiques de la SSR
 
 1 Les diffuseurs de programmes suisses sont tenus d’enregistrer toutes les émissions
 
 et de conserver pendant au moins quatre mois les enregistrements ainsi que les
 pièces et les documents y relatifs. Le Conseil fédéral peut exempter certaines catégories de diffuseurs de cette obligation.
-2 Si, dans le délai de quatre mois, une réclamation ou une plainte portant sur une ou
-plusieurs émissions est déposée ou si une procédure de surveillance est ouverte
+2 Les contributions destinées aux autres services journalistiques de la SSR doivent
+
+également être enregistrées et conservées avec les pièces et les documents y relatifs.
+Le Conseil fédéral règle la durée et la portée de l’obligation d’enregistrement et de
+conservation en fonction des possibilités techniques et de ce qui est raisonnablement
+exigible de la SSR.
+3 Si, dans le délai de conservation, une réclamation est présentée à l’organe de
+
+médiation, une plainte est déposée auprès de l’Autorité indépendante d’examen des
+plaintes en matière de radio-télévision ou une procédure de surveillance est ouverte
 d’office, les enregistrements ainsi que les pièces et les documents y relatifs doivent
 être conservés jusqu’à la clôture de la procédure.
-
-14
-
-8
-
-RS 172.021
-
-Radio et télévision. LF
-
 Art. 21
-
-784.40
 
 Dépôt légal
 
@@ -609,23 +714,35 @@ enregistrements. Il peut notamment édicter des prescriptions techniques concern
 le type et le format des supports à déposer et désigner des organes chargés de coordonner les travaux nécessaires et de sélectionner les programmes à conserver.
 3 Les dépenses des organes visés à l’al. 2 et l’indemnisation des diffuseurs visés à
 
-l’al. 1 sont financés par les ressources générales de la Confédération si les recettes
-provenant de la consultation des programmes enregistrés et de leur réutilisation ainsi
-que le produit de la redevance de concession ne suffisent pas.
+l’al. 1 sont financées par la redevance de radio-télévision si les recettes provenant de
+la consultation des programmes enregistrés et de leur réutilisation ne suffisent pas.32
 4 En vue de garantir à long terme l’utilisation des archives, le Conseil fédéral peut
 
 prendre des mesures de soutien visant à conserver les appareils de lecture concernés.
+31
+32
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
 
 Section 5
+
+784.40
 
 Redevance de concession
 
 Art. 22
-1 Les concessionnaires diffusant des programmes suisses s’acquittent d’une rede-
+1 Les concessionnaires diffusant des programmes suisses acquittent une redevance
 
-vance de concession annuelle. Les recettes sont affectées en premier lieu à la promotion de projets de recherche dans le domaine de la radio et de la télévision (art. 77) et
-au financement de l’archivage (art. 21) et en second lieu au développement de
-nouvelles technologies (art. 58).
+de concession annuelle. Les recettes sont affectées en premier lieu à la promotion de
+projets de recherche dans le domaine de la radio et de la télévision (art. 77) et en
+second lieu au développement de nouvelles technologies de diffusion (art. 58).33
 2 Le montant de la redevance ne peut dépasser 1 % des recettes brutes de la publicité
 
 et du parrainage. Le Conseil fédéral fixe le montant de la redevance ainsi qu’une
@@ -653,12 +770,6 @@ a.
 
 fournir à l’ensemble de la population des programmes de radio et de télévision complets et de même valeur dans les trois langues officielles;
 
-9
-
-784.40
-
-Télécommunications
-
 b.
 
 promouvoir la compréhension, la cohésion et l’échange entre les différentes
@@ -680,6 +791,18 @@ télévision.
 personnes atteintes de déficiences sensorielles. Il détermine notamment dans quelle
 proportion des émissions spéciales doivent être offertes dans la langue des signes
 pour les malentendants.
+
+33
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+11
+
+784.40
+
+Télécommunications
+
 4 La SSR contribue:
 
 a.
@@ -705,7 +828,7 @@ au divertissement.
 5 Dans les émissions d’information importantes susceptibles d’intéresser un public
 
 au-delà de la région linguistique et hors des frontières nationales, la langue standard
-est en règle générale utilisée.15
+est en règle générale utilisée.34
 Art. 25
 
 Concession
@@ -718,23 +841,13 @@ fication significative de celle-ci au regard de la politique des médias.
 
 a.
 
-15
-
-10
-
 le nombre et le type de programmes de radio et de télévision;
-
-RO 2007 4379
-
-Radio et télévision. LF
-
-784.40
 
 b.
 
 le volume des autres services journalistiques nécessaires à l’exécution du
 mandat à l’échelon régional-linguistique, national et international et financés
-par la redevance de réception;
+par la redevance de radio-télévision;
 
 c.
 
@@ -746,14 +859,30 @@ quotas.
 
 La collaboration est réglée dans des contrats soumis à l’approbation du Département
 fédéral de l’environnement, des transports, de l’énergie et de la communication
-(département).
-5 Le département peut modifier la concession avant son expiration si les conditions
+(DETEC).35
+5 Le DETEC36 peut modifier la concession avant son expiration si les conditions de
+fait ou de droit ont changé et que la modification est nécessaire pour préserver des
+intérêts importants. La SSR reçoit un dédommagement approprié.
 
-de fait ou de droit ont changé et que la modification est nécessaire pour préserver
-des intérêts importants. La SSR reçoit un dédommagement approprié.
-6 Le département peut restreindre ou suspendre partiellement la concession de la
+34
+35
+36
 
-SSR si:
+12
+
+RO 2007 4379
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle expression selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425). Il a été tenu compte de cette mod. dans tout
+le texte.
+
+Radio et télévision. LF
+
+784.40
+
+6 Le DETEC peut restreindre ou suspendre partiellement la concession de la SSR si:
+
 a.
 
 l’autorité de surveillance a déposé une demande fondée sur les conditions
@@ -773,10 +902,11 @@ Art. 26
 Limitation de l’offre régionale
 
 1 La SSR ne peut pas diffuser de programmes régionaux.
-2 Elle peut, avec l’approbation du département, insérer des fenêtres de programmes
+2 Elle peut, avec l’approbation du DETEC, insérer des fenêtres de programmes
 
 régionaux d’une durée limitée dans ses programmes de radio. Le parrainage de ces
-programmes est interdit.
+programmes est interdit. La durée de ces fenêtres de programmes régionaux ne doit
+pas excéder une heure par jour.37
 Art. 27
 
 Production de programmes
@@ -794,13 +924,6 @@ correspondants.
 2 En situation de crise, le Conseil fédéral peut conclure avec la SSR des mandats de
 
 prestations à court terme afin de contribuer à la compréhension entre les peuples.
-
-11
-
-784.40
-
-Télécommunications
-
 3 La Confédération rembourse à hauteur de 50 % au moins les frais occasionnés par
 
 les prestations prévues à l’al. 1 et dans tous les cas la totalité des frais occasionnés
@@ -814,13 +937,24 @@ Art. 29
 1 La
 
 SSR et les entreprises qu’elle contrôle doivent annoncer préalablement à
-l’office toute activité non prévue dans la concession qui risque de porter atteinte à la
-position ou à la mission d’autres entreprises de médias suisses.
+l’OFCOM toute activité non prévue dans la concession qui risque de porter atteinte à
+la position ou à la mission d’autres entreprises de médias suisses.
 
 2 Si une telle activité compromet l’exécution du mandat ou entrave considérable-
 
-ment le développement d’autres entreprises de médias, le département peut imposer
-des charges en ce qui concerne les activités commerciales, le financement, la tenue
+ment le développement d’autres entreprises de médias, le DETEC peut imposer des
+37
+
+Phrase introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+
+13
+
+784.40
+
+Télécommunications
+
+charges en ce qui concerne les activités commerciales, le financement, la tenue
 d’une comptabilité séparée et la séparation des structures d’organisation, ou interdire
 l’activité.
 
@@ -850,25 +984,19 @@ Organisation
 
 1 La SSR s’organise de manière à garantir:
 
-12
-
 a.
 
 son autonomie et son indépendance de l’Etat et des différentes entités sociales, économiques et politiques;
 
 b.
 
-une gestion efficace et une utilisation des redevances de réception conforme
-à leur affectation;
+une gestion efficace et une utilisation des redevances de radio-télévision
+conforme à leur affectation;
 
 c.
 
 la prise en compte des intérêts des régions linguistiques et la mise en place
 d’une direction et d’une coordination nationales;
-
-Radio et télévision. LF
-
-784.40
 
 d.
 
@@ -882,7 +1010,7 @@ f.
 
 l’application des principes régissant la direction, la surveillance et le contrôle des sociétés anonymes.
 
-2 Les statuts de la SSR sont soumis à l’approbation du département.
+2 Les statuts de la SSR sont soumis à l’approbation du DETEC.
 
 Art. 32
 
@@ -895,7 +1023,13 @@ l’organe de révision et la direction.
 
 tés des organes tels qu’ils sont régis par les statuts sont soumis par analogie au droit
 des sociétés anonymes.
+14
+
+Radio et télévision. LF
+
 Art. 33
+
+784.40
 
 Conseil d’administration
 
@@ -914,7 +1048,7 @@ Art. 34
 
 Financement
 
-La SSR est financée en majeure partie par la redevance de réception. D’autres
+La SSR est financée en majeure partie par la redevance de radio-télévision. D’autres
 sources de financement sont possibles, pour autant que la présente loi, l’ordonnance,
 la concession et le droit international applicable n’en disposent pas autrement.
 Art. 35
@@ -931,19 +1065,12 @@ diffusion des programmes de radio et de télévision et autres services journali
 (art. 25, al. 3, let. b).
 3 Si la SSR renonce à une activité dont il a été largement tenu compte dans la fixa-
 
-tion du montant de la redevance, le département peut l’obliger à constituer des
-réserves à hauteur du montant concerné; ces réserves seront prises en considération
-lors du réajustement de la redevance.
-
-13
-
-784.40
-
-Télécommunications
-
+tion du montant de la redevance, le DETEC peut l’obliger à constituer des réserves à
+hauteur du montant concerné; ces réserves seront prises en considération lors du
+réajustement de la redevance.
 4 Le Conseil fédéral veille à ce que l’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur
 
-le personnel de la Confédération16 soit appliqué par analogie aux membres des
+le personnel de la Confédération38 soit appliqué par analogie aux membres des
 organes dirigeants de la SSR et des entreprises qu’elle contrôle, à leurs cadres directeurs et aux membres du personnel qui sont rémunérés de manière comparable.
 Art. 36
 
@@ -955,24 +1082,33 @@ au droit des sociétés anonymes et aux recommandations relatives à la présent
 des comptes reconnues par les bourses suisses.
 2 Elles établissent des comptes distincts pour celles de leurs activités qui servent à
 l’exécution du mandat de prestations lié à la concession et pour leurs autres activités.
-3 Le conseil d’administration de la SSR remet chaque année au département:
+3 Le conseil d’administration de la SSR remet chaque année au DETEC:
 
 a.
 
+38
+
 les comptes du groupe;
 
+RS 172.220.1
+
+15
+
+784.40
 b.
+
+Télécommunications
 
 les comptes annuels, le budget, la planification financière et le rapport
 annuel de la SSR et des entreprises qu’elle contrôle.
 
-4 Le département contrôle la gestion financière de la SSR en se fondant sur le rap-
+4 Le DETEC contrôle la gestion financière de la SSR en se fondant sur le rapport du
 
-port du conseil d’administration. Il peut exiger des renseignements complémentaires.
-Il peut en particulier exiger du conseil d’administration de la SSR et des organes
-chargés de la direction supérieure des entreprises contrôlées qu’ils le renseignent sur
-la manière dont ils ont assumé leurs responsabilités.
-5 Le département peut effectuer des contrôles complémentaires à la SSR et dans les
+conseil d’administration. Il peut exiger des renseignements complémentaires. Il peut
+en particulier exiger du conseil d’administration de la SSR et des organes chargés de
+la direction supérieure des entreprises contrôlées qu’ils le renseignent sur la manière
+dont ils ont assumé leurs responsabilités.
+5 Le DETEC peut effectuer des contrôles complémentaires à la SSR et dans les
 
 entreprises qu’elle contrôle:
 a.
@@ -984,10 +1120,10 @@ b.
 si des indices sérieux laissent supposer que la SSR ou l’une des entreprises
 qu’elle contrôle n’a pas rempli les obligations prévues à l’art. 35, al. 1.
 
-6 Le département peut charger le Contrôle fédéral des finances ou d’autres experts
+6 Le DETEC peut charger le Contrôle fédéral des finances ou d’autres experts de
 
-de contrôler les finances de la SSR, dans les conditions prévues à l’al. 5. La loi du
-28 juin 1967 sur le Contrôle des finances17 n’est pas applicable.
+contrôler les finances de la SSR, dans les conditions prévues à l’al. 5. La loi du
+28 juin 1967 sur le Contrôle des finances39 n’est pas applicable.
 7 Les contrôles de pure opportunité ne sont pas autorisés.
 
 Art. 37
@@ -995,19 +1131,7 @@ Art. 37
 Participations dans d’autres diffuseurs
 
 Les participations de la SSR dans d’autres diffuseurs sont soumises à l’approbation
-du département.
-
-16
-17
-
-14
-
-RS 172.220.1
-RS 614.0
-
-Radio et télévision. LF
-
-784.40
+du DETEC.
 
 Chapitre 3 Autres diffuseurs chargés d’un mandat de prestations
 Section 1
@@ -1021,6 +1145,11 @@ Principe
 
 part de la redevance (concessions donnant droit à une quote-part de la redevance)
 peuvent être octroyées aux diffuseurs locaux et régionaux qui diffusent:
+
+39
+
+16
+
 a.
 
 dans une région ne disposant pas de possibilités de financement suffisantes,
@@ -1032,10 +1161,16 @@ b.
 dans les agglomérations, des programmes de radio complémentaires sans but
 lucratif, contribuant ainsi à l’exécution du mandat de prestations constitutionnel.
 
+RS 614.0
+
+Radio et télévision. LF
+
+784.40
+
 2 Les concessions donnant droit à une quote-part de la redevance donnent droit à la
 
 diffusion du programme dans une zone de desserte déterminée (droit d’accès) ainsi
-qu’à une quote-part de la redevance de réception.
+qu’à une quote-part de la redevance de radio-télévision.
 3 Une seule concession donnant droit à une quote-part de la redevance est octroyée
 
 par zone de desserte.
@@ -1054,10 +1189,8 @@ c.
 
 les autres exigences et charges.
 
-5 La diffusion d’un programme fondée sur une concession donnant droit à une
+5 …40
 
-quote-part de la redevance est limitée à la zone de desserte concernée; le Conseil
-fédéral prévoit des exceptions.
 Art. 39
 
 Zones de desserte
@@ -1074,22 +1207,16 @@ a.
 
 constituer une entité politique et géographique ou présenter des liens culturels ou économiques particulièrement étroits;
 
-15
-
-784.40
 b.
 
-Télécommunications
-
-disposer de ressources financières suffisantes pour que les diffuseurs puissent exécuter leur mandat de prestations en recevant une quote-part appropriée de la redevance de réception.
+disposer de ressources financières suffisantes pour que les diffuseurs puissent exécuter leur mandat de prestations en recevant une quote-part appropriée de la redevance de radio-télévision.
 
 3 Le Conseil fédéral peut prévoir des exceptions pour les programmes régionaux
 
 diffusés au moins en deux langues nationales dans une région de frontière linguistique.
 4 Le Conseil fédéral réexamine périodiquement, mais au moins après dix ans, le
 
-nombre et l’étendue des zones de desserte. Le département peut procéder à des
-adaptations mineures.
+nombre et l’étendue des zones de desserte. Le DETEC peut procéder à des adaptations mineures.
 5 Les cantons et les concessionnaires directement concernés sont notamment consul-
 
 tés avant la détermination des zones de desserte et avant toute modification importante.
@@ -1097,17 +1224,36 @@ Art. 40
 
 Quote-part de la redevance
 
-1 La quote-part de la redevance attribuée aux diffuseurs de programmes de radio se
+1 La quote-part de la redevance attribuée aux diffuseurs ayant le droit d’en bénéficier
 
-monte à 4 % du produit de la redevance radio et celle attribuée aux diffuseurs de
-programmes de télévision, à 4 % du produit de la redevance de télévision. Le Conseil fédéral détermine la part qui doit être affectée aux ayants droit ainsi que le
-pourcentage maximal qu’elle doit représenter par rapport aux coûts d’exploitation
-des diffuseurs lors de la fixation du montant de la redevance de réception (art. 70).
-2 Le département fixe la quote-part de la redevance de réception attribuée à chaque
+selon l’art. 68a, al. 1, let. b, atteint un montant de 4 à 6 % du produit de la redevance
+de radio-télévision. Le Conseil fédéral détermine:
+40
+
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131;
+FF 2013 4425).
+
+17
+
+784.40
+
+Télécommunications
+
+a.
+
+lors de la fixation du montant de la redevance, la part qui doit être affectée
+respectivement à la radio et à la télévision, en tenant compte des besoins induits par le mandat de prestations visé à l’art. 38, al. 1;
+
+b.
+
+le pourcentage maximal que la part affectée doit représenter par rapport aux
+coûts d’exploitation du diffuseur.41
+
+2 Le DETEC fixe la quote-part de la redevance de radio-télévision attribuée à chaque
 
 concessionnaire pour une période déterminée. Il tient compte de la taille et du potentiel économique de la zone de desserte ainsi que des frais que le concessionnaire doit
 engager pour exécuter son mandat de prestations, y compris les frais de diffusion.
-3 La loi du 5 octobre 1990 sur les subventions18 est applicable.
+3 La loi du 5 octobre 1990 sur les subventions42 est applicable.
 
 Art. 41
 
@@ -1120,22 +1266,10 @@ mandat de prestations fixé dans la concession. Le Conseil fédéral peut impose
 d’autres obligations afin de garantir l’exécution de ce mandat et l’autonomie dans la
 conception des programmes. Il peut notamment exiger des diffuseurs l’élaboration
 de principes directeurs et d’une charte rédactionnelle.
-2 Les concessionnaires ayant droit à une quote-part de la redevance utilisent les
+2 Les diffuseurs titulaires d’une concession ayant droit à une quote-part utilisent les
 
-ressources financières selon le critère de la rentabilité et conformément à leur mandat de prestations. Tout versement de bénéfices est interdit. La diffusion du programme financé par une quote-part de la redevance doit être séparée des autres
-activités économiques du concessionnaire dans la comptabilité. Si une entreprise
-contrôlée par le concessionnaire fournit des prestations en rapport avec le programme, le concessionnaire veille à ce que ces prestations soient séparées des autres
-activités dans la comptabilité.
-18
-
-16
-
-RS 616.1
-
-Radio et télévision. LF
-
-784.40
-
+ressources financières selon le critère de la rentabilité et conformément à leur mandat de prestations. Tout versement de bénéfices est interdit. La diffusion du programme financé par une quote-part doit être séparée des autres activités économiques du concessionnaire dans la comptabilité. Si une entreprise contrôlée par le
+concessionnaire fournit des prestations en rapport avec le programme, le concessionnaire veille à ce que celles-ci soient séparées des autres activités dans la comptabilité.43
 3 La collaboration avec d’autres diffuseurs ne doit pas mettre en péril l’exécution du
 
 mandat de prestations ni l’autonomie dans la conception des programmes.
@@ -1143,23 +1277,41 @@ Art. 42
 
 Surveillance financière
 
-1 Le concessionnaire remet chaque année les comptes à l’office. Ce dernier vérifie si
+1 Le
 
-les ressources financières ont été utilisées selon le critère de la rentabilité et conformément au mandat de prestations. Si tel n’est pas le cas, il peut réduire la quote-part
-attribuée au concessionnaire ou exiger sa rétrocession.
-2 L’office peut également exiger des renseignements du concessionnaire ainsi que
+concessionnaire remet chaque année les comptes à l’OFCOM. Ce dernier
+vérifie si les ressources financières ont été utilisées selon le critère de la rentabilité et
+conformément au mandat de prestations. Si tel n’est pas le cas, il peut réduire la
+quote-part attribuée au concessionnaire ou exiger sa rétrocession.
+
+2 L’OFCOM peut également exiger des renseignements du concessionnaire ainsi que
 
 des personnes soumises à l’obligation de renseigner selon l’art. 17, al. 2, let. a à c, et
 effectuer des contrôles financiers sur place.
 3 Les contrôles de pure opportunité ne sont pas autorisés.
+41
+42
+43
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+RS 616.1
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
+
+784.40
 
 Section 2
 Concessions assorties d’un mandat de prestations ne donnant pas droit
 à une quote-part de la redevance
 Art. 43
-1 Le département peut octroyer des concessions pour la diffusion hertzienne terrestre
+1 Le DETEC peut octroyer des concessions pour la diffusion hertzienne terrestre de
 
-de programmes si ceux-ci:
+programmes si ceux-ci:
 a.
 
 tiennent compte des particularités locales ou régionales d’une zone donnée
@@ -1171,9 +1323,7 @@ b.
 contribuent notablement à l’exécution du mandat de prestations constitutionnel dans une région linguistique donnée.
 
 2 La concession définit l’étendue de l’accès à la diffusion et le mandat de prestations
-en matière de programmes. Le département peut fixer d’autres obligations afin de
-garantir l’exécution du mandat de prestations et l’autonomie dans la conception des
-programmes.
+en matière de programmes. Le DETEC peut fixer d’autres obligations afin de garantir l’exécution du mandat de prestations et l’autonomie dans la conception des programmes.
 
 Section 3
 
@@ -1194,12 +1344,6 @@ b.
 rendre vraisemblable qu’il est en mesure de financer les investissements
 nécessaires et l’exploitation;
 
-17
-
-784.40
-
-Télécommunications
-
 c.
 
 indiquer à l’autorité concédante qui détient les parts prépondérantes de son
@@ -1219,24 +1363,39 @@ f.
 être une personne physique domiciliée en Suisse ou une personne morale
 ayant son siège en Suisse;
 
-g.
-
-ne pas mettre en péril la diversité des opinions et de l’offre.
-
+g.44 …
 2 Pour autant qu’aucune obligation internationale ne s’y oppose, la concession peut
 
 être refusée à une personne morale sous contrôle étranger, à une personne morale
+
+44
+
+Abrogée par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+
+19
+
+784.40
+
+Télécommunications
+
 suisse dotée d’une participation étrangère ou à une personne physique qui ne possède pas la nationalité suisse si la réciprocité n’est pas garantie.
 3 Un diffuseur ou l’entreprise à laquelle il appartient peut obtenir au plus deux
 
-concessions de télévision et deux concessions de radio.
+concessions de télévision et deux concessions de radio. Le Conseil fédéral peut
+prévoir des exceptions pour l’introduction de nouvelles technologies de diffusion.45
 Art. 45
 
 Procédure d’octroi
 
-1 Le département octroie les concessions. L’office procède généralement à un appel
+1 Le DETEC octroie les concessions. L’OFCOM procède généralement à un appel
 
 d’offres public et peut consulter les milieux intéressés.
+1bis Les concessions peuvent être prolongées sans appel d’offres public, notamment
+
+lorsque la situation dans les zones de desserte ou des changements technologiques
+posent des défis particuliers au diffuseur. L’exécution antérieure du mandat de
+prestations est prise en considération.46
 2 Le Conseil fédéral peut prévoir une procédure spéciale pour l’octroi de concessions
 
 de courte durée.
@@ -1247,7 +1406,7 @@ contribue le plus à la diversité de l’offre et des opinions.
 4 En règle générale, les concessions pour la diffusion de programmes par voie hert-
 
 zienne terrestre sont octroyées avant que les concessions de radiocommunication
-correspondantes fassent l’objet d’un appel d’offres public selon l’art. 24 LTC19.
+correspondantes fassent l’objet d’un appel d’offres public selon l’art. 24 LTC47.
 Art. 46
 
 Durée et extinction de la concession
@@ -1261,35 +1420,41 @@ Art. 47
 
 Exécution du mandat de prestations
 
-1 L’office vérifie si le programme du concessionnaire remplit le mandat de presta-
+1 L’OFCOM vérifie si le programme du concessionnaire remplit le mandat de pres-
 
-tions. Pour ce faire, il peut faire appel à des organismes ou à des experts extérieurs.
+tations. Pour ce faire, il peut faire appel à des organismes ou à des experts extérieurs.
+2 Si l’OFCOM constate de sérieuses insuffisances, il prend des mesures. Il peut
 
-19
+notamment réduire le droit à la quote-part de la redevance au plus de moitié jusqu’à
+ce que les insuffisances soient éliminées.
 
-18
+45
+46
+47
 
+20
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
 RS 784.10
 
 Radio et télévision. LF
 
-784.40
-
-2 Si l’office constate de sérieuses insuffisances, il prend des mesures. Il peut notam-
-
-ment réduire le droit à la quote-part de la redevance au plus de moitié jusqu’à ce que
-les insuffisances soient éliminées.
 Art. 48
+
+784.40
 
 Transfert de la concession
 
-1 Tout transfert de la concession doit être préalablement annoncé au département et
+1 Tout transfert de la concession doit être préalablement annoncé au DETEC et
 
 approuvé par celui-ci.
-2 Le département vérifie si les conditions d’octroi de la concession sont remplies
+2 Le DETEC vérifie si les conditions d’octroi de la concession sont remplies après le
 
-après le transfert. Il peut refuser son accord dans les trois mois suivant l’annonce; ce
-délai peut être prolongé dans des cas particuliers.
+transfert. Il peut refuser son accord dans les trois mois suivant l’annonce; ce délai
+peut être prolongé dans des cas particuliers.
 3 Par transfert, on entend également le transfert économique de la concession. Il y a
 
 transfert économique lorsque plus de 20 % du capital-actions, du capital social, des
@@ -1298,21 +1463,21 @@ Art. 49
 
 Modification de la concession
 
-1 Le département peut modifier la concession avant l’expiration de sa durée de
+1 Le DETEC peut modifier la concession avant l’expiration de sa durée de validité si
 
-validité si les conditions de fait ou de droit ont changé et si la modification est
-nécessaire pour préserver des intérêts publics importants.
+les conditions de fait ou de droit ont changé et si la modification est nécessaire pour
+préserver des intérêts publics importants.
 2 Le concessionnaire reçoit un dédommagement approprié si la modification de la
 concession entraîne une réduction substantielle des droits concédés. Il ne peut prétendre à un dédommagement si la modification est nécessaire pour préserver des
 intérêts nationaux importants ou découle de la modification d’obligations internationales.
-3 Le département peut modifier la concession à la demande du diffuseur si les modi-
+3 Le DETEC peut modifier la concession à la demande du diffuseur si les modifica-
 
-fications proposées sont conformes aux conditions d’octroi.
+tions proposées sont conformes aux conditions d’octroi.
 Art. 50
 
 Restriction, suspension et retrait de la concession
 
-1 Le département peut restreindre, suspendre ou retirer la concession si:
+1 Le DETEC peut restreindre, suspendre ou retirer la concession si:
 
 a.
 
@@ -1336,16 +1501,8 @@ e.
 
 des intérêts nationaux importants l’exigent.
 
-2 Le département retire la concession si les conditions essentielles ne sont plus
-
-remplies.
-3 Le concessionnaire a droit à un dédommagement lorsque le département:
-
-19
-
-784.40
-
-Télécommunications
+2 Le DETEC retire la concession si les conditions essentielles ne sont plus remplies.
+3 Le concessionnaire a droit à un dédommagement lorsque le DETEC:
 
 a.
 
@@ -1355,6 +1512,12 @@ sont plus remplies du fait de la Confédération;
 b.
 
 suspend ou retire la concession pour préserver des intérêts nationaux importants.
+
+21
+
+784.40
+
+Télécommunications
 
 Titre 3
 Transmission et conditionnement technique des programmes
@@ -1372,14 +1535,14 @@ télécommunication.
 conditions équitables, adéquates et non discriminatoires.
 3 L’art. 47
 
-LTC20 s’applique aux diffuseurs qui diffusent eux-mêmes leurs pro-
+LTC48 s’applique aux diffuseurs qui diffusent eux-mêmes leurs pro-
 
 grammes.
 Art. 52
 
 Restrictions
 
-1 L’office peut limiter ou interdire la transmission d’un programme au moyen de
+1 L’OFCOM peut limiter ou interdire la transmission d’un programme au moyen de
 
 techniques de télécommunication:
 a.
@@ -1396,12 +1559,11 @@ c.
 
 si la diffusion du programme est interdite en vertu de l’art. 89, al. 2.
 
-2 La décision de l’office peut faire l’objet d’un recours du diffuseur du programme
+2 La décision de l’OFCOM peut faire l’objet d’un recours du diffuseur du pro-
 
-concerné et du fournisseur de services de télécommunication qui diffuse le programme ou achemine le signal de diffusion.
-3 Les programmes des concessionnaires ayant droit à une quote-part de la redevance
-
-ne peuvent pas être diffusés hors de la zone fixée dans la concession (art. 38, al. 5).
+gramme concerné et du fournisseur de services de télécommunication qui diffuse le
+programme ou achemine le signal de diffusion.
+3 …49
 
 Chapitre 2
 
@@ -1412,15 +1574,11 @@ Art. 53
 Programmes à accès garanti
 
 L’accès à la diffusion par voie hertzienne terrestre est garanti:
-20
 
-20
+48
+49
 
-RS 784.10
-
-Radio et télévision. LF
-
-784.40
+22
 
 a.
 
@@ -1431,19 +1589,28 @@ b.
 aux programmes des diffuseurs titulaires d’une concession assortie d’un
 mandat de prestations, selon leur concession.
 
-Art. 54
+RS 784.10
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131;
+FF 2013 4425).
+
+Radio et télévision. LF
+
+Art. 5450
+
+784.40
 
 Fréquences des programmes
 
-1 La Commission fédérale de la communication veille à ce qu’il y ait suffisamment
+1 Le Conseil fédéral veille à ce qu’il y ait suffisamment de fréquences disponibles
 
-de fréquences disponibles pour l’exécution du mandat de prestations constitutionnel
-en matière de radio et de télévision (art. 93, al. 2, Cst.). Elle veille notamment à ce
-que les programmes puissent être diffusés par voie hertzienne terrestre dans la zone
-de desserte prévue.
-2 Elle détermine, pour les fréquences ou les blocs de fréquences attribués à la diffu-
+pour l’exécution du mandat de prestations constitutionnel en matière de radio et de
+télévision (art. 93, al. 2, Cst.). Il veille notamment à ce que les programmes puissent
+être diffusés par voie hertzienne terrestre dans la zone de desserte prévue et fixe les
+principes applicables.
+2 Pour les fréquences ou les blocs de fréquences attribués à la diffusion de pro-
 
-sion de programmes de radio ou de télévision selon le plan national (art. 25 LTC21):
+grammes de radio ou de télévision selon le plan national (art. 25 LTC51), le Conseil
+fédéral détermine:
 a.
 
 la zone de diffusion;
@@ -1452,12 +1619,9 @@ b.
 
 le nombre de programmes de radio ou de télévision à diffuser ou les capacités de transmission à réserver pour la diffusion des programmes.
 
-3 Elle veille à ce qu’une diffusion suffisante de programmes puisse être garantie
+3 Afin de desservir la population lors de situations extraordinaires, le DETEC veille
 
-pour desservir la population lors de situations extraordinaires.
-4 Le Conseil fédéral définit les principes régissant la réalisation des tâches prévues
-
-aux al. 1 à 3.
+à ce qu’une diffusion suffisante de programmes puisse être garantie selon les conditions fixées par le Conseil fédéral.
 Art. 55
 
 Obligation de diffuser et conditions de diffusion
@@ -1471,7 +1635,7 @@ programme et la concession de radiocommunication relevant du droit des télécom
 
 diffuseur verse au titulaire d’une concession de radiocommunication un
 dédommagement aligné sur les coûts de la diffusion des programmes à accès garanti.
-Le Conseil fédéral précise les coûts imputables. Si la concession de radiocommunication est octroyée au plus offrant, le prix d’adjudication selon l’art. 39, al. 4, LTC22
+Le Conseil fédéral précise les coûts imputables. Si la concession de radiocommunication est octroyée au plus offrant, le prix d’adjudication selon l’art. 39, al. 4, LTC52
 n’est pas imputable.
 
 3 Le Conseil fédéral peut étendre l’obligation de diffuser aux services associés aux
@@ -1483,58 +1647,65 @@ Procédure de conciliation et de décision
 
 1 Si les parties ne parviennent pas à s’entendre dans un délai de trois mois sur
 
-l’obligation de diffuser et les conditions de diffusion, l’office tranche.
+l’obligation de diffuser et les conditions de diffusion, l’OFCOM tranche.
 2 Il fonde sa décision sur des valeurs comparatives suisses ou étrangères, si les
 
 parties ne font valoir aucun moyen de preuve qui justifie qu’on s’en écarte.
-21
-22
+3 Il peut ordonner provisoirement la diffusion et fixer des conditions financières pour
 
+la période allant du dépôt de la demande à l’entrée en force de la décision.
+
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 RS 784.10
 RS 784.10
 
-21
+23
 
 784.40
 
 Télécommunications
 
-3 Il peut ordonner provisoirement la diffusion et fixer des conditions financières pour
+4 Les art. 11, 11a et 11b LTC53 sur la garantie de l’accès par les fournisseurs
 
-la période allant du dépôt de la demande à l’entrée en force de la décision.
-4 Les art. 11, 11a et 11b LTC23 sur la garantie de l’accès par les fournisseurs
-
-occupant une position dominante s’appliquent par analogie.24
+occupant une position dominante s’appliquent par analogie.54
 Art. 57
 
 Soutien à la diffusion de programmes de radio
 
-1 L’office accorde une contribution aux concessionnaires ayant droit à une quote-
+1 L’OFCOM accorde une contribution aux concessionnaires ayant droit à une quote-
 
 part de la redevance selon l’art. 38, al. 1, let. a, lorsque la diffusion par voie hertzienne terrestre de leurs programmes de radio dans les régions de montagne occasionne des frais supplémentaires.
 2 Le Conseil fédéral détermine les conditions et les critères de calcul selon lesquels
 
-l’office accorde les contributions.
-Art. 58
+l’OFCOM accorde les contributions.
+Art. 5855
 
-Contributions d’investissement dans les nouvelles technologies
+Encouragement des nouvelles technologies de diffusion
 
-1 L’office peut verser aux concessionnaires des contributions aux coûts d’investisse-
+1 L’OFCOM peut soutenir pendant une durée limitée l’introduction de nouvelles
 
-ment induits par l’introduction de nouvelles technologies en vue de la mise en place
-de réseaux d’émetteurs, à condition qu’il n’existe pas de possibilité de financement
-suffisante dans la zone de desserte concernée.
-2 Ces contributions sont prélevées sur le produit de la redevance de concession
+technologies pour la diffusion de programmes en versant des contributions destinées
+à la mise en place et à l’exploitation de réseaux d’émetteurs, à condition qu’il
+n’existe pas de possibilité de financement suffisante dans la zone de desserte concernée.
+2 Il peut informer le public sur de nouvelles technologies, notamment sur les exi-
 
-(art. 22) et, s’il ne suffit pas, sur le produit de la redevance de réception.
-3 Le Conseil fédéral détermine la quote-part réservée à ces contributions lorsqu’il
+gences techniques et sur les possibilités d’utilisation; il peut collaborer avec des tiers
+à cette fin.
+3 Les contributions prévues aux al. 1 et 2 sont prélevées sur le produit de la rede-
 
-fixe le montant de la redevance de réception (art. 70). Cette quote-part s’élève au
-plus à 1 % du produit total de la redevance de réception.
-4 Le
+vance de concession (art. 22) et, si celui-ci ne suffit pas, sur le produit de la redevance de radio-télévision.
+4 Le Conseil fédéral détermine la quote-part réservée à ces contributions lorsqu’il
 
-Conseil fédéral fixe les critères déterminant l’octroi des contributions aux
-investissements.
+fixe le montant de la redevance de radio-télévision (art. 68a). Cette quote-part
+s’élève au plus à 1 % du produit total de la redevance.
+5 Le Conseil fédéral définit la qualité d’ayant-droit et fixe les conditions à remplir
+
+pour l’obtention de contributions.
 
 Chapitre 3
 
@@ -1546,6 +1717,12 @@ Programmes à accès garanti et programmes étrangers
 
 1 Doivent être diffusés sur des lignes dans leur zone de desserte:
 
+53
+54
+55
+
+24
+
 a.
 
 les programmes de la SSR, selon sa concession;
@@ -1555,23 +1732,19 @@ b.
 les programmes qui font l’objet d’une concession assortie d’un mandat de
 prestations.
 
-2 Le Conseil fédéral peut en outre désigner les programmes de diffuseurs étrangers
-
-qui doivent être diffusés sur des lignes en raison de leur contribution particulière à la
-formation, au développement de la culture ou à la libre formation de l’opinion.
-
-23
-24
-
-22
-
 RS 784.10
-voir art. 106 ch. 1, ci-après.
+Voir art. 106 ch. 1, ci-après.
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 
 Radio et télévision. LF
 
 784.40
 
+2 Le Conseil fédéral peut en outre désigner les programmes de diffuseurs étrangers
+
+qui doivent être diffusés sur des lignes en raison de leur contribution particulière à la
+formation, au développement de la culture ou à la libre formation de l’opinion.
 3 Le Conseil fédéral fixe le nombre maximal de programmes à accès garanti selon
 
 les al. 1 et 2 en tenant compte des possibilités techniques du fournisseur de services
@@ -1580,13 +1753,14 @@ degré de qualité suffisant.
 4 Est en premier lieu astreint à la diffusion le fournisseur de services de télécommu-
 
 nication qui diffuse déjà des programmes dans la zone de desserte et qui atteint le
-plus grand nombre de ménages. Le cas échéant, l’office peut astreindre à la diffusion
-plus d’un fournisseur de services de télécommunication dans la même zone pour que
-les programmes puissent être captés par le grand public. En cas de refus, l’office
-peut ordonner provisoirement la diffusion immédiate.
+plus grand nombre de ménages. Le cas échéant, l’OFCOM peut astreindre à la
+diffusion plus d’un fournisseur de services de télécommunication dans la même zone
+pour que les programmes puissent être captés par le grand public. En cas de refus,
+l’OFCOM peut ordonner provisoirement la diffusion immédiate.
 5 Si l’exécution de cette obligation entraîne une charge économique excessive pour
 
-le fournisseur de services de télécommunication concerné, l’office astreint le diffuseur au versement d’un dédommagement approprié.
+le fournisseur de services de télécommunication concerné, l’OFCOM astreint le
+diffuseur au versement d’un dédommagement approprié.
 6 Le Conseil fédéral peut étendre l’obligation de diffuser aux services associés aux
 
 programmes à accès garanti.
@@ -1594,7 +1768,7 @@ Art. 60
 
 Autres obligations de diffuser
 
-1 L’office astreint un fournisseur de services de télécommunication à diffuser un
+1 L’OFCOM astreint un fournisseur de services de télécommunication à diffuser un
 
 programme sur des lignes dans une zone déterminée et pendant une durée déterminée à la demande d’un diffuseur si les conditions suivantes sont réunies:
 a.
@@ -1607,9 +1781,9 @@ le fournisseur de services de télécommunication dispose des capacités de
 transmission nécessaires et la diffusion ne représente pas une charge disproportionnée.
 
 2 Le Conseil fédéral fixe le nombre maximum de programmes.
-3 L’office peut retirer le droit avant l’expiration de la durée prévue si le diffuseur ne
+3 L’OFCOM peut retirer le droit avant l’expiration de la durée prévue si le diffuseur
 
-fournit plus les prestations fixées dans la décision.
+ne fournit plus les prestations fixées dans la décision.
 4 Le Conseil fédéral peut étendre l’obligation de diffuser aux services associés aux
 
 programmes à accès garanti.
@@ -1620,17 +1794,18 @@ Autres programmes
 Pour les programmes dont la diffusion n’est pas régie par les art. 59 et 60, le fournisseur de services de télécommunication décide en fonction des capacités mises à sa
 disposition pour la diffusion de programmes. Les coûts de diffusion peuvent être
 indemnisés notamment en fonction de la rentabilité pour le diffuseur.
+
+25
+
+784.40
+
+Télécommunications
+
 Art. 62
 
 Attribution des canaux
 
 Le Conseil fédéral peut ordonner que les fournisseurs de services de télécommunication diffusent les programmes visés à l’art. 59, al. 1 et 2, sur des canaux préférentiels.
-
-23
-
-784.40
-
-Télécommunications
 
 Chapitre 4
 
@@ -1661,15 +1836,15 @@ et documents nécessaires à l’exercice des droits visés à l’al. 1;
 
 b.
 
-à l’intention de l’office et à sa demande, tous les renseignements et documents nécessaires à la vérification du respect des obligations découlant des
-dispositions sur le conditionnement technique.
+à l’intention de l’OFCOM et à sa demande, tous les renseignements et documents nécessaires à la vérification du respect des obligations découlant
+des dispositions sur le conditionnement technique.
 
 4 Le Conseil fédéral peut étendre les dispositions sur le conditionnement technique
 
 aux services associés.
-5 S’il n’existe pas de dispositions réglant un état de fait déterminé, l’office prend cas
+5 S’il n’existe pas de dispositions réglant un état de fait déterminé, l’OFCOM prend
 
-par cas les décisions nécessaires à la protection de la diversité de l’offre et des
+cas par cas les décisions nécessaires à la protection de la diversité de l’offre et des
 opinions.
 Art. 64
 
@@ -1686,15 +1861,17 @@ Dégroupage
 1 Quiconque offre des programmes sous forme de bouquets, des dispositifs tech-
 
 niques ou des services de conditionnement technique, doit créer les conditions
+26
+
+Radio et télévision. LF
+
+784.40
+
 techniques qui permettent aux tiers de diffuser chaque programme séparément à des
 conditions avantageuses et d’utiliser chaque dispositif ou service séparément.
 2 Le Conseil fédéral peut édicter des dispositions sur le dégroupage si cela est néces-
 
 saire pour garantir la diversité des opinions.
-
-24
-
-Radio et télévision. LF
 
 Titre 4
 Chapitre 1
@@ -1705,8 +1882,6 @@ Liberté de réception
 Art. 66
 
 Liberté de réception
-
-784.40
 
 Toute personne est libre de recevoir les programmes suisses et étrangers destinés au
 public en général.
@@ -1733,128 +1908,427 @@ d’antennes extérieures permettant de recevoir des programmes
 supplémentaires est autorisée à titre exceptionnel si la réception de ces programmes
 présente un intérêt qui prime la nécessité de protéger le paysage et les sites.
 
-Chapitre 2
-
-Redevance
-
+Chapitre 256 Redevance de radio-télévision
+Section 1
+Généralités
 Art. 68
 
-Obligation de payer la redevance et d’annoncer les récepteurs
+Principe
 
-1 Quiconque met en place ou exploite un appareil destiné à la réception de pro-
+1 La Confédération perçoit une redevance pour le financement de l’exécution du
 
-grammes de radio et de télévision (récepteur) doit payer une redevance de réception.
-Le Conseil fédéral détermine les catégories de récepteurs et précise en particulier les
-conditions auxquelles les appareils multifonctionnels fondent une obligation de
-payer la redevance et d’annoncer les récepteurs.
-2 Il n’est perçu qu’une seule redevance de réception par ménage ou entreprise, quel
+mandat de prestations constitutionnel en matière de radio et de télévision (art. 93,
+al. 2, Cst.).
+2 La redevance est perçue par ménage et par entreprise.
+3 Le produit et l’utilisation de la redevance ne figurent pas dans le Compte d’Etat, à
 
-que soit le nombre d’appareils.25
-3 Quiconque met en place ou exploite un récepteur doit préalablement l’annoncer à
+l’exception des indemnités dues à la Confédération.
 
-l’organe de perception de la redevance. La modification d’éléments déterminant
-l’obligation d’annoncer doit également être annoncée.
-4 L’obligation de payer la redevance commence le premier jour du mois suivant la
+56
 
-mise en place du récepteur ou le début de l’exploitation.
-5 Elle prend fin le dernier jour du mois où les récepteurs ne sont plus exploités ni en
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 
-place, mais pas avant la fin du mois où cet état de fait a été annoncé à l’organe de
-perception.
-6 Le Conseil fédéral règle les modalités. Il peut exempter certaines catégories de
-
-personnes de l’obligation de payer la redevance et d’annoncer.
-25
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
-
-25
+27
 
 784.40
 
 Télécommunications
 
-Art. 69
+Art. 68a
 
-Organe de perception
+Montant de la redevance et clé de répartition
 
-1 Le Conseil fédéral peut déléguer la perception de la redevance de réception et les
+1 Le Conseil fédéral fixe le montant de la redevance pour les ménages et les entre-
 
-tâches qui en découlent à un organe indépendant (organe de perception). Celui-ci est
-assimilé à une autorité au sens de l’art. 1, al. 2, let. e, PA26 et de l’art. 79 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite27, et est habilité à
-prendre des décisions. Il peut traiter des données sensibles afin de vérifier
-l’obligation de payer la redevance et d’annoncer les récepteurs. S’il soupçonne une
-violation de l’obligation d’annoncer, il la dénonce à l’office.
-2 L’organe de perception peut exiger des cantons et des communes qu’ils fournissent
-
-sur support électronique une liste des nom, prénom, adresse et année de naissance
-des habitants, ainsi que de leur appartenance à un ménage. Il rembourse les frais
-supplémentaires occasionnés par sa demande.
-3 L’organe de perception ne peut traiter les données collectées que pour contrôler le
-
-respect de l’obligation d’annoncer et pour prélever les redevances de réception. Il ne
-peut transmettre ces données à des tiers; le Conseil fédéral peut prévoir des exceptions.
-4 L’organe de perception prend les mesures techniques et organisationnelles néces-
-
-saires pour protéger les données contre toute utilisation abusive.
-5 L’office exerce la surveillance sur l’organe de perception et traite des recours
-
-interjetés contre les décisions de ce dernier.
-Art. 70
-
-Montant de la redevance de réception
-
-1 Le Conseil fédéral fixe le montant de la redevance de réception. Il tient compte des
-
-ressources nécessaires pour:
+prises. Sont déterminantes les ressources nécessaires pour:
 a.
 
-financer les programmes et les autres offres journalistiques de la SSR nécessaires à l’exécution du mandat (art. 25, al. 3, let. b);
+financer les programmes et les autres services journalistiques de la SSR nécessaires à l’exécution du mandat en matière de programmes (art. 25, al. 3,
+let. b);
 
 b.
 
 soutenir les programmes des concessionnaires ayant droit à une quote-part
-de la redevance (art. 38);
+de la redevance (art. 38 à 42);
 
 c.
 
-financer les tâches qui découlent de la perception de la redevance de réception et de l’exécution de l’obligation de payer la redevance et d’annoncer les
-récepteurs;
+soutenir la Fondation pour les études d’audience (art. 81);
 
 d.
 
-soutenir la Fondation pour les études d’audience (art. 81, al. 1);
+mettre en place des réseaux d’émetteurs dans le cadre de l’introduction de
+nouvelles technologies de diffusion (art. 58);
 
 e.
 
-mettre en place les réseaux d’émetteurs dans le cadre de l’introduction de
-nouvelles technologies (art. 58).
+financer la préparation en faveur des malentendants des programmes de
+télévision régionaux au bénéfice d’une concession (art. 7, al. 4);
 
-2 Le Conseil fédéral peut fixer des redevances différentes pour la réception à titre
+f.
 
-privé ou professionnel et pour l’exploitation commerciale de la possibilité de capter
-les programmes.
-3 Le Conseil fédéral tient compte des recommandations du Surveillant des prix. S’il
+financer les tâches de l’organe de perception, de l’Administration fédérale
+des contributions (AFC), de l’OFCOM ainsi que des cantons et des communes en relation avec la perception de la redevance et l’exécution de
+l’assujettissement (art. 69d à 69g et 70 à 70d);
 
-s’en écarte, il publie les motifs de sa décision.
-26
-27
+g.
 
-26
+financer le dépôt légal (art. 21).
 
-RS 172.021
-RS 281.1
+2 Le Conseil fédéral fixe la répartition du produit de la redevance entre les finalités
+
+définies à l’al. 1. Il peut déterminer séparément la part destinée aux programmes de
+radio, aux programmes de télévision et aux autres services journalistiques de la SSR.
+3 Il tient compte des recommandations du Surveillant des prix pour fixer le montant
+
+de la redevance. S’il s’en écarte, il publie les motifs de sa décision.
+
+Section 2
+
+Redevance des ménages
+
+Art. 69
+
+Dispositions générales
+
+1 L’obligation de payer la redevance à laquelle sont soumis les membres d’un mé-
+
+nage débute le premier jour du mois qui suit la constitution du ménage et se termine
+le dernier jour du mois au cours duquel le ménage a été dissous.
+2 La formation du ménage, telle qu’elle est enregistrée dans le registre des habitants
+
+cantonal ou communal, est déterminante pour la perception de la redevance.
+3 Le Conseil fédéral fixe la périodicité, l’exigibilité et la prescription de la rede-
+
+vance.
+Art. 69a
+
+Ménages privés: assujettissement à la redevance
+
+1 Chaque ménage privé doit acquitter une redevance d’un même montant.
+2 La définition du ménage privé est régie par la législation sur l’harmonisation des
+
+registres.
+28
 
 Radio et télévision. LF
 
 784.40
 
-4 Le produit et l’utilisation de la redevance ne figurent pas dans le Compte d’Etat.
+3 Est solidairement responsable du paiement de la redevance du ménage toute per-
 
+sonne adulte répondant à l’un des critères suivants:
+a.
+
+son ménage constitue le domicile principal, par analogie à la définition de la
+commune d’établissement, donnée à l’art. 3, let. b, de la loi du 23 juin 2006
+sur l’harmonisation des registres (LHR)57;
+
+b.
+
+elle ne possède pas de domicile principal en Suisse et son ménage constitue
+son domicile secondaire, par analogie avec la définition de la commune de
+séjour au sens de l’art. 3, let. c, LHR.
+
+4 La
+
+responsabilité d’une personne s’étend à toutes les créances des périodes
+d’assujettissement au début desquelles ladite personne appartient au ménage correspondant.
+
+5 Si, au cours du mois, toutes les personnes majeures quittent le ménage dont elles
+
+faisaient partie au début du mois, le ménage est considéré comme dissout le dernier
+jour de ce mois.
+Art. 69b
+
+Ménages privés: exonération de l’assujettissement à la redevance
+
+1 Sont exonérées du paiement de la redevance:
+
+a.
+
+à leur demande, les personnes qui touchent des prestations annuelles au sens
+de l’art. 3, al. 1, let. a, de la loi du 6 octobre 2006 sur les prestations complémentaires58; l’exonération est accordée rétroactivement à la date du premier
+versement des prestations complémentaires, mais au plus cinq ans avant la
+réception de la demande par l’organe de perception;
+
+b.
+
+les personnes bénéficiaires de privilèges, immunités et facilités au sens de
+l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte (LEH)59, et qui jouissent du statut diplomatique, lorsqu’elles n’ont pas la nationalité suisse; le
+Conseil fédéral règle l’exonération d’autres personnes bénéficiaires de privilèges, immunités et facilités, qui sont membres du personnel des bénéficiaires institutionnels au sens de l’art. 2, al. 1, let. d à f, LEH, lorsqu’elles
+n’ont pas la nationalité suisse.
+
+2 Lorsqu’un membre d’un ménage privé répond aux conditions d’exonération défi-
+
+nies à l’al. 1, l’assujettissement est supprimé pour tous les membres du ménage
+concerné.
+Art. 69c
+
+Ménages collectifs
+
+1 Chaque ménage collectif doit acquitter une redevance d’un même montant.
+2 La définition des ménages collectifs est régie par la législation sur l’harmonisation
+
+des registres.
+3 L’organe de droit privé ou de droit public responsable d’un ménage collectif est
+
+débiteur de la redevance.
+57
+58
+59
+
+RS 431.02
+RS 831.30
+RS 192.12
+
+29
+
+784.40
+
+Télécommunications
+
+Art. 69d
+
+Perception de la redevance des ménages
+
+1 Le Conseil fédéral peut déléguer la perception de la redevance des ménages et les
+
+tâches qui y sont liées à un organe de perception extérieur à l’administration fédérale. La législation sur les marchés publics s’applique.
+2 L’OFCOM exerce la surveillance sur l’organe de perception.
+
+Art. 69e
+
+Tâches et compétences de l’organe de perception
+
+1 L’organe de perception est habilité à rendre des décisions:
+
+a.
+
+par rapport aux assujettis à la redevance: sur l’assujettissement;
+
+b.
+
+par rapport aux cantons et aux communes: sur leur indemnisation selon
+l’art. 69g, al. 4.
+
+2 L’organe de perception agit en tant qu’autorité au sens de l’art. 1, al. 2, let. e, PA60.
+En vertu de l’art. 79 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
+la faillite (LP)61, il peut procéder à la mainlevée de l’opposition dans les procédures
+de poursuite et constitue une autorité administrative au sens de l’art. 80, al. 2, ch. 2,
+LP.
+3 Il ne peut pratiquer aucune autre activité économique en dehors des tâches que lui
+
+assigne la présente loi.
+4 Il publie chaque année un rapport sur ses activités ainsi que ses comptes annuels.
+
+Art. 69f
+
+Traitement des données par l’organe de perception
+
+1 Pour établir l’exonération de la redevance selon l’art. 69b, al. 1, let. a, l’organe de
+
+perception peut traiter des données qui permettent de tirer des conclusions sur la
+santé d’une personne ou sur les mesures d’aide sociale accordées à celle-ci. Le
+traitement des données et sa surveillance sont régis par les dispositions de la loi
+fédérale du 19 juin 1992 sur la protection des données62 applicables aux organes
+fédéraux.
+2 L’organe de perception prend les mesures organisationnelles et techniques néces-
+
+saires pour protéger les données contre tout traitement non autorisé. Il ne peut traiter
+les données qu’il obtient dans le cadre des activités régies par la présente loi qu’en
+vue de la perception et de l’encaissement de la redevance et peut communiquer ces
+données à des tiers dans ce but uniquement.
+3 Les données qui permettent de tirer des conclusions sur la santé d’une personne ou
+
+les mesures d’aide sociale accordées à celle-ci ne doivent pas être communiquées à
+des tiers. Elles peuvent être enregistrées auprès de tiers sous forme cryptée (codage
+du contenu). Le codage ne peut être supprimé que par l’organe de perception. Les
+personnes chargées de tâches de maintenance, d’entretien ou de programmation sont
+habilitées à traiter ces données dans les systèmes informatiques, lorsque cela s’avère
+60
+61
+62
+
+30
+
+RS 172.021
+RS 281.1
+RS 235.1
+
+Radio et télévision. LF
+
+784.40
+
+nécessaire pour accomplir leurs tâches et que la sécurité des données est garantie. Le
+contenu des données ne doit pas être modifié.
+4 L’organe de perception doit transmettre à un éventuel successeur, en temps voulu
+
+et gratuitement, sous forme électronique, les données nécessaires à la perception et à
+l’encaissement. Après la transmission, il supprime les données devenues inutiles.
+Art. 69g
+
+Acquisition de données sur les ménages
+
+1 L’organe de perception acquiert les données sur les ménages et leurs membres
+
+nécessaires à la perception de la redevance dans les registres suivants:
+a.
+
+les registres des habitants (art. 2, al. 2, let. a, LHR63);
+
+b.
+
+le système d’information Ordipro du Département fédéral des affaires étrangères (art. 2, al. 1, let. c, LHR).
+
+2 Il acquiert les données par le biais de la plateforme informatique et de communica-
+
+tion de la Confédération mentionnée à l’art. 10, al. 3, LHR.
+3 Les cantons et les communes mettent à disposition de l’organe de perception, sous
+
+forme cryptée, les données provenant de leurs registres des habitants, dans le conditionnement et la périodicité requis pour une livraison par le biais de la plateforme
+informatique et de communication de la Confédération.
+4 L’organe de perception verse aux cantons et aux communes des contributions
+
+issues du produit de la redevance pour les frais d’investissement spécifiques rendus
+nécessaires par la communication des données en sa faveur.
+5 L’organe de perception peut utiliser systématiquement les numéros d’assurés au
+
+sens de l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
+survivants (LAVS)64:
+a.
+
+pour remplir ses tâches en relation avec la perception de la redevance;
+
+b.
+
+en cas de demandes de précision aux communes et aux cantons concernant
+les données fournies.
+
+6 Le Conseil fédéral détermine quelles données l’organe de perception peut acquérir
+
+conformément à l’al. 1. Il réglemente les modalités concernant le volume et la préparation des données, la périodicité des livraisons ainsi que les contributions aux
+cantons et aux communes prévues à l’al. 4.
+
+Section 3
+
+Redevance des entreprises
+
+Art. 70
+
+Assujettissement des entreprises
+
+1 Une entreprise est assujettie à la redevance lorsqu’elle a atteint le chiffre d’affaires
+
+minimal fixé par le Conseil fédéral durant la période fiscale au sens de l’art. 34 de la
+loi du 12 juin 2009 sur la TVA (LTVA)65 close l’année civile précédente.
+63
+64
+
+RS 431.02
+RS 831.10
+
+31
+
+784.40
+
+Télécommunications
+
+2 Est réputée entreprise toute entité enregistrée auprès de l’AFC dans le registre des
+
+personnes assujetties à la taxe sur la valeur ajoutée (TVA).
+3 Est réputé chiffre d’affaires au sens de l’al. 1 le chiffre d’affaires total de l’entre-
+
+prise, TVA non comprise, à déclarer conformément à la LTVA, indépendamment de
+sa qualification sous l’angle de la TVA. En cas d’imposition de groupe, le chiffre
+d’affaires total du groupe d’imposition TVA est déterminant.
+4 Le Conseil fédéral fixe le chiffre d’affaires minimal de sorte que les petites entre-
+
+prises soient exemptées de la redevance.
+5 Le montant de la redevance est fixé d’après le chiffre d’affaires. Le Conseil fédéral
+
+détermine plusieurs tranches de chiffres d’affaires avec un tarif pour chaque tranche
+(catégories tarifaires).
+Art. 70a
+
+Perception de la redevance des entreprises
+
+1 L’AFC perçoit la redevance.
+2 L’AFC détermine chaque année dans le cadre de la perception de la TVA, pour
+
+chaque entreprise assujettie à la redevance, son classement dans une catégorie tarifaire et facture la redevance.
+3 Lorsque les décomptes pour une entreprise ne sont pas disponibles ou sont mani-
+
+festement insuffisants, l’AFC détermine par estimation le classement dans une
+catégorie tarifaire.
+4 S’il n’est provisoirement pas possible de déterminer le classement dans une caté-
+
+gorie tarifaire pour la période fiscale close l’année civile précédente, l’AFC ne
+facture la redevance que lorsque la catégorie tarifaire est connue.
+Art. 70b
+
+Exigibilité et exécution
+
+1 La redevance est exigible 60 jours après l’émission de la facture et se prescrit par
+
+cinq ans après l’exigibilité. En cas de retard de paiement, un intérêt moratoire de
+5 % par année est dû sans rappel préalable.
+2 Lorsqu’un assujetti fait opposition, l’AFC rend une décision relative au montant de
+
+la redevance due et écarte parallèlement l’opposition conformément à l’art. 79 LP66.
+3 En cas de litige, la collocation définitive n’a lieu que lorsqu’une décision est entrée
+
+en force.
+4 La compensation de la redevance due et facturée avec des remboursements de la
+
+TVA est admissible.
+5 Les art. 93 à 95 LTVA67 sont applicables en ce qui concerne la garantie de la
+
+redevance. Les art. 15 et 16 LTVA sont applicables en ce qui concerne la responsabilité solidaire et la succession.
+6 La procédure est régie par la PA68.
+65
+66
+67
+
+32
+
+RS 641.20
+RS 281.1
+RS 641.20
+
+Radio et télévision. LF
+
+Art. 70c
+
+784.40
+
+Rapport de l’AFC
+
+1 Dans sa comptabilité, l’AFC doit séparer l’activité relative à la perception de la
+
+redevance de ses autres activités.
+2 Chaque année, elle publie ses comptes annuels et un rapport sur son activité rela-
+
+tive à la perception de la redevance.
+Art. 70d
+
+Obligation de garder le secret et traitement des données
+
+1 L’AFC traite les données pour autant que cela soit nécessaire à l’accomplissement
+
+des tâches prévues par la présente loi. Les dispositions de la LTVA69 relatives au
+traitement des données sont applicables.
+2 L’obligation de garder le secret ainsi que les exceptions à ce principe prévues à
+
+l’art. 74 LTVA sont également applicables dans le cadre de la perception et du
+recouvrement de la redevance.
+
+Chapitre 3
+Redevance pour la réception par voie hertzienne terrestre70
 Art. 71
 
-Redevance pour la réception par voie hertzienne terrestre
+…71
 
 Les cantons peuvent prévoir une redevance pour la réception de programmes de
 radio et de télévision diffusés par voie hertzienne terrestre sur la base d’un mandat
@@ -1876,6 +2350,24 @@ usages médiatiques de cet événement (extrait).
 
 diffusion primaire ou des droits d’exclusivité sont tenus de garantir à tout autre
 diffuseur intéressé la possibilité d’obtenir un extrait.
+68
+69
+70
+71
+
+RS 172.021
+RS 641.20
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131;
+FF 2013 4425).
+
+33
+
+784.40
+
+Télécommunications
+
 3 Ils donnent au diffuseur intéressé:
 
 a.
@@ -1887,10 +2379,11 @@ b.
 
 les parties du signal de transmission demandées, à des conditions raisonnables.
 
-4 L’office peut obliger les organisateurs d’un événement public et les diffuseurs qui
+4 L’OFCOM peut obliger les organisateurs d’un événement public et les diffuseurs
 
-possèdent les droits de diffusion primaire ou des droits d’exclusivité à prendre les
-mesures nécessaires pour garantir le droit à l’extrait, sous peine des sanctions prévues à l’art. 90.
+qui possèdent les droits de diffusion primaire ou des droits d’exclusivité à prendre
+les mesures nécessaires pour garantir le droit à l’extrait, sous peine des sanctions
+prévues à l’art. 90.
 Art. 73
 
 Libre accès aux événements d’importance majeure pour la société
@@ -1898,27 +2391,16 @@ Libre accès aux événements d’importance majeure pour la société
 1 Les comptes rendus d’événements d’importance majeure pour la société doivent
 
 être librement accessibles à une partie substantielle du public.
-2 Le département établit et tient à jour une liste des événements nationaux et inter-
+2 Le DETEC établit et tient à jour une liste des événements nationaux et inter-
 
 nationaux d’importance majeure pour la société.
 3 Les listes établies par les Etats parties à la Convention européenne du 5 mai 1989
 
-sur la télévision transfrontière28 sont contraignantes pour les diffuseurs de programmes de télévision suisses dans l’Etat concerné.
-
-28
-
-RS 0.784.405
-
-27
-
-784.40
-
-Télécommunications
+sur la télévision transfrontière72 sont contraignantes pour les diffuseurs de programmes de télévision suisses dans l’Etat concerné.
 
 Chapitre 2
-
-Mesures contre la concentration des médias
-
+Mesures contre la mise en péril de la diversité de l’offre
+et des opinions73
 Art. 74
 
 Mise en péril de la diversité de l’offre et des opinions
@@ -1937,15 +2419,35 @@ aux médias.
 
 2 Pour juger si un diffuseur ou une entreprise occupe une position dominante au sens
 
-de l’art. 4, al. 2, de la loi du 6 octobre 1995 sur les cartels29, le département consulte
-la Commission de la concurrence. Celle-ci peut publier son avis.
+de l’art. 4, al. 2, de la loi du 6 octobre 1995 sur les cartels74, le DETEC consulte la
+Commission de la concurrence. Celle-ci applique les principes relevant du droit des
+cartels et peut publier son avis.75
+
+72
+73
+74
+75
+
+34
+
+RS 0.784.405
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+RS 251
+Nouvelle teneur de la phrase selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
+
 Art. 75
+
+784.40
 
 Mesures
 
-1 Si le département, se fondant sur l’avis de la Commission de la concurrence, cons-
+1 Si le DETEC, se fondant sur l’avis de la Commission de la concurrence, constate
 
-tate qu’un diffuseur ou une autre entreprise active sur le marché de la radio et de la
+qu’un diffuseur ou une autre entreprise active sur le marché de la radio et de la
 télévision met en péril la diversité de l’offre et des opinions en abusant de sa position dominante sur le marché, il peut prendre des mesures dans le domaine de la
 radio et de la télévision. En règle générale, il rend une décision dans les trois mois à
 compter de la réception de l’avis.
@@ -1972,21 +2474,11 @@ Formation et formation continue des professionnels
 
 Art. 76
 La Confédération peut encourager la formation et la formation continue des professionnels qui participent à l’élaboration des programmes, notamment en accordant
-des contributions à des institutions de formation et de formation continue. L’office
-règle les critères d’attribution des contributions et décide de leur versement.
-
-29
-
-28
-
-RS 251
-
-Radio et télévision. LF
+des contributions à des institutions de formation et de formation continue.
+L’OFCOM règle les critères d’attribution des contributions et décide de leur versement.
 
 Chapitre 4
 Section 1
-
-784.40
 
 Recherche
 Recherche dans le domaine des médias
@@ -2009,10 +2501,15 @@ Tâche
 Fondation pour les études d’audience veille à la collecte de données sur
 l’utilisation de la radio et de la télévision en Suisse. Elle exerce son activité de
 manière scientifique et indépendamment de la SSR, des autres diffuseurs et du
+35
+
+784.40
+
+Télécommunications
+
 secteur de la publicité. Elle peut déléguer tout ou partie de son activité à ses filiales
 et s’adjoindre les services d’experts indépendants. La fondation est soumise à la
-surveillance du département.
-
+surveillance du DETEC.
 2 La fondation veille à ce que les diffuseurs suisses et les chercheurs scientifiques
 
 disposent de suffisamment de données sur l’utilisation de la radio et de la télévision.
@@ -2024,7 +2521,7 @@ Information du public et remise des données
 1 La fondation publie au moins une fois par an les principaux résultats de ses études.
 2 Elle met les données fondamentales des études d’audience à la disposition des tiers
 
-à des prix couvrant les coûts. Elle les fournit gratuitement à l’office ainsi qu’à la
+à des prix couvrant les coûts. Elle les fournit gratuitement à l’OFCOM ainsi qu’à la
 recherche universitaire.
 Art. 80
 
@@ -2032,21 +2529,15 @@ Organisation
 
 1 La fondation édicte un règlement concernant son organisation et ses activités,
 
-lequel doit être approuvé par le département.
-2 Le conseil de fondation et les conseils d’administration des éventuelles filiales se
+lequel doit être approuvé par le DETEC.
+2 Le conseil de fondation se compose d’un nombre égal de représentants de la SSR
 
-composent d’autant de représentants de diffuseurs suisses que de la SSR. D’autres
-personnes font également partie du conseil de fondation et des conseils d’administration des filiales.
-3 Le département nomme le conseil de fondation. A cet effet, il prend en considéra-
+et des autres diffuseurs suisses. D’autres personnes sont également élues au conseil
+de fondation. Le choix des membres tient compte d’une représentation équilibrée
+des sexes et des régions linguistiques.76
+3 Le DETEC nomme le conseil de fondation. A cet effet, il prend en considération
 
-tion les propositions des milieux concernés.
-
-29
-
-784.40
-
-Télécommunications
-
+les propositions des milieux concernés.
 Art. 81
 
 Contribution financière
@@ -2056,9 +2547,22 @@ Contribution financière
 pour développer et acquérir des méthodes et des systèmes de collecte de données.
 2 Le Conseil fédéral fixe le montant à affecter lorsqu’il détermine le montant de la
 
-redevance de réception.
-3 La loi du 5 octobre 1990 sur les subventions30 est applicable. Les activités au sens
+redevance de radio-télévision.
+3 La loi du 5 octobre 1990 sur les subventions77 est applicable. Les activités au sens
 des art. 78 et 79 doivent faire l’objet d’une comptabilité distincte au sein de la fondation et d’éventuelles filiales.
+
+76
+77
+
+36
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+RS 616.1
+
+Radio et télévision. LF
+
+784.40
 
 Titre 6
 Autorité indépendante d’examen des plaintes en matière de
@@ -2100,28 +2604,15 @@ Tâches
 
 1 L’autorité de plainte est chargée:
 
-a.
-
-de traiter les plaintes concernant le contenu des émissions rédactionnelles
-(art. 94);
-
+a.78 de traiter les plaintes concernant le contenu des publications rédactionnelles
+et le refus d’accorder l’accès au programme ou aux autres services journalistiques de la SSR (art. 94 à 98);
 b.
 
 d’instituer et de surveiller les organes de médiation (art. 91).
 
 2 Elle présente chaque année un rapport au Conseil fédéral.
 
-30
-
-30
-
-RS 616.1
-
-Radio et télévision. LF
-
 Art. 84
-
-784.40
 
 Indépendance
 
@@ -2134,7 +2625,23 @@ Organisation
 
 1 Si le Conseil fédéral n’en dispose pas autrement, l’ordonnance du 3 juin 1996 sur
 
-les commissions31 est applicable.
+les commissions79 est applicable.
+
+78
+79
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement
+les art. 8a ss de l'O du 25 nov. 1998 sur l’organisation du gouvernement et de
+l’administration (RS 172.010.1).
+
+37
+
+784.40
+
+Télécommunications
+
 2 L’autorité de plainte s’organise elle-même. Elle édicte un règlement concernant
 
 son organisation et sa gestion. Ce règlement est soumis à l’approbation du Conseil
@@ -2156,38 +2663,26 @@ Art. 86
 
 Principes
 
-1 L’office veille au respect de la présente loi et de ses dispositions d’exécution, de la
+1 L’OFCOM veille au respect de la présente loi et de ses dispositions d’exécution, de
 
-concession et des accords internationaux applicables. L’autorité de plainte est compétente pour le traitement des plaintes concernant le contenu des émissions rédactionnelles (art. 83, al. 1, let. a).
+la concession et des accords internationaux applicables. L’autorité de plainte est
+compétente pour le traitement des plaintes concernant le contenu des publications
+rédactionnelles et le refus d’accorder l’accès au programme ou aux autres services
+journalistiques de la SSR (art. 83, al. 1, let. a, et 94 à 98).80
 2 Aucune surveillance ne peut être exercée sur la production et la préparation des
 
-programmes; les contrôles de pure opportunité ne sont pas autorisés.
-3 Les dispositions de la PA32 s’appliquent à la surveillance si la présente loi n’en
-
+programmes et des autres services journalistiques de la SSR; les contrôles de pure
+opportunité ne sont pas autorisés.81
+3 Les dispositions de la PA82 s’appliquent à la surveillance si la présente loi n’en
 dispose pas autrement.
 4 Aucune mesure provisionnelle ne peut être ordonnée dans le cadre de la surveil-
 
-lance des émissions à caractère rédactionnel (art. 91 à 98).
-5 L’autorité de plainte ne statue que sur les plaintes déposées contre des émissions de
+lance menée par l’autorité de plainte (art. 91 à 98).83
+5 L’autorité de plainte ne statue que sur les plaintes déposées contre des publications
 
-radio et de télévision qui ont été diffusées par des diffuseurs suisses. Elle n’agit pas
-d’office.
-
-31
-
-32
-
-[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement
-les art. 8a ss de l'O du 25 nov. 1998 sur l’organisation du gouvernement et de
-l’administration (RS 172.010.1).
-RS 172.021
-
-31
-
-784.40
-
-Télécommunications
-
+rédactionnelles déjà parues ainsi que sur les plaintes déposées suite au refus
+d’accorder l’accès à un programme ou à un autre service journalistique de la SSR.
+Elle n’agit pas d’office.84
 Art. 87
 
 Information du public
@@ -2196,6 +2691,28 @@ Information du public
 
 notamment publier les décisions administratives et pénales et les rendre accessibles
 en ligne.
+80
+81
+82
+83
+84
+
+38
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
+
+784.40
+
 2 Les autorités de surveillance ne doivent divulguer aucun secret d’affaires.
 
 Art. 88
@@ -2207,7 +2724,7 @@ Protection des données
 saire à l’accomplissement des tâches qui lui incombent en vertu de la présente loi.
 2 Le traitement des données et sa surveillance sont réglés par les dispositions de la
 
-loi fédérale du 19 juin 1992 sur la protection des données33 applicables aux organes
+loi fédérale du 19 juin 1992 sur la protection des données85 applicables aux organes
 fédéraux.
 
 Section 2
@@ -2231,11 +2748,12 @@ fait de la violation;
 
 b.
 
-elle peut proposer au département de restreindre, suspendre ou retirer la concession ou encore l’assortir de charges.
+elle peut proposer au DETEC de restreindre, suspendre ou retirer la concession ou encore l’assortir de charges.
 
-2 Le département peut, sur demande de l’autorité de plainte, interdire la diffusion du
+2 Le DETEC peut, sur demande de l’autorité de plainte, conformément à l’art. 97,
 
-programme conformément à l’art. 97, al. 4, 2e phrase, ou attacher certaines conditions à l’activité du diffuseur.
+al. 4, interdire la diffusion du programme ou attacher certaines charges à l’activité
+du diffuseur.86
 Art. 90
 
 Sanctions administratives
@@ -2245,9 +2763,8 @@ Sanctions administratives
 jusqu’à 10 % du chiffre d’affaires annuel moyen réalisé en Suisse au cours des trois
 derniers exercices de quiconque:
 
-33
-
-32
+85
+86
 
 a.
 
@@ -2258,16 +2775,20 @@ b.
 
 contrevient de manière grave à une disposition de la concession;
 
-RS 235.1
-
-Radio et télévision. LF
-
-784.40
-
 c.
 
 contrevient aux dispositions de la présente loi concernant la publicité et le
 parrainage (art. 4, 5 et 9 à 14), de ses dispositions d’exécution, de la concession ou des accords internationaux applicables;
+
+RS 235.1
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+39
+
+784.40
+
+Télécommunications
 
 d.
 
@@ -2287,11 +2808,9 @@ g.
 
 contrevient à des mesures contre la concentration des médias (art. 75);
 
-h.
+h.87
 
-contrevient, dans l’année suivant une menace de sanction émise en vertu de
-l’art. 97, aux obligations relatives au contenu des émissions rédactionnelles
-(art. 4, al. 1 et 3, art. 5 et refus illicite d’accorder l’accès au contenu du programme).
+…
 
 2 Peut être tenu au paiement d’un montant de 10 000 francs au plus quiconque ne se
 
@@ -2358,13 +2877,18 @@ obligation de renseigner et de produire les documents (art. 63, al. 3).
 l’infraction ainsi que la situation financière de la personne morale ou physique
 sanctionnée pour fixer le montant de la sanction.
 
-33
+87
+
+40
+
+Abrogée selon le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+
+Radio et télévision. LF
 
 784.40
 
-Télécommunications
-
-Chapitre 2 Surveillance du contenu des émissions rédactionnelles
+Chapitre 2 Surveillance exercée par l’autorité de plainte88
 Section 1
 Procédure de réclamation auprès de l’organe de médiation
 Art. 91
@@ -2382,30 +2906,67 @@ a.
 à la violation des art. 4 et 5 ou du droit international contraignant pour les
 diffuseurs suisses dans des émissions rédactionnelles diffusées;
 
-b.
-
-au refus d’un diffuseur suisse d’accorder l’accès au programme.
-
+abis.89 à une infraction à l’art. 5a dans des contributions conçues par la rédaction
+et parues dans les autres services journalistiques de la SSR;
+b.90 au refus d’accorder l’accès au programme d’un diffuseur suisse ou à la partie
+des autres services journalistiques de la SSR conçue par la rédaction.
 4 Les organes de médiation des régions linguistiques sont soumis à la surveillance de
 
 l’autorité de plainte.
-Art. 92
+Art. 9291
 
 Réclamation
 
-1 Toute personne peut déposer une réclamation auprès de l’organe de médiation
+1 Quiconque peut déposer une réclamation auprès de l’organe de médiation com-
 
-compétent dans un délai de 20 jours à compter de la diffusion de l’émission rédactionnelle contestée ou du refus d’accorder l’accès au programme. Si la réclamation
-porte sur plusieurs émissions, le délai court à compter de la diffusion de la dernière
-émission contestée. La diffusion de la première des émissions contestées ne doit pas
-remonter à plus de trois mois avant celle de la dernière.
-2 La réclamation doit être faite par écrit. Elle doit indiquer brièvement en quoi le
+pétent:
+a.
 
-contenu de l’émission contestée enfreint les dispositions applicables ou en quoi le
-refus d’accorder l’accès au programme est illicite.
-3 La réclamation est enregistrée par l’organe de médiation, qui en informe sans délai
+contre des publications rédactionnelles pour cause d’infraction aux art. 4, 5
+et 5a;
 
-le diffuseur concerné.
+b.
+
+pour cause de refus d’accorder l’accès au sens de l’art. 91, al. 3, let. b.
+
+2 Les réclamations doivent être déposées dans un délai de 20 jours à compter de la
+
+parution de la publication contestée ou du refus d’accorder l’accès au sens de
+l’art. 91, al. 3, let. b.
+3 Si la réclamation porte sur plusieurs émissions ou contributions, le délai court à
+compter de la diffusion ou de la parution de la dernière publication contestée. La
+parution de la première des publications contestées ne doit pas remonter à plus de
+trois mois avant celle de la dernière.
+
+88
+89
+90
+91
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Introduite par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+41
+
+784.40
+
+Télécommunications
+
+4 Une réclamation ne peut porter sur plusieurs contributions de la rédaction parues
+
+dans les autres services journalistiques de la SSR que si celles-ci ont été publiées
+dans le même dossier consacré aux élections ou aux votations.
+5 La réclamation doit être faite par écrit et, si elle porte sur les autres services journa-
+
+listiques de la SSR, être documentée. Elle doit indiquer brièvement en quoi le contenu de la publication rédactionnelle contestée enfreint les dispositions applicables ou
+en quoi le refus d’accorder l’accès au programme ou à la partie des autres services
+journalistiques de la SSR conçue par la rédaction est illicite.
 Art. 93
 
 Traitement
@@ -2432,13 +2993,6 @@ informer les parties sur les organes compétents, les dispositions légales
 applicables et les voies de droit.
 
 2 Il n’a pas le pouvoir de prendre des décisions ni de donner des instructions.
-
-34
-
-Radio et télévision. LF
-
-784.40
-
 3 Il informe par écrit les parties des résultats de ses investigations et du mode de
 
 traitement de la réclamation 40 jours au plus tard après son dépôt.
@@ -2450,35 +3004,44 @@ plainte peut mettre les frais de procédure à la charge de l’auteur si la ré
 téméraire.
 
 Section 2
-
-Procédure de plainte auprès de l’autorité de plainte
-
+Procédure pour le dépôt d’une plainte auprès de l’autorité de plainte92
 Art. 94
 
 Qualité pour agir
 
-1 Peut déposer plainte contre une émission ou contre le refus d’accorder l’accès à un
+1 Peut déposer plainte contre une publication rédactionnelle déjà parue ou contre le
 
-programme quiconque:
+refus d’accorder l’accès quiconque:93
 a.
+
+92
+93
+
+42
 
 était partie à la procédure de réclamation devant l’organe de médiation; et
 
-b.
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 
-prouve que l’objet de l’émission contestée le touche de près ou que sa
-demande d’accès au programme a été refusée.
+Radio et télévision. LF
 
-2 Les personnes physiques qui n’apportent pas la preuve que l’objet de l’émission
+784.40
 
-contestée les touche de près ont aussi qualité pour agir si leur plainte est co-signée
-par 20 personnes au moins.
-3 Les personnes physiques et les co-signataires selon l’al. 2 doivent être âgés de
+b.94 prouve que l’objet de la publication rédactionnelle contestée le touche de
+près ou que sa demande d’accès (art. 91, al. 3, let. b) a été refusée.
+2 Les personnes physiques qui n’apportent pas la preuve que l’objet de la publication
+rédactionnelle contestée les touche de près ont aussi qualité pour agir si leur plainte
+est cosignée par 20 personnes au moins.95
+3 Les personnes physiques qui cosignent une plainte selon l’al. 2 doivent être âgées
 
-18 ans au moins et avoir la nationalité suisse ou être titulaire d’un permis d’établissement ou de séjour.
-4 Le département a également qualité pour agir; les conditions mentionnées à l’al. 1
+de 18 ans au moins et avoir la nationalité suisse ou être titulaire d’un permis
+d’établissement ou de séjour.96
+4 Le DETEC a également qualité pour agir; les conditions mentionnées à l’al. 1 ne
 
-ne sont pas applicables dans ce cas.
+sont pas applicables dans ce cas.
 Art. 95
 
 Délai et forme de la plainte
@@ -2487,25 +3050,20 @@ Délai et forme de la plainte
 
 de 30 jours à compter de la communication du rapport de l’organe de médiation
 selon l’art. 93, al. 3. Ce rapport doit être joint à la plainte.
-2 Le département dépose plainte directement auprès de l’autorité de plainte dans un
+2 Le DETEC dépose plainte directement auprès de l’autorité de plainte dans un délai
 
-délai de 30 jours à compter de la diffusion de l’émission contestée.
+de 30 jours à compter de la diffusion de l’émission contestée.
 3 La plainte doit indiquer brièvement:
 
 a.
 
-en quoi l’émission contestée enfreint les dispositions relatives au contenu
-des émissions rédactionnelles de la présente loi (art. 4 et 5) ou du droit international contraignant pour les diffuseurs suisses;
+en quoi la publication rédactionnelle contestée enfreint les dispositions relatives au contenu (art. 4, 5 et 5a) ou le droit international contraignant pour
+les diffuseurs suisses;
 
 b.
 
-en quoi le refus d’accorder l’accès au programme est illicite.
-
-35
-
-784.40
-
-Télécommunications
+en quoi le refus d’accorder l’accès au programme (art. 91, al. 3, let. b) est
+illicite.97
 
 Art. 96
 
@@ -2522,6 +3080,26 @@ invite le diffuseur à se prononcer.
 3 L’autorité de plainte peut refuser ou suspendre le traitement d’une plainte si les
 
 voies de recours du droit civil ou du droit pénal ne sont pas épuisées ou si une procédure administrative est en cours pour la même affaire.
+94
+95
+96
+97
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+43
+
+784.40
+
+Télécommunications
+
 Art. 97
 
 Décision
@@ -2533,23 +3111,20 @@ intérêt privé digne de protection ne s’y oppose.
 
 a.
 
-si les émissions contestées enfreignent les dispositions relatives au contenu
-des émissions rédactionnelles de la présente loi (art. 4 et 5) ou du droit international applicable;
+si les publications rédactionnelles contestées enfreignent les dispositions relatives au contenu (art. 4, 5 et 5a) ou le droit international applicable, ou
 
 b.
 
-si le refus d’accorder l’accès au contenu du programme est illicite.
+si le refus d’accorder l’accès au programme (art. 91, al. 3, let. b) est illicite.98
 
 3 Si l’autorité de plainte constate une violation, elle peut prendre les mesures prévues
 
 à l’art. 89.
-4 En cas de violations répétées des obligations prévues aux art. 4, al. 1 et 3, ainsi
+4 En cas de violations graves et répétées des obligations prévues aux art. 4, al. 1 et 3,
 
-qu’à l’art. 5, et de refus illicite et répété d’accorder l’accès au programme, l’autorité
-de plainte peut menacer le contrevenant d’une sanction administrative selon l’art. 90,
-al. 1, let. h, ou la prononcer. Dans les cas particulièrement graves, l’autorité de
-plainte peut en outre, en vertu de l’art. 89, al. 2, déposer une demande d’interdiction
-de diffuser ou exiger qu’une charge soit imposée au contrevenant.
+et art. 5 concernant le programme ou des obligations correspondantes concernant les
+autres services journalistiques de la SSR (art. 5a), l’autorité de plainte peut déposer
+auprès du DETEC une demande d’interdiction de diffuser (art. 89, al. 2).99
 Art. 98
 
 Frais
@@ -2557,27 +3132,39 @@ Frais
 1 La procédure de plainte devant l’autorité de plainte est gratuite.
 2 Si la plainte est téméraire, les frais de procédure peuvent être mis à la charge du
 
-plaignant. Les dispositions de la PA34 sont applicables.
-
-34
-
-36
-
-RS 172.021
-
-Radio et télévision. LF
+plaignant. Les dispositions de la PA100 sont applicables.
 
 Chapitre 3
 
-784.40
-
 Voies de droit
 
-Art. 99
-Les voies de droit sont régies par les dispositions générales de l’organisation judiciaire fédérale. Les décisions de l’autorité de plainte peuvent faire l’objet d’un
-recours au Tribunal fédéral.
+Art. 99101
+1 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
+2 Les décisions de l’organe de perception de la redevance peuvent faire l’objet d’un
+
+recours à l’OFCOM.
+3 Les décisions de l’autorité de plainte peuvent faire l’objet d’un recours au Tribunal
+
+fédéral.
+
+98
+
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+99
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+100 RS 172.021
+101 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+
+44
+
+Radio et télévision. LF
 
 Titre 8
+
+784.40
 
 Emoluments
 
@@ -2614,9 +3201,7 @@ Art. 101
 
 Contraventions
 
-1 Est puni d’une amende de 5000 francs au plus celui qui a mis en place ou exploite
-
-un récepteur (art. 68, al. 1) sans l’avoir annoncé préalablement à l’autorité compétente (art. 68, al. 3).
+1 …102
 2 Est puni d’une amende de 100 000 francs au plus celui qui contrevient intention-
 
 nellement à une décision exécutoire de l’autorité de surveillance compétente ou des
@@ -2627,24 +3212,28 @@ tage une procédure relative à l’octroi ou à la modification d’une concess
 fournissant de fausses indications.
 4 Dans les cas de peu de gravité, l’autorité peut renoncer à toute peine.
 
-37
-
-784.40
 Art. 102
-
-Télécommunications
 
 Compétence et procédure
 
-1 La poursuite et le jugement des infractions incombent à l’office. La loi fédérale du
+1 La poursuite et le jugement des infractions incombent à l’OFCOM. La loi fédérale
 
-22 mars 1974 sur le droit pénal administratif35 est applicable.
-2 L’organe de perception de la redevance rend accessibles en ligne à l’office les
+du 22 mars 1974 sur le droit pénal administratif103 est applicable.
+2 …104
 
-données personnelles nécessaires à la poursuite pénale selon l’art. 101, al. 1. Le
-Conseil fédéral peut édicter des dispositions d’exécution sur les données mises à
-disposition, leur accessibilité, l’autorisation de les traiter, leur conservation et leur
-sécurité.
+102
+
+Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131;
+FF 2013 4425).
+103 RS 313.0
+104 Abrogé par le ch. I de la LF du 26 sept. 2014, avec effet au 1er juil. 2016 (RO 2016 2131;
+FF 2013 4425).
+
+45
+
+784.40
+
+Télécommunications
 
 Titre 10
 Chapitre 1
@@ -2657,20 +3246,17 @@ Art. 103
 Exécution
 
 Le Conseil fédéral exécute la présente loi, à l’exclusion des tâches qui ont été attribuées à une autre autorité. Il édicte les dispositions d’exécution. Il peut déléguer au
-département la compétence d’édicter des prescriptions techniques et administratives.
+DETEC la compétence d’édicter des prescriptions techniques et administratives.
 Art. 104
 
-Accords internationaux et représentation dans des organismes
-internationaux
+Accords internationaux 105
 
 1 Le Conseil fédéral est habilité à conclure des accords internationaux de portée
 
 limitée dans le champ d’application de la présente loi.
-2 Il peut charger le département compétent de conclure les accords portant sur des
+2 Le Conseil fédéral peut déléguer au DETEC ou à l’OFCOM la compétence de
 
-questions techniques ou administratives et de représenter la Confédération dans des
-organismes internationaux; le département peut déléguer l’autorisation de représenter la Confédération dans des organismes internationaux à une autorité qu’il désigne
-et peut lui donner des directives à cet effet.
+conclure des accords internationaux portant sur des questions techniques ou administratives.106
 Art. 105
 
 Abrogation et modification du droit en vigueur
@@ -2678,31 +3264,36 @@ Abrogation et modification du droit en vigueur
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 Art. 106
 
-Coordination avec la modification du 24 mars 200636 de la
+Coordination avec la modification du 24 mars 2006107 de la
 loi fédérale du 30 avril 1997 sur les télécommunications et avec la
 modification du 24 mars 2006 de la loi du 17 juin 2005 sur le
 Tribunal fédéral
 
 1. Quel que soit l’ordre dans lequel la présente loi (LRTV) et la modification
-du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications37
+du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications108
+(LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur
+entrée en vigueur simultanée, l’art. 56, al. 4, LRTV109, a la teneur suivante:
+2. et 3.…110
 
-35
-36
-37
+105
+106
+107
+108
+109
+110
 
-38
+46
 
-RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er juil. 2016 (RO 2016 2131; FF 2013 4425).
 FF 2006 3439
 RS 784.10
+Texe inséré ci-devant.
+Les mod. peuvent être consultées au RO 2007 737.
 
 Radio et télévision. LF
-
-784.40
-
-(LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur
-entrée en vigueur simultanée, l’art. 56, al. 4, LRTV38, a la teneur suivante:
-2. et 3.39
 
 Chapitre 2
 
@@ -2712,11 +3303,12 @@ Art. 107
 
 Concessions de radio et de télévision
 
+784.40
+
 1 Les concessions concernant les programmes de radio et de télévision fondées sur la
 
-loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV 1991)40 sont valables
-jusqu’à l’expiration de leur durée de validité, sous réserve de l’al. 2, si les diffuseurs
-n’y renoncent pas expressément.
+loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV 1991)111 sont valables jusqu’à l’expiration de leur durée de validité, sous réserve de l’al. 2, si les
+diffuseurs n’y renoncent pas expressément.
 2 Après l’entrée en vigueur de la présente loi, le Conseil fédéral peut résilier les
 
 concessions de la SSR, de Radio Suisse International, de Télétext SA et de tous les
@@ -2727,9 +3319,10 @@ neuf mois.
 
 International octroyées sur la base de la LRTV 1991 de cinq ans au plus à compter
 de l’entrée en vigueur de la présente loi.
-4 Le département peut prolonger les autres concessions fondées sur la LRTV 1991
+4 Le DETEC peut prolonger les autres concessions fondées sur la LRTV 1991 de
 
-de cinq ans au plus à compter de l’entrée en vigueur de la présente loi. Les concessions prolongées peuvent prévoir un droit de résiliation.
+cinq ans au plus à compter de l’entrée en vigueur de la présente loi. Les concessions
+prolongées peuvent prévoir un droit de résiliation.
 5 Si les concessions de la SSR ou de Radio Suisse International sont toujours va-
 
 lables ou qu’elles sont prolongées, les art. 22 et 25, al. 5 et 6, sont applicables par
@@ -2743,59 +3336,166 @@ Art. 108
 Plans des réseaux des émetteurs
 
 Le Conseil fédéral peut prolonger les directives concernant les plans des réseaux des
-émetteurs selon l’art. 8, al. 1, LRTV 199141 pour une durée de cinq ans au plus après
-l’entrée en vigueur de la présente loi, ou les modifier après consultation de la Commission de la communication.
-38
-39
-40
+émetteurs selon l’art. 8, al. 1, LRTV 1991112 pour une durée de cinq ans au plus
+après l’entrée en vigueur de la présente loi, ou les modifier après consultation de la
+Commission de la communication.
+Art. 109
 
-41
+Quotes-parts de la redevance de radio-télévision
 
-Texe inséré ci-devant.
-Les mod. peuvent être consultées au RO 2007 737.
+1 Les diffuseurs qui, au moment de l’entrée en vigueur de la présente loi, touchent
+
+une quote-part de la redevance de radio-télévision selon l’art. 17, al. 2, LRTV
+1991113, peuvent faire valoir leur droit jusqu’à l’expiration de la durée de validité de
+111
+
 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
 2006 1039 art. 2].
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+112 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
+2006 1039 art. 2].
+113 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
 2006 1039 art. 2].
 
-39
+47
 
 784.40
 
 Télécommunications
 
-Art. 109
+leur concession selon l’art. 107. Le droit à la quote-part et le calcul du montant sont
+régis par l’art. 17, al. 2, LRTV 1991 et l’art. 10 de l’ordonnance du 6 octobre 1997
+sur la radio et la télévision114.
+2 L’OFCOM peut attribuer une quote-part de la redevance aux diffuseurs titulaires
 
-Quotes-parts de la redevance de réception
-
-1 Les diffuseurs qui, au moment de l’entrée en vigueur de la présente loi, touchent
-
-une quote-part de la redevance de réception selon l’art. 17, al. 2, LRTV 199142,
-peuvent faire valoir leur droit jusqu’à l’expiration de la durée de validité de leur
-concession selon l’art. 107. Le droit à la quote-part et le calcul du montant sont régis
-par l’art. 17, al. 2, LRTV 1991 et l’art. 10 de l’ordonnance du 6 octobre 1997 sur la
-radio et la télévision43.
-2 L’office peut attribuer une quote-part de la redevance aux diffuseurs titulaires
 d’une concession octroyée en vertu de la LRTV 1991 et qui ont commencé à diffuser leur programme après l’entrée en vigueur de la présente loi, aux conditions
 prévues à l’al. 1.
-3 Le Conseil fédéral fixe le montant de la redevance de réception (art. 70) en tenant
+3 Le Conseil fédéral fixe le montant de la redevance de radio-télévision (art. 70) en
 
-compte des ressources nécessaires.
+tenant compte des ressources nécessaires.
 4 La réglementation transitoire prévue à l’al. 1 s’applique jusqu’à l’octroi des con-
 
 cessions donnant droit à une quote-part de la redevance selon les art. 38 à 42, mais
 pendant cinq ans au plus après l’entrée en vigueur de la présente loi.
+Art. 109a115
+
+Excédents après répartition de la quote-part de la redevance
+
+1 Les excédents après répartition de la quote-part de la redevance destinée aux
+
+diffuseurs locaux et régionaux (art. 38) restant au moment de l’entrée en vigueur de
+la présente disposition sont distribués aux diffuseurs ayant droit à une quote-part:
+a.
+
+pour un quart, ces excédents sont destinés à la formation et au perfectionnement de leurs employés;
+
+b.
+
+pour trois quarts, ces excédents sont destinés à l’encouragement des nouvelles technologies de diffusion visées à l’art. 58 et des processus digitaux
+de production télévisuelle.
+
+2 Jusqu’à 10 % des excédents peuvent être utilisés pour l’information générale au
+
+public selon l’art. 58, al. 2.
+3 Le Conseil fédéral détermine le montant alloué à l’accomplissement des tâches
+
+prévues aux al. 1 et 2. Il tient compte de la part à conserver au titre de réserve de
+liquidités.
+4 Sur demande, l’OFCOM acquitte les contributions visées à l’al. 1. Le Conseil
+fédéral règle les conditions d’octroi et les critères de calcul de ces contributions.
+
+Art. 109b116
+
+Introduction de la redevance de radio-télévision
+
+1 Le Conseil fédéral fixe la date à partir de laquelle la nouvelle redevance de radio-
+
+télévision est perçue.
+2 Jusqu’à cette date, la redevance pour la réception des programmes à titre privé et à
+
+titre commercial est perçue sur la base de l’ancien droit (art. 68 à 70 et 101, al. 1, de
+la loi fédérale du 24 mars 2006 sur la radio et la télévision117).
+114
+115
+
+[RO 1997 2903, 2004 4531, 2006 4395]
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+116 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+117 RO 2007 737
+
+48
+
+Radio et télévision. LF
+
+784.40
+
+3 L’affectation du produit de la redevance de radio-télévision est régie par les dispositions du nouveau droit sur la redevance de radio-télévision.
+4 Le Conseil fédéral règle la transition vers le nouveau système de perception. Il peut
+notamment prévoir que les ressources disponibles provenant de la redevance de
+radio-télévision soient transférées dans le nouveau système et déterminer quelles
+autorités mènent les procédures de première instance pendantes.
+5 Pour la première période de perception de la redevance des entreprises, il peut fixer
+
+une période de référence différente de celle prévue à l’art. 70, al. 1.
+Art. 109c118
+
+Ménages privés sans moyens de réception
+
+1 Tous les membres d’un ménage privé dans lequel aucun appareil destiné à la
+
+réception de programmes n’est mis en place ou exploité sont exonérés de la redevance, sur demande, pour une période d’assujettissement à la redevance.
+2 Le Conseil fédéral détermine les catégories d’appareils destinés à la réception de
+
+programmes.
+3 L’OFCOM peut pénétrer dans les locaux d’un ménage exonéré selon l’al. 1 afin de
+
+vérifier si les conditions d’exonération sont remplies.
+4 Toute personne exonérée du paiement de la redevance en vertu de l’al. 1 qui, avant
+
+le terme de la période d’assujettissement, met en place ou exploite dans le ménage
+un appareil destiné à la réception de programmes doit l’annoncer préalablement à
+l’organe de perception.
+5 Est puni d’une amende de 5000 francs au plus celui qui, dans un ménage exonéré
+
+de la redevance en vertu de l’al. 1, met en place ou exploite un appareil destiné à la
+réception de programmes sans l’avoir annoncé préalablement à l’organe de perception conformément à l’al. 4.
+6 L’organe de perception rend accessibles en ligne à l’OFCOM les données person-
+
+nelles nécessaires à la poursuite pénale selon l’al. 5. Le Conseil fédéral peut édicter
+des dispositions sur les données mises à disposition, leur accessibilité, l’autorisation
+de les traiter, leur conservation et leur sécurité.
+7 L’exonération prend fin cinq ans après la date à partir de laquelle la redevance est
+
+perçue selon l’art. 109b, al. 1.
 Art. 110
 
 Concessions de lignes
 
 1 Les concessions concernant la rediffusion de programmes de radio et de télévision
 
-selon l’art. 39 LRTV 199144 (concessions de lignes) sont valables jusqu’à ce que
+selon l’art. 39 LRTV 1991119 (concessions de lignes) sont valables jusqu’à ce que
 leurs titulaires reçoivent une concession de services de télécommunication selon les
-art. 4 ss LTC45, mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
+
+118
+
+Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er juil. 2016
+(RO 2016 2131; FF 2013 4425).
+119 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
+2006 1039 art. 2].
+
+49
+
+784.40
+
+Télécommunications
+
+art. 4 ss LTC120, mais pendant deux ans au plus après l’entrée en vigueur de la
+présente loi.
 2 Les titulaires d’une concession de lignes restent soumis à:
 
 a.
@@ -2813,37 +3513,14 @@ loi.
 aussitôt que la diffusion sur des lignes des programmes mentionnés à l’al. 2 (selon
 les art. 59 et 60) dans la zone desservie par le titulaire de la concession de lignes est
 déclarée exécutoire, mais au plus tard après cinq ans.
-
-42
-
-43
-44
-
-45
-
-40
-
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
-2006 1039 art. 2].
-[RO 1997 2903, 2004 4531, 2006 4395]
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
-2006 1039 art. 2].
-RS 784.10
-
-Radio et télévision. LF
-
 Art. 111
-
-784.40
 
 Concessions de rediffusion par voie hertzienne
 
 Les concessions concernant la rediffusion par voie hertzienne de programmes de
-radio et de télévision selon l’art. 43 LRTV 199146 (concessions de rediffusion)
-restent valables jusqu’à ce que leur titulaire reçoive une concession de radiocommunication et de services de télécommunication selon les art. 4 ss ou 22 ss LTC47, mais
-pendant deux ans au plus après l’entrée en vigueur de la présente loi.
+radio et de télévision selon l’art. 43 LRTV 1991121 (concessions de rediffusion)
+restent valables jusqu’à ce que leur titulaire reçoive une concession de radiocommunication et de services de télécommunication selon les art. 4 ss ou 22 ss LTC122,
+mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
 Art. 112
 
 Structures de la SSR
@@ -2854,42 +3531,48 @@ Art. 113
 
 Procédures de surveillance pendantes
 
-1 Les procédures selon les art. 56 ss et 70 ss LRTV 199148 qui sont en cours au
+1 Les procédures selon les art. 56 ss et 70 ss LRTV 1991123 qui sont en cours au
 
 moment de l’entrée en vigueur de la présente loi sont jugées par l’autorité compétente selon le nouveau droit. Les nouvelles règles de procédure sont applicables.
 2 Si un état de fait en matière de surveillance survient avant l’entrée en vigueur de la
 
 présente loi et qu’une procédure est pendante, la LRTV 1991 est applicable. Si un
 état de fait se poursuit après l’entrée en vigueur de la présente loi et qu’une procédure est pendante, les infractions commises avant l’entrée en vigueur de la présente
-loi sont jugées selon la LRTV 1991. L’art. 2, al. 2, du code pénal49 est réservé.
+loi sont jugées selon la LRTV 1991. L’art. 2, al. 2, du code pénal124 est réservé.
+
+120
+121
+
+RS 784.10
+[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
+2006 1039 art. 2].
+122 RS 784.10
+123 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
+annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
+2006 1039 art. 2].
+124 RS 311.0
+
+50
+
+Radio et télévision. LF
+
 Art. 114
+
+784.40
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 200750
+Date de l’entrée en vigueur: 1er avril 2007125
 
-46
+125
 
-47
-48
-
-49
-50
-
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
-2006 1039 art. 2].
-RS 784.10
-[RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
-annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
-2006 1039 art. 2].
-RS 311.0
 ACF du 9 mars 2007
 
-41
+51
 
 784.40
 
@@ -2900,18 +3583,16 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)51 est abrogée.
+La loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)126 est abrogée.
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…52
+…127
 
-51
-
-52
-
-42
+126
 
 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
 2006 1039 art. 2].
-Les mod. peuvent être consultées au RO 2007 737.
+127 Les mod. peuvent être consultées au RO 2007 737.
+
+52
