@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.400"
 title: "Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/11371/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/11372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Schlichtungsstellengesetz
 
 Gesetz über die Staatliche Schlichtungsstelle für
 Mietstreitigkeiten 1) (Schlichtungsstellengesetz)
-Vom 8. Februar 1995 (Stand 1. Januar 2011)
+Vom 8. Februar 1995 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 erlässt folgendes Gesetz:
@@ -88,25 +88,29 @@ Schreiberinnen und Schreiber beträgt vier Jahre.
 § 4. 8)
 Die Schlichtungsstelle untersteht administrativ und disziplinarisch
 der Aufsicht des zuständigen Departements.
+2
+In ihrer rechtsprechenden und schlichtenden Tätigkeit ist die
+Schlichtungsstelle unabhängig. 9)
 1
 
-§ 5. 9)
+§ 5. 10)
 Die aus der Tätigkeit der Schlichtungsstelle erwachsenden Kosten
 mit Einschluss der Entschädigung der Mitglieder sowie der Schreiberinnen und Schreiber der Schlichtungsstelle fallen zu Lasten des Staates.
 1
 
 Titel C in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+7)
 § 3 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 8)
 § 4 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 9)
+Eingefügt am 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+10)
 § 5 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 6)
-
-7)
 
 2
 
@@ -114,54 +118,54 @@ Schlichtungsstellengesetz
 
 215.400
 
-D. Verfahren 10)
-§ 6. 11)
+D. Verfahren 11)
+§ 6. 12)
 1
 
 Das Verfahren richtet sich nach der ZPO (Art. 202 ff.).
 
-§ 7. 12)
-§ 8. 13)
-§ 9. 14)
-§ 10. 15)
-§ 11. 16)
-§ 12. 17)
-§ 13. 18)
-§ 14. 19)
-§ 15. 20)
+§ 7. 13)
+§ 8. 14)
+§ 9. 15)
+§ 10. 16)
+§ 11. 17)
+§ 12. 18)
+§ 13. 19)
+§ 14. 20)
+§ 15. 21)
 Titel D in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirk sam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 § 6 in der Fassung von § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-12)
+13)
 § 7 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit
 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-13)
+14)
 § 8 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit
 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-14)
+15)
 § 9 samt Titel E aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-15)
+16)
 § 10 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-16)
+17)
 § 11 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-17)
+18)
 § 12 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-18)
+19)
 § 13 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-19)
+20)
 § 14 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-20)
+21)
 § 15 samt Titel F aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-10)
-
 11)
+
+12)
 
 3
 
@@ -169,19 +173,19 @@ seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 
 Obligationenrech: Spezielle Erlasse
 
-§ 16. 21)
-§ 17. 22)
-§ 18. 23)
-§ 19. 24)
-§ 20. 25)
-§ 21. 26)
+§ 16. 22)
+§ 17. 23)
+§ 18. 24)
+§ 19. 25)
+§ 20. 26)
+§ 21. 27)
 
-E. Vollzugs- und Schlussbestimmungen 27)
+E. Vollzugs- und Schlussbestimmungen 28)
 § 22.
 Die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen erlässt der Regierungsrat auf dem Verordnungswege.
 1
 
-§ 22 a. 28)
+§ 22 a. 29)
 
 Übergangsbestimmung zur Einführung der ZPO
 
@@ -199,27 +203,27 @@ die Klagebewilligung nach Massgabe der ZPO aus (Art. 209, 211 Abs.
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
 § 17 samt Titel H aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-23)
+24)
 § 18 samt Titel I aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-24)
+25)
 § 19 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-25)
+26)
 § 20 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-26)
+27)
 § 21 aufgehoben durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam
 seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-27)
+28)
 Titel J wurde zu Titel E durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010
 (wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-28)
+29)
 § 22a eingefügt durch § 15 Ziff. 7 des EG ZPO vom 13. 10. 2010 (wirksam seit
 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-21)
-
 22)
+
+23)
 
 4
 
@@ -238,9 +242,9 @@ Die Bestimmungen dieses Gesetzes werden mit Eintritt seiner Wirksamkeit auf alle
 II.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird nach der Genehmigung durch die zuständige Bundesbehörde sofort wirksam. 29)
+wird nach der Genehmigung durch die zuständige Bundesbehörde sofort wirksam. 30)
 
-29)
+30)
 
 Wirksam seit 1. 6. 1995.
 
