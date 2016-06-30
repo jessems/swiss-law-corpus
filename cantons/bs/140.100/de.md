@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "140.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2014-02-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/140.100/versions/3241/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/140.100/versions/4066/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4068"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann
 
-(EG GIG)
+(EG GlG)
 
-Vom 26. Juni 1996 (Stand 10. Februar 2014)
+Vom 26. Juni 1996 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
-gestützt auf das Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GIG) vom 24. März 1995[^1], auf Antrag des Regierungsrates,
+gestützt auf das Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^1], auf Antrag des Regierungsrates,
 
 beschliesst:
 
@@ -39,9 +39,9 @@ beschliesst:
 
 ## A. Zuständigkeit
 
-###### § 3 \*
+###### § 3
 
-<sup>1</sup> Als paritätische Schlichtungsbehörde und Rechtsberatungsstelle gemäss der Schweizerischen Zivilprozessordnung (Art. 200 Abs. 2, 201 Abs. 2 ZPO) und dem Gleichstellungsgesetz (Art. 11 Abs. 1 GlG) wird die Kantonale Schlichtungsstelle für Diskriminierungsfragen eingesetzt.
+<sup>1</sup> Als paritätische Schlichtungsbehörde und Rechtsberatungsstelle gemäss der ZPO (Art. 200 Abs. 2, 201 Abs. 2 ZPO) wird die Kantonale Schlichtungsstelle für Diskriminierungsfragen eingesetzt. \*
 
 ###### § 4
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>2</sup> Die Organisationen der Arbeitnehmenden und der Arbeitgebenden sowie die kantonale Verwaltung nehmen mit je drei Mitgliedern in der Schlichtungsstelle Einsitz. In jeder Delegation sind jeweils beide Geschlechter vertreten.
 
-<sup>3</sup> Das Präsidium und das Vizepräsidium der Schlichtungsstelle haben Personen inne, welche die Wahlvoraussetzungen für ein Gerichtspräsidium gemäss § 7 Abs. 2 des Gerichtsorganisationsgesetzes erfüllen. \*
+<sup>3</sup> Das Präsidium und das Vizepräsidium der Schlichtungsstelle haben Personen inne, die die Wählbarkeitsvoraussetzungen für Gerichtspräsidien gemäss dem Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 erfüllen. \*
 
 ###### § 7
 
@@ -93,6 +93,8 @@ beschliesst:
 
 <sup>1</sup> Die Schlichtungsstelle untersteht administrativ und disziplinarisch der Aufsicht des zuständigen Departements.
 
+<sup>2</sup> In ihrer rechtsprechenden und schlichtenden Tätigkeit ist die Schlichtungsstelle unabhängig. \*
+
 ###### § 11
 
 <sup>1</sup> Die Kosten der Schlichtungsstelle inklusive der Entschädigung der ordentlichen und ausserordentlichen Mitglieder, der Schreiberinnen und Schreiber und der Kanzlei gehen zu Lasten des Staates.
@@ -103,7 +105,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder sowie die Schreiberinnen und Schreiber der Schlichtungsstelle dürfen in einem späteren Verwaltungsprozess über die vor der Schlichtungsstelle verhandelten Rechtsstreitigkeiten nicht als Zeuginnen oder Zeugen oder Auskunftspersonen auftreten.
 
-<sup>2</sup> Zivilprozessen richtet sich die Vertraulichkeit des Verfahrens nach Art. 205 ZPO.
+<sup>2</sup> In Zivilprozessen richtet sich die Vertraulichkeit des Verfahrens nach Art. 205 ZPO. \*
 
 ## E. Verfahren
 
@@ -211,10 +213,8 @@ KB 29.06.1996
 |---|---|---|---|---|
 | 26.06.1996 | 01.07.1996 | Erlass | Erstfassung | KB 29.06.1996 |
 | 15.09.1999 | 31.10.1999 | § 6 Abs. 1 | geändert | - |
-| 15.09.1999 | 31.10.1999 | § 6 Abs. 3 | geändert | - |
 | 15.09.1999 | 31.10.1999 | § 7 Abs. 2 | geändert | - |
 | 13.10.2010 | 01.01.2011 | § 2 Abs. 2 | geändert | - |
-| 13.10.2010 | 01.01.2011 | § 3 | totalrevidiert | - |
 | 13.10.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | - |
 | 13.10.2010 | 01.01.2011 | § 4 Abs. 3 | geändert | - |
 | 13.10.2010 | 01.01.2011 | § 5 | totalrevidiert | - |
@@ -234,6 +234,10 @@ KB 29.06.1996
 | 09.02.2014 | 10.02.2014 | Titel III.<sup>bis</sup> | eingefügt | - |
 | 09.02.2014 | 10.02.2014 | § 24 | eingefügt | - |
 | 09.02.2014 | 10.02.2014 | § 25 | eingefügt | - |
+| 03.06.2015 | 01.07.2016 | § 3 Abs. 1 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 6 Abs. 3 | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 10 Abs. 2 | eingefügt | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 12 Abs. 2 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,14 +245,16 @@ KB 29.06.1996
 |---|---|---|---|---|
 | Erlass | 26.06.1996 | 01.07.1996 | Erstfassung | KB 29.06.1996 |
 | § 2 Abs. 2 | 13.10.2010 | 01.01.2011 | geändert | - |
-| § 3 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 3 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 4 Abs. 1 | 13.10.2010 | 01.01.2011 | geändert | - |
 | § 4 Abs. 3 | 13.10.2010 | 01.01.2011 | geändert | - |
 | § 5 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
 | § 6 Abs. 1 | 15.09.1999 | 31.10.1999 | geändert | - |
-| § 6 Abs. 3 | 15.09.1999 | 31.10.1999 | geändert | - |
+| § 6 Abs. 3 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 7 Abs. 2 | 15.09.1999 | 31.10.1999 | geändert | - |
+| § 10 Abs. 2 | 03.06.2015 | 01.07.2016 | eingefügt | KB 06.06.2015 |
 | § 12 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
+| § 12 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 13 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
 | Titel F. | 13.10.2010 | 01.01.2011 | eingefügt | - |
 | § 14 | 13.10.2010 | 01.01.2011 | totalrevidiert | - |
