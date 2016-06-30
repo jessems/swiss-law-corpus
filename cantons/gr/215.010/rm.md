@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.010"
 title: "Verordnung zum Kindes- und Erwachsenenschutz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52487/rm"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/52491/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9871"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la protecziun d'uffants e da creschids
 (OPUC)
-dals 11-12-2012 (versiun dals 01-01-2013)
+dals 11-12-2012 (versiun dals 01-07-2016)
 
 Sa basond sin l'art. 66 da la lescha introductiva tar il cudesch civil svizzer 1)
 relaschada da la regenza ils 11 da december 2012
@@ -67,19 +67,19 @@ universitara, pedagogica u spezialisada u d'ina scola equivalenta.
 Art. 3
 
 2. indemnisaziun da las commembras e dals commembers da
-l'autoritad en uffizi accessoric
+l'autoritad en uffizi accessoric *
 1
-Per sesidas, per il studi d'actas u per autras activitads vegnan las commembras ed
-ils commembers da l'autoritad en uffizi accessoric indemnisads tras ina diaria u – en
-cas ch'igl è vegnì determinà in pensum fix u in pensum minimal – tras ina pauschala
-mensila.
+Per sesidas, per il studi d'actas u per autras activitads survegnan las commembras
+ed ils commembers da l'autoritad en uffizi accessoric ina indemnisaziun per di u – en
+cas ch'igl è vegnì determinà in pensum fix u in pensum minimal – ina pauschala
+mensila. *
 2
-L'indemnisaziun da la lavur per di importa tranter 500 ed 800 francs. La regenza
-fixescha la tariffa concreta a chaschun da l'elecziun resguardond la chargia da temp e
-las enconuschientschas spezialisadas necessarias.
+L'indemnisaziun per di importa tranter 500 ed 800 francs. La regenza fixescha la
+tariffa concreta a chaschun da l'elecziun resguardond la chargia da temp e las
+enconuschientschas spezialisadas necessarias. *
 3
 Dal rest valan las prescripziuns da l'ordinaziun davart las collavuraturas ed ils
-collavuraturs en uffizi accessoric dal chantun Grischun.
+collavuraturs en uffizi accessoric dal chantun Grischun 1). *
 Art. 4
 3. incumpatibilitad
 1
@@ -97,26 +97,25 @@ substituziun e garantescha da tut temp sia cuntanschibladad.
 Art. 6
 Direcziun
 1
-Ultra da las incumbensas enumeradas en la lescha fixescha la direcziun en spezial:
-a)
-l'activitad economica generala, ils andaments da las fatschentas e da las
-proceduras sco er las cumpetenzas e las responsabladads entaifer las autoritads
-per la protecziun d'uffants e da creschids;
-b)
-la collavuraziun generala cun las autoritads ed instituziuns pertutgadas.
+En in urden da gestiun regla la direcziun sia organisaziun e las incumbensas ch'èn
+vegnidas surdadas ad ella tras lescha. *
+a) * …
+b) * …
 2
 La direcziun è l'autoritad centrala per las convenziuns da Den Haag per la
-protecziun d'uffants e da creschids 1) sco er l'autoritad d'execuziun per la repatriaziun
-d'uffants rapinads2).
+protecziun d'uffants e da creschids 2) sco er l'autoritad d'execuziun per la repatriaziun
+d'uffants rapinads3).
 3
-Il secretariat vegn manà dal servetsch da sustegn da quella autoritad per la
-protecziun d'uffants e da creschids, a la quala appartegna la parsura u il parsura.
-1)
+…*
 
+1)
 2)
+
+3)
 
 2
 
+DG 170.420
 art. 2 al. 1 da la lescha federala davart ils rapiments internaziunals d'uffants e davart las
 convenziuns da Den Haag per la protecziun d'uffants e da creschids (LF-RUC;
 CS 211.222.32)
@@ -154,38 +153,39 @@ Art. 10
 2. en cas da grevas intervenziuns en ils dretgs persunals
 1
 Sco grevas intervenziuns en ils dretgs persunals valan en spezial la retratga da
-l'abilitad d'agir sco er la retratga dal quità u la retratga da la tgira genituriala.
+l'abilitad d'agir sco er l'aboliziun dal dretg da decider davart il lieu da dimora u la
+retratga da la tgira genituriala. *
 Art. 11
-3. da la vischnanca da domicil
+3. da la communitad *
 1
-La vischnanca da domicil sto survegnir la chaschun da prender posiziun avant che
-la decisiun vegn prendida, sche ses interess, en spezial interess da natira finanziala,
-vegnan tangads considerablamain tras la mesira planisada. Sch'i resulta in privel dal
-retard, sto ella survegnir la chaschun da prender posiziun posteriuramain.
+La communitad ch'è responsabla per il sustegn tenor il dretg public sto survegnir la
+chaschun da prender posiziun avant che la decisiun vegn prendida, sche ses interess,
+en spezial interess da natira finanziala, vegnan tangads considerablamain tras la
+mesira planisada. Sch'i resulta in privel dal retard, sto ella survegnir la chaschun da
+prender posiziun posteriuramain. *
 Art. 12
 Communicaziuns uffizialas
 1
-Las decisiuns ston vegnir communitgadas en il dispositiv en spezial:
-a)
-a las vischnancas da domicil, sche las decisiuns prevesan u pudessan prevair
-per ellas in'obligaziun da surpigliar ils custs;
-b)
-a las controllas d'abitants, sch'igl è necessari d'actualisar las datas en il register
-d'abitants u en il register electoral;
-c)
-a las autoritads da scola, sch'il quità vegn retratg u sche la tgira genituriala è
-pertutgada;
+Las decisiuns ston vegnir communitgadas en il dispositiv u cun in extract dal
+dispositiv en spezial: *
+a) * a las communitads ch'èn responsablas per il sustegn tenor il dretg public, sche
+las decisiuns prevesan u pudessan prevair per ellas in'obligaziun da surpigliar
+ils custs;
 
 3
 
 215.010
-d)
-e)
+b)
 
+a las controllas d'abitants, sch'igl è necessari d'actualisar las datas en il register
+d'abitants u en il register electoral;
+c) * a las autoritads da scola, sch'il dretg da decider davart il lieu da dimora vegn
+abolì u sche la tgira genituriala è pertutgada;
+d)
 als uffizis dal register funsil, sche l'abilitad d'agir d'ina proprietaria u d'in
 proprietari d'in bain immobigliar vegn restrenschida;
+e)
 a l'administraziun da taglia, sch'ins ha concedì la giurisdicziun gratuita.
-
 Art. 13
 Conservaziun
 1
@@ -266,7 +266,7 @@ Art. 20
 Rendaquint
 1. cuntegn
 1
-Il rendaquint cumpiglia in rapport da gestiun ed il quint.
+Il rendaquint cumpiglia in rapport da gestiun ed eventualmain il quint. *
 2
 Il quint cuntegna:
 a)
@@ -369,11 +369,10 @@ fr. 100.– fin 10 000.–
 3
 En proceduras che chaschunan custs spezialmain gronds dastga vegnir incassada
 ina taxa da decisiun da fin a 100 000 francs.
-Art. 26
-Custs per sclerir fatgs
-1
-Ils custs che terzas persunas mettan a quint per sclerir fatgs fan part dals custs da
-procedura.
+Art. 26 *
+
+…
+
 Art. 27
 Adossament dals custs
 1
@@ -390,13 +389,18 @@ Circumstanzas spezialas, che giustifitgeschan da renunziar dal tuttafatg u per p
 l'incassament da custs da procedura, pon esser avant maun en spezial:
 a)
 sch'i vegn desistì d'ordinar ina mesira;
-b)
-en cas da mesiras per la protecziun d'uffants, sche la facultad dals geniturs è
-pli pitschna che l'import liber da 10 000 francs e sche lur entradas bastan gist
-mo per ademplir lur obligaziuns e per pudair pajar lur custs da viver;
+b) * en cas da mesiras per la protecziun d'uffants, sche las entradas dals geniturs,
+dal genitur che ha la tgira genituriala u dal genitur che ha l'obligaziun da
+mantegniment bastan gist mo per ademplir las obligaziuns e per pudair pajar
+ils custs da viver e sche la facultad è pli pitschna che l'import liber da 10 000
+francs;
 c)
 tar persunas ch'èn cumprovadamain dependentas dal sustegn da l'agid social
 public.
+2
+La persuna pertutgada, ils geniturs, il genitur che ha la tgira genituriala u il genitur
+che ha l'obligaziun da mantegniment ston preschentar lur relaziuns d'entrada e da
+facultad a l'autoritad per la protecziun d'uffants e da creschids. *
 
 7
 
@@ -408,30 +412,35 @@ Indemnisaziun e cumpensaziun da las spesas
 1. en general
 1
 L'indemnisaziun per manar curatellas ed avugadias vegn per regla calculada tenor
-il temp ch'i dovra per ademplir adequatamain las incumbensas.
+il temp ch'i dovra per ademplir adequatamain las incumbensas sco er tenor las
+relaziuns persunalas da la persuna pertutgada. *
 2
-En sia decisiun davart la pronunzia d'ina mesira po l'autoritad per la protecziun
-d'uffants e da creschids prevair ina summa maximala.
+En sia decisiun po l'autoritad per la protecziun d'uffants e da creschids prevair ina
+summa maximala. *
 3
 L'indemnisaziun concreta e la cumpensaziun da las spesas vegnan per regla fixadas
-da l'autoritad per la protecziun d'uffants e da creschids a chaschun da l'approvaziun
-dal rendaquint.
+da l'autoritad per la protecziun d'uffants e da creschids sin dumonda a chaschun da
+l'approvaziun dal rendaquint. *
 Art. 30
-2. procuraturas professiunalas e procuraturs professiunals
+
+2. indemnisaziun per procuraturas professiunalas e procuraturs
+professiunals *
 1
-Las procuraturas professiunalas ed ils procuraturs professiunals vegnan
-indemnisads tras ina tariffa per ura. Quella importa tranter 90 e 120 francs e vegn
-fixada da l'autoritad per la protecziun d'uffants e da creschids.
+L'indemnisaziun vegn pajada tras ina tariffa per ura. Quella importa tranter 90 e
+120 francs e vegn fixada da l'autoritad per la protecziun d'uffants e da creschids. *
+1bis
+En la protecziun da creschids importa l'indemnisaziun per regla tranter 500 e
+10 000 francs per onn. En cas extraordinaris poi vegnir divergià da la limita
+superiura da 10 000 francs. *
 2
-Per manar curatellas ed avugadias en la protecziun d'uffants vegn per regla pajada
-ina indemnisaziun pauschala. Quella importa tranter 500 e 5000 francs per onn e po
-vegnir augmentada commensuradamain, dentant maximalmain al dubel, en cas da
-lavur extraordinaria.
+L'indemnisaziun en la protecziun d'uffants vegn per regla pajada tras ina pauschala.
+Quella importa tranter 500 e 5000 francs per onn e po vegnir augmentada
+commensuradamain, dentant maximalmain al dubel, en cas da lavur extraordinaria. *
 3
-L'indemnisaziun vala sco contribuziun als custs da salari e d'infrastructura sco er a
-las spesas.
+L'indemnisaziun vala sco contribuziun als custs da manaschi da la curatella
+professiunala. *
 Art. 31
-3. procuraturas privatas e procuraturs privats
+3. indemnisaziun per procuraturas privatas e procuraturs privats *
 1
 Las procuraturas privatas ed ils procuraturs privats vegnan per regla indemnisads
 tras ina pauschala.
@@ -447,40 +456,43 @@ Sch'igl è necessari da nominar ina persuna spezialisada per la curatella, po qu
 vegnir indemnisada per las activitads concretas specificas tenor la tariffa per ura ch'è
 usitada en la professiun correspundenta.
 5
-Spesas ed expensas en daner blut vegnan restituidas, sch'ellas vegnan cumprovadas
-ed èn stadas necessarias. Ina indemnisaziun pauschala da las spesas po vegnir fixada
-ordavant cun l'autoritad per la protecziun d'uffants e da creschids.
+…*
+Art. 32 *
 
 8
 
-215.010
-Art. 32
-Renunzia a l'incassament da custs en la protecziun d'uffants
-1
-A l'incassament da custs da mesiras poi vegnir renunzià per part u dal tuttafatg,
-sche la facultad dals geniturs è pli pitschna che l'import liber da 10 000 francs e sche
-lur entradas bastan gist mo per ademplir lur obligaziuns e per pudair pajar lur custs
-da viver.
-Art. 33
+…
 
-Incassament
-1. curatella professiunala
+215.010
+Art. 32a *
+4. cumpensaziun da las spesas
 1
-Per incassar l'indemnisaziun, la cumpensaziun da las spesas e las expensas en daner
-blut da las procuraturas professiunalas e dals procuraturs professiunals è cumpetenta
-la curatella professiunala respectiva.
-Art. 34
-2. mandatarias privatas e mandataris privats
-1
-L'indemnisaziun, la cumpensaziun da las spesas e las expensas en daner blut da las
-procuraturas e dals procuraturs privats vegnan per regla surpigliadas ad interim da
-l'autoritad per la protecziun d'uffants e da creschids, nun che terzas persunas sajan
-obligadas da pajar ils custs u che la communitad haja in'obligaziun da sustegn da
-dretg public.
+Las spesas vegnan cumpensadas, sch'ellas vegnan cumprovadas ed èn stadas
+necessarias.
 2
-Sche l'autoritad per la protecziun d'uffants e da creschids surpiglia ad interim ils
-custs per l'indemnisaziun, per la cumpensaziun da las spesas e per las expensas en
-daner blut, survegn ella il dretg da restituziun.
+Ina cumpensaziun pauschala da las spesas po vegnir fixada ordavant cun l'autoritad
+per la protecziun d'uffants e da creschids.
+Art. 33
+Incassament a favur da la curatella professiunala *
+1
+Per incassar l'indemnisaziun e la cumpensaziun da las spesas da las procuraturas
+professiunalas e dals procuraturs professiunals è cumpetenta la purtadra da la
+curatella professiunala respectiva. *
+Art. 34
+
+Surpigliada provisorica dals custs ed incassament a favur da
+procuraturas privatas e da procuraturs privats *
+1
+L'autoritad per la protecziun d'uffants e da creschids paja per regla anticipadamain
+l'indemnisaziun e la cumpensaziun da las spesas da las procuraturas privatas e dals
+procuraturs privats. *
+2
+Sche l'autoritad per la protecziun d'uffants e da creschids paja anticipadamain
+l'indemnisaziun e la cumpensaziun da las spesas, survegn ella il dretg da
+restituziun. *
+3
+Per incassar l'indemnisaziun e la cumpensaziun da las spesas da las procuraturas
+privatas e dals procuraturs privats è cumpetenta l'administraziun da finanzas. *
 Art. 35
 Mandat preventiv
 1
@@ -502,17 +514,18 @@ far inspecziuns;
 c)
 controllar la scolaziun e la furmaziun supplementara da las commembras e
 dals commembers da l'autoritad.
+
+9
+
+215.010
 2
+
 Cunter stadis irregulars intervegn il departament ubain d'uffizi ubain sin basa d'in
 recurs; en spezial po el:
 a)
 obligar l'autoritad per la protecziun d'uffants e da creschids fallibla d'ademplir
 sias obligaziuns, sche necessari cun fixar in termin;
-9
-
-215.010
 b)
-
 incumbensar en il cas singul in'autra autoritad per la protecziun d'uffants e da
 creschids d'ademplir sia obligaziun, sche l'obligaziun vegn violada
 repetidamain u sch'i vegn adina puspè refusà da realisar prescripziuns da
@@ -556,10 +569,6 @@ Disposiziun transitorica
 L'indemnisaziun e la cumpensaziun da las spesas per l'execuziun da mandats fin al
 mument da l'entrada en vigur da questa ordinaziun, vegnan calculadas tenor il dretg
 vertent.
-Art. 41
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur il 1. da schaner 2013.
 
 1)
 
@@ -568,41 +577,421 @@ Questa ordinaziun entra en vigur il 1. da schaner 2013.
 L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2012, p. 4080 ss.
 
 215.010
+2
+
+Proceduras ch'èn pendentas cur che las midadas entran en vigur, vegnan
+cuntinuadas tenor il dretg nov. *
+Art. 41
+Entrada en vigur
+1
+Questa ordinaziun entra en vigur il 1. da schaner 2013.
+
+11
+
+215.010
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 11-12-2012
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+
+12
 
 Entrada en vigur
 01-01-2013
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
 
 Element
 relasch
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 6 al. 1
+Art. 6 al. 1, a)
+Art. 6 al. 1, b)
+Art. 6 al. 3
+Art. 10 al. 1
+Art. 11
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 1, a)
+Art. 12 al. 1, c)
+Art. 20 al. 1
+Art. 26
+Art. 28 al. 1, b)
+Art. 28 al. 2
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 1bis
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 31
+Art. 31 al. 5
+Art. 32
+Art. 32a
+Art. 33
+Art. 33 al. 1
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 40 al. 2
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+integraziun
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+midada
+midada
+midada dal titel
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
-
-11
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
 
 215.010
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-
-12
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 6 al. 1
+Art. 6 al. 1, a)
+Art. 6 al. 1, b)
+Art. 6 al. 3
+Art. 10 al. 1
+Art. 11
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 1, a)
+Art. 12 al. 1, c)
+Art. 20 al. 1
+Art. 26
+Art. 28 al. 1, b)
+Art. 28 al. 2
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 1bis
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 31
+Art. 31 al. 5
+Art. 32
+Art. 32a
+Art. 33
+Art. 33 al. 1
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 40 al. 2
 
 Conclus
 11-12-2012
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
+21-06-2016
 
 Entrada en vigur
 01-01-2013
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
+01-07-2016
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+integraziun
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+midada
+midada
+midada dal titel
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+2016-015
+
+13
