@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/170252/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/170253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -115,7 +115,7 @@ Art. 27(27)
 Art. 28(23) Mesures sanitaires
 1 En cas de morsure, le propriétaire ou détenteur d'un animal est tenu de fournir, dans chaque cas et dans le plus bref délai, au service, un certificat sanitaire établi pour la circonstance
 par un vétérinaire diplômé.
-2 La gendarmerie établit et adresse sans délai, au service, une carte d'annonce pour tous les cas dont elle a connaissance de blessures ou morsures par des animaux.
+2 La police annonce sans délai au service tous les cas dont elle a connaissance de blessures ou morsures par des animaux. (33)
 [Art. 29, 29A] (27)
 
 Section 3 Transport d’animaux
@@ -485,6 +485,7 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 30. n.t. : 31/2
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 32)
 32. n.t. : 22
+33. n.t. : 28/2
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -522,3 +523,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 16.04.2014 23.04.2014
 15.05.2014 15.05.2014
 25.11.2015 17.05.2016
+15.06.2016 01.07.2016
