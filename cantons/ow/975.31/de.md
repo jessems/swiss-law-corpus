@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "975.31"
 title: "Verordnung über Lotterien, gewerbsmässige Wetten und Spiele"
 lang: "de"
-version: "2007-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/975.31/versions/659/show_as_json"
+version: "2016-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/975.31/versions/1080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13427"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Lotterien, gewerbsmässige Wetten und Spiele
 
-vom 21.04.1977 (Stand 01.08.2007)
+vom 21.04.1977 (Stand 01.07.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -57,11 +57,11 @@ als Verordnung:
 
 <sup>2</sup> Die Ziehung von Lotterien hat unter amtlicher Aufsicht zu erfolgen.
 
-###### Art. 3a \* Lotterie- und Wettfonds
+###### Art. 3a \* Swisslos-Fonds \*
 
-<sup>1</sup> Der Lotterie- und Wettfonds soll auf einer Höhe von Fr. 50 000.– erhalten bleiben.
+<sup>1</sup> Der Swisslos-Fonds soll auf einer Höhe von Fr. 50 000.– belassen werden. \*
 
-<sup>2</sup> Der Regierungsrat entscheidet über die Verteilung der Mittel aus dem Lotterie- und Wettfonds und veröffentlicht jährlich einen Bericht.
+<sup>2</sup> Der Regierungsrat entscheidet über die Verteilung der Mittel aus dem Swisslos-Fonds und veröffentlicht jährlich einen Bericht. \*
 
 <sup>3</sup> Der Regierungsrat bestimmt in Ausführungsbestimmungen die Kriterien, die bei der Unterstützung von gemeinnützigen und wohltätigen Projekten zur Anwendung gelangen.
 
@@ -184,7 +184,8 @@ geändert durch
 - den Nachtrag vom 10. November 1988, in Kraft seit 1. Januar 1989 (OGS 1989, 96),
 - die Gastgewerbeverordnung vom 3. Juli 1997, in Kraft seit 1. November 1997 (OGS 1997, 85),
 - den Anhang zum Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 14. Oktober 2005, in Kraft seit 1. Juli 2006 (OGS 2005, 65),
-- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13)
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- Kulturgesetz vom 10. März 2016 (OGS 2016, 17), Botschaft und Vorlage des Regierungsrats vom 23. Juni 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.04), in Kraft seit 1. Juli 2016 (OGS 2016, 23)
 
 OGS 1978, 4
 
@@ -208,6 +209,9 @@ OGS 1978, 4
 | 15.03.2007 | 01.08.2007 | Art. 14 Abs. 3 | geändert | OGS 2007, 13 |
 | 15.03.2007 | 01.08.2007 | Art. 15 Abs. 1 | geändert | OGS 2007, 13 |
 | 15.03.2007 | 01.08.2007 | Art. 19 | aufgehoben | OGS 2007, 13 |
+| 10.03.2016 | 01.07.2016 | Art. 3a | Titel geändert | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 3a Abs. 1 | geändert | OGS 2016, 17 |
+| 10.03.2016 | 01.07.2016 | Art. 3a Abs. 2 | geändert | OGS 2016, 17 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -218,6 +222,9 @@ OGS 1978, 4
 | Art. 2 | 14.10.2005 | 01.07.2006 | totalrevidiert | OGS 2005, 65 |
 | Art. 2a | 14.10.2005 | 01.07.2006 | eingefügt | OGS 2005, 65 |
 | Art. 3a | 14.10.2005 | 01.07.2006 | eingefügt | OGS 2005, 65 |
+| Art. 3a | 10.03.2016 | 01.07.2016 | Titel geändert | OGS 2016, 17 |
+| Art. 3a Abs. 1 | 10.03.2016 | 01.07.2016 | geändert | OGS 2016, 17 |
+| Art. 3a Abs. 2 | 10.03.2016 | 01.07.2016 | geändert | OGS 2016, 17 |
 | Art. 6 Abs. 1 | 10.11.1988 | 01.01.1989 | geändert | OGS 1989, 96 |
 | Art. 7 | 10.11.1988 | 01.01.1989 | totalrevidiert | OGS 1989, 96 |
 | Art. 8 Abs. 1 | 10.11.1988 | 01.01.1989 | geändert | OGS 1989, 96 |
