@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di riciclaggio di denaro
 955.23
 
 (OURD)
-del 25 agosto 2004 (Stato 1° gennaio 2016)
+del 25 agosto 2004 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8a capoverso 5 e 41 capoverso 1 della legge del 10 ottobre 19971 sul
@@ -98,19 +98,21 @@ finanziamento del terrorismo (GEWA);
 f.6
 
 analizza i dati sul riciclaggio di denaro, i suoi reati preliminari, la criminalità
-organizzata e il finanziamento del terrorismo e ne allestisce statistiche anonimizzate che gli permettono di effettuare analisi operative e strategiche.
+organizzata e il finanziamento del terrorismo e ne allestisce statistiche anonimizzate che gli permettono di effettuare analisi operative e strategich;
 
-Capitolo 2: Trattamento di comunicazioni e informazioni7
+g.7 riceve informazioni dalle persone e dalle istituzioni di cui all’articolo 7 della
+legge federale del 18 dicembre 20158 concernente il blocco e la restituzione
+dei valori patrimoniali di provenienza illecita di persone politicamente esposte all’estero (LVP).
+
+Capitolo 2: Trattamento di comunicazioni e informazioni9
 Sezione 1: Registrazione
-Art. 28
+Art. 210
 
 Provenienza dei dati
 
-L’Ufficio di comunicazione tratta le comunicazioni e le informazioni:9
-a.10 di intermediari finanziari secondo gli articoli 9 capoverso 1 e 11a LRD
-nonché 305ter capoverso 2 del Codice penale11 (CP);
-b.
-
+L’Ufficio di comunicazione tratta le comunicazioni e le informazioni:11
+a.12 di intermediari finanziari secondo gli articoli 9 capoverso 1 e 11a LRD
+nonché 305ter capoverso 2 del Codice penale13 (CP);
 5
 6
 7
@@ -118,23 +120,17 @@ b.
 9
 10
 11
+12
+13
 
 2
 
-di organismi di autodisciplina secondo l’articolo 27 capoverso 4 LRD;
-
-c.
-
-della FINMA secondo l’articolo 16 capoverso 1 LRD;
-
-d.
-
-della Commissione federale delle case da gioco secondo l’articolo 16 capoverso 1 LRD;
-
 Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
 vigore dal 1° gen. 2016 (RU 2015 4819).
 Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
 vigore dal 1° gen. 2016 (RU 2015 4819).
+Introdotta dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1943).
+RS 196.1
 Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
 (RU 2013 3497).
 Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
@@ -149,9 +145,22 @@ Ufficio di comunicazione in materia di riciclaggio di denaro. O
 
 955.23
 
-e.12 di commercianti nonché dei loro uffici di revisione secondo gli articoli 9
-capoverso 1bis e 15 capoverso 5 LRD).
-Art. 313
+b.
+
+di organismi di autodisciplina secondo l’articolo 27 capoverso 4 LRD;
+
+c.
+
+della FINMA secondo l’articolo 16 capoverso 1 LRD;
+
+d.
+
+della Commissione federale delle case da gioco secondo l’articolo 16 capoverso 1 LRD;
+
+e.14 di commercianti nonché dei loro uffici di revisione secondo gli articoli 9
+capoverso 1bis e 15 capoverso 5 LRD);
+f.15 secondo l’articolo 7 capoversi 1 e 2 LVP16.
+Art. 317
 
 Analisi delle comunicazioni
 
@@ -199,6 +208,33 @@ collegamenti con altre relazioni d’affari.
 2 Le comunicazioni ai sensi dell’articolo 2 lettera e contengono per analogia almeno i
 
 dati ai sensi del capoverso 1 lettere a, ce nonché h.
+2bis Se
+
+le persone e le istituzioni che effettuano una comunicazione secondo
+l’articolo 7 capoversi 1 e 2 LVP18 non sono intermediari finanziari ai sensi della
+
+14
+15
+16
+17
+18
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Introdotta dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1943).
+RS 196.1
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+RS 196.1
+
+3
+
+955.23
+
+Riciclaggio di denaro
+
+LRD, la loro comunicazione contiene almeno le informazioni ai sensi del capoverso 1
+lettera f, sempre che ne siano a conoscenza.19
 3 Le comunicazioni sono redatte sull’apposito modulo stilato dall’Ufficio di comu-
 
 nicazione. I dati riguardanti la persona di contatto ai sensi del capoverso 1 lettera a
@@ -211,22 +247,7 @@ altri documenti giustificativi sono allegati alla comunicazione.
 richiesta, l’intermediario finanziario trasmette senza indugio all’Ufficio di
 comunicazione i documenti che permettono di seguire le tracce delle transazioni
 effettuate durante l’analisi svolta dallo stesso Ufficio.
-
-12
-13
-
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-
-3
-
-955.23
-
-Riciclaggio di denaro
-
-Art. 414
+Art. 420
 
 Registrazione
 
@@ -249,14 +270,36 @@ un’autorità di perseguimento penale ai sensi dell’articolo 23 capoverso 5 L
 in vigore il blocco dei beni secondo l’articolo 10 capoverso 2 LRD.
 
 Sezione 2: Analisi e accertamenti
-Art. 515
+Art. 521
 Art. 6
 
-Ricerca di informazioni ai sensi della LUC16
+Ricerca di informazioni ai sensi della LUC22
 
 Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può procurarsi le
 informazioni di cui all’articolo 3 lettere a–e LUC.
+
+19
+20
+21
+
+22
+
+4
+
+Introdotto dal n. I dell’O del 25 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1943).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008
+(RU 2008 4943).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+
+Ufficio di comunicazione in materia di riciclaggio di denaro. O
+
 Art. 7
+
+955.23
 
 Collaborazione con le autorità e gli uffici
 
@@ -265,16 +308,7 @@ Collaborazione con le autorità e gli uffici
 di comunicazione può richiedere alle autorità e agli uffici di cui
 all’articolo 4 capoverso 1 LUC e all’articolo 29 capoversi 1 e 2 LRD tutte le informazioni riguardanti il riciclaggio di denaro, i suoi reati preliminari, la criminalità
 organizzata e il finanziamento del terrorismo necessarie all’adempimento dei suoi
-compiti legali. L’Ufficio di comunicazione può verificare, segnatamente, se:17
-
-14
-15
-
-16
-17
-
-4
-
+compiti legali. L’Ufficio di comunicazione può verificare, segnatamente, se:23
 a.
 
 la persona o la società interessata è o è stata oggetto di perseguimenti giudiziari o amministrativi;
@@ -283,23 +317,9 @@ b.
 
 la persona o la società è nota alle autorità di polizia;
 
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008
-(RU 2008 4943).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
-(RU 2013 3497).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-
-Ufficio di comunicazione in materia di riciclaggio di denaro. O
-
-955.23
-
-c.18 la persona oggetto della comunicazione ha un domicilio in Svizzera ed è
+c.24 la persona oggetto della comunicazione ha un domicilio in Svizzera ed è
 autorizzata a soggiornarvi e a esercitarvi un’attività lucrativa;
-d.19 l’intermediario finanziario che ha trasmesso la comunicazione è sottoposto
+d.25 l’intermediario finanziario che ha trasmesso la comunicazione è sottoposto
 alla vigilanza della FINMA o della Commissione federale delle case da gioco.
 2 Lo scambio di informazioni avviene oralmente, in forma elettronica o cartacea.
 
@@ -315,28 +335,46 @@ di cui all’articolo 23 capoverso 4 LRD.
 
 perseguimento penale ai sensi dell’articolo 23 capoverso 4 LRD possono essere
 trasmesse successivamente in qualsiasi momento se vi sono nuovi elementi in base ai
-quali l’Ufficio di comunicazione desume l’esistenza di un sospetto fondato.20
+quali l’Ufficio di comunicazione desume l’esistenza di un sospetto fondato.26
 Art. 9
 
 Informazione dell’intermediario finanziario
 
 1 L’Ufficio di comunicazione informa l’intermediario finanziario sui passi intrapre-
 
-si.21
+si.27
 2 Se l’affare è stato trasmesso a un’autorità di perseguimento penale, non può essere
 
 fornita alcuna informazione all’intermediario finanziario senza una previa autorizzazione da parte dell’autorità in questione.
-Art. 1022
+
+23
+24
+25
+26
+27
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+
+5
+
+955.23
+
+Riciclaggio di denaro
+
+Art. 1028
 
 Informazione
 
 1 L’Ufficio di comunicazione può informare:
-
-18
-19
-20
-21
-22
 
 a.
 
@@ -352,26 +390,10 @@ c.
 la FINMA: sui passi che ha intrapreso in seguito a comunicazioni di cui
 all’articolo 2 lettera c;
 
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
-
-5
-
-955.23
 d.
 
-Riciclaggio di denaro
-
 la Commissione federale delle case da gioco: sui passi che ha intrapreso in
-seguito a comunicazioni di cui all’articolo 2 lettera d.23
+seguito a comunicazioni di cui all’articolo 2 lettera d.29
 
 2 Se constata che un intermediario finanziario non ha osservato i suoi obblighi di
 
@@ -401,20 +423,40 @@ l’autorità di perseguimento penale adita.
 3 L’Ufficio di comunicazione può informare la competente autorità di perseguimento
 
 penale adita.
-Art. 1124
+Art. 1130
 
 Capitolo 3: Cooperazione
 Art. 12
 
 Autorità nazionali
 
-1 ...25
+1 ...31
 2 Se è a conoscenza del fatto che un’autorità di perseguimento penale sta già condu-
 
 cendo un’inchiesta contro una o più persone menzionate nella domanda, l’Ufficio di
 comunicazione rinvia l’autorità richiedente all’autorità di perseguimento penale in
 questione per ottenere ulteriori informazioni.
-Art. 1326
+28
+29
+30
+31
+
+6
+
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Abrogato dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto
+dal 1° gen. 2016 (RU 2015 4819).
+Abrogato dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto
+dal 1° gen. 2016 (RU 2015 4819).
+
+Ufficio di comunicazione in materia di riciclaggio di denaro. O
+
+Art. 1332
+
+955.23
 
 Autorità straniere
 
@@ -423,27 +465,6 @@ Autorità straniere
 le seguenti autorità straniere dati personali e informazioni relative a sospetti di
 riciclaggio di denaro, di suoi reati preliminari, di criminalità organizzata o di finanziamento del terrorismo oppure trasmetterli spontaneamente alle seguenti autorità
 straniere per aiutarle nell’adempimento dei loro compiti legali:
-
-23
-24
-25
-26
-
-6
-
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Abrogato dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto
-dal 1° gen. 2016 (RU 2015 4819).
-Abrogato dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto
-dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-
-Ufficio di comunicazione in materia di riciclaggio di denaro. O
-
-955.23
-
 a.
 
 autorità che assolvono compiti di perseguimento penale e di polizia, a condizione che siano adempite le disposizioni di cui all’articolo 13 capoverso 2
@@ -483,7 +504,7 @@ a.
 
 adempiere i suoi compiti legali d’informazione e di accertamento;
 
-b.27
+b.33
 
 procedere ad accertamenti in casi di riciclaggio di denaro, di suoi reati preliminari, di criminalità organizzata e di finanziamento del terrorismo;
 
@@ -496,65 +517,74 @@ d.
 collaborare con le autorità straniere analoghe e le autorità di perseguimento
 penale straniere;
 
-e.28 collaborare con la FINMA e la Commissione federale delle case da gioco;
-f.29 elaborare analisi strategiche sulla base di statistiche anonimizzate.
+e.34 collaborare con la FINMA e la Commissione federale delle case da gioco;
+f.35 elaborare analisi strategiche sulla base di statistiche anonimizzate.
+
+32
+33
+34
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+
+7
+
+955.23
+
+Riciclaggio di denaro
+
 Art. 15
 
 Provenienza dei dati
 
 I dati memorizzati nel GEWA provengono da:
-a.30 comunicazioni e informazioni secondo l’articolo 2;
-
-27
-28
-29
-30
-
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
-Introdotta dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore
-dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
-(RU 2013 3497).
-
-7
-
-955.23
+a.36 comunicazioni e informazioni secondo l’articolo 2;
 b.
-
-Riciclaggio di denaro
 
 domande di assistenza amministrativa e giudiziaria secondo gli articoli 12 e
 13;
 
-c.31 comunicazioni delle autorità di polizia concernenti le indagini effettuate
+c.37 comunicazioni delle autorità di polizia concernenti le indagini effettuate
 prima dell’apertura di un’istruzione;
-d.32 comunicazioni delle autorità federali e cantonali di perseguimento penale
+d.38 comunicazioni delle autorità federali e cantonali di perseguimento penale
 secondo l’articolo 29a LRD;
 e.
 
 comunicazioni secondo gli articoli 4 e 8 capoverso 1 LUC, a condizione che
 servano all’adempimento dei compiti legali dell’Ufficio di comunicazione;
 
-f .33 elenchi di persone e società, allegati a risoluzioni del Consiglio di sicurezza
+f .39 elenchi di persone e società, allegati a risoluzioni del Consiglio di sicurezza
 dell’ONU in relazione a sospetti di riciclaggio di denaro, di suoi reati preliminari, di appartenenza alla criminalità organizzata o di finanziamento del
 terrorismo;
-g.34 elenchi di persone e società sospettate dalle autorità svizzere di riciclaggio di
+g.40 elenchi di persone e società sospettate dalle autorità svizzere di riciclaggio di
 denaro, di suoi reati preliminari, di appartenere alla criminalità organizzata o
 di finanziamento del terrorismo;
 h.
 
 accertamenti effettuati dall’Ufficio di comunicazione stesso.
 
-Art. 1635
+Art. 1641
 
 Dati trattati
 
 1 Ai fini della lotta contro il riciclaggio di denaro, i suoi reati preliminari, la crimi-
 
 nalità organizzata e il finanziamento del terrorismo, i dati trattati nel GEWA concernono:
+
+35
+36
+37
+38
+39
+40
+41
+
+8
+
 a.
 
 le transazioni finanziarie sospette;
@@ -566,25 +596,10 @@ tentino di riciclare denaro, che appartengano a un’organizzazione criminale ai
 sensi dell’articolo 260ter CP o che favoriscano il finanziamento del terrorismo
 ai sensi dell’articolo 260quinquies CP;
 
-c.
-
-le persone e le società, nei riguardi delle quali esiste il sospetto che preparino,
-commettano o favoriscano reati per i quali si presume siano atti preparatori
-del riciclaggio di denaro, o per i quali si presume il concorso di
-un’organizzazione ai sensi della lettera b.
-
-2 I terzi che non soddisfano le condizioni di cui al capoverso 1 possono essere regi-
-
-strati nel GEWA sempre che ciò serva agli scopi di cui all’articolo 14.
-
-31
-32
-33
-34
-35
-
-8
-
+Introdotta dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore
+dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
 Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
 (RU 2013 3497).
 Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
@@ -598,9 +613,19 @@ vigore dal 1° gen. 2016 (RU 2015 4819).
 
 Ufficio di comunicazione in materia di riciclaggio di denaro. O
 
-Art. 17
+c.
 
 955.23
+
+le persone e le società, nei riguardi delle quali esiste il sospetto che preparino,
+commettano o favoriscano reati per i quali si presume siano atti preparatori
+del riciclaggio di denaro, o per i quali si presume il concorso di
+un’organizzazione ai sensi della lettera b.
+
+2 I terzi che non soddisfano le condizioni di cui al capoverso 1 possono essere regi-
+
+strati nel GEWA sempre che ciò serva agli scopi di cui all’articolo 14.
+Art. 17
 
 Codificazione
 
@@ -611,7 +636,7 @@ Struttura
 
 1 La struttura della banca dati GEWA è modulare. Essa comprende:
 
-a.36 la gestione delle comunicazioni (gestione dei casi);
+a.42 la gestione delle comunicazioni (gestione dei casi);
 b.
 
 la gestione degli altri affari;
@@ -650,33 +675,19 @@ Art. 19
 
 Sicurezza dei dati e aggiornamento
 
-1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199337 relativa alla legge
+1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199343 relativa alla legge
 
-federale sulla protezione dei dati e dall’ordinanza del 9 dicembre 201138 sull’informatica nell’Amministrazione federale.39
+federale sulla protezione dei dati e dall’ordinanza del 9 dicembre 201144 sull’informatica nell’Amministrazione federale.45
 2 L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei
 
 dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato
-dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.40
-Art. 2041
+dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.46
 
-Accesso al GEWA
-
-Hanno accesso al GEWA mediante una procedura di richiamo online:
-
-36
-37
-38
-39
-40
-41
-
-a.
-
-i collaboratori dell’Ufficio di comunicazione;
-
-b.
-
-le persone addette alla gestione del sistema, per le modifiche e gli adeguamenti del sistema.
+42
+43
+44
+45
+46
 
 Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
 vigore dal 1° gen. 2016 (RU 2015 4819).
@@ -686,8 +697,6 @@ Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 201
 (RU 2013 3497).
 Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
 d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
 
 9
 
@@ -695,9 +704,22 @@ vigore dal 1° gen. 2016 (RU 2015 4819).
 
 Riciclaggio di denaro
 
-Art. 21 e 2242
+Art. 2047
 
-Capitolo 5:43 Dati statistici, rapporto annuale e analisi
+Accesso al GEWA
+
+Hanno accesso al GEWA mediante una procedura di richiamo online:
+a.
+
+i collaboratori dell’Ufficio di comunicazione;
+
+b.
+
+le persone addette alla gestione del sistema, per le modifiche e gli adeguamenti del sistema.
+
+Art. 21 e 2248
+
+Capitolo 5:49 Dati statistici, rapporto annuale e analisi
 Art. 23
 1 Per valutare le informazioni relative al riciclaggio di denaro, ai suoi reati prelimi-
 
@@ -741,33 +763,32 @@ della procedura.
 merito alla lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità
 organizzata e il finanziamento del terrorismo.
 
+47
+48
+49
+
+10
+
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+Abrogati dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto
+dal 1° gen. 2016 (RU 2015 4819).
+Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
+vigore dal 1° gen. 2016 (RU 2015 4819).
+
+Ufficio di comunicazione in materia di riciclaggio di denaro. O
+
+955.23
+
 Capitolo 6: Protezione e archiviazione dei dati
 Art. 24
 
 Controllo
 
 I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di
-vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza44 per
+vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza50 per
 l’esercizio delle loro funzioni di controllo.
-
-42
-43
-44
-
-10
-
-Abrogati dal n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto
-dal 1° gen. 2016 (RU 2015 4819).
-Nuovo testo giusta il n. II 3 dell’all. 2 all’O dell’11 nov. 2015 sul riciclaggio di denaro, in
-vigore dal 1° gen. 2016 (RU 2015 4819).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Ufficio di comunicazione in materia di riciclaggio di denaro. O
-
 Art. 25
-
-955.23
 
 Comunicazione di dati
 
@@ -793,15 +814,34 @@ Restrizioni concernenti la comunicazione di dati
 di utilizzazione. Se l’Ufficio di comunicazione intende trasmettere al Paese d’origine
 o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose
 di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2
-dell’ordinanza 3 dell’11 agosto 199945 sull’asilo. L’Ufficio di comunicazione può
+dell’ordinanza 3 dell’11 agosto 199951 sull’asilo. L’Ufficio di comunicazione può
 trasmettere al Paese d’origine o di provenienza dati concernenti persone ammesse
 provvisoriamente soltanto alle condizioni previste dall’articolo 6 della legge federale
-del 19 giugno 199246 sulla protezione dei dati e previa consultazione dell’Ufficio
-federale della migrazione.47
+del 19 giugno 199252 sulla protezione dei dati e previa consultazione dell’Ufficio
+federale della migrazione.53
 2 L’Ufficio di comunicazione nega la comunicazione di dati del GEWA qualora
 
 interessi preponderanti pubblici o privati vi si oppongano.
-Art. 2748
+
+50
+51
+52
+53
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+RS 142.314
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+
+11
+
+955.23
+
+Riciclaggio di denaro
+
+Art. 2754
 Art. 28
 
 Durata della conservazione e cancellazione dei dati
@@ -813,50 +853,35 @@ massimo a partire dalla loro registrazione. Le registrazioni sono cancellate sin
 
 soltanto i dati il cui termine di conservazione è scaduto. I dati relativi alla persona
 sono cancellati contemporaneamente all’ultima registrazione che la concerne.
-
-45
-46
-47
-48
-
-RS 142.314
-RS 235.1
-Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
-(RU 2013 3497).
-Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
-
-11
-
-955.23
 Art. 29
-
-Riciclaggio di denaro
 
 Consegna di dati e documenti all’Archivio federale
 
 La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale
-è disciplinata dalla legge federale del 26 giugno 199849 sull’archiviazione e dalle
-relative ordinanze d’esecuzione50.
+è disciplinata dalla legge federale del 26 giugno 199855 sull’archiviazione e dalle
+relative ordinanze d’esecuzione56.
 
 Capitolo 7: Disposizioni finali
 Art. 30
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 199851 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
-Art. 3152
+L’ordinanza del 16 marzo 199857 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+Art. 3158
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
-49
-50
-51
-52
+54
+55
+56
+57
+58
 
 12
 
+Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
 RS 152.1
 RS 152.11/.21
 [RU 1998 905, 2000 1369 art. 30 n. 2, 2002 96 art. 30 111 art. 19 n. 2 4362,
@@ -867,7 +892,7 @@ d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 
 Ufficio di comunicazione in materia di riciclaggio di denaro. O
 
 955.23
-Allegato 153
+Allegato 159
 (art. 18 cpv. 2)
 
 Catalogo dei dati
@@ -928,7 +953,7 @@ Motivo del sospetto
 21. PPE (sì/no)
 Sottocategoria «gestione dell’importo totale»
 
-53
+59
 
 1.
 
@@ -1274,9 +1299,9 @@ Dettagli
 
 Riciclaggio di denaro
 
-Allegato 254
+Allegato 260
 
-54
+60
 
 18
 
