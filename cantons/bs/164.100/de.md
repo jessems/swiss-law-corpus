@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180624/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/180625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2016)
+Vom 18. Januar 1995 (Stand 1. Juli 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -110,29 +110,12 @@ Einreihungskompetenz
 Der Regierungsrat ist für die Einreihung sämtlicher Stellen in die
 Lohnklassen zuständig.
 2
-Die Einreihung der Stellen erfolgt unter Mitwirkung der Departemente, der Direktionen bzw. der Gerichte sowie des Personalamtes 4).
+Die Einreihung der Stellen erfolgt unter Mitwirkung der Departemente, der Direktionen sowie des Personalamtes. 4)
 3
-Besteht zwischen dem Departement, der Direktion bzw. dem Gericht
-und dem Personalamt 5) über die Einreihung Uneinigkeit, so entscheidet der Regierungsrat nach Anhören der Begutachtungskommission
-der Paritätischen Kommission für Personalangelegenheiten.
+Besteht zwischen dem Departement, der Direktion und dem Personalamt über die Einreihung Uneinigkeit, so entscheidet der Regierungsrat nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten. 5)
 4
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 1
-
-4)
-
-5)
-
-2
-
-§ 6 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
-«Zentraler Personaldienst».
-§ 6 Abs. 3: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
-«Zentraler Personaldienst».
-
-164.100
-
-Lohngesetz
 
 § 7.
 
@@ -141,23 +124,35 @@ Neueinreihung
 Hat sich infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer Funktionsveränderung der
 Schwierigkeitsgrad einer Stelle erheblich geändert, so nimmt der Regierungsrat die Neueinreihung gemäss § 5 und § 6 Abs. 1 und 2 dieses
 Gesetzes vor.
+1
+
+4)
+5)
+
 2
+
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+Fassung vom 3. Juni 2015, wirksam seit 1. Juli 2016 (KB 06.06.2015)
+
+164.100
+
+Lohngesetz
+
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
-3
 Die Einreihungsverfügung kann innert 30 Tagen von der Stelleninhaberin bzw. vom Stelleninhaber oder einer Vorgesetzten bzw. einem
 Vorgesetzten durch Einsprache beim Regierungsrat angefochten werden. Der Regierungsrat entscheidet nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten. In gleicher Weise kann über die Ablehnung, das Verfahren
 der Neueinreihung durchzuführen, der Entscheid des Regierungsrates
 verlangt werden.
 4
 Für den Weiterzug des Entscheides des Regierungsrates ist das Verwaltungsrechtspflegegesetz massgebend.
-1
+2
+3
 
 § 8.
 
 Stufenfestsetzung und Einstell-Lohn
 
 Die zuständige Behörde nimmt die Einstufung vor.
-2
 Bei der Einstellung kann nebst der bisherigen Berufserfahrung
 berufsförderliche allgemeine Lebenserfahrung, insbesondere in der
 Familienarbeit, angemessen angerechnet werden.
@@ -166,6 +161,7 @@ Es kann ein Einstell-Lohn festgesetzt werden, der unterhalb der zutreffenden Loh
 4
 Kompetenzen und Verfahren regelt der Regierungsrat in einer Verordnung.
 1
+2
 
 4. Abschnitt
 § 9. 6)
