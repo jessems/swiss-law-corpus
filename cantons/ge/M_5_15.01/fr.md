@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.01"
 title: "Règlement d'application de la loi sur la biodiversité"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/180164/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/180165/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31929"
 format: "pdf"
 ---
@@ -155,8 +155,8 @@ internationale, du 19 juin 2002.
 2 Elle édicte des directives relatives aux critères et modalités d'octroi de soutiens techniques et de conseils.
 3 Pour le surplus, la procédure d'attribution des subventions ainsi que les décisions d'octroi sont régies par les dispositions du chapitre III du règlement d'application de la loi sur le
 financement de la solidarité internationale, du 19 juin 2002.
-4 Au besoin, la direction générale peut fournir son expertise au bureau de la solidarité internationale du département présidentiel (1) dans l'évaluation des demandes instruites par ce
-dernier.
+4 Au besoin, la direction générale peut fournir son expertise au service de la solidarité internationale du département présidentiel dans l'évaluation des demandes instruites par ce
+dernier.(3)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 21 Entrée en vigueur
@@ -180,10 +180,13 @@ Entrée en vigueur
 
 15.05.2014
 25.11.2015
+15.06.2016
 
 15.05.2014
 17.05.2016
+01.07.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/4)
 2. n.t. : 1/1
+3. n.t. : 20/4
