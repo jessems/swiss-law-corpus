@@ -3,78 +3,66 @@ jurisdiction: "BS"
 number: "771.300"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11391/de"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/771.300/versions/3845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2965"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nutzbarmachung der Wasserkräfte: Einführungsgesetz zum Bundesgesetz
-
 771.300
 
-Gesetz betreffend Einführung des Bundesgesetzes über
-Nutzbarmachung der Wasserkräfte
-Vom 10. Januar 1918 (Stand 1. Januar 2009)
+Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte
+
+Vom 10. Januar 1918 (Stand 1. Juli 2016)
+
 Der Grosse Rat des Kantons Basel-Stadt,
-auf den Antrag des Regierungsrates, erlässt zur Einführung des
-Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22.
-Dezember 1916 1) folgendes Gesetz:
-§ 1.
-Die Verfügung über die Wasserkräfte der öffentlichen Gewässer
-steht im Kanton Basel-Stadt ausschliesslich dem Kanton zu.
-2
-Die Beschlussfassung über die Benützung dieser Gewässer und über
-die Verleihung von Nutzungsrechten an Dritte ist dem Grossen Rate
-vorbehalten.
-1
 
-§ 2.
-Die Erlaubnis zur Nutzbarmachung von öffentlichen Gewässern
-kraft Privatrechts von Uferanstössern oder zur Nutzbarmachung von
-Privatgewässern wird durch das zuständige Departement erteilt. 2)
-2
-Die Rechte der Teichkorporationen bleiben vorbehalten. 3)
-1
+auf den Antrag des Regierungsrates, erlässt zur Einführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^1] folgendes Gesetz:
 
-§ 3.
-Über das Verfahren zur Vorbereitung der in den §§ 1 und 2 bezeichneten Beschlüsse, insbesondere über die vorgeschriebenen Bekanntmachungen, Fristen und Gebühren, wird das Nähere durch Verordnung bestimmt.
-1
+###### § 1
 
-§ 4.
-Die Befugnisse, die die Bundesgesetzgebung über die Nutzbarmachung der Wasserkräfte den Kantonen in bezug auf die Regelung des
-Verhältnisses unter den Nutzungsberechtigten eines Gewässers oder
-einer Gewässerstrecke vorbehält, werden vom Regierungsrate ausgeübt.
-2
-Der Regierungsrat entscheidet ferner über die Beiziehung von
-Gemeinden, Körperschaften und Privaten zu den Kosten, die dem
-Kanton gemäss der Bundesgesetzgebung für Werke des Bundes im Interesse einer bessern Ausnützung der Wasserkräfte und der Schiffahrt
-auferlegt werden.
-1
+<sup>1</sup> Die Verfügung über die Wasserkräfte der öffentlichen Gewässer steht im Kanton Basel-Stadt ausschliesslich dem Kanton zu.
 
-SR 721.80.
-§ 2 Abs. 1 in der Fassung von Abschnitt II. 22. des GRB vom 10. 12. 2008
-(wirksam seit 1. 1. 2009; Geschäftsnr. 08.1209).
-3)
-§ 2 Abs. 2 in der Fassung von § 194 des Bau- und Planungsgesetzes vom 17. 11.
-1999 (wirksam seit 1. 1. 2001, SG 730.100).
-1)
-2)
+<sup>2</sup> Die Beschlussfassung über die Benützung dieser Gewässer und über die Verleihung von Nutzungsrechten an Dritte ist dem Grossen Rate vorbehalten.
 
-1
+###### § 2
 
-771.300
+<sup>1</sup> Die Erlaubnis zur Nutzbarmachung von öffentlichen Gewässern kraft Privatrechts von Uferanstössern oder zur Nutzbarmachung von Privatgewässern wird durch das zuständige Departement erteilt. \*
 
-Wasserläufe und Wasserkräfte
+<sup>2</sup> Die Rechte der Teichkorporationen bleiben vorbehalten. \*
 
-§ 5.
-Streitigkeiten zwischen dem Kanton und dem Beliehenen über die
-aus der Verleihung eines Wasserrechtes entspringenden Rechte und
-Pflichten entscheidet als einzige kantonale Instanz eine Kammer des
-Zivilgerichts.
-1
+###### § 3
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-tritt sofort in Kraft und Wirksamkeit.
+<sup>1</sup> Über das Verfahren zur Vorbereitung der in den §§ 1 und 2 bezeichneten Beschlüsse, insbesondere über die vorgeschriebenen Bekanntmachungen, Fristen und Gebühren, wird das Nähere durch Verordnung bestimmt.
 
-2
+###### § 4
+
+<sup>1</sup> Die Befugnisse, die die Bundesgesetzgebung über die Nutzbarmachung der Wasserkräfte den Kantonen in bezug auf die Regelung des Verhältnisses unter den Nutzungsberechtigten eines Gewässers oder einer Gewässerstrecke vorbehält, werden vom Regierungsrate ausgeübt.
+
+<sup>2</sup> Der Regierungsrat entscheidet ferner über die Beiziehung von Gemeinden, Körperschaften und Privaten zu den Kosten, die dem Kanton gemäss der Bundesgesetzgebung für Werke des Bundes im Interesse einer bessern Ausnützung der Wasserkräfte und der Schiffahrt auferlegt werden.
+
+###### § 5 \* …
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und tritt sofort in Kraft und Wirksamkeit.
+
+KB 12.01.1918
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.01.1918 | 10.01.1918 | Erlass | Erstfassung | KB 12.01.1918 |
+| 17.11.1999 | 01.01.2001 | § 2 Abs. 2 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 2 Abs. 1 | geändert | - |
+| 03.06.2015 | 01.07.2016 | § 5 | aufgehoben | KB 06.06.2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.01.1918 | 10.01.1918 | Erstfassung | KB 12.01.1918 |
+| § 2 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 2 Abs. 2 | 17.11.1999 | 01.01.2001 | geändert | - |
+| § 5 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
+
+[^1]: SR 721.80.
