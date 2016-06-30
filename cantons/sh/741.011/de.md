@@ -3,324 +3,228 @@ jurisdiction: "SH"
 number: "741.011"
 title: "Verordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/74188/de"
+version: "2016-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/741.011/versions/1782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14689"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.011
 
-Verordnung
-zum Bundesgesetz über den Strassenverkehr
+Verordnung zum Bundesgesetz über den Strassenverkehr
+
 (Kantonale Strassenverkehrsverordnung)
-vom 7. Juli 1992
+
+Vom 07.07.1992 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 106 Abs. 2 und 3 des Bundesgesetzes vom 19.
-1)
-Dezember 1958 über den Strassenverkehr (SVG) ,
-verordnet:
-
-I. Zuständigkeiten
-§ 1
-Der Regierungsrat ist zuständig zur Bewilligung von motor- und Regierungsrat
-überregionalen radsportlichen Veranstaltungen. Die betroffenen
-Gemeinden sind anzuhören.
-§ 2
-Das Strassenverkehrs- und Schiffahrtsamt ist zuständig für den Strassenund
-Vollzug des Strassenverkehrsrechtes, soweit in diesem oder ande- verkehrsSchiffahrtsamt
-ren kantonalen Erlassen nicht eine andere Behörde oder Amtsstelle für zuständig erklärt wird.
-13)
-
-§ 3
-1 Die Schaffhauser Polizei ist zuständig für:
-Schaffhauser
-13)
-a) die Überwachung des ruhenden und rollenden Strassenver- Polizei
-kehrs;
-b) die Überwachung der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen;
-c) die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen;
-Amtsblatt 1992, S. 801; Rechtsbuch 1964, Nr. 295.
-Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-1
-
-741.011
-
-Kantonale Strassenverkehrsverordnung
-d) die Kontrolle über die Beförderung gefährlicher Güter auf der
-Strasse (Art. 34 der Verordnung über die Beförderung gefährlicher Güter auf der Strasse);
-e) die Anordnung von Massnahmen bei Anzeichen von Angetrunkenheit im Strassenverkehr (Art. 55 Abs. 3 SVG);
-f) den Vollzug sämtlicher Vorschriften, für die das Bundesrecht
-die Polizeiorgane als zuständig erklärt.
-2 Im Rahmen der Zusammenarbeitsvereinbarungen mit der Stadt
-Schaffhausen, der Gemeinde Neuhausen am Rheinfall und der
-Stadt Stein am Rhein sind auch die Verwaltungspolizei der Stadt
-Schaffhausen, die Verwaltungspolizei der Gemeinde Neuhausen
-am Rheinfall und die Stadtpolizei der Stadt Stein am Rhein zum
-15)
-Vollzug des Strassenverkehrsrechtes zuständig.
-13)
-
-Verkehrsabteilung der
-Staats13)
-anwaltschaft
-
-Gemeinden
-
-§ 4
-1 Die Verkehrsabteilung der Staatsanwaltschaft ist erstinstanzliche
-Verwaltungsbehörde für Administrativmassnahmen im Strassenverkehr.
-2 Sie ist, in Zusammenarbeit mit dem Strassenverkehrs- und Schiffahrtsamt, zuständig für die Nachschulung von fehlbaren Lenkern
-und Lenkerinnen (Art. 40 f. der Verordnung über die Zulassung von
-Personen und Fahrzeugen zum Strassenverkehr [VZV]).
-§ 5
-Der zuständigen Gemeindebehörde obliegt:
-a) die Bewilligung zum Abstellen von Fahrzeugen ohne Kontrollschilder auf öffentlichem Grund (Art. 20 Abs. 1 der Verkehrsre7)
-gelnverordnung );
-8)
-b) ...
-c) die Bewilligung für die intensive Verwendung von Motorfahrzeugen und Motorfahrrädern abseits öffentlicher Strassen zu
-Sport- und Vergnügungszwecken unter Vorbehalt von Rennveranstaltungen im Sinne von § 1.
-
-Ia. Verkehrsanordnungen 9)
-9)
-
-Zuständigkeit
-a) Baudepartement
-
-2
-
-§ 5a
-1 Das Baudepartement verfügt Verkehrsanordnungen (Art. 107 der
-Signalisationsverordnung) auf Autobahnen, Autostrassen und Kantonsstrassen, soweit die folgenden Bestimmungen keine Ausnahmen vorsehen, sowie auf Strassen von Güterkorporationen und
-Privatstrassen von kantonalem Interesse.
-Schaffhauser Rechtsbuch 1997
-
-741.011
-
-Kantonale Strassenverkehrsverordnung
-2
-Soweit es das kantonale Interesse gebietet, kann das Baudepartement anstelle der Gemeinde die nötigen Verkehrsanordnungen
-auf Gemeinde-strassen sowie auf Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse verfügen. Es
-hört den Gemeinderat und die Strasseneigentümer vorgängig an.
-
-9)
-
-§ 5b
-1 Die zuständige Gemeindebehörde verfügt Verkehrsanordnungen b) Gemeinden
-auf Gemeindestrassen sowie auf Strassen von Güterkorporation
-und Privatstrassen von kommunalem Interesse. Sie hört die Strasseneigentümer an.
-2 Berührt eine Verkehrsanordnung das Strassennetz einer Nachbargemeinde, ist deren Gemeinderat vorgängig anzuhören.
-3 In der Stadt Schaffhausen verfügt die zuständige Gemeindebehörde Verkehrsanordnungen auf Kantonsstrassen im Einvernehmen mit dem Baudepartement.
-9)
-
-§ 5c
-Das Verfahren richtet sich nach Art. 14 des Strassengesetzes.
 
-Verfahren
+gestützt auf Art. 106 Abs. 2 und 3 des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG)[^1],
 
-9)
+beschliesst:
 
-§ 5d
-Wer eine Verkehrsanordnung verfügt hat, kann aus wichtigen Ausnahmen
-Gründen Ausnahmen bewilligen.
+# 1 Zuständigkeiten
 
-Ib. Signalisation und Reklamen
+###### § 1 Regierungsrat
 
-9)
+<sup>1</sup> Der Regierungsrat ist zuständig zur Bewilligung von motor- und überregionalen radsportlichen Veranstaltungen. Die betroffenen Gemeinden sind anzuhören.
 
-9)
+###### § 2 Strassenverkehrs- und Schiffahrtsamt
 
-§ 5e
-1
-Das kantonale Tiefbauamt ist zuständig für das Anbringen und Zuständigkeit
-Kantonales
-Entfernen von Signalen und Markierungen auf Autobahnen, Auto- a) Tiefbauamt
-strassen und Kantonsstrassen.
-2 Hat das Baudepartement in Anwendung von § 5a auf anderen
-Strassen Verkehrsanordnungen verfügt, bringt das kantonale Tiefbauamt die entsprechende Signalisation an. Der Kanton trägt die
-Kosten.
-9)
-
-§ 5f
-1
-Der zuständigen Gemeindebehörde obliegt das Anbringen und b) Gemeinden
-Entfernen von Signalen und Markierungen auf Gemeindestrassen
-sowie auf Strassen von Güterkorporationen und Privatstrassen von
-kommunalem Interesse.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-3
-
-741.011
+<sup>1</sup> Das Strassenverkehrs- und Schiffahrtsamt ist zuständig für den Vollzug des Strassenverkehrsrechtes, soweit in diesem oder anderen kantonalen Erlassen nicht eine andere Behörde oder Amtsstelle für zuständig erklärt wird.
 
-Kantonale Strassenverkehrsverordnung
-2
-In der Stadt Schaffhausen sind die Gemeindebehörden im Einvernehmen mit dem kantonalen Tiefbauamt auch für das Anbringen und Entfernen von Signalen und Markierungen auf Kantonsstrassen zuständig.
+###### § 3 \* Schaffhauser Polizei
 
-9)
+<sup>1</sup> Die Schaffhauser Polizei ist zuständig für:
 
-c) Private
+- a) die Überwachung des ruhenden und rollenden Strassenverkehrs
+- b) die Überwachung der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und ‑führerinnen
+- c) die Kontrolle über die gewerbsmässige Vermietung von Motorfahrzeugen
+- d) die Kontrolle über die Beförderung gefährlicher Güter auf der Strasse (Art. 34 der Verordnung über die Beförderung gefährlicher Güter auf der Strasse)
+- e) die Anordnung von Massnahmen bei Anzeichen von Angetrunkenheit im Strassenverkehr (Art. 55 Abs. 3 SVG)
+- f) den Vollzug sämtlicher Vorschriften, für die das Bundesrecht die Polizeiorgane als zuständig erklärt
 
-§ 5g
-Wer zum Schutze seines Grundstückes ein Verbot erwirkt hat oder
-auf seinem privaten Parkplatz Dritten das Parkieren gestatten will,
-kann nach den Weisungen der zuständigen Gemeindebehörde auf
-seine Kosten die entsprechenden Signale anbringen.
-9)
+<sup>2</sup> Im Rahmen der Zusammenarbeitsvereinbarungen mit der Stadt Schaffhausen, der Gemeinde Neuhausen am Rheinfall und der Stadt Stein am Rhein sind auch die Verwaltungspolizei der Stadt Schaffhausen, die Verwaltungspolizei der Gemeinde Neuhausen am Rheinfall und die Stadtpolizei der Stadt Stein am Rhein zum Vollzug des Strassenverkehrsrechtes zuständig. \*
 
-Kosten und
-Unterhalt
+###### § 4 \* Verkehrsabteilung der Staatsanwaltschaft
 
-§ 5h
-1 Die Kosten der Signalisation trägt der Strasseneigentümer, soweit in diesem oder einem anderen kantonalen Erlass nichts anderes festgelegt ist.
-2 An den Kosten der Signalisation auf Kantonsstrassen im Eigentum der Gemeinden beteiligt sich der Kanton nach Massgabe von
-Art. 65 des Strassengesetzes.
-3 Der Strasseneigentümer hat die Signale und Markierungen zu unterhalten.
-13)
+<sup>1</sup> Die Verkehrsabteilung der Staatsanwaltschaft ist erstinstanzliche Verwaltungsbehörde für Administrativmassnahmen im Strassenverkehr.
 
-Aufsicht und
-Beratung
+<sup>2</sup> Sie ist, in Zusammenarbeit mit dem Strassenverkehrs- und Schiffahrtsamt, zuständig für die Nachschulung von fehlbaren Lenkern und Lenkerinnen (Art. 40 f. der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr [VZV]).
 
-§ 5i
-Das kantonale Tiefbauamt führt die Aufsicht über die Strassensignalisation und berät die Gemeinden in Zusammenarbeit mit der
-Schaffhauser Polizei.
-9)
+###### § 5 Gemeinden
 
-Reklamen
-a) Bewilligung
-
-4
-
-§ 5k
-1
-Das Anbringen und Ändern von Strassenreklamen bedarf einer
-Bewilligung der zuständigen Gemeindebehörde. Bei Strassenreklamen im Bereich von Kantonsstrassen unterbreitet sie das Gesuch dem kantonalen Tiefbauamt zur Stellungnahme.
-2 Ohne Bewilligung sind erlaubt:
-a) Plakate an bewilligten Anschlagstellen;
-b) unbeleuchtete Firmenanschriften bis zu einer Fläche von 0.8
-m2 , wenn die zur Gewährleistung der Verkehrssicherheit nötigen Abstände eingehalten werden.
-3 Vorbehalten bleiben die Bewilligungspflicht des Baugesetzes und
-spezielle Vorschriften der kommunalen Bauordnungen.
-
-Schaffhauser Rechtsbuch 1997
-
-Kantonale Strassenverkehrsverordnung
-
-741.011
-
-9)
-
-§ 5l
-Ausnahmen gemäss Art. 96 Abs. 8 der Signalisationsverordnung b) Ausnahmen
-bedürfen einer Bewilligung des Baudepartementes.
-
-II. Ergänzende Bestimmungen
-13)
-
-§ 6
-1 Die Bezirksärzte und -ärztinnen sind zuständig für die vertrau- Medizinische
-ensärztlichen Kontrolluntersuchungen der Fahrzeuglenker und - Abklärungen
-lenkerinnen (Art. 11a Abs. 1 VZV).
-2 Die Kontrolluntersuchungen der über 70jährigen Fahrzeuglenker
-und -lenkerinnen können auch durch die praktizierenden Ärzte und
-Ärztinnen im Kanton Schaffhausen ausgeführt werden (Art. 27
-Abs. 2 lit. a VZV).
-3 Die Kantonale Psychiatrische Klinik Breitenau oder andere durch
-das Strassenverkehrs- und Schifffahrtsamt zu bezeichnende Stellen sind zuständig für Spezialabklärungen.
-4 Das Kantonsspital ist zuständig für die Durchführung der medizinischen Untersuchungen auf Fahrunfähigkeit.
-§ 7
-1
-Die Polizei kann verkehrsbehindernd oder verkehrsgefährdend Entfernung von
-aufgestellte Fahrzeuge entfernen, sofern weder der Halter oder die Fahrzeugen
-Halterin noch der Führer oder die Führerin auffindbar sind oder sie
-der polizeilichen Aufforderung zur Entfernung nicht nachkommen.
-2
-Die Entfernung ist dem Halter oder der Halterin sobald als möglich mitzuteilen.
-3 Die Kosten für die Wegschaffung und Unterbringung sind vom
-Halter oder von der Halterin zu tragen.
-§ 8
-
-14)
-
-§ 9
-1 Der Fahrlehrer oder die Fahrlehrerin kann an der praktischen Führerprüfung
-Führerprüfung des Schülers oder der Schülerin teilnehmen.
-2 Muss die Prüfung wiederholt werden, so kann der Fahrschüler
-oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Sachverständigen abgenommen wird.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2014
-
-5
-
-741.011
-
-Kantonale Strassenverkehrsverordnung
-
-Strafbestimmung
-
-§ 10
-Wer vorsätzlich oder fahrlässig gegen Vorschriften dieser Verordnung verstösst, wird, soweit nicht eine andere Strafbestimmung
-anwendbar ist, mit Busse bis zu 1'000 Fr. bestraft.
-
-III. Schlussbestimmungen
-
-Aufhebung
-bisherigen
-Rechts
-
-Inkrafttreten
-
-§ 11
-Es werden aufgehoben:
-a) die Verordnung über den Motorfahrzeug- und Fahrradverkehr
-vom 13. Dezember 1948;
-b) § 9 der Verordnung betreffend den Vollzug des Strassengesetzes vom 18. Februar 1980 (Strassenverordnung) vom 23. De10)
-zember 1980 .
-§ 12
-1 Diese Verordnung tritt am 1. August 1992 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 11) und in die kantonale Gesetzessammlung aufzunehmen.
-Fussnoten:
-1)
-2)
-3)
-4)
-7)
-8)
-9)
-10)
-11)
-13)
-14)
-15)
-
-6
-
-SR 741.01.
-SR 741.621.
-SHR 354.211.
-SHR 354.212.
-SR 741.11.
-Aufgehoben durch RRB vom 3. Januar 1995, in Kraft getreten am 1.
-März 1995 (Amtsblatt 1995, S. 127).
-Eingefügt durch RRB vom 3. Januar 1995, in Kraft getreten am 1.
-März 1995 (Amtsblatt 1995, S. 127).
-SHR 725.101.
-Amtsblatt 1992, S. 801.
-Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten
-am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
-Aufgehoben durch RRB vom 20. Dezember 2011, in Kraft getreten
-am 1. Januar 2012 (Amtsblatt 2011, S. 1796).
-Fassung gemäss RRB vom 23. Oktober 2012, in Kraft getreten am
-1. November 2012 (Amtsblatt 2012, S. 1567).
-
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Der zuständigen Gemeindebehörde obliegt:
+
+- a) die Bewilligung zum Abstellen von Fahrzeugen ohne Kontrollschilder auf öffentlichem Grund (Art. 20 Abs. 1 der Verkehrsregelnverordnung[^2])
+- b) \* …
+- c) die Bewilligung für die intensive Verwendung von Motorfahrzeugen und Motorfahrrädern abseits öffentlicher Strassen zu Sport- und Vergnügungszwecken unter Vorbehalt von Rennveranstaltungen im Sinne von § 1
+
+# 1a Verkehrsanordnungen \*
+
+###### § 5a \* Zuständigkeit: Baudepartement
+
+<sup>1</sup> Das Baudepartement verfügt Verkehrsanordnungen (Art. 107 der Signalisationsverordnung) auf Autobahnen, Autostrassen und Kantonsstrassen, soweit die folgenden Bestimmungen keine Ausnahmen vorsehen, sowie auf Strassen von Güterkorporationen und Privatstrassen von kantonalem Interesse.
+
+<sup>2</sup> Soweit es das kantonale Interesse gebietet, kann das Baudepartement anstelle der Gemeinde die nötigen Verkehrsanordnungen auf Gemeindestrassen sowie auf Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse verfügen. Es hört den Gemeinderat und die Strasseneigentümer vorgängig an.
+
+###### § 5b \* Zuständigkeit: Gemeinden
+
+<sup>1</sup> Die zuständige Gemeindebehörde verfügt Verkehrsanordnungen auf Gemeindestrassen sowie auf Strassen von Güterkorporation und Privatstrassen von kommunalem Interesse. Sie hört die Strasseneigentümer an.
+
+<sup>2</sup> Berührt eine Verkehrsanordnung das Strassennetz einer Nachbargemeinde, ist deren Gemeinderat vorgängig anzuhören.
+
+<sup>3</sup> In der Stadt Schaffhausen verfügt die zuständige Gemeindebehörde Verkehrsanordnungen auf Kantonsstrassen im Einvernehmen mit dem Baudepartement.
+
+###### § 5c \* Verfahren
+
+<sup>1</sup> Das Verfahren richtet sich nach Art. 14 des Strassengesetzes.
+
+###### § 5d \* Ausnahmen
+
+<sup>1</sup> Wer eine Verkehrsanordnung verfügt hat, kann aus wichtigen Gründen Ausnahmen bewilligen.
+
+## 1b Signalisation und Reklamen \*
+
+###### § 5e \* Zuständigkeit: Kantonales Tiefbauamt
+
+<sup>1</sup> Das kantonale Tiefbauamt ist zuständig für das Anbringen und Entfernen von Signalen und Markierungen auf Autobahnen, Autostrassen und Kantonsstrassen.
+
+<sup>2</sup> Hat das Baudepartement in Anwendung von § 5a auf anderen Strassen Verkehrsanordnungen verfügt, bringt das kantonale Tiefbauamt die entsprechende Signalisation an. Der Kanton trägt die Kosten.
+
+###### § 5f \* Zuständigkeit: Gemeinden
+
+<sup>1</sup> Der zuständigen Gemeindebehörde obliegt das Anbringen und Entfernen von Signalen und Markierungen auf Gemeindestrassen sowie auf Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse.
+
+<sup>2</sup> In der Stadt Schaffhausen sind die Gemeindebehörden im Einvernehmen mit dem kantonalen Tiefbauamt auch für das Anbringen und Entfernen von Signalen und Markierungen auf Kantonsstrassen zuständig.
+
+###### § 5g \* Zuständigkeit: Private
+
+<sup>1</sup> Wer zum Schutze seines Grundstückes ein Verbot erwirkt hat oder auf seinem privaten Parkplatz Dritten das Parkieren gestatten will, kann nach den Weisungen der zuständigen Gemeindebehörde auf seine Kosten die entsprechenden Signale anbringen.
+
+###### § 5h \* Kosten und Unterhalt
+
+<sup>1</sup> Die Kosten der Signalisation trägt der Strasseneigentümer, soweit in diesem oder einem anderen kantonalen Erlass nichts anderes festgelegt ist.
+
+<sup>2</sup> An den Kosten der Signalisation auf Kantonsstrassen im Eigentum der Gemeinden beteiligt sich der Kanton nach Massgabe von Art. 65 des Strassengesetzes.
+
+<sup>3</sup> Der Strasseneigentümer hat die Signale und Markierungen zu unterhalten.
+
+###### § 5i \* Aufsicht und Beratung
+
+<sup>1</sup> Das kantonale Tiefbauamt führt die Aufsicht über die Strassensignalisation und berät die Gemeinden in Zusammenarbeit mit der Schaffhauser Polizei.
+
+###### § 5k \* Reklamen: Bewilligung
+
+<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen bedarf einer Bewilligung der zuständigen Gemeindebehörde. Bei Strassenreklamen im Bereich von Kantonsstrassen unterbreitet sie das Gesuch dem kantonalen Tiefbauamt zur Stellungnahme.
+
+<sup>2</sup> Ohne Bewilligung sind erlaubt:
+
+- a) Plakate an bewilligten Anschlagstellen
+- b) unbeleuchtete Firmenanschriften bis zu einer Fläche von 0.8 m², wenn die zur Gewährleistung der Verkehrssicherheit nötigen Abstände eingehalten werden
+
+<sup>3</sup> Vorbehalten bleiben die Bewilligungspflicht des Baugesetzes und spezielle Vorschriften der kommunalen Bauordnungen.
+
+###### § 5l \* Reklamen: Ausnahmen
+
+<sup>1</sup> Ausnahmen gemäss Art. 96 Abs. 8 der Signalisationsverordnung bedürfen einer Bewilligung des Baudepartementes.
+
+# 2 Ergänzende Bestimmungen
+
+###### § 6 \* Verkehrsmedizinische Untersuchungen
+
+<sup>1</sup> Ärztinnen und Ärzte, die verkehrsmedizinische Untersuchungen nach Stufe 1 durchführen wollen, müssen die zur Anerkennung erforderliche Bestätigung gemäss Art. 5b Abs. 1 lit. b VZV sowie die zur Verlängerung der Anerkennung erforderliche Bestätigung gemäss Art. 5f Abs. 1 lit. a VZV elektronisch erbringen, sofern ein dafür vorgesehenes System zur Verfügung steht (Art. 5d Abs. 2 und Art. 5f Abs. 2 VZV).
+
+###### § 7 Entfernung von Fahrzeugen
+
+<sup>1</sup> Die Polizei kann verkehrsbehindernd oder verkehrsgefährdend aufgestellte Fahrzeuge entfernen, sofern weder der Halter oder die Halterin noch der Führer oder die Führerin auffindbar sind oder sie der polizeilichen Aufforderung zur Entfernung nicht nachkommen.
+
+<sup>2</sup> Die Entfernung ist dem Halter oder der Halterin sobald als möglich mitzuteilen.
+
+<sup>3</sup> Die Kosten für die Wegschaffung und Unterbringung sind vom Halter oder von der Halterin zu tragen.
+
+###### § 8 \* …
+
+###### § 9 Führerprüfung
+
+<sup>1</sup> Der Fahrlehrer oder die Fahrlehrerin kann an der praktischen Führerprüfung des Schülers oder der Schülerin teilnehmen.
+
+<sup>2</sup> Muss die Prüfung wiederholt werden, so kann der Fahrschüler oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Sachverständigen abgenommen wird.
+
+###### § 10 Strafbestimmung
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen Vorschriften dieser Verordnung verstösst, wird, soweit nicht eine andere Strafbestimmung anwendbar ist, mit Busse bis zu Fr. 1'000.00 bestraft.
+
+# 3 Schlussbestimmungen
+
+###### § 11 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 13. Dezember 1948
+- b) § 9 der Verordnung betreffend den Vollzug des Strassengesetzes vom 18. Februar 1980 (Strassenverordnung) vom 23. Dezember 1980[^3]
+
+###### § 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 1992 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 1992, S. 801
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.07.1992 | 01.08.1992 | Erlass | Erstfassung | Abl. 1992, S. 801 |
+| 03.01.1995 | 01.03.1995 | § 5 Abs. 1, b) | aufgehoben | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | Titel 1a | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5a | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5b | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5c | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5d | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | Titel 1b | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5e | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5f | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5g | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5h | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5i | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5k | eingefügt | Abl. 1995, S. 127 |
+| 03.01.1995 | 01.03.1995 | § 5l | eingefügt | Abl. 1995, S. 127 |
+| 21.12.2010 | 01.01.2011 | § 3 | totalrevidiert | Abl. 2010, S. 1881 |
+| 21.12.2010 | 01.01.2011 | § 4 | totalrevidiert | Abl. 2010, S. 1881 |
+| 21.12.2010 | 01.01.2011 | § 5i | totalrevidiert | Abl. 2010, S. 1881 |
+| 20.12.2011 | 01.01.2012 | § 8 | aufgehoben | Abl. 2011, S. 1796 |
+| 23.10.2012 | 01.11.2012 | § 3 Abs. 2 | geändert | Abl. 2012, S. 1567 |
+| 12.07.2016 | 01.07.2016 | § 6 | totalrevidiert | Abl. 2016, S. 1101 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.07.1992 | 01.08.1992 | Erstfassung | Abl. 1992, S. 801 |
+| § 3 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 3 Abs. 2 | 23.10.2012 | 01.11.2012 | geändert | Abl. 2012, S. 1567 |
+| § 4 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 5 Abs. 1, b) | 03.01.1995 | 01.03.1995 | aufgehoben | Abl. 1995, S. 127 |
+| Titel 1a | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5a | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5b | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5c | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5d | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| Titel 1b | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5e | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5f | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5g | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5h | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5i | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5i | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 5k | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5l | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 6 | 12.07.2016 | 01.07.2016 | totalrevidiert | Abl. 2016, S. 1101 |
+| § 8 | 20.12.2011 | 01.01.2012 | aufgehoben | Abl. 2011, S. 1796 |
+
+[^1]: SR 741.01.
+[^2]: SR 741.11.
+[^3]: SHR 725.101.
+[^4]: Amtsblatt 1992, S. 801.
