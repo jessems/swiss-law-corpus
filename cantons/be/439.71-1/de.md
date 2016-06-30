@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.71-1"
 title: "Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung der interkantonalen Literaturkommission"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/134322/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/242525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24050"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 439.71-1
 
-Vereinbarung zwischen den Kantonen Bern und Jura über die Einrichtung
-der interkantonalen Literaturkommission (ILK)
-vom 17.12.2008 (Stand 01.01.2009)
+Vereinbarung zwischen den Kantonen Bern und Jura über die
+Einrichtung der interkantonalen Literaturkommission (ILK)
+vom 17.12.2008 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Bern und der Staatsrat des Kantons Jura,
 gestützt auf die Resolution Nr. 55 «Gemeinsame Kulturförderung» der Interjurassischen Versammlung (IJV) vom 20. Dezember 2001 sowie auf die Schlussfolgerungen des sogenannten Ruedin-Berichts vom 26. März 2003 («Rapport
@@ -66,9 +66,10 @@ Förderung mittels verschiedenster Massnahmen, wie zum Beispiel der
 Art. 4
 Zusammensetzung, Sekretariat
 1
-Die interkantonale Literaturkommission besteht aus fünf Mitgliedern, von denen zwei durch den Regierungsrat des Kantons Bern, zwei durch den Staatsrat
-des Kantons Jura und eines abwechslungsweise durch die bernische Kantonsregierung und dann durch die jurassische Kantonsregierung ernannt werden.
-Die Kommission konstituiert sich im Übrigen selbst.
+Die interkantonale Literaturkommission besteht aus sieben Mitgliedern, von
+denen drei durch den Regierungsrat des Kantons Bern, drei durch den Staatsrat des Kantons Jura und eines abwechslungsweise durch die bernische
+Kantonsregierung und dann durch die jurassische Kantonsregierung ernannt
+werden. Die Kommission konstituiert sich im Übrigen selbst. *
 2
 
 Die Kulturbeauftragten der beiden Kantonsverwaltungen nehmen gemeinsam
@@ -128,10 +129,10 @@ Inkrafttreten
 1
 Diese Vereinbarung tritt am 1. Januar 2009 in Kraft.
 
-Delsberg,
+Delsberg, 16. Dezember 2008
 Im Namen der Regierung des Kantons Jura
-Die Präsidentin:
-Der Staatsschreiber:
+Die Präsidentin: Baume-Schneider
+Der Staatsschreiber: Jacquod
 Bern, 17. Dezember 2008
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
@@ -144,18 +145,23 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 17.12.2008
+18.05.2016
 
 Inkrafttreten
 01.01.2009
+01.07.2016
 
 Element
 Erlass
+Art. 4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 09-9
+16-038
 
 5
 
@@ -164,15 +170,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
 
 Beschluss
 17.12.2008
+18.05.2016
 
 Inkrafttreten
 01.01.2009
+01.07.2016
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 09-9
+16-038
