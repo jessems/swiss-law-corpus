@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.321"
 title: "Weisung über die Leistung des Amtsgelübdes"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/75010/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/245968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14909"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 126.321
 Weisung über die Leistung des
 Amtsgelübdes
-Vom 19. April 2005 (Stand 1. August 2011)
+Vom 19. April 2005 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 62 der Kantonsverfassung vom 8. Juni 1986 1)
+gestützt auf Artikel 62 der Kantonsverfassung vom 8. Juni 19861)
 beschliesst:
 § 1
 1
@@ -56,6 +56,7 @@ Stellvertreter oder Stellvertreterin des Staatsschreibers oder
 der Staatsschreiberin;
 9.
 Chef oder Chefin der Finanzkontrolle;
+10.* Beauftragte oder Beauftragter für Information und Datenschutz.
 c)
 Vor dem Präsidenten oder der Präsidentin des Obergerichtes
 1.
@@ -68,8 +69,6 @@ Ersatzmitglieder des Versicherungsgerichtes;
 Präsident oder Präsidentin der Schätzungskommission;
 5.
 Präsidenten oder Präsidentinnen der Amtsgerichte;
-6.
-Leitender Haftrichter oder leitende Haftrichterin;
 1)
 
 BGS 111.1.
@@ -87,6 +86,8 @@ g)
 h)
 i)*
 
+6.
+Leitender Haftrichter oder leitende Haftrichterin;
 7.
 Haftrichter-Stellvertreter oder Haftrichter-Stellvertreterin.
 Vor dem Präsidenten oder der Präsidentin des Schiedsgerichtes in
@@ -125,7 +126,7 @@ Ersatzmitglieder, welche vor ihnen das Amtsgelübde abzulegen haben.
 § 4
 1
 Die Präsidenten oder Präsidentinnen der Gerichte orientieren die Gerichtsverwaltungskommission über Amtsgelübde, die sie zu Beginn oder
-während einer Amtsperiode abgenommen haben. Die Gerichtsverwaltungskommission erstattet Meldung an das Ratssekretariat.
+während einer Amtsperiode abgenommen haben.*
 § 5
 1
 Beamte oder Beamtinnen, die zur Leistung des Amtsgelübdes eingeladen
@@ -135,7 +136,7 @@ werden, haben Anspruch auf die Vergütung der Reisespesen nach Art.
 1
 Diese Weisung tritt am 1. August 2005 in Kraft.
 2
-Die Weisung über die Leistung des Amtsgelübdes vom 1. Mai 2001 2) ist
+Die Weisung über die Leistung des Amtsgelübdes vom 1. Mai 20012) ist
 aufgehoben.
 Publiziert im Amtsblatt vom 19. April 2005.
 1)
@@ -151,22 +152,37 @@ GS 96, 157 (BGS 126.321).
 Beschluss
 13.05.2011
 13.05.2011
+31.05.2016
 
 Inkrafttreten
 01.08.2011
 01.08.2011
+01.07.2016
+
+31.05.2016
+
+01.07.2016
 
 Element
 § 1 Abs. 1
 § 2 Abs. 1, i)
+§ 2 Abs. 1, b),
+10.
+§ 4 Abs. 1
 
 Änderung
 geändert
 aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 2011,22
 GS 2011,22
+GS 2016, 19
+
+geändert
+
+GS 2016, 19
 
 3
 
@@ -174,22 +190,37 @@ GS 2011,22
 * Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1
+§ 2 Abs. 1, b),
+10.
 § 2 Abs. 1, i)
+§ 4 Abs. 1
 
 4
 
 Beschluss
 13.05.2011
-13.05.2011
+31.05.2016
 
 Inkrafttreten
 01.08.2011
-01.08.2011
+01.07.2016
 
 Änderung
 geändert
-aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 2011,22
+GS 2016, 19
+
+13.05.2011
+31.05.2016
+
+01.08.2011
+01.07.2016
+
+aufgehoben
+geändert
+
 GS 2011,22
+GS 2016, 19
