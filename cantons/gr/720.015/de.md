@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/43130/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/43131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zur Steuergesetzgebung
 (ABzStG)
-Vom 27. November 2007 (Stand 1. Januar 2016)
+Vom 27. November 2007 (Stand 1. Juli 2016)
 
 Gestützt auf Art. 182 Abs. 4 des Bundesgesetzes über die direkte Bundessteuer vom
 14. Dezember 1990 (DBG)1) sowie Art. 72 Abs. 3 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember
@@ -719,7 +719,7 @@ StG) *
 1
 Die Gebühr für die zweite Mahnung beträgt 30 Franken.
 2
-Die Betreibungsgebühr beträgt 50 Franken.
+Die Betreibungsgebühr beträgt 100 Franken. *
 Art. 51
 5. Nullveranlagung (Art. 156a StG) *
 1
@@ -1285,6 +1285,7 @@ Beschluss
 15.02.2016
 15.02.2016
 15.02.2016
+15.02.2016
 
 24
 
@@ -1308,6 +1309,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1341,6 +1343,7 @@ Art. 45a
 Art. 46a
 Art. 48a Abs. 1
 Art. 48a Abs. 2
+Art. 50 Abs. 2
 Art. 53 Abs. 1, c)
 Art. 53 Abs. 1, d)
 Art. 54 Abs. 2
@@ -1375,6 +1378,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1389,6 +1393,7 @@ eingefügt
 
 AGS Fundstelle
 2014-019
+2016-002
 2016-002
 2016-002
 2016-002
@@ -1700,6 +1705,7 @@ AGS Fundstelle
 720.015
 Element
 Art. 50
+Art. 50 Abs. 2
 Art. 51
 Art. 51 Abs. 1
 Art. 52
@@ -1735,6 +1741,7 @@ Anhang 2
 
 Beschluss
 18.12.2012
+15.02.2016
 18.12.2012
 22.12.2009
 15.10.2013
@@ -1768,6 +1775,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.07.2016
 01.01.2013
 01.01.2010
 01.01.2014
@@ -1801,6 +1809,7 @@ Inkrafttreten
 
 Änderung
 Titel geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
@@ -1833,6 +1842,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2016-002
 2016-002
 2016-002
 2016-002
