@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE)"
 short: "OITE-UE"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Stati membri
 dell’UE, Islanda e Norvegia
 (OITE-UE)
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 1° luglio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6 capoverso 3, 7 capoverso 1, 9, 14 capoverso 1, 15a capoverso 2
@@ -574,22 +574,23 @@ te all’obbligo di dichiarazione.
 2 Devono provvedere affinché gli animali siano curati durante la loro permanenza
 
 all’aeroporto.
-3 ...16
 
 15
-16
 
 8
 
 RS 817.190
-Entra in vigore il 1° lug. 2016.
 
 Importazione, transito ed esportazione di animali e prodotti animali
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
 
-Art. 23
-
 916.443.11
+
+3 Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per
+
+analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla
+protezione degli animali, in particolare gli articoli 101–102 OPAn16.
+Art. 23
 
 Obblighi degli esercenti di aeroporti
 
@@ -621,6 +622,8 @@ partite trasportate per via terrestre attraverso il territorio d’importazione.
 
 3 Si applicano per analogia le seguenti disposizioni:
 
+16
+
 a.
 
 articoli 5 e 6 capoversi 1 e 3 (condizioni di importazione e documenti di accompagnamento);
@@ -649,6 +652,14 @@ g.
 
 articoli 21–23 (obblighi delle persone interessate).
 
+RS 455.1
+
+9
+
+916.443.11
+
+Produzione agricola
+
 Sezione 4: Esportazione
 Art. 25
 
@@ -665,11 +676,6 @@ accompagnamento);
 b.
 
 articoli 10–13 (documenti di accompagnamento);
-9
-
-916.443.11
-
-Produzione agricola
 
 c.
 
@@ -718,6 +724,11 @@ OESA, eccettuati i prodotti di cui all’articolo 39 capoverso 3 OESA.
 
 2 L’USAV rilascia l’autorizzazione se:
 
+17
+18
+
+10
+
 a.
 
 allʼesportazione non si oppongono motivi di polizia sanitaria;
@@ -726,6 +737,14 @@ b.
 
 l’azienda esportatrice garantisce il rispetto delle condizioni dʼimportazione
 del Paese di destinazione;
+
+RS 916.441.22
+Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
+916.443.11
 
 c.
 
@@ -739,21 +758,7 @@ il Paese di destinazione ha approvato l’importazione dei sottoprodotti di orig
 3 Prima di rilasciare l’autorizzazione, l’USAV sottopone la domanda di esportazione
 
 al veterinario cantonale competente per lo stabilimento di eliminazione che si occuperebbe dell’eliminazione secondo il capoverso 2 lettera c.
-
-17
-18
-
-10
-
-RS 916.441.22
-Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
 Art. 28
-
-916.443.11
 
 Documenti di accompagnamento per sottoprodotti di origine animale
 
@@ -794,6 +799,21 @@ Registrazione in TRACES
 certificati sanitari mediante TRACES in base alle condizioni armonizzate dell’UE
 relative al traffico intracomunitario, le seguenti persone fisiche o giuridiche devono
 farsi preventivamente registrare in TRACES:
+
+19
+20
+21
+
+Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+RS 916.441.22
+Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+
+11
+
+916.443.11
+
+Produzione agricola
+
 a.
 
 le aziende di provenienza degli animali e dei prodotti animali destinati
@@ -816,20 +836,7 @@ proprietà di «esportatore» rispettivamente di «impresa di spedizione».
 
 3 Per la registrazione e l’accesso a TRACES si applica l’articolo 8 capoversi 3–6.
 
-19
-20
-21
-
-Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-RS 916.441.22
-Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-
-11
-
-916.443.11
 Art. 32
-
-Produzione agricola
 
 Responsabilità per le partite e i documenti
 
@@ -862,6 +869,8 @@ Sorveglianza veterinaria ufficiale
 
 1 Si effettua una sorveglianza veterinaria ufficiale basata sui rischi per:
 
+12
+
 a.
 
 animali ad unghia fessa importati;
@@ -874,7 +883,12 @@ c.
 
 api mellifere europee e bombi importati;
 
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
 d.
+
+916.443.11
 
 i suini per cui sono stati impiegati sperma, ovuli ed embrioni provenienti
 dall’estero.
@@ -893,13 +907,6 @@ illegali
 1 Se l’AFD constata che vi sono animali o prodotti animali che non soddisfano le
 
 condizioni di importazione, transito o esportazione, lo comunica all’autorità competente del Cantone sul cui territorio è avvenuto il controllo.
-12
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
-916.443.11
-
 2 L’AFD
 
 fornisce, su richiesta, all’autorità cantonale competente informazioni
@@ -951,6 +958,12 @@ f.
 
 gli ispettori cantonali delle derrate alimentari designati dai chimici cantonali.
 
+13
+
+916.443.11
+
+Produzione agricola
+
 2 La registrazione e il trattamento dei dati in relazione alla registrazione sono effet-
 
 tuate dall’USAV.
@@ -971,12 +984,6 @@ Formazione
 
 accedere a TRACES occorre dimostrare di aver seguito un corso base
 TRACES.
-
-13
-
-916.443.11
-
-Produzione agricola
 
 2 Le autorità e le persone registrate devono frequentare periodicamente i corsi di
 
@@ -1014,7 +1021,15 @@ Art. 43
 Tasse e costi
 
 La totalità delle le tasse e dci costi legati all’importazione, al transito e all’esportazione è a carico del richiedente.
+
+14
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
 Art. 44
+
+916.443.11
 
 Tasse dell’USAV
 
@@ -1026,17 +1041,6 @@ Riscossione delle tasse da parte dei Cantoni
 
 I Cantoni possono riscuotere tasse conformemente al diritto cantonale per i servizi, i
 controlli e le misure in relazione all’esecuzione della presente ordinanza.
-
-22
-
-14
-
-RS 916.472
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
-916.443.11
 
 Sezione 9: Disposizioni procedurali
 Art. 46
@@ -1085,15 +1089,12 @@ promuovere un’azione penale.
 
 notifica ed esegue i decreti penali e le decisioni penali per infrazioni che sono state
 oggetto di un’inchiesta da parte di quest’ultima.
-3 In caso di esportazione illegale l’autorità cantonale competente per il perseguimen-
-
-to penale promuove un’azione penale.
-4 È fatto salvo l’articolo 31 LDerr.
-
+22
 23
 24
 25
 
+RS 916.472
 RS 172.021
 RS 631.0
 RS 641.20
@@ -1103,6 +1104,11 @@ RS 641.20
 916.443.11
 
 Produzione agricola
+
+3 In caso di esportazione illegale l’autorità cantonale competente per il perseguimen-
+
+to penale promuove un’azione penale.
+4 È fatto salvo l’articolo 31 LDerr.
 
 Sezione 10: Disposizioni finali
 Art. 49
