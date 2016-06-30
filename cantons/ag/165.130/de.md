@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.130"
 title: "Dekret über die Löhne des kantonalen Personals"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3031/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/3033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/954"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Löhne des kantonalen Personals (Lohndekret)
-Vom 30. November 1999 (Stand 1. Januar 2013)
+Vom 30. November 1999 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -215,8 +215,12 @@ Mitarbeiterinnen und Mitarbeiter erhalten bei genügenden Leistungen nach 15 und
 jeweils 5 weiteren Dienstjahren ein Dienstaltersgeschenk. Dieses entspricht nach 15
 und 30 Dienstjahren 4 Wochen und in den übrigen Fällen 2 Wochen bezahlten Ur laub. *
 2
-Die Dienstaltersgeschenke können auf Wunsch der Mitarbeiterin oder des Mitarbeiters ganz oder teilweise in Form eines entsprechenden Anteils am Monatslohn bezogen werden. 4 Wochen bezahlter Urlaub entsprechen einem ganzen Monatslohn
-(ohne Kinder- und Ausbildungszulagen). *
+…*
+2bis
+Bei Mitarbeiterinnen und Mitarbeitern, deren Lohn sich aufgrund stundenweiser
+Beschäftigung auf der Basis der effektiv geleisteten Stunden berechnet (§ 3 Abs. 3),
+wird das Dienstaltersgeschenk ausbezahlt. Dabei entsprechen 4 Wochen bezahlter
+Urlaub einem Zwölftel des Lohns der letzten 12 Monate (ohne Kinder- und Ausbildungszulagen). *
 § 14
 Arbeitsmarktzulage
 1
@@ -235,13 +239,7 @@ wird eine Zulage von maximal 5 % des eigenen Positionslohns gewährt. *
 5
 
 165.130
-§ 15a * Mobilitätsbeitrag
-1
-Mitarbeiterinnen und Mitarbeiter, welche ihren Arbeitsweg ganz oder teilweise
-ohne privates Motorfahrzeug zurücklegen, können einen Mobilitätsbeitrag erhalten.
-2
-Der Regierungsrat regelt Voraussetzungen, Höhe und nähere Ausgestaltung dieses
-Beitrags.
+§ 15a * …
 § 16
 Einmalige Prämien
 1
@@ -277,18 +275,16 @@ Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem
 Ersatzdienst
 1
 Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst, zu welchem die Mitarbeiterinnen und Mitarbeiter auf Grund ihrer Einteilung und ihres Grades verpflichtet sind, wird der Lohn ausbezahlt.
-
-6
-
-165.130
 2
-
 Mitarbeiterinnen und Mitarbeiter, welche die Rekrutenschule oder einen vergleichbaren Dienst absolviert haben und aus beruflichen Gründen, für welche der Kanton
 einzustehen hat, anschliessend keinen Dienst mehr leisten können, haben Anspruch
 auf Rückerstattung des von ihnen bezahlten Wehrpflichtersatzes.
 3
 Lohnausfallentschädigungen für Dienstleistungen, während denen der Lohn durch
 den Kanton bezahlt wurde, fallen an den Kanton.
+6
+
+165.130
 § 19
 Lohnzahlung bei Schwangerschaft und Mutterschaft
 1
@@ -315,21 +311,14 @@ Urlaub kann an Auflagen und Bedingungen geknüpft werden.
 § 21
 Leistungen im Todesfall
 1
-Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der Lohn bis zum Ende des 6.
-Monats, der dem Sterbemonat folgt, weiter ausgerichtet.
+Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der Lohn bis zum Ende des
+6. Monats, der dem Sterbemonat folgt, weiter ausgerichtet.
 2
 Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin
 oder der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder
 der überlebende eingetragene Partner, in zweiter Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen der Personalvorsorgeeinrichtung, bei der die verstorbene
 Person vor ihrem Ableben versichert war. *
 
-1)
-
-SR 834.1
-
-7
-
-165.130
 6. Besondere Personalgruppen
 § 22
 Personalgruppen mit Grundlohn *
@@ -338,6 +327,13 @@ Für die folgenden Personalgruppen wird an Stelle des Positions- und Leistungsan
 a)
 die vom Volk oder vom Grossen Rat gewählten Richterinnen und Richter;
 b) * …
+1)
+
+SR 834.1
+
+7
+
+165.130
 c) * …
 d) * …
 e)
@@ -375,13 +371,6 @@ höher als die Entwicklung der Lohnsumme nach § 11.
 Soweit in anderen Erlassen Verweisungen auf das bisherige Dekret über das
 Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) 1) vorgesehen sind, gelten die Bestimmungen des vorliegenden Dekrets sinngemäss.
 
-1)
-
-8
-
-AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
-
-165.130
 8. Lohnadministration
 § 25
 Auszahlung des Lohnes
@@ -390,6 +379,13 @@ Der Lohn wird am Ende eines jeden Monats ausgerichtet.
 2
 Der 13. Teil des Jahreslohnes wird Ende Jahr als 13. Monatslohn ausbezahlt. Bei
 Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem Urlaub erfolgt die Auszahlung anteilmässig.
+1)
+
+8
+
+AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
+
+165.130
 § 26
 Abzüge; Lohnrückbehalt
 1
@@ -427,9 +423,6 @@ ganze Prämie bezahlen.
 
 …
 
-9
-
-165.130
 10. Änderung von Erlassen
 § 32
 Änderung des Lehrerbesoldungsdekrets I
@@ -437,7 +430,13 @@ ganze Prämie bezahlen.
 Das Dekret über das Dienstverhältnis und die Besoldung der Lehrer an öffentlichen
 Schulen (Lehrerbesoldungsdekret I) vom 24. November 1971 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+1)
 
+AGS Bd. 7 S. 743; aufgehoben (AGS 2004 S. 208)
+
+9
+
+165.130
 11. Schluss- und Übergangsbestimmungen
 § 33
 Publikation und Inkrafttreten
@@ -447,10 +446,10 @@ Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 § 34
 Aufhebung und Weitergeltung bisherigen Rechts
 1
-Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) aufgehoben.
+Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) aufgehoben.
 2
 Auf den 1. Mai 2000 werden § 30 des Dekrets über das Dienstverhältnis und die
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 3) sowie
+Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) sowie
 sämtliche Bestimmungen in kantonalen Besoldungserlassen, welche die Ausrichtung
 einer ordentlichen Dienstalterszulage vorsehen, unter Vorbehalt von § 32 aufgehoben.
 3
@@ -458,26 +457,35 @@ Auf den 1. April 2001 werden aufgehoben:
 a)
 die §§ 18, 19, 21–26, 28, 29, 31–33, 35–39, 41 und 42 sowie die Anhänge 1–3
 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten
-(Besoldungsdekret) vom 24. November 1971 4);
+(Besoldungsdekret) vom 24. November 1971 3);
 b)
 das Dekret über Kinderzulagen an das Staatspersonal und die Lehrerschaft
-vom 17. Januar 1989 5);
+vom 17. Januar 1989 4);
 c)
-das Dekret über die Besoldung des Polizeikorps vom 24. November 1971 6).
-
+das Dekret über die Besoldung des Polizeikorps vom 24. November 1971 5).
+4
+Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis und die
+Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 6) aufgehoben.
+5
+Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 7) aufgehoben.
+§ 35 *
 1)
+
 2)
 
 3)
 
 4)
-
 5)
+
 6)
+
+7)
 
 10
 
-AGS Bd. 7 S. 743; aufgehoben (AGS 2004 S. 208)
+…
+
 AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
 153, 459; 1995 S. 215; 1997 S. 71, 297
 AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
@@ -487,18 +495,12 @@ AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd.
 AGS Bd. 13 S. 7; Bd. 14 S. 13, 719; 1997 S. 74
 AGS Bd. 7 S. 759; Bd. 9 S. 651; Bd. 11 S. 179; Bd. 12 S. 133; Bd. 13 S. 365; Bd. 14 S. 14,
 459; 1995 S. 215
+AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
+153, 459; 1995 S. 215; 1997 S. 71, 297
+AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
+153, 459; 1995 S. 215; 1997 S. 71, 297
 
 165.130
-4
-
-Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis und die
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) aufgehoben.
-5
-Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) aufgehoben.
-§ 35 *
-
-…
-
 § 36
 Vollzug
 1
@@ -510,15 +512,6 @@ Präsident des Grossen Rates
 GLOOR
 Staatsschreiber
 i.V. MEIER
-
-1)
-
-2)
-
-AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
-153, 459; 1995 S. 215; 1997 S. 71, 297
-AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
-153, 459; 1995 S. 215; 1997 S. 71, 297
 
 11
 
@@ -577,6 +570,9 @@ Beschluss
 06.12.2011
 06.12.2011
 05.06.2012
+05.01.2016
+05.01.2016
+05.01.2016
 
 12
 
@@ -632,6 +628,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.09.2012
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 § 14 Abs. 1
@@ -685,6 +684,9 @@ Titel 9.
 § 9 Abs. 3
 § 22 Abs. 2
 Anhang II
+§ 13 Abs. 2
+§ 13 Abs. 2bis
+§ 15a
 
 Änderung
 geändert
@@ -738,6 +740,9 @@ geändert
 geändert
 geändert
 Inhalt geändert
+aufgehoben
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2001 S. 77
@@ -791,6 +796,9 @@ AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/6-5
 AGS 2012/5-5
+AGS 2016/2-10
+AGS 2016/2-10
+AGS 2016/2-11
 
 165.130
 
@@ -822,8 +830,11 @@ Element
 § 12 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 2bis
 § 14 Abs. 1
 § 15 Abs. 2
+§ 15a
 § 15a
 § 17
 § 17 Abs. 1
@@ -875,9 +886,12 @@ Beschluss
 23.09.2008
 01.06.2010
 01.06.2010
+05.01.2016
+05.01.2016
 20.03.2001
 01.06.2010
 01.06.2010
+05.01.2016
 23.09.2008
 23.09.2008
 23.09.2008
@@ -928,9 +942,12 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2011
+01.07.2016
+01.07.2016
 01.04.2001
 01.01.2011
 01.01.2011
+01.07.2016
 01.07.2009
 01.07.2009
 01.07.2009
@@ -981,9 +998,12 @@ Titel geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
 Titel geändert
 geändert
 eingefügt
@@ -1034,9 +1054,12 @@ AGS 2008 S. 494
 AGS 2008 S. 494
 AGS 2010/5-9
 AGS 2010/5-9
+AGS 2016/2-10
+AGS 2016/2-10
 AGS 2001 S. 77
 AGS 2010/5-9
 AGS 2010/5-9
+AGS 2016/2-11
 AGS 2008 S. 494
 AGS 2008 S. 494
 AGS 2008 S. 494
