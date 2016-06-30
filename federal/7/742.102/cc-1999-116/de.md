@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Gebührenverordnung vom 25. November 1998 für den öffentlichen Verkehr (GebV-öV)"
 short: "GebV-öV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20130701-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundesamtes für Verkehr
 742.102
 
 (Gebührenverordnung BAV, GebV-BAV)1
-vom 25. November 1998 (Stand am 1. Juli 2013)
+vom 25. November 1998 (Stand am 1. Juli 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 63 Absatz 2 des Personenbeförderungsgesetzes
@@ -152,12 +152,14 @@ d.18 jährliche Aufsichtsabgabe: die jährlich erhobene pauschale Abgabe für te
 und sicherheitsrelevantem Personal der konzessionierten Eisenbahn- und
 Schifffahrtsunternehmungen sowie für die Überprüfung der Betriebsvorschriften der Eisenbahnunternehmungen, für Audits bei Transportunternehmungen sowie für Auskünfte;
 e.19 Regalabgabe: die Abgabe für das mit der Konzession bzw. Bewilligung erteilte oder erneuerte Recht zur regelmässigen und gewerbsmässigen Personenbeförderung.
+Art. 520
 
 15
 16
 17
 18
 19
+20
 
 Aufgehoben durch Ziff. I der V vom 16. März 2001, mit Wirkung seit 1. April 2001
 (AS 2001 1081).
@@ -169,15 +171,15 @@ Eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 1081). Fassung gemäs
 der V vom 28. Febr. 2007, in Kraft seit 15. März 2007 (AS 2007 617).
 Eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 1081). Fassung gemäss Ziff. I
 der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4509).
+Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
+(AS 2007 617).
 
 3
 
 742.102
+Art. 6
 
 Eisenbahnen
-
-Art. 520
-Art. 6
 
 Gebühren- und Abgabenbemessung21
 
@@ -212,8 +214,10 @@ Ermässigung und Erlass von Gebühren und Abgaben26
 1 Das Bundesamt für Verkehr (BAV) kann die Gebühren und die Abgaben herabset-
 
 zen oder erlassen, wenn wichtige Gründe vorliegen oder der Arbeitsaufwand geringfügig ist.27
+2 Veranlasst der Bund die Erteilung, Änderung oder Übertragung einer Konzession
 
-20
+und hat er daran ein wesentliches Interesse, so kann er die Gebühren und die Abgaben teilweise oder ganz erlassen.28
+
 21
 22
 23
@@ -221,11 +225,10 @@ zen oder erlassen, wenn wichtige Gründe vorliegen oder der Arbeitsaufwand gerin
 25
 26
 27
+28
 
 4
 
-Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
-(AS 2007 617).
 Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
@@ -240,14 +243,13 @@ Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
 (AS 2011 4509).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
 
 Gebührenverordnung BAV
 
 742.102
 
-2 Veranlasst der Bund die Erteilung, Änderung oder Übertragung einer Konzession
-
-und hat er daran ein wesentliches Interesse, so kann er die Gebühren und die Abgaben teilweise oder ganz erlassen.28
 3 Für die Genehmigung kantonaler Erlasse, die Gewährung finanzieller Leistungen
 
 sowie die Behandlung von Personalangelegenheiten von Bundesbediensteten werden
@@ -283,13 +285,6 @@ Rückerstattung von Gebühren und Abgaben
 
 1 Die Vorschüsse für Gebühren und Abgaben werden zurückerstattet:
 
-28
-29
-30
-31
-32
-33
-
 a.
 
 in der Höhe des Betrages, um den sie den Aufwand des BAV33 übersteigen,
@@ -301,8 +296,21 @@ b.
 in der Höhe des Betrages, um den sie die festgesetzte Gebühr und Abgabe
 übersteigen;
 
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
+c.
+
+ganz, wenn dem Gesuch nicht entsprochen wird, weil der Bund den Bau und
+Betrieb übernimmt.
+
+2 Wird auf die Konzession bzw. auf die Bewilligung mindestens ein Jahr vor Ablauf
+
+der Geltungsdauer verzichtet, so wird auf Gesuch hin die Regalabgabe angemessen
+zurückerstattet.
+29
+30
+31
+32
+33
+
 Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
 (AS 2001 1081).
 Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
@@ -317,17 +325,9 @@ Ausdruck gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
 5
 
 742.102
-c.
 
 Eisenbahnen
 
-ganz, wenn dem Gesuch nicht entsprochen wird, weil der Bund den Bau und
-Betrieb übernimmt.
-
-2 Wird auf die Konzession bzw. auf die Bewilligung mindestens ein Jahr vor Ablauf
-
-der Geltungsdauer verzichtet, so wird auf Gesuch hin die Regalabgabe angemessen
-zurückerstattet.
 3 Wird die Konzession bzw. die Bewilligung wegen eines Verstosses gegen ihre
 
 Bestimmungen oder gesetzlichen Pflichten widerrufen bzw. entzogen, so werden
@@ -364,28 +364,6 @@ Verjährung
 
 Abgabenforderung beim Pflichtigen geltend gemacht wird.
 
-34
-35
-
-36
-37
-
-6
-
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Aufgehoben durch Ziff. II 66 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-
-Gebührenverordnung BAV
-
-742.102
-
 2. Abschnitt: Konzessionen, Bewilligungen und Regalabgaben38
 Art. 17
 
@@ -394,6 +372,15 @@ Einheitskonzession, Seilbahnkonzession und
 Personenbeförderungskonzession mit Trolleybusbetrieb
 
 1 Die Grundgebühr beträgt für:
+
+34
+35
+
+36
+37
+38
+
+6
 
 Franken
 
@@ -408,6 +395,22 @@ b.
 Erneuerung oder Änderung der Konzession
 
 2000
+
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Aufgehoben durch Ziff. II 66 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+
+Gebührenverordnung BAV
+
+742.102
 
 c.
 
@@ -447,10 +450,8 @@ Erneuerung oder Änderung der Konzession oder Bewilligung
 
 c.
 
-Erneuerung oder Änderung der Konzession oder Bewilligung
+Erneuerung oder Änderung der Konzession oder Bewilligung 500
 bei geringfügigem Aufwand
-
-500
 
 d.
 
@@ -486,33 +487,20 @@ Verzicht auf eine Bewilligung
 
 Fällen mit ausserordentlichem Verwaltungsaufwand kann die Gebühr nach
 Zeitaufwand berechnet werden.
-
-38
-39
-40
-41
-
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-
-7
-
-742.102
 Art. 1942
-
-Eisenbahnen
 
 Regalabgaben
 
 1 Die Regalabgabe wird erhoben bei Erteilung und Erneuerung der Konzession oder
 
 Bewilligung. Sie beträgt je Geltungsjahr der Konzession oder Bewilligung:
+
+39
+40
+41
+42
+43
+
 a.
 
 für Seilbahnen 20 Franken je 100 Personen Förderleistung der Anlage in einer Stunde und Richtung;
@@ -530,6 +518,22 @@ d.
 
 für den Flughafentransfer nach Artikel 6 Buchstabe e der Verordnung vom
 4. November 200943 über die Personenbeförderung pauschal 100 Franken.
+
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+SR 745.11
+
+7
+
+742.102
+
+Eisenbahnen
 
 2 Keine Regalabgabe wird erhoben bei Erteilung und Erneuerung der Konzession
 
@@ -562,28 +566,7 @@ nach der Eisenbahn-Netzzugangsverordnung vom 25. November 199846 beträgt
 Aufwand wird die Gebühr nach Zeitaufwand berechnet.
 3 Die Gebühr für den Widerruf wird nach Zeitaufwand berechnet.
 
-42
-43
-44
-45
-46
-
-8
-
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-SR 745.11
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-SR 742.122
-
-Gebührenverordnung BAV
-
 Art. 2147
-
-742.102
 
 Gebühren für die Sicherheitsgenehmigung und
 die Sicherheitsbescheinigung
@@ -596,6 +579,14 @@ bahnverordnung vom 23. November 198348 (EBV) beträgt 1000 Franken.
 Aufwand wird die Gebühr nach Zeitaufwand berechnet.
 3 Die Grundgebühr für eine Sicherheitsbescheinigung nach EBV beträgt für:
 Franken
+
+44
+45
+46
+47
+48
+
+8
 
 a.
 
@@ -612,8 +603,20 @@ die Erteilung oder Erneuerung der Sicherheitsbescheinigung Teil B
 c.
 
 die gleichzeitige Erteilung oder Erneuerung der Sicherheitsbescheinigungen Teil A und B
-
 1000
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+SR 742.122
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+SR 742.141.1
+
+Gebührenverordnung BAV
+
+742.102
+Franken
 
 d.
 
@@ -623,18 +626,13 @@ die Erweiterung der Sicherheitsbescheinigung Teil B
 
 e.
 
-die dringliche Erweiterung der Sicherheitsbescheinigung Teil B
-innert 5 Arbeitstagen (Zustimmung der Infrastrukturbetreiberin
-vorliegend)
-
+die dringliche Erweiterung der Sicherheitsbescheinigung Teil B innert 5 Arbeitstagen (Zustimmung der Infrastrukturbetreiberin vorliegend)
 2000
 
-die dringliche Erweiterung der Sicherheitsbescheinigung Teil B
-innert 6 bis 10 Arbeitstagen (Zustimmung der Infrastrukturbetreiberin vorliegend)
-
-1500
-
 f.
+
+die dringliche Erweiterung der Sicherheitsbescheinigung Teil B innert 6 bis 10 Arbeitstagen (Zustimmung der Infrastrukturbetreiberin vorliegend)
+1500
 
 4 Die Gebühr für den Widerruf einer Sicherheitsbescheinigung oder -genehmigung
 
@@ -645,49 +643,18 @@ Gebühren für die Zulassung von Triebfahrzeugführern und
 für die Ausbildung der Prüfungsexperten50
 
 1 Triebfahrzeugführende bezahlen folgende Gebühren für:
+Franken
 
-47
-48
-49
-50
-51
-52
-
-a.
-
-…51
-
-b.52
-
-die erstmalige Ausstellung des Ausweises
+a.51 …
+b.52 die erstmalige Ausstellung des Ausweises
 
 150
 
 c.
 
-die Änderung oder die Erneuerung des Ausweises
-
 100
 
-Franken
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-SR 742.141.1
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
-(AS 2007 617).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-
-9
-
-742.102
-
-Eisenbahnen
+die Änderung oder die Erneuerung des Ausweises
 
 1bis Für die Genehmigung einer Spezialkategorie wird eine Gebühr nach Zeitaufwand erhoben.53
 2 …54
@@ -704,6 +671,35 @@ nach dem Zeitaufwand, der Art und der Dringlichkeit des Verfahrens sowie nach de
 Anzahl und der Komplexität der Einsprachen. Sie beträgt jedoch mindestens 500
 und höchstens 50 000 Franken. Bei besonders aufwendigen Verfahren kann sie auf
 höchstens 200 000 Franken erhöht werden.55
+49
+50
+51
+52
+53
+54
+55
+
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5993).
+
+9
+
+742.102
+
+Eisenbahnen
+
 2 Die Gebühr für die Festlegung der Projektierungszonen und Baulinien bemisst sich
 
 nach dem Zeitaufwand, der Art und der Dringlichkeit des Verfahrens sowie nach der
@@ -724,34 +720,6 @@ Die Gebühr für die Betriebsbewilligung bemisst sich nach dem Zeitaufwand sowie
 nach der Art und der Dringlichkeit des Verfahrens. Sie beträgt jedoch mindestens
 500 und höchstens 50 000 Franken. Bei besonders aufwendigen Verfahren kann sie
 auf höchstens 200 000 Franken erhöht werden.
-
-53
-54
-55
-56
-57
-58
-59
-
-10
-
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
-(AS 2007 617).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5993).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5993).
-SR 711
-Fassung gemäss Art. 10 Ziff. 2 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen, in Kraft seit 1. März 2000 (AS 2000 741).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-
-742.102
-
-Gebührenverordnung BAV
-
 Art. 25
 
 Gebühren für Genehmigungen von Fahrzeugen, Anlagen und
@@ -769,6 +737,36 @@ skizzen bei Fahrzeugen bzw. von Anlagenplänen bei Sicherungsanlagen nach Artike
 
 Gebühr für die Genehmigung einer von den übergeordneten Vorschriften
 abweichenden Betriebsvorschrift wird nach Zeitaufwand erhoben.64
+
+56
+57
+58
+59
+60
+61
+62
+63
+64
+
+10
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5993).
+SR 711
+Fassung gemäss Art. 10 Ziff. 2 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen, in Kraft seit 1. März 2000 (AS 2000 741).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Art. 10 Ziff. 2 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen, in Kraft seit 1. März 2000 (AS 2000 741).
+Aufgehoben durch Art. 10 Ziff. 2 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen, in Kraft seit 1. März 2000 (AS 2000 741).
+SR 742.141.1
+Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+
+742.102
+
+Gebührenverordnung BAV
 
 Art. 25a65
 
@@ -793,59 +791,24 @@ gedeckt sind, entrichtet die Infrastrukturbetreiberin eine jährliche Aufsichtsa
 2 Die Abgabe bemisst sich nach der Netzlänge wie folgt:
 Netzlänge in Kilometern
 
-60
-61
-62
-63
-64
-65
-66
-67
-
 Grundabgabe in Franken
+
+Zusatzabgabe in Franken
+pro zusätzlichen Kilometer
 
 1 bis 10
 
 0
 
+270 Franken
+
 11 bis 20
 
 2 700
 
-Zusatzabgabe in Franken
-pro zusätzlichen Kilometer
-
-270 Franken
 ab
 
 10 km: 180 Franken
-
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Fassung gemäss Art. 10 Ziff. 2 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen, in Kraft seit 1. März 2000 (AS 2000 741).
-Aufgehoben durch Art. 10 Ziff. 2 der V vom 2. Febr. 2000 über das Plangenehmigungsverfahren für Eisenbahnanlagen, in Kraft seit 1. März 2000 (AS 2000 741).
-SR 742.141.1
-Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
-der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5993).
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-
-11
-
-742.102
-
-Eisenbahnen
-
-Netzlänge in Kilometern
-
-Grundabgabe in Franken
-
-Zusatzabgabe in Franken
-pro zusätzlichen Kilometer
 
 21 bis 40
 
@@ -862,13 +825,14 @@ ab
 ab
 
 40 km: 80 Franken
-80 km: 53 Franken
 
 81 bis 160
 
 10 100
 
 ab
+
+80 km: 53 Franken
 
 161 bis 1600
 
@@ -889,6 +853,23 @@ werden, wenn sie im Vergleich zum Aufsichtsaufwand unverhältnismässig wäre.
 
 bezahlen für die Bahn mit dem längsten Netz die volle Aufsichtsabgabe und für jede
 weitere Bahn den halben Betrag. Gruppen von Unternehmungen mit einer Direktionsgemeinschaft bezahlen für die Bahn mit dem längsten Netz die volle Aufsichtsabgabe und für jede weitere Bahn 80 Prozent des Betrages.
+
+65
+66
+67
+
+Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
+der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5993).
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+
+11
+
+742.102
+
+Eisenbahnen
 
 4. Abschnitt: Automobile
 Art. 27
@@ -932,31 +913,13 @@ Gebühren für die Zulassung als Strassentransportunternehmung
 Die Gebühren für die Zulassung als Strassentransportunternehmen betragen für:
 Franken
 
-68
-69
-
-12
-
 a.69 die Erteilung, den Entzug oder den Widerruf der Zulassungsbewilligung
-
 500
-
 b.
-
-300
 
 die Änderung oder Erneuerung der Zulassungsbewilligung
 
-Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-
-742.102
-
-Gebührenverordnung BAV
-
-Franken
+300
 
 c.
 
@@ -989,6 +952,24 @@ Art. 2970
 Betriebsbewilligungsgebühr
 
 Die Gebühr wird nach Zeitaufwand berechnet.
+
+68
+69
+70
+
+12
+
+Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+
+742.102
+
+Gebührenverordnung BAV
+
 Art. 30
 
 Kontrollgebühren
@@ -1041,20 +1022,6 @@ Personentransportanhänger
 
 3 …71
 
-70
-71
-
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Aufgehoben durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-
-13
-
-742.102
-
-Eisenbahnen
-
 6. Abschnitt: Schifffahrt
 Art. 3172
 
@@ -1064,10 +1031,15 @@ Plangenehmigungsgebühr für die Schifffahrt
 2 Die Gebühr für die Plangenehmigung und das Ausstellen von Betriebsbewilligun-
 
 gen bei Neubauten und Abnahmen von Schiffen wird wie folgt berechnet:
-
 Franken
 
 a.74 Grundgebühr bei Neubauten von Schiffen
+
+71
+72
+73
+74
+75
 
 8000
 
@@ -1095,6 +1067,23 @@ Ausstellung der Betriebsbewilligung
 
 250
 
+Aufgehoben durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+
+13
+
+742.102
+
+Eisenbahnen
+
 2bis Die Gebühr nach Absatz 2 kann bei Schiffen besonderer Bauart oder mit erhöhtem Prüfaufwand entsprechend dem anfallenden Zeitaufwand erhöht werden. Bei
 reduziertem Zeitaufwand kann sie herabgesetzt werden.76
 3 Die Gebühr für die Plangenehmigung und die Abnahme von Umbauten sowie für
@@ -1118,38 +1107,6 @@ Jährliche Aufsichtsabgabe
 jährliche Aufsichtsabgabe setzt sich zusammen aus der Grundabgabe und
 einem Zuschlag. Sie beträgt mindestens 500 Franken.
 
-72
-73
-74
-75
-76
-77
-78
-79
-
-14
-
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
-der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4509).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-
-Gebührenverordnung BAV
-
-742.102
-
 2 Die Grundabgabe beträgt pro Schiff 450 Franken, pro Autofähre 650 Franken; der
 
 Zuschlag beträgt pro zugelassenen Fahrgast 1.15 Franken.80
@@ -1169,7 +1126,39 @@ bühr nach Zeitaufwand berechnet.
 3 Die Gebühr für das Verfahren bei Feststellung nicht vorschriftenkonformer Moto-
 
 ren und Sportboote sowie unvollständiger Boote oder Bauteile wird nach Zeitaufwand berechnet.83
+76
+77
+78
+79
+80
+81
+82
+83
+
+14
+
+Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
+der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4509).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1643).
+Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
+der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1643).
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+Eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 1081). Fassung gemäss Ziff. I
+der V vom 28. Febr. 2007(AS 2007 617).
+
+Gebührenverordnung BAV
+
 Art. 34a84
+
+742.102
 
 Gebühren für Schiffsführerprüfungen
 
@@ -1193,32 +1182,6 @@ Ausweise für Schiffsführer und -führerinnen
 
 Die Gebühren für die Ausstellung und die Änderung von Ausweisen für Schiffsführer und -führerinnen werden nach Zeitaufwand berechnet.
 
-80
-81
-82
-83
-84
-85
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1643).
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
-der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1643).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-Eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 1081). Fassung gemäss Ziff. I
-der V vom 28. Febr. 2007(AS 2007 617).
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
-der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1643).
-Eingefügt durch Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-
-15
-
-742.102
-
-Eisenbahnen
-
 7. Abschnitt:86 Seilbahnen
 Art. 3587
 1 Das BAV erhebt im Bereich der Seilbahnen Gebühren nach Zeitaufwand für:
@@ -1241,6 +1204,28 @@ Art. 36
 1 Gebühren werden auch erhoben für Dienstleistungen in Bezug auf Verkehrsmittel,
 
 welche einer Konzession oder einer Bewilligung des Bundes bedürfen, im Geltungsbereich der vorliegenden Verordnung aber nicht ausdrücklich erwähnt sind. Dies
+84
+85
+86
+87
+88
+
+Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 617). Fassung gemäss Ziff. I
+der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1643).
+Eingefügt durch Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+Fassung gemäss Art. 71 Ziff. 1 der Seilbahnverordnung vom 21. Dez. 2006, in Kraft seit
+1. Jan. 2007 (AS 2007 39).
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+SR 711
+
+15
+
+742.102
+
+Eisenbahnen
+
 betrifft insbesondere Gyrobusse, Raupenfahrzeuge oder Transportanlagen mit Seilantrieb oder Seilfahrbahn, die den Standseilbahnen, Luftseilbahnen, Aufzügen oder
 Schlittenseilbahnen ähnlich sind.
 2 Für die Gebühren gelten je nach der Konzessions- oder der Bewilligungsart die
@@ -1259,26 +1244,6 @@ nach völkerrechtlichen Verträgen
 sonen- und Güterbeförderung auf der Strasse werden Gebühren für die Ausstellung,
 die Änderung, die Erneuerung, den Widerruf, die Annullierung und die Kontrolle
 der Transportbewilligungen oder anderer Transportrechte erhoben.
-
-86
-87
-88
-89
-
-16
-
-Fassung gemäss Art. 71 Ziff. 1 der Seilbahnverordnung vom 21. Dez. 2006, in Kraft seit
-1. Jan. 2007 (AS 2007 39).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-SR 711
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
-(AS 2007 617).
-
-Gebührenverordnung BAV
-
-742.102
-
 2 Die Gebühren bemessen sich nach der Geltungsdauer und der territorialen Gültig-
 
 keit der Transportbewilligung oder der anderen Transportrechte sowie nach der
@@ -1304,6 +1269,21 @@ der Bundesgesetzgebung über den Umweltschutz sowie den gestützt darauf erlasse
 
 Betrieb eines Verkehrsunternehmens erzeugten Umweltbelastung auf Gesuch eines
 Dritten durchgeführt, so wird die Gebühr wie folgt erhoben:
+
+89
+90
+
+16
+
+Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 15. März 2007
+(AS 2007 617).
+Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
+(AS 2007 617).
+
+Gebührenverordnung BAV
+
+742.102
+
 a.
 
 bei unzulässigen Einwirkungen wird die Gebühr dem verursachenden Verkehrsunternehmen auferlegt;
@@ -1326,42 +1306,49 @@ Art. 4293
 Rechnungsprüfung
 
 Für die Prüfung und die Genehmigung von Rechnungen und Bilanzen nach Artikel 37 PBG werden Gebühren nach Zeitaufwand erhoben.
-90
+Art. 4394
+
+Streitigkeiten nach Artikel 40 EBG
+
+In Streitigkeiten nach Artikel 40 EBG richten sich die Kosten und die Entschädigungspflicht nach der Verordnung vom 10. September 196995 über Kosten und
+Entschädigungen im Verwaltungsverfahren.
+Art. 4496
+
+Anschlussgleise
+
+1 Die vom Gesuchsteller zu entrichtende Gebühr für die eisenbahntechnische Beur-
+
+teilung im Rahmen der Baubewilligung für Anschlussgleise bemisst sich nach dem
+Zeitaufwand. Sie beträgt jedoch mindestens 500 und höchstens 10 000 Franken.
+2 Die Gebühren für die Erteilung der Betriebsbewilligung und für die Genehmigung
+
+von Betriebsvorschriften betragen je 300–5000 Franken.
+
 91
 92
 93
+94
+95
+96
 
-Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
-(AS 2007 617).
 Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007
 (AS 2007 617).
 [AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54 Anhang
 Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
 Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
 (AS 2011 4509).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
+(AS 2001 1081).
+SR 172.041.0
+Fassung gemäss Anhang Ziff. II 4 der Gütertransportverordnung vom 25. Mai 2016, in
+Kraft seit 1. Juli 2016 (AS 2016 1859).
 
 17
 
 742.102
-Art. 4394
+Art. 4597
 
 Eisenbahnen
-
-Streitigkeiten nach Artikel 40 EBG
-
-In Streitigkeiten nach Artikel 40 EBG richten sich die Kosten und die Entschädigungspflicht nach der Verordnung vom 10. September 196995 über Kosten und
-Entschädigungen im Verwaltungsverfahren.
-Art. 44
-
-Anschlussgleise
-
-1 Die vom Anschliesser zu entrichtende Gebühr für die Zustimmung zum Nutzungs-
-
-plan oder zur Baubewilligung von Anschlussgleisen bemisst sich nach dem Zeitaufwand. Sie beträgt jedoch mindestens 500 und höchstens 10 000 Franken.96
-2 Die Gebühr für die Erteilung der Betriebsbewilligung und Genehmigung von
-Dienstvorschriften beträgt 300–5000 Franken.
-
-Art. 4597
 
 Übernahme von Verwaltungskosten durch
 den Bundesgarantienehmer, Risikoprämie
@@ -1369,7 +1356,7 @@ den Bundesgarantienehmer, Risikoprämie
 1 Die Kosten für die Risikoüberprüfung, die Überwachung der Zahlungsfähigkeit der
 
 Bundesgarantienehmer sowie das Verlustrisiko des Bundes werden durch eine
-Gebühr gedeckt (Art. 34 Abs. 1 PBG).
+Gebühr gedeckt (Art. 34 Abs. 1 PBG98).
 2 Die Gebühr wird beim Abschluss der Bundesgarantie für die ganze Dauer der
 
 Schuldverpflichtung erhoben.
@@ -1395,30 +1382,10 @@ ben.
 
 ken erhoben, namentlich bei Änderung der Rangverhältnisse, der Gläubiger, der
 Natur der Forderung sowie bei Umwandlung von Titeln und Löschung des Pfandrechtes.
-
-94
-95
-96
-97
-
-18
-
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001
-(AS 2001 1081).
-SR 172.041.0
-Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5993).
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-
-Gebührenverordnung BAV
-
-742.102
-
 4 Für Auszüge aus dem Pfandbuch, Beglaubigungen und ähnliche Dienstleistungen
 
 wird eine Gebühr von 100–300 Franken erhoben.
-Art. 4798
+Art. 4799
 
 Beanstandungen, Gutachten und umfangreiche Beratungen
 
@@ -1427,7 +1394,24 @@ sowie für Gutachten, Abklärungen, Untersuchungen und umfangreiche Beratungen
 werden Gebühren nach Zeitaufwand erhoben. Dabei werden der Umfang und die
 Bedeutung der Dienstleistung, die erforderliche Sachkunde sowie das Interesse, der
 Nutzen, die Höhe der bereits geleisteten jährlichen Aufsichtsabgabe und die finanziellen Verhältnisse des Gebührenpflichtigen berücksichtigt.
+
+97
+98
+99
+
+18
+
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+Heute: Art. 31 Abs. 1 PBG.
+Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4509).
+
+Gebührenverordnung BAV
+
 Art. 48
+
+742.102
 
 Fristansetzung bei Nichtbeachtung von Vorschriften
 und Anordnungen
@@ -1460,11 +1444,6 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-98
-
-Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011
-(AS 2011 4509).
-
 19
 
 742.102
@@ -1474,13 +1453,14 @@ Eisenbahnen
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts:
-1. Die Gebührenverordnung BAV vom 1. Juli 198799 wird aufgehoben.
-2.–7. …100
 
-99
+1. Die Gebührenverordnung BAV vom 1. Juli 1987100 wird aufgehoben.
+2.–7. …101
+
+100
 
 [AS 1987 1052, 1992 573 Art. 25. Abs. 3, 1993 1375 Art. 7 2599, 1996 146 Ziff. I 3 470
 Art. 55 Abs. 3]
-100 Die Änderungen können unter AS 1999 754 konsultiert werden.
+101 Die Änderungen können unter AS 1999 754 konsultiert werden.
 
 20
