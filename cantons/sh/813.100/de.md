@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.100"
 title: "Spitalgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/72589/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/72591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14364"
 format: "pdf"
 ---
@@ -338,11 +338,11 @@ Berufliche
 Vorsorge
 
 1 Die berufliche Vorsorge des Personals wird grundsätzlich im
-Rahmen der Kantonalen Pensionskasse sichergestellt.
+Rahmen der Pensionskasse Schaffhausen PKSH 13) sichergestellt.
 2 Bei Ärztinnen und Ärzten mit befristeter oder teilzeitlicher Anstellung kann die Vorsorge anderweitig gesichert werden.
 3 Einkommensteile des vom Spitalrat angestellten Kaderpersonals
-und der Ärzteschaft, die bei der Kantonalen Pensionskasse nicht
-versicherbar sind, können im Rahmen der bundesrechtlichen Vorgaben anderweitig versichert werden.
+und der Ärzteschaft, die bei der Pensionskasse Schaffhausen
+PKSH 13) nicht versicherbar sind, können im Rahmen der bundesrechtlichen Vorgaben anderweitig versichert werden.
 
 IV.
 Dotationskapital 12)
@@ -584,6 +584,10 @@ Fussnoten:
 7)
 8)
 9)
+10)
+11)
+12)
+13)
 
 SHR 170.300.
 SHR 810.100.
@@ -595,11 +599,13 @@ In Kraft getreten am 1. Januar 2006 (Amtsblatt 2005, S. 1775).
 Amtsblatt 2005, S. 1763.
 Eingefügt durch G vom 21. Mai 2012, in Kraft getreten am 1. Januar
 2013 (Amtsblatt 2012, S. 1929, S. 1948).
-10) Fassung gemäss G vom 21. Mai 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1929, S. 1948).
-11) Eingefügt durch G vom 14. September 2015, in Kraft getreten am
+Fassung gemäss G vom 21. Mai 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1929, S. 1948).
+Eingefügt durch G vom 14. September 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1282, Amtsblatt 2016, S. 452).
-12) Fassung gemäss G vom 14. September 2015, in Kraft getreten am
+Fassung gemäss G vom 14. September 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1282, Amtsblatt 2016, S. 452).
+Fassung gemäss G vom 25. Januar 2016, in Kraft getreten am 1. Juli
+2016 (Amtsblatt 2016, S. 169, S. 723).
 
 Schaffhauser Rechtsbuch 1997
 
