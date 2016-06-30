@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "870.110"
 title: "Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps)"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/118161/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/118164/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21460"
 format: "pdf"
 ---
@@ -228,9 +228,7 @@ L. Decorrenza delle prestazioni
 Art. 6
 Per il calcolo della decorrenza delle prestazioni fa stato la data in cui il richiedente si
 annuncia al Comune di domicilio per la domanda di prestazioni.
-M. Revisione e riconsiderazione
-26
-(art. 24 Laps)
+
 18
 
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
@@ -249,6 +247,9 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 19
 
+M. Revisione e riconsiderazione
+26
+(art. 24 Laps)
 Art. 7
 È considerata di notevole importanza ai sensi dell’art. 24 cpv. 2 lett. b) della legge la
 modifica che comporta una variazione del reddito disponibile residuale dell’unità di riferimento di fr.
@@ -305,7 +306,6 @@ responsabile.
 2Purchè nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la
 legge, di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, conformemente
 all’articolo 31 della legge, in singoli casi, in particolare:
-a) alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 26
 
 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
@@ -322,8 +322,10 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 27
 
+a)
 b)
 
+alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
 ai tribunali civili, qualora ne necessitino per giudicare una controversia relativa al diritto di
 famiglia o successorio;
 c) ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un
@@ -380,8 +382,7 @@ sportello competente.
 2Il Comune assiste il richiedente ad accedere allo sportello ed a procurarsi i documenti necessari.
 3Il Comune trasmette allo sportello la documentazione completa almeno tre giorni prima
 dell’appuntamento allo sportello.
-B. Inoltro della richiesta
-I. Organi competenti
+
 32
 
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
@@ -392,6 +393,8 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 33
 
+B. Inoltro della richiesta
+I. Organi competenti
 1Per la compilazione e l’inoltro della richiesta il cittadino si rivolge:
 Art. 12
 a) all’Istituto delle assicurazioni sociali per la partecipazione al premio dell’assicurazione contro
@@ -407,7 +410,6 @@ d) allo sportello competente negli altri casi (art. 19).
 straordinaria ai sensi degli art. 24 cpv. 1 e 27 cpv. 5 lett. c) della legge va presentata all’organo
 36
 designato dalla legge speciale.
-
 II. Modulo di richiesta
 1A conclusione della procedura di determinazione dell’unità di riferimento e del reddito
 Art. 13
@@ -451,7 +453,6 @@ procedura di cui all’art. 14 cpv. 3 ed emanare la decisione di non entrata in 
 va inoltrato contro ogni singola decisione.
 Capitolo III
 Organizzazione
-A. Principio
 36
 
 Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
@@ -462,6 +463,7 @@ Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 37
 
+A. Principio
 1Il Consiglio di Stato vigila sulla corretta applicazione della Legge e dei suoi principi.
 Art. 16
 2Sono competenti per l’applicazione della legge:
@@ -469,7 +471,6 @@ a) gli organi di cui all’art. 12;
 b) il Servizio centrale delle prestazioni sociali dell’Istituto delle assicurazioni sociali;
 c) gli uffici dell’amministrazione cantonale competenti per l’erogazione delle singole prestazioni
 sociali in virtù della legge speciale.
-
 B. Sportelli Laps
 a) Istituzione
 1È costituita una rete di sportelli con le competenze di cui all’art. 18.
@@ -495,62 +496,49 @@ c) Ubicazione e comprensori
 41
 1Gli sportelli sono così distribuiti:
 Art. 19
-a
-Biasca per i Comuni di Acquarossa, Airolo, Bedretto, Biasca, Blenio (Olivone), Bodio, Claro,
+1. Agno per i Comuni di Agno, Alto Malcantone (Breno), Aranno, Astano, Bedigliora, Bioggio,
+Cademario, Caslano, Croglio (Castelrotto), Curio, Magliaso, Miglieglia, Monteggio (Ponte
+Cremenaga), Neggio, Novaggio, Ponte Tresa, Pura, Sessa e Vernate;
+2. Biasca per i Comuni di Acquarossa, Airolo, Bedretto, Biasca, Blenio (Olivone), Bodio, Claro,
 Cresciano, Dalpe, Faido, Giornico, Iragna, Lodrino, Osogna, Personico, Pollegio, Prato
-Leventina (Rodi Fiesso), Quinto, Serravalle (Malvaglia), Sobrio;
-a
-Bellinzona per i Comuni di Arbedo Castione, Bellinzona, Gnosca, Gorduno, Lumino, Moleno,
-Preonzo;
-a
-Giubiasco per i Comuni di Cadenazzo, Camorino, Giubiasco, Gudo, Monte Carasso,
-Pianezzo, Sant’Antonino, Sant’Antonio, Sementina;
-a
-Locarno per i Comuni di Avegno Gordevio (Gordevio), Bosco Gurin, Brione S/Minusio, Brione
+Leventina (Rodi Fiesso), Quinto e Serravalle (Malvaglia);
+3. Bellinzona per i Comuni di Arbedo-Castione, Bellinzona, Gnosca, Gorduno, Lumino, Moleno
+e Preonzo;
+4. Capriasca per i Comuni di Capriasca, Origlio e Ponte Capriasca;
+5. Chiasso per i Comuni di Balerna, Breggia (Morbio Superiore), Chiasso, Morbio Inferiore,
+Novazzano e Vacallo;
+6. Giubiasco per i Comuni di Cadenazzo, Camorino, Giubiasco, Gudo, Monte Carasso,
+Pianezzo, Sant’Antonino, Sant’Antonio e Sementina;
+7. Locarno per i Comuni di Avegno Gordevio (Gordevio), Bosco Gurin, Brione S/Minusio, Brione
 Verzasca, Campo Vallemaggia, Cerentino, Cevio, Corippo, Cugnasco-Gerra (Cugnasco),
 Frasco, Gambarogno (Magadino), Gordola, Lavertezzo (Riazzino), Lavizzara (Prato Sornico),
-Linescio, Locarno, Maggia, Mergoscia, Minusio, Muralto, Orselina, Sonogno, Tenero-Contra,
+Linescio, Locarno, Maggia, Mergoscia, Minusio, Muralto, Orselina, Sonogno, Tenero-Contra e
 Vogorno;
-a
-Losone per i Comuni di Ascona, Brissago, Centovalli (Intragna), Gresso, Isorno (Loco),
-Losone, Mosogno, Onsernone (Russo), Ronco S/Ascona, Vergeletto, Terre di Pedemonte;
-a
-Capriasca per i Comuni di Bedano, Capriasca, Gravesano, Isone, Manno, Mezzovico-Vira,
-Monteceneri (Rivera), Origlio, Ponte Capriasca, Torricella-Taverne;
-a
-Agno per i Comuni di Agno, Alto Malcantone (Breno), Aranno, Astano, Bedigliora, Bioggio,
-Cademario, Caslano, Croglio (Castelrotto), Curio, Magliaso, Miglieglia, Monteggio (Ponte
-Cremenaga), Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate;
-a
-Lugano per il comune di Lugano;
-a
-Paradiso per i Comuni di Arogno, Bissone, Collina d’Oro, Grancia, Maroggia, Melano, Melide,
-Morcote, Paradiso, Rovio, Vico Morcote;
-a
-Massagno per i Comuni di Cadempino, Canobbio, Comano, Cureglia, Lamone, Massagno,
-Muzzano, Porza, Savosa, Sorengo, Vezia;
-a
-Mendrisio per i Comuni di Brusino-Arsizio, Castel S. Pietro, Coldrerio, Mendrisio, Riva San
-Vitale, Stabio;
-a
-Chiasso per i Comuni di Balerna, Breggia (Morbio Superiore), Chiasso, Morbio Inferiore,
-42
-Novazzano, Vacallo.
+8. Losone per i Comuni di Ascona, Brissago, Centovalli (Intragna), Losone, Onsernone, Ronco
+S/Ascona e Terre di Pedemonte;
+9. Lugano per il Comune di Lugano;
+10. Massagno per i Comuni di Cadempino, Canobbio, Comano, Cureglia, Lamone, Massagno,
+Muzzano, Porza, Savosa, Sorengo e Vezia;
+11. Mendrisio per i Comuni di Brusino-Arsizio, Castel S. Pietro, Coldrerio, Mendrisio, Riva San
+Vitale e Stabio;
+12. Paradiso per i Comuni di Arogno, Bissone, Collina d’Oro, Grancia, Maroggia, Melano, Melide,
+Morcote, Paradiso, Rovio e Vico Morcote;
 40
 
 Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396; precedente modifica: BU
-2004, 164.
+Art. modificato dal R 20.4.2016; in vigore dal 1.7.2016 - BU 2016, 211; precedenti modifiche: BU
+2004, 164; BU 2006, 396; BU 2008, 219; BU 2013, 369.
 41
 
+13. Taverne-Torricella per i Comuni di Bedano, Gravesano, Isone, Manno, Mezzovico-Vira,
+Monteceneri (Rivera) e Torricella-Taverne.
 2Sono inoltre istituiti degli sportelli presso le sedi di Lugano e Locarno dell’Ufficio del patronato e
-
 presso il penitenziario cantonale per l’inoltro delle domande dei loro utenti.
 3L’Ufficio delle borse di studio e dei sussidi funge da sportello per le richieste di aiuto sociale allo
 studio, di assegno di studio e di assegno complementare per il perfezionamento e la
 riqualificazione professionale.
 C. Servizio centrale delle prestazioni sociali
-43
+42
 1Il Servizio centrale delle prestazioni sociali propone al Consiglio di Stato l’emanazione
 Art. 20
 di direttive sull’applicazione della legge. A tale scopo esso si avvale di un comitato di
@@ -601,7 +589,4 @@ Pubblicato nel BU 2003, 34.
 
 42
 
-Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 369; precedente modifica: BU
-2008, 219.
-43
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
