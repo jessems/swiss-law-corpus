@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "812.900"
 title: "Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.900/versions/3753/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.900/versions/3894/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4558"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
 
-Vom 2. Dezember 2003 (Stand 1. Januar 2009)
+Vom 2. Dezember 2003 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -71,7 +71,7 @@ beschliesst gestützt auf das Bundesgesetz über die in die Schweiz entsandten A
 
 ###### § 6 Strafbestimmungen (Art. 12 EntsG)
 
-<sup>1</sup> Die Strafverfolgung richtet sich nach der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren sowie sinngemäss nach der Strafprozessordnung[^5] und dem Gerichtsorganisationsgesetz.
+<sup>1</sup> Die Zuständigkeit zur Strafverfolgung richtet sich nach der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom 21. Dezember 2010. \*
 
 # II. Tripartite Kommission
 
@@ -105,9 +105,9 @@ beschliesst gestützt auf das Bundesgesetz über die in die Schweiz entsandten A
 
 ###### § 11
 
-<sup>1</sup> Die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997 wird wie folgt geändert:[^6]
+<sup>1</sup> Die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997 wird wie folgt geändert:[^5]
 
-Diese Verordnung ist zu publizieren. Die §§ 7–9 werden auf den 1. Dezember 2003[^7], die §§ 1–6 und 10 sowie die Änderung der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren auf den 1. Juni 2004 wirksam.
+Diese Verordnung ist zu publizieren. Die §§ 7–9 werden auf den 1. Dezember 2003[^6], die §§ 1–6 und 10 sowie die Änderung der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren auf den 1. Juni 2004 wirksam.
 
 KB 10.12.2003
 
@@ -119,6 +119,7 @@ KB 10.12.2003
 | 25.01.2005 | 30.01.2005 | § 4 a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 7 Abs. 4 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 10 | totalrevidiert | - |
+| 28.06.2016 | 01.07.2016 | § 6 Abs. 1 | geändert | KB 02.07.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -126,6 +127,7 @@ KB 10.12.2003
 |---|---|---|---|---|
 | Erlass | 02.12.2003 | 01.12.2003 | Erstfassung | KB 10.12.2003 |
 | § 4 a | 25.01.2005 | 30.01.2005 | eingefügt | - |
+| § 6 Abs. 1 | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 7 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 10 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 
@@ -133,6 +135,5 @@ KB 10.12.2003
 [^2]: SR 220.
 [^3]: SR 823.201.
 [^4]: § 5 Abs. 3: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VPRG).
-[^5]: § 6: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-[^6]: § 11: Diese Änderung wird hier nicht abgedruckt.
-[^7]: Publiziert am 10. 12. 2003.
+[^5]: § 11: Diese Änderung wird hier nicht abgedruckt.
+[^6]: Publiziert am 10. 12. 2003.
