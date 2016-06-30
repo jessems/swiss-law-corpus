@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Legge federale del 20 dicembre 1957 sulle ferrovie (Lferr)"
 short: "Lferr"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20160101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle ferrovie
 742.101
 
 (Lferr)1
-del 20 dicembre 1957 (Stato 1° gennaio 2016)
+del 20 dicembre 1957 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 81, 87 e 87a della Costituzione federale2;3
@@ -130,8 +130,7 @@ dell’esercizio e di sicurezza.
 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 Giusta la LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010
-(RU 2009 5597; FF 2005 2183, 2007 2457), in tutta la legge i titoli marginali sono
-trasformati in rubriche centrali. I numeri e le lettere non sono ripresi.
+(RU 2009 5597; FF 2005 2183, 2007 2457), in tutta la legge i titoli marginali sono trasformati in rubriche centrali. I numeri e le lettere non sono ripresi.
 Abrogato dal n. 18 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001
 (RU 2000 2355; FF 1999 2427).
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999
@@ -1577,8 +1576,8 @@ Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 118 Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo
-giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal
-1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1°
+gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 119 Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
@@ -2127,6 +2126,9 @@ informare immediatamente le altre imprese interessate e a concordare con esse i
 provvedimenti necessari. Il trasporto regolare di viaggiatori deve essere garantito
 mediante deviazioni del traffico o altri mezzi di trasporto, eccetto in caso di forza
 maggiore.
+1bis La revoca di tracce già attribuite non dà diritto a risarcimento del danno se
+avviene a seguito della chiusura imprevedibile di una tratta e allo scopo di sfruttare
+al meglio la capacità esistente.147
 2 Le ferrovie che servono esclusivamente o prevalentemente al trasporto di viaggia-
 
 tori nel traffico locale o che, secondo la concessione, non sono tenute ad assicurare
@@ -2139,6 +2141,7 @@ impianti.
 144
 145
 146
+147
 
 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
@@ -2150,6 +2153,8 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 199
 (RU 1998 2835; FF 1997 I 809).
 Abrogata dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Introdotto dal n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal 1°
+lug. 2016 (RU 2016 1845; FF 2014 3253).
 
 31
 
@@ -2157,8 +2162,8 @@ dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
 Ferrovie
 
-Sezione 11: Servizi accessori147
-Art. 39148
+Sezione 11: Servizi accessori148
+Art. 39149
 1 L’impresa ferroviaria che esercita l’infrastruttura è autorizzata a istituire nelle aree
 
 delle stazioni servizi accessori a scopi commerciali, purché tali servizi corrispondano
@@ -2174,30 +2179,30 @@ economica e alle regolamentazioni del rapporto di lavoro dichiarate vincolanti d
 autorità competenti.
 4 Le controversie tra i locatari di locali per servizi accessori e le imprese ferroviarie
 
-sottostanno alla giurisdizione civile.149
+sottostanno alla giurisdizione civile.150
 
-Sezione 12: Competenza dell’UFT in caso di controversie150
-Art. 40151
+Sezione 12: Competenza dell’UFT in caso di controversie151
+Art. 40152
 
-...152
+...153
 
-1 Sentiti gli interessati, l’UFT decide sulle controversie concernenti:153
+1 Sentiti gli interessati, l’UFT decide sulle controversie concernenti:154
 
-a.154 esigenze della costruzione e dell’esercizio ferroviari (art. 18 e 18m);
-b.155 i provvedimenti per garantire la sicurezza della costruzione e dell’esercizio
+a.155 esigenze della costruzione e dell’esercizio ferroviari (art. 18 e 18m);
+b.156 i provvedimenti per garantire la sicurezza della costruzione e dell’esercizio
 delle ferrovie e per proteggere le persone e le cose (art. 19 cpv. 1, 21 cpv. 1,
 24, 30, 31 cpv. 1 e 32a);
-147
 148
 149
 150
-
 151
+
 152
 153
 154
-
 155
+
+156
 
 32
 
@@ -2231,7 +2236,7 @@ c.
 
 il collocamento e l’esercizio di impianti elettrici e radioelettrici di segnalazione e di telecomunicazione (art. 22);
 
-d.156 il rifiuto di prestarsi al raccordo o le pretese eccessive per prestarvisi
+d.157 il rifiuto di prestarsi al raccordo o le pretese eccessive per prestarvisi
 (art. 33–35);
 e.
 
@@ -2239,10 +2244,10 @@ la necessità d’istituire servizi accessori e il loro orario d’apertura e di
 
 2 L’UFT giudica anche le controversie relative all’applicazione delle disposizioni del
 presente capitolo concernenti le spese e la loro ripartizione nonché le indennità
-(art. 19 cpv. 2, 21 cpv. 2 e 25–35).157
+(art. 19 cpv. 2, 21 cpv. 2 e 25–35).158
 
-Sezione 12a: Commissione d’arbitrato158
-Art. 40a159
+Sezione 12a: Commissione d’arbitrato159
+Art. 40a160
 
 Organizzazione
 
@@ -2256,24 +2261,33 @@ dente dalle autorità amministrative. Dispone di una propria segreteria.
 3 La CAF emana un regolamento sulla propria organizzazione e gestione; il regola-
 
 mento sottostà all’approvazione del Consiglio federale.
-Art. 40abis160 Compiti
-1 La CAF giudica le controversie relative alla garanzia dell’accesso alla rete, alle
+Art. 40abis 161 Compiti
+1 La CAF decide sulle controversie concernenti:
 
-convenzioni sull’accesso alla rete e al calcolo della rimunerazione per l’utilizzazione
-dell’infrastruttura.
-2 La CAF può avviare inchieste d’ufficio se sussiste il sospetto che l’accesso alla rete
-
-sia ostacolato o non sia garantito senza discriminazione.
-3 La CAF si pronuncia mediante decisione sulle misure da adottare.
-4 I gestori dell’infrastruttura e le imprese con accesso alla rete, nonché i terzi che
-
-partecipano all’accesso alla rete devono fornire alla CAF tutte le informazioni utili
-156
 157
 158
 159
-
 160
+
+161
+162
+
+a.
+
+la concessione dell’accesso alla rete;
+
+b.
+
+le convenzioni sull’accesso alla rete;
+
+c.
+
+il calcolo della rimunerazione per l’utilizzazione dell’infrastruttura;
+
+d.
+
+l’accesso agli impianti di trasbordo per il traffico combinato e ai binari di
+raccordo cofinanziati dalla Confederazione.162
 
 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
@@ -2286,6 +2300,8 @@ giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma dell
 in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
 ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+Nuovo testo giusta il n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
 
 33
 
@@ -2293,10 +2309,82 @@ ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 
 Ferrovie
 
-alle sue verifiche e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dall’articolo 16 della legge federale del 20 dicembre 1968161
-sulla procedura amministrativa.
+2 La CAF può avviare inchieste d’ufficio se sussiste il sospetto che l’accesso alla rete
 
-Sezione 13:162 Responsabilità163
+sia ostacolato o non sia garantito senza discriminazione.
+3 La CAF si pronuncia mediante decisione sulle misure da adottare.
+4 I gestori dell’infrastruttura e le imprese con accesso alla rete, nonché i terzi che
+
+partecipano all’accesso alla rete devono fornire alla CAF tutte le informazioni utili
+alle sue verifiche e presentare i documenti necessari. Il diritto di non fornire informazioni è disciplinato dall’articolo 16 della legge federale del 20 dicembre 1968163
+sulla procedura amministrativa.
+5 Se deve giudicare questioni fondamentali che interessano la legge del 6 ottobre
+1995164 sui cartelli, la CAF consulta la Commissione della concorrenza. Nella decisione menziona il parere di tale Commissione.165
+
+Art. 40ater 166 Caratteristiche del procedimento su azione
+1 Al procedimento su azione davanti alla CAF si applicano gli articoli 7–43 della
+
+legge federale del 20 dicembre 1968167 sulla procedura amministrativa (PA), nonché
+le disposizioni della PA relative alla procedura di ricorso che possono essere applicate per analogia in un procedimento in prima istanza, in particolare gli articoli 52, 56,
+57, 60 e 63–71 PA.
+2 Sono ammessi l’intervento accessorio, il cumulo di azioni, il litisconsorzio e la
+
+domanda riconvenzionale. In questi casi si applicano per analogia gli articoli 15, 24,
+26 e 31 della legge del 4 dicembre 1947168 di procedura civile federale.
+3 Gli atti scritti e gli allegati devono essere presentati in un esemplare per la CAF e
+uno per ogni controparte.
+
+Art. 40aquater 169
+
+Apertura del procedimento su azione
+
+1 Il presidente apre il procedimento su azione confermando per scritto il ricevimento
+
+dell’azione.
+2 Se non reputa a priori che l’azione sia inammissibile, il presidente invita la controparte alla consultazione.
+
+163
+164
+165
+166
+167
+168
+169
+
+34
+
+RS 172.021
+RS 251
+Introdotto dal n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal
+1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+Introdotto dal n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal
+1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+RS 172.021
+RS 273
+Introdotto dal n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal
+1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+
+742.101
+
+Ferrovie. LF
+
+Art. 40aquinquies 170 Composizione richiesta per la decisione
+1 La CAF decide nella composizione dell’intera Commissione. Per questioni giuridi-
+
+che di importanza secondaria decide nella composizione del presidente e di altri due
+membri.
+2 Al termine della procedura d’istruzione, il presidente decide se la CAF giudicherà
+
+nella composizione di tre membri o dell’intera Commissione e designa i membri che
+partecipano alla decisione.
+Art. 40asexies 171
+
+Trattamento dei dati
+
+Nell’ambito della sua attività di sorveglianza del mercato, la CAF è autorizzata a
+rilevare i dati necessari presso le imprese ferroviarie e a elaborarli. Le imprese ferroviarie devono fornire i dati necessari.
+
+Sezione 13:172 Responsabilità173
 Art. 40b
 1 Se i rischi caratteristici legati all’esercizio della ferrovia causano la morte o il
 
@@ -2304,18 +2392,47 @@ ferimento di una persona o un danno materiale, il titolare dell’impresa ferrov
 risponde del danno.
 2 Il titolare dell’impresa ferroviaria risponde dei danni causati:
 
-a.164 agli oggetti che si trovano sotto la custodia del viaggiatore, esclusivamente in
-virtù della legge del 20 marzo 2009165 sul trasporto di viaggiatori;
-b.
+a.174 agli oggetti che si trovano sotto la custodia del viaggiatore, esclusivamente in
+virtù della legge del 20 marzo 2009175 sul trasporto di viaggiatori;
+b.176 agli oggetti trasportati, esclusivamente in virtù del Codice delle obbligazioni177 e dei pertinenti accordi internazionali.
+3 In quanto la responsabilità nei casi di cui al capoverso 2 non sia disciplinata dalla
 
-agli oggetti trasportati, esclusivamente in virtù della legge del 19 dicembre
-2008166 sul trasporto di merci.
+legge sul trasporto di viaggiatori o dalla legge del 25 settembre 2015178 sul trasporto
 
-3 Per quanto la responsabilità nei casi di cui al capoverso 2 non sia disciplinata dalla
-legge del 20 marzo 2009 sul trasporto di viaggiatori o dalla legge del 19 dicembre
-2008 sul trasporto di merci, si applicano esclusivamente le disposizioni del Codice
-delle obbligazioni167 relative ai contratti.168
+170
+171
+172
+173
+174
+175
+176
+177
+178
 
+Introdotto dal n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal
+1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+Introdotto dal n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal
+1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+Introdotta dal n. I 1 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
+in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
+Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183 2007 2457).
+Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+RS 745.1
+Nuovo testo giusta il n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+RS 220
+RS 742.41
+
+35
+
+742.101
+
+Ferrovie
+
+di merci, si applicano esclusivamente le disposizioni del Codice delle obbligazioni
+relative ai contratti.179
 Art. 40c
 
 Esonero
@@ -2326,17 +2443,6 @@ contribuito a produrre il danno in misura tale da dover esserne ritenuto la caus
 principale.
 2 Sono fatti di tale genere in particolare:
 
-161
-162
-163
-164
-165
-166
-167
-168
-
-34
-
 a.
 
 la forza maggiore; o
@@ -2344,23 +2450,6 @@ la forza maggiore; o
 b.
 
 la colpa grave del danneggiato o di un terzo.
-
-RS 172.021
-Introdotta dal n. I 1 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
-in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
-Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183 2007 2457).
-Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-RS 745.1
-RS 742.41
-RS 220
-Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-
-742.101
-
-Ferrovie. LF
 
 Art. 40d
 
@@ -2390,44 +2479,42 @@ Art. 40f
 Applicazione del Codice delle obbligazioni
 
 Salvo disposizione contraria della presente legge, la responsabilità è retta dalle
-disposizioni del Codice delle obbligazioni169 sugli atti illeciti.
+disposizioni del Codice delle obbligazioni180 sugli atti illeciti.
 
 Capitolo 5:
-Prestazioni particolari a favore di amministrazioni pubbliche170
+Prestazioni particolari a favore di amministrazioni pubbliche181
 Art. 41
 
 Norma fondamentale
 
 Salvo disposizioni contrarie della presente legge o convenzioni speciali fra le parti, le
 prestazioni particolari delle imprese ferroviarie a favore della Confederazione, dei
+179
+
+Nuovo testo giusta il n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+180 RS 220
+181 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+
+36
+
+742.101
+
+Ferrovie. LF
+
 Cantoni, dei Comuni e di altre corporazioni di diritto pubblico, come pure dei loro
 stabilimenti e servizi devono essere risarcite secondo i principi generalmente ammessi nel commercio.
 Art. 42
 
-Difesa nazionale171
+Difesa nazionale182
 
 1 Ove fosse ordinato dal Consiglio federale, gli impianti ferroviari, i veicoli e il loro
 parco devono essere costruiti, completati e tenuti pronti al servizio conformemente ai
 bisogni della difesa nazionale militare ed economica. È applicabile l’articolo 18.
-2 La Confederazione assume le spese cagionate dalle misure richieste a tal fine.172
+2 La Confederazione assume le spese cagionate dalle misure richieste a tal fine.183
 
-169
-170
-
-RS 220
-Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-171 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-172 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-
-35
-
-742.101
 Art. 43
-
-Ferrovie
 
 Trasporti militari
 
@@ -2435,7 +2522,7 @@ Trasporti militari
 
 e l’amministrazione militare i trasporti ordinati dai competenti organi militari. Sono
 riservate le eccezioni e le limitazioni decise dal Consiglio federale.
-2 …173
+2 …184
 3 La Confederazione sopperisce alle spese cagionate da misure speciali di sicurezza
 che dovessero essere prese per eseguire trasporti militari.
 
@@ -2451,16 +2538,39 @@ all’impresa o al personale di questa.
 
 le norme del diritto civile, dei danni cagionati dalla costruzione, dalla presenza e
 dall’uso di opere e impianti militari sul fondo della ferrovia o nelle vicinanze di esso.
-Art. 45174
-Art. 46175
+Art. 45185
+Art. 46186
 Art. 47
 
 Igiene pubblica
 
 La legislazione federale concernente l’igiene degli uomini e degli animali, il traffico
-delle merci e la lotta contro i parassiti stabilisce le prestazioni delle imprese ferroviarie richieste dalla sua esecuzione. Per tali prestazioni, le imprese ferroviarie hanno
+delle merci e la lotta contro i parassiti stabilisce le prestazioni delle imprese ferrovia182
+183
+184
+185
+186
+
+Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Abrogato dall’art. 53 n. 4 della LF del 4 ott. 1985 sul trasporto pubblico, con effetto dal
+1° gen. 1987 (RU 1986 1974; FF 1983 II 159).
+Abrogato dal n. I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835;
+FF 1997 I 809).
+Abrogato dal n. 15 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+
+37
+
+742.101
+
+Ferrovie
+
+rie richieste dalla sua esecuzione. Per tali prestazioni, le imprese ferroviarie hanno
 diritto a un’equa indennità.
-Art. 48176
+Art. 48187
 
 Controversie
 
@@ -2470,24 +2580,7 @@ Controversie
 decisioni dell’UFT possono essere impugnate mediante ricorso secondo le
 disposizioni generali sull’amministrazione della giustizia federale.
 
-173
-
-Abrogato dall’art. 53 n. 4 della LF del 4 ott. 1985 sul trasporto pubblico, con effetto dal
-1° gen. 1987 (RU 1986 1974; FF 1983 II 159).
-174 Abrogato dal n. I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835;
-FF 1997 I 809).
-175 Abrogato dal n. 15 dell’all. alla L del 18 mar. 2005 sulle dogane, con effetto dal
-1° mag. 2007 (RU 2007 1411; FF 2004 485).
-176 Nuovo testo giusta il n. 75 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-
-36
-
-742.101
-
-Ferrovie. LF
-
-Capitolo 5a:177 Ampliamento dell’infrastruttura
+Capitolo 5a:188 Ampliamento dell’infrastruttura
 Art. 48a
 
 Obiettivi
@@ -2523,6 +2616,21 @@ gico.
 
 d’intesa con i Cantoni delle rispettive regioni di pianificazione e con le imprese
 ferroviarie interessate.
+
+187
+
+Nuovo testo giusta il n. 75 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+188 Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
+l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016
+(RU 2015 651; FF 2012 1283).
+
+38
+
+742.101
+
+Ferrovie. LF
+
 3 Ogni quattro anni il Consiglio federale sottopone all’Assemblea federale un rapporto sullo stato dell’ampliamento, sui necessari adeguamenti del programma di sviluppo strategico e sulla successiva fase di ampliamento pianificata.
 
 Art. 48c
@@ -2538,18 +2646,6 @@ e su un’analisi dell’offerta effettuata secondo criteri di economia aziendal
 3 Nei messaggi relativi alle fasi di ampliamento il Consiglio federale illustra in parti-
 
 colare i costi susseguenti per l’intero sistema ferroviario.
-177
-
-Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016
-(RU 2015 651; FF 2012 1283).
-
-37
-
-742.101
-
-Ferrovie
-
 4 In ogni fase di ampliamento è perseguito anche l’obiettivo di assicurare la qualità
 
 dell’offerta sulla rete già esistente del traffico a lunga distanza e sono previsti i
@@ -2595,16 +2691,15 @@ della qualità, anche questi sono stabiliti nelle convenzioni di attuazione.
 3 Le convenzioni sono concluse dal DATEC. Gli adeguamenti di minore entità, in
 
 particolare di carattere organizzativo o tecnico, possono essere convenuti dall’UFT.
-
-38
+39
 
 742.101
 
-Ferrovie. LF
+Ferrovie
 
-Capitolo 6:178 Finanziamento dell’infrastruttura179
-Sezione 1: In generale180
-Art. 49181
+Capitolo 6:189 Finanziamento dell’infrastruttura190
+Sezione 1: In generale191
+Art. 49192
 
 Principi
 
@@ -2627,7 +2722,7 @@ c.
 
 non servono per il trasporto di consistenti quantità di merci.
 
-Art. 50182
+Art. 50193
 
 Condizioni
 
@@ -2648,22 +2743,23 @@ che gestiscono come settori distinti almeno il trasporto regionale di viaggiator
 2 La Confederazione può accordare agevolazioni alle imprese straniere con poche
 
 linee in Svizzera.
-Art. 51183
+Art. 51194
 
 Convenzioni sulle prestazioni
 
 1 La Confederazione, rappresentata dall’UFT, e le imprese ferroviarie concludono
 
 convenzioni sulle prestazioni ogni quattro anni. In tali convenzioni sono anticipatamente convenuti l’offerta di prestazioni nonché le indennità e i mutui previsti nel
+189
+190
+191
 
-178
-179
-180
+192
 
-181
+193
+194
 
-182
-183
+40
 
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996
 (RU 1995 3680; FF 1994 I 441).
@@ -2681,11 +2777,9 @@ Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziam
 l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
 FF 2012 1283).
 
-39
-
 742.101
 
-Ferrovie
+Ferrovie. LF
 
 settore dell’infrastruttura sulla scorta delle priorità in materia di politica dei trasporti
 della Confederazione e dei conti di previsione delle imprese.
@@ -2712,7 +2806,7 @@ d.
 
 gli imperativi della protezione dell’ambiente.
 
-Art. 51a184
+Art. 51a195
 
 Controversie relative alle convenzioni sulle prestazioni
 
@@ -2734,10 +2828,10 @@ l’accertamento inesatto o incompleto di fatti giuridicamente rilevanti.
 
 3 I ricorsi interposti contro le decisioni del DATEC non hanno effetto sospensivo.
 
-Art. 51b185
+Art. 51b196
 
-Modalità di finanziamento dell’esercizio e del mantenimento
-della qualità
+Modalità di finanziamento dell’esercizio e del mantenimento della
+qualità
 
 1 I costi pianificati e non coperti per l’esercizio e il mantenimento della qualità,
 
@@ -2748,29 +2842,29 @@ mediante indennità.
 riserve di liquidità disponibili sono finanziati con mutui senza interessi e rimborsabili condizionalmente. Se i mezzi finanziari destinati all’ammortamento superano gli
 investimenti, i mutui in corso rimborsabili condizionalmente devono essere rimborsati al Fondo per l’infrastruttura ferroviaria conformemente alla legge del 21 giugno
 
-184
+195
 
 Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
 l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
 FF 2012 1283).
-185 Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
+196 Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
 l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
 FF 2012 1283).
 
-40
+41
 
 742.101
 
-Ferrovie. LF
+Ferrovie
 
-2013186 sul Fondo per l’infrastruttura ferroviaria o compensati con le altre prestazioni di tale Fondo.
+2013197 sul Fondo per l’infrastruttura ferroviaria o compensati con le altre prestazioni di tale Fondo.
 3 I mutui rimborsabili condizionalmente della Confederazione possono essere con-
 
 vertiti in capitale proprio, fatte salve le decisioni necessarie a tal fine secondo il
 diritto della società anonima. La Confederazione può inoltre rinunciare al rimborso
 dei mutui se vi rinuncia pure il Cantone o a titolo di partecipazione alle misure di
 risanamento finanziario necessarie.
-Art. 52187
+Art. 52198
 
 Gestione razionale
 
@@ -2783,12 +2877,12 @@ importanti gare d’appalto.
 3 La Confederazione, sentiti i Cantoni interessati, può ridurre l’indennità fatta valere
 
 nella procedura di ordinazione da un’impresa ferroviaria la cui gestione non è razionale.
-Art. 53188
-Art. 54189
+Art. 53199
+Art. 54200
 Art. 55
 Abrogato
-Art. 56190
-Art. 57191
+Art. 56201
+Art. 57202
 
 Partecipazione dei Cantoni al finanziamento
 
@@ -2796,14 +2890,16 @@ Partecipazione dei Cantoni al finanziamento
 
 ferroviaria per finanziare i costi dell’infrastruttura.
 
-186
-187
+197
+198
 
-188
-189
-190
+199
+200
+201
 
-191
+202
+
+42
 
 RS 742.140
 Nuovo testo giusta il n. I 3 della LF del 19 giu. 2015 sul pacchetto di consolidamento
@@ -2820,20 +2916,18 @@ Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziam
 l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
 FF 2012 1283).
 
-41
-
 742.101
 
-Ferrovie
+Ferrovie. LF
 
 2 La partecipazione di ogni Cantone è determinata dalle prestazioni di traffico regio-
 
 nale ordinate alle imprese ferroviarie (viaggiatori–chilometri e treni–chilometri)
-secondo la chiave di ripartizione intercantonale192.
+secondo la chiave di ripartizione intercantonale203.
 3 Il Consiglio federale disciplina i particolari per via d’ordinanza, dopo aver consultato i Cantoni.
 
-Sezione 2: Finanziamento dell’ampliamento dell’infrastruttura193
-Art. 58194
+Sezione 2: Finanziamento dell’ampliamento dell’infrastruttura204
+Art. 58205
 
 Crediti d’impegno
 
@@ -2846,7 +2940,7 @@ sono, qualora non siano esauriti, essere destinati alla realizzazione di altre m
 cui pianificazione è prevista da un decreto federale.
 3 Il Consiglio federale stabilisce le misure da realizzare secondo il capoverso 2.
 
-Art. 58a195
+Art. 58a206
 
 Modalità di finanziamento dell’ampliamento
 
@@ -2858,30 +2952,32 @@ mutui senza interessi, rimborsabili condizionalmente, e di contributi a fondo pe
 
 2 I dettagli sono disciplinati nelle convenzioni di attuazione di cui all’articolo 48f.
 
-Art. 58b196
+Art. 58b207
 
-Finanziamento di misure supplementari o alternative
-da parte di terzi
+Finanziamento di misure supplementari o alternative da parte di terzi
 
 1 I Cantoni e altri terzi possono finanziare misure supplementari o alternative se
 
 queste possono essere integrate nel programma di sviluppo strategico.
 2 Essi assumono:
 
+203
+204
+
+205
+
+206
+
+207
+
 a.
 
-192
-193
-
-194
-
-195
-
-196
-
-42
-
 in caso di misure supplementari: tutti i costi;
+
+b.
+
+in caso di misure alternative: la differenza tra i costi delle misure previste
+dalla Confederazione e quelle da loro previste.
 
 Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1
 LParl; RS 171.10).
@@ -2898,14 +2994,11 @@ Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
 l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
 FF 2012 1283).
 
+43
+
 742.101
 
-Ferrovie. LF
-
-b.
-
-in caso di misure alternative: la differenza tra i costi delle misure previste
-dalla Confederazione e quelle da loro previste.
+Ferrovie
 
 3 La partecipazione di terzi non deve comportare un onere supplementare per la
 
@@ -2914,7 +3007,7 @@ Confederazione né nella fase di costruzione né in quella d’esercizio.
 
 cernenti le misure. In tali convenzioni sono stabiliti in dettaglio le prestazioni, i costi
 e le scadenze, la concessione dei mezzi finanziari e l’organizzazione.
-Art. 58c197
+Art. 58c208
 
 Prefinanziamento
 
@@ -2922,12 +3015,12 @@ Le imprese ferroviarie possono concludere con i Cantoni interessati e con terzi
 convenzioni sul prefinanziamento delle misure la cui realizzazione o pianificazione è
 stata decisa dall’Assemblea federale. Tali convenzioni sottostanno all’approvazione
 dell’UFT.
-Art. 58d198
+Art. 58d209
 
 Disposizioni di esecuzione
 
 Il DATEC emana le disposizioni di esecuzione relative alla supervisione delle prestazioni, dei costi, delle finanze e delle scadenze concernenti le misure approvate.
-Art. 58e199
+Art. 58e210
 
 Rapporto
 
@@ -2941,38 +3034,51 @@ b.
 
 sulle spese in base ai crediti d’impegno stanziati.
 
-197
-
-Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
-198 Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
-199 Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
-l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
-FF 2012 1283).
-
-43
-
-742.101
-
-Ferrovie
-
 Capitolo 7:
-Aiuto in caso di gravi danni causati dalle forze della natura200
-Art. 59201
+Aiuto in caso di gravi danni causati dalle forze della natura211
+Art. 59212
 
 Danni causati dalle forze della natura
 
 La Confederazione può concedere alle imprese ferroviarie che hanno subìto gravi
 danni causati dalle forze della natura aiuti finanziari per il ripristino o la sostituzione
 di impianti danneggiati o distrutti e per i lavori di sgombero.
-Art. 60 e 61202
-Art. 61a203
+208
 
-Capitolo 8: 204 Separazione dei trasporti e dell’infrastruttura
-Art. 62
+209
+
+210
+
+211
+
+212
+
+44
+
+Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
+l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
+FF 2012 1283).
+Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
+l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
+FF 2012 1283).
+Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e
+l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651;
+FF 2012 1283).
+Originario avanti l’art. 56. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla
+Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007
+2457).
+Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+
+742.101
+
+Ferrovie. LF
+
+Art. 60 e 61213
+Art. 61a214
+
+Capitolo 8:215 Separazione dei trasporti e dell’infrastruttura
+Art. 62216
 
 Estensione dell’infrastruttura
 
@@ -2980,17 +3086,6 @@ Estensione dell’infrastruttura
 
 zioni che devono essere utilizzati in comune nell’ambito dell’accesso alla rete, in
 particolare:
-
-200
-
-201
-202
-203
-
-204
-
-44
-
 a.
 
 la via di corsa;
@@ -3009,38 +3104,25 @@ le installazioni per il pubblico;
 
 e.
 
-gli impianti di carico pubblici;
+le stazioni di smistamento e gli impianti per ricevere e formare i treni;
 
 f.
 
-le stazioni di smistamento, compresi i locomotori di smistamento;
+gli impianti di carico pubblici, consistenti in binari e aree di carico, in cui le
+merci possono essere trasbordate autonomamente e indipendentemente (impianti di carico e scarico);
 
 g.
 
+i locomotori di smistamento nelle stazioni di smistamento;
+
+h.
+
 gli edifici di servizio e i locali necessari per la manutenzione e l’esercizio
-dell’infrastruttura secondo le lettere a–f.
+dell’infrastruttura secondo le lettere a–g.
 
-Originario avanti l’art. 56. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla
-Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007
-2457).
-Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Abrogati dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-Originario art. 60a. Introdotto dal n. 16 dell’all. alla LF del 5 ott. 1990 sui sussidi
-(RU 1991 857; FF 1987 I 297). Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla
-Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183,
-2007 2457).
-Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+2 L’infrastruttura può inoltre comprendere le costruzioni, gli impianti e le installa-
 
-742.101
-
-Ferrovie. LF
-
-2 Possono inoltre far parte dell’infrastruttura le costruzioni, gli impianti e le installa-
-
-zioni che sono legati all’esercizio dell’infrastruttura, ma non sono oggetto dell’accesso alla rete. Vi rientrano in particolare:
+zioni che sono legati all’esercizio dell’infrastruttura ma non sono oggetto dell’accesso alla rete. Vi rientrano in particolare:
 a.
 
 gli impianti per la manutenzione giornaliera del materiale rotabile;
@@ -3061,17 +3143,57 @@ e.
 
 i locali di servizio per le imprese di trasporto ferroviarie;
 
+213
+
+Abrogati dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+214 Originario art. 60a. Introdotto dal n. 16 dell’all. alla LF del 5 ott. 1990 sui sussidi
+(RU 1991 857; FF 1987 I 297). Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla
+Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183,
+2007 2457).
+215 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+216 Nuovo testo giusta il n. II 3 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+
+45
+
+742.101
+
+Ferrovie
+
 f.
 
 gli alloggi di servizio;
 
 g.
 
-i locomotori di smistamento fuori dalle stazioni di smistamento.
+le gru e le altre apparecchiature di trasbordo negli impianti di carico e scarico;
 
-3 Non rientra nell’infrastruttura la fornitura di prestazioni di trasporto nel traffico
-merci e viaggiatori.
+h.
 
+gli impianti di trasbordo per il trasporto di merci, compresi i binari per gru e
+di carico.
+
+3 Fanno parte delle ferrovie ai sensi della presente legge, ma non dell’infrastruttura:
+
+a.
+
+i binari e gli edifici per la manutenzione del materiale rotabile (impianti per
+la manutenzione e officine);
+
+b.
+
+i binari e gli edifici per lo stazionamento a lungo termine del materiale rotabile (impianti di stazionamento);
+
+c.
+
+i binari ubicati in cantieri ferroviari o utilizzati per l’accesso a tali cantieri
+(binari di cantiere).
+
+4 Non fa parte dell’infrastruttura nemmeno la fornitura di prestazioni di trasporto nel
+
+traffico merci e viaggiatori.
 Art. 63
 
 Esercizio dell’infrastruttura
@@ -3096,49 +3218,47 @@ Esenzione fiscale
 
 L’infrastruttura ai sensi dell’articolo 62 capoversi 1 e 2 è esente dalle imposte cantonali e comunali sui beni immobili.
 
-45
+46
 
 742.101
 
-Ferrovie
+Ferrovie. LF
 
-Capitolo 9: Contabilità205
-Art. 66206
+Capitolo 9: Contabilità217
+Art. 66218
 
 Principi
 
 1 La contabilità delle imprese ferroviarie è retta dalla sezione 7 della legge del
 
-20 marzo 2009207 sul trasporto di viaggiatori, fatte salve le disposizioni della presente legge.
+20 marzo 2009219 sul trasporto di viaggiatori, fatte salve le disposizioni della presente legge.
 2 Nel bilancio e nel conto investimenti, l’impresa ferroviaria deve separare il settore
 
 dell’infrastruttura dagli altri settori.
 3 Nel conto economico l’impresa ferroviaria tiene un conto settoriale per l’infrastrut-
 
 tura.
-Art. 67208
+Art. 67220
 
 Impiego dell’utile e rimunerazione del capitale proprio
 
 Non sono ammesse le ripartizioni dell’utile e la rimunerazione del capitale proprio a
 carico del conto settoriale dell’infrastruttura. L’utile deve sempre essere attribuito
 completamente alla riserva speciale per i futuri disavanzi del settore dell’infrastruttura.
-Art. 68 e 69209
-Art. 70 a 72210
-Art. 73211
-Art. 74212
+Art. 68 e 69221
+Art. 70 a 72222
+Art. 73223
+Art. 74224
 
-205
+217
 
-206
-207
-208
-209
-210
-211
-212
-
-46
+218
+219
+220
+221
+222
+223
+224
 
 Originario avanti l’art. 63. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla
 Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007
@@ -3157,12 +3277,14 @@ FF 1994 I 441).
 Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
+47
+
 742.101
 
-Ferrovie. LF
+Ferrovie
 
-Capitolo 10: Diritto di compera degli enti pubblici213
-Art. 75214
+Capitolo 10: Diritto di compera degli enti pubblici225
+Art. 75226
 
 Diritto di compera nell’interesse del Paese
 
@@ -3176,27 +3298,29 @@ d’acquisto.
 la concessione conferisce tale facoltà. Se Cantoni o Comuni hanno acquistato
 un’infrastruttura ferroviaria, la Confederazione può esigere che la stessa le sia ceduta
 alle condizioni stabilite nella presente legge.
-Art. 76 a 78215
-Art. 79216
+Art. 76 a 78227
+Art. 79228
 
 Contestazioni
 
 In caso di contestazione sulla determinazione del prezzo d’acquisto decide l’autorità
 di sorveglianza.
 
-Capitolo 11:217 Attività rilevanti per la sicurezza nel settore ferroviario
+Capitolo 11:229 Attività rilevanti per la sicurezza nel settore ferroviario
 Art. 80
 
 Esame di capacità
 
 Il Consiglio federale può prescrivere che:
 
-213
-214
-215
-216
+225
+226
+227
+228
 
-217
+229
+
+48
 
 a.
 
@@ -3223,12 +3347,11 @@ in vigore dal 1° gen. 1994 (RU 1993 901).
 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
-47
-
 742.101
-Art. 81
 
-Ferrovie
+Ferrovie. LF
+
+Art. 81
 
 Inidoneità a prestare servizio
 
@@ -3274,7 +3397,7 @@ licenza.
 
 rilasciate; questa decide immediatamente sulla revoca. Fino a tale decisione, il ritiro
 della licenza ha l’effetto di una revoca.
-Art. 83a218
+Art. 83a230
 
 Comunicazioni alle autorità estere
 
@@ -3296,18 +3419,17 @@ annulla la validità in Svizzera di una licenza estera.
 2 Le licenze ritirate sono trasmesse immediatamente all’autorità estera che le ha
 
 rilasciate.
-218
-
-48
+230
 
 Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
 ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 
+49
+
 742.101
-
-Ferrovie. LF
-
 Art. 84
+
+Ferrovie
 
 Competenze
 
@@ -3364,14 +3486,14 @@ stabilisce le esigenze in materia di personale, tecniche e organizzative concern
 
 viario.
 
-49
+50
 
 742.101
 
-Ferrovie
+Ferrovie. LF
 
-Capitolo 12: Disposizioni penali e misure amministrative219
-Art. 86220
+Capitolo 12: Disposizioni penali e misure amministrative231
+Art. 86232
 
 Contravvenzioni
 
@@ -3386,42 +3508,40 @@ genza, contravviene all’obbligo di diligenza (art. 17 cpv. 4), all’obbligo d
 3 Il Consiglio federale può dichiarare punibili le violazioni delle disposizioni d’appli-
 
 cazione o delle prescrizioni sull’uso.
-Art. 86a221
+Art. 86a233
 
 Infrazioni contro prescrizioni inerenti alla costruzione e all’esercizio
 
 1 È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque,
 
-intenzionalmente:222
+intenzionalmente:234
 a.
 
 esegue o fa eseguire un progetto di costruzione senza l’approvazione dei piani necessaria secondo l’articolo 18 o senza osservare le condizioni, gli oneri
 o le prescrizioni risultanti dalla procedura di approvazione dei piani;
 
-b.223 mette o fa mettere in servizio un impianto o un veicolo senza disporre dell’autorizzazione d’esercizio necessaria secondo l’articolo 18w, 23c o 23d o
+b.235 mette o fa mettere in servizio un impianto o un veicolo senza disporre dell’autorizzazione d’esercizio necessaria secondo l’articolo 18w, 23c o 23d o
 senza osservare le condizioni, gli oneri o le prescrizioni dell’autorizzazione
 d’esercizio;
 c.
 
 contravviene a una concessione rilasciata in virtù della presente legge;
 
-d. ed e224 ...
+d. ed e236 ...
 f.
 
 registra, conserva, utilizza o comunica segnali video violando l’articolo 16.
 
-g.225 ...
+g.237 ...
 
-219
+231
 
-220
-221
-222
-223
-224
-225
-
-50
+232
+233
+234
+235
+236
+237
 
 Originario avanti l’art. 88. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla
 Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183,
@@ -3440,17 +3560,19 @@ Introdotta dall’all. alla LF del 1° ott. 2010 (RU 2011 1119; FF 2009 4263). A
 dal n. 2 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205;
 FF 2013 6175).
 
+51
+
 742.101
 
-Ferrovie. LF
+Ferrovie
 
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
-quote giornaliere.226
-Art. 87227
+quote giornaliere.238
+Art. 87239
 
-Svolgimento di un’attività rilevante per la sicurezza
-in uno stato non idoneo a prestare servizio
+Svolgimento di un’attività rilevante per la sicurezza in uno stato non
+idoneo a prestare servizio
 
 1 Chiunque in stato di ebrietà svolge un’attività rilevante per la sicurezza nel settore
 
@@ -3464,7 +3586,7 @@ detentiva fino a tre anni o con una pena pecuniaria.
 3 Il superiore che intenzionalmente induce a un reato ai sensi dei capoversi 1 o 2 o
 
 non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
-Art. 87a228
+Art. 87a240
 
 Elusione di misure per accertare l’inidoneità a prestare servizio
 
@@ -3479,10 +3601,10 @@ punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 2 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non
 lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
 
-Art. 87b229
+Art. 87b241
 
-Svolgimento di un’attività rilevante per la sicurezza
-senza abilitazione
+Svolgimento di un’attività rilevante per la sicurezza senza
+abilitazione
 
 1 Chiunque intenzionalmente svolge un’attività rilevante per la sicurezza nel settore
 
@@ -3494,39 +3616,40 @@ quote giornaliere.
 3 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non
 
 lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
-226
+238
 
 Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
 ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-227 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
+239 Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
 in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-228 Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
+240 Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-229 Introdotto dal n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+241 Introdotto dal n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
 
-51
+52
 
 742.101
-Art. 88230
 
-Ferrovie
+Ferrovie. LF
+
+Art. 88242
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale231 sono perseguiti d’ufficio se sono commessi
+I reati previsti dal Codice penale243 sono perseguiti d’ufficio se sono commessi
 contro gli impiegati delle imprese ferroviarie titolari di una concessione secondo
 l’articolo 5 durante il loro servizio.
-Art. 88a232
+Art. 88a244
 
 Competenza
 
 1 Il perseguimento e il giudizio delle infrazioni alle disposizioni del presente capitolo
 
 competono ai Cantoni.
-2 ...233
+2 ...245
 
-Art. 89234
+Art. 89246
 
 Misure amministrative
 
@@ -3548,29 +3671,26 @@ rilascio non siano più adempiute.
 
 presa ferroviaria titolare di una concessione secondo l’articolo 5 della presente legge
 o di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20
-marzo 2009235 sul trasporto di viaggiatori che nell’esercizio delle loro funzioni
+marzo 2009247 sul trasporto di viaggiatori che nell’esercizio delle loro funzioni
 hanno ripetutamente dato adito a reclami fondati devono essere destituiti da tali
 funzioni.
-4 Le
+4 Le misure di cui ai capoversi 1–3 possono essere prese indipendentemente dal-
 
-misure di cui ai capoversi 1–3 possono essere prese indipendentemente
-dall’avvio e dall’esito di un procedimento penale.
-Art. 89a236
+l’avvio e dall’esito di un procedimento penale.
+Art. 89a248
 
 Obbligo di notifica
 
 Le autorità di polizia e penali notificano all’autorità competente tutte le infrazioni
 passibili di misure secondo l’articolo 89.
 
-230
-231
-232
-233
-234
-235
-236
-
-52
+242
+243
+244
+245
+246
+247
+248
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
@@ -3585,11 +3705,12 @@ RS 745.1
 Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
+53
+
 742.101
+Art. 89b249
 
-Ferrovie. LF
-
-Art. 89b237
+Ferrovie
 
 Decisioni della CAF
 
@@ -3603,13 +3724,13 @@ l’obbligo di fornire informazioni (art. 40abis cpv. 4), è punito con la multa
 20 000 franchi.
 3 La CAF persegue e giudica le infrazioni di cui al presente articolo. Si applica la
 
-legge federale del 22 marzo 1974238 sul diritto penale amministrativo.
-Art. 90239
+legge federale del 22 marzo 1974250 sul diritto penale amministrativo.
+Art. 90251
 
-Capitolo 13: Disposizioni finali240
+Capitolo 13: Disposizioni finali252
 Art. 91
 
-Validità delle vecchie concessioni241
+Validità delle vecchie concessioni253
 
 1 Le
 
@@ -3625,19 +3746,21 @@ alla scadenza di questa.
 
 fino alla loro scadenza sia come concessioni per la costruzione e l’esercizio
 dell’infrastruttura sia come concessioni per il trasporto regolare di viaggiatori ai
-sensi dell’articolo 6 della legge del 20 marzo 2009242 sul trasporto di viaggiatori.243
+sensi dell’articolo 6 della legge del 20 marzo 2009254 sul trasporto di viaggiatori.255
 4 Per le concessioni dell’infrastruttura rilasciate prima dell’entrata in vigore della
 presente disposizione, l’interesse pubblico secondo l’articolo 6 capoverso 1 lettera a
-della presente legge è presunto se per l’infrastruttura sono versati contributi d’indennità.244
+della presente legge è presunto se per l’infrastruttura sono versati contributi d’indennità.256
 
-237
-238
-239
-240
-241
-242
-243
-244
+249
+250
+251
+252
+253
+254
+255
+256
+
+54
 
 Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle
 ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
@@ -3654,30 +3777,27 @@ dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
 dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
-53
-
 742.101
 
-Ferrovie
+Ferrovie. LF
 
-Art. 92245
+Art. 92257
 Art. 93
 
 Liquidazione forzata e concordato dopo la revoca della concessione
 
 1 Se la concessione è revocata in virtù dell’articolo 8 della presente legge, la liqui-
 
-dazione forzata dell’impresa ferroviaria è disciplinata dalla legge federale
-dell’11 aprile 1889246 sull’esecuzione e sul fallimento. I beni costituiti in pegno
-conformemente all’articolo 9 della legge federale del 25 settembre 1917247 concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la
+dazione forzata dell’impresa ferroviaria è disciplinata dalla legge federale dell’11 aprile 1889258 sull’esecuzione e sul fallimento. I beni costituiti in pegno
+conformemente all’articolo 9 della legge federale del 25 settembre 1917259 concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la
 liquidazione forzata di queste imprese sono invece realizzati e ripartiti secondo detta
-legge. Per il rimanente è applicabile il suo articolo 15.248
+legge. Per il rimanente è applicabile il suo articolo 15.260
 2 Lo stesso vale per il concordato. È applicabile l’articolo 52 numeri 1 e 3 a 7 della
 
 legge federale del 25 settembre 1917 concernente la costituzione di pegni sulle
 imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese.
-Art. 94249
-Art. 95250
+Art. 94261
+Art. 95262
 
 Applicazione della legislazione sulle ferrovie ad altre imprese
 
@@ -3690,31 +3810,29 @@ Modificazione o abrogazione di disposizioni
 
 1 Tutte le disposizioni contrarie alla presente legge sono abrogate, segnatamente:
 
-245
-246
-247
-248
-249
-250
-251
-252
-253
-
-54
+257
+258
+259
+260
+261
+262
+263
+264
+265
 
 1.
 
-la legge federale del 23 dicembre 1872251 su la costruzione e l’esercizio delle
+la legge federale del 23 dicembre 1872263 su la costruzione e l’esercizio delle
 strade ferrate sul territorio della Confederazione Svizzera;
 
 2.
 
-la legge federale del 28 giugno 1889252 sulle casse di soccorso delle società
+la legge federale del 28 giugno 1889264 sulle casse di soccorso delle società
 di ferrovie e di piroscafi;
 
 3.
 
-la legge federale del 28 giugno 1895253 sul diritto di voto degli azionisti delle
+la legge federale del 28 giugno 1895265 sul diritto di voto degli azionisti delle
 società ferroviarie e sulla partecipazione dello Stato all’amministrazione di
 queste;
 
@@ -3732,65 +3850,71 @@ in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [CS 8 576]
 [CS 7 217]
 
-Ferrovie. LF
+55
 
 742.101
 
+Ferrovie
+
 4.
 
-la legge federale del 27 marzo 1896254 sulla contabilità delle strade ferrate;
+la legge federale del 27 marzo 1896266 sulla contabilità delle strade ferrate;
 
 5.
 
-la legge federale del 21 dicembre 1899255 concernente la costruzione e
+la legge federale del 21 dicembre 1899267 concernente la costruzione e
 l’esercizio delle ferrovie secondarie svizzere, riservato l’articolo 92 della
 presente legge;
 
 6.
 
-la legge federale del 18 giugno 1914256 sulle tasse da pagarsi per le concessioni di imprese di trasporto;
+la legge federale del 18 giugno 1914268 sulle tasse da pagarsi per le concessioni di imprese di trasporto;
 
 7.
 
-l’articolo 111 lettere c a e della legge federale del 16 dicembre 1943257 sulla
+l’articolo 111 lettere c a e della legge federale del 16 dicembre 1943269 sulla
 organizzazione giudiziaria;
 
 8.
 
-gli articoli 9 e 11 ultimo periodo della legge federale del 18 febbraio 1878258
+gli articoli 9 e 11 ultimo periodo della legge federale del 18 febbraio 1878270
 su la polizia delle strade ferrate;
 
 9.
 
-l’articolo 17 capoverso 1 della legge del 29 marzo 1950259 sulle imprese filoviarie;
+l’articolo 17 capoverso 1 della legge del 29 marzo 1950271 sulle imprese filoviarie;
 
-10. il decreto federale del 23 dicembre 1904260 che autorizza il Consiglio federale a consentire modificazioni del sistema d’esercizio delle strade ferrate;
-11. il decreto federale del 14 dicembre 1921261 concernente il calcolo del prodotto netto delle ferrovie private, riservato l’articolo 92 della presente legge;
-12. il decreto federale del 21 giugno 1907262 che applica la legislazione federale
-in materia di espropriazione per causa di utilità pubblica alle imprese di navigazione concedute.
+10. il decreto federale del 23 dicembre 1904272 che autorizza il Consiglio federale a consentire modificazioni del sistema d’esercizio delle strade ferrate;
+11. il decreto federale del 14 dicembre 1921273 concernente il calcolo del prodotto netto delle ferrovie private, riservato l’articolo 92 della presente legge;
+12. il decreto federale del 21 giugno 1907274 che applica la legislazione federale
+in materia di espropriazione per causa di utilità pubblica alle imprese di
+navigazione concedute.
 2 Riservati i diritti e i crediti che ne derivano alla Confederazione, ai Cantoni, ai
 
 Comuni e ai privati, sono abrogati:
-13. la legge federale del 2 ottobre 1919263 concernente il soccorso finanziario da
+13. la legge federale del 2 ottobre 1919275 concernente il soccorso finanziario da
 accordarsi alle imprese private di strade ferrate e di navigazione a vapore allo
 scopo di promuoverne l’elettrificazione;
-14. la legge federale del 6 aprile 1939264 concernente il soccorso a favore delle
+14. la legge federale del 6 aprile 1939276 concernente il soccorso a favore delle
 imprese private ferroviarie e di navigazione;
-15. a legge federale del 21 dicembre 1949265 che completa quella concernente il
+15. a legge federale del 21 dicembre 1949277 che completa quella concernente il
 soccorso a favore delle imprese private ferroviarie e di navigazione;
+16. il decreto federale del 18 giugno 1907278 che accorda al Cantone dei Grigioni
+una sovvenzione di cinque milioni di franchi per la costruzione di linee ferroviarie da Bevers a Schuls e da Ilanz a Disentis;
+266
+267
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
 
-254
-255
-256
-257
-258
-259
-260
-261
-262
-263
-264
-265
+56
 
 [CS 7 220]
 [CS 7 117; RU 1949 563 art. 55 lett. c, 1997 2465 allegato n. 17, 1998 2835 n. II 1]
@@ -3806,18 +3930,14 @@ RS 744.21
 [CS 7 247; RU 1950 I 359 art. 1 e 2]
 [RU 1950 I 359]
 
-55
-
 742.101
 
-Ferrovie
+Ferrovie. LF
 
-16. il decreto federale del 18 giugno 1907266 che accorda al Cantone dei Grigioni
-una sovvenzione di cinque milioni di franchi per la costruzione di linee ferroviarie da Bevers a Schuls e da Ilanz a Disentis;
-17. il decreto federale del 18 dicembre 1918267 concernente il soccorso finanziario alle imprese di trasporto in condizioni critiche;
-18. il decreto federale del 22 ottobre 1937268 concernente il soccorso per mantenere in esercizio le imprese ferroviarie e di navigazione private minacciate
+17. il decreto federale del 18 dicembre 1918279 concernente il soccorso finanziario alle imprese di trasporto in condizioni critiche;
+18. il decreto federale del 22 ottobre 1937280 concernente il soccorso per mantenere in esercizio le imprese ferroviarie e di navigazione private minacciate
 dalla crisi.
-3 ...269
+3 ...281
 
 Art. 97
 
@@ -3825,30 +3945,28 @@ Entrata in vigore ed esecuzione
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge ed
 emana le disposizioni d’esecuzione. Ove la presente legge attribuisca compiti ai
-Cantoni, essi emaneranno le necessarie disposizioni di esecuzione.270
-Data dell’entrata in vigore: 1° luglio 1958271
+Cantoni, essi emaneranno le necessarie disposizioni di esecuzione.282
+Data dell’entrata in vigore: 1° luglio 1958283
 
-Disposizioni finali della modifica del 24 marzo 1995272
-Disposizioni finali della modifica del 20 marzo 1998273
-Disposizioni finali della modifica del 18 giugno 1999274
-1 Il decreto federale del 21 giugno 1991275 concernente la procedura d’approvazione
+Disposizioni finali della modifica del 24 marzo 1995284
+Disposizioni finali della modifica del 20 marzo 1998285
+Disposizioni finali della modifica del 18 giugno 1999286
+1 Il decreto federale del 21 giugno 1991287 concernente la procedura d’approvazione
 
 dei piani per i grandi progetti ferroviari è abrogato.
 
-266
-267
-268
-269
-270
-271
-272
+278
+279
+280
+281
+282
+283
+284
 
-273
+285
 
-274
-275
-
-56
+286
+287
 
 [CS 7 240]
 [CS 7 244]
@@ -3866,47 +3984,54 @@ FF 2005 2183, 2007 2457).
 RU 1999 3071; FF 1998 2029
 [RU 1991 1319]
 
-Ferrovie. LF
-
-742.101
-
-2 Le domande pendenti al momento dell’entrata in vigore della presente legge sono
-
-giudicate secondo il nuovo diritto.
-3 Ai ricorsi pendenti si applica il diritto procedurale previgente.
-
-Disposizione transitoria della modifica del 20 marzo 2009276
-L’infrastruttura ferroviaria delle FFS già esistente all’entrata in vigore del numero 13
-della legge federale del 20 marzo 2009277 sulla Riforma delle ferrovie 2 è considerata concessionaria sino al 31 dicembre 2020. Le modifiche e i rinnovi sono retti dalle
-disposizioni della presente legge.
-
-Disposizione transitoria della modifica del 16 marzo 2012278
-Il Consiglio federale stabilisce fino a quando la prova che un sottosistema secondo
-l’articolo 23c soddisfa i requisiti essenziali può essere fornita in altro modo che non
-mediante un attestato di conformità rilasciato da un organismo di valutazione della
-conformità.
-
-276
-277
-278
-
-RU 2009 5597; FF 2005 2183, 2007 2457
-RU 2009 5602
-RU 2012 5619; FF 2011 823
-
 57
 
 742.101
 
 Ferrovie
 
-Allegato279
+2 Le domande pendenti al momento dell’entrata in vigore della presente legge sono
 
-279
+giudicate secondo il nuovo diritto.
+3 Ai ricorsi pendenti si applica il diritto procedurale previgente.
+
+Disposizione transitoria della modifica del 20 marzo 2009288
+L’infrastruttura ferroviaria delle FFS già esistente all’entrata in vigore del numero 13
+della legge federale del 20 marzo 2009289 sulla Riforma delle ferrovie 2 è considerata concessionaria sino al 31 dicembre 2020. Le modifiche e i rinnovi sono retti dalle
+disposizioni della presente legge.
+
+Disposizione transitoria della modifica del 16 marzo 2012290
+Il Consiglio federale stabilisce fino a quando la prova che un sottosistema secondo
+l’articolo 23c soddisfa i requisiti essenziali può essere fornita in altro modo che non
+mediante un attestato di conformità rilasciato da un organismo di valutazione della
+conformità.
+
+288
+289
+290
 
 58
+
+RU 2009 5597; FF 2005 2183, 2007 2457
+RU 2009 5602
+RU 2012 5619; FF 2011 823
+
+Ferrovie. LF
+
+742.101
+Allegato291
+
+291
 
 Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
 procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dal n. 2
 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013
 6175).
+
+59
+
+742.101
+
+60
+
+Ferrovie
