@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2015-03-04"
-source: "https://www.lexfind.ch/tolv/173083/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/173084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -122,9 +122,9 @@ k) d'exécuter les missions relevant de la compétence du canton énoncées dans
 
 Chapitre V Emissions
 Section 1 Véhicules et infrastructures destinées aux transports
-Art. 8 (6) Limitation préventive des émissions dues aux véhicules
-Le service cantonal des véhicules ainsi que la gendarmerie veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en matière de limitation
-des émissions des véhicules, soient respectées et correctement appliquées.
+Art. 8 (9) Limitation préventive des émissions dues aux véhicules
+Le service cantonal des véhicules ainsi que la police veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en matière de limitation des
+émissions des véhicules, soient respectées et correctement appliquées.
 Art. 9 Limitation préventive des émissions dues aux infrastructures destinées aux transports
 Pour les infrastructures destinées aux transports, l'autorité compétente, sur préavis du service de l’air, du bruit et des rayonnements non ionisants (3), ordonne que soient prises toutes
 les mesures de limitation préventives des émissions dues au trafic que la technique et l'exploitation permettent et qui sont économiquement supportables.
@@ -327,6 +327,7 @@ a. : 17/3
 6. n.t. : 8
 7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 8. n.t. : 14
+9. n.t. : 8
 
 06.06.2012 13.06.2012
 31.10.2012 07.11.2012
@@ -338,3 +339,4 @@ a. : 17/3
 16.04.2014 23.04.2014
 15.05.2014 15.05.2014
 25.02.2015 04.03.2015
+15.06.2016 01.07.2016
