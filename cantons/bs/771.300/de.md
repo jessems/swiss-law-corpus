@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "771.300"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/771.300/versions/2704/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/771.300/versions/3845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend Einführung des Bundesgesetzes über Nutzbarmachung der Wasserkräfte
 
-Vom 10. Januar 1918 (Stand 1. Januar 2009)
+Vom 10. Januar 1918 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -41,9 +41,7 @@ auf den Antrag des Regierungsrates, erlässt zur Einführung des Bundesgesetzes 
 
 <sup>2</sup> Der Regierungsrat entscheidet ferner über die Beiziehung von Gemeinden, Körperschaften und Privaten zu den Kosten, die dem Kanton gemäss der Bundesgesetzgebung für Werke des Bundes im Interesse einer bessern Ausnützung der Wasserkräfte und der Schiffahrt auferlegt werden.
 
-###### § 5
-
-<sup>1</sup> Streitigkeiten zwischen dem Kanton und dem Beliehenen über die aus der Verleihung eines Wasserrechtes entspringenden Rechte und Pflichten entscheidet als einzige kantonale Instanz eine Kammer des Zivilgerichts.
+###### § 5 \* …
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und tritt sofort in Kraft und Wirksamkeit.
 
@@ -56,6 +54,7 @@ KB 12.01.1918
 | 10.01.1918 | 10.01.1918 | Erlass | Erstfassung | KB 12.01.1918 |
 | 17.11.1999 | 01.01.2001 | § 2 Abs. 2 | geändert | - |
 | 10.12.2008 | 01.01.2009 | § 2 Abs. 1 | geändert | - |
+| 03.06.2015 | 01.07.2016 | § 5 | aufgehoben | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -64,5 +63,6 @@ KB 12.01.1918
 | Erlass | 10.01.1918 | 10.01.1918 | Erstfassung | KB 12.01.1918 |
 | § 2 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
 | § 2 Abs. 2 | 17.11.1999 | 01.01.2001 | geändert | - |
+| § 5 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
 
 [^1]: SR 721.80.
