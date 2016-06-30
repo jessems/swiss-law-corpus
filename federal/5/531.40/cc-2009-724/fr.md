@@ -4,8 +4,8 @@ sr: "531.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/724"
 title: "Ordonnance du 4 novembre 2009 sur les interventions et les tâches des entreprises de transport titulaires d'une concession dans des situations particulières ou extraordinaires"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20100101-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ dans des situations particulières ou extraordinaires
 
 531.40
 
-du 4 novembre 2009 (Etat le 1er janvier 2010)
+du 4 novembre 2009 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
-vu l’art. 6 de la loi du 19 décembre 2008 sur le transport de marchandises1,
+vu l’art. 6, al. 2, de la loi du 25 septembre 2015 sur le transport de marchandises1,
 vu l’art. 41 de la loi du 20 mars 2009 sur le transport de voyageurs2,
 vu l’art. 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer3
-vu l’art. 22 de la loi du 8 octobre 1982 sur l’approvisionnement du pays4,
+vu l’art. 22 de la loi du 8 octobre 1982 sur l’approvisionnement du pays4,5
 arrête:
+
 Art. 1
 
 Objet
@@ -42,23 +43,17 @@ d’une concession pour le transport régulier et professionnel de voyageurs ou
 de marchandises par trains, trolleybus, installations à câbles, bateaux ou
 véhicules à moteur, ou
 
-b.
-
-d’une autorisation au sens de l’art. 9 de la loi fédérale du 20 décembre 1957
+b.6 d’une autorisation au sens de l’art. 8c de la loi fédérale du 20 décembre 1957
 sur les chemins de fer.
-
 Art. 3
 
-Mesures préparatoires lors de situations particulières
-ou extraordinaires
+Mesures préparatoires lors de situations particulières ou
+extraordinaires
 
 1 Les entreprises de transport visées à l’art. 2 sont tenues de prendre des mesures
 
 préparatoires leur permettant, lors de situations particulières ou extraordinaires,
 d’effectuer en priorité les transports relevant de la coopération nationale en matière
-de sécurité avec les moyens disponibles tout en maintenant les autres prestations de
-transport dans la mesure du possible.
-
 RO 2009 5937
 1
 RS 742.41
@@ -68,6 +63,12 @@ RS 745.1
 RS 742.101
 4
 RS 531
+5
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 25 mai 2016 sur le transport des
+marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+6
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 25 mai 2016 sur le transport des
+marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 
 1
 
@@ -75,6 +76,8 @@ RS 531
 
 Approvisionnement économique
 
+de sécurité avec les moyens disponibles tout en maintenant les autres prestations de
+transport dans la mesure du possible.
 2 Les
 
 mesures préparatoires doivent être propres à garantir sans interruption le
@@ -165,7 +168,7 @@ b.
 les prisonniers de guerre et les internés;
 
 Interventions et tâches des entreprises de transport au bénéfice
-d’une concession dans des situations particulières ou extraordinaires
+d’une concession dans des situations particulières ou extraordinaires. O
 
 c.
 
@@ -208,14 +211,14 @@ Abrogation du droit en vigueur
 
 L’ordonnance du 29 novembre 1995 relative à la coordination et à l’exploitation des
 entreprises de la Confédération et des entreprises au bénéfice d’une concession
-fédérale lors de situations extraordinaires5 est abrogée.
+fédérale lors de situations extraordinaires7 est abrogée.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-5
+7
 
 [RO 1995 5362, 1997 2779 ch. II 34]
 
