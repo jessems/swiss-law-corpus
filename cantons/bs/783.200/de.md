@@ -3,174 +3,153 @@ jurisdiction: "BS"
 number: "783.200"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2010-04-09"
-source: "https://www.lexfind.ch/tolv/14061/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/186253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3394"
 format: "pdf"
 ---
 
+783.200
+
+Kantonale Gewässerschutzverordnung
+
+Kantonale Gewässerschutzverordnung
+
+1)
+
+Vom 12. Dezember 2000 (Stand 1. Juli 2016)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer (GSchG) vom 24. Januar
+1991 2), die Gewässerschutzverordnung (GSchV) vom 28. Oktober 1998 3), die Verordnung über den
+Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF) vom 1. Juli 1998 4) und das Bauund Planungsgesetz (BPG) vom 17. November 1999 5),
+beschliesst:
+
+A. Entwässerungspläne
+§ 1
+
+1. Regionaler Entwässerungsplan (REP)
+
+Der Regierungsrat erstellt einen regionalen Entwässerungsplan (REP), um die Gewässerschutzmassnahmen im Kantonsgebiet aufeinander abzustimmen. Er koordiniert dabei seine Tätigkeiten im Ein zugsgebiet der Gewässer mit den Nachbarn.
+1
+
+§ 2
+
+2. Generelle Entwässerungspläne (GEP)
+
+Der Regierungsrat (für die Stadt Basel) und die Gemeinden erstellen je einen generellen Entwässe rungsplan (GEP) auf der Stufe eines Entwässerungskonzeptes
+2
+Die generellen Entwässerungspläne der Gemeinden bedürfen der Genehmigung des Departements für
+Wirtschaft, Soziales und Umwelt. In strittigen Fällen entscheidet der Regierungsrat.
+1
+
+B. Gewässer
+§ 3
+
+1. Ökologische Aufwertung der Fliessgewässer
+
+Das Departement für Wirtschaft, Soziales und Umwelt erstellt ein Konzept zur ökologischen Aufwertung der Fliessgewässer. Es berücksichtigt dabei auch die Austauschprozesse zwischen Fluss- und
+Grundwasser. Es analysiert und überwacht die ökologische Situation der Gewässer und legt Entwicklungsziele fest.
+2
+Es sorgt für die Umsetzung der für das Erreichen der Ziele notwendigen Massnahmen und führt eine
+periodische Erfolgskontrolle durch.
+1
+
+§ 4
+
+2. Einleitung und Versickerung von Abwasser 6)
+
+Eine Bewilligung des Amtes für Umwelt und Energie ist erforderlich für die Einleitung von Abwasser in ein Gewässer sowie für die Versickerung von Abwasser.
+2
+Die Bewilligung für die Einleitung von Abwasser in ein Gewässer bzw. die Versickerung von Ab wasser wird erteilt, wenn die Anforderungen des eidgenössischen und kantonalen Rechts erfüllt sind.
+1
+
+1)
+
+2)
+3)
+4)
+5)
+6)
+
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der
+Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 91 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Ver ordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 2 Abs. 2; 3 Abs. 1; 12 Abs. 1 lit. a und lit. b; 14 Abs. 1 und
+3; 15; 20 Abs. 1; 22; 25 Abs. 3; 26 Abs. 1, 2 und 3; 27).
+SR 814.20.
+SR 814.201.
+SR 814.202.
+SG 730.100.
+§ 4: Abs. 1 und 2 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 9. 4. 2010); Abs. 2a eingefügt durch denselben RRB; Abs. 3–5 in der
+Fassung des RRB vom 7. 11. 2006 (wirksam seit 12. 11. 2006).
+
+1
+
 Kantonale Gewässerschutzverordnung
 
 783.200
 
-Kantonale Gewässerschutzverordnung 1)
-Vom 12. Dezember 2000 (Stand 9. April 2010)
-Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der
-Gewässer (GSchG) vom 24. Januar 1991 2), die Gewässerschutzverordnung (GSchV) vom 28. Oktober 1998 3), die Verordnung über den
-Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (VWF)
-vom 1. Juli 1998 4) und das Bau- und Planungsgesetz (BPG) vom 17.
-November 1999 5),
-beschliesst:
-
-A. Entwässerungspläne
-§ 1.
-
-1. Regionaler Entwässerungsplan (REP)
-
-Der Regierungsrat erstellt einen regionalen Entwässerungsplan
-(REP), um die Gewässerschutzmassnahmen im Kantonsgebiet aufeinander abzustimmen. Er koordiniert dabei seine Tätigkeiten im Einzugsgebiet der Gewässer mit den Nachbarn.
-1
-
-§ 2.
-
-2. Generelle Entwässerungspläne (GEP)
-
-Der Regierungsrat (für die Stadt Basel) und die Gemeinden erstellen je einen generellen Entwässerungsplan (GEP) auf der Stufe eines
-Entwässerungskonzeptes
-2
-Die generellen Entwässerungspläne der Gemeinden bedürfen der
-Genehmigung des Departements für Wirtschaft, Soziales und Umwelt. In strittigen Fällen entscheidet der Regierungsrat.
-1
-
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 91 (wirksam seit 1. 1. 2009,
-publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die
-damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 2 Abs.
-2; 3 Abs. 1; 12 Abs. 1 lit. a und lit. b; 14 Abs. 1 und 3; 15; 20 Abs. 1; 22; 25
-Abs. 3; 26 Abs. 1, 2 und 3; 27).
-2)
-SR 814.20.
-3)
-SR 814.201.
-4)
-SR 814.202.
-5)
-SG 730.100.
-1)
-
-1
-
-783.200
-
-Gewässerschutz
-
-B. Gewässer
-§ 3.
-
-1. Ökologische Aufwertung der Fliessgewässer
-
-Das Departement für Wirtschaft, Soziales und Umwelt erstellt ein
-Konzept zur ökologischen Aufwertung der Fliessgewässer. Es berücksichtigt dabei auch die Austauschprozesse zwischen Fluss- und
-Grundwasser. Es analysiert und überwacht die ökologische Situation
-der Gewässer und legt Entwicklungsziele fest.
-2
-Es sorgt für die Umsetzung der für das Erreichen der Ziele notwendigen Massnahmen und führt eine periodische Erfolgskontrolle
-durch.
-1
-
-§ 4.
-
-2. Einleitung und Versickerung von Abwasser 6)
-
-Eine Bewilligung des Amtes für Umwelt und Energie ist erforderlich
-für die Einleitung von Abwasser in ein Gewässer sowie für die Versickerung von Abwasser.
-2
-Die Bewilligung für die Einleitung von Abwasser in ein Gewässer
-bzw. die Versickerung von Abwasser wird erteilt, wenn die Anforderungen des eidgenössischen und kantonalen Rechts erfüllt sind.
-2bis
-Schnee von öffentlichen Strassen, Plätzen und Gleisen darf an den
-vom Amt für Umwelt und Energie bezeichneten Stellen in fliessende
-Gewässer geschüttet werden. Das Amt Umwelt und Energie erstellt
-dafür ein Merkblatt.
+Schnee von öffentlichen Strassen, Plätzen und Gleisen darf an den vom Amt für Umwelt und Energie bezeichneten Stellen in fliessende Gewässer geschüttet werden. Das Amt Umwelt und Energie er stellt dafür ein Merkblatt.
 3
-Das Amt für Umwelt und Energie erstellt eine Richtlinie über die
-Entsorgung von Regenwasser.
+Das Amt für Umwelt und Energie erstellt eine Richtlinie über die Entsorgung von Regenwasser.
 4
-Die Gemeinden sind zuständig für die Bewilligung von Versickerungen von nicht verschmutztem Abwasser auf Gemeindegebiet.
+Die Gemeinden sind zuständig für die Bewilligung von Versickerungen von nicht verschmutztem
+Abwasser auf Gemeindegebiet.
 5
-Die Gemeinden unterbreiten dem Amt für Umwelt und Energie folgende Versickerungsbegehren in der Grundwasserschutzzone S3 zur
-Stellungnahme:
+Die Gemeinden unterbreiten dem Amt für Umwelt und Energie folgende Versickerungsbegehren in
+der Grundwasserschutzzone S3 zur Stellungnahme:
 a)
 von Industrie- und Gewerbebetrieben,
-b)
-von Bauten und Anlagen mit einer zu entwässernden Fläche
-von mehr als 500 m².
-Sie liefern ihm die nötigen Angaben zur Führung des Versickerungskatasters.
-1
+b) von Bauten und Anlagen mit einer zu entwässernden Fläche von mehr als 500 m².
+2bis
 
-§ 5.
+Sie liefern ihm die nötigen Angaben zur Führung des Versickerungskatasters.
+§ 5
 
 3. Bauliche Massnahmen in und an Gewässern
 
-Eingriffe in den Untergrund, die das Grundwasser beeinträchtigen
-können, sowie andere bauliche Massnahmen in und an ober- und unterirdischen Gewässern, für welche keine Bewilligung nötig ist, müssen dem Amt für Umwelt und Energie vorgängig gemeldet werden.
+Eingriffe in den Untergrund, die das Grundwasser beeinträchtigen können, sowie andere bauliche
+Massnahmen in und an ober- und unterirdischen Gewässern, für welche keine Bewilligung nötig ist,
+müssen dem Amt für Umwelt und Energie vorgängig gemeldet werden.
 2
 Die Meldungen müssen insbesondere Angaben enthalten über:
 a)
 Art und Umfang des Eingriffs,
-b)
-Auswirkungen auf die Funktionen des Gewässers,
+b) Auswirkungen auf die Funktionen des Gewässers,
 c)
 Massnahmen zum Schutz des Gewässers.
 1
 
-6)
-
-2
-
-§ 4: Abs. 1 und 2 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 9. 4.
-2010); Abs. 2a eingefügt durch denselben RRB; Abs. 3–5 in der Fassung des
-RRB vom 7. 11. 2006 (wirksam seit 12. 11. 2006).
-
-Kantonale Gewässerschutzverordnung
-
-783.200
-
-Das Amt für Umwelt und Energie sorgt in Zusammenarbeit mit den
-übrigen betroffenen Fachstellen dafür, dass die Anforderungen des
-eidgenössischen und kantonalen Rechts erfüllt werden.
+Das Amt für Umwelt und Energie sorgt in Zusammenarbeit mit den übrigen betroffenen Fachstellen
+dafür, dass die Anforderungen des eidgenössischen und kantonalen Rechts erfüllt werden.
 4
-Die aus Eingriffen in den Untergrund gewonnenen geologischhydrogeologischen Kenntnisse sind dem Amt für Umwelt und Energie zur
-Verfügung zu stellen.
+Die aus Eingriffen in den Untergrund gewonnenen geologischhydrogeologischen Kenntnisse sind
+dem Amt für Umwelt und Energie zur Verfügung zu stellen.
 3
 
 C. Anlagen mit wassergefährdenden Flüssigkeiten
-§ 6.
+§ 6
 
 1. Bewilligungs- und Meldepflicht
 
-Die Bewilligungs- und Meldepflicht für Anlagen mit wassergefährdenden Flüssigkeiten richtet sich nach der Verordnung über den
-Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom 1.
-Juli 1998.
+Die Bewilligungs- und Meldepflicht für Anlagen mit wassergefährdenden Flüssigkeiten richtet sich
+nach der Verordnung über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten vom 1. Juli
+1998.
 2
 Bewilligungsinstanz ist das Amt für Umwelt und Energie. Die Bewilligung wird erteilt, wenn die Anlagen dem Stand der Technik entsprechen und für den vorgesehenen Gebrauch taugen.
 3
-Ist mit der Errichtung, Änderung oder Erweiterung der Anlage eine
-bauliche Massnahme verbunden, so ist das Bauinspektorat 7) Bewilligungsinstanz.
+Ist mit der Errichtung, Änderung oder Erweiterung der Anlage eine bauliche Massnahme verbunden,
+so ist das Bauinspektorat 7) Bewilligungsinstanz.
 1
 
-§ 7. 8)
+§ 7 8)
 
 2. Bewilligung zur Ausführung von Revisionsarbeiten
 
-§ 8.
+§ 8
 
 3. Revisionsarbeiten 9)
 
-Unternehmen, welche Revisionsarbeiten an Anlagen mit wassergefährdenden Flüssigkeiten durchführen, müssen den Beginn der Revisionsarbeiten mindestens 2 Arbeitstage vorher dem Amt für Umwelt
-und Energie schriftlich melden. Sie müssen die Revisionsrapporte
-über die durchgeführten Arbeiten sowie die Feststellungen über den
-Zustand der Anlage dem Amt für Umwelt und Energie innert Monatsfrist nach Abschluss der Revision zustellen.
+Unternehmen, welche Revisionsarbeiten an Anlagen mit wassergefährdenden Flüssigkeiten durchführen, müssen den Beginn der Revisionsarbeiten mindestens 2 Arbeitstage vorher dem Amt für Um welt und Energie schriftlich melden. Sie müssen die Revisionsrapporte über die durchgeführten Arbeiten sowie die Feststellungen über den Zustand der Anlage dem Amt für Umwelt und Energie innert
+Monatsfrist nach Abschluss der Revision zustellen.
 1
 
 7)
@@ -179,495 +158,460 @@ Zustand der Anlage dem Amt für Umwelt und Energie innert Monatsfrist nach Absch
 
 § 6 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 7 aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 9. 4. 2010).
-§ 8 samt Titel in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 9. 4.
-2010).
+§ 8 samt Titel in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 9. 4. 2010).
 
-3
+2
+
+Kantonale Gewässerschutzverordnung
 
 783.200
 
-Gewässerschutz
-
 D. Gebäude- und Grundstückentwässerung
 D.I. Kanalisationsbewilligung
-§ 9.
+§ 9
 
 1. Bewilligungspflicht
 
-Soweit über Anlagen der Haus- und Grundstücksentwässerung und
-Anlagen zur Versickerung, zur Abwasservorbehandlung sowie über
-die Einleitung von Abwasser in die Kanalisation bzw. in ein Gewässer
-nicht im Baubewilligungsverfahren zu entscheiden ist, ist eine Kanalisationsbewilligung einzuholen. 10)
+Soweit über Anlagen der Haus- und Grundstücksentwässerung und Anlagen zur Versickerung, zur
+Abwasservorbehandlung sowie über die Einleitung von Abwasser in die Kanalisation bzw. in ein
+Gewässer nicht im Baubewilligungsverfahren zu entscheiden ist, ist eine Kanalisationsbewilligung
+einzuholen. 10)
 2
-Eine Kanalisationsbewilligung ist auch zu beantragen, wenn Anlagen geändert oder ersetzt werden sollen oder wenn Änderungen von
-Verfahren geplant sind, die die Qualität des Abwassers beeinflussen
-können.
+Eine Kanalisationsbewilligung ist auch zu beantragen, wenn Anlagen geändert oder ersetzt werden
+sollen oder wenn Änderungen von Verfahren geplant sind, die die Qualität des Abwassers beeinflussen können.
 3
-Für Anlagen, die nach der Bau- und Planungsverordnung nicht bewilligungspflichtig sind, ist auch keine Kanalisationsbewilligung nötig.
+Für Anlagen, die nach der Bau- und Planungsverordnung nicht bewilligungspflichtig sind, ist auch
+keine Kanalisationsbewilligung nötig.
 4
 Mit der Ausführung der Anlagen und mit der Ableitung von verschmutztem Abwasser darf erst begonnen werden, wenn die Kanalisationsbewilligung vollstreckbar ist.
 1
 
-§ 10.
-
-2. Kanalisationsbegehren
-
-Die Kanalisationsbewilligung ist mit einem Kanalisationsbegehren
-zu beantragen.
-2
-Das Kanalisationsbegehren muss die im Anhang festgehaltenen Angaben und Unterlagen enthalten.
+§ 10
 1
+2
 
-§ 11.
+Die Kanalisationsbewilligung ist mit einem Kanalisationsbegehren zu beantragen.
+Das Kanalisationsbegehren muss die im Anhang festgehaltenen Angaben und Unterlagen enthalten.
+
+§ 11
 1
 
 3. Voraussetzungen der Bewilligung
 
 Die Kanalisationsbewilligung wird erteilt,
 a)
-wenn die Abwasseranlagen dem Stand der Technik entsprechen und für den vorgesehenen Gebrauch taugen und
-b)
-wenn die Anforderungen des Bundesrechts an die Ableitung
-von verschmutztem Abwasser erfüllt sind.
+wenn die Abwasseranlagen dem Stand der Technik entsprechen und für den vorgesehenen
+Gebrauch taugen und
+b) wenn die Anforderungen des Bundesrechts an die Ableitung von verschmutztem Abwasser
+erfüllt sind.
 
-§ 12.
+§ 12
+1
+
+2. Kanalisationsbegehren
 
 4. Zuständigkeit
 
 Für die Erteilung von Kanalisationsbewilligungen ist zuständig:
 a)
-das Tiefbauamt für Bauten und Anlagen, die an die Kanalisation der Stadt Basel angeschlossen werden sollen;
-b)
-der Gemeinderat für Bauten und Anlagen, die an das Kanalisationsnetz einer der Gemeinden Bettingen oder Riehen angeschlossen werden sollen.
+das Tiefbauamt für Bauten und Anlagen, die an die Kanalisation der Stadt Basel angeschlos sen werden sollen;
+b) der Gemeinderat für Bauten und Anlagen, die an das Kanalisationsnetz einer der Gemeinden
+Bettingen oder Riehen angeschlossen werden sollen.
+
+Die Gemeinden legen Kanalisationsbegehren für Anlagen von Industrie- und Gewerbebetrieben dem
+Amt für Umwelt und Energie zur Beurteilung vor. Seine Anträge sind für sie verbindlich.
+3
+Das Tiefbauamt unterbreitet Kanalisationsbegehren mit Gewässerschutzrelevanz dem Amt für Umwelt und Energie zur Beurteilung. Seine Anträge sind für das Tiefbauamt verbindlich. 11)
 2
-Die Gemeinden legen Kanalisationsbegehren für Anlagen von Industrie- und Gewerbebetrieben dem Amt für Umwelt und Energie
-zur Beurteilung vor. Seine Anträge sind für sie verbindlich.
+
+§ 13
+
+5. Gültigkeit
+
+Die Kanalisationsbewilligung erlischt, wenn nicht innerhalb eines Jahres nach Eintritt der Rechtskraft
+mit der Erstellung der bewilligten Anlagen begonnen wird.
+2
+Im Zusammenhang mit einem Baubewilligungsverfahren erteilte Kanalisationsbewilligungen sind so
+lange gültig wie die Baubewilligung.
 1
 
 10)
+11)
 
-4
+§ 9 Abs. 1 in der Fassung von § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
+153.110).
+§ 12 Abs. 3 beigefügt durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
-§ 9 Abs. 1 in der Fassung von § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+3
 
 Kantonale Gewässerschutzverordnung
 
 783.200
 
-Das Tiefbauamt unterbreitet Kanalisationsbegehren mit Gewässerschutzrelevanz dem Amt für Umwelt und Energie zur Beurteilung.
-Seine Anträge sind für das Tiefbauamt verbindlich. 11)
-3
-
-§ 13.
-
-5. Gültigkeit
-
-Die Kanalisationsbewilligung erlischt, wenn nicht innerhalb eines
-Jahres nach Eintritt der Rechtskraft mit der Erstellung der bewilligten Anlagen begonnen wird.
-2
-Im Zusammenhang mit einem Baubewilligungsverfahren erteilte Kanalisationsbewilligungen sind so lange gültig wie die Baubewilligung.
-1
-
 D.II. Bauausführung
-§ 14.
+§ 14
 
 1. Zugelassene Unternehmen
 
-Mit Erstellung von Kanalisationsanschlussleitungen auf öffentlichem
-Grund und ihrem Anschluss an die öffentliche Kanalisation dürfen
-nur Unternehmen beauftragt werden, die dafür vom Tiefbauamt zugelassen sind (§ 162 BPG).
+Mit Erstellung von Kanalisationsanschlussleitungen auf öffentlichem Grund und ihrem Anschluss an
+die öffentliche Kanalisation dürfen nur Unternehmen beauftragt werden, die dafür vom Tiefbauamt
+zugelassen sind (§ 162 BPG).
 2
-Zugelassen werden Unternehmen, die sich über die nötigen Kenntnisse und die nötige Ausrüstung ausweisen.
+Zugelassen werden Unternehmen, die sich über die nötigen Kenntnisse und die nötige Ausrüstung
+ausweisen.
 3
-Das Tiefbauamt erstellt eine Liste der zugelassenen Untenehmen
-und gibt sie auf Verlangen ab.
+Das Tiefbauamt erstellt eine Liste der zugelassenen Untenehmen und gibt sie auf Verlangen ab.
 1
 
-§ 15.
+§ 15
 
 2. Überwachung
 
-Die Erstellung der Kanalisationsanschlussleitungen und der Kanalisationsanschluss werden vom Tiefbauamt oder von der zuständigen
-Gemeindeverwaltung überwacht.
+Die Erstellung der Kanalisationsanschlussleitungen und der Kanalisationsanschluss werden vom
+Tiefbauamt oder von der zuständigen Gemeindeverwaltung überwacht.
 1
 
-§ 16.
+§ 16
 
 3. Kontrollschacht
 
-Für alle Bauten, die neu an die öffentliche Kanalisation angeschlossen werden, muss der durch § 163 BPG vorgeschriebene Kontrollschacht erstellt werden. Bei bestehenden Bauten muss der Kontrollschacht erstellt werden, wenn die öffentliche Kanalisation oder die
-Grund- und Anschlussleitungen saniert werden.
+Für alle Bauten, die neu an die öffentliche Kanalisation angeschlossen werden, muss der durch § 163
+BPG vorgeschriebene Kontrollschacht erstellt werden. Bei bestehenden Bauten muss der Kontroll schacht erstellt werden, wenn die öffentliche Kanalisation oder die Grund- und Anschlussleitungen saniert werden.
 2
-Die ausführende Unternehmung muss die Arbeiten an den Abwasseranlagen spätestens einen Tag im Voraus der zuständigen Stelle
-melden.
+Die ausführende Unternehmung muss die Arbeiten an den Abwasseranlagen spätestens einen Tag im
+Voraus der zuständigen Stelle melden.
 1
 
-§ 17.
+§ 17
 
 4. Grundstückentwässerung
 
-Mit den Arbeiten im Innern der Liegenschaft darf erst begonnen
-werden, wenn die Anschlussleitung an die öffentliche Kanalisation erstellt ist. Für Ausnahmen ist eine Bewilligung der zuständigen Stelle
+Mit den Arbeiten im Innern der Liegenschaft darf erst begonnen werden, wenn die Anschlussleitung
+an die öffentliche Kanalisation erstellt ist. Für Ausnahmen ist eine Bewilligung der zuständigen Stelle
 nötig.
-1
-
-11)
-
-§ 12 Abs. 3 beigefügt durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-
-5
-
-783.200
-
-Gewässerschutz
-
-Im Untergrund liegende Leitungen und Einrichtungen dürfen erst
-verfüllt werden, wenn sie die zuständige Stelle kontrolliert hat.
+2
+Im Untergrund liegende Leitungen und Einrichtungen dürfen erst verfüllt werden, wenn sie die zuständige Stelle kontrolliert hat.
 3
-Die zuständige Stelle kann die Dichtheit der im Untergrund liegenden Leitungen und Einrichtungen vor der Verfüllung prüfen lassen.
+Die zuständige Stelle kann die Dichtheit der im Untergrund liegenden Leitungen und Einrichtungen
+vor der Verfüllung prüfen lassen.
 4
 Die Kanalisationsbewilligung sowie die genehmigten Kanalisationspläne müssen während der gesamten Bauzeit auf der Baustelle einsehbar sein.
-2
+1
 
-§ 18.
+§ 18
 
 5. Inbetriebnahme der Abwasseranlagen
 
-Die Bauherrschaft muss der zuständigen Stelle die Fertigstellung der
-Anlagen melden.
-2
-Wurden die Anlagen anders als nach den bewilligten Plänen ausgeführt, so müssen der zuständigen Stelle revidierte Pläne eingereicht
-werden
+Die Bauherrschaft muss der zuständigen Stelle die Fertigstellung der Anlagen melden.
+Wurden die Anlagen anders als nach den bewilligten Plänen ausgeführt, so müssen der zuständigen
+Stelle revidierte Pläne eingereicht werden
 3
-Abwasseranlagen dürfen erst in Betrieb genommen werden, wenn
-sie von der zuständigen Stelle abgenommen sind.
+Abwasseranlagen dürfen erst in Betrieb genommen werden, wenn sie von der zuständigen Stelle ab genommen sind.
 1
+2
 
-§ 19.
+§ 19
 
 6. Unterhaltspflicht
 
-Der Inhaber bzw. die Inhaberin einer Abwasseranlage ist verpflichtet, diese sachgemäss zu warten und zu unterhalten.
+Der Inhaber bzw. die Inhaberin einer Abwasseranlage ist verpflichtet, diese sachgemäss zu warten
+und zu unterhalten.
 2
-Die zuständige Stelle kann von den Inhabern bzw. den Inhaberinnen
-den Nachweis verlangen, dass ihre Abwasseranlagen den Anforderungen entsprechen.
+Die zuständige Stelle kann von den Inhabern bzw. den Inhaberinnen den Nachweis verlangen, dass
+ihre Abwasseranlagen den Anforderungen entsprechen.
 3
 Ungenügend unterhaltene oder schadhafte Abwasseranlagen müssen instandgestellt werden.
 1
 
-E. Kanalisationen
-§ 20.
-
-1. Öffentliche Kanalisationen
-
-Das Bau- und Verkehrsdepartement und die Gemeinden erstellen
-und unterhalten die Anlagen zur Sammlung und Ableitung des Abwassers.
-2
-Die zuständige Stelle kann festlegen, wo Grundstücke an die Kanalisation anzuschliessen sind.
-1
-
-§ 21.
-
-2. Private Kanalisationen
-
-Für private Kanalisationen gelten die Bestimmungen über Gebäudeund Grundstückentwässerungen sinngemäss.
-1
-
-6
+4
 
 Kantonale Gewässerschutzverordnung
 
 783.200
 
+E. Kanalisationen
+§ 20
+
+1. Öffentliche Kanalisationen
+
+Das Bau- und Verkehrsdepartement und die Gemeinden erstellen und unterhalten die Anlagen zur
+Sammlung und Ableitung des Abwassers.
+2
+Die zuständige Stelle kann festlegen, wo Grundstücke an die Kanalisation anzuschliessen sind.
+1
+
+§ 21
+
+2. Private Kanalisationen
+
+Für private Kanalisationen gelten die Bestimmungen über Gebäude- und Grundstückentwässerungen
+sinngemäss.
+1
+
 F. Abwasserreinigung
-§ 22.
-Das Departement für Wirtschaft, Soziales und Umwelt sorgt für die
-Erstellung und den Betrieb von zentralen öffentlichen Abwasserreinigungsanlagen.
+§ 22
+Das Departement für Wirtschaft, Soziales und Umwelt sorgt für die Erstellung und den Betrieb von
+zentralen öffentlichen Abwasserreinigungsanlagen.
 1
 
 G. Finanzierung
 G.I. Kanalisationsbeiträge
-§ 23.
-Der Kanalisationsbeitrag beträgt Fr. 30.– pro Quadratmeter der
-massgebenden Grundstücksfläche nach § 167 BPG.
+§ 23
+Der Kanalisationsbeitrag beträgt Fr. 30.– pro Quadratmeter der massgebenden Grundstücksfläche
+nach § 167 BPG.
 1
 
 G.II. Abwassergebühren
-§ 24.
+§ 24
 
 1. Gebührenpflicht
 
-Wer Abwasser in die öffentliche Kanalisation einleitet, muss für die
-Ableitung und die Reinigung eine Gebühr bezahlen.
+Wer Abwasser in die öffentliche Kanalisation einleitet, muss für die Ableitung und die Reinigung
+eine Gebühr bezahlen.
 2
-Die Gebühr für die Ableitung des Abwassers in die Kanalisation der
-Stadt Basel berechnet sich wie folgt:
+Die Gebühr für die Ableitung des Abwassers in die Kanalisation der Stadt Basel berechnet sich wie
+folgt:
 a)
 für bezogenes Wasser beträgt sie Fr. 0.75 pro Kubikmeter.
-b)
-für nicht verschmutztes Niederschlagswasser beträgt sie jährlich Fr. 0.90 pro Quadratmeter versiegelte und in die Mischoder Trennkanalisation entwässerte Fläche.
-3
-Die Gebühr für die Reinigung des Abwasser beträgt Fr. 1.20 pro Kubikmeter bezogenes Wasser.
-4
-Wer Wasser aus Gewässern, Quellen und Grundwasserabsenkungen
-entnimmt und anschliessend in die Kanalisation einleitet, muss dafür
-die Gebühren für die Ableitung und die Reinigung des Abwassers bezahlen.
-5
-Wer Niederschlagswasser nutzt und anschliessend in die Kanalisation einleitet, muss dafür die Gebühren für die Ableitung und die Reinigung des Abwassers bezahlen.
+b) für nicht verschmutztes Niederschlagswasser beträgt sie jährlich Fr. 0.90 pro Quadratmeter
+versiegelte und in die Misch- oder Trennkanalisation entwässerte Fläche.
 1
 
-§ 25.
+Die Gebühr für die Reinigung des Abwasser beträgt Fr. 1.20 pro Kubikmeter bezogenes Wasser.
+Wer Wasser aus Gewässern, Quellen und Grundwasserabsenkungen entnimmt und anschliessend in
+die Kanalisation einleitet, muss dafür die Gebühren für die Ableitung und die Reinigung des Abwas sers bezahlen.
+5
+Wer Niederschlagswasser nutzt und anschliessend in die Kanalisation einleitet, muss dafür die Gebühren für die Ableitung und die Reinigung des Abwassers bezahlen.
+3
+4
+
+§ 25
 
 2. Ermittlung der Wassermengen
 
-Die bezogene Wassermenge wird nach der Verordnung betreffend
-die Abgabe von Trinkwasser vom 19. September 1989 bestimmt.
+Die bezogene Wassermenge wird nach der Verordnung betreffend die Abgabe von Trinkwasser vom
+19. September 1989 bestimmt.
 2
-Wasser aus Gewässern, Quellen und Grundwasserabsenkungen, das
-genutzt und anschliessend in die Kanalisation eingeleitet wird, muss
-nach dem Wassernutzungsgesetz vom 15. Dezember 1983 gemessen
-werden.
+Wasser aus Gewässern, Quellen und Grundwasserabsenkungen, das genutzt und anschliessend in die
+Kanalisation eingeleitet wird, muss nach dem Wassernutzungsgesetz vom 15. Dezember 1983 gemessen werden.
 1
 
-7
+5
+
+Kantonale Gewässerschutzverordnung
 
 783.200
 
-Gewässerschutz
-
-Niederschlagswasser, das genutzt und anschliessend in die Kanalisation eingeleitet wird, muss mit amtlich zugelassenen Messgeräten gemessen und dem Tiefbauamt gemeldet werden.
+Niederschlagswasser, das genutzt und anschliessend in die Kanalisation eingeleitet wird, muss mit
+amtlich zugelassenen Messgeräten gemessen und dem Tiefbauamt gemeldet werden.
 4
-Wenn Wassermesser nicht zweckmässig sind, bestimmt die zuständige Stelle, wie die Wassermengen zu ermitteln sind. 12)
+Wenn Wassermesser nicht zweckmässig sind, bestimmt die zuständige Stelle, wie die Wassermengen
+zu ermitteln sind. 12)
 5
-Wer erhebliche Mengen von bezogenem oder entnommenem Wasser so verwendet, dass es nicht in die Kanalisation eingeleitet werden
-muss, hat dafür keine Gebühren zu bezahlen. Die nicht eingeleitete
+Wer erhebliche Mengen von bezogenem oder entnommenem Wasser so verwendet, dass es nicht in
+die Kanalisation eingeleitet werden muss, hat dafür keine Gebühren zu bezahlen. Die nicht eingeleitete
 Wassermenge muss mit amtlich zugelassenen Messgeräten nachgewiesen werden.
 3
 
-§ 26.
+§ 26
 
 3. Ermittlung der versiegelten Flächen 13)
 
 Die versiegelte Fläche setzt sich aus den bebauten und den befestigten Flächen zusammen. Die befestigten Flächen werden vom Tiefbauamt aufgrund des Verhältnisses zwischen der bebauten Fläche und
 der gesamten Parzellenfläche veranlagt.
 2
-Weicht die Veranlagung von den tatsächlichen Verhältnissen ab, so
-kann sowohl der Grundeigentümer oder die Grundeigentümerin als
-auch das Tiefbauamt eine Neuveranlagung verlangen. Eine Neuveranlagung basiert generell auf der Deklaration der tatsächlich in die
-Kanalisation entwässerten Flächen.
+Weicht die Veranlagung von den tatsächlichen Verhältnissen ab, so kann sowohl der Grundeigentümer oder die Grundeigentümerin als auch das Tiefbauamt eine Neuveranlagung verlangen. Eine Neuveranlagung basiert generell auf der Deklaration der tatsächlich in die Kanalisation entwässerten Flä chen.
 3
-Ändern sich die Verhältnisse, z. B. im Rahmen von Umbauten, so
-hat der Grundeigentümer oder die Grundeigentümerin dem Tiefbauamt die in die Kanalisation entwässerten Flächen zu deklarieren
+Ändern sich die Verhältnisse, z. B. im Rahmen von Umbauten, so hat der Grundeigentümer oder die
+Grundeigentümerin dem Tiefbauamt die in die Kanalisation entwässerten Flächen zu deklarieren
 4
 Zur Hälfte angerechnet werden:
 a)
 begrünte Dachflächen von mindestens 100 m²;
-b)
-Flächen, die über Rückhalteeinrichtungen entwässert werden, wenn diese mindestens 30 l/m² Niederschlag auffangen
-und ihr Volumen mindestens 3,0 m³ beträgt;
+b) Flächen, die über Rückhalteeinrichtungen entwässert werden, wenn diese mindestens 30 l/m²
+Niederschlag auffangen und ihr Volumen mindestens 3,0 m³ beträgt;
 c)
 Allmendflächen.
 1
 
-§ 27.
+§ 27
 
 4. Meldepflicht
 
-Der Inhaber bzw. die Inhaberin eines Grundstücks muss alle Änderungen, welche die Höhe der Gebühr beeinflussen, insbesondere Änderungen der in die Kanalisation entwässerten Parzellenflächen, innerhalb eines Monats dem Tiefbauamt schriftlich melden.
+Der Inhaber bzw. die Inhaberin eines Grundstücks muss alle Änderungen, welche die Höhe der Gebühr beeinflussen, insbesondere Änderungen der in die Kanalisation entwässerten Parzellenflächen,
+innerhalb eines Monats dem Tiefbauamt schriftlich melden.
 1
 
-§ 28.
+§ 28
 
 5. Beginn der Gebührenpflicht
 
-Die Abwassergebühren werden von dem Tag an erhoben, an dem
-das Grundstück an die öffentliche Kanalisation angeschlossen ist.
+Die Abwassergebühren werden von dem Tag an erhoben, an dem das Grundstück an die öffentliche
+Kanalisation angeschlossen ist.
 1
-
-§ 25 Abs. 4 in der Fassung von § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-13)
-§ 26 in der Fassung des RRB vom 17. 12. 2002 (wirksam seit 22. 12. 2002).
-12)
-
-8
-
-Kantonale Gewässerschutzverordnung
-
-783.200
 
 H. Vollzug
 H.I. Zuständige Stellen
-§ 29.
+§ 29
 
 1. Amt für Umwelt und Energie
 
-Das Amt für Umwelt und Energie ist die Fachstelle des Kantons und
-der Stadt Basel für den Gewässerschutz. Es vollzieht das Gewässerschutzrecht, soweit der Kanton dafür zuständig ist und keine andere
-Behörde bezeichnet hat. Es überwacht die öffentlichen und privaten
-Abwasseranlagen.
+Das Amt für Umwelt und Energie ist die Fachstelle des Kantons und der Stadt Basel für den Gewässerschutz. Es vollzieht das Gewässerschutzrecht, soweit der Kanton dafür zuständig ist und keine
+andere Behörde bezeichnet hat. Es überwacht die öffentlichen und privaten Abwasseranlagen.
 2
 Es überwacht den Vollzug des Gewässerschutzrechts durch die Gemeinden.
 3
-Es zieht bei geologischen und hydrogeologischen Fragen den
-Kantonsgeologen bei.
+Es zieht bei geologischen und hydrogeologischen Fragen den Kantonsgeologen bei.
 1
 
-§ 29a. 14)
+§ 29a 14)
+1
 
 2. Tiefbauamt
 
 Das Tiefbauamt vollzieht die ihm nach dieser Verordnung zukommenden Aufgaben.
+
+12)
+13)
+14)
+
+§ 25 Abs. 4 in der Fassung von § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
+153.110).
+§ 26 in der Fassung des RRB vom 17. 12. 2002 (wirksam seit 22. 12. 2002).
+§ 29a eingefügt durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+6
+
+Kantonale Gewässerschutzverordnung
 2
+
+783.200
+
 Insbesondere
 a)
-erstellt und unterhält es die Anlagen für die Sammlung und
-Ableitung des Abwassers, soweit nicht die Gemeinden zuständig sind;
-b)
-erteilt es Kanalisationsbewilligungen.
-1
+erstellt und unterhält es die Anlagen für die Sammlung und Ableitung des Abwassers, soweit
+nicht die Gemeinden zuständig sind;
+b) erteilt es Kanalisationsbewilligungen.
 
-§ 30.
+§ 30
 
 3. Gemeinden 15)
 
-Die Gemeinden erstellen einen generellen Entwässerungsplan. Sie
-berücksichtigen dabei die übergeordnete Planung des Kantons.
+Die Gemeinden erstellen einen generellen Entwässerungsplan. Sie berücksichtigen dabei die übergeordnete Planung des Kantons.
 2
-Sie erstellen und unterhalten die Anlagen für die Sammlung und
-Ableitung des Abwassers.
+Sie erstellen und unterhalten die Anlagen für die Sammlung und Ableitung des Abwassers.
 3
-Sie erteilen Kanalisationsbewilligungen sowie Bewilligungen zur
-Versickerung im Rahmen von § 4.
+Sie erteilen Kanalisationsbewilligungen sowie Bewilligungen zur Versickerung im Rahmen von § 4.
 4
-Sie erheben verursachergerechte Gebühren zur Finanzierung ihrer
-Abwasseranlagen.
+Sie erheben verursachergerechte Gebühren zur Finanzierung ihrer Abwasseranlagen.
 5
 … 16)
 1
 
-§ 31.
+§ 31
+1
 
 3. Rheinschifffahrtsdirektion
 
 Die Rheinschifffahrtsdirektion überwacht die Ableitung von Abwässern aus Schiffen.
-1
 
-§ 29a eingefügt durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Titel geändert durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-16)
-§ 30 Abs. 5 (beigefügt durch RRB vom 7. 11. 2006) aufgehoben durch § 3
-Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publi ziert am 18. 3. 2009, SG 153.110).
-14)
-
-15)
-
-9
-
-783.200
-
-Gewässerschutz
-
-H.II. Verhinderung und Bekämpfung von
-Gewässerverunreinigungen
-§ 32.
+H.II. Verhinderung und Bekämpfung von Gewässerverunreinigungen
+§ 32
 
 1. Alarmierung
 
-Wer eine Gewässerverunreinigung verursacht oder einen Zustand
-schafft, der zu einer Gewässerverunreinigung führen könnte, muss
-unverzüglich die Kantonspolizei bzw. im Gebiet des Rheinhafens die
+Wer eine Gewässerverunreinigung verursacht oder einen Zustand schafft, der zu einer Gewässerver unreinigung führen könnte, muss unverzüglich die Kantonspolizei bzw. im Gebiet des Rheinhafens die
 Schifffahrtspolizei der Rheinschifffahrtsdirektion benachrichtigen.
 2
-Die Kantonspolizei sowie die Schifffahrtspolizei der Rheinschifffahrtsdirektion nehmen die Meldungen entgegen und leiten sie an die
-zuständigen Stellen weiter.
+Die Kantonspolizei sowie die Schifffahrtspolizei der Rheinschifffahrtsdirektion nehmen die Meldungen entgegen und leiten sie an die zuständigen Stellen weiter.
 3
-Die Verursacher und Verursacherinnen müssen die erforderlichen
-Sofortmassnahmen zur Vermeidung, Eindämmung und Behebung des
-Schadens treffen.
+Die Verursacher und Verursacherinnen müssen die erforderlichen Sofortmassnahmen zur Vermeidung, Eindämmung und Behebung des Schadens treffen.
 1
 
-§ 33.
+§ 33
 
 2. Gewässerschutz-Pikettdienst
 
 Der Gewässerschutz-Pikettdienst des Amtes für Umwelt und Energie hat die Funktion der Gewässerschutzpolizei und des Schadendienstes.
 2
-Er ist verantwortlich für sämtliche Massnahmen, die zur Verhinderung, Eindämmung und Behebung von Gewässerverunreinigungen
-sowie zur Feststellung des Schadenausmasses und der Verursacherinnen bzw. Verursacher nötig sind.
+Er ist verantwortlich für sämtliche Massnahmen, die zur Verhinderung, Eindämmung und Behebung
+von Gewässerverunreinigungen sowie zur Feststellung des Schadenausmasses und der Verursacherinnen bzw. Verursacher nötig sind.
 3
-Das Amt für Umwelt und Energie erstellt einen Alarm- und Einsatzplan zum Schutz der Gewässer vor Verunreinigungen durch wassergefährdende Flüssigkeiten.
+Das Amt für Umwelt und Energie erstellt einen Alarm- und Einsatzplan zum Schutz der Gewässer
+vor Verunreinigungen durch wassergefährdende Flüssigkeiten.
 1
 
-§ 34.
+§ 34
+1
 
 3. Zwangsmassnahmen
 
 Zur Vollstreckung von Verfügungen ergreifen die zuständigen Behörden folgende Massnahmen:
 a)
-Ersatzvornahme durch die Behörde selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten
-Pflichtigen; die Kosten sind durch besondere Verfügung festzusetzen;
-b)
-Verzeigung wegen Widerhandlung gegen Vorschriften der
-Gewässerschutz-Gesetzgebung bzw. nach dem kantonalen
-Übertretungsstrafgesetz;
-c)
-Verzeigung wegen Ungehorsams nach Artikel 292 des
-Schweizerischen Strafgesetzbuches, soweit keine andere
-Strafbestimmung zutrifft.
-2
-Bevor die Behörde zu einem Zwangsmittel greift, droht sie es den
-Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
-3
-Bei der Ersatzvornahme kann die Behörde auf die Androhung und
-die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im
-Verzug ist.
-1
+Ersatzvornahme durch die Behörde selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten Pflichtigen; die Kosten sind durch besondere Verfügung festzusetzen;
+b) 17) Überweisungen mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen Vorschriften der Gewässerschutz-Gesetzgebung bzw. nach dem kantonalen Übertretungsstrafgesetz;
+c) 18) Überweisungen mit Antrag an die Staatsanwaltschaft wegen Ungehorsams nach Artikel 292
+des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung zutrifft.
 
-10
+15)
+16)
+17)
+18)
+
+Titel geändert durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+§ 30 Abs. 5 (beigefügt durch RRB vom 7. 11. 2006) aufgehoben durch § 3 Ziff. 91 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
+2009, publiziert am 18. 3. 2009, SG 153.110).
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+
+7
 
 Kantonale Gewässerschutzverordnung
 
 783.200
 
-H.III. Rechtsmittel
-§ 35.
-Gegen Verfügungen, die sich auf das Bundesgesetz über den Schutz
-der Gewässer und seine Ausführungserlasse stützen, kann Rekurs bei
-der Baurekurskommission erhoben werden.
+Bevor die Behörde zu einem Zwangsmittel greift, droht sie es den Pflichtigen an und räumt ihnen
+eine angemessene Erfüllungsfrist ein.
+3
+Bei der Ersatzvornahme kann die Behörde auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzug ist.
 2
-Die Zuständigkeit zur Beurteilung von Rekursen gegen Verfügungen, die sich auf kantonales Recht stützen, richtet sich nach den allgemeinen Bestimmungen.
+
+H.III. Rechtsmittel
+§ 35
+Gegen Verfügungen, die sich auf das Bundesgesetz über den Schutz der Gewässer und seine Ausführungserlasse stützen, kann Rekurs bei der Baurekurskommission erhoben werden.
+2
+Die Zuständigkeit zur Beurteilung von Rekursen gegen Verfügungen, die sich auf kantonales Recht
+stützen, richtet sich nach den allgemeinen Bestimmungen.
 1
 
 I. Schlussbestimmungen
-§ 36.
+§ 36
 
-1. Änderung des Kanalisationsreglements Dreispitz 17)
+1. Änderung des Kanalisationsreglements Dreispitz 19)
 
-§ 37.
+§ 37
 
 2. Aufhebung bisherigen Rechts
 
-Folgende Erlasse werden mit der Wirksamkeit dieser Verordnung
-aufgehoben:
-a)
-Kantonale Gewässerschutzverordnung vom 1. Juli 1975,
-b)
-Verordnung zum Kanalisationsgesetz vom 10. Oktober 1914.
-2
-Die Verordnung über Abwassergebühren vom 25. Juli 1989 wird auf
-den 1. Januar 2002 aufgehoben.
 1
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam. Die §§ 24–28 werden erst am 1. Januar 2002 wirksam.
+Folgende Erlasse werden mit der Wirksamkeit dieser Verordnung aufgehoben:
+a)
+Kantonale Gewässerschutzverordnung vom 1. Juli 1975,
+b) Verordnung zum Kanalisationsgesetz vom 10. Oktober 1914.
 
-17)
+2
+
+Die Verordnung über Abwassergebühren vom 25. Juli 1989 wird auf den 1. Januar 2002 aufgehoben.
+
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam. Die §§ 24–28 werden erst
+am 1. Januar 2002 wirksam.
+
+19)
 
 § 36: Diese Änderungen werden hier nicht abgedruckt.
 
-11
+8
 
 Kantonale Gewässerschutzverordnung
 
