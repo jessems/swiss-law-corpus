@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.16"
 title: "Règlement sur les patrouilleurs et patrouilleuses scolaires adultes"
 lang: "fr"
-version: "2016-04-20"
-source: "https://www.lexfind.ch/tolv/174728/fr"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/174729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31352"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 5 mai 1993
 (Entrée en vigueur : 1 er janvier 1994)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 66 et 67 de l’ordonnance sur la signalisation routière, du 5 septembre 1979,
+vu les articles 66 et 67 de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979,
 arrête :
 
 Chapitre I Dispositions générales
@@ -40,7 +40,7 @@ Art. 3 Engagement et supervision
 demander au département l'autorisation de mandater, à leurs frais, une entreprise de sécurité. L'autorisation est délivrée pour une durée d'une année, renouvelable sur présentation de
 justificatifs. Les personnes affectées à cette tâche doivent être préalablement agréées par le département et sont soumises aux mêmes obligations que les patrouilleuses engagées par
 les communes.(6)
-4 L’officier de gendarmerie responsable de la brigade d’éducation routière supervise l’exécution de la mission des patrouilleuses. (6)
+4 L’officier responsable de la brigade d’éducation routière supervise l’exécution de la mission des patrouilleuses. (7)
 Art. 4 (6) Formation
 1 Les patrouilleuses engagées par les communes reçoivent une formation de base, théorique et pratique, ainsi qu'une formation continue dispensées par la brigade d'éducation routière,
 sans frais pour les communes.
@@ -99,6 +99,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 13.04.2016
+15.06.2016
 
 01.01.1994
 28.02.2006
@@ -106,6 +107,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 20.04.2016
+01.07.2016
 
 Modifications :
 1. n.t. : dénomination du département (3/2)
@@ -114,3 +116,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 6. n. : (d. : 3/3 >> 3/4) 3/3; n.t. : 4, 9/2, 10
+7. n.t. : 3/4
