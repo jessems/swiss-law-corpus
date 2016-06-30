@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/211.1-091.html"
+version: "2016-07-01"
+source: "https://zh.odat.ch/cc/211.1-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1183,7 +1183,7 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 
 <sup>2</sup> Streitigkeiten über die Trennung von Verfahren gemäss Art. 11 JStPO entscheidet das Obergericht als Beschwerdeinstanz.
 
-### B. Rechtshilfe
+### B. Rechtshilfe, Datenschutz und Akteneinsicht[^47]
 
 ###### § 150 Interkantonale Rechtshilfe
 
@@ -1200,9 +1200,43 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 
 ###### § 151 Mitteilungsrechte und -pflichten
 
-<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^47] erfüllt sind.
+<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^48] erfüllt sind.
 
 <sup>2</sup> Mitteilungsrechte und -pflichten nach besonderen Bestimmungen bleiben vorbehalten.
+
+###### § 151a[^49] Zugriff auf Daten der Staatsanwaltschaften und Jugendanwaltschaften – a. Zugriffsberechtigte
+
+<sup>1</sup> Staatsanwaltschaften und Jugendanwaltschaften gewähren sich gegenseitig direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren.
+
+<sup>2</sup> Zusätzlich gewähren sie diesen Zugriff:
+
+- a. der Kantonspolizei und den kommunalen Polizeien,
+- b. der für den Justizvollzug zuständigen Amtsstelle,
+- c. der für das Bürgerrechtswesen zuständigen kantonalen Amtsstelle.
+
+###### § 151b[^49] b. Voraussetzungen und Umfang des Zugriffs
+
+<sup>1</sup> Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können.
+
+<sup>2</sup> Der Regierungsrat stellt sicher, dass
+
+- a. der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist und
+- b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
+
+<sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Daten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte. Für Amtsstellen gemäss § 151 a Abs. 2 lit. b und c beschränkt sie den Zugriff auf Findmittel.
+
+###### § 151c[^49] Aktenaufbewahrung
+
+<sup>1</sup> Staatsanwaltschaften und Jugendanwaltschaften bewahren ihre Akten nach Abschluss des Verfahrens während mindestens 15 Jahren auf. Längere Fristen gemäss Art. 103 StPO[^6] bleiben vorbehalten.
+
+<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte auf die Akten für die Zeit nach Ablauf von zehn Jahren.
+
+###### § 151d[^49] Akteneinsicht
+
+Die Akten abgeschlossener Strafuntersuchungsverfahren können eingesehen werden:
+
+- a. von Parteien und anderen Verfahrensbeteiligten, wenn diese ein Interesse glaubhaft machen und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen,
+- b. von Behörden und Dritten gemäss Art. 101 Abs. 2 und 3 sowie Art. 102 StPO[^6] und Art. 15 JStPO[^7].
 
 ### C. Allgemeine Verfahrensvorschriften
 
@@ -1256,6 +1290,12 @@ Behörden und Amtsstellen, die in Wahrung der ihrem Schutz anvertrauten Interess
 - c. sachverständigen Personen.
 
 <sup>2</sup> Die Oberstaatsanwaltschaft, im Jugendstrafverfahren die Oberjugendanwaltschaft, bezeichnen im Einvernehmen mit den Polizeikommandos diejenigen Mitarbeitenden der Polizei, die Zeuginnen und Zeugen einvernehmen können.
+
+###### § 157a[^49] Aufbewahrung und Verwendung von Beweismitteln
+
+<sup>1</sup> Die Verwaltung, Aufbewahrung und weitere Verwendung von Beweismitteln und beschlagnahmten Gegenständen oder Vermögenswerten können der Kantonspolizei übertragen werden.
+
+<sup>2</sup> Das Obergericht und der Regierungsrat regeln die Einzelheiten durch eine gemeinsame Verordnung.
 
 ###### § 158 Ausserprozessualer Personenschutz
 
@@ -1381,7 +1421,9 @@ Von einer Ordnungsbusse wird abgesehen und eine Verzeigung erstattet, wenn
 
 <sup>1</sup> Gegen Entscheide der zuständigen Direktion des Regierungsrates betreffend Namensänderungen sind die Rechtsmittel der ZPO zulässig.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der ZPO und den für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes. §§ 177–198.42
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der ZPO und den für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes.
+
+§§ 177–198.[^50]
 
 # 7. Teil: Verfahrenskosten, Rechnungswesen
 
@@ -1538,8 +1580,10 @@ Die Bestimmungen über das Geschworenengericht, seine Mitglieder und sein Person
 [^43]: LS 213.23.
 [^44]: SR 311.1.
 [^45]: Eingefügt durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^46]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. §§ 118–120 werden auf den 1. Januar 2021 geändert.
-[^47]: LS 170.4.
-[^48]: SR 741.03.
-[^49]: SR 741.031.
+[^46]: Eingefügt durch G über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. §§ 118–120 werden auf den 1. Januar 2021 geändert.
+[^47]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^48]: LS 170.4.
+[^49]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
 [^50]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^51]: SR 741.03.
+[^52]: SR 741.031.
