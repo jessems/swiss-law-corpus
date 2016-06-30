@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20150501-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 21 avril 2011 (Etat le 1er mai 2015)
+du 21 avril 2011 (Etat le 1er juillet 2016)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection
@@ -78,7 +78,7 @@ d’examen hôtellerie-gastronomie-tourisme;
 RO 2011 1661
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 2
 RS 822.115
@@ -574,16 +574,46 @@ dès 17 ans révolus: au maximum deux dimanches ou jours fériés par mois et
 au maximum douze dimanches ou jours fériés par an, dont au maximum
 deux jours fériés par an autres que des dimanches.
 
+Art. 11c13
+
+Logistique
+
+1 Les personnes en formation dans les formations professionnelles initiales suivantes
+
+sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix
+nuits par an dès l’âge de 16 ans révolus:
+a.
+
+logisticienne CFC/logisticien CFC avec orientation distribution et stockage;
+
+b.
+
+logisticienne AFP/logisticien AFP.
+
+2 Les personnes en formation qui suivent une formation professionnelle initiale de
+
+logisticienne CFC/logisticien CFC avec orientation transport sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an dès
+l’âge de 17 ans révolus.
+12
+13
+
+Introduit par le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le
+1er mai 2015 (RO 2015 1087).
+Introduit par le ch. I de l’O du DEFR du 2 mai 2016, en vigueur depuis le
+1er juil. 2016 (RO 2016 1411).
+
+7
+
+822.115.4
 Art. 12
+
+Protection des travailleurs
 
 Technique de la scène
 
 1 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
 formation dans la formation professionnelle initiale de techniscéniste CFC:
-
-12
-
 a.
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
@@ -600,14 +630,6 @@ c.
 
 une semaine comportant du travail de nuit doit être suivie d’au moins une
 semaine sans travail de nuit.
-Introduit par le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le
-1er mai 2015 (RO 2015 1087).
-
-7
-
-822.115.4
-
-Protection des travailleurs
 
 2 Les dispositions suivantes s’appliquent à l’occupation de personnes en formation le
 
@@ -628,7 +650,7 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction
-du travail de nuit et du dimanche pendant la formation professionnelle initiale13 est
+du travail de nuit et du dimanche pendant la formation professionnelle initiale14 est
 abrogée.
 Art. 14
 
@@ -636,7 +658,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-13
+14
 
 8
 
