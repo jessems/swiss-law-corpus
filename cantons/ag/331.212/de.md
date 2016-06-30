@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.212"
 title: "Spitalverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.212/versions/2176/show_as_json"
+version: "2016-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.212/versions/2266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1548"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalverordnung
 
 (SpiV)
 
-Vom 02.11.2011 (Stand 01.01.2016)
+Vom 02.11.2011 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -136,6 +136,30 @@ beschliesst:
 - a) von den Tarifparteien weitere Unterlagen einzufordern oder die Tarifparteien vorzuladen,
 - b) Fachexpertinnen und Fachexperten beizuziehen.
 
+# 5<sup>bis</sup> Regress \*
+
+###### § 14a \* Rückgriffsrecht des Kantons gemäss Art. 79a KVG
+
+<sup>1</sup> Das Departement macht im Rahmen der gemäss Art. 41 und 49a KVG geleisteten Vergütungen das Rückgriffsrecht des Kantons gegenüber haftpflichtigen Dritten gemäss Art. 79a KVG geltend.
+
+###### § 14b \* Übertragung der Geltendmachung und Bewirtschaftung der Regressforderungen
+
+<sup>1</sup> Das Departement kann die Geltendmachung und Bewirtschaftung der gemäss Art. 79a KVG dem Kanton zustehenden Regressforderungen durch eine vom Regierungsrat zu genehmigende Leistungsvereinbarung an Dritte übertragen.
+
+<sup>2</sup> Personendaten sind nur soweit zu bearbeiten, als dies zur Erfüllung der übertragenen Aufgaben erforderlich ist. Die oder der mit der Ausübung dieser Funktion betraute Dritte ist zu verpflichten, den Schutz und die Sicherheit der anvertrauten Personendaten zu gewährleisten. Sie oder er ist zudem zur Vermeidung von Interessenkollisionen mit anderen Dritten zu verpflichten.
+
+<sup>3</sup> Die oder der beauftragte Dritte hat insbesondere folgende Aufgaben zu erfüllen:
+
+- a) Ermittlung des haftpflichtrechtlichen Sachverhalts,
+- b) Einholung von Auskünften und Akten bei Dritten, wenn dies zur Aufgabenerfüllung erforderlich ist,
+- c) Bewirtschaftung von Regressforderungen im Hinblick auf deren Verjährung,
+- d) Führung von Vergleichsverhandlungen und Abschluss von Vergleichsvereinbarungen mit den Schuldnerinnen und Schuldnern,
+- e) Führung von haftpflichtrechtlichen Prozessen mit Zustimmung des Departements,
+- f) Inkasso, Mahnung und Vollstreckung der Regressforderungen,
+- g) Abschreibung von nicht realisierbaren Regressforderungen,
+- h) Übermittlung der Nettoregresseinnahmen an das Departement,
+- i) regelmässige Berichterstattung an das Departement.
+
 # 6. Schlussbestimmung
 
 ###### § 15 Publikation und Inkrafttreten
@@ -171,6 +195,9 @@ Dr. Peter Grünenfelder
 | 28.10.2015 | 01.01.2016 | Titel 4. | aufgehoben | 2015/6-19 |
 | 28.10.2015 | 01.01.2016 | § 8 | aufgehoben | 2015/6-19 |
 | 28.10.2015 | 01.01.2016 | Anhang 01 | aufgehoben | 2015/6-19 |
+| 16.03.2016 | 01.07.2016 | Titel 5<sup>bis</sup> | eingefügt | 2016/3-21 |
+| 16.03.2016 | 01.07.2016 | § 14a | eingefügt | 2016/3-21 |
+| 16.03.2016 | 01.07.2016 | § 14b | eingefügt | 2016/3-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -180,6 +207,9 @@ Dr. Peter Grünenfelder
 | Titel 4. | 28.10.2015 | 01.01.2016 | aufgehoben | 2015/6-19 |
 | § 8 | 28.10.2015 | 01.01.2016 | aufgehoben | 2015/6-19 |
 | § 9 Abs. 1 | 10.04.2013 | 01.08.2013 | geändert | 2013/3-19 |
+| Titel 5<sup>bis</sup> | 16.03.2016 | 01.07.2016 | eingefügt | 2016/3-21 |
+| § 14a | 16.03.2016 | 01.07.2016 | eingefügt | 2016/3-21 |
+| § 14b | 16.03.2016 | 01.07.2016 | eingefügt | 2016/3-21 |
 | Anhang 01 | 28.10.2015 | 01.01.2016 | aufgehoben | 2015/6-19 |
 
 [^1]: SAR 331.200
