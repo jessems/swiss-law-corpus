@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.200"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6089/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/6092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1602"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 155.200
 
 Gerichtsorganisationsgesetz (GOG)
-Vom 6. Dezember 2011 (Stand 1. Januar 2013)
+Vom 6. Dezember 2011 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 78 Abs. 1 und 97 Abs. 1 der Kantonsverfassung,
@@ -22,8 +22,8 @@ beschliesst:
 1.1. Geltungsbereich des Gesetzes
 § 1
 Geltungsbereich
-Dieses Gesetz gilt für die Gerichte, die Richterinnen und Richter sowie die weiteren Mitarbeitenden der Gerichte und der Justizverwaltung.
 1
+Dieses Gesetz gilt für die Gerichte, die Richterinnen und Richter sowie die weiteren Mitarbeitenden der Gerichte und der Justizverwaltung.
 
 1.2. Allgemeine Vorschriften
 § 2
@@ -75,7 +75,8 @@ Das Justizgericht ist mit drei Richterinnen oder Richtern besetzt.
 § 4
 b) Vollzählige Besetzung und Ausnahme
 1
-Der Spruchkörper muss, um verhandeln, beraten und entscheiden zu können, vollzählig besetzt sein.
+Der Spruchkörper muss, um verhandeln, beraten und entscheiden zu können,
+vollzählig besetzt sein.
 2
 Mit Zustimmung der Parteien kann ausnahmsweise auch ein nicht vollzählig besetzter Spruchkörper verhandeln.
 3
@@ -83,8 +84,8 @@ Vorbehalten bleiben Bestimmungen des Prozessrechts.
 § 5
 c) Änderung der Zusammensetzung
 1
-Ändert während der Dauer des Verfahrens die Zusammensetzung des Gerichts,
-sind die Parteien darüber in Kenntnis zu setzen.
+Ändert während der Dauer des Verfahrens die Zusammensetzung des Gerichts, sind
+die Parteien darüber in Kenntnis zu setzen.
 § 6
 d) Beratung und Abstimmung
 1
@@ -94,19 +95,20 @@ abzugeben.
 Die Mehrheit der Stimmen entscheidet.
 § 7
 e) Zirkularentscheide
+1
 Die Gerichte können auf dem Zirkularweg entscheiden.
 2
 Zirkularentscheide bedürfen der Einstimmigkeit. Jede Richterin und jeder Richter
 kann die mündliche Beratung verlangen.
 3
 Vorbehalten bleiben Bestimmungen des Prozessrechts.
-1
 
 2
 
 155.200
 § 8
 Öffentlichkeit der Verhandlungen
+1
 Die Verhandlungen vor den Gerichten, einschliesslich der Urteilseröffnung, sind
 öffentlich.
 2
@@ -116,8 +118,6 @@ Bild- und Tonaufnahmen von Gerichtsverhandlungen sowie im Gerichtsgebäude
 und bei dessen Zugängen sind ohne Bewilligung des Gerichts untersagt. Widerhandlungen können mit Ordnungsbusse bis Fr. 500.– bestraft werden.
 4
 Vorbehalten bleiben Bestimmungen des Bundesrechts.
-1
-
 § 9
 Medien
 1
@@ -126,9 +126,7 @@ und dürfen niemanden unnötig blossstellen.
 2
 Die Medien sind verpflichtet, eine vom zuständigen Gericht angeordnete und formulierte Berichtigung ihrer Berichterstattung zu veröffentlichen.
 3
-Gerichtsberichterstattende, die gegen die für die Berichterstattung aufgestellten
-Regeln verstossen, können durch Entscheid der Justizleitung von den öffentlichen
-Verhandlungen der Gerichte des Kantons ausgeschlossen werden.
+Gerichtsberichterstattende, die gegen die für die Berichterstattung aufgestellten Regeln verstossen, können durch Entscheid der Justizleitung von den öffentlichen Verhandlungen der Gerichte des Kantons ausgeschlossen werden.
 § 10
 Information der Öffentlichkeit
 1
@@ -136,8 +134,7 @@ Die Gerichte publizieren ihre wegleitenden Entscheide.
 2
 Die Publikation erfolgt grundsätzlich in anonymisierter Form.
 3
-Die Justizleitung regelt die Grundsätze der Information der Öffentlichkeit über
-laufende Verfahren sowie der Publikation von Entscheiden in einem Reglement.
+Die Justizleitung regelt die Grundsätze der Information der Öffentlichkeit über laufende Verfahren sowie der Publikation von Entscheiden in einem Reglement.
 
 1.3. Amt der Richterin und des Richters
 § 11
@@ -155,22 +152,21 @@ Abteilungspräsidentinnen und Abteilungspräsidenten des Spezialverwaltungsgeric
 c)
 Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten.
 Sie sind in Voll- oder Teilpensen tätig.
-
 3
-
-155.200
-3
-
 Nebenamtliche Richterinnen und Richter sind die
 a)
 Richterinnen und Richter des Justizgerichts,
 b)
 Fachrichterinnen und Fachrichter,
+3
+
+155.200
 c)
-Ersatzrichterinnen und Ersatzrichter,
 d)
-Bezirksrichterinnen und Bezirksrichter,
 e)
+
+Ersatzrichterinnen und Ersatzrichter,
+Bezirksrichterinnen und Bezirksrichter,
 Mitglieder der Schlichtungsstelle für Gleichstellungsfragen, Mitglieder der
 Schlichtungsbehörden für Miete und Pacht sowie Friedensrichterinnen und
 Friedensrichter.
@@ -180,8 +176,7 @@ Voll- oder Teilpensen oder als nebenamtliche Richterinnen und Richter tätig sei
 § 12
 b) Pensen und Anzahl
 1
-Der Grosse Rat legt das Gesamtpensum an hauptamtlichen Richterinnen und Richtern für das Obergericht, das Spezialverwaltungsgericht und die Gesamtheit der
-Bezirksgerichte fest.
+Der Grosse Rat legt das Gesamtpensum an hauptamtlichen Richterinnen und Richtern für das Obergericht, das Spezialverwaltungsgericht und die Gesamtheit der Bezirksgerichte fest.
 2
 Die zuständige Kommission des Grossen Rats legt auf Antrag der Justizleitung für
 das Obergericht und das Spezialverwaltungsgericht die einzelnen Pensen der hauptamtlichen Richterinnen und Richter sowie die Zahl der nebenamtlichen Richterinnen
@@ -207,25 +202,25 @@ Ersatzrichterinnen und Ersatzrichter am Obergericht.
 4
 Richterinnen und Richter des Justizgerichts müssen über einen juristischen Hochschulabschluss (lic. iur. oder Master) verfügen.
 5
-Fachrichterinnen und Fachrichter müssen über besondere Kenntnisse, die in den
-jeweiligen Abteilungen und Kammern von Bedeutung sind, verfügen.
+Fachrichterinnen und Fachrichter müssen über besondere Kenntnisse, die in den jeweiligen Abteilungen und Kammern von Bedeutung sind, verfügen.
 6
 Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes müssen
 über besondere Kenntnisse in Psychologie, Sozialarbeit oder einem anderen, für den
 Kindes- und Erwachsenenschutz relevanten Bereich verfügen.
-
+7
+Fachrichterinnen und Fachrichter des Arbeitsgerichts müssen je zur Hälfte Arbeitgebende und Arbeitnehmende sein. Höhere Angestellte (Direktorinnen oder Direktoren, Betriebsleiterinnen oder Betriebsleiter, Geschäftsführerinnen oder Geschäftsführer, Prokuristinnen oder Prokuristen usw.) gelten als Arbeitgebende. Die wichtigsten
+Berufsgruppen sollen als Arbeitgebende und Arbeitnehmende im Gericht vertreten
+sein. Es ist eine ausgeglichene Vertretung beider Geschlechter anzustreben.
 4
 
 155.200
-7
-
-Fachrichterinnen und Fachrichter des Arbeitsgerichts müssen je zur Hälfte Arbeitgebende und Arbeitnehmende sein. Höhere Angestellte (Direktorinnen oder Direktoren, Betriebsleiterinnen oder Betriebsleiter, Geschäftsführerinnen oder Geschäftsführer, Prokuristinnen oder Prokuristen usw.) gelten als Arbeitgebende. Die wichtigsten Berufsgruppen sollen als Arbeitgebende und Arbeitnehmende im Gericht
-vertreten sein. Es ist eine ausgeglichene Vertretung beider Geschlechter anzustreben.
 8
+
 Fachrichterinnen und Fachrichter des Handelsgerichts setzen sich aus Vertretungen
 der wichtigsten Handels-, Industrie- und Gewerbezweige zusammen.
 § 14
 Wahlbehörden
+1
 Die Stimmberechtigten wählen die
 a)
 Friedensrichterinnen und Friedensrichter,
@@ -266,13 +261,7 @@ Die hauptamtlichen Mitglieder des Bezirksgerichts bestimmen aus dem Kreis der
 Bezirksrichterinnen und Bezirksrichter sowie der Fachrichterinnen und Fachrichter
 des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, die
 Fachrichterinnen und Fachrichter des Jugendgerichts.
-1
-
 5
-
-155.200
-5
-
 Das Vorschlagsrecht für die Kandidierenden haben die
 a)
 korporativen 1) Vertretungen von Handel, Industrie und Gewerbe für die Fachrichterinnen und Fachrichter des Handelsgerichts,
@@ -282,6 +271,13 @@ und Fachrichter der Arbeitsgerichte sowie die Mitglieder der Schlichtungsstelle 
 c)
 kantonalen Mieter- und Vermieterverbände für die paritätisch zu wählenden
 Mitglieder der Schlichtungsbehörden für Miete und Pacht.
+1)
+
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+
+5
+
+155.200
 § 15
 Inpflichtnahme
 1
@@ -309,9 +305,8 @@ Die Amtsdauer der Richterinnen und Richter beträgt vier Jahre.
 Altersgrenze
 1
 Hauptamtliche Richterinnen und Richter sowie Fachrichterinnen und Fachrichter
-des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind,
-scheiden am Ende des Monats, in dem sie das 65. Altersjahr vollendet haben, aus
-dem Amt aus.
+des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, scheiden am Ende des Monats, in dem sie das 65. Altersjahr vollendet haben, aus dem
+Amt aus.
 2
 Nebenamtliche Richterinnen und Richter können ihr Amt bis zur Vollendung des
 70. Altersjahrs ausüben.
@@ -319,23 +314,13 @@ Nebenamtliche Richterinnen und Richter können ihr Amt bis zur Vollendung des
 Für Richterinnen und Richter des Justizgerichts gilt keine Altersgrenze.
 § 19
 Vorzeitige Pensionierung und Entschädigung bei Nichtwiederwahl
+1
 Die vorzeitige Pensionierung und die Entschädigung bei Nichtwiederwahl von
 hauptamtlichen Richterinnen und Richtern regelt der Grosse Rat durch Dekret.
-1
-
-1)
-
-6
-
-Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-
-155.200
 § 20
 Unabhängigkeit
-Richterinnen und Richter sind unabhängig und nur Gesetz und Recht unterworfen.
-
 1
-
+Richterinnen und Richter sind unabhängig und nur Gesetz und Recht unterworfen.
 § 21
 
 Ausübung des Richteramts
@@ -345,6 +330,9 @@ Richterinnen und Richter üben ihr Amt mit Zurückhaltung und Menschlichkeit aus
 2
 Sie stehen unter Wahrung ihrer Unparteilichkeit einer unbeholfenen Partei bei.
 
+6
+
+155.200
 § 22
 b) Prozessleitung
 1
@@ -363,10 +351,9 @@ Richterinnen und Richter unterlassen ausseramtliche Tätigkeiten, welche die ric
 2
 Hauptamtliche Richterinnen und Richter sowie Fachrichterinnen und Fachrichter
 des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, üben
-keine entgeltlichen Nebenbeschäftigungen aus, die zusammen mit ihrem richterlichen Pensum mehr als ein Vollpensum ergeben. Ausnahmen unterliegen der Bewilligungspflicht durch die Justizleitung. Die Tätigkeit als Anwältin oder Anwalt ist
-den hauptamtlichen Richterinnen und Richtern sowie den Fachrichterinnen und
-Fachrichtern des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen
-tätig sind, untersagt.
+keine entgeltlichen Nebenbeschäftigungen aus, die zusammen mit ihrem richterlichen Pensum mehr als ein Vollpensum ergeben. Ausnahmen unterliegen der Bewilligungspflicht durch die Justizleitung. Die Tätigkeit als Anwältin oder Anwalt ist den
+hauptamtlichen Richterinnen und Richtern sowie den Fachrichterinnen und Fachrichtern des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig
+sind, untersagt.
 3
 Nebenamtliche Richterinnen und Richter dürfen vor der Abteilung des Gerichts,
 der sie angehören, respektive vor dem Bezirksgericht oder der Schlichtungsbehörde
@@ -374,24 +361,25 @@ für Miete und Pacht, dem beziehungsweise der sie angehören, nicht als Parteive
 Ausschluss für den entsprechenden Spruchkörper (Kammer einer Abteilung des
 Obergerichts).
 4
-Oberrichterinnen und Oberrichter im Teilpensum können auf Antrag der Justizleitung mit Zustimmung der zuständigen Kommission des Grossen Rats als Ersatzrichterinnen beziehungsweise Ersatzrichter am Obergericht eingesetzt werden. Die zuständige Kommission des Grossen Rats legt den Umfang des Einsatzes fest.
+Oberrichterinnen und Oberrichter im Teilpensum können auf Antrag der Justizleitung mit Zustimmung der zuständigen Kommission des Grossen Rats als Ersatzrichterinnen beziehungsweise Ersatzrichter am Obergericht eingesetzt werden. Die
+zuständige Kommission des Grossen Rats legt den Umfang des Einsatzes fest.
 § 25
 Aufsicht
-Richterinnen und Richter unterstehen nur insoweit einer Aufsicht, als ihre Unabhängigkeit nicht beeinträchtigt wird.
 1
-
-7
-
-155.200
+Richterinnen und Richter unterstehen nur insoweit einer Aufsicht, als ihre Unabhängigkeit nicht beeinträchtigt wird.
 2
-
 Bestehen Anzeichen für die Verletzung von Dienstpflichten, ist gegen die betroffene Richterin oder den betroffenen Richter ein Disziplinarverfahren zu eröffnen.
 3
 Disziplinarmassnahmen sind der Verweis, die Ordnungsbusse bis Fr. 5'000.–, die
 befristete Einstellung im Amt oder die Amtsenthebung. Die Einstellung im Amt
 kann mit Lohnkürzung oder Lohnentzug verbunden werden. Bei einem Entscheid
 nach Amtsende kann der Entzug der Lohnfortzahlung und eine Rückzahlung derselben verfügt werden.
+
+7
+
+155.200
 4
+
 Die Amtsenthebung ist zulässig, wenn die Richterin oder der Richter
 a)
 vorsätzlich oder grobfahrlässig Amtspflichten schwer verletzt hat,
@@ -399,10 +387,9 @@ b)
 die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 § 26
 Strafverfahren gegen Richterinnen und Richter
+1
 Die strafrechtliche Verfolgung von Richterinnen und Richtern wegen Verbrechen
 oder Vergehen im Amt bedarf der Ermächtigung durch den Grossen Rat.
-1
-
 § 27
 Verweisung auf das Personalrecht
 1
@@ -413,6 +400,7 @@ der Personalgesetzgebung sinngemäss, wenn dieses Gesetz nichts anderes bestimmt
 2.1. Justizverwaltung
 § 28
 Träger
+1
 Die Justizverwaltung ist Sache der Gerichte.
 2
 Sie wird wahrgenommen durch
@@ -422,8 +410,6 @@ b)
 die Geschäftsleitung des Obergerichts sowie die geschäftsführenden Präsidentinnen und Präsidenten des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts und der Bezirksgerichte,
 c)
 das Justizgericht.
-1
-
 § 29
 
 Justizleitung
@@ -431,15 +417,9 @@ a) Aufgaben
 1
 Die Justizleitung ist das oberste Führungsorgan der Gerichte und der Justizverwaltung. Sie beaufsichtigt die Gerichte sowie die Richterinnen und Richter aller Stufen
 mit Ausnahme des Justizgerichts.
-
-8
-
-155.200
 2
-
-Sie sorgt im Rahmen der Gesetzgebung über die wirkungsorientierte Steuerung
-von Aufgaben und Finanzen für die Planung, Budgetierung und Berichterstattung,
-ergreift alle notwendigen Massnahmen zur Gewährleistung eines ordnungsgemässen
+Sie sorgt im Rahmen der Gesetzgebung über die wirkungsorientierte Steuerung von
+Aufgaben und Finanzen für die Planung, Budgetierung und Berichterstattung, ergreift alle notwendigen Massnahmen zur Gewährleistung eines ordnungsgemässen
 Betriebsablaufs sowie zur Erreichung der Zielvorgaben und erlässt die dafür notwendigen Reglemente gemäss § 97 Abs. 5 der Kantonsverfassung.
 3
 Sie wählt die Aufsichtskommission für die Aufsicht über die Richterinnen und
@@ -447,13 +427,18 @@ Richter.
 4
 Die stimmberechtigten Mitglieder der Justizleitung stellen die Generalsekretärin
 beziehungsweise den Generalsekretär Justiz an.
+
+8
+
+155.200
 5
+
 Die Justizleitung sorgt für eine angemessene und fachgerechte Weiterbildung der
 Mitglieder der Gerichte.
 § 30
 b) Zusammensetzung
 1
-Die Justizleitung besteht aus der Präsidentin oder dem Präsidenten und der Vizepräsidentin oder dem Vizepräsidenten des Obergerichts, einer weiteren Oberrichterin
+Die Justizleitung besteht aus der Präsidentin oder dem Präsidenten und der Vize präsidentin oder dem Vizepräsidenten des Obergerichts, einer weiteren Oberrichterin
 oder einem weiteren Oberrichter, zwei Bezirksgerichtspräsidentinnen oder Bezirksgerichtspräsidenten sowie aus Ersatzmitgliedern in gleicher Zahl und Verteilung.
 2
 Die Ersatzmitglieder vertreten die Mitglieder desjenigen Gerichts, dem sie angehören.
@@ -466,39 +451,36 @@ c) Vorschlagsrecht
 Den hauptamtlichen Mitgliedern des Obergerichts sowie den Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten steht für ihre Vertretung in der Justizleitung das Vorschlagsrecht zu.
 § 32
 d) Besetzung und Delegation
+1
 Die Justizleitung muss vollzählig besetzt sein, um beschliessen zu können. Bei
 Stimmengleichheit hat die vorsitzende Person den Stichentscheid. In dringenden
 Fällen sind Präsidialentscheide zulässig.
 2
-Sie ist befugt, Aufgaben an einzelne ihrer Mitglieder oder die Generalsekretärin
-beziehungsweise den Generalsekretär Justiz zum Entscheid zu delegieren.
-1
-
+Sie ist befugt, Aufgaben an einzelne ihrer Mitglieder oder die Generalsekretärin be ziehungsweise den Generalsekretär Justiz zum Entscheid zu delegieren.
 § 33
 e) Generalsekretariat Justiz
+1
 Das Generalsekretariat Justiz ist die Stabsstelle der Justizleitung. Es steht unter der
 Leitung der Generalsekretärin oder des Generalsekretärs Justiz.
 2
 Die Generalsekretärin oder der Generalsekretär Justiz ist Mitglied der Justizleitung
 mit beratender Stimme und Antragsrecht. Sie oder er bereitet die Geschäfte der Justizleitung vor und setzt deren Beschlüsse um.
-1
-
-9
-
-155.200
 3
-
 Sie oder er unterstützt die Aufsichtskommission, die Geschäftsleitung des Obergerichts, die geschäftsführenden Präsidentinnen und Präsidenten des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts sowie der Bezirksgerichte und die
 Anwaltskommission.
 § 34
 Aufsichtskommission
 1
-Die Aufsichtskommission besteht aus drei Oberrichterinnen oder Oberrichtern
-sowie drei Ersatzmitgliedern.
+Die Aufsichtskommission besteht aus drei Oberrichterinnen oder Oberrichtern sowie drei Ersatzmitgliedern.
+
+9
+
+155.200
 2
+
 Sie nimmt die Aufsicht über die Richterinnen und Richter des Obergerichts, des
 Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts, der Schlichtungsstelle
-für Gleichstellungsfragen sowie der Richterinnen und Richter an den Bezirksgerichten und die obere Aufsicht über die Friedensrichterinnen und Friedensrichter sowie
+für Gleichstellungsfragen sowie der Richterinnen und Richter an den Bezirksgerich ten und die obere Aufsicht über die Friedensrichterinnen und Friedensrichter sowie
 die Mitglieder der Schlichtungsbehörden für Miete und Pacht wahr.
 3
 Sie kann einen Verweis oder eine Ordnungsbusse als Disziplinarmassnahme aussprechen oder dem Justizgericht weitergehende Disziplinarmassnahmen beantragen.
@@ -522,22 +504,16 @@ Oberrichter gewählt wird.
 2
 Die hauptamtlichen Richterinnen und Richter des Spezialverwaltungsgerichts, des
 Zwangsmassnahmengerichts sowie der Bezirksgerichte wählen nach Genehmigung
-der Kandidatur durch die Justizleitung aus ihrer Mitte je eine geschäftsführende
-Präsidentin oder einen geschäftsführenden Präsidenten sowie deren beziehungsweise
+der Kandidatur durch die Justizleitung aus ihrer Mitte je eine geschäftsführende Präsidentin oder einen geschäftsführenden Präsidenten sowie deren beziehungsweise
 dessen Stellvertretung.
 3
 Bei Unterlassung einer Wahl wird die geschäftsführende Präsidentin oder der geschäftsführende Präsident durch die Justizleitung bestimmt.
-
-10
-
-155.200
 § 37
 b) Aufgaben
 1
 Die Geschäftsleitung des Obergerichts und die geschäftsführenden Präsidentinnen
 und Präsidenten des Spezialverwaltungsgerichts, des Zwangsmassnahmengerichts
-und der Bezirksgerichte sind verantwortlich für den einwandfreien Betrieb jener
-Justizbehörde, der sie vorstehen. Sie koordinieren ihre Tätigkeit mit der Justizleitung.
+und der Bezirksgerichte sind verantwortlich für den einwandfreien Betrieb jener Justizbehörde, der sie vorstehen. Sie koordinieren ihre Tätigkeit mit der Justizleitung.
 2
 Sie sorgen insbesondere für
 a)
@@ -551,14 +527,16 @@ die Fallverteilung,
 e)
 die Pflichterfüllung der Richterinnen und Richter, der Gerichtsschreiberinnen
 und Gerichtsschreiber und der Kanzlei,
+10
+
+155.200
 f)
 den Vollzug von Entscheiden der Justizleitung.
 3
 Die Geschäftsleitung des Obergerichts und die hauptamtlichen Richterinnen und
 Richter des jeweiligen Gerichts erlassen eine Geschäftsordnung, die namentlich die
 interne Organisation, die Zuweisung der Richterinnen und Richter und die sachliche
-Zuständigkeit innerhalb des Gerichts festlegt. Die Geschäftsordnungen sind der
-Justizleitung zur Genehmigung vorzulegen.
+Zuständigkeit innerhalb des Gerichts festlegt. Die Geschäftsordnungen sind der Justizleitung zur Genehmigung vorzulegen.
 § 38
 
 Justizgericht
@@ -575,8 +553,7 @@ Disziplinarfälle, die ihm von der Justizleitung oder der zuständigen Kommissio
 d)
 Disziplinarfälle von Mitgliedern der Anwaltskommission,
 e)
-über Ausstandsbegehren gegen eine Abteilung des Obergerichts in ihrer
-Mehrheit oder Gesamtheit,
+über Ausstandsbegehren gegen eine Abteilung des Obergerichts in ihrer Mehrheit oder Gesamtheit,
 f)
 über Beschwerden gegen Entscheide der Justizleitung, soweit diese gemäss
 Art. 29a der Bundesverfassung anfechtbar sind,
@@ -592,9 +569,7 @@ gelten die Bestimmungen über die Verwaltungsrechtspflege sinngemäss.
 b) Zusammensetzung
 1
 Das Justizgericht besteht aus drei Richterinnen oder Richtern sowie drei Ersatzmitgliedern.
-11
 
-155.200
 2.2. Gerichte
 2.2.1. Gemeinsame Bestimmungen
 § 40
@@ -605,7 +580,12 @@ Jeder Kreis hat mindestens zwei Friedensrichterinnen oder Friedensrichter.
 Jeder Bezirk verfügt über
 a)
 eine Schlichtungsbehörde für Miete und Pacht,
+
+11
+
+155.200
 b)
+
 mindestens eine Bezirksgerichtspräsidentin oder einen Bezirksgerichtspräsidenten,
 c)
 ein Bezirksgericht.
@@ -627,7 +607,7 @@ Standort
 Friedensrichterinnen und Friedensrichter wählen ihren Standort innerhalb ihres
 Kreises.
 2
-Der Standort der Gerichtsbehörden des Bezirks befindet sich am jeweiligen Bezirkshauptort.
+Der Standort der Gerichtsbehörden des Bezirks befindet sich am jeweiligen Be zirkshauptort.
 3
 Der Standort des Obergerichts, des Spezialverwaltungsgerichts und der Schlichtungsstelle für Gleichstellungsfragen befindet sich in Aarau.
 4
@@ -645,10 +625,6 @@ Hochschulabschluss (lic. iur. oder Master) verfügen.
 3
 Die Geschäftsleitung kann Rechtspraktikantinnen oder Rechtspraktikanten sowie
 für die Protokollführung Kanzleiangestellte als Vertretung der Gerichtsschreiberinnen oder Gerichtsschreiber zuziehen.
-
-12
-
-155.200
 § 43
 b) Aufgaben
 1
@@ -656,6 +632,9 @@ Gerichtsschreiberinnen und Gerichtsschreiber erarbeiten Referate, führen in den
 Verhandlungen das Protokoll, haben bei der Entscheidfindung beratende Stimme
 und verfassen und redigieren Entscheide.
 
+12
+
+155.200
 2.2.2. Besondere Bestimmungen
 2.2.2.1. Friedensrichterinnen und Friedensrichter
 § 44
@@ -663,8 +642,8 @@ Einzelrichterin oder Einzelrichter
 1
 Die Friedensrichterin oder der Friedensrichter amtet als Einzelrichterin oder Einzelrichter.
 2
-Die mit der Aufsicht betrauten Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten bestimmen für jeden Kreis in ihrem Bezirk je eine geschäftsführende
-Friedensrichterin oder einen geschäftsführenden Friedensrichter sowie eine Stellvertretung.
+Die mit der Aufsicht betrauten Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten bestimmen für jeden Kreis in ihrem Bezirk je eine geschäftsführende Friedensrichterin oder einen geschäftsführenden Friedensrichter sowie eine
+Stellvertretung.
 § 45
 Stellvertretung
 1
@@ -672,9 +651,8 @@ Friedensrichterinnen und Friedensrichter desselben Kreises vertreten sich gegens
 oder einen Friedensrichter aus einem anderen Kreis des Bezirks.
 § 46
 Verhandlungsraum
-Die Gemeinden des Kreises haben für die Verhandlungen unentgeltlich einen geeigneten Raum zur Verfügung zu stellen.
-
 1
+Die Gemeinden des Kreises haben für die Verhandlungen unentgeltlich einen geeigneten Raum zur Verfügung zu stellen.
 
 2.2.2.2. Schlichtungsbehörden für Miete und Pacht
 § 47
@@ -684,9 +662,8 @@ Die Schlichtungsbehörden für Miete und Pacht setzen sich zusammen aus der Prä
 als eigenständige Behörden administrativ den Bezirksgerichten angegliedert.
 § 48
 Stellvertretung
-Präsidentinnen und Präsidenten vertreten sich gegenseitig im ganzen Kanton.
-
 1
+Präsidentinnen und Präsidenten vertreten sich gegenseitig im ganzen Kanton.
 
 13
 
@@ -695,6 +672,7 @@ Präsidentinnen und Präsidenten vertreten sich gegenseitig im ganzen Kanton.
 Bezirksgerichtspräsidenten
 § 49
 Stellvertretungen
+1
 Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten desselben Gerichts
 vertreten sich gegenseitig. Bei Gerichten mit nur einer Bezirksgerichtspräsidentin
 oder einem Bezirksgerichtspräsidenten erfolgt die Vertretung durch die Vizepräsidentin oder den Vizepräsidenten, die beziehungsweise der in der Geschäftsordnung
@@ -707,25 +685,22 @@ und Bezirksrichter ist zulässig.
 Ist die Stellvertretung gemäss Absatz 1 und 2 nicht möglich, erfolgt die kurzfristige
 Stellvertretung nach Genehmigung der Justizleitung durch Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten anderer Bezirke, die langfristige Stellvertretung durch befristete Wahl von ausserordentlichen Bezirksgerichtspräsidentinnen
 oder Bezirksgerichtspräsidenten durch den Grossen Rat.
-1
 
 2.2.2.4. Bezirksgerichte
 § 50
 Gliederung
+1
 Das Bezirksgericht ist in die Abteilungen Zivilgericht, Strafgericht, Arbeitsgericht,
 Jugendgericht und Familiengericht gegliedert.
 2
 Die Präsidentinnen oder Präsidenten der Abteilungen werden in der Geschäftsordnung bestimmt.
-1
-
 § 51
 Stellvertretung
-Bezirksrichterinnen und Bezirksrichter desselben Gerichts vertreten sich gegenseitig.
+1
+Bezirksrichterinnen und Bezirksrichter desselben Gerichts vertreten sich gegensei tig.
 2
 Die Justizleitung kann bei ausserordentlicher Geschäftslast an einem Gericht oder
 bei Ausstand mehrerer Richterinnen und Richter diesem Gericht zusätzliche Richterinnen und Richter anderer Bezirksgerichte zuweisen.
-1
-
 § 52
 Zivil- und Strafgericht
 1
@@ -762,17 +737,16 @@ Das Familiengericht setzt sich für das ordentliche Verfahren zusammen aus einer
 Bezirksgerichtspräsidentin oder einem Bezirksgerichtspräsidenten als Präsidentin
 oder Präsident sowie Bezirksrichterinnen und Bezirksrichtern. In Fällen, in denen
 Kinderbelange im Vordergrund stehen, kann die Präsidentin oder der Präsident anstelle von Bezirksrichterinnen oder Bezirksrichtern höchstens zwei Fachrichterinnen
-oder Fachrichter des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, einsetzen.
+oder Fachrichter des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen
+tätig sind, einsetzen.
 2
-Das Familiengericht als Kindes- und Erwachsenenschutzbehörde setzt sich zusammen aus einer Bezirksgerichtspräsidentin oder einem Bezirksgerichtspräsidenten
-als Präsidentin oder Präsident, Fachrichterinnen und Fachrichtern des Kindes- und
-Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, sowie nebenamtlichen
+Das Familiengericht als Kindes- und Erwachsenenschutzbehörde setzt sich zusammen aus einer Bezirksgerichtspräsidentin oder einem Bezirksgerichtspräsidenten als
+Präsidentin oder Präsident, Fachrichterinnen und Fachrichtern des Kindes- und Erwachsenenschutzes, die in Voll- oder Teilpensen tätig sind, sowie nebenamtlichen
 Fachrichterinnen und Fachrichtern des Kindes- und Erwachsenenschutzes.
 § 56
 b) Stellvertretung
-Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten vertreten sich für
-Piketteinsätze im ganzen Kanton gegenseitig.
 1
+Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten vertreten sich für Piketteinsätze im ganzen Kanton gegenseitig.
 
 15
 
@@ -784,31 +758,28 @@ Voll- oder Teilpensen tätig sind, vertreten sich im ganzen Kanton gegenseitig. 
 Bereich des Kindes- und Erwachsenenschutzrechts können sie stellvertretend als
 Präsidentinnen und Präsidenten des Familiengerichts eingesetzt werden.
 3
-Nebenamtliche Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes können in den Familiengerichten aller Bezirksgerichte im Kanton eingesetzt werden.
+Nebenamtliche Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes können in den Familiengerichten aller Bezirksgerichte im
+Kanton eingesetzt werden.
 
 2.2.2.5 Schlichtungsstelle für Gleichstellungsfragen
 § 57
 Zuständigkeit
+1
 Die Schlichtungsstelle für Gleichstellungsfragen ist zuständig für Streitigkeiten
 gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1) aus
 a)
-privatrechtlichen Arbeitsverhältnissen, wenn im Kanton ein Gerichtsstand
-gegeben ist,
+privatrechtlichen Arbeitsverhältnissen, wenn im Kanton ein Gerichtsstand gegeben ist,
 b)
-öffentlichrechtlichen Arbeitsverhältnissen der Gemeinden sowie öffentlichrechtlicher Körperschaften und Anstalten, wenn diese nicht dem Gesetz über
-die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai
+öffentlichrechtlichen Arbeitsverhältnissen der Gemeinden sowie öffentlichrechtlicher Körperschaften und Anstalten, wenn diese nicht dem Gesetz
+über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai
 2000 2) oder dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom
 17. Dezember 2002 3) unterstellt sind.
 2
-Sie ist als eigenständige Behörde administrativ dem Spezialverwaltungsgericht
-angegliedert.
-1
-
+Sie ist als eigenständige Behörde administrativ dem Spezialverwaltungsgericht angegliedert.
 § 58
 Zusammensetzung
-Die Schlichtungsstelle setzt sich zusammen aus der Präsidentin oder dem Präsidenten und vier bis sechs weiteren Mitgliedern.
 1
-
+Die Schlichtungsstelle setzt sich zusammen aus der Präsidentin oder dem Präsidenten und vier bis sechs weiteren Mitgliedern.
 § 59
 Stellvertretung
 1
@@ -840,9 +811,8 @@ Richterinnen und Richter des Zwangsmassnahmengerichts vertreten sich gegenseitig
 2.2.2.7. Spezialverwaltungsgericht
 § 62
 Gliederung
-Das Spezialverwaltungsgericht ist in die Abteilungen Steuern sowie Kausalabgaben und Enteignungen gegliedert.
 1
-
+Das Spezialverwaltungsgericht ist in die Abteilungen Steuern sowie Kausalabgaben und Enteignungen gegliedert.
 § 63
 Zusammensetzung
 1
@@ -859,11 +829,14 @@ nebenamtliche Richterinnen und Richter.
 2.2.2.8. Obergericht
 § 65
 Gliederung
+1
 Das Obergericht ist in die Abteilungen Zivilgericht, Handelsgericht, Strafgericht,
 Versicherungsgericht und Verwaltungsgericht gegliedert.
+1bis
+Die Aufgaben der Schiedsgerichte gemäss dem Sozialversicherungsrecht des
+Bundes werden dem Versicherungsgericht übertragen. Der Regierungsrat regelt Organisation und Verfahren durch Verordnung. *
 2
 Die Abteilungen gliedern sich in die in der Geschäftsordnung bezeichneten Kammern und Kommissionen.
-1
 
 17
 
@@ -871,27 +844,23 @@ Die Abteilungen gliedern sich in die in der Geschäftsordnung bezeichneten Kamme
 § 66
 Zivilgericht, Strafgericht und Versicherungsgericht
 1
-Zivilgericht, Strafgericht und Versicherungsgericht setzen sich zusammen aus je
-einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, den Oberrichterinnen und Oberrichtern sowie den Ersatzrichterinnen und
+Zivilgericht, Strafgericht und Versicherungsgericht setzen sich zusammen aus je einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, den Oberrichterinnen und Oberrichtern sowie den Ersatzrichterinnen und
 Ersatzrichtern.
 § 67
 Verwaltungsgericht
 1
-Das Verwaltungsgericht setzt sich zusammen aus einer Präsidentin oder einem
-Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, den Oberrichterinnen und Oberrichtern, den Fachrichterinnen und Fachrichtern sowie den Ersatzrichterinnen und Ersatzrichtern.
+Das Verwaltungsgericht setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, den Oberrichterinnen
+und Oberrichtern, den Fachrichterinnen und Fachrichtern sowie den Ersatzrichterinnen und Ersatzrichtern.
 § 68
 Handelsgericht
-Das Handelsgericht setzt sich zusammen aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, den Fachrichterinnen und
-Fachrichtern sowie den Ersatzrichterinnen und Ersatzrichtern.
-
 1
-
+Das Handelsgericht setzt sich zusammen aus einer Präsidentin oder einem Präsi denten, einer Vizepräsidentin oder einem Vizepräsidenten, den Fachrichterinnen und
+Fachrichtern sowie den Ersatzrichterinnen und Ersatzrichtern.
 § 69
 Präsidien und Wahl
-Die hauptamtlichen Oberrichterinnen und Oberrichter einer Abteilung wählen aus
-ihrer Mitte die Abteilungspräsidentin oder den Abteilungspräsidenten und die
-Kammerpräsidentinnen oder Kammerpräsidenten.
 1
+Die hauptamtlichen Oberrichterinnen und Oberrichter einer Abteilung wählen aus
+ihrer Mitte die Abteilungspräsidentin oder den Abteilungspräsidenten und die Kammerpräsidentinnen oder Kammerpräsidenten.
 
 3. Übergangs- und Schlussbestimmungen
 § 70
@@ -910,14 +879,14 @@ Nebenamtliche Richterinnen und Richter, die beim Inkrafttreten dieses Gesetzes
 gewählt sind, aber die Wählbarkeitsvoraussetzungen gemäss § 13 nicht erfüllen,
 bleiben bis zum Ende der laufenden Amtsperiode im Amt.
 3
-Gerichtsschreiberinnen und Gerichtsschreiber, die beim Inkrafttreten dieses Gesetzes angestellt sind, müssen die Anstellungsbedingungen gemäss § 42 Abs. 2 nicht
-erfüllen.
+Gerichtsschreiberinnen und Gerichtsschreiber, die beim Inkrafttreten dieses Gesetzes angestellt sind, müssen die Anstellungsbedingungen gemäss § 42 Abs. 2 nicht erfüllen.
 
 18
 
 155.200
 § 72
 Umsetzung der Gerichtsorganisation
+1
 Die organisatorischen Bestimmungen dieses Gesetzes gelten für
 a)
 die Friedensrichterämter ab 1. April 2013,
@@ -927,8 +896,6 @@ c)
 die Bezirksgerichte mit Ausnahme der Familiengerichte ab 1. April 2013,
 d)
 das Obergericht mit Ausnahme des Verwaltungsgerichts ab 1. Oktober 2013.
-1
-
 § 73
 Publikation und Inkrafttreten
 1
@@ -947,3 +914,43 @@ Ablauf der Referendumsfrist: 3. Mai 2012
 Inkrafttreten: 1. Januar 2013 (§ 19: 1. September 2012)
 
 19
+
+155.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.12.2015
+
+20
+
+Inkrafttreten
+01.07.2016
+
+Element
+§ 65 Abs. 1bis
+
+Änderung
+eingefügt
+
+AGS Fundstelle
+AGS 2016/3-14
+
+155.200
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 65 Abs. 1bis
+
+Beschluss
+15.12.2015
+
+Inkrafttreten
+01.07.2016
+
+Änderung
+eingefügt
+
+AGS Fundstelle
+AGS 2016/3-14
+
+21
