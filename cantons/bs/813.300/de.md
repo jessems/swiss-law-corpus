@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "813.300"
 title: "Gesetz betreffend das ständige staatliche Einigungsamt"
 lang: "de"
-version: "2009-11-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/813.300/versions/2930/show_as_json"
+version: "2016-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/813.300/versions/3848/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3288"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend das ständige staatliche Einigungsamt
 
-Vom 9. November 1911 (Stand 29. November 2009)
+Vom 9. November 1911 (Stand 1. Juli 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt erlässt folgendes Gesetz:
 
@@ -506,11 +506,11 @@ Der Vorsitzende des Einigungsamtes ist befugt, entweder von sich aus oder auf An
 
 <sup>1</sup> Vom Regierungsrat kann mit Ordnungsbussen von CHF 20 bis 50, bei Wiederholung bis zu CHF 200 bestraft werden: wer ohne triftigen Grund sich der Wahl als ständiges Mitglied oder Ersatzmann des Einigungsamtes nicht unterzieht (§ 13).
 
-## (IV.)II. Verzeigung wegen Ungehorsams gegen amtliche Verfügungen
+## (IV.)II. Überweisung mit Antrag wegen Ungehorsams gegen amtliche Verfügungen \*
 
 ###### § 37
 
-<sup>1</sup> In schwereren Fällen oder bei wiederholter Zuwiderhandlung kann das Einigungsamt oder der Regierungsrat, jede Behörde innerhalb ihrer Bussenkompetenz, die Fehlbaren wegen Ungehorsams gegen amtliche Verfügungen zu strafrechtlicher Ahndung verzeigen.
+<sup>1</sup> In schwereren Fällen oder bei wiederholter Zuwiderhandlung erfolgt eine Überweisung mit Antrag wegen Ungehorsams gegen amtliche Verfügungen durch das Einigungsamt oder den Regierungsrat. \*
 
 ## (IV.)III. Beschwerde gegen Strafverfügungen
 
@@ -560,6 +560,8 @@ KB 18.11.1911
 | 20.11.1996 | 01.02.1997 | § 33 Abs. 4 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 36 | totalrevidiert | - |
 | 14.10.2009 | 29.11.2009 | § 38 Abs. 2 | geändert | - |
+| 03.06.2015 | 01.07.2016 | Titel (IV.)II. | geändert | KB 06.06.2015 |
+| 03.06.2015 | 01.07.2016 | § 37 Abs. 1 | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -571,6 +573,8 @@ KB 18.11.1911
 | § 33 Abs. 2 | 27.06.1963 | *keine Angabe* | eingefügt | - |
 | § 33 Abs. 4 | 20.11.1996 | 01.02.1997 | geändert | - |
 | § 36 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
+| Titel (IV.)II. | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
+| § 37 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 38 Abs. 2 | 14.10.2009 | 29.11.2009 | geändert | - |
 
 [^1]: Siehe hiezu auch die Verordnung über das Verfahren vor dem Einigungsamt als vertraglichem Schiedsgericht vom 30. 4. 1940 (SG 813.400).
