@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/3163/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/3165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug des Strassenverkehrsrechtes
 (Strassenverkehrsverordnung, SVV)
-Vom 12. November 1984 (Stand 1. Januar 2016)
+Vom 12. November 1984 (Stand 1. Juli 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 2, 5 Abs. 2, 8 Abs. 1 sowie 10 Abs. 2 und 3 des Gesetzes
@@ -136,7 +136,7 @@ l)
 die Meldung der Strassenverkehrsunfälle nach Art. 128 Abs. 3 VZV;
 m) * die Durchführung von Verkehrskontrollen nach Art. 130 ff. VZV, für die
 Durchführung von Strassen- und Betriebskontrollen betreffend die Arbeits-,
-Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen nach ARV 1 und ARV 2 sowie für die Kontrolle der Gefahrguttransporte auf der Strasse nach Art. 34 Abs. 2bis SDR;
+Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und führerinnen nach ARV 1 und ARV 2 sowie für die Kontrolle der Gefahrguttransporte auf der Strasse nach Art. 34 Abs. 2bis SDR;
 n) * …
 o) * den Vollzug sämtlicher übriger Vorschriften, in denen das Strassenverkehrsrecht des Bundes die Polizeiorgane als zuständig erklärt; vorbehalten bleiben
 besondere Abmachungen mit den Gemeinden und mit Privaten;
@@ -328,10 +328,20 @@ strassenverkehrsrechtlich nicht bewilligungspflichtig.
 5. Zulassung von Veteranenfahrzeugen *
 § 15 * Wechselkontrollschilder für Veteranenfahrzeuge
 1
-Ein Wechselschild oder Wechselschilderpaar wird für maximal 20 Veteranenfahrzeuge erteilt.
+Ein
+Wechselschild
+oder
+Wechselschilderpaar
+20 Veteranenfahrzeuge erteilt.
 § 16 *
 
 1)
+
+wird
+
+für
+
+maximal
 
 …
 
@@ -348,76 +358,58 @@ SAR 165.171
 
 …
 
-6. Verkehrsmedizinische Untersuchungen und
-Spezialuntersuchungen
-§ 19
-Arten von Vertrauensärztinnen und Vertrauensärzten *
-Vertrauensärztinnen und Vertrauensärzte der Stufe 1 führen die periodischen verkehrsmedizinischen Kontrolluntersuchungen von Personen über 70 Jahren durch, die
-über einen Führerausweis der 3. Gruppe gemäss Anhang 1 zur VZV verfügen. *
-a) * …
-b) * …
-c) * …
+6. Verkehrsmedizinische und verkehrspsychologische
+Untersuchungen *
+§ 19 *
+
+…*
+
+§ 19a * Fortbildung *
+1
+…*
 2
-Vertrauensärztinnen und Vertrauensärzte der Stufe 2 führen sämtliche vertrauensärztlichen Untersuchungen im Sinne der VZV durch. *
+…*
 3
 …*
-1
-
-§ 19a * Weiterbildung
-1
-Die Weiterbildung der Vertrauensärztinnen und Vertrauensärzte umfasst die für die
-Beurteilung der Fahreignung erforderlichen Teilgebiete aus insbesondere folgenden
-Themenbereichen: Strassenverkehrsrecht (medizinische Mindestanforderungen,
-Verfahrensabläufe usw.), Neurologie und Neuropsychologie, Psychiatrie, Ophtalmologie, Motorik, Kardiologie, Endokrinologie, Pneumologie, Diabetologie.
-2
-Die Weiterbildung für die Stufe 1 dauert mindestens acht Stunden, diejenige für
-die Stufe 2 zusätzlich mindestens vier Stunden.
-3
-Nach jeweils fünf Jahren ist eine zusätzliche Weiterbildung zu absolvieren. Diese
-dauert für die Stufe 1 mindestens acht Stunden, für die Stufe 2 mindestens zusätzlich
-vier Stunden.
 4
-Die Weiterbildung der Vertrauensärztinnen und Vertrauensärzte wird vom Strassenverkehrsamt unter der fachlichen Aufsicht des Kantonsspitals Aarau, des Kantonsspitals Baden, der Psychiatrischen Dienste Aargau oder von anderen geeigneten
-medizinischen Institutionen durchgeführt.
+Das Strassenverkehrsamt ist zuständig für die Genehmigung der Fortbildungsveranstaltungen gemäss Art. 5h VZV. Es kann die Überprüfung der Erfüllung der Anerkennungsvoraussetzungen und der Qualität der Fortbildungsangebote Dritten übertragen. *
 5
-Von der Erfüllung der Weiterbildungsvoraussetzungen für die Stufe 1 kann abgesehen werden, wenn Ärztinnen und Ärzte gegenüber dem Strassenverkehrsamt bestätigen, dass sie über die Kenntnisse und Fähigkeiten gemäss Anhang 2 verfügen. *
+…*
+§ 19b * Anerkennung *
+1
+Das Strassenverkehrsamt ist zuständig für die Anerkennung der Ärztinnen und
+Ärzte der Stufen 1–4, der Psychologinnen und Psychologen gemäss Art. 5a–5d VZV
+sowie für die Anerkennung der Ärztinnen und Ärzte oder deren Untersuchungsergebnisse gemäss Art. 151j Abs. 7 VZV. *
+1bis
+Die Ärztinnen und Ärzte der Stufe 1 nehmen die Selbstdeklaration gemäss Art.
+5b Abs. 1 VZV elektronisch über das zu diesem Zweck zur Verfügung stehende
+Internetportal medtraffic.ch vor. *
+1ter
+Die Registrierung der Ärztinnen und Ärzte sowie der Psychologinnen und
+Psychologen im Internetportal medtraffic.ch gilt als Anerkennung gemäss Absatz 1.
+Dasselbe gilt für die Verlängerung der Registrierung um fünf Jahre gemäss Art. 5f
+VZV. *
+1quater
+Die Ärztinnen und Ärzte sowie die Psychologinnen und Psychologen sind
+verpflichtet, dem Strassenverkehrsamt die Erlangung der Anerkennungsvoraussetzungen zu melden. *
+2
+…*
+3
+…*
 
 8
 
 991.111
-§ 19b * Ernennung
-Das Strassenverkehrsamt ernennt die Vertrauensärztinnen und Vertrauensärzte
-gemäss der VZV. Es bezeichnet die weiteren für die verkehrspsychologischen und
-verkehrsmedizinischen Eignungsuntersuchungen zuständigen Fachstellen oder
-Fachpersonen.
+§ 19c * Aufsicht *
+Das Strassenverkehrsamt kann die Tätigkeit der anerkannten Ärztinnen und Ärzte
+der Stufen 1–4 und der anerkannten Psychologinnen und Psychologen jederzeit einer
+Überprüfung unterziehen. *
 2
-Voraussetzungen für die Ernennung zur Vertrauensärztin oder zum Vertrauensarzt
-sind:
-a)
-Berufsausübungsbewilligung im Sinne der kantonalen Gesundheitsgesetzgebung,
-b) * abgeschlossene Weiterbildung für die entsprechende Stufe oder für die Stufe 1
-Bestätigung gemäss § 19a Abs. 5,
-c)
-zweckmässige Räumlichkeiten und medizinische Ausrüstung, um die Untersuchungen fachgerecht durchführen zu können.
-3
-Die Liste der Vertrauensärztinnen und Vertrauensärzte wird vom Strassenverkehrsamt veröffentlicht.
+Es kann bei Wegfall der Anerkennungsvoraussetzungen oder aus anderen triftigen
+Gründen die Anerkennung widerrufen. *
 1
 
-§ 19c * Aufsicht über die vertrauensärztliche Tätigkeit
-1
-Das Strassenverkehrsamt kann die vertrauensärztliche Tätigkeit jederzeit einer
-Überprüfung unterziehen.
-§ 19d * Ende der vertrauensärztlichen Tätigkeit
-1
-Die vertrauensärztliche Tätigkeit endet
-a)
-mit dem Rücktritt der Vertrauensärztin oder des Vertrauensarztes,
-b)
-mit dem Widerruf der Ernennung durch das Strassenverkehrsamt bei Wegfall
-der Ernennungsvoraussetzungen, bei nicht besuchter Weiterbildung oder aus
-anderen triftigen Gründen,
-c)
-auf Ende des Jahres, in dem das 70. Altersjahr vollendet ist.
+§ 19d * …
 § 19e * Mitwirkungs- und Meldepflichten
 1
 Die zu untersuchende Person ist verpflichtet, Auskunft darüber zu erteilen, ob und
@@ -425,24 +417,27 @@ mit welchem Ergebnis sie zum gleichen Zweck schon von einer anderen Ärztin oder
 einem anderen Arzt untersucht worden ist. Sie hat die Namen und Adressen der
 vorbehandelnden Ärztinnen und Ärzte anzugeben und bei der Beschaffung der notwendigen Unterlagen über die Behandlungen und deren Ergebnisse mitzuwirken.
 2
-Das Strassenverkehrsamt ist berechtigt, der Vertrauensärztin beziehungsweise dem
-Vertrauensarzt umfassende Akteneinsicht zu gewähren.
+Das Strassenverkehrsamt ist berechtigt, den Ärztinnen und Ärzten der Stufen 1–4
+sowie den Psychologinnen und Psychologen soweit wie nötig Akteneinsicht zu gewähren. *
 3
-Vertrauensärztinnen und Vertrauensärzte sind verpflichtet, untersuchte Personen,
-bei denen die Eignung zum sicheren Führen von Motorfahrzeugen wegen körperlicher oder geistiger Krankheiten, Gebrechen oder Süchten nicht mehr besteht, unverzüglich dem Strassenverkehrsamt zu melden.
+…*
 4
-Fallen die Voraussetzungen für die Ernennung nachträglich weg, benachrichtigt die
-Vertrauensärztin oder der Vertrauensarzt umgehend das Strassenverkehrsamt.
+Fallen die Voraussetzungen für die Anerkennung nachträglich weg, benachrichtigt
+die Ärztin beziehungsweise der Arzt oder die Psychologin beziehungsweise der
+Psychologe umgehend das Strassenverkehrsamt. *
+§ 19f * Untersuchungskosten
+1
+Die Kosten für die verkehrsmedizinischen und verkehrspsychologischen Untersuchungen sowie für allfällig notwendige Zusatzaufwendungen sind von der untersuchten Person zu tragen. *
+2
+…*
+§ 19g * Übermittlung der Ergebnisse verkehrsmedizinischer Untersuchungen
+1
+Das Strassenverkehrsamt kann verlangen, dass ihm die Ergebnisse der verkehrsmedizinischen Abklärungen der Stufen 1 und 2 von den Ärztinnen und Ärzten in
+einer vorgegebenen elektronischen Form ausgestellt und übermittelt werden.
+
 9
 
 991.111
-§ 19f * Untersuchungskosten
-1
-Die Kosten für die vertrauensärztlichen Untersuchungen sowie für allfällig notwendige Zusatzaufwendungen sind von der untersuchten Person zu tragen.
-2
-Kostenabrechnungen erfolgen zwischen Vertrauensärztin oder Vertrauensarzt und
-untersuchter Person entsprechend den geltenden Arzttarifen.
-
 7. Verkehrsunterricht für fehlbare Fahrzeuglenker
 § 20
 Anordnung
@@ -470,19 +465,24 @@ der Motorfahrzeughaftpflichtversicherung zugelassen sind, für deren eigene Vers
 zur Kontrolle der In- und Ausserverkehrsetzungen von Fahrzeugen im elektronischen Abrufverfahren Lesezugriff auf die Daten gemäss den Ziffern 1, 2 und 4 des
 Anhangs gewähren. *
 
-10
-
-991.111
 8. Übergangs- und Schlussbestimmungen
 § 21
 Übergangsbestimmung
 1
 Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden nach altem
 Recht durchgeführt.
+2
+Die Ärztinnen und Ärzte der Stufe 1 dürfen die entsprechenden Untersuchungen
+bis 31. Dezember 2017 nach bisherigem Recht durchführen. *
+
+10
+
+991.111
 § 22 * Weisungen
-1
 Das Departement Volkswirtschaft und Inneres und das Departement Bau, Verkehr
 und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
+1
+
 § 23
 Änderung geltenden Rechts *
 1
@@ -496,11 +496,26 @@ Text im betreffenden Erlass eingefügt. *
 3
 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt. *
+§ 24
+Aufhebung bisherigen Rechts
+1
+Es sind aufgehoben:
+a)
+die Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und
+Fahrradverkehr vom 12. Dezember 1932 4), ausgenommen § 29 Abs. 2;
+b)
+die Verordnung über die Einführung des Verkehrsunterrichtes für Fahrzeugführer vom 13. März 1978 5);
+c) * die Vollziehungsverordnung zur bundesrätlichen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 17. August
+1981 6).
 
 1)
 
 2)
 3)
+
+4)
+5)
+6)
 
 AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 S. 118;
 1999 S. 42, 77; 2000 S. 73, 273; 2001 S. 20, 83, 111; 2002 S. 402; 2003 S. 69, 238, 240;
@@ -509,28 +524,20 @@ AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 
 AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
 AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381
 (SAR 301.151)
+aufgehoben (AGS 1996 S. 356)
+AGS Bd. 9 S. 554
+AGS Bd. 10 S. 413
 
 11
 
 991.111
 
-§ 24
-Aufhebung bisherigen Rechts
-Es sind aufgehoben:
-a)
-die Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und
-Fahrradverkehr vom 12. Dezember 1932 1), ausgenommen § 29 Abs. 2;
-b)
-die Verordnung über die Einführung des Verkehrsunterrichtes für Fahrzeugführer vom 13. März 1978 2);
-c) * die Vollziehungsverordnung zur bundesrätlichen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 17. August
-1981 3).
-1
-
 § 25
 Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 1985 in Kraft.
+
+1
 
 Aarau, den 12. November 1984
 
@@ -540,15 +547,7 @@ LAREIDA
 Staatsschreiber
 SIEBER
 
-1)
-2)
-3)
-
 12
-
-aufgehoben (AGS 1996 S. 356)
-AGS Bd. 9 S. 554
-AGS Bd. 10 S. 413
 
 991.111
 
@@ -897,6 +896,33 @@ Beschluss
 11.11.2015
 11.11.2015
 11.11.2015
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
 
 14
 
@@ -921,6 +947,33 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Element
 § 14
@@ -942,6 +995,33 @@ Element
 § 19f
 § 19a Abs. 5
 § 19b Abs. 2, lit. b)
+Anhang 2
+Titel 6.
+§ 19
+§ 19a
+§ 19a Abs. 1
+§ 19a Abs. 2
+§ 19a Abs. 3
+§ 19a Abs. 4
+§ 19a Abs. 5
+§ 19b
+§ 19b Abs. 1
+§ 19b Abs. 1bis
+§ 19b Abs. 1ter
+§ 19b Abs. 1quater
+§ 19b Abs. 2
+§ 19b Abs. 3
+§ 19c
+§ 19c Abs. 1
+§ 19c Abs. 2
+§ 19d
+§ 19e Abs. 2
+§ 19e Abs. 3
+§ 19e Abs. 4
+§ 19f Abs. 1
+§ 19f Abs. 2
+§ 19g
+§ 21 Abs. 2
 Anhang 2
 
 Änderung
@@ -965,6 +1045,33 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2007 S. 483
@@ -987,6 +1094,33 @@ AGS 2011/5-1
 AGS 2015/6-26
 AGS 2015/6-26
 AGS 2015/6-26
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
 
 991.111
 
@@ -1050,10 +1184,10 @@ Titel 5.
 § 16
 § 17
 § 18
+Titel 6.
+§ 19
 § 19
 § 19 Abs. 1
-§ 19 Abs. 1, lit. a)
-§ 19 Abs. 1, lit. b)
 
 Beschluss
 18.02.2003
@@ -1114,9 +1248,9 @@ Beschluss
 22.01.1990
 22.01.1990
 22.01.1990
+30.03.2016
 22.12.2010
-22.12.2010
-22.12.2010
+30.03.2016
 22.12.2010
 
 Inkrafttreten
@@ -1178,9 +1312,9 @@ Inkrafttreten
 01.03.1990
 01.03.1990
 01.03.1990
+01.07.2016
 01.01.2012
-01.01.2012
-01.01.2012
+01.07.2016
 01.01.2012
 
 Änderung
@@ -1242,10 +1376,10 @@ totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
-aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2003 S. 67
@@ -1306,34 +1440,61 @@ AGS 2001 S. 244
 AGS Bd. 13 S. 215
 AGS Bd. 13 S. 215
 AGS Bd. 13 S. 215
+AGS 2016/3-23
 AGS 2011/5-1
-AGS 2011/5-1
-AGS 2011/5-1
+AGS 2016/3-23
 AGS 2011/5-1
 
 15
 
 991.111
 Element
+§ 19 Abs. 1, lit. a)
+§ 19 Abs. 1, lit. b)
 § 19 Abs. 1, lit. c)
 § 19 Abs. 2
 § 19 Abs. 3
 § 19a
+§ 19a
+§ 19a Abs. 1
+§ 19a Abs. 2
+§ 19a Abs. 3
+§ 19a Abs. 4
+§ 19a Abs. 5
 § 19a Abs. 5
 § 19b
+§ 19b
+§ 19b Abs. 1
+§ 19b Abs. 1bis
+§ 19b Abs. 1ter
+§ 19b Abs. 1quater
+§ 19b Abs. 2
 § 19b Abs. 2, lit. b)
+§ 19b Abs. 3
 § 19c
+§ 19c
+§ 19c Abs. 1
+§ 19c Abs. 2
+§ 19d
 § 19d
 § 19e
+§ 19e Abs. 2
+§ 19e Abs. 3
+§ 19e Abs. 4
 § 19f
+§ 19f Abs. 1
+§ 19f Abs. 2
+§ 19g
 Titel 7bis.
 § 20a
 § 20a Abs. 4
+§ 21 Abs. 2
 § 22
 § 23
 § 23 Abs. 2
 § 23 Abs. 3
 § 24 Abs. 1, lit. c)
+Anhang 2
 Anhang 2
 
 16
@@ -1343,55 +1504,135 @@ Beschluss
 22.12.2010
 22.12.2010
 22.12.2010
+22.12.2010
+22.12.2010
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
 11.11.2015
+30.03.2016
 22.12.2010
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
+30.03.2016
 11.11.2015
+30.03.2016
 22.12.2010
+30.03.2016
+30.03.2016
+30.03.2016
 22.12.2010
+30.03.2016
 22.12.2010
+30.03.2016
+30.03.2016
+30.03.2016
 22.12.2010
+30.03.2016
+30.03.2016
+30.03.2016
 18.11.1998
 18.11.1998
 24.10.2001
+30.03.2016
 10.08.2005
 18.11.1998
 18.11.1998
 20.02.2002
 07.08.1989
 11.11.2015
+30.03.2016
 
 Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
+01.01.2012
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2016
+01.07.2016
 01.01.2012
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2016
+01.07.2016
 01.01.2012
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2012
+01.07.2016
 01.01.2012
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2012
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.1999
 01.01.1999
 01.01.2002
+01.07.2016
 01.09.2005
 01.01.1999
 01.01.1999
 01.04.2002
 01.10.1989
 01.01.2016
+01.07.2016
 
 Änderung
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
+aufgehoben
 eingefügt
+Titel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1403,28 +1644,56 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
+AGS 2011/5-1
+AGS 2011/5-1
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
 AGS 2015/6-26
+AGS 2016/3-23
 AGS 2011/5-1
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
 AGS 2015/6-26
+AGS 2016/3-23
 AGS 2011/5-1
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
 AGS 2011/5-1
+AGS 2016/3-23
 AGS 2011/5-1
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
 AGS 2011/5-1
+AGS 2016/3-23
+AGS 2016/3-23
+AGS 2016/3-23
 AGS 1998 S. 327
 AGS 1998 S. 327
 AGS 2001 S. 244
+AGS 2016/3-23
 AGS 2005 S. 463
 AGS 1998 S. 327
 AGS 1998 S. 327
 AGS 2002 S. 69
 AGS Bd. 13 S. 89
 AGS 2015/6-26
+AGS 2016/3-23
 
 Anhang
 
@@ -1546,64 +1815,3 @@ Versicherungspolice-Nummer
 Wechselschild-Bezeichnung
 
 Anhang
-
-991.111
-Anhang 2 1) (Stand 1. Januar 2016)
-
-Anforderungen gemäss § 19a Abs. 5
-Anforderungen an Ärztinnen und Ärzte der Stufe 1
-Ärztinnen und Ärzte, die verkehrsmedizinische Kontrolluntersuchungen von über
-70-Jährigen durchführen, müssen über folgende Kenntnisse und Fähigkeiten
-verfügen:
-a.
-
-b.
-c.
-
-d.
-e.
-
-f.
-
-g.
-
-h.
-i.
-
-Kenntnis und Verständnis der für die verkehrsmedizinischen
-Kontrolluntersuchungen relevanten rechtlichen Grundlagen (SVG 1, SKV 2,
-VRV 3, VZV 4, kantonale Ausführungsbestimmungen);
-Kenntnis der administrativen Abläufe zwischen der kantonalen Behörde und
-der untersuchenden Ärztin oder dem untersuchenden Arzt;
-Kenntnis der Indikationen für verkehrsmedizinische Abklärungen,
-Zusatzuntersuchungen und ärztlich begleitete Kontrollfahrten sowie des
-diesbezüglichen Vorgehens;
-Kenntnis des Untersuchungsgangs;
-Fähigkeit zur Beurteilung der Fahreignung gemäss den medizinischen
-Mindestanforderungen in den einzelnen Diagnosegruppen sowie Erkennen
-eines Konsums problematischer Substanzen;
-Kenntnis der verkehrsrelevanten Einschränkungen und Erkrankungen bei über
-70-Jährigen und Fähigkeit, die Fahreignung, insbesondere bei Vorliegen von
-kognitiven Defiziten, zu beurteilen;
-Kenntnis der verschiedenen medizinischen Richtlinien der Fachgesellschaften
-(z. B. Richtlinien bezüglich Fahreignung bei Diabetes mellitus der
-Schweizerischen Gesellschaft für Endokrinologie und Diabetologie) und
-Fähigkeit, diese anzuwenden;
-Kenntnis der Auflagen, welche die kantonale Behörde verfügen kann;
-Fähigkeit, die Informationen richtig den kantonalen Behörden zu übermitteln.
-
-1
-
-SR 741.01
-SR 741.013
-3
-SR 741.11
-4
-SR 741.51
-2
-
-1)
-
-Anhang 2 zur Verordnung über den Vollzug des Strassenverkehrsrechtes (Strassenverkehrsverordnung, SVV) vom 12. November 1984 (SAR 991.111)
-
-1
