@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordonnance du 7 mars 2003 sur l'organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)"
 short: "Org-DDPS"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20151001-fr-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20160701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’organisation du Département fédéral de la défense,
 de la protection de la population et des sports
 (Org-DDPS)
-du 7 mars 2003 (Etat le 1er octobre 2015)
+du 7 mars 2003 (Etat le 1er juillet 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi fédérale du 21 mars 1997
@@ -222,35 +222,53 @@ Art. 5b15
 
 Conseil fédéral et administration fédérale
 
-Disposition particulière
+Gestion de la sécurité
 
-Le Service de médiation du DDPS est rattaché administrativement au Secrétariat
-général.
-Art. 616
-Art. 6a17
+1 Le Secrétariat général dirige la gestion de la sécurité du DDPS et de l’armée ainsi
+
+que la protection contre les catastrophes au sens de l’art. 10 de la loi du 7 octobre
+1983 sur la protection de l’environnement16. Il édicte des instructions et des directives dans ces domaines.
+2 Il assume les tâches qui lui sont attribuées par l’ordonnance du 14 décembre 1998
+
+sur la sécurité militaire17.
+Art. 618
+
+Services rattachés administrativement
+
+Sont rattachés administrativement au Secrétariat général:
+a.
+
+le Service de médiation du DDPS;
+
+b.
+
+l’Organe de coordination pour la protection des informations au sein de la
+Confédération;
+
+c.
+
+le Service spécialisé chargé des contrôles de sécurité relatifs aux personnes
+au DDPS.
+
+Art. 6a19
 
 Section 2
 
 …
 
-Art. 718
+Art. 720
 
-Section 319
+Section 321
 
 Renseignement civil
 
-Art. 820
+Art. 822
 
 Service de renseignement de la Confédération
 
 1 Le Service de renseignement de la Confédération (SRC) accomplit des tâches selon
 
-l’art. 1 de la loi fédérale du 3 octobre 2008 sur le renseignement civil (LFRC)21 et
-selon l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération22.
-2 Le SRC garantit le service de renseignement intérieur et extérieur conformément
-
-aux dispositions légales et aux prescriptions du département.
-3 Il poursuit les objectifs suivants:
+l’art. 1 de la loi fédérale du 3 octobre 2008 sur le renseignement civil (LFRC)23 et
 
 15
 16
@@ -260,8 +278,34 @@ aux dispositions légales et aux prescriptions du département.
 20
 21
 22
+23
 
 4
+
+Introduit par le ch. II de l’O du 13 sept. 2013 (RO 2013 3209). Nouvelle teneur selon le
+ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1785).
+RS 814.01
+RS 513.61
+Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1785).
+Introduit par le ch. I de l’O du 12 déc. 2008 (RO 2008 6405). Abrogé par le ch. I de
+l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5965).
+Abrogée par le ch. I de l’O du 24 juin 2009, avec effet au 1er juil. 2009 (RO 2009 3131).
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6401).
+Nouvelle teneur selon le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+RS 121
+
+Organisation du DDPS. O
+
+172.214.1
+
+selon l’ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération24.
+2 Le SRC garantit le service de renseignement intérieur et extérieur conformément
+
+aux dispositions légales et aux prescriptions du département.
+3 Il poursuit les objectifs suivants:
 
 a.
 
@@ -279,23 +323,6 @@ d.
 
 il est l’interlocuteur de tous les services de la Confédération et des cantons
 et, sur le plan national, il répond du renseignement intégré.
-
-Introduit par le ch. II de l’O du 13 sept. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3209).
-Abrogé par le ch. I de l’O du 24 août 2011, avec effet au 1er oct. 2011 (RO 2011 4327).
-Introduit par le ch. I de l’O du 12 déc. 2008 (RO 2008 6405). Abrogé par le ch. I de l’O
-du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5965).
-Abrogée par le ch. I de l’O du 24 juin 2009, avec effet au 1er juil. 2009 (RO 2009 3131).
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6401).
-Nouvelle teneur selon le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-RS 121
-RS 121.1
-
-Organisation du DDPS. O
-
-172.214.1
 
 4 Pour atteindre ces objectifs, il exerce les fonctions suivantes:
 
@@ -316,7 +343,7 @@ d.
 
 il gère les offices centraux Atome et Matériel de guerre et le service d’information sur le contrôle des biens;
 
-e.23 il gère le centre de situation et d’analyse de la Centrale d’enregistrement et
+e.25 il gère le centre de situation et d’analyse de la Centrale d’enregistrement et
 d’analyse pour la sûreté de l’information MELANI, utilisée à des fins de
 renseignement;
 f.
@@ -327,7 +354,7 @@ d’envergure intercantonale, nationale et internationale;
 
 5 Il est subordonné en qualité d’office fédéral au chef du département.
 
-Art. 8a24
+Art. 8a26
 
 Section 4
 
@@ -337,18 +364,27 @@ Art. 9
 1 L’Office de l’auditeur en chef poursuit les objectifs suivants:
 
 a.
+24
+25
+26
 
 il veille à ce que la justice militaire remplisse ses tâches légales;
+RS 121.1
+RO 2011 3249
+Abrogé par le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
+de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
 
+5
+
+172.214.1
 b.
+
+Conseil fédéral et administration fédérale
 
 il crée les conditions générales d’une jurisprudence des tribunaux militaires
 de haute qualité.
 
 2 Pour atteindre ces objectifs, il assume les tâches suivantes:
-
-23
-24
 
 a.
 
@@ -367,16 +403,6 @@ législation et de manière réglementaire;
 d.
 
 il assure les tâches administratives et organisationnelles de la justice militaire.
-
-RO 2011 3249
-Abrogé par le ch. II 10 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
-de la Confédération, avec effet au 1er janv. 2010 (RO 2009 6937).
-
-5
-
-172.214.1
-
-Conseil fédéral et administration fédérale
 
 Section 5
 
@@ -433,35 +459,33 @@ Art. 11
 Unités administratives subordonnées et leurs fonctions
 
 Sont subordonnés au Groupement Défense avec les fonctions suivantes:
-a.25 l’Etat-major de l’armée:
-1. appuie le chef de l’armée dans la conduite du Groupement Défense,
-2. établit la planification stratégique et militaire globale, la doctrine
-militaire et les bases pour le développement du Groupement Défense et
-de l’armée.
-3.26 est responsable de la gestion de la sécurité pour le DDPS et l’armée.
-b.27 …
-c.
-
-25
-26
+a.27 l’Etat-major de l’armée:
 27
 
 6
+
+Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 3131).
+
+Organisation du DDPS. O
+
+172.214.1
+
+1.
+2.
+
+appuie le chef de l’armée dans la conduite du Groupement Défense,
+établit la planification stratégique et militaire globale, la doctrine
+militaire et les bases pour le développement du Groupement Défense et
+de l’armée.
+3.28 …
+b.29 …
+c.
 
 l’Etat-major de conduite de l’armée:
 1. il est responsable de la gestion de la disponibilité et de la planification
 des engagements de l’armée,
 2. il appuie le chef de l’armée pour diriger les engagements de l’armée;
-
-Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er juil. 2009
-(RO 2009 3131).
-Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5965).
-Abrogée par le ch. I de l’O du 24 juin 2009, avec effet au 1er juil. 2009 (RO 2009 3131).
-
-Organisation du DDPS. O
-
-172.214.1
 
 d.
 
@@ -487,53 +511,23 @@ la base logistique de l’armée:
 elle assume les tâches transversales des Forces terrestres et des Forces
 aériennes et appuie celles-ci pour l’instruction et l’engagement;
 
-h.28 la Base d’aide au commandement:
+h.30 la Base d’aide au commandement:
 elle fournit des prestations pour l’ensemble de l’aide au commandement de
 l’armée et pour le soutien technique de la gestion nationale des crises dans
 les domaines des technologies de l’information et de la communication
 (TIC), des infrastructures de conduite, des méthodes de conduite, de la conduite de la guerre électronique, de la cryptologie et de la radio d’ambassade;
 elle fournit également des prestations ordinaires dans le domaine TIC au
 profit de l’administration du DDPS.
-Art. 11a29
-
-Sécurité des informations et des objets30
-
-1 La
-
-Sécurité des informations et des objets (SIO), rattachée à l’Etat-major de
-l’armée, dirige la gestion de la sécurité pour le DDPS et l’armée dans des domaines
-déterminés, comme les informations, les personnes, les biens et la sécurité de l’environnement au sens de l’art. 10 de la loi du 7 octobre 1983 sur la protection de
-l’environnement31.32
-
-2 Elle remplit les tâches prévues à l’art. 2 de l’ordonnance du 14 décembre 1998 sur
-
-la sécurité militaire33.
-3 Elle assume, de surcroît, les tâches interdépartementales suivantes:
-
-a.
 
 28
 29
 30
-31
-32
-33
-34
 
-les tâches prévues à l’art. 20a de l’ordonnance du 4 juillet 2007 concernant
-la protection des informations de la Confédération34;
-
+Introduit par le ch. I de l’O du 3 déc. 2010 (RO 2010 5965). Abrogé par le ch. I de l’O du
+3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1785).
+Abrogée par le ch. I de l’O du 24 juin 2009, avec effet au 1er juil. 2009 (RO 2009 3131).
 Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5257).
-Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Nouvelle teneur selon le
-ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5965).
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 423).
-RS 814.01
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 423).
-RS 513.61
-RS 510.411
 
 7
 
@@ -541,18 +535,8 @@ RS 510.411
 
 Conseil fédéral et administration fédérale
 
-b.
-
-les tâches prévues par l’ordonnance du 19 décembre 2001 sur les contrôles
-de sécurité relatifs aux personnes35;
-
-c.
-
-les tâches prévues par l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires36.
-
-4 Elle édicte des directives et des instructions dans les domaines mentionnés à l’al. 1.
-
-Art. 11b37
+Art. 11a31
+Art. 11b32
 
 Médecin en chef de l’armée
 
@@ -576,7 +560,7 @@ médecine aéronautique.
 que d’autres personnes, dans la mesure où une telle appréciation est prescrite ou
 prévue.
 
-Section 638
+Section 633
 
 Office fédéral de l’armement
 
@@ -592,33 +576,18 @@ en produits et services dans les domaines des systèmes d’armes, des systèmes
 2 Pour poursuivre cet objectif en tant que service d’achat central au sens de l’ordon-
 
 nance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration
-fédérale (Org-OMP)39, armasuisse accomplit les tâches suivantes:
-a.
+fédérale (Org-OMP)34, armasuisse accomplit les tâches suivantes:
 
-35
-
-36
-37
-38
-39
+31
+32
+33
+34
 
 8
 
+a.
+
 il appuie l’armée et le DDPS lors de la planification de systèmes et de matériel;
-
-[RO 2002 377, 2005 4571, 2006 4177 art. 13 4705 ch. II 1, 2008 4943 ch. I 3 5747
-annexe ch. 2, 2009 6937 annexe 4 ch. II 2. RO 2011 1031 art. 31 al. 1]. Voir actuellement
-l’O du 4 mars 2011 (RS 120.4).
-RS 732.143.3
-Introduit par le ch. I de l’annexe 2 à l’O du 14 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6493).
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 423).
-RS 172.056.15
-
-Organisation du DDPS. O
-
-172.214.1
 
 b.
 
@@ -630,6 +599,18 @@ c.
 il acquiert, au nom de l’administration fédérale tout entière, des biens et des
 services concernés par l’annexe de l’Org-OMP; il exploite un centre de
 compétences pour les appels d’offres relevant de l’OMC;
+
+Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5257). Abrogé par le ch. I de l’O
+du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1785).
+Introduit par le ch. I de l’annexe 2 à l’O du 14 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6493).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 423).
+RS 172.056.15
+
+Organisation du DDPS. O
+
+172.214.1
 
 d.
 
@@ -664,13 +645,13 @@ et futurs dans les secteurs de la défense et de la sécurité.
 3 L’unité administrative armasuisse Immobilier assume le rôle des services de la
 
 construction et des immeubles pour le portefeuille immobilier du DDPS selon
-l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération40.
+l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération35.
 
 Section 6a
 
-Office fédéral de topographie41
+Office fédéral de topographie36
 
-Art. 1342
+Art. 1337
 
 Unités administratives subordonnées et leurs fonctions
 
@@ -681,25 +662,15 @@ aux directives politiques, l’Office fédéral de topographie
 description, la représentation et l’archivage de géodonnées à référence spatiale
 (géoinformation).
 
-40
-41
-42
-
-RS 172.010.21
-Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 423).
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
-(RO 2015 423).
-
-9
-
-172.214.1
-
-Conseil fédéral et administration fédérale
-
 2 Pour poursuivre les objectifs fixés dans la loi du 5 octobre 2007 sur la géoinforma-
 
-tion (LGéo)43, swisstopo assume notamment les tâches suivantes:
+tion (LGéo)38, swisstopo assume notamment les tâches suivantes:
+
+35
+36
+37
+38
+
 a.
 
 il organise une mensuration tridimensionnelle nationale moderne fournissant
@@ -708,6 +679,19 @@ des données ayant l’actualité et la qualité requises;
 b.
 
 il fournit des produits et services géodésiques, topographiques, cartographiques et géologiques adaptés aux besoins des clients civils et militaires;
+
+RS 172.010.21
+Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 423).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015
+(RO 2015 423).
+RS 510.62
+
+9
+
+172.214.1
+
+Conseil fédéral et administration fédérale
 
 c.
 
@@ -756,32 +740,31 @@ b.
 
 il contribue, avec le concours de ses partenaires, à faire face à de tels événements.
 
-2 Pour ces objectifs, il assume les tâches suivantes:44
+2 Pour ces objectifs, il assume les tâches suivantes:39
 
-a.
-
-43
-44
+39
 
 10
+
+a.
 
 il détermine les menaces et les dangers auxquels sont exposés la population,
 ses moyens d’existence et les biens culturels, développe des stratégies et des
 technologies pour faire face à ces événements et pourvoit à la recherche et
 au développement nécessaires;
-RS 510.62
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5257).
-
-Organisation du DDPS. O
-
-172.214.1
 
 b.
 
 il est responsable de la mesure et de l’alarme en cas d’événements extraordinaires comme l’augmentation de la radioactivité, les accidents majeurs
 impliquant des matières ou des organismes chimiques ou les inondations, et
 constitue avec la Centrale nationale d’alarme l’élément-clé d’une organisation d’engagement centralisée, à l’échelon de la Confédération;
+
+Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5257).
+
+Organisation du DDPS. O
+
+172.214.1
 
 c.
 
@@ -793,7 +776,7 @@ d.
 il surveille l’exécution par les cantons des prescriptions fédérales concernant
 la protection civile et appuie ces derniers lors de l’instruction et de l’engagement des organisations de la protection de la population;
 
-e.45 il permet la diffusion des informations lors de situations extraordinaires en
+e.40 il permet la diffusion des informations lors de situations extraordinaires en
 mettant à disposition les infrastructures techniques nécessaires en cas de
 défaillance des moyens civils ordinaires.
 
@@ -801,7 +784,7 @@ Section 8
 
 Office fédéral du sport
 
-Art. 1546
+Art. 1541
 1 L’Office fédéral du sport est le centre de compétences de la Confédération en
 
 matière de sport. Il encourage, conformément aux directives politiques, le développement durable du sport et de l’activité physique en tant qu’éléments des capacités
@@ -809,8 +792,8 @@ physiques, de la santé, de la formation, de l’intégration sociale et de la c
 sociale.
 2 Dans ce cadre, il assume notamment les tâches suivantes:
 
-45
-46
+40
+41
 
 a.
 
@@ -839,6 +822,16 @@ e.
 il encourage et soutient, en collaboration avec les fédérations nationales, le
 sport d’élite et la relève dans le sport de compétition, ainsi que l’organisation
 de manifestations sportives internationales en Suisse;
+
+f.
+
+il soutient la planification et la construction d’installations sportives
+d’importance nationale;
+
+g.
+
+il gère la Haute école fédérale de sport de Macolin, qui dispense un enseignement, effectue des travaux de recherche et fournit des prestations;
+
 Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5257).
 Nouvelle teneur selon l’art. 82 ch. 2 de l’O du 23 mai 2012 sur l’encouragement du sport,
@@ -849,15 +842,6 @@ en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
 172.214.1
 
 Conseil fédéral et administration fédérale
-
-f.
-
-il soutient la planification et la construction d’installations sportives
-d’importance nationale;
-
-g.
-
-il gère la Haute école fédérale de sport de Macolin, qui dispense un enseignement, effectue des travaux de recherche et fournit des prestations;
 
 h.
 
@@ -901,7 +885,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 13 décembre 1999 sur l’organisation du Département fédéral de
 
-la défense, de la protection de la population et des sports47 est abrogée.
+la défense, de la protection de la population et des sports42 est abrogée.
 2 La modification du droit actuel figure dans l’annexe.
 
 Art. 18
@@ -910,7 +894,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-47
+42
 
 12
 
@@ -923,9 +907,9 @@ Annexe
 (art. 17, al. 2)
 
 Modification du droit en vigueur
-…48
+…43
 
-48
+43
 
 La mod. peut être consultée au RO 2003 1808.
 
