@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.120"
 title: "Verordnung über die Gebühren der Baubewilligungsbehörden"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/16186/de"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/222981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3766"
 format: "pdf"
 ---
@@ -15,35 +15,33 @@ Baugebühren: Verordnung
 
 Verordnung über die Gebühren der Baubewilligungsbehörden
 (Baugebührenverordnung; BauGebV)
-Vom 12. November 2002 (Stand 14. Dezember 2006)
+Vom 12. November 2002 (Stand 1. Juli 2016)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 85 des Bau- und Planungsgesetzes vom 17. November
-1999 1) und auf das Gesetz vom 9. März 1972 über die Verwaltungsgebühren 2),
+gestützt auf § 85 des Bau- und Planungsgesetzes vom 17. November 1999 1) und auf das Gesetz
+vom 9. März 1972 über die Verwaltungsgebühren 2),
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 1. Zweck
 
-Für die Prüfung der Baubegehren und die Kontrolle der Bauten und
-Anlagen durch das Bauinspektorat 3) und die anderen Behörden werden Entscheidgebühren erhoben. Die Gebühren werden in der Regel
-bei der Eröffnung des Entscheides fällig.
+Für die Prüfung der Baubegehren und die Kontrolle der Bauten und Anlagen durch das Bauinspektorat 3) und die anderen Behörden werden Entscheidgebühren erhoben. Die Gebühren werden in der Re gel bei der Eröffnung des Entscheides fällig.
 2
 Die Gebühren werden für private wie öffentliche Bauten und Anlagen erhoben.
 3
-Soweit im Rahmen des Baubewilligungsverfahrens über weitere Bewilligungen oder Anträge zu entscheiden ist, bleibt die Erhebung von
-zusätzlichen Gebühren gemäss anderen Gebührenverordnungen vorbehalten. 4)
+Soweit im Rahmen des Baubewilligungsverfahrens über weitere Bewilligungen oder Anträge zu entscheiden ist, bleibt die Erhebung von zusätzlichen Gebühren gemäss anderen Gebührenverordnungen
+vorbehalten. 4)
 4
-Das Bauinspektorat 5) rechnet mit den mitwirkenden Behörden für
-die im Rahmen des Baubewilligungsverfahrens erbrachten Leistungen entsprechend den bearbeiteten Baubegehren ab. 6)
+Das Bauinspektorat 5) rechnet mit den mitwirkenden Behörden für die im Rahmen des Baubewilligungsverfahrens erbrachten Leistungen entsprechend den bearbeiteten Baubegehren ab. 6)
 1
 
-§ 2.
+§ 2
 
 2. Bemessungsregeln
 
-Wenn nichts anderes bestimmt ist, werden die durch Gebührenrahmen begrenzten Gebühren nach Zeitaufwand berechnet.
+Wenn nichts anderes bestimmt ist, werden die durch Gebührenrahmen begrenzten Gebühren nach
+Zeitaufwand berechnet.
 2
 Die Stundenansätze für die nach Zeitaufwand zu berechnenden Gebühren betragen: 7) 8)
 a)
@@ -52,275 +50,254 @@ CHF 165
 b)
 Leiterinnen und Leiter von Abteilungen und Fachstellen
 CHF 135
-1
-
-SG 730.100.
-SG 153.800.
-3)
-§ 1 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-4)
-§ 1 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-5)
-§ 1 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-6)
-§ 1 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-7)
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-8)
-§ 2 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-1)
-2)
-
-1
-
-730.120
-
-Hochbauten
-
 c)
 Sachbearbeiterinnen und Sachbearbeiter
 CHF 115
 d)
 Sekretariatsarbeiten.
 CHF 90
-3
-Für notwendige Arbeiten zwischen abends 19 Uhr und morgens 7
-Uhr sowie an Samstagen, Sonn- und Feiertagen wird auf den Stundenansätzen ein Zuschlag von 50% erhoben.
+1
+
+Für notwendige Arbeiten zwischen abends 19 Uhr und morgens 7 Uhr sowie an Samstagen, Sonnund Feiertagen wird auf den Stundenansätzen ein Zuschlag von 50% erhoben.
 4
-Das Bauinspektorat 9) passt die Stundenansätze jährlich den Empfehlungen zur Honorierung der KBOB (Koordination der Bau- und
-Liegenschaftsorgane des Bundes) an.
+Das Bauinspektorat 9) passt die Stundenansätze jährlich den Empfehlungen zur Honorierung der
+KBOB (Koordination der Bau- und Liegenschaftsorgane des Bundes) an.
 5
-Die Bewilligungsbehörde kann die Gebührenhöhe unter Berücksichtigung des Interesses und Nutzens der Gebührenpflichtigen auf
-schriftliches Gesuch hin angemessen reduzieren.
+Die Bewilligungsbehörde kann die Gebührenhöhe unter Berücksichtigung des Interesses und Nutzens
+der Gebührenpflichtigen auf schriftliches Gesuch hin angemessen reduzieren.
 6
-Wo nicht die tatsächlichen Kosten als Bemessungsgrundlage dienen,
-sind alle Gebühren auf die nächsten zehn Franken aufzurunden.
+Wo nicht die tatsächlichen Kosten als Bemessungsgrundlage dienen, sind alle Gebühren auf die
+nächsten zehn Franken aufzurunden.
+3
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+SG 730.100.
+SG 153.800.
+§ 1 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 1 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 1 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 1 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+§ 2 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 2 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
+
+1
+
+Baugebühren: Verordnung
+
+730.120
 
 II. Gebühren
 A. Publikation der Baubegehren
-§ 3.
-Für die Publikation der Baubegehren sowie für die Beschilderung
-oder andere Arten des Hinweises im Gelände sind die tatsächlichen
-Kosten zu bezahlen.
+§ 3
+Für die Publikation der Baubegehren sowie für die Beschilderung oder andere Arten des Hinweises
+im Gelände sind die tatsächlichen Kosten zu bezahlen.
 1
 
 B. Prüfung der Baubegehren
-§ 4.
+§ 4
 
-1. Baubegehren für Bauten und Anlagen mit bestimmten
-Erstellungskosten
+1. Baubegehren für Bauten und Anlagen mit bestimmten Erstellungskosten
 
-Für die Prüfung von Baubegehren wird die Prüfgebühr nach den Erstellungskosten (E) festgesetzt. Als solche gelten die Gebäudekosten
-BKP 1–4 nach dem Baukostenplan BKP der Schweiz. Zentrale für
-Baurationalisierung (Schweizer Norm SN 506 500). Die Prüfgebühr
-wird gemäss der Tabelle im Anhang nach folgender Formel ermittelt:
-0.05 * E^0.8 + 20.
+Für die Prüfung von Baubegehren wird die Prüfgebühr nach den Erstellungskosten (E) festgesetzt.
+Als solche gelten die Gebäudekosten BKP 1–4 nach dem Baukostenplan BKP der Schweiz. Zentrale
+für Baurationalisierung (Schweizer Norm SN 506 500). Die Prüfgebühr wird gemäss der Tabelle im
+Anhang nach folgender Formel ermittelt: 0.05 * E^0.8 + 20.
 2
 Bei Erstellungskosten von bis zu CHF 10'000 wird die Entscheidgebühr pauschal auf CHF 100 festgesetzt.
 3
-Ergibt die Schatzung der Gebäudeversicherung nach Bauende eine
-Differenz von mehr als 15% zu den geschätzten Erstellungskosten, so
-kann die entsprechende Gebührendifferenz nachbezogen oder auf
-schriftliches Gesuch hin rückerstattet werden.
+Ergibt die Schatzung der Gebäudeversicherung nach Bauende eine Differenz von mehr als 15% zu
+den geschätzten Erstellungskosten, so kann die entsprechende Gebührendifferenz nachbezogen oder
+auf schriftliches Gesuch hin rückerstattet werden.
 4
 Eigenarbeiten der Bauberechtigten sind zu den üblichen Marktpreisen in die Erstellungskosten einzubeziehen.
 1
 
-9)
-
-2
-
-§ 2 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-
-Baugebühren: Verordnung
-
-§ 5. 10)
-
-730.120
+§ 5 10)
 
 2. Baubegehren ohne bestimmte Erstellungskosten
 
-Für die Prüfung von Baubegehren ohne bestimmte Erstellungskosten wie Nutzungsänderungen ohne bauliche Massnahmen wird die
-Entscheidgebühr pauschal auf CHF 100 festgesetzt.
+Für die Prüfung von Baubegehren ohne bestimmte Erstellungskosten wie Nutzungsänderungen ohne
+bauliche Massnahmen wird die Entscheidgebühr pauschal auf CHF 100 festgesetzt.
 1
 
-§ 6.
+§ 6
 
 3. Baubegehren für Reklamen
 
-Für die Prüfung von Baubegehren für Reklamen wird die Prüfgebühr nach der Werbefläche (F) festgesetzt. Die Prüfgebühr wird gemäss der Tabelle im Anhang nach folgender Formel ermittelt: (200 /
-3) * F^0.6654
+Für die Prüfung von Baubegehren für Reklamen wird die Prüfgebühr nach der Werbefläche (F) festgesetzt. Die Prüfgebühr wird gemäss der Tabelle im Anhang nach folgender Formel ermittelt: (200 / 3)
+* F^0.6654
 2
 Für die Prüfung von Baubegehren für Leuchtreklamen wird die Entscheidgebühr verdoppelt.
 3
 Für die Prüfung von Baubegehren für Fremdreklamen wird die Entscheidgebühr vervierfacht.
 4
-Die Faktoren für Leucht- und Fremdreklamen sind entsprechend
-dem Baubegehren zu kumulieren.
+Die Faktoren für Leucht- und Fremdreklamen sind entsprechend dem Baubegehren zu kumulieren.
 1
 
-§ 7.
+§ 7
 
 4. Nichteintreten und Rückzug
 
-Tritt die Bewilligungsbehörde auf das Begehren nach Einleitung des
-Zulassungs- oder des Prüfverfahrens nicht ein oder wird es zurückgezogen, wird die Prüfgebühr wie folgt ermässigt:
+Tritt die Bewilligungsbehörde auf das Begehren nach Einleitung des Zulassungs- oder des Prüfver fahrens nicht ein oder wird es zurückgezogen, wird die Prüfgebühr wie folgt ermässigt:
 a)
 Nach Einleitung des Zulassungsverfahrens um 40%;
 b)
 Nach Einleitung des Prüfverfahrens um 20%.
 1
 
-§ 8.
+§ 8
 
 5. Abweisungen
 
-Bei Abweisungen von Baubegehren für Bauten und Anlagen mit bestimmten Erstellungskosten (E) wird die Prüfgebühr gemäss der Tabelle im Anhang um folgenden Faktor ermässigt: 3 / log(E).
+Bei Abweisungen von Baubegehren für Bauten und Anlagen mit bestimmten Erstellungskosten (E)
+wird die Prüfgebühr gemäss der Tabelle im Anhang um folgenden Faktor ermässigt: 3 / log(E).
 2
 Bei Abweisungen von Baubegehren für Reklamen wird die Prüfgebühr halbiert. 11)
 1
 
-§ 9. 12)
-
-6. Verlängerungen
-
-§ 10. 13)
-
-7. Vorentscheide aufgrund genereller Baubegehren
-
-Für die Prüfung genereller Baubegehren wird die Entscheidgebühr
-pauschal auf CHF 100 festgesetzt.
-1
-
-§ 11.
-
-8. Zuschläge
-
-Für die Behandlung von nachträglichen Baubegehren wird ein Zuschlag von 100% auf die Prüf- und Kontrollgebühr erhoben.
-1
-
-§ 5 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 8 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 9 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-13)
-§ 10 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 9 12)
 10)
 11)
 12)
 
-3
+…
+
+§ 5 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 8 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 9 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+2
+
+Baugebühren: Verordnung
+
+§ 10 13)
+1
 
 730.120
 
-Hochbauten
+7. Vorentscheide aufgrund genereller Baubegehren
 
-Für die Prüfung von Ausnahmebegehren wird ein Zuschlag von 20%
-auf die Prüfgebühr erhoben.
+Für die Prüfung genereller Baubegehren wird die Entscheidgebühr pauschal auf CHF 100 festgesetzt.
+
+§ 11
+
+8. Zuschläge
+
+Für die Behandlung von nachträglichen Baubegehren wird ein Zuschlag von 100% auf die Prüf- und
+Kontrollgebühr erhoben.
+2
+Für die Prüfung von Ausnahmebegehren wird ein Zuschlag von 20% auf die Prüfgebühr erhoben.
 3
 Für jede Änderung von Baubegehren (Planaustausch) kann ein Zuschlag von bis zu 30% auf die Prüfgebühr erhoben werden. 14)
 4
-Für jeden Zwischenbericht und Nachforderungen von Unterlagen
-kann ein Zuschlag von bis zu 30% auf die Prüfgebühr erhoben werden. 15)
-2
+Für jeden Zwischenbericht und Nachforderungen von Unterlagen kann ein Zuschlag von bis zu 30%
+auf die Prüfgebühr erhoben werden. 15)
+1
 
-§ 12.
+§ 12
 
 9. Umweltverträglichkeitsprüfung
 
-Die Gebühren für Umweltverträglichkeitsprüfungen und ihre Vorverfahren (Prüfung der Voruntersuchung, des Pflichtenheftes usw.)
-werden nach Zeitaufwand berechnet und als Zuschlag zu den anderen
+Die Gebühren für Umweltverträglichkeitsprüfungen und ihre Vorverfahren (Prüfung der Voruntersuchung, des Pflichtenheftes usw.) werden nach Zeitaufwand berechnet und als Zuschlag zu den anderen
 Gebühren erhoben.
 2
-Wird die Umweltverträglichkeitsprüfung bereits in einem Planungsverfahren durchgeführt, so wird die Gebühr dafür erhoben, wenn der
-Plangenehmigungsbeschluss rechtskräftig ist.
+Wird die Umweltverträglichkeitsprüfung bereits in einem Planungsverfahren durchgeführt, so wird
+die Gebühr dafür erhoben, wenn der Plangenehmigungsbeschluss rechtskräftig ist.
 1
 
-§ 13.
+§ 13
 
 10. Expertisen
 
-Ist für die Prüfung eines Baubegehrens eine Expertise nötig, so wird
-dies dem Gesuchsteller oder der Gesuchstellerin angezeigt. Die tatsächlichen Kosten der Expertise gehen zu Lasten des Gesuchstellers
+Ist für die Prüfung eines Baubegehrens eine Expertise nötig, so wird dies dem Gesuchsteller oder der
+Gesuchstellerin angezeigt. Die tatsächlichen Kosten der Expertise gehen zu Lasten des Gesuchstellers
 oder der Gesuchstellerin.
 1
 
 C. Kontrollen
-§ 14.
+§ 14
 
 1. Kontrollen, Abnahmen und Freigaben im Bewilligungsverfahren
 
-Für Kontrollen, Abnahmen und Freigaben von Bauten und Anlagen
-wird eine Kontrollgebühr in Höhe von 50% der Prüfgebühr erhoben.
+Für Kontrollen, Abnahmen und Freigaben von Bauten und Anlagen wird eine Kontrollgebühr in
+Höhe von 50% der Prüfgebühr erhoben.
 2
-Wird auf die Ausführung der Baute verzichtet, so wird die Kontrollgebühr auf schriftliches Gesuch hin zurückerstattet.
+Wird auf die Ausführung der Baute verzichtet, so wird die Kontrollgebühr auf schriftliches Gesuch
+hin zurückerstattet.
 1
 
-§ 15.
+§ 15
 
 2. Kontrollen im Meldeverfahren
 
-Für die Kontrollen im Meldeverfahren wird eine Kontrollgebühr
-von CHF 100 bis CHF 5'000 erhoben. 16)
+Für die Kontrollen im Meldeverfahren wird eine Kontrollgebühr von CHF 100 bis CHF 5'000 erhoben. 16)
 2
-Werden die Bauten und Anlagen nur stichprobenweise kontrolliert,
-wird auf eine Kontrollgebühr verzichtet.
+Werden die Bauten und Anlagen nur stichprobenweise kontrolliert, wird auf eine Kontrollgebühr verzichtet.
 1
 
-§ 11 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
-2006).
-§ 11 Abs. 4 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
-2006).
-16)
-§ 15 Abs. 1 Satz 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21.
-5. 2006).
-14)
-
-15)
-
-4
-
-Baugebühren: Verordnung
-
-§ 16.
+§ 16
 1
-
-730.120
 
 3. Nachkontrollen
 
 Nachkontrollen sind gebührenpflichtig.
 
 D. Ergänzende Bestimmungen
-§ 17.
+§ 17
 
 1. Baupolizeiliche Verfügungen
 
-Für behördliche Verfügungen, die nicht unter eine andere Bestimmung fallen, wird eine Gebühr von CHF 100 bis CHF 5'000 erhoben.
+Für behördliche Verfügungen, die nicht unter eine andere Bestimmung fallen, wird eine Gebühr von
+CHF 100 bis CHF 5'000 erhoben.
 1
 
-§ 18.
+13)
+14)
+15)
+16)
+
+§ 10 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 11 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 11 Abs. 4 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 15 Abs. 1 Satz 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+3
+
+Baugebühren: Verordnung
+
+§ 18
+
+730.120
 
 2. Verzeigungen
 
-Die Gebühren für Verzeigungen betragen CHF 100 bis CHF 5'000
-und werden im Urteil festgesetzt.
+Die Gebühren für Überweisungen mit Antrag an die Staatsanwaltschaft betragen CHF 100 bis CHF
+5'000 und werden im Urteil festgesetzt. 17)
 1
 
-§ 19.
+§ 19
 
-3. Verzugszins, Kanzlei, Schreib- und Mahngebühren 17)
+3. Verzugszins, Kanzlei-, Schreib- und Mahngebühren 18)
 
 Porti und Spesen werden gemäss den tatsächlichen Kosten erhoben.
-Kopien können auf dem vom Bauinspektorat 18) bezeichneten Gerät
-in Selbstbedienung unentgeltlich erstellt werden. Für die Herstellung
-von Kopien durch Mitarbeiterinnen und Mitarbeiter des Bauinspektorats bemisst sich die Gebühr nach dem Stundenaufwand. 19)
+Kopien können auf dem vom Bauinspektorat 19) bezeichneten Gerät in Selbstbedienung unentgeltlich
+erstellt werden. Für die Herstellung von Kopien durch Mitarbeiterinnen und Mitarbeiter des Bauinspektorats bemisst sich die Gebühr nach dem Stundenaufwand. 20)
 3
-Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf dieser Frist kann ein Verzugszins von 5% erhoben werden. 20)
+Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf dieser Frist kann ein Verzugszins von
+5% erhoben werden. 21)
 4
-Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
-Umtriebsgebühren für Inkassomassnahmen erhoben werden.
-Diese betragen: 21)
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen: 22)
 a)
 erste Mahnung
 gratis
@@ -330,371 +307,583 @@ je CHF 40
 c)
 Umtriebsgebühr für Inkassomassnahmen
 CHF 50
-5
-Vorbehalten bleibt die Einforderung weiterer Gebühren im
-Zusammenhang mit Betreibungsverfahren. 22)
 1
 2
 
-§ 20. 23)
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren. 23)
+5
+
+§ 20 24)
 
 4. Ausleihe von Bauplänen
 
-Die Ausleihe von Bauplänen beim Bauinspektorat 24) erfolgt unentgeltlich. Werden die Pläne nicht bis zum Ablauf der Ausleihfrist zurückgegeben, so wird nach Ablauf der in der Mahnung angesetzten
+Die Ausleihe von Bauplänen beim Bauinspektorat 25) erfolgt unentgeltlich. Werden die Pläne nicht bis
+zum Ablauf der Ausleihfrist zurückgegeben, so wird nach Ablauf der in der Mahnung angesetzten
 Nachfrist eine Gebühr von CHF 500 pro Plan erhoben.
 1
 
-§ 19 Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
-2006).
-§ 19 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-19)
-§ 19 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
-2006).
-20)
-§ 19 Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
-2006).
-21)
-§ 19 Abs. 4 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006)
-22)
-§ 19 Abs. 5 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-23)
-§ 20 samt 4. Titel eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5.
-2006).
-24)
-§ 20: Jetzt: Bau- und Gastgewerbeinspektorat.
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Verordnung vom 16.
+Februar 1993 über die Gebühren der Baubewilligungsbehörden ist aufgehoben.
+
 17)
-
 18)
+19)
+20)
+21)
+22)
+23)
+24)
+25)
 
-5
+Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+§ 19 Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+§ 19 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 19 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 19 Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+§ 19 Abs. 4 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006)
+§ 19 Abs. 5 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+§ 20 samt 4. Titel eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 20: Jetzt: Bau- und Gastgewerbeinspektorat.
 
-730.120
+4
 
-Hochbauten
-
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Verordnung vom 16. Februar 1993 über die Gebühren der
-Baubewilligungsbehörden ist aufgehoben.
-
-6
+Anhang 730.120
 
 Baugebühren: Verordnung
 
-Anhang
-
-730.120
-
 Anhang zur Baugebührenverordnung
 1. Gebühren für Baubegehren mit bestimmten Erstellungskosten
-Erstellungskosten
-(E)
-CHF
+Erstellungskosten (E)
 
 Prüfgebühr (§ 4)
 0,05 × (E)0,8 + 20
 CHF
 
-10’000
-
-100
-
-25’000
-50’000
-100’000
-250’000
-500’000
-1'000’000
-2'500’000
-5'000’000
-10'000’000
-25'000’000
-50’000’000
-100'000’000
-250'000’000
-500'000’000
-
-185
-307
-520
-1’061
-1’832
-3’175
-6’586
-11’453
-19’925
-41’451
-72’155
-125’614
-261’430
-455’161
-
-Erstellungskosten
-(E)
-CHF
-
-Gebühr bei Abweisung (§ 8):
-Prüfgebühr ×
-
-3
-Log(E)
-
 Kontrollgebühr (§ 14)
 50% der Prüfgebühr
 CHF
+
+10’000
+
+100
+
 Keine Kontrollgebühr
 (gemäss § 4 Abs. 2)
+
+25’000
+
+185
+
 92
+
+50’000
+
+307
+
 154
+
+100’000
+
+520
+
 260
+
+250’000
+
+1’061
+
 530
+
+500’000
+
+1’832
+
 916
+
+1'000’000
+
+3’175
+
 1’587
+
+2'500’000
+
+6’586
+
 3’293
+
+5'000’000
+
+11’453
+
 5’726
+
+10'000’000
+
+19’925
+
 9’963
+
+25'000’000
+
+41’451
+
 20’725
+
+50’000’000
+
+72’155
+
 36’077
+
+100'000’000
+
+125’614
+
 62’807
+
+250'000’000
+
+261’430
+
 130’715
+
+500'000’000
+
+455’161
+
 227’581
-Gebühr für
-Verlängerung (§ 9)
+
+Erstellungskosten (E)
+
+CHF
+
+Gebühr bei Abweisung
+(§ 8):
+Prüfgebühr × 3/Log(E)
+CHF
+
+Gebühr für Verlängerung
+(§ 9):
 0,1 × Log(E)5
 CHF
 
-CHF
 10’000
+
+100
+
+100
+
 25’000
-50’000
-100’000
-250’000
-500’000
-1’000’000
-2'500’000
-5’000’000
-10'000’000
-25’000’000
-50'000’000
-100’000’000
-250'000’000
-500’000’000
 
-100
 126
-196
-312
-589
-964
-1’587
-3’088
-5’129
-8’539
-16’809
-28’116
-47’105
-93’391
-156’971
 
-100
 165
+
+50’000
+
+196
+
 229
+
+100’000
+
+312
+
 313
+
+250’000
+
+589
+
 458
+
+500’000
+
+964
+
 601
+
+1’000’000
+
+1’587
+
 778
+
+2'500’000
+
+3’088
+
 1’072
+
+5’000’000
+
+5’129
+
 1’349
+
+10'000’000
+
+8’539
+
 1’681
+
+25’000’000
+
+16’809
+
 2’216
-2’705
-3’277
-4’177
-4’981
 
-1
-
-730.120 Anhang
-
-Hochbauten
-
-2. Entscheidgebühren (Prüf- und Kontrollgebühren)
-für Eigenreklamen gemäss § 6
-(F)
-m²
-
-Eigenreklame,
-unbeleuchtet:
-100 × (F)0,6654
 CHF
 
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-20
-30
-40
-50
-60
-70
-80
-90
-100
-200
-300
-400
-500
 
-100
-159
-208
-252
-292
-329
-365
-399
-431
-463
-734
-961
-1’164
-1’351
-1’525
-1’689
-1’846
-1’997
-2’142
-3’397
-4’449
-5’388
-6’250
-
-2
-
-Eigenreklame,
-beleuchtet:
-200 × (F)0,6654
-CHF
-200
-317
-415
-503
-584
-659
-730
-798
-863
-926
-1’468
-1’923
-2’328
-2’701
-3’049
-3’379
-3’693
-3’994
-4’284
-6’794
-8’898
-10’776
-12’500
+Anhang 730.120
 
 Baugebühren: Verordnung
 
-Anhang
+Erstellungskosten (E)
 
-730.120
+CHF
 
-3. Entscheidgebühren (Prüf- und Kontrollgebühren)
-für Fremdreklamen gemäss § 6
+Gebühr bei Abweisung
+(§ 8):
+Prüfgebühr × 3/Log(E)
+CHF
+
+Gebühr für Verlängerung
+(§ 9):
+0,1 × Log(E)5
+CHF
+
+50'000’000
+
+28’116
+
+2’705
+
+100’000’000
+
+47’105
+
+3’277
+
+250'000’000
+
+93’391
+
+4’177
+
+500’000’000
+
+156’971
+
+4’981
+
+2. Entscheidgebühren (Prüf- und Kontrollgebühren) für Eigenreklamen gemäss § 6
+(F)
+m
+
+Eigenreklame, unbeleuchtet:
+100 × (F)0,6654
+CHF
+
+Eigenreklame, beleuchte:
+200 × (F)0,6654
+CHF
+
+1
+
+100
+
+200
+
+2
+
+159
+
+317
+
+3
+
+208
+
+415
+
+4
+
+252
+
+503
+
+5
+
+292
+
+584
+
+6
+
+329
+
+659
+
+7
+
+365
+
+730
+
+8
+
+399
+
+798
+
+9
+
+431
+
+863
+
+10
+
+463
+
+926
+
+20
+
+734
+
+1’468
+
+30
+
+961
+
+1’923
+
+40
+
+1’164
+
+2’328
+
+50
+
+1’351
+
+2’701
+
+60
+
+1’525
+
+3’049
+
+70
+
+1’689
+
+3’379
+
+80
+
+1’846
+
+3’693
+
+90
+
+1’997
+
+3’994
+
+100
+
+2’142
+
+4’284
+
+200
+
+3’397
+
+6’794
+
+300
+
+4’449
+
+8’898
+
+400
+
+5’388
+
+10’776
+
+500
+
+6’250
+
+12’500
+
+2
+
+Anhang 730.120
+
+Baugebühren: Verordnung
+
+3. Entscheidgebühren (Prüf- und Kontrollgebühren) für Fremdreklamen gemäss § 6
 (F)
 m²
 
-Fremdreklame,
-unbeleuchtet:
+Fremdreklame, unbeleuchtet:
 400 × (F)0,6654
 CHF
 
-Fremdreklame,
-beleuchtet:
+Fremdreklame, beleuchtet:
 800 × (F)0,6654
 CHF
 
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-20
-30
-40
-50
-60
-70
-80
-90
-100
-200
-300
-400
-500
 
 400
-634
-831
-1’006
-1’167
-1’318
-1’460
-1’596
-1’726
-1’851
-2’936
-3’845
-4’657
-5’402
-6’099
-6’758
-7’385
-7’988
-8’568
-13’588
-17’797
-21’551
-25’001
 
 800
+
+2
+
+634
+
 1’269
+
+3
+
+831
+
 1’662
+
+4
+
+1’006
+
 2’012
+
+5
+
+1’167
+
 2’334
+
+6
+
+1’318
+
 2’636
+
+7
+
+1’460
+
 2’920
+
+8
+
+1’596
+
 3’192
+
+9
+
+1’726
+
 3’452
+
+10
+
+1’851
+
 3’702
+
+20
+
+2’936
+
 5’872
+
+30
+
+3’845
+
 7’691
+
+40
+
+4’657
+
 9’313
+
+50
+
+5’402
+
 10’804
+
+60
+
+6’099
+
 12’198
+
+70
+
+6’758
+
 13’515
+
+80
+
+7’385
+
 14’771
+
+90
+
+7’988
+
 15’975
+
+100
+
+8’568
+
 17’135
+
+200
+
+13’588
+
 27’177
+
+300
+
+17’797
+
 35’593
+
+400
+
+21’551
+
 43’102
+
+500
+
+25’001
+
 50’002
 
 3
