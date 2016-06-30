@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.120"
 title: "Verordnung zum Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44893/it"
+version: "2016-07-01"
+source: "https://www.lexfind.ch/tolv/44897/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8347"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge sull'assicurazione malattie e
 la riduzione dei premi (OLAMRP)
-del 22 novembre 2011 (stato 1 gennaio 2014)
+del 22 novembre 2011 (stato 1 luglio 2016)
 
 emanata dal Governo il 22 novembre 2011
 visto l'art. 20 della legge sull'assicurazione malattie e la riduzione dei premi 1)
@@ -159,27 +159,21 @@ Sull'elenco vengono iscritte persone assicurate che sono considerate oggetto di 
 procedura esecutiva ai sensi dell'articolo 3 capoverso 2 della presente ordinanza. *
 3
 Sull'elenco non vengono iscritte persone:
-a)
-per le quali è stato emesso un attestato di carenza di beni;
-b)
-che percepiscono prestazioni assistenziali, prestazioni complementari oppure
-assegni maternità;
-c)
-i cui premi determinanti vengono integralmente ridotti.
+a) * …
+b) * che percepiscono prestazioni assistenziali, prestazioni complementari oppure
+assegni maternità.
+c) * …
 4
 L'IAS viene incaricato di tenere l'elenco.
 Art. 8
 b) Cancellazione
 1
 L'iscrizione viene cancellata dall'elenco entro dieci giorni lavorativi:
-a)
-dopo la comunicazione da parte dell'assicuratore circa il saldo di tutte le pretese;
-b)
-dopo la comunicazione da parte dell'assicuratore circa l'emissione di un attestato di carenza di beni.
+a) * dopo la comunicazione da parte dell'assicuratore circa il saldo di tutte le pretese.
+b) * …
 2
 La persona assicurata può chiedere una cancellazione se dimostra di aver saldato
-integralmente le pretese oppure se dimostra l'esistenza di un attestato di carenza di
-beni.
+integralmente le pretese. *
 3
 In presenza delle condizioni di cui al capoverso 1, il Cantone può procedere spontaneamente a cancellazioni.
 Art. 9
@@ -194,6 +188,7 @@ I costi per la creazione e la tenuta dell'elenco vengono assunti dal Cantone.
 4
 Per l'elaborazione di interrogazioni, l'IAS può prevedere la riscossione di una tassa
 di utilizzazione dai fornitori di prestazioni aventi diritto all'accesso. *
+
 1)
 
 4
@@ -472,6 +467,12 @@ Decisione
 17.12.2013
 17.12.2013
 17.12.2013
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 
 10
 
@@ -498,6 +499,12 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 
 Elemento
 atto normativo
@@ -522,6 +529,12 @@ Art. 23 cpv. 4
 Art. 24 cpv. 1
 Art. 24 cpv. 2
 Art. 24 cpv. 3
+Art. 7 cpv. 3, a)
+Art. 7 cpv. 3, b)
+Art. 7 cpv. 3, c)
+Art. 8 cpv. 1, a)
+Art. 8 cpv. 1, b)
+Art. 8 cpv. 2
 
 Cambiamento
 prima versione
@@ -546,9 +559,20 @@ abrogazione
 modifica
 modifica
 abrogazione
+abrogazione
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
 
 Rimando AGS
--
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
 
 542.120
 
@@ -560,6 +584,12 @@ Art. 5 cpv. 3
 Art. 6
 Art. 7 cpv. 1
 Art. 7 cpv. 2
+Art. 7 cpv. 3, a)
+Art. 7 cpv. 3, b)
+Art. 7 cpv. 3, c)
+Art. 8 cpv. 1, a)
+Art. 8 cpv. 1, b)
+Art. 8 cpv. 2
 Art. 9 cpv. 4
 Art. 14 cpv. 2
 Art. 16
@@ -584,6 +614,12 @@ Decisione
 17.12.2013
 17.12.2013
 17.12.2013
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
+13.06.2016
 17.12.2013
 17.12.2013
 17.12.2013
@@ -608,6 +644,12 @@ Entrata in vigore
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
+01.07.2016
 01.01.2014
 01.01.2014
 01.01.2014
@@ -632,6 +674,12 @@ modifica
 revisione totale
 modifica
 modifica
+abrogazione
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
 modifica
 modifica
 revisione totale
@@ -650,6 +698,12 @@ modifica
 abrogazione
 
 Rimando AGS
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
+2016-013
 -
 
 11
