@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Kernenergiegesetz vom 21. März 2003 (KEG)"
 short: "KEG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20090101-de-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergiegesetz
 732.1
 
 (KEG)
-vom 21. März 2003 (Stand am 1. Januar 2009)
+vom 21. März 2003 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 90 der Bundesverfassung1,
@@ -66,6 +66,12 @@ nukleare Güter und radioaktive Abfälle mit geringer Strahlenwirkung.
 
 3 Soweit dieses Gesetz nichts anderes bestimmt, gelten die Vorschriften des StSG.
 
+Art. 3
+
+Begriffe
+
+In diesem Gesetz bedeuten:
+
 AS 2004 4719
 1
 SR 101
@@ -77,15 +83,8 @@ SR 814.50
 1
 
 732.1
-Art. 3
 
 Kernenergie
-
-Begriffe
-
-In diesem Gesetz bedeuten:
-
-2
 
 a.
 
@@ -144,17 +143,16 @@ von Verträgen betreffend das Anbieten, Erwerben oder Weitergeben
 von nuklearen Gütern und radioaktiven Abfällen, ungeachtet des Ortes,
 wo sich nukleare Güter und radioaktive Abfälle befinden,
 2. der Abschluss solcher Verträge, wenn die Leistung durch Dritte erbracht werden soll,
-
-Kernenergie
-
-732.1
-
-3.
-
-der Handel von schweizerischem Territorium aus mit nuklearen Gütern
+3. der Handel von schweizerischem Territorium aus mit nuklearen Gütern
 und radioaktiven Abfällen im Ausland;
 
+2
+
+Kernenergiegesetz
+
 l.
+
+732.1
 
 Verschluss: Verfüllen und Versiegeln aller untertägigen Teile und des Zugangsstollens des geologischen Tiefenlagers nach Abschluss der Beobachtungsphase;
 
@@ -283,9 +281,9 @@ dass für einzelne Bestimmungsländer oder eine Gruppe von Ländern keine Bewill
 SR 946.231
 SR 732.44
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 3 Der Bundesrat kann Erleichterungen und Ausnahmen von der Bewilligungspflicht
 
@@ -426,9 +424,9 @@ b.
 
 den Standort;
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 c.
 
@@ -499,20 +497,18 @@ e.
 ein Plan für die Stilllegung oder ein Projekt für die Beobachtungsphase und
 ein Plan für den Verschluss der Anlage vorliegt.
 
-7
-
-732.1
-
-Kernenergie
-
 2 Für Anlagen, die einer Rahmenbewilligung bedürfen, wird die Baubewilligung
 
 zudem nur erteilt, wenn:
 a.
 
 der Gesuchsteller eine rechtskräftige Rahmenbewilligung hat;
+7
 
+732.1
 b.
+
+Kernenergie
 
 das Projekt die Bestimmungen der Rahmenbewilligung einhält.
 
@@ -593,10 +589,6 @@ e.
 
 die Anforderungen an Personal und Organisation erfüllt werden können;
 
-732.1
-
-Kernenergie
-
 f.
 
 qualitätssichernde Massnahmen für sämtliche im Betrieb ausgeübten Tätigkeiten vorbereitet sind;
@@ -605,7 +597,11 @@ g.
 
 die Notfallschutzmassnahmen vorbereitet sind;
 
+Kernenergiegesetz
+
 h.
+
+732.1
 
 der vorgeschriebene Versicherungsschutz nach dem Kernenergiehaftpflichtgesetz vom 18. März 19836 besteht.
 
@@ -680,6 +676,11 @@ d.
 
 Nachprüfungen sowie systematische Sicherheits- und Sicherungsbewertungen während der ganzen Lebensdauer der Anlage durchführen;
 
+e.
+
+für ein Kernkraftwerk periodisch eine umfassende Sicherheitsüberprüfung
+vornehmen;
+
 SR 732.44
 
 9
@@ -687,11 +688,6 @@ SR 732.44
 732.1
 
 Kernenergie
-
-e.
-
-für ein Kernkraftwerk periodisch eine umfassende Sicherheitsüberprüfung
-vornehmen;
 
 f.
 
@@ -759,13 +755,14 @@ bekannt gegeben werden.
 4 Der Bundesrat legt fest, wer dieser Kontrolle untersteht und regelt das Prüfverfah-
 
 ren. Er bezeichnet die Stelle, die das Prüfverfahren durchführt und die Daten bearbeitet und die Datensammlung anlegt.
+
 10
 
-732.1
-
-Kernenergie
+Kernenergiegesetz
 
 Art. 25
+
+732.1
 
 Massnahmen in ausserordentlichen Lagen
 
@@ -842,8 +839,7 @@ die Entsorgung der radioaktiven Abfälle;
 
 f.
 
-die Gesamtkosten sowie die Sicherstellung der Finanzierung durch die
-Betreiberin.
+die Gesamtkosten sowie die Sicherstellung der Finanzierung durch die Betreiberin.
 
 Art. 28
 
@@ -927,9 +923,9 @@ legt die Frist fest, innert der das Programm zu erstellen ist.
 
 12
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 2 Die vom Bundesrat bezeichnete Behörde überprüft das Programm. Das Departe-
 
@@ -1089,9 +1085,9 @@ den Umfang der erdwissenschaftlichen Dokumentation.
 
 14
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 3. Abschnitt: Besondere Bestimmungen für geologische Tiefenlager
 Art. 37
@@ -1220,9 +1216,9 @@ dabei die Interessen der Eigentümer.
 
 16
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 6. Kapitel: Verfahren und Aufsicht
 1. Abschnitt: Rahmenbewilligung
@@ -1253,7 +1249,8 @@ bleiben abweichende Fristen für die Umweltverträglichkeitsprüfung. Es kann di
 Frist in begründeten Fällen verlängern.
 3 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
 
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978.
+des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978
+(RVOG).
 Art. 44
 
 Mitwirkung des Standortkantons
@@ -1282,7 +1279,6 @@ lich und begründet Einwendungen gegen eine Erteilung der Rahmenbewilligung
 erheben. Das Bundesamt kann die Einwendungsfrist auf begründetes Gesuch hin um
 höchstens drei Monate verlängern. Einwendungen sind kostenlos; es besteht kein
 Anspruch auf Parteientschädigung.
-
 8
 
 SR 172.010
@@ -1310,7 +1306,7 @@ Stellungnahmen zu Einwendungen und Einsprachen
 dungen und Einsprachen zuhanden des Bundesrates Stellung zu nehmen.
 2 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
 
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199710.
+des RVOG10.
 Art. 48
 
 Entscheid
@@ -1356,9 +1352,9 @@ SR 172.010
 SR 172.021
 SR 711
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 3 Kantonale Bewilligungen und Pläne sind nicht erforderlich. Das kantonale Recht
 
@@ -1464,7 +1460,7 @@ Art. 56
 Bereinigung in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199717.
+des RVOG17.
 Art. 57
 
 Entscheid
@@ -1496,9 +1492,9 @@ SR 711
 SR 172.010
 SR 711
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 2 Das Bundesamt übermittelt dem Präsidenten der Schätzungskommission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
 3 Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren
@@ -1609,9 +1605,9 @@ Verlängerung seiner Betriebsdauer, insbesondere durch den Ersatz des Reaktordru
 
 SR 172.021
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 2 Für wesentliche Abweichungen von der Bau- oder Betriebsbewilligung, der Bewil-
 
@@ -1654,10 +1650,9 @@ vorher die Stellungnahme des Standortkantons ein.
 
 übertragen. Die Bau- und die Betriebsbewilligung können nicht allein übertragen
 werden.
-5 Im Verfahren für die Übertragung der Rahmenbewilligung haben nur der Ge-
+5 Im Verfahren für die Übertragung der Rahmenbewilligung haben nur der Gesuch-
 
-suchsteller und der bisherige Bewilligungsinhaber Parteistellung. Es finden die
-Bestimmungen des VwVG21 Anwendung.
+steller und der bisherige Bewilligungsinhaber Parteistellung. Es finden die Bestimmungen des VwVG21 Anwendung.
 6 Die Bewilligungen für den Umgang mit nuklearen Gütern und radioaktiven Abfäl-
 
 len sind nicht übertragbar.
@@ -1761,15 +1756,15 @@ Nuklearsicherheitsinspektorat23 (ENSI) gemäss dem Bundesgesetz vom
 
 SR 172.021
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 SR 732.2
 
-732.1
-
-Kernenergie
+Kernenergiegesetz
 
 b.
+
+732.1
 
 weitere vom Bundesrat zu bezeichnende Stellen.25
 
@@ -1832,9 +1827,9 @@ Zweck ihrer Verwendung, Bearbeitung und Lagerung.
 26
 
 Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.2).
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 Fassung gemäss Art. 25 Ziff. 2 des BG vom 22. Juni 2007 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2008 (SR 732.2).
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2008 (AS 2007 5635; BBl 2006 8831).
 
 25
 
@@ -1888,11 +1883,11 @@ Art. 76
 26
 
 Aufgehoben durch Anhang Ziff. 70 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+Kernenergiegesetz
 
 732.1
-
-Kernenergie
 
 7. Kapitel:
 Sicherstellung der Finanzierung der Stilllegung und der Entsorgung
@@ -2027,9 +2022,9 @@ a.
 den Rückstellungsplan der vom Bundesrat bezeichneten Behörde zur Genehmigung unterbreiten;
 SR 220
 
-732.1
+Kernenergiegesetz
 
-Kernenergie
+732.1
 
 b.
 
@@ -2163,13 +2158,13 @@ Sicherung wesentlich ist, beschädigt, beseitigt, unbrauchbar macht, vorschrifts
 SR 711
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 
-732.1
-
-Kernenergie
+Kernenergiegesetz
 
 c.
+
+732.1
 
 beim Umgang mit Kernmaterialien oder radioaktiven Abfällen Schutzmassnahmen, die für die nukleare Sicherheit oder Sicherung wesentlich sind, ausser Acht lässt.
 
@@ -2223,26 +2218,25 @@ Busse bis zu 5 Millionen Franken verbunden werden.
 3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
 
 Busse bis zu 100 000 Franken.
-
-31
-
-Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
-
-31
-
-732.1
 Art. 90
-
-Kernenergie
 
 Missachtung der Bewilligungspflichten bei Kernanlagen
 
 1 Mit Gefängnis oder mit Busse bis 500 000 Franken wird bestraft, wer vorsätzlich:
 
 a.
+31
 
 ohne Bewilligung eine Kernanlage erstellt oder betreibt;
+
+Fassung gemäss Anhang Ziff. 13 des Zollgesetzes vom 18. März 2005, in Kraft seit
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+
+31
+
+732.1
+
+Kernenergie
 
 b.
 
@@ -2298,18 +2292,13 @@ ohne dazu ermächtigt zu sein, wird mit Gefängnis oder mit Busse bis zu 100 000
 2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder
 
 Busse.
-
-32
-
-732.1
-
-Kernenergie
-
 Art. 93
 
 Übertretungen
 
 1 Mit Haft oder Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
+
+32
 
 a.
 
@@ -2321,7 +2310,11 @@ b.
 eine Meldepflicht, eine Pflicht zu Kontrolle und Buchführung oder eine Dokumentationspflicht nach diesem Gesetz oder einer Ausführungsverordnung
 verletzt;
 
+Kernenergiegesetz
+
 c.
+
+732.1
 
 auf andere Weise einer Bestimmung dieses Gesetzes oder einer Ausführungsvorschrift, deren Übertretung für strafbar erklärt wird, oder einer unter
 Hinweis auf die Strafdrohung dieses Artikels erlassenen Verfügung zuwiderhandelt, ohne dass ein strafbares Verhalten nach einem anderen Straftatbestand vorliegt.
@@ -2359,24 +2352,26 @@ Einziehung von Gegenständen
 
 Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die
 Einziehung der betreffenden Gegenstände, wenn keine Gewähr für eine rechtmässige weitere Verwendung geboten wird. Die eingezogenen Gegenstände sowie ein
+allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
+19. März 200434 über die Teilung eingezogener Vermögenswerte dem Bund.
 
 32
 33
 
+34
+
 SR 313.0
 Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung
 eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36b des Atomgesetzes
-vom 23. Dez. 1959 (SR 312.4).
+vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
+SR 312.4
 
 33
 
 732.1
+Art. 9835
 
 Kernenergie
-
-allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom
-19. März 200434 über die Teilung eingezogener Vermögenswerte dem Bund.
-Art. 9835
 
 Einziehung von Vermögenswerten oder Ersatzforderungen
 
@@ -2419,8 +2414,11 @@ an das Departement oder nachgeordnete Stellen übertragen.
 
 beschafft, bearbeitet und weitergibt, soweit es der Vollzug dieses Gesetzes, die
 Deliktsverhütung und die Strafverfolgung erfordern.
+4 Die Bewilligungs- und Aufsichtsbehörden sind zur Wahrung des Amtsgeheimnis-
 
-34
+ses verpflichtet und treffen in ihrem Bereich alle zur Verhinderung der Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
+5 Der Bundesrat kann die Kantone zum Vollzug heranziehen.
+
 35
 
 36
@@ -2429,22 +2427,17 @@ Deliktsverhütung und die Strafverfolgung erfordern.
 
 34
 
-SR 312.4
 Fassung gemäss Anhang Ziff. 4 des BG vom 19. März 2004 über die Teilung
 eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 als Art. 36c des Atomgesetzes
-vom 23. Dez. 1959 (SR 312.4).
+vom 23. Dez. 1959 (AS 2004 3503; BBl 2002 441).
 SR 312.4
 SR 311.0. Heute: die Art. 69 und 70.
 SR 313.0
 
+Kernenergiegesetz
+
 732.1
 
-Kernenergie
-
-4 Die Bewilligungs- und Aufsichtsbehörden sind zur Wahrung des Amtsgeheimnis-
-
-ses verpflichtet und treffen in ihrem Bereich alle zur Verhinderung der Wirtschaftsspionage nötigen Vorsichtsmassnahmen.
-5 Der Bundesrat kann die Kantone zum Vollzug heranziehen.
 6 Die Vollzugsbehörde kann im Rahmen ihrer Zuständigkeit Dritte für den Vollzug
 
 dieses Gesetzes, insbesondere für die Durchführung von Prüfungen und Kontrollen,
@@ -2504,6 +2497,10 @@ nachträglich nach den Bestimmungen über die internationale Rechtshilfe beschaf
 4 Sie können die Daten auch internationalen Organisationen oder Gremien unter den
 
 Voraussetzungen von Absatz 3 bekannt geben, wobei auf das Erfordernis des Gegenrechts verzichtet werden kann.
+5 Die
+
+Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben
+vorbehalten.
 
 35
 
@@ -2511,10 +2508,6 @@ Voraussetzungen von Absatz 3 bekannt geben, wobei auf das Erfordernis des Gegenr
 
 Kernenergie
 
-5 Die
-
-Bestimmungen über die internationale Rechtshilfe in Strafsachen bleiben
-vorbehalten.
 Art. 104
 
 Völkerrechtliche Vereinbarungen
@@ -2566,14 +2559,8 @@ Absatz 3 und 66 Absatz 2 sind sinngemäss anwendbar.
 
 1. Juli 2006 nicht zur Wiederaufarbeitung ausgeführt werden. Sie sind während
 dieser Zeit als radioaktive Abfälle zu entsorgen. Der Bundesrat kann zu Forschungszwecken Ausnahmen vorsehen, wobei sinngemäss Artikel 34 Absätze 2 und 3 gilt.
-Die Bundesversammlung kann die Frist von zehn Jahren durch einfachen Bundesbeschluss um höchstens zehn Jahre verlängern.
-
-36
-
-732.1
-
-Kernenergie
-
+Die Bundesversammlung kann die Frist von zehn Jahren durch einfachen Bundesbeschluss um höchstens zehn Jahre verlängern. Die Frist wird ab dem 1. Juli 2016
+um vier Jahre verlängert.39
 Art. 107
 
 Referendum und Inkrafttreten
@@ -2582,16 +2569,28 @@ Referendum und Inkrafttreten
 2 Der Bundesrat veröffentlicht das Gesetz im Bundesblatt, wenn die Volksinitiativen
 
 «Moratorium Plus» und «Strom ohne Atom» zurückgezogen oder verworfen werden.
+39
+
+36
+
+Fünfter Satz eingefügt durch Ziff. I des BB vom 14. Juni 2016 über die Verlängerung des
+Moratoriums für die Ausfuhr abgebrannter Brennelemente zur Wiederaufarbeitung, in
+Kraft seit 1. Juli 2016 (AS 2016 2129; BBl 2015 8663).
+
+Kernenergiegesetz
+
+732.1
+
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 200539
-mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200540.
+Datum des Inkrafttretens: 1. Februar 200540
+mit Ausnahme von Ziffer II/6 des Anhangs: 1. Januar 200541.
 
-39
 40
+41
 
 V vom 10. Nov. 2004 (AS 2004 5391).
-BRB vom 10. Nov. 2004 (AS 2004 4754).
+BRB vom 10. Nov. 2004
 
 37
 
@@ -2607,117 +2606,23 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Atomgesetz vom 23. Dezember 195941
+Atomgesetz vom 23. Dezember 195942
 
 2.
 
-Bundesbeschluss zum Atomgesetz vom 6. Oktober 197842
+Bundesbeschluss zum Atomgesetz vom 6. Oktober 197843
 
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…44
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194343
-Art. 99 Abs. 1 Bst. e
-…
-Art. 100 Abs. 1 Bst. u
-…
-
-41
 42
 43
+44
 
 38
 
 [AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933
 Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4]
 [AS 1979 816, 2001 283]
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 1985 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-
-Kernenergie
-
-732.1
-
-2. Strafgesetzbuch44
-Art. 226bis
-…
-Art. 226ter
-…
-Art. 340 Ziff. 1 viertes Lemma45
-…
-
-3. Kernenergiehaftpflichtgesetz vom 18. März 198346
-Art. 16 Abs. 1 Bst. c–e
-…
-
-4. Strahlenschutzgesetz vom 22. März 199147
-Art. 2 Abs. 2 und 3
-…
-Art. 3 Bst. a
-…
-Art. 25 Abs. 3 und 4
-…
-Art. 26 Abs. 3
-…
-Art. 27 Sachüberschrift und Abs. 2–4
-…
-44
-45
-46
-47
-
-SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Bei Inkrafttreten der Änd. des Strafgesetzbuches vom 13. Dez. 2002 wird diese
-Bestimmung zum Art. 336 Abs. 1 Bst. d.
-SR 732.44. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 814.50. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-39
-
-732.1
-
-Kernenergie
-
-Art. 30
-…
-Art. 43
-…
-Art. 43a
-…
-Art. 44 Abs. 1 Bst. a
-…
-Art. 46 Abs. 1
-…
-Art. 47 Abs. 2 und 3
-…
-
-5. Mehrwertsteuergesetz vom 2. September 199948
-Art. 29bis
-…
-
-6. Energiegesetz vom 26. Juni 199849
-Art. 5bis
-…
-Art. 7 Abs. 7
-…
-Art. 28 Abs. 1 Bst. abis
-…
-
-48
-49
-
-40
-
-SR 641.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 730.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2004 4719 konsultiert werden

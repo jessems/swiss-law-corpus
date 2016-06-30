@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Legge federale del 21 marzo 2003 sull'energia nucleare (LENu)"
 short: "LENu"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20090101-it-pdf-a.pdf"
+version: "2016-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-723-20160701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.1
 
 (LENu)
-del 21 marzo 2003 (Stato 1° gennaio 2009)
+del 21 marzo 2003 (Stato 1° luglio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 90 della Costituzione federale1;
@@ -84,7 +84,7 @@ RS 814.50
 732.1
 Art. 3
 
-Energia
+Energia nucleare
 
 Definizioni
 
@@ -155,12 +155,12 @@ le scorie radioattive si trovano,
 2. la conclusione di siffatti accordi se la prestazione deve essere fornita da
 terzi,
 
-732.1
-
-Energia nucleare
+Energia nucleare. LF
 
 3.
 l.
+
+732.1
 
 il commercio a partire dal territorio svizzero di beni nucleari e di scorie
 radioattive all’estero;
@@ -216,7 +216,7 @@ provvedimenti di sicurezza esterna. Nella misura del necessario, questi provvedi
 
 732.1
 
-Energia
+Energia nucleare
 
 Capitolo 3: Beni nucleari
 Art. 6
@@ -276,8 +276,8 @@ le persone responsabili dispongono della competenza richiesta.
 
 Art. 8
 
-Provvedimenti nel singolo caso e nei confronti di singoli Paesi
-di destinazione, eccezioni all’obbligo di licenza
+Provvedimenti nel singolo caso e nei confronti di singoli Paesi di
+destinazione, eccezioni all’obbligo di licenza
 
 1 Indipendentemente dall’obbligo di licenza, il Consiglio federale o l’autorità da esso
 
@@ -293,9 +293,9 @@ nell’interesse della non proliferazione delle armi nucleari.
 RS 946.231
 RS 732.44
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 2 Per eseguire accordi internazionali, il Consiglio federale può prevedere che per
 
@@ -367,7 +367,7 @@ nucleari.
 
 732.1
 
-Energia
+Energia nucleare
 
 3 Il possessore di materiali nucleari controlla le sue scorte, tiene una contabilità in
 
@@ -447,9 +447,7 @@ b.
 
 l’ubicazione;
 
-732.1
-
-Energia nucleare
+Energia nucleare. LF
 
 c.
 
@@ -458,6 +456,8 @@ lo scopo dell’impianto;
 d.
 
 le caratteristiche del progetto;
+
+732.1
 
 e.
 
@@ -525,7 +525,7 @@ un piano per la chiusura dell’impianto.
 
 732.1
 
-Energia
+Energia nucleare
 
 2 Per gli impianti che necessitano di un’autorizzazione di massima la licenza di
 
@@ -614,9 +614,9 @@ d.
 l’impianto e l’esercizio previsto corrispondono alle esigenze della sicurezza
 nucleare interna e esterna;
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 e.
 
@@ -704,7 +704,7 @@ RS 732.44
 
 732.1
 
-Energia
+Energia nucleare
 
 d.
 
@@ -777,9 +777,9 @@ vigilanza.
 
 10
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 4 Il Consiglio federale stabilisce chi è sottoposto al controllo e disciplina la proce-
 
@@ -869,7 +869,7 @@ il totale dei costi e la garanzia di finanziamento da parte dell’esercente.
 
 732.1
 
-Energia
+Energia nucleare
 
 Art. 28
 
@@ -934,11 +934,11 @@ Dipartimento.
 
 12
 
-732.1
-
-Energia nucleare
+Energia nucleare. LF
 
 Art. 32
+
+732.1
 
 Programma di gestione delle scorie
 
@@ -1023,7 +1023,7 @@ RS 814.50
 
 732.1
 
-Energia
+Energia nucleare
 
 3 Per l’esportazione di scorie radioattive a scopo di condizionamento la licenza è
 
@@ -1091,9 +1091,9 @@ a.
 le grandi linee delle indagini, segnatamente la posizione e l’estensione
 approssimative di trivellazioni e costruzioni sotterranee;
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 b.
 
@@ -1132,8 +1132,8 @@ da depositare. Per l’immagazzinamento dei diversi tipi di scorie occorre il nu
 delle autorità di vigilanza.
 Art. 38
 
-Obblighi speciali del titolare della licenza d’esercizio
-per un deposito in strati geologici profondi
+Obblighi speciali del titolare della licenza d’esercizio per un
+deposito in strati geologici profondi
 
 1 Il Consiglio federale può obbligare il titolare della licenza d’esercizio per un depo-
 
@@ -1166,7 +1166,7 @@ capoverso 1 lettere a o b e il Dipartimento ordina la presentazione di un proget
 
 732.1
 
-Energia
+Energia nucleare
 
 2 Una volta terminata la fase di osservazione, il Consiglio federale ordina i lavori di
 
@@ -1224,9 +1224,9 @@ tutela gli interessi dei proprietari.
 
 16
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 Capitolo 6: Procedura e vigilanza
 Sezione 1: Autorizzazione di massima
@@ -1295,7 +1295,7 @@ RS 172.010
 
 732.1
 
-Energia
+Energia nucleare
 
 2 Chiunque è parte secondo le prescrizioni della legge federale del 20 dicembre
 
@@ -1359,9 +1359,9 @@ RS 172.010
 RS 172.021
 RS 711
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 4 Prima di rilasciare la licenza il Dipartimento consulta il Cantone di sito. Il Cantone
 
@@ -1436,7 +1436,7 @@ RS 711
 732.1
 Art. 54
 
-Energia
+Energia nucleare
 
 Avviso personale
 
@@ -1499,9 +1499,9 @@ RS 711
 RS 172.010
 RS 711
 
-732.1
+Energia nucleare. LF
 
-Energia nucleare
+732.1
 
 3 Il presidente della Commissione di stima può autorizzare l’immissione anticipata
 
@@ -1509,8 +1509,8 @@ in possesso in base a una decisione esecutiva di licenza. In merito, si presume 
 senza l’immissione anticipata in possesso l’espropriante subirebbe importanti inconvenienti. Del rimanente si applica l’articolo 76 LEspr.
 Art. 59
 
-Richieste relative al diritto di espropriazione a causa dell’area
-di protezione
+Richieste relative al diritto di espropriazione a causa dell’area di
+protezione
 
 1 Se equivalgono a un’espropriazione, le restrizioni della proprietà legate alla deter-
 
@@ -1528,8 +1528,8 @@ cessive opposizioni contro la restrizione della proprietà fondiaria.
 proprietà.
 Art. 60
 
-Partecipazione dei Cantoni allo smaltimento di materiale
-erompente, estrattivo o di demolizione
+Partecipazione dei Cantoni allo smaltimento di materiale erompente,
+estrattivo o di demolizione
 
 1 Se, all’atto delle indagini geologiche e della costruzione di depositi in strati geolo-
 
@@ -1541,16 +1541,6 @@ geologiche, non vi è alcuna autorizzazione del Cantone passata in giudicato, il
 Dipartimento può designare il sito per un deposito intermedio e vincolarne l’utilizzazione a condizioni e oneri. Si applicano le disposizioni di procedura della presente
 sezione. Il Cantone designa entro cinque anni i siti per lo smaltimento del materiale.
 
-19
-
-RS 711
-
-21
-
-732.1
-
-Energia
-
 Sezione 3:
 Licenza d’esercizio per impianti nucleari, disattivazione di impianti
 nucleari e chiusura di un deposito in strati geologici profondi
@@ -1559,6 +1549,17 @@ Art. 61
 Licenza d’esercizio per impianti nucleari
 
 La procedura è disciplinata dagli articoli 49 capoversi 1–4, 50, 51 e 53–59.
+
+19
+
+RS 711
+
+21
+
+732.1
+
+Energia nucleare
+
 Art. 62
 
 Disattivazione di impianti nucleari
@@ -1605,16 +1606,6 @@ contenitore pressurizzato del reattore.
 indagini geologiche e alla decisione di disattivazione o di chiusura è necessaria una
 modifica della licenza o della decisione secondo la procedura prevista per il loro
 rilascio.
-20
-
-22
-
-RS 172.021
-
-732.1
-
-Energia nucleare
-
 3 Per modifiche che non derogano in modo importante a una licenza o decisione di
 
 cui al capoverso 2, che potrebbero tuttavia influire sulla sicurezza nucleare interna
@@ -1623,9 +1614,17 @@ ed esterna, il titolare necessita del nullaosta delle autorità di vigilanza.
 5 In caso di dubbio:
 
 a.
+20
+
+22
 
 il Consiglio federale decide se è necessaria una modifica dell’autorizzazione
 di massima;
+RS 172.021
+
+Energia nucleare. LF
+
+732.1
 
 b.
 
@@ -1681,17 +1680,6 @@ rale.
 3 La decisione del Consiglio federale sottostà all’approvazione dell’Assemblea fede-
 
 rale.
-
-21
-
-RS 172.021
-
-23
-
-732.1
-
-Energia
-
 4 Con l’autorizzazione di massima sono revocate anche la licenza di costruzione e
 
 quella d’esercizio.
@@ -1704,8 +1692,18 @@ Decadenza
 1 L’autorizzazione decade se:
 
 a.
+21
+22
 
 il termine ivi fissato scade;
+RS 172.021
+RS 172.021
+
+23
+
+732.1
+
+Energia nucleare
 
 b.
 
@@ -1754,21 +1752,6 @@ altri organi designati dal Consiglio federale.24
 2 Le autorità di vigilanza non sottostanno a istruzioni quanto agli aspetti tecnici e
 
 sono formalmente distinte dalle autorità concedenti le autorizzazioni.
-22
-23
-24
-
-24
-
-RS 172.021
-RS 732.2
-Nuovo testo giusta il n. 2 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale
-della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.2).
-
-732.1
-
-Energia nucleare
-
 Art. 7125
 
 Commissione per la sicurezza nucleare
@@ -1777,9 +1760,23 @@ Commissione per la sicurezza nucleare
 
 nucleari; essa si compone di cinque a sette membri. Il Consiglio federale stabilisce i
 requisiti d’indipendenza dei membri.
-2 La Commissione, organo consultivo dell’Ispettorato federale della sicurezza nucle-
+2 La Commissione, organo consultivo dell’Ispettorato federale della sicurezza nu-
 
-are, del Dipartimento e del Consiglio federale:
+cleare, del Dipartimento e del Consiglio federale:
+23
+24
+25
+
+24
+
+RS 732.2
+Nuovo testo giusta il n. 2 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale
+della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2007 5635; FF 2006 8115).
+Nuovo testo giusta il n. 2 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale
+della sicurezza nucleare, in vigore dal 1° gen. 2008 (RU 2007 5635; FF 2006 8115).
+
+Energia nucleare. LF
+
 a.
 
 esamina questioni di principio in materia di sicurezza;
@@ -1787,6 +1784,8 @@ esamina questioni di principio in materia di sicurezza;
 b.
 
 collabora ai lavori legislativi nel settore della sicurezza nucleare.
+
+732.1
 
 3 La Commissione può, a destinazione del Consiglio federale e del Dipartimento,
 
@@ -1827,23 +1826,17 @@ Obbligo di informare, obbligo di produrre documenti, accesso
 o delle decisioni emanate in base alle stesse, occorre fornire alle autorità di vigilanza
 tutte le informazioni e presentare o produrre su domanda i documenti necessari per
 una valutazione o un controllo completi.
-25
-
-Nuovo testo giusta il n. 2 dell’art. 25 della LF del 22 giu. 2007 sull’Ispettorato federale
-della sicurezza nucleare, in vigore dal 1° gen. 2008 (RS 732.2).
-
-25
-
-732.1
-
-Energia
-
 2 Le autorità di vigilanza sono autorizzate ad accedere senza preavviso ai fondi, agli
 edifici e agli impianti delle persone tenute a dare informazioni e ai luoghi in cui si
 procede a indagini geologiche secondo l’articolo 35, a installare dispositivi di sorveglianza e a apporre sigilli, a prelevare materiale e campioni di terreno, nonché a
 esaminare i relativi documenti. Sequestrano il materiale a carico.
 
+25
+
+732.1
 Art. 74
+
+Energia nucleare
 
 Informazione del pubblico
 
@@ -1882,18 +1875,6 @@ prodotte in tal modo (costi di disattivazione).
 2 Il fondo di smaltimento garantisce il finanziamento dello smaltimento delle scorie
 radioattive d’esercizio e degli elementi combustibili esausti dopo la messa fuori
 esercizio degli impianti nucleari (costi di smaltimento).
-
-26
-
-26
-
-Abrogato dal n. 70 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-732.1
-
-Energia nucleare
-
 3 I proprietari degli impianti nucleari versano contributi al fondo di disattivazione e
 
 al fondo di smaltimento. Il Consiglio federale può esimere dall’obbligo di contribuzione proprietari di impianti con bassi costi di disattivazione e di smaltimento.
@@ -1904,6 +1885,17 @@ Pretese
 1 Ogni contributore ha nei confronti dei fondi una pretesa per una somma pari ai
 
 contributi versati, aumentata del reddito di capitale e diminuita degli oneri. Questa
+26
+
+26
+
+Abrogato dal n. 70 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+Energia nucleare. LF
+
+732.1
+
 pretesa non può essere alienata, costituita in pegno, pignorata o inclusa nella massa
 fallimentare.
 2 Se la pretesa di un contributore nei confronti di un fondo supera il pagamento
@@ -1953,12 +1945,6 @@ a.
 nel caso dell’articolo 78 capoverso 4, se le risorse devolute ai fondi non sono
 sufficienti per la copertura dei costi di disattivazione o di smaltimento;
 
-27
-
-732.1
-
-Energia
-
 b.
 
 nel caso dell’articolo 79 capoverso 3, se la persona tenuta allo smaltimento
@@ -1967,6 +1953,12 @@ non rimborsa la differenza al fondo.
 4 Se la copertura della differenza non è sostenibile sotto il profilo economico per le
 persone tenute al versamento supplementare, l’Assemblea federale decide se e in che
 misura la Confederazione partecipa ai costi non coperti.
+
+27
+
+732.1
+
+Energia nucleare
 
 Art. 81
 
@@ -2019,16 +2011,6 @@ a destinazione vincolata di accantonamenti.
 termine ed esamina se sussistono i mezzi finanziari per i costi di smaltimento risultanti dalla messa fuori esercizio degli impianti nucleari o se gli accantonamenti sono
 stati effettuati conformemente al piano d’accantonamento.
 
-27
-
-28
-
-RS 220
-
-732.1
-
-Energia nucleare
-
 Capitolo 8: Tasse, indennità, provvedimenti promozionali
 Art. 83
 
@@ -2038,6 +2020,16 @@ Emolumenti e tasse di vigilanza della Confederazione
 
 centi di impianti nucleari e dai detentori di beni nucleari e di scorie radioattive, e
 chiedono loro il rimborso di esborsi segnatamente per:
+27
+
+28
+
+RS 220
+
+Energia nucleare. LF
+
+732.1
+
 a.
 
 il rilascio, il trasferimento, la modifica, l’adeguamento e la revoca di autorizzazioni e licenze;
@@ -2101,13 +2093,6 @@ un’area di protezione sono esercitate regalie cantonali.
 
 in cui la costruzione di una centrale nucleare comporti l’utilizzazione di diritti
 d’acqua cantonali.
-
-29
-
-732.1
-
-Energia
-
 3 In caso di contestazione, la Commissione di stima determina l’indennizzo nella
 
 procedura secondo gli articoli 57–75 e 77–86 LEspr28.
@@ -2119,6 +2104,16 @@ Promozione della ricerca e della formazione di specialisti
 
 dell’energia nucleare, in particolare sulla sicurezza degli impianti nucleari e sullo
 smaltimento nucleare.
+28
+
+RS 711
+
+29
+
+732.1
+
+Energia nucleare
+
 2 Può sostenere la formazione di specialisti o provvedervi essa stessa.
 3 I privati ottengono di massima aiuti finanziari soltanto se forniscono prestazioni
 
@@ -2161,21 +2156,6 @@ interna ed esterna allorquando manipola materiali nucleari o scorie radioattive,
 
 numero elevato di persone o per la proprietà altrui di notevole valore, è punito con la
 reclusione. Con la reclusione può essere cumulata la multa fino a 500 000 franchi.
-
-28
-29
-
-30
-
-RS 711
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-
-732.1
-
-Energia nucleare
-
 3 Se il colpevole ha agito per negligenza, la pena è della detenzione o della multa
 
 fino a 100 000 franchi.
@@ -2187,10 +2167,22 @@ Infrazioni con beni nucleari e scorie radioattive
 
 a.
 
+29
+
+30
+
 senza disporre della corrispondente licenza, manipola beni nucleari o scorie
 radioattive o non rispetta le condizioni o gli oneri stabiliti in una licenza;
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+
+Energia nucleare. LF
+
 b.
+
+732.1
 
 fornisce in una domanda indicazioni errate o incomplete, essenziali per il
 rilascio di un’autorizzazione o di una licenza, o utilizza una domanda di questo tipo redatta da un terzo;
@@ -2226,8 +2218,6 @@ nucleari
 
 1 Chiunque intenzionalmente:
 
-30
-
 a.
 
 costruisce o gestisce senza licenza un impianto nucleare;
@@ -2243,15 +2233,7 @@ c.
 
 senza licenza esegue operazioni con le quali viene toccata l’area di protezione di un deposito in strati geologici profondi;
 
-Nuovo testo giusta il n. 13 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-
-31
-
-732.1
 d.
-
-Energia
 
 effettua un’operazione senza disporre del relativo nullaosta,
 
@@ -2263,7 +2245,18 @@ della multa fino a 100 000 franchi.
 za altre operazioni che, secondo la presente legge o un’ordinanza di esecuzione,
 sono soggette ad autorizzazione o licenza è punito con la detenzione fino a sei mesi
 o con la multa fino a 100 000 franchi.
+
+30
+
+Nuovo testo giusta il n. 13 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
+
+31
+
+732.1
 Art. 91
+
+Energia nucleare
 
 Violazione del segreto
 
@@ -2302,8 +2295,6 @@ Contravvenzioni
 
 1 Chiunque intenzionalmente:
 
-32
-
 a.
 
 rifiuta di fornire le informazioni, di produrre i documenti, di permettere l’accesso ai locali commerciali e la visione di documenti secondo l’articolo 73 o
@@ -2319,19 +2310,22 @@ c.
 
 contravviene in altro modo a una disposizione della presente legge o a una
 prescrizione di esecuzione la cui trasgressione è dichiarata punibile o contravviene a una decisione emanata con la comminatoria della pena prevista
-
-732.1
-
-Energia nucleare
-
 nel presente articolo, senza che vi sia un comportamento punibile secondo
 un’altra fattispecie penale,
+
 è punito con l’arresto o con la multa fino a 100 000 franchi.
 2 Il tentativo e la complicità sono punibili.
 3 Se l’atto è stato compiuto per negligenza, la pena è della multa fino a 40 000 fran-
 
 chi.
+
+32
+
+Energia nucleare. LF
+
 Art. 94
+
+732.1
 
 Infrazioni commesse nell’azienda
 
@@ -2364,30 +2358,37 @@ degli oggetti in causa se e nella misura in cui non è data la garanzia di un ul
 impiego conforme al diritto. Gli oggetti confiscati nonché l’eventuale ricavo della
 realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della
 legge federale del 19 marzo 200433 sulla ripartizione dei valori patrimoniali confiscati.
-
-31
-32
-
-33
-
-RS 313.0
-Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia
-nucleare del 23 dic. 1959 (RS 312.4).
-RS 312.4
-
-33
-
-732.1
 Art. 9834
-
-Energia
 
 Confisca di valori patrimoniali o di risarcimenti equivalenti
 
 I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200435 sulla
 ripartizione dei valori patrimoniali confiscati.
+
+31
+32
+
+33
+34
+
+35
+
+RS 313.0
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia
+nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
+RS 312.4
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia
+nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
+RS 312.4
+
+33
+
+732.1
 Art. 99
+
+Energia nucleare
 
 Rapporto con il Codice penale
 
@@ -2424,25 +2425,6 @@ loro ambito tutte le precauzioni necessarie per evitare lo spionaggio economico.
 6 Nell’ambito delle sue competenze, l’autorità esecutiva può consultare terzi per
 
 l’esecuzione della presente legge, segnatamente per l’attuazione di esami e controlli.
-34
-
-35
-36
-37
-
-34
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia
-nucleare del 23 dic. 1959 (RS 312.4).
-RS 312.4
-RS 311.0. Ora: art. 69 e 70.
-RS 313.0
-
-732.1
-
-Energia nucleare
-
 Art. 102
 
 Assistenza amministrativa in Svizzera
@@ -2450,7 +2432,20 @@ Assistenza amministrativa in Svizzera
 I servizi federali competenti, nonché gli organi di polizia dei Cantoni e dei Comuni
 possono comunicarsi dati vicendevolmente e comunicarne alle autorità di vigilanza
 per quanto necessario all’esecuzione della presente legge.
+
+36
+37
+
+34
+
+RS 311.0. Ora: art. 69 e 70.
+RS 313.0
+
+Energia nucleare. LF
+
 Art. 103
+
+732.1
 
 Assistenza amministrativa ad autorità estere
 
@@ -2516,12 +2511,6 @@ b.
 provvedimenti di sicurezza esterna e di controllo per beni nucleari e scorie
 radioattive;
 
-35
-
-732.1
-
-Energia
-
 c.
 
 lo scambio di informazioni sulla costruzione e sull’esercizio di impianti
@@ -2530,7 +2519,13 @@ nucleari.
 2 Nei limiti dei crediti stanziati il Consiglio federale può concludere accordi concer-
 
 nenti la partecipazione ai progetti internazionali di cui all’articolo 87.
+
+35
+
+732.1
 Art. 105
+
+Energia nucleare
 
 Abrogazione e modifica del diritto vigente
 
@@ -2554,12 +2549,13 @@ prorogare di cinque anni il termine.
 senza autorizzazione di massima a un nuovo esercente. Si applicano per analogia gli
 articoli 13 capoverso 2, 31 capoverso 3 e 66 capoverso 2.
 4 Per dieci anni a decorrere dal 1o luglio 2006 è vietata l’esportazione di elementi
+
 combustibili esausti a scopo di ritrattamento. Durante questo periodo, essi devono
 essere smaltiti come scorie radioattive. Il Consiglio federale può prevedere eccezioni
 a scopi di ricerca; si applica per analogia l’articolo 34 capoversi 2 e 3. L’Assemblea
 federale può prorogare di dieci anni al massimo il termine decennale mediante
-decreto federale semplice.
-
+decreto federale semplice. Il termine è prorogato di quattro anni a decorrere dal 1°
+luglio 2016.38
 Art. 107
 
 Referendum e entrata in vigore
@@ -2570,18 +2566,23 @@ Referendum e entrata in vigore
 tive popolari «Moratoria più» e «Corrente senza nucleare» siano ritirate o respinte.
 3 Il Consiglio federale determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 200538
-n. II/6 dell’all.: 1° gennaio 200539
+Data dell’entrata in vigore: 1° febbraio 200539
+n. II/6 dell’all.: 1° gennaio 200540
 
 38
+
 39
+40
 
 36
 
+Per. introdotto dal n. I del DF del 14 giu. 2016 sulla proroga della moratoria per
+l’esportazione di elementi combustibili esausti a scopo di ritrattamento, in vigore dal
+1° lug. 2016 (RU 2016 2129; FF 2015 7093).
 O del 10 dic. 2004 (RU 2004 5321).
-DCF del 10 nov. 2004 (RU 2004 4755).
+DCF del 10 nov. 2004.
 
-Energia nucleare
+Energia nucleare. LF
 
 732.1
 Allegato
@@ -2592,124 +2593,30 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-legge federale del 23 dicembre 195940 sull’uso pacifico dell’energia nucleare;
+legge federale del 23 dicembre 195941 sull’uso pacifico dell’energia nucleare;
 
 2.
 
-decreto federale del 6 ottobre 197841 concernente la legge sull’energia
+decreto federale del 6 ottobre 197842 concernente la legge sull’energia
 nucleare.
 
 II
 Le seguenti leggi federali sono modificate come segue:
+...43
 
-1. Legge federale del 16 dicembre 1943 42 sull’organizzazione giudiziaria
-Art. 99 cpv. 1 lett. e
-…
-Art. 100 cpv. 1 lett. u
-…
-
-40
 41
 42
+43
 
 [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954,
 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
 [RU 1979 816, 2001 283]
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
-784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
-art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
-1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
-all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
-all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
-all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
-n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II
-3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985
-all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
+Le mod. possono essere consultate alla RU 2004 4719.
 
 37
 
 732.1
 
-2. Codice penale43
-Art. 226bis
-…
-Art. 226ter
-…
-Art. 340 n. 1, quarto comma44
-…
-
-3. Legge federale del 18 marzo 198345 sulla responsabilità civile in
-materia nucleare
-Art. 16 cpv. 1 lett. c–e
-…
-
-4. Legge federale del 22 marzo 199146 sulla radioprotezione
-Art. 2 cpv. 2 e 3
-…
-Art. 3 lett. a
-…
-Art. 25 cpv. 3 e 4
-…
-Art. 26 cpv. 3
-…
-
-43
-44
-45
-46
-
 38
 
-RS 311.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-Con l’entrata in vigore della modifica del Codice penale del 13 dic. 2002,
-questo art. diverrà l’art. 336 cpv. 1 lett. d.
-RS 732.44. La modifica qui appresso é stata inserita nella L menzionata.
-RS 814.50. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-Energia
-
 Energia nucleare
-
-732.1
-
-Art. 27, rubrica e cpv. 2–4
-…
-Art. 30
-…
-Art. 43
-…
-Art. 43a
-…
-Art. 44 cpv. 1 lett. a
-…
-Art. 46 cpv. 1
-…
-Art. 47 cpv. 2 e 3
-…
-
-5. Legge del 2 settembre 199947 sull’IVA
-Art. 29bis
-…
-
-6. Legge del 26 giugno 199848 sull’energia
-Art. 5bis
-…
-Art. 7 cpv. 7
-…
-
-47
-48
-
-RS 641.20. La modifica qui appresso é stata inserita nella L menzionata.
-RS 730.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-39
-
-732.1
-Art. 28 cpv. 1 lett. abis
-…
-
-40
-
-Energia
