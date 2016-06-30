@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/1694/show_as_json"
+version: "2016-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/2234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.01.2013)
+Vom 25.09.2000 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -374,7 +374,7 @@ beschliesst:
 
 <sup>1</sup> Die Berechnung der Dienstjahre erfolgt unabhängig vom Beschäftigungsgrad. Bei Arbeitsunterbruch werden frühere Anstellungsjahre inklusive Lehrjahre angerechnet. Unbezahlter Urlaub wird abgezogen.
 
-<sup>2</sup> Die Höhe des Dienstaltersgeschenks bemisst sich nach dem aktuellen Lohn. Bei wechselnden Arbeitspensen wird das Dienstaltersgeschenk auf Grund des durchschnittlichen Lohns der vorangegangenen 12 Monate berechnet. Falls der Lohn in den letzen 12 Monaten vor der Fälligkeit ohne Verschulden der Mitarbeiterin oder des Mitarbeiters reduziert wurde, wird das Dienstaltersgeschenk auf der Basis des früheren Beschäftigungsgrades ausgerichtet.
+<sup>2</sup> … \*
 
 <sup>3</sup> Mitarbeiterinnen und Mitarbeiter erhalten kein Dienstaltersgeschenk, falls das Anstellungsverhältnis im Zeitpunkt der Fälligkeit gekündigt ist. \*
 
@@ -600,6 +600,7 @@ Pfirter
 | 24.10.2012 | 01.01.2013 | § 44 Abs. 2 | geändert | 2012/7-24 |
 | 24.10.2012 | 01.01.2013 | § 44 Abs. 3 | geändert | 2012/7-24 |
 | 24.10.2012 | 01.01.2013 | § 49 Abs. 1 | geändert | 2012/7-24 |
+| 04.11.2015 | 01.07.2016 | § 39 Abs. 2 | aufgehoben | 2016/2-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -645,6 +646,7 @@ Pfirter
 | § 34 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 34a | 16.08.2006 | 01.01.2007 | eingefügt | 2006 S. 166 |
 | § 35 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 39 Abs. 2 | 04.11.2015 | 01.07.2016 | aufgehoben | 2016/2-08 |
 | § 39 Abs. 3 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 40 Abs. 2<sup>bis</sup> | 17.12.2008 | 01.01.2009 | eingefügt | 2009 S. 33 |
 | § 40 Abs. 3 | 27.02.2002 | 01.04.2002 | eingefügt | 2002 S. 82 |
